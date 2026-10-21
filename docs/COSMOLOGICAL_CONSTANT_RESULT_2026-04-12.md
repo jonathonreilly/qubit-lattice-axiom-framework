@@ -1,5 +1,8 @@
 # Cosmological Constant — Spectral-Gap Companion
 
+**Claim type:** bounded_theorem (supplied conditional scope; no audit status change)
+**Primary runner:** `scripts/frontier_cosmological_constant_spectral_gap.py`
+
 **Date:** 2026-04-12  
 **Status:** bounded/conditional cosmology companion. Canonical positive
 `Lambda` surface on `main`.

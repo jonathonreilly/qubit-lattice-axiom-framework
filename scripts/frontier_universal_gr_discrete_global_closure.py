@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+AUDIT_INPUT_PATHS = ['docs/UNIVERSAL_GR_POSITIVE_BACKGROUND_LOCAL_CLOSURE_NOTE.md', 'docs/UNIVERSAL_GR_LORENTZIAN_SIGNATURE_EXTENSION_NOTE.md', 'docs/UNIVERSAL_GR_LORENTZIAN_GLOBAL_ATLAS_CLOSURE_NOTE.md', 'docs/S3_ANOMALY_SPACETIME_LIFT_NOTE.md']
+
 import math
 from dataclasses import dataclass
 from pathlib import Path

@@ -1,5 +1,7 @@
 # BH 1/4 Carrier from Framework Wald-Noether Charge Boundary Note (V1)
 
+**Claim type:** bounded_theorem (supplied conditional scope; no audit status change)
+
 **Date:** 2026-04-29
 **Status:** bounded: S_BH=A/(4G_N) framework composition, conditional on Wald formula admission and gravitational boundary/action-density bridge premise.
 The composition depends on two admitted load-bearing inputs: the

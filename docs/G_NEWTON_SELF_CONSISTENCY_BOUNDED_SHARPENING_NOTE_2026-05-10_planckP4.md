@@ -1,5 +1,8 @@
 # G_Newton self-consistency: dimensional family and conditional action comparison
 
+**Claim type:** bounded_theorem (supplied conditional scope; no audit status change)
+**Primary runner:** `scripts/cl3_g_newton_self_consistency_2026_05_10_planckP4.py`
+
 This source correction withdraws the former dimensional-uniqueness claim P1 and
 its claimed non-derivability proof P2. It does not change an audit verdict.
 The companion is `scripts/cl3_g_newton_self_consistency_2026_05_10_planckP4.py`.

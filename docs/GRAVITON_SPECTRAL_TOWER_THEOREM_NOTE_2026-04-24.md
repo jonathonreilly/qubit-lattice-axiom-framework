@@ -1,5 +1,7 @@
 # Graviton TT Spatial Spectral Tower on Round S³
 
+**Claim type:** bounded_theorem (supplied conditional scope; no audit status change)
+
 **Date:** 2026-04-24; scientific interpretation corrected 2026-10-21
 
 **Status:** **proposed_retained structural-identity extension theorem** on `main`.

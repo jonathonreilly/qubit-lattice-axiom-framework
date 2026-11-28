@@ -10,6 +10,7 @@ Target (row 1706 section 3.5; check 1422): for K < K' and one fixed physical box
 | CA3 | Summation over K with constants fixed before K | open | | |
 | CA4 | Not equivalent to the assumed input (E3) of the account | open | | stated test |
 | CA2b | The local and near-(8d) data that carry a real displacement (wrapping included), then the remaining strip-density factors, with a rate | PROVED on stated subclasses (row 1738, unchecked); OPEN on native displacements: first missing estimate (5), reducing on the clear Cartan row to the based fine plaquette (6) | 1738 | check 1756: VACUOUS on the clear-row subclass; open content at non-raw inputs |
-| CA2c | First exhibit an admitted pair with a real displacement at a NON-RAW input (box fields, ejected multipliers, restored fields, lower graphs), then bound it | queued | 1758 | pair exhibited, then proof |
+| CA2c | First exhibit an admitted pair with a real displacement at a NON-RAW input, then bound it | open (row 1758): bare forward averages cannot carry a box plaquette to a new ordinary wall (PROVED, unchecked); no pair exhibited or excluded; first failing estimates (3), (4) written | 1758 | check 1760 |
+| CA2d | Exact signed derivative of row 1758's collar test for one concrete admitted history, nonzero; then bound (4) with C_cut fixed before the cutoffs | queued | 1762 | derivative nonzero, then proof |
 
 Lesson (checks 1737, 1756): twice a carry rung was proved on a vacuous class. Every carry rung must now first exhibit an admitted pair with a real displacement.

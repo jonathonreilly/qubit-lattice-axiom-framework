@@ -1,0 +1,12 @@
+# Ladder CONT: certified continuation in the coupling ("chop the range, prove each piece")
+
+Owner, 2026-11-28: "So if we chop up the range into finer pieces and prove each works we close the crux? Is there a math method of doing that with finer and finer resolution?"
+
+Target: extend the checked strong-coupling large-N results (planar uniqueness for 0 <= beta <= 19/200, row 1720; loop-equation contraction to b <= 23/250, row 1726) upward in the coupling, interval by interval, with each interval closed by an exact certificate (Newton-Kantorovich or contraction certificate at grid points, plus an exact Lipschitz bound in the coupling that covers the gap between grid points), until the method reaches its natural end (a proved obstruction, a phase transition, or order-one coupling).
+
+| Rung | Statement | Status | Row | Gate |
+|---|---|---|---|---|
+| CT1 | Design: the certificate at one coupling (finite loop set, exact arithmetic, tail bound) and the Lipschitz-in-coupling bound that covers an interval; volume uniformity via a finite-size criterion | in progress | 1749 | written spec, checked |
+| CT2 | First step: one interval above 19/200 (or above 23/250) certified exactly | in progress | 1749 | exact certificate |
+| CT3 | The march: grid refined where the margin shrinks; record the margin curve and where it closes | open | | exact certificates, Lean-checkable |
+| CT4 | Scale chopping (the other axis): finitely many order-one renormalisation steps as certified computations, joined to Balaban's weak-coupling steps (ladders CARRY, LANGEVIN LV4-LV5) | open | | |

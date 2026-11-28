@@ -10,8 +10,8 @@ Target (row 1709, library/gap-largen-build-astra62.md): for lambda = g^2 N in [1
 | LV3 | Certified search for Q | format designed; base certificate at lambda > 96 (Q = E, 60 squares per site) verified exactly (row 1732, unchecked) | 1732 | Lean kernel |
 | LV4 | Blocked form | DESIGNED and CHECKED: Theorem B HOLDS AFTER CORRECTION on compatible tori (check 1745); higher-harmonic identification FAILS | 1741 | done |
 | LV5 | Fluctuation gap for the block-conditioned law, uniform in the background | not closed (row 1746): sup form PROVED only for 256/(3 lambda)+2aL<1 (Proposition S); refuted for frozen-exterior blocks at weak coupling (row 1753; every even N, Lemma EMB; no outer staples for even N>=2n, Theorem RING-N). Replaced by LV5a-LV5e | 1746 | check 1759 |
-| LV5a | Theorem B': floor form of Theorem B with good sets (Lemmas T', D, G'); planar corollary | PROVED conditional, author only | 1746 | check 1759 |
-| LV5b | (FG-typ): gap at backgrounds passing finitely many tests, lambda in [1,2], stiff kernel; same kind as (PS) with a source (PS8w) | open; the crux | | after LV5c |
+| LV5a | Theorem B': floor form of Theorem B with good sets (Lemmas T', D, G'); planar corollary | PROVED conditional; check 1759 HOLDS | 1746 | checked 1759 |
+| LV5b | (FG-typ): gap at backgrounds passing finitely many tests, lambda in [1,2], stiff kernel; same kind as (PS) with a source (PS8w) | open; the crux. Check 1759: 'no plaquette is small' FAILS as an inference, so a small-field route at typical configurations is not ruled out | 1764 (Neon) | cross-provider check |
 | LV5c | Two-cut threshold of the centre-frustrated ring (2D heat-kernel twin), filling-number variance, gap probability | ESTIMATED (row 1746: line criterion; floats put the threshold near lambda 1); proof queued | 1761 | proof, then the 4D number |
 | LV5d | (FG-rar): bad backgrounds have probability <= n_c e^(-kappa N) | open; tools (H3) of row 1741 | | after LV5b |
 | LV5e | Fixed-N form: bad regions integrated, not frozen (Lemma GRIF; Balaban's large-field step) | not written | | after LV5b |

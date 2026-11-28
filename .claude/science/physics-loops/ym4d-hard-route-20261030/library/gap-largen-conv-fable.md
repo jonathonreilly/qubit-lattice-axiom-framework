@@ -17,6 +17,8 @@ Research-stage working state. Nothing here grants status.
 
 Sections are appended one step at a time.
 
+Status 2026-11-28T20:50Z (date -u): all six steps are written (sections 1 to 6, Ladder update, RESULT). Short form: the per-pair form of (CONV) is false (section 3); the true conversion is a duality identity (section 4), proved at linear order from Theorem R and, for hard boundary conditions, reduced to one open hypothesis of Theorem R type, (R-cut); the entropy route gives less (section 5). The verdict table is in section 6.1.
+
 ## 1. Repo search and sources (step 1, written 2026-11-28T20:43Z, date -u)
 
 Read in full: the brief (row 1736); `library/ladders/README.md`, `THM-T.md`; row 1730 (`library/gap-largen-t1c-fable.md`, all); row 1724 (`library/gap-largen-t1-fable.md`), section 2 and section 6 (setting, (AP), Theorem R). Read as context: ladders LANGEVIN, CONT, LD, PS, LOCAL; rows 691, 845, 852, 1118, 1120 (their FINISH text).
@@ -42,6 +44,8 @@ Setting of row 1724. Links carry U_e in SU(N). tr = (1/N) Tr. A sequence s is a 
   TV_B(mu, mu') <= C_N' Psi,   Psi = sup over sequences s with at most L letters of |rho(x_s)| / w(s).
 
 Here L < N (row 1724: L of order N^(2/3); row 1730: N^(2/(1+q))). TV_B is the total variation distance of the two laws of the block B.
+
+Single-link test (PROVED, one line). Let the link e have an end site x at which every link is integrated. The gauge transformation at x keeps the Wilson law with any exterior, and it acts on U_e by a left or right multiplication. So the law of U_e is Haar measure for every exterior. "The law of a link" is therefore an empty case of (CONV-N). The block must hold several links, or gauge-invariant variables. The same holds for U(N) and U(1).
 
 Two readings are possible. They are different statements.
 - **Per pair.** The hypothesis is the number Psi of the given pair (mu, mu').
@@ -106,7 +110,7 @@ Let mu_0 be a probability law, h a bounded real function, mu_t = e^(t h) mu_0 / 
 (iii) The bound is exact at first order: TV_F(mu_0, mu_d) = (d/2) || E_0[h | F] - E_0[h] ||_{L1(mu_0)} + O(d^2 sup|h|^2).
 The same holds when the action S_t is any C^1 path and h is replaced by (d/dt) S_t at each t.
 
-Proof. (i): differentiate E_0[g e^(th)]/E_0[e^(th)], then condition on F. (ii): integrate (i) and use sup_{|g|<=1} E[g k] = ||k||_1 for F-measurable k. (iii): the second derivative of mu_t(g) is bounded by 4 sup|h|^2 for |g| <= 1. QED.
+Proof. (i): differentiate E_0[g e^(th)]/E_0[e^(th)], then condition on F. (ii): integrate (i) and use sup_{|g|<=1} E[g k] = ||k||_1 for F-measurable k. (iii): the second derivative of mu_t(g) is the third joint cumulant E_t[(g - E_t g)(h - E_t h)^2], at most 8 sup|h|^2 in modulus for |g| <= 1; so the remainder is at most 2 d^2 sup|h|^2. QED.
 
 So the speed of the block law, in total variation, is exactly the L1 size of the best prediction of the perturbing energy from the block. No relative entropy and no convexity is needed.
 
@@ -166,3 +170,129 @@ Row 1730 section 5.2 took C_N' as a constant and a scale R_0 that does not depen
 - Lemma D, Theorem F: no group is read. They hold for U(N) and for U(1) (N = 1: h = beta sum_{p in C} cos theta_p). In a Coulomb phase the covariance of a plaquette with a far bounded function decays by a power law at best, (R-cut) fails with an exponential eps, and nothing is concluded. PASS: the conversion claims nothing for the twins.
 - Theorem L: it inherits Theorem R, which holds for U(N) under the U(N) form of (PS-Lip) (row 1724 section 9). By row 1730 Proposition F2 that hypothesis fails where U(N) has a photon. PASS.
 - So the rung (CONV-N) does not read SU(N). All reading of the group is in (PS-Lip), (PS-cut), (RESP-Q) and (VORT).
+
+### 4.6 Kill test of (R-cut) in the chain twin. PROVED identity; it does not kill
+
+Chain twin: U_0 = B fixed, U_j = U_{j-1} V_j, the V_j independent with the class density K_beta, except the wall V_{k+1} with density K_{t beta}. The block is U_n, n > k + 1. Put Q = the density of V_{k+2} ... V_n (the convolution of n - k - 1 copies of K_beta). Then for every g with |g| <= 1 and every t:
+
+  |Cov_t( g(U_n), tr V_{k+1} )| <= 2 TV(Q, Haar) E_t| tr V_{k+1} - E_t tr V_{k+1} |.
+
+Proof. Given A = B V_1 ... V_k and V = V_{k+1}, the conditional mean of g(U_n) is G(AV) with G(x) = int g(x w) Q(w) dw, and |G(x) - int g dHaar| <= ||Q - 1||_1 = 2 TV(Q, Haar). V is independent of A. QED.
+
+Reading.
+- In the twin, (R-cut) is the mixing of the bulk kernel in total variation, times the standard deviation of the wall plaquette. The wall strength t enters only through that standard deviation. ARGUED: it is of order 1/N for every t, also at a Gross-Witten point, because N^2 Var(Re tr V) is the derivative of the mean plaquette in the coupling.
+- So the twin does not refute (R-cut), and the wall transition of risk 6.2.1 does not hurt (R-cut) itself in the twin. It can still hurt the supplier (PS-cut).
+- Consistency: Theorem F then gives TV(law of U_n, Haar) <= C N beta TV(Q, Haar). The truth is TV(law of U_n, Haar) <= TV(Q, Haar) (the law of U_n is a convolution with Q). So Theorem F is true in the twin and loses the factor N of risk 6.2.3.
+- In the twin (R-cut) is circular (it is the bulk total variation). In four dimensions it is not: the supplier is a response equation.
+
+## 5. Step 4: the guessed route (relative entropy, convexity). NEW, PROVED where marked
+
+### 5.1 Lemma E (entropy identity). PROVED
+
+mu_t = e^(t h) mu_0/Z_t as in Lemma D. For a sub-sigma-algebra F put Phi_t = log E_0[ e^(t h) | F ]. Then the density of mu_t restricted to F, with respect to mu_0 restricted to F, is e^(Phi_t)/Z_t, and
+
+  (d/dt) Phi_t = E_t[h | F],    (d/dt)^2 Phi_t = Var_t(h | F) >= 0,
+
+  J_F(mu_0, mu_1) := H(mu_1|F ; mu_0|F) + H(mu_0|F ; mu_1|F) = (mu_1 - mu_0)(Phi_1) = int_0^1 (mu_1 - mu_0)( E_t[h | F] ) dt.
+
+With Pinsker's inequality (CITED, standard: TV^2 <= H/2): TV_F(mu_0, mu_1)^2 <= J_F/4.
+
+Proof. E_t[k | F] = E_0[k e^(th) | F]/E_0[e^(th) | F] gives the two derivatives. The logarithm of the density ratio is Phi_1 - log Z_1, and the constant drops in mu_1 - mu_0. QED.
+
+Phi_1 is the convex function of the guessed route: it is the conditional pressure of the change, given the block. Its convexity in t is automatic. It is not used below, and strict convexity is not what is missing.
+
+### 5.2 Corollary E1 (the exact core of the guess: the whole law). PROVED
+
+For F = everything, J = (mu_1 - mu_0)(h). With h = N^2 Re sum_s j_s x_s and rho = mu_1 - mu_0:
+
+  TV(mu_0, mu_1) <= (N/2) ( sum_s |j_s| |rho(x_s)| )^(1/2).
+
+So "relative entropy = N^2 times a pairing of sources with short-loop responses" is exact for two laws of one exponential family in short loops, and it gives TV <= C N (response)^(1/2) with no convexity hypothesis. But the loops are the loops of the change itself, at the place of the change. The identity has no decay in it. The guess of row 1730 is this identity, moved without proof to the law of a far block. Proposition K1 shows that the move fails for general pairs.
+
+### 5.3 Proposition C (for a block, entropy alone gives less than Lemma D). PROVED
+
+From Lemma E and Pinsker alone: TV_F(mu_0, mu_1) <= (1/2) sup_t inf_c || E_t[h | F] - c ||_infinity.
+
+Proof. For F-measurable k, |(mu_1 - mu_0)(k)| <= 2 TV_F inf_c ||k - c||_infinity. So TV_F^2 <= J_F/4 <= (1/2) TV_F sup_t inf_c || E_t[h | F] - c ||_infinity. QED.
+
+This is Lemma D (ii) with the supremum norm in place of the L1(mu_t) norm. A supremum over block configurations is a worst-case statement and is false for unpinned configurations. So the entropy route helps only with one more input: an expansion of Phi_1.
+
+### 5.4 Proposition E2 (the entropy route with a regular free energy). PROVED as an implication; the hypothesis is OPEN
+
+**(FE-REG)(c, r_0).** For the block B and the pair (mu_0, mu_1): Phi_1 = N^2 Re sum_s c_s x_s + r, where s runs over sequences inside B with at most L letters and loops in P_K, ||c|| := sum_s |c_s| w_0(s) is finite, and |(mu_1 - mu_0)(r)| <= r_0.
+
+If (FE-REG) holds, and Theorem R holds for rho = mu_1 - mu_0 (both laws pinned, tau = 2, V the place of the change, R the distance from V to B), then
+
+  TV_B(mu_0, mu_1) <= (N/2) ( 2 kappa C_A ||c|| max(e^(-mR), a^(-L/2)) + r_0/N^2 )^(1/2).
+
+Proof. Lemma E, then |rho(x_s)| <= 2 kappa C_A w_0(s) max(...) for the s of the expansion. QED.
+
+Good point: the loops s are in the block, far from the change, where both laws are homogeneous. Theorem R is used as stated (first case), for the two laws at t = 0 and t = 1 only. No law on the path is needed, and no row at the change.
+Bad point: (FE-REG) is a statement at finite N about a logarithm of size N^2, with an error r_0 that must be small against 1. That is a relative precision N^-2 for the conditional pressure as a function of the block configuration. It needs the corrections of order N^0 to a free energy, with their dependence on long loops. I know no proof at any beta, and no twin where I can compute it in closed form. Proposition K1 shows that it is not automatic: there Phi = log(1 + f), all c_s = 0, and r_0 = J = log 2.
+
+So the guessed route does not climb the rung. It moves the rung to (FE-REG), which is harder than (PS-cut) of section 4.3: (PS-cut) is a statement about one deterministic operator at N = infinity, of the kind that ladders PS and CONT already attack.
+
+### 5.5 A third route that fails: transport. PROVED lemma, ARGUED obstruction
+
+Lemma T (PROVED). Let omega, omega' be two configurations outside Lambda_in, and d(u, u') = N^(-1/2) ||u - u'||_HS. Put D = sum over p in C and over the links e of p outside Lambda_in of d(omega_e, omega'_e). Then TV( pi_in(. | omega), pi_in(. | omega') ) <= (N^2 beta/2) D.
+Proof. The logarithm of the density ratio is Delta - const, Delta = N beta sum_{p in C} Re [ Tr U_p(U, omega) - Tr U_p(U, omega') ]. Change one outside link at a time: |Tr(A (u - u'))| <= ||A||_HS ||u - u'||_HS = N d(u, u') for unitary A. So |Delta| <= N^2 beta D. Lemma E with F = everything: J = (pi_omega - pi_omega')(Delta) <= 2 TV N^2 beta D. Pinsker: TV^2 <= J/4. QED.
+
+So the kernel from the outside to the inside is Lipschitz with constant N^2 beta/2 for the normalised Hilbert-Schmidt distance. A coupling of the two outside laws with mean distance far below N^-2 would give the total variation bound. ARGUED: short-loop data cannot give such a coupling. Moments up to degree L fix a spectral measure to a precision of order 1/L at best, and the pair of Proposition K1 has equal moments to degree L while its typical points differ, in normalised distance, by about 1/(M N^(1/2)), which is far above N^-2. I stopped this route here.
+
+## 6. Step 5: verdict, risks, what is left
+
+### 6.1 Verdict table
+
+| Item | Statement | Status |
+|---|---|---|
+| (CONV-N), per pair | TV_B <= C_N' Psi with Psi the short-loop responses of the given pair | FALSE. Proposition K1 (pinned pair on SU(N), all responses to degree L < N are zero, TV = 1/2); Proposition K2 (Gibbs pair in the chain twin, zero responses, TV > 0). PROVED |
+| First step of the guessed route | The relative entropy of two block laws is N^2 times a difference of a rate function in loop variables | FALSE in general (K1: it is log 2). TRUE for the whole law of one exponential family in short loops (Corollary E1, PROVED), at the place of the change, with no decay |
+| Guessed route for a far block | Pinsker plus a convex rate function | Gives less than Lemma D unless (FE-REG) holds (Proposition C, PROVED). With (FE-REG): TV <= C N (rate)^(1/2) (Proposition E2, PROVED as an implication). (FE-REG) is OPEN and harder than (PS-cut) |
+| Lemma D | The speed of a block law in total variation is (1/2) || E_t[h given block] - E_t[h] ||_1, h = N^2 times the short loops of the change | PROVED, exact |
+| Theorem L | (CONV-N) at linear order from Theorem R, C_N' = kappa C_A N^2, any block, any bounded test function | PROVED as an implication from the hypotheses of Theorem R |
+| Theorem F | (CONV-N) per class for hard boundary conditions, C_N' = N^2 beta \|C\| c_0, from (R-cut) | PROVED as an implication |
+| (R-cut) | The response of a wall plaquette to a bounded insertion, under the laws with a weakened wall | OPEN. Follows from Theorem R' given (PS-cut) and pinning along the path (ARGUED: same proof as Theorem R) |
+| (PS-cut) | (PS-Lip) for the coupling fields with a wall of strength t beta, uniform in t in [0, 1] | OPEN. Row-sum regime: ARGUED true. Weak side: doubtful, see 6.2 |
+| Transport route | Lipschitz kernel plus a coupling of the outside laws | Lemma T PROVED; the route needs transport precision below N^-2, which short loops do not give (ARGUED). Stopped |
+
+### 6.2 Risks
+
+1. **The wall crosses from strong to weak.** At t = 0 the wall plaquettes are free; at t = 1 they have the bulk coupling. On the weak side of the bulk, the law of a wall plaquette goes from an ungapped spectrum to a gapped one as t grows. The one-plaquette model has a third-order transition at such a point (Gross and Witten; CITED from memory, UNVERIFIED), and rows 1716 and 1722 report that linear planar stability fails in the weak phase of the twin in the bounded class. So a (PS-cut) that is uniform in t is doubtful on the weak side. The repair, if needed, is Path 1 (Dirichlet rows at a hard boundary, no wall), or a wall that is weakened only to a coupling t_0 beta inside the weak phase together with a separate proof that a wall at t_0 decouples. Neither is built.
+2. **The linear hypothesis itself.** (PS-Lip) is not proved at any order-one beta, and rows 1722 and 1730 replace it on the weak side by (PS') with a centre row, (RESP-Q) and (VORT). This rung uses Theorem R as a black box with two properties: the bound is uniform in a bounded second insertion (tau = 2 sup|g|), and the proof allows a coupling field. Any corrected Theorem R with these two properties gives Theorems L and F with the same proofs. Check 1729's corrections to row 1724 do not touch these two properties as far as the quoted text shows; I did not read check 1729.
+3. **A factor N is lost.** The true speed in the chain twin is of order N times the rate (ARGUED: a plaquette has standard deviation of order 1/N, and (AP) with tau = 2 sup|g| does not see it). Theorem F has N^2. This is harmless for the consumer.
+4. **All boundary conditions.** Theorem F is for the exteriors for which (R-cut) holds, that is pinned ones. The criterion of row 691 needs every exterior and a count of disagreeing links, not a block total variation (row 691 Proposition H). That is rung T3 / (ALL-BC). Theorem F helps there in one way: it compares each good exterior with the fixed law mu_in, so no pair of exteriors and no single changed link is needed.
+
+### 6.3 The weakest replacement that I can state
+
+**(CONV-N*), per class, path form.** For the Wilson law on a region Lambda with a pinned exterior, and the wall path of section 4.3 at distance R from a block B: sup over t, over wall plaquettes p and over bounded g on B of |Cov_{mu_t}(g, tr U_p)| / sup|g| is at most c_0 max(e^(-mR), phi_N), with phi_N R_0^3 N^2 small.
+
+It gives TV on the block at most N^2 beta |C| c_0 max(e^(-mR), phi_N) (Theorem F). With (ALL-BC) and a one-scale criterion it gives a gap of order m/log N at fixed large N (section 4.4, ARGUED).
+
+Is it equivalent to the target? No, as far as I can show. It is a one-scale statement with a floor, about covariances of one plaquette. It does not contain floor-free clustering. It is stronger than the total variation bound at t = 1 (it is the Lipschitz form along the path, Lemma D (iii)). It is of the same type as the output of rung T1.
+
+### 6.4 What reads SU(N)
+
+Nothing in sections 4 and 5. Lemma K0 (b) reads SU(N) (centre invariance and L < N) only to build the counterexample. The conversion is the same for U(N) and U(1); it concludes nothing there because its hypothesis fails where a photon is present (section 4.5). This is the right behaviour for a conversion lemma under the README twin rule: it must not manufacture a gap, and it does not.
+
+### 6.5 Not done
+
+- No computation was run (no numeric job, no exact script). Lemma K0 and Propositions K1, K2 are proved by hand.
+- Theorem R' was not rewritten line by line. I checked that (SD') is linear in the plaquette terms and that each constant of Proposition B and of the proof of Theorem R uses only an upper bound on the coupling.
+- (FE-REG) was not tested in any twin.
+- Path 1 (Dirichlet rows) was not attempted.
+- Check 1729 and check 1733 were not read.
+
+## Ladder update
+
+| Rung | Change |
+|---|---|
+| CONV | SPLIT and REROUTED. Renamed (CONV-N) here, because (CONV) is the name of another statement in rows 1115 to 1120. **Per-pair form: REFUTED**, kept with its counterexamples (Proposition K1: Haar measure on SU(N) conditioned on \|Tr V^(N+L)\|^2 above its median has every moment of degree at most L equal to the Haar moment, TV = 1/2, relative entropy log 2; Proposition K2: a Gibbs pair in the chain twin with zero short responses and positive TV). **Guessed route: its first step is false in general**; it is exact only for the whole law of one exponential family (Corollary E1); for a far block it needs (FE-REG), open and harder. **Linear order: PROVED** as an implication from Theorem R with C_N' = kappa C_A N^2 (Lemma D, Theorem L). **Hard boundary conditions: PROVED as an implication** from (R-cut) with C_N' = N^2 beta \|C\| c_0 (Theorem F). All by the author only; needs the cross-provider check |
+| CONV-a (new) | (PS-cut): (PS-Lip), or the linear hypothesis that replaces it, for coupling fields with a wall of strength t beta, uniform in t in [0, 1]; with pinning along the path. Then Theorem R' gives (R-cut). OPEN. First test: the wall in the one-plaquette twin and in the row-sum regime of rows 1720 and 1726; on the weak side the wall crosses a Gross-Witten type point (risk 6.2.1) |
+| CONV-b (new, alternative to CONV-a) | Dirichlet rows: the response of the plaquettes at one moved exterior link (Path 1 of section 4.3). OPEN, not attempted |
+| CONV-c (new, alternative, not recommended) | (FE-REG): the conditional pressure of the change given the block is N^2 times a summable series in short loops of the block, up to an error small against 1. OPEN |
+| T1 | New demand on Theorem R, for every corrected form: (i) the bound must stay uniform in a bounded second insertion; (ii) the proof must allow a coupling field beta(p) <= beta. Both hold for the text of row 1724 (ARGUED for (ii)) |
+| T3 / (ALL-BC) | Theorem F compares each pinned exterior with one fixed law (the free-boundary law inside the wall). So T3 needs only: rare unpinned exteriors, and the step from block total variation to the hypothesis (W) of row 691 |
+| T5, consumer arithmetic | With C_N' of order N^2 R_0^3 the scale is R_0 of order (8/m) log N and the gap from a one-scale criterion is of order m/log N: positive at fixed large N, not uniform in N |
+| T2 | Unchanged. Still not needed if CONV-a holds with the floor of row 1730 Proposition M2 |
+
+RESULT: (CONV-N) as written (TV bounded by the short-loop responses of the given pair) is FALSE: PROVED counterexamples K1 (pinned pair on SU(N), zero responses to degree L < N, TV = 1/2, relative entropy log 2) and K2 (Gibbs pair in the chain twin); the guessed route's first step fails with it, and for a far block the entropy route needs (FE-REG) (open, harder). PROVED replacement, per class and by duality: the total-variation speed of a block law equals (1/2) times the L1 norm of the conditional mean of N^2 times the perturbing plaquettes (Lemma D); so (CONV-N) holds at linear order from Theorem R with C_N' = kappa C_A N^2 (Theorem L), and for hard boundary conditions with C_N' = N^2 beta |C| c_0 given (R-cut) (Theorem F). It reads no group; the U(N) and U(1) twins pass. OPEN: (PS-cut) (planar stability with a weakened wall, uniform in the wall strength; doubtful on the weak side) or Dirichlet rows, pinning along the path, (ALL-BC); no computation run; all statements author-only, unchecked.

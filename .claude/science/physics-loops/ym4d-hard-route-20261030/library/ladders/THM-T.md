@@ -4,7 +4,7 @@ Check 1715 found the architecture of Theorem T incomplete. These are the missing
 
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
-| T1 | A response equation on good regions: for the change caused by a boundary condition or a second insertion, a source localised at the perturbation and errors bounded by a small multiple of the response, on regions with holes and fixed exteriors | built WITH a floor exp(-c N^(2/3)) (unchecked): exact centred response equation, errors small on sequences of <= N^(2/3) letters | 1724 | proof, checked |
+| T1 | A response equation on good regions: for the change caused by a boundary condition or a second insertion, a source localised at the perturbation and errors bounded by a small multiple of the response, on regions with holes and fixed exteriors | built WITH a floor exp(-c N^(2/3)); check 1729: error bounds and conditional floor HOLD, identity and local response HOLD AFTER CORRECTION, printed sourced coefficient, centre defect and planar-class substitution FAIL | 1724 | proof, checked |
 | T2 | Control of long words under pinning finitely many short traces | T2-N bounded, not uniform: floor exp(-c N^(2/(1+q))); not needed for a gap if CONV holds | 1730 | |
 | T1-C | The centre row of the response equation (Z-lin) | REFUTED in the one-plaquette twin (row 1730, unchecked); rerouted to VORT and RESP-Q | 1730 | check 1733 |
 | VORT | Plaquette winding suppression: P(n_p != 0) <= C exp(-c_v beta), uniform in N >= 3, region and boundary; sharper: no eigenvalue of U_p within gamma of -1 | PROVED in part (row 1734, unchecked): fixed N, P(n_p != 0) <= (1+4 sqrt3 N)^(8N^2) e^(-4 beta); uniform N reduces to CORE (tilt below pi), open; as written was empty | 1734 | check 1742 |

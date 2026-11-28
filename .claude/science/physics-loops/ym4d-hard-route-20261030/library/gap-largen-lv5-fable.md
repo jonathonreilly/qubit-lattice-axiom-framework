@@ -103,7 +103,7 @@ Status of step 3 (22:26Z, date -u): done. Not yet done: the kill test for $\mu_V
 
 ## 4. Kill tests for the sup form
 
-Verdict of this section, first: **the sup form of (B1) is not refuted here for the law $\mu_V$ of Theorem B at $\lambda\in[1,2]$.** It is refuted for the frozen-exterior block of row 1753, now at every even rank (Lemma EMB), in a weak-coupling range only. For $\mu_V$ three PROVED implications say what the sup form is equivalent to and what it forces (Lemmas GRIF and ORB, Proposition N). None of them is closed into a counterexample.
+Verdict of this section, first: **the sup form of (B1) is not refuted here for the law $\mu_V$ of Theorem B at $\lambda\in[1,2]$.** It is refuted for frozen-exterior blocks in a weak-coupling range only: the tuned well of row 1753 at every even rank (Lemma EMB, 4.1), and, with no tuning and no outer staples, several wells of the centre-frustrated ring for even $N\ge2n$ (Theorem RING-N, 4.5). For $\mu_V$ four PROVED implications say what the sup form is equivalent to and what it forces (Lemmas GRIF, ORB and MC, Proposition N). None of them is closed into a counterexample. The mechanism of 4.5 (a two-cut spectrum with a fluctuating filling number, speed $N$) is the large-$N$ form of the bad backgrounds; it is ARGUED to act in $\mu_V$ at weak coupling and GUESSED not to act at $\lambda\in[1,2]$ with $L=2$.
 
 ### 4.1 Lemma EMB: the second well of row 1753 exists at every even rank
 
@@ -144,7 +144,7 @@ Odd $N$: not treated. U(1) twin: row 1753 has two wells with no outer staples (b
 
 ### 4.2 Why the well of row 1753 does not pass to $\mu_V$
 
-**ARGUED (a limit of what is proved, not a no-go).** Theorem WELL needs outer staples $f_l$ with $|f_l|\le0.33\,b$ on the eight boundary links, where five outer staples of size $b$ meet. So the exterior plaquettes are far from their maximum, at an action cost of order $b$ each. In the block of row 1753 the exterior is frozen. In $\mu_V$ the exterior fine links are integrated and only the coarse lines are held, softly. In the classical regime the exterior relaxes and the tuned staples are lost. With no outer staples on the boundary links, Theorem RING of row 1753 gives one well for SU(2). So row 1753 gives no second well of $\mu_V$. A second well of $\mu_V$ must be made by the coarse field alone, on the whole fine torus. None is known. None was searched for here: the smallest torus ($L=2$, $M=4$) has 1024 links.
+**ARGUED (a limit of what is proved, not a no-go).** Theorem WELL needs outer staples $f_l$ with $|f_l|\le0.33\,b$ on the eight boundary links, where five outer staples of size $b$ meet. So the exterior plaquettes are far from their maximum, at an action cost of order $b$ each. In the block of row 1753 the exterior is frozen. In $\mu_V$ the exterior fine links are integrated and only the coarse lines are held, softly. In the classical regime the exterior relaxes and the tuned staples are lost. With no outer staples on the boundary links, Theorem RING of row 1753 gives one well for SU(2). So row 1753 gives no second well of $\mu_V$. A second well of $\mu_V$ must be made by the coarse field alone, on the whole fine torus. No exact one is known, and none was searched for here: the smallest torus ($L=2$, $M=4$) has 1024 links. Section 4.5 gives a mechanism that needs no tuned exterior at rank above two.
 
 ### 4.3 Lemma GRIF: in large volume, "almost every background" is the sup form over local patterns
 
@@ -168,7 +168,7 @@ The same holds with the trace-free Hermitian part.
 
 **Reading.** $\mathbb E|K_0(\bar O)|^2\ge m>0$ uniformly in $n$ is long-range order of the colour direction of small loops, with no parallel transport between the sites: the coarse field $V$ is the transport. If it holds at one central background, then $\gamma(V)\le j^2/(nm)$ and the sup form fails as $M'\to\infty$, at every $N$. So: **the sup form forces $\mathbb E|K_0(\bar O)|^2\le j^2/(n\gamma_f)$ at every central background.**
 
-**ARGUED — where order is expected.** At $V=1$ and finite $a$ the transport along a coarse link is $W_c$ with $\operatorname{Re}\tau(W_c)<1$ (section 6), and the correlation of two colour directions decays with the number of coarse links between them. No order is expected. At a centre-frustrated $V$ in the classical regime the minimiser carries its flux in one colour direction $n$ (Theorem RING (iii) of row 1753 for the ring), the direction is a global zero mode, and a change of $n$ between neighbouring blocks costs kernel energy of order $aN$. In four dimensions a continuous symmetry breaks at low temperature. So order is expected there for stiff $a$ and small $\lambda$. It is not proved, and at $\lambda\in[1,2]$, large $N$, I have no argument for either answer.
+**ARGUED — where order is expected.** At $V=1$ and finite $a$ the transport along a coarse link is $W_c$, which is not pinned to $V_c$ (on average over backgrounds $\mathbb E\operatorname{Re}\tau(V_c^*W_c)\le2a'/(1+2a')<1$, Lemma R2 of section 6), and the correlation of two colour directions decays with the number of coarse links between them. No order is expected. At a centre-frustrated $V$ in the classical regime the minimiser carries its flux in one colour direction $n$ (Theorem RING (iii) of row 1753 for the ring), the direction is a global zero mode, and a change of $n$ between neighbouring blocks costs kernel energy of order $aN$. In four dimensions a continuous symmetry breaks at low temperature. So order is expected there for stiff $a$ and small $\lambda$. It is not proved, and at $\lambda\in[1,2]$, large $N$, I have no argument for either answer.
 
 Twins. U(1): the adjoint action is trivial and (O1) is empty; the U(1) twin has two wells instead (row 1753, section 6). SU(2): (O1) holds with $N=2$; $K_0$ of a loop is the vector part of its quaternion.
 
@@ -291,3 +291,124 @@ For $\mu_V$ the mechanism needs no tuned exterior (each colour sits in a U(1) we
 
 Status of step 4b: done (time on the next line).
 - Step 4b closed at 22:37Z (date -u).
+- Float guide for Theorem RING-N (i) (proves nothing; numpy, under the numeric lock, memory 69% free; script `/tmp/lv5-fable-1746/ringn_float.py`, seed 1): random ascent on $\{R_n\cdots R_1=-1\}$, four starts each. $(N,n)=(2,4)$: values 5.6567 to 5.6568, bound 5.65685. $(4,4)$: 11.295 to 11.300, bound 11.3137. $(8,4)$: 21.71 to 22.06, bound 22.627 (ascent not converged). $(4,3)$: 5.993 to 5.995, bound 6. No value above the bound. The ascent always ended in the sector $k=N/2$; it did not sample the sectors $k=0,8$ of $N=8$.
+
+## 6. What Bałaban's method and the Sussman-Alpoge account do with large fields, and the large-$N$ count
+
+### 6.1 The method at small coupling (CITED)
+
+Sources as indexed here; I did not open the source lines in this session. Bałaban, CMP 95 to 122 (1984 to 1989), through library/lit-balaban.md and library/lit-large-field.md. Sussman and Alpoge (text written with Claude and Codex), outline `YM4_sketch_500.tex` at commit 31a47c543775, through library/sa-index/chunk-08.md and chunk-16.md. Line numbers are those of the outline as the index gives them. All statuses are the index's ("sketched", "assumed", "proved in detail"); none is checked by me.
+
+1. **No estimate is uniform in the background.** The fluctuation analysis is made only on regular backgrounds: the background theorem (outline 9660, "(U)") and the propagator bounds (outline (1c), 10107 ff.; Bałaban CMP 99, 389-434, Theorems 3.1 and 3.3 as cited in lit-balaban) hold for $\varepsilon_1$-regular data. Its core is a gap of the constrained quadratic form on small fields (outline 8396 to 9582: "a gap for the classical flat fluctuation precision"; CF9, 8521 to 8548: curvature averaging is a contraction in dimension four, proved in detail).
+2. **Large fields are found by tests on the configuration itself**, at each scale (outline (2a), 17315 to 17346: step tests, boxing, regions; a test also fails when its object is undefined).
+3. **Each failed test pays a small factor from the positive action of that configuration** (outline Lemma 2.5, 17676 to 17682, sketched; the energy of averages, 17684 to 17691, sketched; "no integration is undone", 17693, citing Bałaban CMP 122, p. 383). The factor is $e^{-p_0(g)}$ with $p_0$ a power of $\log g^{-2}$, taken from $e^{-c\varepsilon^2/g^2}$.
+4. **Bounds at a fixed exterior do not multiply; pointwise majorants do** (outline 17808 to 17822: "fixed-exterior integral bounds cannot be multiplied, but component-local pointwise majorants yield a whole-label estimate"). This is the same point as Lemma GRIF and item 2 of 5.4: a frozen exterior is the wrong object.
+5. **Large-field regions are integrated, not conditioned on** (outline (2b), 17497 ff.; the R operation of Bałaban CMP 122, 175-202 and 355-392, not readable here per lit-large-field).
+6. **The block average** is a mean over all contours of a block (outline 7931 ff., 8465 ff.: plain and straight averaging over the $n^4$ sites of a centred block). Row 1741 uses one straight path per coarse link. So only a fraction $L^{-3}$ of the fine links feels the kernel. ARGUED: in the Gaussian picture at $U=1$ the form $\frac4\lambda|dv|^2+2a\sum_c|\sum_{e\in c}v_e|^2$ still has a positive lower bound on fields transverse to the fine gauge directions, of order $\min(a/L^2,\ \lambda^{-1}L^{-3})$ instead of Bałaban's $L^{-2}$ (a smooth mode can avoid the lines at a curl cost of order $L$ per coarse link). Not computed exactly.
+
+So the architecture that the lead's note asks for (large-field regions as a separate polymer gas) is Bałaban's, and Theorem B in its sup form is not what his method proves at any coupling.
+
+### 6.2 The same split at large $N$: where it exists and where it does not
+
+**PROVED — the small factor at large $N$.** If $\|1-U_p\|_{op}\ge\varepsilon$, then $N-\operatorname{Re}\operatorname{Tr}U_p\ge\varepsilon^2/2$, so the Wilson weight of that plaquette is at most $e^{-N\varepsilon^2/\lambda}$ times its maximum. (One eigenvalue $e^{i\theta}$ has $|1-e^{i\theta}|\ge\varepsilon$, and $1-\cos\theta=|1-e^{i\theta}|^2/2$.) With $g^2=\lambda/N$ this is Bałaban's $e^{-\varepsilon^2/g^2}$. The cost of a rank-$r$ large field is $e^{-Nr\varepsilon^2/\lambda}$: speed $N$, as in 4.5.
+
+**PROVED — Lemma R (no plaquette is small at order-one $\lambda$).** For the Wilson law on a torus of side $M\ge3$, every $N\ge2$ and $\lambda>0$, with $\lambda'=\lambda(1-N^{-2})$ and $w=\mathbb E\operatorname{Re}\tau(U_p)$:
+
+$$w\le\frac{12}{\lambda'}(1-w^2),\qquad\text{hence}\qquad\mathbb E\,\tau(|1-U_p|^2)=2(1-w)\ \ge\ \frac{2\lambda'}{24+\lambda'} . \tag{R1}$$
+
+*Proof.* Fix a link $e$ and write $f=\sum_{p\ni e}\operatorname{Re}\operatorname{Tr}U_p=\operatorname{Re}\operatorname{Tr}(U_e\Sigma)$, $\Sigma$ the sum of the six staples. For the basis $(X_a)$ of the link metric, $\sum_aX_a^2=-(1-N^{-2})$, so $\sum_aD_{e,X_a}^2f=-(1-N^{-2})f$. Integration by parts in $U_e$ gives $\mathbb E\sum_aD_{e,X_a}^2f=-\mathbb E\sum_a(D_{e,X_a}f)(D_{e,X_a}\Phi)$, and $D_{e,X}\Phi=\frac{2N}\lambda D_{e,X}f$. Also $\sum_a(D_{e,X_a}f)^2=|\pi(\Sigma U_e)|^2$ with $\pi$ as in row 1709. So $\sum_{p\ni e}\mathbb E\operatorname{Re}\tau(U_p)=\frac2{\lambda'}\mathbb E|\pi(\sum_{p\ni e}h_p)|^2$, where $h_p$ is the plaquette holonomy based at the end of $e$. For a unitary $h$, $|\pi(h)|^2\le\tau(1-(\operatorname{Re}h)^2)\le1-(\operatorname{Re}\tau h)^2$. So $|\pi(\sum_ph_p)|^2\le6\sum_p(1-(\operatorname{Re}\tau U_p)^2)$. All plaquettes have the same mean $w$ by the lattice symmetries, and $\mathbb E(\operatorname{Re}\tau U_p)^2\ge w^2$. This gives $6w\le\frac{72}{\lambda'}(1-w^2)$. Then $w\le\frac{24}{\lambda'}(1-w)$. $\square$
+
+Numbers: at $N=\infty$, $\mathbb E\tau|1-U_p|^2\ge0.080$ at $\lambda=1$ and $\ge0.154$ at $\lambda=2$. The weak-coupling value is $\lambda'/4$ (equipartition; ARGUED), so (R1) is within a factor about 3 for small $\lambda$. Since $\|1-U_p\|_{op}^2\ge\tau|1-U_p|^2\in[0,4]$: $\Pr\{\|1-U_p\|_{op}\le\varepsilon\}\le1-\frac14\big(\frac{2\lambda'}{24+\lambda'}-\varepsilon^2\big)$ for each plaquette.
+
+**PROVED — Lemma R2 (the block field is never close to the block average).** Under the joint law, given $U$, $V_c=W_c\xi_c$ with the $\xi_c$ independent, of density $\propto e^{aN\operatorname{Re}\operatorname{Tr}\xi}$. With $a'=a/(1-N^{-2})$,
+
+$$\mathbb E\operatorname{Re}\tau(V_c^*W_c)\le\frac{2a'}{1+2a'},\qquad\mathbb E\,\tau(|V_c-W_c|^2)\ge\frac2{1+2a'} . \tag{R2}$$
+
+*Proof.* The same integration by parts for one link with $\Phi=aN\operatorname{Re}\operatorname{Tr}\xi$ gives $(1-N^{-2})m=a\,\mathbb E|\pi(\xi)|^2\le a(1-m^2)\le2a(1-m)$ for $m=\mathbb E\operatorname{Re}\tau\xi$. $\square$ (At $N=\infty$, $a\ge1$ the exact value is $1/a$, from the Gross-Witten solution; CITED from memory. So (R2) is nearly sharp.)
+
+**ARGUED — the three regimes.**
+
+- *Small $\lambda$, stiff $a$, rank-uniform.* The fluctuation $v=\sqrt{\lambda/N}\times$(matrix with entries of order one) has operator norm of order $\sqrt\lambda$, not $\sqrt{\lambda N}$. So a small-field test $\|1-U_p\|_{op}\le\varepsilon$ with $\varepsilon=C\sqrt\lambda$ passes with probability $1-e^{-cN}$, and convexity of the constrained form needs $C\sqrt\lambda$ below a constant $\varepsilon_0(L)$. So Bałaban's split makes sense for $\lambda\le\lambda_0(L)$ with $\lambda_0$ independent of $N$, with the small factor $e^{-cN}$. There the statement to prove is: a fluctuation gap on backgrounds that pass the tests, and a factor $e^{-cN}$ per failed test. This is Bałaban's theorem in large-$N$ form. It is not written anywhere here and not attempted. By 4.5 its bad set must contain the two-cut backgrounds.
+- *$\lambda\in[1,2]$ (the ladder's window).* By Lemma R the mean square of $1-U_p$ is at least $0.08$ to $0.15$ for every plaquette, and by Lemma R2 that of $V_c-W_c$ is at least $2/(1+2a)$. No field is small. The typical configuration fails every test of the Bałaban kind with a fixed small $\varepsilon$. There is no small-field region in which convexity gives the gap. Row 1709 and row 1741 show the same from the other side: $Q=E$ fails for $\lambda\le64$.
+- *$\lambda>256/3$.* Proposition S: no split is needed.
+
+**Consequence for LV5.** In the window $[1,2]$ the missing estimate is not a large-field estimate. It is the fluctuation gap at a **typical** background. Bałaban's method treats large fields given that estimate; it does not supply it, and its own source for it (convexity at small fields) is absent in the window. The large-field part proper has a clear large-$N$ form (4.5, the factor above) and is the easier half.
+- Step 6 closed at 22:39Z (date -u).
+
+## 7. What the rung reduces to, and the attacks that failed
+
+### 7.1 The corrected rung
+
+**(FG) — fluctuation gap at typical backgrounds (open).** Fix $\lambda\in[1,2]$, $L=2$ and a kernel strength $a>0$. There are $\gamma_f>0$, $\kappa>0$ and $N_0$ such that for all $N\ge N_0$ and all $M'$,
+
+$$\mu'\{V:\ \gamma(V)<\gamma_f\}\ \le\ n_c\,e^{-\kappa N} .$$
+
+Here $\gamma(V)$ is the Poincaré constant of the law $\mu_V$ of 3.1 and $n_c=4M'^4$. The speed $N$ (not $N^2$) is forced by 4.5 and 6.2: a rank-one bad field costs only $e^{-cN}$.
+
+With (FG), Theorem B′ at $n=1$ needs one more input, (B2′) for the blocked law $\mu'$, and returns the planar statement of Corollary B′-planar. For $n>1$ it needs (B1′) at the higher levels, where the prior is the unknown blocked action.
+
+(FG) is one precise statement. It is not shown to be smaller than the target (5.4, item 3). Its two halves are of unequal weight:
+
+- **(FG-typ)**: $\gamma(V)\ge\gamma_f$ on a set $G$ given by finitely many tests on $V$ (and, in an annealed version, on $U$). This is the crux. At $N=\infty$ it is a Poincaré inequality on loop functions for the conditional master field: planar stability with a source on the coarse lines, of the same kind as (PS) of row 1708 (ladder PS; open on the weak side, row 1744).
+- **(FG-rar)**: $\mu'(G^c)\le n_ce^{-\kappa N}$. Tools on file: the half-turn bound (H3) of row 1741 (exact, speed $N$, needs no gap), and the factor of 6.2. At effective strong coupling the log-Sobolev route of check 1715 gives speed $N^2$ about the finite-volume means.
+
+### 7.2 Attacks on (FG-typ) and on the sup form, and why each stops
+
+1. **Pointwise curvature (Bakry-Émery with $Q=E$).** Proposition S. It gives the sup form, but only for $\frac{256}{3\lambda}+2aL<1$. Below $\lambda=64$ the form $Q=E$ fails for the Wilson part alone (rows 1709, 1741), and the kernel term has the wrong sign by up to $2aL$.
+2. **Small-field convexity plus rarity (Bałaban's method in large-$N$ form).** Section 6.2. The split exists for $\lambda\le\lambda_0(L)$, rank-uniform. In the window $[1,2]$ no field is small (Lemmas R and R2), so the small-field source of the gap is absent.
+3. **Limits in the kernel strength.** For $a\to0$, (FG) is the target. For a hard kernel the fluctuation law is the Wilson law with the coarse lines held; Proposition S covers it only for $\lambda>256/3$ (with $v=0$ on held links, identity (F1) of row 1741 still applies; ARGUED for the gauge-fixed form, not written out). No expansion in $a$ or $1/a$ reaches the window.
+4. **A counterexample to the sup form in the window.** Sections 4.1 to 4.5. Classical wells are below the entropy scale at $\lambda\in[1,2]$ (4.1). The well of row 1753 needs a frozen exterior (4.2). Colour order needs an unproved input (4.4). The two-cut mechanism (4.5) is rank-uniform and needs no tuning, but by the Gross-Witten estimate the arcs merge for $L=2$ at $\lambda\in[1,2]$ (GUESSED).
+
+Reductions made in this row: two (Theorem B to Theorem B′ with (FG); (FG) to (FG-typ) and (FG-rar)). Neither is a closure. By rule 4 of "How we work" I stop here and report.
+
+### 7.3 A test that can decide the window (proposed, not run)
+
+The open number of 4.5 can be computed in a solvable twin. In two dimensions the fine plaquettes are independent, and with the heat-kernel action the law of one plaquette $R_1$ of an $n$-ring, given that the product is $-1$, has the density $K_t(R)\,K_{(n-1)t}(-R^{-1})/K_{nt}(-1)$ ($K_t$ the heat kernel of $SU(N)$). Its large-$N$ eigenvalue density is one-cut or two-cut depending on $t$. Statement to decide: the critical $t_2(n)$ below which there are two cuts, for $n=4$, and its translation to the Wilson coupling. If the window $\lambda\in[1,2]$ is in the one-cut phase, the centre-frustrated backgrounds are not bad there in the sense of Lemma MC. If it is in the two-cut phase, the sup form fails in the window at speed $e^{-\kappa N}$ and the bad set of (FG) must contain them. Exact tools: the character expansion of $K_t$. This is a one-lane computation. It does not read the dimension of space-time (same caveat as row 1753, section 6).
+
+## 8. Statements of this row
+
+| # | Statement | Label | Where |
+|---|---|---|---|
+| 1 | Proposition S: sup form of (B1) for $\frac{256}{3\lambda}+2aL<1$, $\gamma(V)\ge\sigma/2$, every $V$, $N\ge2$, $M$ | PROVED (uses Theorem F, Corollary G3 of row 1741) | 3.2 |
+| 2 | Proposition N: the sup form forces factorization at every background; (N4): pointwise (B2) is, within $\pm2a$, a uniform bound on the conditional variance of the block force; the mean over backgrounds is $\le aN^2E(w)$ | PROVED | 3.3 |
+| 3 | Lemma EMB: the second well of row 1753 exists for every even $N$ (frozen exterior) | PROVED by hand plus an exact check of 20 signs; rests on the unchecked certificate of row 1753 | 4.1 |
+| 4 | The well of row 1753 does not pass to $\mu_V$ | ARGUED | 4.2 |
+| 5 | Lemma GRIF: under (LOCBAD), almost every background is bad in large volume at fixed $N$ | PROVED (implication); (LOCBAD) open | 4.3 |
+| 6 | Lemma ORB: $\gamma(V)\le j^2/(n\,\mathbb E|K_0(\bar O)|^2)$ at central backgrounds | PROVED (inequality); colour order ARGUED | 4.4 |
+| 7 | Theorem RING-N: the centre-frustrated SU($N$) ring has $2\lfloor N/(2n)\rfloor+1$ components of maximisers; wells with no outer staples for even $N\ge2n$; Corollary RING-N1 | PROVED by hand (float guide agrees with (i)) | 4.5 |
+| 8 | Lemma MC: filling-number test function | PROVED (inequality); two-cut reading ARGUED | 4.5 |
+| 9 | Lemma T′, Lemma D, Lemma G′, Theorem B′, Corollary B′-planar | PROVED (Theorem B′ conditional on (B1′), (B2′)) | 5 |
+| 10 | The frozen-background design cannot reach the fixed-$N$ target | PROVED under (LOCBAD); else ARGUED | 5.4 |
+| 11 | Lemma R: $\mathbb E\tau|1-U_p|^2\ge2\lambda'/(24+\lambda')$; Lemma R2: $\mathbb E\tau|V_c-W_c|^2\ge2/(1+2a')$ | PROVED | 6.2 |
+| 12 | Bałaban's split exists for $\lambda\le\lambda_0(L)$ rank-uniformly and not in $[1,2]$ | ARGUED | 6.2 |
+| 13 | At $\lambda\in[1,2]$, $L=2$ the frustrated plaquette is one-cut | GUESSED | 4.5, 7.3 |
+| 14 | (FG), (FG-typ), (FG-rar) | open | 7.1 |
+
+Twins, in one place. U(1): statements 2, 5, 8, 9 hold and do not read the group; 1 has no U(1) form (no Ricci term); 6 is empty; 7 gives two wells. SU(2): all hold at $N=2$; 7 gives one component (row 1753); the filling number of 8 is locked. Large $N$: 7 and 8 give wells again. So the order is U(1) two wells, SU(2) one, SU($N\ge2n$) many. A design that relies on the SU(2) one-well property does not pass to large rank.
+
+## 9. Not done, and scripts
+
+- No Lean check and no other-provider check of anything in this row.
+- (FG) is not proved for any stiff kernel at any $\lambda\le256/3$. The sup form is not refuted in the window.
+- The two-cut threshold (7.3) is not computed. The large-deviation estimate that turns Lemma MC into $\gamma\le e^{-\kappa N}$ is not proved.
+- Lemma EMB rests on row 1753's certificate (author only). Odd $N$ is not treated in 4.1 and 4.5. Unequal couplings in 4.5: only the exact maximiser statement is recorded.
+- The fixed-$N$ polymer form is not written. Check 1715, section 6, lists its missing estimates; 5.4 adds one constraint.
+- Sources not opened in this session: the Bałaban papers and the Sussman-Alpoge outline lines (used through the indexes); Röckner-Wang and Gross-Witten (from memory).
+- Scripts (scratch, outside the repository, `/tmp/lv5-fable-1746/`): `emb_signs.py` (exact, fractions, `python3 -I`; output printed in 4.1); `ringn_float.py` (floats, guide only; output summarised in 4.5). Both ran under `scripts/lab_ops.py numeric-lock` with 69 to 71 percent memory free.
+
+## Ladder update
+
+Proposed changes to `library/ladders/LANGEVIN.md` (the lead decides):
+
+| Rung | Statement | Status after this row | Gate |
+|---|---|---|---|
+| LV5 | Fluctuation gap for the block-conditioned law, uniform in the background | **Not closed. Sup form: PROVED only for $\frac{256}{3\lambda}+2aL<1$ (Proposition S); not refuted in the window; refuted for frozen-exterior blocks at weak coupling (row 1753; all even $N$ by Lemma EMB; with no outer staples for even $N\ge2n$ by Theorem RING-N).** Replace by LV5a to LV5d | other-provider check of Theorem RING-N, Lemma EMB, Theorem B′ |
+| LV5a (new) | Theorem B′: floor form of Theorem B with good sets (Lemma T′, Lemma D, Lemma G′); planar corollary | PROVED conditional (unchecked), row 1746 | other-provider check |
+| LV5b (new) | (FG-typ): gap at backgrounds that pass finitely many tests, $\lambda\in[1,2]$, stiff kernel | open; the crux; same kind as (PS) with a source (ladder PS, rung PS8w) | one proof lane after LV5c |
+| LV5c (new) | Two-cut threshold $t_2(n)$ of the centre-frustrated ring in the 2D heat-kernel twin; decide the window | open; exact computation specified in 7.3 | exact, then Lean |
+| LV5d (new) | (FG-rar): bad backgrounds have probability $\le n_ce^{-\kappa N}$; the bad set contains the two-cut backgrounds if LV5c says two cuts | open; tools: (H3) of row 1741, factor of 6.2 | after LV5b fixes the tests |
+| LV5e (new) | Fixed-$N$ form: bad regions integrated, not frozen (Lemma GRIF; Bałaban's large-field step; Theorem T of row 1708 with check 1715) | not written | after LV5b |
+
+Reroute advice. (1) Theorem B in the sup form should not be the target of any lane. Use Theorem B′ for the planar statement. (2) The crux in the window is the typical-background gap, LV5b. It is not a large-field problem, and Bałaban's method does not supply it there. (3) Row 1753's note to LV5 (bound $p_{plaq}$) is right for the easier half: at large $N$ the bad plaquettes are the two-cut ones, the slow variable is a filling number, and the price is $e^{-cN}$ per rank. (4) Ladder CONT should read 4.5: at rank above two the frustrated ring has several wells with no tuned staples, so the SU(2) reading of row 1753 ("the group is read at zero boundary staples") is special to $N=2$.
+
+Steps 7 to 9 and the ladder update closed at 22:40Z (date -u).

@@ -19,7 +19,17 @@ Steps, one per response, each appended here before the next:
 6. U(1) and SU(2) twins of each statement.
 7. Ladder update.
 
-Nothing below this line is established until its section says so.
+Each statement carries its own label in its section.
+
+## Result in brief (written last)
+
+Rung LV5 is **not closed**. No gap uniform in the background is proved outside a soft strong-coupling window, and none is refuted inside the ladder's window $\lambda\in[1,2]$. What this row gives:
+
+1. **PROVED.** The sup form of (B1) holds for $\frac{256}{3\lambda}+2aL<1$ (Proposition S). It forces large-$N$ factorization at every background, and the pointwise (B2) is the same kind of statement (Proposition N). So (B1) and (B2) fail at the same backgrounds.
+2. **PROVED.** Theorem B in a form that allows bad backgrounds: Theorem B′ (floor form), from Lemma T′ (two scales with a good set), Lemma D and Lemma G′. It gives exponential decay of the planar connected loop correlator ($N\to\infty$ before the volume). It does not give the fixed-$N$ target. Under (LOCBAD), Lemma GRIF shows that a frozen-background design cannot give it.
+3. **PROVED.** A class of bad backgrounds in large-$N$ form, for frozen-exterior blocks: the tuned second well of row 1753 exists at every even rank (Lemma EMB, exact sign check); and the centre-frustrated ring has $2\lfloor N/(2n)\rfloor+1$ components of maximisers with **no** outer staples (Theorem RING-N). Order of the groups: U(1) two wells, SU(2) one, SU($N\ge2n$) at least three.
+4. **PROVED inequalities, ARGUED reading.** The slow variable at such backgrounds is a filling number of a two-cut spectrum, at speed $N$ (Lemmas MC, MC′). An estimate from Pastur's equation in a 2D twin puts the two-cut threshold at $\pi^2\tau_p>T(T-\tau_p)$. For $L=2$ the window is two-cut for a stiff kernel and one-cut for $a$ of order one or $L\ge3$ (4.6).
+5. **PROVED.** No plaquette is small at order-one coupling: $\mathbb E\tau|1-U_p|^2\ge2\lambda'/(24+\lambda')$, and $\mathbb E\tau|V_c-W_c|^2\ge2/(1+2a')$ (Lemmas R, R2). ARGUED: Bałaban's small-field source of a fluctuation gap exists for $\lambda\le\lambda_0(L)$, rank-uniformly, and not in the window. So the crux in the window is the gap at a **typical** background, statement (FG-typ) of 7.1, of the kind of (PS). It is open, and it is not shown to be smaller than the target.
 
 ## 1. Reading log
 
@@ -103,7 +113,7 @@ Status of step 3 (22:26Z, date -u): done. Not yet done: the kill test for $\mu_V
 
 ## 4. Kill tests for the sup form
 
-Verdict of this section, first: **the sup form of (B1) is not refuted here for the law $\mu_V$ of Theorem B at $\lambda\in[1,2]$.** It is refuted for frozen-exterior blocks in a weak-coupling range only: the tuned well of row 1753 at every even rank (Lemma EMB, 4.1), and, with no tuning and no outer staples, several wells of the centre-frustrated ring for even $N\ge2n$ (Theorem RING-N, 4.5). For $\mu_V$ four PROVED implications say what the sup form is equivalent to and what it forces (Lemmas GRIF, ORB and MC, Proposition N). None of them is closed into a counterexample. The mechanism of 4.5 (a two-cut spectrum with a fluctuating filling number, speed $N$) is the large-$N$ form of the bad backgrounds; it is ARGUED to act in $\mu_V$ at weak coupling and GUESSED not to act at $\lambda\in[1,2]$ with $L=2$.
+Verdict of this section, first: **the sup form of (B1) is not refuted here for the law $\mu_V$ of Theorem B at $\lambda\in[1,2]$.** It is refuted for frozen-exterior blocks in a weak-coupling range only: the tuned well of row 1753 at every even rank (Lemma EMB, 4.1), and, with no tuning and no outer staples, several wells of the centre-frustrated ring for even $N\ge2n$ (Theorem RING-N, 4.5). For $\mu_V$ four PROVED implications say what the sup form is equivalent to and what it forces (Lemmas GRIF, ORB and MC, Proposition N). None of them is closed into a counterexample. The mechanism of 4.5 (a two-cut spectrum with a fluctuating filling number, speed $N$) is the large-$N$ form of the bad backgrounds; it is ARGUED to act in $\mu_V$ at weak coupling. By the estimate of 4.6 the window $\lambda\in[1,2]$ with $L=2$ is at the threshold: two cuts for a stiff kernel, one cut for $a$ of order one.
 
 ### 4.1 Lemma EMB: the second well of row 1753 exists at every even rank
 
@@ -174,6 +184,97 @@ Twins. U(1): the adjoint action is trivial and (O1) is empty; the U(1) twin has 
 
 Status of step 4 (22:30Z, date -u): done. Three failed routes to a counterexample for $\mu_V$ are recorded: the transfer of row 1753's well (4.2), a local bad pattern (4.3, hypothesis open), colour order (4.4, input open).
 
+### 4.5 Theorem RING-N: at large rank the centre-frustrated ring has several wells with no outer staples
+
+Row 1753 found: U(1) has two wells at coarse flux $\pi$ with no outer staples; SU(2) has one (Theorem RING) and needs tuned staples for a second. The next statement gives the answer for all even ranks. It changes the picture at large $N$.
+
+**Theorem RING-N. PROVED (by hand, author only).** Let $n\ge3$, $N\ge2$ even, and
+
+$$\mathcal C=\{(R_1,\dots,R_n)\in SU(N)^n:\ R_nR_{n-1}\cdots R_1=-1\},\qquad\mathcal E=\sum_{i=1}^n\operatorname{Re}\operatorname{Tr}R_i .$$
+
+(i) $\max_{\mathcal C}\mathcal E=Nn\cos(\pi/n)$.
+(ii) The maximisers are exactly the points $R_1=\dots=R_n=\cos(\pi/n)+i\sin(\pi/n)\,S$ with $S=S^*$, $S^2=1$, and $k=\frac12(N+\operatorname{tr}S)$ subject to $2k-N\in2n\mathbb Z$.
+(iii) The set of maximisers has exactly $2\lfloor N/(2n)\rfloor+1$ connected components, one Grassmannian $\mathrm{Gr}(k,N)$ for each allowed $k$. For $N<2n$ there is one component ($k=N/2$). For $N\ge2n$ there are at least three.
+
+*Proof.* (i) Scalar step: if $\alpha_i\in[0,\pi]$ and $\sum_i\alpha_i\ge\pi$, then $\sum_i\cos\alpha_i\le n\cos(\pi/n)$, with equality only at $\alpha_i=\pi/n$. Indeed cosine decreases on $[0,\pi]$, so assume $\sum\alpha_i=\pi$. If all $\alpha_i\le\pi/2$, use strict concavity of cosine on $[0,\pi/2]$. If $\alpha_1>\pi/2$, the others sum to $x=\pi-\alpha_1<\pi/2$ and by concavity the sum is at most $h=-\cos x+(n-1)\cos\frac x{n-1}$; $dh/dx=\sin x-\sin\frac x{n-1}>0$ for $0<x<\pi/2$, so $h$ is below its value at $x=\pi/2$, which is a value of the first case with unequal angles.
+Matrix step. Fix an orthonormal basis $(e_j)$ of $\mathbb C^N$ and put $\psi^j_0=e_j$, $\psi^j_i=R_i\psi^j_{i-1}$. Each family $(\psi^j_i)_j$ is an orthonormal basis, so $\operatorname{Re}\operatorname{Tr}R_i=\sum_j\operatorname{Re}\langle\psi^j_{i-1},\psi^j_i\rangle=\sum_j\cos\alpha^j_i$, where $\alpha^j_i\in[0,\pi]$ is the distance of the two unit vectors on the real sphere $S^{2N-1}$. The constraint gives $\psi^j_n=-e_j$, at distance $\pi$ from $e_j$. By the triangle inequality $\sum_i\alpha^j_i\ge\pi$. The scalar step and the sum over $j$ give $\mathcal E\le Nn\cos(\pi/n)$. The points of (ii) reach the bound: $R=e^{i(\pi/n)S}$ and $R^n=e^{i\pi S}=-1$.
+(ii) Let $\mathcal E$ reach the bound. Every unit vector $\psi$ is a member of a basis, so its chain $\psi_i=R_i\cdots R_1\psi$ has all steps equal to $\pi/n$ and total length $\pi$. A chain of total length $\pi$ between antipodal points lies on one great half circle: $\psi_i=\cos(i\pi/n)\psi+\sin(i\pi/n)\eta$ with $\operatorname{Re}\langle\psi,\eta\rangle=0$, $|\eta|=1$. For $i=1$: $\operatorname{Re}\langle\psi,R_1\psi\rangle=\cos(\pi/n)$ for all unit $\psi$, so the Hermitian part of $R_1$ is $\cos(\pi/n)$, and $R_1=\cos(\pi/n)+i\sin(\pi/n)S$ with $S$ Hermitian. Unitarity gives $S^2=1$. Then $\eta=iS\psi$ and $\psi_i=e^{i(i\pi/n)S}\psi=R_1^i\psi$ for all $\psi$, so $R_i\cdots R_1=R_1^i$ and $R_i=R_1$. Last, $\det R_1=e^{i(\pi/n)(2k-N)}=1$.
+(iii) $k$ is continuous and integer-valued on the set of maximisers, and each $\mathrm{Gr}(k,N)$ is connected. The allowed $k$ are $N/2+nm$ with $|m|\le N/(2n)$. $\square$
+
+**Where the ring occurs. PROVED (same reductions as row 1753, which do not read the group).** (a) Hard kernel: one coarse plaquette with $L_c=2$, the eight boundary links frozen with coarse holonomy $-1$, no outer staples on the four spokes. With $R_i=S_iK_iS_{i+1}^{-1}$ the block action is $bN\,\mathcal E$ with $n=4$, and the remaining variable $S_1$ is free. So for even $N\ge8$ the block has at least three components of global maximisers. For $N=8$ they are $k=0$ and $k=8$ (all four fine plaquettes equal to the centre element $e^{\mp i\pi/4}$) and $k=4$. (b) Soft kernel with $a=b$ and no outer staples: Lemma RED of row 1753 gives the ring with $n=8$; even $N\ge16$.
+
+**Corollary RING-N1. PROVED (constants not computed).** In case (a) or (b) with at least three components, the block law $\propto e^{t\,bN\mathcal E}$ has Poincaré constant at most $Ce^{-t\delta/2}$ for all $t>0$, with $\delta>0$. The wells persist for all outer staples of size below some $f_0>0$. *Proof.* Let $\mathcal M_k$ be one component, $r$ less than half its distance to the others, and $\delta$ the gap between $\max\mathcal E$ and the maximum of $\mathcal E$ on the shell $r/2\le\operatorname{dist}(\cdot,\mathcal M_k)\le r$; $\delta>0$ by compactness. Use the test function of Corollary W3 of row 1753 with the ball replaced by the $r$-neighbourhood of $\mathcal M_k$. A perturbation of sup norm below $\delta/4$ keeps a gap $\delta/2$ on the shell. $\square$
+
+**Twin table for the centre-frustrated ring with no outer staples** ($n$ bonds, equal couplings):
+
+| group | components of maximisers | source |
+|---|---|---|
+| U(1) | 2 | row 1753, section 6 |
+| U($N$) | $N+1$ (no determinant condition; ARGUED from the proof above) | this row |
+| SU(2) | 1 (a 2-sphere) | row 1753, Theorem RING; (iii) with $N=2$ |
+| SU($N$), even, $N<2n$ | 1 | (iii) |
+| SU($N$), even, $N\ge2n$ | $2\lfloor N/(2n)\rfloor+1\ge3$ | (iii) |
+
+Not treated: odd $N$ (then $-1\notin SU(N)$; for a central twist $e^{2\pi im/N}$ the bound of (i) is not reached and the maximisers are not found here); unequal couplings (then the determinant condition leaves only $k=N/2$ as an exact maximiser).
+
+**Lemma MC (the test function for a fluctuating filling number). PROVED (an inequality).** Let $\ell$ be a closed fine path of length $j$ that uses each link once, $g$ a smooth real function on the circle, and $F=\tau(g(U_\ell))=\frac1N\sum_kg(\theta_k)$, $\theta_k$ the eigenvalue angles of $U_\ell$. For every law $\nu$ on fine fields with Poincaré constant $\gamma$,
+
+$$\gamma\operatorname{Var}_\nu(F)\le\frac j{N^2}\,\mathbb E_\nu\Big[\frac1N\sum_kg'(\theta_k)^2\Big]\le\frac{j\,\|g'\|_\infty^2}{N^2}\,\mathbb E_\nu\big[\text{fraction of the }\theta_k\text{ in }\operatorname{supp}g'\big]. \tag{MC}$$
+
+*Proof.* $g(U)=\sum_m\hat g_mU^m$, so $F$ is smooth and its derivative along $U_\ell e^{tZ}$ is $\tau(-ig'(U_\ell)Z)$. A unit step on one link gives a skew $Z$ with $|Z|=1/N$. By the trace Cauchy-Schwarz inequality each link gives at most $|g'(U_\ell)|^2/N^2$ to $|\nabla F|^2$. $\square$
+
+**Lemma MC′ (odd rank: the variance is free). PROVED (an inequality).** Let $N$ be odd and let $\nu$ be a law on fine fields that is invariant under complex conjugation $U\mapsto\bar U$. Let $\ell$ be as in Lemma MC, $0<\varepsilon<\pi/2$, and $A_\varepsilon$ the event that $U_\ell$ has an eigenvalue within angle $\varepsilon$ of $1$ or of $-1$. Then the Poincaré constant of $\nu$ satisfies
+
+$$\gamma\ \le\ \frac{C\,j}{\varepsilon^2}\cdot\frac{\nu(A_\varepsilon)}{1-\nu(A_\varepsilon)},\qquad C\ \text{a numerical constant}. \tag{MC′}$$
+
+*Proof.* Take $g$ smooth and odd on the circle, $g=\frac12$ on $(\varepsilon,\pi-\varepsilon)$, $\|g'\|_\infty\le2/\varepsilon$, and $G=\operatorname{Tr}g(U_\ell)$. Off $A_\varepsilon$, $G=\frac12(k_+-k_-)$ with $k_\pm$ the numbers of eigenvalues in the upper and lower half circle; $k_++k_-=N$ is odd, so $|G|\ge\frac12$. Take $h$ smooth and odd with $h(x)=\operatorname{sign}x$ for $|x|\ge\frac12$, $|h'|\le4$, and $F=h(G)$. Off $A_\varepsilon$: $F=\pm1$ and $\nabla F=0$. On $A_\varepsilon$: $|\nabla F|^2\le16|\nabla G|^2\le16j\|g'\|_\infty^2$ by the proof of Lemma MC. Conjugation maps $\theta_k\mapsto-\theta_k$ and $F\mapsto-F$, so $\mathbb E_\nu F=0$ and $\operatorname{Var}_\nu F\ge1-\nu(A_\varepsilon)$. $\square$
+
+So at odd rank a conjugation-invariant frustrated background needs **one** estimate to give a small gap: the probability of an eigenvalue near $\pm1$. The U(1) two-well statement of row 1753 is the case $N=1$ (the "eigenvalue" is the plaquette angle and $\nu(A_\varepsilon)\le e^{-c\beta}$). For U($N$), $N$ odd, twist $-1$, at fixed $N$ and large $\beta$ this gives a gap $\le e^{-c\beta}$ with no count of components. For even $N$ the filling number can be $N/2$ and one needs its variance (Lemma MC).
+
+**Reading (ARGUED).** Take $g=1$ near one group of eigenvalue angles and $g=0$ near the other. Then $NF$ is the filling number $k$ and $g'$ lives in the gap between the groups. If, at a background, the eigenvalue density of $U_\ell$ has two arcs (two cuts) and $k$ fluctuates, then $\operatorname{Var}(NF)\ge c$ and the right side of (MC) is the probability of an eigenvalue in the gap, of order $e^{-\kappa N}$. So $\gamma\le Ce^{-\kappa N}$. The determinant does not lock $k$: a shift of $k$ by one is repaired by a common phase of size $1/N$ on all colours, at an action cost of order $b(2k-N)^2/N$ per plaquette. The eigenvalue repulsion gives an imbalance $m=k-N/2$ an energy of order $m^2$, so $k$ has a variance of order one (not zero). This gives the large-$N$ form of the large-field problem:
+
+- The bad backgrounds are those at which some loop has a **two-cut** conditional spectrum. The slow variable is the filling number. The bottleneck is one eigenvalue crossing the gap: speed $N$, not $N^2$. A centre-frustrated coarse plaquette (holonomy $-1$ on $r\ge1$ colours) is such a background when the coupling is weak enough that the arcs at $\pm\pi/L^2$ do not merge. The price of the background is $e^{-cNr}$.
+- The U(1) wells are the case $N=1$ ("one eigenvalue, two arcs"). SU(2) is the exception: its two eigenvalues are tied, $k=1$ always, and the two U(1) wells are joined by a rotation (Theorem RING). From $N=3$ on the filling number is free again. So the one-well property of SU(2) does not extend to large rank. (For $N\ge3$ odd and for small even $N$ this is ARGUED from the soft determinant; the exact classical statement is (iii).)
+- Whether this kills the sup form at $\lambda\in[1,2]$ is a question about one number: do the arcs merge? Section 4.6 estimates it. Result of the estimate (ARGUED): for $L=2$ the threshold is inside or at the edge of the window when the kernel is stiff, and the spectrum is one-cut in the window when $a$ is of order one. The threshold is rank-uniform, in contrast to the classical wells of 4.1, which need $\lambda\lesssim10^{-3}$.
+
+For $\mu_V$ the mechanism needs no tuned exterior (each colour sits in a U(1) well, and row 1753 shows the U(1) wells need no outer staples). So, ARGUED: at weak coupling (two-cut range) the sup form fails for $\mu_V$ at centre-frustrated backgrounds, with $\gamma(V)\le e^{-\kappa N}$. Not proved: it needs the two-cut large-deviation estimate for $\mu_V$.
+
+Status of step 4b: done (time on the next line).
+- Step 4b closed at 22:37Z (date -u).
+- Float guide for Theorem RING-N (i) (proves nothing; numpy, under the numeric lock, memory 69% free; script `/tmp/lv5-fable-1746/ringn_float.py`, seed 1): random ascent on $\{R_n\cdots R_1=-1\}$, four starts each. $(N,n)=(2,4)$: values 5.6567 to 5.6568, bound 5.65685. $(4,4)$: 11.295 to 11.300, bound 11.3137. $(8,4)$: 21.71 to 22.06, bound 22.627 (ascent not converged). $(4,3)$: 5.993 to 5.995, bound 6. No value above the bound. The ascent always ended in the sector $k=N/2$; it did not sample the sectors $k=0,8$ of $N=8$.
+
+### 4.6 Estimate of the two-cut threshold (ARGUED; it corrects my first guess)
+
+My first guess used the Gross-Witten arc of a free plaquette and gave "one cut in the window". That guess was wrong in two places: the arcs of a frustrated plaquette hold half of the eigenvalues each, and the product constraint makes each plaquette stiffer. The estimate below replaces it.
+
+**The twin.** In two dimensions the fine plaquettes are independent. Take the heat-kernel action, $K_\tau(e^{i\theta})\approx e^{-N\sum\theta_j^2/(2\tau)}$ for small $\tau$; the Wilson weight $e^{(2N/\lambda)\operatorname{Re}\operatorname{Tr}}$ matches $\tau=\lambda/2$ at Gaussian order, and a kernel bond of strength $a$ matches $\tau=1/a$. For a ring of bonds with times $\tau_i$, $T=\sum\tau_i$, and central twist $-1$, the law of one bond variable is exactly
+
+$$R_p\ \sim\ K_{\tau_p}(R)\,K_{T-\tau_p}(-R^{-1})/K_T(-1)$$
+
+(convolution of heat kernels; the twist is central). This is the law at time $\tau_p$ of a Brownian bridge on the group from $1$ to $-1$ in time $T$.
+
+**Line approximation.** Drop the winding sectors. Then the eigenvalue angles of $R_p$ are those of the Hermitian matrix $\frac{\tau_p}T\pi S+\sigma\,\mathrm{GUE}$, with $S$ a sign matrix (half $+1$, half $-1$), $\sigma^2=\tau_p(T-\tau_p)/T$, GUE normalised to the semicircle of radius 2.
+
+**The criterion for that Hermitian model (derived here from Pastur's equation; Pastur 1972, CITED from memory, as are Brézin and Hikami 1998, Bleher and Kuijlaars 2004, Tracy and Widom 2006, who treat the same closing of a gap).** For $M=\alpha S+\sigma\,\mathrm{GUE}$ the Stieltjes transform solves $G=u/(u^2-\alpha^2)$, $u=z-\sigma^2G$. At $z=0$ put $G=ig$: either $g=0$ or $\sigma^4g^2=\sigma^2-\alpha^2$. So the density at $0$ is positive if and only if $\alpha<\sigma$. **Two cuts if and only if $\alpha>\sigma$.**
+
+**Result.** With $\alpha=\pi\tau_p/T$:
+
+$$\text{two cuts}\iff\pi^2\tau_p>T\,(T-\tau_p). \tag{2C}$$
+
+Hard kernel, $n$ equal bonds: $\tau<\pi^2/(n(n-1))$. In the 2D twin a coarse plaquette of side $L$ is a ring of $n=L^2$ fine plaquettes.
+
+| case (2D twin, $\tau=\lambda/2$) | two cuts for |
+|---|---|
+| $L=2$, hard kernel ($n=4$) | $\tau<\pi^2/12=0.822$, $\lambda<1.64$ |
+| $L=2$, kernel $a$ (ring of row 1753: four bonds $\tau$, four bonds $1/a$), $\lambda=1$ | $a>8.2$ |
+| same, $\lambda=1.5$ | $a>33$ |
+| same, $\lambda=2$ | no $a$ |
+| $L=3$, hard kernel ($n=9$) | $\lambda<0.27$ |
+
+**Corrections not made.** (i) On the circle the two groups also repel around the back ($\theta=\pi$). A first-order count moves the hard $L=2$ threshold from $0.82$ to about $0.7$ ($\lambda\approx1.4$). (ii) The Wilson weight is softer than its Gaussian match at angles near $\pi/4$; this lowers the threshold in $\lambda$ further. (iii) In four dimensions a fine plaquette is stiffer than in two (the mean of $1-\operatorname{Re}\tau U_p$ is $\lambda/8$ against $\lambda/4$ at weak coupling). GUESSED: the effective time is $\tau\approx\lambda/4$; then (2C) gives two cuts at $\lambda=2$ for $a>8.2$ and at $\lambda=1$ for $a>5.7$. (iv) The filling number must fluctuate (variance of order one) and an eigenvalue in the gap must cost $e^{-\kappa N}$; both are standard for two-cut ensembles and are not proved here.
+
+**Reading.** For $L=2$ the ladder's window $\lambda\in[1,2]$ lies at the two-cut threshold of a centre-frustrated coarse plaquette. With a stiff kernel ($a$ above about 6 to 8 in units where a plaquette has coefficient $2/\lambda$) the frustrated backgrounds are two-cut, and by Lemma MC the sup form of (B1) then fails in the window with $\gamma(V)\le e^{-\kappa N}$. With $a$ of order one, or $L\ge3$, they are one-cut and this mechanism gives no failure. Theorem B wants a stiff kernel for (B2) (row 1741, section 6). So the design is pushed toward the two-cut side. None of this is a proof. It is a reason to expect that the sup form is false in the window for the kernels the design needs, and it names the bad set.
+
 ## 5. How Theorem B must change: the floor form (Theorem B′)
 
 The sup form is proved only in the soft window (3.2), and both of its inputs have the same weak point (3.3, item 2). This section proves the version of Theorem B that allows a set of bad backgrounds. Its conclusion is weaker: clustering down to a floor. It gives the planar ($N\to\infty$ first) statement. It does not give the fixed-$N$ target; 5.4 says why and what is missing.
@@ -242,57 +343,6 @@ Twins. Lemma T′, Lemma D, Lemma G′ (with the U(1) form of Lemma 2 of row 170
 
 Status of step 5 (22:31Z, date -u): done.
 
-### 4.5 Theorem RING-N: at large rank the centre-frustrated ring has several wells with no outer staples
-
-Row 1753 found: U(1) has two wells at coarse flux $\pi$ with no outer staples; SU(2) has one (Theorem RING) and needs tuned staples for a second. The next statement gives the answer for all even ranks. It changes the picture at large $N$.
-
-**Theorem RING-N. PROVED (by hand, author only).** Let $n\ge3$, $N\ge2$ even, and
-
-$$\mathcal C=\{(R_1,\dots,R_n)\in SU(N)^n:\ R_nR_{n-1}\cdots R_1=-1\},\qquad\mathcal E=\sum_{i=1}^n\operatorname{Re}\operatorname{Tr}R_i .$$
-
-(i) $\max_{\mathcal C}\mathcal E=Nn\cos(\pi/n)$.
-(ii) The maximisers are exactly the points $R_1=\dots=R_n=\cos(\pi/n)+i\sin(\pi/n)\,S$ with $S=S^*$, $S^2=1$, and $k=\frac12(N+\operatorname{tr}S)$ subject to $2k-N\in2n\mathbb Z$.
-(iii) The set of maximisers has exactly $2\lfloor N/(2n)\rfloor+1$ connected components, one Grassmannian $\mathrm{Gr}(k,N)$ for each allowed $k$. For $N<2n$ there is one component ($k=N/2$). For $N\ge2n$ there are at least three.
-
-*Proof.* (i) Scalar step: if $\alpha_i\in[0,\pi]$ and $\sum_i\alpha_i\ge\pi$, then $\sum_i\cos\alpha_i\le n\cos(\pi/n)$, with equality only at $\alpha_i=\pi/n$. Indeed cosine decreases on $[0,\pi]$, so assume $\sum\alpha_i=\pi$. If all $\alpha_i\le\pi/2$, use strict concavity of cosine on $[0,\pi/2]$. If $\alpha_1>\pi/2$, the others sum to $x=\pi-\alpha_1<\pi/2$ and by concavity the sum is at most $h=-\cos x+(n-1)\cos\frac x{n-1}$; $dh/dx=\sin x-\sin\frac x{n-1}>0$ for $0<x<\pi/2$, so $h$ is below its value at $x=\pi/2$, which is a value of the first case with unequal angles.
-Matrix step. Fix an orthonormal basis $(e_j)$ of $\mathbb C^N$ and put $\psi^j_0=e_j$, $\psi^j_i=R_i\psi^j_{i-1}$. Each family $(\psi^j_i)_j$ is an orthonormal basis, so $\operatorname{Re}\operatorname{Tr}R_i=\sum_j\operatorname{Re}\langle\psi^j_{i-1},\psi^j_i\rangle=\sum_j\cos\alpha^j_i$, where $\alpha^j_i\in[0,\pi]$ is the distance of the two unit vectors on the real sphere $S^{2N-1}$. The constraint gives $\psi^j_n=-e_j$, at distance $\pi$ from $e_j$. By the triangle inequality $\sum_i\alpha^j_i\ge\pi$. The scalar step and the sum over $j$ give $\mathcal E\le Nn\cos(\pi/n)$. The points of (ii) reach the bound: $R=e^{i(\pi/n)S}$ and $R^n=e^{i\pi S}=-1$.
-(ii) Let $\mathcal E$ reach the bound. Every unit vector $\psi$ is a member of a basis, so its chain $\psi_i=R_i\cdots R_1\psi$ has all steps equal to $\pi/n$ and total length $\pi$. A chain of total length $\pi$ between antipodal points lies on one great half circle: $\psi_i=\cos(i\pi/n)\psi+\sin(i\pi/n)\eta$ with $\operatorname{Re}\langle\psi,\eta\rangle=0$, $|\eta|=1$. For $i=1$: $\operatorname{Re}\langle\psi,R_1\psi\rangle=\cos(\pi/n)$ for all unit $\psi$, so the Hermitian part of $R_1$ is $\cos(\pi/n)$, and $R_1=\cos(\pi/n)+i\sin(\pi/n)S$ with $S$ Hermitian. Unitarity gives $S^2=1$. Then $\eta=iS\psi$ and $\psi_i=e^{i(i\pi/n)S}\psi=R_1^i\psi$ for all $\psi$, so $R_i\cdots R_1=R_1^i$ and $R_i=R_1$. Last, $\det R_1=e^{i(\pi/n)(2k-N)}=1$.
-(iii) $k$ is continuous and integer-valued on the set of maximisers, and each $\mathrm{Gr}(k,N)$ is connected. The allowed $k$ are $N/2+nm$ with $|m|\le N/(2n)$. $\square$
-
-**Where the ring occurs. PROVED (same reductions as row 1753, which do not read the group).** (a) Hard kernel: one coarse plaquette with $L_c=2$, the eight boundary links frozen with coarse holonomy $-1$, no outer staples on the four spokes. With $R_i=S_iK_iS_{i+1}^{-1}$ the block action is $bN\,\mathcal E$ with $n=4$, and the remaining variable $S_1$ is free. So for even $N\ge8$ the block has at least three components of global maximisers. For $N=8$ they are $k=0$ and $k=8$ (all four fine plaquettes equal to the centre element $e^{\mp i\pi/4}$) and $k=4$. (b) Soft kernel with $a=b$ and no outer staples: Lemma RED of row 1753 gives the ring with $n=8$; even $N\ge16$.
-
-**Corollary RING-N1. PROVED (constants not computed).** In case (a) or (b) with at least three components, the block law $\propto e^{t\,bN\mathcal E}$ has Poincaré constant at most $Ce^{-t\delta/2}$ for all $t>0$, with $\delta>0$. The wells persist for all outer staples of size below some $f_0>0$. *Proof.* Let $\mathcal M_k$ be one component, $r$ less than half its distance to the others, and $\delta$ the gap between $\max\mathcal E$ and the maximum of $\mathcal E$ on the shell $r/2\le\operatorname{dist}(\cdot,\mathcal M_k)\le r$; $\delta>0$ by compactness. Use the test function of Corollary W3 of row 1753 with the ball replaced by the $r$-neighbourhood of $\mathcal M_k$. A perturbation of sup norm below $\delta/4$ keeps a gap $\delta/2$ on the shell. $\square$
-
-**Twin table for the centre-frustrated ring with no outer staples** ($n$ bonds, equal couplings):
-
-| group | components of maximisers | source |
-|---|---|---|
-| U(1) | 2 | row 1753, section 6 |
-| U($N$) | $N+1$ (no determinant condition; ARGUED from the proof above) | this row |
-| SU(2) | 1 (a 2-sphere) | row 1753, Theorem RING; (iii) with $N=2$ |
-| SU($N$), even, $N<2n$ | 1 | (iii) |
-| SU($N$), even, $N\ge2n$ | $2\lfloor N/(2n)\rfloor+1\ge3$ | (iii) |
-
-Not treated: odd $N$ (then $-1\notin SU(N)$; for a central twist $e^{2\pi im/N}$ the bound of (i) is not reached and the maximisers are not found here); unequal couplings (then the determinant condition leaves only $k=N/2$ as an exact maximiser).
-
-**Lemma MC (the test function for a fluctuating filling number). PROVED (an inequality).** Let $\ell$ be a closed fine path of length $j$ that uses each link once, $g$ a smooth real function on the circle, and $F=\tau(g(U_\ell))=\frac1N\sum_kg(\theta_k)$, $\theta_k$ the eigenvalue angles of $U_\ell$. For every law $\nu$ on fine fields with Poincaré constant $\gamma$,
-
-$$\gamma\operatorname{Var}_\nu(F)\le\frac j{N^2}\,\mathbb E_\nu\Big[\frac1N\sum_kg'(\theta_k)^2\Big]\le\frac{j\,\|g'\|_\infty^2}{N^2}\,\mathbb E_\nu\big[\text{fraction of the }\theta_k\text{ in }\operatorname{supp}g'\big]. \tag{MC}$$
-
-*Proof.* $g(U)=\sum_m\hat g_mU^m$, so $F$ is smooth and its derivative along $U_\ell e^{tZ}$ is $\tau(-ig'(U_\ell)Z)$. A unit step on one link gives a skew $Z$ with $|Z|=1/N$. By the trace Cauchy-Schwarz inequality each link gives at most $|g'(U_\ell)|^2/N^2$ to $|\nabla F|^2$. $\square$
-
-**Reading (ARGUED).** Take $g=1$ near one group of eigenvalue angles and $g=0$ near the other. Then $NF$ is the filling number $k$ and $g'$ lives in the gap between the groups. If, at a background, the eigenvalue density of $U_\ell$ has two arcs (two cuts) and $k$ fluctuates, then $\operatorname{Var}(NF)\ge c$ and the right side of (MC) is the probability of an eigenvalue in the gap, of order $e^{-\kappa N}$. So $\gamma\le Ce^{-\kappa N}$. The determinant does not lock $k$: a shift of $k$ by one is repaired by a common phase of size $1/N$ on all colours, at an action cost of order $b(2k-N)^2/N$ per plaquette, so $k$ fluctuates on the scale $\sqrt{N/b}$. This gives the large-$N$ form of the large-field problem:
-
-- The bad backgrounds are those at which some loop has a **two-cut** conditional spectrum. The slow variable is the filling number. The bottleneck is one eigenvalue crossing the gap: speed $N$, not $N^2$. A centre-frustrated coarse plaquette (holonomy $-1$ on $r\ge1$ colours) is such a background when the coupling is weak enough that the arcs at $\pm\pi/L^2$ do not merge. The price of the background is $e^{-cNr}$.
-- The U(1) wells are the case $N=1$ ("one eigenvalue, two arcs"). SU(2) is the exception: its two eigenvalues are tied, $k=1$ always, and the two U(1) wells are joined by a rotation (Theorem RING). From $N=3$ on the filling number is free again. So the one-well property of SU(2) does not extend to large rank. (For $N\ge3$ odd and for small even $N$ this is ARGUED from the soft determinant; the exact classical statement is (iii).)
-- Whether this kills the sup form at $\lambda\in[1,2]$ is a question about one number: do the arcs merge? For a plaquette with the Gross-Witten law at coupling $\lambda_{GW}$ the arc ends at $2\arcsin\sqrt{\lambda_{GW}/2}$ (CITED from memory: Gross and Witten 1980, not read here). At $\lambda_{GW}=1/2$ this is $\pi/3>\pi/4$. So for $L=2$ and $\lambda\in[1,2]$ I expect one cut and no kill; two cuts need roughly $\lambda\lesssim0.2$. GUESSED; no computation of the conditional density was made. The threshold is rank-uniform, in contrast to the classical wells of 4.1, which need $\lambda\lesssim10^{-3}$.
-
-For $\mu_V$ the mechanism needs no tuned exterior (each colour sits in a U(1) well, and row 1753 shows the U(1) wells need no outer staples). So, ARGUED: at weak coupling (two-cut range) the sup form fails for $\mu_V$ at centre-frustrated backgrounds, with $\gamma(V)\le e^{-\kappa N}$. Not proved: it needs the two-cut large-deviation estimate for $\mu_V$.
-
-Status of step 4b: done (time on the next line).
-- Step 4b closed at 22:37Z (date -u).
-- Float guide for Theorem RING-N (i) (proves nothing; numpy, under the numeric lock, memory 69% free; script `/tmp/lv5-fable-1746/ringn_float.py`, seed 1): random ascent on $\{R_n\cdots R_1=-1\}$, four starts each. $(N,n)=(2,4)$: values 5.6567 to 5.6568, bound 5.65685. $(4,4)$: 11.295 to 11.300, bound 11.3137. $(8,4)$: 21.71 to 22.06, bound 22.627 (ascent not converged). $(4,3)$: 5.993 to 5.995, bound 6. No value above the bound. The ascent always ended in the sector $k=N/2$; it did not sample the sectors $k=0,8$ of $N=8$.
-
 ## 6. What Bałaban's method and the Sussman-Alpoge account do with large fields, and the large-$N$ count
 
 ### 6.1 The method at small coupling (CITED)
@@ -357,13 +407,13 @@ With (FG), Theorem B′ at $n=1$ needs one more input, (B2′) for the blocked l
 1. **Pointwise curvature (Bakry-Émery with $Q=E$).** Proposition S. It gives the sup form, but only for $\frac{256}{3\lambda}+2aL<1$. Below $\lambda=64$ the form $Q=E$ fails for the Wilson part alone (rows 1709, 1741), and the kernel term has the wrong sign by up to $2aL$.
 2. **Small-field convexity plus rarity (Bałaban's method in large-$N$ form).** Section 6.2. The split exists for $\lambda\le\lambda_0(L)$, rank-uniform. In the window $[1,2]$ no field is small (Lemmas R and R2), so the small-field source of the gap is absent.
 3. **Limits in the kernel strength.** For $a\to0$, (FG) is the target. For a hard kernel the fluctuation law is the Wilson law with the coarse lines held; Proposition S covers it only for $\lambda>256/3$ (with $v=0$ on held links, identity (F1) of row 1741 still applies; ARGUED for the gauge-fixed form, not written out). No expansion in $a$ or $1/a$ reaches the window.
-4. **A counterexample to the sup form in the window.** Sections 4.1 to 4.5. Classical wells are below the entropy scale at $\lambda\in[1,2]$ (4.1). The well of row 1753 needs a frozen exterior (4.2). Colour order needs an unproved input (4.4). The two-cut mechanism (4.5) is rank-uniform and needs no tuning, but by the Gross-Witten estimate the arcs merge for $L=2$ at $\lambda\in[1,2]$ (GUESSED).
+4. **A counterexample to the sup form in the window.** Sections 4.1 to 4.5. Classical wells are below the entropy scale at $\lambda\in[1,2]$ (4.1). The well of row 1753 needs a frozen exterior (4.2). Colour order needs an unproved input (4.4). The two-cut mechanism (4.5) is rank-uniform and needs no tuning; the estimate of 4.6 puts its threshold inside or at the edge of the window for a stiff kernel with $L=2$ (ARGUED), and it lacks the large-deviation estimate that would make it a proof.
 
 Reductions made in this row: two (Theorem B to Theorem B′ with (FG); (FG) to (FG-typ) and (FG-rar)). Neither is a closure. By rule 4 of "How we work" I stop here and report.
 
-### 7.3 A test that can decide the window (proposed, not run)
+### 7.3 A test that can decide the window (estimated in 4.6, not proved)
 
-The open number of 4.5 can be computed in a solvable twin. In two dimensions the fine plaquettes are independent, and with the heat-kernel action the law of one plaquette $R_1$ of an $n$-ring, given that the product is $-1$, has the density $K_t(R)\,K_{(n-1)t}(-R^{-1})/K_{nt}(-1)$ ($K_t$ the heat kernel of $SU(N)$). Its large-$N$ eigenvalue density is one-cut or two-cut depending on $t$. Statement to decide: the critical $t_2(n)$ below which there are two cuts, for $n=4$, and its translation to the Wilson coupling. If the window $\lambda\in[1,2]$ is in the one-cut phase, the centre-frustrated backgrounds are not bad there in the sense of Lemma MC. If it is in the two-cut phase, the sup form fails in the window at speed $e^{-\kappa N}$ and the bad set of (FG) must contain them. Exact tools: the character expansion of $K_t$. This is a one-lane computation. It does not read the dimension of space-time (same caveat as row 1753, section 6).
+The open number is the two-cut threshold of the centre-frustrated ring. Section 4.6 estimates it in the 2D heat-kernel twin by (2C). The exact statement to prove, as one lane: for the law $K_{\tau}(R)K_{T-\tau}(-R^{-1})/K_T(-1)$ on $SU(N)$, (a) the limit eigenvalue density has two arcs if and only if $\tau<\tau_2(T)$, with the exact $\tau_2$ (winding sectors included); (b) in the two-cut phase the filling number has variance bounded below and $\Pr\{\text{an eigenvalue in the gap}\}\le e^{-\kappa N}$. With (a) and (b), Lemma MC gives $\gamma\le Ce^{-\kappa N}$ for the ring. Exact tools: the character expansion and the determinant form of $K_\tau$. The twin does not read the dimension of space-time (same caveat as row 1753, section 6); the four-dimensional number needs the conditional law of a fine plaquette inside $\mu_V$.
 
 ## 8. Statements of this row
 
@@ -376,12 +426,12 @@ The open number of 4.5 can be computed in a solvable twin. In two dimensions the
 | 5 | Lemma GRIF: under (LOCBAD), almost every background is bad in large volume at fixed $N$ | PROVED (implication); (LOCBAD) open | 4.3 |
 | 6 | Lemma ORB: $\gamma(V)\le j^2/(n\,\mathbb E|K_0(\bar O)|^2)$ at central backgrounds | PROVED (inequality); colour order ARGUED | 4.4 |
 | 7 | Theorem RING-N: the centre-frustrated SU($N$) ring has $2\lfloor N/(2n)\rfloor+1$ components of maximisers; wells with no outer staples for even $N\ge2n$; Corollary RING-N1 | PROVED by hand (float guide agrees with (i)) | 4.5 |
-| 8 | Lemma MC: filling-number test function | PROVED (inequality); two-cut reading ARGUED | 4.5 |
+| 8 | Lemma MC: filling-number test function; Lemma MC′: at odd rank and conjugation symmetry, $\gamma\le Cj\varepsilon^{-2}\nu(A_\varepsilon)/(1-\nu(A_\varepsilon))$ | PROVED (inequalities); two-cut reading ARGUED | 4.5 |
 | 9 | Lemma T′, Lemma D, Lemma G′, Theorem B′, Corollary B′-planar | PROVED (Theorem B′ conditional on (B1′), (B2′)) | 5 |
 | 10 | The frozen-background design cannot reach the fixed-$N$ target | PROVED under (LOCBAD); else ARGUED | 5.4 |
 | 11 | Lemma R: $\mathbb E\tau|1-U_p|^2\ge2\lambda'/(24+\lambda')$; Lemma R2: $\mathbb E\tau|V_c-W_c|^2\ge2/(1+2a')$ | PROVED | 6.2 |
 | 12 | Bałaban's split exists for $\lambda\le\lambda_0(L)$ rank-uniformly and not in $[1,2]$ | ARGUED | 6.2 |
-| 13 | At $\lambda\in[1,2]$, $L=2$ the frustrated plaquette is one-cut | GUESSED | 4.5, 7.3 |
+| 13 | Two-cut criterion $\pi^2\tau_p>T(T-\tau_p)$ for the centre-frustrated ring (2D heat-kernel twin, line approximation); at $L=2$ the window is two-cut for a stiff kernel ($a\gtrsim8$ at $\lambda=1$), one-cut for $a$ of order one and for $L\ge3$ | ARGUED (Pastur step derived; the rest estimates) | 4.6 |
 | 14 | (FG), (FG-typ), (FG-rar) | open | 7.1 |
 
 Twins, in one place. U(1): statements 2, 5, 8, 9 hold and do not read the group; 1 has no U(1) form (no Ricci term); 6 is empty; 7 gives two wells. SU(2): all hold at $N=2$; 7 gives one component (row 1753); the filling number of 8 is locked. Large $N$: 7 and 8 give wells again. So the order is U(1) two wells, SU(2) one, SU($N\ge2n$) many. A design that relies on the SU(2) one-well property does not pass to large rank.
@@ -390,10 +440,10 @@ Twins, in one place. U(1): statements 2, 5, 8, 9 hold and do not read the group;
 
 - No Lean check and no other-provider check of anything in this row.
 - (FG) is not proved for any stiff kernel at any $\lambda\le256/3$. The sup form is not refuted in the window.
-- The two-cut threshold (7.3) is not computed. The large-deviation estimate that turns Lemma MC into $\gamma\le e^{-\kappa N}$ is not proved.
+- The two-cut threshold is estimated (4.6), not proved: line approximation, Gaussian matching, 2D twin. The large-deviation estimate that turns Lemma MC into $\gamma\le e^{-\kappa N}$ is not proved.
 - Lemma EMB rests on row 1753's certificate (author only). Odd $N$ is not treated in 4.1 and 4.5. Unequal couplings in 4.5: only the exact maximiser statement is recorded.
 - The fixed-$N$ polymer form is not written. Check 1715, section 6, lists its missing estimates; 5.4 adds one constraint.
-- Sources not opened in this session: the Bałaban papers and the Sussman-Alpoge outline lines (used through the indexes); Röckner-Wang and Gross-Witten (from memory).
+- Sources not opened in this session: the Bałaban papers and the Sussman-Alpoge outline lines (used through the indexes); Röckner-Wang, Gross-Witten, Pastur, Brézin-Hikami, Bleher-Kuijlaars, Tracy-Widom (from memory; the step taken from Pastur is re-derived in 4.6).
 - Scripts (scratch, outside the repository, `/tmp/lv5-fable-1746/`): `emb_signs.py` (exact, fractions, `python3 -I`; output printed in 4.1); `ringn_float.py` (floats, guide only; output summarised in 4.5). Both ran under `scripts/lab_ops.py numeric-lock` with 69 to 71 percent memory free.
 
 ## Ladder update
@@ -405,10 +455,16 @@ Proposed changes to `library/ladders/LANGEVIN.md` (the lead decides):
 | LV5 | Fluctuation gap for the block-conditioned law, uniform in the background | **Not closed. Sup form: PROVED only for $\frac{256}{3\lambda}+2aL<1$ (Proposition S); not refuted in the window; refuted for frozen-exterior blocks at weak coupling (row 1753; all even $N$ by Lemma EMB; with no outer staples for even $N\ge2n$ by Theorem RING-N).** Replace by LV5a to LV5d | other-provider check of Theorem RING-N, Lemma EMB, Theorem B′ |
 | LV5a (new) | Theorem B′: floor form of Theorem B with good sets (Lemma T′, Lemma D, Lemma G′); planar corollary | PROVED conditional (unchecked), row 1746 | other-provider check |
 | LV5b (new) | (FG-typ): gap at backgrounds that pass finitely many tests, $\lambda\in[1,2]$, stiff kernel | open; the crux; same kind as (PS) with a source (ladder PS, rung PS8w) | one proof lane after LV5c |
-| LV5c (new) | Two-cut threshold $t_2(n)$ of the centre-frustrated ring in the 2D heat-kernel twin; decide the window | open; exact computation specified in 7.3 | exact, then Lean |
+| LV5c (new) | Two-cut threshold of the centre-frustrated ring in the 2D heat-kernel twin, with the filling-number variance and the gap probability (7.3 (a), (b)) | ESTIMATED (4.6, ARGUED): criterion $\pi^2\tau_p>T(T-\tau_p)$; for $L=2$ the window is two-cut for a stiff kernel ($a\gtrsim8$ at $\lambda=1$), one-cut for $a$ of order one or $L\ge3$. Proof open | one proof lane; then the 4D number |
 | LV5d (new) | (FG-rar): bad backgrounds have probability $\le n_ce^{-\kappa N}$; the bad set contains the two-cut backgrounds if LV5c says two cuts | open; tools: (H3) of row 1741, factor of 6.2 | after LV5b fixes the tests |
 | LV5e (new) | Fixed-$N$ form: bad regions integrated, not frozen (Lemma GRIF; Bałaban's large-field step; Theorem T of row 1708 with check 1715) | not written | after LV5b |
 
-Reroute advice. (1) Theorem B in the sup form should not be the target of any lane. Use Theorem B′ for the planar statement. (2) The crux in the window is the typical-background gap, LV5b. It is not a large-field problem, and Bałaban's method does not supply it there. (3) Row 1753's note to LV5 (bound $p_{plaq}$) is right for the easier half: at large $N$ the bad plaquettes are the two-cut ones, the slow variable is a filling number, and the price is $e^{-cN}$ per rank. (4) Ladder CONT should read 4.5: at rank above two the frustrated ring has several wells with no tuned staples, so the SU(2) reading of row 1753 ("the group is read at zero boundary staples") is special to $N=2$.
+Reroute advice. (1) Theorem B in the sup form should not be the target of any lane. Use Theorem B′ for the planar statement. (2) The crux in the window is the typical-background gap, LV5b. It is not a large-field problem, and Bałaban's method does not supply it there. (3) Row 1753's note to LV5 (bound $p_{plaq}$) is right for the easier half: at large $N$ the bad plaquettes are the two-cut ones, the slow variable is a filling number, and the price is $e^{-cN}$ per rank. By 4.6 the choice of kernel matters: with $L=2$ a stiff kernel puts centre-frustrated plaquettes in the two-cut phase inside the window; $a$ of order one or $L\ge3$ keeps them one-cut. (4) Ladder CONT should read 4.5: at rank above two the frustrated ring has several wells with no tuned staples, so the SU(2) reading of row 1753 ("the group is read at zero boundary staples") is special to $N=2$.
 
 Steps 7 to 9 and the ladder update closed at 22:40Z (date -u).
+
+Section 4.6 inserted and sections 7.3, 8, 9 aligned with it at 22:43Z (date -u).
+
+Lemma MC′ added at 22:44Z (date -u).
+
+RESULT: LV5 not closed. PROVED (author only, unchecked): the sup form of (B1) holds only for 256/(3 lambda) + 2aL < 1 (Proposition S) and forces factorization at every background, as does pointwise (B2) (Proposition N); Theorem B' (floor form with good sets: Lemma T', Lemma D, Lemma G') gives planar clustering, not the fixed-N target (Lemma GRIF, conditional); bad backgrounds in large-N form for frozen-exterior blocks: Lemma EMB (row 1753's well at every even N, exact sign check) and Theorem RING-N (the centre-frustrated ring has 2*floor(N/2n)+1 maximiser components with no outer staples; U(1) two, SU(2) one, SU(N >= 2n) at least three); Lemmas MC, MC', ORB (test-function bounds); Lemmas R, R2 (no small field at order-one coupling). ARGUED: the bad backgrounds are two-cut spectra with a filling number at speed N; threshold pi^2 tau_p > T(T - tau_p) (2D twin), which puts lambda in [1,2] with L = 2 at the threshold (two-cut for a stiff kernel, one-cut for a of order one or L >= 3). OPEN: (FG-typ), the fluctuation gap at typical backgrounds in the window (kind of (PS); not shown smaller than the target); (FG-rar); the two-cut threshold as a theorem; the fixed-N polymer form.

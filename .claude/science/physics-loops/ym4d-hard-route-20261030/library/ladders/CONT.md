@@ -6,8 +6,8 @@ Target: extend the checked strong-coupling large-N results (planar uniqueness fo
 
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
-| CT1 | Design: the certificate at one coupling (finite loop set, exact arithmetic, tail bound) and the Lipschitz-in-coupling bound that covers an interval; volume uniformity via a finite-size criterion | done (unchecked): interval certificate; monotone tests need no grid; missing input is a bound on all solutions per interval | 1749 | check 1750 |
-| CT2 | First step: one interval above 19/200 (or above 23/250) certified exactly | done (unchecked): uniqueness to beta <= 193/2000 (margin 0.0031) | 1749 | check 1750 |
+| CT1 | Design: the certificate at one coupling (finite loop set, exact arithmetic, tail bound) and the Lipschitz-in-coupling bound that covers an interval; volume uniformity via a finite-size criterion | done (unchecked): interval certificate; monotone tests need no grid; missing input is a bound on all solutions per interval | 1749 | check 1750 HOLDS |
+| CT2 | First step: one interval above 19/200 (or above 23/250) certified exactly | done and CHECKED (check 1750): uniqueness to beta <= 193/2000, margin >= 3057/10^6, pending Lean | 1749 | Lean |
 | CT3 | The march | mapped (row 1749): present test ends near 0.0966, caps stop at 0.106-0.107, identity-tail tests have a PROVED wall at 1/6; beyond needs signed certificates and the open tail lemma | 1749 | |
 | CT4 | Scale chopping (the other axis): finitely many order-one renormalisation steps as certified computations, joined to Balaban's weak-coupling steps (ladders CARRY, LANGEVIN LV4-LV5) | DESIGNED (row 1751, unchecked): carry X preserved exactly by exact-marginal blocking (budget spent once); infeasible with release constants (2^2803 weak steps); Theorem 2L: no second well for the SU(2) two-link block, two wells for U(1) | 1751 | check 1752; kill test 1753; ladder FLOOR |
 

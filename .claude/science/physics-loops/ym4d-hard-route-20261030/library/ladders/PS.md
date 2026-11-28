@@ -11,6 +11,6 @@ Target (row 1708 section 7): at one order-one beta, a master field W_beta exists
 | PS7 | Restate (PS) for the weak side (row 1716: as stated it fails in the twin weak phase): smaller perturbation class, other norm, or a modified action without a bulk transition | done: (PS') with centre equation (C); twin both phases; HOLDS by check 1727 | 1722 | done | statement that the twin does not refute |
 | PS5 | U(N) twin: the same certificate fails where U(N) is Coulomb (the SU(N) last term is the selective line) | open | | twin test |
 | PS6 = GPU | Joint rung with ladder LD (row 1717 Lemma I): planar uniqueness in a ball with free boundary; (PS) is its linear infinite-volume form | in progress | 1720 | see LD.md |
-| PS8 | (PS'_exact) or quantitative (PS') in 4D | STRONG SIDE PROVED (row 1720, unchecked): unique tracial solution for 0 <= beta <= 19/200, with explicit (PS') constants | 1720 | check 1743 |
+| PS8 | (PS'_exact) or quantitative (PS') in 4D | STRONG SIDE PROVED and CHECKED (row 1720, check 1743 HOLDS): unique tracial solution for 0 <= beta <= 19/200, explicit (PS') constants | 1720 | done |
 | PS8w | PS8 on the weak branch: uniqueness, or a proved coexistence, or the planar pressure jump | in progress | 1744 | |
 | PS9 | Fixed-rank gap: the weak-side connected response where SU(N) and U(N) differ | open | | |

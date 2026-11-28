@@ -16,4 +16,4 @@ Correction from row 1722 (2026-11-28, unchecked): (GPU) and Corollary U as state
 
 Check 1719 (2026-11-28): LD1 HOLDS about the finite-rank centre above its rank cutoff; LD3, LD2a/b, Theorem R, Lemma I (corrected rank scaling) and Corollary U HOLD on their stated inputs; LD2c alone FAILS to control the planar bias; the all-rank planar bound FAILS at rank two. With row 1722, LD reduces to (PS') with (C): rung PS8 (row 1720).
 
-Row 1720 (unchecked): LD4 at large rank PROVED as an implication on 0 < beta <= 19/200 (via PS8 strong side and Lemma I').
+Row 1720 (checked by 1743): LD4 at large rank PROVED as an implication on 0 < beta <= 19/200 (via PS8 strong side and Lemma I').

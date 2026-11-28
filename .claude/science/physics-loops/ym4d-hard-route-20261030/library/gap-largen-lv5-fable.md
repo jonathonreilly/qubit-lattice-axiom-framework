@@ -100,3 +100,144 @@ $$\Big|\frac{2}{N^2}\frac{D_w^2\Phi'(V)}{E(w)}-\frac{2}{N^2}\frac{\operatorname{
 Twins. U(1): (N1) to (N4) and item 3 hold with $N=1$ and say nothing about rank. SU(2): they hold at $N=2$; "variance of order $N^{-2}$" has no content at fixed rank, and the role of $N$ is taken by $\beta$ (row 1753, Corollary W3).
 
 Status of step 3 (22:26Z, date -u): done. Not yet done: the kill test for $\mu_V$ itself (section 4), the changed Theorem B (section 5), the Bałaban comparison (section 6).
+
+## 4. Kill tests for the sup form
+
+Verdict of this section, first: **the sup form of (B1) is not refuted here for the law $\mu_V$ of Theorem B at $\lambda\in[1,2]$.** It is refuted for the frozen-exterior block of row 1753, now at every even rank (Lemma EMB), in a weak-coupling range only. For $\mu_V$ three PROVED implications say what the sup form is equivalent to and what it forces (Lemmas GRIF and ORB, Proposition N). None of them is closed into a counterexample.
+
+### 4.1 Lemma EMB: the second well of row 1753 exists at every even rank
+
+Block, links and $F$ as in row 1753, section 1 (12 fine links of one coarse plaquette, $L_c=2$, coarse links and exterior frozen). For $N=2n$ the SU($N$) block action with the same real coefficients is
+
+$$F_N(U)=N\Big[b\sum_i\operatorname{Re}\operatorname{Tr}P_i+a\sum_i\operatorname{Re}\operatorname{Tr}(V_i^*A_iB_i)+\sum_l\operatorname{Re}\operatorname{Tr}(f_l^*U_l)\Big],$$
+
+and the block law is $\propto e^{F_N}$ ($b=2/\lambda$ for the Wilson law). Embed a quaternion $q$ as $q\otimes1_n$.
+
+**PROVED (by hand, plus one exact check of 20 signs; it rests on Theorem WELL of row 1753, which is an unchecked exact computation).** Let $u^*$ be a critical point of the SU(2) function $F_2$ with negative definite Hessian, at data $(V,f)$. Suppose every term of $F_2$ is positive at $u^*$: the 4 plaquette terms, the 4 block terms and the 12 numbers $\langle f_l,u^*_l\rangle$. Then for every even $N$, $U^*=u^*\otimes1_n$ is a critical point of $F_N$ at the embedded data with negative definite Hessian, and $F_N(u\otimes1_n)=N^2F_2(u)$ for all $u$. For the certificate of row 1753, section 5.2, the sign conditions hold. So the SU($N$) block has a strict local maximum that is not global, for every even $N$, at coarse holonomy $-1$.
+
+*Proof.* $N\operatorname{Re}\operatorname{Tr}(q\otimes1_n)=Nn\operatorname{tr}_2q=N^2\operatorname{Re}q$. This gives $F_N=N^2F_2$ on embedded fields. Split $\mathfrak{su}(2n)=(\mathfrak{su}(2)\otimes\mathrm{Herm}_n)\oplus(1_2\otimes\mathfrak{su}(n))$ and write a tangent as $X_l=\sum_kx_l^k\otimes y_k+1\otimes z_l$, with $(y_k)$ an orthonormal basis of $\mathrm{Herm}_n$ for $\operatorname{tr}(yy')$. Every term of $F_N$ contains each link at most once. At an embedded point:
+
+- First order: a direction $x\otimes y$ gives $N\operatorname{tr}(y)$ times the SU(2) derivative, which is zero. A direction $1\otimes z$ gives a real number times $\operatorname{Re}\operatorname{tr}z=0$.
+- Second order on $\mathfrak{su}(2)\otimes\mathrm{Herm}_n$: the traces factor as $\operatorname{tr}_2(\cdots x^k\cdots x^{k'}\cdots)\operatorname{tr}(y_ky_{k'})$, so the form is $2N\sum_kH_2(x^k)$, with $H_2$ the Hessian of $F_2$. It is negative definite.
+- Second order on $1\otimes\mathfrak{su}(n)$: $1\otimes z$ commutes with every embedded link, so a term $t$ with SU(2) value $\mathrm{val}_t$ gives $-2N\,\mathrm{val}_t\,\|\sum_{l\in t}\pm z_l\|_{HS}^2$. All $\mathrm{val}_t>0$, and each link has its own linear term, so the form is negative definite.
+- Mixed terms: $\operatorname{tr}_2(\cdots x\cdots)$ is real and $\operatorname{tr}(yz)$ is imaginary for $y$ Hermitian and $z$ skew. The real part is zero.
+
+Signs for the certificate: script `emb_signs.py` (fractions only, `python3 -I`, under the numeric lock, memory 71% free). It rebuilds $U^*$ from the vectors $w_l$ printed in row 1753 and evaluates the 8 term values and the 12 numbers $c_l-\sum_{t\ni l}\mathrm{val}_t=\langle f_l,U^*_l\rangle$ exactly. Output:
+
+```
+plaquette terms Re P_i : [0.9461960865484764, 0.9394988564947928, 0.9546058737025697, 0.9530358197218988]
+block terms Re(V*_i A_i B_i): [0.9182202309998458, 0.8671932011251077, 0.8566441326487061, 0.8623161633501367]
+<f,U*> on A: [0.14974394927825538, 0.13361071232641591, 0.0988570108565011, 0.026077962947293556]
+<f,U*> on B: [0.008583682451677713, 0.09330794238009953, 0.12474999364872423, 0.15764801692796446]
+<f,U*> on S: [0.0817680937296248, 0.10230505695673077, 0.09789526980263752, 0.07535830657553155]
+F(U*) = 8.44761636247299 (row 1753 prints 8.44762)
+all 8 term values and all 12 values <f_l,U*_l> strictly positive (exact): True
+```
+
+(The floats are displays of exact rationals. The value of $F(U^*)$ agrees with row 1753, which checks my reading of its conventions. First 16 hex digits of the sha256 of the script: 04dc453572deab50. The script is in the scratch folder /tmp/lv5-fable-1746/. It is not Lean-checked.) $F_N(U^{**})-F_N(U^*)=N^2\cdot0.02129>0$ by row 1753, item 5. The embedded outer staples occur, by the construction of Corollary W1 of row 1753 with embedded links. $\square$
+
+**Corollary EMB-1. PROVED (constants not computed).** For every even $N$ the Poincaré constant of the block law $\propto e^{tF_N}$ is at most $C_Ne^{-t\delta_N/2}$ for all $t>0$, with some $\delta_N>0$. The proof of Corollary W3 of row 1753 applies at each fixed $N$.
+
+**What Lemma EMB does not give. ARGUED.** It does not refute a rank-uniform gap at fixed $\lambda$. On embedded fields the well depth is $N^2b\,\delta$ with $\delta\le0.05$ (row 1753: floats). The block has $12(N^2-1)$ real dimensions. A ball of radius $\rho$ around $U^*$ has Haar mass of order $(\rho/C)^{12N^2}$. The bottleneck bound of W3 becomes $\exp[-N^2(b\delta/2-12\log(C/\rho))]$. It is small only if $b\,\delta>24\log(C/\rho)$. With $\delta=0.05$ and $\log(C/\rho)\approx3$ this is $b>1400$, $\lambda<1.4\cdot10^{-3}$. At $\lambda\in[1,2]$ the classical wells of row 1753 are far below the entropy scale $N^2$ per link. So at order-one $\lambda$ and large $N$ the question is not whether the action has two wells. It is whether the large-$N$ effective functional (action minus entropy, a functional of loop expectations) has two minimisers at some background. That is non-uniqueness of the conditional master field, which is Proposition N, item 1.
+
+Odd $N$: not treated. U(1) twin: row 1753 has two wells with no outer staples (barrier $\ge0.828\min(a,b)$). SU(2): this is Theorem WELL itself.
+
+### 4.2 Why the well of row 1753 does not pass to $\mu_V$
+
+**ARGUED (a limit of what is proved, not a no-go).** Theorem WELL needs outer staples $f_l$ with $|f_l|\le0.33\,b$ on the eight boundary links, where five outer staples of size $b$ meet. So the exterior plaquettes are far from their maximum, at an action cost of order $b$ each. In the block of row 1753 the exterior is frozen. In $\mu_V$ the exterior fine links are integrated and only the coarse lines are held, softly. In the classical regime the exterior relaxes and the tuned staples are lost. With no outer staples on the boundary links, Theorem RING of row 1753 gives one well for SU(2). So row 1753 gives no second well of $\mu_V$. A second well of $\mu_V$ must be made by the coarse field alone, on the whole fine torus. None is known. None was searched for here: the smallest torus ($L=2$, $M=4$) has 1024 links.
+
+### 4.3 Lemma GRIF: in large volume, "almost every background" is the sup form over local patterns
+
+**PROVED (an implication).** Fix $N,\lambda,a,L$. Let $R$ be a finite set of coarse links in a coarse box of side $r$, $O\subset SU(N)^R$ open and not empty, and $g_0>0$. Suppose (LOCBAD): on every torus with $M'\ge r$, every $V$ whose restriction to some translate of $R$ lies in (the translate of) $O$ has $\gamma(V)\le g_0$. Then
+
+$$\mu'\{V:\gamma(V)\le g_0\}\ \ge\ 1-(1-\delta)^{\lfloor M'/r\rfloor^4},\qquad\delta=\mathrm{Haar}(O)\,e^{-2aN^2|R|}.$$
+
+*Proof.* Given $U$, the coarse links are independent and $V_c$ has the density $e^{aN\operatorname{Re}\operatorname{Tr}(V_c^*W_c)}/z_a\ge e^{-2aN^2}$ against Haar measure. So given $U$ each of the $\lfloor M'/r\rfloor^4$ disjoint translates carries the pattern with probability at least $\delta$, independently. $\square$
+
+**Reading.** At fixed $N$ the law of $V$ has finite energy. Every local pattern occurs somewhere in a large volume. So a quenched statement "(B1) for $\mu'$-almost every $V$, uniformly in $M'$" is not weaker than the sup form over all local patterns that are bad for every exterior. This is the Griffiths mechanism of disordered systems. Consequence for the design: at fixed $N$ a two-scale proof with a **frozen** background cannot be volume-uniform unless no such pattern exists. The background must be integrated together with the fine field in the bad regions (Bałaban's large-field step does this; section 6). (LOCBAD) itself is open for SU($N$): the pattern of row 1753 is not bad for every exterior (4.2).
+
+### 4.4 Lemma ORB: colour order at a central background gives a gap of order 1/volume
+
+**PROVED (an inequality).** Let $V$ be central-valued ($V_c\in Z_N$ for all $c$; for example $V=1$, or for even $N$ a field of signs with every coarse plaquette equal to $-1$). Let $x_1,\dots,x_n$ be coarse sites and $\ell_i$ a closed fine path of length $j$ based at $x_i$, the paths with pairwise disjoint link sets. Put $\bar O=\frac1n\sum_iU_{\ell_i}$ and let $K_0(\bar O)$ be the trace-free skew part of $\bar O$. Then
+
+$$\gamma(V)\ \le\ \frac{j^2}{n\;\mathbb E_{\mu_V}|K_0(\bar O)|^2}. \tag{O1}$$
+
+The same holds with the trace-free Hermitian part.
+
+*Proof.* A constant gauge transformation $g$ fixes $V$ and $\Phi$, so $\mu_V$ is invariant under $U_e\mapsto gU_eg^{-1}$. Take $B$ skew, trace-free, $|B|=1$, and $F=\operatorname{Re}\tau(B\bar O)=\tau(BK_0(\bar O))$. By invariance $\mathbb E\bar O$ is scalar, so $\mathbb EF=0$, and $\operatorname{Var}F=\mathbb E\int dg\,\tau(gBg^{-1}K_0)^2=\mathbb E|K_0|^2/(N^2-1)$, because the adjoint representation is irreducible of dimension $N^2-1$. Each link of each path gives at most $1/(nN)$ to the dual gradient, so $|\nabla F|^2\le j^2/(nN^2)$. Divide. $\square$
+
+**Reading.** $\mathbb E|K_0(\bar O)|^2\ge m>0$ uniformly in $n$ is long-range order of the colour direction of small loops, with no parallel transport between the sites: the coarse field $V$ is the transport. If it holds at one central background, then $\gamma(V)\le j^2/(nm)$ and the sup form fails as $M'\to\infty$, at every $N$. So: **the sup form forces $\mathbb E|K_0(\bar O)|^2\le j^2/(n\gamma_f)$ at every central background.**
+
+**ARGUED — where order is expected.** At $V=1$ and finite $a$ the transport along a coarse link is $W_c$ with $\operatorname{Re}\tau(W_c)<1$ (section 6), and the correlation of two colour directions decays with the number of coarse links between them. No order is expected. At a centre-frustrated $V$ in the classical regime the minimiser carries its flux in one colour direction $n$ (Theorem RING (iii) of row 1753 for the ring), the direction is a global zero mode, and a change of $n$ between neighbouring blocks costs kernel energy of order $aN$. In four dimensions a continuous symmetry breaks at low temperature. So order is expected there for stiff $a$ and small $\lambda$. It is not proved, and at $\lambda\in[1,2]$, large $N$, I have no argument for either answer.
+
+Twins. U(1): the adjoint action is trivial and (O1) is empty; the U(1) twin has two wells instead (row 1753, section 6). SU(2): (O1) holds with $N=2$; $K_0$ of a loop is the vector part of its quaternion.
+
+Status of step 4 (22:30Z, date -u): done. Three failed routes to a counterexample for $\mu_V$ are recorded: the transfer of row 1753's well (4.2), a local bad pattern (4.3, hypothesis open), colour order (4.4, input open).
+
+## 5. How Theorem B must change: the floor form (Theorem B′)
+
+The sup form is proved only in the soft window (3.2), and both of its inputs have the same weak point (3.3, item 2). This section proves the version of Theorem B that allows a set of bad backgrounds. Its conclusion is weaker: clustering down to a floor. It gives the planar ($N\to\infty$ first) statement. It does not give the fixed-$N$ target; 5.4 says why and what is missing.
+
+Definition. A law $\nu$ with Dirichlet form $\nu|\nabla F|^2$ satisfies a **weak Poincaré inequality** $(C,\varepsilon)$ if $\operatorname{Var}_\nu(F)\le C\,\nu|\nabla F|^2+\varepsilon\operatorname{osc}(F)^2$ for all smooth $F$. (The name and the use for decay rates are due to Röckner and Wang, J. Funct. Anal. 185 (2001); CITED from memory, not read in this session. The three proofs below are self-contained.)
+
+### 5.1 Lemma T′ (two scales with a good set)
+
+**PROVED.** Setting of Lemma T of row 1741: $\nu$ a law on $SU(N)^\Lambda$ with a smooth positive density, kernel $k_a$, joint law $\hat\nu$, coarse marginal $\nu'$, $n_c$ coarse links. Let $G$ be a Borel set of coarse fields and $p=\nu'(G^c)$. Suppose
+
+- (a) for every $V\in G$ the conditional law $\hat\nu(\cdot|V)$ has Poincaré constant $\ge\gamma_f$;
+- (b) $\nu'$ satisfies a weak Poincaré inequality $(C',\varepsilon')$.
+
+Then $\nu$ satisfies the weak Poincaré inequality $(C,\varepsilon)$ with
+
+$$C=\frac1{\gamma_f}+\frac{a^2L}{\gamma_f^2}\,C',\qquad\varepsilon=\varepsilon'+\frac p4\big(1+a^2N^2n_c\,C'\big). \tag{T′1}$$
+
+*Proof.* Let $F$ be smooth on the fine field, $\bar F(V)=\mathbb E[F|V]$. Then $\operatorname{Var}_\nu(F)=\mathbb E\operatorname{Var}(F|V)+\operatorname{Var}_{\nu'}(\bar F)$.
+
+First term. On $G$ use (a). On $G^c$ use $\operatorname{Var}(F|V)\le\operatorname{osc}(F)^2/4$. So $\mathbb E\operatorname{Var}(F|V)\le\gamma_f^{-1}\nu|\nabla F|^2+\frac p4\operatorname{osc}(F)^2$.
+
+Second term. By (b), $\operatorname{Var}_{\nu'}(\bar F)\le C'\nu'|\nabla_V\bar F|^2+\varepsilon'\operatorname{osc}(\bar F)^2$, and $\operatorname{osc}(\bar F)\le\operatorname{osc}(F)$. For a coarse tangent $w$ of length one, $D_w\bar F=\operatorname{Cov}(F,D_w\Psi|V)$, so $(D_w\bar F)^2\le\operatorname{Var}(F|V)\operatorname{Var}(D_w\Psi|V)$. On $G$, as in Lemma T, this is at most $\gamma_f^{-2}a^2L\,\mathbb E[|\nabla_UF|^2|V]$ ((a) twice and (P5)). On $G^c$: $|D_w\Psi|=aN|\sum_c\operatorname{Re}\operatorname{Tr}(w_cV_c^*W_c)|\le aN^2\sum_c|w_c|\le aN\sqrt{n_c}$ for $N^2E(w)=1$, so $(D_w\bar F)^2\le\frac14\operatorname{osc}(F)^2a^2N^2n_c$. Take the supremum over $w$, integrate, and add. $\square$
+
+With $G$ the whole space, $p=0$ and $\varepsilon'=0$ this is Lemma T.
+
+### 5.2 Lemma D and Lemma G′ (decay and clustering down to a floor)
+
+**PROVED — Lemma D.** Let $P_t$ be the Langevin semigroup of a law $\mu$ on a product of copies of $SU(N)$ with a smooth positive density. If $\mu$ satisfies the weak Poincaré inequality $(C,\varepsilon)$, then for all smooth $F$ and $t\ge0$: $\operatorname{Var}_\mu(P_tF)\le e^{-2t/C}\operatorname{Var}_\mu(F)+\varepsilon\operatorname{osc}(F)^2$.
+
+*Proof.* $y(t)=\operatorname{Var}_\mu(P_tF)-\varepsilon\operatorname{osc}(F)^2$ has $y'=-2\mu|\nabla P_tF|^2\le-\frac2C(\operatorname{Var}_\mu(P_tF)-\varepsilon\operatorname{osc}(P_tF)^2)\le-\frac2Cy$, because $\operatorname{osc}(P_tF)\le\operatorname{osc}(F)$. So $y(t)\le e^{-2t/C}y(0)$ if $y(0)\ge0$, and $y(t)\le0$ if not. $\square$
+
+**PROVED — Lemma G′.** Fix $\lambda>0$, $N\ge2$, $M\ge3$ and put $c=48e/\lambda$. If the Wilson law $\mu$ satisfies the weak Poincaré inequality $(C,\varepsilon)$, then for all smooth $F,H$ with link supports $A,B$ at distance $d$, with $m=1/(1+cC)$,
+
+$$|\operatorname{Cov}_\mu(F,H)|\le\Big(\frac1c+C\Big)L(F)L(H)e^{-md}+\sqrt{2\varepsilon C}\,e^{-md/2}\big[L(F)\operatorname{osc}(H)+L(H)\operatorname{osc}(F)\big]+2\varepsilon\operatorname{osc}(F)\operatorname{osc}(H). \tag{G′1}$$
+
+*Proof.* As in Lemma G of row 1741: $\operatorname{Cov}_\mu(F,H)=\mu[\operatorname{Cov}_{P_T(U,\cdot)}(F,H)]+\operatorname{Cov}_\mu(P_TF,P_TH)$. By (4) of row 1709 with $\rho=1$ and $c_1\le c$ the first term is at most $L(F)L(H)e^{-d}e^{2cT}/c$. For the second term, $\operatorname{Var}_\mu(F)\le C\,L(F)^2+\varepsilon\operatorname{osc}(F)^2$ and Lemma D give $\operatorname{Var}_\mu(P_TF)\le e^{-2T/C}C\,L(F)^2+2\varepsilon\operatorname{osc}(F)^2$, so $\operatorname{Var}_\mu(P_TF)^{1/2}\le e^{-T/C}\sqrt C\,L(F)+\sqrt{2\varepsilon}\operatorname{osc}(F)$. Use Cauchy-Schwarz and choose $T=d/[2(c+1/C)]$: then $-d+2cT=-2T/C=-md$. $\square$
+
+### 5.3 Theorem B′ and the planar corollary
+
+**PROVED, conditional — Theorem B′ (floor form of Theorem B).** Fix $\lambda>0$, $N\ge2$, $L\ge2$, $n\ge1$, $M=L^nM'\ge3$ and a tower as in row 1741 with $a_k\le a$. Let $G_k$ be a Borel set of level-$k$ fields, $p_k=\mu_k(G_k^c)$, and $n_k$ the number of level-$k$ links. Suppose
+
+- **(B1′)** for $k=1,\dots,n$ and every $V^{(k)}\in G_k$, the law of $V^{(k-1)}$ given $V^{(k)}$ has Poincaré constant $\ge\gamma_f>0$;
+- **(B2′)** the top law $\mu_n$ satisfies a weak Poincaré inequality $(C_n,\varepsilon_n)$.
+
+Define downward $C_{k-1}=\gamma_f^{-1}+\theta C_k$, $\theta=a^2L/\gamma_f^2$, and $\varepsilon_{k-1}=\varepsilon_k+\frac{p_k}4(1+a^2N^2n_kC_k)$. Then the Wilson law satisfies the weak Poincaré inequality $(C_0,\varepsilon_0)$, and (G′1) holds with $C=C_0$, $\varepsilon=\varepsilon_0$.
+
+*Proof.* Lemma T′ for $\nu=\mu_{k-1}$, from $k=n$ down to $k=1$ (the constants are monotone in $\gamma_f$ and $a_k$). Then Lemma G′. $\square$
+
+With $G_k$ everything and $\varepsilon_n=0$ this is Theorem B of row 1741 in the form of check 1745.
+
+**PROVED — Corollary B′-planar.** Let the hypotheses hold for all $N\ge N_0$ with $\gamma_f,C_n,a,L,n$ independent of $N$ and $M'$, and let $N^2\varepsilon_0(N,M')\to0$ as $N\to\infty$ along a family of tori (for example $\varepsilon_n=0$, $p_k\le e^{-\kappa N}$ and $n_1\le e^{\kappa N/2}$). Then for normalized loops $l,l'$ of lengths $j,j'$ at distance $d$,
+
+$$\limsup_{N\to\infty}N^2\big|\operatorname{Cov}_\mu(\operatorname{Re}\tau U_l,\operatorname{Re}\tau U_{l'})\big|\le\Big(\frac1c+C_0\Big)jj'\,e^{-md},\qquad m=\frac1{1+cC_0}.$$
+
+*Proof.* $L(\operatorname{Re}\tau U_l)\le j/N$ and $\operatorname{osc}\le2$ in (G′1). $\square$
+
+This is exponential decay of the leading connected loop correlator, uniform in the volume in the stated order of limits. At fixed $N$ it holds for distances up to $d\approx\frac1m\log\frac1{8N^2\varepsilon_0}$, which is of order $\kappa N/m$ in the example.
+
+### 5.4 What Theorem B′ does not give, and why the frozen-background design stops here
+
+1. **Not the target of row 1709.** The target is uniform in the volume at fixed $N\ge N_0$. In (T′1) the floor carries the factor $p\,n_c$. For a per-block bad probability $q$ one has $p\approx q\,n_c$ at best. So $\varepsilon_0\to\infty$ with the volume at fixed $N$.
+2. **The volume factor is not a defect of the proof alone.** PROVED under (LOCBAD) by Lemma GRIF: at fixed $N$, in a large volume, almost every background contains every local pattern. A design that freezes the background and asks the fluctuation law for a gap is then exactly as strong as the sup form. ARGUED: to reach the fixed-$N$ target the bad regions must not be frozen. They must be integrated with their own a priori bound (a small factor per bad block from the action of the configuration itself), and the gap or decay must be proved only through good regions. This is the architecture of Bałaban's large-field step (section 6) and of Theorem T of row 1708; check 1715, section 6, items 2 and 3, lists the two estimates it needs (a response estimate on good regions with holes and fixed exteriors; factorization across good regions). Sections 4.1 to 4.3 add one constraint to that list: the response estimate cannot be uniform in the frozen exterior of a good region either (row 1753 and Lemma EMB are exactly a frozen exterior that makes a second well). "Good" must be a property of the whole neighbourhood, fine field included.
+3. **Equivalence test (rule "equivalent is not progress").** I cannot show that (B1′) with (B2′) is smaller than the target. For $a\to0$ the fluctuation law tends to the Wilson law and (B1′) is the target. For a stiff kernel (B1′) is a one-scale statement (correlations are cut at the block scale $L$ by the pinned lines), and (B2′) carries the multi-scale part. No proof route for the stiff case at $\lambda\in[1,2]$ is on file; section 6 says why Bałaban's route does not apply there. So Theorem B′ is a correct replacement of Theorem B. It is not a reduction of the crux.
+
+Twins. Lemma T′, Lemma D, Lemma G′ (with the U(1) form of Lemma 2 of row 1709) and Theorem B′ hold for every compact group; they do not read the group. For U(1) at weak coupling (B2′) fails for every finite tower (the top law is massless), so nothing false follows. SU(2): all hold at $N=2$; the floor is small only if $p_k$ is small, and at fixed rank the only small parameter for $p_k$ is $e^{-c\beta}$.
+
+Status of step 5 (22:31Z, date -u): done.

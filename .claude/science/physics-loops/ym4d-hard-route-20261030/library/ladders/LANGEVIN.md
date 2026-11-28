@@ -4,7 +4,7 @@ Target (row 1709, library/gap-largen-build-astra62.md): for lambda = g^2 N in [1
 
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
-| LV1 | Theorem 4 and the identities (1)-(5), (13), (14), (18), (21), (23), (24) | PROVED (unchecked) | 1709 | check 1731 |
+| LV1 | Theorem 4 and the identities (1)-(5), (13), (14), (18), (21), (23), (24) | PROVED, HOLDS by check 1731 (Opus; wording corrections; counts of Lemmas 8, 13, 18 not rederived) | 1709 | done |
 | LV2 | A positive local form Q satisfying (6) at one lambda in [1, 2]: must use matrix (colour-plane) weights, not scalar trace weights (Lemma 5), and survive the expansion (24) of planes chosen after observation | in progress | 1732 | form written, inequality proved or certified exactly |
 | LV3 | Certified search for Q: (6) is a finite polynomial inequality, so a sum-of-squares certificate in exact arithmetic (Lemma OU of row 1682 for rounding) can prove it; Lean-check the certificate | open | | Lean kernel |
 | LV4 | Running coupling: carry the comparison to a blocked action (row 1709 section 8) | open | | |

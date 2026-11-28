@@ -6,7 +6,9 @@ Target: extend the checked strong-coupling large-N results (planar uniqueness fo
 
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
-| CT1 | Design: the certificate at one coupling (finite loop set, exact arithmetic, tail bound) and the Lipschitz-in-coupling bound that covers an interval; volume uniformity via a finite-size criterion | in progress | 1749 | written spec, checked |
-| CT2 | First step: one interval above 19/200 (or above 23/250) certified exactly | in progress | 1749 | exact certificate |
-| CT3 | The march: grid refined where the margin shrinks; record the margin curve and where it closes | open | | exact certificates, Lean-checkable |
-| CT4 | Scale chopping (the other axis): finitely many order-one renormalisation steps as certified computations, joined to Balaban's weak-coupling steps (ladders CARRY, LANGEVIN LV4-LV5) | open | | |
+| CT1 | Design: the certificate at one coupling (finite loop set, exact arithmetic, tail bound) and the Lipschitz-in-coupling bound that covers an interval; volume uniformity via a finite-size criterion | done (unchecked): interval certificate; monotone tests need no grid; missing input is a bound on all solutions per interval | 1749 | check 1750 |
+| CT2 | First step: one interval above 19/200 (or above 23/250) certified exactly | done (unchecked): uniqueness to beta <= 193/2000 (margin 0.0031) | 1749 | check 1750 |
+| CT3 | The march | mapped (row 1749): present test ends near 0.0966, caps stop at 0.106-0.107, identity-tail tests have a PROVED wall at 1/6; beyond needs signed certificates and the open tail lemma | 1749 | |
+| CT4 | Scale chopping (the other axis): finitely many order-one renormalisation steps as certified computations, joined to Balaban's weak-coupling steps (ladders CARRY, LANGEVIN LV4-LV5) | in progress (design) | 1751 | |
+
+Row 1749 finding: coupling chopping cannot reach the continuum; the SU(2) target needs scale chopping (CT4).

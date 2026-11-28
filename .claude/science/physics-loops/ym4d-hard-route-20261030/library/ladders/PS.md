@@ -12,5 +12,5 @@ Target (row 1708 section 7): at one order-one beta, a master field W_beta exists
 | PS5 | U(N) twin: the same certificate fails where U(N) is Coulomb (the SU(N) last term is the selective line) | open | | twin test |
 | PS6 = GPU | Joint rung with ladder LD (row 1717 Lemma I): planar uniqueness in a ball with free boundary; (PS) is its linear infinite-volume form | in progress | 1720 | see LD.md |
 | PS8 | (PS'_exact) or quantitative (PS') in 4D | STRONG SIDE PROVED and CHECKED (row 1720, check 1743 HOLDS): unique tracial solution for 0 <= beta <= 19/200, explicit (PS') constants | 1720 | done |
-| PS8w | PS8 on the weak branch: uniqueness, or a proved coexistence, or the planar pressure jump | OPEN (row 1744, unchecked): exact weak-side solutions exist for beta >= 2; continuation from the flat field cannot give uniform uniqueness; coexistence reduces to a zero-leakage spectral test (11) | 1744 | check queued |
+| PS8w | PS8 on the weak branch: uniqueness, or a proved coexistence, or the planar pressure jump | OPEN (row 1744, check 1748 HOLDS): exact weak-side solutions for beta >= 2; continuation from the flat field cannot give uniform uniqueness; test (11) would REFUTE (PS') at that beta (coexistence), zero-leakage open | 1744 | done |
 | PS9 | Fixed-rank gap: the weak-side connected response where SU(N) and U(N) differ | open | | |

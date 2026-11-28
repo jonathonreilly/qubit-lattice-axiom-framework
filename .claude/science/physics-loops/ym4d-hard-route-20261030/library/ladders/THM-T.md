@@ -5,8 +5,11 @@ Check 1715 found the architecture of Theorem T incomplete. These are the missing
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
 | T1 | A response equation on good regions: for the change caused by a boundary condition or a second insertion, a source localised at the perturbation and errors bounded by a small multiple of the response, on regions with holes and fixed exteriors | built WITH a floor exp(-c N^(2/3)) (unchecked): exact centred response equation, errors small on sequences of <= N^(2/3) letters | 1724 | proof, checked |
-| T2 | Control of long words under pinning finitely many short traces (check 1715 shows pinning gives no relative error for long words) | split: T2-N, the high-multiplicity N^-2 terms (degenerate row (tr p)^(N^2)) | 1730 | |
-| T1-C | The centre row of the response equation, an order-one tilt (Z-lin), where SU(N) differs from U(N); with (RESP-Lip) | in progress | 1730 | proof, checked |
+| T2 | Control of long words under pinning finitely many short traces | T2-N bounded, not uniform: floor exp(-c N^(2/(1+q))); not needed for a gap if CONV holds | 1730 | |
+| T1-C | The centre row of the response equation (Z-lin) | REFUTED in the one-plaquette twin (row 1730, unchecked); rerouted to VORT and RESP-Q | 1730 | check 1733 |
+| VORT | Plaquette winding suppression: P(n_p != 0) <= C exp(-c_v beta), uniform in N >= 3, region and boundary; sharper: no eigenvalue of U_p within gamma of -1 | in progress | 1734 | proof, checked |
+| RESP-Q | Response hypothesis with the SU(N) operator and a winding row delta(Theta_p^(J)) = 0; false for U(N), absent for U(1) | in progress | 1734 | proof or refutation |
+| CONV | Total variation at one scale from short-loop responses (degree up to N^2 against Theorem R's degree < N); GUESSED route: relative entropy and a strictly convex rate function | open | | needed for a gap |
 | T3 | Bad regions, including the exterior collar, as a convergent expansion of the law (factorisation or conditional mixing across good regions; signed cutoff terms) | open | | |
 | T4 | The rank count N0 with every cost paid (reads per cube, loop letters, diameter factor) | open | | |
 | T5 | Transfer conclusion: floor-free clustering with translation-uniform constants gives a transfer gap | HOLDS AFTER CORRECTION (check 1715) | 1708, 1715 | done |

@@ -9,4 +9,7 @@ Target (row 1706 section 3.5; check 1422): for K < K' and one fixed physical box
 | CA2a | Estimate (10) of row 1711: difference of first variations at the reconstructed old datum against the flat datum, at most C_cut times the strip norm, on the planar class; or a refuting pair | VACUOUS (check 1737): (8d) is not realised for tau != 0, so (10) holds only on the flat pair; no rate | 1718 | done, no content |
 | CA3 | Summation over K with constants fixed before K | open | | |
 | CA4 | Not equivalent to the assumed input (E3) of the account | open | | stated test |
-| CA2b | The local and near-(8d) data that carry a real displacement (wrapping included), then the remaining strip-density factors, with a rate | PROVED on stated subclasses (row 1738, unchecked); OPEN on native displacements: first missing estimate (5), reducing on the clear Cartan row to the based fine plaquette (6) | 1738 | check 1756 |
+| CA2b | The local and near-(8d) data that carry a real displacement (wrapping included), then the remaining strip-density factors, with a rate | PROVED on stated subclasses (row 1738, unchecked); OPEN on native displacements: first missing estimate (5), reducing on the clear Cartan row to the based fine plaquette (6) | 1738 | check 1756: VACUOUS on the clear-row subclass; open content at non-raw inputs |
+| CA2c | First exhibit an admitted pair with a real displacement at a NON-RAW input (box fields, ejected multipliers, restored fields, lower graphs), then bound it | queued | 1758 | pair exhibited, then proof |
+
+Lesson (checks 1737, 1756): twice a carry rung was proved on a vacuous class. Every carry rung must now first exhibit an admitted pair with a real displacement.

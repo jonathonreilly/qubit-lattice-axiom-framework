@@ -9,7 +9,7 @@ Check 1715 found the architecture of Theorem T incomplete. These are the missing
 | T1-C | The centre row of the response equation (Z-lin) | REFUTED in the one-plaquette twin (row 1730, unchecked); rerouted to VORT and RESP-Q | 1730 | check 1733 |
 | VORT | Plaquette winding suppression: P(n_p != 0) <= C exp(-c_v beta), uniform in N >= 3, region and boundary; sharper: no eigenvalue of U_p within gamma of -1 | in progress | 1734 | proof, checked |
 | RESP-Q | Response hypothesis with the SU(N) operator and a winding row delta(Theta_p^(J)) = 0; false for U(N), absent for U(1) | in progress | 1734 | proof or refutation |
-| CONV | Total variation at one scale from short-loop responses (degree up to N^2 against Theorem R's degree < N); GUESSED route: relative entropy and a strictly convex rate function | open | | needed for a gap |
+| CONV | Total variation at one scale from short-loop responses (degree up to N^2 against Theorem R's degree < N); GUESSED route: relative entropy and a strictly convex rate function | open | | needed for a gap; queued 1736 (Mini) |
 | T3 | Bad regions, including the exterior collar, as a convergent expansion of the law (factorisation or conditional mixing across good regions; signed cutoff terms) | open | | |
 | T4 | The rank count N0 with every cost paid (reads per cube, loop letters, diameter factor) | open | | |
 | T5 | Transfer conclusion: floor-free clustering with translation-uniform constants gives a transfer gap | HOLDS AFTER CORRECTION (check 1715) | 1708, 1715 | done |

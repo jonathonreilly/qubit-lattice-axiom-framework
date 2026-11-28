@@ -12,3 +12,5 @@ Target: extend the checked strong-coupling large-N results (planar uniqueness fo
 | CT4 | Scale chopping (the other axis): finitely many order-one renormalisation steps as certified computations, joined to Balaban's weak-coupling steps (ladders CARRY, LANGEVIN LV4-LV5) | DESIGNED (row 1751, unchecked): carry X preserved exactly by exact-marginal blocking (budget spent once); infeasible with release constants (2^2803 weak steps); Theorem 2L: no second well for the SU(2) two-link block, two wells for U(1) | 1751 | check 1752: X transport, step count (corrected), Theorem 2L HOLD; the 2^2803 weak-step claim FAILS (floor is not an error constant) |
 
 Row 1749 finding: coupling chopping cannot reach the continuum; the SU(2) target needs scale chopping (CT4).
+
+Kill test (row 1753, unchecked): a second well of the SU(2) frustrated coarse-plaquette block exists at coarse holonomy -1 with tuned outer staples (exact certificate); barriers small (about 0.05 beta, floats); order-one steps not killed; open: p_plaq.

@@ -5,6 +5,7 @@ Target (row 1709, library/gap-largen-build-astra62.md): for lambda = g^2 N in [1
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
 | LV1 | Theorem 4 and the identities (1)-(5), (13), (14), (18), (21), (23), (24) | PROVED, HOLDS by check 1731 (Opus; wording corrections; counts of Lemmas 8, 13, 18 not rederived) | 1709 | done |
-| LV2 | A positive local form Q satisfying (6) at one lambda in [1, 2]: must use matrix (colour-plane) weights, not scalar trace weights (Lemma 5), and survive the expansion (24) of planes chosen after observation | in progress | 1732 | form written, inequality proved or certified exactly |
-| LV3 | Certified search for Q: (6) is a finite polynomial inequality, so a sum-of-squares certificate in exact arithmetic (Lemma OU of row 1682 for rounding) can prove it; Lean-check the certificate | open | | Lean kernel |
-| LV4 | Running coupling: carry the comparison to a blocked action (row 1709 section 8) | open | | |
+| LV2 | A positive local form Q satisfying (6) at one lambda in [1, 2]: must use matrix (colour-plane) weights, not scalar trace weights (Lemma 5), and survive the expansion (24) of planes chosen after observation | not closed (row 1732, unchecked): one-link instance decided (no form for g > 1); a form of radius R needs R >= (L_c - 5)/2 | 1732 | check 1739 |
+| LV2b | Exact certificate pushed from lambda > 96 toward smaller lambda with radius 0, 1, 2 | in progress | 1741 | exact inequality |
+| LV3 | Certified search for Q | format designed; base certificate at lambda > 96 (Q = E, 60 squares per site) verified exactly (row 1732, unchecked) | 1732 | Lean kernel |
+| LV4 | Blocked form: (6) for a blocked law at effective strong coupling implies clustering at order-one lambda (needed since R >= (L_c - 5)/2) | in progress | 1741 | first lemma proved |

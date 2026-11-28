@@ -241,3 +241,53 @@ This is exponential decay of the leading connected loop correlator, uniform in t
 Twins. Lemma T′, Lemma D, Lemma G′ (with the U(1) form of Lemma 2 of row 1709) and Theorem B′ hold for every compact group; they do not read the group. For U(1) at weak coupling (B2′) fails for every finite tower (the top law is massless), so nothing false follows. SU(2): all hold at $N=2$; the floor is small only if $p_k$ is small, and at fixed rank the only small parameter for $p_k$ is $e^{-c\beta}$.
 
 Status of step 5 (22:31Z, date -u): done.
+
+### 4.5 Theorem RING-N: at large rank the centre-frustrated ring has several wells with no outer staples
+
+Row 1753 found: U(1) has two wells at coarse flux $\pi$ with no outer staples; SU(2) has one (Theorem RING) and needs tuned staples for a second. The next statement gives the answer for all even ranks. It changes the picture at large $N$.
+
+**Theorem RING-N. PROVED (by hand, author only).** Let $n\ge3$, $N\ge2$ even, and
+
+$$\mathcal C=\{(R_1,\dots,R_n)\in SU(N)^n:\ R_nR_{n-1}\cdots R_1=-1\},\qquad\mathcal E=\sum_{i=1}^n\operatorname{Re}\operatorname{Tr}R_i .$$
+
+(i) $\max_{\mathcal C}\mathcal E=Nn\cos(\pi/n)$.
+(ii) The maximisers are exactly the points $R_1=\dots=R_n=\cos(\pi/n)+i\sin(\pi/n)\,S$ with $S=S^*$, $S^2=1$, and $k=\frac12(N+\operatorname{tr}S)$ subject to $2k-N\in2n\mathbb Z$.
+(iii) The set of maximisers has exactly $2\lfloor N/(2n)\rfloor+1$ connected components, one Grassmannian $\mathrm{Gr}(k,N)$ for each allowed $k$. For $N<2n$ there is one component ($k=N/2$). For $N\ge2n$ there are at least three.
+
+*Proof.* (i) Scalar step: if $\alpha_i\in[0,\pi]$ and $\sum_i\alpha_i\ge\pi$, then $\sum_i\cos\alpha_i\le n\cos(\pi/n)$, with equality only at $\alpha_i=\pi/n$. Indeed cosine decreases on $[0,\pi]$, so assume $\sum\alpha_i=\pi$. If all $\alpha_i\le\pi/2$, use strict concavity of cosine on $[0,\pi/2]$. If $\alpha_1>\pi/2$, the others sum to $x=\pi-\alpha_1<\pi/2$ and by concavity the sum is at most $h=-\cos x+(n-1)\cos\frac x{n-1}$; $dh/dx=\sin x-\sin\frac x{n-1}>0$ for $0<x<\pi/2$, so $h$ is below its value at $x=\pi/2$, which is a value of the first case with unequal angles.
+Matrix step. Fix an orthonormal basis $(e_j)$ of $\mathbb C^N$ and put $\psi^j_0=e_j$, $\psi^j_i=R_i\psi^j_{i-1}$. Each family $(\psi^j_i)_j$ is an orthonormal basis, so $\operatorname{Re}\operatorname{Tr}R_i=\sum_j\operatorname{Re}\langle\psi^j_{i-1},\psi^j_i\rangle=\sum_j\cos\alpha^j_i$, where $\alpha^j_i\in[0,\pi]$ is the distance of the two unit vectors on the real sphere $S^{2N-1}$. The constraint gives $\psi^j_n=-e_j$, at distance $\pi$ from $e_j$. By the triangle inequality $\sum_i\alpha^j_i\ge\pi$. The scalar step and the sum over $j$ give $\mathcal E\le Nn\cos(\pi/n)$. The points of (ii) reach the bound: $R=e^{i(\pi/n)S}$ and $R^n=e^{i\pi S}=-1$.
+(ii) Let $\mathcal E$ reach the bound. Every unit vector $\psi$ is a member of a basis, so its chain $\psi_i=R_i\cdots R_1\psi$ has all steps equal to $\pi/n$ and total length $\pi$. A chain of total length $\pi$ between antipodal points lies on one great half circle: $\psi_i=\cos(i\pi/n)\psi+\sin(i\pi/n)\eta$ with $\operatorname{Re}\langle\psi,\eta\rangle=0$, $|\eta|=1$. For $i=1$: $\operatorname{Re}\langle\psi,R_1\psi\rangle=\cos(\pi/n)$ for all unit $\psi$, so the Hermitian part of $R_1$ is $\cos(\pi/n)$, and $R_1=\cos(\pi/n)+i\sin(\pi/n)S$ with $S$ Hermitian. Unitarity gives $S^2=1$. Then $\eta=iS\psi$ and $\psi_i=e^{i(i\pi/n)S}\psi=R_1^i\psi$ for all $\psi$, so $R_i\cdots R_1=R_1^i$ and $R_i=R_1$. Last, $\det R_1=e^{i(\pi/n)(2k-N)}=1$.
+(iii) $k$ is continuous and integer-valued on the set of maximisers, and each $\mathrm{Gr}(k,N)$ is connected. The allowed $k$ are $N/2+nm$ with $|m|\le N/(2n)$. $\square$
+
+**Where the ring occurs. PROVED (same reductions as row 1753, which do not read the group).** (a) Hard kernel: one coarse plaquette with $L_c=2$, the eight boundary links frozen with coarse holonomy $-1$, no outer staples on the four spokes. With $R_i=S_iK_iS_{i+1}^{-1}$ the block action is $bN\,\mathcal E$ with $n=4$, and the remaining variable $S_1$ is free. So for even $N\ge8$ the block has at least three components of global maximisers. For $N=8$ they are $k=0$ and $k=8$ (all four fine plaquettes equal to the centre element $e^{\mp i\pi/4}$) and $k=4$. (b) Soft kernel with $a=b$ and no outer staples: Lemma RED of row 1753 gives the ring with $n=8$; even $N\ge16$.
+
+**Corollary RING-N1. PROVED (constants not computed).** In case (a) or (b) with at least three components, the block law $\propto e^{t\,bN\mathcal E}$ has Poincaré constant at most $Ce^{-t\delta/2}$ for all $t>0$, with $\delta>0$. The wells persist for all outer staples of size below some $f_0>0$. *Proof.* Let $\mathcal M_k$ be one component, $r$ less than half its distance to the others, and $\delta$ the gap between $\max\mathcal E$ and the maximum of $\mathcal E$ on the shell $r/2\le\operatorname{dist}(\cdot,\mathcal M_k)\le r$; $\delta>0$ by compactness. Use the test function of Corollary W3 of row 1753 with the ball replaced by the $r$-neighbourhood of $\mathcal M_k$. A perturbation of sup norm below $\delta/4$ keeps a gap $\delta/2$ on the shell. $\square$
+
+**Twin table for the centre-frustrated ring with no outer staples** ($n$ bonds, equal couplings):
+
+| group | components of maximisers | source |
+|---|---|---|
+| U(1) | 2 | row 1753, section 6 |
+| U($N$) | $N+1$ (no determinant condition; ARGUED from the proof above) | this row |
+| SU(2) | 1 (a 2-sphere) | row 1753, Theorem RING; (iii) with $N=2$ |
+| SU($N$), even, $N<2n$ | 1 | (iii) |
+| SU($N$), even, $N\ge2n$ | $2\lfloor N/(2n)\rfloor+1\ge3$ | (iii) |
+
+Not treated: odd $N$ (then $-1\notin SU(N)$; for a central twist $e^{2\pi im/N}$ the bound of (i) is not reached and the maximisers are not found here); unequal couplings (then the determinant condition leaves only $k=N/2$ as an exact maximiser).
+
+**Lemma MC (the test function for a fluctuating filling number). PROVED (an inequality).** Let $\ell$ be a closed fine path of length $j$ that uses each link once, $g$ a smooth real function on the circle, and $F=\tau(g(U_\ell))=\frac1N\sum_kg(\theta_k)$, $\theta_k$ the eigenvalue angles of $U_\ell$. For every law $\nu$ on fine fields with Poincaré constant $\gamma$,
+
+$$\gamma\operatorname{Var}_\nu(F)\le\frac j{N^2}\,\mathbb E_\nu\Big[\frac1N\sum_kg'(\theta_k)^2\Big]\le\frac{j\,\|g'\|_\infty^2}{N^2}\,\mathbb E_\nu\big[\text{fraction of the }\theta_k\text{ in }\operatorname{supp}g'\big]. \tag{MC}$$
+
+*Proof.* $g(U)=\sum_m\hat g_mU^m$, so $F$ is smooth and its derivative along $U_\ell e^{tZ}$ is $\tau(-ig'(U_\ell)Z)$. A unit step on one link gives a skew $Z$ with $|Z|=1/N$. By the trace Cauchy-Schwarz inequality each link gives at most $|g'(U_\ell)|^2/N^2$ to $|\nabla F|^2$. $\square$
+
+**Reading (ARGUED).** Take $g=1$ near one group of eigenvalue angles and $g=0$ near the other. Then $NF$ is the filling number $k$ and $g'$ lives in the gap between the groups. If, at a background, the eigenvalue density of $U_\ell$ has two arcs (two cuts) and $k$ fluctuates, then $\operatorname{Var}(NF)\ge c$ and the right side of (MC) is the probability of an eigenvalue in the gap, of order $e^{-\kappa N}$. So $\gamma\le Ce^{-\kappa N}$. The determinant does not lock $k$: a shift of $k$ by one is repaired by a common phase of size $1/N$ on all colours, at an action cost of order $b(2k-N)^2/N$ per plaquette, so $k$ fluctuates on the scale $\sqrt{N/b}$. This gives the large-$N$ form of the large-field problem:
+
+- The bad backgrounds are those at which some loop has a **two-cut** conditional spectrum. The slow variable is the filling number. The bottleneck is one eigenvalue crossing the gap: speed $N$, not $N^2$. A centre-frustrated coarse plaquette (holonomy $-1$ on $r\ge1$ colours) is such a background when the coupling is weak enough that the arcs at $\pm\pi/L^2$ do not merge. The price of the background is $e^{-cNr}$.
+- The U(1) wells are the case $N=1$ ("one eigenvalue, two arcs"). SU(2) is the exception: its two eigenvalues are tied, $k=1$ always, and the two U(1) wells are joined by a rotation (Theorem RING). From $N=3$ on the filling number is free again. So the one-well property of SU(2) does not extend to large rank. (For $N\ge3$ odd and for small even $N$ this is ARGUED from the soft determinant; the exact classical statement is (iii).)
+- Whether this kills the sup form at $\lambda\in[1,2]$ is a question about one number: do the arcs merge? For a plaquette with the Gross-Witten law at coupling $\lambda_{GW}$ the arc ends at $2\arcsin\sqrt{\lambda_{GW}/2}$ (CITED from memory: Gross and Witten 1980, not read here). At $\lambda_{GW}=1/2$ this is $\pi/3>\pi/4$. So for $L=2$ and $\lambda\in[1,2]$ I expect one cut and no kill; two cuts need roughly $\lambda\lesssim0.2$. GUESSED; no computation of the conditional density was made. The threshold is rank-uniform, in contrast to the classical wells of 4.1, which need $\lambda\lesssim10^{-3}$.
+
+For $\mu_V$ the mechanism needs no tuned exterior (each colour sits in a U(1) well, and row 1753 shows the U(1) wells need no outer staples). So, ARGUED: at weak coupling (two-cut range) the sup form fails for $\mu_V$ at centre-frustrated backgrounds, with $\gamma(V)\le e^{-\kappa N}$. Not proved: it needs the two-cut large-deviation estimate for $\mu_V$.
+
+Status of step 4b: done (time on the next line).
+- Step 4b closed at 22:37Z (date -u).

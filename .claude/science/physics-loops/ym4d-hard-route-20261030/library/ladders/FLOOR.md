@@ -4,6 +4,6 @@ Row 1751 (CONT rung CT4): the release (Sussman-Alpoge) floor g^-2 > 2^2800 leave
 
 | Rung | Statement | Status | Row | Gate |
 |---|---|---|---|---|
-| FL1 | Locate in the account the weak-coupling block step and every constant that sets the floor; say which are artefacts of the proof and which are structural | open | | CITED with lines |
+| FL1 | Locate in the account the weak-coupling block step and every constant that sets the floor; say which are artefacts of the proof and which are structural | queued | 1754 | CITED with lines |
 | FL2 | One block step with explicit constants and threshold y_a, for the exact-marginal blocking of row 1751 (which preserves the purity carry X) | open | | proof, checked |
 | FL3 | Lower y_a to a size where the certified order-one steps are few | open | | |

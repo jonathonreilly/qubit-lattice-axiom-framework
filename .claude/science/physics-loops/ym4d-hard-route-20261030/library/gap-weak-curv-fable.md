@@ -63,3 +63,33 @@ Proof. The mk real coordinates (d a)_p^colour have covariance at most (v/y) I wi
 At s = 1/16 the price is 6400. This is a price for the Gaussian with form y K_j. It is not a bound on a Wilson history (same caveat as row 1860 L238).
 
 **What Part 1 does not show.** The interacting fibre law at depth j has quadratic part y_j K_j plus one-loop terms and is not Gaussian. (b) says nothing about it. That is Lemma PC (depth 0) and the hypothesis (RF_j) (depth j).
+
+## 4. Part 2. Lemma PC: the object, and the float guide's build (step log)
+
+**Object (CITED: `library/gap-weak-exterior-astra62.md` L34-L52, L132-L134, L199).** Per cell: 80 tree links set to 1 (root paths in increasing axis order); 136 free internal links, each tied to the parallel link one step nearer the root in its largest displaced higher direction by a plaquette variable G_i; on each positive face 27 crossings U_e = T_near(e)^(-1) w_c S_e T_far(e), with S_e a product of at most 3 tree increments H (26 per face, far-root frame). So 240 group coordinates G_i = exp(X_i) per cell. w_c solves V_c = D_c w_c/|D_c w_c|. -log F = y S(X, V) - sum_c log J_c, S = sum_p q_p. Plaquettes per cell: 216 uncut, 216 single-cut, 54 double-cut.
+
+**Float guide code (GUIDE only).** Scratch folder `/tmp/curv1901` on the Mini (outside the clone): `blk.py` builds the 9^4 torus (81 cells, 58320 real coordinates, 39366 plaquettes) in torch float64 with autograd; `an.py` runs the tests. Checks passed at 22:3xZ: (i) the fine field built from (X, V) has block value V to 3e-16, also by an independent explicit walk over all 633 path words on the global field; (ii) the 240 selected plaquettes per cell have deficit exactly 1 - cos|X_i| (1.6e-15); (iii) plaquette counts 216, 216, 54 per cell; (iv) Hess_X S(0; V = 1) = W^T W to 2e-16. On random vectors ||W xi||^2 is about 10.5 |xi|^2.
+
+**Exact Hessian identity (PROVED, elementary).** Along X + t xi write eta_p = F_p^(-1) dF_p/dt (imaginary quaternion, body velocity of the plaquette holonomy F_p). Then
+
+  d^2/dt^2 S = sum_p [ Re(F_p) |eta_p|^2 + <Im F_p, d eta_p/dt> ].      (H)
+
+Proof: dF/dt = F eta, d^2F/dt^2 = F eta^2 + F eta', Re(F eta^2) = -|eta|^2 Re F, Re(F eta') = -<Im F, eta'>, and q = 1 - Re F. At X = 0 and a flat coarse field, F_p = 1 and (H) is ||W xi||^2.
+
+## 6. The Brascamp-Lieb step, rebuilt down to Prekopa's theorem (PROVED given Prekopa; Prekopa CITED from the literature, recalled, not rebuilt on file: a gap of the routine kind)
+
+(Section 5, the verdict on Lemma PC, is written after the float guide and stands below.)
+
+**Lemma BL-lin.** Let P in R^n be convex with non-empty interior. Let A be a symmetric positive definite matrix. Let Phi : P -> R be such that psi = Phi - (1/2) x^T A x is convex on P. Let mu be the probability density proportional to exp(-Phi) on P. Then for every l in R^n
+
+  log E_mu exp(l . (x - E_mu x)) <= (1/2) l^T A^(-1) l,   and so   Cov_mu(x) <= A^(-1).
+
+For a matrix W with W^T W invertible and A = k W^T W, k > 0: Cov_mu(W x) <= W (W^T W)^(-1) W^T / k, a projection over k, and every linear functional r . W x has the Gaussian exponential moment bound with variance proxy |Pi r|^2/k, Pi the projection on the range of W.
+
+Proof. Extend psi by + infinity off P; it is convex on R^n. A convex function has an affine minorant, so exp(-psi) <= exp(c + b . x) and every integral below converges. Put L(l) = log int exp(l . x - (1/2) x^T A x - psi(x)) dx. Complete the square and shift x = z + A^(-1) l:
+
+  L(l) - (1/2) l^T A^(-1) l = log int exp(-(1/2) z^T A z - psi(z + A^(-1) l)) dz.
+
+The exponent (z, l) -> (1/2) z^T A z + psi(z + A^(-1) l) is convex on R^n x R^n. By Prekopa's theorem (the marginal of a log-concave function is log-concave; A. Prekopa 1973, also in H. Brascamp and E. Lieb 1976) the right side is concave in l. So G(l) = L(l) - (1/2) l^T A^(-1) l is concave and smooth, grad G(0) = grad L(0) = E_mu x. Concavity gives G(l) <= G(0) + l . E_mu x, which is the first claim. Expanding it to second order in l gives the covariance bound. The W form follows from l = W^T r and W A^(-1) W^T = W (W^T W)^(-1) W^T / k. QED
+
+Use here. X are exponential coordinates of the 240 group variables per cell. Product Haar has Lebesgue density prod_i (sin|X_i|/|X_i|)^2 on |X_i| < pi. Its negative logarithm is a sum of radial functions phi(r) = -2 log(sin r / r) with phi' = 2(1/r - cot r) >= 0 and phi'' = 2(1/sin^2 r - 1/r^2) >= 0 on (0, pi). A radial function with phi' >= 0 and phi'' >= 0 is convex (its Hessian has eigenvalues phi'' and phi'/r). So Haar only adds convexity, and a bound Hess_X(-log F) >= k W^T W on a convex window gives Cov(W X | window, V) <= Pi / k for the conditional law of row 1878 (2) restricted to that window. The mark estimate of Part 1 (c) then holds with v/y replaced by 1/k, because its proof reads the law only through exponential moments of |W X|^2 on mk coordinates, and those follow from the Gaussian exponential-moment bound of linear functionals by the usual Gaussian averaging (E exp(lam k |c|^2) = E_g E exp(sqrt(2 lam k) g . c), g standard Gaussian; then E <= E_g exp(lam |Pi g|^2) <= (1 - 2 lam)^(-mk/2)). The centring matters: the bound is for W X minus its conditional mean. The conditional mean of W X given V is not zero when V is not flat; it is the classical response, and it has to be inside the window with room. PROVED given the Hessian bound.

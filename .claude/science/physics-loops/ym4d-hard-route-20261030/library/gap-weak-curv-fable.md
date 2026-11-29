@@ -122,3 +122,9 @@ Proof.
 7. The last inequality of the statement uses W_V^T W_V >= I. QED
 
 What this proof does not give: numbers. C_1, C_2, C_J exist by compactness. A hand count with the word lengths of step 1 (up to 57 variables in a word, 16 . 486 plaquettes per cell neighbourhood) gives kappa far above 43; I did not carry it out, because the float guide below decides the design first and a proof-grade kappa needs the certificate of 5.5 in any case.
+
+### 5.3 Float guide for kappa at V = 1 (GUIDE; floats never prove). Step log
+
+Method. 9^4 torus, V = 1. B = W^T W is translation invariant; its 81 Bloch blocks (720 x 720) were diagonalised once. Spectrum of W^T W: least eigenvalue 1.000000, greatest 245.1. So the coordinates X are far from isometric for the chords: P(s) is 15 times thinner than the box |X_i| <= s in some directions. For a point X the loss is L(X) = greatest eigenvalue of B^(-1/2) (B - Hess_X S(X)) B^(-1/2), by Lanczos (scipy eigsh, tolerance 1e-4) with autograd Hessian-vector products; kappa_eff = L/s. Lemma PC_V at y -> infinity is L(X) <= kappa s on P(s). The first run of a batched dense Hessian reached 5.5 GB resident and was stopped (above the 2 GB rule; my error); every later job carries a 2 GB guard and ran at about 1.1 GB.
+
+- Random cell-periodic X, scaled to the boundary of P(s) (one chord of 486 at s, max |X_i| = 0.24 s): s = 1/16: L = 0.5397, kappa_eff = 8.64. s = 1/256: L = 0.03347, kappa_eff = 8.57. The gain side is symmetric (-8.61). So the loss is linear in s, as the cubic term of S predicts, and a random interior point already costs 8.6 s.

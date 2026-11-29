@@ -39,7 +39,9 @@ Convention: Wilson weight exp(beta sum_p c(U_p)), c = (1/2) Tr, beta = beta_W = 
 | Lemma KER | Coarse frustration under any fine law and the kernel of (6.3): P(c(V_P) <= -1 + delta) <= (a e^a / (2 I_1(a))) cap(delta), a = 4 alpha y | PROVED | 5.4 |
 | (a) of the brief | PROVED for the classes marked by centre frustration (they contain both certified wells). Size: payable in the activity form of rung S2 (at most 1/8 per plaquette for delta_0 <= 1 - 1.04/beta); NOT payable as an absolute charge on log(625/457) at beta <= 8. For "any second well": NOT PROVED; the staple-cancellation part needs a lower bound on order at beta in [2, 8] (lemma (ORD-S), open, three attacks failed) | mixed | 6, 7 |
 | (b) of the brief | NOT PROVED. The naive reading is false: the set of exteriors with a frozen second well is open and has positive Wilson weight per cell at every finite beta (finite energy; Lemma GRIF). What integration removes is the supremum, not the set | PROVED negative for the naive reading (given W2 of row 1753) | 2 |
-| (c) of the brief | NOT PROVED. Evidence against it: at beta = 0 the staple class of S1 has exact weight at most (rho^4/pi^2)^8 = 3.3 x 10^-15 at rho = 5/8, which the budget pays at v = 8 | PROVED at beta = 0 only | 6.3 |
+| (c) of the brief | NOT PROVED. Evidence against it, at beta = 0 only: the eight staple sums are independent and P(all <= rho) <= (rho^4/pi^2)^8 (Lemma H5). At the certified cap rho = 0.33 this is below 4.4 x 10^-24 and the budget pays it at v = 8 with a factor 10^8 to spare. At S1's threshold 5/8 the proved bound 3.3 x 10^-15 gives a charge 0.058, above h/8; the float value gives 8 x 10^-4 | PROVED at beta = 0 (rho = 0.33); GUESSED at rho = 5/8 | 6.3 |
+| Proposition CUBE | A rough unit hypercube: P(sum of its 24 c <= x) <= exp(beta x/4 - f_low(beta)), f_low a closed form (24.1 at beta = 8, 4.6 at beta = 4, 0 at beta <= 2). Does not cover a well | PROVED given the chessboard estimate on closed hypercubes (CITED) | 6.4 |
+| Proposition CB-S, Lemma (ORD-S) | Staple class: P(all eight boundary staple sums <= rho) <= exp((8 rho/5) tau - 8 I(tau)), I the free-energy gain of one orientation. A bound below 1 needs (ORD-S): the mean plaquette of a one-orientation-lowered model above 1/8 on an interval | CB-S PROVED (conditional on the family chessboard, CITED); (ORD-S) OPEN | 7 |
 | Twins | Theorem B reads the group (fails for U(1)). REG, TW, KER hold verbatim for U(1). Nothing here reads the dimension | PROVED | 8 |
 
 ## 2. Frame: what "exterior integrated" leaves (CITED, with one PROVED remark)
@@ -50,7 +52,7 @@ Notation. B is a finite set of free links (the block). xi is the state of all ot
 2. Remark POS (the naive form of (b) is false). PROVED given Corollary W2 of row 1753 (checked 1757, line 72). W contains a nonempty open set O of states of a finite set R of exterior links. For every beta and every state of the links outside R, the conditional Wilson density of the links of R against Haar is at least exp(-2 beta n_R), where n_R is the number of plaquettes that meet R. So P(xi restricted to R lies in O) >= Haar(O) exp(-2 beta n_R) > 0, uniformly in the volume, and disjoint translates are bounded below in the same way given the rest. This is Lemma GRIF of row 1746 for the fine law. So integration does not remove W. Wells occur with a positive density per cell at every finite beta.
 3. So with the exterior integrated the wells enter only as (ii): the Wilson weight of a marked class that contains them, when that class is integrated together with its surroundings (the large-field step; LV5e). The three payment forms used below:
    - (P-act) activity form of rung S2: the marked class has weight at most (1/8) exp(-kappa_bad n) per cluster of n marked plaquettes (class B of row 1781, (6.4)).
-   - (P-abs) absolute form of rung S1: a mark B_x in [0, 1] with E B_x <= eps at both periods costs at most abs(H) <= 2 V (s/(1 - s)) (2 eps) in (5) of row 1779 (from its bound (6)), V = m^3 v the number of cells. With s = 1/2: abs(H) <= 4 V eps.
+   - (P-abs) absolute form of rung S1: a mark B_x in [0, 1] with E B_x <= eps at both periods costs at most abs(H) <= 2 N (s/(1 - s)) eps in (5) of row 1779 (from its bound (6); both means lie in [0, eps], so their difference is at most eps). N is the number of cells of the box where the charge is taken. In (5) the charge is H(2v), on the doubled box: N = (2m)^3 (2v) = 16 V, V = m^3 v. With s = 1/2: abs(H(2v)) <= 32 V eps.
    - (P-sgn) signed form: the difference of the mark's mean between the periods v and 2v. Nothing in this row bounds it.
 
 ## 3. Theorem B: the barrier of every L_c = 2 well is bounded by its boundary staples
@@ -185,3 +187,142 @@ Reading. KER is a bound on the coarse centre-frustrated class U_bad(V; delta_0) 
 - TW bounds events where a sum of c over a set S(k) is negative. One bad plaquette next to good ones is covered only on the torus (TW2), not for every exterior (row 1734 A2; check 1742: counterexample at an interior plaquette).
 - A thick vortex (a loop of side 2 or 4 with holonomy near -1, each fine plaquette at angle pi/4 or pi/16) has all c(U_p) > 0. No choice of k gives a negative sum. TW gives nothing for it.
 - The staple-cancellation part of a well (abs(f_l) small) is not a centre event. Every one-link identity is conditional on f_l: E[exp(-beta X_l) | exterior] = 1/z(beta abs(f_l)) exactly (X_l the sum of c over the plaquettes at l; PROVED: X_l = abs(f_l) cos phi with density (2/pi) sin^2 phi exp(beta abs(f_l) cos phi)/z). So it says how U_l sits in its field, and nothing about the law of abs(f_l). See section 7.
+
+Status at 03:07Z (date -u): sections 4 and 5 written. Next: payment, the staple class, twins, ladder update.
+
+## 6. Can the budget pay? (a) of the brief, by payment form
+
+h = log(625/457) = 0.3131 (CITED, crux card).
+
+### 6.1 Activity form (P-act), rung S2. PROVED as arithmetic on TW and KER
+
+- Fine bad plaquette (the repair 7.3 (4) of row 1783; the class that holds CHIMNEY-WELL): for bare Wilson at coupling beta = 4y, P(p in U_bad(U; delta_0)) <= exp(-2 beta (1 - delta_0)). With a weight exp(kappa_bad) per plaquette this is at most 1/8 when 2 beta (1 - delta_0) >= kappa_bad + 3 log 2. On y in [1/2, 2] the worst case is beta = 2: delta_0 <= 1 - (kappa_bad + 3 log 2)/4. For kappa_bad = 0: delta_0 <= 0.48.
+- n fine bad plaquettes: exp(-2 beta (1 - delta_0) n) in one orientation, and the power n/6 in general (TW3; CITED-conditional). The power n/6 does not beat a cluster count at beta <= 8. So this row gives the one-plaquette input of a Peierls bound and not the cluster sum.
+- Coarse bad plaquette (the class that holds WELL): P <= D(a) cap(delta_0), a = 4 alpha y (KER). It is below 1/8 for small delta_0 only, and it does not decrease with beta.
+- Limit. The class condition of (6.4) is a bound on activities K_Gamma in sup norm over U. A probability bound under the integrated law is the size that such an activity has to have; it is not that bound. No claim is made that O1-STEP's class is closed.
+
+### 6.2 Absolute form (P-abs), rung S1. PROVED as arithmetic: not payable at beta <= 8
+
+A mark with mean at most eps at both periods costs at most 32 V eps in (5) of row 1779 (section 2). With V = m^3 v = 512^3 v^4 >= 512^3 8^4 = 549,755,813,888 and the allowance h/16: eps <= h/(512 V) = 1.1 x 10^-15. The twist bound exp(-2 beta (1 - delta)) reaches this only for beta (1 - delta) >= 17.2. At beta = 8 it gives 1.1 x 10^-7 at best. So on [2, 8] the centre-frustration class cannot be paid as an absolute charge by this bound.
+
+Remark LOW (PROVED; the absolute form cannot pay at beta = 2). Given all other links, U_l has density exp(beta <f_l, U_l>)/z(beta abs(f_l)) >= exp(-6 beta)/z(6 beta) against Haar (abs(f_l) <= 6 and x -> e^-x/z(x) decreases). The event c(U_p) <= -1 + delta is a cap of Haar measure cap(delta) for U_l. So for every exterior and every volume P(c(U_p) <= -1 + delta) >= cap(delta) exp(-6 beta)/z(6 beta). At beta = 2, delta = 1/4 this is 1.4 x 10^-10 (z(12) = 3023.6, cap = 0.0721; floats of closed forms), and 32 V times it is about 2.6 x 10^3 at v = 8. So no estimate that uses only the size of the mean of a fine centre mark can pay it at beta = 2. At beta = 8 the same lower bound is exp(-90) and decides nothing: there the true weight may be far below the twist bound, which keeps the 2 beta of the flipped plaquette and not the cost of the flux that must leave it (ARGUED).
+
+Remark ZERO (PROVED; one exact case of the signed form). By TW1 with one link, E[exp(-2 beta X_l)] = 1 at every period, in every volume and in every electric cut sector (the flip is local; l is taken off the seam), X_l the c-sum of the plaquettes at l. So the mark B_l = exp(-2 beta (X_l + 2(d - 1))), which lies in (0, 1], has the same mean exp(-4 (d - 1) beta) at the periods v and 2v, and its first-order signed cost H(v) in (3) of row 1779 is exactly zero. This is one thin-vortex functional with no signed response at first order. It is not the indicator mark of S1 or S2, and the higher terms R_(>=2) of (5) are not controlled.
+
+Consequence for the form of the control. On a box with 9 x 10^12 cells at order-one coupling, a class that contains a frustrated plaquette is not rare in the box. It must be paid in the signed form (P-sgn) or as a polymer gas (P-act). This agrees with Lemma GRIF. It is a statement about the payment form; it does not kill S1 or S2.
+
+### 6.3 The staple class of S1 at beta = 0. PROVED (exact; a size guide only)
+
+Setting: the L_c = 2 block of row 1753 on a Haar lattice (beta = 0), d = 4. The 40 outer staples of the eight boundary links have 40 different far links, and no far link is a side link of another outer staple (in-plane far links lie one step outside the square and are parallel to their boundary link; the side links are perpendicular to it; the out-of-plane far links are the translates by +-e_3, +-e_4; checked case by case for the geometry of row 1753 section 1). Given all side links, each staple is an isometric image of its far link. So the 40 staples are independent and uniform on S^3, and the eight staple sums f_l are independent.
+
+**Lemma H5. PROVED.** Let xi_1, ..., xi_5 be independent and uniform on S^3 in R^4. Then for rho > 0: P(abs(xi_1 + ... + xi_5) <= rho) <= rho^4/pi^2.
+Proof. The angle gamma between xi_1 and xi_2 has density (2/pi) sin^2 gamma. With r = abs(xi_1 + xi_2) = 2 cos(gamma/2), the law of r has density (2/pi) r^2 sqrt(1 - r^2/4) on [0, 2]. Divide by the area 2 pi^2 r^3 of the sphere of radius r: the sum has Lebesgue density rho_2(x) = sqrt(1 - abs(x)^2/4)/(pi^3 abs(x)) on R^4. Its square integral is (2/pi^4) times the integral over [0, 2] of (r - r^3/4), which is 2/pi^4. By Cauchy-Schwarz the density of xi_1 + ... + xi_4, which is rho_2 * rho_2, is at most 2/pi^4 everywhere. The density of the sum of five is an average of translates of it, so it is at most 2/pi^4. The ball of radius rho in R^4 has volume pi^2 rho^4/2. QED
+
+Corollary. PROVED (exact rational check with pi > 3.1415, consts.py). At beta = 0, with the charge 32 V eps of section 2 at v = 8:
+- Threshold 0.33 (the staple cap of the certified WELL): P(all eight sums <= 0.33) <= (0.33^4/pi^2)^8 < 4.4 x 10^-24. Charge below 7.7 x 10^-11. Paid with a factor 10^8 to spare.
+- Threshold 5/8 (the class C_x = 1 of row 1779): P(C_x = 1) <= ((5/8)^4/pi^2)^8 < 33 x 10^-16. Charge below 0.058. This is above h/8 = 0.039, so Lemma H5 alone does not pay S1's own threshold. Float guide (p5.py, exact radial convolution on a grid, proves nothing): P(abs(sum of five) <= 5/8) is about 0.0091, the eighth power about 4.8 x 10^-17, the charge about 8 x 10^-4. GUESSED: the class is paid at beta = 0 at S1's threshold too; a sharper density bound for the four-step sum at radius 3/8 would prove it. Not done.
+
+What it does not show. Nothing at beta > 0: there the staples are not independent, and the bound needs an inequality between the laws at beta and at 0 (7.2, attack D). Nothing about S1's own read: S1 takes the staples of flowed links at a late cutoff, not of a Wilson lattice at coupling beta. The corollary says only that the threshold k_d/8 of row 1779 makes the class very small by dimension counting (exponent 4 x 8 = 32), before any energy cost.
+
+### 6.4 Proposition CUBE: a rough unit hypercube, every beta. PROVED given the chessboard estimate on closed unit hypercubes
+
+Periodic torus with even sides, d = 4. Q is a closed unit hypercube; it holds 24 plaquettes; each plaquette lies in 4 hypercubes. Put f(beta) = (1/N_s) log Z(beta) (Haar normalised, so Z(0) = 1), and
+
+  f_low(beta) = sup over kappa > 0 of [ 6 beta m(kappa)^4 - 4 ( kappa m(kappa) - log z(kappa) ) ],   m = I_2/I_1,  z(kappa) = 2 I_1(kappa)/kappa.
+
+**Proposition CUBE.** f(beta) >= f_low(beta), and for every real x: P( sum over the 24 plaquettes of Q of c(U_p) <= x ) <= exp( beta x/4 - f(beta) ) <= exp( beta x/4 - f_low(beta) ).
+
+Proof. (1) Gibbs variational principle with the product law nu of density exp(kappa c(U_l))/z(kappa) on every link: log Z >= beta E_nu sum_p c(U_p) - KL(nu | Haar). E_nu U_l = m 1 (invariance under conjugation), the links are independent, so E_nu c(U_p) = m^4. KL per link is kappa m - log z(kappa). There are 6 plaquettes and 4 links per site. (2) Tiles: the closed unit hypercubes, with the reflections in the four families of site planes. Reflection positivity for site planes: row 1734, 3.4 (i) (PROVED there). Chessboard estimate on closed cells: Lemma CB of library/gap-s1-opus.md 3.2 (PROVED there for cells in two directions; the use on closed cubic tiles for the Wilson measure was checked as a citation in row 1479). I did not re-derive the four-direction form; label CITED. (3) Take the tile function F = exp(-(beta/4) sum_(p in Q) c(U_p)). It is invariant under the reflections (c does not see orientation). The product of its copies over all N_s tiles is exp(-beta sum over all p of c(U_p)). So its chessboard norm is (Z(0)/Z(beta))^(1/N_s) = exp(-f(beta)). (4) The indicator of the event is at most exp(beta x/4) F. QED
+
+Values of f_low (closed form, float evaluation, consts2.py; a rational enclosure of the Bessel ratios is not done): 0 at beta = 2; 0.61 at 3; 4.62 at 4; 9.14 at 5; 13.97 at 6; 24.14 at 8. So at beta = 8: P <= exp(2x - 24.14), which is 3.3 x 10^-11 at x = 0 and 5.4 x 10^-6 at x = 6 (mean c of the cube at most 1/4). At beta = 4: exp(x - 4.62). At beta <= 3 the bound is empty.
+
+Reading. This is an exterior-integrated weight bound for a non-centre large-field class with its normalization paid exactly: the comparison point is beta = 0, where Z = 1. It is the only point where the entropy is known. It does not cover a well: a second well makes a few plaquettes of each hypercube rough, not all 24.
+
+## 7. The staple-cancellation class at beta > 0: reduced to one lemma; three attacks failed
+
+### 7.1 The conditional bound. PROVED given the family chessboard estimate on the mixed unit board (as TW3 (b))
+
+Identity (PROVED, one line). For a link l and a set of plaquettes at l with staples s_p (c(U_p) = <U_l, s_p>): the plaquette holonomies based at the start of l are U_l conj(s_p), so abs(sum_p s_p) = abs(sum_p U_p). A small staple sum is the event that the plaquette holonomies at l nearly cancel as quaternions. In particular sum_p c(U_p) <= abs(sum_p s_p).
+
+Let g(b) = (1/N_s) log Z for the model with coupling b on the plaquettes of one orientation and beta on the others. g is convex, and even in b (the staggered centre twist of row 1734, 3.4 (iv), flips the sign of exactly those plaquettes). Put I(tau) = g(beta) - g(beta - tau) = integral over [0, tau] of mu(beta - t) dt, where mu(b) is the mean of c(U_p) on the lowered orientation. I >= 0 on [0, 2 beta], I(0) = I(2 beta) = 0, and mu is nondecreasing and odd.
+
+**Proposition CB-S.** For the L_c = 2 block in d = 4, every rho >= 0 and every tau >= 0:
+
+  P( abs(f_l) <= rho b on all eight boundary links ) <= exp( (8 rho/5) tau - 8 I(tau) ).
+
+For rho = 5/8: P(C_x = 1) <= exp( tau - 8 I(tau) ) <= exp( -tau (8 mu(beta - tau) - 1) ).
+
+(The 40 outer plaquettes are 8 in each of five orientations: planes 12, 13, 14, 23, 24. On the event their c-sum is sum_l <f_l, U_l> <= 8 rho.)
+
+Proof. Markov with exp(-(tau/5) sum_40 c); Hoelder over the five orientations with exponent 5; the family chessboard estimate in each orientation with the tile function exp(-tau c), whose norm is exp(-I(tau)); 8 tiles per orientation. The last step uses I(tau) >= tau mu(beta - tau) (mu nondecreasing). QED
+
+**Lemma (ORD-S), OPEN.** For beta in [2, 8] there are explicit tau_0 > 0 and mu_0 > 1/8 with mu(b) >= mu_0 for b in [beta - tau_0, beta]: in the 4D SU(2) Wilson model on every even torus, with coupling b on one orientation class and beta on the other five, the mean plaquette of the lowered class is at least mu_0. Then P(C_x = 1) <= exp(-tau_0 (8 mu_0 - 1)).
+
+Size if it holds (GUESSED, no proof): at beta = 8 with mu about 0.9 near b = beta and falling to 0 at b = 0, sup(8 I - tau) is of order 30, so the bound would be of order 10^-13. At beta = 2 it would be of order e^-3. The dimension count of 6.3 (10^-15 at beta = 0) and this energy count are different mechanisms, and neither is proved at beta in [2, 8].
+
+(ORD-S) is not equivalent to the seed or to (PUR-io): it is a lower bound on a local mean at order-one coupling, it holds for the U(1) twin too if it holds at all, and it gives no decay. It is the same kind of input as rung S2k (row 1787: enclosure of an order-one expectation by positivity duals).
+
+### 7.2 Why it is open: the attacks
+
+- Attack A, finite energy. Given all other links, a far link has density at most D(6 beta) = 6 beta e^(6 beta)/(2 I_1(6 beta)) against Haar. One staple sum is then small with conditional probability at most D(6 beta) cap, cap = 0.0503 at chordal radius 5/8. D(6 beta) = 54, 150, 420 at beta = 2, 4, 8. The product is above 1. FAILS: the worst-case density grows with beta while the event becomes rarer.
+- Attack B, chessboard with free energies. Proposition CB-S needs I(tau) > tau/8. Known: I'(0) = mu(beta) is the isotropic mean plaquette, and f(beta) <= beta f'(beta) (convexity, f(0) = 0) gives mu(beta) >= f_low(beta)/(6 beta) = 0.503 at beta = 8 and 0.19 at beta = 4 (PROVED, closed form, floats). But I is concave and only its slope at 0 is known. A lower bound on I(tau_1) at one tau_1 > 0 needs g(beta) - g(beta - tau_1) from below. The only exact comparison point is all couplings zero (Proposition CUBE); for one lowered orientation the upper bound on g is the trivial 5 beta + b, or log z(5 beta) per site by Hoelder over orientations and the exact two-dimensional solution (ARGUED, from memory): 34.2 at beta = 8 against f_low = 24.1. The sandwich [24.1, 42.0] for f(8) is too wide by about 10 per site. FAILS for lack of a sharp free-energy bound. A bound on the plaquette susceptibility g'' would also do; none is on file.
+- Attack C, exact identities. The centre twist bounds negative c-sums only (5.5). A rotation U_l -> U_l q with fixed q gives E[ exp(-beta (1 - cos phi) X_l) sinh(beta sin(phi) Y_l)/(beta sin(phi) Y_l) | exterior ] = 1 after the average over the axis of q (PROVED: Y_l = sqrt(abs(f_l)^2 - X_l^2)); it is a consequence of the one-link law given f_l and says nothing about abs(f_l). FAILS: circular.
+- Attack D, monotonicity from beta = 0. If P_beta(C_x = 1) <= P_0(C_x = 1), section 6.3 would close the class at once. This needs a correlation inequality for SU(2) (the event decreases in the loop traces). None is known for non-abelian gauge fields (the literature rows 740, 815, 818, 1186 searched for Ginibre and GKS type inequalities; not re-read here). For the U(1) twin Ginibre's inequality gives the mean of abs(f_l)^2 monotone in beta, not the event. Not attempted further.
+
+So after two reductions (wells -> the staple class; the staple class -> (ORD-S)) and four attacks the staple part stops at (ORD-S). Per the lane rule this is reported, not narrowed again.
+
+## 8. Twins and the 5D reading, claim by claim
+
+| Claim | U(1) twin (cosine action, same normalisation, flip by pi) | 5D SU(2) |
+|---|---|---|
+| Remark POS | holds (finite energy) | holds |
+| Lemma SUP, SUM | not about the group | same |
+| Theorem B | FALSE: two wells with barrier 0.828 min(a, b) at zero staples (row 1753 section 6). The chimney twin has barrier above (17/100) b at zero staples (row 1783 3.4, check 1786: two global wells) | holds verbatim; caps of g change only |
+| Lemma REG | holds verbatim, same constants (circle in place of S^3) | holds; X_l sums 8 plaquettes; chimney thresholds unchanged in form |
+| TW1, TW2, TW3 | hold verbatim: U_l -> -U_l is in U(1), E exp(-2 beta cos theta_p) <= 1 (row 1734 section 5: "not group-reading") | hold (10 orientations, power n/10 in TW3 (c)) |
+| Lemma KER | holds with D = e^a/I_0(a), cap = theta/pi | holds |
+| Lemma H5 | exponent changes: the plane has dimension 2, so the class scales as rho^16 in place of rho^32 (GUESSED size 10^-10 at rho = 5/8, from the density of the planar five-step walk at 0, from memory, not verified here). So 6.3 reads dim G, not the commutator | k_5 = 7 staples, threshold 7/8, V = m^4 v: not evaluated |
+| Proposition CUBE | holds with m = I_1/I_0, z = I_0, KL changed | holds with 80 plaquettes per 5-cube, each in 8 cubes |
+| Proposition CB-S, (ORD-S) | hold in the same form | same form |
+
+Reading (PROVED by the table). Only Theorem B reads the group, through Step 3 of Theorem RING. No statement of this row reads the dimension. By the twin test of the crux card these are support lemmas. None of them is the group-and-dimension-reading estimate, and none is claimed as such. The weight bounds cannot read the group: the twist is the centre element -1, which U(1) has.
+
+## 9. What is proved, what failed, what is left
+
+Proved in this row (author only; checked by no one; no Lean):
+1. Lemma SUP, Lemma SUM, Theorem B with Corollaries B1 to B4 (section 3). Inputs: Lemma RED, Theorem RING, Corollary PLAQ, PLAQ+ of row 1753 (checked 1757).
+2. Lemma REG with Corollaries REG-chim and REG-plaq (section 4). No input.
+3. TW3 (a) from TW2; TW3 (b), (c) conditional on the family chessboard estimate on the mixed unit board; Lemma KER; Remarks POS, LOW, ZERO (sections 2, 5, 6).
+4. Lemma H5 and its corollary at beta = 0 (6.3).
+5. Proposition CUBE, conditional on the chessboard estimate on closed unit hypercubes (6.4). Proposition CB-S, conditional on the family chessboard estimate (7.1).
+
+Cited, not re-proved: TW1, TW2 (row 1734, check 1742); the chessboard estimates (CA-II 8.7 of Sussman and Alpoge with Claude and Codex as authors of their text, as read by check 1742; Froehlich, Israel, Lieb and Simon 1978; Osterwalder and Seiler 1978; Lemma CB of library/gap-s1-opus.md; check 1479); WELL and CHIMNEY-WELL (rows 1753, 1763, 1783, 1786); Lemma GRIF (row 1746); the consumer and the budget (crux card, row 1779).
+
+Failed or not reached:
+- (b): no proof that integration removes the wells; the naive reading is false (Remark POS).
+- (c): no proof that the wells cannot be paid. Remark LOW kills only the absolute payment form at beta = 2, not S1 or S2.
+- A weight bound for every second well. It would need two things that are not on file: (i) a necessity statement (every second well of the block needs a centre-frustrated ring, or staples below a stated size; rungs CT4g at the fine level, R3, R4 of row 1753), and (ii) the staple weight, which stops at (ORD-S) after four attacks (7.2).
+- A one-well theorem for the chimney at zero A and B staples (needed to carry Theorem B to the chimney).
+- The persistence radius of the certified wells (which delta puts all nearby well exteriors inside N_delta).
+- The signed form (P-sgn) for the indicator marks. Nothing proved beyond Remark ZERO.
+
+Scripts (scratch folder /tmp/row1794-wells, may be cleared; all results are closed forms restated in the text): consts.py (exact rational check of ((5/8)^4/pi^2)^8 < 33 x 10^-16 with pi > 3.1415; float values of exp(-2 beta (1 - delta)), D(a), cap, f_low), consts2.py (f_low and the CUBE exponents), p5.py (float guide for the five-step sum). All run with python3 -I. No numeric lock was taken: each run is a closed-form evaluation of under a second (p5.py about ten seconds, one process, a few MB); memory_pressure showed 65 percent free at 03:02Z.
+
+## Ladder update
+
+Proposed changes to library/ladders/SU2.md (the lead copies them; this row edits no ladder file).
+
+| Rung | Statement | Status after this row | Label | Next |
+|---|---|---|---|---|
+| SW | Control the SU(2) second wells with the exterior integrated | SPLIT into SW-a to SW-e below. Neither removal (b) nor unpayability (c) is proved. The naive (b) is false (Remark POS, with Lemma GRIF). The control that exists is by weight of the centre-frustrated classes, with no entropy constant | mixed | SW-c, SW-d |
+| SW-a (new) | Barrier bound: every well of the L_c = 2 block has escape barrier at most 2 sum of the eight boundary staple norms, for every V, a, b; at most 10 b on C_x = 1; false for U(1) | DONE, unchecked | PROVED (Theorem B) | other-provider check; this is a first bound for CT4h on the nearly-cancelling class |
+| SW-b (new) | Fine regular side: two wells of one exterior cannot both be regular (chimney: some link with six-plaquette c-sum at most 27/5; L_c = 2 block: a boundary field at most 5 b + a or a spoke field at most 4 b) | DONE, unchecked. Empty at order-one coupling; a weak-coupling lemma | PROVED (Lemma REG) | other-provider check; feeds AN-WSTEP-type steps, not O1-STEP |
+| SW-c (new) | Weight of the centre-frustrated classes, exterior integrated: fine plaquette at most exp(-2 beta (1 - delta)); coarse plaquette under the kernel at most D(a) cap(delta); a rough unit hypercube at most exp(beta x/4 - f_low(beta)) | DONE for one plaquette and for one hypercube (TW cited, KER and CUBE proved). The cluster sum at beta <= 8 is open: the power n/6 does not beat the cluster count. Payable in the 1/8 activity form for delta_0 <= 1 - (3 log 2)/(2 beta); not payable as an absolute charge (Remark LOW at beta = 2) | PROVED / CITED as marked | a Peierls cluster bound for thin sheets at beta in [2, 8]; quantify the persistence radius of CHIMNEY-WELL |
+| SW-d (new) | (ORD-S): the mean plaquette of the model with one orientation lowered to b in [beta - tau_0, beta] is at least mu_0 > 1/8, explicit, for beta in [2, 8]. Then P(all eight boundary staple sums <= 5/8) <= exp(-tau_0 (8 mu_0 - 1)) (Proposition CB-S) | OPEN. Four attacks failed (7.2). Same kind of input as S2k | CB-S PROVED conditional; (ORD-S) OPEN | give it to the positivity-dual lane (row 1787) as a second target: a certified lower bound on an anisotropic plaquette mean, or on I(tau) = g(beta) - g(beta - tau) at one tau |
+| SW-e (new) | Necessity: every second well of the chimney or the L_c = 2 block needs a centre-frustrated ring, or boundary staples below a stated size | OPEN (rungs CT4g fine level, R3, R4). Not attacked here beyond REG | | a proof row, or a certified well with no frustrated ring and large staples |
+| S1 | add: the class C_x = 1 has, at beta = 0, weight at most ((5/8)^4/pi^2)^8 < 33 x 10^-16 (Lemma H5; charge 0.058, above h/8; float value 8 x 10^-4), and at the certified cap 0.33 at most 4.4 x 10^-24. On C_x = 1 every well of the L_c = 2 block action has barrier at most 10 b (Theorem B). These are statements about a Wilson lattice, not about S1's flowed read | | PROVED at beta = 0 | |
+| S2 | add: the fine bad set of repair 7.3 (4) has one-plaquette weight at most exp(-8 y (1 - delta_0)) for bare Wilson on even tori; this is at most 1/8 on y in [1/2, 2] for delta_0 <= 0.48. It is a probability under the integrated law, not the sup-norm activity bound of (6.4) | | CITED (row 1734) plus arithmetic | |
+
+CONT rung CT4h (delta_max): add "bounded by 2 sum of boundary staple norms on the L_c = 2 block (Theorem B of row 1794)". CONT rung CT4g: add "fine-level form: Lemma REG of row 1794 (two wells cannot both be regular); empty at order-one coupling".
+
+RESULT: SW not closed; neither (b) nor (c) proved, (a) proved only for the centre-frustrated classes. PROVED (author only, unchecked): Theorem B (every well of the L_c = 2 SU(2) block has barrier at most twice the sum of its eight boundary staple norms, at most 10 b on S1's class; false for U(1); dimension-blind); Lemma REG (two wells of one exterior cannot both be regular: chimney link sum at most 27/5); Lemma KER (coarse frustration at most D(a) cap(delta) under the kernel); Lemma H5 (at beta = 0 the staple class weighs at most (rho^4/pi^2)^8); Remark LOW (an absolute charge cannot pay the fine centre class at beta = 2); Proposition CUBE and Proposition CB-S given cited chessboard estimates. CITED: the exterior-integrated twist bound P(c(U_p) <= -1 + delta) <= exp(-2 beta (1 - delta)) of row 1734 covers the certified CHIMNEY-WELL class and fits the 1/8 activity form for delta_0 <= 0.48 on beta in [2, 8]. OPEN: (ORD-S), a lower bound above 1/8 on an anisotropic plaquette mean, which the staple-cancellation weight reduces to (four attacks failed); necessity of centre frustration for a second well; the cluster sum for thin sheets at beta <= 8; the signed form; the persistence radius of the certified wells.

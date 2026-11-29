@@ -3,7 +3,7 @@ lease_until: 2026-11-30T10:16:59Z
 
 # Row 1901, `gap-weak-curv-fable`: Lemma CV check and Lemma PC with kappa
 
-Status: IN PROGRESS. Started 2026-11-29T22:16:59Z (date -u), pinned commit `a2130a5f1`, branch `claude/ym4d-hard-route`. Author only: Claude Fable 5.2 (medium), Mac mini worker. No second reader. No Lean.
+Status: DONE 2026-11-29T23:54Z (date -u). Started 2026-11-29T22:16:59Z, pinned commit `a2130a5f1`, branch `claude/ym4d-hard-route`. Author only: Claude Fable 5.2 (medium), Mac mini worker. No second reader. No Lean. Not committed (this machine has no push rights). The sections are in the order written: 3 (Lemma CV), 4 (object), 6 (Brascamp-Lieb), 5.1-5.5 (Lemma PC, with the float log in three parts), 7 (twins), 8 (price), 9 (labels), RESULT.
 
 Labels: PROVED (here, by hand, author only, unless a check is named), CITED (file and line), ARGUED, GUESSED. Floats guide only; they are never proof steps.
 
@@ -161,3 +161,56 @@ ARGUED reading. (i) kappa_1 counts non-commuting word length per plaquette, summ
 1. Lower bound (enough to close the design's kill test formally). Statement: there are a rational cell-periodic X in P(1) and a rational xi with -D^2 S_3(X)[xi, xi] > 42 ||W xi||^2. Method: W at V = 1 has rational entries (path weights 3^(-4)/k!, k <= 4, and signs); S_3 is the cubic Taylor form of sum_p (1 - Re F_p), a polynomial with rational coefficients in the entries of W, the second-order terms of the holonomies (half-commutators, and the second-order term of w_c = D_c^(-1) 1/|D_c^(-1) 1|). Round the float pair (X, xi) of 5.3 to rationals, rescale X into P(1) by exact comparison of squared chord norms, and evaluate both sides in exact rational arithmetic. Cost: one evaluation of a trilinear form with about 58320 x 720 nonzero blocks; minutes. Trusted base: the evaluator of the trilinear form (Lean kernel if ported; else a second implementation). The float pair is on the Mini in `/tmp/curv1901` (X_a_final.npy, xi_a_final.npy; scratch, not kept by git).
 2. Upper bound. Statement: kappa_1 <= K for an explicit K. This is the maximum of a convex function (greatest eigenvalue of a matrix linear in X) over a polytope, so the float search gives no upper bound. A rigorous K needs either a bound term by term with the Schur test on the exact rows of D^2 S_3 (my estimate: several hundred, useless for the price), or a branch-and-bound over the faces of P(1) with interval eigenvalue bounds (cost unknown, large). Then the O(s) remainder of (K1) needs the constants C_1, C_2, C_3 of 5.2 explicitly.
 3. I did neither. The design decision does not need item 2: a valid upper bound is at least the lower bound, and the lower bound already puts the linear-law price at the level of row 1860.
+
+### 5.3 final: the adversary at finite s (GUIDE), 23:53Z
+
+Same method, cell-periodic X, V = 1, started from step 4 of the s = 1/256 run. L(s) is the loss at the point found; every value is a lower bound on sup over P(s).
+
+| s | L(s) on successive steps | kappa_eff = L/s | greatest true chord at the point | 25/((1 - L) s^2) |
+|---|---|---|---|---|
+| 1/256 | ..., 0.1650 (best) | 42.2 | 1.01 s | (linear law) |
+| 1/64 | 0.519, 0.528, 0.523, 0.532, 0.520 | 34.0 | 1.17 s | 218,700 |
+| 1/40 | 0.711, 0.745, 0.775, 0.774, 0.803 (still rising) | 32.1 | 1.74 s | 203,000 |
+| 1/32 | 0.804 (point of the 1/256 run, not re-optimised) | 25.7 | 1.26 s | 130,600 (not a search value) |
+| 1/16 | 0.540 at a random point only | 8.6 | 1.00 s | - |
+
+Readings.
+- The linear coefficient is kappa_1 >= 42.2. At the sizes of interest the fourth-order terms lower the loss: L(1/64) is about 0.53, not 0.66.
+- At s = 1/40 the search was still gaining when I stopped it, and the points it finds have true chords up to 1.74 s. So P_V(s), which bounds the LINEARISED chords, stops controlling the true chords near s = 1/40: the window and the mark "true chord at least s" no longer match there. A proof must either define the window by true chords (not convex in X) or keep s where the two agree to a few percent (s <= 1/64 on these points).
+- I did not search s = 1/16, 1/32 with the adversary. The row's test "is the Hessian positive at s = 1/64" passes on this search (least pencil eigenvalue 0.47). At s = 1/40 it is at most 0.20.
+- Lock and memory: all jobs ran under `scripts/lab_ops.py numeric-lock` (holder row1901-curv-fable, released 23:53Z), one job at a time, memory free 61 to 70 percent. One job reached 5.5 GB resident before the guard existed (reported above).
+
+## 8. The price
+
+**Formula (PROVED given PC_V and Section 6).** If Hess_X(-log F) >= [y (1 - L(s)) - kappa'] W_V^T W_V on P_V(s), then the conditional curvature covariance on the window is at most Pi_V/(y (1 - L(s)) - kappa'), and the mark budget of Part 1 (c) (sigma = 25, D = 20) is paid when y (1 - L(s)) - kappa' >= 25/s^2, that is
+
+  y >= [25/s^2 + kappa'] / (1 - L(s)).
+
+With the linear law L = kappa s the minimum over s is at s = 2/(3 kappa) and equals (675/4) kappa^2 = 168.75 kappa^2 (plus 3 kappa'). The kill line 43 of the row is where this equals 312,019, the level of row 1860's 313,600.
+
+**Numbers.**
+| Input | Price | Label |
+|---|---|---|
+| Bare Gaussian only (Lemma CV (c)), s = 1/16 | 6,400 | PROVED as a Gaussian price. It needs no convexity. It is not a price for the Wilson law |
+| Lemma PC as written (W at flat, all V) | none | REFUTED (5.1) |
+| PC_V with proved constants | finite, not explicit | PROVED existence only (5.2) |
+| PC_V, linear law, float kappa_1 >= 42.2, s = 1/63.3 | >= 300,500 | GUIDE. 4 percent under 313,600; inside the float and search error of the kill line |
+| PC_V, finite-s float losses | >= 218,700 at s = 1/64; >= 203,000 at s = 1/40 | GUIDE; lower bounds on the price (the adversary is restricted); needs a non-perturbative Hessian certificate to become a proof |
+| kappa' | about 3.7, adds about 10 to the price | GUIDE |
+
+**Verdict on the design test.** kappa is at the kill line. The best that the float guide allows for CURV-L in the on-file chart is a conditional repeat price of about 2 x 10^5, a factor of about 1.5 to 1.7 under row 1860's 313,600 on the points searched (s between 1/64 and 1/40 was not searched), and not the 7 x 10^3 to 7 x 10^4 that the design file hoped for (its GUESSED kappa between 5 and 50 was right at the top of the range). The route through a convex window in the relative-plaquette chart is therefore not a way to a floor far below 3 x 10^5. I call it dead as a route to a much lower floor, and alive only as a second derivation of the same level with no gauge-fixing determinant. ARGUED from GUIDE numbers; a formal refutation of "kappa <= 42" is item 1 of 5.5.
+
+**What could still lower it (GUESSED, not tested).** (a) A different chart with shorter words (the loss counts non-commuting word length; the tree-gauge chart has W^T W up to 245). (b) A window in a local energy norm instead of the sup norm: the worst points have 400 of 486 chords at the bound, a typical boundary point costs 8.6 s. I estimated this by hand in the run and found no gain (the chi-square price of a cell-energy mark rises from 25 to about 1800 while kappa falls by about sqrt(400)); not written out, GUESSED. (c) Replacing the worst-case convexity by a statement on typical points (a Brascamp-Lieb substitute that tolerates rare non-convex cells) is the interacting return again (F1 of the design file, rows 1899, 1900).
+
+## 9. Labels, and what I did not do
+
+- PROVED here (hand, author only, no second reader): Lemma CV (a), (b), (c) and the 4D mark budget y >= 25/s^2 (Section 3); the identity (H); the covariance of 5.1; Proposition PC_V-q (5.2, constants not explicit); the expansion (K1); Lemma BL-lin given Prekopa's theorem, and its use with Haar (Section 6); the price formula (Section 8).
+- CITED: the block, the coordinates, (14) and the Jacobian facts, with file and line where used. Prekopa's theorem from the literature, recalled, not opened, not rebuilt: a gap of the routine kind.
+- REFUTED: Lemma PC with W fixed at the flat field (mechanism ARGUED, one float Rayleigh quotient 0.0658; the non-vanishing of the mixed block of W^T W is not proved by an exact computation).
+- ARGUED: the readings of 5.4; the U(1) reading kappa_1 = 0; the K7 reading; the verdict of Section 8.
+- GUIDE (floats, never proof): W^T W in [1, 245.1]; kappa_1 >= 42.2; L(1/64) about 0.53; L(1/40) >= 0.80; kappa' about 3.7; all at V = 1 on cell-periodic X on the 9^4 torus.
+- GUESSED: the three items at the end of Section 8; that 5D has a larger kappa_1.
+- Not done: no explicit proved kappa or kappa' (the row asked for them; I give existence and float values instead, and the specification 5.5). No search over V with curvature, over points that are not cell-periodic, or at s = 1/16 and 1/32 with the adversary. No exact rational certificate. No 5D or U(1) run. Lemma CV for j >= 2 is a statement about the recursively defined K_j (scope note in Section 3). The adjacency for plaquette marks is a choice. The scratch code is in `/tmp/curv1901` on the Mini (blk.py, pc.py, run_adv.sh, run_more.sh, logs advA.log, advA2.log, advBC.log, post.log) and is not in git; Section 4 and 5.3 describe it well enough to rebuild.
+- Band endpoints: both moved by zero. The interacting return (rows 1899, 1900) stays open.
+
+RESULT: price 25/s^2 = 6400 at s = 1/16 for the bare Gaussian plaquette marks (Lemma CV (a)-(c) HOLDS, PROVED by hand, author only: ||d_c Q a||^2 <= 3^(4-d) ||d a||^2, K_j >= 3^(j(d-4)) d^* d, Cov(d a) <= 3^(-j(d-4)) I/y); for the interacting bare entry the price is not below about 2 x 10^5 (float guide: 218,700 at s = 1/64, 203,000 at s = 1/40, 300,500 on the linear law), so CURV-L gives a factor of about 1.5 to 1.7 under row 1860's 313,600 at best, not the factor 5 to 45 hoped. Lemma PC as written is REFUTED (W fixed at the flat field fails for pure-gauge V by a frame rotation; float Rayleigh quotient 0.066); the repaired PC_V (W_V, P_V(s)) is PROVED with finite but non-explicit s_0 <= 1/228, kappa, kappa'; the Brascamp-Lieb step is rebuilt down to Prekopa's theorem (cited). Float guide on the 9^4 torus, V = 1, cell-periodic adversary: kappa_1 >= 42.2 (kill line 43), kappa' about 3.7, W^T W spectrum [1, 245]; U(1) has kappa_1 = 0, so the loss is the commutator term and reads the group. Open: an explicit proved kappa (specified in 5.5, not run), the search over curved V and non-periodic points, a better chart, and the interacting return of rows 1899 and 1900; both band endpoints moved by zero.

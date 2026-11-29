@@ -19,7 +19,7 @@ Checker: Opus 5.5 (Claude). Target file: `library/gap-strong-bigblock-astra62.md
 
 - Clone pulled to `b59f4a96b`. Read in full: the target note (307 lines), the Lean file (591 lines) and its receipt, check 1853 (170 lines). Read row 836 Sections 1 to 3 (Lemmas G, F, GF, Remark GF', BC-gen, Theorem R) and row 1843 Sections 4 and 5 (period folding, time reflection, transfer).
 - Lean file in the clone now has SHA-256 `5e2b50b5...`. The note quotes `611261dc...` for the file before the lead renamed `omit` to `skipFirst`. The receipt records that rename. I did not run Lean.
-- Scratch directory: `/private/tmp/claude-501/check1865/` (outside the clone). Plain `python3 -I`, standard library only (no numpy, sympy or mpmath here). All exact work uses `int` and `fractions`.
+- Scratch directory: `<scratch>` (outside the clone). Plain `python3 -I`, standard library only (no numpy, sympy or mpmath here). All exact work uses `int` and `fractions`.
 - Run 1, `parse_lean.py`: reads the seven profiles of `upperData`, `lowerData`, `barrierData` and the four edge literals from a copy of the Lean file into JSON.
 - Run 2, `fullcheck.py` (1.5 s): an exact integer check on the WHOLE axial cycle (2048 or 32). It does not use the Lean file's short-cycle (192) reduction, digit packing of radix 2^384, or its fold. It rebuilds each even profile on the full cycle, forms the cyclic convolutions by my own Kronecker packing, and tests (1), (2), (3), (4) row by row. Results are in ruling (c).
 - Run 3, `hand.py`: exact fractions for every hand number of Sections 2, 4, 5, 5.1 and 7, plus a brute-force walk count on the cylinder Z x Z/4. All 75 checks pass. Details in ruling (b) and (d).

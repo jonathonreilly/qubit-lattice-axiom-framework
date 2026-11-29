@@ -30,3 +30,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T12:44:10Z band ledger (row 1839):** in bare beta the PROVED band is (0.36092, y_F) with y_F > 2^2800 existential (strong edge row 836/check 841; weak floor row 1464/check 1467); GUIDE core 0.36 to about 2.5. Every edge-push row reports its new endpoint against these numbers.
 
 **2026-11-29T13:11:02Z weak floor (row 1842):** not moved; the floor below 2^2800 is blocked independently by the release's step admission and its terminal separation; moving it needs a step on the shorter range and a cumulant estimate for the Wilson bumps at their actual separation.
+
+**2026-11-29T14:01:31Z weak side (row 1847, unchecked):** the release's step form cannot exist below a floor of 2^2881 even with all margins removed (2^8089 with its constants); the weak edge does not move inside the release's construction.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""
+r"""
 Fast & Exact Rational M-Matrix Solver for Part III:
 Pushing the bare Wilson strong-coupling endpoint beta_s of the Band Ledger (row 1839 / row 1843)
 strictly above (sqrt(37)-5)/3 = 0.36092 and above 2/5 = 0.40!

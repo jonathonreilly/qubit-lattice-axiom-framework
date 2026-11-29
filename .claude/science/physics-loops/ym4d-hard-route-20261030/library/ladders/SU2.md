@@ -50,3 +50,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T16:41:14Z E3 (row 1861):** false as stated for the exactly carried readout; the repaired form is block-free and equals the open uniform STEP-1. The weak side reduces again to uniform STEP-1 (box coupling) on the trajectory.
 
 **2026-11-29T16:49:21Z strong edge (row 1854, analysis unchecked):** integer-certificate edge about 0.5021 and hand edge 0.50018, Lean-checked with no axioms after a one-word keyword rename (receipt lean/strongedge/RECEIPT-BigBlockEdge.md); method ceiling about 0.52. Check row 1865.
+
+**2026-11-29T17:10:59Z STRONG EDGE now 0.50212 (checked):** row 1854, check 1865 HOLDS (Lean certificate no axioms; hand edge 0.50018); on tori with two periods >= 2^72 + 2; near-vacuous constants (clustering rate about 4e-34); untwisted; method ceiling about 0.52. Proved band (0.50212, y_F), y_F > 2^2800.

@@ -209,3 +209,7 @@ Strong endpoint moved from (sqrt 37 - 5)/3 = 0.36092 to **2/5 = 0.400** (Carbon 
 ## Update 2026-11-29T15:22:54Z (lead)
 
 Strong endpoint now **88/201 = 0.43781** (row 1843 `library/gap-strong-edge-astra62.md`; check 1853 `library/gap-strong-edge-astra62-check-opus.md` HOLDS; untwisted; hand proof resting on rows 836/841). Lean-checked certificates: 0.404 (2x2, row 1845) and 0.41700 (3x3, row 1852). Weak endpoint unchanged.
+
+## Update 2026-11-29T17:10:59Z (lead)
+
+Strong endpoint now **b_* = 0.50212460335...** (row 1854 `library/gap-strong-bigblock-astra62.md`; check 1865 `library/gap-strong-bigblock-astra62-check-opus.md` HOLDS; Lean certificate `lean/strongedge/BigBlockEdge.lean`, no axioms; receipt RECEIPT-BigBlockEdge.md). Scope: tori with two planar periods >= 2^72 + 2; untwisted; near-vacuous constants; method ceiling about 0.52 for this pin rule. Weak endpoint unchanged (> 2^2800).

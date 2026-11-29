@@ -10,3 +10,6 @@ One file per component. Each file holds the target, the rungs in order, and for 
 - A refuted rung is kept, with its counterexample, and the ladder is rerouted, not dropped.
 
 Ladders: LD.md, PS.md, LOOPEQ.md, THM-T.md, LANGEVIN.md, CONT.md (the large-N gap, rows 1708-1753); FLOOR.md (explicit-constant weak step); CARRY.md (A1); RANK.md (candidate A of row 1707); LOCAL.md (candidate B of row 1707, for ExpClusters); LEAN.md (the Lean consumer).
+
+
+**2026-11-29T01:31:31Z (lead):** after direction rows 1779 (Astra) and 1781 (Neon) agreed, the main attack moved to ladder SU2 (`SU2.md`). Ladders LD, PS, THM-T and large-N LANGEVIN are PARKED as routes to rank two; their results stay on file.

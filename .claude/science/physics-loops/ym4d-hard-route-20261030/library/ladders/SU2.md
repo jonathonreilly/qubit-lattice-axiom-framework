@@ -66,3 +66,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T18:59:23Z weak side, ternary design (rows 1868, 1880; check 1879):** the bare Gaussian link is one coupling-independent number. A float guide puts it near 0.774, ABOVE the window c +- 1/16 (c ~ 0.408). Not yet proved. If it holds, row 1860's split fails as designed: the interacting return must carry an order-one share of the one-loop drop. Row 1883 decides.
 
 **2026-11-29T19:18:57Z STEP-1 (Carbon row 1876, check 1884):** (IAEM) is NOT refuted for the actual system; PurIo's exports alone do not pin the step. Carbon's single-box PCAE is equivalent (integrated) to stride-N uniform STEP, not simpler; the reduction holds at every physical scale. Uniform STEP-1 stays open.
+
+**2026-11-29T19:37:46Z band split (row 1867, Fable direction):** band A (edge to about 0.94-1.01, the CA-FAIL limit of worst-case planar criteria) is open to the present strong-edge family (row 1889). Band B (about 0.94 to 2.2) needs a non-coexistence statement; best candidate is (VIR-band) for Theorem TR of row 708, which would move the strong edge to 2.2 in one step (row 1888).

@@ -72,3 +72,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T21:07:06Z strong edge (Carbon row 1885, check 1894 HOLDS WITH CORRECTIONS):** wide scope 0.480 (periods >= 10, either twist), height 0.5041. Corrected certificates in carbon5/check-opus/. The planar-family limit (CA-FAIL) is 0.94-1.01.
 
 **2026-11-29T22:35:15Z owner refocus:** strong-edge work stops (local methods cap near 1.0); effort goes to the middle (about 1 to 10^4) and the weak-side kill tests (rows 1901, 1902). Evidence grade of the twin test: the U(1) failure at large beta is a theorem (Guth; Frohlich-Spencer; UNVERIFIED here); the 5D, mixed-action and SU(N>=5) first-order transitions are numerical. Reading row 1904 first.
+
+**2026-11-29T23:04:15Z constraint audit (row 1907):** the strong-edge cap near 1.0 (CA-FAIL) is NOT yet proved to bind today's edge criteria (row 1908 decides); the weak-reach limit below beta ~10 is ARGUED; BG-SD-FLOW is UNDECIDED (its kill used numerical U(1) masslessness at beta 4, 8). Guides, not constraints, until proved.

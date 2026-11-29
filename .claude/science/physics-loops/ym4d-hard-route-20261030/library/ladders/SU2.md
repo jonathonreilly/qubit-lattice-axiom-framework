@@ -23,3 +23,6 @@ Opened 2026-11-29T01:31:31Z (date -u) by the lead after two independent directio
 | S4 | The remaining terms of (5) of row 1779: D_ref <= 3h/4 by a common-rule estimate and R_>=2 <= h/8 | open; partial (row 1784): given A(2v) <= h/8 the same-site part is below h/16 | 1779, 1784 | after S1 |
 
 Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coupling base, beta <= 69/250), CARRY (supporting), LEAN (consumer), FLOOR, CONT.
+
+
+**2026-11-29T12:34:49Z (lead, owner: narrow the question):** from now on every SU2 row reports whether it MOVED an endpoint of the band, and by how much, in the coordinate fixed by the band ledger (row 1839). Edge-push rows: 1840 (strong edge up, Neon), 1841 (weak edge down, Astra).

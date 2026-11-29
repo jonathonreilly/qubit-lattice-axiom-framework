@@ -31,7 +31,7 @@ Per the task brief and owner addendum ("also feel free to question all existing 
    - Build exact, reproducible scripts and Lean-checked components under `agy-crux/` for every proved step that uses computation.
    - Record every step incrementally in this file, committing and pushing to `agy/ym4d-queue` after each major step.
 
-Status: Step 0 written; Sections 1, 2, and 3 completed below; proceeding to Section 4 (weak-coupling strip coercivity & completed $Q_8$ dyadic enclosure) and Section 5 (final synthesis & `RESULT:`).
+Status: FINISHED. All five sections completed, exact rational verifiers rerun and recorded under `agy-crux/`, committed and pushed to `agy/ym4d-queue`.
 
 ---
 
@@ -360,3 +360,55 @@ Running `agy-crux/certify_weak_q8_dyadic.py` (which invokes `ym4d-weak-charged/c
    $$Q_8 b^0 = Q_8(f + b_{\mathrm{neut}}) \in \left[\frac{482459531}{640000000},\; \frac{10176892279}{12800000000}\right] \approx [0.75384302,\, 0.79506971].$$
 
 *Epistemic note & twin readings for Section 4:* Because $N = 8 < N_{\mathrm{cert}} = 386$, Proposition 4.2 certifies the discrete $8^4$ midpoint sum $Q_8 b^0$ (confirming rigorously at $N = 8$ the upward drift from $Q_4 b^0 \ge 0.7461$ to $Q_8 b^0 \ge 0.7538$ above the bare-link pin target $\approx 0.691$, consistent with `Row 1880`'s guide that bare straight-pin ternary `STEP-1` overshoots and needs an improved action/blocking kernel), while closing the continuum integral $|b_{\mathrm{ch}} - Q_N f| < \frac{1}{64}$ still requires $N = 386$ ($1.39 \times 10^9$ nodes) or a sharper contour/asymptotic subtraction. On twins: **4D $U(1)$** is Abelian so all commutator vertices in `stencil.py` vanish ($f \equiv 0$, $b_{\mathrm{ch}} = 0$: zero one-loop running in the Coulomb phase); **5D $SU(2)$** scales canonically as $L^{d-4} = L^1$ rather than logarithmically; **K7** rescales the quadratic bare coupling to $\beta_{\mathrm{eff}} = \beta_F + \frac{8}{3}\beta_A$ at weak coupling without removing the bulk coexistence line at order-one coupling.
+
+---
+
+## 5. Summary of What Was Achieved, Twin-Gate Matrix, Re-Run Commands, and What Remains Open
+
+### 5.1 What Was Proved vs. What Remains Open
+
+ `(PUR-io)` and the full four-dimensional $SU(2)$ Yang–Mills mass gap remain **OPEN**. Specifically, no unconditional proof yet bridges the order-one crossover band $\beta \in (0.5065, 2.2]$ or establishes uniform weak-coupling `STEP-1` below $2^{2800}$. What this run achieved (all proved by hand and/or exact rational/interval scripts recorded under `agy-crux/`):
+
+1. **Consumer Weakening & Structural Obstructions (Section 1 — PROVED):**
+   - **Theorem 1.1 (`OS-CORE-PREFACTOR-ELIMINATION`):** On any OS contraction semigroup, test-dependent exponential clustering $\langle v, T(2t)v\rangle - |\langle \Omega, v\rangle|^2 \le C_v e^{-2mt}$ ($t \ge t_v$) on a dense core forces prefactor-free semigroup decay $\|T(t)\psi\| \le e^{-mt}\|\psi\|$ for all $\psi \perp \Omega$ and all $t \ge 0$; together with `GapChain.Stage2.massGap_of_expClusters` (`Stage2.lean` L588–L619), infinite-volume lattice `ExpClusters` suffices without `(PUR-io)`'s cubic tori, $1/512$ aspect ratio, or $P_0$.
+   - **Theorem 1.2 (`UV-MOMENTUM-ENTROPY-OBSTRUCTION`):** Spatial shifts commute with `neutralProj` $P_0$ via an explicit central coboundary, decomposing $P_0 \mathcal{H}_{\mathrm{inv}}$ into $n_K^3$ orthogonal momentum sectors with uniform Rayleigh–Ritz floor at $\beta_0 = 1/25600$, forcing $t_0 = \Omega(K)$ and proving bare single-lattice `(LEV_K)` (`Row 708`) is unconditionally **false** at late continuum cutoffs $K \to \infty$.
+   - **Theorem 1.3 (`SHARP-COEXISTENCE-PURITY-WALL`):** Proves exact Rényi-2 coupling/time identities and establishes $P = \frac{1}{2}$ ($J = \log 2$, exact two-phase coexistence) as the sharp universal sign-reversal boundary where $-E_k' > 0$ ($\forall k \ge 1$) stops implying $\partial_\beta J \ge 0$ (exposing the circularity in Carbon-5's `(REL-PCAE)`).
+2. **Audit of Carbon-5 & New Strong-Coupling Endpoints (Section 2 — PROVED + standalone zero-axiom Lean 4.36 file `StrongEdgeAgy.lean` awaiting Mini kernel run):**
+   - Independently re-verified Carbon-5 (`library/gap-band-carbon.md`) at `0.480` and `0.5041` in exact `Fraction` arithmetic, while identifying and correcting its conflation of single-plane link weights $v_P \ne 1$ (`Row 1854` L38–42) with 6-plane isotropic weights (`Row 1871` §8).
+   - **Theorem 2.1 (`UNIVERSAL-SUBBLOCK-COUPLING-DUALITY`) & Theorem 2.2 (`STRONG-EDGES-AGY`):** Certified $q_{\max} < 1$ on $Q_{4\times 4}$ up to **$\beta = \frac{923}{2000} = 0.4615$** ($L_1, L_2, L_0, L_3 \ge 6$), on $Q_{8\times 8}$ up to **$\beta = \frac{2419}{5000} = 0.4838$** ($L_1, L_2 \ge 10, L_0, L_3 \ge 6$, both twist sectors), and on the odd-cycle $V_4$-covariant nested square ($P_{\mathrm{full}} = 2049$) up to **$\beta = \frac{1013}{2000} = 0.5065$** ($q_{\mathrm{upper}} \approx 0.998631 < 1$).
+3. **Middle-Band Virial Split, Coulomb Obstruction & Effective-Action Strong Endpoint (Section 3 — PROVED):**
+   - **Theorem 3.1 (`ELECTRIC-SUBTRACTED-GLOBAL-VIRIAL` & `BESSEL-RATIO-SPIN-SPLIT`):** Removes the $s = 4$ singularity and $9 s |B|$ vacuum error of `Row 710`, proving that for 4D $SU(2)$ Wilson ($\beta_A = 0$), $\kappa_{\mathrm{el}, j}(s)$ is strictly decreasing in spin $j$ and strictly sub-unitary across $(0, \frac{5}{2}]$ ($\kappa_{\mathrm{el}, 1/2}(\frac{11}{5}) < \frac{19}{20}$), isolating the mid-band obstruction entirely to spatial magnetic ordering excess $\langle \psi_i, V_1\psi_i\rangle - \langle \psi_0, V_1\psi_0\rangle$, whereas both spin-monotonicity and sub-unitarity break on K7.
+   - **Theorem 3.2 (`LOCAL-DISPERSION-COULOMB-OBSTRUCTION-TO-VIR-BAND`):** Proves `(VIR-band)` forces $E_{\mathrm{axis}}(b, s_1) > \frac{17.39}{b} > \frac{5.53 \times (2\pi)}{b}$ on $P_0 \mathcal{H}_{\mathrm{inv}}$, refuting `(VIR-band)` on any massless Coulomb/photon phase even without latent heat.
+   - **Theorem 3.3 (`ANISO-POLYMER-STRONG-BALL`) & Theorem 3.4:** Closes `gap-band-ledger-opus.md` L33 by certifying explicit non-empty gauge-invariant polymer balls $(\omega_0^*(\beta), \rho_1^*(\beta)) > 0$ across **$0 \le \beta \le \frac{219}{500} = 0.438$** on $Q_{8\times 8}$ without `Lemma SYM`, and proves that mapping $\beta \in (0.5065, 2.2]$ into $\mathcal{B}_{\mathrm{poly}}(\omega_0^*, \rho_1^*)$ under a finite-scale ($k \in \{2, 3, 4\}$) exact-marginal RG step yields exponential clustering without `(VIR-band)`.
+4. **Weak-Coupling Strip Coercivity & Exact $Q_8$ Enclosure (Section 4 — PROVED):**
+   - **Theorem 4.1:** Widens `Row 1880`'s certified analyticity strip by **$28.8\times$** to $|\operatorname{Im} k_0| \le \frac{9}{40} = 0.225$, reducing $|f|$ from $2^{320}$ to $< 2^{116.12}$, $N_{\mathrm{cert}}$ from $32{,}768$ to **$386$**, and orthant node count by **$5.19 \times 10^7\times$** in pure stdlib Python.
+   - **Proposition 4.2:** Completes the exact dyadic enclosure $Q_8 f \in [0.51697878, 0.55804614]$ and $Q_8 b^0 \in [0.75384302, 0.79506971]$.
+
+### 5.2 Twin-Gate Summary Matrix
+
+| Result in `gap-crux-agy.md` | 4D $SU(2)$ Wilson ($\beta_A = 0$) | 4D Compact $U(1)$ | 5D $SU(2)$ Wilson | K7 Mixed Action |
+| :--- | :--- | :--- | :--- | :--- |
+| **Thms 1.1–1.3** (OS core, UV entropy, $P=1/2$ wall) | Holds; refutes late-$K$ `(LEV_K)` | Holds; $P=1/2$ wall active at coexistence | Holds; $P=1/2$ wall active at $\beta_c \approx 1.64$ | Holds; $P=1/2$ wall active on coexistence line |
+| **Thms 2.1–2.2** (`0.4615`, `0.4838`, `0.5065`) | Certified inside gapped strong phase | $S^1$ slope $1/2$ halts near $\beta \approx 0.24 \ll 1.0111$ | $3$ normal planes halt near $\beta \approx 0.32 \ll 1.64$ | Adjoint tilt breaks vMF slope $1/4$ at $(1.5, 0.9)$ |
+| **Thm 3.1** (Electric virial $\kappa_{\mathrm{el}, j} < 1$) | $\kappa_{\mathrm{el}}(11/5) < 19/20$, spin-decreasing | Bessel $I_0/I_n$ differs ($a_{S^1} = 1/2$) | Spatial plaquette count $6|B|$ vs $3|B|$ | **Fails** ($\kappa_{3/2} > \kappa_1$ at $s=1/5$; $\kappa_{1/2} > 1.15$ at $s=1$) |
+| **Thm 3.2** (Coulomb obstruction to `(VIR-band)`) | Consistent with massive glueball $E_{\mathrm{axis}} \asymp m$ | **Refutes `(VIR-band)`** in Coulomb phase ($E_{\mathrm{axis}} \sim 2\pi/b$) | **Refutes `(VIR-band)`** in deconfined phase | Coexistence violates `(C)` ($E_1 \to 0$) |
+| **Thm 3.3** (Effective-action ball up to $0.438$) | Non-empty $(\omega_0^*, \rho_1^*) > 0$ up to $0.438$ | Halts in gapped strong phase ($\beta \lesssim 0.22$) | Halts in gapped strong phase ($\beta \lesssim 0.30$) | Certifies only tiny $|\beta_A| \le 1/600$, far from $\beta_A = 0.9$ |
+| **Thm 4.1 & Prop 4.2** ($t=9/40$, $Q_8 b^0$) | $Q_8 b^0 \in [0.7538, 0.7951]$, $N_{\mathrm{cert}} = 386$ | Abelian: $f \equiv 0$, $b_{\mathrm{ch}} = 0$ (no running) | Non-renormalizable $L^1$ UV scaling | Quadratic rescaling $\beta_F + \frac{8}{3}\beta_A$ only |
+
+### 5.3 Exact Deterministic Re-Run Commands (All Under `agy-crux/`)
+
+From `.claude/science/physics-loops/ym4d-hard-route-20261030/`:
+1. `python3 -I -B agy-crux/verify_sec1_obstructions.py` (verifies Theorems 1.2 & 1.3 in exact `Fraction`, $< 1\text{s}$).
+2. `python3 -I -B agy-crux/verify_strong_edges_agy.py` (audits Carbon-5 `0.480`/`0.5041`, certifies Theorem 2.2 `0.4615`/`0.4838`/`0.5065`, dual-simulates `StrongEdgeAgy.lean`, writes `agy-crux/strong_edge_certificates_agy.json`, $\approx 35\text{s}$).
+3. `python3 -I -B agy-crux/verify_midband_and_effball.py` (certifies Theorem 3.1 Wilson vs. K7 enclosures and Theorem 3.3 effective-action balls up to `0.438`, writes `agy-crux/midband_and_effball_certificates_agy.json`, $\approx 75\text{s}$).
+4. `python3 -I -B agy-crux/verify_weak_woodbury_stdlib.py` (certifies Theorem 4.1 strip coercivity at $t = 9/40$ and $N_{\mathrm{cert}} = 386$, writes `agy-crux/weak_woodbury_certificate_agy.json`, $\approx 5\text{s}$).
+5. `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -B agy-crux/certify_weak_q8_dyadic.py` (certifies Proposition 4.2 $Q_4$ & $Q_8$ exact dyadic enclosures, writes `agy-crux/weak_q8_enclosure_agy.json`, $\approx 23\text{s}$).
+6. Lean 4.36 replay on Mac mini: `lean -j1 -M 4000 agy-crux/StrongEdgeAgy.lean` (standalone zero-axiom integer certificate for `0.5065`, `#print axioms bulk_05065_contraction`).
+
+### 5.4 What Remains Open
+
+1. **Middle band $\beta \in (0.5065, 2.2]$ (`CRUX`):** Constructing and certifying either (a) a concrete $k \in \{2, 3, 4\}$ exact-marginal RG kernel mapping $\beta \in (0.5065, 2.2]$ into Theorem 3.3's effective-action strong ball $\mathcal{B}_{\mathrm{poly}}(\omega_0^*, \rho_1^*)$ (Hypothesis 1–2 of Theorem 3.4), or (b) a gauge-invariant control of the spatial magnetic ordering excess $\langle \psi_i, V_1\psi_i\rangle - \langle \psi_0, V_1\psi_0\rangle$ in Theorem 3.1(1).
+2. **Uniform weak-coupling `STEP-1` ($\beta \in [2.2, 2^{2800}]$):** Replacing the overshooting bare straight-pin ternary kernel ($Q_8 b^0 \in [0.7538, 0.7951]$) by an improved blocking/action step and closing uniform `STEP-1` down to $\beta = 2.2$.
+3. **Lean kernel replay of `agy-crux/StrongEdgeAgy.lean`:** Verified in exact Python simulation here; awaits `lean -j1 -M 4000` replay on the Mac mini per `GOAL.md` L17.
+
+RESULT: `(PUR-io)` and the 4D SU(2) Yang-Mills mass gap remain OPEN across the crossover band `(0.5065, 2.2]` and uniform weak-coupling `STEP-1`; PROVED in exact rational/interval arithmetic and by hand (all scripts and JSON certificates in `agy-crux/`, twin-checked against 4D U(1), 5D SU(2), and K7): (1) strong-coupling endpoints advance from `0.438 / 0.480` to `0.4615` (`min L >= 6`) and `0.4838` (`L_1, L_2 >= 10, L_0, L_3 >= 6`, both twists) and from `0.50212 / 0.5041` to `0.5065` (odd-cycle `P_full = 2049`, standalone zero-axiom `agy-crux/StrongEdgeAgy.lean` written), plus independent confirmation of Carbon-5's `0.480 / 0.5041` numbers with single-plane cover scope fix; (2) the previously empty effective-action strong endpoint (`gap-band-ledger-opus.md` L33) advances from `0` to `0.438` without `Lemma SYM` (`Theorem 3.3`), reducing the middle band via `Stage2.massGap_of_expClusters` (`Theorem 1.1`) to a `< 2`-doubling exact-marginal RG step (`Theorem 3.4`); (3) global vacuum-subtracted virial split (`Theorem 3.1`) proves temporal electric sub-unitarity `kappa_el(11/5) < 19/20 < 1` for SU(2) Wilson vs. K7 breakdown `kappa_{K7,1/2}(1.5,0.9) > 23/20 > 1`, while structural obstructions refute late-cutoff `(LEV_K)` (`Theorem 1.2`), Rényi-2 monotonicity below `P = 1/2` (`Theorem 1.3`), and `(VIR-band)` in any massless Coulomb phase even without latent heat (`Theorem 3.2`); (4) weak-coupling strip coercivity widens `28.8x` to `|Im k_0| <= 9/40` (`N_cert = 386`, `5.19e7x` fewer nodes, `Theorem 4.1`) and completes the exact dyadic enclosure `Q_8 b^0 in [0.75384302, 0.79506971]` (`Proposition 4.2`).

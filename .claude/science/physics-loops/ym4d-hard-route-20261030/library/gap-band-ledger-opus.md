@@ -200,3 +200,8 @@ Status: section 4 written; section 5 next.
 All plan steps done: target read (card section 1); coordinate chosen (section 1); strong side (section 2); weak side (section 3); band and budget (section 4); moves (section 5). Nothing proved here. Arithmetic in sections 1 and 4 was done with floats as a guide; no conclusion rests on a float. Not done: I did not re-read the hand proofs of rows 836 and 1464; their verdicts are those of checks 841 and 1467.
 
 RESULT: In y = bare Wilson beta (card units, beta(1 - tr U_p/2)), the proved band is (0.36092, y_F): strong endpoint (sqrt 37 - 5)/3 = 0.36092 (row 836 seed and gap, check 841; Wilson weight only, no endpoint for effective actions), weak endpoint the existential release floor y_F > 2^2800 (row 1464, check 1467), width more than 2^2800 in beta (more than about 2^2801.96 one-loop doublings), with GUIDE core 0.36 to about 2.5 (about 6 doublings at aspect 512 by row 1832); no side pays any proved part of the 20.1 e-folds on the trajectory.
+
+
+## Update 2026-11-29T14:25:59Z (lead)
+
+Strong endpoint moved from (sqrt 37 - 5)/3 = 0.36092 to **2/5 = 0.400** (Carbon row 1845, `library/gap-crux-carbon.md` Step 5; check row 1848 `library/gap-crux-carbon-check-opus.md` HOLDS; Lean certificate at 101/250 passes, `carbon/RECEIPT-SquareBlockStrongEdge.md`). Scope as in check 1848. Weak endpoint unchanged (rows 1842, 1847: the release's step form cannot go below 2^2881).

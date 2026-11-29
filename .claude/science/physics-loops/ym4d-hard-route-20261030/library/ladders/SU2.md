@@ -32,3 +32,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T13:11:02Z weak floor (row 1842):** not moved; the floor below 2^2800 is blocked independently by the release's step admission and its terminal separation; moving it needs a step on the shorter range and a cumulant estimate for the Wilson bumps at their actual separation.
 
 **2026-11-29T14:01:31Z weak side (row 1847, unchecked):** the release's step form cannot exist below a floor of 2^2881 even with all margins removed (2^8089 with its constants); the weak edge does not move inside the release's construction.
+
+**2026-11-29T14:25:59Z BAND MOVED (first checked narrowing):** strong edge (bare Wilson beta) 0.36092 -> 0.400 = 2/5 (Carbon row 1845, check 1848 HOLDS; the integer certificate at 0.404 is Lean-checked, carbon/RECEIPT-SquareBlockStrongEdge.md, and supported by the check). Scope: clustering and gauge-invariant Langevin gap in all centre sectors; seed and mass gap untwisted, on spatial cubes L >= 64a. Proved band now (0.400, y_F), y_F > 2^2800 (weak edge unmoved; rows 1842, 1847). A strong-coupling supporting input (true for U(1) and 5D too).

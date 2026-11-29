@@ -46,3 +46,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T16:31:57Z weak side, the three missing estimates (row 1859):** (E1) background-uniform fluctuation bound, (E2) large-field bound after the first step, (E3) remainder constant of the one-loop step; floor y_a = C/(b log L), guessed 1e4 to 1e6 in beta. The cell-averaged block carries the purity readout with zero loss (Lemma A).
 
 **2026-11-29T16:37:24Z:** the 88/201 strong edge's numerical core is Lean-checked (row 1857, receipt lean/strongedge/RECEIPT-StripEdge438.md). Weak estimates under attack: E1 (row 1862), E2 (row 1863), E3 (row 1861).
+
+**2026-11-29T16:41:14Z E3 (row 1861):** false as stated for the exactly carried readout; the repaired form is block-free and equals the open uniform STEP-1. The weak side reduces again to uniform STEP-1 (box coupling) on the trajectory.

@@ -56,3 +56,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T17:21:42Z strong side, method limit (rows 1854, 1858):** local block criteria appear to top out near 0.5-0.55 (ceiling 0.52 for row 1854's pin rule; Lemma FLOOR of row 1858). Direction row 1867: a tool for beta 0.5 to 2.2.
 
 **2026-11-29T17:24:26Z weak side, row 1860 (author only):** a ternary step design prices a conditional repeat floor at y = 313600 (102400 with a wider chart), against y_F > 2^2800 today. Bare Gaussian budget proved at 294000. Next: the complete bare Gaussian increment (row 1868); check row 1869. Endpoints unmoved.
+
+**2026-11-29T17:28:16Z correction (row 1866):** the repaired E3* is NOT the same statement as uniform STEP-1 (identification FAILS); it is a related block-free two-sided Wilson step. Row 1862's background domain is not open at its closed threshold, and row 1859's hard-to-soft loss bound fails; the other E1 parts hold. The weak roads still all need a uniform quantitative step; they are not one identical statement.

@@ -44,12 +44,12 @@ Kill test 1 (the "no bound" side of the brief is false). PROVED in section 4 (Th
 
 Kill test 2 (energy alone cannot pay a moderate delta_0 at beta = 2, even with the full power). PROVED as arithmetic. The best energy weight per plaquette is exp(-2 beta (1 - delta)). At beta = 2 the condition 4 (1 - delta) >= 3.9703 + kappa holds only for delta + kappa/4 <= 0.0074. So near beta = 2 a bound of the target form with a moderate delta_0 needs entropy as well as energy, or a cluster count below the tree count.
 
-Kill test 3 (where the power n/6 comes from, and what can replace it). The twist is exact on coboundaries: P(dk bad) <= exp(-2 beta (1 - delta) abs(dk)), full power (TW1). The loss in TW3 (c) comes from mixing orientations by Hoelder. For U(1) there is no loss at all: every sign pattern lowers the partition function (Proposition U1 in section 7). For SU(2) the same statement is a positivity question for spin-foam amplitudes and is open. What is available for SU(2) is the chessboard estimate on boards whose tiles hold several orientations. Section 5 uses the board of closed unit 3-cubes in the slices x_sigma = const (three orientations in one tile) and the board of closed unit hypercubes (all six).
+Kill test 3 (where the power n/6 comes from, and what can replace it). The twist is exact on coboundaries: P(dk bad) <= exp(-2 beta (1 - delta) abs(dk)), full power (TW1). The loss in TW3 (c) comes from mixing orientations by Hoelder. For U(1) there is no loss at all: every sign pattern lowers the partition function (Proposition U1 in section 7, by Fourier positivity). For SU(2) Fourier positivity is a question about spin-foam amplitudes. But the chessboard estimate on boards whose tiles hold several orientations gives the same conclusion on even tori (Theorem POS, section 5.3). Section 5 uses the board of closed unit hypercubes (all six orientations in one tile), the boards of closed unit 3-cubes in the slices x_sigma = const, and the board of row 1734.
 
 Method chosen: two theorems and their union.
 - Theorem E (entropy; finite energy only; every exterior; power n/2). Gives delta_0 of order 10^-4 on all of [2, 8].
-- Theorem T (energy; twist plus chessboard estimates on the hypercube board and on the 3-cube boards; even torus; full power minus one quarter per monopole hypercube, so at least the power 3n/4 for every Gamma). Gives delta_0 = 1/10 for beta from 3.02 to 8.
-- (This line was first written with the power n/3 from the 3-cube board alone. Lemma FLIP of section 5.3 replaced it. A finite exact enumeration, section 5.5, cross-checks the lemma.)
+- Theorem T (energy; twist plus chessboard estimates; even torus; the full power exp(-2 beta (1 - delta) n) for every Gamma). Gives delta_0 = 1/200 on all of [2, 8] and delta_0 = 1/10 for beta from 2.27 to 8.
+- (History of this line, kept for the record: it was first written with the power n/3, then 3n/4 with a monopole term. Both came from an incomplete list of flippable patterns. Theorem POS of section 5.3 has the complete statement. A finite exact enumeration, section 5.5, cross-checks it.)
 
 Status at 2026-11-29T03:49Z (date -u): sections 0 to 2 written. Sections 3 to 5 below hold the proofs.
 
@@ -96,7 +96,7 @@ Twins. U(1) twin (cosine action): Lemma CAP and Theorem E hold verbatim with z =
 
 What Theorem E does not give. The constant D(4 beta) is the price of the worst exterior (five staples that all oppose s_p). It grows like beta^(3/2). So the bound gets weaker as beta grows, while the event gets rarer. Energy is not used.
 
-## 5. Theorem T: the energy bound on the torus, full power minus one quarter per monopole hypercube
+## 5. Theorems POS and T: every sign pattern lowers Z; the energy bound on the torus with the full power
 
 Torus (Z/L)^4, L even, L >= 4, N = L^4 sites. Wilson law. Z(b) for a function b on plaquettes is the partition function with couplings b_p. For a set pi of plaquettes, beta^pi is the coupling beta off pi and -beta on pi. Call pi flippable if Z(beta^pi) <= Z(beta), that is E exp(-2 beta sum_(pi) c) <= 1.
 
@@ -130,77 +130,91 @@ Fact P3 (the cube is acyclic). A set T of plaquettes of Q is a coboundary d_Q k 
 
 Notation: for T a set of plaquettes of Q, dl(T) is the set of boundary 3-cubes of Q that contain an odd number of plaquettes of T (the monopole 3-cubes of T). abs(dl(T)) is even. A boundary 3-cube is (sigma, s): the face x_sigma = s. The plaquette mu nu at (a_rho, a_sigma) lies in exactly the two 3-cubes (rho, a_rho) and (sigma, a_sigma).
 
-### 5.3 Lemma FLIP. PROVED given Lemma CBG
+### 5.3 Theorem POS: every sign pattern lowers the partition function. PROVED given Lemma CBG
 
-**Lemma FLIP.** Let T be a set of plaquettes of Q such that dl(T) is not the set of all eight boundary 3-cubes. Then pi(T) is flippable: E exp(-2 beta sum over pi(T) of c) <= 1.
+**Theorem POS.** Torus (Z/L)^4, L even, L >= 4, SU(2) Wilson, every beta > 0. For every set pi of plaquettes:
 
-Proof. Step 1 (one orientation). For a set S of mu nu-plaquettes of the torus, E prod_(p in S) exp(-2 beta c(U_p)) <= 1. This is TW3 (b) of row 1794. Proof by board M_(mu nu): f_t = exp(-2 beta c) for the cells of S and 1 for the others; Lemma CBG bounds the mean by a product of powers of E exp(-2 beta sum over all mu nu-plaquettes of c), which is 1 because the set of all mu nu-plaquettes is the coboundary of the staggered link set of row 1734, 3.4 (iv).
-Step 2 (board B_sigma). Let F_0 be a set of plaquettes of Q that are perpendicular to sigma, and A_s its part in the 3-cube (sigma, s), s = 0, 1. Suppose each A_s has even size or is a single plaquette. Then pi(F_0) is flippable. Proof. Every plaquette of pi(F_0) is perpendicular to sigma and lies in two cells of board B_sigma. The cell C_t in the slice x_sigma = t_sigma, with t_sigma = s modulo 2, contains exactly the plaquettes g_t q, q in A_s (Fact P1 in the three directions of the slice; A_s is read in the 3-cube C_0). So exp(-2 beta sum_(pi(F_0)) c) = prod_t theta_t f_(s(t)) with f_s = exp(-beta sum_(q in A_s) c(U_q)) in A(C_0). By Lemma CBG the mean is at most R(A_0)^(1/2) R(A_1)^(1/2), where R(A) = E prod over all cells t of theta_t f = E exp(-2 beta sum over pi_3(A) of c), and pi_3(A) is the pattern of A in every slice: for a face mu nu of C_0 at a_rho, all mu nu-plaquettes with x_rho = a_rho modulo 2, at every x_sigma. If abs(A) is even, A is a coboundary in the 3-cube (Fact P3), so by Fact P2 in three dimensions pi_3(A) is, in each slice, the coboundary of a link set that is the same in all slices. Such a link set has no sigma-links, and a plaquette mu sigma contains its two mu-links at two neighbouring slices, both in the set or both not. So pi_3(A) is a coboundary on the torus and R(A) = 1. If A is a single plaquette, pi_3(A) is a set of one orientation and R(A) <= 1 by Step 1.
-Step 3 (choice of F_0). Let W = dl(T), not all eight. Some direction sigma has at most one of (sigma, 0), (sigma, 1) in W. On each side s the six plaquettes of the 3-cube (sigma, s) are in bijection with the six other boundary 3-cubes (rho, r), rho != sigma: each face of a 3-cube lies in exactly one other boundary 3-cube. Let W' be W without the two sigma-cubes, read as a set of faces. If no sigma-cube is in W, abs(W') is even: put A_0 = W' (as faces of (sigma, 0)), A_1 empty. If (sigma, s_1) is in W, abs(W') is odd: put A_(s_1) = one element w of W', and A_(1 - s_1) = W' without w (even size). In both cases F_0 = A_0 + A_1 satisfies the hypothesis of Step 2, and dl(F_0) = W: on the cubes (rho, r) the parities are those of A_0 Delta A_1 = W' (the two sides are read in different plaquettes, one in each side, of the same 3-cube (rho, r)); on (sigma, s) the parity is abs(A_s).
-Step 4. dl(T Delta F_0) is empty. By Fact P3, T Delta F_0 = d_Q k. By (5.1), Z(beta^(pi(T))) = Z(beta^(pi(F_0 Delta d_Q k))) = Z(beta^(pi(F_0))) <= Z(beta). QED
+  Z(beta^pi) <= Z(beta),   that is   E exp( -2 beta sum over p in pi of c(U_p) ) <= 1.
 
-Exception. The one class that is left is dl(T) = all eight: every 3-cube of the torus then holds an odd number of plaquettes of pi(T). Smallest example: the two 12-plaquettes of Q at (a_3, a_4) = (0, 0), (1, 1) and the two 34-plaquettes at (a_1, a_2) = (0, 0), (1, 1). Whether these patterns are flippable for SU(2) is open (OPEN item (MONO-F)). Removing any one plaquette from such a T changes two parities, so T minus one plaquette is flippable.
+Equality holds when pi is a coboundary (TW1).
+
+Proof. Step 1 (one orientation; this is TW3 (b) of row 1794). For a set S of mu nu-plaquettes, E prod_(p in S) exp(-2 beta c(U_p)) <= 1. Board M_(mu nu): f_t = exp(-2 beta c) for the cells of S and 1 for the others; Lemma CBG bounds the mean by a product of powers of E exp(-2 beta sum over all mu nu-plaquettes of c), which is 1 because the set of all mu nu-plaquettes is the coboundary of the staggered link set of row 1734, 3.4 (iv).
+Step 2 (patterns of a 3-cube that do not depend on x_sigma). Fix sigma. Let C be the unit 3-cube in the three other directions and A a set of faces of C. pi_3(A) is the set of all plaquettes (x; mu nu) of the torus, at every x_sigma, such that the face mu nu of C at a_rho is in A and x_rho = a_rho modulo 2. Put R(A) = E exp(-2 beta sum over pi_3(A) of c). Claim: R(A) <= 1 for every A. If abs(A) is even, A is the coboundary in C of a set k of edges (Fact P3). By Fact P2 in the three directions of the slice, pi_3(A) is in each slice the coboundary of the same link set Lam_3(k). This link set has no sigma-links, and a plaquette mu sigma contains its two mu-links at two neighbouring slices, both in the set or both not. So pi_3(A) is a coboundary on the torus and R(A) = 1. If abs(A) is odd, take a face q of C. A Delta {q} is even, so pi_3(A) = pi_3({q}) Delta (a coboundary on the torus), and the flip of that link set gives R(A) = R({q}). pi_3({q}) is a set of one orientation, so R({q}) <= 1 by Step 1.
+Step 3 (board B_sigma). Let F_0 be any set of plaquettes of Q that are perpendicular to sigma, and A_s its part in the boundary 3-cube (sigma, s), s = 0, 1, read as a set of faces of C. Then pi(F_0) is flippable. Proof. Every plaquette of pi(F_0) is perpendicular to sigma and lies in two cells of board B_sigma. The cell C_t in the slice x_sigma = t_sigma, with t_sigma = s modulo 2, contains exactly the plaquettes g_t q, q in A_s (Fact P1 in the three directions of the slice). So exp(-2 beta sum over pi(F_0) of c) = prod_t theta_t f_(s(t)) with f_s = exp(-beta sum_(q in A_s) c(U_q)) in A(C_0). By Lemma CBG the mean is at most the product over t of (E prod over all cells t' of theta_t' f_(s(t)))^(1/N) = R(A_0)^(1/2) R(A_1)^(1/2) <= 1 by Step 2.
+Step 4 (every pattern of the hypercube). Let T be any set of plaquettes of Q and sigma any direction. The plaquettes of T that contain sigma are e x [0, 1] for e in a set E of edges of the 3-cube (sigma, 0). Put k = E. Then d_Q k consists of these plaquettes and of plaquettes in (sigma, 0). So F_0 = T Delta d_Q k has no plaquette that contains sigma. By (5.1) and Step 3, Z(beta^(pi(T))) = Z(beta^(pi(F_0))) <= Z(beta).
+Step 5 (every pi; board H). Put T_t = g_t^-1 (pi cap Q_t) and f_t = exp(-(beta/2) sum_(q in T_t) c(U_q)). Every plaquette lies in 4 closed unit hypercubes, so prod_t theta_t f_t = exp(-2 beta sum over pi of c). By Lemma CBG and Fact P1, E prod_t theta_t f_t <= prod_t (E exp(-2 beta sum over pi(T_t) of c))^(1/N) <= 1 by Step 4. QED
+
+Remarks.
+1. What the proof uses of the group: a central element -1 with c(-U) = -c(U), Haar measure, and the two reflection positivity lemmas. It holds verbatim for U(1) with the cosine action (flip by pi), for which Proposition U1 of section 7 is a second, independent proof on every finite complex.
+2. Credit and prior statements. Reflection positivity of lattice gauge measures: Osterwalder and Seiler (1978). Chessboard estimates: Froehlich, Israel, Lieb and Simon (1978). Neither paper was opened for this row. Reflection positivity inequalities for centre twists on finite periodic lattices are in the literature: Tomboulis and Yaffe (DOI 10.1007/BF01206134) and Kanazawa (arXiv:0808.3442) relate a Wilson loop to the ratio of twisted and untwisted partition functions (as recorded in library/prior/gap-lit-commutator.md; I did not open the papers). I do not know a reference for the statement for every pattern, with Z_2 monopoles on the boundary of the sheet; it may well exist. Repo search (grep of FINISH.md and library/open-core.md, run at 04:18Z, date -u): "flippable" and "Z(beta^" have no hit; "sign pattern", "every sign", "negative couplings" hit rows 1190, 1198, 1085, 1358, 1361, 1556, on other objects; "vortex free energy" and "Tomboulis" hit literature rows (661, 662, 781, 792, 797, 811, 928, 995, 1567 and others), which record the twist inequalities above and not Theorem POS. The nearest proved statement on file is Lemma KER of row 1358 (the mean of exp(-2 sum over the packets around one coarse link) is exactly 1), an exact twist.
+3. Dimension. In dimension d the same five steps run as an induction on the number of directions on which the pattern depends: Step 4 removes one direction (it uses no cohomology), Step 3 turns it into a link direction, and the induction ends at Step 1. I wrote this out for d = 4 only. For d = 5 it is ARGUED.
+4. Not shown: the same inequality for a box with free or frozen boundary. Reflection positivity needs the torus. (For frozen exteriors it is false in general: row 1734, A2.)
 
 ### 5.4 Theorem T. PROVED given Lemma CBG
 
-For a set Gamma of plaquettes of the torus, call a unit hypercube Q_t a monopole hypercube of Gamma if each of its eight boundary 3-cubes contains an odd number of plaquettes of Gamma. M(Gamma) is the number of monopole hypercubes. A monopole hypercube contains at least 4 plaquettes of Gamma (each plaquette lies in two of the eight 3-cubes), and each plaquette lies in 4 hypercubes, so M(Gamma) <= abs(Gamma).
-
 **Theorem T.** Torus (Z/L)^4, L even, L >= 4, every beta > 0, every delta in (0, 1], every set Gamma of plaquettes (connected or not):
 
-  P( Gamma bad ) <= exp( -2 beta (1 - delta) ( abs(Gamma) - M(Gamma)/4 ) ) <= exp( -(3/2) beta (1 - delta) abs(Gamma) ).
+  P( Gamma bad ) <= exp( -2 beta (1 - delta) abs(Gamma) ).
 
-In particular the full power exp(-2 beta (1 - delta) abs(Gamma)) holds when Gamma has no monopole hypercube: for every Gamma with at most 3 plaquettes; for every coclosed Gamma (every 3-cube of the torus holds an even number of plaquettes of Gamma: the thin closed vortex sheets); and for every Gamma all of whose plaquettes contain one common direction mu (Remark 1).
+Also E exp( -tau sum over p in Gamma of c(U_p) ) <= 1 for every 0 <= tau <= 2 beta.
 
-Proof. Put T_t = g_t^-1 (Gamma cap Q_t), a set of plaquettes of Q, and f_t = the indicator that c(U_q) <= -1 + delta for all q in T_t. Then theta_t f_t is the indicator that the plaquettes of Gamma in Q_t are bad (c does not see the orientation), and prod_t theta_t f_t is the indicator of {Gamma bad}. By Lemma CBG on board H, P(Gamma bad) <= prod_t P(pi(T_t) bad)^(1/N); here prod_s theta_s f_t is the indicator that all plaquettes of pi(T_t) are bad (Fact P1). For F a subset of T: P(pi(T) bad) <= P(pi(F) bad) <= E prod over pi(F) of exp(-2 beta (c + 1 - delta)) = exp(-2 beta (1 - delta) abs(F) N/4) Z(beta^(pi(F)))/Z(beta). If dl(T_t) is not all eight take F = T_t; otherwise take F = T_t minus one plaquette. In both cases pi(F) is flippable (Lemma FLIP and the Exception). So P(pi(T_t) bad)^(1/N) <= exp(-2 beta (1 - delta) e_t/4) with e_t = abs(T_t), or abs(T_t) - 1 for a monopole hypercube. Sum: the sum over t of abs(T_t) is 4 abs(Gamma). QED
+Proof. On {Gamma bad} each factor exp(-2 beta (c(U_p) + 1 - delta)), p in Gamma, is at least 1. So P(Gamma bad) <= exp(-2 beta (1 - delta) abs(Gamma)) E exp(-2 beta sum over Gamma of c) <= exp(-2 beta (1 - delta) abs(Gamma)) by Theorem POS. For the second statement put X = exp(-2 beta sum over Gamma of c); then E X^(tau/(2 beta)) <= (E X)^(tau/(2 beta)) <= 1 (Jensen). QED
 
 Remarks.
-1. A monopole hypercube needs plaquettes of Gamma in all eight boundary 3-cubes, and a plaquette lies in the 3-cubes of its two transverse directions only. So M(Gamma) = 0 if all plaquettes of Gamma contain one common direction mu (the 3-cubes (mu, s) stay empty), and in particular for one orientation. Sets perpendicular to one direction can have monopole hypercubes (a corner of three faces on one side and the opposite corner on the other side).
-2. Sharpness of 3/4 for this method: the set Gamma = pi(T) of the Exception has M(Gamma) = abs(Gamma).
-3. Theorem T bounds the event for a fixed Gamma. It uses no entropy: it is the same for delta -> 0.
-4. The loss sits where it should: at 3-cubes with an odd number of bad faces, which are the Z_2 monopoles on which thin sheets end. For 127 of the 128 monopole patterns of a hypercube reflection positivity still gives the full power.
+1. This is the n-th power of the one-plaquette bound of row 1734 for every set of n plaquettes. It replaces the power n/6 of TW3 (c).
+2. Theorem T bounds the event for a fixed Gamma. It uses no entropy: it is the same for delta -> 0.
+3. It is a Peierls bound for thin sheets with or without boundary. A sheet with boundary carries Z_2 monopoles (3-cubes with an odd number of bad faces). For SU(2) the Bianchi identity makes such 3-cubes costly in their other faces. Theorem T does not use this, so for open sheets it is not sharp.
+4. Not proved: a version with different weights tau_p in [0, 2 beta] on different plaquettes.
 
-### 5.5 Exact enumeration (a cross-check of 5.2 and 5.3; not a proof step)
+### 5.5 Exact enumeration (a cross-check of 5.2 and 5.3; not a proof step) and a correction
 
-Script /tmp/row1801-sheets/thetaq.py (python3 -I, integers only, numpy bit tables over the 2^24 subsets of the 24 plaquettes of Q; numeric lock held; peak memory 220 MB; memory_pressure 62 percent free before the run). Results: the coboundaries d_Q k form a space of dimension 17 (131,072 sets), and each meets every boundary 3-cube evenly. The family of Step 2 has 5,683 sets. Its translates by coboundaries cover 16,646,144 = 127 x 131,072 subsets: all classes of dl but one. With e(T) = the largest size of a subset of T in this family: e(T) = abs(T) for all T with abs(T) <= 3; the minimum of e(T) is abs(T) - 1 for 4 <= abs(T) <= 20 (60 sets at abs(T) = 4); the minimum of e(T)/abs(T) is 3/4. This agrees with Lemma FLIP and the Exception. Without the translation by coboundaries (the family of Step 2 and the coboundaries only) the minimum ratio is 3/8, at abs(T) = 8.
+Scripts in /tmp/row1801-sheets, python3 -I, integers only: thetaq.py and thetaq2.py (numpy bit tables over the 2^24 subsets of the 24 plaquettes of Q; numeric lock held; peak memory 220 MB; memory_pressure 62 and 67 percent free before the runs), check_facts.py (Facts P1 and P2 on the tori with L = 4 and L = 6, by direct enumeration of the classes and of the lifted link sets).
+- The coboundaries d_Q k form a space of dimension 17 (131,072 sets); each meets every boundary 3-cube evenly.
+- First run (thetaq.py), with a family that was too small: in Step 3 I had allowed only parts A_s of even size or single plaquettes (5,683 sets F_0). Their translates by coboundaries cover 127 of the 128 classes of dl. The class that was left is dl(T) = all eight boundary 3-cubes, with a loss of one plaquette per such hypercube. A first version of this section stated Theorem T with that loss (power at least 3n/4).
+- Correction. Step 2 holds for every A: an odd set of faces of a 3-cube differs from a single face by a coboundary. With all sets F_0 perpendicular to one direction (16,291 sets) the translates cover all 2^24 subsets (thetaq2.py). This agrees with Step 4, which needs no enumeration.
+- check_facts.py also confirms that the pattern of the former exception class (two opposite 12-plaquettes and two opposite 34-plaquettes of Q) puts an odd number of pattern plaquettes on every 3-cube of the torus. By Theorem POS this dense monopole pattern is flippable too.
 
 ## 6. The cluster bounds (the target of the row)
 
-y_20 = 19^19/20^20 = 1/53.0, -log y_20 = 3.9703 (Lemma COUNT). Floats of closed forms: consts.py, consts2.py, consts3.py in /tmp/row1801-sheets, python3 -I. All sums are over connected sets Gamma of fine plaquettes that contain a fixed plaquette p; bad means c(U_q) <= -1 + delta_0.
+y_20 = 19^19/20^20 = 1/53.0, -log y_20 = 3.9703 (Lemma COUNT). Floats of closed forms: consts.py to consts4.py in /tmp/row1801-sheets, python3 -I. All sums are over connected sets Gamma of fine plaquettes that contain a fixed plaquette p; bad means c(U_q) <= -1 + delta_0.
 
 **Corollary PE-T (energy form). PROVED given Theorem T and Lemma COUNT.** Even torus, L >= 4, any volume. If
 
-  (3/2) beta (1 - delta_0) >= 3.9704 + kappa_bad,   (6.1)
+  2 beta (1 - delta_0) >= 3.9704 + kappa_bad,   (6.1)
 
-then sum over Gamma of e^(kappa_bad abs(Gamma)) P(Gamma bad) <= 1/19 < 1/8. Proof: (3.1) with w = exp(-(3/2) beta (1 - delta_0)). QED
+then sum over Gamma of e^(kappa_bad abs(Gamma)) P(Gamma bad) <= 1/19 < 1/8. Proof: (3.1) with w = exp(-2 beta (1 - delta_0)). QED
 
 | delta_0 | kappa_bad | holds for beta at least |
 |---|---|---|
-| 1/10 | 1/10 | 3.015 |
-| 1/4 | 1/10 | 3.618 |
-| 1/4 | 1 | 4.418 |
-| 1/2 | 1/10 | 5.428 |
-| 0.66 | 1/10 | 8 |
+| 1/200 | 9/1000 | 2 |
+| 0.0199 | 9/1000 | 2.03 |
+| 1/10 | 1/10 | 2.262 |
+| 1/4 | 1/10 | 2.714 |
+| 1/4 | 1 | 3.314 |
+| 1/2 | 1/10 | 4.071 |
+| 0.745 | 1/10 | 8 |
 
 **Corollary PE-E (entropy form). PROVED given Theorem E and Lemma COUNT.**
 (a) Every torus with L >= 4 (even or odd), every beta in [2, 8]: delta_0 = 2 x 10^-5, kappa_bad = 1/4. Then P(Gamma bad) <= eps_E^(3 abs(Gamma)/8), eps_E <= 1.233 x 10^-5 on [2, 8], e^(1/4) eps_E^(3/8) <= 0.01852 < y_20, and the sum is at most 1/19.
-(b) Gibbs laws of Theorem E (i) (no wrapping; every frozen exterior), every beta in [2, 8]: delta_0 = 10^-4, kappa_bad = 2/5. Then P(Gamma bad | exterior) <= eps_E^(abs(Gamma)/2), eps_E <= 1.380 x 10^-4, e^(2/5) eps_E^(1/2) <= 0.01752 < y_20, and the sum is at most 1/19. On tori with L >= 64 the same delta_0 with kappa_bad = 1/4 gives at most 1/19 (exponent (n/2)(1 - 1/64) for all n).
+(b) Gibbs laws of Theorem E (i) (no wrapping; every frozen exterior), every beta in [2, 8]: delta_0 = 10^-4, kappa_bad = 2/5. Then P(Gamma bad | exterior) <= eps_E^(abs(Gamma)/2), eps_E <= 1.380 x 10^-4, e^(2/5) eps_E^(1/2) <= 0.01752 < y_20, and the sum is at most 1/19.
 Proof. (3.1) with w = eps_E^(3/8) (Theorem E (ii): m >= (n/2)(1 - 1/L) >= 3n/8 for L >= 4), respectively w = eps_E^(1/2). eps_E increases in beta, so beta = 8 is the worst case. QED
 
-**Theorem SHEET (union; the answer to the target). PROVED given Lemma CBG.** For 4D SU(2) Wilson on every even torus with L >= 4 and every beta in [2, 8]:
+**Theorem SHEET (the answer to the target). PROVED given Lemma CBG.** For 4D SU(2) Wilson on every even torus with L >= 4:
 
   sup over p of sum over connected Gamma containing p of e^(kappa_bad abs(Gamma)) P(Gamma lies in bad_(delta_0)) <= 1/19 < 1/8
 
-holds with kappa_bad = 1/10 and
-- delta_0 = 2 x 10^-5 for all beta in [2, 8];
-- delta_0 = 1/10 for beta in [3.02, 8];
-- delta_0 = 1/4 for beta in [3.62, 8];
-- delta_0 = 1/2 for beta in [5.43, 8].
-All constants are independent of the volume. The first line holds for every frozen exterior as well (with delta_0 = 10^-4 where no ring wraps the torus), and does not need reflection positivity. The other lines are torus statements.
+holds, with all constants independent of the volume, for
+- every beta in [2, 8] with delta_0 = 1/200, kappa_bad = 9/1000;
+- every beta in [2.27, 8] with delta_0 = 1/10, kappa_bad = 1/10;
+- every beta in [2.72, 8] with delta_0 = 1/4, kappa_bad = 1/10;
+- every beta in [4.08, 8] with delta_0 = 1/2, kappa_bad = 1/10;
+- in general whenever 2 beta (1 - delta_0) >= 3.9704 + kappa_bad.
+For every frozen exterior (no torus, no reflection positivity) the bound holds on all of [2, 8] with delta_0 = 10^-4, kappa_bad = 2/5 (PE-E (b)).
 
-So the second alternative of the brief (no bound at some beta) is false: PROVED by the first line.
+So the second alternative of the brief (no bound at some beta) is false.
 
-**What stays open in the target: a moderate delta_0 for beta in [2, 3.02).** The two mechanisms do not yet multiply. Theorem T has the energy exp(-(3/2) beta (1 - delta)) per plaquette and no entropy. Theorem E has the entropy cap(delta) per two plaquettes with the worst-case constant D(4 beta). At beta = 2 the energy alone is e^-3 = 1/20 per plaquette and the count needs 1/53.
-ARGUED (sizes only, not proved): a combined form is within reach of the same tools. After the exact flip of a coboundary pattern the bad event becomes {c >= 1 - delta on the pattern}, which has entropy (D(6 beta) cap(delta))^(rho) per plaquette, rho the density of plaquettes with private links in the pattern. With energy power 3/4 and rho >= 1/2 this would give, at beta = 2, the condition e^(-3(1 - delta)) (53.8 cap(delta))^(3/8) <= 1/53, that is delta_0 about 0.016. I did not prove this: the flip of Lemma FLIP is an inequality (boards B_sigma and M), so the indicators must be carried through two chessboard steps, indicators on plaquettes that contain sigma are lost on board B_sigma, and rho must be computed for each of the 127 classes. It would move delta_0 at beta = 2 from 2 x 10^-5 to about 10^-2, not to order one. An order-one delta_0 at beta = 2 is not to be expected at all: see 6.2. If (MONO-F) held, the full power would give delta_0 <= 0.007 at beta = 2 from energy alone (kill test 2), and delta_0 = 1/10 for beta >= 2.26.
+**What stays open in the target: a moderate delta_0 at the bottom of the window, beta in [2, 2.27).** There the energy weight e^(-2 beta) per plaquette is close to the tree count 1/53, and (6.1) leaves delta_0 <= 0.0074 at beta = 2. To do better one must multiply energy and entropy, or count better.
+ARGUED (sizes only, not proved): after an exact flip of a coboundary pattern the bad event becomes {c >= 1 - delta on the pattern}, which has entropy (D(6 beta) cap(delta))^(rho) per plaquette, rho the density of plaquettes with private links in the pattern. With rho >= 1/2 this would give at beta = 2 the condition e^(-4(1 - delta)) (53.8 cap(delta))^(1/2) <= 1/53, that is delta_0 about 0.07. I did not prove this: the flips of Theorem POS are inequalities (boards B_sigma and M), so the indicators must be carried through the chessboard steps, and indicators on plaquettes that contain sigma are lost on board B_sigma. An order-one delta_0 at beta = 2 is not to be expected: see 6.2.
 
 ### 6.1 The coarse form of class B. PROVED as arithmetic on Theorems T and E
 
@@ -208,14 +222,14 @@ The class of row 1781, (6.4), sums over connected clusters of coarse blocks. A c
 
   sum over connected X containing a cell of e^(kappa abs(X)) P(B_X) <= 1/(Delta_c - 1)   if   1536 e^kappa w <= y_(Delta_c),   y_8 = 7^7/8^8 = 1/20.4,  y_80 = 1/216,
 
-w = exp(-(3/2) beta (1 - delta_0)) (Theorem T) or eps_E^(3/8) (Theorem E). Numbers: log(1536/y_8) = 10.351, log(1536/y_80) = 12.713. So, for face-joined cells, the energy form needs (3/2) beta (1 - delta_0) >= 10.351 + kappa: delta_0 = 1/10 holds only for beta >= 7.67, and at beta = 8 delta_0 is at most 0.137; the corner-joined form needs beta (1 - delta_0) >= 8.48 and fails on all of [2, 8]. The entropy form gives delta_0 = 1.5 x 10^-7 (beta = 2) to 3.8 x 10^-8 (beta = 8) for face-joined cells with power 1/2.
+w = exp(-2 beta (1 - delta_0)) (Theorem T) or eps_E^(3/8) (Theorem E). Numbers: log(1536/y_8) = 10.351, log(1536/y_80) = 12.713. So, for face-joined cells, the energy form needs 2 beta (1 - delta_0) >= 10.351 + kappa: delta_0 = 1/10 for beta >= 5.76, delta_0 = 1/4 for beta >= 6.91, and at beta = 8 delta_0 up to 0.35. The corner-joined form needs beta (1 - delta_0) >= 6.36: delta_0 = 1/10 for beta >= 7.07, and at beta = 8 delta_0 up to 0.20. Below beta (1 - delta_0) = 5.18 the energy form says nothing in the coarse form. The entropy form gives delta_0 = 1.5 x 10^-7 (beta = 2) to 3.8 x 10^-8 (beta = 8) for face-joined cells with power 1/2.
 
-So in the coarse form the proved bounds pay the fine bad set with a moderate delta_0 only at the top of the window. This is the factor 1536 and not a defect of the sheet bounds.
+So in the coarse form the proved bounds pay the fine bad set with a moderate delta_0 only in the upper part of the window, beta above about 5.8. This is the factor 1536 and not a defect of the sheet bounds: Theorem T has the full power.
 
 ### 6.2 What the frustrated plaquettes do to rung S2 (ARGUED; one size from memory)
 
-1. Thin closed sheets are not the problem. A coclosed Gamma has the full weight exp(-2 beta (1 - delta) abs(Gamma)) (Theorem T), and the smallest one has 6 plaquettes (the coboundary of one link).
-2. The loss of Theorem T sits only at monopole hypercubes. For SU(2) the Bianchi identity makes a 3-cube with an odd number of faces near -1 costly in the other faces, but Theorem T does not use this. A bound that does would restore the full power for all Gamma. The open statement is (MONO-F): flippability of the one remaining class.
+1. Thin sheets are not the problem, closed or open. Every Gamma has the full weight exp(-2 beta (1 - delta) abs(Gamma)) (Theorem T). The fine cluster sum converges on all of [2, 8].
+2. For SU(2) the Bianchi identity makes a 3-cube with an odd number of faces near -1 costly in its other faces. Theorem T does not use this. A bound that does would be stronger for open sheets, and single bad plaquettes are open sheets. It is not needed for the fine cluster sum.
 3. At beta near 2 a fine bad set with delta_0 of order one cannot be dilute at the scale of an L_c = 4 cell. Size: at beta = 2 the mean plaquette is about 1/2 (standard numerical value, from memory, not verified here). In the one-plaquette approximation the density of c(U_p) is proportional to sqrt(1 - c^2) e^(b c) with b between 2 and 2.5, which gives P(c <= -1/2) of 2 to 3 percent, so 30 to 40 bad plaquettes per cell at delta_0 = 1/2. In the same approximation P(c <= -1 + delta) is about 0.05 delta^(3/2), so P < 1/1536 needs delta below about 0.05, and the coarse activity form with its count y_8 = 1/20.4 needs delta below about 0.007. This is GUESSED from an approximation; the rigorous lower bound on file (Remark LOW of row 1794) is far too small to prove it. If it is right, then at the bottom of the window the repair 7.3 (4) of row 1783 cannot use a threshold delta_0 above about 10^-2 (order of magnitude) in coarse clusters, whatever is proved about sheets. Then the regular class must itself hold plaquettes with c between -1 + 10^-2 and 0, and every second well with its frustrated plaquette in that range lies in the regular class. This is why the persistence radius (section 8) decides the fate of the repair.
 4. A probability bound under the integrated law is the size that an activity must have. It is not the sup-norm bound of (6.4) (same caveat as row 1794, 6.1).
 
@@ -223,17 +237,17 @@ So in the coarse form the proved bounds pay the fine bad set with a moderate del
 
 **Proposition U1 (the U(1) twin is stronger). PROVED.** Compact U(1), weight exp(sum_p b_p cos theta_p) on any finite cell complex of plaquettes (a box with free boundary links, or a torus), real couplings b_p. Then abs(Z(b)) <= Z(abs(b)). So every set pi of plaquettes is flippable, and for every set Gamma: P(cos theta_p <= -1 + delta for all p in Gamma) <= exp(-2 beta (1 - delta) abs(Gamma)), full power, no monopole term.
 Proof. exp(b cos theta) = sum over integers n of I_n(b) e^(i n theta), absolutely convergent, with I_n(-b) = (-1)^n I_n(b) and I_n(b) > 0 for b > 0. Integrating the links, Z(b) = sum over integer plaquette fields n with zero oriented sum at every link of prod_p I_(n_p)(b_p). Each term changes at most its sign when b_p -> abs(b_p). QED
-For SU(2) the same expansion has the factors a_j(-b) = (-1)^(2j) a_j(b) with a_j > 0, but the link integrals are contractions of intertwiners (6j-type symbols) and their sign is not known to be positive. Call the statement "Z(beta^pi) <= Z(beta) for every pi, SU(2)" (POS-A). It is OPEN; it would give the full power for every Gamma. (MONO-F) is its smallest open case.
+For SU(2) the same expansion has the factors a_j(-b) = (-1)^(2j) a_j(b) with a_j > 0, but the link integrals are contractions of intertwiners (6j-type symbols) and their sign is not known to be positive. So for SU(2) the statement "Z(beta^pi) <= Z(beta) for every pi" is proved here only on even tori, by reflection positivity (Theorem POS). On a box with free boundary links it is OPEN for SU(2) (call it (POS-F)); for U(1) it holds there by this proposition.
 
 | Claim | U(1) twin (cosine action, flip by pi) | 5D SU(2) |
 |---|---|---|
 | Lemma COUNT | not about the group | Delta = 28, y_28 = 1/74.8 |
 | Lemma CAP, Theorem E | hold verbatim with D = e^x/I_0, cap = theta/pi (order delta^(1/2)); at delta = 10^-4 eps_E is 0.03 to 0.06 on [2, 8], so PE-E needs a smaller delta_0 | hold with D(6 beta), power 2n/5 |
 | Lemma RP-L, CBG | hold verbatim (unit complex numbers in place of quaternions; the kernel is positive definite by the same line) | hold in every dimension |
-| Lemma FLIP, Theorem T | hold verbatim; superseded by Proposition U1 (no exception class) | Facts P1, P2 hold; the analogue of Lemma FLIP for the 5-cube (80 plaquettes, 40 boundary 3-cubes) was not worked out. Proved in 5D: the one-orientation bound and Hoelder, power n/10 (TW3 (c)); and for sets perpendicular to one direction the 4D theorem on board B_sigma is expected but not checked |
-| PE-T, PE-E, SHEET | hold (PE-T with full power: beta (1 - delta_0) >= 1.985 + kappa/2, so at beta = 2 with delta_0 <= 0.007) | not evaluated |
+| Theorem POS, Theorem T | hold verbatim (same proof); Proposition U1 is an independent second proof, valid on every finite complex | ARGUED: the five steps run as an induction on the dimension (Remark 3 of 5.3); written out for d = 4 only. PROVED in 5D without it: the power n/10 (TW3 (c)) |
+| PE-T, PE-E, SHEET | hold with the same constants for PE-T and SHEET's energy lines; PE-E needs a smaller delta_0 (cap of order delta^(1/2)) | given the 5D form of Theorem T: 2 beta (1 - delta_0) >= 4.3141 + kappa (y_28), so delta_0 = 1/10 for beta >= 2.46 |
 
-Reading (PROVED by the table). Nothing in this row reads the group or the dimension in the sense of the crux card. The centre flip is in U(1). The one place where the groups differ goes the wrong way: U(1) has the full Peierls power for every set, SU(2) is proved only up to the monopole term. These are support lemmas for the large-field step of rung S2. They are not candidates for the estimate Lambda of the card.
+Reading (PROVED by the table). Nothing in this row reads the group or the dimension in the sense of the crux card. The centre flip is in U(1), and every proved line holds for the U(1) twin verbatim. These are support lemmas for the large-field step of rung S2. They are not candidates for the estimate Lambda of the card.
 
 Status at 2026-11-29T03:52Z (date -u): sections 3 to 7 written. Next: section 8, the persistence radius of CHIMNEY-WELL.
 
@@ -265,9 +279,9 @@ Reading (GUESSED from floats).
 Mechanism (ARGUED from Lemma CHIM-RED of row 1794 and Step 1 of row 1783, 3.2). At zero staples and bottom holonomy exactly -1 the maximisers form a sphere S^2 of axes n (the direction in which the flux pi is unwound), and the staples select two wells on this sphere. If the bottom holonomy is exp((pi - theta) m), the distance in SU(2) between Q = exp(phi n) and the bottom holonomy is pi - phi - theta (n . m) + O(theta^2). So by Lemma CHIM-RED the zero-staple maximum along the sphere gets the dipole term sin((pi - phi_*)/4) theta (n . m) = 0.61 theta (n . m), with phi_* in (1/2, 13/25). The pole-to-pole tilt is 1.22 theta. A well of the staple potential with depth h_b is removed when the tilt is of the order of h_b: theta_c of order h_b/0.6, delta_out of order 1.4 h_b^2. With staples of size r the depth is of order r, so delta_out is of order r^2. This agrees with E5 (the factor 4 from lambda = 0.25 to 0.5) and with the sizes: the two certified wells differ by 0.027 in height and fold at theta between 0.011 and 0.109.
 
 Consequence for the threshold of the fine bad set (GUESSED sizes, PROVED bounds).
-- beta in [3.02, 8]: Theorem SHEET holds with delta_0 = 1/10, which is 8 times the largest delta_out seen in the scaled family. So on this range the bad class of the proved cluster bound contains the certified chimney wells and their continuation in the frustration coordinate.
-- beta in [2, 3.02): the proved threshold is delta_0 = 2 x 10^-5 (or 10^-4 without wrapping), below delta_out. There the certified family is not inside the proved bad class. The combined bound of section 6 (ARGUED, about 0.016 at beta = 2) would be just above the largest delta_out seen (0.012). This is the one place where the unproved combination matters.
+- beta in [2.27, 8]: Theorem SHEET holds with delta_0 = 1/10, which is 8 times the largest delta_out seen in the scaled family. For beta in [2.03, 8] it holds with delta_0 = 0.0199, above that largest value 0.012. So on [2.03, 8] the bad class of the proved cluster bound contains the certified chimney wells and their continuation in the frustration coordinate.
+- beta in [2, 2.03): the proved threshold falls to delta_0 = 1/200 at beta = 2, just below the delta_out of the certified well (0.0059) and below the largest value of the scaled family (0.012). On this short interval the certified family is not fully inside the proved bad class. The combined bound of section 6 (ARGUED) would cover it. This is the one place where the unproved combination matters.
 - Not explored: wells that are not continuations of the certified one. The quadratic law delta_out of order abs(f)^2 was seen up to lambda = 2 only. Whether staples near the caps (4 b and 3 b) with another geometry carry a second well at a frozen plaquette far from -1 is rung SW-e (necessity), still OPEN. A rigorous r_in would need a third-derivative bound for the Taylor remainder at U*; with the softest mode 0.01 it would come out many orders below the float value, and I did not compute it.
 
-Status at 2026-11-29T04:11Z (date -u): sections 0 to 8 written. Next: summary, ladder update, RESULT.
+Status at 2026-11-29T04:11Z (date -u): sections 0 to 8 written. At 2026-11-29T04:18Z (date -u) sections 3, 5.3 to 5.5, 6 and 7 were rewritten after two improvements found on re-reading: the sharper count of Lemma COUNT and the complete flip statement, Theorem POS. Next: summary, ladder update, RESULT.
 

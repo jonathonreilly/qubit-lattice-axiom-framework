@@ -13,3 +13,6 @@ Ladders: LD.md, PS.md, LOOPEQ.md, THM-T.md, LANGEVIN.md, CONT.md (the large-N ga
 
 
 **2026-11-29T01:31:31Z (lead):** after direction rows 1779 (Astra) and 1781 (Neon) agreed, the main attack moved to ladder SU2 (`SU2.md`). Ladders LD, PS, THM-T and large-N LANGEVIN are PARKED as routes to rank two; their results stay on file.
+
+
+**2026-11-29T07:21:12Z (lead, on Fable row 1818's recommendation):** the twin test for every rung at ORDER-ONE BARE coupling now has a third twin, K7: the SU(2) mixed fundamental-adjoint weight exp(beta_F x + beta_A (4 x^2 - 1)/3) on its first-order line ending near (beta_F, beta_A) = (1.5, 0.9) (row 669, library/gap-skeleton-max-b.md L134; row 708). A volume-uniform statement proved from SU(2), d = 4, reflection positivity, chessboard, pi_1 = 0 and the centre alone cannot give purity near 1 there; the rung must read the weight through numbers.

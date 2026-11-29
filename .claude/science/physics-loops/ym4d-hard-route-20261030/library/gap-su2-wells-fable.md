@@ -84,3 +84,104 @@ What Theorem B does not give. It bounds a barrier, not a Poincare constant, and 
 U(1) twin: FALSE. At flux pi and g = 0 the U(1) block has two wells with barrier at least 0.828 min(a, b) (row 1753, section 6, checked 1757). So Theorem B reads the group. The line that reads it is Step 3 of Theorem RING (the second invariant plane). 5D SU(2), and 3D: the block, Lemma SUP and the proof do not see the dimension; only the caps of g change (cap 2(2d - 3) b per coarse edge). Theorem B holds verbatim. It does not read the dimension.
 
 Chimney block of row 1783: no analogue proved. A one-well theorem at f_A = f_B = 0 for every H^bot, H^top is not on file (the reduction of this row stops at F = sum_i <M~_i, H^bot_i + C_i H^top_i conj(C_(i+1))> + Re(M~_0 M~_1 M~_2 M~_3), M~_i = A_i M_i conj(A_(i+1)), C_i = A_i B_i, which has three-body terms). Only the trivial bound holds: barrier at most osc of the nine internal plaquettes, 18 b.
+
+Status at 03:03Z (date -u): sections 1 to 3 written. Next: Lemma REG, Theorem TW, Lemma KER.
+
+## 4. Lemma REG: two wells of one exterior cannot both be regular (fine level)
+
+Check 1785 ends: "Neon's regular side ... is not shown to be one-well." Check 1786 moves the question to fine plaquettes. This section gives the statement that holds, in the form that a large-field step can use: it is about configurations (interior and exterior together), not about exteriors alone.
+
+### 4.1 Statement
+
+Setting. B is a finite set of free links with values in S^3 (unit quaternions). The function is
+
+  Phi(U) = sum over terms T of J_T Re(w_T(U)) + sum_(l in B) <f_l, U_l>,   J_T > 0,
+
+where each w_T is a product of link variables and frozen unit quaternions, and each free link occurs in w_T at most once (as U_l or its conjugate). Wilson plaquettes and the block term a Re(conj(V) A B) are of this form. For l in B write Phi = <U_l, h_l(U)> + (terms without U_l). Then h_l = f_l + sum_(T contains l) J_T s_(T,l)(U) with unit quaternions s_(T,l) that do not depend on U_l. Put N_(l l') = sum of J_T over the terms that contain both l and l' (l != l'), and m_l(U) = abs(h_l(U)).
+
+**Lemma REG. PROVED.** Let U != U' be two local maxima of Phi (not strict is allowed) with h_l(U) != 0 and h_l(U') != 0 for all l. Let w be any vector of positive weights on B. Then there is a link l in B with
+
+  min( m_l(U), m_l(U') ) <= ( sum_(l') N_(l l') w_(l') ) / w_l.
+
+At a local maximum m_l(U) = <U_l, h_l(U)>. For a Wilson block with no linear term this is b times X_l(U), the sum of c(U_p) over the plaquettes at l (all 2(d - 1) of them, frozen neighbours included).
+
+Proof. (1) At a local maximum each U_l is a local maximum of the linear function <., h_l> on S^3, and h_l != 0, so U_l = h_l/abs(h_l). (2) For nonzero x, y in R^4: abs(x/abs(x) - y/abs(y))^2 = 2 - 2 x.y/(abs(x) abs(y)) and abs(x - y)^2 >= 2 abs(x) abs(y) - 2 x.y, so abs(x/abs(x) - y/abs(y)) <= abs(x - y)/sqrt(abs(x) abs(y)) <= abs(x - y)/min(abs(x), abs(y)). (3) The quaternion norm is multiplicative, so by a telescoping sum abs(s_(T,l)(U) - s_(T,l)(U')) <= sum over the other free links l' of T of abs(U_(l') - U'_(l')). (4) So abs(U_l - U'_l) <= (1/min(m_l(U), m_l(U'))) sum_(l') N_(l l') abs(U_(l') - U'_(l')). Let l maximise abs(U_l - U'_l)/w_l, with value D > 0. Then D w_l <= D (sum_(l') N_(l l') w_(l'))/min(m_l(U), m_l(U')). QED
+
+Remark (zero fields). If h_l(U) = 0 at a local maximum then m_l(U) = 0 and the conclusion holds at that link for every w. So the hypothesis h != 0 can be dropped.
+
+### 4.2 The chimney of row 1783 (d = 4, b = 1)
+
+Pairs that share a plaquette: A_i with A_(i+1), A_(i-1), M_i, M_(i-1) (one plaquette each); the same for B_i; M_i with A_i, A_(i+1), B_i, B_(i+1), and with the three other M (the middle face). With weights 1 on A, B and 5/3 on M the right side of REG is 2 + 2(5/3) = 16/3 on A and B, and (4 + 3(5/3))/(5/3) = 27/5 on M.
+
+**Corollary REG-chim. PROVED.** For every exterior of the chimney: if U != U' are two local maxima of the frozen-exterior action, then at U or at U' some chimney link l has X_l <= 27/5, that is, its six plaquettes have total deficit sum_(p at l) (1 - c(U_p)) >= 3/5. The set R = {X_l > 27/5 for all 12 links} holds at most one local maximum. (The optimal weight (1 + sqrt 33)/4 gives 5.372 in place of 5.4.)
+
+Consistency. At the certified second well the fields are c_l between 1.66 and 3.78 (row 1783, 3.3), far below 27/5. At the U(1) wells of row 1783, 3.4 the side faces sit near angle pi/4.
+
+### 4.3 The L_c = 2 block of row 1753 (d = 4)
+
+Shared terms: A_i with S_(i-1), B_(i-1), S_i (through P_(i-1), weight b) and with B_i (block term, weight a); B_i with S_i, A_(i+1), S_(i+1) (weight b) and A_i (weight a); S_i with B_i, A_(i+1), S_(i+1), S_(i-1), B_(i-1), A_i (weight b). With weights 1 on A, B and 2 on S:
+
+**Corollary REG-plaq. PROVED.** If the L_c = 2 block has two different local maxima, then at one of them some boundary link has field abs(h_l) <= 5 b + a (the largest possible value is 6 b + a) or some spoke has abs(h_l) <= 4 b (largest possible 6 b). (Certified WELL: fields 1.84 to 2.02 at a = b = 1.)
+
+### 4.4 What REG gives and what it does not
+
+- It answers the regular-side question at the fine level in the only form that holds for every exterior: a second well always comes with a rough link, at the well or at its partner. So if a large-field step integrates every configuration that has a link with deficit sum at least 3/5 near the block, the remaining regular part of the frozen law has one local maximum. PROVED.
+- It is a uniqueness statement for maxima. It is not a lower bound on a Poincare constant of the regular part.
+- It is empty at order-one coupling. ARGUED: the regular set needs deficit sums below 3/5 at all 12 links; the one-loop mean of the deficit sum of one link is 6 x 3/(4 beta), which is 0.56 at beta = 8 and 2.25 at beta = 2 (standard weak-coupling formula, from memory, not verified here). So at beta in [2, 8] the regular set of REG is not typical. REG is a weak-coupling lemma (the regime of AN-WSTEP), not an order-one lemma.
+- Twins. The proof uses only the unit sphere and multiplicativity of the norm. It holds verbatim for U(1) (unit circle) with the same constants, and in every dimension. It reads neither the group nor the dimension.
+
+## 5. Theorem TW: exact weight bounds for centre frustration with the exterior integrated
+
+### 5.1 Statements
+
+Wilson SU(2), weight exp(beta sum_p c(U_p)), any d >= 2.
+
+**TW1 (one sheet, every exterior). CITED: row 1734 Lemma V1 (PROVED there; checked 1742). Proof repeated, two lines.** Let R be a finite set of free links, k a function from R to {0, 1}, and S(k) the set of plaquettes that contain an odd number of links with k = 1. Given any state of the links outside R,
+
+  E[ exp( -2 beta sum_(p in S(k)) c(U_p) ) | exterior ] = 1.
+
+Proof. U_l -> (-1)^(k_l) U_l preserves Haar measure on R and maps U_p to -U_p exactly for p in S(k). So the integral of exp(beta sum c) exp(-2 beta sum_(S(k)) c) equals the partition function. QED. With R one link: for every exterior, P( sum over the 2(d - 1) plaquettes at l of c(U_p) <= -t | exterior ) <= exp(-2 beta t).
+
+**TW2 (one plaquette, torus). CITED: row 1734 Theorem V2 and Corollary V2c, checked 1742 (chessboard estimate on the mixed unit board CITED there from CA-II 8.7 of Sussman and Alpoge, with Claude and Codex as authors of their text; Froehlich, Israel, Lieb, Simon 1978; Osterwalder, Seiler 1978).** On the periodic torus with even sides, for every plaquette p and every beta > 0: E exp(-2 beta c(U_p)) <= 1.
+
+**TW3 (corollaries). PROVED given TW2; item (b) also needs the family form of the same chessboard estimate (the form of Lemma CB in library/gap-s1-opus.md 3.2, there for another board; for the mixed unit board I did not re-read CA-II 8.7, so (b) and (c) are labelled CITED-conditional).**
+(a) For 0 <= tau <= 2 beta: E exp(-tau c(U_p)) <= (E exp(-2 beta c(U_p)))^(tau/(2 beta)) <= 1 (Jensen). So P(c(U_p) <= -t) <= exp(-2 beta t) for 0 <= t <= 1, and
+
+  P( c(U_p) <= -1 + delta ) <= exp( -2 beta (1 - delta) ).
+
+(b) For a set S of plaquettes of one orientation: E prod_(p in S) exp(-2 beta c(U_p)) <= 1 (family f_t = exp(-2 beta c) on the tiles of S, f_t = 1 elsewhere; each norm is at most 1 by TW2's proof). So P(c(U_p) <= -1 + delta for all p in S) <= exp(-2 beta (1 - delta) abs(S)).
+(c) For any set S, with m(S) <= d(d - 1)/2 the number of orientations in S (Hoelder over orientations): E exp( -(2 beta/m(S)) sum_(p in S) c(U_p) ) <= 1 and P(c(U_p) <= -1 + delta for all p in S) <= exp(-2 beta (1 - delta) abs(S)/m(S)).
+
+### 5.2 The certified wells lie in these classes
+
+- CHIMNEY-WELL (row 1783; check 1786): the frozen bottom plaquette p_0 has U_(p_0) = -1 exactly. Define the marked class N_delta = {c(U_(p_0)) <= -1 + delta}. It contains the certified exterior for every delta > 0. By TW3 (a), P(N_delta) <= exp(-2 beta (1 - delta)) for every beta and every even torus. This is a bound on the Wilson weight of the configurations near the certified chimney well, with the exterior integrated, with no constant.
+- Not shown: for which delta the open set of well exteriors of Theorem CHIMNEY-WELL (2) lies inside N_delta. The persistence radius is not quantified on file (check 1785: "an open set of unknown size"). So the bound is for the marked class, and it covers the certified well; it does not cover every chimney exterior with a second well.
+- WELL (row 1753): its frustration is on the coarse plaquette. See 5.4.
+
+### 5.3 Numbers (closed forms; evaluated by /tmp/row1794-wells/consts.py, python3 -I)
+
+| beta | delta = 0 | delta = 1/4 | delta = 1/2 |
+|---|---|---|---|
+| 2 | 1.8 x 10^-2 | 5.0 x 10^-2 | 1.4 x 10^-1 |
+| 4 | 3.4 x 10^-4 | 2.5 x 10^-3 | 1.8 x 10^-2 |
+| 8 | 1.1 x 10^-7 | 6.1 x 10^-6 | 3.4 x 10^-4 |
+
+exp(-2 beta (1 - delta)) <= 1/8 exactly when beta (1 - delta) >= (3/2) log 2 (PROVED, one line). On [2, 8] this holds for delta <= 1 - (3 log 2)/(2 beta), that is delta <= 0.48 at beta = 2.
+
+### 5.4 Lemma KER: coarse frustration under the blocking kernel
+
+Setting of (6.3) of row 1781 and of row 1753: given the fine field U, the coarse links are independent and V_c has density exp(a c(conj(V_c) W_c(U)))/z(a) against Haar, a = 4 alpha y > 0, z(a) = 2 I_1(a)/a. Put D(a) = e^a/z(a) = a e^a/(2 I_1(a)) and cap(delta) = Haar{g: c(g) <= -1 + delta} = (theta - sin theta cos theta)/pi with cos theta = 1 - delta.
+
+**Lemma KER. PROVED.** For every law of the fine field (any action, any volume, any boundary condition), every coarse plaquette P and every delta in (0, 2]: P(c(V_P) <= -1 + delta) <= D(a) cap(delta). For n coarse plaquettes: P(all n have c(V_P) <= -1 + delta) <= (D(a) cap(delta))^(ceil(n/(2(d - 1)))).
+
+Proof. Fix one link c_1 of P. Given U and the other coarse links, V_P = V_(c_1) g (or its conjugate form) with g fixed, and V_(c_1) has density at most D(a) against Haar. Haar measure is invariant, so the conditional probability is at most D(a) cap(delta). For n plaquettes choose greedily: take P_1 and any link c_1 of P_1, and discard the other plaquettes of the set that contain c_1 (at most 2(d - 1) - 1); take P_2 among the rest and any link c_2 of P_2, discard again; and so on. At least ceil(n/(2(d - 1))) plaquettes are chosen, and c_j lies in no later chosen plaquette. Integrate V_(c_1) first, given everything else: only the indicator of P_1 depends on it, which gives one factor D(a) cap(delta). Then V_(c_2), and so on. QED
+
+Values: D(1/2) = 1.60, D(1) = 2.40, D(2) = 4.65; cap(1/8) = 0.026, cap(1/4) = 0.072. So D cap <= 1/8 at a = 2 needs delta_0 <= about 0.126; at a = 1/2, delta_0 = 1/4 gives 0.115.
+
+Reading. KER is a bound on the coarse centre-frustrated class U_bad(V; delta_0) of row 1781, with the fine field integrated. It is not small in beta: it comes from the noise alone. It cannot be: the coarse plaquette also inherits the frustration of the fine 4 x 4 (or 2 x 2) loop, and no exact bound of twist type is available for a thick vortex (5.5).
+
+### 5.5 What the twist cannot do. PROVED as a limit of the method
+
+- TW bounds events where a sum of c over a set S(k) is negative. One bad plaquette next to good ones is covered only on the torus (TW2), not for every exterior (row 1734 A2; check 1742: counterexample at an interior plaquette).
+- A thick vortex (a loop of side 2 or 4 with holonomy near -1, each fine plaquette at angle pi/4 or pi/16) has all c(U_p) > 0. No choice of k gives a negative sum. TW gives nothing for it.
+- The staple-cancellation part of a well (abs(f_l) small) is not a centre event. Every one-link identity is conditional on f_l: E[exp(-beta X_l) | exterior] = 1/z(beta abs(f_l)) exactly (X_l the sum of c over the plaquettes at l; PROVED: X_l = abs(f_l) cos phi with density (2/pi) sin^2 phi exp(beta abs(f_l) cos phi)/z). So it says how U_l sits in its field, and nothing about the law of abs(f_l). See section 7.

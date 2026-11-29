@@ -26,3 +26,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 
 
 **2026-11-29T12:34:49Z (lead, owner: narrow the question):** from now on every SU2 row reports whether it MOVED an endpoint of the band, and by how much, in the coordinate fixed by the band ledger (row 1839). Edge-push rows: 1840 (strong edge up, Neon), 1841 (weak edge down, Astra).
+
+**2026-11-29T12:44:10Z band ledger (row 1839):** in bare beta the PROVED band is (0.36092, y_F) with y_F > 2^2800 existential (strong edge row 836/check 841; weak floor row 1464/check 1467); GUIDE core 0.36 to about 2.5. Every edge-push row reports its new endpoint against these numbers.

@@ -180,7 +180,8 @@ def solve_neuman_fast(adj_nbrs, b_vec, F_set, x):
     free = [i for i in range(nB) if i not in F_set]
     in_free = [i not in F_set for i in range(nB)]
     u = [b_vec[i] if in_free[i] else 0.0 for i in range(nB)]
-    for _ in range(90):
+    max_d = 1.0
+    for it in range(2500):
         max_d = 0.0
         for i in free:
             s = b_vec[i]
@@ -190,9 +191,11 @@ def solve_neuman_fast(adj_nbrs, b_vec, F_set, x):
             d = abs(s - u[i])
             if d > max_d:
                 max_d = d
-            u[i] = s
-        if max_d < 1e-12:
+            u[i] = (1.35 * s - 0.35 * u[i]) if it < 300 else s
+        if max_d < 1e-13:
             break
+    if max_d >= 1e-10:
+        return 1e18
     return sum(u[i] for i in free)
 
 def opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x):

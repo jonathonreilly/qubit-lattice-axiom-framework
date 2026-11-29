@@ -219,3 +219,5 @@ Strong endpoint now **b_* = 0.50212460335...** (row 1854 `library/gap-strong-big
 **Update 2026-11-29T20:08:42Z (row 1882):** the 0.438 wide-scope certificate (Opus check 1871's exact alpha <= 0.985318) is Lean-checked: lean/strongedge/WideEdge438.lean passes (axioms propext, Quot.sound, Classical.choice).
 
 **Update 2026-11-29T21:07:06Z (row 1885, check 1894):** strong edge moved again. Wide scope (all tori, periods >= 10, either twist): 0.438 -> 12/25 = 0.480 (229/500 for periods >= 6). Height (untwisted purity): 0.50212 -> 63/125 (planar periods >= 2^34+2) and 5041/10000 (>= 2^40+2). Both rest on the checker's corrected exact certificates (carbon5/check-opus/), not on Carbon's printed values; not yet Lean-checked in corrected form. Weak edge unchanged.
+
+**Update 2026-11-29T23:57:50Z (row 1889, check 1910):** height strong edge 0.5041 -> 52021/100000 = 0.52021 (planar periods >= 2^31+2, block test on all tori with periods >= 6, untwisted purity, vacuous constants). Wide-scope edge unchanged at 0.480. Weak edge unchanged.

@@ -1,0 +1,28 @@
+warning: source repository is shallow, ignoring --local
+warning: --local is ignored
+remote: warning: lazy fetching disabled; some objects may not be available        
+remote: fatal: could not fetch ce80ebaac773a9e62c94021245092a7c559bf91a from promisor remote        
+error: git upload-pack: git-pack-objects died with error.
+fatal: git upload-pack: aborting due to possible repository corruption on the remote side.
+remote: aborting due to possible repository corruption on the remote side.
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+       32.87 real        28.16 user         1.79 sys
+           941359104  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              173617  page reclaims
+               58589  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   3  signals received
+                 180  voluntary context switches
+              115978  involuntary context switches
+            63763836  instructions retired
+            49071313  cycles elapsed
+             1130808  peak memory footprint
+exit 128

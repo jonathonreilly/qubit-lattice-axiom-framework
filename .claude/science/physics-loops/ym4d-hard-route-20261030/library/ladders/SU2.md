@@ -68,3 +68,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T19:18:57Z STEP-1 (Carbon row 1876, check 1884):** (IAEM) is NOT refuted for the actual system; PurIo's exports alone do not pin the step. Carbon's single-box PCAE is equivalent (integrated) to stride-N uniform STEP, not simpler; the reduction holds at every physical scale. Uniform STEP-1 stays open.
 
 **2026-11-29T19:37:46Z band split (row 1867, Fable direction):** band A (edge to about 0.94-1.01, the CA-FAIL limit of worst-case planar criteria) is open to the present strong-edge family (row 1889). Band B (about 0.94 to 2.2) needs a non-coexistence statement; best candidate is (VIR-band) for Theorem TR of row 708, which would move the strong edge to 2.2 in one step (row 1888).
+
+**2026-11-29T21:07:06Z strong edge (Carbon row 1885, check 1894 HOLDS WITH CORRECTIONS):** wide scope 0.480 (periods >= 10, either twist), height 0.5041. Corrected certificates in carbon5/check-opus/. The planar-family limit (CA-FAIL) is 0.94-1.01.

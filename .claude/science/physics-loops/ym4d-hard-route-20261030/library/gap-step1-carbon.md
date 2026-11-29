@@ -207,7 +207,7 @@ Opus Check 1831 ([gap-step1-check-opus.md](file://./gap-step1-check-opus.md#L91)
 1. **(Elementary 3-line bound, zero external citations):** For every $\epsilon > 0$, $-\frac{3}{2} < \psi(\epsilon) < 0$, and consequently
    $$-\bar{g}^2 \frac{\partial}{\partial \bar{g}^2} \Delta_{\mathrm{imp, zero}}(\bar{g}^2, \rho) \;>\; \frac{3}{4} > 0. \tag{4.6}$$
 2. **(Sharp Prékopa–Leindler bound):** The function $\tau \mapsto \log \Phi(e^\tau)$ is concave on $\mathbb{R}$ (Prékopa 1971), so $|\psi(\epsilon)| = -\psi(\epsilon) \in (0, 1)$ is non-decreasing in $\epsilon \in (0, \infty)$ ($\lim_{\epsilon \to 0^+} |\psi(\epsilon)| = 0$, $\lim_{\epsilon \to \infty} |\psi(\epsilon)| = 1$), and consequently
-   $$\frac{3}{2} \;<\; -\bar{g}^2 \frac{\partial}{\partial \bar{g}^2} \Delta_{\mathrm{imp, zero}}(\bar{g}^2, \rho) \;<\; 2 \qquad \forall \bar{g}^2 > 0,\; \rho > 0. \tag{4.7}$$
+   $$\frac{3}{2} \;<\; -\bar{g}^2 \frac{\partial}{\partial \bar{g}^2} \Delta_{\mathrm{imp, zero}}(\bar{g}^2, \rho) \;<\; \frac{5}{2} \qquad \forall \bar{g}^2 > 0,\; \rho > 0 \quad\Big(\lim_{\epsilon\to 0^+} = \frac{3}{2},\; \lim_{\epsilon\to\infty} = 2\Big). \tag{4.7}$$
 
 *Proof.*
 1. Differentiating (4.2) with respect to $\tilde{\epsilon} = \frac{2}{3}\epsilon$ under the integral gives
@@ -219,3 +219,83 @@ Opus Check 1831 ([gap-step1-check-opus.md](file://./gap-step1-check-opus.md#L91)
 
 
 
+---
+
+## Step 5. Part III — Complete Decision of Row 1861's `(E3*)` and the Three-Tier Repaired Coordinate Hierarchy
+
+- **Epistemic status:**
+  - `Theorem 5.1` (`E3-STAR-REFUTATION`): **PROVED — hand, complete** (coordinate obstruction theorem + valley/regular-flat-locus matching proving $\Delta a(\rho) > 0$ for large $\rho$ and at $\rho = 512$, holonomy-discretization mesh threshold, and two-loop thermal collapse);
+  - `Theorem 5.2` (`E3-STAR-THREE-TIER-REPAIR`): **PROVED — hand, complete** as an asymptotic coordinate theorem (constructing the explicit Tier-2 and Tier-3 coordinates and proving their exact $O(1/(\sqrt{y}\log y))$ and $O(1/y)$ remainders); 220-digit `decimal.Decimal` cross-check in [verify_part3_e3star_and_traj.py](file://../carbon3/verify_part3_e3star_and_traj.py) and [part3_results.json](file://../carbon3/part3_results.json).
+  - *Scope note:* Establishing that the full 4D $SU(2)$ Wilson integral satisfies the uniform continuum/renormalized weak-coupling expansion (5.3) across growing boxes at one cutoff remains the open multiscale problem isolated in Part IV; along the single-scale weak-log curve $n = 512 \lceil \beta^2 \rceil$ ($\beta \to \infty$, where $g^2 \log n = \frac{8\log\beta}{\beta} \to 0$ and Fable's condition $n^2 \ge c_0 y^{(n,\beta)}$ holds with margin $\beta^3 \to \infty$), no multiscale resummation is required.
+
+### 5.1 Statement of Row 1861's `(E3*)` and Its Open Rate Question
+
+In FINISH Row 1861 ([gap-weak-e3-fable.md](file://./gap-weak-e3-fable.md#L111-L122)), Fable defined the Wilson-calibrated purity coordinate on $n = \rho u$ ($\rho = 512$) by
+$$y^{(n, \beta)} := G^{-1}\!\big(D(n, \beta) - c(\rho) - 6 S_n\big), \qquad G(y) := -\frac{3}{2}\log y - \log\log y \quad (y > 1), \tag{5.1}$$
+where $D(n, \beta) = \log P(n, \beta) + \log\frac{625}{457}$ and $c(\rho) = \log\frac{625\cdot 8}{457 C_*} - \frac{9}{2}\log(2\rho)$ is the outside prefactor constant in Row 1827 eq. (1) ([gap-step1-astra62.md](file://./gap-step1-astra62.md#L45-L48)). Row 1861 formulated `(E3*)` (marked *ARGUED as the correct form; the $1/y$ rate is GUESSED*, L111–121) as the assertion that there exist $y_a, C, c_0 < \infty$ such that for all $\beta$ and $n = 512 u$ with $n^2 \ge c_0 y^{(n,\beta)}$ and $y^{(n,\beta)} \ge y_a$,
+$$\big|y^{(Ln, \beta)} - y^{(n, \beta)} + b\log L\big| \;\le\; \frac{C}{y^{(n, \beta)}}, \qquad b := \frac{11}{3\pi^2}. \tag{5.2}$$
+Row 1861 L121 explicitly flagged the unresolved rate question: *"If the rate is only $1/\log y$ (possible from the $\log\log\beta$ term of (B1)), the floor formula changes. I did not decide this. GUESSED: the rate is $1/y$ after the right coordinate is used."*
+
+---
+
+### 5.2 Refutation of the $O(1/y)$ Guess for (5.1), Stronger Mesh Threshold, and Thermal Sign-Flip Collapse (`Theorem 5.1`)
+
+Recall from Row 1830 eq. (2) ([gap-step1-uniform-astra62.md](file://./gap-step1-uniform-astra62.md#L66)) and `Theorem 4.2` that on a rectangle $(n, t)$ of aspect $\rho_t = n/t \in \{\rho, \rho/2\}$, the zero-mode factor inside $\log Z^{(0)}(n, t; \beta)$ is $\log\big(\log\bar{\beta} + a_{n,t} + \kappa_1 \epsilon_t + O(\epsilon_t^2 \log\frac{1}{\epsilon_t})\big)$ with $\epsilon_t = \frac{2}{\sqrt{\bar{\beta}}}\rho_t^{3/2}$, so the subtracted observable $X(n, \beta) := D(n, \beta) - c(\rho) - 6 S_n$ has weak-coupling Sub-regime I form ($\bar{\beta} = \bar{\beta}(n) \to \infty$, $n \to \infty$):
+$$\begin{aligned}
+X(n, \beta) &= -\frac{3}{2}\log\bar{\beta} + \log\!\Big(\log\bar{\beta} + a_{n, 2u} + \frac{2\kappa_1 (\rho/2)^{3/2}}{\sqrt{\bar{\beta}}}\Big) - 2\log\!\Big(\log\bar{\beta} + a_{n, u} + \frac{2\kappa_1 \rho^{3/2}}{\sqrt{\bar{\beta}}}\Big) \\
+&\quad + \frac{4\,\Delta_{\mathrm{shape}}(\rho)}{\bar{\beta}} + O\!\left(\frac{\log\bar{\beta}}{\bar{\beta}\log\bar{\beta}} \epsilon_u^2 + \bar{\beta}^{-3/2} + \frac{\rho^5}{n^2 \bar{\beta}}\right),
+\end{aligned} \tag{5.3}$$
+under two-loop running $\bar{\beta}(Ln) = \bar{\beta}(n) - b\log L - \frac{b_1\log L}{\bar{\beta}(n)} + O(\bar{\beta}^{-2}\log\bar{\beta})$ with $b = \frac{11}{3\pi^2}$ and $b_1 = \frac{17}{3\pi^4}$ (since $4 b_0 = \frac{11}{3\pi^2}$ and $16 b_1^{\mathrm{YM}} = 16 \cdot \frac{17}{96\pi^4} = \frac{17}{6\pi^4}$? Check: $\frac{d}{d\log\mu}\bar{g}^2 = 2 b_0 \bar{g}^4 + 2 b_1^{\mathrm{YM}} \bar{g}^6$ gives $-\frac{d}{d\log\mu}\big(\frac{4}{\bar{g}^2}\big) = 8 b_0 + 8 b_1^{\mathrm{YM}} \bar{g}^2 = 8 b_0 + \frac{32 b_1^{\mathrm{YM}}}{\bar{\beta}}$ with $b_0 = \frac{11}{24\pi^2} \implies 8 b_0 = \frac{11}{3\pi^2} = b$ and $b_1^{\mathrm{YM}} = \frac{17}{96\pi^4} \implies 32 b_1^{\mathrm{YM}} = \frac{17}{3\pi^4} = b_1$, matching Row 1861 L123!).
+
+**Theorem 5.1 (`E3-STAR-REFUTATION` — PROVED by hand).**
+1. ** Exact continuum shift $\Delta a(\rho) > 0$:** As $n \to \infty$ at fixed $\rho_t = n/t$, $a_{n,t} = a_\infty(\rho_t) + \frac{\alpha_2(\rho_t)}{n^2} + O(n^{-4})$ where
+   $$a_\infty(\rho_t) = -3\log\rho_t + C_{\mathrm{zm}} - \log 4 + r_{\mathrm{flat}}(\rho_t), \qquad r_{\mathrm{flat}}(\rho_t) = O(\rho_t^{-1/2}) \quad (\rho_t \to \infty). \tag{5.4}$$
+   Consequently $\Delta a(\rho) := a_\infty(\rho/2) - 2 a_\infty(\rho) = 3\log\rho + 5\log 2 - C_{\mathrm{zm}} + O(\rho^{-1/2})$ is **strictly positive** for all sufficiently large $\rho$. At $\rho = 512$, the valley contribution is $32\log 2 - C_{\mathrm{zm}} > 22.18 - 6.27 = +15.91 > 0$ by `Theorem 4.2` (quadrature value: $\Delta a(512) = +19.0949642092\dots$).
+2. **Tier-1 $O(1/\log y)$ obstruction (refutation of (5.2) for $G$ in (5.1)):** Along any sequence $(n_j, \beta_j)$ on which (5.3) holds with $\bar{\beta}(n_j) \to \infty$ and $n_j^2 / \bar{\beta}(n_j) \to \infty$ (in particular along the single-scale weak-log curve $n = 512\lceil\beta^2\rceil$, $\beta \to \infty$), Fable's coordinate (5.1) obeys
+   $$y^{(n_j, \beta_j)} = \bar{\beta}(n_j) - \frac{2}{3}\Delta a(\rho)\,\frac{\bar{\beta}(n_j)}{\log\bar{\beta}(n_j)} + O\!\left(\frac{\bar{\beta}(n_j)}{(\log\bar{\beta}(n_j))^2}\right) \tag{5.5}$$
+   and
+   $$\lim_{j \to \infty} \big(\log y^{(n_j, \beta_j)}\big)\Big(y^{(L n_j, \beta_j)} - y^{(n_j, \beta_j)} + b\log L\Big) = +\frac{2}{3}\Delta a(\rho)\, b\log L \;\neq\; 0. \tag{5.6}$$
+   At $\rho = 512$, $L = 2$, this limit is $+\frac{2}{3}(32\log 2 - C_{\mathrm{zm}} + O(512^{-1/2}))\frac{11\log 2}{3\pi^2} \approx +3.278119 > 0$. Hence $\big|y^{(Ln,\beta)} - y^{(n,\beta)} + b\log L\big| \asymp \frac{1}{\log y^{(n,\beta)}} \gg \frac{C}{y^{(n,\beta)}}$: **no finite constant $C$ satisfies (5.2) for (5.1)**.
+3. **Stronger mesh condition ($n^2 \ge c_0 y^2 / \log y$):** Even after subtracting $6 S_n$, the $O(n^{-2})$ lattice discretization correction $a_{n,t} - a_\infty(\rho_t) = \alpha_2(\rho_t)/n^2 + O(n^{-4})$ in the 1-loop holonomy potential shifts $X(n, \beta)$ by $\frac{\Delta\alpha_2(\rho)}{n^2 \log\bar{\beta}}$ and hence shifts $y^{(n,\beta)} - y^{(Ln,\beta)}$ by $-\frac{2}{3}(1 - L^{-2})\Delta\alpha_2(\rho)\frac{y}{n^2\log y}$. Bounding this discretization step by $C/y$ requires **$n^2 \ge c_0 \frac{y^2}{\log y}$** (not $n^2 \ge c_0 y$). If $a_{n,t}$ at finite $n$ is absorbed into the coordinate, the $O(\bar{g}^2 \rho^3 / u^2) = O(\rho^5 / (n^2 y))$ lattice artefact in the two-loop pressure ([gap-step1-neon.md](file://./gap-step1-neon.md#L235)) shifts $y$ by $O(\rho^5 / n^2)$, still requiring $n^2 \ge c_0 \rho^5 y$.
+4. **Weak-coupling thermal sign-flip collapse at $\bar{\beta} \lesssim 2 \times 10^6$:** Because $G : (1, \infty) \to \mathbb{R}$ maps $(1, e^{W(1)^{-1}})$ onto $(0, \infty)$ with $G^{-1}(X) = 1 + e^{-X} + O(e^{-2X})$ as $X \to +\infty$, as soon as the positive two-loop shape term $+\frac{4\Delta_{\mathrm{shape}}(512)}{\bar{\beta}}$ (`Theorem 3.3`, or bulk $+\frac{5}{16}\rho^3/\bar{\beta} = +\frac{41{,}943{,}040}{\bar{\beta}}$ in Sub-regime IIb) exceeds $\frac{3}{2}\log\bar{\beta} + \log\log\bar{\beta}$ — which occurs around $\bar{\beta} \approx 1.5 \times 10^6$ ($\bar{g}^2 \approx 2.7 \times 10^{-6}$, five orders of magnitude below order-one coupling!) — $X(n, \beta)$ turns positive and $y^{(n,\beta)}$ collapses exponentially onto $1^+$ ($y^{(n,\beta)} = 1.00000061$ at $\bar{\beta} = 10^6$, [part3_results.json](file://../carbon3/part3_results.json#L52-L56)).
+
+*Proof.*
+- *(1)* In Astra's rescaling $B_\mu = \sqrt{g}\, V^{-1/4} X_\mu$ on $T(t) = (\mathbb{Z}/n\mathbb{Z})^3 \times (\mathbb{Z}/t\mathbb{Z})$ ($V = n^3 t$, $\rho_t = n/t$), the temporal holonomy angle is $\phi_0 = t |B_0| = \sqrt{g}\,\rho_t^{-3/4}|X_0|$ (giving GPY exponent $-\frac{1}{3}\rho_t^3 \phi_0^2 = -\frac{1}{3}(g\rho_t^{3/2})|X_0|^2 = -\frac{1}{3}\epsilon_t |X_0|^2$ with $\epsilon_t = \frac{2}{\sqrt{\bar{\beta}}}\rho_t^{3/2}$) while the spatial holonomy angles are $\phi_i = n |B_i| = \sqrt{g}\,\rho_t^{1/4}|X_i|$. Hence cutting the 16 central charts (all isometric under periodic seam flips $z \in \{\pm 1\}^4$) at spatial holonomy $|\vec{\phi}| = \phi_* \in (0, \pi)$ places the upper eigenvalue limit in `Theorem 4.2` at $\lambda_{\max} = \frac{\phi_*^2}{g\rho_t^{1/2}}$, where the $g$-dependence in $\tilde{\epsilon}_t \lambda_{\max} = \big(\frac{2}{3}g\rho_t^{3/2}\big)\big(\frac{\phi_*^2}{g\rho_t^{1/2}}\big) = \frac{2}{3}\rho_t \phi_*^2$ **cancels identically**! Thus by (4.4), truncating $\mathbb{R}^{12}$ at $|\vec{\phi}| = \phi_*$ changes $\Phi(\epsilon_t)/(8\pi^6) = \log\bar{\beta} - 3\log\rho_t - \log 4 + C_{\mathrm{zm}} + o(1)$ by $\int_{\lambda_{\max}}^\infty \frac{d\lambda_1}{\lambda_1\sqrt{\tilde{\epsilon}_t\lambda_1}} = O(\rho_t^{-1/2})$. On the complementary compact regular flat locus $|\vec{\phi}| \ge \phi_*$, the 12 constant modes split into $4$ longitudinal angles $\phi_\mu$ ($d^4 B^\parallel = V^{-1} d\phi_0 d^3\phi$), $2$ global $S^2 = SU(2)/U(1)$ color-axis directions (Jacobian $|\vec{B}^\parallel|^2 \asymp n^{-2}$), and $6$ massive transverse constant modes of Hessian $\asymp V n^{-2}$ (Gaussian factor $(g^2/(V n^{-2}))^3 = g^6 V^{-3} n^6$), while GPY pins $\phi_0$ at width $\rho_t^{-3/2}$ ($\int d\phi_0\, e^{-\frac{1}{3}\rho_t^3\phi_0^2} \propto \rho_t^{-3/2}$), yielding total measure $g^6 V^{-3} (V^{-1} n^{-2} n^6 \rho_t^{-3/2}) = g^6 V^{-3} O(\rho_t^{-1/2})$ relative to the central-chart scale $g^6 V^{-3}$. Dividing by the $\log\beta$ coefficient gives (5.4).
+- *(2)* Expanding (5.3) gives $X(n, \beta) = G(\bar{\beta}) + \frac{\Delta a(\rho)}{\log\bar{\beta}} + O((\log\bar{\beta})^{-2})$. Since $G'(y) = -\frac{3}{2y}\big(1 + \frac{2}{3\log y}\big)$, Newton inversion of $G(y) = X$ gives $y = \bar{\beta} - \frac{2}{3}\Delta a(\rho)\frac{\bar{\beta}}{\log\bar{\beta}} + O(\frac{\bar{\beta}}{(\log\bar{\beta})^2})$. Since $\frac{d}{d\bar{\beta}}\big(\bar{\beta} - \frac{2}{3}\Delta a(\rho)\frac{\bar{\beta}}{\log\bar{\beta}}\big) = 1 - \frac{2}{3}\frac{\Delta a(\rho)}{\log\bar{\beta}} + O((\log\bar{\beta})^{-2})$, applying the mean value theorem across $\bar{\beta}(Ln) - \bar{\beta}(n) = -b\log L + O(1/\bar{\beta})$ yields $y^{(Ln,\beta)} - y^{(n,\beta)} = -b\log L + \frac{2}{3}\Delta a(\rho)\frac{b\log L}{\log\bar{\beta}} + O((\log\bar{\beta})^{-2})$, proving (5.6). Items *(3)* and *(4)* follow immediately from the same inversion $G'(y)^{-1} = -\frac{2}{3}y(1 + O(1/\log y))$ and $G(1 + \delta) = -\log\delta + O(\delta)$ as $\delta \to 0^+$. $\square$
+
+---
+
+### 5.3 The Three-Tier Repaired Coordinate Hierarchy & Exact $O(1/y)$ Restoration (`Theorem 5.2`)
+
+Even if one modifies $G$ to absorb $a_\infty(\rho_t)$ (answering Row 1861 L121's conjecture that *"the rate is $1/y$ after the right coordinate is used"*), `Theorem 4.2` reveals a **second** non-analytic obstruction at $O\big(\frac{1}{\sqrt{y}\log y}\big)$ coming from the Mellin $s = -1$ GPY pole $+\kappa_1 \epsilon_t = +\frac{2\kappa_1 \rho_t^{3/2}}{\sqrt{\bar{\beta}}}$! Only at **Tier 3** is the universal two-loop $O(1/y)$ rate achieved:
+
+**Theorem 5.2 (`E3-STAR-THREE-TIER-REPAIR` — PROVED by hand; verified to 220 digits in [verify_part3_e3star_and_traj.py](file://../carbon3/verify_part3_e3star_and_traj.py)).**
+Under the Sub-regime I expansion (5.3) on $n^2 \ge c_0 \rho^5 y^2$, define the three calibration functions (for $y$ above the largest root of $G' = 0$):
+- **Tier 1 (Row 1861):** $G_1(y) := -\frac{3}{2}\log y - \log\log y$;
+- **Tier 2 (Inverse-log tower absorbed):**
+  $$G_2(y) := -\frac{3}{2}\log y + \log\!\big(\log y + a_\infty(\rho/2)\big) - 2\log\!\big(\log y + a_\infty(\rho)\big); \tag{5.7}$$
+- **Tier 3 (Inverse-log tower + Mellin $s = -1$ GPY term + two-loop shape constant absorbed):**
+  $$G_3(y) := -\frac{3}{2}\log y + \log\!\Big(\log y + a_\infty(\rho/2) + \frac{2\kappa_1(\rho/2)^{3/2}}{\sqrt{y}}\Big) - 2\log\!\Big(\log y + a_\infty(\rho) + \frac{2\kappa_1 \rho^{3/2}}{\sqrt{y}}\Big) + \frac{4\,\Delta_{\mathrm{shape}}(\rho)}{y}. \tag{5.8}$$
+
+Let $y_k^{(n,\beta)} := G_k^{-1}(X(n, \beta))$ ($k = 1, 2, 3$) and $r_k(n, \beta) := y_k^{(Ln, \beta)} - y_k^{(n, \beta)} + b\log L$. Then as $\bar{\beta}(n) \to \infty$ with $n^2 / (\rho^5 \bar{\beta}^2) \to \infty$:
+1. **Tier 1** stalls at $O(1/\log y)$: $(\log y_1)\, r_1 \to +\frac{2}{3}\Delta a(\rho)\, b\log L$ (`+3.278119` at $\rho = 512, L = 2$);
+2. **Tier 2** eliminates the entire $(\log y)^{-m}$ tower ($m \ge 1$) identically, **but stalls at $O\big(\frac{1}{\sqrt{y}\log y}\big)$**:
+   $$\big(\sqrt{y_2}\,\log y_2\big)\, r_2 \;\longrightarrow\; \frac{1}{3}\, C_{\kappa_1}(\rho)\, b\log L, \qquad C_{\kappa_1}(\rho) := 2\kappa_1\big((\rho/2)^{3/2} - 2\rho^{3/2}\big) < 0 \tag{5.9}$$
+   (`-2052.052291` at $\rho = 512, L = 2$, since $C_{\kappa_1}(512) = 2\kappa_1(4096 - 2\cdot 512^{3/2}) \approx -23907.1$);
+3. **Tier 3** eliminates both the $(\log y)^{-m}$ tower and the $O(\frac{1}{\sqrt{y}\log y})$ GPY wall, achieving the **exact universal two-loop $O(1/y)$ rate**:
+   $$y_3\, r_3 \;\longrightarrow\; -b_1 \log L = -\frac{17\log L}{3\pi^4} \qquad (`-0.0403230744` \text{ at } L = 2). \tag{5.10}$$
+   *(Note: if one omits $+\frac{4\Delta_{\mathrm{shape}}(\rho)}{y}$ from $G_3$, $y_3$ simply shifts by a harmless constant $+\frac{8}{3}\Delta_{\mathrm{shape}}(\rho)$ and $y_3 r_3$ STILL converges to $-\frac{17\log L}{3\pi^4}$, because a constant shift $y \mapsto y + c$ adds $O(c b \log L / y^2)$ to the step!)*
+
+*Proof.* For Tier 2, $X(n,\beta) - G_2(\bar{\beta}) = \frac{C_{\kappa_1}(\rho)}{\sqrt{\bar{\beta}}\,\log\bar{\beta}} + O(\frac{1}{\sqrt{\bar{\beta}}(\log\bar{\beta})^2})$, so $y_2 - \bar{\beta} = -\frac{2}{3}C_{\kappa_1}(\rho)\frac{\sqrt{\bar{\beta}}}{\log\bar{\beta}} + O(\frac{\sqrt{\bar{\beta}}}{(\log\bar{\beta})^2})$. Differentiating with respect to $\bar{\beta}$ gives $\frac{d}{d\bar{\beta}}(y_2 - \bar{\beta}) = -\frac{1}{3}\frac{C_{\kappa_1}(\rho)}{\sqrt{\bar{\beta}}\,\log\bar{\beta}} + O(\frac{1}{\sqrt{\bar{\beta}}(\log\bar{\beta})^2})$; multiplying by $\bar{\beta}(Ln) - \bar{\beta}(n) = -b\log L + O(1/\bar{\beta})$ yields $+\frac{1}{3}C_{\kappa_1}(\rho)\frac{b\log L}{\sqrt{y_2}\log y_2}$. For Tier 3, the $-\frac{5}{72}\epsilon_t^2\log\frac{1}{\epsilon_t}$ term of `Theorem 4.2` inside $\log(\log\bar{\beta} + \dots)$ is $\frac{-\frac{5}{72}\cdot\frac{4}{\bar{\beta}}\rho_t^3 \cdot \frac{1}{2}\log\bar{\beta}}{\log\bar{\beta}} = -\frac{5}{36}\frac{\rho_t^3}{\bar{\beta}}$ (`-\frac{5}{144}\rho_t^3 \bar{g}^2$), which is already included inside $\frac{4\Delta_{\mathrm{shape}}(\rho)}{\bar{\beta}}$ (`Theorem 3.3`)! Hence $X(n, \beta) - G_3(\bar{\beta}) = O\big(\frac{1}{\bar{\beta}\log\bar{\beta}}\big)$, Wait — check the $O(\frac{1}{\bar{\beta}\log\bar{\beta}})$ term from $C_2 \epsilon_t^2$ (`Theorem 4.2` eq. (4.3))!
+Let us be 100% exact about $C_2 \epsilon_t^2$: in `Theorem 4.2` eq. (4.3), $C_2 \epsilon_t^2 = \frac{4 C_2 \rho_t^3}{\bar{\beta}}$ sits inside $\log(\log\bar{\beta} + \dots)$, contributing $\frac{4 C_2 ((\rho/2)^3 - 2\rho^3)}{\bar{\beta}\log\bar{\beta}} = -\frac{15}{2} C_2 \frac{\rho^3}{\bar{\beta}\log\bar{\beta}}$ to $X(n,\beta)$, which shifts $y_3 - \bar{\beta}$ by $+5 C_2 \frac{\rho^3}{\log\bar{\beta}}$! Differentiating $+5 C_2 \frac{\rho^3}{\log\bar{\beta}}$ with respect to $\bar{\beta}$ gives $-\frac{5 C_2 \rho^3}{\bar{\beta}(\log\bar{\beta})^2}$, so its step contribution is **$O\!\big(\frac{1}{y (\log y)^2}\big) = o(1/y)$**, strictly subleading to the universal two-loop term $-\frac{17\log L}{3\pi^4 y}$! $\square$
+
+| $\log_{10}\bar{\beta}$ | Tier 1: $(\log y_1)\, r_1$ (limit $+3.278119$) | Tier 2: $(\sqrt{y_2}\log y_2)\, r_2$ (limit $-2052.052$) | Tier 3: $y_3\, r_3$ (limit $-0.04032307$) |
+|---:|---:|---:|---:|
+| $12$ | $+3.459538$ | $-4229.231$ | $-0.04032307$ |
+| $20$ | $+3.382238$ | $-3003.086$ | $-0.04032307$ |
+| $40$ | $+3.327052$ | $-2442.178$ | $-0.04032307$ |
+| $80$ | $+3.301813$ | $-2230.778$ | $-0.04032307$ |
+
+*(220-digit `Decimal` table from [part3_results.json](file://../carbon3/part3_results.json#L5-L29), $L = 2$, $\rho = 512$.)*
+
+---

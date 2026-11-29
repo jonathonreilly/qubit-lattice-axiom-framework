@@ -38,30 +38,34 @@ Repo search (grep of library/open-core.md and the FINISH rows, relative paths): 
 
 Convention as in row 1794: Wilson weight exp(beta sum_p c(U_p)), c = (1/2) Tr, unit quaternions, d = 4, torus (Z/L)^4. bad_delta(U) = {p : c(U_p) <= -1 + delta}. For a set Gamma of plaquettes write {Gamma bad} for the event that Gamma lies in bad_delta(U). Clusters: Gamma is connected when its plaquettes are connected through shared links. A plaquette has 4 links and each link 5 other plaquettes, so the plaquette graph has degree Delta = 20.
 
-Count (PROVED in section 3): at most (e Delta)^(n-1) connected sets of n plaquettes contain a given plaquette. So with a bound P(Gamma bad) <= x^n the target sum is at most e^kappa x / (1 - 20 e e^kappa x), which is <= 1/8 exactly when e^kappa x <= 1/(8 + 20 e) = 1/62.37. In logarithms: -log x >= 4.134 + kappa.
+Count (PROVED in section 3): with a bound P(Gamma bad) <= w^n for sets of n plaquettes, the target sum is at most 1/19 < 1/8 as soon as e^kappa w <= y_20 = 19^19/20^20 = 1/53.0. In logarithms: -log w >= 3.9703 + kappa.
 
 Kill test 1 (the "no bound" side of the brief is false). PROVED in section 4 (Theorem E). The event {Gamma bad} has small Haar entropy: given all other links, one link puts its plaquette into the cap c <= -1 + delta with probability at most eps_E = e^(beta delta) D(4 beta) cap(delta), and half of the plaquettes of any Gamma can be given private links. So P(Gamma bad) <= eps_E^(n/2), for every beta, every exterior and every volume, and eps_E -> 0 as delta -> 0. So at every beta an activity bound of the target form holds for delta_0 small enough. No beta in [2, 8] kills the target. What a proof must deliver is the size of delta_0.
 
-Kill test 2 (energy alone cannot pay at beta = 2, even with the full power). PROVED as arithmetic. The best energy weight per plaquette is exp(-2 beta (1 - delta)). At beta = 2 this is at least e^-4 = 1/54.6 > 1/62.37 e^-kappa as soon as kappa > 0.134 or delta > 0.034. So near beta = 2 a bound of the target form with a moderate delta_0 needs entropy as well as energy, or a cluster count below 20 e.
+Kill test 2 (energy alone cannot pay a moderate delta_0 at beta = 2, even with the full power). PROVED as arithmetic. The best energy weight per plaquette is exp(-2 beta (1 - delta)). At beta = 2 the condition 4 (1 - delta) >= 3.9703 + kappa holds only for delta + kappa/4 <= 0.0074. So near beta = 2 a bound of the target form with a moderate delta_0 needs entropy as well as energy, or a cluster count below the tree count.
 
 Kill test 3 (where the power n/6 comes from, and what can replace it). The twist is exact on coboundaries: P(dk bad) <= exp(-2 beta (1 - delta) abs(dk)), full power (TW1). The loss in TW3 (c) comes from mixing orientations by Hoelder. For U(1) there is no loss at all: every sign pattern lowers the partition function (Proposition U1 in section 7). For SU(2) the same statement is a positivity question for spin-foam amplitudes and is open. What is available for SU(2) is the chessboard estimate on boards whose tiles hold several orientations. Section 5 uses the board of closed unit 3-cubes in the slices x_sigma = const (three orientations in one tile) and the board of closed unit hypercubes (all six).
 
 Method chosen: two theorems and their union.
 - Theorem E (entropy; finite energy only; every exterior; power n/2). Gives delta_0 of order 10^-4 on all of [2, 8].
-- Theorem T (energy; twist plus chessboard on the 3-cube board; even torus; power n/3 for every Gamma, full power for coclosed Gamma). Gives delta_0 of order 10^-1 for beta from about 6.5 to 8.
-- The hypercube board with a finite exact computation of one combinatorial constant theta_Q (section 6) improves n/3.
+- Theorem T (energy; twist plus chessboard estimates on the hypercube board and on the 3-cube boards; even torus; full power minus one quarter per monopole hypercube, so at least the power 3n/4 for every Gamma). Gives delta_0 = 1/10 for beta from 3.02 to 8.
+- (This line was first written with the power n/3 from the 3-cube board alone. Lemma FLIP of section 5.3 replaced it. A finite exact enumeration, section 5.5, cross-checks the lemma.)
 
 Status at 2026-11-29T03:49Z (date -u): sections 0 to 2 written. Sections 3 to 5 below hold the proofs.
 
 ## 3. Lemma COUNT (connected sets). PROVED
 
-**Lemma COUNT.** Let G be a graph in which every vertex has at most Delta neighbours, and v a vertex. The number of connected vertex sets with n elements that contain v is at most (e Delta)^(n-1).
+**Lemma COUNT.** Let G be a graph in which every vertex has at most Delta >= 2 neighbours, v a vertex, and y_Delta = (Delta - 1)^(Delta - 1)/Delta^Delta. For 0 <= y <= y_Delta:
 
-Proof. Number the neighbours of each vertex from 1 to at most Delta. For a connected set S with v in S run breadth-first search inside S from v, taking neighbours in the fixed order. This gives a spanning tree of S, rooted at v, in which each vertex w has a set of children, labelled by different numbers in {1, ..., Delta}. The labelled tree is a subtree with n vertices of the infinite rooted Delta-ary tree that contains its root, and it determines S. The number a_n of such subtrees has the generating function A(x) = x (1 + A(x))^Delta, so by Lagrange inversion a_n = (1/n) binom(Delta n, n - 1). Then a_1 = 1, a_2 = Delta, and for n >= 3: a_n <= (Delta n)^(n-1)/(n (n-1)!) = Delta^(n-1) n^(n-1)/n! <= Delta^(n-1) e^n/n <= (e Delta)^(n-1), by n^n/n! <= e^n and e/n <= 1. QED
+  sum over finite connected vertex sets S that contain v of y^abs(S) <= 1/(Delta - 1).
 
-Use. Plaquette graph of Z^d or of the torus (side at least 3): vertices are plaquettes, edges join plaquettes with a common link. Delta = 4 (2(d - 1) - 1): 20 in d = 4, 28 in d = 5. Put C = 20 e = 54.366. If P(Gamma bad) <= w^abs(Gamma) for every Gamma, with C e^kappa w < 1, then for every plaquette p
+Also: the number of such sets with n elements is at most (e Delta)^(n-1) (not used below).
 
-  sum over connected Gamma containing p of e^(kappa abs(Gamma)) P(Gamma bad) <= e^kappa w/(1 - C e^kappa w),   and this is <= 1/8 exactly when e^kappa w <= 1/(8 + C) = 0.016034.   (3.1)
+Proof. Number the neighbours of each vertex from 1 to at most Delta. For a connected set S with v in S run breadth-first search inside S from v, taking neighbours in the fixed order. This gives a spanning tree of S, rooted at v, in which the children of each vertex carry different labels in {1, ..., Delta}. The labelled tree is a finite subtree of the infinite rooted Delta-ary tree that contains its root, and it determines S. Let S_N(y) be the sum of y^(size) over such subtrees with at most N vertices. A subtree is its root together with, in each of the Delta child slots, nothing or a subtree with fewer vertices. So S_N(y) <= y (1 + S_(N-1)(y))^Delta, and S_0 = 0. Put A = 1/(Delta - 1). Then y_Delta (1 + A)^Delta = ((Delta - 1)^(Delta - 1)/Delta^Delta) (Delta/(Delta - 1))^Delta = A. By induction S_N(y) <= A for all N when y <= y_Delta. Let N grow. For the count: the number of subtrees with n vertices is (1/n) binom(Delta n, n - 1) by Lagrange inversion of A = x (1 + A)^Delta, and this is at most Delta^(n-1) n^(n-1)/n! <= (e Delta)^(n-1) for n >= 3, with a_1 = 1 and a_2 = Delta. QED
+
+Use. Plaquette graph of Z^d or of the torus (side at least 3): vertices are plaquettes, edges join plaquettes with a common link. Delta = 4 (2(d - 1) - 1): 20 in d = 4, 28 in d = 5. y_20 = 19^19/20^20, and 1/54 < y_20 < 1/53 (exact rational check, consts3.py); -log y_20 = 3.97030. If P(Gamma bad) <= w^abs(Gamma) for every Gamma, then for every plaquette p
+
+  sum over connected Gamma containing p of e^(kappa abs(Gamma)) P(Gamma bad) <= 1/19 < 1/8   whenever   e^kappa w <= y_20.   (3.1)
 
 Since {Gamma bad} decreases in Gamma, the left side of (3.1) bounds E[e^(kappa abs(C_p)); p bad], where C_p is the connected component of p in the bad set. So (3.1) is stronger than the component form.
 
@@ -161,50 +165,50 @@ Script /tmp/row1801-sheets/thetaq.py (python3 -I, integers only, numpy bit table
 
 ## 6. The cluster bounds (the target of the row)
 
-C = 20 e = 54.366, log(8 + C) = 4.1331 (floats of closed forms, consts.py and consts2.py in /tmp/row1801-sheets, python3 -I). All sums are over connected sets Gamma of fine plaquettes that contain a fixed plaquette p; bad means c(U_q) <= -1 + delta_0.
+y_20 = 19^19/20^20 = 1/53.0, -log y_20 = 3.9703 (Lemma COUNT). Floats of closed forms: consts.py, consts2.py, consts3.py in /tmp/row1801-sheets, python3 -I. All sums are over connected sets Gamma of fine plaquettes that contain a fixed plaquette p; bad means c(U_q) <= -1 + delta_0.
 
 **Corollary PE-T (energy form). PROVED given Theorem T and Lemma COUNT.** Even torus, L >= 4, any volume. If
 
-  (3/2) beta (1 - delta_0) >= log(8 + 20 e) + kappa_bad,   (6.1)
+  (3/2) beta (1 - delta_0) >= 3.9704 + kappa_bad,   (6.1)
 
-then sum over Gamma of e^(kappa_bad abs(Gamma)) P(Gamma bad) <= 1/8. Proof: (3.1) with w = exp(-(3/2) beta (1 - delta_0)). QED
+then sum over Gamma of e^(kappa_bad abs(Gamma)) P(Gamma bad) <= 1/19 < 1/8. Proof: (3.1) with w = exp(-(3/2) beta (1 - delta_0)). QED
 
 | delta_0 | kappa_bad | holds for beta at least |
 |---|---|---|
-| 1/10 | 1/10 | 3.136 |
-| 1/4 | 1/10 | 3.763 |
-| 1/4 | 1 | 4.563 |
-| 1/2 | 1/10 | 5.644 |
-| 0.647 | 1/10 | 8 |
+| 1/10 | 1/10 | 3.015 |
+| 1/4 | 1/10 | 3.618 |
+| 1/4 | 1 | 4.418 |
+| 1/2 | 1/10 | 5.428 |
+| 0.66 | 1/10 | 8 |
 
 **Corollary PE-E (entropy form). PROVED given Theorem E and Lemma COUNT.**
-(a) Every even or odd torus with L >= 4, every beta in [2, 8]: delta_0 = 2 x 10^-5, kappa_bad = 1/10. Then P(Gamma bad) <= eps_E^(3 abs(Gamma)/8), eps_E <= 1.233 x 10^-5 on [2, 8], and the sum is at most 0.120 < 1/8.
-(b) Gibbs laws of Theorem E (i) (no wrapping; every frozen exterior), every beta in [2, 8]: delta_0 = 10^-4, kappa_bad = 1/4. Then P(Gamma bad | exterior) <= eps_E^(abs(Gamma)/2), eps_E <= 1.380 x 10^-4, and the sum is at most 0.084 < 1/8. On tori with L >= 64 the same constants give at most 0.0838.
-Proof. (3.1) with w = eps_E^(3/8) (Theorem E (ii): m >= (n/2)(1 - 1/L) >= 3n/8 for L >= 4), respectively w = eps_E^(1/2). For (b) on the torus with L >= 64 the terms with n >= L are bounded with the exponent (n/2)(1 - 1/L); they add at most 4 x 10^-5. eps_E increases in beta, so beta = 8 is the worst case. QED
+(a) Every torus with L >= 4 (even or odd), every beta in [2, 8]: delta_0 = 2 x 10^-5, kappa_bad = 1/4. Then P(Gamma bad) <= eps_E^(3 abs(Gamma)/8), eps_E <= 1.233 x 10^-5 on [2, 8], e^(1/4) eps_E^(3/8) <= 0.01852 < y_20, and the sum is at most 1/19.
+(b) Gibbs laws of Theorem E (i) (no wrapping; every frozen exterior), every beta in [2, 8]: delta_0 = 10^-4, kappa_bad = 2/5. Then P(Gamma bad | exterior) <= eps_E^(abs(Gamma)/2), eps_E <= 1.380 x 10^-4, e^(2/5) eps_E^(1/2) <= 0.01752 < y_20, and the sum is at most 1/19. On tori with L >= 64 the same delta_0 with kappa_bad = 1/4 gives at most 1/19 (exponent (n/2)(1 - 1/64) for all n).
+Proof. (3.1) with w = eps_E^(3/8) (Theorem E (ii): m >= (n/2)(1 - 1/L) >= 3n/8 for L >= 4), respectively w = eps_E^(1/2). eps_E increases in beta, so beta = 8 is the worst case. QED
 
 **Theorem SHEET (union; the answer to the target). PROVED given Lemma CBG.** For 4D SU(2) Wilson on every even torus with L >= 4 and every beta in [2, 8]:
 
-  sup over p of sum over connected Gamma containing p of e^(kappa_bad abs(Gamma)) P(Gamma lies in bad_(delta_0)) <= 1/8
+  sup over p of sum over connected Gamma containing p of e^(kappa_bad abs(Gamma)) P(Gamma lies in bad_(delta_0)) <= 1/19 < 1/8
 
 holds with kappa_bad = 1/10 and
 - delta_0 = 2 x 10^-5 for all beta in [2, 8];
-- delta_0 = 1/10 for beta in [3.14, 8];
-- delta_0 = 1/4 for beta in [3.77, 8];
-- delta_0 = 1/2 for beta in [5.65, 8].
-All constants are independent of the volume. The first line holds for every frozen exterior as well (with delta_0 = 10^-4 where no ring wraps the torus). The other lines are torus statements.
+- delta_0 = 1/10 for beta in [3.02, 8];
+- delta_0 = 1/4 for beta in [3.62, 8];
+- delta_0 = 1/2 for beta in [5.43, 8].
+All constants are independent of the volume. The first line holds for every frozen exterior as well (with delta_0 = 10^-4 where no ring wraps the torus), and does not need reflection positivity. The other lines are torus statements.
 
 So the second alternative of the brief (no bound at some beta) is false: PROVED by the first line.
 
-**What stays open in the target: a moderate delta_0 for beta in [2, 3.14).** The two mechanisms do not yet multiply. Theorem T has the energy exp(-(3/2) beta (1 - delta)) per plaquette and no entropy. Theorem E has the entropy cap(delta) per two plaquettes with the worst-case constant D(4 beta). At beta = 2 the energy alone is e^-3 = 1/20 per plaquette and the count needs 1/62.4.
-ARGUED (sizes only, not proved): a combined form is within reach of the same tools. After the exact flip of a coboundary pattern the bad event becomes {c >= 1 - delta on the pattern}, which has entropy (D(6 beta) cap(delta))^(rho) per plaquette, rho the density of plaquettes with private links in the pattern. With energy power 3/4 and rho >= 1/2 this would give, at beta = 2, the condition e^(-3(1 - delta)) (53.8 cap(delta))^(3/8) <= 1/62.4, that is delta_0 about 0.011. I did not prove this: the flip of Lemma FLIP is an inequality (boards B_sigma and M), so the indicator must be carried through two chessboard steps and rho computed for each of the 127 classes. It would move delta_0 at beta = 2 from 2 x 10^-5 to about 10^-2, not to order one. An order-one delta_0 at beta = 2 is not to be expected at all: see 6.2.
+**What stays open in the target: a moderate delta_0 for beta in [2, 3.02).** The two mechanisms do not yet multiply. Theorem T has the energy exp(-(3/2) beta (1 - delta)) per plaquette and no entropy. Theorem E has the entropy cap(delta) per two plaquettes with the worst-case constant D(4 beta). At beta = 2 the energy alone is e^-3 = 1/20 per plaquette and the count needs 1/53.
+ARGUED (sizes only, not proved): a combined form is within reach of the same tools. After the exact flip of a coboundary pattern the bad event becomes {c >= 1 - delta on the pattern}, which has entropy (D(6 beta) cap(delta))^(rho) per plaquette, rho the density of plaquettes with private links in the pattern. With energy power 3/4 and rho >= 1/2 this would give, at beta = 2, the condition e^(-3(1 - delta)) (53.8 cap(delta))^(3/8) <= 1/53, that is delta_0 about 0.016. I did not prove this: the flip of Lemma FLIP is an inequality (boards B_sigma and M), so the indicators must be carried through two chessboard steps, indicators on plaquettes that contain sigma are lost on board B_sigma, and rho must be computed for each of the 127 classes. It would move delta_0 at beta = 2 from 2 x 10^-5 to about 10^-2, not to order one. An order-one delta_0 at beta = 2 is not to be expected at all: see 6.2. If (MONO-F) held, the full power would give delta_0 <= 0.007 at beta = 2 from energy alone (kill test 2), and delta_0 = 1/10 for beta >= 2.26.
 
 ### 6.1 The coarse form of class B. PROVED as arithmetic on Theorems T and E
 
 The class of row 1781, (6.4), sums over connected clusters of coarse blocks. A coarse cell of side L_c = 4 holds 6 x 4^4 = 1536 fine plaquettes (count each plaquette in the cell of its base point). Let X be a set of m cells and B_X the event that each cell of X holds a bad fine plaquette. Choosing one bad plaquette per cell: P(B_X) <= 1536^m max over the choices of P(the m chosen plaquettes are bad). Theorems T and E hold for sets that are not connected. With cell graph degree Delta_c (8 if cells are joined through faces, 80 if through corners) and Lemma COUNT:
 
-  sum over connected X containing a cell of e^(kappa abs(X)) P(B_X) <= 1/8   if   1536 e^kappa w <= 1/(8 + e Delta_c),
+  sum over connected X containing a cell of e^(kappa abs(X)) P(B_X) <= 1/(Delta_c - 1)   if   1536 e^kappa w <= y_(Delta_c),   y_8 = 7^7/8^8 = 1/20.4,  y_80 = 1/216,
 
-w = exp(-(3/2) beta (1 - delta_0)) (Theorem T) or eps_E^(3/8) (Theorem E). Numbers: log(1536 (8 + 8 e)) = 10.730, log(1536 (8 + 80 e)) = 12.755. So, for face-joined cells, the energy form needs (3/2) beta (1 - delta_0) >= 10.73 + kappa: delta_0 = 1/10 holds only for beta >= 7.95; the corner-joined form fails on all of [2, 8] for every delta_0. The entropy form gives delta_0 = 9 x 10^-8 (beta = 2) to 2 x 10^-8 (beta = 8) for face-joined cells with power 1/2.
+w = exp(-(3/2) beta (1 - delta_0)) (Theorem T) or eps_E^(3/8) (Theorem E). Numbers: log(1536/y_8) = 10.351, log(1536/y_80) = 12.713. So, for face-joined cells, the energy form needs (3/2) beta (1 - delta_0) >= 10.351 + kappa: delta_0 = 1/10 holds only for beta >= 7.67, and at beta = 8 delta_0 is at most 0.137; the corner-joined form needs beta (1 - delta_0) >= 8.48 and fails on all of [2, 8]. The entropy form gives delta_0 = 1.5 x 10^-7 (beta = 2) to 3.8 x 10^-8 (beta = 8) for face-joined cells with power 1/2.
 
 So in the coarse form the proved bounds pay the fine bad set with a moderate delta_0 only at the top of the window. This is the factor 1536 and not a defect of the sheet bounds.
 
@@ -212,7 +216,7 @@ So in the coarse form the proved bounds pay the fine bad set with a moderate del
 
 1. Thin closed sheets are not the problem. A coclosed Gamma has the full weight exp(-2 beta (1 - delta) abs(Gamma)) (Theorem T), and the smallest one has 6 plaquettes (the coboundary of one link).
 2. The loss of Theorem T sits only at monopole hypercubes. For SU(2) the Bianchi identity makes a 3-cube with an odd number of faces near -1 costly in the other faces, but Theorem T does not use this. A bound that does would restore the full power for all Gamma. The open statement is (MONO-F): flippability of the one remaining class.
-3. At beta near 2 a fine bad set with delta_0 of order one cannot be dilute at the scale of an L_c = 4 cell. Size: at beta = 2 the mean plaquette is about 1/2 (standard numerical value, from memory, not verified here). In the one-plaquette approximation the density of c(U_p) is proportional to sqrt(1 - c^2) e^(b c) with b between 2 and 2.5, which gives P(c <= -1/2) of 2 to 3 percent, so 30 to 40 bad plaquettes per cell at delta_0 = 1/2. In the same approximation P(c <= -1 + delta) is about 0.05 delta^(3/2), so P < 1/1536 needs delta below about 0.05, and the coarse activity form with its count 1/(8 + 8 e) needs delta below about 0.006. This is GUESSED from an approximation; the rigorous lower bound on file (Remark LOW of row 1794) is far too small to prove it. If it is right, then at the bottom of the window the repair 7.3 (4) of row 1783 cannot use a threshold delta_0 above about 10^-2 (order of magnitude) in coarse clusters, whatever is proved about sheets. Then the regular class must itself hold plaquettes with c between -1 + 10^-2 and 0, and every second well with its frustrated plaquette in that range lies in the regular class. This is why the persistence radius (section 8) decides the fate of the repair.
+3. At beta near 2 a fine bad set with delta_0 of order one cannot be dilute at the scale of an L_c = 4 cell. Size: at beta = 2 the mean plaquette is about 1/2 (standard numerical value, from memory, not verified here). In the one-plaquette approximation the density of c(U_p) is proportional to sqrt(1 - c^2) e^(b c) with b between 2 and 2.5, which gives P(c <= -1/2) of 2 to 3 percent, so 30 to 40 bad plaquettes per cell at delta_0 = 1/2. In the same approximation P(c <= -1 + delta) is about 0.05 delta^(3/2), so P < 1/1536 needs delta below about 0.05, and the coarse activity form with its count y_8 = 1/20.4 needs delta below about 0.007. This is GUESSED from an approximation; the rigorous lower bound on file (Remark LOW of row 1794) is far too small to prove it. If it is right, then at the bottom of the window the repair 7.3 (4) of row 1783 cannot use a threshold delta_0 above about 10^-2 (order of magnitude) in coarse clusters, whatever is proved about sheets. Then the regular class must itself hold plaquettes with c between -1 + 10^-2 and 0, and every second well with its frustrated plaquette in that range lies in the regular class. This is why the persistence radius (section 8) decides the fate of the repair.
 4. A probability bound under the integrated law is the size that an activity must have. It is not the sup-norm bound of (6.4) (same caveat as row 1794, 6.1).
 
 ## 7. Twins and the 5D reading
@@ -223,13 +227,47 @@ For SU(2) the same expansion has the factors a_j(-b) = (-1)^(2j) a_j(b) with a_j
 
 | Claim | U(1) twin (cosine action, flip by pi) | 5D SU(2) |
 |---|---|---|
-| Lemma COUNT | not about the group | Delta = 28 |
+| Lemma COUNT | not about the group | Delta = 28, y_28 = 1/74.8 |
 | Lemma CAP, Theorem E | hold verbatim with D = e^x/I_0, cap = theta/pi (order delta^(1/2)); at delta = 10^-4 eps_E is 0.03 to 0.06 on [2, 8], so PE-E needs a smaller delta_0 | hold with D(6 beta), power 2n/5 |
 | Lemma RP-L, CBG | hold verbatim (unit complex numbers in place of quaternions; the kernel is positive definite by the same line) | hold in every dimension |
 | Lemma FLIP, Theorem T | hold verbatim; superseded by Proposition U1 (no exception class) | Facts P1, P2 hold; the analogue of Lemma FLIP for the 5-cube (80 plaquettes, 40 boundary 3-cubes) was not worked out. Proved in 5D: the one-orientation bound and Hoelder, power n/10 (TW3 (c)); and for sets perpendicular to one direction the 4D theorem on board B_sigma is expected but not checked |
-| PE-T, PE-E, SHEET | hold (PE-T with full power: beta (1 - delta_0) >= 2.07 + kappa/2) | not evaluated |
+| PE-T, PE-E, SHEET | hold (PE-T with full power: beta (1 - delta_0) >= 1.985 + kappa/2, so at beta = 2 with delta_0 <= 0.007) | not evaluated |
 
 Reading (PROVED by the table). Nothing in this row reads the group or the dimension in the sense of the crux card. The centre flip is in U(1). The one place where the groups differ goes the wrong way: U(1) has the full Peierls power for every set, SU(2) is proved only up to the monopole term. These are support lemmas for the large-field step of rung S2. They are not candidates for the estimate Lambda of the card.
 
 Status at 2026-11-29T03:52Z (date -u): sections 3 to 7 written. Next: section 8, the persistence radius of CHIMNEY-WELL.
+
+## 8. Persistence radius of the certified CHIMNEY-WELL (float guide; nothing in this section is a proof)
+
+What the Lean file certifies (lean/well/ChimneyCert.lean, row 1789; read: the declaration list and header): unit points, gradient_zero, a positive definite negative Hessian in the chart, staple_cap, bottom_holonomy, height_margin 218/10000 < F(U**) - F(U*), well_of_chart. So: U* is a strict local maximum and not global, at the exterior H^bot = (1, 1, 1, -1), H^top = (1, 1, 1, 1), staples f of row 1783, 3.3. It certifies no radius.
+
+Two radii must be kept apart.
+- Inner radius r_in: every exterior within r_in of the certified one has two wells.
+- Frustration radius delta_out: the largest delta = 1 + c(U_(p_0)) of the frozen bottom plaquette p_0 at which the two wells of this family still exist. This is the number that the threshold delta_0 of a fine bad set must exceed (row 1794, 5.2: "for which delta the open set of well exteriors lies inside N_delta").
+
+Method (script /tmp/row1801-sheets/chim3.py, python3 -I, numpy floats, one process, 101 s, 53 MB; numeric lock held; memory_pressure 64 percent free). The action (3.1) of row 1783 with the printed data. Reproduced: F(U*) = 12.44983, F(U**) = 12.47170, max abs(f_A), abs(f_B) = 1.8008, max abs(f_M) = 0.0261, gradient at U* 3 x 10^-16, Hessian at U* negative definite with largest eigenvalue -0.00997 (the five softest: -0.065, -0.050, -0.036, -0.014, -0.010). The upper well (ascent from U**, then Newton) has F = 12.47681 and softest mode -0.0164. Both wells are followed by Newton continuation while the exterior moves; the two-well structure ends at the first fold (a Hessian eigenvalue reaches zero) of either well.
+
+Results.
+
+| Experiment | Exterior change | First fold |
+|---|---|---|
+| E1 | H^bot_3 = -1 replaced by exp((pi - theta) m), staples fixed; 40 axes m | theta_c from 0.011 to 0.109, median 0.033. In delta = 1 - cos theta: 6 x 10^-5 to 5.9 x 10^-3, median 5.5 x 10^-4. The lower well folds on 29 axes, the upper on 11 |
+| E2 | all 8 ring links rotated by angle t and all 12 staples moved by t, random directions, 40 samples | t_c from 0.0024 to 0.093, median 0.0125 |
+| E3 | staples only | t_c from 0.0038 to 0.055, median 0.017 |
+| E4 | the 8 ring links only | t_c from 0.0037 to 0.085, median 0.018 |
+| E5 | staples scaled, f -> lambda f, then E1 on 12 axes | two wells exist for lambda from 0.25 to 2.08 (lost at 2.09; max staple norm 3.6 at lambda = 2). Largest theta_c: 0.021, 0.043, 0.065, 0.109, 0.111, 0.120, 0.138, 0.157 at lambda = 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2. Largest delta: 2.3 x 10^-4, 9.2 x 10^-4, 2.1 x 10^-3, 5.9 x 10^-3, 6.1 x 10^-3, 7.1 x 10^-3, 9.6 x 10^-3, 1.2 x 10^-2 |
+
+Reading (GUESSED from floats).
+- r_in is about 2 x 10^-3 in the joint metric of E2 (a sample minimum; the true infimum is not larger).
+- delta_out of the certified well is about 6 x 10^-3 (sample maximum over 40 axes). Along the scaled family it stays below about 1.2 x 10^-2. For small staples it scales like the square of the staples: delta_out is about 3.7 x 10^-3 lambda^2 for lambda <= 0.75.
+- So the certified well is a property of exteriors whose frozen plaquette is within about 0.11 radian of -1. It is thin in the frustration coordinate.
+
+Mechanism (ARGUED from Lemma CHIM-RED of row 1794 and Step 1 of row 1783, 3.2). At zero staples and bottom holonomy exactly -1 the maximisers form a sphere S^2 of axes n (the direction in which the flux pi is unwound), and the staples select two wells on this sphere. If the bottom holonomy is exp((pi - theta) m), the distance in SU(2) between Q = exp(phi n) and the bottom holonomy is pi - phi - theta (n . m) + O(theta^2). So by Lemma CHIM-RED the zero-staple maximum along the sphere gets the dipole term sin((pi - phi_*)/4) theta (n . m) = 0.61 theta (n . m), with phi_* in (1/2, 13/25). The pole-to-pole tilt is 1.22 theta. A well of the staple potential with depth h_b is removed when the tilt is of the order of h_b: theta_c of order h_b/0.6, delta_out of order 1.4 h_b^2. With staples of size r the depth is of order r, so delta_out is of order r^2. This agrees with E5 (the factor 4 from lambda = 0.25 to 0.5) and with the sizes: the two certified wells differ by 0.027 in height and fold at theta between 0.011 and 0.109.
+
+Consequence for the threshold of the fine bad set (GUESSED sizes, PROVED bounds).
+- beta in [3.02, 8]: Theorem SHEET holds with delta_0 = 1/10, which is 8 times the largest delta_out seen in the scaled family. So on this range the bad class of the proved cluster bound contains the certified chimney wells and their continuation in the frustration coordinate.
+- beta in [2, 3.02): the proved threshold is delta_0 = 2 x 10^-5 (or 10^-4 without wrapping), below delta_out. There the certified family is not inside the proved bad class. The combined bound of section 6 (ARGUED, about 0.016 at beta = 2) would be just above the largest delta_out seen (0.012). This is the one place where the unproved combination matters.
+- Not explored: wells that are not continuations of the certified one. The quadratic law delta_out of order abs(f)^2 was seen up to lambda = 2 only. Whether staples near the caps (4 b and 3 b) with another geometry carry a second well at a frozen plaquette far from -1 is rung SW-e (necessity), still OPEN. A rigorous r_in would need a third-derivative bound for the Taylor remainder at U*; with the softest mode 0.01 it would come out many orders below the float value, and I did not compute it.
+
+Status at 2026-11-29T04:11Z (date -u): sections 0 to 8 written. Next: summary, ladder update, RESULT.
 

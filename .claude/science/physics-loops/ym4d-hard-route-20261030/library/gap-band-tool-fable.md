@@ -28,7 +28,7 @@ I derived five candidate engines in closed reasoning and then searched `library/
 
 `library/open-core.md`: no entry for any of the five (it holds the existence chain). This is the fifth blind band pass by this model family that returns only on-file engines (rows 1386, 1402, 1517, 1706/1818 before it). I stop blind search here and use the remaining effort on the design and on one component that can be built.
 
-More candidates, derived after the table and also found on file (10:29Z to 10:50Z):
+More candidates, derived after the table and also found on file (10:29Z to 10:43Z, date -u):
 
 | Candidate | On file at | State there |
 |---|---|---|
@@ -49,3 +49,54 @@ Notation, fixed for the rest of the file. T_beta is the release's transfer matri
 - **R6, the sign that convexity gives is the wrong one.** At one lattice, log Z_0(beta; n, t) is convex in beta and in t. Suppose log E(beta) were convex in beta on [beta_s, beta_w] at fixed (n, u). At the strong end log E is below -c u (ladder LOOPEQ and Theorem SH), with u = l L^K/512, and at the weak end it is about 19. The chord gives log E(beta_K) <= -c u (beta_w - beta_K)/(beta_w - beta_s) + 19, which tends to minus infinity as K grows at fixed l. The standard picture has E(beta_K) of order one in K. So log E is not convex there; in both proved regimes it is concave (log E = const - u m(beta) with m convex: m = -4 log(beta/4) + ... at strong coupling, m proportional to exp(-beta/b) in the scaling region). Concavity gives upper bounds only from tangents, and a tangent needs the slope at an interior point. So no two-ended interpolation crosses the band. ARGUED (the two regime formulas are RECALLED).
 
 Consequence. A band engine is one of two things. (i) On the trajectory: a tight inequality with a size for the action excess, or its u-form, at box coupling of order one. (ii) At bare order-one coupling: a certificate on the Wilson weight, plus a transport to the trajectory. Every analytic candidate I can state for (i) is on file and stopped (Section 1). (ii) is my row 1751 design, stopped at (W-par) and at the second wells.
+
+## 3. The design: chain BAND-U (carry in the period at one cutoff)
+
+### 3.1 Where the band is, in numbers (ARGUED; GUIDE values RECALLED from lattice thermodynamics, not proof inputs)
+
+At aspect 512 the box of side l is a thermal state at temperature T = 512/l in a volume of 512^3 thermal lengths. So X is 512^3 times f(T) = p/T^4 up to finite-aspect terms, and the consumer needs f below about 1e-9 (on file: `gap-direction7-fable.md` L89). The coupling that matters is the thermal one, g^2(1/T) = g^2(l/512), not the box coupling g^2(l): 1/g^2(l/512) = 1/g^2(l) + 2 b_0 log 512 = 1/g^2(l) + 0.58.
+
+| Region | Temperature | Size l | What X does | Who pays |
+|---|---|---|---|---|
+| weak | T >= about 10 T_c | l <= about 50/T_c | X = (pi^2/15) 512^3 (1 - (5/(8 pi^2)) g_T^2 + ...) | STEP-1 (coefficient proved, rows 1827, 1831) |
+| band, hot half | 10 T_c to T_c | 50/T_c to 512/T_c | X falls from 4e7 to about 1e6 | no tool |
+| band, cold half | T_c to about T_c/4.6 | 512/T_c to about 2400/T_c | X falls from 1e6 to h/2 = 0.157 | no tool; the exit is m l of about 12,000 (row 1672) |
+| exit | below | above | X <= 512^3 u'^4 omega^(u') | doubling, Theorem S (Lean) once a seed holds |
+
+So the band is about log_2(48), that is 5 to 6 doublings of l, and it contains the deconfinement temperature. The count does not depend on K.
+
+**What the proved weak sign can pay (PROVED as arithmetic from the on-file coefficients; the two-loop form itself is CITED).** The bulk step of row 1827 (6) is (55/(768 pi^2)) rho^3 g^4 log L per factor L, on X_0 = (pi^2/8) rho^3 for D, and g^2 moves by 2 b_0 g^4 log L = (11/(12 pi^2)) g^4 log L. The ratio is
+
+  d log D / d g^2 = -(55/(768 pi^2)) / ((pi^2/8)(11/(12 pi^2))) = -5/(8 pi^2),
+
+which is the two-loop pressure ratio again (check 1831, row "p_2/p_0"). So while the two-loop form holds, from thermal coupling 0 to gamma, D falls by the factor 1 - 5 gamma/(8 pi^2): 6.3 percent at gamma = 1, 25 percent at gamma = 4. The budget is log(1.66e8/0.313) = 20.1 e-folds. The weak sign pays 0.07 e-folds at gamma = 1 and 0.29 at gamma = 4, under 1.5 percent. Hence: **carrying the STEP-1 sign is not what crosses the band.** The other 98 percent is paid inside one factor of about 50 in l, around T_c. A uniform STEP-1 (row 1830) fixes the entry and the sign; it cannot be the engine.
+
+### 3.2 The chain, link by link
+
+Order of choice: (L, M, g_0) of the release; then l_w and C_w (entry); then theta (engine); then J; then l = 2^J l_w; then K.
+
+| Link | Input | Exact output | Field | Exists? | Cost; trusted base | K7 at order one |
+|---|---|---|---|---|---|---|
+| U0 consumer | an infinite set of K with purity_K(l) >= 457/625 | fixed-observable conditions, gap (2/l) log(2^18/5041), unique vacuum | Lean release (Sussman, Alpoge; Balaban's method) | CITED: `Offset.lean` L701, rows 1679, 1681, 1691 | done; Lean kernel, three axioms | not at order one |
+| U1 readout | X_K(l) := log tr(P_0 T^u) - u log lambda_0 at beta_K, n = l L^K, u = n/512 | X_K(l) <= h/2 implies purity_K(l) >= 457/625 | spectral positivity | CITED: (F1), row 1751 (X1) | one line by hand; Lean statement owed (LN4) | holds on K7 (it is exact); not an engine |
+| U2 entry | the account's ultraviolet stability on the two purity tori | there are l_w in 1024 N, C_w, K_0 with X_K(l_w) <= C_w for K >= K_0 | constructive RG (Balaban; the account) | must be ADAPTED: TERM fails as a port (rows 1825, 1828: no common formula on non-cubic tori); row 1830 works the weak side | by hand, long; not sized here | not at order one (weak box) |
+| U3 running | the release's trajectory | beta_K/(K log L) -> 11/(3 pi^2); so beta_(K+1) - beta_K has the asymptotic-freedom sign | perturbative RG inside the account | CITED: `PurIo.lean` L353-L356 (statement read by check 1831) | done; Lean | not at order one; reads group and dimension |
+| U4 engine **(E-u)** | U2 | there is theta in (0, 1) with X_K(2^(j+1) l_w) <= max(theta X_K(2^j l_w), h/2) for all K >= K_0, all j >= 0 | none yet | must be INVENTED | unknown | see Section 4: (E-u) is false on the K7 line, so it passes the K7 test as a target; each candidate tool for it must be tested separately |
+| U5 exit | U2, U4 | with J = ceil(log(2 C_w/h)/log(1/theta)) and l = 2^J l_w: X_K(l) <= h/2 for all K >= K_0 | arithmetic | PROVED below (3.3) | by hand; Lean `import Init` possible | - |
+
+Two alternatives for U4 that use more of what is on file. They are the same statement in other variables; I list them because each names a different tool.
+
+| Form | Statement | Extra links it needs | Tool it asks for |
+|---|---|---|---|
+| (E-beta) | on the lattice n = l L^(K+1), for beta in [beta_K, beta_(K+1)]: d X/d beta >= kappa X, with kappa (beta_(K+1) - beta_K) >= log(1/theta) | the carry in K, ladder CARRY (A1): abs(X_(K+1)(l) - X_K(l)) summable in K | a Griffiths-type inequality with a size for SU(2) ((MONO-Delta) with a rate) |
+| (E-seed) | one inequality at aspect 1: E <= 2^(-10) on one box of side s xi at each late cutoff (Theorem S, Corollary S2) | Theorem S (Lean), a carry in K or K-uniformity | a certified non-perturbative number (a rigorous evaluator), or the scale chain of row 1751 |
+
+### 3.3 Exit arithmetic (PROVED; elementary)
+
+**Lemma U5.** Let a_0, a_1, ... be non-negative reals with a_0 <= C and a_(j+1) <= max(theta a_j, c) for some theta in (0, 1) and 0 < c <= C. Then a_J <= c for every J >= log(C/c)/log(1/theta).
+
+Proof. By induction a_j <= max(theta^j C, c): the step gives a_(j+1) <= max(theta max(theta^j C, c), c) = max(theta^(j+1) C, c), since theta c < c. For J as stated theta^J C <= c. QED
+
+With a_j = X_K(2^j l_w), C = C_w, c = h/2: U2 and (E-u) give X_K(2^J l_w) <= h/2 for all K >= K_0, and 2^J l_w is a multiple of 1024. With U1 and U0 this is (PUR-io) with every late cutoff passing. Size of J (GUIDE): C_w is about (pi^2/15) 512^3 = 8.8e7 if l_w is in the weak region, so J = 30/log_2(1/theta). The physical band has about 6 doublings, so the true theta, averaged, is about 2^(-5) per doubling; any theta < 1 fixed before K suffices.
+
+**What this chain is, said plainly.** (E-u) is the seed in steps. `gap-direction8-fable.md` L343 and row 858 D1 have it in kind ("each candidate step is as hard as the seed"). The chain above is a specification with exact quantifiers. It is not progress on the crux. Its use is that Section 4 can test tools against one inequality.

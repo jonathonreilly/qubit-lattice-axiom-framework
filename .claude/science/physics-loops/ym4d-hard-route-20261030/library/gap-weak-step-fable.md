@@ -51,3 +51,24 @@ So (a) is: a proof of the release's step whose admission is satisfiable at R(x) 
 Then the floor is arithmetic.
 
 ## Step 1. Census of the (R40) sites (in progress)
+
+Release copy: `~/ym4d-papers/sa-ym4-lean-full`, revision 3932084a9b82 (the one row 1842 used). Paths are relative to `YangMills/Construction/`. Folder count of files that name `range_ge_side` or `IsWellPosed`: `ClusterExpansionOfAStep` 52, `ResponseInTheExpansion` 57, `LawByMomentsOfTheFlow` 15, `FreeEnergiesOfTheFlow` 7, `CellOfTheFlow` 2, `FormsOnATorus` 1, `HullsInEveryVolume` 1, `SixteenPointsOnASmallTorus` 1. The field itself is read at 28 lines in the step folder and 19 lines outside it. There are two structures with the field: `StepSetup.IsWellPosed` (`FactorsOfAStep.lean` 115) and `StepSetup.ReadsCaseTests` (`AdmissionAtAStepForm.lean` 7-12).
+
+Notation: r = R.range, r' = R.nextRange, L = R.params.side, frameReach = r / 2^11 (natural division). In context at every site: `range_le` (r <= r' + 1), `nextRange_ge` (2^16 <= r'), and `StepParameters.Admissible.L_ge` (2^16 <= L; row 1464's (S16)).
+
+Sites read so far (first batch, written 13:31Z by date -u). "Need" is the weakest arithmetic fact that closes the goal the line serves.
+
+| Site | Goal the field serves | Need |
+|---|---|---|
+| `AdmissionAtAStepProof.lean` 45-47, `AdmissionIsAProductProof.lean` 38-40 | `side_le_six_mul_range : L <= 6 r` | L <= 6 r |
+| `AdmissionAtAStepProof.lean` 217-220 | `2^17 <= r` | r >= 2^17 |
+| `AdmissionEqualInBoxes.lean` 67-76 | `localityRadius + L <= L (r'/2)`, localityRadius = 10 r + 2^17 | none: follows from L >= 2^16, r <= r' + 1, r' >= 2^16 (10 r + 2^17 <= 2^16 u for u = r'/2 - 1 >= 3) |
+| `AdmissionReadsVOnItsHullProof.lean` 384-394 | `frameReach + (10 r / L + 1) <= r'/2` | r >= 8 with L >= 2^16 |
+| same file 436-463 | 0 < frameReach; `4 frameReach + 5 < n` by contradiction | r >= 2^11 (rest to read) |
+| `DensitiesOfTheImageProof.lean` 268-287 | from r'/64 <= m: 16 frameReach <= m, **2^17 <= m**, r - 1 <= 64 m | **r' >= 2^23 - 63**, so r >= 2^23 suffices with care; the other two need nothing |
+| `FactorOfAClassIsOneRuleProof.lean` 233-236 | `4 L <= localityRadius` = 10 r + 2^17 | 4 L <= 10 r + 2^17 |
+| same file 255-265, 544-576 | 1 <= r'/2; frameReach <= r'/2 | none beyond r' >= 2^16 |
+| `FactorsAtACaseProof.lean` 242-261, `FactorsOfACaseAtAStepProof.lean` 107-126 | dist(t,u) <= 4 r + 3 L + 4 <= 10 r; dist(v,u) <= 3 L + 4 <= 10 r | **3 L + 4 <= 6 r** |
+| `HullStatesAreGroundsProof.lean` 374-388 | 16 <= r / 2^11 | r >= 2^15 |
+
+So far no site needs r >= c L with c > 1/2. The needs are of two kinds: an absolute literal (r >= 2^23 at most) and "L at most about 2 r".

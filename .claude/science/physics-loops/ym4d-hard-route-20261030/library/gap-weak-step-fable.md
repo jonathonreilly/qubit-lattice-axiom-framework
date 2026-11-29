@@ -3,15 +3,15 @@ lease_until: 2026-11-30T01:25Z
 
 # Weak side, estimate (a): the block step on the shorter range (row 1847)
 
-Status: done 2026-11-29T13:55Z (date -u). Started 2026-11-29T13:25Z (date -u). Pinned commit 97d13a91d. Author only (Claude Fable 5.2, high, Mac mini worker). Not checked by another model. One compute job was run under the numeric lock: Lean elaboration of 52 scratch files (memory free 72 percent at the start). No file of the release or of this repository was changed except this note.
+Status: done 2026-11-29T13:55Z (date -u). Started 2026-11-29T13:25Z (date -u). Pinned commit 97d13a91d. Author only (Claude Fable 5.2, high, Mac mini worker). Not checked by another model. One compute job was run under the numeric lock: Lean elaboration of 53 scratch files (one unedited timing test, 26 under (W1), 26 under (W2); memory free 72 percent at the start; lock released). No file of the release or of this repository was changed except this note.
 
-Credit. The renormalization step, the constants and the Lean release are from the Sussman-Alpoge account (Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text), on Balaban's method; public revisions 31a47c543775 and 2bc0658f91d2. Rows 1839, 1842 and 1846 of this folder are the direct inputs.
+Credit. The renormalization step, the constants and the Lean release are from the Sussman-Alpoge account (Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text), on Balaban's method; public text revisions 31a47c543775 and 2bc0658f91d2, and their YM4 Lean release at revision 3932084a9b82, which is what this row reads. Rows 1839, 1842 and 1846 of this folder are the direct inputs; rows 1464 and 1470 are reused.
 
 ## Summary
 
 - **Verdict on (a): no step of the release's form exists on the shorter range.** At R(x) <= 2^28 two estimates on the step's own proof chain fail: density locality and density forgetting. The admission field is not the obstruction (Theorem N, Step 3).
 - **Floor.** The clauses that the release's proofs read force log_2 y_F > 8089 for every admissible assignment (Lemma N2a). With every literal constant chosen again but the same locality estimate and range function, the floor stays above 2^2881 (Lemma N2b). So 2^2800 is excluded in both readings.
-- **Admission.** The field 2^40 L <= R can be replaced by 64 L + 2^16 <= R and 2^23 <= R at every one of its 38 uses: 26 proof files re-elaborate in Lean with no error; a weaker control fails at exactly three predicted lines (Proposition A, Step 1). This lowers nothing, because locality needs about 2^41 L.
+- **Admission.** The field 2^40 L <= R can be replaced by 64 L + 2^16 <= R and 2^23 <= R at every use found: 26 proof files re-elaborate in Lean with no error; a weaker control fails at exactly three predicted lines (Proposition A, Step 1). This lowers nothing, because locality needs about 2^41 L.
 - **Ledger correction.** Six of the sixteen floor clauses are read by no proof (Proposition B, Step 2). The bounds 2^9100 (row 1464) and 2^1279085 (row 1754) come from those clauses.
 
 ## Plan (written before reading)
@@ -63,9 +63,11 @@ Release copy: `~/ym4d-papers/sa-ym4-lean-full`, revision 3932084a9b82 (confirmed
 
 **Where the field is.** Two structures carry it: `StepSetup.IsWellPosed` (`ClusterExpansionOfAStep/FactorsOfAStep.lean` 115-129) and `StepSetup.ReadsCaseTests` (`ClusterExpansionOfAStep/AdmissionAtAStepForm.lean` 7-12). A grep of `range_ge_side` and of the one lemma that restates it (`side_mul_le_range`, `HullStatesAreGroundsProof.lean` 102) over all 149 folders finds:
 
-- 26 proof files that read it (15 in `ClusterExpansionOfAStep`, 3 in `LawByMomentsOfTheFlow`, 8 in `ResponseInTheExpansion`), at 38 lines;
+- 26 proof files that read it (15 in `ClusterExpansionOfAStep`, 3 in `LawByMomentsOfTheFlow`, 8 in `ResponseInTheExpansion`), at 36 lines by name and at 2 more through the restating lemma;
 - 9 files that produce it from the floor: `ExpansionReturnsAtDrawnParametersProof.lean` 59-66, `RegularityOfTheImageProof.lean` 58, `FactorsOfAFamilyProof.lean` 677, `MarkedIntegralsAreTheGasAtAStepProof.lean` 441, `MarkedIntegralsAreTheGasProof.lean` 533, `ResponseInTheExpansion/MassAlongTheLevelsProof.lean` 138-169 (the shared helper `p3707`), `MajorantsOverAStepOfAnArrayProof.lean` 185, `PartsOfTheGasAreColdMeansProof.lean` 1606, `HullsInEveryVolume/ExponentialMomentOfTheSizesProof.lean` 186;
-- 2 lines that pass it from one structure to the other (`AdmissionIsAProductProof.lean` 50, 66).
+- 2 lines that pass it from one structure to the other (`AdmissionIsAProductProof.lean` 50, 66). These two are among the 36.
+
+A producer may also build the structure with an anonymous constructor, which the field-name grep does not find; `ResponseInTheExpansion/CaseMeanIsAMeanOfTheGasProof.lean` 527 is one. Producers do not matter for Proposition A. A reader could in principle take the field apart without naming it. A script searched the 130 files that name either structure for a destructuring or a numbered projection of a term bound with one of these types: no hit. That search goes by binder names, so it is a strong check and not a proof of completeness.
 
 **Proposition A (reduced admission).** Put
 
@@ -77,9 +79,9 @@ In each of the 26 proof files, every use of (R40) can be replaced by (W1), and t
 
 exactly three uses fail, and 24 files still elaborate.
 
-*Label.* **PROVED as a Lean elaboration result** on scratch copies (method and receipt below). The step "so the release's step holds with the field (R40) replaced by (W1)" is **ARGUED**: it also needs the field's two definitions and the nine producers to be edited and the release rebuilt, which I did not do. The producers only get easier: they prove the field from `range_ge` of the floor at C = 2^40 L + 4 n_0 + 2^17, and (W1) follows from the same clause at C = 64 L + 4 n_0 + 2^23.
+*Label.* **PROVED as a Lean elaboration result** on scratch copies (method and receipt below). The step "so the release's step holds with the field (R40) replaced by (W1)" is **ARGUED**: it also needs the field's two definitions and the producers to be edited and the release rebuilt, which I did not do. The producers only get easier: they prove the field from `range_ge` of the floor at C = 2^40 L + 4 n_0 + 2^17, and (W1) follows from the same clause at C = 64 L + 4 n_0 + 2^23.
 
-*Method.* A script copies each of the 26 files into a scratch folder. It adds one helper lemma at the top, `wk : R.IsWellPosed -> (W1)` (and `wk'` for `ReadsCaseTests`), proved from the real field. It replaces each `X.range_ge_side` by the two conjuncts of `wk X`. Fourteen lines whose text depends on the literal 2^40 or 2^56 are patched by hand to state the weaker literal (2^23). No statement of any theorem changes, except the restating lemma `side_mul_le_range`, which now states (W1). Then `lake env lean <file>` runs in the release folder, so every import is the release's own compiled module. Toolchain `leanprover/lean4:v4.33.1`. The strong field stays reachable only through the structure term, which `omega`, `linarith` and `nlinarith` do not open.
+*Method.* A script copies each of the 26 files into a scratch folder. It adds one helper lemma at the top, `wk : R.IsWellPosed -> (W1)` (and `wk'` for `ReadsCaseTests`), proved from the real field. It replaces each `X.range_ge_side` by the two conjuncts of `wk X`. Nineteen places whose text depends on the literal 2^40 or 2^56 are patched by hand to state the weaker fact (list at the end of this step). No statement of any theorem changes, except the restating lemma `side_mul_le_range`, which now states (W1). Then `lake env lean <file>` runs in the release folder, so every import is the release's own compiled module. Toolchain `leanprover/lean4:v4.33.1`. The strong field stays reachable only through the structure term, which `omega`, `linarith` and `nlinarith` do not open.
 
 *Receipt.* (W1): 26 of 26 files exit with code 0, 0 errors, no `sorry` in any log, 149 s in total. (W2), the control: 24 files pass and 2 fail, with 3 errors, each at a site whose need was predicted by reading:
 
@@ -91,7 +93,7 @@ exactly three uses fail, and 24 files still elaborate.
 
 So the control shows that the edited lines are really elaborated, and it locates the three binding uses. Scratch tools (not committed; SHA-256 prefixes): `weaken.py` 645dc924, `patch.py` 4b7a17e6, `patch2.py` 26760bd0, `run.sh` 2b5dff7f. Trusted base: the release's `.olean` files as built on this machine, and Lean's elaborator and kernel on the 26 edited files. This is not a rebuild of the release and not a committed artifact.
 
-**What the other 35 uses need (read by hand before the run; the run confirms they close under (W2)).**
+**What the other uses need (read by hand before the run; the run confirms they close under (W2)).**
 
 | Site | Goal the field serves | Need |
 |---|---|---|
@@ -109,6 +111,20 @@ So the control shows that the edited lines are really elaborated, and it locates
 **Reading (ARGUED).** The admission field is a round overestimate. Its uses need "the block side is at most about the range" (L <= r), two absolute literals (r >= 2^23, r >= 2,000,000), and one interface constant, 64 L + 2^16 <= r. Row 1464 guessed "about 64 side + 2^16" from the lines it read. Proposition A confirms that number at every use, and shows that 64 enters at one line only.
 
 **Admission alone.** With (W1) in place of (R40), admission needs x > (64 L + 2^16 - 1)^100. At L >= 2^40 that is x > 2^4600, against row 1842's 2^8000. This gain is not available: Step 3 shows that another clause on the same proof chain needs more than 2^8000.
+
+**The nineteen hand edits (for a re-run).** `X` is the well-posedness term at the site; `_b` names the second conjunct.
+
+- `ImageStateIsBorelProof.lean` 488, `CaseMassWithAFunctionIsBorelProof.lean` 278, `MeansOfTheCasesAreBorelProof.lean` 277, `ResponseOfAStepIsBorelProof.lean` 401: `hr40 : 2 ^ 40 ≤ R.range := le_trans .. X.range_ge_side` becomes `hr40 : 2 ^ 23 ≤ R.range := (wk X).2`.
+- `GasDensityOfAGroundIsBorelProof.lean` 1623, `ImageFactorIsBorelProof.lean` 341, `ZetaOfAGroundIsBorelProof.lean` 900: `2 ^ 40 ≤ R.range := le_trans .. hrb` becomes `2 ^ 23 ≤ R.range := hrb_b`.
+- `ZetaOfAGroundIsBorelProof.lean` 977: `have : 64 * side + 2 ^ 16 ≤ 2 ^ 40 * side := by nlinarith` becomes `have := hrb`.
+- `DensitiesOfTheImageProof.lean` 279: `h8 : 2 ^ 40 ≤ R.range := by nlinarith` becomes `h8 : 2 ^ 23 ≤ R.range := h4_b`.
+- `AdmissionReadsVOnItsHullProof.lean` 390, 439: the stated literal 2^56 becomes 2^23.
+- `HullStatesAreGroundsProof.lean` 102: the lemma states (W1); 387: `2 ^ 40 ≤ R.range := by nlinarith` becomes `2 ^ 23 ≤ R.range := hr.2`; 961: `side_mul_le_range H` becomes its first conjunct.
+- `AStateForgetsAFieldTurnedOnABoxProof.lean` 638, `TheCasesOffABoxAreTheMirrorProof.lean` 371: `hrL : 2 ^ 40 ≤ R.range` becomes `hrL : 2 ^ 23 ≤ R.range`.
+- `OneStepIsTheLawOfTheMirrorProof.lean` 339-341: `side ≤ 2 ^ 40 * side` becomes `side ≤ 64 * side + 2 ^ 16`.
+- `ImageStateKeepsTranslationsProof.lean` 905, `ResponseOfAStepKeepsTranslationsProof.lean` 767: `calc 16 * 2 ^ 11 ≤ 2 ^ 40 * side` becomes `calc 16 * 2 ^ 11 ≤ 2 ^ 23`, closed by the second conjunct.
+
+For (W2) the same edits are made with 2^20 for 2^23 and `side ≤ range` for the first conjunct.
 
 ## Step 2. Which floor clauses the release's proofs read
 
@@ -283,7 +299,7 @@ I did not attack this new step. It is not the release's step, and its statements
 
 **CITED.** The step, its clauses and all Lean text: Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, on Tadeusz Balaban's method; Lean release 3932084a9b82, read and re-elaborated, never edited. Row 1842 (Astra): step admission and terminal separation as obstructions, the thresholds H and Q. Row 1464 (Opus): the inventory of the side hypotheses and the trace of the floor into y. Row 1470 (Opus): the first derivation of 2^3457. Row 1839 (Opus): the band ledger and its units.
 
-**ARGUED.** That the release's step holds with the admission field replaced by (W1) (the definitions and nine producers were not edited and the release was not rebuilt). That the literal 2^40 L of the admission field is the locality demand, rounded. The design remarks of Step 5.
+**ARGUED.** That the release's step holds with the admission field replaced by (W1) (the definitions and the producers were not edited and the release was not rebuilt). That the literal 2^40 L of the admission field is the locality demand, rounded. The design remarks of Step 5.
 
 **GUESSED.** The size 2^6000 in Step 5, item 3.
 

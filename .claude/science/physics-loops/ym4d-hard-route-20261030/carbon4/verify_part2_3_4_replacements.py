@@ -62,7 +62,7 @@ def verify_part2_uv_and_repaired_iaem() -> dict:
         (F(5, 13), F(0), F(12, 13), F(0)),
         (F(1, 3), F(2, 3), F(2, 3), F(0)),
         (F(2, 7), F(3, 7), F(6, 7), F(0)),
-        (F(1, 9), F(0), F(4, 9), F(8, 9)) if False else (F(1, 2), F(1, 2), F(1, 2), F(1, 2)),
+        (F(1, 2), F(1, 2), F(1, 2), F(1, 2)),
         (F(0), F(4, 9), F(4, 9), F(7, 9)),
     ]
     for q in unit_quats:
@@ -163,7 +163,7 @@ def verify_part4_fisher_twist_and_flat() -> dict:
         (F(5, 13), F(0), F(12, 13), F(0)),
         (F(1, 3), F(2, 3), F(2, 3), F(0)),
         (F(2, 7), F(3, 7), F(0), F(6, 7)),
-        (F(1, 9), F(0), F(4, 9), F(8, 9)) if False else (F(1, 2), F(1, 2), F(1, 2), F(1, 2)),
+        (F(1, 2), F(1, 2), F(1, 2), F(1, 2)),
         (F(0), F(4, 9), F(4, 9), F(7, 9)),
     ]
 
@@ -215,28 +215,34 @@ def verify_part4_fisher_twist_and_flat() -> dict:
                                 )
                                 assert p0 == pz
 
-                # (b) Check coarse bond contour average (straight + 6 staple detours of span <= L)
+                # (b) Check coarse bond contour average (straight + staple detours across all coarse sites)
                 for cy1 in (0, 1):
-                    for mu in (0, 1, 2, 3):
-                        y = (0, cy1 * L, 0, 0)
-                        nu = (mu + 1) % 4
-                        contours = [
-                            [mu, mu, mu],
-                            [nu, mu, mu, mu, -(nu + 1)],
-                            [-(nu + 1), mu, mu, mu, nu],
-                            [mu, nu, mu, -(nu + 1), mu],
-                        ]
-                        mean_0 = (F(0), F(0), F(0), F(0))
-                        mean_z = (F(0), F(0), F(0), F(0))
-                        for dirs in contours:
-                            mean_0 = q_add(mean_0, path_prod(base_link, y, dirs))
-                            mean_z = q_add(
-                                mean_z,
-                                path_prod(lambda a, b, c, d, m: sigma_link(z, a, b, c, d, m), y, dirs),
-                            )
-                        expected_sign = F(-1) if (mu in (1, 2, 3) and z[mu - 1] == 1 and cy1 == (s // L) - 1) else F(1)
-                        assert mean_z == q_scale(expected_sign, mean_0)
-                        assert q_norm_sq(mean_z) == q_norm_sq(mean_0)
+                    for cy2 in (0, 1):
+                        for cy3 in (0, 1):
+                            for mu in (0, 1, 2, 3):
+                                y = (0, cy1 * L, cy2 * L, cy3 * L)
+                                nu = (mu + 1) % 4
+                                contours = [
+                                    [mu, mu, mu],
+                                    [nu, mu, mu, mu, -(nu + 1)],
+                                    [-(nu + 1), mu, mu, mu, nu],
+                                    [mu, nu, mu, -(nu + 1), mu],
+                                ]
+                                mean_0 = (F(0), F(0), F(0), F(0))
+                                mean_z = (F(0), F(0), F(0), F(0))
+                                for dirs in contours:
+                                    mean_0 = q_add(mean_0, path_prod(base_link, y, dirs))
+                                    mean_z = q_add(
+                                        mean_z,
+                                        path_prod(lambda a, b, c, d, m: sigma_link(z, a, b, c, d, m), y, dirs),
+                                    )
+                                expected_sign = (
+                                    F(-1)
+                                    if (mu in (1, 2, 3) and z[mu - 1] == 1 and (y[mu] // L) == (s // L) - 1)
+                                    else F(1)
+                                )
+                                assert mean_z == q_scale(expected_sign, mean_0)
+                                assert q_norm_sq(mean_z) == q_norm_sq(mean_0)
                 twists_checked += 1
 
     # 3. Theorem 4.3(1): Centered gauge-invariant non-wrapping loop vanishes on flat connections

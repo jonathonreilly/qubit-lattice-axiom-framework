@@ -2,6 +2,10 @@
 
 Row 1841, checkout `c85fee000`. Research text. PROVED labels a hand argument in this file. It grants no project status.
 
+**CITED.** Continuation at `4759849c0`. I searched the Markdown and TeX outside this lane on `origin/main` (`8b11ae2bb`) and `pr/10114`, `pr/10133`, `pr/10134`, `pr/10141` (`f76f6c649`, `89faef229`, `1e70c7211`, `c73ad7b17`). The terms were `two[- ]period purity`, `thermal purity`, `neutral thermal mass`, `winding integral` and `weak[- ]coupling edge`. The two soft-route copies of `REVIEW_RECOVERY_ALIGNMENT_ASTRA.md`, line 19, say that affine reproduction on the universal cover cancels a constant one-form after periodization. This is a statement about interpolation. The `POLYNOMIAL_PATH_MEDIATOR` and `THETA_GAUGE_SUBSTRATE_NO_WINDING` notes concern energy moments and a discrete winding map. The search gave no Wilson purity threshold. On the pinned lane, searches for a signed mesh step on sides 1024 to 8192 found no such bound outside this note. Row 1839, §§3.4 and 5.2, reserves the ledger endpoint for a block step that returns to its input class. I report the fixed-box endpoint in its bare units and give the separate ledger reading. [Band ledger](gap-band-ledger-opus.md)
+
+**CITED.** The method search on the same five refs used `BASE-Phi`, `two periodic partitions`, plaquette fourth moments, and chessboards with a Wilson rectangle or holonomy. The main hit was `research/mass-gap/library/gap-phys-seed.md:412`. It asks for $\Phi_\rho(L_0/a;\beta(a))\le P_0$ for all fine spacings on two cubes. Its E1–E3 leave the common bulk subtraction and terminal winding integral to be supplied. `HRP_LOG.md:124–133` on PRs 10114 and 10133 verifies the split-link word for two periodic partitions. It gives reflection positivity. `pr9801/INDEPENDENT_BOUND_POLE_RETURN_CHECK.md:24` counts fourth-moment sign flips in another model. Clipped quadratics with plaquettes, double seams with a Hodge or Green determinant, and eight lifts with thermal dispersion gave no hit on the five refs.
+
 **CITED.** The row-specific prior file was absent. The lead's 8 November search covers main and PRs 10114, 10133, 10134 and 10141. It found a one-step loop witness and a soft-route covariance estimate. Neither gives the neutral thermal masses. The closest main passage, `research/mass-gap/library/gap-phys-seed.md` lines 409–420 at `8b11ae2bb`, asks for cancellation between two cubes and a bound on the winding integral. Registry rows TWO-PER and ANISO-TAIL concern transport in coupling and in anisotropy. Neither owns this fixed-box estimate. [Search record](prior/repo-search-2026-11-08.md) · [Registry](open-registry.md)
 
 **CITED.** Rows 1143 and 1145 give the comb gauge, the four winding variables, their logarithmic factor, and the scalar determinant. I use these results. Row 1827 obtains the generalized coefficient on the two rectangles. Row 1826 obtains its running-coupling reading. Check 1831 accepts the total coefficient and leaves parts of the ghost and lattice remainder calculations unverified. The limit takes the bare coupling to zero first. Row 1830 bounds a step on a reference rectangle. Its thermal comparison to the four fine masses is open. Direction row 1818 and its follow-up 1832 identify this distinction. No numerical threshold for those four masses occurs in these results. [Comb gauge](gap-solve-astra62.md) · [Determinant, (5) and (11)](gap-solve2-astra62.md) · [Coefficient](gap-step1-astra62.md) · [Twin](gap-step1-neon.md) · [Joint check](gap-step1-check-opus.md) · [Thermal comparison](gap-step1-uniform-astra62.md) · [Direction](gap-purity-direction-fable2.md) · [Band design](gap-band-tool-fable.md)
@@ -9,6 +13,8 @@ Row 1841, checkout `c85fee000`. Research text. PROVED labels a hand argument in 
 **CITED.** Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, define the finite Wilson integral at outline lines 238–262. Lines 1382–1387 distinguish the free calculation from the interacting comparison. Lines 19824–19845 and 19917–19922 give an interval hypothesis on the action increments and its alternating-sign example. In their complete account, part I, lines 56414–56437, 56442–56460 and 56513–56523, the conditional first-passage conclusion concerns the couplings on admitted cubes. The four neutral rectangular masses require a separate calculation. Both texts were fetched once at `31a47c543775`. [Outline index](sa-index/README.md) · [Obligations](sa-index/obligations.md) · [Complete-account index](sa-index/ca-4.12-4.19/chunk-11.md)
 
 ## Plan
+
+The saved plan and bound (16) are kept below. The continuation starts at (17). Its strongest fixed-box endpoint is (28), between $2^{68}$ and $2^{69}$ in bare $\beta$, on spatial sides 1024 and 2048.
 
 1. Fix the definition of the purity observable, its coupling, and the statement already proved for a doubled box.
 2. Check the indexed source ranges for a quantitative remainder or a finite-volume bound. Identify the estimate the existing work leaves open.
@@ -18,6 +24,7 @@ Row 1841, checkout `c85fee000`. Research text. PROVED labels a hand argument in 
 ## Choice of test
 
 Take spatial sides 4096 and 8192. Their short periods are 8 and 16. All four rectangles satisfy the purity card's divisibility and aspect conditions. Set the side lengths before choosing the bare coupling. I will try to enclose each log mass by the periodic photon determinant with the four winding integrals kept. The decisive test is whether the sum of the four errors is strictly smaller than the gain under doubling. The leading finite-mesh gain also occurs in Maxwell theory. A bound resolving it can answer the fixed-box question. To spend it on the trajectory would require control after the lattice artefact tends to zero. [Purity card](gap-purity-crux-card.md) · [Band coordinate](gap-band-ledger-opus.md)
+
 ## The finite-mesh margin
 
 **PROVED.** Write $F(x)=\log\tanh(x/2)$ and
@@ -210,3 +217,253 @@ $$
                            \qquad(\beta\ge2^{128}).\quad}           \tag{16}
 $$
 Both times, both spatial volumes, the projection and the coupling in (16) are those of the actual Wilson integral. No limit is taken. The number $167000$ is a gain in log purity. The endpoint is in **bare** units, $g_{\rm bare}^2=4/\beta$. Equation (15) also controls the level of each readout. The four-dimensional winding factor $\beta^{-3}\log\beta$ is essential for an error uniform all the way to $\beta=\infty$.
+
+## A comparison that uses mean link errors
+
+**PROVED.** Let $L$ have full column rank and write its image coordinates in $p$ Euclidean face blocks of dimension at most four. For $d>0$ put $\phi_d(z)=|z|^2/2$ if $|z|\le d$ and $\phi_d(z)=d|z|-d^2/2$ otherwise. For $t>0$ and any fixed face vector $b$,
+$$
+ \int e^{-t\sum_f\phi_d(b_f+(Lx)_f)}\,dx
+ \le { (2\pi/t)^{D/2}\over\sqrt{\det(L^*L)}}
+ \left(1+\sum_{k\ge1} 2^{2k}e^{-t d^2 2^{k-3}}\right)^p.             \tag{17}
+$$
+To prove this, take $2^{k-1}d\le |z|\le2^k d$, $k\ge1$. The difference $\phi_d(z)-2^{-k}|z|^2/2$ increases with $|z|$ there. Its minimum is $(3\cdot2^{k-3}-1/2)d^2\ge2^{k-3}d^2$. Bound the exponential by a sum of Gaussians, including the original Gaussian for the inner ball. All terms are positive. In each term weaken the indicated face rows one block at a time. Replacing weight one by $2^{-k}$ decreases the current Gram matrix by a positive form of rank at most four. Relative to the current matrix, every new eigenvalue is at least $2^{-k}$, and at most four differ from one. The inverse square root of the determinant grows by at most $2^{2k}$. Completing the square leaves the exponential of minus a nonnegative residual. Summing the products proves (17).
+
+Set $B=\sqrt\beta$, $d=18/B$ and $\gamma=2^{-48}$. Let $E$ be the common event (2), (5), and write $\nu$ for the periodic Wilson law conditional on $E$. Below we only use boxes with $1024\le n\le8192$, $T=n/512$ or $n/256$, and $B\ge2^{37}$. In (3) all four integral arguments used for (2) are at least 16 in this range. The ratio cost per site is at most $2^{58}$ since $V\ge2^{31}$. The two failure bounds giving $\Pr(E)>1/2$ therefore still hold. The paths have $4n^2d<1/16$ in this range, so their angles satisfy $|x_e|\le(65/64)|U_e-B_e|$ on $E$.
+
+Each of the at most three strips in (6) is a rectangle. Its transport may be conjugated or inverted. Both operations preserve chord distance from one. For a strip with $A_s$ faces the rectangle moment proof of (5) gives $\mathbb E|U_{\partial s}-1|^2\le232(\log 2) A_s/\beta$. Cauchy–Schwarz on the three distances, followed by conditioning on $E$, gives
+$$
+ \beta\,\mathbb E_\nu |x_e|^2
+ \le 2(65/64)^2\,3\cdot232(\log 2)\,a_e <1024\,a_e .               \tag{18}
+$$
+This allows the large seam links to enter through their mean square. The calculation uses the area of each strip only once.
+
+The slope of $\phi_d$ has norm at most $d$, and $\phi_d(z)\le |z|^2/2$. Thus $\sum_f\phi_d(b_f+(Lx)_f)-A\le12d\|x\|^2$. Bound the integral of the reference density with exponent $-t\sum\phi_d-\beta\gamma W/Q$ by (17), taking $t=(1-\gamma)\beta$ and including the constant Haar density at zero. On $E$ the true Haar density is at most this constant. The reference integral divided by the mass of $E$ is at least the $\nu$-mean of the ratio of reference density to true density on $E$. Jensen for the logarithm and $A\ge W/Q$ give an upper log cost of at most $12\beta d\,\mathbb E_\nu\|x\|^2$. Here the reference integral can be restricted to windings obeying (5). Its Gaussian width costs $-(D/2)\log(1-\gamma)<1$. In (17), $td^2/4>80$. The sum there is at most $8e^{-80}$, by bounding the ratio of consecutive terms by $4e^{-80}$. Hence its log cost over $p<2^{47}$ faces is below one. Equations (17)–(18) replace the small operator norm required by (9).
+
+The clipped quadratic estimate uses one real tangent coordinate in the U(1) twin. It also works in 5D SU(2) and in K7 with the same four real quaternion components per face. The incidence count $12$ becomes $16$ in five dimensions. The Wilson action and its rectangle moment supply (18). The K7 weight supplies a different action and needs its own moment comparison.
+
+## The determinant cost is supported on the double seams
+
+**PROVED.** Write $s_2=3n^2+3nT$ for the number of faces that wrap in two directions. Put $\epsilon=\max_{i<j}|[h_i,h_j]-1|$. On every winding tuple, for $0<\mu\le1$,
+$$
+ \log(G_h/G_*)\le 6\log(25/\mu)
+ +192s_2\epsilon(1+1/(V\mu))\log(17/\mu)
+ +24s_2\epsilon^2/\mu+\tfrac32\mu K_1 .                            \tag{19}
+$$
+Here $\mu$ is a squared mass introduced in the determinant. It can be chosen independently on each rectangle.
+
+On vertex colors set $S_i f(z)=\operatorname{Ad}_{B_i(z)} f(z+i)$, $d_i=S_i-I$, $U=(d_i)_i$, $D_0=U^*U+\mu I$. On **all** link colors let $C$ be the true face derivative in left tangent frames and let $\widetilde Cx_{ij}=d_i x_j-d_j x_i$. If $F=B_f$ is the base plaquette, then
+$$
+ (C-\widetilde C)x_{ij}(z)=(I-\operatorname{Ad}_F)
+       \big(\operatorname{Ad}_{B_j(z)} x_i(z+j)+x_j(z)\big).
+$$
+This follows by varying the four factors in the plaquette from the left. The coefficient has norm at most $2\epsilon$ at a double seam and vanishes elsewhere. Let $W_e$ count the double-seam faces incident to edge $e$, and let $W$ multiply each edge color by this count. Set $H=C^*C+UU^*+\mu I$ and $D_4=\bigoplus_{i=1}^4 D_0$. Then
+$$
+            -16\epsilon W\ \le H-D_4\le16\epsilon W .
+$$
+In fact each of $Cx_f$ and $\widetilde Cx_f$ has norm at most $2(\sum_{\partial f}|x_e|^2)^{1/2}$. The difference of their squared norms costs at most $8\sqrt2\,\epsilon\sum_{\partial f}|x_e|^2$. In $\widetilde C^*\widetilde C+UU^*$ the diagonals agree with $U^*U$ because each shift is unitary. An off-diagonal block is $[S_i,S_j^*]$. Its two paths differ by transport around the face based at $z-j$. The block and its transpose cost at most $2\epsilon$ times the sum of squares on its two affected edges. The sum of these two bounds is below the stated constant.
+
+Here are Green function bounds including the constant mode. On the scalar torus the diagonal of the inverse Laplacian with its constant mode removed is below one. Indeed a spatial momentum with largest centered index $r>0$ has eigenvalue at least $16r^2/n^2$ and its shell contains at most $24r^2+2\le26r^2$ points. Sum over the time coordinate first and then the at most $n/2$ shells. Their contribution is at most $13/16$. The spatial zero and nonzero time indices add at most $T^2/(4V)$ by $\sum_{k\ge1}k^{-2}\le2$. The diagonal block of $D_0^{-1}$ thus has norm at most $1+1/(V\mu)$. To see the domination, expand the inverse in walks with denominator $8+\mu$. Each walk has color transport of norm one. The scalar kernel counts the same walks.
+
+If $U'$ omits one root vertex, the diagonal blocks of $(U'^*U')^{-1}$ have norm at most four. Killing the scalar walk at the root makes its adjacency spectral radius strictly less than eight. The maximum principle gives this strict inequality on a finite connected graph, also for the absolute value of an eigenvector. The walk expansion with killing therefore bounds the color inverse by the scalar Dirichlet inverse. Its diagonal at $z$ is $\langle\delta_z-\delta_0,\Delta^+(\delta_z-\delta_0)\rangle$. To verify this formula solve the mean-zero Poisson equation with this source and subtract the solution's root value. The Fourier weight $|e^{ikz}-1|^2\le4$ gives the asserted bound.
+
+Let $R=D_4^{-1/2}HD_4^{-1/2}$. Each eigenvalue is at least $\mu/17$ since $H\ge\mu I$ and $D_0\le17I$. On $[\mu/17,1]$ the chord bound for $-\log x$ is $2\log(17/\mu)(1-x)$. The sum of the eigenvalue deficits below one is at most $16\epsilon\,\operatorname{Tr}(D_4^{-1}W)$, by taking the trace on the corresponding spectral subspace. The four edge incidences per face and three colors per edge bound this trace by $12s_2(1+1/(V\mu))$. It follows that
+$$
+     \log\det H\ge4\log\det D_0
+                   -384s_2\epsilon(1+1/(V\mu))\log(17/\mu).
+$$
+For $M_1=C^*C+\mu I$, the determinant lemma and $M_1^{-1}\le I/\mu$ give $\det M_1\ge\det H\,\mu^{3V}/\det D_0$. Compute an upper bound for $\det M_1$ in the determinant-one basis $[U',B,E]$ of (11), with $B$ the free columns and $E$ the twelve base columns. Each Schur complement is at most the corresponding diagonal block. Infinitesimal gauge covariance gives $(CU'\psi)_f=\pm(I-\operatorname{Ad}_{B_f})\psi(z)$, with zero value for the omitted root. Thus the first block has determinant at most $\mu^{3(V-1)}\det(U'^*U')\exp(48s_2\epsilon^2/\mu)$. This uses the Dirichlet diagonal bound, three colors, and $\log\det(I+K)\le\operatorname{Tr}K$ for $K\ge0$. The second block has determinant at most $\det(L^*L)\exp(3\mu K_1)$ by (7). The last block is at most $25I$ by face incidence. As in (11), $\det(U'^*U')\le\det D_0/\mu^3$.
+
+Finally $\det D_0\ge\mu^3(\det'\Delta)^3$. The trace-log walk expansion in (11) works for any transports and bounds the determinant below by its value at the identity. Dropping the added mass in the nonconstant scalar modes gives the displayed inequality. Combining the bounds yields $\det L^*L\ge(\mu/25)^{12}(\det'\Delta)^6$ times the exponential of minus the three error costs before taking the square root. At the identity $\det L_*^*L_*=(\det'\Delta)^6/V^3$ by (12). Dropping the favorable factor $V^{-3/2}$ gives (19).
+
+In U(1) every adjoint shift is the ordinary shift. Both seam errors vanish and $G_h=G_*$ exactly. In five dimensions the same square completion has five diagonal blocks, ten orientations and fifteen base columns. The pure-group estimate on double seams applies to the geometry of K7 too. Its Wilson-plus-adjoint action has different first and second variations in the mass integral.
+
+## The shortest admissible doubling
+
+**PROVED.** For $n=1024$ and short time $v=2$,
+$$
+             S_{2048}-S_{1024}>\frac{11}{15000}\,1024^3 .             \tag{20}
+$$
+This permits a second test with fewer links and a larger proved margin. Keep (1) for the original pair.
+
+Group the fine spatial momenta into the eight lifts of each coarse momentum $m$. Set $x_i=\sin^2(\pi m_i/(2n))\in[0,1/2]$ and $r=\sum x_i$. A lift indexed by $J\subset\{1,2,3\}$ replaces $x_j$ by $1-x_j$ for $j\in J$. Call the resulting sum $r_J$. Write
+$$
+ C(r)=1+8r+8r^2,\qquad a(r)=1+8r-\tfrac83 r^2,\qquad
+ l(v)=-\tfrac12\log(1-v^{-2}).
+$$
+The positive loss $-F(2\omega)$ of the coarse mode is $l(A)$ with $A=1+8r-8\sum x_i^2\le a(r)$. The positive loss of each fine lift at time four is $l(C(r_J))$. These formulas follow from $\tanh^2 t=1-\cosh^{-2}t$ and the double-angle identities. Exclude the common zero mode from both sums. Every other common mode gains at least
+$$
+ l(a(r))-l(C(r))\ge\frac{1-(a(r)/C(r))^2}{2a(r)^2}.
+$$
+Expand $-\log(1-z)$ and keep the first difference. All remaining differences are positive. The function $a$ increases up to $3/2$. The ratio $a/C=1-(32/3)r^2/C$ decreases. On an interval $[j,k]$ a lower bound is therefore $(1-(a(j)/C(j))^2)/(2a(k)^2)$.
+
+Here is the rational check used for that bound. In the table $r=h/32$, $A_h=384+96h-h^2$ and $C_h=128+32h+h^2$, so $a(h/32)=A_h/384$ and $C(h/32)=C_h/128$. For consecutive endpoints $h,H$ the entry $q$ asserts $81920000(9C_h^2-A_h^2)\ge q\, A_H^2 C_h^2$. This is the preceding lower bound in units of $1/10000$, after clearing positive denominators.
+
+| $h$ | $H$ | $q$ |
+|---:|---:|---:|
+| 2 | 3 | 90 |
+| 3 | 4 | 116 |
+| 4 | 6 | 116 |
+| 6 | 8 | 116 |
+| 8 | 12 | 116 |
+| 12 | 16 | 116 |
+| 16 | 20 | 116 |
+| 20 | 24 | 116 |
+| 24 | 32 | 90 |
+| 32 | 40 | 90 |
+| 40 | 48 | 90 |
+
+The fraction of coarse modes with $r<1/16$ is less than $1/25$. Each coordinate there has $|m_i|<n/6$ because $\sin(\pi/12)>1/4$. The fraction with $r<3/32$ is less than $1/15$, since $\sin^2(\pi/10)=(3-\sqrt5)/8>3/32$ forces $|m_i|<n/5$. The integer counts are at most $343^3$ and $411^3$, respectively, out of $1024^3$. Translation of all three indices by $n/2$ pairs at least half the modes with $r\le3/4$. Indeed the two $x_i$ of a pair sum to $1-(\sin t+\cos t)/2\le1/2$ for $t=\pi|m_i|/n$. Thus the common gain per coarse grid point is at least $\big(90(24/25)+26(1/2-1/15)\big)/10000$ on average.
+
+For the seven extra lifts, $l(C(s))\le[2(C(s)^2-1)]^{-1}$. The left side is convex for $s>0$. Its series consists of positive multiples of $[(1+(4+2\sqrt2)s)(1+(4-2\sqrt2)s)]^{-2k}$, each log-convex. Interpolate the sum of the seven losses to the vertices of $[0,1/2]^3$ with affine weights in each coordinate. At a vertex with $k$ coordinates equal to $1/2$, the bounds for $k=0,1,2,3$ are, in that order,
+$$
+ 3/576+3/4800+1/18816,\quad 1/96+4/1920+2/10080,\quad
+ 3/576+4/4800,\quad 7/1920.
+$$
+Only $k=1$ needs $127/10000$. The other three are below $61/10000$. Under the uniform momentum sum the three affine weights factor. With $p$ the mean of $2x_i$, the total vertex weight for $k=1$ is $3p(1-p)^2\le4/9$. Thus the extra loss per coarse point is less than $(61+66\cdot4/9)/10000$, also counting the seven lifts above zero. Subtraction gives (20).
+
+For half-turn U(1) the same free gain has coefficient two. For 5D SU(2) there are sixteen lifts per coarse mode in four spatial directions and nine polarizations. The count (20) is specific to three spatial directions. The K7 quadratic dispersion at positive stiffness gives the same three-direction sum. The sign certified here includes this mesh effect.
+
+**PROVED.** A second bound on the extra lifts improves (20) to
+$$
+       6(S_{2048}-S_{1024})>
+       \frac{94466093}{5000000000}\,1024^3 .                        \tag{21}
+$$
+Interpolate at $0,1/4,1/2$ in each coordinate. The sum of the seven upper bounds is at most $66/10000$ at every vertex except permutations of $(0,0,1/2)$, where it is below $127/10000$. Here is one way to check the fractions by hand. Write a vertex as $(i,j,k)/4$. With $b(m)=1/[2((1+2m+m^2/2)^2-1)]$, its bound is the sum of $b(m)$ over the seven choices of replacing a nonempty subset of $i,j,k$ by $4-i,4-j,4-k$ and adding the three indices to obtain $m$. For the six new sorted triples the sums are
+$$
+\begin{array}{c|l}
+001&b(3)+2b(5)+2b(7)+b(9)+b(11)\\
+011&2b(4)+2b(6)+2b(8)+b(10)\\
+012&b(3)+2b(5)+2b(7)+2b(9)\\
+111&3b(5)+3b(7)+b(9)\\
+112&b(4)+4b(6)+2b(8)\\
+122&3b(5)+4b(7)
+\end{array}
+$$
+The old vertices were bounded above (20). For each new row substitution of $b(m)=2/[(m^2+4m+2)^2-4]$ gives the stated $66/10000$ bound.
+
+Let $w_0,w_2$ be the mean interpolation weights on the outer two nodes. For $t=|m_i|/n$, the upper weight is $(1-2\cos\pi t)_+$. It is zero up to $1/3$ and lies below the chord from $(1/3,0)$ to $(1/2,1)$ by convexity. Its discrete mean is at most $1/6+2/n<17/100$, by the upper rectangular sum for this increasing function on the half grid. Also $w_0-w_2=2\cot(\pi/(2n))/n-1<4/\pi-1$ by the finite cosine sum. Thus $w_0<47/100$ by $\pi>31/10$.
+
+In lexicographic order of the ten sorted triples $000,001,002,011,012,022,111,112,122,222$, the fractions above are bounded, in units of $1/10000$, by $65,65,127,51,66,66,39,43,43,43$. These bounds increase or stay equal when a middle index is replaced by either outer index. Since the coordinate weights factor, increasing the outer probabilities to $(47,17)/100$ bounds the mean from above. Put $a=47$, $b=36$, $c=17$. The numerator of the average bound, before division by $100^3$, is
+$$
+ 65(a^3+3a^2b)+381a^2c+153ab^2+
+ 66(6abc+3ac^2)+39b^3+43[(b+c)^3-b^3]=66177969.
+$$
+The common gain is at least $(90\cdot24/25+26\cdot13/30)/10000=(293/3)/10000$. Subtract the mean loss and multiply by six. This gives (21) with the same twin readings.
+
+## Absolute errors for the four masses
+
+**PROVED.** For either doubling let $n$ now denote the spatial side of any one rectangle and $T$ its time period. Set
+$$
+ F_{n,T}(\beta)=\log\!\left(G_*(n,T)\beta^{-3}\log\beta\right),
+ \qquad s_{ij}=\beta\,\mathbb E|U_{ij}(0)-1|^2,\qquad s=\sum_{i<j}s_{ij}.
+$$
+Expectations in this section have the periodic Wilson law. The four distinct spatial sides used here are $1024,2048,4096,8192$. Time two on the smallest rectangle uses the ordinary periodic link integral. The two forward time bonds between the same vertices are distinct link variables. Each face still has four distinct edges. In the comb comparison the chosen pivot still occurs once, its transverse predecessor has lower coordinate sum, and each full rectangle uses each of its faces once. The path proof of (6) uses strips of width one or a full cycle and length strictly below the transverse period, so it also uses distinct faces. The two time bonds across the opposite link cuts are disjoint. For a site cut the two spatial layers are boundary layers and the two half weights factor conditional on their links. Thus the comb bounds, (7), the positive transfer moment, and the finite reflection bound used above apply also at time two. The scalar time product gives $T^2=4$ at zero spatial momentum by direct evaluation.
+
+First take $B=\sqrt\beta\ge256n^2$. Convexity of $\log Z$ and the comb ratio from (3) give
+$$
+ s={2\beta\over V}\mathbb E A\le {4\over V}\log[Z(\beta/2)/Z(\beta)]
+ \le232\log2<163 .
+$$
+All arguments of $I,J$ used in this ratio exceed 16. The plaquette part alone of the good event, denoted here by $D_f=\{\max_f |U_f-1|\le18/B\}$, has probability above $99/100$ by (2)'s proof. Write $\nu_f$ for the law conditional on this event. Since $4n^2(18/B)\le9/32$, the chart angle is at most $65/64$ times its chord. The rectangle moment and conditioning give
+$$
+ B^2\mathbb E_{\nu_f}\epsilon^2\le (100/99)n^2 s,\qquad
+ B^2\mathbb E_{\nu_f}\|x\|^2\le (9/4)nVs.                         \tag{22}
+$$
+For the first bound sum the six squared commutators. For the second, a strip in directions $i,j$ has expected squared chord at most its area times $s_{ij}/\beta$. At a time edge use Cauchy–Schwarz with three equal weights. At a spatial edge use weight $1/8$ for its time strip and weight one for each of its at most two spatial strips. The squared sum is then at most $(17/8)$ times the sum of the spatial squares plus $17$ times the time square. Over the torus each pair with $i<j$ has total later-strip area $V(n_j-1)/2$ and earlier-strip area $V(n_i-1)/2$, by (6). Thus a space–space pair costs at most $(17/8)nV$ and a time–space pair at most $[3(n-1)+17(T-1)]V/2\le(17/8)nV$. Finally $(100/99)(65/64)^2(17/8)<9/4$. This proves (22).
+
+Here is a lower bound for both $Z$ and $Z_+$. Use $\kappa=2^{-28}/B$ and $R_0=1/(16n^2)$ in (4). Then $\log(R_0/\sqrt\kappa)\ge(\log\beta)/128$. At $B=256n^2$ this reduces to $(14-\log_2 n)\log2\ge(\log\beta)/128$ for the four sides. As $B$ grows, the log radius ratio grows faster than the required lower bound. On the patch $|b_f|\le2\kappa$ and $\beta\|b\|^2<1$. The identity-end determinant argument below (13) gives $\log G_h\ge\log G_*-15$ on this patch even at $n=1024$. In its count $3+39/256+21/n<4$ and $456/\sqrt n<15$. The half-second-derivative bound is then below $930n^4a^2$ and $a\le2R_0$.
+
+Take the Gaussian proportional to $\exp(-\beta\|Lx\|^2/2)$. Its face covariance is at most $I_4/\beta$. Its edge covariance is at most $a_e I_3/\beta$ because the reconstruction at that edge adds $a_e$ maps of norm one on distinct faces. Its block times its transpose is at most $a_e I_3$, and $L^+=RP_L$. An edge has second and fourth moments at most $3a_e/\beta$ and $15a_e^2/\beta^2$. Restrict to $\max |x_e|\le1$, a symmetric event of Gaussian probability above $99/100$. Indeed the exponential moment of $\beta |x_e|^2/(4a_e)$ is at most $2^{3/2}$ for a nonfixed edge, $a_e<4n^2$ and there are fewer than $2^{47}$ edges. On this chart Haar costs at most $\|x\|^2$ in the negative log density.
+
+Expand the action using the plaquette remainder $r_f$ above (9). The centered linear term $\langle b,Lx\rangle$ integrates to zero on the symmetric event when applying Jensen to the logarithm of the Gaussian expectation. Before conditioning, the mean cost $\beta\sum_f (|(Lx)_f|+|b_f|)r_f$ is at most $(24\sqrt{15}+72\cdot2^{-28})K_1/B$, by Cauchy–Schwarz and the six incidences of an edge. The mean cost $\beta\sum r_f^2/2$ is at most $720\sum_e a_e^2/\beta\le(2880/256)K_1/B$. Conditioning multiplies these positive bounds and the Haar cost by at most $100/99$. With the constant shift and the probability of the chart, the integral is at least $G_h\exp(-2-110K_1/B)$. The patch measure, (4), and the neutral factor $1/8$ cost at most $200\log2$ beyond $\beta^{-3}\log\beta$. In particular
+$$
+ \log Z,\ \log Z_+\ \ge F_{n,T}(\beta)-170-550\,nV/B .              \tag{23}
+$$
+
+For the upper bound take $\mu=\max(1/V,4/B)$ in (19), and $d=c/B$ in (17). Use $c=12$ on all boxes for now. In the reference integral of (17)–(18), divide the density at each winding by $G_h$, and use only $D_f$ when applying Jensen. The reference integral is then at most $J(\beta\gamma/Q)$ times the common width and tail factors in (17). Jensen now adds $\mathbb E_{\nu_f}\log G_h$ to the upper log mass. This follows directly by taking the $\nu_f$-mean of the log of the true density divided by this reference density. The Haar Jacobian is at most one relative to its value at zero. The remaining action error costs at most $12c(9/4)nVs/B$ by (22).
+
+For clarity, the constants from this use of (19) are as follows. The first term costs at most $6\log(25V)<210$. The second costs at most $192\cdot4\cdot2\cdot35\sqrt{100s/99}\,n^3/B$, since $\log(17V)<35$. The third costs at most $24(100s/99)n^4/B$. The fourth costs at most $8n+30nV/B$. For every $b=\beta\gamma/Q$, $J(b)\le 2^{12} b^{-3}\log\beta$, by (3) for $b\ge16$ and $J(b)\le1$ otherwise. The normalized winding cost is below $234\log2$. The width and conditioning together cost less than two. For $c=12$ the log tail in (17) is below one, since $p<2^{47}$ and the sum is at most $8\exp[-36(1-\gamma)]$. For $c=8$ the log tail is at most $30V/2^{22}$, since $\exp[-16(1-\gamma)]<2^{-22}$ and the geometric sum is below $5/2^{22}$.
+
+One secant of the same pressure sharpens $s$. If $B\ge2^{23}n$, let $\beta_-=(15/16)\beta$ and $B_-=\sqrt{\beta_-}$. Then $B_->(15/16)2^{23}n\ge256n^2$ even at $n=8192$. With $s<163$, $c=12$ and $T\ge2$, the preceding upper bound at $\beta_-$ and (23) at $\beta$ have combined error at most
+$$
+ 570+8n+60000\,nV/B_- < V/100 .
+$$
+Indeed the terms in units of $nV/B_-$ cost at most $324\cdot163+30+550$, plus $24(16300/99)/T$ and $192\cdot8\cdot35\cdot13/(nT)$. These sum to less than $60000$. Also $V\ge2^{31}$ and $n/V\le1/(2n^2)$. The explicit leading mass has ratio bounded in the log by $(9V/2)\log(16/15)<3V/10$. The factor $\log\beta_-/\log\beta$ only reduces it. The backward secant for $\log Z$ gives
+$$
+                  s\le 32\, [\log Z(\beta_-)-\log Z(\beta)]/V<10.  \tag{24}
+$$
+All these estimates compare positive real Wilson integrals. The clipped comparison and secant extend to U(1) and five dimensions with their own saddle powers and incidence counts. At K7 the secant in $\beta_F$ measures the fundamental plaquette at fixed $\beta_A$. Equations (23)–(24) used the pure Wilson action to evaluate it.
+
+## A wider margin on the original mesh
+
+**PROVED.** On the original pair, $S_{8192}-S_{4096}>300000$. In (1) retain the spatial sine correction as well as the time correction. Write $s_0=4096$, $r=|m|_2$ and $u_i=\sin(\pi m_i/(2s_0))$, so that $t^2=\sum u_i^2$. The coarse sine norm is $2\sqrt{t^2-\sum u_i^4}$. Its deficit from $2t$ is at least $\sum u_i^4/t\ge t^3/3$. The derivative of $\operatorname{arsinh}$ on $[0,2t]$ is at least $(1+4t^2)^{-1/2}$. Thus the per-mode gain in (1) increases its lower bound by a factor of at least $4/3$ when both deficits are used.
+
+For $0<r\le640$, $3r/(2s_0)\le t\le \pi r/(2s_0)<1/4$ by $\sin x\ge x(1-x^2/6)$, and $32t<r/80$. Since $(1+4t^2)^{3/2}<3/2$, the gain is at least $96r^3 e^{-r/80}/s_0^3$. Tile space by unit cubes centered at the integer points. Every point of radius $R\in[80,560]$ rounds to a center of radius in $[R-1,R+1]$. The summand $r^3e^{-r/80}$ there is at least $(79/80)^4 R^3 e^{-R/80}>(9/10)R^3e^{-R/80}$. The corresponding sum therefore exceeds $(9/10)4\pi\,80^6\int_1^7 x^5e^{-x}\,dx$. The integral is above 78. Its full value on the positive half-line is $120$, its part below one is at most $1/6$, and its tail from seven equals $120e^{-7}\sum_{j=0}^5 7^j/j!<120\cdot340/1000$. Here $e^7>1000$ follows from $e^3>20$ and $e>5/2$. The extra modes cost less than 6144 by (1). The resulting gain exceeds $96(9/10)12\cdot78\cdot15625/4096-6144>300000$, using $80^6/s_0^3=15625/4096$. The same dispersion and twin qualifications apply as in (1).
+
+## What the three twins give
+
+**PROVED, compact U(1).** Use Haar probability on the circle, the cosine Wilson action, and the same eight half-turn insertions. On these rectangles, for $B\ge256n^2$,
+$$
+ -3<\log(Z_{+,1}/G_1)<1,\qquad
+ G_1=[(2\pi)^{-1}\sqrt{2\pi/\beta}]^M\,V^{1/2}/\det'\Delta .        \tag{25}
+$$
+The central cofactor is (12) in one color. All four windings commute and Haar integration over them has mass one. To verify the plaquette cutoff, the one-circle integral satisfies $b^{-1/2}/8<I_1(b)<2b^{-1/2}$ for $b\ge1$. Integrate over $|\theta|\le b^{-1/2}$ for the lower bound. For the upper bound use $1-\cos\theta\ge2\theta^2/\pi^2$ on $[-\pi,\pi]$. The triangular comb comparison then gives a ratio at most $2^{24V}$ between periodic masses at $\beta/2$ and $\beta$ since $16\sqrt{120}<256$. The one-face chessboard proof uses the positive circle kernel, obtained from the real two-coordinate Gram series exactly as for quaternions. The probability that any face chord exceeds $18/B$ is at most $p2^{24}e^{-81}<1/100$.
+
+On the good set the comb angles have $|x_e|\le(65/64)(9/32)$. Each real curl is the sum of four such signed angles and has magnitude less than $\pi$. Consequently it is the principal face angle and has magnitude at most $19/B$. The cosine bound $1-\cos y\ge(1-(19/B)^2/12)y^2/2$ there gives the Gaussian upper bound times the width correction $(1-19^2/(12\beta))^{-M/2}$. Its log plus $\log(100/99)$ is below one, since $M<3V$ and $\beta\ge256^2n^4$. For the lower bound use $1-\cos y\le y^2/2$ and restrict the centered Gaussian to $|x_e|\le1$. The edge variance is at most $a_e/\beta$ by (7), so this event has probability above $1/2$ by the Gaussian bound in (23). The neutral mass costs at most a further factor eight. This proves (25).
+
+Thus the U(1) level lies between $H_{1,n}-5$ and $H_{1,n}+7$, with $H_{1,n}=2S_n-\tfrac32\log(2\pi\beta)-\tfrac32\log(2\rho)$. Its actual compact log-purity step differs from $2(S_{2n}-S_n)$ by less than 12. It is positive at both endpoints below. The finite-mesh sign therefore survives this interacting abelian twin, while the generalized size-log coefficient tested by check 1831 vanishes in U(1).
+
+**PROVED, five SU(2) windings.** For $b\ge16$ the five-winding integral with the ten Wilson commutator costs obeys
+$$
+               2^{-40}b^{-15/4}\le J_5(b)\le16b^{-15/4}.
+$$
+Select the largest imaginary radius as in (3). The four other radial integrals each cost at most $\min(r^3,1/(br))$. Below $b^{-1/4}$ the remaining integral is at most $(40/\pi)\int_0^{b^{-1/4}}r^{14}\,dr$. Above it the bound is $(20/\pi)b^{-4}\int_{b^{-1/4}}^1 dr/(r^2\sqrt{1-r^2})\le(20/\pi)b^{-15/4}$. For a lower bound put all five imaginary parts in the positive chart of radius $b^{-1/4}/2$. Each ball has Haar mass at least $b^{-3/4}/64$ by the density in (4), and $bW\le5/4$. This proves the displayed constants. In (14) the normalization $\beta^{-3}\log\beta$ would therefore use the wrong winding power in five dimensions. There are four spatial momentum sums and sixteen projected insertions. Row 1827's scale term after the continuum mesh limit is $-(9/4)\log 2$ at leading order. Equations (20)–(21) give a mesh margin in three spatial dimensions. The 5D interacting step at these finite coordinates requires its own comparison. [Five-dimensional scaling](gap-step1-astra62.md#five-dimensions)
+
+**PROVED, K7 weight test.** With $q=1-\operatorname{tr}(U_f)/2$, the shifted mixed exponent per face is $(\beta_F+8\beta_A/3)q-(4\beta_A/3)q^2$. For $\beta_A\ge0$ this lies between $\beta_F q$ and $(\beta_F+8\beta_A/3)q$. At the ladder's guide point $(3/2,9/10)$ the linear stiffness is $39/10$, while a central negative plaquette costs exactly $3$. Both numbers are fixed by the weight. The large-$\beta$ Wilson comparison used in (23)–(24) supplies no mixed-weight enclosure at this point. The dispersion alone would give the same six-polarization term. [K7 test and status of its guide point](gap-purity-direction-fable2.md#32-test-k7-is-missing-from-ladder-su2-and-it-explains-the-pattern-of-rows-1779-1819)
+
+## The two endpoints in bare units
+
+**PROVED.** Fix the spatial pair $(s,2s)$ and $v=s/512$ before choosing $\beta$. Take $c=8$ for $s=1024$ and $c=12$ for $s=4096$. Set $\tau_8=30/2^{22}$, $\tau_{12}=0$. At either spatial side $n$ of that pair put
+$$
+ \begin{aligned}
+ L(n,T)&=170+550n^4T/B,\\
+ U(n,T)&=400+8n+\tau_c n^3T+
+       [((270c+30)T+243)n^4+172032n^3]/B .
+ \end{aligned}
+$$
+Equations (22)–(24) put each neutral log mass between $F_{n,T}-L(n,T)$ and $F_{n,T}+U(n,T)$ whenever $B\ge2^{23}(2s)$. In the upper bound use $\sqrt{1000/99}<16/5$, $24(1000/99)<243$, and $192\cdot8\cdot35\cdot16/5=172032$. For $w=n/512$ the **level** is enclosed by
+$$
+ -L(n,2w)-2U(n,w)<\log P(n)-H_n<U(n,2w)+2L(n,w).                 \tag{26}
+$$
+The extensive factors cancel exactly by (12). For the **change** $\Delta_s=\log P(2s)-\log P(s)$, subtract (26) on the two sides. In particular
+$$
+ \Delta_s>G_s-C_s-A_s/B,\qquad
+ \begin{array}{c|c|c|c}
+ s&G_s&C_s&A_s\\ \hline
+ 1024&94466093\cdot 2^{30}/5000000000&564910&372555\cdot2^{40}\\
+ 4096&1800000&165550&2025693\cdot2^{48}
+ \end{array}                                                        \tag{27}
+$$
+Here $G_s$ is the lower bound on the six-polarization gain. The loss is $L(2s,4v)+2U(2s,2v)+U(s,2v)+2L(s,v)$. Its constant is $1710+40s+34v\tau_c s^3$. Its coefficient of $1/B$ is $[(36300+66(270c+30))v+8019]s^4+2924544s^3$. These identities also check which two masses enter with the larger multiplicity. The opposite error in (26) bounds $\Delta_s-6(S_{2s}-S_s)$ from above by $U(2s,4v)+2L(2s,2v)+L(s,2v)+2U(s,v)$.
+
+The smallest bare $\beta$ for which the displayed lower bound in (27) is nonnegative is $\beta_s=[A_s/(G_s-C_s)]^2$. Both endpoints satisfy the hypothesis $B\ge2^{23}(2s)$. In full,
+$$
+ \boxed{\displaystyle
+  \beta_{1024}=
+  \left(\frac{39218420121600000000000}{1888167222043}\right)^2,
+  \qquad
+  \beta_{4096}=\left(\frac{2025693\,2^{48}}{1634450}\right)^2 .}    \tag{28}
+$$
+For instance the small-box numerator before division is $372555\cdot2^{40}$ and the divisor is $94466093\cdot2^{30}/5000000000-564910$. At equality in (28) the actual step is strictly positive. In (23) the fixed lower cost is at most $17+200\log2<157$. In $U$ the fixed cost $400$ covers less than $210+234\log2+2+1<377$ before the $8n$ and $\tau_c V$ terms. Each of the three lower and three upper mass costs in (27), counted with its multiplicity, thus saves more than $13$ and $23$, respectively. This proves $\Delta_s>100$ everywhere on the reported closed intervals.
+
+In simpler units, $2^{68}<\beta_{1024}<2^{69}$ and $2^{96}<\beta_{4096}<2^{97}$. Substituting $B=2^{34}\sqrt2$ or $2^{48}\sqrt2$ into (27) and using $\sqrt2>7/5$ gives $\Delta_{1024}>2600000$ at $\beta=2^{69}$ and $\Delta_{4096}>180000$ at $\beta=2^{97}$. The original pair's bare threshold has fallen by a factor greater than $2^{31}$ from (16). The largest standard **bare** coupling squared in the new enclosures is $4/\beta_{1024}$. Optimality for the Wilson integral below these sufficient thresholds is open.
+
+Both readouts are still far below the card's passing level. Indeed the common cube $|m_i|\le256$ has $w\omega_n(m)\le 2\pi |m|_1/512<|m|_1/80$ for nonzero $m$. Since $-F(x)>2e^{-x}$, $-6S_n>12(150^3-1)>40000000$. For the one-coordinate factor use $1+2\sum_{k=1}^{256}e^{-k/80}\ge1+160(e^{-1/80}-e^{-257/80})>150$, as $e^3>20$. The other terms in $H_n$ are negative. At the small endpoint $B>2^{34}$. The upper error in (26) is largest at $(n,w)=(2048,4)$ and is below $509000+22247\cdot2^{10}<24000000$. At the original endpoint $B>2^{48}$. The corresponding bound at $(8192,16)$ is below $67000+122504\cdot16<3000000$. Thus (26) also gives $\log P(n)<-16000000$ on both fixed pairs throughout their stated ranges.
+
+## Ladder update
+
+**PROVED by hand, author only.** Row 1841 has a finite-volume Wilson sign and two-sided level bounds down to (28), on the actual neutral tori with the same $\beta$ at both sizes. The U(1) sign is positive on these meshes by (25). The 5D winding power and number of lifts change. K7 at its guide point fails the numerical action hypothesis. All sides, thresholds and error formulas were fixed without choosing a cutoff subsequence. The proof uses elementary inequalities and finite-dimensional integration. No independent review or Lean check of this proof has been performed.
+
+**CITED and ARGUED.** Row 1831's $11/(8\pi^2)$ is a coefficient in the ordered weak-coupling limit. The positive lower bounds here spend the mesh term shared with U(1). On the released subsequence $\beta_K/(K\log L)\to11/(3\pi^2)$, whereas $n=\ell L^K$. Thus $\sqrt{\beta_K}/n\to0$. Equation (24) needs this ratio to be at least $2^{23}$. Row 1839, §5.2, defines the ledger movement by a repeatable block step. The finite-box result supplies zero such steps. The ledger's cutoff-uniform weak floor $y_F>2^{2800}$ and the physical box-coupling endpoint remain open to improvement. **GUESSED** in the direction row is a positive step at order-one box coupling on that trajectory. [Joint coefficient check](gap-step1-check-opus.md) · [Band ledger](gap-band-ledger-opus.md) · [Direction](gap-purity-direction-fable2.md)
+
+RESULT: $\beta_{\rm weak}=(39218420121600000000000/1888167222043)^2$ on the fixed $1024\to2048$ pair. The neutral log-purity gain exceeds 100 for every $\beta$ at or above this edge. On the original $4096\to8192$ pair the edge is $(2025693\,2^{48}/1634450)^2$. Equations (26)–(28) give the readouts and margins. The cutoff-uniform ledger edge has no proved shift.

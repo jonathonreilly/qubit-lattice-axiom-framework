@@ -70,3 +70,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T19:37:46Z band split (row 1867, Fable direction):** band A (edge to about 0.94-1.01, the CA-FAIL limit of worst-case planar criteria) is open to the present strong-edge family (row 1889). Band B (about 0.94 to 2.2) needs a non-coexistence statement; best candidate is (VIR-band) for Theorem TR of row 708, which would move the strong edge to 2.2 in one step (row 1888).
 
 **2026-11-29T21:07:06Z strong edge (Carbon row 1885, check 1894 HOLDS WITH CORRECTIONS):** wide scope 0.480 (periods >= 10, either twist), height 0.5041. Corrected certificates in carbon5/check-opus/. The planar-family limit (CA-FAIL) is 0.94-1.01.
+
+**2026-11-29T22:35:15Z owner refocus:** strong-edge work stops (local methods cap near 1.0); effort goes to the middle (about 1 to 10^4) and the weak-side kill tests (rows 1901, 1902). Evidence grade of the twin test: the U(1) failure at large beta is a theorem (Guth; Frohlich-Spencer; UNVERIFIED here); the 5D, mixed-action and SU(N>=5) first-order transitions are numerical. Reading row 1904 first.

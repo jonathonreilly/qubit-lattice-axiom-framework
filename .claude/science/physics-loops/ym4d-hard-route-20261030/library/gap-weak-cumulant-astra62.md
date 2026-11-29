@@ -25,7 +25,7 @@ Its response theorem gives $|\alpha_K-1|\le c x^{-1/2}$, with $c=6C_*/[(3/4)\,\m
 
 ## What the two-point results supply
 
-**CITED.** Outline F2 calls for “extraction of the leading two-point term.” Its Proposition 7.3 uses a witness level with further levels available above it. CA-II 71279–71383 assumes the three parts of Gaussian extraction, the source lemma and the large-field bounds. It gives a relative error of at most $1/4$ under its depth and coupling conditions. The text identifies an incomplete step in part (b) of Gaussian extraction. CA-III 74320–74383 assumes run prolongation and the two-point law at a strong reference. Its physical distance satisfies $d\le1/40$. Neither result gives the error $Cx^{-1/100}$ on these terminal tents. The outline does prove the coefficient $9/\pi^4$ for the full free curvature. I use that coefficient below. [Outline F2](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:4289) · [Free coefficient](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:2019) · [Witness](/Users/jonreilly/ym4d-lead/sa/theorem_0_complete_account_raw_II.tex:71279) · [Prolongation](/Users/jonreilly/ym4d-lead/sa/theorem_0_complete_account_raw_III.tex:74320)
+**CITED.** Outline F2 calls for “extraction of the leading two-point term.” Its Proposition 7.3 uses a witness level with further levels available above it. CA-II 71279–71383 assumes the three parts of Gaussian extraction, the source lemma and the large-field bounds. It gives a relative error of at most $1/4$ under its depth and coupling conditions. The text identifies an incomplete step in part (b) of Gaussian extraction. CA-III 74320–74383 assumes run prolongation and the two-point law at a strong reference. Its physical distance satisfies $d\le1/40$. Neither result gives the error $Cx^{-1/100}$ on these terminal tents. The outline does prove the coefficient $9/\pi^4$ for the full free curvature. I use that coefficient below. [Outline F2](~/ym4d-lead/sa/YM4_sketch_500.tex:4289) · [Free coefficient](~/ym4d-lead/sa/YM4_sketch_500.tex:2019) · [Witness](~/ym4d-lead/sa/theorem_0_complete_account_raw_II.tex:71279) · [Prolongation](~/ym4d-lead/sa/theorem_0_complete_account_raw_III.tex:74320)
 
 ## The size of the signal on the prescribed tents
 
@@ -100,7 +100,7 @@ F_h&:=\tfrac32\sum_{p,q} f(p)g(q)P_{\rm ex}(p,q)^2,\\
 \end{split}
 \tag{4}
 $$
-Here $g(q)$ denotes the second tent. Each pair of integration cells has volume $h^8$, which cancels the two factors $h^{-4}$. The squared Frobenius norm of the continuum matrix is $6/(\pi^4|z|^8)$. This identifies the integral in (4) with $M$. CA-II proves the Wick identity for the full free field at 69682–69733. Formula (4) supplies the size at finite spacing and at the actual separation. [CA-II, Gaussian identity](/Users/jonreilly/ym4d-lead/sa/theorem_0_complete_account_raw_II.tex:69682)
+Here $g(q)$ denotes the second tent. Each pair of integration cells has volume $h^8$, which cancels the two factors $h^{-4}$. The squared Frobenius norm of the continuum matrix is $6/(\pi^4|z|^8)$. This identifies the integral in (4) with $M$. CA-II proves the Wick identity for the full free field at 69682–69733. Formula (4) supplies the size at finite spacing and at the actual separation. [CA-II, Gaussian identity](~/ym4d-lead/sa/theorem_0_complete_account_raw_II.tex:69682)
 
 ## The interacting term
 
@@ -116,11 +116,11 @@ x^2 S=\tfrac14\sum_{p,q}f(p)g(q)
         \sum_{i,j=1}^3 \kappa(Y_p^i,Y_p^i,Y_q^j,Y_q^j).
 \tag{5}
 $$
-In particular, Wick contraction of the *untransported* two-point Wilson tensor gives zero on this pair. If the Wilson pair has the leading term $\alpha_K^2 M$, formula (5) places that term in the summed fourth cumulant in these coordinates. In a common colour frame, obtained by parallel transport along a specified path, cross pairings can contribute. One must then estimate the transported law. Formula (5) tests the method on the actual Wilson measure. It gives no sign or upper bound for the fourth cumulant. [Wilson action and sourced observable](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:248)
+In particular, Wick contraction of the *untransported* two-point Wilson tensor gives zero on this pair. If the Wilson pair has the leading term $\alpha_K^2 M$, formula (5) places that term in the summed fourth cumulant in these coordinates. In a common colour frame, obtained by parallel transport along a specified path, cross pairings can contribute. One must then estimate the transported law. Formula (5) tests the method on the actual Wilson measure. It gives no sign or upper bound for the fourth cumulant. [Wilson action and sourced observable](~/ym4d-lead/sa/YM4_sketch_500.tex:248)
 
-**CITED.** The outline's GCB49 expands the nonlinear Wilson readout under the cut Gaussian law in a flat chart. The change of measure is a separate step. The clean-box comparison uses a pointwise bracket bound for the history sum and conditions on the exterior. Its old-activity term has only logarithmic decay in the displayed estimate. Even a bound by $(\log x)^{-m}$ for fixed $m>0$ does not give $O(x^{-1/100})$, since $x^{1/100}/(\log x)^m\to\infty$. The extraction also uses extra levels above the witness. At the terminal level there are none in the given prefix. [Flat-chart law](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:28089) · [Clean histories](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:26247) · [Old-activity term](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:26656)
+**CITED.** The outline's GCB49 expands the nonlinear Wilson readout under the cut Gaussian law in a flat chart. The change of measure is a separate step. The clean-box comparison uses a pointwise bracket bound for the history sum and conditions on the exterior. Its old-activity term has only logarithmic decay in the displayed estimate. Even a bound by $(\log x)^{-m}$ for fixed $m>0$ does not give $O(x^{-1/100})$, since $x^{1/100}/(\log x)^m\to\infty$. The extraction also uses extra levels above the witness. At the terminal level there are none in the given prefix. [Flat-chart law](~/ym4d-lead/sa/YM4_sketch_500.tex:28089) · [Clean histories](~/ym4d-lead/sa/YM4_sketch_500.tex:26247) · [Old-activity term](~/ym4d-lead/sa/YM4_sketch_500.tex:26656)
 
-There is also a loss from the size of these particular tests. The outline needs $p_0^2\hat{\mathsf d}^{\,8}(\log x)^{3\mathfrak p_0-q}\to0$ to control a mixed error. With $\hat{\mathsf d}=n$ in terminal units, its factor $n^8=P^{8/95}\ge x^{8/95}$ outgrows every fixed power of $\log x$. For any fixed $q$, this majorant misses the terminal estimate as $x$ tends to infinity. [Source error at the witness](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:26131)
+There is also a loss from the size of these particular tests. The outline needs $p_0^2\hat{\mathsf d}^{\,8}(\log x)^{3\mathfrak p_0-q}\to0$ to control a mixed error. With $\hat{\mathsf d}=n$ in terminal units, its factor $n^8=P^{8/95}\ge x^{8/95}$ outgrows every fixed power of $\log x$. For any fixed $q$, this majorant misses the terminal estimate as $x$ tends to infinity. [Source error at the witness](~/ym4d-lead/sa/YM4_sketch_500.tex:26131)
 
 **PROVED on the Wilson measure, for a bounded number of steps.** The error from replacing the plaquette action by $b_p=|v_p|^2/2$ can be priced separately. Write $\beta=x_0$. The one-plaquette transfer estimate of row 1149 gives $\mathbb E e^{\beta a_p/2}\le z_{\beta/2}/z_\beta$ on the periodic torus. The check covers any period. The Haar density of $t=1-\operatorname{Re}\operatorname{tr}(U)/2$ is $(2/\pi)\sqrt{t(2-t)}$ on $[0,2]$. In the integral for $z_{\beta/2}$ substitute $t=2u$. The ratio of the transformed density to the original on $[0,1]$ is at most $2\sqrt2$. Hence $\mathbb E a_p^j\le3j!(2/\beta)^j$. [One-link ordering, (16)](gap-solve4-astra62.md#L216-L222) · [Periodic trace check](gap-solve6-check-opus.md#L42-L48)
 
@@ -155,7 +155,7 @@ $$
  S=Z^{-1}\operatorname{Tr}(Q\mathcal T^u Q\mathcal T^v)
   =Z^{-1}\|\mathcal T^{u/2}Q\mathcal T^{v/2}\|_{\rm HS}^2 .
 $$
-This is the reflected-bump identity in the account and its local port. For strictness the account uses a separate two-point theorem. Here a diagonal matrix element will give a finite lower bound. [Reflected observable](port/p9-witness.md#L483-L491) · [Use of the two-point theorem](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:26204) · [Periodic Wilson trace](gap-solve6-check-opus.md#L42-L48)
+This is the reflected-bump identity in the account and its local port. For strictness the account uses a separate two-point theorem. Here a diagonal matrix element will give a finite lower bound. [Reflected observable](port/p9-witness.md#L483-L491) · [Use of the two-point theorem](~/ym4d-lead/sa/YM4_sketch_500.tex:26204) · [Periodic Wilson trace](gap-solve6-check-opus.md#L42-L48)
 
 Write $\mathcal T=H\mathcal K H$, where $H=\exp[-(\beta/2)\sum_{p\text{ spatial}}a_p]$ and $\mathcal K$ is the product of the $E$ single-link convolutions with $e^{-\beta(1-\cos\theta)}$. The gauge projection acts as the identity on this space. There are $E$ spatial plaquettes, so $H\ge e^{-\beta E}$. On spin $l/2$, with $l$ a nonnegative integer, the single-link eigenvalue is
 $$
@@ -223,7 +223,7 @@ The distances in (9) and the algebra in (10) do not by themselves supply the pre
 $$
 L^j/4 < P^{1/1710}(1+j)^{1/90} < 4\,2^{j/90}.
 $$
-But $L\ge2^{40}$ and $40j-2>2+j/90$ for $j\ge1$. At $j=0$ the support gap is less than $2^{31}$ and the lower window exceeds $2^{80}$. This test also rules out a mere change in the declared scale of the two whole tents within the outline's shape class. It leaves direct estimates for the measured pair open. [Shape conditions](/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex:26002)
+But $L\ge2^{40}$ and $40j-2>2+j/90$ for $j\ge1$. At $j=0$ the support gap is less than $2^{31}$ and the lower window exceeds $2^{80}$. This test also rules out a mere change in the declared scale of the two whole tents within the outline's shape class. It leaves direct estimates for the measured pair open. [Shape conditions](~/ym4d-lead/sa/YM4_sketch_500.tex:26002)
 
 ## Ladder update
 

@@ -42,3 +42,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T15:22:54Z STRONG EDGE now 88/201 = 0.43781 (checked):** row 1843 (Astra, hand), check 1853 HOLDS (method's edge to about 1e-5; untwisted; rests on CITED rows 836/841 lemmas). Proved band now (0.43781, y_F), y_F > 2^2800. Certified-and-Lean-checked edge: 0.41700 (row 1852). No Lean or in-repo compute for 88/201 yet.
 
 **2026-11-29T16:31:32Z weak side (rows 1841, 1846, 1850, 1855):** no repeatable weak step; one-cell pins cannot fix the transverse Hessian of the full effective action (row 1855). Tool-design row 1860 (explicit-constant RG step).
+
+**2026-11-29T16:31:57Z weak side, the three missing estimates (row 1859):** (E1) background-uniform fluctuation bound, (E2) large-field bound after the first step, (E3) remainder constant of the one-loop step; floor y_a = C/(b log L), guessed 1e4 to 1e6 in beta. The cell-averaged block carries the purity readout with zero loss (Lemma A).

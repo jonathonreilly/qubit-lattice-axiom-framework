@@ -225,22 +225,23 @@ def opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x):
                 break
     return F, best_val
 
-test_c2_params()
-for m in [2, 3, 4]:
-    Q_set, O_set, B_list, Ev_list, adj_nbrs, adj_Ev, orbits = build_square_block(m)
-    print(f"\n=== Q_{m}x{m}: |B|={len(B_list)}, |Ev|={len(Ev_list)}, #orbits={len(orbits)} ===")
-    for beta in [0.404, 0.417, 0.418, 0.420, 0.421, 0.422, 0.423]:
-        x = beta / 4.0
-        tot = 0.0
-        multi_comp_used = 0
-        for j, mult in orbits:
-            b_vec = [x * adj_Ev[c][j] for c in range(len(B_list))]
-            F, val = opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x)
-            outer_cnt = sum(1 for idx in F if (B_list[idx][0] in O_set or B_list[idx][1] in O_set))
-            if outer_cnt > 1:
-                multi_comp_used += 1
-            tot += mult * val
-        alpha = tot / len(B_list)
-        print(f"  beta={beta:.3f}: alpha={alpha:.6f} (multi-root forests used on {multi_comp_used}/{len(orbits)} orbits)")
-        if alpha > 1.005:
-            break
+if __name__ == "__main__":
+    test_c2_params()
+    for m in [2, 3, 4]:
+        Q_set, O_set, B_list, Ev_list, adj_nbrs, adj_Ev, orbits = build_square_block(m)
+        print(f"\n=== Q_{m}x{m}: |B|={len(B_list)}, |Ev|={len(Ev_list)}, #orbits={len(orbits)} ===")
+        for beta in [0.404, 0.417, 0.418, 0.420, 0.421, 0.422, 0.423]:
+            x = beta / 4.0
+            tot = 0.0
+            multi_comp_used = 0
+            for j, mult in orbits:
+                b_vec = [x * adj_Ev[c][j] for c in range(len(B_list))]
+                F, val = opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x)
+                outer_cnt = sum(1 for idx in F if (B_list[idx][0] in O_set or B_list[idx][1] in O_set))
+                if outer_cnt > 1:
+                    multi_comp_used += 1
+                tot += mult * val
+            alpha = tot / len(B_list)
+            print(f"  beta={beta:.3f}: alpha={alpha:.6f} (multi-root forests used on {multi_comp_used}/{len(orbits)} orbits)")
+            if alpha > 1.005:
+                break

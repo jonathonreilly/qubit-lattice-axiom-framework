@@ -52,3 +52,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T16:49:21Z strong edge (row 1854, analysis unchecked):** integer-certificate edge about 0.5021 and hand edge 0.50018, Lean-checked with no axioms after a one-word keyword rename (receipt lean/strongedge/RECEIPT-BigBlockEdge.md); method ceiling about 0.52. Check row 1865.
 
 **2026-11-29T17:10:59Z STRONG EDGE now 0.50212 (checked):** row 1854, check 1865 HOLDS (Lean certificate no axioms; hand edge 0.50018); on tori with two periods >= 2^72 + 2; near-vacuous constants (clustering rate about 4e-34); untwisted; method ceiling about 0.52. Proved band (0.50212, y_F), y_F > 2^2800.
+
+**2026-11-29T17:21:42Z strong side, method limit (rows 1854, 1858):** local block criteria appear to top out near 0.5-0.55 (ceiling 0.52 for row 1854's pin rule; Lemma FLOOR of row 1858). Direction row 1867: a tool for beta 0.5 to 2.2.

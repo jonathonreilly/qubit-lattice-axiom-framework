@@ -366,37 +366,55 @@ def atan_inv_bounds(m, terms=35):
     return s, hi
 
 
+def round_outward(lo, hi, bits=64):
+    """Outward rational rounding to denominator 2^bits: preserves lo_new <= lo <= hi <= hi_new."""
+    scale = 1 << bits
+    lo_num = (lo.numerator * scale) // lo.denominator
+    hi_num = -((-hi.numerator * scale) // hi.denominator)
+    lo_r = Fraction(lo_num, scale)
+    hi_r = Fraction(hi_num, scale)
+    assert lo_r <= lo and hi <= hi_r
+    return lo_r, hi_r
+
+
 def pi_bounds():
-    """Machin's formula pi = 16 arctan(1/5) - 4 arctan(1/239) in exact Fractions."""
-    a5_lo, a5_hi = atan_inv_bounds(5, 30)
-    a239_lo, a239_hi = atan_inv_bounds(239, 12)
-    return 16 * a5_lo - 4 * a239_hi, 16 * a5_hi - 4 * a239_lo
+    """Machin's formula pi = 16 arctan(1/5) - 4 arctan(1/239) in exact Fractions, outward-rounded to 2^-80."""
+    a5_lo, a5_hi = atan_inv_bounds(5, 22)
+    a239_lo, a239_hi = atan_inv_bounds(239, 10)
+    return round_outward(16 * a5_lo - 4 * a239_hi, 16 * a5_hi - 4 * a239_lo, 80)
 
 
-def exp_neg_bounds(x_lo, x_hi, n_terms=60):
-    """Rigorous bounds on exp(-x) for 0 <= x_lo <= x <= x_hi via exp(x) Taylor series."""
+def exp_neg_bounds(x_lo, x_hi, n_terms=45):
+    """Rigorous bounds on exp(-x) for 0 <= x_lo <= x <= x_hi via Halving + Taylor series."""
     assert x_lo >= 0
-    # exp(x) on [0, x_hi]: sum_{k=0}^N x^k/k! + remainder <= x^{N+1}/((N+1)! (1 - x/(N+2)))
-    def exp_pos_lo(x):
+    # Halve x k times so x / 2^k <= 1, then square k times with outward rounding to 2^-72!
+    k = 0
+    while (x_hi >> k) if isinstance(x_hi, int) else (x_hi / (1 << k) > 1):
+        k += 1
+
+    def exp_pos_small_lo(y):
         s = Fraction(1)
         p = Fraction(1)
-        for k in range(1, n_terms + 1):
-            p = p * x / k
+        for m in range(1, 26):
+            p = p * y / m
             s += p
         return s
 
-    def exp_pos_hi(x):
+    def exp_pos_small_hi(y):
         s = Fraction(1)
         p = Fraction(1)
-        for k in range(1, n_terms + 1):
-            p = p * x / k
+        for m in range(1, 26):
+            p = p * y / m
             s += p
-        assert x < n_terms + 2
-        rem = (p * x / (n_terms + 1)) / (1 - x / (n_terms + 2))
+        rem = (p * y / 26) / (1 - y / 27)
         return s + rem
 
-    # exp(-x) = 1 / exp(x)
-    return Fraction(1) / exp_pos_hi(x_hi), Fraction(1) / exp_pos_lo(x_lo)
+    ylo = x_lo / (1 << k)
+    yhi = x_hi / (1 << k)
+    elo, ehi = round_outward(Fraction(1) / exp_pos_small_hi(yhi), Fraction(1) / exp_pos_small_lo(ylo), 76)
+    for _ in range(k):
+        elo, ehi = round_outward(elo * elo, ehi * ehi, 76)
+    return elo, ehi
 
 
 def isqrt_bounds(q, bits=60):

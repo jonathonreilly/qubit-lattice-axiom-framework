@@ -13,7 +13,7 @@ Opened 2026-11-29T01:31:31Z (date -u) by the lead after two independent directio
 | SW-b | Lemma REG: two wells of one exterior cannot both be regular (empty at order-one coupling; a weak-coupling lemma) | PROVED, unchecked | 1794 | check 1800 |
 | SW-c | Weight of centre-frustrated classes, exterior integrated: fine plaquette <= exp(-2 beta (1 - delta)) (row 1734); coarse <= D(a) cap(delta); payable in the 1/8 ACTIVITY form for delta_0 <= 0.48 on beta in [2, 8]; NOT payable as an ABSOLUTE charge at beta <= 8. Open: thin-sheet cluster sum at beta <= 8; persistence radius | partly done | 1794 | check 1800 |
 | SW-d | (ORD-S): mean plaquette with one orientation lowered to b in [beta - tau_0, beta] is >= mu_0 > 1/8, beta in [2, 8]; then the staple-cancellation class is rare (CB-S) | OPEN; four attacks failed; second target of Neon row 1787 | 1794, 1787 | |
-| SW-e | Necessity: every second well needs a centre-frustrated ring or small boundary staples | OPEN | | |
+| SW-e | Necessity: every second well needs a centre-frustrated ring or small boundary staples | queued (Astra, laptop) | 1804 | |
 | S1-note | Row 1794 (unchecked): C_x = 1 weighs at most ((5/8)^4/pi^2)^8 at beta = 0, so the detectable-response clause of (4) cannot come from C_x = 1; S1's content is C_x = 0 (ARGUED); S1's absolute payment cannot pay frustrated classes at beta <= 8 | | 1794 | check 1800 |
 | S4 | The remaining terms of (5) of row 1779: D_ref <= 3h/4 by a common-rule estimate and R_>=2 <= h/8 | open; partial (row 1784): given A(2v) <= h/8 the same-site part is below h/16 | 1779, 1784 | after S1 |
 

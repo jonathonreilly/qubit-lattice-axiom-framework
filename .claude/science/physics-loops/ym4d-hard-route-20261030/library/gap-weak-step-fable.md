@@ -72,3 +72,45 @@ Sites read so far (first batch, written 13:31Z by date -u). "Need" is the weakes
 | `HullStatesAreGroundsProof.lean` 374-388 | 16 <= r / 2^11 | r >= 2^15 |
 
 So far no site needs r >= c L with c > 1/2. The needs are of two kinds: an absolute literal (r >= 2^23 at most) and "L at most about 2 r".
+
+### Checkpoint (13:35Z, date -u): what the first batch changes
+
+1. **The admission field is not what the proofs need.** At the sites read, (R40) serves facts like L <= 6 r, 3 L + 4 <= 6 r, 4 L <= 10 r + 2^17, r >= 2^17, r >= 2^23. No site read so far needs r >= c L with c > 1/2.
+2. **Other hypotheses carry the real range-against-side needs.** A grep for structure fields of the form "c * side <= range" in the step folder finds, besides (R40): `side_le_range : 64 L <= r` (three structures: `AllowedStatesReadTheirBoxProof.lean` 831, `ConfigurationsOfTheGasAreSettingsProof.lean` 129, `NearAFreeBond.lean` 25), `far : 64 L <= r` (`EvaluationsOfAFamily.lean` 98), `IsLargeRange.range_large : 64 L + 2^16 <= r` (`GeometryOfFreeBonds.lean` 23), `KeptPartData.range_ge : 8 L <= r` (`GeometryOfAKeptPart.lean` 46), `zone_le : L (D + 8) <= r` (`EnergyNearAClassProof.lean` 692), `Hypotheses.range_large : 2^20 (L + n_0 + 1) <= r` (`DensitiesAlongMoves.lean` 36), and the lemma hypothesis `L 2^14 + 2^11 (m_1 + 2^5) + 2^20 <= r` (`EnergyNearAClassProof.lean` 4371). Row 1464 matched only the literal 2^40 and did not list these.
+3. **A consumed clause already excludes x <= 2^2800 at every side.** Row 1470 (author only) derived x > 2^3457 from the floor field `chain_tail` and the rate margins. A grep of every projection of a `FloorConditions` field shows that `chain_tail` is consumed once, at `DensitiesOfTheImageProof.lean` 492 (`tail_bound := fl.chain_tail`), in the density proof of the step. So this bound is on the step's own chain, and it does not depend on the admission field or on the side. I re-derive it exactly in Step 3.
+
+So the plan changes. Step 2 finishes the (R40) census. Step 3 treats the consumed floor clauses, because they, not admission, decide whether a step of the release's form exists at R(x) <= 2^28.
+
+## Step 2. Which floor clauses the release's proofs read (census, written 13:38Z by date -u)
+
+`FloorConditions (C c x)` has sixteen fields (`ParametersOfARenormalizationStep.lean` 127-154, read in full). Every proof gets it from `EventuallyFloorConditions` as `obtain ⟨y, hy⟩ := hFl T hT C c ..`, and then reads single fields by name.
+
+**Method.** (i) grep of every `.field` projection for the fourteen field names that are unique to this structure, over all files `YangMills/Construction/*/*.lean` (the only nested folder, `GrowingTori/LimitsAlongGrowingVolumes`, and `YangMills/ContinuumLimit` are checked in Step 2b). (ii) In the 67 files that name `FloorConditions` or one of its fields, a script listed every `obtain`, `rcases`, `cases`, `match` and `have ⟨` whose right side names a floor hypothesis: all 79 hits destructure the existential `⟨y, hy⟩` or another object. None destructures the sixteen-field structure. One numbered projection `hF.2.2` (`DensitiesOfTheImageProof.lean` 183) is checked in Step 2b.
+
+**Result (PROVED by this census, subject to Step 2b).** Number of projection sites per field:
+
+| Field | Sites | Where |
+|---|---|---|
+| `sqrt_bounds` | **0** | never read |
+| `radius_ge` | **0** | never read (the 24 hits of `.radius_ge` are on another structure, `t` and `tl` in `ColdChainAtEveryLevel`) |
+| `rate_tail`, `square_tail`, `root_tail` | **0** | never read |
+| `weight_tail` | **0** | never read |
+| `chain_tail` | 1 | `DensitiesOfTheImageProof.lean` 492 |
+| `drift_le` | 1 | `ConvexityOfASettingProof.lean` 278 |
+| `error_sum` | 1 | `TheImageHasItsNumberProof.lean` 199 |
+| `cold_tail` | 2 | `ColdSettingIsColdProof.lean` 245, `HullStatesAreGroundsProof.lean` 1058 |
+| `log_powers` | 4 | `ParametersAgreeWithTheSumProof.lean` 47, 56; `SettingWithAClassProofForm.lean` 656, 658 |
+| `gas_powers` | 6 | `GasDensitiesForgetProof.lean` 98, `TheHotHalfProof.lean` 1044, four in `ResponseInTheExpansion` |
+| `stretched_tail` | 8 | seven in the step folder, one in `ResponseInTheExpansion`; all read the first half `.1` |
+| `stable_nearby` | about 30 | all read the second half `.2` (the first half 200 B <= x is discarded with `_` at each `obtain`) |
+| `range_ge`, `coupling_le` | name collisions | read in Step 2b |
+
+**Consequence for the ledger (ARGUED from the table).** Three lower bounds on file come from fields that no proof reads:
+
+- row 1464's x > (2^51 L)^100 (2^9100 at L = 2^40) is `radius_ge`;
+- row 1754's x > 2^1279085 is `weight_tail` with `sqrt_bounds`;
+- row 1470's item 3 (x > 16 B^2) is `sqrt_bounds`.
+
+They are true of the release's witness, because the release takes one witness for all sixteen fields. They are not needed by any proof. A witness for the ten fields that are read supports every proof of the release unchanged, apart from the proof of `EventuallyFloorConditions` itself, which gets shorter. Row 1842 proved this at the outer return only (its H). This census gives it at every call.
+
+The bound of row 1470 that survives is the one from `chain_tail` (x > 2^3457 at every side). It is read. Step 3 re-derives it.

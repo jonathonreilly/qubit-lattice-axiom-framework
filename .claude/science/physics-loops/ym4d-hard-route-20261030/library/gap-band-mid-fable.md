@@ -59,7 +59,7 @@ Proposition CA-FAIL (row 1072, `gap-bridge-exercise-opus.md` L337; checks 1074, 
 So the band has two parts.
 
 - **Band A: 0.502 < beta < about 0.94 (proved bound 1.0109).** Criteria with a supremum over exteriors of thin blocks are not refuted. The strong-edge rows of today (836 to 1854) are of this kind. They can move only inside band A.
-- **Band B: about 0.94 < beta < 2.2.** Every criterion that takes a supremum over the exterior of an arbitrary finite set is false. A tool for band B is of another kind.
+- **Band B: about 0.94 < beta < 2.2.** Every criterion that takes a supremum over the exterior of an arbitrary finite set is false there: proved above 1.0109, believed between about 0.94 and 1.0109. A tool for band B is of another kind.
 
 Remark FAT (ARGUED, mine; I found no line on file that states it). The proof of CA-FAIL uses a thin set (one layer of temporal links) whose exterior pins both adjacent slices. It does not refute strong mixing restricted to fat cubes (Martinelli-Olivieri regular volumes) with pinned exteriors. Reason: at the face of a fat cube the free normal links Phi(x), Phi(x + e_i) meet in a plaquette with one pinned link and one FREE interior link U_i(x + e_n). A gauge change at the interior sites sets Phi = 1 and leaves a field term (beta/2) tr U_i on the first tangential layer. No two normal links are coupled directly, so no 3D O(4) model appears. Whether restricted strong mixing on cubes holds on band B is open, and Theorem WELL (row 1753) shows that pinned cubes have second wells at large beta. This remark does not give a tool: the certificate for a fat cube is an integral over all its links with a supremum over the exterior, and no evaluator on file computes it (section 3, family F1).
 

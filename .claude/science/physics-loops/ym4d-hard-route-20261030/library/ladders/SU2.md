@@ -48,3 +48,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T16:37:24Z:** the 88/201 strong edge's numerical core is Lean-checked (row 1857, receipt lean/strongedge/RECEIPT-StripEdge438.md). Weak estimates under attack: E1 (row 1862), E2 (row 1863), E3 (row 1861).
 
 **2026-11-29T16:41:14Z E3 (row 1861):** false as stated for the exactly carried readout; the repaired form is block-free and equals the open uniform STEP-1. The weak side reduces again to uniform STEP-1 (box coupling) on the trajectory.
+
+**2026-11-29T16:49:21Z strong edge (row 1854, analysis unchecked):** integer-certificate edge about 0.5021 and hand edge 0.50018, Lean-checked with no axioms after a one-word keyword rename (receipt lean/strongedge/RECEIPT-BigBlockEdge.md); method ceiling about 0.52. Check row 1865.

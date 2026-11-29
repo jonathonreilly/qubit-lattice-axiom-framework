@@ -140,9 +140,9 @@ def rootSlope (d : Data) (i : Nat) : Nat :=
       (farRoot d) (plusRung (farFront d) d.rung.far) i
 
 /-- Upper and lower tests use the same integer operators. -/
-def compareRows (n : Nat) (upper omit : Bool) (slopeSide valueSide : Nat) : Bool :=
-  if upper then eachLE n omit slopeSide valueSide
-  else eachLE n omit valueSide slopeSide
+def compareRows (n : Nat) (upper skipFirst : Bool) (slopeSide valueSide : Nat) : Bool :=
+  if upper then eachLE n skipFirst slopeSide valueSide
+  else eachLE n skipFirst valueSide slopeSide
 
 def frontOK (d : Data) (up : Bool) (p q i : Nat) : Bool :=
   compareRows (short d) up false (p * frontSlope d i)

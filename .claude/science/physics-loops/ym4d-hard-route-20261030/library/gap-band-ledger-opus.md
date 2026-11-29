@@ -205,3 +205,7 @@ RESULT: In y = bare Wilson beta (card units, beta(1 - tr U_p/2)), the proved ban
 ## Update 2026-11-29T14:25:59Z (lead)
 
 Strong endpoint moved from (sqrt 37 - 5)/3 = 0.36092 to **2/5 = 0.400** (Carbon row 1845, `library/gap-crux-carbon.md` Step 5; check row 1848 `library/gap-crux-carbon-check-opus.md` HOLDS; Lean certificate at 101/250 passes, `carbon/RECEIPT-SquareBlockStrongEdge.md`). Scope as in check 1848. Weak endpoint unchanged (rows 1842, 1847: the release's step form cannot go below 2^2881).
+
+## Update 2026-11-29T15:22:54Z (lead)
+
+Strong endpoint now **88/201 = 0.43781** (row 1843 `library/gap-strong-edge-astra62.md`; check 1853 `library/gap-strong-edge-astra62-check-opus.md` HOLDS; untwisted; hand proof resting on rows 836/841). Lean-checked certificates: 0.404 (2x2, row 1845) and 0.41700 (3x3, row 1852). Weak endpoint unchanged.

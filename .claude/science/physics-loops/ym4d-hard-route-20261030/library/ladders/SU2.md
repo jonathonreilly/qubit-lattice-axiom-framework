@@ -38,3 +38,5 @@ Parked (not deleted): LD, PS, THM-T, large-N LANGEVIN. Kept: LOOPEQ (strong-coup
 **2026-11-29T15:00:04Z BG-SD-FLOW (rows 1835, 1845, 1851):** dead for the straight pin at every kernel strength (fails the U(1) twin); undecided only for a calibrated averaged block (decided by an SD + RP enclosure of Delta y of width < 0.064 in [0.032, y/2] at beta = 2, 4, 8 whose U(1) interval at beta = 4, 8 contains 0).
 
 **2026-11-29T15:17:48Z strong edge, certificates:** 2x2 at 0.404 Lean-checked (row 1845); 3x3 at 0.41700 Lean-checked (row 1852, no axioms for the certificate theorems); hand edge 88/201 = 0.4378 claimed by row 1843, under check 1853.
+
+**2026-11-29T15:22:54Z STRONG EDGE now 88/201 = 0.43781 (checked):** row 1843 (Astra, hand), check 1853 HOLDS (method's edge to about 1e-5; untwisted; rests on CITED rows 836/841 lemmas). Proved band now (0.43781, y_F), y_F > 2^2800. Certified-and-Lean-checked edge: 0.41700 (row 1852). No Lean or in-repo compute for 88/201 yet.

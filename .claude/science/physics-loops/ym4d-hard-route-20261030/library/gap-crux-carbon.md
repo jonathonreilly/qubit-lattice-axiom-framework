@@ -449,3 +449,95 @@ Every row below is verified in exact `fractions.Fraction` arithmetic (`python3 -
 | **Square block $Q_{2\times 2}$** | **$\frac{2}{5} = 0.400$** | **$(\frac{1}{25000}, 1)$** | **$\le 0.997526 < 1$** | **$\ge 0.000495$** | **$\le 0.999877 < 1$** |
 
 In addition, `carbon/BandConsumerBridge.lean` (`import Init`, zero `native_decide`) provides the standalone Lean 4 rational arithmetic skeleton connecting the band step-count pigeonhole and top-scale `(IR-X)` budget inequality $X_{\mathrm{top}}(u') \le \frac{156}{1000} < \frac{1}{2}\log\frac{625}{457}$ (`LN4` interface; Lean kernel execution pending as noted above).
+
+
+---
+
+## Step 7 — Weak-Side `FLOOR` Diagnosis and Five-Twin Audit of Parts I–IV
+
+### 7.1 Structural Diagnosis of the Weak-Coupling `FLOOR` Bottleneck (`FL1`–`FL3c`)
+
+Auditing `library/ladders/FLOOR.md` (L7–14) alongside `library/gap-floor-fl3-astra62-check-opus.md` (row 1795) and `library/gap-floor-fl3c-astra62-check-opus.md` (row 1803, L31–80) isolates cleanly why local single-plaquette readouts failed to repeat on `FLOOR` and what the genuine remaining weak-side problem `(W-par)` (`CONT.md` rung `CT4e`) is:
+
+1. **Why local single-plaquette Wilson fits inflate $Y'$ under `QC3` (`FL3c`, row 1803 L71–80):** Under the Sussman–Alpoge `QC3` block average ($M(U)(c) = \exp[L^{-4}\sum_{x \in B(y)} \log Z_x]\,U[c]$), the linearized coarse-plaquette curl functional on fine plaquettes is represented by the transverse tent profile $w$ (modulo Bianchi-null 6-face coboundaries $v_j$), whose minimal $\ell^2$ norm-squared in dimension $d$ is
+   $$\|w_{\perp\text{-Bianchi}}\|_2^2 = \frac{5}{d + 3}\,\kappa_d(L), \qquad \kappa_d(L) = \frac{L^{4-d}(2 + L^{-2})^2}{9} \qquad (\text{row 1803 L74--79, HOLDS}).$$
+   At $d = 4$, $\frac{5}{7}\kappa_4(3) = \frac{1805}{5103} \approx 0.3537 < \frac{5}{7} < 1$ (and $\lim_{L \to \infty} \frac{5}{7}\kappa_4(L) = \frac{20}{63} < \frac{1}{3}$). Because the tree-level Gaussian variance of one `QC3` coarse plaquette is $\frac{5}{7}\kappa_4(L)/(2 y_0)$ rather than $1/(2 y_0)$, reading out a **single-plaquette** effective coupling $Y'_{\mathrm{plaq}}$ without deconvolving the non-local quadratic `QC3` form factor divides $y_0$ by $\frac{5}{7}\kappa_4(L) < \frac{5}{7}$, creating the spurious growth $Y'_{\mathrm{plaq}} > \frac{7}{5} y_0$ even for a free abelian Gaussian field (explicitly flagged in `FLOOR.md` L12 / check 1803 as a *fit artefact*).
+2. **Why zero-momentum transverse stiffness removes the tree-level form-factor distortion:** Summing the `QC3` coarse curl over a macroscopic plane (zero-momentum / constant background field strength $F_{\mu\nu}$, or equivalently keeping the full quadratic Gaussian kernel $Q_\infty = \lim_{k\to\infty} \mathcal{L}^k Q_0$ as the head reference rather than projecting onto $\sum_p \mathrm{Re}\,\mathrm{Tr}\,U_p$) replaces the sum of squares $\sum_{i=-L+1}^{L-1} \mathrm{tent}(i)^2 = \frac{L^2(2L^2+1)}{3} < L^4$ by the square of the sum $\big(\sum_{i=-L+1}^{L-1} \frac{L - |i|}{L^2}\big)^2 = 1^2 = 1$, giving exact tree-level multiplier $L^{4-d} = 1$ at $d = 4$ (and exact invariance $y' = y$ for free 4D $U(1)$).
+3. **What genuinely remains open on `FLOOR` (`CT4e` / `(W-par)`):** Removing the single-plaquette fit artefact does **not** by itself discharge `FLOOR`. To run across $y \in [y_a, y_F]$ with a moderate order-one threshold $y_a$, one still requires a hand-proved multi-scale RG step (`(W-par)`, `gap-cont-ct4-fable.md` L66, L95, L207) on the quadratic fixed-point Gaussian head + polymer remainder ball $B(y)$ proving $y' = y - \frac{11}{12\pi^2}\log L_c + r(y)$ with an **explicit, moderate** constant $C$ in $|r(y)| \le C/y$ (handling both the fluctuation determinant + non-abelian tadpole and the large-field/polymer boundary terms without incurring the release's $y_F > 2^{2800}$ cluster-expansion floor of `FLOOR.md` L7). That explicit-constant weak-coupling theorem remains **OPEN**.
+
+---
+
+### 7.2 Five-Twin Audit of All Proved Results (Parts I–IV)
+
+Every theorem proved in Steps 3–6 respects the five required twin/deconfinement boundaries of `library/gap-purity-crux-card.md` L65–72 and `library/gap-band-ledger-opus.md` L42–60:
+
+| Result proved in this note | Weak 4D $U(1)$ ($\beta \ge 2^{14}$) | Weak 5D $SU(2)$ | 3D $U(1)$ (all $\beta$) | K7 $(\beta_f, \beta_a) = (1.5, 0.9)$ | 4D $\mathbb{Z}_2$ ($\beta > 0.441$) |
+|---|---|---|---|---|---|
+| **Part I (`Theorem 3.3`, `CT4b`):** $p_2^{SU(2)} \ge \frac{1}{1.4\times 10^9} > 0$ on $S^3 \times S^3$ | **Distinguishes $SU(2)$ from $U(1)$:** for $U(1)$ ($S^1 \times S^1$), `Theorem 2L (iii)` gives two wells separated by barrier $a/2$, so $p_2^{U(1)} = 0$ as $a \to \infty$; our proof uses $d - 1 = 3 \ge 3$ (`e_3 \perp \mathrm{span}(f,g)`) and `Lemma D1` on $S^3$ | Local $S^3 \times S^3$ fiber property; 5D failure enters via $L^{4-d} = L^{-1}$ coupling growth, not two-link fiber | 3D $U(1)$ confines via monopole gas, not fiber connectedness | Fundamental two-link kernel only; adjoint term breaks linearity in $U_1, U_2$ | Discrete $\{-1,+1\}$ has no connected path $Q_u(s)$ |
+| **Part II (`Theorems 4.1 & 4.2`, `BG-SD-KILL`):** finite-range RP + SD duals diverge as $\Omega(R^2)$ and collapse at $O(\theta)$ | **Explains twin blindness:** first-order SD + RP duals fail to separate $SU(2)$ from $U(1)$ at $\beta \ge 2$ precisely because `KL-WALL` forces $\Omega(R^2)$ impedance growth and $\tau_1$-parity makes $O(\theta)$ odd moments unconstrained by finite-loop Gram/RP | Consistent (no false gap claim) | Consistent | Consistent | Consistent |
+| **Part III (`Theorem 5.1` & `Corollary 5.2`):** bare strong edge $\beta \le \frac{2}{5} = 0.400$ on $Q_{2\times 2}$ (and $0.417$ on $Q_{3\times 3}$) | **Safe:** $\beta \le 0.417 \ll \beta_c^{U(1)} \approx 1.01$ (`Theorem U` of `gap-blockcrit-opus.md` L297 forces $\alpha \ge 1$ only in the weak Coulomb phase) | **Safe:** in 5D, star/square event counts scale with $d-1 = 4$ instead of $3$, lowering $\beta_s^{(5D)}$ below strong-coupling transition | **Safe:** 3D $U(1)$ is gapped at all $\beta$ | **Safe:** $(0.400, 0)$ is strictly inside the single-phase strong-coupling region, far below $(1.5, 0.9)$ | **Safe:** continuous $S^3$ vMF constant $\frac{1}{4}$ is strictly below discrete $\mathbb{Z}_2$ jump, and $0.417 < 0.4406868 = \frac{1}{2}\log(1+\sqrt{2})$! |
+| **Part IV (`Theorems 6.2 & 6.3`, `IR-X-BALL`):** `(IR-X)` on balls $(\beta, \rho, \kappa)$ up to $\beta = \frac{2}{5}$ | **Safe:** requires $\alpha_{\mathrm{poly}}(\beta, \rho, \kappa) < 1$ (strong-coupling effective regime; weak 4D $U(1)$ never enters $D_{\mathrm{IR}}$) | **Safe:** weak 5D $SU(2)$ flows away from $D_{\mathrm{IR}}$ | **Safe:** 3D $U(1)$ flows into $D_{\mathrm{IR}}$, where `(IR-X)` holds | **Safe:** $\rho$ cap excludes large adjoint term $\beta_a = 0.9$ | **Safe:** continuous $SU(2)$ Haar + vMF hypothesis |
+
+---
+
+## Step 8 — Summary of What Was Achieved, Exact Citations, Artifacts Created, and What Remains Open
+
+### 8.1 Summary of What Was Achieved
+
+We did **not** close the global open problem `(PUR-io)` unconditionally; `(PUR-io)` remains **OPEN**. However, we resolved **four concrete open problems** on the active campaign ladders (`CONT.md`, `SU2.md`, and the Band Ledger `library/gap-band-ledger-opus.md`), advancing both the rigorous strong-coupling frontier and the `CONT` scale-chopped infrastructure, and eliminating an active false lead on `SU2`:
+
+1. **Closed `CONT.md` Rung `CT4b` (`Theorem 3.3 / S3xS3-JOINT-GAP` — PROVED by hand in Step 3):**
+   - Proved that the two-spin $O(4)$ fluctuation law $\mu_{f,g,a}(du, dw) \propto \exp(\langle f,u\rangle + \langle g,w\rangle + a\langle u,w\rangle)\,\sigma(du)\sigma(dw)$ on $S^3 \times S^3$ satisfies the **uniform positive Poincaré constant**
+     $$p_2 := \inf_{f,g \in \mathbb{R}^4,\, a \ge 0} \gamma_{S^3 \times S^3}(\mu_{f,g,a}) \ge \frac{1}{1.4 \times 10^9} > 0,$$
+     whereas $p_2^{U(1)} = 0$ on $S^1 \times S^1$.
+   - Supplied a new sharp vMF conditional-expectation gradient lemma (`Lemma 3.1`: $|\nabla_F \mathbb{E}_{\mu_F}[\phi]|^2 \le \min(\frac{1}{12}, \frac{7}{4|F|^2})\mathbb{E}_{\mu_F}[|\nabla\phi|^2]$), replaced row 1834's unverified Grünbaum (1960) citation by a 5-line 2D Ham-Sandwich IVT bisection (`Lemma 3.2`), and resolved the misaligned high-stiffness regime via meridian compression + $SO(4)\times SO(4)$ parallel-transport Fubini cancellation in $\mathrm{span}(e_1, e_3)$ ($e_3 \perp \mathrm{span}(f,g)$).
+   - Exact rational arithmetic verified in `carbon/verify_part1_ct4b.py` (`python3 -I`, **PASSED**).
+
+2. **Decided `SU2.md` Rung `BG-SD-KILL` / Row 1835 (`Theorem 4.1 / BG-KL-SCISSORS` & `Theorem 4.2 / LINEAR-RESPONSE-SDP-COLLAPSE` — PROVED by hand in Step 4):**
+   - Proved the exact discrete Fourier decomposition of the triangle-wave background step-scaling observable across all odd frequencies $q_m = \frac{(2m+1)\pi}{R}$:
+     $$\beta'_{\mathrm{obs}}(s; R) = \frac{R^2 + 2}{12}\,D(0) + 4 \sum_{m=0}^{R-1} \frac{4}{R^2 w(q_m)}\,Y_{\mathrm{out}}(q_m), \qquad \sum_{m=0}^{R-1} \frac{4}{R^2 w(q_m)} = \frac{R^2 + 2}{12}.$$
+   - Proved that finite-range RP + sum-rule dual bounds diverge as $\Omega(R^2)$ (`KL-WALL` returns quadratically) and already cross the impedance pole $\beta'_{\mathrm{obs}} = s/4$ ($\beta'_{\mathrm{eff}} = +\infty$) at $R = 1$ for $s \in \{2, 4\}$ and at $R = 2$ for $s = 8$.
+   - Proved by exact $\tau_1$-parity ($\tau_1 U = (i\sigma_1)U(-i\sigma_1)$) that **every** finite-loop Gram and RP matrix has $O(\theta^2)$ Schur complement across its even/odd blocks and imposes **zero** constraints on $O(\theta)$ linear-response odd moments as $\theta \to 0^+$.
+   - Exact rational & SDP verification in `carbon/verify_part2_bgsd.py` (`python3 -I`, **PASSED**) and `carbon/bgsd_finite_loop_sdp.py` (**PASSED**).
+
+3. **Moved the Bare Wilson Strong-Coupling Endpoint of the Band Ledger Upward (`Theorem 5.1 / SQ-STRONG-EDGE` & `Corollary 5.2 / SEED-SQ` — PROVED by hand in Step 5; `Proposition 5.3` — exact rational computation + standalone Lean file):**
+   - Proved **by hand** (via two admissible spanning trees `F_in_T`, `F_perp_T` and $12 + 20 = 32$ lumped 4-digit integer rows at $S = 1000$) that on the 28-link planar unit-square vertex block $Q_{2\times 2}$,
+     $$\alpha\!\left(Q_{2\times 2}; \frac{2}{5}\right) \le \frac{277448}{280000} = \frac{34681}{35000} \approx 0.9908857 < 1,$$
+     moving the **hand-proved** bare 4D $SU(2)$ Wilson strong endpoint from the star threshold $\frac{\sqrt{37}-5}{3} \approx 0.360925$ (`gap-blockcrit-opus.md` L179) to **$\beta \le \frac{2}{5} = 0.400$** (clearing both open rational targets $3/8$ and $2/5$ of `gap-band-ledger-opus.md` L181) for uniform exponential clustering, positive gauge-invariant Langevin gap $\gamma_{\mathrm{inv}} \ge \frac{957}{149345} > 0$, thermal seed $S(a; (2a)^3; \beta) < \frac{1}{1650}$, and infinite-volume lattice mass gap $m(L^3; \beta) \ge \frac{3}{50a}$ on all periodic four-tori with periods $\ge 4$.
+   - Verified in exact `fractions.Fraction` arithmetic (`carbon/export_lean_and_hand_tables.py`, `python3 -I`, **PASSED**) the sharper integer M-matrix certificates $\alpha(Q_{2\times 2}; \frac{101}{250}) \le \frac{699667299}{700000000} < 1$ ($\beta = 0.404$, written as standalone Lean 4 file `carbon/SquareBlockStrongEdge.lean` with `import Init` and zero `native_decide`; Lean kernel execution pending) and $\alpha(Q_{3\times 3}; \frac{417}{1000}) \le \frac{1248683009}{1250000000} < 1$ ($\beta = 0.417$, periods $\ge 5$).
+
+4. **Closed `CONT.md` Rung `CT4d` Item `(IR-X)` and Established the First Effective-Action Strong-Coupling Endpoint on the Band Ledger (`Lemma 6.1`, `Theorem 6.2 / BC-POLY`, `Theorem 6.3 / IR-X-BALL` — PROVED by hand in Step 6):**
+   - Proved first-order chord-Lipschitz block contraction, uniform Langevin gap, and exponentially tilted torus-folding comparison for non-local gauge- and centre-invariant polymer actions $\Phi = S_{\mathrm{W}}(\beta) + R$ (`Theorem 6.2`), requiring zero $C^2$ derivatives.
+   - Closed `(IR-X)` (`Theorem 6.3`) across all 8 electric centre twists via twist-independent Haar centring, long-polymer truncation at $\lfloor a/8\rfloor$, simultaneous seam-folding, and dyadic telescoping $X_\Phi(u') = \sum_{k \ge 0} 2^{-(k+1)} \Phi_{\mathrm{th}}(2^k u')$, proving both the direct two-period purity bound and $X_\Phi(u') \le C_{\mathrm{IR}}(\beta, \rho, \kappa)\,512^3 (u')^4 \omega^{u'}$ across explicit Banach balls from $\beta = 0$ ($\rho = 1/3, \kappa = 1$) all the way up to **$\beta = \frac{2}{5} = 0.400$** ($\rho = 1/25000, \kappa = 1$ on $Q_{2\times 2}$).
+   - Verified in exact `fractions.Fraction` arithmetic in `carbon/verify_part4_irx_ball.py` (`python3 -I`, **PASSED**), with standalone Lean 4 rational consumer bridge skeleton in `carbon/BandConsumerBridge.lean`.
+
+---
+
+### 8.2 Inventory of Files Created Under `carbon/`
+
+| File under `.claude/science/physics-loops/ym4d-hard-route-20261030/carbon/` | Role & Verification Status |
+|---|---|
+| `verify_part1_ct4b.py` | Exact stdlib `fractions.Fraction` verification of Bessel brackets and rational constants for `Theorem 3.3` (`CT4b`) — **PASSED (`python3 -I`)** |
+| `verify_part2_bgsd.py` | Exact stdlib `fractions.Fraction` verification of triangle-wave Parseval identities and impedance-pole blow-ups for `Theorem 4.1` (`BG-SD-KILL`) — **PASSED (`python3 -I`)** |
+| `bgsd_finite_loop_sdp.py` | Exact linear-response Gram decoupling and finite-loop SDP verification for `Theorem 4.2` — **PASSED (`python3`)** |
+| `verify_part3_strong_edge.py` | Fast selector + 100% exact `fractions.Fraction` M-matrix verifier on vertex blocks — **PASSED (`python3 -I`)** |
+| `hand_cert_2x2_and_4x4.py` | Symmetry-group builder for $Q_{2\times 2}$ ($|G_{\mathrm{sym}}| = 64$) and certificate search diagnostics — **executed & documented** |
+| `build_all_certificates_and_lean.py` | Exact `fractions.Fraction` builder verifying $Q_{2\times 2}$ and $Q_{3\times 3}$ integer M-matrix witnesses — **PASSED (`python3 -I`)** |
+| `export_lean_and_hand_tables.py` | Generates the lumped 32-row hand table at $\beta = 2/5$, verifies $\beta = 101/250$ and $\beta = 417/1000$, and emits Lean files — **PASSED (`python3 -I`)** |
+| `verify_part4_irx_ball.py` | Exact `fractions.Fraction` verification of all 5 effective-action balls in `Theorem 6.3` (`IR-X-BALL`) — **PASSED (`python3 -I`)** |
+| `SquareBlockStrongEdge.lean` | Standalone Lean 4 (`import Init`, 407 lines, zero `native_decide`) certificate for $Q_{2\times 2}$ at $\beta = 101/250$ — **written; Lean kernel check pending (`lean` absent)** |
+| `BandConsumerBridge.lean` | Standalone Lean 4 (`import Init`, zero `native_decide`) rational budget & pigeonhole skeleton (`LN4`) — **written; Lean kernel check pending (`lean` absent)** |
+
+---
+
+### 8.3 Exact Statement of What Remains Open for `(PUR-io)`
+
+To turn the Lean-checked consumer `ym4d_mass_gap_of_pur_io` (`lean/gapchain/GapChain/Offset.lean` L701) into an unconditional proof of the 4D $SU(2)$ Yang–Mills continuum mass gap via the `CONT` / Band Ledger architecture, the following specific obligations remain **OPEN**:
+
+1. **Moderate-threshold repeating weak-coupling step (`FLOOR` / `CONT` rung `CT4e` `(W-par)`):** Prove an explicit-constant parametric RG step $T(B(y)) \subset B(y')$ with $y' = y - \frac{11}{12\pi^2}\log L_c + r(y)$, $|r(y)| \le C/y$, on the zero-momentum Gaussian fixed-point head + polymer remainder ball, lowering the analytic weak-coupling floor from $y_F > 2^{2800}$ (`FLOOR.md` L7) to a moderate explicit threshold $y_a = O(1)$ (and verifying entry from the release at $y \ge y_F$).
+2. **Remaining `CONT` Rung `CT4d` hand lemmas `(BC-Otto-Reznikoff)` and `(LOC)` + multi-plaquette background-uniform fluctuation gap (`LV5` / `CT4c`):** With single-link $p_1 = 3$ (`Lemma D1`), two-link $p_2 \ge \frac{1}{1.4\times 10^9} > 0$ (**proved here**, `Theorem 3.3`), and top-scale `(IR-X)` up to $\beta = 0.400$ (**proved here**, `Theorem 6.3`), one still needs:
+   - the frustrated coarse-plaquette / multi-link fluctuation gap (`CT4c` / `LV5`) uniform in coarse backgrounds $V$,
+   - the $C^2$ tree-decay locality lemma `(LOC)` for log-integrals of exact block steps, and
+   - certified order-one step inclusions `(S-k), (G-k), (L-k)` bridging the order-one band $\beta \in (0.400, 4 y_a)$ (`Proposition CEIL` of `gap-blockcrit-opus.md` L266 rules out single-site worst-case chord Dobrushin above $\beta \ge 0.775$, and `Theorems 4.1–4.2` here rule out first-order finite-range RP + SD duals).
+3. **Transfer-operator bridge check (`check 1700`):** Resolve or bypass in Lean the transfer-operator normalization/definition mismatch noted in `gap-purity-tool-design-fable.md` L36 (`Transfer.lean` L26–32) if routing through `(X3)` rather than directly through `Purity.lean` L28.
+4. **Independent cross-model check & Lean kernel execution:** Run `lean` on `carbon/SquareBlockStrongEdge.lean` and `carbon/BandConsumerBridge.lean` on a machine with Lean 4 installed, and subject Steps 3–6 of this note to an independent checker pass per `GOAL.md` L17.

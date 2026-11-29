@@ -145,13 +145,33 @@ def neighbors_4d(l):
                     if l2 != l: out.add(l2)
     return out
 
-def certify_finite_square_exact(N: int, beta: Fr, vP: Fr, use_2L: bool, D_vec: int = 10**11):
+def gauss_solve_float(A, b):
+    """Pure-stdlib float Gaussian elimination with partial pivoting (untrusted oracle only)."""
+    n = len(b)
+    M = [list(A[i]) + [float(b[i])] for i in range(n)]
+    for col in range(n):
+        piv = max(range(col, n), key=lambda r: abs(M[r][col]))
+        M[col], M[piv] = M[piv], M[col]
+        diag = M[col][col]
+        assert abs(diag) > 1e-15, "Singular float system"
+        inv_d = 1.0 / diag
+        row_c = M[col]
+        for j in range(col, n + 1):
+            row_c[j] *= inv_d
+        for r in range(n):
+            if r != col and M[r][col] != 0.0:
+                factor = M[r][col]
+                row_r = M[r]
+                for j in range(col, n + 1):
+                    row_r[j] -= factor * row_c[j]
+    return [M[i][n] for i in range(n)]
+
+def certify_finite_square_exact(N: int, beta: Fr, vP: Fr, use_2L: bool, D_vec: int = 10**12):
     """
-    Proves in 100% exact `fractions.Fraction` arithmetic (using float numpy ONLY as an untrusted
-    oracle to propose supersolution vectors `V`, then asserting `V_i >= term_i + (L^T V)_i` at EVERY
-    coordinate in exact `Fraction`!) that Q_{N x N} contracts strictly at `beta` with weight `vP`!
+    Proves in 100% exact `fractions.Fraction` arithmetic (using pure-stdlib float Gaussian elimination
+    ONLY as an untrusted oracle to propose supersolution vectors `V`, then asserting `V_i >= term_i + (L^T V)_i`
+    at EVERY coordinate in exact `Fraction`!) that Q_{N x N} contracts strictly at `beta` with weight `vP`!
     """
-    import numpy as np
     beta = Fr(beta)
     vP = Fr(vP)
     x = beta / 4
@@ -239,20 +259,19 @@ def certify_finite_square_exact(N: int, beta: Fr, vP: Fr, use_2L: bool, D_vec: i
         STRICTLY at every coordinate (which implies `(I - L)` is M-matrix invertible with `(I - L)^{-1} rhs <= h_up`!).
         """
         m_dim = len(rhs_vec)
-        L_fl = np.array([[float(L_cols[i_in][i_out]) for i_in in range(m_dim)] for i_out in range(m_dim)])
-        rhs_fl = np.array([float(v) for v in rhs_vec])
-        # Add tiny positive slack `1e-9` to rhs in float solve so upward rounding strictly dominates!
-        h_fl = np.linalg.solve(np.eye(m_dim) - L_fl, rhs_fl + 1e-9)
-        assert np.all(h_fl >= 0.0)
+        A_mat = [[(1.0 if i_out == i_in else 0.0) - float(L_cols[i_in][i_out]) for i_in in range(m_dim)] for i_out in range(m_dim)]
+        rhs_fl = [float(v) + 1e-8 for v in rhs_vec]
+        h_fl = gauss_solve_float(A_mat, rhs_fl)
+        assert all(v >= 0.0 for v in h_fl)
         h_up = [round_up(Fr(int(math.ceil(val * D_vec)), D_vec), D_vec) for val in h_fl]
         # EXACT RATIONAL VERIFICATION OF EVERY SINGLE COORDINATE INEQUALITY:
         for i_out in range(m_dim):
             lhs = h_up[i_out]
             rhs = rhs_vec[i_out] + sum(L_cols[i_in][i_out] * h_up[i_in] for i_in in range(m_dim))
             assert lhs >= rhs and lhs >= 0, f"Supersolution check failed at {i_out}: {float(lhs)} < {float(rhs)}"
-        # Also verify spectral contraction `u > L u` for strictly positive vector `u` (`rhs + 1`)!
-        u_fl = np.linalg.solve(np.eye(m_dim) - L_fl, np.ones(m_dim))
-        assert np.all(u_fl > 0.0)
+        # Also verify spectral contraction `u >= 1 + L u` for strictly positive vector `u`!
+        u_fl = gauss_solve_float(A_mat, [1.01] * m_dim)
+        assert all(v > 0.0 for v in u_fl)
         u_up = [Fr(int(math.ceil(val * 10**6)), 10**6) for val in u_fl]
         for i_out in range(m_dim):
             assert u_up[i_out] >= 1 + sum(L_cols[i_in][i_out] * u_up[i_in] for i_in in range(m_dim))
@@ -426,14 +445,13 @@ def certify_finite_square_exact(N: int, beta: Fr, vP: Fr, use_2L: bool, D_vec: i
 # ==============================================================================
 # 3. Exact Bulk V_4-Sub-Blocked Nested Square Certificate at beta = 63/125 = 0.504
 # ==============================================================================
-def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short: int = 192, S_scale: int = 10**16):
+def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short: int = 192, N_exp: int = 34, S_scale: int = 10**16):
     """
-    Constructs and verifies in 100% exact integer / Fraction arithmetic the bulk V_4-sub-blocked
-    nested square certificate on axial cycle `P_full = 1536` (short support `P_short = 192`, near length `36 < 48`),
+    Constructs and verifies in 100% exact integer / Fraction arithmetic (pure Python stdlib, zero external deps!)
+    the bulk V_4-sub-blocked nested square certificate on axial cycle `P_full = 1536` (`K_near = 38`, `P_short = 192`),
     for squares `N >= 2^34` (`planar periods >= 2^34 + 2`, other periods `>= 6`).
     Also verifies the Section 2 absolute tail majorant at `beta' = 51/100`!
     """
-    import numpy as np
     beta = Fr(beta)
     x = beta / 4
     cs, cc = certified_2L_bounds(beta, K=64, D_out=10**15)
@@ -456,8 +474,8 @@ def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short
     assert x <= (beta / bp) * xp
 
     # Check all Section 2 majorant inequalities at beta' = 51/100:
-    # Return-sum majorant: A = 36/5 = 7.2, P_rg = 13, O_rg = 31/5 = 6.2, r_ret = 23/25 = 0.92
-    A_m, P_m, O_m, r_m = Fr(36, 5), Fr(13, 1), Fr(31, 5), Fr(23, 25)
+    # Return-sum majorant: A = 17/2 = 8.5, P_rg = 14, O_rg = 15/2 = 7.5, r_ret = 5/4 = 1.25
+    A_m, P_m, O_m, r_m = Fr(17, 2), Fr(14, 1), Fr(15, 2), Fr(5, 4)
     # 2L normal at leaf and with deeper child:
     assert 1 + cs_cc_abs * (3 * A_m + P_m + O_m) <= A_m
     assert 1 + cs_cc_abs * ((3 + r_m) * A_m + P_m) <= A_m
@@ -469,9 +487,9 @@ def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short
     assert xp * (5 * A_m + 2 * O_m) <= O_m
     assert max(cs_cc_abs, xp) * A_m <= r_m
 
-    # Unit terminal cost majorant: U_m = 11, launch L_m = 8/5 = 1.60, root R_m = 18:
+    # Unit terminal cost majorant: U_m = 20, launch L_m = 3, root R_m = 45:
     # Check leaf: 2L normal `1 + cs_cc_abs * 5 * U_m <= U_m`, 1L spoke `1 + 6 * xp * U_m <= U_m`, rung `1 + 7 * xp * U_m <= U_m`
-    U_m, L_m, R_m = Fr(11, 1), Fr(8, 5), Fr(18, 1)
+    U_m, L_m, R_m = Fr(20, 1), Fr(3, 1), Fr(45, 1)
     assert 1 + cs_cc_abs * 5 * U_m <= U_m
     assert 1 + 6 * xp * U_m <= U_m
     assert 1 + 7 * xp * U_m <= U_m
@@ -482,76 +500,112 @@ def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short
         assert 1 + c_ch * L_m + cs_cc_abs * (3 + (2 - c_ch) + c_ch * r_m) * R_m <= R_m
         assert 1 + c_ch * L_m + xp * (4 + (2 - c_ch) + c_ch * r_m) * R_m <= R_m
     assert 1 + 7 * xp * R_m <= R_m
-    # Max event cost for v in [1, 3]: 3 * max(cs_cc_abs, xp) * R_m < 8!
-    ev_cap = 3 * cs_cc_abs * R_m
-    assert ev_cap < 8, f"ev_cap = {float(ev_cap)}"
+    # Max event cost for v in [1, 3]: 3 * max(cs_cc_abs, xp) * R_m < 20!
+    ev_cap = 3 * max(cs_cc_abs, xp) * R_m
+    assert ev_cap < 20, f"ev_cap = {float(ev_cap)}"
 
-    # Decay per step: beta / bp = (63/125)/(51/100) = 84/85!
+    # Decay per step: ratio_step = beta / bp; check (bp / beta)^60 > 2 in exact integer arithmetic!
     ratio_step = beta / bp
-    assert ratio_step == Fr(84, 85)
-    # Check (85/84)^60 > 2 in exact integer arithmetic!
-    assert 85**60 > 2 * (84**60)
+    assert (ratio_step.denominator ** 60) > 2 * (ratio_step.numerator ** 60)
     # With L = 1536, d = 1538, 60 * 25 + 2 = 1502 <= 1536 -> words of length >= L - 2 = 1534 have >= 25 halvings:
-    # one-event tail <= 8 / 2^25 = 1 / 2^22; 4 events per bulk site -> 4 * (8 / 2^25) = 32 / 2^25 = 1 / 2^20!
-    # Boundary strip charge: 4 d N vertices * 144 faces * cost 8 / N^2 = 4608 * d / N!
-    # Retain fraction loss for lower/upper: at N = 2^34, eps_finite = 32 / 2^25 + 4608 * 1538 / 2^34!
-    N_side = 2**34
+    # one-event tail <= 20 / 2^25; 4 events per bulk site -> 4 * (20 / 2^25) = 80 / 2^25!
+    # Boundary strip charge: 4 d N vertices * 144 faces * cost 20 / N^2 = 11520 * d / N!
+    # Retain fraction loss (when q_circ < 2, 4 * 2 * (4d + 5)/N < 11520 * d / N):
+    n_halvings = (P_full - 2) // 60
+    N_side = 2**N_exp
     d_layer = P_full + 2
-    assert 60 * 25 + 2 <= P_full
-    eps_finite = Fr(32, 2**25) + Fr(4608 * d_layer, N_side)
+    assert 60 * n_halvings + 2 <= P_full
+    eps_finite = Fr(80, 2**n_halvings) + Fr(11520 * d_layer, N_side)
 
-    # Now solve the float fixed point on P_full = 1536 and round UP to integer numerators over S_scale!
+    # Pure-stdlib float solver directly in the even Profile space `(far_fl, near_fl[0..K_near-1])`!
+    K_near = 38 # 4 * 38 = 152 < P_short = 192!
     x_fl, cs_fl, cc_fl = float(x), float(cs), float(cc)
-    def conv_v4_fl(a, b):
-        fa = np.fft.fft(a, axis=1); fb = np.fft.fft(b, axis=1)
-        out = np.zeros_like(a)
+
+    def prof_sum_fl(pf):
+        far_v, near_v = pf
+        return near_v[0] + 2.0 * sum(near_v[1:]) + (P_full - (2 * K_near - 1)) * far_v
+
+    def prof_at_fl(pf, d):
+        return pf[1][d] if d < K_near else pf[0]
+
+    def conv_even_prof_fl(pa, pb):
+        fa, na = pa
+        fb, nb = pb
+        Sa = prof_sum_fl(pa)
+        Sb = prof_sum_fl(pb)
+        base = fa * Sb + fb * Sa - P_full * fa * fb
+        da = [na[abs(u)] - fa for u in range(-(K_near - 1), K_near)]
+        db = [nb[abs(u)] - fb for u in range(-(K_near - 1), K_near)]
+        M = K_near - 1
+        vals = [base] * (2 * K_near)
+        for idx_a, va in enumerate(da):
+            if va == 0.0:
+                continue
+            ua = idx_a - M
+            for idx_b, vb in enumerate(db):
+                t = ua + (idx_b - M)
+                if 0 <= t < 2 * K_near:
+                    vals[t] += va * vb
+        return (max(vals[K_near:]), vals[:K_near])
+
+    def conv_v4_prof_fl(a4, b4):
+        out = []
         for i in range(4):
-            acc = sum(fa[j] * fb[i ^ j] for j in range(4))
-            out[i] = np.real(np.fft.ifft(acc))
+            far_acc = 0.0
+            near_acc = [0.0] * K_near
+            for j in range(4):
+                fc, nc = conv_even_prof_fl(a4[j], b4[i ^ j])
+                far_acc += fc
+                for t in range(K_near):
+                    near_acc[t] += nc[t]
+            out.append((far_acc, near_acc))
         return out
 
-    h_fl = np.zeros((4, P_full))
-    b_fl = np.zeros(P_full)
-    d0 = np.zeros(P_full); d0[0] = 1.0
-    # Add tiny positive slack `1e-13` per site on short window so upward integer table has strict slack!
-    slack_prof = np.zeros(P_full)
-    slack_prof[:36] = 2e-14
-    slack_prof[-35:] = 2e-14
-    far_slack = 2e-16
+    def prof_diff(p1, p2):
+        return max(abs(p1[0] - p2[0]), max(abs(a - b) for a, b in zip(p1[1], p2[1])))
 
-    for _ in range(1200):
-        m_fl = h_fl + b_fl[None, :]
-        hm = conv_v4_fl(h_fl, m_fl)
-        ax = np.roll(h_fl, -1, axis=1) + np.roll(h_fl, 1, axis=1)
-        perp = np.stack([h_fl[3], h_fl[2], h_fl[1], h_fl[0]], axis=0)
-        S_arr = ax + perp + b_fl[None, :] + hm
-        S_arr[0] += d0
-        nh = np.zeros_like(h_fl)
-        nh[0] = cs_fl * S_arr[0] + cc_fl * S_arr[1] + slack_prof + far_slack
-        nh[1] = cc_fl * S_arr[0] + cs_fl * S_arr[1] + slack_prof + far_slack
-        nh[2] = cs_fl * S_arr[2] + cc_fl * S_arr[3] + slack_prof + far_slack
-        nh[3] = cc_fl * S_arr[2] + cs_fl * S_arr[3] + slack_prof + far_slack
-        nb = x_fl * (np.roll(b_fl, -1) + np.roll(b_fl, 1) + np.sum(h_fl, axis=0)) + slack_prof + far_slack
-        nb[0] = 0.0
-        if max(np.max(np.abs(nh - h_fl)), np.max(np.abs(nb - b_fl))) < 1e-15:
-            h_fl, b_fl = nh, nb; break
-        h_fl, b_fl = nh, nb
+    h_pf = [(0.0, [0.0] * K_near) for _ in range(4)]
+    b_pf = (0.0, [0.0] * K_near)
+    step_slack = 20.0 / S_scale
 
-    # Build even Profile `{far : Nat, near : List Nat (length K_near = 38)}`!
-    K_near = 38 # 4 * 38 = 152 < P_short = 192!
-    def to_profile(arr_1d, pin_zero=False):
-        # Symmetrize arr_1d[t] and arr_1d[-t] just in case of FFT rounding
-        sym = [0.5 * (arr_1d[0] + arr_1d[0])] + [0.5 * (arr_1d[t] + arr_1d[P_full - t]) for t in range(1, K_near)]
-        far_val = int(math.ceil(np.max(arr_1d[K_near : P_full - K_near + 1]) * S_scale)) + 2
-        near_vals = [int(math.ceil(v * S_scale)) + 2 for v in sym]
+    for _ in range(1500):
+        m_pf = [(h_pf[i][0] + b_pf[0], [h_pf[i][1][t] + b_pf[1][t] for t in range(K_near)]) for i in range(4)]
+        hm_pf = conv_v4_prof_fl(h_pf, m_pf)
+        S_pf = []
+        for i in range(4):
+            ip = i ^ 3
+            s_far_hi = max(prof_at_fl(h_pf[i], K_near - 1) + h_pf[i][0], 2.0 * h_pf[i][0]) + h_pf[ip][0] + b_pf[0] + hm_pf[i][0]
+            s_near = []
+            for t in range(K_near):
+                ax_t = (2.0 * prof_at_fl(h_pf[i], 1)) if t == 0 else (prof_at_fl(h_pf[i], t - 1) + prof_at_fl(h_pf[i], t + 1))
+                d0_t = 1.0 if (i == 0 and t == 0) else 0.0
+                s_near.append(d0_t + ax_t + h_pf[ip][1][t] + b_pf[1][t] + hm_pf[i][1][t])
+            S_pf.append((s_far_hi, s_near))
+        nh_pf = [None] * 4
+        for (ia, ib) in ((0, 1), (1, 0), (2, 3), (3, 2)):
+            f_v = cs_fl * S_pf[ia][0] + cc_fl * S_pf[ib][0] + step_slack
+            n_v = [cs_fl * S_pf[ia][1][t] + cc_fl * S_pf[ib][1][t] + step_slack for t in range(K_near)]
+            nh_pf[ia] = (f_v, n_v)
+        b_far_hi = x_fl * (max(prof_at_fl(b_pf, K_near - 1) + b_pf[0], 2.0 * b_pf[0]) + sum(h_pf[i][0] for i in range(4))) + step_slack
+        b_near = [0.0]
+        for t in range(1, K_near):
+            b_near.append(x_fl * (prof_at_fl(b_pf, t - 1) + prof_at_fl(b_pf, t + 1) + sum(h_pf[i][1][t] for i in range(4))) + step_slack)
+        nb_pf = (b_far_hi, b_near)
+        err = max(max(prof_diff(nh_pf[i], h_pf[i]) for i in range(4)), prof_diff(nb_pf, b_pf))
+        h_pf, b_pf = nh_pf, nb_pf
+        if err < 1e-15:
+            break
+
+    def round_prof_int(pf, pin_zero=False):
+        far_val = int(math.ceil(pf[0] * S_scale)) + 2
+        near_vals = [int(math.ceil(v * S_scale)) + 2 for v in pf[1]]
         if pin_zero:
             near_vals[0] = 0
         return far_val, near_vals
 
-    h_profs = [to_profile(h_fl[i], False) for i in range(4)]
-    b_prof = to_profile(b_fl, True)
+    h_profs = [round_prof_int(h_pf[i], False) for i in range(4)]
+    b_prof = round_prof_int(b_pf, True)
 
-    # Expand profile on full cycle P_full in exact Python `int` to build `m` and solve root `z`!
     def expand_prof(prof, P_len):
         far_v, near_v = prof
         k = len(near_v)
@@ -565,34 +619,37 @@ def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short
     h_int_full = [expand_prof(hp, P_full) for hp in h_profs]
     b_int_full = expand_prof(b_prof, P_full)
 
-    # Solve root z_fl using the rounded h, b so z_profs strictly satisfy root inequalities against h_profs, b_prof!
-    h_up_fl = np.array(h_int_full, dtype=float) / S_scale
-    b_up_fl = np.array(b_int_full, dtype=float) / S_scale
-    m_up_fl = h_up_fl + b_up_fl[None, :]
+    # Solve root z_pf in even Profile space against the rounded (h_profs, b_prof)!
+    m_up_pf = [((h_profs[i][0] + b_prof[0]) / S_scale, [(h_profs[i][1][t] + b_prof[1][t]) / S_scale for t in range(K_near)]) for i in range(4)]
+    z_pf = [(10.0, [0.0 if (i == 0 and t == 0) else 10.0 for t in range(K_near)]) for i in range(4)]
+    z_step_slack = 200.0 / S_scale
+    for _ in range(1500):
+        W_pf = [None] * 4
+        for (ia, ib) in ((0, 1), (1, 0), (2, 3), (3, 2)):
+            wf = cs_fl * z_pf[ia][0] + cc_fl * z_pf[ib][0]
+            wn = [cs_fl * z_pf[ia][1][t] + cc_fl * z_pf[ib][1][t] for t in range(K_near)]
+            W_pf[ia] = (wf, wn)
+        W_pf[0][1][0] = 0.0
+        W_pf[1][1][0] = x_fl * z_pf[1][1][0]
+        mW_pf = conv_v4_prof_fl(m_up_pf, W_pf)
+        nz_pf = []
+        for i in range(4):
+            ip = i ^ 3
+            zf = 1.0 + max(prof_at_fl(W_pf[i], K_near - 1) + W_pf[i][0], 2.0 * W_pf[i][0]) + W_pf[ip][0] + 2.0 * mW_pf[i][0] + z_step_slack
+            zn = []
+            for t in range(K_near):
+                if i == 0 and t == 0:
+                    zn.append(0.0)
+                else:
+                    ax_w = (2.0 * prof_at_fl(W_pf[i], 1)) if t == 0 else (prof_at_fl(W_pf[i], t - 1) + prof_at_fl(W_pf[i], t + 1))
+                    zn.append(1.0 + ax_w + W_pf[ip][1][t] + 2.0 * mW_pf[i][1][t] + z_step_slack)
+            nz_pf.append((zf, zn))
+        err_z = max(prof_diff(nz_pf[i], z_pf[i]) for i in range(4))
+        z_pf = nz_pf
+        if err_z < 1e-13:
+            break
 
-    def resp_F_fl(z_arr):
-        W = np.zeros_like(z_arr)
-        W[0] = cs_fl * z_arr[0] + cc_fl * z_arr[1]
-        W[1] = cc_fl * z_arr[0] + cs_fl * z_arr[1]
-        W[2] = cs_fl * z_arr[2] + cc_fl * z_arr[3]
-        W[3] = cc_fl * z_arr[2] + cs_fl * z_arr[3]
-        W[0, 0] = 0.0
-        W[1, 0] = x_fl * z_arr[1, 0]
-        return W
-
-    z_fl = np.zeros((4, P_full))
-    z_slack = np.zeros(P_full); z_slack[:36] = 2e-13; z_slack[-35:] = 2e-13
-    for _ in range(1200):
-        W = resp_F_fl(z_fl)
-        dir_p = np.roll(W, -1, axis=1) + np.roll(W, 1, axis=1) + np.stack([W[3], W[2], W[1], W[0]], axis=0)
-        ret_p = 2.0 * conv_v4_fl(m_up_fl, W)
-        nz = 1.0 + dir_p + ret_p + z_slack[None, :] + 2e-15
-        nz[0, 0] = 0.0
-        if np.max(np.abs(nz - z_fl)) < 1e-14:
-            z_fl = nz; break
-        z_fl = nz
-
-    z_profs = [to_profile(z_fl[i], i == 0) for i in range(4)]
+    z_profs = [round_prof_int(z_pf[i], i == 0) for i in range(4)]
     z_int_full = [expand_prof(zp, P_full) for zp in z_profs]
 
     # ==========================================================================
@@ -693,7 +750,7 @@ def build_and_verify_bulk_2L(beta: Fr = Fr(63, 125), P_full: int = 1536, P_short
         "P_full": P_full,
         "P_short": P_short,
         "S_scale": S_scale,
-        "N_min_exponent": 34,
+        "N_min_exponent": N_exp,
         "cs": f"{cs.numerator}/{cs.denominator}",
         "cc": f"{cc.numerator}/{cc.denominator}",
         "cs_abs_51_100": f"{cs_abs.numerator}/{cs_abs.denominator}",
@@ -719,18 +776,20 @@ def main():
     print("1) Certifying Q_4x4 (periods >= 6, both twists) at beta = 91/200 (1L) and 229/500 (2L)...")
     c4_1L = certify_finite_square_exact(4, Fr(91, 200), Fr(1535, 1000), use_2L=False)
     print("   PASS Q_4x4 1L:", c4_1L["beta"], "q_max =", c4_1L["q_max_float"])
-    c4_2L = certify_finite_square_exact(4, Fr(229, 500), Fr(1535, 1000), use_2L=True)
+    c4_2L = certify_finite_square_exact(4, Fr(229, 500), Fr(1555, 1000), use_2L=True)
     print("   PASS Q_4x4 2L:", c4_2L["beta"], "q_max =", c4_2L["q_max_float"])
 
     print("2) Certifying Q_8x8 (periods >= 10, both twists) at beta = 239/500 (1L) and 12/25 (2L)...")
     c8_1L = certify_finite_square_exact(8, Fr(239, 500), Fr(173, 100), use_2L=False)
     print("   PASS Q_8x8 1L:", c8_1L["beta"], "q_max =", c8_1L["q_max_float"])
-    c8_2L = certify_finite_square_exact(8, Fr(12, 25), Fr(1725, 1000), use_2L=True)
+    c8_2L = certify_finite_square_exact(8, Fr(12, 25), Fr(1745, 1000), use_2L=True)
     print("   PASS Q_8x8 2L:", c8_2L["beta"], "q_max =", c8_2L["q_max_float"])
 
-    print("3) Certifying Bulk 2L-Nested Square (N >= 2^34) at beta = 63/125 = 0.504 (above 0.5021246 ceiling!)...")
-    bulk_504 = build_and_verify_bulk_2L(Fr(63, 125))
+    print("3) Certifying Bulk 2L-Nested Square at beta = 63/125 = 0.504 (N >= 2^34) and 5041/10000 = 0.5041 (N >= 2^40)...")
+    bulk_504 = build_and_verify_bulk_2L(Fr(63, 125), P_full=1536, N_exp=34)
     print("   PASS Bulk 2L at 63/125 = 0.504: q_circ =", bulk_504["q_circ_float"], "q_upper =", bulk_504["q_upper_float"], "margin =", bulk_504["net_margin_float"])
+    bulk_5041 = build_and_verify_bulk_2L(Fr(5041, 10000), P_full=2048, N_exp=40)
+    print("   PASS Bulk 2L at 5041/10000 = 0.5041: q_circ =", bulk_5041["q_circ_float"], "q_upper =", bulk_5041["q_upper_float"], "margin =", bulk_5041["net_margin_float"])
 
     out = {
         "status": "ALL_EXACT_RATIONAL_CERTIFICATES_PASSED",
@@ -739,6 +798,7 @@ def main():
         "Q8x8_1L_478": c8_1L,
         "Q8x8_2L_480": c8_2L,
         "Bulk_2L_504": bulk_504,
+        "Bulk_2L_5041": bulk_5041,
     }
     out_path = OUT_DIR / "strong_edge_certificates.json"
     out_path.write_text(json.dumps(out, indent=2))

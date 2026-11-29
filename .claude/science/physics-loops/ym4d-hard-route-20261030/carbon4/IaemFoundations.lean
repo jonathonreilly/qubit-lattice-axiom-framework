@@ -106,6 +106,7 @@ theorem altStep_even (m : Nat) : altStep (2 * m) = 4 := by
   change (2 * Int.ofNat (2 * m + 1) + 2 * Int.ofNat ((2 * m + 1) % 2)) -
     (2 * Int.ofNat (2 * m) + 2 * Int.ofNat ((2 * m) % 2)) = 4
   rw [h0, h1]
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 theorem altStep_odd (m : Nat) : altStep (2 * m + 1) = 0 := by
@@ -114,12 +115,14 @@ theorem altStep_odd (m : Nat) : altStep (2 * m + 1) = 0 := by
   change (2 * Int.ofNat (2 * m + 1 + 1) + 2 * Int.ofNat ((2 * m + 1 + 1) % 2)) -
     (2 * Int.ofNat (2 * m + 1) + 2 * Int.ofNat ((2 * m + 1) % 2)) = 0
   rw [h1, h2]
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 theorem altStep_nonneg (t : Nat) : 0 ≤ altStep t := by
   have ht : t % 2 ≤ 1 := by omega
   change 0 ≤ (2 * Int.ofNat (t + 1) + 2 * Int.ofNat ((t + 1) % 2)) -
     (2 * Int.ofNat t + 2 * Int.ofNat (t % 2))
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 theorem altStep_hasAverageSlope (i k : Nat) (_hik : i ≤ k) :
@@ -134,6 +137,7 @@ theorem altStep_hasAverageSlope (i k : Nat) (_hik : i ≤ k) :
       (2 * Int.ofNat i + 2 * Int.ofNat (i % 2))) - 2 * (Int.ofNat k - Int.ofNat i) ∧
     ((2 * Int.ofNat k + 2 * Int.ofNat (k % 2)) -
       (2 * Int.ofNat i + 2 * Int.ofNat (i % 2))) - 2 * (Int.ofNat k - Int.ofNat i) ≤ 2
+  simp only [Int.ofNat_eq_natCast]
   exact ⟨by omega, by omega⟩
 
 /-- Every odd cutoff `k = 2 * r + 1` belongs to `recordCutoffs altStep 2` (half-slope `1`). -/
@@ -152,6 +156,7 @@ theorem altStep_odd_in_recordCutoffs (r i : Nat) (hi : i < 2 * r + 1) :
       (2 * Int.ofNat (2 * r + 1) + 2 * Int.ofNat ((2 * r + 1) % 2)) -
         (2 * Int.ofNat i + 2 * Int.ofNat (i % 2))
   rw [hk]
+  simp only [Int.ofNat_eq_natCast]
   exact ⟨by omega, by omega⟩
 
 def signedPrefix (n : Nat) : Int :=
@@ -174,6 +179,7 @@ theorem signedStep_even (m : Nat) : signedStep (2 * m) = 6 := by
   change (2 * Int.ofNat (2 * m + 1) + 4 * Int.ofNat ((2 * m + 1) % 2)) -
     (2 * Int.ofNat (2 * m) + 4 * Int.ofNat ((2 * m) % 2)) = 6
   rw [h0, h1]
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 theorem signedStep_odd (m : Nat) : signedStep (2 * m + 1) = -2 := by
@@ -182,6 +188,7 @@ theorem signedStep_odd (m : Nat) : signedStep (2 * m + 1) = -2 := by
   change (2 * Int.ofNat (2 * m + 1 + 1) + 4 * Int.ofNat ((2 * m + 1 + 1) % 2)) -
     (2 * Int.ofNat (2 * m + 1) + 4 * Int.ofNat ((2 * m + 1) % 2)) = -2
   rw [h1, h2]
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 theorem signedStep_odd_in_recordCutoffs (r i : Nat) (hi : i < 2 * r + 1) :
@@ -195,6 +202,7 @@ theorem signedStep_odd_in_recordCutoffs (r i : Nat) (hi : i < 2 * r + 1) :
     (2 * Int.ofNat (2 * r + 1) + 4 * Int.ofNat ((2 * r + 1) % 2)) -
       (2 * Int.ofNat i + 4 * Int.ofNat (i % 2))
   rw [hk]
+  simp only [Int.ofNat_eq_natCast]
   omega
 
 /-! ## Section 3: Exact Rational & Quaternion Checks for Parts I, II, III, IV -/
@@ -268,7 +276,8 @@ abbrev IaemAndQuaternionChecks : Prop :=
   sameQ (qMul (qMul qI qJ) (qMul (qConj qI) (qConj qJ))) qMinusOne ∧
   sameQ (qAdd (qMul qI qJ) (qMul qJ qI)) qZero
 
-theorem iaem_and_quat_checked : IaemAndQuaternionChecks := by decide +kernel
+theorem iaem_and_quat_checked : IaemAndQuaternionChecks := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;> decide +kernel
 
 /-! ## Section 4: Constructive `PCAE` Single-Box Pigeonhole (`Theorem 3.4`) -/
 

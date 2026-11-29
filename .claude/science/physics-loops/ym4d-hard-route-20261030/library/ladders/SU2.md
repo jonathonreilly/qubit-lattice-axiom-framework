@@ -5,7 +5,7 @@ Opened 2026-11-29T01:31:31Z (date -u) by the lead after two independent directio
 | Rung | Statement | Status | Rows | Gate |
 |---|---|---|---|---|
 | S1 | Row 1779 first lemma (4): one gradient-flow-smoothed frustrated SU(2) cell (outer-staple class C_x containing WELL) has a detectable signed response H_1(v) to the time period, and the absolute cost A shrinks by half when the box doubles, A(2v) <= A(v)/2 and A(2v) <= h/8, constants fixed before K | GUESSED; proof lane queued | 1779, 1784 | (4) proved or rejected |
-| S2 | Row 1781 Lemma O1-STEP: closure of the regular-analytic plus integrated-bad-plaquette class under the exact-marginal L_c = 4 SU(2) block, and the strict decrement y - 1/2 <= y' <= y - 3/32 for y in [1/2, 2] | OPEN; kill test plus first sub-lemma running (Neon) | 1781, 1783 | kill test survives, then proof |
+| S2 | Row 1781 Lemma O1-STEP: closure of the regular-analytic plus integrated-bad-plaquette class under the exact-marginal L_c = 4 SU(2) block, and the strict decrement y - 1/2 <= y' <= y - 3/32 for y in [1/2, 2] | KILLED AS STATED (Neon row 1783, unchecked): CHIMNEY-WELL (second well at the flat coarse background V = I inside one L_c = 4 cell, outside the bad-plaquette set), LB-RHO, SMALL-ALPHA, BAD-SPIKE; survivor L4-TREE; four repairs listed | 1781, 1783 | check 1786 |
 | S3 | Entry of FLOOR and CONT CT4 into S1: a two-sided decrement with a moderate threshold on the actions reached from Wilson (or an analytic class proved to contain them), and preservation of that class | open; FL2b (row 1770) computes the bare sign | 1766, 1770 | |
 | S4 | The remaining terms of (5) of row 1779: D_ref <= 3h/4 by a common-rule estimate and R_>=2 <= h/8 | open | 1779 | after S1 |
 

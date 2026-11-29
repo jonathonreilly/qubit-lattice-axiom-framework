@@ -54,9 +54,9 @@ def sumGhost : Nat → F
   | k + 1 => sumGhost k + ghostTerm (k + 1)
 
 abbrev GhostChecks : Prop :=
-  same (sumGhost 14) (frac 865 36864) ∧
-  same (3 * sumGhost 14) (frac 2595 36864) ∧
-  same (3 * sumGhost 14) (frac 865 12288) ∧
+  same (sumGhost 15) (frac 865 36864) ∧
+  same (3 * sumGhost 15) (frac 2595 36864) ∧
+  same (3 * sumGhost 15) (frac 865 12288) ∧
   (12 = 3 + 9) ∧ (9 + 2 = 11) ∧
   same (frac 3 2 * frac 11 12) (frac 11 8)
 
@@ -153,7 +153,7 @@ theorem nTimes_add (n : Nat) (a b : Int) :
 theorem nTimes_mono (n : Nat) {a b : Int} (h : a ≤ b) :
     nTimes n a ≤ nTimes n b := by
   induction n with
-  | zero => omega
+  | zero => exact Int.le_refl 0
   | succ n ih =>
     change nTimes n a + a ≤ nTimes n b + b
     omega

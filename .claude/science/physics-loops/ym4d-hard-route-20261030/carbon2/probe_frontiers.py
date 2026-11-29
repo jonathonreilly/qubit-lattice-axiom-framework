@@ -198,6 +198,36 @@ def solve_neuman_fast(adj_nbrs, b_vec, F_set, x):
         return 1e18
     return sum(u[i] for i in free)
 
+from collections import deque
+
+def bfs_q_trees_pts(Q_set, B_list):
+    q_pts = sorted(Q_set)
+    q_adj = {q: [] for q in q_pts}
+    for i, (u, v) in enumerate(B_list):
+        if u in Q_set and v in Q_set:
+            axis = 0 if u[0] != v[0] else 1
+            q_adj[u].append((axis, v, i))
+            q_adj[v].append((axis, u, i))
+    trees = []
+    seen = set()
+    for rev in (False, True):
+        for root in q_pts:
+            vis = {root}
+            dq = deque([root])
+            edges = []
+            while dq:
+                cur = dq.popleft()
+                for _, nxt, ei in sorted(q_adj[cur], key=lambda t: (-t[0] if rev else t[0], t[1])):
+                    if nxt not in vis:
+                        vis.add(nxt)
+                        edges.append(ei)
+                        dq.append(nxt)
+            ft = tuple(sorted(edges))
+            if len(ft) == len(q_pts) - 1 and ft not in seen:
+                seen.add(ft)
+                trees.append(set(ft))
+    return trees
+
 def opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x):
     nB = len(B_list)
     cand_order = sorted(range(nB), key=lambda i: (-b_vec[i], -(1 if (B_list[i][0] in Q_set and B_list[i][1] in Q_set) else 0), -len(adj_nbrs[i])))
@@ -208,6 +238,15 @@ def opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x):
         if is_admissible(O_set, B_list, F | {i}):
             F.add(i)
     best_val = solve_neuman_fast(adj_nbrs, b_vec, F, x)
+    outward = [i for i, (u, v) in enumerate(B_list) if not (u in Q_set and v in Q_set)]
+    hot_out = [i for i in outward if b_vec[i] > 0] or outward[:8]
+    for bt in bfs_q_trees_pts(Q_set, B_list):
+        for oi in hot_out:
+            cand = bt | {oi}
+            val = solve_neuman_fast(adj_nbrs, b_vec, cand, x)
+            if val < best_val - 1e-10:
+                best_val = val
+                F = cand
     improved = True
     while improved:
         improved = False
@@ -233,18 +272,24 @@ if __name__ == "__main__":
     for m in [2, 3, 4]:
         Q_set, O_set, B_list, Ev_list, adj_nbrs, adj_Ev, orbits = build_square_block(m)
         print(f"\n=== Q_{m}x{m}: |B|={len(B_list)}, |Ev|={len(Ev_list)}, #orbits={len(orbits)} ===")
-        for beta in [0.404, 0.417, 0.418, 0.420, 0.421, 0.422, 0.423]:
+        x_ref = 0.418 / 4.0
+        orb_F = {}
+        for j, _ in orbits:
+            b_ref = [x_ref * adj_Ev[c][j] for c in range(len(B_list))]
+            orb_F[j], _ = opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_ref, x_ref)
+        for beta in [0.404, 0.417, 0.418, 0.420, 0.421, 0.422, 0.423, 0.4238]:
             x = beta / 4.0
             tot = 0.0
             multi_comp_used = 0
             for j, mult in orbits:
                 b_vec = [x * adj_Ev[c][j] for c in range(len(B_list))]
-                F, val = opt_forest_orbit(Q_set, O_set, B_list, adj_nbrs, b_vec, x)
+                F = orb_F[j]
+                val = solve_neuman_fast(adj_nbrs, b_vec, F, x)
                 outer_cnt = sum(1 for idx in F if (B_list[idx][0] in O_set or B_list[idx][1] in O_set))
                 if outer_cnt > 1:
                     multi_comp_used += 1
                 tot += mult * val
             alpha = tot / len(B_list)
-            print(f"  beta={beta:.3f}: alpha={alpha:.6f} (multi-root forests used on {multi_comp_used}/{len(orbits)} orbits)")
+            print(f"  beta={beta:.4f}: alpha={alpha:.6f} (multi-root forests used on {multi_comp_used}/{len(orbits)} orbits)")
             if alpha > 1.005:
                 break

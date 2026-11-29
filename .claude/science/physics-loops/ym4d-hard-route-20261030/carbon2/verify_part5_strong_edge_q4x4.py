@@ -276,7 +276,7 @@ def solve_neuman_float(adj_BB, b_vec, F_set, x_fl):
     in_free = [i not in F_set for i in range(nB)]
     u = [b_vec[i] if in_free[i] else 0.0 for i in range(nB)]
     md = 1.0
-    for it in range(2500):
+    for it in range(800):
         md = 0.0
         for r in free:
             s = b_vec[r]
@@ -286,10 +286,10 @@ def solve_neuman_float(adj_BB, b_vec, F_set, x_fl):
             d = abs(s - u[r])
             if d > md:
                 md = d
-            u[r] = (1.35 * s - 0.35 * u[r]) if it < 300 else s
-        if md < 1e-13:
+            u[r] = (1.45 * s - 0.45 * u[r]) if it < 200 else s
+        if md < 1e-9:
             break
-    if md >= 1e-10:
+    if md >= 1e-6:
         return 1e18
     return sum(u[r] for r in free)
 
@@ -762,7 +762,7 @@ def generate_lean_file(filepath, namespace_name, thm_name, block_data, cert_res,
     lines.append("def eqEdge (a b : Edge) : Bool := a.1 == b.1 && a.2 == b.2")
     lines.append("")
     lines.append("def ltEdge (a b : Edge) : Bool :=")
-    lines.append("  if a.1 != b.1 then a.1 < b.1 else a.2 < b.2")
+    lines.append("  if a.1 != b.1 then decide (a.1 < b.1) else decide (a.2 < b.2)")
     lines.append("")
     lines.append("def canonEdge (u v : Nat) : Edge := if u < v then (u, v) else (v, u)")
     lines.append("")
@@ -863,7 +863,7 @@ def generate_lean_file(filepath, namespace_name, thm_name, block_data, cert_res,
     lines.append("  | [], _ => none")
     lines.append("  | f :: fs, k => if eqEdge e f then some k else findEdgeIdx e fs (k + 1)")
     lines.append("")
-    lines.append("def indexPlaqEdges (bLinks evLinks : List Edge) : List Edge → List Nat × List Nat")
+    lines.append("def indexPlaqEdges (bLinks evLinks : List Edge) : List Edge → (List Nat × List Nat)")
     lines.append("  | [] => ([], [])")
     lines.append("  | e :: es =>")
     lines.append("    let (bs, evs) := indexPlaqEdges bLinks evLinks es")
@@ -1116,12 +1116,14 @@ def generate_lean_file(filepath, namespace_name, thm_name, block_data, cert_res,
     lines.append("  decide +kernel")
     lines.append("")
     batch_props = " ∧ ".join(f"checkCertBatch certBatch{b_i} = true" for b_i in range(len(batches)))
-    batch_proofs = ", ".join(f"cert_batch_{b_i}_valid" for b_i in range(len(batches)))
+    all_terms = ["geom_valid"] + [f"cert_batch_{b_i}_valid" for b_i in range(len(batches))] + ["response_lt_bound"]
+    nested_and = all_terms[-1]
+    for tm in reversed(all_terms[:-1]):
+        nested_and = f"And.intro {tm} ({nested_and})"
     lines.append(f"theorem {thm_name} :")
     lines.append(f"    checkGeometry = true ∧ {batch_props} ∧")
-    lines.append(f"    totalWeightedResponse < {nB} * xDenom * scaleS := by")
-    # Build nested right-associative pair `<geom_valid, cert_batch_0_valid, ..., response_lt_bound>`:
-    lines.append(f"  exact ⟨geom_valid, {batch_proofs}, response_lt_bound⟩")
+    lines.append(f"    totalWeightedResponse < {nB} * xDenom * scaleS :=")
+    lines.append(f"  {nested_and}")
     lines.append("")
     lines.append(f"end {namespace_name}")
     lines.append("")
@@ -1135,65 +1137,84 @@ def generate_lean_file(filepath, namespace_name, thm_name, block_data, cert_res,
 def main():
     out_dir = os.path.dirname(os.path.abspath(__file__))
 
-    # 1. Q_{3x3} at beta = 417/1000 = 0.417
-    print("=== Building & Certifying Q_{3x3} at beta = 417/1000 = 0.417 ===", flush=True)
+    # 1. Q_{3x3} at beta = 5/12 = 0.4166.. and beta = 523/1250 = 0.4184
+    print("=== Building & Certifying Q_{3x3} at beta = 5/12 and beta = 523/1250 = 0.4184 ===", flush=True)
     b3 = build_block_data(3)
     L3 = verify_torus_injectivity(b3)
-    c3_417 = certify_block_at_beta(b3, Fraction(417, 1000), 10_000_000)
-    m3_metrics = compute_seed_and_irx_metrics(3, Fraction(417, 1000), c3_417["alpha_int_upper"])
+    c3_4184 = certify_block_at_beta(b3, Fraction(523, 1250), 100_000_000)
+    c3_5_12 = certify_block_at_beta(b3, Fraction(5, 12), 10_000_000, cached_orbit_forests=c3_4184["orbit_map"])
+    m3_4184 = compute_seed_and_irx_metrics(b3, c3_4184)
+    m3_5_12 = compute_seed_and_irx_metrics(b3, c3_5_12)
     print(f"  Torus injectivity verified for all periods >= {L3}")
-    print(f"  |B|={c3_417['nB']}, |Ev|={c3_417['nEv']}, #orbits={c3_417['n_orbits']}, #unique_certs={c3_417['n_unique_certs']}")
-    print(f"  Exact alpha(Q_3x3; 417/1000) = {float(c3_417['alpha_exact']):.8f} <= {c3_417['int_lhs']}/{c3_417['int_rhs']} (~{float(c3_417['alpha_int_upper']):.8f}) < 1")
-    print(f"  SEED threshold: a = {m3_metrics['seed_a_m0']}")
+    print(f"  |B|={c3_4184['nB']}, |Ev|={c3_4184['nEv']}, |P|={len(b3['plaqs_nat'])}, #orbits={c3_4184['n_orbits']}, #unique_certs={c3_4184['n_unique_certs']}")
+    print(f"  Integer-certified alpha(Q_3x3; 5/12)     <= {c3_5_12['int_lhs']}/{c3_5_12['int_rhs']} (~{float(c3_5_12['alpha_int_upper']):.8f}) < 1")
+    print(f"  Integer-certified alpha(Q_3x3; 523/1250) <= {c3_4184['int_lhs']}/{c3_4184['int_rhs']} (~{float(c3_4184['alpha_int_upper']):.8f}) < 1")
+    print(f"  SEED threshold at 5/12:     a = {m3_5_12['seed_a_m0']}, IR-X-DIAM: rho={m3_5_12['rho_diam']}, alpha_poly={float(m3_5_12['alpha_poly']):.6f}")
+    print(f"  SEED threshold at 523/1250: a = {m3_4184['seed_a_m0']}, IR-X-DIAM: rho={m3_4184['rho_diam']}, alpha_poly={float(m3_4184['alpha_poly']):.6f}")
 
-    # 2. Q_{4x4} at beta = 423/1000 = 0.423 and beta = 4237/10000 = 0.4237
-    print("\n=== Building & Certifying Q_{4x4} at beta = 423/1000 and beta = 4237/10000 ===", flush=True)
+    lean3_path = os.path.join(out_dir, "SquareBlock3x3StrongEdge4184.lean")
+    generate_lean_file(
+        lean3_path,
+        "Carbon2.SquareBlock3x3StrongEdge4184",
+        "square_block_3x3_4184_passes",
+        b3,
+        c3_4184,
+        batch_size=25,
+    )
+    print(f"  Wrote standalone Lean 4 certificate: {lean3_path} ({os.path.getsize(lean3_path)} bytes)")
+
+    # 2. Q_{4x4} at beta = 423/1000 = 0.423 and beta = 2119/5000 = 0.4238
+    print("\n=== Building & Certifying Q_{4x4} at beta = 423/1000 and beta = 2119/5000 = 0.4238 ===", flush=True)
     b4 = build_block_data(4)
     L4 = verify_torus_injectivity(b4)
-    c4_4237 = certify_block_at_beta(b4, Fraction(4237, 10000), 100_000_000)
-    c4_423 = certify_block_at_beta(b4, Fraction(423, 1000), 10_000_000, cached_orbit_forests=c4_4237["orbit_map"])
-    m4_metrics_423 = compute_seed_and_irx_metrics(4, Fraction(423, 1000), c4_423["alpha_int_upper"])
-    m4_metrics_4237 = compute_seed_and_irx_metrics(4, Fraction(4237, 10000), c4_4237["alpha_int_upper"])
+    c4_4238 = certify_block_at_beta(b4, Fraction(2119, 5000), 100_000_000)
+    c4_423 = certify_block_at_beta(b4, Fraction(423, 1000), 10_000_000, cached_orbit_forests=c4_4238["orbit_map"])
+    m4_423 = compute_seed_and_irx_metrics(b4, c4_423)
+    m4_4238 = compute_seed_and_irx_metrics(b4, c4_4238)
     print(f"  Torus injectivity verified for all periods >= {L4}")
-    print(f"  |B|={c4_4237['nB']}, |Ev|={c4_4237['nEv']}, #orbits={c4_4237['n_orbits']}, #unique_certs={c4_4237['n_unique_certs']}")
-    print(f"  Exact alpha(Q_4x4; 423/1000)   = {float(c4_423['alpha_exact']):.8f} <= {c4_423['int_lhs']}/{c4_423['int_rhs']} (~{float(c4_423['alpha_int_upper']):.8f}) < 1")
-    print(f"  Exact alpha(Q_4x4; 4237/10000) = {float(c4_4237['alpha_exact']):.8f} <= {c4_4237['int_lhs']}/{c4_4237['int_rhs']} (~{float(c4_4237['alpha_int_upper']):.8f}) < 1")
-    print(f"  SEED threshold at 0.423:  a = {m4_metrics_423['seed_a_m0']}; IR-X-DIAM ball: delta_beta={m4_metrics_423['delta_beta']} (~{float(m4_metrics_423['delta_beta']):.6f}), rho_diam={float(m4_metrics_423['rho_diam']):.6f}, alpha_eff={float(m4_metrics_423['alpha_eff']):.6f}")
-    print(f"  SEED threshold at 0.4237: a = {m4_metrics_4237['seed_a_m0']}")
+    print(f"  |B|={c4_4238['nB']}, |Ev|={c4_4238['nEv']}, |P|={len(b4['plaqs_nat'])}, #orbits={c4_4238['n_orbits']}, #unique_certs={c4_4238['n_unique_certs']}")
+    print(f"  Integer-certified alpha(Q_4x4; 423/1000)  <= {c4_423['int_lhs']}/{c4_423['int_rhs']} (~{float(c4_423['alpha_int_upper']):.8f}) < 1")
+    print(f"  Integer-certified alpha(Q_4x4; 2119/5000) <= {c4_4238['int_lhs']}/{c4_4238['int_rhs']} (~{float(c4_4238['alpha_int_upper']):.8f}) < 1")
+    print(f"  SEED threshold at 0.423:  a = {m4_423['seed_a_m0']}; IR-X-DIAM: Mmax={float(m4_423['Mmax']):.4f}, rho={m4_423['rho_diam']}, alpha_poly={float(m4_423['alpha_poly']):.6f}, mu={float(m4_423['mu_decay']):.6f}")
+    print(f"  SEED threshold at 0.4238: a = {m4_4238['seed_a_m0']}; IR-X-DIAM: Mmax={float(m4_4238['Mmax']):.4f}, rho={m4_4238['rho_diam']}, alpha_poly={float(m4_4238['alpha_poly']):.6f}, mu={float(m4_4238['mu_decay']):.6f}")
 
-    lean4_path = os.path.join(out_dir, "SquareBlock4x4StrongEdge4237.lean")
+    lean4_path = os.path.join(out_dir, "SquareBlock4x4StrongEdge4238.lean")
     generate_lean_file(
         lean4_path,
-        "Carbon2.SquareBlock4x4StrongEdge4237",
-        "square_block_4x4_4237_passes",
+        "Carbon2.SquareBlock4x4StrongEdge4238",
+        "square_block_4x4_4238_passes",
         b4,
-        c4_4237,
+        c4_4238,
         batch_size=25,
     )
     print(f"  Wrote standalone Lean 4 certificate: {lean4_path} ({os.path.getsize(lean4_path)} bytes)")
 
-    # 3. Q_{5x5} at beta = 17/40 = 0.425 and beta = 213/500 = 0.426
-    print("\n=== Building & Certifying Q_{5x5} at beta = 17/40 = 0.425 and beta = 213/500 = 0.426 ===", flush=True)
+    # 3. Q_{5x5} at beta = 17/40 = 0.425, beta = 213/500 = 0.426, and beta = 533/1250 = 0.4264
+    print("\n=== Building & Certifying Q_{5x5} at beta = 17/40 = 0.425, 213/500 = 0.426, and 533/1250 = 0.4264 ===", flush=True)
     b5 = build_block_data(5)
     L5 = verify_torus_injectivity(b5)
-    c5_426 = certify_block_at_beta(b5, Fraction(213, 500), 1_000_000_000)
+    c5_426 = certify_block_at_beta(b5, Fraction(213, 500), 10_000_000)
     c5_425 = certify_block_at_beta(b5, Fraction(17, 40), 10_000_000, cached_orbit_forests=c5_426["orbit_map"])
-    m5_metrics_425 = compute_seed_and_irx_metrics(5, Fraction(17, 40), c5_425["alpha_int_upper"])
-    m5_metrics_426 = compute_seed_and_irx_metrics(5, Fraction(213, 500), c5_426["alpha_int_upper"])
+    c5_4264 = certify_block_at_beta(b5, Fraction(533, 1250), 1_000_000_000, cached_orbit_forests=c5_426["orbit_map"])
+    m5_425 = compute_seed_and_irx_metrics(b5, c5_425)
+    m5_426 = compute_seed_and_irx_metrics(b5, c5_426)
+    m5_4264 = compute_seed_and_irx_metrics(b5, c5_4264)
     print(f"  Torus injectivity verified for all periods >= {L5}")
-    print(f"  |B|={c5_426['nB']}, |Ev|={c5_426['nEv']}, #orbits={c5_426['n_orbits']}, #unique_certs={c5_426['n_unique_certs']}")
-    print(f"  Exact alpha(Q_5x5; 17/40)   = {float(c5_425['alpha_exact']):.8f} <= {c5_425['int_lhs']}/{c5_425['int_rhs']} (~{float(c5_425['alpha_int_upper']):.8f}) < 1")
-    print(f"  Exact alpha(Q_5x5; 213/500) = {float(c5_426['alpha_exact']):.8f} <= {c5_426['int_lhs']}/{c5_426['int_rhs']} (~{float(c5_426['alpha_int_upper']):.8f}) < 1")
-    print(f"  SEED threshold at 17/40=0.425:   a = {m5_metrics_425['seed_a_m0']}; IR-X-DIAM ball: delta_beta={m5_metrics_425['delta_beta']} (~{float(m5_metrics_425['delta_beta']):.6f}), rho_diam={float(m5_metrics_425['rho_diam']):.6f}, alpha_eff={float(m5_metrics_425['alpha_eff']):.6f}")
-    print(f"  SEED threshold at 213/500=0.426: a = {m5_metrics_426['seed_a_m0']}")
+    print(f"  |B|={c5_426['nB']}, |Ev|={c5_426['nEv']}, |P|={len(b5['plaqs_nat'])}, #orbits={c5_426['n_orbits']}, #unique_certs={c5_426['n_unique_certs']}")
+    print(f"  Integer-certified alpha(Q_5x5; 17/40)    <= {c5_425['int_lhs']}/{c5_425['int_rhs']} (~{float(c5_425['alpha_int_upper']):.8f}) < 1")
+    print(f"  Integer-certified alpha(Q_5x5; 213/500)  <= {c5_426['int_lhs']}/{c5_426['int_rhs']} (~{float(c5_426['alpha_int_upper']):.8f}) < 1")
+    print(f"  Integer-certified alpha(Q_5x5; 533/1250) <= {c5_4264['int_lhs']}/{c5_4264['int_rhs']} (~{float(c5_4264['alpha_int_upper']):.8f}) < 1")
+    print(f"  SEED threshold at 17/40=0.425:    a = {m5_425['seed_a_m0']}; IR-X-DIAM: Mmax={float(m5_425['Mmax']):.4f}, rho={m5_425['rho_diam']}, alpha_poly={float(m5_425['alpha_poly']):.6f}, mu={float(m5_425['mu_decay']):.6f}")
+    print(f"  SEED threshold at 213/500=0.426:  a = {m5_426['seed_a_m0']}; IR-X-DIAM: Mmax={float(m5_426['Mmax']):.4f}, rho={m5_426['rho_diam']}, alpha_poly={float(m5_426['alpha_poly']):.6f}, mu={float(m5_426['mu_decay']):.6f}")
+    print(f"  SEED threshold at 533/1250=0.4264: a = {m5_4264['seed_a_m0']}; IR-X-DIAM: Mmax={float(m5_4264['Mmax']):.4f}, rho={m5_4264['rho_diam']}, alpha_poly={float(m5_4264['alpha_poly']):.6f}, mu={float(m5_4264['mu_decay']):.6f}")
 
-    lean5_path = os.path.join(out_dir, "SquareBlock5x5StrongEdge426.lean")
+    lean5_path = os.path.join(out_dir, "SquareBlock5x5StrongEdge4264.lean")
     generate_lean_file(
         lean5_path,
-        "Carbon2.SquareBlock5x5StrongEdge426",
-        "square_block_5x5_426_passes",
+        "Carbon2.SquareBlock5x5StrongEdge4264",
+        "square_block_5x5_4264_passes",
         b5,
-        c5_426,
+        c5_4264,
         batch_size=25,
     )
     print(f"  Wrote standalone Lean 4 certificate: {lean5_path} ({os.path.getsize(lean5_path)} bytes)")

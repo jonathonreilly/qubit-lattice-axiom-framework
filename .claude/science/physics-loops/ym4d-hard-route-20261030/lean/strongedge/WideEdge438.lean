@@ -10608,7 +10608,202 @@ where
   go (last : Nat) : List Nat → List Nat
     | [] => []
     | x :: xs => if last == x then go last xs else x :: go x xs
-def order (xs : List Nat) := xs.mergeSort (fun x y => decide (x ≤ y))
+/-- Repair: `List.mergeSort` is defined by well-founded recursion and does
+not reduce in the kernel. `order` is now a structural bottom-up merge sort
+(`mergeOrdSort`); `order_eq_mergeSort` proves it equal to the original
+definition `xs.mergeSort (fun x y => decide (x ≤ y))`. The insertion sort
+below serves only as the out-of-fuel fallback. -/
+def insertOrd (x : Nat) : List Nat → List Nat
+  | [] => [x]
+  | y :: ys => if x ≤ y then x :: y :: ys else y :: insertOrd x ys
+def insertionOrd : List Nat → List Nat
+  | [] => []
+  | x :: xs => insertOrd x (insertionOrd xs)
+
+theorem insertOrd_perm (x : Nat) : ∀ l : List Nat, List.Perm (insertOrd x l) (x :: l)
+  | [] => List.Perm.refl _
+  | y :: ys => by
+    unfold insertOrd
+    split
+    · exact List.Perm.refl _
+    · exact ((insertOrd_perm x ys).cons y).trans (List.Perm.swap x y ys)
+
+theorem insertionOrd_perm : ∀ l : List Nat, List.Perm (insertionOrd l) l
+  | [] => List.Perm.refl _
+  | x :: xs => (insertOrd_perm x _).trans ((insertionOrd_perm xs).cons x)
+
+theorem insertOrd_sorted (x : Nat) : ∀ l : List Nat, l.Pairwise (· ≤ ·) →
+    (insertOrd x l).Pairwise (· ≤ ·)
+  | [], _ => List.pairwise_singleton _ _
+  | y :: ys, h => by
+    unfold insertOrd
+    split
+    · rename_i hxy
+      refine List.pairwise_cons.mpr ⟨?_, h⟩
+      intro z hz
+      rcases List.mem_cons.mp hz with rfl | hz
+      · exact hxy
+      · exact Nat.le_trans hxy (List.pairwise_cons.mp h |>.1 z hz)
+    · rename_i hxy
+      have hc := List.pairwise_cons.mp h
+      refine List.pairwise_cons.mpr ⟨?_, insertOrd_sorted x ys hc.2⟩
+      intro z hz
+      rcases List.mem_cons.mp ((insertOrd_perm x ys).mem_iff.mp hz) with rfl | hz
+      · exact Nat.le_of_lt (Nat.gt_of_not_le hxy)
+      · exact hc.1 z hz
+
+theorem insertionOrd_sorted : ∀ l : List Nat, (insertionOrd l).Pairwise (· ≤ ·)
+  | [] => List.Pairwise.nil
+  | x :: xs => insertOrd_sorted x _ (insertionOrd_sorted xs)
+
+theorem sorted_perm_eq : ∀ {l₁ l₂ : List Nat}, l₁.Pairwise (· ≤ ·) → l₂.Pairwise (· ≤ ·) →
+    List.Perm l₁ l₂ → l₁ = l₂
+  | [], [], _, _, _ => rfl
+  | [], _ :: _, _, _, p => absurd p.length_eq (fun h => Nat.noConfusion h)
+  | _ :: _, [], _, _, p => absurd p.length_eq (fun h => Nat.noConfusion h)
+  | a :: as, b :: bs, h₁, h₂, p => by
+    have c₁ := List.pairwise_cons.mp h₁
+    have c₂ := List.pairwise_cons.mp h₂
+    have hab : a = b := by
+      have ha : a ∈ b :: bs := p.mem_iff.mp (List.mem_cons_self ..)
+      have hb : b ∈ a :: as := p.mem_iff.mpr (List.mem_cons_self ..)
+      rcases List.mem_cons.mp ha with h | ha
+      · exact h
+      · rcases List.mem_cons.mp hb with h | hb
+        · exact h.symm
+        · exact Nat.le_antisymm (c₁.1 b hb) (c₂.1 a ha)
+    subst hab
+    rw [sorted_perm_eq c₁.2 c₂.2 (List.Perm.cons_inv p)]
+
+/-- Merge with fuel; the fallback keeps the result sorted for any fuel. -/
+def mergeOrd : Nat → List Nat → List Nat → List Nat
+  | 0, xs, ys => insertionOrd (xs ++ ys)
+  | _+1, [], ys => ys
+  | _+1, x :: xs, [] => x :: xs
+  | n+1, x :: xs, y :: ys =>
+    if x ≤ y then x :: mergeOrd n xs (y :: ys) else y :: mergeOrd n (x :: xs) ys
+def mergePairs : List (List Nat) → List (List Nat)
+  | a :: b :: rest => mergeOrd (a.length + b.length) a b :: mergePairs rest
+  | ls => ls
+def mergeRounds : List (List Nat) → Nat → List Nat
+  | [], _ => []
+  | [a], _ => a
+  | a :: b :: rest, 0 => insertionOrd (a :: b :: rest).flatten
+  | a :: b :: rest, n+1 => mergeRounds (mergePairs (a :: b :: rest)) n
+/-- Bottom-up structural merge sort. -/
+def mergeOrdSort (xs : List Nat) : List Nat := mergeRounds (xs.map fun x => [x]) xs.length
+
+theorem mergeOrd_perm : ∀ (n : Nat) (xs ys : List Nat), List.Perm (mergeOrd n xs ys) (xs ++ ys)
+  | 0, xs, ys => insertionOrd_perm _
+  | _+1, [], ys => List.Perm.refl ys
+  | _+1, x :: xs, [] => by rw [List.append_nil]; exact List.Perm.refl _
+  | n+1, x :: xs, y :: ys => by
+    unfold mergeOrd
+    split
+    · exact (mergeOrd_perm n xs (y :: ys)).cons x
+    · exact ((mergeOrd_perm n (x :: xs) ys).cons y).trans List.perm_middle.symm
+
+theorem mergeOrd_sorted : ∀ (n : Nat) (xs ys : List Nat), xs.Pairwise (· ≤ ·) →
+    ys.Pairwise (· ≤ ·) → (mergeOrd n xs ys).Pairwise (· ≤ ·)
+  | 0, xs, ys, _, _ => insertionOrd_sorted _
+  | _+1, [], _, _, hy => hy
+  | _+1, _ :: _, [], hx, _ => hx
+  | n+1, x :: xs, y :: ys, hx, hy => by
+    have cx := List.pairwise_cons.mp hx
+    have cy := List.pairwise_cons.mp hy
+    unfold mergeOrd
+    split
+    · rename_i hxy
+      refine List.pairwise_cons.mpr ⟨?_, mergeOrd_sorted n xs (y :: ys) cx.2 hy⟩
+      intro z hz
+      rcases List.mem_append.mp ((mergeOrd_perm n xs (y :: ys)).mem_iff.mp hz) with hz | hz
+      · exact cx.1 z hz
+      · rcases List.mem_cons.mp hz with rfl | hz
+        · exact hxy
+        · exact Nat.le_trans hxy (cy.1 z hz)
+    · rename_i hxy
+      have hyx : y ≤ x := Nat.le_of_lt (Nat.gt_of_not_le hxy)
+      refine List.pairwise_cons.mpr ⟨?_, mergeOrd_sorted n (x :: xs) ys hx cy.2⟩
+      intro z hz
+      rcases List.mem_append.mp ((mergeOrd_perm n (x :: xs) ys).mem_iff.mp hz) with hz | hz
+      · rcases List.mem_cons.mp hz with rfl | hz
+        · exact hyx
+        · exact Nat.le_trans hyx (cx.1 z hz)
+      · exact cy.1 z hz
+
+theorem mergePairs_perm : ∀ ls : List (List Nat),
+    List.Perm (mergePairs ls).flatten ls.flatten
+  | [] => List.Perm.refl _
+  | [_] => List.Perm.refl _
+  | a :: b :: rest => by
+    show List.Perm (mergeOrd (a.length + b.length) a b ++ (mergePairs rest).flatten)
+      (a ++ (b ++ rest.flatten))
+    rw [← List.append_assoc]
+    exact (mergeOrd_perm _ a b).append (mergePairs_perm rest)
+
+theorem mergePairs_sorted : ∀ ls : List (List Nat), (∀ l ∈ ls, l.Pairwise (· ≤ ·)) →
+    ∀ l ∈ mergePairs ls, l.Pairwise (· ≤ ·)
+  | [], h => h
+  | [_], h => h
+  | a :: b :: rest, h => by
+    intro l hl
+    rcases List.mem_cons.mp hl with rfl | hl
+    · exact mergeOrd_sorted _ a b (h a (List.mem_cons_self ..))
+        (h b (List.mem_cons_of_mem _ (List.mem_cons_self ..)))
+    · exact mergePairs_sorted rest
+        (fun l hl => h l (List.mem_cons_of_mem _ (List.mem_cons_of_mem _ hl))) l hl
+
+theorem mergeRounds_perm : ∀ (ls : List (List Nat)) (n : Nat),
+    List.Perm (mergeRounds ls n) ls.flatten
+  | [], _ => by rw [mergeRounds]; exact List.Perm.refl _
+  | [a], _ => by
+    rw [mergeRounds]
+    show List.Perm a (a ++ [])
+    rw [List.append_nil]
+  | _ :: _ :: _, 0 => by rw [mergeRounds]; exact insertionOrd_perm _
+  | a :: b :: rest, n+1 => by
+    rw [mergeRounds]
+    exact (mergeRounds_perm _ n).trans (mergePairs_perm (a :: b :: rest))
+
+theorem mergeRounds_sorted : ∀ (ls : List (List Nat)) (n : Nat),
+    (∀ l ∈ ls, l.Pairwise (· ≤ ·)) → (mergeRounds ls n).Pairwise (· ≤ ·)
+  | [], _, _ => by rw [mergeRounds]; exact List.Pairwise.nil
+  | [a], _, h => by rw [mergeRounds]; exact h a (List.mem_cons_self ..)
+  | _ :: _ :: _, 0, _ => by rw [mergeRounds]; exact insertionOrd_sorted _
+  | a :: b :: rest, n+1, h => by
+    rw [mergeRounds]
+    exact mergeRounds_sorted _ n (mergePairs_sorted (a :: b :: rest) h)
+
+theorem flatten_singletons : ∀ xs : List Nat, (xs.map fun x => [x]).flatten = xs
+  | [] => rfl
+  | x :: xs => congrArg (List.cons x) (flatten_singletons xs)
+
+theorem mergeOrdSort_perm (xs : List Nat) : List.Perm (mergeOrdSort xs) xs := by
+  have h := mergeRounds_perm (xs.map fun x => [x]) xs.length
+  rw [flatten_singletons] at h
+  exact h
+
+theorem mergeOrdSort_sorted (xs : List Nat) : (mergeOrdSort xs).Pairwise (· ≤ ·) :=
+  mergeRounds_sorted _ _ (fun l hl => by
+    obtain ⟨x, _, rfl⟩ := List.mem_map.mp hl
+    exact List.pairwise_singleton _ _)
+
+/-- Irreducible for the elaborator, as `List.mergeSort` was; the kernel
+still evaluates it. -/
+@[irreducible] def order (xs : List Nat) := mergeOrdSort xs
+
+theorem order_eq_mergeSort (xs : List Nat) :
+    order xs = xs.mergeSort (fun x y => decide (x ≤ y)) := by
+  unfold order
+  apply sorted_perm_eq (mergeOrdSort_sorted xs)
+  · exact (List.pairwise_mergeSort (le := fun x y : Nat => decide (x ≤ y))
+      (fun a b c hab hbc => decide_eq_true (Nat.le_trans (of_decide_eq_true hab) (of_decide_eq_true hbc)))
+      (fun a b => by
+        cases Nat.le_total a b with
+        | inl h => simp [h]
+        | inr h => simp [h]) xs).imp
+      (fun h => of_decide_eq_true h)
+  · exact (mergeOrdSort_perm xs).trans (List.mergeSort_perm xs _).symm
 def setOfCodes (xs : List Nat) := uniqueSorted (order xs)
 def star (p : Nat) := dirs.flatMap fun d => [edge p d, edge (p-stride d) d]
 def blockCodes := (List.range 400).map edgeOf
@@ -12258,10 +12453,10 @@ def tileResponse (faces : Faces) (c : Tile) : Nat :=
     (c.members.zip c.costs.val.tail).foldl (fun s uv =>
       s + (faces.filter (fun f => f.contains uv.1)).length * uv.2) 0
 
-def terms (w : Witness) (omit : Nat) (faces : Faces) : List Nat :=
-  ((faces.flatten.map (label w)).filter (fun k => k != 0 && k != omit)).eraseDups
-def response (w : Witness) (omit : Nat) (faces : Faces) :=
-  (terms w omit faces).foldl (fun s k => s + tileResponse faces (tile w k)) 0
+def terms (w : Witness) (skipLabel : Nat) (faces : Faces) : List Nat :=
+  ((faces.flatten.map (label w)).filter (fun k => k != 0 && k != skipLabel)).eraseDups
+def response (w : Witness) (skipLabel : Nat) (faces : Faces) :=
+  (terms w skipLabel faces).foldl (fun s k => s + tileResponse faces (tile w k)) 0
 def lhs (w : Witness) (i : Nat) := weight w i * scaleT^2
 def rhs (w : Witness) (i : Nat) :=
   unitCost + response w (label w i) (insideFaces i).val
@@ -12590,7 +12785,7 @@ private def price153 : Exact (prices [7028914246]) :=
   ⟨[0, 769666109937000000000000000000000], by decide +kernel⟩
 private def price154 : Exact (prices [7202170835]) :=
   ⟨[0, 788637706432500000000000000000000], by decide +kernel⟩
-private def w0 : Witness where
+private def wit0 : Witness where
   rep := 52360
   orbitCodes := ⟨[52360, 52361, 52392, 52397, 52873, 52909, 52936, 52968], by decide +kernel⟩
   outsideFaces := ⟨[[384, 400, 392], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -12947,7 +13142,7 @@ private def price308 : Exact (prices [3419941715]) :=
   ⟨[0, 374483617792500000000000000000000], by decide +kernel⟩
 private def price309 : Exact (prices [7125745734]) :=
   ⟨[0, 780269157873000000000000000000000], by decide +kernel⟩
-private def w1 : Witness where
+private def wit1 : Witness where
   rep := 51400
   orbitCodes := ⟨[35981, 36009, 36040, 36072, 36488, 36493, 36520, 36521, 51341, 51369, 51400, 51432, 51848, 51853, 51880, 51881, 53389, 53417, 53448, 53480, 53896, 53901, 53928, 53929, 68749, 68777, 68808, 68840, 69256, 69261, 69288, 69289], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [384, 400, 4], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -13302,7 +13497,7 @@ private def price462 : Exact (prices [7224783995]) :=
   ⟨[0, 791113847452500000000000000000000], by decide +kernel⟩
 private def price463 : Exact (prices [6928599174]) :=
   ⟨[0, 758681609553000000000000000000000], by decide +kernel⟩
-private def w2 : Witness where
+private def wit2 : Witness where
   rep := 51402
   orbitCodes := ⟨[35983, 36011, 36043, 36079, 36491, 36527, 36559, 36587, 51342, 51370, 51402, 51438, 51850, 51886, 51918, 51946, 52366, 52367, 52394, 52395, 52426, 52427, 52462, 52463, 52874, 52875, 52910, 52911, 52942, 52943, 52970, 52971], by decide +kernel⟩
   outsideFaces := ⟨[[4, 400, 384], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -13653,7 +13848,7 @@ private def price614 : Exact (prices [3553138286]) :=
   ⟨[0, 389068642317000000000000000000000], by decide +kernel⟩
 private def price615 : Exact (prices [3311890468]) :=
   ⟨[0, 362652006246000000000000000000000], by decide +kernel⟩
-private def w3 : Witness where
+private def wit3 : Witness where
   rep := 52425
   orbitCodes := ⟨[52364, 52388, 52425, 52461, 52809, 52845, 52940, 52964], by decide +kernel⟩
   outsideFaces := ⟨[[1, 384, 385], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -14002,7 +14197,7 @@ private def price765 : Exact (prices [7214444013, 6953728940]) :=
   ⟨[1093149112090046047454000000000000, 874810335069456416903000000000000, 849266504171454642773000000000000], by decide +kernel⟩
 private def price766 : Exact (prices [7506339244]) :=
   ⟨[0, 821944147218000000000000000000000], by decide +kernel⟩
-private def w4 : Witness where
+private def wit4 : Witness where
   rep := 51464
   orbitCodes := ⟨[35985, 36005, 36104, 36136, 36424, 36456, 36497, 36517, 51345, 51365, 51464, 51496, 51784, 51816, 51857, 51877, 53393, 53413, 53512, 53544, 53832, 53864, 53905, 53925, 68753, 68773, 68872, 68904, 69192, 69224, 69265, 69285], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [385, 400, 10], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -14359,7 +14554,7 @@ private def price920 : Exact (prices [2803323991, 3005229782]) :=
   ⟨[448372440375155931433000000000000, 343525843316046283246000000000000, 363305883073330979288000000000000], by decide +kernel⟩
 private def price921 : Exact (prices [3078956680]) :=
   ⟨[0, 337145756460000000000000000000000], by decide +kernel⟩
-private def w5 : Witness where
+private def wit5 : Witness where
   rep := 51466
   orbitCodes := ⟨[35987, 36007, 36107, 36143, 36427, 36463, 36563, 36583, 51346, 51366, 51466, 51502, 51786, 51822, 51922, 51942, 52370, 52371, 52390, 52391, 52490, 52491, 52526, 52527, 52810, 52811, 52846, 52847, 52946, 52947, 52966, 52967], by decide +kernel⟩
   outsideFaces := ⟨[[10, 400, 385], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -14716,7 +14911,7 @@ private def price1075 : Exact (prices [2644238863, 2582188765]) :=
   ⟨[403246398805524624104000000000000, 321031628232012257703000000000000, 314951526325151539423000000000000], by decide +kernel⟩
 private def price1076 : Exact (prices [2914906364]) :=
   ⟨[0, 319182246858000000000000000000000], by decide +kernel⟩
-private def w6 : Witness where
+private def wit6 : Witness where
   rep := 52489
   orbitCodes := ⟨[52368, 52384, 52489, 52525, 52745, 52781, 52944, 52960], by decide +kernel⟩
   outsideFaces := ⟨[[7, 385, 386], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -15071,7 +15266,7 @@ private def price1229 : Exact (prices [4212249876]) :=
   ⟨[0, 461241361422000000000000000000000], by decide +kernel⟩
 private def price1230 : Exact (prices [3794704381]) :=
   ⟨[0, 415520129719500000000000000000000], by decide +kernel⟩
-private def w7 : Witness where
+private def wit7 : Witness where
   rep := 51528
   orbitCodes := ⟨[35989, 36001, 36168, 36200, 36360, 36392, 36501, 36513, 51349, 51361, 51528, 51560, 51720, 51752, 51861, 51873, 53397, 53409, 53576, 53608, 53768, 53800, 53909, 53921, 68757, 68769, 68936, 68968, 69128, 69160, 69269, 69281], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [386, 400, 16], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -15432,7 +15627,7 @@ private def price1386 : Exact (prices [2630570699, 2919908767]) :=
   ⟨[431142616280614715198000000000000, 323545679836183328063000000000000, 351890154031916930851000000000000], by decide +kernel⟩
 private def price1387 : Exact (prices [2928255871]) :=
   ⟨[0, 320644017874500000000000000000000], by decide +kernel⟩
-private def w8 : Witness where
+private def wit8 : Witness where
   rep := 51530
   orbitCodes := ⟨[35991, 36003, 36171, 36207, 36363, 36399, 36567, 36579, 51350, 51362, 51530, 51566, 51722, 51758, 51926, 51938, 52374, 52375, 52386, 52387, 52554, 52555, 52590, 52591, 52746, 52747, 52782, 52783, 52950, 52951, 52962, 52963], by decide +kernel⟩
   outsideFaces := ⟨[[16, 400, 386], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -15785,7 +15980,7 @@ private def price1539 : Exact (prices [3925744282, 3141399961]) :=
   ⟨[560564418740373080183000000000000, 468446214107145222895000000000000, 391600853766890186626000000000000], by decide +kernel⟩
 private def price1540 : Exact (prices [3110446523]) :=
   ⟨[0, 340593894268500000000000000000000], by decide +kernel⟩
-private def w9 : Witness where
+private def wit9 : Witness where
   rep := 52553
   orbitCodes := ⟨[52372, 52380, 52553, 52589, 52681, 52717, 52948, 52956], by decide +kernel⟩
   outsideFaces := ⟨[[13, 386, 387], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -16146,7 +16341,7 @@ private def price1696 : Exact (prices [3933233509]) :=
   ⟨[0, 430689069235500000000000000000000], by decide +kernel⟩
 private def price1697 : Exact (prices [7570649896, 10475633678]) :=
   ⟨[1456613026844990397382000000000000, 955842295672834054996000000000000, 1240520845345906208920000000000000], by decide +kernel⟩
-private def w10 : Witness where
+private def wit10 : Witness where
   rep := 51592
   orbitCodes := ⟨[35993, 35997, 36232, 36264, 36296, 36328, 36505, 36509, 51353, 51357, 51592, 51624, 51656, 51688, 51865, 51869, 53401, 53405, 53640, 53672, 53704, 53736, 53913, 53917, 68761, 68765, 69000, 69032, 69064, 69096, 69273, 69277], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [387, 400, 22], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -16503,7 +16698,7 @@ private def price1851 : Exact (prices [3195655760]) :=
   ⟨[0, 349924305720000000000000000000000], by decide +kernel⟩
 private def price1852 : Exact (prices [2982819501]) :=
   ⟨[0, 326618735359500000000000000000000], by decide +kernel⟩
-private def w11 : Witness where
+private def wit11 : Witness where
   rep := 51594
   orbitCodes := ⟨[35995, 35999, 36235, 36271, 36299, 36335, 36571, 36575, 51354, 51358, 51594, 51630, 51658, 51694, 51930, 51934, 52378, 52379, 52382, 52383, 52618, 52619, 52654, 52655, 52682, 52683, 52718, 52719, 52954, 52955, 52958, 52959], by decide +kernel⟩
   outsideFaces := ⟨[[22, 400, 387], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -16862,7 +17057,7 @@ private def price2007 : Exact (prices [6023629239, 4827887229]) :=
   ⟨[860499681941254244016000000000000, 718870643119820933355000000000000, 601719768956628851655000000000000], by decide +kernel⟩
 private def price2008 : Exact (prices [5043658192, 4814713707]) :=
   ⟨[760625277782442321082000000000000, 611033097079031786654000000000000, 588602968392617618520000000000000], by decide +kernel⟩
-private def w12 : Witness where
+private def wit12 : Witness where
   rep := 52617
   orbitCodes := ⟨[52376, 52617, 52653, 52952], by decide +kernel⟩
   outsideFaces := ⟨[[19, 387, 388], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -17219,7 +17414,7 @@ private def price2162 : Exact (prices [5100018661]) :=
   ⟨[0, 558452043379500000000000000000000], by decide +kernel⟩
 private def price2163 : Exact (prices [3573664349]) :=
   ⟨[0, 391316246215500000000000000000000], by decide +kernel⟩
-private def w13 : Witness where
+private def wit13 : Witness where
   rep := 35022
   orbitCodes := ⟨[35022, 35023, 35050, 35051, 35470, 35471, 35498, 35499, 36046, 36074, 36494, 36522, 37071, 37099, 37519, 37547, 51407, 51435, 51855, 51883, 53455, 53483, 53903, 53931, 67790, 67818, 68238, 68266, 68814, 68842, 69262, 69290], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [4, 400, 5], [400, 400, 400]], by decide +kernel⟩
@@ -17576,7 +17771,7 @@ private def price2317 : Exact (prices [5412287077, 5413554854]) :=
   ⟨[835270682660182200858000000000000, 658610835508576363891000000000000, 658735136115811703636000000000000], by decide +kernel⟩
 private def price2318 : Exact (prices [2686908563, 2981424663]) :=
   ⟨[440270145770300083422000000000000, 330462795463786543415000000000000, 359314532866854719771000000000000], by decide +kernel⟩
-private def w14 : Witness where
+private def wit14 : Witness where
   rep := 51404
   orbitCodes := ⟨[36044, 36045, 36068, 36073, 36429, 36457, 36492, 36516, 51404, 51405, 51428, 51433, 51789, 51817, 51852, 51876, 53452, 53453, 53476, 53481, 53837, 53865, 53900, 53924, 68812, 68813, 68836, 68841, 69197, 69225, 69260, 69284], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [0, 4, 52], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -17925,7 +18120,7 @@ private def price2468 : Exact (prices [6677588249, 6466868284]) :=
   ⟨[1014164002346729049894000000000000, 810073795198152200843000000000000, 789427667204606172385000000000000], by decide +kernel⟩
 private def price2469 : Exact (prices [2811223511, 3038216777]) :=
   ⟨[452189258077878913588000000000000, 344785864883719223321000000000000, 367023391982303821353000000000000], by decide +kernel⟩
-private def w15 : Witness where
+private def wit15 : Witness where
   rep := 35086
   orbitCodes := ⟨[35026, 35027, 35046, 35047, 35086, 35087, 35114, 35115, 35406, 35407, 35434, 35435, 35474, 35475, 35494, 35495, 36050, 36070, 36110, 36138, 36430, 36458, 36498, 36518, 37075, 37095, 37135, 37163, 37455, 37483, 37523, 37543, 51411, 51431, 51471, 51499, 51791, 51819, 51859, 51879, 53459, 53479, 53519, 53547, 53839, 53867, 53907, 53927, 67794, 67814, 67854, 67882, 68174, 68202, 68242, 68262, 68818, 68838, 68878, 68906, 69198, 69226, 69266, 69286], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [10, 400, 11], [400, 400, 400]], by decide +kernel⟩
@@ -18280,7 +18475,7 @@ private def price2622 : Exact (prices [7835095291]) :=
   ⟨[0, 857942934364500000000000000000000], by decide +kernel⟩
 private def price2623 : Exact (prices [8162463044, 5988908770]) :=
   ⟨[1139317626814502082286000000000000, 967648809662605739950000000000000, 754647479074326332752000000000000], by decide +kernel⟩
-private def w16 : Witness where
+private def wit16 : Witness where
   rep := 51468
   orbitCodes := ⟨[36049, 36069, 36108, 36132, 36428, 36433, 36452, 36453, 51409, 51429, 51468, 51492, 51788, 51793, 51812, 51813, 53457, 53477, 53516, 53540, 53836, 53841, 53860, 53861, 68817, 68837, 68876, 68900, 69196, 69201, 69220, 69221], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [6, 10, 58], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -18637,7 +18832,7 @@ private def price2777 : Exact (prices [5441345964, 5325747208]) :=
   ⟨[830737906701681230296000000000000, 660765559584904919092000000000000, 649438009027571742796000000000000], by decide +kernel⟩
 private def price2778 : Exact (prices [7566151487]) :=
   ⟨[0, 828493587826500000000000000000000], by decide +kernel⟩
-private def w17 : Witness where
+private def wit17 : Witness where
   rep := 51469
   orbitCodes := ⟨[36048, 36064, 36109, 36137, 36365, 36393, 36496, 36512, 51408, 51424, 51469, 51497, 51725, 51753, 51856, 51872, 53456, 53472, 53517, 53545, 53773, 53801, 53904, 53920, 68816, 68832, 68877, 68905, 69133, 69161, 69264, 69280], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [7, 10, 16], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -18990,7 +19185,7 @@ private def price2930 : Exact (prices [2820625027, 2905361722]) :=
   ⟨[441790014229276423382000000000000, 344235722325939757330000000000000, 352538298740171379804000000000000], by decide +kernel⟩
 private def price2931 : Exact (prices [2661309233, 2600870943]) :=
   ⟨[406004896053603548768000000000000, 323127892486993063921000000000000, 317205663991236437505000000000000], by decide +kernel⟩
-private def w18 : Witness where
+private def wit18 : Witness where
   rep := 35150
   orbitCodes := ⟨[35030, 35031, 35042, 35043, 35150, 35151, 35178, 35179, 35342, 35343, 35370, 35371, 35478, 35479, 35490, 35491, 36054, 36066, 36174, 36202, 36366, 36394, 36502, 36514, 37079, 37091, 37199, 37227, 37391, 37419, 37527, 37539, 51415, 51427, 51535, 51563, 51727, 51755, 51863, 51875, 53463, 53475, 53583, 53611, 53775, 53803, 53911, 53923, 67798, 67810, 67918, 67946, 68110, 68138, 68246, 68258, 68822, 68834, 68942, 68970, 69134, 69162, 69270, 69282], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [16, 400, 17], [400, 400, 400]], by decide +kernel⟩
@@ -19337,7 +19532,7 @@ private def price3080 : Exact (prices [4946121417]) :=
   ⟨[0, 541600295161500000000000000000000], by decide +kernel⟩
 private def price3081 : Exact (prices [3412578893]) :=
   ⟨[0, 373677388783500000000000000000000], by decide +kernel⟩
-private def w19 : Witness where
+private def wit19 : Witness where
   rep := 51532
   orbitCodes := ⟨[36053, 36065, 36172, 36196, 36364, 36388, 36437, 36449, 51413, 51425, 51532, 51556, 51724, 51748, 51797, 51809, 53461, 53473, 53580, 53604, 53772, 53796, 53845, 53857, 68821, 68833, 68940, 68964, 69132, 69156, 69205, 69217], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [12, 16, 64], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -19688,7 +19883,7 @@ private def price3232 : Exact (prices [4152154926, 4329466686]) :=
   ⟨[654401747141175306216000000000000, 507364875903915315390000000000000, 524736757787549403702000000000000], by decide +kernel⟩
 private def price3233 : Exact (prices [4630574638]) :=
   ⟨[0, 507047922861000000000000000000000], by decide +kernel⟩
-private def w20 : Witness where
+private def wit20 : Witness where
   rep := 51533
   orbitCodes := ⟨[36052, 36060, 36173, 36201, 36301, 36329, 36500, 36508, 51412, 51420, 51533, 51561, 51661, 51689, 51860, 51868, 53460, 53468, 53581, 53609, 53709, 53737, 53908, 53916, 68820, 68828, 68941, 68969, 69069, 69097, 69268, 69276], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [13, 16, 22], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -20047,7 +20242,7 @@ private def price3388 : Exact (prices [6670923313, 7187618681]) :=
   ⟨[1070741464210901977414000000000000, 817901940588150789433000000000000, 868520501366600979389000000000000], by decide +kernel⟩
 private def price3389 : Exact (prices [4615657766]) :=
   ⟨[0, 505414525377000000000000000000000], by decide +kernel⟩
-private def w21 : Witness where
+private def wit21 : Witness where
   rep := 35214
   orbitCodes := ⟨[35034, 35035, 35038, 35039, 35214, 35215, 35242, 35243, 35278, 35279, 35306, 35307, 35482, 35483, 35486, 35487, 36058, 36062, 36238, 36266, 36302, 36330, 36506, 36510, 37083, 37087, 37263, 37291, 37327, 37355, 37531, 37535, 51419, 51423, 51599, 51627, 51663, 51691, 51867, 51871, 53467, 53471, 53647, 53675, 53711, 53739, 53915, 53919, 67802, 67806, 67982, 68010, 68046, 68074, 68250, 68254, 68826, 68830, 69006, 69034, 69070, 69098, 69274, 69278], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [22, 400, 23], [400, 400, 400]], by decide +kernel⟩
@@ -20400,7 +20595,7 @@ private def price3541 : Exact (prices [3623681823]) :=
   ⟨[0, 396793159618500000000000000000000], by decide +kernel⟩
 private def price3542 : Exact (prices [6866059211]) :=
   ⟨[0, 751833483604500000000000000000000], by decide +kernel⟩
-private def w22 : Witness where
+private def wit22 : Witness where
   rep := 51596
   orbitCodes := ⟨[36057, 36061, 36236, 36260, 36300, 36324, 36441, 36445, 51417, 51421, 51596, 51620, 51660, 51684, 51801, 51805, 53465, 53469, 53644, 53668, 53708, 53732, 53849, 53853, 68825, 68829, 69004, 69028, 69068, 69092, 69209, 69213], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [18, 22, 70], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -20757,7 +20952,7 @@ private def price3696 : Exact (prices [7074707725]) :=
   ⟨[0, 774680495887500000000000000000000], by decide +kernel⟩
 private def price3697 : Exact (prices [5347525321]) :=
   ⟨[0, 585554022649500000000000000000000], by decide +kernel⟩
-private def w23 : Witness where
+private def wit23 : Witness where
   rep := 51597
   orbitCodes := ⟨[36056, 36237, 36265, 36504, 51416, 51597, 51625, 51864, 53464, 53645, 53673, 53912, 68824, 69005, 69033, 69272], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [19, 22, 28], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -21126,7 +21321,7 @@ private def price3857 : Exact (prices [4678274252]) :=
   ⟨[0, 512271030594000000000000000000000], by decide +kernel⟩
 private def price3858 : Exact (prices [3531134401, 3619082838]) :=
   ⟨[551676892425904491202000000000000, 430732007437550638942000000000000, 439349715140481204604000000000000], by decide +kernel⟩
-private def w24 : Witness where
+private def wit24 : Witness where
   rep := 35090
   orbitCodes := ⟨[35090, 35091, 35110, 35111, 35410, 35411, 35430, 35431, 36114, 36134, 36434, 36454, 37139, 37159, 37459, 37479, 51475, 51495, 51795, 51815, 53523, 53543, 53843, 53863, 67858, 67878, 68178, 68198, 68882, 68902, 69202, 69222], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [58, 400, 59], [400, 400, 400]], by decide +kernel⟩
@@ -21488,7 +21683,7 @@ private def price4014 : Exact (prices [4317820622, 5872571931]) :=
   ⟨[820130789493057529689000000000000, 543930423247561127802000000000000, 696291093574951982690000000000000], by decide +kernel⟩
 private def price4015 : Exact (prices [6429461663]) :=
   ⟨[0, 704026052098500000000000000000000], by decide +kernel⟩
-private def w25 : Witness where
+private def wit25 : Witness where
   rep := 51472
   orbitCodes := ⟨[36112, 36113, 36128, 36133, 36369, 36389, 36432, 36448, 51472, 51473, 51488, 51493, 51729, 51749, 51792, 51808, 53520, 53521, 53536, 53541, 53777, 53797, 53840, 53856, 68880, 68881, 68896, 68901, 69137, 69157, 69200, 69216], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [54, 58, 106], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -21865,7 +22060,7 @@ private def price4179 : Exact (prices [7004030039, 4936605209]) :=
   ⟨[967849444500368114716000000000000, 827950275037113777455000000000000, 625350201876473896630000000000000], by decide +kernel⟩
 private def price4180 : Exact (prices [6802102412]) :=
   ⟨[0, 744830214114000000000000000000000], by decide +kernel⟩
-private def w26 : Witness where
+private def wit26 : Witness where
   rep := 35154
   orbitCodes := ⟨[35094, 35095, 35106, 35107, 35154, 35155, 35174, 35175, 35346, 35347, 35366, 35367, 35414, 35415, 35426, 35427, 36118, 36130, 36178, 36198, 36370, 36390, 36438, 36450, 37143, 37155, 37203, 37223, 37395, 37415, 37463, 37475, 51479, 51491, 51539, 51559, 51731, 51751, 51799, 51811, 53527, 53539, 53587, 53607, 53779, 53799, 53847, 53859, 67862, 67874, 67922, 67942, 68114, 68134, 68182, 68194, 68886, 68898, 68946, 68966, 69138, 69158, 69206, 69218], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [64, 400, 65], [400, 400, 400]], by decide +kernel⟩
@@ -22243,7 +22438,7 @@ private def price4344 : Exact (prices [7276070913]) :=
   ⟨[0, 796729764973500000000000000000000], by decide +kernel⟩
 private def price4345 : Exact (prices [7210308460, 6067820202]) :=
   ⟨[1043972519293550752190000000000000, 863884892433280469192000000000000, 751966284233758910268000000000000], by decide +kernel⟩
-private def w27 : Witness where
+private def wit27 : Witness where
   rep := 51536
   orbitCodes := ⟨[36117, 36129, 36176, 36192, 36368, 36373, 36384, 36385, 51477, 51489, 51536, 51552, 51728, 51733, 51744, 51745, 53525, 53537, 53584, 53600, 53776, 53781, 53792, 53793, 68885, 68897, 68944, 68960, 69136, 69141, 69152, 69153], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [60, 64, 112], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -22603,7 +22798,7 @@ private def price4500 : Exact (prices [2624811060, 3223902368]) :=
   ⟨[462522111656446929892000000000000, 326533734170719444608000000000000, 385224647944455624300000000000000], by decide +kernel⟩
 private def price4501 : Exact (prices [4822856611]) :=
   ⟨[0, 528102798904500000000000000000000], by decide +kernel⟩
-private def w28 : Witness where
+private def wit28 : Witness where
   rep := 51537
   orbitCodes := ⟨[36116, 36124, 36177, 36197, 36305, 36325, 36436, 36444, 51476, 51484, 51537, 51557, 51665, 51685, 51796, 51804, 53524, 53532, 53585, 53605, 53713, 53733, 53844, 53852, 68884, 68892, 68945, 68965, 69073, 69093, 69204, 69212], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [61, 64, 70], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -22962,7 +23157,7 @@ private def price4656 : Exact (prices [4463262555, 5233820427]) :=
   ⟨[760636923834762661338000000000000, 552286964732662875147000000000000, 627771394569078303207000000000000], by decide +kernel⟩
 private def price4657 : Exact (prices [6486653037]) :=
   ⟨[0, 710288507551500000000000000000000], by decide +kernel⟩
-private def w29 : Witness where
+private def wit29 : Witness where
   rep := 35218
   orbitCodes := ⟨[35098, 35099, 35102, 35103, 35218, 35219, 35238, 35239, 35282, 35283, 35302, 35303, 35418, 35419, 35422, 35423, 36122, 36126, 36242, 36262, 36306, 36326, 36442, 36446, 37147, 37151, 37267, 37287, 37331, 37351, 37467, 37471, 51483, 51487, 51603, 51623, 51667, 51687, 51803, 51807, 53531, 53535, 53651, 53671, 53715, 53735, 53851, 53855, 67866, 67870, 67986, 68006, 68050, 68070, 68186, 68190, 68890, 68894, 69010, 69030, 69074, 69094, 69210, 69214], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [70, 400, 71], [400, 400, 400]], by decide +kernel⟩
@@ -23337,7 +23532,7 @@ private def price4820 : Exact (prices [3620749082, 3886779049]) :=
   ⟨[579660727242522877331000000000000, 443757541127075325377000000000000, 469819560057510743911000000000000], by decide +kernel⟩
 private def price4821 : Exact (prices [3979242404]) :=
   ⟨[0, 435727043238000000000000000000000], by decide +kernel⟩
-private def w30 : Witness where
+private def wit30 : Witness where
   rep := 51600
   orbitCodes := ⟨[36121, 36125, 36240, 36256, 36304, 36320, 36377, 36381, 51481, 51485, 51600, 51616, 51664, 51680, 51737, 51741, 53529, 53533, 53648, 53664, 53712, 53728, 53785, 53789, 68889, 68893, 69008, 69024, 69072, 69088, 69145, 69149], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [66, 70, 118], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -23703,7 +23898,7 @@ private def price4979 : Exact (prices [3292420638, 3138759666]) :=
   ⟨[496199408514419227872000000000000, 398823026957830272894000000000000, 383768635803540610302000000000000], by decide +kernel⟩
 private def price4980 : Exact (prices [3887693584]) :=
   ⟨[0, 425702447448000000000000000000000], by decide +kernel⟩
-private def w31 : Witness where
+private def wit31 : Witness where
   rep := 51601
   orbitCodes := ⟨[36120, 36241, 36261, 36440, 51480, 51601, 51621, 51800, 53528, 53649, 53669, 53848, 68888, 69009, 69029, 69208], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [67, 70, 76], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -24078,7 +24273,7 @@ private def price5143 : Exact (prices [3354777207, 4249713101]) :=
   ⟨[604609146119577399544000000000000, 418882631920963386429000000000000, 506567640850591139265000000000000], by decide +kernel⟩
 private def price5144 : Exact (prices [3923911030]) :=
   ⟨[0, 429668257785000000000000000000000], by decide +kernel⟩
-private def w32 : Witness where
+private def wit32 : Witness where
   rep := 35158
   orbitCodes := ⟨[35158, 35159, 35170, 35171, 35350, 35351, 35362, 35363, 36182, 36194, 36374, 36386, 37207, 37219, 37399, 37411, 51543, 51555, 51735, 51747, 53591, 53603, 53783, 53795, 67926, 67938, 68118, 68130, 68950, 68962, 69142, 69154], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [112, 400, 113], [400, 400, 400]], by decide +kernel⟩
@@ -24432,7 +24627,7 @@ private def price5296 : Exact (prices [5910864688, 6040622904]) :=
   ⟨[922120169812272231856000000000000, 720806412567837569656000000000000, 733521402874986288712000000000000], by decide +kernel⟩
 private def price5297 : Exact (prices [4301902114, 5381636642, 4742657729]) :=
   ⟨[914176042499369594669000000000000, 559622509158294135475632536451781, 668647032399807002717688777849897, 605727929471691408467745860703156], by decide +kernel⟩
-private def w33 : Witness where
+private def wit33 : Witness where
   rep := 51540
   orbitCodes := ⟨[36180, 36181, 36188, 36193, 36309, 36321, 36372, 36380, 51540, 51541, 51548, 51553, 51669, 51681, 51732, 51740, 53588, 53589, 53596, 53601, 53717, 53729, 53780, 53788, 68948, 68949, 68956, 68961, 69077, 69089, 69140, 69148], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [108, 112, 160], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -24811,7 +25006,7 @@ private def price5462 : Exact (prices [6499165436]) :=
   ⟨[0, 711658615242000000000000000000000], by decide +kernel⟩
 private def price5463 : Exact (prices [5342599783]) :=
   ⟨[0, 585014676238500000000000000000000], by decide +kernel⟩
-private def w34 : Witness where
+private def wit34 : Witness where
   rep := 35222
   orbitCodes := ⟨[35162, 35163, 35166, 35167, 35222, 35223, 35234, 35235, 35286, 35287, 35298, 35299, 35354, 35355, 35358, 35359, 36186, 36190, 36246, 36258, 36310, 36322, 36378, 36382, 37211, 37215, 37271, 37283, 37335, 37347, 37403, 37407, 51547, 51551, 51607, 51619, 51671, 51683, 51739, 51743, 53595, 53599, 53655, 53667, 53719, 53731, 53787, 53791, 67930, 67934, 67990, 68002, 68054, 68066, 68122, 68126, 68954, 68958, 69014, 69026, 69078, 69090, 69146, 69150], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [118, 400, 119], [400, 400, 400]], by decide +kernel⟩
@@ -25179,7 +25374,7 @@ private def price5622 : Exact (prices [6568352050, 8384355678, 5460750974]) :=
   ⟨[1301563196353418306358000000000000, 846921518565118376174867310716204, 1025740125663602301201157304000200, 731060457671881481662404985182904], by decide +kernel⟩
 private def price5623 : Exact (prices [4646084964, 5042775658]) :=
   ⟨[749572558069254456302000000000000, 570081173691085175514000000000000, 608943012515858976182000000000000], by decide +kernel⟩
-private def w35 : Witness where
+private def wit35 : Witness where
   rep := 51604
   orbitCodes := ⟨[36185, 36189, 36244, 36252, 36308, 36313, 36316, 36317, 51545, 51549, 51604, 51612, 51668, 51673, 51676, 51677, 53593, 53597, 53652, 53660, 53716, 53721, 53724, 53725, 68953, 68957, 69012, 69020, 69076, 69081, 69084, 69085], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [114, 118, 166], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -25551,7 +25746,7 @@ private def price5784 : Exact (prices [3914032243, 5058267770]) :=
   ⟨[715825366466958005305000000000000, 489904306370059628242000000000000, 602022903419835363685000000000000], by decide +kernel⟩
 private def price5785 : Exact (prices [5018432543]) :=
   ⟨[0, 549518363458500000000000000000000], by decide +kernel⟩
-private def w36 : Witness where
+private def wit36 : Witness where
   rep := 51605
   orbitCodes := ⟨[36184, 36245, 36257, 36376, 51544, 51605, 51617, 51736, 53592, 53653, 53665, 53784, 68952, 69013, 69025, 69144], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [115, 118, 124], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -25925,7 +26120,7 @@ private def price5947 : Exact (prices [4506972767, 4346685829]) :=
   ⟨[683106358531322462328000000000000, 546537867531349419431000000000000, 530833535398055817583000000000000], by decide +kernel⟩
 private def price5948 : Exact (prices [6353676798]) :=
   ⟨[0, 695727609381000000000000000000000], by decide +kernel⟩
-private def w37 : Witness where
+private def wit37 : Witness where
   rep := 35226
   orbitCodes := ⟨[35226, 35227, 35230, 35231, 35290, 35291, 35294, 35295, 36250, 36254, 36314, 36318, 37275, 37279, 37339, 37343, 51611, 51615, 51675, 51679, 53659, 53663, 53723, 53727, 67994, 67998, 68058, 68062, 69018, 69022, 69082, 69086], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [400, 400, 400], [400, 400, 400], [166, 400, 167], [400, 400, 400]], by decide +kernel⟩
@@ -26301,7 +26496,7 @@ private def price6111 : Exact (prices [7092014170, 6709279218]) :=
   ⟨[1064842422719853663784000000000000, 858470195021392672658000000000000, 820973901315999750042000000000000], by decide +kernel⟩
 private def price6112 : Exact (prices [8013316510]) :=
   ⟨[0, 877458157845000000000000000000000], by decide +kernel⟩
-private def w38 : Witness where
+private def wit38 : Witness where
   rep := 51608
   orbitCodes := ⟨[36248, 36249, 36253, 36312, 51608, 51609, 51613, 51672, 53656, 53657, 53661, 53720, 69016, 69017, 69021, 69080], by decide +kernel⟩
   outsideFaces := ⟨[[400, 400, 400], [400, 400, 400], [162, 166, 214], [400, 400, 400], [400, 400, 400], [400, 400, 400]], by decide +kernel⟩
@@ -26711,22 +26906,22 @@ theorem block_incidence (i : Nat) (hi : i < 400) : incidenceOK (edgeOf i) = true
   have eq : 8*(i/8)+i%8 = i := by omega
   simpa only [eq] using ht
 
-private theorem drift0_8 : Below (fun j => gfPage w0 j = true) 8 :=
+private theorem drift0_8 : Below (fun j => gfPage wit0 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift0_16 : Below (fun j => gfPage w0 j = true) 16 :=
+private theorem drift0_16 : Below (fun j => gfPage wit0 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift0_8⟩
-private theorem drift0_24 : Below (fun j => gfPage w0 j = true) 24 :=
+private theorem drift0_24 : Below (fun j => gfPage wit0 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift0_16⟩
-private theorem drift0_32 : Below (fun j => gfPage w0 j = true) 32 :=
+private theorem drift0_32 : Below (fun j => gfPage wit0 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift0_24⟩
-private theorem drift0_40 : Below (fun j => gfPage w0 j = true) 40 :=
+private theorem drift0_40 : Below (fun j => gfPage wit0 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift0_32⟩
-private theorem drift0_48 : Below (fun j => gfPage w0 j = true) 48 :=
+private theorem drift0_48 : Below (fun j => gfPage wit0 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift0_40⟩
-private theorem drift0_50 : Below (fun j => gfPage w0 j = true) 50 :=
+private theorem drift0_50 : Below (fun j => gfPage wit0 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift0_48⟩
 private def report0 : Report where
-  w := w0
+  w := wit0
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26734,10 +26929,10 @@ private def report0 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w0) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit0) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w0 (j+1)) (n := w0.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit0 (j+1)) (n := wit0.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26745,22 +26940,22 @@ private def report0 : Report where
   exactCost := ⟨267199239966728299980000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift1_8 : Below (fun j => gfPage w1 j = true) 8 :=
+private theorem drift1_8 : Below (fun j => gfPage wit1 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift1_16 : Below (fun j => gfPage w1 j = true) 16 :=
+private theorem drift1_16 : Below (fun j => gfPage wit1 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift1_8⟩
-private theorem drift1_24 : Below (fun j => gfPage w1 j = true) 24 :=
+private theorem drift1_24 : Below (fun j => gfPage wit1 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift1_16⟩
-private theorem drift1_32 : Below (fun j => gfPage w1 j = true) 32 :=
+private theorem drift1_32 : Below (fun j => gfPage wit1 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift1_24⟩
-private theorem drift1_40 : Below (fun j => gfPage w1 j = true) 40 :=
+private theorem drift1_40 : Below (fun j => gfPage wit1 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift1_32⟩
-private theorem drift1_48 : Below (fun j => gfPage w1 j = true) 48 :=
+private theorem drift1_48 : Below (fun j => gfPage wit1 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift1_40⟩
-private theorem drift1_50 : Below (fun j => gfPage w1 j = true) 50 :=
+private theorem drift1_50 : Below (fun j => gfPage wit1 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift1_48⟩
 private def report1 : Report where
-  w := w1
+  w := wit1
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26768,10 +26963,10 @@ private def report1 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w1) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit1) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w1 (j+1)) (n := w1.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit1 (j+1)) (n := wit1.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26779,22 +26974,22 @@ private def report1 : Report where
   exactCost := ⟨269693628297713893651000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift2_8 : Below (fun j => gfPage w2 j = true) 8 :=
+private theorem drift2_8 : Below (fun j => gfPage wit2 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift2_16 : Below (fun j => gfPage w2 j = true) 16 :=
+private theorem drift2_16 : Below (fun j => gfPage wit2 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift2_8⟩
-private theorem drift2_24 : Below (fun j => gfPage w2 j = true) 24 :=
+private theorem drift2_24 : Below (fun j => gfPage wit2 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift2_16⟩
-private theorem drift2_32 : Below (fun j => gfPage w2 j = true) 32 :=
+private theorem drift2_32 : Below (fun j => gfPage wit2 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift2_24⟩
-private theorem drift2_40 : Below (fun j => gfPage w2 j = true) 40 :=
+private theorem drift2_40 : Below (fun j => gfPage wit2 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift2_32⟩
-private theorem drift2_48 : Below (fun j => gfPage w2 j = true) 48 :=
+private theorem drift2_48 : Below (fun j => gfPage wit2 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift2_40⟩
-private theorem drift2_50 : Below (fun j => gfPage w2 j = true) 50 :=
+private theorem drift2_50 : Below (fun j => gfPage wit2 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift2_48⟩
 private def report2 : Report where
-  w := w2
+  w := wit2
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26802,10 +26997,10 @@ private def report2 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w2) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit2) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w2 (j+1)) (n := w2.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit2 (j+1)) (n := wit2.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26813,22 +27008,22 @@ private def report2 : Report where
   exactCost := ⟨269541108724495003977000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift3_8 : Below (fun j => gfPage w3 j = true) 8 :=
+private theorem drift3_8 : Below (fun j => gfPage wit3 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift3_16 : Below (fun j => gfPage w3 j = true) 16 :=
+private theorem drift3_16 : Below (fun j => gfPage wit3 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift3_8⟩
-private theorem drift3_24 : Below (fun j => gfPage w3 j = true) 24 :=
+private theorem drift3_24 : Below (fun j => gfPage wit3 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift3_16⟩
-private theorem drift3_32 : Below (fun j => gfPage w3 j = true) 32 :=
+private theorem drift3_32 : Below (fun j => gfPage wit3 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift3_24⟩
-private theorem drift3_40 : Below (fun j => gfPage w3 j = true) 40 :=
+private theorem drift3_40 : Below (fun j => gfPage wit3 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift3_32⟩
-private theorem drift3_48 : Below (fun j => gfPage w3 j = true) 48 :=
+private theorem drift3_48 : Below (fun j => gfPage wit3 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift3_40⟩
-private theorem drift3_50 : Below (fun j => gfPage w3 j = true) 50 :=
+private theorem drift3_50 : Below (fun j => gfPage wit3 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift3_48⟩
 private def report3 : Report where
-  w := w3
+  w := wit3
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26836,10 +27031,10 @@ private def report3 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w3) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit3) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w3 (j+1)) (n := w3.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit3 (j+1)) (n := wit3.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26847,22 +27042,22 @@ private def report3 : Report where
   exactCost := ⟨283338124680239184133000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift4_8 : Below (fun j => gfPage w4 j = true) 8 :=
+private theorem drift4_8 : Below (fun j => gfPage wit4 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift4_16 : Below (fun j => gfPage w4 j = true) 16 :=
+private theorem drift4_16 : Below (fun j => gfPage wit4 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift4_8⟩
-private theorem drift4_24 : Below (fun j => gfPage w4 j = true) 24 :=
+private theorem drift4_24 : Below (fun j => gfPage wit4 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift4_16⟩
-private theorem drift4_32 : Below (fun j => gfPage w4 j = true) 32 :=
+private theorem drift4_32 : Below (fun j => gfPage wit4 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift4_24⟩
-private theorem drift4_40 : Below (fun j => gfPage w4 j = true) 40 :=
+private theorem drift4_40 : Below (fun j => gfPage wit4 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift4_32⟩
-private theorem drift4_48 : Below (fun j => gfPage w4 j = true) 48 :=
+private theorem drift4_48 : Below (fun j => gfPage wit4 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift4_40⟩
-private theorem drift4_50 : Below (fun j => gfPage w4 j = true) 50 :=
+private theorem drift4_50 : Below (fun j => gfPage wit4 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift4_48⟩
 private def report4 : Report where
-  w := w4
+  w := wit4
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26870,10 +27065,10 @@ private def report4 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w4) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit4) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w4 (j+1)) (n := w4.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit4 (j+1)) (n := wit4.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26881,22 +27076,22 @@ private def report4 : Report where
   exactCost := ⟨281975683804829302944000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift5_8 : Below (fun j => gfPage w5 j = true) 8 :=
+private theorem drift5_8 : Below (fun j => gfPage wit5 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift5_16 : Below (fun j => gfPage w5 j = true) 16 :=
+private theorem drift5_16 : Below (fun j => gfPage wit5 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift5_8⟩
-private theorem drift5_24 : Below (fun j => gfPage w5 j = true) 24 :=
+private theorem drift5_24 : Below (fun j => gfPage wit5 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift5_16⟩
-private theorem drift5_32 : Below (fun j => gfPage w5 j = true) 32 :=
+private theorem drift5_32 : Below (fun j => gfPage wit5 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift5_24⟩
-private theorem drift5_40 : Below (fun j => gfPage w5 j = true) 40 :=
+private theorem drift5_40 : Below (fun j => gfPage wit5 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift5_32⟩
-private theorem drift5_48 : Below (fun j => gfPage w5 j = true) 48 :=
+private theorem drift5_48 : Below (fun j => gfPage wit5 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift5_40⟩
-private theorem drift5_50 : Below (fun j => gfPage w5 j = true) 50 :=
+private theorem drift5_50 : Below (fun j => gfPage wit5 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift5_48⟩
 private def report5 : Report where
-  w := w5
+  w := wit5
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26904,10 +27099,10 @@ private def report5 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w5) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit5) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w5 (j+1)) (n := w5.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit5 (j+1)) (n := wit5.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26915,22 +27110,22 @@ private def report5 : Report where
   exactCost := ⟨282526937366096054427000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift6_8 : Below (fun j => gfPage w6 j = true) 8 :=
+private theorem drift6_8 : Below (fun j => gfPage wit6 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift6_16 : Below (fun j => gfPage w6 j = true) 16 :=
+private theorem drift6_16 : Below (fun j => gfPage wit6 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift6_8⟩
-private theorem drift6_24 : Below (fun j => gfPage w6 j = true) 24 :=
+private theorem drift6_24 : Below (fun j => gfPage wit6 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift6_16⟩
-private theorem drift6_32 : Below (fun j => gfPage w6 j = true) 32 :=
+private theorem drift6_32 : Below (fun j => gfPage wit6 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift6_24⟩
-private theorem drift6_40 : Below (fun j => gfPage w6 j = true) 40 :=
+private theorem drift6_40 : Below (fun j => gfPage wit6 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift6_32⟩
-private theorem drift6_48 : Below (fun j => gfPage w6 j = true) 48 :=
+private theorem drift6_48 : Below (fun j => gfPage wit6 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift6_40⟩
-private theorem drift6_50 : Below (fun j => gfPage w6 j = true) 50 :=
+private theorem drift6_50 : Below (fun j => gfPage wit6 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift6_48⟩
 private def report6 : Report where
-  w := w6
+  w := wit6
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26938,10 +27133,10 @@ private def report6 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w6) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit6) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w6 (j+1)) (n := w6.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit6 (j+1)) (n := wit6.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26949,22 +27144,22 @@ private def report6 : Report where
   exactCost := ⟨295004694657955750635000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift7_8 : Below (fun j => gfPage w7 j = true) 8 :=
+private theorem drift7_8 : Below (fun j => gfPage wit7 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift7_16 : Below (fun j => gfPage w7 j = true) 16 :=
+private theorem drift7_16 : Below (fun j => gfPage wit7 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift7_8⟩
-private theorem drift7_24 : Below (fun j => gfPage w7 j = true) 24 :=
+private theorem drift7_24 : Below (fun j => gfPage wit7 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift7_16⟩
-private theorem drift7_32 : Below (fun j => gfPage w7 j = true) 32 :=
+private theorem drift7_32 : Below (fun j => gfPage wit7 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift7_24⟩
-private theorem drift7_40 : Below (fun j => gfPage w7 j = true) 40 :=
+private theorem drift7_40 : Below (fun j => gfPage wit7 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift7_32⟩
-private theorem drift7_48 : Below (fun j => gfPage w7 j = true) 48 :=
+private theorem drift7_48 : Below (fun j => gfPage wit7 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift7_40⟩
-private theorem drift7_50 : Below (fun j => gfPage w7 j = true) 50 :=
+private theorem drift7_50 : Below (fun j => gfPage wit7 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift7_48⟩
 private def report7 : Report where
-  w := w7
+  w := wit7
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -26972,10 +27167,10 @@ private def report7 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w7) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit7) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w7 (j+1)) (n := w7.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit7 (j+1)) (n := wit7.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -26983,22 +27178,22 @@ private def report7 : Report where
   exactCost := ⟨286557143301923544778000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift8_8 : Below (fun j => gfPage w8 j = true) 8 :=
+private theorem drift8_8 : Below (fun j => gfPage wit8 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift8_16 : Below (fun j => gfPage w8 j = true) 16 :=
+private theorem drift8_16 : Below (fun j => gfPage wit8 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift8_8⟩
-private theorem drift8_24 : Below (fun j => gfPage w8 j = true) 24 :=
+private theorem drift8_24 : Below (fun j => gfPage wit8 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift8_16⟩
-private theorem drift8_32 : Below (fun j => gfPage w8 j = true) 32 :=
+private theorem drift8_32 : Below (fun j => gfPage wit8 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift8_24⟩
-private theorem drift8_40 : Below (fun j => gfPage w8 j = true) 40 :=
+private theorem drift8_40 : Below (fun j => gfPage wit8 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift8_32⟩
-private theorem drift8_48 : Below (fun j => gfPage w8 j = true) 48 :=
+private theorem drift8_48 : Below (fun j => gfPage wit8 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift8_40⟩
-private theorem drift8_50 : Below (fun j => gfPage w8 j = true) 50 :=
+private theorem drift8_50 : Below (fun j => gfPage wit8 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift8_48⟩
 private def report8 : Report where
-  w := w8
+  w := wit8
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27006,10 +27201,10 @@ private def report8 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w8) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit8) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w8 (j+1)) (n := w8.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit8 (j+1)) (n := wit8.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27017,22 +27212,22 @@ private def report8 : Report where
   exactCost := ⟨286381046072762020803000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift9_8 : Below (fun j => gfPage w9 j = true) 8 :=
+private theorem drift9_8 : Below (fun j => gfPage wit9 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift9_16 : Below (fun j => gfPage w9 j = true) 16 :=
+private theorem drift9_16 : Below (fun j => gfPage wit9 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift9_8⟩
-private theorem drift9_24 : Below (fun j => gfPage w9 j = true) 24 :=
+private theorem drift9_24 : Below (fun j => gfPage wit9 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift9_16⟩
-private theorem drift9_32 : Below (fun j => gfPage w9 j = true) 32 :=
+private theorem drift9_32 : Below (fun j => gfPage wit9 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift9_24⟩
-private theorem drift9_40 : Below (fun j => gfPage w9 j = true) 40 :=
+private theorem drift9_40 : Below (fun j => gfPage wit9 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift9_32⟩
-private theorem drift9_48 : Below (fun j => gfPage w9 j = true) 48 :=
+private theorem drift9_48 : Below (fun j => gfPage wit9 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift9_40⟩
-private theorem drift9_50 : Below (fun j => gfPage w9 j = true) 50 :=
+private theorem drift9_50 : Below (fun j => gfPage wit9 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift9_48⟩
 private def report9 : Report where
-  w := w9
+  w := wit9
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27040,10 +27235,10 @@ private def report9 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w9) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit9) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w9 (j+1)) (n := w9.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit9 (j+1)) (n := wit9.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27051,22 +27246,22 @@ private def report9 : Report where
   exactCost := ⟨299900708078560037889000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift10_8 : Below (fun j => gfPage w10 j = true) 8 :=
+private theorem drift10_8 : Below (fun j => gfPage wit10 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift10_16 : Below (fun j => gfPage w10 j = true) 16 :=
+private theorem drift10_16 : Below (fun j => gfPage wit10 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift10_8⟩
-private theorem drift10_24 : Below (fun j => gfPage w10 j = true) 24 :=
+private theorem drift10_24 : Below (fun j => gfPage wit10 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift10_16⟩
-private theorem drift10_32 : Below (fun j => gfPage w10 j = true) 32 :=
+private theorem drift10_32 : Below (fun j => gfPage wit10 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift10_24⟩
-private theorem drift10_40 : Below (fun j => gfPage w10 j = true) 40 :=
+private theorem drift10_40 : Below (fun j => gfPage wit10 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift10_32⟩
-private theorem drift10_48 : Below (fun j => gfPage w10 j = true) 48 :=
+private theorem drift10_48 : Below (fun j => gfPage wit10 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift10_40⟩
-private theorem drift10_50 : Below (fun j => gfPage w10 j = true) 50 :=
+private theorem drift10_50 : Below (fun j => gfPage wit10 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift10_48⟩
 private def report10 : Report where
-  w := w10
+  w := wit10
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27074,10 +27269,10 @@ private def report10 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w10) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit10) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w10 (j+1)) (n := w10.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit10 (j+1)) (n := wit10.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27085,22 +27280,22 @@ private def report10 : Report where
   exactCost := ⟨287397171498705860753000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift11_8 : Below (fun j => gfPage w11 j = true) 8 :=
+private theorem drift11_8 : Below (fun j => gfPage wit11 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift11_16 : Below (fun j => gfPage w11 j = true) 16 :=
+private theorem drift11_16 : Below (fun j => gfPage wit11 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift11_8⟩
-private theorem drift11_24 : Below (fun j => gfPage w11 j = true) 24 :=
+private theorem drift11_24 : Below (fun j => gfPage wit11 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift11_16⟩
-private theorem drift11_32 : Below (fun j => gfPage w11 j = true) 32 :=
+private theorem drift11_32 : Below (fun j => gfPage wit11 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift11_24⟩
-private theorem drift11_40 : Below (fun j => gfPage w11 j = true) 40 :=
+private theorem drift11_40 : Below (fun j => gfPage wit11 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift11_32⟩
-private theorem drift11_48 : Below (fun j => gfPage w11 j = true) 48 :=
+private theorem drift11_48 : Below (fun j => gfPage wit11 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift11_40⟩
-private theorem drift11_50 : Below (fun j => gfPage w11 j = true) 50 :=
+private theorem drift11_50 : Below (fun j => gfPage wit11 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift11_48⟩
 private def report11 : Report where
-  w := w11
+  w := wit11
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27108,10 +27303,10 @@ private def report11 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w11) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit11) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w11 (j+1)) (n := w11.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit11 (j+1)) (n := wit11.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27119,22 +27314,22 @@ private def report11 : Report where
   exactCost := ⟨287378313059467189507000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift12_8 : Below (fun j => gfPage w12 j = true) 8 :=
+private theorem drift12_8 : Below (fun j => gfPage wit12 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift12_16 : Below (fun j => gfPage w12 j = true) 16 :=
+private theorem drift12_16 : Below (fun j => gfPage wit12 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift12_8⟩
-private theorem drift12_24 : Below (fun j => gfPage w12 j = true) 24 :=
+private theorem drift12_24 : Below (fun j => gfPage wit12 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift12_16⟩
-private theorem drift12_32 : Below (fun j => gfPage w12 j = true) 32 :=
+private theorem drift12_32 : Below (fun j => gfPage wit12 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift12_24⟩
-private theorem drift12_40 : Below (fun j => gfPage w12 j = true) 40 :=
+private theorem drift12_40 : Below (fun j => gfPage wit12 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift12_32⟩
-private theorem drift12_48 : Below (fun j => gfPage w12 j = true) 48 :=
+private theorem drift12_48 : Below (fun j => gfPage wit12 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift12_40⟩
-private theorem drift12_50 : Below (fun j => gfPage w12 j = true) 50 :=
+private theorem drift12_50 : Below (fun j => gfPage wit12 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift12_48⟩
 private def report12 : Report where
-  w := w12
+  w := wit12
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27142,10 +27337,10 @@ private def report12 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w12) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit12) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w12 (j+1)) (n := w12.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit12 (j+1)) (n := wit12.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27153,22 +27348,22 @@ private def report12 : Report where
   exactCost := ⟨300883452071089782510000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift13_8 : Below (fun j => gfPage w13 j = true) 8 :=
+private theorem drift13_8 : Below (fun j => gfPage wit13 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift13_16 : Below (fun j => gfPage w13 j = true) 16 :=
+private theorem drift13_16 : Below (fun j => gfPage wit13 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift13_8⟩
-private theorem drift13_24 : Below (fun j => gfPage w13 j = true) 24 :=
+private theorem drift13_24 : Below (fun j => gfPage wit13 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift13_16⟩
-private theorem drift13_32 : Below (fun j => gfPage w13 j = true) 32 :=
+private theorem drift13_32 : Below (fun j => gfPage wit13 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift13_24⟩
-private theorem drift13_40 : Below (fun j => gfPage w13 j = true) 40 :=
+private theorem drift13_40 : Below (fun j => gfPage wit13 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift13_32⟩
-private theorem drift13_48 : Below (fun j => gfPage w13 j = true) 48 :=
+private theorem drift13_48 : Below (fun j => gfPage wit13 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift13_40⟩
-private theorem drift13_50 : Below (fun j => gfPage w13 j = true) 50 :=
+private theorem drift13_50 : Below (fun j => gfPage wit13 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift13_48⟩
 private def report13 : Report where
-  w := w13
+  w := wit13
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27176,10 +27371,10 @@ private def report13 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w13) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit13) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w13 (j+1)) (n := w13.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit13 (j+1)) (n := wit13.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27187,22 +27382,22 @@ private def report13 : Report where
   exactCost := ⟨282769726662960217298000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift14_8 : Below (fun j => gfPage w14 j = true) 8 :=
+private theorem drift14_8 : Below (fun j => gfPage wit14 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift14_16 : Below (fun j => gfPage w14 j = true) 16 :=
+private theorem drift14_16 : Below (fun j => gfPage wit14 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift14_8⟩
-private theorem drift14_24 : Below (fun j => gfPage w14 j = true) 24 :=
+private theorem drift14_24 : Below (fun j => gfPage wit14 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift14_16⟩
-private theorem drift14_32 : Below (fun j => gfPage w14 j = true) 32 :=
+private theorem drift14_32 : Below (fun j => gfPage wit14 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift14_24⟩
-private theorem drift14_40 : Below (fun j => gfPage w14 j = true) 40 :=
+private theorem drift14_40 : Below (fun j => gfPage wit14 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift14_32⟩
-private theorem drift14_48 : Below (fun j => gfPage w14 j = true) 48 :=
+private theorem drift14_48 : Below (fun j => gfPage wit14 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift14_40⟩
-private theorem drift14_50 : Below (fun j => gfPage w14 j = true) 50 :=
+private theorem drift14_50 : Below (fun j => gfPage wit14 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift14_48⟩
 private def report14 : Report where
-  w := w14
+  w := wit14
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27210,10 +27405,10 @@ private def report14 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w14) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit14) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w14 (j+1)) (n := w14.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit14 (j+1)) (n := wit14.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27221,22 +27416,22 @@ private def report14 : Report where
   exactCost := ⟨283350656592187646193000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift15_8 : Below (fun j => gfPage w15 j = true) 8 :=
+private theorem drift15_8 : Below (fun j => gfPage wit15 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift15_16 : Below (fun j => gfPage w15 j = true) 16 :=
+private theorem drift15_16 : Below (fun j => gfPage wit15 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift15_8⟩
-private theorem drift15_24 : Below (fun j => gfPage w15 j = true) 24 :=
+private theorem drift15_24 : Below (fun j => gfPage wit15 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift15_16⟩
-private theorem drift15_32 : Below (fun j => gfPage w15 j = true) 32 :=
+private theorem drift15_32 : Below (fun j => gfPage wit15 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift15_24⟩
-private theorem drift15_40 : Below (fun j => gfPage w15 j = true) 40 :=
+private theorem drift15_40 : Below (fun j => gfPage wit15 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift15_32⟩
-private theorem drift15_48 : Below (fun j => gfPage w15 j = true) 48 :=
+private theorem drift15_48 : Below (fun j => gfPage wit15 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift15_40⟩
-private theorem drift15_50 : Below (fun j => gfPage w15 j = true) 50 :=
+private theorem drift15_50 : Below (fun j => gfPage wit15 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift15_48⟩
 private def report15 : Report where
-  w := w15
+  w := wit15
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27244,10 +27439,10 @@ private def report15 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w15) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit15) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w15 (j+1)) (n := w15.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit15 (j+1)) (n := wit15.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27255,22 +27450,22 @@ private def report15 : Report where
   exactCost := ⟨307065892104364445527000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift16_8 : Below (fun j => gfPage w16 j = true) 8 :=
+private theorem drift16_8 : Below (fun j => gfPage wit16 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift16_16 : Below (fun j => gfPage w16 j = true) 16 :=
+private theorem drift16_16 : Below (fun j => gfPage wit16 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift16_8⟩
-private theorem drift16_24 : Below (fun j => gfPage w16 j = true) 24 :=
+private theorem drift16_24 : Below (fun j => gfPage wit16 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift16_16⟩
-private theorem drift16_32 : Below (fun j => gfPage w16 j = true) 32 :=
+private theorem drift16_32 : Below (fun j => gfPage wit16 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift16_24⟩
-private theorem drift16_40 : Below (fun j => gfPage w16 j = true) 40 :=
+private theorem drift16_40 : Below (fun j => gfPage wit16 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift16_32⟩
-private theorem drift16_48 : Below (fun j => gfPage w16 j = true) 48 :=
+private theorem drift16_48 : Below (fun j => gfPage wit16 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift16_40⟩
-private theorem drift16_50 : Below (fun j => gfPage w16 j = true) 50 :=
+private theorem drift16_50 : Below (fun j => gfPage wit16 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift16_48⟩
 private def report16 : Report where
-  w := w16
+  w := wit16
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27278,10 +27473,10 @@ private def report16 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w16) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit16) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w16 (j+1)) (n := w16.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit16 (j+1)) (n := wit16.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27289,22 +27484,22 @@ private def report16 : Report where
   exactCost := ⟨289608206888792319864000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift17_8 : Below (fun j => gfPage w17 j = true) 8 :=
+private theorem drift17_8 : Below (fun j => gfPage wit17 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift17_16 : Below (fun j => gfPage w17 j = true) 16 :=
+private theorem drift17_16 : Below (fun j => gfPage wit17 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift17_8⟩
-private theorem drift17_24 : Below (fun j => gfPage w17 j = true) 24 :=
+private theorem drift17_24 : Below (fun j => gfPage wit17 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift17_16⟩
-private theorem drift17_32 : Below (fun j => gfPage w17 j = true) 32 :=
+private theorem drift17_32 : Below (fun j => gfPage wit17 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift17_24⟩
-private theorem drift17_40 : Below (fun j => gfPage w17 j = true) 40 :=
+private theorem drift17_40 : Below (fun j => gfPage wit17 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift17_32⟩
-private theorem drift17_48 : Below (fun j => gfPage w17 j = true) 48 :=
+private theorem drift17_48 : Below (fun j => gfPage wit17 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift17_40⟩
-private theorem drift17_50 : Below (fun j => gfPage w17 j = true) 50 :=
+private theorem drift17_50 : Below (fun j => gfPage wit17 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift17_48⟩
 private def report17 : Report where
-  w := w17
+  w := wit17
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27312,10 +27507,10 @@ private def report17 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w17) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit17) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w17 (j+1)) (n := w17.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit17 (j+1)) (n := wit17.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27323,22 +27518,22 @@ private def report17 : Report where
   exactCost := ⟨310293430345278596947000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift18_8 : Below (fun j => gfPage w18 j = true) 8 :=
+private theorem drift18_8 : Below (fun j => gfPage wit18 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift18_16 : Below (fun j => gfPage w18 j = true) 16 :=
+private theorem drift18_16 : Below (fun j => gfPage wit18 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift18_8⟩
-private theorem drift18_24 : Below (fun j => gfPage w18 j = true) 24 :=
+private theorem drift18_24 : Below (fun j => gfPage wit18 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift18_16⟩
-private theorem drift18_32 : Below (fun j => gfPage w18 j = true) 32 :=
+private theorem drift18_32 : Below (fun j => gfPage wit18 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift18_24⟩
-private theorem drift18_40 : Below (fun j => gfPage w18 j = true) 40 :=
+private theorem drift18_40 : Below (fun j => gfPage wit18 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift18_32⟩
-private theorem drift18_48 : Below (fun j => gfPage w18 j = true) 48 :=
+private theorem drift18_48 : Below (fun j => gfPage wit18 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift18_40⟩
-private theorem drift18_50 : Below (fun j => gfPage w18 j = true) 50 :=
+private theorem drift18_50 : Below (fun j => gfPage wit18 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift18_48⟩
 private def report18 : Report where
-  w := w18
+  w := wit18
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27346,10 +27541,10 @@ private def report18 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w18) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit18) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w18 (j+1)) (n := w18.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit18 (j+1)) (n := wit18.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27357,22 +27552,22 @@ private def report18 : Report where
   exactCost := ⟨315223644914627742711000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift19_8 : Below (fun j => gfPage w19 j = true) 8 :=
+private theorem drift19_8 : Below (fun j => gfPage wit19 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift19_16 : Below (fun j => gfPage w19 j = true) 16 :=
+private theorem drift19_16 : Below (fun j => gfPage wit19 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift19_8⟩
-private theorem drift19_24 : Below (fun j => gfPage w19 j = true) 24 :=
+private theorem drift19_24 : Below (fun j => gfPage wit19 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift19_16⟩
-private theorem drift19_32 : Below (fun j => gfPage w19 j = true) 32 :=
+private theorem drift19_32 : Below (fun j => gfPage wit19 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift19_24⟩
-private theorem drift19_40 : Below (fun j => gfPage w19 j = true) 40 :=
+private theorem drift19_40 : Below (fun j => gfPage wit19 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift19_32⟩
-private theorem drift19_48 : Below (fun j => gfPage w19 j = true) 48 :=
+private theorem drift19_48 : Below (fun j => gfPage wit19 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift19_40⟩
-private theorem drift19_50 : Below (fun j => gfPage w19 j = true) 50 :=
+private theorem drift19_50 : Below (fun j => gfPage wit19 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift19_48⟩
 private def report19 : Report where
-  w := w19
+  w := wit19
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27380,10 +27575,10 @@ private def report19 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w19) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit19) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w19 (j+1)) (n := w19.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit19 (j+1)) (n := wit19.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27391,22 +27586,22 @@ private def report19 : Report where
   exactCost := ⟨293473073137722321528000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift20_8 : Below (fun j => gfPage w20 j = true) 8 :=
+private theorem drift20_8 : Below (fun j => gfPage wit20 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift20_16 : Below (fun j => gfPage w20 j = true) 16 :=
+private theorem drift20_16 : Below (fun j => gfPage wit20 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift20_8⟩
-private theorem drift20_24 : Below (fun j => gfPage w20 j = true) 24 :=
+private theorem drift20_24 : Below (fun j => gfPage wit20 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift20_16⟩
-private theorem drift20_32 : Below (fun j => gfPage w20 j = true) 32 :=
+private theorem drift20_32 : Below (fun j => gfPage wit20 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift20_24⟩
-private theorem drift20_40 : Below (fun j => gfPage w20 j = true) 40 :=
+private theorem drift20_40 : Below (fun j => gfPage wit20 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift20_32⟩
-private theorem drift20_48 : Below (fun j => gfPage w20 j = true) 48 :=
+private theorem drift20_48 : Below (fun j => gfPage wit20 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift20_40⟩
-private theorem drift20_50 : Below (fun j => gfPage w20 j = true) 50 :=
+private theorem drift20_50 : Below (fun j => gfPage wit20 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift20_48⟩
 private def report20 : Report where
-  w := w20
+  w := wit20
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27414,10 +27609,10 @@ private def report20 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w20) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit20) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w20 (j+1)) (n := w20.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit20 (j+1)) (n := wit20.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27425,22 +27620,22 @@ private def report20 : Report where
   exactCost := ⟨309179563196505065141000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift21_8 : Below (fun j => gfPage w21 j = true) 8 :=
+private theorem drift21_8 : Below (fun j => gfPage wit21 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift21_16 : Below (fun j => gfPage w21 j = true) 16 :=
+private theorem drift21_16 : Below (fun j => gfPage wit21 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift21_8⟩
-private theorem drift21_24 : Below (fun j => gfPage w21 j = true) 24 :=
+private theorem drift21_24 : Below (fun j => gfPage wit21 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift21_16⟩
-private theorem drift21_32 : Below (fun j => gfPage w21 j = true) 32 :=
+private theorem drift21_32 : Below (fun j => gfPage wit21 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift21_24⟩
-private theorem drift21_40 : Below (fun j => gfPage w21 j = true) 40 :=
+private theorem drift21_40 : Below (fun j => gfPage wit21 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift21_32⟩
-private theorem drift21_48 : Below (fun j => gfPage w21 j = true) 48 :=
+private theorem drift21_48 : Below (fun j => gfPage wit21 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift21_40⟩
-private theorem drift21_50 : Below (fun j => gfPage w21 j = true) 50 :=
+private theorem drift21_50 : Below (fun j => gfPage wit21 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift21_48⟩
 private def report21 : Report where
-  w := w21
+  w := wit21
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27448,10 +27643,10 @@ private def report21 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w21) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit21) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w21 (j+1)) (n := w21.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit21 (j+1)) (n := wit21.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27459,22 +27654,22 @@ private def report21 : Report where
   exactCost := ⟨313400305736119686415000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift22_8 : Below (fun j => gfPage w22 j = true) 8 :=
+private theorem drift22_8 : Below (fun j => gfPage wit22 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift22_16 : Below (fun j => gfPage w22 j = true) 16 :=
+private theorem drift22_16 : Below (fun j => gfPage wit22 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift22_8⟩
-private theorem drift22_24 : Below (fun j => gfPage w22 j = true) 24 :=
+private theorem drift22_24 : Below (fun j => gfPage wit22 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift22_16⟩
-private theorem drift22_32 : Below (fun j => gfPage w22 j = true) 32 :=
+private theorem drift22_32 : Below (fun j => gfPage wit22 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift22_24⟩
-private theorem drift22_40 : Below (fun j => gfPage w22 j = true) 40 :=
+private theorem drift22_40 : Below (fun j => gfPage wit22 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift22_32⟩
-private theorem drift22_48 : Below (fun j => gfPage w22 j = true) 48 :=
+private theorem drift22_48 : Below (fun j => gfPage wit22 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift22_40⟩
-private theorem drift22_50 : Below (fun j => gfPage w22 j = true) 50 :=
+private theorem drift22_50 : Below (fun j => gfPage wit22 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift22_48⟩
 private def report22 : Report where
-  w := w22
+  w := wit22
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27482,10 +27677,10 @@ private def report22 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w22) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit22) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w22 (j+1)) (n := w22.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit22 (j+1)) (n := wit22.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27493,22 +27688,22 @@ private def report22 : Report where
   exactCost := ⟨295241340130098688315000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift23_8 : Below (fun j => gfPage w23 j = true) 8 :=
+private theorem drift23_8 : Below (fun j => gfPage wit23 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift23_16 : Below (fun j => gfPage w23 j = true) 16 :=
+private theorem drift23_16 : Below (fun j => gfPage wit23 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift23_8⟩
-private theorem drift23_24 : Below (fun j => gfPage w23 j = true) 24 :=
+private theorem drift23_24 : Below (fun j => gfPage wit23 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift23_16⟩
-private theorem drift23_32 : Below (fun j => gfPage w23 j = true) 32 :=
+private theorem drift23_32 : Below (fun j => gfPage wit23 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift23_24⟩
-private theorem drift23_40 : Below (fun j => gfPage w23 j = true) 40 :=
+private theorem drift23_40 : Below (fun j => gfPage wit23 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift23_32⟩
-private theorem drift23_48 : Below (fun j => gfPage w23 j = true) 48 :=
+private theorem drift23_48 : Below (fun j => gfPage wit23 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift23_40⟩
-private theorem drift23_50 : Below (fun j => gfPage w23 j = true) 50 :=
+private theorem drift23_50 : Below (fun j => gfPage wit23 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift23_48⟩
 private def report23 : Report where
-  w := w23
+  w := wit23
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27516,10 +27711,10 @@ private def report23 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w23) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit23) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w23 (j+1)) (n := w23.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit23 (j+1)) (n := wit23.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27527,22 +27722,22 @@ private def report23 : Report where
   exactCost := ⟨310393794197622508870000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift24_8 : Below (fun j => gfPage w24 j = true) 8 :=
+private theorem drift24_8 : Below (fun j => gfPage wit24 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift24_16 : Below (fun j => gfPage w24 j = true) 16 :=
+private theorem drift24_16 : Below (fun j => gfPage wit24 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift24_8⟩
-private theorem drift24_24 : Below (fun j => gfPage w24 j = true) 24 :=
+private theorem drift24_24 : Below (fun j => gfPage wit24 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift24_16⟩
-private theorem drift24_32 : Below (fun j => gfPage w24 j = true) 32 :=
+private theorem drift24_32 : Below (fun j => gfPage wit24 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift24_24⟩
-private theorem drift24_40 : Below (fun j => gfPage w24 j = true) 40 :=
+private theorem drift24_40 : Below (fun j => gfPage wit24 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift24_32⟩
-private theorem drift24_48 : Below (fun j => gfPage w24 j = true) 48 :=
+private theorem drift24_48 : Below (fun j => gfPage wit24 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift24_40⟩
-private theorem drift24_50 : Below (fun j => gfPage w24 j = true) 50 :=
+private theorem drift24_50 : Below (fun j => gfPage wit24 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift24_48⟩
 private def report24 : Report where
-  w := w24
+  w := wit24
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27550,10 +27745,10 @@ private def report24 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w24) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit24) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w24 (j+1)) (n := w24.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit24 (j+1)) (n := wit24.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27561,22 +27756,22 @@ private def report24 : Report where
   exactCost := ⟨339085525787188407370000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift25_8 : Below (fun j => gfPage w25 j = true) 8 :=
+private theorem drift25_8 : Below (fun j => gfPage wit25 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift25_16 : Below (fun j => gfPage w25 j = true) 16 :=
+private theorem drift25_16 : Below (fun j => gfPage wit25 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift25_8⟩
-private theorem drift25_24 : Below (fun j => gfPage w25 j = true) 24 :=
+private theorem drift25_24 : Below (fun j => gfPage wit25 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift25_16⟩
-private theorem drift25_32 : Below (fun j => gfPage w25 j = true) 32 :=
+private theorem drift25_32 : Below (fun j => gfPage wit25 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift25_24⟩
-private theorem drift25_40 : Below (fun j => gfPage w25 j = true) 40 :=
+private theorem drift25_40 : Below (fun j => gfPage wit25 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift25_32⟩
-private theorem drift25_48 : Below (fun j => gfPage w25 j = true) 48 :=
+private theorem drift25_48 : Below (fun j => gfPage wit25 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift25_40⟩
-private theorem drift25_50 : Below (fun j => gfPage w25 j = true) 50 :=
+private theorem drift25_50 : Below (fun j => gfPage wit25 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift25_48⟩
 private def report25 : Report where
-  w := w25
+  w := wit25
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27584,10 +27779,10 @@ private def report25 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w25) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit25) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w25 (j+1)) (n := w25.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit25 (j+1)) (n := wit25.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27595,22 +27790,22 @@ private def report25 : Report where
   exactCost := ⟨332475810832870566499000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift26_8 : Below (fun j => gfPage w26 j = true) 8 :=
+private theorem drift26_8 : Below (fun j => gfPage wit26 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift26_16 : Below (fun j => gfPage w26 j = true) 16 :=
+private theorem drift26_16 : Below (fun j => gfPage wit26 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift26_8⟩
-private theorem drift26_24 : Below (fun j => gfPage w26 j = true) 24 :=
+private theorem drift26_24 : Below (fun j => gfPage wit26 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift26_16⟩
-private theorem drift26_32 : Below (fun j => gfPage w26 j = true) 32 :=
+private theorem drift26_32 : Below (fun j => gfPage wit26 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift26_24⟩
-private theorem drift26_40 : Below (fun j => gfPage w26 j = true) 40 :=
+private theorem drift26_40 : Below (fun j => gfPage wit26 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift26_32⟩
-private theorem drift26_48 : Below (fun j => gfPage w26 j = true) 48 :=
+private theorem drift26_48 : Below (fun j => gfPage wit26 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift26_40⟩
-private theorem drift26_50 : Below (fun j => gfPage w26 j = true) 50 :=
+private theorem drift26_50 : Below (fun j => gfPage wit26 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift26_48⟩
 private def report26 : Report where
-  w := w26
+  w := wit26
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27618,10 +27813,10 @@ private def report26 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w26) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit26) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w26 (j+1)) (n := w26.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit26 (j+1)) (n := wit26.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27629,22 +27824,22 @@ private def report26 : Report where
   exactCost := ⟨339621655729437312640000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift27_8 : Below (fun j => gfPage w27 j = true) 8 :=
+private theorem drift27_8 : Below (fun j => gfPage wit27 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift27_16 : Below (fun j => gfPage w27 j = true) 16 :=
+private theorem drift27_16 : Below (fun j => gfPage wit27 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift27_8⟩
-private theorem drift27_24 : Below (fun j => gfPage w27 j = true) 24 :=
+private theorem drift27_24 : Below (fun j => gfPage wit27 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift27_16⟩
-private theorem drift27_32 : Below (fun j => gfPage w27 j = true) 32 :=
+private theorem drift27_32 : Below (fun j => gfPage wit27 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift27_24⟩
-private theorem drift27_40 : Below (fun j => gfPage w27 j = true) 40 :=
+private theorem drift27_40 : Below (fun j => gfPage wit27 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift27_32⟩
-private theorem drift27_48 : Below (fun j => gfPage w27 j = true) 48 :=
+private theorem drift27_48 : Below (fun j => gfPage wit27 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift27_40⟩
-private theorem drift27_50 : Below (fun j => gfPage w27 j = true) 50 :=
+private theorem drift27_50 : Below (fun j => gfPage wit27 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift27_48⟩
 private def report27 : Report where
-  w := w27
+  w := wit27
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27652,10 +27847,10 @@ private def report27 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w27) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit27) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w27 (j+1)) (n := w27.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit27 (j+1)) (n := wit27.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27663,22 +27858,22 @@ private def report27 : Report where
   exactCost := ⟨326167089692181456784000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift28_8 : Below (fun j => gfPage w28 j = true) 8 :=
+private theorem drift28_8 : Below (fun j => gfPage wit28 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift28_16 : Below (fun j => gfPage w28 j = true) 16 :=
+private theorem drift28_16 : Below (fun j => gfPage wit28 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift28_8⟩
-private theorem drift28_24 : Below (fun j => gfPage w28 j = true) 24 :=
+private theorem drift28_24 : Below (fun j => gfPage wit28 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift28_16⟩
-private theorem drift28_32 : Below (fun j => gfPage w28 j = true) 32 :=
+private theorem drift28_32 : Below (fun j => gfPage wit28 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift28_24⟩
-private theorem drift28_40 : Below (fun j => gfPage w28 j = true) 40 :=
+private theorem drift28_40 : Below (fun j => gfPage wit28 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift28_32⟩
-private theorem drift28_48 : Below (fun j => gfPage w28 j = true) 48 :=
+private theorem drift28_48 : Below (fun j => gfPage wit28 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift28_40⟩
-private theorem drift28_50 : Below (fun j => gfPage w28 j = true) 50 :=
+private theorem drift28_50 : Below (fun j => gfPage wit28 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift28_48⟩
 private def report28 : Report where
-  w := w28
+  w := wit28
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27686,10 +27881,10 @@ private def report28 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w28) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit28) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w28 (j+1)) (n := w28.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit28 (j+1)) (n := wit28.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27697,22 +27892,22 @@ private def report28 : Report where
   exactCost := ⟨326533734170719444608000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift29_8 : Below (fun j => gfPage w29 j = true) 8 :=
+private theorem drift29_8 : Below (fun j => gfPage wit29 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift29_16 : Below (fun j => gfPage w29 j = true) 16 :=
+private theorem drift29_16 : Below (fun j => gfPage wit29 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift29_8⟩
-private theorem drift29_24 : Below (fun j => gfPage w29 j = true) 24 :=
+private theorem drift29_24 : Below (fun j => gfPage wit29 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift29_16⟩
-private theorem drift29_32 : Below (fun j => gfPage w29 j = true) 32 :=
+private theorem drift29_32 : Below (fun j => gfPage wit29 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift29_24⟩
-private theorem drift29_40 : Below (fun j => gfPage w29 j = true) 40 :=
+private theorem drift29_40 : Below (fun j => gfPage wit29 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift29_32⟩
-private theorem drift29_48 : Below (fun j => gfPage w29 j = true) 48 :=
+private theorem drift29_48 : Below (fun j => gfPage wit29 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift29_40⟩
-private theorem drift29_50 : Below (fun j => gfPage w29 j = true) 50 :=
+private theorem drift29_50 : Below (fun j => gfPage wit29 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift29_48⟩
 private def report29 : Report where
-  w := w29
+  w := wit29
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27720,10 +27915,10 @@ private def report29 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w29) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit29) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w29 (j+1)) (n := w29.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit29 (j+1)) (n := wit29.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27731,22 +27926,22 @@ private def report29 : Report where
   exactCost := ⟨346212221280653572434000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift30_8 : Below (fun j => gfPage w30 j = true) 8 :=
+private theorem drift30_8 : Below (fun j => gfPage wit30 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift30_16 : Below (fun j => gfPage w30 j = true) 16 :=
+private theorem drift30_16 : Below (fun j => gfPage wit30 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift30_8⟩
-private theorem drift30_24 : Below (fun j => gfPage w30 j = true) 24 :=
+private theorem drift30_24 : Below (fun j => gfPage wit30 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift30_16⟩
-private theorem drift30_32 : Below (fun j => gfPage w30 j = true) 32 :=
+private theorem drift30_32 : Below (fun j => gfPage wit30 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift30_24⟩
-private theorem drift30_40 : Below (fun j => gfPage w30 j = true) 40 :=
+private theorem drift30_40 : Below (fun j => gfPage wit30 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift30_32⟩
-private theorem drift30_48 : Below (fun j => gfPage w30 j = true) 48 :=
+private theorem drift30_48 : Below (fun j => gfPage wit30 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift30_40⟩
-private theorem drift30_50 : Below (fun j => gfPage w30 j = true) 50 :=
+private theorem drift30_50 : Below (fun j => gfPage wit30 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift30_48⟩
 private def report30 : Report where
-  w := w30
+  w := wit30
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27754,10 +27949,10 @@ private def report30 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w30) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit30) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w30 (j+1)) (n := w30.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit30 (j+1)) (n := wit30.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27765,22 +27960,22 @@ private def report30 : Report where
   exactCost := ⟨331098484042649369214000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift31_8 : Below (fun j => gfPage w31 j = true) 8 :=
+private theorem drift31_8 : Below (fun j => gfPage wit31 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift31_16 : Below (fun j => gfPage w31 j = true) 16 :=
+private theorem drift31_16 : Below (fun j => gfPage wit31 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift31_8⟩
-private theorem drift31_24 : Below (fun j => gfPage w31 j = true) 24 :=
+private theorem drift31_24 : Below (fun j => gfPage wit31 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift31_16⟩
-private theorem drift31_32 : Below (fun j => gfPage w31 j = true) 32 :=
+private theorem drift31_32 : Below (fun j => gfPage wit31 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift31_24⟩
-private theorem drift31_40 : Below (fun j => gfPage w31 j = true) 40 :=
+private theorem drift31_40 : Below (fun j => gfPage wit31 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift31_32⟩
-private theorem drift31_48 : Below (fun j => gfPage w31 j = true) 48 :=
+private theorem drift31_48 : Below (fun j => gfPage wit31 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift31_40⟩
-private theorem drift31_50 : Below (fun j => gfPage w31 j = true) 50 :=
+private theorem drift31_50 : Below (fun j => gfPage wit31 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift31_48⟩
 private def report31 : Report where
-  w := w31
+  w := wit31
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27788,10 +27983,10 @@ private def report31 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w31) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit31) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w31 (j+1)) (n := w31.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit31 (j+1)) (n := wit31.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27799,22 +27994,22 @@ private def report31 : Report where
   exactCost := ⟨330088555967842155334000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift32_8 : Below (fun j => gfPage w32 j = true) 8 :=
+private theorem drift32_8 : Below (fun j => gfPage wit32 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift32_16 : Below (fun j => gfPage w32 j = true) 16 :=
+private theorem drift32_16 : Below (fun j => gfPage wit32 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift32_8⟩
-private theorem drift32_24 : Below (fun j => gfPage w32 j = true) 24 :=
+private theorem drift32_24 : Below (fun j => gfPage wit32 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift32_16⟩
-private theorem drift32_32 : Below (fun j => gfPage w32 j = true) 32 :=
+private theorem drift32_32 : Below (fun j => gfPage wit32 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift32_24⟩
-private theorem drift32_40 : Below (fun j => gfPage w32 j = true) 40 :=
+private theorem drift32_40 : Below (fun j => gfPage wit32 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift32_32⟩
-private theorem drift32_48 : Below (fun j => gfPage w32 j = true) 48 :=
+private theorem drift32_48 : Below (fun j => gfPage wit32 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift32_40⟩
-private theorem drift32_50 : Below (fun j => gfPage w32 j = true) 50 :=
+private theorem drift32_50 : Below (fun j => gfPage wit32 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift32_48⟩
 private def report32 : Report where
-  w := w32
+  w := wit32
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27822,10 +28017,10 @@ private def report32 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w32) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit32) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w32 (j+1)) (n := w32.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit32 (j+1)) (n := wit32.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27833,22 +28028,22 @@ private def report32 : Report where
   exactCost := ⟨351275658507146824480000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift33_8 : Below (fun j => gfPage w33 j = true) 8 :=
+private theorem drift33_8 : Below (fun j => gfPage wit33 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift33_16 : Below (fun j => gfPage w33 j = true) 16 :=
+private theorem drift33_16 : Below (fun j => gfPage wit33 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift33_8⟩
-private theorem drift33_24 : Below (fun j => gfPage w33 j = true) 24 :=
+private theorem drift33_24 : Below (fun j => gfPage wit33 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift33_16⟩
-private theorem drift33_32 : Below (fun j => gfPage w33 j = true) 32 :=
+private theorem drift33_32 : Below (fun j => gfPage wit33 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift33_24⟩
-private theorem drift33_40 : Below (fun j => gfPage w33 j = true) 40 :=
+private theorem drift33_40 : Below (fun j => gfPage wit33 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift33_32⟩
-private theorem drift33_48 : Below (fun j => gfPage w33 j = true) 48 :=
+private theorem drift33_48 : Below (fun j => gfPage wit33 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift33_40⟩
-private theorem drift33_50 : Below (fun j => gfPage w33 j = true) 50 :=
+private theorem drift33_50 : Below (fun j => gfPage wit33 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift33_48⟩
 private def report33 : Report where
-  w := w33
+  w := wit33
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27856,10 +28051,10 @@ private def report33 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w33) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit33) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w33 (j+1)) (n := w33.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit33 (j+1)) (n := wit33.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27867,22 +28062,22 @@ private def report33 : Report where
   exactCost := ⟨343741060661267358376000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift34_8 : Below (fun j => gfPage w34 j = true) 8 :=
+private theorem drift34_8 : Below (fun j => gfPage wit34 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift34_16 : Below (fun j => gfPage w34 j = true) 16 :=
+private theorem drift34_16 : Below (fun j => gfPage wit34 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift34_8⟩
-private theorem drift34_24 : Below (fun j => gfPage w34 j = true) 24 :=
+private theorem drift34_24 : Below (fun j => gfPage wit34 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift34_16⟩
-private theorem drift34_32 : Below (fun j => gfPage w34 j = true) 32 :=
+private theorem drift34_32 : Below (fun j => gfPage wit34 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift34_24⟩
-private theorem drift34_40 : Below (fun j => gfPage w34 j = true) 40 :=
+private theorem drift34_40 : Below (fun j => gfPage wit34 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift34_32⟩
-private theorem drift34_48 : Below (fun j => gfPage w34 j = true) 48 :=
+private theorem drift34_48 : Below (fun j => gfPage wit34 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift34_40⟩
-private theorem drift34_50 : Below (fun j => gfPage w34 j = true) 50 :=
+private theorem drift34_50 : Below (fun j => gfPage wit34 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift34_48⟩
 private def report34 : Report where
-  w := w34
+  w := wit34
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27890,10 +28085,10 @@ private def report34 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w34) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit34) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w34 (j+1)) (n := w34.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit34 (j+1)) (n := wit34.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27901,22 +28096,22 @@ private def report34 : Report where
   exactCost := ⟨359178676376828007503000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift35_8 : Below (fun j => gfPage w35 j = true) 8 :=
+private theorem drift35_8 : Below (fun j => gfPage wit35 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift35_16 : Below (fun j => gfPage w35 j = true) 16 :=
+private theorem drift35_16 : Below (fun j => gfPage wit35 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift35_8⟩
-private theorem drift35_24 : Below (fun j => gfPage w35 j = true) 24 :=
+private theorem drift35_24 : Below (fun j => gfPage wit35 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift35_16⟩
-private theorem drift35_32 : Below (fun j => gfPage w35 j = true) 32 :=
+private theorem drift35_32 : Below (fun j => gfPage wit35 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift35_24⟩
-private theorem drift35_40 : Below (fun j => gfPage w35 j = true) 40 :=
+private theorem drift35_40 : Below (fun j => gfPage wit35 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift35_32⟩
-private theorem drift35_48 : Below (fun j => gfPage w35 j = true) 48 :=
+private theorem drift35_48 : Below (fun j => gfPage wit35 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift35_40⟩
-private theorem drift35_50 : Below (fun j => gfPage w35 j = true) 50 :=
+private theorem drift35_50 : Below (fun j => gfPage wit35 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift35_48⟩
 private def report35 : Report where
-  w := w35
+  w := wit35
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27924,10 +28119,10 @@ private def report35 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w35) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit35) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w35 (j+1)) (n := w35.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit35 (j+1)) (n := wit35.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27935,22 +28130,22 @@ private def report35 : Report where
   exactCost := ⟨338217821509314059295000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift36_8 : Below (fun j => gfPage w36 j = true) 8 :=
+private theorem drift36_8 : Below (fun j => gfPage wit36 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift36_16 : Below (fun j => gfPage w36 j = true) 16 :=
+private theorem drift36_16 : Below (fun j => gfPage wit36 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift36_8⟩
-private theorem drift36_24 : Below (fun j => gfPage w36 j = true) 24 :=
+private theorem drift36_24 : Below (fun j => gfPage wit36 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift36_16⟩
-private theorem drift36_32 : Below (fun j => gfPage w36 j = true) 32 :=
+private theorem drift36_32 : Below (fun j => gfPage wit36 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift36_24⟩
-private theorem drift36_40 : Below (fun j => gfPage w36 j = true) 40 :=
+private theorem drift36_40 : Below (fun j => gfPage wit36 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift36_32⟩
-private theorem drift36_48 : Below (fun j => gfPage w36 j = true) 48 :=
+private theorem drift36_48 : Below (fun j => gfPage wit36 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift36_40⟩
-private theorem drift36_50 : Below (fun j => gfPage w36 j = true) 50 :=
+private theorem drift36_50 : Below (fun j => gfPage wit36 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift36_48⟩
 private def report36 : Report where
-  w := w36
+  w := wit36
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27958,10 +28153,10 @@ private def report36 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w36) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit36) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w36 (j+1)) (n := w36.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit36 (j+1)) (n := wit36.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -27969,22 +28164,22 @@ private def report36 : Report where
   exactCost := ⟨334460014245575748930000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift37_8 : Below (fun j => gfPage w37 j = true) 8 :=
+private theorem drift37_8 : Below (fun j => gfPage wit37 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift37_16 : Below (fun j => gfPage w37 j = true) 16 :=
+private theorem drift37_16 : Below (fun j => gfPage wit37 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift37_8⟩
-private theorem drift37_24 : Below (fun j => gfPage w37 j = true) 24 :=
+private theorem drift37_24 : Below (fun j => gfPage wit37 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift37_16⟩
-private theorem drift37_32 : Below (fun j => gfPage w37 j = true) 32 :=
+private theorem drift37_32 : Below (fun j => gfPage wit37 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift37_24⟩
-private theorem drift37_40 : Below (fun j => gfPage w37 j = true) 40 :=
+private theorem drift37_40 : Below (fun j => gfPage wit37 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift37_32⟩
-private theorem drift37_48 : Below (fun j => gfPage w37 j = true) 48 :=
+private theorem drift37_48 : Below (fun j => gfPage wit37 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift37_40⟩
-private theorem drift37_50 : Below (fun j => gfPage w37 j = true) 50 :=
+private theorem drift37_50 : Below (fun j => gfPage wit37 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift37_48⟩
 private def report37 : Report where
-  w := w37
+  w := wit37
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -27992,10 +28187,10 @@ private def report37 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w37) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit37) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w37 (j+1)) (n := w37.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit37 (j+1)) (n := wit37.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }
@@ -28003,22 +28198,22 @@ private def report37 : Report where
   exactCost := ⟨367376896955991696701000000000000, by decide +kernel⟩
   rounding := by decide +kernel
 
-private theorem drift38_8 : Below (fun j => gfPage w38 j = true) 8 :=
+private theorem drift38_8 : Below (fun j => gfPage wit38 j = true) 8 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, True.intro⟩
-private theorem drift38_16 : Below (fun j => gfPage w38 j = true) 16 :=
+private theorem drift38_16 : Below (fun j => gfPage wit38 j = true) 16 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift38_8⟩
-private theorem drift38_24 : Below (fun j => gfPage w38 j = true) 24 :=
+private theorem drift38_24 : Below (fun j => gfPage wit38 j = true) 24 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift38_16⟩
-private theorem drift38_32 : Below (fun j => gfPage w38 j = true) 32 :=
+private theorem drift38_32 : Below (fun j => gfPage wit38 j = true) 32 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift38_24⟩
-private theorem drift38_40 : Below (fun j => gfPage w38 j = true) 40 :=
+private theorem drift38_40 : Below (fun j => gfPage wit38 j = true) 40 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift38_32⟩
-private theorem drift38_48 : Below (fun j => gfPage w38 j = true) 48 :=
+private theorem drift38_48 : Below (fun j => gfPage wit38 j = true) 48 :=
   ⟨by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, drift38_40⟩
-private theorem drift38_50 : Below (fun j => gfPage w38 j = true) 50 :=
+private theorem drift38_50 : Below (fun j => gfPage wit38 j = true) 50 :=
   ⟨by decide +kernel, by decide +kernel, drift38_48⟩
 private def report38 : Report where
-  w := w38
+  w := wit38
   incidence := by decide +kernel
   distinct := by decide +kernel
   admissible := {
@@ -28026,10 +28221,10 @@ private def report38 : Report where
     spanning := grow_sound _ _ _ (by decide +kernel)
     freeSize := by decide +kernel
     membership := fun i hi => of_decide_eq_true (allAt_sound
-      (by decide +kernel : allAt (membershipOK w38) 400 = true) i hi)
+      (by decide +kernel : allAt (membershipOK wit38) 400 = true) i hi)
     subblocks := by
       intro i hi hle
-      have h := allAt_sound (f := fun j => tileOK w38 (j+1)) (n := w38.tileCount)
+      have h := allAt_sound (f := fun j => tileOK wit38 (j+1)) (n := wit38.tileCount)
         (by decide +kernel) (i-1) (by omega)
       rw [Nat.sub_add_cancel hi] at h
       exact of_decide_eq_true h }

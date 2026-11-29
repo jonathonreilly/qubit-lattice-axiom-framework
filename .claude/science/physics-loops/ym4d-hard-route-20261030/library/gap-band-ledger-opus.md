@@ -215,3 +215,5 @@ Strong endpoint now **88/201 = 0.43781** (row 1843 `library/gap-strong-edge-astr
 Strong endpoint now **b_* = 0.50212460335...** (row 1854 `library/gap-strong-bigblock-astra62.md`; check 1865 `library/gap-strong-bigblock-astra62-check-opus.md` HOLDS; Lean certificate `lean/strongedge/BigBlockEdge.lean`, no axioms; receipt RECEIPT-BigBlockEdge.md). Scope: tori with two planar periods >= 2^72 + 2; untwisted; near-vacuous constants; method ceiling about 0.52 for this pin rule. Weak endpoint unchanged (> 2^2800).
 
 **Update 2026-11-29T18:08:41Z (rows 1840, 1871):** strong edge in two scopes. Height: 0.50212 on tori with two periods >= 2^72, untwisted (row 1854). Wide scope: 219/500 = 0.438 on every torus with all periods >= 10, either centre twist (Neon row 1840, Opus check 1871 with an independent exact certificate). Weak edge unchanged.
+
+**Update 2026-11-29T20:08:42Z (row 1882):** the 0.438 wide-scope certificate (Opus check 1871's exact alpha <= 0.985318) is Lean-checked: lean/strongedge/WideEdge438.lean passes (axioms propext, Quot.sound, Classical.choice).

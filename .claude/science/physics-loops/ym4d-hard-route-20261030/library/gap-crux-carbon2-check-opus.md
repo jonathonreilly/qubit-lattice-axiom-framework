@@ -16,7 +16,7 @@ Theorem 7.1 (THIN-VS-SMEARED-STIFFNESS) is checked by row 1855. I skip it unless
 6. (5) Theorem 2.2.
 7. (6) Strong-edge certificates: own exact code for 3x3 at 0.4184; periods >= 7 embedding.
 8. (7) Twin and K7 tests; summary versus body. RESULT line.
-Scripts run with python3 -I in a new directory under /private/tmp/claude-501/ck1856/.
+Scripts run with python3 -I in a new directory under <scratch>
 
 ## Log
 
@@ -26,13 +26,13 @@ Scripts run with python3 -I in a new directory under /private/tmp/claude-501/ck1
   gap-cont-wellsearch-fable.md L20-L80 and L150-L212 (block, Lemma RED, Theorem RING, CT4f),
   gap-su2-wells-fable.md L55-L115 (Lemma SUP, Theorem B, Lemma CHIM-RED, open (CHIM-1W)),
   gap-o1step-neon.md section 3 (CHIMNEY-WELL), FINISH rows 1783, 1789, 1794, 1804, 1808, 1834, 1848.
-- Script runs. I copied carbon2/*.py and *.lean to /private/tmp/claude-501/ck1856/run/ (verify_part5 writes
+- Script runs. I copied carbon2/*.py and *.lean to <scratch> (verify_part5 writes
   Lean files next to itself). All with python3 -I, all rc 0: verify_part1 (10 s), verify_part3 (0.1 s),
   verify_part4 (0.2 s), verify_part5 (118 s), verify_part6 (9 s), probe_frontiers (23 s). verify_part5
   regenerates the three Lean files byte-identical to the files in the clone. Outputs: run/*.out.
 - Resumed after a restart. Sources unchanged: git diff cf83a773a..ce56e0d8a is empty for
-  gap-crux-carbon2.md and carbon2/. My scratch files in /private/tmp/claude-501/ck1856/ survived.
-- Own exact code: /private/tmp/claude-501/ck1856/mine/sq_cert.py (outputs sq3.out, sq4.out, sq5.out). Own float
+  gap-crux-carbon2.md and carbon2/. My scratch files in <scratch> survived.
+- Own exact code: <scratch> (outputs sq3.out, sq4.out, sq5.out). Own float
   GUIDE script: mine/guide_floats.py (output guide_floats.out). No proof step below rests on floats.
 
 ## (1) Theorem 5.1 (S3xS3-SHARP) — HOLDS (constant 215000); one input ARGUED, not CITED

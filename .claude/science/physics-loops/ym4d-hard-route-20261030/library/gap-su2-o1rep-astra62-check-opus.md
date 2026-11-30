@@ -20,7 +20,7 @@ This check is one reader. It is not an audit.
   149-242); row 1783 sections 1, 4-8 (lines 27-53, 154-354); check 1786 (log, items 2-7);
   row 1801 sections 2-6 (lines 37-260); check 1785 Part B (lines 108-206); row 1799 star
   block (lines 120-172); check 1803 steps 4-7.
-- Steps 3-4 done. Own scripts, python3 -I, in /private/tmp/claude-501/o1rep-check-1813/ (not in
+- Steps 3-4 done. Own scripts, python3 -I, in <scratch> (not in
   the clone; sha256 prefix): eq5_exact.py 50c7d81de20dd6d1 (fractions: every printed number of
   (5), plus an independent exact enclosure of the 12-fold convolution density at -1 from the
   Bessel series), eq23_exact.py 7f131e1bbc2b4ff5 (fractions: constants of (2)-(3), the norm

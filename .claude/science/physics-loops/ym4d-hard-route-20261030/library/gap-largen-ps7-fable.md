@@ -12,7 +12,7 @@ Started Sat Nov 28 18:14:30 UTC 2026. Author only, checked by no one.
 5. Decide on the Wilson action at large N; effect on the SU(2) consumer.
 6. Ladder update. RESULT line.
 
-Sources read: the brief; library/ladders/README.md and PS.md; row 1716 (library/gap-largen-ps-tool-fable.md) in full; row 1708 (library/gap-largen-build-fable.md) in full; row 1717 (library/gap-largen-ld-build-fable.md) in full; on the coordinator's mid-task note, check 1715 (library/gap-largen-build-fable-check-astra62.md), sections 4 to 7. Row 1720 was not read. No web. Scripts: /private/tmp/claude-501/largen-ps7/fam.py and encl.py (python3 -I, fractions only). Every citation below is from memory and UNVERIFIED unless it names a lane file.
+Sources read: the brief; library/ladders/README.md and PS.md; row 1716 (library/gap-largen-ps-tool-fable.md) in full; row 1708 (library/gap-largen-build-fable.md) in full; row 1717 (library/gap-largen-ld-build-fable.md) in full; on the coordinator's mid-task note, check 1715 (library/gap-largen-build-fable-check-astra62.md), sections 4 to 7. Row 1720 was not read. No web. Scripts: <scratch> and encl.py (python3 -I, fractions only). Every citation below is from memory and UNVERIFIED unless it names a lane file.
 
 ## 1. Verdict first
 

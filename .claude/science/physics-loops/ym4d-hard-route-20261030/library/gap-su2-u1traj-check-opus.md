@@ -33,7 +33,7 @@ twin misses the calibration interval".
 
 ### Step 2. Exact recomputation (done)
 
-Scripts are in `/private/tmp/claude-501/u1traj-check-1824/`, outside the clone.
+Scripts are in `<scratch>`, outside the clone.
 Both run with `python3 -I` (the user site directory is appended to sys.path by
 hand, since -I drops it).
 

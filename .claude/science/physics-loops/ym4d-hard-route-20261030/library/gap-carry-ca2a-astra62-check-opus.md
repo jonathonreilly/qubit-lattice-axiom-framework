@@ -21,7 +21,7 @@ FINISH row 1737. Cross-provider check of row 1718.
 
 - Read in full: CARRY.md, row 1711, row 1718. Read row 1569 setup (lines 40-60) and its (8d) passage (lines 150-180).
 - Read III 11800-11960 (pair normalisation, chart, labels), O 9600-9625 (determining set), O 17514-17535 (T on a label, what is stored), O 17315-17336 (region rules), O 17405-17452 (fates, marks), O 17570-17590 (class conditions, no wrapping box).
-- Next: the Y passages that row 1718 cites for the chart rule and the inverse rows. Y is at /Users/jonreilly/ym4d-lead/sa1400/YM4_1400.tex.
+- Next: the Y passages that row 1718 cites for the chart rule and the inverse rows. Y is at ~/ym4d-lead/sa1400/YM4_1400.tex.
 - Read Y 130220-130240 (chart rule "Elsewhere keep the raw variables"), Y 75965-76046 (original Haar data versus raw outputs), III 41255-41275 and 45935-45960 (inner variables are common integration variables held at one value).
 - Next: spot checks of O 8167-8176, Y 75645-75666, Y 75298-75338, Y 75789-75817, III 12013-12055, I 156837-156857.
 - Read O 8165-8178 (pivot position), Y 75645-75666, Y 75789-75817, Y 75298-75338, Y 75397-75404, Y 75847-75854, Y 77512-77523.

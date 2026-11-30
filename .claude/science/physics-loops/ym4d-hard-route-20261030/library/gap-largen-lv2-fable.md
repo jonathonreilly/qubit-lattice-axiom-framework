@@ -19,7 +19,7 @@ Started Sat Nov 28 18:40:35 UTC 2026. Author only, checked by no one.
 ## Progress log (kept short; the sections below are the record)
 
 - Step 1 done: read ladders/README.md, ladders/LANGEVIN.md, row 1709 in full.
-- Step 2 done: exact engine `/private/tmp/claude-501/largen-lv2/eng.py` (python3 -I, fractions only;
+- Step 2 done: exact engine `<scratch>` (python3 -I, fractions only;
   sympy is not installed). It holds trace polynomials in letters U_e, U_e^*, v_e, applies the lifted
   generator (1) of row 1709 with the contractions (3), exact in g and eps = N^-2. First check: the
   intertwining identity G_N(D_v F) = D_v(L_N F) of Lemma 1 holds with zero defect on five one-link
@@ -263,7 +263,7 @@ So (6) holds with $q=e_0$, $a=b=1$, $\delta=1-96/\lambda$, radius 1, 10 squares 
 
 ## 9. Code and exact output
 
-All scripts: `/private/tmp/claude-501/largen-lv2/` (eng.py, m1.py, m2.py, m3.py, m4.py, m5.py), run with `python3 -I`, fractions only. They are scratch files outside the repo. They are not a Lean check.
+All scripts: `<scratch>` (eng.py, m1.py, m2.py, m3.py, m4.py, m5.py), run with `python3 -I`, fractions only. They are scratch files outside the repo. They are not a Lean check.
 
 Core of eng.py (the contraction (3), the fields $Y$, and the generator (1)):
 

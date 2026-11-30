@@ -1,6 +1,6 @@
 # Repo search
 
-Searches run before deriving anything, against `/Users/jonreilly/Projects/Physics` refs `origin/main`, `pr/10114`, `pr/10133`, `pr/10134`, and `pr/10141`, restricted to `*.md` and `*.tex`:
+Searches run before deriving anything, against `~/Projects/Physics` refs `origin/main`, `pr/10114`, `pr/10133`, `pr/10134`, and `pr/10141`, restricted to `*.md` and `*.tex`:
 
 1. `two.scale|in.?law|typical boundary|supremum over (boundary|tilt)|weighted (Poincare|log.?Sobolev)|defective (Poincare|log.?Sobolev)` — no matches.
 2. `Poincare|log.Sobolev|spectral.gap|covariance decay|covariance bound|boundary supremum|supremum over` — broad results; the relevant hits below are on `origin/main`. No exact statement of (H2), (FL), or a matching 4D in-law two-scale criterion appeared.
@@ -22,7 +22,7 @@ The target is the 4D SU(2) Wilson one-step posterior bound in `library/gap-seed-
 
 with `E[gamma_cl] <= C exp(-m dist(c,l))` under the joint law and constants independent of torus size. Here `S_c` is the coarse-link score of the one-step kernel. (H2) is the estimate before averaging over `V`; mere covariance decay of observables under the unconditioned Gibbs law is not the same assertion. A pointwise-in-field tilt estimate would imply (FL), but the task explicitly seeks a route without that supremum. The lane note states that Cauchy–Schwarz plus the available posterior Poincare inequality only gives the nonlocal choice `gamma_cl = kappa^2 u_l`; it does not give the required decay.
 
-The Sussman–Alpoge full-read index was consulted first as directed: `sa-index/README.md`, `chunk-01.md` rows 594–599 and 687–779, and the neighboring requirements in `obligations.md`. I then read the cited outline lines 605–779 and 118–129 in `/Users/jonreilly/ym4d-lead/sa/YM4_sketch_500.tex` (the pinned outline). Lines 687–779 give a finite-dimensional scalar block Poincare estimate and explicitly say it proves neither vector-field coercivity nor a physical Hamiltonian mass gap. Lines 118–129 state clustering without a rate. Neither supplies the posterior (H2) for the new route. No CA-I/II/III line was needed for this finite-step literature question.
+The Sussman–Alpoge full-read index was consulted first as directed: `sa-index/README.md`, `chunk-01.md` rows 594–599 and 687–779, and the neighboring requirements in `obligations.md`. I then read the cited outline lines 605–779 and 118–129 in `~/ym4d-lead/sa/YM4_sketch_500.tex` (the pinned outline). Lines 687–779 give a finite-dimensional scalar block Poincare estimate and explicitly say it proves neither vector-field coercivity nor a physical Hamiltonian mass gap. Lines 118–129 state clustering without a rate. Neither supplies the posterior (H2) for the new route. No CA-I/II/III line was needed for this finite-step literature question.
 
 # Candidate results
 

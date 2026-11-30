@@ -272,7 +272,7 @@ For $a\to0$ the top law is Haar and (B2) is free, but the fluctuation law tends 
 
 ## 8. Code and exact output
 
-Scripts are in `/private/tmp/claude-501/largen-lv4/`, run with `python3 -I` (fractions only for c1.py; sympy and numpy are not installed). They are scratch files outside the repo. They are not a Lean check.
+Scripts are in `<scratch>`, run with `python3 -I` (fractions only for c1.py; sympy and numpy are not installed). They are scratch files outside the repo. They are not a Lean check.
 
 **c1.py (exact).** Free $*$-algebra of one plaquette. Core definitions:
 

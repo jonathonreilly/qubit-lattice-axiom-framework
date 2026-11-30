@@ -15,7 +15,7 @@ Source revision checked: branch claude/ym4d-hard-route at 855f2b70d.
 
 - Step 1 done. Read row 1764 in full (412 lines). The branch is at 855f2b70d after the pull.
 - Step 2 done. Read row 1746 sections 0, 3.1-3.3, 4.5, 5.1-5.3, 7.1-7.3 and its RESULT; check 1759 (headings, lines 13-17, 113-142, RESULT); LANGEVIN.md; crux card sections 1-3. Also read for consistency: row 1761 (lines 12-80), the FINISH rows 1722, 1730, 1734, 1746, 1761, 1764, and row 1709 (statement (6), Theorem 4, lines 100-135).
-- Step 3: rulings below. Scripts: /private/tmp/claude-501/check1771/arith.py (exact fractions) and comb.py (exact integer combinatorics on the tori Z_4^4 and Z_6^4). Both ran and printed the values quoted below.
+- Step 3: rulings below. Scripts: <scratch> (exact fractions) and comb.py (exact integer combinatorics on the tori Z_4^4 and Z_6^4). Both ran and printed the values quoted below.
 
 ## Item 1. Setup (row 1764 section 1). HOLDS
 

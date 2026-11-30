@@ -10,7 +10,7 @@ Read in part: row 1386 file section 4.4-4.5 (K-I, K-II, filter); row 1553 file s
 Not read: `library/gap-direction8-fable.md`.
 
 Method. By hand, line by line. Arithmetic re-done a second way: an exact rational script (Python `fractions`, one
-process, a few MB) at `/private/tmp/claude-501/-Users-jonreilly-Projects-Physics--claude-worktrees-peaceful-heisenberg-e2d2a0/b3f5c21a-8638-4944-b69d-c639619895d6/scratchpad/chk1651/cum2.py`.
+process, a few MB) at `<scratch>`.
 It uses the moment-cumulant recursion and power-series division, not the set-partition sums of the file. It is exact but
 it is not Lean-checked, so it is a guide here, not a proof step. Its output agreed with every number below.
 

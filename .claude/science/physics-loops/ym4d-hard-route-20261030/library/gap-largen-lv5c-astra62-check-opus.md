@@ -21,7 +21,7 @@ Labels: PROVED, CITED, ARGUED, GUESSED, UNVERIFIED.
 ## Log
 
 - Step 1 done. Branch `claude/ym4d-hard-route` at `7e79a610d` after the pull. I read row 1761 in full (213 lines). I read row 1746 §3.1, §4.5, §4.6, §7 and §8 in full. I read Lemma P of `upper-chain-by-hand.md` §2 and Lemma RED of `gap-cont-wellsearch-fable.md` §2 (row 1753), because row 1761 relies on them.
-- Step 8 done before the items. The script `/private/tmp/claude-501/lv5c-check-1767/check.py` uses exact rationals (`fractions`, `python3 -I`). Sympy is not installed on this machine, so I did not use it. Output is in `check.out` in the same folder. Every check printed True. These checks are guides. They prove nothing by themselves. The checks are:
+- Step 8 done before the items. The script `<scratch>` uses exact rationals (`fractions`, `python3 -I`). Sympy is not installed on this machine, so I did not use it. Output is in `check.out` in the same folder. Every check printed True. These checks are guides. They prove nothing by themselves. The checks are:
   (a) the Weyl denominator identity, which makes h an alternating sum of the exponentials e^{i(σρ)·z}, for N=2,...,5 at random rational points on the circle, and |ρ|²=N(N²−1)/12;
   (b) on the four-bond ray, for m=2,3 with π replaced by a free rational (the identities are polynomial in it): d(z)d(z′)=d(x)²d(y)²∏(cross), the exponent is −N(|x|²+|y|²)/(2v) plus a constant, and Σz′=Σz;
   (c) v=3T/16 on the ray, and every entry of the table in the Wilson section, at λ=1, 3/2, 2 and a=1/10, 1, 10;

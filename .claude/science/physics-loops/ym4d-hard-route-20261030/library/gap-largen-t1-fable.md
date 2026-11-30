@@ -75,7 +75,7 @@ Proof. Put F = tr l_1 Y in (H). By row 1708 (3) with one loop, sum_a d_a d_a tr 
 
 Relation to Lemma 1 of row 1708 (PROVED): the sum of (SD') over the choice of the distinguished loop is (SD), because sum_{i,j} t_i t_j = t_e^2. (SD') is finer. Its left coefficient is n_e(l_1), not n_e(s), and no split of a spectator appears.
 
-Exact check (guide only). /private/tmp/claude-501/largen-t1/check_lemma1p.py, python3 -I, fractions. One-plaquette model, N = 2 and 3, law Haar times exp(N beta Re Tr V). Loops are powers V^k. The identity (SD') is expanded in beta and each of the orders 0, 1, 2, 3 is evaluated exactly by Weyl integration. Twelve instances (k_1; Y) per N, with both orientations, mergers that cancel letters, and three spectators. All vanish exactly. Three mutations (sign of the last term; sign of the beta terms; no t_1^2/N^2 term) are detected in 14, 25 and 24 of the 25 instances.
+Exact check (guide only). <scratch> python3 -I, fractions. One-plaquette model, N = 2 and 3, law Haar times exp(N beta Re Tr V). Loops are powers V^k. The identity (SD') is expanded in beta and each of the orders 0, 1, 2, 3 is evaluated exactly by Weyl integration. Twelve instances (k_1; Y) per N, with both orientations, mergers that cancel letters, and three spectators. All vanish exactly. Three mutations (sign of the last term; sign of the beta terms; no t_1^2/N^2 term) are detected in 14, 25 and 24 of the 25 instances.
 
 ## 4. Proposition E (exact response equation). PROVED
 

@@ -29,7 +29,7 @@ same numerical beta_K.
 
 ### Step 2. Exact recomputation (done)
 
-Scripts are in `/private/tmp/claude-501/magsign-check-1821/`, outside the
+Scripts are in `<scratch>`, outside the
 clone. All run with `python3 -I`.
 
 - `exact_checks.py` uses `fractions.Fraction` and the rational bounds

@@ -15,7 +15,7 @@ branch: claude/ym4d-hard-route at 630d68dc5
 
 - Step 1 done. Read the checked file in full (375 lines). Read row 1722 sections 2 and 4 ((P) twin form, Theorem U1, the winding family of 2.2, the definition of (PS') and (PS'_exact)), row 1744 in full (298 lines), and check 1748 in full. Read crux card section 3 (twin test).
 - Step 2 in progress: item-by-item notes below. Exact guide scripts next.
-- Step 3 done. Exact guides run with python3 -I (fractions; sympy is not installed). Scripts and logs are outside the repo in /private/tmp/claude-501/ps8w-neon-check/ (thm1.py, consts.py, *.log). They are guides, not proof. Findings are in the items below.
+- Step 3 done. Exact guides run with python3 -I (fractions; sympy is not installed). Scripts and logs are outside the repo in <scratch> (thm1.py, consts.py, *.log). They are guides, not proof. Findings are in the items below.
 
 ## Method and provenance
 

@@ -22,7 +22,7 @@ This is one check by a different provider. It is not an audit.
 - Clone at `62a0236de` after the pull. Checked note: `library/gap-strong-edge-astra62.md`, 330 lines, read in full.
 - Read in full: row 836 note Sections 1 to 6.1 (`library/gap-blockcrit-opus.md` lines 1-262). Read the RESULT
   line of check 1848 and the Step 5 statement of the Carbon note (lines 199-210, 316-328).
-- Scratch scripts: `/private/tmp/claude-501/check1853/` (outside the clone). Plain `python3 -I`, standard
+- Scratch scripts: `<scratch>` (outside the clone). Plain `python3 -I`, standard
   library only (no numpy or sympy on this machine), so all exact work uses `fractions` and integers.
 - Run 1 (`strip_finite.py 512`, 20 s). It builds the 4D torus with periods (512, 6, 6, 6) from its
   plaquettes. It does not use the note's eleven-link section graph or its Fourier formula. It builds the

@@ -11,7 +11,7 @@ Started Sat Nov 28 18:58:45 UTC 2026. Author only, checked by no one.
 4. Say at each step what reads SU(N) and not U(N) or U(1). Relate (VORT) to centre-vortex suppression in SU(2).
 5. Ladder update. RESULT line.
 
-Sources read in full: the brief; library/ladders/README.md; library/ladders/THM-T.md; row 1730 (library/gap-largen-t1c-fable.md); library/gap-purity-crux-card.md. Read in part: row 1724 (library/gap-largen-t1-fable.md), sections 2, 4, 6, 11. Nothing else. No web. Scripts (guides only): /private/tmp/claude-501/largen-vort/guide.py (exact rationals for the twin recursion; floats for the rest, marked) and twin3.py (floats). Labels: PROVED, CITED, ARGUED, GUESSED, OPEN. Rows 1722, 1724, 1730 are the work of one author and are not checked; I use their statements as written.
+Sources read in full: the brief; library/ladders/README.md; library/ladders/THM-T.md; row 1730 (library/gap-largen-t1c-fable.md); library/gap-purity-crux-card.md. Read in part: row 1724 (library/gap-largen-t1-fable.md), sections 2, 4, 6, 11. Nothing else. No web. Scripts (guides only): <scratch> (exact rationals for the twin recursion; floats for the rest, marked) and twin3.py (floats). Labels: PROVED, CITED, ARGUED, GUESSED, OPEN. Rows 1722, 1724, 1730 are the work of one author and are not checked; I use their statements as written.
 
 ## 1. Verdict first
 

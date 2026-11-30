@@ -8,14 +8,14 @@ Checker: Claude Opus 5.5 (this file). Branch claude/ym4d-hard-route, pulled at 7
 2. Read row 1835 (gap-bgsd-sdp-astra62.md) in full. List its claims. Quote the KL-WALL bypass claim.
 3. Read row 1845 Step 4 (gap-crux-carbon.md, Theorems 4.1, 4.2) and check 1848.
 4. Task (a): decide contradiction or different quantities, with exact quotes.
-5. Task (b): check row 1835 line by line. Re-run its scripts with python3 -I in a new directory under /private/tmp/claude-501/. Recompute stiff widths if feasible.
+5. Task (b): check row 1835 line by line. Re-run its scripts with python3 -I in a new directory under <scratch> Recompute stiff widths if feasible.
 6. Task (c): read SMALL-ALPHA (gap-o1step-neon.md section 5) and decide if the s = beta/32 pass is useful.
 7. Task (d): verdict on BG-SD-FLOW and the one deciding statement.
 
 ## Progress
 
 - Read in full: row 1835 note (294 lines); row 1834 Link 3 (lines 125-140), Theorem 2 BG-FM-ID (250-276) and kill points (322-340); row 1845 Step 4 (154-198) and summary 8.1 item 2; check 1848 Step 4 section; row 1783 section 2 and section 5; check 1786 item 3.
-- Row 1835 work directory found intact. I copied it to a new directory under /private/tmp/claude-501/ (bgsd-reconcile-1851/src). My own arithmetic script is in a separate directory (bgsd-reconcile-1851/mine/recompute.py). All runs use python3 -I -B. Nothing ran inside the clone.
+- Row 1835 work directory found intact. I copied it to a new directory under <scratch> (bgsd-reconcile-1851/src). My own arithmetic script is in a separate directory (bgsd-reconcile-1851/mine/recompute.py). All runs use python3 -I -B. Nothing ran inside the clone.
 - Done: short_certificate.py and the three soft duals (dual_check.py). My own recompute of every width in the 1835 tables from its endpoints.
 - Done (one at a time): exact.py nested check, tiny_check.py, ten_check.py, superten_check.py at beta = 8, 4 (cached model) and beta = 2 (rebuilt from source words). All exit 0, no failed block. Results are in (b).
 

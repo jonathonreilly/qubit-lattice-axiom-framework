@@ -20,7 +20,7 @@ Read in full: the brief; ladders README, CONT, CARRY, LANGEVIN, LOOPEQ; row 1749
 
 Credit: the weak-coupling steps are Balaban's method as written out by Ethan Sussman and Levent Alpoge (with Claude and Codex as authors of their text). Lemma D1 is by Codex gpt-6-astra (row 814, checked by row 824). The block map, Lemmas G, H, T and Theorem B are row 1741 (unchecked).
 
-Conventions. SU(2) Wilson density exp[beta sum_p (1/2) Re Tr U_p], beta = 4 y, y = g^(-2). A unit quaternion is a point of S^3 in R^4; (1/2) Tr U is its real part; <.,.> is the inner product of R^4. h = log(625/457) (0.31307 on file). L is the release block side (at least 2^40 by rows 1464, 1467). L_c is the block side of a certified step (2, 4, 16; free). Labels PROVED, CITED, ARGUED, GUESSED as in the brief. Scripts: `/private/tmp/claude-501/cont-ct4/exact.py` (fractions only, python3 -I, passes) and `sanity.py` (floats, proves nothing).
+Conventions. SU(2) Wilson density exp[beta sum_p (1/2) Re Tr U_p], beta = 4 y, y = g^(-2). A unit quaternion is a point of S^3 in R^4; (1/2) Tr U is its real part; <.,.> is the inner product of R^4. h = log(625/457) (0.31307 on file). L is the release block side (at least 2^40 by rows 1464, 1467). L_c is the block side of a certified step (2, 4, 16; free). Labels PROVED, CITED, ARGUED, GUESSED as in the brief. Scripts: `<scratch>` (fractions only, python3 -I, passes) and `sanity.py` (floats, proves nothing).
 
 ## 2. Answers in short
 

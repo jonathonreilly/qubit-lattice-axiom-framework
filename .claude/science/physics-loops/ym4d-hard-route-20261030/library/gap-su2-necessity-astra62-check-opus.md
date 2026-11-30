@@ -10,7 +10,7 @@ Status: done (all nine plan steps). Verdicts at the end.
    (gap-cont-wellsearch-fable.md, lean/well/WellCert.lean), the row 1783 chimney
    cell (gap-o1step-neon.md section 3, lean/well/ChimneyCert.lean).
 2. Write my own exact code (python3 -I, fractions or sympy) in a new directory
-   under /private/tmp/claude-501/. Replay the planar family: critical point,
+   under <scratch> Replay the planar family: critical point,
    Hessian modulo gauge, non-global, fine traces, staple norms, limit.
 3. Same replay for the chimney cell.
 4. Check the uniform-threshold claims (delta_* < 2, 4D threshold below 5,
@@ -27,7 +27,7 @@ Status: done (all nine plan steps). Verdicts at the end.
   row 1783 section 3.1 and the start of 3.2; row 1794 sections 3 and 5; SW rungs
   of ladders/SU2.md. Lean files not read (the note does not rely on them for the
   new certificates).
-- Scripts go in /private/tmp/claude-501/row1807-check/ (new, outside the clone).
+- Scripts go in <scratch> (new, outside the clone).
   My own code: a d-dimensional periodic lattice with exact quaternion links
   (fractions), the full Wilson sum over every face that meets a non-identity
   link, and the kernel terms of row 1753. Gradient and Hessian come from

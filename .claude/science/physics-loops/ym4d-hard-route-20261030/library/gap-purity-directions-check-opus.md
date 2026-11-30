@@ -29,7 +29,7 @@ Both direction pins (af2dbf212, 5a9719692) are at 2026-11-29T00:50Z. Checks 1780
 (01:05Z) and 1782 (01:10Z, of row 1768) came after both pins.
 
 Step 2 (done). Exact script `check.py` in a new scratch directory outside the clone
-(/private/tmp/claude-501/row1785-check/), run with `python3 -I`, `fractions` only (sympy is
+(<scratch>), run with `python3 -I`, `fractions` only (sympy is
 not installed on this machine). 31 exact checks passed; log `run.log` there. Float lines in
 the script are guides only and enter no ruling.
 

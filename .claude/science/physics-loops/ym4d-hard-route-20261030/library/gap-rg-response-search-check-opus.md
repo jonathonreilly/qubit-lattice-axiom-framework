@@ -104,7 +104,7 @@ Conclusion for (b): the "decrease" belongs to the choice R1. R1 is the reference
 - Rerun (replay, same code): matching_bounds 512, radial 28, matching_geometry, controls. All identical.
 - New computation (my variant code, same geometry kernel): unfolded tables, degree-34 Z, D, D1 and the R2 test.
 - Only read: the corner-weight convention for a_s; row 1425's enumeration, recoupling phases, circle constants and eta (relied on check 1429).
-Scratch folder of this check: /private/tmp/claude-501/chk1431/ (`alg/alg.py`; `run/replay/`; `run/radial/radial_var.py`, `cov.py`, `cov_bounds.py`).
+Scratch folder of this check: <scratch> (`alg/alg.py`; `run/replay/`; `run/radial/radial_var.py`, `cov.py`, `cov_bounds.py`).
 
 ## Ranked defects
 

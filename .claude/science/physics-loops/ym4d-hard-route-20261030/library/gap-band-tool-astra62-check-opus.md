@@ -25,7 +25,7 @@ reader's check, not an audit.
 
 - Step 1 (done). Checkout `claude/ym4d-hard-route` at `4351ba813` after pull. Read in full:
   gap-band-tool-astra62.md (360 lines), gap-purity-crux-card.md, ladders/README.md, ladders/SU2.md.
-  Scripts for steps 4-7 live in a scratch directory outside the clone (`/private/tmp/claude-501/gapband-check-1836/`).
+  Scripts for steps 4-7 live in a scratch directory outside the clone (`<scratch>`).
 - Step 4, first part (done). Interval code `iv.py` (Fractions; Bessel series with geometric tail bounds;
   exp series with tail bounds; SU(2) mixed-weight moment series with the bound c_n <= v0^n/n!).
   Float cross-check `num.py` (Simpson quadrature on the class angle, 4000 panels; exploratory, not proof).

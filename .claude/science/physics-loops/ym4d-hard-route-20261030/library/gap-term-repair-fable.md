@@ -103,6 +103,25 @@ Imports `GapChain.TheoremS` only (Mathlib and the abstract `TorusData`). Declara
 
 The compile gave no error and no warning line before the axiom reports. It is one compile by the author; no other model has read the file.
 
+### 3.2 `ym4d-term/GapChain/CubicSeed.lean` — KERNEL-CHECKED at 07:46Z (sha256 prefix 7f240917c46ac2ff; `CubicDefect.lean` e133f0d6d1728b50)
+
+Imports `GapChain.Purity`, `GapChain.Assembly`, `GapChain.CubicDefect`. The fifteen modules of `lean/gapchain/GapChain/` that it needs were compiled first in the scratch folder, in import order, from the committed sources (build log `logs/build.log` there: Stage0 07:30:59Z to 07:33:16Z, Stage2 to 07:35:14Z, Stage3 to 07:38:30Z, Stage3b to 07:40:26Z, Stage4 to 07:42:14Z, Final to 07:43:51Z, Purity to 07:45:29Z; `Purity.log` has no `sorryAx`). Then `CubicSeed.lean` compiled with exit code 0 and no error or warning line. `#print axioms` gives [propext, Classical.choice, Quot.sound] for each of:
+
+- `wilsonWeight_eq`: on a release cube, the rectangular Wilson trace weight at time t >= 3 equals ||T||^t times the sum of the eight electric moments.
+- `wilsonTop_le_norm`: the top eigenvalue of the rectangular Wilson spectrum is at most the release norm ||T|| (4 | side).
+- `neutralTail_of_wilsonThermal`: Lemma BR.
+- `phiQ_eq`: `phiQ` of the Wilson torus data is `cubicDefect beta q n` = q^4 log `Wilson.partition beta (fun _ => n)` - log `Wilson.partition beta (fun _ => q * n)`.
+- `neutralPhysicalSeed_of_cubic`: q >= 256, n >= 3, 2 | n, side = 2(qn), cubicDefect <= (q - 1)/81 imply `NeutralPhysicalSeed`.
+- `kappaSeedAlong_of_cubic`: `CubicSeedAlong L M g0 n0 q K` implies `KappaSeedAlong L M g0 (2 * q * n0) K`.
+- `massGap_of_cubic`: Theorem CUB: `HasMassGap (centredOf S) (gapRate (2 * q * n0))` and `HasUniqueVacuum (centredOf S)`.
+- `su2_fixed_observable_gap_of_cubic`: the same inside the release's `FixedObservableLimit`, with the six witnesses chosen before (n0, q).
+
+`CubicSeedAlong L M g0 n0 q K` is: 0 < n0, 2 | n0, 256 <= q, and for infinitely many j, `cubicDefect (betaAt L M (K j) g0) q (n0 * L ^ (K j)) <= (q - 1)/81`. This is (CUB-SEED).
+
+Control (my method of row 1847): a copy with the hypothesis weakened to 255 <= q fails to compile (three type-mismatch errors, at the two uses of the bound and at the call site), so the edited lines are elaborated. Source scan of both new files: zero `sorry`, `admit`, `native_decide`, `implemented_by`, `axiom`. Trusted base: the Lean 4.33.1 kernel, the compiled Mathlib and release objects in `~/ym4d-papers/sa-ym4-lean-full/.lake/build`, and the scratch oleans of the lane's own modules. Not done: a `lake build` inside a project, a second machine, a reading by another model. The oleans are in the scratch folder only (`out/GapChain/CubicSeed.olean`, sha256 prefix 8d331ebac4876a9a). The numeric lock was released at 07:49Z.
+
+To reproduce: copy `lean/gapchain/GapChain/*.lean` and the two new files to `$S/src/GapChain/`, and for each module M in the order SequenceLemma, LemmaM1, TheoremS, Wilson, Transfer, Periodic, Trace, Assembly, Stage0, Stage2, Stage3, Stage3b, Stage4, Final, Purity, CubicDefect, CubicSeed run, from `~/ym4d-papers/sa-ym4-lean-full`: `lake env sh -c 'LEAN_PATH="$LEAN_PATH:$S/out" lean -R "$S/src" -o "$S/out/GapChain/M.olean" -i "$S/out/GapChain/M.ilean" "$S/src/GapChain/M.lean"'`. About 15 minutes in all; peak RSS about 6 GB.
+
 ## 4. What is left of TERM-R on the two cubic tori (written 07:35Z; reading of the account first-hand, CITED)
 
 Source read here: `~/ym4d-papers/sa-ca/theorem_0_complete_account_raw_I.tex` (the complete account of Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, at 31a47c543775), lines 405-421, 56425-56440, 58187-58262, 60940-61060, 157020-157036, 157190-157212, 157540-157552. I did not re-read the ranges that row 1828 lists beyond these.
@@ -143,6 +162,52 @@ Why (WRAP) is plausible (ARGUED, not a proof). A wrapping domain at step j has l
 
 I have no proof that an exact common representation on the purity tori cannot exist. What is established is weaker and is on file: the account does not contain it (rows 1825, 1828). Since Theorem CUB removes the need for it, I did not attack the first form.
 
-### 3.2 `ym4d-term/GapChain/CubicSeed.lean` — WRITTEN, NOT YET COMPILED (07:36Z)
 
-Imports `GapChain.Purity`, `GapChain.Assembly`, `GapChain.CubicDefect`. It needs the oleans of Stage 0 to Stage 4, Final and Purity; these are compiling in the scratch folder (Stage 3 started 07:35Z). Planned declarations: `wilsonWeight_eq`, `wilsonTop_le_norm`, `neutralTail_of_wilsonThermal` (Lemma BR), `cubicDefect`, `phiQ_eq`, `neutralPhysicalSeed_of_cubic`, `CubicSeedAlong`, `kappaSeedAlong_of_cubic`, `massGap_of_cubic` (Theorem CUB), `su2_fixed_observable_gap_of_cubic`. Until the compile result is written below, Lemma BR and Theorem CUB are hand proofs only.
+## 5. Summary (07:50Z)
+
+### 5.1 Answer
+
+TERM-R is proved in part, in its second form. The consumer is changed and the change is kernel-checked: the mass gap now follows from a test on two UNTWISTED CUBIC tori, of lattice sides n_0 L^K and q n_0 L^K (Theorem CUB, `massGap_of_cubic`). With n_0 = 2 L^m and q = L^i >= 256 these are the account's own tori T_m and T_(m+i). On them the account has an exact mass identity with site normalisation 1 and a label sum (conditional on its open items). The clause "one K-free datum for both tori" is not proved; it is the open lemma (WRAP) of 4.3. So TERM-R is not closed.
+
+### 5.2 Labels
+
+| Statement | Label |
+|---|---|
+| Theorem CP (cubic defect, any factor q) | PROVED; Lean kernel-checked (`thermal_le_phiQ`) |
+| Corollary CS (seed on the cube of side 2qn) | PROVED; Lean kernel-checked (`seed_of_phiQ`) |
+| Lemma BR (untwisted thermal sum bounds the neutral tail) | PROVED; Lean kernel-checked (`neutralTail_of_wilsonThermal`) |
+| Theorem CUB (changed consumer gives the mass gap) | PROVED; Lean kernel-checked (`massGap_of_cubic`, `su2_fixed_observable_gap_of_cubic`) |
+| The two tori are the account's T_m, T_(m+i); exact mass, label sum, site-free non-wrapping data | CITED (CA-I lines in 4.1), conditional on the account's open items |
+| (CT3) neutral projection | void after the change |
+| (CT2) one K-free datum; (WRAP) | OPEN; plausibility ARGUED for small-field wrapping terms only |
+| Cost of the change (flux sectors, factor 4 q^4 in the ideal gas) | ARGUED / GUIDE |
+| First form (the two purity tori) impossible | NOT PROVED, not attacked |
+
+All of this is the author's work in one session. No other model has read it. "Kernel-checked" means one compile on this machine, with the trusted base of 3.2.
+
+### 5.3 What moved
+
+- Of the three missing parts of row 1828 section D, parts (a) (non-cubic boxes, side not of the form 2 L^m) and (b) (eight twisted boxes) are off the path. Part (c) (torus-specific wrapping terms and vacuum number) remains, now on two periodic cubic tori.
+- Questions (k2) and (k3) of row 1818 are no longer needed. (k1) is answered for the cubic tori by the account's label sum, in its schematic and conditional form. (k4) is unchanged.
+- No endpoint of the band moved. (EB-cub) is the crux in K-free form, as (EB) was.
+- For route K2 (row 1927 section 3.4): the entry is now "(WRAP) plus a seed with any rate for the class D_H on two periodic cubic tori", with the untwisted thermal sum as the readout. Theorem TR was not re-read against this readout here.
+
+### 5.4 Tried and not done
+
+- I did not attack (WRAP). The first step would be to read how the account defines E_K on T_m (CA-I, the section on the vacuum energy; CA-II 141276-141392) and to decide whether E_K minus the sum of local unit-configuration values is bounded by an absolute number, not per site.
+- I did not generalise the Lean to a side h other than 2qn. By Corollary CS any q >= 2 works with a larger exponent; the Lean theorem asks q >= 256, so i = 1 needs L >= 257 and L = 13 needs i >= 3.
+- Wrapping large-field labels are not covered by the plausibility argument of 4.3.
+
+### 5.5 For the lead (ARGUED)
+
+1. Check row: the two Lean files (reproduce the compile; read `CubicSeedAlong` against (CUB-SEED)), and the reading of CA-I in 4.1.
+2. Next lemma: (WRAP), starting with the bookkeeping of E_K. If E_K has only a per-site bound, TERM-R fails at that point also for the cubic tori, and the failure is then exact: the vacuum number.
+3. The ladder row TERM can be re-opened as TERM-cub with clauses (CT1), (CT2); (CT3) is dropped.
+
+### 5.6 Limits, slips, credits
+
+- Two clock times in the status log were typed by hand and were wrong; both are corrected from `date -u`. All other times are from `date -u` or the build log.
+- The premise "the account's representation exists on T_m" is the account's conditional statement, not a proved theorem of this repository.
+- Credits: Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text (account, transfer operator, Lean release); Balaban (the method the account ports); Claude Fable 5.2 row 697 (Theorem D, Theorem S), Codex gpt-6-astra row 699 (Lemma E'), row 707 (shapes), the authors and checkers of Stages 0 to 4 and Purity (rows 1652-1670, 1675), rows 1818, 1825, 1828 (TERM and its reading test).
+
+RESULT: TERM-R second form PROVED IN PART and kernel-checked in Lean (ym4d-term/GapChain/CubicDefect.lean, CubicSeed.lean; axioms propext, Classical.choice, Quot.sound): the consumer's mass gap follows from the defect q^4 log Z(N^4) - log Z((qN)^4) <= (q - 1)/81 of two untwisted cubic tori N = n_0 L^K, q >= 256, n_0 even, which are the account's tori T_m, T_(m+i); non-cubic boxes, twisted boxes and the neutral projection are off the path. OPEN: one K-free datum for both tori, lemma (WRAP) (wrapping terms and the vacuum number E_K, large-field wrapping labels), and the K-free seed (EB-cub); first form neither proved nor refuted; no band endpoint moved; unchecked by another model.

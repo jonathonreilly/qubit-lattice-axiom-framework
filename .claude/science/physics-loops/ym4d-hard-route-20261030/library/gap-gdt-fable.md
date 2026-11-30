@@ -350,3 +350,254 @@ holds: U(1), every D. Supporting only.
 
 - 2026-11-30T17:36Z (date -u at the append): section 5 written.
 
+Guide check of Lemma POLAR (not a proof step): Appendix A. On random fields the inequalities (b)
+and (d) hold, the largest row sum is B_L exactly, and the largest column sum is 13 for L = 2 and 17
+for L = 3 (exact fractions), below M_L = 25 and 49. The theorem keeps M_L, which is proved.
+
+## 6. How far frames built from sharp paths can reach, and why not to the end of the weak zone
+
+### 6.1 Theorem TG*: the contraction principle (PROVED; a two-line extension of Theorem TG)
+
+In the setting of 4.1 and 4.2, let C_0, ..., C_(T-1) be any contractions on K = L^2((R^4)^E)
+(operators of norm at most 1). Then
+
+    lambda_0^(-T) kappa^(-T) | <A Omega, C_0 (A A^*) C_1 (A A^*) ... (A A^*) C_(T-1) A Omega> | <= 1.
+
+Proof. The same norm count as in 4.2, step 2. QED
+
+Reading. Write each time-like Wilson weight as an integral over a midpoint variable psi in R^4:
+exp(-(y/2)|phi - phi'|^2) = (2y/pi)^2 integral of exp(-y|phi - psi|^2) exp(-y|psi - phi'|^2) dpsi.
+The extended law has the sphere variables phi_t at integer times and the flat variables
+psi_(t+1/2) in (R^4)^E at half-integer times. Theorem TG* says: in the ground state, any contraction
+may be applied to the half-time variables, at every half-time at once, and the total weight does
+not grow. Contractions include: a translation (Theorem TG); the map u -> u o Theta^(-1) for any
+bijection Theta of (R^4)^E that preserves Lebesgue measure, for example any composition of
+translations of one link variable by a vector that depends on the other link variables of the
+same half-time slice, or the flow of a divergence-free vector field such as the gradient of a
+function that is linear in each link variable; multiplication by a function of modulus at most 1.
+
+With Theta psi = psi + H(psi) the statement reads
+
+    E_ext[ exp( sum_t ( -2y <H_t(psi_t), psi_t - phi_t> - y |H_t(psi_t)|^2 ) ) ] <= 1.            (TG*-shift)
+
+The quadratic term is exact: the weight is a Gaussian in the flat variable, so no Hessian term of
+the action appears. (The Haar shift identity E[exp(-y(S(U e^a) - S(U)))] = 1 has such a term,
+<F, [a, a]>, with no deterministic bound of coarse size; see section 2.) The price is twofold. The
+sources may depend only on the flat variables of their own half-time slice. And only the time-like
+plaquettes carry sources.
+
+### 6.2 The exact identity behind the frames (PROVED) and the bound that would follow (ARGUED, not proved)
+
+Lasso identity (PROVED). Let a loop C be the ordered product of lassos l_1, ..., l_n, with
+l_i = P_i U_(p_i) P_i^(-1) (P_i a path from the base point to the plaquette p_i). Then
+
+    U_C - 1 = sum_i (l_1 ... l_(i-1)) P_i (U_(p_i) - 1) P_i^(-1).
+
+(Telescoping.) Every term is the chord of one plaquette, turned by unit quaternions. So for a
+fixed c in R^4, <c, U_C - 1> = sum_i <H_i(U), U_(p_i) - 1> with |H_i(U)| = |c|: a source of fixed
+modulus on each plaquette of the spanning sheet, in a frame that the field carries. For a mean of
+transported loops, as in the block average, the source on a plaquette p is a mean of turned copies
+of c, so its modulus is at most omega(p) |c|, with omega the weight of Lemma T (row 1859). The sum
+of omega^2 is at most 1 in D = 4 at every scale (row 1949, 6.2).
+
+So a domination statement for sources of this kind, with the constant sum |H|^2, would be the
+scale-free bound for the block-averaged field. Three facts limit it.
+
+1. (PROVED above) Theorem TG* allows field-carried frames only inside one half-time slice. A frame
+   that reads another time is not an operator on the slice space, and the norm count fails.
+2. (ARGUED) For an R x T loop the staircase decomposition uses only the two slices next to each
+   layer: Phi(phi) - Phi(phi') = sum_j <c_j, phi_j - phi'_j> with
+   c_j = (phi_1 ... phi_(j-1))^(-1) c (phi'_(j+1) ... phi'_R)^(-1). The conjugated operator
+   e^(aF) T_0 e^(-aF), F = <c, Phi>, is then exp(a^2 R |c|^2/(2y)) times a kernel with these sources.
+   If that kernel had norm at most lambda_0, the area form would follow:
+   E_gs[exp(s y q(R x T loop)/(R T))] <= (1 - s)^(-2). Without the spatial action (this is D = 2) the
+   norm bound holds (Proposition AREA-0 below). With the spatial action I have no proof. A formal
+   second-order expansion in a gives the norm lambda_0 (1 + 2 a^2 Sum), with
+   Sum = sum_n |F_(n0)|^2 (lambda_0 - lambda_n)/(lambda_0 + lambda_n) over the eigenvectors of T_0. Put
+   D_1 = E_gs[(F(phi_0) - F(phi_1))^2] = 2 sum_n |F_(n0)|^2 (1 - lambda_n/lambda_0). The rectangle
+   inequality with (GD2) gives D_1 <= R |c|^2/y. The needed value is 2 Sum <= R |c|^2/(2y). When the
+   modes that carry F are slow (lambda_n near lambda_0), Sum is about D_1/4 and the check passes.
+   For fast modes Sum can reach D_1/2 and the check is not conclusive.
+   **(AREA-TG) is an open candidate, not a result.**
+
+   Proposition AREA-0 (PROVED). Let S = 0 and let the row have links 1, ..., R. Let G_j be the
+   operator on H with kernel exp(-(y/2)|phi_j - phi'_j|^2) in the variable of link j and the identity
+   in the others, and gamma_0 its norm (its eigenvalue on constants). For any measurable h_j with
+   values in R^4 that depends on the other links only, the operator G_j^h with kernel
+   exp(-(y/2)|phi_j - phi'_j - h_j|^2) has norm at most gamma_0: for each value of the other links
+   it is kappa_1^(-1) B_1^* tau_h B_1 on L^2(S^3), as in 4.2 step 1 for one link. The kernel with the
+   staircase sources is the ordered product G_R^(h_R) ... G_1^(h_1) (link 1 moves first; when link
+   j moves, the links below j are at phi and the links above j at phi'). So its norm is at most
+   gamma_0^R, which is the norm of G_R ... G_1. Hence, for S = 0,
+   E_gs[exp(a <c, Phi(phi_0) - Phi(phi_T)>)] <= exp(a^2 R T |c|^2/(2y)). QED
+   With S the same product has norm at most gamma_0^R, but lambda_0 is smaller than the product of
+   the single-link norms, so the count does not close.
+3. (ARGUED) Any frame made of sharp paths loses its meaning at scale l of order y: two transports
+   over a distance l differ by a loop with cost of order l/y (perimeter growth; row 1949, 6.5). A
+   bound for a field averaged in such frames is then a bound on incoherent noise. It says nothing
+   on the smooth coarse curvature.
+
+### 6.3 The three regimes (ARGUED; this is the verdict on the method)
+
+| Regime | Scales | What controls the block-averaged curvature | State |
+|---|---|---|---|
+| I | l^4 below y | diagonal sums of plaquette actions | PROVED: Theorem FS (row 1949), Theorem BV (here, for V^(k)) |
+| II | y^(1/4) < l < y, up to logarithms | curvature in frames made of sharp paths; the running b log l is small against y | partly PROVED: l^3 below y for time-like averaged loops in the ground state (FS-T); first moments to l^2 below y (rectangle inequality); candidate (AREA-TG) |
+| III | l above y, up to exp((y - y_a)/b) | curvature in frames that are themselves block-averaged, scale by scale | OPEN: this is the effective action at each scale |
+
+Regimes I and II together hold about log_L y scales. Regime III holds all the others: about
+(y - y_a)/(b log L) of them. **No tool of this row, of row 1949, or any tool that reads the
+fine Wilson law through frames of sharp paths, can move the weak endpoint.** A proof of (GD-T) in
+regime III must contain, at each scale, a statement on the law of V^(k) that the next step can
+read. That is the class B(y) of (W-par-LF), and row 1949's Lemma ORBIT applies: the content is
+clause (ii) along the orbit.
+
+### 6.4 The next necessary statement, as one inequality
+
+**(GD-T-1), OPEN. One step from a law that is not the Wilson law.** There are explicit s_0, c_0, y_a,
+a block side L and a property (H_y) of a law on lattice gauge fields, such that:
+(a) the Wilson law at y has (H_y) for y >= y_a;
+(b) if a law has (H_y), y >= y_a, then its image under one cell-averaged block step has (H_(y')) for
+some y' >= y - delta_2;
+(c) (H_y) implies E[exp(s_0 y sum over P in W of q(U_P))] <= exp(c_0 |W|) for every W.
+
+(GD-T) follows from (a), (b), (c) by induction, with y_k the label of the k-th image. This row
+and row 1949 prove: (c) for the Wilson law with s_0 < 1 and c_0 = 2 s_0/(1 - s_0) ((GD1)); and that
+(H_y) cannot be the diagonal property (GD1) itself (Remark OPT of row 1949: the field of constant
+curvature 2/sqrt(y) has (GD1), and its averaged loops have cost of order 1 once L^4 is of order y,
+so (c) fails for its block image when y > c_0/s_0; and for L^4 below y the constants fall by a
+factor per step, Theorems FS and BV). So (H_y) must hold information on
+products of curvatures at different plaquettes, in a frame that survives the block step. The
+only (H_y) known to do this is the small-field representation of Balaban, in the form of the
+Sussman-Alpoge account (their large-field cost "must outweigh" the volume factors,
+`library/sa-index/chunk-07.md` L161-L162, status assumed there for the step constants), with the
+floor of rows 1464 and 1847. I have no second candidate. (GD-T-1) (b) is the same task as (E1) to
+(E3) of row 1859 and as "the interacting return" of rows 1874 and 1878.
+
+- 2026-11-30T17:45Z (date -u at the append): section 6 written.
+
+## 7. Twins and kill tests (band ledger notes of 2026-11-30)
+
+| Claim | Label | 4D U(1) at weak coupling | 3D O(4) spin model (SPIN) | TWIN weights (narrow well) | 5D SU(2), D = 2 |
+|---|---|---|---|---|---|
+| Theorem TG, TG*, (TG1), (TG2) | PROVED (ground state) | hold verbatim (chord in R^2) | Theorem TG in the time direction is the spin-chain form of the Frohlich-Simon-Spencer bound; holds | the proof needs the time-like weight to be a Gaussian of the chord; fails for exp(J phi_q), q >= 2 | hold in every D; in D = 2 (TG2) has the true order |
+| Theorem FS-T (TG3) | PROVED (ground state, time-like) | holds | not applicable (no loops) | fails with the weight | written for D = 4; the count l^3 becomes l^(D-1) |
+| Lemma POLAR | PROVED (deterministic) | holds (phase of the mean) | not applicable | holds (no weight is read) | holds with other counts |
+| Theorem BV | PROVED | holds (uses (GD1), which holds for U(1)) | not applicable | fails: (GD1) fails for TWIN (row 1949, 3.4) | holds; in D = 5 the tree factor L is not used, so it is weaker than the truth |
+| Proposition AREA-0 | PROVED (no spatial action) | holds | - | fails with the weight | this is the D = 2 statement |
+| (GD-T) in regime III | OPEN | must hold with y_k = y (no running); the non-compact Gaussian model has it (row 1949, 6.2) | - | must fail at J_t (row 1924, 7.3 (T1)) | D = 5: tree factor L, the statement with y_k = L^k y |
+
+Verdict. Nothing proved here reads the group or the sign of the running. All of it is supporting
+material for clause (ii) of (W-par-LF), in regimes I and II only. No statement here separates
+4D SU(2) from 4D U(1); none is meant to: (GD-T) with y in the place of y_k is a statement that
+U(1) has too.
+
+Kill tests of row 1924 for what is proved: (1) no TWIN weight enters (the proofs read the chord
+Gaussian); (2) the block map of Theorem BV is the cell-averaged polar block, outside the families
+of rows 1793 and 1796; Theorems TG and FS-T name no block map; (3) all statements are integrated
+(expectations under the full law or the ground state), none is a sup over fields.
+
+## 8. Summary
+
+### 8.1 Verdict on the item
+
+**(GD-T) is NOT PROVED at all scales and NOT REFUTED. No explicit y_a. No band endpoint moved; the
+weak edge stays the existential y_F > 2^2800.**
+
+- It is proved at the first scale with explicit constants and no floor, and at scale k with a
+  rate that falls geometrically in k (Theorem BV). For time-like averaged loops in the ground
+  state the reach is one power of l longer than in row 1949 (Theorem FS-T).
+- It is not refuted: every cheap coarse large field costs a multiple of y or y_k in the exponent.
+  As worded, with a one-loop y_k and every y >= y_a, it is expected to fail for very large y by the
+  two-loop shift (section 3, remark 3; ARGUED); the wording needs a recursion for y_k.
+- It is not proved beyond l of order y^(1/3), and the tools cannot be pushed beyond l of order y
+  (section 6.3; ARGUED). The weak zone ends at exp((y - y_a)/b).
+
+### 8.2 What is proved (author only; no other model read it; hand proofs, no Lean, no computation step)
+
+| Item | Statement | Label |
+|---|---|---|
+| Check of Theorem GD (section 1) | the proof of row 1949 holds, step by step | same-model re-read, not an independent check |
+| Remarks of section 3 | (GD-T; s, c) is trivial where 2 s y_k <= c; it is monotone in y_k | PROVED |
+| Theorem TG (4.2) | E_gs[exp(y <h, K> - (y/2)|h|^2)] <= 1 for all sources h fixed in the temporal frame, on any window; ground state of the transfer operator, any spatial lattice | PROVED |
+| (TG1) | E_gs[exp((y/2) <K, M K>)] <= det(1 - M)^(-2) for 0 <= M, norm of M below 1: the chord field has covariance at most 1/y as an operator along time | PROVED |
+| (TG2) | E_gs[exp(s y q(1 x T loop)/T)] <= (1 - s)^(-2), with no power of T | PROVED |
+| Theorem FS-T (TG3) | P_gs(c_l(Y) >= d on W) <= exp(-y d |W|/4) for time-like W and l^3 <= y d/16 | PROVED (given the definition of c_l in row 1949) |
+| Lemma POLAR (5) | abs(1 - V_P) <= sum_p beta^P_p abs(1 - U_p), row sums at most B_L = L^2 + 12 L (L - 1), column sums at most M_L = 1 + 24 (L - 1) | PROVED (deterministic); guide check PASS |
+| Theorem BV (5) | E[exp(s_k y sum_W q(V^(k)_P))] <= exp(c_k abs(W)), s_k = 1/(2 (B_L M_L)^k), c_k = 2 (B_L/M_L)^k, every y > 0, every W | PROVED from Lemma POLAR and (GD1) of row 1949 |
+| (GD-T) at k = 1 | holds with s_0 = 1/(2 B_L M_L), c_0 = 2 B_L/M_L (L = 2: 1/1400 and 56/25), every y, no floor | PROVED |
+| Theorem TG* (6.1) | any contractions may be put on the half-time flat variables; (TG*-shift) for measure-preserving shifts | PROVED |
+| Lasso identity (6.2) | U_C - 1 is a sum of plaquette chords turned by unit quaternions | PROVED |
+| Proposition AREA-0 (6.2) | area-form sub-Gaussian bound for R x T loops when the spatial action is absent | PROVED |
+| (AREA-TG) with the spatial action | the same bound in D = 4 | OPEN candidate; second-order check not conclusive |
+| Regimes I, II, III (6.3); the two-loop remark (3) | sharp-frame tools reach l of order y at most | ARGUED |
+
+### 8.3 What stays open
+
+- (GD-T) in regime III (scales above y), and with it (W-par-LF). The next statement is (GD-T-1) of
+  6.4: a property of the law of V^(k) that returns under one block step and implies the diagonal
+  bound. It is the same task as (E1) to (E3) of row 1859 and the interacting return of rows 1874
+  and 1878. No shorter road was found.
+- Theorem TG on a torus with a finite time period (Polyakov layer). (AREA-TG) in D = 4.
+- A version of Theorem FS-T for space-like plaquettes (needs a state with a transfer operator in a
+  spatial direction, that is, the same ground-state statement with the axes exchanged on a
+  lattice infinite in that direction).
+
+### 8.4 For the lead (ARGUED)
+
+1. Do not queue rows that try to reach (GD-T) from the fine Wilson law by correlation
+   inequalities, reflection positivity or frames of sharp paths. Their reach is log_L y scales at
+   most (6.3). The weak endpoint needs (GD-T-1) (b), a return statement for a law that is not Wilson.
+2. If (GD-T) is restated, give y_k by a recursion with the two-loop term, and note that the
+   statement is empty where 2 s_0 y_k <= c_0.
+3. Usable now, if a cross-check confirms them: (GD-T) at k = 1 with explicit constants and no
+   floor (Theorem BV) is the bare-law half of (E2) of row 1859 for the block variable itself;
+   (TG2) pays thin time-like loops at rate y d/T in the ground state. Neither moves an endpoint.
+4. A check of this row should read: 4.2 step 1 (the factorisation and the norm of A A^*), the
+   limit statement for E_gs (ARGUED only), (TG3) (the count of strips and the norm of M'), Lemma
+   POLAR (b), (c), (e), and Proposition AREA-0 (the order of the single-link operators).
+
+### 8.5 Checks owed, limits, credits
+
+- Not done: no Lean (no proof step is a computation). No independent check. The limit statement
+  that identifies E_gs with the limit of torus expectations is ARGUED (trace-class convergence,
+  not written out). Jentzsch's theorem is CITED. The perturbative coefficients of section 3 are
+  recalled, not derived. No primary paper was opened in this row; every step used is written out.
+  The Sussman-Alpoge repository was not fetched in this row: no statement of theirs is used
+  beyond the pointer of 6.4, read in `library/sa-index/`.
+- Repo search before calling statements new: "GD-T" (rows 1949, 1955 only; open-core.md 0);
+  "temporal gauge", "infrared bound", "chessboard", "Seiler", "W(1,1)^" (hits listed in 4 and in
+  4.3; the rectangle inequality is on file in rows 1155 and 1434 and is not claimed here).
+- Plan check: sections 1 to 8 follow the decision of section 2: (a) section 3, (b) sections 4 and 5,
+  (c) section 6.4.
+- Credits. Gaussian domination: Frohlich, Simon and Spencer; reflection positivity for lattice
+  gauge fields and the transfer operator: Osterwalder and Seiler; the convexity of Wilson loops:
+  Seiler (all named from memory, not opened). Theorem GD, Theorem FS, Remark OPT, (GD-T): row 1949.
+  The cell-averaged block, Lemmas A, T, N: row 1859, after Balaban's block average. The remark on
+  one-direction domination in temporal gauge and the Polyakov obstacle: PR 10114, TQ55 (through
+  row 1949, Appendix B). The release, its floor and its large-field scheme: Ethan Sussman and
+  Levent Alpoge (with Claude and Codex as authors of their text). The block renormalization group
+  and the ultraviolet stability theorem: Tadeusz Balaban.
+
+## Appendix A. Guide run for Lemma POLAR (not a proof step)
+
+Script `polar_check.py` (pure python, exact fractions for the weights, floats for the fields), kept
+in the worker's scratch folder, not in the repository. It can be rebuilt from this description.
+Runs: `python3 -I polar_check.py N L seed` with (N, L, seed) = (4, 2, 1955), (8, 2, 7), (6, 3, 1955);
+one process, under the numeric lock (taken and released twice), memory free 68 percent at the
+start, less than a minute in all.
+
+- Field: on the torus (Z/N)^4 every link is the unit quaternion (1, eps g)/norm with g standard
+  Gaussian in R^3, for eps = 0.01, 0.1, 0.5; and a Haar-like link (normalised Gaussian in R^4).
+- It builds h_(c,x), W_c, V_c, V_P as in section 3, the sets Sigma(c, x) and S(y), and the weights beta.
+- Pass criterion, written in the script before the run: (i) |h_(c,x) - h_(c,y)| minus the sum over
+  Sigma(c, x) is at most 1e-12 for all c, x; (ii) |1 - V_P| minus sum beta |1 - U_p| is at most 1e-12
+  for all P; (iii) the largest row sum is at most B_L and the largest column sum at most M_L (exact).
+- Output: all twelve lines "ok", then PASS for each run. Largest (i): 6.7e-16 (the cases with an
+  empty path, where both sides are 0). Largest (ii): -0.66 (always negative). Row maximum 28 = B_2
+  and 81 = B_3. Column maximum 13 (L = 2) and 17 (L = 3).
+- What it can show: an error in the path conventions of Lemma POLAR. What it cannot show: anything
+  about Theorem BV, which is an expectation bound.
+
+- 2026-11-30T17:46Z (date -u at the append): sections 7, 8 and Appendix A written.
+

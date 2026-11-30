@@ -84,7 +84,7 @@ Proof. Fix such a j with K_j >= 70 and put n = N_j, s = 2qn = (2 q n_0) L^(K_j).
 
 **What the changed consumer reads.** Only the two untwisted cubic tori of lattice sides N_j and q N_j at each calibrated cutoff. With n_0 = 2 L^m and q = L^i (i >= 3 for L >= 13, or i = 1 for L >= 257) these are the account's tori T_m and T_(m+i) at spacing L^(-K): sides 2 L^m and 2 L^(m+i) in physical units. No twisted box, no non-cubic box and no side divisible by 4 is read. The cube of side 2qn, where the consumer's Stage 4 works, is reached by (E') inside the proof, not read.
 
-**What it costs (ARGUED).** (i) The untwisted thermal sum holds the seven electric flux sectors, which P_0 removed. So (CUB-SEED) asks for a positive torelon energy at the chosen size, not only a neutral gap. (ii) Phi_q(n) counts the winding in all four directions with the volume of q^4 small tori (row 707 section 2: the symmetric defect overstates the thermal sum; here by a factor of order q^3). In a gapped, confining theory theta_(n^3)(n) decays exponentially in n, so both costs are paid by a larger n_0. They change the size, not the kind of statement. (iii) The number of sectors read drops from two purity tori (eight twists each) to two periodic tori.
+**What it costs (ARGUED).** (i) The untwisted thermal sum holds the seven electric flux sectors, which P_0 removed. So (CUB-SEED) asks for a positive torelon energy at the chosen size, not only a neutral gap. (ii) Phi_q(n) counts the winding in all four directions with the volume of q^4 small tori (row 707 section 2: the symmetric defect overstates the thermal sum). GUIDE, in the ideal gas of row 707 (F = f |n| + sum over mu of (|n|/n_mu) w(n_mu), w decreasing): g_(n^3)(n) = n^3 w(n), g_((qn)^3)(n) = q^3 n^3 w(n), and Phi_q(n) = 4 q^4 n^3 w(n) - 4 q^3 n^3 w(qn). Then Phi_q(n) - (q - 1) g_((qn)^3)(n) = q^3 n^3 [(3q + 1) w(n) - 4 w(qn)] >= 0, which agrees with Theorem CP, and (CUB-SEED) asks about g_(n^3)(n) <= 1/(324 q^3): for q = 257 a thermal sum below 1.9 x 10^(-10) on the small torus, against 1/5041 to 1/1650 for the on-file seeds at the factor 2. In a gapped, confining theory theta_(n^3)(n) decays exponentially in n, so both costs are paid by a larger n_0, by about log(324 q^3)/m in the side (m the gap; GUIDE). They change the size, not the kind of statement. (iii) The number of sectors read drops from two purity tori (eight twists each) to two periodic tori.
 
 ## 3. Lean
 
@@ -102,3 +102,47 @@ Imports `GapChain.TheoremS` only (Mathlib and the abstract `TorusData`). Declara
 - `TorusData.seed_of_phiQ`: q >= 3, n >= 3, phiQ q n <= (q - 1)/81 imply theta_((2qn)^3)(n) <= 1/2. This is Corollary CS at h = 2qn.
 
 The compile gave no error and no warning line before the axiom reports. It is one compile by the author; no other model has read the file.
+
+## 4. What is left of TERM-R on the two cubic tori (written 07:35Z; reading of the account first-hand, CITED)
+
+Source read here: `~/ym4d-papers/sa-ca/theorem_0_complete_account_raw_I.tex` (the complete account of Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, at 31a47c543775), lines 405-421, 56425-56440, 58187-58262, 60940-61060, 157020-157036, 157190-157212, 157540-157552. I did not re-read the ranges that row 1828 lists beyond these.
+
+### 4.1 What the account gives on T_m (CITED; the account's own conditions apply)
+
+- **The boxes.** CA-I 410-421: the torus is T_m = R^4/(2 L^m Z^4), with 2 L^(m+K) bare sites per side at cutoff K. With n_0 = 2 L^m and q = L^i the two tori of (CUB-SEED) are T_m and T_(m+i) at the same cutoff K.
+- **Exact mass.** CA-I 157204-157212 and 157540-157552 ("Equality of integrals", clause (i-c)): each operation that makes rho_(k+1) from rho_k preserves the total mass, so the integral of rho_K dV_K equals the integral of rho_0 dV_0. With Haar probability on the links this is the Wilson partition function `Wilson.partition beta_K (fun _ => 2 L^(m+K))`. So the site normalisation of (T1) is N_K = 1 on these tori.
+- **Label sum.** CA-I 61046-61051, equation (4.20:eq-representation-6): rho_k dV_k is a sum over labels S of T'_k(S)[chi_(k,S) exp A_(k,S)(g_k^(-2), U_k(V_k))] dV_k; the text says "Schematically, as an identity of measures". The action (4.20:eq-representation-4) holds the number E_k and sums of localized terms E^(j)(X, U), R^(j)(X, U), B^(j)(X) over domains X of the steps j <= k.
+- **Site-free data.** CA-I 58187-58262 (Theorem 4.38, torus-independence): under a list of assumed statements and the hypothesis (H_j), the numbers (g_i, R_i, beta_i) are "site-free, that is, the same at every site s = (m, K')", and the localized terms agree on lifts of non-wrapping domains. A site is a pair (torus, cutoff). This is the K-free and torus-free part of the datum.
+- **Conditions.** CA-I 56425-56440 lists what the induction assumes; item (b) (the one-loop law and the unmarked increment) is "stated with its proof incomplete at the step marked (*)"; item (h) is the torus-independence above. So everything in this subsection is an implication from the account's open items. Row 1828 section B says the same; I confirm it for the lines above.
+
+### 4.2 TERM-R in cubic form: the three clauses
+
+For m' in {m, m + i} write Z_K(m') for the Wilson partition function of T_(m') at cutoff K and coupling beta_K.
+
+- **(CT1) exact representation, each torus.** Z_K(m') = sum over labels S of the mass of tau_S^(m'), the K-level terms of the account on T_(m'). CITED from 4.1 (conditional). N_K = 1.
+- **(CT3) the neutral projection.** VOID. The changed consumer reads no centre translation. Question (k3) of row 1818 and fact A2 of row 1828 are no longer on the path.
+- **(CT2) one K-free datum for both tori.** NOT PROVED. The non-wrapping localized terms and the couplings are site-free (4.1, conditional). Two parts of the K-level action are torus-specific: the terms localized in wrapping domains, and the number E_K. This is part (c) of row 1828 section D. It is the only one of that row's three missing parts that survives the change of consumer; parts (a) (non-cubic boxes, side not 2 L^m) and (b) (twisted boxes) are removed by Theorem CUB.
+
+### 4.3 The open lemma, stated (WRAP) — OPEN, not attacked here
+
+**(WRAP).** There is a function w(m), fixed by (L, M, g_0) and the account's constants before K, with L^(4i) w(m) + w(m + i) -> 0 as m -> infinity for each fixed i, such that for all K >= K_0 and m' in {m, m + i}:
+
+  | log Z_K(m') - log m_(d_K)(T^c_(m')) | <= w(m'),
+
+where d_K is the site-free datum (couplings and non-wrapping localized terms, re-indexed from the last scale so that its bounds do not name K), and m_d(T^c) is the label sum on the coarse torus T^c built from d alone, with every wrapping term dropped and E_K replaced by the sum of the unit-configuration values of the non-wrapping terms.
+
+Given (WRAP) and (CT1), (CUB-SEED) at (n_0, q) = (2 L^m, L^i) follows from the K-free statement
+
+  **(EB-cub)** L^(4i) log m_d(T^c_m) - log m_d(T^c_(m+i)) <= (L^i - 1)/81 - L^(4i) w(m) - w(m + i) for every d in D_H,
+
+for one m. This replaces (EB) of row 1818. Like (EB) it is the crux in K-free form, and I do not count it as progress on the crux.
+
+Why (WRAP) is plausible (ARGUED, not a proof). A wrapping domain at step j has linear size at least 2 L^(m+j)/M in the units of that step (j counted from the last scale), and the account's localized terms decay exponentially in that size. Summed over positions and steps the wrapping part is of order (2 L^m)^4 exp(-kappa 2 L^m / M), which is K-free and beats the factor L^(4i). What is NOT covered by this sentence: the large-field labels (a wrapping large-field region is allowed by the label sum), and the number E_K, whose torus dependence the account bounds only per site (row 1828, CA-II 141376-141386: bounded, not decaying). A per-site slack is fatal here exactly as in Remark 1 of row 1818: a slack delta per site moves the defect by delta times the volume. So (WRAP) needs E_K to be the sum of local unit-configuration values up to an absolute error, which is a statement about the account's bookkeeping of vacuum terms that I have not found in it.
+
+### 4.4 Is the first form (the two purity tori) impossible? — NOT PROVED either way
+
+I have no proof that an exact common representation on the purity tori cannot exist. What is established is weaker and is on file: the account does not contain it (rows 1825, 1828). Since Theorem CUB removes the need for it, I did not attack the first form.
+
+### 3.2 `ym4d-term/GapChain/CubicSeed.lean` — WRITTEN, NOT YET COMPILED (07:36Z)
+
+Imports `GapChain.Purity`, `GapChain.Assembly`, `GapChain.CubicDefect`. It needs the oleans of Stage 0 to Stage 4, Final and Purity; these are compiling in the scratch folder (Stage 3 started 07:35Z). Planned declarations: `wilsonWeight_eq`, `wilsonTop_le_norm`, `neutralTail_of_wilsonThermal` (Lemma BR), `cubicDefect`, `phiQ_eq`, `neutralPhysicalSeed_of_cubic`, `CubicSeedAlong`, `kappaSeedAlong_of_cubic`, `massGap_of_cubic` (Theorem CUB), `su2_fixed_observable_gap_of_cubic`. Until the compile result is written below, Lemma BR and Theorem CUB are hand proofs only.

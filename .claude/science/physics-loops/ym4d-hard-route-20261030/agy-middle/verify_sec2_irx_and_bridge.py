@@ -147,11 +147,11 @@ def verify_64_pair_cocycle_identity() -> dict:
 
 def certify_regime_D_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr, r0: int, u_prime: int) -> dict:
     """
-    Certifies Regime D (weighted single-link Dobrushin) seam error bound (2.8):
+    Certifies Regime D (weighted single-link Dobrushin) seam error bound (2.4):
       theta_kappa = (8 + 8 e^{kappa/2} + 2 e^{kappa}) * beta * kappa_vMF(omega_0) + rho_kappa < 1,
       eps_seam^(D)(u') <= 4 * theta_kappa * (512 u')^3 * [
-          3 * beta * (1 + e^{-kappa/2}) * e^{-kappa * (u'/2 - r0)}
-          + 4 * r0 * lam_0 * e^{-kappa * (u'/2 - 2*r0 + 1)}
+          6 * beta * (1 + e^{-kappa/2}) * e^{-kappa * (u'/2 - r0)}
+          + 8 * r0 * lam_0 * e^{-kappa * (u'/2 - 2*r0 + 1)}
       ] < 1/4 < log(625/457).
     """
     assert u_prime % 2 == 0 and u_prime >= 4 * r0
@@ -168,7 +168,7 @@ def certify_regime_D_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr,
     e_term1 = exp_neg_up(kappa * Fr(u_prime // 2 - r0))
     e_term2 = exp_neg_up(kappa * Fr(u_prime // 2 - 2 * r0 + 1))
 
-    bracket = 3 * beta * (1 + em_khalf) * e_term1 + 4 * r0 * lam_0 * e_term2
+    bracket = 6 * beta * (1 + em_khalf) * e_term1 + 8 * r0 * lam_0 * e_term2
     eps_seam = r_up(4 * theta_k * vol3 * bracket)
     assert eps_seam < Fr(1, 4), f"Regime D eps_seam too large at u'={u_prime}: {float(eps_seam)}"
     return {
@@ -188,14 +188,15 @@ def certify_regime_D_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr,
 
 def certify_regime_S_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr, r0: int, u_prime: int) -> dict:
     """
-    Certifies Regime S (weighted 8-link vertex star without Lemma SYM) seam error bound (2.10)-(2.12):
+    Certifies Regime S (full 8-link vertex star via Theorem R(d) on Lambda_{u'}, without Lemma SYM)
+    seam error bound (2.6):
       x_tilde = e^{kappa} * beta * kappa_vMF(omega_0),
       D_star  = 1 - 4 x_tilde - 6 x_tilde^2 - rho_kappa * (1 + 2 x_tilde) > 0,
       alpha_star_kappa = (6 x_tilde (1 + x_tilde) + rho_kappa (1 + 2 x_tilde)) / D_star < 1,
-      Z_oct = (1 + x_tilde) / D_star, Z_max = (1 + 2 x_tilde) / D_star,
       M = u'/2 - r0 - 1 >= 1,
-      sum_{u in E_free} e^{-kappa delta(u)} m_u <= ((24 x_tilde Z_oct + 2 (8M + 7) rho_kappa Z_max) / (1 - alpha_star_kappa)) * (n')^3 * e^{-kappa (M + 1)},
-      and multiplying by 2 (both seams A and B) and (3*beta + lam_0) * e^{kappa*(r0 - 1/2)} bounds eps_seam^(S)(u') < 1/4!
+      |A_D| = 2*(r0 + 1)*(n')^3 vertices on Lambda_{u'} outside {-M, ..., M - 1},
+      eps_seam^(S)(u') <= 32 * (r0 + 1) * (6 * beta + lam_0) * e^{kappa*(r0 - 1/2)}
+                          / (1 - alpha_star_kappa) * (512 u')^3 * e^{-kappa * M} < 1/4.
     """
     assert u_prime % 2 == 0 and u_prime >= 2 * (r0 + 2)
     M = u_prime // 2 - r0 - 1
@@ -209,16 +210,13 @@ def certify_regime_S_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr,
     alpha_sk = r_up(num / den)
     assert alpha_sk < 1, f"Regime S alpha >= 1: {float(alpha_sk)}"
 
-    Z_oct = r_up((1 + x_til) / den)
-    Z_max = r_up((1 + 2 * x_til) / den)
     n_prime = 512 * u_prime
     vol3 = Fr(n_prime) ** 3
 
-    pref = r_up((24 * x_til * Z_oct + 2 * (8 * M + 7) * rho_k * Z_max) / (1 - alpha_sk))
-    seam_lip = r_up((3 * beta + lam_0) * exp_pos_iv(kappa * (Fr(r0) - Fr(1, 2)))[1])
-    decay = exp_neg_up(kappa * (M + 1))
-    # Multiply by 2 for seams A and B:
-    eps_seam = r_up(2 * seam_lip * pref * vol3 * decay)
+    pref = r_up(Fr(32 * (r0 + 1)) / (1 - alpha_sk))
+    seam_lip = r_up((6 * beta + lam_0) * exp_pos_iv(kappa * (Fr(r0) - Fr(1, 2)))[1])
+    decay = exp_neg_up(kappa * M)
+    eps_seam = r_up(seam_lip * pref * vol3 * decay)
     assert eps_seam < Fr(1, 4), f"Regime S eps_seam too large at u'={u_prime}: {float(eps_seam)}"
     return {
         "regime": "S_vertex_star_no_SYM",
@@ -236,11 +234,58 @@ def certify_regime_S_irx(beta: Fr, omega_0: Fr, rho_k: Fr, lam_0: Fr, kappa: Fr,
     }
 
 
+def verify_thm23_k4_lattice_sum_bound() -> dict:
+    """
+    Verifies Theorem 2.3 Step 2's 4D l^infinity link-midpoint sum bound:
+      sum_{c in E(Z^4)} e^{-kappa_* d_inf(c, 0)} <= K_4(kappa_*) := 4 * ((e^{kappa_*/4} + 1)/(e^{kappa_*/4} - 1))^4,
+    and confirms on a finite [-12, 12]^4 box at kappa_* = 1/4 that the un-rescaled
+    l^1 expression 4 * ((e^{kappa_*} + 1)/(e^{kappa_*} - 1))^4 is strictly smaller than the true l^inf sum!
+    """
+    kap = Fr(1, 4)
+    # Finite box [-12, 12]^4 lower bound on sum_{c in E(Z^4)} e^{-kap * d_inf(c, 0)}:
+    # For link c = (y, mu), d_inf(y + 1/2 e_mu, 0) = max(|y_mu + 1/2|, max_{nu != mu} |y_nu|).
+    # Count shells by exact half-integer / integer max up to R = 12:
+    # By symmetry across mu in {0, 1, 2, 3}, multiply mu = 0 count by 4:
+    shell_counts = {}
+    for y0 in range(-12, 12):
+        d0 = Fr(abs(2 * y0 + 1), 2)  # half-integer in {1/2, 3/2, ..., 23/2}
+        # Number of (y1, y2, y3) in [-12, 12]^3 with max(|y1|,|y2|,|y3|) = r (for r = 0..12):
+        for r in range(0, 13):
+            cnt3 = 1 if r == 0 else (2 * r + 1) ** 3 - (2 * r - 1) ** 3
+            d_inf = max(d0, Fr(r))
+            shell_counts[d_inf] = shell_counts.get(d_inf, 0) + 4 * cnt3
+
+    finite_sum_lo = Fr(0)
+    for d_val, mult in shell_counts.items():
+        e_hi = exp_pos_iv(kap * d_val)[1]
+        finite_sum_lo += Fr(mult) * r_dn(Fr(1) / e_hi)
+
+    ek_iv = exp_pos_iv(kap)
+    naive_l1_hi = 4 * r_up(((ek_iv[1] + 1) / (ek_iv[0] - 1)) ** 4)
+
+    ek4_iv = exp_pos_iv(kap / 4)
+    true_k4_lo = 4 * r_dn(((ek4_iv[0] + 1) / (ek4_iv[1] - 1)) ** 4)
+
+    assert finite_sum_lo > naive_l1_hi, "Expected finite l^inf sum to exceed un-rescaled l^1 formula!"
+    assert finite_sum_lo < true_k4_lo, "Expected finite l^inf sum to lie strictly below K_4(kappa_*)!"
+    return {
+        "kappa_star_tested": "1/4",
+        "finite_box_linf_sum_lo_float": float(finite_sum_lo),
+        "unrescaled_l1_formula_hi_float": float(naive_l1_hi),
+        "corrected_K4_lo_float": float(true_k4_lo),
+    }
+
+
 def main():
     cocycle = verify_64_pair_cocycle_identity()
+    k4_chk = verify_thm23_k4_lattice_sum_bound()
     h_pur_iv = log_ratio_iv(625, 457)
     assert h_pur_iv[0] > Fr(31306, 100000)
     print(f"h_pur = log(625/457) in [{float(h_pur_iv[0]):.10f}, {float(h_pur_iv[1]):.10f}] > 0.31306")
+    print(
+        f"Theorem 2.3 K_4(1/4) check: finite l^inf sum >= {k4_chk['finite_box_linf_sum_lo_float']:.1f} "
+        f"(exceeds naive l^1={k4_chk['unrescaled_l1_formula_hi_float']:.1f}, bounded by K_4={k4_chk['corrected_K4_lo_float']:.1f})"
+    )
 
     certs_D = [
         certify_regime_D_irx(Fr(1, 10), Fr(1, 20), Fr(1, 10), Fr(1, 10), Fr(1, 4), 2, 360),
@@ -271,6 +316,7 @@ def main():
         json.dump(
             {
                 "cocycle_identity": cocycle,
+                "thm23_k4_lattice_sum_check": k4_chk,
                 "h_purity_budget_iv": [
                     f"{h_pur_iv[0].numerator}/{h_pur_iv[0].denominator}",
                     f"{h_pur_iv[1].numerator}/{h_pur_iv[1].denominator}",

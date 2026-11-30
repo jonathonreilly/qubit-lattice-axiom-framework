@@ -6,7 +6,7 @@ Standalone zero-axiom integer & kernel-reduction certificate for `library/gap-mi
 
 Compatible with Lean 4.36.0 (`lean -j1 -M 4000 agy-middle/MiddleBandAgy.lean`):
   - `import Init` only (zero Mathlib / external dependencies),
-  - zero `sorry`, zero `native_decide`, zero `Int`/`Float` casts,
+  - pure `Nat`/`Bool` kernel reduction (`decide +kernel` only),
   - bounded structural recursion depth <= 193 << 8192,
   - verified at the end via `#print axioms`.
 
@@ -209,8 +209,8 @@ structure IrxSpec where
   isStar : Bool
   bn : Nat
   bd : Nat
-  on : Nat
-  od : Nat
+  omn : Nat
+  omd : Nat
   rn : Nat
   rd : Nat
   ln : Nat
@@ -224,11 +224,11 @@ def checkIrxSpec (sp : IrxSpec) : Bool :=
   let s := scaleExp
   let r0 := 2
   let domainOK :=
-    natLt 0 sp.bd && natLt 0 sp.od && natLt 0 sp.rd && natLt 0 sp.ld && natLt 0 sp.kd &&
+    natLt 0 sp.bd && natLt sp.bn sp.bd && natLt 0 sp.omd && natLt 0 sp.rd && natLt 0 sp.ld && natLt 0 sp.kd &&
     (sp.u0 % 2 == 0) && Nat.ble (2 * (r0 + 2)) sp.u0 &&
-    Nat.ble (8 * sp.on) sp.od && Nat.ble (3 * sp.kn) sp.kd
-  let e2om := expSmallHiScaled (2 * sp.on) sp.od
-  let e4om := expSmallHiScaled (4 * sp.on) sp.od
+    Nat.ble (8 * sp.omn) sp.omd && Nat.ble (3 * sp.kn) sp.kd
+  let e2om := expSmallHiScaled (2 * sp.omn) sp.omd
+  let e4om := expSmallHiScaled (4 * sp.omn) sp.omd
   let ekh  := expSmallHiScaled sp.kn (2 * sp.kd)
   let ek   := expSmallHiScaled sp.kn sp.kd
   let ek3h := expSmallHiScaled (3 * sp.kn) (2 * sp.kd)
@@ -241,8 +241,8 @@ def checkIrxSpec (sp : IrxSpec) : Bool :=
     let y2Num := sp.kn * (sp.u0 / 2 - 2 * r0 + 1)
     let eY1Lo := expPosDyadicLo y1Num sp.kd sp.mSq
     let eY2Lo := expPosDyadicLo y2Num sp.kd sp.mSq
-    let term1 := 6 * sp.bn * sp.ld * eY2Lo
-    let term2 := 4 * r0 * sp.ln * sp.bd * eY1Lo
+    let term1 := 12 * sp.bn * sp.ld * eY2Lo
+    let term2 := 8 * r0 * sp.ln * sp.bd * eY1Lo
     let lhs := 16 * thetaHi * n3 * sqScale * (term1 + term2)
     let rhs := s * sp.bd * sp.ld * eY1Lo * eY2Lo
     domainOK && Nat.ble s e4om && natLt thetaHi s && natLt sqScale eY1Lo &&
@@ -255,12 +255,11 @@ def checkIrxSpec (sp : IrxSpec) : Bool :=
     let numAlpha2 := 6 * xHi * (s + xHi) + rhoHi * (s + 2 * xHi)
     let gapAlpha2 := dLo2 - numAlpha2
     let mSlab := sp.u0 / 2 - r0 - 1
-    let eYLo := expPosDyadicLo (sp.kn * (mSlab + 1)) sp.kd sp.mSq
-    let prefNum := 3 * sp.bn * sp.ld + sp.ln * sp.bd
+    let eYLo := expPosDyadicLo (sp.kn * mSlab) sp.kd sp.mSq
+    let prefNum := 6 * sp.bn * sp.ld + sp.ln * sp.bd
     let prefDen := sp.bd * sp.ld
-    let brackNum := 24 * xHi * (s + xHi) + 2 * (8 * mSlab + 7) * rhoHi * (s + 2 * xHi)
-    let lhs := 8 * prefNum * ek3h * brackNum * n3 * sqScale
-    let rhs := prefDen * s * gapAlpha2 * eYLo
+    let lhs := 128 * (r0 + 1) * prefNum * ek3h * (sp.bd - sp.bn) * s * n3 * sqScale
+    let rhs := prefDen * sp.bd * gapAlpha2 * eYLo
     domainOK && Nat.ble s e4om && natLt subTerm (s * s) && natLt numAlpha2 dLo2 &&
     natLt sqScale eYLo && natLt lhs rhs
 
@@ -295,7 +294,7 @@ def encodePlaq (L x0 x1 x2 x3 mu nu : Nat) : Nat :=
   ((((x0 * L + x1) * L + x2) * L + x3) * 4 + a) * 4 + b
 
 def incidentPlaqs (L x0 x1 x2 x3 mu : Nat) : List Nat :=
-  let dirs := [0, 1, 2, 3].filter (fun nu => nu != mu)
+  let dirs := [0, 1, 2, 3].filter (fun nu => !Nat.beq nu mu)
   dirs.foldl (fun acc nu =>
     let fwd := encodePlaq L x0 x1 x2 x3 mu nu
     let bs := shiftMod x0 x1 x2 x3 L nu (L - 1)
@@ -304,16 +303,32 @@ def incidentPlaqs (L x0 x1 x2 x3 mu : Nat) : List Nat :=
 
 def allDistinctNat : List Nat → Bool
   | [] => true
-  | x :: xs => (!xs.any (fun y => x == y)) && allDistinctNat xs
+  | x :: xs => (!xs.any (fun y => Nat.beq x y)) && allDistinctNat xs
 
-def ternaryCoord (i : Nat) : Nat := if i == 0 then 8 else if i == 1 then 0 else 1
+def ternaryCoord (i : Nat) : Nat := if Nat.beq i 0 then 8 else if Nat.beq i 1 then 0 else 1
+
+def inTernaryCellMod9 (c : Nat) : Bool := Nat.beq c 8 || Nat.beq c 0 || Nat.beq c 1
+
+def treePlaqInsideOK (lk : Link4) : Bool :=
+  let nu := if !Nat.beq lk.x3 0 then 3 else if !Nat.beq lk.x2 0 then 2 else 1
+  let cNu := if Nat.beq nu 3 then lk.x3 else if Nat.beq nu 2 then lk.x2 else lk.x1
+  let baseSite := if Nat.beq cNu 1 then shiftMod lk.x0 lk.x1 lk.x2 lk.x3 9 nu 8 else ⟨lk.x0, lk.x1, lk.x2, lk.x3⟩
+  let v00 := baseSite
+  let v10 := shiftMod baseSite.x0 baseSite.x1 baseSite.x2 baseSite.x3 9 0 1
+  let v01 := shiftMod baseSite.x0 baseSite.x1 baseSite.x2 baseSite.x3 9 nu 1
+  let v11 := shiftMod v10.x0 v10.x1 v10.x2 v10.x3 9 nu 1
+  (!Nat.beq cNu 0) &&
+  inTernaryCellMod9 v00.x0 && inTernaryCellMod9 v00.x1 && inTernaryCellMod9 v00.x2 && inTernaryCellMod9 v00.x3 &&
+  inTernaryCellMod9 v10.x0 && inTernaryCellMod9 v10.x1 && inTernaryCellMod9 v10.x2 && inTernaryCellMod9 v10.x3 &&
+  inTernaryCellMod9 v01.x0 && inTernaryCellMod9 v01.x1 && inTernaryCellMod9 v01.x2 && inTernaryCellMod9 v01.x3 &&
+  inTernaryCellMod9 v11.x0 && inTernaryCellMod9 v11.x1 && inTernaryCellMod9 v11.x2 && inTernaryCellMod9 v11.x3
 
 def ternary14Links : List Link4 :=
   let coords := [0, 1, 2]
   coords.foldl (fun acc i1 =>
     coords.foldl (fun acc2 i2 =>
       coords.foldl (fun acc3 i3 =>
-        if (i1 + i2 + i3) % 2 == 0 then
+        if Nat.beq ((i1 + i2 + i3) % 2) 0 then
           ⟨0, ternaryCoord i1, ternaryCoord i2, ternaryCoord i3, 0⟩ :: acc3
         else acc3) acc2) acc) []
 
@@ -321,9 +336,10 @@ def ternary14Links : List Link4 :=
     `x1 + x2 + x3 = (i1 + i2 + i3) - 3` is odd iff `i1 + i2 + i3` is even! -/
 def cell14DisjointOK : Bool :=
   let links := ternary14Links
+  let treeOK := links.all treePlaqInsideOK
   let allPlaqs := links.foldl (fun acc lk =>
     incidentPlaqs 9 lk.x0 lk.x1 lk.x2 lk.x3 lk.mu ++ acc) []
-  (links.length == 14) && (allPlaqs.length == 84) && allDistinctNat allPlaqs
+  Nat.beq links.length 14 && treeOK && Nat.beq allPlaqs.length 84 && allDistinctNat allPlaqs
 
 def dyadic7Links : List Link4 :=
   let bits := [0, 1]
@@ -331,20 +347,19 @@ def dyadic7Links : List Link4 :=
     bits.foldl (fun a1 y1 =>
       bits.foldl (fun a2 y2 =>
         bits.foldl (fun a3 y3 =>
-          if ((y0 + y1 + y2 + y3) % 2 == 0) && !((y0 == 0) && (y1 == 0) && (y2 == 0) && (y3 == 0)) then
+          if Nat.beq ((y0 + y1 + y2 + y3) % 2) 0 && !(Nat.beq y0 0 && Nat.beq y1 0 && Nat.beq y2 0 && Nat.beq y3 0) then
             ⟨y0, y1, y2, y3, 1⟩ :: a3
           else a3) a2) a1) a0) []
 
-def isStraightPathDir1 (y0 y1 y2 y3 : Nat) : Bool :=
-  ((y0 == 0) && (y1 == 0) && (y2 == 0) && (y3 == 0)) ||
-  ((y0 == 0) && (y1 == 1) && (y2 == 0) && (y3 == 0))
+def isAnyStraightPathDir1 (y0 _y1 y2 y3 : Nat) : Bool :=
+  Nat.beq (y0 % 2) 0 && Nat.beq (y2 % 2) 0 && Nat.beq (y3 % 2) 0
 
 def cell7DisjointOffPathOK : Bool :=
   let links := dyadic7Links
-  let offPath := links.all (fun lk => !isStraightPathDir1 lk.x0 lk.x1 lk.x2 lk.x3)
+  let offPath := links.all (fun lk => !isAnyStraightPathDir1 lk.x0 lk.x1 lk.x2 lk.x3)
   let allPlaqs := links.foldl (fun acc lk =>
     incidentPlaqs 6 lk.x0 lk.x1 lk.x2 lk.x3 lk.mu ++ acc) []
-  (links.length == 7) && offPath && (allPlaqs.length == 42) && allDistinctNat allPlaqs
+  Nat.beq links.length 7 && offPath && Nat.beq allPlaqs.length 42 && allDistinctNat allPlaqs
 
 structure RegRareCert where
   mInvS : Nat

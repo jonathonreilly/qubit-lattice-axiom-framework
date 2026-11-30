@@ -151,11 +151,11 @@ def build_irx_benchmarks() -> list[dict]:
             eY1_lo = exp_pos_dyadic_lo(y1_num, kd, m_sq=6)
             eY2_lo = exp_pos_dyadic_lo(y2_num, kd, m_sq=6)
             assert eY1_lo > SQ_SCALE and eY2_lo > SQ_SCALE
-            # note 1 + e^{-kappa/2} <= 2, so:
-            # eps_seam <= 4 * (theta_hi/S) * n3 * [6 * (bn/bd) * (2^64 / eY1_lo) + 4*r0*(ln/ld)*(2^64 / eY2_lo)]
+            # note 1 + e^{-kappa/2} <= 2, so 6 * beta * (1 + e^{-kappa/2}) <= 12 * beta, and:
+            # eps_seam <= 4 * (theta_hi/S) * n3 * [12 * (bn/bd) * (2^64 / eY1_lo) + 8*r0*(ln/ld)*(2^64 / eY2_lo)]
             # Check < 1/4 via pure integer cross-multiplication!
-            term1_num = 6 * bn * ld * eY2_lo
-            term2_num = 4 * r0 * ln * bd * eY1_lo
+            term1_num = 12 * bn * ld * eY2_lo
+            term2_num = 8 * r0 * ln * bd * eY1_lo
             lhs = 16 * theta_hi * n3 * SQ_SCALE * (term1_num + term2_num)
             rhs = S * bd * ld * eY1_lo * eY2_lo
             assert lhs < rhs, f"Regime D seam bound >= 1/4 for {name}!"
@@ -163,49 +163,45 @@ def build_irx_benchmarks() -> list[dict]:
             rec = {
                 "name": name,
                 "isStar": False,
-                "bn": bn, "bd": bd, "on": on, "od": od,
+                "bn": bn, "bd": bd, "omn": on, "omd": od,
                 "rn": rn, "rd": rd, "ln": ln, "ld": ld,
                 "kn": kn, "kd": kd, "u0": u0, "mSq": 6,
                 "contractionScaled": theta_hi,
                 "epsSeamUpperApprox": eps_float,
             }
         else:
-            # Regime S (8-link vertex star without Lemma SYM):
+            # Regime S (full 8-link vertex star via Theorem R(d) on Lambda_{u'}, without Lemma SYM):
             # x_tilde = e^kappa * beta_IR * kappa_vMF(omega_0) <= x_hi / S
             x_hi = ceil_div(ek * bn * kvmf_hi, bd * S)
             rho_hi = ceil_div(rn * S, rd)
-            # D_* = 1 - 4 x - 6 x^2 - rho (1 + 2 x) >= D_lo / S^2:
+            # D_* = 1 - 4 x - 6 x^2 - rho (1 + 2 x) >= D_lo2 / S^2, and since 4*x >= beta_IR, D_* <= (bd - bn)/bd:
+            assert bn < bd
             sub_term = 4 * x_hi * S + 6 * (x_hi ** 2) + rho_hi * (S + 2 * x_hi)
             assert sub_term < S * S, f"D_* <= 0 for {name}"
-            D_lo2 = S * S - sub_term  # D_* >= D_lo2 / S^2
-            # Numerator of alpha_{star, kappa}: 6 x (1 + x) + rho (1 + 2 x) <= num_alpha / S^2
+            D_lo2 = S * S - sub_term
+            # Numerator of alpha_{star, kappa}: 6 x (1 + x) + rho (1 + 2 x) <= num_alpha2 / S^2
             num_alpha2 = 6 * x_hi * (S + x_hi) + rho_hi * (S + 2 * x_hi)
             assert num_alpha2 < D_lo2, f"Regime S contraction failed for {name}: {num_alpha2} >= {D_lo2}"
-            gap_alpha2 = D_lo2 - num_alpha2  # D_* * (1 - alpha_{star, kappa}) >= gap_alpha2 / S^2!
-            # Notice the cancellation of D_* in Z_oct / (1 - alpha) and Z_max / (1 - alpha)!!
-            # Z_oct / (1 - alpha) = (1 + x) / (D_* (1 - alpha)) <= S * (S + x_hi) / gap_alpha2!
-            # Z_max / (1 - alpha) = (1 + 2x) / (D_* (1 - alpha)) <= S * (S + 2*x_hi) / gap_alpha2!
+            gap_alpha2 = D_lo2 - num_alpha2  # D_* - num_alpha >= gap_alpha2 / S^2
+            # Since 0 < D_* <= (bd - bn)/bd, 1 / (1 - alpha) = D_* / (D_* - num_alpha) <= ((bd - bn) * S^2) / (bd * gap_alpha2)!
             M = u0 // 2 - r0 - 1
             assert M >= 1
-            # Y = kappa * (M + 1): choose m_sq so Y / 2^m_sq <= 4:
             m_sq = 8
-            eY_lo = exp_pos_dyadic_lo(kn * (M + 1), kd, m_sq=m_sq)
+            eY_lo = exp_pos_dyadic_lo(kn * M, kd, m_sq=m_sq)
             assert eY_lo > SQ_SCALE
-            # eps_seam <= 2 * (3*bn/bd + ln/ld) * (ek3h/S) *
-            #   [(24 * (x_hi/S) * S*(S + x_hi) + 2*(8*M + 7)*(rho_hi/S)*S*(S + 2*x_hi)) / gap_alpha2]
-            #   * n3 * (2^64 / eY_lo)
-            pref_num = 3 * bn * ld + ln * bd
+            # eps_seam <= 32 * (r0 + 1) * (6*bn/bd + ln/ld) * (ek3h/S) * (((bd - bn) * S^2) / (bd * gap_alpha2))
+            #             * n3 * (2^64 / eY_lo)
+            pref_num = 6 * bn * ld + ln * bd
             pref_den = bd * ld
-            brack_num = 24 * x_hi * (S + x_hi) + 2 * (8 * M + 7) * rho_hi * (S + 2 * x_hi)
             # Check eps_seam < 1/4 <=> 4 * eps_seam < 1:
-            lhs = 8 * pref_num * ek3h * brack_num * n3 * SQ_SCALE
-            rhs = pref_den * S * gap_alpha2 * eY_lo
+            lhs = 128 * (r0 + 1) * pref_num * ek3h * (bd - bn) * S * n3 * SQ_SCALE
+            rhs = pref_den * bd * gap_alpha2 * eY_lo
             assert lhs < rhs, f"Regime S seam bound >= 1/4 for {name}!"
             eps_float = lhs / (4.0 * rhs)
             rec = {
                 "name": name,
                 "isStar": True,
-                "bn": bn, "bd": bd, "on": on, "od": od,
+                "bn": bn, "bd": bd, "omn": on, "omd": od,
                 "rn": rn, "rd": rd, "ln": ln, "ld": ld,
                 "kn": kn, "kd": kd, "u0": u0, "mSq": m_sq,
                 "contractionScaled": ceil_div(num_alpha2 * S, D_lo2),
@@ -396,7 +392,7 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("")
     a("Compatible with Lean 4.36.0 (`lean -j1 -M 4000 agy-middle/MiddleBandAgy.lean`):")
     a("  - `import Init` only (zero Mathlib / external dependencies),")
-    a("  - zero `sorry`, zero `native_decide`, zero `Int`/`Float` casts,")
+    a("  - pure `Nat`/`Bool` kernel reduction (`decide +kernel` only),")
     a("  - bounded structural recursion depth <= 193 << 8192,")
     a("  - verified at the end via `#print axioms`.")
     a("")
@@ -599,8 +595,8 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("  isStar : Bool")
     a("  bn : Nat")
     a("  bd : Nat")
-    a("  on : Nat")
-    a("  od : Nat")
+    a("  omn : Nat")
+    a("  omd : Nat")
     a("  rn : Nat")
     a("  rd : Nat")
     a("  ln : Nat")
@@ -614,11 +610,11 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("  let s := scaleExp")
     a("  let r0 := 2")
     a("  let domainOK :=")
-    a("    natLt 0 sp.bd && natLt 0 sp.od && natLt 0 sp.rd && natLt 0 sp.ld && natLt 0 sp.kd &&")
+    a("    natLt 0 sp.bd && natLt sp.bn sp.bd && natLt 0 sp.omd && natLt 0 sp.rd && natLt 0 sp.ld && natLt 0 sp.kd &&")
     a("    (sp.u0 % 2 == 0) && Nat.ble (2 * (r0 + 2)) sp.u0 &&")
-    a("    Nat.ble (8 * sp.on) sp.od && Nat.ble (3 * sp.kn) sp.kd")
-    a("  let e2om := expSmallHiScaled (2 * sp.on) sp.od")
-    a("  let e4om := expSmallHiScaled (4 * sp.on) sp.od")
+    a("    Nat.ble (8 * sp.omn) sp.omd && Nat.ble (3 * sp.kn) sp.kd")
+    a("  let e2om := expSmallHiScaled (2 * sp.omn) sp.omd")
+    a("  let e4om := expSmallHiScaled (4 * sp.omn) sp.omd")
     a("  let ekh  := expSmallHiScaled sp.kn (2 * sp.kd)")
     a("  let ek   := expSmallHiScaled sp.kn sp.kd")
     a("  let ek3h := expSmallHiScaled (3 * sp.kn) (2 * sp.kd)")
@@ -631,8 +627,8 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("    let y2Num := sp.kn * (sp.u0 / 2 - 2 * r0 + 1)")
     a("    let eY1Lo := expPosDyadicLo y1Num sp.kd sp.mSq")
     a("    let eY2Lo := expPosDyadicLo y2Num sp.kd sp.mSq")
-    a("    let term1 := 6 * sp.bn * sp.ld * eY2Lo")
-    a("    let term2 := 4 * r0 * sp.ln * sp.bd * eY1Lo")
+    a("    let term1 := 12 * sp.bn * sp.ld * eY2Lo")
+    a("    let term2 := 8 * r0 * sp.ln * sp.bd * eY1Lo")
     a("    let lhs := 16 * thetaHi * n3 * sqScale * (term1 + term2)")
     a("    let rhs := s * sp.bd * sp.ld * eY1Lo * eY2Lo")
     a("    domainOK && Nat.ble s e4om && natLt thetaHi s && natLt sqScale eY1Lo &&")
@@ -645,12 +641,11 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("    let numAlpha2 := 6 * xHi * (s + xHi) + rhoHi * (s + 2 * xHi)")
     a("    let gapAlpha2 := dLo2 - numAlpha2")
     a("    let mSlab := sp.u0 / 2 - r0 - 1")
-    a("    let eYLo := expPosDyadicLo (sp.kn * (mSlab + 1)) sp.kd sp.mSq")
-    a("    let prefNum := 3 * sp.bn * sp.ld + sp.ln * sp.bd")
+    a("    let eYLo := expPosDyadicLo (sp.kn * mSlab) sp.kd sp.mSq")
+    a("    let prefNum := 6 * sp.bn * sp.ld + sp.ln * sp.bd")
     a("    let prefDen := sp.bd * sp.ld")
-    a("    let brackNum := 24 * xHi * (s + xHi) + 2 * (8 * mSlab + 7) * rhoHi * (s + 2 * xHi)")
-    a("    let lhs := 8 * prefNum * ek3h * brackNum * n3 * sqScale")
-    a("    let rhs := prefDen * s * gapAlpha2 * eYLo")
+    a("    let lhs := 128 * (r0 + 1) * prefNum * ek3h * (sp.bd - sp.bn) * s * n3 * sqScale")
+    a("    let rhs := prefDen * sp.bd * gapAlpha2 * eYLo")
     a("    domainOK && Nat.ble s e4om && natLt subTerm (s * s) && natLt numAlpha2 dLo2 &&")
     a("    natLt sqScale eYLo && natLt lhs rhs")
     a("")
@@ -658,7 +653,7 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     for c in irx_certs:
         bflag = "true" if c["isStar"] else "false"
         a(
-            f"  ⟨{bflag}, {c['bn']}, {c['bd']}, {c['on']}, {c['od']}, "
+            f"  ⟨{bflag}, {c['bn']}, {c['bd']}, {c['omn']}, {c['omd']}, "
             f"{c['rn']}, {c['rd']}, {c['ln']}, {c['ld']}, "
             f"{c['kn']}, {c['kd']}, {c['u0']}, {c['mSq']}⟩,"
         )
@@ -686,7 +681,7 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("  ((((x0 * L + x1) * L + x2) * L + x3) * 4 + a) * 4 + b")
     a("")
     a("def incidentPlaqs (L x0 x1 x2 x3 mu : Nat) : List Nat :=")
-    a("  let dirs := [0, 1, 2, 3].filter (fun nu => nu != mu)")
+    a("  let dirs := [0, 1, 2, 3].filter (fun nu => !Nat.beq nu mu)")
     a("  dirs.foldl (fun acc nu =>")
     a("    let fwd := encodePlaq L x0 x1 x2 x3 mu nu")
     a("    let bs := shiftMod x0 x1 x2 x3 L nu (L - 1)")
@@ -695,16 +690,32 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("")
     a("def allDistinctNat : List Nat → Bool")
     a("  | [] => true")
-    a("  | x :: xs => (!xs.any (fun y => x == y)) && allDistinctNat xs")
+    a("  | x :: xs => (!xs.any (fun y => Nat.beq x y)) && allDistinctNat xs")
     a("")
-    a("def ternaryCoord (i : Nat) : Nat := if i == 0 then 8 else if i == 1 then 0 else 1")
+    a("def ternaryCoord (i : Nat) : Nat := if Nat.beq i 0 then 8 else if Nat.beq i 1 then 0 else 1")
+    a("")
+    a("def inTernaryCellMod9 (c : Nat) : Bool := Nat.beq c 8 || Nat.beq c 0 || Nat.beq c 1")
+    a("")
+    a("def treePlaqInsideOK (lk : Link4) : Bool :=")
+    a("  let nu := if !Nat.beq lk.x3 0 then 3 else if !Nat.beq lk.x2 0 then 2 else 1")
+    a("  let cNu := if Nat.beq nu 3 then lk.x3 else if Nat.beq nu 2 then lk.x2 else lk.x1")
+    a("  let baseSite := if Nat.beq cNu 1 then shiftMod lk.x0 lk.x1 lk.x2 lk.x3 9 nu 8 else ⟨lk.x0, lk.x1, lk.x2, lk.x3⟩")
+    a("  let v00 := baseSite")
+    a("  let v10 := shiftMod baseSite.x0 baseSite.x1 baseSite.x2 baseSite.x3 9 0 1")
+    a("  let v01 := shiftMod baseSite.x0 baseSite.x1 baseSite.x2 baseSite.x3 9 nu 1")
+    a("  let v11 := shiftMod v10.x0 v10.x1 v10.x2 v10.x3 9 nu 1")
+    a("  (!Nat.beq cNu 0) &&")
+    a("  inTernaryCellMod9 v00.x0 && inTernaryCellMod9 v00.x1 && inTernaryCellMod9 v00.x2 && inTernaryCellMod9 v00.x3 &&")
+    a("  inTernaryCellMod9 v10.x0 && inTernaryCellMod9 v10.x1 && inTernaryCellMod9 v10.x2 && inTernaryCellMod9 v10.x3 &&")
+    a("  inTernaryCellMod9 v01.x0 && inTernaryCellMod9 v01.x1 && inTernaryCellMod9 v01.x2 && inTernaryCellMod9 v01.x3 &&")
+    a("  inTernaryCellMod9 v11.x0 && inTernaryCellMod9 v11.x1 && inTernaryCellMod9 v11.x2 && inTernaryCellMod9 v11.x3")
     a("")
     a("def ternary14Links : List Link4 :=")
     a("  let coords := [0, 1, 2]")
     a("  coords.foldl (fun acc i1 =>")
     a("    coords.foldl (fun acc2 i2 =>")
     a("      coords.foldl (fun acc3 i3 =>")
-    a("        if (i1 + i2 + i3) % 2 == 0 then")
+    a("        if Nat.beq ((i1 + i2 + i3) % 2) 0 then")
     a("          ⟨0, ternaryCoord i1, ternaryCoord i2, ternaryCoord i3, 0⟩ :: acc3")
     a("        else acc3) acc2) acc) []")
     a("")
@@ -712,9 +723,10 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("    `x1 + x2 + x3 = (i1 + i2 + i3) - 3` is odd iff `i1 + i2 + i3` is even! -/")
     a("def cell14DisjointOK : Bool :=")
     a("  let links := ternary14Links")
+    a("  let treeOK := links.all treePlaqInsideOK")
     a("  let allPlaqs := links.foldl (fun acc lk =>")
     a("    incidentPlaqs 9 lk.x0 lk.x1 lk.x2 lk.x3 lk.mu ++ acc) []")
-    a("  (links.length == 14) && (allPlaqs.length == 84) && allDistinctNat allPlaqs")
+    a("  Nat.beq links.length 14 && treeOK && Nat.beq allPlaqs.length 84 && allDistinctNat allPlaqs")
     a("")
     a("def dyadic7Links : List Link4 :=")
     a("  let bits := [0, 1]")
@@ -722,20 +734,19 @@ def emit_lean_file(irx_certs: list[dict], reg_certs: list[dict], out_path: Path)
     a("    bits.foldl (fun a1 y1 =>")
     a("      bits.foldl (fun a2 y2 =>")
     a("        bits.foldl (fun a3 y3 =>")
-    a("          if ((y0 + y1 + y2 + y3) % 2 == 0) && !((y0 == 0) && (y1 == 0) && (y2 == 0) && (y3 == 0)) then")
+    a("          if Nat.beq ((y0 + y1 + y2 + y3) % 2) 0 && !(Nat.beq y0 0 && Nat.beq y1 0 && Nat.beq y2 0 && Nat.beq y3 0) then")
     a("            ⟨y0, y1, y2, y3, 1⟩ :: a3")
     a("          else a3) a2) a1) a0) []")
     a("")
-    a("def isStraightPathDir1 (y0 y1 y2 y3 : Nat) : Bool :=")
-    a("  ((y0 == 0) && (y1 == 0) && (y2 == 0) && (y3 == 0)) ||")
-    a("  ((y0 == 0) && (y1 == 1) && (y2 == 0) && (y3 == 0))")
+    a("def isAnyStraightPathDir1 (y0 _y1 y2 y3 : Nat) : Bool :=")
+    a("  Nat.beq (y0 % 2) 0 && Nat.beq (y2 % 2) 0 && Nat.beq (y3 % 2) 0")
     a("")
     a("def cell7DisjointOffPathOK : Bool :=")
     a("  let links := dyadic7Links")
-    a("  let offPath := links.all (fun lk => !isStraightPathDir1 lk.x0 lk.x1 lk.x2 lk.x3)")
+    a("  let offPath := links.all (fun lk => !isAnyStraightPathDir1 lk.x0 lk.x1 lk.x2 lk.x3)")
     a("  let allPlaqs := links.foldl (fun acc lk =>")
     a("    incidentPlaqs 6 lk.x0 lk.x1 lk.x2 lk.x3 lk.mu ++ acc) []")
-    a("  (links.length == 7) && offPath && (allPlaqs.length == 42) && allDistinctNat allPlaqs")
+    a("  Nat.beq links.length 7 && offPath && Nat.beq allPlaqs.length 42 && allDistinctNat allPlaqs")
     a("")
     a("structure RegRareCert where")
     a("  mInvS : Nat")
@@ -890,8 +901,8 @@ def verify_adversarial_edge_cases() -> dict:
     eY2_short = exp_pos_dyadic_lo(1 * (100 // 2 - 3), 4, m_sq=6)
     n3_short = (512 * 100) ** 3
     theta_d010 = 648011900000
-    t1 = 6 * 1 * 10 * eY2_short
-    t2 = 8 * 1 * 10 * eY1_short
+    t1 = 12 * 1 * 10 * eY2_short
+    t2 = 16 * 1 * 10 * eY1_short
     lhs_short = 16 * theta_d010 * n3_short * SQ_SCALE * (t1 + t2)
     rhs_short = S * 10 * 10 * eY1_short * eY2_short
     assert lhs_short > rhs_short, "Expected short-torus u'_0 = 100 to fail eps_seam < 1/4!"
@@ -916,11 +927,38 @@ def verify_adversarial_edge_cases() -> dict:
             cand = inc_plaqs_9((0, x1 % 9, x2 % 9, x3 % 9))
             assert not base_plaqs.isdisjoint(cand), "Found unexpected 15th disjoint link!"
 
+    # 5. At s = 1/64, pushing beta_max = 15000 (deep into weak coupling) makes checkRegRareCert reject:
+    K = 64
+    M_BINS = 3 * K
+    SQRT_SCALE2 = 10**12
+    a15 = 3 * 15000
+    b15 = K * (64 ** 2)
+    assert a15 < b15
+    den4 = 24 * (b15 ** 4)
+    alt3 = 24 * (b15 ** 4) - 24 * a15 * (b15 ** 3) + 12 * (a15 ** 2) * (b15 ** 2) - 4 * (a15 ** 3) * b15
+    r_lo15 = (S * alt3) // den4
+    r_hi15 = ceil_div(S * (alt3 + (a15 ** 4)), den4)
+    four_K_m2 = 4 * b15
+    sqrt_lo15, sqrt_hi15 = [], []
+    for j in range(M_BINS + 1):
+        val = SQRT_SCALE2 * j * (four_K_m2 - j)
+        sl = isqrt(val)
+        sqrt_lo15.append(sl)
+        sqrt_hi15.append(sl if sl * sl == val else sl + 1)
+    p_hi15, p_lo15 = [S], [S]
+    for _ in range(M_BINS):
+        p_hi15.append(ceil_div(p_hi15[-1] * r_hi15, S))
+        p_lo15.append((p_lo15[-1] * r_lo15) // S)
+    N_hi15 = sum(p_hi15[j] * sqrt_hi15[j + 1] for j in range(K))
+    D_lo15 = sum(p_lo15[j + 1] * sqrt_lo15[j] for j in range(K, M_BINS))
+    assert 64 * (N_hi15 ** 14) > 63 * ((N_hi15 + D_lo15) ** 14), "Expected beta_max=15000 at s=1/64 to fail 1/64 floor!"
+
     return {
         "regD_above_2_9_rejected": True,
         "regS_above_036092_rejected": True,
         "short_u0_100_rejected": True,
         "ternary_14_links_maximal_on_slice": True,
+        "reg_rare_s_1_64_beta_15000_rejected": True,
     }
 
 

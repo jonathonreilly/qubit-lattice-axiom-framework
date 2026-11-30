@@ -1,7 +1,7 @@
 {
   "lean_file": "agy-middle/MiddleBandAgy.lean",
-  "lean_size_bytes": 37054,
-  "lean_line_count": 478,
+  "lean_size_bytes": 38207,
+  "lean_line_count": 493,
   "coboundary_checks": {
     "coboundary_64_pairs_checked": true,
     "single_8_fluxes_checked": true
@@ -10,7 +10,8 @@
     "regD_above_2_9_rejected": true,
     "regS_above_036092_rejected": true,
     "short_u0_100_rejected": true,
-    "ternary_14_links_maximal_on_slice": true
+    "ternary_14_links_maximal_on_slice": true,
+    "reg_rare_s_1_64_beta_15000_rejected": true
   },
   "irx_benchmarks_certified": [
     {
@@ -18,8 +19,8 @@
       "isStar": false,
       "bn": 1,
       "bd": 10,
-      "on": 1,
-      "od": 20,
+      "omn": 1,
+      "omd": 20,
       "rn": 1,
       "rd": 10,
       "ln": 1,
@@ -29,15 +30,15 @@
       "u0": 360,
       "mSq": 6,
       "contractionScaled": 648012275293,
-      "epsSeamUpperApprox": 0.001253342659404797
+      "epsSeamUpperApprox": 0.002506685318809594
     },
     {
       "name": "regD_018",
       "isStar": false,
       "bn": 9,
       "bd": 50,
-      "on": 1,
-      "od": 50,
+      "omn": 1,
+      "omd": 50,
       "rn": 1,
       "rd": 20,
       "ln": 1,
@@ -47,15 +48,15 @@
       "u0": 460,
       "mSq": 6,
       "contractionScaled": 956359472569,
-      "epsSeamUpperApprox": 0.0012392844156206243
+      "epsSeamUpperApprox": 0.0024785688312412486
     },
     {
       "name": "regD_020",
       "isStar": false,
       "bn": 1,
       "bd": 5,
-      "on": 1,
-      "od": 100,
+      "omn": 1,
+      "omd": 100,
       "rn": 1,
       "rd": 25,
       "ln": 1,
@@ -65,15 +66,15 @@
       "u0": 960,
       "mSq": 6,
       "contractionScaled": 991397975846,
-      "epsSeamUpperApprox": 0.0012839537538447204
+      "epsSeamUpperApprox": 0.0025679075076894407
     },
     {
       "name": "regD_021",
       "isStar": false,
       "bn": 21,
       "bd": 100,
-      "on": 1,
-      "od": 200,
+      "omn": 1,
+      "omd": 200,
       "rn": 1,
       "rd": 50,
       "ln": 1,
@@ -83,15 +84,15 @@
       "u0": 2600,
       "mSq": 6,
       "contractionScaled": 988167920102,
-      "epsSeamUpperApprox": 0.0003809332072766466
+      "epsSeamUpperApprox": 0.0007618664145532932
     },
     {
       "name": "regS_025",
       "isStar": true,
       "bn": 1,
       "bd": 4,
-      "on": 1,
-      "od": 25,
+      "omn": 1,
+      "omd": 25,
       "rn": 1,
       "rd": 50,
       "ln": 1,
@@ -101,15 +102,15 @@
       "u0": 1100,
       "mSq": 8,
       "contractionScaled": 794714653351,
-      "epsSeamUpperApprox": 0.0007851739576847814
+      "epsSeamUpperApprox": 0.0003027211734840508
     },
     {
       "name": "regS_030",
       "isStar": true,
       "bn": 3,
       "bd": 10,
-      "on": 1,
-      "od": 50,
+      "omn": 1,
+      "omd": 50,
       "rn": 1,
       "rd": 100,
       "ln": 1,
@@ -119,15 +120,15 @@
       "u0": 1650,
       "mSq": 8,
       "contractionScaled": 909743765875,
-      "epsSeamUpperApprox": 0.005087992603224584
+      "epsSeamUpperApprox": 0.0023316683456133342
     },
     {
       "name": "regS_035",
       "isStar": true,
       "bn": 7,
       "bd": 20,
-      "on": 1,
-      "od": 500,
+      "omn": 1,
+      "omd": 500,
       "rn": 1,
       "rd": 1000,
       "ln": 1,
@@ -137,15 +138,15 @@
       "u0": 5800,
       "mSq": 8,
       "contractionScaled": 992139116787,
-      "epsSeamUpperApprox": 0.04681080082130554
+      "epsSeamUpperApprox": 0.052233557962661444
     },
     {
       "name": "regS_036",
       "isStar": true,
       "bn": 9,
       "bd": 25,
-      "on": 1,
-      "od": 10000,
+      "omn": 1,
+      "omd": 10000,
       "rn": 1,
       "rd": 50000,
       "ln": 1,
@@ -155,7 +156,7 @@
       "u0": 140000,
       "mSq": 8,
       "contractionScaled": 997593824165,
-      "epsSeamUpperApprox": 0.006428747981354944
+      "epsSeamUpperApprox": 0.013731307355607021
     }
   ],
   "local_reg_rare_intervals_certified": [

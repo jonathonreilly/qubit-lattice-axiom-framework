@@ -1,7 +1,9 @@
 {
   "cell_disjoint_link_geometry": {
     "ternary_3x4_disjoint_internal_links": 14,
+    "ternary_3x4_single_var_tree_plaqs_inside_C0": 14,
     "dyadic_2x4_disjoint_offpath_links": 7,
+    "dyadic_2x4_rooted_plaqs_in_D0": 7,
     "plaquettes_per_link": 6
   },
   "local_reg_rare_certificates": [

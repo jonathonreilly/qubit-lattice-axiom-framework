@@ -7,11 +7,12 @@ Exact rational verification for Section 3 of library/gap-middle-agy.md:
        off-path links in a single 2^4 dyadic cell {0,1}^4.
      - Rigorous rational upper bounds on the vMF spherical-cap probability Psi_1(beta, s)
        and Psi_1(beta, s)^14, certifying exterior-uniform failure of CURV-L's mark budget
-       (1/64 cell / 1/1856 plaquette) across beta in (0, 200] at s = 1/16, beta in (0, 300]
-       at s = 1/40, 1/64, and beta in (0, 12] even at wide radius s = 1/4.
-  2. Theorem 3.2 (CALIBRATED-AVERAGED-BLOCK-BG-SD-OBSTRUCTION):
+       (1/64 cell / 1/1856 plaquette) across all real beta in [0, 5000] at s = 1/64,
+       [0, 2000] at s = 1/40, [0, 500] at s = 1/16, and [0, 30] at s = 1/4.
+  2. Theorem 3.2 (AVERAGED-BLOCK-BG-SD-OBSTRUCTION):
+     - Exact rank-4 Jacobian verification on R^4 for the singular locus {W_c(U) = 0} (codimension 4).
      - Exact linear-algebra verification of the 4D L_c=2 cell-averaged tree stiffness ratio
-       beta'_tree(q) / beta = 4 / (3 + cos q) > 1 at R = 1, 2, 3, 4.
+       beta'_tree(q) / beta = 4 / (3 + cos q) > 1 at R = 1, 2.
      - Exact rational Bessel verification of the finite-beta calibrated U(1) lower bound
        Delta y_{cal, U(1)}(pi) > 1/49 > 0 at beta = 4 and > 2/97 > 0 at beta = 8 for ALL s > 0,
        refuting Row 1851 L99's deciding criterion without any numerical assumption.
@@ -95,42 +96,70 @@ def verify_disjoint_cell_links() -> dict:
     # (a) 3^4 cell inside 9^4 torus:
     L3 = 9
     ternary_links = []
+    selected_tree_plaqs = set()
     for x1, x2, x3 in product((-1, 0, 1), repeat=3):
         if (x1 + x2 + x3) % 2 != 0:
             x = (0 % L3, x1 % L3, x2 % L3, x3 % L3)
             ternary_links.append((x, 0))
             # Verify both endpoints (0, x1, x2, x3) and (1, x1, x2, x3) lie in {-1, 0, 1}^4:
             assert 0 in (-1, 0, 1) and 1 in (-1, 0, 1)
-    assert len(ternary_links) == 14
+            # Verify Row 1878 L132 single-variable tree-paired plaquette p_*(e):
+            # nu_* = max {nu in {1, 2, 3} : x_nu != 0} pairs (0, x) with step nearer 0 in nu_*
+            # and all 4 vertices of p_*(e) lie inside C_0 = {-1, 0, 1}^4!
+            coords_signed = [0, x1, x2, x3]
+            nu_star = max(nu for nu in (1, 2, 3) if coords_signed[nu] != 0)
+            base_nu = min(coords_signed[nu_star], 0)
+            p_base = list(coords_signed)
+            p_base[nu_star] = base_nu
+            for d0 in (0, 1):
+                for d_nu in (0, 1):
+                    vtx = list(p_base)
+                    vtx[0] += d0
+                    vtx[nu_star] += d_nu
+                    assert all(c in (-1, 0, 1) for c in vtx), f"Plaquette vertex {vtx} outside C_0!"
+            selected_tree_plaqs.add((tuple(c % L3 for c in p_base), 0, nu_star))
+    assert len(ternary_links) == 14 and len(selected_tree_plaqs) == 14
     seen_plaqs_3 = set()
     for x, mu in ternary_links:
         ps = plaqs_containing_link(x, mu, L3)
         assert len(ps) == 6
         assert seen_plaqs_3.isdisjoint(ps), "Plaquette overlap in 3^4 cell!"
         seen_plaqs_3.update(ps)
+    assert selected_tree_plaqs.issubset(seen_plaqs_3)
 
     # (b) 2^4 cell inside 6^4 torus:
     L2 = 6
-    straight_path_links = {((0, 0, 0, 0), mu) for mu in range(4)} | {
-        (E4[mu], mu) for mu in range(4)
-    }
+    # ALL straight coarse paths across the ENTIRE 6^4 torus (every coarse vertex 2*z):
+    all_straight_path_links = set()
+    for z in product((0, 2, 4), repeat=4):
+        for mu in range(4):
+            all_straight_path_links.add((z, mu))
+            z_next = tuple((z[i] + E4[mu][i]) % L2 for i in range(4))
+            all_straight_path_links.add((z_next, mu))
+
     dyadic_links = []
+    rooted_plaqs_D0 = set()
     for y in product((0, 1), repeat=4):
         if sum(y) % 2 == 0 and y != (0, 0, 0, 0):
             lnk = (y, 1)
-            assert lnk not in straight_path_links
+            assert lnk not in all_straight_path_links, f"Link {lnk} hit a coarse straight path!"
             dyadic_links.append(lnk)
-    assert len(dyadic_links) == 7
+            # Owned plaquette (y; 1, 2) in P_root(D_0) = {(y; mu, nu) : y in {0,1}^4, mu < nu}:
+            rooted_plaqs_D0.add((y, 1, 2))
+    assert len(dyadic_links) == 7 and len(rooted_plaqs_D0) == 7
     seen_plaqs_2 = set()
     for x, mu in dyadic_links:
         ps = plaqs_containing_link(x, mu, L2)
         assert len(ps) == 6
         assert seen_plaqs_2.isdisjoint(ps), "Plaquette overlap in 2^4 cell!"
         seen_plaqs_2.update(ps)
+    assert rooted_plaqs_D0.issubset(seen_plaqs_2)
 
     return {
         "ternary_3x4_disjoint_internal_links": len(ternary_links),
+        "ternary_3x4_single_var_tree_plaqs_inside_C0": len(selected_tree_plaqs),
         "dyadic_2x4_disjoint_offpath_links": len(dyadic_links),
+        "dyadic_2x4_rooted_plaqs_in_D0": len(rooted_plaqs_D0),
         "plaquettes_per_link": 6,
     }
 
@@ -225,10 +254,38 @@ def psi1_cap_upper_bound(beta: Fr, s_chord: Fr, K_bins: int = 64) -> Fr:
 def verify_tree_dispersion_and_u1_cal() -> dict:
     """
     Verifies Theorem 3.2:
-      1. Exact constrained tree energy ratio beta'_tree(q) / beta = 4 / (3 + cos q) at R = 1, 2, 3, 4.
+      0. Exact rank = 4 of dW_c onto R^4 at the zero-sum point P = (I, I, -I, -I, i*sigma_3, i*sigma_3, -i*sigma_3, -i*sigma_3),
+         confirming {W_c(U) = 0} is a smooth codimension-4 submanifold near U_* (whereas all-antipodal {+q, -q}^8 has rank 3).
+      1. Exact constrained tree energy ratio beta'_tree(q) / beta = 4 / (3 + cos q) at R = 1, 2.
       2. Exact Bessel enclosure I_1(6 beta) / I_0(6 beta) < 1 - 1 / (12 beta + 1) at beta = 2, 4, 8,
          giving Delta y_{cal, U(1)}(pi) > beta / (4 (12 beta + 1)) > 0 for ALL s > 0.
     """
+    # 0. Exact rank-4 check on H ~= R^4 for W_c = (1/8) sum_{m=0}^7 P_m:
+    pts_8 = [
+        (Fr(1), Fr(0), Fr(0), Fr(0)),
+        (Fr(1), Fr(0), Fr(0), Fr(0)),
+        (Fr(-1), Fr(0), Fr(0), Fr(0)),
+        (Fr(-1), Fr(0), Fr(0), Fr(0)),
+        (Fr(0), Fr(0), Fr(0), Fr(1)),
+        (Fr(0), Fr(0), Fr(0), Fr(1)),
+        (Fr(0), Fr(0), Fr(0), Fr(-1)),
+        (Fr(0), Fr(0), Fr(0), Fr(-1)),
+    ]
+    assert tuple(sum(p[c] for p in pts_8) for c in range(4)) == (Fr(0), Fr(0), Fr(0), Fr(0))
+    # Select 4 tangent vectors: e_0 in T_{(0,0,0,1)} S^3, and e_1, e_2, e_3 in T_{(1,0,0,0)} S^3:
+    jac4 = [
+        (Fr(1, 8), Fr(0), Fr(0), Fr(0)),  # d/dt (sin t, 0, 0, cos t)|_{t=0} on path 4 (at (0,0,0,1))
+        (Fr(0), Fr(1, 8), Fr(0), Fr(0)),  # d/dt (cos t, sin t, 0, 0)|_{t=0} on path 0 (at (1,0,0,0))
+        (Fr(0), Fr(0), Fr(1, 8), Fr(0)),  # d/dt (cos t, 0, sin t, 0)|_{t=0} on path 0
+        (Fr(0), Fr(0), Fr(0), Fr(1, 8)),  # d/dt (cos t, 0, 0, sin t)|_{t=0} on path 0
+    ]
+    # Check orthogonality <p, v> = 0 and det(jac4) = (1/8)^4 != 0:
+    assert sum(pts_8[4][c] * jac4[0][c] for c in range(4)) == 0
+    for r in (1, 2, 3):
+        assert sum(pts_8[0][c] * jac4[r][c] for c in range(4)) == 0
+    det_jac4 = jac4[0][0] * jac4[1][1] * jac4[2][2] * jac4[3][3]
+    assert det_jac4 == Fr(1, 4096) != 0
+
     # 1. Exact linear solve for R = 1 (N1=2, H=[-1/4, 1/4]) and R = 2 (N1=4, H=[-1/2, 0, 1/2, 0]):
     tree_checks = {}
     for label, N1, Hf, expected_ratio in [

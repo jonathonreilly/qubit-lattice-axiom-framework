@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
 Exact rational verification for Section 1 of library/gap-middle-agy.md:
-  1. Exact asymptotic-freedom trajectory cutoff thresholds vs any finite beta_max.
-  2. Exact Peter-Weyl / Bessel interval certification of non-log-linearity
-     (strictly negative second derivative d^2/dc^2 log w_eff(c)|_{c=0} < 0, i.e.,
-     effective negative adjoint curvature beta_A^eff < 0) of one exact-marginal
-     SU(2) block step across benchmark couplings beta, a in {1/2, 1, 2, 4, 8},
-     plus exact small-coupling rational proof for all (beta, a) in (0, 2]^2.
+  1. Theorem 1.2 Part 2: Exact Peter-Weyl / Bessel interval certification of
+     non-log-linearity on the open 2x2 four-plaquette cell:
+     - strictly positive spin-1 (adjoint) Chebyshev coefficient u_1(beta, a) > 0, and
+     - strictly negative log-curvature d^2/dc^2 log w_eff(c)|_{c=0} < 0
+       (effective negative adjoint curvature at c = 0)
+     for one exact-marginal SU(2) straight-pin block step across all 8 benchmark pairs
+     (beta, a) in {(1/2,1/2), (1,1), (2,2), (11/5,11/5), (4,4), (8,8), (2,1/2), (4,1)}.
 
 Run: python3 -I -B agy-middle/verify_sec1_disconnect.py
 """
@@ -179,6 +180,7 @@ def certify_open_cell_non_loglinearity(beta: Fr, a_stiff: Fr, J_cut: int = 24) -
     w1_iv = (w1_iv[0] - rem1, w1_iv[1] + rem1)
     w2_iv = (w2_iv[0] - rem2, w2_iv[1] + rem2)
 
+    assert u_ivs[2][0] > 0 and u_ivs[3][0] > 0, "Expected strictly positive spin-1/2 and spin-1 coefficients!"
     assert w0_iv[0] > 0, f"w0 not certified positive: {[float(w0_iv[0]), float(w0_iv[1])]}"
     num_iv = iv_sub(iv_mul(w2_iv, w0_iv), iv_mul(w1_iv, w1_iv))
     d2_log_iv = iv_div_pos(num_iv, iv_pow_nonneg(w0_iv, 2))

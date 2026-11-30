@@ -21,6 +21,6 @@ SECTION 3 EXACT RATIONAL VERIFIER: MIDDLE-BAND VIRIAL & EFFECTIVE-ACTION BALL
   [PASS] Effective-action ball at beta=2/5 (0.400, vP=171/100), omega_0=1/20, rho_1=1/250: alpha_eff = 0.955831 < 1 (K7 |beta_A| <= 1/6000)
   [PASS] Effective-action ball at beta=43/100 (0.430, vP=171/100), omega_0=1/100, rho_1=1/1200: alpha_eff = 0.779929 < 1 (K7 |beta_A| <= 1/28800)
   [PASS] Effective-action ball at beta=219/500 (0.438, vP=171/100), omega_0=1/2000, rho_1=1/30000: alpha_eff = 0.750379 < 1 (K7 |beta_A| <= 1/720000)
-  [SAVE] Saved exact mid-band & effective-action certificates to /Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/midband_and_effball_certificates_agy.json
+  [SAVE] Saved exact mid-band & effective-action certificates to ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/midband_and_effball_certificates_agy.json
 
 ALL SECTION 3 EXACT RATIONAL CHECKS PASSED.

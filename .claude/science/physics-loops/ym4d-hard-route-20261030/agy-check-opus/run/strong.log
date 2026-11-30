@@ -15,7 +15,7 @@ SECTION 2 EXACT RATIONAL AUDIT & NEW STRONG-COUPLING CERTIFICATES
 
 [4/4] Certifying `gap-crux-agy` Bulk 2L-Square at beta = 1013/2000 = 0.5065...
   [PASS] Agy Bulk at beta=1013/2000 (0.5065): q_circ = 0.99853328, q_upper = 0.99863106 < 1 (margin 0.001369)
-  [EMIT] Wrote standalone Lean 4.36 certificate to /Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/StrongEdgeAgy.lean
-  [SAVE] Saved exact rational certificates to /Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/strong_edge_certificates_agy.json
+  [EMIT] Wrote standalone Lean 4.36 certificate to ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/StrongEdgeAgy.lean
+  [SAVE] Saved exact rational certificates to ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/run/strong_edge_certificates_agy.json
 
 ALL SECTION 2 EXACT RATIONAL CHECKS PASSED.

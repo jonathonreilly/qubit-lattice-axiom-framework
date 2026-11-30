@@ -12,6 +12,6 @@ SECTION 4 STDLIB EXACT INTERVAL VERIFIER: HIGH-ALIAS & WOODBURY STRIP BOUND
          |f(x + i (9/40) e_0)| <= 2^120.56 (vs 2^320 in Row 1880)
          Certified midpoint grid size for |Q_N f - b_ch| < 1/64: N = 400 (vs N = 32768 in Row 1880)
          Orthant node reduction: 72057594037927936 -> 1600000000 (4.50e+07x fewer nodes!)
-  [SAVE] Wrote exact Woodbury strip certificate to /Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/q8/weak_woodbury_certificate_fullstrip_opus.json
+  [SAVE] Wrote exact Woodbury strip certificate to ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/q8/weak_woodbury_certificate_fullstrip_opus.json
 
 ALL SECTION 4 STDLIB EXACT CHECKS PASSED.

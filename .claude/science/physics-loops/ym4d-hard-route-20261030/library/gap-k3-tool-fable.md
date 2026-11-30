@@ -53,9 +53,9 @@ The consumer entry is (CUB-SEED) of Theorem CUB. I chose it over (PUR-io) becaus
 | # | Link | Statement | Standing |
 |---|---|---|---|
 | C0 | consumer | (CUB-SEED) for infinitely many calibrated cutoffs gives the mass gap and the unique vacuum | PROVED, Lean kernel-checked: `massGap_of_cubic`, row 1930, check 1932 |
-| C1 | seed to cubic defect, one coupling | S(n/2; n^3) <= 1/(120 q^3) gives Phi_q(n) <= (q - 1)/81 | PROVED here: Lemma SC, Section 4.2 (author only) |
+| C1 | seed to cubic defect, one coupling | S(n/2; n^3) <= 1/(120 q^3) gives Phi_q(n) <= (q - 1)/81 | PROVED here: Lemma SC, Section 4.2; Lean kernel-checked by the author (`ym4d-k3/GapChain/SeedToCubic.lean`) |
 | C2 | seed ascent, one coupling | a seed below the threshold at one box gives S -> 0 on the dyadic family of boxes | CITED: Theorem SH (row 705, check 707); Theorem S is Lean kernel-checked for the Wilson action (rows 1508, 1525) |
-| C3 | thin seed box | S(3; 4^3) <= 1/44100 gives the seed of C2 | PROVED here from Lemma E' and Theorem SH: Lemma THIN, Section 4.1 |
+| C3 | thin seed box | S(3; 4^3) <= 1/45000 gives the seed of C2 | PROVED here from Lemma E' and Theorem SH: Lemma THIN, Section 4.1; first half Lean kernel-checked (`ym4d-k3/GapChain/ThinSeed.lean`) |
 | C4 | transport across block steps | exact-marginal blocking carries Z, so it carries S and Phi_q exactly | PROVED: (X3) of row 1751 (check 1752); restated for Phi_q as Lemma TRANS, Section 4.3 |
 | C5 | the reached action is in the certified class | for every late cutoff K the action reached after the block steps lies in the class of the certificate, on both boxes of the seed pair, with the same local part | OPEN. It is (W-par-LF) of row 1924 across the weak zone, plus the torus bookkeeping of (WRAP) (rows 1930, 1934). No proof route on file |
 | C6 | the certificate | (CERT) for every action of the class | OPEN. This is the tool. First instance: the class is one Wilson action |
@@ -91,23 +91,24 @@ Consequence (ARGUED). The only K3 instance that numbers alone can reach is a sin
 | Spatial box | 4^3, periodic (64 sites, 192 links, 192 plaquettes) |
 | Time | a = 3 |
 | Quantity | theta := S(3; 4^3) = Z(3; 4^3)/lambda(4^3)^3 - 1 |
-| Inequality to certify | theta <= 1/44100 (about 2.27 x 10^-5) |
-| A form with partition functions only | Z(3; 4^3) Z(k; 4^3) <= (1 + 1/44100) Z(k + 3; 4^3) for one k >= 3 |
+| Inequality to certify | theta <= 1/45000 (about 2.22 x 10^-5) |
+| A form with partition functions only | Z(3; 4^3) Z(k; 4^3) <= (1 + 1/45000) Z(k + 3; 4^3) for one k >= 3 |
 | Tori read (k = 3) | 3 x 4^3 (192 sites, 768 links, 1152 plaquettes) and 6 x 4^3 (384 sites, 1536 links, 2304 plaquettes) |
 | Precision | 2 F(3; 4^3) - F(6; 4^3) to 2.2 x 10^-5 absolute. F is about 91 and 182 on the two tori (GUIDE: 1152 log c_0(4/5), c_0 = 2 I_1(beta)/beta), so about one part in 10^7 if the two are enclosed separately |
-| GUIDE size of theta | 240 u^12 = 7.2 x 10^-7 at leading order, u = I_2(beta)/I_1(beta) = 0.194871... (enclosed with exact rationals). The 240 lightest states are 192 one-plaquette loops and 48 straight winding loops of length 4, each with ratio u^4 per time step. Slack to the threshold: a factor 31 at leading order. Corrections are not bounded |
+| GUIDE size of theta | 240 u^12 = 7.2 x 10^-7 at leading order, u = I_2(beta)/I_1(beta) = 0.194871... (enclosed with exact rationals). The 240 lightest states are 192 one-plaquette loops and 48 straight winding loops of length 4, each with ratio u^4 per time step. Slack to the threshold: a factor 30 at leading order. Corrections are not bounded |
 
 Why these choices (ARGUED).
 
 - beta_1 = 4/5 lies above every proved edge (0.52021 in height, 0.4838 in wide scope) and above the proved ceiling 0.775 of worst-case vertex blocks (Proposition CEIL, row 836). So no hand criterion on file reaches it, and a certificate there is a first instance of "reading Wilson numbers in the middle".
-- It is the easiest such instance. The leading-order slack is 31 at 4/5, 2.6 at 1 and below 1 at 11/10 for this box (exact enclosures of u; the factors are GUIDE). So T1 asks for an upper bound that is right to a factor 30, not for digits.
+- It is the easiest such instance. The leading-order slack is 30 at 4/5, 2.5 at 1 and below 1 at 11/10 for this box (exact enclosures of u; the factors are GUIDE). So T1 asks for an upper bound that is right to a factor 30, not for digits.
 - The box 4^3 at time 3 is the smallest pair that the proved lemmas admit (Lemma THIN below). Row 1326 sized the pair 3 x 6^3, 6^4.
 
 The form with partition functions is enough (PROVED). By (TM) of row 1930 2.1, Z(t; R) = lambda^t (1 + theta_R(t)) with theta_R non-increasing. So Z(k + 3)/Z(k) = lambda^3 (1 + theta(k + 3))/(1 + theta(k)) <= lambda^3, and 1 + theta(3) = Z(3)/lambda^3 <= Z(3) Z(k)/Z(k + 3). For k = 3 this is Theorem D-shape (a) of row 705. A larger k loses less: the form holds with slack 1 + theta(k) in place of 1 + theta(3).
 
-### 3.2 Later targets (for scale only)
+### 3.2 Where T1 sits, and the next targets (for scale only)
 
-- T2: the same box at beta = 1. Leading-order slack 2.6, so T2 needs the corrections to leading order. Or the pair of row 1326, S(3; 6^3) <= 1/1650 at beta = 1, with leading-order slack 25 (648 u^12 = 2.4 x 10^-5).
+- T1 lies in what row 1867 calls band A (from the edge to about 0.94 to 1.01): worst-case planar criteria are not excluded there by CA-FAIL, only vertex blocks are (0.775). So T1 is the cheapest test of the tool, not a coupling that only a certificate can reach.
+- T2, the first instance beyond the CA-FAIL value 1.0109: beta = 11/10, box 5^3, time 4, S(4; 5^3) <= 1/106496 (Lemma THIN at a = 4: 1664 x 64 = 106496). GUIDE size 375 u^16 = 1.9 x 10^-7 with u = 0.262105..., so a leading-order slack near 50. Tori 4 x 5^3 (500 sites) and 8 x 5^3. The box 4^3 at time 3 does not pass there (slack below 1).
 - T3: a coupling near 2.3, where the correlation length is a few lattice units: row 1326 3.1, tori 10 x 20^3 and 20^4.
 - None of these is on the consumer's path (2.3).
 
@@ -115,19 +116,21 @@ The form with partition functions is enough (PROVED). By (TM) of row 1930 2.1, Z
 
 Facts used, all CITED from row 1930 2.1 (each Lean-checked there): (TM), (X), (A), (E'). And (T): theta_R(2t) <= theta_R(t)^2 for t >= 3, because theta_R(t) = sum r_i^t with r_i in [0, 1].
 
-### 4.1 Lemma THIN (a seed from the box (a + 1)^3) — PROVED from (E') and Theorem SH
+### 4.1 Lemma THIN (a seed from the box (a + 1)^3) — PROVED from (E') and Theorem SH; first half Lean kernel-checked
 
-Let a >= 3. If S(a; (a + 1)^3) <= 49/(1250 x 64 a^3), then S(a; (4a)^3) <= 1/25, and the conclusions (i) to (iii) of Theorem SH hold for the pair (a, (4a)^3) with K = 22.2 (line r = 4 of `gap-seed-shape.md` 1.5): a gap on every periodic cube of side at least 4a, and S(2^k a; (2^(k+2) a)^3) <= (22.2 s_1)^(2^k)/22.2 with s_1 = S(a; (4a)^3).
+Let a >= 3. If S(a; (a + 1)^3) <= 1/(1664 a^3), then S(a; (4a)^3) <= 1/25, and the conclusions (i) to (iii) of Theorem SH hold for the pair (a, (4a)^3) with K = 22.2 (line r = 4 of `gap-seed-shape.md` 1.5): a gap on every periodic cube of side at least 4a, and S(2^k a; (2^(k+2) a)^3) <= (22.2 s_1)^(2^k)/22.2 with s_1 = S(a; (4a)^3).
 
-For a = 3 the hypothesis is S(3; 4^3) <= 49/2160000, and 1/44100 is below it.
+For a = 3 the hypothesis is S(3; 4^3) <= 1/44928, and 1/45000 is below it.
 
-Proof. Use (E') on each of the three axes in turn, with time a, b = a + 1 and h = 4a. The conditions 3 <= a < b <= h hold. Each exponent is h/(b - a) = 4a. So 1 + S(a; (4a)^3) <= (1 + S(a; (a + 1)^3))^(64 a^3) <= exp(64 a^3 S(a; (a + 1)^3)) <= exp(49/1250). Now log(26/25) >= 1/25 - 1/1250 = 49/1250, because log(1 + x) >= x - x^2/2. So 1 + S(a; (4a)^3) <= 26/25. Theorem SH with (j, p, q) = (2, 2, 3) needs min b_i > 3a, which holds at b_i = 4a; its threshold is 1/25 with K = 22.2 (CITED, check 707). For a = 3: 64 a^3 = 1728 and 1728/44100 < 0.03919 < 0.0392 = 49/1250. QED
+Proof. Use (E') on each of the three axes in turn, with time a, b = a + 1 and h = 4a. The conditions 3 <= a < b <= h hold. Each exponent is h/(b - a) = 4a. So log(1 + S(a; (4a)^3)) <= 64 a^3 log(1 + S(a; (a + 1)^3)) <= 64 a^3 S(a; (a + 1)^3) <= 1/26. Now e^(1/26) <= 1/(1 - 1/26) = 26/25, because e^(-x) >= 1 - x. So S(a; (4a)^3) <= 1/25. Theorem SH with (j, p, q) = (2, 2, 3) needs min b_i > 3a, which holds at b_i = 4a; its threshold is 1/25 with K = 22.2 (CITED, check 707; if the reading of that line needs a strict inequality, lower the constant 1664 by any amount). QED
 
-Standing against the file. `gap-seed-shape.md` L153 notes that for 1 < r < 2 only Lemma E' is available and that the threshold tends to 0. The lemma above is that remark with a route through the line r = 4 and a number. The route matters: the direct recursion at ratio 4/3 has exponent 512 per step and a threshold near 4 x 10^-6; the route through (4a)^3 gives 2.3 x 10^-5.
+Lean: the first half (S(a; (4a)^3) <= 1/25) is `TorusData.thin_seed` in `ym4d-k3/GapChain/ThinSeed.lean`, kernel-checked (Section 7). The second half is the hand proof of Theorem SH.
 
-What it saves. The certificate reads the box 4^3 in place of 6^3: 192 and 384 sites in place of 648 and 1296. The smallest transfer slice has 48 sites in place of 108 (Section 5).
+Standing against the file. `gap-seed-shape.md` L153 notes that for 1 < r < 2 only Lemma E' is available and that the threshold tends to 0. The lemma above is that remark with a route through the line r = 4 and a number. The route matters: the direct recursion at ratio 4/3 has exponent 512 per step and a threshold near 4 x 10^-6; the route through (4a)^3 gives 2.2 x 10^-5.
 
-### 4.2 Lemma SC (a seed gives the cubic defect at the same coupling) — PROVED
+What it saves. The certificate reads the box 4^3 in place of 6^3: 192 and 384 sites in place of 648 and 1296. The smallest transfer slice has 48 sites in place of 108 (Section 8).
+
+### 4.2 Lemma SC (a seed gives the cubic defect at the same coupling) — PROVED; Lean kernel-checked
 
 Let n >= 6 be even and q >= 2. Put Phi_q(n) = q^4 F(n; n^3) - F(qn; (qn)^3) as in Theorem CP. If
 
@@ -151,9 +154,11 @@ Step 5. x_k <= 8 q^3 s <= 1/15. For 0 <= x <= 1/15: e^x - 1 <= x e^x <= 1.069 x 
 
 For q >= 2: 1 <= q^3/8, 4q <= q^3, 16 q^2 <= 8 q^3. So the bracket is at most 73.125 q^3 and Phi_q(n) <= 84 q^7 s^2 <= 84 q/14400 < q/162 <= (q - 1)/81. The last step is q <= 2q - 2. QED
 
-**Corollary SC-W (PROVED given Theorem SH).** Fix one coupling. Let a >= 3 and S(a; (2a)^3) <= 1/1650, or S(a; (a + 1)^3) <= 49/(80000 a^3). Then for every q >= 2 there is k_0 such that Phi_q(2^(k+2) a) <= (q - 1)/81 for all k >= k_0. For q = 256 and the worst case of the hypothesis, k_0 = 6.
+**Corollary SC-W (PROVED given Theorem SH).** Fix one coupling. Let a >= 3 and S(a; (2a)^3) <= 1/1650, or S(a; (a + 1)^3) <= 1/(1664 a^3). Then for every q >= 2 there is k_0 such that Phi_q(2^(k+2) a) <= (q - 1)/81 for all k >= k_0. For q = 256 and the worst case of the hypothesis, k_0 = 6.
 
 Proof. In both cases s_1 := S(a; (4a)^3) < 0.0396 (row 705, two-stage line; or Lemma THIN) and Theorem SH (i) gives s_k' := S(2^k a; (2^(k+2) a)^3) <= (22.2 s_1)^(2^k)/22.2 with 22.2 s_1 <= 0.88. Put n = 2^(k+2) a. Then n/2 = 2^(k+1) a and by (T), S(n/2; n^3) <= s_k'^2 <= 0.88^(2^(k+1))/492. Lemma SC applies when 0.88^(2^(k+1)) <= 492/(120 q^3) = 4.1/q^3. For q = 256 this is 0.88^(2^(k+1)) <= 2.4 x 10^-7, true for 2^(k+1) >= 128 since 0.88^128 < e^(-16.3) < 10^-7. QED
+
+Lean: Lemma SC is `TorusData.phiQ_le_of_seed` in `ym4d-k3/GapChain/SeedToCubic.lean`, kernel-checked with n = 2a (Section 7). The Lean proof uses e^x - 1 <= x/(1 - x) <= (15/14) x in Step 5, which gives the same constant 84. Corollary SC-W is a hand corollary and is not in Lean.
 
 Reading. At one coupling the fixed-coupling seed and the inequality of (CUB-SEED) are the same kind of fact: Theorem CP and Corollary CS go from the cubic defect to a seed, and Lemma SC goes back at a larger dyadic size. So a K3 certificate for a class would enter the cubic consumer at the sizes n_0 = 2^(k+2) a, with no further estimate.
 
@@ -227,7 +232,7 @@ Proof. K^(1/2) 1 = 1, so e = <1, m 1> = 1. Q T'' 1 = K^(1/2) m - <1, K^(1/2) m> 
 
   nu <= 1/4,  tr(D~) <= 1/2,  ||D~|| <= 1/250.
 
-Check: (1 + 1/4 + 1/16)^3 = (21/16)^3 = 9261/4096 < 2.262, and 2.262 x (1/250)^2 x (1/2) = 1.81 x 10^-5 < 1/44100 = 2.2675... x 10^-5. PROVED arithmetic.
+Check: (1 + 1/4 + 1/16)^3 = (21/16)^3 = 9261/4096 < 2.262, and 2.262 x (1/250)^2 x (1/2) = 1.81 x 10^-5 < 1/45000 = 2.2222... x 10^-5. PROVED arithmetic.
 
 GUIDE sizes at leading order (u = 0.19487): nu^2 is about 192 u^4 (2u)^2 = 0.042 (winding loops have mean zero by the centre symmetry), so nu is about 0.21; tr(D~) is about 240 u^4 = 0.35; ||D~|| is about u^4 = 1/693. So the three bounds have room of 1.2, 1.4 and 2.8 at leading order. The first two are tight; a certificate would use (v) with enclosures, not these round numbers.
 
@@ -253,7 +258,7 @@ This is a Poincare-type inequality for the three-dimensional measure against a H
 I have no proof and no counterexample. Its first test is the toy run of Section 7.
 
 
-## 6. First component, part one: a run that tried to refute Theorems SO and DR (written 14:56Z, date -u)
+## 6. First component, part one: a run that tried to refute Theorems SO and DR (written 14:55Z, date -u)
 
 GUIDE only. A run can refute, not prove. The proofs of Section 5 do not use it.
 
@@ -261,9 +266,9 @@ Model. Z_2 lattice gauge theory in 2 + 1 dimensions with one coupling beta. Spat
 
 Pass and fail were written first (in the script header): fail if any of (a), (b), (c) for a = 1, 2, 3, 4, (d) for every index, or D~ >= 0 is violated beyond a relative 10^-9. Run under the numeric lock (holder k3tool-fable-1942, acquired 14:55:14Z) at 68 percent free memory, one core, peak 241 MB, a few seconds.
 
-Result: no violation at any of nine couplings (the three-dimensional Z_2 transition is near 0.76). Columns: nu, c = 1 + nu + nu^2, the true ratio r_1 = lambda_1/lambda_0, the bound c ||D~||, the true S(3), the bound c^3 tr(D~^3).
+Result: no violation at any of nine couplings (the three-dimensional Z_2 transition is near 0.76). Columns: nu, c = 1 + nu + nu^2, the true ratio r_1 = lambda_1/lambda_0, the bound c norm(D~), the true S(3), the bound c^3 tr(D~^3).
 
-| beta | nu | c | r_1 | c ||D~|| | S(3) | c^3 tr(D~^3) | verdict |
+| beta | nu | c | r_1 | c norm(D~) | S(3) | c^3 tr(D~^3) | verdict |
 |---|---|---|---|---|---|---|---|
 | 0.10 | 0.0030 | 1.0030 | 9.927e-04 | 9.957e-04 | 5.8420e-09 | 5.8945e-09 | PASS |
 | 0.20 | 0.0231 | 1.0236 | 7.912e-03 | 8.103e-03 | 2.8374e-06 | 3.0483e-06 | PASS |

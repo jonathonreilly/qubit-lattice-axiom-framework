@@ -1,0 +1,92 @@
+{
+  "rung3a_twin_theorem_tr_and_seed": {
+    "clebsch_gordan_character_positivity_checked": {
+      "1": {
+        "c_0": "1/2",
+        "c_half": "1/4",
+        "sum_at_I": "1"
+      },
+      "2": {
+        "c_0": "5/16",
+        "c_half": "1/4",
+        "sum_at_I": "1"
+      },
+      "3": {
+        "c_0": "7/32",
+        "c_half": "7/32",
+        "sum_at_I": "1"
+      },
+      "4": {
+        "c_0": "21/128",
+        "c_half": "3/16",
+        "sum_at_I": "1"
+      },
+      "8": {
+        "c_0": "2431/32768",
+        "c_half": "221/2048",
+        "sum_at_I": "1"
+      }
+    },
+    "universal_seed_time_a0": 131072,
+    "phi2_ub_lt_1e_minus_25": true,
+    "strict_seed_ub_up_to_m_2pow20_lt_1_div_5041": true,
+    "unbounded_even_b_ge_2pow18_bernoulli_induction_ok": true,
+    "j0_twin_lt_jt_483": true
+  },
+  "rung3b_toron_spin_wave_divergence": {
+    "N3_torus_ranks": {
+      "rank_d0": 80,
+      "rank_d1": 240,
+      "dim_H1": 4
+    },
+    "positive_quadratic_modes_3_times_N4_minus_1": 240,
+    "octave_spin_wave_exceeds_cub_seed": true
+  },
+  "rung4_combes_thomas_and_witten_bypass": {
+    "hadamard_bloch_16x64_spd_certified": {
+      "alpha_3_div_20": {
+        "alpha0": "3/20",
+        "lambda_min_certified_ge": "1/50",
+        "min_ldlt_shifted_pivot_float": 0.237797
+      },
+      "alpha_1_div_2": {
+        "alpha0": "1/2",
+        "lambda_min_certified_ge": "1/16",
+        "min_ldlt_shifted_pivot_float": 0.610495,
+        "green_self_float": 0.356224,
+        "green_antipodal_abs_float": 0.006681
+      },
+      "alpha_1": {
+        "alpha0": "1",
+        "lambda_min_certified_ge": "1/10",
+        "min_ldlt_shifted_pivot_float": 1.05141
+      }
+    },
+    "cell_averaged_16x64_spd_certified": {
+      "cell_avg_alpha_3_div_20": {
+        "alpha0": "3/20",
+        "lambda_min_certified_ge": "1/500",
+        "min_ldlt_shifted_pivot_float": 0.021381
+      },
+      "cell_avg_alpha_1": {
+        "alpha0": "1",
+        "lambda_min_certified_ge": "1/100",
+        "min_ldlt_shifted_pivot_float": 0.163986
+      }
+    },
+    "volume_uniform_combes_thomas_coarse_rates": {
+      "alpha_3_div_20": {
+        "m_off_exact": "257/20",
+        "theta_coarse_lb": "49335/67634176",
+        "theta_coarse_lb_float": 0.00072944
+      },
+      "alpha_1_div_2": {
+        "m_off_exact": "25/2",
+        "theta_coarse_lb": "1599/640000",
+        "theta_coarse_lb_float": 0.00249844
+      }
+    },
+    "witten_laplacian_twin_spinodal_negative_for_qJ_ge_19": true
+  },
+  "all_rung3_rung4_checks_passed": true
+}

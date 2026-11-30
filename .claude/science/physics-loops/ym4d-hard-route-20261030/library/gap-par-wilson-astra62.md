@@ -1,0 +1,19 @@
+# Repo search
+
+Row 1973, research text on `cb92ebdd6`. The target-specific prior file is absent. The lead's 8 November search covered main and PRs 10114, 10133, 10134 and 10141. It lists a transfer-kernel result on a simple Wilson loop. Rows 1955 and 1969 are closer. Row 1955 names the rectangle estimate. Row 1969 reduces the feasibility question to the bare Wilson law and records a bound with power twice the shorter side.
+
+**CITED.** On PR 10114, `MASS_GAP_LOCAL_BLOCK_ASTRA.md` 106–149 bounds a centered loop correlation from below. `TQ55.md` 231–238 identifies the temporal chord and the periodic seam. A search for the rectangle exponential estimate on main and the four named PR refs, also on PR 10144, gave no direct hit outside the lane. The registry has no competing entry for P-AR. In FINISH, the library and the Lean tree the direct sources are [row 1955, §6.2](gap-gdt-fable.md), [row 1962, §3.1](gap-return-fable.md) and [row 1969, (4)](gap-conj-astra62.md). The first-moment estimate uses Constantin Bachas's reflection method. The finite-period argument is in [row 1171, (4)](gap-solve14-astra62.md). The normalized single-plaquette comparison is [row 1963, (5)](gap-return-astra62.md), checked in [row 1966](gap-return-astra62-check-opus.md). The [November 30 band notes](gap-band-ledger-opus.md) and the [SU(2) ladder](ladders/SU2.md) identify the separate additive-return problem.
+
+**CITED.** Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, give the Wilson normalization at outline lines 238–266, the one-bond weights at 2197–2231 and the gauge projection at 2315–2335. Their CA-I Theorem 4.18 at 54985–55003 assumes Tadeusz Bałaban's stage theorem for preparatory integrations. These are the index entries for the measure and transfer used in the earlier rows. The rectangle estimate concerns the original periodic measure. [Outline](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex) · [CA-I](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/theorem_0_complete_account_raw_I.tex#L54985)
+
+## Question and plan
+
+For a rectangle of area $A=RT$, let $q(g)=1-\tfrac12\operatorname{Tr}g$. The target is $\mathbb E\exp(syq(U_C)/A)\le(1-s)^{-2}$ for $0\le s<1$. The open cases have $R,T\ge2$ and $A<y$. First check which loop observables the finite-volume transfer argument can carry. Test the dependence on the path length before taking a Gaussian integral. A bound for each fixed source must survive the spatial action and the periodic seam.
+
+## Rectangles of area at least half the coupling
+
+**PROVED.** Let $b=y/A$. On the untwisted even tori of row 1969 with $N>y$, the requested power holds for $b\le2$. The new range here is $1<b\le2$.
+
+For $A\ge y$ use $0\le q\le2$ and $s\le-\log(1-s)$. Otherwise both sides are shorter than $N$. Write $w_{R,T}=\mathbb E[1-q(U_C)]$. The finite-torus transfer formula of row 1171 represents $w_{R,T}$ as the $T$-th moment of a nonnegative eigenvalue ratio under a probability law whose first moment is $w_{R,1}$. The path transporter is an isometry, so the spectral weights sum to one. Jensen and a rotation of the axes give $w_{R,T}\ge w_{1,1}^{A}$. The one-step ratio is nonnegative. Differentiating the one-face instance of row 1963, (5), at zero gives $y(1-w_{1,1})\le3/2$. Hence $b\mathbb E q(U_C)\le3/2$ by $1-u^A\le A(1-u)$ for $0\le u\le1$.
+
+For $m\ge1$, $q^m\le2^{m-1}q$. The coefficient of $s^m$ in the desired left side is at most $(3/2)(2b)^{m-1}/m!$. For $b\le2$, the first three such bounds are $3/2,3,4$. Each is at most $m+1$. From $m=3$ onward the ratio to the preceding bound in going from $m$ to $m+1$ is $4/(m+1)\le1$ at $b=2$. This proves the coefficient comparison with $(1-s)^{-2}$ at every order. The argument is by hand.

@@ -39,6 +39,13 @@ Status log (times from date -u):
 - 15:38Z to 16:06Z (date -u at both ends) Step 1: read the row, the rules, the purity crux card, `ym4d-term/GapChain/CubicSeed.lean`
   L134-L225, row 1944's file in full, the band ledger and the SU2 ladder in full, Theorem TWIN's statement and
   section 4 of `library/gap-middle-fable.md`, the rows 1924, 1927, 1940, 1941, 1942. Sections 1 to 3 written.
+- 16:06Z to 16:12Z Steps 2 and 3: sections 4 to 7 written (class T, Theorem ANISO, Proposition R, Proposition
+  UNIQ, the table); corrections to sections 2, 4, 5, 6 applied in place (the entry in the Lean normalisation
+  Phi_q = q^4 d_q; the wording of Proposition TWIST-VOID; the search note of section 5).
+- 16:13Z Step 4: summary and RESULT line written; sanity run of the quaternion algebra (section 7a).
+- 16:14Z to 16:15Z: found the fixed-size Z_2 argument on file (`library/gap-seed-check.md` L190-L196, row 735
+  Lemma Z2-b) and (F-LIN) (`library/gap-sepinput-max.md` L51); credited both in sections 6 and 7.1; full
+  re-read of sections 2 to 7. Finished.
 
 ## 1. Repo search (before deriving)
 
@@ -47,7 +54,7 @@ Keyword counts (files in `library/`, lines in `FINISH.md`), run from the target 
 | Words | library files | FINISH lines | Reading |
 |---|---|---|---|
 | icosahedral / finite subgroup / Q_8 | 38 / 63 / 177 | 29 / 11 / 105 | finite-subgroup tests are on file (rows near 780-880: binding tests "must fail for U(1) and for the binary icosahedral group"; Lemma 2 (G12): its Haar tensors equal those of SU(2) up to degree 11) |
-| Z_2 gauge | 56 | 12 | on file as a control: Proposition Z2 (row 813 text): Z_2 gauge theory at large beta has the neutral seeds |
+| Z_2 gauge | 56 | 12 | on file as a control: Proposition Z2 of row 735 (`library/gap-form-exercise.md` 8.1, argued): the twisted-sum seeds hold for Z_2 at large beta; the periodic seed fails at fixed size (`library/gap-seed-check.md` L190-L196) |
 | Villain / Guth / Ginibre | 266 / 103 / 85 | 47 / 67 / 21 | the U(1) literature is on file (`library/prior/gap-lit-u1.md`, `library/gap-u1-audit-opus.md`) |
 | selective fact | 23 | 7 | earlier rows with the same aim: `gap-mech-selective-fact-{fable,astra62,neon}.md`, `gap-invent-selective-max.md`, `gap-selective-5d-*.md` |
 | 600-cell / spherical design / trajectory twin | 0 | 0 | not on file under these words |
@@ -128,8 +135,8 @@ of dimension 6, non-abelian.
 (iii) (Wilson U(1), any d >= 2: links carry w_l in S^1 in C, x_p = Re(w_1 w_2 conj(w_3) conj(w_4)).) Phi is
 a symmetry if and only if either phi_l(w) = c_l w for all l, or phi_l(w) = c_l conj(w) for all l, with
 c : links -> S^1 and c_1 c_2 conj(c_3) conj(c_4) = 1 on every plaquette. Modulo gauge transformations the
-group is H^1(Lambda; U(1)) x Z_2 = U(1)^d x Z_2: a continuous abelian group (the Polyakov phases) and charge
-conjugation.
+group is H^1(Lambda; U(1)) = U(1)^d (the Polyakov phases, a continuous abelian group) extended by charge
+conjugation, which inverts the phases. It is written U(1)^d x Z_2 below.
 
 Proof of (i).
 
@@ -336,8 +343,16 @@ U(1)^d x Z_2, Z_2^d. So Z_2 gauge theory has (KER) on S^0, (FIN) and the gauge s
 For every N >= 3 the thermal sum of the layer (2N)^3 at time N satisfies 1 + s_N >= 8 (1 - eps) with
 eps <= 1/50, and d_q(N; beta) >= (1/16) log(784/100) > 1/8 for every q >= 2. So
 Phi_q(N) = q^4 d_q(N) > q^4/8 > (q-1)/81: the inequality of (CUB-SEED) fails at every size N >= 3 and every
-q >= 2. (The neutral sector is not treated here. Row 813's text records Proposition Z2 there: the neutral
-seeds hold at large beta. So this is a twin of the cubic entry only.)
+q >= 2. (The twisted sums are not treated here. Row 735, `library/gap-form-exercise.md` 8.1, Proposition Z2,
+argued there: the seeds built from the sums over twists hold for Z_2 at large beta. So this is a twin of the
+periodic, cubic entry only.)
+
+On file and new. The fixed-size version is on file: the checker of row 698 (`library/gap-seed-check.md`
+L190-L196) shows s -> 7 as beta -> infinity at fixed n (beta of order n^2), with the sector step (1) and the
+slice argument of (3) below; Lemma Z2-b of row 735 is the same slice argument. That text ends: "The
+fixed-beta, all-n version needs a Peierls bound with entropy control (deconfined phase); I have no short
+proof." Steps (2) to (4) below are that bound. New here: the statement at one fixed beta >= 4 for all sizes,
+and its form in the coordinate of Theorem CUB.
 
 Proof. Setting (the Z_2 form of the transfer operator of `lean/gapchain/GapChain/Transfer.lean`; standard,
 not rebuilt here): T >= 0 on the functions of the spatial links of the layer, Tr T^t = Z(t; layer);
@@ -373,7 +388,7 @@ route this reading is not needed. This is the statement "must read the absence o
 1832 (Proposition Z2 there), now with a proof in the cubic coordinate.
 
 Arithmetic used in Proposition R (by hand, exact): e^2 > 7.389, so e^8 > 7.389^4 > 2980 and 400 e^(-8) < 1/7;
-48 x (7/6) = 56; 7^9 = 40353607 > 8000 x 56 x 81 = 36288000; 7.84 > 7.389 < e^2 gives log(7.84) > 2 and
+48 x (7/6) = 56; 7^9 = 40353607 > 8000 x 56 x 81 = 36288000; e^2 < 7.39 < 7.84 gives log(7.84) > 2 and
 (1/16) log(7.84) > 1/8; 8 (1 - 1/50) = 7.84.
 
 ## 7. What the twins leave: the kernel and the gauge symmetry together are the Wilson model
@@ -398,6 +413,11 @@ G(t) = a t.
 even in u, so alpha = 0. Take w' orthogonal to w, and v orthogonal to both (R^4 has room). For
 u = s w + (1 - s^2)^(1/2) v: E(s) - E(0) = gamma for all s in [-1, 1]; s = 0 gives gamma = 0. So E is
 constant and F(t) = (a/2) t + E(0). QED
+
+On file: the direct statement, "the Wilson action is linear in each link as a vector of R^4" and the mixed
+action K7 is not, is (F-LIN) of `library/gap-sepinput-max.md` L51, L202 (rows 859, 708). The converse above
+is what this section adds (grep "affine in each link", "linear in each link", "multi-affine",
+"characterises the Wilson" in `library/`: no statement of the converse).
 
 Reading. Among gauge-invariant one-plaquette SU(2) actions, the von Mises-Fisher kernel holds for the
 Wilson actions (with plaquette-dependent couplings) and for no other. So:
@@ -454,3 +474,155 @@ uniform STEP-1 (the response to the box size or a boundary field; rows 1818-1884
 repaired TERM (rows 1888, 1930), and (W-par-LF) with (CORE) (rows 1751, 1924, 1942). Each is open at its
 first lemma. I found no fourth one, and sections 4 and 7.1 give two reasons why a search by symmetry or by
 kernel cannot produce one.
+
+## 7a. Sanity run (GUIDE only; no proof step uses it)
+
+Run on the Mac mini under the numeric lock (holder `gap-select-fable`), memory free 69 percent, one thread,
+under one second, plain Python floats, 2000 random samples of unit quaternions. Rerun with
+`python3 -I sanity.py`.
+
+```python
+import random, math
+random.seed(7)
+def qmul(a,b):
+    a0,a1,a2,a3=a; b0,b1,b2,b3=b
+    return (a0*b0-a1*b1-a2*b2-a3*b3, a0*b1+a1*b0+a2*b3-a3*b2, a0*b2-a1*b3+a2*b0+a3*b1, a0*b3+a1*b2-a2*b1+a3*b0)
+def conj(a): return (a[0],-a[1],-a[2],-a[3])
+def rnd():
+    v=[random.gauss(0,1) for _ in range(4)]; n=math.sqrt(sum(x*x for x in v)); return tuple(x/n for x in v)
+def prod(*qs):
+    r=(1.0,0,0,0)
+    for q in qs: r=qmul(r,q)
+    return r
+Re=lambda q:q[0]
+ONE=(1.0,0,0,0)
+worst=[0.0]*6
+for trial in range(2000):
+    a=[rnd() for _ in range(4)]; b=[rnd() for _ in range(4)]; u=[rnd() for _ in range(4)]
+    # C1: type I cyclic form (step 5)
+    lhs=Re(prod(a[0],u[0],b[0], a[1],u[1],b[1], conj(prod(a[2],u[2],b[2])), conj(prod(a[3],u[3],b[3]))))
+    c1=qmul(conj(a[3]),a[0]); c2=qmul(b[0],a[1]); c3=qmul(b[1],conj(b[2])); c4=qmul(conj(a[2]),conj(b[3]))
+    rhs=Re(prod(c1,u[0],c2,u[1],c3,conj(u[2]),c4,conj(u[3])))
+    worst[0]=max(worst[0],abs(lhs-rhs))
+    # C2: type II cyclic form (step 4)
+    t2=lambda i: prod(a[i],conj(u[i]),b[i])
+    lhs=Re(prod(t2(0),t2(1),conj(t2(2)),conj(t2(3))))
+    d1=qmul(conj(a[0]),a[3]); d2=qmul(b[3],a[2]); d3=qmul(b[2],conj(b[1])); d4=qmul(conj(a[1]),conj(b[0]))
+    rhs=Re(prod(d1,conj(u[3]),d2,conj(u[2]),d3,u[1],d4,u[0]))
+    worst[1]=max(worst[1],abs(lhs-rhs))
+    # C3: (g,z) with closed z preserves the plaquette (converse of LS (i)); z1 z2 z3 z4 = 1
+    g=[rnd() for _ in range(4)]  # corners x, x+mu, x+mu+nu, x+nu
+    z=[random.choice([1,-1]) for _ in range(3)]; z.append(z[0]*z[1]*z[2])
+    sc=lambda s,q: tuple(s*x for x in q)
+    v1=sc(z[0],prod(g[0],u[0],conj(g[1]))); v2=sc(z[1],prod(g[1],u[1],conj(g[2])))
+    v3=sc(z[2],prod(g[3],u[2],conj(g[2]))); v4=sc(z[3],prod(g[0],u[3],conj(g[3])))
+    worst[2]=max(worst[2],abs(Re(prod(v1,v2,conj(v3),conj(v4)))-Re(prod(u[0],u[1],conj(u[2]),conj(u[3])))))
+    # C4: a non-central corner factor changes the plaquette for some u (step 5), all-conjugate map is not a symmetry (step 4)
+    worst[3]=max(worst[3],abs(Re(prod(conj(u[0]),conj(u[1]),u[2],u[3]))-Re(prod(u[0],u[1],conj(u[2]),conj(u[3])))))
+    # C5: staple form x_p = u . w
+    w=prod(u[3],u[2],conj(u[1]))
+    worst[4]=max(worst[4],abs(Re(prod(u[0],u[1],conj(u[2]),conj(u[3])))-sum(x*y for x,y in zip(u[0],w))))
+print("C1 type-I cyclic form, max abs diff      :",worst[0])
+print("C2 type-II cyclic form, max abs diff     :",worst[1])
+print("C3 (g,z) closed is a symmetry, max diff  :",worst[2])
+print("C4 all-conjugate map, max change (must be > 0):",worst[3])
+print("C5 x_p = u . staple, max abs diff        :",worst[4])
+# C6: ANISO (b): O(4) solutions of B^T D B' = D with B' orthogonal are diagonal signs: test that a rotation fails
+D=[4.0,3.0,2.0,1.0]
+th=0.3; B=[[math.cos(th),-math.sin(th),0,0],[math.sin(th),math.cos(th),0,0],[0,0,1,0],[0,0,0,1]]
+Bp=[[B[i][j]*D[j]/D[i] for j in range(4)] for i in range(4)]   # B' = D^-1 B D
+dev=max(abs(sum(Bp[k][i]*Bp[k][j] for k in range(4))-(1.0 if i==j else 0.0)) for i in range(4) for j in range(4))
+print("C6 D^-1 B D not orthogonal for a rotation B, deviation (must be > 0):",dev)
+# arithmetic of Proposition R
+print("400 e^-8 =",400*math.exp(-8),"< 1/7 =",1/7, "| 56*81/7^9 =",56*81/7**9,"< 1/8000 =",1/8000,"| log(7.84)/16 =",math.log(7.84)/16)
+```
+
+Output: C1 (the cyclic form of step 5 of Theorem LS) and C2 (the cyclic form of step 4, with d_1, ..., d_4
+as printed there) agree with the direct products to 8e-16; C3 (a pair (g, z) with closed z preserves the
+plaquette) to 9e-16; C4 (the all-conjugate map changes the plaquette) maximal change 1.87; C5 (x_p = u . w
+with the staple w = u_4 u_3 conj(u_2)) to 5e-16; C6 (for D = diag(4, 3, 2, 1) and a rotation B by 0.3 in the
+first two coordinates, D^(-1) B D is not orthogonal) deviation 0.165; 400 e^(-8) = 0.1342 < 1/7;
+56 x 81 / 7^9 = 1.124e-4 < 1/8000; log(7.84)/16 = 0.1287. No claim failed. The run checks the bookkeeping of
+the algebra; it proves nothing.
+
+## 8. Summary
+
+Verdict on the target of row 1947: NOT SOLVED. No property is proved to imply (PUR-io) or (CUB-SEED). No
+endpoint of the band moved. What this row adds is a proved map of where such a property cannot be, and two
+more models for the twin test.
+
+Proved here (author only; no other model has read this file):
+
+1. Theorem LS (section 3). Every link-wise symmetry of the SU(2) Wilson action, with no regularity assumed,
+   is a gauge transformation times a closed sign field. Modulo local symmetries the group is Z_2^d. For the
+   O(4) spin model it is O(4), for Wilson U(1) it is U(1)^d x Z_2. So (FIN), a finite symmetry group modulo
+   local symmetries, holds for the target and fails for the two massless twins. The group is read in two
+   lines of the proof (i j = -j i; a corner factor that commutes with S^3 is a sign).
+2. Proposition TWIST-VOID (section 4; 't Hooft's classification of twisted tori CITED). The response of the
+   target to any continuous family of symmetry twists is identically zero. The selective step of the proofs
+   of the gap in the two-dimensional O(3) and O(4) models (a twist inequality with a commutator, as read by
+   rows 1007 and 1009) lies in this class. So it has no gauge analogue built from link-wise maps. This is
+   the answer "no property in a stated class can serve" for class T.
+3. Theorem ANISO (section 5; given the infrared bound of Frohlich, Simon and Spencer in its general form,
+   CITED). The three-dimensional four-component model with couplings a_1 > a_2 > a_3 > a_4 > 0 has the
+   von Mises-Fisher kernel, identity (9), slope bound (8) and a FINITE symmetry group Z_2^4, and its cubic
+   defect is at least (1/8) log(466/441) at every size for beta a_4 >= 13. So "kernel and no continuous
+   symmetry" cannot serve either: the property has to read the local (gauge) symmetry.
+4. Proposition R (section 6; given the Z_2 transfer setting, standard, not rebuilt). Four-dimensional Z_2
+   gauge theory at beta >= 4 has thermal sum at least 6.84 on every layer (2N)^3 at time N and
+   Phi_q(N) > q^4/8. The fixed-size version was on file (check of row 698); the version uniform in the size
+   is new. It is a twin of the cubic entry only. On the cubic route the property must also read
+   that SU(2) is connected.
+5. Proposition UNIQ (7.1). A gauge-invariant one-plaquette SU(2) action with the von Mises-Fisher kernel is
+   a Wilson action. So the weight twin and the kernel twins have no common refinement: a model with the
+   group, the dimension, the gauge structure and the kernel is the target itself. The twin test can reject
+   proofs. It cannot narrow the property further.
+6. Lemma AUTO (7.2) and the scope of T1 (7.3, ARGUED): T1 is a twin at one coupling; it tests arguments
+   that cross order-one couplings uniformly, not the consumer's hypothesis.
+
+Corrections to the premise of the row (for the lead):
+
+- "Three proved twins": T3 is not a proved twin on the torus. The on-file audit
+  (`library/gap-u1-audit-opus.md`) holds it "proved given (BRIDGE)", and the literature statement is for
+  Villain with the cosine case incomplete in print (`library/prior/gap-lit-u1.md`). This row did not close
+  (BRIDGE). The statements above use only the symmetry group of U(1), which is proved.
+- "One fact at order-one coupling": by 7.3 a fact about the Wilson law at order-one bare coupling is not an
+  input of either entry without a carrier.
+- "The single most constrained open item": by 7.1 the constraints from the twins are complete at the level
+  of kernel and gauge symmetry. What they constrain from here on is the proof, not the statement.
+
+Failed or not attempted:
+
+- No property with an implication to an entry. Every candidate I derived before searching was on file (the
+  uniform-flux Jensen bound for U(1) and the multiplier obstruction for SU(2): row 1533; the finite-subgroup
+  tests: rows near 780-880; the O(n) twist precedent: rows 1007, 1009).
+- (BRIDGE) for U(1) on the torus: not attempted beyond a first look. The electric-flux route needs an upper
+  bound on the twist ratio of U(1), which is the Frohlich-Spencer theorem itself; the Jensen bound goes the
+  other way (row 1533).
+- A proved failing member of the family that 7.1 leaves (Wilson with plaquette-dependent finite couplings,
+  longer loops, or d = 5): none found.
+- The converse of Theorem LS for the TWIN weight (remark 2 of section 3): not proved, not needed.
+
+Checks owed (in the order in which an error would cost most): step 4 and step 5 of Theorem LS (the
+quaternion algebra); step 2 (the character argument needs all N_i >= 3); Theorem ANISO (c), step 5 (the
+infrared bound for a general single-site measure is cited from memory of Frohlich, Simon and Spencer 1976,
+not re-read); Proposition R, steps (1) to (4), and the Z_2 transfer setting; Proposition UNIQ, step (2).
+No Lean file was written: no proof step here is a computation beyond the hand arithmetic recorded after
+section 6. One sub-second sanity run (section 7a, GUIDE only) under the numeric lock, memory free 69 percent.
+No subagents.
+
+Suggested use (my judgement, ARGUED): add ANISO to the twin tests of any argument built on the kernel, and
+Z_2 to the twin tests of any argument for the cubic entry. Do not queue a row that asks for a property by
+symmetry, by twist response or by kernel: sections 4, 5 and 7.1 close those. The open first lemmas are the
+ones named in 7.5.
+
+Credits. Theorem SPIN, identity (9S) and the proof scheme reused in sections 5 and 6: row 1944. Identity (9)
+and slope bound (8): row 1941 (Codex lane `gap-crux-solve-astra62`). Theorem TWIN and Lemma ANIMAL:
+`library/gap-middle-fable.md`; the statement of TWIN is van Enter and Shlosman's. Proposition J and Lemma
+K4: rows 1179, 1133. Proposition TW and the tool table: row 1533. The sector step and the slice argument of Proposition R: the checker of row 698 (`library/gap-seed-check.md`) and Lemma Z2-b of row 735. The reading of the O(3) and O(4)
+preprints (OpenAI): rows 1007, 1009. The frozen-phase test: row 1832. The infrared bound: Frohlich, Simon
+and Spencer (1976). The U(1) results: Guth (1980); Frohlich and Spencer (1982). Twisted tori: 't Hooft
+(1979). The two consumer entries, the Lean release and the calibrated couplings: Ethan Sussman and Levent
+Alpoge, with Claude and Codex, building on Balaban's papers; Theorem CUB: row 1930.
+
+RESULT: NOT SOLVED: no property is proved to imply (PUR-io) or (CUB-SEED), and no band endpoint moved. PROVED (author only): Theorem LS (every link-wise symmetry of SU(2) Wilson is gauge times a closed sign field, so the symmetry group modulo local symmetries is Z_2^d, against O(4) for the spin twin and U(1)^d x Z_2 for Wilson U(1)); Proposition TWIST-VOID (the response of the target to every continuous symmetry twist is zero, so the selective step of the two-dimensional O(3)/O(4) gap proofs has no link-wise gauge analogue: no property in class T can serve); Theorem ANISO (a 3D four-component model with the von Mises-Fisher kernel, identity (9), slope (8) and a finite symmetry group Z_2^4 has cubic defect >= (1/8) log(466/441) at every size for beta a_4 >= 13, given the cited infrared bound: kernel plus finite symmetry cannot serve); Proposition R (4D Z_2 gauge theory at beta >= 4 fails the inequality of (CUB-SEED) at every size, a twin of the cubic entry only, given the standard Z_2 transfer setting); Proposition UNIQ (a gauge-invariant one-plaquette SU(2) action with the von Mises-Fisher kernel is a Wilson action, so the weight twin and the kernel twins have no common refinement and the twin test can only reject proofs from here on). NOTED: the U(1) twin is proved on the torus only given (BRIDGE) of the on-file audit; TWIN is a twin at one coupling only. STAYS OPEN: the crux; (BRIDGE); a proved failing Wilson-type member with finite plaquette couplings, longer loops or d = 5; the first lemmas of uniform STEP-1, (VIR-band) with TERM, and (W-par-LF) with (CORE).

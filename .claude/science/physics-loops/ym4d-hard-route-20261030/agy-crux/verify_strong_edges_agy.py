@@ -428,8 +428,13 @@ def certify_finite_square_exact(
     outer_rungs_leaf = [((t, 0, 0, 0), 1) for t in range(N)]
 
     child_data = {}
+    child_W_links = {}
     for w in range(1, N):
         res_w = {}
+        w_links_used = set()
+        if w > 1:
+            for (c0, c1, c2, c3), d0 in child_W_links[w - 1]:
+                w_links_used.add(((c0, c1 + 1, c2, c3), d0))
         has_deeper = w > 1
         deeper = child_data[w - 1] if has_deeper else None
         deeper_links = (
@@ -459,6 +464,10 @@ def certify_finite_square_exact(
                 set(parent_spokes) | deeper_links,
                 corner_only=carbon5_mode,
             )
+            for u_p, v_p in p_map.items():
+                sh_p = [pl for pl in all_plaqs_of(u_p) if v_p in pl]
+                assert len(sh_p) == 1
+                w_links_used |= set(sh_p[0] - {u_p, v_p})
             term_vec = [vP if l[1] in (0, 1) else Fr(1) for l in free_vars]
             extra_adj = {}
             if has_deeper:
@@ -490,6 +499,7 @@ def certify_finite_square_exact(
                         rmap[s] = val
                 res_w[a] = (rmap, tot_c)
         child_data[w] = res_w
+        child_W_links[w] = w_links_used
 
     def swap01(l):
         (c0, c1, c2, c3), d = l
@@ -502,6 +512,20 @@ def certify_finite_square_exact(
     root_cache = {}
 
     def get_certified_root(r0: int, pin_c, e_m):
+        w_minus, w_plus = r0, N - 1 - r0
+        # Explicitly verify that the exterior event link e_m is strictly disjoint from ALL
+        # shifted/reflected W_links used inside every nested child block:
+        if w_plus > 0:
+            for l_cw in child_W_links[w_plus]:
+                assert e_m != shift_row(l_cw, r0 + 1), f"e_m {e_m} collided with w_plus W_link!"
+        if w_minus > 0:
+            for (c0, c1, c2, c3), d0 in child_W_links[w_minus]:
+                l_ref = (
+                    ((c0, r0 - 2 - c1, c2, c3), 1)
+                    if d0 == 1
+                    else ((c0, r0 - 1 - c1, c2, c3), d0)
+                )
+                assert e_m != l_ref, f"e_m {e_m} collided with w_minus W_link!"
         sp_r0 = row_spokes(r0)
         rungs_minus = [((t, -1, 0, 0), 1) for t in range(N)] if r0 == 0 else []
         rungs_plus = [((t, N - 1, 0, 0), 1) for t in range(N)] if r0 == N - 1 else []
@@ -694,11 +718,13 @@ def certify_bulk_exact(
     cm_abs = (e2_abs + 1) / 2
     dr_abs = (e2_abs - 1) / 2
     a11_abs = Fr(1, 4) * cm_abs + (dr_abs + dr_abs * dr_abs) * sqrt_up_fn(Fr(1, 12))
-    cs_abs = round_up(bp * a11_abs, 10**12)
-    cc_abs = round_up(bp * cs_abs * Fr(1, 4), 10**12)
+    cs_abs = round_up(bp * a11_abs + Fr(1, 10**11), 10**12)
+    cc_abs = round_up(bp * bp * a11_abs * Fr(1, 4) + Fr(1, 10**11), 10**12)
     cs_cc_abs = cs_abs + cc_abs
     assert cs_max <= (beta / bp) * cs_abs
-    assert cc_max <= (beta / bp) * cc_abs
+    # Crucial for 2-link paired rungs (`|Delta t| = 2` cross-rung jumps): verify `cc_max` carries
+    # TWO powers `(beta / bp)^2` so `max(|Delta t|, |Delta r|) <= K_beta` holds on every walk step!
+    assert cc_max <= ((beta / bp) ** 2) * cc_abs
     assert c_sum <= (beta / bp) * cs_cc_abs
     assert xb <= (beta / bp) * xp
 
@@ -1138,6 +1164,8 @@ def certify_bulk_exact(
         "K_near": K_near,
         "S_scale": S_scale,
         "N_min_exponent": N_exp,
+        "step_half": step_half,
+        "n_halvings": n_halvings,
         "H_float": float(H_ex),
         "B_float": float(B_ex),
         "v_float": float(v_ex),
@@ -1172,8 +1200,10 @@ def emit_lean_bulk_certificate(cert: dict, out_lean: Path) -> None:
     """
     Emits a self-contained, zero-axiom Lean 4.36.0 integer certificate (`import Init`,
     `by decide +kernel`, no `omit`, no `sorry`, no `native_decide`) verifying ALL short-cycle
-    Kronecker-packed integer profile recurrences (`h0..h3`, `hs`, `rung`, `z0..z3`) AND
-    `q_upper < 1` for `beta = 1013/2000 = 0.5065`, and dual-simulates every Lean check in Python!
+    Kronecker-packed integer profile recurrences (`h0..h3`, `hs`, `rung`, `z0..z3`),
+    Kronecker digit room (`roomOK`), finite-square tail budget (`FiniteBudget`), AND
+    `q_upper < 1` (`bulk_05065_contraction`) for `beta = 1013/2000 = 0.5065`, and dual-simulates
+    every Lean check in Python!
     """
     p_full = cert["P_full"]
     p_short = 193  # Odd short cycle: 4 * K_near = 180 < 193 < 2049, and (193 - 1)/2 = 96 is even!
@@ -1181,6 +1211,9 @@ def emit_lean_bulk_certificate(cert: dict, out_lean: Path) -> None:
     s2_den = cert["s2_den"]
     beta_fr = Fr(cert["beta"])
     b_num, b_den = beta_fr.numerator, beta_fr.denominator
+    n_exp = cert["N_min_exponent"]
+    step_half = cert["step_half"]
+    n_halvings = cert["n_halvings"]
     eps_fr = Fr(cert["eps_finite"])
     pr = cert["profiles"]
     s2_pairs = cert["s2_table"]
@@ -1196,7 +1229,37 @@ def emit_lean_bulk_certificate(cert: dict, out_lean: Path) -> None:
         return list(nv) + [fv] * mid + list(reversed(nv[1:]))
 
     assert len(expand_short(pr["h0"])) == p_short
-    # Verify room bound < (2^64)^6 / 2:
+
+    def py_dual_s2(za, zb):
+        return max(cs_n * za + cc_n * zb for cs_n, cc_n in s2_pairs)
+
+    # Construct Profile representations w0Prof..w3Prof of W numerators over (4 * b_den * s2_den):
+    k_z = len(pr["z0"][1])
+    w_profs = []
+    for i in range(4):
+        if i == 0:
+            wf = 4 * b_den * py_dual_s2(pr["z0"][0], pr["z1"][0])
+            wn = [
+                0 if t == 0 else 4 * b_den * py_dual_s2(pr["z0"][1][t], pr["z1"][1][t])
+                for t in range(k_z)
+            ]
+        elif i == 1:
+            wf = 4 * b_den * py_dual_s2(pr["z1"][0], pr["z0"][0])
+            wn = [
+                b_num * s2_den * pr["z1"][1][0]
+                if t == 0
+                else 4 * b_den * py_dual_s2(pr["z1"][1][t], pr["z0"][1][t])
+                for t in range(k_z)
+            ]
+        elif i == 2:
+            wf = 4 * b_den * py_dual_s2(pr["z2"][0], pr["z3"][0])
+            wn = [4 * b_den * py_dual_s2(pr["z2"][1][t], pr["z3"][1][t]) for t in range(k_z)]
+        else:
+            wf = 4 * b_den * py_dual_s2(pr["z3"][0], pr["z2"][0])
+            wn = [4 * b_den * py_dual_s2(pr["z3"][1][t], pr["z2"][1][t]) for t in range(k_z)]
+        w_profs.append((wf, wn))
+
+    # Verify room bound < (2^64)^6 / 2 in Python AND mirror in Lean `roomOK`:
     max_prof_val = max(
         max(pf[0], max(pf[1]))
         for pf in (
@@ -1212,22 +1275,31 @@ def emit_lean_bulk_certificate(cert: dict, out_lean: Path) -> None:
             pr["z3"],
         )
     )
+    max_w_val = max(max(pf[0], max(pf[1])) for pf in w_profs)
     radix_val = (2**64) ** 6
-    assert (4 * b_den * s2_den + 1) * (32 * p_full + 64) * (max_prof_val + 1) ** 2 < radix_val // 2
+    assert (4 * b_den * s2_den * s_scale + 1) * (32 * p_full + 64) * (max_prof_val + 1) * (max_w_val + 1) < radix_val // 2
+
+    # Verify FiniteBudget in Python integers:
+    assert step_half * n_halvings + 3 <= p_full
+    assert 2 * ((100 * b_num) ** step_half) < ((51 * b_den) ** step_half)
+    d_layer = p_full + 2
+    side_val = 2**n_exp
+    assert 2 * d_layer + 4 < side_val
+    raw_err_num = 80 * side_val + 11520 * d_layer * (2**n_halvings)
+    raw_err_den = (2**n_halvings) * side_val
+    assert Fr(raw_err_num, raw_err_den) == eps_fr
+    assert eps_fr.numerator < eps_fr.denominator
 
     # Verify exact Lean bulkStrictContraction inequality in Python integers:
     def py_prof_mass(pf):
         xs = expand_short(pf)
         return sum(xs) + (p_full - p_short) * pf[0]
 
-    def py_dual_s2(za, zb):
-        return max(cs_n * za + cc_n * zb for cs_n, cc_n in s2_pairs)
-
     hs_tot = py_prof_mass(pr["hs"])
     b_tot = py_prof_mass(pr["rung"])
-    w1_0 = b_num * s2_den * pr["z1"][1][0]
-    w3_0 = 4 * b_den * py_dual_s2(pr["z3"][1][0], pr["z2"][1][0])
-    w0_1 = 4 * b_den * py_dual_s2(pr["z0"][1][1], pr["z1"][1][1])
+    w1_0 = w_profs[1][1][0]
+    w3_0 = w_profs[3][1][0]
+    w0_1 = w_profs[0][1][1]
     kick_n = w1_0 + w3_0
     kick_p = 4 * w0_1
     w_den = 4 * b_den * s2_den * s_scale
@@ -1253,8 +1325,9 @@ Standalone integer certificate for the `V_4`-covariant 2L-sub-blocked nested Wil
 at `beta = {b_num}/{b_den} = {float(beta_fr):.4f}` (`library/gap-crux-agy.md` Section 2, generated by
 `agy-crux/verify_strong_edges_agy.py`).
 
-Uses the same Kronecker integer packing (`radix = (2^64)^6`) and `decide +kernel` reduction
-as `lean/strongedge/BigBlockEdge.lean` (Lean 4.36.0 compatible: no `omit` parameter name,
+Uses the same Kronecker integer packing (`radix = (2^64)^6`), `roomOK` non-overflow guard,
+`FiniteBudget` open-square tail verification, and `decide +kernel` reduction as
+`lean/strongedge/BigBlockEdge.lean` (Lean 4.36.0 compatible: no `omit` parameter name,
 no `sorry`, no `native_decide`, no external stdlib dependencies, zero axioms).
 -/
 
@@ -1275,6 +1348,9 @@ def indexD {{α : Type}} (fallback : α) : List α → Nat → α
 structure Profile where
   far : Nat
   near : List Nat
+
+def profMax (v : Profile) : Nat :=
+  v.near.foldl max v.far
 
 def lowDigits (xs : List Nat) : Nat :=
   xs.foldr (fun a s => a + radix * s) 0
@@ -1307,6 +1383,7 @@ def eachLE (n : Nat) (skipFirst : Bool) (a b : Nat) : Bool :=
 
 def pFull : Nat := {p_full}
 def pShort : Nat := {p_short}
+def kNear : Nat := {k_z}
 def scale : Nat := {s_scale}
 def s2Den : Nat := {s2_den}
 def betaNum : Nat := {b_num}
@@ -1314,6 +1391,11 @@ def betaDen : Nat := {b_den}
 def csMaxNum : Nat := {cs_max_n}
 def ccMaxNum : Nat := {cc_max_n}
 def cSumNum : Nat := {c_sum_n}
+def stepHalf : Nat := {step_half}
+def nHalvings : Nat := {n_halvings}
+def sideExp : Nat := {n_exp}
+def side : Nat := 2^sideExp
+def layer : Nat := pFull + 2
 def epsNum : Nat := {eps_fr.numerator}
 def epsDen : Nat := {eps_fr.denominator}
 
@@ -1331,6 +1413,10 @@ def z0Prof : Profile := {fmt_prof(pr["z0"])}
 def z1Prof : Profile := {fmt_prof(pr["z1"])}
 def z2Prof : Profile := {fmt_prof(pr["z2"])}
 def z3Prof : Profile := {fmt_prof(pr["z3"])}
+def w0Prof : Profile := {fmt_prof(w_profs[0])}
+def w1Prof : Profile := {fmt_prof(w_profs[1])}
+def w2Prof : Profile := {fmt_prof(w_profs[2])}
+def w3Prof : Profile := {fmt_prof(w_profs[3])}
 
 def dualS2Num (za zb : Nat) : Nat :=
   s2Table.foldl (fun acc pq => max acc (pq.1 * za + pq.2 * zb)) 0
@@ -1340,11 +1426,16 @@ def profAt (v : Profile) (t : Nat) : Nat :=
   else if pShort - t < v.near.length then indexD v.far v.near (pShort - t)
   else v.far
 
-def packFromFn (n : Nat) (f : Nat → Nat) : Nat :=
-  let rec go : Nat → Nat
-    | 0 => 0
-    | k + 1 => f (n - 1 - k) + radix * go k
-  go n
+def roomOK : Bool :=
+  let allP := [h0Prof, h1Prof, h2Prof, h3Prof, hsProf, rungProf, z0Prof, z1Prof, z2Prof, z3Prof]
+  let allW := [w0Prof, w1Prof, w2Prof, w3Prof]
+  let lenOK := allP.all (fun p => p.near.length == kNear) && allW.all (fun p => p.near.length == kNear)
+  let maxP := allP.foldl (fun acc p => max acc (profMax p)) 0
+  let maxW := allW.foldl (fun acc p => max acc (profMax p)) 0
+  lenOK &&
+  Nat.ble (4 * kNear + 12) pShort &&
+  Nat.ble pShort pFull &&
+  Nat.ble ((4 * betaDen * s2Den * scale + 1) * (32 * pFull + 64) * (maxP + 1) * (maxW + 1)) (radix / 2)
 
 def h0Pack : Nat := pack pShort h0Prof
 def h1Pack : Nat := pack pShort h1Prof
@@ -1356,6 +1447,10 @@ def z0Pack : Nat := pack pShort z0Prof
 def z1Pack : Nat := pack pShort z1Prof
 def z2Pack : Nat := pack pShort z2Prof
 def z3Pack : Nat := pack pShort z3Prof
+def w0Pack : Nat := pack pShort w0Prof
+def w1Pack : Nat := pack pShort w1Prof
+def w2Pack : Nat := pack pShort w2Prof
+def w3Pack : Nat := pack pShort w3Prof
 
 def mPack (hP : Nat) : Nat := hP + bPack
 def mFar (hF : Nat) : Nat := hF + rungProf.far
@@ -1426,7 +1521,7 @@ def rungRowOK : Bool :=
       go t
   go (pShort - 1)
 
--- W numerators over (4 * betaDen * s2Den) at each residue 0..pShort-1:
+-- W numerators over (4 * betaDen * s2Den) verified against w0Prof..w3Prof:
 def wNumAt (i t : Nat) : Nat :=
   match i % 4 with
   | 0 => if t == 0 then 0 else 4 * betaDen * dualS2Num (profAt z0Prof t) (profAt z1Prof t)
@@ -1435,25 +1530,34 @@ def wNumAt (i t : Nat) : Nat :=
   | 2 => 4 * betaDen * dualS2Num (profAt z2Prof t) (profAt z3Prof t)
   | _ => 4 * betaDen * dualS2Num (profAt z3Prof t) (profAt z2Prof t)
 
-def w0Pack : Nat := packFromFn pShort (wNumAt 0)
-def w1Pack : Nat := packFromFn pShort (wNumAt 1)
-def w2Pack : Nat := packFromFn pShort (wNumAt 2)
-def w3Pack : Nat := packFromFn pShort (wNumAt 3)
-def w0Far : Nat := wNumAt 0 ((pShort - 1) / 2)
-def w1Far : Nat := wNumAt 1 ((pShort - 1) / 2)
-def w2Far : Nat := wNumAt 2 ((pShort - 1) / 2)
-def w3Far : Nat := wNumAt 3 ((pShort - 1) / 2)
+def wProfsOK : Bool :=
+  let farOK :=
+    (w0Prof.far == 4 * betaDen * dualS2Num z0Prof.far z1Prof.far) &&
+    (w1Prof.far == 4 * betaDen * dualS2Num z1Prof.far z0Prof.far) &&
+    (w2Prof.far == 4 * betaDen * dualS2Num z2Prof.far z3Prof.far) &&
+    (w3Prof.far == 4 * betaDen * dualS2Num z3Prof.far z2Prof.far)
+  let rec nearOK : Nat → Bool
+    | 0 =>
+      (profAt w0Prof 0 == wNumAt 0 0) && (profAt w1Prof 0 == wNumAt 1 0) &&
+      (profAt w2Prof 0 == wNumAt 2 0) && (profAt w3Prof 0 == wNumAt 3 0)
+    | t + 1 =>
+      let u := t + 1
+      (profAt w0Prof u == wNumAt 0 u) && (profAt w1Prof u == wNumAt 1 u) &&
+      (profAt w2Prof u == wNumAt 2 u) && (profAt w3Prof u == wNumAt 3 u) &&
+      nearOK t
+  farOK && nearOK (kNear - 1)
 
 def zRowsOK : Bool :=
   let m0 := mPack h0Pack; let m1 := mPack h1Pack; let m2 := mPack h2Pack; let m3 := mPack h3Pack
   let mf0 := mFar h0Prof.far; let mf1 := mFar h1Prof.far
   let mf2 := mFar h2Prof.far; let mf3 := mFar h3Prof.far
-  let mw0 := convV4 0 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Far w1Far w2Far w3Far
-  let mw1 := convV4 1 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Far w1Far w2Far w3Far
-  let mw2 := convV4 2 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Far w1Far w2Far w3Far
-  let mw3 := convV4 3 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Far w1Far w2Far w3Far
+  let mw0 := convV4 0 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Prof.far w1Prof.far w2Prof.far w3Prof.far
+  let mw1 := convV4 1 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Prof.far w1Prof.far w2Prof.far w3Prof.far
+  let mw2 := convV4 2 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Prof.far w1Prof.far w2Prof.far w3Prof.far
+  let mw3 := convV4 3 m0 m1 m2 m3 w0Pack w1Pack w2Pack w3Pack mf0 mf1 mf2 mf3 w0Prof.far w1Prof.far w2Prof.far w3Prof.far
   let cDen := 4 * betaDen * s2Den * scale
   let baseOnes := cDen * scale * ones pShort
+  wProfsOK &&
   (digit z0Pack 0 == 0) &&
   eachLE pShort true  (baseOnes + scale * (axial pShort w0Pack + w3Pack) + 2 * mw0) (cDen * z0Pack) &&
   eachLE pShort false (baseOnes + scale * (axial pShort w1Pack + w2Pack) + 2 * mw1) (cDen * z1Pack) &&
@@ -1470,30 +1574,50 @@ def kickNNum : Nat := wNumAt 1 0 + wNumAt 3 0
 def kickPNum : Nat := 4 * wNumAt 0 1
 def wCommonDen : Nat := 4 * betaDen * s2Den * scale
 
+structure FiniteBudget : Prop where
+  cutoff : stepHalf * nHalvings + 3 ≤ pFull
+  tail : 2 * (100 * betaNum)^stepHalf < (51 * betaDen)^stepHalf
+  size : 2 * layer + 4 < side
+  errExact : (80 * side + 11520 * layer * (2^nHalvings)) * epsDen = epsNum * ((2^nHalvings) * side)
+  errSmall : epsNum < epsDen
+
+theorem finiteBudget : FiniteBudget where
+  cutoff := by decide +kernel
+  tail := by decide +kernel
+  size := by decide +kernel
+  errExact := by decide +kernel
+  errSmall := by decide +kernel
+
 structure Bulk5065Certificate : Prop where
+  room : roomOK = true
   frontRows : hRowsOK = true
   pairSumRow : hsRowOK = true
   rungRows : rungRowOK = true
   rootRows : zRowsOK = true
   massSubcritical : hsTotal < scale
   weightWindow : kickNNum ≤ kickPNum ∧ kickPNum ≤ 3 * kickNNum
+  finiteBudgetOK : FiniteBudget
   strictContraction :
     (kickNNum * (scale + hsTotal) + 2 * kickPNum * bTotal) * epsDen +
       wCommonDen * (scale - hsTotal) * epsNum <
       wCommonDen * (scale - hsTotal) * epsDen
 
-theorem agy_bulk_5065_cert : Bulk5065Certificate where
+theorem bulk_05065_contraction : Bulk5065Certificate where
+  room := by decide +kernel
   frontRows := by decide +kernel
   pairSumRow := by decide +kernel
   rungRows := by decide +kernel
   rootRows := by decide +kernel
   massSubcritical := by decide +kernel
   weightWindow := by decide +kernel
+  finiteBudgetOK := finiteBudget
   strictContraction := by decide +kernel
+
+theorem agy_bulk_5065_cert : Bulk5065Certificate := bulk_05065_contraction
 
 end StrongEdge.AgyBulk5065
 
-#print axioms StrongEdge.AgyBulk5065.agy_bulk_5065_cert
+#print axioms StrongEdge.AgyBulk5065.bulk_05065_contraction
 """
     out_lean.write_text(lean_src)
 

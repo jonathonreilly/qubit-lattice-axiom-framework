@@ -23,7 +23,7 @@ Labels: PROVED, CITED, ARGUED, GUESSED.
 - Step 2 (15:26Z): twin models, Theorem SPIN. Section 4.
 - Step 3 (15:28Z): structure of the interval, Proposition WINDOW. Section 5.
 - Step 4 (15:30Z): failed attacks, sanity run. Sections 6 to 8.
-- Step 5: re-read against the sources; summary.
+- Step 5 (15:31Z): cited row numbers re-checked against FINISH.md; summary written.
 
 ## 1. Repo search
 
@@ -297,7 +297,7 @@ Remarks.
    (d = 3), a model where it is reported proved (d = 2), and the gauge target (open). The handle
    itself does not carry the answer; the law of the exterior does.
 5. Credit: the 3D O(4) model entered this target through Lemma SLAB (row 1013) and Proposition
-   CA-FAIL (rows 1073, 1331), where it is a conditioned block of the gauge field with pinned
+   CA-FAIL (rows 1072, 1331), where it is a conditioned block of the gauge field with pinned
    slices. Here it is used unconditioned, as a twin of the staple identity. The combination is
    consistent: with the transverse links pinned the six staples of a time-like link are six
    neighbouring O(4) spins (Lemma SLAB), and Theorem SPIN is what the staple comparison gives
@@ -558,7 +558,7 @@ arithmetic). The sanity run of section 8 is a guide only.
 
 Credits. Identity (9), bounds (8), (10) to (12) and the seed criterion: row 1941 (Codex lane
 `gap-crux-solve-astra62`). Lemma Z3: row 720. Lemma SLAB and Proposition CA-FAIL (the 3D O(4)
-model inside the gauge theory): rows 1013, 1073, 1331. Infrared bound and long-range order:
+model inside the gauge theory): rows 1013, 1072, 1331. Infrared bound and long-range order:
 Frohlich, Simon and Spencer (1976). The calibrated couplings, the release and its Lean chain:
 Ethan Sussman and Levent Alpoge, with Claude and Codex, building on Balaban's papers.
 

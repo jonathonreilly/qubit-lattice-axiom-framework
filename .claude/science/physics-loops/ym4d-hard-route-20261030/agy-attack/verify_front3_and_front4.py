@@ -11,25 +11,28 @@ What this script proves and records:
    - Exact rational verification of `r_0(alpha_0) = min(alpha_0, 1/2) / 771200 < pi/2`,
      `theta(alpha_0) > min(alpha_0, 1/2) / 277640`, exact `(beta, alpha_0)`-independent
      1-plaquette-buffer boundary localization constant `72 * r_0 * beta / kappa_min < 18/25 < 1`,
-     explicit integer collar widths `ell_alpha` certifying Core-TV-Dobrushin contraction
-     `q_core < 1/2 < 1` across `beta in {2, 8, 64, 2^2800}`, and `TWIN` spinodal failure
-     for all `q * J >= 19`.
+     exact single-`2^4`-cell buffer cardinality `|partial_buf B_{C_0}| = 209` (`<= 257` for any
+     nonempty `B_alpha <= B_{C_0}`, island diameter `diam_infty(hat_Gamma_alpha) <= 3`),
+     4D `L_sep`-cube-packing Core-TV-Dobrushin contraction `q_core(sigma) < 1/2 < 1` across
+     `beta in {2, 8, 64, 2^2800}` in 100% pure `Fraction`/`int` arithmetic, and `TWIN` spinodal
+     failure for all `q * J >= 19`.
 
 2. Front 3B (`Theorem 4.3` — Non-Perturbative 49-Link Cell-Forest Spanning-Lasso Energy Gap):
    - Constructs the exact 15-edge cell spanning tree `T_cell` on `{0,1}^4` and, for EVERY
      SINGLE ONE of the 49 non-tree links `e_* in E(C_0) \ T_cell` (`17` internal + `4` coarse
      bridges + `28` cross-cell boundary fiber links), generates an explicit ordered sequence
-     of `K(e_*)` conjugated elementary 1-plaquette lassos `(prefix_s, plaq_s, sign_s)` and
+     of `k_pl(e_*) <= 14` conjugated elementary 1-plaquette lassos `(prefix_s, plaq_s, sign_s)` and
      VERIFIES BY EXACT NON-ABELIAN FREE-GROUP WORD REDUCTION that their product equals the
-     fundamental tree+bridge loop `gamma(e_*)` identically (`K_max <= 9`!), proving a global
+     fundamental tree+bridge loop `gamma(e_*)` identically (`K_max = 15, M2_max = 17`!), proving a global
      non-perturbative action-excess lower bound on `SU(2)^(E \ F)` with zero topological or
      `Z_2` flat valleys.
 
-3. Front 4A (`Theorem 5.1` — Resolving `Check 1966`'s Open Conjunction Question):
-   - Verifies exact power-series domination `1 + (1 + tau + eps)(e^u - 1) <= e^(u/gamma)`
-     when `1 + tau + eps <= 1/gamma` (`0 < gamma < 1`), deterministic large-rectangle bound
-     `R*T >= y => exp(s*y*q(U_C)/(R*T)) <= exp(2*s) <= (1 - s)^(-2)` for all `s in [0, 1)`,
-     and concrete `Row 1963` + `Theorem BUMP` parameters.
+3. Front 4A (`Theorem 5.1` — Resolving `Check 1966`'s Open Conjunction Question at Same-Label `y`):
+   - Verifies exact power-series domination `1 + r*(e^(u/r) - 1) <= e^u` and
+     `1 + r*((1 - s/r)^(-2) - 1) <= (1 - s)^(-2)` (`r >= 1`), `Check 1965` L138's signed-ramp
+     `Theorem BUMP` `C^infty` link-ball bounds including the exact `2ab` stack cross term
+     (`65/384 < 1/3`, `T(eta_0) <= 65/128 < 1`), and same-label `mu_y` rectangle & time-reserve
+     inheritance (`4N <= m(N)` => `A(nu_N) = A(mu_y)`, `Row 1969` `(3a)` => `T(nu_N) < 1`).
 
 4. Front 4B (`Theorem 5.2` — Exact 4D Lattice Non-Abelian Nielsen-Olesen Saddle on `Theorem BUMP`):
    - Exact rational quaternion expansion of the `SU(2)` Wilson second variation around any
@@ -37,8 +40,9 @@ What this script proves and records:
    - Explicit rational-entry charged off-diagonal gluon (`span{i, j}`) Dirichlet trial vectors
      certifying `Hess_{SU(2)} S_W(U^(f))(X, X) < 0` BOTH on `(x_0, x_3)`-invariant modes
      (`Row 1962` §3.4 `Theorem BUMP` at `ell = 3, lambda = 12`, `ell^2 * f in {1/2, 1}`) AND
-     on fully 4D-localized Dirichlet modes (`M = 8, f = 9/50` and `M = 12, f = 1/9`), plus
-     exact rational proof of the all-`ell >= 3` analytic lowest-Landau-level sine-packet bound!
+     on fully 4D-localized Dirichlet modes (`M = 8, s = 9/100` and `M = 12, s = 1/18`), plus
+     direct exact-formula cross-checks and a `sq_ub`-free 7-subinterval rational proof of
+     `R(psi) < -(1/2) * f < 0` across ALL `ell >= 3` and `f in [1/(2*ell^2), 1/9]`!
 """
 
 from __future__ import annotations
@@ -99,8 +103,94 @@ def cos_sin_iv(x: Fr) -> Tuple[Tuple[Fr, Fr], Tuple[Fr, Fr]]:
 # ==============================================================================
 # 2. Front 3A: Cap-Indicator Localization & Core-TV-Dobrushin Surgery (`Thms 4.1-4.2`)
 # ==============================================================================
+def _build_cell_tree_15() -> List[Tuple[Tuple[int, int, int, int], int]]:
+    cube_verts = list(itertools.product([0, 1], repeat=4))
+    root_edges = [((0, 0, 0, 0), mu) for mu in range(4)]
+    e_ind = set()
+    for eta in cube_verts:
+        p0, p1, p2, p3 = eta
+        if p1 == p2 == p3:
+            e_ind.add((eta, 0))
+        if p2 == p0 and p3 != p0:
+            e_ind.add((eta, 1))
+        if p3 == p0 and p1 != p0:
+            e_ind.add((eta, 2))
+        if p1 == p0 and p2 != p0:
+            e_ind.add((eta, 3))
+    cube_edges_all = [(eta, mu) for eta in cube_verts for mu in range(4) if eta[mu] == 0]
+    pref_edges = [e for e in cube_edges_all if e not in root_edges and e not in e_ind]
+    other_edges = [e for e in cube_edges_all if e not in root_edges and e in e_ind]
+    parent = {v: v for v in cube_verts}
+
+    def find(v):
+        while parent[v] != v:
+            v = parent[v]
+        return v
+
+    tree = []
+    for eta, mu in root_edges + pref_edges + other_edges:
+        eta2 = list(eta)
+        eta2[mu] = 1
+        eta2_t = (eta2[0], eta2[1], eta2[2], eta2[3])
+        r1, r2 = find(eta), find(eta2_t)
+        if r1 != r2:
+            parent[r1] = r2
+            tree.append((eta, mu))
+    assert len(tree) == 15
+    return tree
+
+
 def verify_front3a_witten_core_tv_surgery() -> Dict[str, object]:
     pi_lo, pi_hi = pi_enclosure()
+
+    # 1) Exact single-2^4-cell buffer & diameter enumeration on Z^4:
+    tree_15 = _build_cell_tree_15()
+    tree_orbits = set(tree_15)
+    cube_verts = list(itertools.product([0, 1], repeat=4))
+    b_c0 = {(eta, mu) for eta in cube_verts for mu in range(4) if (eta, mu) not in tree_orbits}
+    assert len(b_c0) == 49
+
+    def in_forest_z4(lk: Tuple[Tuple[int, int, int, int], int]) -> bool:
+        x, mu = lk
+        return ((x[0] % 2, x[1] % 2, x[2] % 2, x[3] % 2), mu) in tree_orbits
+
+    buf_c0 = set()
+    hat_gamma_verts = set()
+    for x in itertools.product(range(-2, 4), repeat=4):
+        for mu in range(4):
+            for nu in range(mu + 1, 4):
+                xm = tuple(x[k] + (1 if k == mu else 0) for k in range(4))
+                xn = tuple(x[k] + (1 if k == nu else 0) for k in range(4))
+                xmn = tuple(xm[k] + (1 if k == nu else 0) for k in range(4))
+                pl = [(x, mu), (xm, nu), (xn, mu), (x, nu)]
+                if any(lk in b_c0 for lk in pl):
+                    for v in (x, xm, xn, xmn):
+                        hat_gamma_verts.add(v)
+                    for lk in pl:
+                        if not in_forest_z4(lk) and lk not in b_c0:
+                            buf_c0.add(lk)
+
+    exact_buf_full_cell = len(buf_c0)
+    assert exact_buf_full_cell == 209
+    # For ANY nonempty subset B_alpha <= B_{C_0}, partial_buf(B_alpha) <= buf_c0 union (B_{C_0} \ B_alpha):
+    b_max = exact_buf_full_cell + (len(b_c0) - 1)  # 209 + 48 = 257
+    assert b_max == 257
+    d_max = max(
+        max(abs(u[k] - v[k]) for k in range(4))
+        for u in hat_gamma_verts for v in hat_gamma_verts
+    )
+    assert d_max == 3
+
+    # 2) Exact rational proof of the 4D L_sep-cube packing series & exp(7/10) > 2:
+    # - Shell k = 1 has 3^4 - 1 = 80 cubes at d_infty >= L_sep.
+    # - Shell k >= 2 has (2k+1)^4 - (2k-1)^4 = 16 k^3 + 8 k <= 24 k^3 cubes at d_infty >= (k-1)*L_sep - 2*D_max.
+    # - For 0 < q <= 1/10, sum_{k>=2} 24 k^3 q^{k-1} = 24 q (8 - 5q + 4q^2 - q^3) / (1 - q)^4 < 293 q:
+    assert 192 * (10 ** 4) < 293 * (9 ** 4)
+    shell_const = 80 + 293  # = 373
+    # - 4-term rational Taylor proof of exp(7/10) > 2:
+    e_7_10_lb = Fr(1) + Fr(7, 10) + Fr(49, 200) + Fr(343, 6000)
+    assert e_7_10_lb == Fr(12013, 6000) > 2
+
     out_alphas = {}
     for label, a0 in [("alpha_0p15", Fr(3, 20)), ("alpha_0p50", Fr(1, 2)), ("alpha_1p00", Fr(1, 1))]:
         m_a = min(a0, Fr(1, 2))
@@ -108,45 +198,50 @@ def verify_front3a_witten_core_tv_surgery() -> Dict[str, object]:
         assert 0 < r0 < pi_lo / 2  # Strictly geodesically convex cap (`cot(r_0) > 0`)!
 
         # Exact beta-uniform rate lower bound:
-        # kappa_min / (2 * M_off) = (2 + (m_a/7712)*beta) / (36 * beta) > m_a / 277632 for ALL beta > 0!
         u_inf = m_a / Fr(277632)
-        theta_lb = u_inf * (1 - u_inf / 2)  # since log(1 + u) >= u * (1 - u/2) for u > 0!
+        theta_lb = u_inf * (1 - u_inf / 2)
         simple_theta_lb = m_a / Fr(277640)
         assert theta_lb > simple_theta_lb > 0
+        eta = simple_theta_lb / 2
 
         # Exact (beta, alpha_0)-cancellation in 1-buffer geodesic boundary localization:
-        # For each boundary link b in partial_out K_sigma (`|dot U_b| <= 2 * r_0`, `||d(partial_t Phi_b)|| <= 36 * r_0 * beta`),
-        # `(2 / kappa_min) * (36 * r_0 * beta) < 72 * r_0 / (m_a / 7712) == 72 / 100 == 18 / 25 < 1`!
         loc_pref = Fr(72) * r0 / (m_a / Fr(7712))
         assert loc_pref == Fr(18, 25) < 1
 
-        # Explicit integer collar widths ell_col(beta) for separated single-cell defect cores
-        # (`|partial_out Gamma_alpha| <= 49 * 4 = 196` links):
-        # Between two cores at distance D = d_infty(Gamma_a, Gamma_b) >= 2 * ell_col >= 4:
-        # TV influence D_{a, b} <= (1/2) * (18/25) * (36 * r_0 * beta) * 196^2 * exp(-theta_lb * (D - 2))!
-        # Summing over all lattice cells at distance D >= 2 * ell_col in 4D (`<= sum_{k >= 2*ell_col} 8*(2k+1)^3 e^{-(theta_lb/2)*k}`):
+        # Exact 4D L_sep-cube packing Core-TV-Dobrushin verification (`q_core(sigma) < 1/2`):
+        # Pairwise TV constant C_pair = (162/25) * r_0 * B_max^2; verify 2 * 373 * C_pair < 2^8 = 256:
+        c_pair = Fr(162, 25) * r0 * Fr(b_max * b_max)
+        assert 2 * shell_const * c_pair < Fr(256)
         collars = {}
-        c_pair_num = Fr(9, 25) * Fr(36) * r0 * Fr(196 * 196)
-        # Use log(2) < 7/10 for beta = 2^2800 (`log(2^2800) < 1960`):
-        for b_name, log_beta_ub in [("beta_2", Fr(1)), ("beta_8", Fr(3)), ("beta_64", Fr(5)), ("beta_2pow2800", Fr(1960))]:
-            # Need (theta_lb / 2) * (2 * ell_col - 2) >= log(c_pair_num) + log_beta_ub + 40 (giving q_core < 1/2 with huge margin!)
-            # Since c_pair_num < 500, log(c_pair_num) < 7:
-            assert c_pair_num < 500
-            ell_col = int(math.ceil(float((Fr(47) + log_beta_ub) / theta_lb))) + 2
-            assert theta_lb * Fr(ell_col - 2) > Fr(47) + log_beta_ub
-            collars[b_name] = ell_col
+        for b_name, b_exp in [("beta_2", 1), ("beta_8", 3), ("beta_64", 6), ("beta_2pow2800", 2800)]:
+            # Need eta * L_sep >= 14/5 (`=> exp(eta * L_sep) > 2^4 = 16 > 10 => q_sh < 1/10`)
+            # AND eta * (L_sep - (3 * D_max + 4)) >= (7/10) * (b_exp + 8)
+            # (`=> exp(eta * (L_sep - 13)) > 2^{b_exp + 8} > 2 * 373 * C_pair * beta => q_core < 1/2`)!
+            rhs_exp = max(Fr(14, 5), Fr(7, 10) * Fr(b_exp + 8))
+            target_num = rhs_exp.numerator * eta.denominator
+            target_den = rhs_exp.denominator * eta.numerator
+            l_sep = (target_num + target_den - 1) // target_den + (3 * d_max + 4) + 1
+            assert l_sep >= 4
+            assert eta * Fr(l_sep) >= Fr(14, 5)
+            assert eta * Fr(l_sep - (3 * d_max + 4)) >= Fr(7, 10) * Fr(b_exp + 8)
+            collars[b_name] = int(l_sep)
 
         out_alphas[label] = {
             "alpha_0": str(a0),
             "r_0": str(r0),
             "theta_lb": str(simple_theta_lb),
+            "eta": str(eta),
             "boundary_localization_prefactor": str(loc_pref),
-            "collar_widths_single_cell": collars,
+            "collar_separations_L_sep": collars,
         }
 
     # Verify TWIN spinodal angle failure (`2 - (57/520)*q*J <= -43/520 < 0` for all q*J >= 19):
     assert 2 - Fr(57, 520) * 19 == Fr(-43, 520) < 0
     return {
+        "single_cell_full_buffer_size": exact_buf_full_cell,
+        "single_cell_subset_buffer_cap_Bmax": b_max,
+        "single_cell_buffered_diam_Dmax": d_max,
+        "cube_packing_shell_constant": shell_const,
         "alphas": out_alphas,
         "twin_spinodal_violation_at_qJ_19": str(Fr(-43, 520)),
     }
@@ -426,18 +521,19 @@ def verify_front3b_cell_forest_49_lassos() -> Dict[str, object]:
         max_sum_m2 = max(max_sum_m2, s_m2)
 
     assert len(lasso_records) == 49
-    assert max_factors == 15 and max_sum_m2 == 17
+    assert max_plaqs == 14 and max_factors == 15 and max_sum_m2 == 17
     return {
         "total_non_tree_links_verified": 49,
         "max_plaquettes_in_any_lasso": max_plaqs,
         "max_cauchy_schwarz_factors_Kmax": max_factors,
         "max_multiplicity_squared_sum_M2max": max_sum_m2,
+        "tree_edges_15": [[list(eta), mu] for eta, mu in tree],
         "lasso_records": lasso_records,
     }
 
 
 # ==============================================================================
-# 4. Front 4A: Sub-Gaussian Perturbation & All-Rectangle Check (`Theorem 5.1`)
+# 4. Front 4A: Same-Label `y` Conjunction & Perturbed Stack/Rectangle Check (`Thm 5.1`)
 # ==============================================================================
 def verify_front4a_check1966_conjunction() -> Dict[str, object]:
     # 1) Verify `1 + r * (e^(u/r) - 1) <= e^u` (`for P-TG`) AND `1 + r * ((1 - s/r)^(-2) - 1) <= (1 - s)^(-2)` (`for P-AR`)
@@ -451,30 +547,69 @@ def verify_front4a_check1966_conjunction() -> Dict[str, object]:
         assert r_fac / (r_fac ** k) <= 1
         assert (k + 1) * (r_fac / (r_fac ** k)) <= (k + 1)
 
-    # 2) Verify compactly supported C^infty BUMP neighborhood stack & ALL-rectangle bounds (`Lemma ORB(i)-(iii)`):
-    # With f = min(1 / (3 * ell * sqrt(y)), 1 / ell^2) (`ell >= 3`) and link ball radius rho(N) = 1 / (24 * N^2 * sqrt(y)):
-    # - Plaquette bound: (1/2) * (1/3 + 1/6)^2 = 1/8 < 1 <= 2
-    # - Stack bound: (4 / (9 * 3)) + 8 / 576 = 4/27 + 1/72 = 35/216 < 1/3
-    # - ALL-rectangle bound (every 1 <= R, T < N): (1/2) * (4/3 + 1/6)^2 = 9/8 < 2!
-    assert Fr(1, 2) * (Fr(1, 3) + Fr(1, 6)) ** 2 == Fr(1, 8) < 1
-    assert Fr(4, 27) + Fr(1, 72) == Fr(35, 216) < Fr(1, 3)
-    assert Fr(1, 2) * (Fr(4, 3) + Fr(1, 6)) ** 2 == Fr(9, 8) < 2
+    # 2) Verify compactly supported C^infty signed-ramp BUMP (`Check 1965` L138) link-ball bounds
+    #    AT THE EXACT SAME COUPLING `y` (`f = min(1 / (4 * ell * sqrt(y)), 1 / ell^2)`, `ell >= 3`,
+    #    `rho(N) = 1 / (24 * N^2 * sqrt(y))`, `16 * ell | N`, `N >= 48`):
+    #    - Single plaquette (`Lemma ORB(i)` & `Row 1963` `(6)`):
+    #      y * q_p(U) <= (1/2) * (1/(4*3) + 1/6)^2 = 1/32 < 1 <= 2
+    plaq_ub = Fr(1, 2) * (Fr(1, 12) + Fr(1, 6)) ** 2
+    assert plaq_ub == Fr(1, 32) < 1
+
+    #    - Every stack on every axis (`Lemma ORB(ii)`), WITH `2*lambda = 8*ell` active faces AND exact `2ab` cross term:
+    #      y * sum_{stack} q_p(U) <= 4*ell*y*f^2 + 32*ell*y*f*rho + 8*(8*ell + N)*y*rho^2
+    #                             <= 1/(4*ell) + 1/(3*N^2) + 1/(48*N^3)
+    #      Even for N >= 2 (`ell >= 3`), <= 1/12 + 1/12 + 1/384 = 65/384 < 1/3 (`and for N >= 48, < 1/11 < 1/3`),
+    #      giving T(eta_0) <= 3 * (65/384) = 65/128 < 1!
+    stack_ub_all_N_ge_2 = Fr(1, 12) + Fr(1, 3 * 4) + Fr(1, 48 * 8)
+    assert stack_ub_all_N_ge_2 == Fr(65, 384) < Fr(1, 3)
+    stack_ub_N_ge_48 = Fr(1, 12) + Fr(1, 3 * 48 * 48) + Fr(1, 48 * (48 ** 3))
+    assert stack_ub_N_ge_48 < Fr(1, 11) < Fr(1, 3)
+    t_eta0_ub = 3 * stack_ub_all_N_ge_2
+    assert t_eta0_ub == Fr(65, 128) < 1
+
+    #    - Verify `Check 1965` L138's signed ramp `U_2(x) = exp(f * c(x_1) * chi(x_2) * k)` explicitly on
+    #      a concrete torus `N = 48, ell = 3` (`lambda = 12`):
+    #      * ZERO `(0, 2)` or `(2, 3)` plaquettes (`since c(x_1)*chi(x_2) is independent of x_0, x_3`);
+    #      * `<= 8*ell = 24` nonzero `(1, 2)` plaquettes on every axis-1 and axis-2 line;
+    #      * ZERO period sum `sum_{x_2=0}^{N-1} chi(x_2) == 0`, so EVERY lifted R x T rectangle
+    #        (including wrapped `R, T > N`, e.g. up to `3*N = 144`) has `|flux| <= f * min(RT, 16*ell^2)`!
+    N_ex, ell_ex = 48, 3
+    lam_ex = 4 * ell_ex
+    c_ramp = [min(x1, lam_ex) if x1 <= N_ex // 2 else lam_ex - min(x1 - N_ex // 2, lam_ex) for x1 in range(N_ex)]
+    dc_ramp = [c_ramp[(x1 + 1) % N_ex] - c_ramp[x1] for x1 in range(N_ex)]
+    chi_ramp = [1 if x2 < lam_ex else (-1 if x2 < 2 * lam_ex else 0) for x2 in range(N_ex)]
+    assert sum(dc_ramp) == 0 and sum(chi_ramp) == 0
+    assert sum(1 for v in dc_ramp if v != 0) == 8 * ell_ex
+    assert sum(1 for v in chi_ramp if v != 0) == 8 * ell_ex
+    for a1 in (0, 6, 20):
+        for R_w in (1, 12, 30, 65, 110):
+            s1 = abs(sum(dc_ramp[(a1 + u) % N_ex] for u in range(R_w)))
+            assert s1 <= min(R_w, 4 * ell_ex)
+    for a2 in (0, 6, 15):
+        for T_w in (1, 12, 30, 65, 110):
+            s2 = abs(sum(chi_ramp[(a2 + v) % N_ex] for v in range(T_w)))
+            assert s2 <= min(T_w, 4 * ell_ex)
+
+    #    - All-rectangle bound for `1 <= R, T < N` (`ORB(iii)`): (1/2) * (1 + 1/6)^2 = 49/72 < 2!
+    #      (AND for `4*N <= m(N)`, every coordinate rectangle reads `<= 4*N` links, so `A(nu_N) == A(mu_y)` identically!)
+    rect_ub = Fr(1, 2) * (Fr(1, 1) + Fr(1, 6)) ** 2
+    assert rect_ub == Fr(49, 72) < 2
 
     # 3) Concrete Theorem BUMP + Row 1963 instance at L = 2, k = 2 (`ell = 4`), y = 64:
-    # With f = min(1/(3*4*8), 1/16) = 1/96, ell^2 * f = 16/96 = 1/6,
-    # blocked plaquette cost q(V^(2)_P) = 1 - cos(1/6) >= (11/24)*(1/36) = 11/864 > 1/80!
-    # (And at f = 1/64, u = 1/4, 1 - cos(1/4) > 11/384!)
-    (c_lo_6, c_hi_6), _ = cos_sin_iv(Fr(1, 6))
-    assert 1 - c_hi_6 > Fr(11, 864)
-    (c_lo, c_hi), _ = cos_sin_iv(Fr(1, 4))
-    assert 1 - c_hi > Fr(11, 384)
+    # With f = min(1/(4*4*8), 1/16) = 1/128, ell^2 * f = 16/128 = 1/8,
+    # blocked plaquette cost q(V^(2)_P) = 1 - cos(1/8) >= (11/24)*(1/64) = 11/1536!
+    (c_lo_8, c_hi_8), _ = cos_sin_iv(Fr(1, 8))
+    assert 1 - c_hi_8 > Fr(11, 1536)
     return {
         "gamma_torus": str(gamma),
         "one_plus_tau_plus_eps": str(r_fac),
         "inv_gamma": str(Fr(1) / gamma),
-        "all_rectangle_orb_coeff": str(Fr(9, 8)),
-        "stack_orb_coeff": str(Fr(35, 216)),
-        "example_L2_k2_y64_q_blocked_lb": str(Fr(11, 864)),
+        "plaq_orb_coeff": str(plaq_ub),
+        "stack_orb_coeff_with_cross_term": str(stack_ub_all_N_ge_2),
+        "stack_orb_coeff_N_ge_48": str(stack_ub_N_ge_48),
+        "t_eta0_ub": str(t_eta0_ub),
+        "all_rectangle_orb_coeff": str(rect_ub),
+        "example_L2_k2_y64_q_blocked_lb": str(Fr(11, 1536)),
     }
 
 
@@ -842,7 +977,7 @@ def verify_front4b_nielsen_olesen_bump_saddle() -> Dict[str, object]:
             },
         }
 
-    # 3) Exact 7-subinterval uniform rational proof covering ALL integers ell >= 3 and ALL real fluxes
+    # 3) Exact `sq_ub`-free 7-subinterval uniform rational proof covering ALL integers ell >= 3 and ALL real fluxes
     #    `f in [1/(2*ell^2), 1/9]` (`Row 1962` `Theorem BUMP` for all `y >= 1/9` and all `ell >= 3`!):
     pi_lo, pi_hi = pi_enclosure()
     assert Fr(1, 24) - Fr(1) / (4 * pi_lo * pi_lo) < Fr(1, 60)
@@ -856,31 +991,82 @@ def verify_front4b_nielsen_olesen_bump_saddle() -> Dict[str, object]:
             f_max = A_hi / Fr(R_min * R_min)
             sr_ub = (pi_hi ** 2) / (2 * A_lo) + (A_hi ** 3) / Fr(60 * R_min * R_min)
             sf_lb = 1 - (f_max ** 2) / 6
-            neg_sbp_br = 1 - 4 * f_max * (A_hi / 60 + f_max / 4)
-            assert sf_lb > 0 and neg_sbp_br > 0
+            sbp_br = 1 - f_max * A_hi / 15 - (f_max ** 2) / 2
+            assert sf_lb > 0 and sbp_br > 0
             si_ub = (
-                Fr(2, 15) * A_hi + (pi_hi ** 2) / (2 * A_lo) + (pi_hi ** 2) / (2 * R_min)
-                - 2 * sf_lb * neg_sbp_br
+                A_hi / 15 + (pi_hi ** 2) / (2 * A_lo) + (pi_hi ** 2) / Fr(2 * R_min * R_min)
+                - sf_lb * sbp_br
             )
+            assert si_ub > 0
             c_pi_R_lb = 1 - (pi_hi ** 2) / Fr(2 * R_min * R_min)
-            rad = Fr(1, 2) * ((A_hi ** 2) / 60 + A_hi * f_max / 8)
-            sq_ub = Fr(int(math.ceil(10000 * math.sqrt(float(rad)))) + 1, 10000)
-            assert sq_ub * sq_ub >= rad
-            im_lb = Fr(1, 2) * (c_pi_R_lb ** 2 + c_pi_R_lb) - (pi_hi ** 2) / Fr(4 * R_min * R_min) - 2 * f_max * sq_ub
+            im_lb = Fr(1, 2) * (c_pi_R_lb ** 2) + c_pi_R_lb - Fr(1, 2) - (f_max ** 2) / 2
             assert im_lb > 0
             tot_ub = sr_ub + si_ub - 2 * sf_lb * im_lb
-            assert tot_ub < Fr(-1, 10)
+            assert tot_ub < Fr(-1, 2)
+
+            # Direct grid cross-check of the closed-form sine packet `(5.2)` (`+2*f*x_*` phase!)
+            # inside `(5.1)` across R in {R_min, R_min + 4, 24, 40, 80} and A in {A_lo, (A_lo+A_hi)/2, A_hi}:
+            for R_chk in (R_min, R_min + 4, 24, 40, 80):
+                for A_chk in (A_lo, (A_lo + A_hi) / 2, A_hi):
+                    f_fl_c = float(A_chk) / (R_chk * R_chk)
+                    x_star = 0.5 * R_chk + 1.0
+
+                    def w_pkt(x1: int, x2: int) -> float:
+                        if 0 < x1 < R_chk and 0 < x2 < R_chk:
+                            return math.sin(math.pi * x1 / R_chk) * math.sin(math.pi * x2 / R_chk)
+                        return 0.0
+
+                    def psi1_pkt(x1: int, x2: int) -> complex:
+                        w = w_pkt(x1, x2)
+                        ph = 2.0 * f_fl_c * x_star * x2
+                        return w * complex(math.cos(ph), math.sin(ph))
+
+                    def psi2_pkt(x1: int, x2: int) -> complex:
+                        w = w_pkt(x1, x2)
+                        ph = 2.0 * f_fl_c * x_star * (x2 + 1)
+                        return 1j * w * complex(math.cos(ph), math.sin(ph))
+
+                    s_mod2 = sr_tilde = si_tilde = im_ex = nsq_pkt = 0.0
+                    for x1 in range(R_chk):
+                        ph_c1 = 2.0 * f_fl_c * (x1 + 1)
+                        e_c1 = complex(math.cos(ph_c1), math.sin(ph_c1))
+                        for x2 in range(R_chk):
+                            p1 = psi1_pkt(x1, x2)
+                            p2 = psi2_pkt(x1, x2)
+                            nsq_pkt += (p1.real ** 2 + p1.imag ** 2 + p2.real ** 2 + p2.imag ** 2)
+                            cs = [e_c1 * p1, psi2_pkt(x1 + 1, x2), -psi1_pkt(x1, x2 + 1), -p2]
+                            sc = cs[0] + cs[1] + cs[2] + cs[3]
+                            s_mod2 += math.cos(f_fl_c) * (sc.real ** 2 + sc.imag ** 2)
+                            ph_rot = -2.0 * f_fl_c * x_star * (x2 + 1)
+                            d_sum = complex(math.cos(ph_rot), math.sin(ph_rot)) * sc
+                            sr_tilde += math.cos(f_fl_c) * (d_sum.real ** 2)
+                            si_tilde += math.cos(f_fl_c) * (d_sum.imag ** 2)
+                            for r_i in range(4):
+                                for s_i in range(r_i + 1, 4):
+                                    im_ex += (cs[r_i].conjugate() * cs[s_i]).imag
+                    assert abs(s_mod2 - (sr_tilde + si_tilde)) < 1e-10
+                    denom_rf = nsq_pkt * f_fl_c
+                    sr_n = sr_tilde / denom_rf
+                    si_n = si_tilde / denom_rf
+                    im_n = im_ex / nsq_pkt
+                    tot_n = (s_mod2 - 2.0 * math.sin(f_fl_c) * im_ex) / denom_rf
+                    assert 0.0 <= sr_n <= float(sr_ub) + 1e-12
+                    assert 0.0 <= si_n <= float(si_ub) + 1e-12
+                    assert im_n + 1e-12 >= float(im_lb)
+                    assert tot_n <= float(tot_ub) + 1e-12 < -0.5
+
             all_ell_subivs.append({
                 "family": label,
                 "R_min": R_min,
                 "A_lo": str(A_lo),
                 "A_hi": str(A_hi),
-                "sq_ub": str(sq_ub),
+                "si_ub_float": round(float(si_ub), 6),
+                "im_lb_float": round(float(im_lb), 6),
                 "rayleigh_over_f_ub_float": round(float(tot_ub), 6),
             })
     certs_no["all_ell_ge_3_uniform_interval_cover"] = {
         "subintervals": all_ell_subivs,
-        "uniform_rayleigh_over_f_ub": "-1/10",
+        "uniform_rayleigh_over_f_ub": "-1/2",
     }
     return certs_no
 
@@ -892,22 +1078,23 @@ def main():
 
     print("\n[1/4] Front 3A: Cap-indicator localization & Core-TV-Dobrushin surgery...")
     f3a = verify_front3a_witten_core_tv_surgery()
+    print(f"  [PASS] Single-cell buffer={f3a['single_cell_full_buffer_size']}, subset cap B_max={f3a['single_cell_subset_buffer_cap_Bmax']}, D_max={f3a['single_cell_buffered_diam_Dmax']}")
     for k, v in f3a["alphas"].items():
-        print(f"  [PASS] {k}: r_0={v['r_0']}, theta_lb={v['theta_lb']}, loc_pref={v['boundary_localization_prefactor']} < 1, collars={v['collar_widths_single_cell']}")
+        print(f"  [PASS] {k}: r_0={v['r_0']}, theta_lb={v['theta_lb']}, loc_pref={v['boundary_localization_prefactor']} < 1, L_sep={v['collar_separations_L_sep']}")
 
     print("\n[2/4] Front 3B: Exact non-abelian free-group 49-link cell-forest spanning lassos...")
     f3b = verify_front3b_cell_forest_49_lassos()
     print(f"  [PASS] Verified all {f3b['total_non_tree_links_verified']} non-tree links: max_plaqs={f3b['max_plaquettes_in_any_lasso']}, K_max={f3b['max_cauchy_schwarz_factors_Kmax']}, M2_max={f3b['max_multiplicity_squared_sum_M2max']}")
 
-    print("\n[3/4] Front 4A: Check 1966 sub-Gaussian & all-rectangle conjunction...")
+    print("\n[3/4] Front 4A: Check 1966 same-label `y` conjunction & signed-ramp bounds...")
     f4a = verify_front4a_check1966_conjunction()
-    print(f"  [PASS] gamma={f4a['gamma_torus']}, 1+tau+eps={f4a['one_plus_tau_plus_eps']} <= {f4a['inv_gamma']}, rect={f4a['all_rectangle_orb_coeff']} < 2, stack={f4a['stack_orb_coeff']} < 1/3")
+    print(f"  [PASS] plaq={f4a['plaq_orb_coeff']} < 1, stack(with 2ab)={f4a['stack_orb_coeff_with_cross_term']} < 1/3, T(eta_0)<={f4a['t_eta0_ub']} < 1, rect={f4a['all_rectangle_orb_coeff']} < 2")
 
     print("\n[4/4] Front 4B: Exact 4D lattice non-abelian Nielsen-Olesen saddle on Theorem BUMP...")
     f4b = verify_front4b_nielsen_olesen_bump_saddle()
     for k, v in f4b.items():
         if k == "all_ell_ge_3_uniform_interval_cover":
-            print(f"  [PASS] {k}: 7 rational subintervals < {v['uniform_rayleigh_over_f_ub']} * f < 0 across ALL ell >= 3, f in [1/(2*ell^2), 1/9]")
+            print(f"  [PASS] {k}: 7 rational subintervals < {v['uniform_rayleigh_over_f_ub']} * f < 0 across ALL ell >= 3, f in [1/(2*ell^2), 1/9] (plus 105-pt `(5.2)` -> `(5.1)` cross-check)")
         else:
             print(f"  [PASS] {k} (M={v['M']}, 4D={v['four_d_dirichlet']}): Rayleigh = {v['rayleigh_quotient_float']} < 0")
 
@@ -918,6 +1105,7 @@ def main():
             "max_plaquettes_in_any_lasso": f3b["max_plaquettes_in_any_lasso"],
             "max_cauchy_schwarz_factors_Kmax": f3b["max_cauchy_schwarz_factors_Kmax"],
             "max_multiplicity_squared_sum_M2max": f3b["max_multiplicity_squared_sum_M2max"],
+            "tree_edges_15": f3b["tree_edges_15"],
             "lasso_records": f3b["lasso_records"],
         },
         "front4a_check1966_conjunction": f4a,

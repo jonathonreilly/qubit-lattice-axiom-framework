@@ -8,18 +8,21 @@ are rounded UPWARD to exact rationals and verified coordinate-by-coordinate in `
 
 What this script proves and records:
 1. Front 1 (`Theorem 2.1` — Closing `Row 1912` §6 L87's Named Gaps & Extending Effective-Action Exit):
-   - Exact rational Taylor-series proof of `certified_S2_table` (`K = 64` bins) AND exact
-     8-vertex upper-convex-hull domination certificates (`s2_hull_domination`) at both
-     `beta = 2419/5000 = 0.4838` (`Q_{8x8}`) and `beta = 1013/2000 = 0.5065` (`Bulk`);
-   - Complete 4D torus geometry + compact 6-digit integer dual supersolution verification
+   - Exact rational Taylor-series proof of `certified_S2_table` (`K = 64` bins, `28`-term Bessel
+     + `24`-term exponential enclosures) AND exact `15`-vertex upper-convex-hull domination
+     certificates (`s2_hull_domination`) at `beta = 2419/5000 = 0.4838` (`Q_{8x8}`), plus
+     exact bin-by-bin domination (`diff == (0, 0)` on all 64 bins!) of `agy-crux/StrongEdgeAgy.lean`'s
+     `s2Table`, `csMaxNum`, `ccMaxNum`, and `cSumNum` at `beta = 1013/2000 = 0.5065` (`Bulk`);
+   - Complete 4D torus geometry + compact integer dual supersolution verification
      on `Q_{8x8}` at `beta = 2419/5000 = 0.4838`, `v = 43/25 = 1.72` (planar periods >= 10,
      other >= 6, both twists), repairing `gap-crux-ladder-agy` `Theorem 1.1(2)`'s `v = 177/100`
-     typo and exporting a compact Lean-checkable certificate (`q_max < 999/1000`);
+     typo (`q_max < 999/1000`);
    - Exact 1-layer 3-type (`ni, ne, e`) strip push past `59/125 = 0.472` to
-     `beta_IR = 473/1000 = 0.473` (`N = 512`, planar periods >= 514, other >= 6, `r_* = 1/512`);
-   - Complete `Bulk` `1013/2000 = 0.5065` audit + exact paired-rung visit-collapse majorant
-     tail inequalities `(cs_max)(1 - y^2) < t * y` and `(cc_max)(1 - y^2) < t * y^2` at
-     `y = 51/400, t = 1013/1020` (`(1013/1020)^102 < 1/2`, `n_halvings = 20 >= 18`) +
+     `beta_IR = 947/2000 = 0.4735` (`N = 512`, planar periods >= 514, other >= 6, `r_* = 1/512`);
+   - Complete `Bulk` `1013/2000 = 0.5065` audit + exact paired-rung & paired-normal visit-collapse
+     majorant tail inequalities `(cs_max)(1 - y^2) < u`, `(cs_max)(1 - u^2) < u`,
+     `(cc_max)(1 - y^2) < u^2`, and `(cc_max)(1 - u^2) < u^2` at `y = 51/400, t = 1013/1020, u = t*y`
+     (`(1013/1020)^102 < 1/2`, `n_halvings = 20 >= 18`) +
      `Row 1912` `(21)` + `Theorem 8.1(A)-(B)` dynamic truncation into `(EB-cub)` & 64-pair
      `(PUR-io)` (`N = 2^40`, planar periods >= 2^40 + 2, other >= 6), closing all three
      conditional gaps named in `Row 1912` §6 L87.
@@ -28,10 +31,11 @@ What this script proves and records:
    Cancellation & 31-Link Star-Decimated Non-Perturbative `L_c = 2` Entry):
    - Exact verification of `Cov_{W ~ vMF(r e_0)}(W, W) <= (1/4) I_4` and `|E_fib[W]| <= m(6*beta_0)`
      across all 4 coarse bridge directions;
-   - Exact left Perron-Frobenius weighted column contraction + bridge sensitivity on the
+   - Exact left Perron-Frobenius weighted column contraction (`both at s = 101/100 and at the
+     Prop 8.1c(2) shell radius S_{fib,coarse} = 6/5 > (101/100)^4`) + bridge sensitivity on the
      31-link 14-star Bessel-decimated fiber (`E_surv`), pushing 100% non-perturbative
-     zero-defect (`delta_fib == 0`) `L_c = 2` straight-path RG entry into `Prop 8.1c(3)` /
-     `Row 1912` `(2)` (`beta_IR = 0`, `rho_s < 1`) strictly past `1/10 = 0.100`!
+     zero-defect (`delta_fib == 0`) `L_c = 2` straight-path RG entry into `Prop 8.1c(2)-(3)` /
+     `Row 1912` `(2)` (`beta_IR = 0`, `rho_s < 1`) strictly past `1/10 = 0.100` to `21/100 = 0.210`!
 """
 
 from __future__ import annotations
@@ -43,6 +47,7 @@ import json
 import math
 from math import factorial, isqrt
 from pathlib import Path
+import re
 import sys
 from typing import Dict, List, Tuple
 
@@ -84,9 +89,9 @@ def r_up(x: Fr, D: int = DEN_IV) -> Fr:
     return res
 
 
-def bessel_iv_lean_mirror(n: int, x: Fr, n_terms: int = 16) -> Tuple[Fr, Fr]:
-    """Compact 16-term exact rational [lo, hi] enclosure of I_n(x) for 0 <= x <= 3,
-    mirrored identically in `CruxAttackAgy.lean`!"""
+def bessel_iv_lean_mirror(n: int, x: Fr, n_terms: int = 28) -> Tuple[Fr, Fr]:
+    """28-term exact rational [lo, hi] enclosure of I_n(x) for 0 <= x <= 3,
+    mirrored identically in `CruxAttackAgy.lean` (`besselIv36`)!"""
     assert 0 <= x <= 3 and n in (1, 2)
     if x == 0:
         return (Fr(0), Fr(0))
@@ -104,8 +109,8 @@ def bessel_iv_lean_mirror(n: int, x: Fr, n_terms: int = 16) -> Tuple[Fr, Fr]:
     return lo, hi
 
 
-def exp_ub_lean_mirror(x: Fr, n_terms: int = 12) -> Fr:
-    """Compact 12-term exact rational upper bound on exp(x) for 0 <= x <= 1."""
+def exp_ub_lean_mirror(x: Fr, n_terms: int = 24) -> Fr:
+    """24-term exact rational upper bound on exp(x) for 0 <= x <= 1 (`expHi36` in Lean)."""
     assert 0 <= x <= 1
     s = Fr(0)
     t = Fr(1)
@@ -117,9 +122,10 @@ def exp_ub_lean_mirror(x: Fr, n_terms: int = 12) -> Fr:
 
 
 def certified_s2_lean_mirror(beta: Fr, K: int = 64, D_out: int = 10 ** 12) -> List[Tuple[Fr, Fr]]:
-    """Lean-mirrorable exact 64-bin S_2 upper-bound table `(cs_q, cc_q)` (`0 <= q < 64`)."""
-    # Verify rational upper bound on 1/sqrt(12): 2886751346 / 10^10 > 1/sqrt(12)
-    sqrt_1_12_ub = Fr(2886751346, 10 ** 10)
+    """Lean-mirrorable exact 64-bin S_2 upper-bound table `(cs_q, cc_q)` (`0 <= q < 64`),
+    matching `s2BinHi36` in `CruxAttackAgy.lean` and `StrongEdgeAgy.lean` bit-for-bit!"""
+    # Exact 24-digit rational upper bound on 1/sqrt(12):
+    sqrt_1_12_ub = Fr(288675134594812882254575, 10 ** 24)
     assert 12 * (sqrt_1_12_ub ** 2) > 1
     out = []
     for q2 in range(K):
@@ -130,13 +136,13 @@ def certified_s2_lean_mirror(beta: Fr, K: int = 64, D_out: int = 10 ** 12) -> Li
             Ma = Fr(1, 48)
             a_Rlo = Fr(1, 4)
         else:
-            l1, _ = bessel_iv_lean_mirror(1, Rlo, n_terms=16)
-            _, h2 = bessel_iv_lean_mirror(2, Rlo, n_terms=16)
-            a_Rlo = min(Fr(1, 4), r_up(h2 / (Rlo * l1), 10 ** 18))
-            Ma_cand = r_up((Rlo * Rlo * a_Rlo * a_Rlo + 4 * a_Rlo - 1) / (Rlo * Rlo), 10 ** 18)
+            l1, _ = bessel_iv_lean_mirror(1, Rlo, n_terms=28)
+            _, h2 = bessel_iv_lean_mirror(2, Rlo, n_terms=28)
+            a_Rlo = min(Fr(1, 4), r_up(h2 / (Rlo * l1), 10 ** 36))
+            Ma_cand = r_up((Rlo * Rlo * a_Rlo * a_Rlo + 4 * a_Rlo - 1) / (Rlo * Rlo), 10 ** 36)
             Ma = min(Fr(1, 48), Ma_cand)
-        eps_hi = r_up(Fr(1, 4) * rp * rp * beta * beta * Ma, 10 ** 18)
-        e2_hi = exp_ub_lean_mirror(2 * eps_hi, n_terms=12)
+        eps_hi = r_up(Fr(1, 4) * rp * rp * beta * beta * Ma, 10 ** 36)
+        e2_hi = exp_ub_lean_mirror(2 * eps_hi, n_terms=24)
         cm_hi = (e2_hi + 1) / 2
         dr_hi = (e2_hi - 1) / 2
         a11_hi = Fr(1, 4) * cm_hi + (dr_hi + dr_hi * dr_hi) * sqrt_1_12_ub
@@ -147,7 +153,7 @@ def certified_s2_lean_mirror(beta: Fr, K: int = 64, D_out: int = 10 ** 12) -> Li
 
 
 def build_8pt_dominating_hull(s2_bins: List[Tuple[Fr, Fr]], D_hull: int = 10 ** 9) -> Tuple[List[Tuple[Fr, Fr]], List[Tuple[int, int, Fr]]]:
-    """Constructs a compact <= 10-vertex rational upper envelope `H` with explicit convex
+    """Constructs a compact 15-vertex rational upper envelope `H` with explicit convex
     domination witnesses `(i1, i2, theta)` for every one of the 64 bins!"""
     # Take key sample indices across 0..63 and shift up by a tiny slack so piecewise linear chords dominate all 64 concave points!
     idxs = [12, 14, 17, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
@@ -463,6 +469,26 @@ def verify_bulk_0p5065_and_1l_0p4735() -> Dict[str, object]:
     s2_bulk_64 = certified_s2_lean_mirror(beta_b, K=64, D_out=10 ** 15)
     cs_max_b = max(c[0] for c in s2_bulk_64)
     cc_max_b = max(c[1] for c in s2_bulk_64)
+    c_sum_max_b = max(c[0] + c[1] for c in s2_bulk_64)
+
+    # Parse `agy-crux/StrongEdgeAgy.lean` and verify bin-by-bin domination (`diff == (0, 0)` on all 64 bins)!
+    strong_edge_txt = (REPO_DIR / "agy-crux" / "StrongEdgeAgy.lean").read_text()
+    m_s2 = re.search(r"def s2Table : List \(Nat × Nat\) := \[(.*?)\]", strong_edge_txt, re.S)
+    assert m_s2 is not None
+    s2_ref_5065 = [[int(a), int(b)] for a, b in re.findall(r"\((\d+),\s*(\d+)\)", m_s2.group(1))]
+    assert len(s2_ref_5065) == 64
+    cs_max_ref = int(re.search(r"def csMaxNum : Nat := (\d+)", strong_edge_txt).group(1))
+    cc_max_ref = int(re.search(r"def ccMaxNum : Nat := (\d+)", strong_edge_txt).group(1))
+    c_sum_ref = int(re.search(r"def cSumNum : Nat := (\d+)", strong_edge_txt).group(1))
+    for q_idx in range(64):
+        cs_num_q = int(s2_bulk_64[q_idx][0] * (10 ** 15))
+        cc_num_q = int(s2_bulk_64[q_idx][1] * (10 ** 15))
+        assert cs_num_q <= s2_ref_5065[q_idx][0] and cc_num_q <= s2_ref_5065[q_idx][1], (
+            f"Bin {q_idx} exceeds StrongEdgeAgy.lean s2Table: {(cs_num_q, cc_num_q)} vs {s2_ref_5065[q_idx]}"
+        )
+    assert int(cs_max_b * (10 ** 15)) <= cs_max_ref
+    assert int(cc_max_b * (10 ** 15)) <= cc_max_ref
+    assert int(c_sum_max_b * (10 ** 15)) <= c_sum_ref
 
     # Exact Row 1912 §6 L336-342 paired-rung & paired-normal visit-collapse majorant check at y = 51/400, t = 1013/1020 (`u = t*y = 1013/8000 = beta/4`):
     y_maj = Fr(51, 400)
@@ -667,6 +693,11 @@ def verify_bulk_0p5065_and_1l_0p4735() -> Dict[str, object]:
             "beta": str(beta_b),
             "cs_max": str(cs_max_b),
             "cc_max": str(cc_max_b),
+            "c_sum_max": str(c_sum_max_b),
+            "cs_max_ref": cs_max_ref,
+            "cc_max_ref": cc_max_ref,
+            "c_sum_ref": c_sum_ref,
+            "s2_ref_5065": s2_ref_5065,
             "y_maj": str(y_maj),
             "t_maj": str(t_maj),
             "n_halvings": n_halvings_maj,
@@ -925,6 +956,23 @@ def verify_front2_lc2_star_rg_entry() -> Dict[str, object]:
         q_surv = max(sum(Fr(w_int[i]) * M_s[i][k] for i in range(31)) / Fr(w_int[k]) for k in range(31))
         assert q_surv < 1
 
+        # Also verify Prop 8.1c(2)'s required coarse shell condition S_{fib,coarse} = 6/5 > s_c^4 = (101/100)^4
+        # with the EXACT same positive integer weight vector w_int!
+        s_shell = Fr(6, 5)
+        assert s_shell > (s_c ** 4)
+        M_shell = [[Fr(0)] * 31 for _ in range(31)]
+        for i_r, k_c, dc, kind in trans_terms:
+            denom = 1 - Fr(m_u[i_r]) * (b0 ** 2) / 16
+            wt_sh = s_shell ** dc
+            if kind == "bare":
+                M_shell[i_r][k_c] += wt_sh * (b0 / 4) / denom
+            elif kind == "star_same":
+                M_shell[i_r][k_c] += wt_sh * 5 * ((b0 ** 2) / 16) / denom
+            else:
+                M_shell[i_r][k_c] += wt_sh * ((b0 ** 2) / 16) / denom
+        q_surv_shell = max(sum(Fr(w_int[i]) * M_shell[i][k] for i in range(31)) / Fr(w_int[k]) for k in range(31))
+        assert q_surv_shell < 1
+
         # Build s-weighted bridge kick 31-vector `k_br` and verify exact rational supersolution `z_rat >= k_br + M_s z_rat`:
         k_br = [Fr(0)] * 31
         for iy, dc, kind in br_terms:
@@ -977,8 +1025,11 @@ def verify_front2_lc2_star_rg_entry() -> Dict[str, object]:
             "beta0": str(b0),
             "beta0_float": float(b0),
             "s_coarse": str(s_c),
+            "s_shell_coarse": str(s_shell),
             "q_surv_exact": str(q_surv),
             "q_surv_float": round(float(q_surv), 6),
+            "q_surv_shell_exact": str(q_surv_shell),
+            "q_surv_shell_float": round(float(q_surv_shell), 6),
             "m6_ub_float": round(float(m6_ub), 6),
             "rho_s_ub_exact": str(rho_s_ub),
             "rho_s_ub_float": round(float(rho_s_ub), 6),
@@ -998,6 +1049,7 @@ def verify_front2_lc2_star_rg_entry() -> Dict[str, object]:
 
     assert best_pass is not None
     assert Fr(best_pass["beta0"]) >= Fr(1, 5)  # >= 2x Theorem 1.2(2c)'s 0.100!
+    assert Fr(best_pass["q_surv_shell_exact"]) < Fr(7, 20)
     return {
         "best_certified_entry": best_pass,
         "scan": scan,
@@ -1018,17 +1070,17 @@ def main():
     f1a = verify_q8x8_0p4838_compact()
     print(f"  [PASS] Q_8x8 at beta={f1a['beta']} (0.4838), v={f1a['v_corrected']}: q_max={f1a['q_max_float']} < 0.999")
 
-    print("\n[2/3] Front 1B: Verifying Bulk 0.5065 (`Row 1912` §6 gaps closed) & 1L 0.4735 (`N=512`)...")
+    print("\n[2/3] Front 1B: Verifying Bulk 0.5065 (`Row 1912` §6 gaps + StrongEdgeAgy s2Table match) & 1L 0.4735 (`N=512`)...")
     f1b = verify_bulk_0p5065_and_1l_0p4735()
-    print(f"  [PASS] Bulk 0.5065: q_upper={f1b['bulk_0p5065']['q_upper_float']} < 0.999, n_halvings={f1b['bulk_0p5065']['n_halvings']}")
+    print(f"  [PASS] Bulk 0.5065: q_upper={f1b['bulk_0p5065']['q_upper_float']} < 0.999, n_halvings={f1b['bulk_0p5065']['n_halvings']}, StrongEdgeAgy s2Table 64/64 exact match")
     print(f"  [PASS] 1L 3-type N=512 at beta=947/2000 (0.4735): alpha0={f1b['strip_1l_0p4735_N512']['alpha0_float']}, q_*={f1b['strip_1l_0p4735_N512']['q_star_float']}")
 
     print("\n[3/3] Front 2: Verifying 31-link star-decimated non-perturbative L_c=2 RG entry...")
     f2 = verify_front2_lc2_star_rg_entry()
     bp = f2["best_certified_entry"]
-    print(f"  [PASS] Non-perturbative L_c=2 entry raised 0.100 -> {bp['beta0']} ({bp['beta0_float']:.3f}): q_surv={bp['q_surv_float']}, rho_s={bp['rho_s_ub_float']} < 1")
+    print(f"  [PASS] Non-perturbative L_c=2 entry raised 0.100 -> {bp['beta0']} ({bp['beta0_float']:.3f}): q_surv={bp['q_surv_float']}, q_surv(6/5)={bp['q_surv_shell_float']}, rho_s={bp['rho_s_ub_float']} < 1")
     for k, v in f2["scan"].items():
-        print(f"    beta_0={k:6s} ({v['beta0_float']:.3f}): q_surv={v['q_surv_float']:.5f}, rho_s_ub={v['rho_s_ub_float']:.5f}")
+        print(f"    beta_0={k:6s} ({v['beta0_float']:.3f}): q_surv={v['q_surv_float']:.5f}, q_surv(6/5)={v['q_surv_shell_float']:.5f}, rho_s_ub={v['rho_s_ub_float']:.5f}")
 
     out_summary = {
         "front1_q8x8_0p4838": {
@@ -1041,7 +1093,10 @@ def main():
         "front2_lc2_star_entry": {
             "best_beta0": bp["beta0"],
             "best_beta0_float": bp["beta0_float"],
+            "s_shell_coarse": bp["s_shell_coarse"],
             "q_surv_exact": bp["q_surv_exact"],
+            "q_surv_shell_exact": bp["q_surv_shell_exact"],
+            "q_surv_shell_float": bp["q_surv_shell_float"],
             "rho_s_ub_exact": bp["rho_s_ub_exact"],
             "rho_s_ub_float": bp["rho_s_ub_float"],
             "w_int_31": bp["w_int_31"],

@@ -8,6 +8,7 @@ deterministically generated and dual-verified by `agy-attack/emit_and_verify_lea
 Compatible with Lean 4.36.0 (`lean -j1 -M 4000 agy-attack/CruxAttackAgy.lean`):
   - `import Init` only (zero external dependencies),
   - pure `Nat`/`Bool` kernel reduction (`decide +kernel` only; zero `sorry`/`axiom`/`native_decide`),
+  - explicit `Nat` subtraction guards throughout (zero silent `Nat` underflow),
   - tail-recursive list helpers + bounded recursion depth <= 64 << 8192,
   - verified at the end via `#print axioms`.
 -/
@@ -31,6 +32,18 @@ def allTail {α : Type} (p : α → Bool) : List α → Bool
 def foldlTail {α β : Type} (f : β → α → β) : List α → β → β
   | [], acc => acc
   | x :: xs, acc => foldlTail f xs (f acc x)
+
+def revList {α : Type} (xs : List α) : List α :=
+  let rec loop : List α → List α → List α
+    | [], acc => acc
+    | x :: xr, acc => loop xr (x :: acc)
+  loop xs []
+
+def filterTail {α : Type} (p : α → Bool) (xs : List α) : List α :=
+  let rec loop : List α → List α → List α
+    | [], acc => revList acc
+    | x :: xr, acc => if p x then loop xr (x :: acc) else loop xr acc
+  loop xs []
 
 def getNatAt (xs : List Nat) (idx : Nat) : Nat :=
   let rec loop : List Nat → Nat → Nat
@@ -74,72 +87,86 @@ def sMul (a b : SInt) : SInt :=
 def sEqZero (a : SInt) : Bool := Nat.beq a.mag 0
 
 -- ============================================================================
--- Part 1: Attack Front 1 (`Theorem 2.1` — 64-Bin S_2 Taylor Proof, Hull, Tail & Exit)
+-- Part 1: Attack Front 1 (`Theorem 2.1` — 64-Bin S_2 Taylor Proof, StrongEdgeAgy Match, Hull, Tail & Exit)
 -- ============================================================================
 
-def besselIv24 (n xNum xDen : Nat) : Nat × Nat :=
-  let dB := 10 ^ 30
+def besselIv36 (n xNum xDen : Nat) : Bool × Nat × Nat :=
+  let dB := 10 ^ 42
   let hNum := xNum * xNum
   let hDen := 4 * xDen * xDen
   let factN := if Nat.beq n 1 then 1 else 2
   let t0Num := xNum ^ n
   let t0Den := (2 ^ n) * factN * (xDen ^ n)
-  let tLo0 := (t0Num * dB) / t0Den
-  let tHi0 := ceilDiv (t0Num * dB) t0Den
-  let rec loop : Nat → Nat → Nat → Nat → Nat → Nat → Nat × Nat × Nat
-    | 0, _, sLo, sHi, _, tHi => (sLo, sHi, tHi)
-    | rem + 1, k, sLo, sHi, tLo, tHi =>
-      let dk := hDen * (k + 1) * (k + 1 + n)
-      loop rem (k + 1) (sLo + tLo) (sHi + tHi) ((tLo * hNum) / dk) (ceilDiv (tHi * hNum) dk)
-  match loop 16 0 0 0 tLo0 tHi0 with
-  | (sLo, sHi, tHi) =>
-    if natLt (2 * hNum) (hDen * 17 * (17 + n)) then
-      (sLo / 1000000, ceilDiv (sHi + 2 * tHi) 1000000)
-    else (0, 0)
+  if Nat.beq t0Den 0 || (!natLt (2 * hNum) (hDen * 29 * (29 + n))) then
+    (false, 0, 0)
+  else
+    let tLo0 := (t0Num * dB) / t0Den
+    let tHi0 := ceilDiv (t0Num * dB) t0Den
+    let rec loop : Nat → Nat → Nat → Nat → Nat → Nat → Nat × Nat × Nat
+      | 0, _, sLo, sHi, _, tHi => (sLo, sHi, tHi)
+      | rem + 1, k, sLo, sHi, tLo, tHi =>
+        let dk := hDen * (k + 1) * (k + 1 + n)
+        loop rem (k + 1) (sLo + tLo) (sHi + tHi) ((tLo * hNum) / dk) (ceilDiv (tHi * hNum) dk)
+    match loop 28 0 0 0 tLo0 tHi0 with
+    | (sLo, sHi, tHi) =>
+      let lo36 := sLo / 1000000
+      let hi36 := ceilDiv (sHi + 2 * tHi) 1000000
+      (natLt 0 lo36 && Nat.ble lo36 hi36, lo36, hi36)
 
-def expHi24 (uNum uDen : Nat) : Nat :=
-  let dB := 10 ^ 30
-  let rec loop : Nat → Nat → Nat → Nat → Nat × Nat
-    | 0, _, sHi, tHi => (sHi, tHi)
-    | rem + 1, k, sHi, tHi =>
-      loop rem (k + 1) (sHi + tHi) (ceilDiv (tHi * uNum) (uDen * (k + 1)))
-  match loop 12 0 0 dB with
-  | (sHi, tHi) =>
-    if Nat.ble (2 * uNum) (13 * uDen) then ceilDiv (sHi + 2 * tHi) 1000000 else 0
+def expHi36 (uNum uDen : Nat) : Bool × Nat :=
+  if Nat.beq uDen 0 || (!Nat.ble (2 * uNum) (25 * uDen)) then
+    (false, 0)
+  else
+    let dB := 10 ^ 42
+    let rec loop : Nat → Nat → Nat → Nat → Nat × Nat
+      | 0, _, sHi, tHi => (sHi, tHi)
+      | rem + 1, k, sHi, tHi =>
+        loop rem (k + 1) (sHi + tHi) (ceilDiv (tHi * uNum) (uDen * (k + 1)))
+    match loop 24 0 0 dB with
+    | (sHi, tHi) => (true, ceilDiv (sHi + 2 * tHi) 1000000)
 
-def s2BinHi (bNum bDen q dOut : Nat) : Nat × Nat :=
-  let d18 := 10 ^ 18
+def s2BinHi36 (bNum bDen q dOut : Nat) : Bool × Nat × Nat :=
+  let d36 := 10 ^ 36
   let d24 := 10 ^ 24
-  let sqNum := 2886751346
-  let sqDen := 10 ^ 10
+  let sqNum24 := 288675134594812882254575
   let rloMult := if natLt 64 (5 * q) then 5 * q - 64 else 0
-  let pairAM :=
+  let tripAM : Bool × Nat × Nat :=
     if Nat.beq rloMult 0 then
-      (d18 / 4, ceilDiv d18 48)
+      (true, d36 / 4, ceilDiv d36 48)
     else
       let rNum := rloMult * bNum
       let rDen := 64 * bDen
-      let l1 := (besselIv24 1 rNum rDen).1
-      let h2 := (besselIv24 2 rNum rDen).2
-      let aCand := ceilDiv (h2 * rDen * d18) (l1 * rNum)
-      let aR := natMin (d18 / 4) aCand
-      let posP := rNum * rNum * aR * aR + 4 * rDen * rDen * aR * d18
-      let negP := rDen * rDen * d18 * d18
-      let maCand := ceilDiv (posP - negP) (rNum * rNum * d18)
-      (aR, natMin (ceilDiv d18 48) maCand)
-  let aRlo18 := pairAM.1
-  let ma18 := pairAM.2
-  let epsNum := 25 * (q + 1) * (q + 1) * (bNum ^ 4) * ma18
-  let epsDen := 16384 * (bDen ^ 4)
-  let epsHi18 := ceilDiv epsNum epsDen
-  let e2Hi24 := expHi24 (2 * epsHi18) d18
-  let cmHi24 := ceilDiv (e2Hi24 + d24) 2
-  let drHi24 := ceilDiv (e2Hi24 - d24) 2
-  let drSq24 := ceilDiv (drHi24 * drHi24) d24
-  let a11_24 := ceilDiv cmHi24 4 + ceilDiv ((drHi24 + drSq24) * sqNum) sqDen
-  let csOut := ceilDiv (bNum * a11_24 * dOut) (bDen * d24)
-  let ccOut := ceilDiv (bNum * bNum * a11_24 * aRlo18 * dOut) (bDen * bDen * d24 * d18)
-  (csOut, ccOut)
+      match besselIv36 1 rNum rDen, besselIv36 2 rNum rDen with
+      | (ok1, l1, _), (ok2, _, h2) =>
+        if (!ok1) || (!ok2) || Nat.beq (l1 * rNum) 0 then
+          (false, 0, 0)
+        else
+          let aCand := ceilDiv (h2 * rDen * d36) (l1 * rNum)
+          let aR := natMin (d36 / 4) aCand
+          let posP := rNum * rNum * aR * aR + 4 * rDen * rDen * aR * d36
+          let negP := rDen * rDen * d36 * d36
+          if natLt negP posP then
+            let maCand := ceilDiv (posP - negP) (rNum * rNum * d36)
+            (true, aR, natMin (ceilDiv d36 48) maCand)
+          else (false, 0, 0)
+  match tripAM with
+  | (okAM, aRlo36, ma36) =>
+    if !okAM then (false, 0, 0)
+    else
+      let epsNum := 25 * (q + 1) * (q + 1) * (bNum ^ 4) * ma36
+      let epsDen := 16384 * (bDen ^ 4)
+      let epsHi36 := ceilDiv epsNum epsDen
+      match expHi36 (2 * epsHi36) d36 with
+      | (okE, e2Hi36) =>
+        if (!okE) || (!Nat.ble d36 e2Hi36) then (false, 0, 0)
+        else
+          let cmHi36 := ceilDiv (e2Hi36 + d36) 2
+          let drHi36 := ceilDiv (e2Hi36 - d36) 2
+          let term2_36 := ceilDiv ((drHi36 * d36 + drHi36 * drHi36) * sqNum24) (d36 * d24)
+          let a11_36 := ceilDiv cmHi36 4 + term2_36
+          let csOut := ceilDiv (bNum * a11_36 * dOut) (bDen * d36)
+          let ccOut := ceilDiv (bNum * bNum * a11_36 * aRlo36 * dOut) (bDen * bDen * d36 * d36)
+          (true, csOut, ccOut)
 
 def hull04838 : List (Nat × Nat) := [
   (121028740, 14640185), (121054157, 14642004), (121098720, 14633294), (121150552, 14609910), (121229883, 14556242), (121319257, 14477598), (121416635, 14375107), (121519817, 14250215), (121626552, 14104634), (121734640, 13940288), (121842025, 13759242), (121946859, 13563652), (122047560, 13355694), (122142830, 13137518), (122210109, 12968434)
@@ -147,6 +174,73 @@ def hull04838 : List (Nat × Nat) := [
 
 def hullWitnesses04838 : List (Nat × Nat × Nat × Nat) := [
   (0, 0, 0, 0), (1, 0, 0, 0), (2, 0, 0, 0), (3, 0, 0, 0), (4, 0, 0, 0), (5, 0, 0, 0), (6, 0, 0, 0), (7, 0, 0, 0), (8, 0, 0, 0), (9, 0, 0, 0), (10, 0, 0, 0), (11, 0, 0, 0), (12, 0, 0, 0), (13, 1, 1, 0), (14, 1, 1, 0), (15, 1, 2, 269592), (16, 1, 2, 603059), (17, 2, 2, 0), (18, 2, 3, 279695), (19, 2, 3, 613171), (20, 3, 3, 0), (21, 3, 4, 211623), (22, 3, 4, 457471), (23, 3, 4, 711980), (24, 4, 4, 0), (25, 4, 5, 217936), (26, 4, 5, 464945), (27, 4, 5, 718294), (28, 5, 5, 0), (29, 5, 6, 222616), (30, 5, 6, 470569), (31, 4, 6, 855548), (32, 6, 6, 0), (33, 6, 7, 226188), (34, 6, 7, 474942), (35, 5, 7, 859308), (36, 7, 7, 0), (37, 7, 8, 228953), (38, 7, 8, 478403), (39, 6, 8, 862347), (40, 8, 8, 0), (41, 8, 9, 231088), (42, 8, 9, 481155), (43, 7, 9, 864849), (44, 9, 9, 0), (45, 9, 10, 232697), (46, 9, 10, 483319), (47, 8, 10, 866918), (48, 10, 10, 0), (49, 10, 11, 233834), (50, 10, 11, 484967), (51, 9, 11, 868635), (52, 11, 11, 0), (53, 11, 12, 234539), (54, 11, 12, 486141), (55, 10, 12, 870036), (56, 12, 12, 0), (57, 12, 13, 234806), (58, 12, 13, 486854), (59, 11, 13, 871159), (60, 13, 13, 0), (61, 13, 14, 309839), (62, 12, 14, 852332), (63, 14, 14, 0)
+]
+
+def s2Table5065Ref : List (Nat × Nat) := [
+  (126625570826866, 16033962905952),
+  (126627283329475, 16034179751595),
+  (126630137573863, 16034541170291),
+  (126634133670095, 16035047175976),
+  (126639271772273, 16035697788164),
+  (126645552078546, 16036493031946),
+  (126652974831128, 16037432937992),
+  (126661540316308, 16038517542553),
+  (126671248864478, 16039746887465),
+  (126682100850151, 16041121020151),
+  (126694096691990, 16042639993624),
+  (126707236852839, 16044303866491),
+  (126721521839752, 16046112702959),
+  (126736951327006, 16048024581585),
+  (126753492298029, 16048653284905),
+  (126771112936287, 16047325685557),
+  (126789791019196, 16044042182292),
+  (126809501895039, 16038805208387),
+  (126830218567019, 16031619228565),
+  (126851911787783, 16022490730585),
+  (126874550163816, 16011428211480),
+  (126898100269011, 15998442158523),
+  (126922526766686, 15983545024953),
+  (126947792539245, 15966751200579),
+  (126973858824622, 15948076977346),
+  (127000685358636, 15927540510042),
+  (127028230522324, 15905161772267),
+  (127056451493299, 15880962507882),
+  (127085304400203, 15854966178122),
+  (127114744479257, 15827197904616),
+  (127144726231986, 15797684408544),
+  (127175203583143, 15766453946207),
+  (127206130037937, 15733536241276),
+  (127237458837656, 15698962414019),
+  (127269143112833, 15662764907807),
+  (127301136033149, 15624977413201),
+  (127333390953299, 15585634789964),
+  (127365861554123, 15544772987288),
+  (127398501978348, 15502428962602),
+  (127431266960348, 15458640599251),
+  (127464111949414, 15413446623415),
+  (127496993226056, 15366886520551),
+  (127529868010973, 15319000451711),
+  (127562694566354, 15269829170031),
+  (127595432289265, 15219413937693),
+  (127628041796931, 15167796443667),
+  (127660485003802, 15115018722492),
+  (127692725190336, 15061123074381),
+  (127724727063497, 15006151986893),
+  (127756456809042, 14950148058412),
+  (127787882135685, 14893153923638),
+  (127818972311315, 14835212181314),
+  (127849698191461, 14776365324354),
+  (127880032240252, 14716655672536),
+  (127909948544150, 14656125307916),
+  (127939422818759, 14594816013083),
+  (127968432409062, 14532769212354),
+  (127996956283427, 14470025916014),
+  (128024975021773, 14406626667657),
+  (128052470798274, 14342611494680),
+  (128079427359008, 14278019861983),
+  (128105829994955, 14212890628863),
+  (128131665510751, 14147262009131),
+  (128156922189595, 14081171534428)
 ]
 
 def range64 : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
@@ -161,21 +255,23 @@ def pow2kFloorGen (sNum sDen k scale cap : Nat) : Nat :=
   loop k ((sNum * scale) / sDen)
 
 def checkDynBall (bN bD rN rD sN sD qN qD dN dD gM nM hS kE scE capE : Nat) : Bool :=
-  let n0 := 4 * (2 ^ kE)
-  let kt := n0 / 16
-  let sp := pow2kFloorGen sN sD kE (10 ^ scE) (10 ^ capE)
-  let p2 := 2 ^ (natMin 800 kt)
-  let vq := (256 * n0) ^ 4
-  let prefNum := dN * gM * (6 * bN * rD + rN * bD) * qD
-  let prefDen := dD * bD * rD * nM * (qD - qN)
-  let nsp3 := (512 * n0) ^ 3
-  Nat.ble (8 * (hS + 3)) n0 &&
-  Nat.ble 400 kt &&
-  natLt 0 sp &&
-  Nat.ble (27 * vq * 4 * rN) (5 * rD * p2) &&
-  Nat.ble (27 * vq * prefNum * (n0 ^ 4)) (80 * prefDen * sp) &&
-  Nat.ble (1000 * 8 * nsp3 * n0 * rN) (rD * p2) &&
-  Nat.ble (1000 * 2 * prefNum * nsp3 * (n0 * n0)) (12 * prefDen * sp)
+  if !natLt qN qD then false
+  else
+    let n0 := 4 * (2 ^ kE)
+    let kt := n0 / 16
+    let sp := pow2kFloorGen sN sD kE (10 ^ scE) (10 ^ capE)
+    let p2 := 2 ^ (natMin 800 kt)
+    let vq := (256 * n0) ^ 4
+    let prefNum := dN * gM * (6 * bN * rD + rN * bD) * qD
+    let prefDen := dD * bD * rD * nM * (qD - qN)
+    let nsp3 := (512 * n0) ^ 3
+    Nat.ble (8 * (hS + 3)) n0 &&
+    Nat.ble 400 kt &&
+    natLt 0 sp &&
+    Nat.ble (27 * vq * 4 * rN) (5 * rD * p2) &&
+    Nat.ble (27 * vq * prefNum * (n0 ^ 4)) (80 * prefDen * sp) &&
+    Nat.ble (1000 * 8 * nsp3 * n0 * rN) (rD * p2) &&
+    Nat.ble (1000 * 2 * prefNum * nsp3 * (n0 * n0)) (12 * prefDen * sp)
 
 def strip1L04735OK : Bool :=
   let Ani := 43761488
@@ -271,36 +367,45 @@ def strip1L04735OK : Bool :=
   Nat.ble (8000 * Yi + 947 * 12 * Pi) (8000 * 19 * D) &&
   Nat.ble (8000 * Ye + 947 * 12 * Pe) (8000 * 19 * D) &&
   Nat.ble Zi (19 * D) && Nat.ble Ze (19 * D) &&
-   natLt subTerm denCommon && q17OK aNn aDn && q17OK aNp aDp
+  Nat.ble tauDen tauNum && natLt subTerm denCommon && q17OK aNn aDn && q17OK aNp aDp
 
 def front1ExitAndRow1912ClosureOK : Bool :=
-  let sq12OK := natLt (10 ^ 20) (12 * 2886751346 * 2886751346)
+  let sq12OK := natLt (10 ^ 48) (12 * 288675134594812882254575 * 288675134594812882254575)
   let hullOK := allTail (fun w => match w with | (q, r1, r2, th6) =>
-    let bHi := s2BinHi 2419 5000 q (10 ^ 12)
-    let p1 := getPairAt hull04838 r1
-    let p2 := getPairAt hull04838 r2
-    Nat.ble th6 1000000 &&
-    Nat.ble (bHi.1 * 1000) ((1000000 - th6) * p1.1 + th6 * p2.1) &&
-    Nat.ble (bHi.2 * 1000) ((1000000 - th6) * p1.2 + th6 * p2.2)) hullWitnesses04838
-  let maxPair5065 := foldlTail (fun acc q =>
-    let bHi := s2BinHi 1013 2000 q (10 ^ 15)
-    (natMax acc.1 bHi.1, natMax acc.2 bHi.2)) range64 (0, 0)
-  let csMax5065 := maxPair5065.1
-  let ccMax5065 := maxPair5065.2
-  let uN := 1013; let uD := 8000
-  let tail5065OK :=
-    natLt (csMax5065 * (uD * uD - uN * uN)) (uN * uD * (10 ^ 15)) &&
-    natLt (ccMax5065 * (uD * uD - uN * uN)) (uN * uN * (10 ^ 15)) &&
-    natLt (2 * (1013 ^ 102)) (1020 ^ 102)
-  let nBig := 2 ^ 40
-  let bBig := 6 * nBig * nBig + 2 * nBig
-  let hBig := nBig + 3
-  let nmBig := nBig * (nBig + 1)
-  let dynOK :=
-    checkDynBall 947 2000 1 512 100001 100000 9995 10000 (2 * (4 * 512 * 513 + 4 * 512 * 512)) 1 2 (512 * 513) 515 25 18 95 &&
-    checkDynBall 2419 5000 1 25600000 88001 88000 1999 2000 (2 * (144 * 43 + 256 * 25)) 25 1 72 11 29 18 95 &&
-    checkDynBall 1013 2000 1 (64000 * bBig) (8000 * hBig + 1) (8000 * hBig) 1999 2000 (2 * (6 * nmBig + 4 * nBig * nBig)) 1 1 nmBig hBig 64 30 250
-  sq12OK && hullOK && tail5065OK && strip1L04735OK && dynOK
+    match s2BinHi36 2419 5000 q (10 ^ 12) with
+    | (okB, csB, ccB) =>
+      let p1 := getPairAt hull04838 r1
+      let p2 := getPairAt hull04838 r2
+      okB && Nat.ble th6 1000000 &&
+      Nat.ble (csB * 1000) ((1000000 - th6) * p1.1 + th6 * p2.1) &&
+      Nat.ble (ccB * 1000) ((1000000 - th6) * p1.2 + th6 * p2.2)) hullWitnesses04838
+  let s2BulkAgg := foldlTail (fun acc q =>
+    match acc, s2BinHi36 1013 2000 q (10 ^ 15), getPairAt s2Table5065Ref q with
+    | (okAcc, csMx, ccMx, sumMx), (okB, csB, ccB), (refCs, refCc) =>
+      let okNow := okAcc && okB && Nat.ble csB refCs && Nat.ble ccB refCc
+      (okNow, natMax csMx csB, natMax ccMx ccB, natMax sumMx (csB + ccB))) range64 (true, 0, 0, 0)
+  match s2BulkAgg with
+  | (s2RefOK, csMax5065, ccMax5065, cSumMax5065) =>
+    let capsRefOK :=
+      Nat.beq s2Table5065Ref.length 64 &&
+      Nat.ble csMax5065 128156922189595 && Nat.ble ccMax5065 16048653284905 && Nat.ble cSumMax5065 142942410640530
+    let yN := 51; let yD := 400; let uN := 1013; let uD := 8000
+    let tail5065OK :=
+      natLt (yN * yN) (yD * yD) && natLt (uN * uN) (uD * uD) &&
+      natLt (csMax5065 * (yD * yD - yN * yN) * uD) (uN * (yD * yD) * (10 ^ 15)) &&
+      natLt (ccMax5065 * (yD * yD - yN * yN) * (uD * uD)) ((uN * uN) * (yD * yD) * (10 ^ 15)) &&
+      natLt (csMax5065 * (uD * uD - uN * uN)) (uN * uD * (10 ^ 15)) &&
+      natLt (ccMax5065 * (uD * uD - uN * uN)) (uN * uN * (10 ^ 15)) &&
+      natLt (2 * (1013 ^ 102)) (1020 ^ 102)
+    let nBig := 2 ^ 40
+    let bBig := 6 * nBig * nBig + 2 * nBig
+    let hBig := nBig + 3
+    let nmBig := nBig * (nBig + 1)
+    let dynOK :=
+      checkDynBall 947 2000 1 512 100001 100000 9995 10000 (2 * (4 * 512 * 513 + 4 * 512 * 512)) 1 2 (512 * 513) 515 25 18 95 &&
+      checkDynBall 2419 5000 1 25600000 88001 88000 1999 2000 (2 * (144 * 43 + 256 * 25)) 25 1 72 11 29 18 95 &&
+      checkDynBall 1013 2000 1 (64000 * bBig) (8000 * hBig + 1) (8000 * hBig) 1999 2000 (2 * (6 * nmBig + 4 * nBig * nBig)) 1 1 nmBig hBig 64 30 250
+    sq12OK && hullOK && s2RefOK && capsRefOK && tail5065OK && strip1L04735OK && dynOK
 
 -- ============================================================================
 -- Part 2: Attack Front 2 (`Theorem 3.2` — 31-Link Star RG Entry at 21/100)
@@ -345,6 +450,40 @@ def mNum31 : List (List Nat) := [
   [0, 88641, 177723, 89082, 88641, 88641, 88641, 443205, 178164, 89082, 0, 0, 88641, 177723, 89082, 89082, 89082, 88641, 443205, 89082, 178164, 356328, 177282, 88641, 353241, 355887, 356328, 177282, 353241, 353241, 89082]
 ]
 
+def mShellNum31 : List (List Nat) := [
+  [105840, 105840, 105840, 105840, 97020, 423360, 485100, 97020, 0, 0, 105840, 423360, 211680, 105840, 105840, 202860, 194040, 414540, 194040, 0, 0, 0, 105840, 211680, 0, 0, 0, 0, 105840, 202860, 0],
+  [105840, 105840, 361620, 97020, 361620, 361620, 194040, 361620, 0, 0, 0, 105840, 97020, 0, 0, 0, 0, 105840, 0, 105840, 0, 202860, 423360, 97020, 485100, 211680, 0, 97020, 97020, 97020, 97020],
+  [105840, 361620, 105840, 105840, 105840, 97020, 423360, 485100, 105840, 0, 0, 105840, 194040, 202860, 0, 0, 0, 0, 0, 423360, 105840, 211680, 414540, 194040, 97020, 105840, 211680, 0, 0, 105840, 202860],
+  [105840, 97020, 105840, 105840, 361620, 485100, 97020, 423360, 0, 105840, 0, 0, 0, 0, 423360, 105840, 211680, 105840, 211680, 105840, 202860, 194040, 0, 0, 0, 414540, 194040, 97020, 202860, 0, 105840],
+  [97020, 361620, 105840, 361620, 105840, 361620, 361620, 194040, 0, 0, 0, 0, 0, 0, 105840, 0, 202860, 211680, 0, 105840, 0, 97020, 105840, 0, 97020, 423360, 97020, 485100, 97020, 97020, 97020],
+  [423360, 361620, 97020, 485100, 361620, 105840, 361620, 361620, 0, 0, 0, 105840, 0, 0, 105840, 0, 105840, 423360, 105840, 0, 0, 0, 211680, 202860, 97020, 105840, 0, 97020, 485100, 97020, 97020],
+  [485100, 194040, 423360, 97020, 361620, 361620, 105840, 361620, 0, 0, 0, 105840, 105840, 0, 0, 0, 0, 105840, 0, 105840, 0, 0, 423360, 105840, 97020, 211680, 202860, 97020, 97020, 485100, 97020],
+  [97020, 361620, 485100, 423360, 194040, 361620, 361620, 105840, 0, 0, 0, 0, 0, 0, 105840, 0, 0, 211680, 202860, 105840, 0, 105840, 105840, 0, 97020, 423360, 105840, 97020, 97020, 97020, 485100],
+  [0, 0, 105840, 0, 0, 0, 0, 0, 105840, 273420, 273420, 0, 485100, 317520, 97020, 308700, 97020, 0, 105840, 928200, 88200, 361620, 97020, 97020, 97020, 97020, 414540, 194040, 0, 105840, 211680],
+  [0, 0, 0, 105840, 0, 0, 0, 0, 273420, 105840, 273420, 97020, 97020, 308700, 928200, 88200, 361620, 97020, 414540, 0, 317520, 485100, 0, 105840, 202860, 97020, 97020, 97020, 211680, 0, 105840],
+  [105840, 0, 0, 0, 0, 0, 0, 0, 273420, 273420, 105840, 928200, 361620, 88200, 0, 317520, 485100, 97020, 97020, 97020, 308700, 97020, 97020, 414540, 194040, 0, 105840, 202860, 105840, 211680, 0],
+  [423360, 105840, 105840, 0, 0, 105840, 105840, 0, 0, 97020, 928200, 0, 361620, 928200, 0, 105840, 97020, 485100, 97020, 0, 0, 0, 485100, 423360, 97020, 0, 0, 0, 105840, 105840, 0],
+  [211680, 97020, 194040, 0, 0, 0, 105840, 0, 485100, 97020, 361620, 361620, 105840, 361620, 0, 105840, 97020, 97020, 97020, 97020, 97020, 97020, 361620, 194040, 361620, 0, 105840, 97020, 105840, 423360, 97020],
+  [105840, 0, 202860, 0, 0, 0, 0, 0, 317520, 308700, 88200, 928200, 361620, 105840, 0, 317520, 97020, 97020, 485100, 105840, 317520, 105840, 97020, 414540, 194040, 0, 105840, 0, 105840, 211680, 202860],
+  [105840, 0, 0, 423360, 105840, 105840, 0, 105840, 97020, 928200, 0, 0, 0, 0, 0, 928200, 361620, 485100, 423360, 0, 105840, 97020, 0, 0, 0, 485100, 97020, 97020, 105840, 0, 105840],
+  [202860, 0, 0, 105840, 0, 0, 0, 0, 308700, 88200, 317520, 105840, 105840, 317520, 928200, 105840, 361620, 97020, 414540, 0, 317520, 97020, 0, 105840, 0, 97020, 485100, 97020, 211680, 202860, 105840],
+  [194040, 0, 0, 211680, 202860, 105840, 0, 0, 97020, 361620, 485100, 97020, 97020, 97020, 361620, 361620, 105840, 361620, 194040, 0, 105840, 97020, 0, 105840, 97020, 97020, 97020, 485100, 423360, 97020, 105840],
+  [414540, 105840, 0, 105840, 211680, 423360, 105840, 211680, 0, 97020, 97020, 485100, 97020, 97020, 485100, 97020, 361620, 105840, 361620, 0, 0, 0, 202860, 105840, 194040, 202860, 0, 97020, 414540, 194040, 97020],
+  [194040, 0, 0, 211680, 0, 105840, 0, 202860, 105840, 414540, 97020, 97020, 97020, 485100, 423360, 414540, 194040, 361620, 105840, 0, 105840, 105840, 0, 105840, 97020, 105840, 105840, 105840, 423360, 97020, 485100],
+  [0, 105840, 423360, 105840, 105840, 0, 105840, 105840, 928200, 0, 97020, 0, 97020, 105840, 0, 0, 0, 0, 0, 0, 928200, 361620, 485100, 97020, 97020, 485100, 423360, 97020, 0, 105840, 105840],
+  [0, 0, 105840, 202860, 0, 0, 0, 0, 88200, 317520, 308700, 0, 97020, 317520, 105840, 317520, 105840, 0, 105840, 928200, 105840, 361620, 97020, 485100, 97020, 97020, 414540, 194040, 202860, 105840, 211680],
+  [0, 202860, 211680, 194040, 97020, 0, 0, 105840, 361620, 485100, 97020, 0, 97020, 105840, 97020, 97020, 97020, 0, 105840, 361620, 361620, 105840, 97020, 97020, 485100, 361620, 194040, 361620, 97020, 105840, 423360],
+  [105840, 423360, 414540, 0, 105840, 211680, 423360, 105840, 97020, 0, 97020, 485100, 361620, 97020, 0, 0, 0, 202860, 0, 485100, 97020, 97020, 105840, 361620, 361620, 202860, 105840, 194040, 97020, 414540, 194040],
+  [211680, 97020, 194040, 0, 0, 202860, 105840, 0, 97020, 105840, 414540, 423360, 194040, 414540, 0, 105840, 105840, 105840, 105840, 97020, 485100, 97020, 361620, 105840, 361620, 0, 105840, 97020, 485100, 423360, 97020],
+  [0, 485100, 97020, 0, 97020, 97020, 97020, 97020, 97020, 202860, 194040, 97020, 361620, 194040, 0, 0, 97020, 194040, 97020, 97020, 97020, 485100, 361620, 361620, 105840, 97020, 105840, 361620, 361620, 194040, 361620],
+  [0, 211680, 105840, 414540, 423360, 105840, 211680, 423360, 97020, 97020, 0, 0, 0, 0, 485100, 97020, 97020, 202860, 105840, 485100, 97020, 361620, 202860, 0, 97020, 105840, 361620, 361620, 194040, 97020, 414540],
+  [0, 0, 211680, 194040, 97020, 0, 202860, 105840, 414540, 97020, 105840, 0, 105840, 105840, 97020, 485100, 97020, 0, 105840, 423360, 414540, 194040, 105840, 105840, 105840, 361620, 105840, 361620, 97020, 485100, 423360],
+  [0, 97020, 0, 97020, 485100, 97020, 97020, 97020, 194040, 97020, 202860, 0, 97020, 0, 97020, 97020, 485100, 97020, 105840, 97020, 194040, 361620, 194040, 97020, 361620, 361620, 361620, 105840, 361620, 361620, 194040],
+  [105840, 97020, 0, 202860, 97020, 485100, 97020, 97020, 0, 211680, 105840, 105840, 105840, 105840, 105840, 211680, 423360, 414540, 423360, 0, 202860, 97020, 97020, 485100, 361620, 194040, 97020, 361620, 105840, 361620, 361620],
+  [202860, 97020, 105840, 0, 97020, 97020, 485100, 97020, 105840, 0, 211680, 105840, 423360, 211680, 0, 202860, 97020, 194040, 97020, 105840, 105840, 105840, 414540, 423360, 194040, 97020, 485100, 361620, 361620, 105840, 361620],
+  [0, 97020, 202860, 105840, 97020, 97020, 97020, 485100, 211680, 105840, 0, 0, 97020, 202860, 105840, 105840, 105840, 97020, 485100, 105840, 211680, 423360, 194040, 97020, 361620, 414540, 423360, 194040, 361620, 361620, 105840]
+]
+
 def range31 : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
 
 def dotNatList (xs ys : List Nat) : Nat :=
@@ -362,49 +501,52 @@ def oscDirData : List (Nat × Nat × Nat × List Nat × List Nat × List Nat) :=
 ]
 
 def front2Lc2StarRgEntryOK : Bool :=
-  -- 1) Machin bound `pi / 2 < 1571 / 1000`:
-  let machinOK := natLt ((16 * 9253 * 3 * (239 ^ 4) - 4 * 46875 * (3 * (239 ^ 3) - 1)) * 1000) (1571 * 2 * 46875 * 3 * (239 ^ 4))
-  -- 2) All 31 linear supersolution inequalities `z_s >= k_br + M_s * z_s`:
+  let machinA := 16 * 9253 * 3 * (239 ^ 4)
+  let machinB := 4 * 46875 * (3 * (239 ^ 3) - 1)
+  let machinOK := natLt 1 (3 * (239 ^ 3)) && natLt machinB machinA && natLt ((machinA - machinB) * 1000) (1571 * 2 * 46875 * 3 * (239 ^ 4))
   let rec checkZ : List Nat → List Nat → List Nat → List (List Nat) → Bool
     | [], _, _, _ => true
     | zi :: zs, rdi :: rds, ki :: ks, mrow :: mrows =>
-      if Nat.ble (ki * 10000000 + dotNatList mrow zNum31) (zi * rdi) then
+      if natLt 0 rdi && Nat.ble (ki * 10000000 + dotNatList mrow zNum31) (zi * rdi) then
         checkZ zs rds ks mrows
       else false
     | _, _, _, _ => false
   let zOK := checkZ zNum31 rowDen31 kbrNum31 mNum31
-  -- 3) Left Perron-Frobenius column contraction `q_surv < 3 / 10`:
   let dPf := 10 ^ 15
+  let rec sumRows (kc : Nat) : List Nat → List Nat → List (List Nat) → Nat → Nat
+    | wi :: ws, rdi :: rds, mrow :: mrows, acc =>
+      sumRows kc ws rds mrows (acc + ceilDiv (wi * (getNatAt mrow kc) * dPf) rdi)
+    | _, _, _, acc => acc
   let pfOK := allTail (fun kc =>
     let wk := getNatAt wInt31 kc
-    let rec sumRows : List Nat → List Nat → List (List Nat) → Nat → Nat
-      | wi :: ws, rdi :: rds, mrow :: mrows, acc =>
-        sumRows ws rds mrows (acc + ceilDiv (wi * (getNatAt mrow kc) * dPf) rdi)
-      | _, _, _, acc => acc
-    natLt (10 * sumRows wInt31 rowDen31 mNum31 0) (3 * wk * dPf)) range31
-  -- 4) Bessel bound on `m(6 * 21/100)` and `rho_s < 955 / 1000`:
-  let l1_6b := (besselIv24 1 126 100).1
-  let h2_6b := (besselIv24 2 126 100).2
-  let m6_12 := ceilDiv (h2_6b * (10 ^ 12)) l1_6b
-  let bQuarter12 := (21 * (10 ^ 12)) / 400
-  let rhoOK := allTail (fun dRec => match dRec with | (db, ds, dd, ob, os, oo) =>
-    let dir12 :=
-      ceilDiv (db * 21 * m6_12) 10000 +
-      ceilDiv (ds * 21 * (m6_12 + bQuarter12)) 10000 +
-      ceilDiv (dd * 441 * (10 ^ 12)) 4000000
-    let rec sumOsc : List Nat → List Nat → List Nat → List Nat → Nat → Nat
-      | b :: bs, s :: ss, o :: os_, z :: zs, acc =>
-        let oix :=
-          ceilDiv (b * 21 * (10 ^ 12)) 10000 +
-          ceilDiv (s * 21 * (m6_12 + bQuarter12)) 10000 +
-          ceilDiv (o * 441 * (10 ^ 12)) 4000000
-        sumOsc bs ss os_ zs (acc + ceilDiv (oix * z) 10000000)
-      | _, _, _, _, acc => acc
-    natLt (1571 * (dir12 + sumOsc ob os oo zNum31 0)) (955 * (10 ^ 12))) oscDirData
-  machinOK && zOK && pfOK && rhoOK
+    natLt (10 * sumRows kc wInt31 rowDen31 mNum31 0) (3 * wk * dPf)) range31
+  let pfShellOK := natLt (101 ^ 4) (120 * (100 ^ 3)) && allTail (fun kc =>
+    let wk := getNatAt wInt31 kc
+    natLt (20 * sumRows kc wInt31 rowDen31 mShellNum31 0) (7 * wk * dPf)) range31
+  match besselIv36 1 126 100, besselIv36 2 126 100 with
+  | (ok1, l1_6b, _), (ok2, _, h2_6b) =>
+    if (!ok1) || (!ok2) || Nat.beq l1_6b 0 then false
+    else
+      let m6_12 := ceilDiv (h2_6b * (10 ^ 12)) l1_6b
+      let bQuarter12 := (21 * (10 ^ 12)) / 400
+      let rhoOK := allTail (fun dRec => match dRec with | (db, ds, dd, ob, os, oo) =>
+        let dir12 :=
+          ceilDiv (db * 21 * m6_12) 10000 +
+          ceilDiv (ds * 21 * (m6_12 + bQuarter12)) 10000 +
+          ceilDiv (dd * 441 * (10 ^ 12)) 4000000
+        let rec sumOsc : List Nat → List Nat → List Nat → List Nat → Nat → Nat
+          | b :: bs, s :: ss, o :: os_, z :: zs, acc =>
+            let oix :=
+              ceilDiv (b * 21 * (10 ^ 12)) 10000 +
+              ceilDiv (s * 21 * (m6_12 + bQuarter12)) 10000 +
+              ceilDiv (o * 441 * (10 ^ 12)) 4000000
+            sumOsc bs ss os_ zs (acc + ceilDiv (oix * z) 10000000)
+          | _, _, _, _, acc => acc
+        natLt (1571 * (dir12 + sumOsc ob os oo zNum31 0)) (955 * (10 ^ 12))) oscDirData
+      machinOK && zOK && pfOK && pfShellOK && rhoOK
 
 -- ============================================================================
--- Part 3: Attack Front 3 (`Theorems 4.1-4.3` — 18/25 Buffer & 49 Free-Group Lassos)
+-- Part 3: Attack Front 3 (`Theorems 4.1-4.3` — 18/25 Buffer, Collars & 49 Lassos)
 -- ============================================================================
 
 structure Vtx4 where
@@ -415,6 +557,25 @@ structure Vtx4 where
 
 def vtxEq (a b : Vtx4) : Bool :=
   Nat.beq a.x0 b.x0 && Nat.beq a.x1 b.x1 && Nat.beq a.x2 b.x2 && Nat.beq a.x3 b.x3
+
+def vtxGe1 (v : Vtx4) : Bool :=
+  Nat.ble 1 v.x0 && Nat.ble 1 v.x1 && Nat.ble 1 v.x2 && Nat.ble 1 v.x3
+
+def inCube23 (v : Vtx4) : Bool :=
+  (Nat.beq v.x0 2 || Nat.beq v.x0 3) &&
+  (Nat.beq v.x1 2 || Nat.beq v.x1 3) &&
+  (Nat.beq v.x2 2 || Nat.beq v.x2 3) &&
+  (Nat.beq v.x3 2 || Nat.beq v.x3 3)
+
+def memVtx (x : Vtx4) : List Vtx4 → Bool
+  | [] => false
+  | y :: ys => if vtxEq x y then true else memVtx x ys
+
+def orbEq (a b : Vtx4 × Nat) : Bool := vtxEq a.1 b.1 && Nat.beq a.2 b.2
+
+def memOrb (x : Vtx4 × Nat) : List (Vtx4 × Nat) → Bool
+  | [] => false
+  | y :: ys => if orbEq x y then true else memOrb x ys
 
 def stepV4 (v : Vtx4) (mu : Nat) (pos : Bool) : Vtx4 :=
   match mu, pos with
@@ -447,12 +608,6 @@ def revInvPath (xs : List DirEdge4) : List DirEdge4 :=
   let rec loop : List DirEdge4 → List DirEdge4 → List DirEdge4
     | [], acc => acc
     | e :: es, acc => loop es (invDirEdge e :: acc)
-  loop xs []
-
-def revList {α : Type} (xs : List α) : List α :=
-  let rec loop : List α → List α → List α
-    | [], acc => acc
-    | x :: xr, acc => loop xr (x :: acc)
   loop xs []
 
 def freeReduce (word : List DirEdge4) : List DirEdge4 :=
@@ -491,6 +646,63 @@ def expandLassos : List (List DirEdge4 × Vtx4 × Nat × Nat × Bool) → List D
     match item with
     | (pref, z, mu, nu, posOr) =>
       pref ++ plaqBdry z mu nu posOr ++ revInvPath pref ++ expandLassos rest
+
+def treeEdges15 : List (Vtx4 × Nat) := [
+  (⟨2, 2, 2, 2⟩, 0), (⟨2, 2, 2, 2⟩, 1), (⟨2, 2, 2, 2⟩, 2), (⟨2, 2, 2, 2⟩, 3), (⟨2, 2, 2, 3⟩, 0), (⟨2, 2, 2, 3⟩, 2), (⟨2, 2, 3, 2⟩, 0), (⟨2, 2, 3, 2⟩, 1), (⟨2, 2, 3, 3⟩, 0), (⟨2, 2, 3, 3⟩, 1), (⟨2, 3, 2, 2⟩, 0), (⟨2, 3, 2, 2⟩, 3), (⟨2, 3, 2, 3⟩, 0), (⟨2, 3, 3, 2⟩, 0), (⟨3, 2, 3, 3⟩, 1)
+]
+
+def bridgeOrbits4 : List (Vtx4 × Nat) := [
+  (⟨3, 2, 2, 2⟩, 0), (⟨2, 3, 2, 2⟩, 1), (⟨2, 2, 3, 2⟩, 2), (⟨2, 2, 2, 3⟩, 3)
+]
+
+def modCellOrb (e : DirEdge4) : Vtx4 × Nat :=
+  (⟨(e.base.x0 % 2) + 2, (e.base.x1 % 2) + 2, (e.base.x2 % 2) + 2, (e.base.x3 % 2) + 2⟩, e.mu)
+
+def inForestF (e : DirEdge4) : Bool := memOrb (modCellOrb e) treeEdges15
+def inBridgeF (e : DirEdge4) : Bool := memOrb (modCellOrb e) bridgeOrbits4
+
+def growTreeReach (vis : List Vtx4) : List Vtx4 :=
+  foldlTail (fun acc em =>
+    let u := em.1
+    let v := stepV4 u em.2 true
+    let acc1 := if memVtx u acc && (!memVtx v acc) then v :: acc else acc
+    if memVtx v acc1 && (!memVtx u acc1) then u :: acc1 else acc1) treeEdges15 vis
+
+def tree15SpanningOK : Bool :=
+  let rec iter15 : Nat → List Vtx4 → List Vtx4
+    | 0, vis => vis
+    | k + 1, vis => iter15 k (growTreeReach vis)
+  Nat.beq treeEdges15.length 15 &&
+  allTail (fun em => inCube23 em.1 && inCube23 (stepV4 em.1 em.2 true) && (!memOrb em bridgeOrbits4)) treeEdges15 &&
+  Nat.beq (iter15 15 [⟨2, 2, 2, 2⟩]).length 16
+
+def isTargetC0 (e : DirEdge4) : Bool :=
+  e.pos && inCube23 e.base && (!memOrb (e.base, e.mu) treeEdges15) && (!memOrb (e.base, e.mu) bridgeOrbits4)
+
+def extractWalkTarget (gamma : List DirEdge4) : Bool × Bool × (Vtx4 × Nat) :=
+  match filterTail (fun e => !inForestF e) gamma with
+  | [e1] =>
+    if isTargetC0 e1 then (true, false, (e1.base, e1.mu))
+    else (false, false, (⟨0, 0, 0, 0⟩, 0))
+  | [e1, e2] =>
+    if isTargetC0 e1 && (!e2.pos) && inBridgeF e2 then (true, true, (e1.base, e1.mu))
+    else if isTargetC0 e2 && (!e1.pos) && inBridgeF e1 then (true, true, (e2.base, e2.mu))
+    else (false, false, (⟨0, 0, 0, 0⟩, 0))
+  | _ => (false, false, (⟨0, 0, 0, 0⟩, 0))
+
+def collarWitnesses8 : List (Nat × Nat × Nat × Nat) := [
+  (3, 20, 1, 23321774), (3, 20, 3, 28504388), (3, 20, 6, 36278308), (3, 20, 2800, 7276389134), (1, 2, 1, 6996542), (1, 2, 3, 8551326), (1, 2, 6, 10883502), (1, 2, 2800, 2182916750)
+]
+
+def coreTvCollarOK : Bool :=
+  let shellSumOK := natLt (192 * 10000) (293 * 6561)
+  let exp7_10OK := natLt (2 * 6000) (6000 + 4200 + 1470 + 343)
+  let cPairOK := natLt (2 * 373 * 162 * 257 * 257) (256 * 25 * 2 * 771200)
+  let wOK := allTail (fun w => match w with | (maN, maD, bExp, lSep) =>
+    Nat.ble 14 lSep &&
+    Nat.ble (14 * 555280 * maD) (5 * maN * lSep) &&
+    Nat.ble (7 * (bExp + 8) * 555280 * maD) (10 * maN * (lSep - 13))) collarWitnesses8
+  shellSumOK && exp7_10OK && cPairOK && wOK
 
 def lassoRecords45 : List (List DirEdge4 × List (List DirEdge4 × Vtx4 × Nat × Nat × Bool)) := [
   ([⟨⟨2, 2, 2, 2⟩, 3, true⟩, ⟨⟨2, 2, 2, 3⟩, 1, true⟩, ⟨⟨2, 3, 2, 2⟩, 3, false⟩, ⟨⟨2, 2, 2, 2⟩, 1, false⟩], [([], ⟨2, 2, 2, 2⟩, 1, 3, false)]),
@@ -543,9 +755,26 @@ def lassoRecords45 : List (List DirEdge4 × List (List DirEdge4 × Vtx4 × Nat �
 def front3WittenAnd49LassosOK : Bool :=
   let bufLocOK := Nat.beq (72 * 7712 * 25) (18 * 771200) && natLt 18 25
   let twinSpinodalOK := natLt (2 * 520) (57 * 19)
-  let lassosOK := allTail (fun rec45 => match rec45 with | (gamma, ls) =>
-    walkContinuous gamma && wordEq (freeReduce (expandLassos ls)) gamma) lassoRecords45
-  bufLocOK && twinSpinodalOK && lassosOK
+  let lassoFold := foldlTail (fun st rec45 =>
+    match st, rec45 with
+    | (okSoFar, seen), (gamma, ls) =>
+      let coordsOK := allTail (fun e => vtxGe1 e.base) gamma &&
+        allTail (fun it => match it with | (pref, z, mu, nu, _) =>
+          natLt mu nu && natLt nu 4 && vtxGe1 z && allTail (fun pe => vtxGe1 pe.base) pref) ls
+      match extractWalkTarget gamma with
+      | (okTgt, hasBr, orb) =>
+        let bBit := if hasBr then 1 else 0
+        let sumM2 := foldlTail (fun acc it1 =>
+          match it1 with | (_, z1, m1, n1, _) =>
+            acc + foldlTail (fun c it2 =>
+              match it2 with | (_, z2, m2, n2, _) =>
+                if vtxEq z1 z2 && Nat.beq m1 m2 && Nat.beq n1 n2 then c + 1 else c) ls 0) ls 0
+        let okHere :=
+          okSoFar && coordsOK && okTgt && (!memOrb orb seen) &&
+          Nat.ble ls.length 14 && Nat.ble (ls.length + bBit) 15 && Nat.ble (sumM2 + bBit) 17 &&
+          walkContinuous gamma && wordEq (freeReduce (expandLassos ls)) gamma
+        (okHere, orb :: seen)) lassoRecords45 (true, [])
+  bufLocOK && twinSpinodalOK && coreTvCollarOK && tree15SpanningOK && lassoFold.1 && Nat.beq lassoFold.2.length 45
 
 -- ============================================================================
 -- Part 4: Attack Front 4 (`Theorems 5.1-5.2` — Check 1966 & Nielsen-Olesen Saddle)
@@ -629,51 +858,53 @@ def buildPowNatS (mMax base : Nat) : List SInt :=
 
 def checkJetWitness (mBox sN sD : Nat) (is4D : Bool) (thrN thrD : Nat)
     (p1r p1i p2r p2i : List (List SInt)) : Bool :=
-  let dS := sD * sD + sN * sN
-  let cf := sOfNat (sD * sD - sN * sN)
-  let sf := sOfNat (2 * sN * sD)
-  let powCS := buildPowCS mBox cf sf
-  let powDS2 := buildPowNatS mBox (dS * dS)
-  let zeroS := sOfNat 0
-  let bg1 : QuatS := ⟨sOfNat 1, zeroS, zeroS, zeroS⟩
-  let jU1 (x1 x2 : Nat) : JetS :=
-    if natLt 0 x1 && natLt x1 mBox && natLt 0 x2 && natLt x2 mBox then
-      mkLinkJet bg1 (getSInt2D p1r x1 x2) (getSInt2D p1i x1 x2)
-    else mkLinkJet bg1 zeroS zeroS
-  let jU2 (x1 x2 : Nat) : JetS :=
-    let cs := getCSAt powCS x1
-    let bg2 : QuatS := ⟨cs.1, zeroS, zeroS, cs.2⟩
-    if natLt 0 x1 && natLt x1 mBox && natLt 0 x2 && natLt x2 mBox then
-      mkLinkJet bg2 (getSInt2D p2r x1 x2) (getSInt2D p2i x1 x2)
-    else mkLinkJet bg2 zeroS zeroS
-  let rec mkRange : Nat → List Nat → List Nat
-    | 0, acc => acc
-    | k + 1, acc => mkRange k (k :: acc)
-  let gridAll := mkRange mBox []
-  let gridInt := match gridAll with | [] => [] | _ :: tl => tl
-  let normSq := foldlTail (fun acc1 x1 =>
-    foldlTail (fun acc2 x2 =>
-      let u1 := (getSInt2D p1r x1 x2).mag; let v1 := (getSInt2D p1i x1 x2).mag
-      let u2 := (getSInt2D p2r x1 x2).mag; let v2 := (getSInt2D p2i x1 x2).mag
-      acc2 + u1 * u1 + v1 * v1 + u2 * u2 + v2 * v2) gridInt acc1) gridInt 0
-  let resPair := foldlTail (fun st1 x1 =>
-    let wt := getSIntAt powDS2 (mBox - 1 - x1)
-    foldlTail (fun st2 x2 =>
-      let jUp := jetMul (jetMul (jU1 x1 x2) (jU2 (x1 + 1) x2)) (jetMul (jetConj (jU1 x1 (x2 + 1))) (jetConj (jU2 x1 x2)))
-      let okNow := st2.1 && sEqZero jUp.j1.w
-      (okNow, sAdd st2.2 (sMul wt (sNeg jUp.j2.w)))) gridAll st1) gridAll (true, zeroS)
-  let allFirstZero := resPair.1
-  let sumNegJ2 := resPair.2
-  let denR := normSq * (dS ^ (2 * mBox - 1))
-  if (!allFirstZero) || (!sumNegJ2.neg) || Nat.beq normSq 0 then false
+  if (!natLt 0 mBox) || (!natLt (sN * sN) (sD * sD)) then false
   else
-    let posAbs := sumNegJ2.mag
-    if is4D then
-      let kpN := 2 * 1571 * 1571
-      let kpD := 250000 * mBox * mBox
-      natLt ((kpN * thrD + thrN * kpD) * denR) (posAbs * kpD * thrD)
+    let dS := sD * sD + sN * sN
+    let cf := sOfNat (sD * sD - sN * sN)
+    let sf := sOfNat (2 * sN * sD)
+    let powCS := buildPowCS mBox cf sf
+    let powDS2 := buildPowNatS mBox (dS * dS)
+    let zeroS := sOfNat 0
+    let bg1 : QuatS := ⟨sOfNat 1, zeroS, zeroS, zeroS⟩
+    let jU1 (x1 x2 : Nat) : JetS :=
+      if natLt 0 x1 && natLt x1 mBox && natLt 0 x2 && natLt x2 mBox then
+        mkLinkJet bg1 (getSInt2D p1r x1 x2) (getSInt2D p1i x1 x2)
+      else mkLinkJet bg1 zeroS zeroS
+    let jU2 (x1 x2 : Nat) : JetS :=
+      let cs := getCSAt powCS x1
+      let bg2 : QuatS := ⟨cs.1, zeroS, zeroS, cs.2⟩
+      if natLt 0 x1 && natLt x1 mBox && natLt 0 x2 && natLt x2 mBox then
+        mkLinkJet bg2 (getSInt2D p2r x1 x2) (getSInt2D p2i x1 x2)
+      else mkLinkJet bg2 zeroS zeroS
+    let rec mkRange : Nat → List Nat → List Nat
+      | 0, acc => acc
+      | k + 1, acc => mkRange k (k :: acc)
+    let gridAll := mkRange mBox []
+    let gridInt := match gridAll with | [] => [] | _ :: tl => tl
+    let normSq := foldlTail (fun acc1 x1 =>
+      foldlTail (fun acc2 x2 =>
+        let u1 := (getSInt2D p1r x1 x2).mag; let v1 := (getSInt2D p1i x1 x2).mag
+        let u2 := (getSInt2D p2r x1 x2).mag; let v2 := (getSInt2D p2i x1 x2).mag
+        acc2 + u1 * u1 + v1 * v1 + u2 * u2 + v2 * v2) gridInt acc1) gridInt 0
+    let resPair := foldlTail (fun st1 x1 =>
+      let wt := getSIntAt powDS2 (mBox - 1 - x1)
+      foldlTail (fun st2 x2 =>
+        let jUp := jetMul (jetMul (jU1 x1 x2) (jU2 (x1 + 1) x2)) (jetMul (jetConj (jU1 x1 (x2 + 1))) (jetConj (jU2 x1 x2)))
+        let okNow := st2.1 && Nat.ble (x1 + 1) mBox && sEqZero jUp.j1.w
+        (okNow, sAdd st2.2 (sMul wt (sNeg jUp.j2.w)))) gridAll st1) gridAll (true, zeroS)
+    let allFirstZero := resPair.1
+    let sumNegJ2 := resPair.2
+    let denR := normSq * (dS ^ (2 * mBox - 1))
+    if (!allFirstZero) || (!sumNegJ2.neg) || Nat.beq normSq 0 then false
     else
-      natLt (thrN * denR) (posAbs * thrD)
+      let posAbs := sumNegJ2.mag
+      if is4D then
+        let kpN := 2 * 1571 * 1571
+        let kpD := 250000 * mBox * mBox
+        natLt ((kpN * thrD + thrN * kpD) * denR) (posAbs * kpD * thrD)
+      else
+        natLt (thrN * denR) (posAbs * thrD)
 
 def bump2dM12s1_36OK : Bool :=
   checkJetWitness 12 1 36 false 89 1000
@@ -895,41 +1126,48 @@ def bump4dM12s1_18OK : Bool :=
     [sOfNat 0, sNegOfNat 36, sNegOfNat 104, sOfNat 124, sOfNat 87, sNegOfNat 173, sNegOfNat 52, sOfNat 176, sOfNat 2, sNegOfNat 134, sOfNat 50, sOfNat 54]
   ]
 
-def allEllSubintervals : List (Nat × Nat × Nat × Nat × Nat × Nat × Nat) := [
-  (12, 8, 1, 9, 1, 8429, 10000),
-  (12, 9, 1, 10, 1, 1873, 2000),
-  (12, 10, 1, 11, 1, 10301, 10000),
-  (12, 11, 1, 12, 1, 5619, 5000),
-  (9, 27, 4, 15, 2, 3579, 5000),
-  (9, 15, 2, 33, 4, 3937, 5000),
-  (9, 33, 4, 9, 1, 8589, 10000)
+def allEllSubintervals : List (Nat × Nat × Nat × Nat × Nat) := [
+  (12, 8, 1, 9, 1),
+  (12, 9, 1, 10, 1),
+  (12, 10, 1, 11, 1),
+  (12, 11, 1, 12, 1),
+  (9, 27, 4, 15, 2),
+  (9, 15, 2, 33, 4),
+  (9, 33, 4, 9, 1)
 ]
 
 def checkAllEllSubivsOK : Bool :=
   let d15 := 10 ^ 15
   let pi2_15 := ceilDiv (1571 * 1571 * d15) 250000
-  allTail (fun sv => match sv with | (rm, aloN, aloD, ahiN, ahiD, sqN, sqD) =>
-    let sqOK := Nat.ble (sqD * sqD * ahiN * ahiN * (2 * rm * rm + 15)) (sqN * sqN * 240 * rm * rm * ahiD * ahiD)
+  allTail (fun sv => match sv with | (rm, aloN, aloD, ahiN, ahiD) =>
     let fmax15 := ceilDiv (ahiN * d15) (ahiD * rm * rm)
     let sr15 := ceilDiv (pi2_15 * aloD) (2 * aloN) + ceilDiv ((ahiN ^ 3) * d15) ((ahiD ^ 3) * 60 * rm * rm)
-    let sfLb15 := d15 - ceilDiv (fmax15 * fmax15) (6 * d15)
-    let brSub15 := 4 * ceilDiv (fmax15 * (ceilDiv (ahiN * d15) (ahiD * 60) + ceilDiv fmax15 4)) d15
-    let negSbp15 := (2 * sfLb15 * (d15 - brSub15)) / d15
-    let posSi15 := ceilDiv (2 * ahiN * d15) (15 * ahiD) + ceilDiv (pi2_15 * aloD) (2 * aloN) + ceilDiv pi2_15 (2 * rm)
-    let cPiLb15 := d15 - ceilDiv pi2_15 (2 * rm * rm)
-    let imPos15 := (((cPiLb15 * cPiLb15) / d15) + cPiLb15) / 2
-    let imNeg15 := ceilDiv pi2_15 (4 * rm * rm) + ceilDiv (2 * fmax15 * sqN) sqD
-    let imLb15 := imPos15 - imNeg15
-    let zeemanNeg15 := (2 * sfLb15 * imLb15) / d15
-    sqOK && natLt brSub15 d15 && natLt imNeg15 imPos15 &&
-    natLt (sr15 + posSi15 + d15 / 10) (negSbp15 + zeemanNeg15)) allEllSubintervals
+    let f2_6_15 := ceilDiv (fmax15 * fmax15) (6 * d15)
+    let sbpSub15 := ceilDiv (fmax15 * ahiN) (15 * ahiD) + ceilDiv (fmax15 * fmax15) (2 * d15)
+    let pi2_2r2_15 := ceilDiv pi2_15 (2 * rm * rm)
+    if (!natLt f2_6_15 d15) || (!natLt sbpSub15 d15) || (!natLt pi2_2r2_15 d15) then false
+    else
+      let sfLb15 := d15 - f2_6_15
+      let negSbp15 := (sfLb15 * (d15 - sbpSub15)) / d15
+      let posSi15 := ceilDiv (ahiN * d15) (15 * ahiD) + ceilDiv (pi2_15 * aloD) (2 * aloN) + pi2_2r2_15
+      let cPiLb15 := d15 - pi2_2r2_15
+      let imPos15 := ((cPiLb15 * cPiLb15) / (2 * d15)) + cPiLb15
+      let imNeg15 := (d15 / 2) + ceilDiv (fmax15 * fmax15) (2 * d15)
+      if (!natLt negSbp15 posSi15) || (!natLt imNeg15 imPos15) then false
+      else
+        let imLb15 := imPos15 - imNeg15
+        let zeemanNeg15 := (2 * sfLb15 * imLb15) / d15
+        natLt (sr15 + posSi15 + (d15 / 2)) (negSbp15 + zeemanNeg15)) allEllSubintervals
 
-def front4Check1966AndNielsenOlesenOK : Bool :=
-  let check1966OK := natLt (35 * 3) 216 && natLt 9 (2 * 8) && natLt (9 * 27) (64 * 4)
-  check1966OK && bump2dM12s1_36OK && bump2dM12s1_18OK && dir4dM8s9_100OK && bump4dM12s1_18OK && checkAllEllSubivsOK
+def front4AnalyticAndCheck1966OK : Bool :=
+  let check1966OK :=
+    natLt 1 32 &&
+    Nat.beq (32 + 32 + 1) 65 && natLt (65 * 3) 384 && natLt 65 128 &&
+    natLt 49 (2 * 72) && natLt (9 * 27) (64 * 4)
+  check1966OK && checkAllEllSubivsOK
 
 -- ============================================================================
--- Component & Master Certificate Theorems
+-- Component & Master Certificate Theorems (Split for Fast Kernel Reduction)
 -- ============================================================================
 
 theorem front1_exit_and_row1912_closure_cert : front1ExitAndRow1912ClosureOK = true := by
@@ -941,25 +1179,49 @@ theorem front2_lc2_star_rg_entry_cert : front2Lc2StarRgEntryOK = true := by
 theorem front3_witten_and_49_lassos_cert : front3WittenAnd49LassosOK = true := by
   decide +kernel
 
-theorem front4_check1966_and_nielsen_olesen_cert : front4Check1966AndNielsenOlesenOK = true := by
+theorem jet_bump2d_s1_36_cert : bump2dM12s1_36OK = true := by
+  decide +kernel
+
+theorem jet_bump2d_s1_18_cert : bump2dM12s1_18OK = true := by
+  decide +kernel
+
+theorem jet_dir4d_s9_100_cert : dir4dM8s9_100OK = true := by
+  decide +kernel
+
+theorem jet_bump4d_s1_18_cert : bump4dM12s1_18OK = true := by
+  decide +kernel
+
+theorem front4_analytic_and_check1966_cert : front4AnalyticAndCheck1966OK = true := by
   decide +kernel
 
 structure AllCruxAttackCerts : Prop where
   front1 : front1ExitAndRow1912ClosureOK = true
   front2 : front2Lc2StarRgEntryOK = true
   front3 : front3WittenAnd49LassosOK = true
-  front4 : front4Check1966AndNielsenOlesenOK = true
+  jet1   : bump2dM12s1_36OK = true
+  jet2   : bump2dM12s1_18OK = true
+  jet3   : dir4dM8s9_100OK = true
+  jet4   : bump4dM12s1_18OK = true
+  front4 : front4AnalyticAndCheck1966OK = true
 
 theorem crux_attack_master_certificate : AllCruxAttackCerts where
   front1 := front1_exit_and_row1912_closure_cert
   front2 := front2_lc2_star_rg_entry_cert
   front3 := front3_witten_and_49_lassos_cert
-  front4 := front4_check1966_and_nielsen_olesen_cert
+  jet1   := jet_bump2d_s1_36_cert
+  jet2   := jet_bump2d_s1_18_cert
+  jet3   := jet_dir4d_s9_100_cert
+  jet4   := jet_bump4d_s1_18_cert
+  front4 := front4_analytic_and_check1966_cert
 
 end CruxAttackAgy
 
 #print axioms CruxAttackAgy.front1_exit_and_row1912_closure_cert
 #print axioms CruxAttackAgy.front2_lc2_star_rg_entry_cert
 #print axioms CruxAttackAgy.front3_witten_and_49_lassos_cert
-#print axioms CruxAttackAgy.front4_check1966_and_nielsen_olesen_cert
+#print axioms CruxAttackAgy.jet_bump2d_s1_36_cert
+#print axioms CruxAttackAgy.jet_bump2d_s1_18_cert
+#print axioms CruxAttackAgy.jet_dir4d_s9_100_cert
+#print axioms CruxAttackAgy.jet_bump4d_s1_18_cert
+#print axioms CruxAttackAgy.front4_analytic_and_check1966_cert
 #print axioms CruxAttackAgy.crux_attack_master_certificate

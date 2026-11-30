@@ -469,17 +469,86 @@ def verify_rung4_combes_thomas_and_witten() -> Dict[str, object]:
             "theta_coarse_lb_float": round(float(theta_coarse_lb), 8),
         }
 
-    # Verify Theorem 4.2 Witten-Laplacian Ric_{S^3} + Hess V_q spinodal failure for TWIN:
-    # Ric_{S^3} = +2, while V''_q(theta_*) < -(57/520) * q * J (`Theorem 8.3(3)`):
-    # For all q*J >= 19: 2 - (57/520)*q*J <= 2 - 1083/520 = -43/520 < 0!
+    # Verify Theorem 4.2(2a) exact cell-forest tree-load coercivity on E \ F (`49` links per `2^4` cell):
+    # Along T_cell (15 edges in {0,1}^4 rooted at (0,0,0,0)), max path length = 4 and max edge load = 15,
+    # so sum_{w notin 2Z^4} phi(w)^2 <= 15 * ||(d_0 phi)|_F||_2^2 and ||d_0 phi||_E^2 <= 16 * 15 * ||Pi_{g_int^\perp} tilde_A||_2^2,
+    # giving ||tilde_A||_{E \ F}^2 <= 241 * ||Pi_{g_int^\perp} tilde_A||_2^2 and H_{E \ F}(beta, alpha_0) >= (1/3856)*min(alpha_0, 1/2)*beta*I!
+    cube_verts = list(itertools.product([0, 1], repeat=4))
+    non_zero_v = [v for v in cube_verts if v != (0, 0, 0, 0)]
+    e_ind_set = set()
+    for eta in cube_verts:
+        p0, p1, p2, p3 = eta
+        if p1 == p2 == p3:
+            e_ind_set.add((eta, 0))
+        if p2 == p0 and p3 != p0:
+            e_ind_set.add((eta, 1))
+        if p3 == p0 and p1 != p0:
+            e_ind_set.add((eta, 2))
+        if p1 == p0 and p2 != p0:
+            e_ind_set.add((eta, 3))
+    root_e = [((0, 0, 0, 0), mu) for mu in range(4)]
+    cube_e = [(eta, mu) for eta in cube_verts for mu in range(4) if eta[mu] == 0]
+    par_c = {v: v for v in cube_verts}
+
+    def fnd_c(v):
+        while par_c[v] != v:
+            v = par_c[v]
+        return v
+
+    tree_c = []
+    adj_c = {v: [] for v in cube_verts}
+    for eta, mu in (
+        root_e
+        + [e for e in cube_e if e not in root_e and e not in e_ind_set]
+        + [e for e in cube_e if e not in root_e and e in e_ind_set]
+    ):
+        e2 = list(eta)
+        e2[mu] = 1
+        e2t = tuple(e2)
+        if fnd_c(eta) != fnd_c(e2t):
+            par_c[fnd_c(eta)] = fnd_c(e2t)
+            ti = len(tree_c)
+            tree_c.append((eta, mu))
+            adj_c[eta].append((e2t, ti))
+            adj_c[e2t].append((eta, ti))
+    assert len(tree_c) == 15
+    paths_c = {(0, 0, 0, 0): []}
+    bfs_q = [(0, 0, 0, 0)]
+    while bfs_q:
+        u_v = bfs_q.pop(0)
+        for nb_v, ti in adj_c[u_v]:
+            if nb_v not in paths_c:
+                paths_c[nb_v] = paths_c[u_v] + [ti]
+                bfs_q.append(nb_v)
+    max_path_len = max(len(paths_c[w]) for w in non_zero_v)
+    edge_loads = [0] * 15
+    for w in non_zero_v:
+        plen = len(paths_c[w])
+        for ti in paths_c[w]:
+            edge_loads[ti] += plen
+    max_edge_load = max(edge_loads)
+    assert max_path_len == 4 and max_edge_load == 15
+    coercivity_denom = (1 + 16 * max_edge_load) * 16  # 241 * 16 = 3856
+    assert coercivity_denom == 3856
+    # Explicit beta-independent small-field geodesic cap radius r_0(alpha_0) = min(alpha_0, 1/2) / 771200 (for 0 < alpha_0 <= 1):
+    assert Fr(97, 771200) < Fr(1, 2 * coercivity_denom)  # 97 / 771200 < 1 / 7712
+
+    # Verify Theorem 4.2(2b) Witten-Laplacian Ric_{S^3} + Hess V_q spinodal failure for TWIN at true Theorem 8.3(3) angle
+    # theta_*(q) = 2 * arcsin(sqrt(2 / (2q + 1))) (`sin^2(theta_*(q)/2) <= 2/5 < 1/2 = sin^2(pi/4)` => strictly inside [0, pi/2) for all q >= 2):
+    assert Fr(2, 2 * 2 + 1) == Fr(2, 5) < Fr(1, 2)
     assert 2 - Fr(57, 520) * 19 == -Fr(43, 520) < 0
-    # At TWIN transition q = 10^280, J_t > 483: 2 - (57/520)*q*J_t < -52 * 10^280 < 0!
     assert 2 - Fr(57, 520) * (10 ** 280) * 483 < -(52 * (10 ** 280))
 
     return {
         "hadamard_bloch_16x64_spd_certified": bloch_results,
         "cell_averaged_16x64_spd_certified": cell_avg_spd,
         "volume_uniform_combes_thomas_coarse_rates": ct_rates,
+        "cell_forest_cartesian_cap_constants": {
+            "max_tree_path_length": max_path_len,
+            "max_tree_edge_load": max_edge_load,
+            "coercivity_factor_on_E_minus_F": "1/3856",
+            "explicit_cap_radius_denom": 771200,
+        },
         "witten_laplacian_twin_spinodal_negative_for_qJ_ge_19": True,
     }
 

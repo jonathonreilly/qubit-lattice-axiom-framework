@@ -86,6 +86,12 @@
         "theta_coarse_lb_float": 0.00249844
       }
     },
+    "cell_forest_cartesian_cap_constants": {
+      "max_tree_path_length": 4,
+      "max_tree_edge_load": 15,
+      "coercivity_factor_on_E_minus_F": "1/3856",
+      "explicit_cap_radius_denom": 771200
+    },
     "witten_laplacian_twin_spinodal_negative_for_qJ_ge_19": true
   },
   "all_rung3_rung4_checks_passed": true

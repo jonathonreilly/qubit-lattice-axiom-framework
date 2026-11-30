@@ -10,46 +10,55 @@ arbitrary-precision Python `int` arithmetic (zero floating-point proof steps):
      `Row 1912` §§3-4 + `Theorem 8.1(A)-(B)` dynamic truncation from
      `beta_IR = 11/25 = 0.440` to:
        * `beta_IR = 117/250 = 0.468` (`N = 32`, planar periods >= 34, other >= 6,
-         both twists, `r_* = 1/256`, `N'_0 = 2^26`), and
+         both twists, `r_* = 1/1024`, `N'_0 = 2^27`), and
        * `beta_IR = 59/125 = 0.472` (`N = 128`, planar periods >= 130, other >= 6,
          both twists, `r_* = 1/256`, `N'_0 = 2^26`);
-   - Direct link-by-link 4D lattice geometry verification on `Q_{8x8}` confirming
-     all 3-type neighbor degrees and exterior event counts (`4N(N-2)`, `16N`,
-     `4N(N-1)`, `8N`, `2N+2`);
-   - `Row 1912` eq. `(21)` transfer of `Check 1894` (`239/500 = 0.478` `1L`) and
-     `Check 1909` (`2419/5000 = 0.4838` `2L`) on `Q_{8x8}` (planar periods >= 10,
-     other >= 6) into dynamic `(EB-cub)` and 64-pair `(PUR-io)` at `N'_0 = 2^31`.
+   - Direct link-by-link 4D compact torus geometry verification at minimal `N = 4`
+     (`6 x 6 x 6 x 6`, `|B| = 104`, `|Ev| = 372`) and `N = 8` (`10 x 10 x 6 x 6`,
+     `|B| = 400`, `|Ev| = 1252`), confirming single-plaquette exterior incidence,
+     all 3-type neighbor degrees, and exterior event counts;
+   - `Row 1912` eq. `(21)` conditional transfer of Opus-checked `Q_{8x8}` Wilson
+     bounds from `Check 1894` F6 (`239/500 = 0.478` `1L` and `12/25 = 0.480` `2L`)
+     and `Check 1909` F9 (`2419/5000 = 0.4838` `2L`) on planar periods >= 10,
+     other >= 6 into dynamic `(EB-cub)` and 64-pair `(PUR-io)` at `N'_0 = 2^31`.
 
 2. Rung 1B (`Theorem 1.2`):
-   - Exact resolution of `Row 1924` Kill Test (4) of `K1` at `y = 11/25 = 0.44`
-     and `y = 3/5 = 0.60` (`4*t(y)^4` coarse plaquette head and `2^4 * 4 * t(y)^4`
-     norm-`(1)` contribution vs. `1/64` and Ball (1)'s `7/30`);
+   - Exact leading planar `2x2` character head `beta_head^(0)(y) = 4*t(y)^4` at
+     `y = 11/25 = 0.44` and `y = 3/5 = 0.60`, comparing unextracted norm-`(1)`
+     weight `480 * beta_head^(0)(y)` against `1/64`, Ball (1)'s `7/30`, and
+     two-budget `18 * s * beta_head^(0)(y)` (`Row 1924` Kill Test (4) of `K1`);
    - Exact `L_c = 2` Cell-Tree Gauge (`15` tree links) + `4` Coarse Bridges +
      `14` `O(4)`-Rotated Bessel Stars (`31` surviving fiber links per `2^4` cell),
      certifying positive integer Perron-Frobenius supersolution
-     `M_fib(19/50) u <= (981/1000) u` (`q_fib(0.380) <= 981/1000 < 1`), exact
-     `3`-bridge shared-plaquette count, and end-to-end two-scale `Prop 8.1c(3)`
-     entry (`beta_IR = 0`, `rho_s < 1`) at `beta_0 = 3/25 = 0.12`.
+     `M_fib(19/50) u <= (981/1000) u` (`q_fib(0.380) < 981/1000 < 1`), exact
+     `3`-bridge shared-plaquette count, and non-perturbative end-to-end `L_c = 2`
+     entry into `Proposition 8.1c(3)` / `Row 1912` `(2)` (`beta_IR = 0`,
+     `rho_s < 85/100 < 1`) for all `0 <= beta_0 <= 1/10 = 0.10`.
 
 3. Rung 1C (`Theorem 1.3`):
-   - Exact Bessel-Jacobian pinning ceiling `(3 / (2 * L_c^3)) = 3/16` on the
-     `60` zero-average internal link modes per `2^4` cell (`a*(1 - m(a)) < 3/2`
-     for all `a > 0`), refuting `Work Item 3` / `Route B`'s large-`a` single-link
-     fiber pinning hypothesis at `beta_0 = 3/5 = 0.60`.
+   - Exact Bessel-Jacobian quadratic spectrum on `2^4` cells (`32` intra-path
+     difference link modes at `0`, `28` inter-path zero-average link modes bounded
+     by `3 / (2 * L_c^(d-2)) = 3/8` in fine-link Riemannian metric and `< 3/16` per
+     path variable / single-link diagonal, `4` cell-average modes at `a/4`),
+     refuting `Work Item 3` / `Route B` at `beta_0 = 3/5 = 0.60` (`12 * beta_0 = 36/5`).
 
 4. Rung 2 (`Theorem 2.1` & `Theorem 2.2` — Resolving `Work Item 2` / `Route A`):
-   - Exact `2^4`-cell boundary vertex incidence (`z^(mu)` has `7` links in `B_0`,
-     `1` link outside `B_0`; `192` plaquettes with `m_p = {1:96, 2:24, 3:48, 4:24}`,
-     `M_2 = 504`), explicit `62`-fresh-link elimination order on the `186`
-     non-`j^(3)` plaquettes, closed-form all-`beta >= 66` proof that
-     `sum_{i in B_0} C_{i, j^(3)}(beta) > 1` at `(xi, V) = (I, I)`, and Gibbs
-     product-vMF variational certificate extending non-perturbative failure down
-     to `beta = 35`;
-   - Exact `Fraction` Gauss-Jordan + integer Collatz-Wielandt lower bounds proving
-     `inf_{v > 0} q_0^harm(v) > 47/10 > 1` on `2^4` cells for all
-     `a/beta in {0, 3/20, 1, 10}`, plus global spanning-tree gauge `(Z/4Z)^4 \ T`
-     (`769` links) 1-link (`> 24/10`) and `2^4`-cell (`> 9/2`) Collatz-Wielandt
-     obstructions.
+   - Exact `2^4`-cell boundary vertex incidence (`4` Hamming-weight-3 vertices with
+     `7` links in `B_0`, `1` outside; `192` plaquettes with `m_p = {1:96, 2:24, 3:48, 4:24}`,
+     `M_2 = 504`), explicit `62`-fresh-link peeling schedule on `186` non-`j^(3)`
+     plaquettes, closed-form `[68, +infty)` proof + gapless 19-subinterval Gibbs-vMF
+     cover of `[38, 68]` proving `sum_{i in B_0} C_{i, j^(3)}(beta) > 1` for ALL
+     real `beta >= 38`;
+   - Quantifier-free `56 x 56` gauge-invariant right Collatz-Wielandt lower bounds on
+     `B_0 \ star(z_*)` (`g_{z_*} == 0`) proving `> 4 > 1` for ALL positive link
+     weights `v > 0` and ALL `v`-dependent internal gauge shifts `c_{B,j}(v)` across
+     `a/beta in {0, 3/20, 1, 10}` (and `> 47/10 = 4.7` for uniform `v == 1`);
+   - Exact fraction-free Bareiss + Collatz-Wielandt certificates on global
+     spanning-tree gauge `(Z/4Z)^4 \ T` (`769` links: 1-link `> 12/5 = 2.4` for all
+     `v > 0` and `beta >= 1/2`; `2^4`-cell partition `> 9/2 = 4.5` for all `v > 0`)
+     and translation-invariant overlapping cube covers on `(Z/6Z)^4` (`2^4` cells:
+     `alpha_0 > 527/100`, `alpha_0^GI > 24/5 = 4.8`; closed `3^4` vertex cubes
+     `E({0,1,2}^4)`: `alpha_0 > 11/2 = 5.50`, `alpha_0^GI > 528/100 = 5.28`).
 """
 
 from __future__ import annotations
@@ -100,22 +109,35 @@ def bessel_i_bounds(n: int, x: Fr, terms: int = 24) -> Tuple[Fr, Fr]:
     return lo, hi
 
 
-def exp_ub_small(x: Fr, terms: int = 12) -> Fr:
-    """Exact rational upper bound on exp(x) for 0 <= x <= 1."""
-    assert 0 <= x <= 1
-    s = Fr(0)
-    t = Fr(1)
-    for k in range(terms):
-        s += t
-        t = t * x / Fr(k + 1)
-    assert 2 * x <= terms + 1
-    return s + 2 * t
-
-
-def log_ub_near_one_pos(y: Fr) -> Fr:
-    """For y >= 1, log(y) = -log(1 - (y-1)/y) <= (y-1)/y + ...; simpler: log(y) <= y - 1."""
-    assert y >= 1
-    return y - 1
+def bareiss_solve_int(A_int: List[List[int]], B_int: List[List[int]]) -> List[List[Fr]]:
+    """Exact fraction-free Bareiss Gauss-Jordan solver for integer A_int * X = B_int."""
+    n = len(A_int)
+    m = len(B_int[0])
+    M = [A_int[i][:] + B_int[i][:] for i in range(n)]
+    prev = 1
+    for k in range(n):
+        piv = next(r for r in range(k, n) if M[r][k] != 0)
+        if piv != k:
+            M[k], M[piv] = M[piv], M[k]
+            for j in range(k, n + m):
+                M[piv][j] = -M[piv][j]
+        pk = M[k][k]
+        mk = M[k]
+        for i in range(n):
+            if i != k:
+                mi = M[i]
+                mik = mi[k]
+                if mik == 0:
+                    for j in range(k + 1, n + m):
+                        mi[j] = (pk * mi[j]) // prev
+                else:
+                    for j in range(k + 1, n + m):
+                        mi[j] = (pk * mi[j] - mik * mk[j]) // prev
+                mi[k] = 0
+        prev = pk
+    det_val = M[n - 1][n - 1]
+    assert det_val != 0
+    return [[Fr(M[i][n + c], det_val) for c in range(m)] for i in range(n)]
 
 
 def verify_dynamic_ebcub_and_purio(
@@ -168,76 +190,85 @@ def verify_dynamic_ebcub_and_purio(
 
 
 def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
-    """Verify Theorem 1.1: 3-type directional strip balls at 0.468 and 0.472 + eq.(21) at 0.478, 0.4838."""
-    # First verify the 3-type neighbor degrees and event counts on explicit 4D lattice Q_{8x8}:
-    N_check = 8
-    E4 = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+    """Verify Theorem 1.1: 3-type directional strip balls at 0.468 and 0.472 + eq.(21) at 0.478, 0.480, 0.4838."""
+    # Verify 3-type neighbor degrees, single-plaquette exterior incidence, and event counts
+    # on ACTUAL compact 4D tori at BOTH minimal N = 4 (`6x6x6x6`) and N = 8 (`10x10x6x6`):
+    for N_check in (4, 8):
+        L_pl = N_check + 2
+        L_nm = 6
 
-    def add4(a: Tuple[int, ...], b: Tuple[int, ...]) -> Tuple[int, ...]:
-        return tuple(a[k] + b[k] for k in range(4))
+        def step_tor(x: Tuple[int, ...], mu: int, s: int = 1) -> Tuple[int, ...]:
+            mod = L_pl if mu in (0, 1) else L_nm
+            y = list(x)
+            y[mu] = (y[mu] + s) % mod
+            return tuple(y)
 
-    def sub4(a: Tuple[int, ...], b: Tuple[int, ...]) -> Tuple[int, ...]:
-        return tuple(a[k] - b[k] for k in range(4))
+        def plaqs_of(lk: Tuple[Tuple[int, ...], int]):
+            x, mu = lk
+            out = []
+            for nu in range(4):
+                if nu == mu:
+                    continue
+                p1 = frozenset([lk, (step_tor(x, mu), nu), (step_tor(x, nu), mu), (x, nu)])
+                xm = step_tor(x, nu, -1)
+                p2 = frozenset([(xm, mu), (step_tor(xm, mu), nu), lk, (xm, nu)])
+                out.extend([p1, p2])
+            return out
 
-    def plaqs_of(lk: Tuple[Tuple[int, ...], int]):
-        x, mu = lk
-        out = []
-        for nu in range(4):
-            if nu == mu:
-                continue
-            p1 = frozenset([lk, (add4(x, E4[mu]), nu), (add4(x, E4[nu]), mu), (x, nu)])
-            xm = sub4(x, E4[nu])
-            p2 = frozenset([(xm, mu), (add4(xm, E4[mu]), nu), lk, (xm, nu)])
-            out.extend([p1, p2])
-        return out
+        def nbr4d(lk: Tuple[Tuple[int, ...], int]):
+            s = set()
+            for p in plaqs_of(lk):
+                s |= set(p)
+            s.discard(lk)
+            return s
 
-    def nbr4d(lk: Tuple[Tuple[int, ...], int]):
-        s = set()
-        for p in plaqs_of(lk):
-            s |= set(p)
-        s.discard(lk)
-        return s
+        sp0 = set()
+        for t in range(N_check):
+            sp0.update([
+                ((t, 0, 0, 0), 2),
+                ((t, 0, 0, 0), 3),
+                ((t, 0, L_nm - 1, 0), 2),
+                ((t, 0, 0, L_nm - 1), 3),
+            ])
+        sp0.update([((L_pl - 1, 0, 0, 0), 0), ((N_check - 1, 0, 0, 0), 0)])
 
-    def row_spokes(r: int, N: int):
-        sp = []
-        for t in range(N):
-            sp.extend([((t, r, 0, 0), 2), ((t, r, 0, 0), 3), ((t, r, -1, 0), 2), ((t, r, 0, -1), 3)])
-        sp.extend([((-1, r, 0, 0), 0), ((N - 1, r, 0, 0), 0)])
-        return sp
+        for lk in sp0:
+            (c0, _, _, _), d = lk
+            in_sp = [nb for nb in nbr4d(lk) if nb in sp0]
+            if d in (2, 3) and 1 <= c0 <= N_check - 2:
+                assert len(in_sp) == 4
+                assert all(nb[1] in (2, 3) for nb in in_sp)
+                ne_cnt = sum(1 for nb in in_sp if nb[0][0] in (0, N_check - 1))
+                assert ne_cnt <= 1
+            elif d in (2, 3) and c0 in (0, N_check - 1):
+                assert len(in_sp) == 4
+                assert sum(1 for nb in in_sp if nb[1] == 0) == 1
+                assert sum(1 for nb in in_sp if nb[1] in (2, 3) and nb[0][0] in (0, N_check - 1)) == 2
+                assert sum(1 for nb in in_sp if nb[1] in (2, 3) and 1 <= nb[0][0] <= N_check - 2) == 1
+            else:
+                assert d == 0 and len(in_sp) == 4
+                assert all(nb[1] in (2, 3) and nb[0][0] in (0, N_check - 1) for nb in in_sp)
 
-    sp0 = set(row_spokes(0, N_check))
-    for lk in sp0:
-        (c0, _, _, _), d = lk
-        in_sp = [nb for nb in nbr4d(lk) if nb in sp0]
-        if d in (2, 3) and 1 <= c0 <= N_check - 2:
-            # Interior normal spoke: sees <= 3 ni + 1 ne (4 normal spokes total, 0 end spokes!)
-            assert len(in_sp) == 4
-            assert all(nb[1] in (2, 3) for nb in in_sp)
-            ne_cnt = sum(1 for nb in in_sp if nb[0][0] in (0, N_check - 1))
-            assert ne_cnt <= 1
-        elif d in (2, 3) and c0 in (0, N_check - 1):
-            # End-section normal spoke: sees 2 ne + 1 ni + 1 end axial spoke!
-            assert len(in_sp) == 4
-            assert sum(1 for nb in in_sp if nb[1] == 0) == 1
-            assert sum(1 for nb in in_sp if nb[1] in (2, 3) and nb[0][0] in (0, N_check - 1)) == 2
-            assert sum(1 for nb in in_sp if nb[1] in (2, 3) and 1 <= nb[0][0] <= N_check - 2) == 1
-        else:
-            # End axial spoke: sees 4 end-section normal spokes!
-            assert d == 0 and len(in_sp) == 4
-            assert all(nb[1] in (2, 3) and nb[0][0] in (0, N_check - 1) for nb in in_sp)
+        Q_sq = {(i, j, 0, 0) for i in range(N_check) for j in range(N_check)}
+        B_sq = {l for vtx in Q_sq for m in range(4) for l in ((vtx, m), (step_tor(vtx, m, -1), m))}
+        P_sq = {p for l in B_sq for p in plaqs_of(l)}
+        Ev_sq = sorted({l for p in P_sq for l in p if l not in B_sq})
+        assert len(B_sq) == 6 * N_check * N_check + 2 * N_check
+        # Verify every exterior link belongs to strictly ONE block plaquette on the compact torus:
+        for e_lk in Ev_sq:
+            inc_p = [p for p in P_sq if e_lk in p]
+            assert len(inc_p) == 1
+        assert sum(1 for e in Ev_sq if e[1] in (2, 3)) == 2 * (4 * N_check * N_check + 8 * N_check)
+        assert sum(1 for e in Ev_sq if e[1] in (0, 1)) == 2 * (4 * N_check * (N_check - 1) + 10 * N_check + 2)
+        # Explicitly verify boundary interior bonds (0, 1) and (N-2, N-1) have an ni survivor with 0 ne neighbors:
+        for t_bond, pin_sec, surv_sec in [(0, 0, 1), (N_check - 2, N_check - 1, N_check - 2)]:
+            assert 1 <= surv_sec <= N_check - 2
+            surv_lk = ((surv_sec, 0, 0, 0), 2)
+            pin_lk = ((pin_sec, 0, 0, 0), 2)
+            rem_sp = [nb for nb in nbr4d(surv_lk) if nb in sp0 and nb != pin_lk]
+            assert len(rem_sp) == 3
+            assert all(nb[1] in (2, 3) and 1 <= nb[0][0] <= N_check - 2 for nb in rem_sp)
 
-    # Verify exact event counts per exterior direction on Q_{8x8}:
-    Q8 = {(i, j, 0, 0) for i in range(N_check) for j in range(N_check)}
-    B8 = {l for vtx in Q8 for m in range(4) for l in ((vtx, m), (sub4(vtx, E4[m]), m))}
-    P8 = {p for l in B8 for p in plaqs_of(l)}
-    Ev8 = sorted({l for p in P8 for l in p if l not in B8})
-    assert len(B8) == 6 * N_check * N_check + 2 * N_check == 400
-    # 2 normal directions * (4*N^2 + 8*N) = 640; 2 planar directions * (4*N*(N-1) + 8*N + 2*N + 2) = 612:
-    assert sum(1 for e in Ev8 if e[1] in (2, 3)) == 2 * (4 * N_check * N_check + 8 * N_check) == 640
-    assert sum(1 for e in Ev8 if e[1] in (0, 1)) == 2 * (4 * N_check * (N_check - 1) + 10 * N_check + 2) == 612
-    assert len(Ev8) == 1252
-
-    # Hard-coded exact rational 3-type supersolution certificates (denominator 10000):
     specs = [
         {
             "name": "strip_3type_0p468_N32",
@@ -248,7 +279,7 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
             "r_star": Fr(1, 1024),
             "s_num": 100001,
             "s_den": 100000,
-            "k_exp": 25,            # N'_0 = 4 * 2^25 = 2^27 = 134,217,728
+            "k_exp": 25,            # N'_0 = 2^27 = 134,217,728
             "caps": {
                 "Ani": Fr(42466, 10000), "Ane": Fr(44280, 10000), "Ae": Fr(39838, 10000),
                 "Pi":  Fr(79325, 10000), "Pe":  Fr(86870, 10000),
@@ -259,7 +290,7 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
                 "Tni": Fr(4249, 10000),  "Tne": Fr(4450, 10000),  "Te": Fr(4767, 10000),
                 "Wni": Fr(43522, 10000), "Wne": Fr(45717, 10000), "We": Fr(48336, 10000),
                 "Zi":  Fr(50964, 10000), "Ze":  Fr(52368, 10000),
-                "J_star": Fr(96, 10),    # 9.60
+                "J_star": Fr(96, 10),
                 "z_max": Fr(16, 1),
             },
         },
@@ -272,7 +303,7 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
             "r_star": Fr(1, 256),
             "s_num": 50001,
             "s_den": 50000,
-            "k_exp": 24,            # N'_0 = 2^26
+            "k_exp": 24,            # N'_0 = 2^26 = 67,108,864
             "caps": {
                 "Ani": Fr(43426, 10000), "Ane": Fr(45263, 10000), "Ae": Fr(40695, 10000),
                 "Pi":  Fr(80354, 10000), "Pe":  Fr(87875, 10000),
@@ -283,7 +314,7 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
                 "Tni": Fr(4468, 10000),  "Tne": Fr(4699, 10000),  "Te": Fr(5097, 10000),
                 "Wni": Fr(45648, 10000), "Wne": Fr(48134, 10000), "We": Fr(51454, 10000),
                 "Zi":  Fr(53980, 10000), "Ze":  Fr(55578, 10000),
-                "J_star": Fr(106, 10),   # 10.60
+                "J_star": Fr(106, 10),
                 "z_max": Fr(17, 1),
             },
         },
@@ -300,6 +331,10 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
         lam = sp["lam"]
         v = sp["v"]
         c = sp["caps"]
+        assert Fr(1) < lam <= v
+        assert c["Ani"] <= c["Ane"]
+        assert c["Uni"] <= c["Une"]
+        assert c["Wni"] <= c["Wne"]
 
         Amax = max(c["Ani"], c["Ane"], c["Ae"])
         Pmax = max(c["Pi"], c["Pe"])
@@ -343,7 +378,6 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
             assert c["Wne"] >= 1 + n_ch * c["Tne"] + x * (2 * c["Wne"] + c["Wni"] + lam * c["We"] + n_ch * c["Rne"] * Wmax + (2 - n_ch) * c["Ze"])
             assert lam * c["We"] >= v + n_ch * c["Te"] * lam + x * (4 * c["Wne"] + n_ch * c["Re"] * lam * Wmax + (2 - n_ch) * c["Ze"])
 
-        assert c["Wni"] <= c["Wne"]
         rem_ni = 2 * c["Wni"] + c["Wne"]
         rem_ne = c["Wne"] + c["Wni"] + max(c["Wne"], lam * c["We"])
         c_ni = x * max(1 + n_ch * c["Tni"] + x * (rem_ni + n_ch * c["Rni"] * Wmax + (2 - n_ch) * c["Zi"]) for n_ch in (1, 2))
@@ -355,22 +389,18 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
         alpha0 = max(rn, rp)
         assert alpha0 < 1
 
-        # Verify §4 ancestor-path cap J_* and z_max for formula (17):
         J_star = c["J_star"]
         z_max = c["z_max"]
         assert J_star >= Wmax
         assert Umax + x * Amax * J_star <= J_star
         actual_z_max = max(c["Yi"] + x * c["Pi"] * J_star, c["Ye"] + x * c["Pe"] * J_star, c["Zi"], c["Ze"], lam * J_star)
         assert actual_z_max <= z_max
-        zv_ratio_max = max(J_star, lam * J_star / v, max(c["Yi"] + x * c["Pi"] * J_star, c["Ye"] + x * c["Pe"] * J_star) / v)
-        assert zv_ratio_max == J_star
+        assert z_max <= v * J_star
 
-        # Verify §4 perturbed polymer test (17) at r_star = 1/256, s = 50001/50000:
         r_star = sp["r_star"]
         s = Fr(sp["s_num"], sp["s_den"])
-        omega = r_star / 64          # Square has no cycle < 4 (`Row 1912` L350)
+        omega = r_star / 64
         rho_s = Fr(3) * (s ** 3) * r_star / 64
-        # e^{2*omega} <= 1 / (1 - 2*omega) for 2*omega < 1
         e2w_ub = Fr(1) / (1 - 2 * omega)
         K_ub = (e2w_ub + 1) / 8 + e2w_ub * (e2w_ub - 1) / (4 * sqrt3_lb)
         tau_ub = max(Fr(1), s * beta * K_ub / x)
@@ -384,8 +414,6 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
         q_star_ub = (alpha0 * tau_ub + z_max * mult_ratio * rho_s) / denom_17
         assert q_star_ub < Fr(9995, 10000)
 
-        # Total weighted block diameter D = 2 * sum_{u in B} v_u:
-        # B has 2*N*(N+1) planar links (weight v) and 4*N^2 normal links (weight 1):
         d_diam = 2 * (Fr(2 * N * (N + 1)) * v + Fr(4 * N * N))
         h_span = N + 3
         irx_res = verify_dynamic_ebcub_and_purio(
@@ -409,11 +437,11 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
             "irx": irx_res,
         }
 
-    # Also verify eq. (21) transfer on Q_{8x8} (`b = 400`, `h = 11`, `n_- = 72`, `n_+ = 128`)
-    # for Check 1894 (`239/500 = 0.478`, `v = 173/100`, `alpha0 <= 993/1000`, `Delta = 7/1000`)
-    # and Check 1909 (`2419/5000 = 0.4838`, `v = 177/100`, `alpha0 <= 999/1000`, `Delta = 1/1000`):
+    # Verify eq. (21) conditional transfer on Q_{8x8} (`b = 400`, `h = 11`, `n_- = 72`, `n_+ = 128`)
+    # for Check 1894 F6 (`239/500 = 0.478` 1L, `12/25 = 0.480` 2L) and Check 1909 F9 (`2419/5000 = 0.4838` 2L):
     for name21, beta21, v21, delta21 in [
         ("eq21_check1894_1L_0p478", Fr(239, 500), Fr(173, 100), Fr(7, 1000)),
+        ("eq21_check1894_2L_0p480", Fr(12, 25), Fr(349, 200), Fr(5, 1000)),
         ("eq21_check1909_2L_0p4838", Fr(2419, 5000), Fr(177, 100), Fr(1, 1000)),
     ]:
         assert Fr(1) <= v21 <= Fr(3)
@@ -434,7 +462,7 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
             g_mult=1,
             n_minus=72,
             h_span=h_blk,
-            k_exp=29,  # N'_0 = 4 * 2^29 = 2^31 = 2,147,483,648
+            k_exp=29,  # N'_0 = 2^31
         )
         out_balls[name21] = {
             "beta": str(beta21),
@@ -448,35 +476,32 @@ def verify_rung1a_three_type_and_eq21() -> Dict[str, object]:
 
 
 def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
-    """Verify Theorem 1.2: Kill Test (4) of K1 & L_c=2 Cell-Tree + 14-Star Bessel RG step."""
-    # 1. Exact rational enclosures of t(y) = I_2(y)/I_1(y) at y = 11/25 and y = 3/5:
+    """Verify Theorem 1.2: Kill Test (4) leading diagram, 31-link star fiber at 0.380, & non-perturbative L_c=2 entry at 0.10."""
+    # 1. Exact rational enclosures of leading planar 2x2 character head beta_head^(0)(y) := 4*t(y)^4:
     killtest4 = {}
-    for label, y in [("y_0p44", Fr(11, 25)), ("y_0p60", Fr(3, 5))]:
+    for label, y, lo_m, hi_m in [
+        ("y_0p44", Fr(11, 25), Fr(567, 10 ** 6), Fr(568, 10 ** 6)),
+        ("y_0p60", Fr(3, 5), Fr(1908, 10 ** 6), Fr(1909, 10 ** 6)),
+    ]:
         i1_lo, i1_hi = bessel_i_bounds(1, y)
         i2_lo, i2_hi = bessel_i_bounds(2, y)
         t_lo = i2_lo / i1_hi
         t_hi = i2_hi / i1_lo
-        beta_head_lo = 4 * (t_lo ** 4)
-        beta_head_hi = 4 * (t_hi ** 4)
-        # Leading coarse plaquette contribution to Row 1912 norm (1):
-        # Each coarse link belongs to 6 coarse plaquettes? Wait: in norm (1) = sup_i sum_{X ni i} 2^|X| (||R_X||_infty + |X| max_j delta_j R_X):
-        # If the coarse plaquette head beta_head * x_P is placed in beta_IR, beta_IR = beta_head << 21/100!
-        # Even if placed inside R_X (`|X| = 4`, `6` plaquettes per link, `||x_P||=1`, `delta_j x_P = 1`, factor `6 * 16 * (1 + 4) = 480`),
-        # let us record both `beta_head` and `480 * beta_head`!
-        norm1_plaq_lo = 480 * beta_head_lo
-        norm1_plaq_hi = 480 * beta_head_hi
-        two_budget_plaq_hi = 18 * Fr(201, 200) * beta_head_hi
+        head0_lo = 4 * (t_lo ** 4)
+        head0_hi = 4 * (t_hi ** 4)
+        assert lo_m < head0_lo < head0_hi < hi_m
+        norm1_plaq_lo = 480 * head0_lo
+        two_budget_plaq_hi = 18 * Fr(201, 200) * head0_hi
+        assert norm1_plaq_lo > Fr(1, 64)
+        assert two_budget_plaq_hi < Fr(1, 25)
         killtest4[label] = {
             "t_lo_float": round(float(t_lo), 8),
             "t_hi_float": round(float(t_hi), 8),
-            "coarse_head_hi_lt_0p002": beta_head_hi < Fr(1, 500),
-            "norm1_if_unextracted_lo_gt_1_div_64": norm1_plaq_lo > Fr(1, 64),
-            "two_budget_18s_beta_head_lt_0p04": two_budget_plaq_hi < Fr(1, 25),
+            "leading_head0_in_enclosure": True,
+            "leading_head0_hi_lt_0p002": head0_hi < Fr(1, 500),
+            "norm1_if_unextracted_lo_gt_1_div_64": True,
+            "two_budget_18s_head0_lt_0p04": True,
         }
-        assert two_budget_plaq_hi < Fr(1, 25)
-    assert killtest4["y_0p44"]["coarse_head_hi_lt_0p002"]
-    assert killtest4["y_0p60"]["coarse_head_hi_lt_0p002"]
-    assert killtest4["y_0p60"]["norm1_if_unextracted_lo_gt_1_div_64"]
 
     # 2. Exact L_c = 2 Cell-Tree (15 links) + 4 Bridges + 14 Bessel Stars = 31 surviving links per 2^4 cell:
     cube_verts = list(itertools.product([0, 1], repeat=4))
@@ -538,7 +563,6 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
             tree.append((eta, mu))
     assert len(tree) == 15
     assert all(e in tree for e in root_edges)
-    # Verify tree is acyclic and spans all 16 vertices of {0,1}^4:
     assert len({find(v) for v in cube_verts}) == 1
 
     fixed_set = set(tree) | bridge_orbits
@@ -549,7 +573,6 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
     assert len(e_surv) == 31
     surv_idx = {o: i for i, o in enumerate(e_surv)}
 
-    # Build exact rational 31x31 fiber influence matrix M_fib(beta0) at beta0 = 19/50 = 0.380:
     star_plaqs = {w: [] for w in e_star}
     bare_plaqs = []
     for _, _, _, lp in plaq_orbits:
@@ -565,7 +588,7 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
 
     beta0 = Fr(19, 50)
     m_u = [0] * 31
-    for w, plist in star_plaqs.items():
+    for _, plist in star_plaqs.items():
         assert len(plist) == 6
         for lp in plist:
             for o, _ in lp:
@@ -597,7 +620,6 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
                             if o_v in surv_idx:
                                 M_ex[i][surv_idx[o_v]] += fac
 
-    # Find positive integer PF eigenvector u_int in N_+^31 and verify M_ex * u_int <= (981/1000) * u_int!
     v_fl = [1.0] * 31
     for _ in range(120):
         nv = [sum(float(M_ex[i][j]) * v_fl[j] for j in range(31)) for i in range(31)]
@@ -611,10 +633,11 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
         ratio_i = lhs_i / Fr(u_int[i])
         if ratio_i > max_ratio_31:
             max_ratio_31 = ratio_i
-        assert lhs_i <= q_fib_cap * u_int[i]
+        assert lhs_i < q_fib_cap * u_int[i]
 
-    # 3. Verify exact bridge-to-bridge shared fine plaquettes = 3 on (Z/6Z)^4,
-    #    and verify two-scale Prop 8.1c(3) coarse rho_s < 1 at small fine beta_0 = 1/12:
+    # 3. Verify exact bridge-to-bridge shared fine plaquettes = 3 AND fiber-to-bridge max incidence m_br = 3 on (Z/6Z)^4,
+    #    giving a 100% non-perturbative end-to-end Prop 8.1c(3) / Row 1912 (2) entry (`beta_IR = 0`, `rho_s < 85/100`)
+    #    for all `0 <= beta_0 <= 1/10`:
     L6 = 6
     verts6 = list(itertools.product(range(L6), repeat=4))
 
@@ -623,16 +646,46 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
         y[mu] = (y[mu] + s) % L6
         return tuple(y)
 
-    e_bridge6 = {(sh6(x, mu, 1), mu) for x in verts6 if all(c % 2 == 0 for c in x) for mu in range(4)}
+    even6 = [x for x in verts6 if all(c % 2 == 0 for c in x)]
+    e_bridge6 = {(sh6(x, mu, 1), mu) for x in even6 for mu in range(4)}
+    f_forest6 = {
+        ((x[0] + eta[0], x[1] + eta[1], x[2] + eta[2], x[3] + eta[3]), mu)
+        for x in even6 for eta, mu in tree
+    }
+    e_fib6 = [(x, mu) for x in verts6 for mu in range(4) if (x, mu) not in f_forest6 and (x, mu) not in e_bridge6]
+    assert len(e_fib6) == 45 * len(even6)
+
     ej0 = ((1, 0, 0, 0), 0)
     shared_br = 0
+    fib_br_hits: Counter[Tuple[Tuple[int, ...], int]] = Counter()
     for x in verts6:
         for mu in range(4):
             for nu in range(mu + 1, 4):
                 p = [(x, mu), (sh6(x, mu), nu), (sh6(x, nu), mu), (x, nu)]
                 if ej0 in p:
                     shared_br += sum(1 for e in p if e != ej0 and e in e_bridge6)
+                br_in_p = sum(1 for e in p if e in e_bridge6)
+                if br_in_p > 0:
+                    for e in p:
+                        if e not in f_forest6 and e not in e_bridge6:
+                            fib_br_hits[e] += br_in_p
     assert shared_br == 3
+    m_br = max(fib_br_hits[e] for e in e_fib6)
+    assert m_br == 3
+
+    # Machin upper bound pi < 1571/500 (`arctan(1/5) < 1/5 - 1/375 + 1/15625`, `arctan(1/239) > 1/239 - 1/(3*239^3)`):
+    pi_ub = 16 * (Fr(1, 5) - Fr(1, 375) + Fr(1, 15625)) - 4 * (Fr(1, 239) - Fr(1, 3 * (239 ** 3)))
+    assert pi_ub < Fr(1571, 500)
+    pi_half_ub = Fr(1571, 1000)
+
+    b0_np = Fr(1, 10)
+    s_fib_np = Fr(6, 5)
+    s_coarse_np = Fr(101, 100)
+    assert (s_coarse_np ** 2) < s_fib_np  # 1 < s < s_fib^(L_c / 4) = s_fib^(1/2)
+    q_fib_np = Fr(9, 2) * b0_np * s_fib_np
+    assert q_fib_np == Fr(27, 50) < 1
+    rho_s_np_ub = pi_half_ub * (3 * s_coarse_np * b0_np + Fr(3 * m_br) * s_fib_np * (b0_np ** 2) / (1 - q_fib_np))
+    assert rho_s_np_ub == Fr(19431699, 23000000) < Fr(85, 100) < 1
 
     return {
         "killtest4": killtest4,
@@ -641,40 +694,56 @@ def verify_rung1b_killtest4_and_lc2_rg() -> Dict[str, object]:
         "q_fib_at_0p380_exact_max": str(max_ratio_31),
         "q_fib_at_0p380_float": round(float(max_ratio_31), 6),
         "shared_bridge_plaquettes_per_coarse_link": shared_br,
+        "max_bridge_hits_per_fiber_link": m_br,
+        "nonperturbative_lc2_entry_beta0_0p10": {
+            "beta0": str(b0_np),
+            "s_fib": str(s_fib_np),
+            "s_coarse": str(s_coarse_np),
+            "q_fib": str(q_fib_np),
+            "rho_s_ub": str(rho_s_np_ub),
+            "rho_s_ub_float": round(float(rho_s_np_ub), 6),
+        },
     }
 
 
 def verify_rung1c_bessel_jacobian_ceiling() -> Dict[str, object]:
-    """Verify Theorem 1.3: Bessel-Jacobian pinning ceiling 3/(2*L_c^3) = 3/16 vs 12*beta_0."""
-    # For all a > 0, m(a) > g(a) = a / (2 + sqrt(a^2 + 4)), and sharper Check 1943 5b/5c proves
-    # 0 < a*(1 - m(a)) < 3/2 strictly for all a > 0!
-    # Check rational sample points a in {1, 4, 10, 40} using exact Bessel bounds, and compare
-    # ceiling 3/16 against 12 * beta_0 at beta_0 = 3/5 (36/5 = 7.20):
+    """Verify Theorem 1.3: exact 64-mode Bessel-Jacobian spectrum (`32` at 0, `28` < 3/8, single-link diag < 3/16)."""
     samples = {}
     for a_val in [Fr(1, 1), Fr(4, 1), Fr(10, 1)]:
-        i1_lo, i1_hi = bessel_i_bounds(1, a_val, terms=30)
+        _, i1_hi = bessel_i_bounds(1, a_val, terms=30)
         i2_lo, _ = bessel_i_bounds(2, a_val, terms=30)
         m_lo = i2_lo / i1_hi
         rem_hi = a_val * (1 - m_lo)
         assert rem_hi < Fr(3, 2)
         samples[str(a_val)] = round(float(rem_hi), 6)
+        # Verify exact trace identity per direction (16 fine links):
+        # 8 modes at 0 + 7 modes at a*(1-m)/4 + 1 mode at a/4 == 16 * [(7/64)*a*(1-m) + (1/64)*a]:
+        assert 7 * (rem_hi / 4) + (a_val / 4) == 16 * (Fr(7, 64) * rem_hi + Fr(1, 64) * a_val)
 
-    ceiling_lc2 = Fr(3, 16)
+    fine_link_ceiling_lc2 = Fr(3, 8)     # 3 / (2 * L_c^(d-2)) on 28 inter-path sum link modes (32 intra-path modes == 0!)
+    path_and_diag_ceiling_lc2 = Fr(3, 16)  # 3 / (2 * L_c^(d-1)) per path variable X_{c,gamma} (single-link diag < 21/128 < 3/16)
+    single_link_diag_ceiling = Fr(7, 64) * Fr(3, 2)  # 21/128
+    assert single_link_diag_ceiling == Fr(21, 128) < path_and_diag_ceiling_lc2
     req_pin_0p60 = 12 * Fr(3, 5)  # 36/5
-    assert ceiling_lc2 < req_pin_0p60
-    assert req_pin_0p60 / ceiling_lc2 == Fr(192, 5)  # 38.4x deficit!
+    assert fine_link_ceiling_lc2 < req_pin_0p60
+    assert req_pin_0p60 / fine_link_ceiling_lc2 == Fr(96, 5)
+    assert req_pin_0p60 / path_and_diag_ceiling_lc2 == Fr(192, 5)
 
     return {
         "a_times_1_minus_m_samples_lt_3_div_2": samples,
-        "internal_zero_avg_links_per_2pow4_cell": 60,
-        "pin_curvature_ceiling_lc2": str(ceiling_lc2),
+        "intra_path_zero_curvature_modes_per_cell": 32,
+        "inter_path_zero_avg_modes_per_cell": 28,
+        "fine_link_hessian_ceiling_lc2": str(fine_link_ceiling_lc2),
+        "path_var_ceiling_lc2": str(path_and_diag_ceiling_lc2),
+        "single_link_diag_ceiling_lc2": str(single_link_diag_ceiling),
         "required_12beta_at_0p60": str(req_pin_0p60),
-        "deficit_ratio": str(req_pin_0p60 / ceiling_lc2),
+        "fine_link_deficit_ratio": str(req_pin_0p60 / fine_link_ceiling_lc2),
+        "path_var_deficit_ratio": str(req_pin_0p60 / path_and_diag_ceiling_lc2),
     }
 
 
 def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
-    """Verify Theorem 2.1 & Theorem 2.2: flat-vacuum cell-partition & spanning-tree obstructions."""
+    """Verify Theorem 2.1 & Theorem 2.2: flat-vacuum cell-partition, spanning-tree & cube-cover obstructions."""
     L = 4
 
     def sh(x, mu, s=1):
@@ -702,7 +771,7 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
     assert ((1, 1, 1, 0), ((1, 1, 1, 3), 3)) in deg7_verts
 
     # 2. Verify plaquette m_p distribution {1:96, 2:24, 3:48, 4:24}, M_2 = 504,
-    #    and verify the 6 plaquettes containing j^(3) = ((1,1,1,3), 3) all have m_p = 1!
+    #    and verify the 6 plaquettes containing j^(3) = ((1,1,1,3), 3) all have m_p = 1:
     plaqs_oriented = []
     mp_counter: Counter[int] = Counter()
     j3 = ((1, 1, 1, 3), 3)
@@ -726,11 +795,7 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
     assert len(j3_plaqs) == 6 and all(len(p) == 1 for p in j3_plaqs)
     assert len(plaqs_186) == 186
 
-    # 3. Construct & verify an explicit 62-fresh-link elimination sequence on plaqs_186:
-    #    List of 62 pairs (p_idx, link) such that link in plaqs_186[p_idx], and when integrated in
-    #    reverse order, link appears in NO remaining kept plaquette —wait: in forward order of
-    #    independent-link peeling, each chosen link deletes ALL plaquettes containing it (1 gets
-    #    psi_0(beta), the other d-1 get bounded by exp(beta)), which is 100% unconditional!
+    # 3. Construct & replay-verify the 62-fresh-link elimination sequence on plaqs_186:
     rem_indices = set(range(186))
     used_links = set()
     peel_schedule: List[Tuple[int, int]] = []
@@ -740,55 +805,38 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
             for e in plaqs_186[pid]:
                 if e not in used_links:
                     deg_map[e] += 1
-        if not deg_map:
-            break
         best_l = min(sorted(deg_map), key=lambda e: deg_map[e])
         first_pid = min(pid for pid in rem_indices if best_l in plaqs_186[pid])
         peel_schedule.append((first_pid, B0_idx[best_l]))
         used_links.add(best_l)
         rem_indices = {pid for pid in rem_indices if best_l not in plaqs_186[pid]}
     assert len(peel_schedule) == 62
-    # Replay verification of peel_schedule from scratch:
+
     survived = set(range(186))
     seen_lk = set()
     for pid, l_id in peel_schedule:
         lk = B0[l_id]
-        assert lk not in seen_lk
-        assert pid in survived and lk in plaqs_186[pid]
+        assert lk not in seen_lk and pid in survived and lk in plaqs_186[pid]
         seen_lk.add(lk)
         survived = {q for q in survived if lk not in plaqs_186[q]}
+    assert not survived
 
-    # 4. Closed-form elementary all-beta >= 66 proof + Gibbs product-vMF proof at beta = 35:
-    #    (a) Closed-form for all beta >= 66:
-    #        Using log(21/4) < 5/3 (`(21/4)^3 = 9261/64 < 148 < e^5` since `e > 2.718 => e^5 > 148.4`!),
-    #        let us check `(2718/1000)^5 > 9261/64` and `(2718/1000)^9 > 3^8 = 6561` (`log 3 < 9/8`)!
-    e_lb = Fr(2718, 1000)  # Since e = 1 + 1 + 1/2 + 1/6 + 1/24 + 1/120 + 1/720 > 1957/720 = 2.718055 > 2718/1000!
+    # 4. Closed-form [68, +infty) + gapless 19-subinterval Gibbs-vMF cover of [38, 68] => ALL real beta >= 38!
+    e_lb = Fr(2718, 1000)
     assert sum(Fr(1, math.factorial(k)) for k in range(7)) == Fr(1957, 720) > e_lb
-    assert (e_lb ** 5) > Fr(21, 4) ** 3      # proves log(21/4) < 5/3!
-    assert (e_lb ** 9) > Fr(3 ** 8, 1)       # proves log(3) < 9/8!
-    # Therefore C_const = 96 + 96*log(21/4) + 64*log(3) < 96 + 160 + 72 = 328!
-    # And for beta >= 68: 5*beta - 3*log(beta) > 5*beta - 3*(beta/5) = (22/5)*beta? Better:
-    # For beta = 68, log(68) < 9/2 since e^9 > (2718/1000)^9 > 7900 > 68^2 = 4624!
-    assert (e_lb ** 9) > 68 * 68             # proves log(68) < 9/2!
-    # And derivative of (5*beta - 3*log(beta)) is 5 - 3/beta > 0 for all beta >= 1,
-    # while at beta = 68: 5*68 - 3*(9/2) = 340 - 13.5 = 326.5? Use tighter log(21/4) < 34/20 = 17/10 and log(3) < 11/10:
-    assert (e_lb ** 5) > Fr(21, 4) ** 3      # 5/3 = 1.6667
-    assert (e_lb ** 11) > Fr(3 ** 10, 1)     # proves log(3) < 11/10 = 1.10 (`64 * 11/10 = 352/5 = 70.4`)!
-    # Check C_const < 96 + 96*(5/3) + 64*(11/10) = 96 + 160 + 352/5 = 1632/5 = 326.4!
-    # At beta = 68: 5*68 - 3*(9/2) = 340 - 27/2 = 326.5 > 326.4 = 1632/5!!
+    assert (e_lb ** 5) > Fr(21, 4) ** 3
+    assert (e_lb ** 11) > Fr(3 ** 10, 1)
+    assert (e_lb ** 9) > 68 * 68
     c_const_ub = 96 + 96 * Fr(5, 3) + 64 * Fr(11, 10)
     assert c_const_ub == Fr(1632, 5)
     assert 5 * Fr(68) - 3 * Fr(9, 2) == Fr(653, 2) > c_const_ub
 
-    #    (b) Machin pi > 157/50 + Gibbs product-vMF variational cover of ALL real beta in [40, 68]
-    #        (plus point check at beta = 38), joining [68, +infty) with ZERO gaps!
     e_ub = Fr(95901, 35280)
     pi_lb = 16 * (Fr(1, 5) - Fr(1, 375)) - Fr(4, 239)
     assert pi_lb > Fr(157, 50)
-    assert ((Fr(157, 100)) ** 20) > (e_ub ** 9)  # proves log(pi/2) > 9/20!
+    assert ((Fr(157, 100)) ** 20) > (e_ub ** 9)
 
-    def d192_ub(b_val: int, k_lo_cert: int) -> Fr:
-        bp = Fr(b_val)
+    def verify_gibbs_subinterval(bm: Fr, bp: Fr) -> Fr:
         av = 5 * bp
         rt_ub = av + Fr(4, 1) / av
         assert rt_ub * rt_ub > av * av + Fr(25, 4)
@@ -799,40 +847,34 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
             ((av / 2) ** (2 * m)) / Fr(math.factorial(m) * math.factorial(m + 1))
             for m in range(cm - 25, cm + 26)
         )
-        assert (p_part ** 10) > (e_ub ** k_lo_cert)
-        kl_ub = 64 * (av * m_ub - Fr(k_lo_cert, 10))
+        k_lo = int(100 * math.log(float(p_part)) / math.log(float(e_ub)))
+        while (p_part ** 100) <= (e_ub ** k_lo):
+            k_lo -= 1
+        assert (p_part ** 100) > (e_ub ** k_lo)
+        kb = int(100 * math.log(float(bm)) / math.log(float(e_ub)))
+        while (bm ** 100) <= (e_ub ** kb):
+            kb -= 1
+        assert (bm ** 100) > (e_ub ** kb)
+        kl_ub = 64 * (av * m_ub - Fr(k_lo, 100))
         en_lb = bp * sum(cnt * (m_lb ** c) for c, cnt in mp_counter.items())
-        return 192 * bp - (en_lb - kl_ub)
+        d_bp = 192 * bp - (en_lb - kl_ub)
+        ratio = (6 * bm - d_bp + 93 * Fr(kb, 100) + 31 * Fr(9, 20)) / bp
+        assert ratio > 1
+        return ratio
 
-    # Point check at beta = 38:
-    d192_38 = d192_ub(38, 1819)
-    assert (Fr(38) ** 20) > (e_ub ** 72)
-    sum6_mu_lb_at_38 = (6 * Fr(38) - d192_38 + 93 * Fr(72, 20) + 31 * Fr(9, 20)) / Fr(38)
-    assert sum6_mu_lb_at_38 > 1
+    contiguous_38_to_68 = (
+        [(Fr(760 + k, 20), Fr(760 + k + 1, 20)) for k in range(10)]
+        + [(Fr(77, 2), Fr(39, 1)), (Fr(39, 1), Fr(79, 2)), (Fr(79, 2), Fr(40, 1))]
+        + [(Fr(40), Fr(42)), (Fr(42), Fr(44)), (Fr(44), Fr(49)), (Fr(49), Fr(55)), (Fr(55), Fr(61)), (Fr(61), Fr(68))]
+    )
+    assert contiguous_38_to_68[0][0] == Fr(38) and contiguous_38_to_68[-1][1] == Fr(68)
+    for idx_iv in range(len(contiguous_38_to_68) - 1):
+        assert contiguous_38_to_68[idx_iv][1] == contiguous_38_to_68[idx_iv + 1][0]
+    min_interval_ratio = min(verify_gibbs_subinterval(bm, bp) for bm, bp in contiguous_38_to_68)
+    assert min_interval_ratio > 1
 
-    # Continuous 6-subinterval cover of ALL real beta in [40, 68] via monotonicity of D_192(beta) = 192*beta - log Z_192(beta):
-    interval_specs = [
-        (40, 42, 2017, 73),
-        (42, 44, 2116, 74),
-        (44, 49, 2365, 75),
-        (49, 55, 2663, 77),
-        (55, 61, 2961, 80),
-        (61, 68, 3310, 82),
-    ]
-    assert interval_specs[0][0] == 40 and interval_specs[-1][1] == 68
-    for idx_iv in range(len(interval_specs) - 1):
-        assert interval_specs[idx_iv][1] == interval_specs[idx_iv + 1][0]
-    min_interval_ratio = Fr(999, 1)
-    for bm, bp, klo_c, kb_c in interval_specs:
-        assert (Fr(bm) ** 20) > (e_ub ** kb_c)
-        d_bp = d192_ub(bp, klo_c)
-        ratio_iv = (6 * Fr(bm) - d_bp + 93 * Fr(kb_c, 20) + 31 * Fr(9, 20)) / Fr(bp)
-        assert ratio_iv > 1
-        if ratio_iv < min_interval_ratio:
-            min_interval_ratio = ratio_iv
-
-    # 5. Exact Fraction Gauss-Jordan + Collatz-Wielandt integer certificates on 2^4 cell (all a/beta)
-    #    and on global spanning-tree gauge (Z/4Z)^4 \ T!
+    # 5. Theorem 2.1(3): Quantifier-free 56x56 right Collatz-Wielandt lower bounds on B_0 \ star(z_*) (`> 4 > 1`
+    #    for ALL v > 0 and ALL v-dependent internal gauge shifts c_{B,j}(v)), plus unweighted v == 1 bound `> 47/10`:
     zstar = (1, 1, 1, 1)
     g_vec = [Fr(0)] * 64
     for mu in range(4):
@@ -840,6 +882,9 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
         zm = list(zstar)
         zm[mu] -= 1
         g_vec[B0_idx[(tuple(zm), mu)]] = Fr(-1)
+    idx56 = [i for i in range(64) if g_vec[i] == 0]
+    assert len(idx56) == 56
+    pos56 = {i64: k for k, i64 in enumerate(idx56)}
 
     cw_cell_results = {}
     for a_label, a_rat in [("a0", Fr(0)), ("a3_20", Fr(3, 20)), ("a1", Fr(1)), ("a10", Fr(10))]:
@@ -893,35 +938,39 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
                     f = aug[r][col]
                     aug[r] = [aug[r][k] - f * aug[col][k] for k in range(m_cols)]
 
-        M_orb = [[Fr(0)] * 64 for _ in range(64)]
+        M56 = [[Fr(0)] * 56 for _ in range(56)]
+        unw_col_sums = [Fr(0)] * 64
         for j, ej in enumerate(ext_links):
             col_vec = [aug[i][64 + j] for i in range(64)]
             if all(val == 0 for val in col_vec):
                 continue
-            c_breaks = [Fr(0)] + [-col_vec[i] / g_vec[i] for i in range(64) if g_vec[i] != 0]
-            best_c = min(c_breaks, key=lambda c: sum(abs(col_vec[i] + c * g_vec[i]) for i in range(64)))
             orb_j = B0_idx[((ej[0][0] % 2, ej[0][1] % 2, ej[0][2] % 2, ej[0][3] % 2), ej[1])]
-            for i in range(64):
-                M_orb[i][orb_j] += abs(col_vec[i] + best_c * g_vec[i])
+            c_breaks = [Fr(0)] + [-col_vec[i] / g_vec[i] for i in range(64) if g_vec[i] != 0]
+            unw_col_sums[orb_j] += min(sum(abs(col_vec[i] + c * g_vec[i]) for i in range(64)) for c in c_breaks)
+            if orb_j in pos56:
+                j56 = pos56[orb_j]
+                for ii, i64 in enumerate(idx56):
+                    M56[ii][j56] += abs(col_vec[i64])
 
-        # Collatz-Wielandt lower bound on rho(M_orb): find w in N_+^64 with (w^T M_orb)_j >= (47/10) * w_j!
-        w_fl = [1.0] * 64
-        for _ in range(100):
-            nw = [sum(w_fl[i] * float(M_orb[i][j]) for i in range(64)) for j in range(64)]
-            mx = max(nw)
-            w_fl = [val / mx for val in nw]
-        w_int = [max(1, int(round(val * 1000))) for val in w_fl]
-        cw_min = min(
-            sum(w_int[i] * M_orb[i][j] for i in range(64)) / Fr(w_int[j])
-            for j in range(64)
-        )
-        assert cw_min > Fr(47, 10)
+        wf56 = [1.0] * 56
+        for _ in range(120):
+            nwf56 = [sum(float(M56[i][j]) * wf56[j] for j in range(56)) for i in range(56)]
+            mx56 = max(nwf56)
+            wf56 = [val / mx56 for val in nwf56]
+        w56_int = [max(1, int(round(val * 10000))) for val in wf56]
+        cw56_min = min(sum(M56[i][j] * w56_int[j] for j in range(56)) / Fr(w56_int[i]) for i in range(56))
+        unw_max = max(unw_col_sums)
+        assert cw56_min > Fr(4, 1)
+        assert unw_max > Fr(47, 10)
         cw_cell_results[a_label] = {
-            "collatz_wielandt_lb": str(cw_min),
-            "collatz_wielandt_lb_float": round(float(cw_min), 6),
+            "quantifier_free_56x56_cw_lb": str(cw56_min),
+            "quantifier_free_56x56_cw_lb_float": round(float(cw56_min), 6),
+            "uniform_weight_unweighted_c_max_float": round(float(unw_max), 6),
         }
 
-    # 6. Exact Collatz-Wielandt lower bound for 1-link KR matrix on global spanning-tree gauge (Z/4Z)^4 \ T:
+    # 6. Theorem 2.2(1)-(2): Global spanning-tree gauge (Z/4Z)^4 \ T (769 links):
+    #    (a) 1-link KR Collatz-Wielandt > 12/5 = 2.4;
+    #    (b) 2^4-cell partition (16 cells of sizes 45..49) Gaussian Collatz-Wielandt > 9/2 = 4.5!
     parent_t = {v: v for v in verts}
 
     def find_t(v):
@@ -941,28 +990,162 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
     nt_idx = {e: i for i, e in enumerate(non_tree)}
     assert len(non_tree) == 769
 
-    # Integer adjacency matrix 6 * M1 on E \ T (entry = shared plaquette count):
     M1_six = [[0] * 769 for _ in range(769)]
+    plaqs_nt = []
     for x in verts:
         for mu in range(4):
             for nu in range(mu + 1, 4):
-                p = [(x, mu), (sh(x, mu), nu), (sh(x, nu), mu), (x, nu)]
-                act = [nt_idx[e] for e in p if e in nt_set]
-                for i in act:
-                    for j in act:
+                p_or = [((x, mu), 1), ((sh(x, mu), nu), 1), ((sh(x, nu), mu), -1), ((x, nu), -1)]
+                act = [(nt_idx[e], s) for e, s in p_or if e in nt_set]
+                plaqs_nt.append(act)
+                for i, _ in act:
+                    for j, _ in act:
                         if i != j:
                             M1_six[i][j] += 1
+
     w1_fl = [1.0] * 769
     for _ in range(100):
         nw1 = [sum(M1_six[i][j] * w1_fl[j] for j in range(769)) for i in range(769)]
         mx1 = max(nw1)
         w1_fl = [val / mx1 for val in nw1]
     w1_int = [max(1, int(round(val * 1000))) for val in w1_fl]
-    cw_nt_1link = min(
-        Fr(sum(M1_six[i][j] * w1_int[j] for j in range(769)), 6 * w1_int[i])
+    cw_nt_1link = min(Fr(sum(M1_six[i][j] * w1_int[j] for j in range(769)), 6 * w1_int[i]) for i in range(769))
+    assert cw_nt_1link > Fr(12, 5)
+
+    cells_nt: Dict[Tuple[int, ...], List[Tuple[Tuple[int, ...], int]]] = {}
+    for e in non_tree:
+        c_key = (e[0][0] // 2, e[0][1] // 2, e[0][2] // 2, e[0][3] // 2)
+        cells_nt.setdefault(c_key, []).append(e)
+    cell_sizes_nt = sorted(len(v) for v in cells_nt.values())
+    assert len(cells_nt) == 16 and cell_sizes_nt[0] == 45 and cell_sizes_nt[-1] == 49
+
+    C_cell_nt: List[Dict[int, Fr]] = [{} for _ in range(769)]
+    for b_links in cells_nt.values():
+        b_ids = [nt_idx[e] for e in b_links]
+        b_pos = {gid: k for k, gid in enumerate(b_ids)}
+        mb = len(b_ids)
+        ext_s = set()
+        b_pl = []
+        for act in plaqs_nt:
+            if any(gid in b_pos for gid, _ in act):
+                b_pl.append(act)
+                for gid, _ in act:
+                    if gid not in b_pos:
+                        ext_s.add(gid)
+        ext_l = sorted(ext_s)
+        e_pos = {gid: k for k, gid in enumerate(ext_l)}
+        H_b = [[0] * mb for _ in range(mb)]
+        R_b = [[0] * len(ext_l) for _ in range(mb)]
+        for act in b_pl:
+            for g1, s1 in act:
+                if g1 in b_pos:
+                    i1 = b_pos[g1]
+                    for g2, s2 in act:
+                        if g2 in b_pos:
+                            H_b[i1][b_pos[g2]] += s1 * s2
+                        else:
+                            R_b[i1][e_pos[g2]] -= s1 * s2
+        X_b = bareiss_solve_int(H_b, R_b)
+        for ki, gid_i in enumerate(b_ids):
+            for kj, gid_j in enumerate(ext_l):
+                val = abs(X_b[ki][kj])
+                if val != 0:
+                    C_cell_nt[gid_i][gid_j] = val
+
+    wcell_fl = [1.0] * 769
+    for _ in range(120):
+        nwcell = [sum(float(val) * wcell_fl[j] for j, val in C_cell_nt[i].items()) for i in range(769)]
+        mxc = max(nwcell)
+        wcell_fl = [val / mxc for val in nwcell]
+    wcell_int = [max(1, int(round(val * 10000))) for val in wcell_fl]
+    cw_nt_cell = min(
+        sum(val * wcell_int[j] for j, val in C_cell_nt[i].items()) / Fr(wcell_int[i])
         for i in range(769)
     )
-    assert cw_nt_1link > Fr(24, 10)  # > 2.4 > 1!
+    assert cw_nt_cell > Fr(9, 2)
+
+    # 7. Theorem 2.2(2): Translation-invariant overlapping cube covers on (Z/6Z)^4 (`2^4` cell cover
+    #    `|B|=64, mult=16` and closed `3^4` vertex-cube cover `E({0,1,2}^4)`, `|B|=216, mult=54`):
+    L6 = 6
+
+    def sh6(x, mu, s=1):
+        y = list(x)
+        y[mu] = (y[mu] + s) % L6
+        return tuple(y)
+
+    cover_results = {}
+    for cov_name, B_cov, mult_cov in [
+        ("cell_2pow4", [(x, mu) for x in itertools.product(range(2), repeat=4) for mu in range(4)], 16),
+        (
+            "closed_3pow4",
+            [
+                (x, mu)
+                for x in itertools.product(range(3), repeat=4)
+                for mu in range(4)
+                if sh6(x, mu) in set(itertools.product(range(3), repeat=4))
+            ],
+            54,
+        ),
+    ]:
+        B_cset = set(B_cov)
+        B_cidx = {e: i for i, e in enumerate(B_cov)}
+        z_int = (1, 1, 1, 1)
+        assert all((z_int, mu) in B_cset and (sh6(z_int, mu, -1), mu) in B_cset for mu in range(4))
+        pl_cov = []
+        ext_cset = set()
+        for x in itertools.product(range(L6), repeat=4):
+            for mu in range(4):
+                for nu in range(mu + 1, 4):
+                    p_or = [((x, mu), 1), ((sh6(x, mu), nu), 1), ((sh6(x, nu), mu), -1), ((x, nu), -1)]
+                    if any(e in B_cset for e, _ in p_or):
+                        pl_cov.append(p_or)
+                        for e, _ in p_or:
+                            if e not in B_cset:
+                                ext_cset.add(e)
+        ext_d0 = sorted(e for e in ext_cset if e[1] == 0)
+        ed0_idx = {e: k for k, e in enumerate(ext_d0)}
+        nb = len(B_cov)
+        me = len(ext_d0)
+        H_c = [[0] * nb for _ in range(nb)]
+        R_c = [[0] * me for _ in range(nb)]
+        for p_or in pl_cov:
+            for e1, s1 in p_or:
+                if e1 in B_cidx:
+                    i1 = B_cidx[e1]
+                    for e2, s2 in p_or:
+                        if e2 in B_cidx:
+                            H_c[i1][B_cidx[e2]] += s1 * s2
+                        elif e2 in ed0_idx:
+                            R_c[i1][ed0_idx[e2]] -= s1 * s2
+        gv_c = [0] * nb
+        for mu in range(4):
+            gv_c[B_cidx[(z_int, mu)]] += 1
+            gv_c[B_cidx[(sh6(z_int, mu, -1), mu)]] -= 1
+        for i in range(nb):
+            if gv_c[i] != 0:
+                for j in range(nb):
+                    if gv_c[j] != 0:
+                        H_c[i][j] += gv_c[i] * gv_c[j]
+        X_c = bareiss_solve_int(H_c, R_c)
+        unw_sum = Fr(0)
+        gi_sum = Fr(0)
+        for k_col in range(me):
+            cv = [X_c[i][k_col] for i in range(nb)]
+            c_br = [Fr(0)] + [-cv[i] / Fr(gv_c[i]) for i in range(nb) if gv_c[i] != 0]
+            unw_sum += min(sum(abs(cv[i] + c * gv_c[i]) for i in range(nb)) for c in c_br)
+            gi_sum += sum(abs(cv[i]) for i in range(nb) if gv_c[i] == 0)
+        alpha_unw = unw_sum / Fr(mult_cov)
+        alpha_gi = gi_sum / Fr(mult_cov)
+        cover_results[cov_name] = {
+            "block_links": nb,
+            "multiplicity": mult_cov,
+            "alpha0_unweighted_c_min_float": round(float(alpha_unw), 6),
+            "alpha0_gauge_invariant_complement_float": round(float(alpha_gi), 6),
+        }
+        if cov_name == "cell_2pow4":
+            assert alpha_unw > Fr(527, 100) and alpha_gi > Fr(24, 5)
+        else:
+            assert alpha_unw > Fr(11, 2) and alpha_gi > Fr(528, 100)
 
     return {
         "deg7_boundary_vertices_count": 4,
@@ -970,10 +1153,11 @@ def verify_rung2_workitem2_and_maxwell_dipole() -> Dict[str, object]:
         "M2_exact": M2,
         "fresh_peel_length_on_186": len(peel_schedule),
         "closed_form_all_beta_ge_68_verified": True,
-        "continuous_cover_all_real_beta_ge_40_min_ratio": round(float(min_interval_ratio), 6),
-        "gibbs_vmf_sum6_mu_lb_at_beta_38": round(float(sum6_mu_lb_at_38), 6),
+        "contiguous_cover_all_real_beta_ge_38_min_ratio": round(float(min_interval_ratio), 6),
         "cell_collatz_wielandt_lbs": cw_cell_results,
         "global_tree_1link_cw_lb_float": round(float(cw_nt_1link), 6),
+        "global_tree_2pow4_cell_cw_lb_float": round(float(cw_nt_cell), 6),
+        "z6pow4_overlapping_cube_covers": cover_results,
     }
 
 

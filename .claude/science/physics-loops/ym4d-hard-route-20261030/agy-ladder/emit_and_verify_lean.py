@@ -11,7 +11,6 @@ all exact arithmetic and combinatorial families in Sections 1–4 of
 from __future__ import annotations
 
 from collections import Counter
-from fractions import Fraction as Fr
 import hashlib
 import itertools
 import re
@@ -118,7 +117,6 @@ def build_embedded_combinatorial_data() -> Dict[str, object]:
                 if o in surv_idx:
                     m_u[surv_idx[o]] += 1
 
-    # At beta0 = 19/50: beta0/4 = 3800/40000, beta0^2/16 = 361/40000, denom = (40000 - 361*m_u[i])/40000
     N_mat = [[0] * 31 for _ in range(31)]
     for lp in bare_plaqs:
         act = [surv_idx[o] for o, _ in lp if o in surv_idx]
@@ -147,7 +145,7 @@ def build_embedded_combinatorial_data() -> Dict[str, object]:
         v_fl = [val / mx for val in nv]
     u_int_31 = [max(1, int(round(val * 10000))) for val in v_fl]
     for i in range(31):
-        assert 1000 * sum(N_mat[i][j] * u_int_31[j] for j in range(31)) <= 981 * row_denoms_31[i] * u_int_31[i]
+        assert 1000 * sum(N_mat[i][j] * u_int_31[j] for j in range(31)) < 981 * row_denoms_31[i] * u_int_31[i]
 
     # 2. Theorem 2.1(2): 186 interior plaquettes of B_0 and 62-step peeling link list:
     L4 = 4
@@ -287,6 +285,16 @@ def natMax3 (a b c : Nat) : Nat := natMax (natMax a b) c
 
 def natMax1 (n : Nat) : Nat := if Nat.ble n 1 then 1 else n
 
+def isEmptyList {{α : Type}} : List α → Bool
+  | [] => true
+  | _ :: _ => false
+
+def listLen {{α : Type}} : List α → Nat :=
+  let rec loop : Nat → List α → Nat
+    | acc, [] => acc
+    | acc, _ :: xs => loop (acc + 1) xs
+  loop 0
+
 def allTail {{α : Type}} (p : α → Bool) : List α → Bool
   | [] => true
   | x :: xs => if p x then allTail p xs else false
@@ -341,7 +349,7 @@ def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
   loop k ((sNum * sqScale18) / sDen)
 
 -- ============================================================================
--- Part 1: Theorem 1.1 — 3-Type Strip Supersolutions (`0.468`, `0.472`) & `(21)` Balls (`0.478`, `0.4838`)
+-- Part 1: Theorem 1.1 — 3-Type Strip Supersolutions (`0.468`, `0.472`) & `(21)` Balls (`0.478`, `0.480`, `0.4838`)
 -- ============================================================================
 
 structure IrxBallSpec where
@@ -422,15 +430,20 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
   let D := 10000
   let xN := c.xNum
   let xD := 1000
+  let orderHypOK :=
+    Nat.ble 4 c.nSide &&
+    natLt 20 c.lamNum &&
+    Nat.ble c.lamNum c.vNum &&
+    Nat.ble c.Ani c.Ane &&
+    Nat.ble c.Uni c.Une &&
+    Nat.ble c.Wni c.Wne
   let Amax := natMax3 c.Ani c.Ane c.Ae
   let Pmax := natMax c.Pi c.Pe
   let Omax := natMax c.Oi c.Oe
-  -- Return system scaled by D * xD = 10^7 (or 20 * 10^7 where lam enters):
   let piOK := Nat.ble (4 * D * xD + xN * (4 * c.Ani + c.Pi + Pmax)) (c.Pi * xD)
   let peOK := Nat.ble ((80 + c.lamNum) * D * xD + xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Pi)) (20 * c.Pe * xD)
   let oiOK := Nat.ble (xN * (4 * c.Ani + c.Oi + Omax)) (c.Oi * xD)
   let oeOK := Nat.ble (xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Oi)) (20 * c.Oe * xD)
-  -- Bni, Bne, Be scaled by D * D * xD = 10^11 (and * 20 for Bne, Be):
   let Bni11 := xN * ((3 * c.Ani + c.Ane) * D + natMax (c.Oi * D) (c.Rni * Amax))
   let Bne11_20 := xN * ((20 * (2 * c.Ane + c.Ani) + c.lamNum * c.Ae) * D + 20 * natMax (c.Oe * D) (c.Rne * Amax))
   let Be11_20 := xN * (80 * c.Ane * D + natMax (20 * c.Oe * D) (c.Re * c.lamNum * Amax))
@@ -440,7 +453,6 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
   let rniOK := Nat.ble (xN * (D * D * xD + Bni11)) (c.Rni * D * xD * xD)
   let rneOK := Nat.ble (xN * (20 * D * D * xD + Bne11_20)) (20 * c.Rne * D * xD * xD)
   let reOK  := Nat.ble (xN * (c.lamNum * D * D * xD + Be11_20)) (c.lamNum * c.Re * D * xD * xD)
-  -- Physical terminal system:
   let Umax := natMax3 c.Uni c.Une c.Ue
   let Ymax := natMax c.Yi c.Ye
   let yiOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Uni + c.Yi + Ymax)) (20 * c.Yi * xD)
@@ -454,7 +466,6 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
   let tniOK := Nat.ble (xN * (D * D * xD + Cni11)) (c.Tni * D * xD * xD)
   let tneOK := Nat.ble (xN * (20 * D * D * xD + Cne11_20)) (20 * c.Tne * D * xD * xD)
   let teOK  := Nat.ble (xN * (c.vNum * D * D * xD + Ce11_20)) (c.lamNum * c.Te * D * xD * xD)
-  -- Root system (c in {{1, 2}}):
   let Wmax := natMax3 c.Wni c.Wne c.We
   let Zmax := natMax c.Zi c.Ze
   let ziOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Wni + c.Zi + Zmax)) (20 * c.Zi * xD)
@@ -463,8 +474,7 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
     Nat.ble ((D + nc * c.Tni) * D * xD + xN * ((3 * c.Wni + c.Wne + (2 - nc) * c.Zi) * D + nc * c.Rni * Wmax)) (c.Wni * D * xD) &&
     Nat.ble (20 * (D + nc * c.Tne) * D * xD + xN * ((20 * (2 * c.Wne + c.Wni + (2 - nc) * c.Ze) + c.lamNum * c.We) * D + 20 * nc * c.Rne * Wmax)) (20 * c.Wne * D * xD) &&
     Nat.ble ((c.vNum * D + nc * c.Te * c.lamNum) * D * xD + xN * (80 * c.Wne * D + nc * c.Re * c.lamNum * Wmax + 20 * (2 - nc) * c.Ze * D)) (c.lamNum * c.We * D * xD)
-  let rootOK := rootOKFor 1 && rootOKFor 2 && Nat.ble c.Wni c.Wne
-  -- Pinned exterior costs scaled by 20 * D * D * xD * xD = 2 * 10^15:
+  let rootOK := rootOKFor 1 && rootOKFor 2
   let remNi20 := 20 * (2 * c.Wni + c.Wne)
   let remNe20 := 20 * (c.Wne + c.Wni) + natMax (20 * c.Wne) (c.lamNum * c.We)
   let cNiNum (nc : Nat) : Nat := xN * (20 * (D + nc * c.Tni) * D * xD + xN * (remNi20 * D + 20 * nc * c.Rni * Wmax + 20 * (2 - nc) * c.Zi * D))
@@ -478,28 +488,22 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
   let alphaDenN := 2 * N * N * cDen
   let alphaNumP := 20 * (4 * N * (N - 1) * cNi + 8 * N * cNe + (2 * N + 2) * cPl)
   let alphaDenP := c.vNum * N * (N + 1) * cDen
-  -- Compare alpha0 = max(rn, rp) < 1 and §4 path caps J_*, z_max:
   let jCapOK :=
     Nat.ble (10 * Wmax) (c.jStar10 * D) &&
     Nat.ble (10 * Umax * xD * D + xN * Amax * c.jStar10 * D) (c.jStar10 * D * xD * D) &&
     Nat.ble (10 * c.Yi * xD + xN * c.Pi * c.jStar10) (10 * c.zMax * xD) &&
     Nat.ble (10 * c.Ye * xD + xN * c.Pe * c.jStar10) (10 * c.zMax * xD) &&
     Nat.ble c.Zi (c.zMax * D) && Nat.ble c.Ze (c.zMax * D) &&
-    Nat.ble (c.lamNum * c.jStar10) (20 * 10 * c.zMax)
-  -- Perturbed §4 test (17) at r_* = 1 / rDenPow (omega = 1 / (64 * rDenPow)):
-  -- e^{{2*omega}} <= M_w / (M_w - 1) where M_w = 32 * rDenPow; K_ub with sqrt(3) > 1732/1000:
+    Nat.ble (c.lamNum * c.jStar10) (20 * 10 * c.zMax) &&
+    Nat.ble (20 * 10 * c.zMax) (c.vNum * c.jStar10)
   let Mw := 32 * c.rDenPow
   let kNum := (2 * Mw - 1) * (Mw - 1) * 1732 + 2 * Mw * 1000
   let kDen := 8 * (Mw - 1) * (Mw - 1) * 1732
-  -- Note beta / x = 4, so s * beta * K_ub / x = 4 * s * K_ub:
   let tauNum := natMax (c.sDen * kDen) (4 * c.sNum * kNum)
   let tauDen := c.sDen * kDen
-  -- rho_s = 3 * s^3 / (64 * rDenPow); mult_ratio = 2*N^2 / min(N*(N+1)*v, 2*N^2) = 40*N / (vNum*(N+1)) here:
   let minCheckOK := Nat.ble (c.vNum * (N + 1)) (40 * N)
   let rhoNum := 3 * (c.sNum ^ 3)
   let rhoDen := 64 * c.rDenPow * (c.sDen ^ 3)
-  -- Check (alpha0 * tau + zMax * (40*N / (vNum*(N+1))) * rho_s) / (1 - (J_* - 1)*(tau - 1) - zMax * rho_s) < 9995/10000
-  -- for BOTH branches alpha0 = alphaNumN/alphaDenN and alpha0 = alphaNumP/alphaDenP:
   let denCommon := 10 * tauDen * rhoDen
   let subTerm := (c.jStar10 - 10) * (tauNum - tauDen) * rhoDen + 10 * c.zMax * tauDen * rhoNum
   let posDenOK := natLt subTerm denCommon
@@ -518,7 +522,7 @@ def checkStrip3Type (c : Strip3TypeCert) : Bool :=
     dNum := dNum20, dDen := 20,
     g := 1, nMinus := N * (N + 1), h := N + 3, kExp := c.kExp
   }}
-  piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
+  orderHypOK && piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
   yiOK && yeOK && uniOK && uneOK && ueOK && tniOK && tneOK && teOK &&
   ziOK && zeOK && rootOK && natLt alphaNumN alphaDenN && natLt alphaNumP alphaDenP &&
   jCapOK && minCheckOK && posDenOK &&
@@ -552,6 +556,12 @@ def ballEq21_0478 : IrxBallSpec := {{
   dNum := 2 * (144 * 173 + 25600), dDen := 100, g := 1, nMinus := 72, h := 11, kExp := 29
 }}
 
+def ballEq21_0480 : IrxBallSpec := {{
+  betaNum := 12, betaDen := 25, rNum := 1, rDen := 5120000,
+  sNum := 17601, sDen := 17600, oneMinusQDen := 400, oneMinusQNum := 1,
+  dNum := 2 * (144 * 349 + 51200), dDen := 200, g := 1, nMinus := 72, h := 11, kExp := 29
+}}
+
 def ballEq21_04838 : IrxBallSpec := {{
   betaNum := 2419, betaDen := 5000, rNum := 1, rDen := 25600000,
   sNum := 88001, sDen := 88000, oneMinusQDen := 2000, oneMinusQNum := 1,
@@ -560,10 +570,10 @@ def ballEq21_04838 : IrxBallSpec := {{
 
 def rung1aExitBallsOK : Bool :=
   checkStrip3Type cert0468 && checkStrip3Type cert0472 &&
-  checkIrxBall ballEq21_0478 && checkIrxBall ballEq21_04838
+  checkIrxBall ballEq21_0478 && checkIrxBall ballEq21_0480 && checkIrxBall ballEq21_04838
 
 -- ============================================================================
--- Part 2: Theorems 1.2 & 1.3 — L_c = 2 Cell-Tree + 14-Star Fiber (`0.380`) & Bessel-Jacobian Ceiling
+-- Part 2: Theorems 1.2 & 1.3 — L_c = 2 Cell-Tree + 14-Star Fiber (`0.380`), `Prop 8.1c(3)` Entry (`0.10`), & Ceiling
 -- ============================================================================
 
 def nMat31 : List (List Nat) :=
@@ -575,23 +585,38 @@ def rowDenoms31 : List Nat :=
 def uVec31 : List Nat :=
   {u31_str}
 
-def checkFiber31Rows : List (List Nat) → List Nat → List Nat → Bool
+def checkFiber31Rows (uAll : List Nat) : List (List Nat) → List Nat → List Nat → Bool
   | [], [], [] => true
   | row :: rRest, den :: dRest, ui :: uRest =>
-    let lhs := 1000 * zipDotTail row uVec31
+    let lhs := 1000 * zipDotTail row uAll
     let rhs := 981 * den * ui
-    if Nat.ble lhs rhs && natLt 0 ui && natLt 0 den then
-      checkFiber31Rows rRest dRest uRest
+    if natLt lhs rhs && natLt 0 ui && natLt 0 den then
+      checkFiber31Rows uAll rRest dRest uRest
     else false
   | _, _, _ => false
 
 def rung1bcRgAndCeilingOK : Bool :=
-  Nat.beq nMat31.length 31 &&
-  Nat.beq rowDenoms31.length 31 &&
-  Nat.beq uVec31.length 31 &&
-  checkFiber31Rows nMat31 rowDenoms31 uVec31 &&
-  -- Theorem 1.3 ceiling: (3 / 16) < 12 * (3 / 5) = 36 / 5, ratio 192 / 5 > 38:
-  natLt (3 * 5) (36 * 16) && Nat.beq (36 * 16) (192 * 3)
+  let machinPiUbOK :=
+    Nat.beq (16 * (9375 - 125 + 3)) 148048 &&
+    Nat.beq (4 * (3 * 239 * 239 - 1)) 685448 &&
+    Nat.beq (148048 * (239 ^ 3) - 685448 * 15625) (3 * 670143059704) &&
+    Nat.beq (46875 * (239 ^ 3)) (3 * 213311234375) &&
+    natLt (670143059704 * 500) (1571 * 213311234375)
+  let nonPertLc2EntryOK :=
+    natLt (101 * 101 * 5) (6 * 100 * 100) &&
+    Nat.beq (1571 * (6969 + 5400)) 19431699 &&
+    natLt (19431699 * 100) (85 * 23000000)
+  let ceilingOK :=
+    natLt (3 * 5) (36 * 8) &&
+    Nat.beq (36 * 8) (96 * 3) &&
+    natLt (3 * 5) (36 * 16) &&
+    Nat.beq (36 * 16) (192 * 3) &&
+    natLt (21 * 16) (3 * 128)
+  Nat.beq (listLen nMat31) 31 &&
+  Nat.beq (listLen rowDenoms31) 31 &&
+  Nat.beq (listLen uVec31) 31 &&
+  checkFiber31Rows uVec31 nMat31 rowDenoms31 uVec31 &&
+  machinPiUbOK && nonPertLc2EntryOK && ceilingOK
 
 -- ============================================================================
 -- Part 3: Theorems 2.1 & 2.2 — Flat-Vacuum Peeling Schedule & Global-Tree CW Bound
@@ -607,7 +632,7 @@ def peelLinks62 : List Nat :=
   {peel62_str}
 
 def verifyPeelSchedule : List Nat → List Nat → List (List Nat) → Bool
-  | [], _, rem => rem.isEmpty
+  | [], _, rem => isEmptyList rem
   | lk :: lRest, seen, rem =>
     if memNat lk seen then false
     else if anyTail (fun p => memNat lk p) rem then
@@ -620,51 +645,41 @@ def m1Sparse769 : List (List (Nat × Nat)) :=
 def w1Vec769 : List Nat :=
   {w1_str}
 
-def verifySparseCwRows : List (List (Nat × Nat)) → List Nat → Bool
+def verifySparseCwRows (wAll : List Nat) : List (List (Nat × Nat)) → List Nat → Bool
   | [], [] => true
   | row :: rRest, wi :: wRest =>
-    let dot := sumTail (fun jc => jc.2 * getNatAt w1Vec769 jc.1) row
-    -- Checks (1 / (6 * wi)) * dot > 12 / 5  <=>  5 * dot > 72 * wi:
+    let dot := sumTail (fun jc => jc.2 * getNatAt wAll jc.1) row
     if natLt 0 wi && natLt (72 * wi) (5 * dot) then
-      verifySparseCwRows rRest wRest
+      verifySparseCwRows wAll rRest wRest
     else false
   | _, _ => false
 
 def rung2ObstructionsOK : Bool :=
   let m2Twice := sumTail (fun m => m * m) mpList192
-  let m2OK := Nat.beq mpList192.length 192 && Nat.beq m2Twice 1008
-  -- Closed-form [68, infty) elementary bound: e_lb = 2718/1000 < 1957/720,
-  -- (2718/1000)^5 > (21/4)^3, (2718/1000)^11 > 3^10, (2718/1000)^9 > 68^2,
-  -- and 5*68 - 3*(9/2) = 653/2 > 1632/5:
+  let m2OK := Nat.beq (listLen mpList192) 192 && Nat.beq m2Twice 1008
   let elem68OK :=
     natLt (2718 * 720) (1957 * 1000) &&
     natLt ((21 ^ 3) * (1000 ^ 5)) ((2718 ^ 5) * (4 ^ 3)) &&
     natLt ((3 ^ 10) * (1000 ^ 11)) (2718 ^ 11) &&
     natLt (68 * 68 * (1000 ^ 9)) (2718 ^ 9) &&
     natLt (1632 * 2) (653 * 5)
-  -- Machin pi_lb = 16*(1/5 - 1/375) - 4/239 > 157/50 and (157/100)^20 > (95901/35280)^9:
-  -- 16*(74/375) - 4/239 = (1184*239 - 1500) / (375*239) = 281476 / 89625 > 157/50:
   let machinOK :=
     Nat.beq (1184 * 239 - 1500) 281476 &&
     natLt (157 * 89625) (281476 * 50) &&
     natLt ((95901 ^ 9) * (100 ^ 20)) ((157 ^ 20) * (35280 ^ 9))
-  -- Global-tree 1-link beta >= 1/2 check: m(3) > 3 / (2 + 181/50) = 150/281 (`13 < (181/50)^2`)
-  -- and (12/5) * (150/281) = 360/281 > 1:
   let treeHalfBetaOK :=
     natLt (13 * 2500) (181 * 181) && natLt (5 * 281) (12 * 150)
   m2OK && elem68OK && machinOK && treeHalfBetaOK &&
-  Nat.beq plaqs186.length 186 && Nat.beq peelLinks62.length 62 &&
+  Nat.beq (listLen plaqs186) 186 && Nat.beq (listLen peelLinks62) 62 &&
   verifyPeelSchedule peelLinks62 [] plaqs186 &&
-  Nat.beq m1Sparse769.length 769 && Nat.beq w1Vec769.length 769 &&
-  verifySparseCwRows m1Sparse769 w1Vec769
+  Nat.beq (listLen m1Sparse769) 769 && Nat.beq (listLen w1Vec769) 769 &&
+  verifySparseCwRows w1Vec769 m1Sparse769 w1Vec769
 
 -- ============================================================================
--- Part 4: Theorems 3.1, 3.2, 4.1 & 4.2 — TWIN Seed, Spin-Wave Toron & Combes-Thomas
+-- Part 4: Theorems 3.1, 3.2, 4.1 & 4.2 — TWIN Seed, Spin-Wave Toron & Combes-Thomas / Witten
 -- ============================================================================
 
 def rung3And4BypassOK : Bool :=
-  -- Theorem 3.1 universal a_0 = 2^17 (`kExp = 15`) zero-truncation strict seed `< 1/5041` up to m = 2^20
-  -- AND unbounded even b = 2a >= 2^18 Bernoulli induction (`L = 18` base + `8 * 19^8 < 2^16 * 18^8` step):
   let a0 := 4 * (2 ^ 15)
   let sPow15 := pow2kFloorRatio 201 200 15
   let maxM3 := (2 ^ 20) ^ 3
@@ -674,56 +689,80 @@ def rung3And4BypassOK : Bool :=
     natLt (2 * (200 ^ 200)) (201 ^ 200) &&
     natLt (2 * 5041 * (2 ^ 54) * 5600 * 16 * ((12800 * 18) ^ 8)) (9 * (2 ^ 288)) &&
     natLt (8 * (19 ^ 8)) ((2 ^ 16) * (18 ^ 8))
-  -- Prop 3.2 octave spin-wave violation: (3/2)*(1 - 256^-4)*(13/20) > 255 / (81 * 256^4),
-  -- with 2^20 > (95901/35280)^13 certifying log(2) > 13/20:
   let q4 := 256 ^ 4
   let toronOK :=
     natLt (95901 ^ 13) ((2 ^ 20) * (35280 ^ 13)) &&
     natLt (255 * 40) (3 * 13 * 81 * (q4 - 1))
-  -- Theorem 4.1: 4-integer SOS vector w = (23, 29, 32, 34) certifying G_int|_{{g_int}} >= (12/29) I > (2/5) I,
-  -- Combes-Thomas BLOCH-GAP coarse rates with exact M_off = 12 + |1 - alpha0| (`alpha0 = 3/20` and `alpha0 = 1/2`),
-  -- and Theorem 4.2 Witten-Laplacian TWIN spinodal `2 - (57/520)*19 = -43/520 < 0`:
-  -- At alpha0 = 3/20: M_off = 257/20, u = (3/320) / (257/10) = 3 / 8224, 2*u*(1 - u/2) = 49335 / 67634176 > 1 / 1375:
-  -- At alpha0 = 1/2:  M_off = 25/2,   u = (1/32)  / 25       = 1 / 800,  2*u*(1 - u/2) = 1599 / 640000 > 1 / 401:
   let sosOK :=
     natLt (2 * 23) (5 * (8 * 23 - 6 * 29)) &&
     natLt (2 * 29) (5 * (8 * 29 - 4 * 23 - 4 * 32)) &&
     natLt (2 * 32) (5 * (8 * 32 - 6 * 29 - 2 * 34)) &&
     natLt (2 * 34) (5 * (8 * 34 - 8 * 32))
+  let capForestOK :=
+    Nat.beq ((1 + 16 * 15) * 16) 3856 &&
+    natLt (97 * 7712) 771200 &&
+    natLt (2 * 2) (1 * 5)
   let ctWittenOK :=
-    sosOK &&
+    sosOK && capForestOK &&
     natLt 67634176 (49335 * 1375) &&
     natLt 640000 (1599 * 401) &&
     natLt (2 * 520) (57 * 19)
   seedOK && toronOK && ctWittenOK
 
 -- ============================================================================
--- Master Certificate Theorem
+-- Component & Master Certificate Theorems
 -- ============================================================================
 
-def allCruxLadderChecks : Bool :=
-  rung1aExitBallsOK &&
-  rung1bcRgAndCeilingOK &&
-  rung2ObstructionsOK &&
-  rung3And4BypassOK
-
-theorem crux_ladder_master_certificate : allCruxLadderChecks = true := by
+theorem rung1a_exit_balls_cert : rung1aExitBallsOK = true := by
   decide +kernel
+
+theorem rung1bc_rg_and_ceiling_cert : rung1bcRgAndCeilingOK = true := by
+  decide +kernel
+
+theorem rung2_obstructions_cert : rung2ObstructionsOK = true := by
+  decide +kernel
+
+theorem rung3_and_4_bypass_cert : rung3And4BypassOK = true := by
+  decide +kernel
+
+structure AllCruxLadderCerts : Prop where
+  rung1a : rung1aExitBallsOK = true
+  rung1bc : rung1bcRgAndCeilingOK = true
+  rung2 : rung2ObstructionsOK = true
+  rung34 : rung3And4BypassOK = true
+
+theorem crux_ladder_master_certificate : AllCruxLadderCerts where
+  rung1a := rung1a_exit_balls_cert
+  rung1bc := rung1bc_rg_and_ceiling_cert
+  rung2 := rung2_obstructions_cert
+  rung34 := rung3_and_4_bypass_cert
 
 end CruxLadderAgy
 
+#print axioms CruxLadderAgy.rung1a_exit_balls_cert
+#print axioms CruxLadderAgy.rung1bc_rg_and_ceiling_cert
+#print axioms CruxLadderAgy.rung2_obstructions_cert
+#print axioms CruxLadderAgy.rung3_and_4_bypass_cert
 #print axioms CruxLadderAgy.crux_ladder_master_certificate
 """
 
 
 def dual_verify_lean_semantics(data: Dict[str, object], lean_text: str) -> None:
     """Independently replay every single check of CruxLadderAgy.lean in Python."""
-    # Audit emitted Lean text for forbidden constructs:
-    forbidden = [r"\bsorry\b", r"\bnative_decide\b", r"^\s*axiom\b", r"\bFloat\b", r"\bInt\b", r"\badmit\b"]
+    forbidden = [
+        r"\bsorry\b",
+        r"\bnative_decide\b",
+        r"^\s*axiom\b",
+        r"\bFloat\b",
+        r"\bInt\b",
+        r"\badmit\b",
+        r"\bofReduceBool\b",
+        r"\bimplemented_by\b",
+        r"\bomit\b",
+    ]
     for pat in forbidden:
         assert not re.search(pat, lean_text, flags=re.MULTILINE), f"Forbidden Lean construct {pat!r} found!"
 
-    # Replay Part 1 (`cert0468`, `cert0472`, `ballEq21_0478`, `ballEq21_04838`):
     def py_check_irx(b: Dict[str, int]) -> bool:
         n0 = 4 * (2 ** b["kExp"])
         kt = n0 // 16
@@ -760,18 +799,28 @@ def dual_verify_lean_semantics(data: Dict[str, object], lean_text: str) -> None:
         "dNum": 2 * (144 * 173 + 25600), "dDen": 100, "g": 1, "nMinus": 72, "h": 11, "kExp": 29,
     })
     assert py_check_irx({
+        "betaNum": 12, "betaDen": 25, "rNum": 1, "rDen": 5120000,
+        "sNum": 17601, "sDen": 17600, "oneMinusQDen": 400, "oneMinusQNum": 1,
+        "dNum": 2 * (144 * 349 + 51200), "dDen": 200, "g": 1, "nMinus": 72, "h": 11, "kExp": 29,
+    })
+    assert py_check_irx({
         "betaNum": 2419, "betaDen": 5000, "rNum": 1, "rDen": 25600000,
         "sNum": 88001, "sDen": 88000, "oneMinusQDen": 2000, "oneMinusQNum": 1,
         "dNum": 2 * (144 * 177 + 25600), "dDen": 100, "g": 1, "nMinus": 72, "h": 11, "kExp": 29,
     })
 
-    # Replay Part 2 (`31x31` fiber & ceiling):
     for i in range(31):
-        assert 1000 * sum(data["N_mat_31"][i][j] * data["u_int_31"][j] for j in range(31)) <= (
+        assert 1000 * sum(data["N_mat_31"][i][j] * data["u_int_31"][j] for j in range(31)) < (
             981 * data["row_denoms_31"][i] * data["u_int_31"][i]
         )
+    assert 670143059704 * 500 < 1571 * 213311234375
+    assert 101 * 101 * 5 < 6 * 100 * 100
+    assert 1571 * (6969 + 5400) == 19431699
+    assert 19431699 * 100 < 85 * 23000000
+    assert 3 * 5 < 36 * 8 and 36 * 8 == 96 * 3
+    assert 3 * 5 < 36 * 16 and 36 * 16 == 192 * 3
+    assert 21 * 16 < 3 * 128
 
-    # Replay Part 3 (peel schedule & 769-row CW):
     rem = list(data["plaqs_186_idx"])
     seen = set()
     for lk in data["peel_links_62"]:
@@ -785,7 +834,6 @@ def dual_verify_lean_semantics(data: Dict[str, object], lean_text: str) -> None:
         dot = sum(c * data["w1_int_769"][j] for j, c in row)
         assert 5 * dot > 72 * data["w1_int_769"][i]
 
-    # Replay Part 4 (seed, toron, Combes-Thomas):
     a0 = 4 * (2 ** 15)
     sp15 = pow2k_floor_ratio(201, 200, 15)
     assert 5041 * 2 * ((2 ** 20) ** 3) * ((2 * a0) ** 4) * 5600 * (a0 ** 4) < 9 * sp15
@@ -798,6 +846,9 @@ def dual_verify_lean_semantics(data: Dict[str, object], lean_text: str) -> None:
     assert 2 * 29 < 5 * (8 * 29 - 4 * 23 - 4 * 32)
     assert 2 * 32 < 5 * (8 * 32 - 6 * 29 - 2 * 34)
     assert 2 * 34 < 5 * (8 * 34 - 8 * 32)
+    assert (1 + 16 * 15) * 16 == 3856
+    assert 97 * 7712 < 771200
+    assert 2 * 2 < 5
     assert 67634176 < 49335 * 1375
     assert 640000 < 1599 * 401
     assert 2 * 520 < 57 * 19

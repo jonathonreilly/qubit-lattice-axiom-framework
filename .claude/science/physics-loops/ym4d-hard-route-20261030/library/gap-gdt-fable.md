@@ -196,7 +196,7 @@ holds on a torus with a factor 1 + O(T/N).
 ### 4.3 Corollaries (PROVED from Theorem TG)
 
 **(TG1) Quadratic forms.** Let M be a real symmetric matrix on the index set {(t, l)}, M >= 0,
-||M|| < 1. Then E_gs[exp((y/2) <K, M K>)] <= det(1 - M)^(-2) <= exp(2 tr M/(1 - ||M||)).
+and ||M|| < 1. Then E_gs[exp((y/2) <K, M K>)] <= det(1 - M)^(-2) <= exp(2 tr M/(1 - ||M||)).
 Proof. Let g be Gaussian on (R^4)^(index set) with covariance 1/y times the identity. Then
 exp((y/2) <K, M K>) = E_g[exp(y <M^(1/2) g, K>)]. By Theorem TG with h = M^(1/2) g and Fubini, the
 expectation is at most E_g[exp((y/2) <g, M g>)] = det(1 - M)^(-4/2). The last bound is
@@ -259,8 +259,8 @@ writes it. It gives (GD-T) for V^(k) with an s that falls geometrically in k. It
 statement, like Theorem FS.
 
 Notation. |.| is the norm of R^4 on quaternions. For unit quaternions |a b - a' b'| <= |a - a'| + |b - b'|,
-|a^(-1) - b^(-1)| = |a - b|, |1 - a b| <= |1 - a| + |1 - b|, |1 - g a g^(-1)| = |1 - a|, and
-|1 - a|^2 = 2 q(a). Put B_L = L^2 + 12 L (L - 1) and M_L = 1 + 24 (L - 1). For L = 2: B_2 = 28, M_2 = 25.
+and |a^(-1) - b^(-1)| = |a - b|, |1 - a b| <= |1 - a| + |1 - b|, |1 - g a g^(-1)| = |1 - a|,
+and |1 - a|^2 = 2 q(a). Put B_L = L^2 + 12 L (L - 1) and M_L = 1 + 24 (L - 1). For L = 2: B_2 = 28, M_2 = 25.
 
 **Lemma POLAR (PROVED; deterministic; any lattice gauge field with all r_c > 0).** One block step of
 side L in D = 4. For every coarse plaquette P there are weights beta^P_p >= 0 on the fine
@@ -271,7 +271,7 @@ plaquettes with
 Hence q(V_P) <= B_L sum_p beta^P_p q(U_p).
 
 Proof. (a) A 1 x L rectangle R spanned by plaquettes p_0, ..., p_(L-1) has
-|1 - U_R| <= sum_k |1 - U_(p_k)|: U_R is the holonomy of the 1 x (L-1) rectangle times a conjugate of
+the bound |1 - U_R| <= sum_k |1 - U_(p_k)|: U_R is the holonomy of the 1 x (L-1) rectangle times a conjugate of
 U_(p_(L-1)) (or of its inverse); use |1 - a b| <= |1 - a| + |1 - b| and induction.
 
 (b) Let c = (y, mu), x in B(y), and Gamma(y, x) = gamma_1 ... gamma_m with sites x_0 = y, ..., x_m = x.
@@ -519,10 +519,10 @@ weak edge stays the existential y_F > 2^2800.**
 |---|---|---|
 | Check of Theorem GD (section 1) | the proof of row 1949 holds, step by step | same-model re-read, not an independent check |
 | Remarks of section 3 | (GD-T; s, c) is trivial where 2 s y_k <= c; it is monotone in y_k | PROVED |
-| Theorem TG (4.2) | E_gs[exp(y <h, K> - (y/2)|h|^2)] <= 1 for all sources h fixed in the temporal frame, on any window; ground state of the transfer operator, any spatial lattice | PROVED |
+| Theorem TG (4.2) | E_gs[exp(y <h, K> - (y/2) abs(h)^2)] <= 1 for all sources h fixed in the temporal frame, on any window; ground state of the transfer operator, any spatial lattice | PROVED |
 | (TG1) | E_gs[exp((y/2) <K, M K>)] <= det(1 - M)^(-2) for 0 <= M, norm of M below 1: the chord field has covariance at most 1/y as an operator along time | PROVED |
 | (TG2) | E_gs[exp(s y q(1 x T loop)/T)] <= (1 - s)^(-2), with no power of T | PROVED |
-| Theorem FS-T (TG3) | P_gs(c_l(Y) >= d on W) <= exp(-y d |W|/4) for time-like W and l^3 <= y d/16 | PROVED (given the definition of c_l in row 1949) |
+| Theorem FS-T (TG3) | P_gs(c_l(Y) >= d on W) <= exp(-y d abs(W)/4) for time-like W and l^3 <= y d/16 | PROVED (given the definition of c_l in row 1949) |
 | Lemma POLAR (5) | abs(1 - V_P) <= sum_p beta^P_p abs(1 - U_p), row sums at most B_L = L^2 + 12 L (L - 1), column sums at most M_L = 1 + 24 (L - 1) | PROVED (deterministic); guide check PASS |
 | Theorem BV (5) | E[exp(s_k y sum_W q(V^(k)_P))] <= exp(c_k abs(W)), s_k = 1/(2 (B_L M_L)^k), c_k = 2 (B_L/M_L)^k, every y > 0, every W | PROVED from Lemma POLAR and (GD1) of row 1949 |
 | (GD-T) at k = 1 | holds with s_0 = 1/(2 B_L M_L), c_0 = 2 B_L/M_L (L = 2: 1/1400 and 56/25), every y, no floor | PROVED |
@@ -600,4 +600,12 @@ start, less than a minute in all.
   about Theorem BV, which is an expectation bound.
 
 - 2026-11-30T17:46Z (date -u at the append): sections 7, 8 and Appendix A written.
+
+## 9. Regime III by induction with Theorem TG* (attempt; in progress)
+
+- 2026-11-30T17:49Z (date -u at the append): the row is NOT finished at this line. Sections 1 to 8 stand as
+  written. While writing 6.2 I saw that Theorem TG* allows any frame that is a function of the
+  half-time slice, also a smooth (block-averaged) one, if the sources are triangular in the link
+  order. This section tests whether that gives (GD-T) for time-like coarse plaquettes at scales
+  above y by an induction over scales. The summary of section 8 will be revised at the end.
 

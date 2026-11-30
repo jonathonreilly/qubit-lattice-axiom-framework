@@ -36,3 +36,22 @@ Plan.
 Status log (times from date -u):
 
 - 15:38Z file created.
+- 15:5xZ Step 1 in progress: read the row, the rules, the purity crux card, `ym4d-term/GapChain/CubicSeed.lean`
+  L134-L225, row 1944's file in full, the band ledger and the SU2 ladder in full, Theorem TWIN's statement and
+  section 4 of `library/gap-middle-fable.md`, the rows 1924, 1927, 1940, 1941, 1942.
+
+## 1. Repo search (before deriving)
+
+Keyword counts (files in `library/`, lines in `FINISH.md`), run from the target folder:
+
+| Words | library files | FINISH lines | Reading |
+|---|---|---|---|
+| icosahedral / finite subgroup / Q_8 | 38 / 63 / 177 | 29 / 11 / 105 | finite-subgroup tests are on file (rows near 780-880: binding tests "must fail for U(1) and for the binary icosahedral group"; Lemma 2 (G12): its Haar tensors equal those of SU(2) up to degree 11) |
+| Z_2 gauge | 56 | 12 | on file as a control: Proposition Z2 (row 813 text): Z_2 gauge theory at large beta has the neutral seeds |
+| Villain / Guth / Ginibre | 266 / 103 / 85 | 47 / 67 / 21 | the U(1) literature is on file (`library/prior/gap-lit-u1.md`, `library/gap-u1-audit-opus.md`) |
+| selective fact | 23 | 7 | earlier rows with the same aim: `gap-mech-selective-fact-{fable,astra62,neon}.md`, `gap-invent-selective-max.md`, `gap-selective-5d-*.md` |
+| 600-cell / spherical design / trajectory twin | 0 | 0 | not on file under these words |
+
+`library/open-core.md`: no hit for icosahedral, finite subgroup, Z_2 gauge, Elitzur, 1-form, deconfin.
+
+(To be completed when the earlier selective-fact rows are read: section 1.1.)

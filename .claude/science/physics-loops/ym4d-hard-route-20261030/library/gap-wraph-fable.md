@@ -65,3 +65,263 @@ creation problem (F2). So the work splits into:
  (A) a conditional theorem: (Prop. 8.6 for all n) + region rules => bound on the (n1) part of WR, all ages;
  (B) the (n2) part;
  (C) Prop. 8.6 / (r2) itself: prove, or locate the failure (F3).
+
+## 2. Region axioms and the creation bound (step 2; inputs, CITED with the reading risks stated)
+
+Everything in Sections 3-5 is proved from the following inputs. None is proved here.
+
+**Measure.** nu~ is the normalised measure on label histories h = h_K of one torus T: nu~(h) = m(h)/Z, m(h) the
+mass of the term of h (CA-II Lemma "Conservation of mass along the history tree", 104465, PROVED there, under the
+positivity dichotomy = CA-I Proposition 4.32, proof outstanding). So P_T(S) of row 1934 is nu~, and
+Z_WR/Z = nu~(WR), h(T) = -log(1 - nu~(WR)).
+
+**Sites.** A site is s = (j, box, kind): a level 1 <= j <= K, a cube of the step-j partition of that kind, and one
+of n_kind kinds (CA-II 106092-106122). Cr(h) is the set of sites at which h has a creation. p(s) is the centre
+of the cube of s in level-j lattice units; its tau-image for tau >= j is p_tau(s) := p(s) L^(-(tau-j)), a point of
+the torus in level-tau units (side s_tau = l L^(K-tau)). dist is the maximum-norm distance on that torus.
+Level-j partition cubes have side >= 1 in level-j units.
+
+**(PEEL)** For every finite family W of pairwise distinct sites, nu~(W inside Cr(h)) <= prod over s in W of
+rho_(j(s)), rho_j := C_cr q_j, q_j = C_q exp(-c_q p_0(g_j)). This is CA-II Theorem "Young labels", clause (b)
+(106500-106507, proof 106586-106594), which the account proves from its Lemma Peeling, i.e. from
+**CA-II Proposition 8.6 (proof outstanding)** and mass conservation. (PEEL) is the only probabilistic input.
+
+**Region axioms.** For each history h and level tau there is a set Pres_tau(h) of present creations, inside
+{s in Cr(h): j(s) <= tau}, and for s in Pres_tau a closed cube B_tau(s) (its blob), with:
+
+- (G0) s in Cr(h), j(s) = tau => s in Pres_tau. If s in Pres_tau and j(s) < tau then s in Pres_(tau-1).
+- (G1) p_tau(s) in B_tau(s), and every point of B_tau(s) is within a_tau of p_tau(s).
+- (G2) The large-field region of h at level tau is LF_tau := union of B_tau(s), s in Pres_tau. Its components are
+  its connected components; C_tau(Z) := {s in Pres_tau : B_tau(s) inside Z}.
+- (G3) If s, s' in Pres_tau lie in one component at level tau and s in Pres_(tau+1), then s' in Pres_(tau+1) and
+  they lie in one component at level tau+1.
+- (G4) (healing) Let s in Pres_(tau0) and Pres_(tau0+1), W its component at level tau0. A predecessor of W at a
+  level tau <= tau0 is a component W' at level tau with C_tau(W') meeting C_(tau0)(W). Then (a) or (b):
+  (a) there is s'' in Cr(h) with level j'' in [tau0 - N_(tau0) + 1, tau0 + 1] that lies in one component with s
+      at the level tau1 := max(j'', tau0);
+  (b) for some tau in [tau0 - N_(tau0), tau0], some predecessor of W at level tau is contained in no cube of
+      side sigma_tau.
+  Moreover, if (b) fails and j'' = tau0 + 1 in (a), then dist(p_(tau1)(s''), p_(tau1)(s)) <= sigma_(tau0).
+- (G5) 2 a_tau < sigma_tau; put delta_tau := sigma_tau/2 - a_tau > 0.
+
+Sources and reading risks. (G1), (G2): CA-II region rule (a) (106124-106137) after CMP 122b section 1; in
+Balaban's text S^(n-j)(box) is a cube inside the 31-layer enlargement of the M R_n-cube that contains the box
+(cmp122b.txt 1535-1545, OCR partly illegible), which gives a_tau about 32 M R_tau. (G4) is the contrapositive of
+Balaban's rule for the R operation: components with "(i) it is contained in a cube of the size 100 M R_k,
+(ii) in the preceding N renormalization steps no new large field regions were created inside this component,
+and the previous regions contained in it satisfy the condition (i) on the corresponding scales" are acted on by R
+(cmp122a.txt 104-116), except those where the internal decomposition 1 = chi^(0) + (1 - chi^(0)) introduces a new
+large field (cmp122a.txt 292-301); the account lists these internal functions among the kinds (CA-II
+106098-106101), so such a choice is a site of level tau0 + 1. So sigma_tau = 100 M R_tau and (G5) reads
+64 < 100. N = R_j in CMP 122b (cmp122b.txt 1524-1528). (G3): R acts on whole components and S(Z) of a
+connected Z is connected. I read these passages in the OCR text only; that a healed component leaves the
+large-field region of every later level, and the location clause of (G4), are my reading (ARGUED). The account's
+own rules (b)-(d) (lifetime Delta(Z), merging, monotonicity) are not used.
+
+**Not in the axioms:** any bound on ages. Old creations are allowed; Section 3 prices them.
+
+## 3. Theorem SV: live cells of every age are priced (step 3; PROVED from (PEEL) and (G0)-(G5))
+
+This is the survival statement the account leaves open (CA-II 106818, "Survival bound for long-lived creations.
+Proof outstanding"), in a multi-point form and by another route than its (s1)-(s5): a recursion over levels with
+two-fold branching, in place of a Kruskal tree with a truncation at N_dagger. No truncation is needed.
+
+### 3.1 Parameters at a level t
+
+Fix Lambda >= 1. For a level t let a, sigma, N (integer >= 1), delta > 0 be numbers (they may depend on t) and put
+
+  r_0 := 2a + sigma L^N + sigma/2,   r := 2 r_0 + 1,   S := r + 1,
+  k := the least integer >= 1 with delta L^k >= 2 Lambda r + 3 and L^(k+1) >= 2 Lambda,   A := N + k + 1.
+
+**(PAR)** For every level t <= K these numbers can be chosen so that, for every level tau in [t - A, t]:
+a_tau <= a, sigma_tau <= sigma, N_tau <= N, delta_tau >= delta, and r(tau) <= Lambda r(t), where r(tau) is the
+number r chosen at level tau. (R varies with log g^(-2) only; I did not verify (PAR) for Balaban's R: ARGUED.)
+
+Counts at level t: Lam_t := n_kind (A + 1) ((S + 2 r_0) L^A + 1)^4,
+B_t := A ((S + 2a) L^A + 2 sigma L^A + 3)^4 ((sigma + 2a) L^k + 4)^4,
+eta_t := Lam_t * max over j in [t - A, t] of rho_j,   etahat_t := max over tau <= t of eta_tau.
+
+**(SM)** 4 B_t etahat_t <= 1 for every level t <= K. (A one-sided smallness condition on the coupling of the
+same kind as the account's (8.6:eq-young-two-cell-1): L^(O(R)) times powers of M R against exp(-c_q p_0(g)).)
+
+### 3.2 Definitions
+
+A cell at level t is a subset c of the level-t torus of diameter <= S(t). G_t(c) is the event (set of histories)
+that some s in Pres_t has dist(p_t(s), c) <= a_t. A cell that meets LF_t satisfies G_t, by (G1), (G2).
+Cone_t(c) := {sites s : j(s) <= t, dist(p_t(s), c) <= r(t)}.
+
+Witness trees. W_t(c) is defined by recursion on t as the set of the following formal trees:
+- a leaf (s), for a site s with j(s) in [t - A, t] and dist(p_t(s), c) <= r_0;
+- a node (t'', c_1, c_2; T_1, T_2), where t'' in [t - A, t - 1 - k], t'' >= 1, c_1 and c_2 are unit cells of the
+  level-t'' lattice with dist(c_1, L^(t-t'') c) <= a L^(t-t'') + sigma L^(N+k) (the dilated cell),
+  dist(c_1, c_2) <= (sigma/2 + a) L^k and dist(c_1, c_2) >= delta L^k - 2, and T_i in W_(t'')(c_i).
+The weight w(T) is the product of rho_(j(s)) over the leaves of T. Psi_t := sup over cells c of the sum of w(T)
+over T in W_t(c).
+
+### 3.3 Lemma W (deterministic) — PROVED from (G0)-(G5), (PAR)
+
+If h is in G_t(c), there is T in W_t(c) whose leaves are pairwise distinct sites, all in Cr(h) and in Cone_t(c).
+
+Proof. Strong induction on t. Take s in Pres_t with dist(p_t(s), c) <= a_t <= a.
+
+Case 0: t - j(s) <= A. T := leaf (s). Its site is in Cone_t(c) since a <= r_0 <= r.
+
+Case 1: j(s) <= t - A - 1. Then s is in Pres_(t-1) by (G0). Apply (G4) with tau0 = t - 1; N_(tau0) <= N. Let W be
+the component of s at level t - 1.
+
+(1a) (b) fails. Then (a) gives s'' in Cr(h), j'' in [t - N, t], in one component with s at tau1 = max(j'', t-1).
+If j'' <= t - 1: s'' is in C_(t-1)(W), and W, which is a predecessor of itself, lies in a cube of side
+sigma_(t-1) <= sigma, so dist_(t-1)(p(s''), p(s)) <= sigma. If j'' = t the location clause gives the same at
+level t. In both cases dist(p_t(s''), p_t(s)) <= sigma, so dist(p_t(s''), c) <= a + sigma <= r_0. T := leaf (s'').
+
+(1b) (b) holds. Let tau be the LARGEST level in [t - 1 - N, t - 1] at which some predecessor W' of W lies in no
+cube of side sigma_tau. Choose s_1 in C_tau(W') and in C_(t-1)(W); if tau = t - 1 then W' = W and we take
+s_1 := s. If tau < t - 1, W lies in a cube of side sigma (maximality of tau), so
+dist_(t-1)(p(s_1), p(s)) <= sigma and dist_tau(p_tau(s_1), p_tau(s)) <= sigma L^(t-1-tau) <= sigma L^N. (s is in
+Pres_tau by (G0), since j(s) <= t - A - 1 < tau.)
+W' is not inside the cube of side sigma_tau centred at p_tau(s_1), so some x in W' has
+dist(x, p_tau(s_1)) > sigma_tau/2; x lies in a blob B_tau(s_3), s_3 in C_tau(W'), and by (G1)
+dist(p_tau(s_3), p_tau(s_1)) > sigma_tau/2 - a_tau = delta_tau. The graph on C_tau(W') whose edges are pairs of
+intersecting blobs is connected (otherwise W' would be the union of two disjoint non-empty closed sets). On a
+path from s_1 to s_3 let s_2 be the first vertex with dist(p_tau(s_2), p_tau(s_1)) > delta_tau. Its predecessor
+on the path is within delta_tau of p_tau(s_1) and its blob meets that of s_2, so by (G1)
+  delta <= delta_tau < dist(p_tau(s_2), p_tau(s_1)) <= delta_tau + 2 a_tau <= sigma/2 + a.
+Put t'' := tau - k, in [t - A, t - 1 - k].
+ - If j(s_i) > t'' for i = 1 or 2: T := leaf (s_i). Its level is in [t - A + 1, t - 1], and
+   dist(p_t(s_i), p_t(s)) <= (sigma L^N + sigma/2 + a)/L, so dist(p_t(s_i), c) <= r_0.
+ - Otherwise s_1, s_2 are in Pres_(t'') by (G0). Let c_i be the unit cell of level t'' that contains
+   p_(t'')(s_i). Distances at level t'' are L^k times those at level tau, so
+   delta L^k - 2 <= dist(c_1, c_2) <= (sigma/2 + a) L^k, and dist(c_1, L^(t-t'') c) <= a L^(t-t'') + sigma L^(N+k).
+   G_(t'')(c_i) holds (s_i itself). By induction there are T_i in W_(t'')(c_i) with distinct leaves in Cr(h) and
+   in Cone_(t'')(c_i). T := node (t'', c_1, c_2; T_1, T_2).
+   Disjoint cones: a site in both cones would give dist(c_1, c_2) <= 2 r(t'') <= 2 Lambda r, but
+   dist(c_1, c_2) >= delta L^k - 2 >= 2 Lambda r + 1. So all leaves of T are distinct.
+   Cone containment: for a site s° in Cone_(t'')(c_i),
+   dist_(t'')(p(s°), p_(t'')(s)) <= Lambda r + 1 + (sigma/2 + a) L^k + sigma L^(N+k); dividing by
+   L^(t-t'') >= L^(k+1) >= 2 Lambda gives dist(p_t(s°), p_t(s)) <= r/2 + 1/2 + (sigma L^N + sigma/2 + a)/L, hence
+   dist(p_t(s°), c) <= a + (sigma L^N + sigma/2 + a)/L + r/2 + 1/2 <= r_0 + r/2 + 1/2 = r, because
+   r = 2 r_0 + 1. (If t'' < 1 the first alternative holds, since every level is >= 1.) QED
+
+### 3.4 Lemma PSI — PROVED from (PAR), (SM)
+
+(i) The number of leaves (s) allowed at (t, c) is at most Lam_t; the number of triples (t'', c_1, c_2) is at most
+B_t. (ii) Psi_t <= eta_t + B_t max over t'' < t of Psi_(t'')^2. (iii) Psi_t <= 2 etahat_t.
+
+Proof. (i) For a level j = t - e, 0 <= e <= A, the centres p(s) of the allowed sites lie, in level-j units, in the
+L^e-dilation of the r_0-neighbourhood of c, a set of diameter <= (S + 2 r_0) L^e; step-j cubes have side >= 1 and
+disjoint interiors, so at most ((S + 2 r_0) L^e + 1)^4 of them have their centre there; times n_kind kinds and
+A + 1 levels. For the triples: at most A levels; c_1 lies within a L^(t-t'') + sigma L^(N+k) of a set of diameter
+<= S L^A, so in a set of diameter <= (S + 2a) L^A + 2 sigma L^A + 2; c_2 lies within (sigma/2 + a) L^k of c_1.
+(ii) Split W_t(c) into leaves and nodes; the sum over nodes factorises into the two subtree sums.
+(iii) Induction on t: Psi_t <= etahat_t + B_t (2 etahat_(t-1))^2 <= etahat_t (1 + 4 B_t etahat_t) <= 2 etahat_t;
+at the lowest levels there is no admissible t'' and Psi_t <= eta_t. QED
+
+### 3.5 Theorem SV — PROVED from (PEEL), (G0)-(G5), (PAR), (SM)
+
+Let c_1, ..., c_m be cells at level t with pairwise distances > 2 r(t). Then
+  **nu~( G_t(c_1) and ... and G_t(c_m) ) <= (2 etahat_t)^m.**
+In particular nu~(a given cell meets LF_t) <= 2 etahat_t, at every level t <= K and for creations of every age.
+
+Proof. On the event, Lemma W gives trees T_i in W_t(c_i) with leaves in Cr(h) and in Cone_t(c_i). The cones are
+pairwise disjoint (a common site would give dist(c_i, c_i') <= 2 r). So the leaves of all the T_i together are
+pairwise distinct sites of Cr(h). By the union bound over the tuples (T_1, ..., T_m) and (PEEL), the probability
+is at most the sum over tuples of prod w(T_i) = prod over i of (sum over W_t(c_i) of w) <= Psi_t^m. QED
+
+What is used and what is not. Positivity enters through nu~ >= 0 (union bound) and (PEEL). The branching step
+converts "old and still present" into two separated present creations k levels earlier; the leaf entropy is
+bounded because a leaf is always found within A levels and within r_0 of the cell. Remark (ARGUED): the event
+"not healed" is used only through (G4); if the true rule has more exceptions, each must be added as a further
+leaf or branch type.
+
+## 4. The (n1) part of WR: a large-field component of large diameter (step 4; PROVED from Theorem SV)
+
+### 4.1 Theorem DIAM
+
+Fix a level t, with r = r(t), S = S(t), etahat = etahat_t of 3.1, and put Q := 2r + 1. Partition the level-t torus
+into boxes that are products of intervals of lengths in [Q, 2Q) (possible when s_t >= Q); two boxes are adjacent
+if they touch, so a box has at most 80 neighbours. Let F_t(D) be the event that some component of LF_t contains
+two points at distance >= D. Assume 13122 etahat <= 1 and put theta_t := 80 (13122 etahat)^(1/81). Then
+
+  nu~(F_t(D)) <= (s_t/Q)^4 theta_t^(n_D),   n_D := ceil(D/(2Q)) - 1.
+
+Proof. Let Z be the component, x, y in Z with dist(x, y) >= D. The boxes that meet Z form a connected set under
+adjacency (Z is connected and the boxes are closed). A shortest path in that set from the box of x to the box of
+y is self-avoiding and has at least D/(2Q) - 1 boxes, since each box has diameter < 2Q; keep its first n := n_D
+boxes b_1, ..., b_n. Scan them in order and select b_i if it is adjacent or equal to no box selected before; every
+box is within one adjacency step of a selected one, a selected box has at most 81 boxes in its closed
+neighbourhood, so m >= n/81 boxes are selected, and two selected boxes are separated by a third box in some
+coordinate: their distance is >= Q > 2r. In each selected box choose a cell c_i of diameter <= S that meets Z;
+cutting the box into products of intervals of length in [S/2, S] gives at most (4Q/S)^4 <= 9^4 = 6561 candidates
+(Q = 2S - 1). Each c_i satisfies G_t (3.2), and the c_i are pairwise at distance > 2r. By Theorem SV the
+probability for one choice of (path, cells) is at most (2 etahat)^m. There are at most (s_t/Q)^4 first boxes,
+80^n paths, the selection is determined by the path, and 6561^m cell choices. So
+nu~(F_t(D)) <= (s_t/Q)^4 80^n (13122 etahat)^m <= (s_t/Q)^4 80^n (13122 etahat)^(n/81). QED
+
+Remark. The exponent 1/81 is crude (theta_t < 1 needs etahat < 80^(-81)/13122). It is a one-sided condition on
+the coupling of the same form as (SM); a count along a chain at mutual distance exactly Q would improve it. Not
+optimised.
+
+### 4.2 Corollary N1 (the (n1) part of the wrapping histories)
+
+Inputs beyond Section 2: (SHARP) for a component Y of level j, the set (Y^sharp)^(+1) of row 1934 (n1) lies in
+the e_j-neighbourhood of Y (e_j a number of level-j units; I did not read the definition of Y^sharp in CA-I:
+named input); (COMP) the large-field components of a label at level j to which (n1) refers are components of
+LF_j, or regions of diameter <= sigma_j (the islands on which R has acted; see 5.1).
+(UNI): there are numbers Qbar >= 1, ebar, thetabar < 1, fixed by (L, M, p, g), such that for every K >= K_0 and
+every depth u = K - j >= 0: Q(j) <= Qbar L^(u/2), e_j <= ebar L^(u/2), sigma_j <= Qbar L^(u/2), theta_j <= thetabar.
+(ARGUED: the scales are powers of R(g_j) times L^(O(R(g_j))), and R grows like a power of log(x_K + c u); the
+prices improve with depth. Not verified against Balaban's constants.)
+
+Let WR_1 be the set of labels for which (n1) fails at some level (non-wrapping = containment in a closed
+coordinate cube of side s_j/4, check 1935 section 2). Put tt := l log(1/thetabar)/(8 Qbar) and assume
+tt (sqrt(L) - 1) >= 4 log L + log 2 and l/4 > 2 ebar + 2 Qbar. Then for every K >= K_0
+
+  nu~(WR_1) <= p_wr(l) := 2 l^4 thetabar^(-ebar/Qbar - 1) exp(-tt).
+
+Proof. If (n1) fails at level j for a component Y, then (Y^sharp)^(+1) has two points at distance > s_j/4, so Y
+has two points at distance >= D_j := s_j/4 - 2 e_j; by the assumption on l this exceeds sigma_j, so Y is a
+component of LF_j by (COMP), and the label is in F_j(D_j). With u = K - j, s_j = l L^u:
+n_(D_j) >= (l L^u/4 - 2 ebar L^(u/2))/(2 Qbar L^(u/2)) - 1 >= l L^(u/2)/(8 Qbar) - ebar/Qbar - 1. By Theorem DIAM,
+nu~(WR_1) <= sum over u >= 0 of l^4 L^(4u) thetabar^(-ebar/Qbar - 1) exp(-tt L^(u/2)). The ratio of consecutive terms
+is L^4 exp(-tt L^(u/2)(sqrt(L) - 1)) <= 1/2. So the sum is at most twice its first term. QED
+
+## 5. The (n2) part of WR is empty for a smaller threshold (step 5; PROVED from the account's tree-length definition and (ISL))
+
+### 5.1 Proposition N2 (deterministic)
+
+Setting: CA-I Definition 1.5 "Tree domains and the tree length" (CA-I 945-984). At a level j: islands are
+pairwise non-touching boxes, W their union; X in D^I (X a domain of D_j, X cap W a union of islands, X minus W
+non-empty); T_X a tree attaining the relative length d_(j,W)(X); X^theta the union of the cubes of pi_j met by
+T_X; d^theta(X) = d_j(X^theta) <= d_(j,W)(X) <= d_j(X); N(X^theta) <= c_d (d^theta(X) + 1), c_d = 2 * 3^4 = 162.
+Inputs: (TREE) T_X meets every cube of X minus W (this is how CA-I 63394-63400 describes the relative length:
+"the least length of a domain of D_l containing every cube of X outside W"); (CUBE) the cubes of pi_j have
+side M in level-j units; (ISL) every island (live second-class region) has diameter <= sigma_j. (ISL) is
+Balaban's condition (i) for the components on which R acts (cmp122a.txt 113; first and second class are
+both classes of such components, cmp122b.txt 1189-1200), taken at the level where R acted; that the bound
+persists at later levels in later units is my reading (ARGUED).
+
+Claim. If X is contained in no closed coordinate cube of side s_j/4, then
+  d_(j,W)(X) >= d^theta(X) >= (s_j/4 - 2 sigma_j)/(162 M) - 1.
+In particular, with D_j = s_j/(4M) - 2 (row 1934) and D_j >= 4 sigma_j/M + 324: d^theta(X) >= D_j/324.
+
+Proof. X is the union of X minus W, which lies in X^theta by (TREE), and of the islands inside X. X is connected,
+the islands are pairwise non-touching and X minus W is non-empty, so every island inside X touches a cube of
+X minus W, hence touches X^theta. X^theta is a connected union of N(X^theta) cubes of side M, so its diameter is
+at most M N(X^theta) <= 162 M (d^theta(X) + 1). Hence diam(X) <= 162 M (d^theta(X) + 1) + 2 sigma_j. A set of
+diameter <= s_j/4 lies in a closed coordinate cube of side s_j/4; so diam(X) > s_j/4, which is the claim. The
+last line: (D_j + 2)/162 - 2 sigma_j/(162 M) - 1 >= D_j/162 - D_j/324 when D_j >= 4 sigma_j/M + 324. QED
+
+### 5.2 Consequence for the split of row 1934
+
+Replace (n2) of row 1934 (threshold D_j/2) by **(n2'): delta_S(X) >= D_j/324** for every wrapping X that carries
+a boundary term at S, where delta_S is the term's guaranteed decay length (d_(j,Z) or d^theta, check 1935
+section 2). By Proposition N2, (n2') holds for EVERY label once D_j >= 4 sigma_j/M + 324 at every level, whichever
+of the two lengths is the guaranteed one. So with (n2') the wrapping histories are WR = WR_1, and no
+probability estimate is needed for the boundary terms. This answers the point of check 1935 that a small
+d^theta need not come with a long path of bad cubes: for a WRAPPING support it cannot be small at all.
+
+Price in Theorem WT of row 1934 (term part): in its proof the boundary terms use delta_S(X) >= D_j/2; with (n2')
+the same lines give C_b K_b exp(-c_b D_j/648) per root, so c_* becomes min(kappa/2, c_b/648). e(l) keeps its form
+2 C_* exp(2 c_*) l^4 exp(-c_* l/(4M)) and L^(4i) e(l) + e(L^i l) -> 0 as before (PROVED as the same
+implication; the count (BD-B), a gap named by check 1935, is untouched by this row). Theorem W and Corollary
+W-cub of row 1934 do not depend on the threshold.

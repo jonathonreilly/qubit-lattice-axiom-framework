@@ -1,0 +1,6 @@
+[1/2] Re-verifying Row 1880 N=4 exact dyadic midpoint rule (16 orthant nodes)...
+  [PASS] N=4 matches Row 1880 bit-for-bit in 1.859s: Q_4 f in [0.50919947, 0.54904859]
+[2/2] Certifying N=8 exact dyadic midpoint rule (256 orthant nodes)...
+  [INFO] N=8 raw exact interval: Q_8 f in [0.51697878, 0.55804614]
+  [PASS] N=8 certified in 29.71s: Q_8 f in [0.51697878, 0.55804614], Q_8 b^0 in [0.75384302, 0.79506971]
+  [SAVE] Saved exact Q_4 and Q_8 dyadic enclosures to /Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/q8/weak_q8_enclosure_agy.json

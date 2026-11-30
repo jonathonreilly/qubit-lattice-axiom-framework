@@ -1,0 +1,21 @@
+{
+  "lean_file": "agy-attack/CruxAttackAgy.lean",
+  "lines": 965,
+  "bytes": 92826,
+  "sha256": "39f011911c790dba5be5ce10346ad0120eb53d1631dbff700e11f7df6b6ebd72",
+  "sha256_prefix_16": "39f011911c790dba",
+  "imports": [
+    "Init"
+  ],
+  "tactic": "decide +kernel",
+  "axioms_used": [],
+  "max_structural_recursion_depth": 64,
+  "dual_verified_in_python": true,
+  "theorems": [
+    "CruxAttackAgy.front1_exit_and_row1912_closure_cert",
+    "CruxAttackAgy.front2_lc2_star_rg_entry_cert",
+    "CruxAttackAgy.front3_witten_and_49_lassos_cert",
+    "CruxAttackAgy.front4_check1966_and_nielsen_olesen_cert",
+    "CruxAttackAgy.crux_attack_master_certificate"
+  ]
+}

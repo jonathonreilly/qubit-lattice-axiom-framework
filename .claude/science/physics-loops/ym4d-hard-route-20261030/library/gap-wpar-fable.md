@@ -78,12 +78,16 @@ Consequences (PROVED as statements about the lemma).
    torus. This is ultraviolet stability in class form. The value y_a is the place where these
    bounds stop being proved. So "prove (iii)" and "prove (ii) along the orbit" are one task.
 2. The two-sided decrement has content only if the head coupling is a readout Y(Phi) fixed before
-   the classes (a functional of the action). Row 1861 (check 1866) shows what happens for readouts
-   that are functions of the partition functions: the block map drops out, and the statement
-   becomes a block-free step of the Wilson family (related to uniform STEP-1). So the decrement
-   clause is either free (labels) or it is the step-scaling statement. I use the label reading
-   below. The consumer needs only that the number of steps from the entry set to y_a does not
-   depend on K (row 1751, 3.2), and that holds for labels.
+   the classes. There are three readings (the first PROVED above, the others CITED).
+   (a) A label: the decrement is free.
+   (b) A function of the partition functions: row 1861 (check 1866) shows that the block map drops
+   out, so the clause is a block-free step of the Wilson family, related to uniform STEP-1.
+   (c) A local readout of the action, which must be the long-wave stiffness (row 1859, (T2a),
+   (T2b)): the clause is the coupling recursion with an explicit remainder, (E3) in the sense of
+   row 1859. It can be stated only for actions that already have the bounds (ii).
+   In every reading the bounds (ii) along the orbit come first. This row works on (ii). The
+   consumer's pigeonhole (row 1751, 3.2) needs only that the number of steps from the entry set to
+   y_a does not depend on K, and that holds for labels.
 3. With labels, the TWIN test (Corollary LF) is a test of clause (ii) alone: the bounds of (ii) must
    fail for the TWIN weights.
 
@@ -366,3 +370,110 @@ an entry statement. It does not give (W-par-LF).
 
 - 2026-11-30T16:52Z (date -u at the append): sections 4 and 5 written.
 
+## 6. Clause (iii): where the tool stops (step 6)
+
+(W-par-LF) needs (ii) at every scale of the weak zone. Theorem FS gives the integrated half for
+the scales l^4 <= y d/8. I tried three ways to pass this limit. All three fail. Each failure is
+stated with its reason.
+
+### 6.1 Remark OPT: Theorem FS is the limit of every argument that reads only (GD1) (PROVED)
+
+Take f = 2/sqrt(y) and the single field with constant abelian curvature in the plane (1 2):
+U_p = exp(i f sigma_3) on the (1 2)-plaquettes and U_p = 1 on the others (on a torus with
+f N_1 N_2 in 2 pi Z, after a small change of f). The point mass at this field satisfies (GD1):
+y q_p = y (1 - cos f) <= y f^2/2 = 2 and exp(2 t) <= (1 - t)^(-2). Its l x l loops in the plane
+(1 2) have q(U_C) = 1 - cos(l^2 f), which is 1 at l^2 = (pi/4) sqrt(y), that is at
+l^4 = (pi^2/16) y. So no argument from (GD1) alone gives (ii-int) with d <= 1 beyond
+l^4 = 0.62 y. Theorem FS reaches l^4 = y d/8. The gap is a constant.
+
+Reason. (GD1) is a bound on diagonal sums of plaquette actions with the constant 2. The true mean
+of y q_p is 3/4 at weak coupling. The difference leaves room for a coherent field. A coherent field
+is excluded only by information on products of curvatures at different plaquettes.
+
+### 6.2 Attack A1: Gaussian domination with sources that are correlated between plaquettes
+
+Aim: E[ exp( y sum_p <c_p, K_p> ) ] <= exp( (y/2) sum_p |c_p|^2 ) for fixed vectors c_p in R^4, with
+K_p = P_1(p) - P_2(p) the difference of the two two-link paths between the diagonal corners of p,
+and then sources that are equal on the plaquettes of a cell, as in the abelian case below.
+
+Fails, for two reasons.
+
+(a) PROVED: for fixed sources the second moments carry no information between plaquettes. K_p
+transforms as g(x) K_p g(x')^(-1) under a gauge transformation, with x, x' the diagonal corners of
+p. Two different plaquettes have different pairs of diagonal corners. So there is a site v that
+is a diagonal corner of p' and not of p. The gauge transformation g at v multiplies K_(p') by g
+or by g^(-1) on one side and fixes K_p. The Haar mean of g is 0. So E[<c, K_p> <c', K_(p')>] = 0
+for p != p' and all c, c'. A bound for fixed sources is a bound on diagonal sums only.
+
+(b) ARGUED: sources that are carried to a common frame by the field do not pass the Schwarz step.
+Base the source of a crossing plaquette on its nu-link in one half (K = a - u b u'^(-1), u, u' the
+crossing links). Split each crossing link into two half-links, one in each half. Then the term is
+|C - theta D|^2 with C = A - c^(u), D = A, both in the algebra of one half. The Schwarz step gives
+the two terms |C - theta C|^2 and |D - theta D|^2. The second has no source. The first has the
+source c on the link a and its mirror image on the link b: |(a - c) - u (b - c) u'^(-1)|^2. So the
+source is not removed, and the support argument of Step 4 does not close. With the source on the
+diagonal corners, the source is a map between a site of one half and a site of the other, and no
+choice of C and D in the half algebras exists. I found no third basing.
+
+**The abelian contrast (PROVED; the U(1) twin of this attack).** In the non-compact abelian
+Gaussian model (link field A, curvature F = dA, weight exp(-(y/2) |F|^2)), the covariance of F is
+1/y times the projection on the range of d. So E[exp(y <c, F>)] <= exp((y/2) |c|^2) for every
+fixed c. The cell-averaged block has F' = omega F with non-negative weights, row sums L^2 and
+column sums L^(2-D) (Lemma T of row 1859, item 2). By the Schur test the operator norm of omega is
+at most L^((4-D)/2), which is 1 in D = 4. Hence
+
+    E[ exp( y <c', F'> ) ] <= exp( (y/2) |c'|^2 )     at every scale, with the same y.
+
+So in D = 4 the white-noise bound is exactly invariant under the block step, and the integrated
+large-field clause holds at all scales with no loss. This is the twin statement y' = y. The
+non-abelian case lacks one thing: a bound for curvatures that are carried to a common frame.
+
+### 6.3 Attack A2: Gaussian domination for the blocked law
+
+Aim: prove Theorem GD for the law after one exact-marginal step, with the coarse coupling.
+Fails (ARGUED, by the forms of the terms). Theorem GD needs, across each reflection plane and in
+the gauge with the crossing links at 1, a density F . theta F . exp(-(1/2) sum_i (C_i - theta C_i)^2)
+with C_i in the algebra of one half.
+
+- Averaged blocks. A coarse link that crosses a coarse plane is a mean of products
+  A_x(U_-) B_x(U_+). For the cell average over a full block, the reflection maps the term with
+  offset t to the term with offset -t, so the pairing between the two halves is not diagonal. An
+  exactly normalised kernel in a mean W of paths has the factor exp(-(a/2) |W|^2) (coarse variable
+  in R^4) or 1/z(a |W|) (coarse variable in SU(2), row 1741 (P1)), or it uses the polar part of W.
+  For a coarse link in a plane through block centres, W = W_+ + W_- and the first form has the
+  cross term exp(-a <W_+, W_->) = exp(+(a/2) |W_+ - W_-|^2) times one-sided factors. The sign is
+  the wrong one for the Schwarz step.
+- Straight-path decimation keeps unit coarse links, and a coarse plaquette that crosses a coarse
+  plane is again a chord. But the decimated action is not a Wilson action, and row 1793 (check
+  1795) excludes this family as a repeatable step.
+
+So Theorem GD is a statement about the bare scale. It is not inherited by a member of an orbit class.
+
+### 6.4 Attack A3: tree domination with the diagonal bound
+
+This is Theorem FS. Lemma N bounds the coarse cost by the fine action of the cell, with weights
+of sum l^4. The fine action of a cell is dominated by its short-wave part, of size (3/4) x 6 l^4.
+So the bound sees a coarse large field only when y d is above the order l^4. Remark OPT shows
+that this is the limit of the input, and not of the proof.
+
+### 6.5 The statement where this row stops
+
+**(GD-T), OPEN.** For the Wilson law in D = 4 there are explicit s_0 > 0, c_0 and y_a such that
+for every y >= y_a, every scale l with running coupling at least y_a, every torus and every set W of
+coarse plaquettes of scale l:
+
+    E[ exp( s_0 y_l sum over Y in W of c_l(Y) ) ] <= exp( c_0 |W| ),
+
+with y_l the running coupling at scale l (or y itself, which is a weaker statement by at most the
+factor y_l/y).
+
+- It is the integrated half of (ii) along the orbit, at all scales of the weak zone.
+- It is necessary for (W-par-LF) with any class whose members have (ii-int). It is not sufficient:
+  it has no small-field representation and no decrement. It is weaker than (W-par-LF), not equivalent.
+- It holds in the abelian Gaussian model (6.2). It fails for the field of Remark OPT. Theorem FS
+  proves it for l^4 <= y d/8.
+- Attacks A1 to A3 fail for the reasons above. I have no proof route. The known route is the
+  inductive large-field analysis of Balaban, as in the Sussman-Alpoge account, which is the
+  source of the floor 2^2800.
+
+- 2026-11-30T16:55Z (date -u at the append): section 6 written.

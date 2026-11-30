@@ -23,3 +23,5 @@ Ladders: LD.md, PS.md, LOOPEQ.md, THM-T.md, LANGEVIN.md, CONT.md (the large-N ga
 - A constraint that steers the work counts only when it is proved in the repository, preferably in Lean. That includes method ceilings, "this route cannot work" claims and target values. Two examples of guides: the crossover value 2.2 and the claim that no weak design works below beta about 10. The proved target is only that the two proved edges meet.
 - Rows already written keep their twin readings as information. New briefs do not require them.
 - Audit of the constraints in use: row 1907.
+
+**2026-11-30T02:52:43Z (row 1915, check 1917): a PROVED false twin.** Theorem TWIN: for every integer q >= 10^280 the 4D SU(2) model with weight exp(J((1+x)/2)^q) (one well, reflection positive, positive characters) has a first-order transition and no seed at its J_t. Unlike the numerical twins, this one may be used as a constraint: a proof of clustering at every coupling must read a number of the Wilson weight beyond those qualitative properties.

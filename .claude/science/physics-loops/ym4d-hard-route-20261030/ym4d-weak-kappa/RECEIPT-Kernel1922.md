@@ -8,7 +8,7 @@ Run by the lead on the Mac mini, 2026-11-30, from sources byte-identical to comm
 
 | Internal order | Quotient at witness | Quotient at 76X/75 | Near-boundary point (den 218543) | Passes 43 |
 |---|---|---|---|---|
-| Right | — | 46.52900 | 46.56242 | yes (witness and normalized ray) |
+| Right | 45.91677 (5446000771838/118605914469) | 46.52900 | 46.56242 | yes (witness and normalized ray) |
 | Left | 43.51410 | 44.09429 | 44.12597 | yes (witness and normalized ray) |
 
 The Right row's exact fractions: 21784003087352/468181241325 and 261408037048224/5614141729651. The Left row's: 5161030105625/118605914469, 825764816900/18727249653 and 247729445070000/5614141729651. Peak driver RSS: 36 MB.

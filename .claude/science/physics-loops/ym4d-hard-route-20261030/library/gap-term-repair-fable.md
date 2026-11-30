@@ -85,3 +85,20 @@ Proof. Fix such a j with K_j >= 70 and put n = N_j, s = 2qn = (2 q n_0) L^(K_j).
 **What the changed consumer reads.** Only the two untwisted cubic tori of lattice sides N_j and q N_j at each calibrated cutoff. With n_0 = 2 L^m and q = L^i (i >= 3 for L >= 13, or i = 1 for L >= 257) these are the account's tori T_m and T_(m+i) at spacing L^(-K): sides 2 L^m and 2 L^(m+i) in physical units. No twisted box, no non-cubic box and no side divisible by 4 is read. The cube of side 2qn, where the consumer's Stage 4 works, is reached by (E') inside the proof, not read.
 
 **What it costs (ARGUED).** (i) The untwisted thermal sum holds the seven electric flux sectors, which P_0 removed. So (CUB-SEED) asks for a positive torelon energy at the chosen size, not only a neutral gap. (ii) Phi_q(n) counts the winding in all four directions with the volume of q^4 small tori (row 707 section 2: the symmetric defect overstates the thermal sum; here by a factor of order q^3). In a gapped, confining theory theta_(n^3)(n) decays exponentially in n, so both costs are paid by a larger n_0. They change the size, not the kind of statement. (iii) The number of sectors read drops from two purity tori (eight twists each) to two periodic tori.
+
+## 3. Lean
+
+Scratch: `/tmp/ym4d-term-fable.EVrOdf` (my own; sources copied from `lean/gapchain/GapChain/`, compiled one module at a time with `lake env lean -R <root> -o` inside the built release `~/ym4d-papers/sa-ym4-lean-full`, Lean 4.33.1, numeric lock held as row1930-gap-term-repair-fable, memory free 69 to 71 percent at each launch). New files are in `ym4d-term/GapChain/` in the lane folder. No `sorry`, `native_decide` or `axiom` in the new files.
+
+### 3.1 `ym4d-term/GapChain/CubicDefect.lean` — KERNEL-CHECKED at 07:31Z (sha256 prefix e133f0d6d1728b50)
+
+Imports `GapChain.TheoremS` only (Mathlib and the abstract `TorusData`). Declarations, each reported by `#print axioms` as depending on [propext, Classical.choice, Quot.sound] only:
+
+- `BoxSpectrum.log_weight_mul`: log W(q a) <= q log W(a), q >= 1, a >= 3. This is (A).
+- `TorusData.log_space_mul`: the same for one spatial period.
+- `TorusData.phiQ q n` = q^4 log W(n; n^3) - log W(qn; (qn)^3).
+- `TorusData.thermal_le_phiQ`: (q - 1) log(1 + theta_((qn)^3)(n)) <= phiQ q n, for q >= 1, n >= 3. This is Theorem CP (b).
+- `TorusData.log_enlarge_side`: (E') in logarithms on the spectra.
+- `TorusData.seed_of_phiQ`: q >= 3, n >= 3, phiQ q n <= (q - 1)/81 imply theta_((2qn)^3)(n) <= 1/2. This is Corollary CS at h = 2qn.
+
+The compile gave no error and no warning line before the axiom reports. It is one compile by the author; no other model has read the file.

@@ -88,7 +88,7 @@ Proof. Fix such a j with K_j >= 70 and put n = N_j, s = 2qn = (2 q n_0) L^(K_j).
 
 ## 3. Lean
 
-Scratch: `/tmp/ym4d-term-fable.EVrOdf` (my own; sources copied from `lean/gapchain/GapChain/`, compiled one module at a time with `lake env lean -R <root> -o` inside the built release `~/ym4d-papers/sa-ym4-lean-full`, Lean 4.33.1, numeric lock held as row1930-gap-term-repair-fable, memory free 69 to 71 percent at each launch). New files are in `ym4d-term/GapChain/` in the lane folder. No `sorry`, `native_decide` or `axiom` in the new files.
+Scratch: `<scratch>` (my own; sources copied from `lean/gapchain/GapChain/`, compiled one module at a time with `lake env lean -R <root> -o` inside the built release the built Lean release folder, Lean 4.33.1, numeric lock held as row1930-gap-term-repair-fable, memory free 69 to 71 percent at each launch). New files are in `ym4d-term/GapChain/` in the lane folder. No `sorry`, `native_decide` or `axiom` in the new files.
 
 ### 3.1 `ym4d-term/GapChain/CubicDefect.lean` — KERNEL-CHECKED at 07:31Z (sha256 prefix e133f0d6d1728b50)
 
@@ -120,11 +120,11 @@ Imports `GapChain.Purity`, `GapChain.Assembly`, `GapChain.CubicDefect`. The fift
 
 Control (my method of row 1847): a copy with the hypothesis weakened to 255 <= q fails to compile (three type-mismatch errors, at the two uses of the bound and at the call site), so the edited lines are elaborated. Source scan of both new files: zero `sorry`, `admit`, `native_decide`, `implemented_by`, `axiom`. Trusted base: the Lean 4.33.1 kernel, the compiled Mathlib and release objects in `~/ym4d-papers/sa-ym4-lean-full/.lake/build`, and the scratch oleans of the lane's own modules. Not done: a `lake build` inside a project, a second machine, a reading by another model. The oleans are in the scratch folder only (`out/GapChain/CubicSeed.olean`, sha256 prefix 8d331ebac4876a9a). The numeric lock was released at 07:49Z.
 
-To reproduce: copy `lean/gapchain/GapChain/*.lean` and the two new files to `$S/src/GapChain/`, and for each module M in the order SequenceLemma, LemmaM1, TheoremS, Wilson, Transfer, Periodic, Trace, Assembly, Stage0, Stage2, Stage3, Stage3b, Stage4, Final, Purity, CubicDefect, CubicSeed run, from `~/ym4d-papers/sa-ym4-lean-full`: `lake env sh -c 'LEAN_PATH="$LEAN_PATH:$S/out" lean -R "$S/src" -o "$S/out/GapChain/M.olean" -i "$S/out/GapChain/M.ilean" "$S/src/GapChain/M.lean"'`. About 15 minutes in all; peak RSS about 6 GB.
+To reproduce: copy `lean/gapchain/GapChain/*.lean` and the two new files to `$S/src/GapChain/`, and for each module M in the order SequenceLemma, LemmaM1, TheoremS, Wilson, Transfer, Periodic, Trace, Assembly, Stage0, Stage2, Stage3, Stage3b, Stage4, Final, Purity, CubicDefect, CubicSeed run, from the built Lean release folder: `lake env sh -c 'LEAN_PATH="$LEAN_PATH:$S/out" lean -R "$S/src" -o "$S/out/GapChain/M.olean" -i "$S/out/GapChain/M.ilean" "$S/src/GapChain/M.lean"'`. About 15 minutes in all; peak RSS about 6 GB.
 
 ## 4. What is left of TERM-R on the two cubic tori (written 07:35Z; reading of the account first-hand, CITED)
 
-Source read here: `~/ym4d-papers/sa-ca/theorem_0_complete_account_raw_I.tex` (the complete account of Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, at 31a47c543775), lines 405-421, 56425-56440, 58187-58262, 60940-61060, 157020-157036, 157190-157212, 157540-157552. I did not re-read the ranges that row 1828 lists beyond these.
+Source read here: `theorem_0_complete_account_raw_I.tex` (the complete account of Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, at 31a47c543775), lines 405-421, 56425-56440, 58187-58262, 60940-61060, 157020-157036, 157190-157212, 157540-157552. I did not re-read the ranges that row 1828 lists beyond these.
 
 ### 4.1 What the account gives on T_m (CITED; the account's own conditions apply)
 

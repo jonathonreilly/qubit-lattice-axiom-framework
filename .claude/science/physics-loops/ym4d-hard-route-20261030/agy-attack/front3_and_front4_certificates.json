@@ -44,6 +44,7 @@
     "total_non_tree_links_verified": 49,
     "max_plaquettes_in_any_lasso": 14,
     "max_cauchy_schwarz_factors_Kmax": 15,
+    "max_multiplicity_squared_sum_M2max": 17,
     "lasso_records": [
       {
         "orbit": [
@@ -9554,7 +9555,9 @@
     "gamma_torus": "1/3",
     "one_plus_tau_plus_eps": "3/2",
     "inv_gamma": "3",
-    "example_L2_k2_y64_q_blocked_lb": "11/384"
+    "all_rectangle_orb_coeff": "9/8",
+    "stack_orb_coeff": "35/216",
+    "example_L2_k2_y64_q_blocked_lb": "11/864"
   },
   "front4b_nielsen_olesen_saddle": {
     "bump_2D_inv_M12_s_1_36": {
@@ -11972,6 +11975,67 @@
           ]
         ]
       }
+    },
+    "all_ell_ge_3_uniform_interval_cover": {
+      "subintervals": [
+        {
+          "family": "R_4ell_A_8_to_12",
+          "R_min": 12,
+          "A_lo": "8",
+          "A_hi": "9",
+          "sq_ub": "8429/10000",
+          "rayleigh_over_f_ub_float": -0.638893
+        },
+        {
+          "family": "R_4ell_A_8_to_12",
+          "R_min": 12,
+          "A_lo": "9",
+          "A_hi": "10",
+          "sq_ub": "1873/2000",
+          "rayleigh_over_f_ub_float": -0.541946
+        },
+        {
+          "family": "R_4ell_A_8_to_12",
+          "R_min": 12,
+          "A_lo": "10",
+          "A_hi": "11",
+          "sq_ub": "10301/10000",
+          "rayleigh_over_f_ub_float": -0.403365
+        },
+        {
+          "family": "R_4ell_A_8_to_12",
+          "R_min": 12,
+          "A_lo": "11",
+          "A_hi": "12",
+          "sq_ub": "5619/5000",
+          "rayleigh_over_f_ub_float": -0.22991
+        },
+        {
+          "family": "R_sub_A_27q4_to_9",
+          "R_min": 9,
+          "A_lo": "27/4",
+          "A_hi": "15/2",
+          "sq_ub": "3579/5000",
+          "rayleigh_over_f_ub_float": -0.283009
+        },
+        {
+          "family": "R_sub_A_27q4_to_9",
+          "R_min": 9,
+          "A_lo": "15/2",
+          "A_hi": "33/4",
+          "sq_ub": "3937/5000",
+          "rayleigh_over_f_ub_float": -0.220889
+        },
+        {
+          "family": "R_sub_A_27q4_to_9",
+          "R_min": 9,
+          "A_lo": "33/4",
+          "A_hi": "9",
+          "sq_ub": "8589/10000",
+          "rayleigh_over_f_ub_float": -0.118971
+        }
+      ],
+      "uniform_rayleigh_over_f_ub": "-1/10"
     }
   }
 }

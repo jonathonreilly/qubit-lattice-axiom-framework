@@ -154,9 +154,9 @@ Step 5. x_k <= 8 q^3 s <= 1/15. For 0 <= x <= 1/15: e^x - 1 <= x e^x <= 1.069 x 
 
 For q >= 2: 1 <= q^3/8, 4q <= q^3, 16 q^2 <= 8 q^3. So the bracket is at most 73.125 q^3 and Phi_q(n) <= 84 q^7 s^2 <= 84 q/14400 < q/162 <= (q - 1)/81. The last step is q <= 2q - 2. QED
 
-**Corollary SC-W (PROVED given Theorem SH).** Fix one coupling. Let a >= 3 and S(a; (2a)^3) <= 1/1650, or S(a; (a + 1)^3) <= 1/(1664 a^3). Then for every q >= 2 there is k_0 such that Phi_q(2^(k+2) a) <= (q - 1)/81 for all k >= k_0. For q = 256 and the worst case of the hypothesis, k_0 = 6.
+**Corollary SC-W (PROVED given Theorem SH).** Fix one coupling. Let a >= 3 and S(a; (2a)^3) <= 1/1650, or S(a; (a + 1)^3) <= 1/(1664 a^3). Then for every q >= 2 there is k_0 such that Phi_q(2^(k+2) a) <= (q - 1)/81 for all k >= k_0. For q = 256 and the worst case of the hypothesis, k_0 = 7.
 
-Proof. In both cases s_1 := S(a; (4a)^3) < 0.0396 (row 705, two-stage line; or Lemma THIN) and Theorem SH (i) gives s_k' := S(2^k a; (2^(k+2) a)^3) <= (22.2 s_1)^(2^k)/22.2 with 22.2 s_1 <= 0.88. Put n = 2^(k+2) a. Then n/2 = 2^(k+1) a and by (T), S(n/2; n^3) <= s_k'^2 <= 0.88^(2^(k+1))/492. Lemma SC applies when 0.88^(2^(k+1)) <= 492/(120 q^3) = 4.1/q^3. For q = 256 this is 0.88^(2^(k+1)) <= 2.4 x 10^-7, true for 2^(k+1) >= 128 since 0.88^128 < e^(-16.3) < 10^-7. QED
+Proof. In both cases s_1 := S(a; (4a)^3) <= 1/25 (row 705, two-stage line, where s_1 < 0.0396; or Lemma THIN) and Theorem SH (i) gives s_k' := S(2^k a; (2^(k+2) a)^3) <= (22.2 s_1)^(2^k)/22.2 with 22.2 s_1 <= 0.888 < 0.89. Put n = 2^(k+2) a. Then n/2 = 2^(k+1) a and by (T), S(n/2; n^3) <= s_k'^2 <= 0.89^(2^(k+1))/492. Lemma SC applies when 0.89^(2^(k+1)) <= 492/(120 q^3) = 4.1/q^3. For q = 256 this is 0.89^(2^(k+1)) <= 2.4 x 10^-7, true for 2^(k+1) >= 256 since log(0.89) < -0.116 and so 0.89^256 < e^(-29). QED
 
 Lean: Lemma SC is `TorusData.phiQ_le_of_seed` in `ym4d-k3/GapChain/SeedToCubic.lean`, kernel-checked with n = 2a (Section 7). The Lean proof uses e^x - 1 <= x/(1 - x) <= (15/14) x in Step 5, which gives the same constant 84. Corollary SC-W is a hand corollary and is not in Lean.
 
@@ -170,7 +170,7 @@ What it does not give: A'_T depends on the torus T. That one action in one class
 
 ### 4.4 Sufficiency of T1 (PROVED given the cited results)
 
-T1 gives, at beta = 4/5: by Lemma THIN, S(3; 12^3) <= 1/25 and the gap of Theorem SH on every periodic cube of side at least 12, with rate at least log(1/(22.2 s_1))/(2a) on large cubes (Theorem SH (iii)); exponential clustering in every limit state at that coupling (row 700, check 703); and by Corollary SC-W the inequality of (CUB-SEED) at beta = 4/5 on the cubic pairs (3 x 2^(k+2), 256 x 3 x 2^(k+2)), k >= 6. So T1 moves the Wilson strong edge, in the seed form, from 0.52021 to 4/5. It is link C6 for the class with one member, joined to C3, C2, C1. It is not a step on the consumer's path (2.3).
+T1 gives, at beta = 4/5: by Lemma THIN, S(3; 12^3) <= 1/25 and the gap of Theorem SH on every periodic cube of side at least 12, with rate at least log(1/(22.2 s_1))/(2a) on large cubes (Theorem SH (iii)); exponential clustering in every limit state at that coupling (row 700, check 703); and by Corollary SC-W the inequality of (CUB-SEED) at beta = 4/5 on the cubic pairs (3 x 2^(k+2), 256 x 3 x 2^(k+2)), k >= 7. So T1 moves the Wilson strong edge, in the seed form, from 0.52021 to 4/5. It is link C6 for the class with one member, joined to C3, C2, C1. It is not a step on the consumer's path (2.3).
 
 
 ## 5. A reduction of what the certificate reads: Theorem SO and Theorem DR (written 14:54Z, date -u)
@@ -185,7 +185,7 @@ B is a periodic spatial box with all sides at least 3, E its set of links, P its
 - K is the product over the links of the convolution operators with k(g) = e^(beta x(g))/c_0, c_0 = 2 I_1(beta)/beta, restricted to H. On the spin-j isotypic part of one link, convolution with k is the number u_j = I_(2j+1)(beta)/I_1(beta), with 1 = u_0 > u_(1/2) > u_1 > ... > 0. So 0 <= K <= 1, K 1 = 1, and K is diagonal in the electric (spin-network) basis: K e_s = kappa(s) e_s, kappa(s) = product over links of u_(j_l(s)).
 - The transfer operator of the box is a positive multiple of m^(1/2) K m^(1/2). Its non-zero eigenvalues, with multiplicity, are those of T'' := K^(1/2) m K^(1/2), because the two are A A^* and A^* A for A = m^(1/2) K^(1/2). So with lambda_0 >= lambda_1 >= ... the eigenvalues of T'': S(a; B) = sum over i >= 1 of (lambda_i/lambda_0)^a.
 
-I use these three facts as the definition of the model in this section. I did not re-read `Transfer.lean` to match its normalisation line by line; the statement below is invariant under a positive multiple of T. This identification is a gap until it is read against the Lean operator.
+Read against the Lean operator after the proofs were written (`Transfer.lean` L528-L560: `halfWeight`, `temporal`, `transferKernel_apply`): the kernel is exp(-beta (S(u) + S(v))/2) times the average over the vertex gauges of the product over the links of exp(-beta (1 - x(g v g^-1 u^-1))). That is a positive multiple of m^(1/2) K m^(1/2) composed with the gauge projection, as assumed here. The statements below are invariant under a positive multiple of T. Not re-read: that the ratios of the Lean `BoxSpectrum` are the eigenvalue ratios of this operator (`Assembly.torusData_weight`, CITED from row 1930 2.1).
 
 ### 5.2 Theorem SO (trial vector, Schur complement, Ostrowski) — PROVED
 
@@ -255,7 +255,7 @@ This is a Poincare-type inequality for the three-dimensional measure against a H
 
   **(COV-K)** For the Wilson measure mu of the periodic box B in dimension d, with transfer data (lambda, theta) on its slices: Var_mu(F) <= rho <F, K^(-1) F>_Haar for all F, with rho given by an explicit function of beta, of |B| and of finitely many thermal sums of the slices.
 
-I have no proof and no counterexample. Its first test is the toy run of Section 7.
+I have no proof and no counterexample. The toy run of Section 6 tests Theorems SO and DR only; it does not test (COV-K).
 
 
 ## 6. First component, part one: a run that tried to refute Theorems SO and DR (written 14:55Z, date -u)
@@ -365,3 +365,90 @@ for beta in betas:
 print("ALL PASS" if ok else "SOME FAIL", " maxrss_MB=", resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1e6)
 ```
 
+
+## 7. First component, part two: the two reductions in Lean (written 15:02Z, date -u)
+
+Files, under `ym4d-k3/` as the row asks:
+
+- `ym4d-k3/GapChain/SeedToCubic.lean`: `TorusData.phiQ_le_of_seed`, Lemma SC with n = 2a. For 2 <= q and 3 <= a: thermal sum of the cube of side 2a at time a at most 1/(120 q^3) implies `phiQ q (2a) <= (q - 1)/81`. The conclusion is the hypothesis of `TorusData.seed_of_phiQ` (row 1930) and, through `CubicSeed.phiQ_eq`, the inequality of (CUB-SEED) at one coupling.
+- `ym4d-k3/GapChain/ThinSeed.lean`: `TorusData.thin_seed`, the first half of Lemma THIN. For 3 <= a: thermal sum of the cube of side a + 1 at time a at most 1/(1664 a^3) implies thermal sum of the cube of side 4a at time a at most 1/25.
+- `ym4d-k3/RECEIPT-K3.md`: hashes, build, axioms.
+
+Kernel run by the author on the Mac mini, Lean 4.33.1 inside the built release, four modules compiled from a fresh copy in import order (TheoremS, CubicDefect, SeedToCubic, ThinSeed), 14:59:47Z to 14:59:59Z, under the numeric lock at 68 percent free memory. Every new declaration reports `[propext, Classical.choice, Quot.sound]`. No `sorry`, no `native_decide`. Trusted base: the Lean kernel and these three axioms; nothing is computed by a compiled evaluator.
+
+Scope. Both theorems are about the abstract `TorusData` of `TheoremS.lean`. They are implications between thermal sums and partition-function defects. They contain no number of the Wilson weight. The check that the Lean statements match Sections 4.1 and 4.2 is the author's only.
+
+## 8. Method and cost (written 15:02Z, date -u)
+
+### 8.1 What a T1 certificate must contain
+
+1. An enclosure of in-law numbers of the Wilson measure itself on a periodic box, good to a factor 30 at T1 (a factor 50 at T2), with every rounding outward.
+2. A proved bound on everything it cuts: all spins above the cut, on every link. A finite list of character coefficients with no tail bound certifies nothing: row 1921 (check 1923) matches any finite list of one-face probes by a weight with two phases, and by Lemma THIN with Theorem SH no such weight can satisfy T1 (given the transfer structure, as in check 1925). CITED; this is filter (T2) of row 1924.
+3. A Lean check of the arithmetic.
+
+### 8.2 Class E: slice transfer in the electric basis. A lower bound — PROVED (Lemma DIM of row 1326, applied)
+
+Lemma DIM (CITED, `gap-verified-compute-sizing-fable.md` L165; its proof holds for every connected graph): the gauge-invariant space of a slice with V sites and E links, with link spins 0 and 1/2 only, has dimension at least 2^(E - V + 1). A slice-transfer evaluation stores a vector of that dimension.
+
+| Object | Smallest slice | V, E | Dimension at least |
+|---|---|---|---|
+| T1 torus 3 x 4^3 | 3 x 4 x 4 | 48, 144 | 2^97, about 1.6 x 10^29 |
+| T1 torus 6 x 4^3 | 4 x 4 x 4 | 64, 192 | 2^129 |
+| T2 torus 4 x 5^3 | 4 x 5 x 5 | 100, 300 | 2^201 |
+| row 1326 pair, torus 3 x 6^3 | 3 x 6 x 6 | 108, 324 | 2^217 (CITED) |
+| nu^2 of Theorem DR at T1: two copies of the box 4^3 joined by one layer of time links | 2 x 4 x 4, open in the time direction | 32, 80 | 2^49, about 5.6 x 10^14 |
+
+So Lemma THIN lowers the exponent of row 1326 from 217 to 97, and Theorem DR lowers the first of its three inputs to 49. These are lower bounds with spins 0 and 1/2 only. A rigorous enclosure needs higher spins: with the crude tail bound sum over j above J of d_j^2 u_j per plaquette, T1 needs J = 5/2 to bring the tail of 192 plaquettes below one percent (GUIDE arithmetic from the Bessel series at beta = 4/5: the tails beyond J = 2 and J = 5/2 are about 5 x 10^-4 and 4 x 10^-5 per plaquette). I did not count the space with six spin values per link.
+
+Verdict for class E. Against a reference of 2^60 stored amplitudes, which is more than any machine holds (GUIDE, recalled), T1 is out of reach by a factor 2^37, more than ten orders of magnitude, and T2 by 2^141. The first input of (3D-IN) needs 2^49 amplitudes for spins 0 and 1/2 alone, and more with the tail. This is a bound for class E, not for every certificate. I have no lower bound that covers all certificates, and I do not believe one can be proved by the methods on file.
+
+### 8.3 The other classes, with their standing for T1
+
+| Class | Standing | Source |
+|---|---|---|
+| W: worst-case block criteria (suprema over exteriors) | vertex blocks are excluded at 4/5 (ceiling 0.775); planar blocks are not excluded below about 0.94 to 1.01 but the family's reach on file is 0.52; excluded at T2 if CA-FAIL binds (row 1907: not yet proved to bind) | CITED: rows 836, 1072, 1867, 1889, 1907 |
+| L: local loop-equation and positivity certificates | not excluded: Remark OS gives no constraint at T1 (a b^3/8 = 24 is below n^4 for every patch size n >= 8). Not sized: T1 needs the plaquette means of the tori 3 x 4^3 and 6 x 4^3 to agree to about 10^-8 on average over [0, 4/5] (Theorem D-shape (d): 2304 times the integral of the difference is at most 2.2 x 10^-5). The enclosure on file has width 0.67 at beta = 2 (S10). No convergence rate is on file | CITED: rows 760, 767, 1326, 1787 |
+| X: convergent expansions with computed low orders | needs a tail bound for large polymers. The in-law bounds I can write (Finner or Holder exponents over the links) give activity about 2.6 u per plaquette against a count of closed surfaces above 3 per plaquette; they close near u = 0.1, beta about 0.4 (GUIDE) | ARGUED here |
+| D: Theorem DR, then (3D-IN) | reduces the reading to dimension three with a loss (1 + nu + nu^2)^a; its third input is an operator norm with no evaluation method; (COV-K) is open | Section 5 |
+| Monte Carlo | not a proof step | GOAL.md |
+
+### 8.4 Answer to "a certified method and its cost, or a lower bound"
+
+- No certified method with a proved feasible cost exists for T1 in any class I can specify. This agrees with X5 of row 1326. PROVED part: the class-E lower bounds of 8.2.
+- What this row adds to row 1326: the target is smaller (2^97 in place of 2^217); the chain to the cubic consumer is closed at one coupling (Lemma SC, Lean); the requirement (R-width) shows that numbers alone can certify only a single action; and Theorem DR states what an in-law certificate may read instead of four-dimensional partition functions.
+- The design of the tool is therefore: Lemma THIN and Lemma SC (built, Lean), then Theorem DR (built, hand proof, toy-tested), then a proof of (3D-IN) at T1. The last part is not built and has no method. Its open lemma is (COV-K).
+
+## 9. Summary (written 15:02Z, date -u)
+
+**Verdict: the K3 tool is designed in part and not buildable now. Three components are built. No certificate was produced, and no band endpoint moved.**
+
+| Item of the brief | Result | Label |
+|---|---|---|
+| Chain from the tool's output to a consumer entry | C0 to C6 of 2.2, to (CUB-SEED). Links C0 to C4 are proved (C0 Lean, on file; C1 and half of C3 Lean, new; C2 on file; C4 on file). Open: C5 (the reached action lies in the certified class on both tori) and C6 (the certificate) | PROVED for the links named; C5, C6 OPEN |
+| What carries one certificate to infinitely many cutoffs | exact-marginal transport (Lemma TRANS) plus C5, which is (W-par-LF) with the torus bookkeeping of (WRAP). A Wilson certificate at one coupling is off the consumer's path | PROVED / OPEN as named |
+| Limits of a class certificate | (R-const): the constant must be exact and common to both tori. (R-width): centre plus sup-norm continuity allows a radius below 10^-7 per link | PROVED remarks |
+| First target as numbers | T1: Wilson SU(2), beta = 4/5, box 4^3, time 3, S(3; 4^3) <= 1/45000; tori 3 x 4^3 and 6 x 4^3; leading-order slack 30. T2: beta = 11/10, box 5^3, time 4, S <= 1/106496, slack near 50 | targets stated; sizes GUIDE |
+| Meeting T1 is enough for its link | Lemma THIN + Theorem SH: gap and clustering at beta = 4/5 on all cubes of side at least 12; Corollary SC-W: the (CUB-SEED) inequality at that coupling at sides 3 x 2^(k+2), k >= 7 | PROVED given the cited Theorem SH; Lemma SC and half of THIN Lean kernel-checked |
+| Certified method and cost, or a lower bound | No method. Lower bound for slice transfer in the electric basis: 2^97 amplitudes for T1, 2^201 for T2, 2^49 for the first input after Theorem DR | PROVED for class E only (Lemma DIM, CITED) |
+| First component, built and run | (1) `SeedToCubic.lean`, `ThinSeed.lean`: kernel-checked by the author, standard axioms. (2) Theorems SO and DR: hand proofs. (3) A toy run on Z_2 gauge theory that tried to refute SO and DR at nine couplings: no violation | PROVED (author only); run GUIDE |
+
+New in this row, as far as the greps of Section 1 show: Lemma SC; the instance and threshold of Lemma THIN; Theorem SO and Theorem DR with the form (3D-IN); the remarks (R-const), (R-width). Not new: the sizing method (row 1326), the transport (row 1751), every obstruction cited.
+
+What stays open:
+
+1. C6 at T1: (3D-IN) on the box 4^3 at beta = 4/5 (nu <= 1/4, tr(D~) <= 1/2, ||D~|| <= 1/250), or any other proof of S(3; 4^3) <= 1/45000.
+2. (COV-K): the variance bound of Theorem DR (iv) from transfer data of the three-dimensional measure. No proof, no counterexample, two failed attempts (5.4 item 3).
+3. C5: (W-par-LF) and the common local part on both tori. Unchanged by this row.
+4. (PUR-io), (CUB-SEED) = (EB-cub*). Unchanged.
+
+For the lead (ARGUED).
+
+1. K3 is not a tool that numbers alone can build for the consumer: by (R-width) a certificate by enclosure serves one action, and the consumer needs a class. For the Wilson action at one coupling it is a strong-edge move, and class E cannot reach even the smallest instance.
+2. The part worth a further row is (COV-K), because it is the one statement here that is in-law, has no boundary supremum, and lowers the dimension. A check row should first re-derive Theorem SO and read 5.1 against `Assembly.torusData_weight`. A kill test for (COV-K): compute D~ exactly in the Z_2 toy of Section 6 on 3 x 3 and 3 x 4 boxes and compare its norm with the transfer data of the two-dimensional measure; a proposed form of rho that fails there is dead.
+3. Lemma SC is usable now outside K3: any proof of a seed at aspect 2 along the calibrated couplings, at sides n_0 L^K/2 with the thermal sum below 1/(120 q^3), enters `massGap_of_cubic` with no further estimate.
+
+Limits and slips. Section 5.1 was matched to the kernel of `Transfer.lean` but not to the spectral statement `Assembly.torusData_weight`. All sizes of thermal sums are leading-order GUIDE values; the corrections are not bounded, so T1 or T2 may fail to hold at the stated couplings. The Lean statements were compared with Sections 4.1 and 4.2 by the author only. An early draft carried 1/44100 as the T1 threshold; it was lowered to 1/45000 to sit under the Lean constant 1/44928. Three section times were first typed by hand and then corrected from `date -u`. I did not search main or the PR branches. Scripts and build logs are in a scratch folder outside the repository; the toy script is printed in Section 6 and the Lean sources are under `ym4d-k3/`.
+
+Credits. Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, on Balaban's method: the release, the consumer chain, the transfer-operator construction, the tori. Osterwalder and Seiler, Luscher: the transfer operator. Ostrowski: the inertia bound used in Theorem SO. In the lane: rows 697, 699, 705 (Theorems S, SH, Lemma E'; Claude Fable 5.2, Codex gpt-6-astra, check by Claude Opus 5.5), row 1326 (sizing, Lemma DIM), row 1751 (exact carry), rows 1921 to 1925 (matching, K1 to K3 and their check by gpt-6.2-astra), row 1930 (Theorem CUB, `CubicDefect.lean`), row 1934 (WRAP split).
+
+RESULT: K3 tool designed in part, NOT buildable now; no certificate, no endpoint moved. PROVED (author only): the chain from a seed certificate to (CUB-SEED) at one coupling, with new Lemma SC (S(n/2; n^3) <= 1/(120 q^3) gives Phi_q(n) <= (q-1)/81) and Lemma THIN (S(a; (a+1)^3) <= 1/(1664 a^3) gives the seed of Theorem SH), both Lean kernel-checked in ym4d-k3/ (THIN: first half; standard axioms, no native_decide); Theorem SO/DR (the thermal sum of a box is at most (1+nu+nu^2)^a tr of the kinetic-weighted covariance of the Wilson measure in one dimension less; toy run found no violation); a certificate by enclosure can serve only one action (radius below 1e-7 per link). First target T1: beta = 4/5, box 4^3, time 3, S <= 1/45000 (leading-order slack 30, GUIDE). Cost: slice transfer needs at least 2^97 amplitudes for T1 (2^217 before; 2^49 for the first input after DR); no certified method of feasible cost in any class. OPEN: the certificate itself ((3D-IN), lemma (COV-K)), the carrier C5 = (W-par-LF) with the torus bookkeeping, and the crux (PUR-io)/(CUB-SEED).

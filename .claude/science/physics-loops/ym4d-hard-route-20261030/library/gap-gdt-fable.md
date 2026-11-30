@@ -191,7 +191,8 @@ second moments vanish (the time-independent gauge group remains).
 sources in one frame only while no frame-connected strip of sources meets both planes of the
 reflection pair, and the reflected configurations leave this class. The obstacle is the layer of
 Polyakov loops (the same obstacle as in the passage of PR 10114). I do not know whether the bound
-holds on a torus with a factor 1 + O(T/N).
+holds on a torus with a factor 1 + O(T/N). Section 9.1 proves it for every limit state of tori,
+hence as a lim sup over tori.
 
 ### 4.3 Corollaries (PROVED from Theorem TG)
 
@@ -442,7 +443,7 @@ scale-free bound for the block-averaged field. Three facts limit it.
 | Regime | Scales | What controls the block-averaged curvature | State |
 |---|---|---|---|
 | I | l^4 below y | diagonal sums of plaquette actions | PROVED: Theorem FS (row 1949), Theorem BV (here, for V^(k)) |
-| II | y^(1/4) < l < y, up to logarithms | curvature in frames made of sharp paths; the running b log l is small against y | partly PROVED: l^3 below y for time-like averaged loops in the ground state (FS-T); first moments to l^2 below y (rectangle inequality); candidate (AREA-TG) |
+| II | y^(1/4) < l < y, up to logarithms | curvature in frames made of sharp paths; the running b log l is small against y | partly PROVED: l^3 below y for averaged loops of every orientation in the limit states (FS-T with 9.1); first moments to l^2 below y (rectangle inequality); the Hamiltonian twin to l of order y (Proposition KS); candidates (AREA-TG), (DAV) |
 | III | l above y, up to exp((y - y_a)/b) | curvature in frames that are themselves block-averaged, scale by scale | OPEN: this is the effective action at each scale |
 
 Regimes I and II together hold about log_L y scales. Regime III holds all the others: about
@@ -485,6 +486,7 @@ floor of rows 1464 and 1847. I have no second candidate. (GD-T-1) (b) is the sam
 | Lemma POLAR | PROVED (deterministic) | holds (phase of the mean) | not applicable | holds (no weight is read) | holds with other counts |
 | Theorem BV | PROVED | holds (uses (GD1), which holds for U(1)) | not applicable | fails: (GD1) fails for TWIN (row 1949, 3.4) | holds; in D = 5 the tree factor L is not used, so it is weaker than the truth |
 | Proposition AREA-0 | PROVED (no spatial action) | holds | - | fails with the weight | this is the D = 2 statement |
+| Theorem TG-inf (9.1); Proposition KS (9.2, Hamiltonian model) | PROVED | hold verbatim | TG-inf is the spin-chain bound for a limit state | fail with the weight (chord Gaussian needed); KS reads only the kinetic term and holds for any potential | hold in every D |
 | (GD-T) in regime III | OPEN | must hold with y_k = y (no running); the non-compact Gaussian model has it (row 1949, 6.2) | - | must fail at J_t (row 1924, 7.3 (T1)) | D = 5: tree factor L, the statement with y_k = L^k y |
 
 Verdict. Nothing proved here reads the group or the sign of the running. All of it is supporting
@@ -497,7 +499,9 @@ Gaussian); (2) the block map of Theorem BV is the cell-averaged polar block, out
 of rows 1793 and 1796; Theorems TG and FS-T name no block map; (3) all statements are integrated
 (expectations under the full law or the ground state), none is a sup over fields.
 
-## 8. Summary
+## 8. Summary (revised after section 9; it covers sections 1 to 9)
+
+Section 9 was written after this summary and stands below it. The summary includes its results.
 
 ### 8.1 Verdict on the item
 
@@ -512,6 +516,10 @@ weak edge stays the existential y_F > 2^2800.**
   two-loop shift (section 3, remark 3; ARGUED); the wording needs a recursion for y_k.
 - It is not proved beyond l of order y^(1/3), and the tools cannot be pushed beyond l of order y
   (section 6.3; ARGUED). The weak zone ends at exp((y - y_a)/b).
+- An attempt to enter regime III by an induction with frames inside one time slice fails
+  (section 9): a smeared link between two sites keeps sharp time-like sides. Its by-products are
+  Theorem TG-inf (the temporal-frame bound for every thermodynamic limit state, every axis) and
+  Proposition KS (the Hamiltonian twin up to l of order y).
 
 ### 8.2 What is proved (author only; no other model read it; hand proofs, no Lean, no computation step)
 
@@ -530,6 +538,9 @@ weak edge stays the existential y_F > 2^2800.**
 | Lasso identity (6.2) | U_C - 1 is a sum of plaquette chords turned by unit quaternions | PROVED |
 | Proposition AREA-0 (6.2) | area-form sub-Gaussian bound for R x T loops when the spatial action is absent | PROVED |
 | (AREA-TG) with the spatial action | the same bound in D = 4 | OPEN candidate; second-order check not conclusive |
+| Theorem TG-inf (9.1) | Theorem TG, (TG1), (TG2), FS-T hold for every limit state of tori with all periods to infinity, with any axis as time; on tori as a lim sup | PROVED |
+| Proposition KS (9.2) | Kogut-Susskind ground state: E[exp(s y abs(W(X_T) - W(X_0))^2/(2 T Gamma))] <= (1 - s)^(-2) for every convex combination W of spatial path holonomies; Gamma >= 1/3, so the reach is T of order y | PROVED for that model, given the Lyons-Zheng decomposition (CITED) |
+| (DAV) (9.3) | the discrete-time form of Proposition KS for the Wilson law | OPEN; known for one link (C = 1/2) and without the spatial action |
 | Regimes I, II, III (6.3); the two-loop remark (3) | sharp-frame tools reach l of order y at most | ARGUED |
 
 ### 8.3 What stays open
@@ -538,10 +549,8 @@ weak edge stays the existential y_F > 2^2800.**
   6.4: a property of the law of V^(k) that returns under one block step and implies the diagonal
   bound. It is the same task as (E1) to (E3) of row 1859 and the interacting return of rows 1874
   and 1878. No shorter road was found.
-- Theorem TG on a torus with a finite time period (Polyakov layer). (AREA-TG) in D = 4.
-- A version of Theorem FS-T for space-like plaquettes (needs a state with a transfer operator in a
-  spatial direction, that is, the same ground-state statement with the axes exchanged on a
-  lattice infinite in that direction).
+- Theorem TG on one torus with explicit size (9.1 gives only a lim sup over tori; the obstacle is
+  the Polyakov layer). (AREA-TG) and (DAV) for the Wilson law in D = 4; both live in regime II.
 
 ### 8.4 For the lead (ARGUED)
 
@@ -552,10 +561,13 @@ weak edge stays the existential y_F > 2^2800.**
    statement is empty where 2 s_0 y_k <= c_0.
 3. Usable now, if a cross-check confirms them: (GD-T) at k = 1 with explicit constants and no
    floor (Theorem BV) is the bare-law half of (E2) of row 1859 for the block variable itself;
-   (TG2) pays thin time-like loops at rate y d/T in the ground state. Neither moves an endpoint.
+   (TG2) pays thin loops at rate y d/T, in every direction, for every limit state of tori
+   (Theorem TG-inf). Neither moves an endpoint.
 4. A check of this row should read: 4.2 step 1 (the factorisation and the norm of A A^*), the
    limit statement for E_gs (ARGUED only), (TG3) (the count of strips and the norm of M'), Lemma
-   POLAR (b), (c), (e), and Proposition AREA-0 (the order of the single-link operators).
+   POLAR (b), (c), (e), Proposition AREA-0 (the order of the single-link operators), and 9.1 (a)
+   to (d) (the independence of the frame from the anchor slice, the gauge fixing of both crossing
+   layers on the torus, and the product formula).
 
 ### 8.5 Checks owed, limits, credits
 
@@ -579,6 +591,141 @@ weak edge stays the existential y_F > 2^2800.**
   Levent Alpoge (with Claude and Codex as authors of their text). The block renormalization group
   and the ultraviolet stability theorem: Tadeusz Balaban.
 
+## 9. Regime III by induction with Theorem TG* (attempt; it fails, with two by-products)
+
+- 2026-11-30T17:49Z (date -u at the append): the row is NOT finished at this line. Sections 1 to 8 stand as
+  written. While writing 6.2 I saw that Theorem TG* allows any frame that is a function of the
+  half-time slice, also a smooth (block-averaged) one, if the sources are triangular in the link
+  order. This section tests whether that gives (GD-T) for time-like coarse plaquettes at scales
+  above y by an induction over scales. The summary of section 8 will be revised at the end.
+
+### 9.1 Theorem TG-inf: the temporal-frame bound for every thermodynamic limit state, in every direction (PROVED; author only)
+
+This removes two limits of section 4: the finite spatial lattice with its own ground state, and
+the single time direction.
+
+Setting. mu_N is the Wilson law at y on a torus with even periods, and all periods go to infinity
+along the sequence. By compactness a subsequence converges on cylinder functions to a law rho on
+the fields of Z^4. rho is gauge invariant and invariant under translations; for cubic tori it is
+invariant under the lattice symmetries. Fix an axis and call it time. For a field U let
+phi^(s)_(t,l) = P U_l P'^(-1), with P, P' the products of the time-like links from slice s to slice t
+at the two ends of the spatial link l (the temporal frame anchored at slice s).
+
+(a) The law of phi^(s) under rho does not depend on s, and it is invariant under time shifts,
+time reflections and time-independent gauge transformations. Proof. phi^(1) = k . phi^(0) with
+k_x = U_0(x, 0)^(-1). A gauge transformation g on slice 0 sends phi^(0) to g . phi^(0), k^(-1) to
+g k^(-1), and fixes phi^(1). rho is invariant, so given phi^(1) the law of k^(-1) is left invariant:
+k^(-1) is Haar and independent of phi^(1). The law of phi^(1) is invariant under gauge
+transformations on slice 1. So phi^(0) = k^(-1) . phi^(1) has the law of phi^(1). The law of phi^(1)
+is the law of phi^(0) shifted by one, because rho is translation invariant. QED
+Call this law rho^tg. K_(t,l) = phi_(t,l) - phi_(t+1,l) and r_h^(t) = exp(y sum_l <h_l, K_(t,l)> - (y/2) sum_l |h_l|^2)
+for a finite family h on the layer t.
+
+(b) Let theta be the reflection t -> 1 - t. For bounded local functions X, Y of the fields phi_t,
+t >= 1, and a finite family h on the layer 0:
+
+    | E[ theta(conj X) r_h^(0) Y ] |^2 <= E[ theta(conj X) X ] E[ theta(conj Y) Y ],   and  E[theta(conj X) X] >= 0.
+
+Proof. On a torus whose time period exceeds twice the supports plus 4, the functional is
+invariant under gauge transformations at the sites of slice 1 and at the end sites of the far
+crossing layer. So both crossing layers can be set to 1 (Lemma GF* of row 1949). The integrand is
+then theta(conj(X F b_psi b'_psi')) (Y F b_(psi - h) b'_psi') integrated over psi and psi', with F the
+weight of the upper half and b, b' the half-Gaussians of the two crossing layers (4.2 step 1).
+The Schwarz inequality for the Haar integral of the upper half, then for the integral over psi and
+psi', and the translation invariance of dpsi give the claim on the torus. The functionals are
+continuous cylinder functions, so the claim passes to rho^tg. QED
+
+(c) Let H be the Hilbert space of the form <X, Y> = E[theta(conj X) Y] on local functions of the
+upper fields, and tau the time shift by one. Then <X, tau Y> = <tau X, Y> by (a), and
+||tau X|| <= ||X||: ||tau X||^2 = <X, tau^2 X> <= ||X|| ||tau^2 X||, and by iteration
+||tau X|| <= ||X||^(1 - 2^(-k)) ||tau^(2^k) X||^(2^(-k)), with ||tau^m X|| <= sup |X|. By (b) the form
+<X, J_h Y> = E[theta(conj X) r_h^(0) Y] defines an operator with ||J_h|| <= 1, and J_0 = 1.
+
+(d) For local Z: the class of r_h^(1) tau Z is tau J_h Z. Proof. <X, tau J_h Z> = <tau X, J_h Z>
+= E[theta(conj(tau X)) r_h^(0) Z]. Shift by one: this is E[theta(conj X) r_h^(1) tau Z]. QED
+
+**Theorem TG-inf.** For every T and every finite family h = (h_(t,l)), 0 <= t < T:
+E_rho[ exp( y sum <h_(t,l), K_(t,l)> - (y/2) sum |h_(t,l)|^2 ) ] <= 1.
+Proof. By (d) and induction the expectation is <1, J_(h_0) tau J_(h_1) tau ... tau J_(h_(T-1)) 1>, and
+||1|| = 1. QED
+
+Consequences (PROVED). (TG1), (TG2) and Theorem FS-T hold for rho in the place of the ground
+state, with any of the four axes as time. So for rho from cubic tori Theorem FS-T holds for
+every orientation of the coarse plaquettes (for a set W of mixed orientations use Hoelder over
+the six orientations). For a fixed finite set W and every eps > 0 the bounds then hold on all
+tori of the sequence beyond some size, with eps added; the size is not explicit.
+Theorem TG* extends in the same way (contractions on the psi variables in step (b)).
+
+### 9.2 The Hamiltonian twin: smeared links up to the scale y (PROVED for that model, given a cited decomposition)
+
+Model. The Kogut-Susskind Hamiltonian H = -(1/(2y)) Laplacian + y S on SU(2)^E (the time-continuum
+form of the transfer operator; normalisation chosen so that one unit of time has chord variance
+1/y per component). Its ground-state process is the stationary reversible diffusion with
+generator (1/(2y)) Laplacian + (1/y) <grad log Omega, grad>. This is not the Wilson law.
+
+Lyons-Zheng decomposition (CITED; Lyons and Zheng 1988, named from memory): for a smooth F and a
+stationary reversible diffusion, F(X_T) - F(X_0) = (M_T - Mhat_T)/2, with M a forward martingale and
+Mhat a backward martingale, both with bracket (1/y) integral of |grad F|^2(X_s) ds.
+
+**Proposition KS.** Let W be any convex combination of holonomies of spatial paths between two
+fixed sites (any smearing, sharp or block-averaged, at any scale), sigma_l the total weight of the
+paths through the link l, and Gamma = sum_l sigma_l^2. Then for 0 <= s < 1 and every T > 0:
+
+    E_gs[ exp( s y |W(X_T) - W(X_0)|^2/(2 T Gamma) ) ] <= (1 - s)^(-2).
+
+Proof. For c in R^4 put F = <c, W>. A unit tangent change of the link l changes each path
+holonomy through l by a unit, so |grad F|^2 <= Gamma |c|^2 everywhere. By the decomposition and the
+Schwarz inequality, E[exp(a (F(X_T) - F(X_0)))] <= (E[exp(a M_T)] E[exp(-a Mhat_T)])^(1/2) <= exp(a^2 T Gamma |c|^2/(2y)),
+because E[exp(a M - (a^2/2) bracket)] <= 1. Integrate c against a centred Gaussian. QED
+
+Reading (corrected at 2026-11-30T18:07Z; my first reading, written at 18:05Z, was wrong and is removed).
+
+- Gamma is not small for a smeared link between two fixed sites. All paths leave the first site
+  through its six spatial links, so one of them has sigma >= 1/6, and the same at the last site.
+  Hence Gamma >= 1/3 for every such W, whatever the smearing. (For the comb paths of row 1859 the
+  trunk gives Gamma of order l.) In gauge-invariant terms |W(X_T) - W(X_0)| is a loop with smeared
+  spatial sides and two sharp time-like sides, and the sharp sides cost T/y.
+- So Proposition KS has content for T up to the order of y. With a smearing whose Gamma is of
+  order 1 it bounds the l x l loops with smeared spatial sides, with exponential moments and rate
+  y d/l, for l up to the order of y d. This is the whole of regime II for these loops, in the
+  Hamiltonian model. It is not a bound at every scale.
+- For a gauge-invariant F, for example the trace of a smeared closed spatial loop of size l, the
+  end links are absent and Gamma is of order 1/l. Then the bound holds at every scale, but it is a
+  bound on the change in time of a coarse magnetic loop. It does not bound the level of that
+  loop. The level is a property of the equal-time law, and the martingale argument does not see it.
+- The bound reads no group.
+
+### 9.3 The Wilson law: where the same argument stops (ARGUED), and the open lemma
+
+For the Wilson law time is discrete, and the proof of 9.2 needs, in the place of the martingale
+bound, this statement.
+
+**(DAV), OPEN.** There is a universal C such that for every convex combination W of spatial path
+holonomies, every c in R^4 and every real a, with F = <c, W>:
+E_rho[exp(a (F(phi_0) - F(phi_T)))] <= exp(C a^2 T Gamma |c|^2/y).
+
+What is known. For one link (F linear) it is Theorem TG-inf, with C = 1/2. Without the spatial
+action it holds with C = 1/2 for a single path (Proposition AREA-0). For a general F the staircase
+identity F(phi) - F(phi') = sum_j <d_j F(phi_(<j), phi'_(>j)), phi_j - phi'_j> writes the conjugated kernel as
+a product of chord Gaussians with sources in a mixed frame. The reflection step (b) then needs
+the sources on one side. Moving them leaves a residual weight whose exponent holds the term
+a (3 n/y) F, with n the path length: the self-energy of a sharp path, paid without the
+cancellation that a smooth configuration has. So the reflection method proves (DAV) only while
+a |c| n/y is small, that is in regime II. I found no other method: the pointwise form of Davies'
+argument needs exponential moments of one step given the present slice, and the present slice
+enters through the unknown positive function of the future.
+
+What (DAV) would give (ARGUED; corrected at 2026-11-30T18:07Z). With (DAV), the bound of Proposition KS
+holds for rho, for every axis. By the reading of 9.2 this is a bound for loops with smeared
+spatial sides and sharp time-like sides, up to l of the order of y: the end of regime II, not
+regime III. A statement in regime III needs the time-like sides smeared too, and such an
+observable is not the time increment of a function of one slice. So neither Theorem TG-inf nor
+(DAV) is a route to (GD-T) above the scale y. The verdict of 6.3 stands.
+
+- 2026-11-30T18:05Z (date -u at the append): section 9 written. 2026-11-30T18:07Z: 9.2 and 9.3 corrected. The
+  attempt gives Theorem TG-inf and Proposition KS. It does not enter regime III: the induction
+  of the heading is not available, because the frame at the two ends of a smeared link is sharp in time.
+
 ## Appendix A. Guide run for Lemma POLAR (not a proof step)
 
 Script `polar_check.py` (pure python, exact fractions for the weights, floats for the fields), kept
@@ -601,11 +748,6 @@ start, less than a minute in all.
 
 - 2026-11-30T17:46Z (date -u at the append): sections 7, 8 and Appendix A written.
 
-## 9. Regime III by induction with Theorem TG* (attempt; in progress)
-
-- 2026-11-30T17:49Z (date -u at the append): the row is NOT finished at this line. Sections 1 to 8 stand as
-  written. While writing 6.2 I saw that Theorem TG* allows any frame that is a function of the
-  half-time slice, also a smooth (block-averaged) one, if the sources are triangular in the link
-  order. This section tests whether that gives (GD-T) for time-like coarse plaquettes at scales
-  above y by an induction over scales. The summary of section 8 will be revised at the end.
-
+- 2026-11-30T18:08Z (date -u at the append): file reordered (Appendix A moved to the end); twins table and
+  summary revised. Row finished. Nothing committed or pushed (no push rights; the relay copies the
+  file). No other file of the repository was edited.

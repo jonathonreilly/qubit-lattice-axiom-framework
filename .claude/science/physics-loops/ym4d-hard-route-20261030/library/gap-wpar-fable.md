@@ -33,6 +33,9 @@ Steps.
 3. Repo search for prior attacks on (W-par), (W-par-LF), (CORE).
 4. Choose the attack, then do it, one step per section below.
 
+Plan check (written at the end): steps 1 to 4 done. The attack chosen in step 4 was clause (ii)
+in integrated form through Gaussian domination (sections 3 to 5); section 6 says where it stops.
+
 ## 1. Reading log and repo search (written 2026-11-30, step 1)
 
 Read in full: `GOAL.md`; FINISH.md header, rules and row 1949; `library/gap-middle-arch-fable.md`
@@ -102,8 +105,9 @@ fields fail for stiff kernels, and that the exterior must be integrated. So I se
 - (ii-int): for every set S of plaquettes, the probability under the member that all plaquettes of
   S are d-large is at most eps^(|S|), with eps = eps(y) explicit.
 
-For a one-plaquette weight, (ii-pt) is rho_d <= C y^(-theta). Corollary LF shows that (ii-pt) with
-theta <= 3/4 does not give (ii-int). The next sections prove (ii-int) for the Wilson head with
+For a one-plaquette weight, (ii-pt) is rho_d <= C y^(-theta). With theta <= 3/4 it does not give
+(ii-int) (ARGUED from Corollary LF and row 1924, 7.3 (T1): a TWIN weight at J_t has (ii-pt) with
+theta = 3/4, C = 297, and a phase with plaquette mean at most 1/32). The next sections prove (ii-int) for the Wilson head with
 no condition on y, by a tool that the TWIN weights do not have.
 
 ## 3. Theorem GD: Gaussian domination for the Wilson plaquette field (step 3)
@@ -575,8 +579,8 @@ None of it is a step toward the sign in clause (iii).
   and Simon, or of Balaban for this row; every step of Theorem GD is written out. Rows 1862 and
   1860 to 1922 were read in their RESULT texts only. The proof of Lemma N (row 1859) was read
   once and not re-derived; check 1866 reports that it HOLDS.
-- A search of main and of the branch of PR 10114 for "Gaussian domination" was started; its
-  result is in Appendix B.
+- Search of main and of PR 10114 for the lemma: Appendix B (no proof of it there; one passage on
+  PR 10114 states the one-direction form and leaves other variable choices open).
 - Credits. Gaussian domination: Frohlich, Simon and Spencer (1976); the Schwarz step: Dyson, Lieb
   and Simon (1978), Frohlich, Israel, Lieb and Simon (1978); reflection positivity of lattice
   gauge fields: Osterwalder and Seiler (1978). The remark that the method fits the Wilson weight
@@ -604,3 +608,30 @@ process, 56 s, under the numeric lock (taken and released), memory free 70 perce
   (y_p/y)^2 Z(y.)/Z(y) over 2000 trials: 0.0699182206328"; "PASS".
 - What it can show: a failure would refute Theorem GD in D = 2. What it cannot show: anything in
   D = 4, where the plaquettes share links in a way that the D = 2 formula does not have.
+
+## Appendix B. Search of main and of PR 10114 for the lemma
+
+Method: a bare, depth-1, blobless fetch of `main` and of the head of PR 10114 into the worker's
+scratch folder, then `git grep -l -i -E 'gaussian domination'` on the YM4D paths. PR 10133, 10134,
+10141 and 10144 were not searched in this row.
+
+- `main`: no hit.
+- PR 10114: 34 files have the words. In 32 of them the words mean a Gaussian majorant for
+  integrability or holomorphy, another object. Two passages are on the Frohlich-Simon-Spencer form:
+  `agents/ym4d-proof/TQ55.md` section 2.2 (b), L231-L238, and its answer 2.6, L308-L311 (under
+  `.claude/science/toe-ruleset-20261021/`). They say (ARGUED there): in temporal gauge the
+  time-like plaquettes have the Frohlich-Simon-Spencer form in one direction only, for
+  gauge-variant link variables; other directions need incompatible axial gauges; the torus keeps
+  Polyakov loops; the output is a one-direction bound with no decay information; "I did not rule
+  out cleverer variable choices".
+- Comparison. Theorem GD uses sources that are isotropic Gaussian vectors. After the integral over
+  the sources the integrand is gauge invariant. So each reflection may use its own gauge fixing of
+  its two layers of crossing links, all directions are available, and no Polyakov loop enters.
+  The price is the one that 6.2 (a) proves: the result is a bound on diagonal sums of plaquette
+  actions, not on a two-point function. This agrees with the verdict of that passage (no decay
+  information) and adds the diagonal statement, which that passage does not have.
+
+- 2026-11-30T17:04Z (date -u at the append): Appendix B written; row finished. Nothing committed or pushed (no
+  push rights; the relay copies the file). No other file of the repository was edited.
+
+RESULT: (W-par-LF) is NOT PROVED and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2^2800). PROVED here (author only, unchecked, hand proofs, no Lean): Lemma ORBIT (with labels as head couplings, clauses (i) and (iii) hold for the orbit of any entry set under any exact-marginal step, so the content of (W-par-LF) is clause (ii) along the orbit, that is ultraviolet stability in class form); Theorem GD, Gaussian domination for the SU(2) Wilson plaquette field on even tori with sides >= 4 in every dimension (prod_p (y_p/y)^2 Z(y.) <= Z(y) for 0 < y_p <= y; on file before only as a recalled method), with (GD1) E[exp(sum t_p y q_p)] <= prod (1 - t_p)^(-2), (GD2) mean plaquette >= 1 - 2/beta at every beta (1/2 at beta = 4, 3/4 at beta = 8), (GD3) P(y q_p >= A_p on S) <= prod (A_p/2)^2 e^(2 - A_p) in product form at every coupling, which is the integrated large-field clause for the Wilson head and which no TWIN weight has; Theorem FS (given Lemma N of row 1859): the cell-averaged loop cost at scale l has P(c_l >= d on W) <= exp(-y d |W|/4) for l^4 <= y d/8, so the first (1/4) log_L(y d/8) blocked scales of any chain have the integrated clause; Remark OPT (a constant-curvature field satisfies (GD1) and has c_l = 1 at l^4 = (pi^2/16) y, so Theorem FS is the limit of the diagonal bound); in the abelian Gaussian model in D = 4 the white-noise bound is invariant under the cell-averaged block with y' = y. None of this reads the group; it is supporting material for clause (ii) and no step toward the sign in clause (iii). Three attacks to carry the bound through a block step fail (fixed sources: no off-diagonal second moments, PROVED; field-carried sources and the blocked law do not pass the Schwarz step, ARGUED; tree domination with the diagonal bound stops at l^4 of order y). OPEN: (W-par-LF) in every reading; (GD-T), the integrated large-field clause for the block-averaged field at all scales of the weak zone (necessary, not sufficient, no route beside Balaban's induction); the small-field representation with explicit constants; the interacting return of rows 1874 and 1878.

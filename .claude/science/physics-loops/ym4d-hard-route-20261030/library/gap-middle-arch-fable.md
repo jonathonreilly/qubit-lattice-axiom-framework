@@ -103,7 +103,7 @@ Proof. prod_{p in Lambda} W(U_p) = prod B(U_p) times the sum over subsets S of L
 
 because delta <= 1 and m >= (abs(S) + 1)/2. The sum over non-empty S is delta ((1 + tau)^n - 1). The factor b^n bounds prod B. For the laws: Z_Lambda(W) >= Z_Lambda(B) >= a^n, and abs(A'/Z' - A/Z) <= abs(A' - A)/Z' + (abs(A)/Z) abs(Z' - Z)/Z'. In the window, s >= Q - K >= (1/2) log q, so q s >= (1/2) q log q and delta <= sqrt(20) 2^(3/4) (q log q)^(-3/4); and e^s <= e^K (q log q)^(3/4). QED
 
-**The contrast with periodic boxes (CITED).** On the torus of side L the fully ordered sector alone weighs at least exp(L^4 (6 s - (9/2) log(q s) - C_0)) ((5) of row 1921, L66-L73), that is (tau^6/(8000 e^(C_0)))^(L^4). At the transition of W this rate equals the rate of the other sector. So every periodic box sees the second phase with a weight of the same exponential order, and no free box of a fixed size sees it. The reason is the surplus of Lemma FREE: a free cluster of ordered faces pays the factor delta once more than its volume term. A wrapped cluster does not.
+**The contrast with periodic boxes (CITED).** On the torus of side L the fully ordered sector alone weighs at least exp(L^4 (6 s - (9/2) log(q s) - C_0)) ((5) of row 1921, L66-L73), that is (tau^6/(8000 e^(C_0)))^(L^4) (written for B = 1; a general B changes the rate by at most 6 log(b/a) per site). At the transition of W this rate equals the rate of the other sector. So every periodic box sees the second phase with a weight of the same exponential order, and no free box of a fixed size sees it. The reason is the surplus of Lemma FREE: a free cluster of ordered faces pays the factor delta once more than its volume term. A wrapped cluster does not.
 
 **Corollary FB-1 (PROVED given Theorem FB and section 5 of row 1921).** Fix beta > 0, finitely many finite sets of faces Lambda_1, ..., Lambda_k of Z^4, and eps > 0. For every large integer q the coexisting weight W_q of row 1921 section 5 (one-well, positive characters, reflection positive; any prescribed finite list of one-face probes of the Wilson weight u_beta matched exactly) has free-boundary laws within eps in total variation of the Wilson free-boundary laws on every Lambda_i.
 
@@ -121,3 +121,58 @@ This is consistent with the proved strong-coupling results. They read the weight
 
 Status: section 3 written 2026-11-30 (time stamp at the head of the next status line).
 - 2026-11-30T04:00Z: sections 2 and 3 written (repo search; Lemma FREE; Theorem FB; Corollary FB-1).
+
+**Exact check of Lemma FREE (a run can refute, not prove; the proof is 3.1).** Script in Appendix A (`/tmp/arch-fable-1924/free_check.py` on the Mac mini; integer combinatorics only; numeric lock taken and released; memory free 70 percent; 75 s, one process). It builds both lists from the definition, tests the FRESH property of each list link by link, and tests 2 max(m_+, m_-) >= abs(S) + 1. Passed: the hypercube (lists 17, 17 of 24); all faces of the boxes 2x2x2x2 (136 of 216), 3x2x2x1 (115 of 179), 3x3x2x2 (265 of 433); 20,000 random subsets of the 216 faces of the 2x2x2x2 box (smallest surplus 1); all 203,001 subsets of the hypercube faces with at most 6 or at least 20 faces (smallest surplus 1).
+
+## 4. Where weight-space obstructions must stop: Proposition CLOSURE
+
+Rows 1915 and 1921 build obstructions from weights that are close to the Wilson weight in weak senses. This section proves that this method has one natural end. The end is a bound on the supremum of the weight.
+
+Class K(a, b), for 0 < a <= b: continuous central weights w on SU(2) with a <= w <= b and non-negative character coefficients, for which the transfer statements (TM-gen) of `library/gap-crux-fp.md` L319 hold: for a spatial periodic box B there is a positive self-adjoint trace-class operator T_w with Tr T_w^t = Z_(t x B)(w) for every integer t >= t_0 (t_0 = 2 below; if (TM) on file needs t_0 = 4, replace 2, 4 by 4, 8 in the proof). The strict seed at size n is S(n; (2n)^3; w) = Tr (T_w/lambda_0(w))^n - 1 < theta, with theta = 1/5041 (`library/gap-crux-restate.md` L174, CITED through row 1867 L50).
+
+**Lemma L1C (PROVED; elementary).** Let Theta be a finite torus with all sides at least 2 and F faces, and 0 <= w, w' <= b. Then abs(Z_Theta(w) - Z_Theta(w')) <= F b^(F - 1) norm(w - w')_(L^1(nu)).
+Proof. Order the faces. prod w(U_p) - prod w'(U_p) is the sum over k of (prod_{j < k} w'(U_(p_j))) (w - w')(U_(p_k)) (prod_{j > k} w(U_(p_j))). Bound the other factors by b. Under product Haar measure U_(p_k) is Haar distributed (its four links are distinct). QED
+
+**Proposition CLOSURE (PROVED GIVEN (TM-gen) for the class; author only).** Fix a spatial box B, an integer n >= 3 and 0 < a <= b. On K(a, b) the functions w -> lambda_0(B; w) and w -> S(n; B; w) are continuous for the L^1(nu) distance. So the set of weights of K(a, b) with a strict seed at size n is open in K(a, b) for that distance.
+
+Proof. Let lambda_0 >= lambda_1 >= ... >= 0 be the eigenvalues of T_w and Z(t) = Tr T_w^t. For t >= 2: Z(2t) = sum lambda_i^(2t) <= lambda_0^t Z(t), and lambda_0^t <= Z(t). So
+
+    Z(t)/N_t <= lambda_0^t <= Z(t),     N_t := Z(t)^2/Z(2t) >= 1.
+
+With S(t) = Z(t)/lambda_0^t - 1, which is non-increasing in t: N_t <= (1 + S(t))^2 <= (1 + S(2))^2, and 1 + S(2) = Z(2)/lambda_0^2 <= Z(2)^2/Z(4) = N_2. So N_t <= N_2^2 <= N_* := (b^(2 F_2)/a^(F_4))^2, where F_t is the number of faces of t x B. N_* depends only on a, b, B. Hence for every w in K(a, b) and every t >= 2:
+
+    abs( log lambda_0(w) - (1/t) log Z_(t x B)(w) ) <= (log N_*)/t.
+
+Given eps > 0 choose t with (log N_*)/t <= eps/3. By Lemma L1C and Z_(t x B) >= a^(F_t), the function w -> (1/t) log Z_(t x B)(w) is continuous in L^1 on K(a, b). So abs(log lambda_0(w) - log lambda_0(w')) <= eps when norm(w - w')_1 is small enough. The numerator Z_(n x B) of the seed is continuous by Lemma L1C. QED
+
+**Corollary CLOSURE-W (PROVED GIVEN the same).** Fix beta > 0. Suppose there are 0 < a <= e^(-beta), b >= e^beta and weights w_k in K(a, b) with no strict seed at any size n >= 3 and with norm(w_k - u_beta)_1 -> 0. Then the Wilson weight u_beta has no strict seed S(n; (2n)^3) < 1/5041 at any size n >= 3.
+
+So an obstruction sequence that approaches the Wilson weight in L^1 with a fixed sup bound and a fixed lower bound is a refutation of the target at that coupling. The weights W_q of row 1921 approach u_beta in L^1 and have no seed, and their sup grows like (q log q)^(3/4). That growth is forced.
+
+**Reading (ARGUED).**
+1. The data that every architecture must read, beyond a finite list of one-face probes, can be as small as one number: an upper bound for sup w / inf w (for Wilson, e^(2 beta)). With that bound the seed at a fixed size is a continuous function of the weight in L^1, so it is fixed up to a margin by finitely many probes. Without it, no finite list fixes it (row 1921).
+2. The counter-weight programme of rows 1915 to 1921 is complete near the Wilson weight. A further proved obstruction must use weights at a positive L^1 distance from u_beta inside a fixed K(a, b). The only candidates on file are the TWIN weights with a moderate exponent q, and their transition is not proved (threshold between 1 and 10^280, `library/gap-middle-fable.md` L266).
+3. Proposition CLOSURE gives no size for the neighbourhood. From the proof the reach is of order (a/b)^(F) / F with F the number of faces of the seed torus, which is the reach of the failed continuity attack of row 1867 (`library/gap-band-mid-fable.md` L170-L182). So it is a statement about what can be an obstruction. It is not a tool.
+
+## 5. Two consequences of the proved window (6) of row 1921 for the sup-norm data
+
+Both use only (6) and (8) of `library/gap-middle-number-astra62.md` (L79-L119; check 1923 item 4 HOLDS) and Corollary V' of row 1915 (no strict seed at J_t; check 1917 item 5 HOLDS).
+
+**Corollary DEPTH (PROVED from the CITED window; arithmetic by hand).** The weight w = exp(J_t phi_q) with q = 10^280 is one-well, reflection positive, has positive character coefficients, has no strict seed at any size, and has
+
+    483 < log( max w / min w ) = J_t < 505.
+
+Arithmetic: 644.72 < log q = 280 log 10 < 644.73 (2.302585 < log 10 < 2.302586); 6.468 < log log q < 6.47 (e^6.468 < 644.2, e^6.47 > 645.4); so 488.39 < Q < 488.41, and Q - 5 <= J_t <= Q + 16.
+
+Consequence. No argument that reads the weight only through the list P of row 1915 (section 4.1) and an upper bound A for log(max w/min w) can give a seed when A >= 505. For the Wilson weight A = 2 beta. So for beta >= 253 the bound on the density is not enough by itself: the argument must read the shape (next corollary). For beta < 252 the proved obstructions leave "P plus the bound e^(2 beta)" open. I do not claim it is enough there: the believed threshold in q is far below 10^280 (GUESSED), and a proved transition at a moderate q would lower the 253.
+
+**Corollary LF (the large-field exponent 3/4; PROVED from the CITED window).** For a one-well weight write kappa(w) = (log w)'(1) (the coupling of the quadratic form at the identity; for Wilson kappa = beta) and rho_d(w) = sup over x <= 1 - d of w(x)/w(1) (the large-field ratio; for Wilson rho_d = e^(-beta d)). For every integer q >= 10^280 the weight w = exp(J_t phi_q) has no strict seed at any size, kappa(w) = q J_t/2 >= 2 x 10^282, and for every d >= d_q := (2/q) log(3 log q) (about 15/q at q = 10^280; below every fixed d > 0):
+
+    e^(-17) kappa^(-3/4) <= rho_d(w) <= 297 kappa^(-3/4).
+
+Proof. w(x)/w(1) = exp(-J_t (1 - phi_q(x))). For x <= 1 - d: phi_q(x) <= exp(-q d/2) <= 1/(3 log q), and J_t <= Q + 16 <= 2 log q, so J_t phi_q(x) <= 2/3 < log 2. The value at x = -1 is e^(-J_t). So e^(-J_t) <= rho_d <= 2 e^(-J_t). By (6): e^(-16) (q log q)^(-3/4) <= e^(-J_t) <= e^5 (q log q)^(-3/4). And (1/4) q log q <= kappa = q J_t/2 <= q log q, because (1/2) log q <= Q - 5 <= J_t <= 2 log q. So (q log q)^(-3/4) lies between kappa^(-3/4) and (4 kappa)^(-3/4). 2 e^5 < 297 and e^(-16) 4^(-3/4) > e^(-17). QED
+
+Consequence for every weak-coupling step and every scale chain. Let B(y) be a class of one-plaquette weights, or of effective actions whose plaquette head term is such a weight, that is defined by the properties P, the small-field quadratic form with coupling y, and a large-field bound rho_d <= C y^(-theta) for the field sizes d that the step calls large. If theta <= 3/4 and C >= 297, then for arbitrarily large y the class contains a weight with no seed and with two phases. So a lemma "every member of B(y) flows to the strong ball", or "has a seed", is false. The large-field clause of the class must be stronger than y^(-3/4) per plaquette. The Wilson weight has e^(-y d). This makes Remark 4.2 of row 1915 ("a weak-side step must carry a bound on large fields") quantitative. The exponent is the entropy of the small field: nine free coordinates per site against six plaquettes, 9/2 = 6 x 3/4 (`library/gap-middle-fable.md` L238, ARGUED there; the exponent itself is proved by (6)).
+
+Limit. Corollary LF is a statement about bare one-plaquette weights. For a blocked action the same balance (cost of a disordered cell against (9/2) log y per site) is GUESSED, not proved.
+- 2026-11-30T04:05Z: sections 4 and 5 written (Proposition CLOSURE; Corollaries DEPTH and LF; exact check of Lemma FREE passed).

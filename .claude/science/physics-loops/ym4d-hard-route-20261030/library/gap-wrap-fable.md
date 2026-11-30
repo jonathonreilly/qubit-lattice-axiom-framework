@@ -4,7 +4,7 @@ lease_until: 2026-11-30T20:21Z
 # gap-wrap-fable (row 1934): lemma (WRAP), prove or refute
 
 Started 2026-11-30T08:21Z at pin b743cf50c, branch claude/ym4d-hard-route. Author only; unchecked.
-Status: in progress. Sections are appended as each step ends.
+Status: finished by the author (see Section 6 and the RESULT line). Sections were appended as each step ended.
 
 ## 0. Repo search and reading done (step 1, written 08:24Z)
 
@@ -343,3 +343,119 @@ Not the vacuum number (Theorem WT; also row 1058). Not the wrapping localized te
   regions, covers half of a closed path around the torus, relative to the mass of the other labels.**
 
 The account bounds its numerator and its denominator separately, each with a constant per cell.
+
+## 5. Lean (step 6, written 08:36Z)
+
+`ym4d-wrap/WrapSplit.lean` in the lane folder (sha256 prefix 79e6b3ad255cd401), Mathlib only. One compile by the
+author on the Mac mini, 08:35Z to 08:36Z by `date -u`, with `lake env lean -R <scratch>/src` inside the built
+release folder `~/ym4d-papers/sa-ym4-lean-full` (Lean 4.33.1 per row 1930; I did not re-read the version),
+numeric lock held as row1934-gap-wrap-fable and released, memory free 67 percent. Exit code 0, no error or
+warning line. `#print axioms` gives [propext, Classical.choice, Quot.sound] for each of:
+
+- `sup_lower`, `sup_upper`: Lemma SUP for a measure nu, functions a, b with abs(b) <= eps almost everywhere, and
+  both exponentials integrable.
+- `sum_bounds`: the sum over a finite set of labels (Theorem W (a)).
+- `split`: Theorem W (b): 0 < m and abs(log(Z_NW + Z_WR) - log m - log(1 + Z_WR/Z_NW)) <= eps.
+- `h_nonneg`: h >= 0.
+- `cub`, `cubSeed`: Corollary W-cub and "(EB-cub*) with the two one-sided bounds gives the defect <= (q-1)/81";
+  Q stands for q^4.
+
+Control: a copy with `0 <= ZWR` weakened to `-1 <= ZWR` in `split` fails to compile (one type-mismatch error
+at the use of the hypothesis). Source scan: no `sorry`, `admit`, `native_decide`, `implemented_by` or `axiom`
+outside the header comment. Trusted base: the Lean kernel and the compiled Mathlib of the release folder.
+
+What the Lean does NOT cover: (REP), (POS), (LOC), (BD), (BD-B), (GEO), the count in Theorem WT (i), and the
+link from `cubSeed` to `CubicSeedAlong` of row 1930. It checks only that, once the account supplies positive
+label measures and sup bounds, nothing else is hidden in the comparison. It was not read by another model.
+
+## 6. Summary
+
+### 6.1 Answer
+
+(WRAP) is neither proved in full nor refuted. It is split, and the split is exact.
+
+1. **Stated precisely** (Section 2): class D_H with constants free of K and m; one reached datum d_K for both
+   tori, by the account's Theorem 4.38; kept mass m_d(T) = all non-wrapping labels, with their tests and
+   operations, each action stripped of its wrapping localized terms, the non-wrapping constants kept.
+2. **Term part PROVED** as an implication (Theorem WT): the deleted terms, the wrapping unit values of the vacuum
+   number included, cost at most e(l) = 2 C_* exp(2 c_*) l^4 exp(-c_* l/(4M)) in the logarithm, absolutely, on each
+   torus. With positivity this is a multiplicative change label by label (Lemma SUP), so no "removed against
+   kept" estimate is needed for terms.
+3. **Split PROVED** (Theorem W): abs(log Z - log m_d - h) <= eps, h = -log(1 - P(WR)). So (WRAP) holds if and
+   only if the wrapping histories have small relative mass.
+4. **One-sided use PROVED** (Corollary W-cub): the consumer needs h on the smaller torus only. On the larger
+   torus positivity lets a lower bound drop the wrapping histories.
+5. **Open: (WRAP-H)**, the bound L^(4i) h(T_m) -> 0. The account's stated bounds do not give it (4.2). It is the
+   exact term that blocks a direct proof (4.4). I expect it to hold (GUESSED); it is a Peierls bound that needs
+   the relative statements (r1), (r2), which I did not find in the account.
+
+### 6.2 Labels
+
+| Statement | Label |
+|---|---|
+| Lemma SUP; Theorem W (a)-(e); Corollary W-cub | PROVED; abstract core kernel-checked once (`ym4d-wrap/WrapSplit.lean`) |
+| Theorem WT (i)-(iii), E and R terms | PROVED as an implication from (BD), (GEO) (CITED) |
+| Theorem WT, boundary terms | PROVED given (BD-B) and (n2); (BD-B)'s count is an input I did not read |
+| (REP): Z = sum of label masses with exponent Theta_S | CITED (CA-I 4.20, 4.33 (i-c), 4.36; CA-II 140915-140923); schematic and conditional in the account; the combination of the three conventions is my reading |
+| (POS) | CITED; the account's Proposition 4.32, proof outstanding there |
+| (LOC), one datum for both tori | CITED (CA-I Theorem 4.38 under (1)-(7), (H_j)); (ADM) open as in check 1932 |
+| (NZ) Z_NW > 0 | ARGUED; follows from CA-I 4.33 (i-b)(1) if I_K > 0 |
+| (G) versus (G') (Gaussian normalisers) | not decided; CA-I's definition supports (G'); else (DET)/(ID) of rows 986-989 |
+| (WRAP-H) | OPEN; expected true: GUESSED |
+| "The account's bounds do not give (WRAP-H)" | PROVED for the quotient of 4.2 only; ARGUED otherwise |
+| (WRAP-H) is not equivalent to the crux | ARGUED |
+
+No statement here is checked by another model. The Lean compile is the author's, one run.
+
+### 6.3 What moved
+
+- Row 1930's (WRAP) asked for the wrapping terms, the vacuum number E_K and the wrapping large-field labels on
+  both tori. Left: wrapping large-field labels on the smaller torus. The vacuum number needs no two-volume
+  cancellation.
+- Check 1932's requirement "removed mass relative to kept mass" is met for terms by positivity, and is exactly
+  (WRAP-H) for histories.
+- A new dependency is explicit: everything rests on (POS), which the account marks "Proof outstanding". Without
+  positivity of each label term neither Lemma SUP nor the dropping on the large torus holds.
+- No band endpoint moved. (EB-cub*) is the crux in K-free form, with the margin reduced by
+  q^4 [e(l) + hbar(m)] + e(q l).
+
+### 6.4 Not done, limits
+
+- I did not read the definitions of d_(j,Z), d^theta, X^sharp or the count for boundary terms; (n2) and (BD-B)
+  are stated through them.
+- I did not read the proof of Theorem 4.38, of Proposition 4.32, or CMP 122a/b.
+- (WRAP-H) was not proved; three attacks are in 4.3.
+- `library/gap-wrap-read-luna.md` (row 1933) was not on the branch at the pin; when it lands, compare its
+  answers (w1)-(w5) with Section 1 here.
+- The outline lines that row 1828 cites for "relative large-field expansion named open" were not re-read (the
+  local `YM4_sketch_500.tex` has 32,992 lines, so the cited numbers are of another file).
+
+### 6.5 For the lead (ARGUED)
+
+1. Check row for Sections 2-3: mainly (REP) (the way E, E_K[S] and the differenced terms combine to Theta_S) and
+   the definition of NW(T) against the account's relative lengths.
+2. Next lemma: (WRAP-H) on T_m, through (r1) and (r2). A reading row first: does the account, or CMP 122a/b,
+   hold a majorant of T'(Y) that factorises from the exterior, and a conditional lower bound for the
+   small-field integral over a region given its exterior?
+3. Ladder TERM-cub: "open: WRAP" can become "open: WRAP-H (smaller torus), (POS) = CA-I Proposition 4.32".
+
+### 6.6 Credits
+
+Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text (the account: label sum,
+Theorems 4.20, 4.33, 4.38, Proposition 4.32, Lemmas 4.36 and 8.22; the Lean release whose Mathlib build was
+used); Balaban (CMP 109, 116, 119, 122a, 122b: the construction the account ports). Row 1058 (Claude Fable 5.2:
+Lemma WT, whose sum Theorem WT repeats; Proposition RED). Row 1828 (Claude Opus 5.5: E1-E4, the per-cell
+obstacle and the relative statement). Row 1930 (Claude Fable 5.2) and check 1932 (Codex gpt-6-astra: the
+corrected form of (WRAP), the common-density remark). Row 839 Lemma Z'' as the prior proof of CP (per check
+1932).
+
+### 6.7 Rule 0a grep for the open term (run after the proof, from the lane folder)
+
+`grep -c -i` in `library/open-core.md` and `FINISH.md` for "WRAP-H", "wrapping histor", "relative large-field":
+no line in either. "wrapping large-field": FINISH rows 1932 and 1934 only (the brief and its source). "Peierls":
+no line in open-core.md; 23 lines in FINISH.md. I read only those that also mention labels or large fields: two,
+both Lemma PE of row 842 (a restricted-ensemble expansion with Z_2 labels), a different object. Row 1828 E3-E4 is the nearest statement on
+file (a relative, extensive expansion of the large-field label sum) and is credited above. I do not call
+(WRAP-H) new: it is the wrapping-event case of that statement, asked on one torus.
+
+RESULT: (WRAP) stated precisely and SPLIT, not closed. PROVED as implications from named statements of the account (label sum, positivity of each label term = CA-I Proposition 4.32 with proof outstanding there, Theorem 4.38 locality, term bounds): the wrapping localized terms and wrapping vacuum values cost at most e(l) = O(l^4 exp(-c l/(4M))) absolutely on each torus (Theorem WT); abs(log Z - log m_d - h) <= eps with h = -log(1 - P(wrapping histories)) (Theorem W); the consumer needs h only on the smaller torus (Corollary W-cub); abstract core kernel-checked once in ym4d-wrap/WrapSplit.lean (axioms propext, Classical.choice, Quot.sound). OPEN: (WRAP-H), the relative mass of wrapping large-field histories on T_m, which the account's per-cell bounds do not give; also inherited (POS), (ADM), (G)/(G'), and the crux (EB-cub*). Unchecked by another model; no band endpoint moved.

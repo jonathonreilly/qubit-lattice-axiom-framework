@@ -128,18 +128,18 @@ Status: section 3 written 2026-11-30 (time stamp at the head of the next status 
 
 Rows 1915 and 1921 build obstructions from weights that are close to the Wilson weight in weak senses. This section proves that this method has one natural end. The end is a bound on the supremum of the weight.
 
-Class K(a, b), for 0 < a <= b: continuous central weights w on SU(2) with a <= w <= b and non-negative character coefficients, for which the transfer statements (TM-gen) of `library/gap-crux-fp.md` L319 hold: for a spatial periodic box B there is a positive self-adjoint trace-class operator T_w with Tr T_w^t = Z_(t x B)(w) for every integer t >= t_0 (t_0 = 2 below; if (TM) on file needs t_0 = 4, replace 2, 4 by 4, 8 in the proof). The strict seed at size n is S(n; (2n)^3; w) = Tr (T_w/lambda_0(w))^n - 1 < theta, with theta = 1/5041 (`library/gap-crux-restate.md` L174, CITED through row 1867 L50).
+Class K(a, b), for 0 < a <= b: continuous central weights w on SU(2) with a <= w <= b and non-negative character coefficients, for which the transfer statements (TM-gen) of `library/gap-crux-fp.md` L319 hold: for a spatial periodic box B there is a positive self-adjoint trace-class operator T_w with Tr T_w^t = Z_(t x B)(w) for every integer t >= 3 (the range of the trace formula on file for the Wilson weight: `library/gap-mid-max.md` L104, Lemma 4.1). The strict seed at size n is S(n; (2n)^3; w) = Tr (T_w/lambda_0(w))^n - 1 < theta, with theta = 1/5041 (`library/gap-crux-restate.md` L174, CITED through row 1867 L50).
 
 **Lemma L1C (PROVED; elementary).** Let Theta be a finite torus with all sides at least 2 and F faces, and 0 <= w, w' <= b. Then abs(Z_Theta(w) - Z_Theta(w')) <= F b^(F - 1) norm(w - w')_(L^1(nu)).
 Proof. Order the faces. prod w(U_p) - prod w'(U_p) is the sum over k of (prod_{j < k} w'(U_(p_j))) (w - w')(U_(p_k)) (prod_{j > k} w(U_(p_j))). Bound the other factors by b. Under product Haar measure U_(p_k) is Haar distributed (its four links are distinct). QED
 
 **Proposition CLOSURE (PROVED GIVEN (TM-gen) for the class; author only).** Fix a spatial box B, an integer n >= 3 and 0 < a <= b. On K(a, b) the functions w -> lambda_0(B; w) and w -> S(n; B; w) are continuous for the L^1(nu) distance. So the set of weights of K(a, b) with a strict seed at size n is open in K(a, b) for that distance.
 
-Proof. Let lambda_0 >= lambda_1 >= ... >= 0 be the eigenvalues of T_w and Z(t) = Tr T_w^t. For t >= 2: Z(2t) = sum lambda_i^(2t) <= lambda_0^t Z(t), and lambda_0^t <= Z(t). So
+Proof. Let lambda_0 >= lambda_1 >= ... >= 0 be the eigenvalues of T_w and Z(t) = Tr T_w^t. For t >= 3: Z(2t) = sum lambda_i^(2t) <= lambda_0^t Z(t), and lambda_0^t <= Z(t). So
 
     Z(t)/N_t <= lambda_0^t <= Z(t),     N_t := Z(t)^2/Z(2t) >= 1.
 
-With S(t) = Z(t)/lambda_0^t - 1, which is non-increasing in t: N_t <= (1 + S(t))^2 <= (1 + S(2))^2, and 1 + S(2) = Z(2)/lambda_0^2 <= Z(2)^2/Z(4) = N_2. So N_t <= N_2^2 <= N_* := (b^(2 F_2)/a^(F_4))^2, where F_t is the number of faces of t x B. N_* depends only on a, b, B. Hence for every w in K(a, b) and every t >= 2:
+With S(t) = Z(t)/lambda_0^t - 1, which is non-increasing in t: N_t <= (1 + S(t))^2 <= (1 + S(3))^2, and 1 + S(3) = Z(3)/lambda_0^3 <= Z(3)^2/Z(6) = N_3. So N_t <= N_3^2 <= N_* := (b^(2 F_3)/a^(F_6))^2, where F_t is the number of faces of t x B. N_* depends only on a, b, B. Hence for every w in K(a, b) and every t >= 3:
 
     abs( log lambda_0(w) - (1/t) log Z_(t x B)(w) ) <= (log N_*)/t.
 
@@ -176,3 +176,133 @@ Consequence for every weak-coupling step and every scale chain. Let B(y) be a cl
 
 Limit. Corollary LF is a statement about bare one-plaquette weights. For a blocked action the same balance (cost of a disordered cell against (9/2) log y per site) is GUESSED, not proved.
 - 2026-11-30T04:05Z: sections 4 and 5 written (Proposition CLOSURE; Corollaries DEPTH and LF; exact check of Lemma FREE passed).
+
+## 6. What each proved obstruction removes: the hierarchy of data
+
+"Reads" means: the hypotheses of the argument are true for every weight that has the listed data. An argument at a level is dead when a weight with the same data has no strict seed (and two phases).
+
+| Level | Data read | Verdict | Source |
+|---|---|---|---|
+| 0 | the list P (group, dimension, one-plaquette range, reflection positivity, positive characters, one well, centre, form at the identity up to its coupling) | dead at every coupling | Theorem TWIN (CITED, check 1917) |
+| 1 | P and any finite list of one-face probes with exact values; also with an open margin in Haar L^p, p < 2 | dead at every beta > 0 | row 1921 section 5 (CITED, check 1923) |
+| 1b | level 1 and the free-boundary laws on finitely many finite boxes, with an open margin | dead at every beta > 0 | Corollary FB-1 (PROVED here, author only) |
+| 2 | P and an upper bound A >= 505 for log(max w/min w) | dead; for Wilson this is beta >= 253 | Corollary DEPTH (PROVED here from (6)) |
+| 2b | P, the coupling y of the quadratic form, and a large-field ratio no better than 297 y^(-3/4) | dead for arbitrarily large y | Corollary LF (PROVED here from (6)) |
+| 3 | P, a sup bound and a lower bound with a moderate ratio (for Wilson e^(2 beta), beta < 252), and the weight up to a small L^1 error | cannot be killed by weights that approach u_beta, unless the target is false at beta | Corollary CLOSURE-W (PROVED here given (TM-gen)) |
+
+Three requirements follow for every architecture (PROVED as statements about arguments, from the table):
+
+- **(R1) One closed or sup-type input.** At least one weight-specific input is neither a one-face probe nor a free-box law. It is a statement on periodic boxes, or a bound with a supremum (over the weight's values, or over exteriors).
+- **(R2) A large-field clause beyond y^(-3/4).** Wherever the argument works at a large coupling y of the quadratic form (bare beta >= 253; every weak step; every class of effective actions with a small-field form), it carries a bound on the large-field ratio that the TWIN weights fail: stronger than 297 y^(-3/4) per plaquette.
+- **(R3) Output on the calibrated couplings (CITED, check 1909 F1).** Clustering at the physical rate along beta_K -> infinity. A seed at a fixed bare coupling with no control of its size is not an input of the Lean consumer.
+
+Level 3 says where the list of obstructions ends. It does not say that level-3 data are enough in practice. In principle they are (if the target is true, by Proposition CLOSURE). No method on file turns them into a proof at order-one coupling.
+
+## 7. The architectures
+
+### 7.1 Verdicts for the tool families on file
+
+The families are those of row 1867 (`library/gap-band-mid-fable.md` L106-L125) plus the weak-side designs. "In-law" means the family computes with the Wilson numbers themselves. Verdicts are ARGUED from the rows cited, except where a proved result of this row is named.
+
+| Family | Passes level 0, 1 (TWIN, matching)? | Passes 1b (FB)? | (R2) | (R3) | Standing |
+|---|---|---|---|---|---|
+| F1 worst-case planar blocks (rows 836 to 1889), and the effective-action ball of row 1912 | yes: sup over exteriors, Bessel numbers | yes | n/a (y < 1) | Wilson form no; ball form is the exit of a chain | works below about 0.52; exit ball at 0.44 |
+| F2 annealed block criterion | yes if its moments are in-law | yes | n/a | no | stopped (Lemma FLOOR, row 1858) |
+| F3 surface expansion | yes: reads every character coefficient (all are small for Wilson; a spike has a slowly decaying tail) | yes | n/a | no | counting stops near 0.8 |
+| F5 chessboard, RP alone | yes: reads energy against entropy with the Wilson numbers | yes (periodic) | yes where used | no | means and rare events only |
+| F6 Schwinger-Dyson and positivity certificates | yes: the equations hold only for a weight that is log-linear in x | yes (states on the infinite lattice) | n/a | only as a certificate for a class | size: the patch must be a seed box (Remark OS, CITED) |
+| F7 exact contraction on a seed box | yes | yes (periodic) | n/a | no | size 10^65 (Lemma DIM, CITED) |
+| F8 scale chain (row 1751; weak designs rows 1859 to 1922; exit row 1912) | yes if the class has sup norms | yes | **must add the clause** | **yes: the only family that can** | no weak step, no block law at order one |
+| F10 transport in the coupling (Theorem TR, (VIR-band)) | yes as a statement | yes (periodic) | n/a below 253 | **no by itself**: it gives a seed at a size exp(integral of K), and the consumer needs the size at the physical rate, that is K sharp | input open after five attacks |
+| F11 correlation inequalities | n/a (no structure for SU(2)) | | | | none |
+| F12 hereditary recursions on free sub-complexes | only if the recursion carries a sup or L^2 bound | **no, if its in-law inputs are laws or ratios on finitely many free sub-complexes with a margin (Corollary FB-1)** | | no | dead in that form; with a sup bound it is F3 |
+| Weak designs (FLOOR ladder, ternary, CURV-L) | yes: in-law Hessian bounds on a small-field window and an outside-window probability | yes | yes for CURV-L as designed: its outside-window cost is exponential in y s^2 (ARGUED from the brief of row 1901) | part of F8 | no repeatable step; CURV-L guide 47.8 above its kill line 43 (row 1913) |
+
+### 7.2 The survivors
+
+Exactly one complete shape meets (R1), (R2) and (R3) together: the scale chain K1. Two more shapes meet (R1) and (R2) and can only be components: K2 and K3. None is new. For each: the property read, the first lemma, the cheapest proved kill test.
+
+**K1. Scale chain with sup-normed classes (F8).**
+- Reads. (a) The sup norm of everything in the effective action beside the plaquette head: norm (1) of row 1912 (`library/gap-irx-dobrushin-astra62.md` L38-L44). (b) The large-field ratio of the head, an infinite family of one-face data (every value of the weight outside the small-field window, relative to the peak). (c) Non-local: the gap of the block law with the exterior integrated, (G-k) of the SU2 ladder.
+- Fails for TWIN: yes, PROVED. At J_t the TWIN weight violates (b) for every class with a clause beyond 297 y^(-3/4) (Corollary LF). It violates (a) in the exit ball: its log density is not within 1/64 of a Wilson head in norm (1).
+- First lemma, in two zones. Weak zone, (W-par-LF), which is (W-par) of row 1751 (`library/gap-cont-ct4-fable.md` L95) with the clause of (R2): there are explicit y_a, 0 < delta_1 <= delta_2, theta > 3/4, C, d_0 and classes B(y), y >= y_a, of reflection-positive effective actions with head coupling y, such that (i) the release's last-scale actions (or u_y) lie in B(y); (ii) every member has head large-field ratio rho_d <= C y^(-theta) for d >= d_0 and a sup bound on the rest; (iii) for every y >= y_a one exact-marginal block step maps B(y) into B(y') for some y' in [y - delta_2, y - delta_1]. Core zone, (CORE): there is y_c >= y_a such that every member of B(y_c) has, after finitely many exact-marginal block steps, a blocked action in the exit ball of row 1912 (beta <= 11/25, radius 1/64 in norm (1), compatible periods). OPEN, both. No proof route on file for either.
+- Cheapest proved kill tests. (1) By hand, free: test the class definition against the TWIN weight (Corollary LF). If exp(J_t phi_q - J_t) with y = q J_t/2 is a member, the lemma is false: its conclusion gives a seed for a weight that has none. (2) CITED: the straight path, whole-face kernels and nonlinear means have no finite repeat threshold (rows 1793, 1796; checks 1795, 1798), so the block map must lie outside those families. (3) CITED: the sup form of the block gap is false at large coupling (Theorem WELL and CHIMNEY-WELL, kernel-checked rows 1763, 1789), so (G-k) must integrate the exterior. (4) For (CORE) just above the ball: compute, by a convergent strong-coupling expansion with exact rationals, the head coupling and the norm (1) of one block step of an action at y = 11/25. If the norm exceeds 1/64 there, the exit ball is too small for any chain and must be widened first. I did not run this.
+
+**K2. Transport in the coupling on one periodic box (F10).**
+- Reads. The whole one-parameter family s -> u_s on a periodic box. The property is that the energy sum of x_p is the variable conjugate to the coupling (log-linearity in x), together with the absence of a collective level that crosses the vacuum.
+- Fails for TWIN: yes for the conclusion (PROVED: no seed at J_t). For the input (VIR_K) it is ARGUED: it needs Theorem TR for the family exp(J phi_q) and a seed at a small J_0, and I did not check either for a general weight.
+- First lemma. (VIR-band) of row 1867 (`library/gap-band-mid-fable.md` L149-L153), OPEN, five failed attacks on file.
+- Standing against (R3). By itself it moves only the bare Wilson edge. It reaches the consumer only with K sharp to an integrable error, which is uniform STEP-1 on the trajectory (open, SU2 ladder).
+- Cheapest proved kill test of a proposed proof. Transcribe it to the family J -> exp(J phi_q), q >= 10^280, on an interval that contains J_t. If no line fails, the proof is dead. This replaces the numerical twins (U(1), 5D, K7) in the filter of row 1867 section 4.5 by a proved one. By Theorem FB the failing line cannot be a statement on free boxes of bounded size.
+
+**K3. A certificate on a periodic seed box (F6, F7), for the Wilson weight or for a ball of effective actions.**
+- Reads. For F6: the exact Schwinger-Dyson equations, that is (log w)' = beta at every point, an infinite family of one-face data; on a periodic box, so (R1) holds. For F7: the weight itself with certified rounding.
+- Fails for TWIN: yes, PROVED for the conclusion (no seed at J_t at any size, so no certificate exists there).
+- First lemma. A strict seed S(n; (2n)^3) < 1/1650 at one explicit size for every action in a sup-normed ball around the order-one member of a chain (or for u_beta at one beta above 0.52021 as a first instance), by a Lean-checked dual certificate.
+- Standing. It could replace (CORE) of K1: a seed for the class B(y_c), then Theorem S at the physical rate. Size stops it: Remark OS (the patch must be a seed box) and Lemma DIM (`library/gap-verified-compute-sizing-fable.md` L165-L186, CITED).
+- Cheapest proved kill test. Already run on file: the sizing of row 1326. Corollary FB-1 adds one rule: a certificate computed on a free box needs a sup clause on the weight, or it certifies nothing.
+
+### 7.3 The filter for later proposals (four tests by hand)
+
+- (T1) TWIN transcription. Do all hypotheses hold for exp(J_t phi_q), q = 10^280? Its data: class P; coupling of the quadratic form q J_t/2 > 2 x 10^282; depth 483 < J_t < 505; large-field ratio between e^(-17) y^(-3/4) and 297 y^(-3/4); no strict seed at any size; two phases with plaquette means at most 1/32 and at least 7/8. If all hold, the proposal is dead.
+- (T2) Matching and free boxes. Are all weight-specific inputs open conditions on finitely many one-face probes and on free-box laws of bounded size? If yes, dead (row 1921; Corollary FB-1).
+- (T3) Closure. Does a proposed obstruction use weights with a fixed sup bound and a fixed lower bound that approach u_beta in L^1? Then it claims that the target is false at beta (Corollary CLOSURE-W). Check it as such.
+- (T4) Consumer. Is the output clustering at the physical rate on the calibrated couplings (check 1909)? If it is a fixed-coupling statement, name the chain that carries it.
+
+Status: sections 6 and 7 written.
+- 2026-11-30T04:08Z: sections 6 and 7 written (hierarchy of data; verdicts for the families on file; survivors K1, K2, K3; filter T1-T4).
+
+## 8. Summary
+
+### 8.1 Answer to the question of the row
+
+- **Which architectures survive all proved obstructions at once.** One complete shape: the scale chain with sup-normed classes (K1). Two component shapes: transport in the coupling on a periodic box (K2) and a certificate on a periodic seed box (K3). All three are on file (rows 1751, 708 and 1867, 1326). I found no new architecture.
+- **What each reads beyond a finite list of one-face data.** K1: the sup norm of the non-plaquette part and the large-field ratio of the head at every scale. K2: the whole family of Wilson weights on a periodic box (log-linearity in x). K3: the exact Schwinger-Dyson equations on a periodic box. Each fails for the TWIN weights (K1 and K3 PROVED, K2 ARGUED for its input).
+- **First lemmas.** (W-par-LF) and (CORE) for K1; (VIR-band) for K2; a strict seed with a dual certificate for K3. All OPEN. None has a proof route on file. In each shape the open fact is the same kind: a statement at order-one coupling that excludes a second phase of field size of order one. The proved obstructions concern a second phase of field size q^(-1/2), which the bounded density of the Wilson weight excludes at once ((1) of row 1921). So the proved obstructions shape the hypotheses of a proof. They do not point to its mechanism.
+- **A sharper obstruction, proved.** Theorem FB with Corollary FB-1: free-boundary data on boxes of bounded size cannot certify the Wilson weight at any coupling, in any criterion that is valid on the class P. Corollaries DEPTH and LF: the bound on the density is not enough for beta >= 253, and a large-field clause must beat y^(-3/4). Proposition CLOSURE: near the Wilson weight the list of weight-space obstructions is complete; a further one inside a fixed sup bound would refute the target.
+
+### 8.2 Proved in this row (author only; no other model read it)
+
+| Item | Statement | Label |
+|---|---|---|
+| Lemma FREE (3.1) | every finite non-empty set S of faces of Z^4 has a FRESH list of at least (abs(S) + 1)/2 faces | PROVED by hand; exact check of 223,005 sets found no failure (Appendix A) |
+| Corollary FREE-f (3.1) | the integral of prod_{p in S} g(U_p) is at most norm(g)_1^m norm(g)_sup^(abs(S) - m), m >= (abs(S) + 1)/2 | PROVED |
+| Theorem FB (3.2) | abs(Z_Lambda(W; F) - Z_Lambda(B; F)) <= norm(F)_sup b^n delta ((1 + tau)^n - 1) for W = B e^(s phi_q) | PROVED GIVEN (7) of row 1921 |
+| Corollary FB-1 (3.2) | the matched coexisting weights of row 1921 also match the Wilson free-boundary laws on any finite list of finite boxes within any eps | PROVED GIVEN row 1921 section 5 |
+| Lemma L1C, Proposition CLOSURE, Corollary CLOSURE-W (4) | on weights with a <= w <= b the strict seed at a fixed size is continuous in L^1; no-seed weights with fixed bounds cannot approach a seeded Wilson weight | PROVED GIVEN (TM-gen) |
+| Corollary DEPTH (5) | a TWIN weight with no seed has 483 < log(max w/min w) < 505 | PROVED from (6) of row 1921 |
+| Corollary LF (5) | TWIN weights with no seed have large-field ratio between e^(-17) kappa^(-3/4) and 297 kappa^(-3/4), kappa arbitrarily large | PROVED from (6) of row 1921 |
+| Requirements (R1), (R2); verdict on F12 (6, 7.1) | consequences of the above for arguments | PROVED as stated; the family verdicts of 7.1 are ARGUED |
+
+### 8.3 Open
+
+- (PUR-io) and the middle in every form. No endpoint of the band moved: strong edge 0.52021 (height), 0.4838 (wide), effective actions 0.44; weak edge above 2^2800.
+- The first lemmas of 7.2. The TWIN threshold in q between 1 and 10^280.
+- The TWIN transcription of Theorem TR (needed to make the kill test of K2 PROVED): Theorem TR for the family exp(J phi_q), and a strict seed for it at one small J_0.
+- Whether Theorem FB holds uniformly in the box at the coexistence point (ARGUED: yes, a free boundary favours the disordered phase; my bound needs boxes of volume small against log q).
+
+### 8.4 For the lead (ARGUED)
+
+1. Counter-weight rows near the Wilson weight are finished (Proposition CLOSURE). The one obstruction still worth a row is a TWIN at a moderate q with an explicit small depth; it would lower the 253 of Corollary DEPTH. Its proof is not in reach of the chessboard constants (10^280), so I do not recommend it.
+2. Put the tests (T1) to (T4) of 7.3 in the briefs in place of the numerical twins. They are proved tests.
+3. Every weak-step design (rows 1859 to 1922) should state its class with the clause (R2). A by-hand row can test each class definition on file against Corollary LF.
+4. The exit ball of row 1912 has a cheap test that could force a change before any chain is built: kill test (4) of K1 (one block step at 11/25 against the radius 1/64).
+5. The decisive open fact is the same in K1, K2 and K3. This row gives no first lemma with a proof route for it, as rows 1818, 1832, 1867 and 1915 did not.
+
+### 8.5 Checks owed, limits, credits
+
+- Places to attack first: Lemma FREE step (d) (the order of the list) and step (f) (strictness); the use of (7) of row 1921 for every s > 0 in Theorem FB; in Proposition CLOSURE the trace formula for a general weight of the class and the positivity of T_w, which I took from (TM-gen) (`library/gap-crux-fp.md` L319; an unchecked input there, used by check 1917 item 5 for the TWIN weights) and did not re-read in `gap-transfer.md`; the constants of Corollary LF.
+- Not done: no search of origin/main or the PR branches for the new statements (they rest on rows 1915 and 1921 of today; those rows searched main for the TWIN statements and found none). No Lean. No re-reading of the proofs behind the numbers 0.52021, 0.4838, 0.44, 2^2800, (6), (7), (8), (10), (13); I used the statements and the verdicts of checks 1917 and 1923. The family verdicts of 7.1 rest on RESULT texts and on row 1867, not on a new reading of each row.
+- The one computation of this row is the check of Appendix A. It is exact integer combinatorics, it is not a proof step, and it is not kept in the repository.
+- Credits. Theorem TWIN: Claude Fable row 1915, checked by gpt-6.2-astra row 1917; the statement is Theorem 5 of van Enter and Shlosman (2005) as read on file. The matching construction, the window (6), the bounds (5), (7), (8) and the single-link comparison: gpt-6.2-astra row 1921, checked by Claude Opus row 1923. Lemma FRESH and Lemma HALF: row 1915. The polymer and Gibbs inputs of row 1921 credit Sussman and Alpoge (with Claude and Codex) for `YM4_sketch_500.tex` 418-469, 1271-1347, 2773-2942. The scale chain: row 1751. Theorem TR: row 708. Theorem O: row 760; Remark OS and Lemma DIM: row 1326. The exit ball: row 1912, check 1916. No step of this row uses a published source that is not already on file.
+
+## Appendix A. The check of Lemma FREE
+
+`/tmp/arch-fable-1924/free_check.py` on the Mac mini (not in the repository). Run: `python3 -I free_check.py`, 75 s, one process. Output: "hypercube faces 24 lists (17, 17)"; "box (2, 2, 2, 2) faces 216 lists (136, 136)"; "box (3, 2, 2, 1) faces 179 lists (115, 115)"; "box (3, 3, 2, 2) faces 433 lists (265, 265)"; "random subsets 20000 min of 2 max(m+, m-) - |S| = 1"; "hypercube subsets checked 203001 min gap 1"; "ALL PASS".
+
+What it does, so that it can be rebuilt: a face is ((mu, nu), base); its four links are (base, mu), (base, nu), (base + e_mu, nu), (base + e_nu, mu). For the top list it groups the faces of S by top corner z, grows a spanning forest of each graph G_z (attach an edge with exactly one end already seen, else start a tree with an edge with no end seen), marks the link from z - e_new to z, and sorts the corners by increasing x_1 + 2 x_2 + 3 x_3 + 4 x_4. The bottom list is the mirror image. It asserts for each list that every marked link is in its face and in no earlier face of the list, that each list has at least abs(S)/2 faces, and that the longer list has at least (abs(S) + 1)/2. Test sets: the 24 faces of the unit hypercube; all faces of three boxes; 20,000 random subsets (seed 1924) of the 216 faces of the 2x2x2x2 box, with sizes uniform in 1 to 216; all subsets of the hypercube faces with at most 6 or at least 20 faces.
+- 2026-11-30T04:09Z: section 8 and Appendix A written; RESULT line next.
+
+- 2026-11-30T04:10Z: row finished; nothing committed or pushed (no push rights; the relay copies the file).
+
+RESULT: No new middle architecture and no band endpoint moved. Against all proved obstructions at once, one complete shape survives, the scale chain with sup-normed classes (K1, first lemmas (W-par-LF) and (CORE), both OPEN), with two component shapes, transport on a periodic box (K2, (VIR-band) OPEN, not on the consumer's path by itself) and a certificate on a periodic seed box (K3, stopped by size); all three are on file and none has a proof route for its first lemma. PROVED here (author only, unchecked): Lemma FREE (every finite set S of faces of Z^4 has a FRESH list of at least (|S|+1)/2 faces; exact check of 223,005 sets passed) and Theorem FB with Corollary FB-1 (the coexisting matched weights of row 1921 also reproduce the Wilson free-boundary laws on any finite list of finite boxes within any eps, so no criterion valid on the class that reads only one-face probes and free-box laws of bounded size can certify Wilson at any coupling; periodic boxes do see the second phase); Proposition CLOSURE (given (TM-gen): with fixed sup and lower bounds the strict seed is L^1-continuous in the weight, so weight-space obstructions near Wilson are complete and a further one would refute the target); Corollaries DEPTH and LF from the window (6) of row 1921 (a no-seed TWIN has depth below 505, so the density bound alone cannot work for Wilson at beta >= 253; and any weak-step class must carry a large-field clause stronger than 297 y^(-3/4)). OPEN: (PUR-io); every first lemma named; the proved kill test of K2 (Theorem TR for the TWIN family); the TWIN threshold in q.

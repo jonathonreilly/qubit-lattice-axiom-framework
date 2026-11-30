@@ -265,3 +265,104 @@ Proof. Markov with (GD1), t_p = 1 - 2/a on S. QED
   (iii). Row 712 said this of the recalled method.
 - 3D O(4) twin (row 1944): this is the original setting of Frohlich, Simon and Spencer.
 
+### 3.5 Tests that tried to kill Theorem GD (guides; no proof step uses them)
+
+- D = 2, exact (character formula of the torus: Z(y.) = sum over n >= 1 of prod_p 2 e^(-y_p) I_n(y_p)/y_p).
+  The theorem holds term by term if g_n(y) = y e^(-y) I_n(y) is non-decreasing. Run (mpmath, 40
+  digits, numeric lock taken and released, memory free 70 percent, 56 s, one process): g_n is
+  non-decreasing on the grid y = 0.05, 0.10, ..., 200 for n = 1, ..., 60; on the 4 x 4 torus 2000
+  random y. gave prod (y_p/y)^2 Z(y.)/Z(y) at most 0.070. PASS. The pass criterion was written
+  in the script before the run. Script in Appendix A.
+- D = 4, Gaussian regime, by hand. Lower the coupling to eps y on a set S. Then Z grows at most like
+  eps^(-3 r/2), r <= |S| the number of freed directions per colour, and the prefactor is
+  eps^(2 |S|). The product tends to 0. Consistent, with margin 2 against 3/2.
+- (GD2) against known values (GUIDE, recalled): y (1 - mean plaquette) is 3/4 at weak coupling in
+  D = 4, about 1 near y = 2.2, and y at strong coupling. It stays below 2. In D = 2 it is
+  y (1 - I_2(y)/I_1(y)) <= 3/2.
+- 2026-11-30T16:47Z (date -u at the append): sections 2 and 3 written.
+
+## 4. What Theorem GD gives (step 4)
+
+### 4.1 Clause (ii-int) for the Wilson head, at every coupling
+
+By (GD3), for the Wilson law at any y > 0, on every torus with even sides at least 4, for every set S
+of plaquettes and every d with y d >= 2:
+
+    P( q_p >= d for all p in S ) <= ( (y d/2)^2 e^(2 - y d) )^(|S|).
+
+This is (ii-int) of 2.2 with eps(y) = (y d/2)^2 e^(2 - y d). It needs no chessboard cells, so there
+is no power loss, and no threshold in y. The price of a plaquette mark is its Gaussian price with 2
+in the place of 3/4 (the true mean of y q_p at weak coupling). Compare (CITED): Theorem SHEET (row
+1801, check 1806) covers plaquettes near -1 for beta in [2, 8]; row 1863 has bounds at beta >= 2^29
+to 2^35; row 1862 says that the marks of (E1) at threshold q > 1.25e-7 are not paid by SHEET.
+
+Consequence for (E1) of row 1862 (PROVED arithmetic on (GD3); the use in row 1862 is ARGUED,
+because I read only its RESULT text). A plaquette mark at threshold q > tau has probability at most
+(y tau/2)^2 e^(2 - y tau), in product form over any set of plaquettes. At tau = 1.25e-7 and
+y = 2^28 this is below 6e-12 per plaquette (float guide: y tau = 33.55). The kernel-bond marks of
+row 1862 are not plaquette events and are not covered.
+
+Consequence for the entry prices of rows 1860, 1883, 1901 (ARGUED). Those rows price the plaquette
+marks of the interacting bare law through a convex chart (the constant kappa > 44 of row 1922).
+(GD3) pays plaquette marks of the interacting bare law with no chart. It does not pay marks on
+link variables in a gauge, and it says nothing about the return after the step. So it removes the
+chart only from the mark probability of the bare entry. It does not revive CURV-L.
+
+### 4.2 New proved Wilson numbers at order-one coupling (for the band ledger, section 2.2)
+
+(GD2) holds on every torus with even sides at least 4, isotropic or anisotropic in the orientation:
+
+    mean plaquette E[x_p] >= 1 - 2/beta.
+
+| beta | (GD2) | on file (S10, S11 of the ledger) |
+|---|---|---|
+| 4 | >= 1/2 | >= 1678/10001 |
+| 8 | >= 3/4 | >= 1684/10001 |
+| any beta > 16/7 | > 1/8 | ORD-S: > 1/8 for b >= 4/5 (better than (GD2) below about 2.5) |
+
+For the anisotropic law of (ORD-S) (one orientation at b, the rest at beta): the mean of a
+plaquette of the lowered orientation is at least 1 - 2/b. No band endpoint moves: these are
+supporting bounds, and they hold for U(1) with 1 - 1/beta (ARGUED, 3.4).
+
+## 5. Theorem FS: clause (ii-int) for the first scales of any chain (step 5)
+
+Setting: D = 4, the Wilson law at y on Lambda, an integer l >= 1 that divides every N_mu. For a site
+z and a plane (mu nu), C(z) is the l x l loop based at z in that plane and S(z) is the flat sheet
+of its l^2 plaquettes. For a coarse plaquette Y = (cell Y in Lambda/l, plane (mu nu)) put
+
+    c_l(Y) = l^(-4) sum over t in [0, l)^4 of q(U_(C(l Y + t))).
+
+This is the cell-averaged loop cost of row 1859 (Lemma N, `library/gap-weak-step2-fable.md`
+L117-L125; check 1866 HOLDS). Its quadratic part is the coarse plaquette action of the
+cell-averaged block (Lemma T there). It is gauge invariant and it names no kernel.
+
+**Theorem FS (PROVED from (GD1) and Lemma N; author only).** Let d > 0 and l^4 <= y d/8. For every
+set W of coarse plaquettes of scale l:
+
+    P( c_l(Y) >= d for all Y in W ) <= exp( - y d |W|/4 ).
+
+More generally, for 0 < s < 1: E[ exp( s y sum over Y in W of c_l(Y) ) ] <= exp( 2 s l^4 |W|/(1 - s) ).
+
+Proof. Lemma N: q(U_C) <= l^2 sum over p in S of q_p for an l x l loop. So
+
+    c_l(Y) <= sum_p w^Y_p q_p,   w^Y_p = l^(-2) #{ t in [0, l)^4 : p in S(l Y + t) }.
+
+A plaquette p of the plane (mu nu) lies in S(z) exactly for the l^2 sites z with the transverse
+coordinates of p and with z_mu in (p_mu - l, p_mu], z_nu in (p_nu - l, p_nu]. Each z is l Y + t for
+exactly one cell Y. So sum over cells Y of w^Y_p = 1, and Omega_p := sum over Y in W of w^Y_p <= 1.
+Also sum_p w^Y_p = l^(-2) l^4 l^2 = l^4. By (GD1) with t_p = s Omega_p <= s:
+
+    E[ exp( s y sum_(Y in W) c_l(Y) ) ] <= prod_p (1 - s Omega_p)^(-2) <= exp( 2 s sum_p Omega_p/(1 - s) ) = exp( 2 s l^4 |W|/(1 - s) ),
+
+because -log(1 - u) <= u/(1 - s) for 0 <= u <= s. Markov with s = 1/2 gives
+P <= exp( -|W| (y d/2 - 2 l^4) ) <= exp( -y d |W|/4 ) when l^4 <= y d/8. QED
+
+Reading. For a chain with block side L, the first k_1 = floor( (1/4) log_L (y d/8) ) blocked
+scales have (ii-int) for the averaged loops with rate y d/4, the tree coupling unchanged, at
+every y, with constants that name no cutoff and no torus. Example: L = 2, d = 1/100, y = 2^28
+gives l <= 24, so four dyadic scales. This is a statement about finitely many scales. The weak
+zone has about (y_F - y_a)/(0.2575) dyadic scales (row 1751, ledger section 1). So Theorem FS is
+an entry statement. It does not give (W-par-LF).
+
+- 2026-11-30T16:52Z (date -u at the append): sections 4 and 5 written.
+

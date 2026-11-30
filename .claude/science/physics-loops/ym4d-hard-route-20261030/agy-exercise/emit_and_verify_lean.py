@@ -3,7 +3,8 @@
 
 Emits a standalone Lean 4.36.0 file (`import Init` only, `decide +kernel`,
 pure `Nat`/`Bool` arithmetic, max structural recursion depth = 23 << 8192) certifying
-all six Step 8 exact arithmetic and combinatorial families in `library/gap-crux-exercise-agy.md`.
+all seven exact arithmetic and combinatorial families in Steps 3 & 8 of
+`library/gap-crux-exercise-agy.md`.
 """
 
 from __future__ import annotations
@@ -17,7 +18,7 @@ LEAN_TEXT = """import Init
 
 /-!
 Standalone natural-number and kernel-reduction certificate for
-`library/gap-crux-exercise-agy.md` (Step 8), generated and dual-verified by
+`library/gap-crux-exercise-agy.md` (Steps 3 & 8), generated and dual-verified by
 `agy-exercise/emit_and_verify_lean.py`.
 
 Compatible with Lean 4.36.0 (`lean -j1 -M 4000 agy-exercise/CruxExerciseAgy.lean`):
@@ -36,6 +37,14 @@ set_option maxHeartbeats 0
 
 /-- Strict `<` on `Nat` returning `Bool`, built solely from `Init`'s `Nat.ble`. -/
 def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
+
+/-- `max(1, n)` on `Nat`. -/
+def natMax1 (n : Nat) : Nat := if Nat.ble n 1 then 1 else n
+
+/-- `[0, 1, ..., n - 1]` built structurally with max depth `<= 21`. -/
+def rangeList : Nat → List Nat
+  | 0 => []
+  | n + 1 => rangeList n ++ [n]
 
 /-- Fixed-point scale `10^18` and cap `10^95` for conservative floored repeated squaring. -/
 def sqScale18 : Nat := 1000000000000000000
@@ -57,7 +66,21 @@ def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
   loop k ((sNum * sqScale18) / sDen)
 
 -- ============================================================================
--- Part 1: Theorem 8.1(A)-(B) — Truncation-Free (EB-cub) & Direct (PUR-io) to 0.44
+-- Part 0: Proposition 3.2 — Exact 2-Link Antipodal Saddle Gap & S^3 Cap Bound
+-- ============================================================================
+
+def prop32SaddleGapOK : Bool :=
+  let grid := rangeList 21
+  let gapAtHalfBeta := Nat.beq (2 * 4 * 2 * 2 - 2 * 2) 28
+  let gapAtEqualBeta := Nat.beq (2 * 4 * 2 * 4 - 4 * 4) 48
+  let strictBelowTwoMin := natLt 48 (2 * 4 * 2 * 4)
+  let gridDominanceOK :=
+    grid.all (fun k => Nat.ble (1600 + 160 * k) (2400 + 8 * k * k))
+  let piSqLtTwelveOK := natLt (22 * 22) (12 * 7 * 7)
+  gapAtHalfBeta && gapAtEqualBeta && strictBelowTwoMin && gridDominanceOK && piSqLtTwelveOK
+
+-- ============================================================================
+-- Part 1: Theorem 8.1(A)-(B) & Prop 8.1c — Dynamic (EB-cub) & 64-Pair (PUR-io)
 -- ============================================================================
 
 structure IrxBallSpec where
@@ -76,16 +99,28 @@ structure IrxBallSpec where
   h : Nat
   kExp : Nat
 
+def checkMinPeriodGeom (h : Nat) : Bool :=
+  let n := 8 * (h + 3)
+  let k := n / 16
+  let n2 := 8 * (h + 5)
+  let k2 := n2 / 16
+  natLt (n / 4 + 2 * natMax1 (k - 1) + h) (n / 2 - 1) &&
+  Nat.ble (n2 / 4 + 2 * k2 + h + 4) (n2 / 2 - 1)
+
 /-- Checks both:
     (A) `(EB-cub)` at `q = 256` (`(q - 1)/81 = 85/27`):
         `(256 * N0)^4 * (4 * r_* / 2^400 + prefA * N0^4 / sPowLb) <= 85/27`, and
-    (B) Direct two-seam `(PUR-io)` coarse error at `u0 = N0`, `n0 = 512 * u0`:
+    (B) Direct 64-pair two-seam `(PUR-io)` coarse error at `u0 = N0`, `n0 = 512 * u0`:
         `8 * n0^3 * u0 * r_* / 2^400 + 2 * prefA * n0^3 * u0^2 / sPowLb <= 13/1000`,
     where `prefA = D * g * (6 * beta + r_*) / (nMinus * (1 - q_*))`. -/
 def checkIrxBall (b : IrxBallSpec) : Bool :=
   let n0 := 4 * (2 ^ b.kExp)
   let kTrunc := n0 / 16
-  let geomOK := Nat.beq (n0 % 2) 0 && Nat.ble (8 * (b.h + 3)) n0 && Nat.ble 400 kTrunc
+  let geomOK :=
+    Nat.beq (n0 % 2) 0 &&
+    Nat.ble (8 * (b.h + 3)) n0 &&
+    Nat.ble 400 kTrunc &&
+    natLt (n0 / 4 + 2 * natMax1 (kTrunc - 1) + b.h) (n0 / 2 - 1)
   let sPowLb := pow2kFloorRatio b.sNum b.sDen b.kExp
   let pow2Lb := 2 ^ 400
   let sixBetaPlusRNum := 6 * b.betaNum * b.rDen + b.rNum * b.betaDen
@@ -112,13 +147,20 @@ def ballStrip0440 : IrxBallSpec :=
 
 def dynamicEbCubAndPurIoOK : Bool :=
   let fixedR0ExtensiveAt112 := natLt (85 * (10 ^ 15) * 64) (27 * ((256 * 112) ^ 4))
+  let minPeriodOK :=
+    checkMinPeriodGeom 2 &&
+    checkMinPeriodGeom 11 &&
+    natLt (112 / 2 - 1) (112 / 4 + 8 + 20)
+  let prop81cQuarterExpOK := natLt (25 * 9) (16 * 16) && natLt (4 * 16) (9 * 9)
   checkIrxBall ballSingleLink021 &&
   checkIrxBall ballStrip0438 &&
   checkIrxBall ballStrip0440 &&
-  fixedR0ExtensiveAt112
+  fixedR0ExtensiveAt112 &&
+  minPeriodOK &&
+  prop81cQuarterExpOK
 
 -- ============================================================================
--- Part 2: Check 1919 Repairs (Pinned 12*beta U(1), 8-Link Star, exp(-313/1000))
+-- Part 2: Check 1919 Repairs (Pinned 12*beta U(1), Tilted 8-Link Star, exp(-313/1000))
 -- ============================================================================
 
 def check1919RepairsOK : Bool :=
@@ -131,7 +173,9 @@ def check1919RepairsOK : Bool :=
   let xFail := 9024
   let starSharpOK :=
     natLt (12 * xPass * xPass + 10 * xPass * d) (d * d) &&
-    natLt (d * d) (12 * xFail * xFail + 10 * xFail * d)
+    natLt (d * d) (12 * xFail * xFail + 10 * xFail * d) &&
+    natLt (12 * 30 + 10 * 12 * 30 + 2 * 12 * 14) (12 * 12 * 30) &&
+    natLt (12 * 12 * 20) (12 * 20 + 10 * 12 * 20 + 2 * 12 * 14)
   let a := 313
   let b := 1000
   let den7 := 5040 * (b ^ 7)
@@ -149,12 +193,14 @@ def check1919RepairsOK : Bool :=
   u1PinnedOK && starSharpOK && expLowerOK && Nat.beq (13 + 300) 313
 
 -- ============================================================================
--- Part 3: Lemma 8.2a / Theorem 8.2 — Collared Block-Dobrushin Surgery Thresholds
+-- Part 3: Lemma 8.2a, Prop 8.2b, Lemma 8.2c — Collared Surgery & Percolation
 -- ============================================================================
 
-def checkCollarCase (betaFine qNum qDen sNum sDen kSize ell0 : Nat) : Bool :=
-  let ell := 2 * kSize + ell0
-  let dAlpha := kSize + 2 * ell + 1
+def checkCollarCase (betaFine qNum qDen sNum sDen kSize diamGamma ell0 : Nat) : Bool :=
+  let ellA := 2 * kSize + ell0
+  let ellB := diamGamma + kSize + ell0
+  let ell := if Nat.ble ellB ellA then ellA else ellB
+  let dAlpha := diamGamma + 2 * ell + 1
   let fourEllMinus4 := 4 * (ell - 1)
   let mExp := (fourEllMinus4 - dAlpha) / 4
   let oneMinusQ := qDen - qNum
@@ -162,15 +208,35 @@ def checkCollarCase (betaFine qNum qDen sNum sDen kSize ell0 : Nat) : Bool :=
   let rhs := 7 * (oneMinusQ ^ 3) * (sNum ^ mExp)
   natLt 1 ell && natLt qNum qDen && natLt dAlpha fourEllMinus4 && natLt 0 mExp && Nat.ble lhs rhs
 
+def checkNearOneCollar : Bool :=
+  let ell := 8204
+  let dAlpha := 1 + 2 * ell + 1
+  let fourEllMinus4 := 4 * (ell - 1)
+  let mExp := (fourEllMinus4 - dAlpha) / 4
+  let sPowLb := pow2kFloorRatio 101 100 12
+  let lhs := 44 * 2 * (99 ^ 2) * (2 ^ 2) * 100
+  let rhs := 7 * 1 * sPowLb
+  Nat.ble (2 ^ 12) mExp && natLt 0 sPowLb && Nat.ble lhs rhs
+
 def collaredSurgeryBenchmarksOK : Bool :=
   let zeroCollarFails := natLt (7 * 1) (44 * 2 * 1 * 4 * 2)
-  checkCollarCase 2 1 2 3 2 2 36 &&
-  checkCollarCase 4 3 4 5 4 4 96 &&
-  checkCollarCase 8 4 5 6 5 8 160 &&
-  zeroCollarFails
+  let highS0PrefactorOK := natLt (81 * 16 * 20) (81 * 20 * 20)
+  let peierls2048Div6075OK :=
+    Nat.beq ((4 ^ 4) * 24 * 6075) (2048 * (9 ^ 3) * 25) &&
+    natLt (2048 * 2) 6075
+  let cellPartitionSizeOK := Nat.beq (16 * 64) (4 * (4 ^ 4))
+  checkCollarCase 2 1 2 3 2 2 1 36 &&
+  checkCollarCase 4 3 4 5 4 4 1 96 &&
+  checkCollarCase 8 4 5 6 5 8 2 160 &&
+  checkCollarCase 2 1 2 3 2 2 80 36 &&
+  checkNearOneCollar &&
+  zeroCollarFails &&
+  highS0PrefactorOK &&
+  peierls2048Div6075OK &&
+  cellPartitionSizeOK
 
 -- ============================================================================
--- Part 4: Theorem 8.3 — S^3 Riccati Identities & TWIN Spinodal Concavity
+-- Part 4: Theorem 8.3 — S^3 Riccati, KR All-beta>=1/4 Lower Bound & TWIN Spinodal
 -- ============================================================================
 
 def checkPythagoreanRiccati (sNum sDen rtNum rtDen : Nat) : Bool :=
@@ -188,9 +254,10 @@ def s3RiccatiAndTwinSpinodalOK : Bool :=
   let eDen := 35280
   let eBoundOK := Nat.beq eNumUb 95901 && natLt (19 * eNumUb) (52 * eDen)
   let universalConstOK := natLt (1 * 520) (10 * 57) && natLt (52 * 520) (57 * 483)
+  let krQuarterObstructionOK := Nat.beq (3 * 3) (2 * 2 + 5) && natLt (9 + 25) 36
   checkPythagoreanRiccati 3 2 5 2 &&
   checkPythagoreanRiccati 8 3 10 3 &&
-  eBoundOK && universalConstOK &&
+  eBoundOK && universalConstOK && krQuarterObstructionOK &&
   checkTwinSpinodalAtQ 2 &&
   checkTwinSpinodalAtQ 3 &&
   checkTwinSpinodalAtQ 4 &&
@@ -222,10 +289,6 @@ def inQuarterCover (x0 x1 x2 x3 mu : Nat) : Bool :=
   else false
 
 def boolToNat (b : Bool) : Nat := if b then 1 else 0
-
-def rangeList : Nat → List Nat
-  | 0 => []
-  | n + 1 => rangeList n ++ [n]
 
 def shiftSite (x0 x1 x2 x3 mu side : Nat) : Site4 :=
   if Nat.beq mu 0 then ⟨(x0 + 1) % side, x1, x2, x3⟩
@@ -289,6 +352,7 @@ def rotatedStarDobrushinOK : Bool :=
 -- ============================================================================
 
 structure CruxExerciseMasterCertificate : Prop where
+  field0Prop32SaddleGap : prop32SaddleGapOK = true
   field1DynamicEbCubAndPurIo : dynamicEbCubAndPurIoOK = true
   field2Check1919Repairs : check1919RepairsOK = true
   field3CollaredSurgeryBenchmarks : collaredSurgeryBenchmarksOK = true
@@ -297,6 +361,7 @@ structure CruxExerciseMasterCertificate : Prop where
   field6RotatedStarDobrushin : rotatedStarDobrushinOK = true
 
 theorem crux_exercise_master_certificate : CruxExerciseMasterCertificate where
+  field0Prop32SaddleGap := by decide +kernel
   field1DynamicEbCubAndPurIo := by decide +kernel
   field2Check1919Repairs := by decide +kernel
   field3CollaredSurgeryBenchmarks := by decide +kernel
@@ -311,7 +376,7 @@ end CruxExerciseAgy
 
 
 def dual_verify_lean_semantics() -> None:
-    """Bit-exact Python mirror of all six Lean Bool certificates in CruxExerciseAgy.lean."""
+    """Bit-exact Python mirror of all seven Lean Bool certificates in CruxExerciseAgy.lean."""
     sq_scale = 10 ** 18
     sq_cap = 10 ** 95
 
@@ -326,7 +391,23 @@ def dual_verify_lean_semantics() -> None:
             a = pow_step_floor(sq_scale, sq_cap, a)
         return a // sq_scale
 
+    # Field 0:
+    assert (2 * 4 * 2 * 2 - 2 * 2 == 28) and (2 * 4 * 2 * 4 - 4 * 4 == 48) and (48 < 64)
+    assert all(1600 + 160 * k <= 2400 + 8 * k * k for k in range(21))
+    assert 22 * 22 < 12 * 7 * 7
+
     # Field 1:
+    def check_min_period_geom(h: int) -> bool:
+        n = 8 * (h + 3)
+        k = n // 16
+        n2 = 8 * (h + 5)
+        k2 = n2 // 16
+        return (n // 4 + 2 * max(1, k - 1) + h < n // 2 - 1) and (n2 // 4 + 2 * k2 + h + 4 <= n2 // 2 - 1)
+
+    assert check_min_period_geom(2) and check_min_period_geom(11)
+    assert 112 // 2 - 1 < 112 // 4 + 8 + 20
+    assert 25 * 9 < 16 * 16 and 4 * 16 < 9 * 9
+
     def check_irx_ball(
         beta_num: int, beta_den: int, r_num: int, r_den: int,
         s_num: int, s_den: int, omq_den: int, omq_num: int,
@@ -334,7 +415,12 @@ def dual_verify_lean_semantics() -> None:
     ) -> bool:
         n0 = 4 * (2 ** k_exp)
         k_trunc = n0 // 16
-        geom_ok = (n0 % 2 == 0) and (8 * (h + 3) <= n0) and (400 <= k_trunc)
+        geom_ok = (
+            (n0 % 2 == 0)
+            and (8 * (h + 3) <= n0)
+            and (400 <= k_trunc)
+            and (n0 // 4 + 2 * max(1, k_trunc - 1) + h < n0 // 2 - 1)
+        )
         s_pow_lb = pow2k_floor_ratio(s_num, s_den, k_exp)
         pow2_lb = 2 ** 400
         six_num = 6 * beta_num * r_den + r_num * beta_den
@@ -361,6 +447,8 @@ def dual_verify_lean_semantics() -> None:
     assert (2 * 98 == 4 * (24 * 2 + 1)) and (4 * 97 == 4 * (24 * 4 + 1)) and (8 * 193 == 2 * 4 * (24 * 8 + 1))
     d = 100000
     assert 12 * 9023 * 9023 + 10 * 9023 * d < d * d < 12 * 9024 * 9024 + 10 * 9024 * d
+    assert 12 * 30 + 10 * 12 * 30 + 2 * 12 * 14 < 12 * 12 * 30
+    assert 12 * 12 * 20 < 12 * 20 + 10 * 12 * 20 + 2 * 12 * 14
     a, b = 313, 1000
     den7 = 5040 * (b ** 7)
     pos7 = 5040 * (b ** 7) + 2520 * (a ** 2) * (b ** 5) + 210 * (a ** 4) * (b ** 3) + 7 * (a ** 6) * b
@@ -368,9 +456,9 @@ def dual_verify_lean_semantics() -> None:
     assert neg7 < pos7 and 457 * den7 < 625 * (pos7 - neg7) and 13 + 300 == 313
 
     # Field 3:
-    def check_collar(bf: int, qn: int, qd: int, sn: int, sd: int, ks: int, e0: int) -> bool:
-        ell = 2 * ks + e0
-        da = ks + 2 * ell + 1
+    def check_collar(bf: int, qn: int, qd: int, sn: int, sd: int, ks: int, dg: int, e0: int) -> bool:
+        ell = max(2 * ks + e0, dg + ks + e0)
+        da = dg + 2 * ell + 1
         fe = 4 * (ell - 1)
         me = (fe - da) // 4
         omq = qd - qn
@@ -378,16 +466,26 @@ def dual_verify_lean_semantics() -> None:
         rhs = 7 * (omq ** 3) * (sn ** me)
         return (1 < ell) and (qn < qd) and (da < fe) and (0 < me) and (lhs <= rhs)
 
-    assert check_collar(2, 1, 2, 3, 2, 2, 36)
-    assert check_collar(4, 3, 4, 5, 4, 4, 96)
-    assert check_collar(8, 4, 5, 6, 5, 8, 160)
+    assert check_collar(2, 1, 2, 3, 2, 2, 1, 36)
+    assert check_collar(4, 3, 4, 5, 4, 4, 1, 96)
+    assert check_collar(8, 4, 5, 6, 5, 8, 2, 160)
+    assert check_collar(2, 1, 2, 3, 2, 2, 80, 36)
+    ell_near = 8204
+    da_near = 1 + 2 * ell_near + 1
+    me_near = (4 * (ell_near - 1) - da_near) // 4
+    sp_near = pow2k_floor_ratio(101, 100, 12)
+    assert (2 ** 12 <= me_near) and (0 < sp_near) and (44 * 2 * (99 ** 2) * 4 * 100 <= 7 * sp_near)
     assert 7 < 44 * 2 * 1 * 4 * 2
+    assert 81 * 16 * 20 < 81 * 20 * 20
+    assert (4 ** 4) * 24 * 6075 == 2048 * (9 ** 3) * 25 and 2048 * 2 < 6075
+    assert 16 * 64 == 4 * (4 ** 4)
 
     # Field 4:
     for sn, sd, rn, rd in [(3, 2, 5, 2), (8, 3, 10, 3)]:
         assert (sn ** 2 + 4 * (sd ** 2)) * (rd ** 2) == (rn ** 2) * (sd ** 2) and 2 * rd < rn
     e_num = 35280 + 35280 + 17640 + 5880 + 1470 + 294 + 49 + 7 + 1
     assert e_num == 95901 and 19 * e_num < 52 * 35280 and 520 < 570 and 52 * 520 < 57 * 483
+    assert 3 * 3 == 2 * 2 + 5 and 9 + 25 < 36
     for q in (2, 3, 4, 10):
         assert 57 * 2 * (2 * q + 1) * ((2 * q + 1) ** (q - 1)) < 520 * (2 * q - 1) * ((2 * q - 1) ** (q - 1))
 

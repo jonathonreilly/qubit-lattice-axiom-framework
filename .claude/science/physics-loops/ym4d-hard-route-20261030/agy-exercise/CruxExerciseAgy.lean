@@ -2,7 +2,7 @@ import Init
 
 /-!
 Standalone natural-number and kernel-reduction certificate for
-`library/gap-crux-exercise-agy.md` (Step 8), generated and dual-verified by
+`library/gap-crux-exercise-agy.md` (Steps 3 & 8), generated and dual-verified by
 `agy-exercise/emit_and_verify_lean.py`.
 
 Compatible with Lean 4.36.0 (`lean -j1 -M 4000 agy-exercise/CruxExerciseAgy.lean`):
@@ -21,6 +21,14 @@ set_option maxHeartbeats 0
 
 /-- Strict `<` on `Nat` returning `Bool`, built solely from `Init`'s `Nat.ble`. -/
 def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
+
+/-- `max(1, n)` on `Nat`. -/
+def natMax1 (n : Nat) : Nat := if Nat.ble n 1 then 1 else n
+
+/-- `[0, 1, ..., n - 1]` built structurally with max depth `<= 21`. -/
+def rangeList : Nat → List Nat
+  | 0 => []
+  | n + 1 => rangeList n ++ [n]
 
 /-- Fixed-point scale `10^18` and cap `10^95` for conservative floored repeated squaring. -/
 def sqScale18 : Nat := 1000000000000000000
@@ -42,7 +50,21 @@ def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
   loop k ((sNum * sqScale18) / sDen)
 
 -- ============================================================================
--- Part 1: Theorem 8.1(A)-(B) — Truncation-Free (EB-cub) & Direct (PUR-io) to 0.44
+-- Part 0: Proposition 3.2 — Exact 2-Link Antipodal Saddle Gap & S^3 Cap Bound
+-- ============================================================================
+
+def prop32SaddleGapOK : Bool :=
+  let grid := rangeList 21
+  let gapAtHalfBeta := Nat.beq (2 * 4 * 2 * 2 - 2 * 2) 28
+  let gapAtEqualBeta := Nat.beq (2 * 4 * 2 * 4 - 4 * 4) 48
+  let strictBelowTwoMin := natLt 48 (2 * 4 * 2 * 4)
+  let gridDominanceOK :=
+    grid.all (fun k => Nat.ble (1600 + 160 * k) (2400 + 8 * k * k))
+  let piSqLtTwelveOK := natLt (22 * 22) (12 * 7 * 7)
+  gapAtHalfBeta && gapAtEqualBeta && strictBelowTwoMin && gridDominanceOK && piSqLtTwelveOK
+
+-- ============================================================================
+-- Part 1: Theorem 8.1(A)-(B) & Prop 8.1c — Dynamic (EB-cub) & 64-Pair (PUR-io)
 -- ============================================================================
 
 structure IrxBallSpec where
@@ -61,16 +83,28 @@ structure IrxBallSpec where
   h : Nat
   kExp : Nat
 
+def checkMinPeriodGeom (h : Nat) : Bool :=
+  let n := 8 * (h + 3)
+  let k := n / 16
+  let n2 := 8 * (h + 5)
+  let k2 := n2 / 16
+  natLt (n / 4 + 2 * natMax1 (k - 1) + h) (n / 2 - 1) &&
+  Nat.ble (n2 / 4 + 2 * k2 + h + 4) (n2 / 2 - 1)
+
 /-- Checks both:
     (A) `(EB-cub)` at `q = 256` (`(q - 1)/81 = 85/27`):
         `(256 * N0)^4 * (4 * r_* / 2^400 + prefA * N0^4 / sPowLb) <= 85/27`, and
-    (B) Direct two-seam `(PUR-io)` coarse error at `u0 = N0`, `n0 = 512 * u0`:
+    (B) Direct 64-pair two-seam `(PUR-io)` coarse error at `u0 = N0`, `n0 = 512 * u0`:
         `8 * n0^3 * u0 * r_* / 2^400 + 2 * prefA * n0^3 * u0^2 / sPowLb <= 13/1000`,
     where `prefA = D * g * (6 * beta + r_*) / (nMinus * (1 - q_*))`. -/
 def checkIrxBall (b : IrxBallSpec) : Bool :=
   let n0 := 4 * (2 ^ b.kExp)
   let kTrunc := n0 / 16
-  let geomOK := Nat.beq (n0 % 2) 0 && Nat.ble (8 * (b.h + 3)) n0 && Nat.ble 400 kTrunc
+  let geomOK :=
+    Nat.beq (n0 % 2) 0 &&
+    Nat.ble (8 * (b.h + 3)) n0 &&
+    Nat.ble 400 kTrunc &&
+    natLt (n0 / 4 + 2 * natMax1 (kTrunc - 1) + b.h) (n0 / 2 - 1)
   let sPowLb := pow2kFloorRatio b.sNum b.sDen b.kExp
   let pow2Lb := 2 ^ 400
   let sixBetaPlusRNum := 6 * b.betaNum * b.rDen + b.rNum * b.betaDen
@@ -97,13 +131,20 @@ def ballStrip0440 : IrxBallSpec :=
 
 def dynamicEbCubAndPurIoOK : Bool :=
   let fixedR0ExtensiveAt112 := natLt (85 * (10 ^ 15) * 64) (27 * ((256 * 112) ^ 4))
+  let minPeriodOK :=
+    checkMinPeriodGeom 2 &&
+    checkMinPeriodGeom 11 &&
+    natLt (112 / 2 - 1) (112 / 4 + 8 + 20)
+  let prop81cQuarterExpOK := natLt (25 * 9) (16 * 16) && natLt (4 * 16) (9 * 9)
   checkIrxBall ballSingleLink021 &&
   checkIrxBall ballStrip0438 &&
   checkIrxBall ballStrip0440 &&
-  fixedR0ExtensiveAt112
+  fixedR0ExtensiveAt112 &&
+  minPeriodOK &&
+  prop81cQuarterExpOK
 
 -- ============================================================================
--- Part 2: Check 1919 Repairs (Pinned 12*beta U(1), 8-Link Star, exp(-313/1000))
+-- Part 2: Check 1919 Repairs (Pinned 12*beta U(1), Tilted 8-Link Star, exp(-313/1000))
 -- ============================================================================
 
 def check1919RepairsOK : Bool :=
@@ -116,7 +157,9 @@ def check1919RepairsOK : Bool :=
   let xFail := 9024
   let starSharpOK :=
     natLt (12 * xPass * xPass + 10 * xPass * d) (d * d) &&
-    natLt (d * d) (12 * xFail * xFail + 10 * xFail * d)
+    natLt (d * d) (12 * xFail * xFail + 10 * xFail * d) &&
+    natLt (12 * 30 + 10 * 12 * 30 + 2 * 12 * 14) (12 * 12 * 30) &&
+    natLt (12 * 12 * 20) (12 * 20 + 10 * 12 * 20 + 2 * 12 * 14)
   let a := 313
   let b := 1000
   let den7 := 5040 * (b ^ 7)
@@ -134,12 +177,14 @@ def check1919RepairsOK : Bool :=
   u1PinnedOK && starSharpOK && expLowerOK && Nat.beq (13 + 300) 313
 
 -- ============================================================================
--- Part 3: Lemma 8.2a / Theorem 8.2 — Collared Block-Dobrushin Surgery Thresholds
+-- Part 3: Lemma 8.2a, Prop 8.2b, Lemma 8.2c — Collared Surgery & Percolation
 -- ============================================================================
 
-def checkCollarCase (betaFine qNum qDen sNum sDen kSize ell0 : Nat) : Bool :=
-  let ell := 2 * kSize + ell0
-  let dAlpha := kSize + 2 * ell + 1
+def checkCollarCase (betaFine qNum qDen sNum sDen kSize diamGamma ell0 : Nat) : Bool :=
+  let ellA := 2 * kSize + ell0
+  let ellB := diamGamma + kSize + ell0
+  let ell := if Nat.ble ellB ellA then ellA else ellB
+  let dAlpha := diamGamma + 2 * ell + 1
   let fourEllMinus4 := 4 * (ell - 1)
   let mExp := (fourEllMinus4 - dAlpha) / 4
   let oneMinusQ := qDen - qNum
@@ -147,15 +192,35 @@ def checkCollarCase (betaFine qNum qDen sNum sDen kSize ell0 : Nat) : Bool :=
   let rhs := 7 * (oneMinusQ ^ 3) * (sNum ^ mExp)
   natLt 1 ell && natLt qNum qDen && natLt dAlpha fourEllMinus4 && natLt 0 mExp && Nat.ble lhs rhs
 
+def checkNearOneCollar : Bool :=
+  let ell := 8204
+  let dAlpha := 1 + 2 * ell + 1
+  let fourEllMinus4 := 4 * (ell - 1)
+  let mExp := (fourEllMinus4 - dAlpha) / 4
+  let sPowLb := pow2kFloorRatio 101 100 12
+  let lhs := 44 * 2 * (99 ^ 2) * (2 ^ 2) * 100
+  let rhs := 7 * 1 * sPowLb
+  Nat.ble (2 ^ 12) mExp && natLt 0 sPowLb && Nat.ble lhs rhs
+
 def collaredSurgeryBenchmarksOK : Bool :=
   let zeroCollarFails := natLt (7 * 1) (44 * 2 * 1 * 4 * 2)
-  checkCollarCase 2 1 2 3 2 2 36 &&
-  checkCollarCase 4 3 4 5 4 4 96 &&
-  checkCollarCase 8 4 5 6 5 8 160 &&
-  zeroCollarFails
+  let highS0PrefactorOK := natLt (81 * 16 * 20) (81 * 20 * 20)
+  let peierls2048Div6075OK :=
+    Nat.beq ((4 ^ 4) * 24 * 6075) (2048 * (9 ^ 3) * 25) &&
+    natLt (2048 * 2) 6075
+  let cellPartitionSizeOK := Nat.beq (16 * 64) (4 * (4 ^ 4))
+  checkCollarCase 2 1 2 3 2 2 1 36 &&
+  checkCollarCase 4 3 4 5 4 4 1 96 &&
+  checkCollarCase 8 4 5 6 5 8 2 160 &&
+  checkCollarCase 2 1 2 3 2 2 80 36 &&
+  checkNearOneCollar &&
+  zeroCollarFails &&
+  highS0PrefactorOK &&
+  peierls2048Div6075OK &&
+  cellPartitionSizeOK
 
 -- ============================================================================
--- Part 4: Theorem 8.3 — S^3 Riccati Identities & TWIN Spinodal Concavity
+-- Part 4: Theorem 8.3 — S^3 Riccati, KR All-beta>=1/4 Lower Bound & TWIN Spinodal
 -- ============================================================================
 
 def checkPythagoreanRiccati (sNum sDen rtNum rtDen : Nat) : Bool :=
@@ -173,9 +238,10 @@ def s3RiccatiAndTwinSpinodalOK : Bool :=
   let eDen := 35280
   let eBoundOK := Nat.beq eNumUb 95901 && natLt (19 * eNumUb) (52 * eDen)
   let universalConstOK := natLt (1 * 520) (10 * 57) && natLt (52 * 520) (57 * 483)
+  let krQuarterObstructionOK := Nat.beq (3 * 3) (2 * 2 + 5) && natLt (9 + 25) 36
   checkPythagoreanRiccati 3 2 5 2 &&
   checkPythagoreanRiccati 8 3 10 3 &&
-  eBoundOK && universalConstOK &&
+  eBoundOK && universalConstOK && krQuarterObstructionOK &&
   checkTwinSpinodalAtQ 2 &&
   checkTwinSpinodalAtQ 3 &&
   checkTwinSpinodalAtQ 4 &&
@@ -207,10 +273,6 @@ def inQuarterCover (x0 x1 x2 x3 mu : Nat) : Bool :=
   else false
 
 def boolToNat (b : Bool) : Nat := if b then 1 else 0
-
-def rangeList : Nat → List Nat
-  | 0 => []
-  | n + 1 => rangeList n ++ [n]
 
 def shiftSite (x0 x1 x2 x3 mu side : Nat) : Site4 :=
   if Nat.beq mu 0 then ⟨(x0 + 1) % side, x1, x2, x3⟩
@@ -274,6 +336,7 @@ def rotatedStarDobrushinOK : Bool :=
 -- ============================================================================
 
 structure CruxExerciseMasterCertificate : Prop where
+  field0Prop32SaddleGap : prop32SaddleGapOK = true
   field1DynamicEbCubAndPurIo : dynamicEbCubAndPurIoOK = true
   field2Check1919Repairs : check1919RepairsOK = true
   field3CollaredSurgeryBenchmarks : collaredSurgeryBenchmarksOK = true
@@ -282,6 +345,7 @@ structure CruxExerciseMasterCertificate : Prop where
   field6RotatedStarDobrushin : rotatedStarDobrushinOK = true
 
 theorem crux_exercise_master_certificate : CruxExerciseMasterCertificate where
+  field0Prop32SaddleGap := by decide +kernel
   field1DynamicEbCubAndPurIo := by decide +kernel
   field2Check1919Repairs := by decide +kernel
   field3CollaredSurgeryBenchmarks := by decide +kernel

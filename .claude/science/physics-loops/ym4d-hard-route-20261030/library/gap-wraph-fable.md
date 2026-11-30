@@ -325,3 +325,176 @@ the same lines give C_b K_b exp(-c_b D_j/648) per root, so c_* becomes min(kappa
 2 C_* exp(2 c_*) l^4 exp(-c_* l/(4M)) and L^(4i) e(l) + e(L^i l) -> 0 as before (PROVED as the same
 implication; the count (BD-B), a gap named by check 1935, is untouched by this row). Theorem W and Corollary
 W-cub of row 1934 do not depend on the threshold.
+
+## 6. Theorem H: (WRAP-H) from Proposition 8.6; and the status of (r1), (r2) (step 6)
+
+### 6.1 Theorem H — PROVED as an implication
+
+Assume: (POS) = CA-I Proposition 4.32 (proof outstanding there), which makes nu~ a probability measure on labels;
+**(PEEL)**, i.e. CA-II Proposition 8.6 for every n (proof outstanding there) through the account's proved Lemma
+Peeling; the region axioms (G0)-(G5); (PAR), (SM), (UNI); (SHARP), (COMP); (ISL), (TREE), (CUBE). Define the
+wrapping histories with (n1) of row 1934 and (n2') of 5.2, and let l = 2 L^m satisfy the two conditions of
+Corollary N1 and D_j >= 4 sigma_j/M + 324 at every level. Then for every K >= K_0, on the torus T_m,
+
+  **Z_WR(T_m) <= (exp(hbar(m)) - 1) Z_NW(T_m),   hbar(m) := -log(1 - p_wr(2 L^m)),**
+  p_wr(l) = 2 l^4 thetabar^(-ebar/Qbar - 1) exp(-l log(1/thetabar)/(8 Qbar)).
+
+hbar(m) is fixed by (L, M, p, g) through (Qbar, ebar, thetabar) before K, and L^(4i) hbar(m) -> 0 for every fixed
+i (p_wr decays exponentially in l = 2 L^m). This is (WRAP-H) of row 1934 section 4.1 in the corrected form of
+check 1935, for the split (n1), (n2').
+
+Proof. WR = WR_1 by Proposition N2 and 5.2. nu~(WR_1) <= p_wr(l) by Corollary N1. With P := nu~(WR) =
+Z_WR/(Z_WR + Z_NW) one has Z_WR/Z_NW = P/(1 - P) <= p_wr/(1 - p_wr) = exp(hbar) - 1. QED
+
+Not equivalent to its hypothesis (rule "Equivalent is not progress"): Proposition 8.6 is a one-step, local,
+conditional statement on every torus and every past; (WRAP-H) is one global probability on one torus. I see no
+way from (WRAP-H) back to Proposition 8.6, and claim none. The reduction is to a statement the account
+already names as open; this row adds no new analytic hypothesis, but it adds the geometric inputs of
+Section 2 and the parameter conditions, which need a reading check.
+
+### 6.2 What happened to tasks (1)-(3) of the brief
+
+- Task (3) (from the actual event WR to priced objects, the sum, the comparison): DONE as Sections 3-5, in
+  annealed form. The priced objects are creation sites; the price is (PEEL); the sum is the witness-tree sum
+  (Lemma PSI) and the path sum (Theorem DIAM). No comparison "in the same exterior" is made or needed: WR is
+  an event of the label alone, and (PEEL) conditions on past labels only.
+- Task (2), the majorant (r1) with a factorised exterior: NOT proved and not used. Balaban's (1.79)-(1.89)
+  (F4) is an operator-norm majorant with a supremum over the exterior function; reading 1936 stands.
+- Task (1), the field-conditioned floor (r2) "for any exterior allowed by the label": NOT proved, and by the
+  account's own indication (F3, CA-II 106254-106270) it should fail in the uniform form: an exterior field at
+  the edge of the level-k window forces, through the maximum principle for the minimiser, an interior
+  curvature of order eps_k, above the next step's creation threshold, so the conditional probability of a
+  creation given that exterior is not small. I did not turn this into a proof (ARGUED, after the account);
+  the exact threshold comparison eps_(k+1)/(C_B C_av L^2) versus eps_k is the account's.
+  The point of this row is that (r2) in that form is not needed: the annealed Proposition 8.6 suffices.
+
+### 6.3 What Proposition 8.6 itself needs (CITED; nothing proved here)
+
+The account proves a reduction for the basic kind (CA-II Proposition "Reduction of creation rarity to a local
+exponential moment", 106878-106990): under its hypotheses (i) (Balaban's bound of the block field by block
+variables) and (ii) (the averaging energy inequality, "not proved here" for the non-abelian map),
+
+  P(creations of basic kind at n cubes | h_k) <= exp(n (C_M n_box - theta_0 c'' p_0(g_(k+1))^2))
+
+if the **local exponential moment** holds: < exp(theta_0 x_k sum_i A(U_k(V_k)) restricted to the enlarged cubes) >
+<= exp(C_M n n_box) in the normalised measure of the parent term, uniformly in the past h_k (display
+8.6:eq-exponential-moment-a, "is not proved"). So the open analytic core behind (WRAP-H) is:
+ (E1) that exponential moment for an arbitrary past; (E2) hypothesis (ii); (E3) the kinds other than basic
+ (fluctuation-field restrictions, chi^(0), chi^(1), the preparatory list).
+
+One attack on (E1), stopped (GUESSED as a route, nothing proved). log < exp(theta X) > is convex in theta with
+derivative < X >_theta, so (E1) follows from a first-moment bound < x_k A restricted to R >_theta <= C #cells(R)
+in the tilted measures, theta <= theta_0: a local equipartition bound. A dilation of the gauge-fixed
+small-field variables on R gives a virial identity whose boundary term has a sign if the small-field domain
+is star-shaped in those variables. It stopped at three points: the minimiser U_k(V_k) is a non-local function
+of V_k, so the dilation of the variables in R changes the action outside R; the plaquettes across the boundary
+of R; star-shapedness for the non-abelian tests. Two cheaper routes fail: (i) bounding the tilt of the level-k
+action by a tilt of the whole bare action of the block over-tilts the fluctuation variables and costs
+exp(C L^(4k)) per cell; (ii) the chessboard estimate on the bare torus for the event "block field large in n
+blocks" needs the ratio (all blocks large)/(all configurations) per block, i.e. a pointwise upper bound of
+rho_k on all-large fields, which the account does not have (CA-I 61108-61112: only the integrated bound).
+(FINISH has rows on virial identities for the band engine, e.g. VIR_K in rows 1818 and 1867; this use, a
+local equipartition bound for (E1), I did not find on file: grep "exponential moment" below.)
+
+## 7. Summary (step 7)
+
+### 7.1 Answer
+
+(WRAP-H) is not proved outright and not refuted. It is **reduced to the account's own open Proposition 8.6**
+(CA-II, "Conditional rarity of simultaneous creations", proof outstanding), by a proof that prices large-field
+components of every age:
+
+1. **Theorem SV** (Section 3): from the annealed creation bound (PEEL) and Balaban's healing rule (conditions
+   (i), (ii) of CMP 122a), any m cells of one level at mutual distance > 2r are simultaneously large-field with
+   probability <= (2 etahat)^m. Old creations are included; the account's "Survival bound for long-lived
+   creations" (proof outstanding, CA-II 106818) is not used and no truncation occurs.
+2. **Theorem DIAM, Corollary N1** (Section 4): a large-field component of diameter >= D at level t has
+   probability <= (s_t/Q)^4 theta^(D/(2Q) - 1); summed over the levels, the (n1) part of the wrapping histories
+   has probability <= p_wr(l), exponentially small in l, uniformly in K.
+3. **Proposition N2** (Section 5): with the threshold D_j/324 in place of D_j/2, condition (n2) holds for every
+   label deterministically (a wrapping support has tree length >= D_j/324 because the islands are small). The
+   term part of row 1934 keeps its form with c_* = min(kappa/2, c_b/648).
+4. **Theorem H** (Section 6): Z_WR(T_m) <= (exp(hbar(m)) - 1) Z_NW(T_m) for every K >= K_0, hbar fixed before K,
+   L^(4i) hbar(m) -> 0.
+5. (r1) and the field-conditioned (r2) are not proved and not needed; (r2) in uniform form is expected to
+   fail by the account's own mechanism (6.2). The open analytic core is the local exponential moment (6.3).
+
+### 7.2 Labels
+
+| Statement | Label |
+|---|---|
+| Lemma W, Lemma PSI, Theorem SV | PROVED (hand) from (PEEL), (G0)-(G5), (PAR), (SM); author only |
+| Theorem DIAM, Corollary N1 | PROVED (hand) from Theorem SV, (SHARP), (COMP), (UNI) |
+| Proposition N2; new constant c_* in Theorem WT | PROVED (hand) from CA-I Definition 1.5 (tree length), (TREE), (CUBE), (ISL) |
+| Theorem H | PROVED as an implication from all of the above and (POS) |
+| (PEEL) = CA-II Theorem Young labels (b) | CITED; rests on CA-II Proposition 8.6, proof outstanding in the account |
+| (POS) = CA-I Proposition 4.32 | CITED; proof outstanding in the account |
+| (G0)-(G5) | CITED from CMP 122a (conditions (i), (ii); chi^(0)) and CMP 122b section 1 via CA-II region rule (a); OCR text; the location clause of (G4) and "a healed component leaves LF" are ARGUED |
+| (PAR), (SM), (UNI) | ARGUED (one-sided conditions on the coupling; slow variation of R); not verified with Balaban's constants |
+| (SHARP), (COMP), (ISL), (TREE), (CUBE) | named inputs; (TREE), (CUBE) CITED from CA-I 945-984, 63394-63400; (SHARP), (COMP), (ISL) ARGUED |
+| field-conditioned (r2) fails uniformly | ARGUED, after CA-II 106254-106270 ("an indication") |
+| (r1) | open, not needed |
+| local exponential moment (E1), (E2), (E3) | OPEN; virial route GUESSED |
+
+### 7.3 What breaks if an input is wrong (ranked)
+
+1. Proposition 8.6 false for adjacent cubes or for a non-basic kind: Theorem SV loses (PEEL) and everything
+   after it. This is the one analytic input.
+2. (G4): if a component that satisfies (i), (ii) and has no new creation can stay in the large-field region
+   (for example as a second-class region that later merges with new creations without a site being recorded),
+   Lemma W needs a further leaf type. I did not read how a second-class region re-enters the region at later
+   levels (cmp122b.txt 1196-1200 only).
+3. (ISL) at later levels: if a live second-class region can grow in later units, Proposition N2 needs
+   its true diameter bound in place of sigma_j.
+4. (UNI): if Q(j) grows faster than L^(u/2) in the depth u (it is M R L^(O(R)) with R = R(g_j)), the sum over
+   levels in Corollary N1 must be redone; any bound Q(j) <= Qbar L^(c u) with c < 1 serves.
+5. The constant 1/81 in theta_t makes (SM)-type smallness very strong (etahat < 80^(-81)/13122). It is a
+   condition on g only; whether the calibrated first-passage coupling of the consumer satisfies it is the
+   (ADM) question of check 1932, untouched here.
+
+### 7.4 Not done
+
+- No Lean file: the proofs are combinatorial and by hand; `ym4d-wraph/` was not created. No numeric job was run
+  (none needed; the numeric lock was not taken).
+- I did not read: CA-II Theorem 8.7 and its lemmas; the proofs of Lemma Peeling's inputs (mass conservation);
+  CMP 122a beyond lines 96-132, 292-304, 1456-1480; CMP 122b beyond 1186-1216 and 1380-1700; the definition
+  of Y^sharp; Balaban's relative length (1.67) itself (used through CA-I's description).
+- (PAR), (SM), (UNI) are not verified for Balaban's R(g), p_0(g).
+- Nothing here was checked by another model.
+
+### 7.5 For the lead (ARGUED)
+
+1. Check row for Sections 2-5: first the axioms (G3), (G4) against CMP 122a section 1 (PDF, not OCR), then
+   Lemma W's case analysis.
+2. Ladder TERM-cub: "open: WRAP-H" can become "open: CA-II Proposition 8.6 (all n, all kinds) + region-rule
+   reading + (POS)"; (n2) is replaced by (n2').
+3. Next lemma, if the owner wants the last link closed rather than cited: the local exponential moment
+   (8.6:eq-exponential-moment-a) for an arbitrary past, together with hypothesis (ii) of the account's
+   reduction and the non-basic kinds.
+4. Theorem SV also gives the account's one-point live-cell bound for all ages from Proposition 8.6 alone
+   (no removal domination, no translation covariance); that may serve rows that cite CA-II Theorem 8.7.
+
+### 7.6 Rule 0a grep (run from the lane folder before calling anything new)
+
+`grep -c -i` in `library/open-core.md` and `FINISH.md`: "creation rarity|rarity of simultaneous": 0 and 2 (rows
+1936, 1938: the reading and this brief); "Proposition 8.6": 0 and 4 (same rows); "peeling": 0 and 4, "blob": 0
+and 3 (rows 686, 687, 1458, 1936, 1938: readings and one check, none with a bound for old creations);
+"survival bound|long-lived": 0 and 0; "witness tree|multi-point live|live cell": 0 and 0; "exponential moment":
+0 and 2 (rows 1405, 1406: a moment under the restricted A law, a different object). `library/td2.md` and
+`library/tp1.md` mention creation rarity as an input that is not sufficient alone ("persistence rather than
+creation rarity alone", tp1.md 583); Theorem SV is the persistence statement derived from it, for the region
+rules as read here. I did not search the PR branches (check 1935 did, for (WRAP-H) and wrapping polymer
+bounds, with no hit).
+
+### 7.7 Credits
+
+Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text: the complete account (CA-II
+Definition of creations and blobs, Proposition 8.6 and its routes R1-R3, Lemma Peeling, Lemma Blob chains,
+Theorem Young labels, the survival route (s1)-(s5), the reduction to the exponential moment, the indication
+against field conditioning; CA-I Definition 1.5 tree length, Theorem 4.20). Tadeusz Balaban, CMP 122 (1989)
+175-202 and 355-392: the R operation, conditions (i), (ii), the operation S, (1.79)-(1.89). Row 1934 (Claude
+Fable 5.2): the split and (WRAP-H); check 1935 (Codex gpt-6.2-astra): the quarter-side reading of (n1), the
+correction of (n2), the requirement of an implication from the actual event; reading 1936 (Codex): the pointer
+to Proposition 8.6.
+
+RESULT: (WRAP-H) REDUCED, not closed. PROVED by hand as implications (author only, unchecked): Theorem SV (any m separated cells of one level are large-field with probability <= (2 etahat)^m, creations of every age included, from the annealed creation bound and Balaban's healing conditions (i), (ii)); Theorem DIAM and Corollary N1 (the (n1) wrapping histories have probability <= p_wr(l) = O(l^4 exp(-c l)), uniform in K); Proposition N2 (with threshold D_j/324 the boundary-term condition (n2) holds for every label, so no estimate is needed there); Theorem H: Z_WR(T_m) <= (exp(hbar(m)) - 1) Z_NW(T_m) with L^(4i) hbar(m) -> 0. OPEN: the single analytic input, CA-II Proposition 8.6 (proof outstanding in the account; its core is the local exponential moment 8.6:eq-exponential-moment-a for an arbitrary past, plus the non-basic kinds); the reading of Balaban's region rules behind axioms (G0)-(G5) and the parameter conditions (PAR), (SM), (UNI); inherited (POS) = CA-I Proposition 4.32. (r1) and the field-conditioned (r2) are not proved and not needed; (r2) is expected to fail uniformly. No Lean, no numerics.

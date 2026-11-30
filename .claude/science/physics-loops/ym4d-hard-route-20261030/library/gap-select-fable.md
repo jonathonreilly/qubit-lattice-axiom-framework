@@ -80,9 +80,12 @@ Keyword counts (files in `library/`, lines in `FINISH.md`), run from the target 
 ## 2. The three twins: exact statements and their scope
 
 Notation as in row 1944: F = log Z, p(n) = F/n^d on the periodic cube of side n, d_q(N) = N^d [p(N) - p(qN)].
-Entry (CUB-SEED): d_q(n_0 L^K; beta_K) <= (q-1)/81 for infinitely many K (q >= 256, n_0 even);
-`ym4d-term/GapChain/CubicSeed.lean` L170, read. It makes the whole thermal sum small, flux sectors included
-(`neutralTail_of_wilsonThermal`, L106). Entry (PUR-io) reads the neutral sector only (crux card, section 1).
+The Lean quantity is Phi_q(N) := q^4 F(N) - F(qN) = q^4 d_q(N) in d = 4 (`cubicDefect`,
+`ym4d-term/GapChain/CubicSeed.lean` L144, read). Entry (CUB-SEED): Phi_q(n_0 L^K; beta_K) <= (q-1)/81 for
+infinitely many K (q >= 256, n_0 even; L170). It bounds the whole thermal sum, flux sectors included:
+(q-1) log(1 + thermal sum of the cube of side qn at time n) <= Phi_q(n) (`thermal_le_phiQ`,
+`CubicDefect.lean` L57), and `neutralTail_of_wilsonThermal` (L106) then passes to the neutral sector.
+Entry (PUR-io) reads the neutral sector only (crux card, section 1).
 
 | Twin | What is proved | Scope | What it does not show |
 |---|---|---|---|
@@ -220,3 +223,234 @@ trivial there); U(1)^d x Z_2 for Wilson U(1). Property (FIN), "this quotient is 
 Wilson and fails for T2 and T3. Every one-parameter group of link-wise symmetries of SU(2) Wilson consists of
 gauge transformations (a continuous path in a group whose quotient by the gauge group is finite stays in
 one coset; here continuity is in the parameter, for each fixed configuration).
+
+## 4. Class T (symmetry twists) is void for the target (PROVED from Theorem LS; one classification CITED)
+
+The proved precedent. The only models of this type with a proof of the gap at every coupling are the
+two-dimensional O(3) and O(4) models (OpenAI preprints of September and October 2026, CITED as read by rows
+1007 and 1009; not re-read here). Those models have the same three kinds of twin: a narrow-well weight with a
+first-order transition, the same model one dimension up (Theorem SPIN in d = 3), and the abelian model (the
+two-dimensional plane rotator at low temperature; recalled, not load-bearing). So their proofs contain a
+selective property of the kind this row asks for. By the readings of rows 1007 and 1009 it is a bound on the
+response of the model to a twist by a one-parameter group of its symmetry group O(n), in which the
+commutator of two rotations enters at fourth order.
+
+**Definition (class T).** A property is in class T if it is a statement about the function
+Phi -> Z^Phi, where Phi runs over a connected set of commuting d-tuples of link-wise (site-wise) symmetries
+that contains the identity and one more point, and Z^Phi is the partition function of the model on the
+covering lattice with fields periodic up to Phi_i in direction i. Examples: a stiffness, a helicity modulus,
+a bound "twist cost <= C / log N", a pinned-cell stiffness class.
+
+**Proposition TWIST-VOID.** For SU(2) Wilson in any dimension, Phi -> Z^Phi is constant on every connected
+set of twists. So every property in class T is void for the target: it reads nothing.
+
+Proof. On Z^d, call a link-wise map a symmetry if it preserves every x_p. Step 1 of Theorem LS (i) applies
+to one plaquette (the staple of e in p takes every value in S^3, and there is no constant term), and then
+steps 3 to 6 give phi_l(u) = z_l g_x u conj(g_(x+mu)) with z closed; on Z^d a closed sign field
+is s_x s_(x+mu), and it is absorbed in g. So every link-wise symmetry of the lattice Z^d is a gauge
+transformation. A field that is periodic up to gauge transformations Omega_i is a field on the torus with a
+twist in the sense of 't Hooft, and the partition function depends on (Omega_i) only through the class
+z in H^2(torus; Z_2) (CITED: 't Hooft 1979; on file in the form of Lemma K4, row 1133, check 1138). So
+Phi -> Z^Phi factors through a finite set of at most 2^(d(d-1)/2) classes (64 in d = 4). The class is
+fixed by the signs in the cocycle relation of the Omega_i, so it is constant along a continuous family.
+QED
+
+For the two massless twins class T is not empty: the O(4) model has the twists by commuting tuples in O(4),
+and Wilson U(1) has the twists by angles in (R/2 pi Z)^(d(d-1)/2) (Theorem LS (ii), (iii)).
+
+Consequences.
+1. "No 4D SU(2) gauge analogue is known for the bracket-term steps" (rows 1007, 1009) becomes: none exists
+   among responses to symmetry twists built from link-wise maps. A search for a gauge form of the O(n) twist
+   inequalities inside class T should stop. The words "stiffness" and "twist cost" have no continuous
+   meaning for the target.
+2. What is left outside class T (all on file, none closed): (a) the finitely many centre-twisted sums, where
+   every soft tool reads the centre only (row 1533, section 1 table); (b) responses to deformations that are
+   not symmetries: the coupling (identity (9) of row 1941; (VIR-band)), a boundary field (the Schrodinger
+   functional, recalled in row 1009; uniform STEP-1, rows 1818-1884), anisotropy (row 1663); (c) maps that
+   are not link-wise (field-dependent transports, rows 1171-1177 and the (TR-F) rows near 870-880).
+3. A link-wise map is either a symmetry (then it is a gauge transformation or a centre twist, Theorem LS)
+   or it is not. For the second kind the only bound on file is Proposition J of row 1179 (fixed left and
+   right multipliers give an area law). I have no general statement for it (ARGUED: by step 5 of Theorem
+   LS a multiplier map that is not a symmetry has a corner factor that is not central, and Proposition J
+   prices such a corner by a fixed factor per plaquette, not by a gradient).
+
+## 5. Theorem ANISO: the kernel and a finite symmetry group together do not give the seed (PROVED given the infrared bound, CITED)
+
+Theorem LS suggests the conjunction (KER) "the action is affine in each variable, so every one-variable
+conditional law is von Mises-Fisher on S^3" and (FIN). Wilson SU(2) has both, T1 lacks (KER), T2 and T3 lack
+(FIN). This section shows that the conjunction cannot serve.
+
+Model. Lambda_n = (Z/n)^3, n >= 3, spins sigma_x in S^3, D = diag(a_1, a_2, a_3, a_4) with
+a_1 > a_2 > a_3 > a_4 > 0, weight exp(beta sum over bonds of sigma_x . D sigma_y), product of uniform
+measures. F, p, d_q as in section 2 (d = 3).
+
+**Theorem ANISO.**
+(a) (KER; PROVED.) Given the other spins, sigma_x has density proportional to exp(beta sigma_x . D S_x),
+S_x = the sum of the six neighbours. With R = |D S_x| in [0, 6 a_1]: E[sigma_x . D S_x | others] = h_beta(R),
+the function of row 1941; identity (9S) of row 1944 holds with this R on the range (0, 6 a_1), and so does
+the slope bound (8).
+(b) (FIN; PROVED.) The site-wise maps that preserve the action are sigma_x -> B sigma_x with one
+B = diag(+-1, +-1, +-1, +-1). The group is Z_2^4.
+(c) (PROVED given the infrared bound of Frohlich, Simon and Spencer in its form for a general single-site
+measure, CITED and not rebuilt.) For beta a_4 >= 13, every N >= 3 and every q >= 2:
+d_q(N; beta) >= (1/8) log(466/441).
+
+Proof. (a) The terms that contain sigma_x are beta sigma_x . D S_x (D is symmetric). Then row 1944,
+section 2, step 1 and Theorem SPIN (i), (ii).
+(b) Step 1 of Theorem LS with the fields D S_x (they span R^4): phi_x = B_x in O(4). Step 2 with site signs:
+B_x^T D B_y = D on every bond, so B_y = D^(-1) B_x D. B_y is orthogonal, so B_x^T D^(-2) B_x = D^(-2): B_x
+commutes with D^(-2), which has four different eigenvalues. So B_x is diagonal with entries +-1, and then
+B_y = B_x.
+(c) The proof of Theorem SPIN (iv) (row 1944, 4.2, steps 1 to 6), with these changes only.
+Step 1: the kernel exp(beta s . D s') is positive definite, because s . D s' = sum of a_a s^a s'^a with
+a_a > 0 is. Steps 2, 3: unchanged (they use the positive transfer operator and the symmetry in the axes).
+Step 4: the four maps sigma -> diag(.., -1, ..) sigma, applied at all sites, are unitary and commute with T.
+If the top eigenvalue is simple, Omega is an eigenvector of each, so <Omega, sigma^a_x Omega> = 0 for every
+a. The rest of step 4 uses only sum over a of (sigma^a)^2 = 1 and holds for G(x) = E[sigma_0 . sigma_x].
+Step 5: sum over bonds of s_x . D s_y = -(1/2) sum over bonds of (s_x - s_y) . D (s_x - s_y) + 3 sum over
+sites of s_x . D s_x. In the variables phi = (beta D)^(1/2) sigma this is a nearest-neighbour gradient
+interaction with a single-site measure. The infrared bound gives, for each component a and p != 0,
+beta a_a G^_aa(p) <= 1 / (2 E(p)). Sum over a with a_a >= a_4: G^(p) <= 4 / (2 beta a_4 E(p)). So (4.6) of
+row 1944 holds with beta a_4 in place of beta. Step 6: unchanged. QED
+
+**Corollary (class no-go).** No property that follows from: variables on S^3, an action affine in each
+variable (the von Mises-Fisher kernel, identity (9), slope bound (8)), a finite symmetry group, reflection
+positivity, the symmetries of the cube and a strong-coupling estimate, can imply a seed. The anisotropic
+model has all of them and has no seed at any size for beta a_4 >= 13. So the selective fact has to read the
+local symmetry (the gauge structure), not only the absence of a continuous global symmetry.
+
+Remark (ARGUED, not used). For a_1 > a_2 the model is expected to order along the first axis like an Ising
+model: two pure phases, a gap in each. The theorem does not need to know the mechanism. Search: grep for
+"anisotropic O(4)", "easy axis", "easy-axis", "Ising-like anisotrop", "anisotropic Heisenberg", "discrete
+symmetry breaking" in `library/` and FINISH.md gave two files, neither with this statement
+(`gap-sgstep-opus.md` L197 names an Ising-like anisotropy as an ARGUED example of volume growth;
+`gap-frameless-2d-astra.md` L5 is a search-scope note).
+
+## 6. Proposition R: on the cubic entry there is one more twin, the frozen phase (PROVED given the Z_2 transfer setting)
+
+The Wilson action Re(u_1 u_2 conj(u_3) conj(u_4)) makes sense on the unit sphere of each of R, C and H:
+gauge groups Z_2, U(1), SU(2). By the proof of Theorem LS the link-wise symmetries modulo gauge are Z_2^d,
+U(1)^d x Z_2, Z_2^d. So Z_2 gauge theory has (KER) on S^0, (FIN) and the gauge structure.
+
+**Proposition R.** Four-dimensional Z_2 gauge theory with weight exp(beta sum over p of sigma_p), beta >= 4.
+For every N >= 3 the thermal sum of the layer (2N)^3 at time N satisfies 1 + s_N >= 8 (1 - eps) with
+eps <= 1/50, and d_q(N; beta) >= (1/16) log(784/100) > 1/8 for every q >= 2. So
+Phi_q(N) = q^4 d_q(N) > q^4/8 > (q-1)/81: the inequality of (CUB-SEED) fails at every size N >= 3 and every
+q >= 2. (The neutral sector is not treated here. Row 813's text records Proposition Z2 there: the neutral
+seeds hold at large beta. So this is a twin of the cubic entry only.)
+
+Proof. Setting (the Z_2 form of the transfer operator of `lean/gapchain/GapChain/Transfer.lean`; standard,
+not rebuilt here): T >= 0 on the functions of the spatial links of the layer, Tr T^t = Z(t; layer);
+C_1, C_2, C_3 = the sign change of all i-links that cross one plane, they commute with T, and
+Tr(C^b T^t) = Z_b, the partition function with the twist b in Z_2^3 in the planes (0, i).
+(1) Sectors. P_e = (1/8) sum over b of (-1)^(e.b) C^b are projections that commute with T, so
+lambda_0^t <= max over e of Tr(P_e T^t) <= (1/8) (Z_0 + sum over b != 0 of Z_b), since Z_b >= 0.
+(2) Defect sets. For a twist cocycle tau of class c in H^2(torus; Z_2), the set D of plaquettes with
+tau_p sigma_p = -1 is a Z_2 cocycle of class c, every cocycle of class c arises from the same number of
+link fields, and the weight is e^(beta P) e^(-2 beta |D|), P = the number of plaquettes. So
+Z_c / Z_0 = Xi_c / Xi_0, Xi_c = sum over cocycles D of class c of e^(-2 beta |D|).
+(3) Size. Call two plaquettes adjacent if they are faces of one 3-cube. The cocycle condition is a parity
+condition on the six faces of each cube, and these are mutually adjacent. So each adjacency component of a
+cocycle is a cocycle, and the classes add. A cocycle G of class != 0 has odd intersection with every
+lattice 2-torus parallel to one coordinate plane (the pairing with H_2, which the coordinate 2-tori
+generate, depends on the class of the torus only). There are at least N x N such tori and they are
+disjoint, so |G| >= N^2.
+(4) Peierls. Map a cocycle D of class != 0 to (G, D minus G), G its first component of class != 0 in a
+fixed order. The map is injective, so sum over c != 0 of Xi_c <= eps sum over all c of Xi_c, with
+eps = sum over connected G with |G| >= N^2 of e^(-2 beta |G|). A plaquette lies in 4 cubes and so has at
+most 20 neighbours; the number of connected sets of k plaquettes through one plaquette is at most 400^k
+(Lemma ANIMAL, `library/gap-middle-fable.md` L177). With P = 48 N^4 and x = 400 e^(-2 beta) <= 400 e^(-8)
+< 1/7: eps <= 48 N^4 x^(N^2) / (1 - x) <= 56 N^4 7^(-N^2), which is at most 56 x 81 / 7^9 < 1/8000 at N = 3
+and decreases in N. Then sum over c != 0 of Xi_c <= eps Xi_0 / (1 - eps).
+(5) So 1 + s_N = Z_0 / lambda_0^N >= 8 (1 - eps). By the telescoping of row 1944, 4.2, step 3 in four
+dimensions (16 F(N^4) - F((2N)^4) = 8 [..] + 4 [..] + 2 [..] + [2 F(2N,2N,2N,N) - F((2N)^4)], each bracket
+>= 0, the last one >= log(1 + s_N)): 16 d_2(N) >= log(8 (1 - eps)) >= log(7.84), and d_q >= d_2. QED
+
+Reading. (PUR-io) asks for a gap in the neutral sector. (CUB-SEED) asks in addition that the eight flux
+sectors separate, which a frozen phase violates. So on the cubic route (row 1930) the selective fact must
+also read that SU(2) is connected (no frozen phase), not only that it is non-commutative. On the purity
+route this reading is not needed. This is the statement "must read the absence of a frozen phase" of row
+1832 (Proposition Z2 there), now with a proof in the cubic coordinate.
+
+Arithmetic used in Proposition R (by hand, exact): e^2 > 7.389, so e^8 > 7.389^4 > 2980 and 400 e^(-8) < 1/7;
+48 x (7/6) = 56; 7^9 = 40353607 > 8000 x 56 x 81 = 36288000; 7.84 > 7.389 < e^2 gives log(7.84) > 2 and
+(1/16) log(7.84) > 1/8; 8 (1 - 1/50) = 7.84.
+
+## 7. What the twins leave: the kernel and the gauge symmetry together are the Wilson model
+
+### 7.1 Proposition UNIQ (PROVED)
+
+Let A = sum over plaquettes p of f_p be an action on SU(2) link fields on Lambda (all N_i >= 3, d >= 2),
+where f_p is any real function of the four links of p that is invariant under gauge transformations. Suppose
+A has (KER): for every link e and every choice of the other links, u -> A is the restriction to S^3 of an
+affine function. Then f_p = alpha_p x_p + c_p with real constants. If A is also invariant under the
+symmetries of the lattice, A = alpha (Wilson action) + const.
+
+Proof. Gauge transformations at the three other corners of p bring the links to (U_p, 1, 1, 1), and the one
+at the base corner conjugates U_p. So f_p = F_p(x_p), x_p = u . w, w = the staple of e in p. The staples
+w_1, ..., w_m (m = 2(d-1)) of the plaquettes at e are products of disjoint triples of links, so they are
+independent and each runs over S^3. Fix w_2, ..., w_m. (KER) says that F_(p_1)(u . w) - F_(p_1)(u . w') is
+affine in u for all w, w' in S^3. Write F = F_(p_1), G(t) = F(t) - F(-t), E(t) = (F(t) + F(-t))/2.
+(1) With w' = -w: G(u . w) is affine in u. On the circle u = cos(th) w + sin(th) v (v orthogonal to w):
+G(cos th) = a cos th + b sin th + c. G is odd, so th -> pi - th gives b sin th + c = 0 for all th. So
+G(t) = a t.
+(2) So E(u . w) - E(u . w') = alpha . u + gamma on S^3 for some alpha in R^4, gamma in R. The left side is
+even in u, so alpha = 0. Take w' orthogonal to w, and v orthogonal to both (R^4 has room). For
+u = s w + (1 - s^2)^(1/2) v: E(s) - E(0) = gamma for all s in [-1, 1]; s = 0 gives gamma = 0. So E is
+constant and F(t) = (a/2) t + E(0). QED
+
+Reading. Among gauge-invariant one-plaquette SU(2) actions, the von Mises-Fisher kernel holds for the
+Wilson actions (with plaquette-dependent couplings) and for no other. So:
+
+- T1 (the weight twin) and T2, ANISO (the kernel twins) have no common refinement inside one-plaquette SU(2)
+  gauge actions on Z^4 with the symmetries of the lattice: a model with the group, the dimension, the gauge
+  structure and the kernel IS the Wilson model at some coupling. Past this point "a property that the
+  twins lack" is any property of the Wilson model that uses kernel and gauge symmetry in one step. The twin
+  test cannot narrow the property further; it can only reject proofs.
+- The freedom that is left for a twin with kernel and gauge symmetry is: the couplings alpha_p (anisotropy,
+  signs, inhomogeneity), longer loops that contain each link once, and the dimension. On file: the
+  anisotropic limit with infinite spatial coupling is Lemma SLAB (row 1013), which is T2; five dimensions is
+  not proved (rows `gap-selective-5d-*`). I found no proved failing member with finite couplings.
+
+### 7.2 Lemma AUTO (PROVED; logic only)
+
+Let C be a class of models and E_M the entry for the model M. If "P(M) implies E_M" is proved for all M in C,
+and M' in C has not-E_(M'), then M' lacks P. So "each twin lacks P" is not a separate task: it is the test of
+the class C over which the implication is proved. And a property that separates the target from the twins
+says nothing about the entry by itself: (KER) and (FIN) and "gauge" separate (sections 3, 5, 6) and imply
+nothing.
+
+### 7.3 The scope of T1 and where an order-one fact is needed (ARGUED)
+
+T1 fails at one coupling. The consumer needs infinitely many cutoffs with beta_K -> infinity. So T1 does not
+test the consumer's hypothesis. It tests every argument that crosses order-one couplings uniformly: a
+transport in the bare coupling at fixed lattice size (K2; Proposition K2-TWIN, row 1927), a class of
+effective actions at order-one coupling (K1, (CORE); Corollary LF of row 1924), a band engine. A fact about
+the Wilson law at order-one BARE coupling feeds the consumer only through such a carrier (row 1942, carrier
+(2.3): only through (W-par-LF)). So "one fact about the 4D SU(2) Wilson measure at order-one coupling" is
+not, alone, an input of either entry.
+
+### 7.4 The table: classes of properties and the model that kills each
+
+| The property reads only | Killed by | Status |
+|---|---|---|
+| the one-variable kernel, the range of R, identity (9), slope (8), reflection positivity, the cube, a strong-coupling estimate | T2 (3D O(4)) | row 1944, given the infrared bound |
+| the same and a finite symmetry group | ANISO (section 5) | this row, given the infrared bound |
+| group, dimension, gauge structure, reflection positivity, one well, positive characters, small-field form | T1 at J_t | row `gap-middle-fable`, author only |
+| everything that a commutative group also has | T3 | infinite volume CITED; on the torus given (BRIDGE) |
+| kernel on S^0, finite symmetry, gauge structure (cubic entry only) | Z_2 gauge theory (section 6) | this row, given the Z_2 transfer setting |
+| responses to symmetry twists (class T) | void for the target (section 4) | this row |
+| fixed multipliers | area law | Proposition J, row 1179 |
+| kernel and gauge symmetry, one-plaquette range, lattice symmetry | nothing: it is the Wilson model (7.1) | this row |
+
+### 7.5 The form that is left (ARGUED; no new candidate)
+
+A selective fact that could imply an entry is, by the rows cited and sections 3 to 7: (i) non-local, and an
+upper bound on a long-distance quantity (row 1533); (ii) not a response to a symmetry twist (section 4);
+(iii) proved by a step that uses, together, the affine kernel (against T1), the local symmetry (against T2
+and ANISO), a commutator (against T3) and, on the cubic route, the connectedness of SU(2) (against Z_2).
+The statements on file that meet (i) to (iii) are responses to deformations that are not symmetries:
+uniform STEP-1 (the response to the box size or a boundary field; rows 1818-1884), (VIR-band) with a
+repaired TERM (rows 1888, 1930), and (W-par-LF) with (CORE) (rows 1751, 1924, 1942). Each is open at its
+first lemma. I found no fourth one, and sections 4 and 7.1 give two reasons why a search by symmetry or by
+kernel cannot produce one.

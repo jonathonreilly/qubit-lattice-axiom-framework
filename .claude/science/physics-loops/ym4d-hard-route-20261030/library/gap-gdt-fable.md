@@ -509,8 +509,9 @@ Section 9 was written after this summary and stands below it. The summary includ
 weak edge stays the existential y_F > 2^2800.**
 
 - It is proved at the first scale with explicit constants and no floor, and at scale k with a
-  rate that falls geometrically in k (Theorem BV). For time-like averaged loops in the ground
-  state the reach is one power of l longer than in row 1949 (Theorem FS-T).
+  rate that falls geometrically in k (Theorem BV). For averaged loops of every orientation, in
+  every limit state of tori, the reach is one power of l longer than in row 1949 (Theorem FS-T
+  with Theorem TG-inf).
 - It is not refuted: every cheap coarse large field costs a multiple of y or y_k in the exponent.
   As worded, with a one-loop y_k and every y >= y_a, it is expected to fail for very large y by the
   two-loop shift (section 3, remark 3; ARGUED); the wording needs a recursion for y_k.
@@ -539,7 +540,7 @@ weak edge stays the existential y_F > 2^2800.**
 | Proposition AREA-0 (6.2) | area-form sub-Gaussian bound for R x T loops when the spatial action is absent | PROVED |
 | (AREA-TG) with the spatial action | the same bound in D = 4 | OPEN candidate; second-order check not conclusive |
 | Theorem TG-inf (9.1) | Theorem TG, (TG1), (TG2), FS-T hold for every limit state of tori with all periods to infinity, with any axis as time; on tori as a lim sup | PROVED |
-| Proposition KS (9.2) | Kogut-Susskind ground state: E[exp(s y abs(W(X_T) - W(X_0))^2/(2 T Gamma))] <= (1 - s)^(-2) for every convex combination W of spatial path holonomies; Gamma >= 1/3, so the reach is T of order y | PROVED for that model, given the Lyons-Zheng decomposition (CITED) |
+| Proposition KS (9.2) | Kogut-Susskind ground state: E[exp(s y abs(W(X_T) - W(X_0))^2/(2 T Gamma))] <= (1 - s)^(-2) for every convex combination W of spatial path holonomies; Gamma >= 1/6, so the reach is T of order y | PROVED for that model, given the Lyons-Zheng decomposition (CITED) |
 | (DAV) (9.3) | the discrete-time form of Proposition KS for the Wilson law | OPEN; known for one link (C = 1/2) and without the spatial action |
 | Regimes I, II, III (6.3); the two-loop remark (3) | sharp-frame tools reach l of order y at most | ARGUED |
 
@@ -581,7 +582,8 @@ weak edge stays the existential y_F > 2^2800.**
   "temporal gauge", "infrared bound", "chessboard", "Seiler", "W(1,1)^" (hits listed in 4 and in
   4.3; the rectangle inequality is on file in rows 1155 and 1434 and is not claimed here).
 - Plan check: sections 1 to 8 follow the decision of section 2: (a) section 3, (b) sections 4 and 5,
-  (c) section 6.4.
+  (c) section 6.4. Section 9 is an added attempt on regime III; it ends in a negative result.
+- The Lyons-Zheng decomposition (9.2) and Jentzsch's theorem (4.1) are CITED from memory.
 - Credits. Gaussian domination: Frohlich, Simon and Spencer; reflection positivity for lattice
   gauge fields and the transfer operator: Osterwalder and Seiler; the convexity of Wilson loops:
   Seiler (all named from memory, not opened). Theorem GD, Theorem FS, Remark OPT, (GD-T): row 1949.
@@ -593,11 +595,11 @@ weak edge stays the existential y_F > 2^2800.**
 
 ## 9. Regime III by induction with Theorem TG* (attempt; it fails, with two by-products)
 
-- 2026-11-30T17:49Z (date -u at the append): the row is NOT finished at this line. Sections 1 to 8 stand as
-  written. While writing 6.2 I saw that Theorem TG* allows any frame that is a function of the
-  half-time slice, also a smooth (block-averaged) one, if the sources are triangular in the link
-  order. This section tests whether that gives (GD-T) for time-like coarse plaquettes at scales
-  above y by an induction over scales. The summary of section 8 will be revised at the end.
+- Opened at 2026-11-30T17:49Z (date -u at the append), after sections 1 to 8. While writing 6.2 I
+  saw that Theorem TG* allows any frame that is a function of the half-time slice, also a smooth
+  (block-averaged) one. This section tested whether that gives (GD-T) for time-like coarse
+  plaquettes at scales above y by an induction over scales. It does not (9.2, 9.3). The summary
+  of section 8 was revised afterwards.
 
 ### 9.1 Theorem TG-inf: the temporal-frame bound for every thermodynamic limit state, in every direction (PROVED; author only)
 
@@ -621,7 +623,7 @@ is the law of phi^(0) shifted by one, because rho is translation invariant. QED
 Call this law rho^tg. K_(t,l) = phi_(t,l) - phi_(t+1,l) and r_h^(t) = exp(y sum_l <h_l, K_(t,l)> - (y/2) sum_l |h_l|^2)
 for a finite family h on the layer t.
 
-(b) Let theta be the reflection t -> 1 - t. For bounded local functions X, Y of the fields phi_t,
+(b) Let theta be the reflection t -> 1 - t. For bounded continuous local functions X, Y of the fields phi_t,
 t >= 1, and a finite family h on the layer 0:
 
     | E[ theta(conj X) r_h^(0) Y ] |^2 <= E[ theta(conj X) X ] E[ theta(conj Y) Y ],   and  E[theta(conj X) X] >= 0.
@@ -650,9 +652,10 @@ Proof. By (d) and induction the expectation is <1, J_(h_0) tau J_(h_1) tau ... t
 ||1|| = 1. QED
 
 Consequences (PROVED). (TG1), (TG2) and Theorem FS-T hold for rho in the place of the ground
-state, with any of the four axes as time. So for rho from cubic tori Theorem FS-T holds for
-every orientation of the coarse plaquettes (for a set W of mixed orientations use Hoelder over
-the six orientations). For a fixed finite set W and every eps > 0 the bounds then hold on all
+state, with any of the four axes as time (the proof uses no symmetry between the axes). So
+Theorem FS-T holds for every orientation of the coarse plaquettes, with one of the two
+directions of the plane as time (for a set W of mixed orientations use Hoelder over the six
+orientations). For a fixed finite set W and every eps > 0 the bounds then hold on all
 tori of the sequence beyond some size, with eps added; the size is not explicit.
 Theorem TG* extends in the same way (contractions on the psi variables in step (b)).
 
@@ -674,15 +677,17 @@ paths through the link l, and Gamma = sum_l sigma_l^2. Then for 0 <= s < 1 and e
     E_gs[ exp( s y |W(X_T) - W(X_0)|^2/(2 T Gamma) ) ] <= (1 - s)^(-2).
 
 Proof. For c in R^4 put F = <c, W>. A unit tangent change of the link l changes each path
-holonomy through l by a unit, so |grad F|^2 <= Gamma |c|^2 everywhere. By the decomposition and the
+holonomy through l by a unit (count a path that passes l several times with its multiplicity in
+sigma_l), so |grad F|^2 <= Gamma |c|^2 everywhere. By the decomposition and the
 Schwarz inequality, E[exp(a (F(X_T) - F(X_0)))] <= (E[exp(a M_T)] E[exp(-a Mhat_T)])^(1/2) <= exp(a^2 T Gamma |c|^2/(2y)),
 because E[exp(a M - (a^2/2) bracket)] <= 1. Integrate c against a centred Gaussian. QED
 
 Reading (corrected at 2026-11-30T18:07Z; my first reading, written at 18:05Z, was wrong and is removed).
 
 - Gamma is not small for a smeared link between two fixed sites. All paths leave the first site
-  through its six spatial links, so one of them has sigma >= 1/6, and the same at the last site.
-  Hence Gamma >= 1/3 for every such W, whatever the smearing. (For the comb paths of row 1859 the
+  through its six spatial links, so the sigma of these six links add to at least 1, and the sum
+  of their squares is at least 1/6. The same holds at the last site. Hence Gamma >= 1/6 for
+  every such W, and Gamma >= 1/3 when the two sites are not neighbours, whatever the smearing. (For the comb paths of row 1859 the
   trunk gives Gamma of order l.) In gauge-invariant terms |W(X_T) - W(X_0)| is a loop with smeared
   spatial sides and two sharp time-like sides, and the sharp sides cost T/y.
 - So Proposition KS has content for T up to the order of y. With a smearing whose Gamma is of
@@ -740,8 +745,8 @@ start, less than a minute in all.
 - Pass criterion, written in the script before the run: (i) |h_(c,x) - h_(c,y)| minus the sum over
   Sigma(c, x) is at most 1e-12 for all c, x; (ii) |1 - V_P| minus sum beta |1 - U_p| is at most 1e-12
   for all P; (iii) the largest row sum is at most B_L and the largest column sum at most M_L (exact).
-- Output: all twelve lines "ok", then PASS for each run. Largest (i): 6.7e-16 (the cases with an
-  empty path, where both sides are 0). Largest (ii): -0.66 (always negative). Row maximum 28 = B_2
+- Output: all twelve lines "ok", then PASS for each run. Largest (i): 6.7e-16 (paths with steps in the
+  direction mu only: the two sides are equal and the float difference is rounding). Largest (ii): -0.66 (always negative). Row maximum 28 = B_2
   and 81 = B_3. Column maximum 13 (L = 2) and 17 (L = 3).
 - What it can show: an error in the path conventions of Lemma POLAR. What it cannot show: anything
   about Theorem BV, which is an expectation bound.
@@ -751,3 +756,6 @@ start, less than a minute in all.
 - 2026-11-30T18:08Z (date -u at the append): file reordered (Appendix A moved to the end); twins table and
   summary revised. Row finished. Nothing committed or pushed (no push rights; the relay copies the
   file). No other file of the repository was edited.
+- 2026-11-30T18:09Z (date -u at the append): final proof-read; small corrections in 8.1, 9.1, 9.2 and Appendix A.
+
+RESULT: (GD-T) is NOT PROVED at all scales and NOT REFUTED; no explicit y_a; no band endpoint moved (weak edge stays the existential y_F > 2^2800). Theorem GD of row 1949 re-read line by line: HOLDS (same model, not an independent check). PROVED here (author only, hand proofs, no Lean, no computation step): (1) Lemma POLAR (deterministic: abs(1 - V_P) <= sum beta abs(1 - U_p) for the cell-averaged polar block, row sums <= B_L = L^2 + 12L(L-1), column sums <= M_L = 1 + 24(L-1); guide check PASS) and Theorem BV: E[exp(s_k y sum_W q(V^(k)_P))] <= exp(c_k abs(W)) with s_k = 1/(2 (B_L M_L)^k), c_k = 2 (B_L/M_L)^k, every y > 0, every W; so (GD-T) holds at k = 1 with explicit constants and no floor (L = 2: s_0 = 1/1400, c_0 = 56/25), and at scale k with a rate that falls geometrically (reach of order log y scales); (2) Theorem TG / TG-inf: Gaussian domination with sources fixed in the temporal frame, E[exp(y <h, K> - (y/2) abs(h)^2)] <= 1 on any window, for the transfer-operator ground state and for every thermodynamic limit state of tori with any axis as time (on tori as a lim sup), the first common-frame (off-diagonal) bound on file; corollaries: operator bound (TG1), thin loops E[exp(s y q(1 x T)/T)] <= (1 - s)^(-2), and Theorem FS-T, P(c_l >= d on W) <= exp(-y d abs(W)/4) for l^3 <= y d/16 (row 1949 had l^4); (3) Theorem TG* (any contraction on the half-time flat variables), the lasso identity, Proposition AREA-0 (area-form bound without spatial action), Proposition KS (Kogut-Susskind twin: smeared-link chords sub-Gaussian with rate y/(T Gamma), Gamma >= 1/6, reach T of order y; Lyons-Zheng CITED). All of it reads no group and is supporting material for clause (ii) in regimes I and II only. ARGUED: three regimes; tools that read the fine Wilson law through diagonal sums or frames of sharp paths reach l of order y at most (log_L y scales), while the weak zone has about (y - y_a)/(b log L) scales; an attempted induction with slice-local smooth frames fails because a smeared link keeps sharp time-like sides; (GD-T) with a one-loop y_k and every y >= y_a is expected to fail for very large y by the two-loop shift (about 0.157 log(y/y_k)), and it is empty where 2 s_0 y_k <= c_0. OPEN: (GD-T) above the scale y, restated as (GD-T-1): a property of the law of V^(k) that returns under one block step and implies the diagonal bound (the same task as (E1)-(E3) of row 1859 and the interacting return of rows 1874, 1878); Theorem TG on one torus with explicit size (Polyakov layer); candidates (AREA-TG) and (DAV) for the Wilson law, both inside regime II.

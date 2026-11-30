@@ -58,3 +58,210 @@ Repo search for the object. `grep -c "W-par"`: FINISH.md 4 rows (1924, 1942, 194
 No row proves (W-par) or (W-par-LF) in any form, and no row refutes it. Every weak road on file stops
 at the same place: the return of the class under the interacting (non-Gaussian) parent law.
 
+## 2. What the statement says, and what it leaves free (step 2)
+
+### 2.1 The free objects
+
+(W-par-LF) fixes three things only by name: the block step T (any exact marginal), the number
+"head coupling" of an action, and the norm of "the rest". The clause (iii) depends on these choices.
+
+**Lemma ORBIT (PROVED; logic only).** Let T be any exact-marginal block step, E any set of actions
+(the entry set), y_0 a number and delta > 0. Put B(y_0 - k delta) := T^k(E) for k = 0, 1, 2, ...,
+and call y_0 - k delta the head coupling of the members of T^k(E). Then (i) holds for the entry set
+and (iii) holds with delta_1 = delta_2 = delta, for every y_a.
+Proof. T maps T^k(E) into T^(k+1)(E) by definition. QED
+
+Consequences (PROVED as statements about the lemma).
+
+1. For orbit classes the whole content of (W-par-LF) is clause (ii): bounds on the head and on the
+   rest that hold for every member of T^k(E), with constants that do not name the cutoff K or the
+   torus. This is ultraviolet stability in class form. The value y_a is the place where these
+   bounds stop being proved. So "prove (iii)" and "prove (ii) along the orbit" are one task.
+2. The two-sided decrement has content only if the head coupling is a readout Y(Phi) fixed before
+   the classes (a functional of the action). Row 1861 (check 1866) shows what happens for readouts
+   that are functions of the partition functions: the block map drops out, and the statement
+   becomes a block-free step of the Wilson family (related to uniform STEP-1). So the decrement
+   clause is either free (labels) or it is the step-scaling statement. I use the label reading
+   below. The consumer needs only that the number of steps from the entry set to y_a does not
+   depend on K (row 1751, 3.2), and that holds for labels.
+3. With labels, the TWIN test (Corollary LF) is a test of clause (ii) alone: the bounds of (ii) must
+   fail for the TWIN weights.
+
+### 2.2 Pointwise and integrated large-field clauses
+
+Clause (ii) as written is pointwise: it bounds the density of a member at each large field. The
+kill test (3) of row 1924 (Theorems WELL, CHIMNEY-WELL) says that sup statements over all coarse
+fields fail for stiff kernels, and that the exterior must be integrated. So I separate two forms.
+
+- (ii-pt): for every field with a d-large plaquette, the density ratio to the peak is at most
+  C y^(-theta) per large plaquette.
+- (ii-int): for every set S of plaquettes, the probability under the member that all plaquettes of
+  S are d-large is at most eps^(|S|), with eps = eps(y) explicit.
+
+For a one-plaquette weight, (ii-pt) is rho_d <= C y^(-theta). Corollary LF shows that (ii-pt) with
+theta <= 3/4 does not give (ii-int). The next sections prove (ii-int) for the Wilson head with
+no condition on y, by a tool that the TWIN weights do not have.
+
+## 3. Theorem GD: Gaussian domination for the Wilson plaquette field (step 3)
+
+Status on file before this row (CITED). `library/gap-crux-fp.md` L302 (row 712) names the method and
+the bound "mean plaquette at least 1 - 2/beta" as RECALLED, with the words "the gauge form is not
+proved here". `library/gap-sepinput-max.md` L210 lists it as B10, FOUND, same source.
+`library/gap-d2-inputs.md` L62 and L111 (row 1000) prove a Lemma GD for a pinned slab and a sheet of
+direction-1 links. I found no proof of the plaquette form on the torus, and no use of it as a
+large-field bound. Greps: "Gaussian domination" (25 library files, FINISH 7 lines, open-core 0),
+"1 - 2/beta" (6 library files, FINISH row 1716 only).
+
+Credit. The method is the Gaussian domination of Frohlich, Simon and Spencer (1976), with the
+Schwarz step of Dyson, Lieb and Simon (1978) and of Frohlich, Israel, Lieb and Simon (1978)
+(named from memory; not opened; every step used is proved below). Reflection positivity for
+lattice gauge fields: Osterwalder and Seiler (1978). Lemma GF is from row 1915.
+
+### 3.1 Setting and statement
+
+Lambda = product of Z/N_mu over mu = 1, ..., D, with D >= 2 and every N_mu even and at least 4.
+Links carry U_l in SU(2), a unit quaternion, that is a point of S^3 in R^4. <.,.> and |.| are the
+inner product and norm of R^4. For a, b in S^3: (1/2) tr(a b^(-1)) = <a, b> = 1 - |a - b|^2/2.
+dU is product Haar probability. P is the set of plaquettes, x_p = (1/2) tr U_p, q_p = 1 - x_p.
+For a positive function y. = (y_p) on P put
+
+    Z(y.) = integral of prod_p exp(-y_p q_p) dU.
+
+Z(y) is the case y_p = y for all p (the Wilson law at coupling y in the units of the band ledger).
+
+**Theorem GD (PROVED here; author only).** For every y > 0 and every y. with 0 < y_p <= y for all p:
+
+    prod_p (y_p/y)^2 . Z(y.)  <=  Z(y).
+
+The same holds when y is replaced by a positive function of the orientation of p only (anisotropic
+Wilson law) and y_p <= y_(orientation of p).
+
+### 3.2 Proof
+
+Write y_p = y/(1 + y s_p) with s_p in [0, infinity), and
+
+    w_s(q) = (1 + y s)^(-2) exp(-y q/(1 + y s)),     Zhat(s.) = integral of prod_p w_(s_p)(q_p) dU.
+
+So Zhat(s.) = prod_p (y_p/y)^2 Z(y.) and Zhat(0) = Z(y). The claim is Zhat(s.) <= Zhat(0).
+
+Step 1 (a Gaussian identity). Let gamma_s be the centred Gaussian law on R^4 with covariance s
+times the identity (the point mass at 0 if s = 0). For K in R^4:
+
+    integral of exp(-(y/2) |K - c|^2) gamma_s(dc) = (1 + y s)^(-2) exp(-(y/2) |K|^2/(1 + y s)).
+
+(The convolution of two centred Gaussian densities of R^4 with variances 1/y and s per coordinate
+has variance 1/y + s; the ratio of the normalisations is (1 + y s)^(-2).) If K = a - b with a, b in
+S^3 and q = 1 - <a, b>, then |K|^2 = 2 q and the right side is w_s(q).
+
+Step 2 (one reflection). Fix a direction mu and t in Z/N_mu. Put t' = t + N_mu/2,
+R_1 = {x : x_mu in {t+1, ..., t'}} and R_2 = the other sites. The reflection
+theta: x_mu -> 2t + 1 - x_mu exchanges R_1 and R_2. A link is crossing if its ends lie in different
+halves. The crossing links are the mu-links from x_mu = t to t+1 and from t' to t'+1. No two of
+them share a site, because N_mu >= 4. So they form a forest.
+
+The integrand of Zhat(s.) is gauge invariant. By Lemma GF (`library/gap-middle-fable.md` L101-L102)
+Zhat(s.) equals the same integral over the non-crossing links with every crossing link set to 1.
+In this gauge:
+
+- a plaquette with all four sites in R_i is a function of the links of R_i (links with both ends in
+  R_i). Call the set of these plaquettes P_i. theta maps P_1 onto P_2;
+- every other plaquette p is a (mu nu)-plaquette with two crossing links. Call this set X. For
+  p in X, alpha_p is its nu-link in R_1 and beta_p is its nu-link in R_2, and beta_p is the mirror
+  image of alpha_p. With the crossing links at 1: x_p = <alpha_p, beta_p>, so
+  q_p = |alpha_p - beta_p|^2/2.
+
+theta acts on configurations: it carries a configuration U' of the links of R_1 to the
+configuration theta U' of the links of R_2, with (theta U')(theta l) = U'(l) for links l transverse
+to mu and (theta U')(theta l) = U'(l)^(-1) for mu-links (theta reverses them). It preserves product
+Haar measure, and q_(theta p)(theta U') = q_p(U') for p in P_1, because (1/2) tr is invariant under
+inversion and cyclic change. Also beta_p(theta U') = alpha_p(U') for p in X.
+
+Put F_i(U_(R_i)) = prod over p in P_i of w_(s_p)(q_p). By Step 1,
+
+    Zhat(s.) = integral of [ prod over p in X of gamma_(s_p)(dc_p) ] I(c),
+    I(c) = integral of F_1(U_(R_1)) F_2(U_(R_2)) prod over p in X of exp(-(y/2) |alpha_p - beta_p - c_p|^2) dU_(R_1) dU_(R_2).
+
+Step 3 (the Schwarz step). exp(-(y/2) |v|^2) = integral of exp(i <k, v>) gamma_y(dk) for v in R^4.
+Use this for each p in X, with independent k_p. Then
+
+    I(c) = integral of [ prod_p gamma_y(dk_p) ] exp(-i sum_p <k_p, c_p>) A_1(k) conj(A_2(k)),
+    A_1(k) = integral of F_1 exp(i sum_p <k_p, alpha_p>) dU_(R_1),   A_2(k) = integral of F_2 exp(i sum_p <k_p, beta_p>) dU_(R_2)
+
+(F_2 is real). By the Cauchy-Schwarz inequality in L^2(prod gamma_y):
+
+    I(c) <= ( integral of |A_1|^2 )^(1/2) ( integral of |A_2|^2 )^(1/2).
+
+And, undoing the Gaussian integral over k,
+
+    integral of |A_1(k)|^2 prod gamma_y(dk_p)
+      = double integral of F_1(U) F_1(U') prod over p in X of exp(-(y/2) |alpha_p(U) - alpha_p(U')|^2) dU dU'.
+
+Substitute the configuration theta U' on R_2 for U'. This is the gauge-fixed integral of
+
+    prod over p in P_1 of w_(s_p)(q_p) . prod over p in P_1 of w_(s_p)(q_(theta p)) . prod over p in X of exp(-y q_p).
+
+Its integrand is gauge invariant, so by Lemma GF again it equals Zhat(S_1 s.), where
+(S_1 s)_p = s_p on P_1, (S_1 s)_(theta p) = s_p for p in P_1, and (S_1 s)_p = 0 on X. In the same
+way the second factor is Zhat(S_2 s.), built from the values of s on P_2. Neither depends on c. So
+
+    Zhat(s.)^2 <= Zhat(S_1 s.) Zhat(S_2 s.).                                              (1)
+
+Step 4 (the support argument). Zhat is continuous on [0, infinity)^P and
+Zhat(s.) <= prod_p (1 + y s_p)^(-2), because exp(-y_p q_p) <= 1. So Zhat(s.) < Zhat(0) outside the
+compact set {prod_p (1 + y s_p)^2 <= 1/Zhat(0)}, and Zhat has a maximum M >= Zhat(0) > 0. Among the
+maximisers take s* with the least number n(s*) of plaquettes with s*_p > 0. Suppose n(s*) > 0 and
+s*_p > 0 for p = (mu nu) at x. Take the reflection of Step 2 with t = x_mu. Then p is in X. By (1),
+M^2 = Zhat(s*)^2 <= Zhat(S_1 s*) Zhat(S_2 s*) <= M^2. So S_1 s* and S_2 s* are maximisers. But
+
+    n(S_1 s*) + n(S_2 s*) = 2 n(s* on P_1) + 2 n(s* on P_2) = 2 (n(s*) - n(s* on X)) < 2 n(s*).
+
+So one of them has fewer positive entries than s*. This contradicts the choice of s*. Hence
+n(s*) = 0, s* = 0 and Zhat(s.) <= Zhat(0) for every s. QED
+
+The anisotropic case: the proof uses the reference law only through its invariance under each
+reflection theta and through the equal coupling of p and theta p. A coupling that depends on the
+orientation of p has both. In Step 1 use y of the orientation of the plaquette.
+
+### 3.3 Corollaries (PROVED from Theorem GD)
+
+E is the expectation of the Wilson law at coupling y on Lambda.
+
+**(GD1) Exponential moments.** For every t. with 0 <= t_p < 1:
+E[ exp( sum_p t_p y q_p ) ] <= prod_p (1 - t_p)^(-2).
+Proof. The left side is Z(y.)/Z(y) with y_p = (1 - t_p) y. QED
+
+So the field (y q_p) is dominated, in the sense of exponential moments, by independent Gamma(2)
+variables. The product has no power loss and no cell structure. The constants do not depend on y,
+on the torus or on D.
+
+**(GD2) Mean plaquette.** y E[q_p] <= 2, that is E[x_p] >= 1 - 2/y, for every y > 0.
+Proof. (GD1) with one t_p = t: 1 + t y E[q_p] <= E[exp(t y q_p)] <= (1 - t)^(-2). Let t -> 0. QED
+
+**(GD3) Large-field bound, product form.** For every set S of plaquettes and numbers A_p >= 2:
+
+    P( y q_p >= A_p for all p in S ) <= prod over p in S of (A_p/2)^2 exp(2 - A_p).
+
+Proof. Markov with (GD1): the probability is at most prod exp(-t_p A_p) (1 - t_p)^(-2). Take
+t_p = 1 - 2/A_p. QED
+Values (floats, guide): the factor (A/2)^2 e^(2 - A) is 1.6e-3 at A = 12, 1.5e-6 at A = 20,
+1.6e-10 at A = 30.
+
+**(GD4) Sums.** For every S and a >= 2: P( sum over p in S of y q_p >= a |S| ) <= ((a/2)^2 e^(2 - a))^(|S|).
+
+Proof. Markov with (GD1), t_p = 1 - 2/a on S. QED
+
+### 3.4 What Theorem GD reads (twins; PROVED or ARGUED as marked)
+
+- It reads the Wilson weight through one property: exp(-y q) is a Gaussian function of the chord
+  a - b in R^4. PROVED: Step 3 uses nothing else of the weight.
+- TWIN: the proof fails for exp(J phi_q), q >= 2 (not a Gaussian of the chord), and the conclusion
+  fails too. ARGUED: at J_t the TWIN law has a state with plaquette mean at most 1/32 (row 1924,
+  7.3 (T1)), while its coupling of the quadratic form is above 2 x 10^282. So kill test (1) of row
+  1924 is passed in the right way: a class whose head is the Wilson weight has (ii-int) by a proof
+  that no TWIN weight can enter.
+- U(1), SU(N), every dimension D >= 2: the same proof holds with R^4 replaced by the real matrix
+  space (exponent 1 for U(1)). ARGUED (I wrote the proof for SU(2) only). So Theorem GD does not
+  read the group or the dimension. It is a supporting lemma. It is no mechanism for the sign in
+  (iii). Row 712 said this of the recalled method.
+- 3D O(4) twin (row 1944): this is the original setting of Frohlich, Simon and Spencer.
+

@@ -163,8 +163,15 @@ theta: x_mu -> 2t + 1 - x_mu exchanges R_1 and R_2. A link is crossing if its en
 halves. The crossing links are the mu-links from x_mu = t to t+1 and from t' to t'+1. No two of
 them share a site, because N_mu >= 4. So they form a forest.
 
-The integrand of Zhat(s.) is gauge invariant. By Lemma GF (`library/gap-middle-fable.md` L101-L102)
-Zhat(s.) equals the same integral over the non-crossing links with every crossing link set to 1.
+The integrand of Zhat(s.) is gauge invariant. So Zhat(s.) equals the same integral over the
+non-crossing links with every crossing link set to 1. This is Lemma GF of row 1915
+(`library/gap-middle-fable.md` L101-L102) for this forest. Its proof here, in full: for each
+crossing link l choose its end site v_l; these sites are distinct. For fixed values of the crossing
+links let g be the gauge transformation with g(v_l) = U_l and g = 1 elsewhere, with the convention
+U^g(l) = g(start) U(l) g(end)^(-1). Then U^g(l) = 1 on the crossing links, every other link is
+multiplied on the left or on the right, or on both sides, by fixed group elements, Haar measure is
+invariant under that, and the integrand does not change. So the integral over the non-crossing links
+does not depend on the values of the crossing links, and it equals its value at 1. (Lemma GF*)
 In this gauge:
 
 - a plaquette with all four sites in R_i is a function of the links of R_i (links with both ends in
@@ -204,7 +211,7 @@ Substitute the configuration theta U' on R_2 for U'. This is the gauge-fixed int
 
     prod over p in P_1 of w_(s_p)(q_p) . prod over p in P_1 of w_(s_p)(q_(theta p)) . prod over p in X of exp(-y q_p).
 
-Its integrand is gauge invariant, so by Lemma GF again it equals Zhat(S_1 s.), where
+Its integrand is gauge invariant, so by (Lemma GF*) again it equals Zhat(S_1 s.), where
 (S_1 s)_p = s_p on P_1, (S_1 s)_(theta p) = s_p for p in P_1, and (S_1 s)_p = 0 on X. In the same
 way the second factor is Zhat(S_2 s.), built from the values of s on P_2. Neither depends on c. So
 
@@ -258,9 +265,10 @@ Proof. Markov with (GD1), t_p = 1 - 2/a on S. QED
 
 - It reads the Wilson weight through one property: exp(-y q) is a Gaussian function of the chord
   a - b in R^4. PROVED: Step 3 uses nothing else of the weight.
-- TWIN: the proof fails for exp(J phi_q), q >= 2 (not a Gaussian of the chord), and the conclusion
-  fails too. ARGUED: at J_t the TWIN law has a state with plaquette mean at most 1/32 (row 1924,
-  7.3 (T1)), while its coupling of the quadratic form is above 2 x 10^282. So kill test (1) of row
+- TWIN: the proof fails for exp(J phi_q), q >= 2 (not a Gaussian of the chord). The analogue of
+  (GD2) with the coupling kappa of the quadratic form in the place of y fails too (ARGUED): at J_t
+  the TWIN law has a state with plaquette mean at most 1/32 (row 1924, 7.3 (T1)), while kappa is
+  above 2 x 10^282. So kill test (1) of row
   1924 is passed in the right way: a class whose head is the Wilson weight has (ii-int) by a proof
   that no TWIN weight can enter.
 - U(1), SU(N), every dimension D >= 2: the same proof holds with R^4 replaced by the real matrix
@@ -337,8 +345,12 @@ of its l^2 plaquettes. For a coarse plaquette Y = (cell Y in Lambda/l, plane (mu
     c_l(Y) = l^(-4) sum over t in [0, l)^4 of q(U_(C(l Y + t))).
 
 This is the cell-averaged loop cost of row 1859 (Lemma N, `library/gap-weak-step2-fable.md`
-L117-L125; check 1866 HOLDS). Its quadratic part is the coarse plaquette action of the
-cell-averaged block (Lemma T there). It is gauge invariant and it names no kernel.
+L117-L125; check 1866 HOLDS). It is gauge invariant and it names no kernel. At quadratic order it
+is the mean over t of the squared fluxes of the loops. The coarse curvature of the cell-averaged
+block is the mean of the fluxes (Lemma T there, item 2). So by Jensen's inequality c_l is at least
+the coarse plaquette action at quadratic order: a bound on c_l is a bound on the coarse large
+field in the abelian reading. For the polar block variable itself a deterministic comparison with
+the fine action is not written here (a lasso bound gives one with a worse power of L; ARGUED).
 
 **Theorem FS (PROVED from (GD1) and Lemma N; author only).** Let d > 0 and l^4 <= y d/8. For every
 set W of coarse plaquettes of scale l:
@@ -407,8 +419,9 @@ for p != p' and all c, c'. A bound for fixed sources is a bound on diagonal sums
 
 (b) ARGUED: sources that are carried to a common frame by the field do not pass the Schwarz step.
 Base the source of a crossing plaquette on its nu-link in one half (K = a - u b u'^(-1), u, u' the
-crossing links). Split each crossing link into two half-links, one in each half. Then the term is
-|C - theta D|^2 with C = A - c^(u), D = A, both in the algebra of one half. The Schwarz step gives
+crossing links). Split each crossing link into two half-links, u = u_- u_+, one in each half. Put
+A = u_-^(-1) a u'_-, B = u_+ b u'_+^(-1) = theta A and c^(u) = u_-^(-1) c u'_-. Then the term is
+|A - B - c^(u)|^2 = |C - theta D|^2 with C = A - c^(u), D = A, both in the algebra of one half. The Schwarz step gives
 the two terms |C - theta C|^2 and |D - theta D|^2. The second has no source. The first has the
 source c on the link a and its mirror image on the link b: |(a - c) - u (b - c) u'^(-1)|^2. So the
 source is not removed, and the support argument of Step 4 does not close. With the source on the
@@ -458,22 +471,136 @@ that this is the limit of the input, and not of the proof.
 
 ### 6.5 The statement where this row stops
 
-**(GD-T), OPEN.** For the Wilson law in D = 4 there are explicit s_0 > 0, c_0 and y_a such that
-for every y >= y_a, every scale l with running coupling at least y_a, every torus and every set W of
-coarse plaquettes of scale l:
+**(GD-T), OPEN.** Let V^(k) be the field after k cell-averaged block steps of side L (polar parts
+of the means, row 1859 section 3). For the Wilson law in D = 4 there are explicit s_0 > 0, c_0
+and y_a such that for every y >= y_a, every k with running coupling at least y_a at scale L^k,
+every torus and every set W of plaquettes of the k-th coarse lattice:
 
-    E[ exp( s_0 y_l sum over Y in W of c_l(Y) ) ] <= exp( c_0 |W| ),
+    E[ exp( s_0 y_k sum over P in W of q(V^(k)_P) ) ] <= exp( c_0 |W| ),
 
-with y_l the running coupling at scale l (or y itself, which is a weaker statement by at most the
-factor y_l/y).
+with y_k the running coupling at scale L^k (or y itself, a weaker statement by at most the factor
+y_k/y).
+
+Why the block variable and not c_l (ARGUED, abelian Gaussian guide). c_l is a mean of costs of
+sharp loops. A sharp l x l loop has a flux variance of the order of its perimeter, about 4 l/y
+times a constant, not of order 1/y. So a scale-uniform bound for c_l is false beyond l of order
+y d. The mean of the fluxes has variance at most 1/y at every scale (6.2). Theorem FS is not
+affected: its range l^4 <= y d/8 lies below l of order y d.
 
 - It is the integrated half of (ii) along the orbit, at all scales of the weak zone.
 - It is necessary for (W-par-LF) with any class whose members have (ii-int). It is not sufficient:
   it has no small-field representation and no decrement. It is weaker than (W-par-LF), not equivalent.
-- It holds in the abelian Gaussian model (6.2). It fails for the field of Remark OPT. Theorem FS
-  proves it for l^4 <= y d/8.
+- Its abelian form holds in the Gaussian model (6.2). It fails for the field of Remark OPT.
+  Theorem FS proves the larger statement for c_l when l^4 <= y d/8.
 - Attacks A1 to A3 fail for the reasons above. I have no proof route. The known route is the
   inductive large-field analysis of Balaban, as in the Sussman-Alpoge account, which is the
   source of the floor 2^2800.
 
 - 2026-11-30T16:55Z (date -u at the append): section 6 written.
+
+## 7. The kill tests of the brief, applied to what is proved here (step 7)
+
+| Test | Theorem GD, (GD1)-(GD4) | Theorem FS | (GD-T), open |
+|---|---|---|---|
+| (1) TWIN must not be a member (Corollary LF) | the proof needs a weight that is a Gaussian of the chord; no TWIN weight with q >= 2 is one; PROVED as a statement about the proof | same | same |
+| (2) block map outside the straight-path, whole-face and nonlinear-mean families (rows 1793, 1796) | names no block map | names no block map: c_l is the averaged loop cost, a function of the fine field | same |
+| (3) the exterior is integrated (Theorems WELL, CHIMNEY-WELL) | integrated statement: probabilities and exponential moments under the full law, no sup over fields | same | same |
+| U(1) at weak coupling (twin T3 of row 1947) | holds for U(1) with exponent 1 (ARGUED); not selective | holds (ARGUED) | holds in the abelian Gaussian model with y' = y (6.2, PROVED); so it cannot carry the sign of (iii) |
+| 3D O(4) (twin T2) | the original Frohlich-Simon-Spencer setting | not applicable (no loops) | - |
+| Z_2 gauge theory, ANISO (row 1947) | same proof (chord in R^1; orientation-dependent couplings are covered) (ARGUED for Z_2) | - | - |
+| 5D SU(2) | holds in every D >= 2 | written for D = 4 only | the abelian bound of 6.2 holds in D = 5 with y' = L y (operator norm L^(-1/2)); so nothing here separates D = 5 |
+
+Verdict. Nothing proved here reads the group. All of it is supporting material for clause (ii).
+None of it is a step toward the sign in clause (iii).
+
+## 8. Summary
+
+### 8.1 Verdict on the item
+
+**(W-par-LF) is NOT PROVED and NOT REFUTED. No explicit y_a is proved. No band endpoint moved.**
+
+- It cannot be refuted "for every class of the stated form" by the tests on file: the orbit class
+  of Lemma ORBIT satisfies (i) and (iii) for free, and for it (ii) is ultraviolet stability, which
+  is believed true at large y (the release has it above its floor, in its own form).
+- It is not proved, because (ii) along the orbit is the whole of Balaban's large-field and
+  small-field induction with explicit constants. This row found no way around it. The row found
+  one tool that does a part of it with no induction and no threshold: Gaussian domination.
+
+### 8.2 What is proved (author only; no other model read it)
+
+| Item | Statement | Label |
+|---|---|---|
+| Lemma ORBIT (2.1) | with labels as head couplings, (i) and (iii) hold for the orbit of any entry set under any exact-marginal step; the content of (W-par-LF) is (ii) along the orbit | PROVED (logic) |
+| Theorem GD (3.1) | prod_p (y_p/y)^2 Z(y.) <= Z(y) for all 0 < y_p <= y; SU(2) Wilson law, torus with even sides >= 4, D >= 2, orientation-dependent couplings allowed | PROVED by hand; self-contained (the gauge-fixing step is written out) |
+| (GD1) | E[exp(sum_p t_p y q_p)] <= prod_p (1 - t_p)^(-2), 0 <= t_p < 1 | PROVED |
+| (GD2) | mean plaquette >= 1 - 2/beta at every beta (1/2 at beta = 4, 3/4 at beta = 8) | PROVED; on file before only as RECALLED (row 712) |
+| (GD3), (GD4) | P(y q_p >= A_p on S) <= prod (A_p/2)^2 e^(2 - A_p); the same for sums | PROVED |
+| Theorem FS (5) | P(c_l(Y) >= d on W) <= exp(-y d \|W\|/4) for l^4 <= y d/8, D = 4 | PROVED given Lemma N of row 1859 (check 1866 HOLDS) |
+| Remark OPT (6.1) | a constant-curvature field satisfies (GD1) and has c_l = 1 at l^4 = (pi^2/16) y; so Theorem FS is the limit of (GD1) | PROVED |
+| No off-diagonal second moments (6.2 (a)) | E[<c, K_p><c', K_(p')>] = 0 for p != p' | PROVED |
+| Abelian contrast (6.2) | in the abelian Gaussian model in D = 4 the white-noise bound is invariant under the cell-averaged block, with the same y | PROVED |
+| Attacks A1 (b), A2 | why correlated sources and the blocked law do not pass the Schwarz step | ARGUED |
+| Use of (GD3) for the marks of row 1862 and the prices of rows 1860 to 1922 | plaquette marks of the interacting bare law are paid at the Gaussian price with 2 for 3/4; no chart | arithmetic PROVED; the fit to those rows ARGUED (RESULT texts only) |
+
+### 8.3 What stays open
+
+- (W-par-LF) in every reading of 2.1. The weak endpoint stays the existential y_F > 2^2800.
+- (GD-T) of 6.5: the integrated large-field clause at all scales of the weak zone. Only the
+  statement for c_l at l^4 <= y d/8 is proved (Theorem FS). Necessary for (W-par-LF), not
+  sufficient, not equivalent.
+- The small-field half of (ii) along the orbit (a representation of the blocked action with
+  explicit constants), and the decrement in reading (c) of 2.1. Not touched here.
+- The interacting return of rows 1874 and 1878. Not touched here.
+
+### 8.4 For the lead (ARGUED)
+
+1. State the next weak-side target as bounds (ii) along the orbit, in two halves: (ii-int) at all
+   scales, which is (GD-T), and the small-field representation. Clause (iii) adds a readout, not
+   a new estimate (Lemma ORBIT, 2.1).
+2. Theorem GD is short and should get a cross-provider check: Step 2 (the gauge fixing and the
+   three sets of plaquettes), Step 3 (that the two factors are Zhat(S_1 s.) and Zhat(S_2 s.) and do
+   not depend on c), Step 4 (compactness and the count). If it holds, (GD2) goes into section 2.2
+   of the band ledger, and (GD3) replaces the chessboard price of plaquette marks in the weak-step
+   designs (rows 1860 to 1883, 1862).
+3. Do not queue a row that tries to extend Gaussian domination to coarse scales by sources alone:
+   6.1 to 6.3 give the reasons. A row on (GD-T) needs a bound on curvatures carried to a common
+   frame. That is the non-abelian content, and the abelian twin has it for free with y' = y.
+4. The weak zone is not shortened by anything here. Rows 1859 to 1926 and this row agree that
+   every weak road stops at the return under the interacting law.
+
+### 8.5 Checks owed, limits, credits
+
+- Not done: no Lean (the proofs have no computation step; the numbers quoted are float guides
+  and are marked). No reading of the primary papers of Frohlich, Simon and Spencer, of Dyson, Lieb
+  and Simon, or of Balaban for this row; every step of Theorem GD is written out. Rows 1862 and
+  1860 to 1922 were read in their RESULT texts only. The proof of Lemma N (row 1859) was read
+  once and not re-derived; check 1866 reports that it HOLDS.
+- A search of main and of the branch of PR 10114 for "Gaussian domination" was started; its
+  result is in Appendix B.
+- Credits. Gaussian domination: Frohlich, Simon and Spencer (1976); the Schwarz step: Dyson, Lieb
+  and Simon (1978), Frohlich, Israel, Lieb and Simon (1978); reflection positivity of lattice
+  gauge fields: Osterwalder and Seiler (1978). The remark that the method fits the Wilson weight
+  and gives 1 - 2/beta: row 712 (`library/gap-crux-fp.md` L302). Lemma GF: row 1915. Lemmas T and
+  N and the cell-averaged block: row 1859, after Balaban's block average. The statement (W-par):
+  row 1751; the clause theta > 3/4 and the kill tests: row 1924. The release, its floor and its
+  last-scale actions: Ethan Sussman and Levent Alpoge (with Claude and Codex as authors of their
+  text). The block renormalization group: Tadeusz Balaban.
+
+- 2026-11-30T16:59Z (date -u at the append): sections 7 and 8 written.
+
+## Appendix A. The guide run of 3.5
+
+Not a proof step. The script is kept in the worker's scratch folder, not in the repository. It can
+be rebuilt from this description. Run: `python3 -I gd2d.py`, mpmath 1.3.0 at 40 digits, one
+process, 56 s, under the numeric lock (taken and released), memory free 70 percent at the start.
+
+- Part (a): g(n, y) = y exp(-y) I_n(y). For n = 1, ..., 60 and y = k/20, k = 1, ..., 4000, count the
+  steps with g(n, y + 1/20) < g(n, y). Pass criterion, written first: the count is 0.
+- Part (b): Z(y.) = sum over n >= 1 of prod over the 16 plaquettes of 2 exp(-y_p) I_n(y_p)/y_p, the
+  sum stopped when a term is below 10^(-35) of the partial sum. For 2000 trials (seed 1949): y from
+  {0.3, 1, 2, 4, 8, 20, 60}; y_p = y u^e with u uniform on (0, 1) and e from {0.2, 1, 3}, not below
+  y/10^6. Compute prod (y_p/y)^2 Z(y.)/Z(y). Pass criterion, written first: the maximum is at most 1.
+- Output: "(a) decreasing steps: 0  min ratio g(y+0.05)/g(y): 1.00012549473"; "(b) max of prod
+  (y_p/y)^2 Z(y.)/Z(y) over 2000 trials: 0.0699182206328"; "PASS".
+- What it can show: a failure would refute Theorem GD in D = 2. What it cannot show: anything in
+  D = 4, where the plaquettes share links in a way that the D = 2 formula does not have.

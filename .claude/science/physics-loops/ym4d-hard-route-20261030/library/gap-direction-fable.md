@@ -39,7 +39,25 @@ renormalization-group structure is Balaban's. Rows of FINISH.md are cited by num
   Witten Laplacian 18, Bochner 49, Brascamp 44, semidefinite 168, Nishimori 12,
   stochastic localization 11, Fradkin 25, Higgs 121, Casimir 26, Migdal 88,
   hierarchical 57, computer-assisted 239, interval arithmetic 18, Positivstellensatz 0.
-- No numeric job was run. No numeric lock was taken. No Lean was written.
+- 00:40Z. Sections 1 to 4 written (the target, what a proof must contain, the routes,
+  the decision).
+- 00:41Z. First float guide run under the numeric lock (Appendix A), memory free 67
+  percent.
+- 00:46Z. Sections 5 and 6 written (first lemma, kill tests, the proved component).
+- 00:48Z. Second float guide run under the numeric lock (Appendix A.2). Section 7,
+  the summary and the RESULT line written.
+- 00:50Z. Own re-read of Sections 1 to 6; six wording corrections; the statement of
+  Lemma D1 read at its source (`gap-shape-exercise-astra.md` L248-L267: 3 Var_h(f) <=
+  int |grad f|^2 d nu_h on the unit sphere, for every h).
+- 00:53Z. Late search for the component of Section 6 (rule 0a; I should have run it
+  before Section 6, not after). It found the line itself on file: row 859
+  (`gap-brainstorm-max.md` L277-L279 and L621-L625: "frustration bootstrap" with crux
+  lemma (DIA), "covariant spectral edge", "chessboard for typical backgrounds"), row 936
+  (`gap-cuttyp-max.md` Proposition M and Lemma W), C5 of `gap-invent-selective-max.md`
+  L117-L119, and row 834's open inequality. Sections 4, 6, 7 and the summary were
+  corrected to say so. Lemma FLOOR-C added.
+- Two float guide runs were made, each about a second, under the numeric lock. They
+  are guides and carry no step. No Lean was written. All times are from date -u.
 
 **Method note.** Row 1672 records that rows 1386 to 1672 used one method (write
 candidates, then search the folder), and that the method returns the known table. I ran
@@ -67,14 +85,16 @@ Three entries feed the kernel-checked consumer. All three are CITED.
 **Reading of (EC) (ARGUED, one step).** At a fixed cutoff j the state nu j is an
 infinite-volume Wilson state at beta_j. With C free, the bound for all n says that the
 reflected truncated autocorrelation of each smeared local observable decays at rate
-m a_j per lattice time step. So (EC) is this statement:
+m a_j per lattice time step. Since the transfer operator is positive, the spectral
+measure of that observable then has no mass in (exp(-m a_j), 1). Consider this statement:
 
   (G) for infinitely many cutoffs K, the transfer operator of the infinite-volume Wilson
   SU(2) state at beta_K has no spectrum in (exp(-m a_K), 1) on the cyclic space of the
   positive-time local observables, with one m > 0 and a_K = L^(-K).
 
-Since beta_K / (K log L) -> 11/(3 pi^2) (CITED: `PurIo.lean` L172-L176, L353-L356), (G)
-is a lower bound on the lattice mass gap with the exact one-loop exponent,
+(G) implies (EC). (EC) is (G) read observable by observable, with the good cutoffs
+allowed to depend on the observable. Since beta_K / (K log L) -> 11/(3 pi^2) (CITED:
+`PurIo.lean` L172-L176, L353-L356), (G) is a lower bound on the lattice mass gap with the exact one-loop exponent,
 m_lat(beta_K) >= m exp(-(3 pi^2/11 + o(1)) beta_K). This is on file in the box form
 (CITED: `gap-crux-solve-fable.md` Section 2.1 item 3; `gap-mini-neutral2-fable.md`
 L198). The form (G) has no box, no purity and no state count. (PUR-io) and (CUB-SEED)
@@ -150,8 +170,9 @@ Reading (ARGUED).
    one scale: a factor at most sqrt 6 in the transmission norm of a layer, and a factor
    sqrt 2 through the plaquette floor. With the worst-case ceiling near 1 this cannot
    reach the upper end of (M) near 2.5 (GUIDE value, row 837). So (M) needs a tool that
-   works on several scales at order-one coupling. No such tool is on file, and I found
-   none in the literature notes (rows 1970, 1976).
+   works on several scales at order-one coupling. The idea of one is on file (row 859,
+   crux lemma (DIA); see D2). A proof of its step is not, and I found none in the
+   literature notes (rows 1970, 1976).
 
 ## 4. Decision
 
@@ -177,6 +198,22 @@ aimed at the entry (EC), not at the purity.** Reasons:
   coupling is off the consumer's path until (W) is built. I choose this line because
   every other line needs the same tool, and this one states it in its weakest form.
 
+**Match on file (found after Sections 5 and 6 were written; see the log at 00:53Z).**
+This line is not new. It is the "frustration bootstrap" of row 859
+(`gap-brainstorm-max.md` L277 and L621-L625, fourth of its top five), with its crux
+lemma (DIA): for the O(4) spins of a layer in an SO(4) background, a bound on the
+transported two-point function with a mass that grows with the disorder of the
+background's loops at that scale, so that an area law at scale l gives one at scale 2l.
+Row 859 also names the "covariant spectral edge" and the "chessboard for typical
+backgrounds". The line was found again as C5 of `gap-invent-selective-max.md`, which
+proposed no row on it. Row 936 wrote the exact law of a cut in this form and proved
+Lemma W. Row 834 ends at "a nonlinear diamagnetic inequality, OPEN". I reached the
+line from the target without these rows in front of me, so this is one more
+independent arrival at it, not a candidate of mine. As far as I found, (DIA) was
+never attacked as a proof row. What this row adds is the carrier (the entry (EC) and
+named observables, in a static form) and the proved one-scale and linear pieces of
+Section 6.
+
 **D3. The missing tool.** Name: a static annealed criterion for named observables, on
 several scales. It has three parts.
 
@@ -184,17 +221,19 @@ several scales. It has three parts.
   observables, not the purity and not a gap.
 - (T-b) *Environment.* Expectations of products of local functions of the field are
   bounded by chessboard constants. No independence and no supremum over exteriors is
-  used.
+  used. (Row 859: "chessboard for typical backgrounds".)
 - (T-c) *Transmission.* The response of a link to a far link is a sum over paths of
   products of rotation matrices, not of chord distances. This is the "vector-valued
-  form of Lemma GF" that row 1858 names as not on file.
+  form of Lemma GF" that row 1858 names as not on file, and the "covariant spectral
+  edge" of row 859.
 
 Its first buildable component is (T-c) for one plaquette: the exact second-order
 response of the Wilson plaquette, as matrices. Section 6 builds it.
 
 **D4. What I do not claim.** I do not claim that this line reaches the target. I do
-not claim that (T-a) to (T-c) compose. The second component (a multi-scale step) is
-not designed here.
+not claim that (T-a) to (T-c) compose. The second component, the multi-scale step, is
+the crux lemma (DIA) of row 859. Its linear half is proved in 6.5 (Lemma FLOOR-C).
+Its non-linear half is open, here as on file.
 
 ## 5. The first lemma of the line, and its kill tests
 
@@ -353,8 +392,12 @@ six plaquettes, all of this kind. So, given all other links, the law of the laye
 
   mu_R(du) proportional to exp(beta sum_{bonds} <u_x, R_xy u_y>) prod_x sigma(du_x),
 
-the O(4) model on Z_n^3 in the SO(4) connection R (CITED for the flat case: Lemma S of
-row 825, `gap-arealaw-opus.md` L186-L211; Proposition SL of row 836). Put
+the O(4) model on Z_n^3 in the SO(4) connection R (CITED: Lemma S of row 825 and
+Proposition SL of row 836, as quoted at `gap-blockcrit-opus.md` L283, give the layer law
+as a three-dimensional model on S^3; I did not read row 825 itself. The form with the
+SO(4) connection R_xy s = g s h^(-1) is (M3) of Proposition M of row 936,
+`gap-cuttyp-max.md` L102-L105, written there for a cut, and "Lemma LAYER" in C5 of
+`gap-invent-selective-max.md` L118). Put
 (A_R psi)_x = sum_{y ~ x} R_xy psi_y on l^2(Z_n^3; R^4) and
 <psi, Delta_R psi> = sum_{bonds} |psi_x - R_xy psi_y|^2. Then Delta_R = 6 - A_R, and
 
@@ -401,7 +444,38 @@ Take psi = u in Lemma FLOOR, with |u_x| = 1:
 
   sum_{time-like p of the layer} (1 - x_p) >= sum_{spatial P} (1 - cos(D_P/4)).
 
+**Lemma FLOOR-C (the floor at scale l; the linear half of (DIA)). PROVED.** Let C be
+a finite family of simple cycles of the spatial lattice in which each bond lies in at
+most M cycles. For a cycle c of length |c| let D_c = |alpha_c(A) - alpha_c(B)|, the
+difference of the class angles of the Wilson loops around c in the two slices. Then
+
+  Delta_R >= (1/M) sum_{c in C} (2 - 2 cos(D_c/|c|)) 1_c,
+
+1_c the projection on the sites of c. For the family of all l x l squares (l below the
+period), M = 4 l, a
+site lies on 12 l of them, and for small angles the floor at x is about
+(3/(16 l^2)) times the mean of D_c^2 over the squares through x.
+
+*Proof.* <psi, Delta_R psi> >= (1/M) sum_c sum_{b in c} |grad_b psi|^2. The holonomy of R
+around c is w -> A_c w conj(B_c), so Lemma ROT gives its least angle D_c, and Lemma
+CYC with N = |c| bounds the inner sum below. A class angle does not depend on the base
+point. A bond lies on the lower or upper side of l squares in each of two planes. QED
+
+So the linear operator of the layer has a mass of order (loop mismatch at scale
+l)/l. This is the statement (DIA) of row 859 for the linear model, with constants. It
+does not bound the spins: above the one-site range of Theorem LAYER the layer is a
+non-linear model, and a floor of order l^(-2) does not enter 3 - beta sigma(R) in a
+useful way. The non-linear statement is open (row 834: "a nonlinear diamagnetic
+inequality, OPEN").
+
 ### 6.5 Theorem LAYER (a vector-valued response bound). PROVED given Lemma D1.
+
+On file: the idea of a criterion in the norm of the covariant adjacency (row 859,
+`gap-brainstorm-max.md` L278), and its use through a cited theorem of Bauerschmidt and
+Bodineau, with the condition beta (lambda_max - lambda_min) < 4 (row 936,
+`gap-cuttyp-max.md` L177-L184; proof not re-read there). For a symmetric spectrum that
+condition is beta sigma(R) < 2. The statement below is a direct proof of a Poincare
+gap for beta sigma(R) < 3. I found no proof of it on file.
 
 Lemma D1 (CITED: `gap-shape-exercise-astra.md` L266-L339; check
 `gap-shape-check-opus.md` item 1, HOLDS): every law on S^3 with density proportional to
@@ -449,7 +523,9 @@ at most sigma(R) + 6 (cosh alpha - 1) as a form. Hence
 kappa_alpha ||w omega||^2 <= ||w omega|| ||w grad g||, and w = 1 on Y. Last,
 |Cov_R(f, g)| <= ||w^(-1) grad f|| ||w omega||, and w^(-1) <= exp(-alpha d) on X. QED
 
-**Proposition LIMIT (the most one scale can gain). PROVED.**
+**Proposition LIMIT (the most one scale can gain). PROVED. Part (a) is Lemma W of row
+936 (`gap-cuttyp-max.md` L169-L176, stated there for degree 4), by the same trace
+argument; I restate it for degree 6.**
 
 (a) For every connection, the diagonal block of A_R^2 at a site is
 sum_{y ~ x} R_xy R_yx = 6. So ||A_R|| >= sqrt 6. For even n the sign change
@@ -457,18 +533,22 @@ sum_{y ~ x} R_xy R_yx = 6. So ||A_R|| >= sqrt 6. For even n the sign change
 
 (b) The bound 6 - min_x V_R(x) of Lemma FLOOR is never below 3 sqrt 2.
 
-So frustration improves the transmission bound of a layer by a factor at most
-sqrt 6 in any argument that reads sigma(R), and by at most sqrt 2 through the plaquette
+So, for even n, frustration improves the transmission bound of a layer by a factor at
+most sqrt 6 in any argument that reads sigma(R), and by at most sqrt 2 through the plaquette
 floor. In Theorem LAYER the range of beta moves from 1/2 to at most 3/sqrt 6 = 1.2247,
 and through the floor to at most 1/sqrt 2 = 0.7071.
 
-**Twin line (PROVED by inspection).** Lemmas CYC and FLOOR, Theorem LAYER and
-Proposition LIMIT hold verbatim for the U(1) layer (spins on the circle, connection
+**Twin line (PROVED by inspection).** Lemmas CYC and FLOOR, Theorem LAYER, Corollary
+DECAY and Proposition LIMIT hold in the same form, with their own constants, for the
+U(1) layer (spins on the circle, connection
 e^(i (a - b)), D_P the difference of the two plaquette angles, Lemma D1 replaced by the
 least Poincare constant of the tilted circle laws), and in every dimension, with 6
 replaced by twice the dimension of the slice. So this component reads the
 connection, not the group and not the dimension. By the card's twin test it is not a
-gate instance.
+gate instance. (C5 of `gap-invent-selective-max.md` says that the gain of the adjoint
+hopping operator at a maximiser is zero for an abelian group. That is a different
+operator. For the exact transmission operator A_R the U(1) layer has the same floor,
+with D_P the difference of the two plaquette angles.)
 
 ### 6.6 What the component gives, and where it stops
 
@@ -482,7 +562,8 @@ gate instance.
   2/3 only when min_x V_R(x) > 3/2, and never passes 0.7071 through the floor.
 - **A fully disordered exterior gains a factor near 1.34 (GUIDE, Appendix A.2).** For
   independent Haar slices A, B on tori of side 4 and 6 the run gave sigma(R) between
-  4.32 and 4.47, against 6 for a flat pair and 2 sqrt 5 = 4.472 for a tree of degree 6.
+  4.32 and 4.47, against 6 for a flat pair and 2 sqrt 5 = 4.472 for a tree of degree 6
+  (the value 2 sqrt 5 for Haar backgrounds is on file: `gap-brainstorm-max.md` L278).
   The plaquette floor captures almost none of it there (6 - min V_R was 5.96 to 5.99),
   because D_P reads only the difference of two class angles. So with typical exteriors
   Theorem LAYER holds about as far as the chord bound at a flat exterior, near 2/3.
@@ -499,15 +580,17 @@ gate instance.
 - **Stops at one scale.** By Proposition LIMIT and the on-file ceilings, no one-scale
   form of this component reaches the upper end of the middle. The group and the
   dimension do not enter at one scale (twin line above). They can enter only when the
-  step is repeated over scales, where the frustration field of the next scale is the
-  output of this one. I have no design for that step. This agrees with the advice at
-  L141 of `gap-strong-typical-fable.md`.
+  step is repeated over scales, where the mismatch field D_c of the next scale is the
+  output of this one. That step is (DIA) of row 859. Lemma FLOOR-C is its linear half.
+  I have nothing for its non-linear half. This agrees with the advice at L141 of
+  `gap-strong-typical-fable.md`.
 
 ## 7. What failed, and what is left
 
 Written 2026-12-01T00:47Z (date -u).
 
-**Attempts in this session that gave nothing (so that they are not repeated).**
+**Attempts in this session that gave nothing (so that they are not repeated). Each
+line is ARGUED; none is a proof.**
 
 1. *A miracle inequality from convexity in the periods.* log Z is convex in each period
    (positive transfer in each direction). I looked for a quantity that is convex in a
@@ -531,10 +614,14 @@ Written 2026-12-01T00:47Z (date -u).
 
 **What is left, in order.**
 
-- (O1) The multi-scale step of the tool of D3. Three proved constraints on it: it is
-  the step that must read the group and the dimension (twin lines of 6.3 and 6.5); it
-  is not a pointwise convexity step (Lemma SPEC); it is not a one-scale transmission
-  bound (Proposition LIMIT). I have no statement to offer for it.
+- (O1) The multi-scale step of the tool of D3: the non-linear half of (DIA) of row
+  859. In the terms of Section 6: for the O(4) layer above its one-site range, a bound
+  on the two-point function between sites at distance l in terms of the mismatch field
+  D_c at scale l, of the size that Lemma FLOOR-C gives for the linear model. Three
+  proved constraints on any proof: it is the step that must read the group and the
+  dimension (twin lines of 6.3 and 6.5); it is not a pointwise convexity step (Lemma
+  SPEC); it is not a one-scale transmission bound (Proposition LIMIT). I did not
+  attack it.
 - (O2) Part (T-b): a chessboard bound for products of local functions of the
   frustration field D_P under the Wilson law, with constants. Its events are symmetric
   under the reflection that exchanges the two slices, so the estimate has the standard
@@ -546,21 +633,29 @@ Written 2026-12-01T00:47Z (date -u).
 **For the lead (ARGUED).**
 
 1. This is the tenth direction row. It finds, as rows 1597, 1672 and 1940 did, that no
-   proof row on the crux has a first lemma that can close. The new content is small:
-   the reading that (EC) accepts named observables (so the objection of row 1858 does
-   not bind that entry), Lemma SPEC, Theorem LAYER with Corollary DECAY, and
-   Proposition LIMIT.
+   proof row on the crux has a first lemma that can close. The line it picks is on file
+   (row 859). The new content is small: the reading that (EC) accepts named observables
+   (so the objection of row 1858 does not bind that entry), Lemma SPEC, the exact
+   mismatch field with Lemmas FLOOR and FLOOR-C, and Theorem LAYER with Corollary
+   DECAY as written proofs.
 2. A check of Section 6 is cheap (five short proofs and one cited lemma). It is worth
    doing only if the lead wants Theorem LAYER as the vector-valued block response for a
    later row. It moves no endpoint: its best range, 0.7071, needs a frustration that a
    large torus does not have, and the edge on file is 0.52 by other means.
 3. I advise against a lane on (O2) or (M-1) now. The unit that would change the
-   picture is (O1), and it is a design problem, not a proof problem. A row on it should
-   be asked for one object only: an exact two-scale identity in which the frustration
-   field of the coarse layer is a function of the fine field, with its first estimate
-   written out. If such a row returns no object, the middle has no line, and the honest
-   product is the one row 1940 named: existence, plus the gap as a kernel-checked
-   implication from one inequality.
+   picture is (O1). As far as I found, (DIA) was named three times (row 859, C5 of
+   `gap-invent-selective-max.md`, and here) and attacked as a proof row never; rows
+   834, 845, 936 and 1858 attacked neighbouring forms (a single-site slab bound, a
+   dynamic annealed gap, a typical cut gap, a chord criterion). If the lead opens one
+   row on it, the brief should ask for one estimate only: the two-point function of
+   the O(4) layer at one scale l > 1 above the one-site range, bounded through the
+   field D_c, with the U(1) twin and the flat exterior as written kill tests. If that
+   row returns no estimate, the middle has no line, and the honest product is the one
+   row 1940 named: existence, plus the gap as a kernel-checked implication from one
+   inequality.
+4. A process slip of mine: I ran the search for the component after I had written it,
+   and so re-derived the layer form and Lemma W before I found rows 859 and 936. The
+   text now cites them. The time lost was about ten minutes.
 
 ## Appendix A. The guide run (float; not a proof step)
 
@@ -635,8 +730,9 @@ across a compact window of order-one couplings. Every route on file contains bot
 has a mechanism and no feasible constants. (M) has no mechanism, so (M) decides. I
 found no line whose first lemma can be proved now and is not the seed (D1). The line
 with the best chance is the middle first, aimed at the entry (EC) for named
-observables, by a static annealed criterion on several scales (D2, D3). That tool does
-not exist. Its chance is small (GUESSED).
+observables, by a static annealed criterion on several scales (D2, D3). This line is
+on file as the "frustration bootstrap" of row 859, with crux lemma (DIA); it was never
+attacked as a proof row. The tool does not exist. Its chance is small (GUESSED).
 
 **First lemma, stated exactly: (M-1)** of Section 5, exponential decay of the time
 covariance of named gauge-invariant observables at one rational coupling above
@@ -646,24 +742,27 @@ covariance of named gauge-invariant observables at one rational coupling above
 
 | Item | Statement | Label |
 |---|---|---|
-| Reading of (EC) | with a free prefactor it is the statement (G): a lattice gap of order a_K at infinitely many cutoffs; named observables suffice for it | ARGUED from the Lean definition (CITED) |
+| Reading of (EC) | (G), a lattice gap of order a_K at infinitely many cutoffs, implies it; (EC) is (G) read observable by observable, so decay for named observables with one rate suffices | ARGUED from the Lean definition (CITED) |
 | Lemma HESS | second variation of a plaquette in transported coordinates; the pair matrix M_p has singular values abs(x_p), 1, 1 | PROVED; the form is on file (rows 863, 1479) |
 | Lemma SPEC | the twelve eigenvalues of the one-plaquette Hessian: 4 cos theta, 0, 0, 0 and sin theta cot((theta + pi k)/4) twice each; least value -2 s (1 + s), s = sin(theta/2); the U(1) twin has no negative direction below pi/2 | PROVED; not found on file |
-| Lemmas ROT, CYC, FLOOR | the layer of time-like links is the O(4) model in an SO(4) connection R; it is frustrated at P exactly by D_P, the difference of the plaquette class angles of the two slices; Delta_R >= V_R | PROVED; elementary |
+| Lemmas ROT, CYC, FLOOR | the layer of time-like links is the O(4) model in an SO(4) connection R (on file: rows 825, 936); it is frustrated at P exactly by D_P, the difference of the plaquette class angles of the two slices; Delta_R >= V_R | PROVED; elementary; the field D_P not found on file |
+| Lemma FLOOR-C | the same floor for any family of cycles: a mass of order (loop mismatch)/l at scale l for the linear layer operator; the linear half of (DIA) of row 859 | PROVED |
 | Corollary BI | sum over the layer of (1 - x_p) >= sum over P of (1 - cos(D_P/4)) | PROVED |
-| Theorem LAYER | the quenched layer has Langevin gap at least 3 - beta sigma(R), sigma(R) <= 6 - min V_R | PROVED given Lemma D1 (CITED, checked on file) |
+| Theorem LAYER | the quenched layer has Langevin gap at least 3 - beta sigma(R), sigma(R) <= 6 - min V_R | PROVED given Lemma D1 (CITED, checked on file); the criterion is on file as an idea (row 859) and through a cited theorem with the range beta sigma < 2 (row 936) |
 | Corollary DECAY | exponential decay of quenched layer covariances at rate alpha when 3 - beta sigma(R) - 6 beta (cosh alpha - 1) > 0 | PROVED given Lemma D1 |
-| Proposition LIMIT | sigma(R) >= sqrt 6 for every connection; the floor bound is never below 3 sqrt 2 | PROVED |
+| Proposition LIMIT | sigma(R) >= sqrt 6 for every connection; the floor bound is never below 3 sqrt 2 | PROVED; part (a) is Lemma W of row 936 |
 
 **What these show.** Theorem LAYER is an L^2 form of the vector-valued block response
-that row 1858 named as missing, for the layer block. It reads the connection only: it
+that row 1858 named as missing, for the layer block, and a written proof of the
+"covariant spectral edge" of row 859. It reads the connection only: it
 holds verbatim for U(1) and in every dimension, so it is not a gate instance. One
 scale gains a factor at most sqrt 6, and about 1.34 for a fully disordered exterior
 (GUIDE). So no one-scale form reaches (M-1). Lemma SPEC shows that pointwise convexity
 is easier for the massless U(1) twin than for SU(2), so it cannot be the step that
 reads the group.
 
-**Not done.** The multi-scale step (O1) is not designed. Part (T-b) is not written.
+**Not done.** The non-linear half of (DIA), which is the multi-scale step (O1), was
+not attacked. Part (T-b) is not written.
 (M-1) is not proved. No Lean was written; nothing here is a proof step by computation.
 I read the nine earlier direction notes by their RESULT lines only, and the matches in
 Section 0 come from keyword counts, so a count shows that a mechanism is named on
@@ -678,8 +777,12 @@ text, on Balaban's renormalisation group method. Lemma D1 is from row
 layer is Lemma S of row 825 and Proposition SL of row 836 (Claude Opus). The
 one-plaquette Hessian with its commutator part is row 863 (Claude Fable). The naming of
 the vector-valued response as the missing piece is row 1858 (Claude Fable). The
+frustration bootstrap, its crux lemma (DIA), the covariant spectral edge and the
+chessboard for typical backgrounds are ideas of row 859 (Claude Fable and Claude
+Opus). The cut law with its SO(4) connection and Lemma W are row 936 (Claude Fable).
+The open nonlinear diamagnetic inequality is row 834 (Claude Opus). The
 infrared bound behind the ceiling 4 G_3 is due to Frohlich, Simon and Spencer. The
 integrated Bochner identity is Bakry and Emery's; the weighted covariance estimate
 follows Helffer and Sjostrand.
 
-RESULT: NOT SOLVED; no entry proved or refuted, no band endpoint moved. Direction: every route contains (W) (asymptotic scaling with an explicit floor) and (M) (no transition across a compact order-one window); (M) decides; no line has a first lemma provable now that is not the seed; best chance is the middle first, aimed at (EC) for named observables by a static annealed multi-scale criterion, a tool that does not exist. First lemma stated: (M-1), decay of named covariances at one coupling above 1011/1000, with six kill tests; OPEN. PROVED by hand (unchecked): Lemma SPEC (exact spectrum of the one-plaquette Wilson Hessian, least eigenvalue -2s(1+s), s = sin(theta/2); the U(1) twin has no negative direction below pi/2, so pointwise convexity cannot read the group); Theorem LAYER with Corollary DECAY (given Lemma D1: the quenched layer of time-like links has gap at least 3 - beta sigma(R), with the frustration floor from the difference D_P of plaquette class angles of neighbouring slices), an L^2 form of row 1858's missing vector-valued block response; Proposition LIMIT (one scale gains at most sqrt 6; about 1.34 at a fully disordered exterior, GUIDE). These hold verbatim for U(1) and in every dimension, so they are not a gate instance. OPEN: the multi-scale step (not designed), (T-b), (M-1), (W), (PUR-io), (CUB-SEED), (EC).
+RESULT: NOT SOLVED; no entry proved or refuted, no band endpoint moved. Direction: every route contains (W) (asymptotic scaling with an explicit floor) and (M) (no transition across a compact order-one window); (M) decides; no line has a first lemma provable now that is not the seed; the best chance is the middle first, aimed at (EC) for named observables by a static annealed multi-scale criterion. That line is on file as the frustration bootstrap of row 859 (crux lemma (DIA)), never attacked as a proof row; the tool does not exist. First lemma stated: (M-1), decay of named covariances at one coupling above 1011/1000, with six kill tests; OPEN. PROVED by hand (unchecked): Lemma SPEC (exact spectrum of the one-plaquette Wilson Hessian, least eigenvalue -2s(1+s), s = sin(theta/2); the U(1) twin has no negative direction below pi/2, so pointwise convexity cannot read the group); Lemmas ROT, FLOOR, FLOOR-C (a layer is frustrated exactly by the mismatch D_c of Wilson-loop class angles of neighbouring slices; the linear layer operator has a mass of order D_c/l at scale l, the linear half of (DIA)); Theorem LAYER with Corollary DECAY (given Lemma D1: quenched Langevin gap at least 3 - beta sigma(R), with decay); Proposition LIMIT (one scale gains at most sqrt 6, part (a) is Lemma W of row 936; about 1.34 at a fully disordered exterior, GUIDE). All of these hold for U(1) and in every dimension in the same form, so none is a gate instance. OPEN: the non-linear half of (DIA) (not attacked), (T-b), (M-1), (W), (PUR-io), (CUB-SEED), (EC).

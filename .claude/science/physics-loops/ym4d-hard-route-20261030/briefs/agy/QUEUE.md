@@ -48,7 +48,7 @@ Create the output file first and write your work into it as you go. Say which st
 
 ---
 
-## Q3 [open]
+## Q3 [in progress 2026-12-01T14:57Z]
 
 - **Model:** Carbon, max effort.
 - **Output:** `library/gap-gbn-carbon.md`. Put any code, data or Lean files under `agy-q3/`.

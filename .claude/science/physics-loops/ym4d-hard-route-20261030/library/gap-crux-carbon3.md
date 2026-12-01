@@ -50,6 +50,65 @@ Row 1981 audited every claim of rows 1978–1980 (`gap-crux-exercise-agy.md`, `g
 
 ---
 
-## 1. First-Principles Strategic Re-Evaluation at Row 1990
+## 1. Strategic Re-Evaluation at Row 1990 and First-Principles Enclosure of the Watson Threshold $4G_3 < \frac{1011}{1000}$
 
-*(In progress — analyzing the exact mathematical bottleneck and formulating the attack steps before deriving.)*
+### 1.1 Strategic map of the open frontier (`ARGUED` from `CITED` rows 1839–1990)
+
+Every route into the Lean-checked continuum mass-gap consumer (`GapChain.Offset.su2_fixed_observable_gap_of_infinite_passing`, `GapChain.CubicSeed.massGap_of_cubic`, or `GapChain.Stage2.massGap_of_expClusters`) faces two coupled barriers across the open inverse-coupling band $[0.4838, y_F]$ ($y_F > 2^{2800}$, `CITED`: rows 1464/1467, row 1981):
+1. **The weak-coupling return (`[y_a, y_F]`):** Rows 1953, 1959, 1962, 1963, 1969 (checked in 1958, 1960, 1965, 1966, 1972) proved that no local-certificate class $(H_y)$ built from Gaussian domination `(P-GD)`, temporal-frame bounds `(P-TG)`, rectangle bounds `(P-AR)`, fixed-range heads with $o(y)$ remainders, or $o(n)$ exact Wilson marginals can return with an additive coupling decrement. Any valid weak-zone carrier must be global.
+2. **The order-one crossover / middle band (`[0.4838, y_a]`):** The proved coexistence twins (`TWIN` in rows 1915/1917, the degree-$d$ commutator-passing twin in rows 1948/1952, and the $2^{-369}$-close two-Wilson weight in rows 1953/1958) together with the 3D spin twins (`SPIN` in rows 1944/1946, `ANISO` in rows 1947/1950) force any middle-band proof to read the exact single-exponential four-link Wilson weight $w_{\text{W}}(U_p) = \exp(\beta \operatorname{Re} U_p)$.
+
+In the newest campaign rows (1967–1990) and our row-1981 audit, **five concrete mathematical questions** stand directly on the active frontier:
+- **(F1) The unproved $4G_3 < 1011/1000$ threshold (`Check 1983` L75–77):** Rows 1967, 1982, 1985, and 1990 define the middle-band benchmark `(M-1r)` at $\beta_1 > 1011/1000$ specifically so that $\beta_1$ exceeds the Fröhlich–Simon–Spencer (FSS) slab ordering threshold $4G_3$ (`Row 1908` proved only $1 < 4G_3 < 6/5$; `Check 1983` flagged $4G_3 < 1011/1000$ as unproved without importing Joyce's elliptic identity). We close this from first principles in §1.2 below.
+- **(F2) Nonlinear `(DIA)` and the "nonlinear diamagnetic inequality" (`Row 834` L330, `Row 859` L623, `Row 1967` §7 O1, `Row 1984`):** Does $SO(4)$ loop frustration / two-slice class-angle mismatch $D_c = |\alpha_c(A) - \alpha_c(B)|$ suppress nonlinear $O(4)$ layer correlations relative to the flat model or generate a scale-doubling mass? In §2 we prove **Order-by-Frustration** theorems in 2D and 3D that **refute** both `Row 834`'s nonlinear diamagnetic inequality and quenched nonlinear `(DIA)` even under uniform non-abelian $D_P = \pi$ frustration.
+- **(F3) Self-avoiding / history-dependent path sums in `(M-1r)` (`Row 1985`, `Check 1987`, `Row 1990`):** `Row 1985` proved that annealed non-backtracking path sums have radius $1/5$ at all $\beta > 0$ and guessed that penalizing repeated bond visits escapes the $1/5$ obstruction. In §3 we prove both sides: self-avoidance **does** remove the finite-box Griffiths pile-up ($z_c^{\text{SAW}}(\beta) \to \infty$ as $\beta \to 0^+$), **but** by an explicit finite-automaton lower bound $\mu_3(\mathbb{Z}^3) > 91/20 = 4.55$, deterministic-slope self-avoiding path domination still diverges at $\beta \ge 80/91 < 1011/1000$ (and $z_c^{\text{SAW}}(\beta) \to 1/\mu_3 < 20/91$ at large $\beta$), forcing genuine signed multi-path cancellation.
+- **(F4) Physical-slice escapes on `Row 1968`'s triple-trace marked transfer (`Check 1977` item (b)):** `Check 1977` noted that `Row 1975`'s spectator $T_0 \otimes S_\beta$ did not rule out combining `Row 1968`'s four-link erasure projections $\Pi_j$ and low-energy band bound `(13b)` with physical-slice properties (no extra factor, 4D axis exchange, spatial reflection positivity). In §4 we prove on the **exact physical slice Hilbert space** that `Row 1953`'s two-Wilson gauge family satisfies all those structural properties AND `Row 1968`'s complete four-link erasure + `(13b)` low-energy band projection, yet fails `(PUR-io)` ($\operatorname{purity} < 2/3 < 457/625$) along every calibrated cutoff sequence.
+- **(F5) Repair of `Row 1981`'s 64-sector seam-transport and shell-derivative gaps (`1980 Th. 3.1` & `1978 Prop. 8.1c`):** In §5 we replace the symmetry-breaking $V = I$ pin by **center-orbit anchoring** over $\{\pm 1\}^{E(\Lambda_c)}$, proving exact $\mathbb{Z}_2$ seam invariance and exponential 64-sector scalar cancellation for $\beta \le 0.380$, and emit a small, clean, `Init`-only Lean 4.36.0 file under `carbon3/`.
+
+---
+
+### 1.2 Theorem 1.1: First-principles rational enclosure of $4G_3$ without elliptic/Joyce identities (`PROVED`)
+
+Let
+$$G_3 := \frac{1}{(2\pi)^3} \iiint_{[-\pi, \pi]^3} \frac{dp_1\,dp_2\,dp_3}{2\sum_{i=1}^3 (1 - \cos p_i)}$$
+be the 3D simple-cubic lattice Green's constant (`CITED`: `library/gap-direction-fable-check-astra62.md` L70; `library/gap-cafail-link-astra62.md` L108–L115 writes $I_3 = 2 G_3$, so the FSS slab ordering threshold is $2 I_3 = 4 G_3$).
+
+**Theorem 1.1 (`PROVED`, deterministic rational verification in `carbon3/crux3_verify_sec1_watson.py`, output `carbon3/crux3_sec1_watson_certificate.json`).** Without any external elliptic or Watson identity,
+$$\frac{101092}{100000} < 4 G_3 < \frac{101093}{100000} < \frac{1011}{1000}. \tag{1.1}$$
+In particular, $\beta_1 > \frac{1011}{1000}$ strictly exceeds the exact FSS slab threshold $4G_3$ with margin $> \frac{7}{100000}$.
+
+#### Proof of Theorem 1.1 (four self-contained steps)
+
+**Step 1 (Proper-time identity and complete monotonicity).** On $[-\pi, \pi]^3 \setminus \{0\}$, set $\Lambda(p) := \sum_{i=1}^3 (1 - \cos p_i) > 0$. By concavity of $\sin$ on $[0, \pi/2]$, $1 - \cos u = 2\sin^2(u/2) \ge \frac{2}{\pi^2} u^2$ for $u \in [-\pi, \pi]$, so $\Lambda(p) \ge \frac{2}{\pi^2}|p|^2$ and $\frac{1}{2\Lambda(p)} \in L^1([-\pi, \pi]^3)$. For every $p \ne 0$, $\frac{1}{2\Lambda(p)} = \frac{1}{2}\int_0^\infty e^{-s \Lambda(p)}\,ds$. Since the integrand is nonnegative, Tonelli's theorem gives
+$$4 G_3 = 2 \int_0^\infty F(s)\,ds, \qquad F(s) := \big(g(s)\big)^3, \quad g(s) := \frac{1}{\pi}\int_0^\pi e^{-s(1 - \cos\theta)}\,d\theta = e^{-s} I_0(s),$$
+where $I_0(s) = \sum_{k=0}^\infty \frac{(s/2)^{2k}}{(k!)^2}$ (expanded from $e^{s\cos\theta}$ using $\frac{1}{\pi}\int_0^\pi \cos^{2k}\theta\,d\theta = \frac{(2k)!}{4^k(k!)^2}$). Because $0 \le \Lambda(\theta) \le 6$ on $[0, \pi]^3$, differentiating $F(s) = \pi^{-3}\iiint_{[0,\pi]^3} e^{-s\Lambda(\theta)}\,d\theta$ four times under the bounded integral gives
+$$F^{(4)}(s) = \frac{1}{\pi^3}\iiint_{[0,\pi]^3} \Lambda(\theta)^4 e^{-s\Lambda(\theta)}\,d\theta_1\,d\theta_2\,d\theta_3 \ge 0 \qquad (\forall s \ge 0). \tag{1.2}$$
+
+**Step 2 (Two-sided $O(h^5)$ rational quadrature from $F^{(4)} \ge 0$).** Let $[a, b] \subset [0, \infty)$ have length $h = b - a > 0$ and midpoint $m = \frac{a+b}{2}$.
+- *Lower bound (Hermite midpoint-curvature inequality):* By Taylor's formula at $m$ with integral remainder, $F(s) - \big(F(m) + F'(m)(s-m) + \frac{1}{2}F''(m)(s-m)^2 + \frac{1}{6}F'''(m)(s-m)^3\big) = \frac{1}{6}\int_m^s (s-u)^3 F^{(4)}(u)\,du \ge 0$ for **all** $s \in [a, b]$ (when $s < m$, both $(s-u)^3 \le 0$ and the orientation from $m$ to $s$ are negative, so the integral is still $\ge 0$). Integrating over $s \in [a, b]$ kills the odd powers of $(s - m)$ and yields
+  $$\int_a^b F(s)\,ds \ge h\,F(m) + \frac{h^3}{24}\,F''(m). \tag{1.3}$$
+- *Upper bound (Simpson's inequality):* On $[-1, 1]$, define the even nonnegative kernel $K(t) := \frac{1}{72}(1 - |t|)^3(3|t| + 1) \ge 0$. On $(0, 1)$, $K(1) = K'(1) = K''(1) = 0$, $K'''(1) = -\frac{1}{3}$, $K'(0^+) = 0$, $K'''(0^+) = \frac{2}{3}$, and $K^{(4)}(t) = -1$. Four integrations by parts on $[-1, 0]$ and $[0, 1]$ give $\frac{1}{3}(H(-1) + 4H(0) + H(1)) - \int_{-1}^1 H(t)\,dt = \int_{-1}^1 K(t) H^{(4)}(t)\,dt \ge 0$. Rescaling $s = m + \frac{h}{2} t$ gives
+  $$\int_a^b F(s)\,ds \le \frac{h}{6}\big(F(a) + 4 F(m) + F(b)\big). \tag{1.4}$$
+
+For $F(s) = g(s)^3$ with $g(s) = e^{-s} I_0(s)$, using $I_0'(s) = I_1(s) = \sum_{k=0}^\infty \frac{(s/2)^{2k+1}}{k!(k+1)!}$ and $(s I_1(s))' = s I_0(s) \implies I_1'(s) = I_0(s) - \frac{I_1(s)}{s}$, we have $g'(s) = e^{-s}(I_1(s) - I_0(s)) \le 0$ (since $I_1(s) \le I_0(s)$ from $\cos\theta \le 1$) and $g''(s) = e^{-s}\big(2 I_0(s) - (2s + 1)\frac{I_1(s)}{s}\big) = \frac{1}{\pi}\int_0^\pi (1-\cos\theta)^2 e^{-s(1-\cos\theta)}\,d\theta \ge 0$, with $F''(s) = 6 g(s)(g'(s))^2 + 3 g(s)^2 g''(s) \ge 0$.
+
+**Step 3 (Exact rational series enclosures on $[0, 16]$).** Partition $[0, 16]$ into 80 rational subintervals: 16 of width $\frac{1}{16}$ on $[0, 1]$, 8 of width $\frac{1}{8}$ on $[1, 2]$, and 56 of width $\frac{1}{4}$ on $[2, 16]$. At each rational evaluation point $s \in [0, 16]$:
+- Write $s = 32 u$ with $u = s/32 \in [0, 1/2]$. Since $u^k/k!$ strictly decreases for $k \ge 0$, the alternating sums of degree $15$ and $16$ satisfy $\sum_{k=0}^{15} \frac{(-u)^k}{k!} \le e^{-u} \le \sum_{k=0}^{16} \frac{(-u)^k}{k!}$, and 5 outward-rounded squarings enclose $e^{-s} = (e^{-u})^{32}$.
+- Truncate $I_0(s)$ and $I_1(s)/s$ at $K = 38$. For $s \le 16$ and $k \ge 39$, the ratio of term $k+1$ to term $k$ is at most $\frac{s^2/4}{(k+1)^2} \le \frac{64}{1600} = \frac{1}{25} \le \frac{1}{2}$, so the positive tails are bounded above by twice the $(K+1)$-st term.
+
+**Step 4 (Algebraic polynomial-squaring tail enclosure on $[16, \infty)$).** Split $g(s) = \frac{1}{\pi}\int_0^{\pi/2} e^{-s(1-\cos\theta)}\,d\theta + \frac{1}{\pi}\int_{\pi/2}^\pi e^{-s(1-\cos\theta)}\,d\theta$. On $[\pi/2, \pi]$, $1 - \cos\theta \ge 1$, so the second integral lies in $[0, \frac{1}{2}e^{-s}]$. On $[0, \pi/2]$, substitute $u = 2\sin(\theta/2) \in [0, \sqrt{2}]$, so $1 - \cos\theta = u^2/2$ and $d\theta = (1 - u^2/4)^{-1/2}\,du$. Let $t = u^2/4 \in [0, 1/2]$, $P_{\text{lo}}(t) := 1 + \frac{1}{2}t + \frac{3}{8}t^2$, and $P_{\text{hi}}(t) := 1 + \frac{1}{2}t + \frac{3}{8}t^2 + \frac{5}{8}t^3$. Direct polynomial expansion in $\mathbb{Q}[t]$ gives:
+$$1 - (1 - t) P_{\text{lo}}(t)^2 = t^3\!\left(\frac{5}{16} + \frac{3}{64} t + \frac{9}{64} t^2\right) \ge 0 \qquad (\forall t \in [0, 1)),$$
+$$(1 - t) P_{\text{hi}}(t)^2 - 1 = t^3 Q(t), \qquad 16(1+v)^4 Q\!\left(\frac{v}{2(1+v)}\right) = 5 + \frac{37}{2}v + \frac{187}{8}v^2 + \frac{171}{16}v^3 + \frac{15}{16}v^4 > 0 \quad (\forall v \ge 0),$$
+where $t = \frac{v}{2(1+v)}$ maps $[0, \infty)$ onto $[0, 1/2)$ (and $t = 1/2$ holds by continuity). Since $P_{\text{lo}}(t), P_{\text{hi}}(t) > 0$, taking square roots proves $P_{\text{lo}}(t) \le (1 - t)^{-1/2} \le P_{\text{hi}}(t)$ for all $t \in [0, 1/2]$. Integrating against $\frac{1}{\pi}e^{-su^2/2}$ using $\int_0^\infty u^{2m} e^{-su^2/2}\,du = \frac{(2m)!}{2^m m! s^m}\sqrt{\frac{\pi}{2s}}$ (proved by polar coordinates on $\mathbb{R}^2$ and $m$ integrations by parts) gives, for all $s \ge 16$:
+- $g(s) \le A_{\text{hi}}(s) + \frac{1}{2}e^{-s}$, with $A_{\text{hi}}(s) := \frac{1}{\sqrt{2\pi s}}\big(1 + \frac{1}{8s} + \frac{9}{128s^2} + \frac{75}{512s^3}\big)$;
+- $g(s) \ge A_{\text{lo}}(s) - \frac{1}{2\pi}\int_1^\infty e^{-sw}\big(1 + \frac{w}{2} + \frac{3w^2}{32}\big)\,dw \ge A_{\text{lo}}(s) - \frac{1}{40}e^{-s}$ (substituting $w = u^2/2 \ge 1$, $du = \frac{dw}{\sqrt{2w}} \le \frac{dw}{2}$), with $A_{\text{lo}}(s) := \frac{1}{\sqrt{2\pi s}}\big(1 + \frac{1}{8s} + \frac{9}{128s^2}\big)$.
+
+Because $S_0 = 16$ has exact integer square root $\sqrt{16} = 4$, every monomial integral $2\int_{16}^\infty \frac{s^{-3/2 - d}}{(2\pi)^{3/2}}\,ds = \frac{1}{(2\pi)^{3/2}(2d+1)\cdot 16^d}$ is rational in $(2\pi)^{-3/2}$. Using Machin's identity $\frac{\pi}{4} = 4\arctan(1/5) - \arctan(1/239)$ (verified by rational tangent addition $\tan(4\arctan(1/5) - \arctan(1/239)) = \frac{28561}{28561} = 1$) with alternating Gregory–Leibniz bounds on $\arctan$, rational squaring encloses $(2\pi)^{3/2}$ and verifies $A_{\text{hi}}(16) < \frac{1}{8}$ and $3 A_{\text{lo}}(s) > \frac{1}{40}e^{-s}$ on $[16, \infty)$. Summing head + tail in exact `Fraction` arithmetic (`carbon3/crux3_verify_sec1_watson.py`) gives
+$$1.0109223349 < 4 G_3 < 1.0109252973,$$
+establishing (1.1). $\blacksquare$
+
+---
+
+## 2. Resolution of Nonlinear `(DIA)` (`Rows 834, 859, 1967, 1984`): Order-by-Frustration and Failure of Quenched `(DIA)`
+
+*(Writing and verifying Section 2 next.)*

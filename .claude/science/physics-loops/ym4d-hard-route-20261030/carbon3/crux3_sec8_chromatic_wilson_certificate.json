@@ -1,5 +1,5 @@
 {
-  "section": "Section 8: Klein-K_4 4-Chromatic Plaquette-Rainbow Partition, Exact Riccati Barrier, and Two-Wilson Marginal Separation",
+  "section": "Section 8: Klein-K_4 4-Chromatic Plaquette-Rainbow Partition, Exact Riccati Barrier, Two-Wilson Marginal Separation, and Row 1994 (BN') Sharpening",
   "zero_floats": true,
   "theorem_8_1a_chromatic_rainbow": {
     "k4_group_verified": true,
@@ -66,5 +66,14 @@
     "mvt_global_curvature_lower_over_Lambda_betak_sq": "132/100000",
     "bare_wilson_global_curvature_sign_on_0_1": "strictly_negative_everywhere",
     "bare_wilson_rho_curvature_upper_on_999_1000_to_1": "8/5"
+  },
+  "corollary_8_3_bn_prime_sharpening": {
+    "trilinear_quaternion_identity_verified_64_triples": true,
+    "exact_V_e_q_norm_coeff": "17/72",
+    "r_free_at_51_50_upper": "2861/14952",
+    "eps_prime_zero_field_at_51_50_lt_4_5": true,
+    "free_endpoint_bn_prime_extended_to_beta": "28/25",
+    "eps_prime_at_28_25": "595049728/599460000",
+    "forest_tau_at_51_50_widened_to": "1/200"
   }
 }

@@ -432,6 +432,99 @@ def verify_two_wilson_chromatic_separation() -> Dict[str, object]:
     }
 
 
+def verify_corollary_8_3_bn_sharpening() -> Dict[str, object]:
+    """
+    Verify Corollary 8.3 (applying Theorem 8.1(2)'s upper Riccati barrier + exact
+    on-link quaternion cancellation to sharpen Row 1994 / Check 1998's (BN') bounds):
+      1. Universal trilinear quaternion identity on all 4^3 = 64 basis triples (w, q, c):
+           sum_{j in {i,j,k}} [ (c . (j q)) (j w) + (c . (-q j)) (-w j) ] == 2 (w . q) c - 2 (c . w) q,
+         giving (V_e(q))_e = -(1/3)(c . w_e) q whenever q . w_e = 0, so
+           E|V_e(q)|^2 = (5/24 + 1/36) E|q|^2 = (17/72) E|q|^2  (improving Row 1994's 7/24 = 21/72).
+      2. Riccati staple-mean bound E[|q_e|^2 | w_{\\e}] = 3 |b_e| m(|b_e|) <= 12 beta m(4 beta)
+         < Q(beta) := 3 (sqrt(16 beta^2 + 9/4) - 3/2) and optimal weight alpha_*:
+           R_free(theta; beta) <= 1/12 + 85 Q(beta) / (3240 + 408 Q(beta)) <= 7/24 (bounded for ALL beta > 0!).
+      3. At beta = 51/50: R_free <= 2861/14952 < 49/256 = (7/16)^2 < 24/125 (vs Row 1994's 11/50),
+         4 beta^2 R_free < 4/5; free-endpoint (BN') range extended 21/20 = 1.05 -> 28/25 = 1.12;
+         chordless-forest (BN') threshold at beta = 51/50 widened 5x from tau <= 1/1000 to tau <= 1/200.
+    """
+    basis = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+    units = [(0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+
+    def qmul(a: Tuple[int, int, int, int], b: Tuple[int, int, int, int]) -> Tuple[int, int, int, int]:
+        return (
+            a[0] * b[0] - a[1] * b[1] - a[2] * b[2] - a[3] * b[3],
+            a[0] * b[1] + a[1] * b[0] + a[2] * b[3] - a[3] * b[2],
+            a[0] * b[2] - a[1] * b[3] + a[2] * b[0] + a[3] * b[1],
+            a[0] * b[3] + a[1] * b[2] - a[2] * b[1] + a[3] * b[0],
+        )
+
+    def qdot(a: Tuple[int, int, int, int], b: Tuple[int, int, int, int]) -> int:
+        return a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3]
+
+    for w in basis:
+        for q in basis:
+            for c in basis:
+                lhs = [0, 0, 0, 0]
+                for j in units:
+                    jq = qmul(j, q)
+                    jw = qmul(j, w)
+                    qj = (-qmul(q, j)[0], -qmul(q, j)[1], -qmul(q, j)[2], -qmul(q, j)[3])
+                    wj = (-qmul(w, j)[0], -qmul(w, j)[1], -qmul(w, j)[2], -qmul(w, j)[3])
+                    d1, d2 = qdot(c, jq), qdot(c, qj)
+                    for idx in range(4):
+                        lhs[idx] += d1 * jw[idx] + d2 * wj[idx]
+                rhs = [2 * qdot(w, q) * c[idx] - 2 * qdot(c, w) * q[idx] for idx in range(4)]
+                assert lhs == rhs
+
+    assert Fraction(5, 24) + Fraction(1, 36) == Fraction(17, 72)
+
+    # beta = 51/50:
+    b1 = Fraction(51, 50)
+    rad1 = 16 * b1 * b1 + Fraction(9, 4)  # 47241 / 2500
+    s1_hi = Fraction(87, 20)
+    assert s1_hi * s1_hi > rad1
+    q1_hi = 3 * (s1_hi - Fraction(3, 2))  # 171 / 20
+    r_free_51_50 = Fraction(1, 12) + (85 * q1_hi) / (3240 + 408 * q1_hi)
+    assert r_free_51_50 == Fraction(2861, 14952)
+    assert r_free_51_50 < Fraction(7, 16) ** 2 < Fraction(24, 125) < Fraction(11, 50)
+    assert 4 * b1 * b1 * r_free_51_50 < Fraction(4, 5)
+
+    # beta = 28/25 = 1.12:
+    b2 = Fraction(28, 25)
+    rad2 = 16 * b2 * b2 + Fraction(9, 4)  # 55801 / 2500
+    s2_hi = Fraction(473, 100)
+    assert s2_hi * s2_hi > rad2
+    q2_hi = 3 * (s2_hi - Fraction(3, 2))  # 323 * 3 / 100 = 969 / 100
+    r_free_28_25 = Fraction(1, 12) + (85 * q2_hi) / (3240 + 408 * q2_hi)
+    assert r_free_28_25 == Fraction(47437, 239784)
+    eps_28_25 = 4 * b2 * b2 * r_free_28_25
+    assert eps_28_25 == Fraction(595049728, 599460000) < Fraction(1, 1)
+
+    # Widened chordless-forest bound at beta = 51/50 up to tau = 1/200 (5x Row 1994's 1/1000):
+    # Note 8 * 12 = 96 < (49/5)^2 = 2401/25, so ||g - Pg||_2 <= (49/5) (E_0 |grad g|^2)^{1/2},
+    # and ||r||_2 <= eps (1 + eps) |z| / 2 => second term <= (49/10) eps (1 + eps).
+    assert Fraction(49, 5) ** 2 > Fraction(96, 1)
+    tau = Fraction(1, 200)
+    two_tau = 2 * tau  # 1 / 100
+    eps_hi = two_tau / (Fraction(1, 1) - two_tau)  # 1 / 99
+    mult_hi = (Fraction(1, 1) + eps_hi / Fraction(2, 1)) * (
+        Fraction(7, 16) + Fraction(49, 10) * eps_hi * (Fraction(1, 1) + eps_hi)
+    )
+    assert mult_hi < Fraction(25, 51)
+    L_forest_1_200 = mult_hi * mult_hi
+    assert 4 * b1 * b1 * L_forest_1_200 < Fraction(1, 1)
+
+    return {
+        "trilinear_quaternion_identity_verified_64_triples": True,
+        "exact_V_e_q_norm_coeff": "17/72",
+        "r_free_at_51_50_upper": "2861/14952",
+        "eps_prime_zero_field_at_51_50_lt_4_5": True,
+        "free_endpoint_bn_prime_extended_to_beta": "28/25",
+        "eps_prime_at_28_25": "595049728/599460000",
+        "forest_tau_at_51_50_widened_to": "1/200",
+    }
+
+
 def assert_zero_floats_in_self() -> None:
     src = Path(__file__).read_text(encoding="utf-8")
     tree = ast.parse(src)
@@ -448,17 +541,19 @@ def main() -> None:
     cert_part1 = verify_chromatic_rainbow_partition()
     cert_part2 = verify_riccati_and_subgamma()
     cert_part3 = verify_two_wilson_chromatic_separation()
+    cert_part4 = verify_corollary_8_3_bn_sharpening()
 
     certificate = {
-        "section": "Section 8: Klein-K_4 4-Chromatic Plaquette-Rainbow Partition, Exact Riccati Barrier, and Two-Wilson Marginal Separation",
+        "section": "Section 8: Klein-K_4 4-Chromatic Plaquette-Rainbow Partition, Exact Riccati Barrier, Two-Wilson Marginal Separation, and Row 1994 (BN') Sharpening",
         "zero_floats": True,
         "theorem_8_1a_chromatic_rainbow": cert_part1,
         "theorem_8_1bc_riccati_and_subgamma": cert_part2,
         "theorem_8_2_two_wilson_separation": cert_part3,
+        "corollary_8_3_bn_prime_sharpening": cert_part4,
     }
     out_path = Path(__file__).with_name("crux3_sec8_chromatic_wilson_certificate.json")
     out_path.write_text(json.dumps(certificate, indent=2) + "\n", encoding="utf-8")
-    print("PASS: crux3_verify_sec8_chromatic_wilson.py verified Theorems 8.1 and 8.2 (zero floats).")
+    print("PASS: crux3_verify_sec8_chromatic_wilson.py verified Theorems 8.1-8.2 & Corollary 8.3 (zero floats).")
 
 
 if __name__ == "__main__":

@@ -141,7 +141,7 @@ We want independent approaches: develop your own line, not a summary of ours. Yo
 
 Only a few hard rules: label claims PROVED, CITED, ARGUED or GUESSED; nothing recalled or numerical is load-bearing; a statement equivalent to the target or to an open input is not progress, so say when a step only restates; use an obstruction only at its checked scope; a Monte Carlo result is a guide, never a proof step. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account, and Balaban for his papers. Your output file is library/gap-crux-sketch-neon.md; put any code, data or Lean under ym4d-crux-sketch-neon/. Create the output file first and add to it as you go. End with a line starting RESULT:.
 
-## Q7 [open]
+## Q7 [in progress 2026-12-01T23:06Z]
 
 - **Model:** Carbon.
 - **Output:** `library/gap-p4-slab-carbon.md`. Put any code, data or Lean under `ym4d-p4-slab-carbon/`.

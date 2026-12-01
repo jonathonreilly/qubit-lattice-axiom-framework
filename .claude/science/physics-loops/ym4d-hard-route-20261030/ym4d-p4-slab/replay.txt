@@ -1,0 +1,3 @@
+At beta=1 with identity exterior, 514/1000 < mean plaquette < 519/1000.
+The upper endpoint before display rounding passes 17 * upper^2 < 8.
+Lean 4.36.0 unavailable. Kernel replay pending.

@@ -48,7 +48,9 @@ Create the output file first and write your work into it as you go. Say which st
 
 ---
 
-## Q3 [in progress 2026-12-01T14:57Z]
+## Q3 [done 2026-12-01T18:16Z]
+
+*Lead: the Carbon session stopped on Google's quota after writing library/gap-gbn-carbon.md and agy-q3/ (uncommitted); the lead copied them to claude/ym4d-hard-route as FINISH row 2040.*
 
 - **Model:** Carbon, max effort.
 - **Output:** `library/gap-gbn-carbon.md`. Put any code, data or Lean files under `agy-q3/`.

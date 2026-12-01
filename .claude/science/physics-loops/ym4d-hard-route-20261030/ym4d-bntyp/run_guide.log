@@ -1,0 +1,20 @@
+memory free percent: 64  09:08Z
+{
+  "lock": {
+    "expires_at": "2026-12-01T10:08:17.461149+00:00",
+    "holder_id": "bntyp-1995",
+    "owner": "bntyp-1995",
+    "pid": 7105,
+    "purpose": "row 1995 GUIDE bntyp_guide.py",
+    "started_at": "2026-12-01T09:08:17.461149+00:00"
+  },
+  "status": "acquired"
+}
+beta 1.02 done 09:11Z
+beta 1.30 done 09:15Z
+beta 1.60 done 09:18Z
+all done 09:18Z
+{
+  "lock": null,
+  "status": "released"
+}

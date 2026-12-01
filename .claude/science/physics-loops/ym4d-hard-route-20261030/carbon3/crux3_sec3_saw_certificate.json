@@ -1,0 +1,36 @@
+{
+  "section": "Section 3: Self-Avoiding vs Non-Backtracking Path Series in (M-1r)",
+  "theorem_3_1_small_beta_escape": {
+    "all_beta_below_2_3_exceed_1_5": true,
+    "beta_one_sixth_zc_lower": "11/50",
+    "beta_unit_radius_threshold": "2/3662109375"
+  },
+  "theorem_3_2_irreducible_bridges": {
+    "counts_n_1_to_11": [
+      1,
+      4,
+      12,
+      36,
+      100,
+      296,
+      924,
+      3276,
+      12672,
+      52004,
+      217776
+    ],
+    "r_len10": "21/5",
+    "sum_at_21_5_len10_gt_1": true,
+    "sum_at_21_5_len10_dec": "1.008477",
+    "r_len11": "106/25",
+    "sum_at_106_25_len11_gt_1": true,
+    "sum_at_106_25_len11_dec": "1.003611",
+    "mu3_lower_bound": "106/25",
+    "inv_mu3_upper_bound": "25/106",
+    "unfolding_pairs_verified_SAW": 37,
+    "r_099_lower": "19800/83267",
+    "r_1_lower": "6/25",
+    "r_1011_1000_lower": "2022000/8340707"
+  },
+  "all_checks_passed": true
+}

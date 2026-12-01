@@ -132,7 +132,7 @@ Here the supremum over y = y_1 in abar is used, as (2.2) requires. Adding T1 and
 
 *Closing the recursion.* Suppose kappa_(n-1) is admissible for Q_(n-1)^z with alpha norm(kappa_(n-1)) < 1. Start from any finite admissible kappa^(0) for Q_n^z and iterate kappa^(j+1) := abar + kappa^(j) kappa_(n-1) abar. Every kappa^(j) is admissible (claim). The map is an affine contraction in operator norm, so kappa^(j) converges to abar (1 - kappa_(n-1) abar)^(-1), which is admissible by (C3) and has norm at most alpha/(1 - alpha norm(kappa_(n-1))).
 
-*Base and induction.* For n = 1, (I1) gives that beta rho_(beta(x + z)) (or beta rho_(beta x)) is admissible for Q_1^z at the point x; so bbar is admissible, with norm b_0 <= k_1. The map g(k) = alpha/(1 - alpha k) is increasing on [0, 1/alpha), fixes kappa_- and kappa_+, and kappa_+ < 1/alpha (since kappa_+ = 1/alpha - kappa_-). If kappa_- <= k_1 < kappa_+ then k_n decreases to kappa_-; if k_1 < kappa_- then k_n increases to kappa_-; in both cases alpha k_n < alpha kappa_+ < 1, and the convergence is geometric with ratio g'(k) = k_n k_(n+1) -> kappa_-^2 < 1 (from g(k) - kappa_- = alpha^2 (k - kappa_-)/((1 - alpha k)(1 - alpha kappa_-))). Induction with the closing step gives (a).
+*Base and induction.* For n = 1, (I1) gives that beta rho_(beta(x + z)) (or beta rho_(beta x)) is admissible for Q_1^z at the point x; so bbar is admissible, with norm b_0 <= k_1. The map g(k) = alpha/(1 - alpha k) is increasing on [0, 1/alpha), fixes kappa_- and kappa_+, and kappa_+ < 1/alpha (since kappa_+ = 1/alpha - kappa_-). If kappa_- <= k_1 < kappa_+ then k_n decreases to kappa_-; if k_1 < kappa_- then k_n increases to kappa_-; in both cases alpha k_n < alpha kappa_+ < 1, and the convergence is geometric: g(k) - kappa_- = alpha^2 (k - kappa_-)/((1 - alpha k)(1 - alpha kappa_-)) = g(k) kappa_- (k - kappa_-), so the error is multiplied by k_(n+1) kappa_-, which is below 1 from the first step (k_(n+1) < kappa_+ = 1/kappa_-) and tends to kappa_-^2. Induction with the closing step gives (a).
 
 *(b).* As n -> infinity at fixed Lambda, grad_e Q_n^free f(x) and Q_n^free abs(grad_(e') f)^2 (x) converge to the same quantities for P (row 1992, 3.3 Limit; check 1993, Sections 3 and 6). The admissible matrices of (a) have bounded norms; a limit point is admissible for P by (C3) and has norm at most lim k_n = kappa_-. Then (C2) gives the pointwise contraction with factor kappa_-^2, and kappa_- + 1/kappa_- = 1/alpha gives kappa_- = e^(-omega) with cosh(omega) = 1/(2 alpha). The spectral bound and the covariance bound follow as in Theorem BN (c), (d) of row 1992 (integrate the contraction against nu for an eigenfunction). QED
 
@@ -271,7 +271,17 @@ Status: step 6 done.
 **Lemma F1.** For every theta, link e and unit c: rho_theta(e, e) >= Var_theta(<c, w_e>) / (1 - E_theta <c, w_e>^2)^(1/2).
 Proof. u = <c, w_e> depends on the link e only, so Var(u) = E<grad_e u, grad_e psi_(e,c)> <= (E abs(grad_e u)^2)^(1/2) rho_theta(e, e), and abs(grad_e u)^2 = 1 - <c, w_e>^2 on S^3. QED
 
-So alpha >= abar(e, e) >= beta sup over (x, y, Q) of the mean over y_2 of Var_theta(u)/(1 - E_theta u^2)^(1/2) (Jensen), and b_0 >= the same without the mean at the base fields. At theta = 0 the ratio is (1/4)/(3/4)^(1/2), which is row 1992's floor eps' >= beta^2/3. But theta = beta(x + y_2) = 0 needs y_2 = -x on every link, and y_2 is drawn from a law with a density. **So the zero-field floors of row 1992 (SU(2): beta >= 3^(1/2); U(1): beta >= 2^(-1/2)) are not floors of (TN).** Example (PROVED given rows 814/824 as used in check 1993, L129): in the model with the spatial plaquettes switched off, Lambda(theta) <= 1/12 for every theta, with equality at theta = 0; so 4 alpha^2 <= beta^2/3 there, and the inequality is strict as soon as Lambda(theta) < 1/12 on a set of positive measure of second neighbours (ARGUED: a tilted sphere has smaller variance; not proved here). Then (TN-a) holds at beta = 3^(1/2), where (BN') fails. This agrees with the fact that this model has cylinder decay at every beta where Proposition W applies (check 1993, L132).
+So alpha >= abar(e, e) >= beta sup over (x, y, Q) of the mean over y_2 of Var_theta(u)/(1 - E_theta u^2)^(1/2) (Jensen), and b_0 >= the same without the mean at the base fields. At theta = 0 the ratio is (1/4)/(3/4)^(1/2), which is row 1992's floor eps' >= beta^2/3. But theta = beta(x + y_2) = 0 needs y_2 = -x on every link, and y_2 is drawn from a law with a density. **So the zero-field floors of row 1992 (SU(2): beta >= 3^(1/2); U(1): beta >= 2^(-1/2)) are not floors of (TN) as proved lines.** They return in a weaker form, because x and y are independent suprema: the choice x = -y gives theta = beta(y_2 - y), a field that is small where y_2 stays close to y.
+
+Example, the model with the spatial plaquettes switched off (check 1993's separation model; one link, fibre S^3, m_theta the law exp(abs(theta) cos) on S^3, and Q_n(y, .) = the same law with parameter beta y for every n, because the top eigenvector is constant). PROVED given rows 814/824 as used in check 1993, L129: Lambda(theta) <= 1/12 for every theta, with equality at theta = 0, so 4 alpha^2 <= beta^2/3. GUIDE (`ym4d-bntyp/product_guide.py`, output `product_guide.out`; control at zero field 1/12 to 8 digits; one second): the response decreases with abs(theta) (transverse part 0.0764, 0.0609, 0.0452 at abs(theta) = 1, 2, 3), the worst pin is x = -y at every beta, and
+
+| beta | 1.02 | 1.5 | 3^(1/2) | 2.0 | 2.5 | 3.0 |
+|---|---|---|---|---|---|---|
+| 4 alpha^2 of (TN-a) | 0.305 | 0.601 | 0.768 | 0.977 | 1.41 | 1.90 |
+| supremum form beta^2/3 | 0.347 | 0.750 | 1.000 | 1.333 | 2.08 | 3.00 |
+| base b_0 (needed below kappa_+) | 0.281 (3.32) | 0.394 (2.10) | 0.443 (1.69) | 0.494 (1.17) | | |
+
+So in this model (TN) holds a little beyond the floor of (BN') (to beta near 2.03 against 1.732) and then fails, although the model has cylinder decay at least up to beta = 12^(1/2) by Proposition W (check 1993, L132). Reading: the lead's expectation that the typical form "must still fail where row 1992's floors bind" holds approximately, through the pair x = -y; the supremum over the middle slice y, which Theorem OBS shows cannot be removed in the class C, is what the criterion pays here (an antipodal middle slice has probability of order e^(-2 beta) per link under Q(x, .)).
 
 ### 5.3 A floor from the conclusion: the rate is at most the static pair energy (PROVED)
 
@@ -297,7 +307,32 @@ Consequences. (1) e_t > 0 for beta > 0, and e_t >= 1 - 2/beta (CITED: (GD2) of r
 | beta < 1/10 | holds (pointwise curvature; row 1992 Attack 1) | scalar form holds; matrix form not derived here |
 | 51/50 | open; holds for zero field, matchings, small forests (rows 1994, 1999); GUIDE margin 1.7 | open; implied by the matrix supremum form; GUIDE in Section 6 |
 | 1.19 to 3^(1/2) | refuted at GUIDE level (pattern a) | not refuted by a proved line; GUIDE in Section 6 |
-| >= 3^(1/2) | false (zero-field floor) | the zero-field floor does not apply (5.2); margin at most 4/beta^2 for beta > 2 (5.3) |
+| >= 3^(1/2) | false (zero-field floor) | no proved floor at a named beta (5.2); in the product model it fails from about 2.03 (GUIDE); margin at most 4/beta^2 for beta > 2 (5.3, PROVED given (GD2)) |
 | U(1), beta >= 2^(-1/2) | false (zero-field floor) | false in the Coulomb phase by its conclusion (RECALLED physics); false for the free photon (PROVED) |
 
 Status: step 7 done.
+
+## 7. Scope, classes and what is left (step 9, written 09:13Z; Section 6 is inserted above when its runs end)
+
+**Which form of the target.** Theorem TN-M1r gives the infinite-volume form along the time axis: (1) the cylinder state of every spatial torus from (TN-free); (2) every Gibbs limit of the tori from (TN) with the family Qfam_all, by check 1993, Section 10. Nothing is proved for a finite time period.
+
+**What the row asked, item by item.**
+- "A gradient contraction in which the constant is a response matrix averaged over the integrated neighbour slice in both terms": Theorem TN, with the average over the second neighbour y_2 in both terms, entry by entry. The middle slice y_1 and the pin stay worst case.
+- "So that the hypothesis reads a typical neighbour pair and not the worst pair": not reached, and Theorem OBS shows that it cannot be reached by any argument valid in the class C: there the constant with one neighbour worst and the other typical (Lambda_AV), and the constant with both typical, are below the threshold while the gap is arbitrarily small. What Theorem TN does remove is the exact pair (h, h^g): the field is beta(h + y_2) with y_2 drawn one step from h^g (Section 6 measures the difference).
+- "Prove that it implies (M-1r) in the infinite-volume form with the quantifiers of the item": Theorem TN-M1r (2).
+- "Say at which couplings its floors allow it": Section 5.5. No proved window. The zero-field floors of row 1992 do not transfer as proved lines; Proposition F2 bounds the rate by the static pair energy and closes the margin like 4/beta^2.
+- "Or prove an obstruction for an exactly quantified class of averaged recursions": Theorem OBS (class C; hypotheses that are bounds on Lambda_AV or on Lambda_stat; ARGUED for every finite moment).
+
+**The classes that row 1992 had to avoid.** Theorem TN is of the same kind as Theorem BN': its input is an inequality for every test function of the explicit both-neighbours laws, now averaged over a kernel of the chain. The averaging kernels Q_n^z are not explicit (they contain the unknown one-sided marginals), except Q_1^z = m_(beta(y + z)) and Q_1^free = m_(beta y). So (TN-a) is not a statement about one explicit three-dimensional law; this is a cost against (BN'). A sufficient explicit form: replace the mean over Q_n^z(y, .) by the supremum over its conditional laws m_(beta(y + y_3)) (the law of y_2 given y_1 = y and y_3), which gives
+
+    abar(e, e')^2 <= beta^2 sup over x in M and over the laws mu = m_(beta(y + y')) (y, y' in M) and mu = m_(beta y) (y in M) of the integral of mu(dy_2) rho_(beta(x + y_2))(e, e')^2,      (7.1)
+
+a statement about pairs of explicit three-dimensional laws only: **the both-neighbours response, averaged over a second neighbour that is itself drawn from a both-neighbours law.** Proof of (7.1): for n >= 2 the first free slice of Q_n^z(y, .), given the slice after it, has the law m_(beta(y + y')) by (i) of 3.1; Q_1^z(y, .) = m_(beta(y + z)); Q_1^free(y, .) = m_(beta y); then the tower property. So the right side of (7.1) with norm < 1/2, and (TN-b), imply (TN) for Qfam_all. The candidate worst case is y = y' = h^g with x = h (case A2 of Section 6). It is the form to attack.
+
+**Lean and computation.** Sections 3 and 5 are hand arguments with no computed step. Section 4 has one computed step (the closed inequalities of Steps 5 and 6): exact fractions in `ym4d-bntyp/obs_constants.py`, and `ym4d-bntyp/ObsConstants.lean` (Lean 4.36.0, Init only, every theorem by `decide`; compiled on this machine in 0.4 s; `#print axioms` for the two largest: no axioms). The analytic steps of Section 4 (hidden spins, Griffiths' inequality, the bound (4.1), the trace limit) are hand arguments. All Monte Carlo and grid runs are GUIDE and carry no proof weight.
+
+**Open after this row.**
+1. (TN) or (7.1) at one rational beta_1 > 1011/1000. No tool on file bounds the influence matrix rho_theta of a three-dimensional gauge law at beta near 1 (rows 1994, 1999 bound the scalar response for zero field, matchings and small forests; their integration-by-parts identities are link-local and may give entries of rho_theta: not tried here).
+2. A form between Theorem TN and Theorem OBS: a weight on the middle slice (a Lyapunov function omega with E[ a(x, y_2)^2 omega(y_2) m_theta(omega) | y_1 ] <= c omega(y_1)) in place of the supremum over y_1. Theorem OBS shows that the weight must see the well of y_1 relative to the pin. Not built.
+3. The recursion on gauge-invariant functions only (Proposition F2 shows what the present one pays: the static pair energy).
+4. The matrix norm in (TN-a) loses against the scalar response for sign-changing responses (Remark 3 of 3.2); a signed (operator-valued) form with the same average is not built.

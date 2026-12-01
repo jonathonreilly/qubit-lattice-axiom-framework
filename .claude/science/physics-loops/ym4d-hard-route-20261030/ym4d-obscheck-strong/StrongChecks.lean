@@ -77,7 +77,7 @@ theorem headUpper : 10^15 * headNum 110 < 946920913968532 * headDen 110 := by de
 def atanSum (q terms : Nat) : Rat :=
   (List.range terms).foldl (fun acc j =>
     let den := (2*j+1) * q^(2*j+1)
-    let term := (1 : Rat) / (den : Rat)
+    let term : Rat := mkRat 1 den
     if j % 2 == 0 then acc + term else acc - term) 0
 
 theorem machinLower : (314159/100000 : Rat) < 16 * atanSum 5 12 - 4 * atanSum 239 5 := by
@@ -92,15 +92,13 @@ theorem tailDenLower : cLo^2 < (2*(314159/100000 : Rat))^3 := by decide +kernel
 theorem tailDenUpper : (2*(314160/100000 : Rat))^3 < cHi^2 := by decide +kernel
 
 -- The j-th entry is 512 p_j. Sum the integrated cubic monomials at s=16.
-def tailSeries (coeff : List Nat) : Rat := Id.run do
-  let mut total : Rat := 0
-  for (a, i) in coeff.zipIdx do
-    for (b, j) in coeff.zipIdx do
-      for (c, k) in coeff.zipIdx do
+def tailSeries (coeff : List Nat) : Rat :=
+  let idx := coeff.zipIdx
+  idx.foldl (fun t1 (a, i) =>
+    idx.foldl (fun t2 (b, j) =>
+      idx.foldl (fun t3 (c, k) =>
         let d := i+j+k
-        let den := 512^3 * (2*d+1) * 16^d
-        total := total + ((a*b*c : Nat) : Rat) / (den : Rat)
-  return total
+        t3 + mkRat ((a*b*c : Nat) : Int) (512^3 * (2*d+1) * 16^d)) t2) t1) 0
 
 def tailLo : Rat := tailSeries [512,64,36] / cHi - 3/(1280*5000000)
 def tailHi : Rat := tailSeries [512,64,36,75] / cLo + 1/(4*5000000)

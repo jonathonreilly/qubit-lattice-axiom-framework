@@ -70,7 +70,7 @@ theorem lowDegree :
     (scaledTaylor 1 2).2 = [21, 8, 1] ∧ identityPair 0 = (1, 0) := by
   decide +kernel
 
-/-- Bounds for the true mark from the positive degree-31 core and its
+/- Bounds for the true mark from the positive degree-31 core and its
     Taylor remainder. Only the cleared integer comparisons are formalized. -/
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 4000000 in

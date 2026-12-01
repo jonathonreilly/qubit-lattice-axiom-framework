@@ -236,13 +236,13 @@ Together, for every n >= 2 and every pin x:   E[ e^(-c abs(x + y_2)) | y_0 = x ]
 
 **Step 6 (conclusion).** By (4.1) and (4.2), a^2 Lambda_AV <= 1 + C_T (5 e^(-8t/25) + 2 e^(-43t/150)). With T^2 = 2t/5: C_T e^(-43t/150) <= (8t/5)( 3 e^(-43t/150) + (2 pi)^(1/2) (2t/5)^(1/2) e^(-13t/150) ), and 13/150 > 0, 8/25 > 43/150, so the bracket tends to 0; the function is decreasing for t >= 200 (its logarithmic derivative is at most 3/(2t) - 13/150 < 0). At t = 200: e^(-13 t/150) = e^(-52/3) < e^(-17) < 2^(-24), (2 pi)^(1/2) (80)^(1/2) < 23, so C_T (5 e^(-8t/25) + 2 e^(-43t/150)) <= 7 C_T e^(-43t/150) < 7 * 320 * (3 * 2^(-80) + 23 * 2^(-24)) < 7 * 320 * 24 * 2^(-24) < 4 * 10^(-3) (using 5 e^(-8t/25) <= 5 e^(-43t/150)). So 4 beta^2 Lambda_AV <= (4 beta^2/a^2)(1 + 4 * 10^(-3)) = (16/25)(1.004). This is (i). The arithmetic (e^17 > 2^24 from e > 2718/1000; the products) is in `ym4d-bntyp/obs_constants.py` with exact fractions. (iii) follows from (i) and (ii): for eta = 0.65 the hypothesis holds for all t >= 200 and r_1 tends to 1. The value 0.52: cosh(omega) = 0.65^(-1/2) gives e^(-omega) = (1 - 0.35^(1/2))/0.65^(1/2) < 0.52 (checked with rational bounds in the script). QED
 
-Remarks. (1) The fibre R is not compact; the proofs of BN' and TN apply to Gaussian-dominated weights (check 1993, Section 5, treats the Gaussian case), and the obstruction concerns the implication, not the regularity of the class. (2) Moments. The same estimates bound the mean of R^p only for p < (8/25)/(1/5) = 8/5. For the general ratio a/beta = r + 1/r the exponents are 2 J_1 = 2 b^2 r (a^2 - 4 beta^2)^(-1/2) for a kink of the infinite chain and b^2/(2a) for the barrier, with ratio 4 r (1 + r^2)/(1 - r^2), which is unbounded as r -> 1, while the typical value 4 beta^2/a^2 = 4/(r + 1/r)^2 stays below 1. So (ARGUED) for every finite p there are parameters for which the L^p mean of the response is small and the gap tends to 0: no finite moment of the response under the chain is a sufficient hypothesis in C. This bears on the averaged influence matrices of Chazottes, Collet and Redig (L^p averages; row 1996): in C their analogue needs p = infinity in the middle slice. (3) What is specific to the Wilson chain is not used and not excluded: the obstruction is for arguments valid in all of C.
+Remarks. (1) The fibre R is not compact; the proofs of BN' and TN apply to Gaussian-dominated weights (check 1993, Section 5, treats the Gaussian case), and the obstruction concerns the implication, not the regularity of the class. (2) Moments. The same estimates bound the mean of R^p only for p < (8/25)/(1/5) = 8/5. For the general ratio a/beta = r + 1/r the exponents are 2 J_1 = 2 b^2 r (a^2 - 4 beta^2)^(-1/2) for a kink of the infinite chain and b^2/(2a) for the barrier, with ratio 4 r (1 + r^2)/(1 - r^2), which is unbounded as r -> 1, while the typical value 4 beta^2/a^2 = 4/(r + 1/r)^2 stays below 1. So (ARGUED) for every finite p there are parameters for which the L^p mean of the response is small and the gap tends to 0: no finite moment of the response under the chain is a sufficient hypothesis in C. This bears on the averaged influence matrices of Chazottes, Collet and Redig (L^p averages; row 1996): in C their analogue needs p = infinity in the middle slice. (3) What is specific to the Wilson chain is not used and not excluded: the obstruction is for arguments valid in all of C. (4) The value eta = 0.65 is not special. GUIDE (Section 6, last paragraph): with a = 3.6333 beta the same model has an averaged constant near 0.31 for every pin and a gap below 10^(-5). The grid run also shows the true kink exponent 8t/3 at a = 5 beta/2 (the proof uses the bound 8t/25), so there the mean of R^p is small for p up to about 13.
 
 Status: step 5 written. Next: script for the constants and a GUIDE check of the model on a grid (step 6).
 
 ### 4.2 Checks of Section 4 (step 6, written 09:06Z)
 
-**Exact constants.** `ym4d-bntyp/obs_constants.py` (Python fractions, no floating point in the assertions) checks every rational number of Steps 5 and 6: q = 2 beta, r = 1/2, the row sums 2/(3 beta), the tails 1/48 and 1/24, gamma_1 >= 31/48, gamma_2 >= 5/8, a gamma_1 = 155/96 > 4/3, kappa = 43/150, 8/25 > 43/150, the barrier exponent 1/5, e^17 > 2^24 and e^57 > 2^80 from e > 2718/1000, 2 pi 80 < 23^2, the total 3.08 * 10^(-3) < 4 * 10^(-3), and e^(-omega) < 0.52. Output: "all checks pass". A Lean replay of the closed integer inequalities is in `ym4d-bntyp/ObsConstants.lean` if the Lean step below is reported as done; otherwise this arithmetic is a hand step with a script, labelled gap for Lean.
+**Exact constants.** `ym4d-bntyp/obs_constants.py` (Python fractions, no floating point in the assertions) checks every rational number of Steps 5 and 6: q = 2 beta, r = 1/2, the row sums 2/(3 beta), the tails 1/48 and 1/24, gamma_1 >= 31/48, gamma_2 >= 5/8, a gamma_1 = 155/96 > 4/3, kappa = 43/150, 8/25 > 43/150, the barrier exponent 1/5, e^17 > 2^24 and e^57 > 2^80 from e > 2718/1000, 2 pi 80 < 23^2, the total 3.08 * 10^(-3) < 4 * 10^(-3), and e^(-omega) < 0.52. Output: "all checks pass". A Lean replay of the closed integer inequalities is in `ym4d-bntyp/ObsConstants.lean` (Lean 4.36.0, Init only, eleven theorems by `decide`, compiled here in 0.4 s; `#print axioms` on the two largest shows no axioms).
 
 **GUIDE (no proof weight): the model on a grid.** `ym4d-bntyp/obs_guide.py`, criteria G1 to G3 in its header, written before the first run; beta = 1, a = 5/2, grid step 0.02, under one second, no lock needed. Output `ym4d-bntyp/obs_guide.out` (third run; the first two outputs are kept as `obs_guide_run1.out`, `obs_guide_run2.out`: run 1 had a cancellation in the tail integral, an underflow in Omega and a wrong printed prediction for the gap; run 2 had a rectangle-rule bias of 1.7 percent in R; both faults are in the quadrature, not in the model). The response is computed from the general one-dimensional formula, not from the mixture algebra of Step 4.
 
@@ -305,14 +305,50 @@ Consequences. (1) e_t > 0 for beta > 0, and e_t >= 1 - 2/beta (CITED: (GD2) of r
 | Coupling | (BN') of row 1992 | (TN) |
 |---|---|---|
 | beta < 1/10 | holds (pointwise curvature; row 1992 Attack 1) | scalar form holds; matrix form not derived here |
-| 51/50 | open; holds for zero field, matchings, small forests (rows 1994, 1999); GUIDE margin 1.7 | open; implied by the matrix supremum form; GUIDE in Section 6 |
-| 1.19 to 3^(1/2) | refuted at GUIDE level (pattern a) | not refuted by a proved line; GUIDE in Section 6 |
+| 51/50 | open; holds for zero field, matchings, small forests (rows 1994, 1999); GUIDE margin 1.7 | open; implied by the matrix supremum form; GUIDE lower bound 0.37 for (2 alpha)^2 (Section 6) |
+| 1.19 to 1.35 | refuted at GUIDE level (pattern a) | not refuted (GUIDE lower bound 0.84 at 1.30) |
+| 1.35 or 1.5 to 3^(1/2) | refuted at GUIDE level | refuted at GUIDE level at 1.60 (2.31 for the explicit form (7.1), 1.22 for the free family) |
 | >= 3^(1/2) | false (zero-field floor) | no proved floor at a named beta (5.2); in the product model it fails from about 2.03 (GUIDE); margin at most 4/beta^2 for beta > 2 (5.3, PROVED given (GD2)) |
 | U(1), beta >= 2^(-1/2) | false (zero-field floor) | false in the Coulomb phase by its conclusion (RECALLED physics); false for the free photon (PROVED) |
 
 Status: step 7 done.
 
-## 7. Scope, classes and what is left (step 9, written 09:13Z; Section 6 is inserted above when its runs end)
+## 6. GUIDE runs for the Wilson chain: the second neighbour drawn from a kernel (step 8, written 09:19Z; no proof weight)
+
+**Lemma F3 (PROVED; what a linear mode measures for the matrix hypothesis).** For every unit z in (R^4)^E (or a normalised complex Fourier mode), every x, y and every kernel Q of the family:
+
+    norm(abar)^2 >= beta^2 integral of Q(y, dy_2) Lambda_z(beta(x + y_2)),     Lambda_z(theta) := <u_z, (-L_theta)^(-1) u_z> >= Var_theta(<z, w>)^2 / E_theta abs(grad <z, w>)^2.
+
+Proof. psi_z = sum_e psi_(e, z_e), so (E abs(grad_(e') psi_z)^2)^(1/2) <= sum_e abs(z_e) rho_theta(e, e'). Square, sum over e', integrate over y_2 and use Minkowski's inequality in L^2(Q(y, .)) for each e': the result is at most sum_(e') ( sum_e abs(z_e) abar(e, e')/beta )^2 <= norm(abar)^2/beta^2. QED
+So a mode z fixed in advance gives a lower bound for (2 alpha)^2 = 4 norm(abar)^2 through the mean over y_2 of 4 beta^2 V_z^2/D_z. In the runs the mode is a Fourier mode chosen on the first half of one run for one draw of y_2; the bound for the mean over y_2 then assumes that V_z and D_z of a Fourier mode self-average over the torus (GUIDE assumption).
+
+**Runs.** Script `ym4d-bntyp/bntyp_guide.py` (criteria T0 to T2 in its header, written before the first run; it imports the heat bath of row 1992's `ym4d-ec/bn_guide.py` and subtracts the mode mean at every momentum). Batch `ym4d-bntyp/run_guide.sh` under the numeric lock (acquired 09:08Z, released 09:18Z, both by `date -u`), memory free 64 percent at the start, one thread, 6^3 torus, 20000 sweeps after 1000, one draw of y_2 per case. Data `ym4d-bntyp/bntyp_L6.jsonl`; smoke test `bntyp_guide_smoke.out`.
+
+Frame: pin x = h (flat). Cases: a = control, y_2 = h^g exactly (row 1992's pattern a); A0: y = h, y_2 drawn from m_(beta y); A1: y = h^g, y_2 drawn from m_(beta y) (free end, n = 1; family Qfam_free); A2: y = y' = h^g, y_2 drawn from m_(beta(y + y')) (the candidate worst case of (7.1); family Qfam_all). eps_lb = 4 beta^2 V^2/D for the selected mode, measured on the second half (standard error over four segments); two selections (largest variance, largest ratio) agree within errors and the larger is shown (this choice biases the entry upward by a fraction of its error).
+
+| beta | zero-field floor beta^2/3 | a (pattern a, supremum form) | A0 | A1 | A2 |
+|---|---|---|---|---|---|
+| 1.02 | 0.347 | 0.580(21) | 0.346(7) | 0.353(8) | 0.374(5) |
+| 1.30 | 0.563 | 1.478(22) | 0.591(11) | 0.676(26) | 0.844(25) |
+| 1.60 | 0.853 | 4.49(17) | 0.680(10) | 1.225(39) | 2.31(6) |
+
+Mean link of the drawn y_2 along its frame: 0.20 to 0.32 (beta 1.02), 0.31 to 0.44 (1.30), 0.40 to 0.48 (1.60) for A0, A1; 0.45 to 0.56, 0.61 to 0.64, 0.70 to 0.71 for A2.
+
+**Verdicts (GUIDE).**
+- T0 passed: case a gives 0.580(21) at beta 1.02 (row 1992: 0.578(5)) and 1.478(22) at 1.30 (row 1992: 1.46 to 1.55).
+- beta = 1.02: with the second neighbour drawn, the enhancement of pattern a is gone: 0.35 to 0.37 against 0.58, at the level of the zero-field floor 0.347. (TN) is not refuted; this proves nothing about it.
+- beta = 1.30, where the supremum form is refuted (1.48): the drawn forms give 0.59 to 0.84, below 1. Not refuted.
+- beta = 1.60: T1 is met for A1 (1.225(39)) and A2 (2.31(6)). By Lemma F3 this refutes (TN-a) at GUIDE level at beta 1.60 for both families (self-averaging assumed).
+- So the lower bound for the hypothesis crosses 1 between 1.30 and 1.60 (for the explicit form (7.1), by linear interpolation of the logarithm, near 1.35; for the free family near 1.5), against 1.19 for the supremum form. **Theorem TN widens the window in which the criterion is not refuted from (1.011, 1.19) to about (1.011, 1.35); it does not carry the band far.** The mechanism of pattern a survives in weaker form: a second neighbour drawn one step from a twisted flat slice keeps a mean link of 0.5 to 0.7 in the twisted frame as beta grows.
+- Margin at 51/50: the largest lower bound found for 4 norm(abar)^2 is 0.374(5), so the room is at most a factor 2.7 in (2 alpha)^2 (1.63 in alpha), against 1.7 in eps' for (BN'). The gain is modest and at GUIDE level.
+
+Limits: linear Fourier modes only; one draw of y_2 per case; one torus size; three choices of (x, y, y'); the entrywise norm of abar can be larger than what a mode shows (Remark 3 of 3.2), so the true window can be shorter. A cleverer choice can only raise the bounds.
+
+**The two-well chain at other stiffness (GUIDE; `obs_guide.py a=...`, output `obs_guide_stiff.out`).** With a = 3.6333 beta (r = 0.3, typical value 4 beta^2/a^2 = 0.303): t = 32 gives gap 4.9e-6, stationary mean 0.303, worst pin 0.339; t = 40 gives gap 1.9e-7, worst pin 0.311. With a = 3 beta (typical 0.444): t = 12 gives gap 4.4e-5, worst pin 0.548. So counterexamples of class C exist at GUIDE level with an averaged constant near 0.31 for every pin; this is below every lower bound measured for the Wilson chain at beta >= 1.02. For small t the worst pin (x = 0, the top of the barrier) has a constant above 1; it falls below 1 only when t is large (16 for a = 3.6333 beta).
+
+Status: step 8 done.
+
+## 7. Scope, classes and what is left (step 9, first written 09:13Z)
 
 **Which form of the target.** Theorem TN-M1r gives the infinite-volume form along the time axis: (1) the cylinder state of every spatial torus from (TN-free); (2) every Gibbs limit of the tori from (TN) with the family Qfam_all, by check 1993, Section 10. Nothing is proved for a finite time period.
 
@@ -336,3 +372,39 @@ a statement about pairs of explicit three-dimensional laws only: **the both-neig
 2. A form between Theorem TN and Theorem OBS: a weight on the middle slice (a Lyapunov function omega with E[ a(x, y_2)^2 omega(y_2) m_theta(omega) | y_1 ] <= c omega(y_1)) in place of the supremum over y_1. Theorem OBS shows that the weight must see the well of y_1 relative to the pin. Not built.
 3. The recursion on gauge-invariant functions only (Proposition F2 shows what the present one pays: the static pair energy).
 4. The matrix norm in (TN-a) loses against the scalar response for sign-changing responses (Remark 3 of 3.2); a signed (operator-valued) form with the same average is not built.
+
+## 8. Summary
+
+| Statement | Label |
+|---|---|
+| The second term of the BN' recursion puts the response constant and the energy of f under one expectation (2.2); only the second neighbour can be integrated there | PROVED (identity and bound) |
+| Theorem TN: with influence coefficients rho_theta(e, e') of the both-neighbours law, the entrywise mean abar over the second neighbour (drawn from a kernel of the chain; pin and middle slice worst case) and the supremum matrix bbar: norm(abar) < 1/2 and norm(bbar) < kappa_+ give the pointwise gradient contraction with e^(-omega) = kappa_-, cosh(omega) = 1/(2 norm(abar)) | PROVED by hand, unchecked |
+| The supremum form is needed only below kappa_+ = e^(omega) > 1 (weak base condition) | PROVED |
+| Scalar forms: Corollary TN-S; Corollary MIX, 4 beta^2 (Lambda_AV Lambda_BN)^(1/2) < 1 and beta^2 Lambda_BN <= 1/2 give the contraction | PROVED |
+| Theorem TN-M1r: (TN-free) gives the cylinder decay; (TN) for the family with pinned ends gives (M-1r) in the infinite-time form for every Gibbs limit of the tori, m = omega_0, C = sup abs(F) sup abs(G) | PROVED implication (uses check 1993 Section 10 and Section 1, CITED, with the changes stated) |
+| Explicit sufficient form (7.1): the both-neighbours influence, averaged over a second neighbour drawn from a both-neighbours law | PROVED implication to (TN-a) |
+| Theorem OBS: in the two-well chain (slice weight e^(-a y^2/2) 2 cosh(b y), a = 5 beta/2, t = b^2/beta >= 200) the averaged constant is at most 0.65 for every pin and every chain length, and r_1 >= tanh(4t/25); so no criterion that reads Lambda_AV (one neighbour worst, one typical) or the stationary mean implies a gap in the class C | PROVED by hand (Griffiths' inequality rebuilt); constants by exact script and Lean; (iv) and the moment remark ARGUED |
+| Grid check of the two-well chain: gap 2 e^(-8t/3) to four digits, averaged constant 0.73 (t = 5) to 0.64 (t = 10) for the worst pin; averaged constant 0.31 at a = 3.6333 beta | GUIDE |
+| Lemma F1 (one-link floor of rho), Lemma F3 (a fixed mode bounds norm(abar) from below) | PROVED |
+| Proposition F2: every criterion that contracts all functions on M has e^(-omega) >= e_t (time-like plaquette mean); with (GD2) of row 1949 the margin of (TN-a) is at most 4/beta^2 and the rate at most -log(1 - 2/beta) | PROVED (GD2 CITED) |
+| The zero-field floors of row 1992 are not proved floors of (TN); the free photon fails (TN-a); compact U(1) fails it in the Coulomb phase by the conclusion | PROVED / PROVED / RECALLED physics |
+| Product model: (TN) holds to beta near 2.03 (BN' floor 1.732), fails above | GUIDE |
+| Wilson chain, second neighbour drawn (6^3): lower bound for (2 alpha)^2 is 0.37 at beta 1.02 (pattern a: 0.58), 0.84 at 1.30 (pattern a: 1.48), 2.3 at 1.60 | GUIDE (criteria fixed before the runs) |
+| (TN) or (7.1) at any beta_1 > 1011/1000 | **OPEN** |
+| (M-1r), (BN'), (EC), (PUR-io), (W), (CUB-SEED) | OPEN, unchanged; no band endpoint moved |
+
+**What the row gives.** The form that the row asked for exists only in part. The second neighbour can be integrated in both terms of the recursion, entry by entry in a link-by-link influence matrix (Theorem TN), and this gives (M-1r) in the infinite-time form from an averaged hypothesis. The middle slice and the pin cannot be averaged: Theorem OBS is a chain with the same structure in which every mean over the middle slice is small and the gap is as small as one likes. So a hypothesis that reads a typical neighbour pair is not a sufficient hypothesis for any argument that uses only the bilinear chain structure. At GUIDE level the gain of Theorem TN over (BN') is modest: the exact worst pair of row 1992 is removed (0.37 against 0.58 at beta 1.02), and the window in which the criterion is not refuted grows from about 1.19 to about 1.35 in beta.
+
+**Next step, if the lead wants one (my recommendation).** (1) A cross-provider check of Sections 3 and 4 (the recursion claim of 3.3, the closing step, Step 5 of 4.1). (2) Not a proof row on (TN) in general; the explicit form (7.1) at 51/50 is the three-dimensional statement to attack, with the link-local integration-by-parts identities of rows 1994 and 1999 as the first tool to try for the entries of rho_theta. (3) The weighted form of item 2 in Section 7 is the only route I see to a hypothesis that reads typical middle slices; Theorem OBS fixes what the weight must see.
+
+## 9. Log of steps (times from `date -u` when each step was written)
+
+- 08:42Z start (pinned 90723a64c). 08:57Z steps 1 and 2 written (reading, matches, the obstacle).
+- 08:59Z step 3 (Theorem TN). 09:00Z step 4 (Theorem TN-M1r). 09:03Z step 5 (Theorem OBS).
+- 09:06Z step 6 (exact constants script; grid check, three runs, the first two with quadrature faults, kept). Lean file compiled after that.
+- 09:08Z to 09:18Z GUIDE batch under the numeric lock (released). 09:09Z step 7 (floors; 5.2 revised after the product-model run). 09:13Z step 9 first written (Section 7). 09:19Z step 8 (Section 6). 09:20Z summary written.
+- Own re-read of Sections 3.1 to 3.3 and 4.1 after writing: one wording corrected in 3.3 (the ratio of convergence), Corollary MIX restated, (7.1) restated with its proof; no change to a theorem.
+- 09:20Z: the final state of `obs_guide.py` (after the stiffness option was added) re-run at t = 5 and 10 with a = 5 beta/2: same gap and constants as in the table of 4.2.
+- No subagent. No file outside `library/gap-bntyp-fable.md` and `ym4d-bntyp/` was written in the repository.
+
+RESULT: (M-1r) NOT PROVED; no band endpoint moved. PROVED by hand (author only, unchecked): Theorem TN - a link-by-link (influence matrix) form of row 1992's BN' recursion in which the second neighbour is integrated in BOTH terms: with rho_theta(e, e') the energy-norm response of link e' to a field at link e in the both-neighbours law, abar the entrywise L^2 mean of beta rho_(beta(x + y_2)) over y_2 drawn from a kernel of the chain (pin x and middle slice worst case) and bbar the supremum matrix, norm(abar) < 1/2 and norm(bbar) < e^(omega) give the pointwise gradient contraction e^(-2 omega), cosh(omega) = 1/(2 norm(abar)); for the family with pinned ends this gives (M-1r) in the infinite-time form for every Gibbs limit (Theorem TN-M1r, via check 1993 Section 10); explicit sufficient form (7.1) (a both-neighbours response averaged over a second neighbour drawn from a both-neighbours law); Corollary MIX (4 beta^2 (Lambda_AV Lambda_BN)^(1/2) < 1 suffices with beta^2 Lambda_BN <= 1/2). PROVED obstruction, Theorem OBS: for the class of chains with bilinear coupling, a hypothesis that averages over the middle slice too (one neighbour worst and one typical, or both typical) is NOT sufficient - the two-well chain with slice weight e^(-a y^2/2) 2 cosh(b y), a = 5 beta/2, has averaged constant <= 0.65 for every pin while r_1 >= tanh(4 b^2/(25 beta)) -> 1 (constants by exact script and Lean 4.36.0, no axioms; grid GUIDE agrees to four digits); so the form the row asked for ("reads a typical neighbour pair") is false as an implication in that class. Floors: the zero-field floors of row 1992 are not proved floors of (TN); Proposition F2 (PROVED) bounds every such rate by -log of the time-like plaquette mean, so the margin of (TN) is at most 4/beta^2 (with (GD2) of row 1949); the free photon fails (TN) (PROVED); compact U(1) in the Coulomb phase fails it by its conclusion. GUIDE (Monte Carlo 6^3, criteria fixed before the runs, no proof weight): with the second neighbour drawn, the lower bound for the hypothesis is 0.37 at beta 1.02 (pattern a: 0.58), 0.84 at 1.30 (pattern a: 1.48), 2.3 at 1.60 (refuted), so the window grows only from about 1.19 to about 1.35. OPEN: (TN) or (7.1) at any beta_1 > 1011/1000; a weighted form between TN and OBS; the recursion on gauge-invariant functions; (BN'), the finite time period, (EC), (PUR-io), (W), (CUB-SEED) unchanged.

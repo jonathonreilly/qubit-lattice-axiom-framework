@@ -1,0 +1,10 @@
+beta	N	lower_L4	method_L4	family_L4	f_L4	v_L4	far_L4	near_L4	product4_L4	lower_L6	method_L6	family_L6	f_L6	v_L6	far_L6	near_L6	product4_L6	lower_L8	method_L8	family_L8	f_L8	v_L8	far_L8	near_L8	product4_L8	verdict
+2.30	1	0.051744054104274635	exchange-32768	R	D	gradP	0.0	0.0	0.0	0.031356348026099226	sector	E	D	gradP	0.0	0.0	0.0	0.02690753006484312	sector	E	D	gradP	0.0	0.0	0.0	not refuted by the tested directions
+2.30	2	0.0054468213307370394	exchange-32768	R	D	gradP	0.0	0.0	0.0	0.0	sector	E	D	gradP	0.0	0.0	0.0	0.0	sector	E	D	gradP	0.0	0.0	0.0	not refuted by the tested directions
+2.30	4	0.0	sector	A	P	gradP	0.0	0.0	0.0	0.0	sector	A	P	gradP	0.0	0.0	0.0	0.0	sector	E	U	axis1	0.0	0.0	0.0	not refuted by the tested directions
+2.60	1	0.11656651687762619	exchange-32768	R	W	gradW	0.0	0.0	0.0	0.03625566165939709	exchange-2048	R	D	gradP	0.0	0.0	0.0	0.013323455861053846	sector	E	P	gradP	0.0	0.0	0.0	not refuted by the tested directions
+2.60	2	0.0677817542063654	exchange-32768	R	W	gradW	0.0	0.0	0.0	0.0	sector	E	D	gradP	0.0	0.0	0.0	0.0	sector	E	D	axis1	0.0	0.0	0.0	not refuted by the tested directions
+2.60	4	0.0	sector	E	D	seam	0.0	0.0	0.0	0.0	sector	R	P	gradP	0.0	0.0	0.0	0.0	sector	A	P	gradP	0.0	0.0	0.0	not refuted by the tested directions
+3.00	1	0.10689528393081156	exchange-32768	R	W	gradW	0.0	0.0	0.0	0.0	sector	E	D	gradP	0.0	0.0	0.0	0.0022345546974194127	sector	E	P	gradP	0.0	0.0	0.0	not refuted by the tested directions
+3.00	2	0.030750457851202034	exchange-32768	R	W	gradW	0.0	0.0	0.0	0.0	sector	C	D	gradP	0.0	0.0	0.0	0.0	sector	C	D	gradP	0.0	0.0	0.0	not refuted by the tested directions
+3.00	4	0.0	sector	A	P	gradP	0.0	0.0	0.0	0.0	sector	A	P	gradP	0.0	0.0	0.0	0.0	sector	A	P	gradP	0.0	0.0	0.0	not refuted by the tested directions

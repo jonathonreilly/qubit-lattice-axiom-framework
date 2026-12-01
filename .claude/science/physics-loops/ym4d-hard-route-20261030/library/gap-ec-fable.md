@@ -132,3 +132,30 @@ Take one real variable per slice, W_n = exp( -(a/2) sum y_j^2 + beta sum y_j y_(
 - the recalled Otto-Reznikoff form "Gamma > 2 beta" is the case K <= 1/Gamma, where eps <= 4 beta^2/Gamma^2.
 
 Status: step 2 done.
+
+## 4. The hypothesis (BN): floors, caps and twins (step 3)
+
+**(BN)(beta), the named input.** There are Gamma > 0 and K with 4 beta^2 K < Gamma such that, for every spatial torus with even periods at least n_0 and every theta with abs(theta_e) <= 2 beta: gamma(theta) >= Gamma and k(theta) <= K. It is a statement about an explicit local three-dimensional law (Wilson at beta in a linear link field). By Theorem BN, (BN)(beta_1) for one rational beta_1 > 1011/1000 gives (M-1r) in the infinite-volume form along the time axis.
+
+### 4.1 Floor for SU(2) (PROVED)
+
+At theta = 0 the law m_0 is invariant under the gauge group of the slice. For a link e with ends v, v', a gauge transformation at v and one at v' act on w_e by left and right multiplication, that is by all of SO(4). So E[w_e] = 0 and E[w_e (x) w_e] commutes with SO(4); its trace is 1; so it is Id/4 (Elitzur's argument; (A5) of row 941). Hence k(0) >= 1/4. For g = <c, w_e> with abs(c) = 1: abs(grad g)^2 = 1 - <c, w_e>^2, so E abs(grad g)^2 = 3/4 and Var(g) = 1/4, so gamma(0) <= 3. Therefore
+
+    eps >= 4 beta^2 (1/4)/3 = beta^2/3   on every torus,
+
+and (BN)(beta) is false for beta >= 3^(1/2) = 1.732. (Row 941 (iii) has 3/2 for the cruder form Gamma > 2 beta.) At beta = 1011/1000 the floor is eps >= 0.3407. So (BN) is not excluded at the coupling of this row, and it has a factor 2.9 of room at most.
+
+**Remark CAP (PROVED given the mean plaquette e_3 of m_0).** On a torus with periods at least 4 let s_1, ..., s_4 be the four staples of e (unit quaternions with Re(w_p) = <w_e, s_k>). They transform like w_e, they do not contain w_e, and their twelve links are distinct. For g = <c, w_e + a sum_k s_k>: Var(g) = (1 + 8 a e_3 + a^2 E abs(sum_k s_k)^2)/4 by the same symmetry, and E abs(grad g)^2 = 3/4 + 9 a^2 (each of the twelve staple links enters through an isometry of S^3). With a = e_3/3 and E abs(sum s_k)^2 >= 0:
+
+    gamma(0) <= 3 - 4 e_3^2/(1 + 8 e_3^2/3).
+
+So the cap 3 is never attained for beta > 0 (e_3 > 0 by convexity of the pressure). GUIDE value: e_3 = 0.2465 at beta = 1.02 (Section 5), cap 2.79, floor eps >= 0.373.
+
+### 4.2 Twins (PROVED)
+
+- **Compact U(1), fibre S^1, weight exp(beta cos).** The same argument gives E[w_e (x) w_e] = Id/2 and gamma(0) <= 1, so eps >= 2 beta^2. The U(1) form of (BN) is false for every beta >= 2^(-1/2) = 0.7071. So it is false in the whole Coulomb phase (beta above about 1.011), as it must be, and already below it. For a fibre S^(N-1): eps >= 4 beta^2/(N (N - 1)).
+- **Free photon.** Section 3.4: eps tends to 1 as the momentum tends to 0, and the rate of Theorem BN tends to 0 exactly as the dispersion relation.
+- **What (BN) reads (ARGUED).** Between beta = 0.708 and 1.732 the floors separate SU(2) from U(1) by the ratio (first Laplace eigenvalue)/(variance of a coordinate) of the fibre, 12 for S^3 against 2 for S^1. This is the fibre geometry (Proposition ANG of row 968 has the same reading). It is not the commutator. So Theorem BN with (BN) is not a gate instance of the crux card: it is a fixed-coupling statement, and it would hold in the same form for any lattice theory with S^3 fibres whose slice law has these constants. For five-dimensional SU(2) the hypothesis concerns the four-dimensional slice law; where that theory has no gap, (BN) must fail for it, and the floor does not say where.
+- **Pinned slab (CA-FAIL).** Both neighbours flat is theta_e = 2 beta * 1. Then m_theta is the unitary-gauge form of the three-dimensional SU(2) lattice Higgs model with fixed length, gauge coupling beta and hopping 2 beta. Its links have the mean c * 1 with c > 0, and nothing is pinned: the slice between the two flat neighbours is integrated. The ordered O(4) layer of CA-FAIL does not occur as a block. What can occur is a large K near the crossover of that Higgs model. At beta = infinity that model is the three-dimensional O(4) model, K is infinite at its critical hopping, so (BN) fails for all large beta for this second reason too. At beta near 1 the size of K is a quantitative question. Section 5 tests it.
+
+Status: step 3 done.

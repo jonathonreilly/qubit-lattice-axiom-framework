@@ -1,0 +1,5 @@
+W5: chunk sums 36 totals ok; scalar theorems true: 13
+W13 beta 2 width 515/3762 ~ 0.13689526847421585
+W13 beta 4 width 455/1602 ~ 0.284019975031211
+W13 beta 8 width 1750/3069 ~ 0.570218312153796
+W13 claims true

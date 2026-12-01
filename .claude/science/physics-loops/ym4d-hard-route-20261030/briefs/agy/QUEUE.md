@@ -124,7 +124,7 @@ Only a few hard rules: label claims PROVED, CITED, ARGUED or GUESSED; nothing re
 
 ---
 
-## Q6 [open]
+## Q6 [in progress 2026-12-01T21:11Z]
 
 - **Model:** Neon, max effort (xhigh).
 - **Output:** `library/gap-crux-sketch-neon.md`. Put any code, data or Lean under `ym4d-crux-sketch-neon/`.

@@ -33,18 +33,36 @@ library/gap-crux-carbon3.md (Order-by-Frustration and Refutation of Nonlinear (D
        certifying E_{mu_R}[<u_0, P_{gamma}(R) u_x>] = E_{mu_R}[u_0^(0) u_x^(0)] >= 1/2 uniformly.
 
   4. Theorem 2.3 (3D All-Plaquette D_P = pi Clifford Layer A = (i, j, k), B = (1, 1, 1)):
-     - Exact integer matrix verification on {0,1}^3 (32x32 covariant adjacency A_R and 8x8 scalar
-       Bloch blocks B_eps) that every elementary plaquette has D_P = pi, A_R^2 = 12 I_32 at zero
-       2-step Bloch momentum (top eigenvalue 2*sqrt(3) < 3*sqrt(2)), and every column of the
-       rank-4 projector P = (1/2)(I_8 + B_{(1,1,1)}/sqrt(3)) produces unit-norm S^3 ground states.
+     - Exact integer matrix verification on {0,1}^3 (32x32 covariant adjacency A_R(eps)) that every
+       elementary plaquette has D_P = pi, A_R(-1,-1,-1)^2 = 12 I_32 at antiperiodic 2-step Bloch
+       signs (top eigenvalue 2*sqrt(3) < 3*sqrt(2)), and bipartite even-site signs [1, 1, 1, -1]
+       produce unit-norm S^3 ground states across all 8 cell sites for every w in S^3.
 
 Zero floating-point operations are used in any proof step.
 """
 
+import ast
 from fractions import Fraction
 import json
 import math
 from pathlib import Path
+
+
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec_str = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec_str for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec_str!r} found at line {node.lineno}")
 
 
 # ---------------------------------------------------------------------------
@@ -901,6 +919,7 @@ def verify_part_2d() -> dict:
 
 
 def main() -> None:
+    assert_zero_floats_in_self()
     res_2a = verify_part_2a()
     res_2b = verify_part_2b()
     res_2c = verify_part_2c()

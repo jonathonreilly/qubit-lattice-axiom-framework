@@ -4,7 +4,8 @@
     "alpha_upper_bound": "825/2209",
     "three_minus_8alpha_lower": "27/2209",
     "three_minus_8alpha_stiff_lower": "803/141376",
-    "subcube_3sigma_minus_8alpha_stiff_lower_gt_13_2209": true,
+    "subcube_3sigma_minus_8alpha_stiff_lower": "803/282752",
+    "subcube_3sigma_minus_8alpha_stiff_gt_1_353": true,
     "one_minus_2alpha_stiff_gt_1_4": true
   },
   "two_wilson_R_2_512_moving_cutoff": {

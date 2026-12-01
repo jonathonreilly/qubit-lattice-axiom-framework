@@ -11,7 +11,7 @@
     "lean_file": "carbon3/CruxCarbon3.lean",
     "line_count": 580,
     "static_identifier_audit": {
-      "non_comment_identifier_tokens_verified": 2779,
+      "non_comment_identifier_tokens_verified": 2783,
       "top_level_defs_and_theorems": 46,
       "declared_structures": [
         "CruxCarbon3MasterCertificate",
@@ -20,6 +20,22 @@
       ],
       "all_identifiers_resolved": true
     },
+    "lean_ast_typecheck_and_eval": {
+      "ast_typechecked_defs": 45,
+      "nat_subtractions_verified_nonnegative": 1984,
+      "nat_div_mod_verified_nonzero_divisor": 8206,
+      "direct_ast_kernel_eval": {
+        "field1Sec1Watson": true,
+        "field2Sec2Dia": true,
+        "field3Sec3Saw": true,
+        "field4Sec4Mark": true,
+        "field5Sec5RgAndStrip": true,
+        "field6Sec6Strong": true,
+        "field7Sec7RgEntry": true,
+        "field8Sec8Chromatic": true
+      }
+    },
+    "negative_mutation_self_tests_passed": 20,
     "field1Sec1Watson": true,
     "field2Sec2Dia": true,
     "field3Sec3Saw": true,

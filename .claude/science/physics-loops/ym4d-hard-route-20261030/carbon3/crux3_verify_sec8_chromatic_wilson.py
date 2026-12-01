@@ -595,6 +595,12 @@ def assert_zero_floats_in_self() -> None:
             raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
         if isinstance(node, ast.Name) and node.id == forbidden:
             raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec!r} found at line {node.lineno}")
 
 
 def main() -> None:

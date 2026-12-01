@@ -10,20 +10,21 @@ Transfer via the Physical-Slice Two-Wilson Gauge Family of Row 1953):
      pi > 47/15 from Row 1968):
      - alpha = 11 / (3 pi^2) < 11 / (3 * (47/15)^2) = 825 / 2209 < 826 / 2209 < 3/8,
      - Stiff-branch maximum coupling beta_{max,k} := R * b_k satisfies
-         b_k < beta_k < R * b_k < (1 + 2^{-374}) * beta_k,
+         b_k < beta_k < R * b_k < (1 + 2^{-369}) * beta_k,
        (NB: R * b_k > beta_k strictly, since beta_k = (1 - q_k) b_k + q_k (R b_k)!),
-     - Even with beta_k / log(n_k) <= 826 / 2209 and factor (1 + 2^{-10}) > (1 + 2^{-374}):
+     - Even with beta_k / log(n_k) <= 826 / 2209 and factor (1 + 2^{-10}) > (1 + 2^{-369}):
          3 - 8 * (1 + 2^{-10}) * (826 / 2209) = 803 / 141376 > 1 / 177 > 0,
-       so for sigma = (1 + 8*alpha/3)/2, both the 4-link subcube erasure rate and the
+       so for sigma = (1 + 8*alpha_stiff/3)/2, 3*sigma - 8*alpha_stiff = (3 - 8*alpha_stiff)/2
+       > 803 / 282752 > 1 / 353 > 0, and both the 4-link subcube erasure rate and the
        1-link column rate diverge polynomially along k = K(j).
 
   2. Moving-cutoff finite-torus verification of Row 1953 (4) and (8)-(9) at R = 2^512,
      n_k >= 65536 = 2^16 (> 4096, matching Row 1915/1917 Proposition PAIR), beta_k <= n_k:
-     - Exact integer power check (raising to power 4096) proving delta_{n_k} <= 2^{-30}
+     - Exact integer power check proving delta_{n_k} <= 2^{-30}
        along the moving calibrated sequence (n_k, beta_k),
-     - Finite-torus pressure kink sandwich (9/2)|t_k - t_0| < 45 log 2 => |t_k - t_0| < 10 log 2,
-       proving (1 + e^{t_k})^{-1} < e^{-t_k} < 2^{-374} < 2^{-369} and
-       R * b_k < (1 + 2^{-374}) * beta_k unconditionally at every late finite cutoff,
+     - Finite-torus pressure convexity sandwich 3|t_k - t_0| < 45 log 2 => |t_k - t_0| < 15 log 2,
+       proving (1 + e^{t_k})^{-1} < e^{-t_k} < 2^{-369} and
+       R * b_k < (1 + 2^{-369}) * beta_k unconditionally at every late finite cutoff,
      - Contour bound at L >= 65536: E_{per}[Y_{12}(1 - Y_{12})] < 1/64.
 
   3. Finite-volume physical-slice neutral purity contradiction (Row 1948 (10)-(12), Check 1952 S2.1):
@@ -39,9 +40,27 @@ Transfer via the Physical-Slice Two-Wilson Gauge Family of Row 1953):
 Zero floating-point operations are used anywhere.
 """
 
+import ast
 from fractions import Fraction
 import json
 from pathlib import Path
+
+
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec_str = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec_str for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec_str!r} found at line {node.lineno}")
 
 
 def verify_pi_gt_47_15() -> Fraction:
@@ -141,6 +160,7 @@ def verify_moving_cutoff_and_stiff_branch() -> dict:
 
 
 def main() -> None:
+    assert_zero_floats_in_self()
     # 1. Calibrated exponent checks (including stiff-branch factor 1 + 2^{-369} < 1 + 2^{-10})
     pi_lo = verify_pi_gt_47_15()
     assert pi_lo > Fraction(47, 15)
@@ -155,10 +175,12 @@ def main() -> None:
     assert margin_4link_exact == Fraction(27, 2209) > Fraction(1, 82)
     assert margin_4link_stiff == Fraction(803, 141376) > Fraction(1, 177) > Fraction(0, 1)
 
-    # With sigma = (1 + 8*alpha/3)/2, 3*sigma - 8*alpha_stiff >= (3 - 16*alpha_stiff + 8*alpha)/2:
-    # Even more directly, 3*sigma - 8*(1 + 2^{-374})*alpha = (3 - 8*alpha)/2 - 8*2^{-374}*alpha > 26 / 4418 = 13 / 2209:
-    subcube_net_stiff_lo = margin_4link_exact / 2 - 8 * Fraction(1, 2**374) * alpha_hi
-    assert subcube_net_stiff_lo > Fraction(13, 2209) > Fraction(1, 170)
+    # With sigma = (1 + 8*alpha_stiff/3)/2, 3*sigma - 8*alpha_stiff == (3 - 8*alpha_stiff)/2 > 803 / 282752 > 1/353 > 0:
+    subcube_net_stiff_lo = margin_4link_stiff / 2
+    assert subcube_net_stiff_lo == Fraction(803, 282752) > Fraction(1, 353) > Fraction(0, 1)
+    # Also check with the tighter (1 + 2^{-369}) factor:
+    subcube_net_369_lo = margin_4link_exact / 2 - 8 * Fraction(1, 2**369) * alpha_hi
+    assert subcube_net_369_lo > Fraction(13, 2209) > Fraction(1, 170)
 
     margin_1link_stiff = Fraction(1, 1) - 2 * alpha_stiff_hi
     assert margin_1link_stiff > Fraction(1, 4)
@@ -194,7 +216,8 @@ def main() -> None:
             "alpha_upper_bound": str(alpha_hi),
             "three_minus_8alpha_lower": str(margin_4link_exact),
             "three_minus_8alpha_stiff_lower": str(margin_4link_stiff),
-            "subcube_3sigma_minus_8alpha_stiff_lower_gt_13_2209": True,
+            "subcube_3sigma_minus_8alpha_stiff_lower": str(subcube_net_stiff_lo),
+            "subcube_3sigma_minus_8alpha_stiff_gt_1_353": True,
             "one_minus_2alpha_stiff_gt_1_4": True,
         },
         "two_wilson_R_2_512_moving_cutoff": moving_cert,

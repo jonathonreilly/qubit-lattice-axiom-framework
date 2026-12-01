@@ -320,7 +320,7 @@ def mirror_sec4_mark() -> bool:
     d = 362880
     if (d // 2 + d // 160 + d // 3) != (d // 24 + d // 896 + d // 81 + 47 * (d // 60) + 407):
         return False
-    # Exact and stiff-branch (beta_{max,k} = R b_k < (1 + 2^{-374}) beta_k < (1025/1024) beta_k) exponents:
+    # Exact and stiff-branch (beta_{max,k} = R b_k < (1 + 2^{-369}) beta_k < (1025/1024) beta_k) exponents:
     if not ((6600 < 3 * 2209) and (1650 < 2209) and (8 * 1025 * 826 < 3 * 1024 * 2209)):
         return False
     var_ok = (88 * (4 * 10000 + 512) < 512 * 10000) and (40 < 88)
@@ -1177,8 +1177,8 @@ def cor83UnitTermPM (w q c comp j : Nat) : Nat × Nat :=
   let lSame := boolEq (qBasisNeg j q) (qBasisNeg j w)
   let rHit := Nat.beq (qBasisIdx q j) c && Nat.beq (qBasisIdx w j) comp
   let rSame := boolEq (qBasisNeg q j) (qBasisNeg w j)
-  let lp := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
-  let rp := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
+  let lp : Nat × Nat := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
+  let rp : Nat × Nat := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
   addPM lp rp
 
 def checkCor83QuatAt (w q c comp : Nat) : Bool :=
@@ -1963,9 +1963,909 @@ def audit_lean_identifiers_and_scopes(lean_src: str) -> dict:
     }
 
 
+def parse_typecheck_and_eval_lean_source(lean_src: str) -> dict[str, object]:
+    """
+    Full Pratt expression parser, strict non-dependent Lean 4 typechecker, and direct
+    AST kernel-reduction evaluator for `CruxCarbon3.lean`:
+      - Parses every type (`Nat`, `Bool`, `Prop`, `List T`, `T1 × T2`, `T1 → T2`, structures)
+        and every expression using Lean 4 operator precedences (`.` > juxtaposition app >
+        `^` > `!` > `* / %` > `+ - ++` > `::` > `&&` > `||` > `if`/`let`/`let rec`).
+      - Enforces exact function arities, argument/return types, pattern exhaustiveness,
+        structure-literal field types, and typed projections (`.1`, `.2`, `.all`, struct fields).
+      - Directly evaluates every `def` and every `decide +kernel` field of
+        `CruxCarbon3MasterCertificate` from the parsed Lean AST while asserting zero `Nat`
+        subtraction underflows (`lv >= rv`) and zero divisions/moduli by zero (`rv > 0`).
+    """
+    stripped = strip_lean_comments(lean_src)
+    tokens = tokenize_lean_code(stripped)
+
+    struct_schemas: dict[str, dict[str, tuple]] = {}
+    prop_struct_eqs: dict[str, dict[str, tuple[tuple, tuple]]] = {}
+    global_tenv: dict[str, tuple] = {}
+    global_venv: dict[str, object] = {}
+    eval_stats = {"nat_sub_checked": 0, "nat_div_mod_checked": 0, "defs_evaluated": 0}
+
+    def find_matching(toks: list[LeanTok], open_idx: int, open_sym: str, close_sym: str, limit: int) -> int:
+        depth = 0
+        for idx in range(open_idx, limit):
+            if toks[idx].kind == "PUNCT":
+                if toks[idx].text == open_sym:
+                    depth += 1
+                elif toks[idx].text == close_sym:
+                    depth -= 1
+                    if depth == 0:
+                        return idx
+        raise AssertionError(f"Unclosed {open_sym!r} at Lean line {toks[open_idx].line}")
+
+    def split_depth0(toks: list[LeanTok], start: int, stop: int, sep: str) -> list[tuple[int, int]]:
+        if start == stop:
+            return []
+        segs: list[tuple[int, int]] = []
+        depth = 0
+        seg_start = start
+        for idx in range(start, stop):
+            tk = toks[idx]
+            if tk.kind == "PUNCT":
+                if tk.text in ("(", "[", "{"):
+                    depth += 1
+                elif tk.text in (")", "]", "}"):
+                    depth -= 1
+                elif tk.text == sep and depth == 0:
+                    segs.append((seg_start, idx))
+                    seg_start = idx + 1
+        assert depth == 0, f"Unbalanced brackets splitting by {sep!r}"
+        segs.append((seg_start, stop))
+        return segs
+
+    def parse_type(toks: list[LeanTok], start: int, stop: int) -> tuple:
+        assert start < stop, "Empty type expression"
+        arrow_segs = split_depth0(toks, start, stop, "\u2192")
+        if len(arrow_segs) > 1:
+            t_acc = parse_type(toks, arrow_segs[-1][0], arrow_segs[-1][1])
+            for seg_s, seg_e in reversed(arrow_segs[:-1]):
+                t_acc = ("Arrow", parse_type(toks, seg_s, seg_e), t_acc)
+            return t_acc
+        prod_segs = split_depth0(toks, start, stop, "\u00d7")
+        if len(prod_segs) > 1:
+            t_acc = parse_type(toks, prod_segs[-1][0], prod_segs[-1][1])
+            for seg_s, seg_e in reversed(prod_segs[:-1]):
+                t_acc = ("Prod", parse_type(toks, seg_s, seg_e), t_acc)
+            return t_acc
+        tk = toks[start]
+        if tk.kind == "PUNCT" and tk.text == "(":
+            close_p = find_matching(toks, start, "(", ")", stop)
+            assert close_p + 1 == stop, f"Trailing tokens in parenthesized type at line {tk.line}"
+            return parse_type(toks, start + 1, close_p)
+        if tk.kind == "IDENT" and tk.text == "List":
+            assert start + 1 < stop, f"Missing type argument to List at line {tk.line}"
+            return ("List", parse_type(toks, start + 1, stop))
+        if tk.kind == "IDENT" and start + 1 == stop:
+            if tk.text in ("Nat", "Bool", "Prop"):
+                return ("Base", tk.text)
+            if tk.text in struct_schemas or tk.text in prop_struct_eqs:
+                return ("Struct", tk.text)
+        raise AssertionError(f"Malformed or unknown type starting with {tk.text!r} at line {tk.line}")
+
+    def parse_typed_binders(
+        toks: list[LeanTok], start: int, stop: int, req_ret_ty: bool
+    ) -> tuple[list[tuple[str, tuple]], tuple | None]:
+        binders: list[tuple[str, tuple]] = []
+        seen_names: set[str] = set()
+        idx = start
+        while idx < stop and toks[idx].kind == "PUNCT" and toks[idx].text == "(":
+            close_p = find_matching(toks, idx, "(", ")", stop)
+            colon_idx = -1
+            for k in range(idx + 1, close_p):
+                if toks[k].kind == "PUNCT" and toks[k].text == ":":
+                    colon_idx = k
+                    break
+            assert colon_idx > idx + 1, f"Malformed binder at line {toks[idx].line}"
+            b_ty = parse_type(toks, colon_idx + 1, close_p)
+            for k in range(idx + 1, colon_idx):
+                ptk = toks[k]
+                assert ptk.kind == "IDENT" and ptk.text not in seen_names
+                seen_names.add(ptk.text)
+                binders.append((ptk.text, b_ty))
+            idx = close_p + 1
+        ret_ty: tuple | None = None
+        if idx < stop:
+            assert toks[idx].kind == "PUNCT" and toks[idx].text == ":", (
+                f"Expected ':' at line {toks[idx].line}, got {toks[idx].text!r}"
+            )
+            ret_ty = parse_type(toks, idx + 1, stop)
+        elif req_ret_ty:
+            raise AssertionError(f"Missing required return type annotation at line {toks[start].line}")
+        return binders, ret_ty
+
+    def wrap_arrows(binders: list[tuple[str, tuple]], ret_ty: tuple) -> tuple:
+        acc = ret_ty
+        for _, b_ty in reversed(binders):
+            acc = ("Arrow", b_ty, acc)
+        return acc
+
+    def make_curried(arity: int, invoke_fn, acc: tuple[object, ...] = ()) -> object:
+        if arity == 0:
+            return invoke_fn(())
+
+        def step(arg: object) -> object:
+            nxt = acc + (arg,)
+            if len(nxt) == arity:
+                return invoke_fn(nxt)
+            return make_curried(arity, invoke_fn, nxt)
+
+        return step
+
+    INFIX_BP: dict[str, tuple[int, int]] = {
+        "^": (80, 80),
+        "*": (70, 71),
+        "/": (70, 71),
+        "%": (70, 71),
+        "::": (67, 67),
+        "+": (65, 66),
+        "-": (65, 66),
+        "++": (65, 66),
+        "&&": (35, 35),
+        "||": (30, 30),
+    }
+
+    def compile_pattern_arms(
+        toks: list[LeanTok],
+        bars: list[int],
+        end_idx: int,
+        after_colon_ty: tuple,
+        base_tenv: dict[str, tuple],
+        self_name: str,
+        full_fn_ty: tuple,
+    ) -> tuple[int, list[tuple[list[tuple], tuple]]]:
+        assert bars, "Empty pattern arm list"
+        compiled_arms: list[tuple[list[tuple], tuple]] = []
+        num_pats = -1
+        col0_kinds: set[str] = set()
+        col0_ty: tuple | None = None
+
+        for a_i, b_pos in enumerate(bars):
+            arm_end = bars[a_i + 1] if a_i + 1 < len(bars) else end_idx
+            arr_pos = -1
+            b_depth = 0
+            for k in range(b_pos + 1, arm_end):
+                if toks[k].kind == "PUNCT":
+                    if toks[k].text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif toks[k].text in (")", "]", "}"):
+                        b_depth -= 1
+                    elif b_depth == 0 and toks[k].text == "=>":
+                        arr_pos = k
+                        break
+            assert arr_pos != -1, f"Missing '=>' in pattern arm at line {toks[b_pos].line}"
+            pat_segs = split_depth0(toks, b_pos + 1, arr_pos, ",")
+            assert pat_segs, f"Empty pattern at line {toks[b_pos].line}"
+            if num_pats == -1:
+                num_pats = len(pat_segs)
+            else:
+                assert len(pat_segs) == num_pats, f"Inconsistent pattern arity at line {toks[b_pos].line}"
+
+            rem_ty = after_colon_ty
+            arm_pvars: dict[str, tuple] = {}
+            arm_pats: list[tuple] = []
+            for p_idx, (ps, pe) in enumerate(pat_segs):
+                assert rem_ty[0] == "Arrow", f"Pattern exceeds function arity at line {toks[ps].line}"
+                p_ty = rem_ty[1]
+                rem_ty = rem_ty[2]
+                if p_idx == 0:
+                    col0_ty = p_ty
+                plen = pe - ps
+                if plen == 1 and toks[ps].kind == "INT" and toks[ps].text == "0":
+                    assert p_ty == ("Base", "Nat"), f"Pattern '0' requires Nat at line {toks[ps].line}"
+                    arm_pats.append(("PatZero",))
+                    if p_idx == 0:
+                        col0_kinds.add("Zero")
+                elif (
+                    plen == 3
+                    and toks[ps].kind == "IDENT"
+                    and toks[ps + 1].kind == "PUNCT" and toks[ps + 1].text == "+"
+                    and toks[ps + 2].kind == "INT" and toks[ps + 2].text == "1"
+                ):
+                    assert p_ty == ("Base", "Nat"), f"Pattern 'n + 1' requires Nat at line {toks[ps].line}"
+                    vname = toks[ps].text
+                    assert vname not in arm_pvars
+                    arm_pvars[vname] = ("Base", "Nat")
+                    arm_pats.append(("PatSucc", vname))
+                    if p_idx == 0:
+                        col0_kinds.add("Succ")
+                elif plen == 2 and toks[ps].kind == "PUNCT" and toks[ps].text == "[" and toks[ps + 1].kind == "PUNCT" and toks[ps + 1].text == "]":
+                    assert p_ty[0] == "List", f"Pattern '[]' requires List at line {toks[ps].line}"
+                    arm_pats.append(("PatNil",))
+                    if p_idx == 0:
+                        col0_kinds.add("Nil")
+                elif (
+                    plen == 3
+                    and toks[ps].kind == "IDENT"
+                    and toks[ps + 1].kind == "PUNCT" and toks[ps + 1].text == "::"
+                    and toks[ps + 2].kind == "IDENT"
+                ):
+                    assert p_ty[0] == "List", f"Pattern 'h :: t' requires List at line {toks[ps].line}"
+                    hname, tname = toks[ps].text, toks[ps + 2].text
+                    assert hname != tname and hname not in arm_pvars and tname not in arm_pvars
+                    arm_pvars[hname] = p_ty[1]
+                    arm_pvars[tname] = p_ty
+                    arm_pats.append(("PatCons", hname, tname))
+                    if p_idx == 0:
+                        col0_kinds.add("Cons")
+                elif plen == 1 and toks[ps].kind == "IDENT":
+                    vname = toks[ps].text
+                    assert vname not in arm_pvars
+                    arm_pvars[vname] = p_ty
+                    arm_pats.append(("PatVar", vname))
+                    if p_idx == 0:
+                        col0_kinds.add("Var")
+                else:
+                    raise AssertionError(f"Unsupported pattern at line {toks[ps].line}")
+
+            arm_tenv = dict(base_tenv)
+            arm_tenv[self_name] = full_fn_ty
+            arm_tenv.update(arm_pvars)
+            body_ast, body_ty = compile_expr(toks, arr_pos + 1, arm_end, arm_tenv, rem_ty)
+            assert body_ty == rem_ty
+            compiled_arms.append((arm_pats, body_ast))
+
+        assert col0_ty is not None
+        exhaustive = (
+            "Var" in col0_kinds
+            or (col0_ty == ("Base", "Nat") and {"Zero", "Succ"} <= col0_kinds)
+            or (col0_ty[0] == "List" and {"Nil", "Cons"} <= col0_kinds)
+        )
+        assert exhaustive, f"Non-exhaustive pattern match for {self_name!r}: {sorted(col0_kinds)}"
+        return num_pats, compiled_arms
+
+    def compile_expr(
+        toks: list[LeanTok],
+        start: int,
+        stop: int,
+        tenv: dict[str, tuple],
+        expected_ty: tuple | None = None,
+    ) -> tuple[tuple, tuple]:
+        assert start < stop, "Empty expression in Lean AST compiler"
+        head = toks[start]
+
+        # Block-level prefix forms (`if ... then ... else ...` and `let` / `let rec`):
+        if head.kind == "IDENT" and head.text == "if":
+            b_depth = 0
+            if_depth = 0
+            then_idx = -1
+            else_idx = -1
+            for k in range(start + 1, stop):
+                ktk = toks[k]
+                if ktk.kind == "PUNCT":
+                    if ktk.text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif ktk.text in (")", "]", "}"):
+                        b_depth -= 1
+                elif b_depth == 0 and ktk.kind == "IDENT":
+                    if ktk.text == "if":
+                        if_depth += 1
+                    elif ktk.text == "then":
+                        if if_depth == 0 and then_idx == -1:
+                            then_idx = k
+                    elif ktk.text == "else":
+                        if if_depth == 0:
+                            else_idx = k
+                            break
+                        if_depth -= 1
+            assert then_idx != -1 and else_idx != -1, f"Malformed if/then/else at line {head.line}"
+            cond_ast, cond_ty = compile_expr(toks, start + 1, then_idx, tenv, ("Base", "Bool"))
+            assert cond_ty == ("Base", "Bool")
+            t_ast, t_ty = compile_expr(toks, then_idx + 1, else_idx, tenv, expected_ty)
+            e_ast, e_ty = compile_expr(toks, else_idx + 1, stop, tenv, t_ty)
+            assert t_ty == e_ty, f"Type mismatch in if branches at line {head.line}: {t_ty} vs {e_ty}"
+            if expected_ty is not None:
+                assert t_ty == expected_ty
+            return ("If", cond_ast, t_ast, e_ast), t_ty
+
+        if head.kind == "IDENT" and head.text == "let":
+            col_let = head.col
+            if toks[start + 1].kind == "IDENT" and toks[start + 1].text == "rec":
+                fn_name = toks[start + 2].text
+                assert toks[start + 3].kind == "PUNCT" and toks[start + 3].text == ":"
+                bar_indices: list[int] = []
+                cont_start = -1
+                b_depth = 0
+                prev_line = toks[start + 2].line
+                for k in range(start + 4, stop):
+                    ktk = toks[k]
+                    new_line = ktk.line > prev_line
+                    prev_line = ktk.line
+                    if ktk.kind == "PUNCT":
+                        if ktk.text in ("(", "[", "{"):
+                            b_depth += 1
+                        elif ktk.text in (")", "]", "}"):
+                            b_depth -= 1
+                        elif ktk.text == "|" and b_depth == 0 and ktk.col > col_let:
+                            bar_indices.append(k)
+                            continue
+                    if bar_indices and b_depth == 0 and new_line and ktk.col <= col_let:
+                        cont_start = k
+                        break
+                assert bar_indices and cont_start != -1, f"Malformed let rec at line {head.line}"
+                fn_ty = parse_type(toks, start + 4, bar_indices[0])
+                num_pats, arms = compile_pattern_arms(toks, bar_indices, cont_start, fn_ty, tenv, fn_name, fn_ty)
+                next_tenv = dict(tenv)
+                next_tenv[fn_name] = fn_ty
+                cont_ast, cont_ty = compile_expr(toks, cont_start, stop, next_tenv, expected_ty)
+                return ("LetRec", fn_name, num_pats, arms, cont_ast), cont_ty
+
+            lhs_name = toks[start + 1].text
+            assign_idx = -1
+            b_depth = 0
+            for k in range(start + 2, stop):
+                if toks[k].kind == "PUNCT":
+                    if toks[k].text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif toks[k].text in (")", "]", "}"):
+                        b_depth -= 1
+                    elif toks[k].text == ":=" and b_depth == 0:
+                        assign_idx = k
+                        break
+            assert assign_idx != -1, f"Missing ':=' in let {lhs_name!r} at line {head.line}"
+            loc_binders, loc_ret_ty = (
+                parse_typed_binders(toks, start + 2, assign_idx, req_ret_ty=False)
+                if assign_idx > start + 2
+                else ([], None)
+            )
+            if loc_binders:
+                assert loc_ret_ty is not None, f"Local function {lhs_name!r} requires return type at line {head.line}"
+            cont_start = -1
+            b_depth = 0
+            if_depth = 0
+            prev_line = toks[assign_idx].line
+            for k in range(assign_idx + 1, stop):
+                ktk = toks[k]
+                new_line = ktk.line > prev_line
+                prev_line = ktk.line
+                if b_depth == 0 and if_depth == 0 and k > assign_idx + 1 and new_line and ktk.col <= col_let:
+                    cont_start = k
+                    break
+                if ktk.kind == "PUNCT":
+                    if ktk.text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif ktk.text in (")", "]", "}"):
+                        b_depth -= 1
+                elif b_depth == 0 and ktk.kind == "IDENT":
+                    if ktk.text == "if":
+                        if_depth += 1
+                    elif ktk.text == "else":
+                        if_depth = max(0, if_depth - 1)
+            assert cont_start != -1, f"Missing continuation after let {lhs_name!r} at line {head.line}"
+
+            rhs_tenv = dict(tenv)
+            for b_nm, b_ty in loc_binders:
+                rhs_tenv[b_nm] = b_ty
+            rhs_ast, rhs_ty = compile_expr(toks, assign_idx + 1, cont_start, rhs_tenv, loc_ret_ty)
+            if loc_ret_ty is not None:
+                assert rhs_ty == loc_ret_ty, f"Let {lhs_name!r} type mismatch at line {head.line}: {rhs_ty} != {loc_ret_ty}"
+            bound_ty = wrap_arrows(loc_binders, rhs_ty) if loc_binders else rhs_ty
+            next_tenv = dict(tenv)
+            next_tenv[lhs_name] = bound_ty
+            cont_ast, cont_ty = compile_expr(toks, cont_start, stop, next_tenv, expected_ty)
+            if loc_binders:
+                param_names = [b_nm for b_nm, _ in loc_binders]
+                return ("LetFn", lhs_name, param_names, rhs_ast, cont_ast), cont_ty
+            return ("LetVal", lhs_name, rhs_ast, cont_ast), cont_ty
+
+        pos = start
+
+        def can_start_arg(tk: LeanTok) -> bool:
+            if tk.kind == "INT":
+                return True
+            if tk.kind == "IDENT" and tk.text not in LEAN4_KEYWORDS:
+                return True
+            if tk.kind == "PUNCT" and tk.text in ("(", "[", "{"):
+                return True
+            return False
+
+        def apply_postfixes(node: tuple, n_ty: tuple) -> tuple[tuple, tuple]:
+            nonlocal pos
+            while pos < stop and toks[pos].kind == "DOT_PROJ":
+                proj = toks[pos].text
+                pline = toks[pos].line
+                pos += 1
+                if proj == "1":
+                    assert n_ty[0] == "Prod", f"Projection '.1' requires product type at line {pline}, got {n_ty}"
+                    node, n_ty = ("Proj1", node), n_ty[1]
+                elif proj == "2":
+                    assert n_ty[0] == "Prod", f"Projection '.2' requires product type at line {pline}, got {n_ty}"
+                    node, n_ty = ("Proj2", node), n_ty[2]
+                elif proj == "all":
+                    assert n_ty[0] == "List", f"Projection '.all' requires List at line {pline}, got {n_ty}"
+                    elem_ty = n_ty[1]
+                    node, n_ty = ("ListAll", node), ("Arrow", ("Arrow", elem_ty, ("Base", "Bool")), ("Base", "Bool"))
+                elif n_ty[0] == "Struct" and n_ty[1] in struct_schemas and proj in struct_schemas[n_ty[1]]:
+                    node, n_ty = ("FieldProj", node, proj), struct_schemas[n_ty[1]][proj]
+                else:
+                    raise AssertionError(f"Invalid projection '.{proj}' on type {n_ty} at line {pline}")
+            return node, n_ty
+
+        def parse_atom(atom_exp_ty: tuple | None = None) -> tuple[tuple, tuple]:
+            nonlocal pos
+            assert pos < stop, f"Unexpected end of expression near line {toks[stop - 1].line}"
+            tk = toks[pos]
+
+            if tk.kind == "INT":
+                pos += 1
+                return apply_postfixes(("Int", int(tk.text)), ("Base", "Nat"))
+
+            if tk.kind == "IDENT":
+                if tk.text == "true":
+                    pos += 1
+                    return apply_postfixes(("Bool", True), ("Base", "Bool"))
+                if tk.text == "false":
+                    pos += 1
+                    return apply_postfixes(("Bool", False), ("Base", "Bool"))
+                if tk.text == "Nat":
+                    assert pos + 1 < stop and toks[pos + 1].kind == "DOT_PROJ", (
+                        f"Bare type 'Nat' used as value at line {tk.line}"
+                    )
+                    qname = f"Nat.{toks[pos + 1].text}"
+                    assert qname in LEAN4_INIT_QUALIFIED, f"Unknown Init function {qname!r} at line {tk.line}"
+                    pos += 2
+                    fn_ty = ("Arrow", ("Base", "Nat"), ("Arrow", ("Base", "Nat"), ("Base", "Bool")))
+                    return apply_postfixes(("Builtin", qname), fn_ty)
+                assert tk.text in tenv, f"Unbound value identifier {tk.text!r} at line {tk.line}"
+                pos += 1
+                return apply_postfixes(("Var", tk.text), tenv[tk.text])
+
+            if tk.kind == "PUNCT" and tk.text == "{":
+                close_b = find_matching(toks, pos, "{", "}", stop)
+                entries = [seg for seg in split_depth0(toks, pos + 1, close_b, ",") if seg[0] < seg[1]]
+                seen_f: set[str] = set()
+                raw_entries: list[tuple[str, int, int, int]] = []
+                for es, ee in entries:
+                    assert ee - es >= 3 and toks[es].kind == "IDENT" and toks[es + 1].kind == "PUNCT" and toks[es + 1].text == ":="
+                    fnm = toks[es].text
+                    assert fnm not in seen_f
+                    seen_f.add(fnm)
+                    raw_entries.append((fnm, es + 2, ee, toks[es].line))
+                matched = [sn for sn, sch in struct_schemas.items() if set(sch.keys()) == seen_f]
+                assert len(matched) == 1, f"Ambiguous or unknown structure literal at line {tk.line}"
+                sname = matched[0]
+                schema = struct_schemas[sname]
+                f_asts: dict[str, tuple] = {}
+                for fnm, vs, ve, fline in raw_entries:
+                    f_ast, f_ty = compile_expr(toks, vs, ve, tenv, schema[fnm])
+                    assert f_ty == schema[fnm], f"Field {fnm!r} type mismatch at line {fline}: {f_ty} != {schema[fnm]}"
+                    f_asts[fnm] = f_ast
+                pos = close_b + 1
+                return apply_postfixes(("StructLit", sname, f_asts), ("Struct", sname))
+
+            if tk.kind == "PUNCT" and tk.text == "[":
+                close_sq = find_matching(toks, pos, "[", "]", stop)
+                elems = split_depth0(toks, pos + 1, close_sq, ",")
+                pos = close_sq + 1
+                if not elems:
+                    assert atom_exp_ty is not None and atom_exp_ty[0] == "List", (
+                        f"Cannot infer type of empty list '[]' at line {tk.line}"
+                    )
+                    return apply_postfixes(("ListLit", []), atom_exp_ty)
+                elem_exp = atom_exp_ty[1] if (atom_exp_ty is not None and atom_exp_ty[0] == "List") else None
+                el_asts: list[tuple] = []
+                inferred_el_ty: tuple | None = elem_exp
+                for es, ee in elems:
+                    e_ast, e_ty = compile_expr(toks, es, ee, tenv, inferred_el_ty)
+                    if inferred_el_ty is None:
+                        inferred_el_ty = e_ty
+                    else:
+                        assert e_ty == inferred_el_ty, f"Heterogeneous list literal at line {tk.line}"
+                    el_asts.append(e_ast)
+                assert inferred_el_ty is not None
+                return apply_postfixes(("ListLit", el_asts), ("List", inferred_el_ty))
+
+            if tk.kind == "PUNCT" and tk.text == "(":
+                close_p = find_matching(toks, pos, "(", ")", stop)
+                if pos + 1 < close_p and toks[pos + 1].kind == "IDENT" and toks[pos + 1].text == "fun":
+                    assert atom_exp_ty is not None and atom_exp_ty[0] == "Arrow", (
+                        f"Lambda at line {tk.line} requires expected function type, got {atom_exp_ty}"
+                    )
+                    arr_idx = -1
+                    for k in range(pos + 2, close_p):
+                        if toks[k].kind == "PUNCT" and toks[k].text == "=>":
+                            arr_idx = k
+                            break
+                    assert arr_idx > pos + 1, f"Malformed lambda at line {tk.line}"
+                    lam_params: list[str] = []
+                    lam_tenv = dict(tenv)
+                    cur_ty = atom_exp_ty
+                    for k in range(pos + 2, arr_idx):
+                        assert cur_ty[0] == "Arrow", f"Too many lambda parameters at line {tk.line}"
+                        p_nm = toks[k].text
+                        lam_params.append(p_nm)
+                        lam_tenv[p_nm] = cur_ty[1]
+                        cur_ty = cur_ty[2]
+                    body_ast, body_ty = compile_expr(toks, arr_idx + 1, close_p, lam_tenv, cur_ty)
+                    assert body_ty == cur_ty
+                    pos = close_p + 1
+                    return apply_postfixes(("Lam", lam_params, body_ast), atom_exp_ty)
+
+                tup_segs = split_depth0(toks, pos + 1, close_p, ",")
+                if len(tup_segs) == 2:
+                    exp1 = atom_exp_ty[1] if (atom_exp_ty is not None and atom_exp_ty[0] == "Prod") else None
+                    exp2 = atom_exp_ty[2] if (atom_exp_ty is not None and atom_exp_ty[0] == "Prod") else None
+                    a1, t1 = compile_expr(toks, tup_segs[0][0], tup_segs[0][1], tenv, exp1)
+                    a2, t2 = compile_expr(toks, tup_segs[1][0], tup_segs[1][1], tenv, exp2)
+                    pos = close_p + 1
+                    return apply_postfixes(("Pair", a1, a2), ("Prod", t1, t2))
+                assert len(tup_segs) == 1, f"Unsupported tuple arity {len(tup_segs)} at line {tk.line}"
+                inner_ast, inner_ty = compile_expr(toks, pos + 1, close_p, tenv, atom_exp_ty)
+                pos = close_p + 1
+                return apply_postfixes(inner_ast, inner_ty)
+
+            raise AssertionError(f"Unexpected token {tk.text!r} starting subexpression at line {tk.line}")
+
+        def parse_bp(min_bp: int, bp_exp_ty: tuple | None = None) -> tuple[tuple, tuple]:
+            nonlocal pos
+            assert pos < stop, f"Missing operand at line {toks[stop - 1].line}"
+            tk = toks[pos]
+            if tk.kind == "PUNCT" and tk.text == "!":
+                pos += 1
+                sub_ast, sub_ty = parse_bp(75, ("Base", "Bool"))
+                assert sub_ty == ("Base", "Bool"), f"Operator '!' requires Bool at line {tk.line}, got {sub_ty}"
+                lhs_ast, lhs_ty = ("Not", sub_ast), ("Base", "Bool")
+            else:
+                lhs_ast, lhs_ty = parse_atom(bp_exp_ty)
+                while pos < stop and can_start_arg(toks[pos]):
+                    arg_line = toks[pos].line
+                    assert lhs_ty[0] == "Arrow", (
+                        f"Cannot apply non-function of type {lhs_ty} to {toks[pos].text!r} at line {arg_line}"
+                    )
+                    arg_ast, arg_ty = parse_atom(lhs_ty[1])
+                    assert arg_ty == lhs_ty[1], (
+                        f"Function argument type mismatch at line {arg_line}: expected {lhs_ty[1]}, got {arg_ty}"
+                    )
+                    lhs_ast, lhs_ty = ("App", lhs_ast, arg_ast), lhs_ty[2]
+
+            while pos < stop and toks[pos].kind == "PUNCT" and toks[pos].text in INFIX_BP:
+                op = toks[pos].text
+                op_line = toks[pos].line
+                lbp, rbp = INFIX_BP[op]
+                if lbp < min_bp:
+                    break
+                pos += 1
+                if op in ("+", "-", "*", "/", "%", "^"):
+                    assert lhs_ty == ("Base", "Nat"), f"Operator {op!r} requires Nat lhs at line {op_line}, got {lhs_ty}"
+                    rhs_ast, rhs_ty = parse_bp(rbp, ("Base", "Nat"))
+                    assert rhs_ty == ("Base", "Nat"), f"Operator {op!r} requires Nat rhs at line {op_line}, got {rhs_ty}"
+                    lhs_ast, lhs_ty = ("BinOp", op, lhs_ast, rhs_ast), ("Base", "Nat")
+                elif op in ("&&", "||"):
+                    assert lhs_ty == ("Base", "Bool"), f"Operator {op!r} requires Bool lhs at line {op_line}, got {lhs_ty}"
+                    rhs_ast, rhs_ty = parse_bp(rbp, ("Base", "Bool"))
+                    assert rhs_ty == ("Base", "Bool"), f"Operator {op!r} requires Bool rhs at line {op_line}, got {rhs_ty}"
+                    lhs_ast, lhs_ty = ("BinOp", op, lhs_ast, rhs_ast), ("Base", "Bool")
+                elif op == "++":
+                    assert lhs_ty[0] == "List", f"Operator '++' requires List lhs at line {op_line}, got {lhs_ty}"
+                    rhs_ast, rhs_ty = parse_bp(rbp, lhs_ty)
+                    assert rhs_ty == lhs_ty, f"Operator '++' requires matching List rhs at line {op_line}, got {rhs_ty}"
+                    lhs_ast = ("BinOp", "++", lhs_ast, rhs_ast)
+                elif op == "::":
+                    rhs_exp = ("List", lhs_ty)
+                    rhs_ast, rhs_ty = parse_bp(rbp, rhs_exp)
+                    assert rhs_ty == rhs_exp, f"Operator '::' requires {rhs_exp} rhs at line {op_line}, got {rhs_ty}"
+                    lhs_ast, lhs_ty = ("BinOp", "::", lhs_ast, rhs_ast), rhs_exp
+            return lhs_ast, lhs_ty
+
+        res_ast, res_ty = parse_bp(0, expected_ty)
+        assert pos == stop, f"Unexpected trailing token {toks[pos].text!r} at line {toks[pos].line}"
+        if expected_ty is not None:
+            assert res_ty == expected_ty, (
+                f"Expression type mismatch near line {head.line}: expected {expected_ty}, got {res_ty}"
+            )
+        return res_ast, res_ty
+
+    def match_arm_values(pats: list[tuple], args: tuple[object, ...]) -> dict[str, object] | None:
+        bindings: dict[str, object] = {}
+        for pat, val in zip(pats, args):
+            pkind = pat[0]
+            if pkind == "PatZero":
+                if val != 0:
+                    return None
+            elif pkind == "PatSucc":
+                if not isinstance(val, int) or val <= 0:
+                    return None
+                bindings[pat[1]] = val - 1
+            elif pkind == "PatNil":
+                if val != []:
+                    return None
+            elif pkind == "PatCons":
+                if not isinstance(val, list) or len(val) == 0:
+                    return None
+                bindings[pat[1]] = val[0]
+                bindings[pat[2]] = val[1:]
+            elif pkind == "PatVar":
+                bindings[pat[1]] = val
+            else:
+                raise AssertionError(f"Unknown pattern kind {pkind}")
+        return bindings
+
+    def eval_ast(node: tuple, venv: dict[str, object]) -> object:
+        kind = node[0]
+        if kind == "Int" or kind == "Bool":
+            return node[1]
+        if kind == "Var":
+            return venv[node[1]]
+        if kind == "Builtin":
+            if node[1] == "Nat.ble":
+                return make_curried(2, lambda args: args[0] <= args[1])
+            if node[1] == "Nat.beq":
+                return make_curried(2, lambda args: args[0] == args[1])
+            raise AssertionError(f"Unknown builtin {node[1]}")
+        if kind == "Pair":
+            return (eval_ast(node[1], venv), eval_ast(node[2], venv))
+        if kind == "Proj1":
+            return eval_ast(node[1], venv)[0]
+        if kind == "Proj2":
+            return eval_ast(node[1], venv)[1]
+        if kind == "FieldProj":
+            return eval_ast(node[1], venv)[node[2]]
+        if kind == "StructLit":
+            return {fnm: eval_ast(f_ast, venv) for fnm, f_ast in node[2].items()}
+        if kind == "ListLit":
+            return [eval_ast(el, venv) for el in node[1]]
+        if kind == "ListAll":
+            xs = eval_ast(node[1], venv)
+            return lambda pred: all(pred(item) for item in xs)
+        if kind == "Lam":
+            p_names, body = node[1], node[2]
+            snap = dict(venv)
+
+            def invoke_lam(args: tuple[object, ...], pn: list[str] = p_names, bd: tuple = body, sn: dict[str, object] = snap) -> object:
+                call_env = dict(sn)
+                for nm, vl in zip(pn, args):
+                    call_env[nm] = vl
+                return eval_ast(bd, call_env)
+
+            return make_curried(len(p_names), invoke_lam)
+        if kind == "Not":
+            return not eval_ast(node[1], venv)
+        if kind == "If":
+            return eval_ast(node[2], venv) if eval_ast(node[1], venv) else eval_ast(node[3], venv)
+        if kind == "LetVal":
+            nxt = dict(venv)
+            nxt[node[1]] = eval_ast(node[2], venv)
+            return eval_ast(node[3], nxt)
+        if kind == "LetFn":
+            fn_nm, p_names, rhs_body, cont_body = node[1], node[2], node[3], node[4]
+            snap = dict(venv)
+
+            def invoke_loc(args: tuple[object, ...], pn: list[str] = p_names, bd: tuple = rhs_body, sn: dict[str, object] = snap) -> object:
+                call_env = dict(sn)
+                for nm, vl in zip(pn, args):
+                    call_env[nm] = vl
+                return eval_ast(bd, call_env)
+
+            nxt = dict(venv)
+            nxt[fn_nm] = make_curried(len(p_names), invoke_loc)
+            return eval_ast(cont_body, nxt)
+        if kind == "LetRec":
+            fn_nm, num_pats, arms, cont_body = node[1], node[2], node[3], node[4]
+            snap = dict(venv)
+            rec_box: dict[str, object] = {}
+
+            def invoke_rec(
+                args: tuple[object, ...],
+                ar: list[tuple[list[tuple], tuple]] = arms,
+                sn: dict[str, object] = snap,
+                fn: str = fn_nm,
+                rb: dict[str, object] = rec_box,
+            ) -> object:
+                for pats, arm_body in ar:
+                    matched = match_arm_values(pats, args)
+                    if matched is not None:
+                        call_env = dict(sn)
+                        call_env[fn] = rb["fn"]
+                        call_env.update(matched)
+                        return eval_ast(arm_body, call_env)
+                raise AssertionError(f"Non-exhaustive let rec {fn!r} at runtime")
+
+            rec_fn = make_curried(num_pats, invoke_rec)
+            rec_box["fn"] = rec_fn
+            nxt = dict(venv)
+            nxt[fn_nm] = rec_fn
+            return eval_ast(cont_body, nxt)
+        if kind == "App":
+            fn_val = eval_ast(node[1], venv)
+            arg_val = eval_ast(node[2], venv)
+            return fn_val(arg_val)
+        if kind == "BinOp":
+            op = node[1]
+            if op == "&&":
+                return bool(eval_ast(node[2], venv) and eval_ast(node[3], venv))
+            if op == "||":
+                return bool(eval_ast(node[2], venv) or eval_ast(node[3], venv))
+            lv = eval_ast(node[2], venv)
+            rv = eval_ast(node[3], venv)
+            if op == "+":
+                return lv + rv
+            if op == "-":
+                eval_stats["nat_sub_checked"] += 1
+                assert lv >= rv, f"Unguarded Nat subtraction underflow: {lv} - {rv} < 0"
+                return lv - rv
+            if op == "*":
+                return lv * rv
+            if op == "/":
+                eval_stats["nat_div_mod_checked"] += 1
+                assert rv > 0, "Nat division by zero"
+                return lv // rv
+            if op == "%":
+                eval_stats["nat_div_mod_checked"] += 1
+                assert rv > 0, "Nat modulo by zero"
+                return lv % rv
+            if op == "^":
+                return lv ** rv
+            if op == "++":
+                return lv + rv
+            if op == "::":
+                return [lv] + rv
+        raise AssertionError(f"Unhandled AST node {kind}")
+
+    decl_starts: list[int] = []
+    top_b_depth = 0
+    for idx, tk in enumerate(tokens):
+        if tk.col == 0 and top_b_depth == 0:
+            decl_starts.append(idx)
+        if tk.kind == "PUNCT":
+            if tk.text in ("(", "[", "{"):
+                top_b_depth += 1
+            elif tk.text in (")", "]", "}"):
+                top_b_depth -= 1
+    proved_theorems: dict[str, dict[str, bool]] = {}
+
+    for d_pos, s_idx in enumerate(decl_starts):
+        e_idx = decl_starts[d_pos + 1] if d_pos + 1 < len(decl_starts) else len(tokens)
+        head = tokens[s_idx]
+
+        if head.kind == "IDENT" and head.text in ("import", "set_option", "namespace", "end"):
+            continue
+
+        if head.kind == "IDENT" and head.text == "structure":
+            sname = tokens[s_idx + 1].text
+            where_idx = next(k for k in range(s_idx + 2, e_idx) if tokens[k].kind == "IDENT" and tokens[k].text == "where")
+            is_prop = where_idx > s_idx + 2 and parse_type(tokens, s_idx + 3, where_idx) == ("Base", "Prop")
+            f_lines: dict[int, list[LeanTok]] = {}
+            for k in range(where_idx + 1, e_idx):
+                f_lines.setdefault(tokens[k].line, []).append(tokens[k])
+            if is_prop:
+                eq_map: dict[str, tuple[tuple, tuple]] = {}
+                for _, ltoks in sorted(f_lines.items()):
+                    eq_idx = next(k for k in range(2, len(ltoks)) if ltoks[k].kind == "PUNCT" and ltoks[k].text == "=")
+                    lhs_ast, lhs_ty = compile_expr(ltoks, 2, eq_idx, global_tenv, None)
+                    rhs_ast, rhs_ty = compile_expr(ltoks, eq_idx + 1, len(ltoks), global_tenv, lhs_ty)
+                    assert lhs_ty == rhs_ty and lhs_ty in (("Base", "Bool"), ("Base", "Nat"))
+                    eq_map[ltoks[0].text] = (lhs_ast, rhs_ast)
+                prop_struct_eqs[sname] = eq_map
+            else:
+                schema: dict[str, tuple] = {}
+                for _, ltoks in sorted(f_lines.items()):
+                    schema[ltoks[0].text] = parse_type(ltoks, 2, len(ltoks))
+                struct_schemas[sname] = schema
+
+        elif head.kind == "IDENT" and head.text == "def":
+            dname = tokens[s_idx + 1].text
+            top_assign = -1
+            first_bar = -1
+            b_depth = 0
+            for k in range(s_idx + 2, e_idx):
+                ktk = tokens[k]
+                if ktk.kind == "PUNCT":
+                    if ktk.text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif ktk.text in (")", "]", "}"):
+                        b_depth -= 1
+                    elif b_depth == 0:
+                        if ktk.text == ":=" and first_bar == -1:
+                            top_assign = k
+                            break
+                        if ktk.text == "|" and top_assign == -1:
+                            first_bar = k
+                            break
+            if top_assign != -1:
+                binders, ret_ty = parse_typed_binders(tokens, s_idx + 2, top_assign, req_ret_ty=True)
+                assert ret_ty is not None
+                full_ty = wrap_arrows(binders, ret_ty)
+                body_tenv = dict(global_tenv)
+                for b_nm, b_ty in binders:
+                    body_tenv[b_nm] = b_ty
+                body_ast, body_ty = compile_expr(tokens, top_assign + 1, e_idx, body_tenv, ret_ty)
+                assert body_ty == ret_ty
+                global_tenv[dname] = full_ty
+                if not binders:
+                    global_venv[dname] = eval_ast(body_ast, global_venv)
+                else:
+                    p_names = [b_nm for b_nm, _ in binders]
+                    snap_env = dict(global_venv)
+
+                    def invoke_def(
+                        args: tuple[object, ...],
+                        pn: list[str] = p_names,
+                        bd: tuple = body_ast,
+                        sn: dict[str, object] = snap_env,
+                    ) -> object:
+                        call_env = dict(sn)
+                        for nm, vl in zip(pn, args):
+                            call_env[nm] = vl
+                        return eval_ast(bd, call_env)
+
+                    global_venv[dname] = make_curried(len(p_names), invoke_def)
+            else:
+                assert first_bar != -1
+                binders, after_colon_ty = parse_typed_binders(tokens, s_idx + 2, first_bar, req_ret_ty=True)
+                assert after_colon_ty is not None
+                full_ty = wrap_arrows(binders, after_colon_ty)
+                bar_col = tokens[first_bar].col
+                bars = [
+                    k
+                    for k in range(first_bar, e_idx)
+                    if tokens[k].kind == "PUNCT" and tokens[k].text == "|" and tokens[k].col == bar_col
+                ]
+                base_tenv = dict(global_tenv)
+                for b_nm, b_ty in binders:
+                    base_tenv[b_nm] = b_ty
+                num_pats, arms = compile_pattern_arms(tokens, bars, e_idx, after_colon_ty, base_tenv, dname, full_ty)
+                global_tenv[dname] = full_ty
+                p_names = [b_nm for b_nm, _ in binders]
+                tot_arity = len(p_names) + num_pats
+                snap_env = dict(global_venv)
+                def_box: dict[str, object] = {}
+
+                def invoke_pat_def(
+                    args: tuple[object, ...],
+                    pn: list[str] = p_names,
+                    ar: list[tuple[list[tuple], tuple]] = arms,
+                    sn: dict[str, object] = snap_env,
+                    dn: str = dname,
+                    db: dict[str, object] = def_box,
+                ) -> object:
+                    n_b = len(pn)
+                    b_args, p_args = args[:n_b], args[n_b:]
+                    for pats, arm_body in ar:
+                        matched = match_arm_values(pats, p_args)
+                        if matched is not None:
+                            call_env = dict(sn)
+                            call_env[dn] = db["fn"]
+                            for nm, vl in zip(pn, b_args):
+                                call_env[nm] = vl
+                            call_env.update(matched)
+                            return eval_ast(arm_body, call_env)
+                    raise AssertionError(f"Non-exhaustive def {dn!r} at runtime")
+
+                fn_obj = make_curried(tot_arity, invoke_pat_def)
+                def_box["fn"] = fn_obj
+                global_venv[dname] = fn_obj
+            eval_stats["defs_evaluated"] += 1
+
+        elif head.kind == "IDENT" and head.text == "theorem":
+            tname = tokens[s_idx + 1].text
+            target_struct = tokens[s_idx + 3].text
+            assert target_struct in prop_struct_eqs, f"Theorem {tname!r} target {target_struct!r} is not a Prop structure"
+            field_results: dict[str, bool] = {}
+            for fname, (lhs_ast, rhs_ast) in prop_struct_eqs[target_struct].items():
+                lhs_val = eval_ast(lhs_ast, global_venv)
+                rhs_val = eval_ast(rhs_ast, global_venv)
+                assert lhs_val == rhs_val, (
+                    f"decide +kernel failed on {tname}.{fname}: {lhs_val!r} != {rhs_val!r}"
+                )
+                field_results[fname] = True
+            proved_theorems[tname] = field_results
+
+    assert "crux_carbon3_master_certificate" in proved_theorems
+    return {
+        "ast_typechecked_defs": eval_stats["defs_evaluated"],
+        "nat_subtractions_verified_nonnegative": eval_stats["nat_sub_checked"],
+        "nat_div_mod_verified_nonzero_divisor": eval_stats["nat_div_mod_checked"],
+        "direct_ast_kernel_eval": proved_theorems["crux_carbon3_master_certificate"],
+    }
+
+
 def verify_lean_identifier_audit_self_tests(lean_src: str) -> None:
-    """Negative mutation self-tests proving the static identifier checker catches defects."""
+    """Negative mutation self-tests proving static identifier + typechecker + AST evaluator catch defects."""
     bad_mutations = [
+        # 1-8: Identifier, lexical-scope, forward-reference, recursion, and field-name mutations:
         lean_src.replace("Nat.beq (15 * 21 + 19 * 2) 353", ("nat" + "Eq") + " (15 * 21 + 19 * 2) 353", 1),
         lean_src.replace("Nat.beq lhs rhs", "Nat.bogusEq lhs rhs", 1),
         lean_src.replace("loOK && hiOK && machinOK", "loOK && hiOK && bogusLocalVar", 1),
@@ -1974,15 +2874,30 @@ def verify_lean_identifier_audit_self_tests(lean_src: str) -> None:
         lean_src.replace("def sqScale30 : Nat := 10 ^ 30", "def sqScale30 : Nat := sqScale30", 1),
         lean_src.replace("b.kExp", "b.bogusField", 1),
         lean_src.replace("betaNum := 123", "bogusSpecField := 123", 1),
+        # 9-18: Syntax, operator-precedence, arity, type, projection, struct-field-type, and trailing-op mutations:
+        lean_src.replace("natLt 6600 (3 * 2209)", "natLt true (3 * 2209)", 1),
+        lean_src.replace("64 + t * p8 * p8", "true + t * p8 * p8", 1),
+        lean_src.replace("natLt 40 88", "natLt 40", 1),
+        lean_src.replace("64 + t * p8 * p8", "64 t + p8 * p8", 1),
+        lean_src.replace("loOK && hiOK && machinOK", "loOK hiOK && machinOK", 1),
+        lean_src.replace("loOK && hiOK && machinOK", "42", 1),
+        lean_src.replace("Nat.beq (tot.1 + targetNeg) tot.2", "Nat.beq (tot.1 + targetNeg.1) tot.2", 1),
+        lean_src.replace("(rangeList 7).all checkWatsonLoAt", "(7).all checkWatsonLoAt", 1),
+        lean_src.replace("betaNum := 123", "betaNum := true", 1),
+        lean_src.replace("loOK && hiOK && machinOK", "loOK && hiOK &&", 1),
+        # 19-20: Semantic kernel-evaluation mutations (unguarded Nat subtraction underflow & false theorem):
+        lean_src.replace("let d := 362880", "let d := 0 - 1 + 362880", 1),
+        lean_src.replace("natLt 40 88", "natLt 88 40", 1),
     ]
     for idx, mutated in enumerate(bad_mutations):
         assert mutated != lean_src, f"Self-test mutation {idx} did not modify Lean source"
         caught = False
         try:
             audit_lean_identifiers_and_scopes(mutated)
+            parse_typecheck_and_eval_lean_source(mutated)
         except AssertionError:
             caught = True
-        assert caught, f"Static Lean identifier checker failed to catch mutation {idx}"
+        assert caught, f"Static Lean checker + AST evaluator failed to catch mutation {idx}"
 
 
 def assert_zero_floats_in_self() -> None:
@@ -1994,6 +2909,12 @@ def assert_zero_floats_in_self() -> None:
             raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
         if isinstance(node, ast.Name) and node.id == forbidden:
             raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec!r} found at line {node.lineno}")
 
 
 def main() -> None:
@@ -2017,7 +2938,9 @@ def main() -> None:
     assert n_lines <= 580, f"Lean file too long: {n_lines}"
     for bad_tok in ("sorry", "native" + "_decide", " match ", "\nmatch ", " : Int", "Bool.beq", "nat" + "Eq"):
         assert bad_tok not in LEAN_SOURCE, f"Forbidden token {bad_tok!r} in Lean source"
-    ident_audit = audit_lean_identifiers_and_scopes(lean_path.read_text(encoding="utf-8"))
+    disk_lean = lean_path.read_text(encoding="utf-8")
+    ident_audit = audit_lean_identifiers_and_scopes(disk_lean)
+    ast_eval = parse_typecheck_and_eval_lean_source(disk_lean)
     verify_lean_identifier_audit_self_tests(LEAN_SOURCE)
 
     cert = {
@@ -2027,6 +2950,8 @@ def main() -> None:
             "lean_file": "carbon3/CruxCarbon3.lean",
             "line_count": n_lines,
             "static_identifier_audit": ident_audit,
+            "lean_ast_typecheck_and_eval": ast_eval,
+            "negative_mutation_self_tests_passed": 20,
             "field1Sec1Watson": True,
             "field2Sec2Dia": True,
             "field3Sec3Saw": True,
@@ -2043,7 +2968,7 @@ def main() -> None:
 
     out_path = here / "crux3_sec5_rg_and_lean_certificate.json"
     out_path.write_text(json.dumps(cert, indent=2) + "\n", encoding="utf-8")
-    print(f"PASS: Section 5 RG 64-sector repair + {n_lines}-line CruxCarbon3.lean (Fields 1-8) mirror verified.")
+    print(f"PASS: Section 5 RG 64-sector repair + {n_lines}-line CruxCarbon3.lean (Fields 1-8) AST-typechecked & evaluated.")
 
 
 if __name__ == "__main__":

@@ -29,9 +29,27 @@ library/gap-crux-carbon3.md (Self-Avoiding Path Series vs Non-Backtracking Path 
 Zero floating-point operations are used in any proof step.
 """
 
+import ast
 from fractions import Fraction
 import json
 from pathlib import Path
+
+
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec_str = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec_str for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec_str!r} found at line {node.lineno}")
 
 
 DIRS = [(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)]
@@ -256,6 +274,7 @@ def bessel_r1_lower(beta: Fraction) -> Fraction:
 
 
 def main() -> None:
+    assert_zero_floats_in_self()
     # 1. Theorem 3.1 exact rational checks (small-beta escape):
     # Check (1/5) * (2 / (3*beta))^{1/13} > 1/5 iff 3*beta/2 < 1 iff beta < 2/3,
     # and > 1 iff 2 / (3*beta) > 5^13 iff beta < 2 / (3 * 5^13) = 2 / 3662109375.

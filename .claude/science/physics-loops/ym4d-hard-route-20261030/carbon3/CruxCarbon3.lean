@@ -496,8 +496,8 @@ def cor83UnitTermPM (w q c comp j : Nat) : Nat × Nat :=
   let lSame := boolEq (qBasisNeg j q) (qBasisNeg j w)
   let rHit := Nat.beq (qBasisIdx q j) c && Nat.beq (qBasisIdx w j) comp
   let rSame := boolEq (qBasisNeg q j) (qBasisNeg w j)
-  let lp := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
-  let rp := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
+  let lp : Nat × Nat := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
+  let rp : Nat × Nat := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
   addPM lp rp
 
 def checkCor83QuatAt (w q c comp : Nat) : Bool :=

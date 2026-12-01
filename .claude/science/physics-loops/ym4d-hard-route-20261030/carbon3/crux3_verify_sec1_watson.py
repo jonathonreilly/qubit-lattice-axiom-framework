@@ -23,10 +23,28 @@ Method:
      giving closed-form rational bounds on 2 * int_16^inf F(s) ds using Machin rational bounds on pi.
 """
 
+import ast
 from fractions import Fraction
 import json
 import math
 from pathlib import Path
+
+
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec_str = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec_str for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec_str!r} found at line {node.lineno}")
 
 
 def verify_polynomial_bounds_on_inv_sqrt() -> dict:
@@ -297,6 +315,7 @@ def tail_enclosure_at_16(pi_lo: Fraction, pi_hi: Fraction) -> tuple[Fraction, Fr
 
 
 def main() -> None:
+    assert_zero_floats_in_self()
     poly_cert = verify_polynomial_bounds_on_inv_sqrt()
     pi_lo, pi_hi = machin_pi_enclosure()
     tail_lo, tail_hi = tail_enclosure_at_16(pi_lo, pi_hi)

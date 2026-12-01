@@ -206,6 +206,114 @@ def int_inv_i_minus_m(m_scaled: list[list[int]], scale: int = SCALE_INT) -> list
     return out
 
 
+def verify_primal_adjoint_orientation_exact() -> bool:
+    """
+    Exact Fraction verification (zero floats) on an inhomogeneous asymmetric reward vector g
+    on a width-1 child row (n_side = 4) that primal (I - M_R)^{-1} b^{(s)} + leaf lift equals
+    the adjoint system (6.5)-(6.6) coordinate-for-coordinate to exact rational equality `==`.
+    Rules out any transpose defect in (6.5)-(6.6).
+    """
+    n_side = 4
+    x, d_m, c_m, _ = monotone_star_prices(Fraction(123, 250))
+    front_spokes = []
+    for t in range(n_side):
+        front_spokes.extend([((t, 0, 0, 0), 2), ((t, 0, 0, 0), 3), ((t, 0, -1, 0), 2), ((t, 0, 0, -1), 3)])
+    front_spokes.extend([((-1, 0, 0, 0), 0), ((n_side - 1, 0, 0, 0), 0)])
+    front_rungs = [((t, -1, 0, 0), 1) for t in range(n_side)]
+    outer_rungs = [((t, 0, 0, 0), 1) for t in range(n_side)]
+    pin_rg = front_rungs[0]
+    free_vars = front_spokes + [rg for rg in front_rungs if rg != pin_rg] + outer_rungs
+    m_dim = len(free_vars)
+    v_idx = {lk: idx for idx, lk in enumerate(free_vars)}
+    nbr = {}
+    for lk in free_vars:
+        s_nb = {v_idx[lk2] for p in all_plaqs_of(lk) for lk2 in p if lk2 != lk and lk2 in v_idx}
+        nbr[v_idx[lk]] = sorted(s_nb)
+
+    def npar(lk: tuple) -> int | None:
+        (c0, _, c2, c3), d = lk
+        if d == 2 and c2 == 0:
+            idx_i = 0
+        elif d == 3 and c3 == 0:
+            idx_i = 1
+        elif d == 2 and c2 == -1:
+            idx_i = 2
+        elif d == 3 and c3 == -1:
+            idx_i = 3
+        else:
+            return None
+        return (c0 + idx_i) & 1
+
+    def exact_inv_i_minus(mat: list[list[Fraction]]) -> list[list[Fraction]]:
+        dim = len(mat)
+        aug = [
+            [(Fraction(1) if r == c else Fraction(0)) - mat[r][c] for c in range(dim)]
+            + [Fraction(1) if r == c else Fraction(0) for c in range(dim)]
+            for r in range(dim)
+        ]
+        for col in range(dim):
+            piv = next(r for r in range(col, dim) if aug[r][col] != 0)
+            aug[col], aug[piv] = aug[piv], aug[col]
+            pv = aug[col][col]
+            aug[col] = [val / pv for val in aug[col]]
+            for r in range(dim):
+                if r != col and aug[r][col] != 0:
+                    fac = aug[r][col]
+                    aug[r] = [aug[r][k] - fac * aug[col][k] for k in range(2 * dim)]
+        return [row[dim:] for row in aug]
+
+    g_inhom = [Fraction(10 + ((7 * u + 3) % 13), 10) for u in range(m_dim)]
+    for par in (0, 1):
+        eset = {i for i, lk in enumerate(free_vars) if npar(lk) == par}
+        rlist = [i for i in range(m_dim) if i not in eset]
+        rpos = {i: p for p, i in enumerate(rlist)}
+        rdim = len(rlist)
+        mcnt = [sum(1 for nb in nbr[i] if nb in eset) for i in rlist]
+        mr = [[Fraction(0)] * rdim for _ in range(rdim)]
+        for jp, j in enumerate(rlist):
+            for nb in nbr[j]:
+                if nb not in eset:
+                    mr[jp][rpos[nb]] += d_m[mcnt[jp]]
+                else:
+                    for k in nbr[nb]:
+                        if k != j and k not in eset:
+                            mr[jp][rpos[k]] += c_m[mcnt[jp]]
+        inv_mr = exact_inv_i_minus(mr)
+        gtilde = [
+            g_inhom[rlist[kp]] + x * sum((g_inhom[e] for e in nbr[rlist[kp]] if e in eset), Fraction(0))
+            for kp in range(rdim)
+        ]
+        # Exact adjoint solution v^T = gtilde^T (I - M_R)^{-1}:
+        v_exact = [sum((gtilde[jp] * inv_mr[jp][kp] for jp in range(rdim)), Fraction(0)) for kp in range(rdim)]
+        for kp in range(rdim):
+            assert v_exact[kp] == gtilde[kp] + sum((mr[jp][kp] * v_exact[jp] for jp in range(rdim)), Fraction(0))
+        # Compare primal column solve Delta^{(s)} = (I - M_R)^{-1} b^{(s)} + leaf lift against adjoint (6.6):
+        for s in range(m_dim):
+            b_s = [Fraction(0)] * rdim
+            if s not in eset:
+                b_s[rpos[s]] = d_m[mcnt[rpos[s]]]
+            else:
+                for j in nbr[s]:
+                    b_s[rpos[j]] = c_m[mcnt[rpos[j]]]
+            dr_s = [sum((inv_mr[jp][qp] * b_s[qp] for qp in range(rdim)), Fraction(0)) for jp in range(rdim)]
+            delta_full = [Fraction(0)] * m_dim
+            for jp, j in enumerate(rlist):
+                delta_full[j] = dr_s[jp]
+            for e in eset:
+                delta_full[e] = (x if e == s else Fraction(0)) + x * sum(
+                    (dr_s[rpos[k]] for k in nbr[e]), Fraction(0)
+                )
+            primal_val = sum((delta_full[u] * g_inhom[u] for u in range(m_dim)), Fraction(0))
+            if s not in eset:
+                adjoint_val = d_m[mcnt[rpos[s]]] * v_exact[rpos[s]]
+            else:
+                adjoint_val = x * g_inhom[s] + sum(
+                    (c_m[mcnt[rpos[j]]] * v_exact[rpos[j]] for j in nbr[s]), Fraction(0)
+                )
+            assert primal_val == adjoint_val
+    return True
+
+
 def certify_square_alternating_star(n_side: int, beta: Fraction, v_planar: Fraction, q_cap: Fraction) -> dict:
     x, d_m, c_m, price_meta = monotone_star_prices(beta)
     # Round d_m, c_m UPWARD to compact denominator 10^10 so Fraction numerators stay tiny and fast!
@@ -683,11 +791,18 @@ def assert_zero_floats_in_self() -> None:
             raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
         if isinstance(node, ast.Name) and node.id == forbidden:
             raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+        if isinstance(node, ast.FormattedValue) and isinstance(node.format_spec, ast.JoinedStr):
+            spec_str = "".join(
+                part.value for part in node.format_spec.values if isinstance(part, ast.Constant) and isinstance(part.value, str)
+            )
+            if any(ch in spec_str for ch in ("f", "F", "e", "E", "g", "G")):
+                raise AssertionError(f"Float format spec {spec_str!r} found at line {node.lineno}")
 
 
 def main() -> None:
     assert_zero_floats_in_self()
     curv_res = verify_bessel_curv_polynomial_and_secant()
+    curv_res["primal_adjoint_exact_orientation_verified"] = verify_primal_adjoint_orientation_exact()
 
     q8_res = certify_square_alternating_star(
         n_side=8, beta=Fraction(123, 250), v_planar=Fraction(173, 100), q_cap=Fraction(997, 1000)

@@ -17,7 +17,7 @@ Section 7 of library/gap-crux-carbon3.md (ZERO floating-point operations anywher
          * Prop 8.1c(2) coarse-shell contraction q_surv(3/10; S_{fib,coarse}=6/5) < 3/4 < 1,
          * Exact 31-component bridge resolvent supersolution z_s >= k_s^{br} + M_s z_s,
          * Exact 1-step conditional-mean unrolled convex-ball chord bound on L_{uj} = L_{ju}:
-             rho_s(hat_Psi_Lambda) < 992/1000 < 1  at beta_0 = 3/10 = 0.300,
+             rho_s(hat_Psi_Lambda) < 991/1000 < 1  at beta_0 = 3/10 = 0.300,
            surpassing 21/100 = 0.210 (1980 Th. 3.2), 2/9 = 0.2222 (bare 1-link Dobrushin),
            1/4 = 0.2500 & 8/27 = 0.2963 (Row 818 Langevin), and 69/250 = 0.2760 (LOOPEQ).
 """

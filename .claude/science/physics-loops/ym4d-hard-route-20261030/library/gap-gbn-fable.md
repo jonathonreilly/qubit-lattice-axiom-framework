@@ -15,3 +15,21 @@ Labels: PROVED (argument written here, not yet checked by another provider), CIT
 4. Choose the attack and write it step by step.
 
 Sections are appended as each step ends.
+
+## 1. Reading log and matches (CITED)
+
+Read in full: the queue row 2011; GOAL.md; FINISH.md rules (L52-L82, L299-L352); row 2005 (`gap-crux-after-bn-fable.md`, all); row 2009 (`gap-gbn-astra62.md`, all). Read at the row line and RESULT line: rows 1992, 1994, 1995, 1999, 2002, 2006, 2007, 2008, 2010, 2012, 2013, 2014, 2016. Row 2015 (`gap-gbntool-astra62`, design of a finite condition) runs in parallel; its file is not in this checkout.
+
+What is on file for hypothesis (a), so that this row does not repeat it:
+
+| Item | Row | Status |
+|---|---|---|
+| (a) implies (b); (a) gives every Gibbs limit | 2009 (1), (2); check 2013 | PROVED, checked |
+| abar_G = beta^4/128 + O(beta^5) at fixed torus | 2009 (8) | PROVED, checked |
+| Sufficient: gap of the bridge law >= 1 and remainder M <= 1/4 | 2009 (12) | open inputs |
+| Sufficient: link-resampling inequality with constant 3/5 | 2009 (15) | open input |
+| No Schatten-p bound; no pointwise local score remainder | 2009 (4), (13) | PROVED, checked |
+| No common pointwise curvature bound at 51/50; no Kotecky-Preiss bound with absolute six-cycle activities at beta >= 1011/1000 | 2014 | PROVED (author only) |
+| GUIDE: (2 abar_G)^2 about 7e-5 at 51/50, falling with volume; NO ROOM at 3.00 on one 4^3 pair | 2008, 2010, 2012 | numerical, no proof weight |
+
+Reading of the number 1011/1000 (ARGUED; used for direction only). 4 G_3 = 1.01092 (row 2016 item (1)) is the infrared bound for the critical coupling of the O(4) model on Z^3 with weight exp(beta n.n'). The relative frame h of the two ends in a flat middle slice is that model. So above 1011/1000 the frame field is ordered at some configurations, and every estimate that takes a worst case over the middle slice fails. The invariant constant abar_G does not read the frame. Its size at 51/50 is about beta^4/128 = 0.0085, against the threshold 1/2.

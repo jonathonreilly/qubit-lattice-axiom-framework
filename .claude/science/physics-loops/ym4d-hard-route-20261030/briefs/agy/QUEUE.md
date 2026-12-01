@@ -102,7 +102,7 @@ You may also prove things if a short proof settles a question. Label each statem
 
 ---
 
-## Q5 [open]
+## Q5 [in progress 2026-12-01T20:03Z]
 
 - **Model:** Carbon, max effort.
 - **Output:** `library/gap-crux-sketch-carbon.md`. Put any code, data or Lean under `ym4d-crux-sketch-carbon/`.

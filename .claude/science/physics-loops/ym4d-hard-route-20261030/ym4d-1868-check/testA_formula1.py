@@ -14,7 +14,7 @@ Float arithmetic: a corroboration, not a proof step.
 Run: python3 -I testA_formula1.py   (adds the user site-packages path for NumPy).
 """
 import sys
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import os
 for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "MKL_NUM_THREADS"):
     os.environ[v] = "1"

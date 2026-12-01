@@ -4,10 +4,10 @@ row-1880 integrand f(k) (guide.integrand) against [p^2] F(k,p) from blochB.
 Taylor coefficients in p are extracted by an exact-degree-4 fit on p in {0, +-h, +-2h}.
 Float corroboration only."""
 import sys
-HERE = '/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check'
-AUTH = '/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-weak-charged'
+HERE = '~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check'
+AUTH = '~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-weak-charged'
 sys.path.insert(0, HERE); sys.path.insert(1, AUTH)
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import numpy as np
 import blochB as bb
 import stencil

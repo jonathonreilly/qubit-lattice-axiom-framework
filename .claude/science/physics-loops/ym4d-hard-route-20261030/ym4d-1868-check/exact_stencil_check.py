@@ -19,7 +19,7 @@ from fractions import Fraction as Fr
 from itertools import combinations, permutations, product
 from math import factorial
 
-sys.path.insert(0, '/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-weak-charged')
+sys.path.insert(0, '~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-weak-charged')
 import stencil  # the object under test; only build() and free_links() are called
 
 DIM = 4

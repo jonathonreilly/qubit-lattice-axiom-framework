@@ -171,3 +171,71 @@ Proof. (1) Theorem TN (b), uniform in Lambda, and the identification of the stat
 Note on what (2) costs. The family Qfam_all contains Q_1^z, the both-neighbours law itself, so its bbar reads every field of strength at most 2 beta_1; it is needed only below kappa_+ > 1 (Remark 1). Its abar contains the mean over y_2 drawn from m_(beta(y + z)) with y and z worst case. For statement (1) the family Qfam_free is enough; there bbar reads only fields of strength exactly beta_1, and the smallest n in abar draws y_2 from m_(beta y).
 
 Status: step 4 done.
+
+## 4. Theorem OBS: the mean over the middle slice cannot replace the supremum (PROVED by hand; unchecked; step 5, written 09:03Z)
+
+**Class.** A chain of class C is given by a Riemannian manifold M embedded in a Euclidean space, a smooth slice weight e^(-V) on M and beta > 0, with W_n = exp( -sum_j V(y_j) + beta sum_j <y_j, y_(j+1)> ) and a compact transfer operator with simple top eigenvalue. The both-neighbours law is m_theta(dw) proportional to exp(<theta, w> - V(w)) dw, theta = beta(x + y_2). The proofs of Theorem BN' (row 1992) and of Theorem TN use only this structure. The Wilson slice chain and the free field of row 1992, 3.4, are in C.
+
+**Averaged constants.** For a chain of class C with free-end kernels Q_n let, as in 3.4,
+
+    Lambda_AV := sup over n >= 2 and x in M of norm( E[ R_(beta(x + y_2)) | y_0 = x ] ),     y_2 the second slice of the free-end chain L_n^(x, free),
+
+(one neighbour worst case, the other drawn from the chain: the constant of the first term, Attack 4 of row 1992), and Lambda_stat := norm( E[ R_(beta(y_0 + y_2)) ] ) for the stationary chain (both neighbours typical).
+
+**Theorem OBS.** For beta > 0 and b > 0 let C(beta, b) be the chain with one real variable per slice (M = R) and slice weight
+
+    e^(-V(y)) = e^(-a y^2/2) 2 cosh(b y),   a = 5 beta/2,     and put t := b^2/beta.
+
+For every t >= 200:
+(i) 4 beta^2 Lambda_AV <= (16/25)(1 + 10^(-2)) < 0.65. (So also every mean of 4 beta^2 R over the pin, with y_2 drawn from the free-end chains, is below 0.65.)
+(ii) the stationary chain P has r_1 >= tanh(4t/25) >= 1 - 2 e^(-8t/25), where r_1 is the top of the spectrum of P on the mean-zero functions; so its gap 1 - r_1 is at most 2 e^(-64) at t = 200 and tends to 0 as t grows;
+(iii) hence no implication of the form "4 beta^2 Lambda_AV <= eta < 1 implies r_1 <= rho(eta) < 1" holds in the class C, for any eta >= 0.65 and any function rho. In particular the form of Theorem BN' with Lambda_AV in both terms (rate cosh(omega) = (4 beta^2 Lambda_AV)^(-1/2), which would give r_1 <= 0.52 here) is false in C.
+(iv) (ARGUED from the same estimates, not written out) Lambda_stat <= Lambda_AV up to the limit n -> infinity, so the same holds for the form in which both neighbours are typical. With M^E and independent copies on the links of any torus the matrices are diagonal and all statements hold with the operator norm, uniformly in the torus.
+
+Reading. The model has two wells (y near + or - 2b/beta) and a slow Ising mode: a slice changes well at a rate of order e^(-ct). A pair of neighbours in opposite wells gives theta near 0, a symmetric double-well law m_theta, and a response of order e^(t/5). Such pairs have probability of order e^(-ct) with c > 1/5 under the chain, for every pin; so the mean of the response does not see them, and the chain has no uniform gap. The test function that defeats the averaged recursion is the well indicator: by (2.2) it puts its energy where the second neighbour is bad. Theorem TN is consistent with this: in abar the slice y can be put in the well opposite to the pin x, then y_2 is in that well with probability near 1 and (TN-a) fails.
+
+### 4.1 Proof
+
+Constants: a = 5 beta/2, D := a^2 - 4 beta^2 = (3 beta/2)^2, q := (a + D^(1/2))/2 = 2 beta, r := beta/q = 1/2, T := b a^(-1/2), so T^2 = 2t/5. g_inf(d) := r^d D^(-1/2) = 2^(-d) (2/(3 beta)) is the kernel of the inverse of the operator a - beta(S + S^*) on Z.
+
+**Step 1 (hidden spins; PROVED).** On a finite index set J (a path with free ends, or a cycle) with matrix A = a - beta N (N the adjacency matrix), and with an optional field beta x on the first site,
+
+    prod_j e^(-a y_j^2/2) 2 cosh(b y_j) e^(beta sum y_j y_(j+1)) e^(beta x y_1) = sum over sigma in {+1, -1}^J of exp( -(1/2)<y, A y> + <y, b sigma + beta x e_1> ).
+
+A is positive definite (a > 2 beta). So the chain is the y-marginal of a law of (sigma, y) with: given sigma, y is Gaussian with covariance G := A^(-1) and mean G(b sigma + beta x e_1); the law of sigma is proportional to exp( (b^2/2)<sigma, G sigma> + b beta x sum_j G_(1j) sigma_j ), an Ising law with couplings J_(ij) = b^2 G_(ij) > 0 and, for x >= 0, fields >= 0; given y, the spins are independent with E[sigma_j | y] = tanh(b y_j). G = a^(-1) sum_k (beta/a)^k N^k, so G_(ij) is a sum over walks: it increases when sites are added, G_(ii) >= 1/a, G_(i,i+1) >= beta/a^2, and on a path G_(ij) <= g_inf(abs(i - j)).
+
+**Step 2 (Griffiths' second inequality; CITED: Griffiths 1967, Kelly and Sherman 1968; proof after Ginibre 1970, written out because the lane rebuilds what it uses).** For an Ising law with weight exp(sum_A J_A sigma_A), all J_A >= 0 (sigma_A the product over the set A): <sigma_A sigma_B> - <sigma_A><sigma_B> >= 0, hence <sigma_A> does not decrease when any J_B increases. Proof: take two copies sigma, sigma' and put q_i = sigma_i + sigma'_i, s_i = sigma_i - sigma'_i. By induction on the size of A, sigma_A + sigma'_A and sigma_A - sigma'_A are polynomials in the q_i, s_i with coefficients >= 0 (use u v + u' v' = ((u + u')(v + v') + (u - u')(v - v'))/2 and the same with signs). So the doubled weight exp(sum J_A (sigma_A + sigma'_A)) and (sigma_A - sigma'_A)(sigma_B - sigma'_B) are such polynomials. The sum over the four states of one site of q^m s^k is 0 unless m = 0 or k = 0, and is >= 0 then. So the doubled sum of the product is >= 0, and it equals 2 Z^2 (<sigma_A sigma_B> - <sigma_A><sigma_B>). QED
+Consequence used: lowering all couplings except J_(i,i+1) to 0 and all fields to 0 gives <sigma_i sigma_(i+1)> >= tanh(J_(i,i+1)), so P(sigma_i != sigma_(i+1)) <= (1 - tanh J_(i,i+1))/2 <= e^(-2 J_(i,i+1)) <= e^(-2 b^2 beta/a^2) = e^(-8t/25). Keeping the bonds of a path from 0 to s at the value b^2 beta/a^2 gives <sigma_0 sigma_s> >= tanh(4t/25)^s.
+
+**Step 3 (the gap; PROVED given the limit below).** On the cycle of length n > s let F(y) = tanh(b y). By Step 1, E[F(y_0) F(y_s)] = E[sigma_0 sigma_s] >= tanh(4t/25)^s. The transfer operator T with kernel exp(-V(x)/2 + beta x y - V(y)/2) is Hilbert-Schmidt (a > 2 beta), positive and positivity improving; cycle expectations of bounded continuous functions of two slices at distance s are Tr(T^(n-s) M_F T^s M_F)/Tr(T^n) and converge to <F, P^s F>_nu as n grows (T^k/lambda_0^k tends to the top projection in Hilbert-Schmidt norm). F is odd and nu is even, so F has mean zero, and norm(F)_2 <= 1. With s = 1: r_1 >= <F, P F>/<F, F> >= tanh(4t/25). This is (ii).
+
+**Step 4 (the response of the two-well law; PROVED).** Here theta is a real number and m_theta = q_+ gamma_+ + q_- gamma_-, with gamma_(+-) the Gaussian laws with means mu_(+-) = (theta +- b)/a and variance 1/a, and q_(+-) = e^(+-theta b/a)/(2 cosh(theta b/a)). Put d = mu_+ - mu_- = 2b/a and k(w) := integral over mu in [mu_-, mu_+] of the density of N(mu, 1/a) at w; 0 < k < 1 and the integral of k is d. For smooth g with bounded derivative:
+
+    Cov_(m_theta)(g, w) = sum_sigma q_sigma Cov_(gamma_sigma)(g, w) + q_+ q_- (gamma_+ g - gamma_- g) d = integral of g'(w) [ m_theta(w)/a + q_+ q_- d k(w) ] dw
+
+(Gaussian integration by parts in each component; gamma_+ g - gamma_- g is the integral over mu of the derivative of the Gaussian mean, which is the Gaussian mean of g'). So Cov^2 <= E abs(g')^2 E chi^2 with chi = 1/a + q_+ q_- d k/m_theta, and
+
+    R_theta <= E chi^2 = 1/a^2 + 2 q_+ q_- d^2/a + (q_+ q_- d)^2 I,     I := integral of k^2/m_theta dw.
+
+Bound for I: on the side w >= (mu_+ + mu_-)/2 use m_theta >= q_+ (density of gamma_+) and k(w) <= P(N(0, 1) >= a^(1/2)(w - mu_+)); with s = a^(1/2)(w - mu_+) the integral is at most (q_+ a)^(-1) times the integral over s >= -T of Phibar(s)^2/phi(s). For s >= 0, Phibar(s) <= e^(-s^2/2)/2 gives at most pi/4; for -T <= s <= 0, Phibar <= 1 gives at most (2 pi)^(1/2) T e^(T^2/2). The other side is the same with q_-. Since 1/q_+ + 1/q_- = 1/(q_+ q_-), d^2/a = 4 T^2/a^2 and q_+ q_- <= e^(-2 abs(theta) b/a):
+
+    R_theta <= a^(-2) [ 1 + C_T e^(-2 b abs(theta)/a) ],     C_T := 4 T^2 ( 2 + pi/4 + (2 pi)^(1/2) T e^(T^2/2) ).            (4.1)
+
+**Step 5 (the bad pairs are rare for every pin; PROVED).** Fix n >= 2, the path {1, ..., n} with a free end, and a pin x >= 0 (the case x <= 0 is the mirror image). Z := x + y_2, c := 2 b beta/a = 4b/5, so that 2 b abs(theta)/a = c abs(Z). Given sigma, Z is Gaussian with variance v = G_22 <= g_inf(0) = 2/(3 beta) and mean lambda x + b (G sigma)_2, lambda := 1 + beta G_21 <= 1 + beta g_inf(1) = 4/3. Let w := min(n, 6) and let the window be the sites 1, ..., w. Put
+
+    gamma_i := sum over j <= w of G_(ij) - sum over j > w of G_(ij)   (i = 1, 2).
+
+Lower bounds: the window sums are at least their values for n = 2, where G = (a^2 - beta^2)^(-1) [[a, beta], [beta, a]] and both row sums are 1/(a - beta) = 2/(3 beta). The tails are at most sum over j > 6 of g_inf(j - i): at most (1/48)/beta for i = 1 and (1/24)/beta for i = 2. So gamma_1 >= (31/48)/beta, gamma_2 >= (5/8)/beta, and a gamma_1 >= 155/96 > 4/3 >= lambda.
+
+Three events for the spins of the window:
+- not all equal: probability at most 5 e^(-8t/25) (Step 2, five bonds).
+- all +: the mean of Z is at least b gamma_2, and e^(-c abs(Z)) <= e^(-cZ), so E[e^(-c abs(Z)) | sigma] <= exp(-c b gamma_2 + c^2 v/2) <= e^(-kappa t), kappa := (4/5)(5/8) - (16/25)(1/3) = 1/2 - 16/75 = 43/150.
+- all -: the global flip sigma -> -sigma changes the weight by exp(-2 b beta x sum_j G_(1j) sigma_j) <= exp(-2 b beta x gamma_1), so P(sigma) <= exp(-2 b beta x gamma_1) P(-sigma). The mean of Z is at most lambda x - b gamma_2, and e^(-c abs(Z)) <= min(1, e^(cZ)), so E[e^(-c abs(Z)) | sigma] <= min(1, exp(c(lambda x - b gamma_2) + c^2 v/2)). The product of the two bounds is exp(-(A + max(0, B))) with A = 2 b beta gamma_1 x and B = c b gamma_2 - c^2 v/2 - c lambda x. A + B has slope 2 b beta gamma_1 - c lambda = (2 b beta/a)(a gamma_1 - lambda) >= 0 in x, so A + B >= B(0) >= kappa t; where B < 0, A is at least its value at the zero of B, which is at least kappa t. So this event contributes at most e^(-kappa t).
+
+Together, for every n >= 2 and every pin x:   E[ e^(-c abs(x + y_2)) | y_0 = x ] <= 5 e^(-8t/25) + 2 e^(-43t/150).                (4.2)
+
+**Step 6 (conclusion).** By (4.1) and (4.2), a^2 Lambda_AV <= 1 + C_T (5 e^(-8t/25) + 2 e^(-43t/150)). With T^2 = 2t/5: C_T e^(-43t/150) <= (8t/5)( 3 e^(-43t/150) + (2 pi)^(1/2) (2t/5)^(1/2) e^(-13t/150) ), and 13/150 > 0, 8/25 > 43/150, so the bracket tends to 0; the function is decreasing for t >= 200 (its logarithmic derivative is at most 3/(2t) - 13/150 < 0). At t = 200: e^(-13 t/150) = e^(-52/3) < e^(-17) < 2^(-24), (2 pi)^(1/2) (80)^(1/2) < 23, so C_T (5 e^(-8t/25) + 2 e^(-43t/150)) <= 7 C_T e^(-43t/150) < 7 * 320 * (3 * 2^(-80) + 23 * 2^(-24)) < 7 * 320 * 24 * 2^(-24) < 4 * 10^(-3) (using 5 e^(-8t/25) <= 5 e^(-43t/150)). So 4 beta^2 Lambda_AV <= (4 beta^2/a^2)(1 + 4 * 10^(-3)) = (16/25)(1.004). This is (i). The arithmetic (e^17 > 2^24 from e > 2718/1000; the products) is in `ym4d-bntyp/obs_constants.py` with exact fractions. (iii) follows from (i) and (ii): for eta = 0.65 the hypothesis holds for all t >= 200 and r_1 tends to 1. The value 0.52: cosh(omega) = 0.65^(-1/2) gives e^(-omega) = 0.514. QED
+
+Remarks. (1) The fibre R is not compact; the proofs of BN' and TN apply to Gaussian-dominated weights (check 1993, Section 5, treats the Gaussian case), and the obstruction concerns the implication, not the regularity of the class. (2) Moments. The same estimates bound the mean of R^p only for p < (8/25)/(1/5) = 8/5. For the general ratio a/beta = r + 1/r the exponents are 2 J_1 = 2 b^2 r (a^2 - 4 beta^2)^(-1/2) for a kink of the infinite chain and b^2/(2a) for the barrier, with ratio 4 r (1 + r^2)/(1 - r^2), which is unbounded as r -> 1, while the typical value 4 beta^2/a^2 = 4/(r + 1/r)^2 stays below 1. So (ARGUED) for every finite p there are parameters for which the L^p mean of the response is small and the gap tends to 0: no finite moment of the response under the chain is a sufficient hypothesis in C. This bears on the averaged influence matrices of Chazottes, Collet and Redig (L^p averages; row 1996): in C their analogue needs p = infinity in the middle slice. (3) What is specific to the Wilson chain is not used and not excluded: the obstruction is for arguments valid in all of C.
+
+Status: step 5 written. Next: script for the constants and a GUIDE check of the model on a grid (step 6).

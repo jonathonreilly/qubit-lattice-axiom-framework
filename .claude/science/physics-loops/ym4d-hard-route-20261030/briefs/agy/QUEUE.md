@@ -30,7 +30,7 @@ Create the output file first and write your work into it as you go, one step at 
 
 ## Q2 [hold]
 
-*Lead, 2026-12-01: on hold so that Neon takes Q4 first (owner request). It can be reopened after Q4.*
+*Lead, 2026-12-01: on hold so that Neon takes Q4 first (owner request). Re-check row 2023 (`library/gap-obscheck-weak-astra62.md`) found that "STEP-1 is not an engine" was never proved (row 1860 has no STEP-1 kill test), so this item is live again: the lead will set it to `[open]` when Q4 is done.*
 
 - **Model:** Neon, max effort.
 - **Output:** `library/gap-step1-core-neon.md`. Put any code under `agy-q2/`.

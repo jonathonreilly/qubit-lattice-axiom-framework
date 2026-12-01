@@ -1,6 +1,6 @@
 # Combined proof skeleton: Yang-Mills existence and mass gap (FINISH row 2048)
 
-Status: complete draft, 2026-12-01. Written in stages; the last line is the RESULT line.
+Status: FROZEN 2026-12-01 by the lead after check 2059 (gpt-6.2-astra xhigh, cross-provider), WITH the binding corrections of section 0a. Section 0a overrides the body wherever they differ. Written in stages; the last line of the body is its author's RESULT line.
 Author: Claude Opus 5.5, max reasoning, laptop subagent. Checked by nobody. It grants no status.
 
 Provenance and independence. This file combines five author-only drafts:
@@ -72,6 +72,83 @@ Draft codes used in tables: F = Fable, O = Opus, A = Astra62, C = Carbon, N = Ne
    M2a (the weak-side decision that check 2057 asked for); the E2 reading of OpenAI's
    all-group existence claim. A consolidated Codex check of the agy consumer claims runs
    before any row builds on them.
+
+## 0a. Freeze corrections from check 2059 (binding; overrides the body)
+
+Source: `library/gap-skeleton-combined-check-astra62.md` (row 2059, gpt-6.2-astra xhigh,
+cross-provider for the Opus synthesis and the Carbon and Neon claims; same provider as the
+Astra draft). Its finite integer checks `ym4d-skeleton-check/FiniteChecks.lean` were
+replayed by the lead on the Mac mini under Lean 4.36.0 (four theorems; axioms at most
+propext, Quot.sound; file SHA-256 de4d36cf...c6f1e8). The lead applied the corrections
+below and did not re-derive them. Each line names the body location it overrides.
+
+**Section 5 verdicts.**
+- C1. Item 1, OS-UNIV and CUB-UNIV (Neon's centre-free cubic estimate): HOLDS WITH
+  CORRECTION. The finite trace identity, the five PairWeight fields and the seed bound hold.
+  The rate must use the bound at the earlier time: 5041 s < 5041^(1-q) gives the uniform
+  rate 0.04/(qN). A gap at infinitely many raw cutoffs must still be matched to the
+  continuum witnesses (M0-G stays open).
+- C2. Item 2, SLAB-EC: the stationary-cylinder decay is PROVED. The step to periodic SU(2)
+  witnesses (Carbon 238) is a GAP: the conditional law on a time circle carries a return
+  pin, K^s(x,y)K^(v-s)(y,x)/K^v(x,x), which the free-end law does not control. Row 2055's
+  (F) on one prescribed side does not supply it. A sufficient repair: a pinned comparison,
+  cutting on both sides of the read at distance of order v, with v^p r^(cv) -> 0, at the
+  chosen cutoffs and slab thickness. Until it is proved, SLAB-EC is not an entry.
+- C3. Item 3, G-DESCENT: HOLDS WITH CORRECTION, for a covariant local vacuum field family
+  closed under adjoints; a finite torus needs a partition-function normalization. Centre
+  invariance alone gives neither. Q1 is a statement about the chosen local vacuum fields.
+- C4. Item 6, L-HYP: HOLDS. Read "spectrum above Delta" (line 106) as nonvacuum spectrum
+  in the region p^2 >= Delta^2 of the forward cone, with a nonzero centred vector from O5.
+- C5. Item 7: part (1) and the Wilson Gram positivity HOLD; the heat-kernel form needs the
+  factor d_lambda (Carbon 173). Part (3a) FAILS: on SU(2) the claimed convexity radius
+  r < pi/2 is false (data and test points at distance in (pi/2, pi)). Replace it with a
+  small strongly convex ball, or the contraction iteration whose radius is independent of
+  the number of contours. The account's QC1 already proves the local mean; a mean does not
+  port the outer block map QC3.
+
+**Section 6 decisions.**
+- C6. D1, consumer: keep ExpClusters as the formal end and the cubic route (CubicSeed.lean
+  with n_0 > 0 even, q >= 256; good indices frequent on the chosen K_j). The original
+  (q-1)/81 threshold suffices for the centre-free route at even q >= 256.
+- C7. D1, (PUR-io): the blanket retirement in 0.4 and at lines 262-265, 869-872 and 930-935
+  is WITHDRAWN. (PUR-io) stays a live entry and the outlet for (F) (row 2055), on its own
+  cutoffs, l divisible by 1024 and its prescribed cubes. Substituting its quantifier into
+  CUB or Stage 2 needs an extraction theorem first.
+- C8. D2, the centre: G2, F4 and E8 have trivial centre (Cartan determinants 1). A common
+  proof for them cannot use a nonidentity central twist. At line 1028 read "the target
+  requires a gap", not "have a gap".
+- C9. D3, the torus warning: it holds for Carbon's flat cochain sum, normalization and
+  limits, along that sequence. It does not follow from pi_1(G) != 0 alone, and it does not
+  exclude every side or calibrated subsequence. Apply the finite consumer to the actual
+  trace partition function.
+
+**Tree arrows (sections 2, 3, 4).**
+- C10. 0.5 and lines 65-67, 328-332: the five forms of the crux are alternative SUFFICIENT
+  forms with no converse known. They are not "one fact in different variables". Row 2055
+  separates (F) from PUR in a comparison model.
+- C11. Remove M2b -> E4 (and the claims at 120, 308, 654, 903, 954). M2b gives a Cauchy
+  sequence of the named defects at fixed L and calibration, nothing about marked moments.
+- C12. M3-A + M2b: fix the seed tolerance delta <= (q-1)/81 with a strict carry margin IN
+  ADVANCE, and an admissible N = n_0 L^(K_*) with n_0 even, fixed before the finer cutoffs.
+- C13. M3-B needs an initial upper bound and a reached last weak side with Phi <= D_0.
+  M2a controls a coupling, not that pressure level.
+- C14. M3-C: the sign needs an oriented nonnegative integral per adjacent increment; PurIo's
+  asymptotic ratio does not give it. Specify the size and observable comparison; under
+  BDD, RIGID is a restatement of (W).
+- C15. M5 P4: the required condition is a NET gain kappa - C/log L above the threshold,
+  not a condition on kappa alone; P3 must initialize the class reached by P1; M4 is still
+  needed at the exit side.
+- C16. R2-R4, O4: order the stress route as Euclidean marked decay, Ward identity,
+  rotations, multifield reconstruction, then C4. A scalar gap gives no mixed bound.
+- C17. M1f: a common DLR specification does not identify the selected law with the cubic
+  volume-limit witness; M0-G asks for that match. M2a's two descriptions need an
+  error-controlled relation between the box coupling and the bare trajectory.
+- C18. N1: the word "positive" belongs to the mixture (rows 1450, 1453).
+
+**What this changes in the next rows (section 7).** Rows 2060 (P-b), 2061 (M2a) and 2062
+(E2) stand. The contraction-type entry now needs the C2 pinned comparison as its own leaf
+(SLAB-PER); it is worth a proof row only if P-b or a later engine is contraction-type.
+No band endpoint moves; check 2059 changes no scientific status.
 
 ## 1. The target, as all five drafts read it
 

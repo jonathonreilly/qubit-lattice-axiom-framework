@@ -10,6 +10,16 @@
   "lean_mirror_checks": {
     "lean_file": "carbon3/CruxCarbon3.lean",
     "line_count": 580,
+    "static_identifier_audit": {
+      "non_comment_identifier_tokens_verified": 2779,
+      "top_level_defs_and_theorems": 46,
+      "declared_structures": [
+        "CruxCarbon3MasterCertificate",
+        "IrxBallSpec",
+        "Strip3TypeCert"
+      ],
+      "all_identifiers_resolved": true
+    },
     "field1Sec1Watson": true,
     "field2Sec2Dia": true,
     "field3Sec3Saw": true,

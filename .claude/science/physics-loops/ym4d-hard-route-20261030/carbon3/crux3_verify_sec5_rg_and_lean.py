@@ -42,6 +42,8 @@ import ast
 from fractions import Fraction
 import json
 from pathlib import Path
+import re
+from typing import NamedTuple
 
 
 # ---------------------------------------------------------------------------
@@ -1220,12 +1222,12 @@ def sec8ChromaticRainbowCertOK : Bool :=
   let dm1 := 20 * 2835 + 353 * 171
   let dm3 := 50 * 2835 + 353 * 447
   let bnMatchOK :=
-    natEq (15 * 21 + 19 * 2) 353 &&
-    natEq ((56 * dm1 + 12 * 15 * 353 * 171) * 2185176) (12 * 56 * dm1 * 483913) &&
+    Nat.beq (15 * 21 + 19 * 2) 353 &&
+    Nat.beq ((56 * dm1 + 12 * 15 * 353 * 171) * 2185176) (12 * 56 * dm1 * 483913) &&
     natLt (479 * 2185176) (483913 * 2328) &&
     natLt (483913 * 9) (2 * 2185176) &&
     natLt 50146 (112 * 112 * 4) &&
-    natEq ((56 * dm3 + 12 * 15 * 353 * 447) * 16774296) (12 * 56 * dm3 * 3764723) &&
+    Nat.beq ((56 * dm3 + 12 * 15 * 353 * 447) * 16774296) (12 * 56 * dm3 * 3764723) &&
     natLt (1243 * 16774296) (3764723 * 5976) &&
     natLt (4 * 211 * 211 * 3764723) (200 * 200 * 16774296)
   countsOK && rainbowOK && quatIdOK && expConstsOK && bn5150OK && bn2825OK && bnForestOK && bnMatchOK
@@ -1260,6 +1262,729 @@ end CruxCarbon3
 """
 
 
+class LeanTok(NamedTuple):
+    kind: str
+    text: str
+    line: int
+    col: int
+
+
+LEAN4_KEYWORDS = frozenset({
+    "import", "set_option", "namespace", "end", "def", "structure", "theorem",
+    "where", "let", "rec", "if", "then", "else", "fun", "by", "decide", "kernel",
+})
+LEAN4_ALLOWED_OPTIONS = frozenset({
+    "autoImplicit", "maxRecDepth", "maxHeartbeats", "exponentiation.threshold",
+})
+LEAN4_INIT_TYPES = frozenset({"Nat", "Bool", "List", "Prop"})
+LEAN4_INIT_CONSTS = frozenset({"true", "false"})
+LEAN4_INIT_QUALIFIED = frozenset({"Nat.ble", "Nat.beq"})
+LEAN4_INIT_PROJECTIONS = frozenset({"all", "1", "2"})
+LEAN4_EXPR_OPS = frozenset({"+", "-", "*", "/", "%", "^", "&&", "||", "!", "++", "::", ","})
+
+
+def strip_lean_comments(src: str) -> str:
+    """Replace Lean 4 line (`-- ...`) and nested block (`/- ... -/`) comments with spaces, preserving line/col."""
+    out: list[str] = []
+    n = len(src)
+    i = 0
+    block_depth = 0
+    while i < n:
+        ch = src[i]
+        nxt = src[i + 1] if i + 1 < n else ""
+        if block_depth > 0:
+            if ch == "/" and nxt == "-":
+                block_depth += 1
+                out.append("  ")
+                i += 2
+            elif ch == "-" and nxt == "/":
+                block_depth -= 1
+                out.append("  ")
+                i += 2
+            else:
+                out.append("\n" if ch == "\n" else " ")
+                i += 1
+        else:
+            if ch == "/" and nxt == "-":
+                block_depth = 1
+                out.append("  ")
+                i += 2
+            elif ch == "-" and nxt == "-":
+                while i < n and src[i] != "\n":
+                    out.append(" ")
+                    i += 1
+            else:
+                if ch == '"':
+                    raise AssertionError("Unexpected string literal in CruxCarbon3.lean")
+                out.append(ch)
+                i += 1
+    assert block_depth == 0, "Unclosed block comment in Lean source"
+    return "".join(out)
+
+
+def tokenize_lean_code(stripped: str) -> list[LeanTok]:
+    tokens: list[LeanTok] = []
+    multi_ops = (":=", "=>", "::", "++", "&&", "||")
+    single_punct = set("()[],:|!+-*/%^={}\u2192\u00d7")
+    for line_idx, line_str in enumerate(stripped.splitlines(), start=1):
+        col = 0
+        m = len(line_str)
+        while col < m:
+            ch = line_str[col]
+            if ch in (" ", "\t"):
+                col += 1
+                continue
+            if line_str.startswith("#print", col) and (col + 6 == m or not (line_str[col + 6].isalnum() or line_str[col + 6] in "_'")):
+                tokens.append(LeanTok("HASH_CMD", "#print", line_idx, col))
+                col += 6
+                continue
+            matched_multi = False
+            for op in multi_ops:
+                if line_str.startswith(op, col):
+                    tokens.append(LeanTok("PUNCT", op, line_idx, col))
+                    col += len(op)
+                    matched_multi = True
+                    break
+            if matched_multi:
+                continue
+            if ch == "." and col > 0 and line_str[col - 1] != " " and col + 1 < m and (line_str[col + 1].isalnum() or line_str[col + 1] == "_"):
+                j = col + 1
+                while j < m and (line_str[j].isalnum() or line_str[j] in "_'"):
+                    j += 1
+                tokens.append(LeanTok("DOT_PROJ", line_str[col + 1 : j], line_idx, col + 1))
+                col = j
+                continue
+            if ch.isalpha() or ch == "_":
+                j = col + 1
+                while j < m and (line_str[j].isalnum() or line_str[j] in "_'"):
+                    j += 1
+                tokens.append(LeanTok("IDENT", line_str[col:j], line_idx, col))
+                col = j
+                continue
+            if ch.isdigit():
+                j = col + 1
+                while j < m and line_str[j].isdigit():
+                    j += 1
+                tokens.append(LeanTok("INT", line_str[col:j], line_idx, col))
+                col = j
+                continue
+            if ch in single_punct:
+                tokens.append(LeanTok("PUNCT", ch, line_idx, col))
+                col += 1
+                continue
+            raise AssertionError(f"Unexpected character {ch!r} at Lean line {line_idx}, col {col}")
+    return tokens
+
+
+def audit_lean_identifiers_and_scopes(lean_src: str) -> dict:
+    """
+    Static identifier and lexical-scope verifier for `CruxCarbon3.lean` under
+    `import Init` + `set_option autoImplicit false`:
+      - Strips all `--` and nested `/- ... -/` comments.
+      - Walks every top-level command, `structure`, `def`, `theorem`, and `#print axioms`
+        in source order (enforcing definition-before-use, parameter/let/let-rec/fun/pattern
+        lexical scopes, structure literal field completeness, and typed field projections).
+      - Independently sweeps all raw `[A-Za-z_][A-Za-z0-9_']*` tokens outside comments and
+        asserts 100% 1-to-1 coverage so zero identifier tokens can escape validation.
+    """
+    stripped = strip_lean_comments(lean_src)
+    tokens = tokenize_lean_code(stripped)
+    visited_alpha: set[tuple[int, int, str]] = set()
+
+    def mark_tok(tok: LeanTok) -> None:
+        if tok.kind == "HASH_CMD" and tok.text == "#print":
+            visited_alpha.add((tok.line, tok.col + 1, "print"))
+        elif tok.kind in ("IDENT", "DOT_PROJ") and (tok.text[0].isalpha() or tok.text[0] == "_"):
+            visited_alpha.add((tok.line, tok.col, tok.text))
+
+    defined_values: set[str] = set()
+    defined_types: set[str] = set()
+    struct_fields: dict[str, set[str]] = {}
+    active_ns: str | None = None
+    file_ns: str | None = None
+    saw_import_init = False
+    saw_auto_implicit_false = False
+
+    def find_matching(toks: list[LeanTok], open_idx: int, open_sym: str, close_sym: str, limit: int) -> int:
+        depth = 0
+        for idx in range(open_idx, limit):
+            if toks[idx].kind == "PUNCT":
+                if toks[idx].text == open_sym:
+                    depth += 1
+                elif toks[idx].text == close_sym:
+                    depth -= 1
+                    if depth == 0:
+                        return idx
+        raise AssertionError(f"Unclosed {open_sym!r} at Lean line {toks[open_idx].line}")
+
+    def check_type_tokens(toks: list[LeanTok], start: int, stop: int) -> None:
+        assert start < stop, "Empty type annotation in Lean source"
+        for idx in range(start, stop):
+            tk = toks[idx]
+            if tk.kind == "IDENT":
+                if tk.text not in (LEAN4_INIT_TYPES | defined_types):
+                    raise AssertionError(f"Unresolved Lean type identifier {tk.text!r} at line {tk.line}")
+                mark_tok(tk)
+            elif tk.kind == "PUNCT" and tk.text in ("(", ")", "\u2192", "\u00d7"):
+                continue
+            else:
+                raise AssertionError(f"Unexpected token {tk.text!r} in type at line {tk.line}")
+
+    def parse_binders_and_ret_type(
+        toks: list[LeanTok], start: int, stop: int
+    ) -> tuple[set[str], dict[str, str]]:
+        params: set[str] = set()
+        param_types: dict[str, str] = {}
+        idx = start
+        while idx < stop and toks[idx].kind == "PUNCT" and toks[idx].text == "(":
+            close_p = find_matching(toks, idx, "(", ")", stop)
+            colon_idx = -1
+            for k in range(idx + 1, close_p):
+                if toks[k].kind == "PUNCT" and toks[k].text == ":":
+                    colon_idx = k
+                    break
+            assert colon_idx > idx + 1, f"Malformed binder at line {toks[idx].line}"
+            p_names: list[str] = []
+            for k in range(idx + 1, colon_idx):
+                ptk = toks[k]
+                assert ptk.kind == "IDENT", f"Expected parameter identifier at line {ptk.line}"
+                assert ptk.text not in (LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS), (
+                    f"Reserved name {ptk.text!r} used as parameter at line {ptk.line}"
+                )
+                assert ptk.text not in params, f"Duplicate parameter {ptk.text!r} at line {ptk.line}"
+                mark_tok(ptk)
+                params.add(ptk.text)
+                p_names.append(ptk.text)
+            check_type_tokens(toks, colon_idx + 1, close_p)
+            if close_p - (colon_idx + 1) == 1 and toks[colon_idx + 1].kind == "IDENT":
+                tname = toks[colon_idx + 1].text
+                if tname in struct_fields:
+                    for pn in p_names:
+                        param_types[pn] = tname
+            idx = close_p + 1
+        if idx < stop:
+            assert toks[idx].kind == "PUNCT" and toks[idx].text == ":", (
+                f"Expected ':' for return type at line {toks[idx].line}, got {toks[idx].text!r}"
+            )
+            check_type_tokens(toks, idx + 1, stop)
+        return params, param_types
+
+    def extract_pattern_vars(toks: list[LeanTok], start: int, stop: int) -> set[str]:
+        pvars: set[str] = set()
+        for idx in range(start, stop):
+            tk = toks[idx]
+            if tk.kind == "IDENT":
+                assert tk.text not in (LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS), (
+                    f"Invalid pattern identifier {tk.text!r} at line {tk.line}"
+                )
+                assert tk.text not in pvars, f"Duplicate pattern variable {tk.text!r} at line {tk.line}"
+                mark_tok(tk)
+                pvars.add(tk.text)
+            elif tk.kind == "INT":
+                continue
+            elif tk.kind == "PUNCT" and tk.text in ("[", "]", "::", "+", ","):
+                continue
+            else:
+                raise AssertionError(f"Unexpected token {tk.text!r} in pattern at line {tk.line}")
+        return pvars
+
+    def split_depth0_commas(toks: list[LeanTok], start: int, stop: int) -> list[tuple[int, int]]:
+        if start == stop:
+            return []
+        segs: list[tuple[int, int]] = []
+        depth = 0
+        seg_start = start
+        for idx in range(start, stop):
+            tk = toks[idx]
+            if tk.kind == "PUNCT":
+                if tk.text in ("(", "[", "{"):
+                    depth += 1
+                elif tk.text in (")", "]", "}"):
+                    depth -= 1
+                elif tk.text == "," and depth == 0:
+                    segs.append((seg_start, idx))
+                    seg_start = idx + 1
+        assert depth == 0
+        segs.append((seg_start, stop))
+        return segs
+
+    def check_expr(
+        toks: list[LeanTok], start: int, stop: int, scope: set[str], var_types: dict[str, str]
+    ) -> None:
+        assert start < stop, "Empty expression in Lean source"
+        i = start
+        while i < stop:
+            tk = toks[i]
+            if tk.kind == "PUNCT" and tk.text == "{":
+                close_b = find_matching(toks, i, "{", "}", stop)
+                entries = split_depth0_commas(toks, i + 1, close_b)
+                seen_fields: set[str] = set()
+                for es, ee in entries:
+                    if es == ee:
+                        continue
+                    assert ee - es >= 3 and toks[es].kind == "IDENT" and toks[es + 1].kind == "PUNCT" and toks[es + 1].text == ":=", (
+                        f"Malformed structure field assignment at line {toks[es].line}"
+                    )
+                    fname = toks[es].text
+                    assert fname not in seen_fields, f"Duplicate field {fname!r} in structure literal at line {toks[es].line}"
+                    mark_tok(toks[es])
+                    seen_fields.add(fname)
+                    check_expr(toks, es + 2, ee, scope, var_types)
+                matched_structs = [sname for sname, sfs in struct_fields.items() if sfs == seen_fields]
+                assert len(matched_structs) == 1, (
+                    f"Structure literal fields at line {tk.line} do not match any declared structure: {sorted(seen_fields)}"
+                )
+                i = close_b + 1
+                continue
+
+            if tk.kind == "PUNCT" and tk.text == "(":
+                close_p = find_matching(toks, i, "(", ")", stop)
+                if i + 1 < close_p and toks[i + 1].kind == "IDENT" and toks[i + 1].text == "fun":
+                    mark_tok(toks[i + 1])
+                    arrow_idx = -1
+                    for k in range(i + 2, close_p):
+                        if toks[k].kind == "PUNCT" and toks[k].text == "=>":
+                            arrow_idx = k
+                            break
+                    assert arrow_idx > i + 1, f"Malformed lambda at line {tk.line}"
+                    lam_params: set[str] = set()
+                    for k in range(i + 2, arrow_idx):
+                        ptk = toks[k]
+                        assert ptk.kind == "IDENT" and ptk.text not in (LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS), (
+                            f"Invalid lambda parameter {ptk.text!r} at line {ptk.line}"
+                        )
+                        mark_tok(ptk)
+                        lam_params.add(ptk.text)
+                    check_expr(toks, arrow_idx + 1, close_p, scope | lam_params, var_types)
+                else:
+                    check_expr(toks, i + 1, close_p, scope, var_types)
+                if close_p + 1 < stop and toks[close_p + 1].kind == "DOT_PROJ":
+                    proj_tk = toks[close_p + 1]
+                    assert proj_tk.text in LEAN4_INIT_PROJECTIONS, (
+                        f"Unsupported projection '.{proj_tk.text}' after ')' at line {proj_tk.line}"
+                    )
+                    mark_tok(proj_tk)
+                    i = close_p + 2
+                else:
+                    i = close_p + 1
+                continue
+
+            if tk.kind == "PUNCT" and tk.text == "[":
+                close_sq = find_matching(toks, i, "[", "]", stop)
+                for es, ee in split_depth0_commas(toks, i + 1, close_sq):
+                    check_expr(toks, es, ee, scope, var_types)
+                i = close_sq + 1
+                continue
+
+            if tk.kind == "IDENT" and tk.text == "if":
+                mark_tok(tk)
+                b_depth = 0
+                if_depth = 0
+                then_idx = -1
+                else_idx = -1
+                for k in range(i + 1, stop):
+                    ktk = toks[k]
+                    if ktk.kind == "PUNCT":
+                        if ktk.text in ("(", "[", "{"):
+                            b_depth += 1
+                        elif ktk.text in (")", "]", "}"):
+                            b_depth -= 1
+                    elif b_depth == 0 and ktk.kind == "IDENT":
+                        if ktk.text == "if":
+                            if_depth += 1
+                        elif ktk.text == "then":
+                            if if_depth == 0 and then_idx == -1:
+                                then_idx = k
+                        elif ktk.text == "else":
+                            if if_depth == 0:
+                                else_idx = k
+                                break
+                            if_depth -= 1
+                assert then_idx != -1 and else_idx != -1, f"Malformed if/then/else at line {tk.line}"
+                mark_tok(toks[then_idx])
+                mark_tok(toks[else_idx])
+                check_expr(toks, i + 1, then_idx, scope, var_types)
+                check_expr(toks, then_idx + 1, else_idx, set(scope), dict(var_types))
+                check_expr(toks, else_idx + 1, stop, set(scope), dict(var_types))
+                return
+
+            if tk.kind == "IDENT" and tk.text == "let":
+                mark_tok(tk)
+                col_let = tk.col
+                assert i + 1 < stop
+                if toks[i + 1].kind == "IDENT" and toks[i + 1].text == "rec":
+                    mark_tok(toks[i + 1])
+                    fn_tk = toks[i + 2]
+                    assert fn_tk.kind == "IDENT" and fn_tk.text not in (LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS)
+                    mark_tok(fn_tk)
+                    assert toks[i + 3].kind == "PUNCT" and toks[i + 3].text == ":"
+                    bar_indices: list[int] = []
+                    cont_start = -1
+                    b_depth = 0
+                    prev_line = fn_tk.line
+                    for k in range(i + 4, stop):
+                        ktk = toks[k]
+                        new_line = ktk.line > prev_line
+                        prev_line = ktk.line
+                        if ktk.kind == "PUNCT":
+                            if ktk.text in ("(", "[", "{"):
+                                b_depth += 1
+                            elif ktk.text in (")", "]", "}"):
+                                b_depth -= 1
+                            elif ktk.text == "|" and b_depth == 0 and ktk.col > col_let:
+                                bar_indices.append(k)
+                                continue
+                        if bar_indices and b_depth == 0 and new_line and ktk.col <= col_let:
+                            cont_start = k
+                            break
+                    assert bar_indices and cont_start != -1, f"Malformed let rec at line {tk.line}"
+                    check_type_tokens(toks, i + 4, bar_indices[0])
+                    for a_idx, b_pos in enumerate(bar_indices):
+                        arm_end = bar_indices[a_idx + 1] if a_idx + 1 < len(bar_indices) else cont_start
+                        arr_pos = -1
+                        for k in range(b_pos + 1, arm_end):
+                            if toks[k].kind == "PUNCT" and toks[k].text == "=>":
+                                arr_pos = k
+                                break
+                        assert arr_pos != -1
+                        pvars = extract_pattern_vars(toks, b_pos + 1, arr_pos)
+                        check_expr(toks, arr_pos + 1, arm_end, scope | {fn_tk.text} | pvars, var_types)
+                    check_expr(toks, cont_start, stop, scope | {fn_tk.text}, var_types)
+                    return
+
+                lhs_tk = toks[i + 1]
+                assert lhs_tk.kind == "IDENT" and lhs_tk.text not in (LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS), (
+                    f"Invalid let-bound name {lhs_tk.text!r} at line {lhs_tk.line}"
+                )
+                mark_tok(lhs_tk)
+                assign_idx = -1
+                b_depth = 0
+                for k in range(i + 2, stop):
+                    if toks[k].kind == "PUNCT":
+                        if toks[k].text in ("(", "[", "{"):
+                            b_depth += 1
+                        elif toks[k].text in (")", "]", "}"):
+                            b_depth -= 1
+                        elif toks[k].text == ":=" and b_depth == 0:
+                            assign_idx = k
+                            break
+                assert assign_idx != -1, f"Missing ':=' in let at line {tk.line}"
+                loc_params, loc_ptypes = (
+                    parse_binders_and_ret_type(toks, i + 2, assign_idx) if assign_idx > i + 2 else (set(), {})
+                )
+                cont_start = -1
+                b_depth = 0
+                if_depth = 0
+                prev_line = toks[assign_idx].line
+                for k in range(assign_idx + 1, stop):
+                    ktk = toks[k]
+                    new_line = ktk.line > prev_line
+                    prev_line = ktk.line
+                    if b_depth == 0 and if_depth == 0 and k > assign_idx + 1 and new_line and ktk.col <= col_let:
+                        cont_start = k
+                        break
+                    if ktk.kind == "PUNCT":
+                        if ktk.text in ("(", "[", "{"):
+                            b_depth += 1
+                        elif ktk.text in (")", "]", "}"):
+                            b_depth -= 1
+                    elif b_depth == 0 and ktk.kind == "IDENT":
+                        if ktk.text == "if":
+                            if_depth += 1
+                        elif ktk.text == "else":
+                            if_depth = max(0, if_depth - 1)
+                assert cont_start != -1, f"Missing continuation after let {lhs_tk.text!r} at line {tk.line}"
+                rhs_types = dict(var_types)
+                rhs_types.update(loc_ptypes)
+                check_expr(toks, assign_idx + 1, cont_start, scope | loc_params, rhs_types)
+                check_expr(toks, cont_start, stop, scope | {lhs_tk.text}, var_types)
+                return
+
+            if tk.kind == "IDENT" and i + 1 < stop and toks[i + 1].kind == "DOT_PROJ":
+                proj_tk = toks[i + 1]
+                if tk.text == "Nat":
+                    qname = f"Nat.{proj_tk.text}"
+                    if qname not in LEAN4_INIT_QUALIFIED:
+                        raise AssertionError(f"Unresolved qualified Init symbol {qname!r} at line {tk.line}")
+                    mark_tok(tk)
+                    mark_tok(proj_tk)
+                    i += 2
+                    continue
+                if tk.text not in scope:
+                    raise AssertionError(f"Unresolved Lean identifier {tk.text!r} before '.{proj_tk.text}' at line {tk.line}")
+                mark_tok(tk)
+                if proj_tk.text in LEAN4_INIT_PROJECTIONS:
+                    mark_tok(proj_tk)
+                elif tk.text in var_types and var_types[tk.text] in struct_fields and proj_tk.text in struct_fields[var_types[tk.text]]:
+                    mark_tok(proj_tk)
+                else:
+                    raise AssertionError(f"Unresolved projection '{tk.text}.{proj_tk.text}' at line {tk.line}")
+                i += 2
+                continue
+
+            if tk.kind == "IDENT":
+                if tk.text in LEAN4_INIT_CONSTS or tk.text in scope:
+                    mark_tok(tk)
+                    i += 1
+                    continue
+                raise AssertionError(f"Unresolved Lean identifier {tk.text!r} at line {tk.line}")
+
+            if tk.kind == "INT":
+                i += 1
+                continue
+
+            if tk.kind == "PUNCT" and tk.text in LEAN4_EXPR_OPS:
+                i += 1
+                continue
+
+            raise AssertionError(f"Unexpected token {tk.text!r} ({tk.kind}) at Lean line {tk.line}")
+
+    # Group tokens into top-level declarations (starting at column 0 with bracket depth 0):
+    decl_starts: list[int] = []
+    top_b_depth = 0
+    for idx, tk in enumerate(tokens):
+        if tk.col == 0 and top_b_depth == 0:
+            decl_starts.append(idx)
+        if tk.kind == "PUNCT":
+            if tk.text in ("(", "[", "{"):
+                top_b_depth += 1
+            elif tk.text in (")", "]", "}"):
+                top_b_depth -= 1
+                assert top_b_depth >= 0, f"Unmatched closing {tk.text!r} at line {tk.line}"
+    assert top_b_depth == 0, "Unclosed bracket at end of Lean source"
+    assert decl_starts and decl_starts[0] == 0
+    for d_pos, s_idx in enumerate(decl_starts):
+        e_idx = decl_starts[d_pos + 1] if d_pos + 1 < len(decl_starts) else len(tokens)
+        head = tokens[s_idx]
+
+        if head.kind == "IDENT" and head.text == "import":
+            assert e_idx - s_idx == 2 and tokens[s_idx + 1].kind == "IDENT" and tokens[s_idx + 1].text == "Init", (
+                f"Only 'import Init' is permitted (line {head.line})"
+            )
+            mark_tok(head)
+            mark_tok(tokens[s_idx + 1])
+            saw_import_init = True
+
+        elif head.kind == "IDENT" and head.text == "set_option":
+            mark_tok(head)
+            if e_idx - s_idx == 3:
+                opt_tk, val_tk = tokens[s_idx + 1], tokens[s_idx + 2]
+                opt_name = opt_tk.text
+                assert opt_tk.kind == "IDENT" and opt_name in LEAN4_ALLOWED_OPTIONS, (
+                    f"Disallowed Lean option {opt_name!r} at line {head.line}"
+                )
+                mark_tok(opt_tk)
+            elif e_idx - s_idx == 4 and tokens[s_idx + 1].kind == "IDENT" and tokens[s_idx + 2].kind == "DOT_PROJ":
+                opt_name = f"{tokens[s_idx + 1].text}.{tokens[s_idx + 2].text}"
+                assert opt_name in LEAN4_ALLOWED_OPTIONS, f"Disallowed Lean option {opt_name!r} at line {head.line}"
+                mark_tok(tokens[s_idx + 1])
+                mark_tok(tokens[s_idx + 2])
+                val_tk = tokens[s_idx + 3]
+            else:
+                raise AssertionError(f"Malformed set_option at line {head.line}")
+            if val_tk.kind == "IDENT":
+                assert val_tk.text in LEAN4_INIT_CONSTS, f"Invalid set_option value {val_tk.text!r} at line {head.line}"
+                mark_tok(val_tk)
+                if opt_name == "autoImplicit" and val_tk.text == "false":
+                    saw_auto_implicit_false = True
+            else:
+                assert val_tk.kind == "INT", f"Invalid set_option value {val_tk.text!r} at line {head.line}"
+
+        elif head.kind == "IDENT" and head.text == "namespace":
+            assert e_idx - s_idx == 2 and tokens[s_idx + 1].kind == "IDENT" and active_ns is None
+            mark_tok(head)
+            mark_tok(tokens[s_idx + 1])
+            active_ns = tokens[s_idx + 1].text
+            file_ns = active_ns
+
+        elif head.kind == "IDENT" and head.text == "end":
+            assert e_idx - s_idx == 2 and tokens[s_idx + 1].kind == "IDENT" and tokens[s_idx + 1].text == active_ns
+            mark_tok(head)
+            mark_tok(tokens[s_idx + 1])
+            active_ns = None
+
+        elif head.kind == "IDENT" and head.text == "structure":
+            mark_tok(head)
+            sname_tk = tokens[s_idx + 1]
+            assert sname_tk.kind == "IDENT" and sname_tk.text not in (defined_types | defined_values | LEAN4_KEYWORDS)
+            mark_tok(sname_tk)
+            where_idx = -1
+            for k in range(s_idx + 2, e_idx):
+                if tokens[k].kind == "IDENT" and tokens[k].text == "where":
+                    where_idx = k
+                    break
+            assert where_idx != -1, f"Missing 'where' in structure {sname_tk.text} at line {head.line}"
+            if where_idx > s_idx + 2:
+                assert tokens[s_idx + 2].kind == "PUNCT" and tokens[s_idx + 2].text == ":"
+                check_type_tokens(tokens, s_idx + 3, where_idx)
+            mark_tok(tokens[where_idx])
+            # Group field lines inside structure body:
+            f_lines: dict[int, list[LeanTok]] = {}
+            for k in range(where_idx + 1, e_idx):
+                f_lines.setdefault(tokens[k].line, []).append(tokens[k])
+            s_fields: set[str] = set()
+            for _, ltoks in sorted(f_lines.items()):
+                assert len(ltoks) >= 3 and ltoks[0].kind == "IDENT" and ltoks[1].kind == "PUNCT" and ltoks[1].text == ":"
+                fn_tk = ltoks[0]
+                assert fn_tk.text not in s_fields
+                mark_tok(fn_tk)
+                s_fields.add(fn_tk.text)
+                if len(ltoks) == 5 and ltoks[3].kind == "PUNCT" and ltoks[3].text == "=":
+                    # Prop equality field `lhs = rhs`:
+                    check_expr(ltoks, 2, 3, defined_values, {})
+                    check_expr(ltoks, 4, 5, defined_values, {})
+                else:
+                    check_type_tokens(ltoks, 2, len(ltoks))
+            defined_types.add(sname_tk.text)
+            struct_fields[sname_tk.text] = s_fields
+
+        elif head.kind == "IDENT" and head.text == "def":
+            mark_tok(head)
+            dname_tk = tokens[s_idx + 1]
+            assert dname_tk.kind == "IDENT" and dname_tk.text not in (
+                defined_values | defined_types | LEAN4_KEYWORDS | LEAN4_INIT_TYPES | LEAN4_INIT_CONSTS
+            ), f"Invalid or duplicate def name {dname_tk.text!r} at line {head.line}"
+            mark_tok(dname_tk)
+            # Determine whether header uses top-level `:=` or pattern-matching `|` arms:
+            top_assign = -1
+            first_bar = -1
+            b_depth = 0
+            for k in range(s_idx + 2, e_idx):
+                ktk = tokens[k]
+                if ktk.kind == "PUNCT":
+                    if ktk.text in ("(", "[", "{"):
+                        b_depth += 1
+                    elif ktk.text in (")", "]", "}"):
+                        b_depth -= 1
+                    elif b_depth == 0:
+                        if ktk.text == ":=" and first_bar == -1:
+                            top_assign = k
+                            break
+                        if ktk.text == "|" and top_assign == -1:
+                            first_bar = k
+                            break
+            if top_assign != -1:
+                params, ptypes = parse_binders_and_ret_type(tokens, s_idx + 2, top_assign)
+                check_expr(tokens, top_assign + 1, e_idx, defined_values | params, ptypes)
+            else:
+                assert first_bar != -1, f"Malformed def {dname_tk.text} at line {head.line}"
+                params, ptypes = parse_binders_and_ret_type(tokens, s_idx + 2, first_bar)
+                bar_col = tokens[first_bar].col
+                bars = [
+                    k
+                    for k in range(first_bar, e_idx)
+                    if tokens[k].kind == "PUNCT" and tokens[k].text == "|" and tokens[k].col == bar_col
+                ]
+                for a_i, b_pos in enumerate(bars):
+                    arm_end = bars[a_i + 1] if a_i + 1 < len(bars) else e_idx
+                    arr_pos = -1
+                    for k in range(b_pos + 1, arm_end):
+                        if tokens[k].kind == "PUNCT" and tokens[k].text == "=>":
+                            arr_pos = k
+                            break
+                    assert arr_pos != -1
+                    pvars = extract_pattern_vars(tokens, b_pos + 1, arr_pos)
+                    check_expr(tokens, arr_pos + 1, arm_end, defined_values | params | pvars | {dname_tk.text}, ptypes)
+            defined_values.add(dname_tk.text)
+
+        elif head.kind == "IDENT" and head.text == "theorem":
+            mark_tok(head)
+            tname_tk = tokens[s_idx + 1]
+            assert tname_tk.kind == "IDENT" and tname_tk.text not in (defined_values | defined_types | LEAN4_KEYWORDS)
+            mark_tok(tname_tk)
+            assert (
+                tokens[s_idx + 2].kind == "PUNCT"
+                and tokens[s_idx + 2].text == ":"
+                and tokens[s_idx + 3].kind == "IDENT"
+                and tokens[s_idx + 3].text in struct_fields
+                and tokens[s_idx + 4].kind == "IDENT"
+                and tokens[s_idx + 4].text == "where"
+            ), f"Malformed theorem header at line {head.line}"
+            target_struct = tokens[s_idx + 3].text
+            mark_tok(tokens[s_idx + 3])
+            mark_tok(tokens[s_idx + 4])
+            t_lines: dict[int, list[LeanTok]] = {}
+            for k in range(s_idx + 5, e_idx):
+                t_lines.setdefault(tokens[k].line, []).append(tokens[k])
+            proved_fields: set[str] = set()
+            for _, ltoks in sorted(t_lines.items()):
+                assert (
+                    len(ltoks) == 6
+                    and ltoks[0].kind == "IDENT"
+                    and ltoks[1].kind == "PUNCT" and ltoks[1].text == ":="
+                    and ltoks[2].kind == "IDENT" and ltoks[2].text == "by"
+                    and ltoks[3].kind == "IDENT" and ltoks[3].text == "decide"
+                    and ltoks[4].kind == "PUNCT" and ltoks[4].text == "+"
+                    and ltoks[5].kind == "IDENT" and ltoks[5].text == "kernel"
+                ), f"Expected 'field := by decide +kernel' at line {ltoks[0].line}"
+                assert ltoks[0].text in struct_fields[target_struct] and ltoks[0].text not in proved_fields
+                proved_fields.add(ltoks[0].text)
+                mark_tok(ltoks[0])
+                mark_tok(ltoks[2])
+                mark_tok(ltoks[3])
+                mark_tok(ltoks[5])
+            assert proved_fields == struct_fields[target_struct]
+            defined_values.add(tname_tk.text)
+
+        elif head.kind == "HASH_CMD" and head.text == "#print":
+            assert (
+                e_idx - s_idx == 4
+                and tokens[s_idx + 1].kind == "IDENT" and tokens[s_idx + 1].text == "axioms"
+                and tokens[s_idx + 2].kind == "IDENT" and tokens[s_idx + 2].text == file_ns
+                and tokens[s_idx + 3].kind == "DOT_PROJ" and tokens[s_idx + 3].text in defined_values
+            ), f"Malformed '#print axioms' at line {head.line}"
+            mark_tok(head)
+            mark_tok(tokens[s_idx + 1])
+            mark_tok(tokens[s_idx + 2])
+            mark_tok(tokens[s_idx + 3])
+
+        else:
+            raise AssertionError(f"Unsupported top-level Lean construct {head.text!r} at line {head.line}")
+
+    assert saw_import_init, "Missing 'import Init'"
+    assert saw_auto_implicit_false, "Missing 'set_option autoImplicit false'"
+    assert active_ns is None, f"Unclosed namespace {active_ns!r}"
+
+    # Independent raw identifier sweep across the entire comment-stripped Lean file:
+    raw_alpha: set[tuple[int, int, str]] = set()
+    for line_idx, line_str in enumerate(stripped.splitlines(), start=1):
+        for m_obj in re.finditer(r"[A-Za-z_][A-Za-z0-9_']*", line_str):
+            raw_alpha.add((line_idx, m_obj.start(), m_obj.group(0)))
+
+    unvisited = sorted(raw_alpha - visited_alpha)
+    assert not unvisited, f"Identifier tokens escaped static resolution: {unvisited[:5]}"
+    assert visited_alpha == raw_alpha
+
+    return {
+        "non_comment_identifier_tokens_verified": len(raw_alpha),
+        "top_level_defs_and_theorems": len(defined_values),
+        "declared_structures": sorted(defined_types),
+        "all_identifiers_resolved": True,
+    }
+
+
+def verify_lean_identifier_audit_self_tests(lean_src: str) -> None:
+    """Negative mutation self-tests proving the static identifier checker catches defects."""
+    bad_mutations = [
+        lean_src.replace("Nat.beq (15 * 21 + 19 * 2) 353", ("nat" + "Eq") + " (15 * 21 + 19 * 2) 353", 1),
+        lean_src.replace("Nat.beq lhs rhs", "Nat.bogusEq lhs rhs", 1),
+        lean_src.replace("loOK && hiOK && machinOK", "loOK && hiOK && bogusLocalVar", 1),
+        lean_src.replace("loOK && hiOK && machinOK", "loOK && hiOK && sec8ChromaticRainbowCertOK", 1),
+        lean_src.replace("let loOK := (rangeList 7).all checkWatsonLoAt", "let loOK := loOK", 1),
+        lean_src.replace("def sqScale30 : Nat := 10 ^ 30", "def sqScale30 : Nat := sqScale30", 1),
+        lean_src.replace("b.kExp", "b.bogusField", 1),
+        lean_src.replace("betaNum := 123", "bogusSpecField := 123", 1),
+    ]
+    for idx, mutated in enumerate(bad_mutations):
+        assert mutated != lean_src, f"Self-test mutation {idx} did not modify Lean source"
+        caught = False
+        try:
+            audit_lean_identifiers_and_scopes(mutated)
+        except AssertionError:
+            caught = True
+        assert caught, f"Static Lean identifier checker failed to catch mutation {idx}"
+
+
 def assert_zero_floats_in_self() -> None:
     src = Path(__file__).read_text(encoding="utf-8")
     tree = ast.parse(src)
@@ -1290,8 +2015,10 @@ def main() -> None:
     lean_path.write_text(LEAN_SOURCE, encoding="utf-8")
     n_lines = len(LEAN_SOURCE.splitlines())
     assert n_lines <= 580, f"Lean file too long: {n_lines}"
-    for bad_tok in ("sorry", "native" + "_decide", " match ", "\nmatch ", " : Int", "Bool.beq"):
+    for bad_tok in ("sorry", "native" + "_decide", " match ", "\nmatch ", " : Int", "Bool.beq", "nat" + "Eq"):
         assert bad_tok not in LEAN_SOURCE, f"Forbidden token {bad_tok!r} in Lean source"
+    ident_audit = audit_lean_identifiers_and_scopes(lean_path.read_text(encoding="utf-8"))
+    verify_lean_identifier_audit_self_tests(LEAN_SOURCE)
 
     cert = {
         "section": "Section 5 & Lean Mirror: Center-Orbit 64-Sector RG Repair & CruxCarbon3.lean (Fields 1-8)",
@@ -1299,6 +2026,7 @@ def main() -> None:
         "lean_mirror_checks": {
             "lean_file": "carbon3/CruxCarbon3.lean",
             "line_count": n_lines,
+            "static_identifier_audit": ident_audit,
             "field1Sec1Watson": True,
             "field2Sec2Dia": True,
             "field3Sec3Saw": True,

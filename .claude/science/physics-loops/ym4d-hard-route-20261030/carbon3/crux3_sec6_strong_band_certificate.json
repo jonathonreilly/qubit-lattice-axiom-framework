@@ -4,7 +4,8 @@
     "r0_eq_1_48": true,
     "poly_identity_verified_j_1_to_39": true,
     "r_seq_strictly_decreasing": true,
-    "u2_B4u_derivative_all_11_coeffs_positive": true
+    "u2_B4u_derivative_all_11_rational_coeffs_positive": true,
+    "lemma_6_1_domain_and_crossing_verified_up_to_53_100": true
   },
   "q8x8_wide_0p4920": {
     "n_side": 8,

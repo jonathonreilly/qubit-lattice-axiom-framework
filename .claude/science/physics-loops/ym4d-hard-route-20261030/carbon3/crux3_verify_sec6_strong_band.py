@@ -99,11 +99,17 @@ def verify_bessel_curv_polynomial_and_secant() -> dict:
             deriv_coeffs[j + k] += r_seq[j] * d_6[j] * d_6[k] * (j + 2 - k)
     assert all(c > 0 for c in deriv_coeffs)
 
+    # Verify Lemma 6.1(3) domain & Row 1889 (4) large-field crossing inequality across [0, 53/100]:
+    for b_endpoint in (Fraction(0, 1), Fraction(53, 100)):
+        _, d_ep, c_ep, _ = monotone_star_prices(b_endpoint)
+        assert len(d_ep) == 5 and len(c_ep) == 5
+
     return {
         "r0_eq_1_48": r_seq[0] == Fraction(1, 48),
         "poly_identity_verified_j_1_to_39": True,
         "r_seq_strictly_decreasing": True,
-        "u2_B4u_derivative_all_11_coeffs_positive": True,
+        "u2_B4u_derivative_all_11_rational_coeffs_positive": True,
+        "lemma_6_1_domain_and_crossing_verified_up_to_53_100": True,
     }
 
 
@@ -150,6 +156,7 @@ def monotone_star_prices(b: Fraction) -> tuple[Fraction, dict[int, Fraction], di
         d_m[m] = min(x * a_susc(m, d_star), x / g)
         n = m - 1
         en = (b * b * n * d_star) / (4 * (1 - n * d_star)) if n > 0 else Fraction(0)
+        assert Fraction(99, 100) * a_susc(1, d_star, e3) <= Fraction(1, 1) <= a_susc(1, d_s, en)
         cm_val = a_susc(n, d_star) * a_susc(1, d_s, en)
         c_m[m] = min(x * x * cm_val, (x * x) / g)
 

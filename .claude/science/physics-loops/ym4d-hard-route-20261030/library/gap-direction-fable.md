@@ -121,3 +121,78 @@ does. A certificate in these variables can therefore work only at a coarse scale
 the weak zone is crossed by a renormalisation group. It cannot replace (W).
 
 
+## 3. The routes, set against Section 2
+
+Written 2026-12-01T00:40Z. Every route is on file. The table says what each one needs
+in the zones (W) and (M), and where it stopped. Chances are my own estimates (GUESSED);
+they are not evidence.
+
+| Route | Needs in (W) | Needs in (M) | Stopped at |
+|---|---|---|---|
+| K1, scale chain (row 1924) | a global returning class with additive decrement (GD-T-1)(b) | a block step at order-one coupling for a class of actions | (W): rows 1949-1972, only Balaban's representation is left, floor 2^2800. (M): no method; exit proved (row 1912), but entry carries no information (check 1964) |
+| K2, transport in beta (row 708) | a level-rate bound with the sharp constant 3 pi^2/11 | any finite level rate | (VIR-band) open; kill test K2-TWIN (row 1927) |
+| K3, seed certificate (row 1942) | the carrier, which is K1's class | a certificate for a class of actions | 2^97 amplitudes for the first target; (R-width): enclosure serves one action |
+| Compactness (row 1017) | none stated | rigidity (LIOU) | Proposition NR: no rigidity on torus data |
+| Marked cut (row 1968) | none stated | (14), stronger than (PUR-io) | closed in scope (rows 1975, 1977) |
+| Typical exterior (rows 845, 1858) | not addressed | (SP-ext) or (DEC), a gap for all functions along a block dynamics | persistence of bad exteriors; gain guessed below 0.1 in beta |
+
+Reading (ARGUED).
+
+1. (W) and (M) are both in every route that reaches the consumer. No route removes
+   either one. K2 merges them into one inequality, but its weak half is asymptotic
+   scaling of every level and its middle half is the absence of a transition, so the
+   merge is in the statement only.
+2. (W) has a known mechanism and no feasible constants. (M) has no mechanism. So the
+   zone that decides whether any route can close is (M).
+3. In (M) the tools on file are of one kind: one block scale, with the exterior taken
+   in the worst case (ceilings in the ledger, Section 2.3) or in the typical case
+   (rows 845, 1858). Section 6 below proves a bound on what the typical case can gain at
+   one scale: a factor below sqrt(2d) in the transmission norm of a layer, and a factor
+   sqrt(2) from the plaquette floor. With the worst-case ceiling near 1 this cannot
+   reach the upper end of (M) near 2.5 (GUIDE value, row 837). So (M) needs a tool that
+   works on several scales at order-one coupling. No such tool is on file, and I found
+   none in the literature notes (rows 1970, 1976).
+
+## 4. Decision
+
+**D1. No line has a first lemma that can be proved now and is not the seed.** I looked
+for one from the target and found none. This agrees with rows 1597, 1672 and 1940. I do
+not offer a new candidate.
+
+**D2. The line with the best chance is the middle first, at a fixed order-one coupling,
+aimed at the entry (EC), not at the purity.** Reasons:
+
+- (M) decides (Section 3, item 2). Work on (W) has no consumer until (M) has a method.
+- (EC) lets the prefactor depend on the observable. So clustering of named observables
+  is enough for it. Row 1858 (its L112 and L132) set this class aside because it gives
+  no gap for all functions and no seed. That objection holds for the purity entry. It
+  does not hold for (EC). This is the one place where the target is weaker than the
+  statements the lane attacked in the middle.
+- A statement for named observables can be static. The annealed conversion of row 845
+  needs a bound along a block dynamics, and stops at the persistence of bad exteriors
+  in time. A static bound has no time. Its environment bounds can come from reflection
+  positivity (chessboard constants are pressures of modified actions) and from Theorem
+  GD of row 1949, at every coupling.
+- The honest size of the chance (GUESSED): small. The tool does not exist. A fixed
+  coupling is off the consumer's path until (W) is built. I choose this line because
+  every other line needs the same tool, and this one states it in its weakest form.
+
+**D3. The missing tool.** Name: a static annealed criterion for named observables, on
+several scales. It has three parts.
+
+- (T-a) *Carrier.* The quantity carried is the covariance of two named gauge-invariant
+  observables, not the purity and not a gap.
+- (T-b) *Environment.* Expectations of products of local functions of the field are
+  bounded by chessboard constants. No independence and no supremum over exteriors is
+  used.
+- (T-c) *Transmission.* The response of a link to a far link is a sum over paths of
+  products of rotation matrices, not of chord distances. This is the "vector-valued
+  form of Lemma GF" that row 1858 names as not on file.
+
+Its first buildable component is (T-c) for one plaquette: the exact second-order
+response of the Wilson plaquette, as matrices. Section 6 builds it.
+
+**D4. What I do not claim.** I do not claim that this line reaches the target. I do
+not claim that (T-a) to (T-c) compose. The second component (a multi-scale step) is
+not designed here.
+

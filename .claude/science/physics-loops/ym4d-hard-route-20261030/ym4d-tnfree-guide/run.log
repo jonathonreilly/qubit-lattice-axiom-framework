@@ -1,10 +1,10 @@
-In file included from /Users/jonBridger/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
-/Users/jonBridger/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+In file included from ~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
+~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
   334 | }
       | ^
 1 warning generated.
-In file included from /Users/jonBridger/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
-/Users/jonBridger/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+In file included from ~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/sample.cpp:3:
+~/codex-ym4d/repo2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-tnfree-guide/../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
   334 | }
       | ^
 1 warning generated.

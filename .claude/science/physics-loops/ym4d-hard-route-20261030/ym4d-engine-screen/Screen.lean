@@ -103,8 +103,8 @@ def slabVarNumerator : Int :=
 
 /-- Multiply Cov(X,Y₀) by 4 det(K), using the upper and lower endpoint legs. -/
 def slabCovNumerator (r : Int) : Int :=
-  (middle.map fun t =>
-    let b0 := (t : Int) - 4*r
+  (middle.map fun (t : Nat) =>
+    let b0 := Int.ofNat t - 4*r
     let b1 := b0 + 1
     (r*b1 - b0) * (slabAdj (t+1) (t+1) + slabAdj (t+1) t) +
       (b1 - r*b0) * (slabAdj t t + slabAdj t (t+1))).sum

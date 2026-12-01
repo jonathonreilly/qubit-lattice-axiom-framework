@@ -13,6 +13,161 @@ Credit. Prior rows are cited by number (first of all row 1992, Theorem BN', and 
 
 A typical-neighbour, matrix-valued form of Theorem BN' of row 1992: a gradient contraction for the vacuum slice chain in which the constant is a response matrix R_theta averaged over the integrated neighbour slice in BOTH terms of the recursion. State the averaged hypothesis exactly, prove the contraction, prove that it gives (M-1r) in the infinite-volume form along the time axis, and give its floors. Or prove an obstruction for an exactly quantified class of averaged recursions.
 
-## 1. Reading log (step 1)
+## 1. Reading log and prior-work matches (step 1, written 08:57Z by `date -u`)
 
-Read in full so far: GOAL.md, FINISH.md rules and rows 1992-2002, `library/gap-ec-fable.md` (row 1992). In progress: check 1993, literature row 1996, row 941 Steps 1, 2, 5.
+Read in full: GOAL.md; FINISH.md sections Working efficiently and Rules, rows 1992 to 2002; `briefs/items/gap-m1r2-astra62.item`; `library/gap-ec-fable.md` (row 1992, all); `library/gap-ec-fable-check-astra62.md` (check 1993, all); `library/gap-bn-lit-luna.md` (row 1996, all); row 941 (`library/gap-lsivac-max.md`) Steps 1, 2 and 5. Read at the RESULT line only: rows 1994, 1998, 1999, 2000, 2001 (FINISH rows). Row 2002 (`gap-bndense-astra62`) has no file at the pin.
+
+Matches (keyword counts over `library/*.md`, then the hit lines):
+
+| Idea of this file | On file as | Where |
+|---|---|---|
+| average of the response matrix over the second neighbour in the first term | Attack 4 of row 1992; check 1993 Section 9 (HOLDS, first term only; "locality claim has a GAP if read as a theorem") | `gap-ec-fable.md` L233-L237; `gap-ec-fable-check-astra62.md` L84-L88 |
+| trajectory-averaged constants as the spectral radius of a weighted operator g -> c P g | (W') of row 941 5.2 | `gap-lsivac-max.md` L311-L320 |
+| slice-averaged scalar constants are the sup form again on a large torus | 5.5 of row 941 (ARGUED) | `gap-lsivac-max.md` L376-L384 |
+| the averaged inequality (GC) is false for double-well rotors that one step can jump | row 941 Run 4; row 947 (`gap-fc-max.md` L110, L211, L286-L313) | GUIDE there |
+| gradient-influence matrix criterion (Dobrushin type, Lipschitz or L^2 form) | Wu 2006 as a method, `gap-novelty-opus.md` L197-L230; Chazottes-Collet-Redig averaged influence matrix, `gap-dia-lit-luna.md` L35, L76 | CITED there, not for the slice chain |
+| pinned-end comparison that gives every Gibbs limit | check 1993 Section 10 | `gap-ec-fable-check-astra62.md` L90-L114 |
+
+`library/open-core.md` has no line on a typical-neighbour form, on an influence matrix for the slice chain or on (BN') (grep `typical neighbour`, `typical-neighbour`, `influence matri`: no hit). The phrase "typical neighbour" occurs only in rows 1992, 1993, 1996 and in this row.
+
+Not found on file (so stated here as new, unchecked): a matrix form of the recursion of Theorem BN' in which the second neighbour is integrated in both terms (Section 3), and a counterexample to the form in which both neighbours are typical (Section 4).
+
+## 2. The exact obstacle, and the choice of attack (step 2)
+
+Notation of row 1992, Sections 3.1 and 3.5. Q_n(x, .) = M_(n-1)^x is the law of the first free slice y_1 when the slice y_0 = x is pinned and n free slices follow, the last one with a free end. For a smooth f put G_2(x, y_2) = m_(beta(x + y_2))(f). The proof of Theorem BN' rests on the exact identity (y_2 has the law H_x := (Q_n Q_(n-1))(x, .))
+
+    grad Q_n f(x) = T1 + T2,   T1 = E[ grad_x G_2(x, y_2) | y_0 = x ],   T2 = grad ( Q_n Q_(n-1) phi_x )(x),   phi_x(y_2) := G_2(x, y_2) with x frozen.     (2.1)
+
+For theta = beta(x + y_2) let c_theta = Cov_(m_theta)(f, w) (a vector of (R^4)^E), R_theta the response matrix, D_theta(f) = E_(m_theta) abs(grad f)^2. Duality gives <c_theta, R_theta^(-1) c_theta> <= D_theta(f), and E[D_theta(f) | x] = Q_n abs(grad f)^2 (x).
+
+- **T1 separates.** <v, T1> = beta E<v, c_theta>, and E<v, c>^2 <= E<v, R v> E<c, R^(-1) c>. The matrix R is averaged alone; the energy of f is averaged alone. This is Attack 4 of row 1992.
+- **T2 does not separate.** T2 is a gradient of the two-step kernel applied to phi_x, and abs(grad phi_x(y_2))^2 = beta^2 abs(c_theta^tan)^2 <= beta^2 norm(R_theta) D_theta(f). After the two contraction steps the quantity to bound is
+
+      E[ norm(R_(beta(x + y_2))) D_(beta(x + y_2))(f) | y_0 = x ]  =  E[ alpha(x, y_1) abs(grad f(y_1))^2 | y_0 = x ],   alpha(x, y_1) := E[ norm(R_(beta(x + y_2))) | y_0 = x, y_1 ].     (2.2)
+
+  The response constant and the energy of f stand under one expectation. The test function f can put its energy on those y_1 for which the second neighbour y_2 is bad. So the constant that (2.2) allows is sup over y_1 of alpha(x, y_1): **the mean over the second neighbour y_2 given the integrated slice y_1, and the supremum over y_1 and over the pin x.** A mean over y_1 too is not available from (2.2).
+
+This is not a defect of the proof. Section 4 gives a chain of the same class (bilinear coupling, slice law an exponential family) in which the mean over both y_1 and y_2 of the response is below the threshold with room, for every pin x, and the chain has an arbitrarily small gap. So the form asked for in the row (the response averaged over the integrated neighbour in both terms, so that the hypothesis reads a typical neighbour pair) is false as an implication in that class.
+
+**Attack chosen.** (a) Section 3: prove the form that (2.2) allows, in a matrix (link by link) version, Theorem TN: the second neighbour is integrated in both terms; the pin and the middle slice are worst case. State the hypothesis exactly, prove the contraction, and prove (M-1r) in the infinite-time form from it. (b) Section 4: prove the obstruction for the forms with a mean over the middle slice. (c) Section 5: floors and twins. (d) Section 6: GUIDE numbers.
+
+Status: steps 1 and 2 done.
+
+## 3. Theorem TN: the second neighbour integrated in both terms (PROVED by hand; unchecked; step 3, written 08:59Z)
+
+Credit. The recursion (2.1), its two terms and the limit are Theorem BN' of row 1992 (checked by row 1993). The pinned-end kernels and the passage to every Gibbs limit are check 1993, Section 10. The chain and its exponential-family form are row 941 (A1) to (A3); the transfer operator is that of Ethan Sussman and Levent Alpoge (with Claude and Codex). Gradient-influence matrices of this kind are the method of Wu 2006 (`gap-novelty-opus.md` L197) and, with averaged entries, of Chazottes, Collet and Redig (row 1996); neither treats a response recursion. New here: the link-by-link (matrix) form of the recursion, the average over the second neighbour in both terms, and the weak base condition (3.4).
+
+### 3.1 Definitions
+
+Setting and notation of row 1992, Section 3.1: Lambda a finite three-dimensional torus, E its links, M = (S^3)^E, m_theta for theta in (R^4)^E, D_theta(g) = E_(m_theta) sum_e abs(grad_e g)^2, L_theta the generator of this Dirichlet form (self-adjoint in L^2(m_theta), with a spectral gap because the density is smooth and positive on a compact connected manifold).
+
+**Influence coefficients of the both-neighbours law.** For a link e and a unit vector c of R^4 let u_(e,c) = <c, w_e> - m_theta(<c, w_e>) and psi_(e,c) = (-L_theta)^(-1) u_(e,c). For links e, e' put
+
+    rho_theta(e, e') := sup over abs(c) = 1 of ( E_(m_theta) abs(grad_(e') psi_(e,c))^2 )^(1/2).
+
+It is the size, in the energy norm at the link e', of the linear response to a field at the link e. psi_(e,c) is linear in c, so the square of rho_theta(e, e') is the largest eigenvalue of a positive 4 x 4 matrix, and sum over e' of rho_theta(e, e')^2 <= 4 Lambda(theta) (trace against largest eigenvalue; Lambda(theta) as in row 1992, 3.5). rho_theta(e, e') is continuous in theta: for theta' -> theta the densities have ratio tending to 1 uniformly, and the weak equations D_theta(psi, g) = Cov_theta(u, g) for the two parameters give D_theta(psi_theta - psi_theta') -> 0.
+
+**(I1)** For smooth g and zeta in (R^4)^E:  abs( Cov_(m_theta)(g, <zeta, w>) ) <= sum over e, e' of abs(zeta_e) rho_theta(e, e') ( E_(m_theta) abs(grad_(e') g)^2 )^(1/2).
+Proof. Cov(g, <zeta_e, w_e>) = E[ g (-L_theta) psi_(e, zeta_e) ] = sum over e' of E< grad_(e') g, grad_(e') psi_(e, zeta_e) >; use the Cauchy-Schwarz inequality in each term. QED
+
+**Kernels.** For n >= 1 and an end condition z (a point of M, or "free") let L_n^(x,z) be the law on M^n with density proportional to
+
+    exp( beta <x, y_1> + beta sum_(j <= n) S(y_j) + beta sum_(j < n) <y_j, y_(j+1)> + beta <y_n, z> )      (the last term is absent for the free end),
+
+and Q_n^z(x, .) the law of y_1 under it. Q_n^free is the Q_n of row 1992; Q_1^z(x, .) = m_(beta(x + z)); Q_1^free(x, .) = m_(beta x). Read off the density, for n >= 2: (i) y_1 given (y_2, ..., y_n) has the law m_(beta(x + y_2)); (ii) y_2 given y_1 has the law Q_(n-1)^z(y_1, .). Let Qfam be a family of these kernels that is closed under (n, z) -> (n - 1, z). Two families are used: Qfam_free = { Q_n^free : n >= 1 } and Qfam_all = { Q_n^z : n >= 1, z in M or free }.
+
+**Admissible matrices.** A matrix kappa = (kappa(e, e')) with entries >= 0 is admissible for a kernel Q if for every smooth f, every x and every link e
+
+    abs(grad_e Q f)(x) <= sum over e' of kappa(e, e') ( Q abs(grad_(e') f)^2 (x) )^(1/2).            (MC)
+
+(C1) If kappa is admissible for Q and kappa' for Q', then the matrix product kappa kappa' is admissible for Q Q'. Proof: apply (MC) to Q with the function Q' f, then (MC) to Q' under the integral, and Minkowski's inequality in L^2(Q(x, .)). QED
+(C2) If kappa is admissible for Q, then abs(grad Q f)(x) <= norm(kappa) ( Q abs(grad f)^2 (x) )^(1/2), with the operator norm on l^2(E) and abs(grad f)^2 = sum_e abs(grad_e f)^2. Proof: the vector X_(e') = (Q abs(grad_(e') f)^2)^(1/2) has l^2 norm (Q abs(grad f)^2)^(1/2). QED
+(C3) Entrywise limits of admissible matrices are admissible.
+
+**The two matrices of the hypothesis** (both depend on beta, Lambda and the family):
+
+    abar(e, e') := beta sup { ( integral of Q(y, dy_2) rho_(beta(x + y_2))(e, e')^2 )^(1/2) : x, y in M, Q in Qfam },
+    bbar(e, e') := beta sup { rho_theta(e, e') : theta = beta(x + z) for a kernel Q_1^z of Qfam (theta = beta x for the free end), x in M }.
+
+In abar the second neighbour y_2 is integrated: it is drawn in one step of a kernel of the family from the slice y. The pin x and the slice y are worst case and are not linked to each other. bbar is the supremum form (for Qfam_free it reads only the fields beta x, of strength exactly beta on every link; for Qfam_all it reads every field of strength at most 2 beta, and bbar is then the matrix analogue of beta Lambda_BN^(1/2)). Put
+
+    alpha := norm(abar),    b_0 := norm(bbar),    kappa_- := (1 - (1 - 4 alpha^2)^(1/2))/(2 alpha),    kappa_+ := (1 + (1 - 4 alpha^2)^(1/2))/(2 alpha)    (for alpha < 1/2).
+
+kappa_- < 1 < kappa_+ are the two roots of alpha k^2 - k + alpha = 0, and kappa_- kappa_+ = 1.
+
+### 3.2 Statement
+
+**Theorem TN.** Fix beta > 0, Lambda and the family Qfam. Assume
+
+    (TN-a)  alpha = norm(abar) < 1/2,        (TN-b)  b_0 = norm(bbar) < kappa_+.
+
+Define k_1 := max(b_0, alpha) and k_n := alpha/(1 - alpha k_(n-1)). Then k_n is well defined, k_n -> kappa_- geometrically (with a ratio that depends only on alpha and k_1), and:
+
+(a) every kernel Q_n^z of the family has an admissible matrix of norm at most k_n; so abs(grad Q_n^z f)^2 <= k_n^2 Q_n^z(abs(grad f)^2) pointwise;
+(b) if Qfam contains Qfam_free, the vacuum chain P of row 1992 has abs(grad P f)^2 <= e^(-2 omega) P(abs(grad f)^2) pointwise, with cosh(omega) = 1/(2 alpha), so e^(-omega) = kappa_-; hence the spectrum of P on the mean-zero part of L^2(nu) lies in [0, e^(-omega)] and abs(Cov(F(X_0), G(X_t))) <= norm(F)_2 norm(G)_2 e^(-omega t) for the stationary chain.
+
+If (TN-a) holds for a family of tori with one alpha_0 < 1/2 in place of alpha, and (TN-b) with one b_00 < kappa_+(alpha_0), the constants are uniform in the family.
+
+Remarks. (1) The supremum form enters only through (TN-b), and there it must be below kappa_+ = e^(omega) > 1, not below 1/2. Example: alpha = 0.35 gives kappa_- = 0.408, kappa_+ = 2.45; the supremum-form norm may be seven times alpha. (2) abar(e, e') <= bbar'(e, e') := beta sup over all fields of strength at most 2 beta of rho_theta(e, e'), so norm(bbar') < 1/2 implies (TN-a) and (TN-b): the theorem contains a matrix supremum form. (3) It does not contain Theorem BN' itself: beta Lambda(theta)^(1/2) <= beta norm(rho_theta), and the inequality can be strict, because rho_theta takes one norm per pair of links. For a Gaussian slice law with precision matrix A, rho(e, e') = abs(A^(-1)(e, e')); the theorem is exact when A^(-1) has entries >= 0 (scalar ferromagnetic modes) and loses for sign-changing A^(-1). This is the price of the link-by-link average.
+
+### 3.3 Proof
+
+*Recursion.* Let n >= 2, Q_n^z in Qfam, kappa_(n-1) admissible for Q_(n-1)^z and kappa_n admissible for Q_n^z (a finite admissible matrix exists for every kernel of the family: the kernel has a smooth positive density, so the law Q_n^z(x, .) has a Poincare inequality with a constant uniform in x, and grad_e Q_n^z f(x) = beta Cov(f, w_e)^tan under that law). Claim: abar + kappa_n kappa_(n-1) abar is admissible for Q_n^z.
+
+Use (2.1) with H_x = (Q_n^z Q_(n-1)^z)(x, .), which is the law of y_2 by (ii); (2.1) holds by (i) and smoothness on the compact slab. Fix x and a link e.
+
+T1. By the exponential-family derivative and (I1) with zeta supported on e, abs(grad_(x_e) G_2(x, y_2)) <= beta sum_(e') rho_theta(e, e') (m_theta abs(grad_(e') f)^2)^(1/2), theta = beta(x + y_2). Take the expectation over y_2 and use the Cauchy-Schwarz inequality for each e':
+
+    abs(T1_e) <= sum_(e') beta ( E[ rho_theta(e, e')^2 | x ] )^(1/2) ( Q_n^z abs(grad_(e') f)^2 (x) )^(1/2) <= sum_(e') abar(e, e') ( Q_n^z abs(grad_(e') f)^2 (x) )^(1/2),
+
+because E[ . | x] is the mean over y_1 of the integral against Q_(n-1)^z(y_1, dy_2), and E[ m_theta(g) | x ] = Q_n^z g(x) by (i).
+
+T2. By (C1), kappa_n kappa_(n-1) is admissible for Q_n^z Q_(n-1)^z, so abs(T2_e) <= sum_(e'') (kappa_n kappa_(n-1))(e, e'') ( H_x abs(grad_(e'') phi_x)^2 )^(1/2). The derivative of phi_x(y_2) = m_(beta(x + y_2))(f) in y_2 is again beta times a covariance, so by (I1) abs(grad_(e'') phi_x(y_2)) <= beta sum_(e') rho_theta(e'', e') (m_theta abs(grad_(e') f)^2)^(1/2). Minkowski's inequality in L^2(H_x), then (i), (ii) and the tower property:
+
+    ( H_x abs(grad_(e'') phi_x)^2 )^(1/2) <= sum_(e') beta ( E[ rho_theta(e'', e')^2 abs(grad_(e') f(y_1))^2 | x ] )^(1/2)
+        = sum_(e') beta ( E[ ( integral of Q_(n-1)^z(y_1, dy_2) rho_(beta(x + y_2))(e'', e')^2 ) abs(grad_(e') f(y_1))^2 | x ] )^(1/2)
+        <= sum_(e') abar(e'', e') ( Q_n^z abs(grad_(e') f)^2 (x) )^(1/2).
+
+Here the supremum over y = y_1 in abar is used, as (2.2) requires. Adding T1 and T2 gives the claim.
+
+*Closing the recursion.* Suppose kappa_(n-1) is admissible for Q_(n-1)^z with alpha norm(kappa_(n-1)) < 1. Start from any finite admissible kappa^(0) for Q_n^z and iterate kappa^(j+1) := abar + kappa^(j) kappa_(n-1) abar. Every kappa^(j) is admissible (claim). The map is an affine contraction in operator norm, so kappa^(j) converges to abar (1 - kappa_(n-1) abar)^(-1), which is admissible by (C3) and has norm at most alpha/(1 - alpha norm(kappa_(n-1))).
+
+*Base and induction.* For n = 1, (I1) gives that beta rho_(beta(x + z)) (or beta rho_(beta x)) is admissible for Q_1^z at the point x; so bbar is admissible, with norm b_0 <= k_1. The map g(k) = alpha/(1 - alpha k) is increasing on [0, 1/alpha), fixes kappa_- and kappa_+, and kappa_+ < 1/alpha (since kappa_+ = 1/alpha - kappa_-). If kappa_- <= k_1 < kappa_+ then k_n decreases to kappa_-; if k_1 < kappa_- then k_n increases to kappa_-; in both cases alpha k_n < alpha kappa_+ < 1, and the convergence is geometric with ratio g'(k) = k_n k_(n+1) -> kappa_-^2 < 1 (from g(k) - kappa_- = alpha^2 (k - kappa_-)/((1 - alpha k)(1 - alpha kappa_-))). Induction with the closing step gives (a).
+
+*(b).* As n -> infinity at fixed Lambda, grad_e Q_n^free f(x) and Q_n^free abs(grad_(e') f)^2 (x) converge to the same quantities for P (row 1992, 3.3 Limit; check 1993, Sections 3 and 6). The admissible matrices of (a) have bounded norms; a limit point is admissible for P by (C3) and has norm at most lim k_n = kappa_-. Then (C2) gives the pointwise contraction with factor kappa_-^2, and kappa_- + 1/kappa_- = 1/alpha gives kappa_- = e^(-omega) with cosh(omega) = 1/(2 alpha). The spectral bound and the covariance bound follow as in Theorem BN (c), (d) of row 1992 (integrate the contraction against nu for an eigenfunction). QED
+
+### 3.4 The scalar forms (PROVED, same proof without the link index)
+
+With the scalar response Lambda(theta) of row 1992 put
+
+    a_2^2 := beta^2 sup { integral of Q(y, dy_2) Lambda(beta(x + y_2)) : x, y in M, Q in Qfam },      a_1^2 := beta^2 sup over x, n, z of norm( E[ R_(beta(x + y_2)) | y_0 = x ] )_op   (y_2 with the law (Q_n^z Q_(n-1)^z)(x, .)).
+
+a_1 <= a_2 (the norm is convex, and norm(R_theta) = Lambda(theta)). The best scalar constants obey kappa_n <= a_1 + a_2 kappa_n kappa_(n-1) for n >= 2 (first term: Attack 4 of row 1992; second term: (2.2)), and kappa_1 <= a_sup := beta Lambda_BN^(1/2) (for Qfam_free: beta sup_x Lambda(beta x)^(1/2)).
+
+**Corollary TN-S.** If 4 a_1 a_2 < 1 and a_sup is below the larger root of a_2 k^2 - k + a_1 = 0, then abs(grad P f)^2 <= kappa_*^2 P abs(grad f)^2 with kappa_* the smaller root; in particular this holds if 4 a_2^2 < 1 and a_sup < (1 + (1 - 4 a_2^2)^(1/2))/(2 a_2).
+
+**Corollary MIX (a statement that uses only the supremum constant and Attack 4).** Since a_2 <= a_sup, the recursion holds with a_sup in place of a_2: kappa_n <= a_1/(1 - a_sup kappa_(n-1)), kappa_1 <= a_sup. The larger root of a_sup k^2 - k + a_1 = 0 exceeds a_sup when a_sup^2 <= 1/2 (then 2 a_sup^2 - 1 <= 0 < (1 - 4 a_1 a_sup)^(1/2)). So: **if 4 a_1 a_sup < 1 and a_sup^2 <= 1/2, the contraction holds with the smaller root of a_sup k^2 - k + a_1 = 0.** In terms of the constants, with Lambda_AV := a_1^2/beta^2 (the largest averaged response: one neighbour worst, the other drawn from the chain):
+
+    4 beta^2 (Lambda_AV Lambda_BN)^(1/2) < 1   and   beta^2 Lambda_BN <= 1/2      imply the gradient contraction, hence the cylinder decay.
+
+So the supremum constant enters only through its geometric mean with the averaged one. (At beta = 51/50 the second condition reads Lambda_BN <= 0.4805; row 1992's GUIDE value for pattern a is 0.139.) Lambda_AV still has a supremum over one neighbour; no value of it is known.
+
+**Why the matrix form is the one to use (ARGUED; this is 5.5 of row 941 for this setting).** In a_2 the mean is taken of the operator norm of the whole-slice matrix R_theta. On a large torus a slice y_2 drawn from a kernel contains, somewhere, every local pattern of positive density, and the operator norm of R_theta is at least the response of the worst local pattern that is present. So as the torus grows, a_2 tends to a supremum over local patterns, and Corollary TN-S is not uniform in the torus with a constant better than the supremum form. In abar the mean is taken entry by entry: a pattern of density p near the links e, e' changes abar(e, e')^2 by at most p times the supremum. Theorem TN is the statement with volume-uniform content.
+
+Status: step 3 done. Left: the implication to (M-1r) with its quantifiers (Section 3.5, next step), the obstruction (Section 4), floors (Section 5).
+
+### 3.5 From Theorem TN to (M-1r) in the infinite-time form (PROVED implication; step 4, written 09:00Z)
+
+**The hypothesis (TN)(beta_1), stated exactly.** There are a rational beta_1 > 1011/1000, an integer n_0 >= 4 and numbers alpha_0 < 1/2 and b_00 < kappa_+(alpha_0) such that, for every three-dimensional torus Lambda with even periods at least n_0 (rectangular tori included) and for the family Qfam_all of Lambda at beta_1:
+
+    norm(abar) <= alpha_0    and    norm(bbar) <= b_00.
+
+(For the family Qfam_free the same two bounds are called (TN-free)(beta_1).)
+
+**Theorem TN-M1r.** (1) (TN-free)(beta_1) implies: for every Lambda of the family, the Gibbs state of Lambda x Z (the limit of the tori with spatial section Lambda as the time period grows) has abs(Cov(F, G o tau_t)) <= norm(F)_2 norm(G)_2 e^(-omega_0 abs(t)) for all gauge-invariant F, G in L^2 of one slice, cosh(omega_0) = 1/(2 alpha_0). (2) (TN)(beta_1) implies (M-1r) in the infinite-volume form along the time axis with the quantifiers of `briefs/items/gap-m1r2-astra62.item`: for every Gibbs state that is a limit of four-dimensional tori with all periods even and at least n_0, and all bounded gauge-invariant F, G of the spatial links of one time slice with finite support, abs(Cov(F, G o tau_t)) <= sup abs(F) sup abs(G) e^(-omega_0 abs(t)) for every integer t. So m = omega_0 and C(F, G) = sup abs(F) sup abs(G), independent of the torus and of the limit. It gives nothing on a torus with a finite time period.
+
+Proof. (1) Theorem TN (b), uniform in Lambda, and the identification of the stationary chain of P with the gauge-invariant slice process of Lambda x Z (CITED: check 1993, Section 1; row 941 (A1); row 700 Lemma T). (2) Follow check 1993, Section 10 (CITED; I re-read each step against the present hypothesis and state the changes). Its step 1 needs a bound abs(grad Q_n^z f) <= rho_n (sup abs(grad f)), uniform in the pin z, in n and in the transverse torus. Theorem TN (a) with (C2) gives this with rho_n = k_n, and k_n -> kappa_-(alpha_0) < 1; fix m_0 (a function of alpha_0 and b_00 only) with k_n <= kappa' := (1 + kappa_-)/2 < 1 for n >= m_0. Its step 2 multiplies one factor for each transition between the left pin and the observable; every one of these transitions is a kernel Q_m^z whose right pin is at distance m >= d, so for d >= m_0 each factor is at most kappa', and the oscillation bound of step 2 holds with kappa'^d in place of rho^d. Steps 3 and 4 use only that this bound decays exponentially in d and that the hypothesis holds for every rectangular torus and every coordinate axis (the Wilson action is invariant under permutations of the axes, so the slice laws for a spatial axis are the laws m_theta of a three-dimensional torus whose periods are three of the four periods). They give: every limit of the tori agrees, on smooth local gauge-invariant observables, with a limit of time cylinders, and the bound of (1) passes to the limit and to bounded Borel F, G. The rate of the covariance bound is omega_0 from (1); kappa' enters only in the comparison errors, which vanish in the limit. QED
+
+Note on what (2) costs. The family Qfam_all contains Q_1^z, the both-neighbours law itself, so its bbar reads every field of strength at most 2 beta_1; it is needed only below kappa_+ > 1 (Remark 1). Its abar contains the mean over y_2 drawn from m_(beta(y + z)) with y and z worst case. For statement (1) the family Qfam_free is enough; there bbar reads only fields of strength exactly beta_1, and the smallest n in abar draws y_2 from m_(beta y).
+
+Status: step 4 done.

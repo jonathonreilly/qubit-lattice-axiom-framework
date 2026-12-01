@@ -1,0 +1,1358 @@
+In file included from scan.cpp:3:
+./../ym4d-gbn-guide/guide.cpp:334:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  334 | }
+      | ^
+1 warning generated.
+{
+  "lock": {
+    "expires_at": "2026-12-01T13:18:52.874849+00:00",
+    "holder_id": "gbn-scan-2010-13466",
+    "owner": "gbn-scan-2010-13466",
+    "pid": 13474,
+    "purpose": "row 2010 orbit response",
+    "started_at": "2026-12-01T10:18:52.874849+00:00"
+  },
+  "status": "acquired"
+}
+nice: setpriority: Operation not permitted
+START b200_L4_e00 train 2026-12-01T10:18:52Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004000 end seed 190004000
+chain 1 seed 1020004001 end seed 190004000
+min sampled free 39% max sampled RSS 1916928 bytes
+DONE b200_L4_e00 train 1.73s
+START b200_L4_e01 train 2026-12-01T10:18:54Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004010 end seed 190004010
+chain 1 seed 1020004011 end seed 190004010
+min sampled free 39% max sampled RSS 1949696 bytes
+DONE b200_L4_e01 train 0.94s
+START b200_L4_e02 train 2026-12-01T10:18:55Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004020 end seed 190004020
+chain 1 seed 1020004021 end seed 190004020
+min sampled free 39% max sampled RSS 2048000 bytes
+DONE b200_L4_e02 train 1.03s
+START b200_L4_e03 train 2026-12-01T10:18:56Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004030 end seed 190004030
+chain 1 seed 1020004031 end seed 190004030
+min sampled free 39% max sampled RSS 2031616 bytes
+DONE b200_L4_e03 train 0.95s
+START b200_L4_e00 test 2026-12-01T10:18:57Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004002 end seed 190004000
+chain 1 seed 1020004003 end seed 190004000
+min sampled free 35% max sampled RSS 1867776 bytes
+DONE b200_L4_e00 test 4.97s
+START b200_L4_e01 test 2026-12-01T10:19:02Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004012 end seed 190004010
+chain 1 seed 1020004013 end seed 190004010
+min sampled free 34% max sampled RSS 1916928 bytes
+DONE b200_L4_e01 test 6.26s
+START b200_L4_e02 test 2026-12-01T10:19:08Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004022 end seed 190004020
+chain 1 seed 1020004023 end seed 190004020
+min sampled free 38% max sampled RSS 2080768 bytes
+DONE b200_L4_e02 test 5.66s
+START b200_L4_e03 test 2026-12-01T10:19:14Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1020004032 end seed 190004030
+chain 1 seed 1020004033 end seed 190004030
+min sampled free 38% max sampled RSS 1916928 bytes
+DONE b200_L4_e03 test 3.69s
+CELL DONE 200 4
+START b230_L4_e00 train 2026-12-01T10:19:18Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004000 end seed 193004000
+chain 1 seed 1023004001 end seed 193004000
+min sampled free 39% max sampled RSS 1900544 bytes
+DONE b230_L4_e00 train 0.99s
+START b230_L4_e01 train 2026-12-01T10:19:19Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004010 end seed 193004010
+chain 1 seed 1023004011 end seed 193004010
+min sampled free 38% max sampled RSS 1916928 bytes
+DONE b230_L4_e01 train 1.00s
+START b230_L4_e02 train 2026-12-01T10:19:20Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004020 end seed 193004020
+chain 1 seed 1023004021 end seed 193004020
+min sampled free 39% max sampled RSS 2048000 bytes
+DONE b230_L4_e02 train 1.05s
+START b230_L4_e03 train 2026-12-01T10:19:21Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004030 end seed 193004030
+chain 1 seed 1023004031 end seed 193004030
+min sampled free 40% max sampled RSS 1949696 bytes
+DONE b230_L4_e03 train 1.00s
+START b230_L4_e04 train 2026-12-01T10:19:22Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004040 end seed 193004040
+chain 1 seed 1023004041 end seed 193004040
+min sampled free 41% max sampled RSS 1933312 bytes
+DONE b230_L4_e04 train 0.97s
+START b230_L4_e05 train 2026-12-01T10:19:23Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004050 end seed 193004050
+chain 1 seed 1023004051 end seed 193004050
+min sampled free 41% max sampled RSS 1900544 bytes
+DONE b230_L4_e05 train 1.00s
+START b230_L4_e06 train 2026-12-01T10:19:24Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004060 end seed 193004060
+chain 1 seed 1023004061 end seed 193004060
+min sampled free 40% max sampled RSS 1900544 bytes
+DONE b230_L4_e06 train 1.00s
+START b230_L4_e07 train 2026-12-01T10:19:25Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004070 end seed 193004070
+chain 1 seed 1023004071 end seed 193004070
+min sampled free 40% max sampled RSS 1982464 bytes
+DONE b230_L4_e07 train 1.00s
+START b230_L4_e08 train 2026-12-01T10:19:26Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004080 end seed 193004080
+chain 1 seed 1023004081 end seed 193004080
+min sampled free 41% max sampled RSS 1982464 bytes
+DONE b230_L4_e08 train 1.00s
+START b230_L4_e09 train 2026-12-01T10:19:27Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004090 end seed 193004090
+chain 1 seed 1023004091 end seed 193004090
+min sampled free 41% max sampled RSS 2031616 bytes
+DONE b230_L4_e09 train 0.99s
+START b230_L4_e10 train 2026-12-01T10:19:28Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004100 end seed 193004100
+chain 1 seed 1023004101 end seed 193004100
+min sampled free 42% max sampled RSS 1982464 bytes
+DONE b230_L4_e10 train 1.11s
+START b230_L4_e11 train 2026-12-01T10:19:29Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004110 end seed 193004110
+chain 1 seed 1023004111 end seed 193004110
+min sampled free 40% max sampled RSS 2048000 bytes
+DONE b230_L4_e11 train 1.01s
+START b230_L4_e12 train 2026-12-01T10:19:30Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004120 end seed 193004120
+chain 1 seed 1023004121 end seed 193004120
+min sampled free 40% max sampled RSS 1966080 bytes
+DONE b230_L4_e12 train 0.96s
+START b230_L4_e13 train 2026-12-01T10:19:31Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004130 end seed 193004130
+chain 1 seed 1023004131 end seed 193004130
+min sampled free 40% max sampled RSS 2064384 bytes
+DONE b230_L4_e13 train 0.96s
+START b230_L4_e14 train 2026-12-01T10:19:32Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004140 end seed 193004140
+chain 1 seed 1023004141 end seed 193004140
+min sampled free 40% max sampled RSS 1933312 bytes
+DONE b230_L4_e14 train 1.00s
+START b230_L4_e15 train 2026-12-01T10:19:33Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004150 end seed 193004150
+chain 1 seed 1023004151 end seed 193004150
+min sampled free 39% max sampled RSS 1982464 bytes
+DONE b230_L4_e15 train 1.04s
+RANK 230 4 [(4, 0.6025814344290692), (9, 0.5854823159438872), (11, 0.5682880470510727), (15, 0.49794561951337873), (6, 0.4932139791950939), (14, 0.4876125220417329), (5, 0.4714316631175804), (7, 0.2775019202607635), (10, 0.2568705130732212), (8, 0.22296020509494965), (12, 0.17048079609816796), (13, 0.14147722000514248)]
+START b230_L4_e00 test 2026-12-01T10:19:34Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004002 end seed 193004000
+chain 1 seed 1023004003 end seed 193004000
+min sampled free 39% max sampled RSS 1884160 bytes
+DONE b230_L4_e00 test 3.15s
+START b230_L4_e01 test 2026-12-01T10:19:37Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004012 end seed 193004010
+chain 1 seed 1023004013 end seed 193004010
+min sampled free 37% max sampled RSS 1933312 bytes
+DONE b230_L4_e01 test 3.09s
+START b230_L4_e02 test 2026-12-01T10:19:40Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004022 end seed 193004020
+chain 1 seed 1023004023 end seed 193004020
+min sampled free 37% max sampled RSS 2031616 bytes
+DONE b230_L4_e02 test 3.23s
+START b230_L4_e03 test 2026-12-01T10:19:43Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004032 end seed 193004030
+chain 1 seed 1023004033 end seed 193004030
+min sampled free 39% max sampled RSS 1949696 bytes
+DONE b230_L4_e03 test 3.10s
+START b230_L4_e04 test 2026-12-01T10:19:46Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004042 end seed 193004040
+chain 1 seed 1023004043 end seed 193004040
+min sampled free 39% max sampled RSS 1916928 bytes
+DONE b230_L4_e04 test 3.11s
+START b230_L4_e09 test 2026-12-01T10:19:50Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1023004092 end seed 193004090
+chain 1 seed 1023004093 end seed 193004090
+min sampled free 39% max sampled RSS 1982464 bytes
+DONE b230_L4_e09 test 3.11s
+CELL DONE 230 4
+START b260_L4_e00 train 2026-12-01T10:19:53Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004000 end seed 196004000
+chain 1 seed 1026004001 end seed 196004000
+min sampled free 41% max sampled RSS 1916928 bytes
+DONE b260_L4_e00 train 1.01s
+START b260_L4_e01 train 2026-12-01T10:19:54Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004010 end seed 196004010
+chain 1 seed 1026004011 end seed 196004010
+min sampled free 39% max sampled RSS 1916928 bytes
+DONE b260_L4_e01 train 1.00s
+START b260_L4_e02 train 2026-12-01T10:19:55Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004020 end seed 196004020
+chain 1 seed 1026004021 end seed 196004020
+min sampled free 39% max sampled RSS 1966080 bytes
+DONE b260_L4_e02 train 1.18s
+START b260_L4_e03 train 2026-12-01T10:19:56Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004030 end seed 196004030
+chain 1 seed 1026004031 end seed 196004030
+min sampled free 37% max sampled RSS 2031616 bytes
+DONE b260_L4_e03 train 1.01s
+START b260_L4_e00 test 2026-12-01T10:19:57Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004002 end seed 196004000
+chain 1 seed 1026004003 end seed 196004000
+min sampled free 36% max sampled RSS 1851392 bytes
+DONE b260_L4_e00 test 3.48s
+START b260_L4_e01 test 2026-12-01T10:20:00Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004012 end seed 196004010
+chain 1 seed 1026004013 end seed 196004010
+min sampled free 34% max sampled RSS 1900544 bytes
+DONE b260_L4_e01 test 3.68s
+START b260_L4_e02 test 2026-12-01T10:20:04Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004022 end seed 196004020
+chain 1 seed 1026004023 end seed 196004020
+min sampled free 34% max sampled RSS 1982464 bytes
+DONE b260_L4_e02 test 3.36s
+START b260_L4_e03 test 2026-12-01T10:20:07Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1026004032 end seed 196004030
+chain 1 seed 1026004033 end seed 196004030
+min sampled free 32% max sampled RSS 1916928 bytes
+DONE b260_L4_e03 test 3.47s
+CELL DONE 260 4
+START b300_L4_e00 train 2026-12-01T10:20:11Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004000 end seed 200004000
+chain 1 seed 1030004001 end seed 200004000
+min sampled free 33% max sampled RSS 1884160 bytes
+DONE b300_L4_e00 train 1.13s
+START b300_L4_e01 train 2026-12-01T10:20:12Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004010 end seed 200004010
+chain 1 seed 1030004011 end seed 200004010
+min sampled free 35% max sampled RSS 1916928 bytes
+DONE b300_L4_e01 train 1.01s
+START b300_L4_e02 train 2026-12-01T10:20:13Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004020 end seed 200004020
+chain 1 seed 1030004021 end seed 200004020
+min sampled free 36% max sampled RSS 1998848 bytes
+DONE b300_L4_e02 train 1.07s
+START b300_L4_e03 train 2026-12-01T10:20:14Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004030 end seed 200004030
+chain 1 seed 1030004031 end seed 200004030
+min sampled free 36% max sampled RSS 1949696 bytes
+DONE b300_L4_e03 train 1.01s
+START b300_L4_e00 test 2026-12-01T10:20:15Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004002 end seed 200004000
+chain 1 seed 1030004003 end seed 200004000
+min sampled free 37% max sampled RSS 1900544 bytes
+DONE b300_L4_e00 test 3.31s
+START b300_L4_e01 test 2026-12-01T10:20:18Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004012 end seed 200004010
+chain 1 seed 1030004013 end seed 200004010
+min sampled free 36% max sampled RSS 1884160 bytes
+DONE b300_L4_e01 test 3.28s
+START b300_L4_e02 test 2026-12-01T10:20:22Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004022 end seed 200004020
+chain 1 seed 1030004023 end seed 200004020
+min sampled free 31% max sampled RSS 1998848 bytes
+DONE b300_L4_e02 test 3.38s
+START b300_L4_e03 test 2026-12-01T10:20:25Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1030004032 end seed 200004030
+chain 1 seed 1030004033 end seed 200004030
+min sampled free 31% max sampled RSS 2015232 bytes
+DONE b300_L4_e03 test 3.35s
+CELL DONE 300 4
+START b160_L4_e04 train 2026-12-01T10:20:28Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004040 end seed 186004040
+chain 1 seed 1016004041 end seed 186004040
+min sampled free 34% max sampled RSS 1900544 bytes
+DONE b160_L4_e04 train 0.95s
+START b160_L4_e05 train 2026-12-01T10:20:29Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004050 end seed 186004050
+chain 1 seed 1016004051 end seed 186004050
+min sampled free 35% max sampled RSS 1916928 bytes
+DONE b160_L4_e05 train 0.96s
+START b160_L4_e06 train 2026-12-01T10:20:30Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004060 end seed 186004060
+chain 1 seed 1016004061 end seed 186004060
+min sampled free 35% max sampled RSS 1884160 bytes
+DONE b160_L4_e06 train 1.33s
+START b160_L4_e07 train 2026-12-01T10:20:32Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004070 end seed 186004070
+chain 1 seed 1016004071 end seed 186004070
+min sampled free 35% max sampled RSS 2048000 bytes
+DONE b160_L4_e07 train 0.94s
+START b160_L4_e08 train 2026-12-01T10:20:33Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004080 end seed 186004080
+chain 1 seed 1016004081 end seed 186004080
+min sampled free 37% max sampled RSS 2031616 bytes
+DONE b160_L4_e08 train 0.94s
+START b160_L4_e09 train 2026-12-01T10:20:34Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004090 end seed 186004090
+chain 1 seed 1016004091 end seed 186004090
+min sampled free 32% max sampled RSS 1966080 bytes
+DONE b160_L4_e09 train 1.07s
+START b160_L4_e10 train 2026-12-01T10:20:35Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004100 end seed 186004100
+chain 1 seed 1016004101 end seed 186004100
+min sampled free 32% max sampled RSS 2015232 bytes
+DONE b160_L4_e10 train 1.06s
+START b160_L4_e11 train 2026-12-01T10:20:36Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004110 end seed 186004110
+chain 1 seed 1016004111 end seed 186004110
+min sampled free 34% max sampled RSS 1982464 bytes
+DONE b160_L4_e11 train 0.95s
+START b160_L4_e12 train 2026-12-01T10:20:37Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004120 end seed 186004120
+chain 1 seed 1016004121 end seed 186004120
+min sampled free 34% max sampled RSS 1933312 bytes
+DONE b160_L4_e12 train 1.03s
+START b160_L4_e13 train 2026-12-01T10:20:38Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004130 end seed 186004130
+chain 1 seed 1016004131 end seed 186004130
+min sampled free 31% max sampled RSS 1933312 bytes
+DONE b160_L4_e13 train 1.11s
+START b160_L4_e14 train 2026-12-01T10:20:39Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004140 end seed 186004140
+chain 1 seed 1016004141 end seed 186004140
+min sampled free 31% max sampled RSS 1933312 bytes
+DONE b160_L4_e14 train 0.94s
+START b160_L4_e15 train 2026-12-01T10:20:40Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004150 end seed 186004150
+chain 1 seed 1016004151 end seed 186004150
+min sampled free 29% max sampled RSS 2031616 bytes
+DONE b160_L4_e15 train 1.27s
+RANK 160 4 [(4, 0.21013068666640014), (5, 0.2079647571415107), (9, 0.17130292935968125), (7, 0.1255759122488309), (15, 0.09293670340980316), (6, 0.08511354870733116), (8, 0.08222425316196036), (14, 0.0681380234242392), (13, 0.05430521431330264), (12, 0.05073085991879289), (10, 0.05020371902746683), (11, 0.04513311848665653)]
+START b160_L4_e04 test 2026-12-01T10:20:41Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004042 end seed 186004040
+chain 1 seed 1016004043 end seed 186004040
+min sampled free 29% max sampled RSS 1851392 bytes
+DONE b160_L4_e04 test 2.94s
+START b160_L4_e05 test 2026-12-01T10:20:44Z
+check residual 2.23461e-10
+effective nice 15
+chain 0 seed 1016004052 end seed 186004050
+chain 1 seed 1016004053 end seed 186004050
+min sampled free 32% max sampled RSS 1900544 bytes
+DONE b160_L4_e05 test 2.95s
+CELL DONE 160 4
+START b200_L6_e00 train 2026-12-01T10:20:47Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006000 end seed 190006000
+chain 1 seed 1020006001 end seed 190006000
+min sampled free 36% max sampled RSS 2899968 bytes
+DONE b200_L6_e00 train 3.17s
+START b200_L6_e01 train 2026-12-01T10:20:50Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006010 end seed 190006010
+chain 1 seed 1020006011 end seed 190006010
+min sampled free 36% max sampled RSS 3063808 bytes
+DONE b200_L6_e01 train 3.27s
+START b200_L6_e02 train 2026-12-01T10:20:53Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006020 end seed 190006020
+chain 1 seed 1020006021 end seed 190006020
+min sampled free 40% max sampled RSS 3260416 bytes
+DONE b200_L6_e02 train 3.16s
+START b200_L6_e03 train 2026-12-01T10:20:56Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006030 end seed 190006030
+chain 1 seed 1020006031 end seed 190006030
+min sampled free 40% max sampled RSS 3162112 bytes
+DONE b200_L6_e03 train 3.15s
+START b200_L6_e00 test 2026-12-01T10:21:00Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006002 end seed 190006000
+chain 1 seed 1020006003 end seed 190006000
+min sampled free 39% max sampled RSS 2867200 bytes
+DONE b200_L6_e00 test 10.50s
+START b200_L6_e01 test 2026-12-01T10:21:10Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006012 end seed 190006010
+chain 1 seed 1020006013 end seed 190006010
+min sampled free 40% max sampled RSS 2965504 bytes
+DONE b200_L6_e01 test 10.39s
+START b200_L6_e02 test 2026-12-01T10:21:20Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006022 end seed 190006020
+chain 1 seed 1020006023 end seed 190006020
+min sampled free 42% max sampled RSS 3260416 bytes
+DONE b200_L6_e02 test 10.13s
+START b200_L6_e03 test 2026-12-01T10:21:31Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1020006032 end seed 190006030
+chain 1 seed 1020006033 end seed 190006030
+min sampled free 40% max sampled RSS 3129344 bytes
+DONE b200_L6_e03 test 10.41s
+CELL DONE 200 6
+START b230_L6_e00 train 2026-12-01T10:21:41Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006000 end seed 193006000
+chain 1 seed 1023006001 end seed 193006000
+min sampled free 41% max sampled RSS 2899968 bytes
+DONE b230_L6_e00 train 3.17s
+START b230_L6_e01 train 2026-12-01T10:21:44Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006010 end seed 193006010
+chain 1 seed 1023006011 end seed 193006010
+min sampled free 41% max sampled RSS 2965504 bytes
+DONE b230_L6_e01 train 3.29s
+START b230_L6_e02 train 2026-12-01T10:21:47Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006020 end seed 193006020
+chain 1 seed 1023006021 end seed 193006020
+min sampled free 41% max sampled RSS 3276800 bytes
+DONE b230_L6_e02 train 3.28s
+START b230_L6_e03 train 2026-12-01T10:21:51Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006030 end seed 193006030
+chain 1 seed 1023006031 end seed 193006030
+min sampled free 42% max sampled RSS 3162112 bytes
+DONE b230_L6_e03 train 3.20s
+START b230_L6_e04 train 2026-12-01T10:21:54Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006040 end seed 193006040
+chain 1 seed 1023006041 end seed 193006040
+min sampled free 41% max sampled RSS 3014656 bytes
+DONE b230_L6_e04 train 3.20s
+START b230_L6_e05 train 2026-12-01T10:21:57Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006050 end seed 193006050
+chain 1 seed 1023006051 end seed 193006050
+min sampled free 38% max sampled RSS 2883584 bytes
+DONE b230_L6_e05 train 3.28s
+START b230_L6_e06 train 2026-12-01T10:22:00Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006060 end seed 193006060
+chain 1 seed 1023006061 end seed 193006060
+min sampled free 38% max sampled RSS 3063808 bytes
+DONE b230_L6_e06 train 3.15s
+START b230_L6_e07 train 2026-12-01T10:22:04Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006070 end seed 193006070
+chain 1 seed 1023006071 end seed 193006070
+min sampled free 41% max sampled RSS 3227648 bytes
+DONE b230_L6_e07 train 3.20s
+START b230_L6_e08 train 2026-12-01T10:22:07Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006080 end seed 193006080
+chain 1 seed 1023006081 end seed 193006080
+min sampled free 39% max sampled RSS 3227648 bytes
+DONE b230_L6_e08 train 3.18s
+START b230_L6_e09 train 2026-12-01T10:22:10Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006090 end seed 193006090
+chain 1 seed 1023006091 end seed 193006090
+min sampled free 39% max sampled RSS 3211264 bytes
+DONE b230_L6_e09 train 3.33s
+START b230_L6_e10 train 2026-12-01T10:22:13Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006100 end seed 193006100
+chain 1 seed 1023006101 end seed 193006100
+min sampled free 39% max sampled RSS 3260416 bytes
+DONE b230_L6_e10 train 3.42s
+START b230_L6_e11 train 2026-12-01T10:22:17Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006110 end seed 193006110
+chain 1 seed 1023006111 end seed 193006110
+min sampled free 43% max sampled RSS 3260416 bytes
+DONE b230_L6_e11 train 3.25s
+START b230_L6_e12 train 2026-12-01T10:22:20Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006120 end seed 193006120
+chain 1 seed 1023006121 end seed 193006120
+min sampled free 43% max sampled RSS 3162112 bytes
+DONE b230_L6_e12 train 3.09s
+START b230_L6_e13 train 2026-12-01T10:22:23Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006130 end seed 193006130
+chain 1 seed 1023006131 end seed 193006130
+min sampled free 39% max sampled RSS 3129344 bytes
+DONE b230_L6_e13 train 3.26s
+START b230_L6_e14 train 2026-12-01T10:22:26Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006140 end seed 193006140
+chain 1 seed 1023006141 end seed 193006140
+min sampled free 40% max sampled RSS 2981888 bytes
+DONE b230_L6_e14 train 3.21s
+START b230_L6_e15 train 2026-12-01T10:22:30Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006150 end seed 193006150
+chain 1 seed 1023006151 end seed 193006150
+min sampled free 40% max sampled RSS 3276800 bytes
+DONE b230_L6_e15 train 3.25s
+RANK 230 6 [(11, 0.5441194295808118), (4, 0.3941986431439814), (6, 0.38803397968251524), (9, 0.3808350519565449), (14, 0.3451923252177598), (15, 0.3423604881517139), (5, 0.2936671338650225), (8, 0.2269290308131138), (7, 0.17487969998784755), (10, 0.11672857925953883), (12, 0.0774512882793084), (13, 0.06957080973329297)]
+START b230_L6_e00 test 2026-12-01T10:22:33Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006002 end seed 193006000
+chain 1 seed 1023006003 end seed 193006000
+min sampled free 35% max sampled RSS 2883584 bytes
+DONE b230_L6_e00 test 11.02s
+START b230_L6_e01 test 2026-12-01T10:22:44Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006012 end seed 193006010
+chain 1 seed 1023006013 end seed 193006010
+min sampled free 38% max sampled RSS 2998272 bytes
+DONE b230_L6_e01 test 10.86s
+START b230_L6_e02 test 2026-12-01T10:22:55Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006022 end seed 193006020
+chain 1 seed 1023006023 end seed 193006020
+min sampled free 38% max sampled RSS 3244032 bytes
+DONE b230_L6_e02 test 10.88s
+START b230_L6_e03 test 2026-12-01T10:23:06Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006032 end seed 193006030
+chain 1 seed 1023006033 end seed 193006030
+min sampled free 40% max sampled RSS 3145728 bytes
+DONE b230_L6_e03 test 10.72s
+START b230_L6_e11 test 2026-12-01T10:23:16Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006112 end seed 193006110
+chain 1 seed 1023006113 end seed 193006110
+min sampled free 40% max sampled RSS 3227648 bytes
+DONE b230_L6_e11 test 10.95s
+START b230_L6_e04 test 2026-12-01T10:23:27Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1023006042 end seed 193006040
+chain 1 seed 1023006043 end seed 193006040
+min sampled free 39% max sampled RSS 2949120 bytes
+DONE b230_L6_e04 test 11.01s
+CELL DONE 230 6
+START b260_L6_e00 train 2026-12-01T10:23:38Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006000 end seed 196006000
+chain 1 seed 1026006001 end seed 196006000
+min sampled free 37% max sampled RSS 2883584 bytes
+DONE b260_L6_e00 train 3.32s
+START b260_L6_e01 train 2026-12-01T10:23:42Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006010 end seed 196006010
+chain 1 seed 1026006011 end seed 196006010
+min sampled free 39% max sampled RSS 2965504 bytes
+DONE b260_L6_e01 train 3.47s
+START b260_L6_e02 train 2026-12-01T10:23:45Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006020 end seed 196006020
+chain 1 seed 1026006021 end seed 196006020
+min sampled free 39% max sampled RSS 3260416 bytes
+DONE b260_L6_e02 train 3.43s
+START b260_L6_e03 train 2026-12-01T10:23:48Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006030 end seed 196006030
+chain 1 seed 1026006031 end seed 196006030
+min sampled free 39% max sampled RSS 3145728 bytes
+DONE b260_L6_e03 train 3.35s
+START b260_L6_e00 test 2026-12-01T10:23:52Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006002 end seed 196006000
+chain 1 seed 1026006003 end seed 196006000
+min sampled free 37% max sampled RSS 2850816 bytes
+DONE b260_L6_e00 test 11.06s
+START b260_L6_e01 test 2026-12-01T10:24:03Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006012 end seed 196006010
+chain 1 seed 1026006013 end seed 196006010
+min sampled free 38% max sampled RSS 3014656 bytes
+DONE b260_L6_e01 test 11.09s
+START b260_L6_e02 test 2026-12-01T10:24:14Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006022 end seed 196006020
+chain 1 seed 1026006023 end seed 196006020
+min sampled free 37% max sampled RSS 3244032 bytes
+DONE b260_L6_e02 test 11.08s
+START b260_L6_e03 test 2026-12-01T10:24:25Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1026006032 end seed 196006030
+chain 1 seed 1026006033 end seed 196006030
+min sampled free 37% max sampled RSS 3162112 bytes
+DONE b260_L6_e03 test 10.94s
+CELL DONE 260 6
+START b300_L6_e00 train 2026-12-01T10:24:36Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006000 end seed 200006000
+chain 1 seed 1030006001 end seed 200006000
+min sampled free 36% max sampled RSS 2916352 bytes
+DONE b300_L6_e00 train 3.51s
+START b300_L6_e01 train 2026-12-01T10:24:39Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006010 end seed 200006010
+chain 1 seed 1030006011 end seed 200006010
+min sampled free 36% max sampled RSS 2867200 bytes
+DONE b300_L6_e01 train 3.39s
+START b300_L6_e02 train 2026-12-01T10:24:43Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006020 end seed 200006020
+chain 1 seed 1030006021 end seed 200006020
+min sampled free 39% max sampled RSS 3424256 bytes
+DONE b300_L6_e02 train 3.46s
+START b300_L6_e03 train 2026-12-01T10:24:46Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006030 end seed 200006030
+chain 1 seed 1030006031 end seed 200006030
+min sampled free 38% max sampled RSS 3244032 bytes
+DONE b300_L6_e03 train 3.36s
+START b300_L6_e00 test 2026-12-01T10:24:50Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006002 end seed 200006000
+chain 1 seed 1030006003 end seed 200006000
+min sampled free 38% max sampled RSS 2883584 bytes
+DONE b300_L6_e00 test 10.99s
+START b300_L6_e01 test 2026-12-01T10:25:01Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006012 end seed 200006010
+chain 1 seed 1030006013 end seed 200006010
+min sampled free 39% max sampled RSS 2916352 bytes
+DONE b300_L6_e01 test 10.82s
+START b300_L6_e02 test 2026-12-01T10:25:11Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006022 end seed 200006020
+chain 1 seed 1030006023 end seed 200006020
+min sampled free 37% max sampled RSS 3391488 bytes
+DONE b300_L6_e02 test 10.87s
+START b300_L6_e03 test 2026-12-01T10:25:22Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1030006032 end seed 200006030
+chain 1 seed 1030006033 end seed 200006030
+min sampled free 37% max sampled RSS 3129344 bytes
+DONE b300_L6_e03 test 10.75s
+CELL DONE 300 6
+START b160_L6_e04 train 2026-12-01T10:25:33Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006040 end seed 186006040
+chain 1 seed 1016006041 end seed 186006040
+min sampled free 38% max sampled RSS 2916352 bytes
+DONE b160_L6_e04 train 3.01s
+START b160_L6_e05 train 2026-12-01T10:25:36Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006050 end seed 186006050
+chain 1 seed 1016006051 end seed 186006050
+min sampled free 40% max sampled RSS 2965504 bytes
+DONE b160_L6_e05 train 2.98s
+START b160_L6_e06 train 2026-12-01T10:25:39Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006060 end seed 186006060
+chain 1 seed 1016006061 end seed 186006060
+min sampled free 40% max sampled RSS 2932736 bytes
+DONE b160_L6_e06 train 2.99s
+START b160_L6_e07 train 2026-12-01T10:25:42Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006070 end seed 186006070
+chain 1 seed 1016006071 end seed 186006070
+min sampled free 35% max sampled RSS 3227648 bytes
+DONE b160_L6_e07 train 3.15s
+START b160_L6_e08 train 2026-12-01T10:25:45Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006080 end seed 186006080
+chain 1 seed 1016006081 end seed 186006080
+min sampled free 35% max sampled RSS 3276800 bytes
+DONE b160_L6_e08 train 3.05s
+START b160_L6_e09 train 2026-12-01T10:25:48Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006090 end seed 186006090
+chain 1 seed 1016006091 end seed 186006090
+min sampled free 37% max sampled RSS 3211264 bytes
+DONE b160_L6_e09 train 3.05s
+START b160_L6_e10 train 2026-12-01T10:25:51Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006100 end seed 186006100
+chain 1 seed 1016006101 end seed 186006100
+min sampled free 37% max sampled RSS 3276800 bytes
+DONE b160_L6_e10 train 3.04s
+START b160_L6_e11 train 2026-12-01T10:25:54Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006110 end seed 186006110
+chain 1 seed 1016006111 end seed 186006110
+min sampled free 36% max sampled RSS 3260416 bytes
+DONE b160_L6_e11 train 3.06s
+START b160_L6_e12 train 2026-12-01T10:25:57Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006120 end seed 186006120
+chain 1 seed 1016006121 end seed 186006120
+min sampled free 34% max sampled RSS 3096576 bytes
+DONE b160_L6_e12 train 3.14s
+START b160_L6_e13 train 2026-12-01T10:26:01Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006130 end seed 186006130
+chain 1 seed 1016006131 end seed 186006130
+min sampled free 32% max sampled RSS 3080192 bytes
+DONE b160_L6_e13 train 3.07s
+START b160_L6_e14 train 2026-12-01T10:26:04Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006140 end seed 186006140
+chain 1 seed 1016006141 end seed 186006140
+min sampled free 32% max sampled RSS 2949120 bytes
+DONE b160_L6_e14 train 3.08s
+START b160_L6_e15 train 2026-12-01T10:26:07Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006150 end seed 186006150
+chain 1 seed 1016006151 end seed 186006150
+min sampled free 35% max sampled RSS 3227648 bytes
+DONE b160_L6_e15 train 3.07s
+RANK 160 6 [(5, 0.07402011222267009), (4, 0.06978702699835722), (9, 0.06729758652985227), (8, 0.060876300271526525), (7, 0.05613584271578881), (6, 0.04743600724115575), (13, 0.04103125435717666), (12, 0.03714194275467848), (14, 0.03617415908512517), (11, 0.035912007354032424), (10, 0.03582704860492639), (15, 0.03436849313303812)]
+START b160_L6_e05 test 2026-12-01T10:26:10Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006052 end seed 186006050
+chain 1 seed 1016006053 end seed 186006050
+min sampled free 35% max sampled RSS 3014656 bytes
+DONE b160_L6_e05 test 10.22s
+START b160_L6_e04 test 2026-12-01T10:26:20Z
+check residual 7.79039e-10
+effective nice 15
+chain 0 seed 1016006042 end seed 186006040
+chain 1 seed 1016006043 end seed 186006040
+min sampled free 35% max sampled RSS 2981888 bytes
+DONE b160_L6_e04 test 10.21s
+CELL DONE 160 6
+START b200_L8_e00 train 2026-12-01T10:26:30Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008000 end seed 190008000
+chain 1 seed 1020008001 end seed 190008000
+min sampled free 36% max sampled RSS 3375104 bytes
+DONE b200_L8_e00 train 8.22s
+START b200_L8_e01 train 2026-12-01T10:26:38Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008010 end seed 190008010
+chain 1 seed 1020008011 end seed 190008010
+min sampled free 32% max sampled RSS 3522560 bytes
+DONE b200_L8_e01 train 8.44s
+START b200_L8_e02 train 2026-12-01T10:26:47Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008020 end seed 190008020
+chain 1 seed 1020008021 end seed 190008020
+min sampled free 35% max sampled RSS 4161536 bytes
+DONE b200_L8_e02 train 8.41s
+START b200_L8_e03 train 2026-12-01T10:26:55Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008030 end seed 190008030
+chain 1 seed 1020008031 end seed 190008030
+min sampled free 35% max sampled RSS 3653632 bytes
+DONE b200_L8_e03 train 8.05s
+START b200_L8_e00 test 2026-12-01T10:27:03Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008002 end seed 190008000
+chain 1 seed 1020008003 end seed 190008000
+min sampled free 36% max sampled RSS 3407872 bytes
+DONE b200_L8_e00 test 27.39s
+START b200_L8_e01 test 2026-12-01T10:27:31Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008012 end seed 190008010
+chain 1 seed 1020008013 end seed 190008010
+min sampled free 34% max sampled RSS 3538944 bytes
+DONE b200_L8_e01 test 27.46s
+START b200_L8_e02 test 2026-12-01T10:27:58Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008022 end seed 190008020
+chain 1 seed 1020008023 end seed 190008020
+min sampled free 38% max sampled RSS 4177920 bytes
+DONE b200_L8_e02 test 26.97s
+START b200_L8_e03 test 2026-12-01T10:28:25Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1020008032 end seed 190008030
+chain 1 seed 1020008033 end seed 190008030
+min sampled free 36% max sampled RSS 3670016 bytes
+DONE b200_L8_e03 test 27.00s
+CELL DONE 200 8
+START b230_L8_e00 train 2026-12-01T10:28:52Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008000 end seed 193008000
+chain 1 seed 1023008001 end seed 193008000
+min sampled free 37% max sampled RSS 3358720 bytes
+DONE b230_L8_e00 train 8.19s
+START b230_L8_e01 train 2026-12-01T10:29:00Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008010 end seed 193008010
+chain 1 seed 1023008011 end seed 193008010
+min sampled free 38% max sampled RSS 3538944 bytes
+DONE b230_L8_e01 train 8.17s
+START b230_L8_e02 train 2026-12-01T10:29:09Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008020 end seed 193008020
+chain 1 seed 1023008021 end seed 193008020
+min sampled free 37% max sampled RSS 4243456 bytes
+DONE b230_L8_e02 train 8.26s
+START b230_L8_e03 train 2026-12-01T10:29:17Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008030 end seed 193008030
+chain 1 seed 1023008031 end seed 193008030
+min sampled free 36% max sampled RSS 3686400 bytes
+DONE b230_L8_e03 train 8.18s
+START b230_L8_e04 train 2026-12-01T10:29:25Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008040 end seed 193008040
+chain 1 seed 1023008041 end seed 193008040
+min sampled free 36% max sampled RSS 3538944 bytes
+DONE b230_L8_e04 train 8.04s
+START b230_L8_e05 train 2026-12-01T10:29:33Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008050 end seed 193008050
+chain 1 seed 1023008051 end seed 193008050
+min sampled free 38% max sampled RSS 3473408 bytes
+DONE b230_L8_e05 train 8.28s
+START b230_L8_e06 train 2026-12-01T10:29:41Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008060 end seed 193008060
+chain 1 seed 1023008061 end seed 193008060
+min sampled free 35% max sampled RSS 3538944 bytes
+DONE b230_L8_e06 train 8.24s
+START b230_L8_e07 train 2026-12-01T10:29:50Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008070 end seed 193008070
+chain 1 seed 1023008071 end seed 193008070
+min sampled free 35% max sampled RSS 3915776 bytes
+DONE b230_L8_e07 train 8.14s
+START b230_L8_e08 train 2026-12-01T10:29:58Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008080 end seed 193008080
+chain 1 seed 1023008081 end seed 193008080
+min sampled free 36% max sampled RSS 3915776 bytes
+DONE b230_L8_e08 train 8.33s
+START b230_L8_e09 train 2026-12-01T10:30:06Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008090 end seed 193008090
+chain 1 seed 1023008091 end seed 193008090
+min sampled free 37% max sampled RSS 3915776 bytes
+DONE b230_L8_e09 train 8.18s
+START b230_L8_e10 train 2026-12-01T10:30:14Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008100 end seed 193008100
+chain 1 seed 1023008101 end seed 193008100
+min sampled free 37% max sampled RSS 3964928 bytes
+DONE b230_L8_e10 train 8.28s
+START b230_L8_e11 train 2026-12-01T10:30:23Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008110 end seed 193008110
+chain 1 seed 1023008111 end seed 193008110
+min sampled free 36% max sampled RSS 4079616 bytes
+DONE b230_L8_e11 train 8.31s
+START b230_L8_e12 train 2026-12-01T10:30:31Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008120 end seed 193008120
+chain 1 seed 1023008121 end seed 193008120
+min sampled free 36% max sampled RSS 3784704 bytes
+DONE b230_L8_e12 train 7.91s
+START b230_L8_e13 train 2026-12-01T10:30:39Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008130 end seed 193008130
+chain 1 seed 1023008131 end seed 193008130
+min sampled free 34% max sampled RSS 3817472 bytes
+DONE b230_L8_e13 train 8.09s
+START b230_L8_e14 train 2026-12-01T10:30:47Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008140 end seed 193008140
+chain 1 seed 1023008141 end seed 193008140
+min sampled free 35% max sampled RSS 3538944 bytes
+DONE b230_L8_e14 train 8.21s
+START b230_L8_e15 train 2026-12-01T10:30:55Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008150 end seed 193008150
+chain 1 seed 1023008151 end seed 193008150
+min sampled free 35% max sampled RSS 3932160 bytes
+DONE b230_L8_e15 train 8.17s
+RANK 230 8 [(11, 0.445644727487506), (4, 0.2674127091567338), (9, 0.26184340187157723), (6, 0.2552131678955283), (15, 0.24137411797960592), (14, 0.23546656202823424), (5, 0.19827213470248453), (8, 0.17119125787243752), (7, 0.12950970955625518), (10, 0.09418454186483147), (12, 0.08346531057561804), (13, 0.05962423590296292)]
+START b230_L8_e00 test 2026-12-01T10:31:03Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008002 end seed 193008000
+chain 1 seed 1023008003 end seed 193008000
+min sampled free 36% max sampled RSS 3325952 bytes
+DONE b230_L8_e00 test 27.68s
+START b230_L8_e01 test 2026-12-01T10:31:31Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008012 end seed 193008010
+chain 1 seed 1023008013 end seed 193008010
+min sampled free 35% max sampled RSS 3588096 bytes
+DONE b230_L8_e01 test 27.86s
+START b230_L8_e02 test 2026-12-01T10:31:59Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008022 end seed 193008020
+chain 1 seed 1023008023 end seed 193008020
+min sampled free 34% max sampled RSS 4112384 bytes
+DONE b230_L8_e02 test 27.72s
+START b230_L8_e03 test 2026-12-01T10:32:26Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008032 end seed 193008030
+chain 1 seed 1023008033 end seed 193008030
+min sampled free 34% max sampled RSS 3620864 bytes
+DONE b230_L8_e03 test 27.79s
+START b230_L8_e11 test 2026-12-01T10:32:54Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008112 end seed 193008110
+chain 1 seed 1023008113 end seed 193008110
+min sampled free 35% max sampled RSS 4014080 bytes
+DONE b230_L8_e11 test 27.85s
+START b230_L8_e04 test 2026-12-01T10:33:22Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1023008042 end seed 193008040
+chain 1 seed 1023008043 end seed 193008040
+min sampled free 35% max sampled RSS 3522560 bytes
+DONE b230_L8_e04 test 27.72s
+CELL DONE 230 8
+START b260_L8_e00 train 2026-12-01T10:33:50Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008000 end seed 196008000
+chain 1 seed 1026008001 end seed 196008000
+min sampled free 38% max sampled RSS 3375104 bytes
+DONE b260_L8_e00 train 8.09s
+START b260_L8_e01 train 2026-12-01T10:33:58Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008010 end seed 196008010
+chain 1 seed 1026008011 end seed 196008010
+min sampled free 37% max sampled RSS 3506176 bytes
+DONE b260_L8_e01 train 8.31s
+START b260_L8_e02 train 2026-12-01T10:34:06Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008020 end seed 196008020
+chain 1 seed 1026008021 end seed 196008020
+min sampled free 36% max sampled RSS 4161536 bytes
+DONE b260_L8_e02 train 8.48s
+START b260_L8_e03 train 2026-12-01T10:34:15Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008030 end seed 196008030
+chain 1 seed 1026008031 end seed 196008030
+min sampled free 37% max sampled RSS 3686400 bytes
+DONE b260_L8_e03 train 8.19s
+START b260_L8_e00 test 2026-12-01T10:34:23Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008002 end seed 196008000
+chain 1 seed 1026008003 end seed 196008000
+min sampled free 34% max sampled RSS 3325952 bytes
+DONE b260_L8_e00 test 28.14s
+START b260_L8_e01 test 2026-12-01T10:34:51Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008012 end seed 196008010
+chain 1 seed 1026008013 end seed 196008010
+min sampled free 35% max sampled RSS 3506176 bytes
+DONE b260_L8_e01 test 28.02s
+START b260_L8_e02 test 2026-12-01T10:35:19Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008022 end seed 196008020
+chain 1 seed 1026008023 end seed 196008020
+min sampled free 36% max sampled RSS 4161536 bytes
+DONE b260_L8_e02 test 28.05s
+START b260_L8_e03 test 2026-12-01T10:35:47Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1026008032 end seed 196008030
+chain 1 seed 1026008033 end seed 196008030
+min sampled free 36% max sampled RSS 3670016 bytes
+DONE b260_L8_e03 test 27.91s
+CELL DONE 260 8
+START b300_L8_e00 train 2026-12-01T10:36:15Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008000 end seed 200008000
+chain 1 seed 1030008001 end seed 200008000
+min sampled free 36% max sampled RSS 3391488 bytes
+DONE b300_L8_e00 train 8.35s
+START b300_L8_e01 train 2026-12-01T10:36:23Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008010 end seed 200008010
+chain 1 seed 1030008011 end seed 200008010
+min sampled free 36% max sampled RSS 3555328 bytes
+DONE b300_L8_e01 train 8.21s
+START b300_L8_e02 train 2026-12-01T10:36:32Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008020 end seed 200008020
+chain 1 seed 1030008021 end seed 200008020
+min sampled free 36% max sampled RSS 4161536 bytes
+DONE b300_L8_e02 train 8.78s
+START b300_L8_e03 train 2026-12-01T10:36:40Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008030 end seed 200008030
+chain 1 seed 1030008031 end seed 200008030
+min sampled free 36% max sampled RSS 3670016 bytes
+DONE b300_L8_e03 train 8.40s
+START b300_L8_e00 test 2026-12-01T10:36:49Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008002 end seed 200008000
+chain 1 seed 1030008003 end seed 200008000
+min sampled free 35% max sampled RSS 3342336 bytes
+DONE b300_L8_e00 test 28.35s
+START b300_L8_e01 test 2026-12-01T10:37:17Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008012 end seed 200008010
+chain 1 seed 1030008013 end seed 200008010
+min sampled free 35% max sampled RSS 3538944 bytes
+DONE b300_L8_e01 test 28.32s
+START b300_L8_e02 test 2026-12-01T10:37:45Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008022 end seed 200008020
+chain 1 seed 1030008023 end seed 200008020
+min sampled free 35% max sampled RSS 4177920 bytes
+DONE b300_L8_e02 test 28.44s
+START b300_L8_e03 test 2026-12-01T10:38:14Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1030008032 end seed 200008030
+chain 1 seed 1030008033 end seed 200008030
+min sampled free 36% max sampled RSS 3686400 bytes
+DONE b300_L8_e03 test 28.26s
+CELL DONE 300 8
+START b160_L8_e00 train 2026-12-01T10:38:42Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008000 end seed 186008000
+chain 1 seed 1016008001 end seed 186008000
+min sampled free 35% max sampled RSS 3391488 bytes
+DONE b160_L8_e00 train 7.71s
+START b160_L8_e01 train 2026-12-01T10:38:50Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008010 end seed 186008010
+chain 1 seed 1016008011 end seed 186008010
+min sampled free 35% max sampled RSS 3522560 bytes
+DONE b160_L8_e01 train 7.55s
+START b160_L8_e02 train 2026-12-01T10:38:57Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008020 end seed 186008020
+chain 1 seed 1016008021 end seed 186008020
+min sampled free 35% max sampled RSS 4128768 bytes
+DONE b160_L8_e02 train 7.84s
+START b160_L8_e03 train 2026-12-01T10:39:05Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008030 end seed 186008030
+chain 1 seed 1016008031 end seed 186008030
+min sampled free 37% max sampled RSS 3702784 bytes
+DONE b160_L8_e03 train 7.55s
+START b160_L8_e04 train 2026-12-01T10:39:13Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008040 end seed 186008040
+chain 1 seed 1016008041 end seed 186008040
+min sampled free 34% max sampled RSS 3473408 bytes
+DONE b160_L8_e04 train 7.78s
+START b160_L8_e05 train 2026-12-01T10:39:21Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008050 end seed 186008050
+chain 1 seed 1016008051 end seed 186008050
+min sampled free 36% max sampled RSS 3555328 bytes
+DONE b160_L8_e05 train 7.75s
+START b160_L8_e06 train 2026-12-01T10:39:28Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008060 end seed 186008060
+chain 1 seed 1016008061 end seed 186008060
+min sampled free 36% max sampled RSS 3522560 bytes
+DONE b160_L8_e06 train 7.66s
+START b160_L8_e07 train 2026-12-01T10:39:36Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008070 end seed 186008070
+chain 1 seed 1016008071 end seed 186008070
+min sampled free 32% max sampled RSS 3883008 bytes
+DONE b160_L8_e07 train 7.73s
+START b160_L8_e08 train 2026-12-01T10:39:44Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008080 end seed 186008080
+chain 1 seed 1016008081 end seed 186008080
+min sampled free 36% max sampled RSS 3932160 bytes
+DONE b160_L8_e08 train 7.68s
+START b160_L8_e09 train 2026-12-01T10:39:51Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008090 end seed 186008090
+chain 1 seed 1016008091 end seed 186008090
+min sampled free 35% max sampled RSS 3915776 bytes
+DONE b160_L8_e09 train 7.84s
+START b160_L8_e10 train 2026-12-01T10:39:59Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008100 end seed 186008100
+chain 1 seed 1016008101 end seed 186008100
+min sampled free 36% max sampled RSS 4079616 bytes
+DONE b160_L8_e10 train 7.64s
+START b160_L8_e11 train 2026-12-01T10:40:07Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008110 end seed 186008110
+chain 1 seed 1016008111 end seed 186008110
+min sampled free 36% max sampled RSS 4046848 bytes
+DONE b160_L8_e11 train 7.80s
+START b160_L8_e12 train 2026-12-01T10:40:15Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008120 end seed 186008120
+chain 1 seed 1016008121 end seed 186008120
+min sampled free 36% max sampled RSS 3833856 bytes
+DONE b160_L8_e12 train 7.51s
+START b160_L8_e13 train 2026-12-01T10:40:22Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008130 end seed 186008130
+chain 1 seed 1016008131 end seed 186008130
+min sampled free 34% max sampled RSS 3833856 bytes
+DONE b160_L8_e13 train 7.48s
+START b160_L8_e14 train 2026-12-01T10:40:30Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008140 end seed 186008140
+chain 1 seed 1016008141 end seed 186008140
+min sampled free 36% max sampled RSS 3538944 bytes
+DONE b160_L8_e14 train 7.70s
+START b160_L8_e15 train 2026-12-01T10:40:37Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008150 end seed 186008150
+chain 1 seed 1016008151 end seed 186008150
+min sampled free 37% max sampled RSS 3915776 bytes
+DONE b160_L8_e15 train 7.63s
+RANK 160 8 [(8, 0.05817526755118809), (9, 0.0558047072380276), (7, 0.05024667801525312), (13, 0.0382400581247074), (4, 0.03775517453305298), (11, 0.036930700416357876), (12, 0.03637368544789378), (5, 0.032159571929524726), (10, 0.030409835427183222), (6, 0.029263043271421332), (14, 0.02828777450023387), (15, 0.02712598672862528)]
+START b160_L8_e00 test 2026-12-01T10:40:45Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008002 end seed 186008000
+chain 1 seed 1016008003 end seed 186008000
+min sampled free 35% max sampled RSS 3358720 bytes
+DONE b160_L8_e00 test 25.92s
+START b160_L8_e01 test 2026-12-01T10:41:11Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008012 end seed 186008010
+chain 1 seed 1016008013 end seed 186008010
+min sampled free 35% max sampled RSS 3522560 bytes
+DONE b160_L8_e01 test 26.07s
+START b160_L8_e02 test 2026-12-01T10:41:37Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008022 end seed 186008020
+chain 1 seed 1016008023 end seed 186008020
+min sampled free 35% max sampled RSS 4112384 bytes
+DONE b160_L8_e02 test 25.76s
+START b160_L8_e03 test 2026-12-01T10:42:03Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008032 end seed 186008030
+chain 1 seed 1016008033 end seed 186008030
+min sampled free 33% max sampled RSS 3768320 bytes
+DONE b160_L8_e03 test 25.57s
+START b160_L8_e08 test 2026-12-01T10:42:28Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008082 end seed 186008080
+chain 1 seed 1016008083 end seed 186008080
+min sampled free 31% max sampled RSS 3932160 bytes
+DONE b160_L8_e08 test 25.95s
+START b160_L8_e09 test 2026-12-01T10:42:54Z
+check residual 1.15099e-09
+effective nice 15
+chain 0 seed 1016008092 end seed 186008090
+chain 1 seed 1016008093 end seed 186008090
+min sampled free 31% max sampled RSS 3948544 bytes
+DONE b160_L8_e09 test 25.97s
+CELL DONE 160 8
+{
+  "lock": null,
+  "status": "released"
+}

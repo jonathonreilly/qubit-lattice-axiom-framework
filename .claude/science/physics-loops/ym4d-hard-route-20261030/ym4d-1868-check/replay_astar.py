@@ -22,7 +22,7 @@ def watch_memory():
         timer.wait(0.25)
 
 threading.Thread(target=watch_memory, daemon=True).start()
-sys.path.insert(0, '/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check'); import shim_sp as sp
+sys.path.insert(0, '~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check'); import shim_sp as sp
 
 def finite_step(d=4, BG=None):
     # The first coordinate has two coarse sites. Each other coordinate has one.

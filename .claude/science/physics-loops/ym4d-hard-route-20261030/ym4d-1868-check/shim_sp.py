@@ -1,7 +1,7 @@
 """Float stand-in for the few SymPy calls in row 1868's replay (row 2030 check).
 Only the linear algebra changes; the matrix construction code is the author's, verbatim."""
 import sys
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import numpy as np
 
 

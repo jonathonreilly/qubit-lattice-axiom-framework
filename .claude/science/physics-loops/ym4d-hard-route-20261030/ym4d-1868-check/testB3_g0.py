@@ -2,8 +2,8 @@
 gauge shift of the charged momenta). Tensor midpoint grids N = 4, 6, 8; the integrand is analytic and
 periodic, so the grid mean should tend to zero quickly. Float corroboration only."""
 import sys, itertools as it
-sys.path.insert(0, '/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check')
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.insert(0, '~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import numpy as np
 import blochB as bb
 built = bb.build(0.0)

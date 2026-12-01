@@ -1,8 +1,8 @@
 """Row 2030: polynomial fits in u^2 (u = t/0.001) of the test A values in testA_formula1_fine.txt."""
 import re, sys
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import numpy as np
-txt = open('/Users/jonreilly/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check/testA_formula1_fine.txt').read()
+txt = open('~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-1868-check/testA_formula1_fine.txt').read()
 rows = re.findall(r"t=([0-9.]+): G=\{'neutral': np.float64\(([-0-9.e]+)\), 'charged': np.float64\(([-0-9.e]+)\), 'full': np.float64\(([-0-9.e]+)\)\}", txt)
 t = np.array([float(r[0]) for r in rows]); G = np.array([[float(x) for x in r[1:]] for r in rows])
 u2 = (t/0.001)**2

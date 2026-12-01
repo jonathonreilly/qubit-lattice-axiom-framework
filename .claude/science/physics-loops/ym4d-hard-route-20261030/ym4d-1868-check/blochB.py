@@ -12,7 +12,7 @@ charged and neutral second derivatives (cos + sin probes summed), L = sum over t
 rows of E|D|^2.  The bulk integrand of row 1880 should be f = [p^2] F.
 """
 import sys
-sys.path.append('/Users/jonreilly/Library/Python/3.13/lib/python/site-packages')
+sys.path.append('~/Library/Python/3.13/lib/python/site-packages')
 import os
 for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "MKL_NUM_THREADS"):
     os.environ[v] = "1"

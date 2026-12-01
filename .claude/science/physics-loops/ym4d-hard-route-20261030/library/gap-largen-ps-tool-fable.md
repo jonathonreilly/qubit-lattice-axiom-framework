@@ -13,7 +13,7 @@ Started Sat Nov 28 17:55:37 UTC 2026. Author only, checked by no one.
 6. The U(N) twin.
 7. RESULT line.
 
-Sources read: the brief (items/gap-largen-ps-tool-fable.item); row 1708, library/gap-largen-build-fable.md, sections 1 to 10 in full; GOAL.md, "Computation only as a formal proof". No web. No other lane file was read. Scripts are in /private/tmp/claude-501/largen-ps-tool/ (twin.py, twin_odd.py, series4d.py, count.py), outside the repository. All runs are python3 -I with fractions; every number below that is called exact is a rational.
+Sources read: the brief (items/gap-largen-ps-tool-fable.item); row 1708, library/gap-largen-build-fable.md, sections 1 to 10 in full; GOAL.md, "Computation only as a formal proof". No web. No other lane file was read. Scripts are in <scratch> (twin.py, twin_odd.py, series4d.py, count.py), outside the repository. All runs are python3 -I with fractions; every number below that is called exact is a rational.
 
 ## 1. Verdict first
 

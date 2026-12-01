@@ -34,7 +34,7 @@ Scripts live outside the clone, in a scratch directory. They are named in each s
 - Row 1804: the planar wells have $a=m v'/r$ (fixed example, about $2.6\beta$), $a\to m/2$ in the $t$ family (with $a> m/(2u)> m/2$), and $a=m/2$ in the fixed-stiffness case. In 4D $m=5$, so $a\ge 5\beta/2\ge5$ on $[2,8]$. The lower-point mismatch is $c(\bar V_iW_i)=C=2v^2-1$. The positive-trace chimney data ($\gamma,\sigma,H^{\rm bot}_i=\gamma-\sigma q_i$, far-link fields) were read from row 1804 lines 189-208.
 - WellCert.lean: `interaction` has four faces $\operatorname{Re}(S_iB_iA_{i+1}\bar S_{i+1})$ and four signed edges $\pm\operatorname{Re}(A_iB_i)$ (last sign negative, coarse plaquette $-1$); `block` adds $\sum_l \langle\mathrm{staple}_l,U_l\rangle$. I use these definitions directly in the scripts below.
 
-Scripts (outside the clone, `python3 -I`, standard library only, `fractions.Fraction`): `/private/tmp/claude-501/sheetk-check-1816/arith.py` (output `arith.out`, 64 PASS lines, one intended FAIL), `chimney.py` (output `chimney.out`), `wellpath.py` (reads `lean/well/WellCert.lean`; output `wellpath.out`). No sympy or mpmath was installed on this machine. I wrote my own polynomial, Sturm and quaternion code. Floats appear only where a line says "float".
+Scripts (outside the clone, `python3 -I`, standard library only, `fractions.Fraction`): `<scratch>` (output `arith.out`, 64 PASS lines, one intended FAIL), `chimney.py` (output `chimney.out`), `wellpath.py` (reads `lean/well/WellCert.lean`; output `wellpath.out`). No sympy or mpmath was installed on this machine. I wrote my own polynomial, Sturm and quaternion code. Floats appear only where a line says "float".
 
 ### Step 4. Item (1): the mixed mark and the bound 1/19 (done)
 

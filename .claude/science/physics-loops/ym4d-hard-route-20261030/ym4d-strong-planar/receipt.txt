@@ -1,0 +1,78 @@
+FINISH row 1889, pinned source 06be00be7
+CPython reference replay; shared numeric lease; single thread; macOS process peak RSS in bytes.
+No Lean kernel run was available on this checkout.
+profile.json SHA-256 5da7c99fbf5a05d75a7567cf89b5d4d1b2f9f1e722d8dbbc60de79705968cb26
+
+SCALAR
+runner 3.13.5 nice 15 one process
+source first, 4y=b*: included lower grid point 127911351707/250000000000
+restricted reset and path-floor failure at 2733/5000 outer ratio exceeds 1.0004 on sufficiently large squares
+sharp hand, 4y=b*: included lower grid point 102465514983/200000000000
+4y 251/500 included lower grid point 255656623713/500000000000 active factor 573223491761/594690000000
+4y 29090793258785186118200000000000000000000/57935406997525775571031979165207758882207 included lower grid point 102289291831/200000000000 active factor 961991900170073842635357508990329207220668025010232710360335136918928600945492838341274/998041877466249995334148878282471847125830922028288513167391951783286101760278592995905
+wallSeconds 0.015 maxRSSBytes 20447232
+
+SHORT
+runner 3.13.5 nice 15 one process
+child row slack, floor in 1e-6 of displayed integer units: [561120, 527700, 771760, 976100, 214260, 635800, 446850]
+first-visit slack, same units: [189300, 528660, 240120, 274370, 735260]
+root and far slack, floor at 1e-8: [2185, 6042, 7737, 6144, 3989, 716]
+short edge 25859/50000 bulk 35270133/35305000 physical allowance 524613/598212608 positive margin 292052129767/2639987015680000
+wallSeconds 0.011 maxRSSBytes 20594688
+
+CURVATURE
+runner 3.13.5 nice 15 one process
+unperturbed square-root caps at 1/2 : 14737 21022
+unperturbed square-root caps at 141/100 : 16322 24136
+five crossing columns at m = 2 [993618, 991714, 990351, 997429, 992221]
+five crossing columns at m = 3 [997854, 995941, 994573, 1001036, 995842]
+five crossing columns at m = 4 [1002148, 1000226, 998852, 1004664, 999485]
+curvature bounds through the top of the price interval: [102109, 114471, 129527] rounded defect 105003/10000000
+wallSeconds 0.006 maxRSSBytes 20037632
+
+SPLIT
+runner 3.13.5 nice 15 one process
+convolution in exact grid-squared units: [[1021403909240, 7457195184, 3873882678], [8082879417, 4583008077, 3376724217], [2593912165, 1958724259, 1658393913], [833052646, 721780244, 662609082], [257380897, 239917880, 228747784], [53038143, 51225445, 49930907]]
+child row slack, min at each section, floor in 1e-12: 0 [842701, 236489, 250685, 251610, 262649]
+child row slack, min at each section, floor in 1e-12: 1 [193195, 210000, 275345, 36771, 6957]
+first-visit row slack, floor in 1e-12: [137138, 625406, 644659, 964571, 587356, 359922, 510163, 879873, 982988, 534884, 44219]
+first-visit weight, floor in 1e-9: 25764867
+root and far row slack, floor in 1e-12: [206493, 525277, 86311, 305706, 916029, 820807, 321377, 761144, 353145, 966973, 456448, 488962, 564544, 407479, 252306]
+root deficits in exact grid-squared units: [15783692556, 8187306914, 17050497763, 9623751750, 7051030034, 5426765351, 4063179197, 3422074785, 1734608497, 1491575733, 1351483038, 537213344, 486825732, 116574157, 0]
+circuit counts (four, one step, two steps plus rectangles): [(4, 10, 34), (8, 12, 36), (6, 10, 32), (8, 10, 40), (10, 14, 44), (10, 16, 46), (10, 18, 50), (10, 20, 54), (10, 20, 60), (10, 20, 62), (10, 20, 64), (10, 20, 64), (10, 20, 64), (10, 20, 64), (10, 20, 64)]
+split edge 52021/100000 bulk 176085443407/176087500000 square power 31 finite 1021047/132808441856 positive margin 2916853070295519/730809578291200000000
+smaller square 13/25 bulk 8053429797204333761421436/8061904854217562981126875 power 24 finite 1023/1048576 positive margin 639412716839275352157611739/8453519944416035320498094080000
+wallSeconds 0.044 maxRSSBytes 21479424
+
+WINDOW
+runner 3.13.5 nice 15 one process
+raw predecessor and stopped-row inequalities passed; 106391 states, 366028 directed edges, 53 saving sections, 13 flow sections
+witness 106391 raw states 13316 saving profiles 39243 flow profiles 48465 24085 price shapes 18108 closed tests 503 parts
+wheel 0.9999990633908781 q 17660893873630203027/17660910415000000000 physical allowance 311829/1160714911744 margin 26743419043397163854201/40037660300127764480000000000 strict True caps [2935635834, 163399363] states 6926
+wallSeconds 799.158 maxRSSBytes 469450752
+
+Generation settings: beta 32669/62500; child radius 6, memory 7, lower depth 14, saving depth 19, diagonal cut 6, trial-vector rounds 6, return order 8. Root radius 10, depth 13, memory 7.
+Window generation used power 36. All window rows are independent of the square side. The finite outer row was tightened separately, as below.
+runner 3.13.5 nice 15 one process
+smallestPower 65337/125000 28 137968275443427561/137978287773437500 415803/6048186368 796162971742932874763/208629599797821440000000000
+smallestPower 32669/62500 35 17660893873630203027/17660910415000000000 311829/580357455872 7993600113691711809913/20018830150063882240000000000
+wallSeconds 0.009 maxRSSBytes 23134208
+
+Earlier seven-site witness, smaller physical square
+profile-0522696.json SHA-256 2ed369a54a14e2701bafeb33894709f0ba2b2b32c5bc93074ba08deb85be762d
+runner 3.13.5 nice 15 one process
+raw predecessor and stopped-row inequalities passed; 106391 states, 366028 directed edges, 51 saving sections, 11 flow sections
+witness 106391 raw states 13310 saving profiles 39145 flow profiles 48465 23932 price shapes 18074 closed tests 503 parts
+wheel 0.999927435467047 q 137968275443427561/137978287773437500 physical allowance 415803/1548335710208 margin 3861269077696178657736203/53409177548242288640000000000 strict True caps [2935511666, 163385024] states 6926
+wallSeconds 468.565 maxRSSBytes 463486976
+Generation settings: beta 0.522696, child radius 5, memory 7, lower depth 13, saving depth 18, diagonal cut 6, trial-vector rounds 6, return order 8. Root radius 9, depth 12, memory 7.
+
+Rejected six-site table
+At beta 104539/200000 the bulk fraction was 35321961953535569831/35320720495000000000, greater than one.
+The child radius was 5 with memory 6, lower depth 13 and saving depth 17.
+The diagonal cut was 6 with six trial-vector rounds and return order 8.
+The root radius was 9 with depth 12 and memory 6.
+
+The public hand replay ran from the sparse checkout root, passed the short tables
+and released the numeric lock. The large runs above generated their Lean inputs.
+Kernel verification is pending for both large witnesses.

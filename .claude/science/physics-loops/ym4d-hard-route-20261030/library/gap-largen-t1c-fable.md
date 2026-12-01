@@ -13,7 +13,7 @@ Started Sat Nov 28 18:39:25 UTC 2026. Author only, checked by no one.
 
 (Steps are written below as they are done.)
 
-Sources read in full: the brief; library/ladders/README.md; library/ladders/THM-T.md; row 1724 (library/gap-largen-t1-fable.md); row 1722 (library/gap-largen-ps7-fable.md). Nothing else was read. No web. Script: /private/tmp/claude-501/largen-t1c/centre_check.py (python3 -I, fractions only; a guide). Labels: PROVED, CITED, ARGUED, GUESSED, OPEN. Rows 1722 and 1724 are the work of one author and are not checked; I use their statements as written there.
+Sources read in full: the brief; library/ladders/README.md; library/ladders/THM-T.md; row 1724 (library/gap-largen-t1-fable.md); row 1722 (library/gap-largen-ps7-fable.md). Nothing else was read. No web. Script: <scratch> (python3 -I, fractions only; a guide). Labels: PROVED, CITED, ARGUED, GUESSED, OPEN. Rows 1722 and 1724 are the work of one author and are not checked; I use their statements as written there.
 
 ## 1. Verdict first
 

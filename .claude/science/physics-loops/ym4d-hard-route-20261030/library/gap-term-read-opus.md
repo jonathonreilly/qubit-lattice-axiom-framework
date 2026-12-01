@@ -20,7 +20,7 @@ Labels: CITED (primary text read here), ARGUED (my reasoning), GUESSED.
 
 All account text is by Ethan Sussman and Levent Alpoge, with Claude and Codex as authors of their text, on Balaban's method. I credit them for all of it.
 
-Fetched from raw.githubusercontent.com into a new empty directory `/private/tmp/claude-501/term-read-opus.bV95m8` (outside the clone). Whole files were fetched; I read only bounded ranges.
+Fetched from raw.githubusercontent.com into a new empty directory `<scratch>` (outside the clone). Whole files were fetched; I read only bounded ranges.
 
 | File | Revision | Lines | sha256 prefix |
 |---|---|---|---|

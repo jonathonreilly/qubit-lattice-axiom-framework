@@ -16,3 +16,12 @@ Ladders: LD.md, PS.md, LOOPEQ.md, THM-T.md, LANGEVIN.md, CONT.md (the large-N ga
 
 
 **2026-11-29T07:21:12Z (lead, on Fable row 1818's recommendation):** the twin test for every rung at ORDER-ONE BARE coupling now has a third twin, K7: the SU(2) mixed fundamental-adjoint weight exp(beta_F x + beta_A (4 x^2 - 1)/3) on its first-order line ending near (beta_F, beta_A) = (1.5, 0.9) (row 669, library/gap-skeleton-max-b.md L134; row 708). A volume-uniform statement proved from SU(2), d = 4, reflection positivity, chessboard, pi_1 = 0 and the centre alone cannot give purity near 1 there; the rung must read the weight through numbers.
+
+**2026-11-29T22:56:21Z (owner rule): no recalled or unproved constraints.** The owner asked "do we even need 5D? no recalled or otherwise non-lean constraints - prove the constraints if we are going to rely on them." So:
+
+- The 5D SU(2), K7 and SU(5) twins, and the U(1) twin, are GUIDES from now on, like floats. Their failures rest on numerical evidence (5D, K7, SU(5)) or on a theorem not proved in this repository (U(1): Guth; Fröhlich–Spencer). A guide may flag a step for closer reading. It never accepts or rejects a step, and it never stops a lane.
+- A constraint that steers the work counts only when it is proved in the repository, preferably in Lean. That includes method ceilings, "this route cannot work" claims and target values. Two examples of guides: the crossover value 2.2 and the claim that no weak design works below beta about 10. The proved target is only that the two proved edges meet.
+- Rows already written keep their twin readings as information. New briefs do not require them.
+- Audit of the constraints in use: row 1907.
+
+**2026-11-30T02:52:43Z (row 1915, check 1917): a PROVED false twin.** Theorem TWIN: for every integer q >= 10^280 the 4D SU(2) model with weight exp(J((1+x)/2)^q) (one well, reflection positive, positive characters) has a first-order transition and no seed at its J_t. Unlike the numerical twins, this one may be used as a constraint: a proof of clustering at every coupling must read a number of the Wilson weight beyond those qualitative properties.

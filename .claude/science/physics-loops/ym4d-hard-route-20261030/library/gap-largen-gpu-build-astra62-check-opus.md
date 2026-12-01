@@ -18,7 +18,7 @@ Started Sat Nov 28 19:31:45 UTC 2026. Checked by Claude Opus 5.5; author of the 
 
 Sources read in full: the checked file (303 lines); row 1708, library/gap-largen-build-fable.md (all, including section 7); row 1722, library/gap-largen-ps7-fable.md (all, including Lemma Z and Lemma I'); check 1719, library/gap-largen-ld-build-fable-check-astra62.md (all). Row 1717 (library/gap-largen-ld-build-fable.md) was read only at Lemma F (line 148), Lemma C (line 160), Lemma I steps 3 and 4 (lines 201-204) and Proposition B (line 219). The literature record prior/gap-tests-lit.md part (b) was read by grep only. No paper was read; there is no web access.
 
-Exact arithmetic: /private/tmp/claude-501/-Users-jonreilly-Projects-Physics--claude-worktrees-peaceful-heisenberg-e2d2a0/b3f5c21a-8638-4944-b69d-c639619895d6/scratchpad/chk1743/rat.py and rat2.py (python3 -I, fractions). The square roots are compared through their squares. Printed decimals are a guide only. Each comparison is an exact rational test.
+Exact arithmetic: <scratch> and rat2.py (python3 -I, fractions). The square roots are compared through their squares. Printed decimals are a guide only. Each comparison is an exact rational test.
 
 ## Verdicts per item
 

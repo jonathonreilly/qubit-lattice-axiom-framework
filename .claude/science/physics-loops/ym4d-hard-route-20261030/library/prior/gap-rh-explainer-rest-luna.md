@@ -2,7 +2,7 @@
 
 ## Repo search
 
-**Refs searched:** `origin/main`, `pr/10114`, `pr/10133`, `pr/10134`, and `pr/10141` in `/Users/jonreilly/Projects/Physics`.
+**Refs searched:** `origin/main`, `pr/10114`, `pr/10133`, `pr/10134`, and `pr/10141` in `~/Projects/Physics`.
 
 **Terms:** `Alpoge|Rubinstein|zeta-paper|RH explainer|gap RH`; then the more specific `gap-rh-tools-transfer|lemniscate|zeta-paper_v2|Alpoge-Claude RH|Rubinstein.*RH|RH.*Rubinstein`; and `chain of lifts|monotone quantity|fixed point|Landau lemma|kernel.*decide|uniformity in.*scale`.
 

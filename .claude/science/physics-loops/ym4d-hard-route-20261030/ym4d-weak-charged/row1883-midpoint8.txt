@@ -1,0 +1,16 @@
+nice: setpriority: Operation not permitted
+N=8 full=False nodes=256 point=None
+integer endpoint sums (charged low, high; neutral low, high): 13234656792 14285981244 6063724448 6067803314
+common divisor: 25600000000
+charged: 1654332099/3200000000 3571495311/6400000000
+neutral: 189491389/800000000 3033901657/12800000000
+seconds: 20.52
+Guard: effective nice 15; peak RSS 99958784 bytes; child exit 0.
+
+Final native driver on a fresh checkpoint
+2026-11-29T20:35:33+00:00 starting guarded N=8
+nice: setpriority: Operation not permitted
+grid 8 resume_at 0 of 256
+grid 8 nodes 256 sums 13234656792 14285981244 6063724448 6067803314 divisor 25600000000
+intervals 1654332099/3200000000 3571495311/6400000000 189491389/800000000 3033901657/12800000000 seconds 10.61
+Guard: effective nice 15; peak RSS 84967424 bytes; child exit 0.

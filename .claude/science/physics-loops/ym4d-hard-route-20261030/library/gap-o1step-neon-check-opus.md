@@ -44,7 +44,7 @@ Status: DONE (see the end of the file).
   section 2, Corollary V1, HOLDS); gap-blockcrit-opus.md lines 25-36; row 1779 lines 53-112
   (C_x); ladders/SU2.md. Not read: lean/well/WellCert.lean beyond the name `staple_cap`
   quoted in check 1785 (no Lean was run here).
-- Steps 3-6 done (verdicts below). Scripts, all in /private/tmp/claude-501/chimney-check-1786/
+- Steps 3-6 done (verdicts below). Scripts, all in <scratch>
   (sha256 prefix): replay.py 1d783564e2585da8 (exact certificate), fd.py 0cded9435f717b3c
   (float Hessian, other data path), step1.py c83819aef6ebf598 (float, hand Step 1), u1.py
   980d4607d2e952b5 (exact U(1) margin), l4tree.py a2e0b4dc683a95a8 (sympy G(pi), float scan).

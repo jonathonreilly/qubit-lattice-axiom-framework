@@ -37,7 +37,7 @@ derivation of the note's claims; exact re-runs use my own scripts.
   11/(3 pi^2) on a subsequence of every infinite set). I did not open the
   release files or the Sussman-Alpoge outline lines.
 - Step 3 (done). Exact checks, python3 -I with fractions. Scripts are in
-  /private/tmp/claude-501/check1802/ (arith.py, lean_and_fields.py,
+  <scratch> (arith.py, lean_and_fields.py,
   curl.py), outside the clone. All 89 + 13 checks PASS. Results are in the
   section "Exact checks" below. Next: write the rulings.
 

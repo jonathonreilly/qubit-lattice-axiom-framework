@@ -1,0 +1,17 @@
+==============================================================================
+SECTION 4 STDLIB EXACT INTERVAL VERIFIER: HIGH-ALIAS & WOODBURY STRIP BOUND
+==============================================================================
+
+[1/2] Certifying high-alias strip coercivity & 6x6 Woodbury identity on |Im k_0| <= 9/40...
+  [PASS] Checked 23296 symmetry-reduced cells at t = 9/40:
+         min lambda_min(Re K(k)) >= 0.398011 > 1/4
+         ||K(k)^-1||_op <= 2.5125, ||L(k)||_op <= 4.9390, ||B(k)^-1||_op <= 22.7813
+
+[2/2] Certifying exact integer tree norms, rescaled stencil norms, and N_cert...
+  [PASS] ||J_0||_2 <= 11.5720, ||D_alpha X(k) D_alpha||_2 <= 2^25.8 (vs 2^60 in Row 1880)
+         |f(x + i (9/40) e_0)| <= 2^120.56 (vs 2^320 in Row 1880)
+         Certified midpoint grid size for |Q_N f - b_ch| < 1/64: N = 400 (vs N = 32768 in Row 1880)
+         Orthant node reduction: 72057594037927936 -> 1600000000 (4.50e+07x fewer nodes!)
+  [SAVE] Wrote exact Woodbury strip certificate to ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/agy-check-opus/q8/weak_woodbury_certificate_fullstrip_opus.json
+
+ALL SECTION 4 STDLIB EXACT CHECKS PASSED.

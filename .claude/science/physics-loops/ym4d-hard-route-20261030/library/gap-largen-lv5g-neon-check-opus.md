@@ -16,7 +16,7 @@ Status: DONE (all items ruled; see the RESULT line).
 
 - Step 1 done. Read row 1774 in full (472 lines).
 - Step 2 done. Read: row 1764 sections 1-4 and 6.2 (Lemmas CW, WIND-GEN, TAIL; Theorems 1-3; Proposition P11); check 1771 in full; row 1746 sections 3.1-3.3, 4.5-4.6, 5.1-5.4; row 1761 lines 1-100 (inequalities (1)-(4)); check 1767 items 2-3 and RESULT; LANGEVIN.md; crux card section 3. Row 1774 does not cite row 1761 or check 1767 anywhere (grep).
-- Step 3 started. Scripts go in /private/tmp/claude-501/check1780/ (outside the clone).
+- Step 3 started. Scripts go in <scratch> (outside the clone).
 
 - Step 3 scripts (all ran; outputs quoted below): arith.py (exact Fractions, all explicit windows), comb.py (exact integer combinatorics of the multi-plane P11 tiling, M' = 2..6), fail3.py (float guide, generator shift (4.5) with a full orthonormal basis of su(N)), fail2toy.py (float guide, Failure 2 positivity on a 2D toy), size.py (float guide, rank at which the bounds fall below 1). Floats prove nothing.
 

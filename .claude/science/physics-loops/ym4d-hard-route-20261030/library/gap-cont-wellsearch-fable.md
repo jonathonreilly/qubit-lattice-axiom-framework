@@ -95,7 +95,7 @@ So a second well for SU(2) needs a second independent cycle of the graph: outer 
 
 ## 4. Float search with outer staples (guide only; proves nothing)
 
-Honest record of a false start. The first version of `search.py` and `exact_cert.py` had conj(A_(i+1)) in the fine plaquette (wrong orientation of one link). That function is not a gauge action. It showed second wells in about 13% of random backgrounds, and three "certificates" passed for it. The exact check of Lemma RED (`ring_exact.py`) failed against it and exposed the error. All outputs of the wrong model are in `/private/tmp/claude-501/cont-well/wrong_model/` and are not used. Everything below is for the corrected action of section 1.
+Honest record of a false start. The first version of `search.py` and `exact_cert.py` had conj(A_(i+1)) in the fine plaquette (wrong orientation of one link). That function is not a gauge action. It showed second wells in about 13% of random backgrounds, and three "certificates" passed for it. The exact check of Lemma RED (`ring_exact.py`) failed against it and exposed the error. All outputs of the wrong model are in `<scratch>` and are not used. Everything below is for the corrected action of section 1.
 
 Method: block coordinate ascent (each link goes to its local field, the exact one-link maximiser) from 12 to 16 random starts per background; two limit values that differ after 5000 to 6000 more sweeps, with gradient below 1e-6 and a negative largest Hessian eigenvalue, count as a candidate.
 
@@ -188,7 +188,7 @@ What remains for a background-uniform fluctuation gap (rung LV5 at N = 2, this b
 
 ## 8. Scripts and exact output
 
-Folder `/private/tmp/claude-501/cont-well/` (scratch; it can be cleared; the data of the main certificate is in 5.2).
+Folder `<scratch>` (scratch; it can be cleared; the data of the main certificate is in 5.2).
 - `ring_exact.py` (python3 -I, fractions): Lemma RED identity on 200 random rational cases; the Step 3 identity of Theorem RING on 200 random rational cases (N from 3 to 9); the enclosure of 2 sqrt 2 - 2. Output: three PASS lines.
 - `exact_cert.py` (python3 -I, fractions): the five checks of 5.2. Output: `PASS des_b.json`, `PASS adv3.json`. It rejects `des_e.json` (a float well that did not survive rounding).
 - Floats, guide only (numpy, not -I): `search.py`, `search2.py`, `plaq1.py` (section 4); `construct.py` (the design); `mkcert.py` (rounding); `barrier.py` (string method); `adv.py` (hill-climb); `cont_theta.py` (holonomy window).

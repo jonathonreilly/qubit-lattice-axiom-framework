@@ -25,11 +25,11 @@ ladders/README.md (K7).
 
 Sign convention used below: log P = log purity = log Z_0(2u) - 2 log Z_0(u). J = -log P (Fable's D, Neon's Delta_imp). Purity rises when the step of log P is positive.
 
-### Step 2-3 (done). Line-by-line verdicts are in section A below. Scripts live in a scratch directory outside the clone (`/private/tmp/claude-501/gap-step1-check-opus/`); python3 -I, standard library only (no sympy on this machine), exact parts in `fractions.Fraction`.
+### Step 2-3 (done). Line-by-line verdicts are in section A below. Scripts live in a scratch directory outside the clone (`<scratch>`); python3 -I, standard library only (no sympy on this machine), exact parts in `fractions.Fraction`.
 
 ### Step 4 (done). Own computations
 
-Scripts: `/private/tmp/claude-501/gap-step1-check-opus/exact_checks.py` (49 exact `Fraction` checks, all pass) and `numeric_checks.py` (floats; cross-checks only, not proof inputs). Results:
+Scripts: `<scratch>` (49 exact `Fraction` checks, all pass) and `numeric_checks.py` (floats; cross-checks only, not proof inputs). Results:
 
 | Check | Method | Result |
 |---|---|---|

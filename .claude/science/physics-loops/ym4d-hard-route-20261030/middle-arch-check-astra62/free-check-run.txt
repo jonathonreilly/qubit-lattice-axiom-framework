@@ -1,0 +1,9 @@
+nice: setpriority: Operation not permitted
+Python 3.13.5 nice 15
+full box 24 bottom/top 17 17
+full box 216 bottom/top 136 136
+full box 179 bottom/top 115 115
+full box 433 bottom/top 265 265
+exhaustive {1: 24, 2: 276, 3: 2024, 4: 10626, 5: 42504, 6: 134596, 20: 10626, 21: 2024, 22: 276, 23: 24, 24: 1} count 203001 min surplus 1
+sampled 20000 min surplus 1
+PASS 223005 cases; peak RSS bytes 20856832

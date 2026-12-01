@@ -2,7 +2,7 @@
 
 ## Repo search
 
-Searched `/Users/jonreilly/Projects/Physics` with `git grep -n -i -E '<terms>' origin/main pr/10114 pr/10133 pr/10134 pr/10141 -- '*.md' '*.tex' | head` (each command bounded):
+Searched `~/Projects/Physics` with `git grep -n -i -E '<terms>' origin/main pr/10114 pr/10133 pr/10134 pr/10141 -- '*.md' '*.tex' | head` (each command bounded):
 
 1. `mass gap|area law|stiffness|good[- ]cell|contraction estimate|order[- ]one coupling|order[- ]one` produced mostly unrelated uses of “area law” and “stiffness.” No qualifying published result surfaced. The narrower follow-up `one-cube|order-one.{0,30}(gap|coupl)|neutral.{0,30}(cell|observable)|non-abelian.{0,30}(mass gap|area law|stiffness)|good[- ]cell|local two-sector` found the nearest internal gauge-lane matches:
    - `origin/main:.claude/science/physics-loops/su2-gauge-aligned-response-20261108/PROOF_TREE.md:45` calls Vc “Small-background compact connected response.” Lines 46–48 leave rough terminals/new conditional classes, depth/cutoff control at physical scales, and a positive physical spectral gap open. It is close in object type (local gauge-cell response), but not an order-one estimate and expressly leaves critical steps open.
@@ -22,7 +22,7 @@ Searched `/Users/jonreilly/Projects/Physics` with `git grep -n -i -E '<terms>' o
 
 - This output did not exist before the run. The two predecessor files are read: `gap-mech-lit-luna.md` already covers the 2D O(4) sharp-mass paper and the 2D Ding–Huang–Yang loop-soup proof; `gap-gauge-stiffness-read-opus.md` covers the pre-2026-11-15 gauge stiffness, SF, strong-coupling, and spin-wave literature and the earlier `openai/math` snapshot. Those sources are not repeated below.
 - `library/open-registry.md` has no entry for this literature scan or its R1 trigger. The precise current band obligation remains distinct: row 1442's R1 asks for a published/postable order-one-coupling selective inequality. Row 1443 requires a named observable, ensemble, scale, and 4D-neutral readout. No other registry owner covers this literature scan.
-- The requested local outline `/Users/jonreilly/sa/YM4_sketch_500.tex` is absent (`ls /Users/jonreilly/sa` reports no such directory), so its indexed lines could not be checked. `library/sa-index/README.md`, the relevant rows of chunks 01, 29, 30, and obligations were checked first. The index says lines 31871–31882 prove only that polynomial decay need not imply a mass gap; lines 32487–32490 mark external OS reconstruction, full-theory identification and any mass-gap estimate as separate; lines 588–599 require a spectral interval exclusion. This is consistent with GOAL's separate later mass-gap target, but the source wording is not independently verified here.
+- The requested local outline `~/sa/YM4_sketch_500.tex` is absent (`ls ~/sa` reports no such directory), so its indexed lines could not be checked. `library/sa-index/README.md`, the relevant rows of chunks 01, 29, 30, and obligations were checked first. The index says lines 31871–31882 prove only that polynomial decay need not imply a mass gap; lines 32487–32490 mark external OS reconstruction, full-theory identification and any mass-gap estimate as separate; lines 588–599 require a spectral interval exclusion. This is consistent with GOAL's separate later mass-gap target, but the source wording is not independently verified here.
 
 ### Public `openai/math` current contents
 

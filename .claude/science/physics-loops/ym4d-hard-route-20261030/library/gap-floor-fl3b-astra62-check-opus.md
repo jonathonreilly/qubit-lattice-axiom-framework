@@ -46,7 +46,7 @@ Hand re-derivation of each step; results in the items below.
 
 ### Step 5 (done). Exact geometry scripts
 
-Scratch directory `/private/tmp/claude-501/fl3b-check-1798/` (outside the
+Scratch directory `<scratch>` (outside the
 clone, `python3 -I`, integer arithmetic and `fractions` only):
 
 - `stencil8.py`, `stencil8core.py`: side-four stencils of (8) on the torus

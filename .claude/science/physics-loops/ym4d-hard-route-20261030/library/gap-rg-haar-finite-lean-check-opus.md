@@ -99,4 +99,4 @@ HOLDS. The kernel-checked statements say what the report claims. Written argumen
 
 Not checked: I did not run Lean, so every "kernel-checked" statement above assumes the lead's re-run passes. I did not check the packed literal data beyond what the code forces, nor the 1,689-tuple claim, nor the integral identifications and analytic plan (open by the report's own account). The receipt's axiom output and resource numbers are the producer's.
 
-Scratch files: `/private/tmp/claude-501/-Users-jonreilly-Projects-Physics--claude-worktrees-peaceful-heisenberg-e2d2a0/b3f5c21a-8638-4944-b69d-c639619895d6/scratchpad/check1437/` (bf.c, bfnp.c, bfp.c, pizzetti.py, fixture.py, runfix.py, treecheck.py, cmptargets.py, fixture.log, supports20.txt, mods/, trunc/).
+Scratch files: `<scratch>` (bf.c, bfnp.c, bfp.c, pizzetti.py, fixture.py, runfix.py, treecheck.py, cmptargets.py, fixture.log, supports20.txt, mods/, trunc/).

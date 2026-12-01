@@ -12,7 +12,7 @@ Started Sat Nov 28 20:21:39 UTC 2026. Author only, checked by no one.
 5. CT4: the scale axis; join with CARRY and LANGEVIN.
 6. Ladder update. RESULT line.
 
-Sources read in full: the brief; ladders/README.md, ladders/CONT.md; row 1720 (gap-largen-gpu-build-astra62.md); row 1726 (gap-largen-lq5-astra62.md); row 1716 (gap-largen-ps-tool-fable.md). Read in part (RESULT lines, the section list, and the lines named below): checks 1743, 1747, 1721; row 1744 (section headings, PROVED statements and ladder update only) and its check 1748 (not finished when read); ladders CARRY.md, LANGEVIN.md, PS.md; row 1741 (gap-largen-lv4-fable.md, Theorem B statement and RESULT only); the twin test of gap-purity-crux-card.md. No web. Scripts: /private/tmp/claude-501/largen-cont/ (ct2.py, run_ct2.py, search3.py), run with python3 -I, fractions only.
+Sources read in full: the brief; ladders/README.md, ladders/CONT.md; row 1720 (gap-largen-gpu-build-astra62.md); row 1726 (gap-largen-lq5-astra62.md); row 1716 (gap-largen-ps-tool-fable.md). Read in part (RESULT lines, the section list, and the lines named below): checks 1743, 1747, 1721; row 1744 (section headings, PROVED statements and ladder update only) and its check 1748 (not finished when read); ladders CARRY.md, LANGEVIN.md, PS.md; row 1741 (gap-largen-lv4-fable.md, Theorem B statement and RESULT only); the twin test of gap-purity-crux-card.md. No web. Scripts: <scratch> (ct2.py, run_ct2.py, search3.py), run with python3 -I, fractions only.
 
 Convention: the action is N beta sum_p ReTr U_p (row 1720). Row 1726 writes b for the same number. u = beta/2.
 
@@ -113,7 +113,7 @@ What is new here: the caps are iterated to (near) their fixed point by machine, 
 
 Monotonicity in beta (needed for CT-M; PROVED, one line each): u, g, beta enter the cap formulas with nonnegative coefficients inside min, max, sums, products and square roots, so caps computed at 193/2000 are caps for every smaller beta >= 0. The four left sides are S plus beta times a constant, and the constants are positive: (3/2)(x^2+x)(1+r_U) - (x-1)/2; the same; and in rows 3 and 4 the terms D/3 - h = u(2x^2 + x + 1) > 0 and D/6 - h = u(x^2 + 1) > 0.
 
-Core of /private/tmp/claude-501/largen-cont/ct2.py (complete logic; python3 -I; fractions only):
+Core of <scratch> (complete logic; python3 -I; fractions only):
 
 ```
 DEN = 10**6

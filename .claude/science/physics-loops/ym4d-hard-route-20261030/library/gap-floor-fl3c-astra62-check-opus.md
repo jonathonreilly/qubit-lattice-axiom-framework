@@ -25,7 +25,7 @@ I read the FL3c note in full (174 lines, branch head 89257358d). I read
 FLOOR.md and SU2.md in full, and the FL3b note's readout definitions (its (1)
 and (7)) and the RESULT line of check 1798. I fetched the account file
 YM4_sketch_500.tex at revision 31a47c543775 into a new empty directory under
-/private/tmp/claude-501/ (outside the clone). I read lines 7049-7082,
+<scratch> (outside the clone). I read lines 7049-7082,
 7945-7990 and 8178-8199 of that file.
 
 ### Step 2. Item 1: the QC3 map

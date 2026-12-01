@@ -33,7 +33,7 @@ Verdicts: HOLDS, HOLDS AFTER CORRECTION, FAILS.
   `prior/sa-ym4-lean-trajectory-opus.md` items 1.3 and "What is fixed exactly" (bumps at
   distance 3). I did not open the release files themselves.
 - Step 4 (done). Exact arithmetic (python3 -I, fractions; script
-  /private/tmp/claude-501/check1790/arith.py, outside the clone). Results below.
+  <scratch> outside the clone). Results below.
 - Step 5 (done). Rulings below.
 
 ## Exact checks (guide; the hand arguments are the proof)

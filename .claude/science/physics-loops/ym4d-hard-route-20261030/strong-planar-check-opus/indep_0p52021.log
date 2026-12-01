@@ -1,0 +1,41 @@
+A. (1) holds at 27 sample points from raw series (guide; the proof is the coefficient argument)
+A. coefficient identity M = sum R_j d_j u^j / sum d_j u^j: exact for j<29; (48+24u) comparison exact for j<29
+B. independent leaf defect at b=0.52021: <= 0.010198175 ; at 0.525: <= 0.010478690 (author: 4a rounded, 2.3 uses 0.01051)
+C. child prices dominate b/4, (b/4)A_m(D_mine), (b/4)^2 C_m(2.3): slack d2 1.782e-06 d4 3.559e-06 c2 3.138e-08 c4 5.308e-08
+C. 2.3 crossing caps recomputed: {2: 0.997429, 3: 1.001035, 4: 1.004663} < (0.9975, 1.0011, 1.0047)
+C. root prices p2,p3,p4 (and p1<=p2) dominate (6a)/(14c) with my defect
+D. child lower rows (8) hold on the explicit graph |t|<=12, both parities; min slack 0.000e+00, 0.000e+00
+D. explicit graph gives type matrix C (rows targets, columns sources) = [[0.2039184, 0.3995714], [0.1984138, 0.2618564]] as in 7.3
+D. first-visit lower tables are subsolutions of the explicit stopped equations; min slack 0.000e+00
+D. type N: U=0.304351 gain=0.041282 lhs=0.295650 cap=0.295650 | transposed inverse would give U=0.317918 gain=0.025783 lhs=0.326168
+D. type P: U=0.051449 gain=0.040349 lhs=0.016608 cap=0.016609 | transposed inverse would give U=0.103609 gain=0.040349 lhs=0.074351
+D. first-visit weight sum d4*sum w n = 0.025764867
+E. S_kr and T_kj re-derived from the primal two-edge system are below the quoted roundings
+E. root (14b) holds at all 132 sites |t|<=16 and far row, with exact S,T (not rounded); min slack 2.741e-07
+E. enumerated first-repeat counts (N4,N5,N6,N7) by class: {(0, 1): (4, 16, 54, 170), (0, 2): (8, 12, 72, 156), (1, 0): (6, 14, 72, 164), (1, 1): (8, 14, 86, 164), (1, 2): (10, 14, 82, 180), (2, 0): (10, 16, 106, 196), (2, 1): (10, 18, 108, 202), (2, 2): (10, 20, 110, 190), (3, 0): (10, 20, 116, 234), (3, 1): (10, 20, 118, 236), (3, 2): (10, 20, 120, 238)}
+E. guide (float): site (0, 1) primal cost 0.258888 | dual(K^T) 0.258888 | dual(K, wrong) 0.259988 | table z+d 0.258889
+E. guide (float): site (1, 0) primal cost 0.259451 | dual(K^T) 0.259451 | dual(K, wrong) 0.260599 | table z+d 0.259452
+E. guide (float): site (1, 1) primal cost 0.288695 | dual(K^T) 0.288695 | dual(K, wrong) 0.288184 | table z+d 0.288697
+E. guide (float): site (2, 0) primal cost 0.295503 | dual(K^T) 0.295503 | dual(K, wrong) 0.295236 | table z+d 0.295506
+F. q_bulk = 176085443407/176087500000 finite = 1021047/132808441856 margin = 2916853070295519/730809578291200000000 ~ 3.9913e-06
+F. smallest square power passing at 0.52021: 31
+F. 0.52 at 2^24: margin 7.5639e-05
+ALL CHECKS PASSED
+       21.54 real        20.68 user         0.17 sys
+            20889600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3400  page reclaims
+                  84  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  79  voluntary context switches
+               44250  involuntary context switches
+        269739215068  instructions retired
+         70677484562  cycles elapsed
+            15876504  peak memory footprint

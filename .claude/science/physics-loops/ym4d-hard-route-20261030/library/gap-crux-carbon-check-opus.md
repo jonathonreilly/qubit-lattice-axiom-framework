@@ -26,7 +26,7 @@ The analysis was checked by reading. That is one reader, not an independent deri
   (lines 1-263) in full, plus the verdict sections 1, SEED and R(d) of gap-blockcrit-check-astra.md (row 841),
   Lemma S and Lemma W of gap-mixed-opus.md (lines 18-62), section 3 of gap-purity-crux-card.md, the K7 entry of
   ladders/README.md (line 18), CT4 lines 90-96 of gap-cont-ct4-fable.md.
-- Script runs. I copied carbon/ to /private/tmp/claude-501/ck1848/carbon_copy/, because
+- Script runs. I copied carbon/ to <scratch> because
   export_lean_and_hand_tables.py writes SquareBlockStrongEdge.lean next to itself. Runs with python3 -I:
   - verify_part3_strong_edge.py: rc 0, 164 s. It uses all 3841 admissible forests of Q_2x2 (best per event) and
     prints EXACT alpha(Q_2x2; 2/5) = 0.975641942 (PASS), alpha(101/250) = 0.999421587 (PASS),
@@ -38,7 +38,7 @@ The analysis was checked by reading. That is one reader, not an independent deri
   - verify_part1_ct4b.py, verify_part2_bgsd.py, verify_part4_irx_ball.py: rc 0, all print PASSED lines.
   - bgsd_finite_loop_sdp.py: rc 1 under python3 -I (numpy is not importable in isolated mode). Not run.
 - Lean file read (406 lines). See 5d.
-- Own scripts: /private/tmp/claude-501/ck1848/mine/sq_check.py and extra.py (exact Fractions; outputs
+- Own scripts: <scratch> and extra.py (exact Fractions; outputs
   sq_check.out). All checks below PASS unless stated.
 
 ## Step 5 (the strong edge): verdicts

@@ -514,6 +514,63 @@ def verify_corollary_8_3_bn_sharpening() -> Dict[str, object]:
     L_forest_1_200 = mult_hi * mult_hi
     assert 4 * b1 * b1 * L_forest_1_200 < Fraction(1, 1)
 
+    # Part 3: Sharpening Row 1999 (16)-(19) / Check 2000 Item 7 full-strength induced-matching (BN'):
+    # Verify exact pointwise quaternion identities |L_c|^2 = |R_c|^2 = 1 - (c.q)^2 and
+    # 2 L_c . R_c = 4(c.s)^2 - 2(1 - (c.q)^2) on all orthonormal triples (s, q, c) with s.q = 0:
+    for s_b in basis:
+        for u_im in units:
+            q_orth = qmul(s_b, u_im)
+            assert qdot(s_b, q_orth) == 0
+            for c_b in basis:
+                l_vec = [0, 0, 0, 0]
+                r_vec = [0, 0, 0, 0]
+                for j in units:
+                    jq = qmul(j, q_orth)
+                    js = qmul(j, s_b)
+                    nqj = (-qmul(q_orth, j)[0], -qmul(q_orth, j)[1], -qmul(q_orth, j)[2], -qmul(q_orth, j)[3])
+                    nsj = (-qmul(s_b, j)[0], -qmul(s_b, j)[1], -qmul(s_b, j)[2], -qmul(s_b, j)[3])
+                    d_l, d_r = qdot(c_b, jq), qdot(c_b, nqj)
+                    for idx in range(4):
+                        l_vec[idx] += d_l * js[idx]
+                        r_vec[idx] += d_r * nsj[idx]
+                assert qdot(l_vec, l_vec) == 1 - qdot(c_b, q_orth) ** 2
+                assert qdot(r_vec, r_vec) == 1 - qdot(c_b, q_orth) ** 2
+                assert 2 * qdot(l_vec, r_vec) == 4 * (qdot(c_b, s_b) ** 2) - 2 * (1 - qdot(c_b, q_orth) ** 2)
+
+    px, py = Fraction(5, 14), Fraction(9, 14)
+    v0 = 9 * px * px + 5 * py * py
+    assert v0 == Fraction(45, 14)
+    on_e_coeff = (Fraction(3, 1) - 8 * px * py) / Fraction(36, 1)
+    assert on_e_coeff == Fraction(19, 588)
+    tot_vq_coeff = v0 / Fraction(12, 1) + on_e_coeff
+    assert tot_vq_coeff == Fraction(353, 1176)
+
+    # At beta = 51/50 (q1_hi = 171/20):
+    a_adj = v0 / Fraction(12, 1)
+    b_adj_1 = (tot_vq_coeff * q1_hi) / Fraction(9, 1)
+    l_adj_51_50 = Fraction(1, 12) + (a_adj * b_adj_1) / (a_adj + b_adj_1)
+    l_mkd_51_50 = Fraction(1, 12) * (Fraction(1, 1) + (5 * q1_hi) / (Fraction(12, 1) + 2 * q1_hi))
+    assert l_adj_51_50 == Fraction(483913, 2185176)
+    assert l_mkd_51_50 == Fraction(479, 2328)
+    assert max(r_free_51_50, l_mkd_51_50, l_adj_51_50) == l_adj_51_50
+    assert l_adj_51_50 < Fraction(2, 9) < Fraction(5, 21)
+    assert 4 * b1 * b1 * l_adj_51_50 == Fraction(419552571, 455245000) < Fraction(93, 100)
+
+    # Full-strength induced-matching (BN') extended to beta = 211/200 = 1.055:
+    b3 = Fraction(211, 200)
+    rad3 = 16 * b3 * b3 + Fraction(9, 4)  # 50146 / 2500 = 25073 / 1250
+    s3_hi = Fraction(112, 25)
+    assert s3_hi * s3_hi > rad3
+    q3_hi = 3 * (s3_hi - Fraction(3, 2))  # 447 / 50
+    r_free_211_200 = Fraction(1, 12) + (85 * q3_hi) / (3240 + 408 * q3_hi)
+    b_adj_3 = (tot_vq_coeff * q3_hi) / Fraction(9, 1)
+    l_adj_211_200 = Fraction(1, 12) + (a_adj * b_adj_3) / (a_adj + b_adj_3)
+    l_mkd_211_200 = Fraction(1, 12) * (Fraction(1, 1) + (5 * q3_hi) / (Fraction(12, 1) + 2 * q3_hi))
+    assert l_adj_211_200 == Fraction(3764723, 16774296)
+    assert max(r_free_211_200, l_mkd_211_200, l_adj_211_200) == l_adj_211_200
+    eps_match_211_200 = 4 * b3 * b3 * l_adj_211_200
+    assert eps_match_211_200 == Fraction(167609232683, 167742960000) < Fraction(1, 1)
+
     return {
         "trilinear_quaternion_identity_verified_64_triples": True,
         "exact_V_e_q_norm_coeff": "17/72",
@@ -522,6 +579,10 @@ def verify_corollary_8_3_bn_sharpening() -> Dict[str, object]:
         "free_endpoint_bn_prime_extended_to_beta": "28/25",
         "eps_prime_at_28_25": "595049728/599460000",
         "forest_tau_at_51_50_widened_to": "1/200",
+        "induced_matching_L_at_51_50_upper": "483913/2185176",
+        "induced_matching_4b2L_at_51_50": "419552571/455245000",
+        "induced_matching_bn_prime_extended_to_beta": "211/200",
+        "induced_matching_4b2L_at_211_200": "167609232683/167742960000",
     }
 
 

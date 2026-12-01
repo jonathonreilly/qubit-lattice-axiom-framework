@@ -3,7 +3,8 @@
   "lemma_6_1_curvature": {
     "r0_eq_1_48": true,
     "poly_identity_verified_j_1_to_39": true,
-    "r_seq_strictly_decreasing": true
+    "r_seq_strictly_decreasing": true,
+    "u2_B4u_derivative_all_11_coeffs_positive": true
   },
   "q8x8_wide_0p4920": {
     "n_side": 8,
@@ -91,6 +92,8 @@
     "s_factor": "1717986920800000399/1717986920800000000",
     "terminal_N0_u0_log2": 66,
     "eb_cub_passed": true,
-    "pur_io_64pair_passed": true
+    "pur_io_64pair_passed": true,
+    "v_planar_2a_over_u": "517948/258531",
+    "status": "conditional_on_row_1889_check_1910_argued_boundary_split"
   }
 }

@@ -34,6 +34,7 @@ Section 6 of library/gap-crux-carbon3.md (ZERO floating-point operations anywher
            Delta = 2916853070295519 / 730809578291200000000, N'_0 = u'_0 = 2^66).
 """
 
+import ast
 from fractions import Fraction
 import json
 from math import factorial
@@ -84,10 +85,25 @@ def verify_bessel_curv_polynomial_and_secant() -> dict:
             assert lhs == rhs and lhs >= 0
     for j in range(39):
         assert r_seq[j] > r_seq[j + 1] > 0
+
+    # Algebraic monotonicity of s -> s^4 B(c s^2) = (16/c^2) u^2 B(4u) (u = c s^2 / 4 >= 0):
+    # Numerator of d/du [ (sum_{j=0}^5 R_j d_j u^{j+2}) / (sum_{k=0}^5 d_k u^k) ] is
+    # sum_{m=0}^{10} c_m u^{m+1} with c_m = sum_{j+k=m} R_j d_j d_k (j + 2 - k).
+    d_6 = [
+        Fraction(factorial(2 * j + 2), factorial(j) * (factorial(j + 1) ** 2) * factorial(j + 2))
+        for j in range(6)
+    ]
+    deriv_coeffs = [Fraction(0)] * 11
+    for j in range(6):
+        for k in range(6):
+            deriv_coeffs[j + k] += r_seq[j] * d_6[j] * d_6[k] * (j + 2 - k)
+    assert all(c > 0 for c in deriv_coeffs)
+
     return {
         "r0_eq_1_48": r_seq[0] == Fraction(1, 48),
         "poly_identity_verified_j_1_to_39": True,
         "r_seq_strictly_decreasing": True,
+        "u2_B4u_derivative_all_11_coeffs_positive": True,
     }
 
 
@@ -651,7 +667,19 @@ def verify_irx_consumer_exit(
     }
 
 
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+
+
 def main() -> None:
+    assert_zero_floats_in_self()
     curv_res = verify_bessel_curv_polynomial_and_secant()
 
     q8_res = certify_square_alternating_star(
@@ -668,7 +696,12 @@ def main() -> None:
         beta=Fraction(1, 2), n_side=12, v_ub=Fraction(181, 100), delta_margin=Fraction(6, 1000), k_exp=28
     )
 
-    # Height effective-action exit at beta = 52021/100000 = 0.52021 (N = 2^31, Row 1889 / Check 1910):
+    # Height effective-action exit at beta = 52021/100000 = 0.52021 (N = 2^31, conditional on
+    # CITED Row 1889 §7.4.2 / Check 1910, where boundary split (7a) is rated ARGUED in Check 1910 F5):
+    u_52021 = Fraction(258531, 10**6)
+    a_52021 = Fraction(258974, 10**6)
+    v_p_52021 = (2 * a_52021) / u_52021
+    assert Fraction(1, 1) <= v_p_52021 < Fraction(201, 100) <= Fraction(3, 1)
     q_bulk_52021 = Fraction(176085443407, 176087500000)
     fin_err_52021 = Fraction(1021047, 132808441856)
     delta_52021 = 1 - (q_bulk_52021 + fin_err_52021)
@@ -677,6 +710,8 @@ def main() -> None:
     irx_height_52021 = verify_irx_consumer_exit(
         beta=Fraction(52021, 100000), n_side=2**31, v_ub=Fraction(3, 1), delta_margin=Fraction(399, 10**8), k_exp=64
     )
+    irx_height_52021["v_planar_2a_over_u"] = f"{v_p_52021.numerator}/{v_p_52021.denominator}"
+    irx_height_52021["status"] = "conditional_on_row_1889_check_1910_argued_boundary_split"
 
     cert = {
         "section": "6",

@@ -31,13 +31,14 @@ simple, Init-only Lean 4.36.0 file carbon3/CruxCarbon3.lean:
        alphaNumP < alphaDenP, jCapRepairedOK with D = 10000 restored, minCheckOK, posDenOK,
        q17BranchOK on both branches, AND terminal checkIrxBall for (EB-cub) & 64-pair (PUR-io)!).
      - Mirrors every Bool predicate of carbon3/CruxCarbon3.lean bit-for-bit in Python and
-       writes carbon3/CruxCarbon3.lean (pure `import Init`, ~355 lines, max list length 16,
-       max recursion depth <= 25, zero `Int`, zero `match` blocks, zero unguarded `Nat`
+       writes carbon3/CruxCarbon3.lean (pure `import Init`, 580 lines, max list length 16,
+       max recursion depth <= 64, zero `Int`, zero `Bool.beq`, zero `match` blocks, zero unguarded `Nat`
        subtractions, `decide +kernel`, `#print axioms`).
 
 Zero floating-point operations are used anywhere.
 """
 
+import ast
 from fractions import Fraction
 import json
 from pathlib import Path
@@ -215,8 +216,8 @@ def verify_all_64_coboundaries_and_bijection() -> dict:
 # ---------------------------------------------------------------------------
 
 def pow2k_floor_ratio(s_num: int, s_den: int, k: int) -> int:
-    scale = 10**18
-    cap = 10**95
+    scale = 10**30
+    cap = 10**220
     lim = cap * scale
     a = (s_num * scale) // s_den
     for _ in range(k):
@@ -512,13 +513,45 @@ def mirror_sec6_strong() -> bool:
     irx_q12_ok = check_irx_ball(
         1, 2, 1, 9472000, 20001, 20000, 1000, 3, 57036, 25, 1, 156, 15, 28
     )
+    n_ht = 2**31
+    b_ht = 6 * n_ht * n_ht + 2 * n_ht
+    h_ht = n_ht + 3
+    n_min_ht = n_ht * (n_ht + 1)
+    n_plus_ht = 2 * n_ht * n_ht
+    d_ht = 12 * n_min_ht + 4 * n_plus_ht
+    u_ht, a_ht = 258531, 258974
+    ht_prem_ok = (
+        (u_ht <= 2 * a_ht <= 3 * u_ht)
+        and (
+            (176085443407 * 132808441856 + 1021047 * 176087500000) * (10**8)
+            + 399 * 176087500000 * 132808441856
+            < (10**8) * 176087500000 * 132808441856
+        )
+    )
+    irx_ht_ok = check_irx_ball(
+        52021,
+        100000,
+        399,
+        64 * (10**8) * b_ht,
+        8 * h_ht * (10**8) + 399,
+        8 * h_ht * (10**8),
+        2 * (10**8),
+        399,
+        d_ht,
+        1,
+        1,
+        n_min_ht,
+        h_ht,
+        64,
+    )
     q_margins_ok = (398590533 * 1000 < 997 * 400000000) and (3575162633 * 500 < 497 * 3600000000)
-    return irx_q8_ok and irx_q12_ok and q_margins_ok
+    return irx_q8_ok and irx_q12_ok and ht_prem_ok and irx_ht_ok and q_margins_ok
 
 
 def mirror_sec7_rg_entry() -> bool:
     shell_pow_ok = 5 * (501**4) < 6 * (500**4)
     q_surv_ok = (242094171069 * 100 < 61 * 399746591800) and (352360559 * 4 < 3 * 500212165)
+    rho_ok = 19371477399649480012923 * 1000 < 991 * 19550000000000000000000
     order_ok = (
         (21 * 9 < 2 * 100)
         and (2 * 4 < 1 * 9)
@@ -526,7 +559,7 @@ def mirror_sec7_rg_entry() -> bool:
         and (69 * 27 < 8 * 250)
         and (8 * 10 < 3 * 27)
     )
-    return shell_pow_ok and q_surv_ok and order_ok
+    return shell_pow_ok and q_surv_ok and rho_ok and order_ok
 
 
 def chi_nat(x: int, mu: int) -> int:
@@ -553,6 +586,18 @@ def flip_bit_site(x: int, mu: int) -> int:
     return b0 + 2 * b1 + 4 * b2 + 8 * b3
 
 
+def q_basis_mul(a: int, b: int) -> tuple[int, bool]:
+    if a == 0:
+        return (b, False)
+    if b == 0:
+        return (a, False)
+    if a == b:
+        return (0, True)
+    idx = 6 - a - b
+    is_neg = (a == 2 and b == 1) or (a == 3 and b == 2) or (a == 1 and b == 3)
+    return (idx, is_neg)
+
+
 def mirror_sec8_chromatic() -> bool:
     for c in range(4):
         if sum(1 for x in range(16) for mu in range(4) if chi_nat(x, mu) == c) != 16:
@@ -571,8 +616,65 @@ def mirror_sec8_chromatic() -> bool:
                     )
                     if mask != 15:
                         return False
-    # Elementary Theorem 8.2 constants: 1957/720 > 271/100, 271^5 > 128 * 100^5, 6^3 < 15^2:
-    return (1957 * 100 > 271 * 720) and ((271**5) > 128 * (100**5)) and (216 < 225)
+    # Corollary 8.3(1): trilinear quaternion identity on all 4^3 = 64 basis triples:
+    for w in range(4):
+        for q in range(4):
+            for c in range(4):
+                for comp in range(4):
+                    pos, neg = 0, 0
+                    for j in (1, 2, 3):
+                        jq_i, jq_n = q_basis_mul(j, q)
+                        jw_i, jw_n = q_basis_mul(j, w)
+                        if jq_i == c and jw_i == comp:
+                            if jq_n == jw_n:
+                                pos += 1
+                            else:
+                                neg += 1
+                        qj_i, qj_n = q_basis_mul(q, j)
+                        wj_i, wj_n = q_basis_mul(w, j)
+                        # (-q j) and (-w j) flip both signs, whose product cancels:
+                        if qj_i == c and wj_i == comp:
+                            if qj_n == wj_n:
+                                pos += 1
+                            else:
+                                neg += 1
+                    rhs_pos = (2 if (w == q and c == comp) else 0)
+                    rhs_neg = (2 if (c == w and q == comp) else 0)
+                    if pos + rhs_neg != neg + rhs_pos:
+                        return False
+    # Corollary 8.3(2) & Theorem 8.2 constants:
+    exp_ok = (1957 * 100 > 271 * 720) and ((271**5) > 128 * (100**5)) and (216 < 225)
+    d51 = 20 * 3240 + 408 * 171
+    bn_51_50_ok = (
+        (5 * 3 + 1 * 2 == 17)
+        and (47241 * 400 < 87 * 87 * 2500)
+        and ((d51 + 12 * 85 * 171) * 14952 == 12 * d51 * 2861)
+        and (2861 * 256 < 49 * 14952)
+        and (49 * 125 < 24 * 256)
+        and (4 * 51 * 51 * 2861 * 5 < 4 * 50 * 50 * 14952)
+    )
+    d28 = 100 * 3240 + 408 * 969
+    bn_28_25_ok = (
+        (55801 * 10000 < 473 * 473 * 2500)
+        and ((d28 + 12 * 85 * 969) * 239784 == 12 * d28 * 47437)
+        and (4 * 28 * 28 * 47437 * 4 == 595049728)
+        and (25 * 25 * 239784 * 4 == 599460000)
+        and (595049728 < 599460000)
+    )
+    bn_forest_ok = (96 * 25 < 49 * 49) and (199 * (7 * 10 * 99 * 99 + 49 * 16 * 100) * 51 < 25 * 198 * 160 * 99 * 99)
+    dm1 = 20 * 2835 + 353 * 171
+    dm3 = 50 * 2835 + 353 * 447
+    bn_match_ok = (
+        (15 * 21 + 19 * 2 == 353)
+        and ((56 * dm1 + 12 * 15 * 353 * 171) * 2185176 == 12 * 56 * dm1 * 483913)
+        and (479 * 2185176 < 483913 * 2328)
+        and (483913 * 9 < 2 * 2185176)
+        and (50146 < 112 * 112 * 4)
+        and ((56 * dm3 + 12 * 15 * 353 * 447) * 16774296 == 12 * 56 * dm3 * 3764723)
+        and (1243 * 16774296 < 3764723 * 5976)
+        and (4 * 211 * 211 * 3764723 < 200 * 200 * 16774296)
+    )
+    return exp_ok and bn_51_50_ok and bn_28_25_ok and bn_forest_ok and bn_match_ok
 
 
 LEAN_SOURCE = """import Init
@@ -586,7 +688,7 @@ Design rules (matching `agy-exercise/CruxExerciseAgy.lean`, FINISH row 1978 rece
   - `import Init` only (zero external dependencies),
   - 100% pure `Nat`/`Bool` arithmetic (`Nat.ble`, `Nat.beq`, `decide +kernel`; zero `Int`,
     zero compiler-evaluated tactics, zero proof placeholders, zero unguarded `Nat` subtractions),
-  - max list length = 16, max recursion depth <= 25, zero `match` indentation blocks,
+  - max list length = 16, max recursion depth <= 64, zero `match` indentation blocks,
   - verified at the end via `#print axioms`.
   - NOTE: Not called Lean-checked until an external Lean 4.36.0 receipt confirms compilation.
 -/
@@ -595,8 +697,9 @@ set_option autoImplicit false
 
 namespace CruxCarbon3
 
-set_option maxRecDepth 4096
+set_option maxRecDepth 8192
 set_option maxHeartbeats 0
+set_option exponentiation.threshold 1024
 
 def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
 
@@ -610,8 +713,8 @@ def rangeList : Nat → List Nat
   | 0 => []
   | n + 1 => rangeList n ++ [n]
 
-def sqScale18 : Nat := 1000000000000000000
-def sqCap95 : Nat := 10 ^ 95
+def sqScale30 : Nat := 10 ^ 30
+def sqCap220 : Nat := 10 ^ 220
 
 def powStepFloor (scale cap a : Nat) : Nat :=
   let sq := (a * a) / scale
@@ -620,9 +723,9 @@ def powStepFloor (scale cap a : Nat) : Nat :=
 
 def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
   let rec loop : Nat → Nat → Nat
-    | 0, a => a / sqScale18
-    | m + 1, a => loop m (powStepFloor sqScale18 sqCap95 a)
-  loop k ((sNum * sqScale18) / sDen)
+    | 0, a => a / sqScale30
+    | m + 1, a => loop m (powStepFloor sqScale30 sqCap220 a)
+  loop k ((sNum * sqScale30) / sDen)
 
 -- ============================================================================
 -- Field 1 (Section 1, Theorem 1.1): Pure-Nat Polynomial Identities for 4 G_3
@@ -955,7 +1058,7 @@ def sec5CenterOrbitRgAndStripRepairCertOK : Bool :=
 
 -- ============================================================================
 -- Field 6 (Section 6, Lemma 6.1 & Theorem 6.2):
--- Bessel Curvature Polynomial Identity & Q_{8x8} (0.4920) / Q_{12x12} (0.5000) IR-X Exits
+-- Bessel Curvature Polynomial Identity & Q_{8x8} (0.4920) / Q_{12x12} (0.5000) / Height (0.52021) IR-X Exits
 -- ============================================================================
 
 def checkLemma61CurvPolyAt (k : Nat) : Bool :=
@@ -976,10 +1079,33 @@ def irxSpecQ12x12At05000 : IrxBallSpec := {
   dNum := 57036, dDen := 25, g := 1, nMinus := 156, h := 15, kExp := 28
 }
 
+def irxSpecHeight052021 : IrxBallSpec :=
+  let nHt := 2 ^ 31
+  let bHt := 6 * nHt * nHt + 2 * nHt
+  let hHt := nHt + 3
+  let nMinHt := nHt * (nHt + 1)
+  let nPlusHt := 2 * nHt * nHt
+  let e8 := 100000000
+  {
+    betaNum := 52021, betaDen := 100000, rNum := 399, rDen := 64 * e8 * bHt,
+    sNum := 8 * hHt * e8 + 399, sDen := 8 * hHt * e8,
+    oneMinusQDen := 2 * e8, oneMinusQNum := 399,
+    dNum := 12 * nMinHt + 4 * nPlusHt, dDen := 1,
+    g := 1, nMinus := nMinHt, h := hHt, kExp := 64
+  }
+
 def sec6StrongAlternatingStarCertOK : Bool :=
   let polyOK := (rangeList 8).all checkLemma61CurvPolyAt
   let qMarginsOK := natLt (398590533 * 1000) (997 * 400000000) && natLt (3575162633 * 500) (497 * 3600000000)
-  polyOK && qMarginsOK && checkIrxBall irxSpecQ8x8At04920 && checkIrxBall irxSpecQ12x12At05000
+  let uHt := 258531
+  let aHt := 258974
+  let e8 := 100000000
+  let htPremOK :=
+    Nat.ble uHt (2 * aHt) && Nat.ble (2 * aHt) (3 * uHt) &&
+    natLt ((176085443407 * 132808441856 + 1021047 * 176087500000) * e8 + 399 * 176087500000 * 132808441856)
+          (e8 * 176087500000 * 132808441856)
+  polyOK && qMarginsOK && htPremOK &&
+  checkIrxBall irxSpecQ8x8At04920 && checkIrxBall irxSpecQ12x12At05000 && checkIrxBall irxSpecHeight052021
 
 -- ============================================================================
 -- Field 7 (Section 7, Theorem 7.1): Shell Budget & L_c=2 RG Entry Ordering to 3/10
@@ -988,14 +1114,15 @@ def sec6StrongAlternatingStarCertOK : Bool :=
 def sec7RgEntry0300CertOK : Bool :=
   let shellPowOK := natLt (5 * (501 ^ 4)) (6 * (500 ^ 4))
   let qSurvOK := natLt (242094171069 * 100) (61 * 399746591800) && natLt (352360559 * 4) (3 * 500212165)
+  let rhoOK := natLt (19371477399649480012923 * 1000) (991 * 19550000000000000000000)
   let orderOK :=
     natLt (21 * 9) (2 * 100) && natLt (2 * 4) (1 * 9) &&
     natLt (1 * 250) (69 * 4) && natLt (69 * 27) (8 * 250) && natLt (8 * 10) (3 * 27)
-  shellPowOK && qSurvOK && orderOK
+  shellPowOK && qSurvOK && rhoOK && orderOK
 
 -- ============================================================================
--- Field 8 (Section 8, Theorems 8.1 & 8.2):
--- Klein-K_4 4-Chromatic Plaquette-Rainbow Partition on (Z/2Z)^4 & Two-Wilson Constants
+-- Field 8 (Section 8, Theorems 8.1 & 8.2 & Corollary 8.3):
+-- Klein-K_4 4-Chromatic Plaquette-Rainbow Partition on (Z/2Z)^4, Two-Wilson Constants & (BN') Sharpening
 -- ============================================================================
 
 def chiColorZ24 (x mu : Nat) : Nat :=
@@ -1030,6 +1157,35 @@ def checkPlaquetteRainbowZ24 (x mu nu : Nat) : Bool :=
     Nat.beq mask 15
   else true
 
+def qBasisIdx (a b : Nat) : Nat :=
+  if Nat.beq a 0 then b
+  else if Nat.beq b 0 then a
+  else if Nat.beq a b then 0
+  else 6 - a - b
+
+def qBasisNeg (a b : Nat) : Bool :=
+  if Nat.beq a 0 || Nat.beq b 0 then false
+  else if Nat.beq a b then true
+  else (Nat.beq a 2 && Nat.beq b 1) || (Nat.beq a 3 && Nat.beq b 2) || (Nat.beq a 1 && Nat.beq b 3)
+
+def boolEq (a b : Bool) : Bool := (a && b) || (!a && !b)
+
+def cor83UnitTermPM (w q c comp j : Nat) : Nat × Nat :=
+  let lHit := Nat.beq (qBasisIdx j q) c && Nat.beq (qBasisIdx j w) comp
+  let lSame := boolEq (qBasisNeg j q) (qBasisNeg j w)
+  let rHit := Nat.beq (qBasisIdx q j) c && Nat.beq (qBasisIdx w j) comp
+  let rSame := boolEq (qBasisNeg q j) (qBasisNeg w j)
+  let lp := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
+  let rp := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
+  addPM lp rp
+
+def checkCor83QuatAt (w q c comp : Nat) : Bool :=
+  let t12 := addPM (cor83UnitTermPM w q c comp 1) (cor83UnitTermPM w q c comp 2)
+  let tot := addPM t12 (cor83UnitTermPM w q c comp 3)
+  let rhsPos := if Nat.beq w q && Nat.beq c comp then 2 else 0
+  let rhsNeg := if Nat.beq c w && Nat.beq q comp then 2 else 0
+  Nat.beq (tot.1 + rhsNeg) (tot.2 + rhsPos)
+
 def sec8ChromaticRainbowCertOK : Bool :=
   let sites16 := rangeList 16
   let dirs4 := rangeList 4
@@ -1038,8 +1194,41 @@ def sec8ChromaticRainbowCertOK : Bool :=
     sites16.all (fun x =>
       dirs4.all (fun mu =>
         dirs4.all (fun nu => checkPlaquetteRainbowZ24 x mu nu)))
+  let quatIdOK :=
+    dirs4.all (fun w =>
+      dirs4.all (fun q =>
+        dirs4.all (fun c =>
+          dirs4.all (fun comp => checkCor83QuatAt w q c comp))))
   let expConstsOK := natLt (271 * 720) (1957 * 100) && natLt (128 * (100 ^ 5)) (271 ^ 5) && natLt 216 225
-  countsOK && rainbowOK && expConstsOK
+  let d51 := 20 * 3240 + 408 * 171
+  let bn5150OK :=
+    Nat.beq (5 * 3 + 1 * 2) 17 &&
+    natLt (47241 * 400) (87 * 87 * 2500) &&
+    Nat.beq ((d51 + 12 * 85 * 171) * 14952) (12 * d51 * 2861) &&
+    natLt (2861 * 256) (49 * 14952) && natLt (49 * 125) (24 * 256) &&
+    natLt (4 * 51 * 51 * 2861 * 5) (4 * 50 * 50 * 14952)
+  let d28 := 100 * 3240 + 408 * 969
+  let bn2825OK :=
+    natLt (55801 * 10000) (473 * 473 * 2500) &&
+    Nat.beq ((d28 + 12 * 85 * 969) * 239784) (12 * d28 * 47437) &&
+    Nat.beq (4 * 28 * 28 * 47437 * 4) 595049728 &&
+    Nat.beq (25 * 25 * 239784 * 4) 599460000 &&
+    natLt 595049728 599460000
+  let bnForestOK :=
+    natLt (96 * 25) (49 * 49) &&
+    natLt (199 * (7 * 10 * 99 * 99 + 49 * 16 * 100) * 51) (25 * 198 * 160 * 99 * 99)
+  let dm1 := 20 * 2835 + 353 * 171
+  let dm3 := 50 * 2835 + 353 * 447
+  let bnMatchOK :=
+    natEq (15 * 21 + 19 * 2) 353 &&
+    natEq ((56 * dm1 + 12 * 15 * 353 * 171) * 2185176) (12 * 56 * dm1 * 483913) &&
+    natLt (479 * 2185176) (483913 * 2328) &&
+    natLt (483913 * 9) (2 * 2185176) &&
+    natLt 50146 (112 * 112 * 4) &&
+    natEq ((56 * dm3 + 12 * 15 * 353 * 447) * 16774296) (12 * 56 * dm3 * 3764723) &&
+    natLt (1243 * 16774296) (3764723 * 5976) &&
+    natLt (4 * 211 * 211 * 3764723) (200 * 200 * 16774296)
+  countsOK && rainbowOK && quatIdOK && expConstsOK && bn5150OK && bn2825OK && bnForestOK && bnMatchOK
 
 -- ============================================================================
 -- Master Certificate
@@ -1071,7 +1260,19 @@ end CruxCarbon3
 """
 
 
+def assert_zero_floats_in_self() -> None:
+    src = Path(__file__).read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    forbidden = "fl" + "oat"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == forbidden:
+            raise AssertionError(f"Floating literal {node.value} found at line {node.lineno}")
+        if isinstance(node, ast.Name) and node.id == forbidden:
+            raise AssertionError(f"Identifier {forbidden} found at line {node.lineno}")
+
+
 def main() -> None:
+    assert_zero_floats_in_self()
     rg_res = verify_all_64_coboundaries_and_bijection()
 
     assert mirror_sec1_watson()
@@ -1088,8 +1289,8 @@ def main() -> None:
     lean_path = here / "CruxCarbon3.lean"
     lean_path.write_text(LEAN_SOURCE, encoding="utf-8")
     n_lines = len(LEAN_SOURCE.splitlines())
-    assert n_lines <= 510, f"Lean file too long: {n_lines}"
-    for bad_tok in ("sorry", "native" + "_decide", " match ", "\nmatch ", " : Int"):
+    assert n_lines <= 580, f"Lean file too long: {n_lines}"
+    for bad_tok in ("sorry", "native" + "_decide", " match ", "\nmatch ", " : Int", "Bool.beq"):
         assert bad_tok not in LEAN_SOURCE, f"Forbidden token {bad_tok!r} in Lean source"
 
     cert = {

@@ -74,6 +74,10 @@
     "eps_prime_zero_field_at_51_50_lt_4_5": true,
     "free_endpoint_bn_prime_extended_to_beta": "28/25",
     "eps_prime_at_28_25": "595049728/599460000",
-    "forest_tau_at_51_50_widened_to": "1/200"
+    "forest_tau_at_51_50_widened_to": "1/200",
+    "induced_matching_L_at_51_50_upper": "483913/2185176",
+    "induced_matching_4b2L_at_51_50": "419552571/455245000",
+    "induced_matching_bn_prime_extended_to_beta": "211/200",
+    "induced_matching_4b2L_at_211_200": "167609232683/167742960000"
   }
 }

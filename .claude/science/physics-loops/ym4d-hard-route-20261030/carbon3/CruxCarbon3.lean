@@ -9,7 +9,7 @@ Design rules (matching `agy-exercise/CruxExerciseAgy.lean`, FINISH row 1978 rece
   - `import Init` only (zero external dependencies),
   - 100% pure `Nat`/`Bool` arithmetic (`Nat.ble`, `Nat.beq`, `decide +kernel`; zero `Int`,
     zero compiler-evaluated tactics, zero proof placeholders, zero unguarded `Nat` subtractions),
-  - max list length = 16, max recursion depth <= 25, zero `match` indentation blocks,
+  - max list length = 16, max recursion depth <= 64, zero `match` indentation blocks,
   - verified at the end via `#print axioms`.
   - NOTE: Not called Lean-checked until an external Lean 4.36.0 receipt confirms compilation.
 -/
@@ -18,8 +18,9 @@ set_option autoImplicit false
 
 namespace CruxCarbon3
 
-set_option maxRecDepth 4096
+set_option maxRecDepth 8192
 set_option maxHeartbeats 0
+set_option exponentiation.threshold 1024
 
 def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
 
@@ -33,8 +34,8 @@ def rangeList : Nat → List Nat
   | 0 => []
   | n + 1 => rangeList n ++ [n]
 
-def sqScale18 : Nat := 1000000000000000000
-def sqCap95 : Nat := 10 ^ 95
+def sqScale30 : Nat := 10 ^ 30
+def sqCap220 : Nat := 10 ^ 220
 
 def powStepFloor (scale cap a : Nat) : Nat :=
   let sq := (a * a) / scale
@@ -43,9 +44,9 @@ def powStepFloor (scale cap a : Nat) : Nat :=
 
 def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
   let rec loop : Nat → Nat → Nat
-    | 0, a => a / sqScale18
-    | m + 1, a => loop m (powStepFloor sqScale18 sqCap95 a)
-  loop k ((sNum * sqScale18) / sDen)
+    | 0, a => a / sqScale30
+    | m + 1, a => loop m (powStepFloor sqScale30 sqCap220 a)
+  loop k ((sNum * sqScale30) / sDen)
 
 -- ============================================================================
 -- Field 1 (Section 1, Theorem 1.1): Pure-Nat Polynomial Identities for 4 G_3
@@ -378,7 +379,7 @@ def sec5CenterOrbitRgAndStripRepairCertOK : Bool :=
 
 -- ============================================================================
 -- Field 6 (Section 6, Lemma 6.1 & Theorem 6.2):
--- Bessel Curvature Polynomial Identity & Q_{8x8} (0.4920) / Q_{12x12} (0.5000) IR-X Exits
+-- Bessel Curvature Polynomial Identity & Q_{8x8} (0.4920) / Q_{12x12} (0.5000) / Height (0.52021) IR-X Exits
 -- ============================================================================
 
 def checkLemma61CurvPolyAt (k : Nat) : Bool :=
@@ -399,10 +400,33 @@ def irxSpecQ12x12At05000 : IrxBallSpec := {
   dNum := 57036, dDen := 25, g := 1, nMinus := 156, h := 15, kExp := 28
 }
 
+def irxSpecHeight052021 : IrxBallSpec :=
+  let nHt := 2 ^ 31
+  let bHt := 6 * nHt * nHt + 2 * nHt
+  let hHt := nHt + 3
+  let nMinHt := nHt * (nHt + 1)
+  let nPlusHt := 2 * nHt * nHt
+  let e8 := 100000000
+  {
+    betaNum := 52021, betaDen := 100000, rNum := 399, rDen := 64 * e8 * bHt,
+    sNum := 8 * hHt * e8 + 399, sDen := 8 * hHt * e8,
+    oneMinusQDen := 2 * e8, oneMinusQNum := 399,
+    dNum := 12 * nMinHt + 4 * nPlusHt, dDen := 1,
+    g := 1, nMinus := nMinHt, h := hHt, kExp := 64
+  }
+
 def sec6StrongAlternatingStarCertOK : Bool :=
   let polyOK := (rangeList 8).all checkLemma61CurvPolyAt
   let qMarginsOK := natLt (398590533 * 1000) (997 * 400000000) && natLt (3575162633 * 500) (497 * 3600000000)
-  polyOK && qMarginsOK && checkIrxBall irxSpecQ8x8At04920 && checkIrxBall irxSpecQ12x12At05000
+  let uHt := 258531
+  let aHt := 258974
+  let e8 := 100000000
+  let htPremOK :=
+    Nat.ble uHt (2 * aHt) && Nat.ble (2 * aHt) (3 * uHt) &&
+    natLt ((176085443407 * 132808441856 + 1021047 * 176087500000) * e8 + 399 * 176087500000 * 132808441856)
+          (e8 * 176087500000 * 132808441856)
+  polyOK && qMarginsOK && htPremOK &&
+  checkIrxBall irxSpecQ8x8At04920 && checkIrxBall irxSpecQ12x12At05000 && checkIrxBall irxSpecHeight052021
 
 -- ============================================================================
 -- Field 7 (Section 7, Theorem 7.1): Shell Budget & L_c=2 RG Entry Ordering to 3/10
@@ -411,14 +435,15 @@ def sec6StrongAlternatingStarCertOK : Bool :=
 def sec7RgEntry0300CertOK : Bool :=
   let shellPowOK := natLt (5 * (501 ^ 4)) (6 * (500 ^ 4))
   let qSurvOK := natLt (242094171069 * 100) (61 * 399746591800) && natLt (352360559 * 4) (3 * 500212165)
+  let rhoOK := natLt (19371477399649480012923 * 1000) (991 * 19550000000000000000000)
   let orderOK :=
     natLt (21 * 9) (2 * 100) && natLt (2 * 4) (1 * 9) &&
     natLt (1 * 250) (69 * 4) && natLt (69 * 27) (8 * 250) && natLt (8 * 10) (3 * 27)
-  shellPowOK && qSurvOK && orderOK
+  shellPowOK && qSurvOK && rhoOK && orderOK
 
 -- ============================================================================
--- Field 8 (Section 8, Theorems 8.1 & 8.2):
--- Klein-K_4 4-Chromatic Plaquette-Rainbow Partition on (Z/2Z)^4 & Two-Wilson Constants
+-- Field 8 (Section 8, Theorems 8.1 & 8.2 & Corollary 8.3):
+-- Klein-K_4 4-Chromatic Plaquette-Rainbow Partition on (Z/2Z)^4, Two-Wilson Constants & (BN') Sharpening
 -- ============================================================================
 
 def chiColorZ24 (x mu : Nat) : Nat :=
@@ -453,6 +478,35 @@ def checkPlaquetteRainbowZ24 (x mu nu : Nat) : Bool :=
     Nat.beq mask 15
   else true
 
+def qBasisIdx (a b : Nat) : Nat :=
+  if Nat.beq a 0 then b
+  else if Nat.beq b 0 then a
+  else if Nat.beq a b then 0
+  else 6 - a - b
+
+def qBasisNeg (a b : Nat) : Bool :=
+  if Nat.beq a 0 || Nat.beq b 0 then false
+  else if Nat.beq a b then true
+  else (Nat.beq a 2 && Nat.beq b 1) || (Nat.beq a 3 && Nat.beq b 2) || (Nat.beq a 1 && Nat.beq b 3)
+
+def boolEq (a b : Bool) : Bool := (a && b) || (!a && !b)
+
+def cor83UnitTermPM (w q c comp j : Nat) : Nat × Nat :=
+  let lHit := Nat.beq (qBasisIdx j q) c && Nat.beq (qBasisIdx j w) comp
+  let lSame := boolEq (qBasisNeg j q) (qBasisNeg j w)
+  let rHit := Nat.beq (qBasisIdx q j) c && Nat.beq (qBasisIdx w j) comp
+  let rSame := boolEq (qBasisNeg q j) (qBasisNeg w j)
+  let lp := if lHit then (if lSame then (1, 0) else (0, 1)) else (0, 0)
+  let rp := if rHit then (if rSame then (1, 0) else (0, 1)) else (0, 0)
+  addPM lp rp
+
+def checkCor83QuatAt (w q c comp : Nat) : Bool :=
+  let t12 := addPM (cor83UnitTermPM w q c comp 1) (cor83UnitTermPM w q c comp 2)
+  let tot := addPM t12 (cor83UnitTermPM w q c comp 3)
+  let rhsPos := if Nat.beq w q && Nat.beq c comp then 2 else 0
+  let rhsNeg := if Nat.beq c w && Nat.beq q comp then 2 else 0
+  Nat.beq (tot.1 + rhsNeg) (tot.2 + rhsPos)
+
 def sec8ChromaticRainbowCertOK : Bool :=
   let sites16 := rangeList 16
   let dirs4 := rangeList 4
@@ -461,8 +515,41 @@ def sec8ChromaticRainbowCertOK : Bool :=
     sites16.all (fun x =>
       dirs4.all (fun mu =>
         dirs4.all (fun nu => checkPlaquetteRainbowZ24 x mu nu)))
+  let quatIdOK :=
+    dirs4.all (fun w =>
+      dirs4.all (fun q =>
+        dirs4.all (fun c =>
+          dirs4.all (fun comp => checkCor83QuatAt w q c comp))))
   let expConstsOK := natLt (271 * 720) (1957 * 100) && natLt (128 * (100 ^ 5)) (271 ^ 5) && natLt 216 225
-  countsOK && rainbowOK && expConstsOK
+  let d51 := 20 * 3240 + 408 * 171
+  let bn5150OK :=
+    Nat.beq (5 * 3 + 1 * 2) 17 &&
+    natLt (47241 * 400) (87 * 87 * 2500) &&
+    Nat.beq ((d51 + 12 * 85 * 171) * 14952) (12 * d51 * 2861) &&
+    natLt (2861 * 256) (49 * 14952) && natLt (49 * 125) (24 * 256) &&
+    natLt (4 * 51 * 51 * 2861 * 5) (4 * 50 * 50 * 14952)
+  let d28 := 100 * 3240 + 408 * 969
+  let bn2825OK :=
+    natLt (55801 * 10000) (473 * 473 * 2500) &&
+    Nat.beq ((d28 + 12 * 85 * 969) * 239784) (12 * d28 * 47437) &&
+    Nat.beq (4 * 28 * 28 * 47437 * 4) 595049728 &&
+    Nat.beq (25 * 25 * 239784 * 4) 599460000 &&
+    natLt 595049728 599460000
+  let bnForestOK :=
+    natLt (96 * 25) (49 * 49) &&
+    natLt (199 * (7 * 10 * 99 * 99 + 49 * 16 * 100) * 51) (25 * 198 * 160 * 99 * 99)
+  let dm1 := 20 * 2835 + 353 * 171
+  let dm3 := 50 * 2835 + 353 * 447
+  let bnMatchOK :=
+    natEq (15 * 21 + 19 * 2) 353 &&
+    natEq ((56 * dm1 + 12 * 15 * 353 * 171) * 2185176) (12 * 56 * dm1 * 483913) &&
+    natLt (479 * 2185176) (483913 * 2328) &&
+    natLt (483913 * 9) (2 * 2185176) &&
+    natLt 50146 (112 * 112 * 4) &&
+    natEq ((56 * dm3 + 12 * 15 * 353 * 447) * 16774296) (12 * 56 * dm3 * 3764723) &&
+    natLt (1243 * 16774296) (3764723 * 5976) &&
+    natLt (4 * 211 * 211 * 3764723) (200 * 200 * 16774296)
+  countsOK && rainbowOK && quatIdOK && expConstsOK && bn5150OK && bn2825OK && bnForestOK && bnMatchOK
 
 -- ============================================================================
 -- Master Certificate

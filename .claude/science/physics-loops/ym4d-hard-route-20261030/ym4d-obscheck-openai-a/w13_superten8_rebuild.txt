@@ -1,0 +1,51 @@
+Tue Dec  1 13:11:04 UTC 2026
+assembled both tilted systems 8 27555
+ordinary ten SD 200 5505
+ordinary ten SD 400 7431
+ordinary ten SD 600 9385
+ordinary ten SD 800 11286
+ordinary ten SD 1000 13178
+ordinary ten SD 1200 15116
+ordinary ten SD 1400 17026
+ordinary ten SD 1600 18953
+ordinary ten SD 1800 20858
+ordinary ten SD 2000 22769
+ordinary ten SD 2200 24709
+ordinary ten SD 2400 26625
+ordinary ten SD 2600 28406
+ordinary ten SD 2800 30057
+ordinary ten SD 3000 31616
+complete ten seeds 3026 28114
+built cyclic equations and trace identities 20499
+EXACT equations 50740 PSD 262 / 262 pivots 2752 zero 1 smallest pivot 0.0 max box 0.99985000004 bad []
+EXACT equations 757 PSD 17 / 17 pivots 150 zero 0 smallest pivot 0.0035054718240585506 max box 0.851881649986657 bad []
+EXACT equations 1341 PSD 31 / 31 pivots 281 zero 0 smallest pivot 0.0035054718240570917 max box 0.8518816499866575 bad []
+EXACT equations 1475 PSD 206 / 206 pivots 2247 zero 1 smallest pivot 0.0 max box 0.77181585926 bad []
+TEN RATIONAL beta 8 r 1/100 base blocks 206 complete extra 132 integer-Gram + diagonal dominance 132 LDL 0 sha d7d803e6ed5d1106d615141a8d826c1f0f186546fe80206fa62eefe51c84db8b rss 124.3
+ALL RATIONAL 8 1/100 vars 328493 equations 50740 psd 394 sha 325972547cc4c5b7a531b29345d9e637c337b5ff854d50b85bcc1463808fba96
+EXACT equations 50740 PSD 262 / 262 pivots 2752 zero 1 smallest pivot 0.0 max box 0.9999000002288182 bad []
+EXACT equations 757 PSD 17 / 17 pivots 150 zero 0 smallest pivot 0.024178299298508683 max box 0.9148104141707718 bad []
+EXACT equations 1341 PSD 31 / 31 pivots 281 zero 0 smallest pivot 0.024178299298299788 max box 0.9148104141707746 bad []
+EXACT equations 1475 PSD 206 / 206 pivots 2247 zero 1 smallest pivot 0.0 max box 0.9928116325457272 bad []
+TEN RATIONAL beta 8 r 107/200 base blocks 206 complete extra 132 integer-Gram + diagonal dominance 132 LDL 0 sha 1006621b83884da87f762f0d5d6d6460133d75e8a173bccdbba4bf9bba694afe rss 130.7
+ALL RATIONAL 8 107/200 vars 328493 equations 50740 psd 394 sha 31b39d9c65fdaf8c45f1726614cef082e33ba130fd381f4080d77c3319e1c921
+      423.87 real       415.19 user         4.13 sys
+           780337152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1106228  page reclaims
+                 941  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                9179  signals received
+                6977  voluntary context switches
+              152926  involuntary context switches
+       5747708175466  instructions retired
+       1436852119622  cycles elapsed
+           889635872  peak memory footprint
+exit 0
+Tue Dec  1 13:18:08 UTC 2026

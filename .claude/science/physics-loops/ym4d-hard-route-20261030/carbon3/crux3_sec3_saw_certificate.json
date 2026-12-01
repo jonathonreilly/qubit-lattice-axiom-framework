@@ -28,6 +28,7 @@
     "mu3_lower_bound": "106/25",
     "inv_mu3_upper_bound": "25/106",
     "unfolding_pairs_verified_SAW": 37,
+    "general_endpoint_slab_unfolding_verified": true,
     "r_099_lower": "19800/83267",
     "r_1_lower": "6/25",
     "r_1011_1000_lower": "2022000/8340707"

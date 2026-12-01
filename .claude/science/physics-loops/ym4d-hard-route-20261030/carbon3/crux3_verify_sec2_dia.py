@@ -70,10 +70,14 @@ def is_pd_bareiss(mat_int: list[list[int]]) -> tuple[bool, int]:
             aik = row_i[k]
             if aik == 0:
                 for j in range(k + 1, n):
-                    row_i[j] = (piv * row_i[j]) // prev
+                    q_div, rem = divmod(piv * row_i[j], prev)
+                    assert rem == 0
+                    row_i[j] = q_div
             else:
                 for j in range(k + 1, n):
-                    row_i[j] = (piv * row_i[j] - aik * row_k[j]) // prev
+                    q_div, rem = divmod(piv * row_i[j] - aik * row_k[j], prev)
+                    assert rem == 0
+                    row_i[j] = q_div
         prev = piv
     return True, -1
 
@@ -323,6 +327,7 @@ def verify_part_2a() -> dict:
     s_max_small = Fraction(1, 4)
     c_tail_small = g23_series_tail_bound(Fraction(1, 2), m_small) / (s_max_small ** (m_small + 1))
     zr_max = sum(zr[d] * (s_max_small**d) for d in range(m_small + 1)) + c_tail_small * (s_max_small ** (m_small + 1))
+    zf_max = sum(zf[d] * (s_max_small**d) for d in range(m_small + 1)) + c_tail_small * (s_max_small ** (m_small + 1))
     nf_max = sum(nf[d] * (s_max_small**d) for d in range(m_small + 1)) + c_tail_small * (s_max_small ** (m_small + 1))
     poly6_diff = [
         sum(
@@ -334,12 +339,20 @@ def verify_part_2a() -> dict:
     ]
     assert poly6_diff[:4] == [Fraction(0), Fraction(0), Fraction(0), Fraction(53, 36864)]
     assert all(poly6_diff[d] > 0 for d in range(3, m_small + 1))
+    # Account for ALL signed remainder terms: E_{N,R} Z_F >= -eps * Z_F, -P_{N,F} E_{Z,R} >= -eps * N_F, -E_{N,F} Z_R >= -eps * Z_R
+    # (note P_{N,R} E_{Z,F} >= 0 since both P_{N,R}(s) >= 0 and E_{Z,F}(s) >= 0 for s >= 0):
     small_beta_margin = (
         Fraction(53, 36864)
         - sum(abs(poly6_diff[d]) * (s_max_small ** (d - 3)) for d in range(m_small + 1, 2 * m_small + 1))
-        - (s_max_small ** (m_small - 2)) * c_tail_small * (zr_max + nf_max)
+        - (s_max_small ** (m_small - 2)) * c_tail_small * (zr_max + zf_max + nf_max)
     )
     assert small_beta_margin > Fraction(14, 10000)
+
+    def fmt_dec8(fr: Fraction, ceil_mode: bool = False) -> str:
+        scale = 10**8
+        q = (fr.numerator * scale + (fr.denominator - 1 if ceil_mode else 0)) // fr.denominator
+        whole, frac_part = divmod(q, scale)
+        return f"{whole}.{frac_part:08d}"
 
     # 2. Exact rational interval enclosures at beta = 1, beta = 1011/1000, and beta = 3:
     point_checks = {}
@@ -356,8 +369,8 @@ def verify_part_2a() -> dict:
         ef_hi = nf_hi / zf_lo
         assert er_lo > ef_hi, f"Failed E_R > E_flat at beta={label}: {er_lo} vs {ef_hi}"
         point_checks[label] = {
-            "E_R_lo_dec": f"{er_lo.numerator * 10**8 // er_lo.denominator / 1e8:.8f}",
-            "E_flat_hi_dec": f"{(ef_hi.numerator * 10**8 + ef_hi.denominator - 1) // ef_hi.denominator / 1e8:.8f}",
+            "E_R_lo_dec": fmt_dec8(er_lo, False),
+            "E_flat_hi_dec": fmt_dec8(ef_hi, True),
         }
         if label == "3":
             assert er_lo > Fraction(27, 100) > Fraction(1, 4) > ef_hi
@@ -448,7 +461,7 @@ def verify_peierls_chessboard(
     z_dom_up = (Fraction(1, 1) / (v_cap_lo ** (2 * n_cell))) * exp_up
 
     r_target = Fraction(1, 1000000)
-    assert z_dom_up <= r_target ** (2 * dim), f"z_dom_up too large: {float(z_dom_up)}"
+    assert z_dom_up <= r_target ** (2 * dim), f"z_dom_up too large: {z_dom_up}"
 
     delta_dual = 6 if dim == 2 else 12
     q_peierls = Fraction(4 * delta_dual, 1) * r_target  # 24/10000 or 48/10000 < 1/200

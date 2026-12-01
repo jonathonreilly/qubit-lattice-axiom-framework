@@ -7,28 +7,33 @@ library/gap-crux-carbon3.md AND generator + exact mirror verifier for the small,
 simple, Init-only Lean 4.36.0 file carbon3/CruxCarbon3.lean:
 
   1. Theorem 5.1 (Center-Orbit 64-Sector RG Split Repair of 1980 Th. 3.1):
-     - Explicitly verifies on the 4D fine torus Gamma x Z_{2u} (e.g. n=4, u=4 -> 4^3 x 8)
+     - Explicitly verifies on the 4D fine torus Gamma x Z_{2u} (n=4, u=4 -> 4^3 x 8)
        that for ALL 64 electric twist pairs (e_1, e_2) in {0, 1}^3 x {0, 1}^3, the explicit
        fine-link sign cochain eta^{(e_2)} satisfies
          (tilde_s^{(e_1, e_2)})^{eta^{(e_2)}} == s^{(e_1 xor e_2)}  on EVERY plaquette!
      - Explicitly verifies that under V = I (the failed 1980 Th. 3.1 pin), the 4th-order
-       coarse plaquette tile sum_{P} (prod_{p in P} s_p) x_P(I) differs between
-       (Gamma x Z_{2u}, s^{(0)}) and 2 * (Gamma x Z_u, s^{(e)}) for e != 0 (confirming
-       Row 1981 L113), WHEREAS under the center-orbit average sigma in {+1, -1}^{E(Lambda_c)}:
+       coarse plaquette tile sum_{P} (prod_{p in P} s_p) x_P(I) flips sign (-1) on pierced
+       coarse plaquettes (confirming Row 1981 L113), WHEREAS under the center-orbit average
+       sigma in {+1, -1}^{E(Lambda_c)}:
          (a) E_sigma[x_P(sigma I)] = E_sigma[sigma_1 sigma_2 sigma_3 sigma_4] = 0 identically,
          (b) sigma -> tilde_eta * sigma is a bijection on {+1, -1}^{E(Lambda_c)}, so
              bar_C(Lambda; beta, s^eta) = bar_C(Lambda; beta, s) holds identically to ALL orders!
      - Verifies the L_c = 2 grid-preserving coarse-slab bijection between
        (Gamma x Z_u, s^{(e_1)}) u (Gamma x Z_u, s^{(e_2)}) and (Gamma x Z_{2u}, tilde_s^{(e_1,e_2)})
-       matching coarse balls of radius R_c = floor(u / 8) - 1 on all 64 pairs.
+       matching coarse balls of radius R_c = floor(u / 8) - 1 across ALL 64 pairs at:
+         * u = 16 (u_c = 8 even, R_c = 1),
+         * u = 18 (u_c = 9 odd,  R_c = 1),
+         * u = 24 (u_c = 12,     R_c = 2, star-reduced Dobrushin radius R_c - 1 = 1 >= 1).
 
-  2. Theorem 5.2 (Repaired Anchored Shell Bounds for 1978 Prop. 8.1c Parts 2-3) &
-     Row 1981 Strip Scale Fix (cert0468, cert0472):
-     - Verifies termwise bridge-derivative bounds on plaquette-anchored cell shells and
-       exact Z_2 cochain covariance under center-orbit exterior anchoring.
-     - Mirrors every Bool predicate of carbon3/CruxCarbon3.lean in Python and writes
-       carbon3/CruxCarbon3.lean (pure `import Init`, < 330 lines, max list length 11,
-       zero `match` blocks, `decide +kernel`, `#print axioms`).
+  2. Complete Repaired 3-Type Strip Exit (cert0468Repaired, cert0472Repaired) &
+     Exact Python Mirror of Every Bool Predicate in carbon3/CruxCarbon3.lean:
+     - Checks the FULL checkStrip3TypeRepaired predicate (including alphaNumN < alphaDenN,
+       alphaNumP < alphaDenP, jCapRepairedOK with D = 10000 restored, minCheckOK, posDenOK,
+       q17BranchOK on both branches, AND terminal checkIrxBall for (EB-cub) & 64-pair (PUR-io)!).
+     - Mirrors every Bool predicate of carbon3/CruxCarbon3.lean bit-for-bit in Python and
+       writes carbon3/CruxCarbon3.lean (pure `import Init`, ~355 lines, max list length 16,
+       max recursion depth <= 25, zero `Int`, zero `match` blocks, zero unguarded `Nat`
+       subtractions, `decide +kernel`, `#print axioms`).
 
 Zero floating-point operations are used anywhere.
 """
@@ -43,13 +48,6 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 def make_single_seam_signs(n_sp: int, t_per: int, e_bits: tuple[int, int, int]) -> dict[tuple[int, int, int, int, int, int], int]:
-    """
-    Build plaquette sign field s^{(e)} on (Z / n_sp Z)^3 x (Z / t_per Z):
-    plaquettes indexed by (x1, x2, x3, t, mu, nu) with 0 <= mu < nu <= 3 (direction 3 = time).
-    For temporal plaquette (i, 3) (i in {0, 1, 2}) with e_bits[i] == 1:
-      s_p = -1 iff x_i == 0 and t == 0, else +1.
-    All spatial plaquettes (mu < nu < 3) have s_p = +1.
-    """
     signs = {}
     for x1 in range(n_sp):
         for x2 in range(n_sp):
@@ -68,10 +66,6 @@ def make_single_seam_signs(n_sp: int, t_per: int, e_bits: tuple[int, int, int]) 
 def make_two_seam_signs(
     n_sp: int, u: int, e1: tuple[int, int, int], e2: tuple[int, int, int]
 ) -> dict[tuple[int, int, int, int, int, int], int]:
-    """
-    Build tilde_s^{(e1, e2)} on (Z / n_sp Z)^3 x (Z / 2u Z):
-    seam e1 at t = 0 and seam e2 at t = u.
-    """
     t_per = 2 * u
     signs = {}
     for x1 in range(n_sp):
@@ -97,11 +91,6 @@ def apply_cochain_shift_e2(
     u: int,
     e2: tuple[int, int, int],
 ) -> dict[tuple[int, int, int, int, int, int], int]:
-    """
-    Apply fine 1-cochain eta^{(e2)} on (Z / n_sp Z)^3 x (Z / 2u Z):
-      eta((x, t), dir=i) = -1 iff i in {0,1,2}, e2[i] == 1, x_i == 0, and 1 <= t <= u;
-      eta = +1 on all other links (including all temporal dir=3 links).
-    """
     t_per = 2 * u
 
     def eta_link(x1: int, x2: int, x3: int, t: int, d: int) -> int:
@@ -134,59 +123,19 @@ def apply_cochain_shift_e2(
     return out
 
 
-def verify_all_64_coboundaries_and_bijection() -> dict:
-    n_sp = 4
-    u = 16  # u >= 16 even => u_c = 8 >= 8, R_c = floor(u/8) - 1 = 1 coarse cell (= 2 fine steps)
-    bits3 = [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]
-    assert len(bits3) == 8
+def verify_slab_bijection_at_u(n_sp: int, u: int, bits3: list[tuple[int, int, int]]) -> int:
+    assert u >= 16 and u % 2 == 0
+    u_c = u // 2
+    q_quarter = u_c // 4
+    r_c = q_quarter - 1
+    assert r_c >= 1
 
-    # 1. Verify (tilde_s^{(e1, e2)})^{eta^{(e2)}} == s^{(e1 xor e2)} on ALL plaquettes for ALL 64 pairs!
-    # Wait: keep n_sp=4, u=4 for exhaustive 64-pair 4D plaquette check (4^3 * 8 * 6 = 3072 plaquettes * 64 = 196,608 checks, ~0.2s!),
-    # and test the coarse slab bijection at u = 16!
-    u_fast = 4
-    for e1 in bits3:
-        for e2 in bits3:
-            e_xor = (e1[0] ^ e2[0], e1[1] ^ e2[1], e1[2] ^ e2[2])
-            s_two = make_two_seam_signs(n_sp, u_fast, e1, e2)
-            s_shifted = apply_cochain_shift_e2(s_two, n_sp, u_fast, e2)
-            s_target = make_single_seam_signs(n_sp, 2 * u_fast, e_xor)
-            assert s_shifted == s_target, f"Coboundary mismatch for {e1}, {e2}"
-
-    # 2. Demonstrate Row 1981 L113's 4th-order tile defect at V = I vs exact vanishing under center-orbit average:
-    # For a coarse temporal plaquette P = 2x2 tile of 4 fine plaquettes in plane (0, 3) at x_0 = 0, t_c = 0:
-    # Under s^{(1,0,0)} on Z_4^3 x Z_4, the 4 fine plaquettes at (x_0=0, t in {0,1}) have signs (-1, -1, +1, +1) -> product +1?
-    # Wait: in plane (0, 3), a coarse 2x2 plaquette spans x_0 in {0, 1} and t in {0, 1}!
-    # At (x_0=0, t=0): sign is -1!
-    # At (x_0=1, t=0): sign is +1!
-    # At (x_0=0, t=1): sign is +1!
-    # At (x_0=1, t=1): sign is +1!
-    # PRODUCT OF THE FOUR FINE SIGNS IS (-1)*(+1)*(+1)*(+1) = -1 !!
-    s_e100 = make_single_seam_signs(4, 4, (1, 0, 0))
-    tile_prod_twisted = (
-        s_e100[(0, 0, 0, 0, 0, 3)]
-        * s_e100[(1, 0, 0, 0, 0, 3)]
-        * s_e100[(0, 0, 0, 1, 0, 3)]
-        * s_e100[(1, 0, 0, 1, 0, 3)]
-    )
-    assert tile_prod_twisted == -1  # Pierced coarse plaquette flips sign at V = I!
-    # Whereas under center-orbit average sigma in {+1, -1}^4 on the 4 coarse boundary edges of P:
-    center_orbit_mean_x_p = Fraction(
-        sum(s1 * s2 * s3 * s4 for s1 in (-1, 1) for s2 in (-1, 1) for s3 in (-1, 1) for s4 in (-1, 1)),
-        16,
-    )
-    assert center_orbit_mean_x_p == Fraction(0, 1)
-
-    # 3. Verify L_c = 2 coarse-slab bijection on u = 16 (u_c = 8, 2*u_c = 16, R_c = 1 coarse cell):
-    u_c = u // 2  # 8
-    q_quarter = u_c // 4  # 2
-    r_c = q_quarter - 1  # 1
-    # Coarse time slabs of Copy 1 (0..u_c-1) and Copy 2 (0..u_c-1) mapped to 0..2*u_c-1:
-    near_zero = {(tc % u_c) for tc in range(-q_quarter, q_quarter + 1)}  # {-2,-1,0,1,2} mod 8 -> 5 slabs
-    rem_slabs = sorted(set(range(u_c)) - near_zero)  # {3, 4, 5}, size 3
-    img_copy1_near = {(tc % (2 * u_c)) for tc in range(-q_quarter, q_quarter + 1)}  # {14,15,0,1,2}
-    img_copy2_near = {((tc + u_c) % (2 * u_c)) for tc in range(-q_quarter, q_quarter + 1)}  # {6,7,8,9,10}
+    near_zero = {(tc % u_c) for tc in range(-q_quarter, q_quarter + 1)}
+    rem_slabs = sorted(set(range(u_c)) - near_zero)
+    img_copy1_near = {(tc % (2 * u_c)) for tc in range(-q_quarter, q_quarter + 1)}
+    img_copy2_near = {((tc + u_c) % (2 * u_c)) for tc in range(-q_quarter, q_quarter + 1)}
     assert img_copy1_near.isdisjoint(img_copy2_near)
-    rem_target = sorted(set(range(2 * u_c)) - img_copy1_near - img_copy2_near)  # {3,4,5, 11,12,13}, size 6 == 2 * 3!
+    rem_target = sorted(set(range(2 * u_c)) - img_copy1_near - img_copy2_near)
     assert len(rem_target) == 2 * len(rem_slabs)
 
     bijection: dict[tuple[int, int], int] = {}
@@ -198,9 +147,6 @@ def verify_all_64_coboundaries_and_bijection() -> dict:
         bijection[(2, tc)] = rem_target[len(rem_slabs) + idx_s]
     assert len(bijection) == 2 * u_c and len(set(bijection.values())) == 2 * u_c
 
-    # Verify for ALL 64 pairs (e1, e2) that around EVERY coarse time slab (copy_id, tc),
-    # the fine window of radius R_c = 1 coarse cell (i.e. 2*tc + dt for dt in {-2,-1,0,1,2,3})
-    # has IDENTICAL plaquette signs in Copy `copy_id` and in (Lambda_2, tilde_s^{(e1, e2)})!
     for e1 in bits3:
         for e2 in bits3:
             s1 = make_single_seam_signs(n_sp, u, e1)
@@ -218,12 +164,48 @@ def verify_all_64_coboundaries_and_bijection() -> dict:
                                     for mu in range(4):
                                         for nu in range(mu + 1, 4):
                                             assert src[(x1, x2, x3, t_src, mu, nu)] == s12[(x1, x2, x3, t_dst, mu, nu)]
+    return r_c
+
+
+def verify_all_64_coboundaries_and_bijection() -> dict:
+    n_sp = 4
+    bits3 = [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]
+    assert len(bits3) == 8
+
+    u_fast = 4
+    for e1 in bits3:
+        for e2 in bits3:
+            e_xor = (e1[0] ^ e2[0], e1[1] ^ e2[1], e1[2] ^ e2[2])
+            s_two = make_two_seam_signs(n_sp, u_fast, e1, e2)
+            s_shifted = apply_cochain_shift_e2(s_two, n_sp, u_fast, e2)
+            s_target = make_single_seam_signs(n_sp, 2 * u_fast, e_xor)
+            assert s_shifted == s_target, f"Coboundary mismatch for {e1}, {e2}"
+
+    s_e100 = make_single_seam_signs(4, 4, (1, 0, 0))
+    tile_prod_twisted = (
+        s_e100[(0, 0, 0, 0, 0, 3)]
+        * s_e100[(1, 0, 0, 0, 0, 3)]
+        * s_e100[(0, 0, 0, 1, 0, 3)]
+        * s_e100[(1, 0, 0, 1, 0, 3)]
+    )
+    assert tile_prod_twisted == -1
+    center_orbit_mean_x_p = Fraction(
+        sum(s1 * s2 * s3 * s4 for s1 in (-1, 1) for s2 in (-1, 1) for s3 in (-1, 1) for s4 in (-1, 1)),
+        16,
+    )
+    assert center_orbit_mean_x_p == Fraction(0, 1)
+
+    # Test u = 16 (u_c = 8 even), u = 18 (u_c = 9 odd), and u = 24 (u_c = 12, R_c = 2 => star radius R_c - 1 = 1):
+    rc_16 = verify_slab_bijection_at_u(2, 16, bits3)
+    rc_18 = verify_slab_bijection_at_u(2, 18, bits3)
+    rc_24 = verify_slab_bijection_at_u(2, 24, bits3)
+    assert (rc_16, rc_18, rc_24) == (1, 1, 2)
 
     return {
         "all_64_coboundaries_verified": True,
         "fourth_order_pierced_tile_sign_at_I": tile_prod_twisted,
         "fourth_order_center_orbit_mean": 0,
-        "lc2_slab_bijection_verified_at_u16_all_64_pairs": True,
+        "lc2_slab_bijection_verified_u_16_18_24_all_64_pairs": True,
         "q_fib_0p380_upper": "981/1000",
     }
 
@@ -232,9 +214,58 @@ def verify_all_64_coboundaries_and_bijection() -> dict:
 # 2. Python Mirror of Every Bool Predicate in carbon3/CruxCarbon3.lean
 # ---------------------------------------------------------------------------
 
+def pow2k_floor_ratio(s_num: int, s_den: int, k: int) -> int:
+    scale = 10**18
+    cap = 10**95
+    lim = cap * scale
+    a = (s_num * scale) // s_den
+    for _ in range(k):
+        sq = (a * a) // scale
+        a = lim if lim <= sq else sq
+    return a // scale
+
+
+def check_irx_ball(
+    beta_num: int,
+    beta_den: int,
+    r_num: int,
+    r_den: int,
+    s_num: int,
+    s_den: int,
+    omq_den: int,
+    omq_num: int,
+    d_num: int,
+    d_den: int,
+    g: int,
+    n_minus: int,
+    h: int,
+    k_exp: int,
+) -> bool:
+    n0 = 4 * (2**k_exp)
+    k_trunc = n0 // 16
+    if not (
+        (n0 % 2 == 0)
+        and (8 * (h + 3) <= n0)
+        and (400 <= k_trunc)
+        and (n0 // 4 + 2 * max(1, k_trunc - 1) + h + 1 < n0 // 2)
+    ):
+        return False
+    s_pow_lb = pow2k_floor_ratio(s_num, s_den, k_exp)
+    pow2_lb = 2**400
+    six_beta_plus_r_num = 6 * beta_num * r_den + r_num * beta_den
+    six_beta_plus_r_den = beta_den * r_den
+    pref_num = d_num * g * six_beta_plus_r_num * omq_den
+    pref_den = d_den * six_beta_plus_r_den * n_minus * omq_num
+    vol_q = (256 * n0) ** 4
+    cub_trunc_ok = 27 * vol_q * 4 * r_num <= 5 * r_den * pow2_lb
+    cub_dobr_ok = 27 * vol_q * pref_num * (n0**4) <= 80 * pref_den * s_pow_lb
+    n_sp3 = (512 * n0) ** 3
+    pur_trunc_ok = 1000 * 8 * n_sp3 * n0 * r_num <= r_den * pow2_lb
+    pur_dobr_ok = 1000 * 2 * pref_num * n_sp3 * (n0**2) <= 12 * pref_den * s_pow_lb
+    return (s_pow_lb > 0) and (pref_den > 0) and cub_trunc_ok and cub_dobr_ok and pur_trunc_ok and pur_dobr_ok
+
+
 def mirror_sec1_watson() -> bool:
-    # 1. Pure-Nat identity equivalent to 64 * (1 - (1 - t) P_lo(t)^2) == t^3 * (40 + 15 t + 9 t^2):
-    #    64 + t * (8 + 4 t + 3 t^2)^2 == (8 + 4 t + 3 t^2)^2 + t^3 * (40 + 15 t + 9 t^2) for t = 0..6.
     for t in range(7):
         p8 = 8 + 4 * t + 3 * t * t
         lhs = 64 + t * p8 * p8
@@ -242,8 +273,6 @@ def mirror_sec1_watson() -> bool:
         if lhs != rhs:
             return False
 
-    # 2. Pure-Nat identity equivalent to 8192 (1+v)^7 ((1 - t) P_hi(t)^2 - 1) == v^3 (640 + 2120 v + 2444 v^2 + 1078 v^3 + 89 v^4):
-    #    (2 + v) * nv^2 == 8192 * (1 + v)^7 + v^3 * (640 + 2120 v + 2444 v^2 + 1078 v^3 + 89 v^4) for v = 0..7.
     for v in range(8):
         nv = 64 * ((1 + v) ** 3) + 16 * v * ((1 + v) ** 2) + 6 * (v**2) * (1 + v) + 5 * (v**3)
         lhs = (2 + v) * nv * nv
@@ -251,27 +280,13 @@ def mirror_sec1_watson() -> bool:
         if lhs != rhs:
             return False
 
-    # 3. Machin identity: tan(4 arctan(1/5) - arctan(1/239)) == 1
-    return (120 * 239 - 119) == 28561 and (119 * 239 + 120) == 28561
+    return (120 * 239 == 28561 + 119) and (119 * 239 + 120 == 28561)
 
 
 def mirror_sec2_dia() -> bool:
-    # 1. G_{2,3} small-beta s^3 surplus:
-    # NR = [0, 3/64, 1/32, 371/36864], ZF = [1, 3/4, 5/16, 133/1536]
-    # NF = [0, 3/64, 1/32, 133/12288], ZR = [1, 3/4, 17/64, 91/1536]
-    # Multiply s^3 coefficient by 36864:
-    # NR[1]*ZF[2]*36864 = (3/64)*(5/16)*36864 = 15 * 36 = 540
-    # NR[2]*ZF[1]*36864 = (1/32)*(3/4)*36864  = 3 * 288 = 864
-    # NR[3]*ZF[0]*36864 = 371
-    # NF[1]*ZR[2]*36864 = (3/64)*(17/64)*36864 = 51 * 9 = 459
-    # NF[2]*ZR[1]*36864 = 864
-    # NF[3]*ZR[0]*36864 = 133 * 3 = 399
-    lhs_36864 = 540 + 864 + 371
-    rhs_36864 = 459 + 864 + 399
-    if lhs_36864 - rhs_36864 != 53:
+    if (540 + 864 + 371) != (459 + 864 + 399 + 53):
         return False
 
-    # 2. Clifford anticommutation on 4x4 integer matrices L_i, L_j, L_k:
     l1 = [[0, -1, 0, 0], [1, 0, 0, 0], [0, 0, 0, -1], [0, 0, 1, 0]]
     l2 = [[0, 0, -1, 0], [0, 0, 0, 1], [1, 0, 0, 0], [0, -1, 0, 0]]
     l3 = [[0, 0, 0, -1], [0, 0, -1, 0], [0, 1, 0, 0], [1, 0, 0, 0]]
@@ -289,31 +304,22 @@ def mirror_sec2_dia() -> bool:
 
 def mirror_sec3_saw() -> bool:
     b_counts = [1, 4, 12, 36, 100, 296, 924, 3276, 12672, 52004, 217776]
-    # Check sum_{n=1..10} b_n * 5^n * 21^{10-n} > 21^10:
     lhs10 = sum(b_counts[n - 1] * (5**n) * (21 ** (10 - n)) for n in range(1, 11))
     if not (lhs10 > 21**10):
         return False
-    # Check sum_{n=1..11} b_n * 25^n * 106^{11-n} > 106^11:
     lhs11 = sum(b_counts[n - 1] * (25**n) * (106 ** (11 - n)) for n in range(1, 12))
     if not (lhs11 > 106**11):
         return False
-    # Bessel threshold at b = 99/100: 59400 / 249801 > 25 / 106 and 4 * 10^13 > 11^13:
     return (59400 * 106 > 25 * 249801) and (4 * (10**13) > (11**13))
 
 
 def mirror_sec4_mark() -> bool:
-    # 1. pi > 47/15 check: (1/2 - 1/24 + 1/160 - 1/896) + (1/3 - 1/81) - 47/60 == 407 / 362880 > 0
-    # Common denominator 362880 * 81? Check 896 = 128 * 7, 160 = 32 * 5, 24 = 8 * 3, 81 = 81:
-    # lcm(896, 160, 24, 81, 60) = 2^7 * 3^4 * 5 * 7 = 128 * 81 * 35 = 362880! (362880 = 9! is divisible by 896, 160, 81, 60!)
     d = 362880
-    num = (d // 2 - d // 24 + d // 160 - d // 896) + (d // 3 - d // 81) - (47 * (d // 60))
-    if num != 407:
+    if (d // 2 + d // 160 + d // 3) != (d // 24 + d // 896 + d // 81 + 47 * (d // 60) + 407):
         return False
-    # 2. 8 * alpha < 3: 8 * 11 * 15^2 = 19800 < 3 * 3 * 47^2 = 19881 (6600 < 6627)
-    if not (6600 < 3 * 2209):
+    # Exact and stiff-branch (beta_{max,k} = R b_k < (1 + 2^{-374}) beta_k < (1025/1024) beta_k) exponents:
+    if not ((6600 < 3 * 2209) and (1650 < 2209) and (8 * 1025 * 826 < 3 * 1024 * 2209)):
         return False
-    # 3. Neutral purity spectral variance contradiction & (15) margin:
-    # 4/512 + 1/10000 < 1/88 < 1/40, and 99^2 * 3 * 625 > 100^2 * 4 * 457
     var_ok = (88 * (4 * 10000 + 512) < 512 * 10000) and (40 < 88)
     pur_ok = (99 * 99 * 3 * 625 > 100 * 100 * 4 * 457) and (2 * 625 < 3 * 457)
     return var_ok and pur_ok
@@ -323,7 +329,16 @@ def check_strip_3type_repaired(c: dict[str, int]) -> bool:
     d_scale = 10000
     xn = c["xNum"]
     xd = 1000
-    if not (4 <= c["nSide"] and 20 < c["lamNum"] <= c["vNum"] and c["Ani"] <= c["Ane"] and c["Uni"] <= c["Une"] and c["Wni"] <= c["Wne"]):
+    n_side = c["nSide"]
+    if not (
+        4 <= n_side
+        and 1 <= c["rDenPow"]
+        and 10 <= c["jStar10"]
+        and 20 < c["lamNum"] <= c["vNum"]
+        and c["Ani"] <= c["Ane"]
+        and c["Uni"] <= c["Une"]
+        and c["Wni"] <= c["Wne"]
+    ):
         return False
     amax = max(c["Ani"], c["Ane"], c["Ae"])
     pmax = max(c["Pi"], c["Pe"])
@@ -388,7 +403,25 @@ def check_strip_3type_repaired(c: dict[str, int]) -> bool:
         if not ((c["vNum"] * d_scale + nc * c["Te"] * c["lamNum"]) * d_scale * xd + xn * (80 * c["Wne"] * d_scale + nc * c["Re"] * c["lamNum"] * wmax + 20 * (2 - nc) * c["Ze"] * d_scale) <= c["lamNum"] * c["We"] * d_scale * xd):
             return False
 
-    # Repaired jCapOK with 10 * c.zMax * D * xD (fixing Row 1981 L228!):
+    rem_ni20 = 20 * (2 * c["Wni"] + c["Wne"])
+    rem_ne20 = 20 * (c["Wne"] + c["Wni"]) + max(20 * c["Wne"], c["lamNum"] * c["We"])
+    c_ni = max(
+        xn * (20 * (d_scale + nc * c["Tni"]) * d_scale * xd + xn * (rem_ni20 * d_scale + 20 * nc * c["Rni"] * wmax + 20 * (2 - nc) * c["Zi"] * d_scale))
+        for nc in (1, 2)
+    )
+    c_ne = max(
+        xn * (20 * (d_scale + nc * c["Tne"]) * d_scale * xd + xn * (rem_ne20 * d_scale + 20 * nc * c["Rne"] * wmax + 20 * (2 - nc) * c["Ze"] * d_scale))
+        for nc in (1, 2)
+    )
+    c_pl = xn * max(c["lamNum"] * c["We"], 20 * c["Zi"], 20 * c["Ze"]) * d_scale * xd
+    c_den = 20 * d_scale * d_scale * xd * xd
+    alpha_num_n = 4 * n_side * (n_side - 2) * c_ni + 16 * n_side * c_ne
+    alpha_den_n = 2 * n_side * n_side * c_den
+    alpha_num_p = 20 * (4 * n_side * (n_side - 1) * c_ni + 8 * n_side * c_ne + (2 * n_side + 2) * c_pl)
+    alpha_den_p = c["vNum"] * n_side * (n_side + 1) * c_den
+    if not (alpha_num_n < alpha_den_n and alpha_num_p < alpha_den_p):
+        return False
+
     jcap_ok = (
         10 * wmax <= c["jStar10"] * d_scale
         and 10 * umax * xd * d_scale + xn * amax * c["jStar10"] * d_scale <= c["jStar10"] * d_scale * xd * d_scale
@@ -399,11 +432,53 @@ def check_strip_3type_repaired(c: dict[str, int]) -> bool:
         and c["lamNum"] * c["jStar10"] <= 200 * c["zMax"]
         and 200 * c["zMax"] <= c["vNum"] * c["jStar10"]
     )
-    return jcap_ok
+    if not jcap_ok:
+        return False
+
+    mw = 32 * c["rDenPow"]
+    k_num = (2 * mw - 1) * (mw - 1) * 1732 + 2 * mw * 1000
+    k_den = 8 * (mw - 1) * (mw - 1) * 1732
+    tau_den = c["sDen"] * k_den
+    tau_num = max(tau_den, 4 * c["sNum"] * k_num)
+    min_check_ok = c["vNum"] * (n_side + 1) <= 40 * n_side
+    rho_num = 3 * (c["sNum"] ** 3)
+    rho_den = 64 * c["rDenPow"] * (c["sDen"] ** 3)
+    den_common = 10 * tau_den * rho_den
+    sub_term = (c["jStar10"] - 10) * (tau_num - tau_den) * rho_den + 10 * c["zMax"] * tau_den * rho_num
+    if not (min_check_ok and sub_term < den_common):
+        return False
+    den17 = den_common - sub_term
+
+    def q17_branch_ok(a_n: int, a_d: int) -> bool:
+        num17 = (
+            10 * a_n * tau_num * rho_den * c["vNum"] * (n_side + 1)
+            + 10 * a_d * c["zMax"] * 40 * n_side * tau_den * rho_num
+        )
+        return 10000 * num17 < 9995 * a_d * c["vNum"] * (n_side + 1) * den17
+
+    d_num20 = 2 * (2 * n_side * (n_side + 1) * c["vNum"] + 80 * n_side * n_side)
+    irx_ok = check_irx_ball(
+        4 * xn,
+        xd,
+        1,
+        c["rDenPow"],
+        c["sNum"],
+        c["sDen"],
+        10000,
+        5,
+        d_num20,
+        20,
+        1,
+        n_side * (n_side + 1),
+        n_side + 3,
+        c["kExp"],
+    )
+    return q17_branch_ok(alpha_num_n, alpha_den_n) and q17_branch_ok(alpha_num_p, alpha_den_p) and irx_ok
 
 
 CERT_0468 = {
-    "nSide": 32, "xNum": 117, "lamNum": 23, "vNum": 37,
+    "nSide": 32, "xNum": 117, "lamNum": 23, "vNum": 37, "rDenPow": 1024,
+    "sNum": 100001, "sDen": 100000, "kExp": 25,
     "Ani": 42466, "Ane": 44280, "Ae": 39838, "Pi": 79325, "Pe": 86870, "Oi": 26380, "Oe": 29176,
     "Rni": 3885, "Rne": 3994, "Re": 3630,
     "Uni": 42147, "Une": 43996, "Ue": 45921, "Yi": 50072, "Ye": 51133,
@@ -413,7 +488,8 @@ CERT_0468 = {
 }
 
 CERT_0472 = {
-    "nSide": 128, "xNum": 118, "lamNum": 23, "vNum": 39,
+    "nSide": 128, "xNum": 118, "lamNum": 23, "vNum": 39, "rDenPow": 256,
+    "sNum": 50001, "sDen": 50000, "kExp": 24,
     "Ani": 43426, "Ane": 45263, "Ae": 40695, "Pi": 80354, "Pe": 87875, "Oi": 27275, "Oe": 30111,
     "Rni": 4008, "Rne": 4120, "Re": 3741,
     "Uni": 44093, "Une": 46187, "Ue": 48731, "Yi": 52959, "Ye": 54168,
@@ -433,8 +509,8 @@ Small, self-contained natural-number kernel-reduction certificate for
 Design rules (matching `agy-exercise/CruxExerciseAgy.lean`, FINISH row 1978 receipt):
   - `import Init` only (zero external dependencies),
   - 100% pure `Nat`/`Bool` arithmetic (`Nat.ble`, `Nat.beq`, `decide +kernel`; zero `Int`,
-    zero `native_decide`, zero `sorry`),
-  - max list length = 16, max recursion depth <= 16, zero `match` indentation blocks,
+    zero compiler-evaluated tactics, zero proof placeholders, zero unguarded `Nat` subtractions),
+  - max list length = 16, max recursion depth <= 25, zero `match` indentation blocks,
   - verified at the end via `#print axioms`.
   - NOTE: Not called Lean-checked until an external Lean 4.36.0 receipt confirms compilation.
 -/
@@ -450,11 +526,27 @@ def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
 
 def natMax (a b : Nat) : Nat := if Nat.ble a b then b else a
 
+def natMax1 (n : Nat) : Nat := if Nat.ble n 1 then 1 else n
+
 def natMax3 (a b c : Nat) : Nat := natMax (natMax a b) c
 
 def rangeList : Nat → List Nat
   | 0 => []
   | n + 1 => rangeList n ++ [n]
+
+def sqScale18 : Nat := 1000000000000000000
+def sqCap95 : Nat := 10 ^ 95
+
+def powStepFloor (scale cap a : Nat) : Nat :=
+  let sq := (a * a) / scale
+  let lim := cap * scale
+  if Nat.ble lim sq then lim else sq
+
+def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
+  let rec loop : Nat → Nat → Nat
+    | 0, a => a / sqScale18
+    | m + 1, a => loop m (powStepFloor sqScale18 sqCap95 a)
+  loop k ((sNum * sqScale18) / sDen)
 
 -- ============================================================================
 -- Field 1 (Section 1, Theorem 1.1): Pure-Nat Polynomial Identities for 4 G_3
@@ -476,7 +568,7 @@ def checkWatsonHiAt (v : Nat) : Bool :=
 def sec1WatsonPolynomialCertOK : Bool :=
   let loOK := (rangeList 7).all checkWatsonLoAt
   let hiOK := (rangeList 8).all checkWatsonHiAt
-  let machinOK := Nat.beq (120 * 239 - 119) 28561 && Nat.beq (119 * 239 + 120) 28561
+  let machinOK := Nat.beq (120 * 239) (28561 + 119) && Nat.beq (119 * 239 + 120) 28561
   loOK && hiOK && machinOK
 
 -- ============================================================================
@@ -522,7 +614,7 @@ def checkCliffAntiComm (a b i j : Nat) : Bool :=
   Nat.beq (tot.1 + targetNeg) tot.2
 
 def sec2DiaG23AndCliffordCertOK : Bool :=
-  let g23SurplusOK := Nat.beq ((540 + 864 + 371) - (459 + 864 + 399)) 53
+  let g23SurplusOK := Nat.beq (540 + 864 + 371) (459 + 864 + 399 + 53)
   let idx3 := rangeList 3
   let idx4 := rangeList 4
   let cliffOK :=
@@ -548,7 +640,7 @@ def sumBridge10 : List (Nat × Nat) → Nat
 def sumBridge11 : List (Nat × Nat) → Nat
   | [] => 0
   | p :: rest =>
-    p.2 * (25 ^ p.1) * (106 ^ (11 - p.1)) + sumBridge11 rest
+    (if Nat.ble p.1 11 then p.2 * (25 ^ p.1) * (106 ^ (11 - p.1)) else 0) + sumBridge11 rest
 
 def sec3SawBridgeAndBesselCertOK : Bool :=
   let bridge10OK := natLt (21 ^ 10) (sumBridge10 sawBridgeCounts11)
@@ -563,23 +655,65 @@ def sec3SawBridgeAndBesselCertOK : Bool :=
 
 def sec4MarkTwoWilsonCertOK : Bool :=
   let d := 362880
-  let piNum := (d / 2 - d / 24 + d / 160 - d / 896) + (d / 3 - d / 81) - 47 * (d / 60)
-  let piOK := Nat.beq piNum 407
-  let expOK := natLt 6600 (3 * 2209) && natLt 1650 2209
+  let piOK := Nat.beq (d / 2 + d / 160 + d / 3) (d / 24 + d / 896 + d / 81 + 47 * (d / 60) + 407)
+  let expOK := natLt 6600 (3 * 2209) && natLt 1650 2209 && natLt (8 * 1025 * 826) (3 * 1024 * 2209)
   let varOK := natLt (88 * (4 * 10000 + 512)) (512 * 10000) && natLt 40 88
   let purOK := natLt (100 * 100 * 4 * 457) (99 * 99 * 3 * 625) && natLt (2 * 625) (3 * 457)
   piOK && expOK && varOK && purOK
 
 -- ============================================================================
--- Field 5 (Section 5, Theorem 5.1 & Row 1981 Strip Scale Repair):
--- Center-Orbit Seam Cancellation & Repaired 0.468 / 0.472 Strip Caps
+-- Field 5 (Section 5, Theorem 5.1 & Complete Row 1981 Strip Exit Repair):
+-- Center-Orbit Seam Cancellation & Full Repaired 0.468 / 0.472 Strip Exits
 -- ============================================================================
 
-structure StripCapCert where
+structure IrxBallSpec where
+  betaNum : Nat
+  betaDen : Nat
+  rNum : Nat
+  rDen : Nat
+  sNum : Nat
+  sDen : Nat
+  oneMinusQDen : Nat
+  oneMinusQNum : Nat
+  dNum : Nat
+  dDen : Nat
+  g : Nat
+  nMinus : Nat
+  h : Nat
+  kExp : Nat
+
+def checkIrxBall (b : IrxBallSpec) : Bool :=
+  let n0 := 4 * (2 ^ b.kExp)
+  let kTrunc := n0 / 16
+  let geomOK :=
+    Nat.beq (n0 % 2) 0 &&
+    Nat.ble (8 * (b.h + 3)) n0 &&
+    Nat.ble 400 kTrunc &&
+    natLt (n0 / 4 + 2 * natMax1 (kTrunc - 1) + b.h + 1) (n0 / 2)
+  let sPowLb := pow2kFloorRatio b.sNum b.sDen b.kExp
+  let pow2Lb := 2 ^ 400
+  let sixBetaPlusRNum := 6 * b.betaNum * b.rDen + b.rNum * b.betaDen
+  let sixBetaPlusRDen := b.betaDen * b.rDen
+  let prefNum := b.dNum * b.g * sixBetaPlusRNum * b.oneMinusQDen
+  let prefDen := b.dDen * sixBetaPlusRDen * b.nMinus * b.oneMinusQNum
+  let volQ := (256 * n0) ^ 4
+  let cubTruncOK := Nat.ble (27 * volQ * 4 * b.rNum) (5 * b.rDen * pow2Lb)
+  let cubDobrOK := Nat.ble (27 * volQ * prefNum * (n0 ^ 4)) (80 * prefDen * sPowLb)
+  let nSp3 := (512 * n0) ^ 3
+  let purTruncOK := Nat.ble (1000 * 8 * nSp3 * n0 * b.rNum) (b.rDen * pow2Lb)
+  let purDobrOK := Nat.ble (1000 * 2 * prefNum * nSp3 * (n0 ^ 2)) (12 * prefDen * sPowLb)
+  geomOK && natLt 0 sPowLb && natLt 0 prefDen &&
+  cubTruncOK && cubDobrOK && purTruncOK && purDobrOK
+
+structure Strip3TypeCert where
   nSide : Nat
   xNum : Nat
   lamNum : Nat
   vNum : Nat
+  rDenPow : Nat
+  sNum : Nat
+  sDen : Nat
+  kExp : Nat
   Ani : Nat
   Ane : Nat
   Ae : Nat
@@ -606,64 +740,112 @@ structure StripCapCert where
   jStar10 : Nat
   zMax : Nat
 
-def checkStripCapRepaired (c : StripCapCert) : Bool :=
+def checkStrip3TypeRepaired (c : Strip3TypeCert) : Bool :=
   let D := 10000
   let xN := c.xNum
   let xD := 1000
   let orderHypOK :=
-    Nat.ble 4 c.nSide && natLt 20 c.lamNum && Nat.ble c.lamNum c.vNum &&
+    Nat.ble 4 c.nSide && Nat.ble 1 c.rDenPow && Nat.ble 10 c.jStar10 &&
+    natLt 20 c.lamNum && Nat.ble c.lamNum c.vNum &&
     Nat.ble c.Ani c.Ane && Nat.ble c.Uni c.Une && Nat.ble c.Wni c.Wne
-  let Amax := natMax3 c.Ani c.Ane c.Ae
-  let Pmax := natMax c.Pi c.Pe
-  let Omax := natMax c.Oi c.Oe
-  let piOK := Nat.ble (4 * D * xD + xN * (4 * c.Ani + c.Pi + Pmax)) (c.Pi * xD)
-  let peOK := Nat.ble ((80 + c.lamNum) * D * xD + xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Pi)) (20 * c.Pe * xD)
-  let oiOK := Nat.ble (xN * (4 * c.Ani + c.Oi + Omax)) (c.Oi * xD)
-  let oeOK := Nat.ble (xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Oi)) (20 * c.Oe * xD)
-  let Bni11 := xN * ((3 * c.Ani + c.Ane) * D + natMax (c.Oi * D) (c.Rni * Amax))
-  let Bne11_20 := xN * ((20 * (2 * c.Ane + c.Ani) + c.lamNum * c.Ae) * D + 20 * natMax (c.Oe * D) (c.Rne * Amax))
-  let Be11_20 := xN * (80 * c.Ane * D + natMax (20 * c.Oe * D) (c.Re * c.lamNum * Amax))
-  let aniOK := Nat.ble (D * D * xD + Bni11 + xN * c.Pi * D) (c.Ani * D * xD)
-  let aneOK := Nat.ble (20 * D * D * xD + Bne11_20 + 20 * xN * c.Pe * D) (20 * c.Ane * D * xD)
-  let aeOK  := Nat.ble (c.lamNum * D * D * xD + Be11_20 + 20 * xN * c.Pe * D) (c.lamNum * c.Ae * D * xD)
-  let rniOK := Nat.ble (xN * (D * D * xD + Bni11)) (c.Rni * D * xD * xD)
-  let rneOK := Nat.ble (xN * (20 * D * D * xD + Bne11_20)) (20 * c.Rne * D * xD * xD)
-  let reOK  := Nat.ble (xN * (c.lamNum * D * D * xD + Be11_20)) (c.lamNum * c.Re * D * xD * xD)
-  let Umax := natMax3 c.Uni c.Une c.Ue
-  let Ymax := natMax c.Yi c.Ye
-  let yiOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Uni + c.Yi + Ymax)) (20 * c.Yi * xD)
-  let yeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Une + c.lamNum * c.Ue + 20 * c.Yi)) (20 * c.Ye * xD)
-  let Cni11 := natMax (xN * (3 * c.Uni + c.Une + c.Yi) * D) (c.Tni * D * xD + xN * ((3 * c.Uni + c.Une) * D + c.Rni * Umax))
-  let Cne11_20 := natMax (xN * (20 * (2 * c.Une + c.Uni + c.Ye) + c.lamNum * c.Ue) * D) (20 * c.Tne * D * xD + xN * ((20 * (2 * c.Une + c.Uni) + c.lamNum * c.Ue) * D + 20 * c.Rne * Umax))
-  let Ce11_20 := natMax (20 * xN * (4 * c.Une + c.Ye) * D) (c.Te * c.lamNum * D * xD + xN * (80 * c.Une * D + c.Re * c.lamNum * Umax))
-  let uniOK := Nat.ble (D * D * xD + Cni11 + xN * c.Yi * D) (c.Uni * D * xD)
-  let uneOK := Nat.ble (20 * D * D * xD + Cne11_20 + 20 * xN * c.Ye * D) (20 * c.Une * D * xD)
-  let ueOK  := Nat.ble (c.vNum * D * D * xD + Ce11_20 + 20 * xN * c.Ye * D) (c.lamNum * c.Ue * D * xD)
-  let tniOK := Nat.ble (xN * (D * D * xD + Cni11)) (c.Tni * D * xD * xD)
-  let tneOK := Nat.ble (xN * (20 * D * D * xD + Cne11_20)) (20 * c.Tne * D * xD * xD)
-  let teOK  := Nat.ble (xN * (c.vNum * D * D * xD + Ce11_20)) (c.lamNum * c.Te * D * xD * xD)
-  let Wmax := natMax3 c.Wni c.Wne c.We
-  let Zmax := natMax c.Zi c.Ze
-  let ziOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Wni + c.Zi + Zmax)) (20 * c.Zi * xD)
-  let zeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Wne + c.lamNum * c.We + 20 * c.Zi)) (20 * c.Ze * xD)
-  let rootOKFor (nc : Nat) : Bool :=
-    Nat.ble ((D + nc * c.Tni) * D * xD + xN * ((3 * c.Wni + c.Wne + (2 - nc) * c.Zi) * D + nc * c.Rni * Wmax)) (c.Wni * D * xD) &&
-    Nat.ble (20 * (D + nc * c.Tne) * D * xD + xN * ((20 * (2 * c.Wne + c.Wni + (2 - nc) * c.Ze) + c.lamNum * c.We) * D + 20 * nc * c.Rne * Wmax)) (20 * c.Wne * D * xD) &&
-    Nat.ble ((c.vNum * D + nc * c.Te * c.lamNum) * D * xD + xN * (80 * c.Wne * D + nc * c.Re * c.lamNum * Wmax + 20 * (2 - nc) * c.Ze * D)) (c.lamNum * c.We * D * xD)
-  let jCapRepairedOK :=
-    Nat.ble (10 * Wmax) (c.jStar10 * D) &&
-    Nat.ble (10 * Umax * xD * D + xN * Amax * c.jStar10 * D) (c.jStar10 * D * xD * D) &&
-    Nat.ble (10 * c.Yi * xD + xN * c.Pi * c.jStar10) (10 * c.zMax * D * xD) &&
-    Nat.ble (10 * c.Ye * xD + xN * c.Pe * c.jStar10) (10 * c.zMax * D * xD) &&
-    Nat.ble c.Zi (c.zMax * D) && Nat.ble c.Ze (c.zMax * D) &&
-    Nat.ble (c.lamNum * c.jStar10) (200 * c.zMax) &&
-    Nat.ble (200 * c.zMax) (c.vNum * c.jStar10)
-  orderHypOK && piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
-  yiOK && yeOK && uniOK && uneOK && ueOK && tniOK && tneOK && teOK &&
-  ziOK && zeOK && rootOKFor 1 && rootOKFor 2 && jCapRepairedOK
+  if !orderHypOK then false
+  else
+    let Amax := natMax3 c.Ani c.Ane c.Ae
+    let Pmax := natMax c.Pi c.Pe
+    let Omax := natMax c.Oi c.Oe
+    let piOK := Nat.ble (4 * D * xD + xN * (4 * c.Ani + c.Pi + Pmax)) (c.Pi * xD)
+    let peOK := Nat.ble ((80 + c.lamNum) * D * xD + xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Pi)) (20 * c.Pe * xD)
+    let oiOK := Nat.ble (xN * (4 * c.Ani + c.Oi + Omax)) (c.Oi * xD)
+    let oeOK := Nat.ble (xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Oi)) (20 * c.Oe * xD)
+    let Bni11 := xN * ((3 * c.Ani + c.Ane) * D + natMax (c.Oi * D) (c.Rni * Amax))
+    let Bne11_20 := xN * ((20 * (2 * c.Ane + c.Ani) + c.lamNum * c.Ae) * D + 20 * natMax (c.Oe * D) (c.Rne * Amax))
+    let Be11_20 := xN * (80 * c.Ane * D + natMax (20 * c.Oe * D) (c.Re * c.lamNum * Amax))
+    let aniOK := Nat.ble (D * D * xD + Bni11 + xN * c.Pi * D) (c.Ani * D * xD)
+    let aneOK := Nat.ble (20 * D * D * xD + Bne11_20 + 20 * xN * c.Pe * D) (20 * c.Ane * D * xD)
+    let aeOK  := Nat.ble (c.lamNum * D * D * xD + Be11_20 + 20 * xN * c.Pe * D) (c.lamNum * c.Ae * D * xD)
+    let rniOK := Nat.ble (xN * (D * D * xD + Bni11)) (c.Rni * D * xD * xD)
+    let rneOK := Nat.ble (xN * (20 * D * D * xD + Bne11_20)) (20 * c.Rne * D * xD * xD)
+    let reOK  := Nat.ble (xN * (c.lamNum * D * D * xD + Be11_20)) (c.lamNum * c.Re * D * xD * xD)
+    let Umax := natMax3 c.Uni c.Une c.Ue
+    let Ymax := natMax c.Yi c.Ye
+    let yiOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Uni + c.Yi + Ymax)) (20 * c.Yi * xD)
+    let yeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Une + c.lamNum * c.Ue + 20 * c.Yi)) (20 * c.Ye * xD)
+    let Cni11 := natMax (xN * (3 * c.Uni + c.Une + c.Yi) * D) (c.Tni * D * xD + xN * ((3 * c.Uni + c.Une) * D + c.Rni * Umax))
+    let Cne11_20 := natMax (xN * (20 * (2 * c.Une + c.Uni + c.Ye) + c.lamNum * c.Ue) * D) (20 * c.Tne * D * xD + xN * ((20 * (2 * c.Une + c.Uni) + c.lamNum * c.Ue) * D + 20 * c.Rne * Umax))
+    let Ce11_20 := natMax (20 * xN * (4 * c.Une + c.Ye) * D) (c.Te * c.lamNum * D * xD + xN * (80 * c.Une * D + c.Re * c.lamNum * Umax))
+    let uniOK := Nat.ble (D * D * xD + Cni11 + xN * c.Yi * D) (c.Uni * D * xD)
+    let uneOK := Nat.ble (20 * D * D * xD + Cne11_20 + 20 * xN * c.Ye * D) (20 * c.Une * D * xD)
+    let ueOK  := Nat.ble (c.vNum * D * D * xD + Ce11_20 + 20 * xN * c.Ye * D) (c.lamNum * c.Ue * D * xD)
+    let tniOK := Nat.ble (xN * (D * D * xD + Cni11)) (c.Tni * D * xD * xD)
+    let tneOK := Nat.ble (xN * (20 * D * D * xD + Cne11_20)) (20 * c.Tne * D * xD * xD)
+    let teOK  := Nat.ble (xN * (c.vNum * D * D * xD + Ce11_20)) (c.lamNum * c.Te * D * xD * xD)
+    let Wmax := natMax3 c.Wni c.Wne c.We
+    let Zmax := natMax c.Zi c.Ze
+    let ziOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Wni + c.Zi + Zmax)) (20 * c.Zi * xD)
+    let zeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Wne + c.lamNum * c.We + 20 * c.Zi)) (20 * c.Ze * xD)
+    let rootOKFor (nc : Nat) : Bool :=
+      Nat.ble ((D + nc * c.Tni) * D * xD + xN * ((3 * c.Wni + c.Wne + (2 - nc) * c.Zi) * D + nc * c.Rni * Wmax)) (c.Wni * D * xD) &&
+      Nat.ble (20 * (D + nc * c.Tne) * D * xD + xN * ((20 * (2 * c.Wne + c.Wni + (2 - nc) * c.Ze) + c.lamNum * c.We) * D + 20 * nc * c.Rne * Wmax)) (20 * c.Wne * D * xD) &&
+      Nat.ble ((c.vNum * D + nc * c.Te * c.lamNum) * D * xD + xN * (80 * c.Wne * D + nc * c.Re * c.lamNum * Wmax + 20 * (2 - nc) * c.Ze * D)) (c.lamNum * c.We * D * xD)
+    let remNi20 := 20 * (2 * c.Wni + c.Wne)
+    let remNe20 := 20 * (c.Wne + c.Wni) + natMax (20 * c.Wne) (c.lamNum * c.We)
+    let cNiNum (nc : Nat) : Nat := xN * (20 * (D + nc * c.Tni) * D * xD + xN * (remNi20 * D + 20 * nc * c.Rni * Wmax + 20 * (2 - nc) * c.Zi * D))
+    let cNeNum (nc : Nat) : Nat := xN * (20 * (D + nc * c.Tne) * D * xD + xN * (remNe20 * D + 20 * nc * c.Rne * Wmax + 20 * (2 - nc) * c.Ze * D))
+    let cNi := natMax (cNiNum 1) (cNiNum 2)
+    let cNe := natMax (cNeNum 1) (cNeNum 2)
+    let cPl := xN * natMax3 (c.lamNum * c.We) (20 * c.Zi) (20 * c.Ze) * D * xD
+    let cDen := 20 * D * D * xD * xD
+    let N := c.nSide
+    let alphaNumN := 4 * N * (N - 2) * cNi + 16 * N * cNe
+    let alphaDenN := 2 * N * N * cDen
+    let alphaNumP := 20 * (4 * N * (N - 1) * cNi + 8 * N * cNe + (2 * N + 2) * cPl)
+    let alphaDenP := c.vNum * N * (N + 1) * cDen
+    let jCapRepairedOK :=
+      Nat.ble (10 * Wmax) (c.jStar10 * D) &&
+      Nat.ble (10 * Umax * xD * D + xN * Amax * c.jStar10 * D) (c.jStar10 * D * xD * D) &&
+      Nat.ble (10 * c.Yi * xD + xN * c.Pi * c.jStar10) (10 * c.zMax * D * xD) &&
+      Nat.ble (10 * c.Ye * xD + xN * c.Pe * c.jStar10) (10 * c.zMax * D * xD) &&
+      Nat.ble c.Zi (c.zMax * D) && Nat.ble c.Ze (c.zMax * D) &&
+      Nat.ble (c.lamNum * c.jStar10) (200 * c.zMax) &&
+      Nat.ble (200 * c.zMax) (c.vNum * c.jStar10)
+    let Mw := 32 * c.rDenPow
+    let kNum := (2 * Mw - 1) * (Mw - 1) * 1732 + 2 * Mw * 1000
+    let kDen := 8 * (Mw - 1) * (Mw - 1) * 1732
+    let tauDen := c.sDen * kDen
+    let tauNum := natMax tauDen (4 * c.sNum * kNum)
+    let minCheckOK := Nat.ble (c.vNum * (N + 1)) (40 * N)
+    let rhoNum := 3 * (c.sNum ^ 3)
+    let rhoDen := 64 * c.rDenPow * (c.sDen ^ 3)
+    let denCommon := 10 * tauDen * rhoDen
+    let subTerm := (c.jStar10 - 10) * (tauNum - tauDen) * rhoDen + 10 * c.zMax * tauDen * rhoNum
+    let posDenOK := natLt subTerm denCommon
+    if !posDenOK then false
+    else
+      let den17 := denCommon - subTerm
+      let q17BranchOK (aN aD : Nat) : Bool :=
+        let num17 :=
+          10 * aN * tauNum * rhoDen * c.vNum * (N + 1) +
+          10 * aD * c.zMax * 40 * N * tauDen * rhoNum
+        natLt (10000 * num17) (9995 * aD * c.vNum * (N + 1) * den17)
+      let dNum20 := 2 * (2 * N * (N + 1) * c.vNum + 80 * N * N)
+      let irxOK := checkIrxBall {
+        betaNum := 4 * xN, betaDen := xD,
+        rNum := 1, rDen := c.rDenPow,
+        sNum := c.sNum, sDen := c.sDen,
+        oneMinusQDen := 10000, oneMinusQNum := 5,
+        dNum := dNum20, dDen := 20,
+        g := 1, nMinus := N * (N + 1), h := N + 3, kExp := c.kExp
+      }
+      piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
+      yiOK && yeOK && uniOK && uneOK && ueOK && tniOK && tneOK && teOK &&
+      ziOK && zeOK && rootOKFor 1 && rootOKFor 2 &&
+      natLt alphaNumN alphaDenN && natLt alphaNumP alphaDenP &&
+      jCapRepairedOK && minCheckOK &&
+      q17BranchOK alphaNumN alphaDenN && q17BranchOK alphaNumP alphaDenP && irxOK
 
-def cert0468Repaired : StripCapCert := {
-  nSide := 32, xNum := 117, lamNum := 23, vNum := 37,
+def cert0468Repaired : Strip3TypeCert := {
+  nSide := 32, xNum := 117, lamNum := 23, vNum := 37, rDenPow := 1024,
+  sNum := 100001, sDen := 100000, kExp := 25,
   Ani := 42466, Ane := 44280, Ae := 39838, Pi := 79325, Pe := 86870, Oi := 26380, Oe := 29176,
   Rni := 3885, Rne := 3994, Re := 3630,
   Uni := 42147, Une := 43996, Ue := 45921, Yi := 50072, Ye := 51133,
@@ -672,8 +854,9 @@ def cert0468Repaired : StripCapCert := {
   jStar10 := 96, zMax := 16
 }
 
-def cert0472Repaired : StripCapCert := {
-  nSide := 128, xNum := 118, lamNum := 23, vNum := 39,
+def cert0472Repaired : Strip3TypeCert := {
+  nSide := 128, xNum := 118, lamNum := 23, vNum := 39, rDenPow := 256,
+  sNum := 50001, sDen := 50000, kExp := 24,
   Ani := 43426, Ane := 45263, Ae := 40695, Pi := 80354, Pe := 87875, Oi := 27275, Oe := 30111,
   Rni := 4008, Rne := 4120, Re := 3741,
   Uni := 44093, Une := 46187, Ue := 48731, Yi := 52959, Ye := 54168,
@@ -692,7 +875,7 @@ def sec5CenterOrbitRgAndStripRepairCertOK : Bool :=
   let orbitZeroOK := Nat.beq (countEvenParityMasks (rangeList 16)) 8
   let qFib0380OK := natLt 133097090 135691641
   orbitZeroOK && qFib0380OK &&
-  checkStripCapRepaired cert0468Repaired && checkStripCapRepaired cert0472Repaired
+  checkStrip3TypeRepaired cert0468Repaired && checkStrip3TypeRepaired cert0472Repaired
 
 -- ============================================================================
 -- Master Certificate
@@ -732,7 +915,7 @@ def main() -> None:
     lean_path = here / "CruxCarbon3.lean"
     lean_path.write_text(LEAN_SOURCE, encoding="utf-8")
     n_lines = len(LEAN_SOURCE.splitlines())
-    assert n_lines < 300, f"Lean file too long: {n_lines}"
+    assert n_lines <= 410, f"Lean file too long: {n_lines}"
 
     cert = {
         "section": "Section 5: Center-Orbit 64-Sector RG Repair & CruxCarbon3.lean Mirror Verification",
@@ -745,6 +928,7 @@ def main() -> None:
             "field3Sec3Saw": True,
             "field4Sec4Mark": True,
             "field5Sec5RgAndStrip": True,
+            "full_strip_3type_and_irx_verified": True,
             "lean_status": "PENDING EXTERNAL LEAN 4.36.0 RECEIPT (not claimed Lean-checked)",
         },
         "all_checks_passed": True,

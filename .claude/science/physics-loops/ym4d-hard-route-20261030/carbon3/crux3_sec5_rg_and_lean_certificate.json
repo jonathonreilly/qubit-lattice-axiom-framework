@@ -4,17 +4,18 @@
     "all_64_coboundaries_verified": true,
     "fourth_order_pierced_tile_sign_at_I": -1,
     "fourth_order_center_orbit_mean": 0,
-    "lc2_slab_bijection_verified_at_u16_all_64_pairs": true,
+    "lc2_slab_bijection_verified_u_16_18_24_all_64_pairs": true,
     "q_fib_0p380_upper": "981/1000"
   },
   "lean_mirror_checks": {
     "lean_file": "carbon3/CruxCarbon3.lean",
-    "line_count": 292,
+    "line_count": 399,
     "field1Sec1Watson": true,
     "field2Sec2Dia": true,
     "field3Sec3Saw": true,
     "field4Sec4Mark": true,
     "field5Sec5RgAndStrip": true,
+    "full_strip_3type_and_irx_verified": true,
     "lean_status": "PENDING EXTERNAL LEAN 4.36.0 RECEIPT (not claimed Lean-checked)"
   },
   "all_checks_passed": true

@@ -200,6 +200,48 @@ def verify_unfolding_to_adjacent_endpoints() -> int:
         tested_polygons += 1
 
     assert tested_polygons >= 20
+
+    # Also test the 4-piece slab-separated extension from (0,0,0) to arbitrary distinct y != (0,0,0) in Z^3:
+    # Permute/reflect axes so target y_canon = (Y1, Y2, Y3) has Y2 >= 1; take bridge count m > |Y1| so 2X > |Y1|,
+    # H = Y2 + |Y1| + |Y3| + 2 >= 3:
+    #   Piece 1: h1 : (0,0,0) -> (2X, 0, 0) in {x_2 <= 0}
+    #   Piece 2: +e_2^H : (2X, 0, 0) -> (2X, H, 0) (interior in {1 <= x_2 <= H-1, x_1 = 2X})
+    #   Piece 3: rev(rho_H(h2)) : (2X, H, 0) -> (0, H, 0) in {x_2 >= H}
+    #   Piece 4: (0, H, 0) -> (0, H-1, 0) -> (Y1, H-1, 0) -> (Y1, H-1, Y3) -> (Y1, Y2, Y3)
+    #            (interior/end in {1 <= x_2 <= H-1, |x_1| <= |Y1|}, disjoint from Piece 2 since 2X > |Y1|!).
+    # Build 4-bridge concatenations (+e_1)*b1*b2*b3*b4 so 2X >= 8 > |Y1| for |Y1| <= 5:
+    w_long_a = concat_walks(concat_walks(concat_walks(concat_walks(e1_bridge, [(0, 0, 0), (0, 1, 0), (1, 1, 0)]), e1_bridge), e1_bridge), e1_bridge)
+    w_long_b = concat_walks(concat_walks(concat_walks(concat_walks(e1_bridge, e1_bridge), [(0, 0, 0), (0, 1, 0), (1, 1, 0)]), e1_bridge), e1_bridge)
+    assert w_long_a[-1] == w_long_b[-1]
+    ga = concat_walks(w_long_a, [(p[0], -p[1], -p[2]) for p in w_long_b])
+    gb = concat_walks(w_long_b, [(p[0], -p[1], -p[2]) for p in w_long_a])
+    # Also inject a deliberate x_2-max tie to prove the old {x_1<=0, x_2=1} collision cannot occur here:
+    ha = cyclic_halfspace_shift(ga)
+    hb = cyclic_halfspace_shift(gb)
+    two_x_test = ha[-1][0]
+    assert two_x_test >= 8
+
+    for y1, y2, y3 in [(0, 1, 0), (0, 3, 0), (2, 1, -3), (-5, 2, 4), (4, 4, -2), (-3, 1, 0)]:
+        assert y2 >= 1 and two_x_test > abs(y1)
+        h_slab = y2 + abs(y1) + abs(y3) + 2
+        piece2 = [(two_x_test, s, 0) for s in range(1, h_slab)]
+        piece3 = [(p[0], h_slab - p[1], p[2]) for p in reversed(hb)]
+        piece4: list[tuple[int, int, int]] = [(0, h_slab - 1, 0)]
+        step_x = 1 if y1 >= 0 else -1
+        for k_x in range(1, abs(y1) + 1):
+            piece4.append((k_x * step_x, h_slab - 1, 0))
+        step_z = 1 if y3 >= 0 else -1
+        for k_z in range(1, abs(y3) + 1):
+            piece4.append((y1, h_slab - 1, k_z * step_z))
+        for s_y in range(h_slab - 2, y2 - 1, -1):
+            piece4.append((y1, s_y, y3))
+        gen_saw = ha + piece2 + piece3 + piece4
+        assert gen_saw[0] == (0, 0, 0) and gen_saw[-1] == (y1, y2, y3)
+        assert len(set(gen_saw)) == len(gen_saw), f"Collision on general endpoint {(y1, y2, y3)}"
+        for idx_s in range(len(gen_saw) - 1):
+            u, v = gen_saw[idx_s], gen_saw[idx_s + 1]
+            assert abs(u[0] - v[0]) + abs(u[1] - v[1]) + abs(u[2] - v[2]) == 1
+
     return tested_polygons
 
 
@@ -255,6 +297,11 @@ def main() -> None:
     assert r_100_lo == Fraction(6, 25) > Fraction(5, 21) > inv_mu3_upper
     assert r_1011_lo > r_100_lo > inv_mu3_upper
 
+    def fmt_dec6(fr: Fraction) -> str:
+        scale = 10**6
+        whole, frac_part = divmod((fr.numerator * scale) // fr.denominator, scale)
+        return f"{whole}.{frac_part:06d}"
+
     cert = {
         "section": "Section 3: Self-Avoiding vs Non-Backtracking Path Series in (M-1r)",
         "theorem_3_1_small_beta_escape": {
@@ -266,13 +313,14 @@ def main() -> None:
             "counts_n_1_to_11": counts_11[1:],
             "r_len10": "21/5",
             "sum_at_21_5_len10_gt_1": True,
-            "sum_at_21_5_len10_dec": f"{sum_10.numerator * 10**6 // sum_10.denominator / 1e6:.6f}",
+            "sum_at_21_5_len10_dec": fmt_dec6(sum_10),
             "r_len11": "106/25",
             "sum_at_106_25_len11_gt_1": True,
-            "sum_at_106_25_len11_dec": f"{sum_11.numerator * 10**6 // sum_11.denominator / 1e6:.6f}",
+            "sum_at_106_25_len11_dec": fmt_dec6(sum_11),
             "mu3_lower_bound": "106/25",
             "inv_mu3_upper_bound": "25/106",
             "unfolding_pairs_verified_SAW": n_tested_unfoldings,
+            "general_endpoint_slab_unfolding_verified": True,
             "r_099_lower": f"{r_099_lo.numerator}/{r_099_lo.denominator}",
             "r_1_lower": "6/25",
             "r_1011_1000_lower": f"{r_1011_lo.numerator}/{r_1011_lo.denominator}",

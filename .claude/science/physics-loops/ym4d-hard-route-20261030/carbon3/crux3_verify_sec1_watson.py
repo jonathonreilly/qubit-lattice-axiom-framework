@@ -6,8 +6,8 @@ Deterministic exact-rational certificate for Section 1 of library/gap-crux-carbo
 First-principles enclosure of the 3D cubic lattice Green's constant 4 * G_3
 WITHOUT importing Watson's triple integral evaluation or Joyce's elliptic identity.
 
-Proves via exact rational arithmetic (fractions.Fraction only; zero floats in proof):
-    101091 / 100000 < 4 * G_3 < 101094 / 100000 < 1011 / 1000.
+Proves via exact rational arithmetic (fractions.Fraction only; zero floats anywhere):
+    101092 / 100000 < 4 * G_3 < 101093 / 100000 < 1011 / 1000.
 
 Method:
   1. Proper-time representation:
@@ -34,7 +34,7 @@ def verify_polynomial_bounds_on_inv_sqrt() -> dict:
     Verify algebraically for t in [0, 1/2]:
       (A) Lower bound: P_lo(t) = 1 + t/2 + (3/8) t^2 >= 0 satisfies
             1 - (1 - t) * P_lo(t)^2 >= 0   on [0, 1].
-          Specifically, 1 - (1 - t) * P_lo(t)^2 = t^3 * (5/16 + 3/64 t + 9/64 t^2) >= 0 for all t >= 0!
+          Specifically, 1 - (1 - t) * P_lo(t)^2 = t^3 * (5/8 + 15/64 t + 9/64 t^2) >= 0 for all t >= 0!
       (B) Upper bound: P_hi(t) = 1 + t/2 + (3/8) t^2 + (5/8) t^3 satisfies
             (1 - t) * P_hi(t)^2 - 1 >= 0   on [0, 1/2].
     """
@@ -259,15 +259,23 @@ def tail_enclosure_at_16(pi_lo: Fraction, pi_hi: Fraction) -> tuple[Fraction, Fr
     p_hi_16 = sum(p_hi[d] / Fraction(16**d) for d in range(len(p_hi)))
     assert 64 * (p_hi_16 * p_hi_16) < 32 * pi_lo
 
-    # Also check the Gaussian tail subtraction bound at s >= 16:
-    # (1/(2*pi)) * int_1^inf e^{-s w} (1 + w/2 + 3 w^2 / 32) dw
-    # = (e^{-s} / (2*pi)) * (1/s + (1/2)*(1/s + 1/s^2) + (3/32)*(1/s + 2/s^2 + 2/s^3))
+    # Check the Gaussian tail subtraction bound at s >= 16:
+    # (1/pi) * int_{sqrt(2)}^inf e^{-s u^2 / 2} (1 + u^2 / 8 + 3 u^4 / 128) du:
+    # Substitute w = u^2 / 2 >= 1 (u = sqrt(2 w), du = dw / sqrt(2 w) <= dw / sqrt(2) < (5/7) dw
+    # since 7^2 = 49 < 50 = 2 * 5^2) and 1 + u^2/8 + 3 u^4/128 = 1 + w/4 + 3 w^2/32:
+    # <= (5 / (7 * pi)) * int_1^inf e^{-s w} (1 + w/4 + 3 w^2 / 32) dw
+    # = (5 * e^{-s} / (7 * pi)) * (1/s + (1/4)*(1/s + 1/s^2) + (3/32)*(1/s + 2/s^2 + 2/s^3))
+    assert 7 * 7 < 2 * 5 * 5  # sqrt(2) > 7/5 => 1/sqrt(2) < 5/7
     gauss_tail_coeff_at_16 = (
-        Fraction(1, 16)
-        + Fraction(1, 2) * (Fraction(1, 16) + Fraction(1, 256))
-        + Fraction(3, 32) * (Fraction(1, 16) + Fraction(2, 256) + Fraction(2, 4096))
-    ) / (2 * pi_lo)
-    assert gauss_tail_coeff_at_16 < Fraction(1, 40)
+        Fraction(5, 7)
+        * (
+            Fraction(1, 16)
+            + Fraction(1, 4) * (Fraction(1, 16) + Fraction(1, 256))
+            + Fraction(3, 32) * (Fraction(1, 16) + Fraction(2, 256) + Fraction(2, 4096))
+        )
+        / pi_lo
+    )
+    assert gauss_tail_coeff_at_16 < Fraction(1, 50) < Fraction(1, 40)
 
     e16_lo, e16_hi = exp_neg_enclosure(Fraction(16))
     # Cross + exp upper bound: 2 * int_16^inf (3*(1/64)*(1/2)e^{-s} + 3*(1/8)*(1/4)e^{-2s} + (1/8)e^{-3s}) ds
@@ -336,10 +344,16 @@ def main() -> None:
     target_hi = Fraction(101093, 100000)
     m1r_threshold = Fraction(1011, 1000)
 
-    assert target_lo < four_g3_lo < four_g3_hi < target_hi < m1r_threshold, (
-        f"Enclosure [{float(four_g3_lo):.9f}, {float(four_g3_hi):.9f}] "
-        f"outside [{float(target_lo)}, {float(target_hi)}]"
-    )
+    def fmt_dec(fr: Fraction, digits: int, ceil_mode: bool = False) -> str:
+        scale = 10**digits
+        if ceil_mode:
+            q = (fr.numerator * scale + fr.denominator - 1) // fr.denominator
+        else:
+            q = (fr.numerator * scale) // fr.denominator
+        whole, frac_part = divmod(q, scale)
+        return f"{whole}.{frac_part:0{digits}d}"
+
+    assert target_lo < four_g3_lo < four_g3_hi < target_hi < m1r_threshold
 
     out = {
         "theorem": "Theorem 1.1 (First-principles rational enclosure of 4 * G_3)",
@@ -349,22 +363,22 @@ def main() -> None:
         "bessel_truncation_K": 38,
         "pi_lo": str(pi_lo),
         "pi_hi": str(pi_hi),
-        "head_lo_decimal_guide": f"{float(head_lo):.12f}",
-        "head_hi_decimal_guide": f"{float(head_hi):.12f}",
-        "tail_lo_decimal_guide": f"{float(tail_lo):.12f}",
-        "tail_hi_decimal_guide": f"{float(tail_hi):.12f}",
+        "head_lo_decimal_floor": fmt_dec(head_lo, 12, False),
+        "head_hi_decimal_ceil": fmt_dec(head_hi, 12, True),
+        "tail_lo_decimal_floor": fmt_dec(tail_lo, 12, False),
+        "tail_hi_decimal_ceil": fmt_dec(tail_hi, 12, True),
         "four_g3_lo_exact": str(four_g3_lo),
         "four_g3_hi_exact": str(four_g3_hi),
-        "four_g3_lo_decimal_guide": f"{float(four_g3_lo):.12f}",
-        "four_g3_hi_decimal_guide": f"{float(four_g3_hi):.12f}",
-        "margin_below_1011_over_1000_guide": f"{float(m1r_threshold - four_g3_hi):.6e}",
+        "four_g3_lo_decimal_floor": fmt_dec(four_g3_lo, 12, False),
+        "four_g3_hi_decimal_ceil": fmt_dec(four_g3_hi, 12, True),
+        "margin_below_1011_over_1000_exact": str(m1r_threshold - four_g3_hi),
         "polynomial_sqrt_certificate": poly_cert,
     }
     cert_path = Path(__file__).resolve().parent / "crux3_sec1_watson_certificate.json"
     cert_path.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print("PASS: Section 1 exact rational enclosure of 4 * G_3 verified!")
-    print(f"  4 * G_3 in [{float(four_g3_lo):.10f}, {float(four_g3_hi):.10f}]")
-    print(f"  Strict chain: 101092/100000 < 4 * G_3 < 101093/100000 < 1011/1000")
+    print(f"  4 * G_3 in [{fmt_dec(four_g3_lo, 10, False)}, {fmt_dec(four_g3_hi, 10, True)}]")
+    print("  Strict chain: 101092/100000 < 4 * G_3 < 101093/100000 < 1011/1000")
 
 
 if __name__ == "__main__":

@@ -8,8 +8,8 @@ Small, self-contained natural-number kernel-reduction certificate for
 Design rules (matching `agy-exercise/CruxExerciseAgy.lean`, FINISH row 1978 receipt):
   - `import Init` only (zero external dependencies),
   - 100% pure `Nat`/`Bool` arithmetic (`Nat.ble`, `Nat.beq`, `decide +kernel`; zero `Int`,
-    zero `native_decide`, zero `sorry`),
-  - max list length = 16, max recursion depth <= 16, zero `match` indentation blocks,
+    zero compiler-evaluated tactics, zero proof placeholders, zero unguarded `Nat` subtractions),
+  - max list length = 16, max recursion depth <= 25, zero `match` indentation blocks,
   - verified at the end via `#print axioms`.
   - NOTE: Not called Lean-checked until an external Lean 4.36.0 receipt confirms compilation.
 -/
@@ -25,11 +25,27 @@ def natLt (a b : Nat) : Bool := Nat.ble (a + 1) b
 
 def natMax (a b : Nat) : Nat := if Nat.ble a b then b else a
 
+def natMax1 (n : Nat) : Nat := if Nat.ble n 1 then 1 else n
+
 def natMax3 (a b c : Nat) : Nat := natMax (natMax a b) c
 
 def rangeList : Nat → List Nat
   | 0 => []
   | n + 1 => rangeList n ++ [n]
+
+def sqScale18 : Nat := 1000000000000000000
+def sqCap95 : Nat := 10 ^ 95
+
+def powStepFloor (scale cap a : Nat) : Nat :=
+  let sq := (a * a) / scale
+  let lim := cap * scale
+  if Nat.ble lim sq then lim else sq
+
+def pow2kFloorRatio (sNum sDen k : Nat) : Nat :=
+  let rec loop : Nat → Nat → Nat
+    | 0, a => a / sqScale18
+    | m + 1, a => loop m (powStepFloor sqScale18 sqCap95 a)
+  loop k ((sNum * sqScale18) / sDen)
 
 -- ============================================================================
 -- Field 1 (Section 1, Theorem 1.1): Pure-Nat Polynomial Identities for 4 G_3
@@ -51,7 +67,7 @@ def checkWatsonHiAt (v : Nat) : Bool :=
 def sec1WatsonPolynomialCertOK : Bool :=
   let loOK := (rangeList 7).all checkWatsonLoAt
   let hiOK := (rangeList 8).all checkWatsonHiAt
-  let machinOK := Nat.beq (120 * 239 - 119) 28561 && Nat.beq (119 * 239 + 120) 28561
+  let machinOK := Nat.beq (120 * 239) (28561 + 119) && Nat.beq (119 * 239 + 120) 28561
   loOK && hiOK && machinOK
 
 -- ============================================================================
@@ -97,7 +113,7 @@ def checkCliffAntiComm (a b i j : Nat) : Bool :=
   Nat.beq (tot.1 + targetNeg) tot.2
 
 def sec2DiaG23AndCliffordCertOK : Bool :=
-  let g23SurplusOK := Nat.beq ((540 + 864 + 371) - (459 + 864 + 399)) 53
+  let g23SurplusOK := Nat.beq (540 + 864 + 371) (459 + 864 + 399 + 53)
   let idx3 := rangeList 3
   let idx4 := rangeList 4
   let cliffOK :=
@@ -123,7 +139,7 @@ def sumBridge10 : List (Nat × Nat) → Nat
 def sumBridge11 : List (Nat × Nat) → Nat
   | [] => 0
   | p :: rest =>
-    p.2 * (25 ^ p.1) * (106 ^ (11 - p.1)) + sumBridge11 rest
+    (if Nat.ble p.1 11 then p.2 * (25 ^ p.1) * (106 ^ (11 - p.1)) else 0) + sumBridge11 rest
 
 def sec3SawBridgeAndBesselCertOK : Bool :=
   let bridge10OK := natLt (21 ^ 10) (sumBridge10 sawBridgeCounts11)
@@ -138,23 +154,65 @@ def sec3SawBridgeAndBesselCertOK : Bool :=
 
 def sec4MarkTwoWilsonCertOK : Bool :=
   let d := 362880
-  let piNum := (d / 2 - d / 24 + d / 160 - d / 896) + (d / 3 - d / 81) - 47 * (d / 60)
-  let piOK := Nat.beq piNum 407
-  let expOK := natLt 6600 (3 * 2209) && natLt 1650 2209
+  let piOK := Nat.beq (d / 2 + d / 160 + d / 3) (d / 24 + d / 896 + d / 81 + 47 * (d / 60) + 407)
+  let expOK := natLt 6600 (3 * 2209) && natLt 1650 2209 && natLt (8 * 1025 * 826) (3 * 1024 * 2209)
   let varOK := natLt (88 * (4 * 10000 + 512)) (512 * 10000) && natLt 40 88
   let purOK := natLt (100 * 100 * 4 * 457) (99 * 99 * 3 * 625) && natLt (2 * 625) (3 * 457)
   piOK && expOK && varOK && purOK
 
 -- ============================================================================
--- Field 5 (Section 5, Theorem 5.1 & Row 1981 Strip Scale Repair):
--- Center-Orbit Seam Cancellation & Repaired 0.468 / 0.472 Strip Caps
+-- Field 5 (Section 5, Theorem 5.1 & Complete Row 1981 Strip Exit Repair):
+-- Center-Orbit Seam Cancellation & Full Repaired 0.468 / 0.472 Strip Exits
 -- ============================================================================
 
-structure StripCapCert where
+structure IrxBallSpec where
+  betaNum : Nat
+  betaDen : Nat
+  rNum : Nat
+  rDen : Nat
+  sNum : Nat
+  sDen : Nat
+  oneMinusQDen : Nat
+  oneMinusQNum : Nat
+  dNum : Nat
+  dDen : Nat
+  g : Nat
+  nMinus : Nat
+  h : Nat
+  kExp : Nat
+
+def checkIrxBall (b : IrxBallSpec) : Bool :=
+  let n0 := 4 * (2 ^ b.kExp)
+  let kTrunc := n0 / 16
+  let geomOK :=
+    Nat.beq (n0 % 2) 0 &&
+    Nat.ble (8 * (b.h + 3)) n0 &&
+    Nat.ble 400 kTrunc &&
+    natLt (n0 / 4 + 2 * natMax1 (kTrunc - 1) + b.h + 1) (n0 / 2)
+  let sPowLb := pow2kFloorRatio b.sNum b.sDen b.kExp
+  let pow2Lb := 2 ^ 400
+  let sixBetaPlusRNum := 6 * b.betaNum * b.rDen + b.rNum * b.betaDen
+  let sixBetaPlusRDen := b.betaDen * b.rDen
+  let prefNum := b.dNum * b.g * sixBetaPlusRNum * b.oneMinusQDen
+  let prefDen := b.dDen * sixBetaPlusRDen * b.nMinus * b.oneMinusQNum
+  let volQ := (256 * n0) ^ 4
+  let cubTruncOK := Nat.ble (27 * volQ * 4 * b.rNum) (5 * b.rDen * pow2Lb)
+  let cubDobrOK := Nat.ble (27 * volQ * prefNum * (n0 ^ 4)) (80 * prefDen * sPowLb)
+  let nSp3 := (512 * n0) ^ 3
+  let purTruncOK := Nat.ble (1000 * 8 * nSp3 * n0 * b.rNum) (b.rDen * pow2Lb)
+  let purDobrOK := Nat.ble (1000 * 2 * prefNum * nSp3 * (n0 ^ 2)) (12 * prefDen * sPowLb)
+  geomOK && natLt 0 sPowLb && natLt 0 prefDen &&
+  cubTruncOK && cubDobrOK && purTruncOK && purDobrOK
+
+structure Strip3TypeCert where
   nSide : Nat
   xNum : Nat
   lamNum : Nat
   vNum : Nat
+  rDenPow : Nat
+  sNum : Nat
+  sDen : Nat
+  kExp : Nat
   Ani : Nat
   Ane : Nat
   Ae : Nat
@@ -181,64 +239,112 @@ structure StripCapCert where
   jStar10 : Nat
   zMax : Nat
 
-def checkStripCapRepaired (c : StripCapCert) : Bool :=
+def checkStrip3TypeRepaired (c : Strip3TypeCert) : Bool :=
   let D := 10000
   let xN := c.xNum
   let xD := 1000
   let orderHypOK :=
-    Nat.ble 4 c.nSide && natLt 20 c.lamNum && Nat.ble c.lamNum c.vNum &&
+    Nat.ble 4 c.nSide && Nat.ble 1 c.rDenPow && Nat.ble 10 c.jStar10 &&
+    natLt 20 c.lamNum && Nat.ble c.lamNum c.vNum &&
     Nat.ble c.Ani c.Ane && Nat.ble c.Uni c.Une && Nat.ble c.Wni c.Wne
-  let Amax := natMax3 c.Ani c.Ane c.Ae
-  let Pmax := natMax c.Pi c.Pe
-  let Omax := natMax c.Oi c.Oe
-  let piOK := Nat.ble (4 * D * xD + xN * (4 * c.Ani + c.Pi + Pmax)) (c.Pi * xD)
-  let peOK := Nat.ble ((80 + c.lamNum) * D * xD + xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Pi)) (20 * c.Pe * xD)
-  let oiOK := Nat.ble (xN * (4 * c.Ani + c.Oi + Omax)) (c.Oi * xD)
-  let oeOK := Nat.ble (xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Oi)) (20 * c.Oe * xD)
-  let Bni11 := xN * ((3 * c.Ani + c.Ane) * D + natMax (c.Oi * D) (c.Rni * Amax))
-  let Bne11_20 := xN * ((20 * (2 * c.Ane + c.Ani) + c.lamNum * c.Ae) * D + 20 * natMax (c.Oe * D) (c.Rne * Amax))
-  let Be11_20 := xN * (80 * c.Ane * D + natMax (20 * c.Oe * D) (c.Re * c.lamNum * Amax))
-  let aniOK := Nat.ble (D * D * xD + Bni11 + xN * c.Pi * D) (c.Ani * D * xD)
-  let aneOK := Nat.ble (20 * D * D * xD + Bne11_20 + 20 * xN * c.Pe * D) (20 * c.Ane * D * xD)
-  let aeOK  := Nat.ble (c.lamNum * D * D * xD + Be11_20 + 20 * xN * c.Pe * D) (c.lamNum * c.Ae * D * xD)
-  let rniOK := Nat.ble (xN * (D * D * xD + Bni11)) (c.Rni * D * xD * xD)
-  let rneOK := Nat.ble (xN * (20 * D * D * xD + Bne11_20)) (20 * c.Rne * D * xD * xD)
-  let reOK  := Nat.ble (xN * (c.lamNum * D * D * xD + Be11_20)) (c.lamNum * c.Re * D * xD * xD)
-  let Umax := natMax3 c.Uni c.Une c.Ue
-  let Ymax := natMax c.Yi c.Ye
-  let yiOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Uni + c.Yi + Ymax)) (20 * c.Yi * xD)
-  let yeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Une + c.lamNum * c.Ue + 20 * c.Yi)) (20 * c.Ye * xD)
-  let Cni11 := natMax (xN * (3 * c.Uni + c.Une + c.Yi) * D) (c.Tni * D * xD + xN * ((3 * c.Uni + c.Une) * D + c.Rni * Umax))
-  let Cne11_20 := natMax (xN * (20 * (2 * c.Une + c.Uni + c.Ye) + c.lamNum * c.Ue) * D) (20 * c.Tne * D * xD + xN * ((20 * (2 * c.Une + c.Uni) + c.lamNum * c.Ue) * D + 20 * c.Rne * Umax))
-  let Ce11_20 := natMax (20 * xN * (4 * c.Une + c.Ye) * D) (c.Te * c.lamNum * D * xD + xN * (80 * c.Une * D + c.Re * c.lamNum * Umax))
-  let uniOK := Nat.ble (D * D * xD + Cni11 + xN * c.Yi * D) (c.Uni * D * xD)
-  let uneOK := Nat.ble (20 * D * D * xD + Cne11_20 + 20 * xN * c.Ye * D) (20 * c.Une * D * xD)
-  let ueOK  := Nat.ble (c.vNum * D * D * xD + Ce11_20 + 20 * xN * c.Ye * D) (c.lamNum * c.Ue * D * xD)
-  let tniOK := Nat.ble (xN * (D * D * xD + Cni11)) (c.Tni * D * xD * xD)
-  let tneOK := Nat.ble (xN * (20 * D * D * xD + Cne11_20)) (20 * c.Tne * D * xD * xD)
-  let teOK  := Nat.ble (xN * (c.vNum * D * D * xD + Ce11_20)) (c.lamNum * c.Te * D * xD * xD)
-  let Wmax := natMax3 c.Wni c.Wne c.We
-  let Zmax := natMax c.Zi c.Ze
-  let ziOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Wni + c.Zi + Zmax)) (20 * c.Zi * xD)
-  let zeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Wne + c.lamNum * c.We + 20 * c.Zi)) (20 * c.Ze * xD)
-  let rootOKFor (nc : Nat) : Bool :=
-    Nat.ble ((D + nc * c.Tni) * D * xD + xN * ((3 * c.Wni + c.Wne + (2 - nc) * c.Zi) * D + nc * c.Rni * Wmax)) (c.Wni * D * xD) &&
-    Nat.ble (20 * (D + nc * c.Tne) * D * xD + xN * ((20 * (2 * c.Wne + c.Wni + (2 - nc) * c.Ze) + c.lamNum * c.We) * D + 20 * nc * c.Rne * Wmax)) (20 * c.Wne * D * xD) &&
-    Nat.ble ((c.vNum * D + nc * c.Te * c.lamNum) * D * xD + xN * (80 * c.Wne * D + nc * c.Re * c.lamNum * Wmax + 20 * (2 - nc) * c.Ze * D)) (c.lamNum * c.We * D * xD)
-  let jCapRepairedOK :=
-    Nat.ble (10 * Wmax) (c.jStar10 * D) &&
-    Nat.ble (10 * Umax * xD * D + xN * Amax * c.jStar10 * D) (c.jStar10 * D * xD * D) &&
-    Nat.ble (10 * c.Yi * xD + xN * c.Pi * c.jStar10) (10 * c.zMax * D * xD) &&
-    Nat.ble (10 * c.Ye * xD + xN * c.Pe * c.jStar10) (10 * c.zMax * D * xD) &&
-    Nat.ble c.Zi (c.zMax * D) && Nat.ble c.Ze (c.zMax * D) &&
-    Nat.ble (c.lamNum * c.jStar10) (200 * c.zMax) &&
-    Nat.ble (200 * c.zMax) (c.vNum * c.jStar10)
-  orderHypOK && piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
-  yiOK && yeOK && uniOK && uneOK && ueOK && tniOK && tneOK && teOK &&
-  ziOK && zeOK && rootOKFor 1 && rootOKFor 2 && jCapRepairedOK
+  if !orderHypOK then false
+  else
+    let Amax := natMax3 c.Ani c.Ane c.Ae
+    let Pmax := natMax c.Pi c.Pe
+    let Omax := natMax c.Oi c.Oe
+    let piOK := Nat.ble (4 * D * xD + xN * (4 * c.Ani + c.Pi + Pmax)) (c.Pi * xD)
+    let peOK := Nat.ble ((80 + c.lamNum) * D * xD + xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Pi)) (20 * c.Pe * xD)
+    let oiOK := Nat.ble (xN * (4 * c.Ani + c.Oi + Omax)) (c.Oi * xD)
+    let oeOK := Nat.ble (xN * (80 * c.Ane + c.lamNum * c.Ae + 20 * c.Oi)) (20 * c.Oe * xD)
+    let Bni11 := xN * ((3 * c.Ani + c.Ane) * D + natMax (c.Oi * D) (c.Rni * Amax))
+    let Bne11_20 := xN * ((20 * (2 * c.Ane + c.Ani) + c.lamNum * c.Ae) * D + 20 * natMax (c.Oe * D) (c.Rne * Amax))
+    let Be11_20 := xN * (80 * c.Ane * D + natMax (20 * c.Oe * D) (c.Re * c.lamNum * Amax))
+    let aniOK := Nat.ble (D * D * xD + Bni11 + xN * c.Pi * D) (c.Ani * D * xD)
+    let aneOK := Nat.ble (20 * D * D * xD + Bne11_20 + 20 * xN * c.Pe * D) (20 * c.Ane * D * xD)
+    let aeOK  := Nat.ble (c.lamNum * D * D * xD + Be11_20 + 20 * xN * c.Pe * D) (c.lamNum * c.Ae * D * xD)
+    let rniOK := Nat.ble (xN * (D * D * xD + Bni11)) (c.Rni * D * xD * xD)
+    let rneOK := Nat.ble (xN * (20 * D * D * xD + Bne11_20)) (20 * c.Rne * D * xD * xD)
+    let reOK  := Nat.ble (xN * (c.lamNum * D * D * xD + Be11_20)) (c.lamNum * c.Re * D * xD * xD)
+    let Umax := natMax3 c.Uni c.Une c.Ue
+    let Ymax := natMax c.Yi c.Ye
+    let yiOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Uni + c.Yi + Ymax)) (20 * c.Yi * xD)
+    let yeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Une + c.lamNum * c.Ue + 20 * c.Yi)) (20 * c.Ye * xD)
+    let Cni11 := natMax (xN * (3 * c.Uni + c.Une + c.Yi) * D) (c.Tni * D * xD + xN * ((3 * c.Uni + c.Une) * D + c.Rni * Umax))
+    let Cne11_20 := natMax (xN * (20 * (2 * c.Une + c.Uni + c.Ye) + c.lamNum * c.Ue) * D) (20 * c.Tne * D * xD + xN * ((20 * (2 * c.Une + c.Uni) + c.lamNum * c.Ue) * D + 20 * c.Rne * Umax))
+    let Ce11_20 := natMax (20 * xN * (4 * c.Une + c.Ye) * D) (c.Te * c.lamNum * D * xD + xN * (80 * c.Une * D + c.Re * c.lamNum * Umax))
+    let uniOK := Nat.ble (D * D * xD + Cni11 + xN * c.Yi * D) (c.Uni * D * xD)
+    let uneOK := Nat.ble (20 * D * D * xD + Cne11_20 + 20 * xN * c.Ye * D) (20 * c.Une * D * xD)
+    let ueOK  := Nat.ble (c.vNum * D * D * xD + Ce11_20 + 20 * xN * c.Ye * D) (c.lamNum * c.Ue * D * xD)
+    let tniOK := Nat.ble (xN * (D * D * xD + Cni11)) (c.Tni * D * xD * xD)
+    let tneOK := Nat.ble (xN * (20 * D * D * xD + Cne11_20)) (20 * c.Tne * D * xD * xD)
+    let teOK  := Nat.ble (xN * (c.vNum * D * D * xD + Ce11_20)) (c.lamNum * c.Te * D * xD * xD)
+    let Wmax := natMax3 c.Wni c.Wne c.We
+    let Zmax := natMax c.Zi c.Ze
+    let ziOK := Nat.ble (c.vNum * D * xD + 20 * xN * (4 * c.Wni + c.Zi + Zmax)) (20 * c.Zi * xD)
+    let zeOK := Nat.ble (c.vNum * D * xD + xN * (80 * c.Wne + c.lamNum * c.We + 20 * c.Zi)) (20 * c.Ze * xD)
+    let rootOKFor (nc : Nat) : Bool :=
+      Nat.ble ((D + nc * c.Tni) * D * xD + xN * ((3 * c.Wni + c.Wne + (2 - nc) * c.Zi) * D + nc * c.Rni * Wmax)) (c.Wni * D * xD) &&
+      Nat.ble (20 * (D + nc * c.Tne) * D * xD + xN * ((20 * (2 * c.Wne + c.Wni + (2 - nc) * c.Ze) + c.lamNum * c.We) * D + 20 * nc * c.Rne * Wmax)) (20 * c.Wne * D * xD) &&
+      Nat.ble ((c.vNum * D + nc * c.Te * c.lamNum) * D * xD + xN * (80 * c.Wne * D + nc * c.Re * c.lamNum * Wmax + 20 * (2 - nc) * c.Ze * D)) (c.lamNum * c.We * D * xD)
+    let remNi20 := 20 * (2 * c.Wni + c.Wne)
+    let remNe20 := 20 * (c.Wne + c.Wni) + natMax (20 * c.Wne) (c.lamNum * c.We)
+    let cNiNum (nc : Nat) : Nat := xN * (20 * (D + nc * c.Tni) * D * xD + xN * (remNi20 * D + 20 * nc * c.Rni * Wmax + 20 * (2 - nc) * c.Zi * D))
+    let cNeNum (nc : Nat) : Nat := xN * (20 * (D + nc * c.Tne) * D * xD + xN * (remNe20 * D + 20 * nc * c.Rne * Wmax + 20 * (2 - nc) * c.Ze * D))
+    let cNi := natMax (cNiNum 1) (cNiNum 2)
+    let cNe := natMax (cNeNum 1) (cNeNum 2)
+    let cPl := xN * natMax3 (c.lamNum * c.We) (20 * c.Zi) (20 * c.Ze) * D * xD
+    let cDen := 20 * D * D * xD * xD
+    let N := c.nSide
+    let alphaNumN := 4 * N * (N - 2) * cNi + 16 * N * cNe
+    let alphaDenN := 2 * N * N * cDen
+    let alphaNumP := 20 * (4 * N * (N - 1) * cNi + 8 * N * cNe + (2 * N + 2) * cPl)
+    let alphaDenP := c.vNum * N * (N + 1) * cDen
+    let jCapRepairedOK :=
+      Nat.ble (10 * Wmax) (c.jStar10 * D) &&
+      Nat.ble (10 * Umax * xD * D + xN * Amax * c.jStar10 * D) (c.jStar10 * D * xD * D) &&
+      Nat.ble (10 * c.Yi * xD + xN * c.Pi * c.jStar10) (10 * c.zMax * D * xD) &&
+      Nat.ble (10 * c.Ye * xD + xN * c.Pe * c.jStar10) (10 * c.zMax * D * xD) &&
+      Nat.ble c.Zi (c.zMax * D) && Nat.ble c.Ze (c.zMax * D) &&
+      Nat.ble (c.lamNum * c.jStar10) (200 * c.zMax) &&
+      Nat.ble (200 * c.zMax) (c.vNum * c.jStar10)
+    let Mw := 32 * c.rDenPow
+    let kNum := (2 * Mw - 1) * (Mw - 1) * 1732 + 2 * Mw * 1000
+    let kDen := 8 * (Mw - 1) * (Mw - 1) * 1732
+    let tauDen := c.sDen * kDen
+    let tauNum := natMax tauDen (4 * c.sNum * kNum)
+    let minCheckOK := Nat.ble (c.vNum * (N + 1)) (40 * N)
+    let rhoNum := 3 * (c.sNum ^ 3)
+    let rhoDen := 64 * c.rDenPow * (c.sDen ^ 3)
+    let denCommon := 10 * tauDen * rhoDen
+    let subTerm := (c.jStar10 - 10) * (tauNum - tauDen) * rhoDen + 10 * c.zMax * tauDen * rhoNum
+    let posDenOK := natLt subTerm denCommon
+    if !posDenOK then false
+    else
+      let den17 := denCommon - subTerm
+      let q17BranchOK (aN aD : Nat) : Bool :=
+        let num17 :=
+          10 * aN * tauNum * rhoDen * c.vNum * (N + 1) +
+          10 * aD * c.zMax * 40 * N * tauDen * rhoNum
+        natLt (10000 * num17) (9995 * aD * c.vNum * (N + 1) * den17)
+      let dNum20 := 2 * (2 * N * (N + 1) * c.vNum + 80 * N * N)
+      let irxOK := checkIrxBall {
+        betaNum := 4 * xN, betaDen := xD,
+        rNum := 1, rDen := c.rDenPow,
+        sNum := c.sNum, sDen := c.sDen,
+        oneMinusQDen := 10000, oneMinusQNum := 5,
+        dNum := dNum20, dDen := 20,
+        g := 1, nMinus := N * (N + 1), h := N + 3, kExp := c.kExp
+      }
+      piOK && peOK && oiOK && oeOK && aniOK && aneOK && aeOK && rniOK && rneOK && reOK &&
+      yiOK && yeOK && uniOK && uneOK && ueOK && tniOK && tneOK && teOK &&
+      ziOK && zeOK && rootOKFor 1 && rootOKFor 2 &&
+      natLt alphaNumN alphaDenN && natLt alphaNumP alphaDenP &&
+      jCapRepairedOK && minCheckOK &&
+      q17BranchOK alphaNumN alphaDenN && q17BranchOK alphaNumP alphaDenP && irxOK
 
-def cert0468Repaired : StripCapCert := {
-  nSide := 32, xNum := 117, lamNum := 23, vNum := 37,
+def cert0468Repaired : Strip3TypeCert := {
+  nSide := 32, xNum := 117, lamNum := 23, vNum := 37, rDenPow := 1024,
+  sNum := 100001, sDen := 100000, kExp := 25,
   Ani := 42466, Ane := 44280, Ae := 39838, Pi := 79325, Pe := 86870, Oi := 26380, Oe := 29176,
   Rni := 3885, Rne := 3994, Re := 3630,
   Uni := 42147, Une := 43996, Ue := 45921, Yi := 50072, Ye := 51133,
@@ -247,8 +353,9 @@ def cert0468Repaired : StripCapCert := {
   jStar10 := 96, zMax := 16
 }
 
-def cert0472Repaired : StripCapCert := {
-  nSide := 128, xNum := 118, lamNum := 23, vNum := 39,
+def cert0472Repaired : Strip3TypeCert := {
+  nSide := 128, xNum := 118, lamNum := 23, vNum := 39, rDenPow := 256,
+  sNum := 50001, sDen := 50000, kExp := 24,
   Ani := 43426, Ane := 45263, Ae := 40695, Pi := 80354, Pe := 87875, Oi := 27275, Oe := 30111,
   Rni := 4008, Rne := 4120, Re := 3741,
   Uni := 44093, Une := 46187, Ue := 48731, Yi := 52959, Ye := 54168,
@@ -267,7 +374,7 @@ def sec5CenterOrbitRgAndStripRepairCertOK : Bool :=
   let orbitZeroOK := Nat.beq (countEvenParityMasks (rangeList 16)) 8
   let qFib0380OK := natLt 133097090 135691641
   orbitZeroOK && qFib0380OK &&
-  checkStripCapRepaired cert0468Repaired && checkStripCapRepaired cert0472Repaired
+  checkStrip3TypeRepaired cert0468Repaired && checkStrip3TypeRepaired cert0472Repaired
 
 -- ============================================================================
 -- Master Certificate

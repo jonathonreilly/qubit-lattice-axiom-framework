@@ -1,5 +1,5 @@
 {
-  "section": "Section 5: Center-Orbit 64-Sector RG Repair & CruxCarbon3.lean Mirror Verification",
+  "section": "Section 5 & Lean Mirror: Center-Orbit 64-Sector RG Repair & CruxCarbon3.lean (Fields 1-8)",
   "rg_64_sector_repair": {
     "all_64_coboundaries_verified": true,
     "fourth_order_pierced_tile_sign_at_I": -1,
@@ -9,12 +9,15 @@
   },
   "lean_mirror_checks": {
     "lean_file": "carbon3/CruxCarbon3.lean",
-    "line_count": 399,
+    "line_count": 493,
     "field1Sec1Watson": true,
     "field2Sec2Dia": true,
     "field3Sec3Saw": true,
     "field4Sec4Mark": true,
     "field5Sec5RgAndStrip": true,
+    "field6Sec6Strong": true,
+    "field7Sec7RgEntry": true,
+    "field8Sec8Chromatic": true,
     "full_strip_3type_and_irx_verified": true,
     "lean_status": "PENDING EXTERNAL LEAN 4.36.0 RECEIPT (not claimed Lean-checked)"
   },

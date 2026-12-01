@@ -2,7 +2,7 @@ import Init
 
 /-!
 Small, self-contained natural-number kernel-reduction certificate for
-`library/gap-crux-carbon3.md` (Sections 1–5), generated and dual-verified by
+`library/gap-crux-carbon3.md` (Sections 1–8), generated and dual-verified by
 `carbon3/crux3_verify_sec5_rg_and_lean.py`.
 
 Design rules (matching `agy-exercise/CruxExerciseAgy.lean`, FINISH row 1978 receipt):
@@ -377,6 +377,94 @@ def sec5CenterOrbitRgAndStripRepairCertOK : Bool :=
   checkStrip3TypeRepaired cert0468Repaired && checkStrip3TypeRepaired cert0472Repaired
 
 -- ============================================================================
+-- Field 6 (Section 6, Lemma 6.1 & Theorem 6.2):
+-- Bessel Curvature Polynomial Identity & Q_{8x8} (0.4920) / Q_{12x12} (0.5000) IR-X Exits
+-- ============================================================================
+
+def checkLemma61CurvPolyAt (k : Nat) : Bool :=
+  let j := k + 1
+  let lhs := (j + 2) * (j + 3) * (j + 3) * (j + 4)
+  let rhs := 24 * (2 * j + 3) + 6 * j * (j + 3) * (j + 4) + j * k * (j * j + 7 * j + 18)
+  Nat.beq lhs rhs
+
+def irxSpecQ8x8At04920 : IrxBallSpec := {
+  betaNum := 123, betaDen := 250, rNum := 3, rDen := 25600000,
+  sNum := 88003, sDen := 88000, oneMinusQDen := 2000, oneMinusQNum := 3,
+  dNum := 25256, dDen := 25, g := 1, nMinus := 72, h := 11, kExp := 28
+}
+
+def irxSpecQ12x12At05000 : IrxBallSpec := {
+  betaNum := 1, betaDen := 2, rNum := 1, rDen := 9472000,
+  sNum := 20001, sDen := 20000, oneMinusQDen := 1000, oneMinusQNum := 3,
+  dNum := 57036, dDen := 25, g := 1, nMinus := 156, h := 15, kExp := 28
+}
+
+def sec6StrongAlternatingStarCertOK : Bool :=
+  let polyOK := (rangeList 8).all checkLemma61CurvPolyAt
+  let qMarginsOK := natLt (398590533 * 1000) (997 * 400000000) && natLt (3575162633 * 500) (497 * 3600000000)
+  polyOK && qMarginsOK && checkIrxBall irxSpecQ8x8At04920 && checkIrxBall irxSpecQ12x12At05000
+
+-- ============================================================================
+-- Field 7 (Section 7, Theorem 7.1): Shell Budget & L_c=2 RG Entry Ordering to 3/10
+-- ============================================================================
+
+def sec7RgEntry0300CertOK : Bool :=
+  let shellPowOK := natLt (5 * (501 ^ 4)) (6 * (500 ^ 4))
+  let qSurvOK := natLt (242094171069 * 100) (61 * 399746591800) && natLt (352360559 * 4) (3 * 500212165)
+  let orderOK :=
+    natLt (21 * 9) (2 * 100) && natLt (2 * 4) (1 * 9) &&
+    natLt (1 * 250) (69 * 4) && natLt (69 * 27) (8 * 250) && natLt (8 * 10) (3 * 27)
+  shellPowOK && qSurvOK && orderOK
+
+-- ============================================================================
+-- Field 8 (Section 8, Theorems 8.1 & 8.2):
+-- Klein-K_4 4-Chromatic Plaquette-Rainbow Partition on (Z/2Z)^4 & Two-Wilson Constants
+-- ============================================================================
+
+def chiColorZ24 (x mu : Nat) : Nat :=
+  let x0 := x % 2
+  let x1 := (x / 2) % 2
+  let x2 := (x / 4) % 2
+  let x3 := (x / 8) % 2
+  if Nat.beq mu 0 then 2 * ((x1 + x3) % 2) + ((x2 + x3) % 2)
+  else if Nat.beq mu 1 then 2 * ((x0 + x2) % 2) + ((x2 + x3 + 1) % 2)
+  else if Nat.beq mu 2 then 2 * ((x1 + x3 + 1) % 2) + ((x0 + x1 + 1) % 2)
+  else 2 * ((x0 + x2 + 1) % 2) + ((x0 + x1) % 2)
+
+def flipSiteBitZ24 (x mu : Nat) : Nat :=
+  let b0 := (x % 2 + (if Nat.beq mu 0 then 1 else 0)) % 2
+  let b1 := ((x / 2) % 2 + (if Nat.beq mu 1 then 1 else 0)) % 2
+  let b2 := ((x / 4) % 2 + (if Nat.beq mu 2 then 1 else 0)) % 2
+  let b3 := ((x / 8) % 2 + (if Nat.beq mu 3 then 1 else 0)) % 2
+  b0 + 2 * b1 + 4 * b2 + 8 * b3
+
+def countEdgesOfColorOnSites (c : Nat) : List Nat → Nat
+  | [] => 0
+  | x :: rest =>
+    (if Nat.beq (chiColorZ24 x 0) c then 1 else 0) + (if Nat.beq (chiColorZ24 x 1) c then 1 else 0) +
+    (if Nat.beq (chiColorZ24 x 2) c then 1 else 0) + (if Nat.beq (chiColorZ24 x 3) c then 1 else 0) +
+    countEdgesOfColorOnSites c rest
+
+def checkPlaquetteRainbowZ24 (x mu nu : Nat) : Bool :=
+  if natLt mu nu then
+    let xm := flipSiteBitZ24 x mu
+    let xn := flipSiteBitZ24 x nu
+    let mask := (2 ^ chiColorZ24 x mu) + (2 ^ chiColorZ24 xm nu) + (2 ^ chiColorZ24 xn mu) + (2 ^ chiColorZ24 x nu)
+    Nat.beq mask 15
+  else true
+
+def sec8ChromaticRainbowCertOK : Bool :=
+  let sites16 := rangeList 16
+  let dirs4 := rangeList 4
+  let countsOK := dirs4.all (fun c => Nat.beq (countEdgesOfColorOnSites c sites16) 16)
+  let rainbowOK :=
+    sites16.all (fun x =>
+      dirs4.all (fun mu =>
+        dirs4.all (fun nu => checkPlaquetteRainbowZ24 x mu nu)))
+  let expConstsOK := natLt (271 * 720) (1957 * 100) && natLt (128 * (100 ^ 5)) (271 ^ 5) && natLt 216 225
+  countsOK && rainbowOK && expConstsOK
+
+-- ============================================================================
 -- Master Certificate
 -- ============================================================================
 
@@ -386,6 +474,9 @@ structure CruxCarbon3MasterCertificate : Prop where
   field3Sec3Saw : sec3SawBridgeAndBesselCertOK = true
   field4Sec4Mark : sec4MarkTwoWilsonCertOK = true
   field5Sec5RgAndStrip : sec5CenterOrbitRgAndStripRepairCertOK = true
+  field6Sec6Strong : sec6StrongAlternatingStarCertOK = true
+  field7Sec7RgEntry : sec7RgEntry0300CertOK = true
+  field8Sec8Chromatic : sec8ChromaticRainbowCertOK = true
 
 theorem crux_carbon3_master_certificate : CruxCarbon3MasterCertificate where
   field1Sec1Watson := by decide +kernel
@@ -393,6 +484,9 @@ theorem crux_carbon3_master_certificate : CruxCarbon3MasterCertificate where
   field3Sec3Saw := by decide +kernel
   field4Sec4Mark := by decide +kernel
   field5Sec5RgAndStrip := by decide +kernel
+  field6Sec6Strong := by decide +kernel
+  field7Sec7RgEntry := by decide +kernel
+  field8Sec8Chromatic := by decide +kernel
 
 end CruxCarbon3
 

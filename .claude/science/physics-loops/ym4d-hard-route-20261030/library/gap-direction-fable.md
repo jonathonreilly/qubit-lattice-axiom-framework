@@ -56,6 +56,7 @@ renormalization-group structure is Balaban's. Rows of FINISH.md are cited by num
   (`gap-cuttyp-max.md` Proposition M and Lemma W), C5 of `gap-invent-selective-max.md`
   L117-L119, and row 834's open inequality. Sections 4, 6, 7 and the summary were
   corrected to say so. Lemma FLOOR-C added.
+- 00:55Z. Final corrections; the RESULT line rewritten. Run ends.
 - Two float guide runs were made, each about a second, under the numeric lock. They
   are guides and carry no step. No Lean was written. All times are from date -u.
 
@@ -232,7 +233,7 @@ response of the Wilson plaquette, as matrices. Section 6 builds it.
 
 **D4. What I do not claim.** I do not claim that this line reaches the target. I do
 not claim that (T-a) to (T-c) compose. The second component, the multi-scale step, is
-the crux lemma (DIA) of row 859. Its linear half is proved in 6.5 (Lemma FLOOR-C).
+the crux lemma (DIA) of row 859. Its linear half is proved in 6.4 (Lemma FLOOR-C).
 Its non-linear half is open, here as on file.
 
 ## 5. The first lemma of the line, and its kill tests
@@ -621,7 +622,8 @@ line is ARGUED; none is a proof.**
   proved constraints on any proof: it is the step that must read the group and the
   dimension (twin lines of 6.3 and 6.5); it is not a pointwise convexity step (Lemma
   SPEC); it is not a one-scale transmission bound (Proposition LIMIT). I did not
-  attack it.
+  attack it. Row 936 names a necessary statement of the same kind for a cut, (OD),
+  the decay of the replica overlap, and leaves it open (`gap-cuttyp-max.md` Section 6).
 - (O2) Part (T-b): a chessboard bound for products of local functions of the
   frustration field D_P under the Wilson law, with constants. Its events are symmetric
   under the reflection that exchanges the two slices, so the estimate has the standard

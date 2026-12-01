@@ -1,0 +1,3 @@
+# Raw sample arrays (*.npz, about 205 MB) were removed from the branch head on 2026-12-01 by the lead;
+# they remain in history at commit ac961a86d and can be regenerated with run.sh.
+*.npz

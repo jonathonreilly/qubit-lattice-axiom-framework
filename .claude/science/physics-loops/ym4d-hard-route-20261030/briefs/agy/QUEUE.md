@@ -78,7 +78,7 @@ Create the output file first and write your work into it as you go. Say which st
 
 ---
 
-## Q4 [in progress 2026-12-01T20:54Z]
+## Q4 [done 2026-12-01T21:11Z]
 
 - **Model:** Neon, highest thinking (max effort).
 - **Output:** `library/gap-approach-eval-neon.md`. Put any code or data under `agy-q4/`.

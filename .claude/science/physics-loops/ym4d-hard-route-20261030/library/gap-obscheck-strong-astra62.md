@@ -181,3 +181,51 @@ For a formal use, retain the exit status and printed axiom lists. The trusted co
 | S5 | **HOLDS WITH CORRECTION** as a research ranking. Exhaustive exclusion **FAILS**. | F1/F2 bind specified matrices or prices. F3/F4 bind specified series or norms. F5 needs more than RP. F6 gives a witness disjunction. F7 counts a full basis. F8–F12 require the individual premises in their rows above. | Section 3 and RESULT of row 1867, the band split, middle-arch 209–218,242,308, FINISH 1888/1927 and the DIM/OS summaries. | F6/F10 analytic implications. F7 dimension by hand, decimal size checked exactly. No validated numerical estimator of a whole family’s failure. | Retain transport as one candidate. Restore structured finite certificates, alternative contractions, action-dependent RP estimates and other families wherever the ranking alone excluded them. |
 
 RESULT: G1 loses its numerical veto. S1 excludes all-pinnings raw-link mixing. S2 retains the one-link floor and the two specified rule ceilings. S5 ranks candidates but closes no tool family. No band endpoint moves and this re-check grants no status. The new finite Lean statements await the lead's replay.
+
+## Regenerated files (row 2031)
+
+### Repo search
+
+At `7b6536ef6` the target-specific prior note and the four support files were absent. The registry has no entry for this regeneration. The November 8 digest covers thirteen earlier tasks. The row 2031 brief cites row 2022 as its source.
+
+- I searched Markdown and TeX on `origin/main`, `pr/10114`, `pr/10133`, `pr/10134` and `pr/10141` for `obscheck-strong`, `PathCounts.lean`, `digitsFit`, `obstruction_0p5466` and `crux3_verify_sec1_watson`. There were no hits.
+- A bounded search for “Watson integral”, “even subgraphs”, “path floor”, “pinned rung” and “two-weight purity” found related statements. On main, `docs/LATTICE_GREENS_1_OVER_R_FROM_HEAT_KERNEL_RESOLVENT_THEOREM_NOTE_2026-06-07.md:94–100` gives the Bessel heat-kernel integral and quotes `G(0) = 0.252731…`. It gives no enclosure at the precision used here. The two-plaquette note `docs/SU2_FIVE_STATE_TWO_PLAQUETTE_GAUGE_SECTOR_BOUNDED_THEOREM_NOTE_2026-11-07.md:107–111` and `.claude/science/physics-loops/gb1-cf-pair-20261107/CHECKER.md:82` count four even subgraphs from cycle rank two. On PR 10114, `.claude/science/toe-ruleset-20261021/agents/ym4d-proof/PROOF.md:3420` counts two on a six-cycle. F7 uses `v = 108` on a different graph.
+- In this lane, `strong-planar-check-opus/obstruction_0p5466.py` and its log give seven coefficient bounds and the rational iteration. `ym4d-strong-planar/PathFloor.lean` checks the recursion on supplied coefficients. Row 2031 restores the graph check that supplies them. Carbon's `carbon3/crux3_verify_sec1_watson.py` gives the analytic tail coefficients. Sussman and Alpoge's outline, written with Claude and Codex, gives the one-bond convolution eigenvalues in GL3 (`library/sa-index/chunk-02.md:88–90`, outline 2195–2228). GL3 concerns the single bond. The new files check finite arithmetic and graphs.
+
+### Exact Python runs
+
+From the lane, `python3 -I ym4d-obscheck-strong/verify.py` exited 0. The signed convolution uses binomial coefficients. The packed calculation uses the ratio of successive magnitudes and checks each division for a remainder. The script compares the two integrals before any rounding. It runs the cited graph recount with exact fractions, including the final display conversion.
+
+```text
+purity = 41/50 > 457/625; floor = 887/1250
+cover = 600; charged = 1878; ratio = 939/1000 < 1; 2^217 > 10^65
+head (direct = packed at each degree): [0.946920913968531, 0.946920913968532]
+tail: [0.064001818872462, 0.064004073855972]
+Watson: [1.010922732840, 1.010924987825]
+L0 (1,4,12,36,98,254,582): PASS
+prefix off 0 (2,10,30,86) n=1..4: PASS
+U1 (1,3,9,24,62,116,76): PASS
+L* normal-only minus max (1,3,10,26,86,206,62): PASS
+L1 normal terminal (child graph): PASS
+B1 rung terminal (child graph): PASS
+K1 child normal minus max displacement: PASS
+normal displacement upper bounds and improved six-edge floor: PASS
+path ratio = 18696594991003067278541992187500000000000000000000000000/18683873176783347148092996120835711827727124925575594889 > 10004/10000
+```
+
+The note gives the final Watson interval. It omits the two rational bounds on `(2π)^(3/2)` and the separate margins used in the lost Lean file. This reconstruction uses `157495/10000` and `157498/10000`. Squaring both endpoints checks them against the stated bounds on π. The new head and tail margins use 15 decimal places. Their sum gives the 12-place enclosure printed in row 2022 under outward rounding.
+
+`python3 -I ym4d-obscheck-strong/citations.py` and the same command with `--steering --context` both exited 0. The steering run resolves every family and location printed in the concordance above at the row 2022 source pin, `960790847`. It looks up FINISH rows by ID. The full run searches Git-tracked lane files ending in `.md`, `.tex`, `.txt` or `.item`. The original regular expressions, full file filter and unabridged match list are unknown. The new expressions use the note's names, row numbers, formulae and paraphrases. A hit records a text match only.
+
+| Citation run | Last output line | SHA-256 of complete stdout |
+|---|---|---|
+| Full | `G1=3573 S1=790 S2=373 S5=2023 total=6759; unresolved steering locations=0` | `f8fceaa9c94fd9c92d9d4160a75d37cdcdbd9c5d296dd4f3b45f87b1140a5baf` |
+| Steering with context | `G1=347 S1=95 S2=25 S5=30 total=497; unresolved steering locations=0` | `64fe28d550bfcf70205cfe4366ae8654992bc47444769838b1b34a7cf76d0056` |
+
+### Lean replay
+
+`ym4d-obscheck-strong/StrongChecks.lean` states the comparisons for the two weights, chord floor, block count and ratio, dense dimension, and Watson head and tail. `ym4d-obscheck-strong/PathCounts.lean` supplies the path coefficients for the existing recursion. It removes one forbidden normal endpoint separately at each length. It checks the 20 free root starts after reflection and the full-cylinder bound for starts beyond six sections. A separate Python check matched the integer site codes and all endpoint counts at each length against the cited tuple-based recount. It also checked the packed digits.
+
+The note names the `digitsFit` test. It gives no theorem names for either lost file. The replacements name each finite statement and request `#print axioms` for each theorem. Both files import only `Init` and use `decide +kernel`. This laptop has no Lean executable. The lead's replay commands appear above. Formal use requires successful kernel checks with Lean 4.36.0 and inspection of the printed axiom lists. The trusted base for these finite steps is the Lean kernel and its imported Init definitions. The integral estimates and the implication from the graph bounds to the stated pin and reset rule still use the written arguments.
+
+Addendum RESULT: Four support files regenerated. Both Python scripts ran successfully. The exact Watson interval and path comparison reproduce row 2022. The Lean checks await Mac mini replay. This addendum grants no scientific status.

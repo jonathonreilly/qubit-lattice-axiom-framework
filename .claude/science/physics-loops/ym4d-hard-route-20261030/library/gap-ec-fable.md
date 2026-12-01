@@ -131,7 +131,33 @@ Take one real variable per slice, W_n = exp( -(a/2) sum y_j^2 + beta sum y_j y_(
 - the condition eps < 1 cannot be weakened in terms of (Gamma, K) alone: at eps = 1 the Gaussian chain has no stationary law;
 - the recalled Otto-Reznikoff form "Gamma > 2 beta" is the case K <= 1/Gamma, where eps <= 4 beta^2/Gamma^2.
 
-Status: step 2 done.
+### 3.5 Theorem BN': the one-constant form (PROVED by hand; unchecked; written in step 4)
+
+For theta as in 3.1 let Lambda(theta) be the best constant in
+
+    sup over abs(z) = 1 of Cov_(m_theta)(g, <z, w>)^2  <=  Lambda(theta) E_(m_theta) abs(grad g)^2     (g smooth on M),
+
+and Lambda_BN = sup { Lambda(theta) : abs(theta_e) <= 2 beta for all e }. By duality Lambda(theta) = sup over abs(z) = 1 of <u_z, (-L_theta)^(-1) u_z>, with u_z the centred function <z, w> and L_theta the generator of the Dirichlet form of m_theta: it is the zero-frequency Langevin response (variance times integrated autocorrelation time) of the linear link functions. Always Lambda(theta) <= k(theta)/gamma(theta), and Lambda(theta) >= Var(<z, w>)^2 / E abs(grad <z, w>)^2 for every z.
+
+**Theorem BN'.** If eps' := 4 beta^2 Lambda_BN < 1, then abs(grad P f)^2 <= e^(-2 omega') P(abs(grad f)^2) pointwise for every smooth f, with cosh(omega') = eps'^(-1/2). So (c) (spectrum) and (d) of Theorem BN hold with omega' in place of omega. Since eps' <= eps, this contains parts (b), (c, spectrum) and (d) of Theorem BN. It is exact for the free field (there Lambda = 1/a^2).
+
+*Proof.* Put a = beta Lambda_BN^(1/2) < 1/2. For n >= 1 let Q_n(x, dy) := M_(n-1)^x(dy): the law of the slice y_1 given y_0 = x when n - 1 further slices follow with a free end (3.3). Let kappa_n be the best constant in abs(grad Q_n f)^2 <= kappa_n^2 Q_n(abs(grad f)^2). It is finite: on the finite torus every M_(n-1)^x has a smooth positive density, hence a Poincare inequality, and abs(grad Q_n f(x))^2 = beta^2 sup_v Cov_(M_(n-1)^x)(f, <v, w>)^2.
+
+n = 1: Q_1(x, .) = m_(beta x), so kappa_1 <= a by the definition of Lambda_BN.
+
+n >= 2: let (y_1, ..., y_n) have the law L_(n-1)^x (the chain above the pinned slice y_0 = x). By (ii) of 3.3 used twice, y_1 has the law Q_n(x, .) and y_2 given y_1 has the law Q_(n-1)(y_1, .), so y_2 has the law (Q_n Q_(n-1))(x, .). The law of y_1 given y_2 is m_(beta(x + y_2)) (read off the density). With G_2(x, y_2) := integral of f d m_(beta(x + y_2)):
+
+    Q_n f(x) = integral of G_2(x, y_2) (Q_n Q_(n-1))(x, d y_2).
+
+Differentiate in x. The first term, with the derivative on G_2, has norm at most a (Q_n abs(grad f)^2 (x))^(1/2), by the definition of Lambda_BN and Jensen's inequality. The second term is grad (Q_n Q_(n-1) phi)(x) for the frozen function phi(y_2) = G_2(x, y_2); its norm is at most kappa_n kappa_(n-1) (Q_n Q_(n-1) abs(grad phi)^2 (x))^(1/2), and abs(grad phi(y_2))^2 <= a^2 E[abs(grad f(y_1))^2 | y_0 = x, y_2]. So
+
+    kappa_n <= a + a kappa_n kappa_(n-1),   that is   kappa_n <= a/(1 - a kappa_(n-1))   when a kappa_(n-1) < 1.
+
+Let kappa_* = (1 - (1 - 4 a^2)^(1/2))/(2a), the smaller root of a kappa^2 - kappa + a = 0; then a kappa_* < 1/2, kappa_1 <= a <= kappa_*, and the map kappa -> a/(1 - a kappa) is increasing and fixes kappa_*. So kappa_n <= kappa_* for all n. As n grows, the density of M_(n-1)^x tends uniformly to that of pi_x (3.3), so grad Q_n f(x) tends to grad P f(x) and Q_n abs(grad f)^2 to P abs(grad f)^2. With 4 a^2 = eps' = 1/cosh^2(omega'): kappa_* = e^(-omega'). QED
+
+**(BN')(beta), the named input in its weakest form:** 4 beta^2 Lambda_BN(beta) < 1, uniformly in the spatial torus. It follows from (BN)(beta) of Section 4. The floors of Section 4 hold for it unchanged, because Lambda(0) >= (1/4)^2/(3/4) = 1/12 for SU(2) and >= (1/2)^2/(1/2) = 1/2 for U(1).
+
+Status: step 2 done (3.5 added in step 4).
 
 ## 4. The hypothesis (BN): floors, caps and twins (step 3)
 
@@ -159,3 +185,55 @@ So the cap 3 is never attained for beta > 0 (e_3 > 0 by convexity of the pressur
 - **Pinned slab (CA-FAIL).** Both neighbours flat is theta_e = 2 beta * 1. Then m_theta is the unitary-gauge form of the three-dimensional SU(2) lattice Higgs model with fixed length, gauge coupling beta and hopping 2 beta. Its links have the mean c * 1 with c > 0, and nothing is pinned: the slice between the two flat neighbours is integrated. The ordered O(4) layer of CA-FAIL does not occur as a block. What can occur is a large K near the crossover of that Higgs model. At beta = infinity that model is the three-dimensional O(4) model, K is infinite at its critical hopping, so (BN) fails for all large beta for this second reason too. At beta near 1 the size of K is a quantitative question. Section 5 tests it.
 
 Status: step 3 done.
+
+## 5. Refutation test of (BN) and (BN') (step 4; GUIDE only, not a proof step)
+
+Script `ym4d-ec/bn_guide.py` (criteria C0-C2 in its header, written before the first run; two revisions of the analysis after smoke tests are recorded there and in `ym4d-ec/bn_guide_smoke.out`). Results `ym4d-ec/bn_*.jsonl`, table `ym4d-ec/bn_results.tsv`. Run under the numeric lock, one thread per process, memory free 64 percent at the start, 05:58Z to 06:11Z (date -u at both ends). One-link control `ym4d-ec/vmf_gap_guide.py`.
+
+**What is measured.** Heat-bath Monte Carlo of m_theta on 6^3 and 8^3 tori, 40000 sweeps after 1000, for three translation-invariant fields of strength c <= 2 beta: u (theta = c * 1 on all links), a (theta = c * 1 on two directions, 0 on the third), f (theta = c * (i, j, k) on the three directions, fully frustrated against the plaquette term). For every lattice momentum the 12 x 12 covariance matrix of the link coordinates is sampled. A mode z (a linear link function) is chosen on the first half of the run and measured on the second half. This gives unbiased lower bounds K_sel <= K and R_sel <= 1/Gamma, and eps_test := 4 beta^2 K_sel R_sel <= eps' <= eps when both come from one mode (true in all rows of pattern a at c = 2 beta).
+
+**Control C0: passed.** At c = 0 (beta 1.02, 6^3): K_sel = 0.2485(24), R_sel = 0.3313(32); exact values 1/4 and 1/3.
+
+**Results (the largest eps_test of each coupling; all rows are in the table).**
+
+| beta | field | torus | mean link | K_sel | eps_test | reading |
+|---|---|---|---|---|---|---|
+| 1.02 | u, c = 2.04 | 6^3 | 0.509 | 0.248(2) | 0.349(5) | no gain over c = 0 |
+| 1.02 | f, c = 2.04 | 6^3 | 0.394 | 0.296(4) | 0.470(8) | |
+| 1.02 | a, c = 2.04 | 6^3 | 0.468 | 0.3228(13) | 0.578(5) | largest found |
+| 1.02 | a, c = 2.04 | 8^3 | 0.468 | 0.3182(22) | 0.562(8) | no growth with the torus |
+| 1.15 | a, c = 2.30 | 6^3 | 0.516 | 0.3484(20) | 0.856(10) | |
+| 1.20 | a, c = 2.40 | 6^3 | 0.533 | 0.3669(21) | 1.034(12) | at the edge (2.8 standard errors above 1) |
+| 1.30 | a, c = 2.60 | 6^3 | 0.566 | 0.4143(28) | 1.548(21) | C1 met |
+| 1.30 | a, c = 2.60 | 8^3 | 0.566 | 0.4022(36) | 1.458(26) | C1 met on the largest torus |
+
+Integrated autocorrelation times are about 1 sweep in all runs. One-link control: the Dirichlet gap of the one-link law exp(c x_1) on S^3 rises with c (3.000, 3.132, 3.517, 4.116 at c = 0, 1, 2, 3), so one link is worst at zero field.
+
+**Verdicts (GUIDE).**
+- beta = 1.02 (= 51/50 > 1011/1000): **(BN) and (BN') are NOT REFUTED** by these fields and test functions; the largest lower bound is eps' >= 0.578(5). This proves nothing about (BN).
+- beta = 1.30: **(BN) and (BN') are REFUTED at GUIDE level** (C1): eps' >= 1.46(3) on 8^3.
+- The lower bound crosses 1 near beta = 1.19. So Theorem BN can serve only in a short window above 1011/1000, of width at most about 0.18 in beta.
+
+**The mechanism of the worst field found (ARGUED; it fits the numbers).** In pattern a the links of the third direction have zero field, and the links of the other two directions have the mean m * 1 (m = 0.468 at beta 1.02). In a plaquette that contains a link of the third direction, the two side links carry the means, so two parallel links of the third direction have the ferromagnetic O(4) coupling J = beta m^2, with four parallel neighbours each. The mean-field value K = (1/4)/(1 - J) gives 0.322 at beta 1.02 (measured 0.3228(13)) and 0.288 at c = 1.5 (measured 0.2845(22)). In words: when both time neighbours agree on two spatial directions and are antipodal on the third, the slice between them carries an O(4) ferromagnet on the links of the third direction (four neighbours each). Such a pair exists (PROVED, one line): take both neighbours flat, h = 1, and h' = h^g with the gauge transformation g_x = (-1)^(x_3), which is defined because the periods are even; then h'_e = -1 on the third direction and +1 on the others, so beta (h + h') is pattern a with c = 2 beta. So the worst field found is two flat neighbours whose temporal-gauge frames differ by a staggered centre gauge transformation. This is how the pinned-slab effect of CA-FAIL enters the temporal-gauge criterion: as a finite enhancement of K, which grows with beta. A neighbour pair of this kind is far from typical, so the supremum in (BN) is paid for a rare pattern.
+
+Limits of the test: three field patterns, all translation invariant; linear test functions only (the true 1/Gamma can be larger); two torus sizes. A cleverer field can only raise the lower bound. An estimate with one more aligned staple per side link (alternating layers) gives eps' near 0.61 at beta 1.02 (ARGUED, not run).
+
+Status: step 4 done.
+
+## 6. Attack on the named input (BN') at beta_1 = 51/50 (step 5): what a proof needs, and where each attack stops
+
+**Size of the task.** At beta = 51/50: 1/(4 beta^2) = 0.2403. Proved floor: Lambda_BN >= 1/12 = 0.0833. GUIDE lower bound: Lambda_BN >= 0.139 (pattern a). So a proof must bound the zero-frequency response of every linear link function, for every link field with abs(theta_e) <= 2.04, within a factor 1.7 of the largest value found. No finite computation does this: the family of fields and tori is infinite.
+
+**Attack 1: pointwise curvature (Bakry-Emery, or Helffer-Sjostrand with a pointwise bound). Dead for beta > 1/3 (PROVED).** Take one link e, the four plaquettes at e equal to -1, theta_e = -2 beta w_e, and v supported on e. Then Ric(v, v) = 2 abs(v)^2, the field term gives Hess(-<theta_e, .>)(v, v) = <theta_e, w_e> abs(v)^2 = -2 beta abs(v)^2, and the plaquette term gives -4 beta abs(v)^2 (as in (A6) of row 941). The sum is (2 - 6 beta) abs(v)^2. So the curvature tensor of m_theta is negative at an explicit point for every beta > 1/3. In the other direction, Ric + Hess >= 2 - 2 beta - 16 beta everywhere (CITED: Lemma SPEC of row 1967, the one-plaquette Hessian has norm at most 4; each link is in four plaquettes), so the pointwise method gives (BN) only for beta < 1/10.
+
+**Attack 2: a block criterion inside the slice (Theorem BC-OVERLAP of the carbon2 row with one-link blocks). Stops at the count of neighbours.** A link has 12 neighbours through spatial plaquettes, with mixed Hessian at most beta each. With the one-link Poincare constant p_1 (GUIDE: 3, worst at zero field) the criterion needs 12 beta/p_1 < 1 and returns a constant p_1 (1 - 12 beta/p_1), which must exceed 2 beta. This holds only for beta < 3/14. The loss is the usual one: the mixed Hessian is taken at its supremum (side links fully aligned).
+
+**Attack 3: make the mean-field bound of Section 5 rigorous. Stops at a circle.** The measured K obeys K = (1/4)/(1 - beta m^2) with m the mean of the side links. A proof needs the fact that the side links are not aligned (m near 0.47, not 1) while they are integrated. That is a statement about the same law m_theta at the same coupling, for the links of another direction. I found no order in which the three directions can be treated one after the other: in every plaquette term the mode links and the side links are multiplied.
+
+**Attack 4: use that the worst neighbour pair is rare (the first step only; PROVED).** In the proof of Theorem BN' the first term is an average over the second neighbour y_2 inside the norm. Let R_theta be the response matrix, <z, R_theta z> = <u_z, (-L_theta)^(-1) u_z>. For every smooth g, the vector c = Cov_(m_theta)(g, w) obeys <c, R_theta^(-1) c> <= E_(m_theta) abs(grad g)^2 (duality). With the Cauchy-Schwarz inequality for the average over y_2,
+
+    abs( E_(y_2)[ grad_x G_2(x, y_2) ] )^2  <=  beta^2  norm( E_(y_2)[ R_(beta(x + y_2)) ] )_op  E[ abs(grad f(y_1))^2 | y_0 = x ].
+
+So in this term the constant is the operator norm of the **averaged** response matrix, with one neighbour (x) worst and the other drawn from the chain. A rare bad patch of y_2 changes a few entries of the average by a small amount. The second term of the proof (the dependence of the law of y_2 on x) still takes the supremum of Lambda(theta), and I did not find a form of the recursion that averages there too. Expanding that term again gives products of response matrices at successive slices; their mean is not the product of the means. This is the open step of a typical-neighbour version of the theorem. It needs a matrix-valued (spatially local) form of the gradient contraction, which is the locality requirement that row 941 5.5 states for (FC).
+
+**What is left.** (BN')(51/50) is neither proved nor refuted. No tool on file bounds Lambda_BN from above at beta near 1: the tools that give a Poincare constant for a three-dimensional gauge law (rows 836 to 1854, link-level and thin-block criteria; row 1600 Attack 7 puts their range for the three-dimensional law near beta 1/3) lose more than the factor 1.7 that is available.

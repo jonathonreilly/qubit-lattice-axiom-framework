@@ -60,9 +60,10 @@ Create the output file first and write your work into it as you go. Say which st
 - Theorem G-BN is row 2005 (`library/gap-crux-after-bn-fable.md`, Sections 4 and 5), checked by row 2007. Hypothesis (a) is abar_G < 1/2. Here abar_G is the supremum, over end pairs (x, y) and smooth gauge-invariant f, of |Cov(f, s_x)| / (E|grad f|^2)^(1/2) under the bridge law nubar_(x,y). That is the three-dimensional SU(2) Wilson law at beta with both end slices integrated over the gauge group. s_x is the induced score.
 - Row 2009 (`library/gap-gbn-astra62.md`, checked by row 2013) proved that (a) alone suffices. It implies the base condition, and it gives exponential clustering in time of every gauge-invariant slice observable in every Gibbs limit of the tori whose four periods are all even and at least n_0, with the time period going to infinity. So (a) at beta_1 is (M-1r) at beta_1, and it moves the lower band endpoint to beta_1.
 - Row 2009 also reduces (a) at 51/50 to criterion (12): an invariant Poincare gap of the bridge law of at least 1 and a remainder of at most 1/4. On invariant functions the gap is 12 at zero coupling.
-- Proved obstructions to avoid:
+- Obstructions on file. Checked (row 2013), so avoid them:
   - Schatten-norm bounds, row 2009 (4).
   - Pointwise local score approximations that ignore winding loops, row 2009 (13).
+- Unchecked (check row 2020 is running; you may challenge them; each excludes only its exact class):
   - A common pointwise curvature (Gamma_2) bound on invariant tests, row 2014 (8)-(12).
   - Kotecky-Preiss with separate six-cycle activities, row 2014 (13)-(16).
   - The frame-space hypotheses of rows 1992-2006, which fail by beta 1.19-1.35.

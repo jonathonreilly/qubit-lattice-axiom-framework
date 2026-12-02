@@ -191,3 +191,67 @@ Where we stand (read in full what you build on). Your row 2078 (library/gap-p4-b
 Solve it: prove Lemma P4-1W-BAND on the calibrated band (net gain above (2/3) g_1 log L per step, every loss paid, uniform in the cutoff), and make the exit cover the neutral sector, either by a pure-Wilson relation between the neutral and charged sectors of the slab transfer, or by replacing H_1w with a monotone that also measures neutral data while keeping its bare start and full Gaussian slope. If you cannot close it, prove the strongest exactly stated part and give the missing lemma with its quantifiers and why your method stops there. A counterexample to a stated form is a result for that form only; keep obstruction work under about 20%. A statement equivalent to the target or to an open input is not progress: say when a step only restates.
 
 Process rules: nothing recalled or numerical is load-bearing; prove every constraint you rely on; every computation in a proof exact or certified, recorded under your scripts folder, and Lean-checked where it is a proof step (Lean 4.36.0, Init only, never native_decide; annotate binder types; never write the characters slash-hyphen or hyphen-slash inside a comment, since Lean reads them as comment delimiters; the lead replays). A Monte Carlo result is a guide, never a proof step. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account, Balaban for his papers, and Luscher, Narayanan, Weisz and Wolff for the Schrodinger functional. Create the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a summary and a line starting RESULT:.
+
+## Q10 [open]
+
+- **Model:** Neon, max effort (xhigh).
+- **Output:** `library/gap-next-neon.md`.
+
+FINISH row 2085. Strategy consult; independent answer. The brief follows in full.
+
+Strategy consult, 2026-12-02 (FINISH rows 2084-2088): one independent answer per model. Paths are relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030. Never write absolute home paths into any file. Do not read any other library/gap-next-*.md file; we want independent answers.
+
+The owner's question: given the status below, what should we do next?
+
+The target is the Clay Millennium problem 'Yang-Mills existence and mass gap' (Jaffe-Witten): for any compact simple gauge group, a non-trivial quantum Yang-Mills theory on four-dimensional space-time satisfying the Wightman or Osterwalder-Schrader axioms, with a mass gap. The lane works the SU(2) lattice route. Credit Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account and Lean release, Balaban for his papers, and the OpenAI and yang-mills-group authors for their public Lean claim.
+
+The owner's yardstick, which the lead adopted today: progress counts only if a band endpoint moves or a lemma is proved inside the order-one band. The band is the range of bare couplings where neither weak-coupling control nor a strong-coupling (gap) proof is available.
+- Strong endpoint (gap proved at fixed coupling, on stated families): 0.438 a week ago, 0.492 now (123/250, rows 2016/2017, Lean certificates replayed).
+- Weak endpoint: only an existential y_F > 2^2800; unchanged.
+- Lemmas proved inside the band: none, this week or before.
+
+Assets on file (read the sources, not this summary, before relying on any of them): the release's SU(2) existence with the OS axioms (replay row 1455); three kernel-checked consumers that turn one finite-volume estimate into the SU(2) gap and a unique vacuum (ExpClusters, rows 1679/1681/1691; Theorem CUB on the cubic defect, ym4d-term/GapChain/CubicSeed.lean, rows 1930/1932; (PUR-io), lean/gapchain/GapChain/Offset.lean); OpenAI's public all-group existence at component level with no gap (row 2062, library/gap-e2-read-luna.md); the band ledger library/gap-band-ledger-opus.md.
+
+What the lane did this week (FINISH.md rows 1984-2083; grep it; RESULT text is in each row): a combined proof skeleton from five models, checked and frozen with binding corrections (library/gap-crux-skeleton-combined.md, sections 0a and 0b); engine attacks on slab stiffness monotones (rows 2060, 2064, 2067, 2071, 2077: real tools, but gains only at fixed coupling strength or from starts far above the bare coupling); a check (row 2076) showing that a stiffness monotone cannot by itself give the cubic exit because neutral wall states carry zero Casimir; Carbon's one-wall stiffness (row 2078, under check); an ultraviolet leg reduced to one pressure 'no oscillation across cutoffs' input (rows 2065, 2070, 2075, 2079); form L (rows 2066, 2069, 2073) reduced to a loop estimate; checks 2074 and 2076. Running now: an engine on the cubic defect itself (row 2080), the pressure input (row 2081), the check of row 2078 (row 2082), Carbon's one-wall round 4 (row 2083). The owner noted that the lead had reported 'the problem narrowed' for a week while the yardstick barely moved.
+
+Resources: Codex models (gpt-6.2-astra for proofs, cheaper ones for reading), Claude models (Fable 5.2, Opus 5.5), Gemini agy models (Carbon, Neon, one session at a time); Lean 4.36.0 on a Mac mini (16 GB) for kernel replays of exact computations; a laptop. Rules: nothing recalled or numerical is load-bearing; Monte Carlo is a guide only; exact or Lean-checked computation is allowed as a proof step.
+
+Answer, from your own judgment (you may read anything in the lane, the account and the literature):
+1. Should the lane continue on this problem at its current rate, change course, scale down, or stop? Say why, with your honest estimate of whether this approach can reach the target, and what the realistic best outcome is.
+2. If it continues: the single direction most likely to move a band endpoint or prove a first lemma inside the band within about 20 runs; why that direction and not the others; the first three runs, each with its deliverable and a kill criterion.
+3. What the lane is doing wrong in method or process, if anything.
+4. Any better use of these resources for the same goal or a nearby goal worth doing (for example a publishable intermediate result), with its value stated.
+
+Label claims PROVED, CITED, ARGUED or GUESSED. Keep it under about 2000 words. Write the output file first and add to it as you go. End with a line starting RESULT: that gives your recommendation in one sentence.
+
+## Q11 [open]
+
+- **Model:** Carbon.
+- **Output:** `library/gap-next-carbon.md`.
+
+FINISH row 2086. Strategy consult; independent answer. The brief follows in full.
+
+Strategy consult, 2026-12-02 (FINISH rows 2084-2088): one independent answer per model. Paths are relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030. Never write absolute home paths into any file. Do not read any other library/gap-next-*.md file; we want independent answers.
+
+The owner's question: given the status below, what should we do next?
+
+The target is the Clay Millennium problem 'Yang-Mills existence and mass gap' (Jaffe-Witten): for any compact simple gauge group, a non-trivial quantum Yang-Mills theory on four-dimensional space-time satisfying the Wightman or Osterwalder-Schrader axioms, with a mass gap. The lane works the SU(2) lattice route. Credit Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account and Lean release, Balaban for his papers, and the OpenAI and yang-mills-group authors for their public Lean claim.
+
+The owner's yardstick, which the lead adopted today: progress counts only if a band endpoint moves or a lemma is proved inside the order-one band. The band is the range of bare couplings where neither weak-coupling control nor a strong-coupling (gap) proof is available.
+- Strong endpoint (gap proved at fixed coupling, on stated families): 0.438 a week ago, 0.492 now (123/250, rows 2016/2017, Lean certificates replayed).
+- Weak endpoint: only an existential y_F > 2^2800; unchanged.
+- Lemmas proved inside the band: none, this week or before.
+
+Assets on file (read the sources, not this summary, before relying on any of them): the release's SU(2) existence with the OS axioms (replay row 1455); three kernel-checked consumers that turn one finite-volume estimate into the SU(2) gap and a unique vacuum (ExpClusters, rows 1679/1681/1691; Theorem CUB on the cubic defect, ym4d-term/GapChain/CubicSeed.lean, rows 1930/1932; (PUR-io), lean/gapchain/GapChain/Offset.lean); OpenAI's public all-group existence at component level with no gap (row 2062, library/gap-e2-read-luna.md); the band ledger library/gap-band-ledger-opus.md.
+
+What the lane did this week (FINISH.md rows 1984-2083; grep it; RESULT text is in each row): a combined proof skeleton from five models, checked and frozen with binding corrections (library/gap-crux-skeleton-combined.md, sections 0a and 0b); engine attacks on slab stiffness monotones (rows 2060, 2064, 2067, 2071, 2077: real tools, but gains only at fixed coupling strength or from starts far above the bare coupling); a check (row 2076) showing that a stiffness monotone cannot by itself give the cubic exit because neutral wall states carry zero Casimir; Carbon's one-wall stiffness (row 2078, under check); an ultraviolet leg reduced to one pressure 'no oscillation across cutoffs' input (rows 2065, 2070, 2075, 2079); form L (rows 2066, 2069, 2073) reduced to a loop estimate; checks 2074 and 2076. Running now: an engine on the cubic defect itself (row 2080), the pressure input (row 2081), the check of row 2078 (row 2082), Carbon's one-wall round 4 (row 2083). The owner noted that the lead had reported 'the problem narrowed' for a week while the yardstick barely moved.
+
+Resources: Codex models (gpt-6.2-astra for proofs, cheaper ones for reading), Claude models (Fable 5.2, Opus 5.5), Gemini agy models (Carbon, Neon, one session at a time); Lean 4.36.0 on a Mac mini (16 GB) for kernel replays of exact computations; a laptop. Rules: nothing recalled or numerical is load-bearing; Monte Carlo is a guide only; exact or Lean-checked computation is allowed as a proof step.
+
+Answer, from your own judgment (you may read anything in the lane, the account and the literature):
+1. Should the lane continue on this problem at its current rate, change course, scale down, or stop? Say why, with your honest estimate of whether this approach can reach the target, and what the realistic best outcome is.
+2. If it continues: the single direction most likely to move a band endpoint or prove a first lemma inside the band within about 20 runs; why that direction and not the others; the first three runs, each with its deliverable and a kill criterion.
+3. What the lane is doing wrong in method or process, if anything.
+4. Any better use of these resources for the same goal or a nearby goal worth doing (for example a publishable intermediate result), with its value stated.
+
+Label claims PROVED, CITED, ARGUED or GUESSED. Keep it under about 2000 words. Write the output file first and add to it as you go. End with a line starting RESULT: that gives your recommendation in one sentence.

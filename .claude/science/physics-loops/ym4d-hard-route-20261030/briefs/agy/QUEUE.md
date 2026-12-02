@@ -192,7 +192,7 @@ Solve it: prove Lemma P4-1W-BAND on the calibrated band (net gain above (2/3) g_
 
 Process rules: nothing recalled or numerical is load-bearing; prove every constraint you rely on; every computation in a proof exact or certified, recorded under your scripts folder, and Lean-checked where it is a proof step (Lean 4.36.0, Init only, never native_decide; annotate binder types; never write the characters slash-hyphen or hyphen-slash inside a comment, since Lean reads them as comment delimiters; the lead replays). A Monte Carlo result is a guide, never a proof step. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account, Balaban for his papers, and Luscher, Narayanan, Weisz and Wolff for the Schrodinger functional. Create the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a summary and a line starting RESULT:.
 
-## Q10 [open]
+## Q10 [in progress 2026-12-02T02:53Z]
 
 - **Model:** Neon, max effort (xhigh).
 - **Output:** `library/gap-next-neon.md`.

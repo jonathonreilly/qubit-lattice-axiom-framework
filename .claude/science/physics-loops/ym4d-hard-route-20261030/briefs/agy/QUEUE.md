@@ -175,7 +175,7 @@ Solve it: prove P4 on the calibrated band, i.e. extend row 2071's iterable runni
 
 Process rules: nothing recalled or numerical is load-bearing; prove every constraint you rely on; every computation in a proof exact or certified, recorded under your scripts folder, and Lean-checked where it is a proof step (Lean 4.36.0, Init only, never native_decide; annotate binder types so that elaboration cannot change them; the lead replays); a Monte Carlo result is a guide, never a proof step. Numeric lock for runs over a minute; BLAS threads 1. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex) for their account, Balaban for his papers, and Luscher, Narayanan, Weisz and Wolff for the Schrodinger functional. Write the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a summary and a line starting RESULT:. Write about 80% toward ASD-STE100.
 
-## Q9 [in progress 2026-12-02T01:56Z]
+## Q9 [done 2026-12-02T02:38Z]
 
 - **Model:** Carbon.
 - **Output:** `library/gap-p4-1w-carbon.md`. Put any code, data or Lean under `ym4d-p4-1w-carbon/`.

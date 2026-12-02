@@ -150,6 +150,14 @@ below and did not re-derive them. Each line names the body location it overrides
 (SLAB-PER); it is worth a proof row only if P-b or a later engine is contraction-type.
 No band endpoint moves; check 2059 changes no scientific status.
 
+## 0b. Steering from checks 2074 and 2076 (addendum 2026-12-02; binding like 0a)
+
+Both items below passed a targeted cross-provider check, so they may steer (FINISH rule 12 (g)).
+
+- S1 (check 2074, item 1, of row 2068). The symmetric opposite-face Schrodinger-functional move has Weyl-conjugate wall holonomies: the unanchored slab loses half its curvature even at finite coupling, and a single anchored line costs a near-Weyl field only O(beta). It refutes none of rows 2064/2067's inequalities. New P4 classes should move one wall against an identity wall, or use non-conjugate wall holonomies in a controlled fundamental domain (row 714, Luscher-Narayanan-Weisz-Wolff), or prescribe relative transport; the start, the step and the exit must all use that law. Row 2068's sharp-pin start bounds FAIL (counterexample in check 2074); the valid start is H_0 <= beta N_t^(-1) sum_j max(1, 4 delta_j^2).
+- S2 (check 2076, item 2, of row 2072). A slab stiffness bounds only the nonsinglet wall fraction (by 2H); excited wall singlets exist at every beta > 0, and a neutral spectator factor can raise the cubic defect by (q^4 - q^2) D^2 log(3/2) at H = 0. Hence no monotone determined only by normalized wall-response data gives a universal cubic exit (scope: classes closed under such factors). Form A's engine must therefore either (i) run on a monotone that measures neutral data, for example the cubic defect Phi itself, which bypasses M4; or (ii) pair the stiffness engine with an action-specific relation between neutral and charged weights for pure Wilson (row 2072's exit (11) is one sufficient form, rated R1). Rows 2067, 2071, 2077, 2078 remain valid engine results; their use for the gap needs (i) or (ii).
+- S3 (check 2074, item 4). The consumer bridge of row 2068 (Theorem 4.1) holds as a conditional; it freezes n_0, so its carry needs the fixed-side M2b case (row 2075's (J), open; row 2079).
+
 ## 1. The target, as all five drafts read it
 
 Source: A. Jaffe and E. Witten, "Quantum Yang-Mills theory", the Clay problem text, read by

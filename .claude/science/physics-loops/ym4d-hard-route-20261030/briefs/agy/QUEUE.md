@@ -256,7 +256,7 @@ Answer, from your own judgment (you may read anything in the lane, the account a
 
 Label claims PROVED, CITED, ARGUED or GUESSED. Keep it under about 2000 words. Write the output file first and add to it as you go. End with a line starting RESULT: that gives your recommendation in one sentence.
 
-## Q12 [open]
+## Q12 [in progress 2026-12-02T12:11Z]
 
 - **Model:** Carbon.
 - **Output:** `library/gap-cells-carbon.md`. Put any code, data or Lean under `ym4d-cells-carbon/`.

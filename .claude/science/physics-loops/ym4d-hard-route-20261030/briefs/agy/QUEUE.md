@@ -289,7 +289,7 @@ Process rules: nothing recalled or numerical is load-bearing; a Monte Carlo resu
 
 **Added by the lead before this item started (2026-12-02).** Read first: row 2104's survey `library/gap-neutral-lit-luna.md`, in particular Hao Shen, arXiv:2611.39042 (anisotropic replica switching with exact 2D tree integration: exponential plaquette-trace decay in d >= 4 with paired planes at arbitrary coupling and cross couplings small). A Codex row (2106) tests whether that method reaches isotropic beta = 1/2; do not read its output. Your mechanisms may build on Shen's method or go elsewhere.
 
-## Q14 [open]
+## Q14 [in progress 2026-12-02T19:29Z]
 
 - **Model:** Carbon, high effort.
 - **Output:** `library/gap-seed1-carbon.md`. Put any code, data or Lean under `ym4d-seed1-carbon/`.

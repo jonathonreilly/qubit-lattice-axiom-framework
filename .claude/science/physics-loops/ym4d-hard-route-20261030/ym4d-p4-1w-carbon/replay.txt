@@ -1,0 +1,8 @@
+PASS:Check1_SpectralDoubleBoundsAndThresholds
+PASS:Check2_KernelFidelityAndNeutralZeroAtOne
+PASS:Check3_DyadicZ3TelescopeAndNeutralSpectator
+PASS:Check4_WeylParityInternalCutDecouplingAndPythagoreanStep
+PASS:Check5_RoundingFreeRow2079ConsumerBridge
+PASS:Check6_LeanSourceAndHygiene
+TOTAL: PASS=6 FAIL=0
+LEAN_STATUS: lean executable not found locally; Mac mini Lean 4.36.0 replay pending

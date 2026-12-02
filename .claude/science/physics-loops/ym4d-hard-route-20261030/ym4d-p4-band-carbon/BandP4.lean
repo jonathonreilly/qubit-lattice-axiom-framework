@@ -61,7 +61,7 @@ theorem roughPinMagneticInflation :
   decide +kernel
 
 /-- Theorem 2.2: for every transverse period p2 = 2*q + r >= 2 (r in {0, 1}),
-    at least 2/3 of the p2 rows carry holonomy +/- j. -/
+    at least 2/3 of the p2 rows carry holonomy plus or minus j. -/
 theorem evenRowPlaquetteCount (q : Nat) (r : Nat) (hr : r ≤ 1) (hp : 2 ≤ 2 * q + r) :
     2 * (2 * q + r) ≤ 3 * (2 * q) := by
   omega

@@ -255,3 +255,19 @@ Answer, from your own judgment (you may read anything in the lane, the account a
 4. Any better use of these resources for the same goal or a nearby goal worth doing (for example a publishable intermediate result), with its value stated.
 
 Label claims PROVED, CITED, ARGUED or GUESSED. Keep it under about 2000 words. Write the output file first and add to it as you go. End with a line starting RESULT: that gives your recommendation in one sentence.
+
+## Q12 [open]
+
+- **Model:** Carbon.
+- **Output:** `library/gap-cells-carbon.md`. Put any code, data or Lean under `ym4d-cells-carbon/`.
+
+**Before you start.** Run `git fetch origin claude/ym4d-hard-route` and merge it into this branch (never rebase).
+
+FINISH row 2092. Paths are relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030. Never write absolute home paths into any file; do not save raw sample arrays.
+
+Target: the Clay Yang-Mills problem (the only goal; FINISH rule 13). The yardstick (FINISH, line under rule 13): strong endpoint 123/250 = 0.492 on the wide family (1/2 with planar periods >= 14), rows 2016/2017; weak endpoint existential; no lemma inside the band. Your strategy answer (row 2086, library/gap-next-carbon.md, section 2) proposed moving the strong endpoint into the band with exact SU(2) character-moment certificates on 3D or 4D cells instead of worst-case chord bounds. Read rows 2016/2017 (library/gap-crux-carbon3.md and its check library/gap-crux-carbon3-check-a-astra62.md), the ceilings in the band ledger library/gap-band-ledger-opus.md section 2.3 and Proposition CEIL (row 836, 0.775 for worst-case vertex blocks), and Neon's caution in library/gap-next-neon.md (a move counts only past 0.52, on a larger family, or with a larger effective-action ball).
+
+The named inequality: a volume-uniform gap criterion (the seed of Theorem S, or the block-cover contraction of row 2016, or the effective-action exit ball of rows 1912/1916) proved for 4D SU(2) Wilson on all even tori with periods at least a stated n_0 <= 16, at a stated rational beta_1 >= 27/50 = 0.54, by a 3D or 4D cell cover that integrates internal links with exact SU(2) character or polynomial moments.
+Falsifier first: an exact rational prototype (Python fractions) of your cell contraction at beta in {27/50, 14/25, 3/5, 13/20}, criteria fixed before the run; if no prototype certifies contraction at 27/50 within 4 GB and 10 minutes single-threaded, stop and report the binding term (kill rule). Otherwise prove the criterion at the largest beta the prototype supports, with every load-bearing inequality as an exact certificate in Lean (the lead replays on the Mac mini; keep files within 16 GB and a few hours of replay), and state exactly which statements the kernel checks.
+
+Process rules: nothing recalled or numerical is load-bearing; a Monte Carlo result is a guide, never a proof step; Lean 4.36.0, Init only, never native_decide, annotate binder types, never write slash-hyphen or hyphen-slash inside a comment. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex), and Balaban. Create the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a line starting RESULT: that states the certified beta_1 (or the kill) and its exact scope.

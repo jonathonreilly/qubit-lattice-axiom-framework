@@ -272,7 +272,7 @@ Falsifier first: an exact rational prototype (Python fractions) of your cell con
 
 Process rules: nothing recalled or numerical is load-bearing; a Monte Carlo result is a guide, never a proof step; Lean 4.36.0, Init only, never native_decide, annotate binder types, never write slash-hyphen or hyphen-slash inside a comment. Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex), and Balaban. Create the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a line starting RESULT: that states the certified beta_1 (or the kill) and its exact scope.
 
-## Q13 [in progress 2026-12-02T18:20Z]
+## Q13 [done 2026-12-02T19:14Z]
 
 - **Model:** Neon, max effort (xhigh).
 - **Output:** `library/gap-newmech-neon.md`. Put any code, data or Lean under `ym4d-newmech-neon/`.

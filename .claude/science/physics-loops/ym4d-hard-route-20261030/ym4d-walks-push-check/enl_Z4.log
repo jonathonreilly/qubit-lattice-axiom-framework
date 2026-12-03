@@ -1,0 +1,7 @@
+Z4 enlarged by D
+ node closed m=4,6,8 values: [(4, 170, 1430)]
+ node D5 incoming-sum max: 73630  outgoing-sum max: 73630  max (in+out)/2: 73630.0
+ unsel closed m=4,6,8 values: [(4, 170, 1430)]
+ unsel D5 sums max (one orientation, other): 73630 73630  max (a+b)/2: 73630.0
+ all <= 73630 (half-sum test): True
+ closed m=8 <= 1430: True  m=6 <= 170: True  m=4 <= 4: True

@@ -308,7 +308,7 @@ Falsifier first, criteria fixed in writing before you compute: evaluate your met
 
 Process rules: prove the named inequality or report exactly where it fails; no bridge, wrapper or reformulation output; nothing recalled or numerical is load-bearing; a Monte Carlo result is a guide, never a proof step; Lean 4.36.0, Init only, never native_decide, annotate binder types, never write slash-hyphen or hyphen-slash inside a comment; say exactly which statement the kernel checks; keep any Lean file small (each theorem must check in under 4 GB). Credit prior rows by number, Ethan Sussman and Levent Alpoge (with Claude and Codex), and Balaban. Create the output file first and add to it as you go. Labels PROVED, CITED, ARGUED, GUESSED. End with a line starting RESULT:.
 
-## Q15 [open]
+## Q15 [in progress 2026-12-03T04:10Z]
 
 - **Model:** Carbon, high effort.
 - **Output:** `library/gap-decim-carbon.md`. Put any code, data or Lean under `ym4d-decim-carbon/`.

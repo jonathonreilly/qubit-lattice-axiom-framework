@@ -133,7 +133,7 @@ private def floorDivPos (x : Int) (d : Nat) : Int :=
     Int.ofNat (x.toNat / d)
   else
     let a : Nat := (-x).toNat
-    - (Int.ofNat ((a + d - 1) / d))
+    Int.neg (Int.ofNat ((a + d - 1) / d))
 
 private def ceilDivPos (x : Int) (d : Nat) : Int :=
   - (floorDivPos (-x) d)

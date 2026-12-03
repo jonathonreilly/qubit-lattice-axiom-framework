@@ -1,0 +1,9 @@
+(0, 1) (#4-cycles at node, #planes, #internal, internal selected, #boundary, boundary unselected, one centre, centre is endpoint of node): {(2, 1, 4, True, 8, True, True, True): 64}
+(2, 3) (#4-cycles at node, #planes, #internal, internal selected, #boundary, boundary unselected, one centre, centre is endpoint of node): {(2, 1, 4, True, 8, True, True, True): 64}
+s=1: #matchings=1, M eps_Q = (s+1)! eps_Q for all Q: True, trace/((s+1)!)=1, Catalan=1
+s=2: #matchings=3, M eps_Q = (s+1)! eps_Q for all Q: True, trace/((s+1)!)=2, Catalan=2
+s=3: #matchings=15, M eps_Q = (s+1)! eps_Q for all Q: True, trace/((s+1)!)=5, Catalan=5
+s=4: #matchings=105, M eps_Q = (s+1)! eps_Q for all Q: True, trace/((s+1)!)=14, Catalan=14
+S 4550823/280000000 True c 2/125
+price 11/80 < 1377/10000 True
+final 419/30000 True True margin 31/30000

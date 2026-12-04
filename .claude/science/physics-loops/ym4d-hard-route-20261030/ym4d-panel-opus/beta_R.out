@@ -1,0 +1,2 @@
+x=52/25: 0.445952430486 <= r(x) <= 0.445952430486;  r<1/sqrt5 certified: True;  r>1/sqrt5 certified: False
+x=209/100: 0.447528720258 <= r(x) <= 0.447528720258;  r<1/sqrt5 certified: False;  r>1/sqrt5 certified: True

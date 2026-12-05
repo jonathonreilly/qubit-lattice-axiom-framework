@@ -1,0 +1,30 @@
+characters 648
+nontrivial characters violating |lambda|<=11/2: 0
+number of eigenvalues +-6 over all characters: 4 of 5184 => mass 1/1296
+trivial-sector fibres (k_j in {0,3}); numerical eigenvalues, diagnostic:
+trivial-sector nonextreme eigenvalues above 2(1+sqrt2): 0
+diagnostic: sorted distinct |lambda| near top: [np.float64(4.347802), np.float64(4.50672), np.float64(5.0), np.float64(5.495791), np.float64(6.0)]
+moments <v^j>, j=0..4: ['1', '6', '70', '1166', '23814']
+Ihara identity C_2i = 4 + <p_i(v)> matches arc iteration for i=1..29: True
+<q^2> = 3090
+p5 coeffs [-6250, 15625, -6250, 875, -50, 1]
+C_10 bound = 7483799/144 51970.82638888889 < 51971: True  exact <v^5> = 550926  bound 82428023/144
+(3090 - m q(36)^2)/q(h)^2 = 6272960/392158809 0.01599596861280757 < 2/125: True
+19^2 - 19(h-10) + 25 = 5/4 ; 5^2 - 5(h-10) + 25 = -205/4 ; (h-10)/2 = 81/8
+2v^2-32v-108 at 20 = 52 ; q(20) = 82 ; q'(20) = 22
+ i=2 C=4 R=4.000000e+00 ratio=1.0000 ok=True
+ i=3 C=170 R=1.700000e+02 ratio=1.0000 ok=True
+ i=4 C=1428 R=1.428000e+03 ratio=1.0000 ok=True
+ i=5 C=30480 R=5.197100e+04 ratio=0.5865 ok=True
+ i=6 C=562126 R=9.726182e+05 ratio=0.5780 ok=True
+ i=7 C=11223632 R=1.916895e+07 ratio=0.5855 ok=True
+ i=8 C=233350004 R=3.902621e+08 ratio=0.5979 ok=True
+ i=26 C=1722561711660993799145886235925380 R=1.741602e+33 ratio=0.9891 ok=True
+ i=27 C=43007388756416222606749906200477746 R=4.337029e+34 ratio=0.9916 ok=True
+ i=28 C=1074115257032243284087289143108487252 R=1.081032e+36 ratio=0.9936 ok=True
+ i=29 C=26832692313619500379372240122927207440 R=2.696450e+37 ratio=0.9951 ok=True
+C_2i <= R_i for i=2..29: True
+0 <= p_i(h) <= 19^i + 5^i for i=6..29: True
+l=12 side6 D=67346956378918  formula(exact side6 C)=67346956378918  D_ref(R)=1.009522e+14  side6 <= D_ref: True
+l=28 side6 D=1075989439334272198871402023321108486  formula(exact side6 C)=1075989439334272198871402023321108486  D_ref(R)=1.086660e+36  side6 <= D_ref: True
+l=29 side6 D=26868071574217687182850567797816750142  formula(exact side6 C)=26868071574217687182850567797816750142  D_ref(R)=2.707144e+37  side6 <= D_ref: True

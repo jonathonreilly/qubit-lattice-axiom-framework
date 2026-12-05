@@ -1,0 +1,9 @@
+'lemma82_premise' does not depend on any axioms
+'q4n_step' does not depend on any axioms
+'fortyfour' does not depend on any axioms
+'fortyfour_le' does not depend on any axioms
+'preserved' does not depend on any axioms
+'sixtyfour_ratio' does not depend on any axioms
+'pow_double' depends on axioms: [propext]
+'exp_cmp' depends on axioms: [propext]
+EXIT=0

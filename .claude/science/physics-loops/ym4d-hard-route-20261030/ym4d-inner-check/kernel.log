@@ -1,0 +1,3 @@
+6-step kernel over 192 arc classes: max row sum = 15577.5116, max column sum = 15577.5116, 5^6 alpha = 15602.0833
+row <= 5^6 alpha: True  column <= 5^6 alpha: True  min number of lap paths (junction 0 = junction 4): 75
+rows/5^6 max = 0.996961 vs alpha = 0.998533

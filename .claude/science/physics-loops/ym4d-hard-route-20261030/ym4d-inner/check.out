@@ -1,0 +1,24 @@
+profiles.py
+1 True (6, 12, 1)
+2 True (10, 20, 1)
+3 True (14, 28, 1)
+26 False (104, 208, 2)
+1 False (4, 12, None)
+2 False (8, 20, None)
+four-band closed square tube (16, 32, 2)
+straight, bent and single-contact maximum extra chords (1, 2, 0)
+side-six tenth cyclic return count 30480
+
+prices.py
+ordinary twelve-step collision bound 219315546593750
+area contributions (26880, 45360, 24192, 6552)
+optimal x in units of 1e-8 19512553 19512554
+x 19512553/100000000 S Z H U P elasticity in 1e-9 units ((164999518, 164999519), (3977376, 3977377), (13382605, 13382606), (162350251, 162350252), (7194718, 7194719), (999994833, 999994834))
+x 9756277/50000000 S Z H U P elasticity in 1e-9 units ((164999834, 164999835), (3977381, 3977382), (13382616, 13382617), (162350566, 162350567), (7194734, 7194735), (1000000516, 1000000517))
+target fugacity in 1e-9 units 190703500 190703521
+beta in units of 1e-6 782008 782009
+bracket Bessel ratios in 1e-9 units 190703420 190703651
+target r(4/5) in 1e-9 units 194871275 194871276
+concrete beta 97751/125000 Bessel upper and charged fugacity lower in 1e-9 units 190703454 190703487
+target sector S Z H U P upper numerators in 1e-6 units (161849, 3936, 13272, 159210, 7036)
+target sectors combined rooted upper 1388171/100000000

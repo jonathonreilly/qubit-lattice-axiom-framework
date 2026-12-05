@@ -1,0 +1,60 @@
+delta 0.2
+   torus F=1      min|Z/lam1^F| 0.951705  zeros inside (winding) 0
+   torus F=2      min|Z/lam1^F| 0.997494  zeros inside (winding) 0
+   torus F=4      min|Z/lam1^F| 0.999953  zeros inside (winding) 0
+   torus F=16     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=36     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=64     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=1296   min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   sphere F=6     min|Z/lam1^F| 0.999983  zeros inside (winding) 0
+   two cubes      min|Z/lam1^F| 0.999965  zeros inside (winding) 0
+   |lam2/lam1|  min 0.04992 max 0.46448
+   |lam1|       min 0.99501 max 1.74009
+delta 0.5
+   torus F=1      min|Z/lam1^F| 0.885930  zeros inside (winding) 0
+   torus F=2      min|Z/lam1^F| 0.984154  zeros inside (winding) 0
+   torus F=4      min|Z/lam1^F| 0.998506  zeros inside (winding) 0
+   torus F=16     min|Z/lam1^F| 0.999995  zeros inside (winding) 0
+   torus F=36     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=64     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=1296   min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   sphere F=6     min|Z/lam1^F| 0.998238  zeros inside (winding) 0
+   two cubes      min|Z/lam1^F| 0.996448  zeros inside (winding) 0
+   |lam2/lam1|  min 0.12372 max 0.50720
+   |lam1|       min 0.96907 max 2.01337
+delta 1.0
+   torus F=1      min|Z/lam1^F| 0.794631  zeros inside (winding) 0
+   torus F=2      min|Z/lam1^F| 0.933764  zeros inside (winding) 0
+   torus F=4      min|Z/lam1^F| 0.984707  zeros inside (winding) 0
+   torus F=16     min|Z/lam1^F| 0.999935  zeros inside (winding) 0
+   torus F=36     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=64     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=1296   min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   sphere F=6     min|Z/lam1^F| 0.973383  zeros inside (winding) 0
+   two cubes      min|Z/lam1^F| 0.946253  zeros inside (winding) 0
+   |lam2/lam1|  min 0.24019 max 0.56792
+   |lam1|       min 0.88010 max 2.63558
+delta 2.0
+   torus F=1      min|Z/lam1^F| 0.673113  zeros inside (winding) 0
+   torus F=2      min|Z/lam1^F| 0.672371  zeros inside (winding) 0
+   torus F=4      min|Z/lam1^F| 0.854224  zeros inside (winding) 0
+   torus F=16     min|Z/lam1^F| 0.998778  zeros inside (winding) 0
+   torus F=36     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=64     min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   torus F=1296   min|Z/lam1^F| 1.000000  zeros inside (winding) 0
+   sphere F=6     min|Z/lam1^F| 0.728085  zeros inside (winding) 0
+   two cubes      min|Z/lam1^F| 0.505822  zeros inside (winding) 0
+   |lam2/lam1|  min 0.43313 max 0.65805
+   |lam1|       min 0.57672 max 4.87973
+delta 3.0
+   torus F=1      min|Z/lam1^F| 0.406816  zeros inside (winding) 0
+   torus F=2      min|Z/lam1^F| 0.361071  zeros inside (winding) 2
+   torus F=4      min|Z/lam1^F| 0.101524  zeros inside (winding) 2
+   torus F=16     min|Z/lam1^F| 0.702183  zeros inside (winding) 8
+   torus F=36     min|Z/lam1^F| 0.837051  zeros inside (winding) 18
+   torus F=64     min|Z/lam1^F| 0.434846  zeros inside (winding) 32
+   torus F=1296   min|Z/lam1^F| 0.976810  zeros inside (winding) -18
+   sphere F=6     min|Z/lam1^F| 0.408234  zeros inside (winding) 4
+   two cubes      min|Z/lam1^F| 0.207246  zeros inside (winding) 6
+   |lam2/lam1|  min 0.56792 max 1.43365
+   |lam1|       min 0.22604 max 9.73426

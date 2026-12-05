@@ -1,0 +1,11 @@
+PASS Wilson word, 216 trilinear basis cases
+PASS slab r=0, Var(Y0)=7967/21728, Cov(X,Y0)=993/2716, end correction=-23/21728 (unit colour factor)
+PASS slab r=1, Var(Y0)=7967/21728, Cov(X,Y0)=7967/10864, end correction=0 (unit colour factor)
+PASS Dirichlet sheet n=3, Var(Yh)/N=1/27
+PASS Dirichlet sheet n=4, Var(Yh)/N=9/112
+PASS Dirichlet sheet n=5, Var(Yh)/N=502/4125
+PASS rate fractions 2/11 and 8/11, form A margin for II = 2/33
+Kernel replay pending. Set LEAN to the Lean 4.36.0 executable.
+real 0.08
+user 0.04
+sys 0.01

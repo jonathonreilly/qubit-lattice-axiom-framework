@@ -1,0 +1,11 @@
+rc=0
+7
+'Walk85.xbarBound' does not depend on any axioms
+'Walk85.rLoValue' does not depend on any axioms
+'Walk85.poleBlocks' does not depend on any axioms
+'Walk85.rLoGrid' does not depend on any axioms
+'Walk85.poleGrid' does not depend on any axioms
+'Walk85.ceilingBlocks' does not depend on any axioms
+'Walk85.rateNeeded' does not depend on any axioms
+        0.72 real         0.42 user         0.09 sys
+           407126016  maximum resident set size

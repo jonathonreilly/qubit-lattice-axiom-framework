@@ -1,0 +1,16 @@
+N: E x^2 = 1/4 1/4  E x^10 = 21/512 21/512
+N: cube coefficient of r1^6 = 4
+13/20: t in 0.15963932291666666 0.15985553422493012  r2 in 0.01714336267575335 0.01716733909707973
+2118 constants at 13/20 with face mark: r1*e^(77/2000+l) <= 0.17656007952682962 < 9/50: True  y=13/80<=x: True
+  planted mass Zs+D < 0.00711619192490767 (<73/10000)
+least grid x at 13/20 with face mark: 1727/10000  planted mass a > 0.003783945487878966  u = 0.006766414146094222
+certified at x=174/1000: Zs+D= 0.004195292873948711 < a=s=43/10000; Zu+2D= 0.007567257210661834 < u=77/10000; r1 e^z= 0.17313707134210687
+F1: 84-face family charge < 1.346e-60  109-face < 4.114e-79  budget share 5.06e-05
+F2 necessary test at 13/20: q e^{16*3 s} >= 0.40203121821599336  vs radius 231/1000
+   beta 1/2 lower bound 0.21970417453753624 not excluded
+   beta 51/100 lower bound 0.2286786103204942 not excluded
+   beta 13/25 lower bound 0.2380169052720246 fails
+   beta 21/40 lower bound 0.24282804951295814 fails
+   beta 53/100 lower bound 0.24773692767472966 fails
+coefficient-1 one-face test at 13/20: 0.2252464517677025
+coefficient-1 one-face test upper bound: 0.22656308335807854  four-contact (3*4*s) upper bound: 0.21066556887384838

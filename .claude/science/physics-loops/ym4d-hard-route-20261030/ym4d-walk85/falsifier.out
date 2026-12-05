@@ -1,0 +1,5 @@
+F-a: r_lo(17/20) = 2040/9889 = 0.20628981696834867  15600*r_lo^6 = 1.202240465560063  -> True
+F-a grid: pole alone blocks from beta = 823/1000 0.823
+F-b: least passing grid beta_1 = 1629/2000 0.8145  previous fails: True
+   r_lo = 6516000/32884547 0.1981477804757353  P_low = 0.0031003475358806812  rhs = 0.20009314925503952  xbar = 0.200054
+wrote Falsifier85.lean

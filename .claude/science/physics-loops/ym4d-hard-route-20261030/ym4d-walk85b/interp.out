@@ -1,0 +1,13 @@
+exact checks
+ holderExp  2090^25 <= 1999^17 * 2300^8 : True
+ holderExp7 2083^10 <= 1999^7 * 2300^3  : True
+ cubeRoom   : True
+ r_lo > 2062/10^4 : True  r_lo < z: True
+ pieceDensity 4*65^2 * 2063^6 * 1000^6 > 228^6 * 10^24 : True
+GUIDE (floating point)
+ walk-side non-cube mass 7.40e-05 at x0: PASS c=0.00514 w=0.20810
+ walk-side non-cube mass 1.50e-04 at x0: PASS c=0.00627 w=0.20850
+ walk-side non-cube mass 2.00e-04 at x0: PASS c=0.00708 w=0.20879
+ walk-side non-cube mass 3.00e-04 at x0: PASS c=0.00911 w=0.20951
+ walk-side non-cube mass 5.00e-04 at x0: FAIL c=0.50319 w=0.48527
+ walk-side non-cube mass 1.64e-03 at x0: FAIL c=0.50754 w=0.48887

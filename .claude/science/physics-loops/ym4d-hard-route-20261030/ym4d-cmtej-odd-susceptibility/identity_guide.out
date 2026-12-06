@@ -1,0 +1,9 @@
+(3, 4, 5) 0.05 S_paths=0.281812414591 S_op-S=-5.11e-15 S_comm-S=-5.11e-15 S_ibp-S=-4.94e-15 max|g|/bound=0.7198
+(3, 4, 5) 0.3 S_paths=-2.689179295397 S_op-S=4.88e-15 S_comm-S=-2.22e-15 S_ibp-S=2.66e-15 max|g|/bound=0.4340
+(3, 4, 5) 5.0 S_paths=-4.892441402019 S_op-S=-2.66e-15 S_comm-S=-1.78e-15 S_ibp-S=4.44e-15 max|g|/bound=0.3393
+(4, 4, 4) 0.05 S_paths=0.062033772747 S_op-S=-1.47e-14 S_comm-S=1.38e-14 S_ibp-S=2.44e-15 max|g|/bound=0.4868
+(4, 4, 4) 0.3 S_paths=-16.497001384607 S_op-S=-1.07e-14 S_comm-S=3.55e-15 S_ibp-S=7.11e-15 max|g|/bound=0.4938
+(4, 4, 4) 5.0 S_paths=-9.022004923657 S_op-S=-3.55e-15 S_comm-S=-5.33e-15 S_ibp-S=-1.42e-14 max|g|/bound=0.3934
+(5, 3, 6) 0.05 S_paths=0.220316519082 S_op-S=3.44e-14 S_comm-S=6.00e-15 S_ibp-S=-3.64e-15 max|g|/bound=0.4871
+(5, 3, 6) 0.3 S_paths=1.424407262852 S_op-S=1.78e-15 S_comm-S=1.60e-14 S_ibp-S=2.22e-15 max|g|/bound=0.5550
+(5, 3, 6) 5.0 S_paths=1.868751280869 S_op-S=-8.88e-16 S_comm-S=-5.77e-15 S_ibp-S=-5.11e-15 max|g|/bound=0.2561

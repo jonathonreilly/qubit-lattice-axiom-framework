@@ -1,0 +1,14 @@
+System-wide memory free percentage: 60%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Command: ~/.elan/bin/lean -j1 -M 4000 R2301.lean
+'R2301.crossed_counts' does not depend on any axioms
+'R2301.crossed_fourier_kernel' does not depend on any axioms
+'R2301.pfaffian_direction' does not depend on any axioms
+'R2301.crossed_price' does not depend on any axioms
+'R2301.wilson_seam_budget' does not depend on any axioms
+'R2301.sheet_parities' does not depend on any axioms
+'R2301.four_neutral_traces' does not depend on any axioms
+'R2301.compatible_grid_margins' does not depend on any axioms
+'R2301.three_twisted_traces' does not depend on any axioms
+'R2301.photon_margin' does not depend on any axioms
+Exit: 0

@@ -1,0 +1,11 @@
+R2290neg.lean:125:61: error: Tactic `decide` proved that the proposition
+  ({ n := 420, d := 10000 }.pow 2).le (Msq 49 307)
+is false
+R2290neg.lean:126:89: error: Tactic `decide` proved that the proposition
+  lossOK (2 ^ 15) 30 4 { n := 102, d := 100 } { n := 10404, d := 10000 } { n := 3679, d := 10000 }
+    { n := 414, d := 10000 }
+is false
+R2290neg.lean:128:40: error: Tactic `decide` proved that the proposition
+  normSq potI = 2455
+is false
+rc=1

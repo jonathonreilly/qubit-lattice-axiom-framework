@@ -1,0 +1,4 @@
+div u == 0: True
+Laplacians of F_1,F_2,F_3 vanish: True
+delta(u) - F == 0: True
+degrees present: [1, 2, 3]

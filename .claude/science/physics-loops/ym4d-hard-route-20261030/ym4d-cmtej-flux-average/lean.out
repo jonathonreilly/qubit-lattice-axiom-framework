@@ -1,0 +1,9 @@
+621d3257e9f2ee4e5a48c8d1e20b2431085cd38dfeb0419af053035f89f4279e  R2292Budget.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2292.fact8' does not depend on any axioms
+'R2292.fact17' does not depend on any axioms
+'R2292.budgetD3' does not depend on any axioms
+'R2292.budgetD4' does not depend on any axioms
+'R2292.stepRatio' does not depend on any axioms
+'R2292.shapeWeights' does not depend on any axioms
+exit=0

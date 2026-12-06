@@ -1,0 +1,28 @@
+48^4 stacked side 1: variance 0.499999906, kappa 0.137749330
+48^4 stacked side 2: variance 1.369310024, kappa 0.044872680
+48^4 stacked side 4: variance 3.261459413, kappa 0.014357789
+48^4 stacked side 8: variance 7.167451955, kappa 0.005933707
+64-square proxy: partial kappa 0.115772826, mean conditional sign covariance 0.066493037
+infinite 4D square variances: 0.500000000 1.369311535 3.261483854 7.167859805
+side 1 -> 2: kappa 0.413719642, three-colour test 0.043267367
+wide r2 r4 r16: 0.9053005 0.8552327 0.8678974
+running r2 r4 r16: 0.2189640 outside Lp outside Lp
+marginals r2 r4 r16: 0.2189640 0.3726099 outside Lp
+variance multiplier infimum 1.2370047, sampled 1.2696102, r16 0.7525956
+side 2 -> 4: kappa 0.385830443, three-colour test 0.039769115
+wide r2 r4 r16: 0.9039791 0.8533690 0.8661494
+running r2 r4 r16: 0.3587128 outside Lp outside Lp
+marginals r2 r4 r16: 0.2026124 0.3459729 outside Lp
+variance multiplier infimum 1.2126016, sampled 1.2445938, r16 0.7408684
+side 4 -> 8: kappa 0.370618542, three-colour test 0.037917289
+wide r2 r4 r16: 0.9033034 0.8524178 0.8652566
+running r2 r4 r16: 0.5586312 outside Lp outside Lp
+marginals r2 r4 r16: 0.1938502 0.3315566 outside Lp
+variance multiplier infimum 1.1992912, sampled 1.2322711, r16 0.7277292
+infinite 5D square variances: 0.400000000 1.016905929 2.262544417 4.741731142
+side 1 -> 2: kappa 0.398612031, three-colour test 0.041355210
+side 2 -> 4: kappa 0.372904974, three-colour test 0.038193220
+side 4 -> 8: kappa 0.361917776, three-colour test 0.036874827
+infinite 4D stacked: Green difference 0.0172186865, kappa 0.137749492, sign mean 0.087973776
+C4 at D=32 1.131407174; C32 2.690744842
+Peak RSS on macOS: 80 MiB

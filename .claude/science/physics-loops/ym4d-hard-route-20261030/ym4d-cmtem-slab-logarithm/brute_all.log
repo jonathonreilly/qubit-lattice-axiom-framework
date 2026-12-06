@@ -1,0 +1,64 @@
+n=2 h=3 theta=0.0: max|grad|=0.00e+00  kernel dim=51 (expected 3(h-1)n^3+3=51)  smallest nonzero eig=1.0000e+00
+n=2 h=3 theta=0.37: max|grad|=4.16e-17  kernel dim=51 (expected 3(h-1)n^3+3=51)  smallest nonzero eig=9.9240e-01
+n=2 h=3: rooted temporal-slice size=165, min eig=1.6132e-01, F_brute=1.3878996003690
+n=2 h=3: compact U(1) Wilson F=-0.2335298960477, bound -dim/(2hN)=-1.145833; max|dA/dtheta|=4.2e-15
+n=2 h=3: F_formula=1.3878996003996  diff=-3.06e-11; neutral formula=-0.2335298960299 vs U(1) brute diff=-1.78e-11
+        0.22 real         0.19 user         0.01 sys
+            35061760  maximum resident set size
+            24576408  peak memory footprint
+n=3 h=2 theta=0.0: max|grad|=0.00e+00  kernel dim=84 (expected 3(h-1)n^3+3=84)  smallest nonzero eig=2.0000e+00
+n=3 h=2 theta=0.37: max|grad|=2.78e-17  kernel dim=84 (expected 3(h-1)n^3+3=84)  smallest nonzero eig=1.9659e+00
+n=3 h=2: rooted temporal-slice size=321, min eig=9.2979e-02, F_brute=-0.7511418336358
+n=3 h=2: compact U(1) Wilson F=-0.2120650954118, bound -dim/(2hN)=-0.990741; max|dA/dtheta|=1.3e-14
+n=3 h=2: F_formula=-0.7511418335997  diff=-3.61e-11; neutral formula=-0.2120650953984 vs U(1) brute diff=-1.33e-11
+        0.34 real         0.32 user         0.01 sys
+            50561024  maximum resident set size
+            39895496  peak memory footprint
+n=3 h=3 theta=0.0: max|grad|=0.00e+00  kernel dim=165 (expected 3(h-1)n^3+3=165)  smallest nonzero eig=1.0000e+00
+n=3 h=3 theta=0.37: max|grad|=4.16e-17  kernel dim=165 (expected 3(h-1)n^3+3=165)  smallest nonzero eig=9.9240e-01
+n=3 h=3: rooted temporal-slice size=564, min eig=5.8448e-02, F_brute=-0.5096489460220
+n=3 h=3: compact U(1) Wilson F=-0.2263962375245, bound -dim/(2hN)=-1.160494; max|dA/dtheta|=4.2e-15
+n=3 h=3: F_formula=-0.5096489459982  diff=-2.38e-11; neutral formula=-0.2263962375073 vs U(1) brute diff=-1.71e-11
+        0.63 real         0.61 user         0.01 sys
+           102006784  maximum resident set size
+            91374072  peak memory footprint
+n=4 h=2 theta=0.0: max|grad|=0.00e+00  kernel dim=195 (expected 3(h-1)n^3+3=195)  smallest nonzero eig=2.0000e+00
+n=4 h=2 theta=0.37: max|grad|=2.78e-17  kernel dim=195 (expected 3(h-1)n^3+3=195)  smallest nonzero eig=1.1118e+00
+n=4 h=2: rooted temporal-slice size=765, min eig=3.7998e-02, F_brute=-0.8918328373390
+n=4 h=2: compact U(1) Wilson F=-0.2126116071567, bound -dim/(2hN)=-0.996094; max|dA/dtheta|=1.3e-14
+n=4 h=2: F_formula=-0.8918328373016  diff=-3.74e-11; neutral formula=-0.2126116071429 vs U(1) brute diff=-1.38e-11
+        0.84 real         0.81 user         0.02 sys
+           153878528  maximum resident set size
+           143278632  peak memory footprint
+n=4 h=3 theta=0.0: max|grad|=0.00e+00  kernel dim=387 (expected 3(h-1)n^3+3=387)  smallest nonzero eig=1.0000e+00
+n=4 h=3 theta=0.37: max|grad|=4.16e-17  kernel dim=387 (expected 3(h-1)n^3+3=387)  smallest nonzero eig=9.9240e-01
+n=4 h=3: rooted temporal-slice size=1341, min eig=2.4742e-02, F_brute=-0.9462866297505
+n=4 h=3: compact U(1) Wilson F=-0.2257238710532, bound -dim/(2hN)=-1.164062; max|dA/dtheta|=4.2e-15
+n=4 h=3: F_formula=-0.9462866297286  diff=-2.19e-11; neutral formula=-0.2257238710364 vs U(1) brute diff=-1.69e-11
+        1.85 real         1.80 user         0.04 sys
+           368951296  maximum resident set size
+           415990504  peak memory footprint
+n=3 h=4 theta=0.0: max|grad|=0.00e+00  kernel dim=246 (expected 3(h-1)n^3+3=246)  smallest nonzero eig=5.8579e-01
+n=3 h=4 theta=0.37: max|grad|=1.11e-16  kernel dim=246 (expected 3(h-1)n^3+3=246)  smallest nonzero eig=5.8328e-01
+n=3 h=4: rooted temporal-slice size=807, min eig=4.1332e-02, F_brute=0.2424731147358
+n=3 h=4: compact U(1) Wilson F=-0.2334471881916, bound -dim/(2hN)=-1.245370; max|dA/dtheta|=5.6e-15
+n=3 h=4: F_formula=0.2424731146969  diff=3.89e-11; neutral formula=-0.2334471881697 vs U(1) brute diff=-2.19e-11
+        0.96 real         0.94 user         0.01 sys
+           179273728  maximum resident set size
+           168673832  peak memory footprint
+n=4 h=4 theta=0.0: max|grad|=0.00e+00  kernel dim=579 (expected 3(h-1)n^3+3=579)  smallest nonzero eig=5.8579e-01
+n=4 h=4 theta=0.37: max|grad|=1.11e-16  kernel dim=579 (expected 3(h-1)n^3+3=579)  smallest nonzero eig=5.8328e-01
+n=4 h=4: rooted temporal-slice size=1917, min eig=1.8112e-02, F_brute=-0.7914546236526
+n=4 h=4: compact U(1) Wilson F=-0.2321339870131, bound -dim/(2hN)=-1.248047; max|dA/dtheta|=5.6e-15
+n=4 h=4: F_formula=-0.7914546236997  diff=4.71e-11; neutral formula=-0.2321339869926 vs U(1) brute diff=-2.05e-11
+        3.68 real         3.53 user         0.12 sys
+           690896896  maximum resident set size
+           835978272  peak memory footprint
+n=5 h=2 theta=0.0: max|grad|=0.00e+00  kernel dim=378 (expected 3(h-1)n^3+3=378)  smallest nonzero eig=1.3820e+00
+n=5 h=2 theta=0.37: max|grad|=2.78e-17  kernel dim=378 (expected 3(h-1)n^3+3=378)  smallest nonzero eig=5.8013e-01
+n=5 h=2: rooted temporal-slice size=1497, min eig=1.8821e-02, F_brute=-0.9418464406836
+n=5 h=2: compact U(1) Wilson F=-0.2130306790766, bound -dim/(2hN)=-0.998000; max|dA/dtheta|=1.3e-14
+n=5 h=2: F_formula=-0.9418464406453  diff=-3.83e-11; neutral formula=-0.2130306790625 vs U(1) brute diff=-1.41e-11
+        2.16 real         2.11 user         0.04 sys
+           518340608  maximum resident set size
+           507921200  peak memory footprint

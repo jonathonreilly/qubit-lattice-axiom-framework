@@ -1,0 +1,11 @@
+GUIDE only; nice=15, BLAS/OMP threads=1
+adjacent cuts, coupled columns: transfer=0.74133718292 mixed64=0.74133717060 errors32,64=1.97e-07,1.23e-08 midpoint_var_sum=3.2838539
+disjoint cuts, coupled columns: transfer=0.44414307911 mixed64=0.44414307046 errors32,64=1.38e-07,8.65e-09 midpoint_var_sum=3.3347505
+gapless sequence at D=6: transfer=1.17557332980 mixed64=1.17557309539 errors32,64=3.77e-06,2.34e-07 midpoint_var_sum=1.1659478
+independent slabs: transfer=0.00000000000 mixed64=-0.00000000000 errors32,64=1.05e-17,7.26e-18 midpoint_var_sum=5.5662624
+peak_RSS_bytes=15597568
+per_element: Spin-bond exchanges used the straight and crossed weights on both marked cuts.
+per_site: The one-column controls measured the response of their sole transverse site.
+per_mode: Checked and not executed — the spin guide used traces and did not diagonalize a Wilson transfer.
+per_block: The independent-slab control measured the cross response and sum-of-scores variance separately.
+lattice_wide: The spin quadrature and the transfer traces used every placement on each finite cut.

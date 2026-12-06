@@ -1,0 +1,37 @@
+calibrated loss per doubling 0.257511807
+SU2 quadrature 256 angles, 144 dimensions
+beta input        B0       loss_1      loss_2      loss_4      loss_8    5d_B1/B0
+ 32 Wilson  31.504300  -0.3709504   0.2120830   0.2503861   0.2505565   2.0275050
+ 32 heat    31.504300   0.2506675   0.2505495   0.2505503   0.2505691   1.9814593
+128 Wilson 127.501000  -0.3740615   0.2112210   0.2499787   0.2501323   2.0068472
+128 heat   127.501000   0.2501638   0.2501335   0.2501320   0.2501330   1.9954234
+512 Wilson 511.500246  -0.3747697   0.2110083   0.2498806   0.2500332   2.0017097
+512 heat   511.500246   0.2500409   0.2500336   0.2500332   0.2500332   1.9988595
+SU2 quadrature 384 angles, 216 dimensions
+beta input        B0       loss_1      loss_2      loss_4      loss_8    5d_B1/B0
+ 32 Wilson  31.504300  -0.3709504   0.2120830   0.2503861   0.2505565   2.0275050
+ 32 heat    31.504300   0.2506675   0.2505495   0.2505503   0.2505691   1.9814593
+128 Wilson 127.501000  -0.3740615   0.2112210   0.2499787   0.2501323   2.0068472
+128 heat   127.501000   0.2501638   0.2501335   0.2501320   0.2501330   1.9954234
+512 Wilson 511.500246  -0.3747697   0.2110082   0.2498800   0.2500327   2.0017097
+512 heat   511.500246   0.2500408   0.2500331   0.2500327   0.2500327   1.9988595
+U1 B=128, loss=-1.472e-11
+identical disconnected copies, defect increment at either size 10.397207708
+        0.52 real         0.51 user         0.00 sys
+            18366464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2096  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  17  involuntary context switches
+         10711153288  instructions retired
+          2042294443  cycles elapsed
+            10617288  peak memory footprint

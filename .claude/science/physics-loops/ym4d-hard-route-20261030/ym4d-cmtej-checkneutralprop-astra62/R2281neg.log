@@ -1,0 +1,8 @@
+R2281neg.lean:28:67: error: Tactic `decide` proved that the proposition
+  (frames.all fun K =>
+      (subsetsOf (63 - K)).all fun m =>
+        (subsetsOf K).all fun e =>
+          if (e == dual m) = true then evenCnt K e m == 8 && oddCnt K e m == 1
+          else evenCnt K e m == 4 && oddCnt K e m == 4) =
+    true
+is false

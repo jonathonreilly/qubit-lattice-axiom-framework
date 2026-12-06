@@ -1,0 +1,12 @@
+sizes=(3, 3, 3), unique word and no shared face for all 27 pairs, packed=3
+sizes=(8, 8, 8), unique word and no shared face for all 512 pairs, packed=64
+sizes=(9, 8, 7), unique word and no shared face for all 504 pairs, packed=64
+kappa=   1, scaled centered pair variance, quaternion=0.88760137, circle=1.2654121
+kappa=   4, scaled centered pair variance, quaternion=1.9572807, circle=0.41500948
+kappa=  16, scaled centered pair variance, quaternion=2.0462437, circle=0.070681244
+kappa=  64, scaled centered pair variance, quaternion=2.0146385, circle=0.016118636
+kappa= 256, scaled centered pair variance, quaternion=2.0038451, circle=0.0039368499
+kappa=1024, scaled centered pair variance, quaternion=2.0009727, circle=0.00097847113
+U(1) full action increment maximum discrepancy=2.89e-13
+direct signed sum=12.415743, commutator sum=12.415743, discrepancy=0
+maximum resident set (Darwin bytes) 20692992

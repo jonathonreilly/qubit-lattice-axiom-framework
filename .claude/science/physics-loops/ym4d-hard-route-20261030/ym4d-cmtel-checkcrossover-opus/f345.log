@@ -1,0 +1,52 @@
+F3 exponents
+  V=1: twisted-untwisted=3/2, Phi_2 log-beta coefficient=45/2 (15*3/2=45/2)
+  V=5: twisted-untwisted=3/2, Phi_2 log-beta coefficient=45/2 (15*3/2=45/2)
+  V=81: twisted-untwisted=3/2, Phi_2 log-beta coefficient=45/2 (15*3/2=45/2)
+  V=4096: twisted-untwisted=3/2, Phi_2 log-beta coefficient=45/2 (15*3/2=45/2)
+  doubling 2*(-9/2 V)-(-9/2*2V) volume cancels: 0
+
+F3 size of log(beta) needed so that 2 n^4 log(4n) <= eps*log(beta), n=512*ceil(log(2+beta)^(1/8))
+  eps=1.0: first power of ten with the inequality: log beta = 1e25 (n=683008)
+  eps=0.01: first power of ten with the inequality: log beta = 1e29 (n=2159104)
+  t=n/512>=3 needs log(2+beta)^(1/8)>2, i.e. log beta>256
+
+F3/F4 margin in (14): (g1-kappa)/2 = 0.005419;  (g1+kappa)/2 = 0.366092
+  beta=1e+02: p=1, log(q/p)=10.00, margin*(log q/p)=0.054, p^7 log(2+b)/b^(1/3)=9.964e-01
+  beta=1e+04: p=1, log(q/p)=100.00, margin*(log q/p)=0.542, p^7 log(2+b)/b^(1/3)=4.275e-01
+  beta=1e+06: p=1, log(q/p)=1000.00, margin*(log q/p)=5.419, p^7 log(2+b)/b^(1/3)=1.382e-01
+  beta=1e+08: p=1, log(q/p)=10000.00, margin*(log q/p)=54.186, p^7 log(2+b)/b^(1/3)=3.969e-02
+
+F4a noncompact U(1) wall, H/beta = min sum F^2 at alpha=1
+  s=2: periodic 1.000000000000   open 9.283e-30
+  s=3: periodic 1.000000000000   open 1.993e-28
+  s=4: periodic 1.000000000000   open 4.349e-29
+
+F4b rooted variance sum * n^3 / (n^3-1) (claim: 1/3)
+  n=3: 0.333333333333333
+  n=4: 0.333333333333333
+  n=5: 0.333333333333333
+  n=6: 0.333333333333333
+  n=7: 0.333333333333333
+  n=8: 0.333333333333333
+  n=9: 0.333333333333333
+  n=10: 0.333333333333333
+  n=11: 0.333333333333333
+  n=12: 0.333333333333333
+
+F5-T2 circle: m=4 matched heat-width iteration
+  B0=  0.3: 0.3 0.2325 0.1428 0.05889 0.01759 0.007687 0.01402 0.009271  ... any increase: True
+  B0=  1.0: 1 1 1 0.9999 0.9999 0.9999 0.9999 0.9998  ... any increase: False
+  B0=  3.0: 3 3 3 3 3 3 3 3  ... any increase: True
+  B0= 10.0: 10 10 10 10 10 10 10 10  ... any increase: True
+  B0= 30.0: 30 30 30 30 30 30 30 30  ... any increase: True
+  loss at B=16.0: -2.487e-14
+  loss at B=64.0: -1.862e-12
+  loss at B=128.0: -1.543e-11
+
+F5-T5 photon pair weight over 5887 sides 512..1e6: min 0.975755 (e^(-4pi/512)=0.975755)
+
+F5-T7 spectator gain, r=1, a=2^-k, gamma=a^5
+  k= 2: gain=9.196880790 (15 log2=10.397207708); excited level at t=floor(n/512)=0: 1.000000
+  k= 5: gain=10.368230950 (15 log2=10.397207708); excited level at t=floor(n/512)=0: 1.000000
+  k=10: gain=10.397179098 (15 log2=10.397207708); excited level at t=floor(n/512)=2: 0.999998
+  k=20: gain=10.397207708 (15 log2=10.397207708); excited level at t=floor(n/512)=2048: 1.000000

@@ -1,0 +1,4 @@
+'R2296.signs' depends on axioms: [propext]
+'R2296.rotation_orthogonal' depends on axioms: [propext]
+'R2296.rotated_difference' depends on axioms: [propext]
+'R2296.dimension_factors' does not depend on any axioms

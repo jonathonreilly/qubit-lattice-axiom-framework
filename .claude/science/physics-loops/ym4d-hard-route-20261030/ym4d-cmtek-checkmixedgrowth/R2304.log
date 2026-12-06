@@ -1,0 +1,8 @@
+'R2304.orth' depends on axioms: [propext]
+'R2304.coefs' depends on axioms: [propext]
+'R2304.abs_sum' depends on axioms: [propext]
+'R2304.row_l1' depends on axioms: [propext]
+'R2304.top_coefficient' depends on axioms: [propext]
+'R2304.exponents' does not depend on any axioms
+'R2304.weight_exponent' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 R2304.lean  0.28s user 0.36s system 25% cpu 2.544 total

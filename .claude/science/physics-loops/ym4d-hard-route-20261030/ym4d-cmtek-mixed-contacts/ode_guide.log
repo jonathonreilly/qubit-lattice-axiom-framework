@@ -1,0 +1,12 @@
+3 -0.693882   L = 6.91
+6 -0.679438   L = 13.82
+12 -0.672868   L = 27.63
+24 -0.669724   L = 55.26
+Traceback (most recent call last):
+  File "<tmp>", line 14, in <module>
+    B = (-(r**4) * G(r) / 3 - 4 * integral(r, r0) / 3 + r0**4 * G(r0) / 3) / r**4
+                   ~^^^
+  File "<tmp>", line 4, in G
+    def G(r): return r**-8 / math.log(1/r)**2
+                     ~^^~~
+OverflowError: (34, 'Result too large')

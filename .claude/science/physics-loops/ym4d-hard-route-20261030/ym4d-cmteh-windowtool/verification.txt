@@ -1,0 +1,11 @@
+Lean 4.36.0 (arm64-apple-darwin24.6.0, commit 611c117bfaf7), Mac mini, ~/.elan/bin/lean -j1 -M 4000 R2256Nest.lean
+sha256 bdb65b2be4a7b3c190a6338113c5882282dc1dfd0ba77e89aaf5531dc267c22e
+exit 0; 0.55 s real; 428 MB max RSS; free memory before run 67%
+'edge_in_six' does not depend on any axioms
+'edge_in_one_of_square' does not depend on any axioms
+'fine_chord' does not depend on any axioms
+'coarse_chord' does not depend on any axioms
+'reflect_swaps' does not depend on any axioms
+'kappa_sq_4d' does not depend on any axioms
+'kappa_sq_5d' does not depend on any axioms
+'test_bound' does not depend on any axioms

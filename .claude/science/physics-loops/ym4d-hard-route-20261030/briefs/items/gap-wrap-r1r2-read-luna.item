@@ -1,0 +1,14 @@
+Task (FINISH row 1936, gap-wrap-r1r2-read-luna): laptop Codex runner, 2-hour ceiling, gpt-6-luna high. READING ONLY: no proofs, no compute. Output library/gap-wrap-r1r2-read-luna.md (paths relative to the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030). Create it first and write as you go.
+
+Context: row 1934 (library/gap-wrap-fable.md, sections 4.1-4.4) reduces lemma (WRAP) to (WRAP-H): on the smaller torus T_m at the last scale, the labels with a wrapping large-field history (a large-field region or chain of live regions covering half of a closed path around the torus) have small mass RELATIVE to the other labels. It names two local statements that would give it:
+(r1) a majorant of the large-field operation T'(Y) that is uniform in the block field outside Y and FACTORISES from the exterior integrand, keeping the factor exp(-p_0 * number of cubes of Y);
+(r2) a conditional lower bound: given any exterior block field allowed by the label, the small-field integral over the fields in Y is at least exp(-C abs(Y)) times the exterior integrand, with C abs(cube) < p_0(g).
+
+Questions, each answered with exact quotes (at most 15 words each), file and line numbers, and YES, NO or UNCLEAR:
+(q1) Does the Sussman-Alpoge account (with Claude and Codex; local copies in ~/ym4d-lead/sa/ and ~/ym4d-lead/sa-new/, indexed in library/sa-index/; cite by GitHub permalink at 31a47c543775 where the lane does) state (r1) or anything that implies it? Start at CA-I Theorem 4.33 ((h4)(c), (h5), (h6), (i-b)(1), CA-I 157039-157095) and the outline's relative large-field expansion (row 1828, item E4, library/gap-term-read-opus.md).
+(q2) The same for (r2).
+(q3) Do Balaban's papers state (r1) or (r2), in any form? Text copies are in ~/ym4d-lead/papers/ (cmp122a.txt, cmp122b.txt, cmp119.txt, cmp109.txt, cmp102.txt, cmp89.txt and others; read README.txt there first). The large-field papers (CMP 122) are the main place to look. Give the paper, the section, the equation number and the line numbers in the text file.
+(q4) Is the relative large-field expansion (comparing a label with a large-field region to the labels that are small-field there, with the exterior fixed) named open anywhere in the account or the outline? Quote the line.
+(q5) Any statement that bounds the probability of a large-field region of given size under the full measure (a Peierls-type bound), in the account or in Balaban.
+
+Also check library/, FINISH.md and library/sa-index/ for prior answers first. End with a summary table and a line starting RESULT:. Write about 80% toward ASD-STE100. No paths under /Users/ or /private/tmp/ in the output; write ~/ for home.

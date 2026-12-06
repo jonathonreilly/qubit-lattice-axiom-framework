@@ -1,0 +1,18 @@
+beta=16.0 N=4 sweeps=4000 therm=300 seed=7 nmeas=2000
+  I1           = 2.85965 +- 0.0014 (x beta)
+  NLcube       = -0.0602367 +- 0.00018 (x beta)
+  a            = 1.45924 +- 0.00071 (x beta)
+  absNLcube    = 0.245519 +- 0.00023 (x beta)
+  bianchi_err  = 6.21725e-15 +- 1e-17
+  c            = 0.952531 +- 2.4e-05
+  c2           = 0.193363 +- 0.00047 (x beta)
+  r            = 0.194822 +- 0.00051 (x beta)
+  s            = 0.301397 +- 0.00017 (x beta)
+  sig3         = 2.29515 +- 0.0017 (x beta^1.5)
+checks:
+  (F1) beta*I1/(3 c) = 1.00072 +- 0.00050   (should be 1)
+  I1 decomposition: a + r + 4 s = 2.85965  vs beta*I1 = 2.85965
+  Bianchi sum: 16 s = 4.82235  vs 4a - 4c2 + 4NL = 4.82255
+  closure: 8a + 4r - 4c2 + 4NL = 11.43879  vs 12 c = 11.43037
+  beta*(r - c2) = 0.00146 +- 0.00069
+  beta*E[q] = 0.75950

@@ -1,0 +1,23 @@
+max C(s)/(C(u)^(1-al) C(T)^al)   (must be <= 1): 1.0000000000000056
+max mu([x,1]) / (x^-k C(k))        (must be <= 1): 0.9994078331069368
+max C(k)/((1+mT) C0 e^{-mT})       (must be <= 1): 0.9998366878050993
+b=0.371511  2b=0.743022  4b=1.486044  1/(2b)=1.345855
+  a=1e-03 N=1  -log tanh(N beta)/a = 1.180e+01
+  a=1e-03 N=2  -log tanh(N beta)/a = 6.965e-02
+  a=1e-03 N=3  -log tanh(N beta)/a = 4.110e-04
+  a=1e-06 N=1  -log tanh(N beta)/a = 6.965e+01
+  a=1e-06 N=2  -log tanh(N beta)/a = 2.425e-03
+  a=1e-06 N=3  -log tanh(N beta)/a = 8.449e-08
+  a=1e-12 N=1  -log tanh(N beta)/a = 2.425e+03
+  a=1e-12 N=2  -log tanh(N beta)/a = -0.000e+00
+  a=1e-12 N=3  -log tanh(N beta)/a = -0.000e+00
+sweep factor on a Fourier mode: numeric 0.679670344984  formula (c/D)^2 0.679670344984
+L2 variance of A: 83.3595   reflected norm C(0): 3.4438
+  s= 0  C(2s)=3.4438e+00   Var(S^s A)=8.3360e+01   Var(S^(2s) A)=8.3360e+01
+  s= 2  C(2s)=1.1531e+00   Var(S^s A)=4.4277e+01   Var(S^(2s) A)=2.5354e+01
+  s= 4  C(2s)=3.9849e-01   Var(S^s A)=2.5354e+01   Var(S^(2s) A)=1.0553e+01
+  s= 8  C(2s)=5.0425e-02   Var(S^s A)=1.0553e+01   Var(S^(2s) A)=2.6120e+00
+  s=12  C(2s)=6.6641e-03   Var(S^s A)=5.0579e+00   Var(S^(2s) A)=7.8543e-01
+  s=16  C(2s)=1.0132e-03   Var(S^s A)=2.6120e+00   Var(S^(2s) A)=3.3697e-01
+  s=20  C(2s)=1.0132e-03   Var(S^s A)=1.4118e+00   Var(S^(2s) A)=3.3697e-01
+  energy of lowest mode: m_lat = 0.2494 per step; sweep rate of p=0 mode: 0.0615 per sweep

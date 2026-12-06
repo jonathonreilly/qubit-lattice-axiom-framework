@@ -1,0 +1,9 @@
+n  links  physmodes  wmin(P)  wmin(Q)  top two-quantum rate e^{-(wP+wQ)}  overlap-weighted mean rate
+0 8 8 1.1289 1.1289 0.10457 0.012809
+1 52 45 1.0028 1.0028 0.13458 0.01464
+2 156 126 0.85027 0.85027 0.18259 0.014874
+3 344 267 0.70979 0.70979 0.24182 0.014919
+4 640 484 0.60825 0.60825 0.29627 0.01493
+5 1068 793 0.53155 0.53155 0.34538 0.014933
+6 1652 1210 0.4717 0.4717 0.38931 0.014935
+column (factorized cap, harmonic): vector rate 3-2sqrt2 = 0.17157 per column; pair (two columns) 0.02944

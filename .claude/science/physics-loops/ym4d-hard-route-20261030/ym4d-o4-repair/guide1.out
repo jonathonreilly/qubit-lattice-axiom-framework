@@ -1,0 +1,8 @@
+nodes 4116 comp 4116 faces 10584
+flat full tile top 5.999999999999999
+seed 1 top3 [5.0994 5.0869 5.0723] mass within corner dist<=1:0.268 <=2:0.836
+seed 2 top3 [5.0796 5.0746 5.0596] mass within corner dist<=1:0.365 <=2:0.882
+seed 3 top3 [5.0514 5.0489 5.0426] mass within corner dist<=1:0.351 <=2:0.902
+seed 4 top3 [5.0406 5.0354 5.0331] mass within corner dist<=1:0.324 <=2:0.918
+seed 5 top3 [5.0525 5.0439 5.0358] mass within corner dist<=1:0.255 <=2:0.858
+seed 6 top3 [5.0609 5.0469 5.0461] mass within corner dist<=1:0.360 <=2:0.899

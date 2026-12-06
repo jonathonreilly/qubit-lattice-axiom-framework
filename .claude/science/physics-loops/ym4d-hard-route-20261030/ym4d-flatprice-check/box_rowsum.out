@@ -1,0 +1,26 @@
+r(1) in [0.240193723870, 0.240193723870] (certified rationals; 6/25 < r < 1/4)
+min over the 24 root arcs of each kind (both colour pairs, both axes, six arcs):
+ kind      k  r^k*op_row(box)  r^k*HS_row(box)  r^k*HS/2_row(box)  max lost paths
+ adjacent   1         1.200969         2.401937           1.200969       0
+ adjacent   2         1.442326         2.884651           1.442326       0
+ adjacent   3         1.676758         3.353516           1.676758       0
+ adjacent   4         1.796492         3.592983           1.796492       0
+ adjacent   5         1.832094         3.551082           1.775541       0
+ adjacent   6         1.826482         3.335242           1.667621       0
+ adjacent   7         1.803157         3.112282           1.556141       0
+ adjacent   8         1.800086         2.949254           1.474627       0
+ adjacent   9         1.823178         2.858935           1.429468       0
+ adjacent  10         1.863429         2.825701           1.412850       0
+ adjacent  11         1.911806         2.831526           1.415763       1
+ parallel   1         1.200969         2.401937           1.200969       0
+ parallel   2         1.442326         2.884651           1.442326       0
+ parallel   3         1.621328         3.242656           1.621328       0
+ parallel   4         1.746423         3.492847           1.746423       0
+ parallel   5         1.761115         3.419954           1.709977       0
+ parallel   6         1.749764         3.189160           1.594580       0
+ parallel   7         1.718332         2.970057           1.485029       0
+ parallel   8         1.709964         2.813106           1.406553       0
+ parallel   9         1.731522         2.723166           1.361583       0
+ parallel  10         1.769481         2.689154           1.344577       0
+ parallel  11         1.814841         2.692420           1.346210       1
+certified > 1 for all k <= 11 and all root arcs: op True, HS True, HS/2 True

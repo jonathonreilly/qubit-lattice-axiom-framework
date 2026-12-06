@@ -1,0 +1,21 @@
+{
+  "part2": {
+    "quaternion_pairs_verified": 36,
+    "old_ref_loss_ratio": "7/32",
+    "new_ref_loss_ratio": "1/12",
+    "new_retained_gain_ratio": "2/3",
+    "uv_outer_ratio_at_s1024_lt_s_minus_2": true
+  },
+  "part3": {
+    "non_divisible_lp_trace_checks": 18,
+    "stride_N_example": 25,
+    "delta_minus": "3",
+    "delta_plus": "412/3"
+  },
+  "part4": {
+    "codim2_torus_seam_cancellation_zero": true,
+    "quasi_periodic_twists_equivariant": 8,
+    "nonwrapping_flat_loops_vanished": 3
+  },
+  "status": "ALL_CHECKS_PASSED"
+}

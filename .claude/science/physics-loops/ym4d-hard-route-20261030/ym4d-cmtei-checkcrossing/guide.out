@@ -1,0 +1,11 @@
+min (1-I2/I1)(1+k) = 1.0000007499997499
+I_n/I_1<=I_2/I_1 for n=3..39: True
+A PSD (min eig): True
+t=1: Q/(p(1-p))=0.922048004243  RHS(6)=0.922048004243
+t=2: Q/(p(1-p))=0.989978704711  RHS(6)=0.989978704711
+t=3: Q/(p(1-p))=0.998465800369  RHS(6)=0.998465800369
+B= 58  ratio range 0.9999999999999986 1.0000000000000016  C_delta= 9.0
+Cheeger (10) violations in 400 tests: 0
+m=2: crossing ratio 0.727468 vs 1-e^-c 0.727468; excess (m-1)u^D=0.2725
+m=10: crossing ratio 0.727468 vs 1-e^-c 0.727468; excess (m-1)u^D=2.4528
+m=1000: crossing ratio 0.727468 vs 1-e^-c 0.727468; excess (m-1)u^D=272.2593

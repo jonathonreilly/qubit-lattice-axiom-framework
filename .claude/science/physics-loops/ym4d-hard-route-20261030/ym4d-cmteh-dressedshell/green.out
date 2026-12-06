@@ -1,0 +1,7 @@
+infinite volume: G(0)-G(e1) = 0.12499999999999997 (exact 1/8)
+infinite volume: G(e4)-G(e1+e4) = 0.01721868646012597  lower bound used 1/324 = 0.0030864197530864196
+kappa_inf = 0.13774949168100778  (2/pi) arcsin kappa = 0.08797377648708236  proved lower bound 2/81 = 0.024691358024691357
+torus L=48 square side s=1: Var=0.500000 Cov=0.068875 kappa_s=0.137749
+torus L=48 square side s=2: Var=1.369310 Cov=0.061445 kappa_s=0.044873
+torus L=48 square side s=4: Var=3.261459 Cov=0.046827 kappa_s=0.014358
+torus L=48 square side s=8: Var=7.167452 Cov=0.042530 kappa_s=0.005934

@@ -1,0 +1,8 @@
+M2,M4,M10 = 1/4 1/8 21/512
+one-face z'/z: [Fraction(0, 1), Fraction(1, 4), Fraction(0, 1), Fraction(-1, 96), Fraction(0, 1), Fraction(1, 1536)]
+one-face collision identity residual zero: True  defect leading 1-E[x^2] = 3/4
+SD residual periodic zero through beta^21: True
+SD residual twisted  zero through beta^21: True
+u_per - u_tw first nonzero: beta^15 coefficient 1/2147483648; expected 2/4^16 = 1/2147483648
+periodic 2D u: [Fraction(0, 1), Fraction(1, 4), Fraction(0, 1), Fraction(-1, 96), Fraction(0, 1), Fraction(1, 1536)]
+ALL PASS

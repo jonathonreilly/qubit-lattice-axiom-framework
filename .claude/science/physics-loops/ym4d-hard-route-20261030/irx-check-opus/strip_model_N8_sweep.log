@@ -1,0 +1,16 @@
+N=8 x=0.11
+alpha_normal  worst-choice 0.750947  best-choice 0.750266
+alpha_planar  worst-choice 0.769905  best-choice 0.761219
+root per-type max z: {'O': 4.077695, 'e': 4.08519, 'n': 3.375359, 'o': 4.077695} (caps: n 4, e 4.8, o/O 4.6)
+N=8 x=0.12
+alpha_normal  worst-choice 1.007003  best-choice 1.004936
+alpha_planar  worst-choice 1.029227  best-choice 1.021250
+root per-type max z: {'O': 4.876904, 'e': 4.893169, 'n': 4.189062, 'o': 4.876904} (caps: n 4, e 4.8, o/O 4.6)
+N=8 x=0.125
+alpha_normal  worst-choice 1.194263  best-choice 1.190601
+alpha_planar  worst-choice 1.217477  best-choice 1.212348
+root per-type max z: {'O': 5.44443, 'e': 5.479212, 'n': 4.772355, 'o': 5.44443} (caps: n 4, e 4.8, o/O 4.6)
+N=8 x=0.13
+alpha_normal  worst-choice 1.455391  best-choice 1.448772
+alpha_planar  worst-choice 1.481238  best-choice 1.476830
+root per-type max z: {'O': 6.209957, 'e': 6.314493, 'n': 5.624809, 'o': 6.209957} (caps: n 4, e 4.8, o/O 4.6)

@@ -1,0 +1,13 @@
+System-wide memory free percentage: 67%
+cc55e474708c3850418688fdf503eb0fab04c77986d6dc19bd156c5a356b7f19  R2276.lean
+'Qsum_val' does not depend on any axioms
+'EY2_val' does not depend on any axioms
+'hlink' does not depend on any axioms
+'priv3' depends on axioms: [propext]
+'priv4' depends on axioms: [propext]
+'chaos4' does not depend on any axioms
+'quartic_coeff' does not depend on any axioms
+EXIT=0
+real 1.11
+user 0.85
+sys 0.08

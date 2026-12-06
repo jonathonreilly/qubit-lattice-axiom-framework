@@ -1,0 +1,1 @@
+nice -n 10 python3 -I -B verify_strong_edges_agy.py > strong.log 2>&1  264.01s user 2.30s system 88% cpu 5:02.43 total

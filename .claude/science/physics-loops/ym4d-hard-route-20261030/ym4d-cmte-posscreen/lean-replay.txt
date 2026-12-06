@@ -1,0 +1,10 @@
+System-wide memory free percentage: 68%
+'faces_are_edge_loops' depends on axioms: [propext]
+'each_edge_in_two_faces' depends on axioms: [propext]
+'twelve_edges_six_faces' does not depend on any axioms
+'q5_norm' does not depend on any axioms
+'witness_reals' depends on axioms: [propext]
+'witness_frustrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+~/.elan/bin/lean -j1 -M 4000 R2210.lean  0.25s user 0.32s system 21% cpu 2.614 total
+ac3b6c39f15e04f02994b51f9c25a2bdcaa1c03eb760f56ba53b3a6cf730db83  R2210.lean

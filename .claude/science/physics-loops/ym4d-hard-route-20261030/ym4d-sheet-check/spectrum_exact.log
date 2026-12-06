@@ -1,0 +1,14 @@
+characters 648
+nontrivial characters violating |lambda|<=11/2: 0
+number of eigenvalues +-6 over all characters: 4 of 5184 => mass 1/1296
+trivial-sector fibres (k_j in {0,3}); numerical eigenvalues, diagnostic:
+  (0, 0, 0, 0) [1, 0, -32, -64, 160, 512, 0, -1024, -768] (lam - 6)*(lam - 2)**2*(lam + 2)**5
+  (0, 0, 0, 3) [1, 0, -32, 0, 352, 0, -1536, 0, 2304] (lam - 2)**2*(lam + 2)**2*(lam**2 - 12)**2
+  (0, 0, 3, 0) [1, 0, -32, 0, 352, 0, -1536, 0, 2304] (lam - 2)**2*(lam + 2)**2*(lam**2 - 12)**2
+  (0, 0, 3, 3) [1, 0, -32, 64, 160, -512, 0, 1024, -768] (lam - 2)**5*(lam + 2)**2*(lam + 6)
+  (0, 3, 0, 0) [1, 0, -32, 0, 352, 0, -1536, 0, 2304] (lam - 2)**2*(lam + 2)**2*(lam**2 - 12)**2
+  (0, 3, 0, 3) [1, 0, -32, 64, 160, -512, 0, 1024, -768] (lam - 2)**5*(lam + 2)**2*(lam + 6)
+  (0, 3, 3, 0) [1, 0, -32, -64, 160, 512, 0, -1024, -768] (lam - 6)*(lam - 2)**2*(lam + 2)**5
+  (0, 3, 3, 3) [1, 0, -32, 0, 352, 0, -1536, 0, 2304] (lam - 2)**2*(lam + 2)**2*(lam**2 - 12)**2
+trivial-sector nonextreme eigenvalues above 2(1+sqrt2): 0
+diagnostic: sorted distinct |lambda| near top: [np.float64(4.347802), np.float64(4.50672), np.float64(5.0), np.float64(5.495791), np.float64(6.0)]

@@ -1,0 +1,30 @@
+L=4 k=2 ma=0.5: Schur cross=0.235294117647  formula beta*c2=0.235294117647
+L=4 k=3 ma=0.3: Schur cross=0.063580470623  formula beta*c2=0.063580470623
+L=6 k=3 ma=0.4: Schur cross=0.111289173789  formula beta*c2=0.111289173789
+
+Scaling at fixed physical m r and time r/2 (k=L/2), alpha=1/4 pins, beta=1:
+  mr= 4.0 L=   8: log CR=3.735497e+00  log CR/L^2=5.836714e-02  continuum 4.496340e-02
+  mr= 4.0 L=  16: log CR=1.235773e+01  log CR/L^2=4.827240e-02  continuum 4.496340e-02
+  mr= 4.0 L=  32: log CR=4.688654e+01  log CR/L^2=4.578763e-02  continuum 4.496340e-02
+  mr= 4.0 L=  64: log CR=1.850133e+02  log CR/L^2=4.516926e-02  continuum 4.496340e-02
+  mr= 4.0 L= 128: log CR=7.375233e+02  log CR/L^2=4.501485e-02  continuum 4.496340e-02
+  mr= 4.0 L= 256: log CR=2.947564e+03  log CR/L^2=4.497626e-02  continuum 4.496340e-02
+  mr= 4.0 L= 512: log CR=1.178773e+04  log CR/L^2=4.496661e-02  continuum 4.496340e-02
+  mr= 8.0 L=   8: log CR=1.643808e+00  log CR/L^2=2.568450e-02  continuum 1.572047e-02
+  mr= 8.0 L=  16: log CR=4.625955e+00  log CR/L^2=1.807014e-02  continuum 1.572047e-02
+  mr= 8.0 L=  32: log CR=1.668951e+01  log CR/L^2=1.629835e-02  continuum 1.572047e-02
+  mr= 8.0 L=  64: log CR=6.498030e+01  log CR/L^2=1.586433e-02  continuum 1.572047e-02
+  mr= 8.0 L= 128: log CR=2.581528e+02  log CR/L^2=1.575640e-02  continuum 1.572047e-02
+  mr= 8.0 L= 256: log CR=1.030845e+03  log CR/L^2=1.572945e-02  continuum 1.572047e-02
+  mr= 8.0 L= 512: log CR=4.121615e+03  log CR/L^2=1.572271e-02  continuum 1.572047e-02
+  mr=12.0 L=   8: log CR=6.188809e-01  log CR/L^2=9.670013e-03  continuum 3.875988e-03
+  mr=12.0 L=  16: log CR=1.308824e+00  log CR/L^2=5.112593e-03  continuum 3.875988e-03
+  mr=12.0 L=  32: log CR=4.271330e+00  log CR/L^2=4.171221e-03  continuum 3.875988e-03
+  mr=12.0 L=  64: log CR=1.617475e+01  log CR/L^2=3.948915e-03  continuum 3.875988e-03
+  mr=12.0 L= 128: log CR=6.380198e+01  log CR/L^2=3.894164e-03  continuum 3.875988e-03
+  mr=12.0 L= 256: log CR=2.543143e+02  log CR/L^2=3.880528e-03  continuum 3.875988e-03
+  mr=12.0 L= 512: log CR=1.016364e+03  log CR/L^2=3.877122e-03  continuum 3.875988e-03
+theta check mr=12.0 L=16: log(1+theta(2k)) = 2.924e-05
+theta check mr=12.0 L=64: log(1+theta(2k)) = 1.970e-05
+theta check mr=20.0 L=16: log(1+theta(2k)) = 5.535e-08
+theta check mr=20.0 L=64: log(1+theta(2k)) = 1.425e-08

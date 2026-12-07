@@ -1,0 +1,25 @@
+You are advising the owner of a research program. The owner asked you to recommend an answer to each open owner decision below, and intends to follow your recommendations. Give your own judgment.
+
+The program. Its only goal is the Clay Millennium Yang-Mills existence and mass gap problem, as stated by Jaffe and Witten, attacked first for SU(2). The owner's standing instructions include: only the Clay problem counts, with no publishing and no scaling down; and, for the current committee process, verbatim, "bake them all off and come back with consensus or try all directions / probe until the right direciotn is found". A committee of two AI synthesizers (a Claude Opus model and an OpenAI Codex model) reads each wave of results and writes briefs for the next probes; a team lead dispatches the briefs verbatim. Questions the committee leaves to the owner are below.
+
+The record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md); rules 12 and 13 near the top of FINISH.md define checks, kill kinds K1-K4 and repair rounds. Notes are in LANE/library/. The committee's files are in ~/ym4d-lead/committee: the latest phase is Q (Q-opus/report.md and index.md; codex-Q/report.md and index.md), before it P (P-opus/, codex-P/), and earlier phases K to O. Read what you need. Check claims against the primary rows and notes; the reports are the synthesizers' readings, not evidence.
+
+THE DECISIONS
+
+Q1. Target statement N(r). Should the neutral seed N(r) on the October family become the team's target statement? Options: (a) adopt N(r) as the target; (b) keep the full seed E(r) as the only target; (c) state the target as "E(r) or N(r) on one family" with E(r) primary. If N(r) is adopted, should the held brief codex-K/brief-neutral-seed.txt run, and on which kind of model? Sources: rows 2281 and 2297 (its check); K-opus/index.md and codex-K/index.md (decision rules); P-opus/report.md section 8 (OD1, OD2); codex-P/index.md, "Decisions on return"; Q-opus/report.md section 4 (D4) and section 8; codex-Q/index.md, "Earlier reservations and owner decisions".
+
+Q2. Eligible repair rounds (OD7). Under rule 13 (g), two ended lines may each get one repair round by another model: the October pressure anchor (rows 2313, 2320, 2323, 2324) and local stress at large separation (rows 2216, 2322). Run either, both or neither? Sources: P-opus/report.md sections 5 and 8; Q-opus/report.md sections 5 and 8; codex-P/index.md, "Decisions on return"; codex-Q/index.md, last paragraph.
+
+Q3. The unrestricted complete-cut inequality (C). After its check (rows 2328, 2329), (C) is eligible for one repair round. The Claude synthesizer counts row 2331 as that repair; the Codex synthesizers leave a separate attempt to the owner. Run a separate repair of unrestricted (C), or count row 2331 as its repair? Sources: rows 2325, 2328, 2329, 2331; P-opus/index.md and report.md; codex-P/index.md; codex-Q/index.md.
+
+Q4. October side r = 8 (OD8). The Claude synthesizer notes that r = 8 in October units has no calibration against a physical scale, and recommends that briefs leave r free. Adopt that, keep r = 8 as a default, or commission a calibration study? Sources: Q-opus/report.md section 8 (OD8); rows 2332 and 2335.
+
+Q5. Gate tests for current-model briefs. The Claude synthesizer proposes tests G1-G3 that a named-inequality brief for a current model must pass before dispatch; a brief that fails would run only as a crux text on a model that has not run a crux. The bake-off instruction above has so far meant dispatching every synthesizer brief. Adopt G1-G3, keep dispatching every brief, or something between? Sources: Q-opus/report.md section 4 (D3) and section 7; codex-Q/index.md; rows 2330 to 2336.
+
+FOR EACH QUESTION, GIVE
+- your recommended answer, in one line, as one of the options or a stated alternative;
+- the reasons, citing row numbers and file sections;
+- the main risk of your answer, and what result would make you change it.
+Label what you checked yourself in the primary rows and what you take from a synthesizer's reading. Be concise: about half a page per question. End with a table: question, recommended answer.
+
+Logistics from the team lead (not part of the task): write your answer to ~/ym4d-lead/committee/neon-od/recommendations.md (create it with your first write and add to it as you go). Read anything under ~/ym4d-lead and ~/Projects/Physics. Do not edit any other file, commit, push or post anything.

@@ -1,0 +1,16 @@
+'Row2332.h1Const' does not depend on any axioms
+'Row2332.delta2Le' does not depend on any axioms
+'Row2332.h2Reduce' does not depend on any axioms
+'Row2332.exp88' does not depend on any axioms
+'Row2332.sqrt2pi' does not depend on any axioms
+'Row2332.millsTail' does not depend on any axioms
+'Row2332.exp144' does not depend on any axioms
+'Row2332.sqrt5' does not depend on any axioms
+'Row2332.invSqrt3' does not depend on any axioms
+'Row2332.slope' does not depend on any axioms
+'Row2332.latticeSum' does not depend on any axioms
+'Row2332.log2' does not depend on any axioms
+'Row2332.suffFinal' does not depend on any axioms
+'Row2332.besselKP' does not depend on any axioms
+'Row2332.eLower' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 R2332.lean  0.11s user 0.29s system 16% cpu 2.338 total

@@ -1,0 +1,8 @@
+exit=0
+'FlatFold.volume_ratio' depends on axioms: [propext]
+'FlatFold.fold_coefficient' does not depend on any axioms
+'FlatFold.side_shift' depends on axioms: [propext, Quot.sound]
+'FlatFold.budget_split' does not depend on any axioms
+'FlatFold.factorials' does not depend on any axioms
+'FlatFold.odd_dvd_two_pow_mul' depends on axioms: [propext, Quot.sound]
+'FlatFold.explicit_constants' does not depend on any axioms

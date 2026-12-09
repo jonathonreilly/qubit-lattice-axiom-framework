@@ -1,0 +1,11 @@
+'Row2355.limiting_axis_coefficient' does not depend on any axioms
+'Row2355.cubic_magnetic_coefficient' does not depend on any axioms
+'Row2355.oriented_frames' does not depend on any axioms
+'Row2355.shallow_norms' does not depend on any axioms
+'Row2355.finer_norms' does not depend on any axioms
+'Row2355.error_contraction' does not depend on any axioms
+'Row2355.shallow_lag' does not depend on any axioms
+'Row2355.deep_lag' does not depend on any axioms
+'Row2355.line_and_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2355.tetrahedron_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2355.ball_margins' does not depend on any axioms

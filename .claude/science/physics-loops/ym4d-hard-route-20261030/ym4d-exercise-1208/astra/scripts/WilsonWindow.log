@@ -1,0 +1,4 @@
+'Row2355.common_calibrated_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2355.calibrated_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2355.periodic_cumulant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2355.ratio_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

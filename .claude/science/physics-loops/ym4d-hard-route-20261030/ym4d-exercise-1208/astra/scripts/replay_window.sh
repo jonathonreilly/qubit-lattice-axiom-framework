@@ -3,7 +3,7 @@
 set -eu
 packet_scripts=$(CDPATH= cd "$(dirname "$0")" && pwd)
 replay="/Volumes/SANDISK SSD/lean-replay/r2355"
-release="/Users/jonBridger/ym4d-papers/sa-ym4-lean-full"
+release="~/ym4d-papers/sa-ym4-lean-full"
 free_percent=$(memory_pressure -Q | awk '/free percentage/ {gsub("%","",$NF); print $NF}')
 case "$free_percent" in ''|*[!0-9]*) exit 2;; esac
 if [ "$free_percent" -lt 40 ]; then

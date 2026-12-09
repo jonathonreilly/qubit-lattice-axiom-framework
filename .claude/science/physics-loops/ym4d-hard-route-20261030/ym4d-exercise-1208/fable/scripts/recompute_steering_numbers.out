@@ -1,0 +1,21 @@
+A. Theorem T slack (rows 1332, 1456):
+   one-loop rate 3 pi^2/11 = 2.691710; with q = L^-2 the factor is 1 + 2/4 = 3/2; bound 9 pi^2/22 = 4.037565
+   one-loop decrement of the inverse coupling per doubling (11 log 2)/(3 pi^2) = 0.257512; two thirds of it = 0.171675
+B. N(r) at aspect 512 (cmteq-owner-decisions-neon.md Q1), with T_c/sqrt(sigma) = 0.709 (recalled):
+   r sqrt(sigma) = 0.1: T/T_c = 7221.4
+   r sqrt(sigma) = 5.0: T/T_c = 144.4
+C. Onset of N(r) at aspect 512, ideal gas of one scalar of mass 3.7 sqrt(sigma) (recalled), threshold 0.169:
+   r sqrt(sigma) about 3100; T about T_c/4.29
+D. Entrance of E(r): D * a sqrt(sigma), string tensions recalled:
+   beta = 2.2: D = 6: 2.814
+   beta = 2.3: D = 8: 2.952
+   beta = 2.4: D = 11: 2.926
+   beta = 2.5: D = 16: 3.048
+   local growth rate of the entrance size per unit beta between neighbours:
+   2.2 -> 2.3: 2.40   (allowed by Theorem T: below 4.04)
+   2.3 -> 2.4: 3.27   (allowed by Theorem T: below 4.04)
+   2.4 -> 2.5: 3.34   (allowed by Theorem T: below 4.04)
+E. Pinned slab threshold (CA-FAIL): O(N) infrared bound gives order when beta > N G_3(0), N = 4.
+   G_3(0) (midpoint rule, n = 160; the grid value approaches the Watson value 0.252731 from below) = 0.25186; 4 G_3(0) = 1.0074; with the Watson value: 1.0109
+F. Proposition P arithmetic (exact): two doublings from 1/100 with the kernel constant 70:
+   70*(1/100)^2 = 7/1000 = 0.007; 70*(7/1000)^2 = 343/100000 = 0.003430; below 1/100: True; below 1/200: True

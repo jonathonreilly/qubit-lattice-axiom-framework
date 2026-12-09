@@ -1,0 +1,61 @@
+Reading: what the literature proves about the neutral sector, centre twists and log-concave lattice gauge actions
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This is
+a reading task. It finds and reads published or preprint results that a proof could use or that would
+show a planned step false. It proves nothing new.
+
+Why it matters. The team's current analysis splits the missing input for a mass gap into a charged part
+(centre or electric flux, wall charge) and a neutral part (glueball-channel excitations: the gap in the
+centre-invariant sector). No mechanism for the neutral part exists in the team's record. Two probes run
+in parallel: one asks whether a property of the Wilson weight such as log-concavity in x = tr U_p / 2
+can supply it; one asks whether a small wall charge in a slab controls the centre-twist free energy on
+the periodic torus. This reading tells both what is already known.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. Prior reading
+notes are in LANE/library/prior/ (about 110 files, many named gap-lit-*.md or *-luna.md) and LANE/
+library/cmteg-litcrossover-luna.md (row 2230). Before searching, grep these for every author and title
+below, and read gap-band-neutral-lit-luna.md, gap-lit-flux.md, gap-twist-data.md and
+cmteg-litcrossover-luna.md in full. Do not repeat a reading on file; cite it and add only what is new.
+
+QUESTIONS (one section each; for every source give the exact theorem, its hypotheses and its scope)
+
+Q1. Neutral gap from charged input. Is there any rigorous result, in any lattice gauge theory or spin
+    model, that derives a gap in the neutral (centre-invariant, glueball) sector from confinement,
+    area law, a vortex or twist free-energy bound, or electric-flux suppression? Or a counterexample: a
+    model that confines (area law or twist free energy -> 0) and has a massless neutral excitation?
+Q2. Log-concave and positive-plaquette actions. What is proved about lattice gauge actions whose
+    one-plaquette weight w(x) has log w concave in x = tr U_p / 2 (Wilson is linear), about the
+    positive-plaquette (cut) action, and about the fundamental-adjoint plane at negative adjoint
+    coupling: correlation inequalities, absence of bulk transitions, uniqueness, mass gaps? Which
+    results use log-concavity, and how?
+Q3. Slab and torus twist relations. Tomboulis-Yaffe (1985) and Kanazawa (2009, arXiv:0808.3442):
+    the exact inequalities between twisted and untwisted partition functions and Wilson loops, with
+    hypotheses. Borgs-Seiler and Durhuus-Frohlich on boundary conditions and twists. Is there any
+    inequality comparing a twist on a slab wall (fixed boundary links) with a 't Hooft twist on the
+    periodic torus? Read the primary sources where they are free to download.
+Q4. Rigorous step scaling and gluelump spectra. Any rigorous or computer-assisted result on how a
+    finite-volume renormalized coupling or twist free energy changes under a change of scale at order-
+    one coupling in SU(2) or SU(3); and the lattice spectrum of adjoint states bound to a static source
+    or wall (gluelumps), as numbers only, to compare with the team's adjoint wall state.
+Q5. Rigorous tensor-network or Schatten-norm renormalization for lattice gauge theory: any result that
+    bounds a coarse-grained gauge tensor in a Schatten norm with error control uniform in the cutoff.
+
+Rules. Downloads are allowed: put each in its own new empty folder, read with tools that do not run
+code from that folder, never commit a paper, never pay or sign in. Mark each claim READ (you read the
+theorem in the primary source), ABSTRACT (abstract or review only) or RECALLED. Say "not found" when
+you searched and found nothing, with the search terms used. No new mathematics.
+
+DELIVERABLE
+
+A note with sections Q1-Q5. For each: the sources (full citation and link), the exact statement with
+its hypotheses and scope, the READ/ABSTRACT/RECALLED mark, and one line on what it does for the team
+(supplies a step, blocks a step, or is irrelevant, and which). End with a RESULT line naming the single
+most useful source for Q1 and for Q3, or "none found".
+
+HOW THE RESULT WILL BE USED
+
+The answer to Q1 decides whether the team keeps the neutral sector as an independent input or seeks it
+from the charged sector. Q2 and Q3 feed the two parallel probes directly. A result that settles a probe's
+question ends that probe early.

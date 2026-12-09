@@ -1,0 +1,16 @@
+Can the actual Wilson measure transmit a signed plaquette response across two collars cheaply enough?
+
+Try to pay for one specified part of the two-volume pressure difference, including its sign and exterior law. Work on ordinary untwisted four-dimensional periodic SU(2) tori of sides N and qN. Use probability Haar links, p_x = Re tr U_p/2 at one central plaquette, and action s Σ_p(1−p). Write Z_N(s) for the unnormalized integral. With homogeneous s the exact target is
+
+  Φ_q(N,β) = q⁴ log Z_N(β) − log Z_{qN}(β)
+            = 6(qN)⁴ ∫₀^β [⟨p_x⟩_{N,s} − ⟨p_x⟩_{qN,s}] ds.
+
+In common physical units take a_K = L^(−K), with L fixed, admissible, sufficiently large and odd. β_K is the inverse square of the least positive bare coupling solving the SU(2) release's reference covariance equation. For the reference-box route take q = L³ and τ = (q−1)/81. At one late depth the desired bound is Φ_q ≤ τ/2 on an even side N = n_* L^K, including the rounding to an even physical n_*. If a slab of terminal height B supplies an exit length C_exit B, the proposed lattice side is N = 2L^K ceil(C_exit B/(2L^K)). The comparison has to cover that side at that β_K. A direct route uses Φ_q ≤ τ on one fixed positive even n₀ for infinitely many of the continuum witnesses K_j chosen first, at N = n₀ L^(K_j).
+
+Embed two nested sets of links identically in both tori. Put the marked plaquette inside the smaller set. Make the two sets C₁,C₂ of plaquettes crossing the respective cuts disjoint. Multiply just their couplings by u,v in [0,1]. Define δ_s(u,v) as the difference of the two central means and B_i = Σ_{p∈C_i} p. Check factorization when either cut closes. Derive the one-cut covariance first. At two cuts derive
+
+  δ_s(1,1) = s² ∫₀¹∫₀¹ [cum_N(p_x,B₁,B₂) − cum_{qN}(p_x,B₁,B₂)] du dv
+
+with the Gibbs laws at the same s,u,v and the connected three-point cumulant. Fix the geometry, its collar widths and the admissible range of N before estimating. Attempt a signed upper bound for 6(qN)⁴ ∫_{β_K−1}^{β_K} δ_s(1,1) ds ≤ τ/8 for late β_K > 1. This is a trial allocation. If only a subset of terms can be bounded, identify its complement and the budget left. Include the surface counts, tails and periodic exterior, retaining cancellation between the volumes. Show what changes under a further sewing with the reached boundary law. Two one-cut estimates cannot simply be multiplied.
+
+Report the largest size and coupling range actually covered, the signed cost in units of τ, and the first term for which the cost is unknown. If a rigorous violation rules out this allocation, check whether cancellation over a wider coupling interval remains possible. State separately what would be needed to control the rest of [0,β_K]. Sources in the research lane include library/gap-crux-solve-astra62-check-opus.md §5e, library/gap-exit-check-astra62.md §4, and ym4d-term/GapChain/CubicSeed.lean at CubicSeedAlong.

@@ -1,0 +1,101 @@
+Targeted check: a counterexample to a complete-cut kernel inequality, and the end of its line
+
+This is a targeted check of one research note. It is not a proof attempt on the mass gap. Check the
+load-bearing steps listed below, each by your own derivation where you can, and give a verdict on each
+with its exact scope.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row
+N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). The note under check is
+LANE/library/cmteo-complete-cuts.md (row 2328, Claude Opus 5.5, unchecked). Its scripts and Lean files
+are in LANE/ym4d-cmteo-complete-cuts/. The inequality it tests was proposed in row 2325
+(LANE/library/cmteo-check-sources.md, section "First Wilson inequalities and results of the
+falsifiers"). Do not read committee reports or other runs of this brief. Do not open the note's scripts
+until you have done your own derivation of L1; then compare.
+
+SETTING (as in the note)
+
+Four-dimensional SU(2) Wilson lattice gauge theory, Haar probability on links, weight
+prod_p exp(-beta(1 - Re tr U_p/2)). For a spatial box B (one of B_j = (2D)^j D^(3-j)), T is the
+probability-Haar transfer operator, k = floor(D/2), and K = K_k is the kernel of T^k on the gauge
+quotient of the slice, with temporal links integrated. The cross ratio is
+CR(x,x',y,y') = K(x,y)K(x',y') / (K(x,y')K(x',y)). Inequality (C) is sup CR <= 1 + 1/64 on every shape,
+uniformly in the cutoff at a fixed physical side r = Da along a running-coupling family
+(beta ~ (11/(3 pi^2)) log(1/a)). Rows 2325 and 2328 prove (C) => theta_B(2k) <= 1/4096 on each shape,
+which with the fold identity gives Phi_2 = 16 log Z(D^4) - log Z((2D)^4) <= 1/100.
+
+On the basis of row 2328 the team recorded: (C) as stated is killed as K1 ("the target inequality is
+false, shown by a counterexample"); the complete-cut line ends because its weakest variant's first
+unproved step restates a covariance at physical separation; and a K3 is recorded for the complete-cut
+style. A wrong obstruction steers the team as badly as a wrong proof, so these need a check by a
+different provider before they steer.
+
+LOAD-BEARING STEPS TO CHECK
+
+L1. Lemma G (note §3a). For the massive free lattice scalar on (Z/L)^3 x {0..k}, k = L/2, the mixed
+    term of log K for a real Fourier mode is beta (N_s/2) c_q alpha_x alpha_y with
+    c_q = sinh w_q / sinh(k w_q) = 1/U_{k-1}(1 + s_q/2), cosh w_q = 1 + s_q/2. At the stated pins
+    log CR = 2 beta N_s alpha^2 c_q exactly. Re-derive this independently (for example by the discrete
+    Mehler kernel, or by a direct Schur complement on small L in exact rational arithmetic).
+L2. The uniform bound: at m r = 12, alpha = 1/4, beta = 1, every even L >= 12, log CR >= (r/a)^2/400.
+    Check the elementary constants, the monotonicity of U_n(1 + s/2) in s, and that the Lean theorems
+    gauss_L8 ... gauss_L128 state the integer inequality the hand proof needs. Replay R2328.lean and
+    R2328_negcontrol.lean.
+L3. The comparator meets the target. The note proves theta_B(2k) <= 1/4096 for the massive field at
+    m r = 30, uniformly in L and on all four shapes. At m r = 12 it reports only a GUIDE. Decide whether
+    the claim "(C) fails while theta(2k) <= 1/4096 holds in the same theory" is proved at one common
+    value of m r. If not, check whether the growth of log CR in L is proved at m r = 30 (the note's
+    scaling formula says the coefficient tends to 2 alpha^2 (w r)/sinh(w r/2) > 0), and give the
+    corrected statement.
+L4. Kill kind and scope. The team's kill kinds are:
+    - K1: the target inequality (or the method's own input) is false, shown by a counterexample to it;
+    - K2: a proof step is wrong and a corrected step might still work;
+    - K3: one proof style fails (a sufficient condition or a necessary test for that style fails) while
+      the target stays open.
+    Row 2328 shows (C) fails in a gapped free scalar with pins of bounded size. Its §3b says the
+    mechanism (linear transmission of coherent pin amplitude) is blocked in SU(2) by a Nielsen-Olesen
+    instability (ARGUED). It says growth with r/a on the SU(2) trajectory is UNDECIDED. Its §3c says
+    (C)'s flux-sector consequence (Lemma F) fails at r sqrt(sigma) about 3.0-3.2 but holds above about
+    3.4 (GUESSED). State exactly what is excluded:
+    - Is (C) shown false for SU(2) Wilson theory on the running trajectory at some fixed r? At every r?
+    - Or only shown not implied by a gap, and stronger than the target in a comparator?
+    - Is a scalar field a fair comparator for a gauge-quotient kernel inequality? Is the compact
+      massive U(1) (Higgs-phase) version, which the note only ARGUES, needed for the conclusion?
+    Give the narrowest correct kill kind and scope for (C).
+L5. Identity (I) (note §1, reading 2): for k >= 2,
+    log CR(x,x',y,y') = int_0^1 int_0^1 Cov^{x_s,y_u}(d_s S_first(x_s,z_1), d_u S_last(z_{k-1},y_u)) ds du,
+    a covariance in the slab measure with both ends pinned, between observables on the first and last
+    layers. Check the signs, the split of the action, and the treatment of the integrated temporal links
+    and of the gauge quotient at the ends.
+L6. Theorem V (note §5): (H1)-(H4) imply theta_B(2k) <= 1/4096, counting every eigenvalue. Check the
+    two-sided bound on p over G x G, the use of stationarity and symmetry, the bound
+    int int_R (p-1)^2 <= 2 tau with tau = (1 + theta(2k)) eta_per, and the constants delta_1, delta_2 and
+    the final budget (replayed as delta1, delta2, variantBudget).
+L7. The end of the line (note §6). The note says (H1), a uniform bound over pins in G on the pinned
+    boundary-to-boundary covariance at time separation r/2, is the first unproved step. It says (H1) is
+    a covariance at physical separation restated, and that (H1)-(H4) together are at least as strong as
+    the full excited trace. Decide:
+    - Is (H1) a restatement, or is it a strictly different statement that some identifiable tool could
+      reach while the full excited trace stays out of reach? Say what that tool would be, if any.
+    - Is "the complete-cut style fails" (K3) supported, and with what scope?
+    The averaging remark (int int (p-1)^2 dpi dpi = theta(2k)) is part of this step; check it.
+L8. Lemma F (note §3c, PROVED there): (C) implies Tr(T^k P_e) <= rho_* Tr(T^k P_0) in every flux sector
+    e != 0, with rho_* = tanh(log(65/64)/4). Check the derivation from the centre transformation. The
+    numbers in its table are GUESSED there; say only whether they are used correctly.
+
+RULES FOR THIS CHECK
+
+- Fix rejection criteria for each step before you compute.
+- The most common error in obstruction checks is scope inflation. Prefer the narrowest true statement.
+- For each step give one of: HOLDS; HOLDS WITH NARROWER SCOPE (state it); FAILS (give the failing step
+  and, if possible, a counterexample). Say which derivations were your own and which repeat the note's
+  method.
+- Floating-point computations are guides. Exact rational or kernel-checked computations may be proof
+  steps.
+- Keep work on new proof attempts out of this run, except where a short argument is needed to decide a
+  scope question in L4 or L7.
+
+DELIVERABLE
+
+A note with a verdict table (step, verdict, exact scope, evidence); the corrected kill kind and scope for
+(C) and for the complete-cut style; any error found, with its effect on the line's closure; the Lean
+replay output verbatim; and a RESULT line.

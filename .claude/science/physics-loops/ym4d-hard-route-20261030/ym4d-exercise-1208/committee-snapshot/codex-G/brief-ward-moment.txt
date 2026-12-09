@@ -1,0 +1,14 @@
+Can a Ward-normalized traceless stress insertion survive on the release's scalar witnesses?
+
+Use precisely the volume-first infinite-volume SU(2) Wilson states ν_j, mesh a_j=L^(−K_j), and β_j=betaAt(L,M,K_j,g₀) of one Alpöge–Sussman scalar witness, or a common refinement of it. Let E_p=1−Re tr(U_p)/2. Take the scalar S_j(f) with the release's plaquette-barycentre weights. Take D_j(h)=Σ_p d_p h(x_p) E_p for the traceless stress candidate T₁₁−T₂₂. The weights on planes 13,14,23,24 are +1,+1,−1,−1 and zero on the others. Direction 4 is time. A lattice result already encodes D_j as a scalar smear with a test changing with the cutoff. The open problem is the continuum matrix element.
+
+Choose one fixed, separated, positive-time test h with enough distance from its time reflection. Attempt to prove, with Z_j fixed by an independent translation Ward normalization,
+
+    0 < liminf_j ⟨Θ(Z_j D_j(h)) Z_j D_j(h)⟩_(ν_j)
+      ≤ limsup_j ⟨Θ(Z_j D_j(h)) Z_j D_j(h)⟩_(ν_j) < ∞ .
+
+One possible lower-bound route uses a reflected Gram pair with an exchange-odd product of two scalar probes Y_j. Their norms are controlled by fixed scalar moments. Choose the smearings so that the overlap with D_j is allowed by symmetry. Test a Ward response to moving just one scalar insertion with a supported metric variation. Check its boundary and contact terms, the off-diagonal components entering the divergence, and any mixing or improvement coefficient. Translation of all insertions together can give zero. A second route uses separated derivatives of the anisotropically weighted Wilson partition function. In the one-operator trial, disjoint source supports make the mixed derivative (2β_j)² Cov(D_j(Θh),D_j(h)). Bound its interacting value and fix the conversion from bare metric variation to the physical generator separately.
+
+Seek a quantitative matrix-element bound on this family. A compact bound in test seminorms on one class of normalized mixed words would also advance joint subsequential convergence. Report exactly which moment converges, whether the reflected limit is nonzero, and which of joint convergence, continuity, continuous rotations and labelled reconstruction remain. Replacing the field by a cap-dependent rescaling that forces its norm to one has no Ward content. An overlap in the October construction does not fix its value in these states.
+
+Use ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmte-stress-astra62.md under “First missing continuum bound” and cmte-stressword-opus.md §§4–6. The declarations are in the lane's ym4d-stressword/R2221/. The conditions for a nonzero tensor–trace overlap in a different theory are in library/cmte-commonlimit-opus.md §3.2. Use separated tests consistent with the lattice mirror tending to the continuum one.

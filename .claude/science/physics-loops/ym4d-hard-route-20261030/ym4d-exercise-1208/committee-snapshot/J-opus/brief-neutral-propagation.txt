@@ -1,0 +1,99 @@
+Probe: does a zero-flux (neutral) seed on one physical box propagate to all large tori?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe asks one structural question. Either answer decides whether the electric-flux part of
+the team's finite criterion is needed. Solve it: prove the propagation, or give a model in the
+class your proof would use where the neutral seed holds and the target premises fail.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file.
+
+SETTING
+
+- Measure. Haar probability on SU(2) links of a periodic hypercubic torus, weight
+  prod_p exp(-beta (1 - Re tr U_p / 2)). Positive self-adjoint transfer T on gauge-invariant
+  functions of one spatial slice Sigma. C_i multiplies every spatial i-link that crosses one cut by
+  -1. For z in (Z_2)^3, C_z = prod C_i^{z_i}; P_e = (1/8) sum_z (-1)^{e.z} C_z projects onto
+  electric flux e; P_0 is the neutral (zero-flux) projection. See library/cmtei-oneneutralphase-
+  opus.md §2 (row 2279) for these conventions.
+- Couplings. Use the October family (beta_{N,P}, mesh a_N, period P; row 2245,
+  library/cmteh-thermalport-astra62.md L5-10) or the Sussman-Alpoge family (beta_k = betaAt(L,M,k,g0),
+  a = L^{-k}; LANE/lean/gapchain/GapChain/Stage0.lean L151). In both, beta / log(1/a) -> 11/(3 pi^2).
+- Full criterion (for comparison only). Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4) <= 1/100 at D = r/a
+  feeds the full-torus consumers (rows 2214, 2245; row 2245 checked in row 2260). Row 2206
+  (library/cmte-contraction-opus.md, checked) proves Phi_2(2x) <= 70 Phi_2(x)^2 on the sublevel
+  Phi_2 <= 1/100. Row 2245 §1 turns this into thermal bounds on every larger torus.
+- Thermal form (row 2262, library/cmtei-boxgap-fable.md §4, Lemma E; unchecked, elementary): the full
+  criterion is W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3 <= 1/200 up to a factor 1.0203. Here
+  theta_j is the full thermal sum (all flux sectors, all multiplicities) at period D on the spatial
+  box (2D)^j x D^(3-j).
+
+THE QUESTION
+
+Row 2279 (Opus, unchecked; a check runs at the same time) proves the following. Take the neutral
+premises on the TARGET tori (spatial period P, growing): N1, a simple neutral top; N2, a neutral gap
+exp(-m a) with one physical m; N3, neutral excited weight -> 0, mesh limit first, then P. With no
+assumption on the charged sectors, these give one gapped, nontrivial October phase. Its §10 says
+that a neutral defect on one auxiliary cube does not supply N1-N3.
+
+Find a NEUTRAL SEED at one physical side r that (i) the full criterion implies (so it is strictly
+weaker), and (ii) implies N1-N3 on the target tori along the family. Natural candidates are the
+neutral thermal sums theta^0_j = Tr(P_0 T_j^D) / lambda_{0,0}^D - 1 on the four boxes, a neutral
+pressure defect, or something better. Choosing the right quantity is part of the task. Prove
+(ii), or show that no seed of your chosen form can give (ii), with a model.
+
+What is known (results, not limits on your method):
+- The full contraction (row 2206) uses only positivity of rectangular transfers and the full
+  untwisted Z. The projection P_0 picks out one time axis. Doubling a SPATIAL side enlarges the slice.
+  States that are neutral on the doubled slice can carry opposite fluxes on its two halves. Say how
+  your argument handles them.
+- Row 2214 §4 (library/cmte-pressure-opus.md) has spectator and Z_2 models in which positivity alone
+  does not bound the number of doublings needed.
+- Row 2271 (library/cmtei-neutralslice-opus.md §9) argues that in the coexistence twin the near-
+  degenerate pair sits in the NEUTRAL sector.
+
+THE TASK
+
+1. Before any computation is read, write down the criteria of a GUIDE (cheap falsifier), then run it.
+   Exact small cases or numerics are guides, never proof steps.
+2. Define your neutral seed and prove the full criterion implies it.
+3. Prove that the seed implies N1-N3 along the family, or construct a model in the class your proof
+   uses (positive transfer, reflection positivity, centre-flip symmetry, the same lattice geometry)
+   where the seed holds at all fine meshes and N1-N3 fail.
+
+TESTS (fixed now)
+
+T1. Strong coupling (beta <= 0.816009490, even periods >= 26; FINISH.md L72 yardstick): the seed and
+    N1-N3 must hold.
+T2. Four-dimensional compact U(1) at weak coupling (Coulomb, massless neutral photons): the seed
+    must fail. Name the ledger.
+T3. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md, first part): the seed must fail.
+T4. Positive control (ARGUED here, check it): a gapped theory whose flux sectors are degenerate,
+    such as four-dimensional Z_2 gauge theory at weak coupling (deconfined, gapped neutral
+    excitations). The full criterion fails there. A neutral-only propagation should pass. If yours
+    fails, say why. That may itself be the answer to the question.
+
+Kill rule. If a model in your proof's class has the seed and lacks N1-N3, that is the answer (K1 for
+neutral-only propagation in that class). State the class exactly. If the run ends without a proof or
+a model, write the first unproved step exactly. It must not be the full criterion restated (FINISH
+rule 13 (d)). If it is, say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the seed definition and the proof that the full
+criterion implies it; the proof of propagation or the model; T1-T4; the first unproved step; and a
+RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In that kernel,
+decide does not reduce rational comparisons: state them over Nat or Int with cleared denominators.
+Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof (with row 2279 checked) makes the neutral seed the team's target. That target is strictly
+weaker than the full criterion, and the charged half drops from the critical path. A model makes the
+charged half required again. A model of another provider will check either outcome before the team
+acts on it.

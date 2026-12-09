@@ -1,0 +1,55 @@
+Probe: check of the one-wall twist identities of row 2218
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute; the team works first on SU(2). One route to a mass gap lowers a one-wall
+stiffness across lattice scales. The next proof attempts on that route may build on the identities
+below. The team's rules require a check by a model of a different provider before anything builds on
+a result. This probe is that check. It is a check, not a new attack: re-derive each item, do not
+restate it.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+Note checked: library/cmte-wilsonsew-fable.md (row 2218, written by Claude Fable 5.2; checked by
+nobody). Definitions it uses: the one-wall stiffness H_1w and the exact sewing identity (3.6) of row
+2078 (library/gap-p4-band-carbon.md L91-152), both already checked in row 2082
+(library/gap-p4-band-carbon-check-astra62.md sections 1-2).
+
+THE ITEMS (check these and only these; they are the steps the next rows would use)
+
+1. Lemma 1 (section 1, about L21-42). For SU(2), the first theta-derivative of the slab mass vanishes
+   pointwise in the far slice. It does not vanish for U(1), and the U(1) sewing formula needs an extra
+   -Var_P[(log k_d)'] term.
+2. Theorem A (section 3, about L61-95). The exact transported-frame twist identity: the curvature
+   equals a direct term, plus a non-Abelian commutator cost on the interior spatial plaquettes, minus
+   the variance of an explicit score. Also its U(1) reduction to H(D) <= beta for every D.
+3. Theorem B (section 4, about L96-116). For every smooth interior response W:
+   H(D) = (D/n^3){E[-A''] - 2 E[W A'] - E[W delta_W]} - (D/n^3) Res(W), with
+   Res(W) = E[(J + delta_{R+W})^2] >= 0.
+4. Proposition F (section 4a, about L117-139). H(D) <= beta + (8/3) D^2 (D^2 - 1)(9 log beta + 40) for
+   beta >= 1 and n >= 3, uniformly in n.
+5. Section 7 (about L215-245), the part labelled PROVED only. A response that keeps the cut fixed is
+   exact for the variance, and its gain is the pin average of the same function, so the matched-pin
+   gain is a tautology. State the exact scope: which responses this excludes, and which it does not.
+   Do not check the ARGUED part of section 7 (the interface commutator at the second cut) beyond
+   saying whether its formula follows from Theorem A.
+
+Do not check the numerical sections 5, 6, 8 and 9, except where items 1-5 use them.
+
+THE TASK
+
+For each item report one verdict: HOLDS; HOLDS WITH CORRECTION (give the corrected statement); or
+WRONG at <step> (give the first failing step and, if you can, a counterexample). For item 5 also give
+the exact scope in one or two sentences. Cap the run at what these items need. If a finite computation
+decides a step, prove it in the Lean 4.36.0 kernel; in that kernel decide does not reduce comparisons
+of rational numbers, so state them over Nat or Int with the denominators cleared.
+
+DELIVERABLE
+
+A check note with one verdict per item, the corrections, the scope of item 5, the steps you could not
+check and why, and a RESULT line that lists the five verdicts and the first failing step (or "none").
+
+HOW THE RESULT WILL BE USED
+
+Two proof attempts on the stiffness route may use these identities. A WRONG verdict stops their use at
+once. A narrowed scope changes what the team's briefs say about matched pins.

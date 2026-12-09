@@ -1,0 +1,65 @@
+Guide: how large must the physical box be? The four thermal ledgers of SU(2) from published lattice data
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The team reduces the gap to a finite-volume criterion on one box of physical side r. This row is a
+GUIDE, not a proof. It estimates, from published numerical lattice results, how large r must be
+and which part of the criterion costs most. No number from this row may be used as a proof step.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+THE CRITERION (row 2262, library/cmtei-boxgap-fable.md §4, Lemma E and corollaries; unchecked)
+
+Periodic SU(2) Wilson lattice, weight prod_p exp(-beta (1 - Re tr U_p / 2)). Lattice side D = r/a.
+theta_j is the full thermal sum, sum over excited transfer eigenvalues (lambda_i/lambda_0)^D with
+all multiplicities and all eight electric-flux sectors, at time period D on the spatial box
+(2D)^j x D^(3-j). The criterion is W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3 <= 1/200, up to a
+factor 1.0203. Necessary parts:
+  - neutral (zero-flux) excited weight on the cube;
+  - flux ledger: the seven nonzero electric-flux sectors, sum of (1 - Z^tau/Z) <= 1/196;
+  - vacuum (Casimir) ledger V(D) = 2D [8 log lambda_0(D) - log lambda_0(2D)] <= 21/2000;
+  - theta_0 <= 1/1568.
+
+THE TASK
+
+1. Before reading any data, write down which inputs you will use and the criteria for a consistent
+   estimate. Example: the flux ledger from the measured electric-flux (torelon) energy
+   E(L) ~ sigma L - pi/(3L) with its multiplicity; the neutral ledger from the measured glueball
+   spectrum (0++, 2++ and others) with momentum and polarization multiplicities in a box of side r;
+   the Casimir ledger from published finite-volume vacuum-energy data or a glueball/torelon-loop
+   estimate. State in advance which result would surprise you.
+2. Read primary sources for four-dimensional SU(2) pure gauge theory with the Wilson action:
+   - the string tension a sqrt(sigma) as a function of beta (about 2.3 to 2.85);
+   - the glueball spectrum in units of sqrt(sigma);
+   - electric-flux or torelon energies on small tori;
+   - the deconfinement temperature T_c / sqrt(sigma);
+   - if available, the equation of state below T_c.
+   Cite each number with the paper and table. Put downloads in a new empty folder of your own.
+   Never commit a paper.
+3. With x = r sqrt(sigma), estimate each ledger and W as functions of x. Use plain Python under the
+   machine rules. Report the x_* at which W first falls below 1/200, which ledger dominates there,
+   and how wide the uncertainty is.
+4. Convert x_* to the lattice side D_* = x_* / (a sqrt(sigma)) at beta = 2.3, 2.4, 2.5, 2.6, 2.7
+   and 2.85.
+5. Two consistency checks. (a) The box at temperature 1/r must be confined (1/r below T_c): compare
+   with x_*. (b) The Casimir ledger: in physical terms it is the pressure at temperature 1/r above
+   its value at 1/(2r), in units of T^4. Must it be below about 7e-4 near x_*? Compare with the
+   published equation of state if one exists.
+6. Repeat step 3 with the flux ledger removed (neutral ledgers only) and report the new x_*.
+
+Labels: every input is CITED (paper, table) or GUESSED; every output is GUIDE. Say which multiplicity
+counts are exact and which are estimates.
+
+DELIVERABLE
+
+A note with: the inputs and sources; the criteria fixed before reading; a table of the ledgers
+against x; x_* with and without the flux ledger; D_* at the six couplings; the two consistency
+checks; and a RESULT line that states which ledger dominates and how large the box must be.
+
+HOW THE RESULT WILL BE USED
+
+Only to set targets and priorities. It shows whether the flux ledger or the neutral ledger costs
+most at the needed size, and how many lattice sites a single-coupling attempt would face at the
+start of the scaling region. A separate probe asks whether a neutral-only criterion would suffice.

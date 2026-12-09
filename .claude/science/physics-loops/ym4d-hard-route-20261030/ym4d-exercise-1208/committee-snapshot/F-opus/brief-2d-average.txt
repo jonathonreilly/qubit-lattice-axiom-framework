@@ -1,0 +1,34 @@
+Probe: does the 2D O(4) long step survive when the supremum over pins is replaced by an average over Gibbs-distributed boundary data?
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+WHY 2D
+The two-dimensional O(4) model (the 2D SU(2) principal chiral model) has a proved mass gap: OpenAI, "Sharp mass bounds for the two-dimensional O(4) model" (2026-09-23),
+https://raw.githubusercontent.com/openai/math/4eaee87548250b2682affda7d05d947c05554bae/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf
+Download it into a new empty folder; never commit it; credit OpenAI for everything you restate.
+Its engine is a one-sided induction on a stiffness over a class of pinned cells. One long step conditions on cell rings (the exact Hessian identity (3.16)), adds a Gaussian term ((3.17)-(3.19): H_Q(A, A) = v|A|^2 - Var J(A)), changes variables and integrates by parts ((3.20)-(3.21)), and bounds a variance from below. The induction hypothesis is an upper bound H_c <= h I for every cell with every pin. These equation numbers are the ones the team's reading note uses (LANE/library/prior/gap-o4-pinned-cell-read-opus.md L102-110 and L409-410). That note says "Restated, not checked", and a separate check of it runs now. Work from the paper.
+
+WHY AVERAGING
+In 4D SU(2) gauge theory, bounds uniform over pins are false: Proposition B' of row 1011 (no pin-uniform classical-action bound; its finite-volume content kept in a cross-provider check); Theorem BH of row 1016 (HOLDS AFTER CORRECTION); Theorem 2.2 of row 2078 (starts with every face pinned grow like b (N_t - 1)(N_t - 2)/36; HOLDS in cross-provider check 2082). So a 4D stiffness engine needs a class defined by expectations under the Gibbs measure. In 2D the gauge-frame problem is absent, so this probe tests closure alone.
+
+THE QUESTION
+Replace the supremum over pins by expectations under the actual Gibbs law of the boundary data. Prove two long steps in a row: the averaged hypothesis must reproduce itself under the law of the next cut. Or find the first step that fails, and say whether the failure is structural (any averaged class of this kind fails) or technical (this construction fails).
+
+POINTS TO SETTLE FIRST
+1. Positivity. The conditional covariance C_c = vI - H_c - c_0 P_a of the Gaussian augmentation must be positive at the sampled boundary. A bound on E H_c allows a negative eigenvalue on a set of positive probability. Give a valid conditional construction, or bound the cost of the exceptional set.
+2. The cut law. Sewing reweights the law of the cut data. A set that is small under one cut law can be large under the next. Give the law of the new cut, and bound the cost of its exceptional configurations under that law.
+3. The averaging inequality (E c)^2 / E v <= E[c^2 / v] shows that an averaged bound follows from pinned ones. It does not show that an averaged hypothesis reproduces itself.
+4. In a 4D slab, a matched-pin gain averages to zero over the midpoint law (row 2067, identity (4), author only; LANE/library/gap-p4-slab-astra62.md L65). Find the 2D analogue, and say what it does to an averaged gain.
+
+CONTROL
+The 2D O(2) model at low temperature has no mass gap (proved). An averaged step must fail there. Say at which step, and why.
+
+DELIVERABLE
+A proof of two averaged long steps in a row, with the O(2) failure located. Or the first failing step, classified as structural or technical, with the reason. If an averaged class exists, state it on one page: the class, the quantity that gains, and the law under which it is averaged.
+
+HOW THE RESULT WILL BE USED
+An averaged step that holds for O(4), fails for O(2) and reproduces itself is the template for a 4D averaged class, that is, for the closure of a 4D engine. A structural failure means averaged classes of this kind are the wrong object for the 4D engine.

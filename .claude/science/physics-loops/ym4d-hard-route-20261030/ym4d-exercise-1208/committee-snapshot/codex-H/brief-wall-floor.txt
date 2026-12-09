@@ -1,0 +1,13 @@
+Can the short stiffness step distinguish a signal between the walls from one bound to a single wall?
+
+Take a homogeneous SU(2) Wilson slab of height d, spatial torus n³ and flat end walls. Put holonomy g=exp(φ iσ₃) on one spatial seam at the bottom and holonomy h on the parallel seam at the top. Write Z_d(g,h) for the full Dirichlet integral. The flat one-wall stiffness is H(d,n)=(d/n)q_d(1), where q_d(z)=(−log Z_d(exp(φ iσ₃),z))″ at zero and z can denote the complete far pin. At fixed n and small β, row 2235 reports H(d,n)=16dn(β/4)^(3n)(1+O_n(β)) for d≥4. Its mechanism is an adjoint charge formed by a fundamental surface that leaves and returns to the same wall. It permits H(s'd,n)/H(d,n)→s' and defeats a short-step claim extending sufficiently close to zero. The intended unresolved band is an explicit interval ε₀≤H(d,n)≤h₁ at n≥A s'd for fixed s'≥2, A≥1.
+
+Use a different calculation, such as the spatial transfer or a character expansion with marked boundary representations, to check the coefficient, its range and the role of the far pin. Then test whether the wall-bound part can be isolated with a usable bound on that band. A candidate is the connected two-wall quantity
+
+Z_d(g,h) Z_d(1,1) / [Z_d(g,1) Z_d(1,h)].
+
+It cancels independent endpoint factors. Check separate wall-conjugation invariance before choosing a derivative. At the identity a linear derivative at either wall can vanish identically. Test a mixed second–second derivative of the logarithm or a definite character coefficient. A joint charge expansion, if positive for these seams, would express that derivative as the covariance of the two squared charges. Track its sign and the first surface connecting the endpoints. Price the wall contribution you have removed if you later need to recover H. If you keep H itself, test the sharing inequality E_cut q_d(z)≤q_d(1)(1−c min(1,1/H))/s' under the true sewn pin law.
+
+Give an estimate through at least one height change in the stated band, an example inside that band that violates it, or the leading propagating contribution and the exact estimate needed to separate it from the wall floor there. Quantify β, aspect and physical units. A numerical crossing or the fixed-n β↓0 expansion alone cannot locate the floor at the desired heights. State how a successful alternative observable could feed a periodic or neutral criterion and what would still have to be shown. Use commuting holonomies or compact U(1) to test the proposed role of the adjoint channel.
+
+The primary sources are ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmteg-shortstep-fable.md, especially Theorems 1, 2, 5 and (S), and gap-p4-band-carbon.md on sewing unnormalized kernels.

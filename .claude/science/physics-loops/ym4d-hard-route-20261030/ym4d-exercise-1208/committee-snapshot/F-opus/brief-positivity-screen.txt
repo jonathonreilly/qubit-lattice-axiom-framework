@@ -1,0 +1,45 @@
+Screen: which positivity and correlation tools can serve a neutral-sector estimate for 4D SU(2)?
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+WHY
+The open input has two halves. A slab stiffness controls the charged (nonsinglet) part of the thermal sums: row 2072, check 2076 (nonsinglet wall fraction at most 2H). Nothing on file controls the neutral part (zero centre flux; the glueball sector). Check 2076: a neutral spectator raises the cubic defect at zero stiffness. Check 2091: a composite monotone "already contains the all-sector seed". In the 2D O(N) proofs a ferromagnetic inequality passes from spin correlations to even observables (row 1010's reading, checked by no one). This screen asks which tools could do that job in 4D SU(2), and which are already rejected.
+
+THE RULE FOR REJECTING A TOOL (from the record)
+- "a tool is refuted only by a model in its class where its hypothesis holds and the seed fails" (row 712).
+- "A counterexample to a list of hypotheses forces some premise of a working argument to fail on that model, but not which premise or how" (check 1950).
+So a proved twin rejects exactly the complete implication it violates. A measured or recalled example only suggests a comparison.
+
+PROVED TWINS TO TEST AGAINST
+- 4D compact U(1) on its massless branch (Guth; Frohlich-Spencer).
+- The 2D O(2) model at low temperature.
+- 3D compact U(1): gapped, with a mass exponentially small in beta (Gopfert-Mack). A tool that gives a mass at a scale of order beta for U(1) too is suspect.
+- The spectator product: any theory times an independent gapless factor.
+- The coexistence weights near Wilson with two Gibbs states, proved by hand: the fourth twin of row 1948 (check 1952); row 1953 (b) (cross-provider check 1958). Row 712 Proposition V gives a weight of the same kind from a cited theorem of van Enter and Shlosman (read in part; same-provider check 716); treat it as conditional on that theorem.
+
+A FACT FOR THE CENTRE EMBEDDING
+Write U_e = z_e V_e with z_e = +1 or -1. Given V, the signs form a Z_2 gauge model with plaquette couplings (beta/2) tr V_p of both signs. Each link of a cube lies in two of its faces. So the product over the six faces of sign(tr V_p) does not change under link sign flips. Where it is -1, every choice of signs leaves a negative coupling on that cube. Such V have positive Wilson probability at every finite beta.
+
+THE TASK
+Screen these tools, and add others you know:
+- reflection positivity and chessboard estimates (the team's own chain uses reflection positivity);
+- Gaussian domination and infrared bounds;
+- GKS- and Ginibre-type inequalities (for which variables of SU(2) lattice gauge theory, if any, do they hold?);
+- FKG;
+- Simon-Lieb and Lieb-type inequalities;
+- the centre embedding into Z_2;
+- random-surface and character-expansion positivity;
+- Brascamp-Lieb and Helffer-Sjostrand bounds;
+- integrated log-Sobolev or Bakry-Emery criteria on invariant functions (the pointwise curvature is 1 - 8 beta_W, negative above 1/8: rows 812 and 815; row 2114's kill label in the kill-kinds paragraph of FINISH.md);
+- Ward identities.
+For each tool give: (1) the complete implication it would serve, from all its hypotheses to a neutral-sector bound or to the seed; (2) whether its hypotheses hold for 4D SU(2) Wilson at weak coupling, with a proof or a reference; (3) a proved twin in which those hypotheses hold and the conclusion fails, if one exists; (4) a verdict: usable; usable with a named added hypothesis; or rejected, by which twin.
+
+DELIVERABLE
+The table, with sources and labels. A short list of the tools that remain usable for a neutral-sector estimate, with the added hypothesis each one needs.
+
+HOW THE RESULT WILL BE USED
+It tells the neutral-sector lane which tools it may rely on in its next rounds.

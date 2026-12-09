@@ -1,0 +1,85 @@
+Probe: the SU(2) seed and its consumer in the Lean kernel
+
+GATE HEADER (row 2337, Q5)
+- G1' (interface brief). This brief closes a format gap. The team's open input, the seed E(r) on the
+  Sussman-Alpoge (SA) family, exists only as a prose definition. The Lean kernel already proves an
+  SU(2) mass gap from a purity test (Offset.lean) and from a cubic-torus test (CubicSeed.lean). The
+  step from E(r) to those tests is a hand composition, row 2214 "Reduction R-E", whose own label is
+  "the end-to-end statement is not formalized". This brief puts that step in the kernel. It proves no
+  estimate on the seed.
+- G2. It attacks none of the listed restatements ((3.7)/L_low, (BI)/(BI-chi), H4/cylinder tail,
+  covariance at physical separation) and no inequality on the low block.
+- G3. It fixes no physical side. The side r stays a variable.
+
+The problem. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4 with
+the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive Hamiltonian
+gap.
+
+Why this probe. The team reduces its SU(2) goal, through checked consumers, to one finite-volume
+inequality, the seed. Any future proof of the seed must be checked. If the seed is a Lean proposition
+with a kernel-checked consumer, a proof can be checked by the kernel, and another model needs to check
+only that the Lean statement says what the team means. This probe builds that statement and its
+consumer. Work independently. Do not read committee reports or the committee folders.
+
+LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of
+LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md); notes are in LANE/library/.
+
+SOURCES
+- The Lean project LANE/lean/gapchain (Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474;
+  it is compiled inside the built Lean release of the SA account, github.com/ethanwsussman/
+  Yang--Mills-LLM-experiment at 3932084a9b82). Read GapChain/Wilson.lean (the measure: Haar probability
+  on each SU(2) link, weight exp(-beta * action), action = sum over geometric plaquettes of
+  1 - Re tr U_p / 2; Z beta a R = partition on the torus with time period a and spatial box R),
+  Periodic.lean, Trace.lean, Purity.lean, PurIo.lean (passingCutoffs, line 25) and Offset.lean
+  (su2_fixed_observable_gap_of_infinite_passing, line 701).
+- LANE/ym4d-term/GapChain/CubicDefect.lean (phiQ, thermal_le_phiQ, seed_of_phiQ) and CubicSeed.lean
+  (CubicSeedAlong, su2_fixed_observable_gap_of_cubic), with LANE/ym4d-term/RECEIPT-CubicSeed.md.
+- How earlier rows built these on the Mac mini: LANE/lean/gapchain/RECEIPT-1d.md, RECEIPT-final.md and
+  LANE/ym4d-term/RECEIPT-CubicSeed.md (Lean 4.33.1 inside the built release; one module at a time in
+  import order; memory checked before each launch). Use that recipe and the pinned 4.33.1 toolchain for
+  this project. The appendix's plain "lean -M 4000 <file>" recipe with 4.36.0 is for Init-only
+  arithmetic files; it does not load Mathlib. Work in your own folder under "/Volumes/SANDISK SSD/
+  lean-replay/" and never write into the built release or a shared fixture.
+- The prose to formalize:
+  - LANE/library/cmte-pressure-opus.md (row 2214), section 2, P1-P7 and Reduction R-E.
+  - LANE/library/gap-phi-engine-astra62.md (row 2080), item (1), the small-defect contraction, as
+    checked with scope corrections in LANE/library/cmte-contraction-opus.md (row 2206): beta >= 0,
+    integer sides D >= 3 of any parity, full untwisted Z; Phi_2(D) <= 1/100 implies
+    Phi_2(2D) <= 70 Phi_2(D)^2.
+
+TASK
+1. State. In the gapchain environment define, for real beta and integer D >= 3,
+     Phi2 beta D = 16 * log Z(D^4) - log Z((2D)^4)
+   with Z the untwisted Wilson partition function of the periodic 4-torus of the given sides (from
+   GapChain.Wilson). For the SA family at (L, M, g0) and an integer side r >= 1 define the entrance set
+     A r = { k : Phi2 (betaAt L M k g0) (r * L^k) <= 1/100 }
+   and the seed SeedSA L M g0 r : Prop := (A r).Infinite. State these first, in a file of their own,
+   before any proof. Keep the statements short and readable: another model will check that they say
+   what the record says.
+2. Prove the consumer. Prove in the kernel that, for every (L, M, g0) admitted by the Offset theorem
+   and every r >= 1, SeedSA L M g0 r gives the conclusion of su2_fixed_observable_gap_of_infinite_passing
+   with side l = 2^15 r: SU(2) witnesses on cutoffs in A r with HasMassGap at gapRate(2^15 r) and a
+   unique vacuum. Follow Reduction R-E or a shorter route of your own. You will need, in Lean:
+   (a) the contraction of row 2080 (1) in the checked form of row 2206, or any statement that does the
+       same work;
+   (b) the step from Phi_2 at side D to the Q = 512 cubic defect at side 64 D (P1 of row 2214);
+   (c) the step from that defect to the purity test on the cube of side 2^15 r L^k (P5, P6);
+   (d) the quantifiers (P7).
+   Reuse the existing Lean lemmas wherever they fit. If a hand step is wrong as written, say so, repair
+   it if you can, and record the repair.
+3. If the whole chain does not close, leave each missing step as a named Prop with a short docstring,
+   prove the implication from those Props to the conclusion, and say exactly which named Props are open.
+   That is a useful result. Never use sorry, admit, native_decide or a new axiom to fill a gap.
+4. Optional, only after 1-3: the same statement and consumer for the October family (row 2245, checked
+   by rows 2260 and 2274), if its Lean release makes this practical.
+
+DELIVERABLE
+- The Lean files, the build commands you ran, and for every top theorem the verbatim #print axioms
+  output. The expected output is [propext, Classical.choice, Quot.sound] or a subset.
+- A table: each prose step of R-E (and of row 2080 (1)) -> the Lean declaration that proves it, or the
+  named Prop left open.
+- Every place where the Lean statement differs from the prose (normalisation, real logarithm or
+  division conventions, natural-number division such as side / 512, parity, quantifier order), and why
+  the difference is harmless or not.
+- The first unproved step, exactly.

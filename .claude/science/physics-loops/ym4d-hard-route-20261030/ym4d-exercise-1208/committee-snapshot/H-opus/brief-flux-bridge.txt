@@ -1,0 +1,106 @@
+Probe: from a small wall charge in a slab to electric-flux suppression on the periodic torus
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+probe attacks one bridge on the path to the gap. Prove it, or find the model or step that shows it
+false.
+
+What exists. One route to the gap lowers a one-wall stiffness H across scales. The team has proved that
+H alone cannot give the gap (row 2241, under check): a gap needs a charged input and a neutral input.
+This probe is about the charged input only. Two results on file need the same charged input in
+different words:
+(a) Row 2239 (library/cmteg-thermal-opus.md L264-290): a model with a neutral gap and every neutral
+    seed can still have degenerate electric-flux sectors (Example B, PROVED there). The input that
+    removes Example B for Wilson is electric-flux suppression (EF) on the target torus.
+(b) Row 2241 (library/cmteg-exit-opus.md section 6): the first unproved step (FU) has a charged half:
+    the wall-charged fraction is bounded at the flat pin (p <= 2H, row 2076 item 1, checked), but the
+    periodic torus needs the charged flux fraction under the periodic law. Only beta < 1/6 is on file
+    (library/gap-crux-fp.md L367 onward).
+A bridge from slab smallness to torus smallness would serve both.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+THE OBJECTS
+
+- Wilson weight prod_p exp(beta Re U_p), Re q = tr q / 2, Haar measure on links.
+- One-wall slab (library/gap-p4-band-carbon.md L91-104; checked in row 2082). Sites (t, x),
+  t in {0, ..., d}, x in (Z/nZ)^3. On the wall t = 0 the spatial links in direction 1 equal
+  exp(theta X), X a unit imaginary quaternion; the other wall links equal 1. On the wall t = d every
+  spatial link equals 1. Z_d(theta) is the integral over all other links.
+  H(d, n; beta) = (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at theta = 0.
+- Wall-charge form (row 2235 Theorems 1-2, library/cmteg-shortstep-fable.md L59-89; unchecked; a check
+  by a model of another provider runs in parallel). Z_d(theta) = F_d(exp(n theta X)), F_d a class
+  function of the wall holonomy; F_d = sum_j a_j chi_j with a_j >= 0; with p_j = a_j (2j+1) / F_d(1),
+  H(d, n; beta) = (4d / 3n) sum_j j(j+1) p_j >= (d/n)(1 - p_0).
+- Slab centre twist (an argument of the committee, NOT CHECKED; verify it first). Put
+  p_half = sum over half-integer j of p_j. Since chi_j(-1) = (-1)^{2j} (2j+1),
+  F_d(-1)/F_d(1) = 1 - 2 p_half, and p_half <= 1 - p_0 <= (n/d) H(d, n; beta).
+  F_d(-1) is the slab integral with wall holonomy -1: a centre twist carried by the wall.
+- Torus twist (row 2239 L274-280). On the periodic torus with transfer matrix T and time period n,
+  Z^z = Tr(C_z T^n) for z in Z_2^3, C_z the centre-twist operator; Z^z >= 0 and Z^z <= Z^0 (CITED there
+  as electric_untwist, Stage3 L4598-4600). EF on the target torus: eta := sum_{e != 0} Z_e / Z_0 -> 0
+  in the mesh-first order (limsup over the cutoff, then the physical period P -> infinity), and
+  eta <= 7 max_z (1 - Z^z / Z^0) (PROVED there). Row 2239 ARGUES that on the cubic torus a temporal
+  twist is a spatial 't Hooft twist by lattice rotation; so EF is "the free energy of a 't Hooft twist
+  on the cubic torus P^4 tends to zero, uniformly in the mesh".
+
+THE BRIDGE
+
+(B) There are absolute constants C, k such that for every beta >= 0 and every even side P,
+
+    max_z (1 - Z^z(P^4) / Z^0(P^4)) <= C * (n/d) H(d, n; beta)   for some slab with d, n in [P/k, kP],
+
+or the same with the slab centre-twist deficit 2 p_half in place of (n/d) H. Any comparable statement
+that turns a slab bound at size of order P into a torus bound at size P, uniformly in beta and the
+mesh, counts. A one-sided bound in the right direction is enough.
+
+THE TASK
+
+1. Verify the slab centre-twist identity above, or correct it.
+2. GUIDE first (criteria fixed in writing before any computation is read). At strong coupling, where
+   the team has a full Kotecky-Preiss expansion for |beta| <= 0.8160 on every rectangular 4D torus with all periods even and >= 26 (FINISH.md L72,
+   yardstick line), compute the leading order of both sides of (B) and see whether (B) is consistent
+   there, including the powers of P.
+3. Prove (B), or a weaker form with a P-dependent constant that still tends to zero along a sequence on
+   which (n/d)H tends to zero. Tools on record or in the literature: reflection positivity and chessboard
+   estimates for the Wilson measure; the Tomboulis-Yaffe relations between twisted partition
+   functions and Wilson loops, and Kanazawa's generalization (row 2230, library/cmteg-litcrossover-luna
+   .md, has the citations; read the sources, do not rely on the summary); the transfer-matrix form of
+   row 2239. Say which step uses the non-Abelian structure.
+4. If (B) fails, give the model or the configuration of boundary conditions that breaks it, and state
+   the first unproved step exactly.
+5. Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now)
+
+T1. Strong coupling (KP region): (B) must hold with room to spare.
+T2. Four-dimensional compact U(1) in the Coulomb phase: there is no Z_2 centre twist of the same kind;
+    say what the U(1) analogue of each side is and whether your argument distinguishes the phases.
+T3. Row 2239's Example B (abstract transfer matrices with degenerate flux sectors): it is not a lattice
+    gauge theory; name the property of the Wilson measure your proof uses that Example B lacks.
+T4. SU(2) at finite temperature above deconfinement (short periodic time, heuristic): the electric
+    twist free energy does not vanish. Say which side of (B) stays large, and why.
+
+Kill rule. A proof that (B) fails at some beta in every form above (a counterexample family with
+(n/d)H -> 0 and torus twist deficit bounded below) is a K1 result for slab-to-torus bridges and a full
+deliverable. If this round and one more end without a proof, a counterexample or an exact first
+unproved step, the line ends (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the verdict on the slab centre-twist identity; the GUIDE plan, its fixed criteria and
+results; the proof of (B) or a weaker form, or the counterexample, or the first unproved step exactly;
+T1-T4; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In that
+kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with the
+denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of (B) supplies the charged half of the gap input for any route that makes the stiffness small
+at physical size, and removes Example B for the Wilson measure. The neutral half stays a separate
+problem. A counterexample means the charged input must come from the torus directly. A model of
+another provider will check any result before anything builds on it.

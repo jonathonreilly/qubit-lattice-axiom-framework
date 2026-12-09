@@ -1,0 +1,17 @@
+Remove the calibrated coupling direction from the adjacent-cutoff pressure comparison
+
+On an untwisted SU(2) Wilson torus at fine spacing L^(−K), write Φ_K(b;n)=q⁴ log Z_b(nL^K)−log Z_b(qnL^K) with fixed q=L³, and R_K(b) for the release's connected reference response on its specified reference torus. The actual inverse coupling b_K is the root corresponding to the least positive bare coupling, so R_K(b_K)=R_(K+1)(b_(K+1))=R*. Root brackets and the one-loop slope permit errors too large for a fixed-physical-side carry.
+
+Seek a two-observable estimate at these two exact roots. Here is a finite-difference experiment with no differentiation of the root choice. Choose a fine predictor b# for b_(K+1) using the reference construction at the coarse cutoff, and a coefficient λ_K(n) fixed by an independent single-scale calculation. Suppress n in Φ. The adjacent change equals the sum of
+
+    Φ_(K+1)(b#) − Φ_K(b_K) − λ_K [R_(K+1)(b#) − R_K(b_K)]
+
+and
+
+    ∫ from b# to b_(K+1) of [∂_b Φ_(K+1)(b) − λ_K ∂_b R_(K+1)(b)] db .
+
+Differentiate the finite Wilson integrals with their exact normalization and centre subtractions. Can the leading change of the marginal action cancel in these two observables, leaving a signed irrelevant insertion whose response has a uniform bound? Start by tracking one blocking step in a controlled weak physical box. Separate vacuum pieces that cancel at the two periods from source and winding terms. Verify every passage from the reference torus to the comparison tori. Another mechanism that uses calibration at both roots is equally welcome. Choosing λ_K after observing the desired pressure difference or assuming a nonzero derivative of R along an unproved branch would make a cancellation spurious.
+
+The desired rate is C n^p L^(−αK) on the sides that might be frozen. If the first successful reference side in lattice units grows as L^((λ+o(1))K), a sufficient strict margin is α>p(λ−1), with constants and onsets fixed before that success. The total tail must fit τ/2, τ=(q−1)/81. Logarithmic factors are affordable inside a strict margin. Prove the best partial bound and its range even if it holds only on smaller sides, and price the rest. A signed one-sided tail or a bound on just an infinite passing set can also help if you supply the precise downstream implication.
+
+The research lane is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. In library/cmte-carry-opus.md §§2–5 the earlier logit cancels the identity boundary constant exactly, charges the specified pin/deletion O(h⁻³²), and leaves the adjacent defect itself. library/gap-scalelock-astra62.md gives the calibration and its quantifiers. library/gap-p4-band-carbon-check-astra62.md §5 gives the rounded sides and carry. A different derivation needs an actual source of savings in the remaining Wilson term.

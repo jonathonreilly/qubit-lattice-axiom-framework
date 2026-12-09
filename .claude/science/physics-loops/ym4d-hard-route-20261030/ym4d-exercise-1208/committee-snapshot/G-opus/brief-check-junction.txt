@@ -1,0 +1,65 @@
+Probe: check of the cell-junction obstruction (rows 2205 and 2209): truth and exact scope
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute; the team works first on SU(2). One proposed route to a mass gap expands the
+lattice measure in cells joined at junctions and hoped that summing SU(2) singlet channels with their
+signs, before taking absolute values, would make the sum over paths and junctions decrease. Two notes
+by Anthropic models say this fails. The team's rules close a route only on an obstruction whose truth
+and exact scope a model of a different provider has checked. This probe is that check. It is a check,
+not a new attack: re-derive each item, do not restate it. The main risk on file with such claims is
+scope inflation, not falsity.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+Notes checked: library/cmte-junction-fable.md (row 2205, Claude Fable 5.2) and
+library/cmte-singlet-opus.md (row 2209, Claude Opus 5.5). Neither is checked by anyone.
+
+THE ITEMS
+
+1. Row 2205, Lemma 2 (section 2, about L41-43). The cell operator T = M^(1/2) K_E M^(1/2) is positive.
+   If orthogonal channel subspaces are each invariant under T, then in a reflection-symmetric
+   amplitude the signed sum over channels equals the channelwise sum, and is at least any one channel.
+   The note says Lemma 2 transfers to any reflection-positive gauge-invariant blocked action. Check
+   the lemma and state exactly which amplitudes, channel splits and actions the transfer covers.
+2. Row 2205, sections 4 and 7: the junction amplitudes B_e, B_x, B_Y; the claim that
+   "junction <= product of paths" is false (B_x / A_cap^2 = 1.85 at beta = 2, floating point, two
+   derivations); and the tube-tree test Theta(2) > 1 (Lean file Junction2205.lean, 21 theorems,
+   replayed by the lead). Check what the Lean statements say, and whether they support the claims
+   they are cited for.
+3. Row 2205, section 7: the twin argument. The fourth twin of row 1948 shares every finite-collar
+   amplitude to any tolerance (ARGUED in the note, one step from cited limits), and row 1953 (b)'s twin
+   passes the truncated test (ARGUED, the author's reading of the cited lines). Conclusion drawn: no
+   finite-collar statement built from these amplitudes can be an exit. Check the step and its scope.
+4. Row 2209, section 2: every channel term N(j,w,j') d_w a_w of the circle-junction sum is
+   nonnegative, so the signed sum equals the sum of moduli (G1 refuted); the wall amplifies the tube
+   diagonal by at least 1 + 3 a_1 (G2 refuted); the singlet pass-through probability is
+   1/(1 + 3 a_1) > 1/4 (G4 refuted in geometry G). The hypotheses G1, G2 and G4 are stated in the
+   note's section 0.
+5. Scope conflict. Row 2209 says its positivity covers circle (three-face) junctions and the isolated
+   cell chain, and does not cover the 4D exterior, where every link lies in six plaquettes and
+   channel weights become spin-network evaluations with 6j symbols that can be negative (section 6
+   item (a), about L125; section 7, about L131). Row 2205 says Lemma 2 transfers to any
+   reflection-positive blocked action. Decide how the two scopes fit. In particular: in the full 4D
+   Wilson exterior, can signed recoupling give a saving in any amplitude the expansion needs, or does
+   Lemma 2 (with Cauchy-Schwarz for off-diagonal amplitudes) exclude it?
+
+THE TASK
+
+For each item report one verdict: HOLDS; HOLDS WITH CORRECTION (give the correction); or WRONG at
+<step>. Then write the exact scope of the combined obstruction in one paragraph that begins "The
+obstruction excludes exactly:" and a second that begins "It does not exclude:". Concrete numerical
+claims that a verdict depends on: check by exact script or Lean, not by floating point. If a finite
+computation decides a step, prove it in the Lean 4.36.0 kernel; in that kernel decide does not reduce
+comparisons of rational numbers, so state them over Nat or Int with the denominators cleared.
+
+DELIVERABLE
+
+A check note with one verdict per item, the two scope paragraphs, the steps you could not check and
+why, and a RESULT line that lists the verdicts and the first failing step (or "none").
+
+HOW THE RESULT WILL BE USED
+
+If the obstruction holds with a clear scope, the team closes the cell-junction route within that
+scope and lists it as "must avoid" in later briefs. If the scope is narrower than claimed, the
+surviving form gets one repair round. If an item is wrong, the route reopens.

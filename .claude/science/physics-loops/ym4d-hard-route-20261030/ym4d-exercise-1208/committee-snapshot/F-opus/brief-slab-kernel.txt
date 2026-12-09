@@ -1,0 +1,37 @@
+Probe: the finite-slab response at Gaussian order. Can a finite-range dressed move keep more than two thirds of the one-loop rate?
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+THE QUESTION
+On a finite periodic slab, at Gaussian order, what fraction of the one-loop running of the one-wall stiffness can a trial response field of range comparable to the slab height keep, after every cost is paid?
+
+BACKGROUND
+- The stiffness. Take a periodic spatial box n^3 and a time slab of height d (lattice units). Fix one outer wall at the identity. Twist the other wall by a small angle theta along a fixed Lie-algebra generator in one spatial direction. H_1w(d) is the second derivative of minus the log of the slab mass at theta = 0, normalized by d/n^3.
+- Row 2078, with cross-provider check 2082:
+  * H_1w = 2 H_2w at every coupling, for every compact simple group; the bare start H_1w(a) <= beta at height one on every box; at a fixed box, the full one-loop slope g_1 log L as g -> 0 (Theorem 3.1: HOLDS).
+  * Exact sewing (Theorem 3.2, identity (3.6) at LANE/library/gap-p4-band-carbon.md L149: HOLDS): H(d) - H(bd) = (d/n^3) [ u_d(1) - b E_P u_d(z) ], where u_d(z) is the conditional curvature when the far slice is z, and P is the law of the cut weighted by both slab kernels. The identity gives no sign.
+  * Zero wall loss for the Gaussian density coefficient, with a common regulator in the stated order of limits (Theorem 4.1: HOLDS WITH CORRECTION). It gives no estimate at the first lattice step on a finite Wilson cube.
+  * Starts with every face pinned grow like b (N_t - 1)(N_t - 2)/36 (Theorem 2.2: HOLDS). Moving all pinned faces is costly.
+- The threshold (Theorem T, row 1332, cross-provider check 1335: HOLDS AFTER CORRECTION; Theorem 5.2 of row 2078: HOLDS WITH CORRECTION). With the standard L^(-2) ultraviolet carry, the band estimate may lose a size factor lambda < 3/2. For a stiffness that falls from about beta at net speed kappa per unit log length, this means kappa > (2/3) g_1, with g_1 = 11/(3 pi^2). Per doubling: a net gain above 0.172 out of the full 0.258. A loss of order one per long step of ratio b fits when log b is large.
+- Gaussian screens (GUIDE; not checked by a second provider; a check runs now).
+  * Row 2060 (LANE/library/gap-engine-screen-astra62.md): a one-face, reference-frame design keeps 2/11 of g_1; an opposite-face, moving-frame design keeps 8/11, as a projected variance that depends on the test.
+  * Row 2064 (LANE/library/gap-net-screen-astra62.md): a dressed slab class (interfaces keep tangential data in a transverse pass band; everything else integrated) keeps net fraction 1 in the bulk, and a net fraction in (35/44, 1) with pinned outer walls. This is the change-of-variables-invariant net response. Controls: 4D U(1) zero; 5D no logarithm; the thin box gives the 2D O(4) value 1/pi.
+- An interacting trial (row 2090, LANE/library/gap-h1w-var-astra62.md). An explicit finite-range covariant interior field at beta = 2 on 4^3: the spatial-plaquette and Haar-divergence costs left no certified decrement; the least trial upper bound exceeded H(a) by about 0.239; a measured decrement near 0.444 (GUIDE). In the row's words, "the named inequality on n >= 4 is neither proved nor refuted".
+- Row 2067, identity (4), author only (LANE/library/gap-p4-slab-astra62.md L65): a matched-pin gain averages to zero over the midpoint law, so a positive gain at almost every pin is false at any coupling. Any averaged quantity must say what gains.
+
+THE TASK
+1. At Gaussian order on the finite slab, write the joint quadratic form of the response. Keep: the wall conditions; zero, constant and gauge modes; both heights of the sewing identity; the spatial aspect n/d; one common ultraviolet cutoff; the discrete momentum sum (a continuum momentum shift that cancels a term need not preserve a finite momentum sum); the orbital-spin cross term. Write the excess of the variational curvature bound as one square, E[(J - E J + div V)^2], with J the wall score and V a trial field on interior links, so that a cross term cannot fake a gain.
+2. Compute the best net logarithmic response that a trial field of range comparable to d can keep, as a fraction of g_1, with its truncation constants. Do it two ways: a discrete mode sum, and direct inversion of the finite slab quadratic form. Report how the fraction and the constants behave as n and d grow. Compare with row 2064's continuum value.
+3. Controls: 4D U(1) (zero gain); 5D (no logarithm); the thin-box limit (1/pi).
+4. If a design keeps more than 2/3 with a margin: state the interacting remainder estimate that would make the step hold uniformly as the slab grows, at weak coupling, for 2 <= d <= beta^gamma with gamma < 1/2. The step's target inequality is H_1w(d) <= beta - kappa log d + C, with kappa > (2/3) g_1 and constants uniform in beta >= beta_0 and in large even n. Prove what you can.
+A Monte Carlo fit may guide the choice of trial field after the kernel is done. It must state which way it bounds, and it is never a proof step.
+
+DELIVERABLE
+The quadratic form. The net fraction with its constants, computed two ways. The controls. For a passing design: the interacting estimate it needs, and any part proved.
+
+HOW THE RESULT WILL BE USED
+If no trial field of range comparable to d keeps more than 2/3 at Gaussian order on a finite slab, finite-range covariant responses are the wrong move for the engine, and the line changes its move. If one keeps it with a margin, the long step at weak coupling is worth a proof attack, as the first rung of a ladder whose second rung is the same step on the actual cut law.

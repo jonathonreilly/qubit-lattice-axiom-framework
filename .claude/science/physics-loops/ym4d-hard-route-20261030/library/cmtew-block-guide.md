@@ -429,3 +429,31 @@ Third run (2026-12-10T06:39Z; n_perp = 6, shifted; 576 momenta, 1260 s, peak RSS
 | total neutral | -0.381552 | -0.297239 | -0.269135 |
 | total charged | -1.668355 | -1.761142 | -1.792071 |
 | total (without the other aliases) | -2.049907 | -2.058381 | -2.061206 |
+
+Fourth run (2026-12-10T07:26Z; n_perp = 6, unshifted; 1280 momenta, 2796 s, peak RSS 2009 MB, just under the cap):
+
+| piece | g(0.393) | g(0.196) | R |
+|---|---|---|---|
+| A principal alias, neutral | -0.140964 | -0.210905 | -0.234218 |
+| A principal alias, charged | -0.745265 | -1.122349 | -1.248043 |
+| B (V-loop), neutral | -0.240593 | -0.086338 | -0.034920 |
+| B (V-loop), charged | -1.008244 | -0.759671 | -0.676813 |
+| total neutral | -0.381557 | -0.297243 | -0.269138 |
+| total charged | -1.753509 | -1.882020 | -1.924857 |
+| total (without the other aliases) | -2.135066 | -2.179263 | -2.193995 |
+
+**Interim reading (NUMERIC; the smaller-momentum runs are still queued).** Total J^(2) without the other aliases,
+one Romberg step from p = 0.393, 0.196:
+
+| n_perp | unshifted | shifted | mean | spread |
+|---|---|---|---|---|
+| 4 | -2.6908 | -1.9088 | -2.2998 | 0.782 |
+| 6 | -2.1940 | -2.0612 | -2.1276 | 0.133 |
+
+The spread falls by 5.9 from n_perp = 4 to 6 (depth one: 7.5 from 6 to 8), and the mean moved by +0.17. At depth one
+the mean of the two grids was off by 0.002 when the spread was 0.027 (the remaining error is the two-direction wrap,
+of the order of (spread/2)^1.41). The same rule gives about 0.02 here, with the mean too negative. So, at this
+stage: J^(2) = -2.128 (mean) + 0.02 (expected remaining size effect) - 0.008 (other aliases) = -2.12, with an
+uncertainty I put at 0.03 from the transverse size and a p-extrapolation error not yet measured.
+With J^(1) = -1.563: **J^(2) - J^(1) is about -0.55**; both n_perp = 6 grids separately give a negative increment
+(-0.63 and -0.50), as do both n_perp = 4 grids (-1.13 and -0.35).

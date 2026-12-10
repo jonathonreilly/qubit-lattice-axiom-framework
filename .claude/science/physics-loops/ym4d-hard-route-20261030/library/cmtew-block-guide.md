@@ -612,3 +612,11 @@ So the cost is set by one analytic input, not by the margin:
 Verdict on the certificate: margin 1.54 is ample; no certificate was produced; the realistic method is the node
 sum, its price is between minutes and tens of CPU-days depending on the quality of the strip bound, and the
 strip bound for this block is the first unpriced term.
+
+### 6.2 Small momentum at n_perp = 6 (added as the slices finish)
+
+Shifted grid (2026-12-10T09:46Z; torus 64 x 6^3 in two slices of transverse classes, 1152 momenta, 2479 s, peak
+RSS 2.00 GB; `out2_L3_n64_np6_s05_BA0.json`): total g(0.196) = -2.058381 (equal to the 32-cell torus),
+g(0.098) = -2.024166, R(0.196, 0.098) = -2.012761, three-point Romberg with g(0.393) = -2.049907: **-2.009531**.
+Pieces at R(0.196, 0.098): A principal -0.245645 / -1.310013, B +0.003695 / -0.460798, total neutral -0.241951,
+total charged -1.770811.

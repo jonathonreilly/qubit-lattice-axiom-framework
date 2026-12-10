@@ -30,3 +30,110 @@ Plan, one step per response, each appended here before the next:
 7. Price of one certificate for the first sign.
 
 Status of each step is recorded in its own section below as it is done.
+
+## 1. Repo search (done 2026-12-10T04:01Z, before any derivation)
+
+Searched this checkout only (`library/open-core.md`, FINISH rows by number, the named source files).
+
+- CITED `library/redo-2022-1.md` (row 2389, checked by row 2404): limits exist, D_1 = Y + J + R with
+  |R| <= rho < 2^(-2^40) (4); kernel (2a); J = (1/2) sum_z z_1^2 B(z) (3a); J = J_g - (5/6) vbar_12 with
+  100/243 <= (5/6) vbar_12 <= 5/12 (5); J_par in [-27/100, -919/4050] (6); neutral formula (7); the charged
+  Hessian square is nonzero on the constant probe (L207-L213). Open there: the sign of J_perp.
+- CITED `library/gap-wpar-astra62.md` L467-L493 (row 2189): (2189.6) Q*J = (I - w Delta) F J, (2189.7) the quadratic
+  class returns with stiffness exactly y at every depth; L567-L591: identity (2189.12).
+- CITED `library/gap-floor-fl2b-astra62.md` L107-L150 (row 1770, checked row 1791): the same background-field
+  determinant method for the two-link straight dyadic block with soft pin alpha = a/y. In that note's units
+  (stiffness y = beta/4) J_SU(2)(alpha=1) in [-0.3545983, -0.3544679] and J_U(1)(1) = -0.0614525126693 (2), (8).
+  In the units of this row (coefficient of q(U_p), so "Y" = beta) these are 4 times larger:
+  J_SU(2) in [-1.41840, -1.41787], J_U(1) = -0.2458100506772. I use this as an independent benchmark (control C3).
+- CITED rows 1868, 1880 (`library/gap-weak-gauss-astra62.md`, folder `weak-charged-check-opus/`): the hard-constraint
+  ternary block; its charged trace was a float guide only. A different map; not reused.
+- `library/open-core.md`: no entry for J_perp, for this block's charged sign, or for a two-step coefficient
+  (grep for `J_\perp`, "charged colour", "two-step Wilson", "block-guide", "redo-2022-1": no hit).
+- No earlier output of this row exists at the pinned commit (the lane folder held only `prompt.txt`).
+- `committee/codex-W/index.md` (named in row 2423) is not in this checkout; I work from `prompt.txt`.
+
+Not new, by the above: the method (row 1770), the split J = J_par + J_perp and the neutral interval (row 2389).
+What this row adds is a numerical value for J_perp of the seven-path block, and the two-layer coefficient.
+
+## 2. Registration (written before any charged number was computed)
+
+### 2.1 Conventions
+
+Units: q(g) = 1 - Re tr(g)/2 = 1 - Re(g) for unit quaternions, so q(exp(theta n)) = theta^2/2 + ... and D_0 = Y.
+Colour T fixed; "neutral" = fluctuation colour parallel to T, "charged" = the two colours orthogonal to T,
+written as one complex field psi (X = psi j with T = i).
+
+Depth one. In the ordered cell tree gauge (root 3x, cell 3x + {-1,0,1}^4, tree link in direction mu iff all higher
+coordinates of its base offset vanish; 80 tree links, 244 free links per cell), with V = exp(t b T):
+
+  -log W_1(V) = Y S_min(t) + (1/2) log det K(t) + O(1/Y) + const,
+
+K(t) the intrinsic Hessian (coordinates U = U*(t) exp(X) on free links) of
+S = sum_f q(U_f) + sum_e q(V_e^{-1} M_e(U)) at its minimiser U*(t) = exp(t a T + O(t^3)), a = C Q^dagger b,
+C = K(0)^{-1}, K(0) = d^dagger d + Q^dagger Q per colour (CITED redo-2022-1 L169; row 1770 L123).
+For the complex unit wave beta = N^{-1/2} e^{i p x_1} on direction-2 coarse links, summing the real and the
+imaginary part of the wave:
+
+  h(p) := h_par(p) + h_perp(p),
+  h_par(p)  = (1/2) Tr( C K_par''[beta, conj beta] ),
+  h_perp(p) = Tr( C K_perp''[beta, conj beta] ) - Tr( C K_perp'[beta] C K_perp'[beta]^dagger ),
+
+traces per coarse cell, written as averages over the cell Brillouin zone of 244 x 244 symbols
+(K' maps cell momentum k to k + p e_1). The square term is kept at p = 0 as well as at p != 0.
+
+  J := lim_{p -> 0} [h(p) - h(0)] / (4 sin^2(p/2)),   J = J_par + J_perp.
+
+Subtraction convention: h(p) and h(0) are evaluated on the same k-grid and subtracted as order-one numbers.
+No number of size Y is ever formed. The tree part is checked separately (control C1) as
+T(p) = 1 - Qhat(p) C(p) Qhat(p)^dagger on e_2, with T(0) = 0 and T(p)/w(p) -> 1.
+
+Depth two. Joint law W_0(U) prod k_Y(V^{-1}M(U)) prod k_Y(W^{-1}M(V)), W = exp(t b T) on level-2 links.
+Gauge fixing: fine tree in every level-1 cell (U tree links = 1) and the same ordered tree on level-1 sites inside
+every level-2 cell (V tree links = 1); 81*244 + 244 = 20008 free links per level-2 cell and colour.
+h^(2)(p) is the same formula for the joint Hessian K_J(t) on (X_U, X_V), with p the level-2 momentum, and
+J^(2) := lim [h^(2)(p) - h^(2)(0)] / (4 sin^2(p/2)). The registered "order-one part of D_2 - D_1" is J^(2) - J^(1).
+Stated limitation, before computing: at depth two the remainder beyond one loop is NOT bounded by any source
+(the rho of (4) is for depth one), so J^(2) - J^(1) is the one-loop coefficient only.
+
+### 2.2 Meshes, cutoffs, error estimates
+
+- No real-space support cutoff: all sums are exact Bloch sums; the only discretisations are the k-grid and p.
+- k-grid: Gamma-centred uniform n_k^4 grid in the cell Brillouin zone, n_k in {4, 6, 8} (12 if time allows) at
+  depth one; one half-shifted grid as a cross-check. Integrand is periodic and analytic (K >= m > 0), so the
+  trapezoid rule converges geometrically; the registered error estimate is the movement between successive n_k.
+- External momentum: p in {0.4, 0.2, 0.1}, Richardson in p^2 (g(p) = [h(p)-h(0)]/w(p) is even and analytic).
+  Registered error estimate: movement between the two- and three-point extrapolations. p need not be
+  torus-compatible in the bulk formula; one compatible p is used in control C2.
+- Arithmetic: IEEE double, no rounding control. Hence every number below is NUMERIC (guide).
+- Depth two: level-1 grid n_1 in {4, 6} for the alias loop sums, level-2 grid n_2 in {2, 4} for the Schur terms,
+  p in {0.4, 0.2} (level-2 units); fewer points if the hardware forces it, reported as such.
+
+### 2.3 Controls and pass criteria (all to be run before the charged sign is read)
+
+- C0 algebra: charged and neutral Hessians in a random abelian background, against automatic differentiation
+  of the exact quaternion action on a small torus. Pass: max abs difference < 1e-8.
+- C1 tree stiffness, fully quadratic model: T(0) = 0 to 1e-10; T(p)/w(p) -> 1 with O(p^2) error, at depth one and
+  at depth two (T_2 = 1 - Q_2 S^{-1} Q_2^dagger with the joint quadratic form).
+- C2 two data paths at one compatible momentum: on the n x 1 x 1 x 1 coarse torus, p = 2 pi / n:
+  (i) brute force: Newton minimiser of the exact action for V = exp(t b T), autograd Hessian of all three colours,
+  second difference in t of (1/2) log det; (ii) the Bloch formula summed over that torus's momenta.
+  Pass: agreement to the finite-difference accuracy (registered 1e-5 relative).
+- C3 benchmark: the same code with L = 2, straight path only, soft pin alpha = 1 must give
+  J_U(1) = -0.24581005068 and J_SU(2) in [-1.41840, -1.41787] (row 1770, times 4).
+- C4 neutral colour: J_par in [-27/100, -919/4050] = [-0.27, -0.22691]; and equality with the independent
+  evaluation of redo-2022-1 (7): J_par = -vbar_12/2 - (1/9) sum_{(mu,nu)=(1,2),(2,1)} Cov_C((QX)_{0,mu}, R_{mu nu} dX),
+  with 40/81 <= vbar_12 <= 1/2 and sum_f v_f = 244 - tr(Q C Q^dagger) per cell.
+- C5 gauge: a different spanning tree gives the same h(p) (1e-9).
+- C6 depth-two data paths: for the L = 2 version of the seven-path block (49 free links per cell, 833 per level-2
+  cell) the two-layer formula against brute force on a small torus, as in C2.
+
+A failed control is recorded and resolved before any charged sign is interpreted.
+
+### 2.4 Expectation written down before the run (GUESSED, to be tested)
+
+One-loop asymptotic freedom gives, per block of scale 3 and in these units, the universal part
+-(11/(3 pi^2)) log 3 = -0.4082 for the sum over many steps; the first step also carries the Wilson-action
+ultraviolet constant (row 1770's dyadic value is -1.418 against a universal -0.2575). So I expect J^(1) clearly
+negative, of size about 1, and a second increment nearer -0.4. For compact U(1) (= the neutral colour alone) the
+total over all depths should be near -1/4, almost all of it at step one. These are guesses; the run decides.

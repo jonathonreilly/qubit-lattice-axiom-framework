@@ -656,3 +656,131 @@ L169; in my code the neutral jets are scalar phases). Its numbers do not depend 
   better than 0.01. If so, the second increment is not the Wilson plaquette artifact. What it does contain,
   besides the universal running, is the tadpole of the two compact pin kernels (the pins are Wilson-type
   1 - Re terms with the same coefficient Y); I did not separate that.
+
+Unshifted grid (2026-12-10T11:20Z; torus 64 x 6^3 in four slices, 2560 momenta, 5534 s, peak RSS 2.00 GB;
+`out2_L3_n64_np6_s00_BA0.json`): total g(0.196) = -2.179263 (equal to the 32-cell torus), g(0.098) = -2.158146,
+R(0.196, 0.098) = -2.151107, three-point -2.148248.
+
+### 6.3 Depth two, final tables for the actual block (NUMERIC, guide)
+
+`final_tables.py` (bookkeeping only). Level-2 tori 32 x n_perp^3 (p = 0.393, 0.196) and 64 x n_perp^3 (p = 0.196,
+0.098); the two tori agree at p = 0.196 to 1e-9 in every piece. "3pt" is the two-step Romberg value from the three
+momenta. Without the 80 other aliases of the U-loop.
+
+| n_perp, grid | piece | g(0.393) | g(0.196) | g(0.098) | R(0.196, 0.098) | 3pt |
+|---|---|---|---|---|---|---|
+| 6, unshifted | A principal neutral | -0.140964 | -0.210905 | -0.236960 | -0.245645 | -0.246407 |
+| | A principal charged | -0.745265 | -1.122349 | -1.263099 | -1.310015 | -1.314147 |
+| | B neutral | -0.240593 | -0.086338 | -0.018816 | +0.003692 | +0.006266 |
+| | B charged | -1.008244 | -0.759671 | -0.639271 | -0.599138 | -0.593960 |
+| | total | -2.135066 | -2.179263 | -2.158146 | -2.151107 | **-2.148248** |
+| 6, shifted | A principal neutral | -0.140964 | -0.210905 | -0.236960 | -0.245645 | -0.246407 |
+| | A principal charged | -0.745264 | -1.122347 | -1.263097 | -1.310013 | -1.314145 |
+| | B neutral | -0.240588 | -0.086335 | -0.018813 | +0.003695 | +0.006269 |
+| | B charged | -0.923091 | -0.638795 | -0.505297 | -0.460798 | -0.455249 |
+| | total | -2.049907 | -2.058381 | -2.024166 | -2.012761 | **-2.009532** |
+| 4, unshifted | total | -2.458314 | -2.632684 | -2.659002 | -2.667775 | -2.666239 |
+| 4, shifted | total | -1.947647 | -1.918479 | -1.870738 | -1.854825 | -1.851230 |
+
+| n_perp | mean of the two grids (3pt) | spread | (spread/2)^1.41 |
+|---|---|---|---|
+| 4 | -2.258734 | 0.815 | 0.28 |
+| 6 | -2.078890 | 0.139 | 0.0233 |
+
+Internal consistency: the principal alias of the U-loop must tend to J^(1) as p -> 0. Its three-point value is
+-0.246407 - 1.314146 = -1.560553 against J^(1) = -1.5627 (size-rule table just before 7.2), i.e. 0.002 short, which is the size
+of the remaining p-extrapolation error of that piece. Two independent computations (the depth-one torus
+64 x 8^3 with p down to 0.098 in level-1 units, and the level-1 functional inside the two-layer code at
+p/3 = 0.033 to 0.131) agree to that accuracy.
+
+**Assembly of J^(2) (each line with its source):**
+
+| term | value | basis |
+|---|---|---|
+| mean of the two n_perp = 6 grids, 3pt | -2.0789 | computed |
+| remaining transverse-size effect of the mean | +0.020 +- 0.008 | rule (spread/2)^1.41 = 0.0233, which overshot by factors 0.74 to 0.93 in the four cases where it could be tested (depth one n_perp = 4, 6; twin depth two n_perp = 4, 6); GUESSED transfer |
+| 80 other aliases of the U-loop | -0.008 +- 0.007 | computed at p = 0.393, 0.196 on 96 x 6^3 level-1 cells, limit bracketed between 0 and the one-step Romberg value |
+| p -> 0 beyond three momenta | +- 0.004 | difference of R(0.196, 0.098) and 3pt is 0.003; the neutral total suggests a further +0.002 |
+| **J^(2)** | **-2.067 +- 0.015** | |
+| J^(1) | -1.563 +- 0.002 | section 4 |
+| **J^(2) - J^(1)** | **-0.504 +- 0.015** | |
+
+Without any of the corrections: the two n_perp = 6 grids separately give J^(2) - J^(1) = -0.593 (unshifted) and
+-0.455 (shifted), other aliases included. At depth one and on the twin the two grids always bracketed the limit.
+So the bracket [-0.60, -0.45] rests only on computed numbers plus that bracketing pattern, and the sign does not
+depend on the size correction.
+
+Split of the increment: neutral +0.005 +- 0.004; charged -0.509. In A/B terms: (A principal - J^(1)) = +0.002
+(extrapolation residue, should be 0), other aliases -0.008, V-loop B = +0.006 (neutral) - 0.525 + 0.020 = -0.499.
+So the second increment is the charged V-loop: the fluctuation determinant of the level-1 link field in the
+tree action induced by the first block, with all induced vertices.
+
+For orientation (GUESSED, not used): the one-loop running in these units is -(11/(3 pi^2)) log L per block,
+-0.408 for L = 3 and -0.2575 for L = 2. The second increments found are -0.504 (L = 3) and -0.313 (L = 2 twin),
+ratios 1.24 and 1.22; the first increments are -1.563 and -1.375, ratios 3.8 and 5.3. So after the first step,
+which carries the Wilson ultraviolet constant, the increment is already within a quarter of the universal
+value in both blocks. I have no argument for the common ratio.
+
+Cost of the depth-two calculation as run: 0.72 s per (momentum, p) evaluation (2796 s for 1280 momenta and three
+p values), peak RSS 2.0 GB, about 3.4 hours of single-thread time for the four n_perp = 6 runs (4056 s + 8013 s), 39 minutes for the
+other aliases (800 s + 1556 s). What a further size would cost: torus 64 x 8^3, unshifted 75 classes (4800 momenta, 2.9 h),
+shifted 40 classes (2560 momenta, 1.5 h; started 2026-12-10T11:21Z as `job8.sh`, reported below if it finishes).
+
+## 9. Summary against the brief (written 2026-12-10T11:22Z)
+
+**Answer to the question (NUMERIC guide, one loop, not a proof step).**
+One exact SU(2) seven-path block lowers the stiffness: D_1 - Y = J + R with J = -1.563 +- 0.002
+(J_par = -0.2468, J_perp = -1.316) and |R| < 2^(-2^40) by row 2389. The effect persists in the induced action at
+the next block: the one-loop coefficient of the two-layer law is J^(2) = -2.067 +- 0.015, so the order-one part
+of D_2 - D_1 is -0.504 +- 0.015 (bracket from the two grids alone: [-0.60, -0.45]).
+
+Item by item:
+
+1. Registration and controls. Registered in section 2 before any charged number; amended once (compatible
+   momenta) after control C5 failed, before the charged number of the block was read. Controls: C0 jets against
+   autograd; C1 unit tree stiffness at both depths; C2 and C6 two data paths (brute-force exact action against the
+   Bloch formula) at depth one and two, with cosine and sine waves; C3 the row 1770 benchmark (-1.41823 inside
+   [-1.41840, -1.41787]); C4 the neutral coefficient -0.24676 inside [-27/100, -919/4050] and equal to the
+   independent evaluation of (7) to 5e-6, with the projection identity to 1e-13; C5 tree independence at both
+   depths (1e-12). Two failures were recorded and resolved: C5 (incompatible momenta) and a driver cache bug at
+   depth two (alias relabelling).
+2. Full J: section 4. Signed terms: neutral -0.2468; charged K'' trace -907.04, charged square +905.73 (tree gauge);
+   resolutions n_perp = 4, 6, 8 with shifted and unshifted grids; time 40 s to 370 s, memory 0.4 to 0.8 GB.
+   Separated errors: rounding uncontrolled (doubles; about 12 digits remain after the cancellation); transverse
+   momentum sum 0.002; p-extrapolation 1e-4; no unevaluated contraction (the determinant form contains all seven
+   connected contractions; checked against the exact action by C2).
+3. Two-layer law: sections 5 and 6. All V modes kept, both gauge redundancies fixed by trees, determinant and
+   induced vertices inside the V-loop term B. Nothing was replaced by a fitted Wilson action. No mixed term is
+   missing at one loop. What is missing: (a) any bound on the depth-two remainder beyond one loop (the rho of
+   row 2389 is a depth-one statement); (b) a third transverse size for both grids (cost 4.4 h, 2.0 GB);
+   (c) the 80 other aliases at p = 0.098 (cost about 40 minutes per grid); (d) controlled rounding.
+4. Favourable-guide criteria: J < 0 with margin 1.56 against variation 0.002: met. Second negative increment
+   persisting under refinement, with margin above the observed variation: the increment is negative on all four
+   n_perp = 4 and 6 grids and at all three momenta; the worst single n_perp = 6 grid gives -0.455 against a spread
+   of 0.139 between the grids: met, with the reservation that the mean moved by 0.18 between n_perp = 4 and 6.
+   No sign is masked by a systematic error at either depth.
+5. Commuting colour: section 8. Step one: 16 percent of J is the compact-U(1) plaquette tadpole. Step two: the
+   commuting-colour increment is +0.005 +- 0.004, so the second increment is entirely non-commuting. A lattice
+   artifact that survives the comparison is the charged share of the plaquette tadpole (-0.166 at step one;
+   ARGUED to cancel in the increment) and the tadpole of the compact pin kernels (not separated).
+6. Scale and coefficient actually measured: the p -> 0 coefficient of [H(p) - H(0)]/(4 sin^2(p/2)) on the
+   direction-2 colour wave with momentum along direction 1, in units where the bare coefficient of q(U_p) is Y;
+   depth one at level-1 momenta down to p = 0.098 on 64 x 8^3 cells; depth two at level-2 momenta down to
+   p = 0.098 on 64 x 6^3 level-2 cells (fine lattice 576 x 54^3).
+7. Certificate: section 7. Not produced. Real-space approximate inverse: measured residual 7.9 at the largest
+   radius that fits in memory, radius 17 needed (0.7 TB): not realistic. Node sum with a strip bound: 28,392
+   nodes if the strip constant were proved at its sampled size, 7.9 million with a hand bound of row 1770's
+   quality. First unpriced term: the proved strip bound for this block.
+
+**What this guide suggests for the choice of a proof calculation (my reading, GUESSED).** The sign needed by
+row 2389 has a margin of 1.5, seven times its neutral part, so a certificate does not need accuracy; it needs
+(i) the smooth-gauge background to remove the 907 - 906 cancellation and (ii) a strip bound. The second step is
+dominated by the V-loop, so a proof of a repeatable decrement has to control the charged fluctuation determinant
+of the blocked field in the induced action, not a bare Wilson quantity.
+
+**Status labels.** PROVED in this file: nothing new. ARGUED: the formulas of sections 2, 3, 5 (each tested
+numerically against the exact action), the split h^(2) = A + B, the invariance under abelian background gauge
+changes, the transfer of (5) to the two-layer law. NUMERIC: every number. CITED: rows 1770, 2189, 2389 as
+marked. Not checked by any second party or provider.
+
+RESULT (provisional, replaced when the last refinement run ends): NUMERIC GUIDE, nothing proved. One-loop coefficients for the exact seven-path side-3 SU(2) block at Y = 2^(2^41): depth one J = -1.563 +- 0.002 (J_par = -0.2468, J_perp = -1.316; so J_perp < 919/4050 holds numerically with room 1.54); two-layer law J^(2) = -2.067 +- 0.015, order-one part of D_2 - D_1 = -0.504 +- 0.015 (grid bracket [-0.60, -0.45]), all of it in the charged V-loop; commuting-colour share 16 percent at step one, zero within 0.01 at step two. Controls C0-C6 pass (two recorded failures resolved). Open: no rounding control, no bound on the depth-two remainder beyond one loop, third transverse size, and no certificate (first unpriced term: a proved strip bound for this block).

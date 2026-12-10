@@ -380,3 +380,36 @@ peak RSS 1.85 GB, vertex construction 23 s):
 Tree control at these momenta: T_2/w = 0.754, 0.924. Observation: A and B separately move strongly with p
 (the split between "smooth lift" and "V fluctuation" depends on p), their sum is nearly flat. So the p -> 0 limit
 is read from the total, and the A/B split is reported only as bookkeeping.
+
+Second run (2026-12-10T05:29Z; n_perp = 4, unshifted; 576 momenta, 1240 s, peak RSS 1.86 GB):
+
+| piece | g(0.393) | g(0.196) | R |
+|---|---|---|---|
+| A principal alias, neutral | -0.140964 | -0.210905 | -0.234218 |
+| A principal alias, charged | -0.745499 | -1.122667 | -1.248389 |
+| B (V-loop), neutral | -0.240613 | -0.086355 | -0.034936 |
+| B (V-loop), charged | -1.331238 | -1.212757 | -1.173264 |
+| total neutral | -0.381577 | -0.297260 | -0.269154 |
+| total charged | -2.076737 | -2.335424 | -2.421653 |
+| total (without the other aliases) | -2.458314 | -2.632684 | -2.690807 |
+
+The two n_perp = 4 grids differ by 0.78 in the total (all of it in the charged V-loop): at this transverse size the
+V-loop is not converged. Mean of the two grids: -2.300. The neutral total is the same on both grids to 3e-5.
+
+Other aliases of the U-loop (2026-12-10T05:51Z; 80 aliases, level-1 torus 96 x 6^3, shifted; 800 s, 1.35 GB):
+neutral g = -0.023538, -0.008914 (R -0.004039); charged g = -0.075890, -0.028735 (R -0.013016).
+They fall roughly like p^1.4 between the two momenta, so their p -> 0 limit is between about 0 and -0.013;
+I carry -0.006 +- 0.007 (charged) and -0.002 +- 0.002 (neutral). (L = 2 twin, three momenta: -0.0027 and -0.0009.)
+
+L = 2 twin of the same two-layer law (49 free links per cell, 833 per level-2 cell; all 16 aliases; torus
+32 x n_perp^3; three momenta 0.785, 0.393, 0.196 and two Romberg steps), for comparison:
+
+| n_perp | shift | A principal (par / perp) | A other (par / perp) | B (par / perp) | total J^(2) |
+|---|---|---|---|---|---|
+| 4 | 0 | -0.23903 / -1.11262 | -0.00093 / -0.00270 | +0.00263 / -0.70919 | -2.06184 |
+| 4 | 1/2 | -0.23903 / -1.10152 | -0.00093 / -0.00270 | +0.00266 / -0.19617 | -1.53769 |
+| 6 | 0 | -0.23903 / -1.10687 | -0.00093 / -0.00270 | +0.00264 / -0.38993 | -1.73682 |
+| 6 | 1/2 | -0.23903 / -1.10645 | -0.00093 / -0.00270 | +0.00265 / -0.31151 | -1.65821 |
+
+Depth one for the same L = 2 seven-path block (torus 64 x 6^3, unshifted): J_par = -0.24403, J_perp = -1.14266,
+J^(1) = -1.38669. Means of the two grids at depth two: -1.7998 (n_perp = 4), -1.6975 (n_perp = 6).

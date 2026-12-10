@@ -473,3 +473,43 @@ mean(6) - mean(8) is -0.0086. So the rule is confirmed on the twin at depth two,
 Result for the twin (NUMERIC): J^(2) = -1.688 +- 0.002, J^(1) = -1.375 +- 0.001,
 **J^(2) - J^(1) = -0.313 +- 0.003** (neutral part +0.0067, charged part -0.320). Its Romberg rows over
 p = 0.785, 0.393, 0.196 move by 0.0007 in the last step.
+
+**C6 with a sine mode: PASS (2026-12-10T08:06Z).** L = 2 twin, level-2 torus 3 x 1 x 1 x 1, p = 2 pi/3, 7497 real
+coordinates, cosine and sine waves added: brute force h_par = -0.302653010, h_perp = -1.400971622; Bloch formula
+(dense and structured) -0.302653021 and -1.400971690. Differences 1.1e-8 and 6.8e-8.
+(A: -0.052703 / -0.146820; B: -0.249950 / -1.254152.)
+
+## 7. Price of a certificate for the first sign (J < 0 at depth one)
+
+What has to be certified: J_perp < 919/4050 - rho = 0.2269 (redo-2022-1, first unproved step). The numerical
+value is J_perp = -1.316, so the available margin is 1.54. The obstacle is not the margin, it is the form of the
+number: in the tree gauge it is the difference of two traces of size 907 (charged K'' part) and 906 (square part).
+
+### 7.1 The route named in the brief: a finite approximate inverse in real space (attempted; NUMERIC)
+
+`cert_resid.py 10 4 8`, log `out_cert_resid_N10.log` (the run finished its measurements and then failed while
+writing its JSON summary, on an integer type; the script is fixed, the numbers below are from the log).
+P_R = inverse kernel of K on the 10^4 torus truncated to |z|_inf <= R cells; residual E_R = delta - K * P_R on Z^4;
+norm ||E||_nu = max_j sum_z e^{nu |z|_1} sum_i |E_ij(z)| (submultiplicative for matrix convolution kernels).
+Only 8 of the 244 columns were evaluated (three straight links of the direction-2 bond and five random ones), so
+every entry is a LOWER bound for the norm. K has range 2 cells and 369 nonzero offsets were used.
+
+| R | eps = norm of E_R, nu = 0 | nu = 0.25 | nu = 0.5 | norm of P_R, nu = 0 | bytes for the full P_R (doubles) |
+|---|---|---|---|---|---|
+| 1 | 53.5 | 117.7 | 278.8 | 124.7 | 0.04 GB |
+| 2 | 19.8 | 77.2 | 345.8 | 164.3 | 0.30 GB |
+| 3 | 7.94 | 54.1 | 462.7 | 179.5 | 1.14 GB |
+| 4 | 3.84 | 45.6 | 769.0 | 185.5 | 3.12 GB |
+
+Reading. (a) No affordable radius gives eps < 1: at nu = 0 the residual falls by a factor 2.1 to 2.7 per cell and
+needs R >= 6 (13.6 GB) to pass below 1; with the l^1 weight e^{nu |z|_1} it stops falling at nu = 0.25 and grows at
+nu = 0.5 (in four dimensions |z|_1 reaches 4R on the shell, so this weight is the wrong one; a weight in one
+coordinate only would be needed, see 7.2). (b) Propagation: if eps < 1 then
+||C - P|| <= ||P|| eps/(1 - eps), about 185 eps. J is a polynomial of degree at most 4 in C (seven connected
+contractions, redo-2022-1 L225); without credit for the gauge cancellation the two charged traces alone give
+|Delta J| <= about (907 + 2 x 906) x ||C - P||/||C||, so a tolerance of 0.5 on J needs a relative inverse error of
+2e-4, hence eps about 2e-4 and, at the measured rate (ln 2.1 = 0.73 per cell), R = 17 or 18:
+35^4 x 244^2 x 8 bytes = 0.7 TB for P, before the z_1^2 moment (a further factor 2/nu^2) and before the dependence
+of the background a = C Q^dagger b on C. Symmetry (16-fold) brings this to about 45 GB.
+VERDICT for this route: not realistic on this hardware; the measured residual at the largest radius that fits
+under 2 GB (R = 3) is 7.9, and the first radius with eps < 1 does not fit.

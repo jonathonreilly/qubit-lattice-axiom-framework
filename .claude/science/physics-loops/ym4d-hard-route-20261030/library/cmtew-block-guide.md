@@ -492,7 +492,8 @@ writing its JSON summary, on an integer type; the script is fixed, the numbers b
 P_R = inverse kernel of K on the 10^4 torus truncated to |z|_inf <= R cells; residual E_R = delta - K * P_R on Z^4;
 norm ||E||_nu = max_j sum_z e^{nu |z|_1} sum_i |E_ij(z)| (submultiplicative for matrix convolution kernels).
 Only 8 of the 244 columns were evaluated (three straight links of the direction-2 bond and five random ones), so
-every entry is a LOWER bound for the norm. K has range 2 cells and 369 nonzero offsets were used.
+every entry is a LOWER bound for the norm. K has range 1 cell: 21 nonzero cell offsets, 4548 distinct entries
+(counted from the assembled kernel after the run; my first draft of this line had unverified numbers).
 
 | R | eps = norm of E_R, nu = 0 | nu = 0.25 | nu = 0.5 | norm of P_R, nu = 0 | bytes for the full P_R (doubles) |
 |---|---|---|---|---|---|

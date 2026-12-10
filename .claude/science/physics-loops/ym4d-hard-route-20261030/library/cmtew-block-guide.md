@@ -457,3 +457,19 @@ stage: J^(2) = -2.128 (mean) + 0.02 (expected remaining size effect) - 0.008 (ot
 uncertainty I put at 0.03 from the transverse size and a p-extrapolation error not yet measured.
 With J^(1) = -1.563: **J^(2) - J^(1) is about -0.55**; both n_perp = 6 grids separately give a negative increment
 (-0.63 and -0.50), as do both n_perp = 4 grids (-1.13 and -0.35).
+
+**L = 2 twin, completed (2026-12-10T07:40Z).** Two-layer total, torus 32 x 8^3: unshifted -1.696083, shifted
+-1.681750 (B charged -0.34929 / -0.33496; total neutral -0.237311 on both). Depth one, torus 64 x 8^3:
+-1.376212 / -1.373651, J_par = -0.244033.
+
+| L = 2 twin | n_perp = 4 | 6 | 8 |
+|---|---|---|---|
+| depth-two mean of the two grids | -1.7998 | -1.6975 | -1.6889 |
+| spread of the two grids | 0.524 | 0.0786 | 0.0143 |
+| depth-one mean | | (-1.38669 unshifted only) | -1.37493 |
+
+The rule used above for the error of the mean, (spread/2)^1.41, predicts 0.0103 at n_perp = 6; the observed
+mean(6) - mean(8) is -0.0086. So the rule is confirmed on the twin at depth two, with the sign assumed above.
+Result for the twin (NUMERIC): J^(2) = -1.688 +- 0.002, J^(1) = -1.375 +- 0.001,
+**J^(2) - J^(1) = -0.313 +- 0.003** (neutral part +0.0067, charged part -0.320). Its Romberg rows over
+p = 0.785, 0.393, 0.196 move by 0.0007 in the last step.

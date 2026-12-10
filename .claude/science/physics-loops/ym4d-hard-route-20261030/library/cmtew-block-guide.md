@@ -737,8 +737,8 @@ shifted 40 classes (2560 momenta, 1.5 h; started 2026-12-10T11:21Z as `job8.sh`,
 **Answer to the question (NUMERIC guide, one loop, not a proof step).**
 One exact SU(2) seven-path block lowers the stiffness: D_1 - Y = J + R with J = -1.563 +- 0.002
 (J_par = -0.2468, J_perp = -1.316) and |R| < 2^(-2^40) by row 2389. The effect persists in the induced action at
-the next block: the one-loop coefficient of the two-layer law is J^(2) = -2.067 +- 0.015, so the order-one part
-of D_2 - D_1 is -0.504 +- 0.015 (bracket from the two grids alone: [-0.60, -0.45]).
+the next block: the one-loop coefficient of the two-layer law is J^(2) = -2.066 +- 0.012, so the order-one part
+of D_2 - D_1 is -0.503 +- 0.012 (6.4; bracket from the two n_perp = 6 grids alone: [-0.60, -0.45]).
 
 Item by item:
 
@@ -758,12 +758,13 @@ Item by item:
 3. Two-layer law: sections 5 and 6. All V modes kept, both gauge redundancies fixed by trees, determinant and
    induced vertices inside the V-loop term B. Nothing was replaced by a fitted Wilson action. No mixed term is
    missing at one loop. What is missing: (a) any bound on the depth-two remainder beyond one loop (the rho of
-   row 2389 is a depth-one statement); (b) a third transverse size for both grids (cost 4.4 h, 2.0 GB);
+   row 2389 is a depth-one statement); (b) the unshifted grid at the third transverse size (2.9 h, 2.0 GB; the shifted one was run, 6.4);
    (c) the 80 other aliases at p = 0.098 (cost about 40 minutes per grid); (d) controlled rounding.
 4. Favourable-guide criteria: J < 0 with margin 1.56 against variation 0.002: met. Second negative increment
    persisting under refinement, with margin above the observed variation: the increment is negative on all four
    n_perp = 4 and 6 grids and at all three momenta; the worst single n_perp = 6 grid gives -0.455 against a spread
-   of 0.139 between the grids: met, with the reservation that the mean moved by 0.18 between n_perp = 4 and 6.
+   of 0.139 between the grids: met. The mean moved by 0.18 between n_perp = 4 and 6; the shifted n_perp = 8 run then
+   landed within 0.001 of the value predicted from the n_perp = 6 pair (6.4).
    No sign is masked by a systematic error at either depth.
 5. Commuting colour: section 8. Step one: 16 percent of J is the compact-U(1) plaquette tadpole. Step two: the
    commuting-colour increment is +0.005 +- 0.004, so the second increment is entirely non-commuting. A lattice
@@ -789,4 +790,29 @@ numerically against the exact action), the split h^(2) = A + B, the invariance u
 changes, the transfer of (5) to the two-layer law. NUMERIC: every number. CITED: rows 1770, 2189, 2389 as
 marked. Not checked by any second party or provider.
 
-RESULT (provisional, replaced when the last refinement run ends): NUMERIC GUIDE, nothing proved. One-loop coefficients for the exact seven-path side-3 SU(2) block at Y = 2^(2^41): depth one J = -1.563 +- 0.002 (J_par = -0.2468, J_perp = -1.316; so J_perp < 919/4050 holds numerically with room 1.54); two-layer law J^(2) = -2.067 +- 0.015, order-one part of D_2 - D_1 = -0.504 +- 0.015 (grid bracket [-0.60, -0.45]), all of it in the charged V-loop; commuting-colour share 16 percent at step one, zero within 0.01 at step two. Controls C0-C6 pass (two recorded failures resolved). Open: no rounding control, no bound on the depth-two remainder beyond one loop, third transverse size, and no certificate (first unpriced term: a proved strip bound for this block).
+### 6.4 Third transverse size, shifted grid (2026-12-10T12:55Z): a test of the size correction
+
+Torus 64 x 8^3 level-2 cells (fine lattice 576 x 72^3), shifted grid, four slices, 2560 momenta, 5525 s, peak RSS
+1.98 GB (`out2_L3_n64_np8_s05_BA0.json`). Total g(0.196) = -2.090350, g(0.098) = -2.059446,
+R(0.196, 0.098) = **-2.049144** (B charged R = -0.497179; neutral total -0.241952 as on every grid).
+No p = 0.393 run exists at this size, so the comparison is made at the R(0.196, 0.098) level.
+
+| shifted grid, R(0.196, 0.098) | n_perp = 4 | 6 | 8 |
+|---|---|---|---|
+| total | -1.854825 | -2.012761 | -2.049144 |
+| step | | -0.157936 | -0.036383 |
+
+- Prediction made in 6.3 before this run: limit = mean(6) + 0.020 = -2.0819 + 0.020 = -2.062 at this Romberg level,
+  and a shifted n_perp = 8 value above it by half the n_perp = 8 spread, about 0.139/6/2 = 0.012: -2.050.
+  Observed: -2.0491. The size correction of 6.3 is confirmed to 0.001.
+- Independent estimate from the shifted sequence alone (steps fall by 4.3; Aitken): -2.0600.
+- Both give the limit -2.061 +- 0.003 at the R(0.196, 0.098) level; the three-point correction measured at
+  n_perp = 6 is +0.003 on both grids, so -2.058 +- 0.005 without the other aliases.
+
+**Final assembly (replaces the table values of 6.3 by 0.001):**
+J^(2) = -2.058 (+- 0.005) - 0.008 (+- 0.007, other aliases) = **-2.066 +- 0.012**;
+J^(1) = -1.563 +- 0.002; **order-one part of D_2 - D_1 = J^(2) - J^(1) = -0.503 +- 0.012** (errors added linearly;
+they are observed movements, not bounds). Charged part -0.508, neutral part +0.005.
+Still not run: the unshifted n_perp = 8 grid (2.9 h, 2.0 GB) and the other aliases at p = 0.098.
+
+RESULT: NUMERIC GUIDE, nothing proved and no proof step. One-loop coefficients for the exact seven-path side-3 SU(2) block at Y = 2^(2^41): depth one J = -1.563 +- 0.002 (J_par = -0.2468 inside the proved interval, J_perp = -1.316, so the open inequality J_perp < 919/4050 of row 2389 holds numerically with room 1.54); two-layer joint law J^(2) = -2.066 +- 0.012, so the order-one part of D_2 - D_1 is -0.503 +- 0.012 (negative on every grid and momentum; bracket from the two n_perp = 6 grids alone [-0.60, -0.45]), all of it in the charged V-loop with induced vertices; the commuting-colour share is 16 percent at step one and zero within 0.01 at step two. Controls passed: tree stiffness at both depths, brute-force exact-action data paths at both depths, the row 1770 benchmark, the neutral identity, tree independence; two failures were found and resolved (incompatible momenta, a driver cache bug). Open: rounding is uncontrolled; the depth-two remainder beyond one loop has no bound; the unshifted third transverse size and the other aliases at the smallest momentum were not run; no certificate was produced (a real-space approximate inverse is unrealistic, residual 7.9 at the largest affordable radius; the node-sum method needs 28,392 to 7.9 million nodes), and its first unpriced term is a proved strip bound for this block.

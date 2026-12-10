@@ -514,3 +514,30 @@ contractions, redo-2022-1 L225); without credit for the gauge cancellation the t
 of the background a = C Q^dagger b on C. Symmetry (16-fold) brings this to about 45 GB.
 VERDICT for this route: not realistic on this hardware; the measured residual at the largest radius that fits
 under 2 GB (R = 3) is 7.9, and the first radius with eps < 1 does not fit.
+
+### 6.1 Smaller external momentum (added 2026-12-10T08:21Z; this changes the interim reading above)
+
+Torus 64 x 4^3, shifted, p = 2 pi m/64, m = 2, 1 (0.196, 0.098); 384 momenta, 819 s, 1.86 GB
+(`out2_L3_n64_np4_s05_BA0.json`). The p = 0.196 values reproduce the 32-cell torus to all six printed digits
+(-1.918479 both), so the length of the torus is not an issue.
+
+| piece | g(0.393) [32] | g(0.196) | g(0.098) [64] | R(0.393, 0.196) | R(0.196, 0.098) |
+|---|---|---|---|---|---|
+| A principal, neutral | -0.140964 | -0.210905 | -0.236960 | -0.234218 | -0.245645 |
+| A principal, charged | -0.745036 | -1.122038 | -1.262759 | -1.247705 | -1.309665 |
+| B, neutral | -0.240582 | -0.086329 | -0.018806 | -0.034911 | +0.003701 |
+| B, charged | -0.821064 | -0.499208 | -0.352214 | -0.391922 | -0.303216 |
+| total neutral | -0.381546 | -0.297233 | -0.255766 | -0.269129 | -0.241944 |
+| total charged | -1.566101 | -1.621246 | -1.614972 | -1.639627 | -1.612881 |
+| total | -1.947647 | -1.918479 | -1.870738 | -1.908756 | -1.854825 |
+
+Three-point Romberg for the total: -1.851230. So p = 0.393 is outside the range where one Romberg step is
+accurate: the estimate from (0.393, 0.196) was 0.054 too negative on this grid, half of it in the neutral total
+(which does not depend on the transverse grid) and half in the charged total. Tree control T_2/w = 0.980 at
+p = 0.098. Consequences: (i) the interim number -0.55 above is too negative by about 0.05; (ii) the matching runs at
+n_perp = 6 (both grids, split into slices to stay under the memory cap) are queued as `job7.sh`; (iii) the neutral
+two-layer total is -0.2419 (R(0.196, 0.098)) against J_par = -0.2468 at depth one, a neutral increment of about
++0.005, as in the L = 2 twin (+0.0067): the commuting-colour second increment is zero within 0.01.
+
+Process note: to test the slicing of the driver before queuing two hours of runs I ran three 14-second L = 2 jobs
+while the 64 x 4^3 unshifted run was in progress (a second short overlap of numeric jobs).

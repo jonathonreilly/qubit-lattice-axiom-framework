@@ -180,3 +180,61 @@ amplitude t, so K' and K'' are exact to rounding; no finite difference in t ente
   the charged part at n_k = 8 is of order 1e-3 to 1e-2 for this block, not negligible; refined below with
   smaller p and larger n_k. Observation: the two charged pieces are -290.4 and +289.3 (p^2 coefficients) and
   cancel to -1.17; any termwise bound loses a factor 250.
+- **C2 two data paths: PASS.** Coarse torus 4 x 1 x 1 x 1 (fine 12 x 3 x 3 x 3), p = 2 pi/4, L = 3, seven paths,
+  2928 real coordinates. Path (i): Newton minimiser of the exact quaternion action for V = exp(+-delta b T)
+  (gradient 1e-16, minimiser stays in the Cartan circle, angle/delta agrees with a = C Q^dagger b to 7e-6 = O(delta^2)),
+  autograd Hessian of all three colours, second difference of the log determinants at delta = 0.02, 0.04 with one
+  Richardson step, real and imaginary wave added. Path (ii): the Bloch formula of section 2.1 summed over the four
+  momenta of that torus. Result per cell:
+
+  | | h_par | h_perp |
+  |---|---|---|
+  | brute force | -0.1694290895 | -0.8988394994 |
+  | Bloch formula | -0.1694290897 | -0.8988395489 (K'' part +41.23625171, square part -42.13509126) |
+
+  Differences 1.6e-10 and 5.0e-8 (registered tolerance 1e-5). The same test for the L = 2 seven-path block
+  (4 x 1 x 1 x 1): -0.1672996608 / -0.6723506421 against -0.1672996610 / -0.6723506745.
+  Scope of C2: it fixes signs, factors, the minimiser background, the polar jets and the square term at a
+  non-small compatible momentum (pi/2), with zero transverse cell momentum. Transverse Bloch phases are tested by C3.
+- **C4 neutral colour: PASS.** Independent evaluation of redo-2022-1 (7) from C alone (`run_C4.py`):
+
+  | n_k | vbar_12 | tr(Q C Q^dagger) per cell | sum_f v_f per cell | Cov sum | J_par by (7) |
+  |---|---|---|---|---|---|
+  | 3 | 0.4987423 | 1.6112586 | 242.3887414 | -0.0234790 | -0.2467624 |
+  | 4 | 0.4987703 | 1.5976392 | 242.4023608 | -0.0235930 | -0.2467637 |
+  | 6 | 0.4987766 | 1.5945821 | 242.4054179 | -0.0236211 | -0.2467637 |
+
+  sum_f v_f = 244 - tr(Q C Q^dagger) holds to 1e-13; 40/81 = 0.49383 <= vbar_12 <= 1/2 and 1 <= tr <= 4 hold.
+  The jet path gives J_par = -0.246759 (torus 64 x 4^3, Romberg over p = 2 pi m/64, m = 8, 4, 2, 1), inside
+  [-0.27, -0.22691], and equal to the (7) value to 5e-6 (the remaining p-extrapolation error).
+  So J_par = -0.24676(1) NUMERIC, and (5/6) vbar_12 = 0.41565.
+- **C5 gauge: FAILED as first run, RESOLVED.** With a second ordered tree (directions reversed) on the n_k = 3
+  grid, h_par agreed to 1e-16 but h_perp differed by 0.0503, 0.0175, 0.0048, 0.0012 at p = 0.4, 0.2, 0.1, 0.05
+  and by 3e-13 at p = 0 (the two charged pieces differ by 42 between the trees). Cause: p in {0.4, ...} does not
+  fit the n_k grid, so the grid sum is not the determinant of any torus and is not gauge invariant; the defect is
+  about 0.4 p^2, i.e. 0.4 in J at n_k = 3. Test of the diagnosis: at torus-compatible momenta p = 2 pi/3 (n_k = 3)
+  and p = 2 pi/4 (n_k = 4), three different trees give h_perp = -0.584315583780 and -0.549446784950 to all printed
+  digits, while the pieces differ (K'' part 24.08 / 21.57 / 51.20). PASS at compatible momenta.
+
+**Amendment to the registration (2026-12-10T04:2xZ, made after C5 and before reading the charged number of the
+seven-path block).** The meshes of 2.2 are replaced by actual tori: cell-momentum grid n_1 x n_perp^3 with
+n_1 = 64 along the wave, and the compatible momenta p = 2 pi m/64, m = 8, 4, 2, 1 (0.785, 0.393, 0.196, 0.098),
+Romberg in p^2; n_perp in {4, 6, 8, 10}, and for each n_perp a second run with the transverse grid shifted by half a
+step (a torus with a constant abelian holonomy; still an exact determinant, so still tree independent). Registered
+error estimates: (a) movement with n_perp and the difference shifted/unshifted; (b) movement along the Romberg row.
+This is what the brief asks for ("bulk limit at compatible nonzero p followed by p -> 0"); my first registration
+did not respect it. The n_k tables of C3 above used incompatible p and are superseded by:
+
+- **C3 again, compatible momenta (L = 2 straight block, torus 64 x n_perp^3): PASS.**
+
+  | n_perp | shift | J_par | J_perp | J |
+  |---|---|---|---|---|
+  | 4 | 0 | -0.245799 | -1.379498 | -1.625297 |
+  | 6 | 0 | -0.245797 | -1.194291 | -1.440088 |
+  | 8 | 0 | -0.245797 | -1.175191 | -1.420988 |
+  | 8 | 1/2 | -0.245797 | -1.169683 | -1.415480 |
+
+  Mean of the two n_perp = 8 runs: J = -1.41823, inside row 1770's [-1.41840, -1.41787]; J_par against
+  -0.2458100507: 1.3e-5 off (Romberg row -0.242687, -0.245648, -0.245781, -0.245797 still moving in the fifth digit).
+  Lesson for the main run: the charged part has a transverse finite-size error of 0.2 at n_perp = 4, 0.02 at 6,
+  0.003 at 8 (correlation length of K about 1.8 cells), of opposite sign on the shifted grid.

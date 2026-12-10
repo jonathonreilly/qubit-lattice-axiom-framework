@@ -620,3 +620,38 @@ RSS 2.00 GB; `out2_L3_n64_np6_s05_BA0.json`): total g(0.196) = -2.058381 (equal 
 g(0.098) = -2.024166, R(0.196, 0.098) = -2.012761, three-point Romberg with g(0.393) = -2.049907: **-2.009531**.
 Pieces at R(0.196, 0.098): A principal -0.245645 / -1.310013, B +0.003695 / -0.460798, total neutral -0.241951,
 total charged -1.770811.
+
+## 8. How much of the signal is commuting-colour (written 2026-12-10T09:57Z; neutral numbers are final)
+
+The neutral colour is exactly the compact U(1) calculation for the same block, pins and paths (redo-2022-1
+L169; in my code the neutral jets are scalar phases). Its numbers do not depend on the transverse grid
+(equal to 3e-5 on all five grids), so they are the best-controlled numbers in this file.
+
+| | depth one | depth two (total) | increment |
+|---|---|---|---|
+| neutral, L = 3 | -0.24676 | g = -0.38156, -0.29724, -0.25578 at p = 0.393, 0.196, 0.098 | |
+| | | R(0.196, 0.098) = -0.24196; three-point -0.24016; rational fit J + c p^2/(1 + p^2/m) about -0.238 | |
+| | | plus other aliases -0.002 +- 0.002 | +0.005 +- 0.004 |
+| neutral, L = 2 twin | -0.24403 | -0.23731 (three momenta) | +0.0067 |
+| charged, L = 3 | -1.316 | see section 9 | see section 9 |
+| charged, L = 2 twin | -1.1309 | -1.4516 | -0.3207 |
+
+- First step: the commuting-colour part is -0.247, 16 percent of J^(1) = -1.563. It is a pure lattice artifact
+  in the sense that compact U(1) has no running: it is the plaquette tadpole -vbar_12/2 = -0.2494 corrected by
+  +0.0026 from the polar mean (control C4).
+- Second step: the commuting-colour increment is +0.005 +- 0.004 (L = 3) and +0.007 (L = 2 twin): zero within
+  0.01 and of the opposite sign. So none of the second negative increment occurs in the commuting-colour
+  calculation; all of it is in the two charged colours.
+- An ultraviolet artifact that survives this comparison at step one: by (5) of redo-2022-1 the Wilson quartic
+  term contributes -(5/6) vbar_12 = -0.4157 to J^(1); -0.2494 of it is the neutral tadpole above and
+  -(1/3) vbar_12 = -0.1663 sits in the charged colours (colour factor 2/6 of the same tadpole). So of
+  J_perp = -1.316, -0.166 is the same plaquette tadpole seen through the other two colours, and
+  J_g - J_par(geodesic part) = -1.150 is the rest (pin, Haar and cubic-vertex terms; not separated further).
+- ARGUED, not computed: the same identity should hold for the two-layer law with vbar_12 replaced by the
+  plaquette variance of the joint Gaussian (the proof of (5) uses only the change -sum_f |dX_f|^4/24 of the
+  score, Wick's rule, and the convergence of the fine minimiser's curl to that of the smooth lift). That
+  variance is fixed by a trace identity up to the pinned directions, sum_f v_f = 81 x 244 - tr(Q_1 C_J Q_1^dagger)|_UU,
+  so it differs from the depth-one value by O(1/81); the plaquette tadpole then cancels in J^(2) - J^(1) to
+  better than 0.01. If so, the second increment is not the Wilson plaquette artifact. What it does contain,
+  besides the universal running, is the tadpole of the two compact pin kernels (the pins are Wilson-type
+  1 - Re terms with the same coefficient Y); I did not separate that.

@@ -621,7 +621,7 @@ g(0.098) = -2.024166, R(0.196, 0.098) = -2.012761, three-point Romberg with g(0.
 Pieces at R(0.196, 0.098): A principal -0.245645 / -1.310013, B +0.003695 / -0.460798, total neutral -0.241951,
 total charged -1.770811.
 
-## 8. How much of the signal is commuting-colour (written 2026-12-10T09:57Z; neutral numbers are final)
+## 8. How much of the signal is commuting-colour (written 2026-12-10T09:56Z; neutral numbers are final)
 
 The neutral colour is exactly the compact U(1) calculation for the same block, pins and paths (redo-2022-1
 L169; in my code the neutral jets are scalar phases). Its numbers do not depend on the transverse grid
@@ -646,7 +646,8 @@ L169; in my code the neutral jets are scalar phases). Its numbers do not depend 
   term contributes -(5/6) vbar_12 = -0.4157 to J^(1); -0.2494 of it is the neutral tadpole above and
   -(1/3) vbar_12 = -0.1663 sits in the charged colours (colour factor 2/6 of the same tadpole). So of
   J_perp = -1.316, -0.166 is the same plaquette tadpole seen through the other two colours, and
-  J_g - J_par(geodesic part) = -1.150 is the rest (pin, Haar and cubic-vertex terms; not separated further).
+  J_perp + 0.166 = -1.150 is the charged part of the geodesic-action coefficient J_g = J + 0.4157 = -1.147
+  (pin, Haar and cubic-vertex terms; not separated further; the neutral part of J_g is +0.0026).
 - ARGUED, not computed: the same identity should hold for the two-layer law with vbar_12 replaced by the
   plaquette variance of the joint Gaussian (the proof of (5) uses only the change -sum_f |dX_f|^4/24 of the
   score, Wick's rule, and the convergence of the fine minimiser's curl to that of the smooth lift). That

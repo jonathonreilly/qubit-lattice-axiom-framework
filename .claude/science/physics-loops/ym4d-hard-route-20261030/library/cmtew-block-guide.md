@@ -216,7 +216,7 @@ amplitude t, so K' and K'' are exact to rounding; no finite difference in t ente
   and p = 2 pi/4 (n_k = 4), three different trees give h_perp = -0.584315583780 and -0.549446784950 to all printed
   digits, while the pieces differ (K'' part 24.08 / 21.57 / 51.20). PASS at compatible momenta.
 
-**Amendment to the registration (2026-12-10T04:2xZ, made after C5 and before reading the charged number of the
+**Amendment to the registration (written 2026-12-10T04:16Z, made after C5 and before reading the charged number of the
 seven-path block).** The meshes of 2.2 are replaced by actual tori: cell-momentum grid n_1 x n_perp^3 with
 n_1 = 64 along the wave, and the compatible momenta p = 2 pi m/64, m = 8, 4, 2, 1 (0.785, 0.393, 0.196, 0.098),
 Romberg in p^2; n_perp in {4, 6, 8, 10}, and for each n_perp a second run with the transverse grid shifted by half a

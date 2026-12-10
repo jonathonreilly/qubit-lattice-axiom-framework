@@ -31,6 +31,11 @@ Plan, one step per response, each appended here before the next:
 
 Status of each step is recorded in its own section below as it is done.
 
+Reading guide (added at the end): the file is a chronological record. Final numbers: depth one in section 4,
+depth two in section 6.3, commuting colour in section 8, certificate price in section 7, summary in section 9.
+Interim readings in sections 5 and 6 are superseded where a later subsection says so.
+Subsections 6.1 to 6.3 sit after sections 7 and 8 because they were appended when their runs finished.
+
 ## 1. Repo search (done 2026-12-10T04:01Z, before any derivation)
 
 Searched this checkout only (`library/open-core.md`, FINISH rows by number, the named source files).
@@ -360,6 +365,7 @@ from this; refined runs are in the queue.
 ## 6. Depth two: results for the actual block (L = 3, seven paths) (NUMERIC, guide; filled in as runs finish)
 
 Production queue `ym4d-cmtew-block-guide/job2.sh`, outputs `out2_L3_*.json`; reader `show2.py`.
+(Final tables and the assembled number are in 6.3; the runs below are listed in the order they finished.)
 Level-2 torus 32 x n_perp^3 cells (fine lattice 288 x (9 n_perp)^3), compatible p = 2 pi m/32, m = 2, 1
 (0.393, 0.196), transverse-momentum classes with multiplicities. g(p) = [h(p) - h(0)]/w(p); "R" = one Romberg step.
 Each (k, p) evaluation: 81 inversions of 244 x 244 (shared), sparse joint vertices with about 3.6e5 nonzeros.

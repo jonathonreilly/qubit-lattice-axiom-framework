@@ -137,3 +137,46 @@ One-loop asymptotic freedom gives, per block of scale 3 and in these units, the 
 ultraviolet constant (row 1770's dyadic value is -1.418 against a universal -0.2575). So I expect J^(1) clearly
 negative, of size about 1, and a second increment nearer -0.4. For compact U(1) (= the neutral colour alone) the
 total over all depths should be near -1/4, almost all of it at step one. These are guesses; the run decides.
+
+## 3. Controls at depth one (NUMERIC; run before any charged number of the seven-path block was read)
+
+Code: `ym4d-cmtew-block-guide/blockjet.py` (jet algebra, geometry, Bloch assembly), `brute.py` (torch autograd
+data path), `run_J.py`, `t_basic.py`, `t_C0.py`. Outputs `out_*.json` in the same folder.
+
+**How the Hessians are built (ARGUED, then tested by C0).** With T = i and a charged fluctuation X = psi j, a link
+is U* exp(X) = (e^{i alpha}(1 - |psi|^2/2)) + (e^{i alpha} psi) j to second order, its inverse is
+(e^{-i alpha}(1 - |psi|^2/2)) - (e^{i alpha} psi) j. Writing a quaternion as z + lambda j with
+z = z_0 + sum Z_ab psi_a conj(psi_b), lambda = sum lam_a psi_a, the product rule is
+(z_0 z_0', z_0 lam' + conj(z_0') lam, z_0' Z + z_0 Z' - lam (x) conj(lam')). A plaquette contributes the Hermitian
+form H = -(Z^T + conj Z). A pin with A = sum_i omega_i P_i = (A_0 + Z_A, lam_A), rho = |A_0|, G = V^{-1} A,
+c = Re(G_0)/rho contributes
+H = -(Z_G^T + conj Z_G)/rho + (c/rho^2) [ (conj(A_0) Z_A)^T + conj(conj(A_0) Z_A) ] + (c/rho^2) conj(lam_A) lam_A^T,
+which includes both derivatives of the polar normalisation 1/|A|. The neutral colour uses cos(theta_f) (d phi)^2
+and the Hessian of 1 - cos(arg A - beta). Every coefficient is carried as a degree-2 polynomial in the background
+amplitude t, so K' and K'' are exact to rounding; no finite difference in t enters the Bloch path.
+
+- **C0 algebra: PASS (criterion restated).** Random real abelian background on the n = 2 torus, random V angles;
+  autograd Hessian of the exact quaternion action against H_0 + t H_1 + t^2 H_2 from the jets. The registered
+  criterion "difference < 1e-8" was wrong as written: the difference is the t^3 remainder. Correct test: the residual
+  divided by t^3 is constant. L = 3 (1464 coordinates): charged residual/t^3 = 41.589, 41.626, 41.636 at
+  t = 0.04, 0.02, 0.01 (residual 4.2e-5 at t = 0.01; dropping the t^2 term gives 4.3e-3, dropping both 6.3e-2);
+  neutral residual 7.3e-7 at t = 0.01, falling like t^4. L = 2 seven-path: the same (23.63, 23.64, 23.65).
+  Mixed neutral-charged entries and the charged-block asymmetry of the autograd Hessian are < 2e-16.
+- **C1 tree stiffness, depth one: PASS.** L = 3: T(0) = 1.6e-14; T(p)/w(p) = 0.85159, 0.95783, 0.98909, 0.99725 at
+  p = 0.4, 0.2, 0.1, 0.05 (1 - 1.1 p^2). A longitudinal wave gives T = 1.3e-14 (gauge invariance of the tree form).
+  K(k) is Hermitian, smallest eigenvalue seen 0.0237 (generic k), 0.0307 (k = 0), largest 14.65; 244 free links,
+  490 local terms per cell. Zero-background charged and neutral Hessians agree to 1e-16.
+- **C3 benchmark against row 1770: PASS.** L = 2, straight path only, alpha = 1, p in {0.4, 0.2, 0.1}:
+
+  | n_k | J_par (R3) | J_perp (R3) | J (R3) | time for 4 momenta |
+  |---|---|---|---|---|
+  | 4 | -0.2457612 | -1.3060703 | -1.5518315 | 0.3 s |
+  | 6 | -0.2457769 | -1.1809758 | -1.4267526 | 1.4 s |
+  | 8 | -0.2457779 | -1.1726223 | -1.4184003 | 4.3 s |
+
+  Row 1770: J_U(1) = -0.2458100507, J_SU(2) in [-1.41840, -1.41787] (times 4, this row's units). The neutral value
+  agrees to 3e-5, which is the size of the p-extrapolation movement (R2 - R3 = 1.4e-4); the total sits at the
+  lower edge of the interval at n_k = 8 and is still moving up by 0.008 per refinement. So the k-grid error of
+  the charged part at n_k = 8 is of order 1e-3 to 1e-2 for this block, not negligible; refined below with
+  smaller p and larger n_k. Observation: the two charged pieces are -290.4 and +289.3 (p^2 coefficients) and
+  cancel to -1.17; any termwise bound loses a factor 250.

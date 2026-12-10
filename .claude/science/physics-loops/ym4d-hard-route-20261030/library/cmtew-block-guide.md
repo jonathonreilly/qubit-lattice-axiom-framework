@@ -413,3 +413,19 @@ L = 2 twin of the same two-layer law (49 free links per cell, 833 per level-2 ce
 
 Depth one for the same L = 2 seven-path block (torus 64 x 6^3, unshifted): J_par = -0.24403, J_perp = -1.14266,
 J^(1) = -1.38669. Means of the two grids at depth two: -1.7998 (n_perp = 4), -1.6975 (n_perp = 6).
+
+Other aliases again, unshifted grid with alias classes (2026-12-10T06:17Z; level-1 torus 96 x 6^3; 1556 s):
+neutral -0.023539, -0.008914; charged -0.075903, -0.028740. Equal to the shifted run to 1.3e-5, so this piece does
+not depend on the transverse size, and the two reduction modes agree on different grids.
+
+Third run (2026-12-10T06:39Z; n_perp = 6, shifted; 576 momenta, 1260 s, peak RSS 1.93 GB):
+
+| piece | g(0.393) | g(0.196) | R |
+|---|---|---|---|
+| A principal alias, neutral | -0.140964 | -0.210905 | -0.234218 |
+| A principal alias, charged | -0.745264 | -1.122347 | -1.248041 |
+| B (V-loop), neutral | -0.240588 | -0.086335 | -0.034917 |
+| B (V-loop), charged | -0.923091 | -0.638795 | -0.544029 |
+| total neutral | -0.381552 | -0.297239 | -0.269135 |
+| total charged | -1.668355 | -1.761142 | -1.792071 |
+| total (without the other aliases) | -2.049907 | -2.058381 | -2.061206 |

@@ -541,3 +541,74 @@ two-layer total is -0.2419 (R(0.196, 0.098)) against J_par = -0.2468 at depth on
 
 Process note: to test the slicing of the driver before queuing two hours of runs I ran three 14-second L = 2 jobs
 while the 64 x 4^3 unshifted run was in progress (a second short overlap of numeric jobs).
+
+Unshifted companion (2026-12-10T09:01Z; torus 64 x 4^3, 1152 momenta, 2475 s, 1.89 GB):
+total g(0.196) = -2.632684 (again equal to the 32-cell torus), g(0.098) = -2.659002, R(0.196, 0.098) = -2.667775,
+three-point Romberg -2.666240 (the earlier R(0.393, 0.196) was -2.690807). Neutral total R = -0.241968 (as on the
+shifted grid); charged total R = -2.425807; B charged g = -1.212757, -1.139765, R = -1.115434.
+So at n_perp = 4 the three-point values are -2.6662 (unshifted) and -1.8512 (shifted), mean -2.2587; the
+p-correction is +0.025 on one grid and +0.058 on the other, so it cannot be transferred between grids and the
+n_perp = 6 runs at p = 0.098 are needed (running).
+
+**C5 at depth two: PASS (2026-12-10T09:02Z).** L = 2 twin, level-2 torus 8 x 2^3, all aliases, three different
+ordered trees (used at both levels): h_par = -0.154979986432 and h_perp = -0.438040017459 / ...458 / ...458 at
+p = 2 pi/8, and h_perp(0) = 1.287240685505 for all three; A and B agree separately (-0.161208, -0.276832).
+(The large h_perp(0) on this tiny torus is the response to a constant holonomy; it is common to both sides of
+the subtraction and vanishes in the bulk: 0.000478 on 64 x 8^3 at depth one.)
+
+Depth-one companion for the size-effect rule (2026-12-10T09:03Z): L = 3, torus 64 x 4^3 shifted gives
+J = -1.480134 (unshifted -1.718664): mean -1.5994, spread 0.2385. Table of the rule "error of the mean of the
+two grids is about (spread/2)^1.41, mean too negative" at depth one:
+
+| n_perp | spread | (spread/2)^1.41 | mean | mean - (-1.5627) |
+|---|---|---|---|---|
+| 4 | 0.2385 | 0.050 | -1.5994 | -0.037 |
+| 6 | 0.0268 | 0.0023 | -1.5648 | -0.0021 |
+| 8 | 0.0036 | 0.0001 | -1.5629 | -0.0002 |
+
+So J^(1) = -1.5627 +- 0.001 (the +- 0.002 of section 4 stands as the stated estimate).
+
+### 7.2 The route that looks realistic: node sums in momentum space with a strip bound (priced; NUMERIC)
+
+This is the method of row 1770 (`library/gap-floor-fl2b-astra62.md` L178-L232), which enclosed the dyadic
+straight block: (i) the periodic integrand is analytic and bounded by M on a strip |Im k_j| <= eta in one
+coordinate at a time; (ii) then the n-node trapezoid rule in that coordinate has error at most
+2M/(e^{n eta} - 1); (iii) the node sum is evaluated with verified linear algebra and the q^2 Taylor coefficient is
+taken exactly (polynomial arithmetic in u = iq) in place of my Romberg steps.
+
+Measured for this block:
+- Node cost in doubles, my implementation: 11 ms per node for a 244 x 244 complex inversion and the traces at
+  five momenta (365 s for 32768 nodes, peak RSS 0.83 GB; the linear algebra itself needs under 10 MB per node).
+- Size of the integrand on the strip (`cert_strip.py 150`, `out_cert_strip.json`): for
+  g-integrand(k) = [f(k, 0.1) - f(k, 0)]/w(0.1), continued to k + i eta e_j (the adjoint vertex continued as the
+  analytic function it is on the real torus), the maximum over 150 random real k is between 91 and 284 for
+  eta = 0, 0.1, ..., 0.5 and j = 1, 2, and max ||C(k + i eta e_j)|| stays between 44.2 and 46.8. Nothing blows up to
+  eta = 0.5. This is a sampled LOWER bound for M, not a bound.
+- If M = 300 at eta = 0.5 were proved, a total quadrature error of 0.1 needs 8M e^{-n/2} < 0.1, n >= 21. With
+  n = 24 and the symmetry classes (13 values per transverse axis, 13 x 91 classes) that is 28,392 nodes:
+  5 minutes in doubles, a few hours with interval or dyadic-integer linear algebra, well under 1 GB.
+- With a hand bound of the quality of row 1770 (there ||C|| < 98000 on the strip against a true size near 45,
+  M < 2^59, tau = 5/3, n = 104) the same 7,887,672 nodes are needed: 24 hours in doubles for 244 x 244 against
+  their 49 x 49, and an estimated 20 to 50 times that for the exact dyadic check (GUESSED factor, not measured).
+
+So the cost is set by one analytic input, not by the margin:
+- **First unpriced item: a proved strip bound** for the seven-path ternary block, i.e. a bound on
+  ||K(k + i eta e_j)^{-1}|| and on the vertex symbols, uniform in the three real coordinates. The route on file is
+  the 4 x 4 low-alias Schur complement (row 1770 (10)), which here needs the 80 high aliases, the detour symbol
+  (1 - w D(theta)) of (2189.6) and the endpoint terms, and the projection from the alias gauge to the ordered tree
+  (rows of up to nine links). I did not attempt it. A computed alternative (a cover of the three real coordinates
+  with interval arithmetic) is three-dimensional and was not priced.
+- Second: the exact q^2 coefficient. My numbers use Romberg steps in p; a certificate needs the analytic
+  second derivative (vertices to second order in u, as in row 1770 (7)-(9)), about three times the node cost.
+- Third: the trusted base. Even 28,392 nodes of 244 x 244 dyadic arithmetic are far beyond kernel `decide`;
+  under GOAL.md the step stays "gap (computation specified, not yet formally checked)" until a checker exists.
+- A way to shrink all three (ARGUED, not run): the determinant is invariant when the abelian background is
+  replaced by a gauge-equivalent one, because U* -> U*^g with g = exp(t lambda T) conjugates the free-link
+  Hessian by a diagonal unitary. In the tree gauge the background jumps at cell faces and the two charged traces
+  are 907 and 906. With the smooth lift as background (non-zero on tree links, fluctuations still only on free
+  links) K' is O(p) and each trace is O(1), so M and the cancellation shrink by two orders of magnitude.
+  This is the first thing I would change before attempting a certificate.
+
+Verdict on the certificate: margin 1.54 is ample; no certificate was produced; the realistic method is the node
+sum, its price is between minutes and tens of CPU-days depending on the quality of the strip bound, and the
+strip bound for this block is the first unpriced term.

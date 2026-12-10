@@ -356,3 +356,27 @@ A principal: par -0.2390, perp -1.1612; A other aliases: par -0.0009, perp -0.00
 B: par +0.0026, perp -1.5481; total J^(2) = -2.949 against J^(1)(L=2 seven-path) = -1.387 at n_perp = 6.
 Transverse size 3 is far too small (the shifted 2^3 grid gives a total charged part of -0.55), so no sign is read
 from this; refined runs are in the queue.
+
+## 6. Depth two: results for the actual block (L = 3, seven paths) (NUMERIC, guide; filled in as runs finish)
+
+Production queue `ym4d-cmtew-block-guide/job2.sh`, outputs `out2_L3_*.json`; reader `show2.py`.
+Level-2 torus 32 x n_perp^3 cells (fine lattice 288 x (9 n_perp)^3), compatible p = 2 pi m/32, m = 2, 1
+(0.393, 0.196), transverse-momentum classes with multiplicities. g(p) = [h(p) - h(0)]/w(p); "R" = one Romberg step.
+Each (k, p) evaluation: 81 inversions of 244 x 244 (shared), sparse joint vertices with about 3.6e5 nonzeros.
+
+First run (written 2026-12-10T05:08Z; n_perp = 4, transverse grid shifted by half a step; 192 momenta, 417 s,
+peak RSS 1.85 GB, vertex construction 23 s):
+
+| piece | g(0.393) | g(0.196) | R |
+|---|---|---|---|
+| A principal alias, neutral | -0.140964 | -0.210905 | -0.234218 |
+| A principal alias, charged | -0.745036 | -1.122038 | -1.247705 |
+| B (V-loop), neutral | -0.240582 | -0.086329 | -0.034911 |
+| B (V-loop), charged | -0.821064 | -0.499208 | -0.391922 |
+| total neutral | -0.381546 | -0.297233 | -0.269129 |
+| total charged | -1.566101 | -1.621246 | -1.639627 |
+| total (without the 80 other aliases of A) | -1.947647 | -1.918479 | -1.908756 |
+
+Tree control at these momenta: T_2/w = 0.754, 0.924. Observation: A and B separately move strongly with p
+(the split between "smooth lift" and "V fluctuation" depends on p), their sum is nearly flat. So the p -> 0 limit
+is read from the total, and the A/B split is reported only as bookkeeping.

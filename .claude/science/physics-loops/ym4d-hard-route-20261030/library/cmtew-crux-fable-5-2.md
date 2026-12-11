@@ -144,3 +144,24 @@ What the kernel checked, exactly:
 
 Notes. (i) The late condition is supplied where row 2344's consumer is used: in `su2_fixed_observable_gap_of_seed` the roots clause gives `betaAt > 0` at late cutoffs and `r >= 1`, `L >= 3`, `k >= 1` give the side (CITED: `ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean` L133-L166). So `OneFoldSA L M g0 r` gives the witnesses, the gap at `gapRate (2^16 r)` and the unique vacuum by composition with that theorem at side 2r. The composition itself is NOT compiled here (it needs the long consumer chain); it is one application of two kernel-checked statements. (ii) The lane file `Stage0.lean` has four declarations that use `sorry` (known; row 1669 names one). None of the nine statements above depends on them: the axiom lists contain no `sorryAx`. (iii) Toolchain 4.33.1, not 4.36.0: the release build is the only place where the Wilson modules compile on this machine.
 
+- Step 5 (04:23Z, date -u): what the core is after Theorem OF.
+
+## 4. The core on one torus (statements; the two inputs are OPEN)
+
+Fix D >= 3 and the torus X_D = D x (2D)^3 (time D, spatial cube B = (2D)^3), at one coupling beta > 0. T is the transfer operator of B, lambda_0 its top eigenvalue.
+
+- (N_D) neutral part: theta^neu(D) = Tr(P_0 T^D)/lambda_0^D - 1, the excited trace of the electrically neutral sector of B at time D, all multiplicities.
+- (T_D) electric part: z_1 = Z^v(X_D)/Z(X_D) for ONE 't Hooft twist v, in the plane spanned by the time axis and one spatial axis.
+
+**Corollary 4.1 (PROVED from Theorem OF and two cited identities).** If theta^neu(D) <= 1/500 and 1 - z_1 <= 1/1000, then theta_3(D) <= 1/200, l_3(D) <= 1/100, Phi_2(2D) <= 1/100. So (N_D) and (T_D) at one side D <= r/(2a), on the cutoffs the family requires, give E(r).
+
+Proof. (a) CITED: `library/cmtev-crux-gpt-6.2-astra.md` L266-L271 (row 2417, checked by row 2420): with z_v = Tr(C_v T^D)/Tr T^D for the eight centre translations C_v, (1/8) sum_v z_v = (1 + theta^neu)/(1 + theta_3(D)). (b) Union bound, PROVED here: the C_v commute with T and with each other, so z_v = sum_e (-1)^(e.v) pi_e with pi_e >= 0 the weight of the electric sector e in the normalized trace, sum_e pi_e = 1. Hence 1 - z_v = 2 Prob(e.v odd) <= 2 sum_{i in v} Prob(e_i odd) = sum_{i in v} (1 - z_{e_i}). The cube B is invariant under permutations of its axes, so the three single-plane ratios are equal to z_1, and sum_v z_v >= 8 - (3 + 6 + 3)(1 - z_1) = 8 - 12 (1 - z_1). (c) So 1 + theta_3(D) <= (1 + 1/500)/(1 - 3/2000) < 1.0036, and l_3(D) <= 2 log(1 + theta_3(D)) < 0.0072 (CITED: row 2325 (A) for the two-sided fold bound). (d) Corollary OF-cube. QED
+
+**Corollary 4.2 (relation to the neutral alternative; PROVED given the cited row).** The excited trace is submultiplicative in time with multiplicities, theta(a + b) <= theta(a) theta(b) (CITED: `lean/gapchain/GapChain/TheoremS.lean` L349-L360, `thermal_add`; the same count applies to the neutral sub-spectrum). So the hypothesis of N(r) of the brief, theta^neu(u) <= 1/2 on the cube of side n at u = floor(n/512), gives theta^neu(n/2) <= 2^-255 on the same cube (n/2 >= 255 u). Therefore, with D = n/2:
+
+  N(r) and (T_D) together give E(r), the full statement (all sectors, unique vacuum), not only one gapped phase of weight 1/8.
+
+The whole difference between N(r) and E(r) is one number: the single twist ratio z_1 on the torus (n/2) x n^3. ARGUED only in one respect: I did not re-derive N(r)'s side conditions (4 | n, n >= 2^70) and use N(r) only as a hypothesis on the neutral trace.
+
+Reading. After Theorem OF the object of "Where the record's routes stop" is: on ONE torus D x (2D)^3 at one physical side, uniformly in the cutoff, (N_D) the neutral excited trace with all multiplicities, and (T_D) one twist ratio. Both are open. Neither is weaker than before in kind; there are fewer of them (one box in place of four; one twist in place of eight).
+

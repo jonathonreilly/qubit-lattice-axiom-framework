@@ -86,3 +86,33 @@ Remarks. (i) The proof of row 2080 bounds each b_k by the full defect of an inte
 
 Mechanism under test: Theorem OF as an implication from (n_i), (c_i). Test: on exactly computable families that satisfy (n_i), (c_i) with all multiplicities (sums of exponentials with integer multiplicities in every direction), compute l_3 and A(2p) in high-precision arithmetic and compare. Families: (F1) G = log(1 + sum_k m_k y_k^(a x y z)), integer m_k >= 1, 0 < y_k < 1 (volume-law excited weights: the exact two-dimensional gauge model and decoupled spectators are of this kind); (F2) G = sum over the 6 coordinate planes of log(1 + m rho^(area of the plane) )-type wrapping terms raised to the transverse number of planes (independent binary planes, the record's screen model of row 2080). FAIL criterion: any sample with max_i l_i <= 1/100 and A(2p) > 68 max_i l_i^2, or e_3 > 37 l^2. A failure means the proof has an error (K2). A pass is a guide only; the Lean check of Section 3 is the proof record.
 
+### 2.4 Falsifier result (run 04:06Z-04:10Z, date -u; guide only)
+
+Script `ym4d-cmtew-crux-fable/of_falsifier.py`, log `of_falsifier.log` (numeric lock held; 212 s; one thread). Part A, exact families in 60-digit arithmetic: 3663 samples with l <= 1/100, 0 failures, largest A(2p)/l^2 = 4.04. Part B, constrained maximization over abstract values of G on the 81 shapes {1,2,4}^4 times p, under non-negativity of every drop and the four uses of Step S of the proof: largest feasible A(2p)/l^2 = 67.724685, against 67.7246 from the proof's chain at l = 1/100. VERDICT PASS. Reading: no counterexample; within the hypotheses the proof uses, the constant 68 cannot be lowered below 67.72 (the optimizer attains the chain). What it does not show: anything about Wilson fields; the abstract class is much larger than the Wilson family.
+
+- Step 3 (04:13Z, date -u): Lean check of Theorem OF.
+
+## 3. Lean check of Theorem OF
+
+File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (SHA-256 7df1c78f2858ce9c662941e1eb2e351cac3cd3f0cd466ed56257cf2e4d5d9925). It imports the record's `GapChain.SeedContraction` (row 2344) and through it `CubicDefect` (row 1930) and `TheoremS` (lane `lean/gapchain`). Compiled on the Mac mini inside the built Sussman-Alpoge release (`lake env lean`, toolchain leanprover/lean4:v4.33.1, the release's own; not 4.36.0), from a scratch copy of the four sources, in import order, each exit code 0, no `sorry`, no `native_decide`, no warning lines; logs kept in the scratch folder only. `#print axioms` output, verbatim:
+
+```
+'GapChain.lastFold_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.FourAxis.contract_lastFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.FourAxis.lastFold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.fold_le_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.phi_double_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.fold_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.phi_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+What the kernel checked, exactly (rule 13 (e)):
+
+- `lastFold_arith`: the real-number arithmetic of 2.2.
+- `FourAxis.contract_lastFold`: Theorem OF for every G with the structure `FourAxis` and every base shape with periods >= 3.
+- `FourAxis.lastFold_le`: the last fold along the last axis is at most A(p).
+- For every abstract `TorusData T` (the hypotheses of `TheoremS.lean`: spectra with multiplicities, the crossing identity, log-convexity, a bulk lower bound) and `T.fold n := 2 T.G n (2n) (2n) (2n) - T.G (2n) (2n) (2n) (2n)`: `fold_nonneg`; `fold_le_phi` (fold n <= phi n); `phi_double_of_fold` (fold n <= l <= 1/100 gives phi (2n) <= 68 l^2 and fold (2n) <= 37 l^2); `fold_iter` (fold (2^k D) <= (37/100)^(2^k)/37); `phi_of_fold` (fold D <= 1/100 gives phi (2D) <= 1/100).
+
+Not yet in the kernel at this step: the Wilson instance of `fold` as two partition functions, and the statement on the Sussman-Alpoge family. Section 3b adds them if the build succeeds.
+

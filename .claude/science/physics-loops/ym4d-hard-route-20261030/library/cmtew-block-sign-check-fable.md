@@ -165,3 +165,31 @@ These are finite Parseval sums, so the grid value is exact once $L\ge4$. $D_0$ i
 | 8 | $-0.604152$ | $0.280544$ | $0.179559$ | $0.773146$ | $-0.602708$ | $0.585973$ | $0.378417$ | $0.391574$ | $-1.8\cdot10^{-3}$ |
 
 "Identity residual" is $\langle g'\rangle-[t(A_0')+I'-\|H_s\|^2-\|Z+D'\|^2]$; the same number comes out for the completed form $t(A_{\rm src})+c_L+I'-\|H_s\|^2-\|Z+D'-\mathcal T\|^2$. Both identities use integrations by parts in $k$, so they hold for the integral and not for a coarse grid; the residual falls by a factor 55 from $L=4$ to $L=8$. The certified trace centre is $T=-0.6024918$ with error $0.00154$; my grid values $-0.603611$, $-0.602708$ approach it (finer grids in section 4.6). The certified quadratic price $i_*=0.695236$ is above $\tfrac14\|C'F\|^2\approx0.39$.
+
+- 2026-12-11T00:48Z. Grids at L = 12 done for both code layers; controls 6 (fibrewise determinant identity, Ward identity, eigenvalue scan) done; section 4.6. Archive extracted to a private scratch folder (SHA-256 matches the note); endpoint theorems read.
+
+**4.6 Finer grids and three more controls (CHECKED, floats; `logs/t05_L12_16.log`, `logs/oneloop_L12.log`, `t06_ident.py`).**
+
+- $L=12$, elliptic system: $\langle g'\rangle=J_{\rm ell}=-1.277572$; $t(A_0')=-0.604146$; $I'=0.279605$; $\|H_s\|^2=0.180811$; $\|Z+D'\|^2=0.772168$; $t(A_{\rm src})=-0.602702$; $\|Z+D'-\mathcal T\|^2=0.584995$; $\tfrac14q'(F)=0.377474$; $\tfrac14\|C'F\|^2=0.390591$; $\|C'\|^2_{L^2,F}=14.3045$; $\|D'\|^2=0.764840$; $J_E'=0.000471$; $\|Z\|^2=0.017052$.
+- Identity residuals (both forms of (U6)/(U7)): $-9.7\cdot10^{-2}$, $-1.8\cdot10^{-3}$, $-5.1\cdot10^{-5}$ at $L=4,8,12$. The auxiliary identity $3\|H_s\|^2=J_E'+2I'-\|Z\|^2$: residual $-6.5\cdot10^{-5}$ at $L=12$. So the integrated identities hold in the limit.
+- $t(A_{\rm src})$: $-0.603611$, $-0.602708$, $-0.602702$ at $L=4,8,12$. Converged value $-0.60270$. The certificate says $T=-0.6024918$ with $|t(A_{\rm src})-T|\le0.00154$. The observed difference is $2.1\cdot10^{-4}$: **the certified signed trace centre is confirmed by zone quadrature of my own source operator.**
+- Every inequality of the upper chain holds with room: $J_{\rm ell}=-1.2776\le t(A_{\rm src})+c_L+I'=-0.5117\le t+c_L+\tfrac14q'(F)=-0.4138\le t+c_L+\tfrac14\|C'F\|^2=-0.4007\le$ certified $-0.0943$. The room in the last step is the trial's residual price ($\sqrt N+14\sqrt{E_F}=1.6676$ against $\|C'F\|=1.2500$).
+- Every norm in the lower chain is below its certified price: $\|C'\|=3.782\le4.7188$; $\|D'\|=0.8746\le s_D=2.3808$; $\|E'\|=0.0217\le s_E=0.7345$; $\|Z\|=0.1306\le s_Z=1.3892$; $\|\mathcal T\|=0.428156\le s_T=0.428157$.
+- Finite-$p$ exact-lift layer at $L=12$: $J_\parallel(p)=-0.209855,-0.236267,-0.244046$ and $J_\perp(p)=-1.040998,-1.235085,-1.294837$ at $p=0.4,0.2,0.1$. Richardson in $p^2$: $J_\parallel=-0.246744$, $J_\perp=-1.31575$. The matched Taylor layer gives $J_\perp=-1.31607$ at the same $L$.
+- Control 6a: at zero background, $\log\det K_{\rm tree}(k)=\log\det K'(k)-2\log\det(G^*G)(k)$ at five real $k$, to $10^{-12}$ (values near $327=647-2\cdot160$). This is the algebra of (U4), fibre by fibre.
+- Control 6b: the zone average of $\operatorname{tr}\{CU-CV^\dagger CV\}$ at $p=0$ is $1.59,\,0.056,\,0.0045,\,0.0005$ at $L=2,4,6,8$ (tree; same decay for the elliptic and ghost systems). So the constant-mode square cancels against the constant-mode tadpole in the bulk, as an integrated Ward identity. The $L=2$ value $1.594990$ is also what my first code layer gives ($H_c(0)$ in `oneloop.py`), in a different chart and gauge.
+- Control 6c: smallest eigenvalue of $K'(k)$ on the $12^4$ reflection grid plus 3000 random $k$: $0.0852175$, attained at $k=0$. The certified bound is $1/14=0.0714$.
+
+**4.7 What the kernel statements are (CHECKED by reading `EBridge.lean` and `write_elltrial.py` in the embedded archive).** `EllipticTotal2425.top` is defined as `t+14*cross+(sq (sn+14*se))/4+cost-77/20736-246671/1000000` and `upper`, `fullEnclosure`, `transfer` are Boolean rational comparisons proved by `decide`. The summands `t`, `sn`, `se`, `cross` are tied to integer lists by sum identities. So the kernel checked arithmetic on integer stencils and trial columns. That these integers are the Hessian words of the Wilson and polar terms, and that `top` bounds $J$, is the written analysis (U1)-(U8). Sections 4.1-4.6 test exactly that link from outside.
+
+- 2026-12-11T00:50Z. Toy test of the imported step (U1) done (`t07_toy.py`, `logs/t07_toy.log`); section 4.8.
+
+**4.8 Toy test of the imported step (U1): Haar, contact and connected terms (CHECKED, this lane; criteria in `t07_toy.py` before the run).** Row 2425 inherits from row 2389 the statement that $J$, defined through the covariance formula (2a) with its Haar term, is the second variation of $\tfrac12\log\det K(t)$. My lattice code uses the determinant form only. To test the bookkeeping between the two forms on a case where the exact answer is computable, take two SU(2) links with normalized Haar measure, $E_t=q(U_1)+q(U_2)+q(M^{-1}e^{tT})$, $M$ the polar mean of the noncommuting words $U_1U_2$ (weight $13/25$) and $U_2U_1$ (weight $12/25$), score $\xi=\langle T,\operatorname{Im}M\rangle$. With $H(Y)=Y\,\mathbb E\operatorname{Re}M-Y^2\operatorname{Var}\xi=Yh_0+h_1+O(1/Y)$:
+
+| evaluation of $h_1$ | value |
+|---|---:|
+| (a) brute-force 6-dimensional quadrature of the exact Haar integral, $Y=4000,8000$, Richardson | $-0.18554070$ |
+| (b) row 2389 (2a): $-\tfrac12\langle|QX|^2\rangle-B$, jets $P,V,E_3,E_4$ in the fixed chart, Haar term $-\tfrac13\sum|X|^2$, connected covariance | $-0.18554074074$ |
+| (c) determinant form (1.4), left-translated chart at the minimizer, no Haar term | $-0.18554074075$ |
+
+(b) and (c) agree to $1.2\cdot10^{-11}$, and (a) tends to them at rate $1/Y$. The Haar summand of $B$ alone is $-0.148$, so it is neither negligible nor double counted: it is required in the fixed chart and absent in the translated chart, as the submission says at L288 ("Adding that summand again would count it twice"). This is a toy, with no gauge directions and no volume limit; it tests the generic expansion only. On the lattice, gauge fixing and the limits are row 2389's part.

@@ -358,3 +358,38 @@ How independent are the two? The guide uses the same formula as my first code la
 - Archive: extracted to a private scratch folder under `/tmp`, SHA-256 `513c0e58...68d7e` equal to the note's. From it I read `replay.py`, `EBridge.lean`, `write_elltrial.py` (parts), `words.py`, `feynman.py`, `fey_patch.py`, `fey_support.py`, `orbital_bound.py`, and I imported only `words.py` and `feynman.py` (control 8).
 - One error of mine, fixed: a log line in section 0 first carried a time I had not read from the clock; corrected to the `date -u` value.
 - Files of this lane: `ym4d-cmtew-block-check-fable/` holds `blk.py`, `bloch.py`, `oneloop.py` (first layer), `sys2.py`, `integ.py` (second layer), controls `t01_tree.py` ... `t13_walks.py`, `Transfer2428.lean`, and `logs/`.
+
+- 2026-12-11T01:31Z. Additions after the verdicts (they do not change them): a partial kernel replay of the five standalone Lean files of the archive, the symmetry characters, two Schur row sums, an experiment on the orbit reduction; section 10. An exact-integer recomputation of the six certified totals and one more finite-momentum grid are running.
+
+## 10. Additions after the verdicts
+
+**10.1 Partial kernel replay (CHECKED, this lane; Lean 4.36.0, `-j1 -M 4000`, 79 percent memory free at start; private scratch folder under `/tmp`).** Five source files of the embedded archive need no generated input (`import Init` or each other). I compiled them unchanged:
+
+| file | theorems | what the kernel checks | exit | peak RSS | time |
+|---|---:|---|---:|---:|---:|
+| `Cells.lean` | 10 | cosine table; the 330 sorted boxes for $T_0'$, $T_1'$ in eight bands; totals $[608659813,687526468]$, $[874271840,1490703480]$ at denominator $268435456$ | 0 | 2846 MB | 86 s |
+| `R2425.lean` | 17 | scalar rational identities and comparisons, among them `neutralBounds`, `matchedIntervals` ($J_\parallel$ interval from the box totals), `axialControl` | 0 | 417 MB | 1 s |
+| `Geometry.lean` | 3 | tree and row census, winding census, affine geometry | 0 | 1566 MB | 19 s |
+| `RowBudget.lean` | 1 | support budget | 0 | 394 MB | 0.5 s |
+| `EllipticGap.lean` | 9 | the three cross-multiplied inequalities for $K'\succ I/14$ on all 330 boxes (`slabs0`-`slabs7`), and `scalar4`: $2\cdot4\cdot616/(81\cdot4\cdot8^4)=77/20736>0$ | 0 | 2146 MB | 50 s |
+
+No error, warning or `sorry` in any log. All 40 `#print axioms` lines appear; the ones I compared with the archive's `axioms.txt` are identical, for example:
+
+```text
+'Cell2425.band7' depends on axioms: [propext]
+'Cell2425.cellsTotal' does not depend on any axioms
+'EllipticGap2425.slabs0' depends on axioms: [propext]
+'EllipticGap2425.scalar4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.neutralBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.matchedIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+So the finite parts of (U2) and of the stability constant are kernel-replayed by a second party. This is 40 of the 168,007 receipts. The other files need the generated inputs and were not replayed. What these theorems state is integer interval arithmetic and Boolean comparisons; that the box functions bound the integrands of $T_0'$, $T_1'$ and the Schur-complement quantities is the written analysis (my float values $T_0'=2.405626$, $T_1'=4.319873$, $\min\operatorname{spec}K'=0.0852$ sit inside).
+
+**10.2 Symmetry characters (CHECKED, this lane; `t16_symmetry.py`).** In the midpoint Bloch basis, for each of the five generators $g$ (reflections of the four axes, swap of axes 3 and 4) with its signed permutation of the 324 link types: $K'$, $F$ and $A$ satisfy $M(gk)_{gi,gj}=s_is_jM(k)_{ij}$ to $10^{-16}$; $D_0$ is odd under the reflections of axes 1 and 2 and even under the other three. These are the characters $(1,\cdot,\cdot,1,s_1s_2,1,1)$ of L868. So a symmetry image of a trial column is a trial column for the image type with the same norm and residual, and the 40-orbit weighting of the certificate is valid.
+
+A caution from my own experiment: at radius 3 I summed all 324 columns, each with the least-squares trial on the patch centred at its own cell, and got totals different from the orbit-weighted ones ($N=1.1576$ against $1.1452$, $E_I=0.1216$ against $0.1373$). This is not a failure of the symmetry. A reflection reverses a link and can move it to the neighbouring cell, so the image of a cell-centred patch is a shifted patch; the two computations use different trial families. Both give valid float enclosures of the trace ($[-0.6310,-0.5700]$ and $[-0.6347,-0.5660]$), both contain $-0.60270$. The certificate's convention is the orbit-image family; my rebuild in 4.10 uses the same convention.
+
+**10.3 Two Schur row sums (CHECKED, this lane; `t14_rowsums.py`).** The largest absolute Laurent row sums over the 324 link types are $204336.0000$ for $405000\,D_0$ and $7004.0000$ for $45000\,K'_{,12}$. The submission's bounds 204336 and 7004 (L903) are these maxima exactly.
+
+**10.4 Finite-momentum exact-lift layer at $L=16$ (floats; `logs/oneloop_L16.log`).** $J_\perp(p)=-1.235127,\ -1.294917$ at $p=0.2,\ 0.1$; first Richardson step $-1.314846$. At $L=8$ the same step gives $-1.311825$ and the small-$p$ limit ($p$ down to $0.025$) is $-1.313019$, a shift of $-0.0012$. With that shift the $L=16$ value is $-1.3160$, against $-1.316085$ from the Taylor layer.

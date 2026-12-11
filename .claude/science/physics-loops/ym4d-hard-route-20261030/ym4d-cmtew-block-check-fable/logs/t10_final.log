@@ -1,0 +1,3 @@
+L 12 J_perp(tree) = -1.316067386  J_U = -3.757409490  <g_ghost> = 0.019259499  J_ghost = -0.038518998  J_perp - J_ghost = -1.277548389 secs 23.5
+L 16 J_perp(tree) = -1.316084968  J_U = -3.757409374  <g_ghost> = 0.019255222  J_ghost = -0.038510444  J_perp - J_ghost = -1.277574524 secs 64.8
+L 20 J_perp(tree) = -1.316085555  J_U = -3.757409372  <g_ghost> = 0.019255070  J_ghost = -0.038510139  J_perp - J_ghost = -1.277575416 secs 143.3

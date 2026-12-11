@@ -1,0 +1,27 @@
+'EllipticGap2425.slabs0' depends on axioms: [propext]
+'EllipticGap2425.slabs1' depends on axioms: [propext]
+'EllipticGap2425.slabs2' depends on axioms: [propext]
+'EllipticGap2425.slabs3' depends on axioms: [propext]
+'EllipticGap2425.slabs4' depends on axioms: [propext]
+'EllipticGap2425.slabs5' depends on axioms: [propext]
+'EllipticGap2425.slabs6' depends on axioms: [propext]
+'EllipticGap2425.slabs7' depends on axioms: [propext]
+'EllipticGap2425.scalar4' depends on axioms: [propext, Classical.choice, Quot.sound]
+       49.86 real        48.99 user         0.66 sys
+          2250752000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              140954  page reclaims
+                   9  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                3352  involuntary context switches
+        363515092679  instructions retired
+        185784467698  cycles elapsed
+          1895195768  peak memory footprint

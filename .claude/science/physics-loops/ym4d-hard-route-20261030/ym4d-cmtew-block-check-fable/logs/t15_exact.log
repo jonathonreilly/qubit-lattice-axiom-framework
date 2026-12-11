@@ -1,0 +1,17 @@
+integerize K' denominator 625 max distance to an integer 9.094947017729282e-13 shifts 9
+integerize F denominator 22500 max distance to an integer 9.094947017729282e-13 shifts 9
+integerize A denominator 5062500000000 max distance to an integer 0.00079345703125 shifts 129
+patch 681 exterior set of the iteration 1289 radius-6 cells 1289 build secs 0.3
+batch 0 secs 20.4
+batch 4 secs 42.6
+batch 8 secs 62.7
+batch 12 secs 82.9
+batch 16 secs 103.1
+batch 20 secs 123.3
+batch 24 secs 143.5
+batch 28 secs 163.6
+batch 32 secs 183.8
+batch 36 secs 203.9
+totals   [409335077716706, 9685468335266927882, 566000668651166044, 256796938659885393399050645776, -51142926819832632136, -61108956282276]
+targets  [409335077716706, 9685468335266927882, 566000668651166044, 256796938659885393399050645776, -51142926819832632136, -61108956282276]
+EXACT MATCH: True

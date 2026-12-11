@@ -1,0 +1,5 @@
+max distance to integers: K 1.8189894035458565e-12  D_0 8.430756093247282e-12  entries 6596 1848
+sum |405000 D_0|^2 = 1301474140704  match: True
+-sum H_ij(z) H_ji(-z) = 85528850243413063680  match: True
+c_L = -318290781191359/1687500000000000  match: True
+N match True  E_F match True  E_I match True  E_A match True  T match True

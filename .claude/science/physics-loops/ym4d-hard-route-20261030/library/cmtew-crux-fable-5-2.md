@@ -13,6 +13,8 @@ Constraints observed: no subagents; no downloads (lead's footer); committee fold
 
 ## 0. Log of steps
 
+Steps 0 and 1 are logged here. Each later step is logged in place, on a line "- Step n" just before the text it produced. Steps 7, 9 and 10 corrected earlier sections in place; the corrections are named there.
+
 - Step 0 (03:20Z): read GOAL.md, the head of FINISH.md, queue row 2431 and the brief. Output file created. Memory free 78 percent.
 
 - Step 1 (03:44Z): read the October reading (`library/prior/october-readable-read-2026-12-11.md`, CITED, unchecked): it supplies no finite-volume spectral, two-volume or twist estimate. Read the propagation proof (row 2080, `library/gap-phi-engine-astra62.md` L31-L75). Ran a keyword census of the record before choosing a mechanism (rule 0a): every standard mechanism I listed has rows on file (counts of FINISH rows naming it): Chatterjee's strong-mass-gap mechanism (52), Dobrushin-Shlosman (24), Tomboulis-Yaffe (18), Durhuus-Frohlich (10), lattice bootstrap (16), step scaling (9), pinned-cell stiffness (rows 1007-1016), Hellinger / mutual information / Renyi forms (13 / 5 / 13), half-slab forms (6). So none of these is offered below as new.
@@ -70,7 +72,7 @@ and the last fold of the doubled shape along axis 3 obeys 2 G(4a, 4x, 4y, 2z) - 
 
   l_3(D) <= 1/100  implies  Phi_2(2D) <= 68 l_3(D)^2 <= 1/100  and  l_3(2D) <= 37 l_3(D)^2.
 
-Since log(1 + theta_3(D)) <= l_3(D) <= 2 log(1 + theta_3(D)) (CITED: row 2325 (A)), it is enough that the full excited trace of the ONE spatial cube (2D)^3 at the ONE time D obeys theta_3(D) = Tr (T_{(2D)^3}/lambda_0)^D - 1 <= 1/200.
+Since log(1 + theta_3(D)) <= l_3(D) <= 2 log(1 + theta_3(D)) (CITED: row 2325 (A)), it is enough that the full excited trace of the ONE spatial cube (2D)^3 at the ONE time D obeys theta_3(D) = Tr (T_{(2D)^3}/lambda_0)^D - 1 <= 1/200 (kernel: `entrance_of_seed`, 3c).
 
 **Consumer.** E_1(r): "l_3(D; beta) <= 1/100 at a side D with 3 <= D <= r/(2a), on the cutoffs the family requires" implies E(r) at the side 2D <= r/a. So every consumer of E(r) (rows 2245, 2344) reads E_1(r) unchanged. Conversely E(r) at side D gives l_3(D) <= Phi_2(D) <= 1/100, which is E_1(2r). So E_1 and E are equivalent up to one doubling of r. Both entrances on file are contained in E_1 at the same side: Phi_2(D) <= 1/100 gives l_3(D) <= 1/100, and S(D; (2D)^3) < 1/5041 or <= 1/1650 gives l_3(D) <= 2 log(1 + 1/1650) < 1/100. This is a weaker constant at one shape, NOT progress on the core: the open input is the same low-energy weight on the cube (2D)^3 at time D.
 
@@ -105,10 +107,11 @@ Script `ym4d-cmtew-crux-fable/of_falsifier.py`, log `of_falsifier.log` (numeric 
 
 ## 3. Lean check of Theorem OF
 
-File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (SHA-256 70655e1c549031f755a6f29ec2ad54c8067ff326cfc26c6af7b37e1f4155efd3; at Step 7 I added a prior-work paragraph to its header comment and recompiled it and `OneFoldSA.lean` at 04:38Z, both exit code 0, same axiom lines; the first compiled version had SHA-256 7df1c78f...d9925 and differed only in that comment). It imports the record's `GapChain.SeedContraction` (row 2344) and through it `CubicDefect` (row 1930) and `TheoremS` (lane `lean/gapchain`). Compiled on the Mac mini inside the built Sussman-Alpoge release (`lake env lean`, toolchain leanprover/lean4:v4.33.1, the release's own; not 4.36.0), from a scratch copy of the four sources, in import order, each exit code 0, no `sorry`, no `native_decide`, no warning lines; the logs with the axiom lines and the build script are in `ym4d-cmtew-crux-fable/lean-logs/`, with a replay recipe in `ym4d-cmtew-crux-fable/README.md`. `#print axioms` output, verbatim:
+File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (final SHA-256 53521b0e2f07cfe0c333701ce44c7de2bbe8c3de6078262c516f2710b3c02b2a, compiled 05:03Z; it was compiled four times in this run: first at Step 3 with the eight theorems of 2.2; then with a prior-work header; then with three added theorems, see 3c; the last compile removed one unused hypothesis that had raised a linter warning. Every compile had exit code 0. The proofs of the first eight theorems did not change after Step 3). It imports the record's `GapChain.SeedContraction` (row 2344) and through it `CubicDefect` (row 1930) and `TheoremS` (lane `lean/gapchain`). Compiled on the Mac mini inside the built Sussman-Alpoge release (`lake env lean`, toolchain leanprover/lean4:v4.33.1, the release's own; not 4.36.0), from a scratch copy of the four sources, in import order, each exit code 0, no `sorry`, no `native_decide`, no warning lines; the logs with the axiom lines and the build script are in `ym4d-cmtew-crux-fable/lean-logs/`, with a replay recipe in `ym4d-cmtew-crux-fable/README.md`. `#print axioms` output, verbatim:
 
 ```
 'GapChain.lastFold_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.sector_chain_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.FourAxis.contract_lastFold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.FourAxis.lastFold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.TorusData.fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -116,7 +119,11 @@ File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (SHA-256 70655e1c549031f755a6
 'GapChain.TorusData.phi_double_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.TorusData.fold_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.TorusData.phi_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.fold_le_two_log_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.TorusData.phi_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+(This block is the log of the final compile; the three lines `sector_chain_arith`, `fold_le_two_log_seed`, `phi_of_seed` were added at Step 9 and are described in 3c.)
 
 What the kernel checked, exactly (rule 13 (e)):
 
@@ -131,13 +138,14 @@ Not yet in the kernel at this step: the Wilson instance of `fold` as two partiti
 
 ### 3b. Wilson SU(2) and the Sussman-Alpoge family (Lean kernel)
 
-File `ym4d-cmtew-crux-fable/GapChain/OneFoldSA.lean` (SHA-256 39d28b5c4d6ef34d051aec3e468d2e5cd87487ca1fb474f642ce4d6b472491d6). Imports: the lane's `Assembly` (Wilson torus data, rows 1506-1509), the record's `SeedStatement` (row 2344: `Phi2`, `entranceSet`, `SeedSA`) and `OneFold`. Compiled in the same way (toolchain v4.33.1, the release build), after `LemmaM1, SequenceLemma, Wilson, Transfer, Trace, Periodic, Assembly, Stage0, SeedStatement` from byte-identical scratch copies of the lane sources (`cmp` clean); every exit code 0; peak resident memory 7.9 GB at `Stage0`; numeric lock held. `#print axioms`, verbatim:
+File `ym4d-cmtew-crux-fable/GapChain/OneFoldSA.lean` (final SHA-256 ae2700f46f2dc5f587ff2a7ebed0dd8391a7fd477043a80006684e68661c3b09, compiled 05:05Z; the version of Step 4 had SHA-256 39d28b5c...491d6 and lacked only `entrance_of_seed`, see 3c). Imports: the lane's `Assembly` (Wilson torus data, rows 1506-1509), the record's `SeedStatement` (row 2344: `Phi2`, `entranceSet`, `SeedSA`) and `OneFold`. Compiled in the same way (toolchain v4.33.1, the release build), after `LemmaM1, SequenceLemma, Wilson, Transfer, Trace, Periodic, Assembly, Stage0, SeedStatement` from byte-identical scratch copies of the lane sources (`cmp` clean); every exit code 0; peak resident memory 7.9 GB at `Stage0`; numeric lock held. `#print axioms`, verbatim:
 
 ```
 'GapChain.KernelSeed.cubeWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.phi_eq_Phi2'' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.fold_eq_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.entrance_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.entrance_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.Phi2_double_of_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.Fold_le_Phi2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GapChain.KernelSeed.Fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -153,7 +161,22 @@ What the kernel checked, exactly:
 - `Fold_le_Phi2`, `Fold_nonneg`: `0 <= Fold beta D <= Phi2 beta D`.
 - `OneFoldSA L M g0 r`: the set of k with `Fold (betaAt L M k g0) (r L^k) <= 1/100` is infinite. `seedSA_of_oneFold`: if at all late cutoffs `betaAt > 0` and `r L^k >= 3`, then `OneFoldSA L M g0 r` gives `SeedSA L M g0 (2r)`. `oneFold_of_seedSA`: under the same late condition `SeedSA L M g0 r` gives `OneFoldSA L M g0 r`.
 
-Notes. (i) The late condition is supplied where row 2344's consumer is used: in `su2_fixed_observable_gap_of_seed` the roots clause gives `betaAt > 0` at late cutoffs and `r >= 1`, `L >= 3`, `k >= 1` give the side (CITED: `ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean` L133-L166). So `OneFoldSA L M g0 r` gives the witnesses, the gap at `gapRate (2^16 r)` and the unique vacuum by composition with that theorem at side 2r. The composition itself is NOT compiled here (it needs the long consumer chain); it is one application of two kernel-checked statements. (ii) The lane file `Stage0.lean` has four declarations that use `sorry` (known; row 1669 names one). None of the nine statements above depends on them: the axiom lists contain no `sorryAx`. (iii) Toolchain 4.33.1, not 4.36.0: the release build is the only place where the Wilson modules compile on this machine.
+Notes. (i) The late condition is supplied where row 2344's consumer is used: in `su2_fixed_observable_gap_of_seed` the roots clause gives `betaAt > 0` at late cutoffs and `r >= 1`, `L >= 3`, `k >= 1` give the side (CITED: `ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean` L133-L166). So `OneFoldSA L M g0 r` gives the witnesses, the gap at `gapRate (2^16 r)` and the unique vacuum. At Step 4 this composition was not compiled; it is now a kernel statement, see 3c. (ii) The lane file `Stage0.lean` has four declarations that use `sorry` (known; row 1669 names one). None of the statements above depends on them: the axiom lists contain no `sorryAx`. (iii) Toolchain 4.33.1, not 4.36.0: the release build is the only place where the Wilson modules compile on this machine.
+
+### 3c. End to end on the family, and the trace form (Lean kernel; Step 9)
+
+File `ym4d-cmtew-crux-fable/GapChain/OneFoldGap.lean` (SHA-256 42b20166b85f4fc1c88292dbba06c8dfd42670629683e5b617b1a1cc692cefa4). It imports the record's `SeedConsumer` (row 2344) and `OneFoldSA`. Build: the record's consumer chain `Stage2, Stage3, Stage3b, Stage4, Final, Purity, PurIo, Offset, CubicSeed, SeedConsumer` from byte-identical scratch copies of the lane sources (`cmp` clean), 04:42Z to 04:59Z, every exit code 0, peak resident memory 7.8 GB; then `OneFoldGap`, exit code 0; then, after the last edits, `OneFold`, `OneFoldSA`, `OneFoldGap` again, 05:03Z to 05:07Z, every exit code 0, no warning, no `sorry`. Scripts and outputs: `ym4d-cmtew-crux-fable/lean-logs/build_consumer_chain.sh`, `.out`, `rebuild_three.sh`. `#print axioms`, verbatim:
+
+```
+'GapChain.KernelSeed.su2_fixed_observable_gap_of_oneFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+What the kernel checked, exactly:
+
+- `su2_fixed_observable_gap_of_oneFold`: `FixedObservableLimit (fun L M g0 => for all r >= 1, OneFoldSA L M g0 r -> there are K v nu S X2 X4 with (K j in foldSet L M g0 r for all j) and FixedObservableWitnesses L M g0 K v nu S X2 X4 and HasMassGap (centredOf S) (gapRate (2^15 * (2 * r))) and HasUniqueVacuum (centredOf S))`. This is row 2344's `su2_fixed_observable_gap_of_seed` with the hypothesis `SeedSA` replaced by the one-fold seed and the side doubled. Its proof is row 2344's proof with one inserted step (`entrance_of_fold`). Its scope is that of row 2344: the selected volume-first scalar hierarchy only (row 2334).
+- `TorusData.fold_le_two_log_seed`: fold n <= 2 log(1 + seed n), with `seed n` the excited trace of the cube (2n)^3 at time n (`TheoremS.lean` L534, the variable of Theorem S).
+- `TorusData.phi_of_seed` and, for Wilson SU(2), `entrance_of_seed`: seed D <= 1/200 gives phi (2D) <= 1/100, respectively `Phi2 beta (2D) <= 1/100`. Theorem S itself reads seed < 1/5041.
+- `sector_chain_arith`: the real arithmetic of Corollary 4.2 (four doublings with a' <= a^2 and s' <= (s (1 + a))^2 from a <= 1/2, s <= 1/3 give (1 + a)(1 + s) <= 201/200). Only arithmetic: the spectral input of Corollary 4.2 is not in Lean.
 
 - Step 5 (04:23Z, date -u): what the core is after Theorem OF.
 
@@ -233,7 +256,7 @@ Groups. Theorem OF holds for every compact group for which row 2080's trace stat
 
 - Step 10 (credit): the identity (C) is Grover's; found in row 1592's note while the build of Step 9 ran. Sections 2.0 and 2.2 (iii) and the header of `OneFold.lean` were corrected.
 
-- Step 9 (04:47Z, date -u; IN PROGRESS): a longer Lean build is running (the record's consumer chain Stage2 ... SeedConsumer, then my `OneFoldGap.lean`), to turn the composition of 3b (i) into a kernel statement. After it I recompile `OneFold.lean` and `OneFoldSA.lean`, to which I added the trace-form theorems `phi_of_seed` / `entrance_of_seed` (seed <= 1/200, in the variable of Theorem S). Until this line is replaced by a result, those additions and `OneFoldGap.lean` are NOT compiled, and the hashes of Section 3 refer to the versions before these additions.
+- Step 9 (04:47Z to 05:07Z, date -u): the longer Lean build. The record's consumer chain and `OneFoldGap.lean` compiled, exit code 0; then `OneFold.lean`, `OneFoldSA.lean` (with the trace-form theorems `phi_of_seed`, `entrance_of_seed` and the arithmetic lemma `sector_chain_arith`) and `OneFoldGap.lean` were recompiled, exit code 0, no warning. Result in 3c; hashes in Sections 3, 3b, 3c are the final ones. During the wait I wrote Corollaries 4.2 (new form) and 4.3.
 
 ## 6. Summary
 
@@ -245,9 +268,10 @@ Groups. Theorem OF holds for every compact group for which row 2080's trace stat
 | On cubes of any abstract `TorusData`: fold n <= phi n; fold n <= 1/100 gives phi (2n) <= 1/100; fold (2^k D) <= (37/100)^(2^k)/37 | Lean kernel (`fold_le_phi`, `phi_of_fold`, `fold_iter`) |
 | Wilson SU(2), every beta > 0, D >= 3: Fold beta D <= 1/100 gives Phi2 beta (2D) <= 1/100; 0 <= Fold <= Phi2 | Lean kernel (`entrance_of_fold`, `Fold_le_Phi2`, `Fold_nonneg`) |
 | Sussman-Alpoge family: `OneFoldSA L M g0 r` gives `SeedSA L M g0 (2r)`, and `SeedSA r` gives `OneFoldSA r`, under positivity of the coupling and side >= 3 at late cutoffs | Lean kernel (`seedSA_of_oneFold`, `oneFold_of_seedSA`) |
-| Composition with row 2344's consumer (witnesses, gap at gapRate(2^16 r), unique vacuum from `OneFoldSA r`) | ARGUED: one application of two kernel statements; not compiled |
+| From `OneFoldSA L M g0 r`: SU(2) witnesses, unique vacuum and mass gap at gapRate(2^15 (2r)), in row 2344's FixedObservableLimit | Lean kernel (`su2_fixed_observable_gap_of_oneFold`), same axioms; scope of row 2344 (selected scalar hierarchy) |
+| Trace form in the variable of Theorem S: seed D <= 1/200 gives Phi2 beta (2D) <= 1/100 | Lean kernel (`phi_of_seed`, `entrance_of_seed`) |
 | Corollary 4.1: theta^neu <= 1/500 and 1 - z_1 <= 1/1000 on the torus D x (2D)^3 give Phi_2(2D) <= 1/100 | PROVED by hand from Theorem OF and two CITED identities (rows 2417/2420, 2325) |
-| Corollary 4.2: theta^neu(u) <= 1/2 and mean twist ratio >= 3/4 at a time u <= D/16 on the cube (2D)^3 give Phi_2(2D) <= 1/100; so N(r) and an order-one twist condition on N(r)'s own torus give E(r) | PROVED by hand given the cited rows (2417/2420, Theorem OF); exact arithmetic of the chain checked in Python fractions; N(r)'s side conditions not re-derived |
+| Corollary 4.2: theta^neu(u) <= 1/2 and mean twist ratio >= 3/4 at a time u <= D/16 on the cube (2D)^3 give Phi_2(2D) <= 1/100; so N(r) and an order-one twist condition on N(r)'s own torus give E(r) | PROVED by hand given the cited rows (2417/2420, Theorem OF); the arithmetic of the chain is in the Lean kernel (`sector_chain_arith`), the spectral input is by hand; N(r)'s side conditions not re-derived |
 | Corollary 4.3: row 2417's estimate (11) may be replaced by its j = 3 term alone; R-E's four thermal sums <= 1/3000 by one sum <= 1/200 | PROVED by hand given the cited rows |
 | Slice forms (1.4), 5.2 (a); time-doubling of twist parts, 5.2 (e) "PROVED part" | PROVED identities; restatements |
 | Electric threshold of order one, 5.2 (e); thin tori, 5.2 (f) second part; fractional weights, 5.2 (d); dual family, 5.2 (g) | ARGUED |
@@ -258,26 +282,26 @@ Not established: any upper bound on (N_D) or (T_D) at a physical side; any lemma
 ### 6.2 Where this leaves the seed
 
 - Family: both; kernel statement on SA only. Side: one r, with D = r/(2a) the time period and 2D the spatial period of the one torus. Cutoffs: infinitely many k on SA (`OneFoldSA`); on October the hand statement at each good mesh. Phase, field domain: those of the consumers of E(r). Multiplicities: all.
-- The entrance constant on the one-cube seed at the shape of Theorem S is now Phi_B <= 1/100 (excited trace <= 1/200), where the record had 1/1650 on the trace (rows 705/707) and 1/100 on the four-box defect (row 2080). In the record's one-particle guide model the box side needed falls from about 20.8 to about 15.9 correlation lengths (GUIDE; 2.2 (iii)). It does not change which coupling or which physical size must be controlled.
+- The entrance constant on the one-cube seed at the shape of Theorem S is now Phi_B <= 1/100 (excited trace <= 1/200), where the record had 1/1650 on the trace (rows 705/707) and 1/100 on the four-box defect (row 2080). In the record's one-particle guide model the box side needed falls from about 20.8 to about 15.9 correlation lengths (GUIDE; 2.2 (iii)). For a route that ends at row 2214's entrance R-E (four full thermal sums, each at most 1/3000) or at row 2417's estimate (11) (four terms with weights), the target is now one thermal sum at most 1/200, respectively the j = 3 term alone (Corollary 4.3). It does not change which coupling or which physical size must be controlled.
 - First unproved step, exactly: `GapChain.KernelSeed.OneFoldSA L M g0 r` for one r (file `ym4d-cmtew-crux-fable/GapChain/OneFoldSA.lean`): for infinitely many k, 2 log Z(D x (2D)^3) - log Z((2D)^4) <= 1/100 at D = r L^k and beta = betaAt L M k g0; or the same inequality on October's meshes. In the brief's words this is the seed itself: the neutral low-energy weight (N_D) together with the twist free energy (T_D) at the box, on one torus. It is equivalent to E(r) up to one doubling of r. I have no mechanism for it. By the record's own classification it needs (K-I) or (K-II) of row 1386.
 
 ### 6.3 Kill kinds for the lines of this run
 
-- Theorem OF: not a kill; a proved constant. By rule 13 (d) it is a reduction whose new input (`OneFoldSA`) is not proved; it is weaker than both on-file entrances at the same side (a claim for the checker: `Fold_le_Phi2`, and 2 log(1 + 1/1650) < 1/100), and equivalent to E(r) after one doubling. I do not claim it as progress on the core.
+- Theorem OF: not a kill; a proved constant. By rule 13 (d) it is a reduction whose new input (`OneFoldSA`) is not proved; it is weaker than the on-file entrances at the same side (a claim for the checker: `Fold_le_Phi2` for row 2080, `fold_le_two_log_seed` with 2 log(1 + 1/1650) < 1/100 for Theorem S and rows 705/707, and the fourth staggered ratio for Grover's gate), and equivalent to E(r) after one doubling. I do not claim it as progress on the core.
 - Lines 5.2 (a)-(g): each stops at the seed or at a restatement; none was refuted. If a kind is wanted: K3 (the style gives no upper-bound source), target open.
 
 ### 6.3b For the checker (what to attack first)
 
 1. Faithfulness of `Fold` in `OneFoldSA.lean` to the prose: `Wilson.sides D (cube (2 * D))` is time D with spatial periods 2D (`lean/gapchain/GapChain/Wilson.lean` L287-L290), and `Phi2` is row 2344's definition.
-2. The claim that the entrance is weaker than the on-file ones at the same side: `Fold_le_Phi2` (kernel) for row 2080; for Theorem S and rows 705/707, fold <= 2 log(1 + seed) (`fold_le_two_log_seed`, Section 3c if compiled) and 2 log(1 + 1/1650) < 1/100; for Grover's gate, the fourth staggered ratio is the fold.
+2. The claim that the entrance is weaker than the on-file ones at the same side: `Fold_le_Phi2` (kernel) for row 2080; for Theorem S and rows 705/707, fold <= 2 log(1 + seed) (`fold_le_two_log_seed`, Section 3c) and 2 log(1 + 1/1650) < 1/100; for Grover's gate, the fourth staggered ratio is the fold.
 3. Corollary 4.1: that the cited identity of row 2417 is used for the box (2D)^3 at time D (its j = 3 case), and the union bound with the cubic symmetry of that box.
 4. Section 2.0: whether the chain with last folds only is in Grover's paper itself. I read only the record's account of it (row 1592).
 5. Corollary 4.2 uses N(r) as a hypothesis on the neutral trace only.
 
 ### 6.4 Process notes
 
-- Times in the step log are from `date -u`, except that I first typed three of them by hand and they were wrong by 1 to 20 minutes; each was corrected against the command output.
+- Times in the step log are from `date -u`, except that I first typed three of them by hand and they were wrong by 1 to 20 minutes; each was corrected against the command output. The whole run took about 1 h 50 min of the 12 h allowed; I stopped because the remaining open statement is the seed itself and I have no further line on it that the record does not already hold.
 - No downloads. Committee folders and the other run's output were not read. Nothing was committed or pushed. No file outside `library/cmtew-crux-fable-5-2.md` and `ym4d-cmtew-crux-fable/` was edited. The tree node and registry row for this result are for the lead.
-- Numerics and Lean ran under the numeric lock at 62 to 79 percent free memory; peak 7.9 GB (Lean, `Stage0`), which is above the 2 GB figure of the process appendix for Python jobs; the Python jobs stayed far below it. One slip: the few-second guide script `guide_sizes.py` ran while my own Lean build held the lock, so two jobs of mine overlapped for a few seconds.
+- Numerics and Lean ran under the numeric lock at 61 to 79 percent free memory; peak 7.9 GB (Lean, `Stage0`), which is above the 2 GB figure of the process appendix for Python jobs; the Python jobs stayed far below it. Two slips: the few-second guide script `guide_sizes.py` ran while my own Lean build held the lock, so two jobs of mine overlapped for a few seconds; and I waited for one module with a busy shell loop for about a minute (one core).
 
-RESULT: No proof of E(r) and no new mechanism for it. PROVED and kernel-checked (Lean 4.33.1 in the built Sussman-Alpoge release; axioms propext, Classical.choice, Quot.sound; author only, unchecked by another model): Theorem OF, a sharper one-cube entrance: for Wilson SU(2) at every beta > 0 and D >= 3, 2 log Z(D x (2D)^3) - log Z((2D)^4) <= 1/100 gives Phi_2(2D) <= 1/100 (quantitatively Phi_2(2D) <= 68 l^2 and the next fold <= 37 l^2), and on the Sussman-Alpoge family `OneFoldSA r` gives `SeedSA (2r)`; it suffices that the full excited trace of the one cube (2D)^3 at time D is at most 1/200, against 1/1650 (rows 705/707) and 1/5041 (Theorem S, row 697) on file. With two cited identities this reduces E(r) to two numbers on one torus D x (2D)^3: the neutral excited trace (<= 1/500) and one twist ratio (1 - z <= 1/1000); N(r) plus that one twist ratio gives the full E(r). Failed or not reached: every line on the core (Section 5) stopped at the seed; the falsifier found no counterexample to Theorem OF and shows its constant is tight for the hypotheses used. First unproved step: the seed itself in the one-fold form `OneFoldSA L M g0 r` (neutral low-energy weight and twist free energy on one torus at one physical side); it needs a typical-field stiffness with a sign or a renormalization step at order-one coupling, and I have neither.
+RESULT: No proof of E(r) and no new mechanism for it. PROVED and kernel-checked (Lean 4.33.1 in the built Sussman-Alpoge release; axioms propext, Classical.choice, Quot.sound; no sorry; author only, not checked by another model): Theorem OF, a sharper one-cube entrance. For Wilson SU(2) at every beta > 0 and D >= 3, 2 log Z(D x (2D)^3) - log Z((2D)^4) <= 1/100 gives Phi_2(2D) <= 1/100 (Phi_2(2D) <= 68 l^2, next fold <= 37 l^2); it is enough that the full excited trace of the one cube (2D)^3 at time D is at most 1/200, where the record had 1/1650 (rows 705/707) and 1/5041 (Theorem S, row 697); on the Sussman-Alpoge family `OneFoldSA r` gives `SeedSA (2r)` and, in the kernel, the SU(2) witnesses with unique vacuum and gap at gapRate(2^16 r) (`su2_fixed_observable_gap_of_oneFold`, scope of row 2344). The tool is Grover's cross-direction purity identity (row 1592), used so that only the last fold is read; the one-cube reading itself is the record's (Theorem S). PROVED by hand from this and cited checked rows: E(r) follows from two numbers on one torus D x (2D)^3 (neutral excited trace <= 1/500, one twist ratio with 1 - z <= 1/1000); N(r) together with a mean twist ratio >= 3/4 on N(r)'s own torus gives the full E(r); row 2417's estimate (11) reduces to its j = 3 term and R-E's four thermal sums <= 1/3000 to one sum <= 1/200. Failed or not reached: every line opened on the core (Section 5) stopped at the seed or at a restatement; no lemma at a named coupling in the band; no step is selective (all hold for U(1), the twins and spectators). First unproved step: the seed itself in the one-fold form `OneFoldSA L M g0 r` (the neutral low-energy weight and the twist free energy on one torus at one physical side); by the record's classification it needs a typical-field stiffness with a sign or a renormalization step at order-one coupling, and I have neither.

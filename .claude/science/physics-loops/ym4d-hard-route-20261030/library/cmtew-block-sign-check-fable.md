@@ -107,3 +107,30 @@ on a uniform $L^4$ grid of loop momenta, all three colours, and $J(p)=[H_1(p)-H_
 | 8 | 0.1 | -0.244046 | -1.292164 | -1.536210 |
 
 Richardson in $p^2$ at $L=8$: $J_\parallel\approx-0.24674$, $J_\perp\approx-1.313$. The neutral value sits inside the submission's $[-0.246864,-0.246671]$. The charged value still moves with $L$; finer grids are running. The mixed neutral-charged blocks of both vertices are zero and the neutral first vertex is zero, as symmetry requires. Reading so far: $J\approx-1.56$, inside the claimed $[-24.96,-0.3447]$, and about $1.2$ below its upper endpoint.
+
+- 2026-12-11T00:38Z. Second code layer (`sys2.py`, `integ.py`, `t02_nodes.py`, `t03_Jtree.py`) reproduces the submission's exact node values and its 16-corner mean; section 4.1 and 4.2. Background runs of `oneloop.py` at L = 12, 16 still going.
+
+## 4. Tests of the submission's intermediate objects against direct quaternion differentiation
+
+Second code layer, `sys2.py`: the submission's conventions (midpoint coordinates $U=e^{AT/2}e^{X}e^{AT/2}$, smooth matched family $A_{v,2}=t\,e^{ipv_1/3}/3$ on every fine direction-2 link with each pin centred at the polar image of the background, Bloch basis rephased by link midpoints). Every local tensor (second derivative in the fluctuation, first and second derivative in the background, for the plaquette word, the 33-slot matched pin, the covariant divergence and the ghost link) is produced by `torch` automatic differentiation of the exact quaternion expression. Nothing is copied from the submission's integer word tables or from its archive.
+
+**4.1 Exact node values (CHECKED, this lane; criteria in `t02_nodes.py` before the run).** The submission states two Lean-checked exact values of the full subtracted two-colour integrand $g(k)=-[v^2]\operatorname{tr}\{C(k)U-C(k)V_-C(k+pe_1)V_+\}$ on the 244-dimensional tree slice (L355, L439). My values:
+
+| node | this lane (float) | submission (exact rational) | difference |
+|---|---:|---:|---:|
+| $k=0$ | $-7.177933846495577$ | $-331132668517/46132031250=-7.1779338464963$ | $7\cdot10^{-13}$ |
+| $k=(0,0,0,\pi)$ | $4.01531727288544$ | $1685788215200511388769/419839355306791875000=4.015317272885589$ | $1.5\cdot10^{-13}$ |
+
+The basis-independent first piece $-\operatorname{tr}(CU_2)$ at $k=0$ is $-5.01355281$ here and $-91372/18225=-5.01355281$ there. At two random $k$ the closed-square form (L359-L366) equals the numerical second $p$-derivative of the finite-$p$ trace to $10^{-7}$. So the submission's word tables, phases, pin-length curvature and the closed-square algebra agree with direct differentiation of the quaternion words at these nodes, to 12 digits. This is the "direct quaternion differentiation against vertex tables" comparison of the brief; it covers both charged colours, the matched pins, the constant-probe square (it is inside $g$) and the tree gauge. Note $\operatorname{tr}\{CU-CV_-CV_+\}$ at $p=0$ is not zero pointwise ($-2.63$ and $-1.77$ at the two random $k$): the constant-mode cancellation is an integrated Ward identity, as the submission says.
+
+**4.2 The zone average of $g$ (CHECKED, floats; `t03_Jtree.py`).** $g$ is invariant under each reflection $k_j\to-k_j$ to $10^{-14}$. Uniform $L^4$ grids:
+
+| $L$ | $-\langle\operatorname{tr}CU_2\rangle$ | sum $=J_\perp$ estimate |
+|---:|---:|---:|
+| 2 | $-3.82510838$ | $-1.3728320718$ |
+| 4 | $-3.75910581$ | $-1.3081548$ |
+| 6 | $-3.75751461$ | $-1.3142440$ |
+| 8 | $-3.75741880$ | $-1.3156452$ |
+| 12 | $-3.75740949$ | $-1.3160674$ |
+
+The $L=2$ row is the submission's 16-corner mean: it states $S_2\in[-1372833,-1372832]/10^6$ and first piece in $[-3825109,-3825108]/10^6$ (L791-L796). Both agree. The sequence converges to about $-1.316$, and the finite-$p$ exact-lift computation of section 3 (a different background family, a different coordinate chart, no Taylor expansion in $p$) gives $-1.313$ at $L=8$. So the claim (U3) that the $p^2$ coefficient of the matched smooth family equals the subtracted response of the true minimizing lift is supported numerically. The mixed-vertex average $-3.7574$ lies in the submission's two-sided price $J_U\in[-4.351051,-3.672289]$ (L696).

@@ -105,7 +105,7 @@ Script `ym4d-cmtew-crux-fable/of_falsifier.py`, log `of_falsifier.log` (numeric 
 
 ## 3. Lean check of Theorem OF
 
-File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (SHA-256 7df1c78f2858ce9c662941e1eb2e351cac3cd3f0cd466ed56257cf2e4d5d9925). It imports the record's `GapChain.SeedContraction` (row 2344) and through it `CubicDefect` (row 1930) and `TheoremS` (lane `lean/gapchain`). Compiled on the Mac mini inside the built Sussman-Alpoge release (`lake env lean`, toolchain leanprover/lean4:v4.33.1, the release's own; not 4.36.0), from a scratch copy of the four sources, in import order, each exit code 0, no `sorry`, no `native_decide`, no warning lines; logs kept in the scratch folder only. `#print axioms` output, verbatim:
+File `ym4d-cmtew-crux-fable/GapChain/OneFold.lean` (SHA-256 70655e1c549031f755a6f29ec2ad54c8067ff326cfc26c6af7b37e1f4155efd3; at Step 7 I added a prior-work paragraph to its header comment and recompiled it and `OneFoldSA.lean` at 04:38Z, both exit code 0, same axiom lines; the first compiled version had SHA-256 7df1c78f...d9925 and differed only in that comment). It imports the record's `GapChain.SeedContraction` (row 2344) and through it `CubicDefect` (row 1930) and `TheoremS` (lane `lean/gapchain`). Compiled on the Mac mini inside the built Sussman-Alpoge release (`lake env lean`, toolchain leanprover/lean4:v4.33.1, the release's own; not 4.36.0), from a scratch copy of the four sources, in import order, each exit code 0, no `sorry`, no `native_decide`, no warning lines; the logs with the axiom lines and the build script are in `ym4d-cmtew-crux-fable/lean-logs/`, with a replay recipe in `ym4d-cmtew-crux-fable/README.md`. `#print axioms` output, verbatim:
 
 ```
 'GapChain.lastFold_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -215,3 +215,42 @@ Groups. Theorem OF holds for every compact group for which row 2080's trace stat
 
 - Step 7 (04:34Z, date -u): second novelty search. Found that the one-cube seed is on file (Theorem S, row 697; shapes, rows 705/707; Grover's criterion, rows 1592/1594). Corrected Sections 2.0, 2.1, 2.2 (iii), 4 and 5.1 in place. The proofs and the Lean statements are unchanged; only the description of what is new changed.
 
+- Step 8 (04:39Z, date -u): summary of the run and the RESULT line.
+
+## 6. Summary
+
+### 6.1 What is established
+
+| Statement | Status |
+|---|---|
+| Theorem OF (abstract `FourAxis`; four last folds <= l <= 1/100 give A(2p) <= 68 l^2 and the next last fold <= 37 l^2) | PROVED by hand (2.2); Lean kernel (`FourAxis.contract_lastFold`), axioms propext, Classical.choice, Quot.sound |
+| On cubes of any abstract `TorusData`: fold n <= phi n; fold n <= 1/100 gives phi (2n) <= 1/100; fold (2^k D) <= (37/100)^(2^k)/37 | Lean kernel (`fold_le_phi`, `phi_of_fold`, `fold_iter`) |
+| Wilson SU(2), every beta > 0, D >= 3: Fold beta D <= 1/100 gives Phi2 beta (2D) <= 1/100; 0 <= Fold <= Phi2 | Lean kernel (`entrance_of_fold`, `Fold_le_Phi2`, `Fold_nonneg`) |
+| Sussman-Alpoge family: `OneFoldSA L M g0 r` gives `SeedSA L M g0 (2r)`, and `SeedSA r` gives `OneFoldSA r`, under positivity of the coupling and side >= 3 at late cutoffs | Lean kernel (`seedSA_of_oneFold`, `oneFold_of_seedSA`) |
+| Composition with row 2344's consumer (witnesses, gap at gapRate(2^16 r), unique vacuum from `OneFoldSA r`) | ARGUED: one application of two kernel statements; not compiled |
+| Corollary 4.1: theta^neu <= 1/500 and 1 - z_1 <= 1/1000 on the torus D x (2D)^3 give Phi_2(2D) <= 1/100 | PROVED by hand from Theorem OF and two CITED identities (rows 2417/2420, 2325) |
+| Corollary 4.2: N(r) and one twist ratio give E(r) | PROVED given the cited rows; N(r)'s side conditions not re-derived |
+| Slice forms (1.4), 5.2 (a); time-doubling of twist parts, 5.2 (e) "PROVED part" | PROVED identities; restatements |
+| Electric threshold of order one, 5.2 (e); thin tori, 5.2 (f) second part; fractional weights, 5.2 (d); dual family, 5.2 (g) | ARGUED |
+| No check by another model. All of the above is author's work of one run. | |
+
+Not established: any upper bound on (N_D) or (T_D) at a physical side; any lemma at a named coupling in the band; any statement that separates SU(2) in four dimensions from the listed twins.
+
+### 6.2 Where this leaves the seed
+
+- Family: both; kernel statement on SA only. Side: one r, with D = r/(2a) the time period and 2D the spatial period of the one torus. Cutoffs: infinitely many k on SA (`OneFoldSA`); on October the hand statement at each good mesh. Phase, field domain: those of the consumers of E(r). Multiplicities: all.
+- The entrance constant on the one-cube seed at the shape of Theorem S is now Phi_B <= 1/100 (excited trace <= 1/200), where the record had 1/1650 on the trace (rows 705/707) and 1/100 on the four-box defect (row 2080). In the record's guide model this moves the side by about 2 correlation lengths (rate filter 10.6 against 14.8 for m b). It does not change which coupling or which physical size must be controlled.
+- First unproved step, exactly: `GapChain.KernelSeed.OneFoldSA L M g0 r` for one r (file `ym4d-cmtew-crux-fable/GapChain/OneFoldSA.lean`): for infinitely many k, 2 log Z(D x (2D)^3) - log Z((2D)^4) <= 1/100 at D = r L^k and beta = betaAt L M k g0; or the same inequality on October's meshes. In the brief's words this is the seed itself: the neutral low-energy weight (N_D) together with the twist free energy (T_D) at the box, on one torus. It is equivalent to E(r) up to one doubling of r. I have no mechanism for it. By the record's own classification it needs (K-I) or (K-II) of row 1386.
+
+### 6.3 Kill kinds for the lines of this run
+
+- Theorem OF: not a kill; a proved constant. By rule 13 (d) it is a reduction whose new input (`OneFoldSA`) is not proved; it is weaker than both on-file entrances at the same side (a claim for the checker: `Fold_le_Phi2`, and 2 log(1 + 1/1650) < 1/100), and equivalent to E(r) after one doubling. I do not claim it as progress on the core.
+- Lines 5.2 (a)-(g): each stops at the seed or at a restatement; none was refuted. If a kind is wanted: K3 (the style gives no upper-bound source), target open.
+
+### 6.4 Process notes
+
+- Times in the step log are from `date -u`, except that I first typed three of them by hand and they were wrong by 1 to 20 minutes; each was corrected against the command output.
+- No downloads. Committee folders and the other run's output were not read. Nothing was committed or pushed. No file outside `library/cmtew-crux-fable-5-2.md` and `ym4d-cmtew-crux-fable/` was edited. The tree node and registry row for this result are for the lead.
+- Numerics and Lean ran under the numeric lock at 62 to 79 percent free memory; peak 7.9 GB (Lean, `Stage0`), which is above the 2 GB figure of the process appendix for Python jobs; the Python job stayed far below it.
+
+RESULT: No proof of E(r) and no new mechanism for it. PROVED and kernel-checked (Lean 4.33.1 in the built Sussman-Alpoge release; axioms propext, Classical.choice, Quot.sound; author only, unchecked by another model): Theorem OF, a sharper one-cube entrance: for Wilson SU(2) at every beta > 0 and D >= 3, 2 log Z(D x (2D)^3) - log Z((2D)^4) <= 1/100 gives Phi_2(2D) <= 1/100 (quantitatively Phi_2(2D) <= 68 l^2 and the next fold <= 37 l^2), and on the Sussman-Alpoge family `OneFoldSA r` gives `SeedSA (2r)`; it suffices that the full excited trace of the one cube (2D)^3 at time D is at most 1/200, against 1/1650 (rows 705/707) and 1/5041 (Theorem S, row 697) on file. With two cited identities this reduces E(r) to two numbers on one torus D x (2D)^3: the neutral excited trace (<= 1/500) and one twist ratio (1 - z <= 1/1000); N(r) plus that one twist ratio gives the full E(r). Failed or not reached: every line on the core (Section 5) stopped at the seed; the falsifier found no counterexample to Theorem OF and shows its constant is tight for the hypotheses used. First unproved step: the seed itself in the one-fold form `OneFoldSA L M g0 r` (neutral low-energy weight and twist free energy on one torus at one physical side); it needs a typical-field stiffness with a sign or a renormalization step at order-one coupling, and I have neither.

@@ -393,3 +393,29 @@ A caution from my own experiment: at radius 3 I summed all 324 columns, each wit
 **10.3 Two Schur row sums (CHECKED, this lane; `t14_rowsums.py`).** The largest absolute Laurent row sums over the 324 link types are $204336.0000$ for $405000\,D_0$ and $7004.0000$ for $45000\,K'_{,12}$. The submission's bounds 204336 and 7004 (L903) are these maxima exactly.
 
 **10.4 Finite-momentum exact-lift layer at $L=16$ (floats; `logs/oneloop_L16.log`).** $J_\perp(p)=-1.235127,\ -1.294917$ at $p=0.2,\ 0.1$; first Richardson step $-1.314846$. At $L=8$ the same step gives $-1.311825$ and the small-$p$ limit ($p$ down to $0.025$) is $-1.313019$, a shift of $-0.0012$. With that shift the $L=16$ value is $-1.3160$, against $-1.316085$ from the Taylor layer.
+
+- 2026-12-11T01:34Z. Exact recomputation done: the six certified integer totals, the two spin contractions and all stated rationals are reproduced exactly from my own stencils (`t15_exact.py`, `t17_exact_cL.py`); section 10.5.
+
+**10.5 Exact rebuild of the finite part of the upper endpoint, outside the kernel (CHECKED, this lane; criteria in `t15_exact.py` and `t17_exact_cL.py` before the runs).** Section 4.10 was in floats. This is the same test in exact integer arithmetic.
+
+- Stencils: my float operators (`sys2.py`) rounded at the submission's denominators. Distance to the nearest integer: $9\cdot10^{-13}$ for $625K'$ and $22500F$, at most $8\cdot10^{-4}$ for $5062500000000A$ (values up to $10^{11}$), $8\cdot10^{-12}$ for $405000D_0$. So the operators are rational with exactly these denominators and the rounding is unambiguous.
+- Orbit representatives and weights: mine (10.2, 4.10).
+- Trial columns: the submission's deterministic integer proposal iteration (`solve` of the archive's `fey_inttrial.py`, 100 plus 130 steps, copied into my script and run on my stencils). The trial is arbitrary data; I use theirs so that the totals are comparable digit by digit.
+- Residuals on the radius-6 ball and dot products: numpy `int64` matvecs (overflow assertions as in the note), Python integers for the sums.
+
+Result: the six totals $(\|u_F\|^2,\|v_F\|^2,\|v_I\|^2,\|v_A\|^2,\langle u_I,a\rangle,\langle u_A,v_I\rangle)$ are
+
+```text
+409335077716706
+9685468335266927882
+566000668651166044
+256796938659885393399050645776
+-51142926819832632136
+-61108956282276
+```
+
+**identical to the six kernel-certified integers of L845-L853.** With the stated scales they give exactly the stated $N$, $E_F$, $E_I$, $E_A$ and $T$ (`fractions`). The two spin contractions are also exact: $\sum|405000D_0|^2=1301474140704$ and $-\sum H_{ij}(z)H_{ji}(-z)=85528850243413063680$ with $H=(1250K')(405000D_0)$, hence $c_L=-318290781191359/1687500000000000$. Together with 4.12 (root prices and assembly, exact) and 10.1 (kernel replay of the neutral boxes, of the 330 stability boxes and of $77/20736$), every finite ingredient of
+$$
+ J\le T+14\sqrt{E_AE_I}+\tfrac14\big(\sqrt N+14\sqrt{E_F}\big)^2+c_L-\tfrac{77}{20736}-\tfrac{246671}{10^6}=-0.34471708\ldots
+$$
+has now been reproduced by this lane, either in the kernel or in exact integer arithmetic on operators derived by quaternion differentiation. This is the rebuild the brief asks for. What remains inherited is analysis only: (U1) and the limits from row 2389, and the written steps (U3)-(U8), which section 5 re-derives and sections 4.1-4.11 test.

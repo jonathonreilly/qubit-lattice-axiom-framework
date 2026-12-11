@@ -55,3 +55,31 @@ $$
        =\tfrac12\operatorname{Tr}(CK''(0))-\tfrac12\operatorname{Tr}(CK'(0)CK'(0)), \qquad (1.4)
 $$
 and $J$ is the limit of $[H_1(p)-H_1(0)]/w(p)$. Form (1.4) uses no vertex table at the identity: the Haar term $-\tfrac13\sum|X_\ell|^2$ of (2a) and the jets $P,V,E_3,E_4$ are replaced by exact differentiation of quaternion words at a shifted background. I use (1.4) as the independent data path in section 4.
+
+- 2026-12-11T00:21Z. Read the submission's prose in full (`library/cmtew-block-sign.md` L1-L1068; the rest is the embedded archive). Section 2 records what it asserts. No other check of row 2425 and no guide file has been opened.
+
+## 2. What the submission asserts, and on what (read after section 1 was on file)
+
+**2.1 Exact assertion (CITED: submission L17-L22).** "PROVED, conditional on the compact-posterior expansion and bulk estimates in row 2389. At $s=y=Y=2^{2^{41}}$": $-24961272/10^6\le J\le-344717/10^6$ and $Y-D_Y\ge344717/10^6-\rho>344716/10^6$, with $\rho=2b^{-2}h^{-6}/Y=2^{127+6\cdot2^{30}-2^{41}}$, $b=2^{-63}$, $h=2^{-2^{30}}$. Sub-claims: $J_\parallel\in[-246864,-246671]/10^6$ and $J_\perp\in[-24714408,-98046]/10^6$.
+
+**2.2 Periods and limit order (CITED: submission L40, L42-L49).** Untwisted tori, even coarse periods at least four, fine periods three times larger; bulk limit at fixed compatible $p\ne0$, then $p\to0$; complex variance; one transverse wave (direction-2 links, momentum $pe_1$); all three colours. This is the object of section 1 and of the brief. CHECKED (this lane, by comparison with section 1): same density, same weights $13/25$, $2/25$, same score, same units, same sign convention ($D_Y-Y=J+R_Y$).
+
+**2.3 The source reduction (CHECKED, this lane, arithmetic and scope only).** Row 2389 (1) is stated "for $0<\epsilon\le h/2$ ... set the bare and pin coefficients both to $\epsilon^{-2}$" (`redo-2022-1.md` L52), so it covers $s=y=Y$, the density of the brief. (4) gives $|R_Y|\le\rho=2b^{-2}h^{-6}/Y$ with $b=\sigma/8=2^{-63}$. Arithmetic: $2\cdot2^{126}\cdot2^{6\cdot2^{30}}/2^{2^{41}}=2^{127+6\cdot2^{30}-2^{41}}$, and $2^{41}-6\cdot2^{30}-127=2042\cdot2^{30}-127>1024\cdot2^{30}=2^{40}$, so $\rho<2^{-2^{40}}$. The submission applies (4) to exactly these strengths and adds nothing to it. I did not re-derive row 2389's cluster expansion; that is the stated condition of the result (its own check is row 2404, not read here).
+
+**2.4 The chain for the upper endpoint, as I read it (CITED: submission L24-L38, L286-L301, L716-L747, L798-L864).**
+
+- (U1) $J=J_\parallel+J_\perp$: the one-loop term is $\tfrac12\log\det K(t)$ along the minimizing Cartan path, and $K(t)$ splits into the colour along $T$ and the two charged colours (row 2389 L169).
+- (U2) $J_\parallel=-\tfrac{20}{81}+\langle\sum_\mu[\tfrac{uw(3u-wv_\mu^2)}{54}-\tfrac1{972}]H_{\mu\mu}\rangle$, evaluated on 330 sorted momentum boxes in Lean: $J_\parallel\in[-0.246864,-0.246671]$.
+- (U3) "Local flux evaluation": $J_\perp=\partial_B^2\operatorname{tr}_0\log K_\perp$ along the affine joint background $A_{v,2}=Bv_1/9$, $b_{x,2}=Bx_1$ (uniform flux $t=B/9$ on fine $12$ faces).
+- (U4) Determinant identity $\log\det K_\perp^{\rm tree}(t)=\log\det(H+GG^*)(t)-2\log\det(G^*G)(t)$, so $J_\perp=J_{\rm ell}+J_{\rm ghost}$.
+- (U5) $J_{\rm ghost}\le-77/20736$ from the closed-walk (area squared) expansion of the killed scalar Laplacian.
+- (U6) Integration by parts in the loop momentum: $J_{\rm ell}=\int\operatorname{tr}(C'A_0')+I'-\|AB+BA-E'\|^2-\|[A,B]+D'\|^2$.
+- (U7) Completion of the skew square with the trial $\lambda D_0$, $\lambda=3/128$: $J_{\rm ell}\le\operatorname{Re}\int\operatorname{tr}(C'A)+\tfrac14\|C'F\|^2+c_L$.
+- (U8) Finite trial columns on $|x|_1\le5$ and the uniform bound $K'\succ I/14$: $\operatorname{Re}\int\operatorname{tr}(C'A)\le T+154/10^5$, $\tfrac14\|C'F\|^2\le i_*$.
+- Sum: $J\le-0.246671+(-0.602492+0.00154)+0.695236-0.188617-0.003713=-0.344717$.
+
+The lower endpoint uses the same identities with Cauchy-Schwarz and a killed-walk bound $\gamma<7$ for the scalar determinant.
+
+**2.5 What is new in row 2425 relative to row 2389 (my reading).** Row 2389 had the expansion, the limits, $|R_Y|\le\rho$ and $J_\parallel\in[-27/100,-919/4050]$, and left $J_\perp$ open. Row 2425 claims the bound on the two charged colours (and a narrower neutral interval). So the new content is (U2)-(U8); (U1) and the reduction are imported.
+
+**2.6 Plan of this check.** (a) Compute $J_\parallel$ and $J_\perp$ from the primary definition by my own code: exact quaternion words, tree slice, exact minimizing lift $a=CQ^*b$, finite $p$, automatic differentiation of the local energy terms instead of vertex tables (form (1.4)). (b) With the same code, test the analytic identities (U3), (U4), (U6), (U7) numerically and locate the certified rationals ($T$, $c_L$, $i_*$, the ghost bound) against float values of the integrals they bound. (c) Read the load-bearing written arguments line by line. Floats are guides: they can refute an identity or an interval, never certify one.

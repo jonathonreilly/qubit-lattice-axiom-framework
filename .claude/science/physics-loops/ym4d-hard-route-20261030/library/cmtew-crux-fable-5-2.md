@@ -116,3 +116,31 @@ What the kernel checked, exactly (rule 13 (e)):
 
 Not yet in the kernel at this step: the Wilson instance of `fold` as two partition functions, and the statement on the Sussman-Alpoge family. Section 3b adds them if the build succeeds.
 
+- Step 4 (04:19Z, date -u): Lean check of the Wilson and family forms of Theorem OF.
+
+### 3b. Wilson SU(2) and the Sussman-Alpoge family (Lean kernel)
+
+File `ym4d-cmtew-crux-fable/GapChain/OneFoldSA.lean` (SHA-256 39d28b5c4d6ef34d051aec3e468d2e5cd87487ca1fb474f642ce4d6b472491d6). Imports: the lane's `Assembly` (Wilson torus data, rows 1506-1509), the record's `SeedStatement` (row 2344: `Phi2`, `entranceSet`, `SeedSA`) and `OneFold`. Compiled in the same way (toolchain v4.33.1, the release build), after `LemmaM1, SequenceLemma, Wilson, Transfer, Trace, Periodic, Assembly, Stage0, SeedStatement` from byte-identical scratch copies of the lane sources (`cmp` clean); every exit code 0; peak resident memory 7.9 GB at `Stage0`; numeric lock held. `#print axioms`, verbatim:
+
+```
+'GapChain.KernelSeed.cubeWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.phi_eq_Phi2'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.fold_eq_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.entrance_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Phi2_double_of_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Fold_le_Phi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.seedSA_of_oneFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.oneFold_of_seedSA' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+What the kernel checked, exactly:
+
+- `Fold beta D := 2 log Z(D x (2D)^3) - log Z((2D)^4)`, with Z = `Wilson.partition` (the untwisted SU(2) Wilson partition function of row 2344's statement file), time period D, the three spatial periods 2D.
+- `entrance_of_fold`: for beta > 0 and D >= 3, `Fold beta D <= 1/100` gives `Phi2 beta (2D) <= 1/100`.
+- `Phi2_double_of_Fold`: `Fold beta D <= l <= 1/100` gives `Phi2 beta (2D) <= 68 l^2` and `Fold beta (2D) <= 37 l^2`.
+- `Fold_le_Phi2`, `Fold_nonneg`: `0 <= Fold beta D <= Phi2 beta D`.
+- `OneFoldSA L M g0 r`: the set of k with `Fold (betaAt L M k g0) (r L^k) <= 1/100` is infinite. `seedSA_of_oneFold`: if at all late cutoffs `betaAt > 0` and `r L^k >= 3`, then `OneFoldSA L M g0 r` gives `SeedSA L M g0 (2r)`. `oneFold_of_seedSA`: under the same late condition `SeedSA L M g0 r` gives `OneFoldSA L M g0 r`.
+
+Notes. (i) The late condition is supplied where row 2344's consumer is used: in `su2_fixed_observable_gap_of_seed` the roots clause gives `betaAt > 0` at late cutoffs and `r >= 1`, `L >= 3`, `k >= 1` give the side (CITED: `ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean` L133-L166). So `OneFoldSA L M g0 r` gives the witnesses, the gap at `gapRate (2^16 r)` and the unique vacuum by composition with that theorem at side 2r. The composition itself is NOT compiled here (it needs the long consumer chain); it is one application of two kernel-checked statements. (ii) The lane file `Stage0.lean` has four declarations that use `sorry` (known; row 1669 names one). None of the nine statements above depends on them: the axiom lists contain no `sorryAx`. (iii) Toolchain 4.33.1, not 4.36.0: the release build is the only place where the Wilson modules compile on this machine.
+

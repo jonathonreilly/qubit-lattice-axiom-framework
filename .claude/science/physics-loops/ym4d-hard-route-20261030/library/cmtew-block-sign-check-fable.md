@@ -134,3 +134,34 @@ The basis-independent first piece $-\operatorname{tr}(CU_2)$ at $k=0$ is $-5.013
 | 12 | $-3.75740949$ | $-1.3160674$ |
 
 The $L=2$ row is the submission's 16-corner mean: it states $S_2\in[-1372833,-1372832]/10^6$ and first piece in $[-3825109,-3825108]/10^6$ (L791-L796). Both agree. The sequence converges to about $-1.316$, and the finite-$p$ exact-lift computation of section 3 (a different background family, a different coordinate chart, no Taylor expansion in $p$) gives $-1.313$ at $L=8$. So the claim (U3) that the $p^2$ coefficient of the matched smooth family equals the subtracted response of the true minimizing lift is supported numerically. The mixed-vertex average $-3.7574$ lies in the submission's two-sided price $J_U\in[-4.351051,-3.672289]$ (L696).
+
+- 2026-12-11T00:42Z. Elliptic and ghost systems built (`t04_ell.py`, `t05_pieces.py`). The two raw spin contractions and $c_L$ are reproduced exactly; $t(A_{\rm src})$ approaches $T$; sections 4.3-4.5. Finer grids running.
+
+**4.3 The elliptic Hessian and the ghost (CHECKED, floats; `t04_ell.py`, criteria written first).** $K'=H+GG^*$ on all 324 links per cell, with the squared covariant divergence at the 80 nonroot sites; ghost $G^*G$ on the nonroot sites. Smallest eigenvalue of $K'(k)$ on 44 sampled real $k$: $0.08522$, at $k=0$, above $1/14=0.07143$ (submission L751). It equals the smallest eigenvalue of $G^*G$ at $k=0$, as it must ($K'G\varphi=GG^*G\varphi$). Closed-square forms of both systems equal the numerical second $p$-derivative. Zone averages:
+
+| $L$ | $J_{\rm ell}=\langle g'\rangle$ | $J_{\rm ghost}=-2\langle g_{\rm gh}\rangle$ | sum | tree $J_\perp$ (4.2) |
+|---:|---:|---:|---:|---:|
+| 4 | $-1.369454$ | $-0.040137$ | $-1.409591$ | $-1.308155$ |
+| 6 | $-1.284227$ | $-0.039232$ | $-1.323459$ | $-1.314244$ |
+| 8 | $-1.278075$ | $-0.038707$ | $-1.316781$ | $-1.315645$ |
+
+The two columns approach each other (difference $0.101$, $0.0092$, $0.0011$): the determinant identity (U4) is supported. $J_{\rm ghost}\approx-0.039$ is negative and inside $[-\gamma,-77/20736]=[-6.03,-0.0037]$ (U5).
+
+**4.4 Exact raw contractions (CHECKED, this lane).** With my own $K'$ and $D_0=V_1+K'_{,12}$ (built by differentiation, not from the word tables):
+
+| quantity | this lane | submission (L829-L834) |
+|---|---:|---:|
+| $\langle\|D_0\|_F^2\rangle$ | $7.9346083872$ | $1301474140704/405000^2=7.9346083872$ |
+| $\langle\operatorname{tr}K'D_0^*K'D_0\rangle$ | $333.7202509117$ | $85528850243413063680/(1250\cdot405000)^2=333.7202509117$ |
+| $c_L=\lambda^2(\cdot)-2\lambda(\cdot)$, $\lambda=3/128$ | $-0.1886167592$ | $-318290781191359/1687500000000000=-0.1886167592$ |
+
+These are finite Parseval sums, so the grid value is exact once $L\ge4$. $D_0$ is skew-Hermitian and $V_0=\mp2iK'_{,2}$ pointwise to machine precision (L521). So the submission's full-link words for $K'$ and $D_0$, including the divergence rows, agree with direct differentiation to 11 digits.
+
+**4.5 The pieces of the upper test (CHECKED, floats; `t05_pieces.py`).** Zone averages on $L^4$ grids. $t(\cdot)=\operatorname{Re}\langle\operatorname{tr}C'\,\cdot\rangle$.
+
+| $L$ | $t(A_0')$ | $I'$ | $\|H_s\|^2$ | $\|Z+D'\|^2$ | $t(A_{\rm src})$ | $\|Z+D'-\mathcal T\|^2$ | $\tfrac14q'(F)$ | $\tfrac14\|C'F\|^2$ | identity residual |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4 | $-0.605042$ | $0.359521$ | $0.154966$ | $0.871864$ | $-0.603611$ | $0.684678$ | $0.457906$ | $0.473980$ | $-9.7\cdot10^{-2}$ |
+| 8 | $-0.604152$ | $0.280544$ | $0.179559$ | $0.773146$ | $-0.602708$ | $0.585973$ | $0.378417$ | $0.391574$ | $-1.8\cdot10^{-3}$ |
+
+"Identity residual" is $\langle g'\rangle-[t(A_0')+I'-\|H_s\|^2-\|Z+D'\|^2]$; the same number comes out for the completed form $t(A_{\rm src})+c_L+I'-\|H_s\|^2-\|Z+D'-\mathcal T\|^2$. Both identities use integrations by parts in $k$, so they hold for the integral and not for a coarse grid; the residual falls by a factor 55 from $L=4$ to $L=8$. The certified trace centre is $T=-0.6024918$ with error $0.00154$; my grid values $-0.603611$, $-0.602708$ approach it (finer grids in section 4.6). The certified quadratic price $i_*=0.695236$ is above $\tfrac14\|C'F\|^2\approx0.39$.

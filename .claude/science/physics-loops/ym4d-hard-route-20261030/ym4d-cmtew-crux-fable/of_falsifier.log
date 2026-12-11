@@ -1,0 +1,4 @@
+Part A: samples in range 3663, failures 0, max A(2p)/l^2 = 4.0395228, max e3/l^2 = 1.4750036e-10
+Part B: largest feasible A(2p)/l^2 found = 67.724685 (proof bound 67.7246.. at l = 1/100; theorem constant 68)
+VERDICT: PASS (guide only)
+nice python3 ym4d-cmtew-crux-fable/of_falsifier.py  211.48s user 0.50s system 99% cpu 3:32.68 total

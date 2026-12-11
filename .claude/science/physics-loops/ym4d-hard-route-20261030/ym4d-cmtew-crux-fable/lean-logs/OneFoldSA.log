@@ -1,0 +1,28 @@
+'GapChain.KernelSeed.cubeWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.phi_eq_Phi2'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.fold_eq_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.entrance_of_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.entrance_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Phi2_double_of_Fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Fold_le_Phi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.Fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.seedSA_of_oneFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.oneFold_of_seedSA' depends on axioms: [propext, Classical.choice, Quot.sound]
+       98.04 real         4.46 user        20.54 sys
+          7659749376  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              484047  page reclaims
+              430938  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               28704  voluntary context switches
+              416486  involuntary context switches
+          3293644231  instructions retired
+          1214593587  cycles elapsed
+           136945216  peak memory footprint

@@ -15,7 +15,7 @@ Constraints observed: no subagents; no downloads (lead's footer); committee fold
 
 - Step 0 (03:20Z): read GOAL.md, the head of FINISH.md, queue row 2431 and the brief. Output file created. Memory free 78 percent.
 
-- Step 1 (03:45Z): read the October reading (`library/prior/october-readable-read-2026-12-11.md`, CITED, unchecked): it supplies no finite-volume spectral, two-volume or twist estimate. Read the propagation proof (row 2080, `library/gap-phi-engine-astra62.md` L31-L75). Ran a keyword census of the record before choosing a mechanism (rule 0a): every standard mechanism I listed has rows on file (counts of FINISH rows naming it): Chatterjee's strong-mass-gap mechanism (52), Dobrushin-Shlosman (24), Tomboulis-Yaffe (18), Durhuus-Frohlich (10), lattice bootstrap (16), step scaling (9), pinned-cell stiffness (rows 1007-1016), Hellinger / mutual information / Renyi forms (13 / 5 / 13), half-slab forms (6). So none of these is offered below as new.
+- Step 1 (03:44Z): read the October reading (`library/prior/october-readable-read-2026-12-11.md`, CITED, unchecked): it supplies no finite-volume spectral, two-volume or twist estimate. Read the propagation proof (row 2080, `library/gap-phi-engine-astra62.md` L31-L75). Ran a keyword census of the record before choosing a mechanism (rule 0a): every standard mechanism I listed has rows on file (counts of FINISH rows naming it): Chatterjee's strong-mass-gap mechanism (52), Dobrushin-Shlosman (24), Tomboulis-Yaffe (18), Durhuus-Frohlich (10), lattice bootstrap (16), step scaling (9), pinned-cell stiffness (rows 1007-1016), Hellinger / mutual information / Renyi forms (13 / 5 / 13), half-slab forms (6). So none of these is offered below as new.
 
 ## 1. Orientation (kinematics only; nothing in this section is progress)
 
@@ -30,4 +30,59 @@ Notation. F(x) = log Z(x) for a 4-torus with integer periods x = (x_1..x_4) at o
 (1.4) Antipodal-slice form (D even). Let nu be the law of one time slice of the periodic D x B torus and nu(.|U) the conditional law of the slice at time D/2 given the slice U at time 0. Then purity_D(B) = E_{U,U' iid nu} [ BC(nu(.|U), nu(.|U'))^2 ], BC the Hellinger affinity. PROVED: with f_U(V) = T^(D/2)(U,V) >= 0, T^D(U,U') = <f_U, f_U'> and T^D(U,U) = |f_U|^2, and f_U^2/|f_U|^2 is the density of nu(.|U). Hence l <= E KL(nu(.|U) || nu(.|U')) and 1 - purity <= 4 TV(Law(U_0, U_{D/2}), nu x nu). The record has Hellinger and conditional-law forms (rows 1147-1611, 1843); I claim nothing new here.
 
 Reading of the brief against these forms: every form asks for the same object, the collective low-energy weight at one physical side. I found no kinematic identity that lowers it.
+
+- Step 2 (04:04Z, date -u): choice of method, after the census. I found no mechanism for the core that the record has not tried (details in Section 5). I therefore attack what can be proved: the number of objects in the seed. Result of this step: Theorem OF below (one fold of the four suffices). Falsifier criteria are in 2.3 and were written before any run.
+
+## 2. Theorem OF: the largest box alone carries the seed (PROVED by hand; Lean check in Section 3)
+
+### 2.1 Statement
+
+Setting (CITED: `ym4d-cmteu-kernel-seed/GapChain/SeedContraction.lean` L186-L214, structure `FourAxis`; row 2344, checked by row 2348). G(a, x, y, z) is a real function of four integer periods, all at least 3, with two properties along each of the four axes i:
+
+- (n_i) the drop along axis i is non-negative: 2 G(p) - G(D_i p) >= 0, where D_i doubles period i;
+- (c_i) Step S: if z := 2 G(p) - G(D_i p) <= 1/12 then 2 G(D_i p) - G(D_i D_i p) <= (11/20) z^2.
+
+For Wilson, G = log of the partition function of the rectangular torus, and (n_i), (c_i) are `TorusData.fourAxis` (same file, L341). No symmetry of G under permutations of the periods is used in the abstract statement.
+
+Fix a base shape p = (a, x, y, z), all periods >= 3. Write 2p = (2a, 2x, 2y, 2z). The four last folds at p are
+
+  l_0 = 2 G(a, 2x, 2y, 2z) - G(2p),  l_1 = 2 G(2a, x, 2y, 2z) - G(2p),
+  l_2 = 2 G(2a, 2x, y, 2z) - G(2p),  l_3 = 2 G(2a, 2x, 2y, z) - G(2p).
+
+**Theorem OF.** If l_i <= l <= 1/100 for i = 0..3, then
+
+  A(2p) := 16 G(2p) - G(4p) <= 68 l^2 <= 17/2500 < 1/100,
+
+and the last fold of the doubled shape along axis 3 obeys 2 G(4a, 4x, 4y, 2z) - G(4p) <= 37 l^2.
+
+**Corollary OF-cube (Wilson, any beta >= 0, integer D >= 3).** On cubes the four last folds are equal by symmetry, to l_3(D) = 2 F(D, 2D, 2D, 2D) - F(2D, 2D, 2D, 2D), the j = 3 term of the fold form (1.1). So
+
+  l_3(D) <= 1/100  implies  Phi_2(2D) <= 68 l_3(D)^2 <= 1/100  and  l_3(2D) <= 37 l_3(D)^2.
+
+Since log(1 + theta_3(D)) <= l_3(D) <= 2 log(1 + theta_3(D)) (CITED: row 2325 (A)), it is enough that the full excited trace of the ONE spatial cube (2D)^3 at the ONE time D obeys theta_3(D) = Tr (T_{(2D)^3}/lambda_0)^D - 1 <= 1/200.
+
+**Consumer.** E_1(r): "l_3(D; beta) <= 1/100 at a side D with 3 <= D <= r/(2a), on the cutoffs the family requires" implies E(r) at the side 2D <= r/a. So every consumer of E(r) (rows 2245, 2344) reads E_1(r) unchanged. Conversely E(r) at side D gives l_3(D) <= Phi_2(D) <= 1/100, which is E_1(2r). So E_1 and E are equivalent up to one doubling of r. This is a simplification of the object (one box and one pair of times in place of four boxes), NOT progress on the core: the open input is the same low-energy weight, now on the single cube (2D)^3 at time D.
+
+### 2.2 Proof
+
+All shapes below have periods >= 3. Write d_i(q) = 2 G(q) - G(D_i q) >= 0 for the drop along axis i at shape q.
+
+Identity (C), for i != j and any q: d_i(D_j q) = 2 d_i(q) + d_j(D_i q) - 2 d_j(q). Proof: both d_i(D_j q) - 2 d_i(q) and d_j(D_i q) - 2 d_j(q) equal 2 G(D_i q) + 2 G(D_j q) - 4 G(q) - G(D_i D_j q). Since d_j(q) >= 0, (C) gives
+
+  (C') d_i(D_j q) <= 2 d_i(q) + d_j(D_i q).
+
+Put e_0 = d_0(2p), e_1 = d_1(D_0 2p), e_2 = d_2(D_1 D_0 2p), e_3 = d_3(D_2 D_1 D_0 2p). Telescoping gives A(2p) = 8 e_0 + 4 e_1 + 2 e_2 + e_3.
+
+- e_0. The drop along axis 0 at (a, 2x, 2y, 2z) is l_0 <= 1/12, so (c_0) gives e_0 <= (11/20) l_0^2.
+- e_1. Let b_1 = d_1(4a, x, 2y, 2z). With q = (2a, x, 2y, 2z): d_1(q) = l_1 and d_0(D_1 q) = d_0(2p) = e_0, so (C') gives b_1 <= 2 l_1 + e_0. If b_1 <= 1/12, (c_1) at (4a, x, 2y, 2z) gives e_1 <= (11/20) b_1^2.
+- e_2. Let b_2 = d_2(4a, 4x, y, 2z). With q = (2a, 2x, y, 2z): d_2(q) = l_2, d_0(D_2 q) = e_0, so d_2(4a, 2x, y, 2z) <= 2 l_2 + e_0. With q' = (4a, 2x, y, 2z): d_1(D_2 q') = d_1(4a, 2x, 2y, 2z) = e_1, so b_2 = d_2(D_1 q') <= 2 (2 l_2 + e_0) + e_1. If b_2 <= 1/12, (c_2) gives e_2 <= (11/20) b_2^2.
+- e_3. Let b_3 = d_3(4a, 4x, 4y, z). Three uses of (C'), doubling axes 0, 1, 2 in turn from q = (2a, 2x, 2y, z) with d_3(q) = l_3: b_3 <= 8 l_3 + 4 e_0 + 2 e_1 + e_2. If b_3 <= 1/12, (c_3) gives e_3 <= (11/20) b_3^2.
+
+Numbers, with 0 <= l_i <= l <= 1/100 (so l^2 <= l/100): e_0 <= 0.55 l^2; b_1 <= 2.0055 l, e_1 <= 2.2122 l^2; b_2 <= 4 l + 3.3122 l^2 <= 4.0332 l, e_2 <= 8.9465 l^2; b_3 <= 8 l + 15.571 l^2 <= 8.1558 l <= 0.0816 < 1/12, e_3 <= 36.584 l^2. Each b_k is below 1/12, so each use of Step S is admitted. Sum: 8 (0.55) + 4 (2.2122) + 2 (8.9465) + 36.584 = 67.726, so A(2p) <= 68 l^2. The last fold of 2p along axis 3 is d_3(4a, 4x, 4y, 2z) = e_3 <= 37 l^2. QED
+
+Remarks. (i) The proof of row 2080 bounds each b_k by the full defect of an intermediate shape, through A(D_i q) = 2 A(q) - 16 d_i(q) + d_i(2q). Theorem OF bounds b_k by the last folds only, through (C). The inputs are the same two (non-negativity and Step S); the output constant is the same 66-70. (ii) No other single fold works by this argument: the j = 0 fold does not bound the j = 1 fold at the same side (a box (2D, D, D) with N degenerate ground states gives l_1 = log N at any l_0; this is consistent with (n_i), (c_i)). ARGUED, not needed below. (iii) Before I call this new: grep of `library/open-core.md` (no match: that file is the ultraviolet core), FINISH.md and `library/*.md` for "one fold", "single fold", "last fold", "largest box", "one of the four boxes" found no statement of this kind; the earlier lane seed (PUR-io) (row 1646 text) is a different one-cube statement (neutral sector, time side/512). I did not read every file, so "not found by these greps" is what is established.
+
+### 2.3 Falsifier (criteria written before the run)
+
+Mechanism under test: Theorem OF as an implication from (n_i), (c_i). Test: on exactly computable families that satisfy (n_i), (c_i) with all multiplicities (sums of exponentials with integer multiplicities in every direction), compute l_3 and A(2p) in high-precision arithmetic and compare. Families: (F1) G = log(1 + sum_k m_k y_k^(a x y z)), integer m_k >= 1, 0 < y_k < 1 (volume-law excited weights: the exact two-dimensional gauge model and decoupled spectators are of this kind); (F2) G = sum over the 6 coordinate planes of log(1 + m rho^(area of the plane) )-type wrapping terms raised to the transverse number of planes (independent binary planes, the record's screen model of row 2080). FAIL criterion: any sample with max_i l_i <= 1/100 and A(2p) > 68 max_i l_i^2, or e_3 > 37 l^2. A failure means the proof has an error (K2). A pass is a guide only; the Lean check of Section 3 is the proof record.
 

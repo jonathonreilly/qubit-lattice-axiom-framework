@@ -210,3 +210,24 @@ These are finite Parseval sums, so the grid value is exact once $L\ge4$. $D_0$ i
 | $A$ | $2\cdot10^{-16}$ | 0.025 |
 
 All 324 link types, all displacements. Two trigonometric polynomial matrices that agree at random points to 16 digits are the same stencil. So the integer inputs of the elliptic certificate are the Hessian words of the actual Wilson, polar-pin and divergence terms, with the right phases, pin-length curvature and second-order jets. The submission's ordering of link types is the one I use (residues lexicographic, then axis), checked by an assertion. What this does not cover: the Lean files re-derive these stencils from "raw words" and compare; I did not replay that, I compared the generator's output.
+
+- 2026-12-11T01:07Z. Control 9 done: independent float rebuild of the trace and quadratic prices with my own trial columns (`t09_trial.py`, logs `t09_trial_R3.log`, `t09_trial_R5.log`, `t09_trial_R5_lsq.log`); section 4.10. Grid L = 16 for the elliptic pieces done.
+
+**4.10 Independent rebuild of the decisive enclosure (CHECKED, floats; criteria in `t09_trial.py` before the run).** Nothing from the archive is used here. Operators: `sys2.py`. Real-space stencils of $K'$ (9 cell shifts), $F$, $D_0$ (11 shifts) and the affine source $A$ (129 nonzero shifts, range $|z|_1\le3$) are formed from my own entries; the real-space $A$ equals the Bloch formula of section 4.5 at a random $k$ to $10^{-17}$. Orbits of the 324 link types under the 32 signed isometries are computed by my own union-find: 40 orbits with the representatives and sizes `0:16 1:16 2:32 4:16 ... 268:1`, identical to the submission's list (L821-L826). Trial columns: for each representative $j$ and each source $X\in\{I,F,A\}$, the patch-supported $a$ ($|x|_1\le5$, 681 cells, 220,644 unknowns) that minimizes the whole-lattice residual $\|X_j-K'a\|$ (LSQR). Residuals are evaluated on the patch and on the shell $|x|_1=6$, which is everything since $K'$ couples nearest cells only.
+
+| quantity | own trial (float) | submission (Lean-checked rational) |
+|---|---:|---:|
+| $T$ | $-0.602490226$ | $-0.602491756$ |
+| $N=\sum\|a_F\|^2$ | $1.454140022$ | $1.454250330$ |
+| $N_I=\sum\|a_I\|^2$ | $13.795412574$ | $13.795902973$ |
+| $E_F$ | $1.085465\cdot10^{-3}$ | $1.087516\cdot10^{-3}$ |
+| $E_I$ | $5.145406\cdot10^{-3}$ | $5.147746\cdot10^{-3}$ |
+| $E_A$ | $1.742\cdot10^{-6}$ | $2.333\cdot10^{-6}$ |
+
+Mine is the least-squares optimum on that patch, theirs an integer-rounded proposal, so each of their residuals must be at least mine. It is, by 0.2 percent, 0.05 percent and 34 percent. A wrong stencil entry or a wrong multiplicity on their side would not produce residuals sitting just above the true optimum. Resulting float prices:
+
+- trace: $\operatorname{Re}\langle\operatorname{tr}C'A\rangle\in[-0.603816,-0.601165]$ (half-width $14\sqrt{E_AE_I}=1.33\cdot10^{-3}$). It contains my zone-quadrature value $-0.602702$ (section 4.6) and sits inside the certified window $[-0.604032,-0.600952]$.
+- quadratic: $\tfrac14\|C'F\|^2\le\tfrac14(\sqrt N+14\sqrt{E_F})^2=0.694828$ (certified $0.695236$; quadrature $0.390570$).
+- upper endpoints: $J_{\rm ell}\le-0.094954$, $J_\perp\le-0.098667$, $J\le-0.345338$ with the certified neutral upper value $-0.246671$ (my own neutral value is $-0.246744$).
+
+So the decisive signed enclosure $J\le-344717/10^6$ is rebuilt, at float precision, from a different derivation of the operators (quaternion differentiation), a different trial (exact least squares instead of the integer iteration) and different arithmetic (numpy instead of the Lean kernel). With a Galerkin trial on the same patch the prices are weaker ($J\le-0.045$), and at radius 3 the test is inconclusive ($J\le1.9$): the patch radius 5 and the residual-minimizing trial are both needed for the certified margin. A float rebuild is a guide, not a proof step; the proof step is the kernel replay, which I did not rerun.

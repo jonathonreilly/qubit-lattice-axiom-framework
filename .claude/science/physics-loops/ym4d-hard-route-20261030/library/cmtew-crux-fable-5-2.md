@@ -31,9 +31,20 @@ Notation. F(x) = log Z(x) for a 4-torus with integer periods x = (x_1..x_4) at o
 
 Reading of the brief against these forms: every form asks for the same object, the collective low-energy weight at one physical side. I found no kinematic identity that lowers it.
 
-- Step 2 (04:04Z, date -u): choice of method, after the census. I found no mechanism for the core that the record has not tried (details in Section 5). I therefore attack what can be proved: the number of objects in the seed. Result of this step: Theorem OF below (one fold of the four suffices). Falsifier criteria are in 2.3 and were written before any run.
+- Step 2 (04:04Z, date -u): choice of method, after the census. I found no mechanism for the core that the record has not tried (details in Section 5). I therefore attack what can be proved: the entrance threshold of the one-cube seed. Result of this step: Theorem OF below. (Corrected at Step 7: my first draft of this section said that reading one cube was new. It is not; see 2.0.) Falsifier criteria are in 2.3 and were written before any run.
 
-## 2. Theorem OF: the largest box alone carries the seed (PROVED by hand; Lean check in Section 3)
+## 2. Theorem OF: a sharper one-cube entrance (PROVED by hand; Lean check in Section 3)
+
+### 2.0 Relation to the record (written at Step 7, 04:34Z, after a second search; it corrects my first draft)
+
+Reading the seed on ONE cube is on file. I found this only after proving Theorem OF, by grepping the phrase "one cube" in FINISH.md; my first greps ("one fold", "last fold", "largest box") missed it.
+
+- Row 697, Theorem S (`library/gap-crux-restate.md` L170-L207; Lean `lean/gapchain/GapChain/TheoremS.lean` L534-L659, `wilson_theoremS` in `Assembly.lean`): with s(n) = S(n; (2n)^3), the excited trace of the cube (2n)^3 at time n, s(2n) <= ((1 + s(n))^64 - 1)^2 <= 5041 s(n)^2; the seed is s(N) < 1/5041.
+- Rows 705/707 (`library/gap-seed-shape.md`, checked by Claude Opus 5.5 in `gap-seed-shape-check.md`): Theorem D-shape (a) reads the seed as Phi_B(a) = 2 F(a, B) - F(2a, B), which is my fold l_3 for B = (2a)^3; the table of 1.5 gives the proved thresholds on S(a; b^3): 1/1650 at b/a = 2, 1/100 at 3, 1/25 at 4, 1/10 at 6; item 3.6 is OPEN: "between 1/1650 and 1 at r = 2 nothing is known".
+- Rows 1592/1594 (`library/gap-purity-bootstrap-compare-astra62.md` L66-L107): Grover's four staggered purity ratios, each at least 449/450, and their equivalence with the one-cube seed after a bounded change of side.
+- Row 2080 (checked by row 2206; kernel rows 2344/2348): Phi_2(D) <= 1/100 gives Phi_2(2D) <= 70 Phi_2(D)^2.
+
+What Theorem OF adds to these, exactly: at the shape b/a = 2 the proved threshold on Phi_B(a) rises from log(1 + 1/1650) = 6.05 x 10^-4 to 1/100, so on the excited trace from 1/1650 to 1/200; the step constant is 37 on Phi_B (about 149 on the trace, against 5041 and 1479); and the conclusion lands in row 2080's entrance at the doubled side with an explicit constant. The means: the exact identity (C) below gives a factor 2 for each spatial doubling of a drop, where Lemma E / Proposition B3 of the record raise 1 + S to the power 4. This is a partial answer to the OPEN item 3.6 of `gap-seed-shape.md` at r = 2. It is a constant, not a change of kind.
 
 ### 2.1 Statement
 
@@ -61,7 +72,7 @@ and the last fold of the doubled shape along axis 3 obeys 2 G(4a, 4x, 4y, 2z) - 
 
 Since log(1 + theta_3(D)) <= l_3(D) <= 2 log(1 + theta_3(D)) (CITED: row 2325 (A)), it is enough that the full excited trace of the ONE spatial cube (2D)^3 at the ONE time D obeys theta_3(D) = Tr (T_{(2D)^3}/lambda_0)^D - 1 <= 1/200.
 
-**Consumer.** E_1(r): "l_3(D; beta) <= 1/100 at a side D with 3 <= D <= r/(2a), on the cutoffs the family requires" implies E(r) at the side 2D <= r/a. So every consumer of E(r) (rows 2245, 2344) reads E_1(r) unchanged. Conversely E(r) at side D gives l_3(D) <= Phi_2(D) <= 1/100, which is E_1(2r). So E_1 and E are equivalent up to one doubling of r. This is a simplification of the object (one box and one pair of times in place of four boxes), NOT progress on the core: the open input is the same low-energy weight, now on the single cube (2D)^3 at time D.
+**Consumer.** E_1(r): "l_3(D; beta) <= 1/100 at a side D with 3 <= D <= r/(2a), on the cutoffs the family requires" implies E(r) at the side 2D <= r/a. So every consumer of E(r) (rows 2245, 2344) reads E_1(r) unchanged. Conversely E(r) at side D gives l_3(D) <= Phi_2(D) <= 1/100, which is E_1(2r). So E_1 and E are equivalent up to one doubling of r. Both entrances on file are contained in E_1 at the same side: Phi_2(D) <= 1/100 gives l_3(D) <= 1/100, and S(D; (2D)^3) < 1/5041 or <= 1/1650 gives l_3(D) <= 2 log(1 + 1/1650) < 1/100. This is a weaker constant at one shape, NOT progress on the core: the open input is the same low-energy weight on the cube (2D)^3 at time D.
 
 ### 2.2 Proof
 
@@ -80,13 +91,13 @@ Put e_0 = d_0(2p), e_1 = d_1(D_0 2p), e_2 = d_2(D_1 D_0 2p), e_3 = d_3(D_2 D_1 D
 
 Numbers, with 0 <= l_i <= l <= 1/100 (so l^2 <= l/100): e_0 <= 0.55 l^2; b_1 <= 2.0055 l, e_1 <= 2.2122 l^2; b_2 <= 4 l + 3.3122 l^2 <= 4.0332 l, e_2 <= 8.9465 l^2; b_3 <= 8 l + 15.571 l^2 <= 8.1558 l <= 0.0816 < 1/12, e_3 <= 36.584 l^2. Each b_k is below 1/12, so each use of Step S is admitted. Sum: 8 (0.55) + 4 (2.2122) + 2 (8.9465) + 36.584 = 67.726, so A(2p) <= 68 l^2. The last fold of 2p along axis 3 is d_3(4a, 4x, 4y, 2z) = e_3 <= 37 l^2. QED
 
-Remarks. (i) The proof of row 2080 bounds each b_k by the full defect of an intermediate shape, through A(D_i q) = 2 A(q) - 16 d_i(q) + d_i(2q). Theorem OF bounds b_k by the last folds only, through (C). The inputs are the same two (non-negativity and Step S); the output constant is the same 66-70. (ii) No other single fold works by this argument: the j = 0 fold does not bound the j = 1 fold at the same side (a box (2D, D, D) with N degenerate ground states gives l_1 = log N at any l_0; this is consistent with (n_i), (c_i)). ARGUED, not needed below. (iii) Before I call this new: grep of `library/open-core.md` (no match: that file is the ultraviolet core), FINISH.md and `library/*.md` for "one fold", "single fold", "last fold", "largest box", "one of the four boxes" found no statement of this kind; the earlier lane seed (PUR-io) (row 1646 text) is a different one-cube statement (neutral sector, time side/512). I did not read every file, so "not found by these greps" is what is established.
+Remarks. (i) The proof of row 2080 bounds each b_k by the full defect of an intermediate shape, through A(D_i q) = 2 A(q) - 16 d_i(q) + d_i(2q). Theorem OF bounds b_k by the last folds only, through (C). The inputs are the same two (non-negativity and Step S); the output constant is the same 66-70. (ii) No other single fold works by this argument: the j = 0 fold does not bound the j = 1 fold at the same side (a box (2D, D, D) with N degenerate ground states gives l_1 = log N at any l_0; this is consistent with (n_i), (c_i)). ARGUED, not needed below. (iii) Novelty: see 2.0. The one-cube reading and the free-energy form of the fold are on file (rows 697, 705/707); the identity (C) used to pass a drop through a spatial doubling, and the resulting threshold 1/100 on Phi_B at b/a = 2, I did not find (greps of FINISH.md and `library/*.md` for "cocycle", "one cube", "1/1650", "Phi_B", "last fold"; `library/open-core.md` has no match, it is the ultraviolet core). I did not read every file. In the guide model of `gap-seed-shape.md` Section 5 (one free particle; rate filter m a >= log(1/t)) the threshold 1/200 on the trace gives m a >= 5.3, m b >= 10.6 by the rate filter, against 7.4, 14.8 at 1/1650 (GUIDE arithmetic only; I did not rerun that model).
 
 ### 2.3 Falsifier (criteria written before the run)
 
-Mechanism under test: Theorem OF as an implication from (n_i), (c_i). Test: on exactly computable families that satisfy (n_i), (c_i) with all multiplicities (sums of exponentials with integer multiplicities in every direction), compute l_3 and A(2p) in high-precision arithmetic and compare. Families: (F1) G = log(1 + sum_k m_k y_k^(a x y z)), integer m_k >= 1, 0 < y_k < 1 (volume-law excited weights: the exact two-dimensional gauge model and decoupled spectators are of this kind); (F2) G = sum over the 6 coordinate planes of log(1 + m rho^(area of the plane) )-type wrapping terms raised to the transverse number of planes (independent binary planes, the record's screen model of row 2080). FAIL criterion: any sample with max_i l_i <= 1/100 and A(2p) > 68 max_i l_i^2, or e_3 > 37 l^2. A failure means the proof has an error (K2). A pass is a guide only; the Lean check of Section 3 is the proof record.
+Mechanism under test: Theorem OF as an implication from (n_i), (c_i). Test: on exactly computable families that satisfy (n_i), (c_i) with all multiplicities (sums of exponentials with integer multiplicities in every direction), compute l_3 and A(2p) in high-precision arithmetic and compare. Families: (F1) G = log(1 + sum_k m_k y_k^(a x y z)), integer m_k >= 1, 0 < y_k < 1 (volume-law excited weights: the exact two-dimensional gauge model and decoupled spectators are of this kind); (F2) independent binary planes, the record's screen model of row 2080: G = sum over the six plane orientations of (product of the two other periods) times log(1 + t^(product of the two periods of the plane)). FAIL criterion: any sample with max_i l_i <= 1/100 and A(2p) > 68 max_i l_i^2, or e_3 > 37 l^2. A failure means the proof has an error (K2). A pass is a guide only; the Lean check of Section 3 is the proof record.
 
-### 2.4 Falsifier result (run 04:06Z-04:10Z, date -u; guide only)
+### 2.4 Falsifier result (run between Step 2, 04:04Z, and Step 3, 04:13Z; guide only)
 
 Script `ym4d-cmtew-crux-fable/of_falsifier.py`, log `of_falsifier.log` (numeric lock held; 212 s; one thread). Part A, exact families in 60-digit arithmetic: 3663 samples with l <= 1/100, 0 failures, largest A(2p)/l^2 = 4.04. Part B, constrained maximization over abstract values of G on the 81 shapes {1,2,4}^4 times p, under non-negativity of every drop and the four uses of Step S of the proof: largest feasible A(2p)/l^2 = 67.724685, against 67.7246 from the proof's chain at l = 1/100. VERDICT PASS. Reading: no counterexample; within the hypotheses the proof uses, the constant 68 cannot be lowered below 67.72 (the optimizer attains the chain). What it does not show: anything about Wilson fields; the abstract class is much larger than the Wilson family.
 
@@ -163,7 +174,7 @@ Proof. (a) CITED: `library/cmtev-crux-gpt-6.2-astra.md` L266-L271 (row 2417, che
 
 The whole difference between N(r) and E(r) is one number: the single twist ratio z_1 on the torus (n/2) x n^3. ARGUED only in one respect: I did not re-derive N(r)'s side conditions (4 | n, n >= 2^70) and use N(r) only as a hypothesis on the neutral trace.
 
-Reading. After Theorem OF the object of "Where the record's routes stop" is: on ONE torus D x (2D)^3 at one physical side, uniformly in the cutoff, (N_D) the neutral excited trace with all multiplicities, and (T_D) one twist ratio. Both are open. Neither is weaker than before in kind; there are fewer of them (one box in place of four; one twist in place of eight).
+Reading. After Theorem OF the object of "Where the record's routes stop" is: on ONE torus D x (2D)^3 at one physical side, uniformly in the cutoff, (N_D) the neutral excited trace with all multiplicities, and (T_D) one twist ratio. Both are open. Neither is weaker than before in kind. The record already reads one cube (Theorem S, rows 697 and 705/707); what changes here is the constant on that cube (1/200 on the full trace in place of 1/1650) and that one twist ratio stands for the eight.
 
 - Step 6 (04:28Z, date -u): attack log on the core, and the answers the brief asks for.
 
@@ -173,7 +184,7 @@ Reading. After Theorem OF the object of "Where the record's routes stop" is: on 
 
 The seed needs one upper bound on a thermal trace at one physical side, uniform in the cutoff. The sources of such a bound are three (row 2325's census, CHECKED there): a convergent expansion, a gluing or variational bound, or an identity of reflection positivity. On both families the unit-scale inverse coupling is at least 2^224 (October; CITED `library/prior/october-readable-read-2026-12-11.md` L46) or 2^1600 (SA; rows 2299/2306), and the seed can hold only at a side exponentially larger than the unit (rows 2336/2338, ARGUED). So a proof must carry control from that coupling to order one. The record names the missing tool: (K-I) a typical-field stiffness with an exact sign, or (K-II) a renormalization step at order-one coupling (row 1386; row 1649). I looked for a third kind for about one hour of this run (Section 0, Step 1, and the items below). I found none. This agrees with row 2350's run and with the exercise of rows 2353-2357; it is not an independent confirmation, since I am the same model family as several of those runs.
 
-So I put the run on what can be proved: the size of the object (Sections 2-4). The items below are the lines on the core that I opened. Each is short. None is progress.
+So I put the run on what can be proved: the entrance constant of the one-cube seed (Sections 2-4). The items below are the lines on the core that I opened. Each is short. None is progress.
 
 ### 5.2 Lines opened on the core
 
@@ -201,4 +212,6 @@ Groups. Theorem OF holds for every compact group for which row 2080's trace stat
 
 - Upper bound on the neutral excited trace at physical size: none. Upper bound on the twist free energy at physical size: none. Theorem OF supplies neither; it is an identity-and-positivity step (reflection positivity along each axis, integer multiplicities, the identity (C)). It has no seam and no expansion parameter.
 - Family: any; kernel-checked for Wilson SU(2) at every beta > 0 and every D >= 3, and on the Sussman-Alpoge family as `seedSA_of_oneFold`. October: the same inequality at each October coupling by the hand proof; no October Lean. Side: D with 2D a <= r. Cutoffs: whichever the hypothesis holds on. Phase and field domain: those of the consumers of E(r) (rows 2245, 2344), unchanged. Multiplicities: all kept; the trace is the full untwisted trace with its eight electric sectors.
+
+- Step 7 (04:34Z, date -u): second novelty search. Found that the one-cube seed is on file (Theorem S, row 697; shapes, rows 705/707; Grover's criterion, rows 1592/1594). Corrected Sections 2.0, 2.1, 2.2 (iii), 4 and 5.1 in place. The proofs and the Lean statements are unchanged; only the description of what is new changed.
 

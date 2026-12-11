@@ -193,3 +193,20 @@ These are finite Parseval sums, so the grid value is exact once $L\ge4$. $D_0$ i
 | (c) determinant form (1.4), left-translated chart at the minimizer, no Haar term | $-0.18554074075$ |
 
 (b) and (c) agree to $1.2\cdot10^{-11}$, and (a) tends to them at rate $1/Y$. The Haar summand of $B$ alone is $-0.148$, so it is neither negligible nor double counted: it is required in the fixed chart and absent in the translated chart, as the submission says at L288 ("Adding that summand again would count it twice"). This is a toy, with no gauge directions and no volume limit; it tests the generic expansion only. On the lattice, gauge fixing and the limits are row 2389's part.
+
+- 2026-12-11T00:53Z. Control 8 done: the submission's integer full-link stencils equal my operators to machine precision (`t08_stencils.py`, `logs/t08_stencils.log`); section 4.9. Next: my own trial columns for an independent float rebuild of the two prices.
+
+**4.9 The certificate's input stencils, entry by entry (CHECKED, this lane; criterion in `t08_stencils.py` before the run).** The finite part of the upper bound is arithmetic on four integer Laurent stencils of the elliptic system: $K'$, $F=K'_{,11}+K'_{,22}$, the affine source $A=\operatorname{Herm}(-U_2+4i\partial_2V_2+K'_{,1122})-2\lambda(G_2D_0G_1-G_1D_0G_2)$, and $D_0$ (for $c_L$). I generated the submission's stencils from its own archive modules (`words.py`, `feynman.py`: the integer word table of faces, pins and divergence marks; the eight conversion formulas of `fey_patch.geos` and the combination of `fey_support.matrices`, copied into my script so that no other archive code runs). I compared them, as Bloch matrices in the midpoint basis at three random real $k$, with the same operators from `sys2.py`:
+
+| operator | $\max|\text{mine}-\text{theirs}|$ | scale |
+|---|---:|---:|
+| $K'$ | $9\cdot10^{-16}$ | 8.27 |
+| $G_1,G_2$ | $2\cdot10^{-16}$ | 0.33 |
+| $F$ | $1\cdot10^{-16}$ | 0.14 |
+| $K'_{,12}$ | $2\cdot10^{-17}$ | 0.036 |
+| $D_0$ | $6\cdot10^{-17}$ | 0.11 |
+| $-U_2$ | $2\cdot10^{-16}$ | 0.025 |
+| $4i\partial_2V_2+K'_{,1122}$ | $1\cdot10^{-17}$ | 0.016 |
+| $A$ | $2\cdot10^{-16}$ | 0.025 |
+
+All 324 link types, all displacements. Two trigonometric polynomial matrices that agree at random points to 16 digits are the same stencil. So the integer inputs of the elliptic certificate are the Hessian words of the actual Wilson, polar-pin and divergence terms, with the right phases, pin-length curvature and second-order jets. The submission's ordering of link types is the one I use (residues lexicographic, then axis), checked by an assertion. What this does not cover: the Lean files re-derive these stencils from "raw words" and compare; I did not replay that, I compared the generator's output.

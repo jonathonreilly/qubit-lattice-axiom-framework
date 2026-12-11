@@ -1,0 +1,5 @@
+Found 32 closed 3-plaquette corners in {0,1,2}^4
+S^3 Gauss check: sum(w)=1.000000000000000, int (tr U / 2)^2 = 0.250000000000000
+phi=0.20: numeric c3 = 0.087825524631, exact formula = 0.087825834536, diff = 3.10e-07
+phi=0.10: numeric c3 = 0.048432147182, exact formula = 0.048432292928, diff = 1.46e-07
+phi=0.05: numeric c3 = 0.024802560006, exact formula = 0.024802573515, diff = 1.35e-08

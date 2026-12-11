@@ -1,17 +1,17 @@
 # repair
 
-Fix a defect that a check or an audit named, at its source, and hand the
-statement back to be checked again. A repair changes source and never a
+Fix a defect that a check or a certification named, at its source, and hand
+the statement back to be checked again. A repair changes source and never a
 record. Whatever the repairer believes, the repaired statement is `argued`
-(`RULES.md` section 1) until `check` or `audit` runs again.
+(`RULES.md` section 1) until `check` or `certify` runs again.
 
 ## Use when
 
-- A check or audit record says `wrong` and names the failing step or the
-  counterexample.
+- A check record, a faithfulness answer or a refused certification says
+  `wrong` and names the failing step or the counterexample.
 - Prose, a title or a summary claims more than the statement it cites
   (`RULES.md` 2.8). Narrow the prose; do not work around the mismatch.
-- A check or audit could not run: malformed output, timeout, failed
+- A check or certification could not run: malformed output, timeout, failed
   transaction, missing registration. That is an incident, not a finding.
   Repair the tool, never the statement.
 - Not to settle a disagreement between checkers (`RULES.md` section 3), and
@@ -26,7 +26,7 @@ record. Whatever the repairer believes, the repaired statement is `argued`
 - The statements that read the defective one. Know the list before the
   first edit: each returns to `argued`.
 - The scope asked for: source only, which is the default, or a drain that
-  also asks for `land` and `audit`.
+  also asks for `land` and `certify`.
 
 ## Steps
 

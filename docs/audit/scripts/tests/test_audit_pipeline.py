@@ -4686,6 +4686,17 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
         self.tmp_root = Path(self._tmp.name)
         self.fx = CleanLedgerFixture(self.tmp_root)
 
+    @staticmethod
+    def _certified(m, rows, *ids):
+        """Validated certification results for the named rows (default: every
+        row marked audited_clean in the fixture). Since 2026-12-10 only a
+        certificate promotes; these tests exercise the unchanged chain rule."""
+        ids = ids or tuple(c for c, r in rows.items() if r.get("audit_status") == "audited_clean")
+        return {
+            c: m.certification.CertResult(True, "certified", claim_type=rows[c]["claim_type"], claim_scope="fixture")
+            for c in ids
+        }
+
     def test_clean_positive_with_clean_dep_is_retained(self):
         m = _import("compute_effective_status")
         rows = {
@@ -4702,7 +4713,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
             },
         }
-        new_rows, _cycles = m.compute_effective(rows)
+        new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["parent"]["effective_status"], "retained")
         self.assertEqual(new_rows["child"]["effective_status"], "retained")
 
@@ -4719,7 +4730,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "audit_status": "audited_clean", "claim_type": "positive_theorem",
             },
         }
-        new_rows, _cycles = m.compute_effective(rows)
+        new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["failed_negative"]["effective_status"], "audited_failed")
         self.assertEqual(new_rows["downstream"]["effective_status"], "retained_pending_chain")
 
@@ -4739,7 +4750,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
             },
         }
-        new_rows, _cycles = m.compute_effective(rows)
+        new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["child"]["effective_status"], "retained_pending_chain")
 
     def test_clean_with_metadata_dep_is_retained(self):
@@ -4760,7 +4771,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "bounded_theorem",
             },
         }
-        new_rows, _cycles = m.compute_effective(rows)
+        new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["glossary"]["effective_status"], "meta")
         self.assertEqual(new_rows["child"]["effective_status"], "retained_bounded")
 
@@ -4815,7 +4826,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
             "is_non_evidence_context_dep",
             side_effect=lambda dep_id: dep_id == "historical_admission",
         ):
-            new_rows, _cycles = m.compute_effective(rows)
+            new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(
             new_rows["uses_minimal_axioms"]["effective_status"], "retained"
         )
@@ -4861,7 +4872,7 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
             },
         }
-        new_rows, _cycles = m.compute_effective(rows)
+        new_rows, _cycles = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["key_terminology"]["effective_status"], "meta")
         self.assertEqual(
             new_rows["bounded_child"]["effective_status"], "retained_bounded"
@@ -4870,36 +4881,24 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
             new_rows["positive_child"]["effective_status"], "retained"
         )
 
-    def test_criticality_bump_soft_reset_propagates_as_retained(self):
-        """A row in the criticality-bump soft-reset state (audit_in_progress
-        + awaiting_cross_confirmation + first_audit on file) keeps its
-        effective_status at retained. Downstream rows depending on it stay
-        retained — the criticality bump does not force them to re-audit."""
+    def test_criticality_bump_soft_reset_no_longer_promotes(self):
+        """Since 2026-12-10 the soft-reset state is not an authority: the row
+        reads unaudited, and a certified child waits on it."""
         m = _import("compute_effective_status")
-        soft_reset_row = {
-            "claim_id": "soft_reset_dep",
-            "deps": [],
-            "audit_status": "audit_in_progress",
-            "blocker": "awaiting_cross_confirmation",
-            "claim_type": "positive_theorem",
-            "claim_type_provenance": "audited_pending_cross_confirmation_after_criticality_bump",
-            "cross_confirmation": {
-                "first_audit": {
-                    "auditor": "auditor-1",
-                    "negative_assertion_classes": [],
-                    "auditor_family": "codex-gpt-5.5",
-                    "independence": "cross_family",
-                    "verdict": "audited_clean",
-                    "claim_type": "positive_theorem",
-                    "claim_scope": "test scope",
-                    "load_bearing_step_class": "A",
-                },
-                "second_audit": None,
-                "status": "awaiting_second",
-            },
-        }
         rows = {
-            "soft_reset_dep": soft_reset_row,
+            "soft_reset_dep": {
+                "claim_id": "soft_reset_dep",
+                "deps": [],
+                "audit_status": "audit_in_progress",
+                "blocker": "awaiting_cross_confirmation",
+                "claim_type": "positive_theorem",
+                "claim_type_provenance": "audited_pending_cross_confirmation_after_criticality_bump",
+                "cross_confirmation": {
+                    "first_audit": {"verdict": "audited_clean"},
+                    "second_audit": None,
+                    "status": "awaiting_second",
+                },
+            },
             "child": {
                 "claim_id": "child",
                 "deps": ["soft_reset_dep"],
@@ -4907,27 +4906,21 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
             },
         }
-        new_rows, _ = m.compute_effective(rows)
-        self.assertEqual(new_rows["soft_reset_dep"]["effective_status"], "retained")
-        self.assertTrue(
-            new_rows["soft_reset_dep"]["effective_status_reason"].startswith(
-                "awaiting_cross_confirmation_after_criticality_bump:"
-            )
+        new_rows, _ = m.compute_effective(rows, self._certified(m, rows, "child"))
+        self.assertEqual(new_rows["soft_reset_dep"]["effective_status"], "unaudited")
+        self.assertEqual(
+            new_rows["soft_reset_dep"]["effective_status_reason"], "legacy_audit_not_authority"
         )
-        # Child's chain still closes against the first-pass clean evidence.
-        self.assertEqual(new_rows["child"]["effective_status"], "retained")
+        self.assertEqual(new_rows["child"]["effective_status"], "retained_pending_chain")
 
-    def test_criticality_bump_soft_reset_with_disagreement_drops(self):
-        """Once cross-confirmation disagrees, the soft-reset state ends and
-        the row drops to audit_in_progress. Downstream rows then properly
-        see the chain break and are flagged for re-audit."""
+    def test_cross_confirmation_disagreement_row_awaits_certification(self):
         m = _import("compute_effective_status")
         rows = {
             "disagreed_dep": {
                 "claim_id": "disagreed_dep",
                 "deps": [],
                 "audit_status": "audit_in_progress",
-                "blocker": "cross_confirmation_disagreement",  # not awaiting_cross_confirmation
+                "blocker": "cross_confirmation_disagreement",
                 "claim_type": "positive_theorem",
                 "claim_type_provenance": "audited_pending_cross_confirmation_after_criticality_bump",
                 "cross_confirmation": {
@@ -4943,40 +4936,17 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
             },
         }
-        new_rows, _ = m.compute_effective(rows)
-        self.assertEqual(new_rows["disagreed_dep"]["effective_status"], "audit_in_progress")
+        new_rows, _ = m.compute_effective(rows, self._certified(m, rows, "child"))
+        self.assertEqual(new_rows["disagreed_dep"]["effective_status"], "unaudited")
+        self.assertEqual(
+            new_rows["disagreed_dep"]["effective_status_reason"], "awaiting_certification"
+        )
         self.assertEqual(new_rows["child"]["effective_status"], "retained_pending_chain")
 
-    def test_born_critical_first_pass_does_not_trigger_soft_reset_path(self):
-        """A born-critical claim in first-pass audit_in_progress (NOT from a
-        criticality bump) keeps the standard audit_in_progress effective_status.
-        The soft-reset path requires the specific provenance flag set by
-        invalidate_stale_audits.py — apply_audit.py uses a different
-        provenance for first-pass rows."""
-        m = _import("compute_effective_status")
-        rows = {
-            "born_critical": {
-                "claim_id": "born_critical",
-                "deps": [],
-                "audit_status": "audit_in_progress",
-                "blocker": "awaiting_cross_confirmation",
-                "claim_type": "positive_theorem",
-                "claim_type_provenance": "audited_pending_cross_confirmation",  # NOT the bump suffix
-                "cross_confirmation": {
-                    "first_audit": {"verdict": "audited_clean"},
-                    "second_audit": None,
-                    "status": "awaiting_second",
-                },
-            },
-        }
-        new_rows, _ = m.compute_effective(rows)
-        self.assertEqual(new_rows["born_critical"]["effective_status"], "audit_in_progress")
-
-    def test_decoration_under_retained_counts_as_retained_grade(self):
-        """A clean theorem whose only dep is a decoration_under_<retained_parent>
-        must promote to retained-grade. The decoration's effective_status is
-        only assigned when the parent is itself retained-grade, so it inherits
-        retention and is_retained_grade() must honor that for chain closure."""
+    def test_decoration_verdict_no_longer_promotes(self):
+        """A decoration verdict is not an authority. A corollary needs its own
+        certified declaration; a certified theorem that reads an uncertified
+        decoration waits on it."""
         m = _import("compute_effective_status")
         rows = {
             "root": {
@@ -4999,89 +4969,29 @@ class ComputeEffectiveStatusTest(unittest.TestCase):
                 "claim_type": "bounded_theorem",
             },
         }
-        new_rows, _ = m.compute_effective(rows)
+        new_rows, _ = m.compute_effective(rows, self._certified(m, rows))
         self.assertEqual(new_rows["root"]["effective_status"], "retained")
+        self.assertEqual(new_rows["decoration_child"]["effective_status"], "unaudited")
         self.assertEqual(
-            new_rows["decoration_child"]["effective_status"],
-            "decoration_under_root",
+            new_rows["decoration_child"]["effective_status_reason"], "legacy_audit_not_authority"
         )
         self.assertEqual(
-            new_rows["downstream_theorem"]["effective_status"],
-            "retained_bounded",
+            new_rows["downstream_theorem"]["effective_status"], "retained_pending_chain"
         )
 
-    def test_chained_decoration_under_retained_resolves(self):
-        """A decoration whose parent is itself a decoration_under_<retained_root>
-        must resolve to decoration_under_<parent>, not retained_pending_chain.
-        Chained decorations preserve retention down the chain."""
+    def test_legacy_clean_audit_alone_does_not_promote(self):
         m = _import("compute_effective_status")
         rows = {
-            "root": {
-                "claim_id": "root",
+            "row": {
+                "claim_id": "row",
                 "deps": [],
                 "audit_status": "audited_clean",
                 "claim_type": "positive_theorem",
             },
-            "decoration_mid": {
-                "claim_id": "decoration_mid",
-                "deps": ["root"],
-                "audit_status": "audited_decoration",
-                "claim_type": "decoration",
-                "decoration_parent_claim_id": "root",
-            },
-            "decoration_leaf": {
-                "claim_id": "decoration_leaf",
-                "deps": ["decoration_mid"],
-                "audit_status": "audited_decoration",
-                "claim_type": "decoration",
-                "decoration_parent_claim_id": "decoration_mid",
-            },
         }
         new_rows, _ = m.compute_effective(rows)
-        self.assertEqual(
-            new_rows["decoration_mid"]["effective_status"],
-            "decoration_under_root",
-        )
-        self.assertEqual(
-            new_rows["decoration_leaf"]["effective_status"],
-            "decoration_under_decoration_mid",
-        )
-
-    def test_decoration_under_non_retained_does_not_promote(self):
-        """If the decoration's parent is NOT retained-grade (e.g. unaudited),
-        the decoration row stays retained_pending_chain. The relaxation only
-        applies to decoration_under_<X> where X is itself retained-grade."""
-        m = _import("compute_effective_status")
-        rows = {
-            "unaudited_root": {
-                "claim_id": "unaudited_root",
-                "deps": [],
-                "audit_status": "unaudited",
-                "claim_type": "positive_theorem",
-            },
-            "decoration_child": {
-                "claim_id": "decoration_child",
-                "deps": ["unaudited_root"],
-                "audit_status": "audited_decoration",
-                "claim_type": "decoration",
-                "decoration_parent_claim_id": "unaudited_root",
-            },
-            "downstream_theorem": {
-                "claim_id": "downstream_theorem",
-                "deps": ["decoration_child"],
-                "audit_status": "audited_clean",
-                "claim_type": "bounded_theorem",
-            },
-        }
-        new_rows, _ = m.compute_effective(rows)
-        self.assertEqual(
-            new_rows["decoration_child"]["effective_status"],
-            "retained_pending_chain",
-        )
-        self.assertEqual(
-            new_rows["downstream_theorem"]["effective_status"],
-            "retained_pending_chain",
-        )
+        self.assertEqual(new_rows["row"]["effective_status"], "unaudited")
+        self.assertEqual(new_rows["row"]["effective_status_reason"], "legacy_audit_not_authority")
 
     def test_main_drops_stale_top_level_timestamp_keys(self):
         m = _import("compute_effective_status")

@@ -10,7 +10,7 @@ Reviewers and escalation are the landing-review rows in `SETTINGS.md`.
 
 - The owner or a lead asks for a named PR, branch or set of PRs to go to
   `main`, or to be reviewed without landing (review only).
-- Not to decide a step (`check`), certify (`audit`) or mend (`repair`).
+- Not to decide a step (`check`), certify (`certify`) or mend (`repair`).
 
 ## Takes
 

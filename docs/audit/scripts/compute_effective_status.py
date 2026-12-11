@@ -1,15 +1,22 @@
 #!/usr/bin/env python3
 """Compute effective_status for every row in the audit ledger.
 
-Scope-aware rule:
-  - `claim_type` is auditor-owned and determines which retained-grade bucket
-    a clean audit may enter.
-  - clean theorem/no-go/bounded rows become retained-grade only when every
-    one-hop dependency is already retained-grade, metadata context, or a
-    supplied axiom/approved primitive. Open derivation obligations and
-    historical admissions never satisfy chain closure.
-  - open gates, decorations, metadata, and terminal non-clean audit verdicts
-    have explicit effective statuses and never become retained by author tier.
+Authority (2026-12-10, owner decision; LEAN_CERTIFICATION_DESIGN_2026-12-10.md):
+  - A row is promoted only by a valid Lean certification record
+    (`certification.py`), checked against the bytes on disk on every run. The
+    certified claim type and scope come from that record.
+  - A clean audit verdict, a criticality-bump soft reset and a decoration
+    verdict no longer promote anything; such rows read `unaudited` with reason
+    `legacy_audit_not_authority`. Terminal non-clean audit verdicts stay
+    visible as adverse evidence until a valid certificate replaces them.
+  - A certificate with named non-foundation hypotheses is a valid implication
+    but not retained grade: `retained_pending_chain`, reason
+    `certified_conditional:<names>`.
+
+Chain rule (unchanged): certified theorem/no-go/bounded rows become
+retained-grade only when every one-hop dependency is already retained-grade,
+metadata context, or a supplied axiom/approved primitive. Open derivation
+obligations and historical admissions never satisfy chain closure.
 
 Writes effective_status, intrinsic_status, effective_status_reason, and a
 summary back into docs/audit/data/audit_ledger.json.
@@ -20,6 +27,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import certification
 import premise_nodes
 
 import ledger_io
@@ -162,35 +170,48 @@ def is_criticality_bump_soft_reset(row: dict) -> bool:
     return cc.get("first_audit") is not None
 
 
-def intrinsic_status(row: dict, dep_effective: dict[str, str]) -> tuple[str, str]:
+LEGACY_PROMOTING_AUDIT_STATUSES = {"audited_clean", "audited_decoration"}
+
+
+def intrinsic_status(
+    row: dict,
+    dep_effective: dict[str, str],
+    cert: "certification.CertResult | None" = None,
+) -> tuple[str, str]:
     claim_type = row.get("claim_type")
     audit_status = row.get("audit_status") or "unaudited"
 
     if claim_type == "meta" and audit_status in {"unaudited", "audit_in_progress"}:
         return "meta", "metadata"
-    if audit_status == "audit_in_progress" and is_criticality_bump_soft_reset(row):
-        # First-pass clean evidence is preserved; treat as still-clean for
-        # chain closure so downstream rows aren't forced to re-audit while
-        # the row awaits its second-tier cross-confirmation.
-        clean_es, clean_reason = clean_status(row, dep_effective)
-        return clean_es, f"awaiting_cross_confirmation_after_criticality_bump:{clean_reason}"
-    if audit_status in {"unaudited", "audit_in_progress"}:
-        return audit_status, "awaiting_audit"
-    if audit_status == "audited_decoration":
-        return decoration_status(row, dep_effective)
+    if cert is not None:
+        if not cert.ok:
+            return "unaudited", f"certificate_invalid:{cert.reason}"
+        if cert.conditional:
+            return "retained_pending_chain", "certified_conditional:" + ",".join(cert.conditional)
+        certified_row = dict(row)
+        certified_row["claim_type"] = cert.claim_type
+        status, why = clean_status(certified_row, dep_effective)
+        return status, ("certified" if why == "self" else why)
     if audit_status in TERMINAL_AUDIT_STATUSES:
         return audit_status, "terminal_audit"
-    if audit_status == "audited_clean":
-        return clean_status(row, dep_effective)
-    return "unaudited", "unknown_audit_status"
+    if audit_status in LEGACY_PROMOTING_AUDIT_STATUSES or is_criticality_bump_soft_reset(row):
+        return "unaudited", "legacy_audit_not_authority"
+    return "unaudited", "awaiting_certification"
 
 
-def compute_effective(rows: dict[str, dict]) -> tuple[dict[str, dict], list[list[str]]]:
+def compute_effective(
+    rows: dict[str, dict],
+    cert_results: "dict[str, certification.CertResult] | None" = None,
+) -> tuple[dict[str, dict], list[list[str]]]:
     """Compute effective_status by resolving dependencies first.
+
+    ``cert_results`` maps claim ids to validated certification results
+    (``certification.validate_all``). Without it nothing is promoted.
 
     Cycles are reported and treated conservatively: any clean row waiting on
     an unresolved cycle member remains retained_pending_chain.
     """
+    cert_results = cert_results or {}
     effective: dict[str, str] = {}
     reason: dict[str, str] = {}
     intrinsic: dict[str, str] = {}
@@ -214,7 +235,9 @@ def compute_effective(rows: dict[str, dict]) -> tuple[dict[str, dict], list[list
                     for d in rows[node].get("deps", [])
                     if d in rows
                 }
-                status, why = intrinsic_status(rows[node], dep_effective)
+                status, why = intrinsic_status(
+                    rows[node], dep_effective, cert_results.get(node)
+                )
                 intrinsic[node] = status
                 effective[node] = status
                 reason[node] = why
@@ -284,7 +307,8 @@ def main() -> int:
     ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
     rows = ledger.get("rows", {})
 
-    new_rows, cycles = compute_effective(rows)
+    cert_results = certification.validate_all(rows)
+    new_rows, cycles = compute_effective(rows, cert_results)
     ledger["rows"] = new_rows
 
     # Defensive cleanup: drop any stale top-level timestamp keys left behind
@@ -302,6 +326,10 @@ def main() -> int:
     ledger_io.save_ledger(ledger)
 
     summary = summarize(new_rows)
+    summary["certificates"] = {
+        "valid": sorted(c for c, r in cert_results.items() if r.ok),
+        "invalid": {c: r.reason for c, r in sorted(cert_results.items()) if not r.ok},
+    }
     summary["cycles_detected"] = len(cycles)
     summary["cycle_examples"] = cycles[:5]
     SUMMARY_PATH.write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")

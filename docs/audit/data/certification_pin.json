@@ -1,0 +1,5 @@
+{
+  "_note": "The Lean toolchain and Mathlib commit every certification is checked at (SETTINGS.md, row 'Certification pin'). Unset: no certificate is valid until the owner-approved pilot sets both. Changing either returns every certificate to unaudited until it is re-run at the new pin.",
+  "lean_toolchain": null,
+  "mathlib_commit": null
+}

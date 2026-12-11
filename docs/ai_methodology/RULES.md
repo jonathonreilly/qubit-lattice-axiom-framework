@@ -23,7 +23,7 @@ Standing is computed from records. Nobody writes it by hand.
 | `open` | Stated, with no argument | |
 | `argued` | An argument or computation exists and has not been checked here | Its author, or a published source |
 | `checked` | An independent check of this exact text found it right | A check record (section 3) |
-| `retained` | Formal audit of this text and of everything it reads | The audit path only |
+| `retained` | Lean certification of this text and of everything it reads | A certification record only (section 3) |
 | `refuted` | A counterexample to the statement as written | A check record |
 
 - Standing binds to content. Editing a statement, or anything it reads,
@@ -37,9 +37,9 @@ Standing is computed from records. Nobody writes it by hand.
 - Axioms and approved primitives are named premises. They carry no standing
   and need none; how a statement uses them is still judged. Context that is
   not a claim has no standing and cannot sit inside a `retained` closure.
-- `retained` is the audit ledger's computed grade (`retained`,
-  `retained_bounded`, `retained_no_go`). The ledger's `audited_*` values are
-  verdicts, not standing.
+- `retained` is the ledger's grade (`retained`, `retained_bounded`,
+  `retained_no_go`), computed from valid certification records. The ledger's
+  `audited_*` values are history, not standing.
 - Older files use other words. `SCIENCE_WORKFLOW.md` maps them, and a file a
   validator reads keeps the words that validator requires.
 - Standing is neither location nor mechanics. Being on `main` means a change
@@ -100,37 +100,37 @@ Standing is computed from records. Nobody writes it by hand.
   or counterexample) or `undecided`, what it read, the path it took, and its
   provider, model and effort.
 - Disagreement is recorded. Rank and majority do not settle whether a step is
-  right. The audit path resolves a split between its seats with a recorded
-  panel; that belongs to `procedures/audit.md` and licenses nothing elsewhere.
+  right. A split between two faithfulness checks holds the certificate until
+  the named disagreement is resolved.
 - Check where it pays: before other work builds heavily on a step, above all
   a bridge that fixes an observable, dynamics, symmetry or normalization; at
   every interface between parts; at assembly; and early when a result matches
   a target unexpectedly well. Do not check note by note.
-- Lean is for a named risk: a subtle domain, a long chain, hard edge cases, a
-  heavily reused lemma. `sorry`, admitted lemmas and axioms that assert the
-  conclusion discharge nothing. Record revision, statement and hypotheses,
-  toolchain and dependency versions, checker output and axioms used, and
-  confirm the formal statement is the claim. A pending formalization is shown
-  downstream and blocks only what reads it. A provider's Lean-verified theorem
-  may be cited with its exact statement, assumptions and provenance; it covers
-  nothing beyond that statement.
-- Audit is the publication-grade check: fresh context, restricted evidence,
-  the whole dependency closure, its own verdict vocabulary. It runs only when
-  the owner asks and is the only source of `retained`. Deferring it never
-  permits a known false claim, an unlabelled assumption or fabricated evidence
-  on `main`.
+- Certification is the publication-grade check and the only source of
+  `retained` (`procedures/certify.md`). It needs a Lean theorem that the
+  kernel accepts at the pinned toolchain, whose statement is the claim, whose
+  axiom report lists only Lean's standard axioms, whose premises are explicit
+  hypotheses, and whose hypotheses have a kernel-checked joint model. It also
+  needs an independent faithfulness check that the statement, hypotheses,
+  definitions and physical reading carry nothing the axioms do not supply.
+  `sorry`, admitted lemmas and axioms that assert the conclusion discharge
+  nothing. A narrower formal statement certifies only itself. A provider's
+  Lean-verified theorem may be cited with its exact statement, assumptions
+  and provenance; it covers nothing beyond that statement. Waiting for
+  certification never permits a known false claim, an unlabelled assumption
+  or fabricated evidence on `main`.
 
 ## 4. Authority
 
 | Who | Decides | Never |
 |---|---|---|
-| Owner | Axioms and primitives, public statements, spending, pace, audits, these rules | Is asked to pick between scientific forks |
+| Owner | Axioms and primitives and their Lean form, public statements, spending, pace, the certification pin, these rules | Is asked to pick between scientific forks |
 | Target lead | Parts, interfaces, budgets, which route gets the next budget | Settles by rank whether a step is right |
 | Author | What to attempt inside its task | Certifies, lands or grades its own work |
 | Worker | Nothing beyond its dispatch; it may refute the brief | Edits a file it does not hold |
 | Checker | Its check record, which it pushes | Checks its own lineage; edits what it checks; merges, closes or labels a PR |
 | Lander | Whether a reviewed change lands, within the requested scope | Grants standing |
-| Auditor | Audit records | Repairs what it audits |
+| Certifier | Certification records, through `apply_certification.py` only | Judges faithfulness; certifies its own lineage; repairs what it certifies |
 
 - A scientific fork gets probes, each with its decisive outcome stated first,
   not a question to the owner. Record the choice, the reason, the evidence
@@ -146,14 +146,14 @@ Standing is computed from records. Nobody writes it by hand.
   outside project carries only a checked error or a checked proof that helps
   it, with the same approval. Credit by name everyone whose work helped.
 - A procedure is not permission to widen the task. A request to review rules
-  or procedures starts no campaign, drain or audit. Report real conflicts; do
-  not invent approval gates.
+  or procedures starts no campaign, drain or certification. Report real
+  conflicts; do not invent approval gates.
 
 ## 5. State
 
-- `origin/main` holds rules, science and audit records. A target's working
-  state is its folder on its pushed branch. Nothing else is state: session
-  logs, memories, planning notes and old summaries are retrieval aids.
+- `origin/main` holds rules, science and certification records. A target's
+  working state is its folder on its pushed branch. Nothing else is state:
+  session logs, memories, planning notes and old summaries are retrieval aids.
 - One writer per file. A lead holds a file by a lease it commits and pushes;
   git decides who was first. Workers return evidence to their lead.
 - Push at every stop. Unpushed work does not exist for anyone else. Commits
@@ -163,7 +163,7 @@ Standing is computed from records. Nobody writes it by hand.
 - A handover is complete when a fresh session on any provider can state the
   hardest open obligation and the next action from the pushed branch alone.
 - Summaries are computed, not written (`lab_ops.py status`).
-- Science and rules reach `main` only through `land`, from a PR. Audit
+- Science and rules reach `main` only through `land`, from a PR. Certification
   records and generated pipeline refreshes are written to `main` by their own
   tools and by nothing else. Whether a PR landed is read from its state or
   its landing record as `SETTINGS.md`, PR state, says; it is never guessed.

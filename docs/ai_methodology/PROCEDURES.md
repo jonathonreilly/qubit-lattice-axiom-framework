@@ -12,7 +12,7 @@ the records it names.
 | Hand a frozen piece to a worker | `procedures/dispatch.md` | Evidence returned to the lead |
 | Decide whether a step is right | `procedures/check.md` | A check record |
 | Put reviewed work on `main` | `procedures/land.md` | The work on `main`, or held with the reason |
-| Certify a result for publication | `procedures/audit.md` | Audit records over one closure |
+| Certify a statement (the only source of `retained`) | `procedures/certify.md` | A certification record, or the failing condition |
 | Fix a named defect | `procedures/repair.md` | A source fix, or a justified request to recheck |
 | Produce one document from existing records | `procedures/write.md` | A document with its own check request |
 
@@ -33,7 +33,7 @@ stays in place, unedited, because tooling still reads it.
 | `dispatch` | `workhorse` and its command | A test opens the command file |
 | `check` | `physics-claim-reviewer`; the gate in `no-go-discipline`; research gates | The audit dispatch allowlist names `no-go-discipline/SKILL.md` and `proof-search-governance.md` |
 | `land` | `review-loop`, `reviewer-backpressure-integrator` and the `review-loop` command | `check_review_loop_skill_contract.py` pins the skill text, the landing shell and the command; tests execute that shell |
-| `audit` | `audit-loop` | The skill file is hashed into every verdict's policy fingerprint and holds a generated block; the seat prompt is `docs/audit/AUDIT_AGENT_PROMPT_TEMPLATE.md` |
+| `audit` (retired 2026-12-10; replaced by `certify`, which supersedes no skill) | `audit-loop` | The skill file is hashed into every verdict's policy fingerprint and holds a generated block; the seat prompt is `docs/audit/AUDIT_AGENT_PROMPT_TEMPLATE.md` |
 | `repair` | `science-fix-loop` | `science_fix_loop.py` embeds its worker prompts, and a test pins them |
 | `write` | `densify`, `methodology-paper-synthesizer` and the `write-up` command | None found |
 

@@ -83,3 +83,27 @@ The lower endpoint uses the same identities with Cauchy-Schwarz and a killed-wal
 **2.5 What is new in row 2425 relative to row 2389 (my reading).** Row 2389 had the expansion, the limits, $|R_Y|\le\rho$ and $J_\parallel\in[-27/100,-919/4050]$, and left $J_\perp$ open. Row 2425 claims the bound on the two charged colours (and a narrower neutral interval). So the new content is (U2)-(U8); (U1) and the reduction are imported.
 
 **2.6 Plan of this check.** (a) Compute $J_\parallel$ and $J_\perp$ from the primary definition by my own code: exact quaternion words, tree slice, exact minimizing lift $a=CQ^*b$, finite $p$, automatic differentiation of the local energy terms instead of vertex tables (form (1.4)). (b) With the same code, test the analytic identities (U3), (U4), (U6), (U7) numerically and locate the certified rationals ($T$, $c_L$, $i_*$, the ghost bound) against float values of the integrals they bound. (c) Read the load-bearing written arguments line by line. Floats are guides: they can refute an identity or an interval, never certify one.
+
+- 2026-12-11T00:30Z. Own code written (`ym4d-cmtew-block-check-fable/blk.py`, `bloch.py`, `oneloop.py`). Control 1 passed; first one-loop values on file in section 3. Numeric lock held (holder fable-2428-blockcheck), memory free 80 percent at start.
+
+## 3. Independent computation of $J$ from the primary definition (floats, a guide)
+
+**3.1 Method (this lane's own data path).** Files: `ym4d-cmtew-block-check-fable/blk.py` (geometry, ordered tree, quaternion words, the seven-path polar mean), `bloch.py` (Bloch assembly), `oneloop.py` (the integral). Each local energy term (a plaquette word $1-\operatorname{Re}U_1U_2U_3^{-1}U_4^{-1}$, a pin $1-\langle A_e,V_e\rangle/|A_e|$ with its 33 link slots) is a `torch` function of left-translated link variables $U_\ell=\exp(X_\ell)\exp(A_\ell T)$. The Hessian in $X$ at $X=0$ and its first and second derivatives along the background are taken by automatic differentiation. No hand vertex table, no expansion of the polar square root, no Haar term enters: the Haar measure is invariant under the left translation (section 1.5). The background is the exact minimizing lift on the tree slice, $A=t\,CQ^*b$, tree links at the identity, with $Q^*$ read from the mixed second derivative of the pin. Then
+$$
+ H_1(p)=\tfrac12\big\langle\operatorname{tr}C(k)\ddot K\big\rangle_k-\tfrac12\big\langle\operatorname{tr}C(k)\dot K^\dagger C(k+pe_1)\dot K\big\rangle_k ,
+$$
+on a uniform $L^4$ grid of loop momenta, all three colours, and $J(p)=[H_1(p)-H_1(0)]/w(p)$ with both terms on the same grid. This is form (1.4), at finite $p$, before any Taylor expansion in $p$.
+
+**3.2 Control 1 (CHECKED, this lane; pass criteria written in `t01_tree.py` before the run).** 244 free link types. $K(k)$ Hermitian, eigenvalues in $[0.023,14.7]$ at sampled real $k$ (the submission uses $K\preceq19$, $\|C\|<260$: consistent). Tree return $H_{\rm tree}(\pi)=0.7449661572517138$ against the exact $17500/23491=0.7449661572517134$ (submission L62). $H_{\rm tree}(0)=1.6\cdot10^{-14}$, $H_{\rm tree}(p)/w(p)=0.99725$ at $p=0.05$, tending to one. $\|a(0)\|^2=27.000000$ (submission L75). The local neutral Hessians equal the abelian parameter Hessians to machine precision. So the geometry, the tree, the weights and the pin linearization agree with the submission's exact controls.
+
+**3.3 First values (floats; `logs/oneloop_L468.log`).** Columns: grid size $L$, $p$, then $J_\parallel(p)$, $J_\perp(p)$, $J(p)$.
+
+| $L$ | $p$ | $J_\parallel(p)$ | $J_\perp(p)$ | $J(p)$ |
+|---:|---:|---:|---:|---:|
+| 4 | 0.1 | -0.244050 | -1.192979 | -1.437029 |
+| 6 | 0.1 | -0.244047 | -1.278885 | -1.522931 |
+| 8 | 0.4 | -0.209855 | -1.040925 | -1.250780 |
+| 8 | 0.2 | -0.236268 | -1.233181 | -1.469449 |
+| 8 | 0.1 | -0.244046 | -1.292164 | -1.536210 |
+
+Richardson in $p^2$ at $L=8$: $J_\parallel\approx-0.24674$, $J_\perp\approx-1.313$. The neutral value sits inside the submission's $[-0.246864,-0.246671]$. The charged value still moves with $L$; finer grids are running. The mixed neutral-charged blocks of both vertices are zero and the neutral first vertex is zero, as symmetry requires. Reading so far: $J\approx-1.56$, inside the claimed $[-24.96,-0.3447]$, and about $1.2$ below its upper endpoint.

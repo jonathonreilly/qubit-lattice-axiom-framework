@@ -303,3 +303,13 @@ Not covered by this rebuild: round 1's (5) onward except (30), its chord estimat
 Section 8 written at 09:33Z (date -u).
 
 Proofread and cross-references corrected at 09:35Z (date -u).
+
+## 9. Close (step 9)
+
+**9.1 State at the end of this session.** (T) is unresolved. The chain that would prove it is: D(P) <= B_sq (round 1, rebuilt in section 8) and (E-b) (open) give (REM-P) by Theorem E, and (REM-P) gives (T) by round 1's (30) with the kernel-checked arithmetic of 6.3. Every link of this chain except (E-b) has a written proof in round 1 or here. (E-b) has a GUESSED size of 0.0008 against 0.01096 allowed and one passing GUIDE indicator (section 7).
+
+**9.2 Why I stopped (FINISH rule 4).** One reduction without closure was made ((29) to (REM-P) to (E-b)). Closing (E-b) needs the estimates of 5.5: a Kotecky-Preiss bound for round 1's spatial gas with polygon insertions, and its sum over all closed walks with rigorous tails. GUESSED cost: a text of the size of round 1's sections on chords ((6)-(13) and (23)-(24)) together, plus an exact transfer-kernel computation for the walk sums. I judged that I could not write and check this within the session at the standard of section 8, so I did not start it.
+
+**9.3 For the lead's label (my reading, not a ruling).** Round 1's style, explicit exponent approximants with sup-norm control of what is left out, cannot reach all orders (O1, 1.7): the exponent of the vertex integral has no summable sup-norm expansion at s = 17/20. The target inequality is not touched by this: no counterexample, margin about 2.3 by hand. The changed style is: square product as approximant, the remainder through joint cumulants under the square-tilted spatial measure, every Haar integral priced by Lemma POLY. Its one open input is (E-b).
+
+RESULT: (T) unresolved: no proof, no violating U. Proved here: the two-tilt identity I2, the variance forms (V), (V'), the differential identity (DB), Lemma POLY (Haar pairing for strands through any even number of integrated links, sharp on tested cases), the alternation of every closed lattice walk in round 1's selection, Lemma LOOP, Proposition JOINT, and Theorem E: (T) follows from round 1's D(P) <= B_sq (rebuilt here, first failing step none found) and the cumulant bound (E-b), M_E <= 0.01096; five rational inequalities of the budget are kernel-checked (Lean 4.36.0). Failed or not done: no bound on (29), (REM-P) or M_E; pointwise, Hoelder and Poincare transfers do not work (sketches O1-O3, unchecked). First unproved step: (E-b), a Kotecky-Preiss bound at b = s = 17/20 for the spatial gas with polygon insertions summed over all closed walks (hand size 0.0008; GUIDE indicator passes with mass 7.4e-4 per link and ratio 0.29).

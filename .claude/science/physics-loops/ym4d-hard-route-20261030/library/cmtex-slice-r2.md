@@ -162,4 +162,61 @@ Consequence for prices (PROVED from (P1), by Cauchy-Schwarz over configurations)
 
 Worked check (hand). A domino hexagon gamma whose common link is unselected has four selected links: the two selected links of each of its squares p, q. In one system its chords are the pairs spanned by p and by q; with one traversal of p and one of q this gives two closed walks of length 2: |c| 2^{-2} (4 r)(4 r) = 4 |c| r^2. In the other system the chords join a selected link of p to one of q, and with p, q they form one closed walk of length 4: |c| 2^{-2} . 4 r^2 = |c| r^2. Geometric mean: 2 |c| r^2 = 4 u^6 r^2 |x(U_gamma)| for c = r_1^6 chi_1(U_gamma). The exact value of this one-copy term is 4 u_b^2 u^6 x(U_gamma) (two faces at 2 u_b, the common link gives 1/2). With r in place of u_b the bound is attained.
 
+**4.5 Counts in one selection (CHECKED, exact enumeration, `ym4d-cmtex-slice2/polygons.py`; appended after section 5).** For all simple cycles of length 4, 6, 8 on (Z/8)^3: no violation of evenness or of sign alternation of the selected links. Number of selected links k per cycle:
+
+| Length | k = 0 | k = 2 | k = 4 | k = 6 | k = 8 |
+|---|---|---|---|---|---|
+| 4 (1536 squares) | 0 | 1536 | 0 | 0 | 0 |
+| 6 (11264 hexagons) | 0 | 6144 | 4608 | 512 | 0 |
+| 8, contractible (105984) | 384 | 23040 | 60672 | 19968 | 1920 |
+| 8, straight winding lines (192) | 96 | 0 | 0 | 0 | 96 |
+
+The 6144 hexagons with k = 2 are round 1's good chords of one selection (4608 dominos and 1536 skews, its L302). The other 5120 hexagons, which round 1 reaches only through the average over four selections with doubled coefficients, are 4-gons and 6-gons of Lemma POLY in the same selection. Of the contractible octagons only the 384 planar 2-by-2 perimeters through C sites have no selected link in a given selection (each of the 1536 such perimeters in exactly one of the four selections); every other octagon is a polygon with k >= 2.
+
 Sections 3 and 4 written at 09:07Z (date -u).
+
+## 5. Route E: the unpaid term as joint cumulants of loop functions under one spatial measure (step 5)
+
+Kind of result: two lemmas and one reduction, each PROVED; the reduction ends in one absolute-convergence bound, (E-b), which is NOT proved. This is a reduction whose new input is open, so by FINISH rule 13 (d) it is not recorded as progress on (T). It is recorded because it replaces a statement about a function with no convergent expansion ((29)) by a sum of terms that Lemma POLY prices.
+
+**5.1 Lemma LOOP (PROVED): the vertex integral is a signed sum of loop traces.** Orient links from even to odd sites. Let n: E -> N have finite support, 2 s_x = sum of n_e over links at x. A pass is (e, a) with 1 <= a <= n_e. A vertex pairing M gives at each vertex a perfect matching of the pass-ends there, with no two passes of one link paired. Then
+
+    integral prod_x dg_x prod_e chi_{n_e}(A_e g_y U_e^(-1) g_x^(-1)) = prod_x 1/(s_x+1)! . sum_M E_{sigma,tau} [ Aloop(sigma M; A) . Uloop(tau M; U) ],
+
+where sigma, tau are independent uniform relabellings of the passes of each link at each of its two ends, Aloop(M'; A) = prod over the closed walks omega of M' of (+-) tr(A_omega), and Uloop(M'; U) = prod over the closed walks omega' of M' of (+-) tr(U_omega'). A closed walk of M' is a cyclic sequence of passes in which successive passes are paired at a common vertex; it never uses one link twice in a row. (If some 2 s_x is odd the integral is 0.)
+
+Proof. Apply steps (a)-(c) of 4.2 with the vertices as nodes and the links as blocks: the word g_y U_e^(-1) g_x^(-1) A_e has a + visit at the odd end y and a - visit at the even end x; its row segment (from x to y) carries A_e and its column segment carries U_e^(-1). A row circuit is a trace of a product of matrices eps^(-1) A_e or their transposes joined by eps; since eps A^T eps^(-1) = A^(-1), it is +- the trace of the holonomy of A along the closed walk. The same on the column side with U. QED.
+
+Special case (PROVED). If n_e <= 1 for all e there are no relabellings, the row and column walks coincide, and with K = |supp n| = sum_x s_x:
+
+    prod_e d_{n_e} r_{n_e} times the integral = sum_M prod_x theta(s_x) prod_{omega} [ sgn_omega u^{|omega|} tr(A_omega) tr(U_omega) ],   theta(1) = 1, theta(2) = 2/3, theta(3) = 1/3,
+
+with sgn_omega = +-1 the product of the two circuit signs. For a simple cycle this is r_1^l chi_1(A_gamma) chi_1(U_gamma), as in round 1 L39. CHECKED by hand on two squares p, q meeting at one vertex: the formula gives (2/3) u^8 [tr A_p tr U_p tr A_q tr U_q + tr(A_p A_q) tr(U_p U_q) + tr(A_p A_q^(-1)) tr(U_p U_q^(-1))], all three signs +, and this equals the direct value 4 u^8 E_g[tr(A_p g U_p^(-1) g^(-1)) tr(A_q g U_q^(-1) g^(-1))] = u^8 (16 X + (16/3) Y), X the product of the four scalar parts, Y = (a.b)(u.w) the product of the two inner products of vector parts. I did not prove that sgn_omega = + in general; only absolute values are used below.
+
+**5.2 Proposition JOINT (PROVED): a pairing bound for every joint support.** Fix the unselected links. Let m be face labels and n^1, n^2 temporal labels of the two copies. Let M run over the vertex pairings of both copies (as in 5.1); M determines the A-loops, each with an even number of selected-link visits (4.4). Let N run over the pairings of the corners at the selected links (face passes and loop visits) with no two passes of one face paired. F_row(M, N) and F_col(M, N) count the row and column walks of Lemma POLY for the faces and the A-loops of M; F_U(tau M) counts the U-loops; z_0(M) is the number of A-loops with no selected link. Then
+
+    | integral prod_{l selected} dA_l prod_{c,x} dg^c_x  prod_p chi_{m_p}(A_p) prod_{c,e} chi_{n^c_e}(A_e g^c_y U_e^(-1) (g^c_x)^(-1)) |
+        <= prod_{c,x} 1/(s^c_x+1)! . prod_l 1/(s_l+1)! . [S_row S_col]^{1/2},
+    S_row = sum_M 2^{z_0(M)} E_tau[2^{F_U(tau M)}] sum_N 4^{F_row(M,N)},   S_col likewise.
+
+Proof. By 5.1 the vertex integral is sum_M ubar(M) E_sigma[Aloop(sigma M; A)] with |ubar(M)| <= u(M) := E_tau 2^{F_U(tau M)}, and u(sigma M) = u(M). For each fixed M', Lemma POLY with the faces and the A-loops of M' as blocks (loops as label-1 blocks, 4.4) bounds the integral over the selected links by prod_l 1/(s_l+1)! 2^{z_0} [R(M') C(M')]^{1/2}, R(M') = sum_N 4^{F_row(M',N)}. Sum over M, use that M -> sigma M is a bijection and u is invariant, and apply Cauchy-Schwarz with weight u. QED.
+
+Reading. With all labels 1 the price of a temporal link pass is d_1 r_1/2 = u, a U-loop costs 2, a face traversal costs at most r as in round 1's (1), a closed row walk costs 4, and a loop with m >= 1 selected pairs enters each system as m chords with the further factor 2^{-m}. Round 1's chord price for a hexagon with two selected links, u^6 . 2 . (1/2) = u^6 = |b_c|/4 at b_c = 4 u^6, is the case m = 1.
+
+**5.3 The reduction (PROVED): (T) follows from D(P) <= B_sq and one absolutely convergent cumulant sum.** Notation: k^(z) = sum_n z^n d_n r_n chi_n for 0 <= z <= 1. It is positive (k_s convolved with the Poisson kernel (1 - z^2)/(1 - 2 z cos theta + z^2)^2). Q_z, q_p^(z), P_z are the objects of round 1 built from k^(z). A temporal polymer tau is a connected labelled subgraph; zeta_tau(A) = prod_e d_n r_n times its vertex integral; polymers are compatible when their supports share no vertex; Q_z = sum over compatible families of prod_tau z^{|tau|} zeta_tau, |tau| the total label. phi^T is the Ursell coefficient of a cluster (a multiset with connected incompatibility graph). frak-J is the set of clusters that are not supported on one square. eta_2 = P^2 nu_b / nu_b(P^2) with the true P (z = 1). kappa_{eta_2} denotes a joint cumulant under eta_2.
+
+    M_E := sum_{j >= 2} (2^j - 2) sum over multisets {C_1, ..., C_j} of frak-J of (1/symmetry factor) prod_i |phi^T(C_i)| . |kappa_{eta_2}(zeta_{C_1}, ..., zeta_{C_j})|.
+
+Theorem E. If M_E is finite then Xi(Q_U, P_U) <= M_E. Hence, by 2.2, (T) follows from D(P) <= B_sq together with
+
+    (E-b)   M_E <= 0.01096 for every U.
+
+Proof. Put R_z = Q_z/P_z and Xi(z) = log eta_2(R_z^2) - 2 log eta_2(R_z); Xi(1) = Xi(Q, P) and Xi(0) = 0. Q_z and P_z are entire in z, P_z has no zero near [0, 1] (|q_p^(z) - 1| < 1/100 there), and Q_z > 0 on [0, 1], so eta_2(R_z) and eta_2(R_z^2) are analytic and positive on [0, 1] and Xi is analytic on a neighbourhood of [0, 1]. As formal power series in z with bounded functions of A as coefficients, log Q_z is the cluster series sum_C phi^T(C) z^{|C|} zeta_C, log P_z is the sum of the clusters supported on one square, so R_z = exp(sum_{C in frak-J} phi^T(C) z^{|C|} zeta_C); each coefficient is a finite sum. Then log eta_2(R_z^t) is, coefficient by coefficient, sum_{j>=1} t^j times the multiset sum of prod phi^T z^{sum |C_i|} kappa_{eta_2}(zeta_{C_1}, ..., zeta_{C_j}) / symmetry factor, and in Xi(z) the weight is 2^j - 2, which kills j = 1. If M_E is finite this series converges absolutely for |z| <= 1; it agrees with Xi near 0, hence on [0, 1) by analytic continuation along the segment, and at z = 1 by continuity. QED.
+
+No pointwise convergence of the cluster series of log Q_U is used. (It is not expected: section 2.4, O1.)
+
+**5.4 What (E-b) asks, and its size (GUESSED by hand float at U = 1).** Joint cumulants under eta_2 are connected sums of the spatial cluster expansion of round 1 with the functions zeta_C inserted; by 5.1 each zeta_C is a signed sum of products of loop traces with coefficients of size u per link pass, and by 5.2 every integral that occurs is priced by closed row and column walks. Leading terms of M_E: the same hexagon twice, 4 u^12 . 11264 = 0.00027; two dominos through a common square, about 0.0002; an octagon against the hexagon it contains, about 0.00013; the rest smaller. Guess: M_E is about 0.0008, against 0.01096 allowed. Round 1's own centred chord estimate (its (13), hexagons only, with coefficients doubled by the selection average that Lemma POLY makes unnecessary) is 0.0107.
+
+**5.5 What is missing for (E-b) (ARGUED).** (i) A bound for joint cumulants under eta_2 of several loop-product insertions: round 1's rooted block and tree sums ((6), (10)-(13), (23)-(24)) redone on the row system with chord families from all closed walks, where one insertion owns several chords that must all be closed. (ii) The sum over frak-J in that norm: a temporal cluster is charged through its loops, each loop needing its selected pairs closed by faces or by a loop of the other insertion; by hand the one-insertion mass per link is about 0.005, so the sum should converge with room, but I did not prove a Kotecky-Preiss bound for it. (iii) The marks on unselected links for loops (4.4 gives parity only). I did not start (i)-(iii).
+
+Section 5 written at 09:15Z (date -u).

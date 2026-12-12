@@ -89,7 +89,7 @@ So (T) follows from a variance bound 1/16 for one function, log Q_U, under the m
 
 **2.2 Round 1's (30), rechecked, and its cheapest row (PROVED; the algebra of (30) re-derived line by line).** With eta_j = P^j nu_b / nu_b(P^j), R = Q/P, rho = d eta_1 / d eta_2: eta_2(rho) = 1 and eta_2(rho^2) = e^{D(P)}; nu_b(Q^2) = nu_b(P^2) eta_2(R^2); nu_b(Q) = nu_b(P) eta_2(R rho) >= nu_b(P) eta_2(R)(1 - c d) by Cauchy-Schwarz on the centred factors, with c = sd_{eta_2}(R)/eta_2(R) and d = sqrt(e^{D(P)} - 1). Hence D(Q) <= D(P) + log(1 + c^2) - 2 log(1 - c d), which is (30). Note c^2 = e^{Xi(Q,P)} - 1.
 
-Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D(P) <= B_sq (its (28) paragraph "Square and chord prices"). B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)] with a = 73/10000 is 0.0205626... (my arithmetic, section 3), so d < 0.14415. Then c <= 0.105 gives log(1 + c^2) - 2 log(1 - c d) < 0.04163 < 1/16 - 0.02057. So:
+Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D(P) <= B_sq (its (28) paragraph "Square and chord prices"). B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)] with a = 73/10000 is 502039761/24414062500 = 0.0205635... (exact fraction by `ym4d-cmtex-slice2/recheck1.py`), so d < 0.14415. Then c <= 0.105 gives log(1 + c^2) - 2 log(1 - c d) < 0.04147 < 0.04193 < 1/16 - B_sq (float evaluation, a guide; the threshold is near c = 0.1059). So:
 
     (REM-P)   sup_U Xi(Q_U, P_U) <= log(1 + 0.105^2) = 0.01096...   implies (T), given D(P) <= B_sq.
 

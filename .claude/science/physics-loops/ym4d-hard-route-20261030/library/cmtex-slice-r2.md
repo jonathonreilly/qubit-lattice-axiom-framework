@@ -246,8 +246,35 @@ Section 5 written at 09:15Z (date -u).
 
 **6.4 First unproved step, and the first place a further estimate is needed.** (REM-P): sup_U log[nu_b(Q_U^2) nu_b(P_U^2)/nu_b(Q_U P_U)^2] <= 0.01096. By Theorem E it is enough to prove (E-b): the joint cumulants, under the square-tilted spatial measure eta_2, of the loop functions of all temporal clusters other than single squares sum absolutely to at most 0.01096 with the weights 2^j - 2. By hand the sum is near 0.0008 at U = 1. What is missing is 5.5 (i)-(iii): a Kotecky-Preiss bound for the spatial gas with polygon insertions at b = 17/20 and its sum over all closed walks. This is a three-dimensional strong-coupling estimate at the named coupling; it is the further physical estimate the method needs.
 
-**6.5 Files.** `ym4d-cmtex-slice2/`: `prompt.txt` (lead's), `recheck1.py`, `recheck2.py`, `poly_test.py`, `poly_test.log`, `polygons.py`, `Budget.lean`, `Budget.log`. Nothing else was edited. Nothing was committed or pushed.
+**6.5 Files.** `ym4d-cmtex-slice2/`: `prompt.txt` (lead's), `recheck1.py`, `recheck2.py`, `poly_test.py`, `poly_test.log`, `polygons.py`, `guide_mass.py`, `guide_mass_10.log`, `guide_mass_12.log`, `Budget.lean`, `Budget.log`. Nothing else was edited. Nothing was committed or pushed.
 
 **6.6 Provenance and limits.** One model, one session (Anthropic claude-fable-5-2, max), restarted once before any mathematics. Nothing here is checked by another provider. Sections 2.4, 2.5, 5.4 and 5.5 are ARGUED or GUESSED and must not be used to steer or close a route without a check (FINISH rule 12 (g)). Credit: round 1 (OpenAI gpt-6.3-astra) for the selection, the two-node pairing bound, the square estimate and (30); the slab check and the GUIDE as cited; Brydges, Frohlich and Seiler, and Durhuus and Frohlich, for the loop method and the diamagnetic bound used at b = 0. No statement of the Sussman-Alpoge account is read by this note.
 
 Section 6 written at 09:22Z (date -u).
+
+## 7. GUIDE for 5.5 (ii): one-insertion mass per selected link (step 7)
+
+Criteria fixed before the run (FINISH rule 12 (e)), written at the time below, before `guide_mass.py` was run.
+
+- Quantity. For a closed non-backtracking lattice walk omega of length l >= 6 through a fixed selected link, with its selected links l_1, ..., l_2m in cyclic order, the two chord systems are {(l_1,l_2), (l_3,l_4), ...} and {(l_2,l_3), ..., (l_2m,l_1)}. Price each chord kappa by 2 N(kappa), N(kappa) the generating function at v = 0.212 of non-backtracking paths of the selected-link graph G between the ends of kappa (the walk closed by faces alone; N includes the empty path when the ends coincide). G1(l) is the sum over such walks of length l of 2 u^l times the geometric mean of the two chord products. This is the leading part of the bound of Proposition JOINT for an augmented polymer with one single-loop insertion at coupling 1.
+- What it can show. It is an estimate of one ingredient of a majorant, by floating point. It cannot prove (E-b) and cannot refute (T) or (REM-P). It can make Route E look infeasible.
+- Criterion. Route E passes this indicator if G1(6) + G1(8) + G1(10) + G1(12) is below 0.01 and G1(12)/G1(10) is below 0.8. It fails if the ratio is 1 or more (no convergence in this norm).
+
+Section 7 criteria written at 09:26Z (date -u), before the run.
+
+**7.1 Result (CHECKED by script, floating point; `ym4d-cmtex-slice2/guide_mass.py`, logs `guide_mass_10.log`, `guide_mass_12.log`; 3 s, under the numeric lock at 75 percent free memory).**
+
+| l | walks through the link | G1(l) | sum of 2 u^l alone | G1(l)/G1(l-2) |
+|---|---|---|---|---|
+| 6 | 44 | 5.157e-4 | 6.80e-3 | |
+| 8 | 765 | 1.630e-4 | 5.04e-3 | 0.316 |
+| 10 | 14900 | 4.610e-5 | 4.18e-3 | 0.283 |
+| 12 | 302276 | 1.332e-5 | 3.61e-3 | 0.289 |
+
+Sum through l = 12: 7.38e-4. Both criteria pass: the sum is below 0.01 and the last ratio is 0.289. The plain coefficient sums (third column) fall by only 0.74 to 0.86 per two steps, which is the sup-norm obstruction O1; the closure of the chords by faces lowers the mass by factors 13, 31, 91, 271. For comparison, round 1's spatial block masses per link are 0.007 and 0.014.
+
+What this does and does not show. PASS on one indicator of feasibility for Route E: in the pairing norm of Lemma POLY the single-loop insertions are a small perturbation of the spatial gas, with a geometric ratio near 0.3 per two steps. It is a floating-point estimate of the leading closure only (each chord closed by faces alone, no marks, no non-backtracking constraint at the junctions, labels 1). It is not a bound on M_E and proves nothing about (E-b).
+
+Remark (ARGUED). The weight is at most 2 u^l times the product over all successive selected pairs of (2 N)^{1/2}, a product of local factors along the walk. So a transfer kernel between successive selected links, with entries u^{steps} (2 N)^{1/2}, bounds these sums by its powers. By hand its row sums are about 0.52. A proof of the tail would compute this kernel exactly; I did not.
+
+Section 7 results written at 09:28Z (date -u).

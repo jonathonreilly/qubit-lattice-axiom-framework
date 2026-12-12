@@ -3,7 +3,7 @@ lease_until: 2026-12-12T19:43Z
 
 # cmtex-slice-r2: round 2 of the slice proof probe (FINISH row 2448)
 
-Provenance: Anthropic claude-fable-5-2, effort max as launched, Mac mini worker, pinned at commit f0989ca7e, started 2026-12-12T05:38Z. Not an audit. One model, one session. Nothing here is checked by another provider.
+Provenance: Anthropic claude-fable-5-2, effort max as launched, Mac mini worker, pinned at commit f8fb62703 (a first session at f0989ca7e, started 2026-12-12T05:38Z, wrote only this header; this session restarted the item at 07:43Z). Not an audit. One model. Nothing here is checked by another provider.
 
 Task (brief `ym4d-cmtex-slice2/prompt.txt`, verbatim from `committee/codex-X/brief-slice.txt`): prove or disprove
 
@@ -13,7 +13,7 @@ on the nearest-neighbour graph (Z/8)^3 at b = s = 17/20, SU(2), x(g) = Re tr(g)/
 
 Round 1 (row 2446, `library/cmtex-slice.md`, gpt-6.3-astra max) returned unresolved. Its first unproved step is the joint remaining log contribution (29) <= 0.0122.
 
-Status of this file: in progress. Sections are appended as each step ends.
+Status of this file: finished for this session at the time of the last line. Verdict: (T) unresolved; see section 6 and the RESULT line. Sections were appended as each step ended, so sections 7 and 8 are later than the verdict section and are referred to from it.
 
 ## 0. Log
 
@@ -24,7 +24,7 @@ Status of this file: in progress. Sections are appended as each step ends.
 
 Labels: PROVED (complete written proof here), CHECKED (by me, this run, method named), ARGUED, GUESSED, CITED (file and line). Floating point is a guide only.
 
-**1.1 What was read.** `prompt.txt` first, alone. Then round 1 (`library/cmtex-slice.md`, all 1068 lines), the slab check (`library/cmtex-slab-check.md` L1-L120), the GUIDE's result tables (`library/cmtex-slice-guide.md` L301-L329, CITED only for direction). Round 1's Lean folder `ym4d-cmtex-slice/` is not in this checkout, so its 52 kernel statements cannot be replayed here. I recheck by other means only what I use (section 2).
+**1.1 What was read.** `prompt.txt` first, alone. Then round 1 (`library/cmtex-slice.md`, all 1068 lines), the slab check (`library/cmtex-slab-check.md` L1-L120), the GUIDE's result tables (`library/cmtex-slice-guide.md` L301-L329, CITED only for direction). Round 1's Lean folder `ym4d-cmtex-slice/` is not in this checkout, so its 52 kernel statements cannot be replayed here. I recheck by other means what I use (sections 3 and 8).
 
 Notation as in round 1: b = s = 17/20, u = r_1(s) = I_2(s)/I_1(s) (0.2064 by float), d_n = n + 1, D(Y) = log[nu_b(Y^2)/nu_b(Y)^2], L_V(A) = prod_e k_s(A_e V_e^(-1)), (U^w)_e = w_x U_e w_y^(-1), Phi(r) = 2 I_1(r)/r, kappa = k_s * k_s.
 
@@ -93,7 +93,7 @@ Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D
 
     (REM-P)   sup_U Xi(Q_U, P_U) <= log(1 + 0.105^2) = 0.01096...   implies (T), given D(P) <= B_sq.
 
-This row is not in round 1's table (its rows are M_w, M_7, M_*, with c at most 1/40, 0.028, 0.03). By (V'), (REM-P) is a variance bound 0.0109 for log(Q_U/P_U), the exponent of all temporal supports other than single squares. GUESSED size of Xi(Q_1, P_1): about 0.0005 (hexagons 4 u^12 . 11264 = 0.00027, plus hexagon pairs through a common square about 0.0002). So the margin of (REM-P) is about 20 in variance. For round 1's row M_w the needed c^2 is 0.000625 against a GUESSED true value near 0.000015: about 40. Both rows ask the same thing: an L^2 bound, to all orders, for a remainder whose sup norm is of order one.
+This row is not in round 1's table (its rows are M_w, M_7, M_*, with c at most 1/40, 0.028, 0.03). By (V'), (REM-P) follows from a variance bound 0.0109 for log(Q_U/P_U), the exponent of all temporal supports other than single squares, under the measures P^{2-t} Q^t nu_b, 0 <= t <= 2. GUESSED size of Xi(Q_1, P_1): about 0.0005 (hexagons 4 u^12 . 11264 = 0.00027, plus hexagon pairs through a common square about 0.0002). So the margin of (REM-P) is about 20 in variance. For round 1's row M_w the needed c^2 is 0.000625 against a GUESSED true value near 0.000015: about 40. Both rows ask the same thing: an L^2 bound, to all orders, for a remainder whose sup norm is of order one.
 
 **2.3 A differential form in b (PROVED).** Write nu = nu_beta, f = Q_U/nu(Q_U), chi2 = nu(f^2) - 1 = e^{D_beta} - 1, H = sum_p x(A_p), and the probability measures mubar = f nu, theta = (f - 1)^2 nu / chi2. Then
 
@@ -107,7 +107,7 @@ Consequence with the slab check's proved Haar value chi2_0 <= 0.0391: (T) holds 
 - O1, pointwise control of log Q_U fails. At A = U = 1 the vertex integral is the O(4) model at coupling 17/20. The random-walk majorant of its two-point function converges only below N/(2d) = 2/3. So no bound on the link response of log Q_U that is uniform in A can be summable; any estimate must average over A together with the vertex fields.
 - O2, a Hoelder transfer from Haar to nu_b fails. The density W = d nu_b/dA has Haar log-variance 1536 b^2/4 = 277. A split with exponents (1 + eps, 1/eps) costs a factor exp(139 eps) and asks for moments of order 1/eps of the remainder; at eps = 1/139 the moment order is 139, and the square product alone has Haar moments E P^{2q} of order exp(0.04 q^2). Local versions lose Haar orthogonality between overlapping supports.
 - O3, a Poincare inequality cannot give (T) at leading order. For gauge-invariant functions under Haar the sharp constant is 1/12 (four links, eigenvalue 3 each, radius-one metric on S^3), and it is attained by square characters. Any link-wise tensorization of the variance loses the factor 4 on the square term, against a margin of 2.3. Used on the remainder only, it asks for the L^2 norm of the gradient of log(Q/P), which is O1 again.
-- O4, the selected-link device of round 1 does not extend as it stands. With unselected links held fixed, a temporal strand on an unselected link is not integrated, so its term is charged in sup norm. Round 1's chords are exactly the loops with two selected links. A loop with no selected link (the planar 2-by-2 perimeter, round 1 L1064) is charged 4 u^8 with no pairing; a loop with 2k selected links is a strand through 2k integrated nodes, and the pairing components are then ribbon graphs, not cyclic walks.
+- O4, the selected-link device of round 1 does not extend as it stands. With unselected links held fixed, a temporal strand on an unselected link is not integrated, so its term is charged in sup norm. Round 1's chords are exactly the loops with two selected links. A loop with no selected link (the planar 2-by-2 perimeter, round 1 L1064) is charged 4 u^8 with no pairing; a loop with 2k selected links is a strand through 2k integrated nodes, and the pairing components are then ribbon graphs, not cyclic walks. (Lemma POLY in section 4 treats these loops; the sup-norm charge for loops with no selected link remains.)
 
 **2.5 What a complete proof needs (ARGUED).** A polymer expansion of the three-layer slab of 1.5, with exact Haar integration on every link that carries a temporal label and on the vertex fields, an activity bound with the right dimension factors (price about u per unpaired temporal link, u^2 per paired link, r near u_b per face), and exact values for the square sector (round 1's (4)) and the hexagon-square sector (0.0043 at U = 1). Crude activity bounds do not converge here: with the bound "integral at most 1" a one-copy loop filled by a strip of faces costs (2u)^2 (2 u_b) = 0.069 per two links against an entropy of 21.9. I did not build this expansion. It is the first place where this line needs a further estimate.
 
@@ -122,7 +122,7 @@ Script `ym4d-cmtex-slice2/recheck1.py` (0.2 s, no lock needed; floats are guides
 - CHECKED (exact fraction): B_sq = 502039761/24414062500.
 - PROVED again here: the algebra of round 1's (5) and (30) (section 2.2), and round 1's pairing bound (1), which is the case k = 2 of Lemma POLY in section 4 (the Haar pairing formula, the two symmetrizer averages, the Cauchy-Schwarz step and the count of labelled pairings per walk multiset).
 - CHECKED (own enumeration on the selected-link graph, `ym4d-cmtex-slice2/recheck2.py`, exact integers and fractions; appended after section 6): 1536 faces, 768 selected links, G simple and 4-regular; cyclic non-backtracking words through a prescribed first arc at lengths 4, 6, 8, 10: 1, 2, 25, 130, and with zero mark 0, 2, 1, 10 (round 1's table L554); D_6 = 4265 and 1289 from round 1's formula; B_*(6/25) = 0.0023766 < 0.0024 with round 1's series A, Z, J. CHECKED by hand: the one-face identity d^2 log m/d lambda d mu = Var_{k_b}(h_p)/m^2 and the numbers (0.48 a + 8.10^-6)^2/0.996^2 < 0.234 a^2, 0.212 e^{0.1 + 8.0.0024} < 0.24.
-- Read, not re-derived: the exploration argument behind round 1's (2), its tree bound for (3), the derivative majorants in (4), its open-path tables, and everything from its (6) on. Round 1's Lean files are not in this checkout. So D(P) <= B_sq is CITED from round 1 with only its last arithmetic rechecked. No statement of sections 4-5 below depends on it; section 2.2 does.
+- Rebuilt later in section 8: the exploration argument behind round 1's (2), its tree bound for (3) and the derivative majorants in (4). Read, not re-derived: its open-path tables and everything from its (6) on. Round 1's Lean files are not in this checkout. D(P) <= B_sq is rebuilt in section 8. No lemma of sections 4-5 depends on it; section 2.2 and Theorem E do.
 
 ## 4. Lemma POLY: Haar pairing for strands through any even number of integrated links (step 4)
 
@@ -218,7 +218,7 @@ No pointwise convergence of the cluster series of log Q_U is used. (It is not ex
 
 **5.4 What (E-b) asks, and its size (GUESSED by hand float at U = 1).** Joint cumulants under eta_2 are connected sums of the spatial cluster expansion of round 1 with the functions zeta_C inserted; by 5.1 each zeta_C is a signed sum of products of loop traces with coefficients of size u per link pass, and by 5.2 every integral that occurs is priced by closed row and column walks. Leading terms of M_E: the same hexagon twice, 4 u^12 . 11264 = 0.00027; two dominos through a common square, about 0.0002; an octagon against the hexagon it contains, about 0.00013; the rest smaller. Guess: M_E is about 0.0008, against 0.01096 allowed. Round 1's own centred chord estimate (its (13), hexagons only, with coefficients doubled by the selection average that Lemma POLY makes unnecessary) is 0.0107.
 
-**5.5 What is missing for (E-b) (ARGUED).** (i) A bound for joint cumulants under eta_2 of several loop-product insertions: round 1's rooted block and tree sums ((6), (10)-(13), (23)-(24)) redone on the row system with chord families from all closed walks, where one insertion owns several chords that must all be closed. (ii) The sum over frak-J in that norm: a temporal cluster is charged through its loops, each loop needing its selected pairs closed by faces or by a loop of the other insertion; by hand the one-insertion mass per link is about 0.005, so the sum should converge with room, but I did not prove a Kotecky-Preiss bound for it. (iii) The marks on unselected links for loops (4.4 gives parity only). I did not start (i)-(iii).
+**5.5 What is missing for (E-b) (ARGUED).** (i) A bound for joint cumulants under eta_2 of several loop-product insertions: round 1's rooted block and tree sums ((6), (10)-(13), (23)-(24)) redone on the row system with chord families from all closed walks, where one insertion owns several chords that must all be closed. (ii) The sum over frak-J in that norm: a temporal cluster is charged through its loops, each loop needing its selected pairs closed by faces or by a loop of the other insertion; by hand I guessed a one-insertion mass per link near 0.005; the GUIDE of section 7 gives 0.0007 for single loops with ratio 0.29 per two steps, so the sum should converge with room, but I did not prove a Kotecky-Preiss bound for it. (iii) The marks on unselected links for loops (4.4 gives parity only). I did not start (i)-(iii).
 
 Section 5 written at 09:15Z (date -u).
 
@@ -232,7 +232,8 @@ Section 5 written at 09:15Z (date -u).
 - PROVED, new: Lemma POLY (4.2) with its price and counting forms; every closed lattice walk is an alternating polygon in round 1's selection (4.4); Lemma LOOP (5.1); Proposition JOINT (5.2). CHECKED: falsifier test of POLY (4.3) and exact counts (4.5).
 - PROVED, reduction with an open input: row (REM-P) of round 1's table (2.2), and Theorem E (5.3): (T) follows from round 1's D(P) <= B_sq and (E-b), M_E <= 0.01096.
 - Not proved: (E-b), or any bound on (29), (REM-P) or M_E. Round 1's first unproved step stands, in the weaker form (REM-P).
-- Used but not rechecked beyond arithmetic: round 1's D(P) <= B_sq (its (1)-(4) and (28)).
+- GUIDE (section 7, appended later, criteria fixed before the run): the one-insertion mass per selected link in the pairing norm is 7.4e-4 through length 12 with ratio 0.29; PASS on that indicator; not a proof step.
+- CHECKED by rebuild (section 8, appended later): round 1's D(P) <= B_sq (its (1)-(4) and the constants of (28) that B_sq reads), first failing step none found. Its Lean receipts were not replayed.
 
 **6.3 Kernel receipt.** `ym4d-cmtex-slice2/Budget.lean`, Lean 4.36.0 (commit 611c117bfaf7), `~/.elan/bin/lean -j1 -M 4000 Budget.lean`, run at 75 percent free memory, 4 s; log `Budget.log`. `import Init` only, `decide +kernel`, no `native_decide`, no `sorry`. The kernel checked exactly these five statements between rationals: B_sq = 502039761/24414062500; B_sq < 20564/10^6; 20564/10^6 + (20564/10^6)^2/(2(1 - 20564/10^6)) <= (14416/10^5)^2; c^2 + 2 c d/(1 - c d) < 1/16 - 20564/10^6 at c = 105/1000, d = 14416/10^5; and xi + xi^2/(2(1 - xi)) <= c^2 at xi = 1096/10^5. The three analytic inequalities named in 2.2 are written steps. `#print axioms`, verbatim:
 
@@ -246,7 +247,7 @@ Section 5 written at 09:15Z (date -u).
 
 **6.4 First unproved step, and the first place a further estimate is needed.** (REM-P): sup_U log[nu_b(Q_U^2) nu_b(P_U^2)/nu_b(Q_U P_U)^2] <= 0.01096. By Theorem E it is enough to prove (E-b): the joint cumulants, under the square-tilted spatial measure eta_2, of the loop functions of all temporal clusters other than single squares sum absolutely to at most 0.01096 with the weights 2^j - 2. By hand the sum is near 0.0008 at U = 1. What is missing is 5.5 (i)-(iii): a Kotecky-Preiss bound for the spatial gas with polygon insertions at b = 17/20 and its sum over all closed walks. This is a three-dimensional strong-coupling estimate at the named coupling; it is the further physical estimate the method needs.
 
-**6.5 Files.** `ym4d-cmtex-slice2/`: `prompt.txt` (lead's), `recheck1.py`, `recheck2.py`, `poly_test.py`, `poly_test.log`, `polygons.py`, `guide_mass.py`, `guide_mass_10.log`, `guide_mass_12.log`, `Budget.lean`, `Budget.log`. Nothing else was edited. Nothing was committed or pushed.
+**6.5 Files.** `ym4d-cmtex-slice2/`: `prompt.txt` (lead's), `recheck1.py`, `recheck2.py`, `recheck3.py`, `poly_test.py`, `poly_test.log`, `polygons.py`, `guide_mass.py`, `guide_mass_10.log`, `guide_mass_12.log`, `Budget.lean`, `Budget.log`. Nothing else was edited. Nothing was committed or pushed.
 
 **6.6 Provenance and limits.** One model, one session (Anthropic claude-fable-5-2, max), restarted once before any mathematics. Nothing here is checked by another provider. Sections 2.4, 2.5, 5.4 and 5.5 are ARGUED or GUESSED and must not be used to steer or close a route without a check (FINISH rule 12 (g)). Credit: round 1 (OpenAI gpt-6.3-astra) for the selection, the two-node pairing bound, the square estimate and (30); the slab check and the GUIDE as cited; Brydges, Frohlich and Seiler, and Durhuus and Frohlich, for the loop method and the diamagnetic bound used at b = 0. No statement of the Sussman-Alpoge account is read by this note.
 
@@ -278,3 +279,27 @@ What this does and does not show. PASS on one indicator of feasibility for Route
 Remark (ARGUED). The weight is at most 2 u^l times the product over all successive selected pairs of (2 N)^{1/2}, a product of local factors along the walk. So a transfer kernel between successive selected links, with entries u^{steps} (2 N)^{1/2}, bounds these sums by its powers. By hand its row sums are about 0.52. A proof of the tail would compute this kernel exactly; I did not.
 
 Section 7 results written at 09:28Z (date -u).
+
+## 8. Rebuild of round 1's square estimate D(P) <= B_sq (step 8)
+
+Kind of result: check of round 1's text (its (1)-(4), the parts of "Sharper prices" and of the (28) paragraph that B_sq reads). I rebuilt each step from the definitions and recounted every integer it uses. **First failing step: none found.** This is one reading by one other model (Anthropic), not an audit. Section 2.2 and Theorem E use this bound.
+
+Statement. P = prod_p q_p, q_p = 1 + h_p, h_p = sum_{n>=1} r_n^4 chi_n(U_p) chi_n(A_p). Then 0 <= D(P) <= B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)], a = 73/10000, for every U.
+
+Steps, each PROVED again here unless marked.
+
+1. Switches. Z(lambda, mu) = integral dA prod_p e^{b x(A_p)} (1 + lambda h_p)(1 + mu h_p), and D(P) is the integral over the unit square of the mixed derivative of log Z. Write the face weight as Phi(b) m_p (1 + sum_{n>=1} c_n chi_n(A_p)); m_p = E_{k_b}[(1 + lambda h_p)(1 + mu h_p)].
+2. Local term. The mixed derivative of log m_p is Var_{k_b}(h_p)/m_p^2 for every (lambda, mu) (direct computation: the numerator is E h^2 - (E h)^2). sd_{k_b}(h_p) <= 4 u^4 sd_{k_b}(x) + sum_{n>=2} (n+1)^2 r_n^4 <= 0.48 a + 8.10^-6 (floats: sd_{k_b}(x) = 0.47855, the tail is 6.2.10^-6). m_p >= (1 - 2 delta)/(1 - delta) > 0.996 with delta = 2 a t/4, t = b + 2a, by domination of character coefficients: (n+1) r_n^4 <= (2 u^4)^n/n! <= (a/2)^n/n! <= the chi_n coefficient of e^{a x}, so h_p is dominated by e^{a x} - 1, and domination multiplies. Result: at most 0.234 a^2 per face.
+3. Majorants. |c_n| <= C_n = g d_n r_n(t), g = 1.007 >= 1/(1 - 2 delta) = 1.00635. Price test for the pairing bound: g r_1(t) <= g V(t) = 0.21119 <= r = 0.212 and (2/3) t/4 = 0.1441 <= r.
+4. Pairing bound. Lemma POLY with k = 2 (section 4), the count (P2), d_n r_n n!/2^n <= r_1 (t/4)^{n-1}, and theta(s) <= (2/3)^{s-1} with at most F used selected links give round 1's (1): |I(n)| prod C_n is at most the sum over zero-mark multisets of cyclic non-backtracking walks of prod (4 r^{|l|}/p_l)^{h_l}/h_l!.
+5. Counts (CHECKED, `recheck2.py`, `recheck3.py`, exact). Words through a prescribed first arc: 1, 2, 25, 130, 1119, 7756 at lengths 4 to 14; with zero mark 0, 2, 1, 10, 62, 238. Squared row norms of the arc matrix power B^6: 2497 on G and 1009 on the mark lift, below round 1's 4265 and 1289 (also 113, 499 and 89, 295 at powers 4, 5, below 145, 755 and 97, 347). So the tails C_m <= 4265 . 3^{m-12} and C_m^0 <= 1289 . 3^{m-12} hold for m >= 12 by Cauchy-Schwarz and the row sums 3. G has 384 four-cycles with 384 distinct marks of eight links each, and every word of length 6 has zero mark; these are the two facts behind the first terms of J. Symmetry of the counts was checked on three to five arcs, and is otherwise CITED from round 1 L58.
+6. Block mass. For minimal zero-mark multisets (blocks), the mass through a graph edge with traversal multiplicity is at most B_* = 4 Z + 4 A J/(1 - 16 A): a block is one zero-mark walk, or a first walk (4A), then walks that cover with odd multiplicity a link chosen in the current mark (four squares, 16 A each), then a last walk with the exact remaining mark (J). The internal factorials pay for the choice of the first walk. B_*(6/25) = 0.0023766 < b_* = 0.0024. Blocks are link-connected; by the symmetry the mass through any one link is at most 2 B_*.
+7. Kotecky-Preiss. With c(X) = 2 b_* (N_s + N_u): sum over polymers X through a link of |z_X| e^{theta K + c(X)} <= 2 B_*(6/25) <= 2 b_*, because a polymer's walk multisets split into blocks whose intersection graph is connected, the blocks are generated from a planted block link by link, and r e^{theta + 8 b_*} = 0.23884 <= 6/25 pays e^{theta k + 4 b_* . 2k} per block of length k (theta = 1/10). Rooted at a traversal the same sum is at most B_*. The tree bound then gives sum of M K e^{theta K} <= 1536 B_* over connected lists, M the absolute connected weight.
+8. Derivatives. |d_lambda c_n| <= C_n a (4/3) n and |d_lambda d_mu c_n| <= C_n a^2 [((4/3) n)^2 + 0.51]. For n >= 2: H_n'/H_n <= n/t + t/8, (log H_n)'' <= 1/4, |d log m| <= 0.22 a, |d^2 log m| <= 0.254 a^2, and 1/t + (t/8 + 0.22)/2 = 1.3206. For n = 1: c_1 is the mean of 2x under the switched one-face law; its derivative is a covariance with the score h/(1 + lambda h), at most 0.5236 a <= (4/3) a C_1 since C_1 > 0.4; the mixed derivative is a third centred moment, at most 0.666 a^2 <= 0.915 a^2. Summed over a connected list: M a^2 [((4/3) K)^2 + 0.51 K].
+9. Assembly. K e^{-K/10} <= 10/e <= 15/4. So the mixed derivative of log Z is at most 1536 a^2 [0.234 + b_* ((4/3)^2 (15/4) + 0.51)] = B_sq. The lower bound 0 is Cauchy-Schwarz.
+
+Not covered by this rebuild: round 1's (5) onward except (30), its chord estimates, and its Lean files (absent here; the rational inequalities above were re-evaluated in floating point or exact fractions by my scripts, not by the kernel, except `Budget.lean`).
+
+Section 8 written at 09:33Z (date -u).
+
+Proofread and cross-references corrected at 09:35Z (date -u).

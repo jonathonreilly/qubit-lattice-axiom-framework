@@ -1,0 +1,5 @@
+'treeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pairBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pairExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'residualPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

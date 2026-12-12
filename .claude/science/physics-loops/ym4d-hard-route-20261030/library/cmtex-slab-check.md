@@ -92,3 +92,36 @@ Results: A = B for all k <= 40; A = C for k = 4, 6, 8. N_2 = 0; N_4/512 = 24; N_
   0.0204 < sup_U [nu_0(Q_U^2) - 1] = Z_1 - 1 <= 0.0391 < 1/16,
 
 lower end from 1.3 with r_1 >= 2063/10000 (receipt in `walks.log`: r_1 in [0.206378470082, 0.206378470084]; lower bound 0.02042565). The extract's own tail estimate gives 0.0572 (0.0612 after its rounding). The claim sup_U [nu_0(Q_U^2) - 1] < 1/16 holds with margin 1.02 by the extract's numbers and 1.6 with the exact series. It holds for every |s| <= 17/20 (the bound is increasing in z).
+
+**2.8 Lean kernel receipts (appended 2026-12-12T01:03Z, date -u).** File `ym4d-cmtex-slab-check/SlabReceipts.lean`, Lean 4.36.0, `~/.elan/bin/lean -j1 -M 4000`, started at 68 percent free memory, 2.7 s; log `ym4d-cmtex-slab-check/lean.log`. No `native_decide`, no `sorry`. Trusted base: the Lean kernel with its built-in natural-number arithmetic. Plain `decide` for the integer statements; `decide +kernel` (the same proof term, the instance evaluated by the kernel) for the rational statement and the walk counts.
+
+What the kernel checked, exactly:
+- `a_gt`, `a_lt`: 1/10 < 1536 (289/3200)^4 < 103/1000 (denominators cleared).
+- `hex_eq`, `hex_lt`: 512 . 264/12 = 11264 and 11264 (289/3200)^6 < 7/1000.
+- `tail_lt`: (512 . 6/25)(289/640)^8/(16 (1 - (289/640)^2)) < 17/1000.
+- `sum_eq`, `final_eq`, `final_lt`: 103 + 7 + 17 = 127; 127/1000 + (127/1000)^2/(2 . 873/1000) - 3/40 = 106921/1746000; 106921 . 16 < 1746000.
+- `haar_arith`: the same chain as one statement in `Rat`, with z = (17/20)^2/8.
+- `two_pow_le_fact`: 2^n <= (n+1)! for all n (induction).
+- `N2`, `N4`, `N6`: for the function `Nk` defined in the file (closed walks from the origin of (Z/8)^3, positions 64x + 8y + z, no reversal, the closing step included), Nk 2 = 0, Nk 4 = 24, Nk 6 = 264.
+
+`#print axioms`, verbatim:
+
+```
+'SlabCheck.a_gt' does not depend on any axioms
+'SlabCheck.a_lt' does not depend on any axioms
+'SlabCheck.hex_eq' does not depend on any axioms
+'SlabCheck.hex_lt' does not depend on any axioms
+'SlabCheck.tail_lt' does not depend on any axioms
+'SlabCheck.sum_eq' does not depend on any axioms
+'SlabCheck.final_eq' does not depend on any axioms
+'SlabCheck.final_lt' does not depend on any axioms
+'SlabCheck.haar_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabCheck.two_pow_le_fact' does not depend on any axioms
+'SlabCheck.N2' does not depend on any axioms
+'SlabCheck.N4' does not depend on any axioms
+'SlabCheck.N6' does not depend on any axioms
+```
+
+Failed and removed: a first run also asked the kernel for Nk 8 = 4590 and Nk 8 <= 6 . 5^6. The kernel stopped at the 4000 MB limit after 11 min 46 s (log kept as `lean-run1-with-N8-failure.log`). The proof does not use N_8. The value 4590 rests on the three integer paths of `walks.py`, not on the kernel.
+
+What stays a hand step (not in the kernel): the reduction (1.1); the character coefficients and the termwise Bessel comparison; the vertex Cauchy-Schwarz bound and m_v <= pi_v; the exponential formula; the reading of `Nk` as N_k/512 (translation invariance); N_k/512 <= 6 . 5^(k-2) for k >= 8 and the geometric majorization sum_{k >= 8, even} (5z)^k/(2k) <= (5z)^8/(16 (1 - 25 z^2)); e^S - 1 <= S + S^2/(2(1 - S)). Under GOAL.md's rule the Haar bound is therefore a written hand proof with kernel-checked arithmetic and kernel-checked counts N_4, N_6.

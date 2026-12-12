@@ -1,5 +1,5 @@
 lead: anthropic/claude-fable-5-2/max mac-mini-worker
-lease_until: 2026-12-12T17:38Z
+lease_until: 2026-12-12T19:43Z
 
 # cmtex-slice-r2: round 2 of the slice proof probe (FINISH row 2448)
 
@@ -18,3 +18,4 @@ Status of this file: in progress. Sections are appended as each step ends.
 ## 0. Log
 
 - 05:38Z start. Read GOAL.md, FINISH.md head (rules 0-14, queue row 2448), the prompt.
+- 2026-12-12T07:43Z restart: a new session of the same item, pinned at commit f8fb62703 (the first session, pinned at f0989ca7e, left only the header above and the 05:38Z log line; its lease line read 17:38Z and is replaced by now + 12 h). Re-read GOAL.md, FINISH.md head and rules, row 2448, the prompt.

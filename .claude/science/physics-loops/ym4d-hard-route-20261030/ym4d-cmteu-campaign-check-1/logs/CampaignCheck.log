@@ -1,0 +1,91 @@
+def GapChain.Campaign.AnchorOn : (ℝ → ℕ → ℝ) → (ℕ → ℝ) → ℕ → ℕ → ℝ → Prop :=
+fun Φ β L n S => ∀ᶠ (K : ℕ) in Filter.atTop, Φ (β K) (n * L ^ K) ≤ S
+def GapChain.Campaign.AFOn : (ℕ → ℝ) → ℝ → ℝ → Prop :=
+fun β ℓ c => Filter.Tendsto (fun k => β k / (↑k * ℓ)) Filter.atTop (nhds c)
+def GapChain.Campaign.CrossOn : (ℝ → ℕ → ℝ) → ℕ → ℕ → ℝ → ℝ → Prop :=
+fun Φ L n S s =>
+  ∃ Δ b₀,
+    0 ≤ Δ ∧ ∀ᶠ (K : ℕ) in Filter.atTop, ∀ (b b' : ℝ), b₀ ≤ b → b + Δ ≤ b' → Φ b' (n * L ^ K) ≤ S → Φ b (n * L ^ K) ≤ s
+def GapChain.Campaign.SeedOn : (ℝ → ℕ → ℝ) → (ℕ → ℝ) → ℕ → ℕ → Prop :=
+fun Φ β L r => {k | Φ (β k) (r * L ^ k) ≤ 1 / 100}.Infinite
+def GapChain.Campaign.Anchor : ℕ → ℕ → ℝ → ℕ → ℝ → Prop :=
+fun L M g₀ n S => GapChain.Campaign.AnchorOn GapChain.KernelSeed.Phi2 (fun k => GapChain.betaAt L M k g₀) L n S
+def GapChain.Campaign.AFLimit : ℕ → ℕ → ℝ → Prop :=
+fun L M g₀ => GapChain.Campaign.AFOn (fun k => GapChain.betaAt L M k g₀) (Real.log ↑L) (11 / (3 * Real.pi ^ 2))
+def GapChain.Campaign.Cross : ℕ → ℕ → ℝ → ℝ → Prop :=
+fun L n S s => GapChain.Campaign.CrossOn GapChain.KernelSeed.Phi2 L n S s
+def GapChain.KernelSeed.Phi2 : ℝ → ℕ → ℝ :=
+fun β D =>
+  16 * Real.log (GapChain.Wilson.partition β fun x => D) - Real.log (GapChain.Wilson.partition β fun x => 2 * D)
+def GapChain.KernelSeed.entranceSet : ℕ → ℕ → ℝ → ℕ → Set ℕ :=
+fun L M g₀ r => {k | GapChain.KernelSeed.Phi2 (GapChain.betaAt L M k g₀) (r * L ^ k) ≤ 1 / 100}
+def GapChain.KernelSeed.SeedSA : ℕ → ℕ → ℝ → ℕ → Prop :=
+fun L M g₀ r => (GapChain.KernelSeed.entranceSet L M g₀ r).Infinite
+@GapChain.Campaign.anchor_iff : ∀ {L M : ℕ} {g₀ : ℝ} {n : ℕ} {S : ℝ},
+  GapChain.Campaign.Anchor L M g₀ n S ↔
+    ∀ᶠ (K : ℕ) in Filter.atTop, GapChain.KernelSeed.Phi2 (GapChain.betaAt L M K g₀) (n * L ^ K) ≤ S
+@GapChain.Campaign.afLimit_iff : ∀ {L M : ℕ} {g₀ : ℝ},
+  GapChain.Campaign.AFLimit L M g₀ ↔
+    Filter.Tendsto (fun k => GapChain.betaAt L M k g₀ / (↑k * Real.log ↑L)) Filter.atTop (nhds (11 / (3 * Real.pi ^ 2)))
+@GapChain.Campaign.cross_iff : ∀ {L n : ℕ} {S s : ℝ},
+  GapChain.Campaign.Cross L n S s ↔
+    ∃ Δ b₀,
+      0 ≤ Δ ∧
+        ∀ᶠ (K : ℕ) in Filter.atTop,
+          ∀ (b b' : ℝ),
+            b₀ ≤ b →
+              b + Δ ≤ b' → GapChain.KernelSeed.Phi2 b' (n * L ^ K) ≤ S → GapChain.KernelSeed.Phi2 b (n * L ^ K) ≤ s
+@GapChain.Campaign.seedOn_of_nodes : ∀ {Φ : ℝ → ℕ → ℝ} {β : ℕ → ℝ} {L n : ℕ} {ℓ c S : ℝ},
+  0 < ℓ →
+    0 < c →
+      GapChain.Campaign.AFOn β ℓ c →
+        GapChain.Campaign.AnchorOn Φ β L n S →
+          GapChain.Campaign.CrossOn Φ L n S (1 / 100) → ∃ J, GapChain.Campaign.SeedOn Φ β L (n * L ^ J)
+@GapChain.Campaign.seed_of_nodes : ∀ {L M n : ℕ} {g₀ S S₁ : ℝ},
+  1 < L →
+    GapChain.Campaign.AFLimit L M g₀ →
+      GapChain.Campaign.Anchor L M g₀ n S →
+        GapChain.Campaign.Cross L n S S₁ →
+          GapChain.Campaign.Cross L n S₁ (1 / 100) → ∃ J, GapChain.KernelSeed.SeedSA L M g₀ (n * L ^ J)
+@GapChain.Campaign.not_AFOn_of_bounded : ∀ {β : ℕ → ℝ} {ℓ c B : ℝ},
+  0 < ℓ → 0 < c → (∀ (k : ℕ), β k ≤ B) → ¬GapChain.Campaign.AFOn β ℓ c
+@GapChain.Campaign.not_growth_of_bounded : ∀ {β : ℕ → ℝ} {L : ℕ} {B : ℝ},
+  1 < L → (∀ (k : ℕ), β k ≤ B) → ¬GapChain.Campaign.AFOn β (Real.log ↑L) (11 / (3 * Real.pi ^ 2))
+@GapChain.Campaign.not_crossOn_of_floor : ∀ {Φ : ℝ → ℕ → ℝ} {β : ℕ → ℝ} {L n : ℕ} {ℓ c S : ℝ},
+  0 < ℓ →
+    0 < c →
+      GapChain.Campaign.AFOn β ℓ c →
+        GapChain.Campaign.AnchorOn Φ β L n S →
+          (∀ (b : ℝ) (D : ℕ), 1 / 100 < Φ b D) → ¬GapChain.Campaign.CrossOn Φ L n S (1 / 100)
+@GapChain.Campaign.not_crossOn_add_const : ∀ {Φ : ℝ → ℕ → ℝ} {β : ℕ → ℝ} {L n : ℕ} {ℓ c S w : ℝ},
+  0 < ℓ →
+    0 < c →
+      GapChain.Campaign.AFOn β ℓ c →
+        (∀ (b : ℝ) (D : ℕ), 0 ≤ Φ b D) →
+          1 / 100 < w →
+            GapChain.Campaign.AnchorOn (fun b D => Φ b D + w) β L n S →
+              ¬GapChain.Campaign.CrossOn (fun b D => Φ b D + w) L n S (1 / 100)
+@GapChain.Campaign.crossOn_of_sideFree_mono : ∀ {φ : ℝ → ℝ} {L n : ℕ} {S : ℝ},
+  Monotone φ → GapChain.Campaign.CrossOn (fun b x => φ b) L n S S
+GapChain.Offset.su2_gap_of_campaign_nodes : YangMills.FixedObservableLimit fun L M g₀ =>
+  GapChain.Campaign.AFLimit L M g₀ ∧
+    ∀ (n : ℕ) (S S₁ : ℝ),
+      1 ≤ n →
+        GapChain.Campaign.Anchor L M g₀ n S →
+          GapChain.Campaign.Cross L n S S₁ →
+            GapChain.Campaign.Cross L n S₁ (1 / 100) →
+              ∃ J,
+                GapChain.KernelSeed.SeedSA L M g₀ (n * L ^ J) ∧
+                  ∃ K v ν S' X₂ X₄,
+                    (∀ (j : ℕ), ↑(K j) ∈ GapChain.KernelSeed.entranceSet L M g₀ (n * L ^ J)) ∧
+                      GapChain.FixedObservableWitnesses L M g₀ K v ν S' X₂ X₄ ∧
+                        GapChain.HasMassGap (YangMills.Construction.LimitTheorem.centredOf S')
+                            (GapChain.gapRate (2 ^ 15 * (n * L ^ J))) ∧
+                          GapChain.HasUniqueVacuum (YangMills.Construction.LimitTheorem.centredOf S')
+'GapChain.Campaign.anchor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.Campaign.afLimit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.Campaign.cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.Campaign.seed_of_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.Offset.su2_gap_of_campaign_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.KernelSeed.su2_fixed_observable_gap_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.PurIo.su2_fixed_observable_cutoffs_at_fixed_offset' depends on axioms: [propext, Classical.choice, Quot.sound]

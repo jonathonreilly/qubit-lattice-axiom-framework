@@ -1,0 +1,8 @@
+System-wide memory free percentage: 68%
+'expUp_le_E1' does not depend on any axioms
+'theta_bound' does not depend on any axioms
+'tail_ratio' does not depend on any axioms
+real 1.55
+user 0.15
+sys 0.19
+EXIT=0

@@ -1,0 +1,4 @@
+cos G''_neutral = np.float64(-2.225430125430116) G''_charged = np.float64(-2.9748313567267557)
+sin G''_neutral = np.float64(-2.1648240648240678) G''_charged = np.float64(4.439926602890808)
+decrement form per coarse site, a* lift, p = pi, no current:
+neutral np.float64(2.195127095127092) charged np.float64(-0.7325476230820263)

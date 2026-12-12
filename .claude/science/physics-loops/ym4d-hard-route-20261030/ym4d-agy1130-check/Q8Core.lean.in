@@ -1,0 +1,144 @@
+-- A link consists of four coordinates shifted by +4, followed by the direction.
+def enc (t r a b mu : Nat) := 4*(((t*16+r)*16+a)*16+b)+mu
+def coord (e k : Nat) := (e/4)/16^(3-k)%16
+def base (e : Nat) := e/4*4
+def unit (k : Nat) := 4*16^(3-k)
+def dir (e : Nat) := e%4
+def face (e nu start : Nat) :=
+  let mu := dir e
+  [start+mu,start+unit mu+nu,start+unit nu+mu,start+nu]
+def faces (e : Nat) := ((List.range 4).filter (· != dir e)).flatMap fun nu =>
+  [face e nu (base e), face e nu (base e-unit nu)]
+def nearby (e f : Nat) := e != f && (faces e).any (·.contains f)
+def spokes (r : Nat) := ((List.range 8).flatMap fun t =>
+  [enc (4+t) r 4 4 2,enc (4+t) r 4 4 3,enc (4+t) r 3 4 2,enc (4+t) r 4 3 3]) ++
+  [enc 3 r 4 4 0,enc 11 r 4 4 0]
+def rungs (r : Nat) := (List.range 8).map fun t => enc (4+t) r 4 4 1
+def active (root : Bool) (r pin : Nat) :=
+  if root then ((spokes (4+r) ++ (if r == 0 then rungs 3 else []) ++
+    (if r == 7 then rungs 11 else [])).filter (· != pin))
+  else spokes 4 ++ (rungs 3).filter (· != pin) ++ (if r == 1 then rungs 4 else [])
+def kids (root : Bool) (r : Nat) := if root then [r,7-r] else [r-1]
+def incomingPin (a : Nat) := if a < 32 then a/4 else if a == 32 then 0 else 7
+def intQ (v : Nat) := 4 ≤ coord v 0 && coord v 0 ≤ 11 && 4 ≤ coord v 1 && coord v 1 ≤ 11 &&
+  coord v 2 == 4 && coord v 3 == 4
+def inBlock (e : Nat) := intQ e || intQ (e+unit (dir e))
+def isEvent (e : Nat) := !inBlock e && (faces e).any (fun p => p.any inBlock)
+def rowShift (e amount : Nat) := e+amount * unit 1
+def lowerImage (e r : Nat) :=
+  let y := 8+r-(if dir e == 1 then 2 else 1)-coord e 1
+  enc (coord e 0) y (coord e 2) (coord e 3) (dir e)
+def swap (e : Nat) := enc (coord e 1) (coord e 0) (coord e 2) (coord e 3)
+  (if dir e == 0 then 1 else if dir e == 1 then 0 else dir e)
+def rail (e : Nat) := dir e == 0 && intQ e && coord e 0 < 11
+def forbidden (root : Bool) (r e : Nat) :=
+  let y := coord e 1
+  let slab := 3 ≤ coord e 0 && coord e 0 ≤ 12 && 3 ≤ coord e 2 && coord e 2 ≤ 4 &&
+    3 ≤ coord e 3 && coord e 3 ≤ 4
+  if root then (slab && 4 ≤ y && y ≤ 11 && y != r+4) ||
+    (dir e == 1 && coord e 2 == 4 && coord e 3 == 4 && 4 ≤ coord e 0 &&
+     coord e 0 ≤ 11 && 4 ≤ y && y ≤ 10)
+  else (spokes 3).contains e || (slab && 5 ≤ y && y < 4+r)
+
+def pick (xs : List Nat) (i : Nat) := xs[i]?.getD 0
+def digit (z i bits : Nat) := (z >>> (bits*i)) % (2^bits)
+def priceScale := 10^18
+def zScale := 10^9
+
+structure Geometry where
+  root : Bool
+  row : Nat
+  pin : Nat
+  links : List Nat
+  partners : List Nat
+  shields : List Nat
+  spokesAt : List Nat  -- local spoke index, or 34 for a rung
+
+def shapeOK (id : Nat) (g : Geometry) : Bool :=
+  let center := if g.root then g.row+4 else 4
+  g.links == active g.root g.row g.pin && g.partners.length == g.links.length &&
+  g.spokesAt == g.links.map (fun e => (spokes center).idxOf e) &&
+  (if g.root then 56 ≤ id && g.row < 8 &&
+     ((spokes center) ++ (if g.row == 0 then rungs 3 else []) ++
+       (if g.row == 7 then rungs 11 else [])).contains g.pin else
+     0 < g.row && g.row ≤ 7 && id == (g.row-1)*8 + (coord g.pin 0-4) && (rungs 3).contains g.pin) &&
+  (List.range g.links.length).all (fun i =>
+    let j := pick g.partners i
+    let u := pick g.links i
+    let v := pick g.links j
+    if j == g.links.length then true else
+    i != j && j < g.links.length && pick g.partners j == i &&
+    match (faces u).filter (·.contains v) with
+    | [p] =>
+      let comp := p.filter (fun e => e != u && e != v)
+      comp.length == 2 && comp.all (fun e => !(g.links.contains e) &&
+        !forbidden g.root g.row e && g.shields.contains e)
+    | _ => false)
+
+def prior (g : Geometry) (a k : Nat) :=
+  if a ≥ 34 then 0 else (kids g.root g.row).foldl (fun s w => s + childCost w a k) 0
+def direct (g : Geometry) (i : Nat) :=
+  ((List.range g.links.length).filter fun j => j != pick g.partners i &&
+    nearby (pick g.links i) (pick g.links j))
+def more (g : Geometry) (i j : Nat) :=
+  let b := pick g.spokesAt j
+  if b < 34 then prior g (pick g.spokesAt i) (1+b) else 0
+def term (g : Geometry) (i : Nat) :=
+  (if dir (pick g.links i) < 2 then (priceScale/25)*43 else priceScale) + prior g (pick g.spokesAt i) 0
+def retMask (g : Geometry) (i : Nat) :=
+  ((spokes 3).zipIdx).foldl (fun a (s,j) => a + (if nearby s (pick g.links i) then 2^j else 0)) 0
+
+structure LocalRow where
+  neigh : List Nat
+  extra : List (Nat × Nat)
+  terminal : Nat
+  returns : Nat
+def rowAgrees (g : Geometry) (i : Nat) (a : LocalRow) :=
+  a.neigh == direct g i && a.terminal == term g i && (g.root || a.returns == retMask g i) &&
+  a.extra == (((List.range g.links.length).map fun j => (j,more g i j)).filter (fun p => p.2 != 0))
+
+def packedPrice (w i : Nat) := digit w i 60
+def witnessOK (g : Geometry) (row : Nat → LocalRow) (k z w : Nat) : Bool :=
+  (List.range g.links.length).all fun i =>
+    let zi := digit z i 33
+    let partner := pick g.partners i
+    let actual := packedPrice w i
+    let ok := if partner == g.links.length then 120950000*zi ≤ actual else
+      let zj := digit z partner 33
+      hull04838.all (fun (a,b) => a*zi+b*zj ≤ actual)
+    let l := row i
+    let cost := if k == 0 then l.terminal else (if l.returns.testBit (k-1) then priceScale else 0)
+    let localSum := l.neigh.foldl (fun a j => a + packedPrice w j) 0
+    let childSum := l.extra.foldl (fun a (j,n) => a + n*packedPrice w j) 0
+    ok && (cost+localSum)*priceScale+childSum ≤ zi*(10^27)
+
+def pays (g : Geometry) (w a : Nat) := (g.links.zipIdx).foldl
+  (fun n (u,i) => n + if nearby a u then packedPrice w i else 0) 0
+
+def childPays (g : Geometry) (ws : Nat → Nat) (a : Nat) :=
+  let p := pick (spokes 3) a
+  if (coord g.pin 0-4) != incomingPin a then true else nearby p g.pin &&
+    (List.range 35).all (fun k => pays g (ws k) p == childCost g.row a k)
+
+def eventIndex (e : Nat) :=
+  ((((coord e 0-3)*10 + (coord e 1-3))*3 + (coord e 2-3))*3+(coord e 3-3))*4+dir e
+def eventAt (k : Nat) := enc (3+k/360) (3+k/36%10) (3+k/12%3) (3+k/4%3) (k%4)
+def checkEvent (g : Geometry) (w id e : Nat) :=
+  let code := atlas (eventIndex e)
+  let em := if (code/512)%2 == 1 then swap e else e
+  let fs := (faces em).filter (fun p => p.any inBlock)
+  eventAt (eventIndex e) == e && code%512 == id+1 && g.root && isEvent em &&
+  !g.shields.contains em &&
+  !(shield (7-g.row)).any (fun l => rowShift l (g.row+1) == em) &&
+  !(shield g.row).any (fun l => lowerImage l g.row == em) &&
+  match fs with
+  | [p] =>
+    let b := p.filter inBlock
+    let vs := b.flatMap (fun l => [base l, base l + unit (dir l)])
+    let internal := b.filter (fun l => intQ l && intQ (l+unit (dir l)))
+    (internal.isEmpty || internal.all (fun l => dir l == 0)) &&
+    (vs.filter intQ).all (fun v => coord v 1 == 4+g.row) &&
+    b.contains g.pin && !rail g.pin && (b.filter (!rail ·)).length == 2 &&
+    b.all (fun l => rail l || g.links.contains l || l == g.pin) &&
+    pays g w em == code/1024
+  | _ => false

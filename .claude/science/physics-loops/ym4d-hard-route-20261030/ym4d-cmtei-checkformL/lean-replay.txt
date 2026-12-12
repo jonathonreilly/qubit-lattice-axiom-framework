@@ -1,0 +1,41 @@
+Free memory before R2244.lean: 67%
+27947204d76f7d0a14b1b4a9e7e2b2c9bdbd3a317e1eaa71c4c326b8bc3426e8  R2244.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'T1' does not depend on any axioms
+'T2' does not depend on any axioms
+'T3a' does not depend on any axioms
+'T3b' does not depend on any axioms
+'T4a' does not depend on any axioms
+'T4b' does not depend on any axioms
+'T5' does not depend on any axioms
+'T6a' does not depend on any axioms
+'T6b' does not depend on any axioms
+Exit 0
+Free memory before R2256Nest.lean: 67%
+bdb65b2be4a7b3c190a6338113c5882282dc1dfd0ba77e89aaf5531dc267c22e  R2256Nest.lean
+'edge_in_six' does not depend on any axioms
+'edge_in_one_of_square' does not depend on any axioms
+'fine_chord' does not depend on any axioms
+'coarse_chord' does not depend on any axioms
+'reflect_swaps' does not depend on any axioms
+'kappa_sq_4d' does not depend on any axioms
+'kappa_sq_5d' does not depend on any axioms
+'test_bound' does not depend on any axioms
+Exit 0
+Free memory before R2266.lean: 67%
+9971b072bdc183ab1c4590ed482aeedb50d1c9fda8ae7551fb39c886dcbefd90  R2266.lean
+'stacked_tree_paths' does not depend on any axioms
+'stacked_integral_and_fourier' does not depend on any axioms
+'original_polymer_constants' does not depend on any axioms
+'four_cell_constant' does not depend on any axioms
+'thirty_two_cell_constant' does not depend on any axioms
+'sign_and_cell_bounds' does not depend on any axioms
+'stacked_wilson_thresholds' does not depend on any axioms
+'radial_witness' does not depend on any axioms
+'tightened_polymer_constant' does not depend on any axioms
+'interpolation_rounding' does not depend on any axioms
+'nested_comparisons' does not depend on any axioms
+'printed_and_repaired_thresholds' does not depend on any axioms
+'other_groups_and_twin' does not depend on any axioms
+'reassigned_nested_margin' does not depend on any axioms
+Exit 0

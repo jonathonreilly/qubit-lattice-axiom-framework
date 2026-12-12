@@ -1,0 +1,35 @@
+'R2425.axialControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.transversePoisson' does not depend on any axioms
+'R2425.haarMoment' does not depend on any axioms
+'R2425.finiteComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.neutralBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.stripConstants' does not depend on any axioms
+'R2425.externalBounds' does not depend on any axioms
+'R2425.jets' does not depend on any axioms
+'R2425.momentBudget' does not depend on any axioms
+'R2425.residualBudget' does not depend on any axioms
+'R2425.matchedIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.chargedZero' does not depend on any axioms
+'R2425.affineTraces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.matchedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.completedBudget' does not depend on any axioms
+'R2425.originArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2425.patchBudget' does not depend on any axioms
+        1.04 real         0.70 user         0.13 sys
+           436912128  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               30077  page reclaims
+                 182  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   8  voluntary context switches
+                4727  involuntary context switches
+          7738074099  instructions retired
+          3162473617  cycles elapsed
+           101326576  peak memory footprint

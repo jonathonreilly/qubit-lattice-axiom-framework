@@ -1,0 +1,117 @@
+Check a claimed obstruction: where can upper bounds on the excited trace of 4D SU(2) Wilson theory come from?
+
+This is a targeted check of a claim that steers a research team. It is not a proof attempt on the mass gap.
+
+SETTING
+
+- Four-dimensional pure SU(2) lattice gauge theory. Haar probability on each link of the periodic torus,
+  weight prod_p exp(-beta(1 - Re tr U_p/2)). Z_beta(n^4) is the untwisted, unnormalized partition function.
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- The team needs, at one fixed physical size and uniformly in the lattice spacing a along the running
+  coupling beta ~ (11/(3 pi^2)) log(1/a), an UPPER bound on excited thermal traces of the transfer matrix
+  T: for example Tr[(T/lambda_0)^D] - 1 small on spatial boxes of side D = r/a, in all electric sectors,
+  with all multiplicities. Equivalently it needs a LOWER bound on log Z((2D)^4) - 16 log Z(D^4); the target
+  is Phi_2 <= 1/100.
+- At that physical size the coupling is of order one. Convergent strong-coupling expansions are proved
+  for bare beta <= 0.816009490 on even tori with periods >= 26. The weak-coupling renormalization group
+  is controlled only far above that (the team's threshold is existential, beyond inverse coupling 2^2800).
+- Record: LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N
+  of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Notes are in LANE/library/. Unless a row says
+  otherwise, no second model has checked a result in it.
+
+THE CLAIM TO CHECK
+
+A synthesis of the team's record argued the following. It was not proved.
+
+C1. Every proved upper bound on an excited trace in the record, at any coupling, comes from one of three
+    sources:
+    S1. a convergent expansion: Kotecky-Preiss strong-coupling cluster expansions; the weak-coupling
+        renormalization group of the two public constructions (the Sussman-Alpoge account and the
+        October release github.com/yang-mills-group/OpenAI-YM-20261028 at 3456e5e75cf8); one-step cluster
+        bounds. It holds only where its small parameter is small.
+    S2. variational gluing: Jensen's inequality, or interpolation between cut and joined geometries. It
+        pays the seam. Example: a term of order D^3 log^2 D on October's first blocking step (row 2320,
+        library/cmtem-october-vacuum.md, (13)).
+    S3. the extensive "ultraviolet anchor": 0 <= Phi_2(n L^K) <= S_0 n^4 at late cutoffs (row 2299,
+        library/cmtek-uvanchor.md; checked by row 2306, library/cmtek-checkuvanchor-astra62.md), and its
+        consequences, whose constants are of size exp(S_0 r^4).
+C2. Reflection positivity, chessboard estimates and Cauchy-Schwarz, applied to these integrals, give only
+    LOWER bounds on the excess, that is upper bounds on Z((2D)^4) against Z(D^4)^16 or on a long-period
+    trace against a short one. Identities that glue or rotate tori restate the excess. Source: row 2319,
+    library/cmtem-spatial-trace.md §4.3, marked ARGUED there.
+C3. In two dimensions the O(3) and O(4) models cross their order-one band by a further source: a
+    pinned-cell stiffness iteration whose hypothesis is a supremum over cells, pins and strengths
+    (OpenAI preprints in github.com/openai/math, folder preprints/; the team's reading is rows 1006-1010).
+    In 4D SU(2) that class fails (row 1011, library/gap-pinned-cell-gauge-max.md, Propositions B and B';
+    its checks are library/gap-pinned-cell-gauge-check-astra.md and library/gap-pinned-cell-gauge-check-opus.md).
+
+The synthesis concluded: any route through the order-one band must supply a new source of upper bounds,
+and further proof attempts that do not name one are not worth running. Because that conclusion steers the
+team, its truth and exact scope need a check by a model of a different provider.
+
+THE TASK
+
+1. Scope of C2. State the exact class of inequalities that C2 covers. Test it against inequalities that
+   do give upper bounds in lattice models. Include at least: chessboard bounds on probabilities of local
+   events (Frohlich-Israel-Lieb-Simon); infrared bounds and Gaussian domination; Ginibre- or GKS-type
+   inequalities for abelian or finite gauge groups; Tomboulis-Yaffe-type inequalities between Wilson
+   loops and twisted ('t Hooft) partition functions; convexity of log Tr T^t in t; spectral-gap bounds of
+   Bakry-Emery or Poincare type for Langevin or Glauber dynamics. For each, answer two questions:
+   (a) Does it give an upper bound on an excited trace, or a lower bound on Z((2D)^4)/Z(D^4)^16, for 4D
+       SU(2) Wilson theory at an order-one coupling, uniformly in the cutoff?
+   (b) Does free massless Maxwell theory, 4D compact U(1) at weak coupling, or 5D SU(2) at weak coupling
+       satisfy the bound it would give? A bound that a massless theory satisfies cannot give a gap.
+2. Completeness of C1 in the record. Search FINISH.md and the notes it cites for proved upper bounds on
+   excited traces, or lower bounds on partition-function ratios. A grep for "upper bound", "excited",
+   "Phi_2" and "trace" is a start; rows 2240-2324 are the most recent. Classify each bound you find as
+   S1, S2, S3 or other. List every "other" with its row and equation. Row 2322
+   (library/cmten-infrared-stress.md) and row 2324 (library/cmten-pinned-cuts.md) are the newest; their
+   proved bounds include a kinematic spectral bound, a conditional covariance bound and a slab-resampling
+   filter. Classify those too.
+3. Outside the record. For rigorous proofs of a mass gap or of exponential decay in models whose infrared
+   regime is not reached by a direct small-parameter expansion, identify the source of the upper bound,
+   the parameter range, and the property of the model it uses. Include at least:
+   - 3D U(1) Villain lattice gauge theory (Gopfert and Mack, 1982);
+   - 2D O(N), N >= 3 (the OpenAI preprints above; Ding, Huang and Yang, arXiv:2611.04908);
+   - the Schwinger model;
+   - lattice gauge theories with finite gauge groups at weak coupling (Chatterjee; Adhikari and
+     Chatterjee; Cao);
+   - stochastic-quantization and Bakry-Emery results for lattice Yang-Mills (Shen, Zhu and Zhu);
+   - any other you find, for example large-N or 1/N expansions.
+   For each, say:
+   - whether a 4D SU(2) analogue of the property it uses exists at an order-one coupling;
+   - whether Maxwell, 4D compact U(1) or 5D SU(2) share that property.
+   Read the primary texts. Cite file, page and equation.
+4. Verdict. For each of C1, C2 and C3 give one of:
+   - HOLDS;
+   - HOLDS WITH NARROWER SCOPE, with the narrowest true statement;
+   - FAILS, with the counterexample.
+   A counterexample to C1 or C2 is an inequality, proved or cited, that gives an upper bound on an excited
+   trace (or decay of correlations) of an asymptotically free or confining lattice model at an order-one
+   coupling, from a source outside S1, S2, S3 and the pinned-cell class.
+5. If you find such a source, state the first inequality its 4D SU(2) Wilson analogue would need, at a
+   named coupling. Before any proof attempt, fix rejection criteria and run these cheap falsifiers on it:
+   - free Maxwell;
+   - 4D compact U(1) at weak coupling;
+   - 5D SU(2) at weak coupling (a heuristic is enough);
+   - a translation-invariant two-state factor: transfer eigenvalues 1 and x near 1, which adds a fold
+     (1+x)^2/(1+x^2) -> 2 that no normalized local observable sees;
+   - a constant factor c per connected torus, which adds 15 log c to Phi_2.
+   Say which falsifiers it passes and which it fails.
+
+RULES FOR THIS CHECK
+
+- The common error in obstruction checks is scope inflation. Prefer the narrowest true statement.
+- A "source" means the mathematical reason the inequality holds, not its presentation. An expansion in
+  dual or collective variables counts as S1 when its convergence is the reason the bound holds; then say
+  in which parameter it converges and where that parameter is small.
+- Spend roughly equal effort on items 1, 2 and 3. Item 5 runs only if item 4 finds a counterexample.
+- Do not read committee reports or other runs of this brief.
+
+DELIVERABLE
+
+A note with:
+- a verdict table: claim, verdict, exact scope, evidence (row and equation, or paper, page and equation);
+- the classification tables for items 2 and 3;
+- any counterexample, with its falsifier criteria and results;
+- a RESULT line.

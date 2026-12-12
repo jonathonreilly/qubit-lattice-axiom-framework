@@ -1,0 +1,11 @@
+System-wide memory free percentage: 56%
+739dba1efd48e850eb011bc695ebbc4f3892aa1bc17dfb5272feb725af870d36
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Row2335.twistConst' does not depend on any axioms
+'Row2335.halfTrace' does not depend on any axioms
+'Row2335.quarticRoot' does not depend on any axioms
+'Row2335.seventeenPass' does not depend on any axioms
+'Row2335.seventeenFail' does not depend on any axioms
+'Row2335.ceilingEq' does not depend on any axioms
+'Row2335.ceilingLt' does not depend on any axioms
+exit=0

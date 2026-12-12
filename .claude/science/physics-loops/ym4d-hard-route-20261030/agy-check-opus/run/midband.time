@@ -1,0 +1,1 @@
+nice -n 10 python3 -I -B verify_midband_and_effball.py > midband.log 2>&1  68.59s user 0.77s system 92% cpu 1:14.90 total

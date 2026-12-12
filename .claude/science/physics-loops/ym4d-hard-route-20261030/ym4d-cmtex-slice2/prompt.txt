@@ -1,0 +1,40 @@
+Prove or disprove one finite SU(2) inequality. You need neither committee plan. This is a proof probe following a numerical GUIDE.
+
+G1' interface and mechanism
+
+The desired exit from a blocking calculation allows arbitrary positive symmetric couplings between the inner faces of each time slab. All communication between slabs must go through the specified shared spatial slice. We need a uniform second moment for each boundary weight on that slice with the spatial action present. The proposed mechanism uses two independent vertex fields on the SAME spatial links, cancelling every connected contribution touching just one field before bounding the rest. This is a three-dimensional interface problem at a fixed coarse period. It asks for no trace estimate at a fixed physical radius, no general bare endpoint increment and no truncation of the slab interior. A hidden channel carried between slabs outside the shared slice violates the factorization.
+
+Setting and only target
+
+Use the nearest-neighbor graph (Z/8)^3, one orientation of each link, one spatial term per geometric plaquette, probability Haar and x(g) = Re tr(g)/2 in the defining SU(2) representation. Let b = s = 17/20, k_s(g) = exp(s x(g))/integral exp(s x) dg, nu_b(dA) proportional to exp(b sum_p x(A_p)) dA. For an arbitrary fixed link array U on this graph set
+
+ Q_U(A) = integral product_{e=xy} k_s(A_e g_y U_e^(-1) g_x^(-1)) product_x dg_x.
+
+The target is
+
+ sup_U log [ nu_b(Q_U^2) / nu_b(Q_U)^2 ] <= 1/16.                 (T)
+
+Why this would be useful
+
+Write f_U = Q_U/nu_b(Q_U). For any symmetric probability pi on pairs of arrays, K(A,B) = integral f_U(A) f_V(B) d pi(U,V) on L^2(nu_b) has <1,K1> = 1. Under (T) its trace norm is at most exp(1/16). The sum of the absolute nonleading eigenvalues is at most 1/15. Hence 2 log Tr K^2 - log Tr K^4 <= 2/225. The choice of pi obtained from the diagonal law nu_b(dU) weighted by nu_b(Q_U)^2 includes two Wilson transfer steps at this coupling. More general pi admit arbitrary induced correlations inside a slab. A continuum application would still have to compare the two original log partition functions to these two rings with their common scalar normalization. No physical conclusion is requested.
+
+First falsifier and proof directions
+
+Before a long attack write your cheapest exact falsifier and threshold. For any real H of positive variance, [nu_b(f_U H)-nu_b(H)]^2 / Var_nu_b(H) > exp(1/16)-1 would disprove (T). For invariant H one can gauge away the single vertex field in the tilted mean. Check the leading fundamental square at b = 0, the two-copy normalization and a junction with labels 1,1,2. A useful exact check is the Haar graph with three paths of lengths 1,3,3 between neighbors, fundamental labels on the first two and highest weight 2 on the last. A count omitting the third path can miss a positive contribution. The lane's library/gap-cells-repair-astra62.md lines 42–60 is a prior calculation to challenge or verify. Record how the proposed bound treats these examples. The preceding GUIDE may be read at ~/ym4d-lead/committee/codex-X/return-slice-guide.md for directions to challenge. Derive the normalization yourself.
+
+Let Z_j be the unnormalized spatial integral with j independent copies of the vertex variables, j = 0,1,2. The desired expression is log Z_2 - 2 log Z_1 + log Z_0. Give the copies separate switches. In the logarithm keep terms meeting both copies. At b = 0, squaring before expansion gives edge coefficients (n+1)[I_(n+1)(s)/I_1(s)]^2 for highest weight n. With spatial faces turned on there are unmatched strands in the two copies. Try charging those to spatial faces while integrating the paired part with its SU(2) vertex contractions intact. A mixed derivative integrated over the switches is another way to retain the cancellation. A convergent estimate or controlled remainder at the named coupling must justify the extrapolation. Do not assume monotonicity in the external field, positivity of connected weights or absence of winding without proof. Other mechanisms are welcome.
+
+Keep the source of every constant explicit. Do not stop at a reformulation. If part of the sum can be bounded, give the strongest proved bound at the stated parameters and isolate the unpaid term quantitatively. A Haar-only result is a control. Give the first place where your method would need a further physical estimate.
+
+Stopping rule
+
+An exact violating U refutes (T) alone. A broken identity is a proof-step failure. A majorant exceeding budget or failing to converge concerns that method alone. Keep obstruction work below about one fifth of the session unless it yields a counterexample to (T). Stop after this attempt and state which case occurred, including unresolved. Do not declare the route closed or spend a second round varying the bare coupling.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on the Mac mini (ssh bridger; call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your own folder under "/Volumes/SANDISK SSD/lean-replay/"). Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when the Mini shows at least 40 percent free memory (memory_pressure).
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Never print host names.
+4. Record. The team's record is in ~/ym4d-lead/clone (the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030: FINISH.md, library/) and ~/Projects/Physics. Read what you need; check claims against primary files.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository other than through your output files, and do not commit, push or post anything unless your logistics footer says your runner does it.
+
+Logistics from the team lead (not part of the task): this is FINISH row 2448, round 2 of the Phase X Codex member's order-3 proof probe, under FINISH rule 13's different-model repair provision, which the member's index invokes ("Apply rule 13's two-round limit and different-model repair provision"). Anthropic, claude-fable-5-2 max, Mac mini worker. Round 1 (row 2446, OpenAI gpt-6.3-astra max) returned unresolved: LANE/library/cmtex-slice.md. Its RESULT line: proved uniform log excess below 0.0486 through seven-link supports and below 0.0503 with winding supports through twelve, a truncation error below 0.0001, and first unproved step the joint remaining log contribution (29) at most 0.0122. You may build on round 1: check each step you use at its source and say which you rechecked. Preconditions on file, as information: row 2438 (LANE/library/cmtex-slab-check.md) and the numerical GUIDE row 2439 (LANE/library/cmtex-slice-guide.md). You run on the Mac mini. LANE is the lane folder .claude/science/physics-loops/ym4d-hard-route-20261030 of your own pinned checkout; ~/Projects/Physics means your checkout's repository root; there are no committee folders on this machine. Write your output to LANE/library/cmtex-slice-r2.md, created with your first write and added to as you go, opening with one provenance line (model, effort as launched, commit, "not an audit"). Scripts, Lean files and data go in LANE/ym4d-cmtex-slice2/ only. Lean: kernel only, no native_decide, #print axioms after each theorem, and only at 40 percent free memory or more. No downloads. Do not commit, push or post anything; the relay copies your files. Time limit: 12 hours.

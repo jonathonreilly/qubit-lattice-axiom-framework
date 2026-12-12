@@ -1,0 +1,7 @@
+mv: /Volumes/SANDISK SSD/lean-replay/r2317/R2317.lean: set owner/group (was: 502/0): Operation not permitted
+System-wide memory free percentage: 67%
+'r2317_partialSumNumerators' does not depend on any axioms
+'r2317_denominatorsDivide' does not depend on any axioms
+'r2317_log2Lower' does not depend on any axioms
+'r2317_margin' does not depend on any axioms
+exit=0

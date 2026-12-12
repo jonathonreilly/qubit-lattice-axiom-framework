@@ -1,0 +1,66 @@
+Probe: check of row 2245 (from the full pressure entrance to the October continuum gap)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe checks one conditional theorem that, if it holds, reduces the target to one finite-volume
+inequality. Check it line by line. Where you can, re-derive a step by a different route instead of
+re-reading the author's route.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+THE OBJECT OF THE CHECK
+
+Row 2245, library/cmteh-thermalport-astra62.md (341 lines), written by a Codex model. Nobody else has
+read it. Its claim (L5, L341): conditional on the full pressure entrance at the actual target coupling
+on period-by-period good meshes, the full target transfer has a simple top and a physical gap
+>= log(10/7)/(2r); the total excited weight around the time circle is exponentially small; centered
+bounds hold on every padded separated Wilson word with the mesh limit first; and through the concrete
+October reconstruction the selected theory has spectrum {0} union [m, infinity).
+
+The entrance: for one integer r >= 1,
+  A_r = { k : 16 log Z_{beta_k}((r L^k)^4) - log Z_{beta_k}((2 r L^k)^4) <= 1/100 } is infinite,
+on the full untwisted periodic SU(2) Wilson torus at beta_k = betaAt(L, M, k, g0)
+(library/cmte-pressure-opus.md L111-130; LANE/lean/gapchain/GapChain/Stage0.lean L151). Row 2245
+states its own hypotheses at L7 (jointly good meshes, cofinal refined periods); check that they are
+what the entrance gives, or say exactly what more they ask.
+
+THE TASK
+
+Give a verdict on each item: HOLDS, HOLDS WITH CORRECTION (state it), FAILS (give the reason and, if
+possible, a counterexample), or NOT CHECKED (say why).
+
+1. §1 (from a cubic defect to every target slice): the period comparison, target purity, all-sector
+   ratio and full thermal fraction. Re-derive the constants. Compare with row 2214's sufficient form
+   (cmte-pressure-opus.md L127-130) and with row 2206's contraction (library/cmte-contraction-opus.md).
+2. §2 (scalar-stress word on the actual stencil) and §3 (centered trace estimate with all characters):
+   the four-copy control. The RESULT line says a two-copy bound is not enough; check why.
+3. §4 (mesh limit at a fixed period): the order of limits (mesh first) and the convergence claims.
+4. §5 (from a mixture bound to selected point correlations): that every phase has the same separated
+   readings and that the variance vanishes.
+5. §6 (dense domain and the October time generator): that the gap reaches the entire selected Hilbert
+   space and is a gap of the generator the October construction defines.
+6. §7 (premise table, L252-268): every CITED premise. Open each cited release file at the pinned
+   revision the note gives and confirm the declaration says what the note uses. List any premise that
+   is not the entrance and is not supplied by a cited declaration.
+7. The collision and growth boundaries (L264-268): say whether they limit the theorem's scope for the
+   Jaffe-Witten target (distributions with coincident points, growth in the OS sense, O(4)).
+
+Rules. One check of this proof; do not review other reviews. A finite example or floating-point
+computation is a guide, never a verdict. If an item depends on an earlier item that FAILS, say so and
+check it conditionally.
+
+DELIVERABLE
+
+A note with one table row per item (lines checked, verdict, label, correction), a list of any premise
+beyond the entrance, and a RESULT line that says whether the conditional theorem holds as stated, holds
+with named corrections, or fails, and at which first step.
+
+HOW THE RESULT WILL BE USED
+
+If the theorem holds, the team treats the entrance as the only remaining physical input and stops
+field-side work until the entrance is proved. If it fails, every attack brief that cites it is revised
+before it runs again.

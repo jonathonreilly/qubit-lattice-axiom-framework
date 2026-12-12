@@ -1,0 +1,3 @@
+max v 36.00000000000021 count of v > 35.99: 2 of 2592 -> normalized 2 / 2592
+largest v below 35.99: 30.203723939996404  h = 841/25 = 33.64
+closed walk counts (A^2j)_vv, j=1..5, distinct over 32 classes: [[6], [70], [1166], [23814], [550926]]

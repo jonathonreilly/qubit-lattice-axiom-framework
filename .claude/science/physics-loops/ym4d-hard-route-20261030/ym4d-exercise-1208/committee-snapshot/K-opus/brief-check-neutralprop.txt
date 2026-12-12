@@ -1,0 +1,110 @@
+Check: does a zero-flux seed on one physical cube give the neutral premises on every large torus?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This brief asks for a check of one result, not for a new proof of the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file.
+
+THE RESULT UNDER CHECK
+
+Row 2281, library/cmtej-neutralprop.md (Claude Opus 5.5; no other model has checked it). Lean file
+and scripts: LANE/ym4d-cmtej-neutralprop/. Read the whole note.
+
+- The seed N(r). Wilson SU(2), Haar probability, weight prod_p exp(-beta(1 - Re tr U_p/2)). On the
+  periodic spatial cube of side n = r/a (4 | n, n >= 2^70), let u = floor(n/512) and
+  s(u; n^3) = Tr(P_0 T^u)/lambda_0^u - 1, with T the untwisted transfer, P_0 the projection on the
+  states even under the three centre flips, and lambda_0 the top eigenvalue. N(r) says
+  s(u; n^3) <= 1/2 for the jointly good (N,P) of the October family, at the coupling beta_{N,P}.
+- Claim (i), §5: the full criterion Phi_2(D) <= 1/100 at side r_0 gives N(2^15 r_0).
+- Claim (ii), §7 Theorem 7.1: N(r) gives N1-N3 of row 2279 on every target torus of side P >= r at
+  the same coupling, uniformly in the mesh, with neutral gap m >= 2 log 52 / r and
+  s_0 <= (1/71) 52^{-P/(2r)}.
+- A second derivation of the propagation step, §6: the Pfaffian ensemble
+  W_kappa = (1/8) sum_n (-1)^{Pf(n)} Z^n is a unit positive trace in every frame, so the contraction of
+  row 2206 applies to it; the neutral ensemble has coefficients 1/4 in crossed frames.
+- The catch, §8: by row 1161 S12, N(r) forces the periodic seed or the all-magnetic seed on the same
+  cube; for Wilson the magnetic branch is excluded iff the elementary twist cost is sublinear (row
+  1161 (13), open).
+- Tests, §10: T4 says deconfined 4D Z_2 gauge theory passes N and fails the full criterion; T3 says
+  row 1948 §4 (13) is the negation of N.
+
+What it composes, and their status:
+- Row 731 (library/gap-flux-exercise.md §§8.1-8.7: (TM-tw), Lemma W, Proposition CL, Theorem S-w);
+  checked by row 732 (library/gap-flux-exercise-check.md, Codex): HOLDS.
+- Row 1161 (library/gap-solve9-astra62.md: S12, (13), (26)); checked by row 1162
+  (library/gap-solve9-check-opus.md, Claude Opus): HOLDS.
+- Row 2206 (library/cmte-contraction-opus.md): checked.
+- Row 2214 P1 (library/cmte-pressure-opus.md): no other model has checked it.
+- Row 2245 §1 (library/cmteh-thermalport-astra62.md): checked by rows 2260 and 2274.
+- Row 2279 (library/cmtei-oneneutralphase-opus.md): checked by rows 2280 and 2289 (both Codex):
+  HOLDS WITH CORRECTION. Its premises N1-N3 are stated at lines 378-396 of that note.
+
+Do not re-check rows 731, 1161, 2206 or 2279 as a whole. Read their statements and use them as
+cited inputs. Re-derive a cited step only where row 2281's use of it is in doubt.
+
+WHY THE CHECK MATTERS
+
+If the result holds, the team may adopt N(r) as its target statement. A separate charged-flux line
+would close, and a spatial-doubling route (row 2291, library/cmtej-neutral-volume.md) would not be
+needed. If Theorem 7.1 fails, the full seed stays the target. A result that steers the team gets a
+check by a model of another provider first.
+
+LOAD-BEARING STEPS, in order of weight
+
+C1. Theorem 7.1. Check each of these:
+    - The application of S12 at n = r/a: its hypotheses (4 | n, n >= 2^70, s(u) <= 1/2 for one integer
+      3 <= u <= n/512) and its output on the cube n^3 at time n/2.
+    - The match of that output with the input of Theorem S-w, S_kappa(N_s; (2N_s)^3) < 1/5041 with
+      N_s = n/2: the same box, the same time, the same normalization.
+    - The application of S-w at the same coupling to every lattice side X >= n, including sides that
+      are not n times a power of two (D = 2^{k+1} N_s <= X < 2D).
+    - The passage from the Pfaffian transfer to the neutral untwisted block: it is a direct summand
+      and contains the top.
+    - The conversion to physical units, m = 2 log(1/q)/r.
+    - The bound on s_0, and its uniformity in the mesh.
+    - That N1-N3 here are the premises of rows 2279/2280: the same neutral transfer at the actual
+      coupling beta_{N,P} of each target cube, the jointly good (N,P), and the mesh-first order.
+C2. §6.1: Z^n <= Z^0 for all 64 twists, and the top of the Pfaffian transfer is lambda_0.
+C3. §6.2: W_kappa satisfies input (I1) of row 2206 in every frame (the Lean theorem kappa_unit), so
+    row 2206's contraction, Lemma E of row 2262 and row 2245 §1 apply to it.
+C4. Proposition 5.1 (claim (i)). It uses row 2214 P1 and the Lean theorem thermal_le_phiQ
+    (LANE/ym4d-term/GapChain/CubicDefect.lean). Say whether 2214 P1 holds as used.
+C5. §8. Check the stated consequence: for Wilson, N(r) together with (13) gives the periodic seed at
+    side r. Check also the plain-language claim that the charged sectors leave the statement of the
+    target but not its difficulty.
+C6. T4 and T3. Is N strictly weaker than the full criterion in the class? Which parts of the Z_2
+    argument are proved and which are argued?
+C7. Scope against two earlier statements. Row 2279 (§10) says a neutral defect on a single cube does
+    not give N1-N3. A committee report gave a two-state example: two neutral children, each with
+    transfer of diagonal (1+q)/2 and off-diagonal (1-q)/2, sewn with the simultaneous centre flip,
+    give a neutral parent whose odd-odd tensor has excited weight q^{2t} > 0. So the neutral trace
+    alone cannot be propagated by positivity. Say exactly why row 2281 does not conflict with either
+    statement (aspect 512 against aspect one; the Pfaffian ensemble against the neutral trace), or
+    show the conflict.
+
+METHOD
+
+- Re-derive each step in your own words. Read S12 and S-w in their primary notes only as needed.
+- Before any computation, write down what result of each finite check would falsify the step.
+- Exact finite constants go to the Lean kernel (Lean 4.36.0). In that kernel, decide does not reduce
+  comparisons of rational numbers: state them over Nat or Int with the denominators cleared. Say
+  exactly which statement the kernel checked.
+- Spend at most about 20 percent of the run on obstructions beyond these steps.
+
+DELIVERABLE
+
+A note with one verdict per step C1-C7: HOLDS, HOLDS WITH CORRECTION (give the correction), or FAILS
+(give the first failing step and a counterexample or model where one exists). Then the scope of what
+is proved: for which families, couplings and quantifiers. A finite or model counterexample to C1 is
+a K1 for the propagation; say so if you find one. End with a RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+The team lead relays the verdict to the owner, who decides whether N(r) becomes the team's target
+statement. A failure at C1 keeps the full seed as the target. A model of another provider checks any
+counterexample before it is used.

@@ -1,0 +1,8 @@
+Memory free immediately before replay: 67%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'WallMarks.fundamental_marks' does not depend on any axioms
+'WallMarks.disconnected_returns_cancel' does not depend on any axioms
+'WallMarks.odd_torus_first_paths' does not depend on any axioms
+'WallMarks.relative_error_step' does not depend on any axioms
+'WallMarks.tube_neighbors_and_price' does not depend on any axioms
+Lean exit 0

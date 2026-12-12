@@ -1,0 +1,10 @@
+'R2278.alpha_elem_bound' does not depend on any axioms
+'R2278.ratio29' depends on axioms: [propext, Quot.sound]
+'R2278.ratio3' depends on axioms: [propext, Quot.sound]
+'R2278.small29' does not depend on any axioms
+'R2278.small3' does not depend on any axioms
+'R2278.all29' depends on axioms: [propext, Quot.sound]
+'R2278.all3' depends on axioms: [propext, Quot.sound]
+'R2278.final_elem' does not depend on any axioms
+'R2278.final_ghs' does not depend on any axioms
+exit=0

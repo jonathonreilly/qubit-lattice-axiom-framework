@@ -1,0 +1,88 @@
+Check: a wall-stiffness decrement for SU(2) Wilson theory (row 2312)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+WHAT YOU CHECK AND WHY
+
+Row 2312 (LANE/library/cmtel-wallrunning.md; GUIDE files in LANE/ym4d-cmtel-wallrunning/, guide.py
+and guide.out; written by an OpenAI model; no Lean file; not checked by any other model) attacks a
+weak-coupling step of a proof that would carry control of the calibrated Wilson measure from the
+lattice scale toward a physical scale. It proves a decrement of a one-wall stiffness over a polynomial
+range of widths, an exact identity for the coupling derivative of that stiffness, and a reduction of
+the open superpolynomial step to one pointwise bound (9). Later work would build on these. You are a
+model of a different provider. Check the load-bearing steps below against the note, its cited sources
+and your own derivation. For each step say HOLDS, HOLDS WITH CORRECTION (give the correction) or
+FAILS (give the first failing line and a counterexample or the missing argument). State the exact
+scope of each claim, positive or negative.
+
+Setting (row 2312; see also row 2298 §4, LANE/library/cmtek-crossover-openai.md, and its checks rows
+2310 and 2311). Haar probability on SU(2) links, weight prod_p exp(-b(1 - Re tr U_p/2)) at one bare b.
+g_1 = 11/(3 pi^2), kappa = 1/(4 log 2). The slab: a PERIODIC spatial 3-torus of side s, height s; the
+bottom spatial field is the identity; at the top each direction-1 link is exp(i alpha sigma_3/s), the
+other top links the identity; temporal and interior spatial links are integrated.
+H_b(s) = -d^2/d alpha^2 log Z^wall_b(s; alpha) at alpha = 0. F(s) is the Gaussian (one-loop) part.
+The target of the attack was (14): H_beta(p) - H_beta(q) >= ((g_1 + kappa)/2) log(q/p),
+p = floor(beta^{1/30}), q = ceil(e^{sqrt beta}). Row 2312 does not claim (14).
+
+STEPS
+
+C1. Classical normalization: H^tree_b(s) = b s^{d-4} on the periodic torus (so b in four
+    dimensions), including the minimality argument by Cauchy-Schwarz over the s^d electric plaquettes.
+
+C2. The Gaussian coefficient (1): |F(s) + g_1 log s| <= C_W. Row 2312 CITES it from row 2212
+    (LANE/library/cmte-slabkernel-astra62.md, (7) and its mode calculation), which no second model has
+    checked; row 2310 flagged this dependence. Check the sign and the coefficient g_1 of the logarithm
+    (the adjoint charges +-2, the angular factor 1 - 1/12, the radial measure 1/(2 pi^2)) and that
+    the remainder is bounded uniformly in s. The GUIDE table in row 2312 (slopes 0.686, 0.451, 0.400,
+    0.383 toward 0.3715) is a guide, not a proof. If you cannot settle (1) in full, say exactly which
+    part you checked.
+
+C3. The comparison (2): if s^15 L_b^3/b -> 0 (L_b = log(2+b)), then H_b(s) = b + F(s) + o(1).
+    Check in order: the moment bounds of part 1 (||u||_inf <= C sqrt(s) E, the spatial point-difference
+    bound, slot norms C_m sqrt(s/b)); the ellipsoid B = {E <= R}, R = D sqrt(M L_b/b), M = s^4, its
+    inclusion in a chart and the converse inclusion; the tail bounds; (4) sup_B |d| = o(1); (5); the
+    even-density step (6) ||(w_e - 1) 1_B||_{G,2} <= C s^11/b and its use for even observables; the
+    insertion of Q_K - Q_J^2 with the identity s^{-2} E_G(Q_K - Q_J^2) = F(s); the independent bound
+    E_G Q_J^2 <= C s^5; the source replacement; the final error C(s^14/b + s^6/sqrt b + s^9/b) + o(1).
+    Check that every exponent is consistent with the hypothesis s^15 L_b^3/b -> 0.
+
+C4. The decrement (3): H_beta(p) - H_beta(r) = g_1 log(r/p) + O(1), r = floor((beta/L_beta^4)^{1/15}).
+    Both endpoints must satisfy (2) at the same beta. It rests on C2 and C3.
+
+C5. The exact identity (8): the vector field X = (1/2) sum sin(rho_l) d/d rho_l, div X = (3/2) sum
+    cos(rho_l) under product Haar measure, W_b = b(S - XS) + div X - (div X)(flat), the integration by
+    parts b Cov_b(f, S) = <Xf>_b + Cov_b(f, W_b), and the resulting formula for I_s(b) = dH_b(s)/db - 1.
+    Also the fixed-side decay |I_s(b)| <= C_s/b^2. The two-step chain test (H'_b - 1/2 = -3/(64 b^2) +
+    O(b^-3)) is a useful independent check of the sign conventions.
+
+C6. Identity (10) and sufficiency of (9): with B = q^16, H_beta(p) - H_beta(q) = F(p) - F(q) +
+    R_beta(p) - R_B(q) + integral_beta^B I_q(b) db. Check that both endpoint errors are paid by (2)
+    (in particular that the cube of side q satisfies (2) at b = q^16), that (9) with the stated
+    (1 + log q)^2 numerator makes the negative part of the integral O(1), and that the budget then
+    fits under delta log(q/p), delta = (g_1 - kappa)/2. Is (9) correctly stated as strictly stronger
+    than (14), and is it short of the seed and of the gap?
+
+C7. The negative results: the failed total-variation comparison (11) at s = q, b = beta (variance
+    (s/(3b))(1 - s^{-3}) and the bound mu(E) - G(E) >= 1 - sqrt(2 pi)/sigma), and its stated scope (it
+    refutes one comparison premise, not (9)).
+
+C8. The scope paragraph "What reaches the coarser law": is the carried quantity exactly one Taylor
+    coefficient of the boundary effective action, and is the stated obstacle to iteration correct?
+
+TASK
+1. Before reading the proofs in detail, write cheap falsifiers for C1-C7 (exact small cases or
+   numerics, criteria fixed in advance) and run them. They are guides, never proof steps. You may rerun
+   or adapt LANE/ym4d-cmtel-wallrunning/guide.py.
+2. Check C1-C8. Spend most of the run on C2, C3 and C5.
+3. A verdict table: step, verdict, decisive evidence (file and line).
+4. A scope paragraph: what, exactly, later work may use as proved (with which inputs still unchecked),
+   and whether (9) is the right next target.
+
+DELIVERABLE
+A note with the falsifiers and their results, the verdict table, the scope paragraph, and a RESULT
+line that states the verdict and the first failing step (or "none").

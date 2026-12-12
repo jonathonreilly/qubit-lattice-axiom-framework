@@ -1,0 +1,7 @@
+'Row2336.twistConstE' does not depend on any axioms
+'Row2336.perShape' does not depend on any axioms
+'Row2336.budget' does not depend on any axioms
+'Row2336.spectator' depends on axioms: [propext, Quot.sound]
+exit=0
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+27d4e6a0ea9d47b1ab0e80c7c0b1100ae25c22e922acab175ddd63ac137d68d3  R2336.lean

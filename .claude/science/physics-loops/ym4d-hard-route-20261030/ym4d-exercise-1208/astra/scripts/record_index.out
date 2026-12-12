@@ -1,0 +1,6 @@
+Indexed historical rows: 2330 from 1 through 2352
+Missing row numbers in supplied index: [67, 395, 413, 420, 422, 1911, 2063, 2089, 2099, 2101, 2117, 2119, 2123, 2125, 2132, 2149, 2154, 2158, 2162, 2164, 2166, 2171]
+Named closed sources opened: 324 method/test/registry table entries: 947
+Text files searched: 7913
+Major source counts: {'library': 2908, 'parts': 15, 'gates': 217, 'checks': 471}
+Row 2353 present: False

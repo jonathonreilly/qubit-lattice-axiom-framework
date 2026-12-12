@@ -1,0 +1,9 @@
+cubes through a site: 32
+cubes touching a cube: 134
+classes of two cubes sharing a square: 36 rooted 432
+pair classes meeting at site/link with exactly 12 induced faces, by (size, shared sites): {(14, 2): 120, (15, 1): 112}
+rooted pair counts by size: {14: 1680, 15: 1680}
+pair classes with extra induced faces or cubes (not used): 0
+triple classes (pairwise at most a link, connected, exactly 18 induced faces, 3 cubes) by size: {19: 416, 20: 3704, 21: 5856, 22: 3328}
+rooted triple counts by size: {19: 7904, 20: 74080, 21: 122976, 22: 73216}
+triple candidates rejected (extra faces/cubes), with repeats: 32256

@@ -1,0 +1,8 @@
+'GapChain.CubicSeed.wilsonWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.wilsonTop_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.neutralTail_of_wilsonThermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.phiQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.neutralPhysicalSeed_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.kappaSeedAlong_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.massGap_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.CubicSeed.su2_fixed_observable_gap_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]

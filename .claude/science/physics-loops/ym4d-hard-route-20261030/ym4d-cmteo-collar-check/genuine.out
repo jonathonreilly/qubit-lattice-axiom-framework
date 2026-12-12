@@ -1,0 +1,27 @@
+corner D=3 mr=1.5 j=0 max rel err=1.04e-15  2F_j-F_j+1=6.103823712083e-01 modes=6.103823712083e-01
+corner D=3 mr=1.5 j=1 max rel err=5.19e-16  2F_j-F_j+1=8.892194140190e-01 modes=8.892194140187e-01
+corner D=3 mr=1.5 j=2 max rel err=8.65e-16  2F_j-F_j+1=1.378814196911e+00 modes=1.378814196910e+00
+corner D=3 mr=1.5 j=3 max rel err=8.61e-16  2F_j-F_j+1=2.257299372166e+00 modes=2.257299372167e+00
+corner D=4 mr=2.0 j=0 max rel err=6.55e-16  2F_j-F_j+1=3.593274791144e-01 modes=3.593274791146e-01
+corner D=4 mr=2.0 j=1 max rel err=1.96e-15  2F_j-F_j+1=5.388927669781e-01 modes=5.388927669793e-01
+corner D=4 mr=2.0 j=2 max rel err=3.27e-15  2F_j-F_j+1=8.525551791909e-01 modes=8.525551791902e-01
+corner D=4 mr=2.0 j=3 max rel err=2.62e-15  2F_j-F_j+1=1.412533372602e+00 modes=1.412533372603e+00
+corner D=4 mr=0.7 j=0 max rel err=4.45e-16  2F_j-F_j+1=1.189837431476e+00 modes=1.189837431476e+00
+corner D=4 mr=0.7 j=1 max rel err=1.67e-15  2F_j-F_j+1=1.451995380349e+00 modes=1.451995380349e+00
+corner D=4 mr=0.7 j=2 max rel err=8.88e-16  2F_j-F_j+1=1.890208580016e+00 modes=1.890208580017e+00
+corner D=4 mr=0.7 j=3 max rel err=8.86e-16  2F_j-F_j+1=2.645371894335e+00 modes=2.645371894329e+00
+mixed integral D=4 Ls=(4, 4, 4) mr=2.0: quad=7.186549568531e-01 2(2F-F')=7.186549582289e-01 ratio=0.9999999981
+mixed integral D=3 Ls=(3, 6, 6) mr=1.0: quad=3.599910237239e+00 2(2F-F')=3.599919111777e+00 ratio=0.9999975348
+mixed integral D=5 Ls=(2, 3, 4) mr=1.0: quad=1.562826831865e+00 2(2F-F')=1.563047524476e+00 ratio=0.9998588062
+cond D=8 Ls=(4, 4, 4) w=1 s,t=0.0,0.0: CovJ=3.3145450644e+00 Cov(m0,m1)=3.3145450644e+00 v0=5.3132327375e+00 modes=5.3132327375e+00 v1=5.3132327375e+00 modes=5.3132327375e+00 CS ok=True m0 layers=[2, 7] expect [2, 7]
+cond D=8 Ls=(4, 4, 4) w=1 s,t=0.2,0.7: CovJ=7.8797637160e-02 Cov(m0,m1)=7.8797637160e-02 v0=4.5703669355e-01 modes=4.5703669355e-01 v1=2.6646048327e-01 modes=2.6646048327e-01 CS ok=True m0 layers=[2, 7] expect [2, 7]
+cond D=8 Ls=(4, 4, 4) w=1 s,t=0.5,0.5: CovJ=5.9208403437e-02 Cov(m0,m1)=5.9208403437e-02 v0=1.7232893154e-01 modes=1.7232893154e-01 v1=1.7232893154e-01 modes=1.7232893154e-01 CS ok=True m0 layers=[2, 7] expect [2, 7]
+cond D=8 Ls=(4, 4, 4) w=1 s,t=0.9,0.05: CovJ=1.2845973925e-01 Cov(m0,m1)=1.2845973925e-01 v0=9.0682304106e-01 modes=9.0682304106e-01 v1=1.4218491466e+00 modes=1.4218491466e+00 CS ok=True m0 layers=[2, 7] expect [2, 7]
+cond D=12 Ls=(3, 4, 5) w=1 s,t=0.0,0.0: CovJ=5.2656347478e+01 Cov(m0,m1)=5.2656347478e+01 v0=8.2937265100e+01 modes=8.2937265100e+01 v1=8.2937265100e+01 modes=8.2937265100e+01 CS ok=True m0 layers=[2, 11] expect [2, 11]
+cond D=12 Ls=(3, 4, 5) w=1 s,t=0.2,0.7: CovJ=8.3470559057e-02 Cov(m0,m1)=8.3470559057e-02 v0=1.5612793006e+00 modes=1.5612793006e+00 v1=7.5930251636e-01 modes=7.5930251636e-01 CS ok=True m0 layers=[2, 11] expect [2, 11]
+cond D=12 Ls=(3, 4, 5) w=1 s,t=0.5,0.5: CovJ=5.3402946133e-02 Cov(m0,m1)=5.3402946133e-02 v0=4.1563293032e-01 modes=4.1563293032e-01 v1=4.1563293032e-01 modes=4.1563293032e-01 CS ok=True m0 layers=[2, 11] expect [2, 11]
+cond D=12 Ls=(3, 4, 5) w=1 s,t=0.9,0.05: CovJ=1.9871874971e-01 Cov(m0,m1)=1.9871874971e-01 v0=4.1934821830e+00 modes=4.1934821830e+00 v1=8.2530442887e+00 modes=8.2530442887e+00 CS ok=True m0 layers=[2, 11] expect [2, 11]
+cond D=16 Ls=(2, 3, 3) w=2 s,t=0.0,0.0: CovJ=2.4979593265e+00 Cov(m0,m1)=2.4979593265e+00 v0=7.6251239283e+00 modes=7.6251239283e+00 v1=7.6251239283e+00 modes=7.6251239283e+00 CS ok=True m0 layers=[3, 14] expect [3, 14]
+cond D=16 Ls=(2, 3, 3) w=2 s,t=0.2,0.7: CovJ=1.7536309534e-02 Cov(m0,m1)=1.7536309534e-02 v0=3.5868158286e-01 modes=3.5868158286e-01 v1=1.5938528031e-01 modes=1.5938528031e-01 CS ok=True m0 layers=[3, 14] expect [3, 14]
+cond D=16 Ls=(2, 3, 3) w=2 s,t=0.5,0.5: CovJ=1.1675608434e-02 Cov(m0,m1)=1.1675608434e-02 v0=7.8092490624e-02 modes=7.8092490624e-02 v1=7.8092490624e-02 modes=7.8092490624e-02 CS ok=True m0 layers=[3, 14] expect [3, 14]
+cond D=16 Ls=(2, 3, 3) w=2 s,t=0.9,0.05: CovJ=3.7810621337e-02 Cov(m0,m1)=3.7810621337e-02 v0=1.0822002989e+00 modes=1.0822002989e+00 v1=2.2330534803e+00 modes=2.2330534803e+00 CS ok=True m0 layers=[3, 14] expect [3, 14]

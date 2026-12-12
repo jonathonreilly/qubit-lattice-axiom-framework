@@ -1,0 +1,112 @@
+Probe: does a running-coupling reference make the fine-shell residual of the open-cell Schatten route geometric?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. The
+essential difficulty is the range of scales where the effective coupling is of order one. This probe
+tests whether one tool can carry the whole effective measure, not one number, from weak coupling to a
+fixed physical size. Prove the decisive inequality, or show that it fails.
+
+What exists. Stiffness routes carry one number across scales; the team has proved that one number
+cannot exit to the gap (row 2241, under check). A route that carries the whole local measure is the
+open-cell Schatten route ("form L"). It writes one open cube of the Wilson measure, with its face
+indices left open, as an operator B between boundary spaces. It splits the boundary into scale factors
+V_0 (x) V_1 (x) ... (x) V_J with reference densities tau_s, and bounds B against the product reference
+in the Schatten norm S_16. A proved martingale inequality (row 2045 (6)) gives
+
+    ||B - tau_{<=J}^{1/16}||_16^2 <= ||B_0 - tau_0^{1/16}||_16^2 + 15 sum_{s=1}^{J} ||D_s||_16^2,
+
+with D_s = B_s - B_{s-1} (x) tau_s^{1/16} the residual of shell s. The target smallness is
+eps_* = 1/(100(D+1)) (row 2045 (4)). If ||D_s||_16 decays geometrically, a fixed small number r_0 of
+coarse shells is left for a finite enclosure. If ||D_s||_16 is only harmonic, A/(1+s), then
+15 sum_{s > r_0} ||D_s||^2 < eps_*^2/4 forces r_0 of order 60 A^2 / eps_*^2, about 10^10 A^2 shells,
+and the route cannot end with a finite certificate.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. No
+second model has checked the form-L rows below unless this brief says so. Check what you use against
+the primary file.
+
+THE FORM-L RECORD (read these in full; each is short)
+
+- Row 2045, library/gap-crux-sketch-astra62.md L60-160: the skeleton, (4), (6) with its proof, and the
+  fine-mode target (7): ||D_r||_16 <= A_K (2^{-eta r} + (1+r)^{-1}) for r > r_0. L149 names the first
+  test: the open-face one-vertex response. L174: a centred cubic keeps an order-g fluctuation.
+- Row 2066, library/gap-onevertex-astra62.md: the raw open face fails the linear cancellation test; a
+  joint unitary change of endpoint frames removes the linear crossing term; the first surviving term is
+  order g^2. Lean OneVertex.lean replayed.
+- Row 2069, library/gap-wholecell-astra62.md: for iterable dyadic copy wires with a fixed independent
+  product reference, the whole-cell compatibility equation has no simultaneous solution.
+- Row 2073, library/gap-forml3-astra62.md (180 lines): in a shared vertex-frame presentation the free,
+  linear and nonlinear frame residuals vanish exactly, even at nonzero running coupling; what remains is
+  a physical loop integral. A reference concentrated on flat data, or on angles o((1 + beta)^{-1/2})
+  with fixed positive mass, fails a positive-coupling test (its (8)). A product of the actual sewn
+  single-packet marginals passes every single-packet mean test but gives no joint S_16 bound. Lean
+  Frame.lean replayed by the lead (2 theorems, no axioms).
+- The leaves M3-L1 (fine modes, (7)), M3-L2 (a uniform retained enclosure) and M3-L3 (its size at
+  crossover): library/gap-crux-skeleton-combined.md L792 onward.
+
+THE QUESTION
+
+In row 2073's shared-frame loop coordinates, let tau_r(g_r) be a reference built from the local
+dimension-4 density at the running coupling g_r of shell r (for example the heat-kernel or Wilson
+one-plaquette density at coupling g_r, on the loop packets of the frame presentation). Is
+
+    (G)  ||D_r||_16 <= A 2^{-eta r},  eta > 0, A independent of r, the cutoff and the volume,
+
+true to one loop, for r beyond a fixed r_0, with a reference of this kind? Or does a term of order
+g_r^2, that is c/(1+r) with c > 0, survive in D_r for every such reference?
+
+Claimed mechanism, unverified (it comes from a committee plan, not from a proof): matching the marginal
+dimension-4 action across s -> s-1 cancels the order-g cubic and the order-g^2 term, so D_s is left with
+dimension-6 remainders of size O(2^{-2s} g_s^2). Test this claim; do not assume it.
+
+THE TASK
+
+1. GUIDE first (criteria fixed in writing before any computation is read). Compute the one-loop
+   residual of D_r with open indices in 2073's presentation, for (i) the free reference, (ii) the
+   running-coupling reference, (iii) the product of sewn single-packet marginals. Fix in advance what
+   counts as "harmonic" and what as "geometric" (for example: the ratio of the order-g_r^2 coefficient
+   to the free norm, at three successive r).
+2. Prove (G) to one loop, with the remainder bounded in S_16 by C g_r^3 or better on the regular
+   charts; or prove that a c/(1+r) term with c > 0 survives for every reference in a stated class that
+   contains (ii). Say how the large-field region enters.
+3. Optional, only if item 2 leaves (G) alive and memory allows (8 GB machine; one numeric worker; set
+   OPENBLAS_NUM_THREADS=1 and equivalents): on a 2^4 open cell, compute the retained singular spectrum
+   of B_0 - tau_0^{1/16} against retained rank N, for SU(2) at beta in {1.5, 2.0, 2.5} and compact U(1)
+   at beta = 1.5. Fix sizes and the reading rule first. A numeric value bounds nothing; it decides only
+   whether a finite certificate is plausible.
+
+TESTS (fixed now)
+
+T1. Compact U(1) in four dimensions at weak coupling: the route must fail to give a small crossover
+    norm (massless photon). Name the leaf where it fails.
+T2. The coexistence twin of row 1953 (library/gap-wpar-astra62.md; checked by row 1958): a
+    one-plaquette weight within 2^-369 of Wilson with two coexisting phases. Name the leaf that must
+    detect it (row 2045 claims a rank-2 retained operator B_0).
+T3. Five-dimensional SU(2) at weak coupling (heuristic): the coupling does not run; say what (G)
+    becomes.
+T4. Bare coupling zero (row 2045 L297): (1) holds with a one-dimensional register and zero residual.
+    Your bound must reduce to that.
+
+Kill rule (fixed now). Either of these ends the open-cell route as a finite-certificate route:
+(K-a) a proved c/(1+r) lower bound, c > 0, for every reference in a class containing the running-
+coupling densities; (K-b) a GUIDE in item 3 showing that S_16 residual below eps_*/4 needs retained
+rank N above 10^4 at every beta tested (an exact rational check costs O(N^3)). Report (K-a) as K1 for
+that class; (K-b) is a GUIDE result and steers only after a check. If this round and one more end
+without the one-loop verdict, the line ends (FINISH rule 13 (c)).
+
+DELIVERABLE
+
+A note with: the GUIDE plan, its fixed criteria and results; the one-loop computation with open
+indices; the verdict on (G) (proved, refuted for a stated class, or the first unproved step exactly);
+T1-T4; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In that
+kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with the
+denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+(G) proved to one loop makes the open-cell route the team's main tool for carrying the whole effective
+measure across the crossover, and earns the nonlinear estimate and M3-L2 next. A surviving harmonic
+term ends the finite-certificate form of the route and moves its share to other whole-measure tools.
+A model of another provider will check any result before anything builds on it.

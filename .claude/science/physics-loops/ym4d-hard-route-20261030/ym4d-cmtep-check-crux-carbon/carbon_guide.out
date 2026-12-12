@@ -1,0 +1,42 @@
+=== F1: Multi-scale dyadic telescoping & 3D spatial-entropy bound ===
+  s=1 (Q=4): Phi_Q=121.7631399620, telescope=121.7631399620, rel_err=0.00e+00 [PASS]
+    j=0 B_j=(6, 6, 6): 2^(s+3-j)*log(1+theta(D0))=12.231678 <= 2^(s+3-j)*L_time=24.234654 <= Phi_Q=121.763140 [PASS]
+    j=1 B_j=(12, 6, 6): 2^(s+3-j)*log(1+theta(D0))=12.155050 <= 2^(s+3-j)*L_time=24.098809 <= Phi_Q=121.763140 [PASS]
+    j=2 B_j=(12, 12, 6): 2^(s+3-j)*log(1+theta(D0))=12.087707 <= 2^(s+3-j)*L_time=23.978227 <= Phi_Q=121.763140 [PASS]
+    j=3 B_j=(12, 12, 12): 2^(s+3-j)*log(1+theta(D0))=12.027684 <= 2^(s+3-j)*L_time=23.869819 <= Phi_Q=121.763140 [PASS]
+  s=2 (Q=8): Phi_Q=1948.2217632701, telescope=1948.2217632701, rel_err=0.00e+00 [PASS]
+    j=0 B_j=(12, 12, 12): 2^(s+3-j)*log(1+theta(D0))=192.442940 <= 2^(s+3-j)*L_time=381.917096 <= Phi_Q=1948.221763 [PASS]
+    j=1 B_j=(24, 12, 12): 2^(s+3-j)*log(1+theta(D0))=192.440484 <= 2^(s+3-j)*L_time=381.913285 <= Phi_Q=1948.221763 [PASS]
+    j=2 B_j=(24, 24, 12): 2^(s+3-j)*log(1+theta(D0))=192.438063 <= 2^(s+3-j)*L_time=381.909522 <= Phi_Q=1948.221763 [PASS]
+    j=3 B_j=(24, 24, 24): 2^(s+3-j)*log(1+theta(D0))=192.435673 <= 2^(s+3-j)*L_time=381.905805 <= Phi_Q=1948.221763 [PASS]
+
+=== T5 & T7 controls on F1 ===
+  Maxwell transverse excited lower bound at D=4: 11.310108 > 0.01 [violates E(r)]
+  Maxwell transverse excited lower bound at D=8: 6.986885 > 0.01 [violates E(r)]
+  Maxwell transverse excited lower bound at D=16: 6.307843 > 0.01 [violates E(r)]
+  Maxwell transverse excited lower bound at D=32: 6.158479 > 0.01 [violates E(r)]
+  Maxwell partial dyadic series sum_{q=0..3} r_q^-4 Phi_2^exc = 4.598802e-02 [convergent, PASS]
+  T7: per-torus shift=7.959423766 (15 log c=7.959423766), per-site shift=0.00e+00, spectator fold(x=0.99)=1.999949 -> 2 [PASS]
+
+=== F2: Aligned-box character classification & harmonic Dirichlet floor ===
+  Aligned D=12, all j=0..3: 0 violations of (0<|m|_inf<D/J => ord>J), low_count=90 <= 225, min torsion |p_lat| >= 2pi/5 [PASS]
+  Aligned D=36, all j=0..3: 0 violations of (0<|m|_inf<D/J => ord>J), low_count=90 <= 225, min torsion |p_lat| >= 2pi/5 [PASS]
+  Circulant reversible harmonic floor across composite rings: min slack = +5.822330e-01 >= 0 [PASS]
+
+=== F3: Torsion even-harmonic dichotomy, AF Ising Control B, and Prop 2.4 D4 counterexample ===
+  Checked 32 torsion eigenstates (orders 2,3,4; even & odd centre sectors): 0 violations [PASS]
+  AF Ising Control B (2d=8): v_Nyquist=0.999789, v_max^(0,0)=6.737928e-11, Var_pi(w_4)=0.000005 < 0.5 [hits Branch B cleanly, PASS]
+  Prop 2.4 counterexample D= 4: v_pi=0.368832 >= e^-1=0.367879, log Tr(P)=2.34 >= 1.11 [PASS]
+  Prop 2.4 counterexample D= 8: v_pi=0.368119 >= e^-1=0.367879, log Tr(P)=4.32 >= 2.23 [PASS]
+  Prop 2.4 counterexample D=16: v_pi=0.367939 >= e^-1=0.367879, log Tr(P)=8.52 >= 4.46 [PASS]
+  Prop 2.4 counterexample D=32: v_pi=0.367894 >= e^-1=0.367879, log Tr(P)=16.98 >= 8.91 [PASS]
+
+=== F4: Three-stage private-link parity selection, Bessel contraction, and master budget ===
+  Shape j=0 B_j=(8, 8, 8): internal-vertex isolation & plaquette non-sharing verified [PASS]
+  Shape j=1 B_j=(16, 8, 8): internal-vertex isolation & plaquette non-sharing verified [PASS]
+  Shape j=2 B_j=(16, 16, 8): internal-vertex isolation & plaquette non-sharing verified [PASS]
+  Shape j=3 B_j=(16, 16, 16): internal-vertex isolation & plaquette non-sharing verified [PASS]
+  Bessel I_2(z)/I_1(z) <= 2z/(2z+3): max(I_2/I_1 - ub) = -1.281e-04 <= 0 [PASS]
+
+ALL PRE-REGISTERED FALSIFIER AND CONTROL GUIDES PASSED.
+Peak resident bytes 54050816 niceness 15

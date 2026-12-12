@@ -1,0 +1,143 @@
+Prove a boundary-influence bound for 4D SU(2) Wilson tori at one physical size, or find where it fails
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean theory on R^4 with the
+Osterwalder-Schrader axioms, full O(4), growth and clustering, and a positive Hamiltonian gap. Its record
+reduces the gap to one finite-volume estimate at one physical size, E(r) below. Several recent runs
+reduced E(r) further. Each stopped at the same kind of estimate: the response of a slab to its boundary
+data, across a fixed physical distance, uniformly in the lattice spacing. This run attacks one sufficient
+form of that estimate, inequality (BI) below.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row
+N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Notes are in LANE/library/. Unless a row says
+otherwise, no second model has checked a result in it. Check what you use against the primary file. Do
+not read committee reports or other runs of this brief.
+
+THE MEASURE, THE FAMILY AND THE TARGET
+
+- Measure. Haar probability on each SU(2) link of the periodic 4-torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)), one factor per geometric plaquette. Z_beta is the untwisted,
+  unnormalized partition function. Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4).
+- Family: the October construction (github.com/yang-mills-group/OpenAI-YM-20261028 at
+  3456e5e75cf8d4cd558955a5c7638fba2d68f464). Fix one witness and its refinement. Mesh a_N = 1/d_N.
+  Coupling beta = C.path.beta N p N, the same on every box compared, for target period P = period(p).
+  The estimate is needed on arbitrarily fine jointly good meshes N at each of cofinally many refined
+  periods P. Mesh limits come before volume limits. beta/log(1/a_N) tends to 11/(3 pi^2).
+- Scale. One fixed physical side r of your choice, D = r/a_N, uniformly along the family. A result at
+  one fixed bare coupling on large lattices is not a deliverable here.
+- Target E(r): Phi_2(D) <= 1/100. Consumer: row 2245 (checked by rows 2260 and 2274) gives the October
+  selected theory a gap of at least log(10/7)/(2r).
+
+THE COLLAR FORM (rows 2326 and 2327)
+
+Read library/cmteo-collar-wilson.md (row 2327, OpenAI, unchecked) from "The four corners and the two
+collar boundaries" through "Attempt at the remaining expectation", and library/cmteo-collar-check.md
+(row 2326, Anthropic) sections 2-3 and 9-10. Re-derive what you use; the identities are short.
+- Geometry. B_j has j sides 2D and 4-j sides D, j = 0..4. For j < 4 take two copies of B_j. In a
+  short direction (time) mark two cuts, at steps u_0 = 0 and u_1 = D/2. At a cut, exchange the arrival
+  sheets of the temporal bonds. J_i is the change of log weight (beta included) for the swap at cut i,
+  row 2327 (1). The law mu = mu_{s,t} is proportional to W_00 exp(s J_0 + t J_1) on all original links,
+  0 <= s,t <= 1. Then 2 log Z(B_j) - log Z(B_{j+1}) = (1/2) int int Cov_mu(J_0, J_1) ds dt, and
+  Phi_2 = sum_j 2^(3-j) of that (row 2327 (2); the corner identity is older, row 2272).
+- Collars. Around each cut put a collar of half-width w = floor(D/8), with boundary slices as in row
+  2327 (the interior excludes a buffer for the plaquette stars). Let calB be the spatial links on the
+  four boundary slices, both sheets. Conditional on calB the two collar interiors are independent. With
+  f_i = J_i - mu(J_i) and m_i = E_mu[f_i | calB], Cov_mu(J_0, J_1) = <m_0, m_1>_mu (row 2327 (3)).
+
+THE NAMED INEQUALITY
+
+(BI) On the October family at your fixed r, for each j = 0..3,
+
+    int_[0,1]^2 ||m_0||_2 ||m_1||_2 ds dt  <=  1/1000 ,
+
+with both norms in the actual tilted joint law mu_{s,t}, uniformly on the required cutoffs.
+Write U(D) = (1/2) sum_j 2^(3-j) int int ||m_0||_2 ||m_1||_2 ds dt. By Cauchy-Schwarz, Phi_2 <= U, and
+(BI) gives U <= (1/2)(8+4+2+1)/1000 = 15/2000 < 1/100. Each factor concerns one
+collar: how much the conditional mean of its cut score varies with that collar's boundary data, at
+physical distance about r/8.
+
+Equal successes: a proof of E(r) by another route, a proof of the signed bound on row 2327 (17) within
+1/100 - epsilon_D of its (14), or a proof of (H1)-(H4) of row 2328 (library/cmteo-complete-cuts.md
+section 5; Theorem V there is checked by row 2329). Name which one you prove.
+
+WHAT IS KNOWN ABOUT (BI)
+
+- Massive free scalar (row 2326, a cross-provider check of a hand derivation). The same budget is PROVED
+  below 1/100 for every m r >= 110 and D >= max(75, m r). The exact value crosses 1/100 near m r = 25.5
+  (GUIDE). The collar budget decays like e^(-m r/2), the signed Phi_2 like e^(-m r). So (BI) is not
+  stronger than a gap, but it needs r several times the inverse mass.
+- Lower bounds. U >= Phi_2 always; in the scalar U >= 15 log coth(m r/2). In the slow two-state
+  control, U >= the fold, which tends to log 2 (row 2326 section 9). At the straight corner a neutral
+  exterior energy has strictly positive overlap with J_0, so m_0 is not zero (row 2327, "a neutral
+  Wilson exterior witness"; no cutoff-uniform lower bound follows).
+- Paid parts on Wilson tori (row 2327, unchecked). The projection of m_i onto every function of bare
+  segment transports and winding loops on calB costs o(D^(-k)) for every k ((10)-(11)). The fast band
+  of an explicit local-update trial is paid ((12)-(14)). These come from the noise of bare link
+  variables and from a resampling spectrum. They give no rate for a physical observable.
+- A failed bound (row 2327, unchecked). The pointwise Birkhoff contraction of one time step has
+  log-ratio diameter 2 beta M_j, so on the running tail the contraction factor tends to one.
+- Unrestricted pins are too strong (row 2328, checked with corrections by row 2329). For the full
+  complete-cut cross ratio K(x,y)K(x',y')/(K(x,y')K(x',y)) at time r/2, a gapped massive free field at
+  m r = 30 meets theta(2k) <= 1/4096 on all four shapes and still violates a bound uniform over all pins
+  on fine meshes. Any proof of a pin-uniform bound must use a Wilson-specific premise. Wilson (C) itself
+  is undecided.
+- Expansions at the crossover (row 2194, checked by row 2197). Full Kotecky-Preiss holds for Wilson
+  densities with gauge-invariant perturbations ||K_X|| <= eps e^(-kappa n_X), for example
+  (beta_0, eps, kappa) = (7/10, 1/2, 368). The checker found that the proof forces a per-cell decay of
+  about 278 at beta_0 = 7/10. It assessed (not proved) that entry of a blocked marginal into this class
+  contains the whole weak-to-strong crossover.
+- Row 2329 (L7) argued, without an estimate, one direct tool for the pinned form: a connected-cluster
+  expansion of the slab log-kernel, in which clusters that do not span the slab cancel in the mixed
+  boundary difference. You may use it, change it, or use any other method.
+
+THE TASK
+
+1. GUIDE first (criteria fixed before you compute). Choose r. Estimate ||m_i||_2 for the Wilson law at
+   that r from a stated model (for example the transfer-matrix spectrum, with the GUESSED glueball and
+   torelon data of rows 2283, 2286, 2302), and say which way the estimate errs. Choose r so that the
+   GUIDE value is below 1/1000 with a margin. A GUIDE is never a proof step.
+2. Falsifiers (criteria fixed before you compute). For the method you will use, show at which step it
+   fails for: free massless Maxwell (Phi_2 itself exceeds 1/100 there; row 2327, Maxwell test); weak
+   4D compact U(1); weak 5D SU(2) (a heuristic is enough); the coexistence weights of rows 1948
+   (library/gap-select-astra62.md) and 1953 (library/gap-wpar-astra62.md). Show that it passes the
+   massive free scalar at a fixed m r, that it charges the slow two-state factor, and that a factor c per
+   connected torus (it adds 15 log c to Phi_2) is restored outside the normalized interpolation.
+   If your method is a convergent expansion at some scale, state the coupling or activity it needs at
+   your r, and compare it with rows 2194 and 2197.
+3. Prove (BI) at your r on the October family, or one of the equal successes. Name the Wilson fact you
+   use at the step where the comparators of step 2 fail. If you cross between cutoffs, track additive
+   errors and the two-loop calibration drift (row 2268).
+4. If you do not reach (BI): a partial result counts only if it is a cutoff-uniform bound at a positive
+   physical distance on part of ||m_i|| or of row 2327 (17) that is not bare-visible, not conditional
+   only and not a resampling band, with its size and the remaining budget explicit.
+5. For every upper bound, say where it comes from: a convergent expansion (in which parameter, at which
+   coupling or scale), a variational gluing (what the seam costs), kernel minorization or conditional-law
+   comparison (at which coupling and box), reflection positivity (in which scope), or something else
+   (say what).
+
+Kill rule (the team's kinds: K1, the target inequality is false by a counterexample to it; K2, a proof
+step is wrong and a corrected step might work; K3, one proof style fails while the target stays open).
+- If your method passes Maxwell, weak 4D U(1), weak 5D SU(2) or a coexistence weight at the step it
+  uses: K3 for that style. Stop.
+- If your method is an expansion whose convergence at your r needs the crossover entry of rows
+  2194/2197: K3 for that style. Record the smallness it needs. Stop.
+- If the first unproved step is the collar response itself, the pinned bridge covariance of row 2328
+  (I), or a covariance at physical separation, restated, with no Wilson-specific estimate at positive
+  physical distance proved: say so plainly. This run is the last on this object for now.
+- Report a counterexample to (BI) or to Wilson (C) on the running trajectory only with a lower bound on
+  the actual quantity, labelled PROVED or GUESSED. Failure of one upper bound is not a counterexample.
+- Spend at most about one fifth of the run on obstructions, unless a counterexample is the result.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and result; the falsifier criteria and results; the proof, the partial
+bound or the first unproved step exactly, with family, scale, shapes, sectors and multiplicities
+covered; the source of each upper bound; the kill kind if any; and a RESULT line. Use the Lean 4.36.0
+kernel for any exact finite computation that is a proof step. In that kernel decide does not reduce
+comparisons of rational numbers: state them over Nat or Int with the denominators cleared. Say exactly
+which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A model of another provider will check any proof, lemma or counterexample, including any step of row
+2327 that it uses, before the team builds on it or closes a line with it.

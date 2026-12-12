@@ -1,0 +1,36 @@
+0cdd39e35363716a461fda50cdae9f18d5625a5f4b07f7c8645475001905d5c6  R2249.lean
+System-wide memory free percentage: 67%
+rc=0
+'R2249.div_exact' does not depend on any axioms
+'R2249.L1_ok' does not depend on any axioms
+'R2249.L2_ok' does not depend on any axioms
+'R2249.L3_ok' does not depend on any axioms
+'R2249.L4_ok' does not depend on any axioms
+'R2249.L5_ok' does not depend on any axioms
+'R2249.L6_ok' does not depend on any axioms
+'R2249.L7_ok' does not depend on any axioms
+'R2249.L8_ok' does not depend on any axioms
+'R2249.L9_ok' does not depend on any axioms
+'R2249.L10_ok' does not depend on any axioms
+'R2249.L11_ok' does not depend on any axioms
+'R2249.L12_ok' does not depend on any axioms
+'R2249.L13_ok' does not depend on any axioms
+'R2249.T1_ok' does not depend on any axioms
+'R2249.T2_ok' does not depend on any axioms
+'R2249.T3_ok' does not depend on any axioms
+'R2249.T4_ok' does not depend on any axioms
+'R2249.T5_ok' does not depend on any axioms
+'R2249.T6_ok' does not depend on any axioms
+'R2249.T7_ok' does not depend on any axioms
+'R2249.T8_ok' does not depend on any axioms
+'R2249.T9_ok' does not depend on any axioms
+'R2249.T10_ok' does not depend on any axioms
+'R2249.T11_ok' does not depend on any axioms
+'R2249.T12_ok' does not depend on any axioms
+'R2249.T13_ok' does not depend on any axioms
+'R2249.rayleigh6_above_abs' does not depend on any axioms
+'R2249.pair_below_abs' does not depend on any axioms
+'R2249.rayleigh6_above_three_halves_abs' does not depend on any axioms
+        0.99 real         0.45 user         0.09 sys
+           430194688  maximum resident set size
+6d011581a40f65873b382b554fb797bfb21c726dfa0300e9ce708f0e714481e2  R2249.out

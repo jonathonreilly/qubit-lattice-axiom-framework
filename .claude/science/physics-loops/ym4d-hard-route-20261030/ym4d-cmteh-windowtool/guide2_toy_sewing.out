@@ -1,0 +1,10 @@
+l  kappa    ref                 r=||D||/||f||   ||f||_16 (unnormalised)
+1  0.4137   (i) wide x100       0.8679          0.655
+1  0.4137   (ii) run-coupl      inf          inf
+1  0.4137   (iii) marginals     inf          inf
+2  0.3858   (i) wide x100       0.8661          0.6556
+2  0.3858   (ii) run-coupl      inf          inf
+2  0.3858   (iii) marginals     inf          inf
+4  0.3706   (i) wide x100       0.8653          0.6558
+4  0.3706   (ii) run-coupl      inf          inf
+4  0.3706   (iii) marginals     inf          inf

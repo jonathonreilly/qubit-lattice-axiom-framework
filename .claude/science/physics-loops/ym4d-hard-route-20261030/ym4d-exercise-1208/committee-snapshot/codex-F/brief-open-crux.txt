@@ -1,0 +1,11 @@
+Prove the neutral thermal purity bound for calibrated four-dimensional SU(2) Wilson theory.
+
+Use the homogeneous action β Σ_p(1−Re tr U_p/2) and probability Haar links. Fix a sufficiently large admissible odd blocking factor L and the calibration data M,δ of the Alpöge–Sussman SU(2) release. For 0 < g₀ < δ the mesh is a_k = L^(−k) and β_k is the inverse square of the least positive bare coupling solving the two-point reference equation. At a periodic spatial cube Γ of side n, T is the positive Wilson time transfer and P₀ is the average of the eight electric centre cuts in the three spatial directions. Write
+
+  P(Γ,k,u) = Tr(P₀ T^(2u)) / Tr(P₀ T^u)²
+
+at β_k. Find one fixed physical side ℓ > 0 divisible by 1024 and an infinite set A of positive calibrated depths such that for every k in A and every periodic cube in the theorem of side n = ℓ L^k, P(Γ,k,n/512) ≥ 457/625. The scalar continuum witnesses can then be selected in A. The wider objective is a gap for a generating local field algebra in a theory with the full Euclidean axioms.
+
+Choose your own approach. Give the strongest new estimate you can establish for the actual measure and show exactly which part of this inequality it pays for. If an obstruction is found, specify the implication, its domain, and what fails. If the claimed advance is conditional, compare the remaining premise to the original target. A concrete result that changes the next calculation is sufficient for this probe.
+
+The formal definitions are in lean/gapchain/GapChain/Purity.lean and PurIo.lean and the consequence is su2_fixed_observable_gap_of_infinite_passing in Offset.lean, all in the research lane. Use them to check units, quantifiers and novelty.

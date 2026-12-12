@@ -1,0 +1,11 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2305.levels_five' does not depend on any axioms
+'R2305.grade_plus_order' does not depend on any axioms
+'R2305.divergence_coeff' does not depend on any axioms
+'R2305.ode_constants' does not depend on any axioms
+'R2305.sphere_moments' does not depend on any axioms
+'R2305.divergence_degree' does not depend on any axioms
+'R2305.pair_count' does not depend on any axioms
+'R2305.sphere_moments_six' does not depend on any axioms
+'R2305.prefactors' does not depend on any axioms
+exit=0

@@ -1,0 +1,4 @@
+'Row2352.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2352.constant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2352.not_cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2352.unit_mass_fails_F' depends on axioms: [propext, Classical.choice, Quot.sound]

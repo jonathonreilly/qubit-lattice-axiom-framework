@@ -1,0 +1,44 @@
+total 8
+drwxr-xr-x    3 jonBridger  staff    96 Dec  6 20:11 .
+drwxr-xr-x  143 jonBridger  staff  4576 Dec  6 20:11 ..
+-rw-r--r--    1 jonBridger  staff  3527 Dec  6 20:11 Collar.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Collar2326.expNeg' does not depend on any axioms
+'Collar2326.divExact' does not depend on any axioms
+'Collar2326.sinhStep' does not depend on any axioms
+'Collar2326.yLow' does not depend on any axioms
+'Collar2326.yHigh' does not depend on any axioms
+'Collar2326.yScaled' does not depend on any axioms
+'Collar2326.cothStep' does not depend on any axioms
+'Collar2326.cube' does not depend on any axioms
+'Collar2326.collarLen' depends on axioms: [propext, Quot.sound]
+'Collar2326.c1' does not depend on any axioms
+'Collar2326.c2' does not depend on any axioms
+'Collar2326.c3' does not depend on any axioms
+'Collar2326.c4' does not depend on any axioms
+'Collar2326.c5' does not depend on any axioms
+'Collar2326.eLow' does not depend on any axioms
+'Collar2326.e20' does not depend on any axioms
+'Collar2326.envConst' does not depend on any axioms
+'Collar2326.uConst' does not depend on any axioms
+'Collar2326.uFinal' does not depend on any axioms
+'Collar2326.pass768a' does not depend on any axioms
+'Collar2326.pass768b' does not depend on any axioms
+        0.42 real         0.19 user         0.08 sys
+           413204480  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               28373  page reclaims
+                 126  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1154  involuntary context switches
+          3110159440  instructions retired
+          1012456618  cycles elapsed
+            78650976  peak memory footprint

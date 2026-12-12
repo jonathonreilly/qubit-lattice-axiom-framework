@@ -1,0 +1,70 @@
+Check: column decorrelation, seam localization and neutral event crossings at the calibrated couplings
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The team's route reduces the gap to a finite-volume pressure criterion at one physical size. This
+is a check of the tools that two notes use to pay all local and conditional terms of that
+criterion, and of one obstruction that the team will act on.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Both notes were written by Codex gpt-6.2-astra max and no other model has read them.
+
+Setting. SU(2) Wilson law on periodic tori, weight prod_p exp(-beta (1 - Re tr U_p / 2)), Haar
+probability. Calibrated couplings: beta / log D -> g_1 = 11/(3 pi^2) < 1/2 at D = r/a, on the
+October family (beta_{N,P}) or the Sussman-Alpoge family (beta_k = betaAt(L,M,k,g0),
+LANE/lean/gapchain/GapChain/Stage0.lean L151). Phi_2(D) = 16 log Z(D^4) - log Z((2D)^4) =
+8A_0 + 4A_1 + 2A_2 + A_3, with A_i the one-direction doubling costs.
+
+OBJECT A: row 2261, library/cmtei-boxgap-astra62.md
+
+A1. Eq. (1) (L41-52): for selected spatial edges C with no spatial plaquette meeting two, all other
+    links frozen, the endpoint density ratio is within exp(+-eps_C), eps_C = 4 beta |C| (tanh
+    beta)^(t-1). Check the one-step contraction by tanh(beta) (the secant/AM-GM bound and the
+    log-ratio oscillation argument). Check that at t = D on the calibrated families eps_C -> 0
+    faster than any power of D.
+A2. Eqs. (2)-(5) (L65-106): the transverse covariance bound (2), the conditional variance bound (3)
+    for the odd six-link sum G, the characteristic-function and interval bounds (4), and the
+    crossing bound (5) for intervals of width <= delta_*/(1+beta).
+A3. T4 (L128-130): at each fixed coexistence action of rows 1948 and 1953, the same narrow-interval
+    and alternating-interval crossings hold uniformly in volume, while the entrance fails. This is
+    the obstruction the team will act on: event-crossing tests of this kind are not selective. Check
+    its truth and its exact scope.
+A4. The massless Gaussian Maxwell comparison (section "a massless comparison for the static step"):
+    Var G <= C/beta^2 uniformly in the torus.
+
+OBJECT B: row 2272, library/cmtei-signedseams-astra62.md
+
+B1. The two-cut identity: Z(0,0) = Z(1,1) = Z(n,Sigma)^2, Z(0,1) = Z(1,0) = Z(2n,Sigma), and
+    d_t d_s log Z = Cov_{s,t}(J_0, J_h), giving 2A_i as an integral of the seam covariance.
+B2. Eq. (8), the total-covariance split, and the uniform price of its first sum, at most
+    48 V beta^2 k_{n,beta}.
+B3. The localization step and eq. (9), |2A_i - R_l| <= E_l = 48 V beta^2 k_{n,beta}
+    + 576 V^2 beta^2 tanh(Delta_l). Then eq. (10), the return to ordinary link variables.
+B4. The mesh section: with l = ceil(1 + e^{2 beta} (log D)^2), D^M E_l -> 0 for every M, uniformly
+    in P on the October family, and on the SA family. Check the bare inputs cited there.
+Do not check the claim at the single coupling 0.816009492 (lead note in FINISH row 2272). The team
+does not use it.
+
+THE TASK
+
+Check each step line by line, by your own derivation where you can. For each, give HOLDS / HOLDS
+WITH CORRECTION / FAILS and the evidence. For A3 state exactly which implication is refuted, in which
+model, at which quantifiers.
+
+Kill rule. A step that fails and cannot be repaired within this run is a K2 for that step. Give the
+smallest counterexample. A numerical check is a guide only. Use it to look for a counterexample,
+never to confirm a bound.
+
+DELIVERABLE
+
+One note with two tables (objects A and B), the corrections, the scope of A3, and a RESULT line.
+Lean 4.36.0 kernel for any finite computation used as a proof step. State rational comparisons over
+Nat or Int with cleared denominators. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+Crux briefs will cite A1 and B1-B4 as paid terms. What is left after them is a signed covariance of
+localized conditional means, (10) of row 2272. If A3 holds, the team stops briefing event-crossing
+tests as a route to the criterion.

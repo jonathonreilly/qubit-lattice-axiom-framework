@@ -1,0 +1,16 @@
+h=3, b=648; strict bounds for the physical two-direction return
+(25736 * 3^648)^(-3) < R_pair < 1.875919786
+one-step Schur diagonal > 0.000233787573
+squared constant-to-plaquette matrix element of A/Z > 0.141657052
+physical threshold interval straddles 1/5041
+Strict outward bounds. w < 1/380. Cutoff k <= 7.
+h  b  max_squares  endpoint_tail_upper  fixed_tiles_upper  one_step_price_lower  neutral_upper
+3  648  24  4.302e-20  1.271e-4  0.051088  4.778
+4  1536  48  3.219e-28  1.481e-6  0.103499  41.741
+5  3000  80  1.698e-26  7.788e-9  0.163076  1554.920
+6  5184  128  2.139e-23  1.871e-11  0.218727  367013.893
+h  pairs_tested  empty_to_two_squares_squared_lower_in_spatial_units
+3  17172  0.000518830
+4  97536  0.003898185
+5  373500  0.016326394
+6  1117152  0.050731337

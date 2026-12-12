@@ -1,0 +1,52 @@
+Probe: a signed two-box comparison that sees neutral excitations
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+THE QUESTION
+Can a signed comparison of the same plaquette mean in two periodic boxes bound the neutral (zero centre-flux, glueball) part of the cubic defect, at weak bare coupling, on boxes of fixed physical size, with constants uniform in the cutoff?
+
+DEFINITIONS
+- Wilson action S = beta * sum_p (1 - (1/2) tr U_p), probability Haar measure. Z_N(beta) is the unnormalized integral on the untwisted periodic N^4 torus.
+- Cubic defect: Phi_q(N, beta) = q^4 log Z_N(beta) - log Z_{qN}(beta).
+- Calibrated cutoffs. The release fixes an odd blocking factor L, calibration data M and g_0. At depth K the lattice spacing is L^(-K) and the coupling is beta_K = betaAt L M K g_0, with beta_K / (K log L) -> g_1 = 11/(3 pi^2). The witness depths K_j are fixed first.
+- Cubic consumer (Theorem CUB; row 1930, cross-provider check 1932 HOLDS WITH CORRECTION; Lean: LANE/ym4d-term/GapChain/CubicSeed.lean L169-172 and L213-219). If n_0 > 0 is even, q >= 256 and Phi_q(n_0 L^(K_j), beta_(K_j)) <= tau := (q-1)/81 for infinitely many j, then the release's limit has a mass gap at least (2/l) log(2^18/5041), l = 2 q n_0, and a unique vacuum. Its Lemma BR bounds the neutral tail by "the full untwisted thermal sum" (CubicSeed.lean L105-108).
+
+IDENTITIES
+1. CHECKED (LANE/library/gap-crux-solve-astra62-check-opus.md, section 5e, identity (9) of row 1941). With p_x = (1/2) tr U_p(x) for one plaquette orientation at x:
+   Phi_q(N, beta) = 6 (qN)^4 * integral_0^beta ( <p_x>_{N,s} - <p_x>_{qN,s} ) ds.
+2. Derived by hand by the brief's author; not checked; check it first. Embed two nested boxes of links identically in the N^4 and (qN)^4 tori, with the marked plaquette inside the inner box. Let C_1 and C_2 be disjoint sets of plaquettes that cross the inner and the outer box boundary. Multiply the couplings of C_1 by u and those of C_2 by v, with u, v in [0, 1]. Let delta_s(u, v) be the difference of the two means of p_x at coupling s. A closed cut (u = 0 or v = 0) decouples an interior that is the same in both tori, so delta_s vanishes there. With B_i = sum over y in C_i of p_y:
+   delta_s(1,1) = s^2 * int_0^1 int_0^1 [ cum_{N,s,u,v}(p_x, B_1, B_2) - cum_{qN,s,u,v}(p_x, B_1, B_2) ] du dv,
+   where cum is the connected three-point function. One cut gives
+   delta_s(1) = s * int_0^1 [ Cov_{N,s,u}(p_x, B_1) - Cov_{qN,s,u}(p_x, B_1) ] du.
+   Two cuts make a mechanism account for a signal that crosses both boundaries under the actual exterior law. A product of two one-cut estimates can miss perfect correlation between the cuts.
+
+WHAT IS KNOWN ABOUT THE NEUTRAL PART (each item says who checked it)
+- A slab stiffness H bounds only the nonsinglet (charged) wall fraction, by at most 2H. A neutral spectator factor raises the cubic defect at H = 0 by (q^4 - q^2) D^2 log(3/2). Row 2072; check 2076 (same provider as the author).
+- A composite monotone of stiffness plus a neutral term "already contains the all-sector seed". Check 2091 (cross-provider).
+- At bare beta = 4/5 and beta = 1, on small boxes, several conditional or absolute-value neutral bounds failed, each in a stated form only (rows 2096, 2099, 2102, 2103). These are strong-coupling-side tests. They say nothing about weak bare coupling.
+- Row 2080, item (1), author only (a separate check runs now): at every finite beta and every q >= 2, d_q(D) = Phi_q(D)/q^4 <= 1/1600 implies d_q(2D) <= 1200 d_q(D)^2 <= (3/4) d_q(D). If it holds, a bound Phi_q <= q^4/1600 at one physical side, along the witness cutoffs, reaches tau after a fixed number of box doublings.
+
+THE TASK
+1. Check identity 2 and its one-cut form.
+2. Prove an upper bound on a specified part of the signed difference, at weak bare coupling, on periodic boxes of fixed physical side at the calibrated cutoffs. The consumer reads Phi_q there. A natural first piece is the last unit interval s in [beta_K - 1, beta_K] of the integral at a late depth K: there the box holds a few one-loop correlation lengths (a unit coupling interval changes the one-loop length by a factor near e^(1/g_1), about 15; GUIDE). You may choose another piece; state it. A bound only near the strong-coupling endpoint (bare coupling near 0.8) does not answer this question.
+3. State the coupling interval, the box sides, the part bounded and every constant. Multiply by 6 (qN)^4. Include surface counts, representation tails and the dependence on the exterior. Report the cost against tau = (q-1)/81 and against q^4/1600.
+4. Report which part consumes the budget: local terms that cancel between the tori, wrapping (centre-flux) sectors, charged multiplicity, or neutral multiplicity.
+5. Compute every load-bearing finite quantity two ways, for example by character expansion and by direct SU(2) quaternion integration.
+6. Say how the bound would extend to earlier coupling intervals (larger boxes in correlation lengths) and to a second collar.
+
+TESTS THE RESULT MUST PASS (fix the criteria before the proof attempt)
+- The spectator product: the theory times an independent gapless factor. A bound whose hypotheses hold there cannot conclude the cubic bound.
+- The proved coexistence twins: row 1953 (b) (cross-provider check 1958) and the fourth twin of row 1948 (check 1952). These are reflection-positive SU(2) weights near Wilson with two coexisting Gibbs states, at which the strict thermal seed or the cubic inequality fails. A bound whose hypotheses hold at a twin cannot conclude the seed.
+- 4D compact U(1) on its massless branch, for any step that is claimed to work at weak coupling.
+- Circularity: if the argument assumes decay across the whole region between the cuts, it assumes its conclusion.
+A failed test rejects exactly the implication it violates, not the tool.
+
+DELIVERABLE
+The check of the identities. The bound with its exact scope, or the first unproved step. The cost table. The dominant part. The test results. The extension paragraph.
+
+HOW THE RESULT WILL BE USED
+A signed bound with uniform constants that passes the tests is the first handle on the neutral half of the problem. If wrapping sectors take most of the budget, the centre-projected form comes next: on every periodic spatial cube of side n = l L^K with 1024 | l, with T the positive Wilson transfer operator and P_0 the average over the eight electric centre cuts, Tr(P_0 T^(2u)) / Tr(P_0 T^u)^2 >= 457/625 at u = n/512 (LANE/lean/gapchain/GapChain/Offset.lean L701-707). If neutral multiplicity dominates, a local-correlator form comes next: the chain's formal end ExpClusters (LANE/lean/gapchain/GapChain/Stage0.lean L225-231) allows prefactors that depend on the cutoff. If the bound needs a supremum over boundary data, or holds at a twin, this comparison is the wrong handle in that form.

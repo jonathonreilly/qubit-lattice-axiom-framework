@@ -1,0 +1,194 @@
+[2026-12-05T13:50:11Z] start codex-A
+[2026-12-05T14:12:09Z] end codex-A rc=0
+[2026-12-05T14:12:39Z] start codex-B
+[2026-12-05T14:30:30Z] end opus-A; start opus-B
+[2026-12-05T14:31:10Z] end fable-A; start fable-B
+[2026-12-05T14:34:25Z] end codex-B rc=0
+[2026-12-05T15:09:39Z] end opus-B
+[2026-12-05T15:18:34Z] end fable-B
+[2026-12-05T15:19:13Z] Phase C prompts written; key in phaseC-key.txt
+[2026-12-05T15:19:13Z] start codex-C
+[2026-12-05T15:41:31Z] end codex-C rc=0
+[2026-12-05T15:47:27Z] end opus-C
+[2026-12-05T16:05:55Z] end fable-C
+[2026-12-05T16:06:17Z] Phase D prompts written; inputs in committee-D
+[2026-12-05T16:06:17Z] start codex-D
+[2026-12-05T16:23:01Z] end codex-D rc=0
+[2026-12-05T16:42:33Z] end opus-D
+[2026-12-05T20:36:30Z] owner: bake-off; Phase F prompts written
+[2026-12-05T20:36:31Z] start codex-F
+[2026-12-05T20:42:00Z] start carbon-A
+[2026-12-05T20:42:02Z] carbon-A quota exhausted; retry in 30 min
+[2026-12-05T20:55:35Z] end codex-F rc=0
+[2026-12-05T21:12:02Z] start carbon-A
+[2026-12-05T21:32:10Z] carbon-A quota exhausted; retry in 30 min
+[2026-12-05T22:02:10Z] start carbon-A
+[2026-12-05T22:02:13Z] carbon-A quota exhausted; retry in 30 min
+[2026-12-05T22:32:13Z] start carbon-A
+[2026-12-05T22:32:30Z] bake-off wave complete (rows 2198-2221); Phase G prompts written
+[2026-12-05T22:32:31Z] start codex-G
+[2026-12-05T22:50:02Z] end carbon-A rc=0
+[2026-12-05T22:50:02Z] start carbon-B
+[2026-12-05T23:00:16Z] end codex-G rc=0
+[2026-12-05T23:08:26Z] end carbon-B rc=0
+[2026-12-05T23:08:26Z] start carbon-C
+[2026-12-05T23:22:35Z] end carbon-C rc=0
+[2026-12-05T23:22:35Z] carbon A-C done
+[2026-12-06T00:46:13Z] wave G complete; launching Phase H
+[2026-12-06T00:46:13Z] start codex-H
+[2026-12-06T01:06:04Z] H-opus done (report saved verbatim by lead from transcript; 8 briefs)
+[2026-12-06T01:12:25Z] end codex-H rc=0
+[2026-12-06T02:23:23Z] wave H complete; launching Phase I
+[2026-12-06T02:23:24Z] start codex-I
+[2026-12-06T02:56:16Z] end codex-I rc=0
+[2026-12-06T17:04:00Z] wave I complete (20/20 incl. owner-released 2268-2270); launching Phase J
+[2026-12-06T17:04:00Z] start codex-J
+[2026-12-06T17:04:35Z] start J-opus (Claude agent)
+[2026-12-06T17:18:45Z] J-opus done (report saved verbatim by lead from transcript; 6 briefs, crux-ledger twice)
+[2026-12-06T17:31:23Z] end codex-J rc=0
+[2026-12-06T17:35:13Z] wave J dispatched: 17 rows 2280-2296
+[2026-12-06T18:47:45Z] wave J complete (17/17)
+[2026-12-06T18:47:57Z] launching Phase K
+[2026-12-06T18:47:57Z] start codex-K
+[2026-12-06T19:06:38Z] K-opus done (report saved verbatim by lead from transcript; 5 briefs)
+[2026-12-06T19:13:58Z] end codex-K rc=0
+[2026-12-06T19:20:59Z] wave K dispatched: rows 2298-2305 (2304-2305 queued); held check-neutralprop (dup of 2297), neutral-seed (owner decision), crossover 2b
+[2026-12-06T19:58:26Z] checks 2306-2308 dispatched (owner yes)
+[2026-12-06T20:01:50Z] wave K probes complete (8/8); Phase L waits for checks 2306-2308
+[2026-12-06T20:26:49Z] wave K + checks complete (2297-2308); launching Phase L
+[2026-12-06T20:26:49Z] start codex-L
+[2026-12-06T20:27:25Z] start L-opus (Claude agent)
+[2026-12-06T20:43:20Z] L-opus done (report saved verbatim by lead from transcript; 3 briefs)
+[2026-12-06T20:48:47Z] end codex-L rc=0
+[2026-12-06T20:55:51Z] wave L dispatched: 2309-2316 (2313, 2315 queued); held crux (new model only), neutral-seed (owner)
+[2026-12-06T21:31:58Z] owner yes: Anthropic check of 2312; asked L-opus (abb1ab7cecf7c8b47) for brief-check-wallrunning.txt
+[2026-12-06T21:35:00Z] wave L probes complete (2309-2316); check 2317 (of 2312) running; Phase M waits for 2317
+[2026-12-06T21:57:26Z] start codex-M
+[2026-12-06T21:58:00Z] wave L + check 2317 complete (2309-2317); launching Phase M
+[2026-12-06T21:58:00Z] start M-opus (Claude agent)
+[2026-12-06T22:12:06Z] M-opus done (report saved verbatim by lead from transcript; 1 brief: crux, new models only)
+[2026-12-06T22:24:06Z] end codex-M rc=0
+[2026-12-06T22:27:54Z] codex-M done (4 briefs); wave M dispatched: 2318 slab-logarithm (Opus), 2319 spatial-trace (Opus), 2320 october-vacuum (Mini repo2), 2321 twisted-pair (Mini repo2b); held M-opus crux (new model only), codex-K neutral-seed (owner)
+[2026-12-06T22:55:04Z] wave M complete (2318-2321)
+[2026-12-06T22:55:18Z] start codex-N
+[2026-12-06T22:55:46Z] launching Phase N; start N-opus (Claude agent)
+[2026-12-06T23:09:04Z] N-opus done (report and index saved verbatim by lead from transcript; 1 brief: crux, new models only; proposes OD6 pause)
+[2026-12-06T23:30:04Z] end codex-N rc=0
+[2026-12-06T23:32:27Z] codex-N done (4 briefs); wave N dispatched: 2322 infrared-stress (Mini repo2), 2323 check-pinned-push (Opus); 2324 pinned-cuts queued after 2323; held N-opus crux + codex-N crux (new model only), neutral-seed (owner)
+[2026-12-06T23:53:10Z] 2323 done (check of 2320 holds); 2324 pinned-cuts launched (Mini repo2b)
+[2026-12-07T00:25:39Z] wave N complete (2322-2324)
+[2026-12-07T00:25:52Z] start codex-O
+[2026-12-07T00:26:23Z] launching Phase O; start O-opus (Claude agent)
+[2026-12-07T00:39:59Z] O-opus done (report and index saved verbatim by lead from transcript; 2 briefs: sources-check now (OpenAI), crux new models only)
+[2026-12-07T00:50:28Z] end codex-O rc=0
+[2026-12-07T00:53:05Z] codex-O done (4 briefs); wave O dispatched: 2325 check-sources (O-opus brief, Mini repo2 xhigh), 2326 collar-check (codex-O, Opus); 2327 collar-wilson queued after 2326 passes; held O-opus crux + codex-O crux (new model), codex-O neutral-seed (= codex-K, owner)
+[2026-12-07T01:17:55Z] 2326 done (collar budget holds for massive Gaussian); 2327 collar-wilson launched (Mini repo2b)
+[2026-12-07T01:19:55Z] 2325 done (C1 fails); O-opus asked for its rule's brief on inequality (C)
+[2026-12-07T01:26:07Z] 2328 complete-cuts launched (O-opus brief, Claude Opus agent); 2327 collar-wilson still running (Mini repo2b)
+[2026-12-07T01:46:30Z] 2328 done (K1 for (C); complete-cut line ends, K3 style; landed 7fcd84ab8); asked O-opus for brief-check-complete-cuts.txt (rule 1 for brief 3: OpenAI check of the counterexample)
+[2026-12-07T01:49:46Z] O-opus wrote brief-check-complete-cuts.txt (index update after 2328); 2329 check-complete-cuts launched (Mini repo2, astra xhigh, row opened 983e0844b)
+[2026-12-07T13:03:33Z] start codex-P
+[2026-12-07T13:04:11Z] 2327, 2329 recorded (bef26a0d6; 2328 labels revised to 2329 scope); Carbon online (one-word agy test OK); wave O complete (2325-2329); launching Phase P; start P-opus (Claude agent)
+[2026-12-07T13:17:39Z] P-opus done (report saved verbatim by lead from transcript; 2 briefs: crux (Carbon now), boundary-influence (Anthropic, not Opus 5.5); withdraws OD6)
+[2026-12-07T13:22:22Z] end codex-P rc=0
+[2026-12-07T13:25:16Z] start carbon 2330 (cmtep-crux-carbon)
+[2026-12-07T13:27:13Z] codex-P done (3 briefs: crux (Carbon), pinned-clusters (Anthropic), neutral-seed held). Wave P dispatched: 2330 crux-carbon (codex-P text; P-opus accepts it on its 2329-scope condition; Carbon agy, laptop worktree carbon6), 2331 boundary-influence (P-opus, Claude Fable 5.2), 2332 pinned-clusters (codex-P, Claude Opus 5.5); held P-opus crux (one text per model), neutral-seed (owner)
+[2026-12-07T13:39:27Z] 2331 done (BI not proved; collar response restated; K3 cluster expansion at r; P-opus rule: complete-cut and collar lines close); landed
+[2026-12-07T13:53:51Z] resume codex-P for brief-check-pinned-clusters
+[2026-12-07T13:54:25Z] 2332 done (H1 proved on G_ret, exact argument; F5: H1+H3+tail stronger than target; first unproved H3 on G_ret); landed e33c8830c; codex-P resumed for check brief (codex-P rule: H1 proof -> OpenAI targeted check)
+[2026-12-07T14:05:12Z] end codex-P check-brief rc=0
+[2026-12-07T14:06:57Z] codex-P wrote brief-check-pinned-clusters.txt (index update after 2332); 2333 check-pinned-clusters launched (laptop lrunc1, astra xhigh; row opened 5062a6282); 2330 Carbon still running
+[2026-12-07T14:18:49Z] end carbon 2330 rc=0
+[2026-12-07T14:20:03Z] resume codex-P for brief-check-crux-carbon
+[2026-12-07T14:20:32Z] 2330 Carbon done (E(r) open; claims cutoff-uniform tail/skeleton bounds; first unproved low-energy residual (3.7)); landed 53d7cecce; codex-P resumed for brief-check-crux-carbon
+[2026-12-07T14:23:38Z] 2333 done (H1 holds; H4 alone gives 2k trace on G_ret; F5 fails); recorded a639fa966; codex-P H4 brief queued after its 2330 check brief
+[2026-12-07T14:30:27Z] end codex-P check2330-brief rc=0
+[2026-12-07T14:30:40Z] resume codex-P for the H4 brief (after 2333)
+[2026-12-07T14:32:04Z] codex-P wrote brief-check-crux-carbon.txt; 2334 check-crux-carbon launched (laptop lrunc1, xhigh)
+[2026-12-07T14:41:01Z] end codex-P h4-brief rc=0
+[2026-12-07T14:42:25Z] codex-P wrote brief-periodic-return-tail.txt (index update after 2333); 2335 periodic-return-tail launched (Claude Fable 5.2 agent; row opened e3f03da6e)
+[2026-12-07T14:48:29Z] 2335 done (H4 not proved, no Wilson bound; diagnostics only; no follow-up per codex-P rule); landed
+[2026-12-07T14:50:53Z] start codex-Q
+[2026-12-07T14:51:29Z] 2334 recorded a50592ea0 (Carbon's two charges hold; (3.7) next per codex-P); wave P complete (2330-2335); launching Phase Q; start Q-opus (Claude agent)
+[2026-12-07T14:55:39Z] start carbon2-A
+[2026-12-07T15:12:25Z] Q-opus done (report saved verbatim by lead from transcript; 1 brief: crux, held for a model that has not run a crux; proposes gate tests G1-G3 and OD8)
+[2026-12-07T15:16:43Z] end codex-Q rc=0
+[2026-12-07T15:17:01Z] end carbon2-A rc=0
+[2026-12-07T15:17:02Z] start carbon2-B
+[2026-12-07T15:18:35Z] codex-Q done (1 brief: low-energy-complement, Anthropic, ready). Wave Q dispatched: 2336 low-energy-complement (codex-Q, Claude Opus 5.5; row 74cd70a43). Q-opus: (3.7) brief = crux text, model must not have run a crux (Opus 5.5 has not), gate tests G1-G3 proposed; run under bake-off. Held: Q-opus crux (new top model), neutral-seed (owner).
+[2026-12-07T15:30:44Z] 2336 landed (low-energy-complement, Opus 5.5): (3.7) not proved; twist identities + R_j lower bound PROVED; s=2 rejected ARGUED; routing of the ARGUED obstruction left to Phase R
+[2026-12-07T15:51:39Z] end carbon2-B rc=0
+[2026-12-07T15:51:39Z] carbon2 A-B done
+[2026-12-07T15:52:03Z] start neon-od (owner decisions, gemini-4-neon-xhigh)
+[2026-12-07T15:52:33Z] carbon2 A/B saved to committee/carbon2/{A,B}-carbon.md; worktree carbon-cmte2 removed; sent to owner unedited
+[2026-12-07T16:01:45Z] end neon-od rc=0
+[2026-12-07T16:03:48Z] neon-od applied as owner decisions (row 2337): Q1 (c) E(r) or N(r), E primary, neutral-seed not run; Q2 no OD7 repairs; Q3 no (C) repair, 2331 recorded as (BI); Q4 r free (and SA s); Q5 G1'/G2/G3 gate header for current-model proof briefs, checks + new-model crux exempt, max one per wave when the other synthesizer proposes none
+[2026-12-07T16:04:18Z] start codex-R
+[2026-12-07T16:04:54Z] Phase R launched: codex-R (laptop, run-codex-R.sh) + R-opus (Claude Opus agent). Prompts list rows 2336-2337, Carbon carbon2 A/B, Neon decisions.
+[2026-12-07T16:19:20Z] R-opus done (report saved verbatim by lead from transcript; 1 brief: crux, new-model crux run, held; no current-model proof brief, no check; s=2 obstruction: no check now, trigger in report §3)
+[2026-12-07T16:30:22Z] end codex-R rc=0
+[2026-12-07T16:31:35Z] codex-R done (2 entries: check brief-flat-flow-check ready, Anthropic; crux = byte copy of Q-opus crux, held). Wave R: 2338 cmter-check-flat-flow dispatched (Claude Opus 5.5, fresh; row 19e33128f). Held crux texts: R-opus brief-crux.txt and Q-opus/codex-R brief-crux.txt; one per model when an eligible top model is online; no current-model proof brief from either synthesizer.
+[2026-12-07T16:43:30Z] start grok-crux (row 2339, grok-4.7 xhigh)
+[2026-12-07T16:43:37Z] 2338 landed (3bd3f6a34): Claims 1-4 hold on paper; first unproved = I-target; codex-R rule 1: scalar allowance only, no follow-up. WAVE R COMPLETE. Grok 4.7 signed in (grok CLI); judged eligible new top model; 2339 crux run (R-opus brief-crux.txt) started 16:43Z.
+[2026-12-07T17:13:41Z] end grok-crux rc=0
+[2026-12-07T17:14:19Z] 2339 landed (Grok 4.7 crux): off-family corollary Phi2->inf on beta>=n^32 PROVED; E(r) neither proved nor refuted; 2 K3s; R-opus rule: record only. Crux texts held for the next new top model (none online).
+[2026-12-07T17:14:41Z] start codex-S
+[2026-12-07T17:14:55Z] Phase S launched: codex-S (laptop) + S-opus (Claude Opus agent), on rows 2338-2339. Codex laptop weekly 75% (resets Dec 10).
+[2026-12-07T17:26:58Z] S-opus done (report saved verbatim by lead from transcript; 1 brief: crux, held; no current-model proof brief, no check; proposes OD-S1 (pause phases until a trigger) and OD-S2 (Grok committee exercise))
+[2026-12-07T17:35:32Z] end codex-S rc=0
+[2026-12-07T17:35:55Z] start neon-od2 (owner decisions, gemini-4-neon-xhigh)
+[2026-12-07T17:35:59Z] codex-S done (1 entry: crux = byte copy of R-opus text, held; zero proof briefs, zero checks). WAVE S: nothing to dispatch. Held crux texts: S-opus brief-crux.txt (updated) vs codex-S copy of R-opus text (lead picks one per model). Owner questions OD-S1 (cadence), OD-S2 (Grok exercise), OD5 (yardstick classes) sent to Neon (run-neon-od2.sh) per owner standing instruction.
+[2026-12-07T17:44:54Z] end neon-od2 rc=0
+[2026-12-07T17:46:07Z] start grok2-A
+[2026-12-07T17:46:10Z] neon-od2 applied as owner decisions (row 2340, 049f2113f): OD-S1 (b) pause phases until a trigger, held crux = S-opus brief-crux.txt; OD-S2 yes, Grok 4.7 exercise once (run-grok2.sh, worktree grok-cmte2); OD5 yardstick records row 2194/2197 class with tolerances + no-handover caveat, 2195 off.
+[2026-12-07T17:58:44Z] end grok2-A rc=0
+[2026-12-07T17:58:44Z] start grok2-B
+[2026-12-07T18:07:17Z] end grok2-B rc=0
+[2026-12-07T18:07:17Z] grok2 A-B done
+[2026-12-07T18:07:34Z] grok2 A/B saved to committee/grok2/{A,B}-grok.md; A opened no record path; B read the worktree record and ~/Projects/Physics/AGENTS.md, no committee folder opened; worktree grok-cmte2 removed; sent to owner unedited. Enters a phase only under pause trigger 2 (row 2340).
+[2026-12-07T18:08:08Z] resume codex-S for the Grok G1' screen (row 2340 trigger 2)
+[2026-12-07T18:08:17Z] Grok exercise G1' screen: codex-S resumed (high) and S-opus resumed; each writes <dir>/screen-grok.md ending SCREEN: PASS/FAIL. Any PASS -> one phase (row 2340 trigger 2).
+[2026-12-07T18:09:23Z] S-opus screen: SCREEN: FAIL (S-opus/screen-grok.md). Waiting codex-S screen.
+[2026-12-07T18:11:18Z] end codex-S screen rc=0
+[2026-12-07T18:11:25Z] codex-S screen: SCREEN: FAIL (codex-S/screen-grok.md). Both screens FAIL -> Grok exercise enters no phase; committee stays PAUSED (row 2340). Nothing running.
+2026-12-08T02:15Z owner: "New math out by alpogee. See if it helps". Two releases found (2026-12-07): (1) exotic 4-sphere via Sp(1)^2xU(1)^2 monopole equations, Lean + outline + 259-pp write-up (github.com/manolesc/ExoticFourSphere); (2) alpo.ge statements_only.tar.gz, 41 Lean statement files, 41 sorry (abc/Vojta/Mordell/ERH). Copies ~/ym4d-lead/papers/alpoge-2026-12-07/. Lead read outline pp.1-13 + grep of both: classical PDE (Uhlenbeck compactness, eps-regularity, gluing) and arithmetic; no lattice-measure or QFT step seen. Luna reading row queued (item arxiv-scan/item-alpoge-2026-12-07.txt -> library/prior/alpoge-2026-12-07-luna.md) as the row-2340 trigger-(2) check. Committee stays PAUSED unless Luna names a concrete mechanism; then G1' screen by both synthesizers.
+2026-12-08T02:25Z owner, verbatim: "We might rebuild around the new work if needed". Lead treats this as a row-2340 trigger (3) (owner change of scope). Phase T prepared: prompt-T-{opus,codex}.txt (charter verbatim + logistics), run-codex-T.sh (astra max), folders T-opus/, codex-T/. Dispatch both when the Luna run (launched 02:14:27Z) has pushed library/prior/alpoge-2026-12-07-luna.md and the clone is pulled.
+[2026-12-08T02:26:12Z] start codex-T
+[2026-12-08T02:26:33Z] Luna row pushed 0a6487687: RESULT Source1 MECHANISM no LEAN-REUSE no; Source2 no/no (cites row 2222 gap-s4-lit-luna.md for the monopole method class). Phase T started: codex-T 02:26:12Z (astra max); Opus member started as fresh Agent.
+[2026-12-08T02:35:14Z] T-opus returned (writes blocked; lead saved report.md/index.md verbatim from transcript). Verdict: no rebuild; no briefs; recommends adding SA repo / alpo.ge / GitHub releases to daily scan.
+[2026-12-08T02:46:08Z] end codex-T rc=0
+[2026-12-08T02:47:18Z] codex-T returned (report.md, index.md, brief-crux.txt = byte copy of S-opus held text). Both members: no rebuild, no new brief, keep rows 2337/2340. Recorded FINISH row 2341 (b5b32e939, pushed). Committee stays PAUSED. Open: scan-scope difference (Opus: add SA repo/alpo.ge/GitHub; Codex: keep existing watch) relayed to owner, not applied.
+[2026-12-08T02:47:27Z] lead applied T-opus logistics rec: arxiv-scan item-template.txt now also checks SA repo commits, alpo.ge, GitHub releases (backup item-template.txt.bak-20261208).
+[2026-12-08T04:13:57Z] owner, verbatim: "Ok so how do we get past being stuck then? Alpogee was able to get all those proofs what is he doing better than us? Do that for our problem?" Phase U prepared: prompt-U-{opus,codex}.txt (charter verbatim + logistics quoting the owner and the exotic README), run-codex-U.sh (astra max), folders U-opus/, codex-U/. Codex laptop weekly 77% (resets Dec 10).
+[2026-12-08T04:13:57Z] start codex-U
+[2026-12-08T04:14:23Z] Phase U started: codex-U 04:13:57Z (astra max) + U-opus (fresh Claude Opus agent, prompt-U-opus.txt).
+[2026-12-08T04:29:18Z] U-opus returned (report.md write blocked; lead saved it verbatim from transcript). 4 briefs: kernel-seed (gated, interface), kernel-seed-check, campaign + campaign-check (both depend on owner amending rows 2337/2340). Waiting codex-U.
+[2026-12-08T04:47:29Z] end codex-U rc=0
+[2026-12-08T04:49:47Z] start neon-od3 (owner decisions, gemini-4-neon-xhigh)
+[2026-12-08T04:50:59Z] Phase U gate: kernel-seed and sparse-haar carry G1'/G2/G3 headers (one gated brief per synthesizer; cap not binding). Row 2342 recorded (1dd8c30c6). Dispatching 2343 cmteu-check-coarse-links (Claude Opus 5.5 agent) and 2344 cmteu-kernel-seed (Claude Fable 5.2 agent). Neon od3 (OD-U1 campaign amendment) running.
+[2026-12-08T04:51:09Z] 2343 and 2344 agents started.
+[2026-12-08T04:57:38Z] end neon-od3 rc=0
+[2026-12-08T04:58:32Z] neon-od3 applied as owner decision (row 2345): OD-U1 (c) two-stage campaign; Stage 1 only after 2344 + kernel-seed-check FAITHFUL and sparse-haar clears the Mini; Stage 2 only on OpenAI campaign-check pass.
+[2026-12-08T05:03:15Z] 2343 landed (cd833ea23): A HOLDS (pointwise, Haar-null lifts), B HOLDS; first unproved step unchanged (non-extensive fold bound). Lead Lean replay matches (12 axiom lines). codex-U rule: sparse-haar released -> row 2346 queued (lrunc1, astra max, 6 h).
+[2026-12-08T05:33:55Z] 2346 recorded (c489509b0): PROVED on paper (one model, unchecked, no Lean) |Delta_A|<=1/1000 for b<=n<=eta1 b^(4/3); fixed-density grid first unpaid term = signed higher-order sum (13). Resuming codex-U (high) to apply its own check rule.
+[2026-12-08T05:33:56Z] resume codex-U for its index rule after row 2346
+[2026-12-08T05:37:53Z] end codex-U update rc=0
+[2026-12-08T05:38:09Z] codex-U update: check due; brief-check-sparse-haar.txt (Anthropic). 2347 opened and dispatched (Claude Opus 5.5 agent).
+[2026-12-08T05:47:28Z] 2344 landed (c69afe421): seed stated in Lean; R-E kernel theorem su2_fixed_observable_gap_of_seed, no open Prop; lead recompiled 4 new modules (rc 0, axioms standard). 2348 kernel-seed-check launched on Mini repo2 (astra xhigh, 4 h).
+[2026-12-08T05:51:37Z] 2347 landed: all row 2346 claims HOLD (hand proofs; lead Lean replay matches, 15 axiom lines). First unproved step: (14) uniform under full-Haar deletions = (13) on full grid; plus 8/1000 complement.
+[2026-12-08T05:51:47Z] resume codex-U for its index rule after row 2347
+[2026-12-08T06:02:09Z] end codex-U update2347 rc=0
+[2026-12-08T06:03:20Z] codex-U update after 2347: one gated brief cut-hulls (OpenAI). Gate headers present; U-opus proposes none -> allowed. 2349 queued (lrunc1, astra max, 6 h). Laptop Codex weekly 80%.
+[2026-12-08T06:30:26Z] 2348 FAITHFUL recorded (8bcbaa0bd). Row 2345 condition met: 2350 campaign STAGE 1 dispatched (Claude Fable 5.2 agent, <=12 h, stop at CHECKPOINT 1).
+[2026-12-08T06:53:57Z] 2349 recorded: (B),(H),(J),(L),(M) proved on paper (one model); joined-vs-separate hull matching fails at bare weight; first unproved = summability (P) or signed term (S). Lead Lean replay ok (9 lines). Resuming codex-U for its check rule.
+[2026-12-08T06:53:59Z] resume codex-U for its index rule after row 2349
+[2026-12-08T06:56:54Z] end codex-U update2349 rc=0
+[2026-12-08T06:57:09Z] codex-U update after 2349: check due (Anthropic). 2351 dispatched (Claude Opus 5.5 agent).
+[2026-12-08T07:20:01Z] 2351 landed: all row 2349 estimates/implications HOLD; open = FloorConditions at every x_k on row 2338 table; checker ARGUED Q_F re-selection. Resuming codex-U for its further-proof rule.
+[2026-12-08T07:20:04Z] resume codex-U for its index rule after row 2351
+[2026-12-08T07:22:58Z] end codex-U update2351 rc=0
+[2026-12-08T07:23:16Z] codex-U update after 2351: no further brief (no transport of floor clauses to existing calibration; Q_F = fresh table, ARGUED). U-opus resumed to screen Q_F under row 2340 trigger 2 (screen-qf.md).
+[2026-12-08T07:24:39Z] U-opus screen Q_F: FAIL. Sparse-grid line paused (rows 2337/2340). Running: 2350 campaign Stage 1 only.
+[2026-12-08T07:38:56Z] 2350 landed (2301b4698): checkpoint 1, 4-node architecture kernel-checked; open SU(2) node B (crossover width), run judges no untried mechanism. 2352 checkpoint check launched (Mini repo2, astra xhigh).
+[2026-12-08T08:29:27Z] 2352: STAGE 2 NOT CERTIFIED (target faithful; item 3 fails first; no certified new SU(2) mechanism; positive control fails literal F). Campaign ends at checkpoint 1. Phase U complete; PAUSED (row 2340). Nothing running.
+[2026-12-08T10:26:04Z] owner link: math.uwaterloo.ca/~mrubinst/alpoge_41_statements/#st-ErdosSzemeredi (Rubinstein page, Draft 0.5 2026-12-07, notes by Claude/Codex/Gemini on the same alpo.ge statements_only release covered in Phase T row 2341). Entry 39 ErdosSzemeredi: sum-product in number fields, exponent h-1/(n+1), c=exp2^(9)(...); statement only, no proof; page says files not compiled. No YM/lattice/stat-mech entry among the 41. Not a row 2340 trigger; nothing dispatched. Page copy: lead scratch alp41/page.html.

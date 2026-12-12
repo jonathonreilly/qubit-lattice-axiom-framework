@@ -1,0 +1,80 @@
+Probe: a stiffness step for the SU(2) Wilson slab on an order-one coupling interval
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe attacks one inequality for the one-wall stiffness at order-one coupling. Small stiffness at
+physical size can supply the charged half of the team's remaining inequality, given a separate bridge
+lemma. Solve it: prove the inequality below on one interval, or find the coupling and box that show it
+false. Choose the method freely.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+THE OBJECTS
+
+- One-wall slab (library/cmteh-windowstep-astra62.md §1, L76-95): sites (t, x), 0 <= t <= d,
+  x in (Z/n)^3; lower-wall direction-1 links equal exp(theta X), X a unit imaginary quaternion; other
+  wall links 1, unless a far pin z is given. Weight prod_p exp(beta Re U_p), Re q = tr q / 2, Haar
+  measure. H_d = (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at 0; q_d = n H_d / d.
+- Charge formula (row 2235 Theorem 2, library/cmteg-shortstep-fable.md L59-89; checked by Codex in row
+  2255 with one correction, library/cmteh-checkwallcharge-astra62.md): H = (4d/3n) sum_j j(j+1) p_j
+  with p_j >= 0 the wall-holonomy character weights.
+- The step (S): H_{s'd} <= H_d - c min(H_d, 1) for a fixed ratio s', equivalently (1) of row 2253:
+  q_{s'd} <= (q_d / s') [1 - c min(1, 1/H_d)].
+
+WHAT IS ON FILE
+
+- The fixed-box short step is false at small stiffness for every fixed aspect (row 2235 Corollary 6,
+  checked in row 2255). Only wide boxes remain.
+- Row 2253 (Codex, rule 13 (g) repair of row 2235, unchecked): a fixed-thickness sufficient condition
+  (2); (S) PROVED on 1 <= beta <= 2 only for weak spatial plaquettes (a modified measure); the floor
+  lower bound (8), q_h >= c b^n, uniform in h >= 2; GUIDE Monte Carlo 15 of 18 favourable at order-one
+  beta (not a proof). Its first unproved step is (M) (L173-212): a uniform upper bound on the negative
+  integrated covariance of the two seam currents at fixed thickness, already on [1, 11/10].
+- Row 2248 (Codex, unchecked): an independent derivation of the leading coefficient 16 d n u^{3n};
+  a positive mixed covariance; the propagating odd weight 4 n^2 u^{nd}; the finite-height sharing test
+  (13) (library/cmteh-wallfloor-astra62.md §5, L205-217) and sufficient conditions (18). Its open step
+  is the signed sharing (13) on an order-one band.
+- Row 2246 (Claude Opus, unchecked): at weak coupling the decrement comes from non-Abelian commutator
+  vertices; U(1) has none.
+
+THE INEQUALITY
+
+Prove (S) for the homogeneous SU(2) Wilson slab on one interval [beta_1, beta_2] with beta_1 >= 1, for
+one fixed ratio s' and one c > 0, for all wide boxes (n >= A d with a fixed A) and all d in a range you
+state. (M) on [1, 11/10] or (13) on an order-one band would each give it; any other route counts.
+
+THE TASK
+
+1. Before any computation is read, write the criteria of a GUIDE (cheap falsifier), then run it. In
+   particular test (M) itself, which the row-2253 GUIDE did not sample. A finite or floating-point
+   computation is a guide, never a proof step.
+2. Prove (S) on one interval as above, or (M), or (13).
+3. If it fails, give the coupling, box and pin that break it, with an exact or certified computation.
+
+TESTS (fixed now)
+
+T1. Four-dimensional compact U(1): (S) must fail at weak coupling (no decrement). Name the step.
+T2. Strong coupling (beta <= 0.816): say what (S) and (M) give there.
+T3. The tall-slab floor (row 2253 (8)): say whether it enters the wide-box window you use.
+
+Kill rule. This line has had two rounds (rows 2235 and 2253, with row 2248 alongside). Under FINISH
+rule 13 (c), if this round ends without a proved lemma at a named coupling in [1, 11/10] or another
+named order-one interval, the line ends. A counterexample to (S) on wide boxes at order-one coupling is a
+K1 result and a full deliverable.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the counterexample, or the first unproved step
+exactly; T1-T3; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step.
+In that kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with
+the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof gives a stiffness descent inside the order-one window. With the slab-to-torus bridge (a separate
+probe) it gives the charged half of the thermal bound. A counterexample ends the stiffness descent on
+wide boxes. A model of another provider will check any result before anything builds on it.

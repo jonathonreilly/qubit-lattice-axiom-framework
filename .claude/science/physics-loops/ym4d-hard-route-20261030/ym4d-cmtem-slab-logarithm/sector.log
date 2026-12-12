@@ -1,0 +1,5 @@
+R6 image-sum kernels vs matrix inverse, h in (2,3,4,7), u in (0.003..12): max diff = 1.63e-13
+n=3 h=2: 26 sectors (q=+2). R4 max spectral diff (A_gf and K_D) = 1.24e-14; R5 max |FP combination - its theta=0 value| over theta in [-0.06,0.37] = 7.99e-15, max |d2/dtheta2| = 3.79e-11; per-sector F: max |h/2 d2 logdet A_temp - (P+B)| = 4.05e-10
+n=3 h=3: 26 sectors (q=+2). R4 max spectral diff (A_gf and K_D) = 1.24e-14; R5 max |FP combination - its theta=0 value| over theta in [-0.06,0.37] = 2.31e-14, max |d2/dtheta2| = 1.25e-10; per-sector F: max |h/2 d2 logdet A_temp - (P+B)| = 8.23e-10
+n=2 h=3: 7 sectors (q=+2). R4 max spectral diff (A_gf and K_D) = 1.07e-14; R5 max |FP combination - its theta=0 value| over theta in [-0.06,0.37] = 7.11e-15, max |d2/dtheta2| = 3.74e-11; per-sector F: max |h/2 d2 logdet A_temp - (P+B)| = 4.47e-10
+n=3 h=4: 26 sectors (q=+2). R4 max spectral diff (A_gf and K_D) = 1.95e-14; R5 max |FP combination - its theta=0 value| over theta in [-0.06,0.37] = 3.55e-14, max |d2/dtheta2| = 2.14e-10; per-sector F: max |h/2 d2 logdet A_temp - (P+B)| = 2.37e-09

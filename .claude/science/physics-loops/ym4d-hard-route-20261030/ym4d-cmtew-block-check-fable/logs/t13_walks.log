@@ -1,0 +1,10 @@
+max over even 16 <= t <= 200 of t^2 p_t(0) = 0.8065369899709239 (claim: <= 2)
+g_31 = 37020007777052297389333/75557863725914323419136 = 0.4899557233558395  matches submission: True
+gamma = 6.027750537383584  matches submission: True
+log(10241) = 9.234154550075438 < 37/4
+upper endpoint assembled = -0.34471708359635306  <= -344717/10^6: True  equals stated sum: True
+lower endpoint assembled = -24.96127142285511  >= -24961272/10^6: True
+checks: s_Z^2 >= s_E^2 + 2 i_*: True ; s_T^2 >= spin norm^2: True
+root prices: N <= (301481/250000)^2: True ; E_F <= (16489/500000)^2: True ; E_I E_A <= (11/100000)^2: True ; i_* = (sN + 14 sF)^2/4: True
+c_L from raw contractions: True
+rho exponent -2192580804481 < -2^40: True

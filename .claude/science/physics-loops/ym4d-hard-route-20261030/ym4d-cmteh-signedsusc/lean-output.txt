@@ -1,0 +1,8 @@
+1108a612f4bab77a4e208cd65834b6c982a07db7df2dc1a4d902da0490fdff83  SignedSusc2246.lean
+'SignedSusc2246.chartErrorExponent' does not depend on any axioms
+'SignedSusc2246.exclusionExponent' does not depend on any axioms
+'SignedSusc2246.finalExponents' does not depend on any axioms
+'SignedSusc2246.pathConstant' does not depend on any axioms
+'SignedSusc2246.piSqLtTen' does not depend on any axioms
+'SignedSusc2246.slopeGap' does not depend on any axioms
+exit=0

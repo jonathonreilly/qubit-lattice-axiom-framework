@@ -1,0 +1,11 @@
+h=2: #link-adjacent cell differences=20; equals {+-e_mu, e_mu-e_nu}: True
+h=3: #link-adjacent cell differences=20; equals {+-e_mu, e_mu-e_nu}: True
+h=2 D=6 periodic=True: active=288 after peeling=108 equals open-cube complex: True
+h=2 D=4 periodic=False: active=192 after peeling=60 equals open-cube complex: True
+h=2 D=6 periodic=False: active=288 after peeling=96 equals open-cube complex: True
+h=3 D=9 periodic=True: active=1458 after peeling=810 equals open-cube complex: True
+h=3 D=6 periodic=False: active=972 after peeling=486 equals open-cube complex: True
+h=3 D=9 periodic=False: active=1458 after peeling=756 equals open-cube complex: True
+h=4 D=12 periodic=True: active=4608 after peeling=3024 equals open-cube complex: True
+h=4 D=8 periodic=False: active=3072 after peeling=1872 equals open-cube complex: True
+h=4 D=12 periodic=False: active=4608 after peeling=2880 equals open-cube complex: True

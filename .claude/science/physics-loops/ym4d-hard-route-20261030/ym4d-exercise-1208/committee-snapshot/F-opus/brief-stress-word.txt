@@ -1,0 +1,31 @@
+Probe: a second field in the gap chain, the traceless stress component T_11 - T_22
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+WHY
+A gap for the scalar tr F^2 alone is not the full gap. Tensor a massive theory with an independent massless one: every scalar moment is unchanged, but the full Hamiltonian has spectrum down to zero. The team's finite-volume inputs bound every neutral state: Lemma BR uses "the full untwisted thermal sum" (LANE/ym4d-term/GapChain/CubicSeed.lean L105-108). The restriction to tr F^2 enters in the continuum layer and in the consumer. So the same input may give a gap for more fields, if their continuum moments exist along the same subsequence.
+
+THE CHAIN
+- The consumers conclude HasMassGap and HasUniqueVacuum for centredOf S, the centred tr F^2 family of the release's limit (LANE/lean/gapchain/GapChain/Offset.lean L701-707; LANE/ym4d-term/GapChain/CubicSeed.lean L213-219).
+- The two-window theorem in LANE/lean/gapchain/GapChain/Stage3b.lean accepts linear combinations of words built from time-layer insertions. WordFamily (Stage3b.lean L24-30) takes marks of type LayerMark (Stage3.lean L4981: functions of two adjacent spatial slices and the temporal links between them) that are CentreBlind (Stage3.lean L3693).
+- Face marks with centre-blindness proofs exist: spatialFaceMark (Stage3.lean L3737) and temporalFaceMark (Stage3.lean L3752).
+- Build facts: the chain needs Mathlib and the release. It is pinned to Lean 4.33.1 and Mathlib 0df444a3 (LANE/lean/gapchain/RECEIPT-3b.md). Row 1691 rebuilt it in a sandbox against the release fixture on the Mac mini; its note gives the recipe and the toolchain path (LANE/library/lean-gap-chain-purio-repro-opus.md). In that build the process tree peaked at about 7.0 GB resident memory and 4.5 GB footprint. The appendix's plain lean command is for exact finite computations; a chain build follows row 1691's recipe. Run a chain build only when no other Lean job runs on the Mini.
+
+THE FIELD
+With direction 4 as Euclidean time, T_11 - T_22 = F_13^2 + F_14^2 - F_23^2 - F_24^2 (the F_12^2 terms cancel). On the lattice take the oriented plaquette energies E_13 + E_14 - E_23 - E_24. E_14 and E_24 are temporal (electric) plaquettes. Exchanging axes 1 and 2 flips the sign, so in an axis-symmetric state the field does not mix with the identity.
+
+THE TASK
+1. Define the field, and its mixed positive-time words with the scalar, as WordFamily data. Check the time-reflection rule for temporal plaquettes. Check the word cost (the norm budget of WordFamily) as the spatial volume grows.
+2. State exactly which continuum input the extension needs: joint limits of mixed moments along the same subsequence; a nonzero limiting reflected norm; a normalization fixed by the translation Ward identity. Say whether the release or OpenAI's construction supplies each item, from their statements (row 1449 reads the release; row 2062 reads OpenAI's construction).
+3. Lean: extend the two-window theorem and the consumer to the new words. Report exactly which statement the kernel checked, with the #print axioms output.
+4. If the field has zero limiting reflected norm, or fails the reflection rule, report it and stop the Lean work.
+
+DELIVERABLE
+The definitions. The reflection and cost checks. The list of continuum inputs, each with its source or marked missing. The Lean statements built, with their axioms. What remains open.
+
+HOW THE RESULT WILL BE USED
+It says whether the team's gap theorem extends to a second field from the same finite-volume input, and which existence work the full field content still needs. Hypercubic symmetry alone does not give O(4): a 45-degree rotation in the (1,2) plane must carry T_11 - T_22 to plus or minus 2 T_12. That test is later work.

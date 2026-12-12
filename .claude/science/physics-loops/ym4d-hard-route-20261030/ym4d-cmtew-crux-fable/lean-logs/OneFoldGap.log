@@ -1,0 +1,19 @@
+'GapChain.KernelSeed.su2_fixed_observable_gap_of_oneFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+       85.71 real         4.40 user        17.06 sys
+          7827587072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              472779  page reclaims
+              391376  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               22688  voluntary context switches
+              367165  involuntary context switches
+          4272063702  instructions retired
+          1718361329  cycles elapsed
+           137043592  peak memory footprint

@@ -1,0 +1,5 @@
+Attempted remote memory preflight for the row 2201 Lean 4.36.0 scratch replay.
+SSH exit status 255. Endpoint identifiers redacted.
+ssh: remote connection: Operation not permitted
+No free-memory reading was returned. No remote job was started.
+New theorem axiom output (verbatim): no output.

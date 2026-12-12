@@ -1,0 +1,31 @@
+R2290.lean:131:71: warning: exponent 269 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'R2290.boundary_potential' does not depend on any axioms
+'R2290.improved_potential' does not depend on any axioms
+'R2290.improved_ratio' does not depend on any axioms
+'R2290.margin_two_sources' does not depend on any axioms
+'R2290.margin_projection' does not depend on any axioms
+'R2290.margins_exceed_ball' does not depend on any axioms
+'R2290.lipschitz_sq' does not depend on any axioms
+'R2290.jbits_ok_sharp' does not depend on any axioms
+'R2290.jbits_ok_2273' does not depend on any axioms
+'R2290.threshold_sharp' does not depend on any axioms
+'R2290.threshold_2273' does not depend on any axioms
+        5.36 real         4.97 user         0.21 sys
+          1240678400  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               79000  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1294  involuntary context switches
+         60978479892  instructions retired
+         22577889665  cycles elapsed
+           902537424  peak memory footprint
+rc=0

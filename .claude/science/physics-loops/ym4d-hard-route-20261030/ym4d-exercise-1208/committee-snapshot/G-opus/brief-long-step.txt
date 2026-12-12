@@ -1,0 +1,159 @@
+Probe: the four-dimensional long step on a class of measures that the step reproduces
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap. This
+probe attacks one inequality on the path to the gap. Prove it, or show exactly where and why it fails.
+
+What exists. Two constructions of continuum limits are public. Neither proves a gap. The
+Sussman-Alpoge release takes the volume limit first along a calibrated SU(2) trajectory and carries
+the field tr F^2. OpenAI's construction takes the mesh limit first at each volume and carries all
+local fields, a stress tensor and an operator product expansion. The team's Lean chain turns one
+finite-volume lattice inequality on the release's trajectory into a mass gap for the release's scalar
+sector (LANE/ym4d-term/GapChain/CubicSeed.lean L169-219). That lattice inequality is open. One route to
+it lowers a stiffness across scales. This probe is the central step of that route.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use
+against the primary file.
+
+THE OBJECT
+
+- Wilson weight: prod over plaquettes of exp(beta (tr U_p / 2 - 1)), normalized Haar measure on links.
+- Calibration: a_K = L^-K with L >= 13 odd; beta_K = betaAt L M K g0, the release's calibrated
+  coupling; beta_K / (K log L) -> g1 = 11/(3 pi^2) = 0.37151 (LANE/lean/gapchain/GapChain/PurIo.lean;
+  library/gap-p4-band-carbon.md section 5.2).
+- One-wall stiffness (library/gap-p4-band-carbon.md L91-104, L131-150). Take the slab
+  {0, ..., d} x (Z/nZ)^3 in lattice units. Fix every spatial link on the two walls. On the wall j = 0
+  the links in spatial direction 1 equal exp(theta X), X = i sigma_3, and the links in directions 2
+  and 3 equal 1. On the wall j = d every spatial link equals 1. Integrate all other links. Call the
+  integral Z_d(theta). Put H(d, n; beta) = (d/n^3) d^2/dtheta^2 [-log Z_d(theta)] at theta = 0. At
+  d = n = 1 it equals beta.
+- Proved and checked by a model of a second provider (row 2082, library/gap-p4-band-carbon-check-
+  astra62.md sections 1-2): H(1, n; beta) <= beta; the first theta-derivative vanishes; the exact
+  sewing identity H(d) - H(sd) = (d/n^3)[u_d(1) - s E_P u_d(z)], where P is the law of the cut slice z
+  at height d inside the slab of height sd (row 2078, Theorem 3.2, (3.6)).
+- Composition (row 2078 Theorem 5.2, corrected in row 2082 section 5, L77-112). Suppose that on one
+  fixed spatial box the stiffness falls by kappa log s per step of ratio s, with kappa > (2/3) g1,
+  until it reaches a fixed value; suppose an exit and a UV carry hold. Then the Lean chain gives the
+  gap. The margin (2/3) g1 comes from the composition: the box side grows like exp(beta_K / kappa),
+  and the carry absorbs that only if kappa > (2/3) g1.
+- Where this probe sits. Write the band in three clauses with fixed constants h1 (may be large) and
+  eps0 > 0: (1) a long step while H >= h1; (2) a short step H -> H - c min(H, 1) while
+  eps0 <= H <= h1; (3) an exit below eps0. Clauses (2) and (3) are other probes. The short steps cost a
+  cutoff-independent factor in box side, so the composition above survives this split (ARGUED by the
+  committee, not checked).
+
+THE QUESTION
+
+Prove clause (1) on a class of measures that the step itself reproduces, so that the step can be
+iterated from the bare start H <= beta_K down to the fixed value h1.
+
+THE TASK
+
+1. Define a class C of SU(2) lattice gauge measures on slabs or cells. C must contain the homogeneous
+   Wilson slabs at the calibrated couplings. C must be closed under the conditioning your step uses.
+   Any definition is allowed: cells with prescribed boundary links, cells averaged under one ambient
+   Gibbs law, or anything else you can justify.
+2. Prove: there are an integer s >= 2 and constants h1, C and kappa > (2/3) g1 + C/log s such that,
+   for every member of C, every height d and every spatial side n >= s d: if H <= h at height d with
+   h >= h1, then H <= h - kappa log s + C at height s d, and the measures your step produces are again
+   in C. C must not depend on d, n, beta or the cutoff. State every constant.
+3. Minimum deliverable, if item 2 is out of reach. Prove one interacting decrement for the homogeneous
+   Wilson slab at a named coupling: for beta >= beta0 (named), heights 2 <= d <= D(beta) (named) and
+   every even n >= s d, H(s d, n; beta) <= H(d, n; beta) - kappa log s with kappa > (2/3) g1. Or prove
+   the bound (21) of row 2212 (library/cmte-slabkernel-astra62.md L433-450) on a named range. Under
+   FINISH rule 13 (c) this is the least result that keeps this line alive.
+4. Run the tests marked F1-F3 first, with the criteria fixed below, before the proof attempt. Spend at
+   most about 20 percent of the run on obstructions, unless an obstruction is your result.
+5. Preferred form: state the result for every coupling in a window around beta_K, for example
+   [beta_K - c, beta_K + c]. A second construction uses couplings that depend on the volume (row 2208,
+   item P2). If your proof needs the exact beta_K, say why.
+
+BACKGROUND (facts on file; use, check or ignore them)
+
+- Gaussian order. Found by both providers in independent derivations (rows 2212, 2198, 2218); not
+  checked line by line; you may challenge any item. The best leading fraction of g1 log s per step on
+  n >= s d is 1. A response confined to spatial radius 4h+6 keeps at least 0.695 of g1 log 2 in the
+  wide-doubling limit (row 2212 (16a)). Ranges below about 0.71 b d / log b fail (row 2198,
+  numerical). A doubling that ends at a cube gains less than 13/80, below (2/3) g1 log 2 (row 2212
+  (16c)). The cube value lies about 0.42 above the wide value, so a last step into a cube needs a
+  ratio of about 28 or more (row 2218 section 9, numerical). Tall slabs (d > n) fail through a constant
+  sector 4 d^3/(5 n^3) (row 2212 (18)).
+- Interacting order (unchecked). No decrement at any height d >= 2 is proved (row 2218). Row 2212
+  reduces the weak-coupling step to a uniform bound (21) on a signed remainder. Row 2218 proves an
+  exact transported-frame twist identity (Theorem A) and a ceiling H(D) = (D/n^3){one-point terms} -
+  (D/n^3) Res(W) with Res(W) >= 0 (Theorem B). A proof through that ceiling must evaluate one-point
+  terms whose leading parts cancel from order D^3 to order D; the moment bound beta E|Im E|^2 <= C t
+  for its transported frame links is open. Row 2218 also proves a crude ceiling
+  H(D) <= beta + (8/3) D^2 (D^2 - 1)(9 log beta + 40), uniform in n (Proposition F). A check of
+  Theorems A, B and Proposition F by a model of another provider is scheduled. Until it reports, treat
+  them as unchecked.
+- Second cut. Found by both providers, unchecked. With a response that keeps the cut fixed, the
+  matched-pin gain is a tautology (row 2218 section 7). In two dimensions the reflected matched-pin
+  gain averages to zero (row 2204). Row 2218 argues that a response that does decrease must move the
+  cut, and then meets an interface commutator term at the second cut. You may challenge this.
+- Two dimensions. OpenAI's 2D O(4) and O(3) preprints (unrefereed) give a proof of a gap at every
+  coupling by an induction on scales. Readings by both providers (rows 2200, 2204, 2215, 2219) found
+  the chain sound, with corrections; its estimates (3.28) and (3.45) were not re-derived. The induction
+  carries only upper bounds on a stiffness. It writes the stiffness exactly as v|A|^2 - Var J(A) and
+  bounds Var J below by Cauchy-Schwarz against an adjoint divergence. The numerator is an exact Ward
+  identity, in which the non-Abelian rotation contributes a factor two. The denominator uses a Hessian
+  upper bound on a good event, moment bounds and a weighted current estimate (row 2200,
+  library/cmte-spintemplate-astra62.md L36-125). Its long step gains (log l)/pi - C. Its closure class
+  can be a positive-excess class under one ambient Gibbs law (rows 2204, 2215). Signed-mean and
+  first-law-only classes fail (rows 2204, 2215; row 2215 gives a finite counterexample). The 2D crude
+  bound on exceptional parents, H_Q <= bI, has no 4D counterpart on file. O(2) loses the bracket
+  numerator, so the 2D gain is non-Abelian.
+- The one-wall twist is the twisted boundary condition of a global rotation of the wall-to-wall
+  transporter, an SU(2)-valued field on the 3D wall (row 2218 section 9, ARGUED there).
+- Rough pins. On the full-face auxiliary tower of row 2071, the supremum over pins of a related
+  Hessian is at least b (N_t - 1)(N_t - 2)/36 (row 2078 Theorem 2.2; checked by Codex in row 2082
+  section 6). That Hessian differs from the one a pinned-cell class would use (row 2204 L210), but a
+  class defined by a bound for all pins must face it.
+- Checked elsewhere and closed: the Bakry-Emery curvature of the Wilson measure is 1 - 8 beta,
+  negative above 1/8 (rows 812 and 815; closed as K1 for that input in FINISH, kill list of rows
+  2092-2114).
+- Tools. Rows 2198, 2212 and 2218 left scripts for exact finite Gaussian sums in LANE/ym4d-slab-fable/,
+  LANE/ym4d-cmte-slabkernel/ and LANE/ym4d-wilsonsew/. Row 2207 (a check) says that a finite-slab
+  benchmark must be the exact finite Gaussian sum on its own lattice, not g1 log s or a continuum
+  fraction.
+
+TESTS (run first; criteria fixed now)
+
+F1. Gaussian GUIDE of your method. Before the proof, compute the decrement that your method
+    guarantees at Gaussian (one-loop) order, as an exact finite sum on the lattice. Use the step ratio
+    and geometry you will use, including the last step into the final box if your composition has
+    one. Use heights d in {2, 4, 8} at least, and the largest you can compute, with n >= s d. Pass: at
+    least (2/3) g1 log s + 0.01 on every computed box, with no downward trend that crosses the
+    threshold inside or just beyond the computed range. Direction: if your method proves an upper
+    bound on H, its Gaussian value is a lower bound on what the method can deliver. A pass shows room
+    for your method at Gaussian order. A fail shows no room for your method and refutes nothing else.
+    On a fail, report "no room for this method at Gaussian order" and stop the proof part.
+F2. U(1). Apply the same method to four-dimensional U(1) at large beta. It must not give a decrement
+    that grows like log s: the Coulomb phase keeps its stiffness, and in row 2218 every gain term
+    vanishes for U(1). If your method gives such a decrement for U(1), the method is wrong.
+F3. Five dimensions. At Gaussian order in five dimensions, the per-step decrement must tend to zero as
+    d grows. If your method gives a d-independent positive decrement there, the method is wrong.
+F4. Closure (after the proof). Show in writing that the measures your step produces lie in C. If C is
+    defined by a bound for all pins, show that rough pins do not break it.
+
+Kill rule. If F1 fails, or F2 or F3 shows the method wrong, this method stops (kind K3 or K1; say
+which). If F1-F3 pass and you prove no lemma of item 2 or item 3 at a named coupling, report the first
+unproved step exactly. A second round may follow. Two rounds without such a lemma end the line (FINISH
+rule 13 (c)).
+
+DELIVERABLE
+
+A note that gives: the class C; the step inequality with every constant; F1-F4 with numbers; proofs
+labelled as the appendix asks; and a RESULT line. If a finite computation is a proof step, prove it in
+the Lean 4.36.0 kernel. In that kernel, decide does not reduce comparisons of rational numbers: state
+them over Nat or Int with the denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proved step on a class that it reproduces is the engine's long step. With a short step through
+order-one stiffness and an exit, it would give the lattice inequality that the Lean chain turns into a
+gap. A model of another provider will check any proof before anything builds on it. A failure with an
+exact first failing step tells the team which method to drop.

@@ -1,0 +1,35 @@
+L 0 pc 0 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 1 pc 0 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 2 pc 1 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 3 pc 1 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 4 pc 2 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 5 pc 2 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 6 pc 3 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 7 pc 3 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 8 pc 4 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 9 pc 4 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 10 pc 5 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 11 pc 5 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 12 pc 6 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 13 pc 6 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 14 pc 7 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 15 pc 7 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 16 pc 8 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 17 pc 8 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 18 pc 9 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 19 pc 9 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 20 pc 10 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 21 pc 10 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 22 pc 11 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 23 pc 11 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 24 pc 12 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 25 pc 12 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 26 pc 13 ax 0 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 27 pc 13 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 28 pc 14 ax 1 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 29 pc 14 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 30 pc 15 ax 2 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+L 31 pc 15 ax 3 words 1135320 marks 179 ZERO 0 0 0 0 48 0 8 0 720 0 5616
+DISTINCT 178 MAXIMAL 2
+V 0 0 0 0 16 0 16 0 232 0 1976
+V 0 0 2 0 0 0 32 0 144 0 1210

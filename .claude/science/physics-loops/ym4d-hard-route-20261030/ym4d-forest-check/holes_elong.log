@@ -1,0 +1,8 @@
+L=(26, 26, 26, 80) seed=11 colour=0: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1374916, 2: 1335472} min_diffaxis_middist=4.0 S2fail=0
+L=(26, 26, 26, 80) seed=11 colour=1: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1371140, 2: 1337360} min_diffaxis_middist=4.0 S2fail=0
+L=(26, 26, 26, 80) seed=11 colour=2: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1396520, 2: 1324670} min_diffaxis_middist=4.0 S2fail=0
+L=(26, 26, 26, 80) seed=11 colour=3: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1401124, 2: 1322368} min_diffaxis_middist=4.0 S2fail=0
+L=(80, 26, 26, 26) seed=12 colour=0: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1370336, 2: 1337762} min_diffaxis_middist=4.0 S2fail=0
+L=(80, 26, 26, 26) seed=12 colour=1: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1413204, 2: 1316328} min_diffaxis_middist=4.0 S2fail=0
+L=(80, 26, 26, 26) seed=12 colour=2: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1380716, 2: 1332572} min_diffaxis_middist=4.0 S2fail=0
+L=(80, 26, 26, 26) seed=12 colour=3: holes=44954 badfaces=269724 multi_hole_faces=0 liftfail=0 violA=0 maxB=2 hist={1: 1368228, 2: 1338816} min_diffaxis_middist=4.0 S2fail=0

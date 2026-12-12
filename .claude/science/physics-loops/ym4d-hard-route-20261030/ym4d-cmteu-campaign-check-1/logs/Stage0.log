@@ -1,0 +1,21 @@
+/Volumes/SANDISK SSD/lean-replay/r2352/src/GapChain/Stage0.lean:127:8: warning: declaration uses `sorry`
+/Volumes/SANDISK SSD/lean-replay/r2352/src/GapChain/Stage0.lean:145:8: warning: declaration uses `sorry`
+/Volumes/SANDISK SSD/lean-replay/r2352/src/GapChain/Stage0.lean:252:8: warning: declaration uses `sorry`
+/Volumes/SANDISK SSD/lean-replay/r2352/src/GapChain/Stage0.lean:275:8: warning: declaration uses `sorry`
+'GapChain.centreShift_measurePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.centreTranslation_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.twistedPartition_untwisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.neutralTail_of_rankOneAtTime' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.neutralPhysicalSeed_of_mNeutral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.kappaSeed_of_neutralPhysicalSeed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.MNeutralAll.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.HasMassGap.uniqueVacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.gapRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.massGap_of_expClusters' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.kappaSeedAlong_of_mNeutral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.expClusters_of_kappaSeed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.expClusters_of_mNeutral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.massGap_of_mNeutral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GapChain.fixedObservableContinuum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.FixedObservableWitnesses.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapChain.su2_fixed_observable_gap_of_mNeutral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

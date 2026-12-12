@@ -1,0 +1,13 @@
+massive L=5 log fold 0.00965280034751, mixed corner 0.019305600695, covariance integral 0.019305600695
+site log fold shift 0, mixed shift 0
+component log fold shift 0.559615787935, mixed shift 1.11923157587
+massive L=8 log fold 0.000393388745087, mixed corner 0.000786777490175, covariance integral 0.000786777490174
+site log fold shift 0, mixed shift 0
+component log fold shift 0.559615787935, mixed shift 1.11923157587
+spin L=5 single-step=0.3 x=0.00243 fold=1.0048599713 mixed=0.00969639953194
+spin L=5 single-step=0.9 x=0.59049 fold=1.87565720997 mixed=1.25791821998
+spin L=5 single-step=0.999 x=0.995009990005 fold=1.99998748762 mixed=1.3862818487
+spin L=5 single-step=1 x=1 fold=2 mixed=1.38629436112
+site log fold shift 1.11022302463e-16, mixed shift 2.22044604925e-16
+component log fold shift 0.559615787935, mixed shift 1.11923157587
+peak resident bytes 27803648

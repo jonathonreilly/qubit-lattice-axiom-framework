@@ -1,0 +1,58 @@
+Probe: prior work on crossing order-one coupling by a stiffness induction
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute; the team works first on SU(2). The team is starting a new path: a four-
+dimensional version of the induction that OpenAI's 2D O(4) and O(3) preprints (unrefereed) use to
+prove a gap at every coupling. In four dimensions the twisted quantity is a one-wall twist of the SU(2) lattice gauge
+field, and its order-parameter field is the wall-to-wall transporter, an SU(2)-valued field on a 3D
+wall. The team's rule is to search the literature before working on a new path. This probe is that
+search. It is reading, not proving.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/; prior
+readings are in LANE/library/prior/ where present. Before you read a source, search the record for it
+(grep -ril '<author or title>' LANE/library LANE/FINISH.md). Many classic sources are already read
+there (for example Tomboulis 2007 with Ito and Seiler 2008, Tomboulis and Yaffe 1985, Borgs and Seiler
+1983, Balaban). Cite the record's reading instead of reading again, unless the question below needs a
+passage that reading does not quote.
+
+THE QUESTIONS
+
+Q1. Variance lower bounds from Ward identities. Which published papers or preprints bound a twist
+    response, helicity modulus or spin stiffness from above across scales, using only upper bounds on
+    the measure and exact Ward or bracket identities? Cover non-Abelian lattice spin models in any
+    dimension and lattice gauge theories in dimension three or four. Include OpenAI's 2D O(4) (September
+    2026) and O(3) (October 2026) preprints and any later version or follow-up, and the independent 2D
+    result of Ding, Huang and Yang (row 2200 cites it as "DHY, Theorem 1.1"). For each source: the exact
+    statement, its dimension and group, and whether the induction step is proved, sketched or assumed.
+Q2. From a small twist response to clustering without correlation inequalities. Which results pass
+    from a small twist free energy, helicity modulus, or 't Hooft or vortex free energy to exponential
+    clustering, a mass gap, or a finite-size criterion in a lattice gauge theory, without ferromagnetic
+    (GKS, FKG, Ginibre) inequalities? State each result's hypotheses exactly.
+Q3. The transporter field. Which rigorous results describe the effective three-dimensional model of
+    Polyakov lines or wall-to-wall transporters of a four-dimensional lattice gauge theory: its
+    couplings, their locality and sign, or its order and disorder?
+Q4. A candidate counterexample. For the SU(2) lattice action with fundamental and adjoint terms: what
+    is established, and by which method, about the endpoint of its first-order bulk transition line,
+    the scalar glueball mass there, and the string tension there? (The committee RECALLS Bhanot and
+    Creutz 1981 and Heller 1995; verify or correct this.)
+
+THE TASK
+
+Answer Q1-Q4 from primary texts. For each source give the full reference, a link, the exact statement
+used (with theorem, page and equation numbers), and the label PROVED in the source, SKETCHED or
+ASSUMED. Say which sources the record already covers and where. Report negative findings plainly ("no
+source found for Q3 after searching X, Y, Z"). Use open sources only; no paywalled or sign-in sites.
+Put each download in its own empty folder in your scratch area and do not commit any paper.
+
+DELIVERABLE
+
+A reading note with one section per question, a table of sources (reference, question, statement,
+label, already in the record or not), and a RESULT line that says, per question, what exists and
+what does not.
+
+HOW THE RESULT WILL BE USED
+
+The answers go into the "What exists" sections of the team's next proof briefs on this path, so that
+no proof attempt redoes published work, and so that a published counterexample stops a wrong attempt
+early.

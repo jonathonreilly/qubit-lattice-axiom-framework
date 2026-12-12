@@ -1,0 +1,15 @@
+D=8 x=0.01: U=0.075254  (1/2)intCov(m0,m1)=0.019801  fold=0.019801  ratio U/fold=3.801 CS=True
+D=8 x=0.1: U=0.409864  (1/2)intCov(m0,m1)=0.180670  fold=0.180670  ratio U/fold=2.269 CS=True
+D=8 x=0.5: U=0.728468  (1/2)intCov(m0,m1)=0.587787  fold=0.587787  ratio U/fold=1.239 CS=True
+D=8 x=0.9: U=0.696372  (1/2)intCov(m0,m1)=0.690381  fold=0.690381  ratio U/fold=1.009 CS=True
+D=8 x=0.99: U=0.693199  (1/2)intCov(m0,m1)=0.693122  fold=0.693122  ratio U/fold=1.000 CS=True
+D=32 x=0.01: U=0.283242  (1/2)intCov(m0,m1)=0.019801  fold=0.019801  ratio U/fold=14.305 CS=True
+D=32 x=0.1: U=0.873233  (1/2)intCov(m0,m1)=0.180670  fold=0.180670  ratio U/fold=4.833 CS=True
+D=32 x=0.5: U=0.860530  (1/2)intCov(m0,m1)=0.587787  fold=0.587787  ratio U/fold=1.464 CS=True
+D=32 x=0.9: U=0.700602  (1/2)intCov(m0,m1)=0.690381  fold=0.690381  ratio U/fold=1.015 CS=True
+D=32 x=0.99: U=0.693249  (1/2)intCov(m0,m1)=0.693122  fold=0.693122  ratio U/fold=1.000 CS=True
+D=128 x=0.01: U=0.467451  (1/2)intCov(m0,m1)=0.019801  fold=0.019801  ratio U/fold=23.608 CS=True
+D=128 x=0.1: U=1.135590  (1/2)intCov(m0,m1)=0.180670  fold=0.180670  ratio U/fold=6.285 CS=True
+D=128 x=0.5: U=0.913477  (1/2)intCov(m0,m1)=0.587787  fold=0.587787  ratio U/fold=1.554 CS=True
+D=128 x=0.9: U=0.702119  (1/2)intCov(m0,m1)=0.690381  fold=0.690381  ratio U/fold=1.017 CS=True
+D=128 x=0.99: U=0.693265  (1/2)intCov(m0,m1)=0.693122  fold=0.693122  ratio U/fold=1.000 CS=True

@@ -1,0 +1,7 @@
+  rep 32 type 185 weight 4 secs 336.0
+R = 5 mode lsq
+own trial:  T = -0.602490226  N = 1.454140022  N_I = 13.795412574  E_F = 1.085465e-03  E_I = 5.145406e-03  E_A = 1.742105e-06
+submission: T = -0.602491756  N = 1.454250330  N_I = 13.795902973  E_F = 1.087516e-03  E_I = 5.147746e-03  E_A = 2.332920e-06
+trace price: Re<tr C'A> in [-0.603816, -0.601165]  (half-width 1.325e-03)
+quadratic price: |C'F|^2/4 <= 0.694828   (lower trial value N/4 = 0.363535)
+float upper endpoint for J_ell: -0.094954 ; for J_perp: -0.098667 ; for J: -0.345338

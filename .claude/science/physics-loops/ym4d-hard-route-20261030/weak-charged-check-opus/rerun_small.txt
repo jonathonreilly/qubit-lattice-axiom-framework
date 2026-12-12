@@ -1,0 +1,22 @@
+Sun Nov 29 22:26:04 UTC 2026
+N=4 full=False nodes=16 point=None
+integer endpoint sums (charged low, high; neutral low, high): 814719152 878477745 379095948 379342879
+common divisor: 1600000000
+charged: 50919947/100000000 175695549/320000000
+neutral: 94773987/400000000 379342879/1600000000
+seconds: 1.31
+Guard: effective nice 10; peak RSS 99139584 bytes; child exit 0.
+Sun Nov 29 22:26:06 UTC 2026
+N=8 full=False nodes=256 point=None
+integer endpoint sums (charged low, high; neutral low, high): 13234656792 14285981244 6063724448 6067803314
+common divisor: 25600000000
+charged: 1654332099/3200000000 3571495311/6400000000
+neutral: 189491389/800000000 3033901657/12800000000
+seconds: 20.52
+Guard: effective nice 10; peak RSS 101974016 bytes; child exit 0.
+Sun Nov 29 22:26:27 UTC 2026
+grid 8 resume_at 0 of 256
+grid 8 nodes 256 sums 13234656792 14285981244 6063724448 6067803314 divisor 25600000000
+intervals 1654332099/3200000000 3571495311/6400000000 189491389/800000000 3033901657/12800000000 seconds 5.15
+Guard: effective nice 10; peak RSS 88358912 bytes; child exit 0.
+Sun Nov 29 22:26:33 UTC 2026

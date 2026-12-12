@@ -1,0 +1,111 @@
+Check: does the Sussman-Alpoge Lean release give a bounded pressure defect at one small physical side?
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This brief asks for a check of one result, not for a new proof of the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file.
+
+THE RESULT UNDER CHECK
+
+Row 2299, library/cmtek-uvanchor.md (Claude Fable 5.2; no other model has checked it). Guide files:
+LANE/ym4d-cmtek-uvanchor/. Read the whole note (377 lines).
+
+- The quantity. Phi_2(D; beta) = 16 log Z(D^4) - log Z((2D)^4), with Z the periodic SU(2) Wilson
+  partition function, weight prod_p exp(-beta(1 - Re tr U_p/2)), Haar probability on every link.
+- Theorem A (§4). There is L0 such that for every odd L >= L0 there are M and delta > 0 such that for
+  every g0 in (0, delta) there are K0, n_* and S_0 < infinity with
+  0 <= Phi_2(n L^K; betaAt(L, M, K, g0)) <= S_0 n^4 for every integer n with L | n and n >= n_*, and
+  every K >= K0. The note calls this the ultraviolet anchor.
+- The proof (§4, steps 1-7) assembles statements (L1)-(L8) of the Sussman-Alpoge Lean release at
+  commit 3932084a9b82 (§2.3): free_energy_volume_growth, bare_root_with_window_data, and
+  NoEscapingLevel through noEscapingTables_of_stageDecay, with the bridge
+  response_parameters_admissible. The note read their statements, not their proofs.
+- Lemma S (§4). Phi_2(D) <= S gives sum_a (lambda_a/lambda_0)^D <= e^{S/8} for the transfer operator
+  of the spatial cube D^3, all flux sectors. Corollary B applies it on the family.
+- Limits (§4, items 1-6). Item 4: the note ARGUES, and does not compile, that one pair (M, delta)
+  carries both the anchor and the release's continuum limit.
+- Tests (§5): T1 (compact U(1)), T2 (five dimensions), T3 (one-loop growth).
+
+Where the release is. The lead's row 1455 replay built a read-only checkout of the release on the
+Mac mini SSD (row 1455 names the folder lean-fixtures/sa-ym4-lean-3932084a/full). The note's paths
+"R/..." are relative to the folder "YM4 Lean/" in that checkout. Do not modify that checkout. Row
+1455 printed the axioms of the release's two headline theorems only. The note's own attempt to print
+the axioms of free_energy_volume_growth failed at import under -M 4000 (§7). So the kernel has not
+checked any statement that Theorem A uses beyond those two.
+
+WHY THE CHECK MATTERS
+
+Row 2300 (library/cmtek-slow-levels.md, another unchecked note) reduces a bounded count of slow
+levels on the cube to exactly this anchor. Together the two rows would give that count on the
+Sussman-Alpoge family. The team will build on the anchor only after a model of another provider
+checks it.
+
+LOAD-BEARING STEPS, in order of weight
+
+C1. The statements, read in the source. For each of (L1)-(L8), open the cited file and line and
+    confirm that the statement and every quantifier are as the note quotes them. In particular:
+    - (L1): the order of the quantifiers (rt0, admissible T, y0, y, beta, t, n, n'), the hypothesis
+      CouplingsAboveFloor, the side conditions IsBlockTorusSide and nS * flowCoupling^(1/100) <= n,
+      and the right-hand side C * (1 + log flowCoupling) * n'^4.
+    - (L2): that torusPartition beta t n is the Wilson partition function on the 4D periodic torus of
+      lattice side n * L^t, with the weight and the Haar normalization above, at the same beta.
+    - (L5): what "eventually in K" quantifies over, and whether M and delta depend on H, on Q or on
+      both.
+    - (L7): the exact hypotheses of NoEscapingLevel and the theorem that proves NoEscapingAtTables at
+      admissible parameters.
+    Say for each whether the theorem is proved in the release with no sorry and no axiom
+    declaration on its dependency path, as far as you can tell by reading.
+C2. Step 1. The passage from (L1) to HoldsOnParameterFamilies Q_vol and then, by (L8), to
+    TotalDensities.HoldsAtAdmissibleParameters Q_vol. Check that the definitions match term by term,
+    including the choice "L0 = 0, C0 = 0" and the hypotheses the note drops.
+C3. Step 4. CouplingsAboveFloor at beta = b_K and t = K. Check the use of total_flow_of_above_total
+    to identify flowCoupling with TotalDensityFlow.coupling for j <= K, and the use of IsTunedAt and
+    H <= P_K.
+C4. Step 5, the bound W' = sup over K >= K0 of P_K < infinity. Check that the subsequence built in
+    the proof meets every hypothesis of NoEscapingLevel T y T.side M: run domain, tuned at its own
+    level value, a fixed reference response r > 0 for all j (the least-root clause and
+    fixedPhysicalLevel_pos), and the same M. Check that T.side = L.
+C5. Step 6. The arithmetic from P_vol at n' = 2n to the bound 16 C (1 + log W') n^4, including
+    fineSide L K (2n) = 2 n L^K, the condition 1 <= x_K <= W', and the choice of n_*.
+C6. The family and the coupling. Is betaAt(L, M, K, g0) in Theorem A the same beta, in the same
+    convention, as the beta_k of the Sussman-Alpoge family that row 2214 (library/cmte-pressure-
+    opus.md, R-E) and row 2300 use? Rule on limit item 4: does the anchor hold for the admitted data
+    (L, M, g0) that carry the release's public continuum theorem, or only for a pair (M, delta) that
+    the root lemma returns for the note's Q? If you can settle item 4 by reading the private lemma
+    fixed_observable_continuum_of_no_escape, do so and give file and line.
+C7. Lemma S and Corollary B. Re-derive both. State the transfer-operator facts they use and where
+    the record cites them.
+C8. Tests T1-T3 and scope. Is the U(1) failure placed at the right step? Is the comparison with the
+    one-loop count in T3 correct? State exactly what Theorem A does not give: the size of the unit,
+    the growth of S with n, and the passage to a side where Phi_2 is small.
+
+METHOD
+
+- Re-derive each step in your own words. Read the release source directly; do not rely on the
+  note's quotations.
+- Before any computation, write down what result of each finite check would falsify the step.
+- A kernel check of the release statements is welcome but not required. If you try one, stay within
+  the process appendix. If the import fails, report the failure verbatim and check by reading.
+- Exact finite constants go to the Lean kernel (Lean 4.36.0). In that kernel, decide does not reduce
+  comparisons of rational numbers: state them over Nat or Int with the denominators cleared. Say
+  exactly which statement the kernel checked.
+- Spend at most about 20 percent of the run on obstructions beyond these steps.
+
+DELIVERABLE
+
+A note with one verdict per step C1-C8: HOLDS, HOLDS WITH CORRECTION (give the correction), or FAILS
+(give the first failing step, and the source line or counterexample that shows it). Then the scope
+of what is proved: which family, which data (L, M, delta, g0), which sides n and cutoffs K, and with
+which constants. End with a RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+The team lead relays the verdict to the owner. If the anchor holds, the team records it as a checked
+input to the slow-level count of row 2300 and to the scale-moving style of attack. If it fails, row
+2300's count goes back to an open input. A model of another provider checks any counterexample
+before it is used.

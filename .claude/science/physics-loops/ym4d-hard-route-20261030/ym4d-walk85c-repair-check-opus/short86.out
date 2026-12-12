@@ -1,0 +1,9 @@
+flats through selected 2 through complementary 4
+flat marks sizes [8, 8, 8, 8] distinct 4
+six-step words through selected: unoriented 84 rooted oriented (2 per visit) 168 zero-mark 12
+six-step through complementary: unoriented 136 oriented through-words 336 zero mark 12
+complementary anchor: nonzero mark classes by size (counting unoriented words) [(1, 44), (2, 8), (8, 8)]
+  unique-completion walks through anchor once: 40
+selected root: unique-completion six-step walks 24 of 84
+six-step marks equal to a flat mark at the anchor: 0
+six-step words with repeated vertex: 0

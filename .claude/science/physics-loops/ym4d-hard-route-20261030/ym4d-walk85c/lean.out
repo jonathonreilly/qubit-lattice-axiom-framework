@@ -1,0 +1,29 @@
+'R2184.copyCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.roomBasics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.floor0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.floor1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.floor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.floor3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.gridChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.noTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.patchWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2184.pieceSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+        6.52 real         3.93 user         0.41 sys
+           707985408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               30184  page reclaims
+               16450  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3342  voluntary context switches
+               12076  involuntary context switches
+         48024168613  instructions retired
+         18665924453  cycles elapsed
+           374824832  peak memory footprint
+rc=0

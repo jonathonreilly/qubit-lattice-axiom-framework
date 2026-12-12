@@ -1,0 +1,9 @@
+SU(2), beta=4/5, periodic 6^3 x 3, threshold=1/5041
+Spatial plaquettes=648, test dimension=645, top lower=1321/25
+Two-step unnormalized Rayleigh moment [2.079613e-6, 2.079614e-6]
+Full normalized excited weight [5.791812e-934, 3.218098e+931]
+Full trace decision: inconclusive
+Normalized three-step neutral test weight [5.791812e-934, 4.804152e-7]
+Projected test decision: below threshold for the tested subspace
+Neutral count: B=25389989167104, h=3, L=50779978334208, S_0 >= 1
+Neutral count on side six: S_0 >= 1.649590e-39

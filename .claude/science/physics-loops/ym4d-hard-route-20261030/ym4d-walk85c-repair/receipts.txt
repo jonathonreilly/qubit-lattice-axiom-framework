@@ -1,0 +1,47 @@
+Row 2186, clean kernel replay at source pin f6e81cd5fbea6511900ef33bceaafa1d854ab37d
+Lean 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+All new theorems used decide or decide +kernel with a matching #print axioms.
+The process used -j1 -M 5000. The Python processes proposed data.
+Distinct row-2186 theorem receipts   430
+Normalized raw receipt SHA-256      401411f58c730ae21db0c52c22a582c4a6b441f6c5f8af6653f0dfcc39a05ab2
+HeatCounts.lean SHA-256             3bd583323b0616315614561e1447e7aed71420c9ace13df09b7c1c0b23cab4e5
+WideReadouts.lean SHA-256           4339e93864b24d5a4448dde7cd37051ac64c1a40c3ba72aec4fecd781913c718
+Peak row theorem RSS in bytes       1566343168 (HeatProof2_116)
+Peak recorded OS RSS in bytes       1971060736 (ShortMarks)
+Base/coarse sampled peak in bytes   602161152 (Witness)
+
+Certificate family      Theorems
+Dense                     3
+FirstPrice                6
+Heat                      1
+HeatProof               180
+HeatShift                40
+Ordinary                  1
+Price                     7
+Sector                    5
+WideAge                 104
+WideBirth                12
+WideBound                 2
+WideClass                15
+WideHistCheck            42
+WidePending               2
+WideRoots                 9
+Windows                   1
+
+Actual printed axiom sets
+ 33  depends on axioms: [propext, Classical.choice, Quot.sound]
+ 42  depends on axioms: [propext, Quot.sound]
+336  depends on axioms: [propext]
+ 19  does not depend on any axioms
+
+Complete per-theorem outputs and RSS are in row2186-receipts.txt and logs/ under the replay directory.
+For the normalized digest, sort the new receipt lines by full theorem name, UTF-8, one LF per line.
+The sparse, dense, planted and Bessel inequalities below are part of the counts above.
+'WalkRepair2186.Sector.treePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Sector.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Dense.firstPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Dense.secondPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Dense.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Strong.planted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Strong.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkRepair2186.Strong.margins' depends on axioms: [propext, Classical.choice, Quot.sound]

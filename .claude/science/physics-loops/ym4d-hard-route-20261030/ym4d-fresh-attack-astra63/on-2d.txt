@@ -1,0 +1,1089 @@
+--- Page 1 ---
+Exponential decay in two-dimensional classical O(n) models
+OpenAI
+September 23, 2026
+Abstract
+We prove exponential decay of two-point correlations for the classical nearest-neighbor O(n)
+model on the square lattice, for every n≥3 and every finite positive inverse temperature. The
+estimate is uniform over finite free-boundary subgraphs and bounded nonnegative edge strengths.
+This resolves positively the all-temperature exponential spin-decay conjecture for these models.
+1 Introduction
+For the two-dimensional nearest-neighbor model, continuous symmetry prevents spontaneous magne-
+tization, but it does not determine the rate at which distant spins decorrelate. The central question
+for the classical O(n) model is whether that rate is exponential at every positive temperature when
+n≥3. We establish a finite-volume estimate that is uniform under deleting vertices and edges and
+under weakening ferromagnetic couplings.
+Let G= (V,E) be a finite subgraph of the nearest-neighbor square lattice, and let b= (be)e∈E
+satisfy 0 ≤be ≤β <∞. At each vertex put a spin σx ∈Sn−1. Write
+dµ(n)
+G,b(σ) = 1
+Z(n)
+G,b
+exp {x,y}∈E
+bxyσx·σy
+ x∈V
+dωn−1(σx), (1.1)
+where ωn−1 is uniform probability measure on the unit sphere. There are no fixed boundary spins
+in (1.1), and no external field or additional interaction. Expectations are denoted by ⟨·⟩(n)
+G,b.
+Theorem 1.1. For every integer n≥3 and every finite β >0, there are constants A= A(n,β) <∞
+and m= m(n,β) >0 such that, for every finite nearest-neighbor square-lattice subgraph G, every
+strength array b∈[0,β]E, and all x,y∈V,
+0 ≤⟨σx·σy⟩(n)
+G,b ≤Aexp(−m∥x−y∥2). (1.2)
+Corollary 1.2 (Free-boundary limits). Let ΛL = [−L,L]2 ∩Z2, with all its nearest-neighbor edges,
+free boundary conditions, and constant strength β >0. For every n≥3 and x∈Z2
+,
+lim sup
+L→∞
+⟨σ0·σx⟩(n)
+ΛL,β ≤Ae−m∥x∥2
+, (1.3)
+with the constants of Theorem 1.1. Every subsequential local weak limit of these laws satisfies the
+same two-point bound.
+1
+--- Page 2 ---
+The volume-uniform estimate also gives finite spin susceptibility in each limit from Corollary 1.2:
+the sum x∈Z2 ⟨σ0·σx⟩is bounded by A x∈Z2 e−m∥x∥2 < ∞. The result concerns the spin two-
+point function. A full transfer gap would additionally control covariances of all local observables,
+including rotation-invariant bond energies, and requires a separate argument. We do not identify
+the low-temperature correlation-length asymptotic or prove uniqueness of infinite-volume Gibbs
+states. The constants may deteriorate as β →∞.
+1.1 Historical context and the problem
+Mermin and Wagner proved the foundational no-order theorem for quantum Heisenberg systems [16];
+Mermin then gave a direct classical argument [15]. McBryan and Spencer used complex spin
+rotations to obtain algebraic upper bounds on two-dimensional correlations [14]. Gagnebin and
+Velenik extended this approach to continuous interactions with much weaker regularity and suitable
+long-range couplings [10]. Such bounds quantify the loss of order but allow a zero exponential decay
+rate.
+For two-component spins, this distinction is essential. The Berezinskii–Kosterlitz–Thouless
+picture [3, 12] includes a low-temperature phase with slow decay. Fröhlich and Spencer proved a
+polynomial lower bound for the ordinary plane rotator at sufficiently low temperature [9, Theorem C].
+Their theorem rules out an exponential upper bound in that regime, so Theorem 1.1 cannot extend
+to n= 2.
+For three or more components, Polyakov’s non-Abelian renormalization argument predicts mass
+generation at every positive temperature [18]. Rigorous results have covered important parts of
+this picture. Aizenman and Simon derived exponential decay at high temperature from local Ward
+identities [1, Section 3]. Kupiainen established an asymptotic 1/nexpansion and proved a mass gap
+in the corresponding large-component regime [13]. These regimes leave the question at a prescribed
+small spin dimension and arbitrarily low positive temperature. Aru, Garban, and Sepúlveda record
+the all-temperature lattice assertion as an open conjecture in their 2025 study [2, Introduction,
+pp. 2–3]. Theorem 1.1 resolves its spin-correlation formulation positively for the free-boundary
+laws (1.1) and their limits in Corollary 1.2.
+Geometric approaches illuminate a difficulty with reducing the number of spin components.
+Conditioning one coordinate of a three-component spin field gives a plane-rotator model with
+dependent random couplings. Patrascioiu and Seiler investigated percolation of spin regions as a
+route to a possible massless phase, with numerical and conditional arguments for a constrained
+version of the model [17]. Aru, Garban, and Sepúlveda constructed random environments with
+predominantly strong couplings for which the plane-rotator two-point function nevertheless decays
+exponentially after averaging over the environment [2, Theorem 1.5]. Percolation of the strongly
+coupled region therefore does not by itself force slow decay of these averaged correlations. In
+our argument the three-component estimate is uniform over every strength array in [0,β]E; this
+uniformity permits the final conditional reduction without assumptions on the distribution of the
+projected couplings.
+1.2 Methods and their ancestry
+Local rotation identities convert continuous symmetry into relations among partition-function
+derivatives and correlations. Driessler, Landau, and Perez used local Ward identities in estimates of
+critical lengths and temperatures [5]. Aizenman and Simon also obtained a finite-size criterion that
+turns sufficiently fast algebraic decay into exponential decay for two, three, and four components [1,
+Section 4]. Such criteria separate the large-distance argument from the task of proving adequate
+2
+--- Page 3 ---
+decay at one finite scale. Here that task is carried out by a fourth variation in two noncommuting
+rotation directions. The resulting family inequality, combined with a range of spatial frequencies,
+controls a boundary twist on an annulus. The required small quantity is the probability that a sign
+cluster crosses that annulus.
+The sign-cluster representation builds on several earlier constructions. Ginibre’s inequalities
+apply to the Ising and plane-rotator systems that arise after conditioning spin amplitudes [11]. The
+Fortuin–Kasteleyn representation and Edwards–Sokal coupling relate ferromagnetic correlations
+to bond connectivity [7, 6]; Wolff’s reflection construction embeds such an Ising sign system in
+a continuous-spin model [19]. For three components, Campbell and Chayes proved amplitude
+association, bond association, and boundary comparison, and expressed a spin correlation as
+amplitude-weighted connectivity [4, Lemma 2 and Corollaries 1, 3, and 4]. We prove the finite-graph
+forms needed here and implement the boundary comparison by pinning an arbitrary set of vertices
+simultaneously. The reduction from n components to three uses the same spherical disintegration
+as the one-coordinate projection of Aru–Garban–Sepúlveda [2, Proposition 2.4].
+1.3 Proof strategy and organization
+We first work with three-component spins. On a finite graph, rotating spins by a spatially varying
+angle gives exact differentiation identities for the partition function. Two different rotation axes
+produce a response along their commutator axis. In Proposition 2.2, summing the fourth derivative
+over a family of test functions produces a nonnegative square plus controlled local terms. The error
+bounds account for interactions among the test functions; a suitable family will make those errors
+smaller than the collective rotation response. The bounds permit arbitrary prescribed boundary
+spins.
+Section 3 tests this inequality on a square annulus whose boundary layers are pinned to two
+directions separated by an angle t. Signed frequency families produce a factor log N in the
+commutator field when the annulus has inner radius N. Its quadratic response therefore gains
+(log N)2, while the total error is only O(log N). This yields a one-sided curvature bound for the
+positive, periodic boundary partition function Z(t). Integrating from a maximum proves that
+Z(π)/Z(0) ≥1−Oβ(1/log N), uniformly over all retained vertices, edges, and strengths.
+Section 4 converts this analytic estimate into exponential decay. The signs of one spin component
+form a ferromagnetic Ising system when its absolute values are fixed. Open bonds join equal signs,
+and their connected components carry independent signs. Pinning both annular layers to the
+same pole increases crossing probabilities; in the pinned system the crossing probability is exactly
+1−Z(π)/Z(0). Pinning the boundaries of several disjoint annuli simultaneously makes their interiors
+independent. Thus the probability that all are crossed is bounded by a product of small probabilities.
+At one sufficiently large finite scale, a sum over coarse paths gives a positive exponential rate.
+Finally, conditioning on all coordinates after the third leaves independent spherical reference
+directions in three dimensions and weakens each coupling by a factor in [0,1]. The already uniform
+three-component estimate survives this conditioning. This proves Theorem 1.1 for every integer
+n≥3 and then Corollary 1.2.
+2 A fourth-order rotation estimate
+The analytic input is a finite-graph inequality. Rotations about two different axes produce a
+second-order effective rotation about a third axis. A fourth variation of the partition function
+detects this effect; after summing a family of test functions, its potentially large terms form a
+3
+--- Page 4 ---
+nonnegative square. We establish the inequality with arbitrary fixed boundary spins, as needed for
+the annuli below.
+2.1 Gauge invariance and second variations
+Local changes of spin variables underlie the Ward identities used in [5, 1]; we begin with the
+second-variation identity on a finite graph with prescribed spins.
+Let G= (V,E) be a finite graph, with one orientation e= (x,y) chosen for each edge, and let
+0 ≤be ≤β. Fix a set P ⊆V of vertices and arbitrary spins sx ∈S2 for x∈P. At the remaining
+vertices, integrate against uniform probability measure on S2, with normalized density proportional
+to exp( e=(x,y) besT
+xsy). Write ⟨·⟩for this expectation.
+Let a,b,c ∈so(3) denote cross product with the first, second, and third coordinate vectors,
+respectively. Thus [a,b] = c, and their operator norms are one. For an edge field A= (Ae)e∈E of
+skew matrices, put
+H(A) =
+besT
+x exp(Ae)−I sy,
+e=(x,y)
+(2.1)
+W(A) = exp H(A).
+Thus W is the ratio of the twisted partition function to the untwisted one. All derivatives below
+are evaluated at A= 0. Set X= DH and Hk = DkH for k = 2,3,4. Compactness of the finite
+spin space permits differentiation under the integral. We extend all multilinear derivatives complex
+linearly in their arguments; changes of spin variables themselves will always use real rotations.
+For a scalar function on vertices, define df(e) = fy−fx. All scalar norms use counting measure
+on the indicated vertices or edges. For a matrix indexed by edges, ∥T∥2
+HS = e,l∈E|Tel|2. For later
+use, the local derivative coefficients are
+Je(g1,...,gk) = besT
+x
+ 
+1
+k!
+π∈Sk
+gπ(1)···gπ(k) sy, |Je(g1,...,gk)|≤β, (2.2)
+where each gr is one of a,b,c. Indeed, every matrix product in this average has operator norm at
+most one. Consequently
+Hk(v1g1,...,vkgk) =
+Je(g1,...,gk)
+e
+k
+r=1
+vr(e). (2.3)
+The coefficients depend on the spins and the generators, but not on the scalar test functions. The
+same formula with k= 1 describes X.
+Define the complex bilinear form
+R(h,k) =−D2W(hc,kc) (2.4)
+on scalar edge forms. It is symmetric, but is not assumed to be positive semidefinite.
+Lemma 2.1 (Gradient estimates). If f : V →C vanishes on P, then, for g∈{a,b,c},
+|X((df)g)|2 ≤β∥df∥2
+2. (2.5)
+For every complex edge form h,
+R(h,
+¯
+h) =−H2(hc,
+¯
+hc) + |X(hc)|2 ≤β∥h∥2
+2. (2.6)
+Moreover, adding df in either argument of R does not change its value whenever f vanishes on P.
+4
+--- Page 5 ---
+Proof. For real f, make the change of variables sold
+x
+= exp(−tfxg)snew
+x at every integrated vertex.
+The fixed spins are unchanged because f|P = 0. Commutation of rotations about the same axis
+gives W(t(df)g) = 1. Its second derivative at zero is
+0 = H2((df)g,(df)g) + X((df)g)2
+.
+The coefficient bound in (2.2) proves (2.5) for real f. For f= f1 + if2, with f1,f2 real, the squared
+modulus of X((df)g) is the sum of the squares for f1 and f2. Adding their bounds proves the
+complex case with the same constant.
+Differentiating (2.1) twice gives the equality in (2.6). The local term is bounded in absolute value
+by β∥h∥2
+2, and the other term is nonnegative before its minus sign, proving the inequality. Finally,
+the same change of variables gives W((h+df)c) = W(hc) for real h,f. Differentiation in independent
+scalar multiples of h and df, followed by complex linear extension, gives R(h,df) = R(df,h) = 0.
+This proves the last assertion.
+2.2 The family inequality
+For vertex functions f,g, write
+S(f,g)e =
+1
+2 (fxgy−gxfy), e= (x,y). (2.7)
+This form is bilinear and antisymmetric in f,g.
+Proposition 2.2 (Fourth-order rotation inequality). Let (fi)i∈I be a finite family of complex vertex
+functions vanishing on P, and put
+ui = dfi, Tel =
+i∈I
+ui(e)ui(l), Q=
+i∈I
+S(fi,
+¯
+fi).
+Then
+R(Q,
+where
+¯
+Q) ≤Krot(β)∥T∥2
+HS
++ β
+min ∥fi∥2
+∞∥dfj∥2
+2,∥fj∥2
+∞∥dfi∥2
+2 ,
+i,j∈I
+(2.8)
+Krot(β) = 6β2 + 4β3/2 + β. (2.9)
+In particular, the constants are independent of the graph, the family size, and the values of the fixed
+spins.
+Proof. We first derive an exact identity relating the response R to a fourth derivative of W, and
+sum it over the family. Gradient invariance will control the resulting cross terms; a nonnegative
+square will supply the remaining fourth-derivative lower bound.
+The noncommuting gauge identity. Let Fx be a real matrix potential in the span of a,b, zero on P.
+The substitution sold
+x = exp(−Fx)snew
+x gives
+W(dF) = W(B), Be = log exp(Fx) exp(Fy−Fx) exp(−Fy) (2.10)
+for F sufficiently small. The product inside the logarithm is orthogonal and near the identity; hence
+its local logarithm is skew symmetric. The logarithm also commutes with conjugation. Multiplying
+the exponential series to degree two, and then taking the logarithm, gives
+Be =
+1
+2 [Fx,Fy] + O(F3), DBe(0) = 0. (2.11)
+5
+--- Page 6 ---
+For directions fa and gb, the mixed second derivative of Be is therefore S(f,g)ec; it is zero for two
+directions using the same generator.
+We also need a fourth-order cancellation. Take four independent parameters whose matrix
+directions have generator pattern (a,b,a,b), with arbitrary spatial potentials. The corresponding
+mixed fourth derivative of Be is zero. To see this, conjugate by the half-turn about the first axis.
+This fixes a and negates b, so the coefficient involving all four parameters is fixed by conjugation:
+its two b-directions contribute two minus signs. Conjugation by the half-turn about the second axis
+likewise fixes this coefficient. On so(3), the fixed spaces of these two conjugations are respectively
+Ra and Rb, with zero intersection. Thus
+D1234Be = 0 for the generator pattern (a,b,a,b). (2.12)
+Both (2.11) and (2.12) extend complex multilinearly. No complex change of spin variables is involved
+in this extension.
+For fixed i,j, take the four edge directions
+A1 = uia, A2 = ¯ uib, A3 = ¯ uja, A4 = ujb. (2.13)
+The fourth derivative of the composition in (2.10) has no term containing DB, by (2.11). Its
+term DW[D1234B] also vanishes, by (2.12). Only pairings of two second derivatives remain. The
+pairing 13|24 is zero because both pairs have the same generator. For the other two pairings, put
+¯
+Si = S(fi,
+fi) and Sij= S(fi,fj). Their arguments are
+12|34 : (Sic,Sjc), 14|23 : (Sijc,−Sijc).
+¯
+¯
+Here S(
+fj,fj) = Sj and S(
+fj,
+so
+¯
+fi) =−Sij. Each labeled pairing occurs once in the composition rule,
+D4W(A1,A2,A3,A4) =−R(Si,Sj) + R(Sij,Sij). (2.14)
+This also holds when some spatial functions coincide: the derivative identity is multilinear in the
+four labeled directions.
+Summing over i,j and rearranging gives the identity to be estimated:
+R(Q,
+¯
+Q) =
+i,j
+R(Sij,Sij)−
+D4W(uia,¯
+uib,¯
+uja,ujb). (2.15)
+i,j
+We bound the first sum from above using gradient invariance, and the second from below by retaining
+a nonnegative square.
+The cross terms. For functions f,g vanishing on P, the product fg also vanishes there, and the edge
+identities
+S(f,g) + 1
+2 d(fg) = 1
+2 (fx + fy) dg,
+S(f,g)−
+1
+2 d(fg) =−
+1
+2 (gx + gy) df (2.16)
+hold on e= (x,y). Applying gradient invariance in both arguments of R, followed by (2.6), gives
+R(S(f,g),S(f,g)) ≤βmin{∥f∥2
+∞∥dg∥2
+2,∥g∥2
+∞∥df∥2
+2}. (2.17)
+The fourth-derivative lower bound. We claim that
+D4W(uia,¯
+uib,¯
+uja,ujb) ≥−Krot(β)∥T∥2
+HS. (2.18)
+i,j
+6
+--- Page 7 ---
+To enumerate its terms, set Xr = X(Ar), and write Hr1···rk
+= Hk(Ar1 ,...,Ark ). Direct differentia-
+tion of exp H gives all fifteen set partitions:
+D4W(A1,A2,A3,A4) = X1X2X3X4
++ H12X3X4 + H13X2X4 + H14X2X3
++ H23X1X4 + H24X1X3 + H34X1X2
+(2.19)
++ H12H34 + H13H24 + H14H23
++ H123X4 + H124X3 + H134X2 + H234X1
++ H1234.
+The four terms comprising (X1X2 + H12)(X3X4 + H34), after summation over i,j, have expectation
+i
+X(uia)X(¯ uib) + H2(uia,¯
+uib)
+2
+≥0. (2.20)
+We bound the other eleven terms in absolute value.
+For an edge e, let te(l) = Tel and ρe = ( l|Tel|2)1/2, and abbreviate Xg(v) = X(vg). Crucially,
+te = d
+i
+ui(e)fi. (2.21)
+The potential on the right, and its conjugate, vanish on P. Lemma 2.1 therefore gives
+⟨|Xg(te)|2⟩≤βρ2
+¯
+e, ⟨|Xg(
+te)|2⟩≤βρ2
+e. (2.22)
+The following table records every remaining contraction. Expand each Hk using (2.3), sum over
+i,j, and multiply the last two columns. One then sums over e, except in the two H2H2 rows, where
+one sums over e,l.
+Term Local coefficient Contracted expression
+¯
+H13X2X4 Je(a,a) Xb(te)Xb(
+te)
+H14X2X3 Je(a,b) Xb(te)Xa(te)
+¯
+¯
+H23X1X4 Je(b,a) Xa(
+te)Xb(
+te)
+¯
+H24X1X3 Je(b,b) Xa(
+te)Xa(te)
+H13H24 Je(a,a)Jl(b,b) TelTel
+H14H23 Je(a,b)Jl(b,a) T2
+el
+For example, the first row follows from
+ui(e)¯ uj(e)Xb(¯ ui)Xb(uj)
+i,j
+= Xb
+i
+ui(e)¯ ui Xb j
+¯
+H123X4 Je(a,b,a) TeeXb(
+te)
+H124X3 Je(a,b,b) TeeXa(te)
+H134X2 Je(a,a,b) TeeXb(te)
+¯
+H234X1 Je(b,a,b) TeeXa(
+te)
+H1234 Je(a,b,a,b) T2
+ee
+¯
+uj(e)uj = Xb(te)Xb(
+¯
+te).
+7
+--- Page 8 ---
+The other rows follow by the same finite summation; their explicit expressions distinguish the
+conjugated and unconjugated contractions.
+For each of the first four rows, the pointwise coefficient bound and Cauchy–Schwarz, followed
+by (2.22), give an absolute expectation at edge e of at most β2ρ2
+e. The coefficient may depend on
+the spins; its pointwise absolute value is bounded before applying Cauchy–Schwarz. These four
+rows contribute at most 4β2∥T∥2
+HS. The next two rows contribute at most 2β2∥T∥2
+HS, since both
+contractions have absolute value |Tel|2
+.
+For each of the four H3X rows, (2.22) bounds the total absolute expectation by
+β3/2
+e
+Teeρe ≤β3/2
+e
+T2
+ee
+1/2
+e
+ρ2
+e
+1/2
+≤β3/2∥T∥2
+HS.
+Here Tee = i|ui(e)|2 ≥0, and the squared diagonal entries form part of the Hilbert–Schmidt sum.
+The last row is bounded by β eT2
+ee ≤β∥T∥2
+HS.
+Finally, the sum on the left of (2.18) is real: complex conjugation interchanges i,j and permutes
+the arguments of the symmetric fourth derivative. Keeping the nonnegative square (2.20), and
+subtracting the bounds for the remaining terms, proves (2.18) with exactly Krot(β) from (2.9).
+Combining (2.17)and(2.18)in (2.15)proves(2.8). Onlytheupperboundandgradientinvariance
+of R were used; no positivity property of R is required.
+3 A uniform estimate for an annular twist
+We apply the fourth-variation estimate to an annulus with two prescribed boundary directions. The
+aim is to bound uniformly how much its partition function changes when one boundary direction
+rotates. The spatial tests will be defined on the full annulus and then restricted to the retained
+graph. In this section, C denotes a finite constant depending only on the fixed smooth profiles, and
+Cβ may also depend on β; these constants may increase from one estimate to the next.
+For an integer N ≥2, let
+DN = {x∈Z2 : N ≤∥x∥∞≤2N}.
+Let G= (V,E) be any subgraph of the nearest-neighbor graph on DN, and orient each edge in a
+positive coordinate direction. Give its edges strengths 0 ≤be ≤β. Put s∗= (1,0,0) and prescribe
+sx = exp(tc)s∗ (∥x∥∞= N), sx = s∗ (∥x∥∞= 2N) (x∈V).
+All other spins are integrated against uniform probability measure on S2. Write Z(t) for the resulting
+partition integral, including the interactions between any prescribed spins. Missing vertices on
+either boundary require no additional convention: only vertices of V are pinned.
+Proposition 3.1 (Vanishing annular twist cost). For every finite β >0 there is a finite constant
+Cβ such that, for all N ≥2 and all graphs and strengths just described,
+mint∈R Z(t)
+maxt∈R Z(t) ≥1−
+Cβ
+. (3.1)
+In particular,
+Z(π)
+Z(0) ≥1−
+. (3.2)
+log N
+The constant is independent of the subgraph, the strength array, and the twist parameter.
+8
+log N
+Cβ
+--- Page 9 ---
+3.1 Boundary gauge and multiscale tests
+Fix once and for all a real smooth function Θ equal to one in a neighborhood of [−1,1]2 and
+compactly supported in (−2,2)2. Define the real edge form
+he = Θ(y/N)−Θ(x/N), e= (x,y). (3.3)
+Use a subscript t on W,X,Hk,R for the quantities from the preceding section evaluated with these
+boundary values, and write ⟨·⟩t for the corresponding expectation. Although Θ does not vanish on
+the inner pinned layer, its gauge action is still explicit:
+Wt(shc) = Z(t+ s)
+Z′′(t)
+Z(t) , Rt(h,h) =−
+Z(t). (3.4)
+Indeed, substituting sold
+x
+= exp(−sΘ(x/N)c)snew
+x cancels every edge matrix. It changes the inner
+boundary value to exp((t+ s)c)s∗and leaves the outer value unchanged. Thus the gauge changes
+the prescribed boundary values, rather than treating them as integrated variables.
+The analytic target is now an upper bound of order 1/log N for Rt(h,h). We will construct
+functions whose collective form iS(fi,fi) equals−iλNh, where λN ≥1
+2 log N and happroximates
+h. The two family costs in Proposition 2.2 will total O(log N), whereas bilinearity multiplies Rt(h,h)
+by λ2
+N. This yields the required logarithmic gain; after constructing the family, we will transfer the
+bound from h to h without assuming that Rt is positive.
+For m= 1,2, put gm = ∂mΘ. Choose a real smooth cutoff χm compactly supported in
+A= {z∈R2 : 1 <∥z∥∞<2}
+and equal to one on supp gm. Such a cutoff exists because gm vanishes near both boundary squares.
+The real profiles
+χm + gm
+ϕm,+ =
+2 , ϕm,−
+=
+χm−gm
+2 satisfy ϕ2
+m,+−ϕ2
+m,−
+= gm. (3.5)
+This construction uses no square root of a signed smooth function. All four profiles have compact
+support in A. Figure 1 shows how these supports lie between the two pinned layers.
+outer layer: sx = s∗
+compact support
+of the test profiles
+∥x∥∞ <N
+inner layer:
+sx = exp(tc)s∗
+4N
+Figure 1: The boundary twist is tested using profiles supported strictly between the pinned squares.
+The shaded region is schematic: one fixed compact subannulus contains all four profile supports.
+The estimates remain valid when arbitrary vertices and edges are deleted.
+9
+--- Page 10 ---
+For p∈Z2 let rp = ∥p∥∞. Introduce four groups of vertex functions, restricted to V:
+fm,±,p(x) = r−3/2
+p ϕm,±(x/N) exp 2πip·x
+16N , 1 ≤rp ≤N, ±pm >0. (3.6)
+They vanish at every pinned vertex. The power r−3/2
+p is chosen to produce a harmonic sum: the
+shell face pm = ±r contains 2r+ 1 modes, each with squared normalization r−3 and coordinate-m
+phase increment of order r/N. Its summed frequency factor in the commutator is therefore of order
+1/(Nr). The opposite frequency signs give the adjacent-point products of ϕm,+ and ϕm,−opposite
+coefficients. Index this finite family by i, write ui = dfi, and, as in Proposition 2.2, put
+Teℓ =
+ui(e)ui(ℓ), S(f,g)e =
+1
+2 (fxgy−gxfy).
+i
+For an edge e= (x,x+ em) define
+1
+he =
+N [ϕm,+(x/N)ϕm,+((x+ em)/N)−ϕm,−(x/N)ϕm,−((x+ em)/N)]. (3.7)
+Lemma 3.2 (The multiscale family). There is a constant C, depending only on the fixed profiles,
+with the following properties for every N ≥2 and every such subgraph. First,
+S(fi,fi) =−iλNh, λN = N
+r−3
+p sin
+2πp1
+16N ≥
+1
+2
+i
+1≤rp≤N
+N
+r=1
+1
+. (3.8)
+p1>0
+r
+Second,
+C
+∥h∥2 ≤C, ∥h+ h∥∞≤
+C
+N, ∥h−h∥1 ≤
+. (3.9)
+N
+Finally,
+∥T∥2
+HS +
+i,j
+min ∥fi∥2
+∞∥dfj∥2
+2,∥fj∥2
+∞∥dfi∥2
+2 ≤C(1 + log N). (3.10)
+All edge norms use counting measure on E.
+Proof. For a real profile ϕ and one mode on shell rp, direct substitution on a positive coordinate-j
+edge gives
+S(fp,fp)e =−ir−3
+p ϕ(x/N)ϕ((x+ ej)/N) sin 2πpj
+16N
+. (3.11)
+If the group is indexed by m ̸= j, its frequency set is invariant under pj →−pj, so its sum
+vanishes. For m= j, the negative half-plane gives the negative of the positive-half-plane sine sum.
+Interchanging coordinates identifies the positive sums for j = 1,2. This proves the identity in (3.8).
+On shell r, retain only the 2r+ 1 frequencies with p1 = r and |p2|≤r. Since
+sin
+πr
+8N ≥
+r
+4N (1 ≤r≤N),
+their contribution to λN is at least (2r+ 1)/(4r2) ≥1/(2r). This gives its asserted lower bound.
+For an edge in direction m, let z = (x+ y)/(2N). Centered Taylor expansion, with uniform
+bounds on the fixed smooth functions, gives
+he = N−1∂mΘ(z) + O(N−3), ϕ(x/N)ϕ(y/N) = ϕ(z)2 + O(N−2).
+10
+--- Page 11 ---
+Using (3.5) yields |he−he|≤CN−3. There are O(N2) annulus edges, and |he|+ |he|≤C/N. The
+three estimates in (3.9) follow, also after restriction to E.
+For a mode on shell r, the product rule for a discrete difference and |eiv
+−1|≤|v|give
+∥fi∥∞≤Cr−3/2
+, ∥dfi∥2 ≤Cr−3/2(1 + r) ≤C′
+r−1/2
+. (3.12)
+There are O(r) modes on shell r, including all four groups. For shells s≤r, choose the bound in the
+minimum that uses the supremum norm of the shell-r mode. The cost of a pair is at most Cr−3s−1;
+all O(rs) pairs therefore cost at most Cr−2. Summing both shell orderings gives
+min ∥fi∥2
+∞∥dfj∥2
+2,∥fj∥2
+∞∥dfi∥2
+2 ≤C
+N
+r
+r−2 ≤C′(1 + log N). (3.13)
+i,j
+r=1
+s=1
+It remains to bound T. Applying the triangle inequality mode by mode would give only
+∥T∥HS ≤ i∥dfi∥2
+2 = O(N); we use Fourier orthogonality for the sharper bound. Work first in a
+1/2
+single profile group and let U be the matrix whose p-th column is r
+p dfp. Embed the annulus in the
+discrete torus QN = (Z/(16N)Z)2. Its representatives may be chosen in [−8N,8N−1]2; all profiles
+vanish near the boundary of this square, so they also define torus functions. Let F have columns
+Fx,p = exp
+2πip·x
+16N , x∈QN,
+using the frequencies of this group. They are distinct modulo 16N, and orthogonality of these
+unnormalized waves gives
+F∗F = (16N)2I, ∥F∥op = 16N. (3.14)
+For direction j, let Pj restrict functions on QN to the origins of the coordinate-j edges in E. Let
+Mv denote multiplication by v on QN, and set
+∆jϕ(x) = ϕ((x+ ej)/N)−ϕ(x/N), ϕ(j)(x) = ϕ((x+ ej)/N).
+The directional block of U has the exact factorization
+Uj= PjM∆j ϕFdiag(r−1
+p )
++ PjMϕ(j) Fdiag exp(2πipj/(16N))−1
+rp
+. (3.15)
+Here ∥Pj∥op ≤1, ∥∆jϕ∥∞≤C/N, and the last diagonal factor has operator norm at most C/N,
+since |pj|≤rp. Equation (3.14) now gives ∥Uj∥op ≤C and hence ∥U∥op ≤C after combining the
+two directions.
+The contribution of this group is
+Tgroup = Udiag(r−1
+p )U∗
+.
+The finite-matrix inequality ∥ADB∥HS ≤∥A∥op∥D∥HS∥B∥op therefore implies
+∥Tgroup∥2
+HS ≤C
+r−2
+p ≤C′
+p
+N
+r=1
+rr−2 ≤C′′(1 + log N).
+The triangle inequality over the four groups gives the same order for ∥T∥2
+HS. Together with (3.13),
+this proves (3.10).
+11
+--- Page 12 ---
+3.2 From the test form to the boundary twist
+Proof of Proposition 3.1. Apply Proposition 2.2 in the law with twist t, using the family (3.6). The
+left side is
+Rt(−iλNh,iλNh) = λ2
+NRt(h,h),
+because Rt is bilinear and h is real. Lemma 3.2 gives, uniformly in t,
+Rt(h,h) ≤
+Cβ(1 + log N)
+(log N)2 ≤
+C′
+β
+. (3.16)
+log N
+We must transfer this upper bound to h without treating Rt as a positive form. If Rt(h,h) ≤0,
+the desired positive upper bound already holds. Otherwise, the defining second-derivative identity
+and the pointwise bound on H2,t give
+⟨Xt(hc)2⟩t <−⟨H2,t(hc,hc)⟩t ≤β∥h∥2
+2 ≤Cβ. (3.17)
+Put d= h−h. The current is a real random variable on real edge forms, and
+|Xt(dc)|≤β∥d∥1 ≤Cβ
+N
+.
+Consequently ordinary Cauchy–Schwarz for random variables, followed by (3.17), yields
+⟨Xt(hc)2
+−Xt(hc)2⟩t ≤2⟨Xt(hc)2⟩1/2
+t ∥Xt(dc)∥∞+ ∥Xt(dc)∥2
+∞
+Cβ
+≤
+. (3.18)
+N
+The local quadratic term satisfies the stronger pointwise bound
+|H2,t(hc,hc)−H2,t(hc,hc)|≤β
+|de||he + he|
+e∈E
+≤Cβ
+N2. (3.19)
+Equations (3.16)–(3.19) and the formula for Rt imply in both cases that
+−
+= Rt(h,h) ≤
+Z(t)
+Cβ
+log N +
+Cβ
+N ≤δN, δN =
+. (3.20)
+log N
+All constants are independent of the boundary twist, the retained vertices and edges, and the
+admissible strengths.
+Finally, Z is positive, smooth, and 2π-periodic. Set M= maxtZ(t) and choose t0 with
+Z(t0) = M. Then Z′(t0) = 0, and (3.20) implies Z′′(t) ≥−δNZ(t) ≥−δNM. For any t, choose
+an orientation ϵ ∈{−1,1}and 0 ≤ℓ ≤π with t= t0 + ϵℓ modulo 2π. Twice integrating the
+second-derivative bound for v→Z(t0 + ϵv) gives
+Z(t) ≥M−
+δNMℓ2
+2 ≥M 1−
+π2δN
+2.
+Taking the minimum and enlarging Cβ proves (3.1). Since Z(π)/Z(0) ≥min Z/max Z, it also
+proves (3.2).
+Z′′(t)
+C′
+β
+12
+--- Page 13 ---
+4 Sign clusters and exponential decay
+We now turn the uniform annulus estimate into a bound on connections. The argument uses
+sign clusters, of the type studied for continuous-spin systems in [4]. We prove the finite-volume
+comparison statements needed here, including the comparison with pinned spins.
+We return to the free spin law (1.1) and its expectation ⟨·⟩(n)
+G,b, now on an arbitrary finite graph
+G= (V,E) with strengths be ∈[0,β]. Until the final subsection, n= 3 and we write the spins as sx.
+4.1 An associated amplitude and bond law
+Write
+sx = (rxτx,qxcos θx,qxsin θx), qx = (1−r2
+x)1/2
+. (4.1)
+Under the reference measure, the variables rx, τx, and θx are independent and uniform on [0,1],
+{−1,1}, and R/(2πZ), respectively. Indeed, the first coordinate of a uniform point on S2 is uniform
+on [−1,1], independently of its azimuthal angle. Conditional on all the amplitudes r= (rx)x∈V, the
+signs and angles are independent Gibbs systems with respective couplings
+Kxy = bxyrxry, Lxy = bxyqxqy. (4.2)
+Their edge energies are τxτy and cos(θx−θy). Let ZI(K) and ZP(L) denote their partition functions,
+using uniform probability reference measures. The amplitude density is therefore proportional to
+ρ(r) = ZI(K(r))ZP(L(r)). (4.3)
+We now use the embedded Ising representation underlying Wolff’s reflection clusters [19], coupled
+to bonds as in Edwards–Sokal [6]. Given the spins, sample bonds ηe ∈{0,1}independently. For
+e= {x,y}, set
+pe = 1−e−2Ke
+, P(ηe = 1 |s) = pe1{τx=τy }. (4.4)
+The elementary identity
+eKeτxτy = eKe (1−pe) + pe1{τx=τy } (4.5)
+showsthat, conditionalonr,η, thesignsareindependentfairsignsontheopenconnectedcomponents.
+In particular, we obtain the weighted connection identity of Campbell and Chayes [4, Corollary 4,
+Equation (7)]:
+⟨s1
+xs1
+y⟩(3)
+G,b= E rxry1{x↔y} , (4.6)
+where the connection uses only open edges of G.
+To bound these connections, we will show that fixing any set of spins at (1,0,0) cannot decrease
+the probability of an increasing bond event. We will apply this comparison to simultaneous annulus
+crossings. Its proof uses association jointly in amplitudes and bonds, because the pinning condition
+constrains amplitudes as well as cluster signs.
+We use a finite-product version of the Fortuin–Kasteleyn–Ginibre association criterion [8],
+allowing both discrete and continuous coordinates, and include its proof. A probability law on
+a coordinatewise ordered product is associated if the covariance of any two bounded increasing
+functions is nonnegative. A positive function w is log-supermodular if
+w(u∨v)w(u∧v) ≥w(u)w(v),
+where join and meet are taken coordinatewise.
+13
+--- Page 14 ---
+Lemma 4.1. Let w be a positive log-supermodular density on a finite product of compact intervals
+or finite chains, with respect to the product of Lebesgue or counting measures. In the interval
+case, suppose w is continuous. The probability law proportional to w is associated. Moreover,
+its conditional law on all but one coordinate increases stochastically as the remaining coordinate
+increases.
+Proof. For one coordinate, association follows by taking independent copies X,X′and writing
+2 Cov(F(X),H(X)) = E (F(X)−F(X′))(H(X)−H(X′)) ≥0.
+Proceed by induction on the number of coordinates. Write a point as (u,t), with t the final
+coordinate. Each conditional density w(u,t) is log-supermodular in u, and its law is associated by
+induction. For t′≥t, log-supermodularity implies that w(u,t′)/w(u,t) is increasing in u: apply the
+defining inequality to (u,t′) and (v,t) when u≤v. Tilting the conditional law at tby this increasing
+likelihood ratio, and applying its association, shows that the conditional law at t′ stochastically
+dominates it. The ratios are bounded in the continuous case by positivity and compactness.
+If F(u,t) and H(u,t) are increasing, their conditional expectations are consequently increasing
+functions of t. The decomposition
+Cov(F,H) = E Cov(F,H |t) + Cov E[F |t],E[H |t]
+has nonnegative terms by induction and the one-coordinate case. This proves both assertions.
+The following restricted correlation inequalities are the Ising and plane-rotator cases of the
+method of Ginibre [11]. Their scope is important: no such inequality for the full vector-spin law is
+assumed.
+Lemma 4.2. In either the free Ising or the free planar system on a finite graph with nonnegative
+couplings, every edge energy has nonnegative mean, and any two edge energies have nonnegative
+covariance.
+Proof. The mean inequality follows by expanding the Gibbs exponential. For Ising spins, every
+reference moment of a sign monomial is either zero or one. For planar spins, each cosine of an angle
+difference has nonnegative Fourier coefficients, so every product of such cosines has a nonnegative
+constant Fourier coefficient.
+For covariances, take two independent copies of the Gibbs system. If Te and Tf are two edge
+energies and primes denote the second copy, then
+2 Cov(Te,Tf) = E (Te−T′
+e)(Tf−T′
+f). (4.7)
+In the planar reference integral, make the substitution θ= φ+ψ, θ′
+= φ−ψmodulo 2π. Independent
+uniform φ,ψ produce independent uniform θ,θ′: this is a surjective homomorphism of compact tori,
+and therefore preserves Haar probability. For an oriented edge g, write φg = φx−φy, and similarly
+for ψg. The doubled density numerator becomes
+exp  2
+Lgcos φgcos ψg
+g∈E
+ , Te−T′
+e
+=−2 sin φesin ψe.
+Consequently the unnormalized numerator on the right of (4.7) is
+4
+a∈NE
+0
+ g∈E
+(2Lg)ag
+   sin φesin φf
+g∈E
+(cos φg)ag dφ 2
+≥0,
+14
+ag!
+--- Page 15 ---
+where the integral uses product Haar probability. Each integral is real; the possible multiplicity of
+the torus map introduces no factor because the measures are probabilities.
+For Ising reference signs d,d′, set u= (d+ d′)/2 and v= (d−d′)/2 at each site. Their sitewise
+values are (1,0),(−1,0),(0,1),(0,−1), with equal probabilities. Every mixed monomial in u,v has
+nonnegative expectation: a monomial involving positive powers of both vanishes, an odd pure
+moment vanishes, and an even pure moment is nonnegative. The doubled density is
+exp  2
+g={x,y}
+Kg(uxuy + vxvy) ,
+and an edge-energy difference is 2(uxvy + vxuy). Expanding the exponential and the product
+of two differences gives only nonnegative coefficients multiplying nonnegative reference moments.
+All expansions above are absolutely integrable on the finite products, proving the covariance
+assertion.
+The next result is the finite-graph amplitude association established by Campbell and Chayes [4,
+Lemma 2]. We include its proof because both its sign structure and its boundary-free hypothesis
+matter below.
+Lemma 4.3. The amplitude law with density (4.3) is associated.
+Proof. For either partition function, with couplings Je(r) and edge energies Te, differentiation in
+distinct site variables rx,ry gives
+∂x∂ylog Z(J(r)) =
+⟨Te⟩∂x∂yJe
+e
++
+e,f
+Cov(Te,Tf)(∂xJe)(∂yJf).
+For J= K, the first derivatives are nonnegative. For J= L, they are nonpositive, so the products
+in the second sum are again nonnegative. The distinct-site mixed derivatives of individual couplings
+vanish unless e= {x,y}, in which case
+∂x∂yKxy = bxy, ∂x∂yLxy = bxy
+≥0
+qxqy
+in the open amplitude cube. Lemma 4.2 therefore shows that every distinct-site mixed derivative of
+log ρ is nonnegative there. An increment of log ρ in one coordinate is thus nondecreasing in every
+other coordinate. For two points u,v, compare the successive increments from u∧v to u with the
+same coordinate increments from v to u∨v. Their sum gives the log-supermodular inequality in
+the open cube, and continuity extends it to the closed cube. The possible singularity of derivatives
+at rx = 1 is immaterial. The density itself is positive and continuous, so Lemma 4.1 applies.
+The conditioning argument used for bond association in Campbell–Chayes [4, Corollary 1] also
+gives the following joint statement.
+Lemma 4.4. The joint free law of r and η is associated, with both amplitudes and bond indicators
+ordered coordinatewise.
+Proof. Conditional on r, summing the signs in (4.5) gives a bond weight proportional to
+2k(η)
+e∈E
+pηe
+e (1−pe)1−ηe
+, (4.8)
+rxry
+15
+--- Page 16 ---
+where k(η) counts all open components, including singletons. The function k is supermodular:
+the change on opening an edge is−1 if its endpoints were disconnected and 0 otherwise, and this
+change increases as other bonds are opened. Hence the weight is log-supermodular and its law
+is associated by Lemma 4.1. Increasing any nondegenerate parameter pe tilts the weight by an
+increasing likelihood ratio. Association therefore implies stochastic increase of the conditional bond
+law in each pe, and consequently in r. A zero parameter forces its edge closed; restriction to the
+remaining edges, or continuity, handles these degenerate cases.
+For bounded increasing functions F(r,η) and H(r,η), conditional association makes E[Cov(F,H |
+r)] nonnegative. Their conditional means are increasing in r, by stochastic monotonicity of the
+bond law and their direct monotonicity in r. Their covariance is nonnegative by Lemma 4.3. The
+total covariance identity proves the claim.
+4.2 Pinning and crossings
+Let s∗= (1,0,0). For any set B ⊆V, the pinned spin law means that sx = s∗for x∈B, while all
+other spins retain uniform reference measures and the same edge interactions. Bonds are sampled
+by the same rule (4.4).
+Proposition 4.5 (Pinning comparison). For the three-component free spin law on any finite graph
+with nonnegative strengths, and bonds sampled by (4.4), pinning any set of spins to s∗ cannot
+decrease the probability of any increasing bond event A.
+Proof. For 0 < ε < 1, condition the free system on rx ≥1−ε and τx = 1 for every x ∈B.
+Conditional on r,η, the probability of the sign requirement is 2−kB (η), where kB is the number of
+open components meeting B. Thus the induced law of r,η is tilted by
+Tε(r,η) = 1{rx≥1−ε for all x∈B}2−kB (η)
+.
+Opening an edge cannot increase kB; this also holds when it merges a component meeting B with
+one not meeting B. Consequently Tε is increasing. Lemma 4.4 gives
+E[1ATε]
+E[Tε] ≥P(A).
+As ε↓0, the conditioned reference measures on the positive caps converge to point masses at s∗.
+The finite-volume Gibbs weight is bounded, positive, and continuous. The spin-to-bond kernel is
+also continuous, since its edge-opening probability is
+1−exp−2bxymax{s1
+xs1
+y,0}.
+In particular there is no discontinuity at a zero first coordinate. Integrating any event of the finitely
+many bonds and passing to the limit proves the asserted comparison for exact pinning.
+We now specialize to finite subgraphs of the nearest-neighbor graph on Z2, with arbitrary
+strengths in [0,β]. For z∈Z2 and an integer N ≥2, put
+DN(z) = {v∈Z2 : N ≤∥v−z∥∞≤2N}.
+An annulus crossing is an open path in the restriction of G to DN(z), joining its layers of radii N
+and 2N. Edges or vertices outside this annulus are not allowed in the path.
+16
+--- Page 17 ---
+Proposition 4.6 (Uniform crossing suppression). For each β <∞there are numbers pN = pN(β) >
+0 tending to zero as N →∞with the following property. For every finite lattice subgraph, every
+strength array in [0,β], and every list of centers whose closed boxes of sup radius 2N are pairwise
+disjoint, the free probability that all the corresponding annuli are crossed is at most pN to the number
+of annuli. The boxes need not lie inside the finite graph.
+Proof. First work in one restricted annulus graph. Pin both of its layers to s∗, and let Z(0) be its
+partition function. Let Z(π) be the partition function with the inner layer changed to−s∗and the
+outer layer left at s∗. Then
+Z(π)
+Ppinned(crossing) = 1−
+Z(0). (4.9)
+Indeed, in the expansion (4.5), every open component missing the pinned layers has two sign choices.
+A component meeting a pinned layer has one sign choice, provided all prescribed signs on it agree.
+Changing the inner signs therefore removes exactly the bond configurations joining the two layers
+and changes the weight of none of the remaining configurations. All other factors are unchanged:
+the boundary amplitudes are r= 1,q= 0, and the reference normalization for the unpinned signs is
+the same. This argument holds at every interior amplitude configuration and hence after integration.
+If a layer has no vertices, both sides of (4.9) are zero.
+By Proposition 3.1, the right side of (4.9) is bounded uniformly by a nonnegative sequence
+tending to zero. Enlarge it slightly to obtain a strictly positive sequence pN with the same limit.
+For several annuli, pin all their present boundary-layer sites tos∗simultaneously. The intersection
+of their crossing events is increasing, so Proposition 4.5 bounds its free probability by its pinned
+probability. In the pinned system, each unpinned annulus region is separated from every vertex
+outside that annulus by the pinned layers: a nearest-neighbor path cannot jump across either layer.
+The unpinned annulus spins are therefore independent with precisely the required fixed boundary
+values. For each resulting annulus marginal, apply Equation (4.9) to the partition functions of that
+restricted annulus graph. Boundary-only interactions contribute constants, and the independent
+sampling of edge bonds preserves independence of the crossing events. Their probabilities multiply,
+proving the bound.
+This separation uses only edges present in G. Missing vertices or edges, including those beyond
+the finite volume, cannot create an unseparated nearest-neighbor interaction. Pinning the layer sites
+that are present and applying Proposition 3.1 to the restricted subgraph proves the assertion also
+for truncated boxes.
+4.3 From crossings to exponential decay
+Proposition 4.7. For every finite β > 0 there are constants A0 < ∞and m0 > 0, depending
+only on β, such that the three-component free bond law on every finite square-lattice subgraph with
+strengths in [0,β] satisfies
+P(x↔y) ≤A0 exp(−m0∥x−y∥2) (x,y∈V).
+Proof. Translate the lattice so that x = 0. Choose a finite integer N ≥2 so large that, for the
+sequence in Proposition 4.6,
+0 <p:= pN <1, α:= 4p1/25 <1. (4.10)
+Partition Z2 into boxes z+ {0,...,N−1}2, with coarse vertices z ∈NZ2. Suppose 0 and y are
+joined by an open path and d := ∥y∥∞ > 4N. Recording the visited boxes and erasing loops
+17
+--- Page 18 ---
+produces a simple nearest-neighbor coarse path from the origin’s box to the box containing y. If its
+length is k, then
+k≥d/N−1. (4.11)
+Each vertex z of this simple coarse path corresponds to a box visited by the original open path,
+at some vertex strictly within sup distance N of z. At least one of the original endpoints is at
+distance greater than 2N from z: otherwise their mutual distance would be at most 4N. A segment
+of the original path from the visited vertex to that endpoint thus contains a crossing of DN(z): take
+its first hit on the outer layer and its last preceding hit on the inner layer. The intervening segment
+stays in the annulus. It does not matter whether that segment survived coarse loop erasure; its
+edges are still open.
+Among the k+ 1 distinct coarse vertices, one of the 25 residue classes modulo 5N in the two
+coordinates contains at least (k+ 1)/25 vertices. Their closed outer boxes of sup radius 2N are
+disjoint, because distinct centers in the class differ by at least 5N in some coordinate. Choose
+one maximizing class deterministically for each candidate coarse path. Proposition 4.6 bounds the
+probability that this path has all its required crossings by p(k+1)/25. There are at most 4k coarse
+paths of length k from the initial box. The union bound and (4.11) therefore give
+P(0 ↔y) ≤p1/25
+αk
+k≥⌈d/N−1⌉
+≤ p1/25
+α(1−α) exp−
+−log α
+N d .
+Since d≥∥y∥2/√2, take
+>0.
+m0 =−log α
+√2 N
+Increasing the finite prefactor to cover d≤4N proves the result. Every estimate was uniform in the
+finite subgraph and its strengths.
+4.4 Conditioning to three components
+We have proved the uniform connection estimate in three dimensions. To pass to higher-dimensional
+spheres, we need a statement about the conditional reference measure, not a new association
+theorem. The following is the block-coordinate version of the conditional projection in Aru–Garban–
+Sepúlveda [2, Proposition 2.4].
+Lemma 4.8 (Three-component conditional law). Let n > 3, and let σx ∈Sn−1 have the free
+Gibbs law (1.1) on a finite graph. Write σx = (ρxsx,vx), with vx ∈Rn−3
+, ρx = 1 −|vx|2, and
+sx ∈S2 whenever ρx > 0. Conditional on (vx)x∈V, the directions (sx)x∈V have exactly the free
+three-component Gibbs law with strengths bxyρxρy ∈[0,β].
+Proof. Represent a uniform sphere point by (U,V)/ |U|2 + |V|2, where U ∈R3 and V ∈Rn−3 have
+independentstandardGaussiancoordinates. ThedirectionU/|U|isuniformonS2 andisindependent
+of (|U|,V). Since v= V/ |U|2 + |V|2 depends only on these latter variables, the three-component
+direction is independent of v under the reference law. Applying this representation independently at
+all sites proves that, conditional on all vx, the reference directions remain independent and uniform
+on S2
+.
+The conditioned interaction is
+{x,y}∈E
+bxyvx·vy +
+{x,y}∈E
+18
+bxyρxρysx·sy.
+--- Page 19 ---
+The first sum is constant under the conditional law and cancels from its normalization. The second
+gives the asserted couplings. The event ρx = 0 has reference probability zero and still has Gibbs
+probability zero because the finite Gibbs density is positive and bounded. Alternatively, choosing
+any independent reference direction at such a site would decouple it and leave all spin products
+unchanged.
+Proof of Theorem 1.1 and Corollary 1.2. For n= 3, Equation (4.6) and Proposition 4.7 give
+0 ≤⟨s1
+xs1
+y⟩(3)
+G,b ≤A0e−m0∥x−y∥2
+.
+For n>3, apply Lemma 4.8. Conditional on all vx, the first-coordinate correlation is ρxρy times the
+corresponding three-component first-coordinate correlation. The latter is nonnegative and satisfies
+the same bound, uniformly in the conditional strength array. Since 0 ≤ρxρy ≤1, averaging gives,
+for every n≥3,
+0 ≤⟨σ1
+xσ1
+y⟩(n)
+G,b ≤A0e−m0∥x−y∥2
+.
+The original free spin law is invariant under coordinate permutations, so
+⟨σx·σy⟩(n)
+G,b= n⟨σ1
+xσ1
+y⟩(n)
+G,b ≥0.
+Taking A= nA0 and m= m0 proves Theorem 1.1.
+The constants are independent of the volume, so the same estimate passes to the limsup in (1.3).
+If a subsequence converges locally weakly, the expectation of the bounded continuous local function
+σ→σ0·σx converges along it. Its limit therefore satisfies the same bound. This proves Corollary 1.2
+without a uniqueness assertion.
+References
+[1] Michael Aizenman and Barry Simon. Local Ward identities and the decay of correlations in
+ferromagnets. Communications in Mathematical Physics, 77:137–143, 1980.
+[2] Juhan Aru, Christophe Garban, and Avelio Sepúlveda. Percolation for 2D classical Heisenberg
+model and exit sets of vector valued GFF. Communications in Mathematical Physics,
+406(2):37, 2025. Article 37.
+[3] V. L. Berezinskii. Destruction of long-range order in one-dimensional and two-dimensional
+systems having a continuous symmetry group. I. classical systems. Soviet Physics JETP,
+32(3):493–500, 1971.
+[4] M. Campbell and L. Chayes. The isotropic O(3) model and the Wolff representation. Journal
+of Physics A: Mathematical and General, 31(13):L255–L259, 1998.
+[5] W. Driessler, L. Landau, and J. Fernando Perez. Estimates of critical lengths and critical
+temperatures for classical and quantum lattice systems. Journal of Statistical Physics,
+20(2):123–162, 1979.
+[6] Robert G. Edwards and Alan D. Sokal. Generalization of the
+Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Physical
+Review D, 38(6):2009–2012, 1988.
+[7] C. M. Fortuin and P. W. Kasteleyn. On the random-cluster model: I. Introduction and
+relation to other models. Physica, 57(4):536–564, 1972.
+19
+--- Page 20 ---
+[8] C. M. Fortuin, P. W. Kasteleyn, and J. Ginibre. Correlation inequalities on some partially
+ordered sets. Communications in Mathematical Physics, 22:89–103, 1971.
+[9] Jürg Fröhlich and Thomas Spencer. The Kosterlitz–Thouless transition in two-dimensional
+Abelian spin systems and the Coulomb gas. Communications in Mathematical Physics,
+81:527–602, 1981.
+[10] Maxime Gagnebin and Yvan Velenik. Upper bound on the decay of correlations in a general
+class of O(N)-symmetric models. Communications in Mathematical Physics, 332(3):1235–1255,
+2014.
+[11] J. Ginibre. General formulation of Griffiths’ inequalities. Communications in Mathematical
+Physics, 16(4):310–328, 1970.
+[12] J. M. Kosterlitz and D. J. Thouless. Ordering, metastability and phase transitions in
+two-dimensional systems. Journal of Physics C: Solid State Physics, 6(7):1181–1203, 1973.
+[13] Antti J. Kupiainen. On the 1/n expansion. Communications in Mathematical Physics,
+73:273–294, 1980.
+[14] Oliver A. McBryan and Thomas Spencer. On the decay of correlations in SO(n)-symmetric
+ferromagnets. Communications in Mathematical Physics, 53:299–302, 1977.
+[15] N. D. Mermin. Absence of ordering in certain classical systems. Journal of Mathematical
+Physics, 8(5):1061–1064, 1967.
+[16] N. D. Mermin and H. Wagner. Absence of ferromagnetism or antiferromagnetism in one- or
+two-dimensional isotropic Heisenberg models. Physical Review Letters, 17:1133–1136, 1966.
+[17] Adrian Patrascioiu and Erhard Seiler. Percolation and the existence of a soft phase in the
+classical Heisenberg model. Journal of Statistical Physics, 106:811–826, 2002.
+[18] Alexander M. Polyakov. Interaction of Goldstone particles in two dimensions. applications to
+ferromagnets and massive Yang–Mills fields. Physics Letters B, 59:79–81, 1975.
+[19] Ulli Wolff. Collective Monte Carlo updating for spin systems. Physical Review Letters,
+62(4):361–364, 1989.
+20

@@ -1,0 +1,24 @@
+SlabReceipts.lean:108:31: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+SlabReceipts.lean:108:8: error: (kernel) excessive memory consumption detected
+SlabReceipts.lean:110:37: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+SlabReceipts.lean:110:8: error: (kernel) excessive memory consumption detected
+'SlabCheck.a_gt' does not depend on any axioms
+'SlabCheck.a_lt' does not depend on any axioms
+'SlabCheck.hex_eq' does not depend on any axioms
+'SlabCheck.hex_lt' does not depend on any axioms
+'SlabCheck.tail_lt' does not depend on any axioms
+'SlabCheck.sum_eq' does not depend on any axioms
+'SlabCheck.final_eq' does not depend on any axioms
+'SlabCheck.final_lt' does not depend on any axioms
+'SlabCheck.haar_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabCheck.two_pow_le_fact' does not depend on any axioms
+'SlabCheck.N2' does not depend on any axioms
+'SlabCheck.N4' does not depend on any axioms
+'SlabCheck.N6' does not depend on any axioms
+'SlabCheck.N8' depends on axioms: [SlabCheck.N8]
+'SlabCheck.N8_le' depends on axioms: [SlabCheck.N8_le]
+~/.elan/bin/lean -j1 -M 4000 SlabReceipts.lean  186.21s user 444.64s system 89% cpu 11:46.05 total

@@ -1,0 +1,14 @@
+random search, pi symmetric: largest h = 0.008285  (bound 2/225 = 0.008889)
+random search, pi NOT symmetric: largest h = 0.008015  (bound 2/225 = 0.008889)
+two-function example: h = 0.008285 ; 2 log(1+eps^2) - log(1+eps^4) = 0.008285 ; eps = 0.064494
+off-diagonal symmetric pi: eigenvalues of K = [-0.06449446  1.        ]  h = 0.008285 (a negative eigenvalue is present)
+two-state channel: excess = 2 log(1+q^2) - log(1+q^4)
+  q = 0.99    excess = 0.693046
+  q = 0.9     excess = 0.682188
+  q = 0.5     excess = 0.385662
+  q = 0.1     excess = 0.019801
+  q = 0.05    excess = 0.004988
+  q = 0.0236  excess = 0.001113
+  q = 0.0224  excess = 0.001003
+  q = 0.01    excess = 0.000200
+  log 2 = 0.693147 ; budgets 1/900 = 0.001111, 1/1000 = 0.001000

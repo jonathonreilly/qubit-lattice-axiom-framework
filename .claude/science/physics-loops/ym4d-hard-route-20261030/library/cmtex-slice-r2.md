@@ -74,3 +74,41 @@ Sum: D_b(1) is about 0.027, against 0.0207 at b = 0 (slab check 1.3) and the GUI
 **1.7 Where the budget sits (ARGUED).** One temporal cycle of length l has sup norm 4 u^l and there are about 4.68^l of them per site; 4.68 u = 0.97. So the one-copy exponent log Q_U has no usable sup-norm expansion at s = 17/20 (Q_1(1) is the O(4) model at 91 percent of its critical coupling 0.936). Squared, the ratio is 4.68 u^2 = 0.20. Every proof has to treat the remainder in L^2 of the two-copy system, with exact Haar orthogonality on the links that carry temporal labels. This is the content of round 1's first unproved step.
 
 Section 1 written at 08:33Z (date -u).
+
+## 2. The unpaid term in exact forms, and where each cheap route fails (step 2)
+
+Kind of result: exact identities (PROVED, each in a few lines) and short obstruction notes. No bound on (29) is proved in this section. The obstruction notes are sketches for direction (FINISH rule 12 (f)); none is checked by another provider, and none closes a route.
+
+**2.1 Variance form (PROVED).** Q_U is positive and bounded. Put L = log Q_U and Lambda(t) = log nu_b(Q_U^t). Then Lambda''(t) = Var_{nu^(t)}(L) with nu^(t) proportional to Q_U^t nu_b, and
+
+    D(Q_U) = Lambda(2) - 2 Lambda(1) + Lambda(0) = integral_0^2 (1 - |t - 1|) Var_{nu^(t)}(L) dt <= sup_{0<=t<=2} Var_{nu^(t)}(log Q_U).      (V)
+
+So (T) follows from a variance bound 1/16 for one function, log Q_U, under the measures Q_U^t nu_b. The same computation with Phi(t) = log nu_b(P^{2-t} Q_U^t), for any positive P, gives
+
+    Xi(Q, P) := log [ nu_b(Q^2) nu_b(P^2) / nu_b(Q P)^2 ] = integral_0^2 (1 - |t - 1|) Var_{P^{2-t} Q^t nu_b}(log(Q/P)) dt.      (V')
+
+**2.2 Round 1's (30), rechecked, and its cheapest row (PROVED; the algebra of (30) re-derived line by line).** With eta_j = P^j nu_b / nu_b(P^j), R = Q/P, rho = d eta_1 / d eta_2: eta_2(rho) = 1 and eta_2(rho^2) = e^{D(P)}; nu_b(Q^2) = nu_b(P^2) eta_2(R^2); nu_b(Q) = nu_b(P) eta_2(R rho) >= nu_b(P) eta_2(R)(1 - c d) by Cauchy-Schwarz on the centred factors, with c = sd_{eta_2}(R)/eta_2(R) and d = sqrt(e^{D(P)} - 1). Hence D(Q) <= D(P) + log(1 + c^2) - 2 log(1 - c d), which is (30). Note c^2 = e^{Xi(Q,P)} - 1.
+
+Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D(P) <= B_sq (its (28) paragraph "Square and chord prices"). B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)] with a = 73/10000 is 0.0205626... (my arithmetic, section 3), so d < 0.14415. Then c <= 0.105 gives log(1 + c^2) - 2 log(1 - c d) < 0.04163 < 1/16 - 0.02057. So:
+
+    (REM-P)   sup_U Xi(Q_U, P_U) <= log(1 + 0.105^2) = 0.01096...   implies (T), given D(P) <= B_sq.
+
+This row is not in round 1's table (its rows are M_w, M_7, M_*, with c at most 1/40, 0.028, 0.03). By (V'), (REM-P) is a variance bound 0.0109 for log(Q_U/P_U), the exponent of all temporal supports other than single squares. GUESSED size of Xi(Q_1, P_1): about 0.0005 (hexagons 4 u^12 . 11264 = 0.00027, plus hexagon pairs through a common square about 0.0002). So the margin of (REM-P) is about 20 in variance. For round 1's row M_w the needed c^2 is 0.000625 against a GUESSED true value near 0.000015: about 40. Both rows ask the same thing: an L^2 bound, to all orders, for a remainder whose sup norm is of order one.
+
+**2.3 A differential form in b (PROVED).** Write nu = nu_beta, f = Q_U/nu(Q_U), chi2 = nu(f^2) - 1 = e^{D_beta} - 1, H = sum_p x(A_p), and the probability measures mubar = f nu, theta = (f - 1)^2 nu / chi2. Then
+
+    d/d beta log chi2 = E_theta(H) - 2 E_mubar(H) + E_nu(H).      (DB)
+
+Proof. d/d beta nu(G) = nu(G H°), H° = H - nu(H). So (e^D)' = nu(f^2 H°) - 2 nu(f^2) nu(f H°), and nu(f^2 H°) = nu((f-1)^2 H°) + 2 nu(f H°). QED.
+Consequence with the slab check's proved Haar value chi2_0 <= 0.0391: (T) holds if the right side of (DB) is at most 0.589 for every beta in [0, 17/20] and every U. The right side vanishes when f is log-normal jointly with H; it is a normalized third cumulant. GUESSED size: about 0.25 at beta = 0 (from the hexagon-square term 0.0051 against 0.0207). The two extensive pieces E_theta(H°) and 2 E_mubar(H°) are each about 5.8 at U = 1 (GUIDE: shift 2.88) and cancel.
+
+**2.4 Obstruction notes (ARGUED sketches, unchecked; each concerns one proof style only).**
+
+- O1, pointwise control of log Q_U fails. At A = U = 1 the vertex integral is the O(4) model at coupling 17/20. The random-walk majorant of its two-point function converges only below N/(2d) = 2/3. So no bound on the link response of log Q_U that is uniform in A can be summable; any estimate must average over A together with the vertex fields.
+- O2, a Hoelder transfer from Haar to nu_b fails. The density W = d nu_b/dA has Haar log-variance 1536 b^2/4 = 277. A split with exponents (1 + eps, 1/eps) costs a factor exp(139 eps) and asks for moments of order 1/eps of the remainder; at eps = 1/139 the moment order is 139, and the square product alone has Haar moments E P^{2q} of order exp(0.04 q^2). Local versions lose Haar orthogonality between overlapping supports.
+- O3, a Poincare inequality cannot give (T) at leading order. For gauge-invariant functions under Haar the sharp constant is 1/12 (four links, eigenvalue 3 each, radius-one metric on S^3), and it is attained by square characters. Any link-wise tensorization of the variance loses the factor 4 on the square term, against a margin of 2.3. Used on the remainder only, it asks for the L^2 norm of the gradient of log(Q/P), which is O1 again.
+- O4, the selected-link device of round 1 does not extend as it stands. With unselected links held fixed, a temporal strand on an unselected link is not integrated, so its term is charged in sup norm. Round 1's chords are exactly the loops with two selected links. A loop with no selected link (the planar 2-by-2 perimeter, round 1 L1064) is charged 4 u^8 with no pairing; a loop with 2k selected links is a strand through 2k integrated nodes, and the pairing components are then ribbon graphs, not cyclic walks.
+
+**2.5 What a complete proof needs (ARGUED).** A polymer expansion of the three-layer slab of 1.5, with exact Haar integration on every link that carries a temporal label and on the vertex fields, an activity bound with the right dimension factors (price about u per unpaired temporal link, u^2 per paired link, r near u_b per face), and exact values for the square sector (round 1's (4)) and the hexagon-square sector (0.0043 at U = 1). Crude activity bounds do not converge here: with the bound "integral at most 1" a one-copy loop filled by a strip of faces costs (2u)^2 (2 u_b) = 0.069 per two links against an entropy of 21.9. I did not build this expansion. It is the first place where this line needs a further estimate.
+
+Section 2 written at 08:45Z (date -u).

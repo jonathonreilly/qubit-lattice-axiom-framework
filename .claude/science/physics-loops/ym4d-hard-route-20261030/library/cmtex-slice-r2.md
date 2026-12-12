@@ -89,7 +89,7 @@ So (T) follows from a variance bound 1/16 for one function, log Q_U, under the m
 
 **2.2 Round 1's (30), rechecked, and its cheapest row (PROVED; the algebra of (30) re-derived line by line).** With eta_j = P^j nu_b / nu_b(P^j), R = Q/P, rho = d eta_1 / d eta_2: eta_2(rho) = 1 and eta_2(rho^2) = e^{D(P)}; nu_b(Q^2) = nu_b(P^2) eta_2(R^2); nu_b(Q) = nu_b(P) eta_2(R rho) >= nu_b(P) eta_2(R)(1 - c d) by Cauchy-Schwarz on the centred factors, with c = sd_{eta_2}(R)/eta_2(R) and d = sqrt(e^{D(P)} - 1). Hence D(Q) <= D(P) + log(1 + c^2) - 2 log(1 - c d), which is (30). Note c^2 = e^{Xi(Q,P)} - 1.
 
-Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D(P) <= B_sq (its (28) paragraph "Square and chord prices"). B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)] with a = 73/10000 is 502039761/24414062500 = 0.0205635... (exact fraction by `ym4d-cmtex-slice2/recheck1.py`), so d < 0.14415. Then c <= 0.105 gives log(1 + c^2) - 2 log(1 - c d) < 0.04147 < 0.04193 < 1/16 - B_sq (float evaluation, a guide; the threshold is near c = 0.1059). So:
+Take P = prod_p q_p, the square product of round 1's (4), with round 1's bound D(P) <= B_sq (its (28) paragraph "Square and chord prices"). B_sq = 1536 a^2 [0.234 + 0.0024 ((4/3)^2 (15/4) + 0.51)] with a = 73/10000 is 502039761/24414062500 = 0.0205635... (exact fraction by `ym4d-cmtex-slice2/recheck1.py`), so d < 0.14415. Then c <= 0.105 gives log(1 + c^2) - 2 log(1 - c d) <= c^2 + 2 c d/(1 - c d) < 1/16 - B_sq, using log(1+x) <= x, -log(1-x) <= x/(1-x) and d^2 = e^{B_sq} - 1 <= B_sq + B_sq^2/(2(1 - B_sq)); the three rational inequalities are kernel-checked (`Budget.lean`, section 6.3; by float the threshold is near c = 0.1059). Also Xi <= 0.01096 gives c^2 = e^{Xi} - 1 <= 0.105^2 (same file). So:
 
     (REM-P)   sup_U Xi(Q_U, P_U) <= log(1 + 0.105^2) = 0.01096...   implies (T), given D(P) <= B_sq.
 
@@ -121,7 +121,8 @@ Script `ym4d-cmtex-slice2/recheck1.py` (0.2 s, no lock needed; floats are guides
 - CHECKED (own depth-first count on the torus): 1536 squares, 11264 hexagons, 106176 simple eight-cycles = 105984 contractible (207 per site) + 192 straight winding lines.
 - CHECKED (exact fraction): B_sq = 502039761/24414062500.
 - PROVED again here: the algebra of round 1's (5) and (30) (section 2.2), and round 1's pairing bound (1), which is the case k = 2 of Lemma POLY in section 4 (the Haar pairing formula, the two symmetrizer averages, the Cauchy-Schwarz step and the count of labelled pairings per walk multiset).
-- Read, not re-derived: round 1's cluster sums (2)-(4), its walk-count tables, and everything from its (6) on. Round 1's Lean files are not in this checkout. So D(P) <= B_sq is CITED from round 1 with only its last arithmetic rechecked. No statement of sections 4-5 below depends on it; section 2.2 does.
+- CHECKED (own enumeration on the selected-link graph, `ym4d-cmtex-slice2/recheck2.py`, exact integers and fractions; appended after section 6): 1536 faces, 768 selected links, G simple and 4-regular; cyclic non-backtracking words through a prescribed first arc at lengths 4, 6, 8, 10: 1, 2, 25, 130, and with zero mark 0, 2, 1, 10 (round 1's table L554); D_6 = 4265 and 1289 from round 1's formula; B_*(6/25) = 0.0023766 < 0.0024 with round 1's series A, Z, J. CHECKED by hand: the one-face identity d^2 log m/d lambda d mu = Var_{k_b}(h_p)/m^2 and the numbers (0.48 a + 8.10^-6)^2/0.996^2 < 0.234 a^2, 0.212 e^{0.1 + 8.0.0024} < 0.24.
+- Read, not re-derived: the exploration argument behind round 1's (2), its tree bound for (3), the derivative majorants in (4), its open-path tables, and everything from its (6) on. Round 1's Lean files are not in this checkout. So D(P) <= B_sq is CITED from round 1 with only its last arithmetic rechecked. No statement of sections 4-5 below depends on it; section 2.2 does.
 
 ## 4. Lemma POLY: Haar pairing for strands through any even number of integrated links (step 4)
 
@@ -220,3 +221,33 @@ No pointwise convergence of the cluster series of log Q_U is used. (It is not ex
 **5.5 What is missing for (E-b) (ARGUED).** (i) A bound for joint cumulants under eta_2 of several loop-product insertions: round 1's rooted block and tree sums ((6), (10)-(13), (23)-(24)) redone on the row system with chord families from all closed walks, where one insertion owns several chords that must all be closed. (ii) The sum over frak-J in that norm: a temporal cluster is charged through its loops, each loop needing its selected pairs closed by faces or by a loop of the other insertion; by hand the one-insertion mass per link is about 0.005, so the sum should converge with room, but I did not prove a Kotecky-Preiss bound for it. (iii) The marks on unselected links for loops (4.4 gives parity only). I did not start (i)-(iii).
 
 Section 5 written at 09:15Z (date -u).
+
+## 6. Verdict (step 6)
+
+**6.1 Which case occurred.** Unresolved. No violating U was found and none is expected (1.6). No identity of round 1 that I rechecked is broken (section 3). No majorant was run to its end, so no majorant is reported as exceeding the budget or diverging. (T) is neither proved nor disproved.
+
+**6.2 What this round adds, by label.**
+
+- PROVED, new: identity I2 (1.3), e^{D_b(U)} = integral dw exp Gamma_b(w; U), with the pointwise two-tilt form; the variance forms (V), (V') (2.1); the differential identity (DB) (2.3).
+- PROVED, new: Lemma POLY (4.2) with its price and counting forms; every closed lattice walk is an alternating polygon in round 1's selection (4.4); Lemma LOOP (5.1); Proposition JOINT (5.2). CHECKED: falsifier test of POLY (4.3) and exact counts (4.5).
+- PROVED, reduction with an open input: row (REM-P) of round 1's table (2.2), and Theorem E (5.3): (T) follows from round 1's D(P) <= B_sq and (E-b), M_E <= 0.01096.
+- Not proved: (E-b), or any bound on (29), (REM-P) or M_E. Round 1's first unproved step stands, in the weaker form (REM-P).
+- Used but not rechecked beyond arithmetic: round 1's D(P) <= B_sq (its (1)-(4) and (28)).
+
+**6.3 Kernel receipt.** `ym4d-cmtex-slice2/Budget.lean`, Lean 4.36.0 (commit 611c117bfaf7), `~/.elan/bin/lean -j1 -M 4000 Budget.lean`, run at 75 percent free memory, 4 s; log `Budget.log`. `import Init` only, `decide +kernel`, no `native_decide`, no `sorry`. The kernel checked exactly these five statements between rationals: B_sq = 502039761/24414062500; B_sq < 20564/10^6; 20564/10^6 + (20564/10^6)^2/(2(1 - 20564/10^6)) <= (14416/10^5)^2; c^2 + 2 c d/(1 - c d) < 1/16 - 20564/10^6 at c = 105/1000, d = 14416/10^5; and xi + xi^2/(2(1 - xi)) <= c^2 at xi = 1096/10^5. The three analytic inequalities named in 2.2 are written steps. `#print axioms`, verbatim:
+
+```
+'SliceR2.Bsq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.Bsq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.d_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.xi_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+**6.4 First unproved step, and the first place a further estimate is needed.** (REM-P): sup_U log[nu_b(Q_U^2) nu_b(P_U^2)/nu_b(Q_U P_U)^2] <= 0.01096. By Theorem E it is enough to prove (E-b): the joint cumulants, under the square-tilted spatial measure eta_2, of the loop functions of all temporal clusters other than single squares sum absolutely to at most 0.01096 with the weights 2^j - 2. By hand the sum is near 0.0008 at U = 1. What is missing is 5.5 (i)-(iii): a Kotecky-Preiss bound for the spatial gas with polygon insertions at b = 17/20 and its sum over all closed walks. This is a three-dimensional strong-coupling estimate at the named coupling; it is the further physical estimate the method needs.
+
+**6.5 Files.** `ym4d-cmtex-slice2/`: `prompt.txt` (lead's), `recheck1.py`, `recheck2.py`, `poly_test.py`, `poly_test.log`, `polygons.py`, `Budget.lean`, `Budget.log`. Nothing else was edited. Nothing was committed or pushed.
+
+**6.6 Provenance and limits.** One model, one session (Anthropic claude-fable-5-2, max), restarted once before any mathematics. Nothing here is checked by another provider. Sections 2.4, 2.5, 5.4 and 5.5 are ARGUED or GUESSED and must not be used to steer or close a route without a check (FINISH rule 12 (g)). Credit: round 1 (OpenAI gpt-6.3-astra) for the selection, the two-node pairing bound, the square estimate and (30); the slab check and the GUIDE as cited; Brydges, Frohlich and Seiler, and Durhuus and Frohlich, for the loop method and the diamagnetic bound used at b = 0. No statement of the Sussman-Alpoge account is read by this note.
+
+Section 6 written at 09:22Z (date -u).

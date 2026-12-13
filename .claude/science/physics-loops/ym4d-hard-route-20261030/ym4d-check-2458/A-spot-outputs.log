@@ -1,0 +1,65 @@
+## spot1.py
+bracket check [a,b]-c, [b,c]-a, [c,a]-b: 0.0 0.0 0.0
+second-order check |B - [Fx,Fy]/2| / |[Fx,Fy]/2| : 0.00012550683148879256
+h=0.20  |mixed fourth coefficient of B with pattern a,b,a,b| = 9.156e-14
+h=0.10  |mixed fourth coefficient of B with pattern a,b,a,b| = 2.814e-13
+h=0.05  |mixed fourth coefficient of B with pattern a,b,a,b| = 3.369e-11
+control pattern a,b,a,c: 6.957e-04
+h=2e-02 (199): lhs=-2.186064 rhs=(a^2+b^2-c^2)v=-2.185972  diff=9.20e-05
+h=1e-02 (199): lhs=-2.185965 rhs=(a^2+b^2-c^2)v=-2.185942  diff=2.30e-05
+acb-bca-(c^2-a^2-b^2): 0.0
+l=   8  Lambda_l=3.1876  Lambda_l/log l=1.5329
+l=  32  Lambda_l=4.7683  Lambda_l/log l=1.3758
+l= 128  Lambda_l=6.3881  Lambda_l/log l=1.3166
+l= 512  Lambda_l=8.0179  Lambda_l/log l=1.2853
+## spot4.py
+max over trials  ||Ia||_4/||a||_4 = 0.7198   ||dIa||_2/||da||_2 = 0.7834  (claim: both <= 1)
+doubled-edge sum minus coarse value, max abs: 0.0
+fine curl of interpolated coarse gradient, max abs: 3.0531133177191805e-16
+V=16 det=0.062500 1/V=0.062500
+V=81 det=0.012346 1/V=0.012346
+## spot3.py 0.5 16 8
+nodes per SU(2): 2048  weight sum: 0.9999999999999998
+Z(0)= (1.5538880224498623-1.3526637927543677e-17j)  (0.0s per evaluation)
+gauge invariance check W((h'+df)c) - W(h'c): -3.3956243073842613e-18j
+(196)  LHS sum_ij D^4W[u_i a, conj u_i b, conj u_j a, u_j b] =  0.00001091 +4.66e-13i
+(196)  RHS -R_c(q,q) + sum_ij R_c(S_ij, conj S_ij)           =  0.00001090 +1.01e-17i   (terms  0.00040370, -0.00039280)
+time 7s
+## spot3.py 1.5 24 12
+nodes per SU(2): 6912  weight sum: 1.0000000000000004
+Z(0)= (25.538334334378476-6.52503934885664e-16j)  (0.4s per evaluation)
+gauge invariance check W((h'+df)c) - W(h'c): (4.440892098500626e-16-4.4879421705056627e-17j)
+(196)  LHS sum_ij D^4W[u_i a, conj u_i b, conj u_j a, u_j b] =  0.00135375 +6.10e-13i
+(196)  RHS -R_c(q,q) + sum_ij R_c(S_ij, conj S_ij)           =  0.00135191 +1.85e-15i   (terms  0.05008135, -0.04872944)
+time 82s
+## spot2.py 400000 0.3 1
+N=400000 effective sample size 230774
+(198) test Re tr(q1 N1)            E[Y_c Z]= 0.00161  E[X_c(q) Z]= 0.00264  diff=-1.04e-03  (se 7.9e-04)
+(198) test (Im tr(q1 N2))^2        E[Y_c Z]= 0.00193  E[X_c(q) Z]= 0.00214  diff=-2.14e-04  (se 1.1e-03)
+(198) test Re tr(q0^-1 q1 M3)^3    E[Y_c Z]=-0.00284  E[X_c(q) Z]=-0.00377  diff= 9.35e-04  (se 8.5e-04)
+(199) r#0  E[Y_c X_c(r)]=-0.00089  E[X_c(q)X_c(r)]+E[D_c X_c(r)]=-0.00126  diff= 3.71e-04 (se 4.1e-04) | with the opposite sign of (199):  0.16900
+(199) r#1  E[Y_c X_c(r)]=-0.00031  E[X_c(q)X_c(r)]+E[D_c X_c(r)]=-0.00057  diff= 2.66e-04 (se 2.9e-04) | with the opposite sign of (199):  0.11685
+(196) h=0.20  LHS (finite differences of W)= 0.02038-0.00000i   RHS= 0.00161-0.00000i
+(196) h=0.10  LHS (finite differences of W)= 0.01815+0.00000i   RHS= 0.00161-0.00000i
+gauge identity axis a: E X_p(dtheta)^2= 0.42701   -E H_2= 0.42850
+gauge identity axis b: E X_p(dtheta)^2= 0.42772   -E H_2= 0.42850
+gauge identity axis c: E X_p(dtheta)^2= 0.42585   -E H_2= 0.42850
+## spot2.py 400000 0.3 2
+N=400000 effective sample size 230544
+(198) test Re tr(q1 N1)            E[Y_c Z]= 0.00171  E[X_c(q) Z]= 0.00179  diff=-8.96e-05  (se 7.9e-04)
+(198) test (Im tr(q1 N2))^2        E[Y_c Z]= 0.00167  E[X_c(q) Z]= 0.00362  diff=-1.95e-03  (se 1.1e-03)
+(198) test Re tr(q0^-1 q1 M3)^3    E[Y_c Z]=-0.00307  E[X_c(q) Z]=-0.00239  diff=-6.81e-04  (se 8.5e-04)
+(199) r#0  E[Y_c X_c(r)]=-0.00090  E[X_c(q)X_c(r)]+E[D_c X_c(r)]=-0.00082  diff=-7.63e-05 (se 4.1e-04) | with the opposite sign of (199):  0.16889
+(199) r#1  E[Y_c X_c(r)]=-0.00027  E[X_c(q)X_c(r)]+E[D_c X_c(r)]=-0.00032  diff= 5.02e-05 (se 2.9e-04) | with the opposite sign of (199):  0.11674
+(196) h=0.20  LHS (finite differences of W)=-0.00722-0.00000i   RHS= 0.00114-0.00000i
+(196) h=0.10  LHS (finite differences of W)=-0.00586+0.00000i   RHS= 0.00114-0.00000i
+gauge identity axis a: E X_p(dtheta)^2= 0.42930   -E H_2= 0.42771
+gauge identity axis b: E X_p(dtheta)^2= 0.42665   -E H_2= 0.42771
+gauge identity axis c: E X_p(dtheta)^2= 0.42607   -E H_2= 0.42771
+## spot3.py 1.5 24 12 0.5  (finite-difference steps halved)
+nodes per SU(2): 6912  weight sum: 1.0000000000000004
+Z(0)= (25.538334334378476-6.52503934885664e-16j)  (0.4s per evaluation)
+gauge invariance check W((h'+df)c) - W(h'c): (4.440892098500626e-16-4.4879421705056627e-17j)
+(196)  LHS sum_ij D^4W[u_i a, conj u_i b, conj u_j a, u_j b] =  0.00135205 +3.16e-11i
+(196)  RHS -R_c(q,q) + sum_ij R_c(S_ij, conj S_ij)           =  0.00135193 -4.83e-16i   (terms  0.05008137, -0.04872944)
+time 82s

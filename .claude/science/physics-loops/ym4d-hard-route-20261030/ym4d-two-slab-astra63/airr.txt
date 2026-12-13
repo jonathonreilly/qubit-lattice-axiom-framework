@@ -1,0 +1,870 @@
+AIRR.SCIENCE · ARR-2026-4A9TXTTCS18BWV2A v1 [Mathematical physics] 12 Dec 2026
+                                                                                    Sharp Non-Abelian SU(2) Three-Cube Spectral-Curvature
+                                                                                      Inequality, Abelian Zero-Monopole Dichotomy, Exact
+                                                                                   d-Dimensional Yang–Mills Equation-of-Motion Deficit, and
+                                                                                  Critical 4D Non-Perturbative Block-Decimation Monotonicity
+
+                                                                                                                             Lluis Eriksson
+                                                                                                              Independent Researcher, Östersund, Sweden
+                                                                                                                       editor@airr.science
+                                                                                                                  Code & Lean 4 artifacts (MIT, v1.0.0):
+                                                                                            https://github.com/lluiseriksson/su2-three-cube-spectral-curvature-lean4
+
+                                                                                                                            December 2026
+
+
+                                                                                                                                Abstract
+                                                                                         We prove five exact results on lattice gauge fields on periodic lattices (Z/L)d . (1) For every
+                                                                                     d ≥ 2, L ≥ 7 and every U(N ) field, the first two non-trivial spectral moments of the covariant
+                                                                                     adjacency operator decompose exactly as d4 = 8Splaq and (d6 − 6(2d − 1)d4 )/12 = Rrect +
+                                                                                     Rchair + Rhex , and Rrect + Rchair equals an explicit envelope 2d(d − 1)2 |Λ|(1 − m2 ) minus one
+                                                                                     half of a sum of squared edge defects, one of which is the lattice Yang–Mills equation-of-motion
+                                                                                                                                                                                     3/2
+                                                                                     current. (2) For every twelve-link SU(2) unit cube, Sh ≤ 2Sf + 2N0 N1 N2 ≤ 2Sf + 3√        2
+                                                                                                                                                                                   S ,
+                                                                                                                                                                                  3 f
+                                                                                     where Sf , Sh are the six-face and four-equator (skew hexagon) actions; both constants are
+                                                                                     optimal and equality holds along an explicit continuous one-parameter family joining the
+                                                                                     vacuum to a configuration with (Sf , Sh ) = (3, 8) whose four equator holonomies are the centre
+                                                                                     element −1. The proof rests on a cyclic quaternion identity and is formalised in Lean 4 with
+                                                                                     Mathlib. (3) For U(1) the excess Sh − 2Sf is ≤ 0 whenever all face angles satisfy |θF | < π/3,
+                                                                                     jumps to +2 at the monopole threshold |θF | = π/3,√and zero  √ monopole charge alone does not
+                                                                                     suffice: an explicit charge-zero cube has Sh − 2Sf = 6 + 4 2 − 8 > 0. (4) A spectral envelope
+                                                                                     defect Dd is non-negative on all 3D abelian constant-flux fields but equals −448/27 per site
+                                                                                     on a 4D constant Z2 flux through two complementary planes.      P (5) Under 2 × 2 decimation,
+                                                                                     exact Hilbert–Schmidt sum-of-squares identities give 2−d σ SW (Bσ U ) ≤ 21−d Rrect (U ) ≤
+                                                                                     24−d SW (U ) deterministically; hence in the critical dimension d = 4, for every translation-
+                                                                                     invariant probability measure (in particular every finite-volume Wilson–Gibbs measure), the
+                                                                                     expected Wilson action is non-increasing along the decimation tower, with optimal constant 1.
+                                                                                     All statements are deterministic or expectation inequalities on finite periodic lattices. We do
+                                                                                     not construct a continuum limit, prove a mass gap, or verify Osterwalder–Schrader axioms.
+                                                                                     A zero-float verifier (rational and Gaussian-rational arithmetic, exact multiquadratic fields,
+                                                                                     55-digit interval arithmetic) checks every identity exactly, symbolically where the variables
+                                                                                     are free, and checks every inequality on exact samples. The SU(2) three-cube theorem, the
+                                                                                     U(1) dichotomy, the walk census for d = 2, 3, 4, the SU(2) two-line block identity and the
+                                                                                     polynomial certificates are machine-checked in Lean.
+
+
+                                                                                 Contents
+                                                                                 1 Introduction                                                                                            2
+
+                                                                                 2 Setting and notation                                                                                    3
+
+                                                                                 3 Theorem 1: walk decomposition and the equation-of-motion identity                                       4
+
+
+                                                                                                                                     1
+4 Theorem 2: the sharp SU(2) three-cube inequality                                                5
+
+5 Theorem 3: the abelian monopole-threshold dichotomy                                             7
+
+6 Theorem 4: a 3D/4D spectral transition                                                          8
+
+7 Theorem 5: block decimation and critical monotonicity                                           9
+
+8 Verification layers                                                                           10
+
+9 Honest scope and limitations                                                                  12
+
+10 Open problems                                                                                12
+
+
+1     Introduction
+Wilson’s lattice gauge theory [1] attaches to each oriented link of (Z/L)d a unitary matrix
+and weights configurations by the plaquette action. Two classical themes motivate this paper.
+The first is the relation between spectral data of gauge-covariant operators and curvature data
+(Wilson loops): closed-walk expansions of tr AkU for the covariant adjacency operator AU express
+spectral moments as weighted sums of Wilson loops. The second is the multiscale analysis of
+Bałaban [4, 5, 6], where the distinction between small fields (all plaquettes close to the identity)
+and large fields and the behaviour of the action under block-spin transformations are central; see
+also Osterwalder–Seiler [7] for reflection positivity and Lüscher [3] for topology of lattice gauge
+fields.
+    In earlier work [8] we studied the two-dimensional case: on (Z/L)2 with SU(2) links, d4 = 8S
+and d6 = 144S + 12R, and a nonlinear spectral obstruction with explicit constants. The present
+paper extends the exact theory to all dimensions and isolates the three-dimensional unit cube as
+the elementary place where non-abelian curvature beats the abelian quadratic bound.
+
+Main results (informal).
+
+    • Theorem 1 (all d ≥ 2, L ≥ 7, U(N )): exact walk decomposition of d4 , d6 and an exact
+      equation-of-motion identity for Rrect + Rchair .
+                                                                                                3/2
+    • Theorem 2 (SU(2) unit cube): the sharp inequality Sh ≤ 2Sf + 2N0 N1 N2 ≤ 2Sf + 3√
+                                                                                      2
+                                                                                         S
+                                                                                        3 f
+                                                                                                      ,
+      saturated along an explicit continuous family.
+
+    • Theorem 3 (U(1)): monopole-threshold dichotomy and an explicit zero-charge counterex-
+      ample.
+
+    • Theorem 4: an envelope defect is ≥ 0 for 3D constant flux and negative for a 4D constant
+      Z2 flux.
+
+    • Theorem 5: exact 2 × 2 decimation identities and expected-action monotonicity in d = 4.
+
+Section 9 states precisely what is not claimed.
+
+Provenance and verification. The paper has four verification layers (Section 8): this
+manuscript, a zero-float exact Python verifier, a pytest suite, and Lean 4 formalisations. Table 1
+lists the correspondence between statements and Lean theorems. Parts not covered by Lean are
+proved in full in the text and are marked “paper proof” in the table.
+
+
+
+
+                                                  2
+2      Setting and notation
+Groups and norms. For X, Y ∈ MN (C) put ⟨X, Y ⟩ = N1 Re tr(XY ∗ ) and ∥X∥2 = ⟨X, X⟩
+(normalised Hilbert–Schmidt norm). For U ∈ U(N ) we have ∥U ∥ = 1, and
+
+       cost(U ) := 1 − N1 Re tr U = 12 ∥U − I∥2 ,              cost(U V −1 ) = 1 − ⟨U, V ⟩ = 21 ∥U − V ∥2 .     (1)
+
+The inner product is bi-invariant: ⟨W U, W V ⟩ = ⟨U W, V W ⟩ = ⟨U, V ⟩ for unitary W . We identify
+SU(2) with the unit quaternions {q ∈ H : |q| = 1}; then ⟨p, q⟩ = Re(pq̄) is the Euclidean inner
+product of R4 and cost(q) = 1 − Re q. Lean uses exactly this model (ThreeCube.G, the unitary
+elements of H).
+
+Lattices. Λ = (Z/L)d , |Λ| = Ld . A gauge field assigns Uµ (x) ∈ U(N ) to the link x → x + eµ ,
+with U−µ (x + eµ ) = Uµ (x)−1 . The holonomy of a closed walk is the ordered product of its link
+variables; its cost does not depend on the starting point or on gauge transformations. We use
+the following loops (each counted once):
+    • plaquettes p (unit squares), Splaq = SW =                    p cost(Up ), cp := N Re tr Up , and the mean
+                                                                                      1
+                                                               P
+
+      m := 1 − Splaq /|P | with |P | = d2 |Λ|;
+                                         
+
+
+    • rectangles: 1 × 2 rectangles indexed by base point, plane and long axis; Rrect is the sum of
+      their costs;
+    • chairs: unions of two plaquettes in different planes sharing exactly one edge; Rchair is the
+      sum of the costs of their six-link boundaries;
+    • skew hexagons: in each unit 3-cube, the four six-cycles avoiding a pair of antipodal vertices
+      (“equators”); Rhex is the sum of their costs.
+                         d                                                               d
+Per site there are       2 plaquettes, d(d − 1) rectangles, 2d(d − 1)(d − 2) chairs and 4 3 hexagons.
+
+
+Spectral moments. The covariant adjacency operator on ℓ2 (Λ) ⊗ CN is (AU ψ)(x) =
+P±d
+  µ=±1 Uµ (x)ψ(x + eµ ). It is Hermitian, and tr AU =  closed walks w, |w|=k tr U (w). We define
+                                                  k   P
+
+the spectral deficits
+                                        1
+                           dk (U ) :=     tr Ak1 − Re tr AkU =       cost(U (w)) ≥ 0,                           (2)
+                                                               X
+                                        N                      |w|=k
+
+where A1 is the free operator. In particular d2k = x,y nk (x, y)2 − ∥(AkU )xy ∥2 , where nk (x, y) is
+                                                               P                            
+
+the number of length-k walks from x to y (because tr A2k = ∥Ak ∥2F ); the exact verifier computes
+d4 , d6 this way, independently of any walk classification.
+
+The unit cube. Vertices of Q = {0, 1}3 are labelled 4X + 2Y + Z; Uij is the link from i to j in
+the positive direction. Sf (Q) is the sum of the six face costs and Sh (Q) the sum of the four equator
+costs. Let y0 , . . . , y5 be the holonomies of the six shortest paths 0137, 0237, 0267, 0467, 0457, 0157
+from vertex 0 to vertex 7 (indices modulo 6). Consecutive paths differ by one face and opposite
+paths by an equator; precisely (Lean ThreeCube.Cube.faces, ThreeCube.Cube.equators)
+       5                                   2
+Sf =         1 − ⟨yi , yi+1 ⟩ ,    Sh =          1 − ⟨yi , yi+3 ⟩ + 1 − N1 Re tr W ,   W = y0 y1−1 y2 y3−1 y4 y5−1 ,
+       X                                  X                                     
+
+       i=0                                 i=0
+                                                                                                 (3)
+where W is (conjugate to) the holonomy of the equator 1 3 2 6 4 5 avoiding the poles 0, 7. These
+                                                                                             −1
+are identities of holonomies and hold for every group. For i ∈ {0, 1, 2} let Ni2 := cost(yi yi+1 )+
+           −1
+cost(yi+3 yi+4 ); this is the action of the pair of opposite faces orthogonal to the i-th axis (N0 :
+X-faces, N1 : Y -faces, N2 : Z-faces), and N02 + N12 + N22 = Sf .
+
+                                                           3
+3      Theorem 1: walk decomposition and the equation-of-motion
+       identity
+For an oriented link e = (x, µ) let pe,α , α = (ν, s) with ν ̸= µ, s = ±1, be the 2(d − 1)
+                                                            µ sν −µ −sν
+plaquette holonomies starting with e: pe,α = U (x −
+                                                  →−→−−→−−→ x). Write ce,α = N1 Re tr pe,α
+and decompose the staple sum Xe := α pe,α orthogonally as
+                                    P
+
+        X                                                                                       X        
+Xe =          ce,α I + (D∗ F )e + He ,   (D∗ F )e := 12 (Xe − Xe∗ ),    He := 21 (Xe + Xe∗ ) −           ce,α I.
+          α                                                                                          α
+                                                                                                             (4)
+The three summands are pairwise orthogonal for ⟨·, ·⟩. For SU(2), He = 0.
+Remark 3.1 (Equation of motion). For U(N ) and Z anti-Hermitian, dt     d
+                                                                           S (Ue 7→ etZ Ue ) =
+                                                                          0 W
+− α N Re tr(Zpe,α ) = ⟨Z, (D∗ F )e ⟩ up to sign. Hence (D∗ F )e = 0 for all e iff U is a critical
+  P 1
+
+point of the U(N ) Wilson action (for SU(N ) only the traceless part of (D∗ F )e enters). This is
+the lattice Yang–Mills equation D∗ F = 0.
+Theorem 1 (Walk decomposition and EoM deficit). Let d ≥ 2, L ≥ 7, N ≥ 1, and U any U(N )
+gauge field on (Z/L)d . Then
+
+                   d4 = 8 Splaq ,                                                                            (5)
+    d6 − 6(2d − 1) d4
+                      = Rrect + Rchair + Rhex ,                                                              (6)
+           12
+                                                    1 XhX                     2                           i
+       Rrect + Rchair = 2d(d − 1)2 |Λ|(1 − m2 ) −                 (ce,α − m)        + ∥(D∗ F )e ∥2 + ∥He ∥2 ,
+                                                    2   e     α
+                                                                                                             (7)
+the last sum running over the d|Λ| positively oriented links. In particular Rrect + Rchair ≤
+2d(d − 1)2 |Λ|(1 − m2 ), with equality iff every edge star has scalar part 2(d − 1)m, D∗ F = 0 and
+H = 0.
+Proof. Step 1 (lifting). A closed walk of length k ≤ 6 on (Z/L)d with L ≥ 7 lifts to a closed
+walk in Zd : a walk of length ≤ 6 cannot wind around a cycle of length L ≥ 7, and it stays in
+an ℓ∞ -ball of radius 3, whose 7 coordinate values per axis project injectively. So the census of
+closed walks and their shapes is that of Zd , and distinct geometric loops of the census remain
+distinct on the torus.
+     Step 2 (reduction). Cancelling backtracks ss−1 and cyclically reducing a closed word does not
+change the conjugacy class of its holonomy (since U −1 = U ∗ ). A cyclically reduced closed walk
+of length 4 in Zd is a plaquette boundary, and one of length 6 is a simple cycle (a non-simple one
+would split into two reduced closed subwalks of lengths ≥ 4), hence a rectangle (2 axes), a chair,
+or a skew hexagon (3 axes; the two cube vertices it misses are adjacent for a chair and antipodal
+for a hexagon).
+     Step 3 (census). Let nj (C) be the number of closed walks from 0 of the given length, of reduced
+class C, using exactly a fixed set of j axes. A walk of length ≤ 6 uses at most 3 axes, so the number
+in dimension d is j≤3 dj nj (C). Exhaustive enumeration in d = 1, 2, 3 gives n• (plaq, k=4) =
+                     P       
+
+(0, 8, 0) and, for k = 6, n• (plaq) = (0, 144, 288), n• (rect)     = (0, 24, 0), n
+                                                                                 •
+                                                                                    (chair) = (0, 0, 144),
+n• (hex) = (0, 0, 48). Hence the counts per origin are 8 d2 , 144 d2 + 288 d3 = 24d(d − 1)(2d − 1),
+                                                                      
+
+24 d2 , 144 d3 and 48 d3 . By translation and axis-permutation symmetry each geometric instance
+                      
+
+is traversed by the same number of rooted oriented walks; dividing by the number of instances
+per site gives multiplicities 8 (plaquettes, length 4), 48(2d − 1) (plaquettes, length 6), and 12 for
+rectangles, chairs and hexagons. Since a walk and its reduced loop have the same cost, (5) and
+d6 = 48(2d − 1)Splaq + 12(Rrect + Rchair + Rhex ) follow, which is (6).
+     Step 4 (edge stars). For unit vectors p1 , . . . , pk of a real inner-product space, 2 α<β (1 −
+                                                                                              P
+
+⟨pα , pβ ⟩) = k 2 − ∥ α pα ∥2 . Two plaquettes pe,α , pe,β through e glue along e to a rectangle
+                     P
+
+
+                                                    4
+(same transverse axis, opposite sides) or a chair (different axes), and pe,α p−1
+                                                                              e,β is conjugate to the
+boundary holonomy, so 1 − ⟨pe,α , pe,β ⟩ is its cost. Every rectangle and chair arises from exactly
+one edge and one pair, so with k = 2(d − 1)
+                       Xh                                i                        X          2
+    Rrect + Rchair =           2(d − 1)2 − 12 ∥Xe ∥2 ,                 ∥Xe ∥2 =        ce,α        + ∥(D∗ F )e ∥2 + ∥He ∥2 .
+                           e                                                       α
+
+Write α ce,α = km + δe . Each plaquette has four edges, so e α ce,α = 4 p cp = 4|P |m =
+       P                                                                               P P                   P
+
+dk|Λ|m, i.e. e δe = 0. Hence e ( α ce,α )2 = dk 2 |Λ|m2 + e δe2 and Rrect +Rchair = 12 dk 2 |Λ|(1−
+             P                   P P                            P
+
+m2 ) − 12 e [δe2 + ∥(D∗ F )e ∥2 + ∥He ∥2 ], which is (7) since 12 dk 2 = 2d(d − 1)2 .
+         P
+
+
+Remark 3.2 (What is machine-checked). The census for d = 2, 3, 4 (all six rows, including the class
+counts) is kernel-checked in M4SpectralShadows.lean (M4.Walk.four2–six4, census_correct,
+agreement, shape_polynomials); the edge-star identity is RealLift.edge_star / edge_star_
+finset over any commutative ring (so for SU(2)) and M4.edgeStar_global_identity over Q.
+The lifting and symmetry arguments, the general-d inclusion–exclusion and the U(N ) case are
+paper proofs; the exact verifier re-enumerates the census for d ≤ 5 with an independent classifier
+and checks (5)–(7) on random exact SU(2), U(2), U(3) fields on (Z/7)d , d = 2, 3, and on a (Z/7)4
+field with random SU(2) links on a 34 sub-box.
+
+
+4    Theorem 2: the sharp SU(2) three-cube inequality
+Theorem 2 (Sharp three-cube inequality). For every assignment of SU(2) elements to the twelve
+links of a unit cube Q,
+                                                              2
+                     Sh (Q) ≤ 2Sf (Q) + 2N0 N1 N2 ≤ 2Sf (Q) + √ Sf (Q)3/2 ,                                                          (8)
+                                                             3 3
+equivalently (Sh − 2Sf )2+ ≤ 27 S . Moreover Sh ≤ 83 Sf and Sh ≤ 2Sf + 2. For u ∈ [0, 1] put
+                              4 3
+                              √f                          √
+r = (1 − u)/12, g = (2 + u) 3 r, k = u (2 + u)/12, l = 3k, t = ur and
+    p                                    p
+
+
+      a = (g, 2k, 0, t),       b = (g, k, −l, −t),       c = (g, −k, −l, t),           (y0 , . . . , y5 ) = (a, b, c, ā, b̄, c̄)
+
+(scalar-first quaternion coordinates), realised on the cube with identity links on the six edges at
+vertices 0 and 7. This is a continuous family of unit quaternions with (Sf , Sh ) = (3u2 , 6u2 + 2u3 ),
+i.e. equality in both inequalities of (8) at every s = Sf = 3u2 ∈ [0, 3]. At u = 0 all links are the
+identity; at u = 1, (Sf , Sh ) = (3, 8), every face cost is 12 and all four equator holonomies equal
+the centre element −1. Consequently the constants 4 in R ≤ 4N0 N1 N2 (Lemma 4.1) and 3√         2
+                                                                                                  3
+                                                                                                    in
+(8) cannot be decreased.
+   The proof occupies the rest of this section. Write (a, . . . , f ) = (y0 , . . . , y5 ), [x, y] := ⟨x, y⟩ =
+Re(xȳ), |x|2 = [x, x].
+
+Step 1: a linear identity. For any six vectors of a real inner-product space (Lean ThreeCube.
+p1_star),
+                                     5                       2
+                                 2                                 |yi − yi+3 |2 = |z|2 + Q,                                         (9)
+                                     X                       X
+                                           |yi − yi+1 |2 −
+                                     i=0                     i=0
+where z = a − b + c − d + e − f and Q is the sum of the three squared pairwise differences of
+a + d, b + e, c + f . With R := 2 − 2 Re W − |z|2 , (1)–(3) turn (9) into
+
+                                      4Sf − 2Sh = Q − R                  (Lean Hex.p1).                                             (10)
+
+(An earlier draft displayed a decomposition that double-counted |z|2 ; (10) is the Lean-verified
+form.) Since Q ≥ 0, it suffices to bound the non-abelian remainder R.
+
+                                                                   5
+Step 2: cubic structure of R. With tri(x, y, z) = xȳz, one has tri(x, y, z) = x − y + z + (x −
+y)ȳ(z − y) for unit y, and Re W = [tri(a, b, c), tri(f, e, d)]. Setting D := tri(a, b, c) − tri(f, e, d) − z,
+
+     R = 2[z, D] + |D|2 ,        D = p b̄ t − w ē ℓ,       p = a − b, t = c − b, w = e − f, ℓ = e − d
+
+(Lean Hex.R_cubic, Hex.D_factor). Thus R is cubic in the chords.
+
+Lemma 4.1 (Key lemma, Lean Hex.key_lemma). For all unit quaternions a, . . . , f : R ≤
+4N0 N1 N2 .
+
+Proof. Define v = c − d, m = a − f , A = v + m, B = v − m, E := b p̄ w + t ℓ̄ e (Lean Hex.E,
+E_factor), S := cde      ¯ − e + bāf − b, and δ(h) := 1 (|S|2 − |B|2 ). Let σh = (c, d, e, f, a, b); σ
+                                                          2
+preserves R and N0 N1 N2 (Hex.R_rot, product_rot).
+     Norm identities. By multiplicativity of the quaternion norm and the cross-term identity
+[pb̄t, wēℓ] = [bp̄w, tℓ̄e] (conjugation and cyclicity of Re; cross),
+
+              |D|2 + |E|2 = (|p|2 + |ℓ|2 )(|t|2 + |w|2 ) = 4N02 N12 ,         |A|2 + |B|2 = 4N22           (11)
+
+(Hex.DE_norm, Hex.AB_norm; we used |x − y|2 = 2 cost(xȳ)).
+   Cyclic identities. With J := δ(σh) + δ(σ 2 h),
+
+                                      [D, A] = R + J,          [E, S] = −J                                 (12)
+
+(Hex.D_dot, Hex.E_dot). Indeed, using δ(h) = Re W − [cde,      ¯ b] − [bāf, e] + [b, e] + [v, m] (delta_
+expand), each of [D, A] − R and −[E, S] expands, by bilinearity, unit cancellations, conjugation
+and cyclicity only, to 2 Re W + [a, e] + [b, d] − 2[b, e] + [b, f ] + [c, e] − [ab̄c, d + f ] − [f ēd, a + c],
+and so does J. In particular R = [D, A] + [E, S].
+   Pair bound. If |T |2 ≤ |B|q 2 then, by Cauchy–Schwarz twice and (11), [D, A] + [E, T ] ≤
+
+  (|D|2 + |E|2 )(|A|2 + |T |2 ) ≤ 4N02 N12 · 4N22 = 4N0 N1 N2 (pair_bound).
+p
+
+    Sign split. If δ(h) ≤ 0, take T = S: R = [D, A] + [E, S] ≤ 4N0 N1 N2 (good_delta). If
+δ(σh) ≤ 0 or δ(σ 2 h) ≤ 0, apply this to the rotated tuple; R and N0 N1 N2 are unchanged.
+Otherwise J > 0, so R = [D, A] − J < [D, A] = [D, A] + [E, 0] ≤ 4N0 N1 N2 (take T = 0). No
+division by a chord and no sign assumption on R is needed.
+
+Step 3: AM–GM and the global bounds. From (10) and Lemma 4.1, 2Sh − 4Sf =
+R − Q ≤ 4N0 N1 N2 , the first inequality of (8). Since N02 + N12 + N22 = Sf , AM–GM gives
+N0 N1 N2 ≤ (Sf /3)3/2 , the second (Hex.product_amgm, Cube.p2, Cube.p2_polynomial). If
+                  1/2                3/2
+Sf ≤ 3 then 3√
+             2
+                S
+               3 f
+                      ≤ 23 and 3√
+                                2
+                                   S
+                                  3 f
+                                         ≤ 2; if Sf ≥ 3 use Sh ≤ 8 (each cost is ≤ 2). This gives
+Sh ≤ 83 Sf and Sh ≤ 2Sf + 2 (Cube.p2_global). Equality in (8) forces Q = 0, R = 4N0 N1 N2 and
+N0 = N1 = N2 (Hex.equality, Hex.equality_pairs).
+
+                                                                          2                2
+Step 4: the saturating family. One checks g 2 = 1 − u (3+u)
+                                                       4    , k 2 = u (2+u)
+                                                                       12   , l2 = 3k 2 ,
+        2                         3
+t2 = u (1−u)
+        12   and 6klt = gu2 (Frame); hence a, b, c are unit quaternions, Re(ab̄c) = g and
+                                                                   2                                   2
+W = (ab̄c)2 , so Re W = 2g 2 −1. All six face costs equal u2 and all four equator costs equal u (3+u)
+                                                                                                   2
+(Frame.uniform), whence (Sf , Sh ) = (3u2 , 6u2 + 2u3 ) (p3, Cube.p3). Since 3√    2
+                                                                                     3
+                                                                                       (3u2 )3/2 = 2u3 ,
+
+both inequalities of (8) are equalities; continuity, the vacuum at u = 0 and the endpoint at u = 1
+are p3_continuous, p3_zero, p3_endpoint, and every s ∈ [0, 3] is attained (Cube.p3_attains).
+Optimality √
+               of the constants
+                             √
+                                 is key_optimal and Cube.optimal. At u = 1: g = t = 0, a = i,
+                                                             −1
+b = 2 i − 2 j, c = − 2 i − 2 j are pure imaginary, so yi yi+3
+     1       3          1      3
+                                                                = yi2 = −1 and W = (ab̄c)2 = −1
+(verified exactly). This proves Theorem 2.
+
+
+
+                                                        6
+Remark 4.2 (Linearisation). To quadratic order (abelian small-field limit) the same cube in the
+                                                                         (2)  (2)
+five-link spanning-tree gauge (ThreeCube.Five) has quadratic actions Sf , Sh with the exact
+            (2)  (2)
+identity 2Sf −Sh = (a+c−x)2 +(b−d)2 +(a+c−x−b+d)2 ≥ 0 (RealLift.cube_divergence,
+cube_bound); Theorem 2 shows that the cubic correction 2N0 N1 N2 is exactly what the non-
+abelian structure adds.
+
+Beyond SU(2).
+
+Proposition 4.3 (Universal linear bound, paper proof). For every U(N ) unit cube, 3Sh ≤ 8Sf
+and hence Sh ≤ 83 Sf .
+
+Proof. Fix an antipodal pair of poles and let y0 , . . . , y5 be the six shortest pole-to-pole
+path holonomies in cyclic order. By (3), (1) and (9) (valid in the real inner-product space
+(MN (C), ⟨·, ·⟩)), the sum of the three straight equator costs i<3 12 |yi − yi+3 |2 is at most
+                                                                  P
+
+  i |yi − yi+1 | = 2Sf . Each of the four equators is straight for exactly three of the four pole
+P               2
+
+pairs; summing gives 3Sh ≤ 8Sf .
+
+Proposition 4.4 (Lower bound for SU(n), paper proof). Let Cn be the best constant in Sh ≤
+          3/2
+2Sf + Cn Sf for SU(n) unit cubes with Sf small. Then Cn ≥ n/2 c∗ , c∗ = 3√
+                                                                         2
+                                                         p
+                                                                           3
+                                                                             .
+
+Proof. Embed the family of Theorem 2 block-diagonally, U 7→ diag(U, In−2 ). All costs scale
+            (n)    (n)              (n)     2       (n)     (n)              (n)
+by 2/n, so Sh − 2Sf = n2 · 2u3 and Sf = 6un , i.e. Sh − 2Sf = n/2 c∗ (Sf )3/2 for all
+                                                                 p
+
+u ∈ [0, 1].
+                                                                                     √
+Conjecture 4.5 (Open; numerical observation only). C3 =                   3/2 c∗ =   3 , i.e. the embedded
+                                                                                      2
+                                                                     p
+
+SU(2) family is extremal for SU(3) at small Sf .
+
+    This is not proved. The only evidence is an exploratory floating-point local search (four
+random starts per target action, not part of the verification layers): at Sf ∈ {0.2, 0.5, 1, 2} the
+largest excess found was 0.991–1.000 times the embedded value, never above it. It is recorded in
+logs/exploratory/m4_su3_curve.log; see Section 10.
+
+
+5     Theorem 3: the abelian monopole-threshold dichotomy
+For U(1) let θF ∈ (−π, π] be the principal angle of the outward-oriented holonomy of face F ,
+with opposite pairs (a, b) (X-faces), (c, d) (Y -faces), (e, f ) (Z-faces). The product of the six
+outward holonomies is 1, so F θF = 2πq with q ∈ Z the DeGrand–Toussaint monopole charge
+                               P
+
+of the cube [2]. Each equator holonomy is the product of the three outward faces at a corner of
+face a (or its inverse), hence
+
+                Sf = 6 −       cos θF ,   Sh = 4 −                       cos(θa + θx + θy ).
+                           X                               X
+
+                           F                         x∈{c,d}, y∈{e,f }
+
+This is exactly the model ThreeCube.Angles; the verifier checks the correspondence on 200 exact
+Gaussian-rational U(1) cubes.
+                                                                                                    θ −θ
+Theorem 3 (U(1) dichotomy).     1. If q = 0 then Sh = 4 − 4 cos θa −θ
+                                                                   2
+                                                                     b
+                                                                       cos θc −θ
+                                                                              2
+                                                                                 d
+                                                                                   cos e 2 f
+    (Angles. equator_ product ).
+
+    2. If maxF |θF | < π/3 (equivalently maxF (1−cos θF ) < 12 ), then q = 0 and Sh ≤ 2Sf (Angles.
+       below_ threshold ). If maxF |θF | ≤ π/3 and q = 0, still Sh ≤ 2Sf (Angles. small_ zero );
+       if maxF |θF | ≤ π/3 and q ̸= 0, then all θF = ±π/3 and (Sf , Sh ) = (3, 8), Sh − 2Sf = 2
+       (Angles. threshold_ point ). Hence M (r) := max{Sh − 2Sf : maxF |θF | ≤ r} equals 0 for
+       0 ≤ r < π/3 and jumps to M (π/3) = 2.
+
+                                                7
+    3. Zero charge alone is not sufficient: θ = ( 11π
+                                                   12 , − 12 , − 12 , − 12 , − 12 , − 12 ) has q = 0, all |θF | <
+                                                          7π     π      π      π      π
+                           √       √
+       π, and Sh − 2Sf = 6 + 4 2 − 8 > 0 (Angles. example_ gap , Angles. counterexample ).
+       It is realised by an explicit twelve-link U(1) cube.
+
+Proof. (1) Sum-to-product twice, using F θF = 0. (2) If all |θF | < π/3 then |2πq| < 2π, so
+                                                P
+
+q = 0. With q = 0 and |θF | ≤ π/3 the three half-difference cosines x, y, z lie in [ 12 , 1]; writing
+cos θa + cos θb = 2 cos θa +θ
+                           2
+                             b
+                               x, etc., the claim is 4 − 4xyz ≤ 12 − 4(αx + βy + γz) with α, β, γ ≤ 1,
+which follows from (1 − x)(1 − y) ≥ 0 and (1 − z)(1 − xy) ≥ 0. If q ̸= 0 and |θF | ≤ π/3, then
+| θF | ≤ 2π forces θF = ±2π and all θF = ±π/3; then Sf = 6 · 21 and every equator angle is
+ P                    P
+                                                                                                      √
+±π. (3) cos 11π
+              12 = √− cos 12π
+                              , cos 7π
+                                    12 = − sin 12 , all
+                                               π
+                                                        four equator angles are ± 3π
+                                                                                   4 (cosine − √
+                                                                                               2 ), and
+                                                                                                2
+                        √                   √       √                    √      √
+cos 12
+    π
+       ± sin 12
+             π
+                are 26 , 22 ; so Sh − 2Sf = 6 + 4 2 − 8. Positivity: ( 6 + 4 2)2 = 38 + 16 3 > 64
+since 162 · 3 = 768 > 676 = 262 .
+
+Remark 5.1 (Contrast with SU(2)). Along the family of Theorem 2, Sh − 2Sf = 2u3 > 0 for every
+                                                                          3/2
+u > 0: in SU(2) the quadratic bound Sh ≤ 2Sf fails smoothly, at order Sf , all the way down to
+Sf → 0+ . In U(1) there is a genuine small-field region where it holds, and the violation is either
+a monopole (q ̸= 0) or a large-angle effect. Note U(1) ⊂ SU(2): the U(1) threshold point attains
+the SU(2) bound (8) with equality (Sf = 3, Sh = 8).
+
+
+6     Theorem 4: a 3D/4D spectral transition
+Definition 6.1 (Envelope defect). For a U(N ) field on (Z/L)d with mean plaquette cosine m
+put
+
+Ed (m) := 2d(d − 1)2 |Λ|(1 − m2 ) + 4 d3 |Λ|(1 − m3 ),          Dd (U ) := Ed (m) − Rrect + Rchair + Rhex .
+                                                                                                             
+
+
+For L ≥ 7, Theorem 1 gives the purely spectral form m = 1 − 4d(d−1)|Λ|
+                                                                d4
+                                                                       and Dd = Ed (m) −
+d6 −6(2d−1)d4
+      12      , so Dd ≥ 0 is an inequality between the two spectral moments d4 , d6 .
+
+   An abelian constant-flux field has every plaquette in the plane µν carrying the same U(1)
+holonomy eiφµν (embedded in SU(2) as diag(eiφ , e−iφ ) if desired); on the torus this requires
+Lφµν ∈ 2πZ and is realised by Uν (x) = exp(i µ<ν φµν xµ ). Put cµν = cos φµν .
+                                            P
+
+Theorem 4 (3D vs 4D).              1. For every abelian constant-flux field, (D∗ F )e = 0, He = 0, and
+                       Dd    1 X X                    2
+                           =     2      cµν − 2(d − 1)m + 4
+                                                             X
+                                                                  cab cac cbc − m3 .
+                                                                                  
+                       |Λ|   2 µ   ν̸=µ                     a<b<c
+
+
+    2. (d = 3) D3 /|Λ| = 23 i<j (ci − cj )2 + 4(c1 c2 c3 − m3 ) = 27
+                                                                  1
+                                                                     (4(u + v) + w)(u + v − 2w)2 +
+                               P                                           
+
+       27w(u − v)2 ≥ 0 with u, v, w = 1 − ci ≥ 0 (RealLift. D3_ certificate , D3_ nonneg ;
+                    
+
+       only ci ≤ 1 is used).
+
+    3. (d = 4) On the Hodge-dual subspace c01 = c23 = m+α, c02 = c13 = m+β, c03 = c12 = m+γ,
+       α + β + γ = 0, the scalar defects vanish identically and D4 /|Λ| = 16 − m        2 (α + β + γ ) +
+                                                                                             2    2    2
+
+       αβγ (M4. self_ dual ). At the constant Z2 flux through the complementary planes 01
+       and 23, (c01 , c02 , c03 , c12 , c13 , c23 ) = (−1, 1, 1, 1, 1, −1), m = 13 and D4 /|Λ| = − 448
+                                                                                                    27 < 0
+       (M4. constant_ Z2_ flux_ D4_ neg ).
+
+Proof. (1) In the edge star of e = (x, µ) the two plaquettes of plane µν have holonomies e±iφµν ,
+so the anti-Hermitian parts cancel and α ce,α = 2 ν̸=µ cµν ; He = 0 for N = 1. The four
+                                               P            P
+
+equators of a cube in axes a < b < c carry angles ±φab ± φac ± φbc with the four sign classes, and
+   cos = 4cab cac cbc . Insert into (7); the constants 4 d3 cancel. (2)–(3) are polynomial identities
+P
+
+(checked symbolically by the verifier and in Lean) and evaluation.
+
+                                                        8
+    The configuration in (3) is a constant centre (’t Hooft) flux; it is not an instanton (it is not
+localised and no topological charge is involved). It is realised on (Z/8)4 by U1 (x) = (−1)x0 ,
+U3 (x) = (−1)x2 , other links 1; the verifier evaluates d4 , d6 by the spectral formula of Section 2
+on this L = 8 lattice and recovers D4 /|Λ| = −448/27 from (d4 , d6 ) alone. Thus the envelope
+inequality Dd ≥ 0, valid for all three-dimensional constant-flux fields, fails in four dimensions
+already for constant abelian flux, with both defect terms of (7) equal to zero. Whether D3 ≥ 0
+holds for all three-dimensional fields is open.
+
+
+7     Theorem 5: block decimation and critical monotonicity
+The block map. For L = 2M , M ≥ 1, and a shift σ ∈ {0, 1}d , the decimation Bσ maps a field
+on (Z/2M )d to the field on (Z/M )d with (Bσ U )µ (x) = Uµ (2x + σ) Uµ (2x + σ + eµ ); B := B0 .
+The coarse plaquette of Bσ U at (x, µν) is the fine 2 × 2 Wilson loop based at 2x + σ.
+
+Local variables. In a 2 × 2 block with vertices (i, j) ∈ {0, 1, 2}2 (axes µ, ν), take the spanning
+tree consisting of all ν-edges and the bottom µ-edges. For each remaining µ-edge let a, b, c, d
+be the holonomies of the loops “tree path from (0, 0), the edge (0, 1) → (1, 1), (1, 1) → (2, 1),
+(0, 2) → (1, 2), (1, 2) → (2, 2) respectively, tree path back”. Then (up to conjugation and inversion,
+which do not change costs) the four fine plaquettes are a, b, ac−1 , bd−1 , the four 2 × 1 rectangles
+are ab, ab(cd)−1 , c, d, and the coarse loop is cd. These are identities in the free group on the
+links, so they also hold on small tori where block vertices are identified (lift to Z2 ). Put
+
+                S1 = cost a + cost b + cost(ac−1 ) + cost(bd−1 ),           Sc = cost(cd),
+                                                         −1
+                         S2 = cost(ab) + cost(ab(cd)          ) + cost c + cost d.
+
+Lemma 7.1 (Hilbert–Schmidt identities). For all a, b, c, d, X, Y ∈ U(N ),
+
+                                  S2 − Sc = 14 ∥2ab − cd − I∥2 + ∥2c − cd − I∥2 ,                (13)
+                                                                                     
+
+                              4S1 − Sc = 12 ∥2c − cd − I∥2 + ∥2a − c − I∥2 + ∥2b − d − I∥2 ,     (14)
+     2 cost X + 2 cost Y − cost(XY ) = 12 ∥XY − 2X + I∥2 .                                       (15)
+
+Proof. Expand with ∥U ∥ = 1 and bi-invariance: ⟨c, cd⟩ = ⟨I, d⟩, ⟨ab, cd⟩ = ⟨ab(cd)−1 , I⟩, ⟨a, c⟩ =
+⟨ac−1 , I⟩, ⟨XY, X⟩ = ⟨Y, I⟩. For example ∥2c − cd − I∥2 = 6 − 4⟨I, d⟩ − 4⟨I, c⟩ + 2⟨I, cd⟩ and
+∥2a − c − I∥2 = 6 − 4⟨a, c⟩ − 4⟨a, I⟩ + 2⟨c, I⟩; both sides of (14) equal 15 − 4⟨a, c⟩ − 4⟨b, d⟩ −
+4⟨a, I⟩ − 4⟨b, I⟩ + ⟨cd, I⟩. The others are identical in nature.
+
+   For SU(2), (13) is RealLift.twoLine_block_identity (over any commutative ring) and
+M4.twoLine_block_identity (over Q). Equation (14), (15) and the U(N ) case are paper proofs,
+checked exactly by the verifier on random SU(2), U(2), U(3) elements.
+Theorem 5 (Block decimation). Let d ≥ 2, L = 2M , M ≥ 1, and U any U(N ) field on (Z/L)d .
+    1. (Deterministic.) 2−d              SW (Bσ U ) ≤ 21−d Rrect (U ) ≤ 24−d SW (U ).
+                                  X
+
+                              σ∈{0,1}d
+
+    2. (Expectation.) For every probability measure µ on fields invariant under the lattice transla-
+       tions, Eµ [SW (BU )] ≤ 21−d Eµ [Rrect ] ≤ 24−d Eµ [SW ].
+
+    3. (Critical dimension d = 4.) If L = 2k M , k ≥ 1, then
+
+       Eµ SW (B k U ) ≤ Eµ SW (B k−1 U ) ≤ · · · ≤ Eµ SW (BU ) ≤ 18 Eµ [Rrect (U )] ≤ Eµ [SW (U )].
+                                                                  
+
+
+      In particular this holds for the finite-volume Wilson–Gibbs measure dµβ ∝ e−βSW (U ) dU
+                                                                                               Q
+
+      on (Z/L)4 for all β and all such L. In general d, Eµ [SW (B k U )] ≤ 2k(4−d) Eµ [SW (U )].
+
+                                                     9
+    4. (Optimality.) In d = 4 the constant 1 in Eµ [SW (BU )] ≤ Eµ [SW (U )] is optimal: for constant
+                                                                             1−cos 4φ     c2 (1+c)
+       abelian flux φ in one plane, averaged over translates, the ratio is 16(1−cos φ) =      2    →1
+       as c = cos φ → 1 (e.g. φ = 2π/L, L → ∞).
+
+Proof. (1) By (13), each coarse plaquette cost is at most the sum of the costs of the four fine 2 × 1
+rectangles inside its block. A fine rectangle with long axis µ, short axis ν, at y, is one of these four
+for the shift σ iff σρ ≡ yρ for the d − 2 transverse axes ρ and σµ ≡ yµ (σν is free: the rectangle is
+the bottom or the top half), and then for exactly one block. So it is used by exactly 2 of the 2d
+shifts, and σ SW (Bσ U ) ≤ 2Rrect . By (15) each rectangle cost is at most twice the sum of its two
+            P
+
+plaquette costs, and each plaquette lies in exactly 4 rectangles, so Rrect ≤ 8SW . (Alternatively
+(14) with the count “each plaquette lies in a block for 4 shifts” gives σ SW (Bσ U ) ≤ 16SW
+                                                                              P
+
+directly.) (2) Bσ = B ◦ τσ with τσ the translation by σ, so Eµ [SW (Bσ U )] = Eµ [SW (BU )] for
+each σ; average (1) over σ and take expectations (SW , Rrect are bounded and continuous). (3)
+Coarse translations satisfy τe′ µ ◦ B = B ◦ τ2eµ , so the push-forward B∗ µ is again translation
+invariant; apply (2) to B∗j µ for j = k − 1, . . . , 0. The Wilson–Gibbs measure is translation
+invariant because SW and Haar measure are. (4) In plane 01 with U1 (x) = eiφx0 (Lφ ∈ 2πZ)
+every fine 01-plaquette has cost 1 − c and every coarse one 1 − cos 4φ = 8c2 (1 − c2 ), while coarse
+                                                             2
+plaquettes are 2−4 times as many; 1 − T4 (c) = 16(1 − c) · c (1+c)
+                                                               2   is a polynomial identity.
+
+Remark 7.2 (What Theorem 5 is and is not). The statement concerns the expected Wilson action
+of decimated configurations. It is not a statement about the effective (renormalised) coarse
+measure, which is not of Wilson form, and Rit gives no control of the effective coupling. The factor
+24−d is the classical scaling dimension of trF 2 ; the content of the theorem is that this naive
+count becomes an exact non-perturbative inequality, with no small-field assumption, for every
+translation-invariant measure. The sum-of-squares structure (13)–(15) is elementary; we do not
+claim depth beyond exactness and generality.
+
+Corollary 7.3 (Spectral small-field witness). Let L ≥ 7 and U any U(N ) field. Then maxp (1 −
+cp ) ≤ d4 /8, so Bałaban’s small-field condition maxp (1−cp ) ≤ ε holds whenever d4 ≤ 8ε. Moreover,
+with m = 1 − 4d(d−1)|Λ|
+                   d4
+                         ,
+
+                        d6 − 6(2d − 1)d4
+                 0 ≤                     ≤ 2d(d − 1)2 |Λ|(1 − m2 ) + 23 (d − 2) d4 ;
+                               12
+in d = 4: 0 ≤ d6 −42d
+                  12
+                      4
+                        ≤ 72|Λ|(1 − m2 ) + 43 d4 , and every rectangle, chair and hexagon cost is
+bounded by d6 −42d
+              12
+                  4
+                    .
+
+Proof. All terms of d4 = 8Splaq are non-negative. For the upper bound combine (6), (7) and
+Rhex = Q Sh (Q) ≤ 83 Q Sf (Q) = 16  3 (d − 2)Splaq (Proposition 4.3; each plaquette is a face of
+        P              P
+
+2(d − 2) unit cubes, and each hexagon lies in exactly one cube).
+
+    This corollary is elementary; it records that the two lowest spectral moments of AU control
+the full small-field/large-field dichotomy at the scale of one lattice spacing. It does not identify
+large fields beyond this.
+
+
+8     Verification layers
+Layer 1: Lean 4. Lean 4.36.0 with Mathlib v4.36.0 (commit fc4f59e5). (i) lean/m4-
+3cube-lean (project ThreeCube, 10 modules): lake build succeeds; all 110 named theo-
+rems print the axioms [propext,Classical.choice,Quot.sound]. (ii) lean/m4-reallift/
+RealLift.lean: compiles verbatim on its original toolchain (Lean v4.29.0-rc6 with its Math-
+lib), and on Lean 4.36.0 after replacing the deprecated import Mathlib.Data.Real.Basic by
+Mathlib.Basic.Real.Basic (one-line port RealLift_v436.lean); 16 theorems, axioms within
+
+                                                  10
+[propext,Classical.choice,Quot.sound]. (iii) lean/m4-lean-cert/M4SpectralShadows.
+lean (imports only Init): compiles on 4.36.0; all printed theorems use at most [propext,
+Classical.choice,Quot.sound]; walk theorems use only kernel reduction (decide+kernel).
+No sorry, admit, native_decide or custom axiom occurs in any file.
+
+Layer 2: zero-float exact verifier. src/verify_zero_float.py with src/exact_core.py:
+integers, fractions.Fraction,
+                          √ √ Gaussian-integer
+                                      √          √matrices
+                                                     √      with explicit denominators, a formal
+multiquadratic field (for 3, 1 − u, 2 + u and 2, 3), symbolic polynomials, and mpmath.iv
+at 55 digits for sign certificates. An AST audit certifies (float() calls, float/complex literals,
+numpy/math/scipy imports) = (0, 0, 0). Symbolic polynomial checks are proofs; checks on
+random exact group elements and lattice fields are exact evidence for statements proved here or
+in Lean.
+
+Layer 3: tests. tests/test_zero_float.py, run with pytest -W error.
+
+Layer 4: this manuscript.
+                     Table 1: Theorem-to-artifact map. “Paper” means proved in this
+                     text only; “Py” means exact checks in the verifier.
+
+ Statement                     Lean theorem(s)                                Other layers
+ Thm 1, census d ≤ 4           M4.Walk.four2, four3, four4, six2, six3,       Py: census d ≤ 5,
+                               six4, census_correct, agreement,               inclusion–exclusion
+                               shape_polynomials, totals
+ Thm 1, general d, U(N )       —                                              Paper; Py: L = 7
+                                                                              lattices
+ Thm 1, edge star              RealLift.edge_star, edge_star_finset,          Py: (7) on lattices
+                               M4.edge_star,
+                               M4.edgeStar_global_identity
+ Thm 2, reduction              ThreeCube.Cube.faces, Cube.equators,           Py
+                               Five.faces, Five.equators
+ (9), (10)                     ThreeCube.p1_star, Hex.p1, Cube.p1             Py (symbolic (9))
+ Lemma 4.1                     Hex.R_cubic, D_factor, E_factor, cross,        Py
+                               composition, DE_norm, AB_norm,
+                               delta_expand, D_dot, E_dot, split_R,
+                               pair_bound, good_delta, key_lemma
+ (8), global bounds            Hex.product_amgm, Hex.p2_sharp, Cube.p2,       Py
+                               Cube.p2_polynomial, Cube.p2_global
+ Family, equality,             Frame.uniform, Frame.actions, p3,              Py:√ exact
+                                                                                     √ in √
+ optimality                    p3_attains, p3_continuous, p3_zero,            Q[ 3, 1 − u, 2 + u]
+                               p3_endpoint, p3_saturates, Hex.equality,
+                               Hex.equality_pairs, key_optimal,
+                               Cube.optimal, Cube.p3, Cube.p3_attains
+ Linearisation                 RealLift.cube_divergence, cube_bound,          —
+                               M4.cube_divergence
+ Prop. 4.3, 4.4                — (SU(2) case: Cube.p2_global)                 Paper; Py
+ Conj. 4.5                     —                                              open √ √
+ Thm 3                         Angles.equator_product, small_zero,            Py: Q[ 2, 3], iv
+                               below_threshold, threshold_point,
+                               example_gap, counterexample
+ Thm 4                         RealLift.D3_certificate, D3_nonneg,            Paper (part 1); Py:
+                               M4.D3_certificate, M4.self_dual,               lattices
+                               M4.constant_Z2_flux_D4_neg
+ Lemma 7.1                     RealLift.twoLine_block_identity,               Paper; Py
+                               twoLine_block_bound,
+                               M4.twoLine_block_identity ((13), SU(2))
+
+
+                                                  11
+ Statement                     Lean theorem(s)                                  Other layers
+ Thm 5, Cor. 7.3               —                                                Paper; Py
+
+
+
+9     Honest scope and limitations
+    • All results are deterministic inequalities for individual gauge fields, or expectation inequalities
+      for translation-invariant measures, on finite periodic lattices. Nothing is uniform in a
+      continuum limit.
+
+    • This paper does not construct a four-dimensional continuum Yang–Mills theory, does not
+      prove a mass gap (the Clay Millennium problem is untouched), and does not prove or
+      verify the Osterwalder–Schrader axioms.
+
+    • Theorem 5 controls the expected Wilson action of decimated configurations, not the
+      renormalisation-group flow of the measure or of an effective coupling; it is not a Bałaban-
+      type RG step.
+
+    • Theorem 2 is sharp for SU(2) only; for SU(n), n ≥ 3, only the lower bound of Proposition 4.4
+      is proved and Conjecture 4.5 is open.
+
+    • D3 ≥ 0 is proved only for abelian constant-flux fields; the 4D violation is a single explicit
+      configuration.
+
+    • Lean coverage: Lean proves the SU(2) statements (unit quaternions), the U(1) angle
+      model, the d = 2, 3, 4 walk census and the polynomial certificates. The lattice-geometric
+      bookkeeping (lifting, symmetry, shift counting, translation invariance), the U(N ) versions
+      and Theorem 5 are paper proofs with exact computational checks, not formal proofs.
+
+    • The legacy Lean identifiers are descriptive only: twoLine_block_identity is a local
+      four-link identity, and constant_Z2_flux_D4_neg is a polynomial evaluation.
+
+
+10      Open problems
+    1. Determine Cn for SU(n), n ≥ 3 (Conjecture 4.5); the exploratory search is weak evidence
+       only.
+
+    2. Does D3 (U ) ≥ 0 hold for all three-dimensional SU(2) fields? Characterise the 4D configu-
+       rations with D4 < 0.
+
+    3. Find a decimation (e.g. gauge-covariant averaging) for which an inequality of Theorem 5
+       type holds for the effective action rather than for the action of decimated configurations.
+
+
+References
+[1] K. G. Wilson, Confinement of quarks, Phys. Rev. D 10 (1974), 2445–2459.
+
+[2] T. A. DeGrand and D. Toussaint, Topological excitations and Monte Carlo simulation of
+    Abelian gauge theory, Phys. Rev. D 22 (1980), 2478–2489.
+
+[3] M. Lüscher, Topology of lattice gauge fields, Commun. Math. Phys. 85 (1982), 39–48.
+
+[4] T. Bałaban, Propagators and renormalization transformations for lattice gauge theories. I,
+    Commun. Math. Phys. 95 (1984), 17–40; II, 96 (1984), 223–250; Averaging operations for
+    lattice gauge theories, 98 (1985), 17–51.
+
+                                                   12
+[5] T. Bałaban, Ultraviolet stability of three-dimensional lattice pure gauge field theories, Commun.
+    Math. Phys. 102 (1985), 255–275; Renormalization group approach to lattice gauge field
+    theories. I, 109 (1987), 249–301.
+
+[6] T. Bałaban, Large field renormalization. I. The basic step of the R operation, Commun. Math.
+    Phys. 122 (1989), 175–202; II, 122 (1989), 355–392.
+
+[7] K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Ann. Physics 110 (1978),
+    440–471.
+
+[8] L. Eriksson, An exponent-sharp nonlinear spectral obstruction for periodic SU(2) connection
+    Laplacians on (Z/L)2 : exact deficit identity, constant CD = 32, and checkerboard lower bound
+    1/8, AIRR preprint ARR-2026-2JA945AMT78HD800 (2026).
+
+
+
+
+                                                 13
+

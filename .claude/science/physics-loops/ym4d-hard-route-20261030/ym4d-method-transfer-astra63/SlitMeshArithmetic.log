@@ -1,0 +1,7 @@
+Free 71%; load 1.59 1.73 1.73
+3a6427990a7a5f490dfe45aa239fbe03aceb9b8e593238dd6a1064186579b44a  SlitMeshArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.magneticCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.cylinderAngles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.meshMargins' does not depend on any axioms
+'R2456.squaredSlitIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]

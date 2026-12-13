@@ -1,0 +1,29 @@
+reading words 23687 bytes 167051 sha256 3d253459c244788349045a49c7652a2a290b7d7ef25bd50489b4187d6cc58709
+delims \( 506 \) 506
+delims \[ 8 \] 8
+fences 0
+transfer words 313861 bytes 2135653 sha256 c2e9864194c985821ed838dc9348bbf6e9adf3477156219feef5a6dc0884b05a
+delims \( 17427 \) 17427
+delims \[ 1467 \] 1467
+fences 114
+CHECKPOINT words 260 bytes 2091 sha256 f833133b3f307f0fb54267184e814c0e6658f6a1743c9b09059a1fa7cdd98279
+tags 814 814 missing [] dupe []
+experiments 120 CXX
+reading hashes 109
+range H 16844 off 0
+range Z 1706 off 0
+range A 8156 off 0
+range P 13307 off 0
+range M 10231 off 0
+range S 1877 off 0
+range T 1725 off 0
+range B 7129 off 0
+range L 7696 off 0
+range R 11823 off 0
+range pS 13705 off 0
+range V 9427 off 0
+range Ru 13700 off 0
+range Sr 1464 off 0
+extra blobs {'3456e5e75cf8d4cd558955a5c7638fba2d68f464': 210, '3932084a9b82fc79466b4a2faad9ec032b637445': 312}
+failed replay draft MergeArithmetic
+good arithmetic logs, declarations, failed drafts 55 190 1

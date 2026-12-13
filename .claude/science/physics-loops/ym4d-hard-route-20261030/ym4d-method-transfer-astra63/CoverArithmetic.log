@@ -1,0 +1,6 @@
+Free 70%; load 1.21 1.41 1.57
+7fd18f204943e149e6729aaf3cc04a312f9d0b764684a6f3bcb3689e3d07b9ed  CoverArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.coverMargins' does not depend on any axioms
+'R2456.deckParity' does not depend on any axioms
+'R2456.coverVacancy' does not depend on any axioms

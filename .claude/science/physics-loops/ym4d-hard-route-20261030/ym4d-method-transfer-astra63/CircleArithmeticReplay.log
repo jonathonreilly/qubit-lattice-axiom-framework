@@ -1,0 +1,7 @@
+Free 73%; load 2.39 2.08 1.77
+366edd17eb92aff6cfdea951f6e3bd15b0804db3f97927124057514161f08930  CircleArithmeticReplay.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.patchCounts' does not depend on any axioms
+'R2456.measurePowers' does not depend on any axioms
+'R2456.patchMargins' does not depend on any axioms
+'R2456.halfProducts' depends on axioms: [propext]

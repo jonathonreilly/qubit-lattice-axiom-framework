@@ -1,0 +1,8 @@
+Free 71%; load 1.91 1.88 1.76
+d2d59227abd68acd0de525901b1eb2bed39b1ad3bf5faaa150d2be1b7aad2a67  ColumnArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.tilePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tileOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tilePressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.tileArity' does not depend on any axioms
+'R2456.tileRepeats' depends on axioms: [propext, Quot.sound]

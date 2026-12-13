@@ -1,0 +1,11 @@
+Free 68%; load 1.49 1.53 1.61
+0c97e11620cfb5f71ca1a75fd5754820193ee4ccabd5f81bab18aeabb3bc2d83  MatchedArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.matchedTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+MatchedArithmetic.lean:8:47: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - c ≤ -1
+where
+ a := l * (2 * b)
+ c := 2 * b * l
+'R2456.matchedPower' depends on axioms: [sorryAx]

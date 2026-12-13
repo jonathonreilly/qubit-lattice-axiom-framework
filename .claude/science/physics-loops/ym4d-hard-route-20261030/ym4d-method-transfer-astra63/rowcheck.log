@@ -2,13 +2,13 @@ reading words 23687 bytes 167051 sha256 3d253459c244788349045a49c7652a2a290b7d7e
 delims \( 506 \) 506
 delims \[ 8 \] 8
 fences 0
-transfer words 367744 bytes 2511430 sha256 29749e4d30b2eac4add701e0742f12f043848a963fa991c79e062321fb93cf2e
-delims \( 20400 \) 20400
-delims \[ 1764 \] 1764
-fences 154
-CHECKPOINT words 292 bytes 2318 sha256 4716d4b93fdfa33558737961352a4513f30d233f80f2c9519c6cef3d3d0b0d09
-tags 990 990 missing [] dupe []
-experiments 145 CXLV
+transfer words 408193 bytes 2791768 sha256 525568f5a014759c8a99f481b91068e635c823c090333ef17d6e79e3f00b9f66
+delims \( 23073 \) 23073
+delims \[ 2015 \] 2015
+fences 172
+CHECKPOINT words 290 bytes 2213 sha256 861576d58a66c54939df2671100afbe1eba78906604b6bd37cc4d6b35ad8c040
+tags 1144 1144 missing [] dupe []
+experiments 161 CLXI
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -24,9 +24,9 @@ range pS 13705 off 0
 range V 9427 off 0
 range Ru 13700 off 0
 range Sr 1464 off 0
-extra blobs {'3456e5e75cf8d4cd558955a5c7638fba2d68f464': 233, '3932084a9b82fc79466b4a2faad9ec032b637445': 317}
+extra blobs {'3456e5e75cf8d4cd558955a5c7638fba2d68f464': 378, '3932084a9b82fc79466b4a2faad9ec032b637445': 317}
 failed replay draft CurlStressArithmetic
 failed replay draft MatchedArithmetic
 failed replay draft MergeArithmetic
 failed replay draft TransferArithmetic
-good arithmetic logs, declarations, failed drafts 72 266 4
+good arithmetic logs, declarations, failed drafts 81 302 4

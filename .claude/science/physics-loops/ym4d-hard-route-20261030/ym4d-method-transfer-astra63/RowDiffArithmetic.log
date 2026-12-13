@@ -1,0 +1,6 @@
+Free 70%; load 1.81 1.67 1.60
+56b85ffe1385a54fc34afe5741b4f3a6d054e34b3b37d8dfc295f02e085bfd0c  RowDiffArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rowDiffPrices' does not depend on any axioms
+'R2456.rowDiffExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.rowDiffBlank' depends on axioms: [propext, Classical.choice, Quot.sound]

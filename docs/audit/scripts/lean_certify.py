@@ -380,7 +380,10 @@ def run(args: argparse.Namespace) -> dict:
     logs: List[str] = []
     try:
         steps = [
-            ["lean", str(src_file), "-o", str(work / f"{mod}.olean")],
+            # --root makes the module name ``LeanCertifyCheck`` rather than
+            # one derived from the per-run work folder, which Lean would put
+            # into private declaration names.
+            ["lean", f"--root={work}", str(src_file), "-o", str(work / f"{mod}.olean")],
             ["lean", str(meta_file)],
         ]
         proc = None

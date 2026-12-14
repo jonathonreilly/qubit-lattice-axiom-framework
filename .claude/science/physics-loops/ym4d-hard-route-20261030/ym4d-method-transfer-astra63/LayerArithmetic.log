@@ -1,0 +1,11 @@
+Free 73%; load 1.85 1.59 1.52
+8c5381886cd607431d5bb1a2101f31ebe26f7b0ce025c52bcf54fb072b22c7fb  LayerArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.layerBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.layerStep' does not depend on any axioms
+'R2456.layerCutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.chebyshevWeightStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.layerBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.inversionPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.stripMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.continuationOrders' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,13 +2,13 @@ reading words 23687 bytes 167051 sha256 3d253459c244788349045a49c7652a2a290b7d7e
 delims \( 506 \) 506
 delims \[ 8 \] 8
 fences 0
-transfer words 408193 bytes 2791768 sha256 525568f5a014759c8a99f481b91068e635c823c090333ef17d6e79e3f00b9f66
-delims \( 23073 \) 23073
-delims \[ 2015 \] 2015
-fences 172
-CHECKPOINT words 290 bytes 2213 sha256 861576d58a66c54939df2671100afbe1eba78906604b6bd37cc4d6b35ad8c040
-tags 1144 1144 missing [] dupe []
-experiments 161 CLXI
+transfer words 468320 bytes 3209794 sha256 5be9079515036446a45ddf48f2c7a087b6cdb83bd46a7687565fcca7fad72f17
+delims \( 27033 \) 27033
+delims \[ 2284 \] 2284
+fences 188
+CHECKPOINT words 276 bytes 2272 sha256 3b3d7878fe9648e92112cbabdc374ebaa6faf58758b14d6374f36cd52d8025cf
+tags 1299 1298 missing [] dupe [781]
+experiments 191 CXCI
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -28,5 +28,6 @@ extra blobs {'3456e5e75cf8d4cd558955a5c7638fba2d68f464': 378, '3932084a9b82fc794
 failed replay draft CurlStressArithmetic
 failed replay draft MatchedArithmetic
 failed replay draft MergeArithmetic
+failed replay draft NullPlaneArithmetic
 failed replay draft TransferArithmetic
-good arithmetic logs, declarations, failed drafts 81 302 4
+good arithmetic logs, declarations, failed drafts 88 345 5

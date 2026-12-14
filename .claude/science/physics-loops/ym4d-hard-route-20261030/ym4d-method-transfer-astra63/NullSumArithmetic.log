@@ -1,0 +1,14 @@
+Free 67%; load 2.61 2.78 2.87
+09c48e5aa40ba3cf7e965bd1a81589b9e655f4c2f8fe7f88f8f58483643b0fe8  NullSumArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rayShellPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.squaredThickness' does not depend on any axioms
+'R2456.angularTailPrice' depends on axioms: [propext, Quot.sound]
+'R2456.transversePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.centralPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.sumMargins' does not depend on any axioms
+'R2456.fourthShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.gramFourth' does not depend on any axioms
+'R2456.quadraticSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.chargeShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.localSigns' does not depend on any axioms

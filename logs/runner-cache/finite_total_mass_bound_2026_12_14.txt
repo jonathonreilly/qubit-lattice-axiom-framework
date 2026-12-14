@@ -1,0 +1,19 @@
+===== runner cache v1 =====
+runner: scripts/finite_total_mass_bound_2026_12_14.py
+runner_sha256: fde2825ee898db8d7cdb6d68c20fecf6b3dd261d70d20becd385d44c98012843
+timeout_sec: 30
+exit_code: 0
+elapsed_sec: 0.04
+status: ok
+----- stdout -----
+PASS instance joint model: hypotheses=True gap=0
+PASS instance empty family: hypotheses=True gap=0
+PASS instance negative m: hypotheses=True gap=48
+PASS instance boundary pair: hypotheses=True gap=64
+PASS instance three mixed: hypotheses=True gap=250/9
+PASS control mixed-sign energies: right side 0, left side 4; bound fails as expected
+PASS control no cross terms: diagonal sum 2 < left side 4; cross terms carry the bound
+SUMMARY: PASS (0 failures)
+
+----- stderr -----
+

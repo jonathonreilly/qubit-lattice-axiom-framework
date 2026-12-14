@@ -39,9 +39,9 @@
     "RankOneScattering.scattering_one",
     "RankOneScattering.scattering_unitary",
     "RankOneScattering.scattering_unitary_joint_model",
-    "_private.\u00ab.lean_certify\u00bb.a936e9d4079c6f41df1d8d354cedad1a.LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a.0.RankOneScattering.\u00ab_aux_.lean_certify_a936e9d4079c6f41df1d8d354cedad1a_LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a___macroRules__private_.lean_certify_a936e9d4079c6f41df1d8d354cedad1a_LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a_0_RankOneScattering_term\u27ea_,_\u27eb_1\u00bb",
-    "_private.\u00ab.lean_certify\u00bb.a936e9d4079c6f41df1d8d354cedad1a.LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a.0.RankOneScattering.\u00ab_aux_.lean_certify_a936e9d4079c6f41df1d8d354cedad1a_LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a___unexpand_Inner_inner_1\u00bb",
-    "_private.\u00ab.lean_certify\u00bb.a936e9d4079c6f41df1d8d354cedad1a.LeanCertifyChecka936e9d4079c6f41df1d8d354cedad1a.0.RankOneScattering.\u00abterm\u27ea_,_\u27eb\u00bb"
+    "_private.LeanCertifyCheck.0.RankOneScattering._aux_LeanCertifyCheck___unexpand_Inner_inner_1",
+    "_private.LeanCertifyCheck.0.RankOneScattering.\u00ab_aux_LeanCertifyCheck___macroRules__private_LeanCertifyCheck_0_RankOneScattering_term\u27ea_,_\u27eb_1\u00bb",
+    "_private.LeanCertifyCheck.0.RankOneScattering.\u00abterm\u27ea_,_\u27eb\u00bb"
   ],
   "axioms": [
     "Classical.choice",
@@ -50,7 +50,7 @@
   ],
   "check_file_sha256": "191c3130421b6f31432aad48fce976465715505c7432372ebe6325d52d02ace8",
   "check_mode": "compiled_module_then_separate_meta_file",
-  "created_utc": "2026-12-14T13:32:39+00:00",
+  "created_utc": "2026-12-14T13:39:37+00:00",
   "declaration": "RankOneScattering.scattering_unitary",
   "diagnostics": [
     "'RankOneScattering.scattering_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]",
@@ -125,7 +125,7 @@
     "  l\u0335e\u0335v\u0335e\u0335l\u0335Z\u0335e\u0335r\u0335o\u0335L\u0332e\u0332v\u0332e\u0332l\u0332.\u0332z\u0332e\u0332r\u0332o\u0332"
   ],
   "elaborated_type": "\u2200 {E : Type u} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace \u2102 E] [inst_2 : CompleteSpace E] {v : E} {s : \u2102}, \u2016v\u2016 = 1 \u2192 \u2016s\u2016 = 1 \u2192 RankOneScattering.scattering v s \u2208 unitary (E \u2192L[\u2102] E)",
-  "elapsed_seconds": 5.0,
+  "elapsed_seconds": 3.1,
   "forbidden_constructs": [],
   "hypotheses": [
     {
@@ -153,7 +153,7 @@
   "lean_toolchain": "leanprover/lean4:v4.36.0",
   "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "meta_file_sha256": "1d86fcbaf0f28ec6071847d2facc6837062906d496664011c172476c89a8e1a9",
+  "meta_file_sha256": "9c73e70e786b8cff3c64894c0ecc4fed6886fc7a156dc5d37cee95296498e6b3",
   "modules": [
     {
       "path": "formalization/excluded_walk_rank_one/RankOneScattering.lean",
@@ -167,7 +167,7 @@
   "outcome": "accepted",
   "outcome_detail": "kernel accepted every declaration",
   "tool": "lean_certify",
-  "tool_sha256": "8ebbf29cb4b089cf7d38114cf5c9efa399276961b34b2a7f4da38952479ad0e8",
+  "tool_sha256": "e1333da717921626a5f21ec70fc60cb31cec70c845cbd3b701d474826678f13f",
   "used_declarations": [
     "RankOneScattering.phase_conj_mul",
     "RankOneScattering.scattering",

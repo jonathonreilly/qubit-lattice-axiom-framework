@@ -1,0 +1,10 @@
+Starting PriceLevels
+Free 64%; load 2.19 1.90 1.79
+3c0b30d885b7783bca48f4baa69f62b3cb2aeb84e9b4a10310e8a129d3f48100  PriceLevels.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PriceLevels.splitMargins' does not depend on any axioms
+'R2456.PriceLevels.thermalPowers' does not depend on any axioms
+'R2456.PriceLevels.codeBounds' does not depend on any axioms
+'R2456.PriceLevels.movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceLevels.weight' does not depend on any axioms
+Finished PriceLevels

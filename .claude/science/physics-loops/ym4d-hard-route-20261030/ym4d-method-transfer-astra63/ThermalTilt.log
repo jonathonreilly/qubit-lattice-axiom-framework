@@ -1,0 +1,7 @@
+Free 66%; load 2.03 1.84 1.79
+3e4474aede399da5de0ec1a578267e922fd7c616ee67af93544bff343a6e9dd9  ThermalTilt.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ThermalTilt.factor' does not depend on any axioms
+'R2456.ThermalTilt.lattice' does not depend on any axioms
+'R2456.ThermalTilt.powers' depends on axioms: [propext, Quot.sound]
+'R2456.ThermalTilt.support' depends on axioms: [propext, Quot.sound]

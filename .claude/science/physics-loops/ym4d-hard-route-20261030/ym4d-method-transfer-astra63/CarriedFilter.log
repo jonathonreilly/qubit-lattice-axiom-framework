@@ -1,0 +1,11 @@
+Free 66%; load 1.56 1.76 1.83
+97468bddbe5ba5727e5a6cb80e263d265bc20de378fd33f670af978ffd544e08  CarriedFilter.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CarriedFilter.periodRatios' does not depend on any axioms
+'R2456.CarriedFilter.stageRoom' does not depend on any axioms
+'R2456.CarriedFilter.centered' does not depend on any axioms
+'R2456.CarriedFilter.angles' does not depend on any axioms
+'R2456.CarriedFilter.innerCosts' does not depend on any axioms
+'R2456.CarriedFilter.offsets' does not depend on any axioms
+'R2456.CarriedFilter.losses' depends on axioms: [propext, Quot.sound]
+'R2456.CarriedFilter.capRatio' depends on axioms: [propext, Quot.sound]

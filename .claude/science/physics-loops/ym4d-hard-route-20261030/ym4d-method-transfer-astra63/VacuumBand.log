@@ -1,0 +1,9 @@
+Free 66%; load 1.82 1.81 1.78
+eabd1c264951a7b23b38f4d7a012b29c9c4869b302022ac1d713f270fe24701b  VacuumBand.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.VacuumBand.exponents' does not depend on any axioms
+'R2456.VacuumBand.loss' does not depend on any axioms
+'R2456.VacuumBand.filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+VacuumBand.lean:9:7: error: unexpected token 'partial'; expected identifier
+VacuumBand.lean:10:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+VacuumBand.lean:10:21: error: unexpected token 'end'; expected 'abbrev', 'axiom', 'builtin_initialize', 'class', 'coinductive', 'def', 'example', 'inductive', 'initialize', 'instance', 'opaque', 'structure' or 'theorem'

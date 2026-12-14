@@ -1,0 +1,10 @@
+Starting LocalSignal
+Free 67%; load 1.74 1.98 1.93
+65f92323de47d73b208c46e06e52562f216b6efac9e3a91a5e2ce2725ad98dbd  LocalSignal.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LocalSignal.clearance' does not depend on any axioms
+'R2456.LocalSignal.entropyBounds' does not depend on any axioms
+'R2456.LocalSignal.rates' does not depend on any axioms
+'R2456.LocalSignal.frequency' does not depend on any axioms
+'R2456.LocalSignal.binary' depends on axioms: [propext, Quot.sound]
+Finished LocalSignal

@@ -8,7 +8,7 @@ Source and quantitative scope are in [the checkpoint](../CHECKPOINT.md). Entries
 | Pressure | Ordinary small defect implies exponential decay (4)–(7), (54)–(55). Very early small boxes obstructed (56) | No seed (4) |
 | Center | Signed twists (62), center-averaged measurements (179) | No small seed even allowing center degeneracy |
 | Weak fields | Curvature moments (13), flag costs (14), local repair (18)–(19), annealed conditional separation (17) | Removing conditioning would require additional control through healthy sites |
-| Conditional response | Bounded region test (45) implies exponential mixing. It holds for pinned posterior (74), permitting summable reverse comparison | (45) for the original law unproved |
+| Conditional response | Bounded region comparison, new conditioning for (74) permitting summable reverse comparison | Original (45) and local version **false** by (380)–(380a), conditioning can saturate a plaquette inequality |
 | Sampler and pressure | (89), (94), (103) sufficient. Surface upper bound (104), lower thermal signal (105), actual period parameters (145)–(169) | No small enough upper bound on excess pressure |
 | Cube witness | Color-invariant curvature packets give (29). Target would imply (67) and (240)–(243) | Rate of (29) compatible with target |
 | Spatial-first | Strict finite-box signal plus local temporal inversion and spatial averages (38), fixed-cutoff spatial volume exponent (271) | (244) early signal with exceptional set, no exclusion for a specific early history |
@@ -17,5 +17,15 @@ Source and quantitative scope are in [the checkpoint](../CHECKPOINT.md). Entries
 | Shear | Dyadic shape test (216), (287), integral test (218), (289), (294), growing-information rate test (258) | No bound on shifted closure loss as required in (289) |
 | Ordinary dependence | Sparse equal-period tests (300)–(304) | Needs ordinary TV against product, not known |
 | Diagonal cuts | Energy–momentum estimate (275)–(279) with shape cost, (281) in stated limits | Cost on the ordinary cube may be too large. Adjacent-side reflection does not give positivity for the opposite-side tensor |
+| One sampled shape | (305)–(312) measured at (r,4r,2r,2r), simpler ordinary pressure test (308) | Neither input established |
+| Group extension | Quantitative top-face filling and common central stabilizer extend the negative answer to all specified simply connected groups | No extension of the binary center obstruction (56) claimed |
+| Uniform observation levels | (313) local cube exponential lower at every finer mesh. (316)–(319) even on raw data, controlled penalty for small s | No subexponential lower on equal cubes |
 | Comparisons outside class | Free Gaussian and color-invariant controls | No admissible counterexample on the equal cube |
-
+| Local forgetting | (320)–(330) fixed-cutoff fixed-patch TV against full remote slab, inverse power by quantitative cut inversion, odd moment and translation analyticity | Width and cutoff loss, no power on equal full slabs |
+| Growing aspect | (331)–(337) three overlap bounds at r to r² suffice. Rank propagation up to exponential spatial size | No such overlaps established |
+| Normal diagonal transfer | (338)–(342) exponential forgetting on full slabs for every mesh shift assuming (186) | No unconditional seed |
+| Thermal density | (343)–(347) trace sandwich for mutual information. (348)–(354) rate gives infinite-volume gap even for cube limits at fixed cutoff | Positive density decay rate unproved |
+| Compact transverse tori | (355)–(357) gap for rational fractions at fixed size, uniform-in-cutoff formula for raw opposite-slice Hellinger on large boxes | Needs short side at least reference size. Constants can deteriorate at large spatial size |
+| Volume rates | (358)–(360) exact fixed-cutoff overlap rate of any subsequential shift class. Raw and blocked, using square root density kernels | No uniformity in cutoff from tiling |
+| Volume rates across cutoffs | (361)–(373) fixed late observation mesh, exact fractions and no bounded relations. (374)–(379) fixed displacement, Hellinger | Short shift uniform TV rate open. Positivity of the infimum of that Hellinger rate open |
+| Averaged pins | One-cube tests (381) and (384) suffice for exponential cube forgetting. Information contraction via (385) | Neither conditional information estimate established |

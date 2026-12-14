@@ -1,6 +1,12 @@
 # audit
 
-Audit is the publication-grade check (`RULES.md` section 3). Fresh seats judge
+> **Retired 2026-12-10 (owner decision).** Do not run this procedure.
+> `procedures/certify.md` replaced it as the only source of `retained`, and
+> `compute_effective_status.py` no longer promotes on an audit verdict. This
+> file stays as history and because tooling reads the audit-loop skill; it is
+> removed with that tooling in a later PR.
+
+Audit was the publication-grade check (`RULES.md` section 3). Fresh seats judge
 one result and everything it reads, one statement at a time, each from a
 restricted packet, and the audit tooling writes the records. Those records are
 the only source of `retained` standing. Whoever runs this procedure is the

@@ -8,8 +8,8 @@ current ones.
 1. **Rules.** `docs/ai_methodology/RULES.md`. Read it once per task. It is short
    on purpose and everything else defers to it.
 2. **Settings.** `docs/ai_methodology/SETTINGS.md`: the owner's current choices
-   (cadence, method defaults, audit trigger, models by role). No other rule or
-   procedure prescribes a model.
+   (cadence, method defaults, certification order, models by role). No other
+   rule or procedure prescribes a model.
 3. **Procedure.** Pick one from `docs/ai_methodology/PROCEDURES.md` and read
    that one.
 4. **Foundation.** The axioms are `docs/MINIMAL_AXIOMS_2026-06-29.md`. Quote

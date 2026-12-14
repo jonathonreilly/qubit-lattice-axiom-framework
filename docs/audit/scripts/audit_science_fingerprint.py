@@ -73,6 +73,7 @@ DEPENDENCY_POLICY_SOURCES = (
     "docs/audit/FRESH_LOOK_REQUIREMENTS.md",
     "docs/audit/scripts/audit_science_fingerprint.py",
     "docs/audit/scripts/build_citation_graph.py",
+    "docs/audit/scripts/certification.py",
     "docs/audit/scripts/classify_runner_passes.py",
     "docs/audit/scripts/compute_audit_queue.py",
     "docs/audit/scripts/compute_effective_status.py",

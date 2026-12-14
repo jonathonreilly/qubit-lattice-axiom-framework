@@ -1,14 +1,14 @@
-reading words 23687 bytes 167051 sha256 3d253459c244788349045a49c7652a2a290b7d7ef25bd50489b4187d6cc58709
-delims \( 506 \) 506
+reading words 24363 bytes 171677 sha256 a6370d269f3477bf1f7478fd1f2c4b55e73fb094f25b58fd30dc1a58edba01ca
+delims \( 511 \) 511
 delims \[ 8 \] 8
 fences 0
-transfer words 529211 bytes 3636719 sha256 4017930ac88ec6f0fafe7bae8c19296e4d05c77c67cc3b61fffc6cd72d086b92
-delims \( 30515 \) 30515
-delims \[ 2580 \] 2580
-fences 210
-CHECKPOINT words 284 bytes 2252 sha256 808973ab01102a7269bbcf536c218889320713123741c50f502984fca0b99aea
-tags 1490 1489 missing [] dupe [781]
-experiments 215 CCXV
+transfer words 592359 bytes 4089729 sha256 83d99f2584977e67f0ee608a01cf5e0913852d4c9b8a9d0f8d4cd2df539bfee3
+delims \( 34651 \) 34651
+delims \[ 2945 \] 2945
+fences 262
+CHECKPOINT words 317 bytes 2402 sha256 4a8108f91177bb34b29f9fe4295a74b30050a508a287b8852d9d76e30c2dd4d0
+tags 1709 1708 missing [] dupe [781]
+experiments 243 CCXLIII
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -29,7 +29,13 @@ failed replay draft CornerPrice
 failed replay draft CurlStressArithmetic
 failed replay draft MatchedArithmetic
 failed replay draft MergeArithmetic
+failed replay draft MirrorGroups
+failed replay draft MirrorGroupsB
+failed replay draft MirrorGroupsC
 failed replay draft NullPlaneArithmetic
+failed replay draft PortPacket
+failed replay draft RunningExpansions
 failed replay draft TransferArithmetic
+failed replay draft TwoHorizons
 failed replay draft WaveArithmetic
-good arithmetic logs, declarations, failed drafts 119 669 7
+good arithmetic logs, declarations, failed drafts 141 781 13

@@ -1,10 +1,13 @@
-build.md	1326	object reference	Lemma 4
-build.md	1779	object reference	Corollary 4
-build.md	4458	object reference	Theorem 3
-build.md	8064	object reference	Proposition 36
-build.md	11121	object reference	Lemma 23
-build.md	2818	possible equation reference	2s
-build.md	4458	possible equation reference	1998
-build.md	9505	possible equation reference	4n
-build.md	16704	possible equation reference	100r
-build.md	20262	possible equation reference	2n
+build.md	24343	nested math	24341	\[	\(
+build.md	24345	math closed	24343		\]
+build.md	1338	object reference	Lemma 4
+build.md	1791	object reference	Corollary 4
+build.md	4470	object reference	Theorem 3
+build.md	8076	object reference	Proposition 36
+build.md	11133	object reference	Lemma 23
+build.md	2830	possible equation reference	2s
+build.md	4470	possible equation reference	1998
+build.md	9517	possible equation reference	4n
+build.md	16716	possible equation reference	100r
+build.md	20274	possible equation reference	2n
+build.md	22240	possible equation reference	2015

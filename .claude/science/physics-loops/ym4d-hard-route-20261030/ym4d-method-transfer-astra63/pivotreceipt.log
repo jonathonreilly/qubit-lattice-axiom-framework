@@ -1,0 +1,34 @@
+| File stem | Free % | Three loads | Theorems |
+|---|---:|---|---:|
+| ResidueSix | 59 | 3.28 3.05 2.85 | 1 |
+| PivotMiddle | 59 | 3.53 3.12 2.88 | 3 |
+| PivotLookup | 59 | 3.53 3.12 2.88 | 7 |
+| PivotMass | 59 | 3.57 3.13 2.89 | 3 |
+| PivotEndpoint | 59 | 3.57 3.13 2.89 | 3 |
+| AbsorbPrice | 59 | 3.57 3.13 2.89 | 6 |
+
+```text
+'R2456.Res.six' depends on axioms: [propext]
+'R2456.Price.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.checks' does not depend on any axioms
+'R2456.Price.lookupO' does not depend on any axioms
+'R2456.Price.lookupC' does not depend on any axioms
+'R2456.Price.lookupZ' does not depend on any axioms
+'R2456.Price.lookupJ' does not depend on any axioms
+'R2456.Price.lookupF' does not depend on any axioms
+'R2456.Price.tails' does not depend on any axioms
+'R2456.Price.shortrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.longrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.discounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.totalPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Price.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+```

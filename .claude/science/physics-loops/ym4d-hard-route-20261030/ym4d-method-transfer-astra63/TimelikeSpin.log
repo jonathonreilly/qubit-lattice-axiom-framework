@@ -1,0 +1,8 @@
+Free 66%; load 2.13 2.00 1.89
+19cea3359a494c8b043752481ce026ed24d38b00e61e99e662f8d89250f46856  TimelikeSpin.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TimelikeSpin.restAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TimelikeSpin.smoothSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TimelikeSpin.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TimelikeSpin.angularPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TimelikeSpin.powers' does not depend on any axioms

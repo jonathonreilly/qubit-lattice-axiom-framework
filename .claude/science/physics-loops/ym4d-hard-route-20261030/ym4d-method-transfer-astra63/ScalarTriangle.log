@@ -1,0 +1,9 @@
+Free 65%; load 1.70 1.69 1.94
+fa5f472dd4b0cc8ad3bc98795ab52a1a82304538d79587a319b3076d5748f70d  ScalarTriangle.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ScalarTriangle.medianCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScalarTriangle.clearedWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScalarTriangle.projectionWeights' does not depend on any axioms
+'R2456.ScalarTriangle.motionWeights' does not depend on any axioms
+'R2456.ScalarTriangle.radialGains' does not depend on any axioms
+'R2456.ScalarTriangle.scalarLimit' does not depend on any axioms

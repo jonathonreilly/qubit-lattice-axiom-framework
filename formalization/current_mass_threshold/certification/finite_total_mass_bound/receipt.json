@@ -1,0 +1,91 @@
+{
+  "accepted_declarations": [
+    "CurrentMassThreshold.finite_total_mass_bound",
+    "CurrentMassThreshold.finite_total_mass_bound._simp_1_1",
+    "CurrentMassThreshold.finite_total_mass_bound._simp_1_2",
+    "CurrentMassThreshold.finite_total_mass_bound_joint_model",
+    "CurrentMassThreshold.missing_cross_terms_counterexample",
+    "CurrentMassThreshold.missing_energy_sign_counterexample",
+    "CurrentMassThreshold.pair_lower_bound",
+    "CurrentMassThreshold.reverse_minkowski_identity"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "check_file_sha256": "128b6fd011dc88aa3c840549482ec85b77020ed4b4debaded9d54f1071ecb1c8",
+  "check_mode": "compiled_module_then_separate_meta_file",
+  "created_utc": "2026-12-14T13:39:33+00:00",
+  "declaration": "CurrentMassThreshold.finite_total_mass_bound",
+  "diagnostics": [
+    "<work>/LeanCertifyCheck.lean:7:0: warning: ",
+    "'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by",
+    "",
+    "import Mathlib.Basic.Real.Basic",
+    "'CurrentMassThreshold.reverse_minkowski_identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CurrentMassThreshold.pair_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CurrentMassThreshold.finite_total_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CurrentMassThreshold.missing_energy_sign_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CurrentMassThreshold.missing_cross_terms_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "<work>/Meta.lean:54:44: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead",
+    "",
+    "Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).",
+    "",
+    "Hint: Replace the deprecated name:",
+    "  l\u0335e\u0335v\u0335e\u0335l\u0335Z\u0335e\u0335r\u0335o\u0335L\u0332e\u0332v\u0332e\u0332l\u0332.\u0332z\u0332e\u0332r\u0332o\u0332",
+    "<work>/Meta.lean:85:43: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead",
+    "",
+    "Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).",
+    "",
+    "Hint: Replace the deprecated name:",
+    "  l\u0335e\u0335v\u0335e\u0335l\u0335Z\u0335e\u0335r\u0335o\u0335L\u0332e\u0332v\u0332e\u0332l\u0332.\u0332z\u0332e\u0332r\u0332o\u0332"
+  ],
+  "elaborated_type": "\u2200 {\u03b9 : Type u_1} (s : Finset \u03b9) (m : \u211d) (e u : \u03b9 \u2192 \u211d), (\u2200 i \u2208 s, 0 \u2264 e i) \u2192 (\u2200 i \u2208 s, m ^ 2 \u2264 e i ^ 2 - u i ^ 2) \u2192 (\u2191s.card * m) ^ 2 \u2264 (\u2211 i \u2208 s, e i) ^ 2 - (\u2211 i \u2208 s, u i) ^ 2",
+  "elapsed_seconds": 1.9,
+  "forbidden_constructs": [],
+  "hypotheses": [
+    {
+      "name": "he",
+      "type": "\u2200 i \u2208 s, 0 \u2264 e i"
+    },
+    {
+      "name": "hm",
+      "type": "\u2200 i \u2208 s, m ^ 2 \u2264 e i ^ 2 - u i ^ 2"
+    }
+  ],
+  "joint_model": "CurrentMassThreshold.finite_total_mass_bound_joint_model",
+  "joint_model_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "joint_model_expected_type": "\u2203 \u03b9 s m e u, (\u2200 i \u2208 s, 0 \u2264 e i) \u2227 \u2200 i \u2208 s, m ^ 2 \u2264 e i ^ 2 - u i ^ 2",
+  "joint_model_matches": true,
+  "joint_model_type": "\u2203 \u03b9 s m e u, (\u2200 i \u2208 s, 0 \u2264 e i) \u2227 \u2200 i \u2208 s, m ^ 2 \u2264 e i ^ 2 - u i ^ 2",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "meta_file_sha256": "9cd15a78cd01981b89b9648cd1a712f410af5146d65050d35dc9de396972c280",
+  "modules": [
+    {
+      "path": "formalization/current_mass_threshold/MassThreshold.lean",
+      "sha256": "02f8dec4d063918add2fc65e321d7885c149228386ec3bd86544a59cb3d8762c"
+    },
+    {
+      "path": "formalization/current_mass_threshold/JointModel.lean",
+      "sha256": "635c2cb3ef84ec81bfed7c69960fa99a48464b675f1ac64bf429815cf958a627"
+    }
+  ],
+  "outcome": "accepted",
+  "outcome_detail": "kernel accepted every declaration",
+  "tool": "lean_certify",
+  "tool_sha256": "e1333da717921626a5f21ec70fc60cb31cec70c845cbd3b701d474826678f13f",
+  "used_declarations": [
+    "CurrentMassThreshold.finite_total_mass_bound",
+    "CurrentMassThreshold.finite_total_mass_bound._simp_1_1",
+    "CurrentMassThreshold.finite_total_mass_bound._simp_1_2",
+    "CurrentMassThreshold.pair_lower_bound",
+    "CurrentMassThreshold.reverse_minkowski_identity"
+  ]
+}

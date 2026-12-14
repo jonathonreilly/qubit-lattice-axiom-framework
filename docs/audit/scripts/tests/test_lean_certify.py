@@ -49,8 +49,16 @@ class CheckFileTest(unittest.TestCase):
 
     def test_meta_file_imports_only_the_compiled_module_and_lean(self):
         meta = lc.meta_block("n0", "B.y", "B.model")
-        self.assertEqual(meta.splitlines()[:2], ["import LeanCertifyCheckn0", "import Lean"])
+        self.assertEqual(meta.splitlines()[:2], ["import LeanCertifyCheck", "import Lean"])
         self.assertIn("LEAN_CERTIFY_n0", meta)
+
+    def test_module_name_does_not_depend_on_the_run(self):
+        # Lean puts the module name into generated declaration names; a
+        # per-run name made an honest replay disagree (pilot replay, 2026-12-14).
+        a = lc.meta_block("n0", "B.y", "B.model")
+        b = lc.meta_block("n1", "B.y", "B.model")
+        self.assertEqual(a.replace("n0", ""), b.replace("n1", ""))
+        self.assertNotIn("n0", a.splitlines()[0])
 
     def test_project_import_is_refused(self):
         _, refused = lc.build_check_file([("a.lean", "import MassThreshold\n")])

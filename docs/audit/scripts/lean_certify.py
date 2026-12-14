@@ -175,15 +175,18 @@ def _lean_name_literal(name: str) -> str:
     return json.dumps(name)
 
 
-def module_name(nonce: str) -> str:
-    return f"LeanCertifyCheck{nonce}"
+# Fixed, not per run: Lean puts the module name into the names it generates
+# (notation, auxiliary lemmas), so a per-run name would make two honest runs
+# disagree on ``accepted_declarations``. The nonce stays in the output marker
+# and the work folder.
+CHECK_MODULE = "LeanCertifyCheck"
 
 
 def meta_block(nonce: str, declaration: str, joint_model: str) -> str:
     """The checking file. It imports only the compiled modules and Lean, so
     nothing the modules open, declare as notation or leave in scope can change
     how this file is read."""
-    mod = module_name(nonce)
+    mod = CHECK_MODULE
     prefixes = ", ".join(json.dumps(p) for p in LIBRARY_PREFIXES)
     return f"""import {mod}
 import Lean
@@ -361,7 +364,7 @@ def run(args: argparse.Namespace) -> dict:
         receipt.update(outcome="failed", outcome_detail="forbidden_constructs")
         return receipt
 
-    mod = module_name(nonce)
+    mod = CHECK_MODULE
     meta = meta_block(nonce, args.declaration, args.joint_model)
     work = project / ".lean_certify" / nonce
     work.mkdir(parents=True)

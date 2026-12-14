@@ -183,17 +183,21 @@ def intrinsic_status(
 
     if claim_type == "meta" and audit_status in {"unaudited", "audit_in_progress"}:
         return "meta", "metadata"
-    if cert is not None:
-        if not cert.ok:
-            return "unaudited", f"certificate_invalid:{cert.reason}"
+    if cert is not None and cert.ok:
         if cert.conditional:
             return "retained_pending_chain", "certified_conditional:" + ",".join(cert.conditional)
+        # Declared context citations are bibliographic, not evidence: the
+        # validator has checked that the proof uses none of them.
         certified_row = dict(row)
         certified_row["claim_type"] = cert.claim_type
+        certified_row["deps"] = [d for d in row.get("deps", []) if d not in set(cert.context)]
         status, why = clean_status(certified_row, dep_effective)
         return status, ("certified" if why == "self" else why)
     if audit_status in TERMINAL_AUDIT_STATUSES:
+        # Adverse evidence stays visible until a valid certificate replaces it.
         return audit_status, "terminal_audit"
+    if cert is not None:
+        return "unaudited", f"certificate_invalid:{cert.reason}"
     if audit_status in LEGACY_PROMOTING_AUDIT_STATUSES or is_criticality_bump_soft_reset(row):
         return "unaudited", "legacy_audit_not_authority"
     return "unaudited", "awaiting_certification"
@@ -327,7 +331,17 @@ def main() -> int:
 
     summary = summarize(new_rows)
     summary["certificates"] = {
-        "valid": sorted(c for c, r in cert_results.items() if r.ok),
+        "valid": {
+            c: {
+                "declaration": r.declaration,
+                "claim_type": r.claim_type,
+                "scope": r.claim_scope,
+                "conditional_on": r.conditional,
+                "context_citations": r.context,
+            }
+            for c, r in sorted(cert_results.items())
+            if r.ok
+        },
         "invalid": {c: r.reason for c, r in sorted(cert_results.items()) if not r.ok},
     }
     summary["cycles_detected"] = len(cycles)

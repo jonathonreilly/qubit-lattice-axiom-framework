@@ -1919,7 +1919,12 @@ def main() -> int:
                 "bounded_theorem": "retained_bounded",
                 "open_gate": "open_gate",
             }.get(ct)
-            if expected is None:
+            # Since 2026-12-10 only a certification record promotes
+            # (compute_effective_status.py); a legacy clean verdict alone
+            # reads unaudited with this reason.
+            if e == "unaudited" and row.get("effective_status_reason") == "legacy_audit_not_authority":
+                pass
+            elif expected is None:
                 errors.append(
                     f"{cid}: audited_clean claim_type={ct!r} cannot become a retained-grade theorem"
                 )
@@ -2296,10 +2301,23 @@ def main() -> int:
     # decoration_status() only assigns that status when the parent is itself
     # retained-grade.
     # Must stay in sync with compute_effective_status.py's clean_status.
+    # Since 2026-12-10 a retained grade comes only from a valid certification
+    # record, and that record's declared context citations are not evidence.
+    import certification as _certification
+    _cert_records = _certification.load_certificates()
     for cid, row in rows.items():
         if row.get("effective_status") in RETAINED_GRADES:
+            if row.get("effective_status_reason") != "certified":
+                errors.append(
+                    f"{cid}: effective_status={row.get('effective_status')!r} without a "
+                    f"certification (reason {row.get('effective_status_reason')!r})"
+                )
+            _record = _cert_records.get(cid)
+            _context = set()
+            if isinstance(_record, dict) and isinstance(_record.get("premises"), dict):
+                _context = set(_record["premises"].get("context_citations") or [])
             for d in row.get("deps", []):
-                if premise_nodes.is_accepted_premise_dep(d):
+                if premise_nodes.is_accepted_premise_dep(d) or d in _context:
                     continue
                 d_eff = rows.get(d, {}).get("effective_status")
                 if not is_chain_satisfying_status(d_eff):

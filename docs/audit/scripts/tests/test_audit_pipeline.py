@@ -5273,7 +5273,7 @@ class AuditLintTest(unittest.TestCase):
             "critical_claim": {
                 "claim_id": "critical_claim",
                 "audit_status": "audited_clean",
-                "effective_status": "retained",
+                "effective_status": "retained", "effective_status_reason": "certified",
                 "claim_type": "positive_theorem",
                 "claim_scope": second["claim_scope"],
                 "chain_closes": True,
@@ -5587,7 +5587,7 @@ class AuditLintTest(unittest.TestCase):
                 "claim_type": "no_go",
                 "claim_scope": "the scoped obstruction",
                 "chain_closes": True,
-                "effective_status": "retained_no_go",
+                "effective_status": "retained_no_go", "effective_status_reason": "certified",
                 "auditor": "lint-auditor",
                 "negative_assertion_classes": [],
                 "auditor_family": "codex-gpt-5.6",
@@ -5656,7 +5656,7 @@ class AuditLintTest(unittest.TestCase):
                 "claim_id": "bounded",
                 "_body": "# Exact bounded source\n",
                 "audit_status": "audited_clean",
-                "effective_status": "retained_bounded",
+                "effective_status": "retained_bounded", "effective_status_reason": "certified",
                 "claim_type": "bounded_theorem",
                 "claim_scope": "the scoped obstruction",
                 "chain_closes": True,
@@ -5925,7 +5925,7 @@ class AuditLintTest(unittest.TestCase):
                 "audit_status": "audited_clean",
                 "claim_type": "bounded_theorem",
                 "claim_scope": "bounded theorem with glossary link",
-                "effective_status": "retained_bounded",
+                "effective_status": "retained_bounded", "effective_status_reason": "certified",
                 "auditor": "synthetic-auditor",
                 "negative_assertion_classes": [],
                 "auditor_family": "codex-gpt-5.6",
@@ -5976,7 +5976,7 @@ class AuditLintTest(unittest.TestCase):
                 "audit_status": "audited_clean",
                 "claim_type": "bounded_theorem",
                 "claim_scope": "bounded theorem whose only dep is metadata",
-                "effective_status": "retained_bounded",
+                "effective_status": "retained_bounded", "effective_status_reason": "certified",
                 "deps": ["key_terminology"],
                 "auditor": "unit-test-auditor",
                 "negative_assertion_classes": [],
@@ -5993,6 +5993,35 @@ class AuditLintTest(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             rc = m.main()
         self.assertEqual(rc, 0, buf.getvalue())
+
+    def test_retained_grade_row_without_certification_is_rejected(self):
+        m = _import("audit_lint")
+        _patch_repo_root(m, self.tmp_root)
+        rows = {
+            "clean_bounded": {
+                "claim_id": "clean_bounded",
+                "audit_status": "audited_clean",
+                "claim_type": "bounded_theorem",
+                "claim_scope": "bounded theorem promoted by a legacy audit verdict",
+                "effective_status": "retained_bounded",
+                "effective_status_reason": "self",
+                "deps": [],
+                "auditor": "unit-test-auditor",
+                "negative_assertion_classes": [],
+                "auditor_family": "codex-gpt-5.6",
+                "auditor_model": "gpt-5.6-sol",
+                "auditor_reasoning_effort": "xhigh",
+                "criticality": "leaf",
+                "load_bearing_step_class": "A",
+            },
+        }
+        self._write_minimal_ledger(rows)
+        import io, contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = m.main()
+        self.assertNotEqual(rc, 0, buf.getvalue())
+        self.assertIn("without a certification", buf.getvalue())
 
     def test_defaulted_claim_type_warns_but_passes(self):
         m = _import("audit_lint")
@@ -19063,6 +19092,7 @@ class ProseStatusAttributionSeverityTest(unittest.TestCase):
                 "claim_type": "positive_theorem",
                 "audit_status": "audited_clean",
                 "effective_status": "retained",
+                "effective_status_reason": "certified",
                 "auditor": "x",
                 "auditor_family": "codex-gpt-5.5",
                 "criticality": "leaf",

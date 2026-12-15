@@ -1,0 +1,2 @@
+Rare state, stationary covariance and raw normalization passed
+Dyadic scale and crossing inequality passed

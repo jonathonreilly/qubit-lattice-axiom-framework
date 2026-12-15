@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Cylinder spectral tuning
+
+The [Wilson cylinder](cylinder11.md) admits exact tuning of the first excited neutral eigenvalue by continuity and the bounded packet covariance. In a time representation enlarged by its normalized eigenvector, the spectral edge is exactly one at mesh $1/n$. The eigenvector can be spatially global and has no uniform supremum bound. The local subspace may still be vacuum only. [Check](cylinder11.py) and [output](CYLINDER11.txt).
+
 ## Weak-field lower signal and a restriction on every seed
 
 [Local curvature packets](ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units. [Check](ward10.py) and [output](WARD10.txt).

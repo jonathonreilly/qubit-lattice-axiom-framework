@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [Wilson cylinder](followup/cylinder11.md) admits exact tuning of the first excited neutral eigenvalue by continuity and the bounded packet covariance. In a time representation enlarged by its normalized eigenvector, the spectral edge is exactly one at mesh $1/n$. The eigenvector can be spatially global and has no uniform supremum bound. The local subspace may still be vacuum only.
+
 [Local curvature packets](followup/ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units.
 
 A [fixed three-state action](followup/escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](followup/entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](followup/endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class.

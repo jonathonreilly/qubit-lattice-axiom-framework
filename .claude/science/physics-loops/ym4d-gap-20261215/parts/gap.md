@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T20:22:00Z
+lease_until: 2026-12-15T21:24:00Z
 
 ## State of attack
+
+**Cylinder spectral tuning.** The [Wilson cylinder](../../../../../research/mass-gap/ym4d-20261215/followup/cylinder11.md) admits exact tuning of the first excited neutral eigenvalue by continuity and the bounded packet covariance. In a time representation enlarged by its normalized eigenvector, the spectral edge is exactly one at mesh $1/n$. The eigenvector can be spatially global and has no uniform supremum bound. The local subspace may still be vacuum only. Seek a uniformly bounded local overlap or a direct time-separated witness. Compare the cylinder and periodic limits on the same tuning. Keep the neutral heat test separate.
 
 **Weak-field lower signal and a restriction on every seed.** [Local curvature packets](../../../../../research/mass-gap/ym4d-20261215/followup/ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units. Estimate signed cancellation in the Ward terms rather than summing absolute cell costs. Check the static-color transfer and the uniformity of gauge paths first. Determine the actual scale of the first crossings and seek a witness at that same scale. The primary-source follow-up is in ward10.md.
 
@@ -76,6 +78,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Cylinder spectral tuning under the hypotheses above. Seek a uniformly bounded local overlap or a direct time-separated witness. Compare the cylinder and periodic limits on the same tuning. Keep the neutral heat test separate.
 
 - argued: Weak-field lower signal and a restriction on every seed under the hypotheses above. Estimate signed cancellation in the Ward terms rather than summing absolute cell costs. Check the static-color transfer and the uniformity of gauge paths first. Determine the actual scale of the first crossings and seek a witness at that same scale. The primary-source follow-up is in ward10.md.
 

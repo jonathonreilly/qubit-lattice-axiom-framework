@@ -1,0 +1,22 @@
+text matches only, no elaboration. Files 655, lines 98128
+abbrev 219
+class 12
+def 2133
+inductive 29
+instance 136
+lemma 2118
+structure 278
+theorem 5813
+Main	653 files under Beal, 222 distinct direct external imports from that closure
+Main unreached OAI.NumberTheory.Beal.FermatLastTheorem
+Main unreached OAI.NumberTheory.Beal.GCD
+GCD	654 files under Beal, 223 distinct direct external imports from that closure
+FermatLastTheorem	655 files under Beal, 224 distinct direct external imports from that closure
+SpectralBound.Inequality	504 files under Beal, 163 distinct direct external imports from that closure
+Signatures	14 files under Beal, 13 distinct direct external imports from that closure
+Cyclic.Bridge	17 files under Beal, 18 distinct direct external imports from that closure
+Pair	19 files under Beal, 15 distinct direct external imports from that closure
+TwoCubes.Main	31 files under Beal, 18 distinct direct external imports from that closure
+Edwards.Main	21 files under Beal, 23 distinct direct external imports from that closure
+Mordell.Signature34	21 files under Beal, 16 distinct direct external imports from that closure
+Klein.Signature347	49 files under Beal, 34 distinct direct external imports from that closure

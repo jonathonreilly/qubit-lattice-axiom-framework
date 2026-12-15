@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Moving energy intervals on the Wilson cylinder
+
+An [unseeded calculation](tail14.md) gives asymptotic packet weight proportional to $J^{-20}$ on intervals $[l/J,r/J]$ in packet units, subject to (T14.1). The calculation keeps a single reflected mark through the growing shifts. [Check](tail14.py) and [output](TAIL14.txt).
+
 ## A bounded local excitation at a selected scale
 
 The [last crossing construction](band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units. [Check](band14.py) and [output](BAND14.txt).

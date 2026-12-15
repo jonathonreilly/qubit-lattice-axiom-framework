@@ -1,0 +1,1 @@
+finite kernel, reflection and moment checks passed

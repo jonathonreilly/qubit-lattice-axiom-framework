@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**Moving energy intervals on the Wilson cylinder.** An [unseeded calculation](../../../../../research/mass-gap/ym4d-20261215/followup/tail14.md) gives asymptotic packet weight proportional to $J^{-20}$ on intervals $[l/J,r/J]$ in packet units, subject to (T14.1). The calculation keeps a single reflected mark through the growing shifts. Test whether an elementary local Wilson action insertion has a provable moving tail without growing packet support.
+
 **A bounded local excitation at a selected scale.** The [last crossing construction](../../../../../research/mass-gap/ym4d-20261215/followup/band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units. Compare the selected scale to the seed scale or exclude small slow spectral weights by a bound uniform over the full local algebra.
 
 **Seeded perimeter and smooth tests on longer scales.** The [plane test](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](../../../../../research/mass-gap/ym4d-20261215/followup/gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes. Control the derivative and cubic costs at $\lambda=m^{1.30}$ with this improved input and audit the combined powers.
@@ -110,6 +112,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Moving energy intervals on the Wilson cylinder under the hypotheses above. Test whether an elementary local Wilson action insertion has a provable moving tail without growing packet support.
 
 - argued: A bounded local excitation at a selected scale under the hypotheses above. Compare the selected scale to the seed scale or exclude small slow spectral weights by a bound uniform over the full local algebra.
 

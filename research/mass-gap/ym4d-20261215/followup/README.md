@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Single neutral seed and uniform neutral gap
+
+The [crossed second differences](plateau9.md) extend a short neutral trace bound to a band of rectangles. The [four orientations](joint9.md) propagate a rank-one neutral defect alongside a finite auxiliary rank. If $\theta(u;n^3)\le1/4$ at sufficiently small $u/n$, every cube $L\ge n$ at that coupling has neutral gap at least $1/n$ in lattice units and neutral thermal excess at most $e^{-L/n}$. This is conditional. No such physical seed or matched construction has been obtained. [Check](plateau9.py) and [output](PLATEAU9.txt). [Check](joint9.py) and [output](JOINT9.txt).
+
 ## Wilson action prediction and a hidden massless field
 
 The [cube action estimate](action9.md) bounds the total squared prediction of the centered action from the entire opposite slice by $n^{-1+o(1)}$ at fixed shape given heat and susceptibility control. A [massless curl encoding](curl9.md) loses all predictive gain at sufficiently small fixed link strength even with the exact scalar heat spectrum. Its singular dynamics are outside Wilson theory. [Check](action9.py) and [output](ACTION9.txt). [Check](curl9.py) and [output](CURL9.txt).

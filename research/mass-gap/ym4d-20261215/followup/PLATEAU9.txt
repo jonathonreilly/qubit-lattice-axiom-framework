@@ -1,0 +1,5 @@
+seed extension, power margin and induction constants passed
+grid endpoints incl. rounding passed
+crossed second differences and fast-mode failure passed
+regular representation neutral rank passed
+iterated extension grids passed

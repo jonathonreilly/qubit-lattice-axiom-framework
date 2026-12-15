@@ -1,0 +1,4 @@
+Four oriented character tables and fractional-copy failure passed
+Weighted Newton identities and simultaneous defect inequalities passed
+Recurrences with fractional weights and colliding roots passed
+Seed rank margin and extrapolation grid passed

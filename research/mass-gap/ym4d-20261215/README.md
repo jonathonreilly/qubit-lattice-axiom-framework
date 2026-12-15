@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [crossed second differences](followup/plateau9.md) extend a short neutral trace bound to a band of rectangles. The [four orientations](followup/joint9.md) propagate a rank-one neutral defect alongside a finite auxiliary rank. If $\theta(u;n^3)\le1/4$ at sufficiently small $u/n$, every cube $L\ge n$ at that coupling has neutral gap at least $1/n$ in lattice units and neutral thermal excess at most $e^{-L/n}$. This is conditional. No such physical seed or matched construction has been obtained.
+
 The [cube action estimate](followup/action9.md) bounds the total squared prediction of the centered action from the entire opposite slice by $n^{-1+o(1)}$ at fixed shape given heat and susceptibility control. A [massless curl encoding](followup/curl9.md) loses all predictive gain at sufficiently small fixed link strength even with the exact scalar heat spectrum. Its singular dynamics are outside Wilson theory.
 
 A [coupling bound](followup/transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors.

@@ -8,6 +8,8 @@ See [the current research handoff](../../../.claude/science/physics-loops/ym4d-g
 
 ## Current lead result
 
+The [prediction estimate](followup/response.md) bounds the change under resampling one whole slice. No factor counting spatial links enters. At fixed physical size, bounded normalized heat counts give an inverse time-step count for the squared change. The open task is to control what has to be paid to reach an independent configuration.
+
 ### Single-circle test
 
 The [tensor studies](followup/README.md) lead to a [two-way estimate](followup/atg-shared.md) on the physical law of two opposite slices. Seek a label readable on either slice with nearly equal class weights, rare disagreements and small residual dependence within a class. Prediction losses for two boundary configurations in the same class can be added one block at a time. The required Wilson bound remains open. The current test already uses the improved tolerance below.

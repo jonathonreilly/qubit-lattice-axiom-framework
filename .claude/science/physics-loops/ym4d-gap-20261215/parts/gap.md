@@ -3,9 +3,13 @@ lease_until: 2026-12-15T16:45:00Z
 
 ## State of attack
 
-**Fourth checkpoint, current.** Start at [the shared-index note](../../../../../research/mass-gap/ym4d-20261215/followup/atg-shared.md), (T7)–(T9), and the [five tensor studies](../../../../../research/mass-gap/ym4d-20261215/followup/README.md). These are exploratory deductions. Exact rank, special-linear orbit data and finite-place invariants discard needed information in separate counterexamples. Preserve the physical weights. The arithmetic residue improvement is useful only on the earlier shifted route.
+**Fifth checkpoint, current.** The [response bound](../../../../../research/mass-gap/ym4d-20261215/followup/response.md) uses Wilson positivity and the actual one-slice conditional laws to give (R1)–(R5). The one-step cost is at most $2(\exp(G/m)-1)$ with $G=\log(M_m/M_{2m})$ in that note. The order $1/m$ bound requires bounded normalized heat counts at each fixed physical size. A two-state control has this stability and a nonvanishing independent loss. The new input needed is dynamical.
 
-**Immediate target.** Work on the homogeneous $n=4m$ spatial torus with period $2m$ in time, at one fixed physical size through the common refinement and tuning. For a fixed $R\ge1$ seek at most $2R+1$ labels, each of mass at most $3/R$, such that the ordered limsup of
+Attack (R6) or a weaker bound on the same row vector $U$. Condition first on the temporal neighbors and peel away the conditioning on successive physical blocks. Charge disjoint conditional components together by (R4), or try solving the weighted divergence problem behind (R5) only for heat-smoothed observables. A full Poincaré estimate for all functions could be as hard as the original problem. Bound the cumulative cost, including residual dependence on remote pins and all high-order components. An $O(m)$ comparison alone does not suffice if $G$ stays order one. For a constant label a sufficient target is ordered $\limsup B_m G/m$ tending to zero along increasing physical sides. For nonconstant labels see the fourth checkpoint. Verify any proposed gain against the explicit two-state example and the massless Gaussian control. Keep another agent on a route independent of the transfer reduction. Audit the conditional implications and the matched construction separately.
+
+**Fourth checkpoint.** Start at [the shared-index note](../../../../../research/mass-gap/ym4d-20261215/followup/atg-shared.md), (T7)–(T9), and the [five tensor studies](../../../../../research/mass-gap/ym4d-20261215/followup/README.md). These are exploratory deductions. Exact rank, special-linear orbit data and finite-place invariants discard needed information in separate counterexamples. Preserve the physical weights. The arithmetic residue improvement is useful only on the earlier shifted route.
+
+**Shared-index target.** Work on the homogeneous $n=4m$ spatial torus with period $2m$ in time, at one fixed physical size through the common refinement and tuning. For a fixed $R\ge1$ seek at most $2R+1$ labels, each of mass at most $3/R$, such that the ordered limsup of
 $$
  J + 2P(F(X)\ne F(Y)) + \sum_j p_j(1-\sqrt{Rp_j})^2
 $$
@@ -25,6 +29,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: ThermalTraceRatio -> WholeSliceStability, simultaneous color projection and weak derivative bounds
+- open: WholeSliceStability + Wilson-specific multiscale estimate -> IndependentPredictionLoss via (R6) or a substitute
 - open: WilsonPredictionLoss -> balanced label estimate on the matched physical model
 - argued: BalancedLabel with (T7)–(T9) -> PolynomialTolerance by (T3) subject to the stated limits
 - argued: SmallDefect -> BalancedLabel with polynomial losses by (T4), (T7) and (T9) at finite cutoff

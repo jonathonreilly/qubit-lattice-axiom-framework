@@ -1,0 +1,7 @@
+Verified 456 separations and 48 whole-slice conditional variances.
+All seven conditional tensor components sum to the color variance.
+Periodic weighted divergence and weak-gradient sign checks passed.
+m=  4, m times neighboring loss=0.153509, independent loss=0.238406
+m= 20, m times neighboring loss=0.175683, independent loss=0.238406
+m=128, m times neighboring loss=0.180639, independent loss=0.238406
+Sharp leading factor and nonvanishing independent loss controls passed.

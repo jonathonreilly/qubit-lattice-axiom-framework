@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Response under resampling
+
+The lead, slab and cube workers found a [whole-slice prediction bound](response.md). The prediction of an opposite slice is stable under conditional resampling, with an explicit trace cost and no multiplier counting spatial links. It applies to an entire color of independent link updates and to weighted gradient tests. The comparison (R6) to independent samples within a label remains open. A two-state family shows the logical distinction. Run [response.py](response.py) with assertions enabled to reproduce the [finite diagnostics](RESPONSE-CHECKS.txt).
+
 ## Tensor methods
 
 The [arithmetic tensor geometry manuscript](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex) suggests looking for a common index and pricing different kinds of error separately. No arithmetic theorem is assumed to apply to Wilson data. The lead test uses a physical pair measure and ordinary real Hilbert space bounds.

@@ -1,0 +1,4 @@
+e 1/1000000 worst exponent -1/2000000
+e 1/35 worst exponent -1/70
+e 1/14 worst exponent -1/28
+kernel powers, negative controls and nested seam counts passed

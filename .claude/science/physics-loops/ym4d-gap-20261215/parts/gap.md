@@ -3,6 +3,8 @@ lease_until: 2026-12-15T22:27:00Z
 
 ## State of attack
 
+**Repeated Ward estimates with a common cutoff.** The [weighted chain estimate](../../../../../research/mass-gap/ym4d-20261215/followup/chain12.md) gives a bounded Wilson packet signal for $\sqrt\beta\ge m^{12/7+e}$ at every fixed $e>0$ in the stated range. Every passing seed therefore satisfies $\beta\le C_\epsilon n^{24/7+\epsilon}$ for each $\epsilon>0$. The signal need not survive in physical units. Gain transverse cancellation in (C12.4) or improve the uniform row cost (C12.2), testing higher rectangle moments on the periodic law. The matched construction and physical spectral claim remain open.
+
 **Three signed Wilson integrations.** The [third Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/third12.md) uses representative loops to control coincident large seams, including the derivative of the common cutoff. This gives a bounded packet signal for $\beta\ge m^{3.96}$ and restricts every passing seed to $\beta\le C n^{3.96}$. Source follow-up is included. Replace the individual loop restrictions by a weighted sum stable under further Ward steps. Bound derivatives on earlier factors and test the outer residual without conditioning the Wilson law.
 
 **Last crossing for a local time scale.** A [Chebyshev filter](../../../../../research/mass-gap/ym4d-20261215/followup/last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled. Prove bounded local overlap in growing volume or compare the last crossing with the bounded packet scale without assuming a bound on preparation costs.
@@ -86,6 +88,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Repeated Ward estimates with a common cutoff under the hypotheses above. Gain transverse cancellation in (C12.4) or improve the uniform row cost (C12.2), testing higher rectangle moments on the periodic law. The matched construction and physical spectral claim remain open.
 
 - argued: Three signed Wilson integrations under the hypotheses above. Replace the individual loop restrictions by a weighted sum stable under further Ward steps. Bound derivatives on earlier factors and test the outer residual without conditioning the Wilson law.
 

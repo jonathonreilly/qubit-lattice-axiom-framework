@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Repeated Ward estimates with a common cutoff
+
+The [weighted chain estimate](chain12.md) gives a bounded Wilson packet signal for $\sqrt\beta\ge m^{12/7+e}$ at every fixed $e>0$ in the stated range. Every passing seed therefore satisfies $\beta\le C_\epsilon n^{24/7+\epsilon}$ for each $\epsilon>0$. The signal need not survive in physical units. [Check](chain12.py) and [output](CHAIN12.txt).
+
 ## Three signed Wilson integrations
 
 The [third Ward estimate](third12.md) uses representative loops to control coincident large seams, including the derivative of the common cutoff. This gives a bounded packet signal for $\beta\ge m^{3.96}$ and restricts every passing seed to $\beta\le C n^{3.96}$. Source follow-up is included. [Check](third12.py) and [output](THIRD12.txt).

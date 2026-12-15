@@ -4886,3 +4886,405 @@ Indeed choose \(h\) from (BD.1). The Fourier transform in the line integral cont
 
 **PROVED sufficient form of the hypothesis.** Suppose that the limits are actual integrals of a positive operator-valued energy flux on the null plane, and that the flux integrated over the two transverse coordinates is the translation generator along \(n\), with the compatible normalization. One also needs the stated weak realization by (BD.2). Then the limiting bound follows: in null coordinates the ray integral is independent of the starting coordinate along the line, and at each value of the opposite null coordinate the transverse integral has compressed norm at most \(2K\) in scaled units by the cone and rescaling. Integrate the supremum of \(|h|\) in the transverse coordinates over the other two coordinates, using positivity, with the fixed Jacobian. For complex \(h\) split real and imaginary parts. This proves the desired seminorm bound. This sufficient condition is not asserted for the Wilson theory.
 
+
+## BE. Parabolic localization with a nonhomogeneous mass spectrum
+
+**CITED precedent and limits of the application.** I use the null-cut method of [the September scale-symmetry paper](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/main.pdf), dl/scale/text.txt:609–629,704–791,839–935,937–1028,1035–1124. In particular its radial comparison in (2.26) uses an *isometric* scalar channel. A general Källén–Lehmann mass distribution can have atoms, gaps, or a singular continuous part. Evaluation of wave profiles in such a measure need not even be well defined on Lebesgue \(L^2\), so carrying over the isometric comparison would be unjustified. This section gives a substitute. It uses a strip argument with a regularizing multiplier and a stronger auxiliary topology. Only a spectral **support** conclusion will be obtained by the strip, which is enough for some estimates.
+
+### BE.1. Abstract hypotheses
+
+Use light-front coordinates with metric \(2\,du\,dv-|dy|^2,\ y\in\mathbb R^2\), and corresponding frequency variables \(a,b,k\), with \(a=(m+|k|^2)/(2b),\ b>0,\ m\ge0\). Use phases \(e^{i(au+bv-k\cdot y)}\). Now \(m\) denotes mass squared, unrelated to the bottom of energy elsewhere. The geometric wedge and the parabolic subregion are
+\[
+    W=\{u<0,\ v>0\},\quad
+    W_c=\{-1/(2c)<u<0,\ v>c|y|^2/(1+2cu)\},\quad c>0 .
+\]
+Assume the following modular data. A standard real space \(X\) in a complex Hilbert space is a closed real subspace with dense \(X+iX\) and trivial \(X\cap iX\); its closed antilinear involution \(x+iy\mapsto x-iy\) is denoted \(J e^{-\pi B}\), the polar decomposition with \(B\) self-adjoint.
+
+* On the physical space, the real space of \(W\) is standard with generator \(B\) giving the boosts. The real space of \(W_c\) is \(e^{icK}X(W)\) with \(K\ge0,\ e^{itB}K e^{-itB}=e^t K\). On its \(b>0\) part the representation is \(L^2(db/b\,d^2k)\otimes\mathcal I\), with boosts taking \(b\mapsto e^t b\) in wave functions and
+\[
+                         K=b\big(|Y|^2+h\big),\qquad
+         Y=i\partial_k,\qquad h\ge0\ \text{on }\mathcal I .
+\]
+* For a nonnegative integer \(\nu\) and a positive measure \(\mu\) on \([0,\infty)\) with \(\mu[0,R]\le C(1+R)^d\), the internal space contains a channel \(L^2(\mu)\). For every compact real spacetime test \(\phi\) in \(W_c\), this channel's vector
+\[
+                  m^{\nu/2}\widehat\phi(a,b,k)
+\]
+belongs to the physical real space of \(W_c\), with one fixed reality phase allowed in the channel embedding. Only \(c=1\) and its boost transforms are needed. Write \(J_\mu f=m^{\nu/2} f(m)\) for the internal evaluation with this embedding. We make no assertion that \(h\) acts within the channel.
+
+These are hypotheses, not a derivation of the physical modular data for the matched run. For the geometry of the formula for \(K\), see the cited paper at lines 982–1028. For the scalar channel obtained by contracting stress with a null vector \(n=\partial_v\), (AU.1) gives \(T_{vv}\Omega=b^2\) times a channel with \(\nu=0\) and measure \(d\rho_0+\tfrac23 d\rho_2\), plus any null coefficient at zero, with common normalization understood. The factor \(b^2\) can be removed in the real closure in \(W_c\). Indeed for a smooth probability test \(\rho_R\) on \((0,R)\) dilated from a fixed test, replace \(\phi\) by \((I-\rho_R*_v)^2\phi\). The first two \(v\)-moments vanish, so this is a second derivative of a compact test still supported in \(W_c\), by two integrations from \(-\infty\) and positive \(v\)-invariance. The multiplier tends to one for \(b>0\) and is bounded by four. The scalar wave has finite norm by rapid decay and the mass bound: for small \(b\) the transverse Gaussian-type integration of \((1+|k|^2/b)^{-N}\) costs \(O(b)\), removing the measure singularity. Dominated convergence proves the assertion if the real stress vectors are in the cut space. This is the argument of dl/scale/text.txt:884–893 with a general positive measure.
+
+### BE.2. Radial support theorem • PROVED under BE.1
+
+Put \(d_\nu=2\nu+2\). For every radial Schwartz function \(F(p)=f(|p|^2)\) on \(\mathbb R^{d_\nu}\),
+\[
+  \boxed{\quad
+     {\rm supp}\,\mathcal F_p F\subset\{|x|\le l\}
+       \quad\Longrightarrow\quad 1_{(l^2,\infty)}(h)J_\mu f=0 .
+       \quad}                                                    \tag{BE.1}
+\]
+Here \(\mathcal F_p\) is ordinary Euclidean Fourier transformation in the auxiliary radial space. Its convention is such that \(-\Delta_p\) has multiplier \(|x|^2\).
+
+*Proof, stronger radial space.* For a sufficiently large integer \(N\), complete radial Schwartz functions in the Hilbert norm
+\[
+                      \|F\|_{\mathcal D}^2
+          =\sum_{|\alpha|+|\beta|\le N}
+                           \|p^\alpha\partial_p^\beta F\|_2^2 .
+\]
+The real structure is complex conjugation. By Sobolev point bounds on unit balls applied to polynomial multiples, taking \(N\) large gives
+\(\sup_p (1+|p|)^A |F(p)|\le C\|F\|_{\mathcal D}\)
+for any preassigned \(A\). This follows as in (BA.4) with more derivatives. Choose \(A>d+\nu+2\); the mass bound then makes \(J_\mu:\mathcal D\to\mathcal I\) bounded, by dyadic integration. For any real \(t\),
+\[
+          \|e^{-it\Delta_p}F\|_{\mathcal D}
+                          \le C_N(1+|t|)^N\|F\|_{\mathcal D}.      \tag{BE.2}
+\]
+Indeed commute coordinates through the free Schrödinger multiplier on Fourier space, costing a linear combination of a coordinate and \(t\) times a derivative, and reorder the finite products with their constant commutators. Rotations preserve radiality.
+
+Let \(\mathcal H_1=L^2(db/b\,d^2k;\mathcal D)\). The flat boost acts by \(b\mapsto e^t b\), with generator \(B_1\). Use conjugation \(J_1\) acting by \(k\mapsto-k\) and complex conjugation. The standard real space \(X_1\) is the fixed subspace of \(J_1 e^{-\pi B_1}\). This operator is an antilinear involution on its domain by \(J_1 B_1 J_1=-B_1\), so its fixed space is standard with the indicated modular data. On smooth auxiliary functions write
+\[
+         K_1=b\big(|Y|^2-\Delta_p\big),\qquad
+         m_0(b)=(1-i b)^{-N}.
+\]
+Here \(e^{iK_1}\) is the ordinary auxiliary propagation, **not** asserted to be unitary for the stronger norm. But \(e^{iK_1}m_0(b)\) is bounded on \(\mathcal H_1\) by (BE.2), since the \(Y\)-factor is unitary there. With \(J_\mu\) extended fiberwise the operator
+\[
+                      A=e^{-iK} J_\mu e^{iK_1}m_0(b)              \tag{BE.3}
+\]
+is bounded into the physical Hilbert space.
+
+*Density of real wedge tests in the stronger norm.* The waves \(\widehat\phi((|p|^2+|k|^2)/(2b),b,k)\) of real compact smooth tests in \(W\) differentiated a fixed sufficiently large number \(m_1\) of times in \(v\) have real closure containing \(X_1\). Here and below a test is integrated in all its coordinates. We give the details because density in the weaker norm need not imply this assertion.
+
+First the real span of the products \(g(b,k)F(p)\), with \(F\) real radial Schwartz and \(g\) the \(v,y\) transform of a real compact smooth test in \(v>0\) differentiated \(m_1\) times in \(v\), is real dense in \(X_1\) for any fixed large \(m_1\ge1\). Indeed for \(s=\log b\), \(g(e^s,k)\) continues to \(0<{\rm Im}\,s<\pi\) and at the top has value \(\overline{g(e^s,-k)}\), with exponential decay as \({\rm Re}\,s\to\pm\infty\) uniform in this strip by integrations by parts and the zero at \(b=0\). Fourier transformation in \(s\), shifting contours, gives the stated fixed-vector condition. Its real generating family is invariant under the boost translations. The complex span is dense: already one nonzero such \(v\) transform has Mellin transform nonzero almost everywhere, since the transform in \(s\) is analytic in a strip, and its translates span by Fourier uniqueness. Tensor with the dense transverse test functions and the real radial family. The boost-invariant complex span is also a core for \(e^{-\pi B_1}\). For a proof first truncate a vector in graph norm to bounded boost spectra and then use smooth compact spectral cutoffs on approximants in the Hilbert dense span. These cutoffs are integrals of boosts with Schwartz weights, converging in graph norm on the span by Riemann approximation. Applying the real-part projection \((I+J_1 e^{-\pi B_1})/2\) on the graph domain gives the claimed real density.
+
+To realize these products by **bulk** wedge tests, begin with \(g\) and a real compact negative-\(u\) probability test with transform \(\zeta(\eta a)\), \(\eta>0\) tending to zero. For \(c>0\) multiply by
+\[
+           [c+(\epsilon+i a)(\epsilon-i b)]^{-n},
+                      \qquad\epsilon>0,\quad n\ge n_0 .
+\]
+This is a real convolution preserving the wedge, in the closure of compact convolutions there. Indeed for power one the kernel, in displacements \((-s,t)\) with \(s,t>0\), is
+\[
+                e^{-\epsilon(s+t)} J_0(2\sqrt{cst}).
+\]
+Here \(J_0(2\sqrt{x})=\sum_{j\ge0}(-x)^j/(j!)^2\), bounded by one for \(x\ge0\) by the angular integral of the complex exponential. Integrating first in \(s\) gives \((\epsilon+i a)^{-1}\exp[-ct/(\epsilon+i a)]\) by the absolutely integrated series at each \(t\). The second integration gives the asserted multiplier. Take convolution powers. Compact truncations of the displacement integrals converge in the stronger Hilbert norm, since translation in negative \(u\) differentiates the radial phase at a cost polynomial in \(s,p,1/b\), the fixed bulk test has arbitrary high-frequency decay, and \(m_1\) can be chosen larger than the finite low-\(b\) losses. Each truncation yields a smooth compact bulk test inside the wedge.
+
+On the cone \(a,b\ge0\) the denominator has real part \(c+\epsilon^2+ab\). Send \(\epsilon\downarrow0\), then \(\eta\downarrow0\). Convergence in the stronger norm follows by differentiation through order \(N\) and dominated convergence. More explicitly, the differentiated expressions before the \(g\) factor are bounded, for \(0<\epsilon,\eta\le1\), by
+\[
+       C_{n,N,c}(1+b^{-1})^{2N}(1+|p|)^{3N}
+                               [c+(|p|^2+|k|^2)/2]^{-n}
+\]
+including the polynomial weights in the norm. Each derivative of the denominator brings a factor at most \(C(1+1/b)(1+|p|)\) and an extra reciprocal bounded by \(1/c\); the derivatives of \(\zeta\) are bounded with the indicated costs. Choose \(m_1>2N+2\) and \(2n_0>3N+d_\nu+2\). The limiting wave is
+\[
+                     g(b,k)[c+(|p|^2+|k|^2)/2]^{-n}.
+\]
+The real closure is stable under bounded real even multipliers of \(k\): it is stable under transverse translations, hence under real even Schwartz multipliers by integration, and bounded pointwise approximation (or approximation in the fixed vector's finite spectral measure) gives the assertion. On \(|k|\le K_0\) choose \(A_0>K_0^2+1\) and set \(2c=A_0-|k|^2\) by finite simple approximation in \(k\), using the common positive lower bound. Thus we obtain \(g(b,k)1_{|k|\le K_0}(A_0+|p|^2)^{-n}\) for every \(n\ge n_0\).
+
+For this fixed \(A_0\), these radial powers have dense real span in the real part of \(\mathcal D\). Approximate a real smooth compact radial profile using \(x=(A_0+|p|^2)^{-1}\). After division by \(x^{n_0}\) it is smooth on the closed \(x\)-interval and zero near zero; smooth radial functions are smooth in \(|p|^2\) at zero by the even Taylor expansion with differentiable remainders. Approximate the resulting function with its derivatives through order \(N\) by polynomials, for instance by approximating the highest derivative uniformly and integrating. Multiplication back by \(x^{n_0}\) gives convergence in \(\mathcal D\) by the chain rule and the integrable radial power chosen above. Compact profiles are dense by smooth truncation. Let \(K_0\to\infty\) to obtain the desired tensor products. This proves the density claim.
+
+
+*Intertwining on the real spaces.* The operator \(e^{icK_1}\) on a compact real wedge test gives the wave of a compact real test in \(W_c\). In fact on the plane waves in the test the change is
+\[
+ (u,v,y)\mapsto (\gamma u,v+c\gamma |y|^2,\gamma y),
+       \qquad \gamma=(1-2cu)^{-1},
+               \qquad\text{weight }\gamma^{\nu+2}.               \tag{BE.4}
+\]
+To verify it, \(ib(-\Delta_k-\Delta_p)\) on the plane wave acts as
+\(2u^2\partial_u+2u y\cdot\partial_y+|y|^2\partial_v+
+(2\nu+4)u\), by differentiation. The displayed transformation and weight solve this flow, and it maps \(W\) onto \(W_c\) by substitution. For each fixed \(b>0\), after integration against a compact smooth bulk test the functions of \(p,k\) are Schwartz, including all derivatives on compact \(c\)-intervals. The Fourier evolution therefore proves (BE.4) in these fibers. To check the stronger norm for the differentiated bulk waves, at small \(b\), scale \(p,k\) by \(\sqrt b\) in the squared norm. For general bulk tests there can be a low-\(b\) problem after many \(p\) derivatives. In the density argument above use throughout the tests differentiated \(m_1\) times in \(v\). They supply a factor \(b^{m_1}\), preserved by translations, convolution, and (BE.4), which is independent of \(v\) except for the translation of \(v\) itself. This is enough for all the stronger-norm assertions; no unrestricted density of undifferentiated bulk waves in that norm is needed.
+
+The multiplier \(m_0(b)\) commutes with the auxiliary propagation and evaluation. It averages positive \(v\)-translations with the real Gamma density \(e^{-t}t^{N-1}/(N-1)!\). These preserve \(W_c\). Thus the hypothesis on test vectors in BE.1 and the formula (BE.4) at \(c=1\) imply \(A X_1\subset X(W)\) by the density just proved and closedness. Here the inclusion refers to the operator (BE.3), so the final physical \(e^{-iK}\) takes the cut space to the wedge.
+
+*Strip and support.* As in dl/scale/text.txt:742–775, this real-space inclusion implies that for \(\zeta>0\)
+\[
+             e^{-i\zeta K}J_\mu e^{i\zeta K_1}m_0(\zeta b)
+\]
+is the boundary of a bounded weakly analytic family in \({\rm Im}\,\zeta>0\), norm at most \(\|A\|\). Indeed the Tomita involutions intertwine on the whole source domain, since it consists of \(x+iy\) in the real space. Therefore \(e^{-\pi B} A e^{\pi B_1}\) extends from its natural dense source to \(J A J_1\). Sandwich \(e^{it B} A e^{-it B_1}\) between vectors of bounded boost spectral support. On \(0\le{\rm Im}\,t\le\pi\) the scalar functions are bounded, entire before restriction, with bounds \(\|A\|\) times the two vector norms on both edges. Three lines and density give the assertion by \(\zeta=e^t\). The positive real boundary has the stated expression by boost covariance of \(K\), the \(b\) scaling in \(K_1\), and the intertwining of boosts by \(J_\mu\). This reasoning requires no self-adjointness of \(K_1\) in \(\mathcal D\).
+
+Take \(\xi\) smooth with compact support in \(b>0\), \(Y\), and the radial Fourier variables of \(p\), and take \(\eta\) on a bounded physical \(K\) band. The scalar expression
+\[
+       \left\langle e^{i\bar\zeta K}\eta,\
+               J_\mu e^{i\zeta K_1}m_0(\zeta b)\xi\right\rangle
+\]
+is holomorphic throughout the upper half-plane and continuous to the positive real interval by those support restrictions. Boundary uniqueness identifies it with the bounded continuation. Evaluate at \(\zeta=iS,\ S>0\). For a fixed smooth auxiliary vector \(w\) as above on which the multiplier \(b(|Y|^2+|x|^2)\) is at most \(\lambda\) on the support, take \(\xi=(1+Sb)^N e^{S K_1}w\). Its stronger norm is at most \(C_w(1+S)^{C_N}e^{S\lambda}\) by differentiation in the radial Fourier variables. Hence
+\[
+          |\langle e^{S K}\eta,J_\mu w\rangle|
+               \le C_w\|A\|\,\|\eta\|(1+S)^{C_N}e^{S\lambda}.
+\]
+Testing on any bounded \(K\) band above \(\lambda+\varepsilon\) and sending \(S\) to infinity gives zero projection of \(J_\mu w\) there, by dividing by the minimal exponential on that band. Now use \(w=\psi(b,Y)F(p)\) with \(\psi\ne0\) supported arbitrarily close to \(b=1,Y=0\). Its \(\lambda\) can be taken arbitrarily close to \(l^2\). Since \(K=b(|Y|^2+h)\) and the embedding is fiberwise, any nonzero projection of \(J_\mu f\) onto \(h>l^2+\varepsilon\) would contradict the band conclusion for sufficiently small support of \(\psi\). This proves (BE.1). \(\square\)
+
+
+### BE.3. Quantitative use of support • PROVED
+
+Let \(d\mu_\nu(m)=m^\nu d\mu(m)\). For a bounded family of radial Schwartz profiles \(F(p)=f(|p|^2)\) and any \(s\ge0,\ L_0>0\), (BE.1) gives
+\[
+ \|h^s J_\mu[f(\cdot/\Lambda^2)]\|
+      \ \le C_{s,L_0}\Lambda^{-2s}
+       \left(\int(1+m/\Lambda^2)^{-L_0}\,d\mu_\nu(m)\right)^{1/2}.
+                                                                     \tag{BE.5}
+\]
+Use \(L_0\) large enough for finiteness. In auxiliary Fourier variables split \(F\) into smooth radial parts with support through radius 2 and in dyadic annuli through radii \(2^{j+1}\), \(j\ge1\). The profiles on the original auxiliary space have every fixed Schwartz seminorm bounded by \(C_A 2^{-Aj}\) for every \(A\) on the latter terms, by differentiating the Fourier cutoff products and using rapid decay. After scaling the radial Fourier support is through \(2^{j+1}/\Lambda\). Thus the \(h^s\) norm of the evaluated term costs at most \((2^{j+1}/\Lambda)^{2s}\) times its original norm, by (BE.1). That norm is bounded by the weighted integral above times the rapidly decreasing seminorm factor, taking square roots as indicated. Sum in graph norm and use closedness. This proof works for **singular** \(\mu_\nu\) while preserving the local mass of the actual measure in the bound. It does not deduce a norm contraction between two different measures.
+
+**PROVED example of a concentrated internal wave.** Use the pure spin-two channel from (AU.1). Write \(q_i=b e_i+k_i n\) with \(e_i\) a unit transverse vector, so \(p\cdot q_i=0\), \(p\cdot n=b\). The vacuum norm density of \(T(n,q_i)\) is \(\tfrac12 m b^4 d\rho_2(m)\) times shell volume. Indeed \(\Pi(n,n)=b^2/m,\ \Pi(q_i,q_i)=b^2,\ \Pi(n,q_i)=0\). The scalar and null parts vanish. This is a first differential field up to a fixed phase. After removal of \(b^2\) as in BE.1 it supplies a channel with \(\nu=1,\ \mu=\rho_2/2\), with the stated real localization assumption.
+
+At a good gapless scale \(v\) in AW, let \(\Lambda=v\) and choose a fixed smooth radial profile \(f\) with \(f\ge1\) on \([0,1]\) and compact support. Then
+\[
+  \|J_\mu[f(\cdot/v^2)]\|\ge c\,W(v)/v^3,\qquad
+  \|h^s J_\mu[f(\cdot/v^2)]\|\le C_{s,D} v^{-2s} W(v)/v^3 .
+\]
+In fact the formula of AW.1 gives \(W(v)^2\le C v^6\mu_\nu[0,v^2]\), and
+\(\mu_\nu[0,u^2]\le C u^{-6}W(2u)^2\) by retaining \(3u/2<E<2u\). For \(u\ge v\) apply (AW.4) to \(W(2u)\le N_L(2u)\), then sum over dyadic \(u/v\) in (BE.5) with \(L_0\) large. These estimates give a normalized wave with \(h^s\) norm \(O(v^{-2s})\), throughout a bounded mass band of width \(O(v)\) in mass. The normalizing factor \(W(v)\) cancels.
+
+
+## BF. A transverse test with the zero Fourier mode removed
+
+**ARGUED objective.** A bounded spacelike transfer test could miss the large-amplitude branch of BC. The modular geometry provides another discriminator. A sufficiently long-wavelength transverse profile must carry a substantial energy signal on a localized low-energy wave, even if the profile has **zero integral**. Smearing the location and orientation of the cut then gives a fixed test inside spacelike momentum space, disjoint even from its boundary. This section separates the modular statement from the missing flux identification.
+
+### BF.1. Additional modular hypotheses
+
+In addition to A, I, AR and AT, take the physical modular generators of BE.1 in every null frame and at every translated origin. Use null vectors \(n=(1,\mathbf n)/\sqrt2,\ \bar n=(1,-\mathbf n)/\sqrt2\), so \(x=u\bar n+vn+y,\ n\cdot\bar n=1\). In the rest of BF, \(v\) will denote an energy scale, and the coordinate along \(n\) is called \(z\) instead. The normal coordinate \(u=x\cdot n\), the transverse variable \(y\) and the coordinate \(z=x\cdot\bar n\) have volume Jacobian one. Write \(b=P\cdot n\). In a wedge based on \(u=u_0,\ z=z_0,\ y=0\), let \(B\) be its boost generator and \(K\) its parabolic generator. Assume
+
+* the standard real spaces of translated \(W_c\) are nested under region inclusion. Each has generator \(B-cK\) and contains the vectors of real stress smears compactly supported inside the region.
+* for every smooth bounded real transverse profile \(g\) with bounded derivatives there is a self-adjoint \(H_g(u_0)\), independent of \(z_0\), strongly commuting with \(b\), and
+\[
+    -\|g\|_\infty b\le H_g\le\|g\|_\infty b,\qquad
+     H_g\ge b-\lambda K \quad\text{if }g(y)\ge1-\lambda|y|^2 .
+                                                                     \tag{BF.1}
+\]
+Assume the latter as quadratic form comparison on the indicated domains. The upper-size bound is from bounded-cut order in dl/scale/text.txt:970–980. The second bound is obtained there from the reflected comparison (2.24) and order for upper paraboloids, lines 1083–1119, using \(-g\le-1+\lambda|y|^2\). The generator of \(W_c\) is the boost conjugated by \(e^{icK}\), giving \(B-cK\) by the affine relation. I state these properties explicitly. No dilation symmetry of the full theory is assumed.
+
+**PROVED consequence.** For a real local wave \(\psi\) as above, smooth for boosts and in the form domain of \(b\),
+\[
+                 \langle H_g\rangle_\psi
+                    \ \ge\ \langle b\rangle_\psi
+                             -(\lambda/c)\langle B\rangle_\psi .  \tag{BF.2}
+\]
+Here expectations are unnormalized. Indeed reality gives \(\|e^{-\pi(B-cK)}\psi\|=\|\psi\|\) by the defining Tomita involution. Jensen's inequality gives \(\langle B-cK\rangle_\psi\ge0\) if the vector is on both generator domains. A domain argument is needed because the positive spectral tail of the conjugated boost may initially have infinite first moment. To compare forms, take the vector
+\(\psi_\epsilon=\int f_\epsilon(t)e^{itK}\psi\,dt\)
+with \(f_\epsilon\) a real nonnegative smooth probability bump in \((0,\epsilon)\). The positive \(K\) flow preserves \(X(W_c)\) by nesting of the more restrictive parabolic cuts. These vectors are in \({\rm Dom}\,K\) by smoothing, and \(\psi_\epsilon\to\psi\) in the graph norm of \(B\). In fact
+\[
+ e^{isB}\psi_\epsilon
+   =\int e^{-s} f_\epsilon(e^{-s}t)e^{itK} e^{isB}\psi\,dt .
+\]
+The derivative of the weight at zero integrates to zero and has uniformly bounded \(L^1\) norm for a dilated bump, so the error in the boost derivative tends to zero by strong continuity of the \(K\) flow at zero. On the common domain the conjugated boost acts as \(B-cK\), by differentiating the affine relation on the vector. Jensen now applies to \(\psi_\epsilon\). Taking the lower limit for the nonnegative \(K\) form gives \(c\|K^{1/2}\psi\|^2\le\langle B\rangle_\psi\) by closedness (or bounded spectral truncation). This and (BF.1) prove (BF.2). \(\square\)
+
+### BF.2. A single packet for all rays • PROVED
+
+Use one phase or a mixture. In the latter case all squared norms and inner products in the following estimates are integrated over phases. The wave itself is the same prescription in each phase. Let
+\[
+           V(v)^2=\overline{\|P_v\widehat T_{00}(0)\Omega\|^2}.
+\]
+In a single phase omit the bar. If a positive proportion of phases is gapless, for each \(\delta>0\)
+\[
+           V(v)\ge c_\delta v^{4+\delta}
+\]
+for small \(v\) (constants may now depend on that proportion). Indeed use (AW.1) and \(W(v)^2\le C v^2 V(v)^2\) with the corresponding individual measures, then integrate. The latter follows from the \(00,00\) density in AU.1, whose shell integral through \(v\) has weight a constant times
+\(\int_{\sqrt m}^v(E^2-m)^{5/2}dE\), including a possible null term. The curl has the extra factor \(m\) and only the spin-two contribution. The same formula gives \(V(v/2)\le V(v)/8\). The **whole** centered stress matrix on \(E\le u\) has trace mass at most \(C V(2u)^2\). Indeed each component has massive density bounded by \(C E^4\) times the two measures and shell volume, and the corresponding null bound. The energy integral through \(u\) is bounded by \(C u^6\) times their mass through \(m\le u^2\). In the \(00,00\) density through \(2u\) keep \(3u/2<E<2u\) at the same masses for a matching lower bound.
+
+Repeat AW.1 on \(V\), using \(V(v)/v^3\) nondecreasing by the shell formula. For every sufficiently large \(D\), at all large dyadic indices except a set of upper density at most \(1/(D-3)\),
+\[
+                    V(sv)\le C_D (1+s)^D V(v)\qquad(s>0).        \tag{BF.3}
+\]
+Specifically the running-minimum proof uses \(a_J\le(1+\delta)J+O_\delta(1)\) now, and the polynomial high-energy bound absorbs \(s v>1\) by the lower bound on \(V(v)\). Call these the regular indices in BF. This statement applies to the **aggregated** measure, without any assertion that phases are simultaneously regular.
+
+Fix a small smooth real spacetime probability bump \(\rho\), spatially radial, supported in \(|x^0|+|\mathbf x|<1/16\). In each phase use
+\[
+        \psi_v=\int (\partial_0\rho)(x) T_{00}(x/v)\Omega\,d^4x .
+\]
+There is no phase-dependent subtraction since the test integral vanishes. In the estimates below \(\|\cdot\|\) uses the integrated convention. At the regular indices
+\[
+ \begin{split}
+    c V(v)&\le \|\psi_v\|\le C_D V(v),\\
+    \|(1+H/v)^m\psi_v\|+\|B\psi_v\|&\le C_{D,m} V(v),\\
+            \langle b\rangle_{\psi_v}&\ge c v V(v)^2 .             \tag{BF.4}
+ \end{split}
+\]
+Here \(m\) in the exponent is any fixed positive integer. The boost bound is uniform over all directions and origins with \(|u_0|+|z_0|\le C/v\) for a fixed \(C\). For the lower bounds the multiplier has modulus bounded below on \(v/2\le E\le v\) by the support of the probability test. This retains a fixed fraction of \(V(v)^2\). Spatial rotation symmetry makes the average spatial momentum zero, so \(b\) has expectation \(1/\sqrt2\) times that of \(H\). For the upper bounds differentiate the boost action on the test and its tensor indices. In scaled coordinates the test derivatives and the linear coefficients from the boost stay in a fixed bounded family of compact smooth functions, also for the stated shifted origins. One can replace the tensor throughout by its centered version: the constant one-point terms drop out under the original smearing and its covariant transforms. Sum the rapidly decreasing multipliers of these smears against the stress trace measure using (BF.3) in dyadic energy ranges. Differentiability of the boost orbit follows as well by test continuity. This proves (BF.4).
+
+
+### BF.3. A spacelike three-point measurement • PROVED under the stated identification
+
+Choose \(u_0\in[1/v,2/v]\), \(z_0=-1/v\), and \(c=c_0v\) with a sufficiently small fixed \(c_0>0\). The support of the packet is strictly inside the shifted \(W_c\) in every orientation. Indeed the shifted \(u\) is negative with magnitude at most \(3/v\), the shifted \(z\) is at least \(1/(2v)\), and \(|y|\le 1/(16v)\). Thus \(1+2c(u-u_0)\) stays above \(1/2\) for small \(c_0\), and the parabola lies strictly below the shifted \(z\).
+
+Fix a real radial Schwartz function \(g\) on the transverse plane with \(g(0)=1\) and \(\widehat g\) smooth, nonnegative and supported in \(1<|k|<2\). Normalize the integral of that multiplier to give the stated value at zero. Then \(|g|\le1,\ g(y)\ge1-C|y|^2\) by Taylor's formula. Use \(g_v(y)=g(vy/R)\) with a fixed large \(R\). By (BF.2) and (BF.4),
+\[
+           \langle H_{g_v}(u_0)\rangle_{\psi_v}
+                \ge (c_1-C_D/R^2)\,v V(v)^2 .                   \tag{BF.5}
+\]
+In a mixture one may use the pointwise right side of (BF.2) in each phase before integrating. Its error is bounded in aggregate by Cauchy–Schwarz and (BF.4). The lower bound survives replacing \(\psi_v\) by \(\xi_v=l(H/v)\psi_v\) for a fixed smooth compact energy cutoff \(0\le l\le1\), equal to one on \([0,K_0]\), zero above \(2K_0\). Indeed the error by (BF.1) is bounded by
+\[
+          \|b^{1/2}(\psi_v-\xi_v)\|
+                \left(\|b^{1/2}\psi_v\|+\|b^{1/2}\xi_v\|\right)
+                    \le C_D K_0^{-1} v V(v)^2 ,
+\]
+using \(b\le\sqrt2 H\) and (BF.4). Choose \(R,K_0\) large once to retain at least \(c_1/2\). In particular a modular test alone, without any flux identification, is possible by (BF.5).
+
+Now impose the following additional **identification** on the energy-cutoff packets. For every orientation and in pairings with \(\xi_v\), let \(H_{g_v}(u_0)\), averaged with \(v\omega(vu_0)\,du_0\) for a fixed smooth probability profile \(\omega\) supported inside \((1,2)\), equal the stress integral
+\[
+         \int v\omega(vu)\, g_v(y)\, T_{nn}(u\bar n+z n+y)
+                                           \,du\,dz\,d^2y .       \tag{BF.6}
+\]
+Use weak ray limits as in BD.2, with angular integration permitted. It suffices to have this at fixed \(v\) and in the averaged pairing below. In particular this adds a flux identity, beyond geometric modular inclusion. It is enough that each phase have the identification after angular averaging, since the resulting quantities on the ordinary-field side are measurable by the spectral tests of AS and the graph bounds. One integrates that equality and the phasewise lower estimate with the above error bounds.
+
+Average over \(\mathbf n\) with rotation-invariant probability. In **scaled** momentum coordinates the corresponding multiplier, up to the fixed Fourier normalization, is the smooth tensor on its support given by
+\[
+ \mathcal M^{\mu\nu}(p)=
+        2\pi\int_{S^2}
+         n^\mu n^\nu\,\delta(p\cdot n)\,
+             \widehat\omega(p\cdot\bar n)\,R^2\widehat g(R p_\perp)
+                                                    \,d\mathbf n . \tag{BF.7}
+\]
+The sign on the argument of \(\widehat g\) is immaterial by radiality. The integral is smooth on bounded momentum sets: on the support of the delta one has
+\[
+                             1/R<\sqrt{-p^2}<2/R ,
+\]
+so the circle is nondegenerate. More precisely on any fixed compact set for \(p\), the region of small \(|p\cdot n|\) meeting the transverse support is a positive distance from degeneracy. Use the coordinate and approximate-identity proof of BD.2 there; the rest decays rapidly in the ray length. Multiply (BF.7) by a fixed real even smooth compact cutoff one on the possible transfers of the external band \(E\le2K_0\), in scaled units. This does not change the compressed reading since the cutoff can be applied before the ray limit. Denote the resulting test on \(T'_{\mu\nu}=v^{-4}T_{\mu\nu}(\cdot/v)\) by \(D_v\). By change of coordinates the angular average of (BF.6) is \(v D_v\) in the pairing. The multiplier respects Hermitian reality. In particular the test is at **fixed nonzero scaled spacelike transfers**, and \(D_v\Omega=0\) by the spectrum condition. The same test kills identically any metric or scalar improvement in this slot by its null and transverse contractions.
+
+The following implication therefore holds:
+\[
+ \boxed{\quad
+ \begin{gathered}
+    \text{positive measure of gapless phases}\\
+    \Longrightarrow\
+     \overline{\langle \xi_v,D_v\xi_v\rangle}
+             \ \ge\ (c_1/2)V(v)^2
+       \quad\text{at all sufficiently large regular dyadic indices.}
+ \end{gathered}\quad}                                             \tag{BF.8}
+\]
+The bars here are sole averages of ordinary correlations. The choices of \(D\), then \(R,K_0\), can be fixed in that order, and all estimates are uniform once regularity (BF.3) holds. In particular it is sufficient to have
+\[
+          \overline{\langle \xi_v,D_v\xi_v\rangle}
+                            = o\big(\overline{\|\psi_v\|^2}\big)
+                                                                    \tag{BF.9}
+\]
+along all dyadic indices for every sufficiently large fixed \(R,K_0\), or along a set of positive upper density independent of these parameters, choosing \(D\) so its exceptional fraction is smaller. This suffices even in the large-amplitude branch of BC. In a single gapped phase the numerator eventually vanishes by the cutoff and the vanishing mean. The conclusion for a mixture from this sufficient test is a gap almost surely.
+
+**CHECKED by this author.** One must smear the transverse profile on scale \(R/v\), keep its Fourier support away from zero, use both null directions of a given oriented frame with their distinct roles, and smear the normal coordinate on the translated **positive** interval to put the original packet inside the cut. Testing the zero transverse mode would simply read the total positive energy. This argument does not show that (BF.9) holds in Yang–Mills. The packet and the cut measurement are designed to see a potential failure of decoupling at wavelength \(1/v\), without a simultaneous requirement of small total two-point intensity. The identification (BF.6) is also outstanding for this application.
+
+
+## BG. The full boost flux without dilation symmetry
+
+**ARGUED problem.** In the modular Ward argument of dl/scale/text.txt:1332–1342,1386–1405, a fully cut-off boost applied to the vacuum is weakly null by dilations. Here its norm can grow as fast as the radius of the cutoff. This is precisely where an assumption about the unknown infrared spectrum would be dangerous. I use instead two opposite wedge continuations of the vectors against which the flux is tested. The resulting estimate keeps the possible zero-mass wave, even if the theory has no mass gap.
+
+### BG.1. A two-wedge lemma • PROVED
+
+Use the light-front representation of BE, with \(m\) the nonnegative internal mass-squared operator commuting with \(b,k\), \(a=(m+|k|^2)/(2b)\), and the norm on the nonvacuum part
+\[
+               \int_0^\infty\|\psi(b,\cdot)\|_{L^2_k(\mathcal I)}^2\,db/b .
+\]
+Here \(v\) denotes again a null coordinate, \(z\) a possibly complex **frequency**, and \(H=(a+b)/\sqrt2\). Assume the flat wedge standard real subspaces are the boost ones with reflection given by an internal conjugation and \(k\mapsto-k\), denoted together by \(J_0\) on \(L^2_k(\mathcal I)\), preserving mass. Thus a vector in \(X(W)\) has a continuation in the upper half of the \(z=b\) plane whose boundary on \(z=-s<0\) is \(J_0\psi(s)\), and the opposite real space has the lower-half continuation. The \(L^2(d|z|/|z|)\) norms on the rays are bounded, with strong \(L^2\) limits at both edges. Indeed on putting \(z=\exp(t+i\theta)\) these assertions are Fourier transformation in \(t\) of the domain and fixed-vector conditions for \(J e^{-\pi B}\) and \(J e^{\pi B}\), respectively. The multiplier on the strip is \(e^{-\theta \lambda}\) at boost frequency \(\lambda\), with its norms bounded by the two edge norms. Interior point values are analytic as Hilbert-valued functions by the exponential margins from both edges. The same argument applies after any internal spectral projection. Vacuum components can always be omitted.
+
+Let \(\psi_+,\psi_-\) be vectors satisfying the following conditions.
+
+1. Each is real localized in a **translated** wedge, of type \(W\) and opposite type, respectively. The translations can be taken in the \(u,v\) plane and are fixed. Thus on \(s>0\), multiplication by \(e^{-i(u_\pm a+v_\pm s)}\) gives the corresponding unshifted real wave.
+2. The derivatives \((s\partial_k)^\alpha\psi_\pm\), \(|\alpha|\le2\), are square integrable in the representation. These are derivatives from null rotations.
+3. On \(b>0\), \(\psi_++\psi_-=b Z\) with
+\[
+        \sum_{|\alpha|\le2}\|1_{[t,2t]}(b)(b\partial_k)^\alpha Z\|
+                         \le C t^\delta\quad(0<t\le1)             \tag{BG.1}
+\]
+for some \(\delta>0\). Here assume also local square integrability of the displayed derivatives away from zero, automatic from condition 2.
+
+Then there is a fixed vector \(w\in1_{\{0\}}(m)\mathcal I\) such that
+\[
+ \boxed{\quad
+         \|1_{0<H\le E}\big(\psi_+(b,k)-w\big)\|=o(E)
+                                             \qquad(E\downarrow0).\quad} \tag{BG.2}
+\]
+The constant in \(b,k\) is used only after the indicated projection, which makes it square integrable. The negative vector has the opposite constant. The claim is a norm statement at the vertex, not a choice of a pointwise boundary value of an arbitrary \(L^2\) function.
+
+*Proof, continuation on an annulus.* Write \(\Phi_\pm(z)\) for the analytic unshifted waves on the two half-planes. On any half-annulus \(r<|z|<R\), restrict first to \(|k|\le1,\ m\le1\). There the translated functions
+\[
+         F_\pm(z,k)=
+          \exp\!\left(iu_\pm\frac{m+|k|^2}{2z}+iv_\pm z\right)
+                                         \Phi_\pm(z,k)             \tag{BG.3}
+\]
+are locally analytic Hilbert-space functions, with finite bounds up to the two straight edges in the \(L^2\) trace sense. On the positive real edge they are \(\psi_\pm\), and on the negative edge \(J_0\psi_\pm(|s|)\); conjugation reverses the phases and the transverse inversion preserves \(|k|^2\). Consequently on both edges their **sum**, denoted \(S(s,k)\), is the known small wave \(|s|Z\), with \(J_0\) applied on the negative edge.
+
+We need a fixed outer circle \(1<R<2\) on which the half-circle functions in (BG.3) have integrable transverse \(H^2\) norm near \(k=0\), with \(m\le1\). Here are details ensuring this stronger trace. Multiply \(\Phi_\pm\) by a smooth transverse cutoff equal to one near zero and supported in \(|k|<1\), project to \(m\le1\), and use the analytic scalar multiplier \(z^2/(z\pm i)^4\), with upper sign in the upper half-plane. The two real edges now have \(H^2_k\) bounds in \(L^2(d|s|/|s|)\). This follows by condition 2 and differentiation of the translation phases, where each derivative costs at most a constant times \(1+1/|s|\) on the transverse support. To pass the bounds into the strip, take the Fourier transform in \(k\) and truncate the Sobolev multiplier \(1+|\zeta|^2\) at finite level. These bounded operators preserve the analytic strip, and the ray \(L^2\) bounds follow from the edge bounds by the strip Fourier formula or three lines for translates in \(\log |z|\). More explicitly the scalar multiplier is bounded on the closed strip, so the resulting analytic function is bounded in the \(L^2\) norms on horizontal lines and has the stated two edge limits. In distributions the Cauchy–Riemann equation after Fourier transformation in \(\log |z|\) gives the exponential multiplier on compact frequencies. The two edges then bound the intermediate \(L^2\) norms by integration. Increase the Sobolev truncation by monotone convergence. On the annulus \(1<|z|<2\) the scalar multiplier can be divided out and (BG.3) applied with bounded transverse derivatives. Fubini gives the claimed circle for both signs.
+
+With that \(R\), apply the Cauchy formula to the two half-annuli, with a minus sign on the lower function so the straight edges contribute their sum. For \(0<r<b<R\) on the positive edge one obtains
+\[
+ \psi_+(b,k)=A(b,k)+
+            \frac{1}{2\pi i}\int_{r<|s|<R}
+                    \frac{S(s,k)}{s-b-i0}\,ds
+                             +I_r(b,k).                          \tag{BG.4}
+\]
+Here \(A\) is the signed sum of outer arc integrals and \(I_r\) the signed sum of inner arc integrals with the same Cauchy kernels. This formula holds for almost every inner radius in any fixed annulus. To verify the trace version, first use contours with arguments separated from the straight edges and evaluate at interior upper points. The lower contour has zero Cauchy value there. Take the angle margins to zero. Straight-edge convergence is in \(L^2\) on the compact radial intervals, arc convergence follows by integrability for almost every radius, and the boundary value in (BG.4) follows by the \(L^2\) Cauchy projection. That projection is bounded also for Hilbert-valued functions by Fourier transformation on the line: the kernels with distance \(\eta>0\) from the edge have one-sided exponential multipliers of modulus bounded by one after normalization. Thus the stated limit is strong \(L^2\) on compact portions of the open interval. One can take radial endpoints from full-measure sets simultaneously for a countable family of the needed projections. The inner-arc estimates below are obtained before restricting the output momentum further.
+
+*Outer and straight contributions.* By the outer-circle bound, \(A(b,k)\) tends uniformly near \(k=0\) to a continuous \(A(0,k)\) as \(b\to0\), in the internal Hilbert norm and on \(m\le1\). This uses \(H^2(\mathbb R^2)\) embedding into continuous bounded functions, by Fourier inversion and Cauchy–Schwarz as in (BA.4). At the straight edges the same inequality at scale \(|s|\) gives
+\[
+   \left(\int_{t\le|s|\le2t}\sup_k\|S(s,k)\|_{\mathcal I}^2
+                                                  \frac{ds}{|s|}\right)^{1/2}
+                         \le C' t^\delta .                       \tag{BG.5}
+\]
+In fact the factor \(|s|^{-1}\) in two transverse dimensions cancels the factor \(|s|\) multiplying \(Z\). Take \(0<\delta<1\) by decreasing it as necessary. Consequently the integral
+\[
+              D(k)=\frac1{2\pi i}\int_{0<|s|<R} S(s,k)\,\frac{ds}{s}
+\]
+converges absolutely in the uniform norm and is continuous in \(k\), using the almost-everywhere continuous representatives. In all these formulas \(m\le1\) may be imposed.
+
+For \(b\in[\lambda,2\lambda]\), \(r<\lambda/4\), \(|k|\le l\le1/2\), the difference between the straight term in (BG.4) and \(D(k)\) has \(L^2(db/b\,d^2 k;\mathcal I)\) norm at most \(C l\lambda^\delta\) for small \(\lambda\). Indeed the part \(\lambda/2\le |s|\le4\lambda\) uses the \(L^2(ds)\) Cauchy projection and (BG.5), with a factor \(l\) from the transverse area after taking a square root, and the constant integral on this part has the same bound. On the smaller \(|s|\) use \(|s-b|^{-1}\le 2/\lambda\) where present and sum the bounds for the constant integral all the way to zero. On the larger dyads of size \(t\) the kernel difference costs \(C\lambda/t^2\). Sum \(C\lambda t^{\delta-1}\) over these dyads and use the fixed bounds away from zero. This proves the estimate, uniformly in the inner cutoff.
+
+*The inner circles and the low-energy cone.* If \(H\le E\), then \(b\le\sqrt2 E\) and \(m+|k|^2\le 2\sqrt2 E b\). Cover \(0<b\le2E\) by disjoint dyadic pieces \([\lambda,2\lambda]\), \(\lambda=E2^{-j},\ j=0,1,\ldots\), ignoring endpoints. On each piece put \(l^2=8 E\lambda\). Retain only \(|k|\le l,\ m\le l^2\). Choose an inner circle
+\[
+                 l^2<r<2l^2 .
+\]
+For small \(E\) this is below \(\lambda/4\). On this circle the phase multipliers in (BG.3) are bounded **by a constant** on the retained space, since \((m+|k|^2)/r\le2\). Put
+\[
+          d(r)^2=\int_{\text{two semicircles}}
+              \|\Phi_\pm(re^{i\theta})\|_{L^2_k(\mathcal I)}^2 d\theta .
+\]
+The ray estimates give \(\int_0^\infty d(r)^2 dr/r<\infty\). Choose each \(r_j\) in the indicated interval with \(d(r_j)^2\) at most twice its logarithmic average and with the trace formula valid. The intervals are disjoint except for endpoints. The inner arc in (BG.4) has norm on its piece at most
+\[
+                    C(r_j/\lambda)d(r_j)\le C' E d(r_j),
+\]
+by Cauchy–Schwarz on the arc and the denominator bound. Therefore its total squared cost is \(o(E^2)\) since \(\sum_j d(r_j)^2\to0\).
+
+Finally \(\sum_j l_j^2=O(E^2)\). This and the preceding straight and outer estimates allow us to replace their sum by the constant \(A(0,0)+D(0)\) at cost \(o(E)\) in the low-energy norm. On \(m\le l^2\) the strictly positive mass part of this fixed internal vector has norm tending uniformly to zero. Keep just its projection \(w\) to the kernel of \(m\). This proves (BG.2). For \(\psi_-\) the sum has norm \(o(E)\) on the same low-energy region by (BG.1). \(\square\)
+
+**CHECKED by this author.** The two independent estimates at small \(b\) are crucial. Condition 3 controls the jump across the two real axes with a summable transverse supremum. The separate wedge estimates only control the small inner arcs in square mean. Removing the translation factors by complex continuation down to \(z=0\) on a fixed transverse ball would in general produce exponential growth. The inner radius must shrink with the product \(E\lambda\), after the projection in \(m,k\).
+
+
+### BG.2. Application to null-cut variations • PROVED under the geometric modular inputs
+
+Use the bosonic version of the separated bounded tests of dl/scale/text.txt:1244–1298. Here are the needed hypotheses explicitly. Take a local Poincaré-covariant net with the physical wedge real spaces, geometric boost and reflection as in BG.1, and the bounded-profile generators of BF.1. The generators \(H_g=b h_g\) have \(h_g\) bounded and commuting with \(b\) and the null rotations (generated by \(bY\)); they kill the vacuum. Take compactly localized bounded Hermitian \(A,C\) smooth under the Poincaré action, inside the two opposite wedges, respectively, with strict margins. Assume the geometric inclusion of the cited argument: \(A_s=e^{isH_g}A e^{-isH_g}\) and \(C_s\) analogously remain in fixed opposite **truncated** wedges for small \(|s|\), commute with each other for independently small parameters, and these algebras sit inside the corresponding flat wedge algebras. In particular a fixed translated flat wedge contains \(A_s\) and the compact \(C\); choose \(u_+\) greater and \(v_+\) smaller than their corresponding support bounds. Likewise a fixed translated opposite wedge contains \(C_s\) and \(A\). Enlarging only the flat wedges in this last observation does not weaken the original commutation assumption.
+
+Put
+\[
+          Z_0=CA\Omega,\qquad
+          \psi_+=C\,iH_g A\Omega,\qquad
+          \psi_-=A\,iH_g C\Omega .
+\]
+These satisfy BG.1. In fact the last two vectors are the norm derivatives of \(C A_s\Omega\) and \(A C_s\Omega\). The products are Hermitian in the indicated enlarged wedge algebras, so the derivatives are in their **closed real** spaces. The sum is \(iH_g Z_0\) by differentiating \(C_s A_s\Omega\), using the small-parameter commutations and strong continuity on the derivative vectors. Thus \(Z=i h_g Z_0\) in (BG.1). The null-rotation derivatives in condition 2 exist, since \(b\) and \(h_g\) commute with these rotations and all derivatives on the original local tests are bounded localized operators with smooth vacuum vectors. Products with \(C\) or \(A\) use the ordinary derivative rule on the vectors.
+
+For (BG.1) each derivative of \(Z_0\) through order two under these rotations is a bounded smooth local operation on the vacuum, in a fixed diamond, as are its further spatial rotation derivatives through order two. For any such vacuum vector \(\xi\), omitting the invariant component, \(\|P_e\xi\|\le C e\) at \(e<1\) by the bounded version of AZ.1. The clustering assumption follows for the local net from locality, compact word or bounded local cyclic density and the same spatial absolutely continuous spectrum as in AO.2. For operations that are not Hermitian use the Hermitian and skew parts. On an energy shell \(\lambda/2<H\le\lambda\), \(b\le2t\) requires an angular cap of relative area at most \(C t/\lambda\) when \(\lambda>C't\); this follows as in BA.1 from the cone. Apply (BA.4) to \(\xi\) on each shell. The sum of the squared norms is bounded by
+\[
+     C\left(t^2+\sum_{C't<\lambda\le1}\frac{t}{\lambda}\lambda^2+
+                     \sum_{\lambda>1}\frac{t}{\lambda}\right)
+            \le C' t
+\]
+with dyadic shells. Commutation with \(h_g\) proves (BG.1) with \(\delta=1/2\). This proves (BG.2) for the two variation vectors.
+
+### BG.3. Pairing the full flux • PROVED
+
+Use the conserved boost current \(j_\alpha=z T_{\alpha v}-u T_{\alpha u}\) in the null coordinates of BG, where \(z\) here denotes the coordinate along \(n\) and \(v\) as an index denotes \(n\). Use the conventional overall sign of the current appropriate for the boost. Center the stress; the constant subtraction has no effect on commutators. Take the cut-off flux vector
+\[
+          \eta_R=\int \chi_R\,d\rho\cdot j(x)\Omega\,d^4x
+\]
+with the spacelike transition and compact cutoff of dl/scale/text.txt:1300–1338. In detail the cutoff \(\chi_R(u,y)=\chi(u/R,y/R)\) is smooth and one near zero; the step in \(z\) is zero then one, transitions near \(z=-u\), has smooth positive width of order \(1+|u|+|y|\), homogeneous outside a fixed ball, and may be chosen with small relative width. The derivative \(d\rho\) is a covector paired using the Lorentz metric. Conservation permits replacing the step by a fully scaled one agreeing on \({\rm supp}\,d\chi_R\), since their difference is compact on the relevant support and the integrated difference is then zero. Hence the coefficient test on \(T\) has amplitude of order one at scale \(R\), with a fixed compact smooth shape. Under AU the weighted norm estimate
+\[
+        \|1_{e/2<H\le e}\eta_R\|
+          \ \le\ C_N R^4 (1+Re)^{-N} e^3 (1+e)^a                 \tag{BG.6}
+\]
+holds for a fixed \(a\). Indeed each spectral density is bounded by \(C E^4\) times shell volume and the sum of the two mass measures including the null coefficient. Their mass through \(e^2\) is at most polynomial in \(1+e\), and the shell volume through energy \(e\) is \(O(e^2)\). The Fourier transform of the test supplies the remaining factor. This allows norm growth of order \(R\).
+
+For either variation vector from BG.2,
+\[
+                {\rm Im}\,\langle\eta_R,\psi_\pm\rangle\to0 .     \tag{BG.7}
+\]
+The whole pairing tends to zero with an inversion-symmetric choice as specified below.
+First subtract the constant of (BG.2) on the nonvacuum representation. Its norm on \(0<H\le e\) is \(O(e)\) by the null shell measure, so this subtraction is legitimate on every compact energy band. Summing (BG.6) against the \(o(e)\) remainder at small \(e\) proves convergence to zero: the dyadic weights are bounded by a constant times \((Re)^4(1+Re)^{-N}\) there, with arbitrarily small coefficient below a fixed small energy. Above that energy the polynomial growth is harmless for large \(N\).
+
+It remains to pair the flux with a constant internal massless vector. Its contraction with the stress wave is a fixed multiple of the pairing with \(p_\alpha p_\beta\) against \(d^3\mathbf p/(2|\mathbf p|)\). Indeed the null channel in AU.1 has this tensor form, and its scalar label is constant in the light-front frame: the coefficient after dividing by \(p_v^2=b^2\) is invariant under null rotations and boosts of the chosen axis, which act transitively on \(b>0,k\). Equivalently it is the scalar massless realization of this one-field channel, transported by those transformations. Orthogonal internal labels make no contribution. For this scalar distribution the resulting boost-current vacuum matrix element is conserved since \(p^2=0\) and the tensor is symmetric. It is smooth on the spacelike region away from the vertex. To see the latter, insert \(e^{-\epsilon|\mathbf p|}\) and integrate angles to get, up to a fixed constant, the second derivatives of
+\((|\mathbf x|^2+(\epsilon-it)^2)^{-1}\);
+this follows by integrating \(\sin(|\mathbf p||\mathbf x|)\) against the decaying exponential. On the region of the limiting charge surface away from the origin the distribution and its derivatives therefore converge smoothly. Changing a fully scaled step to a time step of fixed small width by conservation costs the integral of the current times \(d\chi_R\) over a spacelike region at distance comparable to \(R\). For a constant massless vector the limiting distribution there is real up to its fixed coefficient. For comparison first use a symmetric shape.
+
+Use a time-zero spatial cutoff smooth and radial in the three **ordinary spatial** coordinates, and a step depending on time with width a small constant times a smooth radial function equal to the radius at large distance. With this choice the pairing vanishes by parity: on the time derivative of the step the integrand is odd under reflection in the boost direction; on the spatial derivatives the contraction with the radial spatial covector is odd as well. Parity holds distributionally by the same shell integral. One may use this cutoff directly, or observe that for the *commutator pairing* the difference between cutoffs away from the origin vanishes for a real constant label. The following refinement is needed if one uses the original light-front cutoff: the constant in (BG.2) for a real wedge vector is fixed by \(J_0\), as follows also directly from the proof. The negative-edge version of (BG.4) has the same constant by the same estimates with \(b<0\); its boundary equals \(J_0\psi_+(|b|)\). The norm of a constant massless vector on the band \(0<H\le E\) is a fixed positive multiple of \(E\) times its internal norm, so the two constants coincide. With the real stress convention the scalar coefficient is consequently real. The pairing of this vector with a real stress test supported entirely at spacelike positions is real. For two choices of cutoff and transition the difference of the pairings is real, by conservation using compact step changes near the origin and the spacelike support elsewhere. This proves (BG.7), exactly what is used in (3.8) of the cited paper. For the light-front cutoff one can also choose \(\chi\) even and \(\rho(-x)=1-\rho(x)\). The remaining real part of the constant-vector pairing vanishes since the tensor test for a boost is then odd under full inversion and the real part of the scalar wave with two derivatives is even. \(\square\)
+

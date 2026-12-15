@@ -1,0 +1,12 @@
+Free 80%; load 1.84 1.80 1.78
+19b6e0dacb00369d4ef96a8f3362fc7ea2d1c96fb003217aecc272a4eb63bca5  LogFlux.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.LogFlux.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.endpoint' does not depend on any axioms
+'R2456.LogFlux.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.hankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.sign' does not depend on any axioms
+'R2456.LogFlux.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LogFlux.strict' does not depend on any axioms

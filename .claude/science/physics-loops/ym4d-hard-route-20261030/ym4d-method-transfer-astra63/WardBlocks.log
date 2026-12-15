@@ -1,0 +1,82 @@
+basis 1 EAA 0
+basis 1 EAB 1
+basis 1 EBB 0
+basis 1 ELL 2
+basis 1 JUL 3
+basis 1 JVL 4
+pick 1 0 10 10 {'tv': 2, 'zv': 5, 'jv': 1, 'q0': 1, 'q3': 1}
+bounds 24 720 483
+basis 1 EAL 3
+basis 1 JUA 1
+basis 1 JVA 3
+basis 1 EBL 3
+basis 1 JUB 1
+basis 1 JVB 3
+pick 1 3 14 14 {'tv': 4, 'zv': 6, 'jv': 0, 'q0': 2, 'q3': 2}
+bounds 56 360 84
+basis 3 EAA 0
+basis 3 EAB 1
+basis 3 EBB 0
+basis 3 ELL 1
+basis 3 JUL 2
+basis 3 JVL 4
+pick 3 0 8 8 {'tv': 1, 'zv': 3, 'jv': 2, 'q0': 1, 'q3': 1}
+bounds 60 3024 222
+basis 3 EAL 2
+basis 3 JUA 1
+basis 3 JVA 3
+basis 3 EBL 2
+basis 3 JUB 1
+basis 3 JVB 3
+pick 3 3 12 12 {'tv': 2, 'zv': 4, 'jv': 0, 'q0': 3, 'q3': 3}
+bounds 112 1080 84
+basis 22 EAA 4
+basis 22 EAB 6
+basis 22 EBB 4
+basis 22 ELL 9
+basis 22 JUL 9
+basis 22 JVL 9
+pick 22 0 41 41 {'tv': 7, 'zv': 14, 'jv': 2, 'q0': 8, 'q3': 10}
+bounds 144 207360 112416
+basis 22 EAL 9
+basis 22 JUA 6
+basis 22 JVA 5
+basis 22 EBL 9
+basis 22 JUB 6
+basis 22 JVB 5
+pick 22 3 40 40 {'tv': 10, 'zv': 14, 'jv': 0, 'q0': 6, 'q3': 10}
+bounds 96 720 360
+basis 42 EAA 2
+basis 42 EAB 5
+basis 42 EBB 2
+basis 42 ELL 7
+basis 42 JUL 9
+basis 42 JVL 12
+pick 42 0 37 37 {'tv': 6, 'zv': 13, 'jv': 5, 'q0': 11, 'q3': 2}
+bounds 96 393984 428688
+basis 42 EAL 9
+basis 42 JUA 5
+basis 42 JVA 8
+basis 42 EBL 9
+basis 42 JUB 5
+basis 42 JVB 8
+pick 42 3 44 44 {'tv': 10, 'zv': 17, 'jv': 0, 'q0': 8, 'q3': 9}
+bounds 72 7488 37296
+basis 51 EAA 2
+basis 51 EAB 4
+basis 51 EBB 2
+basis 51 ELL 4
+basis 51 JUL 6
+basis 51 JVL 8
+pick 51 0 26 26 {'tv': 3, 'zv': 9, 'jv': 3, 'q0': 7, 'q3': 4}
+bounds 864 52907904 922656
+basis 51 EAL 6
+basis 51 JUA 4
+basis 51 JVA 5
+pick 51 1 15 15 {'tv': 3, 'zv': 6, 'jv': 0, 'q0': 3, 'q3': 3}
+bounds 540 23328 1956
+basis 51 EBL 6
+basis 51 JUB 4
+basis 51 JVB 5
+pick 51 2 15 15 {'tv': 3, 'zv': 6, 'jv': 0, 'q0': 5, 'q3': 1}
+bounds 588 1049760 18890

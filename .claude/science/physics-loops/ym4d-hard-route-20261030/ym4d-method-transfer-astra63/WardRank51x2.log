@@ -1,0 +1,33 @@
+Free 80%; load 1.71 1.68 1.68
+c4a018da2b1a7f5dc582292d2cac9362de2ff897692611aa3410e52c81dee283  WardRank51x2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.WardRank51x2.component0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component1' does not depend on any axioms
+'R2456.WardRank51x2.component2' does not depend on any axioms
+'R2456.WardRank51x2.component3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component4' does not depend on any axioms
+'R2456.WardRank51x2.component5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component7' does not depend on any axioms
+'R2456.WardRank51x2.component8' does not depend on any axioms
+'R2456.WardRank51x2.component9' does not depend on any axioms
+'R2456.WardRank51x2.component10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.component14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardRank51x2.inverse0' does not depend on any axioms
+'R2456.WardRank51x2.inverse1' does not depend on any axioms
+'R2456.WardRank51x2.inverse2' does not depend on any axioms
+'R2456.WardRank51x2.inverse3' does not depend on any axioms
+'R2456.WardRank51x2.inverse4' does not depend on any axioms
+'R2456.WardRank51x2.inverse5' does not depend on any axioms
+'R2456.WardRank51x2.inverse6' does not depend on any axioms
+'R2456.WardRank51x2.inverse7' does not depend on any axioms
+'R2456.WardRank51x2.inverse8' does not depend on any axioms
+'R2456.WardRank51x2.inverse9' does not depend on any axioms
+'R2456.WardRank51x2.inverse10' does not depend on any axioms
+'R2456.WardRank51x2.inverse11' does not depend on any axioms
+'R2456.WardRank51x2.inverse12' does not depend on any axioms
+'R2456.WardRank51x2.inverse13' does not depend on any axioms
+'R2456.WardRank51x2.inverse14' does not depend on any axioms

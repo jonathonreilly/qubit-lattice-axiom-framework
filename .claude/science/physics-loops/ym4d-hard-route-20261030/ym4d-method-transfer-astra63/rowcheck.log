@@ -2,13 +2,13 @@ reading words 24363 bytes 171677 sha256 a6370d269f3477bf1f7478fd1f2c4b55e73fb094
 delims \( 511 \) 511
 delims \[ 8 \] 8
 fences 0
-transfer words 769370 bytes 5347117 sha256 398c4ba36c2795cdae910e05976e057674431e48267048e08951efe544a1647c
-delims \( 45235 \) 45235
-delims \[ 3959 \] 3959
-fences 488
-CHECKPOINT words 275 bytes 2133 sha256 9ea737fcca06dc6483c0e103c560e66ff896c63047902b5a3a0b99e86951c897
-tags 2293 2292 missing [] dupe [781]
-experiments 338 CCCXXXVIII
+transfer words 790599 bytes 5509911 sha256 4acddbdd18a3bf4315aa47bf258516c039d6f86e08adadfa9fb8246b739b74a6
+delims \( 46185 \) 46185
+delims \[ 4041 \] 4041
+fences 532
+CHECKPOINT words 295 bytes 2274 sha256 659b2b067c4eb22e620be3faeadf0bfd39032b17c146df617fca98238006e91c
+tags 2350 2349 missing [] dupe [781]
+experiments 342 CCCXLII
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -30,6 +30,8 @@ failed replay draft CurlStressArithmetic
 failed replay draft CurrentRows
 failed replay draft CurrentSource
 failed replay draft DualWeight
+failed replay draft FlipAxisCheck
+failed replay draft FlipWeight
 failed replay draft HankelPrice
 failed replay draft HarmonicSweep
 failed replay draft HarmonicSweepB
@@ -51,5 +53,5 @@ failed replay draft UniformBand
 failed replay draft UniformBandB
 failed replay draft VacuumBand
 failed replay draft WaveArithmetic
-good arithmetic logs, declarations, failed drafts 241 1362 26
+good arithmetic logs, declarations, failed drafts 261 2004 28
 discontinued jobs 1

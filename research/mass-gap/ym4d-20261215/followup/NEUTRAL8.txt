@@ -1,0 +1,5 @@
+Two-axis signed trace controls passed on 625 arrays
+Four-image collision counts passed
+physical gap 0.25, spin correlation 0.77880084
+physical gap 0.0625, spin correlation 0.93941306
+physical gap 0.015625, spin correlation 0.98449644

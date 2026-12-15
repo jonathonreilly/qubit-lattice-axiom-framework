@@ -3,6 +3,8 @@ lease_until: 2026-12-15T18:25:00Z
 
 ## State of attack
 
+**Four reflections and the neutral thermal trace.** [Four spatial images](../../../../../research/mass-gap/ym4d-20261215/followup/neutral8.md) transfer a neutral gap estimate to ordinary periodic readings with no charged spectral tail hypothesis. The [dyadic argument](../../../../../research/mass-gap/ym4d-20261215/followup/dyadic8.md) needs only neutral thermal suppression for equality of fixed periodic and Perron readings, given the local reflected returns. Macroscopic clustering alone does not imply one phase. Test whether the second neutral energy or buffered near-zero weights can be controlled from a neutral trace comparison on shorter boxes. Distinguish the fixed physical gap and the disappearing neutral thermal contribution. A positive fixed spectral interval for the identifying detector and the physical construction remain open.
+
 **Exact observations and weak signals.** The [Poisson counts](../../../../../research/mass-gap/ym4d-20261215/followup/crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](../../../../../research/mass-gap/ym4d-20261215/followup/noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling. Estimate the intermediate and high strengths of (N8.1) after cancellation between translates. The comparison to a flat field cannot supply that bound on its own. The source rereading record is in noise8.md. Searches included the pinned notebook §§51, 253–257, open repo PRs on shifted Wilson momentum and erasure comparisons, the Giusti–Meyer thermal momentum literature and Polyanskiy–Wu §6 on erasures.
 
 **Neutral levels and phase multiplicity.** Under the full thermal tail and word matching assumptions, [two transfer directions](../../../../../research/mass-gap/ym4d-20261215/followup/alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](../../../../../research/mass-gap/ym4d-20261215/followup/twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established. Attack second neutral thermal weight or equality of the signatures on all surviving neutral levels. The earlier stress detector alone does not give the required train data. Pinned readings include (107), (431)–(433), (465)–(466), Lemma 256 and YangMills/Phases.lean lines 10–48.
@@ -60,6 +62,9 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: FourImageTransfer and DyadicCompression given fixed reflected returns and neutral thermal suppression -> periodic and Perron readings agree
+- open: NeutralThermalSuppression + visible neutral low-energy bounds -> uniqueness of the phase and positive detector edge under identification hypotheses
 
 - argued: PoissonCrossing and GaussianSignalLoss at weak strength -> WilsonShiftedAffinity at partial resolution
 - open: TranslatedPosteriorCost over remaining strengths -> WilsonShiftedAffinity

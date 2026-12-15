@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Four reflections and the neutral thermal trace
+
+[Four spatial images](neutral8.md) transfer a neutral gap estimate to ordinary periodic readings with no charged spectral tail hypothesis. The [dyadic argument](dyadic8.md) needs only neutral thermal suppression for equality of fixed periodic and Perron readings, given the local reflected returns. Macroscopic clustering alone does not imply one phase. [Check](neutral8.py) and [output](NEUTRAL8.txt). [Check](dyadic8.py) and [output](DYADIC8.txt).
+
 ## Exact observations and weak signals
 
 The [Poisson counts](crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling. [Check](crossing8.py) and [output](CROSSING8.txt). [Check](noise8.py) and [output](NOISE8.txt).

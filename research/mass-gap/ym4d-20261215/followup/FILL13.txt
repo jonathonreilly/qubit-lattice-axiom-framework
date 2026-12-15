@@ -1,0 +1,1 @@
+powers, two failed bounds, 1296 rectangles and descendant sums passed

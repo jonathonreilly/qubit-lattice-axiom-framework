@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [shared sign projection](followup/sign13.md) gives a conditional local time gap even at a shorter bounded whole-slice crossing on divergent seeded sequences. A non-Wilson control passes both crossings while losing every bounded local signal. Separately, [a second field test](followup/fill13.md) reduces the needed potential radius to $m^{5/4}$ for $\lambda\ge m^{3/2+e}$ under the rectangle premise supplied by mart13 on sufficiently large cubes.
+
 Two [Perron comparisons](followup/mart13.md) on the same isotropic torus give square-root area moments at arbitrary fixed order for sufficiently large periods under (J9.1). The signed Ward expansion then forces $\beta\le C n^3(\log n)^{11/2}$ for every large passing seed. The comparison needs the seed and a volume chosen after the moment order.
 
 Keeping the adjacent squared-chord product in the [two-cut recurrence](followup/mixed12.md) gives $\|1-W(u,v)\|_4\le C(uv)^{5/8}/\sqrt\beta$. With the sharper path derivative estimates every passing seed must satisfy $\beta\le C_\epsilon n^{36/11+\epsilon}$ for every fixed $\epsilon>0$. This still permits loss of the bounded packet at physical separation.

@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [smooth residual](followup/smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](followup/der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons.
+
 The [combined estimate](followup/double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit.
 
 The [plane fourth moment](followup/perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate.

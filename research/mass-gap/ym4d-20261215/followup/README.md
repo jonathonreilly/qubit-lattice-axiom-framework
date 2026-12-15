@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Cancellation in individual square merges and signed derivatives
+
+The [smooth residual](smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons. [Check](smooth14.py) and [output](SMOOTH14.txt). [Check](der14.py) and [output](DER14.txt).
+
 ## A second residual test with iterated local moments
 
 The [combined estimate](double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit. [Check](double13.py) and [output](DOUBLE13.txt).

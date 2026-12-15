@@ -1,0 +1,1 @@
+341 partial rectangles, color control and scale powers passed

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Existence of a threshold tuning
+
+A [flat holonomy integral](tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation. [Check](tube10.py) and [output](TUBE10.txt).
+
 ## Local total variation and time reconstruction
 
 Given the short seed (J9.1), [local total variation](local9.md) is bounded by $C\sqrt{(w+n)/L}$ between periodic and Perron laws on eligible regions of width $w$. For bounded local words this yields a subsequential time reconstruction with a unique vacuum and a uniform spectral lower bound on its complement when $an$ stays bounded. That complement could be empty. This does not identify the physical theory. [Check](local9.py) and [output](LOCAL9.txt).

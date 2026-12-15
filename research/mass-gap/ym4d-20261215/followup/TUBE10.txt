@@ -1,0 +1,3 @@
+Three periodic seam configurations and normalization power passed
+Tube and exact Haar ball formulas passed
+Positive stochastic transfers with growing multiplicity passed

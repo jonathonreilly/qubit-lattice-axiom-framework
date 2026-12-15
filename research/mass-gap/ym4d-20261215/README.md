@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [flat holonomy integral](followup/tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation.
+
 Given the short seed (J9.1), [local total variation](followup/local9.md) is bounded by $C\sqrt{(w+n)/L}$ between periodic and Perron laws on eligible regions of width $w$. For bounded local words this yields a subsequential time reconstruction with a unique vacuum and a uniform spectral lower bound on its complement when $an$ stays bounded. That complement could be empty. This does not identify the physical theory.
 
 The [crossed second differences](followup/plateau9.md) extend a short neutral trace bound to a band of rectangles. The [four orientations](followup/joint9.md) propagate a rank-one neutral defect alongside a finite auxiliary rank. If $\theta(u;n^3)\le1/4$ at sufficiently small $u/n$, every cube $L\ge n$ at that coupling has neutral gap at least $1/n$ in lattice units and neutral thermal excess at most $e^{-L/n}$. This is conditional. No such physical seed or matched construction has been obtained.

@@ -1,0 +1,26 @@
+Prove or refute the cube test (2567), and first check that it would close the Yang-Mills mass gap (FINISH row 2466).
+
+THE PROBLEM. Yang-Mills existence and mass gap, as stated by Jaffe and Witten for the Clay Mathematics Institute: the full solution, not a partial result.
+
+DECISIVE OUTCOME. One of: (a) a complete proof of the mass gap through (2567); (b) a proof that (2567) fails for SU(2) Yang-Mills, or that Theorem 1204 or 1207 is false, with the failing step; (c) if neither is reached, the strongest established partial result and the first step you could not prove, stated exactly.
+
+THE SOURCE. src/build.md (frozen snapshot, SHA-256 in src/SHA256SUMS, about 45,000 lines) is a working draft by another run (OpenAI gpt-6.3-astra, persistent mode, FINISH row 2453; its brief is src/BRIEF.txt, its plan src/plan.md, its summary src/CHECKPOINT.md). Its results are labelled by the author; nobody else has checked them. Near line 39800 it states:
+- Theorem 1204 (ordinary four-dimensional criterion): under the matched construction hypotheses of Theorem 1153 there are absolute C_4 >= 1, eps_* > 0 such that (2567) with 0 < eps <= eps_* gives a theory with the conclusions of Theorem 1153 and the mass bound (2566), where (2567) is
+      Z(s/8; s^3)^2 / Z(s/4; s^3) - Z(s/8; s^3) Z(s/4; s^3) / Z(3s/8; s^3) <= eps    for all s >= s_0,
+  with Z(t; L^3) the limiting partition sums on the torus of time length t and spatial cube L^3 (see sections 225-226, 672 and the definitions near line 7024 and 7269 of build.md).
+- Theorem 1207 (section 712): it suffices to have (2567) at the samples s = s_0 2^{j/N}, j = 0, 1, ...
+
+YOUR TASK.
+1. Check the reduction. Read Theorems 1204 and 1207 and everything they use (Theorem 1153 and its hypotheses, Theorem 1147, Corollary 1199, Lemmas 1201 and 1206, the limits of section 672, the definitions of Z). For each, give a verdict: HOLDS, HOLDS AFTER CORRECTION (give it), GAP (the exact unproved step) or FALSE (the failing step). Say exactly what the "matched construction hypotheses" are and whether they are proved, cited or assumed. Say whether (2567), if true, would give the Jaffe-Witten statement or something weaker, and what is missing between them.
+2. Attack (2567) itself for four-dimensional SU(2) Yang-Mills: prove it, refute it, or show precisely what it is equivalent to. Push as far as you can.
+3. If the reduction fails, say whether a repair is in sight, and if so, make it.
+Try to break the reduction before you build on it. A clear negative is as useful as a confirmation. Do not reward length.
+
+Process appendix (fixed text added by the team lead to every lane brief; it does not change the task above).
+1. Honesty. Label every claim PROVED (complete written proof), CHECKED (by whom), ARGUED, GUESSED or CITED (with file and line). Report failures, gaps and negative results as plainly as successes. A finite example or a floating-point computation is a guide, never a proof step. The source draft is unrefereed and unchecked; say so when you rely on it.
+2. Lean. Exact finite computations that a proof uses go to the Lean 4.36.0 kernel on this machine (the Mac mini): call ~/.elan/bin/lean -j1 -M 4000 <file>; work in your Lean folder named in the footer. Use plain decide or a proof term; no native_decide, no sorry; run #print axioms after every theorem and report the output verbatim. Start a Lean job only when memory_pressure shows at least 40 percent free memory and the load average is under 20. Do not build any cited Lean project.
+3. Machines. Python or other numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory, in your own scratch folder. Other runs share this machine: one numeric job at a time. Never print host names.
+4. Sources. Use src/ and public sources (the November construction the draft cites, https://github.com/yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317, may be read on the web or cloned under _out/dl/; do not build it). Do not read other folders under ~/ym4d-runs.
+5. Output. Create your output file with your first write and add to it as you go. End with a line beginning "RESULT:" that states what was proved, what failed, and the first unproved step. Do not edit any repository, and do not commit, push or post anything; the lead copies your files into the record.
+
+Logistics from the team lead (not part of the task): FINISH row 2466. OpenAI gpt-6.3-astra, reasoning effort persistent (Codex persistent mode), on the Mac mini. Your working folder is ~/ym4d-runs/cube-test-2466. Write your work in ~/ym4d-runs/cube-test-2466/_out/solution.md; it opens with one provenance line (model, effort as launched, "not an audit"). Keep _out/CHECKPOINT.md current: where you are, what is established, what failed, the next step. Scripts and notes go in _out/scratch/; downloads and clones go in _out/dl/, each item in its own new empty folder, read as data only. Lean folder: "/Volumes/SANDISK SSD/lean-replay/r2466".

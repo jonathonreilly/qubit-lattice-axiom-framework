@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [coupling bound](followup/transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors.
+
 [Four spatial images](followup/neutral8.md) transfer a neutral gap estimate to ordinary periodic readings with no charged spectral tail hypothesis. The [dyadic argument](followup/dyadic8.md) needs only neutral thermal suppression for equality of fixed periodic and Perron readings, given the local reflected returns. Macroscopic clustering alone does not imply one phase.
 
 The [Poisson counts](followup/crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](followup/noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling.

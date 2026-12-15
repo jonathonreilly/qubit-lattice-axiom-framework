@@ -2,7 +2,11 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
-## Four reflections and the neutral thermal trace
+## Transport and gauge-randomized controls
+
+A [coupling bound](transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors. [Check](transport8.py) and [output](TRANSPORT8.txt).
+
+## Four spatial images and the neutral thermal trace
 
 [Four spatial images](neutral8.md) transfer a neutral gap estimate to ordinary periodic readings with no charged spectral tail hypothesis. The [dyadic argument](dyadic8.md) needs only neutral thermal suppression for equality of fixed periodic and Perron readings, given the local reflected returns. Macroscopic clustering alone does not imply one phase. [Check](neutral8.py) and [output](NEUTRAL8.txt). [Check](dyadic8.py) and [output](DYADIC8.txt).
 

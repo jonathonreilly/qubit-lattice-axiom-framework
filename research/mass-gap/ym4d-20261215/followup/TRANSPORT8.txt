@@ -1,0 +1,7 @@
+Gauged face mean and parity passed
+Conjugation cancellation and tensor differences passed
+n=8  scaled site difference variance 1.7333429
+n=16  scaled site difference variance 1.3730149
+n=32  scaled site difference variance 1.2562045
+n=64  scaled site difference variance 1.2347795
+Unbounded-strength failure reproduced

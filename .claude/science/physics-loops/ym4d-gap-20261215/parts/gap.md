@@ -3,6 +3,9 @@ lease_until: 2026-12-15T16:45:00Z
 
 ## State of attack
 
+**Third checkpoint.** The [new notes and controls](../../../../../research/mass-gap/ym4d-20261215/followup/README.md) include signed suppression near a weak marked step even for large bulk inverse coupling, and a positive Hellinger description on homogeneous circles. Neither controls the central region. Lead priority is to avoid the spatial volume loss in (S5), or prove a sufficiently sharp upper bound on the sum of local prediction losses. A two-dimensional example blocks dimension-independent sign reasoning. A new parallel approach tests whether arithmetic tensor geometry or tensor scaling gives useful estimates on the physical norms. Any such estimate must preserve the actual spectral weights.
+
+
 **Second checkpoint.** The [inverse polynomial argument](../../../../../research/mass-gap/ym4d-20261215/followup/polynomial.md) uses a short iteration of a narrow leading band before handing off at (1676). The [phase argument](../../../../../research/mass-gap/ym4d-20261215/followup/phase.md) corrects the dependence on (1667). The new sufficient target is $D\le (2H)^{-A}$ for an unevaluated absolute $A$. An unbounded ratio $-\log D/\log(2H)$ also suffices. The proof of this criterion, and the Wilson estimate itself, are distinct obligations. Extrapolation and the change of interval factor require independent review.
 
 

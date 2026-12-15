@@ -1,0 +1,42 @@
+Python 3.12.16
+
+phase.py
+Passed orbit and aliasing controls and 1111 small-defect lists.
+
+polynomial.py
+C1-C7 geometry, interpolation, tail separation and failure controls passed.
+
+cube.py
+Kernel identities pass. Entrywise-square control fails as intended.
+Relevant label gives zero loss. Irrelevant label retains 2/9.
+P5 R (8, 32, 128, 256) cross ratio times 1000 strictly between 997 and 998
+P5 R (128, 256, 128, 256) cross ratio times 1000 strictly between 1001 and 1002
+alternating (8, 32, 128, 256) cross ratio times 1000 strictly between 1003 and 1005
+alternating (128, 256, 128, 256) cross ratio times 1000 strictly between 999 and 1000
+
+seed.py
+P5 words, endpoint and bond mutations, Holder weights and quartic SU(2) coefficient passed.
+
+slab.py
+765 pivots, mixed Hessian, strip, Poisson and positive transfer controls passed
+
+detect.py
+Double roots, single-root failure, point matching and positivity verified.
+
+outside.py
+      s              F(s)      scaled large-s
+  1.1254e-07       0.96154036    0.00080854026
+  0.00033546       0.87905015      0.040371171
+    0.018316       0.70187048       0.24250033
+     0.13534       0.47270634        0.4990709
+        0.25       0.36953482       0.59468765
+         0.5       0.23991229       0.70109145
+           1       0.11682521       0.79601455
+           3      0.010381229       0.90527967
+          10    5.5330475e-06         0.966049
+          30    6.7335397e-15       0.98793517
+         100    1.4785906e-45        0.9962907
+zero mass, increasing rapidity windows [0.64283734, 0.83573255, 0.94134971, 0.98235091, 0.99516434]
+log² small-s coefficient [9.84567, 11.00855, 11.59654, 11.79122] target 12.176136379250302
+
+Seven exploratory checks passed. No formal or continuum verification is implied.

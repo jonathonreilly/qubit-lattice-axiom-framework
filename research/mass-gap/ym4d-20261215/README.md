@@ -8,6 +8,8 @@ See [the current research handoff](../../../.claude/science/physics-loops/ym4d-g
 
 ## Current lead result
 
+See [the follow-up index](followup/README.md) for the latest Wilson-layer, balanced strip, stress and wedge arguments and their separate verification record.
+
 A [follow-up working proof](followup/polynomial.md) replaces the exponential tolerance below by an inverse power of $2H$. [Phase doubling](followup/phase.md) removes the dependence on (1667) and corrects the original necessity remark. These arguments by the investigation lead and scrutiny worker are pending independent verification. Run their finite diagnostics with python3 followup/polynomial.py and python3 followup/phase.py. No estimate satisfying the new criterion on the physical trajectory is known here.
 
 ## Original test

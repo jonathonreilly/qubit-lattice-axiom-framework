@@ -1,0 +1,89 @@
+"""Replay the nine recorded finite diagnostic groups. No continuum inference."""
+import argparse
+from difflib import unified_diff
+from pathlib import Path
+import platform
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parent
+EXTRA = ROOT / "followup"
+
+# The two original drivers have their own headings, order and closing lines.
+# The other logs were made by running scripts directly in followup/.
+DIRECT = {
+    "TENSOR-CHECKS.txt": (
+        "atg-cube atg-outside atg-phase atg-seed atg-shared",
+        "Five tensor checks passed. No formal or continuum verification is implied.",
+    ),
+    "RESPONSE-CHECKS.txt": ("response", ""),
+    "READING-CHECKS.txt": (
+        "reading-openai reading-alpoge lift-test harmonic rare",
+        "Five finite diagnostics completed. No verification of Wilson scaling or of a number-theory proof is implied.",
+    ),
+    "WILSON7.txt": ("color7 glue7 tilt7", ""),
+    "BIN7.txt": ("bin7", ""),
+    "PAIR7.txt": ("pair7 aligned7", ""),
+    "WINDING7.txt": ("winding7", ""),
+}
+
+
+def run(script):
+    print("Running", script.relative_to(ROOT), flush=True)
+    return subprocess.run(
+        [sys.executable, "-E", script.name], cwd=script.parent,
+        check=True, stdout=subprocess.PIPE, encoding="utf-8"
+    ).stdout
+
+
+def replay():
+    yield ROOT / "VERIFICATION.txt", run(ROOT / "run_checks.py")
+    yield EXTRA / "VERIFICATION.txt", run(EXTRA / "run_followup.py")
+    for log, (names, footer) in DIRECT.items():
+        scripts = names.split()
+        report = ["Python " + platform.python_version() + "\n"] if len(scripts) > 1 else []
+        for name in scripts:
+            if len(scripts) > 1:
+                report.append(name + ".py\n")
+            report.append(run(EXTRA / (name + ".py")))
+        if footer:
+            report.append(footer + "\n")
+        yield EXTRA / log, "".join(report)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--compare", action="store_true",
+                        help="also require matching stdout for each historical log")
+    args = parser.parse_args()
+    covered = set()
+    different = []
+    for log, output in replay():
+        if log.name == "VERIFICATION.txt":
+            folder = ROOT / "tests" if log.parent == ROOT else EXTRA
+            covered.update(folder / s for s in output.splitlines() if s.endswith(".py"))
+        else:
+            covered.update(EXTRA / (s + ".py") for s in DIRECT[log.name][0].split())
+        if args.compare:
+            saved = log.read_text(encoding="utf-8")
+            if output != saved:
+                different.append(str(log.relative_to(ROOT)))
+                sys.stderr.writelines(unified_diff(
+                    saved.splitlines(True), output.splitlines(True),
+                    fromfile=str(log.relative_to(ROOT)), tofile="replay"))
+        else:
+            print(output, end="")
+    present = set((ROOT / "tests").glob("*.py")) | set(EXTRA.glob("*.py"))
+    present.remove(EXTRA / "run_followup.py")
+    if covered != present:
+        raise SystemExit("Diagnostic inventory mismatch: " +
+                         ", ".join(str(p.relative_to(ROOT)) for p in sorted(present ^ covered)))
+    if different:
+        raise SystemExit("Output differs from " + ", ".join(different))
+    print(f"{len(covered)} finite diagnostics passed. No proof verification is implied.")
+    if args.compare:
+        print(f"All {len(DIRECT)+2} saved outputs matched.")
+
+
+if __name__ == "__main__":
+    main()

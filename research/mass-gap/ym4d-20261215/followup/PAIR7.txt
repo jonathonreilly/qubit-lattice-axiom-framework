@@ -8,6 +8,9 @@ quotient projections, twist sums and period changes passed
 aligned7.py
 misaligned return loss 0.0 target loss 1.0
 36 two-frequency returns passed
-step 1 half log aspect less majorant -3.169990
-step 12 half log aspect less majorant -0.234646
-step 26 half log aspect less majorant 3.110728
+H0 34 step 1 half log aspect less majorant -3.169990
+H0 40 step 1 half log aspect less majorant -9.190347
+H0 34 step 12 half log aspect less majorant -0.234646
+H0 40 step 12 half log aspect less majorant -6.324107
+H0 34 step 26 half log aspect less majorant 3.110728
+H0 40 step 26 half log aspect less majorant -2.982248

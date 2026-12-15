@@ -1,0 +1,71 @@
+\pdfbookmark[1]{Findings}{findings}
+\overlinehead{FIRST NINE NOTES\quad / \quad 15 DECEMBER 2026}
+\headtext{The four-dimensional SU(2) mass gap}
+{\sffamily\large\color{grey}What one physical box can tell us, and what short times miss\par}
+\vspace{5pt}
+
+\block{\textbf{The continuum mass gap remains open.} We derived a conditional test using three partition sums on a single box and a lower bound on the number of states that survive short lattice times. Both results point to the need to control the full transfer spectrum at a fixed \emph{physical} time as the lattice is refined.}
+
+\subsection*{The original test}
+Take an ordinary periodic spatial cube of physical side \(s\). Use the same tuning for the three time periods \(s/2,3s/4,s\), in the ordered limits of the repository's working construction. Write \(Z_j=Z(js/4;s^3)\). Define
+\[
+     H=\frac{Z_2^2}{Z_4},\qquad
+     D=H\left(1-\frac{Z_3^2}{Z_2Z_4}\right).
+\]
+\(H\) counts thermally populated levels in the sense of inverse participation. \(D\) measures how much the relative weights change when the time period doubles. Under the construction, symmetry and spectral comparison hypotheses in \hyperlink{one-box}{Note 01}, a sufficient condition is
+\[
+                         \boxed{D\le e^{-C H}.}
+\]
+The constant \(C\) is absolute but unevaluated. The test allows many stationary low levels. It uses a demanding tolerance. We have not shown that any Wilson cube satisfies it. The conclusion is conditional within each nontrivial phase. Later work gives an inverse polynomial criterion, linked in Note 01.
+
+\subsection*{Why pursue this version}
+An existing test on the December branch, equation (2567), needs an absolute tolerance on every sufficiently large spatial cube. The branch also contains one-box criteria, including Theorem 479. Our argument combines its momentum estimate (1667) with a quantitative enlargement of one box. A small defect bounds the high levels and excludes spatial motion among the low ones. This last step reduces the power of \(H\) in the sufficient exponent from four to one.
+
+\textbf{An exact way to measure the defect.} Mark equally spaced time layers in two different pairings of circles. Disconnecting either group of layers leaves identical open pieces on both sides. By varying the two couplings we obtain both ratios from correlations between separated plaquettes, without estimating absolute partition sums. See (P5)--(P6).
+\subsection*{What can already be ruled out}
+For the actual finite lattice with \(\beta\ge1\), the neutral transfer cannot approach rank one with the specified accuracy in \(o(\log n)\) time steps on an \(n^3\) slice. Long, disjoint products of raw links can also miss the excited spectrum even if they use every spatial link. \hyperlink{seed}{Note 02} gives both arguments. The allowed physical-time regime of the repo's test survives these objections.
+\clearpage
+\renewcommand{\hdr}{Guide to the arguments}
+\pdfbookmark[1]{Guide to the arguments}{notes}
+\overlinehead{GUIDE\quad / \quad SELECT A NOTE TO OPEN IT}
+\headtext{Nine research notes}
+The first three notes cover the main test and two direct lattice calculations. The others try different routes to a gap. References to equation numbers in the repository use the pinned versions on the next page. Symbols and equation tags restart in each note.
+
+\subsection*{One box and two finite-lattice results}
+\itemrow{one-box}{01}{Three partition sums on one cube}{Momentum, the three-sum test (P4) and a local correlation identity (P6).}
+\itemrow{seed}{02}{Neutral excitations on the Wilson lattice}{A uniform trace lower bound and a failure of raw product observations.}
+\itemrow{strong}{03}{Single-link influence and temporal decay}{An analytic maximization, a rational threshold check and a stronger rate.}
+
+\subsection*{What larger families of boxes can buy}
+\itemrow{scrutiny}{04}{Equal-time cubes and unknown rank}{Test at one, two and three times the side. A pressure alternative and a counterexample clarify why an earlier reading matters.}
+\itemrow{cube}{05}{How densely to sample the cubes}{Two sampling rules and an obstruction to extending the time window.}
+
+\subsection*{Other ways to detect low energies}
+\itemrow{detect}{06}{A stress measurement at sparse scales}{Rotation charges force a minimum signal in a gapless relativistic theory under the stated local field hypotheses.}
+\itemrow{slab}{07}{Local probes on two separated patches}{A fixed-grid ratio test and the critical value \(1/1024\) at doubled distance.}
+\itemrow{outside}{08}{Pressure and local energy transfers}{An entropy inequality using many separated local operations. A central bit shows why the rate alone cannot imply a unique vacuum.}
+\itemrow{bridge}{09}{From a stress measurement to pressure}{A gapless theory with bounded scaled shear would force a pressure signal at every large time, given the specified local matching.}
+
+\vfill
+\block{\textbf{Reading the evidence.} Notes 02 and 03 derive lattice estimates. The other arguments depend on additional hypotheses. Nine scripts check finite identities and failure examples. They cannot certify an infinite-volume or continuum implication.}
+\clearpage
+\renewcommand{\hdr}{Method and evidence}
+\pdfbookmark[1]{Method and next calculation}{method}
+\overlinehead{METHOD\quad / \quad SCOPE AND NEXT CALCULATION}
+\headtext{What remains to prove}
+\subsection*{The target}
+In a nontrivial four-dimensional continuum theory with a unique vacuum \(\Omega\), prove that the Hamiltonian has spectrum bounded away from zero on \(\Omega^\perp\). We focused on the repo's isotropic SU(2) Wilson model. Existence of that limit, uniqueness of its vacuum, and detection of the whole physical Hilbert space are separate obligations. A result confined to one observable or one selected phase is labeled accordingly. We made no assumption about the repo's proposed microscopic framework.
+
+\subsection*{Where the baseline came from}
+We compared the \href{https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/8b11ae2bb95e641494fe75ed83d108ee712fa3a9/research/mass-gap/README.md}{historical main-branch snapshot} with the \href{https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/db64d2c37fa8eccea74689296f248f39bc76d985/.claude/science/physics-loops/ym4d-hard-route-20261030}{December working branch, PR 10132} at \texttt{db64d2c37fa8}, and the \href{https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/89faef229ff6e6bde42baad15ed8270c2f4087d8/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/MASS_GAP_CW_CROSSOVER_ATTACK.md}{crossover argument, PR 10133}. The working branch contains the main notebook, a separate two-slab argument and the Stage0 neutral transfer specification. A conditional check of a chain in the repo does not provide its Wilson input. We did not replay the Lean work or validate the entire construction.
+
+Six agents worked on cube comparisons, slab translations, stress detection, neutral spectra, entropy and critical review. A lead investigator developed the one-box argument, combined the stress and entropy methods and sharpened the temporal estimate. Candidate derivations were challenged with alternate spectra or changes to their assumptions. Review was within one model family. The source search was targeted. No priority or independent verification is claimed.
+
+\subsection*{Questions from the first round}
+\textbf{First, bound a pair of ordinary heat ratios.} The simplest useful target would be \(H\le B<\infty\) and \(D\to0\) along some unbounded sequence of physical sides. Refinement comes first at each fixed side, with common tuning across the three times. The time-linear vacuum normalization cancels. A box-by-box choice of a different limiting theory invalidates the test.
+
+Use the two integrals in (P6). The first must stay bounded and the second must approach zero for this version. The strongest immediate opportunity is to exploit cancellation between the two ways of reconnecting the time layers before summing over spatial positions. A bound on each term separately loses a volume factor. The calculation closes at fixed strong coupling. The required bound through the transition to large inverse coupling is open.
+
+\textbf{Second, keep a separate stress route alive.} Try to bound \(t^8 C_{T_{11}-T_{22}}(t,0)\) and force its lower limit to zero. A single sparse sequence suffices under Note 06. Positivity and conservation alone allow a nonzero constant for this function. The missing ingredient must use the dynamics.
+
+\textbf{Stop conditions.} An upper bound on a few observed states leaves the rest of the heat trace uncontrolled. A shrinking physical circumference changes the problem. The strong-coupling estimate in Note 03 ceases to be positive long before the weak-coupling continuum limit. None of these substitutes establishes the required Wilson estimate.

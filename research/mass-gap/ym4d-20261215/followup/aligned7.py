@@ -37,9 +37,11 @@ for ps in product(freq, repeat=2):
     assert n//q**3 % d == 0
     assert (n//q**3) % gcd(d, n) == 0
 print("36 two-frequency returns passed")
-# Test eventual entrance into the heat window on large integer sides.
+# The sign of this finite margin depends on the starting majorant.
+# The unknown heat-test constant and physical inputs are not tested.
 L = 10**30
-H = 34.0
+starts = (34, 40)
+H = {h: float(h) for h in starts}
 for i in range(1, 27):
     ell = log(L)
     u = 4*ceil(ell**2/4)
@@ -53,9 +55,11 @@ for i in range(1, 27):
         q = x
     assert q**3 <= target < (q+1)**3
     assert q >= 2 and 64*q**3*u*a <= b*L
-    H = (1+15/(64*ell))*H+log(q)/2-log(1.9)
     L *= q
-    margin = (log(L)-log(u))/2-H
-    if i in (1, 12, 26):
-        print("step", i, "half log aspect less majorant %.6f" % margin)
-assert margin > 0
+    for start in starts:
+        H[start] = (1+15/(64*ell))*H[start]+log(q)/2-log(1.9)
+        margin = (log(L)-log(u))/2-H[start]
+        if i in (1, 12, 26):
+            print("H0", start, "step", i, "half log aspect less majorant %.6f" % margin)
+half_log_aspect = (log(L)-log(u))/2
+assert H[34] < half_log_aspect < H[40]

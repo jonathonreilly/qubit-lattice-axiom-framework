@@ -3,6 +3,8 @@ lease_until: 2026-12-15T17:25:00Z
 
 ## State of attack
 
+**Reproduction.** [Full replay](../../../../../research/mass-gap/ym4d-20261215/README.md#reproduce-the-research-record) includes the synthetic $H_0=40$ trial that missed a positive margin at step 26, alongside $H_0=34$. The initial value had been changed after the first trial. Neither is a measured Wilson input. The next mathematical obligation is unchanged.
+
 **Tenth checkpoint, current.** [Three winding bits](../../../../../research/mass-gap/ym4d-20261215/followup/winding7.md) resolve the sign cost for a *finer* record. Read with [the pair estimate](../../../../../research/mass-gap/ym4d-20261215/followup/pair7.md) and [the growth proof](../../../../../research/mass-gap/ym4d-20261215/followup/aligned7.md). No construction or physical gap yet. On the new bins, $A_+(g)$ approximates the full trace ratio with vanishing absolute error per fixed shape under the heat assumptions. The minimum-weight decoder does not use the unknown prediction law. No independent verification. Finite diagnostics include two separately nonexact winding components with exact union and a degenerate correction with unstable untreated periods.
 
 **New obligation.** Seek $A_+(g)\ge2/\sqrt q$ in the stated ordered lower limits, or retain the coarser $16/\sqrt q$ target below. They are distinct. Under the two actual records the individual labels are uniform given the adjoint data by a simultaneous flat transformation. Analyze the conditional distribution of their *difference* under the geometric mean weighting of the two shifted adjoint laws. A lower bound for the coarser affinity alone does not imply the finer one with the same constant. First test the successive-block approach below on the shifted massless Gaussian control. Seek a genuinely subextensive estimate using Wilson dynamics, or change routes. Do not spend a run on equivalent tests. Keep attacking construction and uniqueness separately.
@@ -51,6 +53,11 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: QuantizedAdjointCollar under (B7.1) -> recovery of the score at fixed shape given heat control
+- argued: TwoCollarBridge under (P7.1) -> rectangle comparison with eight sign sectors
+- argued: WindingDecoder under (W7.1) -> full translated trace with an explicit finite error
+- open: WilsonShiftedAffinity on (S4) for the corrected or coarser records -> AlignedFiniteGrowth
+- argued: AlignedFiniteGrowth given a common starting heat bound and a test at each step of each finite prefix -> (1050), then a phasewise gap subject to Theorems 499 and 144 and matching
 - argued: AdjointCollar given the heat bounds -> stable score projection
 - argued: RawGluingCost and BarePathObstruction -> restrictions on S6 and S7
 - open: ContinuousAdjointPrediction -> WilsonStableRowProbability

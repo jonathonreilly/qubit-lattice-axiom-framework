@@ -63,3 +63,7 @@ $$
 Since $(\log u_i)/(2i)\to\log(4/3)<\log 1.9-15/64$, choose a **fixed finite** index $k$ with $L_k/u_k>C B_*^2$ for the absolute constant of (1050) and $B_*=\max(2,\exp H_k)$. Now use only that prefix. Then $M_{t_k}\le B_*$, $t_k\ge3$ and $n_k$ grows unboundedly at each selected period. Theorem 499 would yield (428) for $r=\lceil16B_*\rceil$ at some length in $[n_k,C(B_*)n_k]$. Its physical length stays bounded by $2 C(B_*)L_k$ as required by Theorem 144.
 
 The [finite checks](aligned7.py) test return phases, divisibility failures and constants. Even a vanishing error at every fixed shape leaves the central open estimate untouched. Test A asks for overlap of two finite-record laws, not a probability of matching independently redrawn microscopic links.
+
+### Finite negative control
+
+In the initial numerical trial $L_0=10^{30}$ and a synthetic $H_0=40$ gave $\tfrac12\log(L_{26}/u_{26})-H_{26}\approx-2.982$. The trial failed to give a positive margin at that index. A later trial used $H_0=34$ and gave about $+3.111$. [Both runs](PAIR7.txt) are now included. The proof allows the stopping index to depend on the starting bound. Neither numerical sign tests the unknown constant in (1050), derives a Wilson starting bound, or verifies either lower bound. The integer cube root in the script uses the floating-point approximation to the log in (S4).

@@ -6,6 +6,19 @@ For verification, each note has a corresponding diagnostic in tests, with one-bo
 
 See [the current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) for subsequent work.
 
+## Reproduce the research record
+
+The [research goal](../../../.claude/science/physics-loops/ym4d-gap-20261215/GOAL.md) and [active obligations](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) are the starting points for a new session. The [follow-up index](followup/README.md) links the arguments, source studies, failed approaches and their individual outputs.
+
+Run the [full replay](replay.py) from this directory in a Python 3.12 environment.
+
+    python3 -m pip install -r requirements.txt -r followup/requirements.txt
+    python3 -E replay.py --compare
+
+This runs the nine original diagnostics and 25 follow-up diagnostics with assertions enabled. It checks the script inventory and compares their output with all nine stored reports, including [both finite starting values](followup/aligned7.md#finite-negative-control) for the growth calculation. Exact output comparison can depend on the interpreter and numerical libraries. The recorded run used Python 3.12.16. Omit --compare to see the results without requiring identical formatting. These are finite diagnostics only.
+
+To rebuild the original nine-note brief from the maintained Markdown, use [brief/build.py](brief/build.py) with Pandoc, XeLaTeX, Latin Modern, Latin Modern Math and Lato installed. Run `python3 brief/build.py` in this directory. It creates SU2-first-nine.pdf without overwriting an existing copy. The brief covers the first round only. Later corrections and results are indexed above.
+
 ## Current lead result
 
 The [corrected sign record](followup/winding7.md) recovers the full normalized translated trace up to explicit errors at fixed shape by adding three winding bits to each of two finite observations. The [two-collar bound](followup/pair7.md) uses two binned observations on a single Wilson torus. The [finite recurrence](followup/aligned7.md) needs a lower bound on their shifted affinity or a sufficient fraction of stable predictions on aligned meshes. Both estimates remain open. See [the working extensions](followup/README.md) for the earlier score, obstacles and source readings. The imported gap conclusion through Theorem 144 concerns each nontrivial phase with the specified matching inputs. Vacuum uniqueness in a phase is a premise of the detector theorem. Uniqueness of the phase or vacuum of a mixture does not follow.

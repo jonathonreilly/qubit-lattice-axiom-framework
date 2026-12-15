@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Neutral levels and phase multiplicity
+
+Under the full thermal tail and word matching assumptions, [two transfer directions](alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established. [Check](alternative8.py) and [output](ALTERNATIVE8.txt). [Check](twisted8.py) and [output](TWISTED8.txt).
+
 ## One-layer records and the massless control
 
 A [positive decomposition](blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements. [Check](blocks8.py) and [output](BLOCKS8.txt). [Check](gaussian8.py) and [output](GAUSSIAN8.txt).

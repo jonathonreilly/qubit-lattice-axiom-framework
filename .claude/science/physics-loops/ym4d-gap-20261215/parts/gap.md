@@ -3,6 +3,8 @@ lease_until: 2026-12-15T18:25:00Z
 
 ## State of attack
 
+**Neutral levels and phase multiplicity.** Under the full thermal tail and word matching assumptions, [two transfer directions](../../../../../research/mass-gap/ym4d-20261215/followup/alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](../../../../../research/mass-gap/ym4d-20261215/followup/twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established. Attack second neutral thermal weight or equality of the signatures on all surviving neutral levels. The earlier stress detector alone does not give the required train data. Pinned readings include (107), (431)–(433), (465)–(466), Lemma 256 and YangMills/Phases.lean lines 10–48.
+
 **One-layer records and the massless control.** A [positive decomposition](../../../../../research/mass-gap/ym4d-20261215/followup/blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements. Bound the Wilson cost of refining the cells under the geometric mean law. Absolute entropy of the record does not control its translated affinity.
 
 **Neutral sector across odd periods.** The [electric projection](../../../../../research/mass-gap/ym4d-20261215/followup/center8.md) for odd scale factors pays the factor eight once over the whole sequence. It uses adjoint data with the twist partition weights. The required lower bound for that law is open. Try to control the conditional sign weight w under the geometric mean of the translated pair densities. Uniformly mixing the eight normalized measures gives the wrong weights. Keep the unprojected alternative.
@@ -56,6 +58,9 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: NeutralPhaseWeights given full thermal tail and common separated word, adjoint and train inputs -> phase count
+- open: NeutralThermalMultiplicity or identical thermal signatures -> one phase given those inputs
 
 - argued: PositiveSingleLayerRecord on Wilson and SparseGaussianControl in a separate massless model -> successive conditional losses
 

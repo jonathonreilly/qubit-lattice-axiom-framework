@@ -1,0 +1,3 @@
+Two-axis rank and spatial cancellation checks passed.
+Binary chain hides the obstruction at macroscopic separations.
+Two-phase volume control and thermal subset weights passed.

@@ -1,0 +1,4 @@
+128 signed transverse trace bounds passed
+Character tables tested 6561 admissible 47 odd-only obstruction [4, 0, 0, 0, 0, 0, 0, -4]
+Averaging disjoint time slots detects a hidden phase swap
+Individual charge domination and higher energy failure control passed

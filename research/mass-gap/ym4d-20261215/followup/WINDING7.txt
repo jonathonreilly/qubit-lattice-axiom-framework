@@ -1,0 +1,3 @@
+geometric ratio upper bound 0.04608000
+two winding components, equal minimal weights 12 12
+24 label-preserving switches with an unstable bare line passed

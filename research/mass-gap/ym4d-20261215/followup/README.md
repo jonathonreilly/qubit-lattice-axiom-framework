@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Three winding bits
+
+The [corrected sign record](winding7.md) adds three field bits and an independent choice of origin to the finer adjoint measurements. The resulting two-record affinity approximates the full translated Wilson trace in absolute error, with no factor of eight. It still needs a lower bound on that finer affinity. See the [finite controls](winding7.py) and [output](WINDING7.txt).
+
 ## Two observations on one circle
 
 The [two-collar estimate](pair7.md) shows that the affinity between the joint record law and its spatial translate on one side is bounded by eight times the special rectangular partition ratio plus explicit errors. It uses exact cancellation in a bridge second moment and the signed extension of Lemma 147. The [finite growth argument](aligned7.md) removes a continuum momentum assumption on aligned meshes. Its alternatives require either the two-record affinity or a stable fraction of predictions. Neither lower bound is proved. The gap implication remains conditional and phasewise. [Replay](PAIR7.txt) with [pair7.py](pair7.py) and [aligned7.py](aligned7.py).

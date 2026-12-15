@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [third Ward estimate](followup/third12.md) uses representative loops to control coincident large seams, including the derivative of the common cutoff. This gives a bounded packet signal for $\beta\ge m^{3.96}$ and restricts every passing seed to $\beta\le C n^{3.96}$. Source follow-up is included.
+
 A [Chebyshev filter](followup/last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled.
 
 The [decorated sign control](followup/rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity.

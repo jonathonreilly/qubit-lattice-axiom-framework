@@ -1,0 +1,23 @@
+cutoff loss -23/100
+strip relative to cap -1/200
+packet residual -1/2
+first cube remainder -24/25
+first Y local -49/50
+first Y frame -24/25
+first cutoff derivative -101/200
+second residual -1/200
+second cube remainder -383/200
+second Y local -49/50
+second Y frame -187/200
+second cutoff derivative -297/200
+second color derivative -24/25
+third residual -17/200
+third face products -89/100
+third transport -3/200
+third Y local -91/100
+third Y frame -189/100
+third cutoff derivative -283/200
+third color derivative -383/200
+third cross near -9/25
+third cross far -87/200
+crossing comparisons 49152

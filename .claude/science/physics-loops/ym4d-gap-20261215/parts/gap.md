@@ -3,6 +3,8 @@ lease_until: 2026-12-15T22:27:00Z
 
 ## State of attack
 
+**Three signed Wilson integrations.** The [third Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/third12.md) uses representative loops to control coincident large seams, including the derivative of the common cutoff. This gives a bounded packet signal for $\beta\ge m^{3.96}$ and restricts every passing seed to $\beta\le C n^{3.96}$. Source follow-up is included. Replace the individual loop restrictions by a weighted sum stable under further Ward steps. Bound derivatives on earlier factors and test the outer residual without conditioning the Wilson law.
+
 **Last crossing for a local time scale.** A [Chebyshev filter](../../../../../research/mass-gap/ym4d-20261215/followup/last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled. Prove bounded local overlap in growing volume or compare the last crossing with the bounded packet scale without assuming a bound on preparation costs.
 
 **A sharp test for the local witness.** The [decorated sign control](../../../../../research/mass-gap/ym4d-20261215/followup/rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity. Control concentration of normalized Wilson witnesses, including the case of exact local saturation. Check whether compact heat control changes the conclusion.
@@ -84,6 +86,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Three signed Wilson integrations under the hypotheses above. Replace the individual loop restrictions by a weighted sum stable under further Ward steps. Bound derivatives on earlier factors and test the outer residual without conditioning the Wilson law.
 
 - argued: Last crossing for a local time scale under the hypotheses above. Prove bounded local overlap in growing volume or compare the last crossing with the bounded packet scale without assuming a bound on preparation costs.
 

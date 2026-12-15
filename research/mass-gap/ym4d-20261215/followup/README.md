@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Wilson action prediction and a hidden massless field
+
+The [cube action estimate](action9.md) bounds the total squared prediction of the centered action from the entire opposite slice by $n^{-1+o(1)}$ at fixed shape given heat and susceptibility control. A [massless curl encoding](curl9.md) loses all predictive gain at sufficiently small fixed link strength even with the exact scalar heat spectrum. Its singular dynamics are outside Wilson theory. [Check](action9.py) and [output](ACTION9.txt). [Check](curl9.py) and [output](CURL9.txt).
+
 ## Transport and gauge-randomized controls
 
 A [coupling bound](transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors. [Check](transport8.py) and [output](TRANSPORT8.txt).

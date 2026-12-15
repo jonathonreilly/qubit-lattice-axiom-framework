@@ -1,0 +1,7 @@
+Gauged winding orientation and finite curl inversion passed
+n=8  scaled gradient variance 75.5318873
+n=16  scaled gradient variance 65.3983266
+n=32  scaled gradient variance 43.3269145
+n=64  scaled gradient variance 39.6710339
+Posterior redraw bounds passed
+Real-mode mean row norm by quadrature passed

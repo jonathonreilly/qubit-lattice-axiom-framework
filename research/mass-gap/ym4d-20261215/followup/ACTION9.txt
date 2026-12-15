@@ -1,0 +1,3 @@
+Fourier selection, adjacent slabs, convexity and opposite predictions passed
+Reflection-odd adjacent covariance -0.0790793
+Rank-deficient spectral controls passed

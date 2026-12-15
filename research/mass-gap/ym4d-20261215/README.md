@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [cube action estimate](followup/action9.md) bounds the total squared prediction of the centered action from the entire opposite slice by $n^{-1+o(1)}$ at fixed shape given heat and susceptibility control. A [massless curl encoding](followup/curl9.md) loses all predictive gain at sufficiently small fixed link strength even with the exact scalar heat spectrum. Its singular dynamics are outside Wilson theory.
+
 A [coupling bound](followup/transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors.
 
 [Four spatial images](followup/neutral8.md) transfer a neutral gap estimate to ordinary periodic readings with no charged spectral tail hypothesis. The [dyadic argument](followup/dyadic8.md) needs only neutral thermal suppression for equality of fixed periodic and Perron readings, given the local reflected returns. Macroscopic clustering alone does not imply one phase.

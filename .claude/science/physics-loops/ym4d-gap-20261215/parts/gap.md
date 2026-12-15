@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T18:25:00Z
+lease_until: 2026-12-15T19:24:00Z
 
 ## State of attack
+
+**Wilson action prediction and a hidden massless field.** The [cube action estimate](../../../../../research/mass-gap/ym4d-20261215/followup/action9.md) bounds the total squared prediction of the centered action from the entire opposite slice by $n^{-1+o(1)}$ at fixed shape given heat and susceptibility control. A [massless curl encoding](../../../../../research/mass-gap/ym4d-20261215/followup/curl9.md) loses all predictive gain at sufficiently small fixed link strength even with the exact scalar heat spectrum. Its singular dynamics are outside Wilson theory. Control products after conditioning or exclude the tuning exception on the matched sequence. Test recovery beyond weak observations using Wilson locality.
 
 **Transport and gauge-randomized controls.** A [coupling bound](../../../../../research/mass-gap/ym4d-20261215/followup/transport8.md) charges only differences between noisy Wilson experiments. A gauge-randomized SU(2) encoding of a massless scalar has vanishing cost when $nt^4/\beta^2\to0$ and recovers the full scalar cost when this ratio diverges at small strength. Gauge invariance and small plaquette angles alone allow both behaviors. Bound the relative cost using an actual Wilson coupling sharing ultraviolet fluctuations. Seek $\mathcal D=o(n/\beta)$ at fixed shape and logarithmic coupling as a first discriminator against this control. The high-strength interval and the neutral-sector obligations remain open.
 
@@ -64,6 +66,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Wilson action prediction and a hidden massless field under the hypotheses above. Control products after conditioning or exclude the tuning exception on the matched sequence. Test recovery beyond weak observations using Wilson locality.
 
 - argued: (T8.1) with any coupling and the small-strength threshold in the encoded massless control
 - open: Wilson transport with shared ultraviolet fluctuations and control through the crossing endpoint

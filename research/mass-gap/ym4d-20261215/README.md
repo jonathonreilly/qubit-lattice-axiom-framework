@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [planar estimate](followup/stokes11.md) and [second Ward calculation](followup/signed11.md) give a bounded connected signal at lattice distances of order $\beta^{1/4}/\log\beta$ on sufficiently large even tori, improving the restriction on any seed to $\beta\le C n^4(\log n)^4$. A positive local signal at the physical scale remains open.
+
 The [Wilson cylinder](followup/cylinder11.md) admits exact tuning of the first excited neutral eigenvalue by continuity and the bounded packet covariance. In a time representation enlarged by its normalized eigenvector, the spectral edge is exactly one at mesh $1/n$. The eigenvector can be spatially global and has no uniform supremum bound. The local subspace may still be vacuum only.
 
 [Local curvature packets](followup/ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units.

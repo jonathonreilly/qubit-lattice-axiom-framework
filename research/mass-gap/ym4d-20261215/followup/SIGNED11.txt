@@ -1,0 +1,4 @@
+Unique dyadic path prefixes on the four-dimensional grid passed
+Offset, seam distance and packet containment passed
+Transported derivatives and failure for a mismatched color passed
+Shell and path cost exponents passed

@@ -1,0 +1,3 @@
+Child loop order and wrong-order control passed
+Interpolation and generation constants passed
+Exact reconstruction on displaced supports passed

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Signed Wilson transport errors
+
+The [planar estimate](stokes11.md) and [second Ward calculation](signed11.md) give a bounded connected signal at lattice distances of order $\beta^{1/4}/\log\beta$ on sufficiently large even tori, improving the restriction on any seed to $\beta\le C n^4(\log n)^4$. A positive local signal at the physical scale remains open. [Check](stokes11.py) and [output](STOKES11.txt). [Check](signed11.py) and [output](SIGNED11.txt).
+
 ## Cylinder spectral tuning
 
 The [Wilson cylinder](cylinder11.md) admits exact tuning of the first excited neutral eigenvalue by continuity and the bounded packet covariance. In a time representation enlarged by its normalized eigenvector, the spectral edge is exactly one at mesh $1/n$. The eigenvector can be spatially global and has no uniform supremum bound. The local subspace may still be vacuum only. [Check](cylinder11.py) and [output](CYLINDER11.txt).

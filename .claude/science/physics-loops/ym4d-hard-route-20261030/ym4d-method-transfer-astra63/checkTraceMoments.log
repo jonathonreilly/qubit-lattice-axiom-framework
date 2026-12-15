@@ -1,0 +1,10 @@
+Starting TraceMoments
+Free 68%; load 2.50 4.55 4.55
+27d00d5db5680c88ce114771fc419adbd6567d80cf6f1d9b0f0a869093c1dcf2  TraceMoments.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TraceMoments.twoMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceMoments.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceMoments.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceMoments.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceMoments.chirality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished TraceMoments

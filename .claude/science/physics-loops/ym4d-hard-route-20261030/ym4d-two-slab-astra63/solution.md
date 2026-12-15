@@ -19,6 +19,12 @@ for all large enough spatial sides and all cutoffs \(N\ge m>h_0\). The fixed \(h
 \]
 for **one near box** of radius \(b\ge1\) in four dimensions facing the **whole** opposite slab. The box here is for raw reads, so a blocked box uses a fixed additional margin. In particular any fixed number of bounded boxes has vanishing distance for the half-shift by [(814)](#scattered). These results need the stated reference and S assumptions. The near box cannot cover a growing full slab with this estimate.
 
+**PROVED for the two full slabs on equal cubes.** For a fixed \(\theta>0\) I obtain, in [(943)–(956)](#power-thermal),
+\[
+       \limsup_N\frac{I(A;B)}{P^3}\le C P^{-\theta},
+\]
+including for the corresponding raw readings. Here \(I\) is Shannon mutual information. The same upper bound holds for the log thermal trace per unit spatial volume on all tori of minimum side \(P\) once \(d_N\ge P^{D_*}\). The [qualitative proof (917)](#no-residual) uses two analytic continuations, in separation and in displacement. The [first rate (936)](#thermal-rate) quantifies them. For the power saving one needs a further argument at [corners of omitted strips](#corners-recursion). The total-information upper bound still grows, so it does not imply vanishing TV for the full slabs.
+
 ### How to read the spatial result
 
 **PROVED.** A color-invariant local curvature test gives a nonzero signal on the original finite cube. Time reflection positivity gives a sign. Injectivity of the one-layer Wilson transform prevents the signal from vanishing in any spatial component at fixed cutoff. Averaging over an arbitrarily large number of spatial translates distinguishes the two registrations, including in the presence of phase coexistence.
@@ -27,8 +33,10 @@ for **one near box** of radius \(b\ge1\) in four dimensions facing the **whole**
 |---|---|
 | TV tends to one with space first, then the cutoff | [Part I, (38)](#spatial-first) through the [distinguishing event](#event). This proof is self-contained after the conventions and the block read radius. |
 | At fixed \(N,p,m\) the overlap \(1-\mathrm{TV}\) is at most \(\exp(-c_{N,p,m}M_1M_2M_3)\) for large spatial volume | [End of Part I, (271)–(274)](#fixed-volume). Even a growing transverse period suffices. [(515)](#quant-volume) gives an explicit volume rate for every mesh shift once \(M_1\ge C_m e^{Cp}\). The rate can deteriorate with \(d_N\). |
-| Exact fixed-cutoff volume rates, including displacements varying with the period | [(358)–(360)](#overlap-rate). TV overlap and Hellinger affinity have the same rate. For raw slices and fractional shifts the [Hellinger formula (356)](#rational-pressure) is uniform in cutoff. |
+| Exact fixed-cutoff volume rates, including displacements varying with the period | [(358)–(360)](#overlap-rate). TV overlap and Hellinger affinity have the same rate. For raw slices and a fixed rational fraction, the [Hellinger formula (356)](#rational-pressure) and [TV formula (864)](#raw-overlap) are both uniform in cutoff. [Equations (856)–(863)](#compact-time) and [(865)–(872)](#raw-overlap) prove the second formula by folding and a comparison of path entropies. |
 | Rates uniform in cutoff for blocked observations | [(361)–(373)](#uniform-rate) for exact fractions and displacements without bounded integer relations. [(374)–(379)](#short-rate) for fixed displacements gives the Hellinger rate. [(779)–(784)](#uniform-volume) prove strict positivity of its infimum over cutoffs for each nonzero compatible displacement at any fixed sufficiently late observation level. [(790)](#almost-square) gives the factor \(\min(1,s^{2+\xi})\) for short-circle distance \(s\), any \(\xi>0\). |
+| Raw positive-width windows | [Cyclic affinities (846)–(855)](#mesh-rate) converge in space uniformly in the cutoff and can be recovered by sufficiently fine fixed observation. The [endpoint estimate (873)–(878)](#width-zero) gives linear control of the rate error at zero width, including for the single raw TV experiment at fixed order. For positive width the exact uniform result is for cycles of independent copies. |
+| Large time *after* space | [Equations (827)–(835)](#long-overlap) and the [operator test (836)–(845)](#dual-cycle) relate the spatial-volume rates to the thermal log trace. For example the limiting fixed-order rate with order \(q\) is \(1-1/q\) times the residual log trace per spatial volume in the indicated limits. After the cutoff limit [(917)](#no-residual) gives zero. Vanishing at an individual fixed cutoff is open here. |
 | Raw shift comparable with time | [(580)–(589)](#corner) give a uniform spatial-volume exponent for a raw shift equal to the time period and a strictly positive infimum of the large-space rates on a neighborhood and for larger shifts. The proof uses analyticity at the meeting of two real bounds. |
 | The order of the spatial and cutoff limits can be interchanged | [First uniform bound (168)](#band). The later bounds give exponential rates in spatial length. |
 | One can observe a cube of spatial side \(L\) in a much larger torus, or first take any local weak limit | [(224)–(239)](#local-box) and [(299)](#recover). The two infinite-space laws are mutually singular. |
@@ -37,6 +45,7 @@ for **one near box** of radius \(b\ge1\) in four dimensions facing the **whole**
 | What can be predicted without shifting | [(539)–(542)](#empirical-patch) approximate the near conditional by resampling a translated patch of the raw remote data. [(543)–(545)](#half-tail) identify the half-space tail of every translation-invariant Wilson Gibbs state at fixed cutoff. [(691)](#full-tail) identifies even the full exterior tail and gives Gibbs extremality in the ergodic case. [(695)–(701)](#exterior-rate) give rates for that entire exterior and compare two locations with the field outside both neighborhoods held fixed. The [band estimate (525)](#spectral-bands) bounds all spatial and time frequencies together. |
 | Bounded four-dimensional patch against full remote slab, cutoff limit first | The power bound [(785)–(788)](#thick-half) has no thin direction. [(794)–(805)](#spectral-uniform) and [(817)–(822)](#conditional-references) improve this to \(P^{-1/2+\epsilon}\) with all shifts, including at \(d_N\ge C_\epsilon(\log P)^{2/3}\). The [bounded-shift estimate (793)](#almost-square) covers unrestricted cutoffs. |
 | Arbitrary positions of several thick near patches | [(809)–(813)](#exterior-physical) and [(822)](#vector-tv) compare a bounded box at two locations with the whole exterior of two radius-\(R\) holes held fixed, at cost \(e^{C_\epsilon b^3}R^{-1/4+\epsilon}\). [(814)–(816)](#scattered) allow power-many separated patches, with no restrictions on the locations for a fixed number. |
+| More patches in the cube | [Equations (879)–(883)](#rms-cube) give a square root in the number of separated, noisy clusters. [Equations (884)–(892)](#two-strips) allow raw patches in two common spatial strips of positive width and at arbitrary positions in the other two coordinates within the band, tested jointly with the whole opposite slab. |
 | Earlier thin-patch argument, cutoff limit first | [(670)–(679)](#thin-half) give a power upper bound in \(P\) at the **half-period** with two spatial coordinates fixed, and for shifts up to \(P^\alpha\) for each \(\alpha<1\) with just the shift coordinate fixed. For the corresponding widths tending to zero the bounds vanish. [(680)](#sublinear) gives a power modulus for every \(s=o(P)\) on one raw plane. |
 | A sparse list of patches against the entire remote slab | [(683)](#many-patches) allows \(c\log P\) arbitrarily placed bounded patches with two common spatial coordinates at the half-period, or a small power of \(P\) patches for arbitrary bounded product tests. [(687)](#many-patches) gives a linear estimate in temporal displacement. |
 | A patch in one spatial plane against the whole remote slab, arbitrary cutoff | [Thin observations (655)](#thin-average) and [(667)–(669)](#thin-remote) give vanishing TV for a bounded shift with **all** dimensions growing, including equal cubes. Raw patches with a width tending to zero in the shift direction suffice. The observations on one plane also qualify when their mesh tends to zero. |
@@ -70,8 +79,10 @@ for **one near box** of radius \(b\ge1\) in four dimensions facing the **whole**
 * [Consequences in infinite volume (67)](#infinite), [finite-volume consequences (240)–(243)](#sparse), [diagonal cuts (275)–(284)](#diagonal), the [exact lattice energy bound and wedge localization (455)–(462)](#sharp-cone) and [the free Gaussian check](#gaussian). The Gaussian comparison lies outside the permitted class.
 * [Ordinary and diagonal gluing (702)–(708)](#gluing). For **every** translation-invariant Wilson Gibbs law at fixed cutoff the sharp lattice energy bound holds in all coordinate pairs, and the two time half-spaces are independent given the entire separating slice. This also gives the sharp bound in subsequent cutoff limits on the observed mesh.
 * [Infinite half-spaces (709)–(713)](#infinite-channel) and [prediction (714)–(715)](#infinite-prediction). In this order, arbitrary half-space tests have a uniform linear shift bound in the ratio of displacement to gap in the product-test norm. The same holds in TV against a list of bounded full-dimensional raw patches at cost linear in their number, with the stated reference assumptions. For fixed cutoff, (544) improves to an inverse power arbitrarily close to one.
-* [Shortening a circle (716)–(720)](#shortening) and [the variational formula (721)–(724)](#folding) for the residual information per unit spatial volume. Its vanishing is unproved. In the [actual finite cubes (725)–(732)](#finite-gluing), resampling on a diagonal cut has a conditional information bound per area on the full strips, and a TV comparison on local patches thin in one of the two ordinary directions.
+* [Shortening a circle (716)–(720)](#shortening) and [the variational formula (721)–(724)](#folding) for the residual information per unit spatial volume. Its vanishing at fixed cutoff is unproved. In the [actual finite cubes (725)–(732)](#finite-gluing), resampling on a diagonal cut has a conditional information bound per area on the full strips, and a TV comparison on local patches thin in one of the two ordinary directions.
 * [Conditioning on a whole slice (733)–(735)](#conditional-tail) and the [erasure identity (737)](#erasure) express the possible residual density in terms of the information about a growing box from the rest of the slice. [(823)–(826)](#hidden-collar) allow hiding a collar of any fixed multiple of the box side. Its vanishing would still leave a rate to prove.
+* [Entropy on a grid of planes (913)–(916)](#face-grid) tests zero residual in an infinite-volume Gibbs state by information between a solid cube and a surrounding shell of twice the side length. This leaves a subarea bound to prove.
+* [Testing one plane with independent heat noise (893)–(898)](#noisy-slice) gives a sufficient condition for zero residual at fixed coupling in terms of the positive eigenvalues of a log density Hessian. In [the cutoff limit (899)–(904)](#observed-residual), a limit of actual blocked fields recovers the residual by observing a strip against the distant future, with exponentially small error as its width grows, even with some extra noise. [Equations (905)–(912)](#observed-hessian) give a necessary large-eigenvalue tail if that residual is positive. The subsequent proof of [(917)](#no-residual) excludes positive residual there without estimating this tail.
 * [Local trace bound (740)](#local-trace), [growing boxes (747)](#strip-entropy) and [pressure and gap (750)](#residual-gap). In a maximizing Gibbs state a positive exponential rate of approach to the **residual** pressure would imply a gap. The rate is unknown. [(759)](#uv-lower) bounds the excess over the residual from below, including a \(c u^{-3}\) lower bound at short physical times \(u\).
 * [Signed chessboard comparison (767)](#signed-chess) and [analytic motion (769)](#moving-box) give [gluing for positive widths (774)–(775)](#thick-gluing) in actual cube limits with either order of limits. [Reflection after tilting (776)](#reflection-volume) and [(789)](#almost-square) give local TV comparisons for arbitrary changes of measure, with an exponent arbitrarily close to \(1/2\) on entropy per volume plus a surface term.
 * [Density of tests on two adjacent spatial planes at fixed cutoff (463)](#raw-wedge) and [propagation of a gap from a positive-measure set of momenta (466)–(471)](#angular-propagation). The required gap input is unproved for ordinary cube limits.
@@ -126,6 +137,10 @@ Indeed \(q\) and its translate are the images of the two top laws under the same
 ## Taking the spatial thermodynamic limit first
 
 **CITED and interpretation.** BRIEF.txt 17–21 mentions a fixed-length shift and sending the spatial periods to infinity. In the cube statement there is just one period, and the selected history in RG/History.lean 192–231 is specified on cubes. I give a separate result with the spatial limit literally **first**. Use time period \(P\) from the schedule, the same \(N\), top Wilson parameter and all step parameters as for that cube, and spatial periods \(M_1,M_2,M_3\) tending to infinity through compatible multiples of four. On these rectangles use exactly the Wilson weight and the same local block maps, including their noises. All local patches fit once the periods are large. This choice freezes all parameters when varying the spatial volume. No representation theorem on rectangular tori is presumed. Use \(\sigma_1\) for translation by one physical unit in the first spatial coordinate, and \(q^{\boldsymbol M}_{P,N}\) for the two full slabs in this geometry.
+
+**PROVED, rectangular symmetries.** For the local rules in RG/Patch.lean 79–115, 125–181 and RG/Block.lean 31–67, translation, reflection and gauge covariance also hold on the rectangles above. Here is a direct check so that passage from a cube to longer periods does not require fitting an entire large array inside a cube. A signed coordinate transformation of a patch carries the coordinate paths to the paths in the transformed coordinate orders, with signs fixed by the endpoints. The centered roll weights are preserved by the corresponding bijection of the rolls. The axial tests and the score are unchanged by these permutations. The internal plaquettes in the face sum are permuted as geometric squares, with possible change of base, orientation and conjugation of the holonomy. The internal axial costs are likewise permuted, with a reversed framed link inverted. Chord and price have these invariances. Thus the permissible tags are carried bijectively to the new ones, and on the minimizing branch uniqueness carries the selected frame to the transformed one. A reversed bond replaces the connectors by their inverses at the transformed offsets. Inversion of the candidate in the bond cost preserves this cost by conjugation and inversion invariance. This gives the rule on both predictor branches, and the noise density transforms by the same invariances.
+
+For a gauge, an axial frame from a tag root transforms by the gauge at that root on the left and the inverse gauge at its endpoint on the right. Dividing out the value at the center in the fallback replaces the left factor by the gauge at the center. This is also the transformation of the minimizing frame, by the bijection of center-pinned candidates and uniqueness. Axial costs, the via tests and scores are invariant, and each connector and predicted bond transforms at the two coarse endpoints. The translated noise density is unchanged on transforming its output as well. Haar and all corresponding counting measures are preserved. This proves covariance for the simultaneous random choices, including all shared site choices, on any of the compatible rectangles. Translations reduce to relabeling the patch centers. This proof also applies in the other auxiliary rectangular geometries used below whenever their local rules are used.
 
 **PROVED, negative answer for this order of limits.** Under the represented \(SU(2)\) hypotheses with S, for every sufficiently late fixed \(m\), every allowed \(P\) and every \(N\ge m\),
 \[
@@ -13366,7 +13381,7 @@ At the bare level we may use \(L_0\le L\le b^\epsilon\) for a large fixed \(L_0\
              -e^{-D_f/2}\mathbb E[J_0]\right|
                          \le C A^{-3}+o_m(1),                     \tag{760}
 \]
-where \(D_f=\langle f,\mathcal P_K f\rangle\) and \(C\) is independent of fixed \(A\). At each fixed \(A\) the error tends to zero uniformly over the indicated wavelengths, centers, good exterior data and multipliers. The good conditional integral means the law on \(A_i\) in the proof after (167), conditional on all other links in the unmodified single-level law, with that proof's good geometry and risk conditions. We use the same conclusion if other separated boxes are averaged over as **there**, for tests not reading those other boxes. At the bare level (760) will instead be used under its original law on a large periodic rectangle, with no conditioning on exceptional data.
+where \(D_f=\langle f,\mathcal P_K f\rangle\) and \(C\) is independent of fixed \(A\). At each fixed \(A\) only the \(o_m(1)\) remainder is asserted to tend to zero, uniformly over the indicated wavelengths, centers, good exterior data and multipliers. The good conditional integral means the law on \(A_i\) in the proof after (167), conditional on all other links in the unmodified single-level law, with that proof's good geometry and risk conditions. We use the same conclusion if other separated boxes are averaged over as **there**, for tests not reading those other boxes. At the bare level (760) will instead be used under its original law on a large periodic rectangle, with no conditioning on exceptional data.
 
 Here is the proof. We work on the infinite cover for the deterministic Fourier estimates and in a polynomial-size embedded box for the changes of variables. Write \(v=v(f)\). Take a smooth scalar cutoff equal to one on the max-box of radius \(R/2\) and supported inside radius \(R=A L/2\), with first and second differences \(O(1/R)\) and \(O(1/R^2)\). Put \(v_c\) equal to \(v\) multiplied at link bases by this cutoff. In contrast to (33) we will use constants bounded independently of \(m\) on \(|z|\ge R/2-O(1)\), for \(A\) sufficiently large. In fact for the difference between the \(v\)-kernels for \(K\) and for \(I\), the decay for lattice differences of order \(j\) is
 \[
@@ -14463,7 +14478,7 @@ In particular on first sending space to infinity and then time to infinity at fi
                        (1-1/q)\lim_{p\to\infty}a_N(p).
                                                                     \tag{829}
 \]
-The Hellinger rate has the same limit. For the displacements with no bounded relations of (358) use \(q=\infty\). One may also send \(N\) to infinity along any subsequence giving \(a(p)\) in (347). At each fixed \(p\) take space and cutoff to infinity in either order or jointly, with the indicated displacement regime in the spatial limit. All the resulting lower and upper rates tend as \(p\to\infty\) to \((1-1/q)\lim_{p\to\infty}a(p)\). For the half-period in long space the multiplier is \(1/2\). The statement does not determine this remaining scalar. In the equal-aspect problem one cannot apply (829) in place of a bound on the rate times the volume.
+The Hellinger rate has the same limit. For the displacements with no bounded relations of (358) use \(q=\infty\). One may also send \(N\) to infinity along any subsequence giving \(a(p)\) in (347). At each fixed \(p\) take space and cutoff to infinity in either order or jointly, with the indicated displacement regime in the spatial limit. All the resulting lower and upper rates tend as \(p\to\infty\) to \((1-1/q)\lim_{p\to\infty}a(p)\). For the half-period in long space the multiplier is \(1/2\). The scalar after the cutoff limit is zero by (917) below. In the equal-aspect problem one cannot apply (829) in place of a bound on the rate times the volume.
 
 We first prove the operator estimates. We use the form \(Z_q(Q)=\operatorname{Tr}(F^* F)^q\) with \(F=\sqrt{dQ/d(\mu\otimes\nu)}\) pointwise, for two-record law \(Q\) and any dominating product, as in (365). Thus \(Z_1=1\). Changes of the reference measures by strictly positive density factors are isometries after absorbing square roots, or one can just use the cycle integral. In particular all last-noise and finite raw densities in use here may be represented relative to their convenient priors.
 
@@ -14553,7 +14568,7 @@ For a product probability \(\pi\) on the observed records take the normalized ge
 \]
 This completes (827). Passage to (828) now uses (345), monotonicity of the ordinary traces, and the spatial rate limits (361). The uniform constants in (345) follow here, for example, from (610) at a fixed physical size. For (829) use monotonicity of \(a_N(p)\), or of its pointwise subsequence limit, and (361) for the two displacement regimes. At fixed \(N\) the analogous conclusion holds for raw windows by (358) and (832) with the raw lower estimate. No assertion of cutoff-uniform identification of the actual **raw TV** overlap rate is needed in this argument.
 
-**PROVED further uniformity.** For \(p=2^j p_1\), \(p_1\) a sufficiently large multiple of \(16\), the sum over \(j\ge0\) of the left side of (828), even with the supremum over \(q\) inside each summand, is bounded independently of \(N>m\). Use \(p'=p/4\) and telescope over the two parities, using the common pressure bound. Thus the discrepancies have a summability estimate as well as the iterated limits. This estimate alone does not give a uniform rate of decay of \(a_N(p)\).
+**PROVED further uniformity.** Suppose all the indicated periods are scheduled with a common top parameter at each cutoff. For \(p=2^j p_1\), \(p_1\) a sufficiently large multiple of \(16\), the sum over \(j\ge0\) of the left side of (828), even with the supremum over \(q\) inside each summand, is bounded independently of \(N>m\). Use \(p'=p/4\) and telescope over the two parities, using the common pressure bound. Thus the discrepancies have a summability estimate as well as the iterated limits. This estimate alone does not give a uniform rate of decay of \(a_N(p)\).
 
 
 <a id="dual-cycle"></a>
@@ -15181,4 +15196,1363 @@ Indeed along any subsequence take a further one with convergent event probabilit
 Project back down to width \(w\) and decrease \(w'\) to \(w\). This proves (876). In particular (876) gives another way to obtain (864) by letting \(w\) tend to zero. The elementary bound (873) by itself was only for the affinity.
 
 **PROVED scope.** The bounds in (876) determine the leading rate for widths tending to zero in the upper cutoff limit. The interval of possible rates at a fixed positive physical width is not closed by (876). The symmetry in (856) is for the underlying skew law on a shorter circle and its low-divergence changes. We have not shown that the geometric mean law for two **positive-width** raw windows has that symmetry.
+
+
+<a id="rms-cube"></a>
+
+## More separated patches on the equal-period cube
+
+**PROVED.** On a fixed observed mesh with the last independent noises, the number of separated patches allowed in (815) can be increased. The mechanism is a mean **square** estimate for changes in local probabilities under conditioning, followed by the Hellinger bound for a product given the exterior of the holes. The remote slab can be read in full.
+
+### A mean square version of the change-of-law estimate
+
+**PROVED.** In the geometry with four growing sides of lengths \(P\) or \(2P\), let \(N_z\) be the number of positions in the translated unit grid of (767), so \(N_z=V\) in physical units. Use \(D=D(R\|Q)\), \(d=d_N\), and \(\delta^2=(1+D)/V+1/P\). Suppose each test has modulus at most one and radius at most \(b\ge1\) in physical units. For an ordinary reflection or a translation of length at most one along a coordinate, as in (808), we have for \(U\ge b\)
+\[
+ \boxed{\displaystyle
+  \left(\frac{1}{N_z}\sum_z
+              |\mathbb E_R(H_z-H_z^*)|^2\right)^{1/2}
+       \le e^{C_\epsilon U^3}
+                   \big(\delta^{1-\epsilon}+e^{-c_\epsilon U d}\big).}
+                                                                    \tag{879}
+\]
+The constants are uniform in the different tests. The same estimate holds for the root mean square over positions **and** a passive variable with the mean conditional divergence in \(D\).
+
+Here are details of the improvement. First, for any list of local real tests \(J_z\) of modulus at most one within radius \(r/8\) about their own centers, put \(\omega_z=[J_z]_r\). In the proof of (796) the tests can all be different, since (768) applies to each subset with its own list. With \(r\) a multiple of four sufficiently large, \(P\ge C r\), the same argument gives
+\[
+ \log\mathbb E_Q \exp\Big(\sum_z t_z J_z\Big)
+      \le e^{C r^3}\left(P^2+\sum_z t_z^2+
+                                               \sum_z |t_z|\omega_z\right).
+\]
+Indeed one shortens each circle to its own nearest lower multiple of \(2r\) on parts as in (796). Every retained test can be used in its original coordinates relative to its center. The log costs are \(O(rP^2)\) before the Hölder and Cauchy–Schwarz steps. The estimate holds on the interval lists in (778) as well since their ambient torus has the same aspect bounds. By the entropy inequality and optimization in the coefficients,
+\[
+     \sum_z|\mathbb E_R J_z|^2
+       \le e^{C' r^3}\left(P^2+D+\sum_z\omega_z^2\right).
+                                                                    \tag{880}
+\]
+For example absorb the mixed term by the sum of squares and take \(t_z\) a sufficiently small multiple of \(e^{-C r^3}\mathbb E_R J_z\). For \(P<C r\) use the trivial bound after increasing the constant.
+
+Apply (880) to the moving-record filters in (806) with a maximizing coefficient vector at **each** position for the error of approximation by polynomials of degree \(n\). Their coefficient absolute sums are at most one. Thus the root mean square of those errors on the scaled interval is at most
+\[
+        e^{C_* U^3}\big(e^{-L_*n}+e^{-c_* U d}+\delta\big).
+\]
+Here the comparison size is a sufficiently large fixed multiple of \(U\), rounded up to a multiple of four, chosen after \(L_*\). For the reflected joining law \(J_v\) of (778) apply this assertion to \(R_v^*\), keeping the repeated placements at spacing \(2k\), \(k\asymp U\). Restriction costs at most \(C k\) on the **squared** mean, and averaging in \(v\) uses exactly the mean divergence bound in (777)–(778). Hence the error for the difference of the two profiles has this same root mean square bound with changed constants.
+
+For each position separately the profile difference vanishes on the training interval. Interpolation as after (791) bounds its modulus at zero by \(C_1^{n+1}\) times its approximation error, \(n\le c U d\). Take the root mean square and choose \(L_*,n\) in the order of (789), using \(U d\) for the scaled mesh size. This gives the comparison to the reflected joining law at zero, and repeating for the reflected test proves the reflection assertion. Composition gives the even translations. For the last interpolation from even steps use \(n+1\) common equally spaced up to rounding nodes on that grid in a bounded multiple of the scaled interval. The root mean square error of the differences at the nodes is bounded separately by the reflection result. The interpolation coefficient sum is at most \(C_1^{n+1}\), and the triangle inequality in the root mean square norm gives the same final estimate, taking the exponent losses smaller at each use. This proves (879). Jensen on \((\delta^2)^{1-\epsilon}\) gives the passive version. The earlier counterexample about multiplying by a fine displacement after (790) still applies.
+
+### Prediction in the exterior of two holes
+
+**PROVED.** Under the assumptions of (822), with \(Y=\mathcal E_R(z,z')\),
+\[
+      \boxed{\displaystyle
+       \sup_{|F|\le1}
+           \big\|\mathbb E_Q[F(W_z)-F(W_{z'})\mid Y]\big\|_2
+                   \le e^{C_\epsilon b^3}R^{-1/4+\epsilon}.}      \tag{881}
+\]
+For a single motion by at most a unit in one coordinate and the exterior of one hole the bound instead is \(e^{C_\epsilon b^3}R^{-1/2+\epsilon}\). The test \(F\) is fixed inside the conditional expectation.
+
+Indeed apply (879) with the passive variable in the proof of (810). Its compression to the torus of side \(2l\asymp R\) has mean divergence \(O(R^3)\), and the positions used in that proof have positive relative density. Project each conditional expectation onto its own exterior by \(L^2\) contraction. Translation invariance gives the single-motion bound at each location with the original fine offset. Use \(U=\max(b,C'_\epsilon(\log R)/d)\) as there, and the same threshold as (804). The triangle inequality in \(L^2\) now gives (811) in that norm. The comparison of the averages themselves was already in \(L^2\) in (812). Use \(H=R^{1/4}\), including the same fractional adjustments. This proves (881). All projections to smaller exterior records and extra independent exterior randomization are allowed.
+
+
+<a id="separated-square"></a>
+
+### Square root dependence on the number of patches
+
+**PROVED.** Use the two lists and separation requirements of (815), with \(j\) clusters whose full read boxes have radius at most \(b_1\). Each cluster outputs at most \(a_1\) links of the **blocked** level \(m<N\). At the two placements use the same reading rule in local coordinates. Keep a common remote record as in (815), which can include all the raw data in the opposite strip. Under (804), for \(0<\epsilon<1/16\), the resulting laws \(P_1,P_2\) satisfy
+\[
+ \boxed{\displaystyle
+     d_{\rm TV}(P_1,P_2)
+       \ \le\ \sqrt{2(1-\alpha(P_1,P_2))}
+       \ \le\ e^{C_\epsilon b_1^3+C_m a_1}
+                            \sqrt j\,R^{-1/4+\epsilon}.}          \tag{882}
+\]
+Any common subsequent observations can be included by contraction. For fixed \(m,b_1\) and separation at least \(10P^\alpha\), \(0<\alpha<1\), this permits **every** \(j\le P^\gamma\), \(\gamma<\alpha/2\). In particular the shift can be half the period. The two placement lists need only satisfy the separation condition internally.
+
+Use the intermediate list constructed after (815). Compare one original list to this intermediate list, with both lists of holes present. Condition on all raw links exterior to their \(2j\) radius-\(R\) holes together. Under the ordinary Gibbs rule the configurations inside the holes are now independent, since no plaquette uses internal links of two different holes. The additional inputs are independent there as well. The remote record can be generated with its own inputs given the exterior. Thus the two conditional output distributions compared on the \(j\) coordinates are products, over a **common** distribution of the exterior.
+
+For one cluster let \(f_i(u),g_i(u)\) be its two conditional densities given this exterior, relative to its product Haar. Conditional even on the entire local raw field, the two density formulas before taking these conditional expectations are bounded by \(e^{\pm C_m a_1}\) in the sense of positive lower and upper bounds, by the last-noise argument. For each free \(u\) the formulas are the same bounded function on the respective raw read boxes. Apply (881) after normalization and projection to the smaller exterior. Then
+\[
+       \mathbb E\int(\sqrt{f_i}-\sqrt{g_i})^2\,du
+        \le e^{C_m a_1}\,\mathbb E\int(f_i-g_i)^2\,du
+        \le e^{C_\epsilon b_1^3+C'_m a_1} R^{-1/2+2\epsilon}.
+\]
+The conditional affinities multiply, and \(1-\prod a_i\le\sum(1-a_i)\) for \(0\le a_i\le1\). Integrate in the exterior and then project to the requested records. This bounds the square of the Hellinger distance in the middle of (882) for this comparison. Repeat for the other list and use the triangle inequality for the \(L^2\) distance of square roots with a common dominating prior. This proves (882).
+
+**PROVED additional scope.** In particular the upper bound on the squared distance can use
+\[
+                  C \sum_i
+                   \exp(C_\epsilon b_i^3+C_{m_i} a_i)
+                                      R^{-1/2+2\epsilon}           \tag{883}
+\]
+for individual radii \(b_i\), output counts \(a_i\) and noise bounds as above, keeping the clearance requirements for all the holes and using common channels in the two placements. The exponent on the number of observed links can be replaced by three times a uniform absolute log density bound for that cluster conditional on the raw read, with a change of the absolute constant. Thus the argument includes arbitrary separate bounded-density noisy readings, if they also have the required positive lower bounds. Such a uniform lower bound was not used in (815). I have no corresponding square root improvement here for the raw records with all their fine links.
+
+
+<a id="two-strips"></a>
+
+## Two common spatial strips of positive width, arbitrary extent in the other directions
+
+**PROVED.** Here is an improvement at the half-period in (683). On the equal-period cube take \(k\) raw patches in the near band, each in a box of radius \(b\ge1\). The entire collection lies in **two** common coordinate intervals, each of length at most \(2b\), in the first two spatial coordinates \(x,y\). In the third spatial coordinate and in time the positions can be arbitrary within the indicated band. The near records can be tested together, with the whole remote slab. For any shift in the \(x,y\)-plane, and \(0<\epsilon<1/8\),
+\[
+ \boxed{\displaystyle
+  d_{\rm TV}(q_W,(\sigma_s)_2q_W)
+       \le \exp(C_\epsilon k^4 b^3)\,P^{-1/2+\epsilon},
+             \qquad d_N\ge C_\epsilon k^{4/3}(\log P)^{2/3}.}     \tag{884}
+\]
+As usual the bound is trivial if the right side is at least one. In particular even at fixed positive widths one can take \(k\) a sufficiently small multiple of \((\log P)^{1/4}\) at fixed \(b\) in the order of limits of the question. The comparison also holds for the blocked records with those geometric bounds on the enlarged reads. No separation between the specified patches is required. The second spatial strip permits a low-frequency count at the very smallest nonzero momentum of the shift axis.
+
+The proof uses products of functions in separated cells. The functions inside one cell need not factor. First we give two details on the signed estimates underlying the proof.
+
+### Dispersed signed factors with unused intervals
+
+**PROVED.** In a torus of four physical lengths \(P\), take \(r\) a multiple of four, \(P\ge C r\). Along each axis use consecutive intervals of length \(r\) with a last remainder allowed, and the Cartesian cells of the complete intervals. Each occupied cell has one real bounded factor \(G_i\) whose links including endpoints are interior. Let \([G_i]_r\) be its reflected norm on the cube of side \(2r\) as at (767), using its **actual** position relative to the cell, and taking the indicated absolute root even for signed factors. Then
+\[
+       \left|\mathbb E_Q\prod_i G_i\right|
+            \le \exp(C r P^2)\prod_i e^{C r^3}[G_i]_r .           \tag{885}
+\]
+The single \(P^2\) charge is allowed here and later in the projection argument. It is important to avoid a \(P^3\) charge.
+
+Cut first in one direction, leaving the other directions full. Put \(a=P/r\) and \(n=2\lfloor a/2\rfloor\). Use the leading-power-normalized transfers. Write \(D_i\) for each occupied \(r\)-strip insertion, with its entire list of factors, and use the remaining pure transfers for the gaps. Trace Hölder with exponent \(a\) on each occupied strip and exponents \(P/g\) for gaps of length \(g\) gives the product of the corresponding Schatten norms. This includes adjacent strips by omitting zero gaps. The pure factors have norms \((\operatorname{Tr}P_0^{P d})^{g/P}\) with \(P_0\) the normalized transfer and \(d=d_N\). For occupied strips use
+\[
+          \|D_i\|_a\le\|D_i\|_n
+                    =\{\operatorname{Tr}(D_iD_i^*)^{n/2}\}^{1/n}.
+\]
+The trace on the right is an ordinary integral with the strip repeated by alternating reflections, at length \(nr\). The inserted strip kernels are Hilbert–Schmidt by domination with a finite constant times the ordinary one, so these uses of trace Hölder apply.
+
+After dividing by the original partition trace, the log cost of replacing the norms by the \(1/n\) powers of **normalized** pattern expectations is at most
+\[
+       \frac{\#\{\text{occupied strips}\}}{n}
+         \left(\log A_{nrd}-\frac{n}{a}\log A_{P d}\right)
+              \le C r P^2 .
+\]
+Here \(A\) uses this direction. Use the secant estimate in (796) and
+\((1-n/a)\log A_{P d}\le C r P^2\).
+The same calculation applies on replacing any of the other transverse lengths by \(nr\), since they stay comparable to \(P\). Iterate over the four axes. Each step raises the new bounds to power \(1/n\) per occupied strip and has at most \(n+1\) such strips in each current calculation. Consequently the total log normalization loss is at most \(C r P^2\).
+
+At the end each original occupied cell has its own fully repeated pattern on the cube of side \(nr\), raised to power \(1/n^4\). Compress by (268) or directly in each direction by
+\(\operatorname{Tr}(D D^*)^{n/2}\le(\operatorname{Tr}D D^*)^{n/2}\).
+The final unnormalized integral is the \(2r\)-cube reflected integral raised to \((n/2)^4\). Its normalization after the \(1/n^4\) root costs at most \(e^{C r^3}\) by (610), as the ordinary large cube is above bulk. This proves (885), including for cells far from the origin whose positions are chosen independently among the complete cells.
+
+### A moving record spanning most of a cell in two coordinates
+
+**PROVED.** In a single such \(r\)-cell suppose a record and its entire range of motion are inside the central intervals of radius \(C_0 U\) in \(x,y\), \(U\ge1\). In the other two directions its projection can occupy the whole cell except for margins \(L\) at the two ends. Take \(r\ge 100 L\), \(L\) a sufficiently large fixed multiple of \(U\) depending on \(C_0\) and the prescribed \(L_*>0\). For motion along \(x\) in a fixed interval of length at most \(C_0 U\), use the filters of (795), of coefficient absolute sum at most one and cancellation of degrees through \(n\). For the resulting test \(J\) the analogue of (806) is
+\[
+                 [J]_r\le \exp(C_* r^3)
+                             (e^{-L_* n}+e^{-c_* U d}).            \tag{886}
+\]
+The constants are independent of \(r/L\). The assertion includes motion along \(y\) by interchanging \(x,y\).
+
+We give the uniformity check. In (647) on physical periods \(2r\), for displacement in a direction with unused arc at least \(r/4\), it is enough that the two **normal** gaps have length at least \(\tau\), \(4\le\tau\le r/4\). The strip of holomorphy can then have physical width \(c\tau\) and the bound on it is \(e^{C r^3}\). To see this use \(D=r d\). In (649)–(653) the gap \(G\) is a fixed large multiple of \(D\), the original normal width is at most \(2D\), and the unused fraction is bounded below. All the comparison traces in those steps can use length scales comparable to \(r\). Their costs are at most \(e^{C r^3}\), independent of \(\tau\), since the actual small normal gaps have not yet been used. In the interpolation after (653) use damping \(a=\tau/r\) and retain a fraction at least \(c a\) of the large-damping estimate. Indeed the other endpoint at \(a/2\) uses only the ordinary leading-normalized power sum there by contraction. The log of that sum is at most \(C r^3\), by decreasing to a fixed short physical power as in (345). The same applies to the two sums used in passing to variation, decreasing a fixed positive physical length a little if necessary for rounding. Thus the coefficient of the frequency in (647) is at least \(c\tau/r\), as asserted after conversion to physical length. This argument uses the fixed unused fraction in the **motion** direction.
+
+Now carry out the proof of (771) with displacements of mirror groups along \(y\) by amounts in \([0,L/16]\), and then between \(L/32\) and \(L/16\). In the normal direction of each grouping the two arrays are separated by at least \(L\), including the two directions in which most of the cell can be occupied. In \(y\) the groups have the required unused arc. With all the parameters in the latter interval the zero record is alone in \(y\) with gaps at least \(cL\), since its \(y\)-span is at most \(2C_0 U\). The other \(y\)-cell is remote. Apply the preceding strip estimate to motion in \(x\), which also has the unused arc. In the expansion of the filtered product this gives the Taylor error \(e^{C r^3}(C U/L)^{n+1}\) on the zero copy, and the other coefficients have absolute sum at most one per copy. To move the group parameters back to zero the interpolation and disk steps of (791) are in the variables scaled by \(L\), with widths bounded below, a fixed number of disks and mesh \(1/(Ld)\). Their power losses are independent of \(r/L\), with mesh error \(e^{-c Ld}\) after division by the common upper bound. Choosing \(L/U\) sufficiently large and taking the fixed reflected root proves (886).
+
+
+### Filtering products in many cells
+
+**PROVED.** For the moment let \(F\) be a product of bounded tests, of modulus at most one, one per occupied cell of a grid as above. There are at most \(k\) such cells. Each test is on the near reads in its cell, also allowing fixed enlargements for shells. Use
+\[
+          U\ge b,\qquad L=C_* U,\qquad
+                 C k L\le r\le 2C k L
+\]
+with \(C\) a sufficiently large absolute constant, rounding \(r\) to a multiple of four. Assume the common \(x,y\) coordinates are central as in (886), and take margins \(2L\) in the remaining axes. We suppose \(P\ge C k r\). This will be automatic in the nontrivial range. We explain below the choice of the grid, with its remainder in a large gap. Write \(F_z\) for the simultaneous translate on the unit grid and form the filter
+\[
+         H_z=\sum_u c_u F_z(u),\qquad
+           \sum |c_u|\le1,\qquad \sum c_u u^i=0\quad(0\le i\le n)
+\]
+in one of the common spatial directions as in (886). We take \(n\ge1\). For any prescribed \(L_*>0\), with the choices of constants made correspondingly, and \(n\le c_* U d\), the following exponential moment bound holds for real coefficients:
+\[
+ \log\mathbb E_Q e^{\sum_z t_z H_z}
+       \le e^{C_* k r^3}\left(P^2+\sum_z t_z^2+
+                              e^{-L_* n}\sum_z |t_z|\right).      \tag{887}
+\]
+We will use just a bounded number of possible values of the motion constant \(C_0\). A test may depend in an arbitrary joint way on **all** the near readings assigned to its cell.
+
+To prove (887) first consider any subset of positions whose cell lists are disjoint in a common grid as in (885). There is a small issue of filters of products, since the different cells in a list all move by the **same** \(u\). Use polynomial interpolation in \(u\) for a single cell's test \(G(u)\), considered as a function on its whole set of link variables with the motion in the reading. On a fixed containing interval of length comparable to \(U\) write \(P_i G\) for interpolation in \(i+1\) nearly equally spaced mesh nodes, \(0\le i\le n\). We can include that interval in the original choice of the support margins and \(C_0\). Take \(c_*\) small. The interpolation coefficient absolute sum at each point of the interval is at most \(C_1^{i+1}\) by the factorial bound used after (791), independently of \(L/U\). Decompose for each mesh displacement
+\[
+           G(u)=P_0G(u)+\sum_{i=1}^n(P_i-P_{i-1})G(u)
+                                    +(G-P_nG)(u).
+\]
+Give the last term index \(n+1\). At index \(i\ge1\) a term is a filter annihilating degrees through \(i-1\), with coefficient absolute sum at most \(2C_1^{i+1}+1\). The index-zero term is bounded by one. Hence by (886), first prescribing a sufficiently large decay and then requiring \(n\le c_* U d\), every term \(G_i\) satisfies
+\[
+                  e^{C r^3}[G_i]_r
+                          \le e^{C_* r^3} e^{-(L_*+2)i}.
+\]
+Use a larger constant for the first indices. The left side here includes the per-cell normalization charge of (885).
+
+Expand these decompositions in the product for one position. All terms of total index at most \(n\) are polynomials of degree at most \(n\) before the signed sum in \(u\), so they vanish pointwise in \(H_z\). In every surviving term the total index exceeds \(n\). Apply (885) after this cancellation in every list, with the absolute sums of the coefficients \(c_u\). The sum over the indices within each list costs at most \(e^{-L_*n}(\sum_{i\ge0} e^{-2i})^k\) after removing the per-cell constants. Consequently, on any such subset \(J\),
+\[
+            \left|\mathbb E_Q\prod_{z\in J} H_z\right|
+               \le e^{C r P^2}
+                    \left(e^{C_* k r^3}e^{-L_* n}\right)^{|J|}.
+                                                                    \tag{888}
+\]
+This explains why taking a much larger analytic radius at each increase of \(k\) is unnecessary.
+
+Here is a grid and grouping that permit the use of (888). On each circle choose a point in a largest gap between the \(k\) centers, leaving distance at least \(P/(3k)\) to them, allowing rounding. In \(x,y\) put the common intervals in the middle of one cell. In each other coordinate vary the offset of the length-\(r\) grid over a period to avoid all centers within \(2L+b+C_2\) of any end, where \(C_2\) covers the shell enlargements. The excluded fraction is at most \(C' k(L+b+C_2+1)/r<1\) with the chosen constants. These choices are made on the lifts cut in the large gaps. The unused remainder, of length less than \(r\), can be placed in the corresponding gap by starting with the first chosen grid point after the cut. This does not split any reading. Increase \(C_0\) and \(L/U\) for the fixed enlargements whenever needed.
+
+Under unit translations split the positions in each coordinate into \(O(k)\) intervals of length at most \(P/(20k)\), then by residue modulo the integer \(r\) on each interval. In one such class the translated readings, with their assigned cells, fit in a common incomplete grid. Indeed take the translated cut and grid of one member, and lift the displacements of the others to multiples of \(r\) in this short interval of differences. The cells with reads never approach either end of the grid because of the margin \(P/(3k)\) at the original cut and \(P\ge C k r\). The same holds across a wrap by using these lifts. Within a class split further so that the cell lists are disjoint. The graph joining two positions whose lists share a cell has degree at most \(C k^2 (1+r)^4\), by fixing a pair of centers that can share a cell and counting unit-grid translates. Greedy coloring suffices. The number of classes in total is polynomial in \(k,r\).
+
+In a class repeat the proof of (796) using (888) in the expansion of the linear factors. The extra \(e^{C r P^2}\) is paid just once in that expansion, including the bound on the empty term. Ordinary Hölder across classes and the uniform bound \(|H_z|\le1\) give (887), absorbing polynomial factors. All constants in its exponent are fixed independently of \(k\).
+
+
+### The frequency count in two axes
+
+**PROVED.** Take (887) in place of (796). For the tangential frequency projection \(\Pi\) in (794) of fractional size \(m_0\), the net argument there gives
+\[
+        \|\Pi H\|_2^2
+                 \le e^{C_* k r^3}(m_0+P^{-2}+e^{-L_* n}).
+\]
+For a unit Euclidean coefficient vector the deterministic shift in the tail bound is at most \(e^{C_* k r^3} e^{-L_* n}P^2\), and the variance factor is at most \(e^{C_* k r^3}\). Applying the same half-net and dividing by \(P^4\) gives this inequality with adjusted constants. No dimension in the two dispersed directions is removed from the count.
+
+The product \(F\) has total width \(O(U)\) in the **normal** direction, whether \(x\) or \(y\). Therefore the proof of (797)–(802) in units of \(U\) applies verbatim to this \(F\). In particular, it uses the single insertion for the whole test in the normal transfer, after applying \(\Pi\) in the other three directions. It does not need the translated tangential positions within each projection sum to remain in their initial cells. In (799) one uses the last filter estimate on each side *before* tangential projection, with degrees at least \(n/2-1\). The extrapolation coefficient cost \(e^{C n}\) is independent of \(k\) and of \(L_*\) since the width used there is \(O(U)\). Choose \(n\) an even integer comparable to a sufficiently small multiple of \(\epsilon\log P\), then \(L_*\) sufficiently large to absorb the power losses. In all these choices take
+\[
+                      U=\max(b,C'_\epsilon(\log P)/d)
+\]
+large enough that the mesh inequalities on \(n\) hold. The result, for \(i=x,y\) and any displacement \(u\) on the mesh in direction \(i\), is
+\[
+ \boxed{\displaystyle
+       \|\Pi(I-T_i^u)F\|_2^2
+           \le e^{C_\epsilon k^4 b^3}P^\epsilon
+                               (1+|u|)(m_0+P^{-2}).}             \tag{889}
+\]
+Here and in using the estimate we can prescribe an arbitrarily small positive exponent in place of \(\epsilon\). Indeed \(k r^3\le C_\epsilon k^4 U^3\), and \(C_\epsilon k^4(C'_\epsilon(\log P)/d)^3\) is at most an arbitrarily small multiple of \(\log P\) by increasing the threshold constant in (884). If the required \(P\ge C k r\) fails, the final bound (884) can be taken trivial by increasing constants. To see this, in the nontrivial range \(k^4 b^3\le C\log P\) and \(U^3\le b^3+C_\epsilon(\log P)/k^4\), so \(k r\) is bounded by a fixed power of \(1+\log P\). A finite range of \(P\) can be absorbed. As in (807) the choices of the cell and filter constants are made before the cutoff threshold.
+
+Let \(F\) be the product of near functions in this grid. Keep the full opposite slab \(\mathcal A\) with fixed clearance in the sense of (803). We have
+\[
+           \|\mathbb E_Q[F-\sigma_s F\mid\mathcal A]\|_2
+                  \le e^{C_\epsilon k^4 b^3}P^{-1/2+\epsilon}.
+                                                                    \tag{890}
+\]
+In fact (538) applies to the simultaneous translate of the product. The near support fits in the time band enlarged by \(b+O(1)\), sufficient even after the averaging over \(|j|\le P/32\). Split off fractional parts of the two shift coordinates and use (889) with just the time band in the tangential projection, as at (803). For the integer parts take dyadic time band \(h\) as there and split by
+\[
+          \lambda\le
+         \max(|1-e^{\mathrm i k_x}|,|1-e^{\mathrm i k_y}|)
+                             <2\lambda ,
+\]
+ignoring the common zero where the multiplier vanishes. Choose an attaining normal axis. The time and the other one of these two spatial axes now cost at most \(m_0\le C(h/P)\lambda\). The last spatial frequency is unrestricted. Average (889) over integer \(1\le u\le\lceil8/\lambda\rceil\). It bounds the squared projection on this band by
+\[
+            e^{C_\eta k^4 b^3}P^\eta
+                              (h/P+P^{-2}/\lambda)
+\]
+with \(\eta>0\) arbitrarily small. Use the squared time averaging multiplier \(C/h^2\), the bound four for the squared shift multiplier, and sum. The only extra loss compared with (803) is \(O(\log P)\) since the \(h/P\) term is constant over the spatial bands. This proves (890).
+
+### Passing from products to all joint tests
+
+**PROVED.** To include arbitrary tests of the raw records, use the grid groups above. In each occupied cell take the joint near variable \(W_i\) of all its specified reads and a shell \(Z_i\) around the union of their boxes, as after (687), using the distance to the nearest center in that cell. There are \(j\le k\) occupied cells. The margins ensure disjoint neighborhoods including shells for different cells. The fixed enlargements needed in (886) were allowed for this purpose. Given the shells, the \(W_i\) have independent conditionals, also independent of the remote record, by the finite Gibbs rule. This uses the actual readings and any overlaps *within* a cell. The same conditionals apply when the second slab is shifted. Use (890) with the shell tests, so the signed difference \(\mu\) of the two laws on the shells and the remote record satisfies
+\[
+      \left|\int G(y)\prod_i f_i(z_i)\,d\mu\right|\le D_0,
+      \qquad
+       D_0=\min(2,e^{C_\eta k^4 b^3}P^{-1/2+\eta})
+\]
+for all real factors of modulus at most one. We use local coordinates \(z_i\) for the shells and \(y\) for the remote record in this integral.
+
+Here is a product version of (817). For any fixed \(A\ge2\) there exist probability references \(p_i\) on the individual \(W_i\) spaces such that in the real Hilbert spaces \(L^2(p_i)\) the conditional densities
+\(v_i(z_i)=dQ(W_i\mid Z_i=z_i)/dp_i\) satisfy
+\[
+          \boxed{\displaystyle
+          \mathbb E_\pm\prod_{i=1}^j\|v_i(Z_i)\|^A
+                              \le \exp(C_A k b^3).}              \tag{891}
+\]
+The two shell joint marginals agree. A proof via high individual moments and ordinary Hölder could lose uniformity in the number of factors. Instead we use the same entropy optimization as at (817) on a **product** of candidate priors.
+
+Write \(Z=(Z_i)\), \(W=(W_i)\), and for a tilt \(R\) of their ordinary joint law write \(D_Z,D_c,D\) as at (818). We claim
+\[
+          \sum_i I_R(W_i;Z_i)
+                       \le C_\gamma k b^3+D_c+\gamma D            \tag{892}
+\]
+for every \(\gamma>0\). Use the two intermediate shells \(C_i,D_i'\) within each of the disjoint neighborhoods, between \(W_i\) and \(Z_i\), as in (675)–(687). Use the nearest-center radial coordinate **within** the group. Under the ordinary law, after \(Z\) the three steps are conditionally independent across groups, with kernels \(Q(D_i'\mid Z_i)\), \(Q(C_i\mid D_i')\), \(Q(W_i\mid C_i)\) respectively. This follows because the shells are closed separators in disjoint regions. For the tilt lifted by true conditioning, the sum over groups of the charges for comparing the last two steps in these marginal chains to their own ordinary kernels is at most \(D_c\). Indeed at each step the full reference kernel is a product, and the divergence chain rule and convexity permit dropping all the other groups from conditioning. The two charges bound the sum over the groups of \(I_R(W_i;Z_i)-I_R(C_i;D_i')\) by the proof of (818).
+
+The bound for \(\sum_i I_R(C_i;D_i')\), averaged in the choice of shells, is \(C_\gamma k b^3+\gamma D\). To detail the uniformity, grow a separate pair of histories for each group as in (394)–(396). The fixed original tilt on \(W,Z\) is exterior to every local comparison in these histories. For the initial level the sum of site counts is at most \(C_m k b^3\) by the annuli in (687). For every subsequent level \(h\), use the **union** of the possible source sites for all groups in the estimate for (578), with full-cube (391) as in (675). The neighborhoods that could be used by different groups are disjoint and a site has only one group and the same polynomial bound on local pin patterns. The union has size \(C k b^3 d_h^4\) at most. The independent uniform shell radii use each source with probability at most \(C d_h^{-1+2\xi}\). The colors on this union need only separate by \(20 d_h^{-1+2\xi}\), hence the coefficient on \(D\) after summing over sources at that level is still \(C b_h^C d_h^{-1+10\xi}\), with no \(k\) factor. This uses the product risk bound for every subset of a color and the entropy inequality **once** on that color. The histories themselves need no joint pinning across groups, since the conditional comparison at each site can use its own pin pattern in the proof of (391). The remaining summable term is at most \(C b_h^C k b^3 d_h^4 e^{-c d_h^\xi}\). Take the initial level sufficiently late for the indicated \(\gamma\), as in (818). This proves (892) for large cutoffs. For any earlier finite list simply use the finite Gibbs log bound with the intervening collars, as for (818). Equivalently condition on the separating links, with total number \(O_m(k b^3)\), and delete their touching terms for the product comparison.
+
+For the minimization first partition just the \(W_i\)'s, keeping the exact shells. Inequality (892) passes to those partitions by lifting by likelihood. With \(a=A/2\), \(r_i(\cdot\mid z_i)\) the partition conditionals, minimize
+\[
+      J=\mathbb E_{Q_Z}\prod_i K_i(Z_i)^a,\qquad
+             K_i(z_i)=\sum_{u}\frac{r_i(u\mid z_i)^2}{p_i(u)}
+\]
+over the product of the probability simplices. Strict positivity gives an interior minimum on positive cells. Tilt the shell marginal by the integrand divided by \(J\), and conditionally use the product of \(r_i^2/(p_i K_i)\). As in (817) the derivative in each \(p_i\) gives \(R_{W_i}=p_i\). In particular the conditional law of each \(W_i\) in this tilt depends only on \(Z_i\), so
+\[
+           \log J=a\sum_i I_R(W_i;Z_i)-2a D_c-D_Z .
+\]
+Using (892) with \(\gamma\le 1/a\) proves the desired bound. At each finite geometry all the shell conditional densities of the full records are continuous and strictly positive in the Haar coordinates. Take the weak limits of the individual references as after (818). There are only finitely many factors in each limiting argument. Lower semicontinuity of each nonnegative integral of the squared density and Fatou applied to the product give (891). This argument avoids asserting that the shell variables are independent before conditioning.
+
+Now a joint test of \(W,y\) of modulus at most one is a measurable family \(g(y)\) of vectors of norm at most one in \(\bigotimes_i L^2(p_i)\). The difference of its expectations is
+\[
+              \int\Big\langle\bigotimes_i v_i(z_i),g(y)\Big\rangle
+                                                        \,d\mu .
+\]
+Project first onto arbitrary finite-dimensional subspaces increasing to the individual Hilbert spaces. In these subspaces let \(G_i\) be independent standard real Gaussian vectors. The inner product of the projected vectors equals the Gaussian expectation of
+\[
+         S_0(y)\prod_{i=1}^j S_i(z_i),\qquad
+         S_0(y)=\Big\langle\bigotimes_i G_i,g(y)\Big\rangle,\qquad
+         S_i(z_i)=\langle G_i,v_i(z_i)\rangle .
+\]
+The \(2A\) norm in Gaussian probability of \(S_0(y)\) is at most \(C_A^j\). To verify it, integrate in one vector first. The conditional norm is at most \(C_A\) times the Euclidean norm of the coefficients. The \(L^{2A}\) norm of that Euclidean norm is at most the Euclidean norm of the individual \(L^{2A}\) norms by the triangle inequality for the squared norm. Induct, ending with the Hilbert norm of \(g(y)\). The other \(j\) Gaussian variables are independent at fixed shell arguments, and each has \(2A\) norm at most \(C_A\|v_i(z_i)\|\). Thus by Cauchy–Schwarz, (891), and \(\|v_i\|\ge1\) before projection, the joint \(A\)-th moment under either law and the Gaussian vectors of
+\[
+                         \prod_{i=0}^j\max(1,|S_i|)
+\]
+is bounded by \(e^{C_A k b^3}\).
+
+Round each displayed factor up to a power of two and keep the tuples whose product of rounded factors is at most \(T\ge1\). On the discarded tuples the integral in absolute value after Gaussian averaging costs at most \(e^{C_A k b^3}T^{1-A}\), since rounding costs at most \(2^{j+1}\) in the product. On the retained tuples use the product-test bound at each Gaussian realization. For a given list of dyadic exponents \(l_i\ge0\) every restriction is on its own variable, so the cost is at most \(D_0\,2^{\sum l_i}\). The sum over \(2^{\sum l_i}\le T\) is at most \(D_0 T^2 2^{j+1}\), by summing \(2^{-\sum l_i}\). These bounds are dimension independent. Pass to the Hilbert-space limit by dominated convergence of the inner products, using (891).
+
+For \(0<D_0<1\) take \(T=D_0^{-1/(A+1)}\), obtaining \(e^{C_A k b^3}D_0^{1-2/(A+1)}\). The zero case follows by sending \(T\to\infty\), and the remaining case needs only the trivial bound. Choose \(A\) sufficiently large and \(\eta\) sufficiently small in (890). This proves (884). \(\square\)
+
+**PROVED scope.** The dimension in the two unconstrained directions enters only by the actual number of patches and the need to put the near record inside the near band. In particular (884) has a power rate in \(P\) for fixed \(k,b\) regardless of the distances in those directions. The proof of (889) still uses confinement in the normal direction of the transfer, and (890) uses a second such direction in the band count. Removing both restrictions requires a further argument.
+
+<a id="noisy-slice"></a>
+
+## Resolving the erasure density by observations with added noise
+
+**PROVED.** The following test for the residual pressure uses just the **unconditional** law of one plane in a fixed-cutoff infinite state. It gives an obstruction if that residual is positive. Write \(\eta,X=X_0,D_L,V=L^3\) as in (721)–(737) and \(s=\lim_j J_\eta(j)\). Use the actual unblocked Wilson field at fixed positive coupling. Constants here may depend on the cutoff and the group. No weak-field assumption is used.
+
+On every spatial link at time zero add independent group heat noise of duration \(u\ge0\). The generator on a link is the sum of squares of an orthonormal set of invariant derivatives for a bi-invariant metric. Write \(Y(u)\) for the resulting entire plane, \(p_L(u)\) for the density of \(Y_{D_L}(u)\) against product probability Haar, and
+\[
+           H_L(u)=\operatorname{sym}\nabla^2\log p_L(u)
+\]
+for the symmetric second derivative matrix in these frames. The symbol \(H_L\) in this section refers only to this matrix. Denote its eigenvalues, with multiplicity, by \(\lambda\). There is a constant \(C\) such that
+\[
+ \boxed{\begin{split}
+          H_L(u)&\ \ge -C I,\\
+   \sup_L\int_0^\infty \frac1V\,
+             \mathbb E\sum_\lambda\lambda^2\,du &\ \le C .
+ \end{split}}                                                     \tag{893}
+\]
+There is the following implication. For \(U<\infty\) use
+\[
+ T_U(K)=\liminf_{L\to\infty}
+       \int_0^U\frac1V\mathbb E
+                \sum_{\lambda>K}\lambda(\lambda+C)\,du,\qquad K\ge1 .
+\]
+Suppose for **each** \(U<\infty\) there are \(K_l\ge1\) for all sufficiently large integers \(l\), with
+\[
+      T_U(K_l)\le C_U e^{-l},\qquad
+                         \sum_l K_l^{-1}=\infty .                 \tag{894}
+\]
+Then \(s=0\). In particular it suffices to have an integrated positive eigenvalue tail \(T_U(K)\le C_U\exp[-c_U K/\log(2+K)]\), using \(K_l=A_U l\log(2+l)\) for large enough \(A_U\). It even suffices to have these bounds for one attaining state in (722) to conclude \(a_\infty=0\) at this cutoff. By (893) a bounded integrated second moment already holds. I do **not** have (894) for the Wilson law.
+
+**PROVED, prediction formula.** In the following expectations use the same joint field for the observations and for the remote data. For a link at spatial base zero let the force be the vector of derivatives, in its link argument, of the sum of the log Wilson factors incident on the link, evaluated **before** adding noise. Let \(F_0\) concatenate these vectors for the three outgoing spatial links. It depends on finitely many links including ones away from the plane. It is uniformly bounded at fixed coupling. Use \(B_j=\mathcal A_j^+\) for the entire remote half-space beginning at \(j\) as in (709), \(j\ge2\). Define
+\[
+ \begin{split}
+   r(u)&=\lim_{j\to\infty}\lim_{L\to\infty}
+                V^{-1}I(Y_{D_L}(u);B_j),\\
+   M(u)&=\lim_{j\to\infty}\mathbb E\left|
+       \mathbb E(F_0\mid Y(u),B_j)-\mathbb E(F_0\mid Y(u))\right|^2.
+ \end{split}
+\]
+Then
+\[
+ \boxed{\begin{split}
+      &r(0)=s,\quad M(0)=0,\quad 0\le r(u)\le C e^{-cu},\\
+      &r(u)-r(v)=\int_u^v M(w)\,dw\quad (0\le u<v),\\
+      &s=\int_0^\infty M(u)\,du .
+ \end{split}}                                                     \tag{895}
+\]
+In particular if there is a positive erasure density, at some strictly positive noise durations **one local force** must be predictable better with access also to arbitrarily remote fields. The noise here is an instrument in the proof, independent of all the history kernels. One may run this test without constructing any of those kernels.
+
+### Finite heat calculations
+
+**PROVED.** Use the derivative \(D_a f(x)=\frac{d}{dh} f(\exp(h a)x)|_{h=0}\), the frame ranging over all links under consideration and a fixed orthonormal Lie basis on each. In this convention the noise can be put on the right. We include details of the semigroup facts needed. For any finite list the matrix-entry polynomials of degree at most \(n\) in the faithful realization and its conjugate coordinates span a finite-dimensional space preserved by all frame derivatives. On it solve the heat equation by exponentiating the matrix of \(\Delta=\sum D_a^2\). Solutions agree for nested spaces. Constants are unchanged and the maximum principle gives positivity and uniform-norm contraction. Indeed at a spatial maximum every second directional derivative along these curves is nonpositive, and one may subtract \(\epsilon u\) to apply this observation at a first crossing on a bounded time interval. These polynomials are uniformly dense by Stone–Weierstrass. Extension gives positive probability kernels by the representation of positive functionals on a compact space. Translation invariance on both sides follows from invariance of the sum of squares under the orthogonal adjoint action. Thus the kernel is right multiplication by an independent group element, and product on separate links by the polynomial tensor formula. It is symmetric for probability Haar since all \(D_a\) are skew under integration. In particular the same operator evolves densities. It commutes with all frame derivatives on smooth functions by differentiation of translations, or by the right-noise formula.
+
+For a smooth initial density \(p\) all fixed orders of spatial differentiation of the convolution are continuous, also at \(u=0\), by the right-noise formula and strong continuity on continuous functions from polynomial approximation. The identity
+\[
+                p(u)=p(0)+\int_0^u \Delta p(w)\,dw
+\]
+follows by testing on polynomials, using symmetry, integration by parts and the finite-dimensional equation, then density of the tests. This argument also applies to the derivatives. These facts suffice for all finite differentiations below.
+
+Condition, optionally, on \(B_j=b\) and write \(q_b(u)\) for the corresponding noisy density on the finite set of links. Before noise, conditioning on all other links gives a product Haar density proportional to the product of incident Wilson factors. Its log has individual derivatives bounded by a constant at every fixed order, and its symmetric Hessian as a matrix is bounded on both sides by \(C I\) in quadratic forms. Each plaquette uses a bounded number of links and each link occurs in boundedly many plaquettes. Integration of this conditional density over the other links, and the independent right multiplications, gives \(q_b(u)\) or \(p_L(u)\). These mixtures are smooth with strictly positive lower and finite upper bounds at every fixed size, uniform in \(b,j,u\) at that size. The score, meaning the vector of first derivatives of log density, is the conditional mean of the original forces on the indicated links given the observed links, also given \(B_j\) for \(q_b\). This follows by differentiating the mixture. The symmetric Hessian of a log mixture is the posterior mean of the component log Hessians **plus** the posterior covariance of the component scores, by differentiating twice. In particular both log Hessians are bounded below by \(-C I\). All individual scores are uniformly bounded independently of the size.
+
+For positive densities \(q,p\) undergoing this heat flow put \(f=\log p,\ g=\log(q/p)\), and \(v_a=D_a g\). Direct differentiation and integration by parts give
+\[
+ \begin{split}
+     \frac{d}{du}D(q\|p)&=-\int q |v|^2,\\
+     \frac{d}{du}\int q |v|^2
+       &=-2\int q\sum_{a,b}|D_b v_a|^2+
+                       4\int q\,v^\top(\operatorname{sym}\nabla^2 f)v .
+ \end{split}                                                       \tag{896}
+\]
+To verify the first identity, integrate \((\Delta q)g-q\,\Delta p/p\) and use \(\Delta p/p=\Delta f+|\nabla f|^2\). For the second, subtract the log equations to obtain
+\[
+        \partial_u g=\Delta g+2\nabla f\cdot\nabla g+|\nabla g|^2 .
+\]
+Here \([D_a,\Delta]=0\). In differentiating a scalar product of two gradients, one can change each \(D_aD_b\) to \(D_bD_a\) on the two terms together. The commutator coefficients are antisymmetric in the paired indices \(b,c\) by invariance of the metric, and they contract with a symmetric tensor. Thus
+\[
+   \partial_u v_a =\Delta v_a+
+           2\nabla\log q\cdot\nabla v_a+2\sum_b (D_b D_a f)v_b .
+\]
+Integrate the derivative of \(q |v|^2\). The terms involving \(\nabla q\) cancel, and only the symmetric part of the last matrix contributes. This proves (896), with the full nonsymmetric square in the dissipation. In particular choosing \(p=1,\ q=p_L\) and integrating proves (893) by the initial score bound and the inequality between the symmetric and full matrix norms.
+
+**PROVED uniform entropy bound.** Every single-link conditional density given the other noisy links, with or without \(B_j\), is in \([c,C]\). Condition further on all other original links. The single-link Wilson conditional satisfies this by bounded incident cost and keeps it after convolution. Mixtures preserve the bounds. On the compact connected group with this metric the probability Haar variance of a smooth function \(a\) is bounded by \(C\int|\nabla a|^2\). For example write the variance as one half the integral of \(|a(x)-a(yx)|^2\) over independent Haar \(x,y\). Join \(1\) to each \(y\) by a path of uniformly bounded length. Such paths exist since products of an open exponential ball exhaust the compact connected group and a finite product already covers it. Integrate along a path, apply Cauchy–Schwarz and integrate first over \(x\), which gives the same bound for each \(y\). For a single-link density in the above interval the divergence to Haar is at most the variance of the density by \(\log a\le a-1\), hence at most \(C\) times its Fisher integral \(\int a|\nabla\log a|^2\). Chain rule and conditioning each link on **all** others instead of just its predecessors upper bound the total divergence by the sum of those single-link conditional divergences. The conditional scores in the varied link are exactly the corresponding components of the full score. Thus for \(q=q_b\),
+\[
+            D(q\|1)\le C\int q|\nabla\log q|^2 .
+\]
+The initial left side is \(O(V)\). The first identity of (896) now gives \(D(q_b(u)\|1)\le C V e^{-cu}\), uniformly in \(b\). Averaging and subtracting \(D(p_L(u)\|1)\) proves the stated bound on the normalized information.
+
+
+### The two limits and the tail test
+
+**PROVED.** For fixed \(j,u\), the normalized entropy of the noisy cube with or without conditioning on all \(B_j\) has a limit by tiling, as in (723). Indeed the divergence against the product reference, averaged over the same conditioning variable, is superadditive over disjoint cubes and bounded per site. Thus the normalized information has a limit, which is nonincreasing in \(j\). At zero noise the \(j\)-limit is precisely \(s\) by (708) at \(j\) and (723). The first identity of (896), averaged over \(b\) with \(q=q_b,\ p=p_L\), gives the loss of this normalized information on \([u,v]\) as the integral of
+\[
+        m_{L,j}(w)=\frac1V \mathbb E
+          \left|\nabla\log\frac{q_{B_j}(w)}{p_L(w)}
+                                         (Y_{D_L}(w))\right|^2 ,
+\]
+where the notation inside the norm means the gradient of the log ratio evaluated at the indicated argument. This is bounded by a constant independent of \(L,j,w\). It is also the spatial average of the gains in squared prediction norms for the local forces by the mixture formula. At fixed \(j,w\), for each such prediction the limiting norm with all \(Y(w)\) is approached from below by using centered observation cubes increasing to the full plane, by convergence of increasing orthogonal projections. For sites a fixed distance inside \(D_L\) the corresponding norm is between that for the centered cube at this distance and the one with all observations. Use stationarity and then increase this distance to get convergence of the average. The argument works separately with and without \(B_j\). Enlarging \(j\) decreases the limiting gains to \(M(w)\) by convergence of decreasing projections. At \(w=0\), (733) applies to the latter projections, so \(M(0)=0\). Bounded convergence on every finite interval and the exponential bound just proved now give all of (895). The projection formulas here involve no interchange of the two limits.
+
+For the second identity of (896) write \(H=H_L(w)\) at the observed value and
+\[
+        A=\mathbb E\big[v v^\top\mid Y_{D_L}(w)\big],
+        \qquad v=\nabla\log(q_{B_j}/p_L)
+\]
+at the same argument and time. The mean of \(v\) given this observation is zero. Apply the Hessian mixture identity to \(p_L\) as a mixture of \(q_b\)'s. The lower bound on their log Hessians gives
+\[
+                           0\le A\le H+C I .                       \tag{897}
+\]
+Consequently the positive contribution to \(m'_{L,j}\) in (896) is bounded by
+\[
+             4K m_{L,j}
+             +\frac4V\mathbb E\sum_{\lambda>K}\lambda(\lambda+C) .
+\]
+Indeed take an orthonormal eigenbasis of \(H\) and bound the diagonal entries of \(A\) for the upper tail by (897). The other entries on the diagonal are nonnegative. Integrate with the exponential factor from the scalar differential inequality, take \(L\to\infty\) along a subsequence approaching the lower limit for **that** \(K,U\), and then increase \(j\). This gives for every \(0\le u\le v\le U\)
+\[
+       M(v)\le e^{4K(v-u)}\big[M(u)+4T_U(K)\big].                 \tag{898}
+\]
+There is no subsequence choice in \(M\).
+
+One unconditional regularity fact is \(M(0+)=0\). Indeed \(M\) is the difference of the limiting squared prediction norm with the extra remote field and the squared prediction norm \(N(u)\) without it. Both are nonincreasing by adding more noise and using the semigroup property. Also \(N\) is lower semicontinuous, as a supremum of continuous squared prediction norms using finite observation cubes. For these norms continuity follows by convolving the bounded force-weighted densities and ordinary densities, with the positive lower bound at fixed size. The former are smooth initially by the finite Gibbs rule and smoothness of the force. Thus \(N\) is right continuous, and \(0\le M(v)\le M(0)+N(0)-N(v)\) for \(v>0\). For the proof under (894) all that is needed is that a level cannot be crossed upwards by a jump from either side. This follows directly from (898) under (894), by first fixing \(K_l\), letting the interval shrink, then sending \(l\) to infinity. No continuity in the falling direction will be used.
+
+Suppose now (894) holds and \(M(v)>0\) somewhere in \([0,U]\). For sufficiently large \(l\), let \(t_l\) be the infimum of the times in \([0,v]\) with \(M\ge e^{-l}\). For any two successive such levels, (898) shows there can be no upwards crossing by a jump, as just explained. Explicitly, take a sequence from the defining set approaching \(t_l\) from above or equal to it. Use (898) with first time \(t_l\), take the limit and then \(K=K_a,\ a\to\infty\), to get \(M(t_l)\ge e^{-l}\). Thus \(t_l>0\). Approach from below to obtain the reverse inequality. In (898) with \(u=t_l,\ v=t_{l-1}\) take \(K=K_{l+b}\), where the fixed integer \(b\) makes \(4C_U e^{-b}\le1/2\). We get
+\[
+                 t_{l-1}-t_l\ \ge\
+                     \frac{\log(e/(1+1/2))}{4K_{l+b}} .
+\]
+This contradicts the bounded length of the interval by (894). Hence \(M\) vanishes, and (895) gives \(s=0\). \(\square\)
+
+
+<a id="observed-residual"></a>
+
+## The residual after taking the cutoff limit, on the actual observation mesh
+
+**PROVED.** The noisy test has a version for the residual of (347) and (829) **after** the cutoff limit. One extra feature is a nonzero interval of noise strengths on which a growing strip loses exponentially little information per spatial volume. This uses the multiscale hypotheses. Write \(\xi\in(0,1/10)\), fix it, and use a sufficiently late fixed \(m\). Use physical units and take \(N_i\to\infty\). Suppose
+\[
+ \begin{split}
+       &a_{N_i}(a)\longrightarrow a_*(a)
+                      \quad\text{at each fixed multiple of four }a\ge4,\\
+       &s_*=\lim_{a\to\infty} a_*(a),\qquad
+                       a_{N_i}(p_i)\to s_*,
+       \qquad p_i\to\infty,\qquad M_{\min,i}/p_i\to\infty .
+ \end{split}                                                       \tag{899}
+\]
+The top parameter at cutoff \(N_i\) in all these quantities is the one of the scheduled \(p_i\)-cube, the hypothesis of representation with S is in force, and the rectangle uses the steps of this cube. Under the common top convention one can **always** do this on a subsequence. Use the uniform bound (345) at fixed positive sizes from (397) and diagonal extraction. With the first line fixed, increase the scheduled \(p_i\) sufficiently slowly by diagonal selection. There is no analogous selection claim here for varying top.
+
+Take a further subsequence giving a translation-invariant local limit \(\nu_m\) on the full space-time observation grid. This uses compactness on countably many sites. Include in the convergence the predicted centers of the last noises and their scalar parameter, passing to a convergent subsequence of the latter in its compact band. The noises given these centers are independent also in the limit, by testing on finite lists and continuity of the translated noise densities. Thus one can work with these additional variables in the proof. The test below ultimately involves only the law \(\nu_m\).
+
+Let \(A_w\) denote all links at \(m\) based at times \(|t|\le w\), with independent additional group heat noise of duration \(u\) applied once, denoting the resulting record by \(A_w(u)\). Use \(B_j^m\) for the **unchanged** level-\(m\) field on \(t\ge j\), \(j>w+2\) integral. Define
+\[
+      r_{m,w}(u)=\lim_{j\to\infty}\lim_{L\to\infty}
+            L^{-3} I_{\nu_m}\big(A_w(u)_{[0,L)^3};B_j^m\big)
+                                                                    \tag{900}
+\]
+using integer \(L\). For absolute constants relative to the fixed hypothesis data and \(\xi\), put
+\[
+       u_m=d_{m+1}^{-5\xi},\qquad
+       w=C_0 R d_m^{-1+2\xi}\quad(R\ge1),
+\]
+where \(C_0\) is sufficiently large and \(w\) may be rounded up to the observation mesh. Then
+\[
+ \boxed{\displaystyle
+  s_*-C\exp(-c R d_{m+1}^{\xi})\le r_{m,w}(u)\le s_*
+                                 \qquad(0\le u\le u_m).}         \tag{901}
+\]
+The upper bound holds at every \(u\ge0\). In particular for every such fixed \(m\)
+\[
+        \lim_{w\to\infty}r_{m,w}(u)=s_* \qquad(0\le u\le u_m).
+                                                                    \tag{902}
+\]
+Thus \(s_*\) is recovered in a **single** infinite observed field, first using any fixed strip and taking the distant future, then widening the strip. Taking \(R=1\) also shows how to recover it with physical strip widths tending to zero when the observation level itself increases. These statements do not replace the full records in (900) by an arbitrary bounded number of local tests.
+
+### Stability of the local comparison under noise on the observed links
+
+**PROVED.** On the finite geometries, replace the final output at \(m\) on the entire torus by its heat-noised value. It is enough to work with this law for a lower bound on the information in (900), by adding the extra independent noise also to the finite target record. With \(h=m+1,\ d=d_h\), the final noise density \(n\) at identity is now \(n_u\), its heat evolution. It is still a conjugation-invariant translated density, preserving all step symmetries. For \(0\le u\le u_m\),
+\[
+       \sup_g|\log n_u(g)-\log n(g)|
+                    \le C(1+b_h)^2u=:\epsilon_m(u).              \tag{903}
+\]
+Indeed the original log density is a constant minus the scalar noise parameter times the smooth price. Its Laplacian and squared gradient are bounded in absolute value by \(C(1+b_h)^2\). Hence \(|\Delta n|\le C(1+b_h)^2 n\), and applying the positive heat operator and integrating the log derivative proves (903). The price is a class function and invariant under inversion. The heat operator preserves these properties by the adjoint invariance and bi-invariance used above.
+
+We check the comparison (390)–(391) as used for (834), for this changed last kernel. At \(h>m+1\) the measured value is a further lower level and nothing changes in the comparison given \(U_{h-1}\). At \(h=m+1\) supply as \(V\) the changed final output. Keep **all original trial maps**, also for this step. Their relative density formula (120) is a change of variables. In \(L=\log W-\log v\) only \(W\) changes, by addition to its log of
+\[
+            \sum_e\log\big[n_u(V_e\widehat V_e^{-1})
+                                  /n(V_e\widehat V_e^{-1})\big],
+\]
+where \(\widehat V_e\) is the prediction including the tags selected by the forward uniforms. Use the grid and tables of (226). Each summand has the same read bound as the old noise log term. For any change in one exchange cell or its whole fixed neighborhood \(\mathcal N_x\), the change in the added sum is bounded by
+\[
+       \delta_m=C(1+b_h)^2 d_h^{4\xi}u_m=o_m(1).                 \tag{904}
+\]
+Indeed all the affected last bonds are within \(O(\rho)\) of the neighborhood by (158) with (226), and there are at most \(C(1+\rho d_m)^4\le C d_h^{4\xi}\) such bonds. Use (903). This estimate holds for every mixed choice of two input arrays, off the same null sets as in (120). The same count covers the number of last outputs needed in the local **read** of \(m_x,g_x\) in (121)–(123), after bounded enlargement of the neighborhood.
+
+For clarity, apply the costly-exchange proof of (390) with its two thresholds fixed sufficiently small, first choosing the allowed bad-probability base as small as needed for the path count. The active-edge estimate for noncostly cells is unaltered, using the new \(L\). For a costly cell its product-input risk is bounded by the original risk at half the change threshold by (904). Its conditional TV risk from product is at most the original \(g_x\) plus \(e^{\delta_m}-1\), since the conditional weight in that neighborhood changed by a log oscillation at most \(\delta_m\). One uses (161) for the old weights with the correspondingly smaller thresholds, which was proved for arbitrarily small fixed thresholds in the stated order of choice.
+
+Here is the averaging detail for those risk comparisons. For any separated list of \(a'\) individual risk tests with a common pattern of pins, their values on a sample use only \(C a' d_h^{4\xi}\) of the last outputs. Conditional on all earlier-generated data through the predictors, those outputs are independent, the rest can be integrated out, and the likelihood ratio on this list is at most \(e^{C a' \delta_m}\) by (903)–(904). This also applies to functions using inverse input coordinates, because the trial tables are unchanged and the local read bound includes the inverse maps. Thus after expansion by the old small thresholds and indicators of (161), the product estimate for either type of individual risk on disjoint neighborhoods in a common residue class is still \(v^{a'}\) with \(v>0\) as small as needed, for \(m\) sufficiently late. Indeed the old bound uses (161) and the transfer to the large box in (148), with the same offset and local pin patterns. The additional factor has base tending to one. The errors \(e^{\delta_m}-1\) enter as an extra small constant per factor. This estimate is on a **single history**, with the new observations. Conditional independence of the interiors given the initial and exterior data for the new \(L\) still follows from the same read radii. Therefore the product-of-conditional-means argument in (391) and its path count apply as written with adjusted constants. In particular on the actual rectangles, with the required neighborhoods fitting, the expected risk in (390) at one source is at most \(C e^{-ck}\), \(k\) as in the proof of (834). The log-ratio cost for one unpinned group in (395) retains its polynomial bound by (903). This proves the stability assertion. It does not require an effective-action representation of the field with the extra noise.
+
+### Moving the two planes into a short strip and a distant strip
+
+**PROVED.** Fix \(m,R,w,u\) as in (901). Take two such full strips on the finite boxes centered at zero and at an integer \(j'>10(1+w)\), fixed while \(i\to\infty\). On each side recover a spatial raw slice at its center by the histories of (394)–(395). The separation need not be half a period. At \(h>m\) use physical scale \(R d_h^{-1+2\xi}\) in place of \(u\) in (389), reserving \(u\) here for the added heat. The nested widths \(C_3 R d_h^{-1+2\xi}\) fit starting at \(m\) by taking \(C_0\) large, exactly as in (834). With \(i\) large, these **fixed** physical neighborhoods fit in the reference and all larger geometries. There is no change of law for this estimate, only the indicated observation channel. Thus one may keep the planes fixed and need no averaging over locations. The increase in information per spatial volume at level \(h\) is bounded by
+\[
+       C b_h^C R d_h^{3+2\xi}\exp(-c R d_h^\xi).
+\]
+This counts the sites in the two windows and uses (390), (395), (226) and the stability just proved. Summing gives \(C\exp(-c'R d_{m+1}^\xi)\) by geometric growth, absorbing the prefactors. The two raw slices have information at least \(\log A_{p_i d_{N_i}}\) by the unequal-separation version of (343). Data processing through the final history reads proves the finite lower bound of (901), with this log trace divided by the spatial volume replacing \(s_*\). The bound also holds when the second strip is observed without the additional noise.
+
+For a finite interval of the remote observation, enclose both read sets in raw windows with two gaps \(g_1,g_2\). For large \(i\) the second gap tends to infinity in physical units. The first gap can be taken to tend to infinity as the starting time of the remote observation increases, at fixed \(m,w\). The upper bound of (343) for two windows, now with unequal widths and gaps, is
+\[
+                \log A_{g_1}+\log A_{g_2}-\log A_{p_i d_{N_i}} .
+\]
+Indeed each internal window is multiplied by the square roots of the diagonals of the two gap powers at its respective ends. The resulting integral is at most \(\sqrt{A_{g_1} A_{g_2}}\) by the operator norm of the internal power. This proves the bound by the same divergence comparison, and data processing applies also to observations using the additional heat noise.
+
+Pass to the local limit at each fixed list of time bands. By (719)–(720) each of the three required spatial entropies per volume converges to the one in \(\nu_m\). The same proof applies to extra independent heat on any chosen links, since the local conditional last-noise bounds persist and the additional channel can be included within the cells in (718). The windows are fixed in this passage, so every read margin is fixed as well. By (345) and (899), the lower bound tends to the one in (901). For the upper bound take the second gap at least the first, and use any fixed multiple of four shorter in physical length than the first gap to estimate both traces by monotonicity. This gives the upper \(2a_*(a)-s_*\) for such \(a\), independent of how long a **fixed finite** remote interval is taken.
+
+For each of these finite remote intervals the resulting information rate is also the one obtained by retaining the **entire spatial extent** of that interval as conditioning, as in (723). The same chain and tiling proof works for the observed variables by their bounded conditional densities. Extending the remote interval to the full future commutes with the rate on the near spatial boxes. Indeed the conditional entropy rate on the near side is the infimum over near cube sizes of the normalized conditional entropy given the full remote list. The infimum over remote widths can be taken in either order, using increasing conditional projections for each fixed near box. Consequently the upper bound still holds for the full future. The lower bound uses just one strip inside it with an appropriately large fixed \(j'\). Finally increase \(j\) and \(a\), and use the limit defining \(s_*\). This proves (900)–(902). \(\square\)
+
+
+<a id="observed-hessian"></a>
+
+### A necessary large positive Hessian tail on the observation mesh
+
+**PROVED.** Use the state and widths of (899)–(902) at one sufficiently late fixed \(m\). Now \(p_{L,w}(u)\) is the **unconditional** density of \(A_w(u)_{[0,L)^3}\) in this state. Denote by \(\lambda\) the eigenvalues of the symmetric second derivative of \(\log p_{L,w}(u)\) evaluated at the observation. For a fixed sufficiently large \(C_m\),
+\[
+ \boxed{\displaystyle
+       \lambda\ge -C_m,\qquad
+       \int_0^\infty L^{-3}\mathbb E\sum_\lambda\lambda^2\,du
+                                            \le C_m(1+w).}        \tag{905}
+\]
+For any \(\alpha>0\) and finite nonnegative \(A\), put
+\[
+ T_w(K)=\liminf_{L\to\infty}
+     \int_0^{A\log w} L^{-3}\,\mathbb E
+       \sum_{\lambda>K e^{-\alpha u}}\lambda(\lambda+C_m)\,du ,
+                            \qquad w\ge2 .
+\]
+There is \(A_m<\infty\) such that the following holds with \(A=A_m\) or larger. If \(s_*>0\), for **every** \(B>0,\ \alpha>0\) there is \(b>2\) such that for all sufficiently large \(w\) there is an integer \(l\) with
+\[
+ \boxed{\displaystyle
+          2\log w\le l\le b\log w,\qquad
+          T_w(B l)>\tfrac18 e^{-l}.}                              \tag{906}
+\]
+In fact \(B l\) can be replaced by \(B l\log(2+l)\) on allowing the upper endpoint to be \((\log w)^b\), and this latter assertion only needs testing the levels
+\(\lceil 2\log w\rceil\le l\le\lfloor(\log w)^b\rfloor\).
+Consequently a bound of the following kind on even an unbounded sequence of widths suffices for \(s_*=0\), for any fixed \(\alpha>0\) and \(C_1<\infty,\ c_1>0\),
+\[
+                   T_w(K)\le C_1 w^{C_1}
+                            \exp[-c_1 K/\log(2+K)]
+                          \qquad(K\ge1).                          \tag{907}
+\]
+For the last implication take \(B\) sufficiently large, since \(B l\log(2+l)/\log(2+B l\log(2+l))\ge B l/2\) for large \(l\) with \(B\) fixed. There is also an **unweighted** version of (906), shown below. I have not obtained (907) or another tail bound sufficient to give \(s_*=0\).
+
+**Proof.** Condition on the last predicted centers, with the extra noise added after the last step. Every density before adding extra noise is a mixture of products of translated positive noises with parameters in a fixed compact positive band. The same facts about scores and log Hessians as before (896) follow directly with constants depending on \(m\), even with the whole remote \(B_j^m\) supplied. Indeed the near final noises are conditionally independent of the remote observations given the centers, also in the limiting law. Use as force the derivatives in the near link argument of the log of its translated last-noise density evaluated before adding extra heat. No assertion about Gibbs conditionals of the observed field is needed. There are \(O_m(1+w)\) force components per spatial unit cell. Formula (896) with reference one proves (905), and the entropy estimate after (896) gives
+\[
+                 r_{m,w}(u)\le C_m(1+w)e^{-c_m u}.               \tag{908}
+\]
+Write \(M_w(u)\) for the analogue of \(M\), with the vector of **all** these forces at the unit cell and the same conditioning as in (900). For each fixed width the limiting argument of (895) works verbatim up to the value at zero. It gives
+\[
+ \begin{split}
+      r_{m,w}(u)-r_{m,w}(v)&=\int_u^v M_w(y)\,dy,\\
+                         \int_0^{u_m} M_w(y)\,dy
+                                          &\le C_m e^{-c_m w}
+ \end{split}                                                       \tag{909}
+\]
+by (901), adjusting \(C_m,c_m\) at fixed \(m\). One can always use the real parameter \(R\) in that formula for large \(w\), without changing the list of times. The exponentially small bound replaces the condition \(M(0)=0\) used on the raw plane.
+
+Repeat the derivation of (898) with threshold \(K e^{-\alpha u}\) in the positive contribution at time \(u\). The pointwise eigenvalue bound by (897) works for every nonnegative threshold. We obtain for \(0\le u\le v\le A\log w\)
+\[
+ M_w(v)\le
+       \exp\!\left(4K\int_u^v e^{-\alpha y}dy\right)
+                             \big[M_w(u)+4 T_w(K)\big].           \tag{910}
+\]
+The same argument allows \(\alpha=0\). Choose \(A_m\) large enough that the right side of (908) at \(A_m\log w\) tends to zero. If \(s_*>0\), (909) gives a starting time \(u_*\in[0,u_m]\) with \(M_w(u_*)\le C'_m e^{-c_m w}\) and a later time \(v_*\le A\log w\) with \(M_w(v_*)> w^{-1}\) for large \(w\). For the latter use (901), (908) and the first line of (909).
+
+First suppose \(T_w(K_l)\le e^{-l}/8\) at each of the indicated consecutive levels from \(a=\lceil2\log w\rceil\) to an integer \(h\), with \(h=o(w)\), and \(K_l=B l\). Write \(t_l\) for the infimum of times in \([u_*,v_*]\) with \(M_w\ge e^{-l}\). Even without a continuity statement there is the bound
+\[
+                \int_{t_l}^{t_{l-1}} e^{-\alpha y}\,dy
+                       \ \ge\ c/K_l\quad(a<l\le h),\qquad
+                 c=\tfrac14\log(e/(1+1/2)).                     \tag{911}
+\]
+Indeed \(t_l>u_*\) for large \(w\), since otherwise use (910) from \(u_*\) to times in the defining set decreasing to \(u_*\), obtaining \(e^{-l}\le M_w(u_*)+e^{-l}/2\). Take start times just below \(t_l\) and finish times in the defining set at level \(l-1\) approaching \(t_{l-1}\). The start value is less than \(e^{-l}\) and the finish value at least \(e^{1-l}\), so (910) gives (911). This proof only uses the specified thresholds.
+
+The integral summed over the intervals on the left is at most \(1/\alpha\) for \(\alpha>0\). With \(h=\lfloor b\log w\rfloor\) the sum on the right tends to \((c/B)\log(b/2)\) by ordinary integral comparison. Choose \(b\) sufficiently large to contradict the bound. This proves (906). With \(K_l=B l\log(2+l)\) and \(h=\lfloor(\log w)^b\rfloor\), the sum tends to \((c/B)\log b\) instead, proving the stronger assertion. This completes the proof. \(\square\)
+
+**PROVED unweighted obstruction.** In the definition of \(T_w\) take \(\alpha=0\), \(A=A_m\). If \(s_*>0\), for sufficiently small \(B>0\) depending only on \(m\) and the fixed constants, for every sufficiently large \(w\) there is a level
+\[
+         2\log w\le l\le \sqrt w,\qquad
+                          T_w(B l)>\tfrac18 e^{-l}.              \tag{912}
+\]
+Otherwise (911) sums on the left to at most \(A_m\log w\), and on the right to \((c/(2B)+o(1))\log w\), a contradiction. Here even the unscaled eigenvalue threshold has to grow at least logarithmically with strip width. These are necessary failures of upper-tail estimates in the event of positive residual density. They concern second derivatives of ordinary smoothed marginals. They give no positive lower bound on \(s_*\) itself.
+
+
+<a id="face-grid"></a>
+
+## The entropy on a grid of planes and the information in a distant shell
+
+**PROVED.** The residual in (737) also has a characterization on **solid four-dimensional boxes**. For this result use fine units, a fixed positive finite Wilson coupling and an arbitrary translation-invariant infinite Gibbs law \(\eta\). No representation assumption is needed. Use probability Haar entropy, nonpositive, as in (723). Write \(h_4\) for the bulk entropy per site. Write \(h_i\) for the entropy per three-dimensional lattice site of the tangential links in one plane normal to \(i\), \(J_i\) for (721) in that direction and \(s_i=\lim_j J_i(j)\). In fact the values agree between the axes by (708) and the diagonal symmetries. We keep the indices to exhibit the different faces.
+
+Use a rectangular grid box
+\[
+      D=\prod_{i=1}^4[0,L_i],\qquad V=\prod_i L_i,\qquad
+      A_i=V/L_i,\qquad A=\sum_i A_i,\qquad S=\sum_i s_i A_i .
+\]
+The lengths are integral and tend to infinity. For a closed box or face take all links with both endpoints in it. Let \(W\) be the closed box record, \(B\) the union of the eight faces' records and \(W^\circ\) the remaining links of \(W\). In particular a normal link entering the box from a face can belong to \(W^\circ\). Then
+\[
+ \boxed{\begin{split}
+        H(W^\circ\mid B)
+           &= h_4 V-\sum_i(h_i-s_i)A_i+o(A),\\
+        e(D)&:=H(W)-h_4 V-\sum_i h_i A_i ,
+           \qquad -o(A)\le e(D)\le S+o(A),\\
+        R(D)&:=2\sum_i h_i A_i-H(B)= S-e(D)+o(A).
+ \end{split}}                                                     \tag{913}
+\]
+Thus \(R(D)\), up to \(o(A)\), is the total correlation of the eight faces after assigning every shared link to just one face. The \(o(A)\) here only requires \(\min_i L_i\to\infty\).
+
+For the next formula take **bounded aspect ratios**, \(L=\min_i L_i\), and \(E\) the full exterior of an enlarged box containing \(D\) with clearance tending to infinity and side lengths \(O(L)\). We include all exterior links, with either boundary convention if the clearance condition holds. Then
+\[
+             \boxed{\displaystyle
+        I(W;E)=I(B;E)=S+e(D)+o(A).}                              \tag{914}
+\]
+The same applies to a separating layer of this enlarged box, including just its tangential face links. In particular,
+\[
+               S-o(A)\le I(W;E)\le 2S+o(A).
+\]
+On cubes, subarea information from even one such shell on an unbounded sequence of sizes is **equivalent** to zero residual in the given state. A shell whose side is a fixed multiple greater than one of the box side suffices. This result does not give subarea information.
+
+### Entropy of all the face records
+
+**PROVED.** Draw every plane at coordinate a multiple of \(L_i\) in direction \(i\) for all \(i\). Let \(\mathcal G\) be the links lying in one or more of these planes. We use the entropy per period cell of their joint field, denoted \(H_{\mathcal G}\). Assign links by their bases in half-open cells. The limit over increasing cubes of cells exists by rectangular subadditivity and translation invariance under cell shifts. For example upper bound the normalized entropy by tiling with any fixed rectangle of cells and paying the boundary error, then take the infimum. All entropy changes from adding or removing \(k\) links have absolute value at most \(C_\beta k\), even given other disjoint links, by the finite Gibbs rule and mixing the one-link conditionals. Thus there is a finite lower bound per cell and the boundary estimates for fixed \((L_i)_i\) are valid.
+
+We claim
+\[
+              H_{\mathcal G}
+                         =\sum_i (h_i-s_i)A_i+o(A).              \tag{915}
+\]
+For just the \(i\)-planes the entropy per cell is \((h_i-J_i(L_i))A_i\). To see this, first take the entropy per spatial volume in coordinates other than \(i\) for a fixed number \(n\) of successive planes. By (708) they are a stationary Markov chain of entire planes. By (723) the rate is
+\[
+                         h_i+(n-1)(h_i-J_i(L_i)).
+\]
+Use that conditioning on the whole preceding list reduces to conditioning on its last plane. The subsequent limit after dividing by the number of planes gives the formula in cells since the infima in the different axes commute. To add these four entropy upper bounds, assign any multiply counted link to just one family. This costs at most \(C_\beta\sum_{i<k}V/(L_iL_k)=o(A)\) per cell by the link count at face intersections. Apply subadditivity. Taking the minimum length to infinity gives the upper bound in (915).
+
+For the lower bound fix an integer \(b\), and then a distance \(r\) larger than \(2b\). In each face in the half-open convention keep a tiling of three-dimensional \(b\)-cubes of tangential links by base. Discard the parts within \(r+3\) of any crossing, also a margin of at most \(O(b)\) for fitting. Thus per cell in family \(i\) we keep
+\[
+             A_i-O\!\left((1+b+r)\sum_{k\ne i}
+                                      V/(L_iL_k)\right)
+\]
+plane sites for large enough \(L\). The tiles have disjoint link lists. Every other link of \(\mathcal G\) off the tile's own plane is at distance at least \(r\) from the tile, apart from links that are themselves in its own plane, since also the parallel planes are distant. In the entropy chain for any finite set of these tiles, condition further for each tile on the whole remainder in its own plane and all links at distance at least \(r\). The entropy per site of this tile with these data is the directional version \(c_{b,r}^i\) of (824). This is a lower bound for its chain contribution divided by \(b^3\). The union of all discarded sites and repeated edges has cost \(o(A)\) per cell at fixed \(b,r\), using the one-link estimate. Take the entropy rate and then the minimum spacing to infinity, giving
+\[
+         H_{\mathcal G}\ge\sum_i c_{b,r}^i A_i-o_{b,r}(A).
+\]
+By (824), increasing \(r\) first and \(b\) second gives \(h_i-s_i\) for each coefficient. This proves (915).
+
+### The two entropies of one box
+
+**PROVED.** The assignment by half-open cells puts exactly one copy of \(W^\circ\) in each cell off \(\mathcal G\). Given the entire grid these copies have independent distributions, each the finite conditional law of its own box given \(B\). In fact every plaquette touching a nongrid link is in its closed box. A plaquette cannot meet nongrid links of two different boxes. Apply the finite Gibbs rule to any finite union of interiors and condition down to the grid. Even without using the whole infinite grid one can count entropies on finite unions of closed boxes by including their whole faces. The excess boundary link count relative to the half-open convention is negligible in the limit over cell counts at fixed side lengths. It follows that
+\[
+                    h_4 V=H_{\mathcal G}+H(W^\circ\mid B).
+\]
+This proves the first line of (913).
+
+Here are details of a lower bound on the **unconditional** box entropy. In one direction \(i\) with the other lengths fixed, the increments in closed-box entropy as the integer length grows from zero are nonincreasing. The new links are the next tangential slice with the intervening normal links. Translate their list to a common placement. The past closed box used for conditioning is then increasing. Thus the entropy at \(L_i\) is at least the entropy of the zero face plus \(L_i\) times the limiting entropy per unit length as this length tends to infinity. The assertion also holds for the entropy already divided by lengths in some other axes and taken to infinity there. Indeed apply the inequality on finite boxes and pass to the limits. The leading rates commute by rectangular subadditivity applied to complete cells in the infinite axes, with a negligible end-face error. More explicitly, in the still finite axes keep both ends. In the axes being taken to infinity assign by bases, dropping the extra end faces at cost bounded by a constant times their sizes. Those rates are infima of the ratios on rectangles using this assignment. This verifies the stated passage to the limits also with one of the remaining lengths zero.
+
+Apply this lower bound successively in each of the four axes to the **limiting rate term** left by the preceding step. The terminal term is \(h_4 V\). Each face contribution, with preceding infinite directions restored by multiplying by their original lengths, is at least
+\[
+                   h_i A_i-C_\beta\sum_{k\ne i} V/(L_iL_k).
+\]
+Indeed omit the possible edge extras on the far ends of the still bounded directions at that cost. The half-open tangential record's entropy per site is at least its full entropy rate by subadditivity, also upon taking any of the earlier directions to infinity. This proves \(e(D)\ge-o(A)\).
+
+For the upper bound, subadditivity over the faces and their ordinary three-dimensional rates give \(H(B)\le 2\sum_i h_i A_i+o(A)\), using again an assignment of multiply occurring links and the edge count. Each assigned face has entropy \(h_i A_i+o(A_i)\) by tiling. Thus also the total correlation of those lists agrees with \(R(D)\) to \(o(A)\). Adding the just-proved conditional entropy of the interior gives \(e(D)\le S+o(A)\), and subtracting it gives the asserted relation for \(R(D)\). This proves (913). \(\square\)
+
+
+### How much a distant shell knows
+
+**PROVED.** By the finite Gibbs rule \(B\) screens \(W^\circ\) from \(E\), so \(I(W;E)=I(B;E)\). We have
+\[
+                  H(B\mid E)=2\sum_i(h_i-s_i)A_i+o(A).           \tag{916}
+\]
+One direct proof is by the same conditional tiling lower bound as in (915), since \(E\) avoids the \(r\)-neighborhood of the tiles for all sufficiently large \(L\). This uses fixed \(r,b\) before increasing them. For the upper bound condition each face just on \(E\) and use subadditivity. A face in direction \(i\) is contained, up to edge extras, in a plane cube \(C\) of side \(O(L)\) with the complement on that plane lying in \(E\), by the aspect and enlargement bounds. Use as conditioning just the plane outside \(C\). Its conditional entropy for the entire \(C\) is at most \((h_i-s_i)|C|\) by (737). Subtract off the conditional entropy of the complement of the face **in** \(C\) given the face and the exterior of \(C\) on the plane. Tiling this complement by \(b\)-cubes, conditioning each also on the rest of the plane, bounds the subtracted term below by
+\[
+                 c_b^i (|C|-A_i)-O_{\beta,b}(L^2)
+\]
+as in (825). Here \(c_b^i\to h_i-s_i\), \(|C|\) counts plane sites and we used half-open face lists by base. The adjustments on the edges still cost \(o(A)\). Increasing \(b\) proves the upper bound in (916). The lower bound works for any smaller far record. A tangential shell of an enlarged box suffices for the upper information conclusion with equality to \(o(A)\), because given that shell the finite Gibbs rule inside is independent of everything farther out. Apply the lower information bound with the entire outer region starting just beyond that shell, and the upper bound with it included. Subtract (916) from the boundary entropy in (913). This proves (914). \(\square\)
+
+**PROVED interpretation.** If \(s_i=s\) in all axes, a cube of side \(L\) has \(A=4L^3\) in these formulas, counting only one face per axis. Thus even allowing arbitrary interactions among its eight faces, the missing condition \(s=0\) in (722) for an attaining state could be tested by \(I(W;E)=o(L^3)\) on just these solid cubes at a fixed ratio of sizes. A bound of order \(L^3\) alone is automatic at fixed cutoff by the Gibbs rule. A positive \(s\) would require a positive coefficient at **every** fixed enlargement factor. Both alternatives are compatible with (913)–(916).
+
+
+<a id="no-residual"></a>
+
+# Zero residual thermal trace density after the cutoff limit
+
+**PROVED under the represented hypotheses with S.** Here is a further result on (345)–(347), (827)–(829) and (899). Use the coupling of a represented reference cube for the auxiliary Wilson tori at each cutoff. It can also be the literal common top in the question given the stated representation. Write \(d=d_N\) and \(a_N\) as in (345). Then, using multiples of four for the outer limit,
+\[
+          \boxed{\displaystyle
+              \lim_{p\to\infty}\limsup_{N\to\infty} a_N(p)=0.}   \tag{917}
+\]
+The reference periods can vary with \(N\), with all the bounds as in (610), (612). In particular this result applies along any of the subsequences giving \(s_*\) in (899), and \(s_*=0\). By monotonicity it also gives \(a_{N_i}(p_i)\to0\) along every joint sequence \(N_i,p_i\to\infty\) (with lattice time lengths), using the top parameter for that member throughout the definition of \(a_{N_i}\). This is a **density** defined using infinite spatial volume. At a fixed finite cutoff the assertion \(\lim_{p\to\infty} a_N(p)=0\) is left open in this proof.
+
+**PROVED mechanism.** We use two analytic continuations and a comparison of time circles. If the density had a positive residual, testing a spatial displacement \(u\) across a much smaller time gap would have a strictly positive exponential rate **per spatial volume**, even inside an interval of space. The first continuation transmits that bound to much larger time gaps \(t\), losing a factor of order \(u/t\). The second continuation is in displacement, for that same spatial interval on a suitably chosen longer time circle. A loss linear in \(u/t\) down to arbitrarily small positive \(u/t\) is incompatible with the complex bound and the normalization at zero displacement. All costs for the second continuation must be proportional to the volume in the **tested interval**. Charging the whole, potentially much longer, spatial circle would not suffice.
+
+The result uses no uniform bound on a correlation length. In particular (917) alone does not bound \(\log A_{P d}\) on spatial side \(P\) by a constant.
+
+## Notation and the contrary hypothesis
+
+**PROVED.** If (917) fails, pass to a subsequence of cutoffs giving limits \(a(r)\) on the countable set of times \(r\) divisible by four, with
+\[
+                          a(r)\downarrow s>0 .
+\]
+Indeed use the monotonicity of \(a_N\), the uniform bound (345), and diagonal extraction, taking values bounded away from zero at a sequence of increasing lengths first. We work along this subsequence, and any further subsequence. For each cutoff **all** boxes in the argument have its same top coupling. In particular the change of time period in an analytic function always has that convention. Use \(x\) for the direction of displacement, \(X\) for its circumference, \(Y,Z\) for the two spectator lengths, \(A=YZ\). The lengths here are physical. For the ordinary time trace set
+\[
+ \begin{split}
+       B(r)&=\log A_{rd}(Xd,Yd,Zd),\\
+       T_0&=T/\lambda_0 ,
+ \end{split}
+\]
+where \(T\) transfers in time on this spatial torus. We allow real positive powers with finite trace, using convexity of the log trace between integer powers. Thus \(B\) is nonincreasing. Subscripts on \(B\) specifying a different spatial circumference will be explicit.
+
+Use multiples of four for the large lengths unless a fine-grid or interpolated length is specified. With \(Y,Z\ge X\), (345) gives
+\[
+         |B(r)-X A a_N(r)|\le C r A\qquad(r\ge4)                \tag{918}
+\]
+on the grid. We use the same bound on interchanging the axes. In particular a power trace in **any** direction at physical power at least four has log bounded by \(C\) times the transverse physical volume when the other lengths are at least four. The constant can be taken independent of the geometry and cutoff by (610). For use with complex powers, the spectral series and this latter bound work also at real powers at least four, by monotonicity. Positive constants in this proof can depend on the represented bounds. Constants for lower bounds on rates are also allowed to depend on \(s\).
+
+Write \({\rm aff}(\mu,\nu)=\int\sqrt{fg}\) for two nonnegative laws or finite measures with densities \(f,g\) against a common reference. We will use two elementary rules.
+
+* If each of two laws is changed at cost \(D_2\le b\) as in (716), the new affinity is at most
+\[
+              e^{b/2}\,{\rm aff}(\mu,\nu)^{1/2}.                \tag{919}
+\]
+Indeed with the two new densities \(f',g'\), split the integrand as \((f'^2/f)^{1/4}(g'^2/g)^{1/4}(fg)^{1/4}\) and use Hölder. A cost before projection to a record suffices by conditional Jensen.
+* For holomorphic families of complex densities \(f_z,g_z\) with values in \(L^1\), the log of
+\[
+                  \int |f_z|^{1/2}|g_z|^{1/2}                    \tag{920}
+\]
+is subharmonic, with the convention \(\log0=-\infty\), also allowing an identically zero integral. One can use the reasoning at (850), or reduce to finite partitions as follows. Average each density onto an increasing sequence of finite partitions generating the record sigma-field. On a finite partition use the log submean inequality for each term and convexity of the log of a sum of exponentials. These integrals decrease by Cauchy–Schwarz and tend to (920) by \(L^1\) convergence and the square root inequality. On compact sets the logs are bounded above by the \(L^1\) bounds. The submean inequality passes by monotone convergence after subtraction from an upper bound, and upper semicontinuity follows by decrease. All the measure spaces to which we apply this rule have countable generators at a fixed cutoff. Also (920) is continuous under \(L^1\) convergence of both inputs, with error bounded by the sum of the square roots of the \(L^1\) errors times the corresponding square roots of the other \(L^1\) norms.
+
+### A short record at two nearly opposite times
+
+**PROVED.** We first derive a product comparison which remains useful when the observed time widths are **fixed** as the time circumference grows. Use the full spatial torus with sizes divisible by four. Write \(p\) for its time circumference, also divisible by four. Take two records of the level-\(m\) field with time centers at integral physical times and shorter separation at least \(p/4\), keeping time bases at distance at most \(16\) from each center. Denote their joint law by \(Q\), and take \(p\) sufficiently large. If
+\[
+                        \frac{B(p)}{X A}\ge s/2 ,
+\]
+then for a fixed sufficiently late \(m\), all \(N>m\),
+\[
+            \|\sqrt{Q}\|^2
+                   = \sup_{\pi_1,\pi_2}{\rm aff}(Q,\pi_1\otimes\pi_2)^2
+                   \le e^{-c_s X A} .                            \tag{921}
+\]
+Here and below norms with no subscript on the square root of a joint density are operator norms, with the product Haar references. The equality is the nonnegative-kernel variational formula used at (835). Singular parts in the candidate product cannot help.
+
+For the two recovered raw slices use any separation \(g\) in fine steps strictly between 0 and \(p d\). Their joint density has pointwise square root
+\[
+  e^{-B(p)/2}\sqrt{T_0^g(a,b)\,T_0^{p d-g}(a,b)}
+       \ \le\ \tfrac12 e^{-B(p)/2}
+                     \big(T_0^g(a,b)+T_0^{p d-g}(a,b)\big).
+\]
+Hence its operator norm is at most \(e^{-B(p)/2}\) by domination on absolute values. As in (343), for any tilt of these slices its mutual information plus its divergence to the true law is at least \(B(p)\), using twice the negative log affinity with the product of its own marginals. Thus equal gaps are unnecessary.
+
+Use the proof of (833) with \(L=1\), placing each of the recovered planes at the same fine-grid offset from its own center, uniform in \([-1,1]\) in physical units. For precision, the increase in information for a tilt by the two blocked observations of divergence \(D\), averaged over that offset, is bounded by
+\[
+                   C d_m^{-\theta}D+C X A e^{-c d_m^\xi}
+                \qquad (0<\theta<1-9\xi).                       \tag{922}
+\]
+Here we use the small exponent \(\xi\) of (226). To verify the volume in this estimate, all histories in (834) fit strictly inside their own observed widths at level \(m\) and are separated, with \(u=d_h^{-1+2\xi}\) at level \(h>m\). The possible pin patterns and the exponent \(k\ge c d_h^\xi\) are exactly as in (834), the count of colors is \(O((u d_h)^4)\), and the chance of using any fixed group is at most \(C u\). In the term independent of \(D\) count only groups in time ranges of bounded width about the two centers, at most \(C X A d_h^4\) groups. Thus (834) gives its last bound with \(L=1\), the denominator \(p\) removed from the first term and no extra \(p\) in the second term. Summing gives (922). The extension (612) allows the comparison on any of these tori even if the represented reference at this cutoff is larger. Their physical periods are divisible by four, so the repeated grids fit. This is the only use below of the reverse comparison inside the block sampling.
+
+By projection of the tilt divergence to the two recovered planes, followed by the increase-in-information bound, we obtain
+\[
+       B(p)\le I_R(A_1;A_2)+(1+C d_m^{-\theta})D
+                                       +C X A e^{-c d_m^\xi}
+\]
+for the two observed records \(A_1,A_2\). Use as tilt the normalized geometric mean with an arbitrary product law, as at (835). The divergence to that product dominates \(I_R(A_1;A_2)\), and the sum of the two divergences is twice the negative log affinity. Choose \(m\) sufficiently late so the additive error is at most \(s X A/4\), also taking \(R_m<1\). This proves (921).
+
+
+<a id="short-space-test"></a>
+
+## A spatial interval with many tests of a displacement
+
+**PROVED.** Fix \(w=128\). On the time circle of length \(2(j+w)\) take two **raw** records of width \(w\), centered at 0 and \(j\), with both endpoints of links inside their closed windows. In \(x\) take an interval of length \(l\), say \([0,l]\), likewise with both endpoints required. Keep \(Y,Z\) whole. Compare with reading the second record on the translate of that interval by \(u>0\), using identical relative coordinates. The law on the latter two lists and that on the former are denoted by \(Q_j(u),Q_j(0)\) respectively. Allow \(j,u\) on the fine grid, \(j>w\). The first time gap has length \(j-w\), the other \(j+w\).
+
+Use a large multiple \(t\) of four and an integer multiple \(n\) of \(t\), \(n\ge256t\), with \(l=n/64\) a multiple of four. Take \(X\ge 2n\), \(Y,Z\ge X\). We will choose these lengths in fixed ratios and increase \(t\), using the cutoff limit first. More explicitly, \(n/t,X/t,Y/t,Z/t\) will all be in a **finite** list chosen before \(t\), and \(X,Y,Z\) are multiples of four. We will use \(u\in[\delta t,t]\) for some arbitrarily small **fixed** \(\delta>0\). The positive constants \(\alpha,c_0\) in the next argument are independent of \(\delta\) and of the ratios. For all sufficiently large \(t\) and then sufficiently large cutoffs along our subsequence, we have
+\[
+ \log {\rm aff}(Q_j(0),Q_j(u))
+       \le -c_0 n A+\tfrac12\big[B(p')-B(2(j+w))\big],
+ \quad
+ \begin{cases}
+       \alpha u\le j\le2\alpha u,\\
+       j_0=4\lfloor j/4\rfloor,\quad p'=2(j_0+64).
+ \end{cases}                                                     \tag{923}
+\]
+Take \(\alpha<1/16\). We give the proof including the needed uniformity in the cutoff and the short width. In particular no shift of a blocked array through a non-mesh offset is used.
+
+Restrict the windows to the raw reads for the observations of (921) at centers 0 and \(j_0\), placing the \(x\)-cells as below. All their reads in time are within \([-20,j_0+20]\) since \(R_m<1\), so they fit the original windows and a common closed strip of length \(p'/2\). By (716)–(717), (919), it suffices to prove an affinity bound \(\exp(-2 c_0 n A)\) in the time geometry \(p'\). The spatial sizes are unchanged in this time comparison. Randomized sampling of the retained observations is a common projection in the sense of (919). We use \(j_0\) sufficiently large that the two centers have shorter separation at least \(p'/4\).
+
+Put \(r=4\lfloor u/16\rfloor\), so \(r\sim u/4\), and \(v=r A\). For time \(p'\) on circumference **\(2r\)** in \(x\) the hypothesis of (921) holds. In fact \(a_N(p')\ge 3s/4\) for all sufficiently late cutoffs at the fixed sizes, using convergence at finitely many lengths. The error bound in (918) per volume is at most \(C p'/r\), made small by choosing \(\alpha\) sufficiently small and then \(u\) large. We may decrease \(\alpha\) further below.
+
+### The cost of separating the spatial intervals
+
+**PROVED.** In an interval of length \(r\) take the pair of records at the levels and widths of (921), retaining only links with both \(x\)-endpoints in \([2g,r-2g]\) in local coordinates, where \(g\) is a large constant multiple of four to be fixed, and \(r>8g\). The same definition with either record alone will also be used. Let \(A_z\) be the padded \(x\)-transfer (362) with data \(z\) in the retained list. In this proof write \(w_0(z)=\|A_z\|_2\), using the Hilbert–Schmidt norm. For the pair use \(z=(a,b)\), while for the two single lists write \(w_1(a),w_2(b)\). These functions and the bounds below use only the strip, its time circumference \(p'\) and spectator sizes. They do not depend on its position.
+
+Here are the precise changes to (362)–(367). There are at most \(C_m v\) retained link variables, so the log factors in the pointwise comparison (362) can be taken to be \(C_m v\), with no factor \(p'\). The trace bound for the transfer along \(x\) at physical power at least four is \(e^{C p' A}\). In particular \(w_i\) is between \(e^{-C_m v}\) and \(e^{C_m v+C p'A}\) for \(i=0,1,2\), and the unpadded kernels have the same upper bound in Hilbert–Schmidt norm. Use \(H=C'_m v\) for a sufficiently large \(C'_m\) in (363), since \(p'\le r\) for the choices above. This gives the same relative approximation in (363) and
+\[
+                   \log D\le C p' A+4H/g ,
+\]
+now bounding the dimension by the normalized power trace at physical length **four**. In particular the lower measure bound \(\Delta=1/(4D^2)\) in (364) satisfies
+\[
+              \log(4/\Delta)\le C p' A+C_m v/g+C .              \tag{924}
+\]
+For a single list, integrate \(w_i(z) h_z\) with the notation of (364). The integral over \(\mu^2\) is at least \(w_i(z)\Delta/4\), whereas integrating also in \(z\) gives at most one. Indeed the integrated kernel \(A_z\) is the unobserved normalized transfer over \(r\), a contraction, tested against the unit vectors \(\sqrt{\sigma}\) at the two ends. Thus
+\[
+                 \int w_i\le4/\Delta\qquad(i=1,2).
+\]
+
+For the pair, with \(\sqrt{w_0}\) as the kernel from \(b\) to \(a\), we claim
+\[
+                        \|\sqrt{w_0}\|\le e^{-c'_s v}.           \tag{925}
+\]
+To see this, on circumference \(2r\) in \(x\) use both intervals, the second reflected. For the full two-list law on this torus the fourth power of the Schatten 4-norm of the pointwise square root is at most \(e^{-2c_s v}\) by (921) and the unit Hilbert–Schmidt norm. Omitting the margins in the two intervals increases this fourth power by at most a factor \(e^{C_m g A}\), by the last-noise bound as after (364). In the lower estimate for the retained fourth power before (367) use \(q=2,k=1\). In the notation there \(c_2=\|\sqrt{w_0}\|_4^4\). The estimate gives
+\[
+          c_2^2\,\exp[-C\log(4/\Delta)-C p' A]
+                      \ \le\ \exp[-2c_s v+C_m g A].
+\]
+Here the normalization loss uses the same \(x\)-trace bound. Reflection reverses the \(x\)-coordinates of the data for both lists and hence acts by separate measure-preserving bijections. Choose \(g\) sufficiently large in (924), then \(\alpha\) sufficiently small, and \(u\) sufficiently large. All the positive log errors divided by \(v\) can be made arbitrarily small since \(p'/r\le C\alpha+O(1/u)\). The operator norm is at most the Schatten 4-norm, proving (925) with a strictly positive \(c'_s\) that can be held fixed as those errors decrease.
+
+### A test in the given long interval
+
+**PROVED.** Use \(x\)-intervals of length \(r\) starting at spacings \(4\lceil u\rceil\) inside \([0,l]\), taking \(l\ge4t\). We have \(k r\ge c l\) for the resulting number \(k\) of full intervals since \(u\le t\) and \(r\sim u/4\). The \(k\) intervals and their translates by \(u\) are all disjoint on the circle. In the first experiment read both retained lists in each interval. In the second, read the first list in each interval and the second list in its translate, applying the forward rules in relative coordinates. Each is obtained by the same channel on the corresponding raw records. If \(u d_m\) is not an integer, this uses a translated fine input region and the same relative embedding for that channel. In a single \(x\)-strip, translation of the whole strip on the fine grid gives the identical insertion kernel in local coordinates. With \(g>R_m+2\) the inputs at distinct strips are disjoint, and the two temporal neighborhoods within a strip also use separate random inputs.
+
+In the true experiment the observed density is at most \(\prod_i w_0(a_i,b_i)\), and in the shifted experiment at most \(\prod_i w_1(a_i) w_2(b_i)\). This follows exactly as in the upper estimate of (368) by trace Hölder, with unobserved gaps giving contractions and the trace denominator at least one. There are at least two insertions in either experiment for the stated sizes. The affinity is therefore at most
+\[
+       \left(\|\sqrt{w_0}\|\,
+                        \sqrt{\textstyle\int w_1\,\int w_2}\right)^k
+                      \le e^{-c_s'' k v} .
+\]
+In the last step take the errors in (924) small enough relative to (925). Since \(k v\ge c n A\), this proves the shorter-circle estimate. Applying (919) as above proves (923). All estimates use the actual integer-grid experiments.
+
+
+<a id="time-slit"></a>
+
+## First continuation, in the time separation
+
+**PROVED.** Let \(0<\eta<1\) be small. We state which trace errors are needed. With \(B\) on the *full* spatial torus suppose
+\[
+ \begin{split}
+   B(\alpha\delta t/4)-B(2(t+w))&\le\eta n A ,\\
+   B(2(t+w))+B(2n-2(t+w))-2 B(n)&\le\eta n A .
+ \end{split}                                                       \tag{926}
+\]
+Take \(t\) large enough that \(\alpha\delta t\gg w+4\). We verify that these conditions can be achieved below. Write \(\mathcal Q_n(u)\) for the same raw records as in \(Q_t(u)\), at separation \(t\), now in a time circle of length \(n\). Under (926),
+\[
+       \boxed{\displaystyle
+        \frac1{n A}\log {\rm aff}(\mathcal Q_n(0),\mathcal Q_n(u))
+                    \le C\eta-c_1 u/t
+                       \qquad(\delta t\le u\le t).}              \tag{927}
+\]
+This holds on the fine grid for sufficiently large \(t\) and then sufficiently large cutoffs, with \(c_1>0,C<\infty\) independent of \(\delta,\eta,n/t,X/t\), when \(\eta\) is small enough. The threshold for \(t\) can depend on the already chosen constants, and the cutoff threshold can depend on all physical lengths.
+
+Here are details. Use the unnormalized two-window path law giving \(Q_j(u)\), in leading-power units and divided by \(\exp B(2(t+w))\), **the same denominator for all \(j\)**. In place of \(j\) allow complex \(\zeta\). Keep each width \(w\) with its internal Wilson path weight fixed, and use the gap factors
+\[
+                T_0^{d(\zeta-w)},\qquad T_0^{d(\zeta+w)} .
+\]
+Project to the two indicated readings, at displacement \(u\), with the same relative coordinates. Call the resulting complex density \(f_{\zeta,u}\). For \({\rm Re}\,\zeta\ge\alpha u/2\), it is holomorphic with values in \(L^1\) in a neighborhood of this half-plane and satisfies
+\[
+   \|f_{\zeta,u}\|_1
+       \le \exp\big(B(2({\rm Re}\,\zeta-w))-B(2(t+w))\big)
+       \le e^{\eta n A} .                                       \tag{928}
+\]
+For the first bound take moduli on the two gap kernels. The time-window kernels \(T_0^{dw}\) are nonnegative contractions, and the two kernels of moduli have Hilbert–Schmidt norms \(\exp(B(2({\rm Re}\,\zeta\mp w))/2)\). Apply trace Hölder around the circle. This also proves continuity of the bilinear map from a pair of Hilbert–Schmidt gap kernels to the projected \(L^1\) density. Their spectral expansions converge normally in Hilbert–Schmidt norm on slightly smaller positive half-planes here, proving the holomorphy. The second inequality uses (926).
+
+The function
+\[
+        v(\zeta)=\frac1{n A}\log
+             \int |f_{\zeta,0}|^{1/2}|f_{\zeta,u}|^{1/2}
+\]
+is subharmonic by (920), bounded above by \(\eta\). At real fine-grid points on the slit \([\alpha u,2\alpha u]\), (923) gives \(v\le-c_0+2\eta\). This includes the error from replacing the ordinary normalizer by the fixed one, also bounded using (926). On the *whole* segment \([5\alpha u/4,7\alpha u/4]\) we thus have \(v\le-c_0/2\) for sufficiently small \(\eta\) and large cutoff. Indeed Cauchy's derivative estimate in \(L^1\) in (928) gives an error at most \(C e^{\eta n A}/(d\alpha u)\) in each density between a segment point and a nearest grid point. The square root continuity estimate of (920) applies. This is why for this argument the physical sizes, however large, are chosen before the cutoff. The estimate is uniform in \(u\in[\delta t,t]\).
+
+Use the half-plane slit comparison in (597). To exhibit the constant, with \(b=\alpha u/2\) and \(I=[5\alpha u/4,7\alpha u/4]\), take
+\[
+          H(\zeta)=\frac{c}{|I|}\int_I
+                         \log\left|\frac{\zeta+y-2b}{\zeta-y}\right|\,dy .
+\]
+It is positive and harmonic in the open half-plane off the slit, zero on the vertical edge and tends to zero at infinity. By scaling and integrability of the logarithm one can take \(c>0\) absolute giving \(H\le1\) on the slit. Also \(H(t)\ge c'\alpha u/t\) by the real ratio \(1+2(y-b)/(t-y)\). The maximum principle gives \(v(t)\le\eta-(c_0/2)H(t)\). At \(t\) the fixed denominator is exact. The desired records are included in a closed time strip of length \(t+w\). By (716) and the second line of (926), the cost \(D_2\) of changing the time circumference from \(2(t+w)\) to \(n\) on that strip is at most \(\eta n A\). Apply (919) to conclude (927). \(\square\)
+
+
+## Choosing the time circle
+
+**PROVED.** Given \(\eta,\delta\), the two choices in (926) can be met simultaneously with the geometry above. All ratios needed can be fixed in a finite list. The chosen \(n\) can depend on the cutoff.
+
+Choose \(K_0\ge256\) a sufficiently large power of two and take
+\[
+      n_i=2^i K_0 t\quad(0\le i\le J),\qquad
+                   X=Y=Z=4 n_J .
+\]
+The integer \(J\) will be large depending only on \(\eta\) and the comparison constants. Take \(t\) in sufficiently large multiples of four. By (918), throughout \(\alpha\delta t/4\le r\le2 n_J\) there is a bound
+\[
+                |B(r)-s X A|\le C r A+\epsilon X A,              \tag{929}
+\]
+with any desired fixed \(\epsilon>0\), for sufficiently large \(t\) and then sufficiently large cutoffs along the subsequence. Indeed enclose the interval by multiples of four, using grid monotonicity of \(a_N\) and convergence at those two fixed multiples once \(t\) has been chosen. Interpolate \(B\) between neighboring fine-grid powers by monotonicity as well. After \(K_0,J\) are fixed choose \(\epsilon X\le t\), which only requires a fixed \(\epsilon\) since \(X/t\) is fixed. Consequently the first line of (926) holds for every \(n_i\) when \(K_0\) was chosen sufficiently large, using (929) only at lengths \(O(t)\).
+
+Put \(p_1=2(t+w)\), and \(b_i=(B(p_1)-B(n_i))/(n_i A)\). These numbers are nonnegative and uniformly bounded by (929). Moreover for \(0\le i<J\)
+\[
+  0\le
+     \frac{B(p_1)+B(2n_i-p_1)-2B(n_i)}{n_i A}
+         \le 2(b_i-b_{i+1})+ C p_1/n_i .                        \tag{930}
+\]
+The last positive error is necessary since \(B\) is **decreasing**. Indeed with \(B(2n_i)\) in place of \(B(2n_i-p_1)\) the right side without the error is exact. By convexity the difference divided by \(p_1\) is at most \((B(n_i)-B(2n_i-p_1))/(n_i-p_1)\le C A\) by (929). The first inequality is also convexity. The sum of the right side is bounded independently of \(J\), using the absolute bounds from (929) and the geometric sum. Choose \(J\) sufficiently large to get the second line of (926) at some \(n=n_i\). This verifies the choices, including all finite ratio requirements. \(\square\)
+
+
+<a id="shift-slit"></a>
+
+## Second continuation, in the spatial displacement
+
+### Pressure cost on a square with long spectators
+
+**PROVED.** We need a version of (647) with a long spatial circumference, and constants independent even of the aspect ratios chosen in (926).
+
+First take **both** relevant circumferences equal to \(n\), leaving the spectators \(Y,Z\ge n\) unchanged. Suppose two raw windows in one of the relevant axes have both gaps at least \(\tau\), \(32\le\tau\le n/4\). The moving window uses at most half the other circle in one arc. For a test bounded by one of the combined readings in relative coordinates, moving that window in the other axis by \(a\) gives an expectation on the grid with a holomorphic interpolation bounded as follows:
+\[
+             |F(a)|\le \exp(C n A)
+                       \qquad (|\operatorname{Im}a|\le c\tau).   \tag{931}
+\]
+Constants are absolute apart from the common pressure constants. In particular there is **no factor \(n/\tau\)** in the exponential cost. It is enough that \(n\) is sufficiently large for all the fixed-fraction pressure comparisons below.
+
+To verify this form use (646) first at a fixed positive damping, say \(1/8\), and fixed unused fraction \(1/2\), with \(D=n d\) and widths at most \(D\). The proof of (649)–(653) leaves the spectators untouched. Here are all the changes in the partition estimates there. Subtract the limiting log pressure in the two varying directions at those spectators, times the volume, as in (582). At the ordinary geometries with the two varying lengths between \(c' n\) and \(C' n\) the remaining log lies between 0 and \(C'' n A\). Indeed subtract the two infinite limits successively, using at each step the normalized trace bound for that direction at power four as in (918). The second subtraction keeps this bound by taking the first length to infinity, dividing by that length before doing so. The same conclusions for leading powers follow by taking a long-length limit, and intermediate powers are bounded above by log convexity. In more detail, the first loss in physical pressure is bounded by \(C\) divided by the increased side and the second analogously. This proves the stated bound on the original volume independently of the spectator sizes. The two readings in (277)–(279) have equal four-volumes and the same spectators, hence the common subtraction cancels. Reflecting the entire spectators is unnecessary in that proof. The filter, interpolation distances and degree choices in (648)–(653) concern just the two active coordinates. In (651) the residual power is at least a fixed fraction of \(n\) in physical units, so the same trace bounds apply. This proves (646) at that fixed damping with log cost \(C n A\) and with an absolute positive coefficient of \(K_{ij}\).
+
+For the actual shorter gaps, in the weighted sum interpolate by Hölder with the ordinary sum at damping \(\tau/(4n)\). The latter has log at most \(C n A\) since the matrix entries of the insertion have modulus at most one and each power trace at physical length \(\tau/4\) satisfies that log bound. With weight \(c'\tau/n\) on the first estimate, for small absolute \(c'>0\), the interpolated damping is at most \(\tau/(2n)\) and the frequency exponent is at least \(c''(\tau/n) K_{ij}\). The last step from (646) to (647) uses one such entry bound and the opposite insertion of norm at most one, summing the residual ordinary powers at physical lengths at least \(\tau/2\). It gives the variation Fourier estimate with exponent \(c'''(\tau/n)|k|\) and log cost \(C n A\). This proves (931) by summing the Fourier series with phases \(\mathrm e(ka/n)\) for complex \(a\).
+
+### Bringing just one interval to the square
+
+**PROVED.** Return to the time period \(n\), the separation \(t\le n/256\), the interval length \(l=n/64\), and the long circumference \(X\) of \(\mathcal Q_n\). Define the probability-valued function of a **scaled** shift
+\[
+                        Q(x)=\mathcal Q_n(t x) .
+\]
+In this subsection \(x\) in a function argument denotes the real scaled shift, initially on the grid \(x t d\in\mathbb Z\). We allow both signs and \(x=0\). There are \(b_0,c,C>0\), independent of all the length ratios, for which the following holds. For any fixed nonnegative integer \(k\), any finite real coefficients on the grid in \([-b_0,b_0]\) satisfying
+\[
+          \sum |c_i|\le1,\qquad
+          \sum c_i x_i^j=0\quad(0\le j\le k),
+\]
+we have
+\[
+              \left\|\sum c_i Q(x_i)\right\|_{\rm var}
+                       \le \exp(C n A-c k) .                     \tag{932}
+\]
+Here \(t\) is sufficiently large, and for fixed physical lengths and \(k\) the cutoff must be large enough. The constant \(b_0\le1\) is chosen small enough for the Taylor estimate below. There is no assumption on signs of the tests in this comparison.
+
+For a real test \(|F|\le1\) write \(H=\sum c_i F(x_i)\), with each test evaluated on its own pair of readings. Place the \(x\)-reads symmetrically inside a half-circle of length \(n/2\), so all are within \(n/16\) of its midpoint, allowing fine-grid rounding. Use the \(X\)-direction transfer divided by its top eigenvalue and let \(D_H\) be the insertion over that half-circle. The normalized trace denominator on length \(X\) is at least one. Hilbert–Schmidt Cauchy–Schwarz with the complementary transfer power, whose squared norm is at most \(\exp(C n A)\), gives
+\[
+         |\mathbb E_{n,X} H|^2
+                  \le e^{C n A}\,
+                      \mathbb E_{n,n}\big[H\,\Theta_x H\big].     \tag{933}
+\]
+Indeed \(\|D_H\|_2^2\) is the last expectation times the normalized \(x\)-trace at \(n\), also at most \(\exp(C n A)\). The two copies on this square are reflected about the join, so their \(x\)-supports have gaps at least \(n/4\).
+
+Shift the **whole second copy** \(\Theta_x H\) in time by \(a\), writing \(L(a)\) for the resulting expectation in (933). By (931) with normal \(x\) and movement in time, \(L\) interpolates holomorphically with bound \(\exp(C n A)\) in \(|\operatorname{Im}a|\le c n\). Indeed each copy uses only a short time arc, and we can expand the coefficients first. On the grid \(3t\le a\le4t\), the moving second record in the **first** copy, centered at time \(t\), now has gaps at least \(t/2\) from all other records. They fit in a single complementary time window with these gaps. Its \(x\)-arc has length \(l\) before movement. With normal time, (931) thus applies to moving just this record in \(x\), keeping everything else fixed. In the scaled argument the available width is an absolute positive constant. The function can use all the fixed records jointly. Keep the summation index in the other copy fixed and use the Taylor polynomial of degree \(k\) at zero in the first shift, choosing \(b_0\) smaller than half a disk radius in this strip. Its contribution cancels exactly, giving
+\[
+                   |L(a)|\le e^{C n A-c k}
+                  \qquad (3t\le a\le4t\text{ on the grid}).
+\]
+For fixed \(k\) this holds with changed constants on \([13t/4,15t/4]\) by Cauchy's derivative estimate in \(a\) and taking the cutoff sufficiently large. As in (772), use the slit maximum principle to carry the bound to \(a=0\). For example in the variable \(a/t\) the strip contains a fixed neighborhood of the full segment \([0,4]\) since \(n\ge256t\). The integral of the disk Green function over a short closed subinterval gives a fixed positive exponent on an overlapping interval to its left, followed by a fixed finite chain of such intervals to zero. Thus \(|L(0)|\le e^{C' n A-c' k}\), with no dependence of \(c'\) on \(n/t\). Now (933) and the supremum over \(F\) give (932). \(\square\)
+
+### A complex interpolation of the laws
+
+**PROVED.** At fixed physical lengths as above and as the cutoff increases, (932) gives holomorphic polynomials \(P_d(z)\) of complex densities on the two raw records, interpolating with error tending to zero on the grid:
+\[
+ \begin{split}
+      &\sup_{|x|\le b_0,\;x t d\in\mathbb Z}
+                         \|P_d(x)-Q(x)\|_{\rm var}\longrightarrow0,\\
+      &\|P_d(z)\|_{\rm var}\le e^{C n A}
+                                           \quad(|z|\le b_1),    \tag{934}
+ \end{split}
+\]
+where \(0<b_1<b_0\) is independent of all the ratios. The spaces of the densities may vary with \(d\).
+
+Here are details ensuring a bound for the densities **in variation**. For each fixed \(k\ge1\) use the degree-\(k\) interpolating polynomial \(P_{d,k}\) at nearest grid points to the \(k+1\) zeros of the rescaled Chebyshev polynomial of degree \(k+1\) on \([-b_0,b_0]\). The interpolation coefficient sum in absolute value is at most \(2(k+1)^2\) on the real interval for sufficiently large \(d\). In fact on \([-1,1]\) the degree-\(r\) cosine polynomial \(\cos(r\arccos x)\) has derivative bounded by \(r^2\), and derivative of magnitude at least \(r\) at each zero, by the sine formula. This bounds each of its Lagrange polynomials by \(r\), and continuity at fixed distinct nodes handles the rounding. The difference from \(Q(x)\) on the grid is a moment-cancelling combination as in (932), hence has norm at most \(e^{C n A-c'k}\), absorbing a polynomial in \(k\) with a decrease of \(c'\).
+
+For each fixed \(k\) the successive differences \(P_{d,k+1}-P_{d,k}\) therefore have norm at most \(e^{C n A-c'k}\) on the **whole** real interval with a changed constant, for sufficiently large \(d\). Indeed apply the sampling bound below (773) after pairing with bounded tests and take a supremum, or use the cosine coefficient derivative bound directly for vector polynomials. Their cosine coefficients in the rescaled variable have norm at most twice the interval bound. Hence on a sufficiently small fixed complex ellipse about the interval their norms are at most \(e^{C n A-c'' k}\) by the formula with \((v+v^{-1})/2\) after (773), absorbing again the polynomial factor. The initial degree-one polynomial is uniformly bounded on this ellipse. Choose the terminal degree tending to infinity slowly enough for all the estimates up through that degree to hold. Summation gives (934) on a smaller disk about zero. This construction also gives a uniform derivative bound on \(|z|\le b_1/2\) at fixed lengths by Cauchy's estimate. \(\square\)
+
+
+### Contradiction at shift zero
+
+**PROVED.** Take \(\eta\) so small compared with \(\delta\) that \(C\eta\le c_1\delta/8\) in (927). The constant \(\delta\) can be taken arbitrarily small **after** \(b_1,C,c_1\) in (927), (934) have been specified. Let \(R=b_1/4\), decreasing it if necessary so \(R<1/4\), and take \(0<\delta<R/100\). Choose the finite list of ratios, and then \(t\) sufficiently large for all preceding estimates. Pass to a further subsequence on which the chosen \(n\) in (930) is fixed. With \(q_0\) the actual unshifted density, use the subharmonic functions
+\[
+                    h_d(z)=\frac1{n A}\log
+                               \int |P_d(z)|^{1/2}\sqrt{q_0}.
+\]
+By (920), (934), on the disk \(|z|\le R\), for a constant \(M\) independent of all the choices of lengths and \(\eta,\delta\),
+\[
+ \begin{split}
+       h_d(z)&\le M,\qquad h_d(0)\longrightarrow 0,\\
+       h_d(x)&\le o_d(1)\qquad (-R\le x\le R),\\
+       h_d(x)&\le -c_2 x \qquad(2\delta\le x\le R/2)
+ \end{split}                                                       \tag{935}
+\]
+for all sufficiently large \(d\), with \(c_2>0\) independent of the choices. Indeed on the real grid use the bound one for affinity and (927). The interpolation error in (934) tends to zero at the fixed volumes, hence can be made arbitrarily small even compared with any fixed positive exponential in those volumes. Between grid points use the derivative bound in (934) and the square root continuity estimate. This proves the real bounds uniformly. The law at zero shift gives the stated limit there.
+
+For an explicit contradiction, take a continuous \(0\le\chi\le1\) supported in \([2\delta,R/2]\), one on \([3\delta,R/3]\). On the upper half disk subtract an upper error \(\epsilon_d=o_d(1)\), \(\epsilon_d\ge0\), in the real upper bound from \(h_d\). A harmonic majorant of this difference, as in (583), is
+\[
+       -\frac{c_2}{\pi}\int_{2\delta}^{R/2}
+                    \frac{x\chi(x)\,y}{(x-\xi)^2+y^2}\,dx
+                   + C(M+c_2+1)
+                              \operatorname{Im}\frac{z/R}{1-(z/R)^2},
+              \qquad z=\xi+\mathrm i y .
+\]
+Indeed the boundary value on the diameter suffices by (935), and the last term covers the upper bound on the semicircle by the same calculation as at (583). At the two endpoints use upper semicontinuity and the real bound. Reflect this majorant below. On \(|z|=\delta\) the negative term is at most \(-c c_2 |y|\log(R/(9\delta))\) in the two halves, whereas the added term is at most \(C(M+c_2+1)|y|/R\). Thus for \(\delta\) small enough solely in terms of the fixed constants, the average on that circle is at most \(-c'\delta<0\). The submean inequality gives
+\[
+                   h_d(0)\le\epsilon_d-c'\delta ,
+\]
+contradicting (935).
+
+This proves (917). In particular no rate of convergence through the mesh sizes had to be assumed, since both continuations only require arbitrarily fine grids at each fixed physical geometry. \(\square\)
+
+**PROVED consequences.** In (346)–(347), with the cutoff limit before the long-time limit, the two-slab Shannon information **per unit spatial volume** tends to zero. The same holds on joint sequences with \(M_{\min}/p\to\infty,\ p,N\to\infty\), by (345) and the upper estimate from (343). At the same time (38) and (779) concern the **total** distinguishability at each fixed time period, for which the spatial-first answer remains negative. The limiting \(q\)-cycle rates and limiting registration rates covered by (827)–(829) have zero long-time limit after cutoff. The conditional obstructions (906), (912) to a positive residual after cutoff are now unnecessary for proving its vanishing under these assumptions. The separate fixed-cutoff question in (893)–(898) is not covered by this argument.
+
+
+<a id="thermal-rate"></a>
+
+## A rate uniform on all shapes, down to polynomial cutoff size
+
+**PROVED under the same hypotheses.** The preceding proof gives a quantitative improvement over the cubic large-size bound in (610). In particular the residual vanishes for a reason stronger than boundedness and monotonicity of the thermal pressure. Define for a single cutoff and choice of represented reference
+\[
+ \begin{split}
+ M(T)
+    &=\sup_{q,X,Y,Z\ \ge T}
+       \frac{\log A_{qd}(Xd,Yd,Zd)}{XYZ},
+                          \qquad qd,Xd,Yd,Zd\in\mathbb N ,\\
+ F(j)&=\log Z(j,j,j,j)-j^4 f_{\beta,\infty}
+ \end{split}
+\]
+for \(T\ge4\), with the same top coupling throughout. This is \(F_{N,p_0}\) of (610). Write \(D_*,c,C\) for positive constants independent of cutoff, physical lengths and reference. We have
+\[
+ \boxed{\begin{split}
+        M(T)&\le C\exp(-c\sqrt{\log T})\qquad(d\ge T^{D_*}),\\
+        F(j)&\le C P^3\exp(-c\sqrt{\log P})
+                      \qquad(P=j/d\ge4,\ d\ge P^{D_*}).
+ \end{split}}                                                     \tag{936}
+\]
+Thus one can sum the upper bounds for the **normalized** log excess \(F(Pd)/P^3\) at dyadic physical scales in the indicated range, with a uniform bound on the tail. The corresponding unnormalized bound still grows almost as the third power of \(P\).
+
+### Comparing a short and a long scale
+
+**PROVED.** The uniform upper bound \(M(T)\le C\) follows from (610) and power monotonicity as in (345). For any \(P=j/d\ge4\) there are the direct bounds
+\[
+           M(P)\le F(j)/P^3\le4 M(P).                            \tag{937}
+\]
+For the first, shorten the time power to \(j\), and upper bound its excess over its leading eigenvalue by its excess over the bulk exponential. Pressure monotonicity in the three spatial directions gives the result. For the second, increase each of the four lengths in turn to infinity in the pressure per physical volume. Each loss is at most \(M(P)/P\), also when one or more other lengths have already been taken to infinity, by passing to their limits in the same inequality. Add the losses.
+
+We prove that there are fixed \(b,\rho>0\), integers \(D,D_*\ge1\) and \(T_*\) with the following property. Suppose
+\[
+ \begin{split}
+       &T\ge T_*,\qquad d\ge T^{D_*},\qquad
+                  M(T)=s>0,\qquad \sigma=\min(1,s),\\
+       &4\le R\le b T\sigma^D .
+ \end{split}
+\]
+Then
+\[
+                         M(R)>(1+\rho)s .                       \tag{938}
+\]
+The scales \(R,T\) in this implication can be real. We may decrease \(b,\rho\) and increase \(D,D_*,T_*\) as needed.
+
+Assume the contrary comparison \(M(R)\le(1+\rho)s\), with \(\rho\le1\). The estimates needed in place of (918) and the convergence to \(s\) are now, for grid lengths \(q,X,Y,Z\ge R\), \(X\le Y,Z\),
+\[
+ \begin{split}
+      |B(q)/(X A)-a_N(q)| &\le 6s q/X,\\
+      s-6s q/T &\le a_N(q)\le(1+\rho)s
+                                      \qquad (R\le q\le T).
+ \end{split}                                                       \tag{939}
+\]
+For the first estimate, in the proof of (345) use \(M(R)\) in each directional pressure loss. Both spatial-limit corrections, for the original time length and its infinite limit, are nonnegative and each at most \(3 q M(R)/X\) after multiplication by \(q\). Their difference gives the first estimate. In the second estimate the upper bound is immediate by taking space large at \(q\). In the defining supremum for \(M(T)\) shorten time to \(q\) at each choice of spatial lengths. Apply the first bound with minimum spatial length at least \(T\) and take the supremum. For real powers at distance at least \(1/d\) from the ends, monotonicity gives the corresponding bounds with neighboring grid lengths in the errors. We use only lengths with ample room for this.
+
+We repeat the argument for (917), with **every exponential cost and gain measured in units of**
+\[
+                                L=s n A .                        \tag{940}
+\]
+Below all constants in estimates in these units are independent of \(s\), including as \(s\downarrow0\). All length ratios and the smallest scaled shift \(\delta\) can consequently be taken fixed before \(T\). We specify the changes in detail.
+
+Use \(K_0,J\) and \(n_i\) from (930), now choosing \(t\) as the largest multiple of four with \(8\cdot 2^J K_0 t\le T\), and \(X=Y=Z=4n_J\). Hence \(X\) is between \(T/4\) and \(T/2\) for large \(T\). In (929) use (939), obtaining error \(C s r A+\rho s X A\). Take \(\rho\le t/X\), a fixed choice. Use \(L\) for \(n A\) in both lines of (926), and divide also by \(s\) in the definition of \(b_i\) and the left side of (930). Exactly the same proof with the scaled errors gives (926) in this form. For the active short comparisons take \(b\) small enough that every fixed positive fraction of \(t\) required in the argument is at least \(4R\). All the aspect ratios used here are fixed once the choices have been made. In particular \(L\) grows at least as a positive constant times \(T^{3-1/D}\) since \(R\ge4\). Also \(L\le C T^3\).
+
+### The cost of a pair on a short time circle
+
+**PROVED.** In (922) choose \(m\) to be the first sufficiently late level with \(d_m\ge C_0/\sigma\), for a large fixed \(C_0\). Then \(d_m\le C_1/\sigma^2\) by S and the overshoot estimate used at (610). For instance \(l_{m-1}\le C(1+\log d_{m-1})\) suffices. We may require \(N>m\) by \(d\ge T^{D_*}\), since \(\sigma^{-1}\le C T^{1/D}\). The coefficient of \(D\) in (922) (there \(D\) means tilt divergence) is bounded by one and the last exponential with its constant by \(s/4\), by the choice of \(C_0\). Thus (921) holds with \(c_s=c s\) for fixed \(c>0\). The hypothesis at \(p'\) holds by (939) taking \(\alpha\) sufficiently small. Indeed \(p'\le C\alpha u\) once \(u\) is large, and the application is at minimum spatial length \(2r\) comparable to \(u\). Here and below all lengths used in (939) exceed \(R\), by taking \(b\) small. The constants \(C_m\) in the **count and price of observed links** in the proof of (923) are at most \(C_2\sigma^{-a}\) for a fixed \(a>0\). There are at most \(C d_m^4\) such links per unit spatial volume at fixed observed temporal width, and each conditional log density costs at most \(C b_{m+1}\) by the last noise. The same count in the omitted spatial margins holds with their enlarged volume. The read radius is less than one.
+
+In (924) take \(g\) a multiple of four just below \(\gamma\sigma^{a+2}r\) for a sufficiently small fixed \(\gamma>0\). Use the power \(\lceil Rd\rceil\), instead of \(4d\), to bound the projection dimension. This gives
+\[
+     \log(4/\Delta)
+          \le C s p' A+C(R+1/d)H/g+C,\qquad
+                           H=C_3\sigma^{-a}v .                    \tag{941}
+\]
+Indeed every \(x\)-trace being paid has log bounded by \(2s p'A\), as long as the power in physical units is at least \(R\). This also holds for the shorter power \(2(r-2g)\) in the bound on the unpadded kernel. The projection error argument of (363) works with the displayed \(H\) by taking \(C_3\) large enough. Choose \(D>2a+5\). As \(r\) is at least a fixed positive multiple of \(T\), by decreasing \(b\) the second term in (941) is then an arbitrarily small multiple of \(s v\). In detail its ratio to \(s v\) is at most \(C\gamma^{-1}(R/r)\sigma^{-(2a+3)}\), and \(R/r\le C b\sigma^D\). These choices ensure \(g\) is large, comparable with \(\gamma\sigma^{a+2}r\), and \(r>8g\). The omission cost \(C_m g A\) divided by \(s v\) is at most \(C\gamma\). Take \(\gamma\) small and \(\alpha\) small for the term \(C s p' A\), before choosing \(b\). Thus (925) and the short-time test have exponents at least \(c s v\) and \(c L\), respectively, with fixed positive coefficients. All lower bounds on \(u,r,g\) used in this argument hold for large \(T\). In particular (923) holds with \(c_0 L\) in the negative term.
+
+We will also need this last assertion with \(Q_{j_1}(0)\) compared with \(Q_{j_2}(u)\) for **two different** fine-grid \(j_i\) in the same slit. The record coordinates are always relative to their centers. Use the same channel on these coordinates, chosen to give the aligned centers 0 and \(4\lfloor j_1/4\rfloor\) for the first law. For the second law the second group is now also displaced **in time** by at most four from its own center \(j_2\), on the fine grid. The two time comparisons can use their respective shorter integer periods, with the same cost bounds. Indeed all reads remain inside their own width-\(w\) windows and fit in their corresponding shorter half circles. The proof for the second law uses only the single-list kernels on disjoint \(x\)-intervals. A whole local rule can be translated to the required fine offset in **time** as well by using relative coordinates, with the same bounds for the single-list integrals. Those integrals need not use the same circumference as the paired law. Thus the same product test using (925) applies, and (919) uses the larger of the two costs. In particular on normalizing as in (928) the integral (920) even with \(f_{j_1,0}, f_{j_2,u}\) is at most \(\exp(-c L)\) for \(\eta\) sufficiently small. This cross estimate is only needed to keep the cutoff requirement polynomial.
+
+
+### Uniformity of the two continuations
+
+**PROVED.** We verify that the remaining steps to (935) work with unit \(L\), and with the stated polynomial cutoff. In (928) the bound becomes \(e^{\eta L}\). In (931) the log bound becomes \(C L\). To check the latter change, in (649)–(653) every physical length used for the pressure estimate is at least a fixed positive fraction of \(n\). For these powers and geometries use \(M(R)\le2s\) as just before (939), also on taking the limits in (931)'s proof. For the interpolation of the damping the smallest power required is at least a fixed fraction of \(t\), again bigger than \(R\). The frequencies and strip widths are unchanged. Also the power used to pass to (933) is bigger than \(R\). All log costs here are therefore at most \(C L\). In making these choices take \(b\) small enough for the finitely many required fractions. Numerical factors outside the exponentials can be absorbed since \(L\to\infty\).
+
+We give the interpolation details. In a fixed real interval with a grid of mesh \(h\) use degree \(k\) interpolation at nearest grid points to the Chebyshev nodes in the proof of (934). As long as \(h(k+1)^6\) is sufficiently small depending only on the fixed interval, the absolute coefficient sum is at most \(C(k+1)^2\) there. Indeed the unperturbed bound was \((k+1)^2\). The derivative of any polynomial of degree \(k\) is bounded by \(C(k+1)^3\) times its real interval supremum by the cosine expansion, after rescaling. Its supremum is thus at most \((k+1)^2\) times the maximum on the rounded nodes plus \(C h(k+1)^5\) times its supremum. Absorb the last term. The argument also ensures distinctness, or one can use the minimum spacing of the cosine nodes. Slightly inside the available segment one may take the rounding on either side of a node using the same argument, moving a node at most one mesh size and keeping it in the interpolation interval. Pairing with bounded functionals gives the same estimates in a Banach space.
+
+If a holomorphic density on a disk of fixed radius is bounded in \(L^1\) by \(e^{C L}\), a short interval centered at the disk center with half-length at most one quarter of the radius admits a Taylor approximation within \(C e^{C L}4^{-k}\). Thus the grid interpolant on that interval has error at most \(C(k+1)^2 e^{C L}4^{-k}\) by reproducing the Taylor polynomial. These statements use length variables scaled by \(t\) or \(u\), as appropriate. For \(k\) up to any fixed multiple of \(L\) the grid condition holds if \(d\ge T^{D_*}\) with \(D_*\) sufficiently large, since \(L\le C T^3\). All real intervals here have lengths bounded below in those units, or are chosen from a fixed finite collection after fixing the ratios. In scaled variables the fine mesh is at most \(1/d\).
+
+On an inner portion of the time slit cover the segment by finitely many such intervals in the holomorphy region of (928). Use the estimate just proved with degree a sufficiently large fixed multiple of \(L\), rounded up. The two \(L^1\) errors can be made \(e^{-C' L}\) for any required fixed \(C'\). The mixed integral (920) on the two interpolants is at most a polynomial in \(L\) times \(e^{-c L}\), by expanding the two linear combinations and using
+\[
+       \left|\sum a_i f_i\right|^{1/2}
+                        \le\sum |a_i|^{1/2}|f_i|^{1/2}
+\]
+and the cross estimate following (941). The continuity estimate of (920) absorbs the two errors. This verifies the real slit bound with a possibly smaller fixed constant and proves (927) with denominator \(L\).
+
+Next, for the grid estimate on \(L(a)\) after (933), use the same scalar interpolation in \(a/t\) on a fixed inner interval. Here \(L(a)\) denotes the function in that proof, distinct from the cost unit \(L\) in (940). For cancellation orders \(k\le C_4 L\) take interpolation degree a sufficiently large fixed multiple of \(L+k\). This gives on the whole inner interval an upper bound \(\exp(C L-c k)\) with the polynomial loss absorbed in the coefficient of \(L\). The constants \(C,c\) can be taken independent of the fixed \(C_4\) by taking \(T\) large depending on it. Indeed one can cap the interpolation error by \(e^{-L-k}\), and the log of the coefficient sum is \(O(\log(2+L+k))\). The slit argument back to zero now gives (932) with \(C L\) in the exponent, through any fixed multiple of \(L\).
+
+Take the final degree in (934) to be \(\lceil C_4 L\rceil\), with \(C_4\) sufficiently large. The preceding node and sampling estimates justify all degrees up to this size. The variation error on the grid can be made \(e^{-C' L}\) for an arbitrarily large fixed \(C'\), and the polynomial has variation norm at most \(e^{C L}\) in the fixed disk by the same sum of successive differences. For the real interval estimates on this polynomial use the polynomial derivative and grid bound above, giving a norm at most \(1+o(1)\) on \([-b_0,b_0]\) from its grid values. For the exponentially small bound on \([2\delta,R_0/2]\), where \(R_0=b_1/4\) as in (935), use exact interpolation of the polynomial on grid nodes in a fixed interval around each such point lying in \([\delta,1]\cap[-b_0,b_0]\). We can keep all the nodes at least half the evaluation point by using intervals of length at most \(\delta/2\). The absolute coefficient sum is polynomial in \(L\), uniformly over these intervals of fixed size. The preceding square root inequality with the fixed \(q_0\), the exponentially small grid approximation error, and (927) give the last bound of (935), with a smaller \(c_2\). Indeed a polynomial loss costs \(o(L)\) in the log and \(x\ge2\delta\). The value at zero follows on the original grid. Thus (935) holds with \(1/L\) in place of \(1/(n A)\) and vanishing errors as \(T\to\infty\). Its contradiction applies without further change.
+
+For clarity about the order of constants, the comparison (939) uses an upper factor two at \(R\). The short-circle test costs use this factor, a fixed coefficient in (921), \(\gamma\) then \(\alpha\) as in (941), and give a fixed positive rate in (927). The analytic strip constants in (931)–(934) are independent of \(\delta,\eta\) and of the chosen length ratios when the stated powers exceed \(R\). Choose \(\delta\) for the contradiction, then \(\eta\), then \(K_0,J,\rho\) as specified. We can make \(b\) as small as necessary both for the powers and for (941), with \(D\) already taken large. Finally take the polynomial degrees and cutoff exponent sufficiently large as above, and \(T_*\) sufficiently large. This proves (938). \(\square\)
+
+### Iteration
+
+**PROVED.** Start at \(T\), retaining its cutoff. If \(s=M(T)=0\) the claim is immediate. Otherwise at \(T_i\ge T_*\) with \(s_i=M(T_i)\), put \(T_{i+1}=b T_i\min(1,s_i)^D\), taking \(b<1/2\). Stop if \(T_i<T_*\) or the proposed next value is less than four. On every completed step (938) applies, since the cutoff requirement persists on decreasing the length. Thus \(s_i\) increases by a factor at least \(1+\rho\) per completed step. By the uniform upper bound on \(M\) there are at most \(C(1+\log^+(1/s))\) such steps. Each decreases the logarithm of the length by at most \(|\log b|+D\log^+(1/s)\), and even the stopped length has logarithm at most \(C+D\log^+(1/s)\) by the stopping rule. Hence
+\[
+                       \log T\le C(1+\log^+(1/s))^2 .
+\]
+Rearranging and using (937) gives (936), enlarging \(C\) for bounded lengths. \(\square\)
+
+**PROVED.** In particular on the actual cubes the ordinary Shannon information in the two thick slabs in the question is at most
+\[
+                  C P^3 e^{-c\sqrt{\log P}}
+                               \qquad (d_N\ge P^{D_*})           \tag{942}
+\]
+for sufficiently large \(P\), even on the raw windows after enlargement by the block read radius at any fixed observed level. Indeed the gaps in the enlarged windows are at least a fixed positive fraction of \(P\), so (343) bounds their mutual information by twice the log trace at such a time power. The two separate channels can only decrease it. Apply (936) at that fraction of \(P\). The bound holds also in the cutoff limsup. This improves a spatial-volume upper bound on **full** records without any restriction to local tests. It leaves open a small bound on their relative-shift TV.
+
+
+
+<a id="power-thermal"></a>
+
+# A power saving for the thermal trace and for information on full slabs
+
+**PROVED under the hypotheses of (936).** There is a fixed \(\theta>0\) such that, with a sufficiently large fixed \(D_*\),
+\[
+ \boxed{\begin{split}
+ M(T)&\le C T^{-\theta} &&(T\ge4,\ d_N\ge T^{D_*}),\\
+ F(Pd_N)+ I(A_{\rm slab};B_{\rm slab})&\le C P^{3-\theta}
+                              &&(P\text{ large},\ d_N\ge P^{D_*}).
+ \end{split}}                                                     \tag{943}
+\]
+In the second line the observations are on the actual cube, and can include the full raw windows as in (942). These bounds improve (936) and (942). The power here can be very small. It is **not** shown to exceed three, nor do these information estimates show vanishing TV of the full slabs after a relative shift.
+
+**PROVED mechanism.** In (941) the cost of omitting observations in a spatial gap forced its width to be small compared even with the signal density. Here we can use a gap of a fixed positive fraction of the length being tested. We take thicker records and average the time where a full pair of planes is to be recovered. For the missing part of one plane, break the interval of missing positions into shorter intervals, each at a distance of its own size from all earlier observations. To bound its information cost, use a square around it in time and space. Order the four sides of that square so that two straight transfer estimates suffice except near the corners. There the same construction repeats on a **small total length**. Inside the missing region the change of probability is exterior at every repetition. This last property and the time averaging prevent multiple charges of a large tilt divergence. A separate integrated estimate for a padded transfer removes the other use of the large cost per observed link in (941).
+
+## A comparison near a maximum over scales
+
+**PROVED.** It suffices to rule out the following at every sufficiently large \(T\), for some sufficiently small fixed \(\theta>0\), \(\rho>0\), and \(d=d_N\ge T^{D_*}\):
+\[
+ \begin{split}
+     s=M(T)&\ \ge T^{-\theta},\\
+     M(h)&\le (1+\rho)s(T/h)^\theta\qquad(4\le h\le T).
+ \end{split}                                                       \tag{944}
+\]
+Indeed, if \(T^\theta M(T)\) is large, take \(T'\in[4,T]\) where \(h^\theta M(h)\) is within a factor \(1+\rho\) of its supremum on this interval. The uniform boundedness of \(M\) forces \(T'\) to be large, and the cutoff condition still holds. At \(T'\) the two properties of (944) hold. This argument does not require attainment of the supremum. Once the first line of (943) follows, use (937) and the argument of (942) for the second.
+
+Assume (944) with \(0<\rho\le1\). In particular \(M(R)\le(1+\rho')s\) at \(R=bT\) for any prescribed small fixed \(\rho'>0,\ b>0\), by choosing \(\rho,\theta\) small enough **after** \(b,\rho'\). Use (939) with \(\rho'\) in place of \(\rho\). All the comparisons between fixed fractions of \(T\) in (926)–(935) and in the proof of (936) can then be used in units of \(L=s n A\) as in (940), where \(A=YZ\) is again spectator area. We prove the replacement for (923), including the cross estimate after (941). The time width \(w\) in these comparisons, formerly constant, will be a sufficiently small **fixed fraction** of \(\alpha\delta t\). We verify below that this is allowed. We choose the observed level \(m\) for the test, at each \(T\), sufficiently late with
+\[
+               (C_0\log T)^{2/\xi}\le d_m
+                         \le C_1(C_0\log T)^{4/\xi},\qquad m<N,    \tag{945}
+\]
+by the same overshoot bound as before (941), using the small fixed \(\xi\) of (922). Thus all fixed powers of \(d_m\) and \(b_{m+1}\) cost at most a fixed power of \(1+\log T\). The error \(C e^{-c d_m^\xi}\) of (922) or of its shell version below is at most \(T^{-2}\) for large \(T\). Take \(R_m<1\).
+
+### The geometry for the pair test
+
+**PROVED.** For the moment take time circumference \(p'\), spatial circumference \(2r\) in \(x\), and the two spectators \(Y,Z\ge 2r\). Use the same coarse sampling as in (921). The four lengths are multiples of four. We will have \(p'\le r\), with \(p',r\) each between a fixed positive fraction of \(T\) and \(T\). Take time centers 0 and \(j_0\) at shorter separation at least \(p'/4\). Use as observed time bases all those within \(w/4\) of the corresponding center, where \(w\le p'/100\) is also of order \(T\). In \(x\) keep each of the two length-\(r\) intervals with margins of width \(2g\) at both ends. Keep links according to their **midpoint** in \(x\), using the closed cores, so the rule is equivariant under reflection of the intervals. Use \(g\) a multiple of four satisfying
+\[
+                     0<g\le w/1000
+\]
+and itself of order \(T\). All ratios will be fixed before \(T\) increases, with rounding as necessary. In estimates with an absolute constant below we keep independence of these ratios. Thresholds and little-oh errors may depend on the fixed ratios. We denote the two time records by \(U,V\), their joint ordinary law by \(Q_{\rm keep}\). In this proof \(\mathbb P\) denotes the ordinary law including the raw field and any forward samples needed. Tilt it by any likelihood depending only on \(U,V\), writing \(\mathbb R\) for the new law and \(D=D(\mathbb R\|\mathbb P)<\infty\).
+
+Choose an integer offset \(z\) uniformly in \([-w/8,w/8]\). In each time record add the missing links of that mesh only at bases within 16 in time of the corresponding center plus \(z\). Call the augmented records \(U_z,V_z\). Expectations over such offsets are averages of informations computed for each fixed offset. In particular the probability law is **the same throughout that average**. For the full pair at times \(z,j_0+z\) we have
+\[
+      B_{2r}(p')
+            \le I_{\mathbb R}(U_z;V_z)+(1+C d_m^{-\theta_0})D
+                                   +C r A T^{-2} ,                \tag{946}
+\]
+where \(B_{2r}\) uses spatial lengths \(2r,Y,Z\), and \(\theta_0>0\) is a fixed exponent in (922). Indeed use (922) with its further offset of at most one from these centers. The two histories start with the entire respective augmented observations. The tilt is fixed on supplying earlier levels through the predecessor of any new group, just as in (833)–(834). All needed neighborhoods fit the width 32 subrecords, and the other side's observations are far from them. The number of **new** sites, the pin patterns and the averaging of new locations are exactly as for (922). The additional links already given at \(m\) outside the two narrow regions require no new site count. Apply the lower part of (343) for the two slices.
+
+We will prove
+\[
+ \begin{split}
+    \mathbb E_z I_{\mathbb R}(U_z;V_z)-I_{\mathbb R}(U;V)
+       \ \le\ C\frac{g}{w}
+                    \big[D+s(T/g)^\theta p'A\big]
+                        +o(s r A) .                              \tag{947}
+ \end{split}
+\]
+All errors here are independent of the tilt. The bound holds for \(\theta\) below an absolute positive threshold. We prove the uniformity by tracking a recursion in physical lengths.
+
+
+
+<a id="averaged-square"></a>
+
+### Divergence on a square averaged in time
+
+**PROVED.** For a physical length \(h\) in a range \(H_0\le h\le 2g\), with \(H_0\) a large fixed constant specified below, put \(l=4\lceil h\rceil\). Take an \(x,t\) square of side \(l\) containing the neighborhood of a specified center to max-distance \(h+4\), in both coordinates. The square uses the entire spectators. Its left and lower endpoints can be chosen at integer physical positions, the lower one translated by \(z\) as the center moves by \(z\). Compare the law of strictly internal raw readings in this square under \(\mathbb R\) with the corresponding ordinary law on lengths \(2l,2l,Y,Z\) in these coordinates. Write \(D_{\rm loc}(z)\) for their divergence. Then
+\[
+           \mathbb E_z D_{\rm loc}(z)
+               \le C(h/w)\big[D+M(h)p'A\big].                   \tag{948}
+\]
+Here the \(x\)-position can be fixed arbitrarily, even near the boundary of the omitted set. Only the shape and the common time translation matter.
+
+First decrease just the \(x\)-period to \(2l\), comparing on the chosen \(x\)-interval with the entire time circle. The divergence \(D_1\) for this comparison is at most \(2D+C M(h)p'A\). For detail, any bounded real \(f\) there gives a kernel with insertion \(e^{f/2}\) on this interval. In leading-power units its Hilbert–Schmidt norm squared is at most \(e^{M(h)p'A}\) times the expectation of \(e^f\) on the decreased torus. Indeed square by reflection, then use ordinary Cauchy–Schwarz on the two reflected factors. The remaining unobserved transfer on the original torus has Hilbert–Schmidt norm at most \(e^{M(h)p'A/2}\) and the normalized trace denominator is at least one. Applying the entropy inequality to \(f/2\) on the original torus proves the bound on \(D_1\) by the divergence variational formula. Lift to the decreased torus by the likelihood on this first restriction.
+
+Next in that torus use any disjoint collection of the indicated time intervals of length \(l\), allowing common endpoints since only internal readings are used. The sum of their individual divergences to the \(2l,2l,Y,Z\) torus, now allowing the whole \(2l\) in \(x\), is bounded by
+\[
+                     2D_1+C M(h)p'A .
+\]
+Indeed insert \(e^{f_i/2}\) in each of the time intervals for arbitrary bounded real \(f_i\) on the respective readings. Trace Hölder bounds the joint expectation by the product of the Hilbert–Schmidt norms of these insertions, using contractions in the gaps and normalized trace denominator at least one. With only one interval use the Hilbert–Schmidt norm of the complement as before. Each squared norm costs at most \(e^{2l A M(h)}\) times the corresponding expectation of \(e^{f_i}\) by reflection in time. The number of intervals is at most \(p'/l\). Apply the entropy inequality to the sum of the half-tests and take the supremum over the \(f_i\)'s independently, proving the claim. Project to the desired squares in \(x\). In any one residue class of \(z\) modulo \(l\) the intervals are disjoint up to endpoints, since the range of offsets plus \(l\) is shorter than the period. Sum over these \(l\) classes and divide by the number of offsets, at least \(c w\). This proves (948). These arguments use the positive, bounded finite-volume densities. Equivalently the variational formula follows by testing with truncated log likelihoods and by the entropy inequality in the other direction.
+
+### One step around a missing patch
+
+**PROVED.** We spell out a local use of (948). Consider a patch \(W\) of level-\(m\) observations, of \(x\)-midpoints in an interval of length \(h\), and time bases within 16 of a single time, with the same \(+z\) translation in time. Use all spectators or any subrecord there. Let \(Z_0\) be the records with which we are bounding its information. Suppose their raw reads are outside the square of max-radius \(0.8h\) about this center. Suppose also the tilt on the original observations is exterior there, and the random inputs for \(W\) are separate from both. We will apply this only to disjoint neighborhoods inside the original gaps. The same argument allows an inner raw patch with the same support bounds. Use \(h\ge H_0\).
+
+Let \(C\) now denote the complete raw record of a concentric inner square of radius \(0.53h\) and all spectator coordinates, and let \(S\) be a raw shell using the bases within two fine steps of max-radius \(a\), with \(a\) independently uniform on the fine grid in \([0.61h,0.61h+1]\). We allow rounding a center to a fine vertex, with consistent rounding under translation by \(z\), and can give the inner square an additional fine step to include all endpoints needed. All distances and radii here use just \(t,x\). For every choice,
+\[
+                       I_{\mathbb R}(W;Z_0)
+                                \le I_{\mathbb R}(C;S).           \tag{949}
+\]
+In fact no raw interaction crosses this shell without meeting it. Inside it, conditional on the shell, the rule is the ordinary Wilson rule, since the likelihood of the tilt uses only exterior inputs. The raw reads of \(W\) lie inside \(C\) and its independent sampling there is unchanged. Thus \(C,S,Z_0\) form a chain, and \(W\) is read from \(C\) by a separate kernel. This argument applies when \(Z_0\) includes previously added observations which themselves are not in the tilt. For the auxiliary observations below we can use fresh samples conditional on the raw field. Within any one list of blocked observations the sampling is joint as in the actual construction. Disjoint forward cones let us use the indicated conditional independence.
+
+Let \(S_m\) be the blocked shell of (578) at the same radius, taking all level-\(m\) links with bases within \(C_3 d_m^{-1+2\xi}\) of it. Its entire read enlargement is less than two for large \(T\). We use the ordinary forward rule there. The following bound is for each square placement:
+\[
+ \mathbb E_a I_{\mathbb R}(C;S)
+       \le \mathbb E_a I_{\mathbb R}(C;S_m)
+                    + C' D_{\rm loc}(z)+ C' h A T^{-2}.          \tag{950}
+\]
+Here and below \(C'\) is a numerical bound, with the same allowed dependence as in (922).
+
+Here is a verification of the use of the reverse estimate. Augment \(S_m\) to the shell history as in (578), leaving the raw \(C\) unaltered on the other side. Its final history reads \(S\). For every group appended at level \(j>m\), the other side is now a **raw** record. The proof of (394)–(395) applies, because this record is exterior to the trial input neighborhood of that group. The original tilt is also exterior there, including its forward inputs. One can integrate those inputs first to obtain a likelihood on the exterior raw reads. The inside forward uniforms have their original law. In the local comparison supplying all earlier levels and the exterior inputs of (390) fixes both the raw record on the other side and this tilt. The tree gauges in the shell neighborhood leave them unchanged. Thus the expected increase is bounded by \(C b_j^C\mathbb E_{\mathbb R} H_i\) at a source \(i\), with the independent tree additions of zero cost. These are exactly the two uses of the tilt and other-side data in (394)–(395).
+
+For the entropy charge on the local errors compare **only the marginal in the square of side \(l\)** in (948). The maxima over shell pin patterns use solely raw readings inside this square and fresh forward inputs within the shell neighborhoods. As in (578) the number of patterns per source is at most a fixed power of \(d_j\), by the Lipschitz property of the radius and the fixed group ordering. The ordinary comparison law uses the same local rules at the same grid placements, since the compressed lengths are multiples of four and the square is placed by integer translations. The product bound (391) holds there by the argument of (834) with (612), including when the reference cube is larger. It holds for subsets of each color of separated sources with all neighborhoods unwrapped in the square. The forward randomization to evaluate the errors costs no divergence. There are at most \(C h A d_j^4\) possible sources, since the radius varies over a unit interval and the enlarged bands have bounded thickness. Use at most \(C d_j^{8\xi}\) colors and probability at most \(C d_j^{-1+2\xi}\) that a particular source is in the chosen history. The argument of (578) with \(D_{\rm loc}\) thus gives total charge at this level at most
+\[
+        C b_j^C\big[d_j^{-1+10\xi}D_{\rm loc}(z)
+                         +h A d_j^4 e^{-c d_j^\xi}\big].
+\]
+We have fixed \(\xi<1/10\), with any further smallness in the previous estimates. Sum over \(j>m\) and use (945). This gives (950). In particular no condition on the tilted laws in the **whole** compressed torus is needed for a reverse step. The local law is compared to that torus just in the expectation of the errors. The mutual informations in (949)–(950) are always computed in the original tilted experiment.
+
+
+
+<a id="corners-recursion"></a>
+
+### Corner intervals and their descendants
+
+**PROVED.** Fix a small absolute \(\epsilon>0\), to be specified by a convergent geometric sum. Use \(e=\epsilon h\) and take \(H_0\) so large that \(e\ge1000\) at every nonterminal step. Write \(x_*,t_*\) for coordinates relative to the square center, using midpoint in \(x\) for the partition. Decompose \(S_m\) as follows.
+
+* \(H\) consists of the links with \(|x_*|\le a-2-e\). These lie in the two horizontal bands at \(t_*=\pm a\), with bounded thickness.
+* \(V_0\) consists of the links with \(|x_*|\ge a-2\). These are in two vertical bands at \(x_*=\pm a\), also of bounded thickness.
+* The four remaining intervals have \(a-2-e<|x_*|<a-2\), two signs of \(t_*\). They have length \(e\) in \(x\), with time bases within one of \(+a\) or \(-a\) up to distance one. We retain only the links of the shell in them.
+
+By the chain rule the contributions of \(H,V_0\) to \(I_{\mathbb R}(C;S_m)\) are bounded by
+\[
+ \begin{split}
+       I_{\mathbb R}(C;H)+ I_{\mathbb R}(C,H;V_0)
+                   \le C'\big[D_{\rm loc}(z)+h A M(\epsilon h/4)\big].
+                                                                    \tag{951}
+ \end{split}
+\]
+For the first, in the small \(2l,2l,Y,Z\) torus the two sides of the comparison fit in disjoint time arcs. Use the time interval of \(C\) and the complementary arc containing both horizontal bands, with gaps of at least \(\epsilon h/4\). For the second use the \(x\)-arc of \(C,H\) and the complementary arc containing the vertical bands with gaps at least \(\epsilon h/4\). The inequalities hold with room for all raw read enlargements. The proof of (343) with the shorter gap, as for (560), gives domination by a product at each split with log factor at most \(C h A M(\epsilon h/4)\). The kernels on the two groups are separate by the gaps. Their joint divergence to this comparison experiment is at most \(D_{\rm loc}(z)\), by projection and the unchanged sampling on these bands. Comparing to the dominating product proves (951). All constants in (951) are independent of the ambient periods. Here \(C,H\) may be used together even though one is a raw record and one a blocked record.
+
+For the four missing intervals insert the middle third of each, then recursively the middle thirds of the two remaining pieces. If the proposed middle length \(h'\) is less than \(H_0\), insert the entire remaining interval of length less than \(3H_0\) in one step and stop that branch. Fix endpoint assignments by half-open intervals within the given set. Every step adds at most the information of the added record with all preceding ones including \(C\). For a nonterminal middle third of length \(h'\), the entire preceding list has reads outside the square of max-radius \(0.8h'\) about its center:
+* The earlier intervals on its own horizontal line, \(H\), and the neighboring vertical band are separated in \(x\) from that third by at least \(h'\) at the level of the specified positions, up to bounded enlargement for the reads.
+* The raw \(C\) has the separation in time, and other horizontal lines or opposite ends have the required time or \(x\) separation.
+
+The new record fits the \(W\) convention of (949). Consequently each of these nonterminal insertions can itself use (949)–(951) with length \(h'\). In doing so the new shell is a fresh auxiliary reading. The previous list can have any internal overlaps, since only separation from the currently added patch is used.
+
+The same middle-third procedure starts the proof of (947) on the original missing intervals of length \(4g\), separately on each of the two time records. For example first add on the \(U\) side against \(V\), then on the \(V\) side against the augmented first side. At each step
+\[
+     I_{\mathbb R}(W;\text{other side}\mid\text{earlier own side})
+        \le I_{\mathbb R}(W;\text{other side},\text{earlier own side}).
+\]
+There are two such \(x\)-intervals per side. For every nonterminal third the same-side \(x\) separations hold as above, and the other side is distant in time. The interval of time bases has width 32. Most importantly the tilt on \(U,V\) is always exterior to the square used in (949). For the original nonterminal third the nearest retained midpoint on its time side is at \(x\)-distance at least \(3h/2\) from the center. Its own and all descendant neighborhoods in (949)–(950) are within \(x\)-distance \(h\) of that center. Indeed each next center moves by at most \(0.64h\) in either coordinate, and the scale is multiplied by at most \(\epsilon/3\). Even allowing the fixed read margins the assertion follows from the geometric sum, taking \(H_0\) large and, say, \(\epsilon<1/20\). The tilt on the opposite side is also exterior. For (951) and the error estimate in (950) just raw marginals are compared on the larger side-\(l\) square. Its whole area need not be free of the tilt.
+
+A terminal insertion costs at most
+\[
+                             C(1+\log T)^C A .                    \tag{952}
+\]
+The constant includes \(H_0\). Indeed the number of links in the bounded active dimensions times the spectator area is at most \(C_{H_0} d_m^4 A\). Even if a terminal patch abuts a previous one or a retained core, conditional densities against product Haar on these new links are at most \(\exp(C b_{m+1})\) per link. To check the assertion for the tilted law, condition on all predictors, upper levels and all the other last noises. The new links are distinct and the likelihood uses none of their final noises. This also applies to auxiliary readings, and to the original added links when their predictors share inputs with the retained ones. Averaging preserves the bound. Comparing to Haar in the information formula gives (952) by (945). For the finite counts an empty set of readings can just be skipped.
+
+### Summation of the costs
+
+**PROVED.** Choose \(\tau<1\) sufficiently close to one that \(2\cdot3^{-\tau}<1\). For any one interval of length \(G\), the sum of the \(\tau\)-powers of all nonterminal middle lengths in the interval procedure, before processing any resulting shells, is at most
+\[
+                   K_\tau G^\tau,\qquad
+              K_\tau=\frac{3^{-\tau}}{1-2\cdot3^{-\tau}} .
+\]
+This follows by summing over lengths \(G/3^{i+1}\), at most \(2^i\) each. Choose \(\epsilon\) so small that \(4K_\tau\epsilon^\tau<1/2\). Each nonterminal length \(h\) adds four interval procedures of lengths \(\epsilon h\), so summing over all shell generations gives
+\[
+          \sum_{\rm nonterminal} h^\tau\le C g^\tau,\qquad
+          \#\{\text{terminal insertions}\}\le C(1+g^\tau).        \tag{953}
+\]
+The latter bound follows since a finite binary splitting procedure has one more terminal than nonterminal, and the number of new starting intervals is four per nonterminal plus the initial four. The recursion is finite since each new length is at most a third of its predecessor. In particular for \(a_0\in[\tau,1]\), the sum of \(h^{a_0}\) is at most \(C g^{a_0}\), using \(h\le 2g\).
+
+For precision about averaging, make all choices of shell radii relative to their parent centers, independently of \(z\). All placements and bands under the \(z\) translation are translates by that same integer amount, including after rounding. Use the full interval tree if some of the insertions would have been empty. Thus for any fixed relative choices (948) applies to each of the locations requiring \(D_{\rm loc}\), without a change of the tilted probability. The averaging in (950) at each step is conditional on its predecessors' choices. Use finite sums and iterated averaging over all choices, charging the bounds of (948) uniformly in the preceding offsets.
+
+By (948)–(951), the charge at any nonterminal step, apart from the next insertions, is at most on average
+\[
+      C(h/w)\big[D+s(T/h)^\theta p' A\big]+C h A T^{-2}.
+\]
+Indeed use (944) at \(h,\epsilon h/4\), \(p'\ge w\), absorbing the fixed \(\epsilon\) dependence. Take \(0<\theta<(1-\tau)/2\). Sum by (953) with \(a_0=1,1-\theta\). The term from (952) is at most \(C (1+\log T)^C (1+g^\tau) A=o(s r A)\) since \(s\ge T^{-\theta}\) and \(r\) is of order \(T\). This proves (947). \(\square\)
+
+**PROVED.** Suppose \(B_{2r}(p')\ge s r A\), \(p'\le r\), and \((T/g)^\theta\le 2\). By (946)–(947), taking \(g/w\) sufficiently small and then \(T\) large gives
+\[
+           I_{\mathbb R}(U;V)+C' D\ge c s r A
+       \quad\Longrightarrow\quad
+                   \|\sqrt{Q_{\rm keep}}\|^2\le e^{-c' s r A}.    \tag{954}
+\]
+Use the normalized geometric mean with a product law as for (921). The constants \(c,c',C'\) and the sufficient upper threshold on \(g/w\) are independent of all the chosen fractions. The size from which the estimate holds need not be uniform in those fractions.
+
+
+
+<a id="integrated-padded"></a>
+
+## Padded transfers with integrated errors
+
+**PROVED.** Continue with \(v=r A\). Write \(P\) for the normalized transfer in \(x\), acting across \(p',Y,Z\), and use physical exponents here, so \(P^g\) means \(g d\) fine steps. The operator \(A_y=P^g B_y P^g\) of (362) inserts the observations in one retained core, with data \(y=(a,b)\). We also use the operators for the two single lists. In each case \(B_y\) is a nonnegative kernel and \(\int B_y\,dy=P^{r-2g}\). Use \(w_i\) as before (924), with \(w_0(y)=\|A_y\|_2\) in Hilbert–Schmidt norm for the pair. We need no uniform log bound on \(B_y\).
+
+Suppose \(R=bT<g\) is the length threshold with \(M(R)\le2s\), and let \(L_x(h)=\log\operatorname{Tr}P^h\). Then
+\[
+ \begin{split}
+       \int w_i&\le e^{L_x(2g)}\le e^{2s p'A},\\
+       \int\|A_y-\Pi A_y\Pi\|_2\,dy
+                          &\le 2\exp(-H/2+2s p'A),\\
+       \log\operatorname{rank}\Pi
+                          &\le 2s p'A+(R+1/d)H/g .               \tag{955}
+ \end{split}
+\]
+Here \(\Pi\) retains eigenvalues with \(g\)-power at least \(e^{-H}\), and the second line works also for a single list. To see the first bound, write \(P^g B_y P^g\) as an integral of rank-one kernels with middle factor \(B_y(x,x')\). The \(L^2\) lengths of the two columns of \(P^g\) are \(s_g(x),s_g(x')\) where \(s_g(x)^2=P^{2g}(x,x)\). Thus integration of the norm costs at most
+\[
+            \langle s_g,P^{r-2g}s_g\rangle
+                                  \le \|s_g\|_2^2=e^{L_x(2g)} .
+\]
+For a tail at either end use the same computation with the \(L^2\) length function of the omitted columns \((1-\Pi)P^g\) at that end, and full or projected columns at the other. The squared norm of the omitted length function is at most \(e^{-H}\operatorname{Tr}P^g\) by the spectral bound. Expand \(A_y-\Pi A_y\Pi\) into the two such terms. This proves the second inequality. Finally use the power rounded up from \(R\) for the dimension, as in (941). All the traces here have power and transverse lengths at least \(R\). These are finite lattice computations of kernels with positive steps. All integral inequalities also follow first for simple measurable kernel approximations and then by norm convergence.
+
+Set \(H=C_H s v\) with fixed \(C_H\) sufficiently large. The data for which \(\|A_y-\Pi A_y\Pi\|_2>w_0(y)/4\) carry \(w_0\)-mass at most \(8\exp(-H/2+2s p'A)\) by (955). Consequently their contribution to the operator norm of \(\sqrt{w_0}\) is at most the square root of this number, by Hilbert–Schmidt norm. On the good data use (364)–(366) with \(D_\Pi=\operatorname{rank}\Pi\), \(\Delta=1/(4D_\Pi^2)\). In detail, restrict \(F=\sqrt{w_0}\) to this set of pairs. In (365) take \(q=2\), with each of the four pairs required to be good. The argument of (366) applies to this restriction. For two strips, one reflected, the resulting lower estimate for the fourth power of the Schatten 4-norm of \(\sqrt{Q_{\rm keep}}\) is
+\[
+                \|F\|_4^8
+                       \exp[-C\log(4/\Delta)-C s p'A].
+\]
+Indeed one can restrict the four local pairs of each strip separately in the nonnegative integral. The cost for normalizing the two-strip trace uses \(L_x(2r)\le 2s p'A\). No further omission is made here. Reflection in \(x\) reverses the two list positions separately, preserving Haar and the midpoint rule. By (954) and the unit Hilbert–Schmidt norm of \(\sqrt{Q_{\rm keep}}\), this lower estimate is at most \(e^{-c's v}\).
+
+Take \(C_H\) large, \(p'/r\) small, then \(R/g\) sufficiently small. These thresholds can all be fixed independently of \(s\), by (955). We have proved, with \(c''>0\) independent of the ratios below the thresholds,
+\[
+             \|\sqrt{w_0}\|\le e^{-c''s v},\qquad
+                          \int w_i\le e^{2s p'A}\quad(i=1,2).    \tag{956}
+\]
+Here the first norm is the operator norm and we used \(s v\to\infty\) to absorb fixed factors. The same single-list bound holds at any other time circumference \(p''\) in the given length range with \(p''\) replacing \(p'\). Only the first line of (955) is needed for it.
+
+## Completion of the power estimate
+
+**PROVED.** Use \(t,n,X,Y,Z,l,u,j\) from (923) and (940), returning to \(l=n/64\). We check the modifications precisely. Take \(w\) a multiple of four of order \(\alpha\delta t\), for instance \(4\lfloor\alpha\delta t/4000\rfloor\), and use the raw time records of width \(w\) throughout. Thus \(w\) is constant **as \(j\) and \(u\) vary** at each geometry. At fine-grid \(j\in[\alpha u,2\alpha u]\) take
+\[
+              j_0=4\lfloor j/4\rfloor,\qquad
+                   p'=2(j_0+3w/4),\qquad r=4\lfloor u/16\rfloor .
+\]
+Restrict to the inputs of the retained observations of (954) in the \(x\) intervals used for (923). They fit the original raw windows and one common time half-strip in the shorter comparison, since the required span is at most \(j_0+w/2+O(1)\). The same holds for a cross comparison at \(j_1,j_2\) with its own \(p'\) on each side. As after (941), take aligned centers at \(0,4\lfloor j_1/4\rfloor\) in the first and the same relative coordinates in the second. A displacement from the rounded second center of at most eight is harmless in its half-strip. The forward rules in the single-list kernels can use translated fine placements. For the paired law the positions are integral on every observed grid. The gap \(g\) can be chosen by rounding down a sufficiently small fixed fraction of \(w\) to a multiple of four.
+
+By (939), \(B_{2r}(p')\ge s r A\) once \(p'/r\) is sufficiently small, by taking \(\alpha\) small. All sizes used here exceed \(R\) by taking \(b\) sufficiently small. Then (956) gives for the simultaneous interval test exactly the bound used in (923), with a fixed positive constant multiplying \(L\) in the negative term. Indeed the two single costs divided by \(s v\) are at most \(C\alpha+o(1)\). Take \(\alpha\) small enough also for these. The disjoint-interval trace estimate, followed by (919), applies unchanged because the retained reads are still inside the padding and each normalized transfer has a contraction in the unused intervals. The number of tests satisfies \(k r\ge c n\) as before. This proves (923) with \(c_0 L\) in place of \(c_0 n A\), including its cross version, independently of \(\delta\).
+
+The time continuation (928) uses \(w\le\alpha\delta t/1000\), so on \(\operatorname{Re}\zeta\ge\alpha u/2\) both gaps remain positive and \(2(\operatorname{Re}\zeta-w)\ge\alpha\delta t/4\). The half-strip at \(t\) has width \(t+w\), hence \(p_1\le3t\) in (930). In (933) the two displaced copies use just an arc of length \(t+w\) in time each, and the gaps needed to isolate the moving window are at least \(t/2\) as before. Thus the interpolation and sampling arguments following (941) hold with the same uniform constants, using \(L=s n A\). In particular the slit propagation to \(t\) has a coefficient at least a fixed positive constant times \(u/t\), independently of \(\delta\). The contradiction in (935) applies.
+
+To summarize the choices, fix \(\tau,\epsilon,H_0\) once. Use the threshold from (954) on \(g/w\) and a sufficiently small \(\alpha\) from (956) and the interval test. The constants for the contradiction do not depend on the chosen \(\delta\), provided \((T/g)^\theta\le2\) and the indicated pressure comparisons hold. Choose \(\delta,\eta,K_0,J,\rho'\) as for (940), then the fixed size of \(w/t\) and \(g/t\) with the stated rounding, then \(b\) small enough for all the comparisons including \(R/g\) in (955). We are free to make \(\theta,\rho\) sufficiently small for (944) to imply \(M(bT)\le(1+\rho')s\), with \(\theta<(1-\tau)/2\). This also ensures \((T/g)^\theta\le2\) for large \(T\). In particular the earlier choices in no way require a positive lower bound on \(\theta\). Finally \(T\) can be taken large and the same polynomial cutoff requirement can be used as after (941), increasing \(D_*\) if necessary. We have excluded (944), proving (943). \(\square\)
 

@@ -1,0 +1,31 @@
+Python 3.12.16
+reading-openai.py
+[107, 107, 255, 2047]
+Cut dimension and weighted parity controls passed.
+Conditional variance and binary contraction product passed.
+reading-alpoge.py
+Conditional reflections, mixed labels and perturbation bounds passed.
+Largest finite return error below 0.0001: True
+m=10000: early 0.994307, square-root 0.594537, late 0.021062
+m=100000000: early 0.999943, square-root 0.594537, late 0.000362
+m=1000000000000: early 0.999999, square-root 0.594537, late 0.000005
+lift-test.py
+Single-term obstructions passed.
+(L1)–(L4) passed on 240 positive kernels.
+m=2, ratios to predicted leading terms of L, V, D: 1.000000 0.999999 1.000000
+m=3, ratios to predicted leading terms of L, V, D: 1.000000 0.999999 1.000000
+m=6, ratios to predicted leading terms of L, V, D: 1.000004 0.999998 1.000000
+The finite controls do not test matched Wilson scaling.
+Spatial translation and crossing bounds passed on nine cyclic models.
+harmonic.py
+Time convexity, tensor harmonics and shared Gaussian signs passed on 83 transfers.
+m=2, opposite loss=0.281250, first sign power=0.045623, G times power=0.041804
+m=3, opposite loss=0.382812, first sign power=0.054309, G times power=0.081685
+m=12, opposite loss=0.499756, first sign power=0.036669, G times power=0.279595
+m=40, opposite loss=0.500000, first sign power=0.012348, G times power=0.333793
+m=120, opposite loss=0.500000, first sign power=0.004161, G times power=0.343215
+rare.py
+Orbit, mixture, shift and power inequalities passed on 36 cyclic tests.
+Shared versus fresh start probabilities at h=374: 0.047619, 1.7132e-15
+Growth recursion, strict overhead margin and entropy constants passed.
+Five finite diagnostics completed. No verification of Wilson scaling or of a number-theory proof is implied.

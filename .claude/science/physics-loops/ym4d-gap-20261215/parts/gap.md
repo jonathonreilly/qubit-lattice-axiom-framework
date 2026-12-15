@@ -3,7 +3,13 @@ lease_until: 2026-12-15T16:45:00Z
 
 ## State of attack
 
-**Fifth checkpoint, current.** The [response bound](../../../../../research/mass-gap/ym4d-20261215/followup/response.md) uses Wilson positivity and the actual one-slice conditional laws to give (R1)–(R5). The one-step cost is at most $2(\exp(G/m)-1)$ with $G=\log(M_m/M_{2m})$ in that note. The order $1/m$ bound requires bounded normalized heat counts at each fixed physical size. A two-state control has this stability and a nonvanishing independent loss. The new input needed is dynamical.
+**Sixth checkpoint, current.** Read [the new index](../../../../../research/mass-gap/ym4d-20261215/followup/README.md), [the shared-slice estimate](../../../../../research/mass-gap/ym4d-20261215/followup/rare.md) and the two source records on OpenAI and Alpöge. On the sparse sequence (S4), (S5) needs stable rows with probability only $3/\sqrt{q_i}$. The transfer from this probability to (1102) is conditional on the ordered construction and all its identification inputs. The earlier independent redraw comparison (R6) and the balanced labels are optional routes now.
+
+**Next work.** Try to bound the actual lower tail of the conditional loss on Wilson slices. In (S7) test a tilt depending on gauge-invariant coarse variables, with explicit relative entropy including its normalization. Keep the original conditional law in the loss. Independently seek the lower bound on the conditional power in (S6) via gluing, including the row denominators. A third route is to push the one-frequency estimate (H1) via Wilson response. Test proposed methods against the high-rank family in harmonic.md and the loss of normalization in the arithmetic controls. Check the full finite-to-physical implication separately. If no estimate improves, give priority to a competing dynamics-based route over another reformulation.
+
+**Sources.** The source readers used the OpenAI manuscripts at d8a83e95f2784780115951f4e26343f0de305676, Alpöge's November note and selected proof modules of the December release via the unofficial mirror at e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92. The precise scope is in reading-openai.md and reading-alpoge.md. Inspect the relevant primary passages before extending these arguments. Distinguish the projects and do not assume the number-theory conclusions. Search on 15 December 2026 covered the primary source releases and the MIT project-zeros check, repo main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9 and open PRs for arithmetic tensor geometry, and the earlier notebook for tensor powers, overlap estimates and spatial shifts. Reused §§253, 408–411, especially (1101)–(1105), Lemmas 776 and 783 and Theorems 777–778. Earlier work already used concentrated predictions and spatial motion. No novelty claim.
+
+**Fifth checkpoint.** The [response bound](../../../../../research/mass-gap/ym4d-20261215/followup/response.md) uses Wilson positivity and the actual one-slice conditional laws to give (R1)–(R5). The one-step cost is at most $2(\exp(G/m)-1)$ with $G=\log(M_m/M_{2m})$ in that note. The order $1/m$ bound requires bounded normalized heat counts at each fixed physical size. A two-state control has this stability and a nonvanishing independent loss. The new input needed is dynamical.
 
 Attack (R6) or a weaker bound on the same row vector $U$. Condition first on the temporal neighbors and peel away the conditioning on successive physical blocks. Charge disjoint conditional components together by (R4), or try solving the weighted divergence problem behind (R5) only for heat-smoothed observables. A full Poincaré estimate for all functions could be as hard as the original problem. Bound the cumulative cost, including residual dependence on remote pins and all high-order components. An $O(m)$ comparison alone does not suffice if $G$ stays order one. For a constant label a sufficient target is ordered $\limsup B_m G/m$ tending to zero along increasing physical sides. For nonconstant labels see the fourth checkpoint. Verify any proposed gain against the explicit two-state example and the massless Gaussian control. Keep another agent on a route independent of the transfer reduction. Audit the conditional implications and the matched construction separately.
 
@@ -29,6 +35,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: WilsonStableRowProbability on (S4) via (S5), repeated cuts or tilted measure -> positive gap with matching
+- argued: StableRowProbability given common matched representative, heat and momentum tightness, and (1101)–(1105) with construction inputs -> conditional gap
+- argued: SharedSignHarmonic -> antipodal response bound (H1)
+- argued: AntipodalResponse given the chain hypotheses -> conditional gap via (L6)
 - argued: ThermalTraceRatio -> WholeSliceStability, simultaneous color projection and weak derivative bounds
 - open: WholeSliceStability + Wilson-specific multiscale estimate -> IndependentPredictionLoss via (R6) or a substitute
 - open: WilsonPredictionLoss -> balanced label estimate on the matched physical model

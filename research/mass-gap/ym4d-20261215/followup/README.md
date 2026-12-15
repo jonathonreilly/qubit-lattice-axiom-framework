@@ -2,6 +2,20 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## From two source readings to a less restrictive test
+
+Start with [the shared-slice experiment](rare.md). Equation (S5) needs stable predictions only on a small fraction of initial slices on a sequence of physical tori. There is no estimate yet proving this fraction is large enough for Wilson theory. This route avoids (R6) and the earlier requirement to find a balanced partition.
+
+| Study | Application | What still needs proof |
+|---|---|---|
+| Tensor reader, [OpenAI's code construction](reading-openai.md) | An exact binary code for the signs of Wilson plaquettes given the adjoint links, with weighted interface contractions (O4). | Control persistent transmission and the conditional mean across adjoint backgrounds. |
+| Alpöge reader, [theta lifts and the December profile](reading-alpoge.md) | Transfers the actual smoothing function of the December Lean proof to a product of conditional reflections, with truncation and implementation errors. | Prove a fractional drop in the allowed range of depths. |
+| Lifts worker, [single-row prediction](lift-test.md) | Two quantities on one circle suffice at fixed aspect. A second route uses translations on many shapes and needs only an average loss below $2/27$. | Obtain a Wilson bound on the selected shapes. |
+| Lead with filter reviewer, [one time frequency](harmonic.md) | One sign projection shared across time controls a sum of odd tensor powers. Small first-harmonic power controls the antipodal loss with an explicit multiplier. | Control the product in (H1). The multiplier cannot be removed for general transfers. |
+| Lead with filter reviewer, [stable slices](rare.md) | Selects a rare set via a common input for repeated cuts, or via a change of measure costing logarithmic relative entropy. | Prove a lower bound on its true weight, using the unchanged Wilson prediction. |
+
+OpenAI's papers and Alpöge's announcements describe different constructions. The two source notes specify the original texts, sections, provenance and limitations of the reading. They draw on selected technical passages, including a mirror of the December Lean source. No number-theory conclusion is a premise of the deductions here. Each file has a matching Python diagnostic. Run the five scripts with assertions enabled to reproduce [the replay](READING-CHECKS.txt). The scripts include finite matrix calculations and floating-point checks. None is an independent audit.
+
 ## Response under resampling
 
 The lead, slab and cube workers found a [whole-slice prediction bound](response.md). The prediction of an opposite slice is stable under conditional resampling, with an explicit trace cost and no multiplier counting spatial links. It applies to an entire color of independent link updates and to weighted gradient tests. The comparison (R6) to independent samples within a label remains open. A two-state family shows the logical distinction. Run [response.py](response.py) with assertions enabled to reproduce the [finite diagnostics](RESPONSE-CHECKS.txt).

@@ -8,6 +8,10 @@ See [the current research handoff](../../../.claude/science/physics-loops/ym4d-g
 
 ## Current lead result
 
+The [latest result](followup/rare.md) is a conditional reduction to the probability of a stable prediction on a sequence of physical tori. It permits that probability to decrease with the size of the box. The missing lower bound can be attacked by [repeated binary observations](followup/rare.md#A-conditional-repetition-test), by a change of measure, or via the [single-frequency bound](followup/harmonic.md) on a different sequence. This follows from the [OpenAI and Alpöge source studies](followup/README.md) and the [single-row translation estimate](followup/lift-test.md). It leaves the common matching and construction premises in place.
+
+### Previous approaches
+
 The [prediction estimate](followup/response.md) bounds the change under resampling one whole slice. No factor counting spatial links enters. At fixed physical size, bounded normalized heat counts give an inverse time-step count for the squared change. The open task is to control what has to be paid to reach an independent configuration.
 
 ### Single-circle test

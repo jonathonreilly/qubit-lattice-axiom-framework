@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Weak-field lower signal and a restriction on every seed
+
+[Local curvature packets](ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units. [Check](ward10.py) and [output](WARD10.txt).
+
 ## Failure modes of the threshold tuning
 
 A [fixed three-state action](escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class. [Check](escape10.py) and [output](ESCAPE10.txt). [Check](entropy10.py) and [output](ENTROPY10.txt). [Check](endpoint10.py) and [output](ENDPOINT10.txt).

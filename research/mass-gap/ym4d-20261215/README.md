@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[Local curvature packets](followup/ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units.
+
 A [fixed three-state action](followup/escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](followup/entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](followup/endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class.
 
 A [flat holonomy integral](followup/tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation.

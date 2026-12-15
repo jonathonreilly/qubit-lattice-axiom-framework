@@ -3,6 +3,8 @@ lease_until: 2026-12-15T20:22:00Z
 
 ## State of attack
 
+**Weak-field lower signal and a restriction on every seed.** [Local curvature packets](../../../../../research/mass-gap/ym4d-20261215/followup/ward10.md) in the pure Wilson model have a connected bounded signal at lattice distances of order $(\beta/(\log\beta)^2)^{1/6}$ for large coupling on sufficiently large even tori. The neutral seed consequently requires $\beta\le C n^6(\log n)^2$. A signal on this scale can still collapse in physical units. Estimate signed cancellation in the Ward terms rather than summing absolute cell costs. Check the static-color transfer and the uniformity of gauge paths first. Determine the actual scale of the first crossings and seek a witness at that same scale. The primary-source follow-up is in ward10.md.
+
 **Failure modes of the threshold tuning.** A [fixed three-state action](../../../../../research/mass-gap/ym4d-20261215/followup/escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](../../../../../research/mass-gap/ym4d-20261215/followup/entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class. Control earlier heat on a smaller Wilson box to exclude entropy escape, then bound the survival of a local signal as spatial volume grows. Finite-size energy alone cannot do this.
 
 **Existence of a threshold tuning.** A [flat holonomy integral](../../../../../research/mass-gap/ym4d-20261215/followup/tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation. Bound the growth of the crossing couplings and find a bounded local witness at spacing $1/n$. Test escape of the thermal weight into many modes or finite-volume states. No nontrivial matched construction is established.
@@ -74,6 +76,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Weak-field lower signal and a restriction on every seed under the hypotheses above. Estimate signed cancellation in the Ward terms rather than summing absolute cell costs. Check the static-color transfer and the uniformity of gauge paths first. Determine the actual scale of the first crossings and seek a witness at that same scale. The primary-source follow-up is in ward10.md.
 
 - argued: Failure modes of the threshold tuning under the hypotheses above. Control earlier heat on a smaller Wilson box to exclude entropy escape, then bound the survival of a local signal as spatial volume grows. Finite-size energy alone cannot do this.
 

@@ -1,0 +1,4 @@
+Noncommuting cube transports passed
+Form projection and 12-entry passed
+Dyadic offsets and averaged seam counts passed
+Positive temporal image sum and independent color average passed

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Finite observation
+
+The [quantized Wilson estimate](bin7.md) extends the color switch below to finite bins of diameter $1/(200\sqrt{\beta})$ in a slab of logarithmic lattice width. It also bounds the entropy of the gauge-fixed record and permits sparse independent erasures. [Replay](BIN7.txt) with [bin7.py](bin7.py). The size of the stable fraction remains unknown.
+
 ## Direct Wilson estimates for the stable-slice test
 
 These are working arguments under the precise cutoff and thermal assumptions in each note. The gap remains open.

@@ -1,0 +1,5 @@
+branching upper bound 0.30312192
+256 pairs of adjacent faces, both signs and all local exchanges passed
+axial recovery 4 1 704 edges
+axial recovery 6 3 5832 edges
+axial recovery 8 4 17920 edges

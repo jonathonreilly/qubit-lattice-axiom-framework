@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A bounded local excitation at a selected scale
+
+The [last crossing construction](band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units. [Check](band14.py) and [output](BAND14.txt).
+
 ## Seeded perimeter and smooth tests on longer scales
 
 The [plane test](perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes. [Check](perimeter14.py) and [output](PERIMETER14.txt). [Check](gain14.py) and [output](GAIN14.txt).

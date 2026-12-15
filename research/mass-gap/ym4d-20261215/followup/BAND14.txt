@@ -1,0 +1,6 @@
+J=4, approximate c_m=1.97250883
+J=8, approximate c_m=1.54859502
+J=16, approximate c_m=1.30554734
+J=32, approximate c_m=1.16839867
+J=64, approximate c_m=1.09201183
+finite algebra passed

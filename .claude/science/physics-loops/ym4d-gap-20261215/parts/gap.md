@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**A bounded local excitation at a selected scale.** The [last crossing construction](../../../../../research/mass-gap/ym4d-20261215/followup/band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units. Compare the selected scale to the seed scale or exclude small slow spectral weights by a bound uniform over the full local algebra.
+
 **Seeded perimeter and smooth tests on longer scales.** The [plane test](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](../../../../../research/mass-gap/ym4d-20261215/followup/gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes. Control the derivative and cubic costs at $\lambda=m^{1.30}$ with this improved input and audit the combined powers.
 
 **Eight-thirds seed bound with fixed positive slack.** The [weighted filling](../../../../../research/mass-gap/ym4d-20261215/followup/fill14.md) and the [full calculation](../../../../../research/mass-gap/ym4d-20261215/followup/seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows. Test the zero-slack losses by keeping the two surviving transports as one color tensor. Extend the seeded perimeter range with the full plane convolution and track the residual norms under replication. Continue the local witness investigation.
@@ -108,6 +110,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A bounded local excitation at a selected scale under the hypotheses above. Compare the selected scale to the seed scale or exclude small slow spectral weights by a bound uniform over the full local algebra.
 
 - argued: Seeded perimeter and smooth tests on longer scales under the hypotheses above. Control the derivative and cubic costs at $\lambda=m^{1.30}$ with this improved input and audit the combined powers.
 

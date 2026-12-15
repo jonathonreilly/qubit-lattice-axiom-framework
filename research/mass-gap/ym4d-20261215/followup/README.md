@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Local total variation and time reconstruction
+
+Given the short seed (J9.1), [local total variation](local9.md) is bounded by $C\sqrt{(w+n)/L}$ between periodic and Perron laws on eligible regions of width $w$. For bounded local words this yields a subsequential time reconstruction with a unique vacuum and a uniform spectral lower bound on its complement when $an$ stays bounded. That complement could be empty. This does not identify the physical theory. [Check](local9.py) and [output](LOCAL9.txt).
+
 ## Single neutral seed and uniform neutral gap
 
 The [crossed second differences](plateau9.md) extend a short neutral trace bound to a band of rectangles. The [four orientations](joint9.md) propagate a rank-one neutral defect alongside a finite auxiliary rank. If $\theta(u;n^3)\le1/4$ at sufficiently small $u/n$, every cube $L\ge n$ at that coupling has neutral gap at least $1/n$ in lattice units and neutral thermal excess at most $e^{-L/n}$. This is conditional. No such physical seed or matched construction has been obtained. [Check](plateau9.py) and [output](PLATEAU9.txt). [Check](joint9.py) and [output](JOINT9.txt).

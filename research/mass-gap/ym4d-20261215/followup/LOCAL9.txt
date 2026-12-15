@@ -1,0 +1,4 @@
+Fourth moment by paths and ordered spacings passed
+Ties and all neutral cut patterns passed
+Neutral path comparison with three slow charged bits passed
+Positive-buffer rounding inequality passed

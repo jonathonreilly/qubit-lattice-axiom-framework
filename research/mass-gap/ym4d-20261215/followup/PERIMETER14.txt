@@ -1,0 +1,1 @@
+initial, cubic and quadratic powers, offsets and three lost bounds passed

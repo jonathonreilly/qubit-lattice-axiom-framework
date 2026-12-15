@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [plane test](followup/perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](followup/gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes.
+
 The [weighted filling](followup/fill14.md) and the [full calculation](followup/seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows.
 
 The [smooth residual](followup/smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](followup/der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons.

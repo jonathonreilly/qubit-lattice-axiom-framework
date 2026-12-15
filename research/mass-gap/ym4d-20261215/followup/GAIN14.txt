@@ -1,0 +1,1 @@
+two local steps, near-pair alternative and nine kernel samples passed

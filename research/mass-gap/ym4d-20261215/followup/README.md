@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Seeded perimeter and smooth tests on longer scales
+
+The [plane test](perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes. [Check](perimeter14.py) and [output](PERIMETER14.txt). [Check](gain14.py) and [output](GAIN14.txt).
+
 ## Eight-thirds seed bound with fixed positive slack
 
 The [weighted filling](fill14.md) and the [full calculation](seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows. [Check](fill14.py) and [output](FILL14.txt). [Check](seed14.py) and [output](SEED14.txt).

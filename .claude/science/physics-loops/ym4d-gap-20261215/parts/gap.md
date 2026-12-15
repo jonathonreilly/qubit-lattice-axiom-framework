@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**Seeded perimeter and smooth tests on longer scales.** The [plane test](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter14.md) argues a fourth norm perimeter bound through side $\lambda^{2/3}$ under the passing seed. The [second insertion](../../../../../research/mass-gap/ym4d-20261215/followup/gain14.md) then saves $\Lambda^{-1/3}$ on smooth residuals at $R\gtrsim\Lambda^{2/3}$, $\lambda\ge\Lambda$, with logs. The massless control passes. Control the derivative and cubic costs at $\lambda=m^{1.30}$ with this improved input and audit the combined powers.
+
 **Eight-thirds seed bound with fixed positive slack.** The [weighted filling](../../../../../research/mass-gap/ym4d-20261215/followup/fill14.md) and the [full calculation](../../../../../research/mass-gap/ym4d-20261215/followup/seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows. Test the zero-slack losses by keeping the two surviving transports as one color tensor. Extend the seeded perimeter range with the full plane convolution and track the residual norms under replication. Continue the local witness investigation.
 
 **Cancellation in individual square merges and signed derivatives.** The [smooth residual](../../../../../research/mass-gap/ym4d-20261215/followup/smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](../../../../../research/mass-gap/ym4d-20261215/followup/der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons. Check that the first filling can use the gain twice in the absence of independence. Count all stopped terms at $\lambda=m^{4/3+e}$.
@@ -106,6 +108,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Seeded perimeter and smooth tests on longer scales under the hypotheses above. Control the derivative and cubic costs at $\lambda=m^{1.30}$ with this improved input and audit the combined powers.
 
 - argued: Eight-thirds seed bound with fixed positive slack under the hypotheses above. Test the zero-slack losses by keeping the two surviving transports as one color tensor. Extend the seeded perimeter range with the full plane convolution and track the residual norms under replication. Continue the local witness investigation.
 

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Seeded rectangle moments in two time directions
+
+Two [Perron comparisons](mart13.md) on the same isotropic torus give square-root area moments at arbitrary fixed order for sufficiently large periods under (J9.1). The signed Ward expansion then forces $\beta\le C n^3(\log n)^{11/2}$ for every large passing seed. The comparison needs the seed and a volume chosen after the moment order. [Check](mart13.py) and [output](MART13.txt).
+
 ## A coupled reflection bound and localized derivatives
 
 Keeping the adjacent squared-chord product in the [two-cut recurrence](mixed12.md) gives $\|1-W(u,v)\|_4\le C(uv)^{5/8}/\sqrt\beta$. With the sharper path derivative estimates every passing seed must satisfy $\beta\le C_\epsilon n^{36/11+\epsilon}$ for every fixed $\epsilon>0$. This still permits loss of the bounded packet at physical separation. [Check](mixed12.py) and [output](MIXED12.txt).

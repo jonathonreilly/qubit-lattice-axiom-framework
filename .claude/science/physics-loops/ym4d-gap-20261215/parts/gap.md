@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T22:27:00Z
+lease_until: 2026-12-15T23:28:00Z
 
 ## State of attack
+
+**Seeded rectangle moments in two time directions.** Two [Perron comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/mart13.md) on the same isotropic torus give square-root area moments at arbitrary fixed order for sufficiently large periods under (J9.1). The signed Ward expansion then forces $\beta\le C n^3(\log n)^{11/2}$ for every large passing seed. The comparison needs the seed and a volume chosen after the moment order. Attack the $m^3/\lambda^2$ remainders via signed local field moments. Improve the smooth residual, including small squares. No matching lower tuning or physical spectral assertion follows.
 
 **A coupled reflection bound and localized derivatives.** Keeping the adjacent squared-chord product in the [two-cut recurrence](../../../../../research/mass-gap/ym4d-20261215/followup/mixed12.md) gives $\|1-W(u,v)\|_4\le C(uv)^{5/8}/\sqrt\beta$. With the sharper path derivative estimates every passing seed must satisfy $\beta\le C_\epsilon n^{36/11+\epsilon}$ for every fixed $\epsilon>0$. This still permits loss of the bounded packet at physical separation. Attack the signed sum over transverse planes in (C12.4) of chain12. Check whether reflection or a second scale of Ward tests improves $1/R$ while keeping a uniform bound across centers. Preserve the common normalization and account for cutoff derivatives. The matched Wilson limit and the physical gap remain open.
 
@@ -92,6 +94,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Seeded rectangle moments in two time directions under the hypotheses above. Attack the $m^3/\lambda^2$ remainders via signed local field moments. Improve the smooth residual, including small squares. No matching lower tuning or physical spectral assertion follows.
 
 - argued: A coupled reflection bound and localized derivatives under the hypotheses above. Attack the signed sum over transverse planes in (C12.4) of chain12. Check whether reflection or a second scale of Ward tests improves $1/R$ while keeping a uniform bound across centers. Preserve the common normalization and account for cutoff derivatives. The matched Wilson limit and the physical gap remain open.
 

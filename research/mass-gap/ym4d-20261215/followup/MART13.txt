@@ -1,0 +1,2 @@
+threshold beta log power 11/2 secondary costs -9/2 -7/2 -4
+9 reversible cases and the irreversible triangle-wave control passed

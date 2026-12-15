@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Neutral sector across odd periods
+
+The [electric projection](center8.md) for odd scale factors pays the factor eight once over the whole sequence. It uses adjoint data with the twist partition weights. The required lower bound for that law is open. [Check](center8.py) and [output](CENTER8.txt).
+
 ## Three winding bits
 
 The [corrected sign record](winding7.md) adds three field bits and an independent choice of origin to the finer adjoint measurements. The resulting two-record affinity approximates the full translated Wilson trace in absolute error, with no factor of eight. It still needs a lower bound on that finer affinity. See the [finite controls](winding7.py) and [output](WINDING7.txt).

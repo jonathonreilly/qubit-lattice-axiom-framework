@@ -1,0 +1,4 @@
+Odd triangular basis and electric fluxes passed
+Perfect coarse overlap, zero fine overlap at the flip passed
+Conditional sign projections and averaging passed
+3D binary gauge toy, projected skew and rectangle, tanh beta 1/2: 20875/16384 12925/4096

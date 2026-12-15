@@ -1,11 +1,13 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T17:25:00Z
+lease_until: 2026-12-15T18:25:00Z
 
 ## State of attack
 
+**Neutral sector across odd periods.** The [electric projection](../../../../../research/mass-gap/ym4d-20261215/followup/center8.md) for odd scale factors pays the factor eight once over the whole sequence. It uses adjoint data with the twist partition weights. The required lower bound for that law is open. Try to control the conditional sign weight w under the geometric mean of the translated pair densities. Uniformly mixing the eight normalized measures gives the wrong weights. Keep the unprojected alternative.
+
 **Reproduction.** [Full replay](../../../../../research/mass-gap/ym4d-20261215/README.md#reproduce-the-research-record) includes the synthetic $H_0=40$ trial that missed a positive margin at step 26, alongside $H_0=34$. The initial value had been changed after the first trial. Neither is a measured Wilson input. The next mathematical obligation is unchanged.
 
-**Tenth checkpoint, current.** [Three winding bits](../../../../../research/mass-gap/ym4d-20261215/followup/winding7.md) resolve the sign cost for a *finer* record. Read with [the pair estimate](../../../../../research/mass-gap/ym4d-20261215/followup/pair7.md) and [the growth proof](../../../../../research/mass-gap/ym4d-20261215/followup/aligned7.md). No construction or physical gap yet. On the new bins, $A_+(g)$ approximates the full trace ratio with vanishing absolute error per fixed shape under the heat assumptions. The minimum-weight decoder does not use the unknown prediction law. No independent verification. Finite diagnostics include two separately nonexact winding components with exact union and a degenerate correction with unstable untreated periods.
+**Tenth checkpoint.** [Three winding bits](../../../../../research/mass-gap/ym4d-20261215/followup/winding7.md) resolve the sign cost for a *finer* record. Read with [the pair estimate](../../../../../research/mass-gap/ym4d-20261215/followup/pair7.md) and [the growth proof](../../../../../research/mass-gap/ym4d-20261215/followup/aligned7.md). No construction or physical gap yet. On the new bins, $A_+(g)$ approximates the full trace ratio with vanishing absolute error per fixed shape under the heat assumptions. The minimum-weight decoder does not use the unknown prediction law. No independent verification. Finite diagnostics include two separately nonexact winding components with exact union and a degenerate correction with unstable untreated periods.
 
 **New obligation.** Seek $A_+(g)\ge2/\sqrt q$ in the stated ordered lower limits, or retain the coarser $16/\sqrt q$ target below. They are distinct. Under the two actual records the individual labels are uniform given the adjoint data by a simultaneous flat transformation. Analyze the conditional distribution of their *difference* under the geometric mean weighting of the two shifted adjoint laws. A lower bound for the coarser affinity alone does not imply the finer one with the same constant. First test the successive-block approach below on the shifted massless Gaussian control. Seek a genuinely subextensive estimate using Wilson dynamics, or change routes. Do not spend a run on equivalent tests. Keep attacking construction and uniqueness separately.
 
@@ -52,6 +54,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: NeutralPeriodTransport for odd factors given heat and shape hypotheses -> AlignedFiniteGrowth with projected affinity
 
 - argued: QuantizedAdjointCollar under (B7.1) -> recovery of the score at fixed shape given heat control
 - argued: TwoCollarBridge under (P7.1) -> rectangle comparison with eight sign sectors

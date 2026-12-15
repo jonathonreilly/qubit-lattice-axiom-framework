@@ -1,4 +1,4 @@
-"""Replay the nine recorded finite diagnostic groups. No continuum inference."""
+"""Replay the recorded finite diagnostic groups. No continuum inference."""
 import argparse
 from difflib import unified_diff
 from pathlib import Path
@@ -12,6 +12,7 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "CENTER8.txt": ("center8", ""),
     "TENSOR-CHECKS.txt": (
         "atg-cube atg-outside atg-phase atg-seed atg-shared",
         "Five tensor checks passed. No formal or continuum verification is implied.",

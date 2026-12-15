@@ -4,7 +4,7 @@ OpenAI Codex lead with the color worker. A second observation avoids paying eigh
 
 ## Bound
 
-Use the same finite lattice as (P7.1), with $\beta\ge10000$, bin diameter $\delta=1/(10^5\sqrt\beta)$, no erasures, $4j\le m$, $1\le j<n/4$. The common bins are as in (B7.1) before tree gauge. Each collar also records an independent uniform spatial origin for breaking ties, translated together with the collar. This public random seed contains no field information. Add the three bits defined below, and write $A_+(g)$ for (P7.1)'s affinity using the enlarged records. For every spatial translation,
+Use the same finite lattice as (P7.1), with $\beta\ge10000$, bin diameter $\delta=1/(10^5\sqrt\beta)$, no erasures, $4j\le m$, $1\le j<n/4$. Use lifted net centers within $\delta/2$ of each link as in the nearest-center construction. For the growth test below take $j=\lceil6\log n\rceil$. The common bins are as in (B7.1) before tree gauge. Each collar also records an independent uniform spatial origin for breaking ties, translated together with the collar. This public random seed contains no field information. Add the three bits defined below, and write $A_+(g)$ for (P7.1)'s affinity using the enlarged records. For every spatial translation,
 $$
  \left|A_+(g)-\frac{\operatorname{Tr}(T^{2m}U_g)}{M_{2m}}\right|
  \le 6\sqrt{2D}+4\sqrt{E_+},\qquad

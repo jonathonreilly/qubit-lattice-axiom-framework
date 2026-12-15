@@ -2,6 +2,16 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Direct Wilson estimates for the stable-slice test
+
+These are working arguments under the precise cutoff and thermal assumptions in each note. The gap remains open.
+
+* The color worker's [conditional sign estimate](color7.md) shows that a physically shrinking slab of adjoint data captures the prediction score up to vanishing mean square error. It uses a pair switch on connected face discrepancies.
+* The gluing worker's [normalization estimate](glue7.md) shows that naively multiplying the ordinary weights of $h$ circles on their common slice changes the law. Its likelihood correction has second moment at least $\exp(c(h-1)n^3)$ at large inverse coupling under the stated size condition.
+* The tilt worker's [path estimate](tilt7.md) rules out an asymptotic improvement in mean score from bounded-entropy conditioning on graphs of sufficiently long bare path products under the stated hypotheses. It includes a massless Gaussian control.
+
+[Replay](WILSON7.txt) with each note's same-stem Python script. The lead and audit worker made internal checks. No independent verification is claimed.
+
 ## From two source readings to a less restrictive test
 
 Start with [the shared-slice experiment](rare.md). Equation (S5) needs stable predictions only on a small fraction of initial slices on a sequence of physical tori. There is no estimate yet proving this fraction is large enough for Wilson theory. This route avoids (R6) and the earlier requirement to find a balanced partition.

@@ -1,9 +1,13 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T16:45:00Z
+lease_until: 2026-12-15T17:25:00Z
 
 ## State of attack
 
-**Sixth checkpoint, current.** Read [the new index](../../../../../research/mass-gap/ym4d-20261215/followup/README.md), [the shared-slice estimate](../../../../../research/mass-gap/ym4d-20261215/followup/rare.md) and the two source records on OpenAI and Alpöge. On the sparse sequence (S4), (S5) needs stable rows with probability only $3/\sqrt{q_i}$. The transfer from this probability to (1102) is conditional on the ordered construction and all its identification inputs. The earlier independent redraw comparison (R6) and the balanced labels are optional routes now.
+**Seventh checkpoint, current.** [Wilson estimates](../../../../../research/mass-gap/ym4d-20261215/followup/README.md) address the sixth checkpoint. The score is recoverable from adjoint links in a shrinking collar on the stated refinements. Neither conditioning on isolated bare paths under the hypotheses of (T7.1) nor uncorrected replication provides the desired gain. Keep exact row normalization. The next target is the continuous adjoint contribution. Try controlled resolution of the collar and derive a lower bound on its stable fraction. Explore meshes admitting a direct finite recurrence in parallel.
+
+Scope correction after rereading the [imported notebook](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/db64d2c37fa8eccea74689296f248f39bc76d985/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-fresh-attack-astra63/build.md), §§1–2, 8, 51, 79–80, 253 and 408. All uses of the gap conclusion through Theorem 144 are conditional on construction and physical identifications and apply within each nontrivial phase. Theorem 1 already assumes a unique vacuum in that setting. These implications cannot establish uniqueness for a periodic mixture or assert existence of a nontrivial theory. Uniform compact heat bounds are for the selected matched family, not a generic one-loop trajectory.
+
+**Sixth checkpoint.** Read [the new index](../../../../../research/mass-gap/ym4d-20261215/followup/README.md), [the shared-slice estimate](../../../../../research/mass-gap/ym4d-20261215/followup/rare.md) and the two source records on OpenAI and Alpöge. On the sparse sequence (S4), (S5) needs stable rows with probability only $3/\sqrt{q_i}$. The transfer from this probability to (1102) is conditional on the ordered construction and all its identification inputs. The earlier independent redraw comparison (R6) and the balanced labels are optional routes now.
 
 **Next work.** Try to bound the actual lower tail of the conditional loss on Wilson slices. In (S7) test a tilt depending on gauge-invariant coarse variables, with explicit relative entropy including its normalization. Keep the original conditional law in the loss. Independently seek the lower bound on the conditional power in (S6) via gluing, including the row denominators. A third route is to push the one-frequency estimate (H1) via Wilson response. Test proposed methods against the high-rank family in harmonic.md and the loss of normalization in the arithmetic controls. Check the full finite-to-physical implication separately. If no estimate improves, give priority to a competing dynamics-based route over another reformulation.
 
@@ -35,6 +39,9 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: AdjointCollar given the heat bounds -> stable score projection
+- argued: RawGluingCost and BarePathObstruction -> restrictions on S6 and S7
+- open: ContinuousAdjointPrediction -> WilsonStableRowProbability
 - open: WilsonStableRowProbability on (S4) via (S5), repeated cuts or tilted measure -> positive gap with matching
 - argued: StableRowProbability given common matched representative, heat and momentum tightness, and (1101)–(1105) with construction inputs -> conditional gap
 - argued: SharedSignHarmonic -> antipodal response bound (H1)

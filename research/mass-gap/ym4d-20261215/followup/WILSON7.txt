@@ -1,0 +1,13 @@
+Python 3.12.16
+color7.py
+Collar primitive, winding correction and pair-weight switch passed.
+Chessboard extremizer step passed for 65534 nonconstant patterns.
+glue7.py
+Independent links on sides 4,5,6: [48, 76, 162]
+Conditional transport and integrated Jensen controls passed on 16 radial mixtures.
+Raw, corrected and Gaussian normalization controls passed.
+tilt7.py
+SU(2) character integration and product bounds passed.
+Periodic projection calculation passed.
+Rare-event entropy inequality passed.
+Massless Gaussian antipodal law and uniform score obstruction passed.

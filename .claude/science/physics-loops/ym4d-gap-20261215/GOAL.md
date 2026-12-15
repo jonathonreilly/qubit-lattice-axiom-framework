@@ -1,11 +1,11 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-15T16:45:00Z
+lease_until: 2026-12-15T17:25:00Z
 
 ## Contract
 
-On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson theory in four dimensions, establish a unique vacuum and some positive physical energy below which the orthogonal complement has no spectrum. A conditional result must identify all inputs on the chosen limit and sector. No framework axioms enter. A solution of the full Yang–Mills existence and mass gap problem would also require the construction and the requested group generality. A single observable, one cutoff, shrinking period, numerics or a conditional implication alone do not settle that problem.
+On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson theory in four dimensions, establish a unique vacuum and some positive physical energy below which the orthogonal complement has no spectrum. The imported Theorem 144 is phasewise. Its detector assumes vacuum uniqueness in a phase. Establishing the vacuum and identifying the correct construction remain separate obligations. A conditional result must identify all inputs on the chosen limit and sector. No framework axioms enter. A solution of the full Yang–Mills existence and mass gap problem would also require the construction and the requested group generality. A single observable, one cutoff, shrinking period, numerics or a conditional implication alone do not settle that problem.
 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 

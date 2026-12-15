@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Two reflection cuts on the same Wilson torus
+
+The [fourth-moment recurrence](reflection12.md) gives $\|1-W(a,b)\|_4\le C(ab)^{17/24}/\sqrt\beta$. Combining it with the second moment at different resolutions [improves the common cutoff](row12.md) and gives $\beta\le C_\epsilon n^{44/13+\epsilon}$ for every passing seed, for each $\epsilon>0$. This is still a polynomial restriction. No lower bound of this order on the tuning follows. [Check](reflection12.py) and [output](REFLECTION12.txt). [Check](row12.py) and [output](ROW12.txt).
+
 ## Repeated Ward estimates with a common cutoff
 
 The [weighted chain estimate](chain12.md) gives a bounded Wilson packet signal for $\sqrt\beta\ge m^{12/7+e}$ at every fixed $e>0$ in the stated range. Every passing seed therefore satisfies $\beta\le C_\epsilon n^{24/7+\epsilon}$ for each $\epsilon>0$. The signal need not survive in physical units. [Check](chain12.py) and [output](CHAIN12.txt).

@@ -1,0 +1,17 @@
+missing S and outer derivative S 0
+missing M 0
+outer derivative M -5/13
+packet -22/13
+real parts and first cross -5/13
+local and frame -5/13
+singleton residual 0
+cube -10/13
+terminal -9/13
+singleton derivative M -1/13
+singleton derivative S -1/13
+packet singleton -9/13
+frame 1 -1/13
+frame 2+ -6/13
+same-color -5/13
+interior derivative -1/3
+two norm envelopes, all exponent endpoints and old bound tested

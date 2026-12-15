@@ -3,6 +3,8 @@ lease_until: 2026-12-15T22:27:00Z
 
 ## State of attack
 
+**Two reflection cuts on the same Wilson torus.** The [fourth-moment recurrence](../../../../../research/mass-gap/ym4d-20261215/followup/reflection12.md) gives $\|1-W(a,b)\|_4\le C(ab)^{17/24}/\sqrt\beta$. Combining it with the second moment at different resolutions [improves the common cutoff](../../../../../research/mass-gap/ym4d-20261215/followup/row12.md) and gives $\beta\le C_\epsilon n^{44/13+\epsilon}$ for every passing seed, for each $\epsilon>0$. This is still a polynomial restriction. No lower bound of this order on the tuning follows. Attack the mixed chord moment in (R12.4) of reflection12 toward fourth-norm exponent $2/3$, or improve the $1/R$ smooth residual in (C12.4) by signed transverse averaging. Audit the row and frame derivatives at $R=m^{4/3}$. Keep bounded local survival and continuum matching separate.
+
 **Repeated Ward estimates with a common cutoff.** The [weighted chain estimate](../../../../../research/mass-gap/ym4d-20261215/followup/chain12.md) gives a bounded Wilson packet signal for $\sqrt\beta\ge m^{12/7+e}$ at every fixed $e>0$ in the stated range. Every passing seed therefore satisfies $\beta\le C_\epsilon n^{24/7+\epsilon}$ for each $\epsilon>0$. The signal need not survive in physical units. Gain transverse cancellation in (C12.4) or improve the uniform row cost (C12.2), testing higher rectangle moments on the periodic law. The matched construction and physical spectral claim remain open.
 
 **Three signed Wilson integrations.** The [third Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/third12.md) uses representative loops to control coincident large seams, including the derivative of the common cutoff. This gives a bounded packet signal for $\beta\ge m^{3.96}$ and restricts every passing seed to $\beta\le C n^{3.96}$. Source follow-up is included. Replace the individual loop restrictions by a weighted sum stable under further Ward steps. Bound derivatives on earlier factors and test the outer residual without conditioning the Wilson law.
@@ -88,6 +90,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Two reflection cuts on the same Wilson torus under the hypotheses above. Attack the mixed chord moment in (R12.4) of reflection12 toward fourth-norm exponent $2/3$, or improve the $1/R$ smooth residual in (C12.4) by signed transverse averaging. Audit the row and frame derivatives at $R=m^{4/3}$. Keep bounded local survival and continuum matching separate.
 
 - argued: Repeated Ward estimates with a common cutoff under the hypotheses above. Gain transverse cancellation in (C12.4) or improve the uniform row cost (C12.2), testing higher rectangle moments on the periodic law. The matched construction and physical spectral claim remain open.
 

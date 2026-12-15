@@ -1,0 +1,1 @@
+255 conditional laws, 16 cycles and both exponent comparisons passed

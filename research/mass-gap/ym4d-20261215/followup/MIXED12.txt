@@ -1,0 +1,19 @@
+mixed recurrence margin 73/12544
+S loss and S outer 0
+M loss 0
+M outer -3/11
+packet -26/11
+real -3/11
+local and frame -3/11
+residual 0
+cube -6/11
+terminal -7/11
+singleton M -3/11
+singleton S -7/11
+Y local -7/11
+Y frame -3/11
+color -3/11
+cross first -3/11
+cross interior -1/11
+cross improved -6/11
+both mixed estimates, 16 cycles and failed old powers tested

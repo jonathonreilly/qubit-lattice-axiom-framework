@@ -3,6 +3,8 @@ lease_until: 2026-12-15T22:27:00Z
 
 ## State of attack
 
+**A coupled reflection bound and localized derivatives.** Keeping the adjacent squared-chord product in the [two-cut recurrence](../../../../../research/mass-gap/ym4d-20261215/followup/mixed12.md) gives $\|1-W(u,v)\|_4\le C(uv)^{5/8}/\sqrt\beta$. With the sharper path derivative estimates every passing seed must satisfy $\beta\le C_\epsilon n^{36/11+\epsilon}$ for every fixed $\epsilon>0$. This still permits loss of the bounded packet at physical separation. Attack the signed sum over transverse planes in (C12.4) of chain12. Check whether reflection or a second scale of Ward tests improves $1/R$ while keeping a uniform bound across centers. Preserve the common normalization and account for cutoff derivatives. The matched Wilson limit and the physical gap remain open.
+
 **Two reflection cuts on the same Wilson torus.** The [fourth-moment recurrence](../../../../../research/mass-gap/ym4d-20261215/followup/reflection12.md) gives $\|1-W(a,b)\|_4\le C(ab)^{17/24}/\sqrt\beta$. Combining it with the second moment at different resolutions [improves the common cutoff](../../../../../research/mass-gap/ym4d-20261215/followup/row12.md) and gives $\beta\le C_\epsilon n^{44/13+\epsilon}$ for every passing seed, for each $\epsilon>0$. This is still a polynomial restriction. No lower bound of this order on the tuning follows. Attack the mixed chord moment in (R12.4) of reflection12 toward fourth-norm exponent $2/3$, or improve the $1/R$ smooth residual in (C12.4) by signed transverse averaging. Audit the row and frame derivatives at $R=m^{4/3}$. Keep bounded local survival and continuum matching separate.
 
 **Repeated Ward estimates with a common cutoff.** The [weighted chain estimate](../../../../../research/mass-gap/ym4d-20261215/followup/chain12.md) gives a bounded Wilson packet signal for $\sqrt\beta\ge m^{12/7+e}$ at every fixed $e>0$ in the stated range. Every passing seed therefore satisfies $\beta\le C_\epsilon n^{24/7+\epsilon}$ for each $\epsilon>0$. The signal need not survive in physical units. Gain transverse cancellation in (C12.4) or improve the uniform row cost (C12.2), testing higher rectangle moments on the periodic law. The matched construction and physical spectral claim remain open.
@@ -90,6 +92,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A coupled reflection bound and localized derivatives under the hypotheses above. Attack the signed sum over transverse planes in (C12.4) of chain12. Check whether reflection or a second scale of Ward tests improves $1/R$ while keeping a uniform bound across centers. Preserve the common normalization and account for cutoff derivatives. The matched Wilson limit and the physical gap remain open.
 
 - argued: Two reflection cuts on the same Wilson torus under the hypotheses above. Attack the mixed chord moment in (R12.4) of reflection12 toward fourth-norm exponent $2/3$, or improve the $1/R$ smooth residual in (C12.4) by signed transverse averaging. Audit the row and frame derivatives at $R=m^{4/3}$. Keep bounded local survival and continuum matching separate.
 

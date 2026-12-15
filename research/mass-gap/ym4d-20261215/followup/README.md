@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A coupled reflection bound and localized derivatives
+
+Keeping the adjacent squared-chord product in the [two-cut recurrence](mixed12.md) gives $\|1-W(u,v)\|_4\le C(uv)^{5/8}/\sqrt\beta$. With the sharper path derivative estimates every passing seed must satisfy $\beta\le C_\epsilon n^{36/11+\epsilon}$ for every fixed $\epsilon>0$. This still permits loss of the bounded packet at physical separation. [Check](mixed12.py) and [output](MIXED12.txt).
+
 ## Two reflection cuts on the same Wilson torus
 
 The [fourth-moment recurrence](reflection12.md) gives $\|1-W(a,b)\|_4\le C(ab)^{17/24}/\sqrt\beta$. Combining it with the second moment at different resolutions [improves the common cutoff](row12.md) and gives $\beta\le C_\epsilon n^{44/13+\epsilon}$ for every passing seed, for each $\epsilon>0$. This is still a polynomial restriction. No lower bound of this order on the tuning follows. [Check](reflection12.py) and [output](REFLECTION12.txt). [Check](row12.py) and [output](ROW12.txt).

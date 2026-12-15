@@ -1,0 +1,7 @@
+Free 76%; load 2.45 1.88 2.26
+996ba950ec0cc4978a671bf3ab86dd7bd488c2a68a907c89ccc4697f168ddb9a  JetGrid.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.JetGrid.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]

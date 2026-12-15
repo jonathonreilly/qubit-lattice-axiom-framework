@@ -1,0 +1,7 @@
+Starting ChargeKernel
+Free 76%; load 1.32 1.55 1.86
+1027008f3d44f99c1085a487bcf892dbd283d9ea095129c5501e6524e32bc933  ChargeKernel.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ChargeKernel.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeKernel.coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished ChargeKernel

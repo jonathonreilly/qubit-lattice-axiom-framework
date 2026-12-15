@@ -1,13 +1,13 @@
-# FINISH 2456 · 2026-12-15 14:57:12 UTC
+# FINISH 2456 · 2026-12-15 17:51:59 UTC
 
 **CHECKED by this reader.** OpenAI 0a7d702ba75db81ba09de7600adeefcd637588c1. Lane read-only, initially 73c8f0a236f0aaa98362acd4d6cdf4abd66479fc. GOAL.md 22–25 supersedes the skeleton §0 with cmtev-contract-r8.md SHA-256 4a527a761560b4b5e5fa822d74d0c0dd1a409834c079bdf6c975b5ad81357f11. Consulted Physics skills matched 8b11ae2bb95e641494fe75ed83d108ee712fa3a9 (origin/main checked by ls-remote). No build of either corpus. Working output only. All reports concern unrefereed sources.
 
 **Reading record.** Read history 5–30, CONTENTS 9326–9452, README, announcement, remark, Jaffe–Witten target and lane r8 §0, skeleton on the entrance, FINISH 2446–2450 and cmtex-codex-member-after4. See scratch/codes.tsv, sources.tsv, lean_files.tsv and scratch/ranges.json for reading ranges. Sources are read as data. Scripts run at inherited nice 10, background QoS and one thread. PDF extraction by pypdf. Missing pdftotext, sandbox denies renicing and sparse git writes. Used the inherited priority and read-only verified blob downloads to _out/dl. No need to alter source trees.
 
-**Current work.** Through (2399), conditional derivative lower bound on smoothed mass distribution by putting two mass powers on both exchanged terms. The normalized spectrum cannot collapse at zero. Extended plan handles many phases via log-interval averages and a movable reference at any earlier scale, subtracting even a large ultraviolet trace by positivity.
+**Current work.** Through (2546). Linearized rigidity (2535) complete by hand. Generic moment characters plus rank-one spin modules give only constant weights per leg. Three principal opens give a polynomial basis change. A conformal field fixing two points and then a quadratic bridge remove lowering blocks and force a common scalar. Earlier charge estimates (2525)–(2533).
 
-**Failures / limits.** Unbounded subpower growth fails. Positive power growth and a gapless flat spectrum remain. No Clay solution. Infrared dynamics, full perturbative dictionary and group range remain. Hand arguments unreviewed.
+**Failures / limits.** (2535) alone does not provide a bound on normalized divided errors through the infinite system. No all-order comparison or vanishing Wilson residual. Hand arguments conditional on unrefereed results where used, no cross-check.
 
-**Next.** Check and write the many-phase estimate, derive the alternatives for individual and common gaps and add arithmetic transcripts. Then owner guide and rowcheck.
+**Next.** Try to make the algebra bound quantitative. Work modulo O(|e|). All Killing modes via polynomial null-flag parameters, mixed modes form a direct sum of sl4 irreps H_k=(k,0,k) with harmonic symbol lifts. Prove that all bracket constants are fixed functions of finitely many low ones by Jacobi at large total degree. Then tackle grade-zero representation and stable comparison of actual matrices. Revisit spectral bound; guide and receipts await refresh.
 
-RESULT: In progress. Check and write the many-phase estimate, derive the alternatives for individual and common gaps and add arithmetic transcripts. Then owner guide and rowcheck.
+RESULT: In progress. Try to make the algebra bound quantitative. Work modulo O(|e|). All Killing modes via polynomial null-flag parameters, mixed modes form a direct sum of sl4 irreps H_k=(k,0,k) with harmonic symbol lifts. Prove that all bracket constants are fixed functions of finitely many low ones by Jacobi at large total degree. Then tackle grade-zero representation and stable comparison of actual matrices. Revisit spectral bound; guide and receipts await refresh.

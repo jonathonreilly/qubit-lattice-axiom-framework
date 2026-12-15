@@ -1,0 +1,13 @@
+Starting ScaleWindowB
+Free 80%; load 1.64 1.73 1.72
+fd47f7c8d6bcf5a1b6e52caccbb259f9916ee1f0f2cb1a2303e7c52b10140be3  ScaleWindowB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ScaleWindowB.smooth' does not depend on any axioms
+'R2456.ScaleWindowB.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.slope' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.quarter' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.half' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.last' does not depend on any axioms
+Finished ScaleWindowB

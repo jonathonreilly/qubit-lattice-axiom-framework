@@ -1,0 +1,28 @@
+Free 76%; load 1.67 2.15 2.80
+7258b91a8078ad7b584c7e27b46ab363ee2a8ec883d3af7a286fd95dda89b9f8  AxisCenter.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+AxisCenter.lean:55:70: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 0 (two 2 0 1))) = 1025507328
+is false
+'R2456.AxisCenter.prod0' depends on axioms: [sorryAx]
+AxisCenter.lean:57:70: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 1 (two 2 0 1))) = 1723858944
+is false
+'R2456.AxisCenter.prod1' depends on axioms: [sorryAx]
+AxisCenter.lean:59:71: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 2 (two 2 0 1))) = 13765705728
+is false
+'R2456.AxisCenter.prod2' depends on axioms: [sorryAx]
+AxisCenter.lean:61:71: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 3 (two 2 0 1))) = -3711959040
+is false
+'R2456.AxisCenter.prod3' depends on axioms: [sorryAx]
+AxisCenter.lean:63:70: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 4 (two 2 0 1))) = -597688320
+is false
+'R2456.AxisCenter.prod4' depends on axioms: [sorryAx]
+AxisCenter.lean:65:70: error: Tactic `decide` proved that the proposition
+  part (List.take 1 (List.drop 5 (two 2 0 1))) = -776994816
+is false
+'R2456.AxisCenter.prod5' depends on axioms: [sorryAx]
+'R2456.AxisCenter.sum' does not depend on any axioms

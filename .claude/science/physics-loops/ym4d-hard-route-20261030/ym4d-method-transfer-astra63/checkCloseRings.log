@@ -1,0 +1,9 @@
+Starting CloseRings
+Free 80%; load 2.04 5.66 6.20
+c70ef6de7b318d2ecbe501d52977ee42a1d03745e6f943b51a74c6c2802d1dac  CloseRings.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CloseRings.der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CloseRings.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CloseRings.integration' does not depend on any axioms
+'R2456.CloseRings.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished CloseRings

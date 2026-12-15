@@ -1,0 +1,9 @@
+Free 80%; load 1.66 1.66 1.69
+8a1bfed39c00cd3e97e34fbc3c1f86c6df11552999265d65b6971eb8981859ba  AnomalyRatioB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AnomalyRatioB.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.shell' does not depend on any axioms
+'R2456.AnomalyRatioB.measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.logIntegral' does not depend on any axioms
+'R2456.AnomalyRatioB.lower' does not depend on any axioms

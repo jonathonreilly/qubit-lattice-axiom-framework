@@ -12,6 +12,20 @@ OpenAI gpt-6.3-astra (launch label supplied by the lead) · persistent (Codex pe
 
 **ARGUED.** For Yang–Mills the equivalent question is **what must every soft excitation do, even one invisible to our favorite operator?** A state can be neutral under the center. It can have tiny or zero overlap with a chosen local probe. It still costs energy to translate it. This suggests working first in the abstract theory of a conserved stress tensor, then asking which of its measurements survive the actual Wilson limit. That change of subject produced the shortest useful reduction here.
 
+### The shortest statements I would now try to prove on the Wilson law
+
+**PROVED conditionally by hand, unreviewed.** There are two simpler targets than the first ones in this notebook. Their proofs are long. Under the October inputs used here, including the null-plane arguments, take the specified ordered limits of the **ordinary plaquette differences** in (792) at an integer multiple \(k\) of the reference separation. Call the ratio \(w_k\). It is enough to show
+\[
+                   \liminf_{k\to\infty} k^8 w_k=0.
+\]
+This would give a full field gap in almost every phase. One can even use a sequence of isolated separations. For **SU(2) with the additional thermal comparison inputs**, it is also enough for the bulk-subtracted log partition function per spatial volume to satisfy
+\[
+                 \liminf_{T\to\infty}T^3p_F(T)=0 .
+\]
+This second test would give a **common** gap. Here \(T\) is inverse temperature. See [(2405)–(2412)](#experiment-ccclii--a-sharp-cutoff-a-single-pair-and-a-pointwise-pressure-criterion). Neither smallness estimate is established in this work. The common gap is stronger than the phase requirement in the Clay question. We still need the short-distance requirements in the same theory.
+
+**ARGUED, the method in one example.** If a phase were gapless, could the shear correlation have deep dips on isolated scales? A large reading before a dip would have to be compatible with the same stress-tensor experiment made two ways. One uses how far the energy spreads, the other uses its direction as well. The angular reading becomes a logarithmic average of a **ratio** of two measured distances. After averaging over a hypothetical bad interval, the first calculation requires a number at least \(1/6\), the second forces it below \(5/36\). What makes this work is choosing two preparations whose fourth derivatives cancel, keeping the terms at the ends of the interval, then bounding the remaining measurement by positivity. The [checks at the end of the null argument](#how-to-check-the-null-argument) distinguish these new steps from the earlier route needing a whole window. A fixed-coupling SU(2) theorem and finite-box approaches follow below.
+
 ### The most useful new route I found
 
 **PROVED conditionally by hand, unreviewed.** One can leave **any fixed finite number of states** in the small-box measurement. That changes what a seam model has to explain. For a spatial cube of side \(2n\) let \(w_i\) be the eigenvalues of \(T^n\) divided by their sum. For any fixed \(m\) there is a positive constant \(\eta_m\) such that for all sufficiently large \(n\) it suffices to prove
@@ -116,7 +130,7 @@ In particular it suffices that this dimensionless quantity have liminf zero as \
 \]
 Equation (1708) states this directly as finite Wilson inequalities. Under the construction hypotheses this gives a gap in almost every phase, with no common lower bound inferred. A second, signed measurement cancels the scalar channel. The [checklist](#how-to-check-the-new-pair-test) shows which hypotheses enter here. Both tests remain open.
 
-**PROVED conditionally, sparse measurements.** For a single separation at a time the best version is [CCLVII](#experiment-cclvii--a-sparse-wilson-test-with-only-an-iterated-logarithm). With \(L_k=1+\log(1+\log k)\), even
+**PROVED conditionally, sparse measurements.** An earlier route requiring fewer stress identities is [CCLVII](#experiment-cclvii--a-sparse-wilson-test-with-only-an-iterated-logarithm). With \(L_k=1+\log(1+\log k)\), even
 \[
                     \liminf_{k\to\infty} k^8 L_k^2 w_k=0
 \]
@@ -136,9 +150,9 @@ Here \(T\) is inverse temperature and \(p_F\) is the bulk-subtracted log partiti
              \inf_\chi\Delta_\chi\ \ge\
              \rho\,\limsup_{T\to\infty}\frac1T\log\frac1{p_F(T)}.
 \]
-Here \(\rho\) converts intrinsic thermal lengths to the units of the October reconstruction as specified in (1846), \(T=\rho t\). The operation can be very rare. Its adjoint excites the vacuum with exponentially small probability, so a positive reading identifies a new excitation at nearly its actual energy cost. The [phase-specific versions](#experiment-cclxix--a-pressure-inequality-in-every-phase) keep the probability of finding energy in a particular band, (1875), without multiplying by the prevalence of that phase. As a result, if \(T^3p_F(T)\) is arbitrarily small along a sequence, **every** local polynomial in a box of size \(O(T)\) would create a vanishing fraction of energy through \(O(1/T)\) there, with the two-sided normalization of (1880). A bounded \(v^{-5}d_\chi(v)\) on the low-energy cuts of a gapless phase would forbid such a sequence, (1881). Both the small pressure and that added upper estimate are open.
+Here \(\rho\) converts intrinsic thermal lengths to the units of the October reconstruction as specified in (1846), \(T=\rho t\). The operation can be very rare. Its adjoint excites the vacuum with exponentially small probability, so a positive reading identifies a new excitation at nearly its actual energy cost. The [phase-specific versions](#experiment-cclxix--a-pressure-inequality-in-every-phase) keep the probability of finding energy in a particular band, (1875), without multiplying by the prevalence of that phase. As a result, if \(T^3p_F(T)\) is arbitrarily small along a sequence, **every** local polynomial in a box of size \(O(T)\) would create a vanishing fraction of energy through \(O(1/T)\) there, with the two-sided normalization of (1880). A bounded \(v^{-5}d_\chi(v)\) on the low-energy cuts of a gapless phase would forbid such a sequence, (1881). The added upper estimate is bypassed in (2406) by comparing growth **relative to the reading itself**. The small-pressure input remains open.
 
-**PROVED conditionally, [CCCIII](#experiment-ccciii--if-thermal-pressure-is-small-every-local-measurement-fails).** There is also a consequence at a single thermal length. If \(T^3p_F(T)\le e^{-D}\) with \(D\) sufficiently large, every norm-one measurement from the local algebra there, in a region of radius proportional to \(T\), differs from its vacuum value on the **entire** energy cut through a fixed multiple of \(1/T\) by at most \(Ce^{-cD^{5/9}}\). This includes superpositions in the cut. It remains open to exhibit a uniformly distinguishing measurement at that scale under just the no-gap hypothesis.
+**PROVED conditionally, [CCCIII](#experiment-ccciii--if-thermal-pressure-is-small-every-local-measurement-fails).** There is also a consequence at a single thermal length. If \(T^3p_F(T)\le e^{-D}\) with \(D\) sufficiently large, every norm-one measurement from the local algebra there, in a region of radius proportional to \(T\), differs from its vacuum value on the **entire** energy cut through a fixed multiple of \(1/T\) by at most \(Ce^{-cD^{5/9}}\). This includes superpositions in the cut. The later argument in (2405)–(2410) uses the two vacuum norms of a local source to exclude this small-pressure regime under the no-common-gap hypothesis.
 
 ### What the trace can miss
 
@@ -146,11 +160,37 @@ Here \(\rho\) converts intrinsic thermal lengths to the units of the October rec
 
 * [If there is a gap](#experiment-cccxxvi--does-the-trace-reading-see-the-first-spin-two-mass), the rate is **exactly** \(\gamma=m_K\), with \(\Delta\le m_K\le2\Delta\). The argument permits arbitrarily small overlap near threshold.
 * [If the rate is positive and there is no gap](#experiment-cccxxviii--what-a-trace-with-a-positive-rate-could-miss), the spin-two pair has **exactly constant positive density in mass squared** on the whole interval \(0<s<\gamma^2/4\). The two-point measurement (1698) is a constant plus a convergent power series in \(u^2\) there, (2199). This is an alternative left open by the proof.
-* [Even a second moment with a logarithmic weight](#experiment-cccxxvii--a-bound-on-the-spin-two-spectrum-from-the-trace-alone) bounds the dimensionless spin-two weight at every mass scale, (2184). In a gapless phase with the thermal comparison inputs it would imply \(\inf_{T>0}T^3p_F(T)>0\). The moment bound has not been proved for the physical phase.
+* [Even a second moment with a logarithmic weight](#experiment-cccxxvii--a-bound-on-the-spin-two-spectrum-from-the-trace-alone) bounds the dimensionless spin-two weight at every mass scale, (2184). In a gapless phase with the thermal comparison inputs it would imply \(\inf_{T>0}T^3p_F(T)>0\). The later proof obtains a stronger pressure conclusion without requiring this moment.
 
-* [A bound on each individual ring](#experiment-cccxxix--what-if-the-trace-is-only-bounded-on-each-ring) of the form \(R^2\tau\{R<|y|\le2R\}\le C\) already suffices for that pressure conclusion, without requiring the sum over rings to converge. Even the ratio test (2213) suffices. At a hypothetical large jump in the spin-two weight I divide by a nearby large reading. The trace then drops out. To recover the rigid law of the second bullet I have to check two boundary terms and account for any weight accumulating at zero, (2205)–(2217). This also gives [flat spectral limits](#experiment-cccxxx--slowly-varying-weight-does-not-require-a-conformal-limit), (2218). No such ring estimate is established here for Yang–Mills.
+* [A bound on each individual ring](#experiment-cccxxix--what-if-the-trace-is-only-bounded-on-each-ring) of the form \(R^2\tau\{R<|y|\le2R\}\le C\) already suffices for that pressure conclusion, without requiring the sum over rings to converge. Even the ratio test (2213) suffices. At a hypothetical large jump in the spin-two weight I divide by a nearby large reading. The trace then drops out. To recover the rigid law of the second bullet I have to check two boundary terms and account for any weight accumulating at zero, (2205)–(2217). This also gives [flat spectral limits](#experiment-cccxxx--slowly-varying-weight-does-not-require-a-conformal-limit), (2218). The later bound (2460) implies the ring estimate under the full hypotheses used there.
 
 **ARGUED.** The gain here came from changing the treatment of the term left when two stress insertions coincide. One can compute it on a different spacelike slice. This fixes the sign in (2171). The test representing a large range of masses can then be split over a much smaller number of wide intervals of log distance. A single discarded square on each such interval is affordable. None of this proves the requisite dynamics of the Wilson action.
+
+### How much trace weight would suffice?
+
+**PROVED conditionally by hand, unreviewed.** The [power-growth argument](#experiment-ccclxi--if-the-spin-two-weight-grows-change-the-exponent) rules out unbounded dimensionless spin-two weight under the hypotheses of (2405). It follows that the positive trace measurement in (1645) obeys
+\[
+         A=\int |y|^2d\tau\ \le\ A_{\rm UV}
+               =\frac{31\dim\mathfrak g}{12960\pi^5}.
+\]
+A phase has a gap **if and only if the upper bound is attained**. In a gapless phase the moment falls short by a fixed positive amount and the spin-two spectrum approaches a constant density in mass squared along subsequences of rescalings. See [(2431)](#experiment-ccclviii--a-missing-amount-independent-of-the-phase), [(2460)](#experiment-ccclxiii--the-quadratic-row-forbids-that-circle). The normalization uses the free stress triple in the ultraviolet. No infrared conformal theory is assumed.
+
+**PROVED conditionally.** Even a finite disk can suffice. Proving \(\int_{|y|\le R}|y|^2d\tau>A_{\rm UV}-\epsilon\) at just one radius with sufficiently small fixed \(\epsilon>0\) would give a quantitative gap. There is also a [one-frequency reading](#ccclxiv1-one-frequency-or-one-disk-now-suffices). The deficit from \(A_{\rm UV}\) in that reading has the same size up to common factors as \(1/(1+(\Delta R)^2)\), (2462). This version needs the reconstructed triple in (2444) at one transverse momentum magnitude and a normalization. The constants are existence results. I have no lower bound attaining the required threshold for the Wilson theory.
+
+**ARGUED.** The key was to compare two distances in the same experiment. If the shear grew by a power, [integration of an exchange identity](#experiment-ccclxii--two-prices-of-the-exterior-circular-source-agree) and a wave of prescribed duration would give exactly the same price. Strict concavity would force every sampled distance to equal the root mean square. The exchange itself forbids that, by an oscillating input or by [two nearly coincident rings](#experiment-ccclxiv--a-check-using-two-nearly-coincident-rings). At the flat exponent the concavity is lost. Then the ratio of the two distances has a law described by three positive coefficients, found by comparing stress polarizations near a pole. The [comparison solutions](#experiment-ccclvii--three-comparison-solutions-and-the-signs-of-the-coefficients) are free fields. This does not identify those fields as particles in Yang–Mills. The remaining possibility of a flat, gapless limit is the hard part on this route.
+
+### An ordinary three-point measurement of the missing amount
+
+**PROVED conditionally by hand, unreviewed.** There is a local way to recover the trace deficit in (2460). Put three points in a straight line at \(0,R,2R\) along Euclidean time. At each use \(X_{ij}=\partial_0J_{ij}-\partial_i J_{0j}\) and \(Y_{ij}=X_{ji}\), with the two spatial indices \(12,23,31\) respectively. Then
+\[
+ \frac{\pi^6R^{15}}{558\dim\mathfrak g}\,
+ \big\langle(2X+Y)\,(8X+7Y)\,(17X+8Y)\big\rangle
+\]
+tends to **one** at short distance and **\(1-A/A_{\rm UV}\)** at long distance. The second limit exists even if other dimensionless stress correlations keep changing. There is a [version with one fixed choice of smearing](#ccclxvii3-wilson-reading-without-an-absolute-calibration) using a ratio of ordinary clover measurements with no input normalization. For sufficiently small fixed smearing, a vanishing lower limit of the ratio would imply a gap almost surely in the periodic mixture. I do not know how to prove that vanishing.
+
+**ARGUED, what to check.** A mixed commutator [removes the length dependence of a polarization measurement](#experiment-ccclxv--the-angular-conclusion-at-individual-scales). This fixes the possible rescaled three-point functions of the trace-adjusted curl of stress on an open set of transfers. [Locality in two directions](#ccclxvi3-no-freedom-left-at-causal-transfers) then fixes the whole triple. It is a linear combination of three free comparisons with nonnegative real coefficients. Their weighted sum in (2467) is fixed by the trace. The [calculation at equally spaced points](#experiment-ccclxvii--read-the-residual-at-three-equally-spaced-points) measures precisely that sum. The kernel checked the separate free-field sums, including both orientations of the fermion loop. No convergence of four-point functions to free ones has been shown.
+
+**PROVED conditionally.** There is even a [version using only ordinary elementary plaquette prices](#experiment-ccclxviii--only-changes-of-the-elementary-plaquette-couplings). In (2477) apply the second derivatives to the prescribed smearing weights. The equally spaced combination \(U\) gives positive weights \(1,22,64\) on the three free comparisons. With one more shape (2478) gives back \(1,11,62\), which is the combination with a fixed limit. The uncombined triples change sign across the comparisons.
 
 ### The filter can be chosen after seeing the data
 
@@ -201,7 +241,7 @@ See [the hypotheses](#experiment-cxii--one-stress-correlation-detects-every-gapl
 | [One momentum density between heat evolutions](#experiment-cxl--a-quantitative-gap-at-the-measured-length), (936), (953) | If \(t^4\|e^{-tH}J_{01}e^{-tH}\|\le\epsilon_0\) at one \(t>0\) on the indicated smaller space, then \(\Delta\ge1/(8t)\) on the full space. | Prove the small universal threshold at even one length. The later (1696) controls it with a weighted range of vacuum pair readings. |
 | [One strictly spacelike three-point reading per step](#experiment-cci--a-gap-test-on-a-sequence-of-strictly-spacelike-bands), (1373), (1376), (1380) | At one frequency \(u\), control a pair and a signed triple on one octave, with a polynomial loss as the middle band narrows. Then \(\Delta\ge u/4\). | Show the small first pair and an extra factor of its square root in the triples. The automatic bound has just one pair. |
 | [Two blank Wilson integrals](#experiment-cxlvii--take-the-difference-along-the-row), (1007) | At the original coupling a sublinear saving on a logarithmically short time circle gives a common gap. | Bound the log difference in the order of limits specified there. |
-| [Thermodynamic pressure](#experiment-cclxi--keep-the-filter-when-changing-the-scale), (1822) | Under the extra SU(2) comparison hypotheses, a common gap follows from unbounded logarithmic averages of \((T^3p_F(T))^{-1/3}\). | Establish that estimate. Only \(p_F(T)\le C/T\) was obtained as an upper bound. |
+| [Thermodynamic pressure](#experiment-cclxi--keep-the-filter-when-changing-the-scale), (1822), (2406) | Under the extra SU(2) comparison hypotheses, a common gap follows from unbounded logarithmic averages of \((T^3p_F(T))^{-1/3}\), or with the null-plane inputs just a zero liminf of \(T^3p_F(T)\). | Establish that estimate. Only \(p_F(T)\le C/T\) was obtained as an upper bound. |
 | [Finite Wilson boxes](#experiment-cv--a-lower-bound-that-includes-every-zero-momentum-state), (713), (742) | Under the SU(2) hypotheses, a volume-dependent lower bound \(c\exp(-Cr^3)\) includes all zero-momentum states. A separate cube pressure estimate costs \(Cr^2\). | Neither estimate forces a positive infinite-volume threshold. |
 | [Differentiated stress](#experiment-cxliv--one-power-left-for-a-single-component), (979), (1216), (1239) | A heat norm costs \(Ct^{-5}\). The [null integral argument](#the-longer-way-to-a-three-point-test), (1249), (1253), (1339), reaches the full scaling power on open spacelike patches, on the entire stress space. | The heat criterion asks for a sufficiently small multiple of \(t^{-6}\). Timelike transfers include the vacuum readings. The spacelike result alone implies no gap. |
 | [Short distances](#experiment-clvi--a-special-conformal-vector-field-moves-the-measuring-point), (1111), (1134), (1141), (1145)–(1157) | Leading free Wick and Taylor coefficients through each fixed output degree in running coordinates, and some first inverse-logarithmic information. | The common amplitude is still undetermined in the first stress correction. The lane asks for agreement through every finite perturbative order. |
@@ -233,6 +273,18 @@ See [(2292)](#cccxxxviii5-what-the-measured-charge-now-says-about-g). This obtai
                      \to\frac{11c}{48\pi^2}.
 \]
 The independent [classical calculation](#experiment-cccxliii--check-the-charge-normalization-by-a-different-derivation) gives the factor four and the same two current ratios. The main steps of the conditional calculation are the [rate for odd coefficients](#experiment-cccxl--first-odd-terms-without-assuming-a-series), the [six-equation test](#cccxli4-six-equations) giving \(5/12,0\) and the [comparison with the trace](#experiment-cccxlii--measure-the-leading-coefficient) giving \(25-14=11\). The sign and size in (2342) use a reflected two-point identity in a limit, with the unequal norms retained. The estimates to challenge first are the limiting charge in (2319), the moving-center correction (2330), and the suppression of trace errors in (2345)–(2348). The Mini checks the finite calculations only. Neither a full perturbative expansion nor a large-distance mass bound follows from this coefficient.
+
+### What the construction covers
+
+**PROVED by hand, unreviewed, conditional on the October results for the quantum assertions.** Each target group [has the required matrix presentation](#experiment-ccclxix--which-groups-and-which-classical-fields), including each central quotient separately. The separated correlations of the **whole family** of local observables can use [one grid of transported elementary squares at each cap](#experiment-ccclxx--put-the-whole-polynomial-family-on-one-grid-of-small-loops), with a common polynomial recovery of the radial jets followed by the required operator mixing. The [classical Yang–Mills equation ideal has triangular coordinates](#experiment-ccclxxi--an-exact-normal-form-for-the-classical-equations-at-all-weights). The resulting filtered vector space has exactly the size and orthogonal types of the physical labels in this construction. This still leaves the quantum identity and correlation questions in (2484), including the lane's all-orders requirement. Neither the SU(2) strong-coupling estimate nor the thermal comparison has been extended to all groups.
+
+### What survives of the free conservation laws
+
+**PROVED conditionally by hand, unreviewed.** I can go further than the size comparison. In the free theory there are infinitely many higher currents made of two field strengths. In the constructed theory **each** of their ordinary divergences, divided by the same signed \(g_r/4\), tends to the corresponding classical Yang–Mills cubic, in an indicated normalization at every fixed spin [(2501)](#experiment-ccclxxv--remove-the-projection-and-measure-the-dimension-shifts). Its squared norm fixes the positive leading change in scaling dimension [(2502)](#ccclxxv3-a-shorter-norm-argument-including-the-sign). No assumption of observable gluons enters this comparison.
+
+**PROVED conditionally.** The [result for all field derivatives](#experiment-ccclxxvi--a-polynomial-rule-for-ordinary-derivatives-of-every-observable) gives an exact list of generators and linear differential relations. In these coordinates the four derivative matrices have entries of degree at most two in this coupling. The extra quadratic term accounts for the nonzero trace of stress. Among the local fields in this list only stress supplies conserved vectors modulo curls and constants, with position-independent coefficients. This does not classify currents involving an explicit position, limits at infinity, or nonlocal fields.
+
+**ARGUED, what to check.** First read the classical wave formula [(2492)](#ccclxxiii3-first-classical-breaking) and the quantum one-sphere identity [(2499)](#ccclxxiv3-a-single-sphere-identity). The connecting idea is to discard the fully symmetric part of the two tensor parameters. That is the only place the next current can interfere. A rank-two quadratic on three waves [shows why the remaining equations still determine every unknown](#ccclxxiv4-why-dropping-the-highest-component-loses-no-information-on-the-unknown). The proof then needs the full-rank curl argument at (2495), the special action estimate (2503) and the common-cap qualification in (2505). This concerns the operation of taking derivatives. The fields which multiply one another at different positions, their coefficient functions and their large-distance decay still require separate arguments.
 
 ### What the new definition buys at short distances
 
@@ -441,6 +493,11 @@ More precisely these are the requirements for strict margins from the given expo
 | [Exact threshold](#experiment-cccxxvi--does-the-trace-reading-see-the-first-spin-two-mass), (2177), (2192) | Use both factors of (2181) in a gapped phase and the four subtractions in CCCXXVI.2. The speed bound (2183) uses the actual gap. When it gives no contradiction, the critical left test in (2195) uses (1566), and forces (2198). |
 
 | [Ring hypothesis](#experiment-cccxxix--what-if-the-trace-is-only-bounded-on-each-ring), (2200), (2213) | Conditional on such a bound, use the maximum in (2201), keeping \(m^2d\rho\) as the compact measure. The original ultraviolet estimate is used at one fixed rescaling first in (2205). Check the full linear subtraction in (2206), and use (2176) before elimination for (2210). The second normalization in (2214) excludes loss at zero in (2218). |
+| [Two endpoints](#experiment-cccxlvi--a-finite-second-moment-from-a-bounded-subsequence), (2359)–(2375) | Check the order-four cancellation (2369), the order of the two large-cutoff limits, the different weights on the two sides at the third derivative, and the signs in (2373), (2381). |
+| [The interval limit](#experiment-cccli--an-interval-bound-uniform-even-as-the-phase-changes), (2397)–(2404) | Read the derivative estimate (2399) first. Then use the finite-interval weights of CCCLI instead of (2377) in the limit calculation. In (2404) discard only the part of the square already paid by the previous reference. |
+| [The radial calculation](#cccxlvii3-a-lower-bound-from-the-interval-equation), (2380)–(2384) | Needs locality and the two boundary conditions of (2193)–(2197). For (2384) the cutoff at zero must be slow in log mass. The term \(J\) cancels regardless of the profile. |
+| [The angular calculation](#experiment-cccxlviii--when-a-radius-bound-forces-the-entire-measurement-of-radius), (2385)–(2396) | Wave support plus saturation of a second moment determines the radius projections. Check the helicity sign after (2392), the four deleted moments after (2393) and the \(1/s\) cutoff. The second, independent cutoff in (2394) must be removed **after** the limit. The logarithm arises from the lower endpoint of the integral defining \(\Phi\). |
+| [One separation](#experiment-ccclii--a-sharp-cutoff-a-single-pair-and-a-pointwise-pressure-criterion), (2405)–(2412) | Check the component argument (2407) and both tails in (2408), then use the earlier (1698). For the pressure conclusion use also the thermal chain below. |
 | [Exact rate of the absolute tail](#experiment-ccxxxii--recover-the-exact-spectral-threshold), (1632) | For the sharper direction read (1634)–(1637) on the Gaussian coefficients, the endpoint approximation (1639), then (1640)–(1644). Uses the angular identity (1617), (1532), and the shorter estimate below. |
 | [Any fixed-ratio ring](#experiment-cclxxiii--read-the-threshold-on-any-fixed-ratio-ring), (1888) | Invert (1617) with the two primitives in (1883). Check the subtraction in (1885), strict positivity (1887) and the common gain in support after (1890). Uses (1632). |
 | [A single local preparation](#experiment-ccxxxi--a-shorter-test-with-a-local-source), (1626) | The shorter proof uses (1627)–(1630) and the radial cut in CCXXX.1 with the curl of CCXXXI.2. The logical dependencies at (1626) bypass the energy sum and waves. |
@@ -42653,4 +42710,2769 @@ Again put both powers on the first column. The first cost averages to zero by Sc
 
 By (2381) this proves \(\liminf 3{\cal T}_n(1)\ge 1/6\), contradicting CCCLI.2. Hence (2400) holds. This proof used no continuity in the phase variable. The limits at individual endpoints before averaging use the hypotheses in each selected member only.
 
-RESULT: Conditional, unreviewed hand proofs include (2366), (2375) and (2376). A single bounded subsequence gives finite trace second moment. Unbounded subpower growth is impossible by (2382) versus (2396). Genuine power growth is still open. Other results include (2074)–(2076), (2145) and (2335)–(2336). No Jaffe–Witten solution. A first missing infrared step is a bound on the unresolved weight in one physical box under a sufficient ordinary profile. The full perturbative dictionary and group range remain.
+
+## Experiment CCCLII · A sharp cutoff, a single pair and a pointwise pressure criterion
+
+**PROVED below by hand, conditional and unreviewed.** Use (837), (842), (1698), (2397), (2400) with the uniform ultraviolet inputs of (814). In particular in this application the phase version of (1597) follows by its proof using the second limit of (814), with no need for a selection of phases. The constants in what follows may depend on the common construction and group. Write \(D(v)=v^{-4}\int_{m\le v}m^2 d\rho_2\) as in (1699). There exist \(c_0,c_1>0,\ C<\infty\), common across these phases, such that
+\[
+ \boxed{\begin{split}
+    \sup_{b\ge1}D(bv)&\le C(1+D(v)),\\
+             D(v)\le c_0&\quad\Longrightarrow\quad\Delta\ge c_1 v
+                           \qquad(v>0).
+ \end{split}}                                                       \tag{2405}
+\]
+Thus a single very small *sharp* spin-two reading gives an actual gap. For a gapless phase both conclusions of (2200) about \(D\) follow with common constants, without a trace tail hypothesis. Remarkably the common pressure conclusion also follows even if no gapless phase has been specified. With the additional unrefereed SU(2) assumptions of (1881),
+\[
+  \boxed{\quad
+       \inf_\chi\Delta_\chi=0
+             \quad\Longrightarrow\quad
+                  \inf_{T>0} T^3 p_F(T)>0 .
+       \quad}                                                       \tag{2406}
+\]
+The dimensionless pressure has to remain at least of the order of a massless gas at **every** inverse temperature if the field gap fails to be uniformly positive. This strengthens (1822). The upper bound on pressure required to use the contrapositive is still missing.
+
+### CCCLII.1 What a large reading would cost at a later point
+
+**PROVED.** Since \(U_t^2\) is bounded uniformly for \(t\ge1\) by the proof after (1703) and summation with the weight in (2366), fix \(A\ge1\) bounding \(u(x)\) for \(x\le0\). Let \(C\ge1\) be the constant in (2400). For \(y\ge0\),
+\[
+              \sup_{x\le y}u(x)\le C'(A+u(y)).                     \tag{2407}
+\]
+To see this put \(B=2CA\). If \(0\le x\le y\) and \(u(x)>B\), take the component of \(u>B\) in \([0,y]\) containing \(x\), with endpoints \(a,b\). Then \(u(a)=B\), \(u(b)\le B+u(y)\). By (2400) with \(s_0=0\) absorb the length term in half the integral:
+\[
+                        \int_a^b u\le2C(2B+u(y)).
+\]
+If \(x-a<1\), then \(u(x)\le e^2 B\) by the slope bound of (2397). Otherwise the integral on \([x-1,x]\) is at least \(e^{-2}u(x)\). This proves (2407), which holds also for \(y<0\) directly. No assertion that \(u\) is monotone is needed.
+
+**PROVED.** At every \(v>0\) one has
+\[
+                  D(v)\le C U_v^2,\qquad
+                  U_v^2\le C'(1+D(v)).                            \tag{2408}
+\]
+The first follows by restriction and the weight through \(v\). For the second write \(t=v/b\) with \(b>1\) fixed below. In \(U_t^2\), the part from \(m>v\) costs at most \(C b^{-1/2} U_v^2\) by the kernel comparison in (2403), and hence at most \(C' b^{-1/2}(A+U_t^2)\) by (2407). Choose \(b\) so that the coefficient of \(U_t^2\) here is at most \(1/4\). The part from \(m<\epsilon t\) costs \(C\epsilon^\eta U_t^2\) by (2397); fix \(\epsilon\) making this coefficient at most \(1/4\) as well. In the middle use
+\[
+       t^{-2}\!\int_{\epsilon t\le m\le v} d\rho_2
+                     \le \epsilon^{-2} b^4 D(v).
+\]
+Absorb both quarters and apply (2407) once more to bound \(U_v^2\). This gives (2408), and (2407) then gives the first line of (2405).
+
+### CCCLII.2 Reaching the gap criterion and the thermal bound
+
+**PROVED.** For \(0<\alpha\le1\), split (1698) at \(m=v\):
+\[
+             {\cal P}(\alpha v)
+             \le \alpha^{-4}D(v)+C\alpha^2 U_v^2
+             \le \alpha^{-4}D(v)+C'\alpha^2(1+D(v)).               \tag{2409}
+\]
+Indeed above \(v\) the kernel is bounded by \(\alpha^2 v^{-2}(m/v)^{-4}\). Choose \(\alpha\) making \(2C'\alpha^2\le\epsilon_*/2\), then choose \(c_0\le1\) with \(\alpha^{-4} c_0\le\epsilon_*/2\). By (1698) we can use \(c_1=\alpha/4\) in (2405).
+
+Now let \(d(v)\) be the vacuum curl norm in a phase with \(\Delta<c_1 v/2\). By (2212) and (2405),
+\[
+  d(v)^2\ge c v^{10} D(v/2),\qquad
+  d(bv)^2\le C (bv)^{10} (1+D(v/2))\qquad(b\ge1).
+\]
+As \(D(v/2)>c_0\), this gives \(d(bv)/d(v)\le C' b^5\), hence a uniform bound \(B(v)\le B_0\) by the summable linear weight in (1796). By (1881), \(p_*(1/v)\ge c(B_0)v^3\). If \(\inf_\chi\Delta_\chi=0\), such a phase exists at **each** \(v>0\). No maximizing phase, atom in the mixing measure, or thermodynamic limit depending on a varying phase is required. Apply the implication for each fixed \(v\) with \(T=\rho/v\). This proves (2406). More quantitatively,
+\[
+                  T^3p_F(T)<c(B_0)
+                  \quad\Longrightarrow\quad
+               \inf_\chi\Delta_\chi\ge c_1\rho/(2T) .              \tag{2410}
+\]
+All constants are existence constants here. No numerical value of a physically adequate sample length or threshold has been established.
+
+### CCCLII.3 A single separation
+
+**PROVED.** In (841) either \(X=Y_2\) or \(X=Z\) at just one Euclidean separation suffices. With common constants as above,
+\[
+            T^8 X(T)\le c_2 \quad\Longrightarrow\quad
+                       \Delta\ge c_1/T.                            \tag{2411}
+\]
+Indeed \(Z\ge Y_2\) and the proof of (1703) gives \(T^8 Y_2(T)\ge c D(1/T)\) by direct restriction. The same implication with a possibly changed \(c_2\) holds with \(T^{10}D_C(T)\) in place of \(T^8 X(T)\), or with \(T^8 F(T)\) for the signed Euclidean combination of (848), using (849). These tests all tend to zero at large \(T\) when the phase has a gap, by spectral damping in (841), (849), (859). For the curl the positivity of its cut is also immediate from (2212). Thus the log losses in the sufficient criterion (1803) at one separation are unnecessary with the additional null-plane results. This includes the corresponding version with a supremum on the left for a common gap.
+
+For the actual Wilson ratios \(r_k=w_k\) or \(i_k\) of (1705), taken with the same ordered refinement and period prescription,
+\[
+         \boxed{\quad
+                \liminf_{k\to\infty} k^8 r_k=0
+                     \quad\Longrightarrow\quad
+                     \Delta_\chi>0\quad\text{almost surely}.
+               \quad}                                               \tag{2412}
+\]
+For \(w_k\) use (2411) at \(T=\sqrt{10}\,k\). For \(i_k\) use the integral of \(F\) over \(k\le x\le k+1\) in the convention of (1707), bounded below by \(Y_2(\sqrt{10}(k+1))\). A zero-gap event of positive probability supplies a strictly positive lower bound for \(k^8 r_k\) in both cases, by positivity elsewhere, the fixed denominators and \(k/(k+1)\ge1/2\). More precisely, the probability of gaps smaller than \(c_1/(\sqrt{10}(k+1))\) is at most \(C k^8 r_k\). Measurability is as after (1704). Equivalently for the hypothesis of (2412), for every rational \(\delta>0\) and arbitrarily large fixed integers \(k\) require
+\[
+                  k^8 U_{N,p}(k)\le\delta\, U_{N,p}(1)
+\]
+on a late ordered tail as in (1708), by the same strict-margin argument with no sum over \(k\). A common gap implies this hypothesis. It has not been verified, and the almost-sure conclusion alone gives no uniform lower bound. The single small-pressure test (2410) has the stronger conclusion under its own additional inputs.
+
+
+**CHECKED by this reader, failed Lean draft.** One subtraction was inferred on naturals. The cost theorem failed. There was also an unused hypothesis warning. The next file types the subtraction explicitly and removes the unused hypothesis. No use of this draft. Files `scratch/ScaleWindow.lean` and `scratch/ScaleWindow.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.ScaleWindow.smooth' does not depend on any axioms
+'R2456.ScaleWindow.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindow.slope' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindow.quarter' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindow.half' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindow.cost' depends on axioms: [sorryAx]
+'R2456.ScaleWindow.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindow.last' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Selected scalar exponents and absorption inequalities in (2397)–(2412). The wave, exchange, measure and thermal arguments are by hand. Files `scratch/ScaleWindowB.lean` and `scratch/ScaleWindowB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.64 1.73 1.72. Command `~/.elan/bin/lean -j1 -M 4000 ScaleWindowB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.ScaleWindowB.smooth' does not depend on any axioms
+'R2456.ScaleWindowB.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.slope' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.quarter' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.half' depends on axioms: [propext, Quot.sound]
+'R2456.ScaleWindowB.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ScaleWindowB.last' does not depend on any axioms
+```
+
+
+## Experiment CCCLIII · Two alternatives for a gapless phase
+
+**CITED, limit of a tempting import.** An anomaly sum rule is not automatically a finite budget in this setting. Hartman, Mathys and Stergiou use an infrared fixed point, for instance in the contour calculation of [*A Positive Metric on Four-Dimensional QFTs*](https://arxiv.org/pdf/2611.23370#page=22), PDF p. 22, web text 1647–1657. Luty, Polchinski and Rattazzi, [*The a-theorem and the Asymptotics of 4D Quantum Field Theory*](https://arxiv.org/pdf/1204.5221#page=4), PDF pp. 3–4, web text 81–99, describe the role of boundedness in perturbation theory and of scale Ward identities for the nonperturbative scale-invariant case. The preprints are used as unrefereed sources here. Neither calculation supplies us with a nonperturbative bound on a running anomaly for arbitrary long distances without such information.
+
+**PROVED by hand, conditional and unreviewed.** Under the phase hypotheses of (2405), exactly one of the following applies in a gapless phase. Constants in the alternatives may depend on the phase.
+ 
+* The measure \(\tau\) has finite second moment. Then \(D\) and \(U^2\) are bounded above and bounded away from zero, and the flat limits (2218) hold.
+* The measure \(\tau\) has infinite second moment. Then for some \(0<\gamma<2-\eta\), \(v_0>0\), \(C\ge1\),
+\[
+       C^{-1} b^\gamma
+          \ \le\ \frac{U_{v/b}^2}{U_v^2}
+          \ \le\ b^{2-\eta}
+                \qquad (b\ge1,\ 0<v\le v_0).                       \tag{2413}
+\]
+Here \(\eta\) is from (2397). Furthermore \(D(v),{\cal P}(v),v^{-8}Y_2(1/v)\) and \(U_v^2\) are all comparable to each other. Consequently the second alternative entails positive power growth of all four. There is no assertion that the power is sharp.
+
+For the proof, \(D(v)>c_0\) by (2405), so (2408) gives comparability with \(U_v^2\). The kernel in (1698) restricted below \(v\) and (2409) give the comparison to \({\cal P}(v)\). The two estimates on \(H\) in the proof of (1703) similarly give the one for the pair, since \(x^2 e^{-c x}\le C(1+x)^{-5/2}\).
+
+If \(u\) is unbounded, (2407) shows that \(u(x)\to\infty\) as \(x\to\infty\). Put \(B=2CA\) as in the proof of (2407). Choose \(a\ge0\) with \(u(a)=B\) after which \(u>B\). Then \(G(y)=\int_a^y u\le4C u(y)\) for \(y\ge a\) by absorption in (2400), so \(G'\ge G/(4C)\). For \(y\ge x\ge a+1\) we have \(G(x)\ge e^{-2}u(x)\) and \(G(y)\ge e^{(y-x)/(4C)}G(x)\). This gives (2413) by (2397), reducing \(\gamma\) if needed. If the second moment of \(\tau\) is finite, (2213) and (2218) apply. Their slow variation contradicts (2413): fix \(b\) so large that even after the two comparison constants \(D(v/b)/D(v)\) would be at least two. Thus \(u\) is bounded in this case. The converse follows from (2366), proving both alternatives.
+
+**PROVED, uniform observation.** If there is a return from very large \(u\) to a bounded reading at any later point, then (2407) bounds the entire earlier history. In particular all individually gapped phases have a common upper bound on \(U\), independent even of their gaps. Indeed their mass supports have positive lower edges by (842), so \(U_v^2=O_\chi(v^{1/2})\) by the high-mass bound. Conversely an upper bound on the second moment of \(\tau\), uniform in a collection of phases, follows from a common \(U\) bound by (2366), (1597), (814). This makes no assertion that an arbitrary collection of gapless phases lies in the first alternative.
+
+
+## Experiment CCCLIV · An invariant made from finite-scale measurements
+
+**PROVED, conditional and unreviewed.** Keep the hypotheses of (2405). There is an exact invariant in the proof of the interval bound. It makes sense even if \(U_t\) grows and even if the trace second moment diverges at infinity. It is defined without presupposing a limiting theory at either end. To state it use the same overall normalization as in (2381), before any rescaling of the measure. Put \(W_t,F_t,k_{j,t}\) as in (2367)–(2369), with the sign of the circular column on the ket understood as in CCCXLVI.1. Let
+\[
+\begin{split}
+   {\cal B}(t,h)={\rm av}_\sigma\Re\bigg\{&
+      3\langle z F_h,\omega(\partial_{-\sigma}^2 u_t)c_\sigma W_t\rangle\\
+     &-\sum_{j=0,1}
+       \langle (L_j\pi_2)^* M^{2-j}F_h,
+                              \omega(k_{j,t}) c_\sigma W_t\rangle\\
+     &-2i\langle e_\sigma W_h/M,
+                 \omega(e^{-\sigma i\theta_y}f_t'(r))c_\sigma W_t\rangle
+                                     \bigg\}.
+\end{split}                                                         \tag{2414}
+\]
+Here \(t,h>0\) are two independently chosen masses. This is the \(L_j\) row for the given sign, with the same \(i^j\) in the reflected test. The apparent infinite vectors in (2414) are used with the powers of \(\lambda\) in (2370). With \({\cal R}\) of (2381), define
+\[
+                     {\mathfrak a}={\cal R}(t)-24{\cal B}(t,h).
+                                                                    \tag{2415}
+\]
+This particular normalization is internal to this calculation. No equality with a renormalized three-point contact as defined in an anomaly prescription is needed.
+
+**PROVED.** The value in (2415) is independent of **both** masses. Indeed for arbitrary \(t,p,h,j_0>0\), use (2369) with \((A_L-F_h)/S\) on the first equation and \((A_L-F_{j_0})/S\) on the second. The limiting statement of CCCXLIX.1 before taking estimates is
+\[
+                 3{\cal T}(t,p)={\cal B}(t,h)-{\cal B}(p,j_0).
+                                                                    \tag{2416}
+\]
+For clarity, after the \(L\)-limit move the \(z F_h\) term to the right with the positive sign, and the \(j=0,1\) terms are precisely the subtractions left by the vanishing of their upper terms. The \(j=3\) term has the row and sign in (2394). For \(b\to\infty\) all \(k_{j,b}\) disappear in the difference, using the ordinary mixed difference \((W_h-W_{j_0})/M\) and the ordinary circular difference \(F_p-F_t\) on the terms of order three, as in (2372). No restriction on \(h,j_0\) enters. In the other terms the two-radius or \(3/2\)-radius limits on the ket are exactly those in (2414). Thus (2381) proves invariance. In particular write simply \({\cal B}(t)\).
+
+There is a useful rough comparison, in terms of \(A_t=\int_{\lambda\le1/t}\lambda^2d\sigma_z\) in (2374),
+\[
+         |{\mathfrak a}-\tfrac92 A_t|\le C U_t^2,\qquad
+         |{\cal B}(t)|\le C U_t^2 .                                \tag{2417}
+\]
+The second is (2370) with \(h=t\) and the bounds of CCCXLVI.3. In the first use (2373)–(2374) and \(3+36/24=9/2\). In a gapped phase \(U_t\to0\) at zero. This gives the exact equality
+\[
+                   {\mathfrak a}=\tfrac92\int |y|^2\,d\tau
+                                    \qquad(\Delta>0).               \tag{2418}
+\]
+Here we used (1645), hence the integral includes the effect of a possible null term in the definition of \(d\), without dropping it from the earlier identities. At high mass (2417), (1597) and (814) bound \(|{\mathfrak a}|\) by a common constant. In (2414) it would be wrong simply to replace the ket by \(d_{c_\sigma}\) down to the center and delete the last term. The invariant would then miss a finite contribution even for a scale-invariant model.
+
+
+### CCCLIV.1 An exact endpoint reading
+
+**PROVED.** Change units at \(a>0\) as in (2378) with normalization one, and average on intervals in \(\log a\) whose lengths tend to infinity. Suppose the intervals move entirely to \(+\infty\) (ultraviolet) or entirely to \(-\infty\) (infrared). In the latter case assume a gapless phase in the bounded alternative of (2413). Choose a common subsequential limit as in (2386), and write \(c\,ds\) for the limiting **undivided** mass measure, \(ds=2m\,dm\). Write
+\[
+        \Delta_{\rm ang}={\rm av}_\sigma\int -\log b\,dP_\sigma ,
+ \qquad
+        A_*=\begin{cases}
+                   0&\text{ultraviolet},\\
+                   \int |y|^2d\tau&\text{infrared}.
+              \end{cases}
+\]
+Here \(\Delta_{\rm ang}\) is unrelated to the mass gap. Then
+\[
+      \boxed{\qquad
+            {\mathfrak a}=\tfrac92 A_*+8c\,\Delta_{\rm ang},
+               \qquad c>0,\quad \Delta_{\rm ang}>1/12 .
+          \qquad}                                                   \tag{2419}
+\]
+The two endpoints can use different sequences of intervals, masses and probabilities. In particular the right side must be independent of those choices.
+
+Here are the limit checks, including existence at high mass even when the far infrared behavior is unknown. Average in \(dx/D_0\) instead of \(dx/M_0\) in CCCLI.1, \(x=-\log a\). The endpoints have bounded \(u\) and fixed translates of the interval have the same limiting readings by the slope bound. At the infrared end \(U_a\) is bounded above and below. At the ultraviolet end it is bounded above, and (2397) controls every rescaled low end even when \(a v\) is very small. At either end the norm growth through \(v\) in place of (2403) can be taken to be \(C v^{\eta/2}\) for \(v\le1\), \(Cv\) for \(v\ge1\) after discarding finitely many intervals. Thus the compactness and dilation arguments apply. To see positivity at high mass, use the traceless shear in (814), (841). The limiting scalar mass measure is zero on the open positive line by the trace estimate in (814) on each fixed mass annulus in the new units. At zero it has no atom in the limit: the uniform high-mass bound on the unscaled \(\rho_0\) through \(v\) is \(C(1+v^2)\), by (841) on \(T=1/v,\ v\le r\le 2v\) for \(v\ge1\). Divide by \(a^2\). The original null atom also disappears. The tails at infinity in the shear are uniformly summable by the same high-mass bounds and exponential damping. Thus the nonzero limiting shear implies \(c>0\).
+
+The ring limit (2379) follows for example from integrability of the two weighted measures at the respective ends. For changing rings use the bounds in CCCLI.1 with the normalized mass growth just checked. Divide pairings temporarily by \(c\). The proof of (2380) and every step through (2393) in CCCLI.2 therefore apply. On (2414) take \(t=1\), \(h=\delta\), in the new units. This is allowed by (2416) and scaling of each term. The first two lines cost \(O(\delta)\) after averaging in limsup for \(\delta<1\), since at each fixed \(\delta\) the corresponding limsup of \(U_\delta\) in these averages is bounded independently of \(\delta\). Thus (2395)–(2396), **without a subtraction at a reference**, give
+\[
+          \lim {\rm average}\,{\cal B}(1)
+                     =\tfrac c3(1/2-\Delta_{\rm ang}) .             \tag{2420}
+\]
+Here and in the following computations the overall factor \(c\) is restored.
+
+The last two pairings in braces in (2381) tend to zero as in CCCLI.3. The plane term \(\tau(f_1)\) averages to \(A_*/24\). Indeed in original units this is \(\tau(f_a)\), and \(f_a(r)/r^2\) is bounded and tends to \(1/24\) at each fixed positive radius for \(a\to0\), while the supports shrink to zero at the other end. The term \({\cal L}(1)\) averages to \(2c(1-J)\) by (2383), \(F=F_1\).
+
+For the norm term use the **identity** in the proof of (2373),
+\[
+     \|H_1\|^2=24\,\tau(f_1)
+                  -\Re\langle z F,\lambda^2(d-z F)\rangle .
+\]
+The last pairing tends on average to \(-4cJ/3\). Indeed for a compact positive mass test on the bra this is (2384)'s calculation before taking the norm lower bound. Replace the bra by \(F\) using boundedness of the ordinary norm on the other side by (2370) and uniform smallness of ordinary norm tails by (2403) with the indicated changes. Use the cutoffs of (2384) to have convergence also for the integral of the derivatives. This step keeps any norm lost by the test at the center. We get
+\[
+           \lim {\rm average}\,{\cal R}(1)
+            =3(A_*+4cJ/3)+4c(1-J)+36 A_*/24
+            =\tfrac92 A_*+4c .
+\]
+Subtract 24 times (2420). The strict bound in (2419) is the one before the last conclusion of (2396).
+
+**PROVED.** For the high-mass endpoint the density is fixed by the group. With \(q=\dim\mathfrak g\) in the conventions of (814),
+\[
+                           c_{\rm UV}=\frac{q}{640\pi^5}.            \tag{2421}
+\]
+In (841) at time one for \(c\,ds\), change the integral to \(E,r\), \(ds=2E\,dE\), and use \(x=r/E\). The \(A\) term then costs \(4\pi c\,7!\,(2/3)/7\), and \(Y_2\) costs
+\[
+     4\pi c\,7!
+             \left[2(1/3-2/5+1/7)+(4/3)(1/5-1/7)\right].
+\]
+Thus \(Z=5120\pi c\), to be compared with \(8q/\pi^4\) by (814). The absence of other contributions in this comparison was checked above. This identifies the coefficient for the smeared scale limit without any assumption on pointwise spectral densities.
+
+
+## Experiment CCCLV · The ultraviolet number from two massless legs
+
+**PROVED by hand, conditional on the same inputs, unreviewed.** In (2419) at the ultraviolet end the angular deficit is exactly \(31/36\). Consequently, for \(q=\dim\mathfrak g\),
+\[
+  \boxed{\quad
+    {\mathfrak a}=\frac{31q}{2880\pi^5},\qquad
+    \Delta>0\quad\Longrightarrow\quad
+           \int |y|^2\,d\tau=\frac{31q}{12960\pi^5} .
+       \quad}                                                       \tag{2422}
+\]
+This is a different power of length from the Fourier test in (1698). The moment is finite and dimensionless in the conventions of (1645). No multiplicative normalization by the norm of a chosen packet occurs.
+
+### CCCLV.1 Recover the ultraviolet matrix from separated triples
+
+**PROVED.** Let \(a\to\infty\) and use the ordinary change of units on the fields, \(a^{-4}T(x/a)\), with the phase centering already understood. The corresponding real-time vacuum pairs and triples converge on smooth compact momentum tests to the continuations of the Wick expressions in (812)–(813).
+
+Here is a justification of this extra assertion. The separated Euclidean limit alone would not license taking a boundary value on a real momentum transfer. On (936) use (1696) on each Hermitian stress component, with any needed factors of \(i\) from the time indices. The vacuum price \(d(v)\) in that estimate is bounded by \(Cv^4\) for \(v\ge1\) by damping at \(1/v\) in (813)–(814), or by the mass bound from (841). First take one sufficiently large integer envelope power allowed by (858). This gives \(g(v)\le C v^4\) for \(v\ge1\), with a fixed constant for the phase. Therefore the scaled letters have point blocks through energy \(b\) of norm at most \(C(1+b)^4\), uniformly for \(a\ge1\).
+
+In an ordered correlation use consecutive unit energy bands on the two intermediate spaces and the cone. Against smooth tests on the pair of intermediate momenta one can sum separable Fourier series with constants bounded by a fixed finite number of Schwartz seminorms. For example use smooth energy partitions on intervals of length two with bounded overlap, multiply by spatial plateaus on boxes of radius \(2(j+2)\) for energy index \(j\), expand on twice those boxes and use more than the total number of momentum variables in derivatives. Each Fourier product costs only the polynomial from the block bounds, the volumes and scale factors of derivatives are polynomial in the band indices, and any larger Schwartz power of energy controls the sums. This gives uniform distributional bounds. On the open ordered tube the energy damping makes the sums normally convergent, including position derivatives. The limit there is the indicated free expression by compactness and analytic uniqueness from ordered real Euclidean configurations in (813). To deduce convergence on compact momentum tests, keep a positive time damping on each intermediate energy, cancel it on the *test* on a slightly enlarged compact set, and use Fourier inversion on the damped correlations. They are uniformly bounded in all the real spacetime offsets by the same energy sums. This proves the claim without a uniform undamped pointwise boundary limit.
+
+For ordinary mass tests smooth compact in \(0<m<\infty\), take either circular column with smooth compact spectators in \(K,p_\perp\), \(K\) bounded away from zero. The **scaled** column \(a^{-4}T\) divided by the squared new mass and with momenta in new units has the normalization \(d\rho_2(a^2s)/a^2\) by (840) and the change of variables in the shell measure. The new relative displacement is \(a y\). Indeed the affine change in the integral of the stress on one ray including plane area gives \(1/a\) times the old generator, as also for \(K\), and the fractional reading divides by \(K\).
+
+For the matrix of the relative reading on these tests use (1515), as extended in CCXXI.2 and CCXXVIII.1. For a smooth transverse Fourier test supported on a compact annulus, average the *whole* experiment over rotations of the axis in a smooth small patch. The value is unchanged by covariance. Now (1252) and the argument of CCXX.2 give precisely a smooth compact multiplier on the two intermediate momenta of the stress triple. The \(K^{-1}\) factor is harmless and the transverse change of the bra spectator has compact support uniformly. In applying coarea the gradient on the sphere has length the nonzero transverse frequency, which is bounded below. All polarization, phase, and spectral multipliers can be extended smoothly on a neighborhood of the compact timelike supports. Thus the previous paragraph applies. For a smooth compact position test approximate its Fourier transform in \(L^1\) by those annular tests, with errors bounded by the ordinary norms via (1514)–(1515). The free calculation below gives a bounded reading as well. This proves convergence for the measured \(y\)-marginal. The same holds on the ultraviolet interval averages of CCCLIV.1. There is no need to pass products of compressed readings to obtain \(P_\sigma\).
+
+### CCCLV.2 The free matrix element
+
+**PROVED.** We compute directly, to determine the fraction of null momentum attached to each term. The continuation of (812) with the stress sign in (1594) gives on a null vector \(n\) the Wick square \(-:F(n,\cdot)F(n,\cdot)^\sharp:\), with the contraction in signature \(+---\). There is the same minus sign for a complex transverse vector of bilinear square zero. For a check on the convention, the time-time entry becomes the positive half sum of the squares of the electric and magnetic fields.
+
+Use massless momenta \(p\) with \(K=n\cdot p>0\), transverse components \(p_\perp\), measure \(dK\,d^2p_\perp/(2K(2\pi)^3)\), and the two polarizations
+\[
+           \epsilon=\epsilon_\perp+
+                            (p_\perp\cdot\epsilon_\perp/K)n
+\]
+where \(\epsilon_\perp\) ranges over an orthonormal basis on the transverse plane. In the coefficient the dot is the plane dot product. Use wave amplitudes \(i(p\wedge\epsilon)\) up to a common phase. To verify this computation of the Wick contractions, the polarization sum is \(-\eta\) up to terms carrying a \(p\) on one of its indices, which are killed by the wedge. This follows by completing the two real unit polarizations with the two null directions \(p,n\), both orthogonal to the polarizations. The unpolarized scalar shell measure has Euclidean transform \(1/(4\pi^2 |x|^2)\) at positive time, by angular integration followed by the elementary Laplace integral. Taking a derivative at each point, antisymmetrizing at both ends and restoring a factor \(i\) per temporal label gives precisely the covariance after (812), using \(-\partial_i\partial_j |x|^{-2}=2\delta_{ij}|x|^{-4}-8x_i x_j|x|^{-6}\). Thus contraction of these amplitudes gives the required free pair and triple. Equivalently one can use the symmetric two-particle space for the two external quadratic insertions. In a Wick triple the middle insertion changes one momentum, with the other contracted straight through. No interactions or real-time prescriptions beyond the ordered boundary values are being assumed.
+
+On one leg the middle insertion \(T_{nn}\) has coefficient \(2K K'\) times the transverse polarization inner product. Indeed \(n\cdot\epsilon=0\), and there are two orders of the Wick fields. Integration along the ray and against the plane wave gives \((2\pi)^3\) times the delta constraints \(K'=K\) and the prescribed transverse shift. The shell denominator leaves exactly \(K\) and preserves the helicity basis in these coordinates. This calculation with delta constraints can also be made after the angular average of CCCLV.1. At nonzero transfer the changing leg has \(K\ne0\) almost everywhere in these integrals. The explicit constrained expression is integrable even at the end fractions by the factor \(K\) and Schwarz on the two external wavefunctions. On two legs the relative reading thus samples the two transverse positions with probabilities equal to the two fractions of total \(K\), after subtracting their weighted center. The last statement follows also by Fourier transformation of the two shifted arguments with opposite compensation in the total spectator, as in (1515).
+
+Write the fractions as \(x,1-x\), \(0<x<1\), and transverse momenta as
+\[
+    x p_\perp+v,\quad (1-x)p_\perp-v,\qquad
+     v=\sqrt{x(1-x)}\,w,\quad w=m(\cos\varphi,\sin\varphi).
+\]
+The squared total mass is \(|w|^2\) by summing the two values of \(L\). The product shell measure apart from constants is \(dK\,d^2p_\perp/K\) times \(dx\,d^2w\). Indeed the change of the two \(K\)'s costs \(K\), and the transverse Jacobian from \(v\) supplies \(x(1-x)\). For the circular column at fixed total momentum one can set \(p_\perp=0\) by a null rotation. Write \(C=(1,i)/\sqrt2\) in the plane, \(V=C\cdot v\), \(a_i=C\cdot\epsilon_{i\perp}\), all bilinear. The contraction of the two wedges on \(C,C\), up to its common sign, gives
+\[
+    V^2\epsilon_{1\perp}\cdot\epsilon_{2\perp}
+      -V a_2(v\cdot\epsilon_{1\perp})/x
+      -V a_1(v\cdot\epsilon_{2\perp})/(1-x)
+      +m^2 a_1 a_2/2 .
+\]
+For instance \(\epsilon_1\cdot p_2=v\cdot\epsilon_{1\perp}/x\) and \(p_1\cdot\epsilon_2=-v\cdot\epsilon_{2\perp}/(1-x)\). The equal-helicity terms vanish since \(V\overline V=|v|^2/2\). For opposite helicities the coefficients, after division by \(m^2\), are proportional to
+\[
+                        e^{2i\varphi}x^2,\quad
+                        e^{2i\varphi}(1-x)^2 .
+\]
+The reversed column has the conjugate angular order. The helicities of the two terms are orthogonal in the middle measurement. Bose symmetrization and the color sum give only common factors.
+
+Fourier transforming \(w\) now gives the order-two transform (2385), with radius denoted by \(l\). A change of the first leg's momentum by \(k\) advances \(w\) by \(\sqrt{(1-x)/x}\,k\), a change of the second advances it by \(-\sqrt{x/(1-x)}\,k\), besides the common advance of \(p_\perp\) already removed. Consequently, for any bounded continuous radial test \(f\), the probability of the ratio is
+\[
+ \begin{split}
+    \int f(b)\,dP_\sigma(b)=
+       \frac52\int_0^1\!\big[x^4+(1-x)^4\big]
+           \left[x f\!\left(\sqrt{\frac{1-x}{x}}\right)
+             +(1-x) f\!\left(\sqrt{\frac{x}{1-x}}\right)\right]dx .
+ \end{split}                                                        \tag{2423}
+\]
+To justify identification with the probability of (2386), we have obtained equality of the \(y\)-marginals for all mass tests on that column. By unitarity of (2385) and density one can put the transformed squared mass function in any \(l\)-interval. Thus the two probabilities give equal integrals of \(f(lb)\) for almost all \(l\), initially for smooth compact radial tests. These integrals are continuous for \(l>0\), so one may take \(l=1\). This proves equality of the probabilities. Normalization uses \(\int_0^1[x^4+(1-x)^4]dx=2/5\).
+
+Finally \(\int_0^1 x^j\log(x/(1-x))dx=H_j/(j+1)\), \(H_j=\sum_{i=1}^j1/i\), by integrating the two logs separately, using \((1-x^{j+1})/(1-x)=\sum_{i=0}^j x^i\) for the second. Equation (2423) gives
+\[
+           \Delta_{\rm ang}
+           =\frac52\int_0^1 x^4(2x-1)\log\frac{x}{1-x}\,dx
+           =\frac52\left(\frac{2H_5}{6}-\frac{H_4}{5}\right)
+           =\frac{31}{36} .
+\]
+Equations (2418)–(2421) yield (2422).
+
+
+**CHECKED by this reader, failed Lean draft.** The draft encoded three times the entire derivative contribution instead of the term in the displayed formula, and a difference in the shell integral was inferred in naturals. Both failed, and the next file uses the factor of one third in the proof cleared through the outer three, and an explicit signed subtraction. No use of this draft. Files `scratch/AnomalyRatio.lean` and `scratch/AnomalyRatio.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.AnomalyRatio.inv' depends on axioms: [sorryAx]
+'R2456.AnomalyRatio.shell' depends on axioms: [sorryAx]
+'R2456.AnomalyRatio.measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatio.momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatio.logIntegral' does not depend on any axioms
+'R2456.AnomalyRatio.lower' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The indicated finite endpoint, shell, momentum, and harmonic-sum identities for (2413)–(2423). The limit on the measurement and Wick calculation are by hand. Files `scratch/AnomalyRatioB.lean` and `scratch/AnomalyRatioB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.66 1.66 1.69. Command `~/.elan/bin/lean -j1 -M 4000 AnomalyRatioB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AnomalyRatioB.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.shell' does not depend on any axioms
+'R2456.AnomalyRatioB.measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AnomalyRatioB.logIntegral' does not depend on any axioms
+'R2456.AnomalyRatioB.lower' does not depend on any axioms
+```
+
+
+## Experiment CCCLVI · Only three parameters in the flat angular measurement
+
+**PROVED in CCCLVI–CCCLVII, conditional and unreviewed.** Take any of the flat endpoint limits of CCCLIV.1. In the circular measurement (2386), average the two orientations. Put \(X=1/(1+b^2)\) where \(b=|z'|\) is the ratio of an individual distance to the root mean square distance. Then the probability of \(X\) has the form
+\[
+ \boxed{\begin{split}
+    dP &=2X p(X)\,dX,\qquad 0<X<1,\\
+   p(X)&=\alpha_0\,30 X^2(1-X)^2
+           +\alpha_1\,10 X(1-X)\{X^2+(1-X)^2\}\\
+       &\hspace{26mm}
+           +\alpha_2\,\tfrac52\{X^4+(1-X)^4\},\\
+  \alpha_j&\ge0,\qquad \sum_{j=0}^2\alpha_j=1 .
+ \end{split}}                                                       \tag{2424}
+\]
+This is a conclusion about a measurement on the one-stress columns, not the algebra of all fields. It requires neither a local dilation current nor an infrared conformal hypothesis. Below we will also see why the full matrix matters. Nonnegativity of an even quartic alone would not force the middle coefficient in this representation to be nonnegative.
+
+**ARGUED, method.** In the fourth-order exchange there seem to be too many angular measurements. Change the output mass to a radius. The measured second moment here determines that whole change of variable. There can be only four derivatives in the new radius. Holding one insertion fixed now leaves the other in a space of dimension at most five. The two ends of that list are the *same probability*. That symmetry reduces five to three. We can use sectors of different spins as comparison solutions, without assigning particles to the unknown field theory.
+
+### CCCLVI.1 All five columns and their readings
+
+**PROVED.** In (2386) include \(e_0=\sqrt{3/2}\,z\), with the order-zero transform. To see the support assertion in CCCXLVIII.1, an inverse order-zero transform of a smooth annulus inside \(l\le R\) is a Schwartz even wave of duration \(R\) by the same plane circle integral. Above \(\lambda=R\) only its value at mass zero times \(d_z\) occurs by (1595). This vanishes on compact annuli in the limit by (2379), and the tail is controlled by (2370) and (2403). Thus the same proof using (2380) gives the projection statement. No claim that \(P_{00}\) has no mass at \(b=0\) is needed. The statements about total mass, rotation covariance, the first moment and the upper second moment apply on the five columns by the same compression proof.
+
+We can use the symmetrized matrix, taking the mean of it and the image interchanging the two transverse circular signs by reflecting the second coordinate, leaving \(Z\) unchanged. Indeed the two signs of the exchange are related by that same change of labels and arguments. This reflection commutes with \(E\). The equations, identities of the total masses and upper moment constraints are linear in the matrix; positivity is convex. This uses no symmetry of a chosen phase under a reflection. Work now in the plus equation. By rotation covariance the measure on the open plane between input column \(j'\) and output column \(j\) is recovered from the single radial measure obtained with angular weight \(e^{i(j-j')\theta}\): all other harmonics vanish. This follows also by averaging any test against the character of the two columns under rotations about the longitudinal axis, with the sign as in (2388).
+
+The full (1615) is valid on the limiting columns, after testing in the two Fourier variables with the transforms of smooth plane functions compactly supported away from zero. Indeed open positive output tests remove all output-domain issues. Every term uses a finite number of derivatives of those plane tests, and an input \(\Phi\) of such a test. Its high mass end is rapid. Its low end is bounded by the estimate of (1603), with integrable ordinary norm uniformly by (2403). Pass by the same truncation as in (2392). Thus the polynomial terms remain absent. Application of the order-two transform to a mass equation with output powers is in distributions: for each term its coefficient before the power is in \(L^2(2m\,dm)\). If the sum with the powers is zero on the open mass axis, it is zero almost everywhere, hence is zero against every radial test rapidly decreasing at infinity and bounded at zero. This includes the inverse order-two transforms of compact positive radius tests. In particular there is no extra mass-zero distribution to choose.
+
+### CCCLVI.2 A polynomial identity on the two tests
+
+**PROVED.** Use \({\cal D}=b\partial_b\) for the Euler derivative in this experiment. For real or complex smooth compact radial tests off zero write
+\[
+ W(h)=\int h(b)\,dw(b),\qquad
+ P(h)=\int h(b)\,dP(b)
+\]
+with \(w\) from (2390) in variable \(b\) and \(P\) the circular probability. On the plus equation before symmetrization the same calculation works with its own \(P_+\). For \(0\le r\le4\) put
+\[
+     B_r(z)=\prod_{i=0}^{r-1}(z-2+2i),\qquad
+     K_r=\prod_{i=1}^r({\cal D}+2i)^{-1},\qquad
+    ({\cal D}+a)^{-1}k(b)=\int_0^1 x^{a-1}k(bx)\,dx .
+\]
+The empty products are identities. Define linear functionals
+\[
+  C_r(k)=s_r i^r \int b^r (K_r k)(b)e^{-ir\theta}\,
+                         L_{4-r}\pi_2 P(dz') e_2 ,
+   \qquad (s_0,s_1,s_2,s_3,s_4)=(1,-1,1,1,1).                     \tag{2425}
+\]
+Here \(P(dz')\) denotes the matrix of (2386) in the orthonormal basis and the row acts on that basis. It is a different use of the letter from its circular radial probability. In particular \(C_0=P\) as a functional. The row is a nonzero constant times the output row of index \(2-r\) by (1614). For example \(C_1\) uses the coefficient \(2i\) on the mixed row. For \(r>0\), \(K_r k\) has a hole at zero and is \(O_k(b^{-2})\) at infinity by partial fractions in \({\cal D}\), so (2387) suffices for these expressions.
+
+We claim
+\[
+        P(h) W(k)
+         =\sum_{r=0}^4 B_r({\cal D}_h+{\cal D}_k)
+                                   \,[ W(h) C_r(k)] .             \tag{2426}
+\]
+The derivative subscripts mean application to the test before evaluation. To verify start with \(k=\partial_-^4 g\) as in (2393). Then \(\partial_-^{4-r}g\) has order \(r\) with radial part \(b^r K_r k(b)\) by successive integration of \(\partial_-\). On reflection, including \(i^{4-r}\), its phase factor is \(i^r e^{-ir\theta}\). In the transformed right side of (1883), before its output power, the radial dependence of that term is therefore the product of \(2l^{r-2}\), \(W(h(l\,\cdot))\), and \(C_r(k(l\,\cdot))/s_r\), by (2390). We canceled the common factor 2 on the two sides of (1883).
+
+The order-two transform after multiplication by \(m^r\), starting on order \(|2-r|\), acts on \(l^{r-2}V(l)\) as
+\[
+                          s_r l^{-2}B_r(l\partial_l)V(l).           \tag{2427}
+\]
+Indeed raising Bessel order \(j\) by one gives \(-\partial_l+j/l\), lowering a positive order by one gives \(\partial_l+j/l\), by differentiating the circle formula or its power series. For \(r=1\) go from one to two, for \(r=2\) go from zero to one to two. For \(r=3,4\) first lower to zero and then raise twice. These rules hold distributionally on positive \(l\) by testing the integral and its derivatives against compact smooth annuli, whose transposed kernels are rapidly decreasing. The product of the Euler factors is exactly (2427). On the left there is only multiplication of \(2l^{-2}W(k(l\,\cdot))\) by \(P(h(l\,\cdot))\). The functions are smooth for \(l>0\) by compact tests and the moment bounds. Set \(l=1\) to obtain (2426).
+
+Remove the four constraints on \(k\) from (2393). For fixed \(h\) the discrepancy can only be a linear combination of \(\int b^j k(b)\,db\) for \(j=1,3,5,7\). On any dilate \(k(b/R)\) of a fixed bump supported on a compact positive interval, each \(C_r\) with any of the indicated derivatives is \(o(R^2)\) as \(R\to\infty\). For \(r>0\), the integrand is zero through \(cR\) and costs \(C R^2 b^{r-2}\) above it, from the tail bound on the primitive. The remaining measure has integrable \(1+b^2\) in total variation, so its weighted tail tends to zero. For \(r=0\) boundedness suffices. This excludes all four moments by dilation of a positive bump. Hence (2426) holds for all the stated tests.
+
+### CCCLVI.3 Reflection of the polynomial
+
+**PROVED.** There is a real polynomial \(A\) of degree at most four for which
+\[
+                   P(h)=W(A({\cal D})h),\qquad A(z)=A(2-z).
+                                                                    \tag{2428}
+\]
+Indeed fix \(k\) with \(W(k)\ne0\) in (2426). The five functionals \(W({\cal D}^j h)\), \(0\le j\le4\), are independent. In the coordinate \(X=1/(1+b^2)\), \(dw=2X\,dX\) and the transpose of \({\cal D}\) on polynomials against this weight is
+\[
+                   {\cal D}^*=2X(1-X)\partial_X+4-6X .
+\]
+It increases degree on each nonzero polynomial by one, the leading multiplier being \(-2j-6\) at degree \(j\). This proves independence, hence also reality of \(A\). Equating the five coefficients for arbitrary \(k\) in (2426) gives the polynomial identity with functional coefficients
+\[
+        A(z)W=\sum_{r=0}^4 B_r(z+{\cal D}^{\,t}) C_r,\qquad
+       ({\cal D}^{\,t}L)(k)=L({\cal D}k).
+\]
+All the operations on these coefficients commute. Substitute \(z=2-{\cal D}^{\,t}\). Only \(C_0=P\) remains on the right. By independence again, this proves (2428).
+
+Consequently \(p=A({\cal D}^*)1\) is a polynomial of degree at most four. It is invariant under \(X\mapsto1-X\) because that reflection conjugates \({\cal D}^*\) to \(2-{\cal D}^*\). Its integral under \(2X\,dX\) is one by (2389). This proves the claimed *span* in (2424), since the three polynomials there are invariant of degrees at most four, have different vanishing orders at zero, and are separately normalized. Their nonnegative combination has yet to be proved.
+
+There is a second consequence. The full column of the matrix with input \(e_2\) on the open plane is determined by \(p\). Indeed each \(C_r\) is determined by (2426) by comparing coefficients from highest to lowest, since \(B_r\) is monic of degree \(r\). In (2425) one can use any compact positive-radius test in place of \(b^r K_r k\): divide the desired test by \(b^r\), apply \(\prod_{i=1}^r({\cal D}+2i)\), and invert using the hole. The angular weight selects precisely the required component, as in CCCLVI.1. Thus all five entries there are determined. The reflected column and the two adjoint rows follow on the symmetrized matrix.
+
+
+### CCCLVI.4 The rest of the matrix is forced as well
+
+**PROVED.** Consider the difference of two symmetrized matrices of readings of the form (2386) on all five columns, satisfying the tested (1615), with the same circular radial probability on the positive line. Signed linear combinations of solutions are allowed in this assertion, with the same normalization of the mass measure \(ds\) after removing the overall constant. By CCCLVI.3 the two outer columns and rows of the difference vanish away from zero. We prove the same on \(b>0\) for the other columns.
+
+Use first \(j=1\) and then \(j=0\), assuming at each step the columns of higher absolute index have been identified. In (1615) choose the \(q\) test \(f\) of order \(-j\) with \(f\circ E=\partial_+^j f_0\), \(f_0\) real radial compact off zero. Use any \(r\) test \(g\) of angular order \(2+j\) compact off zero. The entire left side vanishes in the difference since even with the polynomial multiplier all its component tests have a hole at zero, and the outer row is known. On the right every extra \(q_-\) increases the angular order of the reflected \(f\) on the input by one, hence gives either an already known column or zero by (1603). What remains, with \(\delta\omega\) denoting the difference of the compressed readings, is
+\[
+       0=\sum_{r=0}^4 M^{r} L_{4-r}\pi_2\,
+          \delta\omega\big((i^{4-r}\partial_-^{4-r} g)\circ E\big)
+                                      \Phi(\partial_+^j f_0).
+                                                                    \tag{2429}
+\]
+In this display \(r\) is again an integer. By (1839) the ket is a fixed nonzero factor times \(e_j M^j h_{f_0}\). Put \(\psi_j(l)={\mathscr H}_j(M^j h_{f_0})(l)\). At every fixed \(l>0\) its five derivatives through order four can be prescribed arbitrarily by choice of the real radial test. To see this, use
+\[
+     {\mathscr H}_0 h_{f_0}(l)
+        =6\,{\cal L}_l^{\,2}\int_0^\infty\frac{b f_0(b)}{b^2+l^2}\,db,
+       \qquad {\cal L}_l=\partial_l^2+l^{-1}\partial_l ,
+       \qquad
+        \psi_1(l)=-\partial_l{\mathscr H}_0 h_{f_0}(l).
+\]
+These follow by four multiplications by mass, using (1885) as in (2390). Viewed as rational functions of \(b^2\) after removing the common integration factor \(b\), the kernels for the successive derivatives have pole orders \(5+j\) through \(9+j\) at \(-l^2\), with nonzero leading coefficients for \(l>0\). Hence they are independent even on any fixed compact interval with interior away from zero. This proves surjectivity.
+
+After transformation in (2429), use the same Bessel derivatives as in (2427) on the product of \(\psi_j\) with the measured \(g\)-factor. For each \(r\) the highest derivative of \(\psi_j\) is its \(r\)-th multiplied by \(s_r\) times that factor. Starting at order four and proceeding down therefore gives zero for every measured factor, at all \(l>0\). At each stage the derivatives of previous zero factors vanish as well. For row \(2-r\) the radial test has been acted on by a string of \(4-r\) first derivatives. This restriction on the tests costs nothing on the open line. Here are details for orders crossing zero: on initial angular order \(k=2+j\), a string of \(n=4-r\) derivatives has radial expression
+\[
+            b^{-n}\prod_{i=0}^{n-1}({\cal D}+k-2i).
+\]
+The resulting angular mode after reflection is \(2-r-j\), as required. An entry of the difference is a finite measure on \(0<b<\infty\), even at the two ends in total variation. If it annihilates these radial functions at \(l=1\), its pushforward onto \(\log b\), multiplied by \(e^{-n\log b}\), solves the constant coefficient adjoint equation. With distinct roots the solutions are linear combinations of exponentials: factor the polynomial, decompose by partial fractions of the distinct factors and solve a first derivative equation by multiplication by an exponential. After undoing the weight no nonzero combination of distinct real exponentials is integrable on the entire line. For the empty derivative string the result is immediate. This proves vanishing on \(b>0\) for this column; reflection gives its partner when \(j=1\). Thus the matrix is unique there. No value of an entry on the single point \(b=0\) was inferred by division.
+
+
+## Experiment CCCLVII · Three comparison solutions and the signs of the coefficients
+
+**ARGUED.** The point of constructing other fields here is to determine the signs on the unknown measurement. We only need them as solutions of linear equations. We do not require identifying any of these fields in the infrared limit.
+
+### CCCLVII.1 Free solutions of the specific exchange used here
+
+**PROVED.** Use one real massless scalar, one massless Dirac field and one Maxwell field, separately. In signature \(+---\) the first two stress tensors we use are
+\[
+\begin{split}
+  T_{\mu\nu}^{(0)}
+   &=:\partial_\mu\phi\,\partial_\nu\phi
+        -\tfrac12\eta_{\mu\nu}(\partial\phi)^2
+        +\tfrac16(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu)\phi^2:,\\
+  T_{\mu\nu}^{(1)}
+   &=\tfrac i4:\bar\psi(\gamma_\mu\!\stackrel{\leftrightarrow}{\partial}_{\nu}
+                           +\gamma_\nu\!\stackrel{\leftrightarrow}{\partial}_{\mu})
+                                 \psi: .
+\end{split}
+\]
+The derivative acts on the right minus on the left. Use also the Maxwell tensor of CCCLV.2, index \(2\). The needed facts about the free comparison can be verified just with Wick contractions as follows.
+
+Use the positive massless shell measure in CCCLV.2. For the scalar use the unit coefficient and for the Dirac contraction the matrix \(\slashed p=\gamma_\mu p^\mu\), with the adjoint \(\bar\psi=\psi^\dagger\gamma^0\). In the chiral basis take \(\gamma^0\) off diagonal with identity blocks, \(\gamma^i\) off diagonal with blocks \(\sigma^i,-\sigma^i\), the Pauli matrices. The two positive matrices in \(\slashed p\gamma^0\) are \(E-\boldsymbol\sigma\cdot\mathbf p,\ E+\boldsymbol\sigma\cdot\mathbf p\), both rank one for \(E>0\). They are the outer products of the two wave spinors, using the same spin sums for the antiparticles. This fixes the normalization of the positive Hilbert product. The same-chirality components of the vector current use two wave spinors in the same block, with no interference between blocks. For Maxwell the polarization sum on the wedges was checked in CCCLV.2.
+
+For completeness the scalar commutator is the signed difference of the two massless shell waves. Angular integration gives a distribution supported at \(|\mathbf x|=|t|\): off \(\mathbf x=0\) it reduces to a constant times the difference of the two deltas at \(t=\pm|\mathbf x|\) divided by \(|\mathbf x|\), by the cosine transform. The cone support also follows by integrating with a factor \(e^{-\epsilon E}\) first. Differentiation gives the field-strength commutator and the Dirac anticommutator. Thus the Wick bilinears commute at spacelike separation, including in the triples, by reordering with the indicated signs. Their contractions are covariant directly from the scalar shell and the tensor and Clifford products (for the spinor traces one uses the anticommutator \(2\eta_{\mu\nu}\)). They are tempered: in an ordered Wick product each contraction has forward momentum and polynomial shell weights, and its energy is bounded by at least one intermediate energy sum. This gives polynomial growth against the external energy cutoffs and rapid-test convergence. The massless field equations give conservation and trace zero. For the scalar, \(\Box \phi^2=2(\partial\phi)^2\) in Wick products, so the two trace terms cancel. For the spinor the contracted Dirac operators vanish and the remaining divergence uses the wave equation. For Maxwell use the divergence and cyclic derivative equations of the wedge. The pair support has no null atom, since collinear momenta have product measure zero. It has \(d\rho_2=c\,ds\) with \(0<c<\infty\) in (840). This follows from the homogeneous product shells, the degree-two creation amplitudes at simultaneous dilation of the momenta, and a nonzero rest-frame amplitude as detailed below. In particular all five labels are present. Divide the external squared norms by that \(c\).
+
+On the null plane the middle reading for each free solution shifts one momentum at a time with weight \(K\) of that leg, preserving its label in a basis transported by null rotations. For Maxwell this was checked in CCCLV.2. For the scalar the improvement is zero on the transfer constraint, and the factor \(2K'K\) in the ordered one-leg matrix element is identical. For the spinor take \(n=(1,0,0,1)\). Then \(\gamma^0\slashed n\) selects the upper component of the first chiral spinor and the lower component of the second with factor two. In each block choose that selected component to be \(\sqrt K\), real, from the two rank-one matrices above. This basis is transported by null rotations: explicitly the other components divided by \(\sqrt K\) are \(-(p_1+i p_2)/K\) in the first block and \((p_1-i p_2)/K\) in the second. Adding a common transverse velocity adds the corresponding multiples of the selected component. Thus the current factor on \(K'=K\) is \(2K\) on each incoming label. Multiply by \((K'+K)/2\) for the stress. The antiparticle has the additional two minus signs from reordering and the opposite derivative. Division by the shell denominator now gives \(K\) as asserted. There are no pair creation terms on an open spacelike transfer. This calculation gives (1606) directly under the rotation average, without an assertion on an unsmeared input vector.
+
+These facts suffice for the exchange, and we specify why. The proof for timelike output in CCXXVIII.2–.4 uses causal support and finite distribution order of the stress commutator on the vacuum in a compact timelike output chart, covariance, absence of a jump on the doubly spacelike set, and exactly the one-leg calculation of (1606). All have just been verified: the last no-jump assertion also follows directly from the forward intermediate energies of each ordering, with the joint spectrum in the cone. For the use of (1608) on other second labels the uncontracted vacuum coefficients are polynomially bounded on the same shell by the indicated free amplitudes. The compressed relative characteristic operator is a contraction because it is the two-leg probability reading; the spectator variables separate by the null rotations and shifts just computed. The interpolations and integrations of (1607)–(1609) apply with the flat mass bound. Therefore the tensor rotation (1613)–(1615) gives the same equation after testing off zero. No assumption of an interacting construction for any comparison solution, or of (2157) for these free fields, enters this verification.
+
+### CCCLVII.2 Angular amplitudes
+
+**PROVED.** Use the variables of CCCLV.2. In the rest frame of the sum, the direction of the first leg has polar cosine \(1-2x\) along the spatial direction of \(n\); the second is opposite. For a fixed pair of leg labels the two-particle creation tensor is proportional to a spin-two unit vector of a particular magnetic weight along that direction. This can be checked in the frame where the first leg points along the third axis.
+
+* For the scalar the spatial traceless part is a nonzero multiple of the traceless square of that axis. The total-derivative improvement does not affect that part at rest. This gives weight zero.
+* For the spinor the spatial derivative vector is a nonzero multiple of the axis, and the other factor is the transverse circular current. Indeed on the two opposite momenta a fixed chiral block uses opposite basis vectors of the Pauli matrix \(\sigma^3\); the off-diagonal matrix elements of \(1,\sigma^3\) vanish and those of \(\sigma^1,\sigma^2\) are \(1,\pm i\). The two blocks have equal weight and opposite signs of the magnetic index. This gives the two weights \(+1,-1\).
+* For Maxwell the nonzero labels have opposite helicities by CCCLV.2. Equivalently the two opposite directions with circular transverse polarizations give equal circular vectors in a common transverse frame for these labels. Contracting the wedges leaves their symmetric transverse product times the nonzero \(p_1\cdot p_2\), with no trace. The other product has zero spatial traceless part after including the longitudinal pieces, as is also seen from its zero circular amplitude in CCCLV.2 for all directions of the axis. The weights are \(+2,-2\) with equal coefficients in modulus.
+
+The transported wave bases used for the null reading have opposite phases on the two nonzero legs under an axial rotation. For the photon the two circular signs are opposite, and for the fermion the phases from the selected spinors are conjugated on the barred spinor, in the same chiral block. Thus the dependence on the azimuth of \(w\) of a fixed column \(e_j\) is exactly the circular harmonic of order \(j\) up to common sign convention. In particular it becomes the radial transform of order \(|j|\), with a fixed phase on each harmonic, under the ordinary transverse Fourier transform. This also follows from the explicit formulas for the free amplitudes under rotating \(p_\perp=0,v\mapsto Rv\). There is no extra \(m\)-dependence on division by \(m^2\). The light-cone fractions and coordinates for the reading are those after (2423). These facts give precisely the representation (2386) with a positive matrix of measures: for each label and fraction multiply the two transformed amplitudes on bra and ket, and use the two positive sampling probabilities. Integrate the labels and \(dx\). The phases are retained in this matrix. Its total is the identity by (840), and the conditional second moment is one since \(x(1-x)/x+(1-x)x/(1-x)=1\). Reflection symmetrize if needed. Thus these are admissible comparison matrices for CCCLVI.
+
+For the circular input the squared overlap with the weight \(k\) along the first direction equals, up to reversal of the axis convention,
+\[
+              {4\choose 2+k} X^{2+k}(1-X)^{2-k},\qquad X=x .
+\]
+For example represent a traceless symmetric tensor by the weight-two representation of rotations. On its double cover it is the symmetric fourth power of the two-dimensional representation: the spin-one vector is the symmetric square, the product of two such squares maps onto degree four and its one-dimensional kernel is the trace. The highest vector in a rotated basis is the fourth power of a unit spinor with coordinate squares \(x,1-x\), as follows by diagonalizing the Pauli matrix on the given direction. Expansion in the normalized symmetric basis gives the displayed binomial. Each monomial with this factor integrates to \(1/5\), by repeated integration by parts. Thus at the fractions \(x,1-x\) the probability density before choosing the sampled leg is the appropriate single symmetric polynomial of (2424), including at \(k=0\), with the two signs averaged for \(k\ne0\). Converting to the sampled \(b\) gives \(2X\,p(X)dX\) since both legs contribute and the two terms are related by reflection. This proves that the three polynomials of (2424) are actually attained.
+
+### CCCLVII.3 Positivity in other polarizations
+
+**PROVED.** Subtract the signed sum of these comparison matrices with the coefficients from the polynomial span in CCCLVI.3. The difference vanishes on the open plane by CCCLVI.4. On the column \(e_j\), the radial probability in each comparison has a continuous density in \(X\) through \(X=1\). This follows from the same rotation matrices and the sampling rule: it is \(X\) times the sum of the two angular densities at \(X,1-X\), each squared matrix entry continuous at the poles. At \(X=1\) the two possible directions are the two poles. Their bases agree with the original up to phases and reversal of index. Thus this density is strictly positive there when the label of the comparison solution is \(|j|\) and is zero there for the other two solutions. For each \(j=0,1,2\), integrate the diagonal over \(1-\epsilon<X<1\), divide by \(\epsilon\), and send \(\epsilon\downarrow0\). Positivity of the unknown matrix gives \(\alpha_j\ge0\). This comparison only uses the **open** interval. By normalization \(\sum\alpha_j=1\), and in fact there is no missing atom for any of the five labels since the comparison sum already has the whole mass. This proves (2424).
+
+
+## Experiment CCCLVIII · A missing amount independent of the phase
+
+**PROVED by hand, subject to the inputs of (2405), unreviewed.** Denote the full second moment by \(A\) and the gapped value from (2422) by \(A_{\rm UV}=31q/(12960\pi^5)\), \(q=\dim\mathfrak g\). There are three disjoint possibilities:
+\[
+\begin{array}{c|l}
+    A=A_{\rm UV} & \Delta>0\\
+    A\le A_{\rm UV}-16 c_0/27 & \Delta=0,\quad U\text{ bounded}\\
+    A=\infty &\Delta=0,\quad\text{growth as in (2413)} .
+\end{array}                                                        \tag{2430}
+\]
+Within these hypotheses either column determines the other. In the second case for **every** accumulation value \(d_*\) of \(D(v)\) as \(v\downarrow0\), there is a choice of the three nonnegative weights of (2424) such that
+\[
+          \boxed{\quad
+      \frac{A}{A_{\rm UV}}+
+       \frac{2d_*}{c_{\rm UV}}\,
+           \frac{6\alpha_0+11\alpha_1+31\alpha_2}{31}=1 .
+          \quad}                                                    \tag{2431}
+\]
+In particular \(\limsup D\le(31/6)\liminf D\) at zero and \(\limsup D\le 31 c_{\rm UV}/12\). We do not assert that \(D\) converges. The separation in (2430) uses a common constant \(c_0>0\) from (2405). It is not an explicit numerical threshold for Yang–Mills.
+
+To prove this, take a sequence \(v_i\to0\) giving \(d_*\). By (2218), \(D(v_i b)\to d_*\) uniformly on each compact subinterval of \(0<b<\infty\). Indeed \(b^4D(bv_i)\) is nondecreasing in \(b\) and its pointwise limit there is continuous, so use a finite partition. Equivalently the rescaled measures on every fixed positive compact interval tend to \(2d_*\,ds\), uniformly for the same \(b\)'s by the change of variables, and their low ends are uniformly small by (2397). Choose intervals of length tending to infinity sufficiently slowly in \(\log b\) about zero so that the averaged mass measure still has this limit, with \(v_i b\to0\) uniformly. For example take the first \(j\) tests of a countable dense set on compact annuli and use the uniform limits on \([e^{-j},e^j]\) with error \(1/j\), increasing \(j\) only after the necessary index and also requiring \(v_i e^j<1/j\). Hence CCCLIV.1 gives (2419) with \(c=2d_*\).
+
+By (2424) the logarithmic deficit is \(\int_0^1 X p(X)\log(X/(1-X))\,dX\). For the three basis elements the integrals are, in order,
+\[
+ \begin{split}
+  &30(165-2\cdot150+137)/360=6/36,\\
+  &10(180-3\cdot165+4\cdot150-2\cdot137)/360=11/36,\\
+  &\tfrac52(180-4\cdot180+6\cdot165-4\cdot150+2\cdot137)/360=31/36 .
+ \end{split}
+\]
+Here \(360 H_j/(j+1)\) for \(1\le j\le5\) are \(180,180,165,150,137\) as in CCCLV.2. Inserting the weighted average in (2419) gives (2431), by (2421)–(2422). Its second term has numerator \(2d_*\) times a number in \([6,31]\), which proves both upper bounds. Moreover
+\[
+           A_{\rm UV}-A=\tfrac{16}{9}(2d_*)\Delta_{\rm ang}
+                               \ \ge\ 16c_0/27
+\]
+because \(d_*\ge c_0\) by (2405). The alternatives of CCCLIII and the equality for a gapped phase prove (2430). Thus a **finite** moment even sufficiently close to the target from below would do. An infinite moment is a genuine remaining possibility in this reasoning.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Finite Euler factors, conjugacy, angular weights, normalizations and endpoint arithmetic used in (2424)–(2431). This does not check the field theory or the exchanges of limits. Files `scratch/FlatMeasurements.lean` and `scratch/FlatMeasurements.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.83 1.69 1.68. Command `~/.elan/bin/lean -j1 -M 4000 FlatMeasurements.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.FlatMeasurements.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlatMeasurements.conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlatMeasurements.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlatMeasurements.normalization' does not depend on any axioms
+'R2456.FlatMeasurements.harmonic' does not depend on any axioms
+'R2456.FlatMeasurements.endpoint' does not depend on any axioms
+```
+
+
+## Experiment CCCLIX · The moment on a finite disk
+
+**ARGUED.** A difficulty in (2430) is that a large growing second moment can pass through the exact gapped value at an intermediate length. The mass spectrum might also have a transient region in which it is very different from its ultimate behavior. Instead of classifying the entire infrared theory, consider any sequence of measurements in any phases, centered at *one* length each. We can say what a nearly stationary trace measurement at that length will miss.
+
+**PROVED here by hand, subject to the same conditions as (2430), unreviewed.** Let
+\[
+          Q(R)=\int_{0<|y|\le R}|y|^2\,d\tau,\qquad
+          u_R=U_{1/R}^2 .
+\]
+Then uniformly in the indicated phases
+\[
+        |Q(R)-A_{\rm UV}|\le C u_R.                                 \tag{2432}
+\]
+On any sequence, with \(0<l_1<l_2<\infty\) fixed, suppose
+\[
+       \inf u_R>0,\qquad
+               \frac{Q(l_2 R)-Q(l_1 R)}{u_R}\longrightarrow0 .     \tag{2433}
+\]
+Every limit point then satisfies
+\[
+      \boxed{\qquad
+           \frac{1}{9}\ \le\
+                   \lim\frac{A_{\rm UV}-Q(R)}{u_R}
+                         \ \le\ \frac{31}{54} .
+            \qquad}                                                \tag{2434}
+\]
+Moreover \(u_{bR}/u_R\to1\) for every fixed \(b>0\), and
+\(D(1/R)/u_R\to3/16\). In particular the \(u_R\) in such a sequence cannot go to infinity. There is no large-\(R\) premise and no chosen gapless phase in this result.
+
+For (2432) use the proof of (2375) with \(t=1/R\), since the error of replacing the smooth cutoff by the disk costs at most a ring by the same estimate. Then use (2417), (2422).
+
+### CCCLIX.1 From one interval to all fixed intervals
+
+**PROVED.** Change units at \(a=1/R\) as in (2202) and normalize by \(u_R\) in squared norms. For this subsection write \(n\) for the members in these units and use \(\rho_n\) for the new mass measure. Then
+\[
+ \begin{split}
+   U_{n,1}^2&=1,\qquad
+   \rho_n\{m\le v\}\le C\begin{cases}
+                 v^\eta&v\le1,\\ v^2&v\ge1 .
+                 \end{cases}
+ \end{split}                                                       \tag{2435}
+\]
+Indeed (2397) gives the first power. For the second use (2407) with \(1/u_R\) bounded. In particular there is no lost tail in \(U_{n,1}^2\), even at infinity. In all rescaled plane integrals the measure \(|y|^2d\tau_n\) is exactly the dilation of \(|y|^2d\tau\) divided by \(u_R\). This includes the part below the chosen unit length.
+
+The densities \(F_n\) of (1653) form a locally bounded holomorphic family on \(\Re t>0\). In fact on a dyadic mass piece \(m\asymp v\), use the two powers of \(\lambda\) on \(d\) for \(\lambda\le1\) in (1650), with cost \(C\) by (2371). Above one use the norm of \(d\) there, bounded by (2370), and both powers on the mass test by (2203) with the new growth (2435). This costs in total at most
+\[
+                  C(1+v^{-2})(v^{\eta/2}+v)
+\]
+times finitely many log derivative bounds on the multiplier. On each complex compact in the half-plane the corresponding derivatives on \(m^4K_0(mt)\) cost at most \(C v^4(1+|\log v|)\) below one and decrease exponentially above it, by (1654)'s proof. Thus the bound is summable, locally uniformly. Every compact-convergent subsequential limit vanishes identically. Indeed it is nonnegative on the real positive line and has integral zero against \(t^3dt\) on \([l_1,l_2]\) by (2433), then use the identity principle. Such subsequences exist along every sequence by the Cauchy estimates and compact exhaustion. Therefore
+\[
+              \int_{r<|y|<s}|y|^2\,d\tau_n\longrightarrow0
+                         \quad(0<r<s<\infty).                      \tag{2436}
+\]
+We have not proved the same for \(\lambda\) at this point. An annulus in the measured displacement can miss the root mean square radius of its configuration.
+
+### CCCLIX.2 Local flatness before averaging
+
+**PROVED.** Extract subsequential limits of \(\rho_n\) and the three compact forms as in (2203) using (2435). They satisfy (2193)–(2195) on the whole open positive line. For precision about which vanishing is used:
+
+* The passage to (2193) in CCCXXIX.2 uses only fixed annular **displacement** tests on the trace, by (2187). These vanish by (2436). Use (2435) for the band norms, which are stronger than the stated ones in (2203). The output powers are on compact positive bands.
+* In (2206) one needs the inner and outer sums, also in the **displacement**. At radius \(l\) their ring prices are bounded by \(C U_{n,1/l}\) by (2375) and the bounded slopes of (2397). These are \(O(1)\) at \(l\le1\) by (2407), \(O(l^{1-\eta/2})\) at \(l\ge1\). They tend to zero for every fixed \(l\) by (2436). Thus after the same whole-linear-function subtraction for the third derivative the two sums converge to zero as in CCCLI.2.
+* The identities (2205), (2207), (2209) are used after the individual ultraviolet limits, as there. In the remaining sums, the small end of \(M F\) has ordinary norm \(O(v^{1+\eta/2})\) through \(v\). The two-radius high-mass costs on \(W,W/M\) are \(O(v^{-1}),O(v^{-2})\) per band by (2435) and the wave proof. Hence the preceding steps still give (2195) without a uniform assertion about a \(\lambda\)-ring.
+
+Now (2196)–(2197) give \(d\rho=c\,ds\) on the open positive line by the last argument of CCCXXVIII.3. Both ends pass in the normalizing integral by (2435), and
+\[
+                1=c\int_0^\infty 2m(1+m)^{-5/2}\,dm
+                      =\tfrac83 c .
+\]
+Consequently \(c=3/8\) on **every** subsequence. Using (2435) again proves \(U_{n,t}^2\to1\) at each fixed \(t\), locally uniformly by the log derivative bound, and \(D(1/R)/u_R\to c/2=3/16\) by the atom-free limits. This part uses no fourth-order angular conclusion.
+
+### CCCLIX.3 Return to the invariant
+
+**PROVED.** Pass to a subsequence on which \(1/u_R\to h_*\) and \(Q(R)/u_R\to Q_*\), both finite by hypothesis and (2432). For every fixed \(b>0\), \(Q(bR)/u_R\to Q_*\) by (2436). This convergence too is locally uniform by monotonicity. Choose \(L_n\to\infty\) sufficiently slowly so that, for \(|\log b|\le L_n+1\), both
+\[
+           U_{n,1/b}^2=1+o(1),\qquad
+            Q(bR)/u_R=Q_*+o(1)
+\]
+hold uniformly, by using successive compact intervals. Average with uniform \(d\log b\) on \([-L_n,L_n]\) in the log coordinate, in the units for length \(bR\), with the **same** divisor \(u_R\). All fixed shifts change the ordinary compact-test pairings by \(o(1)\) as in (2402). The averaged mass growth has the powers of (2435) by (2397), (2407), since all the \(u_{bR}\) are bounded away from zero there. The flat constant is \(3/8\) by (2402)–(2403). On each fixed ring (2379) now holds for **both** readings. Indeed (2366), (2375) bound the sum over the whole range swept out by the ring by \(O(u_R)\) in original units using the two endpoints and bounded shifts, and a fixed radius occurs for only a bounded log length. Divide by \(2L_n u_R\).
+
+Thus the entire measurement (2386), including the zero column in CCCLVI.1, and the calculations of (2419) apply with the following endpoint conventions. The invariant on the left is \((9/2)A_{\rm UV} h_*\), since (2415) holds in each exact copy before averaging. The contribution of \(\tau(f_1)\) is \(Q_*/24\). Indeed the difference from \(Q(bR)/(24u_R)\) is bounded by a fixed ring integral tending to zero in the average. The mass and radius estimates in CCCLI.2–.3 and CCCLIV.1 suffice for the other pairings, as the powers in (2435) are at least as good as those in (2403) and \(U_{n,t}^2\to1\) also in the new averages. In particular the norm term uses the identity after (2420), retaining the possible cost at the origin. The limiting average of \({\cal B}\) uses a fixed smaller output mass scale first and sends it to zero **after** the average limit. These steps use no reference to which end of the original theory is approached by \(R\).
+
+It follows that
+\[
+        \tfrac92(A_{\rm UV} h_*-Q_*)=8\cdot\tfrac38\Delta_{\rm ang}.
+\]
+By (2424), \(\Delta_{\rm ang}\in[1/6,31/36]\), giving exactly (2434). Thus even a sequence of changing phases or of intermediate length scales cannot hide a large, nearly stationary normalized trace reading. The constants \(1/9,31/54\) describe limiting ratios only.
+
+
+## Experiment CCCLX · A two-frequency test with the same size as the shear pair
+
+**PROVED here by hand, conditional on (2434) and the preceding hypotheses, unreviewed.** Write \(V\) as in (1655), and put
+\[
+ \begin{split}
+      S_R&=-4R^2 V(1/R^2)
+           =\int W(|y|/R)|y|^2\,d\tau,\qquad
+            W(t)=4(1-J_0(t))/t^2,\quad W(0)=1,\\
+      E_R&=S_{2R}-S_R .
+ \end{split}                                                       \tag{2437}
+\]
+The scalar \(S_R\) is unrelated to the mass operator \(S\). There are common constants \(K>0,\ C\ge1\) such that at **every** length \(R>0\) and in every indicated phase
+\[
+ \boxed{\quad
+     C^{-1}{\cal P}(1/R)\ \le\
+            A_{\rm UV}-S_R+K E_R\ \le\ C{\cal P}(1/R) .
+      \quad}                                                       \tag{2438}
+\]
+Here \({\cal P}\) is the positive Euclidean shear measurement (1698). For example, if just once
+\[
+                 S_R-K E_R > A_{\rm UV}-\epsilon_*/C ,
+\]
+then \(\Delta\ge1/(4R)\) by (1698). Conversely the signed test approaches \(A_{\rm UV}\) from below in every gapped phase. Neither a long-distance limit in the input nor an a priori bound on the total moment is needed for sufficiency. **This still asks for physical data.** The coefficient \(K\) and comparison factor \(C\) are existence constants. The test is on the trace preparation of (1645), including the possible null term, and uses a middle null energy insertion.
+
+### CCCLX.1 What the difference retains
+
+**PROVED.** By the circle integral for \(J_0\) and the strict quadratic upper bound on \(1-\cos t\) away from zero,
+\[
+  0\le W(t)<1\quad(t>0),\qquad
+     1-W(t)\asymp\min(t^2,1),\qquad
+  W(t/2)-W(t)\asymp\min(t^2,t^{-2})\quad(t>0).                     \tag{2439}
+\]
+For the last comparison use
+\(4(1-\cos(x/2))-(1-\cos x)=2(1-\cos(x/2))^2\) before averaging. The difference is strictly positive by the circle average. At small argument both comparisons follow from Taylor expansion through degree four with the positive average of the fourth power of a direction cosine. At infinity \(J_0\) tends to zero by the integral estimate of (1655). Use continuity on the intermediate compact interval. The integrals in (2437) are finite by (1645).
+
+It follows that
+\[
+                 |S_R-Q(R)|+E_R\le C u_R .                         \tag{2440}
+\]
+Indeed at \(|y|\asymp lR\) the two multiplier costs are \(O(\min(l^2,l^{-2}))\). By (2375) the ring costs \(C u_{lR}\), at most \(C u_R l^{-1/2}\) towards zero and \(C u_R l^{2-\eta}\) towards infinity by (2397). Sum on dyadic intervals. Also on any sequence with \(E_R/u_R\to0\) one has \((S_R-Q(R))/u_R\to0\). The same summable bound applies, and on every fixed compact annulus in scaled units the strictly positive difference controls the absolute error. In fact (2436) holds immediately for such sequences, even without the continuation of CCCLIX.1.
+
+Fix \(a=c_1/2\) using (2405), decreasing \(c_1\) if necessary to make \(a\le1\). In the region \(\Delta R\le a\) we have \(D(1/R)>c_0\). Thus \(u_R\) is bounded away from zero and
+\[
+                     u_R\asymp D(1/R)\asymp{\cal P}(1/R)
+\]
+by (2408), (2409) and the positive lower kernel bound through \(1/R\) in (1698). There is some \(\delta>0\) such that here
+\[
+       E_R\le\delta u_R\quad\Longrightarrow\quad
+                         A_{\rm UV}-S_R\ge u_R/18 .                \tag{2441}
+\]
+Otherwise a countersequence with \(E_R/u_R\to0\) contradicts (2434) and the preceding paragraph. On the complement, (2432), (2440) give \(|A_{\rm UV}-S_R|\le C' u_R\), so take \(K\delta>C'+1\). This proves (2438) in the entire region, with its upper bound coming from the same estimates. In particular, this choice controls the **unbounded** branch without estimating its power.
+
+### CCCLX.2 Beyond the inverse gap
+
+**PROVED.** For \(\Delta>0\), put \(R_0=a/\Delta\). For \(R\ge R_0\)
+\[
+ \begin{split}
+     {\cal P}(1/R)&\asymp (R_0/R)^2,\\
+     A_{\rm UV}-S_R&\asymp (R_0/R)^2,\qquad
+                         0\le E_R\le A_{\rm UV}-S_R .
+ \end{split}                                                       \tag{2442}
+\]
+For the first line, \({\cal P}(1/R_0)\) is bounded below by the preceding argument. It is bounded above by the common \(U^2\) bound on gapped phases at the end of CCCLIII. In (1698), \(s\ge\Delta^2\) on the mass support by (837), (842), so the ratio of the denominator factors in the two kernels lies between 1 and \((1+a^{-2})^3\).
+
+For the second line use (2422), (2439). The last inequality is then immediate. The lower bound follows because at \(R_0\) the middle of (2438) has already been bounded below by a common positive constant and is at most \((1+K)(A_{\rm UV}-S_{R_0})\). For larger \(R\) the integral with kernel \(\min((|y|/R)^2,1)\) decreases by at most the square ratio by direct comparison.
+
+For the upper bound we have
+\[
+                       \int |y|^4\,d\tau\le C\Delta^{-2}.          \tag{2443}
+\]
+Use units \(a'=\Delta\) as mass, now with no other division of the scaled squared norms. The second moment is unchanged, the fourth moment in new units is the old one times \(\Delta^2\). Below unit displacement use the second moment bound. The proof of the holomorphic estimate in CCCLIX.1 at these units works with the common gapped bound on \(U\). Moreover the mixed distribution (1650) has no support below new mass one by (842). On \(t\ge1\) in (1653) we thus have a uniform \(C e^{-t/2}\) bound after a smooth cutoff zero below \(3/4\) and one near the support. Indeed the derivative cost in (1654) is polynomial in \(m,t\) times \(e^{-mt}\), summable on dyadic bands with this margin and the stated uniform bound on the distribution. Integrating \(t^5 |F(t)|\,dt\) finishes (2443). This also bounds \(A_{\rm UV}-S_R\) above as required. Now (2442) completes (2438).
+
+**PROVED, a useful consequence.** In particular in a gapped phase \(\Delta^2\int |y|^4d\tau\) has both a common strictly positive lower bound and a common finite upper bound. The lower bound follows already at \(R_0\) from (2439) and (2442). In the power alternative of (2413) the two quantities \(S_R\) and \(E_R\) are each comparable to \(u_R\) for all sufficiently large \(R\). Indeed the upper bounds follow from (2432), (2440). The lower bound on \(E_R\) follows from (2438) and \(S_R\ge0\) since \(u_R\to\infty\). Then use \(S_R\ge E_{R/2}\) and (2397).
+
+
+### CCCLX.3 Reading (2437) without measuring the random configurations
+
+**PROVED.** Let \(F\) be a real smooth even wave as in (1595), duration one, \(F(0)=1\), and take the same fixed unit spectators. Put
+\[
+             d_\epsilon=-F(\epsilon{\cal M})(l/3+a)
+\]
+with the massless component retained separately. Here \(a\) is from (1594), not the positive number used in (2442). For \(|q|=1/R\),
+\[
+      S_R=4R^2\lim_{\epsilon\downarrow0}
+          \big(\|d_\epsilon\|^2
+                 -\Re\langle e^{iq\cdot X}d_\epsilon,
+                                            B_q d_\epsilon\rangle\big).
+                                                                    \tag{2444}
+\]
+At each fixed \(\epsilon\) this uses just the external stress pair and the middle stress integrated along a ray with the appropriate fraction normalization, by (1515) and CCXXVIII.1. The phase in the bra just shifts the transverse packet. In particular \(K\) of the null momentum can be restricted to a fixed compact positive set. One can put bounded mass cuts on the ordinary vectors first, since the characteristic operator is a contraction, using the scalar mass space only on \(s>0\). No timelike division by mass squared on the null component is intended. The value at a nonzero frequency can equivalently be obtained by testing in shrinking neighborhoods of that frequency, by continuity of the characteristic pairing. The formula requires a reconstructed ordered triple with the specified integrations and limits. It is not a formula for a local Euclidean triple at three points.
+
+Indeed the difference in parentheses is the integral of \(\omega(1-J_0(|y|/R))\) on the filtered vector, by rotation invariance. For \(\lambda>\epsilon\) the exterior data agree by (1595). On \(0\le\lambda\le\epsilon\) the contribution after the factor \(4R^2\) is at most \(\epsilon^2\|d_\epsilon\|^2=o(1)\). Use the proof of (1597) on \(l\) and finiteness of \(a\). The part of the genuine integral left out is bounded by \(\int_{0<\lambda\le\epsilon}\lambda^2 d\sigma_z=o(1)\). This proves (2444). It would in general be wrong to take separate ultraviolet limits of the two terms or to apply this last smallness estimate to the spin-two column \(z\) with the same filter.
+
+**PROVED.** For \(b>1\) fixed, the same single lower test works with \(S_R\) replaced by \(Q(R)\) and \(E_R\) by \(Q(bR)-Q(R)\), in the following form:
+\[
+ Q(R)-K_b\big[Q(bR)-Q(R)\big]> A_{\rm UV}-\epsilon_b
+                     \quad\Longrightarrow\quad \Delta>a_0/R       \tag{2445}
+\]
+for some common positive \(\epsilon_b,K_b,a_0\). Use (2432)–(2434) directly in the proof of (2441) for \(\Delta R\le a_0=c_1/2\), where \(u_R\) has a common positive lower bound. A gapped phase eventually satisfies the premise by (2422). Here the comparison of order \(R^{-2}\) beyond the gap is not asserted for sharp disks. In particular no comparison of exponentially small tails to a power is hidden in (2445).
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Cleared normalizations, doubled-angle identity, exponents and rearrangements in (2432)–(2445). None of the analytic limits, choice of constants or the physical measurements is checked by this calculation. Files `scratch/TwoFrequencies.lean` and `scratch/TwoFrequencies.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.63 1.67 1.73. Command `~/.elan/bin/lean -j1 -M 4000 TwoFrequencies.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.TwoFrequencies.equalities' does not depend on any axioms
+'R2456.TwoFrequencies.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.logPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoFrequencies.tend' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXI · If the spin-two weight grows, change the exponent
+
+**PROVED in CCCLXI–CCCLXIII, by hand under the same hypotheses as (2405), unreviewed.** In fact the second, growing alternative in (2413) can be excluded. There is a **common finite** constant such that
+\[
+           \boxed{\qquad
+              \sup_{\chi}\sup_{t>0} U_{\chi,t}^2<\infty .
+                       \qquad}                                     \tag{2446}
+\]
+Here \(\chi\) ranges over the indicated phases. The claim uses all necessary conditions through (2405), in particular the null measurement, the support theorems for waves, exchange with a spin-two output and the contacts used in (2400). It does not rely on an infrared fixed point, a uniform temperature estimate or a pointwise comparison to the scalar mass spectrum. For the last contradiction we will need just the **quadratic** row (1899).
+
+**ARGUED, change of test.** The average used in (2377) fails precisely at positive growth exponent. Tilt it by that exponent. The resulting power density has a remarkable advantage over the flat one. The output in (1899) can be integrated against the constant one with the two derivative terms disappearing. This predicts a definite probability-weighted size of the exterior circular source. Independently, a shortest wave problem gives an upper bound on its size. The two numbers coincide. Equality in averaging a strictly concave power then says that the sampled radius is always the root mean square. The same exchange on a rapidly oscillating input forbids this. In checking this argument keep the order of the operations. The constant output is used with **both** inputs fixed off zero. Only after its removal does one of the inputs tend to one.
+
+### CCCLXI.1 Tilt on the half-line
+
+**PROVED.** First consider a phase with \(U\) unbounded. By (2376), (2397) with \(u(x)=U_{e^{-x}}^2\),
+\[
+       \beta=\limsup_{x\to\infty}\frac{\log u(x)}{x}
+                        \in(0,2),\qquad d=1-\beta/2\in(0,1).
+\]
+The logarithm may be taken this way because \(u\) is positive and the limsup with \(1+u\) is strictly positive. Use \(0<\epsilon_n\downarrow0\) and \(x_n\to\infty\), \(\epsilon_n x_n\to\infty\), chosen so that \(\log u(x_n)\ge(\beta-\epsilon_n/4)x_n\). On \(x\ge0\) put
+\[
+ w_n(x)=e^{-\beta x-\epsilon_n|x-x_n|},\qquad
+             M_n=\int_0^\infty w_n(x)u(x)\,dx .
+\]
+These integrals are finite by the limsup and positive. By the log slopes in (2397), integrating the next unit interval gives
+\(M_n\ge c e^{-\epsilon_n x_n/4}\), whereas any fixed bounded interval about zero even with a fixed extension to negative \(x\) has integral \(O(e^{-\epsilon_n x_n})\).
+
+As in (2378), take mass units \(a=e^{-x}\), divide ordinary squared norms by \(a^2\), and average the pairings against \(w_n(x)\,dx/M_n\). The same convention applies to bounded joint measurements of \(\lambda,y\) in the new units. Then for every fixed \(t>0\),
+\[
+       U_{n,t}^2=
+       M_n^{-1}\int_0^\infty w_n(x)u(x-\log t)\,dx\ \to\ t^{-\beta}.
+                                                                    \tag{2447}
+\]
+Change variables and use the negligible bounded end and
+\(e^{-\epsilon_n|\log t|}\le t^\beta w_n(x+\log t)/w_n(x)\le e^{\epsilon_n|\log t|}\).
+In particular \(U_{n,1}^2=1\) exactly. By (2397), the bound (2403) holds before any new constant division, and its tail comparison gives a limsup cost \(C T^{-1/2-\beta}\) above \(m=T\ge1\) in \(U_{n,1}^2\). There is no escape at either end in that normalization.
+
+The limiting mass measure, after extraction, is a positive multiple of
+\[
+                      d\mu(m)=m^{2d-1}\,dm .                       \tag{2448}
+\]
+Indeed moving the units from \(a\) to \(at\) gives the factor \(t^{-\beta}\) on all compact mass tests by the same change of variables. Equivalently the limiting measure on the dilation by \(t\) of a set is \(t^{2-\beta}\) times its old mass. Its mass through one determines it, and the normalizing integral prevents zero. From now on divide **all** limiting squared norms and pairings by this positive multiple. The limiting mass functions have exactly the norm of \(L^2(\mu)\). No special arithmetic property of \(d\) is required.
+
+### CCCLXI.2 The joint measurement that survives
+
+**PROVED.** Use the three columns \(c=c_+\), the mixed columns, and \(z\) of (1594), in the normalizations of CCXXVIII.1. Thus \(c\) acts isometrically, \(z\) with squared norm factor \(2/3\), and each individual normalized mixed polarization is isometric. Write \(e_1=\sqrt2 I_+\). The rows \(\pi_+,L_{z-},L_z\) are respectively \(c^*, e_1^*/\sqrt2,z^*\), including the ordinary norm factors. The last equality uses \(L_z=L_{zz}\) as a **contraction with the traceless part** of the \(ZZ\) tensor.
+
+For compact positive mass tests take subsequential joint limits as in CCCXLVIII.1. Here we do not yet know that the compressed radius on any of these columns is a projection-valued measure. One may realize all pairings in a Hilbert space with ordinary multiplications by \(\lambda\) and \(y\), the latter denoting the sampled displacement. To do this, take finite sums of symbols with a column vector and a bounded Borel multiplier of the two coordinates. Pair two symbols by integrating the conjugate of the first multiplier times the second one against the limiting matrix entry. Divide by the zero seminorm and complete. This defines the constant-multiplier embeddings and all bounded readings. We use \(\omega(h)\) in pairings on those embeddings to denote the measurement of \(h(y)\). There is no product of already compressed readings in the proof.
+
+Here are the facts needed in this limit.
+
+1. The mass norms and ordinary inner products are the indicated ones. At compact positive masses the bound (2203) with (2403) gives uniform fourth moments of \(\lambda\), hence tightness also of \(y\) by the second moment. As in CCCXLVIII.1 this suffices for the construction on a countable set, then extension by ordinary norm. Measurability, exhaustion and passage to the limits of pairings of bounded continuous functions are as in (2378), (2385). In particular there is no mass at infinite \(\lambda\) or \(|y|\). The first moment of the sampled displacement is zero, and its second moment is at most the integral of \(\lambda^2\), also with any bounded nonnegative compactly supported weight of \(\lambda\). First use continuous weights, ordinary compact masses and truncation, then Borel approximation and extension by the second moment bound on each bounded radius interval. By polarization the first-moment assertion holds for all pairs of these vectors, also with any bounded compactly supported function of \(\lambda\) multiplying one of them.
+2. For an even Schwartz wave \(F\) of duration \(R\), the columns \(c M^2 F,\ z M^2 F,\ e_1 M F\) are supported in \(\lambda\le R\), by (1566), (1590) used before taking limits. Indeed approximate these mass profiles by compact positive ones in ordinary norm with errors uniformly small by (2403). The statement holds for a wave of any fixed duration.
+3. On the circular column the first inequality in (1532) about the disk still holds, hence so does the bound
+\[
+       \|{\bf1}_{\lambda\le b}\,c f\|
+           \le C m_* b\,\sqrt{1+|\log(m_* b)|}\ \|f\|
+   \quad (m_* b\le1/4,\quad f=0\text{ above }m_*).
+                                                                    \tag{2449}
+\]
+Use the original estimate on the radius projection from CCCXXIII.3, or use the second moment inequality for the displacement on \(\lambda\le b\), which forces at least three quarters of the mass there to lie in its disk of radius \(2b\). In passing disk bounds through weak limits one can use smooth majorants on slightly larger disks and let them decrease, using the limit's continuous mass measure for approximation in \(m\). In particular the circular label has no mass at \(\lambda=0\) or \(y=0\).
+4. Dilation by \(t\) of both measured lengths in these units acts on the embeddings by the mass-space isometry \(f(m)\mapsto t^{-d} f(m/t)\) in the following precise sense. The joint reading of \(H(\lambda,y)\) on this changed vector is the reading of \(H(\lambda/t,y/t)\) on the original vector. Indeed \(f(m/t)\) changes the mass unit from \(a\) to \(at\) and in the corresponding new length unit the coordinates would be multiplied by \(t\). The squared-norm factor under that change is \(t^{2-\beta}\), by (2447) and its proof, canceling the normalization. The error at the bounded end and the error from the slightly varying weight are controlled on compact masses by the integral of \(C u(x)\) with the appropriate weights and Schwarz. The assertion therefore passes first for continuous tests, then for bounded Borel tests by measure uniqueness.
+5. The exact equation (1899) holds on compact positive output mass tests with the indicated limiting pairings. The profiles \(h,k\) are still arbitrary smooth radial functions compact off zero. The symbols \(\mathcal K h,\mathcal K k\) are rapid at infinity with the small-end bound from (2393), so the ordinary norm passage uses (2403). The primitive tests are bounded continuous with a hole, the output powers cost only on a fixed band, and the dilation weights cancel because \(B_h,f_h\) have lengths to powers one and two. Equation (1899) was applied within each member **before** this passage. In particular the original theory is not assumed to have an off-vacuum dilation symmetry.
+
+These statements do not assume any convergence of a product of two relative detector insertions.
+
+
+## Experiment CCCLXII · Two prices of the exterior circular source agree
+
+### CCCLXII.1 The constant output
+
+**PROVED.** In the limiting measurement of CCCLXI.2, write \(D\) for the compatible exterior data of \(c\). For any even Schwartz wave \(F\) of duration \(R\) and value one at the origin, set
+\[
+            {\bf1}_{\lambda>R}D={\bf1}_{\lambda>R}c F .
+\]
+This is well defined by the same second-primitive argument as in (1595), using item 2. On \(\lambda>b>0\) the norm is at most \(C b^{-d}\) by using a fixed wave scaled to \(b\), by (2448). This gives a joint positive measure for \(D\) on \(0<\lambda<\infty\), with the conditional first and upper second moment properties of item 1. At first all operations with \(D\) mean restriction to compact positive \(\lambda\)-annuli and their compatible limits. For instance a bounded plane function with an inner hole can be paired between two copies of \(D\): at \(\lambda\asymp b\downarrow0\) the cost is \(C b^{2-2d}\), summable because \(d<1\). At large \(b\) the cost is \(C b^{-2d}\).
+
+For smooth compact radial \(h,k\) off zero the following identity holds in the limit:
+\[
+    \langle D,\omega(h)c\,\mathcal K k\rangle
+          =\langle D,\omega(k)c\,\mathcal K h\rangle .             \tag{2450}
+\]
+Here and below use the ket-linear convention and real output filters. To prove this, use the test \(F_L(m)=F_0(m/L)\) on the output of (1899), with \(F_0\) a fixed even Schwartz wave of duration one, \(F_0(0)=1\). At fixed \(L\) this is legitimate by approximation with all powers through \(m^2\) in ordinary norm. The first term converges to the indicated one: above \(1/L\) use the exterior equality, and below, a hole costs two powers of \(\lambda\) in a pairing. More explicitly, on a \(\lambda\)-set through \(b\), a plane multiplier bounded by \(C{\bf1}_{|y|\ge r_0}\) costs at most \(C b^2/r_0^2\) times the product of the two restricted norms. Apply Schwarz in the joint measure and item 1 to **each** factor. The same holds on annular pieces and through \(\lambda=0\). Thus the small end of the filtered first term costs \(O(L^{d-2})\). The mixed and longitudinal terms have their bra supported in \(\lambda\le1/L\) by item 2. The mixed term costs \(O(L^{d-1})\), which vanishes. For the longitudinal term we use
+\[
+       \|{\bf1}_{\lambda\le b} c\,\mathcal K k\|
+                    \le C_k b\sqrt{1+|\log b|}\qquad(0<b<1/4).
+                                                                    \tag{2451}
+\]
+This follows by (2449) through mass one and on doubling bands beyond, using rapid decay there, and the ordinary norm above \(1/(8b)\). For \(b\) bounded away from zero enlarge the constant. The longitudinal cost is therefore
+\(O(L^{d+2}L^{-2}L^{-1}\sqrt{1+\log L})=o(1)\). This works for the two sides separately at fixed \(h,k\) and proves (2450). With \(d=1\) the same estimate would fail.
+
+Now let \(h\) increase to one by removing lower and upper radial cutoffs, with \(0\le h\le1\). The left side tends to the ordinary unmeasured pairing with \(D\). Indeed on small dyadic radii \(b\) the price is \(C_k b^{1-d}\sqrt{1+|\log b|}\) by (2451), on the exterior \(C_k b^{-d}\), and there is no \(y=0\) contribution by (1532) on the circular ket and exhaustion. That pairing equals \(\int \mathcal K k\,d\mu\), by taking \(F_L\) on the output without measuring. The error through \(\lambda=1/L\) tends to zero by (2451) again, and \(\mathcal K k\) is integrable for (2448).
+
+On the right use \(h=\theta(r/\epsilon)-\theta(r/B)\) as in (1900), with \(B\to\infty\) first. We have
+\[
+             \min(1,\lambda)\, c\mathcal K h
+                         \longrightarrow \min(1,\lambda)D
+                                      \quad\text{in norm}.          \tag{2452}
+\]
+For the upper subtraction use ordinary norm convergence, since its mass function is a dilation of a fixed decaying function of \(Bm\), of norm \(O(B^{-d})\). For the other term write \(P(\epsilon m)=\mathcal K[\theta(r/\epsilon)]\) and subtract \(F_0(\epsilon m)\). This difference is \(O((\epsilon m)^{3/2})\) at zero with every fixed number of log derivatives, since \(1-P\) is \(O((\epsilon m)^2(1+|\log(\epsilon m)|))\) by (1882), (1616), and it is rapid at infinity. On a dyadic mass band of size \(v\), use the wave proof of (1648) with growth \(v^d\) and one radius, at cost
+\[
+               C v^{d-1}\min((\epsilon v)^{3/2},(\epsilon v)^{-2}).
+\]
+The band proof applies directly by item 2, expanding the profile divided by squared mass in the unit band and using the exact norm growth (2448) on its dilated rapidly decreasing waves. The sum is \(O(\epsilon^{1-d})\). Finally the wave itself gives \(D\) outside \(\epsilon\), its weighted norm inside is \(O(\epsilon^{1-d})\), and the weighted interior of \(D\) has that same bound by dyadic summation. This proves (2452). The annular \(k\) reading costs at most \(C_k\) times the product of these weighted norms by the same conditional Schwarz estimate. Therefore
+\[
+ \boxed{\quad
+    \langle D,\omega(k)D\rangle
+           =\int\mathcal K k(m)\,d\mu(m)
+           =A_d^2\int_0^\infty r^{-2d-1} k(r)\,dr,\qquad
+             A_d=2^d\Gamma(1+d).
+       \quad}                                                      \tag{2453}
+\]
+The integral of \(m^{2d+1}K_0(mr)\) is \(A_d^2 r^{-2d-2}\) by (1616), integrating first the Gaussian moment and then the gamma integral. The switch is justified by nonnegativity or the absolute integral for \(|k|\). This is the sampled-radius price. It was important in (2452) to use a single radius per side, after the differentiated terms have gone.
+
+### CCCLXII.2 A unitary change of variable for this exponent
+
+**PROVED.** We give a direct construction, including the exact wave used to compare with (2453). Let \(\nu(dl)=l^{-2d-1}dl\) on \(l>0\). There is a unitary map \({\cal U}:L^2(\mu)\to L^2(\nu)\) with
+\[
+\begin{split}
+  G_t(m)&=m^2 e^{-t m^2},\quad
+      ({\cal U}G_t)(l)=L_t(l)=
+                     \frac{l^{2d+2}}{(2t)^{d+2}}e^{-l^2/(4t)},\\
+ {\cal U} M^2{\cal U}^{-1} v&=
+        {\cal B}v:=-v''+(2d+1)l^{-1}v'
+                   \qquad(v\in C_c^\infty(0,\infty)).
+\end{split}                                                        \tag{2454}
+\]
+Here \(t>0\). This is a Hankel transform of order \(1+d\) in weighted coordinates, but that identification is unnecessary. The paired inner products on both sides for \(s,t>0\) equal
+\[
+                         \frac{\Gamma(d+2)}{2(s+t)^{d+2}} .
+\]
+Use the substitution \(m^2\) or \(l^2\), and on the second side \(1/(4t)+1/(4s)=(s+t)/(4st)\). Both families have dense complex span by Laplace uniqueness. Explicitly a function orthogonal to the family gives a locally integrable signed or complex measure in the squared variable, finite after each positive exponential damping by Schwarz. After one damping the integer moments in the exponential of the negative variable vanish, so polynomial approximation on \([0,1]\) proves it zero. This gives the unitary. For compact smooth \(v\), integrate by parts with the weight \(l^{-2d-1}\) and use \({\cal B} L_t=-\partial_t L_t\). Consequently \({\cal U}^{-1}{\cal B}v\) agrees with \(m^2{\cal U}^{-1}v\) by the same Laplace uniqueness against \(G_t\), including membership in the domain. The latter expression is already locally integrable against the indicated tests and exponentially integrable at infinity by Schwarz. This proves (2454).
+
+There are real even functions \(F_R\) in the mass space, of value one at zero, such that
+\[
+                {\cal U} F_R=A_d{\bf1}_{l>R},\qquad
+           \|F_R\|^2=\frac{A_d^2}{2d}R^{-2d}.                     \tag{2455}
+\]
+In fact take the cosine transform at \(mR\) of the probability density proportional to \((1-t^2)^{d-1/2}\) on \(-1<t<1\). Its moment of degree \(2j\) is \((1/2)_j/(1+d)_j\) by beta integration, with rising factorials. Thus
+\[
+                F_R(m)=\sum_{j\ge0}
+                \frac{(-m^2 R^2/4)^j}{j!(1+d)_j}.
+\]
+Use \((1/2)_j=(2j)!/(4^j j!)\) by induction. Its integral against \(G_t\,d\mu\) is
+\(\Gamma(d+1)e^{-R^2/(4t)}/(2 t^{d+1})\), by termwise Gaussian integration (the series of absolute integrals is finite). This equals the integral of \(A_d{\bf1}_{l>R}L_t\,d\nu\). Laplace uniqueness against the inverse image of the latter step function first proves equality almost everywhere and thereby square integrability. Multiplying the cosine transform by a bounded Schwartz wave of duration \(\epsilon\) and value one at the origin gives a smooth wave in the sense of item 2 of duration \(R+\epsilon\), since the inverse convolution is smooth and compact. Hence
+\[
+            {\bf1}_{\lambda>R} c F_R={\bf1}_{\lambda>R}D
+\]
+by ordinary norm convergence with arbitrarily small slack, and (2455) bounds the squared norm of this exterior data. Equality has not been used to identify any radius yet.
+
+
+### CCCLXII.3 Equality leaves only a circle
+
+**PROVED.** The law for \(D\) of \(\lambda\) and \(b=|y|/\lambda\) on \(0<\lambda<\infty\) is of the form
+\[
+               H\,\lambda^{-2d-1}\,d\lambda\,dP(b),
+            \qquad 0<H\le A_d^2,\qquad \int b^2dP(b)\le1           \tag{2456}
+\]
+with \(P\) a probability on the closed nonnegative line. Indeed item 4 applies with \(F_R\) on annuli outside its duration, changing \(R\) to \(R/t\) in \(F_R(m/t)\). Thus the ratio-set-restricted mass above \(\lambda=L\) for \(D\) equals the mass above one times \(L^{-2d}\). Taking differences in \(L\) proves the product form, and (2455) gives the upper bound. The second moment inequality follows from item 1 by testing on a compact positive interval of \(\lambda\). There is positive mass by (2453).
+
+By positive integration with the substitution \(r=\lambda b\) for \(b>0\), (2453) is exactly
+\[
+              A_d^2=H\int b^{2d}dP(b)
+                       \le H\bigg(\int b^2dP(b)\bigg)^d
+                       \le H\le A_d^2 .                            \tag{2457}
+\]
+The contribution at zero is zero on the tests in (2453). Strict concavity for \(0<d<1\) proves \(P=\delta_1\). Equality of norms in (2455) proves
+\[
+            c F_R={\bf1}_{\lambda>R}D
+                \quad\text{as a vector on the whole space}.
+\]
+There is no room for a part on \(\lambda\le R\). Since the steps in (2455) span densely, every circular ket \(c f\) is supported on \(|y|=\lambda>0\), and multiplication by any bounded function of \(\lambda\) on this column is exactly ordinary multiplication in the coordinates \({\cal U}f\). For completeness, on steps multiplication by a half-line indicator takes the maximum of two thresholds, so this is true on the initial dense span for every such indicator. Extend by continuity and bounded convergence. Thus the radial variable in those coordinates is \(l=\lambda\). This step uses the **strict** Jensen equality and the **external** bound (2455), not an equality of operators inferred only from one quadratic form. At \(d=1\) the concavity needed to identify the sampled point's distance fails.
+
+
+## Experiment CCCLXIII · The quadratic row forbids that circle
+
+**PROVED.** Work in the pairing of CCCLXI.2 with (2457). Set
+\[
+ X={\cal U}\,z^* e^{-2i\theta_y} c\,{\cal U}^{-1}
+      \qquad\text{on }L^2(\nu),\qquad \|X\|\le\sqrt{2/3}.
+\]
+The angular factor can be declared zero at the origin. Here \(z^*\) and \(c\) use the embeddings in the joint measurement space. The bound is just the product of their norms. In the same space use
+\[
+       v_h={\cal U}\mathcal K h,\qquad
+       a_h(l)=\tfrac12\int_0^l r(1-r^2/l^2)h(r)\,dr .
+\]
+Thus \(f_h(y)=e^{-2i\theta_y}a_h(|y|)\) in (1898).
+
+In (1899) the mixed term is identically zero. In fact against any mixed test the multiplier \(B_h\) on a circular ket can be replaced by
+\(y_-\int_0^1 x h(x\lambda)\,dx\)
+by (2457). Its pairing is zero by the centered first moment with \(\lambda\)-weights on each compact positive \(\lambda\)-interval. The original multiplier is bounded, so exhaustion works. The first term uses ordinary multiplication by \(h(l)\) on the circular ket. In the last, ordinary multiplication by \(a_h(l)\) can likewise be performed on the ket before the angular factor. Paired with \(w\in C_c^\infty(0,\infty)\) in the new coordinates, the result is
+\[
+     \langle w,h v_k-k v_h\rangle_\nu
+       =\tfrac12\langle {\cal B}w,\ X(a_h v_k-a_k v_h)\rangle_\nu . \tag{2458}
+\]
+The output test in original mass coordinates is valid by (2454) and approximation in the graph norm of \(M^2\) by compact positive tests. No derivative of \(X\) is used. In particular the factor \(1/2\) comes from contracting against \(V^{\otimes2}\) in (1897), not from a normalization of the longitudinal column.
+
+Take a nonnegative nonzero smooth compact \(k\) on the open half-line. Then \(v_k\) is smooth and strictly positive there. Indeed from (1616), (1882), (2454) we have
+\[
+                v_k(l)=\tfrac12\int_0^\infty r k(r)\,dr
+                   \int_0^\infty L_t(l)e^{-r^2/(4t)}\,\frac{dt}t .  \tag{2459}
+\]
+For exchange of the Hilbert integral observe that \(\|L_t\|=\|G_t\|=C_d t^{-(d+2)/2}\) and \(r\) stays off zero. This also shows that for \(h_N(l)=e^{iNl}\psi(l)\), with \(\psi\) any fixed smooth nonzero bump in the open half-line,
+\[
+             \|v_{h_N}\|_\nu=O_j(N^{-j})\quad\text{for all }j .
+\]
+Every \(r\)-derivative of the inner expression is bounded in norm on compact positive intervals by the same argument, so integrate by parts. The complex oscillations are allowed by linearity of (1899). On the other hand
+\[
+         \big\|a_{h_N}+N^{-2}h_N\big\|_\infty=O(N^{-3}).
+\]
+In the integral for \(a_h\) the kernel vanishes at \(r=l\) and its first \(r\)-derivative there is \(-1\). Integrate by parts three times, keeping these endpoint terms. The kernel and derivatives on the support used in the integral are uniformly bounded for \(l\) above the lower end of the support, and the result is zero below it.
+
+Now take \(w=h_N v_k\), a compact smooth test, in (2458). Its norm is a fixed \(c_*>0\). We have \({\cal B}w=N^2 w+O_{L^2(\nu)}(N)\), directly by (2454). Since \(a_k\) is bounded, (2458) gives
+\[
+             c_*^2+o(1)=-\tfrac12\langle w,X w\rangle_\nu+o(1).
+\]
+The right side has limsup in absolute value at most \(\sqrt{2/3}\,c_*^2/2\), impossible. This proves there cannot be an unbounded phase. In fact a norm bound of one for \(X\) would already suffice.
+
+**PROVED, uniformity.** To finish (2446), let \(A,C,B=2CA\) be as in (2407)'s proof, common across all phases. If eventually \(u>B\), the final component of that set starts at some \(x_0\ge0\) with \(u(x_0)=B\). The same absorption there gives \(\int_{x_0}^x u\le4C u(x)\) for all later \(x\), hence unboundedness since \(u>B\). Thus there are arbitrarily late returns to \(u\le B\). Applying (2407) at these returns gives a common bound for every earlier value, proving (2446).
+
+**PROVED, consequences and limits.** In (2430) the infinite alternative is excluded under these hypotheses. Thus in each phase
+\[
+  \boxed{\quad
+    0\le A\le A_{\rm UV},\qquad
+    \Delta>0\quad\Longleftrightarrow\quad
+       A>A_{\rm UV}-16c_0/27
+             \quad\Longleftrightarrow\quad A=A_{\rm UV}.
+     \quad}                                                        \tag{2460}
+\]
+Monotone convergence now gives the same sufficient condition on **one disk** \(Q(R)\), with no ring subtraction and no assumption at infinity. The same holds on \(S_R\) since \(0\le W\le1\) and \(W(0)=1\). An upper bound on the total is not a lower bound attaining the threshold. All gapless possibilities still allowed by (2431) remain to be considered. In particular a flat positive density is not contradicted by (2457)–(2458).
+
+**ARGUED, checks I would request first.** The potentially dangerous ultraviolet term was tested against \(\mathcal K k\) with fixed \(k\) in (2450), not against the singular exterior ket. Summing that term using an estimate just on \(D\) would fail. The proof also needs the center identity with radius weights *before* compressing to the columns, and the factor \(1/2\) in the exchanged quadratic row. The two normalizations in (2453) and (2455) come respectively from a scalar \(K_0\) integral and the cosine transform of a beta density. This is a useful check on the equality argument. None of these analytic steps has been independently reviewed.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Power identities, differential coefficients on the Gaussian transform, moment recurrence, endpoint derivative and strict numerical inequality in (2446)–(2460). In the radial check n is the power of the length and r the length squared. The analytic proof including the joint-measure limit is by hand. Files `scratch/TiltedRadius.lean` and `scratch/TiltedRadius.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 4.63 10.63 7.70. Command `~/.elan/bin/lean -j1 -M 4000 TiltedRadius.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.TiltedRadius.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.exps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TiltedRadius.bound' depends on axioms: [propext, Quot.sound]
+```
+
+
+## Experiment CCCLXIV · A check using two nearly coincident rings
+
+**PROVED, conditional and unreviewed.** Here is a different derivation of the final obstruction (2458), with no short oscillations. This also checks the size of the possible error in the longitudinal norm. Use \(n=1+d\in(1,2)\) in this experiment, so \(d\nu(l)=l^{1-2n}dl\). Keep all signs and constants in (2458).
+
+Choose successively thinner positive smooth radial bumps of total integral one in \(r\,dr\) near radii \(1,s\), with \(s>1\). For the bump at \(r\) in the limit we have
+\[
+       a_r(l)=\tfrac12(1-r^2/l^2)_+,\qquad
+       v_r(l)=C_n\,\frac{l^{2n}}{(l^2+r^2)^{n+1}},\qquad C_n>0 .
+\]
+The first formula is (1898) and the second follows from (2459) by setting the integration variable to \((l^2+r^2)/(4t)\). Convergence of \(a\) is bounded pointwise, that of \(v\) is locally smooth and in \(L^2(\nu)\) by the formula uniformly for \(r\) bounded away from both ends. The right side of (2458) therefore converges on compact tests. On the left, in the measure \(\nu\), the tested difference becomes
+\[
+             \frac{C_n}{(1+s^2)^{n+1}}
+                         (\overline{w(1)}-\overline{w(s)}).
+\]
+In particular no extra power of \(s\) remains: the measure for the mass of the bump was \(s\,ds\) in the radial coordinate. Divide by \(s-1\) and send \(s\downarrow1\). Put
+\[
+      F(l)={\bf1}_{l>1}\,\frac{l^{2n}}{(1+l^2)^{n+2}}
+                             \left(-n+\frac{n+2}{l^2}\right).
+\]
+This is the derivative at \(s=1\) of \((a_1 v_s-a_s v_1)/C_n\) for almost all \(l\), with convergence of the quotient in \(L^2(\nu)\). Indeed \((1-s^2/l^2)_+\) is uniformly Lipschitz in this parameter, zero below one, and the two displayed formulas dominate the other difference quotient by \(O(l^{-2})\) above one. Thus
+\[
+          \langle{\cal B}w,X F\rangle_\nu=-2^{-n}\overline{w'(1)} .
+\]
+But \(\langle {\cal B}w,{\bf1}_{l>1}\rangle_\nu=\overline{w'(1)}\) by integrating the derivative of the weighted first derivative. There is no \(L^2(\nu)\) ambiguity. The homogeneous equation in distributions on the open line says the derivative of \(l^{1-2n}u'\) vanishes, hence its solutions are \(a+b l^{2n}\), and integrability at both ends kills both coefficients. Therefore
+\[
+              X F=-2^{-n}{\bf1}_{l>1}.
+\]
+Changing \(x=l^2\) and using \(x/(1+x)^2\le1/4\) and \(|-n+(n+2)/x|\le2\) on \(x\ge1\) gives
+\[
+   \|F\|_\nu^2
+        \le 2^{-2n}\cdot 2\int_1^\infty\frac{dx}{(1+x)^4}
+        =\frac{2^{-2n}}{12},
+     \qquad
+   \|X F\|_\nu^2=\frac{2^{-2n}}{2n-2}\ge\frac{2^{-2n}}{2}.           \tag{2461}
+\]
+Thus this calculation alone would require \(\|X\|\ge\sqrt6\), again impossible. This checks the final step by a second test and integration in real space. It shares the structural inputs of the first proof, including (1899) and the equality argument, so it is not an independent check of those inputs.
+
+### CCCLXIV.1 One frequency or one disk now suffices
+
+**PROVED.** For some common \(c,C>0\) and all \(R>0\),
+\[
+ \boxed{\quad
+            A_{\rm UV}-S_R\asymp {\cal P}(1/R)
+                 \asymp\frac{1}{1+(\Delta R)^2},\qquad
+       Q(R)> A_{\rm UV}-c\quad\Longrightarrow\quad \Delta>C/R .
+     \quad}                                                        \tag{2462}
+\]
+Indeed \(E_R\le A_{\rm UV}-S_R\) now holds also in the gapless case by (2460). This proves the first comparison from (2438). The second uses (2442), and on \(\Delta R\le c_1/2\) the common upper bound (2446) and the lower bound in CCCLX.1. In the disk test (2445) use \(Q(2R)-Q(R)\le A_{\rm UV}-Q(R)\). The converse at sufficiently large \(R\) follows by monotone convergence when there is a gap. The gapless lower bound on \(A_{\rm UV}-S_R\) also follows directly from (2460). In particular (2462)'s one-frequency form uses (2444) at just **one nonzero transverse momentum magnitude**, in addition to the normalization by the ordinary norm. A vanishing difference, or arbitrarily small positive differences at even isolated radii, cannot occur in a gapless phase.
+
+
+**PROVED, arithmetic detail in (2461).** For real \(1<n<2,\ x\ge1\), the bracket \(-n+(n+2)/x\) lies between \(-n\) and 2 by \(0<1/x\le1\); also \((1+x)^2-4x=(1-x)^2\). Thus the real bound uses an interval, not just the integer endpoints. The derivative numerator is \((1+x)-(n+1)(x-1)=n+2-nx\).
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Integer identities, numerical constants and an integer specialization of the interval check in (2461)–(2462). The real variable comparison and the bump limits are by hand. Files `scratch/CloseRings.lean` and `scratch/CloseRings.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.04 5.66 6.20. Command `~/.elan/bin/lean -j1 -M 4000 CloseRings.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.CloseRings.der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CloseRings.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CloseRings.integration' does not depend on any axioms
+'R2456.CloseRings.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXV · The angular conclusion at individual scales
+
+**PROVED here by hand, conditional on the preceding hypotheses, unreviewed.** In a gapless phase take **any** sequence \(v\to0\) and pass to a subsequence with \(D(v)\to d_*>0\). In units of mass \(v\), every subsequential limit of the joint measurement on the five columns has the form (2386) with a **constant** matrix of ratio measures, after dividing by \(c=2d_*\). This includes limits with **no average of scales**. Its reflection symmetrization has (2424), in fact the whole matrix of CCCLVII with those weights. The weights obey (2431) in this limit. The result concerns the compressed measurement, not all higher correlation functions.
+
+**ARGUED.** The step needing attention is that a subsequential limit in which the two-point spectrum is flat could still contain a length in the angular dependence. Forcing the second-moment coordinate to be the Fourier radius does not by itself remove this length. Use the exact speed calculation once more, now with a different multiplier in the two slots. This gives a differential equation along the radius for every angular measurement.
+
+### CCCLXV.1 A mixed velocity identity
+
+**PROVED.** In the original theory let \(\chi\) be smooth real compact off zero in the positive radius, let \(f\) be smooth real compactly supported on the plane and \(Y=\omega(f)\) the **uncompressed** reading. Then in forms on the mass form domain,
+\[
+  \tfrac12[\chi(\lambda),[S,Y]]
+      =\frac{\chi'(\lambda)}{\lambda}\,
+                               \omega(y\cdot\nabla f).              \tag{2463}
+\]
+Declare the derivative factor zero where \(\lambda=0,\infty\). Indeed use the common grids for (1598), (1891) and polarize (1506) on the two approximants. The two gradients in each probability tend to \(\chi'(\lambda)y/\lambda\) and \(\nabla f(y)\), with \(y\) in relative coordinates. The first has mean zero by (1536). They are uniformly bounded in the conditional \(L^2\) norms and converge there, including the vanishing of the first at the two endpoints. Thus the covariance tends boundedly to the right side. The graph convergence used in (1598), (1891) for each multiplier and their products follows also by composing them, using the uniform form-domain bounds (1507). This proves the formula. In mass units \(v\), replace \(S\) by \(S/v^2\) and both lengths by their products with \(v\). Equation (2463) is unchanged, including its constant.
+
+### CCCLXV.2 The graph convergence that permits compression
+
+**PROVED.** At the scales in question use (2446), (2218), (2460). The rescaled mass measures, divided by \(c\), tend to \(ds\) on the closed half-line, with the bound \(C u^2\) through mass \(u>0\) at all scales. Both ring terms of (2379) tend to zero by finiteness of the original weighted measures. No averaging is necessary for these statements. The derivation of (2380) applies exactly as in CCCLIX.2 with this stronger growth. Thus the limiting measurement of \(\lambda\) is the ordinary radial projection after (2385), by CCCXLVIII.1 and CCCLVI.1. The construction of the multiplication functions in the **first** part of CCCXLVIII.2 applies. For any plane test \(f\), let \(Y_{jk}(l;f)\) denote its bounded measurable coefficient from column \(k\) to column \(j\) in \(2l\,dl\) measure, allowing all five labels. No constancy under scaling is used here.
+
+Write
+\[
+       B_j=-\partial_l^2-l^{-1}\partial_l+j^2/l^2 .
+\]
+Under the respective transforms (2385), \(M^2\) acting on the column corresponds to \(B_j\) on smooth tests compact in \(l>0\) by the plane Fourier transform. A test \(u\) of this kind is represented in the scaled copies by the fixed inverse transform on that column. Denote the vectors by \(u_n\) within this paragraph, and denote the scaled \(M^2\) by \(S_n\), the radius by \(\lambda_n\). The vectors for \(u,B_j u\) have converging norms, with \(S_n u_n=(B_j u)_n\), by the rapid decay and bounded small end of the mass functions. For any radial \(\chi\) in (2463),
+\[
+       \|\chi(\lambda_n)u_n-(\chi u)_n\|
+      +\|S_n^{1/2}\{\chi(\lambda_n)u_n-(\chi u)_n\}\|\to0 .        \tag{2464}
+\]
+The ordinary norm assertion follows on expanding and using the indicated limiting projections on the column. For the second norm,
+\[
+  \|S_n^{1/2}\chi(\lambda_n)u_n\|^2
+   =\Re\langle S_nu_n,\chi(\lambda_n)^2 u_n\rangle+
+                      \langle u_n,\chi'(\lambda_n)^2u_n\rangle .
+\]
+This is (1598). The limit is \(\langle\chi u,B_j(\chi u)\rangle\) by integration by parts, exactly the limiting squared form norm on the comparison vector. In the cross term put \(S_n\) on \((\chi u)_n\) and use ordinary convergence. This proves (2464). For the plane reading \(Y_n\) we only need a uniform form bound on \(Y_n u_n\); it follows by the same identity for that reading with gradient variance bounded by \(\|\nabla f\|_\infty^2\). It would be unjustified to apply \({\cal M}^2\) to a merely norm-converging approximation on the other side.
+
+### CCCLXV.3 Remove the length
+
+**PROVED.** Test (2463) on any two columns using compact smooth radial functions as just described. In the two terms where a power of \(S_n^{1/2}\) is on each side use (2464) on the \(\chi\) side, then put the full \(S_n\) on its comparison vector. The other two terms already have \(S_n\) on an exterior test, since \(Y_n,\chi(\lambda_n)\) commute. Thus the distributional identity for \(Y_{jk}=Y_{jk}(l;f)\) as a multiplication entry is
+\[
+       \tfrac12\{[\chi,B_j]Y_{jk}-Y_{jk}[\chi,B_k]\}
+                       =(\chi'/l)Y_{jk}(l;y\cdot\nabla f).
+\]
+Here \([\chi,B_j]=2\chi'\partial_l+\chi''+l^{-1}\chi'\) for every \(j\). Since \(\chi'\) can be taken one on any compact subinterval, we get
+\[
+             l\partial_l Y_{jk}(l;f)=Y_{jk}(l;y\cdot\nabla f).      \tag{2465}
+\]
+In particular \(Y_{jk}(l;g(y/l))\) is constant in \(l\) for every smooth compact \(g\). To justify varying the test, apply the distributional identity to finite sums of products of smooth \(l\)-functions and plane functions. Approximate \(g(y/l)\) on each compact \(l\)-interval with its first derivatives by such sums with common compact supports there, for example by Fourier series after multiplying by cutoffs. Boundedness of the measurement and the product rule give cancellation of the two derivatives. A bounded function with zero distributional derivative on this interval is constant there. The constants are compatible. By the same positive representation and density as in (2386) this gives one constant matrix on the ratio plane. The total mass is the identity by monotone exhaustion and the radius projections. This argument works simultaneously for the two orientations without a reflection assumption.
+
+Now CCCLVI–CCCLVII give (2424). To apply (2419) without averaging, the convergence on compact mass tests, the two endpoint bounds (2370)–(2371) and (2379) are as in CCCLIV.1. In particular in (2414) we first fix \(h=\delta\) in the new units, then pass to the limit and then send \(\delta\downarrow0\); (2446) bounds the discarded terms by \(C\delta\) uniformly. The cutoffs on the remaining term in CCCXLIX.2 only require the same bounds and (2386). The limiting plane term is \(A/24\) by (2460) and dominated convergence. Thus (2420) and the calculation of \({\cal R}\) give (2419) for these very weights, proving (2431) without averaging. This neither proves uniqueness of the three weights nor identifies a limiting conformal theory.
+
+
+## Experiment CCCLXVI · The possible low-energy triple at all transfers
+
+**PROVED by hand, conditional and unreviewed.** Let \(K\) be the full trace-adjusted curl (833), in real time using CLXV.1 when applicable. It has dimension five here in the sense of the rescaling \(K_v(x)=v^{-5}K(x/v)\). Take a gapless phase and any sequence \(v\downarrow0\). After passage to a subsequence there exist \(c>0,\alpha_0,\alpha_1,\alpha_2\) as in CCCLXV, \(c=2d_*\), such that the ordered vacuum two- and three-point distributions of \(K_v\) converge to
+\[
+       \boxed{\qquad
+         \sum_{i=0}^2\frac{c\,\alpha_i}{c_i}\, W^{(r)}_{K,i},
+                             \qquad r=2,3.
+                \qquad}                                            \tag{2466}
+\]
+Here \(W^{(r)}_{K,i}\) denotes the corresponding \(r\)-point distribution for the real scalar, Dirac or Maxwell stress of CCCLVII, with the same curl. \(c_i\) is the positive constant in \(d\rho_2=c_i\,ds\) for that individual stress. Formula (2466) includes transfers on and inside the light cone. It also holds on separated Euclidean points, locally smoothly in those configurations. This claim uses the reflection law of the actual October input; without it take the reflection-even part throughout. The constants multiplying the free three-point distributions here are the **same** as the ones multiplying their pairs. They are not asserted to be integer multiplicities.
+
+**CITED, strength of the input.** The unrefereed October sources `O/Closed` 33–47, `O/Mixture` 136–147, `O/Stress` 44–48, 57–66 and `O/SpaceOrthogonal` 19–21 give tensorial stress and covariance under all Euclidean orthogonal transformations for the chosen tables. In particular `Oriented` in this use quantifies over `Ortho`, the real unitary group, including negative determinant. See also `O/Words` 141–148, `O/EuclidTable` 80–84.
+
+**PROVED.** The reflection in the second transverse axis with time fixed acts on the reconstruction by reflecting positions and labels of Euclidean words. It preserves their Gram matrices, is involutive, and intertwines the measured null integrals by their defining limit because the ray direction is fixed. It also intertwines the measured center and radius, by (1536). The adapted frames are reflected with \(Z\) unchanged and the two circular signs interchanged. Thus on each phase with these inputs the matrix in CCCLXV is already the symmetrized one. No character need be paired with a different character.
+
+### CCCLXVI.1 Uniform bounds and the two exterior legs
+
+**PROVED.** By (2446), the mass of \(\rho_2\) through \(u\) is at most \(C u^2\) for every \(u>0\). For each Hermitian curl component the point vacuum norm through energy \(u\) is at most \(C u^5\). Indeed in (840) the curl kills the scalar and null terms by (833), and on the cut the spin-two polynomial with the derivatives costs \(C u^6\), the spatial shell volume at most \(C u^2\). Apply (1696) with any fixed sufficiently high envelope power \(m\ge5\), allowed by (858) and a derivative on the cut. Thus the actual point **operator** block on (936) has norm at most \(C u^5\). In particular the powers used to define \(K_v\) cost nothing at any fixed scaled energy in these bounds. All fixed higher point derivatives cost the corresponding extra powers of energy.
+
+Use the band argument of CCCLV.1 for \(K_v\). The uniform polynomial bounds give tempered distributional compactness: from boundedness by finitely many Schwartz seminorms take subsequences on a countable dense set and extend by that bound. The spectrum restrictions, Hermiticity and commutativity on open spacelike sets pass distributionally. There is a common subsequence for any fixed finite lists, also for their derivatives. The pair in (2466) follows by (2218) and the growth bound, since the three free stresses have the stated pure spin-two measures. In the triple on bounded intermediate energies the external legs can both be restricted to compact subsets of the open timelike cone before exhaustion. On these energy sets masses below \(\epsilon\) have squared external norm \(O(\epsilon^2)\) by the uniform bound on the scaled mass through \(\epsilon\), even for a smooth bounded multiplier cutting to such masses. The same holds for the free comparison by its pair. The error tends to zero on any fixed smooth test of both intermediate momenta. Expand the fixed test, without the two mass indicators, into a summable series of separated smooth factors on larger compact sets. The projections or smooth mass cutoffs act on the two exterior vectors without taking derivatives of the cutoffs. At the large-energy ends use the preceding uniform band estimates.
+
+For this last comparison the free middle-form bound needed on compact sets can also be seen without using (1696) on a free theory. The Wick triple after removing the disconnected parts uses one unchanged spectator leg and one changed leg. On the two-particle sector through energy \(u\) the latter has a square integrable kernel on two massless shells through \(u\), with coefficients bounded by \(C u^2\) for stress and \(C u^3\) for its curl, in normalized spin coordinates. The scalar formula uses two derivatives, the photon uses transverse bounded spatial polarizations at each direction, and the spinors in CCCLVII have norms at most \(C\sqrt E\). The product of the square roots of the two shell volumes costs \(C u^2\). Schwarz on the changed leg and the identity on the common leg give the needed \(C u^5\) bound, including for bounding the small exterior mass errors.
+
+### CCCLXVI.2 Strictly spacelike middle transfer
+
+**PROVED.** On compact timelike external patches every scaled exterior curl vector is a smooth multiplier of the five adapted columns, with the same coefficients on the corresponding free patches. Indeed the only parts killed on the vacuum in this conversion are the trace and the null term. The spatial and temporal derivatives multiply by the corresponding momenta and the adapted columns were divided by \(s\). In scaled variables the common factor \(v^{-5}\) divides the stress by \(v^4\) and the derivative by \(v\). Thus the actual mass measure in these coefficients is exactly the one used in CCCLXV, before division by \(c\).
+
+Use the inversion of (1252) on a compact strictly spacelike middle transfer as in (1253). For this step the center insertion is the **undivided** physical generator in the scaled units. The change of lengths divides the plane-integrated stress on a null generator including transverse area by \(v\), just as for \(K\) of the null momentum, so the fractional normalization of its reading is unchanged. The curl is recovered because it annihilates the ambiguity (1191), including its derivative multiplier, as in (833). This expresses the desired triple on these patches by integrating relative measurement pairings over the null axes and transverse frequencies, with smooth bounded coefficients on compact sets. We spell out why this inversion commutes with the subsequential limit.
+
+The circle in (1252) is a submersion on the patch, with nonzero transverse frequency bounded below. All longitudinal momenta of the two exterior legs in these coordinates are bounded above and away from zero by compact timelikeness. In a smooth chart of axes one uses the same plane experiment as (1515), shifting the bra spectator and multiplying by the common longitudinal momentum if undoing the fractional normalization. One may take the factors depending jointly on both momenta, axis and frequency by the box series argument in CCXX.2. On these compact sets after the shift each term can be written using functions of the two masses separately and smooth spectator weights. A fixed smooth term can be approximated in the necessary finite seminorms by sums of separated functions, using cutoffs on larger patches and Fourier series there. Relative measurement norms cost at most one, and the external masses and spectator volumes on these supports are uniformly bounded. Thus the series and integrals can be passed by summable majorants. At each fixed axis one rotates the whole experiment to the reference direction with the adapted frame, which is allowed by covariance. At each fixed frequency the relative plane wave is bounded continuous, and the limiting formula is (2386) for all five columns, with the comparison matrix of CCCLVII, by CCCLXV. In taking this limit we use weak convergence of the joint measures with no loss of ordinary mass, so there is no evaluation of a distributional three-point function at one momentum pair. The polynomial weights recovering the curl and the smooth partition are the same for the free comparison.
+
+By the one-leg computation of CCCLVII.1, this proves (2466) on the indicated transfer sets: the ordinary norm in the limit contains \(c\), and the \(i\)-th Wick triple on its own contains \(c_i\) there. Exhausting the timelike external legs as in CCCLXVI.1 proves it on **all** strictly spacelike middle transfers.
+
+
+### CCCLXVI.3 No freedom left at causal transfers
+
+**PROVED.** Form the difference of a subsequential limit and the candidate right side of (2466) in each ordering. Denote the letters without their tests by \(D,A,B\) in that order. With signs chosen so a letter on the vacuum transfers a future momentum, take \(p\) to be the intermediate momentum just after \(D\) reading from left to right. In the pair of orderings \(DAB,DBA\), let \(k\) be the transfer of \(A\). Thus \(B\) transfers \(p-k\). For both differences the spectrum and CCCLXVI.2 force **both** \(k,p-k\) causal. One of them is an exterior leg, the other is the middle transfer. This assertion concerns supports of the differences, not of the original triples.
+
+Pair \(p\) with a smooth compact test on a small neighborhood of any nonzero future \(p_0\). The difference for the commutator in the last two slots has causal support in their relative position by locality, which is unchanged by this test on their common momentum. Indeed separate the relative coordinates of \(A,B\) and of \(D,B\) by translation invariance. A test of the latter difference can be removed to infinity by smooth truncation with Schwartz convergence. Choose two distinct null directions with \(p_K\ge d>0\) throughout the patch, using the notation of CLXXI.3. For \(0<k_K<d\) both transfers must be future and therefore bounded by the exterior energy bound, including all transverse components, with no imposed bound on \(k_L\). This is exactly (1193) twice. By (1194) the commutator difference vanishes. Thus these slots can be exchanged in the difference away from \(p=0\).
+
+The exchange also holds there. For any compact momentum test, remove the part with \(p\) within \(\epsilon\) of zero by a smooth plateau on the fixed exterior slot. Its contribution in both orderings tends to zero by CCCLXVI.1, using the fixed test in the coordinates for each ordering separately before multiplying by the plateau. There is no large derivative of a shrinking cutoff in the bound. The adjoint argument exchanges the first two slots. Consequently in the difference a middle transfer is both future and past, so is supported at zero. Multiply the test by a shrinking smooth plateau equal to one near that transfer. This leaves its value unchanged for each positive radius by distributional support. Exchange the letter into an exterior slot and use the same small-mass bound once more. The value is zero. This handles even possible derivatives of point-supported distributions and proves the ordered assertion for \(r=3\).
+
+On a compact patch of strictly ordered Euclidean times the reconstruction pairings insert positive time gaps on both intermediate energies. After an energy truncation one can use smooth compact momentum tests equal to the desired exponentials on the truncation, with smooth cutoffs. The tails, including after each fixed number of position derivatives, tend uniformly to zero by the unit-band bounds and positive time gaps. On the compact parts the convergence is locally uniform with all fixed derivatives by equicontinuity, or compactness in test space. Undo continuation of the tensor indices on both sides with the same factors. Every separated Euclidean configuration can be rotated to have strictly ordered times in some ordering, and compact subsets admit finite such covers. This proves the remaining assertion of (2466).
+
+### CCCLXVI.4 What number is independent of the subsequence?
+
+**PROVED.** Put \(c_V=1/(640\pi^5)\), so \(c_{\rm UV}=q c_V\) with \(q=\dim\mathfrak g\) by (2421). With the specified one-field conventions,
+\[
+ (c_0^{\rm free},c_1^{\rm free},c_2^{\rm free})=c_V(1/12,1/2,1).
+\]
+These are the \(c_i\) of (2466), distinct from the smallness constant of (2405). To compute ratios, trace over the five spatial traceless polarizations at rest, with the momenta along \(\pm z\), and divide the squared amplitudes by \(m^4\), \(m\) the total energy. The two-shell measures are the same. In a creation amplitude include both contractions for identical legs, then divide the square by two in integrating labeled legs. For the scalar we get \(1/2\) times the traceless part of \(zz^\top\), up to sign, by two derivatives of size \(m/2\). Its squared norm is \((1/2)^2(2/3)\) before the symmetry factor. For Maxwell we get two nonvanishing choices each giving a unit circular tensor, since twice the dot product of the leg momenta is \(m^2\). For Dirac the opposite legs in the same block give the transverse current \(m(1,\pm i,0)\) up to phase by the spinors in CCCLVII.2. The derivative difference has length \(m\), perpendicular to the current. Thus each of the two choices gives squared norm \(2\cdot2/16\), with no factor for identical legs. These are the displayed ratios.
+
+Write \(N_i=c\alpha_i/c_i^{\rm free}\). By (2431) and CCCLXV every limit in (2466) satisfies
+\[
+ \boxed{\quad
+     N_0+11 N_1+62 N_2
+            =62q\big(1-A/A_{\rm UV}\big),\qquad N_i\ge0 .
+       \quad}                                                       \tag{2467}
+\]
+In a gapped phase (2466) holds with the zero coefficients by the uniform band bound and the absence of exterior energy on each fixed scaled compact set for small \(v\). Then (2467) also holds. Thus although the total spin-two weight may in principle vary between low-energy limits, the indicated linear combination cannot. I will refer to this combination as the residual, using the real scalar as unit. No anomaly matching assumption for Yang–Mills, or curvature coupling in the infrared, was used.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Polarization, radial commutator, product term and powers for (2463)–(2466), and cleared ratios for (2467). Files `scratch/CurlTriple.lean` and `scratch/CurlTriple.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.69 2.59 4.32. Command `~/.elan/bin/lean -j1 -M 4000 CurlTriple.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.CurlTriple.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurlTriple.energy' does not depend on any axioms
+'R2456.CurlTriple.ratios' does not depend on any axioms
+'R2456.CurlTriple.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXVII · Read the residual at three equally spaced points
+
+**PROVED by hand conditional on the preceding hypotheses, unreviewed.** Number the axes \(0,1,2,3\), take \(0\) for Euclidean time and write \(e=e_0\). For a pair of distinct spatial axes put
+\[
+ X_{ij}=\partial_0J_{ij}-\partial_i J_{0j},\qquad
+ Y_{ij}=X_{ji},\qquad H_{ij}(a,b)=aX_{ij}+bY_{ij}.
+\]
+These are entries of (833), using **only off-diagonal** stress. Define the scalar measurement
+\[
+ \begin{split}
+ {\cal B}_\chi(R) =
+       \frac{\pi^6 R^{15}}{9\cdot62q}\,
+       \big\langle
+       H_{12}(2,1)(0)\,
+       H_{23}(8,7)(R e)\,
+       H_{31}(17,8)(2R e)
+                              \big\rangle_\chi .
+ \end{split}                                                        \tag{2468}
+\]
+The integers are one choice of a factorization of a functional on the three comparisons. Unlike the three weights of (2466), this **one** reading has a limit **without passing to subsequences** at either end, in each phase:
+\[
+ \boxed{\begin{split}
+       {\cal B}_\chi(0+)&=1,\\
+       {\cal B}_\chi(+\infty)&=1-\frac{A_\chi}{A_{\rm UV}}.
+ \end{split}}                                                       \tag{2469}
+\]
+For the periodic table replace \(A_\chi\) by its phase mean. Thus the large-distance reading in a phase is zero in the gapped case and is bounded below by a common positive constant in the gapless case. For the periodic table its vanishing is equivalent to a gap **almost surely**, with no uniformity in the gap asserted. The ratio of the two ends can be obtained using only one kind of raw clover polynomial and fixed shifts, as detailed below. This measurement requires neither a null limit on the data nor a spectral inversion. It does require differentiating a three-point function.
+
+### CCCLXVII.1 Wick calculation including the signs
+
+**PROVED.** At positions \(0,e,2e\), use the three cyclic pairs \(12,23,31\) in this order, writing e.g. \(XYX\) for the corresponding choice from each pair. With a factor \((4\pi^2)^3\) **multiplying** the expectations, the three free answers are
+\[
+ \begin{array}{c|rrr}
+     &\text{real scalar}&\text{Dirac}&\text{Maxwell}\\ \hline
+ XXX &16&101&368\\
+ YXX &10&46&400\\
+ XYX &-20&-107&-320\\
+ XXY &40&226&256 .
+ \end{array}                                                        \tag{2470}
+\]
+The other four rows are the negatives upon reversing the three letters and interchanging \(X,Y\). Indeed reflect time about the middle point, contributing a minus on each letter, and interchange axes 2 and 3, which reverses the orientation of each of the reordered pairs. These symmetries hold also for the original Euclidean theory. The determinant of rows 1,3,4 is \(-145152\), so three ordinary readings separate all three possible coefficients. In particular if the triple has a limit, these coefficients are unique.
+
+Here is a reproducible derivation. Strip \(1/(4\pi^2)\) from each of the three edges and use \(G(x)=1/|x|^2\). For \(m\) time derivatives and \(2u_j\) spatial derivatives in directions \(j\), \(d=\sum u_j\), the derivative on the time axis at \(t\ne0\) is
+\[
+   (-1)^{d+m}\frac{d!\,(1+2d+m)!}{(1+2d)!}
+                \prod_{j=1}^3\frac{(2u_j)!}{u_j!}\ t^{-2-2d-m}.
+                                                                    \tag{2471}
+\]
+Any odd spatial count gives zero. Expand in \(|\mathbf x|^2/t^2\), extract the spatial powers and differentiate \(t\). For the oriented edge from \(x\) to \(y\) use \(t=x_0-y_0\), with one extra minus per derivative at \(y\). The double-length edge in the finite sums is multiplied by \(128\) throughout so all entries are integral. Derivative order of \(G\) on each edge is at most five.
+
+For the bosons use \(X_{ba}\) at a vertex. In the scalar case, apart from Wick colons, its two terms are
+\[
+             -(\partial_0\partial_a\phi)\partial_b\phi
+                  +(\partial_b\partial_a\phi)\partial_0\phi.
+\]
+Indeed the Euclidean \(J\) here is the negative of the ordinary action stress as in (812). The scalar improvement cancels between these distinct-index derivatives. For Maxwell differentiate (812) in the same two directions with the indicated subtraction. At a vertex the terms are the product rule on
+\[
+         -\partial_0(F_{ak}F_{bk})+\partial_b(F_{ak}F_{0k})
+\]
+summed over \(k\), dropping terms with an identically zero factor. Contract each \(F_{ij}\) with \(F_{kl}\) by writing it as \(\partial_i V_j-\partial_j V_i\) with edge \(\delta_{jl}G\) for \(V_j,V_l\). This gives the covariance of (812) after restoring the edge constant. For either boson each vertex supplies one leg to each of the other two vertices. Sum both local orders at every vertex, with edge directions around the cycle. This counts every cross-position pairing once. For example for scalar \(XXX\) only the three first terms with matching spatial directions contribute. The oriented derivative factors give \(8^3/2^5=16\) including vertex signs.
+
+For the spinor choose \(\gamma_0=\gamma^0_M,\ \gamma_j=-i\gamma^j_M\), where the right side uses CCCLVII.1. The matrices anticommute with squares one. The Euclidean edge from a \(\psi\) at \(x\) to a \(\bar\psi\) at \(y\) is \(-\gamma\cdot\partial G(x-y)\) with the stripped constant. Indeed on positive time its shell numerator is \(E\gamma^0_M-\sum p_j\gamma^j_M\), and on negative time the reversed contraction gives the negative transpose in the reversed order as required by anticommutation. For distinct indices
+\[
+        J_{ij}=-\tfrac14\bar\psi
+          (\gamma_i\!\stackrel{\leftrightarrow}{\partial}_j+
+           \gamma_j\!\stackrel{\leftrightarrow}{\partial}_i)\psi .
+\]
+This follows from CCCLVII.1 with \(\partial_{x_0}=-i\partial_{t_M}\) in the continuation, the sign for \(J\) and the time-index factors of (839), (1594). In particular \(J_{0i}=iT^{M}_{0i}\) for lower Minkowski indices, while \(J_{ij}=-T^{M}_{ij}\) for two spatial ones.
+
+For clarity, with the factor \(1/4\) removed at \(X_{ba}\), the \(\gamma_a\) terms are
+\[
+       -2(\partial_0\bar\psi)\gamma_a\partial_b\psi+
+          2(\partial_b\bar\psi)\gamma_a\partial_0\psi .
+\]
+Use also \(-\partial_0(\bar\psi\gamma_b\stackrel{\leftrightarrow}{\partial}_a\psi)\) and \(+\partial_b(\bar\psi\gamma_0\stackrel{\leftrightarrow}{\partial}_a\psi)\), expanding both into four terms. The two possible directed cycles each have a minus multiplying the trace of the six matrices, alternating vertex and edge. For the sign, move the initial barred field past the other five factors in the cycle ordering, and keep the paired unbarred and barred fields adjacent. Permuting whole bilinears costs no sign. Sort the matrix indices, charging the sign of the number of strict inversions. The sorted trace is four if all counts are even, zero otherwise, since a matrix with odd count conjugates an even length product to its negative in the latter case. This gives an entirely integer evaluation after the factor \(4^3\) on the vertices and \(128\) on the edge. The Mini used **both** directed cycles.
+
+### CCCLXVII.2 Why these weights work
+
+**PROVED.** By the row symmetry, multilinearity in (2468) at \(R=1\) combines the four rows in (2470) with coefficients \(216,24,174,9\) respectively, giving \(576(1,11,62)\). Restore the edge factor to obtain \(9(1,11,62)/\pi^6\). This and (813) give the short-distance claim, including the derivatives because \(R^{15}\) accounts for three dimension-four fields and three position derivatives. At large distance take any subsequence with the limits of (2466). The same calculation and (2467) give precisely the second line of (2469). Compactness from CCCLXVI.1 gives such a further subsequence of every sequence, proving convergence. That bound also gives a common constant for (2468) on all phases and lengths by the Euclidean dampings in scaled units. Mixture passes by dominated convergence, and (2430), (2460) give the claims about gapped phases.
+
+**CHECKED by this reader, search path.** `scratch/curlprobe.py` and its log give candidate contractions, using a potential expansion for Maxwell and the equality of orientations for the Dirac candidate. `scratch/curlrat.py`, `curlrat2.py`, `curlrat3.py` and their logs record the search for small coefficients. None of these computations is used as a proof. In particular the finite search does not exclude other choices. The following kernel calculations use field-strength edges directly and need no equality of the two spinor cycles.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar and Maxwell entries of (2470) by the sums and (2471). Files `scratch/AxisWick.lean` and `scratch/AxisWick.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.75 2.23 3.81. Command `~/.elan/bin/lean -j1 -M 4000 AxisWick.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AxisWick.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisWick.vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Dirac entries of (2470), the factorized functional and the signed determinant. Files `scratch/AxisSpin.lean` and `scratch/AxisSpin.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.47 2.11 3.71. Command `~/.elan/bin/lean -j1 -M 4000 AxisSpin.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AxisSpin.spinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisSpin.measurement' does not depend on any axioms
+'R2456.AxisSpin.rank' does not depend on any axioms
+```
+
+
+### CCCLXVII.3 Wilson reading without an absolute calibration
+
+**PROVED.** Fix a smooth unit-integral nonnegative function \(f\) supported in the open unit ball in four dimensions. In (2468) smear the three scaled positions \(z_1,z_2,z_3\) about \(0,e,2e\) respectively with translates \(f_l\) of \(\delta^{-4}f(z/\delta)\), \(0<\delta<1/4\). At each slot use the raw clover \(O_{ij}\) of (805) with contraction \(Q\) giving \(J_{ij}\) (half entries). Form the finite weighted sum
+\[
+ U_{ij,l}(a,b;R)=R^4\int d^4z\,
+  \big[-(a+b)(\partial_0 f_l)(z) O_{ij}
+     +a(\partial_i f_l)(z) O_{0j}
+     +b(\partial_j f_l)(z) O_{0i}\big](\text{rounded }Rz).
+                                                                    \tag{2472}
+\]
+The square brackets indicate evaluation of the three fields there, with weights at \(z\). Integrating the weights over the rounding cells gives a finite sum. Denote the expectation of the product of the three \(U\)'s with the indicated pairs and weights of (2468) by \(C_\delta(R)\), retaining both finite cutoffs. Use the **same** cutoffs for \(C_\delta(r)\) at a reference \(r>0\).
+
+In the convention of CXIX.1 each of the two readings times \(k_o^3\) has the two ordered limits. Indeed the supports are uniformly separated at each fixed set of parameters, and genericity fails only on sets of measure zero for the independent smears. By (806), integration by parts in the limiting separated function gives the smeared \(R^{15}\) triple, without the prefactor \(\pi^6/(9\cdot62q)\), and similarly for \(r\). Differentiation was moved to the **weight before rounding**, so convergence of lattice differences after division by a mesh is not needed. For \(\delta\) sufficiently small and then \(r\) sufficiently small the limiting denominator is nonzero by (813), (2470) and continuity. Thus it is nonzero eventually with both cutoffs in their specified order. With \({\cal L}\) denoting mesh limit followed by period limit on the chosen family, we have
+\[
+ \boxed{\quad
+       \lim_{R\to\infty}\lim_{\delta\downarrow0}\lim_{r\downarrow0}
+                {\cal L}\,\frac{C_\delta(R)}{C_\delta(r)}
+              =1-\frac{\int A_\chi\,d\rho(\chi)}{A_{\rm UV}} .
+       \quad}                                                       \tag{2473}
+\]
+This order follows directly by taking the short-distance limit at fixed smearing fraction and then shrinking that fraction on the two continuum readings. The finite numerator is also the mixed derivative of the log of the partition function in the three source directions. All three means vanish by the signed reflections of a single clover shear and translation. Thus one may work with a pressure response.
+
+**PROVED, an estimate needing no removal of smearing.** For **every** sufficiently small fixed \(\delta>0\) and every sufficiently small fixed \(r>0\) as above,
+\[
+        \liminf_{R\to\infty}{\cal L}\,\frac{C_\delta(R)}{C_\delta(r)}
+                    =0
+       \quad\Longleftrightarrow\quad
+          \Delta_\chi>0\quad\text{for almost every }\chi .          \tag{2474}
+\]
+Indeed the three free smeared numerators are strictly positive by continuity at \(\delta=0\) and the three values \(9(1,11,62)/\pi^6\). Take \(\delta\) small enough that each is at least half its value there. The convergence on compact separated configurations of (2466) gives a lower limit of at least half the unsmeared limiting value, phase by phase. The gapped value tends to zero. Apply Fatou after a common constant shift using the uniform band bound on the compact sets, and dominated convergence if gapped almost surely. The normalized reference denominator is strictly positive in the continuum. This proves (2474), also with the liminf along any prescribed sequence of lengths tending to infinity. This implication does not require any sign on the finite Wilson triple.
+
+**PROVED, if an exact limit with fixed smearing is wanted.** Use the three products \(XXX,XYX,XXY\) at the same centers and the same \(\delta\). Form the matrix of their three smeared free values by ordinary integration of the Wick expressions. Solve on the left for the row giving \(9(1,11,62)/\pi^6\). The matrix is invertible for all sufficiently small \(\delta\) by (2470). Apply the resulting fixed row to both numerator and denominator before division. The resulting ratio obeys (2473) even with the limit in \(\delta\) omitted, by (2466) and dominated convergence in the phases. The existence proof needs only continuity and the checked determinant at \(\delta=0\), no numerical inverse at positive \(\delta\).
+
+
+## Experiment CCCLXVIII · Only changes of the elementary plaquette couplings
+
+**PROVED conditionally below, unreviewed.** There is also a second-order test with only *diagonal* shears, hence changes of the same elementary plaquette prices that appear in the Wilson action. The extra derivative is on the prescribed weights. At one spacing the test detects a gap with fixed positive comparison coefficients. Using a second spacing recovers the exact residual (2467).
+
+### CCCLXVIII.1 A diagonal combination with no scalar improvement
+
+**PROVED.** With \(i,j,k\) distinct put
+\[
+ D_{ijk}=\partial_i^2(J_{jj}-J_{kk})
+       +\partial_j^2(J_{kk}-J_{ii})
+       +\partial_k^2(J_{ii}-J_{jj}).
+\]
+In the cyclic sum replace \(J\) by the \(T\) of (833). The diagonal trace cancels. The sum is now the cyclic sum of
+\(\partial_i K_{ijj}-\partial_j K_{jii}\), since the two mixed derivatives cancel by symmetry. Thus the full conclusions of (2466), including Euclidean local smooth convergence and the uniform bounds, apply to the dimension-six scaling of these fields. Directly, both any common diagonal and the diagonal Hessian of any scalar drop out.
+
+Use \(D_1=D_{012}, D_2=D_{023},D_3=D_{031}\). Denote by \([abc]_s\) the triple of \(D_a,D_b,D_c\) at \(0,R e,(1+s)R e\) times \((4\pi^2)^3 R^{18}\). Its dependence on phase and \(R\) is suppressed. The free solutions give
+\[
+ \begin{array}{c|rrr}
+   &\text{real scalar}&\text{Dirac}&\text{Maxwell}\\ \hline
+  [112]_1/576 & -583 & -1978 &8000\\
+  [121]_1/1152 & -287 & -890 &4288\\
+  243[123]_2/2560 &0&1&40
+ \end{array}                                                        \tag{2475}
+\]
+To verify, use (2471) with up to six derivatives on \(G\) for a bosonic edge, seven for a spinor edge. Multiply each edge of length \(r\) by \(r^8\) or \(r^9\) respectively before applying the sums, taking \(R=1\). For a term \(\sigma\partial_k^2 J_{ii}\), \(\sigma=\pm1\), use just \(-(\partial_i\phi)^2\), \(-\sum_j F_{ij}^2\) or \(-\tfrac12\bar\psi\gamma_i\stackrel{\leftrightarrow}{\partial}_i\psi\) in the diagonal slot, by the two cancellations just proved. For either boson write \(\partial_k^2(V^2)=2(\partial_k^2V)V+2(\partial_k V)^2\) in the Wick products. Keep the two local orders in each term. For the spinor expand by \(1,2,1\) on each of the two derivative orders of the bilinear and use the same vertex denominator four as before. With both directed cycles the trace rule of CCCLXVII.1 applies unchanged. These are the kernel sums recorded below.
+
+The crucial cancellation is
+\[
+ \begin{split}
+        U&=([121]_1-[112]_1)/5184,\\
+        V&=[121]_1/1152,\qquad W=243[123]_2/2560 .
+ \end{split}                                                        \tag{2476}
+\]
+In fact the numerator of \(U\) is the single product with slots \(D_1,D_2,D_1+D_2\), with the same positions and prefactor. Time reversal around the middle point gives \([122]_1=[221]_1\). Exchanging spatial axes 1 and 3 takes this to \(-[112]_1\), because the diagonal combinations are alternating. This equality uses actual Euclidean covariance and also holds with identical radial smearing in the scaled coordinates. From (2475) the free values of \(U\) are
+\[
+                      (1,22,64).
+\]
+Thus all three have one sign **after** cancellation. Taking the absolute values of the two raw triples before differencing would give a different functional.
+
+
+**CHECKED by this reader, failed Lean draft.** The single reduction with all three diagonal spin summations exceeded the assigned kernel memory. The declaration names after the errors do not certify the results. No use of this draft. Files `scratch/DiagonalSpin.lean` and `scratch/DiagonalSpin.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.DiagonalSpin.dirac112' depends on axioms: [propext, Classical.choice, Quot.sound, dirac112]
+'R2456.DiagonalSpin.dirac121' depends on axioms: [propext, Classical.choice, Quot.sound, dirac121]
+'R2456.DiagonalSpin.dirac123' depends on axioms: [propext, Classical.choice, Quot.sound, dirac123]
+'R2456.DiagonalSpin.price' depends on axioms: [sorryAx, price]
+```
+
+
+**CHECKED by this reader, failed Lean draft.** Row two with the first slot split still exhausted the process allowance after four components. I rerun in smaller files. No use of this draft. Files `scratch/DiagonalSpinV2.lean` and `scratch/DiagonalSpinV2.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.DiagonalSpinV2.bit0' does not depend on any axioms
+'R2456.DiagonalSpinV2.bit1' does not depend on any axioms
+'R2456.DiagonalSpinV2.bit2' does not depend on any axioms
+'R2456.DiagonalSpinV2.bit3' does not depend on any axioms
+'R2456.DiagonalSpinV2.bit4' depends on axioms: [bit4]
+'R2456.DiagonalSpinV2.bit5' depends on axioms: [bit5]
+'R2456.DiagonalSpinV2.add' depends on axioms: [sorryAx, add]
+```
+
+
+### CCCLXVIII.2 The pressure response
+
+**PROVED.** Smear as in CCCLXVII.3 with one radial \(f\), using translates to the three scaled centers in question. At each replace \(D_{ijk}\) with
+\[
+       R^4\int \sum_{\rm cyclic\ i,j,k}
+          (\partial_i^2 f_l)(z)\, A(e_j e_j^\top-e_k e_k^\top)
+                    (\text{rounded }R z)\,d^4z,                     \tag{2477}
+\]
+with \(A(Q)\) of (805), a linear combination of elementary square prices. For a triple take the expectation of the product of these sums and include \((4\pi^2)^3\), **no** further \(R^{18}\). For the normalized insertions the two factors of \(R\) per slot come from integration by parts after the ordered limits. Every slot has zero mean by symmetry at the cutoff, so again this is a mixed pressure derivative of the unmodified measure, evaluated at zero additional couplings. At fixed \(R,\delta\) the three slots use disjoint sets of plaquettes on a late tail. Notice that the new sources change smoothly on the physical scale, and changing a single plaquette by a fixed amount is not the experiment.
+
+Define \(U_\delta,V_\delta,W_\delta\) by (2476) using these sums. The ordered ratio of \(U_\delta(R)\) to \(U_\delta(r)\) obeys **(2474)** with precisely the same quantifiers, replacing \(C_\delta\) by \(U_\delta\). Indeed multiply the two readings by the same \(k_d^3\) in (806). Repeat the limit argument of CCCLXVII.3 with the cyclic diagonal test. The free values \(1,22,64\) are all strictly positive and bounded below by the corresponding \(1,11,62\). The unsmeared ultraviolet value is \(64q\). Thus the same lower-limit argument applies. Neither cancellation of a different additive counterterm nor a comparison between \(k_d\) and \(k_o\) is required. One may use only the product of the three sources \(D_1,D_2,D_1+D_2\) throughout, since the symmetry that equates it with the difference is needed only **after** the limits.
+
+With the two spacings, put
+\[
+            B_\delta=\frac{11433\,U_\delta-73\,V_\delta+
+                                  39728\,W_\delta}{32384}.
+                                                                    \tag{2478}
+\]
+Its ratio obeys **(2473)** with \(C_\delta\) replaced by \(B_\delta\). In fact (2475) gives the row \(1,11,62\) in the limit of zero smearing, hence (2467) gives the assertion as before. The coefficients in this expression have no claim to numerical stability. There is also a fixed-smearing version as at the end of CCCLXVII.3. The rows \(U,V,W\) are independent. Subtract \(40\) times the Dirac coordinate from the Maxwell coordinate. Then \(W\) is the Dirac basis row and the remaining two rows have determinant \((4288+40\cdot890)-(-287)(64-40\cdot22)=-194304\) in the other two coordinates.
+
+**CHECKED by this reader.** `scratch/diagprobe.py`, `diagcomb.py` and `diagspinlegs.py` with logs record the search and candidate partial sums. These do not enter the proof. For the split spinor reductions note that after the derivatives in a bilinear pair have been specified, an additional spatial derivative in the propagator can give a nonzero term only if it is on the **unique** odd-count spatial axis. If none is odd one must use the time derivative. Two or more odd counts give zero. This is exactly the pruning rule in the split checks, by (2471). The six pieces correspond to the six diagonal terms of \(D_1\), with all spinor product-rule terms of a given diagonal term kept together. The two alternative splits of the already passing third row, `DiagonalSpinV3Part03.lean.unsubmitted` and `DiagonalSpinV3Part36.lean.unsubmitted`, were not needed or submitted.
+
+
+**CHECKED by this reader, failed Lean draft.** The last half of the second spinor row still hit the memory ceiling in component four. No use of this draft. Files `scratch/DiagonalSpinV2Part36.lean` and `scratch/DiagonalSpinV2Part36.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.DiagonalSpinV2Part36.bit3' does not depend on any axioms
+'R2456.DiagonalSpinV2Part36.bit4' depends on axioms: [bit4]
+'R2456.DiagonalSpinV2Part36.bit5' depends on axioms: [bit5]
+'R2456.DiagonalSpinV2Part36.add' depends on axioms: [sorryAx, add]
+```
+
+
+**CHECKED by this reader, failed Lean draft.** A candidate split made using twice one directed cycle for each individual term is false. Reversing a cycle exchanges derivatives on a single vertex, so the equality for a full vertex does not hold termwise. The candidate generator is in `diagspinmore.py`. `diagspinboth.py` uses both directions, with the same candidate sum and different partial values. The kernel sums below also keep both directions. No use of this draft. Files `scratch/AxisCenter.lean` and `scratch/AxisCenter.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.AxisCenter.prod0' depends on axioms: [sorryAx]
+'R2456.AxisCenter.prod1' depends on axioms: [sorryAx]
+'R2456.AxisCenter.prod2' depends on axioms: [sorryAx]
+'R2456.AxisCenter.prod3' depends on axioms: [sorryAx]
+'R2456.AxisCenter.prod4' depends on axioms: [sorryAx]
+'R2456.AxisCenter.prod5' depends on axioms: [sorryAx]
+'R2456.AxisCenter.sum' does not depend on any axioms
+```
+
+
+**CHECKED by this reader, failed Lean draft.** Both directions but candidate parts 3 and 5 were read in the opposite order from the positive-derivative half of `two`. The terms carrying both added derivatives on the barred field come first in that half in the Lean definition, last in the auxiliary script. No use of this draft. Files `scratch/AxisBoth.lean` and `scratch/AxisBoth.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.AxisBoth.prod0' does not depend on any axioms
+'R2456.AxisBoth.prod1' does not depend on any axioms
+'R2456.AxisBoth.prod2' does not depend on any axioms
+'R2456.AxisBoth.prod3' depends on axioms: [sorryAx]
+'R2456.AxisBoth.prod4' does not depend on any axioms
+'R2456.AxisBoth.prod5' depends on axioms: [sorryAx]
+'R2456.AxisBoth.sum' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar and Maxwell rows of (2475). Files `scratch/DiagonalAxis.lean` and `scratch/DiagonalAxis.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.07 2.16 3.37. Command `~/.elan/bin/lean -j1 -M 4000 DiagonalAxis.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DiagonalAxis.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector123' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Six groups and their sum for the first Dirac entry. Files `scratch/DiagonalSpinV1.lean` and `scratch/DiagonalSpinV1.log`. The remote and local SHA-256 agreed. Preflight reported 75% free and load averages 1.76 2.12 3.10. Command `~/.elan/bin/lean -j1 -M 4000 DiagonalSpinV1.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DiagonalSpinV1.bit0' does not depend on any axioms
+'R2456.DiagonalSpinV1.bit1' does not depend on any axioms
+'R2456.DiagonalSpinV1.bit2' does not depend on any axioms
+'R2456.DiagonalSpinV1.bit3' does not depend on any axioms
+'R2456.DiagonalSpinV1.bit4' does not depend on any axioms
+'R2456.DiagonalSpinV1.bit5' does not depend on any axioms
+'R2456.DiagonalSpinV1.add' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The first three groups for the second Dirac entry. Files `scratch/DiagonalSpinV2Part03.lean` and `scratch/DiagonalSpinV2Part03.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 2.55 2.36 2.96. Command `~/.elan/bin/lean -j1 -M 4000 DiagonalSpinV2Part03.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DiagonalSpinV2Part03.bit0' does not depend on any axioms
+'R2456.DiagonalSpinV2Part03.bit1' does not depend on any axioms
+'R2456.DiagonalSpinV2Part03.bit2' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Six summands of group 4 (zero-based numbering) of the second Dirac entry, and their sum. The sum uses the equal pairs in reverse order as verified here. Files `scratch/AxisRight.lean` and `scratch/AxisRight.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 1.98 2.11 2.72. Command `~/.elan/bin/lean -j1 -M 4000 AxisRight.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AxisRight.prod0' does not depend on any axioms
+'R2456.AxisRight.prod1' does not depend on any axioms
+'R2456.AxisRight.prod2' does not depend on any axioms
+'R2456.AxisRight.prod3' does not depend on any axioms
+'R2456.AxisRight.prod4' does not depend on any axioms
+'R2456.AxisRight.prod5' does not depend on any axioms
+'R2456.AxisRight.sum' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Groups 3 and 5 and the total of all six groups for the second Dirac entry. The last assertion checks the determinant after column subtraction. Files `scratch/AxisEnds.lean` and `scratch/AxisEnds.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 1.85 2.07 2.69. Command `~/.elan/bin/lean -j1 -M 4000 AxisEnds.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AxisEnds.bit3' does not depend on any axioms
+'R2456.AxisEnds.bit5' does not depend on any axioms
+'R2456.AxisEnds.add' does not depend on any axioms
+'R2456.AxisEnds.det' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The third Dirac entry, the linear combinations, and small multipliers in (2468)–(2478). Files `scratch/DiagonalSpinV3.lean` and `scratch/DiagonalSpinV3.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 2.47 2.25 2.98. Command `~/.elan/bin/lean -j1 -M 4000 DiagonalSpinV3.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DiagonalSpinV3.bit0' does not depend on any axioms
+'R2456.DiagonalSpinV3.bit1' does not depend on any axioms
+'R2456.DiagonalSpinV3.bit2' does not depend on any axioms
+'R2456.DiagonalSpinV3.bit3' does not depend on any axioms
+'R2456.DiagonalSpinV3.bit4' does not depend on any axioms
+'R2456.DiagonalSpinV3.bit5' does not depend on any axioms
+'R2456.DiagonalSpinV3.add' does not depend on any axioms
+'R2456.DiagonalSpinV3.price' does not depend on any axioms
+```
+
+
+## Experiment CCCLXIX · Which groups and which classical fields?
+
+**CITED.** The quantifier to check is `library/cmtev-contract-r8.md` 32–59 and 73–92. The unrefereed statement `O/MainConstruction` 13–40 takes the input in `O/MainPublicTheory` 17–45. The latter uses a closed subgroup of the unitary group of positive finite degree, the real vector space consisting exactly of the generators of matrix one-parameter subgroups in it, a nonzero commutator, and simplicity for real Lie ideals. There is no type-classification list. Compare `O/MatrixGroup` 17–33 and `O/Colors` 96–158.
+
+### CCCLXIX.1 No restriction to a particular global form at this entrance
+
+**PROVED by hand, unreviewed.** Every compact connected Lie group \(G\) with nonabelian simple real Lie algebra supplies this input, **including each central quotient separately**. I give a direct verification so no step has to identify the Wilson measure of a quotient with that of its cover.
+
+Give \(G\) the probability volume of a left-invariant metric, obtained by translating an inner product. Right translations preserve this volume since their pullbacks are left-invariant volume densities with the same total. Inversion also preserves it, interchanging left and right. The adjoint action has kernel the center. Indeed an element acting trivially commutes with all exponentials, hence with a neighborhood of the identity and with the group by connectedness. Its differential is the bracket, with zero kernel by simplicity. These two identities follow by conjugating a one-parameter subgroup and differentiating, the derivative of conjugation at the identity in the translating element being the bracket of the left-invariant vector fields. The center is finite since the adjoint map is an immersion near the identity, so the closed kernel is discrete and compact. Average the inner product under this action and complexify. This gives a finite-dimensional unitary representation with injective differential. It remains to separate only the finitely many nonidentity central elements.
+
+For any such element \(z\) choose a smooth real symmetric function \(b(u)=b(u^{-1})\) supported near the identity, \(b(1)>0,\ b(z)=0\), by a coordinate bump and inversion. On complex \(L^2(G)\) the operator
+\[
+                  B f(x)=\int b(x^{-1}y)f(y)\,dy
+\]
+is compact self-adjoint, commutes with left translations and maps into smooth functions. Compactness follows by uniform approximation of its kernel by finite sums of product functions (one can partition the first variable into small sets). Symmetry and differentiation under the integral give the other assertions. Some output distinguishes 1 and \(z\), for example use the difference of the two corresponding real kernel rows as \(f\). Hence translation by \(z\) does not act identically on the closure of the range, since distinct smooth functions differ in \(L^2\). That closure is spanned densely by finite-dimensional nonzero eigenspaces. For convenience, a nonzero compact self-adjoint restriction to the orthogonal complement of all those eigenspaces would attain a nonzero extremum of its quadratic form on the unit sphere. A maximizing sequence for the absolute value has a weakly converging subsequence on the unit ball, compactness gives convergence of its images, and scaling forces norm one at the extremum. Differentiating there supplies an eigenvector. Compactness excludes an infinite orthonormal family at a fixed nonzero eigenvalue. This proves the asserted span by self-adjointness. At least one such eigenspace therefore detects \(z\). On it the left translations act by smooth unitary matrices, since all its basis vectors are smooth functions and the coefficient integrals can be differentiated.
+
+Take the direct sum with the adjoint representation over these finitely many choices. Its smooth homomorphism \(\pi\) is faithful with injective differential. Its image is closed by compactness. The map is an embedding by the continuous inverse on the compact image and the immersion charts. The image of \(d\pi\) has the required one-parameter description. In one direction solve the matrix equation for \(\pi(\exp tX)\). In the other, a matrix exponential curve contained in the embedded image has tangent there at zero, hence its generator belongs to the image of \(d\pi\). Brackets correspond by differentiating conjugation, so every required ideal pulls back to a real Lie ideal, and there is a nonzero commutator. Index the representation dimension as \(n+1\). This verifies the input. For a central quotient one may apply the whole proof to the quotient. The central subgroup is finite as shown, and the quotient has the same Lie algebra by disjoint local translates. A new faithful representation, price, extraction and normalization may all be used.
+
+**ARGUED, scope.** The general-group conditional stress tests in this report thus have the required **group quantifier for the October entrance**. My earlier references to missing group coverage concern the completion of the argument. In particular neither the fixed-coupling SU(2) estimate nor any of the results using extra SU(2) comparisons thereby extend to the other groups. There is no identification of the thermal or electric sectors of a quotient by descent.
+
+### CCCLXIX.2 Radial jets are the off-shell classical local field space
+
+**CITED.** Use `O/Jet` 18–42, 46–68, 98–116, `O/Polynomial` 22–57, 96–114, `O/Reference` 16–27, 58–89 and `O/Local` 30–40. These are real Lie algebra valued Taylor coefficients, with polynomial **position** degree \(j+1\), engineering weight \(j+2\), polynomial degree one in the coordinates. Invariance of a polynomial is imposed for the simultaneous adjoint action. This is before any physical quotient.
+
+**PROVED.** At a fixed point the ring of polynomial functions of curvature and its iterated covariant derivatives on arbitrary smooth connections, invariant under local gauge and modulo identities on all those connections, is filtered-isomorphic to this invariant radial polynomial ring, with its real structure and orthogonal coordinate action. The statement is about off-shell functions. No field equation is imposed here.
+
+Work at zero, \(D_i=\partial_i+[A_i,\cdot]\), \(F_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j]\). Every smooth germ can be made radial, \(x^i A_i(x)=0\), by solving along the straight paths from zero for \(g(t x)\) with \(\partial_t g(t x)=g(t x)x^i A_i(t x)\), initial identity, and using \(A^g=g A g^{-1}-(dg)g^{-1}\). These solutions are in the group by the tangent vector equation. Smooth dependence follows also from the iterated integral series for the matrix solution on a compact coordinate patch, where a fixed derivative order costs a polynomial in the number of factors against the simplex factorial. Reparametrization gives the expression at every point of the path from its endpoint rule. A gauge transformation preserving radiality is constant along each such path, hence constant by continuity. Curvature and its derivatives transform by conjugation, by substitution in \(F,D\).
+
+In radial gauge \(A(0)=0\) and
+\[
+      (x\cdot\partial+1)A_i(x)=x^j F_{ji}(x),\qquad
+      A_i(x)=\int_0^1 t\,x^j F_{ji}(tx)\,dt .
+\]
+The first identity follows by differentiating \(x\cdot A=0\). The second follows by integrating the derivative of \(t A_i(tx)\). Along a radial line repeated ordinary derivatives in its direction agree with repeated covariant derivatives since \(x\cdot A(tx)=0\) identically. Thus, with \(j\) now the Taylor index,
+\[
+           A_i^{[j+1]}(x)
+             =\frac{x^k}{(j+2)j!}
+                         (x\cdot D)^j F_{ki}(0).                  \tag{2479}
+\]
+This is a linear expression in the indicated *covariant* curvature jets. Conversely substitute the Taylor coefficients of \(A\) into the displayed formulas for \(F,D\). For an order \(j\) curvature jet every term has weight \(j+2\), since the coefficient of position degree \(l\) in \(A\) has weight \(l+1\). The two substitutions are inverse on actual jets by the identities just proved. Every finite radial list is realized by its polynomial potential, with no compatibility conditions between different orders. Symmetric coefficients are recovered from their diagonal polynomials by polarization. To evaluate an invariant polynomial in radial coordinates via (2479) one can use those coordinates directly, since the formula has zero contraction with \(x^i\) by antisymmetry. On arbitrary gauges its entries transform by the adjoint action at zero, so the polynomial is invariant. This proves both directions and preservation of the stated structures. In particular it includes multi-trace functions and exceptional-group invariant tensors without a choice of trace generators.
+
+**PROVED, normalization check.** In the matrix embedding, the physical norm on the Lie algebra from the normalized Frobenius metric is an invariant positive form. Any other invariant positive form on this real simple algebra is a positive multiple, by the invariant eigenspaces of its positive representing operator. Thus changing to it can change the unit of coupling. It cannot supply a sign change in a squared curvature. The square on smooth links has price \(h^4|F_{ij}|^2/2+O(h^5)\) in the metric of CXVII.5 by (2479) and that calculation. This identifies the classical Wilson density. It is not by itself a quantum short-distance result.
+
+
+## Experiment CCCLXX · Put the whole polynomial family on one grid of small loops
+
+**CITED, provenance.** The interpolation question is already present in the unrefereed October construction. In particular `O/BidSource` 19–84 calls for a finite list of transported curvature samples, an equivariant left inverse on jets, a polynomial with a lower degree bound for each basis value and a derivative budget. See `O/Local` 30–91, 92–147, `O/RGMasks` 29–41, 112–166 and `O/Insertion` 73–88. My aim here is a **specified** choice, using one recovered list of Lie algebra coordinates even for products in the classical algebra. Its quantitative derivative bound lets it replace the original section in the same family by CXVII. This is not a claim of priority for recovering jets, or for the existence of some polynomial section.
+
+### CCCLXX.1 The list and the linear inverse
+
+**PROVED.** Fix an arbitrary engineering cap \(d\ge2\), and use all the radial coefficients of weights \(2,\ldots,d\). Denote their finite-dimensional real space by \(\mathcal J_d\). On each oriented positive coordinate plane \(i<j\) take the elementary square based at each
+\[
+                    z\in\{0,1,\ldots,d-2\}^4.
+\]
+Transport to \(z\) from zero by the coordinate path in increasing order and return by the reverse path. Include **all signed coordinate images of the entire list**, keeping indices with repetitions. All paths lie in the centered box of radius \(d-1\) in max norm. For the resulting based matrix word \(U\), take
+\[
+               b(U)={\rm projectColor}((U-U^*)/2).
+\]
+Call the list of these real colors \(b\), with its permutation action on path labels and simultaneous adjoint action on colors. These are polynomials in link entries and conjugates. The list on an arbitrary gauge transform changes only by conjugation at zero. Under a signed pull of the link configuration the same rule uses the corresponding images of the paths, including the signs on reversed links through their inverses. Use exactly this permutation action, with the order of composition corresponding to pullback.
+
+Insert the polynomial potential with coefficients \(A\in\mathcal J_d\), on unit edges, with the transport law of `O/Local`. Write \(\Psi(A)\) for the resulting list. It vanishes at zero, is real analytic there, and intertwines the two actions. Indeed the iterated integral series on each edge with linear coefficient in \(A\) is bounded term by term by \(C^n\|A\|^n/n!\) in matrix norm at degree \(n\). Reverse transports are given by adjoints for real inputs. Pulling the potential by the signed orthogonal transformation gives the transport on the corresponding signed paths by the differential equation, including reversing a path by changing its parameter. For global conjugation use uniqueness of the equation and the equivariance of orthogonal projection. Thus \(\Psi\) also has these properties when a slot grid overlaps a signed copy.
+
+For the differential \(L=d\Psi(0)\) the two transport paths to and from \(z\) cancel. The square gives the line integral of the linear potential, equivalently
+\[
+  (LA)_{ij,z}=\int_0^1\int_0^1
+     F^{\rm lin}_{ij}(z+t e_i+u e_j)\,dt\,du,\qquad
+      F^{\rm lin}_{ij}=\partial_i A_j-\partial_j A_i .             \tag{2480}
+\]
+This follows from the four one-variable fundamental theorem identities for the sides, since the projection is the identity on skew Lie generators. Now \(F^{\rm lin}_{ij}\) is a polynomial of total degree \(\le d-2\). So is its two-direction average. The grid determines that average by one-variable Lagrange interpolation in each axis, since even its **separate** degrees are at most \(d-2\). On this space the averaging operator is identity plus a strictly degree-lowering map by the binomial expansion. Invert by the finite geometric series. From each degree \(j\) of the resulting \(F^{\rm lin}\) recover \(A^{[j+1]}\) by contraction with the position divided by \(j+2\), by the linear version of (2479). Hence \(L\) is injective.
+
+For use on arbitrary lists, in the rectangular interpolation discard degrees above the total degree bound before the geometric inversion. Extend the recovered two-form by antisymmetry. The contraction always gives radial coefficients, including on inconsistent lists. The map is a real linear left inverse on \(L\), commutes with color and can be averaged over the signed permutations by pulling the input back and undoing the pull on the output. Equivariance of \(L\) preserves its left inverse property under this averaging. Denote the resulting map by \(B\).
+
+### CCCLXX.2 Invert only the needed jet
+
+**PROVED.** The Taylor series \(\Phi=B\Psi\) starts with the identity. Compute a real polynomial \(P\) with no constant term such that
+\[
+                      P(\Phi(A))=A+O(\|A\|^{d+1}).
+\]
+Start with the identity, then in ordinary degrees \(j=2,\ldots,d\) subtract from the current \(P\) the degree \(j\) homogeneous part of \(P(\Phi(A))-A\), evaluated in the input variable of \(P\). Each subtraction has exactly that leading term on \(\Phi\). This proves the displayed property and equivariance including reality, by induction. It is only a finite Taylor algorithm in the fixed cap. Define the single recovered jet
+\[
+                          \mathcal R_d(U)=P(B b(U)).               \tag{2481}
+\]
+Evaluate **each** reference polynomial \(p\) on \(\mathcal R_d\), with no further Taylor truncation. This defines a linear section on the label space, unit-preserving, real, gauge invariant and with the exact signed transformation required by `O/Local` 139–147. It is multiplicative whenever the three input polynomials \(p,q,pq\) are used with that same cap. For (2481) before invariant evaluation the individual coordinates transform in the adjoint at zero. No gauge-variant coordinate is asserted to define a physical field.
+
+For the small-link substitution with parameter \(h\) in `O/Local` the inserted potential on the unit lattice is exactly the one with coefficients \(A_j=h^{j+2}J_j\) by homogeneity, including the outer factor of \(h\) in transport. Thus \(\|A\|=O_J(h^2)\) and (2481) gives \(A+O_J(h^{2(d+1)})\). Analyticity in real \(h\) proves `Projects` through \(d\) for every polynomial, even when lower-weight terms occur. For \(d=0,1\) just keep constants. This proves `Sound` at each cap and the asserted exact multiplicativity of the **unrenormalized** polynomial evaluation.
+
+**PROVED, useful consistency check.** For any two such sections, including arbitrary choices of the paths to the sample squares, their values on the smooth substitution for a fixed \(p\) agree through weight \(d\). This does not imply equality of quantum products of their raw values. In the next step the changes of mixing matrix are essential.
+
+### CCCLXX.3 The high derivatives have the necessary price
+
+**PROVED.** At any budget threshold \(0<h\le1\), for every torus and origin, on the healthy set in the question of CXVII.2, each component of \(b\) is bounded by \(C h\). The holonomy conjugating an elementary square is unitary. The square meets the footprint even with wrapping, and inversion and moving the start preserve the chord. Projecting its skew part has the stated bound by the chord identity and the color norm. For each ordered list of \(l\ge1\) allowed directions the derivative of a component of \(b\) is bounded by \(C^{l+1}(h R^P)^l\) for fixed \(C,R\) depending on the stencil and group, \(P\) now the budget power. Indeed every positive-edge occurrence or adjoint occurrence differentiates by insertion of one generator at a specified end. On repeating, the inserted constants are fixed and the occurrences available for differentiation are still just the original ones. This gives at most a fixed base to the \(l\)-th power choices, also for repeated uses of a torus edge. Each generator has matrix norm at most \(C h R^P\) by the distance within the cover box. Smoothness of ordered derivatives and the global gauge-invariant Borel representatives follow directly from the polynomials and the smooth increments.
+
+On a basis value of bidegree \((w,f)\), the polynomial in \(b\) has **only** terms of ordinary degree \(m\ge f\), since all components of (2481) have zero constant term. On a term with \(a\) distinct differentiated factors among its \(m\) factors, the bound after \(l\) derivatives is a constant to the power \(l+1\) times
+\[
+                         R^{Pl}h^{m-a+l}\le R^{Pl}h^f ,
+\]
+since \(a\le l\) and \(f\le m\). Choices of factors are also absorbed in the base since the polynomial is fixed. Constants are covered with \(f=0\). Consequently `Credit` holds with (796) for **all fixed caps**, at every order and power in the budget. This proof uses neither a factorial in the order nor regularity of a gauge fixing on the torus. Apply the first part of CXVII.3 to obtain (795) for this very choice. This is why a theorem giving merely a finite credit separately for each derivative order would have been insufficient.
+
+
+### CCCLXX.4 Joint physical meaning and its limitation
+
+**PROVED, conditional and unreviewed.** For every fixed cap \(d\) the whole space of invariant polynomials of CCCLXIX.2 through that cap has the following regularization by *one* set of elementary squares with transports, noncommuting even though the coefficient polynomials are ordinary polynomials. Denote by \(C_d\) the basis map to reference coefficients. At \((N,p)\) use an invertible real-form, signed-equivariant complex mixing map
+\[
+   \mathcal Z_{N,p,d}=
+     a_N^{-d} C_d^{-1}\,
+      {\rm scaled}(t_N^{-1})\, P_{N,p}^{-1} T_{N,p}^{-1}\, C_d ,    \tag{2482}
+\]
+where \(a_N\) is the spacing and \(t_N\) the positive threshold in `O/Insertion` 77–87, `scaled` multiplies the degree-\(f\) coordinates by its argument to power \(f\), and \(P,T\) are the two equivalences in (798) at the indicated cap and section. Use \((\mathcal Z_{N,p,d}p_0)(\mathcal R_d(U))\) for input polynomial \(p_0\). Here the coefficient vector fed to the original cylinder is \(C_d p_0\); if using a specified normalization of the identity or a quotient field, take the corresponding reference lift first. Invertibility, reality and signed symmetry hold on the late tail by the inputs to (798), the terminal identities of `O/Insertion` 100–114 and the bidegrees in `O/Reference`. These matrices need not have a limit or preserve polynomial products.
+
+For every finite mixed list the separated test expectations converge to those of the original table **jointly**, in its given order of limits. Indeed (2482) followed by the section is exactly the right side of (798). For smeared tests with compact support on distinct points the \(O(d_N^{-1/32})\) pointwise difference there is multiplied by a bounded absolute Riemann sum. At each sufficiently large fixed period the supports are uniformly separated even on the torus, using `O/ExtractionPatch` 19–29, 59–74. Thus `O/Limits` 20–41 gives the assertion. The corresponding generic point claim follows from the point inputs in CXIX.1. Neither integration over coincident sites nor any actual zero-width product of physical distributions is being used.
+
+All resulting phase labels are covered. Indeed each reference space maps **onto** the corresponding all-spectator quotient by `O/Null` 19–42, 70–99. The common quotient property is the one in CXII.4, and `O/Differential` 58–72, 79–99, 108–146 preserves these insertions under inclusion, representing physical differentiation in arbitrary slots. The physical fields use the union along the physical inclusions; they need not use the naive inclusion of a bare polynomial without any change of normalization. `O/HeadlineSpec` 50–82 reconstructs all these phases, with cyclicity on just these labels and no other independent set of generating fields. One gets the phase theories by decomposition of the mixed limits, not by claiming a separate direct Wilson limit of every phase. The leading joint scaling theorem (913) and OPE comparison (1111) are on these same spaces.
+
+**ARGUED, the remaining distinction.** This identifies which regularized observables suffice even for arbitrary mixed correlations and for the entire reconstructed domain. It does not show that a chosen bare polynomial with its name left unchanged survives the quotient, or that imposing the classical equations on that polynomial commutes with (2482). The matrices in (2482) are supplied by the construction. I have not shown they are the textbook counterterms to all orders. One still needs to identify the renormalized observables at short distances, rather than infer a dynamics from their number.
+
+
+## Experiment CCCLXXI · An exact normal form for the classical equations at all weights
+
+**PROVED here by hand.** This is a classical algebraic statement, including the nonlinear bracket. It needs no conjecture on the existence of a continuum limit. It explains why the comparison spaces in (913) have the right dimensions *even before* asking about the perturbative series. It also specifies an actual kernel by equations, which a quantum statement with only a dimension count would not provide.
+
+Use an arbitrary real constant \(g\) on the bracket in the formulas for \(D,F\) in CCCLXIX.2. Thus \(D=\partial+g\,{\rm ad} A\), with \(g[A_i,A_j]\) in \(F\). Work with **formal** radial Taylor coefficients, the coefficient of \(x\) of degree \(j+1\) denoted here by \(A_j\). Put \(E_b=D_a F_{ab}\) and write \(E^{[n]}\) for its homogeneous part of position degree \(n\). In each finite cap, divide the radial polynomial ring by the ideal of the coefficients of the \(E^{[j-1]}\) for \(1\le j\le d-2\), when this range is nonempty. Equivalently impose all weight-\(\le d\) equations and restrict polynomials to that cap. For invariants take the intersection with the ideal on the full polynomial ring. One must not set to zero just invariant *linear* combinations of the equations, which for a simple algebra would lose all the adjoint conditions.
+
+**Claim.** There are weight-preserving polynomial coordinates on the entire list of radial jets, equivariant under orthogonal transformations and global color and compatible across caps, in which the equation ideal is generated by individual coordinates and the remaining independent coordinates are exactly the free Maxwell and Bianchi legs, one copy per color, at every weight. The construction is polynomial also in \(g\) at each fixed cap. Its map from the free coordinates to the nonlinearly constrained jets is identity on linear terms in those coordinates, in the radial realization of the free legs.
+
+### CCCLXXI.1 Solve just the divergence-free rows
+
+**PROVED.** Denote the vector-valued homogeneous polynomials of degree \(j-1\) with ordinary divergence zero by \(Y_j\), \(j\ge1\), including the color factor. The linear part
+\[
+  L_j:\ A_j\longmapsto \partial^2 A_j-\partial\,{\rm div} A_j
+\]
+has image exactly \(Y_j\), and has kernel \(K_j\) identified with the free shell at order \(j\). To see surjectivity, equip homogeneous polynomials with the inner product for which monomials are orthogonal and \(x^\alpha\) has squared norm \(\alpha!\). Equivalently the pairing of real polynomials is \(p(\partial)q(0)\), summed on vector and orthonormal color indices. It is orthogonally invariant and the transpose of \(\partial_a\) is multiplication by \(x_a\). Thus the transpose on \(B\in Y_j\) is
+\[
+      L_j^* B= |x|^2 B-x(x\cdot B),
+\]
+already radial, so no projection onto the allowed input is missing. If this is zero then away from the origin \(B=x f(x)\) with \(f\) homogeneous of degree \(j-2\). Its divergence is \((j+2)f(x)\), forcing zero. This proves surjectivity by finite-dimensional duality. In the kernel the ordinary curl is a closed divergence-free two-form, and conversely every homogeneous such two-form has its unique radial potential of degree \(j+1\), by \(A_i=x^k F_{ki}/(j+2)\). Differentiating this potential gives \(F\) by the cyclic identity and Euler's identity. The same kernel description at \(j=0\) needs no equation. Put \(K_0\) equal to the whole first radial space.
+
+Write \(\Pi_j\) for orthogonal projection to \(K_j\), \(\pi_j\) for projection to \(Y_j\) and \(R_j\) for the inverse of \(L_j\) on \(K_j^\perp\). All are equivariant. Then
+\[
+ \begin{split}
+      E^{[j-1]}&=L_j A_j+N_j(A_{<j};g),\\
+      u_j&=\Pi_j A_j,\qquad v_j=\pi_j E^{[j-1]},\\
+      A_j&=u_j+R_j\big(v_j-\pi_j N_j(A_{<j};g)\big),
+                     \qquad j\ge1 .                               \tag{2483}
+ \end{split}
+\]
+Start with \(u_0=A_0\). The first line follows because nonlinear terms have at least two factors with total engineering weight \(j+2\), and all individual weights are at least two. All the terms of (2483) respect weights. The recursion thus gives a polynomial inverse on arbitrary lists. Its nonlinear part vanishes when \(g=0\). More precisely, at \(v=0\) a term of degree \(l\) in the \(u\)'s has coefficient proportional to \(g^{l-1}\), since each quadratic nonlinearity contributes one \(g\) and each cubic two. This holds by induction even at \(g=0\), without dividing by \(g\).
+
+On arbitrary inputs one has \(D_b E_b=0\). In fact twice the left side is \([D_b,D_a]F_{ab}=g[F_{ba},F_{ab}]=0\), by antisymmetry, the commutation formula from the Jacobi identity, and the sum over both indices. Here \(E^{[0]}\) is automatically divergence-free. Inductively \({\rm div}\,E^{[j-1]}\) is zero modulo the ideal generated by earlier \(v\)'s, since all other terms in the degree \(j-2\) component of the identity contain earlier \(E\)'s. On the orthogonal complement of \(Y_j\), divergence has a linear inverse on its image. Applying it coefficientwise shows \((1-\pi_j)E^{[j-1]}\) belongs to the earlier ideal. Thus the two ideals agree, not only their zero sets. The same ideals result using symmetrized covariant derivatives instead of ordinary coefficients of \(E\), by the triangular derivative relation, or directly by contraction along radial lines. Every choice of the free \(u\)'s extends to a formal solution by continuing (2483) with \(v=0\). No claim about convergence to a classical solution on a ball is needed.
+
+### CCCLXXI.2 What this says about invariant polynomials
+
+**PROVED.** Polynomial restriction to \(v=0\) is onto the invariant polynomial ring on the \(u\)'s. Indeed an invariant polynomial there has the invariant extension in the \(\Pi_j A_j\) alone. The kernel is exactly the invariant part of the ideal found above, since in polynomial coordinates a polynomial vanishing at \(v=0\) has a factor of some \(v\) in every monomial. These assertions hold over the complex numbers by using complex coefficients on the same independent real coordinates. They commute with complex conjugation, the full orthogonal action and the inclusions. In particular the quotient does not conflate distinct color contractions merely because the different occurrences involve the same spatial jet. All its relations, including identities specific to the group, are tested on independent real \(u\)'s.
+
+**CITED, unrefereed source-level comparison.** `O/MaxwellShell` 18–53 and `O/MaxwellEquation` 19–38, 46–75 give the closed divergence-free leg, its radial potential and polynomial restriction. `O/FREE_DETECTOR_ALGEBRALabelTurn` 43–72 and `O/FREE_DETECTOR_ALGEBRARank` 25–67, 75–110 give the rotation/real actions and no additional separated nulls on the free table. `O/PositionBoard` 14–29 uses polynomial inclusion. CXXXIV.1 identifies the stronger scale source on the same extraction.
+
+**PROVED conditionally.** The shell sector is the full invariant space just identified, because extending in the \(\Pi_j A_j\)'s already proves surjectivity of the restriction map from the reference polynomials. Thus (2483) at \(v=0\), the free rank theorem and (910) give a joint filtered linear isomorphism
+\[
+ \left\{\begin{array}{c}
+       \text{classical invariant polynomials modulo formal}\\
+       \text{Yang--Mills equations and their derivatives}
+ \end{array}\right\}
+   \ \xrightarrow{\ \sim\ }\ 
+ \left\{\begin{array}{c}
+      \text{physical field labels}\\
+      \text{modulo all separated spectators}
+ \end{array}\right\}.                                               \tag{2484}
+\]
+Use the substitution \(A(u,0;g)\) on the left, the free polynomial identification, then \(U_r\) at one fixed \(r\) on the right. For every fixed \(g\) this respects inclusions, the unit, reality and orthogonal rotations. Moreover it is **realizable by mixing in (2482)**. At a fixed cap the desired linear map from the off-shell reference space to the physical quotient is onto, with kernel the invariant equation subspace above. The actual reference projection to that quotient is also onto. Precompose the latter with a real signed-equivariant automorphism taking one kernel to the other and inducing the desired quotient map. For existence, split both surjections by averaging over signed permutations and conjugation. The two complementary images are isomorphic, so their kernels are isomorphic too. To see cancellation on real spaces decompose by invariant orthogonal complements into irreducible summands. The multiplicity of a real irreducible \(W\) is the dimension of the intertwiner space from \(W\) divided by the real dimension of its endomorphism algebra, since every nonzero map between irreducibles is invertible. Thus multiplicities subtract. Extend the kernel isomorphism and the prescribed quotient change on the complements complex linearly. This gives the automorphism, hence the claimed implementation by linear combinations of the same bare polynomial list, on every fixed cap simultaneously in any word. Compatibility across caps is asserted on the physical limit. The construction of the signed maps does not assume that uncorrected rotations of the raw polynomials descend to the physical quotient.
+
+**ARGUED, boundary of (2484).** There is no ordinary pointwise product on the right in (2484). The algebra calculation was on the left. In particular (2484) does **not** say that the fixed-scale map intertwines all ordinary derivative relations with the uncorrected classical coefficients. For example the conserved stress uses a scalar trace which has a nonzero pair at short distance by (814), whereas the unmodified classical stress is traceless. The running derivative has the free limit (914). Changing the nonzero \(g\) used in the coordinate substitution would have given exactly the same vector-space conclusion. Thus even a filtered identification that incorporates every classical equation as a kernel cannot *determine* the physical coupling. The current computation (2335) addresses a different question. The all-orders test on the correlations and operator expansion remains necessary.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Weight, interpolation, derivative-budget and transpose identities of (2479)–(2484). The group proof, linear algebra and choice of field mixing are by hand. Files `scratch/JetGrid.lean` and `scratch/JetGrid.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 2.45 1.88 2.26. Command `~/.elan/bin/lean -j1 -M 4000 JetGrid.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.JetGrid.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.JetGrid.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXII · Find every independent constant-parameter conservation law at the free end
+
+**ARGUED.** There is another way to organize the tests of (2221), (2293). Replace a list of possible corrections at the next cap by the *relations over the polynomial ring of translations*. This asks which of the numerous apparent choices of a derivative can actually be different, the problem we encountered already in (2319). We shall also need a measurement on this quotient that kills no nonzero multileg symbol. Here is a small algebraic model supplying both.
+
+### CCCLXXII.1 Three or more strengths
+
+**PROVED by hand, unreviewed.** At the free end, complexify as at (2222) and (2294), and put \(P=\partial\) for total translation. In fixed leg number \(b\), keep the legs ordered with free color indices first. A plus jet of order \(j\) can be read on the wave with momentum \(X(u,v)\), polarization \(S(u)\). A minus jet uses \(S(v)\). This gives precisely the polynomials homogeneous in \(u,v\) of degrees \(j+2,j\), respectively \(j,j+2\). Indeed the map intertwines, is nonzero on a repeated null derivative of a polarized strength, and (2222)'s dimension argument works in every degree. Thus on many legs we have a component of the polynomial algebra
+\[
+  R=\mathbb C[u_{ia},v_{ic}:1\le i\le b,\ 0\le a,c\le1],\qquad
+               P_{ac}=\sum_{i=1}^b u_{ia}v_{ic}.                    \tag{2485}
+\]
+Here the entries of \(P\) are written after the invertible coordinate change in (2294). The component is specified by one degree difference \(+2\) or \(-2\) at each leg. Symmetric products mean simultaneous permutation invariance of the direct sum over ordered signs with its color factors. Impose also color invariance. These identifications include all the free labels by CLVI.4. In particular the quotient by the four derivatives can be taken before the differences and invariances. For the differences use the grading, for the invariances use the averaging projection. The polynomials \(P_{ac}\) are fixed by each operation.
+
+For \(b\ge3\), **the module is free over \(\mathbb C[P]\)**. Also \(R/(P)\) is reduced. To prove this give weight two to the four variables on leg one, weight three to \(u_{20},v_{21},u_{31},v_{30}\), zero to all others. Compare monomials by total degree, then weight, then lexicographically. The leading monomials for the two diagonal entries are on leg one. For the two other entries they are on legs two and three. These four leading monomials are squarefree and pairwise disjoint. Every monomial has a unique expression as powers of these four times a monomial divisible by none. Replacing just the four powers by powers of the corresponding polynomials gives a triangular basis, with diagonal one in each finite degree. This proves freeness and identifies the initial monomials of the ideal. The remainder of any nonzero class has leading monomial divisible by none. Its powers have the same property of their leading monomials, proving reducedness. Freeness on the selected components can be seen without preserving this particular basis. Lift a homogeneous basis of the quotient by \(P\) to the original space. Any such lifts are a free basis, by induction on degree for spanning and the dimensions of the triangular basis for independence. Choose the lifts in degree differences and equivariantly for the compact symmetries by averaging a section, including rotations acting on the four translations. This gives the assertion on the indicated sectors.
+
+**PROVED.** For a fixed nonzero null direction \(X=X(l,w)\) set \(p_i=X\cdot X(u_i,v_i)\) and let \(\epsilon_i=\pm1\) be arbitrary. Then
+\[
+            \sum_i\epsilon_i p_i^2
+       \quad\text{is a nonzero divisor on }R/(P),\qquad b\ge3 .   \tag{2486}
+\]
+This assertion concerns a commutative polynomial quotient, including possible different components of the zero set. Here are details avoiding a smooth-point assumption. If it kills a nonzero class \(f\), choose a domain quotient in which \(f\) survives. Indeed take an ideal maximal disjoint from \(1,f,f^2,\ldots\), possible by reducedness and the union of chains. It is prime by multiplying expressions for powers in two strictly larger ideals. Pass to its fraction field. Write \(U,V\) for the two matrices with the respective spinors as columns. Their rows are mutually perpendicular in the bilinear sense \(UV^\top=0\). Enlarge the two row spaces if necessary so their dimensions \(a,c\) are both positive, at most two and \(a+c\le b\), still mutually perpendicular. If one space is zero add a vector in the annihilator of the other, repeating if necessary. One can deform the rows in these spaces to full ranks \(a,c\) by straight interpolation to spanning pairs. The original \(f\) is still nonzero over the rational function field of this interpolation. Thus the asserted quadratic must vanish there.
+
+It must then vanish on every pair of these ranks with mutually perpendicular rows, over that field. Indeed make independent invertible changes of the two row pairs and an invertible change of the \(b\) coordinates paired with its inverse transpose on the other side. With indeterminate matrices, \(f\) is still nonzero, by specialization to the identity. The quadratic must vanish identically in these parameters and hence at every invertible specialization. These transformations are transitive: take a basis adapted to the first row space inside the annihilator of the second, then change the generating pairs within the two spaces. But after choosing row coordinates to read \(p_i\) as a common nonzero constant times a product of first entries, the first rows may be any nonzero perpendicular \(x,y\). They extend to the specified ranks by first extending \(x\) in the annihilator of \(y\), then \(y\) in the annihilator of that extension. Take \(x\) all ones, and \(y\) supported on two entries of equal sign with opposite values. This contradicts the alleged vanishing. The assertion applies coefficientwise with color and also on all the ordered sectors. It only uses \(b\ge3\).
+
+### CCCLXXII.2 Two strengths
+
+**PROVED.** Write \(s=k+2\) for the spin at \(k\) derivatives. The generators modulo translations consist of the two same-sign traces and the following list. In each case the generating weight is \(s+2\), and each indicated relation is freely generated at weight \(s+3\). Here a relation means a relation on the *formal polynomial module on generators*, so commutation of the translations is already imposed.
+ 
+| Signs | \(k\) | Generator | Relation |
+|---|---:|---|---|
+| \(+-\) | all \(k\ge0\) | \(C_s:[s,s]\), pseudo just when \(s\) is odd | divergence \([s-1,s-1]\) of the same parity |
+| \(++\) | 0 | \([4,0]\) | none |
+| \(++\) | even \(k\ge2\) | \(Y_s:[s+2,s-2]\) | divergence \([s+1,s-3]\) |
+| \(--\) | as for \(++\) | interchange the spin labels | interchanged |
+
+There are no relations on the traces. For the upper bound move all derivatives to either leg modulo total derivatives. With unlike signs only \([k+2,k+2]\) can occur in both lists, with multiplicity at most one. With like plus signs and \(k>0\), every lower coupling in the first spinor contains the determinant of the two \(u\)'s. Its product with any \(v\)-coordinate of either leg is zero modulo \(P\), by contracting \(P\) with the other \(u\) through the alternating form. There is a \(v\)-coordinate since \(k>0\). Only the top can survive, and moving the derivatives to the other leg gives the sign \((-1)^k\) on the polarized top after interchange. At \(k=0\) use the symmetric square in (2223). These arguments use the unique metric in color.
+
+Here and in what follows take any fixed nonzero normalization of the free currents, choosing \(Z^0\) and \(Y\) at the two spins of (2224), (2296). Explicitly use the respective two polarized strengths \(A,B\) of (2294), \(B=S(w)\cdot b\) on a minus leg and \(B=A\) for two plus legs, and use the polynomial
+\[
+ \sum_{j=0}^k c_j (L^j A)\cdot(L^{k-j}B),\quad
+ (j+1)(j+3)c_{j+1}=-(k-j)(k-j+2)c_j,\qquad c_0\ne0.              \tag{2487}
+\]
+The current parity follows by \(c_{k-j}=(-1)^k c_j\), directly by reversing the recurrence. These are nonzero by the two-wave test with variable derivative momenta, including the equal-sign symmetrization. They are primary by (2297) and hence independent modulo total derivatives by the positive jet metric there. They are conserved. Indeed on two waves write \(x=[l,u_1],y=[l,u_2],z=[w,v_1],t=[w,v_2]\). The common factor before the polynomial in \(xz,yt\) is \(x^2t^2\) or \(x^2y^2\). Contracting one index of each kind with total momentum applies, up to a common factor, \(\partial_x\partial_z+\partial_y\partial_t\), and the recurrence cancels consecutive terms. This is (2295) with the Euler normalization changed to the actual degrees. The two-generator assertion at the exceptional weights follows from the same polarization and the traces.
+
+No further relations are needed. Each displayed divergence on an independent generator gives independent polynomial relations: the formal symbol on relation parameters at a nonzero momentum multiplies their spinor polynomial by the corresponding bilinear form, an injective operation. Different generators use different formal slots. For the dimension comparison record \(t\) per derivative, omitting weight four. One leg has series
+\[
+        A(t)=\sum_{j\ge0}(j+1)(j+3)t^j=(3-t)/(1-t)^3 .
+\]
+For mixed signs the series times \((1-t)^4\) is \((3-t)^2/(1-t)^2\), with constant nine and coefficients \((k+3)^2-(k+1)^2\) at \(k\ge1\). These are precisely generator minus relation. For equal signs the corresponding identity is
+\[
+ \frac{(1-t)^4}{2}\{A(t)^2+A(t^2)\}
+     =6+\sum_{j\ge1}
+       \{(2j+5)(2j+1)t^{2j}-(2j+4)(2j)t^{2j+1}\}.                 \tag{2488}
+\]
+The symmetric square count on the left separates off identical basis entries. The scalar identities follow by differentiating the geometric series, or clearing denominators using the checks below. Passing to all weights by multiplying by the four-variable series proves equality of dimensions with the module presented above. Generation follows by induction on weight from the quotient. This proves the presentation. As throughout, include the unit separately with all its first derivatives zero. There are no one-leg singlets.
+
+**ARGUED.** This answers a question about the comparator only. A missing row of the free derivative matrix can acquire a nonzero image as soon as there is interaction. Rank at a degenerating limit gives no upper bound on this new image.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Dimension polynomials after clearing denominators, order and weight arithmetic in (2485)–(2488). The representation, freeness and nonzero-divisor arguments are by hand. Files `scratch/TwoWaves.lean` and `scratch/TwoWaves.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 1.58 1.74 2.07. Command `~/.elan/bin/lean -j1 -M 4000 TwoWaves.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.TwoWaves.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.equalEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoWaves.monomials' does not depend on any axioms
+'R2456.TwoWaves.differenceWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Elementary power, weight, commutator and sign identities only. The pair check in this first pass uses factorized entries and is unnecessary. Unused-binding linter warnings in the log. Files `scratch/ChargeSymbol.lean` and `scratch/ChargeSymbol.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 1.64 1.62 1.90. Command `~/.elan/bin/lean -j1 -M 4000 ChargeSymbol.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.ChargeSymbol.scalarKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.euclideanPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.spinCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXIII · Read a free charge and a classical interaction with the same two-wave test
+
+**ARGUED.** A useful check on an attempt to measure all the new columns is to calculate what the classical Yang–Mills equations predict in the same quotient. It would be circular here to start by identifying a quantum current with the covariant differential polynomial. Instead we shall have two different constructions, each with a consistency equation. This section gives the classical one. All momenta in it are parameters of *complex polynomial jets*. In particular none of the arguments assume observable gluons or even a scattering theory.
+
+### CCCLXXIII.1 A flux on one strength
+
+**PROVED by hand, unreviewed.** For any conserved free bilinear vector \(J_\mu\) with fixed external tensor parameters write \(J_\mu(p,a;q,b)\) for the cross coefficient on two potential waves \(a e^{p x},b e^{q x}\), after removing the exponentials. Use the ordinary strength \(p\wedge a\), the color metric and the bilinear dot product. For \(p\ne0\), \(p^2=0\), the space \(E_p=p^\perp/\mathbb C p\) has a nondegenerate pairing inherited from the dot product. Suppress the color identity. There is an operator \(Q_J(p)\) there such that
+\[
+ \boxed{\quad
+ J_\mu(p,a;-p,b)=2p_\mu\,(Q_J(p)a,b),\qquad
+                Q_J(-p)^\top=-Q_J(p).
+ \quad}                                                           \tag{2489}
+\]
+Moreover the outward flux on an elementary field replaces its evaluation \(p\wedge a\) by \(p\wedge Q_J(p)a\), with *exactly* this normalization. On jets differentiate, and on products use the derivation.
+
+To see parallelism to \(p\), vary \(q\) on the punctured null cone through \(-p\), extending \(b\) in \(q^\perp\). Such an extension is obtained by subtraction along a fixed vector of nonzero pairing with \(-p\). All tangents in \(p^\perp\) occur by solving one scalar equation with a nonzero partial derivative. Differentiate \((p+q)\cdot J=0\). Reversal of the waves gives the transpose law. This proves existence and uniqueness in (2489).
+
+Here is a distribution calculation of the flux which avoids an integral of high degree at each spin. The strength covariance after (812) is the two exterior derivatives in the two slots of the diagonal potential kernel
+\[
+                  D(x)=\frac1{4\pi^2 |x|^2}.
+\]
+Indeed its mixed second derivatives off zero are the negatives of \((-2\delta_{ij}|x|^2+8x_ix_j)/(4\pi^2|x|^6)\), giving exactly the reflected product after antisymmetrization. We have \(-\Delta D=\delta_0\), by harmonicity and the small sphere flux with area factor \(\omega\). This use of a scalar potential kernel is a free contraction rule only. For a field component \(\alpha\beta\) at zero set
+\[
+ b(q)=-q_\alpha e_\beta+q_\beta e_\alpha,\qquad
+ W_\mu(q)=J_\mu(p,a;q,b(q)).
+\]
+The minus is from differentiating the other slot. Thus the contraction with a remaining exterior wave is \(e^{p x} W_\mu(\partial_x)D(x)\). The polynomial \((p+q)\cdot W(q)\) is \(q^2 H(q)\) since it vanishes for null \(q\). For instance divide in one coordinate by the monic quadratic and use its two distinct roots on an open set of the other three. Consequently its distributional divergence is \(-e^{p x}H(\partial_x)\delta_0\), with total integral \(-H(-p)\). This is the flux on any centered sphere, by a cutoff equal to one inside the sphere and the ordinary divergence identity in the exterior. Differentiating the polynomial equality at \(-p\) gives \(W_\mu(-p)=-2p_\mu H(-p)\). Equation (2489) now gives the claimed action. The calculation is unchanged by a distribution supported at zero added to the current, whose divergence has zero total integral.
+
+The same computation with the inserted point varied inside a fixed surface differentiates the output, since the flux may be recentered there by conservation. The proof of the Wick derivation at CCCXXXI.3 applies at all these spins. A double contraction is independent of the radius and scales with a strictly negative exponent, and the regular term vanishes at radius zero. The single-contraction operator on arbitrary exterior jets is determined on waves by (2485). More explicitly its homogeneous degree follows by Taylor expansion at the shrinking sphere, keeping the exponent zero by independence of radius. This also shows that (2489) applies to the top free coefficient of the measured product at the center. A curl \(P^\nu K_{\nu\mu}\) with \(K\) antisymmetric has \(Q=0\) by (2489).
+
+### CCCLXXIII.2 The symbols for all spins
+
+**PROVED.** Contract away one index of each kind in the currents of (2487), using the rule (2295) with \(-1/(2ij)\) for degrees \([i,j]\), leaving a vector with the remaining polynomial parameters \(l,w\). This is normalized by multiplication back with \(X(l,w)\). Put \(p=X(u,v),\ \lambda=X(l,w)\cdot p\). There are two lines in \(E_p\), labeled by strengths \(S(u)\) of sign plus and \(S(v)\) of sign minus. They are null and paired nondegenerately. To see this, in spinor coordinates use potential representatives \(u\otimes v'\) and \(u'\otimes v\) with the respective determinants nonzero. They lie in \(p^\perp\), are null with nonzero mutual product by (2294), and the two wedges have just the indicated chiralities. Scale the determinants to normalize the electric components to \(S(u),S(v)\). The factors required are constants independent of \(u,v\), by the alternating contraction in the opposite spin factor or simply by equivariance on independent pairs. The mutual product is then a fixed nonzero constant.
+
+With the listed normalizations of the waves and some nonzero constants \(\alpha_s,\beta_s\) depending on the fixed normalization of each current, (2489) gives
+\[
+ \begin{array}{ll}
+ Q_{C_s}(p)=\alpha_s\lambda^{s-1}
+                         \operatorname{diag}(1,(-1)^s),\\
+ Q_{Y_s}(p):\quad +\mapsto
+           \beta_s[l,u]^{s+1}[w,v]^{s-3}\, -, \qquad -\mapsto0 .
+ \end{array}                                                       \tag{2490}
+\]
+These are maps on **wave data**. Thus the second charge on a **label** of minus sign produces a label of plus sign. The other chiral charge is reflected. For proof evaluate \(X\cdot J\) on opposite momenta. In (2487) the sum on the derivative factors is a nonzero multiple of \(\lambda^k\) since the signs of the recurrence alternate. Equal-sign polarization adds the equal contribution since \(k\) is even. The two strength factors give a nonzero constant times \([l,u]^2[w,v]^2\) or \([l,u]^4\), using \({S(l)}\cdot S(u)=-2[l,u]^2\) and the sign for momentum reversal at fixed potential. Divide by \(2\lambda\) and by the nonzero mutual product of the two potentials in (2489). For the other diagonal entry reversing the signs in this evaluation exchanges the positions of \(p,-p\), multiplying the derivative factor by \((-1)^k\). This proves (2490) first when \(\lambda\ne0\), then everywhere by continuity. No value of the unspecified constants will be needed.
+
+Write \(q_J\) for the free operator on labels. If \(K\) is another such conserved vector, \(V_\mu=q_J K_\mu\) is a conserved free vector by translation commutation, and
+\[
+           Q_V(p)=Q_K(p)Q_J(p)-Q_J(p)Q_K(p).                      \tag{2491}
+\]
+Indeed apply the derivation on the two waves of (2489) and use the transpose law in its second slot. In particular the charge of \(q_{Y_s} Z^0\) at common \(l,w\) is a nonzero constant times \(Q_{Y_{s+2}}\) by the opposite diagonal entries of \(Q_{Z^0}\). Here \(Z^0\) also means the vector obtained by contraction with the parameter, and \(C_3=Z^0\). For \(q_{C_s} Z^0\) the charge is zero.
+
+### CCCLXXIII.3 First classical breaking
+
+**PROVED.** For a conserved free bilinear \(J\), take a gauge-invariant covariantization agreeing with \(J\) at zero coupling, for instance replace each derivative on a strength separately by a covariant derivative in the indicated order. Define \(D_J\) as the coefficient of \(e\) in its ordinary divergence restricted to the classical equations of (2350),(2483), **modulo free total derivatives**. In this definition use only extensions with first explicit correction cubic in the potential fields, as for that replacement. The restriction has zero constant term. It is a cubic at first order by (2483), including the effect of changing the legs. The class is independent of the chosen orders and of a change of lift with the same free on-shell bilinear. Indeed the difference of the two currents on the formal shell has constant coefficient zero, and its first variation differentiates by the free rule since the differentiated constant term is identically zero as a polynomial there. To justify that rule one can translate the polynomial jets and put the potential back in radial gauge about the new center. Radial gauge is obtained on formal jets by solving along each ray the transport equation starting at the identity, dividing the homogeneous coefficient of positive degree by its degree. Equivalently the radial derivatives of strengths at the center are the symmetrized covariant derivatives. The ordinary translation of an invariant is obtained by the covariant product rule and then (2483). This is polynomial at each weight and reduces to the free rule at \(e=0\). Thus the difference of the first variations is a free derivative.
+
+Here is a formula on three null waves summing to zero. At distinct leg labels let \(S_{jk}\) be the cross coefficient of the term linear in \(e\) of \(D^\mu F_{\mu\nu}\) on potential waves \(a_j,a_k\). It is a vector at \(q=p_j+p_k\), perpendicular to \(q\) by the divergence identity of (2483). Its contraction against \(a_i\) at \(p_i=-q\), including color, is symmetric in the three labeled waves. Indeed the negative first variation of \(\tfrac14 F^2\) is \(D^\mu F_{\mu\nu}\) up to a total derivative, by the product rule and invariance of the metric. Extract the coefficient linear in all three amplitudes of its order-\(e\) term, for which total derivatives give zero. Taking the variation in any one slot gives the same coefficient. This trilinear descends to \(E_{p_i}\) in every slot by the perpendicularity just proved. Denote it by \({\cal A}\). Then the polarized cubic on these waves is
+\[
+   \boxed{\quad D_J(1,2,3)=\sum_{i=1}^3
+         {\cal A}(1,\ldots, Q_J(p_i)a_i,\ldots,3).\quad}            \tag{2492}
+\]
+The arguments denote replacement of the wave polarization, retaining momentum and color. In particular the plus sign refers to the equation tensor \(+D^\mu F_{\mu\nu}\).
+
+Here is a verification which deals with the apparent zero denominator at exactly these kinematics. First allow small variations of the null momenta so \(P=p_1+p_2+p_3\ne0\). At order \(e\) and on each cross pair, add the potential wave \(-S_{jk}/q^2\). This solves the equation through first order in that pair by transversality. The waves can be taken with independent square-zero amplitudes to discard repeated labels. To evaluate the first variation of the divergence on this solution one need not compensate for its possibly large first variation of the free shell coordinates, since the constant term vanishes identically on the shell. The explicit cubic terms of the current are regular and are multiplied by \(P\) on taking the divergence. For a pair correction the contribution is
+\[
+                       -P\cdot J(p_i,a_i;q,S_{jk})/q^2 .
+\]
+Approach a triple with all momenta nonzero, where neither the three \(u\)'s nor the three \(v\)'s are *both* confined to lines, that is, at least one of the two sets spans its plane. Choose the first variation of \(P\) nonorthogonal to each momentum. This is possible since two nonparallel momenta already have tangent hyperplanes summing to the full space, and a finite union of proper hyperplanes does not cover it. Extend the potential polarizations smoothly in the perpendicular spaces. Then \(q^2=P^2-2P\cdot p_i\) has a simple zero. By (2489) the limit of this last fraction with its displayed sign is \((Q_J(p_i)a_i,S_{jk})\). This proves (2492).
+
+These tests suffice for equality of cubic classes. Indeed in the three-leg quotient (2485), if a nonzero coefficient survived, use the domain and deformation argument of (2486) to get ranks \((1,2)\) or \((2,1)\), by enlarging further if necessary. On each such stratum generic columns are nonzero with some nonparallel momenta. The test identities there are polynomial identities: the changes of basis in that proof parametrize the stratum over \(\mathbb C\), so clearing denominators gives identities over every extension field, by the elementary polynomial identity principle. For the section of a potential over a nonzero null column one can use either of the determinant charts in CCCLXXIII.2. This excludes the surviving coefficient. Color polarizations and independent ordered signs can be selected freely by polarization. In particular no assertion about reducedness of a quotient for two legs was used.
+
+**PROVED, consequence.** In the free derivative quotient,
+\[
+             q_J D_K-q_K D_J=D_{q_J K}.                            \tag{2493}
+\]
+The terms on different legs cancel in (2492); the terms on one leg give the order (2491). These actions descend since the charges commute with translations. Formula (2492) also shows that a zero charge gives a zero \(D\). In particular at \(K=Z^0\) the right side is zero for \(J=C_s\), and a nonzero scalar times \(D_{Y_{s+2}}\) for \(J=Y_s\), with the precise scalar in (2491).
+
+### CCCLXXIII.4 Nonvanishing without finding the cubic basis
+
+**PROVED.** Take all \(v_i=v\ne0\) and \(u_1+u_2+u_3=0\) with \(u_1,u_2\) independent. Choose three colors with nonzero bracket pairing. Then \({\cal A}\) on \(++-\) is nonzero, and has the same value on its cyclic moves at these momenta with the polarization conventions of (2490). Here are checks of both assertions. By (2350) the \(Z^0\) response on \(++-\) is four times (2275). The alternating spatial coupling of \(S(u_1),S(u_2)\) is nonzero since the two vectors are independent. The third strength is nonzero, and \(t\) identifies the two vector factors with the symmetric traceless tensors, so the response is nonzero as a polynomial in the external flag. Formula (2492) therefore forces the trilinear to be nonzero. The determinant-one map cycling the \(u_i\) exists since the third is minus the sum and the consecutive determinants agree. With the identity on the second spinor it preserves the trilinear by orthogonal covariance of the classical equation over the complex numbers. It preserves the normalized polarizations, and the color factor is cyclically invariant by the invariant metric. Symmetry in the complete wave slots gives the stated equality.
+
+Now apply (2492) to \(C_s\) at \(++-\), for \(s>2\). The charge sum is a nonzero common factor times
+\[
+              x^{s-1}+y^{s-1}-(x+y)^{s-1},\qquad
+                       x=[l,u_1],\quad y=[l,u_2].
+\]
+Choose \([w,v]\ne0\). For \(Y_s\) use three plus signs. The sum now gives the same expression with exponent \(s+1\), by cyclic equality and oddness of that exponent. Neither polynomial vanishes identically, by the coefficient of the monomial linear in \(y\). Since \(x,y\) vary independently, both tests succeed at every indicated spin. Reflection handles the opposite current. Thus every one of these \(D_J\)'s is nonzero modulo total derivatives. These are classical tests, not yet conclusions about the quantum derivative ranks.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Kernel product identity with four independent metric entries and sign arithmetic. The symbol and classical cubic arguments are by hand. Files `scratch/ChargeKernel.lean` and `scratch/ChargeKernel.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 1.32 1.55 1.86. Command `~/.elan/bin/lean -j1 -M 4000 ChargeKernel.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.ChargeKernel.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeKernel.coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXIV · Two independent polarizations remove the unknown current at the next spin
+
+**PROVED below by hand, conditional and unreviewed.** Under the hypotheses of (1111), (2229), (2242), (2292), with the normalization at (2275), there is a leading comparison at **every fixed spin**. Let \(J=C_s,\ s>2\), or \(J=Y_s\) of either sign, \(s\ge4\) even. Use \(J\) for the free vector current with its external indices, \(J_r\) for a lift of it in the normalized fields at length \(r\), and \(P=r\partial\) on physical labels. Project through weight \(s+3\) on the independent *multileg* columns modulo the chosen free derivative columns lifted by actual derivatives, as specified below. Then
+\[
+ \boxed{\qquad
+       \Delta_{J,r}:=\pi_{s+3}P^\mu J_{r,\mu}
+          =\frac{g_r}{4}\,D_J+o(|g_r|).
+ \qquad}                                                         \tag{2494}
+\]
+Here \(D_J\) is the entire classical class in (2492), not just its coefficient in a selected color sector. The class is nonzero by CCCLXXIII.4. The choice of lifts below fixes how to compare such columns. This argument gives another derivation of (2293) once the size relative to a power of \(r\) of the first breaking is known. It does **not** require (2293), the cap-seven rank test in (2319), or the coefficient (2335) to propagate to the other currents.
+
+### CCCLXXIV.1 Choose columns before taking derivatives
+
+**PROVED.** In the free presentation of CCCLXXII take all generators, using any real equivariant homogeneous sections on the multileg quotient (three or more strengths), with the lifts in their leg sectors. For example take orthogonal complements to derivatives in the free positive jet pairing. Add at each grade a basis of the derivative image, chosen by a real orthogonally equivariant linear section from that image to the formal differentiated generators. These choices can use invariant orthogonal complements; a basis of a summand means its entire representation. Include the unit once. Lift the generators into the physical filtration near zero by equivariant moving columns with the prescribed free limits, using (2229), the \(Z_r\) choice of (2242), the columns of (2275) for that cubic and, if desired, (2298) at six. Form the chosen derivative columns by the corresponding **actual** derivatives. On every fixed cap these are a basis with bounded inverse in the moving coordinates, by (914) and their free limits. Write \(\pi_m\) for the coefficient on the grade-\(m\) multileg generators only, dropping all lower grades. On a packet it includes the measurement by \(B_m\) of (921) at zero. At the free limit this is just taking a multileg class modulo translations.
+
+Here is the key exact vanishing. At grade \(m\) in an orthogonal type **other than a relation parameter of that grade in CCCLXXII.2**, for \(m\ge5\), we have
+\[
+                 \pi_m P^\mu W_\mu=0\qquad(W_\mu\text{ of cap }m-1).
+                                                                    \tag{2495}
+\]
+It suffices to consider the indicated component of a vector of inputs. In the corresponding free homogeneous problem the kernel of divergence consists just of curls. To check that statement lift a vector in the kernel to the polynomial module on generators, taking equivariant sections. Its formal divergence is a polynomial combination of the listed relations. No constant coefficient of a grade-\(m\) relation can occur by the type. Write all the remaining coefficients as sums of \(P^\mu\) times polynomials. Subtract from the lifted vector the corresponding components times those relations; this changes nothing in the free label space. In the polynomial module the new vector \(W\) has \(\sum P^\mu W_\mu=0\) identically. On a polynomial component of degree \(a\) differentiate this identity and use Euler's formula to get
+\[
+          (a+1) W_\mu=\sum_\nu P^\nu
+                    (\partial_{P^\nu}W_\mu-\partial_{P^\mu}W_\nu).
+\]
+This proves the curl assertion, also for \(a=0\). The unit has no such positive grade component.
+
+On the actual graded quotient lift a free basis of these curls by actual curls, still independent by the free limits. They are in the exact kernel by commutation of ordinary translations. Thus the rank is at most the free rank. The chosen independent derivative columns already give the free rank. This proves (2495), including for equivariant vectors with additional tensor parameters, by passing to each type. Only one implication for leading projections is being used. At a relation type it would in general be *false* to drop the translation term.
+
+For any \(J\) of (2494) one may change the lifted **vector** by \(o(1)\) so that
+\[
+                       P^\mu J_{r,\mu}=\widetilde\Delta_{J,r},       \tag{2496}
+\]
+where a tilde on a coefficient denotes its lift in the chosen generator columns. The coefficient \(\Delta_{J,r}\) itself is measured **before** this correction, and is unchanged by it. Indeed the divergence has free limit zero. At its weight \(s+3\) the relation parameters have spin \(s-1\), writing spin for half the sum of the two indices. There is no bilinear generator there of this spin. At smaller weights of matching inversion parity the only possible weight is \(s+1\): each strength costs two units of weight and supplies at most one unit of spin, a derivative costs one and supplies at most one. The unit is excluded, and one leg is absent. At \(s+1\) this forces a maximal spin bilinear. For \(C_s\) its possible generator \(C_{s-1}\) has the wrong reflection parity. For \(Y_s\) a corresponding flip at odd spin \(s-1\) is absent. There are no multileg labels at this lower weight and spin. Thus every remaining column is a derivative, including any allowed lower component. Subtract a preimage in the corresponding chosen vector columns, extracting one derivative in each monomial by symmetrization. The coefficients are \(o(1)\) with bounded preimage maps. This proves (2496). All corrections respect the parameter symmetries, although a corrected vector need no longer come from a completely symmetric tensor. For \(Z\) the definition gives \(\Delta_{Z,r}=g_r{\cal B}\), in the notation of (2242),(2275), hence exactly \(g_r D_Z/4\) by (2350). The two derivative columns there are the actual second derivatives, as allowed here.
+
+### CCCLXXIV.2 What translating the center can cost
+
+**PROVED.** Take \(m=s+5\). The parameters of \(J\) have type \([s-1,s-1]\) or \([s+1,s-3]\) or its reverse, and those of \(Z\) have type \([2,2]\). In their product retain all components **except** the joint highest one, meaning that we drop the component obtained by symmetrizing all left indices together and all right indices together. Write \(E\) for this projection onto the complement. In the diagonal case the highest is \([s+1,s+1]\); in the first flip case it is \([s+3,s-1]\). Every possible relation parameter at \(m\) has spin \(s+1\), so among these tensor parameters only the joint highest could contribute one. This is why the two flags must be independent before projecting. For any equivariant vector \(W\) of cap \(m-1\) depending on these parameters we have
+\[
+                            E\pi_m P\cdot W=0                       \tag{2497}
+\]
+by (2495). The projections are in the parameter indices and in the label coordinates respectively, and the statement applies after integrating over rotations or a sphere. If reflection exchanges the chiralities, include the two together.
+
+We need (2497) on a packet derivative and on a change of its center. For a uniformly bounded normalized packet \(X\) on fixed scaled compacts off collisions, the calculation behind (2278) gives
+\[
+ \begin{split}
+ \pi_m\partial^{\rm tot}_b X
+       &=\pi_m P_b B_{m-1}(X;0)+O_\epsilon(r^{1-\epsilon}),\\
+ \pi_m X(\,\cdot+x)-\pi_m X
+       &=\sum_{j=0}^{m-1}\pi_m
+           \frac{(x\cdot P)^{m-j}}{(m-j)!}
+             (B_j-B_{j-1})(X;0)+O_\epsilon(r^{1-\epsilon}).
+ \end{split}                                                       \tag{2498}
+\]
+Here translations are in scaled units, \(x\) is bounded, and on each right-hand label \(\pi_m\) just reads the coefficient. For clarity, expand at the old center through \(m\) against the fixed probes of (921) with their positions translated oppositely. In fixed norms each stratum costs \(O_\epsilon(r^{j-\epsilon})\). Taylor expand its translated field through \(m-j\); the error on the fixed probes costs \(O_\epsilon(r^{m+1-\epsilon})\) by smoothness. The expansion error against translated or first differentiated fixed probes has that same bound, by the fixed-exterior estimate used in (2278), including for the compact translates. Recover labels by the fixed inverse, then convert to the moving frame at cost \(O_\epsilon(r^{-m-\epsilon})\), splitting the losses. Only terms of full output weight remain. Differentiation of a common translation at zero gives the first formula, using also \(B_{m-1}=\mathcal L_{m-1}B_m\). This reasoning uses no assumption that moving coefficients at different centers are identical. After contraction and integration so the result is equivariant in the two parameter sets, every principal term in (2498) is killed by \(E\), since it has at least one actual derivative.
+
+### CCCLXXIV.3 A single sphere identity
+
+**PROVED.** Use both corrected vectors (2496), with their two independent external flags suppressed. Define \(q_{J,r}\) on a point label \(B\) by the packet \(\int_{|n|=1} n_a J_{r,a}(n) B(0)\,dS\); outer measurement and cap are indicated separately. Ordinary area measure is meant. Then
+\[
+ E\pi_m\{q_{J,r}\widetilde\Delta_{Z,r}
+          -q_{Z,r}\widetilde\Delta_{J,r}\}
+                       =O_\epsilon(r^{1-\epsilon}).                \tag{2499}
+\]
+In the first term move the derivative on the central \(Z_b\) to the whole packet minus the derivative on the outer \(J_a\). The former term drops by (2497)–(2498), up to the stated error. On the latter use
+\(\int n_a\partial_b J_a=\int n_b\partial_a J_a\)
+inside the measurement with \(Z_b(0)\). Their difference is a tangential rotation integrated on the sphere; the center and the exterior probes are held fixed during this integration. This leaves
+\[
+                -\int n_b\widetilde\Delta_{J,r}(n) Z_{r,b}(0)\,dS.
+\]
+Translate the two slots by \(-n\) using the second formula of (2498), now integrating the equivariant vector coefficients including the powers of \(n\) before using (2497). Replace \(n\) by \(-n\); the sign of the normal cancels the displayed minus. This gives the second term of (2499) with the required equality. Every sphere has a fixed positive scaled clearance. There was no zero-radius limit in this argument, nor an estimate of the charge of an arbitrary product divided by a vanishing quantity.
+
+At the free end the corresponding equation holds on replacing the two coefficients by \(D_Z,D_J\). Indeed (2493) applies with independent parameters. For diagonal \(J\) the bracket is zero, and for a flip its symbol in (2491) is a product of the polarized power in (2490) with the square of a momentum component for the **other** flag. These parameters are already jointly symmetric on the left and on the right, because on a given leg they pair only with copies of the same \(u\) and the same \(v\). Formula (2492) thus gives zero under \(E\) in all cases.
+
+### CCCLXXIV.4 Why dropping the highest component loses no information on the unknown
+
+**PROVED.** On the multileg quotient at grade \(s+3\) with the indicated \(J\) parameters, the following linear map is injective:
+\[
+                          F\ \longmapsto\ E q_Z F .                 \tag{2500}
+\]
+Here \(q_Z\) is free and the output in grade \(m\) is read modulo translations. It preserves the leg sectors and on an ordered sector is multiplication, up to a common nonzero scalar, by
+\[
+            M(l',w')=\sum_i\epsilon_i[l',u_i]^2[w',v_i]^2,
+\]
+by (2490). We must prove more than (2486), since one summand of the tensor product has been thrown away.
+
+Suppose some coefficient of \(F\) survives and \(E(M F)=0\). Take a color coordinate with that property. Pass to a domain, deform, and use indeterminate changes of coordinates exactly as in (2486). One may enlarge to maximal possible ranks, namely \((2,1)\) or \((1,2)\) at three legs and \((2,2)\) above that. In the field obtained, \(F\ne0\) and the separated tensor \(M\otimes F\) must be jointly symmetric. On the stratum with first rank two the quadratic in \(l'\) after some fixed specialization of \(w'\) has rank two. Indeed to see the nonzero polynomial minor take three left columns \(u_1,u_2,-u_1-u_2\) with the first pair independent and equal nonzero right columns. If both ranks must be two, add a fourth column with left zero and right independent, using zero columns thereafter. With nonzero right pairing the binary quadratic up to a nonzero scalar is
+\[
+              a x^2+b y^2+c(x+y)^2,\qquad a,b,c\in\{1,-1\}.
+\]
+Its determinant is \(ab+ac+bc\), either \(3\) or \(-1\). Thus the minor is nonzero at generic coordinates of that rank, by the transitivity argument. The other three-leg stratum works on the right instead.
+
+Now specialize the other flag of \(F\) on the corresponding side to leave a nonzero symmetric tensor in the side with this rank-two minor. The degree there is positive for all the currents considered. Full symmetry of a nonzero product of a binary quadratic with a tensor of positive degree would force the quadratic to have rank at most one. Indeed contract all but one index of the second tensor to obtain a nonzero vector \(v\). Symmetry exchanging its remaining index with a quadratic index gives \(M_{ij}v_k=M_{ik}v_j\), so each row is proportional to \(v\). This contradicts the minor. This argument works after taking the other-side specializations independently because joint symmetry on that side was not needed. Reducedness and the domain construction exclude any surviving coefficient. This proves (2500).
+
+**PROVED, conclusion of (2494).** On the fixed finite spaces of these parameter arrays, (1111) gives operator-norm convergence for each of the two projected sphere operations in (2499) to its free operation on the quotient, using (2496) and the chosen columns. At the free point the sphere action on a Wick label is exactly the derivation of CCCLXXIII.1 and has the indicated output weight. In particular the map on \(\Delta_{J,r}\) is bounded below uniformly for small \(r\), by (2500) and compactness of the finite-dimensional unit sphere. Subtract \(g_r/4\) times the free equation from (2499) and use \(\Delta_{Z,r}=g_r D_Z/4\). The right side now has norm \(o(|g_r|)+O_\epsilon(r^{1-\epsilon})\). By (2292) this is \(o(|g_r|)\), proving (2494). Even a subsequence with \(|g_r|\gg r^{1/2}\) would suffice for the rank implication, and one is supplied already by (2242). This proves the asymptotic without first assuming the size of the other breakings or estimating the bracket with a higher current.
+
+**ARGUED.** The effective change of question was to ask for the part that a *next* conservation law cannot reach. The three-leg split and the loss of one summand are material. Testing only parallel flags would measure just the summand discarded here. The proof would also fail if the symbol of \(Z\) on three constrained momenta had collapsed to a single square in both spinors.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Rank-two minor, projection weights, sign and degree arithmetic of (2494)–(2500). The charge identity, limiting argument and rank assertions are by hand. Files `scratch/PolarizedFlags.lean` and `scratch/PolarizedFlags.log`. The remote and local SHA-256 agreed. Preflight reported 77% free and load averages 2.65 2.03 1.99. Command `~/.elan/bin/lean -j1 -M 4000 PolarizedFlags.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.PolarizedFlags.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.des' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PolarizedFlags.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXV · Remove the projection and measure the dimension shifts
+
+**PROVED below, conditional, by hand and unreviewed.** Continue under the assumptions of CCCLXXIV and the Ward estimates through (2248), with \(h=1/T,\ e_r=g_r/4\) **signed**. The claims about dimension shifts here use (2335). For every listed higher current the lift can be chosen in its original tensor type, with vanishing measured centered special action, so that its **ordinary divergence**, without a projection or any correction vector as in (2496), satisfies
+\[
+      \frac{P\cdot J_r}{e_r}\longrightarrow D_J^0 .                 \tag{2501}
+\]
+Here \(D_J^0\) denotes the free primary representative of (2492) and convergence means all the coordinates through that cap in the moving frame. Consequently it holds also inside all the compact separated readings with any other fixed bounded inputs in their respective frames. The resulting dimension shift can be expressed by positive norms alone. Write \(d=s+2\), and \(a_\mu\) for the constant tensor intertwiners defining the divergence, so for a relation parameter \(\eta\) it is \(\sum_\mu P_\mu J_r(a_\mu\eta)\). Use the real component spaces, or the Hermitian convention on their complexifications. With the free primary norms of (2339), for every nonzero \(\eta\),
+\[
+ \begin{split}
+   {\bf D}^c_{r,d} J_r&=(d+\zeta_J)J_r+o(h),\\
+   \boxed{\qquad
+     \frac{\zeta_J}{e_r^2}\longrightarrow
+       \frac{\|D_J^0(\eta)\|^2}
+            {2\sum_\mu\|J(a_\mu\eta)\|^2}>0 .
+         \qquad}                                                   \tag{2502}
+ \end{split}
+\]
+The scalar in the first line is the coefficient of this current along its own column, so the remainder excludes this column. The ratio is independent of the parameter by invariance or by the formula. Neither conclusion is uniform in spin.
+
+### CCCLXXV.1 A primary column at every spin
+
+**PROVED.** Put \(k_d=r^{-1}{\bf K}^c_{r,d}\). For \(C_s\) the whole type of \(J_r\) through grade \(d\) consists of the current and the maximal-spin derivatives of \(C_t\) for \(2\le t<s\) of the same parity as \(s\). For \(Y_s\) it consists of that current and the maximal-spin derivatives of the corresponding equal-sign generators starting at spin two, including the \([4,0]\) or reflected generator. Indeed the spin is \(d-2\). There is no room to lose a spin in a Clebsch–Gordan product, to use an extra strength, or to use a lower weight. Each lower generator gives its symmetrized top gradient with multiplicity one, and no divergence relation can remove this spin. Reflection distinguishes the true and pseudo diagonal cases.
+
+The only possible output of \(k_d\) on this type has weight \(d-1\) and spin \(s-1\) by inversion and the spin bound. Both spinor labels decrease by one. Multiplicity of the parameter coupling is one. The list in the target is precisely the lower-generator list just given, now differentiated one time less. In particular for a diagonal current the putative primary of spin \(s-1\) has the wrong parity, and in the flip tower the corresponding odd primary is absent. At the free limit lowering on the derivative columns is injective by the positive adjoint argument of (2297). It is thus onto this list of reduced maps. The free current itself lowers to zero. By (1111),(1127) and the free flux action in CCCXXXIV.1, the same finite square matrix on derivative columns is invertible for small \(r\). Add a unique \(o(1)\) combination of those columns to kill \(k_d J_r\) exactly. All choices are by intertwiners and commute with the real structure. Use these columns as the lifts in (2494), with no correction (2496) in the definition of the divergence. At spin three the list is empty. At the first flip the choice agrees with (2298).
+
+We claim that the dilation has the first line of (2502). We give the accuracy argument because mere convergence of the dilation matrix to its free value here would not be enough. Use the fully equivariant version of the calibrated frames constructed at (2229). The matrix of \(k_d\) in these frames has log derivative \(o(h)\) by the compact coefficient assertion of CCXXXVI.4. The normalized stress in the sphere uses the two traceless multipliers of (2229) and the trace with derivative \(O(T^{-2+o(1)})\) by (1470). More explicitly the compact coefficient assertion applies to the fixed-probe map in (1127) with scaled positions on a fixed sphere; center and angular integration commute with the estimates. The derivative-column matrices in this argument also have log derivative \(o(h)\) by (1444). Thus the change to the column just constructed retains this property by finite inversion. By (1443), the physical log derivative of that column agrees with \({\bf D}^c_{r,d}J_r\) up to \(o(h)\) in moving units. Indeed the comparison on the top block has zero \(1/T\) coefficient, and a lower-weight label of this type is impossible. For a change of frame which includes lower components, the statement here uses just the top block followed by this type argument.
+
+Now differentiate \(k_d J_r=0\) in fixed physical variables. The derivative of \(1/r\) multiplies zero. The physical radius derivative of the flux is the centered trace on the sphere times its conformal weight, as in CCCXXXIV.2. It is \(O(h)\), and actually \(o(h)\) on the possible output just described. On division by \(h\), (909),(1111) give the free product with one extra action scalar. The chiral degree (number of plus minus number of minus strengths) is conserved in free contractions and Taylor expansions. The maximal-spin output has just the input degree, which is zero on the diagonal and \(2\) or \(-2\) on the other towers. An additional action scalar changes it by \(2\) or \(-2\), so the limit vanishes. We conclude \(k_d{\bf D}^c_{r,d}J_r=o(h)\). Inverting on the derivative columns gives precisely the first line of (2502), with \(\zeta_J=o(1)\) by the free limit.
+
+### CCCLXXV.2 The lowering of the whole divergence
+
+**PROVED.** Write \(B_r=P\cdot J_r\), an actual field of cap \(d+1\), with its relation parameters understood. Then
+\[
+       k_{d+1}(v)B_r(\eta)
+           =-2\zeta_J J_r(a_v\eta)+R_r(v,\eta),\quad
+       R_r=O(h),\qquad \pi_J R_r=o(h).                              \tag{2503}
+\]
+Here \(\pi_J\) selects the current in the parent grade. Apply the singleton proof of (2345) at cap \(d\), now before the final projection. In detail, center at zero with \(J_r\) at bounded \(x\), put \(m=d\) in (2248), and extract the linear coefficient in the fixed-probe Taylor polynomials. The centered action at the translated slot is zero. The displacement term is quadratic. The rotation and dilation give
+\(2 A_J(v e_\mu^\top-e_\mu v^\top)-2v_\mu{\bf D}^c_{r,d}\)
+on the coefficient in direction \(\mu\), where \(A_J\) denotes the representation derivative. On the other side one obtains \(k_{d+1}(v)P_\mu J_r\). The outer projection through \(d\) is redundant on this parity. To justify extraction exactly as in (2345), use the strata of (921), Taylor each through the output cap minus its weight against the fixed probes, and bound the remainder in moving units by \(O_\epsilon(r^{1-\epsilon})\) using (911). On the input to \(k_{d+1}\) use cap \(d+1\). For the displacement term the projected Taylor expansion of a derivative at cap \(d\) has no negative powers of \(x\); its constant and higher terms cannot affect this linear coefficient. In particular the top input of weight \(d+1\) alone costs \(O_\epsilon(r^{1-\epsilon})\) on projection through \(d\), by fixed-probe smoothness. Finite polynomial norm equivalence on a ball transfers the \(O(h)\) bound.
+
+After contraction with \(a_\mu\) the free rotation and engineering dimension cancel, by applying the same commutator to the free conservation law. In the current projection the error of (2248) is \(o(h)\). In fact on every compact part of the divergence integrals in its proof the term divided by \(h\) has one additional action scalar in the limiting Wick products, including the projected subtractions. The same chiral selection just used makes the projection zero. The end bounds in CCCXXXIII.2 after division are integrable, with the little and large boundary errors made \(o(h)\) by slack in the exponents. This argument is uniform in the singleton translations just used. Using the first line of (2502) proves (2503).
+
+For (2501), use the multileg primary sections in (2494). All primary representatives exist uniquely in the free orthogonal complement of the derivative image by the adjoint rule after (2297). They may be chosen by leg and sign content. Write \(B_r\) as its lifted multileg generator part plus a combination of the chosen derivative columns, including any lower terms, as in the proof of (2496). The former is \(e_r D_J^0+o(|e_r|)\) in moving coordinates by (2494), and its whole special image is \(o(|e_r|)\) by free primarity. Lowering on the derivative columns is injective at the limit **even with the current component removed**. To check this, at the free point group the formal monomials by starting generator. Lowering preserves each generated module by the differentiated primary formula, since it commutes through a derivative at the cost of rotation and dilation on the starting space or its descendants. A primary \(J\) output could thus only arise from a derivative of \(J\) itself. In the indicated relation type the only such derivative is its free divergence and is identically zero. Lower grades do not reach the current either. Injectivity before deletion follows again from the adjoint rule, and the same limit holds on the lower columns in the cap-\((d+1)\) matrix by the free centered flux identity. On deleting that component, (2503) has size \(O(h)=o(|e_r|)\) by (2292). Invert the bounded-below map. The entire derivative-column part of \(B_r\) is \(o(|e_r|)\), proving (2501).
+
+### CCCLXXV.3 A shorter norm argument, including the sign
+
+**PROVED.** This also checks the method used for the first flip in CCCXLII. Use a unit separation \(n\) and reflection \(R_n\) on the second label, including the tensor action, with complex conjugation on the first test if needed. Insert \(\overline{B_r(\eta)}(0)\) and \(J_r(a_i R_n\eta)(x)\) at \(x=n\); on the right the notation includes the reflected chiral partner if appropriate. For each \(i\) use (1145) with \(w=R_n e_i\) and sum on \(i\). The error is \(O(h|e_r|)\), since the first input is already \(O(|e_r|)\) by (2501). Centering the stress in (1145) changes the compact fluxes by \(O(r^4)\) on bounded inputs. Here \(R_n\eta\) is held fixed when differentiating. The displacement at \(x=n\) is exactly \(e_i\). The sum of the displacement terms gives the reflected \(B_r\) pair.
+
+The remaining second-slot terms cancel at engineering dimension, to error \(O(|e_r|(|\zeta_J|+o(h)))\). Indeed take \(n=e_0\), using covariance. At the time index the dilation gives \(2d\, a_0\), at the spatial indices rotation gives \(2\sum_{j=1}^3 A_J(e_j e_0^\top-e_0 e_j^\top)a_j\). Their sum is zero by the free commutator in (2503) at \(v=e_0\) with a common minus sign. This index identity does not require a rate on any pair. The centered special action on \(J_r\) is zero. At the first slot use (2503). The \(O(h)\) remainder pairs to \(o(h)\): its current projection is \(o(h)\), and every other free column in that cap has zero pair with the reflected current. For the latter statement a different primary type or weight has zero pair by the free special identity and dilation as in CCCXXXIV.1 (at equal weight the tangential equations give an intertwiner after reflection). Derivatives of zero pairs remain zero. At this type and weight there is only one primary. This also justifies the claim for arbitrary bounded coefficients in the complement. The leading term on the first slot has pair
+\[
+               -2\zeta_J\left(\sum_i\|J(a_i\eta)\|^2+o(1)\right)
+\]
+by (2339): transporting \(a_i R_n\eta\) back through \(R_n\) gives \(a_{R_n e_i}\eta\), and the reflected basis is orthonormal. Thus
+\[
+ e_r^2(\|D_J^0(\eta)\|^2+o(1))
+     =2\zeta_J\left(\sum_i\|J(a_i\eta)\|^2+o(1)\right)+o(h).
+\]
+Now (2335) makes \(h\) comparable to \(e_r^2\). The two norms are nonzero by the irreducible parameter maps and CCCLXXIII.4. This proves (2502). In particular no inference was made that adjointness of the limiting generators automatically gives an estimate at the next order.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Degree, sign, scalar cancellation and stress normalization arithmetic. The limiting estimates and representation identities are by hand. Files `scratch/HigherShift.lean` and `scratch/HigherShift.log`. The remote and local SHA-256 agreed. Preflight reported 76% free and load averages 2.42 2.14 2.04. Command `~/.elan/bin/lean -j1 -M 4000 HigherShift.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.HigherShift.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HigherShift.singleSphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HigherShift.lowering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HigherShift.stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HigherShift.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXVI · A polynomial rule for ordinary derivatives of every observable
+
+**PROVED below by hand, unreviewed.** The new information upgrades the filtered size comparison (2484). Use the generators of CCCLXXII and choose the three-or-more-leg ones as free primaries. Include the subspaces \(D_J^0\) for every higher-current relation. This is possible by (2492) and nonvanishing. At any one weight the different parameter types among these are inequivalent (include chiral pairs), and the free primary representatives are unique. Take \(C_2=J^{\rm M}\) with the normalization of (812), \(\mathcal P\) as there. Write \({\cal N}(e,\theta)\) for the graded polynomial module over translations with these generators, a unit annihilated by translations, and the following **only** other defining relations:
+\[
+ \boxed{\quad
+     P^a C_{2,ab}=\theta P_b{\cal P},\qquad
+     P\cdot J=eD_J^0
+        \quad (J=C_s,\ s>2,\quad Y_s^\pm,\ s\ge4\text{ even}).
+       \quad}                                                      \tag{2504}
+\]
+A symbol like \(D_J^0\) on the right denotes the generator indexed by the specified free polynomial, including its full normalization. In particular it is *not* declared to be a pointwise product of quantum fields. Use real structures throughout.
+
+1. **PROVED.** The classical invariant polynomial algebra on formal Yang–Mills solutions at coupling \(e\), considered just as a graded vector space with translations and rotation action, is \({\cal N}(e,0)\), for every real \(e\).
+2. **PROVED conditionally.** For every sufficiently small \(r\) the physical filtered label space in the October construction, with \(P=r\partial\), can be identified with
+\[
+       \boxed{\quad {\cal N}\left(e_r,\frac{\beta_0}2 e_r^2\right),
+              \qquad \beta_0=\frac{11c}{48\pi^2}.\quad}           \tag{2505}
+\]
+The identifications can have the free limits of **all** fixed labels simultaneously, meaning in each fixed cap separately. They respect rotations, conjugation, the unit and all ordinary derivatives in the stated convention. In a common polynomial basis the four derivative matrices through any fixed weights thus have entries polynomial of degree at most two in the same signed \(e_r\). The coefficient \(\beta_0\) in this convention uses (2335).
+3. **PROVED conditionally.** The only conserved vectors assembled from these labels, modulo curls and constant unit components, are constant-parameter contractions of the full conserved stress. This concerns exact ordinary local divergences with no explicit position dependence in the vector coefficients. It does not classify currents with explicit factors of position or nonlocal symmetries.
+
+### CCCLXXVI.1 A common basis
+
+**PROVED.** Split the formal polynomial module into one on the bilinear generators and one on the multileg generators. Put the unit aside. In the first take at each grade any homogeneous invariant complement to the span of all polynomial multiples of the free defining relations. The relations are independent over the polynomial ring, by CCCLXXII.2. For stress the possible right side of (2504) belongs also to the first part, but is in the scalar summand, which has no relation. Choose the complements separately for the stress, the traces and the other generator spaces. Subtracting formal multiples of (2504) eliminates exactly the old relation slots. The replacements are all in the unrestricted scalar or multileg part. This proves the same basis for all \((e,\theta)\), with no further reduction of a replacement ever needed. Applying one of the four translations to a basis element and reducing gives a constant term and terms linear in \(e,\theta\). The coefficients refer to a basis over ordinary scalars at each weight, not to a uniform bound on matrix sizes.
+
+### CCCLXXVI.2 The classical maps
+
+**PROVED.** Covariantize each free jet by a symmetrized covariant jet of the corresponding curvature projected to the free jet representation. In particular the polarized top components use the repeated null covariant derivative of the polarized strength. Use the bilinear stress \(-2t\), which is conserved by the covariant version of (2222) and the invariance of the metric. For the generators \(D_J^0\), instead take as classical images
+\[
+                  \frac1e\,\partial\cdot J(e),                     \tag{2506}
+\]
+where \(J(e)\) is (2487) covariantized in this way. This is polynomial on the shell (2483), with value at zero defined by polynomial continuation. We check that its leading cubic is the selected free primary **before** passing to the derivative quotient.
+
+First the classical equations are covariant under local orientation-preserving conformal changes of coordinates by pullback of the connection. Indeed curvature pulls back as a two-form and the two equations are \(D F=0,\ D {*F}=0\) in exterior form. The star on two-forms is unchanged when all lengths are multiplied at a point by the same positive number: the volume factor and two inverse metric factors cancel. This applies also to jets of the flows fixing the origin. Under the centered special generator, the polarized covariant jets in (2487) lower by exactly (2297). For a direct verification, translate the strength to \(tX\) and use parallel transport back to zero on this line. The Taylor coefficients are the repeated covariant derivatives divided by factorials by the equation of transport. Under pullback the transport is that on the image line. Since \(X^2=0\), the special flow sends \(tX\) to \(tX/(1+2\tau t\,v\cdot X)\) at flow time \(\tau\). It is the same line, so transport contributes only this change of parameter. The differential on the two-form gives the weight and rotation factors computed in (2297). These are identities of finite Taylor coefficients on complexified jets, so no transport at a finite complex distance is needed. Equivalently compare the real polynomial identities after complexification. The recurrence therefore kills the special variation of \(J(e)\) at the center. At a translated point this is the primary action of weight \(d\), by decomposing the special field into its centered, linear and constant parts. Differentiating at the center shows that its divergence is primary too: the required cancellation of the rotation and weight terms is precisely the free commutator used in (2503), a tensor identity independent of the field. After division by \(e\) and specialization to zero it is still primary. In this specialization the infinitesimal action on the free coordinates is the ordinary free action, since the radial centered pullback in (2483) is regular at \(e=0\). Thus (2492) identifies this cubic with \(D_J^0\).
+
+For any lifted polynomial starting with \(b\) free legs, on the classical solution coordinates its degree-\(l\) terms have coefficients proportional to \(e^{l-b}\) with \(l\ge b\), and the leading polynomial is the prescribed free one. For an ordinary translated polynomial the same statement holds with the translated free leading term, possibly zero. Indeed a covariant derivative on a leg adds either a linear derivative or a bracket with an additional potential and one \(e\). Curvature and (2483) have exactly this grading; apply the invariant product rule for an ordinary derivative. For (2506) use also free conservation, so that division lowers the exponent precisely as needed for a starting cubic. Consequently in the common vector basis the classical images are triangular by number of legs at each weight, with the free diagonal. This proves independence and spanning by (2483), even away from small \(e\). It proves the first assertion without assuming any operator multiplication on the quantum side.
+
+### CCCLXXVI.3 The quantum maps
+
+**PROVED, conditional on the same unrefereed hypotheses as (2502).** Send \(C_2\) to \(r^4\widehat J\), and \({\cal P}\) to
+\[
+           \frac{H_r}{2\beta_0 e_r^2}P_r,\qquad
+                          P_r=-r^4\Theta_J^c/H_r                  \tag{2507}
+\]
+in (1469)'s notation where this \(P_r\) is a scalar field. The multiplier tends to one by (2335). The first equation of (2504) holds exactly since the full stress is conserved and the constant in the centered trace differentiates to zero. Send the higher currents to the columns of CCCLXXV, and each indicated multileg generator \(D_J^0\) to \(P\cdot J_r/e_r\). By (2501) these lifts have the required free limits. Choose all remaining generators in fully equivariant moving frames with their free limits. Every relation is now exact, so this defines the map. At each fixed cap the common basis tends in the moving coordinates to the free basis, by these limits and (914). Thus it is invertible on every sufficiently small tail for that cap.
+
+Here are details to avoid an interchange of the small-length and all-cap quantifiers. At nonzero \(e\) in (2504) eliminate \(D_J^0\) for each higher current by solving its equation, retaining all derivatives of the corresponding current as formal columns. This is a presentation with only the unit and the stress relations left. In particular at any grade \(n>5\) the only kernel of formal divergence from grade \(n-1\) is curls. The argument is exactly the polynomial differentiation of CCCLXXIV.1, since any remaining relation at that grade carries at least one derivative of its own. At each fixed grade \(n>5\) this is therefore also true on the actual associated graded label space at **any** nonzero \(r\): the equality holds using the finite-cap isomorphism at some \(r_n\), and changing \(r_n\) just scales all four physical derivatives by the same nonzero scalar. The physical filtration is fixed.
+
+Take successively smaller thresholds tending to zero so that the direct construction above works on the first \(n\) grades below threshold \(n\), with nested choices of columns. Start at a length small enough for at least grade five, with \(e_r\ne0\), and use the direct construction through the last available threshold. For the next grade \(n\) extend on all differentiated columns by taking actual derivatives. This is well defined since in the eliminated presentation there are no new primitive relations at \(n\). More explicitly, in the graded space the divergence kernel consists of curls on both sides. The map through \(n-1\) identifies the two curl spaces since these are images of derivatives from \(n-2\). Thus the new differentiated columns span their full image with exactly the prescribed independence in the graded quotient. At the level of filtered lifts every imposed relation follows by differentiating a relation already exact at the preceding cap. Extend on the remaining independent generators of that weight by any real equivariant complement; the representation types agree by the dimensions on the graded quotient and cancellation as in (2484). Repeat. This gives one map for all caps at this \(r\), with the direct choices eventually in force on each fixed cap as \(r\) decreases. No regularity is asserted where a cap is still being filled by arbitrary complements. On each fixed cap it may be taken smooth for sufficiently small \(r\).
+
+The map to filtered labels is available in every phase by the same label maps and the common small-distance ranks. It can be implemented through the mixing freedom in (2482),(2484) at each fixed cap. This is an identification of the derivative operation on separated labels. Its constant, linear and quadratic entries in the common basis are exact, without a power-series approximation for the *entries of that operation*. The map from the original fields to this basis need not itself be polynomial or have a series with the expected coefficients.
+
+### CCCLXXVI.4 Conserved vectors
+
+**PROVED, conditional.** Use the eliminated presentation and take any finite vector of labels with zero divergence. Split by the formal grade in (2505). In degree zero keep the constant unit terms. In positive grade the polynomial argument following (2495) removes every relation with a nonconstant coefficient as well as every formal curl. The remaining parameters give just \(C_{2,ab}-\delta_{ab}\theta{\cal P}\), contracted with a constant vector on the second index. Its image is the centered full stress in units of \(r^4\), by (2507). These do give conserved vectors. They are independent modulo curls since there is no grade-three label. This proves the third assertion. In particular there is no second independent translation-invariant local symmetric traceless conserved spin-two tensor in this list, and no exact higher-spin conservation of the free kind. For fixed physical positions a constant rescaling of the derivative changes neither the kernel nor the span of curls.
+
+**ARGUED, limitation.** In comparing with \({\cal N}(e,0)\), dropping the scalar term in (2504) would be incorrect, even though it is one order smaller than the other displayed corrections. The quantum scalar has nonzero derivative by the free-limit tests. Also a vector-space correspondence which intertwines all these derivatives cannot by itself establish the Wilson coefficients or the separated products of the generators. In particular (2505) does not exclude a new conservation law arising only in a long-distance limit after rescaling a sequence of observables. Such a law need not lift to an exact identity at any finite scale.
+
+
+## Experiment CCCLXXVII · A test for uniqueness of free Ward solutions on an arbitrary number of jets
+
+**ARGUED.** The polynomial form of the derivatives does not determine the products. One issue is whether even *exact* free charge identities could determine a product from finitely many numbers, with no analytic continuation to complex coincident points and no convergence assumption on a formal sum over high outputs. A possible obstruction is a linear functional on jets supported where several momenta coincide, including derivatives normal to the coincidence set. The following two experiments resolve this algebra problem. How to control the **interacting charge actions** at the required precision remains a separate question.
+
+### CCCLXXVII.1 The algebra problem
+
+**PROVED in CCCLXXVII–CCCLXXVIII by hand, unreviewed.** Fix finitely many individually numbered free strength legs with signs \(\epsilon_i=\pm1\), at prescribed real positions \(x_i\). Repeated positions are allowed. Give each leg its entire one-leg jet space, with no bound on derivative order but with finite sums only. A multilinear functional can have arbitrary growth on this list. Suppose it satisfies the diagonal infinitesimal Ward identities for the following free operations, at the indicated positions:
+
+* all the constant parameters of the mixed currents \(C_s,\ s\ge2\);
+* their commutators with special conformal transformations.
+
+Then the functional is a linear combination, with scalar coefficients, of **products of free two-point contractions in perfect matchings**, each edge joining opposite signs at distinct positions. The products are linearly independent on the numbered legs. If no such matching exists, the functional vanishes. Coefficients may depend on the fixed positions. The empty tensor has the single empty matching. Finite auxiliary color spaces are spectators, giving a coefficient tensor per matching. The conclusion concerns the whole jet list at these positions; the identities are assumed on this list. A finite consequence for each fixed set of readings is given below.
+
+**PROVED, translation to polynomials.** Use \(z_i=u_i v_i^\top\), identifying a matrix with the vector in (2294), and give the wave of leg \(i\) momentum \(\epsilon_i z_i\). Negating a spinor leaves the strength polarization unchanged. Let \(A\) be the coordinate ring of the product of these matrix cones, each with the single determinant equation. Its embedding in the spinor polynomials sends each matrix entry to the corresponding product. Indeed every balanced monomial in one pair of spinors is such a product. Matrices of nonnegative exponents for the four entries giving identical row and column sums differ by moves across the \(2\)-by-\(2\) square, one step at a time with nonnegative entries. Each move is the determinant relation. This proves the assertion by monomial independence. Let \(M\) be the module of spinor polynomials of degree difference \(2\epsilon_i\) at each leg as in (2485), a finite \(A\)-module generated by products of the two excess spinor factors on each leg. Use \(E_i\) for half the Euler operator on both spinors of that leg. It is ordinary Euler in \(z_i\) on the ring, and is one on its undifferentiated generator. Put \(t_i=x_i\cdot\epsilon_i z_i\).
+
+Write the functional as \(\ell\) on \(M\). The equations are
+\[
+ \begin{split}
+   \ell(T_f m)&=0,\qquad T_f=\sum_i\epsilon_i f(z_i),\quad f(0)=0,\\
+   \ell(R_{ac,f}m)&=0,\qquad
+    R_{ac,f}=\sum_i e^{-t_i}
+        [\partial_{u_{ia}}\partial_{v_{ic}}, f(z_i)]\,e^{t_i}.
+ \end{split}                                                       \tag{2508}
+\]
+Here \(f\) runs over polynomials and exponentials denote conjugating a first-order differential operator by adding the derivative of its exponent; the operations preserve polynomials. The first line follows from (2490), since powers of null linear forms span the homogeneous functions on the cone by polarization in both spinors. For the second, at the center a special lowering on a leg is the span of the operators \(\epsilon_i\partial_{u_{ia}}\partial_{v_{ic}}\), with the same invertible recombination at every leg. In fact on \((X\cdot\epsilon_i z_i)^j\) times the polarized strength the two derivatives give \(j(j+2)\) times the appropriate two flag coordinates, with the momentum sign. This is exactly the weight dependence of (2297), with the same constant for both signs. These top jets span by the symmetric spinor realization. At \(x_i\) conjugate by \(e^{t_i}\) since translation of the jet is multiplication by that series, or use its quadratic commutator expansion, which terminates. This proves (2508), including the absence of a sign in the second line.
+
+One consequence already suffices to test the bad sets. For any polynomial \(h\),
+\[
+  \ell(L_h m)=0,\qquad
+    L_h=\sum_i \left\{h(z_i)(E_i+1+t_i)
+                               +\tfrac12(Eh)(z_i)\right\}.          \tag{2509}
+\]
+For \(h\) homogeneous of degree \(j\) sum (2508)'s second operators with \(f_{ac}=u_a v_c h\). Before conjugation the coefficient of \(\partial_{u_a}\) after summation over \(c\) is \((j+2)u_a h\), and likewise for \(v\). The constant term is \((j+2)^2 h\). Divide by \(2(j+2)\), and conjugate. The general case follows by addition.
+
+### CCCLXXVII.2 Some finite-module details used in this test
+
+**PROVED.** We give the algebra details since the linear forms in (2508) need satisfy no boundedness or moment determinacy condition. The rings used below, polynomial rings over fields, quotients and localizations, are Noetherian. For the polynomial step in one more variable, the ideals of possible leading coefficients through successive degrees (at an exact power, allowing zero by padding with that power) increase by multiplying by the variable. They stabilize over the preceding ring; lift finite generators through that degree and reduce successively from the top. Quotients and localizations inherit finite generation by taking inverse images or contracting ideals. Submodules of finite modules are finite by induction on a free presentation, projecting onto one coordinate and using the kernel. We will use
+\[
+       N\cap I^n M'\subset I^{n-c} N\qquad(n\ge c)                 \tag{2510}
+\]
+for a submodule \(N\) of a finite module \(M'\) and an ideal \(I\). In fact \(\bigoplus I^n t^n\) is generated as an algebra by finitely many degree-one elements over the ring. The module \(\bigoplus I^n M' t^n\) is finite over it. The intersections form a graded submodule, hence are generated through some degree \(c\) by taking homogeneous pieces, proving (2510). Over a local ring with \(I\) inside the maximal ideal, \(\bigcap_n I^n M'=0\): apply (2510) to that intersection \(N\) to get \(N=I N\). For a finite generating tuple the resulting matrix equation has coefficient matrix identity modulo the maximal ideal, thus unit determinant and zero tuple.
+
+We also use this support test. If a finite module becomes zero at every prime not containing an ideal \(I\), some power of \(I\) kills it. Otherwise some generator of \(I\) has no power in the annihilator (take powers of the finite list and use the pigeonhole principle). Choose a prime containing the annihilator and avoiding that generator by the maximal-disjoint-ideal argument of (2486). A zero localization would give, by finitely many generators of the module, one element outside that prime killing it, impossible. For an individual nonzero submodule one can pick a nonzero element whose annihilator is prime by choosing an annihilator maximal among its nonzero elements. Indeed multiplication by a factor which does not kill that element cannot enlarge the annihilator without killing it. These proofs do not assume the ideals in the argument to be radical.
+
+### CCCLXXVII.3 No part supported only at the bad sets
+
+**PROVED.** Let
+\[
+       N_\ell=\{m:\ell(a m)=0\text{ for all }a\in A\},\qquad
+                       \overline M=M/N_\ell .
+\]
+It is enough to impose (2509) and the first line of (2508) for the next assertion. The operators \(L_h\) descend to \(\overline M\) by the product rule and (2509). The module is killed by the ideal generated by the \(T_f\). At any prime in its support, pass to the fraction field of the ring modulo that prime. Group equal nonzero \(z_i\)'s into blocks and the zero \(z_i\)'s into a set \(Z\). Each nonzero block is balanced in signs. Indeed the moment equations hold for every polynomial over the extension field, so interpolate one at that value and zero at all the others and zero. For this interpolate with a linear functional separating the finite list, then a polynomial in one variable.
+
+Call a prime ordinary here if \(Z\) is empty and every block has exactly two indices. Otherwise call it exceptional. **No nonzero element of \(\overline M\) can have an exceptional prime as its annihilator.** We prove this for a hypothetical such element \(b\), with prime \(\mathfrak p\). Let \(I\subset\mathfrak p\) be generated by the zero entries and the differences within the blocks. Write \(z_\alpha=z_{i_\alpha}\) for one representative of each nonzero block. Take a polynomial \(H(z)=\sum_j c_j h_j(z)\) with coefficients in \(A\); \(h_j\) have constant coefficients. Form the operator
+\[
+                 S m=\sum_j L_{h_j}(c_j m).
+\]
+In particular \(\ell(S m)=0\). Its vector field on the ring is
+\(V=\sum_i H(z_i)E_i\).
+If \(V(A)\subset I\), then \(S b=0\) in \(\overline M\), because \(\ell(a S b)=\ell(S(a b))-\ell((Va)b)=0\) for all \(a\). On the undifferentiated product generators of \(M\) the scalar action of \(S\) is
+\[
+      \sum_i\left\{
+          H(z_i)(2+t_i)+\tfrac12(E_z H)(z_i)
+                       +\sum_j(E_i c_j)h_j(z_i)\right\}.           \tag{2511}
+\]
+The middle Euler derivative keeps the coefficients fixed. The last term, which is important in a block of size two, differentiates only the coefficients.
+
+We choose \(H\) so \(V(A)\subset I\) but \(S\) is injective on the localization of \(\overline M\) at \(\mathfrak p\). The vector field and hence the differential operator localize by the quotient rule. They preserve the \(I\)-adic filtration for our choices. On its graded pieces \(S\) is linear over \(A_\mathfrak p/I\). They are generated by the undifferentiated generators times products of \(k\) normal variables, meaning the entries generating \(I\), at filtration order \(k\).
+
+* If \(Z\) is nonempty, take \(H(z)=\prod_\alpha \ell_\alpha(z-z_\alpha)^2\) with linear forms chosen so \(H(0)\) is a unit at the prime. Empty products are allowed. Modulo \(I\), (2511) is \(2|Z|H(0)\). Indeed the double zeros kill all the other evaluations including first derivatives, and at a zero leg the Euler vector is zero on the coefficients. On the normal variables modulo \(I^2\), \(V\) multiplies each zero entry by \(H(0)\), and is zero on the differences. Thus on the indicated generators the graded eigenvalues are \(H(0)(2|Z|+j)\) with \(0\le j\le k\), all units.
+* Otherwise choose a block \(\alpha\) of size \(b_0>2\). Take
+\[
+         H(z)=\ell_0(z-z_\alpha)
+                    \prod_{\beta\ne\alpha}\ell_\beta(z-z_\beta)^2,
+       \qquad
+         \lambda=\ell_0(z_\alpha)
+                    \prod_{\beta\ne\alpha}\ell_\beta(z_\alpha-z_\beta)^2
+\]
+with \(\lambda\) a unit at the prime. All linear forms can have complex coefficients since the required differences are nonzero in the fraction field. On this block the middle term of (2511) contributes \(b_0\lambda/2\) in total. Differentiation of the representative in the first factor contributes \(-\lambda\) once. All other terms vanish modulo \(I\). On a difference \(y=z_i-z_\alpha\) in this block the normal action is
+\(y\mapsto z_\alpha\ell_0(y)\prod_{\beta\ne\alpha}\ell_\beta(z_\alpha-z_\beta)^2\);
+on the other normal variables it vanishes. After division by \(\lambda\) this is a projection. Thus the graded eigenvalues are among \(\lambda(b_0/2-1+j)\), \(0\le j\le k\), all units again.
+
+In both cases these computations apply even with relations on the generators. The product of the corresponding linear factors in \(S\) kills the graded piece by the product rule on the stated spanning monomials (split a projection into its image and kernel). Its constant coefficient is a unit, giving invertibility on the quotient. Thus \(S b=0\) implies membership in every \(I^k\) on localization, which forces zero by (2510). But \(b\) with annihilator \(\mathfrak p\) survives there. This contradiction proves the assertion including possible normal derivatives on the exceptional sets. The coefficient \(b_0/2-1\) explains why ordinary pairings escape this argument.
+
+### CCCLXXVII.4 Reducing to a list of ordinary pair spaces
+
+**PROVED.** For every complete opposite-sign matching \(D\), identify the two spinors in each of its pairs, taking the same \(u,v\) for the plus and the minus leg, and multiply. The result is balanced in each pair and is a polynomial on the product of one matrix cone per pair. Denote the ring of that product by \(B_D\). Use it as an \(A\)-module by the identification of the two \(z\)'s, and write
+\[
+                  \rho:M\longrightarrow\bigoplus_D B_D .           \tag{2512}
+\]
+The map kills the moment ideal times \(M\). After dividing by that ideal it is an isomorphism locally at every ordinary prime of the moment equations. To see this fix a pair \(i,i'\) of the ordinary grouping. Choose a polynomial \(f(z)\) with coefficients in \(A\) vanishing at zero and at all the \(z_j,\ j\ne i,i'\), a unit when evaluated at \(z_i\) at this prime. Use one linear form nonzero at \(z_i\) and factors linear on the differences from the other legs. Apply the moment relations to \(f\) and to each coordinate times \(f\); these relations allow the coefficients by multiplication. They force \(z_i=z_{i'}\) in the localized quotient. The reverse ideal inclusion is immediate. On a chart where one entry \(u_a v_c\) is invertible the excess-spinor module of either sign is freely generated by \(u_a^2\) or \(v_c^2\), since spinor ratios can be written using this entry. Freeness follows also by the polynomial embedding. The paired generators multiply to a unit on that chart. No other matching survives localization since it would equate distinct values. This proves the claim.
+
+Consequently \(\ker\rho\subset N_\ell\). Otherwise choose an element of its image in \(\overline M\) with prime annihilator. This prime must contain the moment equations, cannot be ordinary by the localization just proved, and cannot be exceptional by CCCLXXVII.3. This covers also the case with no complete matching. The map to the sum of the pair spaces need not be onto. On each \(B_D\) let the bad set be the union of zero pair coordinates and equalities of two different pair coordinates. Write \(I_{\rm bad}\) for the intersection of the corresponding ideals there. The image contains that summand alone multiplied by a sufficiently large power of \(I_{\rm bad}\). Indeed the image of the summand in the cokernel is a finite module, and vanishes at every prime outside that union by (2512)'s local calculation. Use the support test after (2510). This last qualification about the cokernel matters when trying to use independent equations on different pairs.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Elementary Euler weights, strict nonzero inequalities and degree margins for the algebraic Ward test and the normal-direction calculation below. No module or cohomology argument is formalized here. Files `scratch/DiagonalOrders.lean` and `scratch/DiagonalOrders.log`. The remote and local SHA-256 agreed. Preflight reported 77% free and load averages 1.90 2.04 2.06. Command `~/.elan/bin/lean -j1 -M 4000 DiagonalOrders.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DiagonalOrders.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.koszul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalOrders.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXVIII · Separate the pairs without a regularity assumption on the functional
+
+**PROVED by hand, unreviewed.** Continue the algebra problem (2508). The remaining step cannot be obtained by just extending a functional from the image of (2512). There is no reason for an arbitrary extension to satisfy the Ward equations. We prove that its defects can be removed by extensions supported at precisely the bad sets.
+
+### CCCLXXVIII.1 The equations on a pairing
+
+**PROVED.** Extend \(\ell\) from \({\rm im}\,\rho\) to the direct sum in (2512) by ordinary vector-space extension, writing the components \(\Lambda_D\). In a fixed summand use \(p\) for a pair, \(z_p\) for its matrix and \(t_p=(x_{p,+}-x_{p,-})\cdot z_p\). Denote the one-cone Euler field and the two traceless row and column actions on that cone by \(X\); the latter are induced by \(u\mapsto A u\) or \(v\mapsto A v\) infinitesimally, \({\rm tr} A=0\). On each pair define
+\[
+                L_{p,X}=X_p+\chi(X)+ X_p(t_p),\qquad
+                   \chi(E)=2,\quad \chi(X_{\rm traceless})=0.      \tag{2513}
+\]
+They represent the direct sum Lie algebra \(\mathfrak l\) of those vector fields for the different pairs. Indeed the scalar terms apart from the character are from conjugation by the exponential. Take the bracket of fields as the commutator on functions. Each Euler direction is central.
+
+On the image of (2512), the original Ward equations give zero under the extended functional on
+\[
+                          \sum_p L_{p,X}(h(z_p)b)                  \tag{2514}
+\]
+for every polynomial \(h\) and every one-cone \(X\) as above, acting on the summands with the same \(h,X\). To verify this for Euler use (2509); the two half derivatives of \(h\) become one. For a traceless left action \(X=(A u)\cdot\partial_u\), take \(h\) of degree \(j\) and \(f_{ac}=(A u)_a v_c h\) in (2508), summed over \(a,c\). On one leg the vector part is
+\[
+                   (j+2) h X+(Xh) v\cdot\partial_v ,
+\]
+and the constant before conjugation is \((j+2)Xh\), by differentiating the coefficient of \(\partial_u\) and taking the trace. On the paired product after identification the \(v\)-Euler is just cone Euler by balance, the scalar occurs twice and the exponent is \(t_p\). Subtract the Euler equation for \(Xh\), then divide by \(j+2\). The remainder is exactly (2514). Interchanging the two spinors proves the right-action formula. All these pushforwards to the pairs follow by differentiating a product of two polynomials with their variables identified; no transverse derivatives are used.
+
+By CCCLXXVII.4 this identity holds in a single summand on \(b\in I_{\rm bad}^N\) for some \(N\). Fix \(p\) and form \(H(z)=\prod_{q\ne p}\ell_q(z-z_q)^2\) with linear forms \(\ell_q\). Expand in the variable \(z\) with coefficients in \(B_D\). Use (2514) on each coefficient times \(b\). In the resulting sum all \(q\ne p\) terms vanish; the entire product being differentiated at such a \(q\) is zero. This gives
+\[
+                  \Lambda_D\big(L_{p,X}(H(z_p)b)\big)=0 .
+\]
+Thus \(L_{p,X}^{\,*}\Lambda_D\) in the algebraic dual vanishes on a power of \(I_{\rm bad}\), by the support test of CCCLXXVII.2 on the ideal generated by these \(H(z_p)I_{\rm bad}^N\). Outside the union, one can choose the linear forms so \(H(z_p)\) is a unit at any prescribed prime. The exponent may be made common for the finite basis of fields.
+
+### CCCLXXVIII.2 A removable defect on products of cones
+
+**PROVED.** For \(B=B_D\) and an ideal \(I\) put
+\[
+       V_I=\bigcup_{n\ge1}(B/I^n)^*\ \subset B^* ,
+                   \qquad X\cdot\lambda=-\lambda\circ L_X .
+\]
+Here \(L_X\) denotes the action (2513) for \(X\in\mathfrak l\), including linear combinations. Each \(V_I\) is a Lie module since a first-order operator loses at most one ideal power. We prove
+\[
+            H^0(\mathfrak l,V_{I_{\rm bad}})
+               =H^1(\mathfrak l,V_{I_{\rm bad}})=0.                 \tag{2515}
+\]
+For clarity use the alternating complex with \(j\)-cochains multilinear alternating maps on \(j\) elements of \(\mathfrak l\) to the module. The differential on \(j+1\) inputs numbered from zero sums the action of input \(i\) on the cochain with that input omitted, sign \((-1)^i\), and the cochain with \([X_i,X_k]\) inserted first, both positions removed, sign \((-1)^{i+k}\) for \(i<k\). Applying twice gives zero: terms with disjoint operations occur twice with reversed sign, two actions on a pair give their commutator canceled by the action of the bracket, and nested brackets sum to the Jacobi identity. The cohomology here is kernel modulo image in that complex. We shall use the following elementary facts.
+
+* In a short exact sequence of modules cochains lift as vector spaces. A cocycle which is exact on projection can be adjusted by a coboundary to one with values in the submodule. Conversely a cocycle in a quotient lifts first to a cochain, with coboundary a cocycle in the submodule one degree higher. If that is exact, adjust the lift to be closed. These two statements give the vanishing implications below.
+* \(V_{I+J}=V_I\cap V_J\) by expanding powers. Also \(V_{I\cap J}=V_I+V_J\). Indeed for fixed \(m\) one has \(I^n\cap J^n\subset(I\cap J)^m\) at large \(n\), by (2510) on \(J^m\subset B\) for \(I\), giving containment in \(I^{n-c}J^m\). A functional vanishing on the intersection of two vector subspaces is a sum of two vanishing on the respective subspaces, by extension from the diagonal map into the two quotients. This proves the assertion. Ideals with the same containing primes give the same \(V\), by the support test in both directions. Thus we can take unions of closed sets by sums, intersections by intersections, and use the exact sequence with kernel the intersection embedded with opposite signs.
+* If the support requires \(z_p=0\) for one fixed pair, all cohomology vanishes. Here we use this for intersections of zero requirements and equalities of coordinates. After propagation of the zero requirement along any identifications, the ideal is generated by the entries of the zero coordinates and by equalities among the other coordinates. In this form \(E_p+2+t_p\) is invertible on each quotient by a power of the ideal. Indeed Euler plus two acts by \(j+2\) on the degree-\(j\) piece of that variable, and multiplication by \(t_p\) increases that degree, which is bounded in the quotient. The inverses on duals agree on inclusions. The dual action is therefore invertible and commutes with the others. Insertion of this central Lie element into an alternating cochain anticommutes with the differential up to its action: the terms not involving the inserted slot cancel and its brackets are zero. Compose with the inverse to obtain a contracting homotopy. Finite unions of these supports have vanishing cohomology too, by the preceding two facts and induction on the number of sets, since the intersections again have a zero requirement.
+
+It remains to handle a diagonal \(I\) given by a partition of the pair variables into groups of equal coordinates, with at least one equality. Put \(r_0=\#\text{variables}-\#\text{groups}\), \(c_0=3r_0\). We show that \(H^j(\mathfrak l,V_I)=0\) for \(j<c_0\). Let \(Z\) now be the intersection of the individual zero-coordinate ideals. By the preceding paragraph \(V_{I+Z}\) has zero cohomology. It suffices to prove vanishing in the quotient by this module.
+
+### CCCLXXVIII.3 Normal derivatives on the diagonal
+
+**PROVED.** Use the filtration by order \(k\ge0\), annihilating \(I^{k+1}\), with the preceding order \(-1\) zero. On a cochain of order \(k\) its highest part is a linear functional on
+\[
+           G_k\otimes\bigwedge^j\mathfrak l,\qquad G_k=I^k/I^{k+1}.
+\]
+The differential raises order by at most one. On highest parts its transpose, up to a common sign, is the boundary
+\[
+ \begin{split}
+ \delta:\ G_{k+1}\otimes\bigwedge^{j+1}\mathfrak l
+                &\longrightarrow G_k\otimes\bigwedge^j\mathfrak l,\\
+       b\otimes (X_0\wedge\cdots\wedge X_j)
+                &\longmapsto\sum_i(-1)^i X_i(b)
+                         \otimes X_0\wedge\cdots\widehat X_i\cdots\wedge X_j ,
+ \end{split}                                                       \tag{2516}
+\]
+where \(X_i(b)\) uses just its vector field. Lower-order multipliers and brackets cannot affect this map. It is \(B/I\)-linear because derivatives on a multiplier leave the original ideal order. The successive boundary decreases both indices, with target zero for a negative index. Its square is zero also by observing that a commutator is just one vector field and cannot drop two powers.
+
+The homology at the displayed target for \(j<c_0\) is killed by a power of \(Z\). To check, localize off the zero coordinates at any prime on the diagonal. In each group choose a matrix entry invertible at the prime, common to that group. A cone there has three free coordinates with the fourth entry given by the determinant equation. The diagonal ideal is generated by the differences of those three coordinates from one member of each group. Changing to the representative coordinates and the differences gives \(G_k\) locally the homogeneous degree-\(k\) polynomials in \(c_0\) normal variables \(y_a\). This assertion is unaffected by inverting further units since the corresponding homogeneous quotients localize. The independent linear Lie actions span these normal directions. On a single cone the left and right elementary shears change independently the two coordinate ratios to the invertible entry, while Euler changes that entry; these span the three directions. The normal map therefore splits onto the free normal module locally by an invertible minor. In a basis adapted to this splitting, (2516) is \(\sum_a\partial_{y_a}\iota_a\), contraction on the corresponding exterior factors. Its anticommutator with \(\sum_a y_a(e_a\wedge\cdot)\) is \(k+c_0-a_0\) on terms with \(a_0\) normal exterior factors. Indeed the ordinary derivative on \(y_a\) gives the count of empty normal exterior positions and the other terms give the Euler operator by the exterior anticommutation relations. This scalar is positive for \(j<c_0\), since \(a_0\le j\). The homology vanishes there. Globally the modules in a boundary step are finite over \(B\). Taking kernels and images commutes with the localizations by clearing denominators. Apply the support test of (2510).
+
+Here are details of passing to the dual without a finiteness assumption on the functional. Lift a cocycle of the quotient \(V_I/V_{I+Z}\) to a cochain of order \(k\). Its coboundary annihilates a power of \(Z\). Thus its top functional kills a power of \(Z\) times the incoming image of (2516), by the top formula and linearity of that boundary. Since homology is killed by a power of \(Z\), the functional kills a possibly higher power of \(Z\) times the cycles in the displayed target. Apply (2510) in this target to the cycles, with ideal \(Z\). Its restriction to the cycles therefore extends to a functional on the target killing a power of \(Z\): first descend on the cycles modulo their intersection with that power in the target, then extend linearly. This extension can itself be lifted to an order-\(k\) cochain supported in \(I+Z\). Indeed apply (2510) again, now to \(G_k\) inside \(B/I^{k+1}\) with the exterior factors included. Extend after killing a sufficiently high \(Z\) power there. The two annihilated powers imply annihilation by a power of \(I+Z\).
+
+Subtract that supported lift in the quotient. The top functional now vanishes on the cycles, so factors through the outgoing boundary to \(G_{k-1}\otimes\bigwedge^{j-1}\mathfrak l\). Extend there linearly and lift to an order-\((k-1)\) cochain. Subtract its coboundary with the sign from (2516). The order has dropped by one. If the outgoing boundary is zero, the whole top was already removed. Induction proves the claim in the quotient. The first elementary fact of CCCLXXVIII.2 and vanishing for \(V_{I+Z}\) prove it for the diagonal.
+
+Finally a union of diagonals all with \(r_0\ge R\ge1\) has vanishing in degrees \(j<3R\). Discard contained sets. Intersections of any one with the other incomparable diagonals have at least \(R+1\) independent identifications, by joining the partitions. Use downward induction on \(R\) and then induction on the number of sets. In the exact sequence for a union the possible obstruction to lifting a degree-\(j\) cocycle is in degree \(j+1<3(R+1)\) of the intersection, already zero. The empty set starts the induction. Union with the zero sets adds no obstruction by their vanishing in every degree, including the intersections just used. This proves (2515).
+
+### CCCLXXVIII.4 Recover the contractions
+
+**PROVED.** The cochain \(X\mapsto X\cdot\Lambda_D\) takes values in \(V_{I_{\rm bad}}\) by CCCLXXVIII.1 and is closed by the representation identity. By (2515) it equals \(X\mapsto X\cdot\Phi_D\) for some \(\Phi_D\) in that module. Hence \(\Lambda_D-\Phi_D\) is invariant for all the separate actions (2513).
+
+For a single pair put \(x=x_{p,+}-x_{p,-}\). At \(x=0\), Euler plus two is invertible on polynomials, so there is no invariant functional. At \(x\ne0\), the linear forms \(X(t_p)\) for the seven directions span all the linear forms on the matrix entries. Indeed the coefficient matrix of this linear functional on matrices is invertible since the real displacement has nonzero squared norm. The left traceless actions and Euler already give all matrices by multiplication. Thus (2513) determines the functional on every next polynomial degree by induction, starting with its value on one. Repeating for the different variables shows the invariant space has dimension at most one per matching. A nonzero example at one pair is
+\[
+                     b\longmapsto b(\partial_x)|x|^{-2} .          \tag{2517}
+\]
+Use the vector coordinates of (2294) and the dual pairing in the differential operator. This is defined on the cone ring by harmonicity. For Euler it satisfies (2513) by homogeneity at each degree. For a rotation with skew matrix \(A\) on vectors, the variation of \(b\) is \((A z)\cdot\partial_z b\). Its evaluation on the radial kernel is the derivative at \(x\) in direction \(A x\) of (2517), by covariance of the derivative tensor of that kernel. This cancels the term \(x\cdot A z\), proving (2513). The two spin actions are complexified rotations by (2294).
+
+On a pair of strength legs the restriction of (2517) is a common nonzero multiple of the one-color Maxwell contraction. Indeed the product of the two strength polarizations after identifying their spinors gives the full space of degree-two functions on the cone, type \([2,2]\). The traceless Hessian of \(|x|^{-2}\) is nonzero. At the time axis there is a unique invariant pairing of the two spatial spin-one slots by rotations, the same pairing as in (2283), so the multiple is nonzero by covariance and homogeneity. On jets the factors \(\epsilon_i z_i\) give exactly the two signs of position derivatives. Thus the product functional is the stated Wick pairing up to a fixed factor. These pairings satisfy the original equations on their own. For the first line of (2508) use cancellation in pairs; for the second use that the free two-point functions obey the special Ward identity, which follows from the reflected kernel as proved in CCCXXXI.3, then commute the two actions. This applies independently to every edge.
+
+It remains to see that the adjustments \(\Phi_D\) did not change the given functional on the image. The difference on \(M\) is a Ward solution by the previous paragraph. Its module quotient as in CCCLXXVII.3 is supported on exceptional sets only: each pullback of an adjusted part kills all multiples of a sufficiently high power of the corresponding bad ideal and also kills the ideal of the pairing identifications. A finite sum has support inside their union, by multiplying the annihilating ideals. A nonzero module would contain an element with prime annihilator by CCCLXXVII.2, impossible by CCCLXXVII.3. This proves spanning. If a sum of invariant products were zero, the single-summand inclusion at (2512) would make each corresponding functional supported on the bad set; the degree-zero vanishing in (2515) forces it to be zero. This proves independence and completes the assertion of CCCLXXVII.1.
+
+
+## Experiment CCCLXXIX · Finite tests with poles only at collisions
+
+**PROVED by hand, unreviewed.** There is a uniform version of the jet assertion. Prescribe a partition of the numbered legs into slots. Introduce formal position variables \(x_a\) in four dimensions, one per slot. Work over
+\[
+       U=\mathbb C[x_a,\ ((x_a-x_b)^2)^{-1}: a\ne b].
+\]
+Let \(M_U=U\otimes M\), and divide **linearly over \(U\)** by the images of the operators in (2508). These images need not span a submodule over the larger ring of leg polynomials. Then the map given by all products of contractions in the allowed matchings is an isomorphism onto
+\[
+                          \bigoplus_{D\ {\rm allowed}} U.          \tag{2518}
+\]
+In particular each fixed list of jet readings modulo the equations is obtained from a finite list of pairing coefficients by a finite certificate of linear identities with poles only at null separation (on real configurations only at collisions).
+
+To prove this take an arbitrary **complex-linear** functional on the indicated quotient. Repeat CCCLXXVII.2–CCCLXXVIII.4 with the base ring \(U\) adjoined throughout, duals still taken over \(\mathbb C\). Here are the places that could depend on the base. The rings remain Noetherian and all finite modules used in (2510)–(2516) remain finite over the relevant larger rings. The definitions of \(N_\ell\), the supports and every multiplication test now include position polynomials and the inverted denominators. The operators are linear over these scalars. At a prime, interpolation, choosing linear forms nonzero there and the normal computations work over the residue field; linear forms in complex coordinates still suffice. The cone charts and the homotopy of (2516) are unchanged with the other variables as coefficients. All extensions of functionals there are ordinary linear extensions over \(\mathbb C\). At a pair in a common slot the Euler argument again kills the invariant. For every interslot displacement the linear forms from (2513) span over \(U\) since the required determinant is a unit there. Recursion on the degree in cone variables determines each invariant by its restriction to \(U\), which can be any linear functional on \(U\). Indeed the value of (2517) on one is now the unit \(1/x^2\); the derivative tensors are rational in the stated ring. The scalar multiple needed to use the Maxwell contractions is also a unit. Independence uses (2515) with exactly the same base change. Thus the **full algebraic dual** of the map in (2518) is bijective. Linear extension from a subspace detects any kernel, and a nonzero quotient would have a nonzero linear functional. This proves (2518) over \(U\) itself.
+
+Select for every \(D\) a polynomial jet test \(b_D\in M_U\) mapping to its unit coordinate. For any \(m\in M_U\), calling its matching evaluations \(W_D(m)\), there is a finite expression
+\[
+        m=\sum_D W_D(m)b_D+
+                  \sum_\nu U_\nu m_\nu,                            \tag{2519}
+\]
+where in the last sum \(U_\nu\) is one of the individual operators in (2508) and \(m_\nu\in M_U\). This is a statement of existence of exact identities in finite lists, with no claimed bound on their costs. One may take rational complex coefficients in consistent rational spinor conventions with the common kernel constants removed. In fact choose finite supports from an identity, clear the position denominators, and use row reduction over the field of the input coefficients on ordinary polynomial coefficients. Existence over a larger field implies consistency of every such finite linear system over its coefficient field. This gives a search by increasing degree and denominator bounds if specific examples are needed.
+
+**PROVED, a quantitative implication.** Suppose \(\ell_x\) depends differentiably on the separated real slot positions. On an input with position coefficients, write the total derivative as
+\[
+   \partial_{x_a^\mu}\ell_x(m)=\ell_x\!\left(
+      \partial_{x_a^\mu}m+
+             \sum_{i\ {\rm in}\ a}\epsilon_i(z_i)_\mu m\right)
+                                +F_{a\mu,x}(m).                    \tag{2520}
+\]
+Here \(F\) is a residual, not a derivative of an assumed bound. For \(m=b_D\), the matching evaluations of the expression in parentheses are all zero by ordinary differentiation of the Wick rule. Thus (2519) for these expressions gives \(\partial\ell_x(b_D)\) exactly as a finite combination of the Ward residuals and \(F\). For any compact set of real distinct positions one can take a single larger separated compact and use paths of uniformly bounded length from a fixed configuration. To see this, connect finitely many centers of small convex balls covering the compact to the reference configuration, moving one point at a time by polygonal paths avoiding the other finitely many points, via a temporary disjoint configuration if needed. Include the closed balls and the paths. It follows that if the finitely many residuals needed here and in (2519) for a chosen list are \(O(\delta)\) on that larger compact, the readings on the chosen list are within \(O(\delta)\) of
+\[
+                          \sum_D c_D W_D(m)
+\]
+with **constant** coefficients \(c_D\) given by the \(b_D\) tests at the reference configuration. This also works with little-oh or with a difference of two tables satisfying inhomogeneous equations to the indicated error. If there is no matching, there is no residual constant at all. No uniform bound over all jet orders in a putative asymptotic series was taken. The assertion with derivatives follows by including the finitely many translated jets and corresponding residual derivatives in (2520). With invariant inputs one may first project each slot on its color singlets and symmetrize its legs. These operations commute with the common charge actions and with total translation of a slot. Apply the test to this extended functional with ordered legs. The resulting constants may have color and permutation relations, and are not asserted to be all independent on a restricted family.
+
+**ARGUED.** Even in the absence of an analytic hypothesis on the defect, this recovers a finite target for each reading. It does not fix the constants. More importantly, a charge in (2508) is the **free** matrix. A measured divergence on a small sphere is an input for bounding the residual, not that bound in full. There are also changes of its action on the label enclosed by the sphere.
+
+
+## Experiment CCCLXXX · The first cost of a Ward equation for an arbitrary word
+
+**PROVED conditionally by hand, unreviewed.** Work in the coordinates (2505). Here we can isolate some *finite measurements* which are still needed if one is to use the algebra test. On a slot use the grade of the original homogeneous free label as its cap. Write \(M_r\) for the scaled readings in this choice of frames, \(M_0\) for the limit. Use the mean table. Other viewers have the same separated asymptotics to inverse-log precision by (811), in any of the bounded moving columns here.
+
+Take a mixed current \(J=C_s,\ s\ge3\), as a symmetric traceless tensor, \(d=s+2\). A constant traceless symmetric parameter of rank \(s-1\) gives a flux on its remaining vector index. We use also the linear parameters obtained by transforming these constant parameters infinitesimally by a special conformal generator. They are linear combinations of products of constant vectors with one replaced by its bracket with the special field, taking the symmetric traceless part. Their symmetric derivative is pure trace since the factors are conformal vector fields. Contracting a differentiated parameter with the current therefore gives zero. Their free actions are the corresponding commutators in (2508), with order set by choosing the sign of the parameter. Indeed change the surface by the conformal flow exactly as in CCCXXXI.3. The area power three and \(s-1\) contravariant parameter factors cancel the primary power \(d=s+2\), and conservation restores the same surface. In particular no claim that the measured quantum action itself is the commutator is used.
+
+For a parameter \(f\) of these kinds write \(f(x_i+z)=\sum_{l=0}^1 f_{il}(z)\), splitting by degree in \(z\). On an input \(v_i\) of weight \(j_i\) at zero measure the packet
+\[
+  Q_{r,il}v_i=B_{m_{il}}\left(
+     \int_{|n|=1} n_a J_{r,a}(n; f_{il}(n))\,v_i(0)\, dS;0\right),
+       \qquad m_{il}=j_i+s-1-l.                                    \tag{2521}
+\]
+Here labels denote their lifts, outputs use the same coordinates and the parameter enters linearly. The radius is in scaled units, so points of the surface are at physical distance \(r\). By (1111) the maps tend to the corresponding free ones \(Q_{0,il}\). In the free computation the retained homogeneous degree is exactly \(m_{il}\) by conservation and scaling, as in CCCXXXI.3. For \(X=(v_i,x_i)_i\) let \(Q_r X\) denote the sum of substitutions of these labels at their slots, and set \(E_r X=(Q_r-Q_0)X\), including the \(f\) dependence. Then
+\[
+ \boxed{\quad
+ M_r(Q_0 X)=-M_r(E_r X)-e_r\,{\cal J}_0(J,f;X)+o(|e_r|).
+ \quad}                                                           \tag{2522}
+\]
+The last two terms need not have the same size. The free functional here is
+\[
+ \begin{split}
+ {\cal J}_0={}&\int_{\mathbb R^4}\Big\{
+     M_0\big(D_J^0(z;f(z))X\big)\\
+  &\hspace{4mm}-\sum_{i,l}{\bf1}_{|z-x_i|<1}
+     M_0\big({\cal W}_{\le m_{il}}
+           (D_J^0(z; f_{il}(z-x_i)),v_i(x_i);x_i)
+                                      (x_i)\,X_{\widehat i}\big)
+                               \Big\}\,d^4z.                       \tag{2523}
+ \end{split}
+\]
+Use the ordinary Wick and Taylor product of (1111). There is a single locally integrable difference and it is integrable at infinity. The estimate is uniform on compact separated configurations.
+
+### CCCLXXX.1 Boundary check
+
+**PROVED.** Integrate the divergence of the current times its parameter in a sphere of radius \(T^A\) with balls of radii \(T^{-A}\) deleted. On a little sphere project each packet in its own local expansion through \(m_{il}\). Move the projected flux to radius one using its divergence with the same fixed-distance probes, which remain a physical distance away. This uses the field \(P\cdot J_r=e_r\,U_{D,r}\) with \(U_{D,r}\) the normalized lift in (2505) of \(D_J^0\). Thus the sum of the projected fluxes at radius one is the outer flux minus the bulk divergence **less its local subtractions inside the integral** and minus the errors from the little fluxes. In particular the local terms in (2523) have the opposite sign to the bulk with the same multiplicative factor. Tiny balls missing from the other slots' individual subtraction integrals have vanishing cost by fixed separated bounds.
+
+For a little relative radius \(a\), work in the frame at \(ra\). By (910) and boundedness in the equivalent moving frames the current costs \(O_\epsilon(a^{-d-\epsilon})\), the normalized divergence label \(O_\epsilon(a^{-d-1-\epsilon})\) and the central slot \(O_\epsilon(a^{-j_i-\epsilon})\). The packet residual gains \(a^{m_{il}+1-\epsilon}\) in the exterior reading by (1663). With the factors \(a^{3+l}\) on the flux and \(a^{4+l}\) per log shell on the volume, both margins are \(a^{1-3\epsilon}\). Increase \(A\) to make the boundary cost \(o(|e_r|)\), using (2292).
+
+For large relative \(a\), the current admits no lower copy of its spin and type. Thus it costs \(O_\epsilon(a^{-d+\epsilon})\) in the frame at \(ra\). For the normalized divergence the smallest weight possible is \(d-1\), as in (2496). Its cost is at most \(O_\epsilon(a^{-(d-1)+\epsilon})\), including all lower admixtures. These estimates follow by integrating (910) on the allowed equivariant blocks: the limiting diagonal degrees there are at least the indicated numbers, so decreasing the length by the factor \(a\) is a contraction by that power with an arbitrarily small exponent loss. Both insertions are centered by their spin. Subtract the original cluster through three and use (1663), gaining \(a^{-4+\epsilon}\) in the mean table. For a singleton one may use its centered part directly: a positive centered slot has smallest weight four, and the scalar mean drops against the inserted label. This also handles a unit. With at most linear growth of the parameter the large flux exponent before losses is at most \(-5\), and the exponent per log shell in the normalized volume is at most \(-3\). Take the losses small. These estimates and (1111) on fixed shells prove (2522)–(2523) by first restricting to fixed endpoints. No division of an unestimated lower-weight projection by \(e_r\) is involved.
+
+For \(s=2\) take the full centered stress. Constant or linear conformal vector parameters give (2522) with zero first-order integral: rotation and translation are exact and the trace error is \(O(h)=o(|e_r|)\) by (1145). One can equivalently use (1129)'s actions for this case. The scalar multiplier for \(C_2\) is fixed by (812). This supplies the low-degree operators too.
+
+### CCCLXXX.2 How much remains at a fixed configuration
+
+**PROVED, a finite implication.** Extend a reading on invariant labels to ordered free jets at each slot by symmetrization and projection to color singlets, then apply the frames (2505), linearly in the entire polynomial label at that slot. The free charge actions on these inputs are the individual-leg sums by (2489), including in the linear case by commutation. The translation residual of (2520) is \(O(|e_r|)\) by the exact derivative matrices of (2504)–(2505). Its leading value after division by \(e_r\) is obtained by inserting their linear term in the free reading, one slot at a time.
+
+Consequently for any fixed finite list of such readings there is a finite list of centered-charge matrix entries (2521) whose maximum absolute deviation \(\delta_r\) from their free values has the following property. On any prescribed compact of distinct slots, the readings differ from a sum of allowed Wick contractions with constant coefficients measured at a single configuration by
+\[
+                          O(|e_r|+\delta_r).                      \tag{2524}
+\]
+One may arrange that the same finite list works for every compact, with constants depending on it and with a common reference configuration. To see this use (2519) for the list and the four directional equations on each required \(b_D\). The equations use finitely many \(f\) and jet inputs independent of the positions, with regular rational coefficients. In (2522) the translated parameter pieces are linear combinations with polynomial position coefficients of a fixed finite list of centered parameters. The necessary \(M_r\)'s multiplying the deviations are bounded on the enlarged compact. Use (2520) along the paths specified there. There is no constant term available for a list without compatible matchings. This quantitative implication uses no finite cutoff on the space of possible solutions to the Ward equations.
+
+**PROVED, first inhomogeneous term.** If the deviations in that finite list are \(O(|e_r|)\), (2524) has that same order. If their ratios to \(e_r\) have limits, subtract the constants measured at the reference configuration at their **actual** \(r\) values. After division by \(e_r\) the difference then converges on compacts. In fact insert into (2519) the right side of (2522), using the given limits and \(M_0\) for the multiplier readings. For each \(b_D\) integrate the corresponding limiting derivative given by the same substitution in (2520) and its linear translation term. The limit is independent of path because it is the limit of endpoint differences. This proves the assertion, including without a rate on the reference constants themselves.
+
+**ARGUED.** The finite implication is weaker than a first-order matching theorem. Merely knowing \(\delta_r\to0\) does not prove \(\delta_r=O(|e_r|)\). Nor would such an estimate by itself determine the derivatives of all the constants. At present the free calculation removes a functional ambiguity in solving these identities. The local charge matrices and residual coefficient tensors are measurements on the same theory, still to be determined.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Shell margins, index shifts and signs in (2521)–(2524). The sphere identities, compact bounds and reductions are hand arguments. Files `scratch/WardShell.lean` and `scratch/WardShell.log`. The remote and local SHA-256 agreed. Preflight reported 77% free and load averages 2.33 2.11 2.04. Command `~/.elan/bin/lean -j1 -M 4000 WardShell.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.WardShell.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardShell.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.WardShell.signs' depends on axioms: [propext, Quot.sound]
+'R2456.WardShell.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXXI · Which centered operations can occur in a commutator?
+
+**ARGUED.** For (2524) it is natural to try to measure only one charge and recover the others by commutation. Three potential errors are a leakage through a higher output cap, a surface enclosing the other charge, and the possibility of generating a new conserved vector. We address them here at accuracy \(O(|e_r|)\). In particular we will not assume that the unbroken Ward algebra of the comparator is the algebra of the measured charges.
+
+### CCCLXXXI.1 Local action on a packet
+
+**PROVED by hand, conditional and unreviewed.** In this and the next experiment write \(\simeq\) for difference \(O(|e_r|)\) in moving coordinates on **each fixed finite list** of inputs and output caps. For a charge \(A\) take the currents and parameters of CCCLXXX, homogeneous about zero of degree \(l=0,1\), or the full centered stress with any of the conformal parameters through \(l=2\). Put \(t=d-3-l\) for its grade change. Write \(Q_A\) for (2521) centered at zero with this parameter, from grade \(j\) through \(j+t\), using a direct sum convention on inputs. Negative output caps mean zero. We can include a constant parameter of either flip current, with the same weight convention. In a translated slot expand the parameter around that slot and use the corresponding centered operations, denoting the resulting sum on all slots by \(A_{\rm in}X\). Then for a packet on fixed scaled compacts with bounded inputs,
+\[
+                     B_m(A_{\rm in}X;0)
+                     \simeq Q_A B_{m-t}(X;0) .                     \tag{2525}
+\]
+The right side already takes values through \(m\). In this equality one may measure each input using its assigned higher cap instead of its exact grade, to the same accuracy. All the maps are bounded on fixed caps. For stress translations the measured action can be taken to be \(P\), and for rotations the exact index action, by (925).
+
+First we improve the exterior estimate for the divergence in CCCLXXX.1 on \(1\le b\le T^A\) for any fixed \(A\). In the frame at \(rb\) it costs
+\[
+       \|P\cdot J_r\|_{rb}\ \le C_\epsilon |e_r| b^{-d-1+\epsilon}.
+                                                                    \tag{2526}
+\]
+Indeed the physical log derivative of \(J_r\) in its own units is \(d J_r+O(h)\) by CCCLXXV.1 and (2502). Compare \(b^{-d}J_{rb}\) with the original \(J_r\) in the frame at \(rb\). Integrate the derivative of \(a^{-d}J_{ra}\) from 1 to \(b\) against \(da/a\), changing the frame from \(ra\) to \(rb\) on the weight-\(d\) current type, with no lower copies. By (910) the cost is \(O_\epsilon(h b^{-d+\epsilon}\log b)\). Take the derivative in scaled position in the fixed \(rb\) frame, which costs \(O(1/b)\) by (914). The main term there has divergence \(O(|e_{rb}|)\) in its own units by (2501). Now \(|e_{rb}|=O(|e_r|)\) and \(h\log b=o(|e_r|)\) on this range by (2335). Small \(b\) uses the original cap-\((d+1)\) bound. The linear and constant parameters contract the divergence exactly, with no differentiated parameter term. Stress gives the corresponding bounds by its trace factor on log-power intervals.
+
+For (2525) use the fixed probes for \(B_m\). At a small radius around any slot, expand each homogeneous part of the parameter around its own center and replace the flux by the corresponding measured label there. In the final coefficient this costs \(O_\epsilon(a^{1-3\epsilon})\) at relative radius \(a\), by precisely the inner calculation in CCCLXXX.1 with (2249) in place of (1663). The projected divergence difference costs the same per log shell times \(O(|e_r|)\). This gives the left side on a sphere of fixed large scaled radius enclosing \(X\), to the stated accuracy. Subtract the same flux with \(B_{m-t}(X;0)\) at zero, and move the difference to \(T^A\). At radius \(b\) the flux costs \(O_\epsilon(b^{-t+\epsilon})\) in its own units. The packet difference gains \(b^{-(m-t+1)+\epsilon}\) in (2249), and conversion to the final frame through \(m\) costs \(O_\epsilon(b^{m+\epsilon})\). By (2526) the divergence differences cost the same with the additional \(|e_r|\) per log shell. The resulting exponent is \(-1+3\epsilon\). If \(m-t<0\), do not subtract, use boundedness in the exterior units up to an arbitrarily small loss by (1663) or (1657), and the exponent \(m-t+\epsilon'\) is still strictly negative. The boundaries can be taken negligible by a sufficiently large \(A\). Moving the single output flux back to radius one proves the formula with assigned cap \(m-t\). If a little-sphere input has negative output cap, the raw exponent of its flux is at least one and no local subtraction is needed.
+
+To compare through two caps on the same input of grade \(j\), measure the unit flux through the higher output and consider the extra fixed strata above \(j+t\). Shrink to a small sphere of radius \(a\). In the moving unit frame these strata gain \(a^{j+t+1-\epsilon}\) on conversion from the frame at \(ra\) by (920), (910) on the higher quotient and (1663). The flux costs \(O_\epsilon(a^{-j-t-\epsilon})\) including the central label; the divergence costs the same times \(O(|e_r|)\) per log shell. This proves the extra strata cost \(O(|e_r|)\), as claimed, also for an empty lower cap. The graded units of (2505) may be used for the input splitting since they converge to the free ones. The assertions are about finite-dimensional operators, so changing inputs by \(O(|e_r|)\) in fixed caps in any of these compositions is harmless.
+
+### CCCLXXXI.2 The vector producing a bracket
+
+**PROVED.** For \(A\) as above and an input of grade \(j\), the sphere shift gives
+\[
+           [Q_A,P_b]\simeq Q_{\partial_b A}.                      \tag{2527}
+\]
+The derivative here acts on the explicit parameter. One can also use the formula for the following larger class. Consider polynomial vectors
+\[
+              Y_\mu(z)=\sum_\alpha z^\alpha Y_{\mu,\alpha}(z),
+ \qquad Y_{\mu,\alpha}\text{ a point field of cap }3+t+|\alpha|,
+                                                                    \tag{2528}
+\]
+with fixed degree bound, bounded coefficients, and divergence \(O(|e_r|)\) coefficientwise as a polynomial with field coefficients, counting the derivatives of both parts. Take the integrated action at unit radius, measured through \(j+t\) on an input of grade \(j\). We need (2527) on this class only for \(t\ge0\), with the normal basis (2505), in which \(P_b\) maps grade \(j\) exactly to grade \(j+1\). In particular \(Q_{\partial_b Y}\) there is through \(j+t+1\).
+
+To check the formula, translate the whole sphere and the point label in a fixed direction, including the explicit parameter evaluated at the new surface. Differentiating by translating the packet gives \(P_b Q_Y\) plus the explicit parameter derivative, to an \(O_\epsilon(r^{1-\epsilon})\) error by the translation Taylor argument of (2498). Before the projection \(\pi_m\) the first derivative through \(m\) uses *all* the lower strata through \(m-1\) with one derivative, giving \(P_b B_{m-1}\); the fixed-probe remainder is unchanged. Differentiating instead by moving the surface and input gives \(Q_Y P_b\) plus the integral of the divergence times normal velocity. This costs \(O(|e_r|)\) by (1111). This proves (2527). For \(t=-1\) as used for ordinary special transformations the same argument works on positive inputs, and the unit has zero action to this precision by the actual stress identities.
+
+Now let \(A,B\) be two of the original currents with explicit homogeneous parameters and let \(t=t_A+t_B\ge0\). The commutator is given to this accuracy by a vector (2528):
+\[
+              [Q_A,Q_B]\simeq Q_Y,\qquad
+              Y_\mu(z)= Q_{A\text{ centered at }z}
+                               \big(J_{B,\mu}(z;f_B(z))\big).       \tag{2529}
+\]
+In the formula \(Q_A\) acts on the **field label**, keeping \(f_B(z)\) fixed. Indeed apply (2525) to the second surface packet with an input \(v\) of grade \(j\) and final cap \(j+t\). The outside action is \(Q_A Q_B v\), and the inside at zero gives \(Q_B Q_A v\); the other inside action is the integral in (2529). The cap comparison in CCCLXXXI.1 accounts for the different possible assigned caps on the intermediate labels. The formula also holds for a negative total shift whenever used on grades with the intermediate and final caps nonnegative. The cap of a coefficient of degree \(|\alpha|\) in the translated parameter is precisely bounded by \(3+t+|\alpha|\) since lowering the centered polynomial degree raises the cap by that same amount. Taking the divergence and using (2527) on the field slot combines the derivatives of the translated parameter and the field label into the centered action on the divergence of \(B\), up to \(O(|e_r|)\). Explicitly the derivative of \(Q_{A\text{ centered at }z}\) is \(Q_{\partial A\text{ centered at }z}\), which adds to \(P Q_A\) to give \(Q_A P\). Differentiation of \(f_B\) is exactly the remaining term. This proves the small-divergence requirement of (2528), including for stress conformal generators which have trace \(O(h)\).
+
+### CCCLXXXI.3 A bounded inverse for approximate currents
+
+**PROVED.** Suppose the operation of (2528), \(t\ge0\), commutes with translations to order \(\simeq\) on each fixed cap. Then it is, to that accuracy, a bounded linear combination of constant charges of the free list lifted as above, of changes \(1\le k\le t\). In particular it is zero to that accuracy if \(t=0\). If also \([{\bf D},Q_Y]\simeq t Q_Y\), where \({\bf D}\) is the dilation charge, only change \(t\) need be retained. The coefficients here can be taken equivariant for equivariant families of operations.
+
+First consider a constant vector of cap \(t+3\) with small divergence. At the free limit the kernel of its divergence consists of curls, constant unit vectors and the independent current vectors through that cap by the polynomial argument of CCCLXXIV.1, keeping the primitive relations. The limiting divergence on a complement is bounded below. Lift the curls by actual curls, and the independent vector currents by the chosen lifts, using full stress where appropriate. The lifts remain independent in a basis, with divergences \(O(|e_r|)\). Thus a bounded vector with small divergence has remaining component \(O(|e_r|)\) by inversion on the complement. The curl has zero integral against any interior label, by the tangential rotation identity on the sphere with antisymmetric indices. A constant unit vector also has zero flux. By CCCLXXXI.1 the lifted current actions may use their own caps. These constant operations are uniformly independent even on a fixed finite test list. At the free limit (2490) and its reflection detect every parameter: the coherent symbol is a nonzero map on each irreducible component, and different degrees or chiral outputs separate the components. To test an operation on an invariant quadratic, take a square of an arbitrary strength with the color metric. Its variation is twice that strength times its image, with the same color sum. If a one-leg map were nonzero on that input, setting all but one color to zero would give a nonzero polynomial in the jet algebra. This proves detection on the unit and cap-four list, hence the uniform inverse by (1111). In particular a constant vector with small divergence **and** small charge is a curl plus unit up to \(O(|e_r|)\), with bounded coefficients on the chosen lists.
+
+For a polynomial vector, the top positive-degree coefficients are constant vectors with small divergence and small charge. Indeed the first follows at the highest polynomial degree, and for the second commute with translations repeatedly using (2527), starting with the assumed commutation. A parameter derivative still has small divergence since it commutes with the full divergence on such polynomials. Replace each top coefficient by a curl plus unit up to the indicated error, and subtract the **full curl** of the polynomial times its antisymmetric preimage. This cancels that part at the top and leaves only lower explicit powers with the allowed caps. Polynomial unit components can first be projected out on every degree. The normal basis sends derivatives of positive grades to positive grades, so the unit polynomial has ordinary divergence \(O(|e_r|)\) by itself. Its flux is that small times the input by the divergence theorem. Removing it preserves the hypotheses. Descend to the constant case. All corrections and inversions used only fixed finite matrices with bounded norms. For a family with tensor parameters one may average over rotations, or take invariant complements throughout.
+
+Finally \([{\bf D},Q_A]\simeq t_A Q_A\) for the original charges. Apply (2529) with the dilation on the outside. At \(z\) it acts by \(z\cdot P\) on the label plus its centered dilation. The latter is \(d\) on each current to \(O(|e_r|)\) by (2502) or the stress normalization. Integrating \(z\cdot P\) on the unit sphere gives \(-3-l\) times the charge plus the divergence boundary term, by differentiating the sphere radius with the explicit parameter included. This proves the claim. It applies to the stress special charge too, with shift \(-1\), on non-unit inputs; its unit action is zero to this accuracy. The Jacobi identity therefore gives the sum of the changes on a bracket. For the combination of constant charges just proved, the dilation condition and the uniform independent tests eliminate all other changes. This proves the bounded inverse assertion.
+
+**ARGUED.** The physical theory need not have any of these conserved higher charges at finite scale. What has been used is an estimate in a finite-dimensional space of nearly conserved vectors, with the curl correction performed before dividing any vanishing term. This distinction is why the additional rank in (2505) is compatible with the computation.
+
+
+## Experiment CCCLXXXII · One higher current generates the constant operations to first-order accuracy
+
+**PROVED conditionally by hand, unreviewed.** One can choose scalar normalizations tending to the ones in the free polynomial test so that the centered constant operations for all the mixed currents are, up to \(O(|e_r|)\), **fixed Lie polynomials in the translations, centered special operations, and the constant spin-three charge**. The same holds for the linear parameters of (2508). All bounds are for each finite test separately, regardless of the cap. The scalar choices change no leading free matrix; they are allowed in this argument since a Ward comparison for a fixed current can be multiplied by that same scalar on both sides. In particular no claim that the physical strength \(g_r\) itself can be rescaled arbitrarily is used.
+
+### CCCLXXXII.1 Constant parameters and the first bracket
+
+**PROVED.** Denote by \(T_f\) now the measured constant charge for \(C_{k+1}\), \(f\) homogeneous of degree \(k\ge1\) on the null cone, normalized at the free limit to act on individual legs as \(\epsilon f(z)\) in (2508). At \(k=1\) take the ordinary translation. Use \(K\) for a centered measured special operation in the corresponding vector basis. We have
+\[
+ [T_f,T_g]\simeq0,\qquad
+ R_{K,f}:=[K,T_f]\simeq\text{the charge with the free linear parameter}.
+                                                                    \tag{2530}
+\]
+Indeed the first bracket commutes to this precision with translations by (2527) and Jacobi, and has dilation change \(k+m\) for \(g\) of degree \(m\). By (2529) and CCCLXXXI.3 it can therefore involve only constant charges of that change. A flip would require one spinor degree \(k+m+2\), above the maximum \(k+m\). The mixed possibility has polarization type \([k+m,k+m]\), which occurs once in the parameter product, by full symmetrization. But the two inputs have combined reflection twist \((-1)^{k+1+m+1}\) and that charge has twist \((-1)^{k+m+1}\). Full symmetrization has no extra determinant twist. Thus this map is absent as well.
+
+For the second bracket apply (2529). At a translated position the action of the stress special field on \(J=C_{k+1}\) is (2247), with zero centered lowering and dilation \(d\) to the required precision by (2502). For stress itself use its traceless part, with trace \(O(h)\). The displacement can be rewritten modulo a curl:
+\[
+ K^\nu P_\nu J_a
+    =\partial^\nu(K_\nu J_a-K_a J_\nu)
+      -(\operatorname{div}K)J_a+(\partial^\nu K_a)J_\nu
+                                     +K_a P^\nu J_\nu .
+\]
+Here \(K\) in the polynomial on the right denotes the vector field at that position, and the derivative of the curl differentiates both factors. The last term is \(O(|e_r|)\) by (2501), and the curl gives no flux. The skew part of \(\partial^\nu K_a\) cancels the rotation of the vector slot. The remaining terms are exactly the free linear parameter on the other indices, since \(-4\sigma+\sigma+d\sigma=(d-3)\sigma\), one scale factor per remaining index. This is the same index calculation as for the free change of surface in CCCLXXX. Thus the second bracket agrees with that measured linear operation with the sign dictated by its free value. In particular as a map of \(K\) and the parameter \(f\) it vanishes to this accuracy on the joint highest type \([k+1,k+1]\). For example take both the special direction and all the tensor factors to be the same null vector \(X\); the bracket of its translation with \(K_X\) is zero, by direct differentiation of \(K_X\). These tests span the highest coupling.
+
+Consider the next bracket. Its free value is the constant multiplication \(T_{\{K;f,g\}}\) with, for \(K\) in the spinor basis of (2508),
+\[
+           \{K_{ac};f,g\}
+              =(\partial_{u_a} f)(\partial_{v_c}g)
+                        +(\partial_{v_c} f)(\partial_{u_a}g).
+\]
+The polynomial is balanced, of cone degree \(k+m-1\). We claim
+\[
+            [R_{K,f},T_g]\simeq
+                 c_{km}\,T_{\{K;f,g\}},\qquad c_{km}=c_{mk}\to1 .
+                                                                    \tag{2531}
+\]
+Commutation with a translation gives a bracket of two constants to this accuracy, by (2527),(2530), hence zero. The change is \(k+m-1\), by the dilation identity and Jacobi. The operation has a representative (2528) with small divergence by using the linear charge in (2530). Apply CCCLXXXI.3. Also Jacobi makes it symmetric in \(f,g\) to the same accuracy. Therefore the leading allowed tensor must vanish on **either** highest coupling of \(K\) with \(f\) or with \(g\). More precisely the extracted constant parameter coefficients are in finite-dimensional intertwiner spaces and the uniform inverse on quadratics controls their errors. Project to the exact kernel of these two restrictions at bounded cost on the errors, by a fixed inverse on a complement. The following multiplicity calculation applies there.
+
+A flip would have left degree \(k+m+1\), say, so the left coupling is completely symmetric. Test the three arguments on spinor powers. With left flags symmetrized, on the right the expression would vanish when the right spinor of \(K\) equals that of \(f\), and also when it equals that of \(g\). For independent right flags of \(f,g\) a linear function of the right flag of \(K\) cannot vanish on both unless zero. Here the highest-coupling restriction permits taking the left flag of \(K\) equal as well: one may set **all** left flags equal when testing a completely symmetric left coupling. This excludes both flips.
+
+For a mixed output the degree on each side is \(k+m-1\). On one side call the three flags \(a,b,c\) for \(K,f,g\). There are exactly two couplings to this degree, with values proportional to
+\[
+                  [a,b] b^{k-1}c^m,\qquad [a,c]b^k c^{m-1},
+\]
+with symmetrized remaining indices. These are independent by coincidence tests and exhaustive by the two successive spin product rules. In their tensor square the same-choice terms on the two sides are excluded by the highest-coupling restrictions (set \(a=c\) in both or \(a=b\) in both). The two cross choices are exchanged by reflection, leaving at most one coefficient. The free nonzero formula above realizes this coefficient. Its nonzero character at each \(k,m\) follows by testing powers of the same matrix entry and the corresponding two differentiation indices. This proves (2531), with real scalars in the real conventions by averaging. Exact symmetry of the chosen scalars can be imposed by averaging since their discrepancy is \(O(|e_r|)\). Also take \(c_{1m}=1\): the case \(g\) linear follows from (2527) on the linear parameter in (2530), whose derivative is the corresponding constant with the very same normalization. No current comparison between two different spins is needed for that step.
+
+### CCCLXXXII.2 The associativity of the scalar normalizations
+
+**PROVED.** Put \(b_{pq}=c_{p+1,q+1}\), \(p,q\ge0\). Multiplying each \(T\) of degree \(k\) by \(u_k\) multiplies \(c_{km}\) by \(u_k u_m/u_{k+m-1}\). Keep \(u_1=u_2=1\), then choose \(u_{m+1}=c_{2m}u_m\) for \(m\ge2\) using the initial coefficients. This makes \(b_{1q}=1\) for all \(q\) and leaves \(b_{0q}=1\). Each \(u_m\) tends to one. Choices are made on the late tails where the respective factors are nonzero. Use the new coefficients and actions for the rest of this experiment.
+
+For a cone polynomial \(h\) homogeneous of degree \(p\) let \(L_h\) be the operation from \(R_{K,f}\) with \(f_{ac}=u_a v_c h\) summed and divided by \(2(p+2)\), as at (2509); here \(u,v\) inside the polynomial are the two spinors. Its free action on a jet is \(h(E+1)+(p/2)h\). It is a linear-parameter flux up to the same error, of dilation change \(p\). For \(g\) homogeneous of degree \(m\ge1\), (2531) gives
+\[
+          [L_h,T_g]\simeq m\,b_{p,m-1} T_{hg}.
+\]
+If \(a\) has degree \(q\), we have also
+\[
+                 [L_h,L_a]\simeq(q-p)b_{pq}L_{ha}.                 \tag{2532}
+\]
+To see this, the difference in (2532) commutes with ordinary translations by the preceding equation and Jacobi, since \((q+1)b_{pq}-(p+1)b_{qp}=(q-p)b_{pq}\). It has polynomial representatives of the required small divergence and change \(p+q\). Invoke CCCLXXXI.3. A flip needs one spinor degree above \(p+q\). The mixed constant at \(p+q\) has reflection twist \((-1)^{p+q+1}\), whereas the two linear Euler operations carry twists \((-1)^p,(-1)^q\). The latter statement follows also from the construction: the parameter for \(C_{p+2}\) has twist \((-1)^{p+2}\) and the added contraction with \(K\) uses no alternating four-tensor. Hence the mixed possibility is excluded. A zero change allows no constant charge. This proves (2532).
+
+Finally take \(p=1\) and commute (2532) with \(T_g\). By Jacobi and the preceding formula, cancel \(m\) and compare the coefficients of the nonzero operation \(T_{hag}\), choosing nonzero powers of a common matrix entry. Its norm on a fixed test is bounded below by the free limit. This gives
+\[
+       (q+m)b_{q,m-1}-(m+1)b_{q,m}
+                          \simeq (q-1)b_{q+1,m-1}.                 \tag{2533}
+\]
+Since \(b_{q,0}=1\), induction on \(m\), with the assertion for every fixed \(q\) at the previous step, gives \(b_{q,m}\simeq1\) for all fixed \(q,m\). Each use needs only a finite triangular set of equations. In particular \([L_h,T_g]\simeq m T_{hg}\) at \(p=1\) generates all constant operators successively, since ordinary degree-one entries generate the cone ring. Equations (2530) then generate all the required linear-parameter operations.
+
+**PROVED, consequence for (2524).** In the derivative coordinates (2505) one may use, instead of the list of all charge errors there, just the errors of the **constant spin-three matrices and centered special matrices** on sufficiently many fixed grades. Indeed every polynomial in the preceding generation involves only bounded matrices on finite caps, and the translation errors cost \(O(|e_r|)\) exactly by (2504). Subtract the corresponding free polynomial one factor at a time. The normalizations above can be used in (2522), since they multiply the entire identity and tend to one, and \(T_2\) was left fixed. This conclusion does not assume any rate on the \(u_m-1\). The linear combination with the free action in that identity always uses the newly normalized measured charge minus the fixed limiting action.
+
+**ARGUED.** The result controls the algebra relations to first-order accuracy, not the possible near-representations of that algebra on the whole label space. A scalar normalization supported on a high spin is no longer a separate unknown in the bound (2524). The remaining possible changes in the action on high-weight fields are genuine obligations.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Shift and boundary exponents and the scalar Jacobi arithmetic of (2525)–(2533). Two unused-binder linter warnings remain in the last check. Representation and surface arguments are by hand. Files `scratch/ChargeRelations.lean` and `scratch/ChargeRelations.log`. The remote and local SHA-256 agreed. Preflight reported 77% free and load averages 1.99 2.02 2.00. Command `~/.elan/bin/lean -j1 -M 4000 ChargeRelations.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.ChargeRelations.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.currentDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.eulerBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCCLXXXIII · A linearized rigidity question for the charge actions
+
+**ARGUED.** A test suggested by the formalization histories is to separate the question about *homogeneous* equations from any claim to control an asymptotic error by them. Could the remaining operations in (2533) move infinitesimally, while the derivatives stay fixed, and still evade the correlation tests? We will solve this linear question on the whole jet list. A common infinitesimal rescaling of the degree-two operation is allowed in the answer. Issues of taking a limit of divided errors on an infinite list are discussed separately.
+
+### CCCLXXXIII.1 Precise hypothesis
+
+**PROVED in CCCLXXXIII–CCCLXXXV by hand, unreviewed, as an algebraic implication.** Use the free invariant label space \(F\) with finite sums, including every finite weight. Give operations and multilinear readings a first variation over \(\mathbb C[\varepsilon]/(\varepsilon^2)\). At order zero take the free actions at the origin and the free Wick readings. Make the following assumptions on the variation.
+
+1. Translations \(P\), the rotation action including reflections, and the unit are fixed. Operations kill the unit. Dilation \(D\), special operations \(K\), and the operators \(T_f\) of (2508) are filtered with shifts \(0,-1,k\) respectively for homogeneous \(f\) of degree \(k\ge1\). They have the rotation types used above, are linear in the parameters, \(T\) of degree one is \(P\), and the conformal brackets on \(D,K,P\) and rotations are unchanged. Also \([D,T_f]=kT_f\).
+2. The \(T_f\)'s commute, and
+\[
+                       [[K,T_f],T_g]=T_{\{K;f,g\}}                 \tag{2534}
+\]
+as in (2531) with coefficient one. No relation for brackets of two higher negative modes is assumed.
+3. On separated positions the varied readings obey infinitesimal Ward identities for these operations. At a translated slot the action is conjugation by the formal translation of its jet, as in (2508). In particular \(T_f\) acts by the same matrix everywhere, \(D\) adds the position derivative \(x\cdot P\), and \(K\) has the additional rotation, dilation and displacement terms in (2247). All of these translated operations on labels are finite because the iterated commutators with \(P\) terminate. The hypotheses here include the equations on words with arbitrarily many, but finitely many, labels; no growth, Hilbert-space positivity or analyticity on a series of variations is assumed.
+
+Then a change of basis \(1+\varepsilon B\) with \(B\) filtered, commuting with \(P\) and orthogonal rotations, and vanishing on the unit, brings \(D,K\) back to their free actions, and brings every \(T_f\) of degree \(k\) to
+\[
+                         (1+\varepsilon a(k-1)) T_f^0              \tag{2535}
+\]
+with one constant \(a\). Real variations admit real changes. Consequently the changed readings obey the unvaried diagonal Ward equations of (2508) to this order. If they also obey translation of each slot by derivative insertion, their remaining first variations are constant linear combinations of Wick matchings by (2518)–(2520). The constants may still depend on the slot types and color tensors.
+
+In the application these would be homogeneous equations, for example after taking differences with errors of order strictly larger than \(|e_r|\), if the corresponding common divided limits exist. This is not an assertion that they do exist. Superscripts zero on operations will be omitted in the proof when the intended order is clear.
+
+### CCCLXXXIII.2 The sectors and a commutant check
+
+**PROVED.** Decompose \(F\) by the numbers of plus and minus legs. A sector with \(b\) legs, with signs in fixed order, is the space
+\[
+                    (M\otimes W_b)^\Gamma,\qquad
+    W_b=((\mathfrak g_{\mathbb C})^{\otimes b})^{G},\qquad
+                    \Gamma=S_{b_+}\times S_{b_-}.                  \tag{2536}
+\]
+Use the invariant metric for duals. The action on jets and color indices in a slot is simultaneous. This is ordinary polarization of the symmetric polynomial, with the derivative signs included in \(M\) as in (2508). The component of a homogeneous label in (2536) is a polynomial on the two spinors of each leg, with the degree differences as before. The free actions preserve the sectors.
+
+At a point where each spinor pair gives a nonzero cone matrix and all cone matrices are distinct, evaluation in a sector can realize any color value in \(W_b\). Indeed choose at each leg a nonzero monomial in the two excess spinors. Multiply the product by a polynomial separating the finitely many ordered points of the permutation orbit, and symmetrize with the required color vector. Locally, on charts with one chosen matrix entry nonzero at each leg, the excess-spinor factors trivialize a rank-one module on the ordered configuration as in CCCLXXVII.4. The spinor degree conditions precisely prescribe the scaling of this trivialization. First jets, and any fixed orders of jets, can likewise be prescribed independently at a finite set of distinct ordered configurations consistent with the permutations. For this use the ordinary polynomial coordinates on each invertible-entry chart and clear chart denominators to the required finite order by Taylor expansion of their inverses. Ideals of distinct points are comaximal, and so are fixed powers by the binomial expansion. Thus one may interpolate prescribed finite jets simultaneously (for two ideals use a decomposition of one into their sum and then induct). These statements work over any extension field.
+
+As one useful check, a linear operator on \(F\) commuting with \(P,K,D\), rotations and all \(T_f\) has to act by constant color matrices in (2536). To see this, insert the operator on one side of a free two-point function at fixed nonzero separation. It commutes also with all the translated operations. The pair now obeys (2508), so the two legs lists must be paired bijectively across the two slots, with opposite signs. This forces sector preservation by the nondegeneracy of free tests against all jets of the opposite sector at that separation. One proof of nondegeneracy is the reflected positive metric on each finite cap by (912), including all its lower grades; the reflected test preserves the appropriate sector exchange. After symmetrization, each allowed bijection is the same free product with a possibly permuted color pairing. Thus the result is the free function with a constant linear map on \(W_b\), averaged for the simultaneous permutations. Indeed the color form on \(W_b\) against the opposite sector is nondegenerate by the positive compact metric, so an arbitrary such coefficient tensor gives a matrix. The permutation average is sufficient since the tests are symmetric. By nondegeneracy this identifies the operator. This argument needs only one separation.
+
+### CCCLXXXIII.3 Grading and the upper triangular changes
+
+**PROVED.** For the proof conjugate operators by \(1+\varepsilon B\); this adds \([B,\rho]\) to the first variation of a free operation \(\rho\). Transform readings in the inverse basis. First remove all strictly lowering parts of the dilation variation by dividing the corresponding blocks by the nonzero grade differences, with sign chosen to cancel. The change commutes with \(P\) since the variation of \(D\) does, by \([D,P]=P\), and decomposition by degree preserves this property. The change is equivariant. Then the dilation variation has grade zero. The dilation bracket for each operation \(A\) of shift \(t\) is
+\[
+        ([D^0,\ \cdot\ ]-t)\delta A=-[\delta D,A^0].
+\]
+The left side has no component of shift \(t\), the right has only that component. Thus the variations of \(K,T_f\) have the indicated pure degrees and \(\delta D\) belongs to the commutant just proved. In particular there is no off-sector variation of \(D\).
+
+Fix a block from a source sector to a target sector of greater leg number, or of the same leg number but different sign counts. Write the operation on the source as multiplication by \(\tau_f=\sum_i\epsilon_i f(z_i)\). Evaluate the target at a generic ordered spinor tuple \(y\) with cone coordinates \(y_i\); write its multiplication value as \(\tau_f(y)\), using the target signs. For precision these evaluations may use the rational function field in the target spinors. Extend operations linearly in external coefficients over that field, keeping those coefficients distinct from input variables. Put
+\[
+       d_f=\tau_f-\tau_f(y),\qquad
+                   A_f(m)=(\delta T_f\,m)(y).
+\]
+All statements in this paragraph concern the specified block. The first-order commutation equations give
+\[
+                        A_f(d_g m)=A_g(d_f m).                     \tag{2537}
+\]
+The \(d_f\)'s generate the unit ideal on the ordered source cones. Otherwise at a prime containing them interpolate on nonzero values as in CCCLXXVII.3. Every distinct nonzero target must occur in the source with its signed multiplicity, impossible for these blocks. Hence choose a representation \(1=\sum d_{f_i} a_i\), averaging the \(a_i\) under the source permutations. The row
+\[
+                           B_y(m)=\sum A_{f_i}(a_i m)
+\]
+satisfies \(B_y(d_f m)=A_f(m)\) by (2537), and is unique with this property. The same argument includes an empty source. The quotient of the source by all \(d_f\) is zero. Thus this row commutes with translations since their variations vanish, and it removes the whole \(T\) variation in that block by using the negative sign in conjugation.
+
+Here is why the rational row defines a polynomial label. Work in the target polynomial spinor ring localized at any irreducible polynomial, i.e. allow denominators not divisible by that polynomial. The ordered target cone values are still nonzero and distinct at every prime of this localization. For the zero condition no irreducible divides all four products \(u_a v_c\). For equality of two different cone entries as matrices, the differences of their \(00\) and \(11\) entries are nonconstant polynomials in disjoint variables and have no common irreducible factor. These facts also exclude the conditions at the zero prime. The unit-ideal argument therefore works over this localization, using the prime fraction field if it were to fail, and gives a regular row there by the same uniqueness over the full fraction field. A rational function regular at all these primes is polynomial by canceling factors in the polynomial ring. The factorization fact here follows by induction on variables from the one-variable division algorithm over the fraction field: a product of primitive polynomials is primitive by reduction modulo each prime factor in the coefficient ring, so clearing contents recovers factorization and uniqueness over that ring.
+
+Uniqueness also gives the target spinor covariance under the leg rescalings \(u_i\mapsto a_i u_i,\ v_i\mapsto a_i^{-1} v_i\) and under permutations, because it holds for \(A_f\) and \(\tau_f(y)\) is unchanged. Thus the polynomials have the prescribed degree differences. The row has degree zero as a map of field grades: equivariance of its equations under simultaneous grading and the degree of \(\delta T_f\) imply this by uniqueness, or one may retain just the degree-zero part. Average over compact rotations, including reflections on the paired blocks, and conjugation for real inputs. The unit is fixed (there is no other grade-zero sector). Although there are infinitely many blocks, each input has only finitely many targets after keeping the degree, so this is a single allowed change.
+
+After this change the variation of \(K\) in each of these blocks also vanishes. Equation (2534) now says its double commutator with the multiplication operators is zero. At \(y\) it therefore kills \(d_f d_g m\) for every \(f,g,m\); they span since the \(d_f\)'s generate the unit ideal, twice. Evaluation at generic tuples detects polynomial labels. This proves the asserted triangular step without any bound on the number of jets in a variation.
+
+
+## Experiment CCCLXXXIV · The equal-sector blocks of the linearized test
+
+**PROVED by hand, unreviewed, in the algebra problem of CCCLXXXIII.1.** We now use a sector (2536) as both source and target, with \(b>0\). The unit sector is fixed. On an ordered tuple \(y\) of nonzero distinct target cone points there is a possible obstruction to solving (2537) by a change of basis. We compute this obstruction, including why a rational solution on the complement of collisions gives an actual polynomial change of basis.
+
+### CCCLXXXIV.1 What an infinitesimal change of the commuting matrices measures
+
+**PROVED.** For now use generic \(y\), over the rational function field. With the same \(d_f,A_f\) of (2537), put \(\mathcal H=\{f:f(0)=0\}\) on one cone, extended in the coefficient field. The quotient of the source sector by the \(d_f\)'s is its value at \(y\), and modulo their squares one sees precisely the values and first jets there, with the other ordered permutations determined. More precisely one quotients by the ideal they generate and then by its second power. On the ordered cones the ideal is the intersection of the ideals of the distinct permutation graphs \(z_i=y_{\sigma i}\), \(\sigma\in\Gamma\).
+
+Here is the ideal argument. At a prime containing the moments the interpolation in CCCLXXXIII.3 now forces exactly one source of the correct sign for each mark, so the prime contains one graph ideal. Near that graph take the three coordinates per cone from the chart of (2516). The differentials of the \(d_f\)'s span all the normal coordinates to the graph: the one-cone first derivatives at the \(b\) distinct marks are arbitrary by interpolation (take also value zero at the origin). The graph ideal is generated by the coordinate differences, and the spanning modulo its square gives generation in the local ring by the finite-generator determinant argument of (2510). At every other prime there is nothing to prove. This proves equality globally, since any nonzero quotient of the two ideals would survive at a prime. The graph ideals are comaximal, so powers of the intersection are intersections of the corresponding powers, by the two-ideal identity for comaximal ideals and induction. The same argument works over any base localization of the ordered target ring on which the marks are nonzero and distinct at every prime. Use charts locally at each prime and interpolation in its residue field. The coordinate differences there generate the graph ideal over the base. The ideal claim passes to the ordered spin modules by tensoring with their local rank-one frames, then to simultaneous invariants by averaging. In particular moment-ideal multiples of invariant inputs suffice, because the moments themselves are invariant.
+
+Consider finite sums of pairs \(\sum m_i\otimes f_i\) with \(\sum d_{f_i}m_i=0\), modulo the relations
+\[
+                          d_g m\otimes f-d_f m\otimes g .
+\]
+By (2537), \(\sum A_{f_i}(m_i)\) is well defined there. Evaluation of the \(m_i\)'s at \(y\) identifies this relation space with
+\[
+                  W_b\otimes\ker\left(\mathcal H
+                     \xrightarrow{f\mapsto (df(y_i))_i}
+                                \bigoplus_i T^*_{y_i}\right),       \tag{2538}
+\]
+in a local trivialization of the excess spinors. The signs in the moment differential do not affect the kernel. To check, before invariants localize as in the preceding argument. The relation space is killed by every \(d_g\), since multiplying a relation by \(d_g\) and interchanging the two factors gives zero. At a graph select \(3b\) independent moment differentials, with corresponding generators of its ideal. Those generators differ from the coordinate differences by an invertible matrix locally. For coordinate differences all relations are generated by the displayed two-generator relations: reduce modulo the first variables to see that the coefficient of the last belongs to their ideal, subtract the elementary relations and induct. Multiplication by the last difference is injective modulo the preceding ones since these are independent polynomial coordinates before localization. For every further moment generator subtract a combination of the selected ones making its value as an ideal element zero. In this changed list the extra relation coordinates are free modulo the graph ideal, exactly the kernel of the differential. All expressions have finite support even if the indexing set of generators is infinite. At the other graphs use the same argument. Evaluation at the different graphs followed by taking invariants gives the stated one evaluation. This proves (2538) and the corresponding local assertion over the base rings, with the excess-spinor line on both sides where appropriate.
+
+Consequently there is a well-defined matrix \(\chi_y(f)\) on \(W_b\) for \(df(y_i)=0\) at every mark. Its definition is the action of \(\sum A_{f_i}(m_i)\) on the relation in (2538) with evaluated tensor \(w\otimes f\). Changing the spinor frame scales both evaluations equally. It is rational in the marks, with the usual equivariance under permutations. Indeed the preceding operations are over the fraction field of the target cones using local spinor frames. One may equally take spinor rescalings in that proof: they do not change the matrix on a fixed color value.
+
+For later use extend \(\chi_y\) linearly to \(\gamma_y\) on all of \(\mathcal H\), choosing a rational splitting of the differential with the cone coordinates alone. There is a rational linear row \(B_y\) such that
+\[
+       A_f(m)=B_y(d_f m)+\gamma_y(f)\,m(y).                        \tag{2539}
+\]
+Indeed the difference on the right to be factored through the \(d_f\)'s vanishes on their relations by (2538). This defines \(B_y\) on the kernel of evaluation. Extend it to the whole space by lifting a basis of values. The output is an ordered rational section, with the correct spinor scaling. At this intermediate step the row need not be an endomorphism of the polynomial module. It can be used in first-variation commutator equations: free multiplications and differential operators extend to ordered rational sections. Replacing a variation \(\delta A\) by \(\delta A-[B,A^0]\) as a map to those sections preserves the linearized bracket identities directly by expansion, with no composition of two varied maps. The new variation of \(T_f\) is multiplication by \(\gamma_y(f)\). In using a polynomial \(f\) with external coefficients below, take derivatives with those coefficients fixed, then specialize them. In particular differentiating a rational family of operations on fixed \(f\)'s is different from varying that test polynomial.
+
+### CCCLXXXIV.2 The obstruction is a weight per leg
+
+**PROVED.** In this rational description let \(X\) be a one-cone Euler or traceless left or right linear action, and \(h\) any polynomial on the cone. There is a combination \(R\) of the first commutators in (2534) such that
+\[
+                    [R,T_f]=T_{h X f}.                             \tag{2540}
+\]
+Its free differential operator on the cone variables has vector part \(\sum_i h(y_i) X_i\); in the spinor frame the remaining action is scalar on color. For Euler this is (2509); for traceless actions use the single-leg calculation before (2514), subtracting the Euler action there and dividing by \(j+2\) in each homogeneous part of \(h\). The vertical difference between the \(v\)-Euler and cone Euler acts by the fixed degree difference on each leg. Thus it acts by a scalar on each ordered fiber. Formula (2540) also holds in the varied algebra by (2534).
+
+In the rational gauge of (2539), \([\delta R,T_f]\) is multiplication by a matrix, by (2540) and subtraction of the free derivative of \(\gamma_y(f)\). If \(df(y_i)=0\) at the marked tuple, its value there is zero. Indeed \((\tau_f-\tau_f(y))m\) lies in the square of the moment ideal times the input module by CCCLXXXIV.1. A double commutator of \(\delta R\) with the multiplications is zero, so at that tuple \(\delta R\) vanishes on this square. The argument is valid at generic marks with external coefficients, since the evaluations may be taken over the fraction field and all operator identities are first applied to fixed polynomials. We obtain
+\[
+       \gamma_y(hX f)=\left(\sum_i h(y_i)X_i\right)\gamma_y(f)
+                      \quad\text{if }df(y_i)=0\text{ for every }i. \tag{2541}
+\]
+On the right the vector differentiates the matrix of the operation, for a fixed polynomial input. In particular if \(h\) vanishes at all the marks, the left side is \(\chi_y(hX f)=0\).
+
+The span of these latter products is the whole ideal
+\[
+                      \mathfrak m_0\cap\bigcap_i\mathfrak m_{y_i}^2
+                                                                    \tag{2542}
+\]
+of functions vanishing at zero and to second order at each mark. To prove this, over the coefficient field the products form an ideal by allowing arbitrary \(h\) vanishing at those points. At a marked point one vector field, for instance Euler, is nonzero. Derivatives along it of functions with arbitrary quadratic term and zero first jet there span the cotangent space to first order; to see this choose local coordinates with that vector in the first direction at the point and use products involving that coordinate. Prescribe these jets independently of the other constraints by interpolation. Thus those \(X f\) generate the maximal ideal locally, and the \(h\)'s generate it once more. At zero use Euler and prescribe any linear term in the matrix entries; these generate the maximal ideal also at the cone vertex. Elsewhere, at any prime not containing one of these point ideals, take \(b\) in the right side of (2542) outside the prime. Then \(E(b z_a)-z_a E b=b z_a\) for any matrix coordinate \(z_a\). Some \(z_a\) is outside the prime, and \(h\) can be chosen outside it as well. This gives the unit ideal there. The same local generation argument as above proves (2542).
+
+It follows that on the critical functions \(\chi_y(f)=\sum_i C_i(y) f(y_i)\) for rational color matrices \(C_i\), by independent interpolation of the values. Choose in (2539) the extension by this formula on all functions. Take \(f\) with arbitrary values but all first and second derivatives zero at the marks. Then \(h X f\) lies in (2542), and (2541) forces \(\sum_j h(y_j)X_j C_i(y)=0\) for each \(i\). The \(h\)'s separate the marks and the indicated vector fields span the tangent on the nonzero cones. Thus the matrices are constant in the ordered coordinates. Indeed in the rational three-coordinate charts, a rational function all of whose partials vanish is constant by the one-variable quotient rule on coprime polynomials in characteristic zero. Denote these constants by \(\epsilon_i A_i\). We can now take a different extension,
+\[
+                 \gamma_y(f)=\sum_i\epsilon_i A_i
+                                         (f-E f)(y_i).             \tag{2543}
+\]
+This agrees on critical functions and is **zero on linear polynomials**, so the row solving (2539) for this extension commutes with the ordinary translations. The constants transform by leg permutation with conjugation on colors. This deduction did not assume that a deformation preserves the individual spinors of a leg.
+
+### CCCLXXXIV.3 A polynomial change, with no poles on local fields
+
+**PROVED.** It remains essential to remove denominators in \(B_y\). The row for (2543) is unique only up to multiplication at the evaluation point, so the uniqueness argument on hypersurfaces in CCCLXXXIII.3 does not directly suffice.
+
+Let \(R\) be the polynomial coordinate ring of the ordered *target* cones. For a matrix \(y\) use the three coordinates \(w_1=y_{00},w_2=y_{11},w_3=y_{01}+y_{10}\). The ring on one cone is free over the polynomial ring on these coordinates, since the remaining entry satisfies the single monic equation \(y_{01}^2-w_3 y_{01}+w_1 w_2=0\). For \(a=1,2,3\) set
+\[
+                    F_a=\prod_i w_{ia}
+                              \prod_{i<j}(w_{ia}-w_{ja}).
+\]
+Inverting any one \(F_a\) makes the target points nonzero and distinct at every prime. Also \(F_1^N,F_2^N,F_3^N\) form a regular sequence in any order for positive \(N\): first use their disjoint variable sets in the polynomial subring, then the free basis just described. Here regular means multiplication by each is injective modulo the preceding ones.
+
+Over \(R[1/F_a]\) there is a row \(B_a\) with (2539),(2543), regular as a section of the ordered target spin module. Here are details. The graph argument shows that the source modulo the \(d_f\)'s evaluates onto precisely this module tensored with \(W_b\), over this base. On a choice of nonzero entries at the marks the target module is free of finite rank, and is included in the ordered polynomial spin module with denominators from the base. The formula for the difference in (2539) factors on all sums \(d_f m\) because it does so over the fraction field, and this ordered module is torsion-free, being polynomials inside a field after the indicated inversions. The evaluated module admits a splitting back into source inputs: on the entry charts lift a basis, clear denominators by powers of the chart elements, then combine since the chart elements generate the unit ideal up to powers. In more detail, this last patch uses finite generation of the target, finitely many relations on its generators over the Noetherian ring, and therefore a common power clearing the relations in each local lift. The identities after projecting back express that power times the identity; increase the power if needed on clearing the finitely many identities. The powers still generate one since they have no common containing prime. This gives a linear splitting over the indicated base. Use it to extend the factored row. This construction needs only finite generation of the **evaluation quotient**, not of the full space of source polynomials as a module over the target base.
+
+On an overlap \(B_a-B_b\) kills the kernel of evaluation and hence is a matrix \(H_{ab}\) times the evaluation. That matrix lies in \(R[1/(F_a F_b)]\) entrywise. The ordered excess-spinor line cancels in its endomorphisms: in each trivialization the matrix is the same, and a rational entry regular on a finite principal cover is in the covered ring by the same denominator argument. Take a common \(N\) and write \(H_{ab}=h_{ab}/(F_a F_b)^N\), \(h_{ab}\in R\). The overlap identity gives
+\[
+            F_3^N h_{12}+F_1^N h_{23}-F_2^N h_{13}=0.
+\]
+Hence \(h_{ab}=b_a F_b^N-b_b F_a^N\). For instance reduce the identity modulo the first two powers to write \(h_{12}\) in this form; after subtracting the corresponding two contributions, \(F_1^N h_{23}=F_2^N h_{13}\) gives the common remaining entry using regularity again. Subtract \(b_a/F_a^N\) times evaluation from \(B_a\). The resulting rows agree. For any polynomial input the common output is a polynomial in the target spinors: it has a presentation with denominator a power of \(F_1\) and one with denominator a power of \(F_2\), which are coprime since they use disjoint spinor variables. It has the exact spinor degrees required. Average the result over the target permutations to get a label of (2536), without disturbing (2539) since (2543) is equivariant. Keep the grade-preserving part and average over rotations and conjugation on the paired sectors as before. Equivariance of (2543) under rotations follows also by uniqueness of (2538), and Euler respects those actions. We have obtained an actual permitted change of basis, after which the entire equal-sector variation of \(T_f\) is (2543).
+
+### CCCLXXXIV.4 The centered special operation has no remaining diagonal variation
+
+**PROVED.** The variations (2543) for homogeneous \(f\) are \(1-k\) times the same signed products with a constant matrix on each leg. With \(\delta K=0\) they solve (2534) at first order. Indeed on different legs the differential operators commute, the matrices commute with the unvaried operators, and on one leg the factors add by \((1-k)+(1-m)=1-(k+m-1)\). Therefore the remaining \(\delta K\) has zero double commutator with the \(T\)'s.
+
+At generic marks its evaluated action depends only on the values and first jets of its input, by the square-ideal result of CCCLXXXIV.1. In a local spin frame it has a first-order symbol, a matrix-valued vector on the product of cones. This symbol is regular away from zeros and collisions: prescribe arbitrary values and first derivatives on a local chart by the interpolation argument in CCCLXXXIII.2, with coefficients regular after inverting the entries and separators used there. Equivalently evaluate \(\delta K\) on the kernel of evaluation modulo its square. The matrix of values on the differentials of the matrix entries has no spin-frame dependence, since the symbol concerns inputs with value zero. Its entries are therefore rational cone functions regular on the above charts, in particular on each \(F_a\ne0\) by the finite cover argument. They are polynomials by the same coprime argument. As coefficients of differentiation in an entry of grade one, they have degree zero since the map lowers grade by one. Hence they are constant. A constant vector tangent at every rank-one matrix vanishes, by pairing with the gradient of the determinant, which spans the full dual as the rank-one matrix varies. Apply this in each leg and matrix component, using the density of tuples of distinct nonzero matrices. The remaining order-zero symbol is a regular matrix on the same charts, now homogeneous of degree \(-1\), and vanishes as well. Thus \(\delta K=0\) in this block. The conformal bracket with translations now sets \(\delta D=0\) there too. This completes the equal-sector calculation.
+
+
+## Experiment CCCLXXXV · Use one separation, then one extra quadratic
+
+**PROVED by hand, unreviewed, completion of the algebraic implication in CCCLXXXIII.1.** We have reduced the variations to maps which cannot increase the number of legs, with no mixing among distinct sectors of equal leg number. Here it is useful to use the *readings*, as well as the equations on the operations. This avoids having to invert moment relations at a character where extra pairs in the source may cancel.
+
+### CCCLXXXV.1 Eliminate the remaining off-diagonal maps
+
+**PROVED.** Fix one real unit separation \(x\). Let \(H\) be the varied pairing between 0 and \(x\) and use \(H_0\) for its free part. The conformal field \(z+K_x(z)\) fixes both points. Its actions there are \(D+K_x\) and \(-D+K_x\) on the labels, respectively. Indeed the skew part at each point is zero and its infinitesimal dilation changes from one to minus one. By CCCLXXXIII.3 and CCCLXXXIV.4, \(D\) is the ordinary grading, exactly to this order, and \(K_x\) has degree \(-1\). Consequently
+\[
+                  H(e^{K_x}u,e^{-K_x}v)=0
+                 \quad\text{for different grades of }u,v,         \tag{2544}
+\]
+since \(e^{K_x}D e^{-K_x}=D+K_x\), and likewise at the second slot. These exponentials are finite on each input. The free transformed pairing is nondegenerate between opposite sectors at each grade: on any finite cap the two triangular changes are invertible, and (2544) separates the grades.
+
+Fix an input sector with \(b\) legs and a smaller leg number \(c\). For \(u\) in the former, the first variation \(H_1(u,\cdot)\) on the \(c\)-leg test space is represented by \(H_0(B_{cb}u,\cdot)\) for an actual finite label \(B_{cb}u\) of weight at most that of \(u\), allowing the entire \(c\)-leg space as output. In fact for homogeneous \(u\), expand (2544) to first order with \(v\) in the \(c\)-leg test space. The variation of the second exponential paired with \(u\) gives zero since the operations cannot increase leg count. The variation of the first exponential is an actual finite label of the indicated cap, with a minus sign on moving to the other side of the equality. What remains, namely the variation of the whole transformed pairing, is supported on the grade of \(u\) in the test \(v\) and thus represented by the nondegenerate free pairing of that grade after the triangular changes. This represents \(H_1(e^{K_x^0}u,\cdot)\) on the original test argument \(e^{-K_x^0}v\). Undo the first triangular change to obtain the assertion. It includes a possible unit test.
+
+Use the sum \(B\) of these strictly leg-lowering blocks to conjugate as in CCCLXXXIII.3. This kills every such off-diagonal \(H_1\) at the chosen separation with the higher leg count **first**. The second-slot basis variation has no effect on those tests. At this intermediate step the change need not a priori commute with translations. Simply conjugate each of the two slot operations by the same change of basis at this fixed pair of positions. In the new Ward identity the two terms involving the new \(H_1\) vanish for counts \(b>c\), since the free operations preserve their sectors. The variation of the translated operation in the second slot also still cannot increase leg count. It follows that \(H_0((\delta A)u,v)=0\) for the changed variation at the origin, for every \(v\) in the smaller sector. Varying \(v\) gives zero for the entire indicated block, for all the operations. This proves also \([B,P]=[B,D]=0\) and commutation with infinitesimal rotations: before this change their variations were already zero and \(B\) is strictly leg-lowering. The change kills no diagonal value. Average with the reflection conjugate if necessary and impose reality for real data. The operator conclusion is linear in this change and equivariant, so it persists. We no longer need the vanishing of the off-diagonal pair after averaging. This proves the result on **all** lower blocks. In particular the changed Ward identities have the ordinary translated form at all positions.
+
+### CCCLXXXV.2 A single leg at a time
+
+**PROVED.** The remaining variation of \(T_f\) at any slot is (2543). We prove that its color weights must agree across every edge of a nonzero contraction, in the sense of acting on its color functional. Fix a list of positions and sectors; extend the readings to ordered spin-polynomials times arbitrary color tensors in the corresponding \(W_b\)'s by symmetrizing at each slot. The sum of (2543) at a slot commutes with that symmetrization by equivariance of the matrices. Write \({\cal C}_D\) for the contraction of the color tensors according to a complete matching \(D\) across slots, and \(A_i\) for the matrix on the color tensor of the slot containing \(i\). The claim is
+\[
+                    {\cal C}_D\circ A_i
+                      ={\cal C}_D\circ A_{i'}                      \tag{2545}
+\]
+for each paired \(i,i'\). The minus sign between them comes from the opposite signs in (2543).
+
+First the one-matching product functional of (2517) has zero multiplicative annihilator on \(B_D\) if all edges are between distinct real positions. Indeed the ideal of \(b\) killed after multiplication by **every** polynomial is stable under each linear rotation and Euler on each variable by the product rule and (2513). Thus it is separately homogeneous (apply separating polynomials in the Euler operators to any finite expression). At any separate multidegree the polynomials on the cones are the tensor product of the irreducible symmetric spinor powers \([j,j]\) under the independent rotation actions, hence irreducible. The functional does not vanish on this whole piece: for each variable differentiate the scalar kernel repeatedly along a complex null direction with nonzero pairing with its real separation. The radial denominator on that line is affine with nonzero slope, giving a nonzero derivative at every order. This proves the assertion.
+
+Take a polynomial relation on the ordered legs
+\[
+                     \sum_\nu T_{f_\nu} m_\nu=0
+\]
+for the free multiplications of (2508), before symmetrizing. Apply the first variation of the Ward equation to each summand. The terms on varied readings sum to zero. What remains is the free functional on the sum of the corresponding varied multiplications. This equality persists on multiplying every \(m_\nu\) by an arbitrary polynomial in all the matrix coordinates, since (2543) is a multiplication too. Isolate any one allowed matching \(D\) by a further multiplier vanishing identically on all the other matchings but not on this one: for each other matching use a coordinate difference on a pair which is not identified in \(D\), then multiply. The restriction of arbitrary additional multipliers to the pairing ring is onto. The preceding annihilator result now implies that the restriction of the sum of the varied multiplications to \(D\), after applying \({\cal C}_D\), is **identically zero as a polynomial**. This uses also that the paired ring is a domain and the nonzero factors used to isolate it can be canceled. In Wick's expansion the coefficient per numbered matching is common up to fixed nonzero normalization, since symmetrizing independent slots does not change the sum of all pairings.
+
+Finally work at generic distinct nonzero pair marks on \(D\). The moment ideal locally is the pairing ideal by CCCLXXVII.4. Take \(f(0)=0\) with differential zero at every mark, extending to the field of the marks and localizing at the marked point. Only **normal** difference coordinates are in the pairing ideal; a coefficient of a first difference which vanishes at the chosen marks need not vanish as the common point moves. For this reason use the product of the *maximal ideal of the marked point* and the pairing ideal. In the local three-coordinate charts write each difference of \(f\) as coordinate differences times functions, whose evaluations on the marks are derivatives of \(f\). They vanish there, so membership in this product holds. Equivalently
+\[
+           T_f=\sum_\nu a_\nu T_{g_\nu},\qquad a_\nu=0
+                            \text{ at the marked point},           \tag{2546}
+\]
+in that local ring. The product assertion, rather than membership in the square of the varying pairing ideal, is what is used. Clear denominators regular and nonzero at the marks, and multiply by an ordered spin monomial with nonzero value and arbitrary color inputs. This is an allowed polynomial relation. The vanishing just proved applies also over the extension field by linearity (relations are kernels of complex-linear maps and scalar extension preserves them). Evaluate at the marks. All the \(a_\nu\)-terms drop, while \(E f\) also vanishes at every mark. The values of \(f\) there can be prescribed independently by jet interpolation. Reading one of them at a time gives (2545).
+
+On a mixed two-leg slot \(W_2\) is one-dimensional by simplicity. The weights on its two legs are equal, by reflection and the interchange of the two sign conventions in (2543), or directly by pairing two such slots using (2545). Call the common number \(a_0\). For any other slot and a selected leg in it, take a second slot with the signs reversed, and a third, mixed quadratic slot. Join the selected leg and its opposite partner to the two appropriate legs of that quadratic. Join all the other legs directly across the first two slots. The resulting color form with the metric on the third slot is the nondegenerate color pairing of the first two slots, with the indicated permutation. Equation (2545) makes the matrix at the selected leg equal to \(a_0 I\). This works for every leg and every nonzero sector. Thus (2543) is \((1-k)a_0 T_f\), proving (2535) with \(a=-a_0\).
+
+**PROVED, an implication with a qualification.** After undoing this common rescaling, which is immaterial in a homogeneous Ward identity, the first variation of the readings satisfies the free identities. Indeed the commutators in (2508) follow by applying the two successive global identities to slot substitutions at fixed positions and subtracting; distinct slots commute. Apply (2518) and, in the presence of individual translation differentiation, (2520). This proves the stated linearized result.
+
+**ARGUED, obstruction to a direct rate claim.** The argument is on **one entire first variation**. For an actual family tending to the free point it would be unjustified to choose the maximum discrepancy only on one's initial cap, divide *all* readings by it, and extract converging subsequences without further bounds. A concrete warning is \(x_j(T)=T^{-2^{-j}}\), \(j\ge0\). Each component tends to zero, and \(x_j=x_{j+1}^2\). The linearized equations at zero force every first variation to vanish. Nevertheless there is no single positive power saving uniform in \(j\), and a normalization by one entry need not bound the next. The finite identities (2519) do not by themselves resolve the analogous problem for nonlinear substitution errors.
+
+RESULT: The hand linearized theorem (2535) is proved in its algebraic setting, up to a common rescaling and the remaining coefficient tensors. It gives no uniform divided limit for the measured equations. The physical spectral estimate and all-orders ultraviolet agreement remain unproved. No Clay solution.

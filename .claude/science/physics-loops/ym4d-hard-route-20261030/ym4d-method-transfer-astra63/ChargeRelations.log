@@ -1,0 +1,21 @@
+Free 77%; load 1.99 2.02 2.00
+5bb2c304a99a7cb53cb36b87bec9c951bb89635ea256f61adc17365844d0455c  ChargeRelations.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ChargeRelations.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.currentDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.eulerBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeRelations.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChargeRelations.lean:31:19: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ChargeRelations.lean:31:37: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.ChargeRelations.constants' depends on axioms: [propext, Classical.choice, Quot.sound]

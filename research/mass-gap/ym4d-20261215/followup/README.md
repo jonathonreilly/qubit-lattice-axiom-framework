@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A sharp test for the local witness
+
+The [decorated sign control](rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity. [Check](rare12.py) and [output](RARE12.txt).
+
 ## Signed Wilson transport errors
 
 The [planar estimate](stokes11.md) and [second Ward calculation](signed11.md) give a bounded connected signal at lattice distances of order $\beta^{1/4}/\log\beta$ on sufficiently large even tori, improving the restriction on any seed to $\beta\le C n^4(\log n)^4$. A positive local signal at the physical scale remains open. [Check](stokes11.py) and [output](STOKES11.txt). [Check](signed11.py) and [output](SIGNED11.txt).

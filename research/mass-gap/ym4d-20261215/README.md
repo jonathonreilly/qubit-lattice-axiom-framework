@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [combined estimate](followup/double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit.
+
 The [plane fourth moment](followup/perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate.
 
 A [changed-frame Ward estimate](followup/wick13.md) supplies local and separated moments for the [signed planar sum](followup/smooth13.md) and the [coefficient derivatives and real parts](followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments.

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A second residual test with iterated local moments
+
+The [combined estimate](double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit. [Check](double13.py) and [output](DOUBLE13.txt).
+
 ## A longer seeded perimeter range
 
 The [plane fourth moment](perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate. [Check](perimeter13.py) and [output](PERIMETER13.txt).

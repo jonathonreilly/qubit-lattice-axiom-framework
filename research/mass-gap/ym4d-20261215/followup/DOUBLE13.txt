@@ -1,0 +1,18 @@
+residual -21/20
+divergence -73/50
+transport derivative -187/100
+last field -123/100
+direct insertions -129/100
+stopped -1/200
+outer -13/100
+packet -23/50
+smooth 2+ -1/200
+terminal -93/100
+linearization -1/4
+two residuals -3/25
+new real and earlier derivative -19/50
+new terminal -139/100
+new local -79/100
+new frame Q -23/25
+new frame Y -1/200
+two insufficient estimates, terminal depth and dyadic offsets tested

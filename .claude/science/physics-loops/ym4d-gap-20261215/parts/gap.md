@@ -3,6 +3,8 @@ lease_until: 2026-12-15T23:28:00Z
 
 ## State of attack
 
+**A second residual test with iterated local moments.** The [combined estimate](../../../../../research/mass-gap/ym4d-20261215/followup/double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit. Audit the local frame divergence and the depth-two residual. Test the plane fourth moment route against the quadratic error from small squares, with the goal of gaining beyond $m^3/(\lambda^2\sqrt S)$. Separately seek a Wilson-specific bounded local witness at the full-slice crossing.
+
 **A longer seeded perimeter range.** The [plane fourth moment](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate. Test longer potential radii and use small-square averaging with this perimeter estimate. It does not supply transverse decorrelation on its own.
 
 **Signed transverse averaging below the cubic seed power.** A [changed-frame Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/wick13.md) supplies local and separated moments for the [signed planar sum](../../../../../research/mass-gap/ym4d-20261215/followup/smooth13.md) and the [coefficient derivatives and real parts](../../../../../research/mass-gap/ym4d-20261215/followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments. Combine the first residual filling with deeper local moment estimates to test smaller exponents. Audit the transported multiplier and all orientation changes. A local witness at fixed physical separation is still missing.
@@ -100,6 +102,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A second residual test with iterated local moments under the hypotheses above. Audit the local frame divergence and the depth-two residual. Test the plane fourth moment route against the quadratic error from small squares, with the goal of gaining beyond $m^3/(\lambda^2\sqrt S)$. Separately seek a Wilson-specific bounded local witness at the full-slice crossing.
 
 - argued: A longer seeded perimeter range under the hypotheses above. Test longer potential radii and use small-square averaging with this perimeter estimate. It does not supply transverse decorrelation on its own.
 

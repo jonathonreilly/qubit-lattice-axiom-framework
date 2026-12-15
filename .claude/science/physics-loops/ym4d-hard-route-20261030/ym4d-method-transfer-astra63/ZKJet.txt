@@ -1,0 +1,26 @@
+-- Spatial derivative of component i times component j. Substitute the two divergences.
+def jt (a i j : Nat) : Int := 2^(32*((a*6+i)*6+j))
+def js (a i j : Nat) : Int :=
+  if a == 3 && sp i == 3 then -jt 1 (i-2) j - jt 2 (i-1) j else jt a i j
+def deriv (a i j : Nat) : Int :=
+  if a == 0 then
+   sgn i*(js (next (sp i)) (mate i (prev (sp i))) j-
+          js (prev (sp i)) (mate i (next (sp i))) j)
+  else js a i j
+def zraw (a b c : Nat) : Int :=
+  s3 fun i => s3 fun j =>
+   if tm a b i j == 0 then 0 else
+    tm a b i j*(deriv c i (j+3)-deriv c (j+3) i)
+-- Common multiple 3 for Z.
+def grade5 (a i j : Nat) : Int :=
+  if a < 4 then 3*(deriv a i j + deriv a j i)
+  else zraw (a-4) i j + zraw i j (a-4) + zraw j (a-4) i
+def qleg (i j : Nat) : Int :=
+  sgn i*(d (sp i) 2*deriv 0 (mate i 1) j - d (sp i) 1*deriv 0 (mate i 2) j)
+def contracted (c e : C) : Int :=
+  choices c fun i j => choices e fun k l =>
+     -(cv i k 0 0)*deriv 0 j l
+def qok (c : C) (l : Terms) : Bool :=
+  brd l && sumT l grade5 == 36 * choices c qleg
+def aok (c e : C) (l : Terms) : Bool :=
+  brd l && sumT l grade5 == 36 * contracted c e

@@ -2,6 +2,22 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Tensor methods
+
+The [arithmetic tensor geometry manuscript](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex) suggests looking for a common index and pricing different kinds of error separately. No arithmetic theorem is assumed to apply to Wilson data. The lead test uses a physical pair measure and ordinary real Hilbert space bounds.
+
+| Author and note | Result | What remains |
+|---|---|---|
+| Lead, [shared index](atg-shared.md) | Small defect yields a partition of opposite slices by rounding their rows. An accurate balanced partition suffices for the polynomial criterion. Equations (T7)–(T9) reduce the within-label test to a sum of bounded prediction losses for pairs of actual boundary conditions. | Find or bypass such a partition with quantitative bounds at matched physical scales. |
+| Cube, [orbits and determinants](atg-cube.md) | Normalized tensors can share the same special-linear orbits and $H$ with defects approaching $0$ and $4/27$. A projected Gram determinant ratio keeps the physical weights. | Estimate that ratio on the Wilson law. |
+| Seed, [Wilson cut](atg-seed.md) | A band of at least $c n^3$ states at fixed lattice energies enforces a nonzero defect floor even on controlled rational approximations. Two-site modular data alone fail in an exact control. | The floor vanishes under refinement. An upper bound is needed. |
+| Scrutiny, [conjugate differences](atg-phase.md) | Expands the allowed residue sets in a shifted-torus Fourier step, with sharp obstructions to further extension of that step. | Does not supply the omitted modes. The polynomial route already bypasses this step. |
+| Outside, [wedge powers](atg-outside.md) | On the assumed vacuum net the supremum of finite tensor-power rates reads the spectral edge. Discarding the imaginary Gram part can change a rate. | No estimate uniform over probe families on the matched theory. |
+
+Each note has a Python file with the same stem. Run each atg-*.py file with assertions enabled in this folder. The [tensor replay](TENSOR-CHECKS.txt) covers finite checks only, separately from the earlier replays. The results have the same review status as the earlier studies.
+
+## First extensions
+
 | Author and note | Result | Limitation |
 |---|---|---|
 | Lead, [polynomial](polynomial.md) | Repeated-node moment comparison allows inverse polynomial accuracy on one cube, subject to the pinned construction. | Neither the exponent nor the needed Wilson estimate is available numerically. |

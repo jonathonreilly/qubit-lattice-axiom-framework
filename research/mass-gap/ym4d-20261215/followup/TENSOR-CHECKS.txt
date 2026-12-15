@@ -1,0 +1,20 @@
+Python 3.12.16
+atg-cube.py
+Same normalized SL orbits, equal H. Defects below 10^-6 vs (0.14,0.15).
+Projected volume ratio at rank 2 captures 18/124. Projecting all legs loses it.
+atg-outside.py
+n=1: collective 0.400000000, real-only 0.400000000
+n=2: collective 0.250000000, real-only 0.160000000
+n=3: collective 0.100000000, real-only 0.064000000
+n=4: collective 0.062500000, real-only 0.025600000
+n=5: collective 0.025000000, real-only 0.010240000
+n=6: collective 0.015625000, real-only 0.004096000
+n=7: collective 0.006250000, real-only 0.001638400
+atg-phase.py
+Certified safe prime 36893488147419104219
+Passed conjugacy, boundary and orbit checks with 2592 proper nonempty symmetric supports.
+atg-seed.py
+Exact Haar denominators, polynomial SU(2) circle, determinant and Smith checks passed.
+atg-shared.py
+Row geometry, label balance, prefix, resampling, affinity and entropy controls passed.
+Five tensor checks passed. No formal or continuum verification is implied.

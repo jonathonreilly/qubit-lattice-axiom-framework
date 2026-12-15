@@ -8,6 +8,10 @@ See [the current research handoff](../../../.claude/science/physics-loops/ym4d-g
 
 ## Current lead result
 
+### Single-circle test
+
+The [tensor studies](followup/README.md) lead to a [two-way estimate](followup/atg-shared.md) on the physical law of two opposite slices. Seek a label readable on either slice with nearly equal class weights, rare disagreements and small residual dependence within a class. Prediction losses for two boundary configurations in the same class can be added one block at a time. The required Wilson bound remains open. The current test already uses the improved tolerance below.
+
 See [the follow-up index](followup/README.md) for the latest Wilson-layer, balanced strip, stress and wedge arguments and their separate verification record.
 
 A [follow-up working proof](followup/polynomial.md) replaces the exponential tolerance below by an inverse power of $2H$. [Phase doubling](followup/phase.md) removes the dependence on (1667) and corrects the original necessity remark. These arguments by the investigation lead and scrutiny worker are pending independent verification. Run their finite diagnostics with python3 followup/polynomial.py and python3 followup/phase.py. No estimate satisfying the new criterion on the physical trajectory is known here.

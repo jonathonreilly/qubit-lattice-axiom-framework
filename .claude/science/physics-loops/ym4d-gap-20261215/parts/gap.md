@@ -3,6 +3,8 @@ lease_until: 2026-12-15T23:28:00Z
 
 ## State of attack
 
+**Signed transverse averaging below the cubic seed power.** A [changed-frame Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/wick13.md) supplies local and separated moments for the [signed planar sum](../../../../../research/mass-gap/ym4d-20261215/followup/smooth13.md) and the [coefficient derivatives and real parts](../../../../../research/mass-gap/ym4d-20261215/followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments. Combine the first residual filling with deeper local moment estimates to test smaller exponents. Audit the transported multiplier and all orientation changes. A local witness at fixed physical separation is still missing.
+
 **Bounded slice tests and a separate signed filling.** A [shared sign projection](../../../../../research/mass-gap/ym4d-20261215/followup/sign13.md) gives a conditional local time gap even at a shorter bounded whole-slice crossing on divergent seeded sequences. A non-Wilson control passes both crossings while losing every bounded local signal. Separately, [a second field test](../../../../../research/mass-gap/ym4d-20261215/followup/fill13.md) reduces the needed potential radius to $m^{5/4}$ for $\lambda\ge m^{3/2+e}$ under the rectangle premise supplied by mart13 on sufficiently large cubes. Find Wilson-specific local support bounds for the slice supremum. Use the signed descendant estimates to test the packet derivative at smaller couplings.
 
 **Seeded rectangle moments in two time directions.** Two [Perron comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/mart13.md) on the same isotropic torus give square-root area moments at arbitrary fixed order for sufficiently large periods under (J9.1). The signed Ward expansion then forces $\beta\le C n^3(\log n)^{11/2}$ for every large passing seed. The comparison needs the seed and a volume chosen after the moment order. Attack the $m^3/\lambda^2$ remainders via signed local field moments. Improve the smooth residual, including small squares. No matching lower tuning or physical spectral assertion follows.
@@ -96,6 +98,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Signed transverse averaging below the cubic seed power under the hypotheses above. Combine the first residual filling with deeper local moment estimates to test smaller exponents. Audit the transported multiplier and all orientation changes. A local witness at fixed physical separation is still missing.
 
 - argued: Bounded slice tests and a separate signed filling under the hypotheses above. Find Wilson-specific local support bounds for the slice supremum. Use the signed descendant estimates to test the packet derivative at smaller couplings.
 

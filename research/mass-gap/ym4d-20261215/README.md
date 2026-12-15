@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [changed-frame Ward estimate](followup/wick13.md) supplies local and separated moments for the [signed planar sum](followup/smooth13.md) and the [coefficient derivatives and real parts](followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments.
+
 A [shared sign projection](followup/sign13.md) gives a conditional local time gap even at a shorter bounded whole-slice crossing on divergent seeded sequences. A non-Wilson control passes both crossings while losing every bounded local signal. Separately, [a second field test](followup/fill13.md) reduces the needed potential radius to $m^{5/4}$ for $\lambda\ge m^{3/2+e}$ under the rectangle premise supplied by mart13 on sufficiently large cubes.
 
 Two [Perron comparisons](followup/mart13.md) on the same isotropic torus give square-root area moments at arbitrary fixed order for sufficiently large periods under (J9.1). The signed Ward expansion then forces $\beta\le C n^3(\log n)^{11/2}$ for every large passing seed. The comparison needs the seed and a volume chosen after the moment order.

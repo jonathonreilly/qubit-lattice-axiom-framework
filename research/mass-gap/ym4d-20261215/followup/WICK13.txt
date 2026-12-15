@@ -1,0 +1,9 @@
+local variation -499/1000
+outer cutoff -37/10
+outer frame -3/125
+smooth -1/250
+terminal -79/200
+local -499/1000
+frame -523/1000
+interior -11/500
+20736 common cell suffixes

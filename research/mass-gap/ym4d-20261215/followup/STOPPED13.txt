@@ -1,0 +1,8 @@
+linear -7/250
+cross -11/500
+matched -11/500
+interior -11/500
+seam -29/500
+cubic -56/125
+replacement -1497/1000
+same-color cancellations and unmatched failures tested

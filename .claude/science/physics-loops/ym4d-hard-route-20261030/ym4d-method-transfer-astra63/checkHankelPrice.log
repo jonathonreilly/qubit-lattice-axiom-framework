@@ -1,0 +1,17 @@
+Starting HankelPrice
+Free 67%; load 2.03 1.76 1.68
+fec73f8126a82184c6eafcaa86aef747025e0ea84298980cb7e5c8977f923dd0  HankelPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HankelPrice.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPrice.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+HankelPrice.lean:11:4: error: Type mismatch
+  -3 + 2 = -1
+has type
+  Prop
+but is expected to have type
+  Int
+HankelPrice.lean:12:45: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'R2456.HankelPrice.exponents' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.HankelPrice.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPrice.sumDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]

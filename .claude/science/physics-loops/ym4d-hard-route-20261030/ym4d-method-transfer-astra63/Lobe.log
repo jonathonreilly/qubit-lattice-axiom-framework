@@ -1,0 +1,6 @@
+Free 67%; load 1.73 1.67 1.65
+d0dab81eed7947e608cec1e92dc0afbbf7418022dd07529b01822cf14678a8ae  Lobe.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Lobe.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Lobe.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Lobe.exponents' does not depend on any axioms

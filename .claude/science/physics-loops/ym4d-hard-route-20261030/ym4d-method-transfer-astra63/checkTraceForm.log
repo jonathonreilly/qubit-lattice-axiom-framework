@@ -1,0 +1,7 @@
+Starting TraceForm
+Free 67%; load 1.55 1.60 1.63
+174e07fd4e4f646f1b61af56f18405ea93c3660cc5d5f9337cc337fa5b114dbb  TraceForm.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TraceForm.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceForm.norm' does not depend on any axioms
+Finished TraceForm

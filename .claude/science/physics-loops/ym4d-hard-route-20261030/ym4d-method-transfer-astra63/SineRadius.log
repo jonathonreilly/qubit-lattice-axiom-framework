@@ -1,0 +1,6 @@
+Free 67%; load 1.87 1.74 1.67
+05836cdba0154501c9de1576f10a83aeae3ea36c7f9b3c3aa646193ac022b186  SineRadius.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SineRadius.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SineRadius.powers' does not depend on any axioms
+'R2456.SineRadius.square' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -54,6 +54,17 @@ Here \(T\) is inverse temperature and \(p_F\) is the bulk-subtracted log partiti
 \]
 Here \(\rho\) converts intrinsic thermal lengths to the units of the October reconstruction as specified in (1846), \(T=\rho t\). The operation can be very rare. Its adjoint excites the vacuum with exponentially small probability, so a positive reading identifies a new excitation at nearly its actual energy cost. The [phase-specific versions](#experiment-cclxix--a-pressure-inequality-in-every-phase) keep the probability of finding energy in a particular band, (1875), without multiplying by the prevalence of that phase. As a result, if \(T^3p_F(T)\) is arbitrarily small along a sequence, **every** local polynomial in a box of size \(O(T)\) would create a vanishing fraction of energy through \(O(1/T)\) there, with the two-sided normalization of (1880). A bounded \(v^{-5}d_\chi(v)\) on the low-energy cuts of a gapless phase would forbid such a sequence, (1881). Both the small pressure and that added upper estimate are open.
 
+### The filter can be chosen after seeing the data
+
+**PROVED conditionally, with the longer null argument.** A small moment would suffice. What if a few big peaks dominate it? Take three moments of the **same** \(G(t,u)\), with the normalization of [(1918)](#experiment-cclxxviii--a-matrix-of-signed-plaquette-sums-on-one-ray),
+\[
+      m_h=\frac{4u^{2h}}{(4+2h)!}\int_0^\infty t^{4+2h}G(t,u)\,dt
+                            \quad(h=0,1,2).
+\]
+Already \(\liminf_{u\downarrow0}(m_0-m_1^2/m_2)=0\) suffices. This particular difference is the minimum of \(m_0-2b m_1+b^2m_2\) over \(b\). The denominator is positive by (842). The proof gives a lower bound on every unit direction of the two-by-two matrix in a gapless phase. Even the unnormalized vector \((1,-b)\) has length at least one.
+
+**PROVED conditionally.** More generally [(1909)](#experiment-cclxxvii--remove-any-fixed-number-of-masses-from-the-test) allows a polynomial filter that cancels any fixed number of spectral lines, selected after measuring. The key is to use two different forms of the rotation measurement. A zero above the chosen mass scale is compatible with preserving the charge at zero momentum. Zeros at very light masses are harder. If the light states carry a substantial signal, they themselves force a response on an open patch of spacelike momentum. There **all** the timelike zeros are harmless. The [one-ray lattice version](#cclxxviii3-a-test-in-bare-wilson-integrals) uses just three differences of elementary plaquette prices and a matrix of explicit sums with signed weights. No small eigenvalue in Yang–Mills has been proved.
+
 ### An application with numbers
 
 **PROVED conditionally by hand, unreviewed.** I found a way to use a chain of partial disclosures on the actual SU(2) lattice. It gives the following [sufficient bounds for the full rooted expansion](#experiment-cciv--a-new-strong-coupling-interval-on-the-lattice), including the [effective action estimate](#experiment-ccvi--stop-the-path-when-it-reaches-the-interaction). These are the most concrete results of the search. They use the team's earlier graph, singlet and forest results and arithmetic tables, identified in CCIV.1–4 and CCVI.1. The new finite arithmetic is checked in Lean. No conjecture about numbers is a premise.
@@ -32813,4 +32824,2249 @@ On the left at least take a pairing with any smooth compactly supported mass tes
 'R2456.BesselRows.hilbert' does not depend on any axioms
 ```
 
-RESULT: Conditional hand proofs give the fourth-moment test (1698), geometric-mean test (1796), sparse Wilson test (1804), two-sided comparison (1811) and gap criterion (1818). SU(2) also has the inverse-pressure test (1822), full exponential rate (1855) and pointwise trace correction (1764). The first missing infrared step is actual Yang–Mills smallness in any sufficient test. Entrance and all-order ultraviolet identification remain open. No full solution.
+
+## Experiment CCLXXVII · Remove any fixed number of masses from the test
+
+**ARGUED.** If a very weak continuum is accompanied by a few very bright lines, the measurement (1698) could be pricing mainly the lines. I tried to disprove sufficiency after removing them. A zero at the very bottom is the difficult case. Applying a wave operator kills the charge used to prove the bound. But it multiplies every *strictly spacelike* reading by an invertible factor. The very light states one thought were spoiling the test can supply a large such reading.
+
+**PROVED below by hand, conditional and unreviewed.** Use the simple phase and hypotheses of (1698), with the null argument through (1566). Fix a nonnegative integer \(k\) and any \(\gamma>0\). In the following integrals use only \(s>0\), and put
+\[
+    x=s/u^2,\quad z=x/(1+x),\quad
+    d\tau_{u,\gamma}=\frac{u^{2\gamma}s}{(s+u^2)^{2+\gamma}}d\rho_2(s).
+\]
+There is an \(\epsilon_{k,\gamma}>0\), independent of phase and scale, such that
+\[
+ \boxed{\qquad
+     \Delta<u/4 \quad\Longrightarrow\quad
+      \int\left|\sum_{j=0}^k b_j z^j\right|^2d\tau_{u,\gamma}
+               \ \ge\ \epsilon_{k,\gamma}
+                        \left(\sum_{j=0}^k |b_j|\right)^2 .
+       \qquad}                                                     \tag{1909}
+\]
+The coefficients may be chosen **after** the measurement. For instance the least eigenvalue of the positive matrix \((\int z^{i+j}d\tau_{u,\gamma})_{0\le i,j\le k}\) suffices, with any fixed \(k\). This gives a new family of gap criteria, including for an averaged measurement tending to degeneracy along a sequence, as detailed below. Finiteness follows from the high-mass estimate of (1347), or its version with arbitrarily small loss. No determinant or eigenvalue estimate for the Yang–Mills matrix is assumed to have been achieved.
+
+### CCLXXVII.1 A charge whose timelike form factor can have zeros
+
+**PROVED.** Use any real polynomial \(Q(x)\) with \(Q(0)=1\), however large its degree, at a fixed scale \(u>0\). Replace every \(iC_{ij}\) by
+\[
+                    Q(-\Box/u^2)i C_{ij}.
+\]
+On the vacuum the multiplier is \(Q(x)\). In real time the commutator (862) for the new components, **including in the charge**, is unchanged in form. For the target insertion first keep the ordinary charge. Near zero translate the target by \(a\), using (862) translated with it. Moving the spatial rotation center back to zero adds the translation charge with coefficient \(D\mathbf a\), since \(D\mathbf x=D(\mathbf x-\mathbf a)+D\mathbf a\). One can use the momentum-density form of the charge by the integration by parts in (861), since the annulus misses the commutator. Time translations simply shift the test on the charge, whose integral stays one. The change of the spatial plateau is outside the commutator support as well. By (1160) the extra term is therefore the orbital derivative, up to the fixed sign convention. This identity on a neighborhood can be differentiated on exterior cuts by (1159) and translation covariance. The orbital derivative commutes with \(\Box_a\) by skew symmetry and still vanishes at zero. This proves the claim on the target side.
+
+For the charge itself first integrate the curl by parts as in (861), now applied to the polynomial times the momentum density. Integrating any positive power of \(\Box\) back onto the test kills the spatial contribution by the linearity of \(D\mathbf x\) on the relevant region. Every remaining time derivative has integral zero, so the original charge identity gives zero. This proves the assertion, with the same time interval and constants. In particular no positivity for the null readings of the modified stress is being used. Recall the failure of such a claim in (1248).
+
+Hence (870) holds with \(d=5\) and the modified list if \(Q\) has no zeros on \([0,1/4]\) and the test scale is \(u\). The iteration uses just (862), power growth and the \(R^5\) bound by the block norm of that very list. The endpoint uses (859) on its vacuum output through \(u/2\), where \(Q\ne0\), giving (860) at \(u/2\). The high growth exponent can change, but does not enter the constant of (870).
+
+### CCLXXVII.2 A division according to the roots
+
+**PROVED.** It suffices to prove a uniform lower bound with the polynomial replaced by
+\(\prod_{j=1}^l(z-\alpha_j)\), \(0\le\alpha_j\le1,\ 0\le l\le k\). Indeed factor a nonzero polynomial in (1909) as \(b_l\prod(z-r_j)\) over the complex numbers. Project each root onto the real interval \([0,1]\), calling its projection \(\alpha_j\). On that interval
+\[
+       |z-r_j|\ge (1+|r_j|)|z-\alpha_j|/3 .
+\]
+For \(|r_j|\le2\) use the nearest-point projection, and for larger modulus use the reverse triangle inequality and \(|z-\alpha_j|\le1\). The sum of absolute coefficients is at most \(|b_l|\prod(1+|r_j|)\). This proves the reduction with loss at most \(3^{2k}\).
+
+Write
+\[
+          P(x)=\prod_{j=1}^l((1-\alpha_j)x-\alpha_j),\qquad
+          Q(x)=\prod_{\alpha_j>1/2}(1-(1-\alpha_j)x/\alpha_j).
+\]
+All roots of \(Q\) exceed one, and \(Q(0)=1\). On \(x\ge2\) each omitted factor with \(\alpha_j\le1/2\) has modulus at least \((1+x)/6\). Each retained factor costs at most a factor two in passing to \(Q\). In particular \(|Q|\le 2^k |P|\) there if using \((x-1)/2\ge1/2\) separately. Put
+\[
+ \begin{split}
+      B&=u^{-4}\int\frac{|P(x)|^2}{(1+x)^{2+\gamma+2l}}\,s\,d\rho_2(s),
+             \qquad J=u^{-4}\int_{x\le2}|Q(x)|^2s\,d\rho_2(s),\\
+      I_U(v)&=\int_{0<s\le v^2}|U(x)|^2 s\,d\rho_2(s).
+ \end{split}
+\]
+Here \(B\) is exactly the integral being bounded below. With \(N=2+\gamma+2k\), for \(v\ge u\)
+\[
+     I_P(v)\le C u^4(v/u)^{2N} B,\qquad
+     I_Q(v)\le C u^4(v/u)^{2N}(B+J).                              \tag{1910}
+\]
+Below, constants may depend on \(k,\gamma\). This proof never estimates the unweighted spectral measure at an omitted line by dividing by its zero.
+
+**PROVED.** For \(U=P,Q\) let \(a_U(v)\) denote the maximum of the point-block norms for \(U(-\Box/u^2)iC_{ij}\) on the cut through \(v\) on (936). We have
+\[
+      a_P(v)\le C u^5(v/u)^n\sqrt B,\qquad
+      a_Q(v)\le C u^5(v/u)^n\sqrt{B+J}
+                           \quad(v\ge u) .                          \tag{1911}
+\]
+Indeed take an integer \(n\ge\max(6+2k,3+N)\). The polynomial growth assumption in (1696) holds by the argument for (1700), with at most \(2k\) extra derivatives at this fixed \(u\). The vacuum norms squared cost at most \(C v^6 I_U(v)\) by (859). Apply (1696) and (1910). No coefficient-dependent bound on high energies enters this estimate. All real derivatives defining the two lists have the locality and domain properties of CLXV.1.
+
+If \(B+J\) is sufficiently small then (1911) and (870) applied to \(Q\) give \(\Delta\ge u/4\). In detail \(\ell_j\le(n-5)(j+1)\) once the constant times the square root is at most one, so the price in (870) is bounded and we can decrease the smallness constant again. To prove (1909) we may henceforth suppose
+\[
+                 B\le1,\qquad J\ge c_0>0 .                          \tag{1912}
+\]
+Neither the number nor the location of the roots enters \(c_0\) except through the bound on their number.
+
+
+### CCLXXVII.3 Use the light states even if the original curl is huge
+
+**PROVED.** Under (1912), the conclusion (1355) holds at \(u\) with one fixed smooth matrix test \(m_0\) and constants depending only on the preceding choices. We give the details because the full stress norm on the vacuum can be much too large for the rotation argument used there.
+
+In (1564)–(1566) take the vector
+\[
+  V=a(K/u)\,G_0(p_\perp/u)\,Q(s/u^2)\,F(\sqrt s/u)\,W_\circ .
+\]
+Here \(a,G_0\) are fixed nonzero smooth compact functions, with \(a\) supported inside \((1,2)\), and \(G_0\) is a momentum profile. Take \(F\) the cosine transform of a fixed even smooth probability density of small duration, so \(|F|\ge1/2\) through argument \(\sqrt2\). The product by \(Q\) in the wave corresponds to finitely many derivatives of its smooth time profile, leaving its duration unchanged. Thus
+\[
+   c u^8 J\le\|V\|^2\le C u^8 J,\qquad
+   \left\langle V,\left(\int |y|^2d\nu(y)\right)V\right\rangle
+                                       \le C u^{-2}\|V\|^2.        \tag{1913}
+\]
+For the first use (1565) and a dyadic sum with (1910) and (1912), using rapid decrease of \(F\). For the second combine (1566) with (1536). On this tensor product the second moment of the center is bounded by \(C/u^2\) times the squared norm by Plancherel on \(G_0\). The intrinsic radius is bounded by the wave duration divided by \(u\).
+
+Take \(g\) real radial with transform a nonnegative smooth bump in a sufficiently small fixed annulus **away from zero**, normalized so that \(g(0)=1\). Then \(|g|\le1\), and \(1-g(y)\le C q_0^2|y|^2\) where \(q_0\) is the outer frequency. By (1913) we can arrange
+\[
+                 \langle V,D(g(u\,\cdot))V\rangle
+                                       \ge (7/8)\|V\|^2.
+\]
+Here \(D=A/K\) on this \(K\)-cut. Truncate \(V\) smoothly at \(m/u\) between \(M\) and \(2M\), with the mass \(m=\sqrt s\), obtaining \(V_0\). Its difference from \(V\) has norm an arbitrarily small fixed fraction of \(\|V\|\) by the same dyadic sum, with \(M\) fixed sufficiently large. This costs only that small error in the reading by contractivity. The new vector has \(H\le w_0 u\) with fixed \(w_0\), since \(K(H+P_3)=s+|p_\perp|^2\). Set \(V_*=\sqrt{u/K}\,V_0\). Hence
+\[
+           \langle V_*, A(g(u\,\cdot))V_*\rangle
+                       \ge c u\|V\|^2,\qquad \|V_*\|\le\|V\| .      \tag{1914}
+\]
+
+**PROVED, angular control.** Rotating \(V_*\) by a small angle \(\theta\) changes it in norm by at most \(C|\theta|\|V\|\), uniformly even as the timelike mass tends to zero. To see this, rotate the axes \(n,e_i\) in (1522) and the smooth spectators, at fixed momentum. Work first away from zero mass. On the supports of the spectators and their first derivatives \(K\) is comparable to \(u\), \(p^0\le w_0u\). The differentiated spectators cost constants and the common mass profile remains fixed. The spatial orthonormal rest-frame axes \(D_i\) have bounded laboratory derivatives with respect to the rotation parameter. So does \(D_3\) since the derivative of \(p/m\) is zero and the other term is \(O(m/u)\) with its derivative. These derivatives are orthogonal to \(p\), so their rest-space norms are bounded by their laboratory Euclidean norms. As a result the unit off-diagonal tensor of (1565) and its first derivative have bounded rest-space norms. Its scalar contraction stays zero. Its overall factor is proportional to \(K m\), with derivative \(O(u m)\), by the expression of (1564) in the rest frame and (1524). Integrate this bound using the same mass norm as in (1913). It bounds the derivative by \(C\|V\|\) and is unaffected by removing a lower mass cutoff. No estimate for individual unpolarized components is used.
+
+Consequently the cap averaging argument of CXCVIII.4, using (1250), retains the lower bound with the same vectors. One can take the normalized polynomial weights there. The profile is already frequency truncated. With the multiplier \(m_0\) of that argument, (1252) gives
+\[
+    c u^4\le
+    \|E_{w_0u}\,[m_0(\cdot/u)]:T\, E_{w_0u}\| .                    \tag{1915}
+\]
+Here \(m_0\) is fixed independent of \(P,Q,u\), smooth and compact inside the open spacelike region, annihilating (1191). In particular one never divides by a value of \(Q\) on an exterior mass shell.
+
+### CCLXXVII.4 The other direction of the angular inversion
+
+**PROVED.** For any such smooth compact matrix \(m_0\), (1911) implies
+\[
+    \|E_{w_0u}\,[m_0(\cdot/u)]:T\, E_{w_0u}\|
+                              \le C_{m_0,w_0}u^4\sqrt B .          \tag{1916}
+\]
+We need only finitely many boosted spatial curls. At any fixed spacelike transfer \(k'\) go to a frame with \(k'=(0,0,0,p')\), \(p'\ne0\). Conservation kills the last row and column. The two curls with index three read the entries \(01,02\), up to a nonzero factor. Also take the frames obtained by any one fixed nonzero boost along axis one and along axis two of this frame, respectively. These keep the transfer fixed. Vanishing of the same curl readings in all frames forces \(T_{12}=0\) and \(T_{11}=T_{22}=-T_{00}\), by the off-diagonal and diagonal time-space boost formulas. In fact after the first two entries vanish, the \(02\) entry after boosting along one is a nonzero multiple of \(T_{12}\) and the \(01\) entry a nonzero multiple of \(T_{00}+T_{11}\), and conversely for the other boost. The remaining line is exactly (1191). Thus near the selected transfer the constant frames give linear equations which, together with conservation, span all rows annihilating (1191). A full-rank minor persists there and the common kernel always contains (1191). Take a finite cover and a smooth partition of unity as after (1192).
+
+For the modified curls the additional scalar multiplier at \(k'=k/u\) is \(P(k'^2)\) with Minkowski square. On the whole compact support \(-k'^2\) has a positive lower bound. Each factor has modulus
+\[
+                 (1-\alpha_j)(-k'^2)+\alpha_j
+                         \ge \min(1,-k'^2).
+\]
+Thus the reciprocal and its required fixed derivatives are uniformly bounded. Using (1158) with the smooth localized inverse matrices and these reciprocals costs a fixed inverse Fourier \(L^1\) norm, and one overall \(u^{-1}\) for the derivative in the curl. The fixed changes of frame are unitary on (936) and enlarge the energy cut by at most a fixed factor by the cone. The first estimate in (1911) now gives (1916). This argument uses no division on or across the characteristic cone.
+
+Combining (1915) and (1916) forces \(B\ge c>0\) in (1912). Together with CCLXXVII.2 this proves (1909).
+
+**PROVED, consequences.** Any fixed \(k,\gamma\) gives an equivalence between a gap and the least eigenvalue tending to zero even along a subsequence \(u\downarrow0\). For the forward implication bound the trace by \((k+1)u^{2\gamma}\int s^{-1-\gamma}d\rho_2(s)\), finite in a gapped phase. Conversely (1909) suffices at one scale. For the average over phases apply (1909) to the same coefficients on \(\{\chi:\Delta_\chi<u/4\}\), giving the lower bound multiplied by the measure of that set. Thus liminf zero of the least eigenvalue of the average implies a gap almost surely. It gives no uniform threshold over phases. One can also take the supremum of the phase least eigenvalues to test for a common gap.
+
+For instance we have, for any fixed power \(p>0\),
+\[
+ \Delta<u/4\quad\Longrightarrow\quad
+        \int_{s>0} e^{-p|\log(\sqrt s/u)|}\,\frac{d\rho_2(s)}s
+                               \ge c_p .                           \tag{1917}
+\]
+Indeed choose \(2k+2\ge p/2,\ \gamma\ge p/2\), and \(z^k\). Its integrand relative to \(d\rho_2/s\) is \(z^{2k+2}(1-z)^\gamma\), bounded by the displayed weight. There is **no** lower bound inferred on the mass inside any one fixed finite interval in these units without an upper bound on the tails. There is no assertion uniform in \(p\) or \(k\). The constants in (1696) can be very small in the direction needed here.
+
+**ARGUED, what moved.** Inspired by changing the places at which the arithmetic tests have to succeed, I tried deleting whole masses, even with their locations chosen at the end. A single local derivative construction cannot both delete arbitrarily light masses and preserve the normalization of a charge. Using a different test at strictly spacelike transfer lets us keep the zeros in the **upper** bound. We chose the **lower** test using just the part of the derivative polynomial that preserves charge. The proof links two earlier routes that had seemed alternatives.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Selected factor, power and boost identities in (1909)–(1917). The operator and wave results are conditional hand arguments. Files `scratch/FilteredCharge.lean` and `scratch/FilteredCharge.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.69 1.84 1.75. Command `~/.elan/bin/lean -j1 -M 4000 FilteredCharge.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.FilteredCharge.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.radius' does not depend on any axioms
+'R2456.FilteredCharge.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FilteredCharge.radiusPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXVIII · A matrix of signed plaquette sums on one ray
+
+**PROVED, two Euclidean versions, conditional on the same hypotheses.** One version needs only the density \(G\) of (1698). In (1909) use \(1-z\) instead of \(z\), which is an invertible change of polynomial basis with a fixed norm cost. Then the entry at \(i,j\), writing \(h=i+j\), is
+\[
+     \int(1-z)^h d\tau_{u,\gamma}
+       =\frac{4u^{2\gamma+2h-2}}{\Gamma(3+2\gamma+2h)}
+              \int_0^\infty t^{2+2\gamma+2h}G(t,u)\,dt .           \tag{1918}
+\]
+Indeed the gamma integral combines with the \(1/E\) in CCXLII.1 to give \(E^{-4-2\gamma-2h}\). With \(\gamma=1,\ k=1\) the three moments are of orders \(4,6,8\). The smallest eigenvalue, or even the residual of projecting one column onto the other in this Gram matrix, can be small when neither diagonal value is small. This is an algebraic possibility, not evidence for the dynamics.
+
+### CCLXXVIII.1 Three price differences suffice
+
+**PROVED.** There is a second version on the **single ray of (792)**, without a Fourier integral on unbounded space. Use \(Z,V,A,B,B_2,D_j,\mathcal E\) in the continuum conventions of (841) and (843). Introduce the separated pair \(L\) of
+\(J_{nn}-\Theta_J/4\) on the ray with unit normal \(n\). Put \(D=\mathcal E=-t\partial_t\). Then
+\[
+ \begin{split}
+      L &= A+\tfrac32 B_0+\tfrac9{16}D_0,\\
+      D B_2&=\tfrac12 Z+\tfrac3{10}(D-1)V-\tfrac{32}{15}L .
+ \end{split}                                                       \tag{1919}
+\]
+For the first identity the scalar multiplier is \((r^2+3s/4)^2\) by (840) since the mixed-sign trace of the polarization \(kk^\top-s\eta\) is \(-3s\). The spin-two term has zero trace and the null term is unchanged. The scalar mean vanishes for this traceless contraction. For the second identity use
+\[
+  B=(D-6)A/5,\quad D_j=(D-4)B_j/3,\quad
+  Z=\tfrac4{15} A+\tfrac23(D-2)B_2,\qquad
+  L=\frac{3D^2-6D+8}{80}A-\frac{D+4}8 B_2 .
+\]
+These follow directly from (841) and (843), including the null contribution in \(A\). Substitution cancels the entire \(A\) coefficient. In comparison the earlier \(F\) is \((2/3)D(D-3)B_2\). Recovering \(D B_2\) by inverting \(D-3\) would involve an endpoint contribution from lengths outside the window.
+
+On the lattice add just \(C=P_{12}-P_{34}\) to the \(A,B\) of (792), temporarily using those two letters in the lattice convention. At displacement \({\rm round}(d_N t n)\), \(n=(1,1,2,2)/\sqrt{10}\), let \(W^+,W^-\) be (850) at \(t/\sqrt{10}\), and \(W^C\) the pair of \(C\). Use these same rounded definitions for every positive \(t\). For \(M=\operatorname{diag}(1,1,-1,-1)\) the sum in (799) is \(2C\). Its continuum tensor has \(n^\top M n=-3/5\), squared vector part \(1-9/25=16/25\) in the normal–transverse block and longitudinal coefficient \(-4/5\) on \(nn^\top-I/4\). Subtracting the corresponding squared tensor norms from four leaves \(56/25\) in the transverse traceless block. The three parts are pairwise orthogonal by the rotation argument in CXVII.6. Thus the ordered limit of \(2\kappa_{N,p}^2 W^C\) is the phase average of \((14Z-8V+8L)/25\). For \(W^+,W^-\) the respective limits in this normalization are the averages of \(3Z,-3V\). This gives the test
+\[
+       \mathscr U =
+            \frac{127 W^+ +(73-9D)W^- -600 W^C}{90}.               \tag{1920}
+\]
+Its limit after that same multiplication, on compact tests inside \(0<t<\infty\), is precisely the phase average of \(D B_2\). In (1920) **every** \(D\) is distributional, moved to the weight using \(D^*=1+t\partial_t\). The ordered convergence for these integrals is CXIX.1 and (799), as in (850). There are no derivatives of raw expectations to estimate. The cancellation here pertains to the limits. Positivity at finite \(N,p\) is not asserted.
+
+### CCLXXVIII.2 Apply high mass powers locally
+
+**PROVED.** Use the six-dimensional radial operator
+\[
+       \mathcal L=\partial_t^2+5t^{-1}\partial_t=t^{-2}D(D-4).
+\]
+The shell of \(B_2\) at fixed \(s\) is \(2\pi s\int_{\sqrt s}^\infty(E^2-s)^{3/2}e^{-tE}\,dE\). Hence \(\mathcal L\) multiplies that shell by \(s\), by integration of the derivative of \((E^2-s)^{5/2}e^{-tE}\). Exponential damping justifies each fixed number of derivatives on compact positive times. Consequently \(D\mathcal L^h B_2\) is the integral of the **positive** shell of \(D B_2\) multiplied by \(s^h\). Express it as
+\[
+  D\mathcal L^h B_2=t^{-2h}\mathcal Q_h(D)\,D B_2,\quad
+  \mathcal Q_0=1,\quad
+  \mathcal Q_h(X)=
+     \frac{X+2h}{X}\prod_{j=0}^{h-1}(X+2j)(X+2j-4)
+                         \quad(h\ge1).                             \tag{1921}
+\]
+The quotient cancels exactly. This follows by commuting \(D\) past \(t^{-2}\). In particular (1920) already contains sufficient information for **all** the mass powers with no inversion at infinity.
+
+Fix a smooth nonnegative function \(\eta\), one through \(1/2\) and zero from 1 on the nonnegative real axis. Let \(R>0\) and form the real symmetric \((k+1)\)-square matrix with entries, \(h=i+j\),
+\[
+ M_{ij}(R)= R^{-2\gamma-4k+2h}
+       \int_0^\infty t^{7+2\gamma+4k}\eta(t/R)\,
+                                  D\mathcal L^h B_2(t)\,dt .        \tag{1922}
+\]
+These integrals are finite also at zero by the shell bound below and the high-mass estimate of (1703). For any polynomial \(q(x)=\sum_{j=0}^k b_j x^j\),
+\[
+   b^* M(R) b\ \asymp\
+       \int_{s>0}\big|(1-z)^k q(z/(1-z))\big|^2d\tau_{1/R,\gamma}.
+                                                                    \tag{1923}
+\]
+Indeed the per-shell weight of \(D B_2\) has the form \(s t^{-4}H(t\sqrt s)\), where
+\[
+            H(a)=2\pi\int_a^\infty y(y^2-a^2)^{3/2}e^{-y}dy.
+\]
+It is bounded below on \(0\le a\le1\) by a positive number and above on the half-line by \(C e^{-a/2}\). The quadratic form has extra factor \(|q(R^2s)|^2\). Integration up to \(R\) with the weight in (1922), excluding \(R^{2h}\) already incorporated in \(q\), therefore gives a kernel comparable to
+\[
+           s R^4(1+R^2s)^{-2-\gamma-2k},
+\]
+by the same two bounds as in (1703). This proves (1923) with uniform constants depending only on the fixed tests and orders. The polynomial change of basis on the right has trivial kernel by evaluation on \(0<z<1\). Thus (1909) implies \(M(R)\ge c I\) whenever \(\Delta<1/(4R)\), with a fixed \(c>0\). For a fixed common gap the averaged entries are \(O(R^{-2\gamma})\) for \(R\ge1\), by the support restriction and (1923).
+
+### CCLXXVIII.3 A test in bare Wilson integrals
+
+**PROVED.** To specify only finite sums on the actual sequence, use a second smooth nonnegative cutoff \(\sigma\) zero through 1 and one from 2, between zero and one. Define the finite matrix
+\[
+ \mathcal W_{ij}(R)=
+ R^{-2\gamma-4k+2h}
+ \int_0^\infty
+   \big[\mathcal Q_h(D^*)\{t^{7+2\gamma+4k-2h}
+                           \sigma(t)\eta(t/R)\}\big]\,
+                                      \mathscr U(t)\,dt .           \tag{1924}
+\]
+Here \(W^\pm,W^C\) in \(\mathscr U\) are the **finite** readings at \(N,p\). Move the remaining \(D\) in (1920) onto the whole displayed bracket as well. Each term is a constant on each rounding interval times the integral of a known weight there. One may choose cutoffs made from piecewise polynomials of sufficiently high differentiability for a given \(k\), for example by integrating a bump proportional to \(x^m(1-x)^m\) on each rescaled transition with \(m>4k+4\), then extending constantly. Only the indicated finite number of derivatives need be continuous. This makes (1924) a finite linear combination of price correlations along the ray, with a common overall factor. The finite matrix need not be positive.
+
+The limit of \(2\kappa_{N,p}^2 \mathcal W(R)\) is the average of (1922) with \(\sigma\) inserted. Its difference from the unrestricted average has norm \(O(R^{-2\gamma})\) for \(R\ge2\). Indeed the deleted times through 2 cost a fixed integral for every entry by the upper bound in (1923) with fixed radius and a plateau covering those times. The remaining factor is at most \(R^{-2\gamma}\). In particular a sufficient test for a gap **in almost every phase** is the following. For each rational \(\delta>0\), for arbitrarily large fixed integers \(R\), on a late ordered tail require
+\[
+ \boxed{\displaystyle
+              \lambda_{\min}(\mathcal W(R))
+                          \le \delta\, W^+(\sqrt{10}) .}            \tag{1925}
+\]
+The argument of \(W^+\) in this formula uses physical \(t\) as in (1920), hence it is the original \(W_{N,p}(1)\). The late tails are as in (1708). The denominator times \(2\kappa_{N,p}^2\) has fixed strictly positive limit. The eigenvalue is continuous in the entries by the unit-vector minimum. On integrating the lower bound of (1923) on the zero-gap event, taking the limits in (1925), then \(R\) large and \(\delta\) arbitrarily small, the measure of that event must be zero. A common positive gap gives (1925) by the upper estimate and the same ordered convergence. Equivalently one can use **one** signed quadratic form for each \(R\) and precision, choosing its unit vector before taking the tails. For this direction of selection pass (1925) to the limit, choose a minimizing vector there, then return to the tails with a larger \(\delta\) to obtain strict slack. Homogeneity and continuity allow a rational direction with its squared norm on the right.
+
+**ARGUED.** This is a test on a linear response matrix to elementary plaquette prices. It illustrates a concrete way of first doing the mathematics in a different subject. A radial equation in six dimensions supplies arbitrary mass multipliers for a four-dimensional gauge observable. The additional plaquette difference eliminates the nonlocal inverse that would have been required on the earlier two readings alone. I have no estimate proving (1925).
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Cleared coefficients and scaling powers for the Euclidean tests (1918)–(1925). Files `scratch/RayMatrix.lean` and `scratch/RayMatrix.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 2.23 1.98 1.81. Command `~/.elan/bin/lean -j1 -M 4000 RayMatrix.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.RayMatrix.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.diagonal' does not depend on any axioms
+'R2456.RayMatrix.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RayMatrix.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXIX · A signed triple at just two transverse frequencies
+
+**ARGUED.** An inverse mass as in (1908) might be an inconvenient input for a gap test. One can instead mix the *other* transfer in (1907) to obtain a normalizable state with an elementary mass profile. It will be important that under this mixture the measured cost at small radius decays a little more slowly than the second power.
+
+**PROVED by hand, under (1907) and (1909), conditional and unreviewed.** Keep the polarizations, operators and conventions in (1901). Fix \(1/2<\alpha<1\). For \(t>0\) set
+\[
+    P_t=R_{2t}-R_t,\qquad Y_t=R_t^\alpha,\qquad
+    \mathscr I_\alpha(t)=t^{-2}
+               \langle P_t,(X_2(t)-X_2(2t))Y_t\rangle_{\mathfrak h}.
+\]
+No inverse mass and no singular vector at zero mass occur in either profile. The high mass ends are in \(\mathfrak h\) by (1347) and \(\alpha>1/2\). Use the difference on output mass cuts first. It gives a global vector. Despite the signed and complex polarizations in (1901),
+\[
+  0\le\mathscr I_\alpha(t)\le 2 t^{-2}\|P_t\|^2,\qquad
+   \boxed{\qquad\mathscr I_\alpha(t)\le c_\alpha
+                           \quad\Longrightarrow\quad\Delta\ge t/4 .\qquad}
+                                                                    \tag{1926}
+\]
+Here \(c_\alpha>0\) is fixed. Conversely a gapped phase gives \(\mathscr I_\alpha(t)=O(t^2)\) as \(t\downarrow0\), since \(0\le P_t\le 3t^2/s\). In particular a single spacelike row with the two indicated frequencies and two fixed shapes suffices at one scale. This is a signed sum of **three-point measurements**, not an operator norm. The constants are not effective numerical bounds here.
+
+### CCLXXIX.1 An exact mixture
+
+**PROVED.** On \(v>1\) use the probability
+\[
+          d\pi_\alpha(v)=C_\alpha(v-1)^{-\alpha}\frac{dv}{v}.
+\]
+By changing variables \(v-1=(1+x)w\), \(x=s/t^2\), we have
+\[
+          Y_t=\int R_{t\sqrt v}\,d\pi_\alpha(v).
+\]
+The normalizer is fixed by the value at \(x=0\). This integral converges in Hilbert norm since \(\|R_b\|\le C(1+b)\) by (1347). On each bounded output cut the two rows in the difference are bounded. Thus (1907) gives
+\[
+ \begin{split}
+       (X_2(t)-X_2(2t))Y_t&= A(H_\alpha(t\,\cdot))P_t,\\
+       H_\alpha(r)&=\int [1-J_0(\sqrt v\,r)]\,d\pi_\alpha(v)
+                         \asymp \min(1,r^{2\alpha}).                \tag{1927}
+ \end{split}
+\]
+Here \(A\) is (1882) and the first identity holds globally by exhaustion. The real scalar \(1-J_0(x)\) is comparable to \(\min(1,x^2)\) on the half-line. Use the angular integral at small argument, strict inequality from 1 at positive argument, and decay to zero at infinity by the Riemann–Lebesgue lemma on the integrable projected circle density. Integration on \(v\ge2\), where the density is comparable to \(v^{-1-\alpha}\), gives the comparison in (1927), with the other part costing at most \(C\min(1,r^2)\). This proves the sign and upper bound in (1926).
+
+### CCLXXIX.2 Truncate the position weight at large distance
+
+**PROVED.** There is a useful modification of (1533). For every \(\psi\) in the circular space and \(0<\alpha<1\),
+\[
+  \|\min(1,(t/{\cal M})^\alpha)\psi\|^2
+       \le C_\alpha
+       \langle\psi,\omega(\min(1,(t|y|)^{2\alpha}))\psi\rangle .
+                                                                    \tag{1928}
+\]
+Use the sampled-radius isometry \(W\) in (1534) and first split \(W\psi\) into \(tR\ge1\) and \(tR<1\). The first part has unit cost in returning by \(W^*\) with the desired weight. For the other part use \(P_j\) at masses \(2^{-j-1}<{\cal M}/t\le2^{-j}\) and \(Q_l\) at \(2^{l-1}<tR\le2^l,\ l\le0\), ignoring the null endpoint at zero. Aggregate the low masses \({\cal M}/t\le1\) as a **single** \(j=0\) block. For this block (1532) gives exactly the bound of (1534) with \(j=0\) for \(l<0\). Use the contraction for \(l=0\). For \(j<0\) use (1534) directly. The weighted matrix is then dominated by the same summable convolution as before. No large-radius moment has entered on the right.
+
+Combine (1927) and (1928). Relative to \(t^{-2}d\rho_2\), the resulting lower weight for \(\mathscr I_\alpha\), up to constants, is
+\[
+        \min(1,x^{-\alpha})
+                \left(\frac{3x}{(1+x)(4+x)}\right)^2 .
+\]
+It dominates \(c x^3/(1+x)^6\), by splitting at one. The latter is exactly the \(z^1\) test in (1909) with \(\gamma=2,\ k=1,\ u=t\). This proves (1926) on decreasing the smallness constant. The argument can use either sign of the circular polarization by reflection. It does not rely on the existence of a nonzero particle form factor.
+
+**ARGUED.** One might hope to set \(\alpha=1\) and thereby use just \(R_t\) as input. At the small-radius end the convolution used in (1928) then ceases to be summable. The method above gives every fixed exponent in the stated open interval. There is no estimate here proving the required small signed reading for the physical theory.
+
+
+## Experiment CCLXXX · The inverse input gives a global vector
+
+**PROVED, same hypotheses as (1908), unreviewed.** The zero-frequency limit in (1908) can be taken on the right with a **single** frequency \(t>0\), and the resulting compatible output vector has a global bound. In the notation of (1595) let
+\[
+     Z_t=d-c_+R_t
+\]
+on \(\lambda>0\). This notation for exterior data does not identify \(d\) with a Hilbert vector at the origin. Then
+\[
+ \boxed{\qquad
+     X_2(t)\frac1s=\frac14\pi_+\lambda^2 Z_t,\qquad
+          \|\lambda^2 Z_t\|\le C t^{-2}\|R_t\|_{\mathfrak h} .
+        \qquad}                                                    \tag{1929}
+\]
+Here the left side denotes the limit on bounded output mass cuts, followed by exhaustion, as in (1908). The global assertion need not apply to arbitrary ways of removing the input and output cutoffs jointly.
+
+### CCLXXX.1 An exterior estimate for a resolvent
+
+**PROVED.** At every \(b>0,\ R\ge b\), with \(F\) the cosine transform of an even smooth probability density of duration one,
+\[
+  \|{\bf1}_{\lambda>R} Z_t\|\le
+    \frac{\|F(b{\cal M})(1-R_t)c_+\|}
+      {F(ibt)\cosh((R-b)\sqrt{m_K^2+t^2})}.                         \tag{1930}
+\]
+Multiply the following even filter by \(F(\varepsilon\zeta)\):
+\[
+   \frac{\zeta^2}{\zeta^2+t^2}
+     \left[1-\frac{F(b\zeta)\cos((R-b)\sqrt{\zeta^2-m_K^2})}
+          {F(ibt)\cosh((R-b)\sqrt{m_K^2+t^2})}\right] .
+\]
+The poles at both imaginary points are removable. At zero it vanishes. It is a wave of duration at most \(R+\varepsilon\) after the multiplication, by the entire function bounds and contour argument of (1836), using ordinary boundedness in a fixed neighborhood of the two removed poles. Thus the resulting vector vanishes on \(\lambda>R+\varepsilon\) by (1595), with arbitrarily small slack if needed. The first term there is \(d-F(\varepsilon{\cal M})c_+R_t\), by (1595) on the unit-at-zero filter. The second term has norm at most the right side of (1930), since the cosine on the spectrum is bounded by one in modulus. On every range \(\lambda>R+\delta\) let \(\varepsilon\downarrow0\) then \(\delta\downarrow0\), obtaining (1930).
+
+Take \(b=1/t\). We have \(F(ibt)\ge1\), and \(|F(m/t)|(1-R_t)\le C R_t\) by rapid decrease. Hence on \(\lambda\ge2/t\) the tail bound is exponential in \(t\lambda\) times \(C\|R_t\|\). Integrating in doubling intervals yields the claimed squared-radius norm there. On \(0<\lambda\le 2/t\) use \(\mathcal U(t)\le C\mathcal V(t)\) in (1811) for \(d\), with \(\mathcal V(t)\asymp\|R_t\|^2\), and bound the ordinary vector \(c_+R_t\) directly. This proves the norm bound. The value of \(\lambda^2 Z_t\) at zero is set to zero.
+
+### CCLXXX.2 Remove the input cutoff
+
+**PROVED.** By (1906),
+\[
+          X_2(t) R_a=\pi_+\omega(1-J_0(a|y|)) Z_t .
+\]
+The multiplier kills the zero-radius end and costs at most \(C a^2\lambda^2\). After division by \(a^2\) it tends at every finite radius configuration to \(\lambda^2/4\), using domination inside each probability as well. The vectors used have no mass at infinity, by (1595) and the wave approximation of (1813). Dominated convergence with (1929)'s norm estimate therefore gives **global norm convergence** in this particular regularization. On bounded output cuts the input calculation is that of (1908) for the single \(X_2(t)\), which works by (1904). This proves the equality and gives the stronger limit claimed.
+
+**PROVED.** In particular
+\[
+      \left\langle P_t,(X_2(t)-X_2(2t))\,\frac1s\right\rangle
+                            =\tfrac14\|\lambda c_+P_t\|^2 .        \tag{1931}
+\]
+Here \(P_t=R_{2t}-R_t\) as in (1926). Take the difference of (1929) and use positivity before compression. For a gapped theory the right side tends to zero. For example \(\|\lambda^2 c_+P_t\|\le C t^{-2}\|R_{2t}\|=O(1)\) by (1929) and the inverse mass moment, whereas \(\|P_t\|=O(t^2)\).
+
+**PROVED, restricted endpoint.** Suppose \(t^{-2}\|P_t\|^2\le C_0\) on a sequence \(t\downarrow0\). Then smallness of (1931) along this sequence suffices for a gap. The same is true for (1926) with \(\alpha=1\), interpreted as input \(Y_t=R_t\). In fact (1907) gives that latter reading as \(t^{-2}\langle P_t,A(1-J_0(t\,\cdot))P_t\rangle\), bounded above by a constant times (1931). By (1927) and Hölder on the measured positive distribution of \(c_+P_t\), for fixed \(1/2<\alpha<1\),
+\[
+               \mathscr I_\alpha(t)
+          \le C_\alpha (t^{-2}\|P_t\|^2)^{1-\alpha}
+                         \mathscr I_1(t)^\alpha .
+\]
+Thus a zero lower limit under this extra bound suffices by (1926). For example the extra bound follows from \(\rho_2((0,v^2])\le C v^2\) at all \(v\), by dyadic summation. Our unconditional estimate at very small \(v\) is much weaker. Convergence of the inverse-input expression in (1929) by itself proves no such estimate.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The resolvent difference and selected integer powers in (1926)–(1931). The inequalities for real arguments use the elementary comparisons in the proof, not an integer-interval test. Files `scratch/SignedReadings.lean` and `scratch/SignedReadings.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 2.39 1.90 1.80. Command `~/.elan/bin/lean -j1 -M 4000 SignedReadings.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SignedReadings.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.smallScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignedReadings.realMargins' does not depend on any axioms
+'R2456.SignedReadings.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXI · A poor choice of links to integrate
+
+**ARGUED.** A supply of two-way replacements of a piece of a path has to be priced together with the returns through one link. This is one difficulty in importing the method from arithmetic tensor geometry. For the nonbacktracking SU(2) comparison in CCIII, try selecting **all** positive coordinate links with even base (sum of coordinates even). Each face still has two of each color. The two selected links meet at the even base or at the odd opposite corner. This gives an entire complete graph on four vertices at every site, with many alternative paths.
+
+**PROVED, negative for this implementation.** Keep the comparison price \(4x^n\) per primitive unrooted cycle with no repeated visits, and the nonterminal query rule (1386), with no discounts at lengths three and four. Through a fixed complementary link, the sum of even just the triangular and quadrilateral offers inside these complete graphs is
+\[
+                         48(x^3+x^4).                         \tag{1932}
+\]
+Indeed the link belongs to six faces. Each such face fixes one edge of one complete graph. At either kind of site the other two links of a face with directions \(i,j\) have distinct descriptions by the ordered pairs \((i,j),(j,i)\), the first direction giving the displacement from the site and the second the axis of the link. Thus for different unordered pairs at one site these complementary links are disjoint. Every cycle counted has nonzero mark with the specified bit one and is counted only once through it. There are two choices of a third direction for a triangle and two orders of the remaining directions for a quadrilateral through a fixed edge. All are primitive, with visit factor one. This proves (1932). It is already bigger than \(2s-1\) at \(s=.74\) and \(x=.2033\), and exceeds \(.53\) at \(x=.21\). The denominator in (1386) would fail even if all longer walks were free. There is no conclusion against a different rule or against this color choice for an entirely different bound.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The elementary incidence and two price comparisons in (1932). Files `scratch/StarPlant.lean` and `scratch/StarPlant.log`. The remote and local SHA-256 agreed. Preflight reported 66% free and load averages 1.43 1.57 1.67. Command `~/.elan/bin/lean -j1 -M 4000 StarPlant.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.StarPlant.incidence' does not depend on any axioms
+'R2456.StarPlant.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXII · At a turn a square and an octagon occupy different rows
+
+**CHECKED by this reader, guide only.** `scratch/smallflips.py` and `.log`, `smalltypes.py` and `.log`, `octchoice.py` and `.log`, `octcorners.py` and `.log`. On the graph of CCIII the guide found 150 nonbacktracking three-step paths from one vertex, with 86 endpoints. Of the oriented six-step cyclic returns, it suggested 24 cubes, 96 with an eight-link mark and 48 with a ten-link mark. Several replacements differ by the *same* octagon. A scalar price for all the choices as independent coins would be wrong.
+
+### CCLXXXII.1 A sparse matrix on one plane
+
+**PROVED.** Here is an elementary rank estimate for cyclic rectangles that I will need. On a product of two finite cycles of lengths at least three, use binary entries. Let \(D\) take each cell to the indicator of its four corners. Give cells their terminal corner labels in some fixed choice of forward directions, so
+\[
+              (Df)_{ij}=f_{ij}+f_{i-1,j}+f_{i,j-1}+f_{i-1,j-1}.
+\]
+For sites \(W\) and cells \(H\), let \(E_W\) and \(E_H\) denote coordinate spaces, and let \(h\) be the rank of taking the row and column sums on \(E_W\). Write \(I=\{w\in W:\text{the cell labelled }w\notin H\}\), \(h_I\) for the same rank with \(I\) in place of \(W\). Then
+\[
+ \dim(E_W+D E_H)-\dim(D E_H)
+             \ge \max\{h,|I|-h_I\}\ge |I|/2 .                 \tag{1933}
+\]
+The first bound by \(h\) is immediate from telescoping. Cut the cycles anywhere. The inclusive rectangular prefix sum \(P\) satisfies \(PD f=f+u_i+v_j\) by telescoping, where \(u_i,v_j\) depend on \(f\). On \(I\), for \(f\) supported on \(H\), only \(u_i+v_j\) remains. The space of these restrictions has dimension \(h_I\), by transposition. On the other hand the map \(P\) followed by restriction to \(I\) takes \(E_W\) **onto** the full space on \(I\). Its submatrix on \(I\) is triangular with ones on the diagonal in any order refining the product order of the cut cycles. This proves (1933), since \(h_I\le h\). Averaging over the four choices of terminal corner gives
+\[
+ \dim(E_W+D E_H)-\dim(D E_H)\ \ge\
+           \tfrac18\sum_{w\in W}\#\{\text{missing cells at }w\}. \tag{1934}
+\]
+Using only the triangular argument without the row and column costs would incorrectly ignore possible wrapping on the torus.
+
+
+### CCLXXXII.2 Where the rows live
+
+**PROVED.** Take the original pair of colors \(\{0,1\}\) as selected, red. The other pair will be blue. Use the axes of `library/gap-walk45-lean-astra62.md` 48–69. At site \(z\) the two red axes \(a,b\) are in \(I=\{0,3\}, J=\{1,2\}\) respectively. The first is 0 for \(z_1+z_2\) even and 3 otherwise, the second 1 for \(z_0+z_3\) even and 2 otherwise. The two incident links of a chosen axis have the same color. These assertions and the following binary-cell calculations are checked in `scratch/CubeSectors.lean`. Within a unit four-cell the blue links form two alternating octagons. Their two sets of vertex types, recording \(\sum_i 2^i(z_i\bmod2)\), are always
+\[
+                  \{1,2,3,6,9,12,13,14\},\quad
+                  \{0,4,5,7,8,10,11,15\}.
+\]
+A red link interchanges the sets. This is true independently of the translation of the cell since projection to types identifies the cell with the binary cube. From a vertex \(v\), move to the corner \(p\) differing precisely on the two axes red at \(v\), with signs toward the cell interior. Then \(p\) is in the **other** set of types from \(v\) (the two axes are selected at \(v\), not successively). Its two blue axes are precisely the old red ones. The map is bijective.
+
+In the projected graph on the red links of one unit four-cell, each vertex now has degree three, one parallel arc and one turn centered at either physical endpoint. For a cyclically nonbacktracking return of six steps inside this graph the mark is either empty or exactly one of the blue octagons. In the latter case **every three consecutive steps** contain a turn centered at a \(v\) whose corresponding \(p\) is on that octagon. In particular the actual three-step path replacing its reverse complement visits two selected links at such a \(v\). None of these statements concerns an arbitrary six-cycle outside a unit cell.
+
+For reproducibility, `link x i` is the slot \(4x'+i\) with the \(i\)-bit of \(x\) cleared to obtain \(x'\). `sides` gives the other three links of a plaquette, `exits` takes the unique red one and encodes the other two by powers of two, and `ends` follows all nonreversing paths. The mark is XOR of the face masks. At closure the excluded directions are identified by the turn center or the parallel sentinel 16, unique at that link. From link 0 in the cell, of the 18 oriented cyclic returns, six have each of the three marks. `good` checks the three-step condition at every starting index for both nonzero marks. For transitivity put a chosen endpoint at the origin and reflect so the cell is positive. Swap within each of \(I,J\) to put the two red axes at the origin at \(0,1\). Their parity rule then holds at every other corner since the parity of the sum in the *other* pair governs the swap. Interchanging the pairs by \(0\leftrightarrow1,3\leftrightarrow2\) if necessary gives link 0, preserving the red rule. These maps may permute the two blue rings, which does not affect the conclusion.
+
+**PROVED.** For a binary cycle on blue links, read at each site the parity incident along its blue axis in \(I\). This equals the parity along its blue axis in \(J\), by evenness. Call the resulting linear map \(D_{\rm turn}\). On a blue octagon it gives its eight vertices. On the blue perimeter \(B_v\) of a square switch it gives just the four outer corners, all of one type, translated from \(v\) by \(\pm e_a\pm e_b\). Indeed the other perimeter vertices are straight. Conversely the four possible centers for a corner at \(p\) use its two blue axes and the four signs. Thus within one corner type and for fixed other two coordinates, the possible \(D_{\rm turn} B_v\)'s are exactly the cells of (1933) on the two-step coordinate grid along the blue axes of that type. These planes partition the turn coordinates. The choice of signs labelling a cell by a terminal point is immaterial here.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Axes, cell orbits, face test, counts, XOR and every consecutive three-step interval in CCLXXXII.2. Files `scratch/CubeSectors.lean` and `scratch/CubeSectors.log`. The remote and local SHA-256 agreed. Preflight reported 66% free and load averages 1.63 1.62 1.63. Command `~/.elan/bin/lean -j1 -M 4000 CubeSectors.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.CubeSectors.axesRule' depends on axioms: [propext]
+'R2456.CubeSectors.rings' depends on axioms: [propext]
+'R2456.CubeSectors.plaquettes' depends on axioms: [propext]
+'R2456.CubeSectors.switches' depends on axioms: [propext]
+```
+
+
+### CCLXXXII.3 What the rank pays
+
+**PROVED.** Use the actual \(B_v\)'s at a set \(H\) of distinct centers. Also use any list of octagons as in the cell lemma, allowing repetitions. Let \(W\) be the union of their physical vertex sets. Define \(N\) as the number of pairs \((p,v)\) with \(p\in W\) an outer corner of \(B_v\) and \(v\notin H\). Then
+\[
+      {\rm rank}\{ B_v,\Omega\}\ \ge\ (12/13)|H|+N/64 .          \tag{1935}
+\]
+Indeed start with the rank of the *physical* \(B_v\)'s as in CCIII.2. On the quotient by these columns we may use the image under \(D_{\rm turn}\) modulo their images. The two sets of eight types in CCLXXXII.2 are disjoint summands for the latter computation. Within one set project further onto any one type. Each octagon there gives one coordinate vector, and every point of \(W\) of that type is obtained. The square columns there are independent across the different planes in the sense of a direct sum of spans. Apply (1934) in every plane, take at least the average of the eight type bounds in this set and add over the two sets. This proves (1935) including the possible dependence of the square columns after applying \(D_{\rm turn}\). It is valid to use the physically larger square rank because only the *increment* was projected.
+
+**PROVED, conditional use as a disclosure price.** In (1396), suppose additional fair bits exchange a three-step path in a unit cell for the other half of one of the marked six-cycles. As before the alternatives must preserve admissibility at the boundaries or the sum must cover them by overcount, with a positive splitting accounting for the weights of all descriptions. Require that the two visits at the guaranteed turn of CCLXXXII.2 on the **realized** path are available at that center. That is, at each center they and the previously distinguished visits there are all distinct as positions in the words. For example one can separate disjoint allowed windows by a visible arc and keep any run touching their ends out of the square discount. Do not count a visit at more than its two physical endpoints. Let \(d_v\) be the number of these turns assigned to \(v\), one per new bit. Then \(N\ge \#\{v\notin H:d_v>0\}\) by the mate condition. Consequently for \(1/2\le t\le1\) the additional price per bit can be
+\[
+          Q=t^{1/128},\qquad \max(\delta,\sqrt\rho)\le Q,         \tag{1936}
+\]
+with the older \(A,H_0=\delta^2\) unchanged (here \(H_0\) denotes the scalar \(H\) of (1396)). The inequality in (1936) is a condition on the choices. To check this, the local excess term in (1396) now has exponent \((3a+2b+4c+2d_v-4)_+/2\). With no old bit present and \(d_v>0\), (1935) pays \(Q^2\) once, then \(\rho\) per bit beyond the second. With only one heavy adjacent outcome the unused \(\delta\) pays for the first new bit and the new excess pays for the rest. In all other cases with an old bit present the first new bit gives an additional excess exponent at least \(1/2\), then one for each further bit. These estimates hold uniformly in the realized choices, as required by (1384). They also show directly which configurations prevent a full independent-bit price.
+
+**ARGUED, limitation.** At \(t=.74\), (1936) lies strictly between .997 and .998. An implementation charging this way on one disjoint three-step window per three steps could save less than one part in a thousand per step even if *every* window qualified. For the precise comparison use \(Q^{1/3}=.74^{1/384}\). In addition, the quotient used in (1400) does not kill the octagon. Its projection even to turns by type is nonzero. One cannot simply reduce an entry of (1392) while keeping the old return estimates on that quotient. This is a rank theorem, **no new coupling endpoint**.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Factors and price comparisons for (1933)–(1936). The file also contains a linter warning on an unused positivity hypothesis. Files `scratch/SwitchLoss.lean` and `scratch/SwitchLoss.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.65 1.63 1.64. Command `~/.elan/bin/lean -j1 -M 4000 SwitchLoss.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SwitchLoss.share' depends on axioms: [propext, Quot.sound]
+'R2456.SwitchLoss.factors' does not depend on any axioms
+'R2456.SwitchLoss.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SwitchLoss.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The per-step comparison following (1936). Files `scratch/SwitchScale.lean` and `scratch/SwitchScale.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.40 1.57 1.61. Command `~/.elan/bin/lean -j1 -M 4000 SwitchScale.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SwitchScale.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXIII · A positive boundary term at the critical power
+
+**ARGUED.** Return to (1896). The transverse vector on its left has a wave support rule with **one** factor of mass. This suggests comparing the two sides with an order-one Hankel transform. On a homogeneous spectrum \(d\rho_2=ds\), integrating the comparison for a long interval of scales would lead to a Hardy inequality with constant one. That is precisely where a strict saving could disappear. Instead compare **at each mass**, before integrating with any spectrum. An appropriate partial Hankel integral produces a *square at the end of the interval*. This calculation needs neither a homogeneous spectrum nor a local scale current. It uses the real-measure mechanism behind SC 03–04, cited at CCXXVII, in a different way.
+
+### CCLXXXIII.1 Two scalar functions
+
+**PROVED.** Write \(d\rho=d\rho_2(s)\) in this experiment only, \(m=\sqrt{s}\). \(J_k\) are ordinary Bessel functions as in (1903), and introduce
+\[
+   H(x)=\int_0^x J_1(v)\,\frac{dv}{v},\qquad L(x)=xJ_1'(x).
+\]
+Elementary estimates we will use are
+\[
+ \begin{split}
+    H(x)&=O(\min(x,1)),\qquad L(x)=O(\min(x,\sqrt x)),\\
+    |H(y)-H(x)|&\le C\min(1,x^{-3/2})\qquad(0<x\le y).
+ \end{split}                                                        \tag{1937}
+\]
+Indeed \(J_1(x)=x/2+O(x^3)\), \(J_0'=-J_1,\ J_1'=J_0-J_1/x\), and for each fixed order and fixed derivative \(J_k^{(l)}(x)=O(x^{-1/2})\) above one. These follow by expanding the angular integral and differentiating or integrating by parts, splitting off arcs of size \(x^{-1/2}\) at the stationary points as for (1655). Integrate \(J_1(v)/v\) by parts with \(J_0\) to get the last, sharper estimate. By the Bessel equation
+\[
+ \begin{split}
+       L'(x)&=(1-x^2)H'(x),\\
+       H(B)^2-\int_0^B 2w(H(B)-H(w))^2dw
+           &=J_1(B)^2 .                                           \tag{1938}
+ \end{split}
+\]
+To check the second identity differentiate the left side in \(B\). The result is
+\(2H'(B)[H(B)-\int_0^B w^2 H'(w)\,dw]=2H'(B)L(B)\),
+which is the derivative of the asserted square. Both sides vanish at zero. In particular for \(0<A<B\), put \(F_{A,B}=H(B)-H(A)\). Then
+\[
+ \begin{split}
+ F_{A,B}^2 - A^2 F_{A,B}^2
+        -\int_A^B 2w(H(B)-H(w))^2dw
+          =J_1(B)^2-J_1(A)^2-2L(A) F_{A,B}.
+ \end{split}                                                        \tag{1939}
+\]
+The derivative of the left side is now \(2H'(B)(L(B)-L(A))\), and the initial value at \(B=A\) is zero. The last, generally signed term is essential.
+
+
+### CCLXXXIII.2 A wave with a moving endpoint
+
+**PROVED under (1566) and the high-mass bound after (1347), unreviewed.** With fixed unit spectators, take the two \(I_i=s_{zi}\) in (1894), in a direct sum of two copies, using a single mass function on both. Call the resulting isometry \(I\). It is an isometry since the squared weights of the columns are both \(1/2\). A vector \(I m F(m)\) for an even wave of duration \(b\) has radius \(\lambda\le b\) by (1566) on both components. For \(0<e<R\), put
+\[
+ \begin{split}
+  h_{e,R}(m)&=\frac{H(Rm)-H(em)}m,\qquad
+  V_{e,R}=I m h_{e,R},\\
+  B(R)&=\int\frac{J_1(Rm)^2}{m^2}d\rho,\qquad
+  C(e,R)=2\int\frac{L(em)(H(Rm)-H(em))}{m^2}d\rho ,\\
+  {\cal J}(e,R)&=\int_0^R 2r\,\|{\bf1}_{\lambda\le r}
+                                   V_{\max(e,r),R}\|^2dr .
+ \end{split}
+\]
+Interpret \(V_{R,R}=0\). Then
+\[
+ \boxed{\quad
+   \|h_{e,R}\|_{L^2(d\rho)}^2-\|\lambda V_{e,R}\|^2
+              =B(R)-B(e)-C(e,R)+{\cal J}(e,R) .
+   \quad}                                                          \tag{1940}
+\]
+In particular \({\cal J}\) has a definite sign even though the difference of the norms need not.
+
+Indeed \(h_{e,R}=\int_e^R J_1(rm)/(rm)\,dr\). The integrand is the Fourier transform of a finite even measure supported in \([-r,r]\), as seen by integrating the exponential on a disk, or by integrating \(xJ_0(x)\) using \((xJ_1(x))'=xJ_0(x)\). The filter itself can be approximated by multiplying by an even Schwartz wave of duration tending to zero and value one at zero. The products are smooth compact waves in the time representation. By (1937) and \(\int_{m\le v}d\rho=O(1+v^2)\), \(h_{e,R},mh_{e,R}\) are square integrable. Thus \(V_{e,R}\) is supported in \(\lambda\le R\) by taking norm limits with arbitrarily small slack in the support. The same estimates show all integrals at fixed \(e,R\) finite, including at low masses since \(H(Rm)=O(Rm)\). The interval vectors depend continuously in norm on either endpoint on compact positive intervals.
+
+Use
+\[
+ \begin{split}
+ \|\lambda V_{e,R}\|^2
+    &=\int_0^R 2r\,\|{\bf1}_{\lambda>r}V_{\max(e,r),R}\|^2dr\\
+    &=\int_0^R 2r\,\|V_{\max(e,r),R}\|^2dr-{\cal J}(e,R).
+ \end{split}
+\]
+In the first equality the omitted wave for \(r>e\) already fits inside the radius. Subtract the full integral in the second line from \(\|h_{e,R}\|^2\), pass first to a fixed mass and use \(w=rm\) and (1939) at \(em,Rm\). This proves (1940). Using just the bound \(\lambda\le R\) on the full vector would lose the whole comparison at large mass.
+
+### CCLXXXIII.3 Compute the small-radius term
+
+**PROVED under (813)–(814), (840)–(841).** In the normalization used here define
+\[
+                  c_{\rm M}=\frac{\dim\mathfrak g}{640\pi^5}.
+\]
+In positive mass squared the measures \(v^{-2}d\rho(v^2s)\) converge vaguely to \(c_{\rm M}\,ds\) as \(v\to\infty\). More precisely this notation means scaling the mass by \(1/v\) and multiplying the resulting measure by \(v^{-2}\). To see this, first take a vague subsequential limit using the high-mass bound above. Compactness can be proved by diagonalization on a countable dense set of continuous tests on compact intervals. The joint measures of (840) converge under scaling with factor \(v^{-8}\), as follows also by the damped Gram argument after (913). Indeed the limiting Euclidean transforms at all positive times and spatial displacements are given by (813), with centering harmless. Large energies are uniformly negligible after damping by comparison to half that time. Uniqueness follows by continuation in time in the positive half-plane and ordinary Fourier uniqueness. On a compact patch at positive timelike mass the coefficient of the transverse traceless projection determines the mass measure by integrating a smooth orbit test of integral one. The four powers of momentum in (840) and two in its shell measure leave just the \(v^{-2}\) normalization. Scale covariance of the limiting transforms therefore gives a measure homogeneous of degree one in \(s\). The growth bound excludes a scaled atom at zero. By applying the scaling to the mass of \((0,s]\), the limit is a constant times \(ds\). The scalar term vanishes by the trace limit, and the original fixed null coefficient disappears after scaling.
+
+To fix the constant use \(Z\) in (841) at scaled time one. For density one substitute \(ds=2E\,dE\) at fixed spatial radius \(r\), then \(x=r/E\). The result is
+\[
+ 4\pi\int_0^\infty E^7e^{-E}dE
+       \int_0^1 x^2\!\left[
+       \tfrac8{45}x^4+\tfrac43 x^2(1-x^2)+2(1-x^2)^2\right]dx
+                    =5120\pi .
+\]
+By (814) this times the density is \(8\dim\mathfrak g/\pi^4\), as asserted.
+
+**PROVED.** For **each fixed** \(R>0\),
+\[
+            B(e)\longrightarrow c_{\rm M},\qquad
+            C(e,R)\longrightarrow 2c_{\rm M}\qquad(e\downarrow0).
+                                                                    \tag{1941}
+\]
+To justify the limit for \(C\), use \(x=em\). Above \(x=1\) the new integrand \(2L(x)[H(Rx/e)-H(x)]/x^2\) is \(O(x^{-3})\) by (1937). On \(x\le1\) it is \(O(1/x)\). The scaled measure on \(x\le b\) has mass \(O(e^2+b^2)\), so doubling intervals suffice away from \(x<e\). Below \(e\) use \(O(R/e)\), for cost \(O(Re)\). For \(B\) use boundedness at zero and the same power above one. On compact positive intervals the integrands converge uniformly. This proves that the limits are the corresponding integrals against \(2c_{\rm M}x\,dx\), with \(H(Rx/e)\) replaced by \(H(\infty)\).
+Finally
+\[
+  2\int_0^\infty \frac{J_1(x)^2}{x}\,dx=1,\qquad
+  4\int_0^\infty J_1'(x)(H(\infty)-H(x))\,dx=2 .
+\]
+For the first differentiate \(J_0^2+J_1^2\), for the second integrate by parts and use (1937). No normalization of a three-point contact was used. In particular
+\[
+   B(R)\le 3c_{\rm M}
+       +\liminf_{e\downarrow0}
+                \left(\|h_{e,R}\|^2-\|\lambda V_{e,R}\|^2\right).   \tag{1942}
+\]
+The difference inside the liminf must be formed before taking the limit.
+
+
+**CHECKED by this reader, failed Lean draft.** An integer type annotation was on a whole equality. The Mini reported the resulting type error. No use of this draft. Files `scratch/HankelPrice.lean` and `scratch/HankelPrice.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.HankelPrice.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPrice.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPrice.exponents' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.HankelPrice.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPrice.sumDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Corrected scalar arithmetic and scaling powers for (1937)–(1942). The wave support and limits are hand arguments. Files `scratch/HankelPriceB.lean` and `scratch/HankelPriceB.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 2.02 1.77 1.68. Command `~/.elan/bin/lean -j1 -M 4000 HankelPriceB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.HankelPriceB.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.HankelPriceB.sumDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+### CCLXXXIII.4 Two times remove the zeros
+
+**PROVED.** With absolute comparison constants,
+\[
+   J_1(x)^2+J_1(2x)^2\asymp\min(x^2,1/x)\quad(x>0).
+\]
+On \(0<x\le2\), \(J_1(x)\ge x/2-x^3/16\ge x/4\) by its alternating series, and the upper bound is immediate. For larger arguments there is a way to avoid any assertion about coincidences of Bessel zeros. Write \(w=\sqrt{x}J_1(x)\), and let \(\theta=\arg(w'+iw)\) with continuous lift starting at zero. The Bessel equation gives
+\[
+ w''+(1-3/(4x^2))w=0,\qquad
+ D=x-\theta,\qquad D'=3\sin^2\theta/(4x^2).
+\]
+The pair never vanishes by uniqueness away from zero. The logarithmic derivative of \(w'^2+w^2\) is bounded in absolute value by \(3/(4x^2)\). Therefore that sum is comparable to one above one. Also \(J_1(1)\ge7/16,\ J_2(1)\le1/8\), and \(J_1'=J_1/x-J_2\), by the series. Hence \(w'(1)/w(1)\ge3/2-2/7>8/7\). Positivity up to one implies \(0<\theta(1)<\pi/2\), so \(\theta(1)<3/4\) since \(\tan t\ge t+t^3/3\) there by integrating its derivative twice in succession, and \(\tan(3/4)>7/8\). Thus \(1/4<D(1)<1\). For \(x\ge2\),
+\[
+       0<1/4-3/16
+          \le \theta(2x)-2\theta(x)
+          =D(x)-\int_x^{2x}D'(t)\,dt
+          \le1+3/4<\pi .
+\]
+Consequently at least one sine is bounded away from zero, by the addition law. This proves the comparison.
+
+**PROVED conditionally.** In the setting of (1940),
+\[
+ \boxed{\quad
+ {\cal W}(R):=B(R)+B(2R)\asymp
+          R^2\!\int_{m\le 1/R}d\rho
+          +R^{-1}\!\int_{m>1/R}m^{-3}d\rho
+     \ \gtrsim\ {\cal P}(1/R).
+ \quad}                                                            \tag{1943}
+\]
+The first comparison follows by integration and the second pointwise by comparing \(x^2/(1+x^2)^3\) to \(\min(1,x^{-3})\), \(x=Rm\). In particular for a sufficiently small value of the sum of the two readings one has \(\Delta\ge1/(4R)\) under (1698). Conversely a gap gives \({\cal W}(R)=O(1/R)\) by the high-energy growth bound. There is also an exact characterization of the uniform upper estimate:
+\[
+     \sup_{R>0}B(R)<\infty
+          \quad\Longleftrightarrow\quad
+       \sup_{u>0}u^{-2}\rho_2((0,u^2])<\infty .                      \tag{1944}
+\]
+Indeed use the first term for necessity and sum the second on doubling annuli for sufficiency. In particular, finite upper control of the difference of norms on the right of (1942), uniformly in the outside radius and just in the stated liminf, would give (1944). By (1699) and the following curl estimate, this yields the extra hypothesis in the phase-specific conclusion following (1881). Finiteness alone does **not** give a mass gap.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Arithmetic bounds and powers for (1943)–(1944). Files `scratch/BesselClocks.lean` and `scratch/BesselClocks.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.31 1.61 1.63. Command `~/.elan/bin/lean -j1 -M 4000 BesselClocks.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.BesselClocks.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselClocks.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BesselClocks.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+### CCLXXXIII.5 Returning from wave filters to the exchange identity
+
+**PROVED under (1893), unreviewed.** For \(h=h_g\) in (1893), call its full right side \(A(g)\), including (1892). For scalar products with no output cut take a limit of the scalar product after bounded mass cuts. Define
+\[
+ {\cal A}(g)=\tfrac34\Re\langle h,A(g)\rangle
+      +\tfrac32\|P h z\|^2-\tfrac32\|{\cal M}\lambda h z\|^2 .
+\]
+Then
+\[
+           {\cal A}(g)={\mathfrak D}(h)
+             :=\|h\|^2-\|\lambda I m h\|^2.                        \tag{1945}
+\]
+Indeed the proof of (1896), allowing the atom in (1598), gives
+\[
+ \Re\langle S h z,\lambda^2 h z\rangle
+       =\|{\cal M}\lambda h z\|^2-\|(1-P)h z\|^2 .
+\]
+The approximation can be constant zero near zero, as the truncations converge there to zero. The two middle terms in (1893) therefore leave two copies of the norm with \(1-P\) after adding the first term, and two copies of the energy cost. Use \(\|h z\|^2=(2/3)\|h\|^2\). This proves the equality and existence of the indicated scalar limit using the left side of (1893). Only the **sum** of the terms in \(A(g)\) is used in the limit.
+
+There is a real sequence \(g_j\), radial smooth compact off zero, for each fixed \(0<e<R\), such that
+\[
+   \|h_{g_j}-h_{e,R}\|+
+          \|\lambda I m(h_{g_j}-h_{e,R})\|\longrightarrow0 .        \tag{1946}
+\]
+This step is needed. Dense range in the ordinary spectral space would not justify (1945) on the waves.
+
+First average both endpoints in (1940) with smooth approximate identities in disjoint compact positive intervals, keeping the order. The resulting even mass functions are Schwartz. For example \(J_1(x)/x\) is the transform of a semicircle density, by disk projection. Integration in the radius with a smooth weight supported away from zero gives a compact smooth density on the line. To see smoothness at nonzero arguments write the scaled arguments with the radius divided by the absolute argument, fixing the square root endpoint. Near zero all scaled arguments are uniformly in the interior. Norm convergence of \(h\) and \(I m h\) follows from (1937) and continuity, hence also that of \(\lambda I m h\) since all radii are bounded on the approximating waves.
+
+Next an even Schwartz function \(F\) can be cut off above, and also below, in the indicated norm. For an even smooth profile \(A\) supported on the unit annulus as in (1648), that proof with one mass power gives
+\[
+  \|A(m/v)\|+\|\lambda I m A(m/v)\|
+            \le C(1+v)\max_{k\le n}\|A^{(k)}\|_\infty .
+\]
+In fact the wave decomposition is directly on \(A\), (1566) costs \(2^j/v\) on the \(j\)-th time piece and the multiplier \(m\) returns \(v\) times its normalized variable. This also works on a ball, with the same fixed smooth seminorms on it. For \(A_v(x)=F(vx)\psi(x)\) with \(\psi\) an even unit ball plateau, the left side tends to zero as \(v\downarrow0\). For the first norm use no atom at zero. For the second use the same time decomposition with bounds summable uniformly for \(v\le1\). For each fixed piece the remaining multiplier is bounded by \(C_j(1+m/v)^{-3}\), by integration by parts in the compact time piece. Use domination by \(C_j(1+m)^{-3}\) and no timelike atom at zero. The cutoff at infinity follows by summing the annular bound. Thus it suffices to approximate smooth functions compactly supported in positive mass.
+
+Here are details of a weighted approximation on the whole positive axis. Take the norm of \(wF\) and its derivatives in \(\log m\) through order \(n\), in the sup norm with zero limits at both ends, \(w=m^{-1}+m^2\). This controls the preceding norm by summing the annular estimate on a smooth dyadic partition, since \(\sum_{v=2^k}(1+v)/w(v)<\infty\). In this space limits of the \(h_g\)'s contain
+\[
+                        m^4 K_0(m)\,p(m^2)
+\]
+for all real polynomials \(p\). Indeed one can approach point masses in the integral (1646) and then take finite differences in the radius \(b\) near one. The equation
+\((\partial_b^2+b^{-1}\partial_b)K_0(bm)=m^2 K_0(bm)\)
+gives the assertion. The bounds after (1648) justify norm differentiability uniformly on compact positive \(b\)-intervals, at infinity with exponential factor \(e^{-(b-\delta)m}\) for arbitrary \(0<\delta<b\), by the cosh integral.
+
+If a continuous real functional kills these functions, its complexification on \(m^4 K_0(m)\cos(tm)\) gives a holomorphic function in \(|\Im t|<1\) with every Taylor coefficient zero at the origin. The same estimates justify this in norm. It vanishes on the real axis. For a smooth compact positive-mass test divide by the strictly positive \(m^4 K_0(m)\), extend evenly, and use Fourier inversion. The cosine integral after restoring that factor converges in norm because of the rapid decay of the coefficient and polynomial norm growth in real \(t\). Thus the functional kills every required test. Separation by Hahn–Banach and the three successive approximations give (1946).
+
+
+**PROVED, one precise sufficient input.** In particular
+\[
+  \sup_{R>0}\liminf_{e\downarrow0}\lim_{j\to\infty}
+                    {\cal A}(g_j(e,R))<\infty                      \tag{1947}
+\]
+gives the uniform bound in (1944). This follows at once from (1942), (1945), (1946), independently of the choice of approximations satisfying (1946). If \(P z=0\) on all mass filters, \(d_z=0\), and \(C=0\) in (1892), the left side is nonpositive by (1945), giving \(B(R)\le3c_{\rm M}\). These are **extra** hypotheses. In Yang–Mills even the trace-free hypothesis would be unjustified. In (1947) estimating a single term at fixed \(g\), with a bound growing with the derivatives of \(g\), would not suffice. Below I give a version which needs neither the graph approximation nor an ultraviolet subtraction to use the exchange.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar coefficients in (1945) and powers in the approximation. Files `scratch/TraceForm.lean` and `scratch/TraceForm.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.55 1.60 1.63. Command `~/.elan/bin/lean -j1 -M 4000 TraceForm.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.TraceForm.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TraceForm.norm' does not depend on any axioms
+```
+
+
+## Experiment CCLXXXIV · A sign for unequal endpoints
+
+**ARGUED.** The wave comparison is quadratic. Its off-diagonal entries might plausibly be of either sign because the integrating functions oscillate. In fact each entry has a sign, even before integrating against the mass measure. This allows averaging at the infrared end, and using a different comparison filter at a fixed finite radius.
+
+### CCLXXXIV.1 A Bessel inequality
+
+**PROVED by hand.** In the notation of (1937), define a symmetric kernel by
+\[
+ K(x,y)=J_1(x)^2+L(x)[H(y)-H(x)]\qquad (0<x\le y\le\infty,\ x<\infty).
+\]
+Then
+\[
+ \begin{split}
+     0&\le K(x,y)\le C\min(x\min(y,1), x^{-1}),\\
+     K(x,\infty)&\ge c\min(x,x^{-1}) .
+ \end{split}                                                       \tag{1948}
+\]
+The only zeros for finite positive arguments are \(x=y\) at a zero of \(J_1\). This is a sign on entries, not a positive semidefiniteness assertion.
+
+Set \(j(t)=J_1(e^t)\). It solves \(j''+qj=0\) with \(q=e^{2t}-1\), strictly increasing. In this variable \(H\) is a primitive of \(j\) and \(L=j'\). Zeros are simple and continue to infinity by the argument with \(\theta\) in CCLXXXIII.4. Starting at the left end \(-\infty\), the absolute integrals on the consecutive intervals between zeros are strictly decreasing. In fact around any zero \(b\), compare the positive absolute values to its right and left, \(u(t),v(t)\), at equal distances \(t\) up to their first succeeding zeros in those directions. Their initial slopes are equal and positive, and
+\[
+                  (u'v-uv')'=-(q(b+t)-q(b-t))uv<0 .
+\]
+Thus \(u/v\) strictly decreases from one. The right zero must occur first, since simultaneous zeros would give a vanishing Wronskian, and if the left side has no previous zero it extends to an infinite interval. Integration gives the strict comparison. Consequently after any interval the later values of the primitive, including its limit, are trapped between the two endpoint values for that interval, strictly after the right endpoint. In particular \(H>0\) on the positive axis and at infinity.
+
+Take \(\log x=t\) inside such an interval \((a,b)\), reversing signs of both \(j\) and its primitive if necessary to make \(j>0\) there. Its logarithmic derivative \(l=j'/j\) is strictly decreasing. Indeed \(l'=-q-l^2\) is negative near the left end by the simple zero, or by the series at \(-\infty\). At every possible zero of \(l'\) one would have \(l''=-q'<0\), preventing a first such zero. For \(j'(t)>0\) the negative contribution to \(K\) in absolute value is at most
+\[
+       j'(t)\int_a^t j(v)\,dv < j'(t)\,j(t)/l(t)=j(t)^2.
+\]
+This follows by integrating the tangent exponential upper bound for \(j\) to the left. For \(j'(t)<0\) use \(-j'(t)\int_t^b j(v)\,dv\) and the tangent exponential to the right. At \(j'=0\) the assertion is immediate. At a zero of \(j\) the strict nesting of the primitive gives positivity for \(y>x\). This proves the sign and zero statements.
+
+The upper bound follows from (1937) and the small-argument expansions. At zero \(K(x,\infty)\sim xH(\infty)/2\). At infinity
+\[
+      H(\infty)-H(x)=J_0(x)/x+O(x^{-5/2}),
+\]
+by integrating by parts first with \(J_0\), then in the remainder with \(J_0=J_1'+J_1/x\). Hence \(K(x,\infty)=J_1(x)^2+J_0(x)^2+O(x^{-2})\). The first two terms are comparable to \(1/x\) by the energy bound on \(w=\sqrt{x}J_1(x)\) in CCLXXXIII.4. Use compactness on the middle interval. This proves (1948).
+
+### CCLXXXIV.2 Mix endpoints only after the scalar comparison
+
+**PROVED.** The bilinear form corresponding to (1938) is exactly
+\[
+ K(x,y)=H(x)H(y)-\int_0^{\min(x,y)}
+                    2w[H(x)-H(w)][H(y)-H(w)]\,dw .                 \tag{1949}
+\]
+For \(y\ge x\) subtract the diagonal value in (1938). The coefficient of \(H(y)-H(x)\) is \(L(x)\) by (1938)'s proof.
+
+For a real signed finite measure \(\eta\) supported in a compact positive interval of times with total mass zero, put
+\[
+     F(m)=\int H(tm)d\eta(t),\quad h(m)=F(m)/m,\quad
+     F_r(m)=\int_{t>r}[H(tm)-H(rm)]d\eta(t).
+\]
+Under the wave hypotheses of (1940),
+\[
+  {\mathfrak D}(h)=\int\!\!\iint K(tm,um)\,d\eta(t)d\eta(u)\,
+                    \frac{d\rho}{m^2}
+                  +\int_0^\infty 2r\,\|{\bf1}_{\lambda\le r}I F_r\|^2dr.
+                                                                    \tag{1950}
+\]
+Indeed \(I(F-F_r)\) fits inside radius \(r\) by the same interval support rule used in (1940), replacing endpoints \(t\) by \(\min(t,r)\). The vectors are continuous integrals of differences because \(\eta\) has total mass zero. Use the layer integration in (1940) and (1949). Interchanges follow by (1937) and the compact positive range. In particular at large mass, after division by \(m^2\) the bound in (1948) is \(O(m^{-3})\). The full integral of \(\|F_r\|^2\) with measure \(2r\,dr\) is finite as well, by (1949) and the integrated identity with no projection.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Elementary constants and powers in (1948)–(1950). The comparison between zeros is analytic. Files `scratch/Lobe.lean` and `scratch/Lobe.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.73 1.67 1.65. Command `~/.elan/bin/lean -j1 -M 4000 Lobe.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.Lobe.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Lobe.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Lobe.exponents' does not depend on any axioms
+```
+
+
+### CCLXXXIV.3 A single family at a fixed subtraction scale
+
+**PROVED.** Choose the unit of length arbitrarily and fix it. For \(R\ge1\) put
+\[
+             h_R^\circ(m)=(s+R^{-2})^{-1/2}-(s+1)^{-1/2},
+                         \qquad s=m^2 .
+\]
+Then
+\[
+ \boxed{\quad
+       \sup_{R\ge1}{\mathfrak D}(h_R^\circ)<\infty
+         \quad\Longrightarrow\quad
+           \sup_{v>0}v^{-2}\rho_2((0,v^2])<\infty .
+ \quad}                                                            \tag{1951}
+\]
+Neither norm in \({\mathfrak D}\) needs an ultraviolet limit here. Another consequence of the proof is quantitative. Write \(D_T=\sup_{1\le R\le T}{\mathfrak D}(h_R^\circ)\ge0\), and define
+\[
+ N(R)=R^2\!\int_{m\le1/R}d\rho
+                     +R^{-1}\!\int_{m>1/R}m^{-3}d\rho .
+\]
+Then
+\[
+                  \sup_{1\le R\le T} N(R)\le C(1+D_T),              \tag{1952}
+\]
+where \(C\) may depend on the fixed growth bound on \(\rho\).
+
+**Proof.** Let \(d\gamma(t)=te^{-t}dt\) on the positive line. It has total mass one. Directly,
+\[
+             \int H(tx)d\gamma(t)=\frac{x}{\sqrt{1+x^2}} .
+\]
+Differentiate in \(\log x\) and use
+\(\int e^{-t}J_0(tx)dt=(1+x^2)^{-1/2}\) and \(J_0'=-J_1\), then match at zero. For the last integral use the real part of the angular integral, averaging \(1/(1+x^2\cos^2\theta)\) by the tangent substitution. Use (1950) with the law of \(Rt\) minus that of \(t\).
+
+Here is justification without compact time support. Truncate \(\gamma\) on increasing compact intervals and use the same truncation on both sides. For \(R\) fixed,
+\[
+   \|H(Rtm)-H(tm)\|\le C_R(1+1/t).
+\]
+This follows from (1937), the high-mass growth bound and summation above \(1/t\). The corresponding norms after application of \(\lambda I\) and after division by \(m\) are bounded by \(C_R t(1+1/t)\), the former by wave support and the latter by the additional small-argument bound \(C_R tm\) below \(1/t\). Thus the vectors converge in all required norms. The integrated kernel estimates below give convergence of each term in the lower bound from (1950).
+
+Write \(\bar K(x,y)=\int K(tx,uy)d\gamma(t)d\gamma(u)\). We have
+\[
+   \bar K(x,x)\asymp\min(x^2,x^{-1}),\qquad
+   0\le\bar K(x,y)\le C\min(x\min(y,1),x^{-1})\quad(x\le y).
+                                                                    \tag{1953}
+\]
+For the upper bounds use \(K(tx,uy)\le Ctx\), also \(K(tx,uy)\le Ctuxy\), and \(K(tx,uy)\le C((tx)^{-1}+(uy)^{-1})\), all by (1948). The two moments of order \(1,-1\) of \(\gamma\) are finite. For the lower bound at zero use \(1\le t,u\le2\). There \(K(tx,ux)/x^2\to tu/4\) uniformly by the series. At infinity use \(1\le t\le2,\ A\le u\le2A\) for sufficiently large fixed \(A\). The difference of \(K(tx,ux)\) from \(K(tx,\infty)\) costs at most \(C A^{-3/2}/x\) by (1937), so (1948) suffices. On compact positive intervals use continuity and positivity off the diagonal.
+
+With \(M=\sup_{1\le R\le T}N(R)\), finite for every fixed \(T\), the bound from (1950) now gives
+\[
+      c N(R)\le D_T+C+
+                      C\int_{m\le1}\min(R,1/m)\,d\rho
+                    \le D_T+C'(1+\sqrt M).
+\]
+For the first bound use (1953) on the diagonal and the cross term, dropping the other nonnegative diagonal. Above unit mass use integrability of \(m^{-3}\). For the second bound the positive variable \(Y=\min(R,1/m)\) on \(m\le1\) has tail at most the total mass there and, for \(1\le b\le R\), at most \(M/b^2\) beyond \(b\), by \(N(b)\). Integrate the lesser bound, splitting at \(\max(1,\sqrt M)\). Taking the supremum and absorbing the square root proves (1952), hence (1951). An estimate on the difference allowing \(o(M)\) along record values of \(M\) would already suffice.
+
+### CCLXXXIV.4 Explicit tests in the transverse plane
+
+**PROVED.** The exchange inputs for (1951) have a simple formula. Let
+\[
+ {\rm Si}(x)=\int_0^x\frac{\sin t}{t}\,dt,\qquad
+ g_R(r)=\frac1{3\pi}\int_0^r b\log(r/b)\,
+                  [R\,{\rm Si}(b/R)-{\rm Si}(b)]\,db .
+\]
+Set \(g_{R,e,B}(r)=g_R(r)[\theta(r/e)-\theta(r/B)]\), \(2e<B\). With the hypotheses of (1945),
+\[
+ \boxed{\qquad
+   {\mathfrak D}(h_R^\circ)
+          =\lim_{B\to\infty}\lim_{e\downarrow0}{\cal A}(g_{R,e,B}).
+ \qquad}                                                           \tag{1954}
+\]
+Here (1945) is used on ordinary compact tests. Equation (1946)'s search for a sequence of approximants is unnecessary.
+
+Indeed \(\Delta g_R\) equals the displayed bracket evaluated at \(r\), divided by \(3\pi\). The cosine transform of \(K_0(mr)\) on the positive line at \(a\ge0\) is \(\pi/(2\sqrt{s+a^2})\). Use its cosh integral, integrate the cosine against the exponential, and substitute \(\sinh v\) in the resulting integral in \(v\). Thus
+\[
+     \int_0^\infty r K_0(mr)\,{\rm Si}(ar)\,dr
+                         =\frac{\pi a}{2s\sqrt{s+a^2}} .
+\]
+Differentiate in \(a\) using the cosine transform and its derivative, then match at zero. Radial integration by parts with \(K_0\) gives
+\(6m^4\int r K_0(mr)g_R(r)dr=6s\int r K_0(mr)\Delta g_R(r)dr=h_R^\circ(m)\).
+The endpoints vanish since \(g_R=O_R(r^5)\) near zero and \(g_R=O_R(r^2)\) at infinity, with corresponding first derivative bounds by differentiating its integral. In fact \(g_R=A_Rr^2+O_R(r)\) at infinity, since the integral for \({\rm Si}\) has tail \(O(1/x)\) by integration by parts.
+
+For clarity check the graph limits with \(R\) fixed. Near zero the omitted \(g_R\) is \(O_R(r^5)\), hence every fixed logarithmic mass derivative of its transform is \(O_R(m^{-3})\) for \(m\ge1\), by scaling \(K_0\). All tend to zero uniformly on compact positive bands. Below one use \(O_R(m^4(1+|\log m|))\) uniformly for \(e\le1\). Thus the annular proof of (1946) gives the inner limit in both norms. At large distance, first subtract \(A_Rr^2\) in the omitted \(g_R\theta(r/B)\). The remainder, \(O_R(r)\), gives \(O_R(m)\) with logarithmic mass derivatives below one and rapid decay above one uniformly in \(B\ge1\), again sufficient. The transform of the subtracted term is \(A_R h(Bm)\) with \(h\) the plateau transform after (1648). Write \(h(x)=24\psi(x)+h_1(x)\) with \(\psi\) a smooth even ball plateau. The first term tends to zero in the two norms by the ball estimate in (1946). The second and its fixed logarithmic derivatives are \(O(x^2)\) at zero and rapidly decreasing at infinity. On each rescaled annulus \(Bm\asymp 2^k\), the wave bound in (1946) costs \(C(1+2^k/B)\) times those seminorms, and for each fixed \(k\) the bound tends to zero **using the no-atom argument** for the profile at scale \(2^k/B\). Summable domination proves convergence. This establishes (1954).
+
+**ARGUED, first obstacle.** The input now has one dimensionless parameter, with \(g_R\) fixed independently of all spectral data. It asks for an upper estimate on a real part, including the signed term (1892) and allowing the subtraction in (1945). It does not require positive definiteness of a mixed stress spectral density. An uncontrolled positive term of order \(\log R\) would still be too large for (1951).
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar constants and growth powers for (1951)–(1954). Files `scratch/SineRadius.lean` and `scratch/SineRadius.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.87 1.74 1.67. Command `~/.elan/bin/lean -j1 -M 4000 SineRadius.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SineRadius.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SineRadius.powers' does not depend on any axioms
+'R2456.SineRadius.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXV · An optimal exponent for the binary surfaces of the Wilson slice
+
+**ARGUED.** Return to the open finite estimate (1429). A use of the tensor viewpoint on this actual graph is to ask for the best inequality for replacing one constrained sum by norms on small sets of entries. With an arbitrary edge mask, integrating the 128 stars independently and taking absolute values loses the parity of 768 links. A naive Cauchy estimate on two families of stars, retaining all the cube spins, loses an exponential even on the empty graph. Here that loss can be removed completely.
+
+**CITED, tool.** Compare Michael Christ, [*The optimal constants in Hölder–Brascamp–Lieb inequalities for discrete Abelian groups*](https://arxiv.org/pdf/1307.8442#page=2), p. 2, Definitions 1.1–1.3 and Theorem 1.1, web PDF text lines 65–90, 114–119. I give a proof of the implication used here. The graph and price conventions at \(b=s=17/20\) are in CCVIII.1 and the lane sources there. The sharp exponent below is for the spatial **parity** sum only.
+
+### CCLXXXV.1 The inequality
+
+**PROVED by hand, unreviewed.** Let \(\partial\) take a binary subset of the squares of the period-eight cubic torus to its edge boundary. Let \(C\) be the sites with three equal parities. Partition the 1536 squares into the twelve-square stars \(F_z\) at \(z\in C\), using their unique such corner. For any binary edge vector \(a\), any nonnegative functions \(f_z\) of the twelve binary entries on their star, and counting measure,
+\[
+ \boxed{\qquad
+     \sum_{\partial n=a}\prod_{z\in C} f_z(n|_{F_z})
+       \ \le\ \prod_{z\in C}\|f_z\|_{\ell^{448/257}} .
+ \qquad}                                                           \tag{1955}
+\]
+One may restrict each norm to the projection of the constraint set onto that star. This set, if nonempty, has **128** allowed masks per star. The exponent is the largest possible with constant one. In particular replacing it by 2 with the same constant fails. The cost of (1955) on the assignment identically zero with only that mask allowed at each star is exactly one.
+
+**PROVED, finite norm principle.** For linear maps \(L_j:V\to V_j\) of finite binary vector spaces, and \(0\le s_j\le1\), a sufficient condition for
+\(\sum_{v\in V}\prod f_j(L_j v)\le\prod\|f_j\|_{1/s_j}\)
+is
+\[
+              \dim W\le\sum_j s_j\dim L_j W\quad(W\le V).
+                                                                    \tag{1956}
+\]
+It is necessary by taking the indicators of \(L_j W\). For sufficiency one may check just the vertices of the compact polytope in (1956) with the stated box bounds. Indeed interpolate two such inequalities with coefficients \(\alpha,1-\alpha\) by Hölder, splitting each nonnegative \(f_j\) as the weighted geometric mean of the powers with exponents \(s_j^{(1)}/s_j,s_j^{(2)}/s_j\). If \(s_j=0\) simply use the same bounded factor on both sides, a zero power can be taken as one. Finitely many such interpolations suffice, by moving along a line to boundary faces whenever a point is not extreme.
+
+Induct on dimension, discarding zero exponents at the price of the sup norms. A proper nonzero equality space in (1956) allows applying the inequality on it in each coset, followed by the inequality on the quotient with the target spaces also divided by the respective images. The quotient conditions follow by subtracting the equality from the conditions on the preimages. The nested norms with the same exponent are the original norms. If there is no such equality at a vertex, at most one exponent is strictly between zero and one since the full-space inequality is the only other potentially active constraint. The maps with exponent one must have trivial common kernel by (1956) applied to that kernel. Bound the optional fractional factor by its supremum, then extend the sum from the injective image to the full product. The zero-dimensional case is immediate. This proves the claim. A translate of the set of vectors is treated by translating the functions in their arguments.
+
+### CCLXXXV.2 Compute the critical subspace by symmetry
+
+**PROVED.** Take \(V=\ker\partial\), \(L_z n=n|_{F_z}\), \(s_z=257/448\). An element of \(V\) is a binary difference on neighboring cubes. More explicitly it is represented by a function \(b\) on cubes of the infinite lattice whose translates by each period differ from it by constants, modulo an overall constant. The given face entry is the difference across the face. Indeed the boundary condition is zero circulation around every dual unit square. A primitive is obtained by path integration, since successive coordinate steps can be interchanged by a square, and opposite steps cancel. The three translation increments must be constant by periodicity and may be prescribed freely with arbitrary values on a fundamental domain. Thus \(\dim V=512-1+3=514\). On the eight cubes incident with a site in \(C\), the twelve faces are their binary cube graph. The restriction reads their function modulo constants, of dimension seven, and arbitrary assignments there extend. In particular equality in (1956) holds for the full space. A consistent boundary constraint is a translate of this space, proving also the projection count and necessity of the exponent.
+
+Suppose (1956) fails. Take a maximizer \(W\) of the positive difference of the two sides, of largest dimension. It is unique. Indeed the dimension of a linear image is submodular on subspaces, by comparing the image of an intersection with the intersection of images. Thus the sum and intersection of two maximizers are both maximizers. In particular \(W\) is invariant under every symmetry of the torus preserving the star partition. All its star images have the same dimension \(d\), using translations by vectors with three equal coordinate parities. In each star they are invariant under permuting the axes and reflecting independently at the star center.
+
+Project to the 64 even stars first. The image costs at most \(64d\) dimensions. The kernel consists of functions constant on each of the disjoint two-by-two-by-two blocks of cubes around the even sites. Such functions give a function \(a\) on the **coarse grid of period four** with the same convention on translation increments and constants. Each odd star now reads \(a\) on a full elementary cube of this grid, modulo constants, and these are all its elementary cubes. Their allowed subspaces are translates of a single \(d\)-dimensional space of functions on \(\{0,1\}^3\) modulo constants. I claim that this kernel has dimension at most \(66d/7\).
+
+To verify, represent functions on the binary cube by multilinear polynomials in the three bits, uniquely by triangular interpolation. Flipping a bit and adding takes its finite difference, so the subspace is closed under these operations and permutations.
+* A nonzero cubic term forces dimension seven. The first differences have independent leading quadratics and the second differences span the three linear terms. With \(d=7\) the coarse functions themselves have only \(64-1+3=66\) dimensions.
+* Without a cubic term, \(D_1D_2D_3a=0\) on the infinite grid, where \(D_i\) is the unit difference. Hence the values on the period box are determined by the coordinate planes. This follows by summing differences over rectangular blocks. Modulo a constant there are at most \(3\cdot3+3\cdot3^2\) such values, and we can add three translation increments, for a total of 39. This suffices for \(d=5,6\).
+* For \(d\le4\) the three mixed second differences on any one cube must all be equal. Otherwise a nonconstant vector of quadratic coefficients has permutations spanning dimension at least two. If it has one nonzero coefficient its first differences and their permutations supply all three linear directions. If it has two nonzero coefficients the difference in a variable lying in only one monomial again gives a single linear term and hence all three directions. Either case forces at least five dimensions. The common mixed difference is now constant on the entire grid, since a mixed difference is unchanged along the third axis by the vanishing triple difference. Subtract the corresponding multiple of \(x_1x_2+x_2x_3+x_3x_1\) in integer coordinates reduced modulo two. The remainder has zero mixed differences, so it is a sum of single-coordinate functions, by summing over rectangles again. The total dimension is at most \(1+3\cdot3+3=13\), sufficient for \(2\le d\le4\).
+* For \(d=1\) no quadratic can occur, since a first difference would give a nonzero linear term. The linear function must have all three coefficients equal by permutation invariance. As its three first differences are equal, each unchanged in the two other directions, they are all constant on the entire grid. This leaves at most one dimension modulo constants. For \(d=0\) the function is constant.
+
+This proves the claim, including the three possible winding increments. Therefore
+\[
+       \dim W\le (64+66/7)d=(257/448)128d ,
+\]
+contrary to the choice of \(W\). This proves (1955). One cannot set all three winding increments to zero and retain the sharp exponent for the stated question.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Dimensions and exponent comparisons in (1955)–(1956). The rank and interpolation arguments are by hand. Files `scratch/StarCode.lean` and `scratch/StarCode.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 2.10 1.79 1.72. Command `~/.elan/bin/lean -j1 -M 4000 StarCode.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.StarCode.grid' does not depend on any axioms
+'R2456.StarCode.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.StarCode.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXVI · A smaller Wilson slice can feed the same doubling argument
+
+**ARGUED.** A test of whether the arithmetic research habit of changing the auxiliary scale helps here. In (1429) the short ring is four layers and the spatial cube has side eight. Keep the *conclusion about the bare Wilson partition functions*, allow another number of doublings, and let time and space grow by different factors at every step. This also gives a way of testing an **average** on only 81 spatial links. It will not imply the pointwise assertion (T) or control pinching a weakly coupled action.
+
+**CITED, priority.** In the lane, `library/gap-wmix-solve-fable.md` 157–164 already gives the averaged two-sample variance test (VT), `library/gap-seed-shape.md` 44–81, 93–121 uses a second read time for spatial growth, and `library/cmtew-crux-fable-5-2.md` 53–96 uses the cross-direction identity credited there to Grover. See also `library/cmtex-slab-check.md` 159–173 and `library/cmtex-slice-check.md` 331–337 for the specific Wilson trace and normalization. I derive a different one-step estimate and give explicit routes. I make no global priority claim.
+
+### CCLXXXVI.1 Spend the trace on the enlarged box
+
+**PROVED.** Let \(F(t;B)=\log Z(t;B)\) with symmetry in the four lengths and a representation
+\[
+ Z(t;B)=\mathrm{Tr}\,T_B^t,\quad T_B\ge0,\quad
+ F(t;B)=t e(B)+\log(1+S(t;B)),\quad e(B)=\log\|T_B\|,
+\]
+where the operators are nonzero compact, the indicated traces finite, and multiplicities count. Write \(g=\log(1+S)\). Pick \(0<a<b\le h\) among admissible integer periods. Change one side \(b\) of \(B\) to \(h\), giving \(H\). For \(y=S(a;B),\,x=S(a;H)\) we have
+\[
+ \boxed{\quad
+ b\log(1+x)-a\log(1+x^{b/a})\ \le\ h\log(1+y) .
+ \quad}                                                          \tag{1957}
+\]
+Indeed by monotonicity of power norms on the spectrum in the changed direction \(b F(a;H)\le h F(a;B)\). But \(F(b;H)=F(h;B)\ge h e(B)\). Subtract \(a F(b;H)\) on the left and \(ah e(B)\) on the right. What remains is \(b g(a;H)-a g(b;H)\le h g(a;B)\). Since \(S(t;H)\le x^{t/a}\) for \(t\ge a\) by power norms on the *excited* spectrum, (1957) follows. The stronger exact left side is at least \((b-a)\log(1+x)\) by monotonicity of \(g\). Consequently a trial upper \(X<1\) works if
+\[
+            (1+y)^h(1+X^{b/a})^a < (1+X)^b .                       \tag{1958}
+\]
+Indeed the left side of (1957) is strictly increasing for \(0\le x<1\), with derivative having the sign of \(1-x^{b/a-1}\). Thus (1958) forces \(h g(a;B)<(b-a)\log 2\), which first rules out \(x\ge1\). No simplicity hypothesis is needed. In particular we do not invert (1957) on its decreasing branch.
+
+**PROVED, endpoints.** Denote a cube step by \((a,b)\) for time and spatial side, and multiply *every* period by the same positive integer \(d\) if desired. Provided all lengths are admissible, each of these initial conditions suffices for the indicated conclusion.
+ 
+| Initial \(S\) cap | Initial pair | Final pair with \(S\le 1/200\) |
+|---:|---:|---:|
+| \(0.0049\) | \((2,3)\) | \((4,8)\) |
+| \(0.0144\) | \((2,4)\) | \((4,8)\) |
+| \(0.0085\) | \((2,3)\) | \((32,64)\) |
+| \(0.0272\) | \((2,4)\) | \((32,64)\) |
+
+For the short routes go next to \((3,4),(4,6),(4,8)\). For the long routes use
+\[
+ (2,4),(3,5),(4,6),(5,8),(6,10),(8,13),(10,16),
+ (13,20),(17,26),(21,33),(27,41),(32,50),(32,64).
+\]
+Skip a pair identical to the current one. In each move \((a,b)\to(t,h)\) first apply (1958) three times at **the old time** \(a\), once for each changed spatial side. Then raise the resulting bound to \(t/a\). This proves the table by the integer tests below. With \(D=10^{10}\), `cost a b h y x v` denotes a move \(y/D\to x/D\), using \(v/D\ge(x/D)^{b/a}\) in (1958) and clearing all denominators. `later a t x y` certifies \(y/D\ge (x/D)^{t/a}\). Both rules are invariant under the common scaling \(d\).
+
+At the end, writing \(t\) for the actual final time, the bare fold
+\[
+       2 F(t;(2t)^3)-F(2t;(2t)^3)
+       =2g(t;(2t)^3)-g(2t;(2t)^3)\le1/100                          \tag{1959}
+\]
+is nonnegative by power norms. The fixed ratio two threshold on a *single* excited trace may thus be taken as \(0.0272\) with the stated extra enlargement to reach (1959). In particular this works for smallness at lengths already in physical units up to common rounding to a multiple of the grid. I assume exact common integer scaling, with no arbitrary rounding in the proof.
+
+**CHECKED by this reader, exploratory work.** `scratch/seed_grow.py` and `scratch/seed_route.py` with like-named logs give floating suggestions only. `scratch/seed_kernel.py` emitted the finite tests below, with its proposed moves in `scratch/seed_kernel.log`. No claim of optimality.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Finite tests for route 1 of CCLXXXVI.1. Files `scratch/SeedShort.lean` and `scratch/SeedShort.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.56 1.58 1.67. Command `~/.elan/bin/lean -j1 -M 4000 SeedShort.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedShort.step0' does not depend on any axioms
+'R2456.SeedShort.step1' does not depend on any axioms
+'R2456.SeedShort.step2' does not depend on any axioms
+'R2456.SeedShort.terminal' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Finite tests for route 2 of CCLXXXVI.1. Files `scratch/SeedShortB.lean` and `scratch/SeedShortB.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.56 1.58 1.67. Command `~/.elan/bin/lean -j1 -M 4000 SeedShortB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedShortB.step0' does not depend on any axioms
+'R2456.SeedShortB.step1' does not depend on any axioms
+'R2456.SeedShortB.step2' does not depend on any axioms
+'R2456.SeedShortB.terminal' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Finite tests for route 3 of CCLXXXVI.1. Files `scratch/SeedChain.lean` and `scratch/SeedChain.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.56 1.58 1.67. Command `~/.elan/bin/lean -j1 -M 4000 SeedChain.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedChain.step0' does not depend on any axioms
+'R2456.SeedChain.step1' does not depend on any axioms
+'R2456.SeedChain.step2' does not depend on any axioms
+'R2456.SeedChain.step3' does not depend on any axioms
+'R2456.SeedChain.step4' does not depend on any axioms
+'R2456.SeedChain.step5' does not depend on any axioms
+'R2456.SeedChain.step6' does not depend on any axioms
+'R2456.SeedChain.step7' does not depend on any axioms
+'R2456.SeedChain.step8' does not depend on any axioms
+'R2456.SeedChain.step9' does not depend on any axioms
+'R2456.SeedChain.step10' does not depend on any axioms
+'R2456.SeedChain.step11' does not depend on any axioms
+'R2456.SeedChain.step12' does not depend on any axioms
+'R2456.SeedChain.terminal' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Finite tests for route 4 of CCLXXXVI.1. Files `scratch/SeedChainB.lean` and `scratch/SeedChainB.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.56 1.58 1.67. Command `~/.elan/bin/lean -j1 -M 4000 SeedChainB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedChainB.step0' does not depend on any axioms
+'R2456.SeedChainB.step1' does not depend on any axioms
+'R2456.SeedChainB.step2' does not depend on any axioms
+'R2456.SeedChainB.step3' does not depend on any axioms
+'R2456.SeedChainB.step4' does not depend on any axioms
+'R2456.SeedChainB.step5' does not depend on any axioms
+'R2456.SeedChainB.step6' does not depend on any axioms
+'R2456.SeedChainB.step7' does not depend on any axioms
+'R2456.SeedChainB.step8' does not depend on any axioms
+'R2456.SeedChainB.step9' does not depend on any axioms
+'R2456.SeedChainB.step10' does not depend on any axioms
+'R2456.SeedChainB.step11' does not depend on any axioms
+'R2456.SeedChainB.terminal' does not depend on any axioms
+```
+
+
+### CCLXXXVI.2 Why period two is allowed here
+
+**PROVED.** At a fixed isotropic nonnegative Wilson coupling, include every positively based plaquette once, even when a direction has period two. Opposite directed base positions along that circle have different positive links, and are kept distinct. Along any direction, split the four-dimensional integral at the spatial layers. With \(Q\) as in CCVIII on the actual rectangular spatial box, put \(W(A,U)=Q_U(A)\) on \(L^2(\nu_b)\). Multiplication per layer by the spatial partition function and the product of the one-plaquette normalizers of the temporal bonds gives \(T_B\). Integrating the temporal links yields exactly
+\(\mathrm{Tr}\,T_B^t=Z(t;B)\) for every \(t\ge2\), since the product around the time circle contains one independent copy of the vertex variables per transition. This includes two independent transitions for two layers. The kernel is bounded and continuous, so the traces of these products agree with the cyclic integrals by the Hilbert–Schmidt pairing and iterated kernel composition. Permuting the four axes preserves \(Z\), since plaquette reversal leaves the weight unchanged.
+
+To see positivity, first work in Haar measure. Convolution on each link by the normalized exponential is positive. For example expand the exponential in nonnegative powers of the positive kernel \(x(AU^{-1})\), the inner product of the two unit quaternions, and use tensor powers. The product kernel is invariant under the same vertex gauge transformation on both arguments. Thus the one-sided gauge average is the compression by an orthogonal projection. It preserves constants with eigenvalue one. Consequently \(W\) minus the constant kernel is still positive in Haar measure, hence also in spatial measure by placing its bounded density in each test function. The power norms used in (1957) therefore apply down to period two. No construction of a one-layer cylinder with the plaquettes identified was used.
+
+**PROVED.** On an actual Wilson spatial box let \(M=\iint Q\,d\nu_b d\nu_b\ge1\), \(K=Q-1\). As in the cited VT argument, \(\lambda_0(W)\ge M\), so
+\[
+  S(2;B)
+    \ \le\ \frac{\mathbb E K^2-(M-1)^2}{M^2}
+    \ \le\ \mathbb E K^2 .                                         \tag{1960}
+\]
+The expectation uses two independent Wilson samples. In fact the same bound holds with the numerator replaced by
+\[
+ \left\|Q(A,U)-\int Q(A,V)d\nu_b(V)
+               -\int Q(B,U)d\nu_b(B)+M\right\|_2^2 .
+\]
+Compress \(W\) to the orthogonal complement of the constant. Each eigenvalue of the compression dominates the next eigenvalue of \(W\), by intersecting a leading eigenspace span with that complement. The displayed kernel is exactly the compression. Both alternatives retain the spatial plaquettes. Neither requires a uniform estimate in the exterior configuration.
+
+**PROVED, warning.** It is unsafe to count only the diagonal square pairs in \(\mathbb E K^2\). The mean \(M-1\) is at least
+\[
+                u^4\sum_p\big|\nu_b(\chi_1(A_p))\big|^2 ,
+\]
+by projecting the positive gauge-averaged Haar convolution onto the distinct normalized fundamental plaquette characters (one eigenvalue \(u^4\) each by character convolution, orthogonal by integrating a private edge). This lower bound is valid for spatial sides at least three. Its square is a lower bound on the uncentered second moment. Thus the last simplification in (1960) becomes expensive on large boxes.
+
+
+## Experiment CCLXXXVII · Price the binary support before pricing the spin
+
+**ARGUED.** Hereafter use \(B=(3,3,3)\), \(a=2\) (admissible by CCLXXXVI.2), \(b=s=17/20\) again denoting the actual Wilson couplings. There are 81 spatial links and 81 spatial plaquettes. Collinear winding triangles are real loops in this model. The first serious loss in estimating (1960) by unweighted comparison is already visible in the normalization \((\Phi(2b)/\Phi(b)^2)^{81}\). It is of order half a million. The following comparison measures only the part of the density with a prescribed character under linkwise multiplication by the center.
+
+### CCLXXXVII.1 A trace decomposition
+
+**PROVED.** All projections in this subsection are in Haar space. Use complex orthonormal bases. For a label \(n=(n_e)\) of nonnegative integers write \({\cal H}_n\) for the gauge-invariant part of the product of the matrix-element spaces of the spins \(n_e/2\). Denote its projection by \(P_n\) and an orthonormal basis by \(F_{ni}\). Write
+\[
+  r(n)=\prod_e r_{n_e},\quad r_0=1,\qquad
+  f=d\nu_b/dA,\qquad f_c(A)=2^{-81}\!\!\sum_{\epsilon_e=\pm1}
+                     \epsilon^c f(\epsilon A),\qquad H_c=\int f_c^2.
+\]
+Here \(c\) is binary and \(\epsilon^c=\prod_e\epsilon_e^{c_e}\). The products \(\overline F_{ni} F_{mj}\) transform by \(c=n+m\bmod2\). By character convolution on each link and gauge projection,
+\[
+ \mathbb E K^2
+   =\sum_{n,m\ne0} r(n)r(m)
+           \sum_{ij} |\langle F_{ni}, f_c F_{mj}\rangle|^2.          \tag{1961}
+\]
+Indeed the Haar operator \(K\) has eigenvalue \(r(n)\) on \({\cal H}_n\) for \(n\ne0\) and vanishes on the orthogonal complement of their sum. The character expansion is absolutely uniform since the link coefficients times the dimensions are factorially summable, so one can take finite partial sums in both copies first. The inner sum is at most
+\[
+ H_c\min(L_n,L_m),\qquad
+             L_n=\max_A \sum_i |F_{ni}(A)|^2 .                      \tag{1962}
+\]
+This follows by projecting \(f_c F_{mj}\) and using Bessel's inequality, then exchanging roles. In particular it is possible to sum an entire collection of \(n\)'s with the same parity at fixed \(m\), using only the **maximum** \(r(n)\) in that collection times \(L_m H_c\). This distinction matters for arbitrary high labels.
+
+**PROVED.** If the common support of \(n,m\) contains no graph cycle, the inner sum is at most \(H_c\), **without** either \(L\) factor. Indeed integrate \(\overline F_{ni}F_{ni'}\) over all edges private to \(n\), keeping the common forest fixed. The result is gauge invariant on that forest, hence constant by trivializing it from the roots. Its Haar mean is \(\delta_{ii'}\). Do the same for \(m\). Thus the products form an orthonormal system and another application of Bessel gives the claim. This includes circuits that share a long path. For binary simple circuits of distinct supports one can replace \(H_c\) further by the sum of the squared norms of \(P_k f\) for \(k_e=1\) on the symmetric difference, \(0\) or \(2\) on the intersection and zero elsewhere, by the doublet product decomposition. In particular two disjoint circuits see a **single** joint label.
+
+### CCLXXXVII.2 Binary fillings on the spatial torus
+
+**PROVED.** For the upper estimates set \(x_p=x(A_p)\), \(C(x)=\cosh(bx)/\Phi(b)\), \(q_p=\tanh(bx_p)\), and \(Z_*=\int\prod k_b(A_p)\). Then \(Z_*\ge1\). To check the last assertion use one spatial direction as time. The normalized transfer on each two-dimensional spatial layer has top eigenvalue at least one in the normalization of \(W\) in CCLXXXVI.2, so \(Z_*\) is at least the product of the normalized two-dimensional layer partitions. Repeat down to one spatial dimension, whose spatial weight is empty. The same proof applies to possibly different couplings by orientation, or to nonnegative central normalized positive kernels with unit constant coefficient, constant within each orientation. For arbitrary link signs one has the exact formula
+\[
+    f_c=\frac{\prod_p C(x_p)}{Z_*}
+              \sum_{\partial X=c}\prod_{p\in X} q_p .               \tag{1963}
+\]
+Expand \(\prod(1+\epsilon^{\partial p}q_p)\) and sum the characters. In particular \(c\) must be a boundary. A single nontrivial winding does not contribute. The same argument with \(c=0\) alone would discard a large part of the off-diagonal sum (1961).
+
+For \(0\le z<1\) put \(T_z(c)=\sum_{\partial X=c}z^{|X|}\). A general weighted version for any bounded test \(P\) transforming by \(c\) is
+\[
+ |\nu_b P|^2
+ \le \left(\int |P|^2\prod_p G(x_p)\right)
+  \left(\sum_{\partial X=c}
+       \left[\int\prod_{p\notin X} B_0(x_p)
+                   \prod_{p\in X} B_1(x_p)\right]^{1/2}\right)^2,    \tag{1964}
+\]
+where \(G>0\) is continuous and even, \(B_0=C^2/G\), \(B_1=\sinh^2(bx)/(\Phi(b)^2G(x))\). Use (1963) and Schwarz for each \(X\). For \(G=1\) the second factor also bounds \(H_c\) by the triangle inequality. For \(G=C\) one can keep \(B_0=C\) and majorize \(B_1\) by \(b^2 x^2/\Phi(b)\). Indeed for \(|t|\le1\),
+\(\sinh^2 t=(\cosh(2t)-1)/2\le t^2\cosh t\).
+To see the restricted interval assertion, the difference \(t^2\cosh t-\sinh^2 t\) has zero quadratic coefficient, positive quartic coefficient and negative coefficients at all even degrees from degree six onwards, by comparing \((2j)(2j-1)\) with \(2^{2j-1}\). Its sign follows from the value at 1, where \(\cosh 1<8/5\) by the series and \(y^2-y-1<0\) for \(1\le y\le8/5\). The three weights \(C,\cosh^2,\sinh^2\) at scaled argument and \(x^2\) have nonnegative character expansions by the tensor powers of the doublet.
+
+### CCLXXXVII.3 The reflection inequality on the odd box
+
+**PROVED.** Let \(Z\) be the integral of a product of nonnegative central continuous plaquette weights on the three-torus of period three in each axis, each weight invariant under inversion and a positive kernel under convolution. Different plaquettes may have different weights. Associate a plaquette based at \(v\) in directions \(i,j\) with the site \(v-e_i-e_j\bmod3\), thus placing it opposite in both of its own axes and in its own plane in the remaining axis. Write \(w_{z,ij}\) for the weights so reindexed. Let \(Z_{\rm unif}(z)\) be the integral where every plaquette of type \(ij\) is given \(w_{z,ij}\). Then
+\[
+                   Z\le \prod_{z} Z_{\rm unif}(z)^{1/27}.          \tag{1965}
+\]
+
+First use strictly positive weights, so logs make sense. Fix an axis. A layer \(i\) in the new indexing consists of all the horizontal weights at physical coordinate \(i\) and the weights of bonds across the two other layers. Reflection in layer \(i\) keeps both of these fixed. Integrate temporal links to write the crossing bonds opposite \(i\) as a self-adjoint positive kernel between the remaining spatial layers. Each bond kernel before gauge projection is a product of positive kernels, one per spatial edge. It commutes with simultaneous vertex gauges even for nonuniform coefficients, by centrality. The integrated kernel is thus positive by the projection argument of CCLXXXVI.2. For each fixed configuration on layer \(i\), the rest of the integral pairs two functions through this positive kernel. The functions include their horizontal weights and the bonds between that layer and \(i\). By Schwarz in this form and then against the nonnegative weight of layer \(i\), twice \(\log Z\) is at most the sum of the two logs obtained by copying either of the remaining two layers onto the other. This operation copies **whole reindexed layers**, retaining the same transverse coordinates since the reflected bond base shifts from \(j\) to \(2i-j-1\), and \(j-1\) consequently transforms by reflection modulo three.
+
+For clarity, repeat with a uniformly chosen pair of the three layers and a fair choice of which one is copied. The expected log integral does not decrease. Every initial layer has expected multiplicity one at every step. There is a fixed positive probability of making all three equal within any next two steps, so iteration converges to the average log of the three uniform repetitions. The set of possible weights in the iteration is finite. Apply this result successively in all three axes, keeping earlier uniformities. This proves (1965) by exponentiation. Approximate any weights with zeros by adding a positive constant, which preserves all the assumptions, and pass to the limit. Only a period-three reflection is invoked.
+
+**PROVED.** In particular take two weights as in (1964) or positive upper bounds as just given. If for the uniform choices with \(j\) active orientations, \(0\le j\le3\), the integrals are at most \(L\,z^{54j}\), then the second factor in (1964) is bounded by
+\[
+                            L\,T_z(c)^2 .                         \tag{1966}
+\]
+Indeed summing \(j\) over the 27 sites gives exactly \(|X|\). This reduces the cost of the local weights to four integrations. Positivity of the **kernel** on the fixed crossing plane and of the **density** on the fixed spatial plane are two separate requirements. The same proof cannot simply be applied with arbitrary signed weights \(\sinh(2b x_p)\) on a closed surface.
+
+**CHECKED by this reader, exploratory work.** The floating guides `scratch/p3_guide.py` and `scratch/star3_guide.py` and their logs give size estimates for the Haar and binary sums. The second one uses eight choices of dual winding and three layers of \(2^9\) spin states. Neither log is a numerical premise.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The small dimensions and scalar comparisons for (1961)–(1966). For the cosh bound, majorize the series starting at degree four with ratio 1/30. Files `scratch/OddBoard.lean` and `scratch/OddBoard.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.18 1.48 1.60. Command `~/.elan/bin/lean -j1 -M 4000 OddBoard.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.OddBoard.geometry' does not depend on any axioms
+'R2456.OddBoard.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.OddBoard.coshOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by this reader, failed Lean draft.** The final upper sum in `ranks` used the trivial factor four on one plaquette. Its numerical comparison misses the threshold. Retain the exact integral of the character cube in the replacement. No use of this draft. Files `scratch/SmallCylinder.lean` and `scratch/SmallCylinder.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.SmallCylinder.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinder.germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinder.capA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinder.ranks' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.SmallCylinder.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+### CCLXXXVII.4 The four integrations can be bounded
+
+**PROVED by hand, unreviewed.** On the actual three-dimensional side three, for any bounded \(P\) of link parity \(c\),
+\[
+ \boxed{\qquad
+ |\nu_b P|^2\le 1.0011\, T_{0.415}(c)^2 \int |P|^2\prod_p C(x_p)\,dA .
+ \qquad}                                                          \tag{1967}
+\]
+The residual even weight on the right is **unnormalized**. Its integral lies in \([1,1.0011]\). This is a spatial estimate for arbitrary size of the support and arbitrary spin labels. It retains the full area polynomial in each binary class.
+
+**PROVED, the one-face bound.** Write \(v=b^2/4,\ d=17/4000\). Improve the majorant after (1964) using
+\[
+ \frac{\sinh^2 t}{\cosh t}\le d+\frac{19}{20}t^2 \quad (|t|\le b).
+\]
+Indeed with \(y=t^2\),
+\(\sinh^2 t\le y+y^2/3+(2/45)y^3/(1-b^2/14)\) by the series ratios. Multiply the right side of the desired bound by \(1+y/2+y^2/24\). Subtract the series upper bound. The cubic coefficient is negative so use \(y\le b^2\) on that term. The resulting quadratic has positive constant term and negative discriminant, as checked below. Thus for \(G=C\) one can use \(B_1\le p D\), where
+\[
+ p=0.161,\qquad D=1+\eta\chi_2,\qquad
+ \eta=\frac{(19/20)v}{d+(19/20)v}.
+\]
+Indeed \(4x^2=1+\chi_2\) and \((d+19v/20)/\Phi(b)< p\). The lower bound \(\Phi(b)\ge1+v/2+v^2/12>1.093\) and \(\Phi(2b)<1.408\) follow from the series \(\sum_j v^j/(j!(j+1)!)\), using \(4v\) for the latter. At degree four in \(4v\) and later the next ratio is at most \(4v/30\).
+
+**PROVED, layer estimate.** Let \(Z_j\) denote the uniform integral with \(j\) orientations of type \(D\), the rest \(C\). For \(j=0,1\) choose time so the temporal plaquettes all have type \(C\), and for \(j=2,3\) choose time so they all have type \(D\). Thus the horizontal layer \(f_H\) is the product of nine weights of one type, without division by a partition function. Denote the temporal gauge-averaged kernel on the layer by \(Q_R=1+K_R\), \(R=C,D\). On \(L^2(f_H\,dA)\),
+\[
+ Z_j=\mathrm{Tr}\,Q_R^3\le \|Q_R\|_{\rm HS}^3,\qquad
+ \|Q_R\|_{\rm HS}
+ \le \int f_H+\big(\int f_H^2\big)^{1/2}
+        \Big(\sup_A\int |K_R(A,U)|^2 dU\Big)^{1/2}.                \tag{1968}
+\]
+The integrals on the right use Haar. For the second term use \(2 f_H(A) f_H(U)\le f_H(A)^2+f_H(U)^2\) and symmetry. One can split off finitely many positive eigenblocks of the **Haar** expansion along with the constant, paying the integral against \(f_H\) of the diagonal of those blocks, since their Hilbert–Schmidt norm in the weighted space is at most their trace there. The last term then needs only the remaining Haar kernel.
+
+Here are the layer estimates used in (1968).
+\[
+ \begin{array}{c|cc}
+    &\int f_H&\int f_H^2\\ \hline
+ C &\le1+10^{-10}&\le1.08\\
+ D &\le1.0001&<514
+ \end{array}                                                       \tag{1969}
+\]
+For a central function on every face of a two-dimensional torus with expansion \(\sum d_n a_n\chi_n\), convolution gives \(\sum_n a_n^9\). Indeed merge faces across a dual spanning tree, integrating each separating link by character convolution. Trivialize a primal spanning tree avoiding the deleted links. Such a tree exists since a nonempty cut of vertices would have even degree on the dual and could not be contained in a tree. The two remaining free variables give the commutator after merging, up to inversion and cyclic permutation. One can see this by contracting the tree on the single-face torus. The two opposite pairs of sides in the remaining polygon must alternate because there is a single vertex. The Haar integral of \(\chi_n([U,V])\) is \(1/d_n\) by Schur orthogonality. This proves the formula. For \(C\) only the even \(a_n=r_n\) occur and the first nonconstant \(r_2\le v/6\), with even-label ratios at most \(v/20\) thereafter by the Bessel series. For \(C^2\) the constant is \((1+\Phi(2b))/(2\Phi(b)^2)\) and the higher ratios to this constant are at most \(r_n(2b)\) for even \(n\). For \(D^2\) the coefficients of \(1,\chi_2,\chi_4\) are \(1+\eta^2,2\eta+\eta^2,\eta^2\), hence the normalized ratios after dividing by dimensions are at most \(1,1/2,1/10\). This proves (1969) by geometric sums.
+
+### CCLXXXVII.5 Bounding the diagonal by ordering the nine contractions
+
+**PROVED.** The Haar integral in the last factor of (1968), before the supremum, is
+\[
+          \sum_{n\ne0} \prod_e r_{n_e}(R)^2 \sum_i |F_{ni}(A)|^2 .
+\]
+Here \(r_k(R)\) is the character coefficient in the normalized weight \(R\) divided by \(k+1\). All nonzero incident labels are even, of dimension at least three. For each occupied edge first pay its dimension \(d_e\) in addition to the squared ratio. Process the nine vertices in row order. Write \(i,o\) for counts of earlier and later occupied neighbors. An upper bound for the remaining cost is a product of the following factors \(w(i,o)\).
+* At degree one the cost is zero.
+* At \((0,4)\) use 3, plus the multiplier \(\prod_{e\ni v}(d_e/3)^{1/4}\).
+* At \((1,1),(1,2),(2,1),(3,1)\) use \(1/3\).
+* All other costs are one.
+
+For the proof, the normalized matrix-element basis on a link has factor \(\sqrt{d_e}\). The gauge-invariant basis is obtained by inserting an orthonormal basis of invariant tensors at each vertex. Indeed these spaces are the ranges of the independent vertex averages on the corresponding tensor factors. Regard a chosen tensor at the current vertex as a map \(T\) on incoming indices with outgoing values, using dual spaces as necessary. After squaring the partial contractions and summing the local basis choices, on the currently open indices the positive matrix transforms by summing \(X\mapsto T X T^*\), tensored with identities elsewhere. The trace grows by at most \(\|\sum T^*T\|\). Transports on open edges are unitary. This proves multiplication of the bounds even in the presence of correlations between incoming indices.
+
+The sum of \(T^*T\) is the partial trace of the invariant projection. In the summand with incoming resultant of dimension \(l\), its eigenvalue is the multiplicity of that resultant on the outgoing side divided by \(l\), by decomposing the two sides and taking the partial trace of the unit singlet on each matched pair. The decomposition of a pair is multiplicity free. For four occupied links the invariant dimension is at most the minimum of the four dimensions, by the pair decomposition. For three or two it is at most one. In particular at \((1,3)\) the eigenvalue is at most one and at \((3,1)\) at most \(1/3\). These facts give the table. The extra multiplier at a source of degree four need only be allowed **once per edge**, because an occupied edge has a unique earlier end.
+
+**PROVED, finite reduction.** For \(D\) the effective edge price is at most \(1/3\). For \(C\) the bound after summing each nonzero label is
+\[
+  \sum_{n=2,4,\ldots}(n+1)r_n^2\left(\frac{n+1}{3}\right)^{1/4}
+ \le \frac{3(v/6)^2}{1-(5v/60)^2}<0.003 .
+\]
+Here increase the fourth root to the first power, then bound the ratio of successive dimensions by \(5/3\). Define \(R_k\) as the sum at exactly \(k\) occupied edges with edge price \(1/3\) and vertex prices \(w\) excluding the extra multiplier. On the nine-site grid,
+\[
+ R_0=1,\ R_1=R_2=0,\qquad
+ \sum_{k\ge3}R_k<0.141,\qquad \sum_{k\ge6}R_k<0.034 .               \tag{1970}
+\]
+For reproducibility, in `NineSweep` the horizontal edges within a row are \(01,02,12\) in low-bit order. Three further three-bit sets \(u,v,w\) list vertical edges between rows \(01,02,12\), respectively. Their incidences are all outgoing at the earlier row. `price` is three times the table, and `bag m n` gives the product on \(m\) edges after scaling by \(3^m\), using a factor \(B=2^{80}\) on each of the \(n\) occupied ones. Sum over horizontal edges within each row, assigning the vertical weights at their earlier ends. Thus `sweep` is \(\sum_k 3^{27}R_k B^k\). Even \(2^{18}\) choices times \(9^9 3^{18}\) cannot cause a carry. The integer tests in `report` therefore prove the claimed bounds. For \(C\) the full nonconstant price is at most \(r_c=0.141(3\cdot0.003)^3\) by the minimum degree requirement.
+
+### CCLXXXVII.6 The three short lengths and the conclusion
+
+**PROVED.** To bound \(Z_3\), separate the nonconstant Haar blocks at lengths three to five. Each support without a leaf is a simple cycle. With at most five edges a second cycle would have to consist of two triangles with a common edge, impossible since every edge belongs to only one triangle. There are six winding triangles and nine unit squares. A five-cycle has three steps in one direction with the same sign and two opposite steps in the other. Indeed closure requires displacement a multiple of three and a five-step simple path cannot stay on one axis. Orient the winding positively. There are two choices of winding axis, three choices of the pair of rows, two choices of the row carrying the single positive step, and three positions for it. This gives 36 cycles. No reverse duplication remains.
+
+For any such winding the one normalized network is the character \(\chi_2\) of its holonomy \(U\), by bivalence and Haar orthogonality. For a horizontal layer of type \(D\),
+\[
+ \int f_H \chi_2(U)^2
+ \ \le\ 1+3/3^9\quad\text{on a winding},\qquad
+ \le 2(1+1/3^8)\quad\text{on a square}.                            \tag{1971}
+\]
+For a winding, cut the torus along the simple loop to a cylinder, with the two boundary paths representing the same \(U\) on gluing. Merge across internal sides of a dual tree as in (1969). Interior tree edges of the resulting single face attached away from the boundary cancel by backtracking. The remaining internal path joins the two boundaries, with independent Haar transport \(V\). More explicitly, the internal graph together with the two boundary circles is connected, by the same dual cut argument, keeping the boundary edges. After giving each boundary circle a single vertex by contracting its tree and contracting interior dangling edges, Euler characteristic zero with one face leaves just one path between the circles, up to subdivision. The face word is thus \(UVU^{-1}V^{-1}\) up to choice of origins. Haar integration in \(V\) gives the remaining density \(1+(\eta/3)^9\chi_2(U)^2\) on the loop. Integrate \(\chi_2^2\) against it and use \(\int\chi_2^4=3\). For a square, merge the eight other faces on the punctured torus. The remaining word contains the boundary once and a commutator of two free Haar transports, by contracting a tree as above, viewing the boundary as the other face. Integrating the commutator gives a factor \(1+(\eta/3)^8\chi_2(U)/3\le1+1/3^8\). Also \(\int\chi_2^2 D=1+\eta\le2\), which is useful here.
+
+Now apply (1968). The short blocks for \(Z_3\) have combined trace, including the constant, at most
+\[
+  1.0001+(6/27+36/243)1.01+(9/81)\,2.02.
+\]
+The residual Hilbert–Schmidt norm is at most \(\sqrt{514\cdot0.034}<4.19\), by (1970). For \(j=0,1,2\) use (1968) directly with the nonconstant prices \(r_c,r_c,0.141\) respectively. The four cube-root bounds are
+\[
+      1+10^{-10}+0.00034,\qquad 1.0001+0.008,\qquad
+      1.0001+0.40,\qquad 6.01.
+\]
+Consequently \(Z_0\le L=1.0011\) and \(Z_j\le(z^2/p)^{27j}\) for \(j=1,2,3\), \(z=0.415\). Multiplying by the \(p^{27j}\) from \(B_1\le pD\) gives exactly the hypotheses of (1966), proving (1967). The guides `scratch/s2_guide.py` and `scratch/s2_cp_guide.py` with their logs used a different enumeration of the supports. Only the sweep and price tests below are numerical premises.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The packed support sums (1970). Files `scratch/NineSweep.lean` and `scratch/NineSweep.log`. The remote and local SHA-256 agreed. Preflight reported 67% free and load averages 1.47 1.62 1.63. Command `~/.elan/bin/lean -j1 -M 4000 NineSweep.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.NineSweep.sums' depends on axioms: [propext]
+'R2456.NineSweep.safe' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar estimates in (1967)–(1971), using the exact square integral in (1971). Files `scratch/SmallCylinderB.lean` and `scratch/SmallCylinderB.log`. The remote and local SHA-256 agreed. Preflight reported 63% free and load averages 2.11 1.77 1.69. Command `~/.elan/bin/lean -j1 -M 4000 SmallCylinderB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SmallCylinderB.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.capA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SmallCylinderB.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by this reader, failed Lean draft.** The single long packed matrix fold stalled in kernel reduction at the first comparison. The separate floating and integer guides matched each other, which is insufficient. Replace the flat reduction by smaller blocks. No use of this draft. Files `scratch/HarmonicSweep.lean` and `scratch/HarmonicSweep.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.HarmonicSweep.safe' does not depend on any axioms
+'R2456.HarmonicSweep.sums' depends on axioms: [propext, sorryAx]
+```
+
+
+**CHECKED by this reader, failed Lean draft.** Regrouping the same reduction into nested sums exceeded the prescribed memory limit. No increase in that limit. The replacement separates the two parities on the bonds between rows. No use of this draft. Files `scratch/HarmonicSweepB.lean` and `scratch/HarmonicSweepB.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.HarmonicSweepB.safe' does not depend on any axioms
+'R2456.HarmonicSweepB.sums' depends on axioms: [sorryAx]
+```
+
+
+**CHECKED by this reader, discontinued computation.** I stopped `scratch/BinaryLayer.lean` on the Mini when I saw resident usage above the intended limit despite the specified `-M 4000` command line. No `#print axioms` output was returned. Preflight, version and hash in `scratch/BinaryLayer.log`. This array implementation is not used. A compact integer version follows. A separate guide invocation using `-c` failed because the priority wrapper takes a filename (`scratch/hs_check.log`). The file-based version was used instead.
+
+
+## Experiment CCLXXXVIII · A bound on all the parity prices together
+
+**PROVED, statement.** For exactly the spatial distribution in (1961), the prices satisfy
+\[
+ \boxed{\qquad \max_c H_c\le2.62,\qquad \sum_c H_c^2\le110 .\qquad} \tag{1972}
+\]
+Here \(H_c\) itself is already a squared Haar norm. Consequently a nonnegative price list \(F\) for the inner sums divided by \(H_c\), summed with the temporal weights separately at each \(c\), need pay at most \(10.5\|F\|_2\) for its entire contribution to (1961). We may apply this to any part of that sum. It is essential to separate the very shortest sectors first. Replacing the \(\ell^2\) norm by a sum of independent worst cases costs far more in high degrees.
+
+### CCLXXXVIII.1 A reduction to a stronger spatial coupling
+
+**PROVED.** For independent uniform link signs \(\epsilon\), write \(s_p=\epsilon^{\partial p}\). Orthogonality and translation on the sign group give
+\[
+   R(\epsilon)=\int f(A)f(\epsilon A)\,dA
+      =\sum_c H_c\epsilon^c
+      =\frac{\Phi(2b)^{\#\{s_p=1\}}}{\Phi(b)^{162} Z_*^2}
+        \int\prod_{s_p=1} k_{2b}(A_p)\,dA.                          \tag{1973}
+\]
+In particular \(R\ge0\), so \(\max H_c=H_0=\mathbb E R\), while \(\sum H_c^2=\mathbb E R^2\). Linkwise independent signs are crucial here. The plaquette signs have many relations.
+
+Let \(Y_j\) denote the uniform integral with \(j\) whole orientations carrying \(k_{2b}\), others carrying 1, again on the spatial three-torus of period three. I will show
+\[
+             Y_0=1,\qquad Y_1,Y_2\le1.008,\qquad Y_3\le5.2 .         \tag{1974}
+\]
+Use (1965) in (1973). For \(i=1,2\), set \(B=1.40747,\ h=1.09307,\ a=(B^i-1)/(B^i+1),\ P=(B^i+1)/(2h^{2i})\). Take \(D_1=0.063,D_2=0.13\), so \(5.2^{i/27}\le1+D_i\). Use \(Z_*\ge1,\Phi(2b)\le B,\Phi(b)\ge h\). With plaquettes indexed as in (1965), at each site the three signs cost the function
+\[
+   \prod_{j=1}^3 (1+a s_j)
+                 \left(1+D_i{\bf1}_{s_1=s_2=s_3=1}\right)
+\]
+after paying the overall \(1.008^i P^{81}\). Its coefficient at degree \(k\) is \(a^k+\delta\) for each monomial, where \(\delta=D_i((1+a)/2)^3\). After extracting \(1+\delta\), these are the moments of a variable in \(\{a,1\}\). Their \(k\)-th roots are nondecreasing by Hölder, and at \(k=3\) bounded by \(z_i\), with \(z_1=0.26,z_2=0.415\). Taking coefficientwise upper bounds, only closed surfaces survive the expectation. Thus
+\[
+          \mathbb E R^i\le1.008^i P^{81}(1+\delta)^{27}T_{z_i}(0).  \tag{1975}
+\]
+The resulting constants after CCLXXXVIII.3 are the ones in (1972).
+
+### CCLXXXVIII.2 Proof of (1974)
+
+**PROVED.** All single-link ratios \(r_n\) in this subsection are at \(2b=1.7\) unless an argument is shown. Here use
+\[
+ r_1\le u=0.38158,\quad r_2\le w=0.10218,\quad
+ r_3\le j=0.021,\quad r_4\le k=0.0035.
+\]
+At \(n\ge3\), \(r_{n+1}/r_n\le0.17\) and \(r_{n+2}/r_n\le m=1/40\). These follow from the Bessel series, with upper and lower endpoint checks in `AmplifyPrice`. There `term` is the \(i\)-th term of the numerator series for \(r_n\). The geometric estimate from index 10 on uses ratio at most \((x/22)^2\) for argument \(x\). In particular
+\[
+ \begin{split}
+  1+\sum_{n>0}d_n^2 r_n^l&\le
+       V_l=1+4u^l+9w^l+\frac{16j^l}{1-(5/4)^2(0.17)^l},\\
+  \sum_{n>0}r_n^l&\le L_l=u^l+w^l+\frac{j^l}{1-0.17^l},\\
+  \sum_{n\ {\rm odd}}r_n^l&\le o_l=u^l+J_l,\quad J_l=j^l/(1-m^l),\\
+  \sum_{n>0\ {\rm even}} r_n^l&\le e_l=w^l+k^l/(1-m^l).
+ \end{split}                                                       \tag{1976}
+\]
+We use integer \(l\ge1\). The horizontal layer density \(g\), the product of nine \(k_{2b}\), has integral at most \(V_9<1.001\) by (1969)'s convolution proof. This gives \(Y_1\le1.001^3\). Its squared integral \(\int g^2\) is at most 112. Indeed extract \((\Phi(4b)/\Phi(2b)^2)^9\) and use the same formula at \(4b\), where \(r_1(4b)<0.61,r_2(4b)<0.29\) and \(r_{n+1}(4b)/r_n(4b)<0.43\) from \(n=2\).
+
+**PROVED, simultaneous spin estimate.** In (1968) use \(Q=Q_{k_{2b}}\) on a two-dimensional layer. Classify the labels on an edge as absent, odd, positive even, with codes 0, 1, 2 respectively. Let \(l\) now mean the sum of those codes. The last squared factor of (1968) restricted to any set of these patterns has the following upper sum on the patterns. Use edge prices \(1,147/500,16/500\) respectively. Use the vertex prices below in the order of CCLXXXVII.5, writing \(i,j\) for the counts of odd and positive even incoming edges, \(k,l'\) for the analogous outgoing counts. Here \(a=i+j,d=a+k+l'\).
+* Price zero at degree one or for \(i+k\) odd.
+* For \(a=0,d=4\) pay 2 if any odd edge occurs, else 3.
+* For \(a=1,d=4\) pay one except for an even input with some odd output, for which pay \(2/3\).
+* In the remaining cases with one incoming, or with one outgoing, pay \(1/2\) for a single odd and \(1/3\) for a single even. The incoming rule has priority.
+* Otherwise pay one.
+
+This follows by exactly the partial trace argument of CCLXXXVII.5. At a four-valent source with at least one odd, at least **two** are odd and outgoing, so the excess of the minimum dimension over the base 2 in multiplicative terms is paid by a factor \((d_n/2)^{1/2}\) per odd outgoing edge. The same two odd outputs pay for the exceptional \(2/3\) case. A source with all four even can use \((d_n/3)^{1/4}\). Each edge pays only at its earlier end. Thus the needed sums are bounded by
+\[
+ \sum_{n\ {\rm odd}} d_n r_n^2(d_n/2)^{1/2}\le147/500,\qquad
+ \sum_{n>0\ {\rm even}}d_n r_n^2(d_n/3)^{1/4}\le16/500 .
+\]
+For the first higher label in the two sums use \(\sqrt2\le3/2\) and \((5/3)^{1/4}\le5/3\), then the geometric ratio \((3/2)^2m^2\) works for both.
+
+**PROVED, computation specified.** The full price apart from the empty pattern is at most \(0.130\). The odd edges form a binary cycle. Classify by their two winding parities in the vertical and horizontal directions. For the part with \(l\ge7\), upper sums are
+\[
+ \begin{array}{c|cccc}
+ \text{sector}&00&10&01&11\\ \hline
+ \text{upper sum}&0.0011&0.0019&0.0019&0.0009.
+ \end{array}                                                       \tag{1977}
+\]
+The two matrix sweeps `EvenSweep` and `OddSweep` use the geometry of `NineSweep` with three trits instead of bits, and the displayed vertex table scaled by six. The three vertical words \(u,v,w\) connecting rows \(01,02,12\) have the same parity, since every row is crossed evenly by the odd edges. Each word's parity is that of its integer encoding, because 3 is odd. It gives the vertical winding parity by counting odd vertical links across a cut. Since the total code sum modulo two is the sum of both winding parities (both periods odd), the two subsums in each sweep give exactly the indicated sectors. An edge contributes 500 if empty, \(147B\) if odd, \(16B^2\) if positive even, \(B=2^{256}\). Thus digit \(l\) is \(500^{18}6^9\) times that cost. The absence of a carry is certified by \(3^{18}18^9 500^{18}<B\). Summing the two full bounds \(1.071+0.059\) and removing the empty term gives \(0.130\). For \(Y_2\) there are no horizontal weights, so \(\mathrm{Tr}\,Q^3\le1+u^3(0.130)\) by (1968)'s Haar square bound and the maximum nonconstant eigenvalue \(u^3\), since a nonempty support has at least three edges. This proves the claimed estimate for \(Y_2\).
+
+**PROVED, last layer trace.** For \(Y_3\) act in \(L^2(g\,dA)\). The four parity sectors are orthogonal there. Flipping the links across either periodic cut preserves \(g\) and multiplies a sector by its corresponding sign. Split the kernel as before into positive Haar blocks (positive also in the weighted space). Apply the Hilbert–Schmidt bound separately in each sector, then sum the **cubes** of the four bounds. By (1977) and (1968) the tails \(l\ge7\) cost at most \(0.352,0.462,0.462,0.318\) respectively in Hilbert–Schmidt norm.
+
+Here is the remaining enumeration. At \(l\le6\) a mixed odd and even support is impossible. An odd triangle with an extra edge, or an odd square with an extra edge, would have to have a chord to avoid a leaf, and neither has one. An all-even positive support is then just a winding triangle. For a simple circuit every label is constant along it by bivalence. The odd circuits of lengths three to five were counted in CCLXXXVII.6. At six edges an all-odd support is either a simple cycle or two edge-disjoint winding triangles, possibly meeting at a vertex, by decomposition of an even graph.
+* There are 18 nonwinding simple six-cycles. They have four steps on one axis and two on the other. The two opposite single steps separate the two runs of length two, which must be oppositely directed. Choose the long axis, the pair of rows and the missing edge of the long run. There are six pairs of parallel triangles.
+* In sector 11 there are 42 winding simple six-cycles. They must have three steps in each direction, all positive or all negative on each axis. Orient positively on the first axis. Of the twenty choices for the first-axis positions, exclude the six cyclic runs of three. Every remaining word has no proper closed subpath. Multiply by nine starts and two signs on the second axis and divide by six. There are nine pairs of perpendicular triangles.
+
+For clarity, the trace costs used for these counts are detailed here.
+1. For any simple winding, the integral of \(\chi_n^2\) against \(g\) is at most \(V_9\), since the cylinder density in (1971) becomes \(1+\sum_{m>0}r_m^9\chi_m^2\). For a contractible cycle bounding \(a=1,2\) faces, the density is the product of \(k_{2b}^{*a}\) and \(1+\sum_{m>0}r_m^{9-a}\chi_m/d_m\), by the punctured-torus argument. Thus at \(n=1\) the second moments are at most \((1+L_{9-a})(1+3w^a)\), bounded by \(1.31,1.04\) respectively. At any other label the bound \(5.1\) suffices by \(V_1\). The absolute mean at \(n=1,a=1\) is at most \(2u+2L_8<0.765\).
+2. Two parallel triangles split the torus into cylinders of areas three and six, adding at most a multiplier \(V_3 V_6<1.27\) to the Haar integral over both holonomies. This follows by the same face merging, bounding each convolution by its value at the identity, and integrating the remaining transports. Two perpendicular ones meet in one vertex. Their complement after cutting is a disk of area nine. The integrated density is bounded by \(V_9\) on the two Haar holonomies based there. The number of network states at labels \(n,m\) is \(\min(n,m)+1\), by the two pair decompositions at that vertex. All other vertices are bivalent. These bounds apply to the *sum* of the squared network values by Haar orthonormality.
+3. On 00 use a joint Hilbert–Schmidt estimate on the constant and square blocks. Its square is at most \(1.001^2+2m_4+d_4^2\), with \(d_4=9(1.31u^4+5.1J_4)\) bounding the trace of the square blocks and \(m_4=9(0.765^2u^4+5.1\cdot1.001 J_4)\) their matrix element on the unnormalized constant vector. The second term uses Schwarz for labels above one. Thus the joint norm is less than \(1.14\).
+4. Use the trace itself on the remaining short blocks. In sector 00 it is bounded by
+\(18(1.04u^6+5.1J_6)+6(1.27)o_3^2+6(1.001)e_3\).
+In 10 and 01 use \(1.001(3o_3+18o_5)\) each. In 11 use
+\(1.001(42o_6+9o_3(2u^3+4j^3/(1-(3/2)m^3)))\), bounding the multiplicity by the dimension on the second triangle.
+
+The four total norms including the tails are bounded by \(1.59,0.78,0.78,0.51\). Their cubed sum is less than \(5.2\). This proves (1974).
+
+**CHECKED by this reader.** Exploratory support computations were `scratch/rank9_guide.py`, `hs_value.py`, `hs_integer.py` and `hs_piece.py` with like-named logs. The first guide used a vertex frontier, the integer guide used three rows. Only the kernel tests and the hand arguments are used for (1974).
+
+
+### CCLXXXVIII.3 Binary closed surfaces by a two-layer square
+
+**PROVED.** Here \(T_z(0)\) is the three-dimensional binary polynomial of CCLXXXVII.2. On the dual lattice its terms are binary spin differences with three possible winding bits, as in the path-integration proof of (1955). Since the circumference three is odd, a prescribed translation bit may be implemented by adding that bit to **all** differences in the corresponding direction. Use spin arrays modulo their simultaneous flip. For two horizontal directions let \(j=0,1,2\) be the number with added bit one, choosing either representative for \(j=1\). On the 512 layer states let \(D_s=z^{h_j(s)}\), where \(h_j\) counts the resulting nonzero horizontal differences on that layer. Write \(D\) also for the diagonal matrix, \(V_{st}=z^{|s\oplus t|}\) for Hamming distance, and \(F\) for simultaneous layer flip. The temporal translation bit gives either \(V\) or \(VF\) between every pair of layers. These commute with \(F\), so summing the two cyclic traces and dividing by the global flip gives the trace of \((D^{1/2}VD^{1/2})^3\) on the even subspace. Thus
+\[
+ \begin{split}
+ T_z(0)&\le M_0^{3/2}+2 M_1^{3/2}+M_2^{3/2},\\
+ M_j&=\tfrac12\left(\sum_{s,t}D_sD_t z^{2|s\oplus t|}
+                                 +z^9(\sum_s D_s)^2\right).
+ \end{split}                                                       \tag{1978}
+\]
+Indeed \(M_j\) is its base matrix's squared Hilbert–Schmidt norm on that subspace, by inserting \((1+F)/2\). At \(z=0.415\) the bounds on the \(M_j\) in order are \(1.115,0.029,0.0037\), giving \(T_z(0)<1.188\).
+
+To check these tests, in `BinaryBits` let \(r=415\) and use radix \(2^{600}\). The number `layer` has the integers \(1000^{18}D_s\) as digits in reverse order. All are unchanged by complementing the nine-bit index, so forward and reverse are equal. The quotient `mask i` has alternating blocks of \(2^i\) digits filled with ones in binary, then zeros, since dividing \(L^{2n}-1\) by \(L+1\) gives \((L-1)\sum_{j<n} L^{2j}\). Thus `swapPairs` toggles bit \(i\) of the digit index. Applying the nine factors \(1000^2 I+r^2\mathrm{swapPairs}\) gives the Hamming matrix with numerator weights of denominator \(1000^{18}\). The middle digit of the ordinary product with `layer` gives the first numerator, by reversal. Reduction of `layer` modulo \(2^{600}-1\) gives the sum of its digits. This supplies the second numerator by multiplication by \(r^9 1000^9\) after squaring. Even \(2\cdot512^2 1000^{54}\) fits a digit, which bounds every possible convolution carry and all intermediate digit values. Thus `paired` represents \(2\cdot1000^{54}M_j\).
+
+For \(z_1=0.26\), each nonempty closed surface has at least six faces. A nonzero winding bit gives at least nine by the disjoint lines in that direction. With no winding, take a nonconstant binary spin array. In each active direction every mixed line gives two changes. If fewer than three directions are active, a mixed line is repeated at least three times by the inactive direction. Hence \(T_{0.26}(0)\le1+0.188(0.26/0.415)^6<1.012\). Substitution in (1975) proves (1972).
+
+**CHECKED by this reader.** `scratch/tenergy_guide.py` and its log used direct matrix products on complement representatives. The arithmetic in (1978) uses the separate digit calculation.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Moving-layer vertical even sector of (1977). Files `scratch/EvenSweep.lean` and `scratch/EvenSweep.log`. The remote and local SHA-256 agreed. Preflight reported 61% free and load averages 1.82 1.69 1.68. Command `~/.elan/bin/lean -j1 -M 4000 EvenSweep.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.EvenSweep.safe' does not depend on any axioms
+'R2456.EvenSweep.sums' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Vertical odd sector of (1977). Files `scratch/OddSweep.lean` and `scratch/OddSweep.log`. The remote and local SHA-256 agreed. Preflight reported 61% free and load averages 1.77 1.69 1.68. Command `~/.elan/bin/lean -j1 -M 4000 OddSweep.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.OddSweep.safe' does not depend on any axioms
+'R2456.OddSweep.sums' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** All-label and trace prices for (1974), (1976), (1977). Files `scratch/AmplifyPrice.lean` and `scratch/AmplifyPrice.log`. The remote and local SHA-256 agreed. Preflight reported 81% free and load averages 2.39 2.07 1.84. Command `~/.elan/bin/lean -j1 -M 4000 AmplifyPrice.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AmplifyPrice.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.counting' does not depend on any axioms
+'R2456.AmplifyPrice.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The integer Hamming products in (1978). Files `scratch/BinaryBits.lean` and `scratch/BinaryBits.log`. The remote and local SHA-256 agreed. Preflight reported 81% free and load averages 1.74 1.95 1.81. Command `~/.elan/bin/lean -j1 -M 4000 BinaryBits.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.BinaryBits.safety' does not depend on any axioms
+'R2456.BinaryBits.f0' depends on axioms: [propext]
+'R2456.BinaryBits.f1' depends on axioms: [propext]
+'R2456.BinaryBits.f2' depends on axioms: [propext]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The scalar bounds in (1972), (1975), (1978). Files `scratch/BinaryEnvelope.lean` and `scratch/BinaryEnvelope.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.11 2.00 1.83. Command `~/.elan/bin/lean -j1 -M 4000 BinaryEnvelope.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.BinaryEnvelope.hydro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BinaryEnvelope.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCLXXXIX · Higher spins from a random forest
+
+**ARGUED.** There is a trap in combining (1962) and (1972). The lower label on each nontrivial parity may be small, yet summing all the other labels by a product of independent one-edge sums spends a factor exponential in the number of links. The freedom to choose a different tensor cut for each term suggests paying for a *simultaneous* orthogonal set with a randomly chosen cut. In the next lemma the higher labels are summed all the way to infinity. The cost of every unforced branch that is a forest is one.
+
+### CCLXXXIX.1 Multiplication and deletion
+
+**PROVED.** Use the temporal coupling \(s=17/20\), \(r_n=r_n(s)\), \(u=r_1,\ d_n=n+1\), and binary parities \(a,b'\) of \(n,m\) in (1961). Write \(c=a+b'\) over the binary field. Regard binary vectors also as edge sets. Let \(B=a\cap b'\), let \(S\) be the edges outside \(B\) occupied by **both** \(n\) and \(m\), and write \(H=H_c\). In this section \(B\) need not be a box. For two sets of allowed labels \(I,J\) on one edge, use
+\[
+ p(I,J)=\sup_k\sum_{\substack{i\in I,j\in J\\ |i-j|\le k\le i+j\\
+                                       i+j\equiv k\bmod2}}
+                  \frac{d_i d_j}{d_k}\,r_i r_j .                   \tag{1979}
+\]
+This is the squared operator norm from the Hilbert tensor product of the two one-edge matrix-element spaces (orthogonal sums in the labels), with each input multiplied by \(\sqrt{r_i}\) or \(\sqrt{r_j}\), to their pointwise product in Haar space. A conjugation on one factor is immaterial. Indeed use normalized matrix elements. On a fixed pair of labels the unitary basis change for the product representation on both indices retains exactly the diagonal blocks of resultant label \(k\), with scalar \(\sqrt{d_i d_j/d_k}\). The deconjugated SU(2) representations are equivalent. Each allowed block has multiplicity one. The full projection onto a given output followed by its adjoint therefore has the indicated scalar on that output. Distinct resultants are orthogonal already before applying the product map. One may first take finite sums and then the supremum.
+
+**PROVED.** Let \(T\) be a forest and let \(R\) be a set disjoint from \(T\). Outside \(T\cup R\) assign each link to at most one side of a product. For any family of the pairs \(n,m\) respecting that assignment, with either side allowed to use the links in \(T\cup R\), the contribution to (1961) is at most
+\[
+      H\cdot\prod_{e\in R}p(I_e,J_e)
+       \cdot \sup_{n,m}\prod_{e\notin R}r_{n_e}r_{m_e}.             \tag{1980}
+\]
+The supremum may use any further restrictions, and the sets \(I_e,J_e\) must cover the corresponding labels. To prove this claim, multiply the two basis functions first with **separate** variables for the two sides of each link in \(R\), and one variable on each other link. These products over all the label choices are orthonormal. Integrate the private links and the separate copies of the deleted ones. Each of the two conditional inner products is gauge invariant on \(T\), hence constant, equal to its full Haar inner product as in CCLXXXVII.1. This argument allows the labels on \(T\) to change, an essential point. Now contract the two variables on every deleted edge using (1979), taking the tensor product on those edges. Apply the adjoint of this composite operator to \(f_c\), using the diagonal weights on the undeleted labels before multiplication. This proves (1980). In particular merely counting the number of intertwiners at each vertex is unnecessary.
+
+### CCLXXXIX.2 A cost only for graphs with all their leaves at old vertices
+
+**PROVED.** Designate the three positive-label pairs by \(\mathrm{oo},\mathrm{oe},\mathrm{ee}\) for odd, odd or odd, positive even or positive even, positive even respectively. Denote their prices (1979) by \(p_{\rm oo},p_{\rm oe},p_{\rm ee}\). On \(B\) put a base price \(u^2\) and a deletion price \(p_{\rm oo}\). On an edge of \(S\cap c\) put a base price \(u r_2\) and a deletion price \(p_{\rm oe}\). On an edge of \(S\setminus c\) put \(r_2^2\) and \(p_{\rm ee}\). The order of the two sides of \(\mathrm{oe}\) is irrelevant.
+
+For every possible \(S\), peel off one edge at a time with a leaf outside \(V(B)\), until this is impossible. Denote the remaining subgraph by \(J\). An upper sum for the *whole* fixed-parity contribution to (1961) is as follows.
+* Use every \(J\subset E\setminus B\) with degrees different from one outside \(V(B)\), including the empty graph.
+* For each \(J\), choose any spanning forest \(T_0\) of \(B\cup J\). Give its edges the base prices and the remaining edges of \(B\cup J\) the deletion prices. Multiply by \(u^{|c\setminus J|} H\). Add the results.
+\[
+ \boxed{\quad
+       H \sum_J u^{|c\setminus J|}
+              \prod_{e\in T_0}\mathrm{base}(e)
+              \prod_{e\in(B\cup J)\setminus T_0}\mathrm{deletion}(e)
+       \quad}                                                     \tag{1981}
+\]
+This allows the zero label on an entire side of parity zero, so one must handle the missing constant more carefully if using this bound there.
+
+To verify (1981), root at all vertices of \(B\cup J\). The peeled edges form a forest each of whose components meets the roots at most once. Indeed a cycle or path between two roots could not have been peeled, by considering the first deletion on it. At each nonroot independently either stop with probability \(1/2\), or point to a uniformly chosen one of its six neighbors with total probability \(1/2\). Keep the resulting edges after deleting **all** arrows on directed cycles, including cycles of length two. The undirected graph obtained is a forest meeting the roots at most once per component. Any undirected cycle would have to be a directed cycle by the bound on outdegree, and two roots cannot be joined since a path has more edges than its internal vertices. A given possible peeled forest of \(k\) edges is included with probability at least \(24^{-k}\). Orient it toward the root in each component with one. In a rootless component choose a vertex to stop and orient toward it. This prescribes \(k\) arrows and at most \(k\) stops, and none of those arrows can be on a directed cycle.
+
+Take \(T\) to be this random forest together with \(T_0\), and \(R=(B\cup J)\setminus T_0\). On remaining links of \(c\) assign the required side, and on every other remaining link outside \(T\cup R\) assign a fair random side independently. For a pair with \(k\) peeled edges and \(l\) further edges outside \(c\cup B\cup J\) used on just one side, the chance of admission is at least \(24^{-k}2^{-l}\). The product of its actual weights outside \(R\) divided by the base prices and the \(u^{|c\setminus J|}\) is at most \(r_2^{k+l}\le24^{-k}2^{-l}\). This uses monotonicity of the ratios and \(r_2\le s^2/24<1/24\). Thus in each random experiment (1980) may use just those base prices and powers of \(u\) outside \(R\), replacing the remaining scalar weights by these caps. On averaging each desired squared coefficient has received at least its full original weight. This proves (1981). No sampling is a proof step.
+
+**ARGUED, residual issue.** A nonempty \(J\) is now charged at least two small temporal weights along its unforced parts. But the **common odd graph** \(B\) is not free, and the many decompositions of a parity vector \(c\) into two individually even windings or square systems still have to be summed. The bound on a fixed pair of parities is not the bound on (1960).
+
+
+**CHECKED by this reader, failed Lean draft.** The chosen cap 0.0092 for a pair of parallel winding holonomies did not follow from my convolution bound. Loosen it to 0.0101, including in the norm test. No use of this draft. Files `scratch/PlanePrice.lean` and `scratch/PlanePrice.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.PlanePrice.measures' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.PlanePrice.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCXC · All short fundamental circuits, before using the parity tail
+
+**PROVED, statement.** In (1960) on the side-three box let \(K_L\) be the sum of the Haar blocks with \(0<\sum n_e\le5\). Both variables still have the **three-dimensional Wilson law**. Then
+\[
+ \operatorname{Var}(K_L)<0.003317,\qquad
+                  M\ge1+\mathbb E K_L>1.0228 .                    \tag{1982}
+\]
+In addition, for \(K_E\) the sum of **all** nonconstant blocks with every label even,
+\[
+                       \|K_E\|_{L^2(\nu_b^2)}<0.00069 .            \tag{1983}
+\]
+All estimates here use \(b=s=17/20\). The proof changes the role of one of the three spatial axes after looking at the support of the requested observable. Short windings make taking this small volume possible only if they are priced as windings.
+
+### CCXC.1 A walk determinant
+
+**PROVED.** On the period-three lattice in dimension \(d=2,3\), let \(N\) be the directed nonbacktracking transition matrix without weights. Its rows have \(2d-1\) unit entries. For a set of label arrays of given total \(l\), the quantity
+\(\sum_n r(n)^2 \sum_i |F_{ni}(A)|^2\)
+is bounded uniformly by the degree \(l\) coefficient of \(\det(I-xN)^{-2}\) times \(y^l\), \(y=0.04261\). Restricting to all-even labels, we may instead take \(z=0.0354\).
+
+To see this, reverse the kernel square on Haar space, using single-link convolution ratios \(r_n^2\). Its diagonal is the gauge average on the vertex graph, so the two-node bound (1430) applies with no mark constraint. In the proof each gauge vertex must see more than one incident active edge or the Haar integral vanishes. The price per edge of label \(n>0\) is \(n! d_n r_n^2/2^n\), and all \(\theta\) factors are at most one. The first price is at most \(u^2\le y\), here \(u=0.2064\) is an upper bound. The second price is at most \(3(0.02881)^2/2\le z^2\). Successive price ratios at positive labels are at most \(b^2/(8(n+2))\), at most \(y\) from \(n=1\) and at most \(z\) from \(n=2\). Summing the walk multisets gives
+\(\exp(2\sum_{j\ge1}\mathrm{Tr}(N^j)x^j/j)\), since a cycle with repetition index \(p\) supplies \(2j/p\) rooted directed words. This is the stated determinant by the matrix log series, or differentiation at zero.
+
+For \(V=3^d\) and \(q=2d-1\),
+\[
+ \det(I-xN)=(1-x^2)^{(d-1)V}
+       \prod_{j=0}^d(1-(2d-3j)x+q x^2)^{\binom dj 2^j}.           \tag{1984}
+\]
+Indeed let \(J\) reverse arcs and \(S,T\) be the matrices with rows indexed by arcs and columns by vertices indicating source and target. Then \(N=TS^\mathsf{T}-J\). Extract \(I+xJ\), move the remaining rectangular product inside the determinant to vertex space by block elimination and use \((I+xJ)^{-1}=(I-xJ)/(1-x^2)\). Now \(S^\mathsf{T}T\) is adjacency and \(S^\mathsf{T}JT=2d I\). The adjacency eigenvalues are sums of \(d\) choices from \(2,-1,-1\) by the tensor product of the three-point Fourier bases. This proves (1984). The formulas hold over formal series and converge at the arguments used here by \(qx<1\).
+
+**CHECKED by the Mini, interpretation.** In `CubicWalk` the two rational functions `zs,zc` give the inverse squares. The trace numbers divided by \(2j\), for \(j=3,4,5\), are \(6,9,36\) in two dimensions and \(27,81,324\) in three. At \(j=6,7,8,9\) in three dimensions they are \(2295/2,5508,52731/2,108405\). The code adds the two powers of the roots for each quadratic using their recurrence, and includes the signed reversal factors. The subtraction in `resA` includes all multiplicities in the exponential through degree nine. In particular the uniform bound on the sum at total \(l\ge6\) is \(0.00000407\) in two dimensions and \(0.000082\) in three. For a prescribed edge \(e\), inserting \(n_e^2\) in the two-dimensional sum at \(l\ge6\) costs less than \(0.000003\). Indeed the walk upper bound is transitive on the 18 edges, and \(\sum_e n_e^2\le l^2/3\) since successive occurrences of a fixed edge on a cyclic nonbacktracking walk are separated by at least three steps. For a symmetric total-degree set we can thus multiply each coefficient by \(l^2/54\). Use the series tail at \(x=0.06\), paying \(36(y/0.06)^6/54\), since \((7/6)^2 y/0.06<1\).
+
+**PROVED, use in (1983).** On the all-even part each link has positive label at least two when occupied. At degrees six and eight only the winding triangles and elementary squares with constant label two can occur, by the leaf condition and bivalence. Pay \(9(27 w^6+81 w^8)\), \(w=0.02881\), by the maximum squared character. There is no odd degree. Add `resA z`. For this kernel one can replace the density of each spatial variable by \(f_0\) by evenness. Use \(2f_0(A)f_0(U)\le f_0(A)^2+f_0(U)^2\) and (1972). The scalar test in `CubicWalk` now gives (1983). The same argument without the even restriction, but restricted to **equal** parities of the two temporal blocks and with both of total at least six, costs at most \(2.62\cdot0.000082\). Indeed the equal-parity contribution is exactly the square in the measure \(f_0\otimes f_0\), because replacing each density by \(f_0\) selects those terms of (1961).
+
+### CCXC.2 Read one plane as the spatial layer
+
+**PROVED.** In the three-dimensional measure take any one axis as time. Use normalized layer probability \(\mu\) proportional to the nine \(k_b\) on the orthogonal plane. Write \(W=J+K\) for the kernel **between those planes** in \(L^2(\mu)\), \(J\) the constant kernel and \(K\) the nonconstant Haar blocks. This temporary \(K\) is two-dimensional. The three-dimensional denominator after layer normalization is \(\mathrm{Tr}\,W^3\ge1\). For \(W\) the two central cuts within the plane split the blocks into four sectors. Write \(K_\circ\) for the zero-winding part of \(K\). The following bounds hold, with subscript 2 on an operator denoting Hilbert–Schmidt norm.
+\[
+ \begin{aligned}
+ \|K\|_2&<0.037,\quad \|K_\circ\|_2<0.0109,\quad
+       \|K_\circ 1\|_{L^2(\mu)}<0.0079,\\
+ \|K_{10}\|_2,\ \|K_{01}\|_2&\le0.0265 .
+ \end{aligned}                                                     \tag{1985}
+\]
+For a marked temporal plaquette, replace one edge kernel before gauge averaging by
+\((\chi_1-2r_1)k_b=2\partial_b k_b\), with all other weights unchanged. Write \(V\) for the resulting operator. Then
+\[
+                     \|V\|_2<0.048,\qquad \|V_\circ\|_2<0.019 .     \tag{1986}
+\]
+
+Here is the verification. Write \(\chi_p\) for the fundamental character on a square and \(\chi_W\) for it on a simple winding. By the surface convolution in (1971) the winding density relative to Haar is at most \(1+\sum_{n>0}d_n^2r_n^9\le1.001\). Thus \(\mu\chi_W^2\le1.001\), and \(\mu(\chi_W^2-1)^2\le1.001\). On an elementary square the law before the final normalization is \(k_b\) times \(1+\sum_{n>0}r_n^8\chi_n/d_n\). On two distinct squares the analogous correction to two independent \(k_b\)'s has absolute deviation at most \(\sum_{n>0}r_n^7\). Here and in the two-point estimate one needs only the joint law on conjugacy classes. There is a direct derivation covering even a shared edge or a single shared vertex. Insert arbitrary continuous central tests \(P,Q\) by replacing two weights by \(P k_b,Q k_b\) in the torus convolution. With \(a_n(P)=\int P k_b\chi_n/d_n\), the unnormalized expectation is exactly \(\sum_n r_n^7 a_n(P)a_n(Q)\). Indeed one merges faces by convolution, leaving one commutator on the torus; the other seven weights give absolute summability. Hence the joint class density relative to two independent \(k_b\) laws is \(1+\sum_{n>0}r_n^7\chi_n(U)\chi_n(V)/d_n^2\), with the asserted correction. Set the second test to one to get the single-face formula as well. Consequently
+\[
+ 0.4127\le\mu\chi_p\le0.413,\quad \mu\chi_p^2\le1.087,\quad
+ |\mu\chi_p\chi_q|\le0.171\quad(p\ne q).
+\]
+For two parallel straight windings in the plane the cylinders have areas three and six. The narrow one alone gives \(r_1^3\) by convolution, and the other kernel differs from 1 by at most \(\sum_{n>0}d_n^2r_n^6\). Thus the absolute mean of the product is at most \(0.0101\).
+
+The density of \(\mu\) has squared norm at most \(4.5\), by the layer formula at \(2b\) and (1976). By CCXC.1 and (1968), the Hilbert–Schmidt norm of the total-degree six and higher part is at most \(0.0043\). Below this degree only fundamental circuits occur, since parity and bivalence exclude any other labelling. The square kernel has squared norm at most
+\(u^8(9\cdot1.087^2+72\cdot0.171^2)\).
+On the constant vector replace the parenthesis by \(0.413^2(9\cdot1.087+72\cdot0.171)\). Each winding direction has three triangles with squared block norm at most \(u^6(3\cdot1.001^2+6\cdot0.0101^2)\), and 18 pentagons with trace at most \(18u^5(1.001)\). Add within each sector, in squares between the three sectors used below degree six, and add the high part. This proves (1985).
+
+For (1986), \(2r'_n=2r_n(n/b+r_{n+1}/r_n-r_1)\), by differentiating the Bessel series. This vanishes at \(n=0\) and is between zero and \(2n r_n/b\) otherwise, since \(r_{n+1}/r_n\le b/6<r_1<1/b\). Therefore the marked higher part has norm at most \(0.0087\) by the \(n_e^2\) test. The marked edge belongs to one triangle, two squares and ten pentagons by transitivity and the incidence counts. Use their individual traces times \(2/b\). Only the two squares are needed in the zero sector. This proves (1986).
+
+
+### CCXC.3 One- and two-plane readings
+
+**PROVED.** For a center-invariant function \(P\) on one layer, set \(s=0.0079,\ g=0.0109,\ h_1=0.037,\ t=3g^2+h_1^3\) temporarily. Then
+\[
+     |\nu_b P-\mu P|
+        \le 2s\|P-\mu P\|_{L^2(\mu)}+t\|P-\mu P\|_\infty .         \tag{1987}
+\]
+Expand the cyclic integral of the centered insertion in the three copies of \(J+K\). The two single-\(K\) terms incident on the marked layer give the first term. The opposite one vanishes. With one \(J\) and a center-invariant insertion all surviving nonconstant blocks have zero winding, so the two-\(K\) terms cost at most \(3g^2\) times the supremum. The last term costs \(h_1^3\) times that supremum by Hilbert–Schmidt Schwarz. Divide by the denominator at least one. For the variance of \(\chi_W^2\) use the shift by 1 inside the \(L^2\) term, since the actual variance is smaller. These estimates imply
+\[
+ \begin{array}{ll}
+ \nu_b\chi_W^2\le 1.02,&
+       0.395\le\nu_b\chi_p\le0.431,\quad \nu_b\chi_p^2\le1.125,\\
+ |\nu_b\chi_p\chi_q|\le0.207\ (p\ne q),&
+ |\nu_b\chi_W\chi_{W'}|\le0.044
+             \quad\text{on different parallel layers}
+ \end{array}                                                       \tag{1988}
+\]
+for the winding triangles and pentagons under discussion, the last bound requiring the same winding direction. Here are details of the two-point comparisons.
+* Two such characters of the same cut parity on one plane have product expectation differing from \(\mu\)'s by at most \(0.036\). Indeed the \(L^2\) term in (1987) uses \(2\sqrt{1.087}\) and the supremum term at most \(4+1.087\). This works also on two coplanar squares.
+* For distinct planes with parallel squares the product in the independent law has mean at most \(0.413^2\). Single insertions of \(K\) add at most \(g(2\sqrt{1.087}\,0.413+1.087)\); here and below each insertion is bounded by a Hilbert–Schmidt pairing, using the layer \(L^2\) norm when the other time bond is \(J\). The remaining terms add at most \(4t\). For windings on different planes only the edge joining the two insertions can contribute at first order. This costs at most \(0.0265\cdot1.001\), and bound the remaining terms by \(4(3h_1^2+h_1^3)\). Winding means vanish by the central cut.
+* For perpendicular squares take one square \(p\) horizontal, so \(q\) is temporal. Use \(V\) on that transition to evaluate the numerator with \(\chi_q-2r_1\). The term with two \(J\)'s costs at most \(\sqrt{1.087}\cdot0.019\) by the horizontal \(L^2\) bound for \(\chi_p\), whether or not the layer is incident. The terms with one \(K\) cost at most \(4(0.019)g\) by the zero-sector rule. The last term costs at most \(2(0.048)h_1^2\). Add \(2u\cdot0.431\) after division. This bounds the full correlation and proves (1988).
+
+**PROVED.** Compare a planar pentagon to the three straight windings in its own plane and direction. One is displaced across one square, one across two, and the third is disjoint. In the first two cases the loops have one common path. Regard the union as three paths between two vertices, the common one with holonomy \(U\), the others with \(V,R\). The disk between \(V,R\) has area \(a=1,2\), and the exterior, after cutting along the union, is a cylinder. More directly, its face adjacency graph across non-loop edges is connected. To see this, put the straight line at row zero, and let the detour cross to row one over one or two columns. Both complete transverse strips outside that pair of rows are joined across row two. Each remaining cell of the first strip attaches across row one outside the detour. Merge a dual spanning tree of those exterior faces without integrating any of the three paths. This leaves the weight \(k_b^{*a}(VR^{-1})\) from the disk and a single convolution of \(9-a\) factors at the exterior word, which can also involve a free Haar transport between the two boundary circles. The error bound below is uniform in every such extra variable. Its constant approximation makes the signed product expectation \(r_1^a\), since integrating \(U\) gives \(\chi_1(VR^{-1})/2\). The error is bounded by \(4\sum_{n>0}d_n^2 r_n^{9-a}\) before normalization. The disjoint case has areas four and five, treated as for parallel triangles. Hence the absolute means in \(\mu\) are bounded by \(0.207,0.044,0.044\). On the three-dimensional measure use \(0.243,0.08,0.08\) respectively, by (1987).
+
+For any two distinct same-direction pentagons in the same plane the product has squared Haar norm one by private edges. Their binary difference has a smallest filling of area \(a=1,2,3,4\). To see this directly, the cuts agree so the difference is the boundary of a face set on the torus, by integration of the dual differences. The two choices are complementary. Its expectation under \(\mu\) is bounded by \(0.43\) at \(a=1\) and \(0.18\) otherwise. Indeed use (1963) in two dimensions and Haar Schwarz. In the squared norm of the parity projection the two diagonal terms have the weights \(\cosh^2,\sinh^2\), with the latter on either the filling or its complement. The cross term has \(\sinh(2b x)/2\) on every face. Convolution on the torus permits different weights on each face by multiplying their ratios. In the notation of `PlanePriceB` the resulting squared upper bound is
+\[
+   J^9(L^a+L^{9-a})
+       \big(1+O^9/(1-(b^2/20)^9)\big)+2M^9 T(9).
+\]
+Here \(J=(C+1)/(2h^2),\ M=C/(2h^2),\ L=(C-1)/(C+1)\) for \(C=1.40747,h=1.09307\). Use \(O=0.103 C/(1.40746-1)\) for the first even nonconstant ratio, bounding subsequent ratios by \(b^2/20\) per two steps. For the all-odd part use \(T(9)=0.382^9/(1-(b/3)^9)\). This proves the stated bounds since \(L^a+L^{9-a}\) decreases to the middle. At most two of the other 17 pentagons have \(a=1\). Indeed at area one the two loops share three edges. They must use the same pair of rows, since otherwise their transverse edges are distinct and at most two longitudinal edges agree. On a fixed row pair the six loops correspond to nonconstant binary strings of length three indicating the successive longitudinal row choices. A one-face change flips one bit and at most two such flips stay nonconstant.
+
+### CCXC.4 Putting the low price together
+
+**PROVED.** The fundamental triangles, squares and pentagons on the three-dimensional torus number \(27,81,324\) respectively. For a pentagon choose the winding and transverse axes and the plane, then use the 18 choices in that plane. There is no nonplanar pentagon since three longitudinal steps leave two opposite steps. The short kernel is the sum of \(r_1^l\chi_W(A)\chi_W(U)\) over these circuits. Its mean is at least \(81\,(0.20637)^4(0.395)^2>0.0228\), and every omitted Haar block has nonnegative mean. Different winding parities have zero cross term. Bound the contributions to the variance as follows.
+* For triangles pick, for each distinct parallel pair, a direction separating their planes. The result is at most \(27u^6(1.02^2+8\cdot0.044^2)\).
+* For squares use \(81u^8(1.125^2+80\cdot0.207^2)\) minus the square of the stated mean lower bound before rounding.
+* The mixed term for pentagons and triangles, counting both orders, is at most \(648u^8(0.243^2+2\cdot0.08^2+6\cdot0.044^2)\).
+* For pentagons of a fixed winding direction split into the two choices of transverse axis. Use twice the sum of the squared norms of those two kernels. Within each choice the 54 loops run through three planes. Thus the total is at most \(648u^{10}(1.02^2+2\cdot0.47^2+15\cdot0.22^2+36\cdot0.044^2)\), using (1987) on one layer and (1988) between layers.
+
+These bounds sum to less than \(0.003317\), proving (1982). The guide `scratch/rapid.py` and its log truncated the walk generating series. Only the untruncated determinant and the scalar tests below are used here.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Determinants, incidence counts, prices and tails for CCXC.1 and the small scalar inequalities used earlier. Files `scratch/CubicWalk.lean` and `scratch/CubicWalk.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.98 1.81 1.82. Command `~/.elan/bin/lean -j1 -M 4000 CubicWalk.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.CubicWalk.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.allTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CubicWalk.traces' does not depend on any axioms
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The spatial estimates and the four contributions in (1982). Files `scratch/PlanePriceB.lean` and `scratch/PlanePriceB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.93 1.90 1.84. Command `~/.elan/bin/lean -j1 -M 4000 PlanePriceB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.PlanePriceB.measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePriceB.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCXCI · Reserve a constant mode in the auxiliary problem
+
+**PROVED.** The following sharpenings of (1972) and (1974) will be useful. For any list \(F=(F_c)\) supported off zero and the boundaries of the individual spatial squares, we have
+\[
+ \begin{split}
+     &Y_3<2.9,\qquad H_0<2.31,\qquad H_{\partial p}<0.45,\\
+     &\left|\sum_c H_c F_c\right|\le 7.9\Big(\sum_c |F_c|^2\Big)^{1/2}.
+ \end{split}                                                       \tag{1989}
+\]
+The price list may be supported on *any* subset of the remaining parities, including just the tail of a label expansion after rearranging at each parity.
+
+### CCXCI.1 Rank one and the third power
+
+**PROVED.** Use the spatial layer \(g\), coupling \(2b=1.7\), and constants of CCLXXXVIII.2. Here \(a=1.001\) bounds \(\int g\). On sector 00 in \(L^2(g\,dA)\) write the positive transfer as \(J+K\), with \(J\) the kernel 1. Put \(M'=\langle 1,K1\rangle,\ R'=\|K\|_{\rm HS}\). Then
+\[
+ \mathrm{Tr}(J+K)^3\le a^3+3aM'+3R'M'+(R')^3 .                    \tag{1990}
+\]
+Expand and use \(K^2\le R' K\), \(\mathrm{Tr}\,K^3\le (R')^3\). Bounding the whole operator by the same norm loses a great deal when \(J\) dominates.
+
+Here are the tests using **unnormalized** \(g\). For a simple six-cycle in 00, the mean of the doublet character is bounded in absolute value by \(2u^2+2L_7<0.30\), since it bounds two squares. For parallel straight windings the product of the two doublet characters costs at most \(u^3+4(V_6-1)V_3<0.13\), by the two cylinders, keeping the constant on the longer one first. On different squares the absolute mean of the product costs at most \((2u)^2+4L_7<0.59\), by the punctured-torus calculation of CCXC.2. On equal squares use 1.31. Thus the Hilbert–Schmidt norm of the nine square kernels together, including all odd labels, is bounded by
+\[
+ u^4\sqrt{9(1.31)^2+72(0.59)^2}+9(5.1)J_4<0.136 .
+\]
+For the three doublet triangles in a fixed single-winding sector use \(u^3\sqrt{3a^2+6(0.13)^2}<0.100\). All higher odd triangle labels together on these three cost at most \(3aJ_3\) by the trace.
+
+Write \(W_0,W_2,m_4\) for the corresponding expressions in `AmplifyPrice`. By (1977) and the short classifications there,
+\[
+ \begin{split}
+ R'&\le R=0.136+W_0+0.352,\\
+ M'&\le M_*=m_4+m_6+112u^8,\\
+ m_6&=18(0.30^2 u^6+5.1aJ_6)
+       +6\big(0.13^2u^6+1.27a(o_3^2-u^6)\big)+6a^2 e_3 .
+ \end{split}
+\]
+For \(m_6\) use the preceding means on doublets and the integral of the square times \(a\) otherwise. The high part on 00 has total code sum at least **eight** by parity. The temporal multiplier is at most \(u^8\), since \(w<u^2\). Bessel on the orthogonal Haar spaces applied to \(g\) thus costs at most \(112u^8\) in \(M'\). For the three remaining sectors take norms \(P=0.100+a(3J_3+18o_5)+0.462\) twice, and \(U=W_2+0.318\) once. The right side of (1990) with \(M_*,R\), plus \(2P^3+U^3\), is less than 2.9.
+
+### CCXCI.2 A polynomial majorant and what its coefficients do and do not bound
+
+**PROVED.** In (1975) now take \(D_1=0.04023,\ D_2=0.0821,\ z_1=0.234,\ z_2=0.388\). Write \(C_i=1.008^i P^{81}(1+\delta)^{27}\), \(\alpha_{i,k}=(a^k+\delta)/(1+\delta)\) with the parameters there at \(i\), and \(U_i\) for the pointwise upper polynomial for \(R(\epsilon)^i\) **before** replacing \(\alpha_{i,k}\) by \(z_i^k\). It is \(C_i\) times the product of the 27 polynomials in disjoint triples of plaquette signs, each with coefficient \(\alpha_{i,k}\) per monomial of degree \(k\). In particular
+\[
+    0\le R(\epsilon)\le U_1(\epsilon),\qquad
+    U_1^2\le U_2,\qquad
+    \mathbb E U_i\le C_i(1+e_i),\quad e_i=0.188(z_i/0.415)^6 .       \tag{1991}
+\]
+The square comparison follows directly in the unexpanded form since \((1+D_1)^2\le1+D_2\) is needed here. See the separate scalar check below. The last estimate uses (1978) and the minimum nonempty area six. Thus \(H_0<2.31,\ \mathbb E U_1^2<71.7\). Importantly, a pointwise upper bound does **not** imply the individual Fourier coefficient bounds.
+
+For the final inequality of (1989), use \(2R=U_1+(2R-U_1)\). The second term has absolute value at most \(U_1\) pointwise, hence norm at most 8.47. The first term has constant Fourier coefficient at least \(C_1>2.28\) and coefficient on each individual square boundary at least \(C_1\alpha_{1,1}>0.40\) by nonnegative coefficients. Its Fourier norm away from those positions is therefore at most 7.32. Take the half sum and apply Schwarz.
+
+For the single boundary let \(s=81^{-1}\sum_p\epsilon^{\partial p}\); all 81 choices are equivalent. Pointwise \(s\le (t+s)^2/(4t)\) at \(t=0.21\). Therefore
+\[
+               H_{\partial p}\le \mathbb E[U_1(t+s)^2]/(4t).
+\]
+In the averages \(\mathbb E U_1 s^j\), \(0\le j\le2\), a surviving surface is a closed surface \(D\) toggled on the \(j\) chosen plaquettes, with repetitions allowed. After extracting \(C_1\), the empty \(D\) costs at most
+\[
+          1,\qquad 0.176,\qquad
+          (1+2(0.037)+78(0.176)^2)/81
+\]
+respectively, distinguishing the same plaquette, same triple, and different triples. For a nonempty \(D\) of area \(d\), use the coefficient bound \(z=z_1\) per toggled surface element. For one and two choices this costs at most \(z^d g(d)\) and \(z^d(g(d)^2+1/81)\) respectively, where \(g(d)=(d/z+(81-d)z)/81\). For distinct choices the product of the factors is exact for these powers of \(z\), and on the diagonal replace by one, costing at most the displayed correction. Since \(g(d+1)/g(d)\le (d+1)/d\), \((7/6)^2 z/0.415<1\) allows comparison to (1978) at \(d=6\). The three additional costs are at most \(e_1,\ e_1g(6),\ e_1(g(6)^2+1/81)\). This gives (1989).
+
+**CHECKED by this reader, exploratory work.** `scratch/parity_guide.py`, `taxis_guide.py`, `y3_guide.py`, `hpol_guide.py` and corresponding logs. The middle two included tentative continuations and rounded coefficients, not the tests used in the proof.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Scalar tests for (1990) and the rest of the third-power estimate. Files `scratch/LayerBoost.lean` and `scratch/LayerBoost.log`. The remote and local SHA-256 agreed. Preflight reported 81% free and load averages 1.85 1.71 1.73. Command `~/.elan/bin/lean -j1 -M 4000 LayerBoost.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.LayerBoost.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.LayerBoost.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** First arithmetic tests only. This version did not check the square comparison. Its rounded 0.0403 is too large there. Superseded. Files `scratch/PriceDrop.lean` and `scratch/PriceDrop.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.04 1.76 1.74. Command `~/.elan/bin/lean -j1 -M 4000 PriceDrop.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.PriceDrop.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** All the scalar tests for (1989)–(1991), using 0.04023 including the comparison in the first conjunct of roots. Files `scratch/PriceDropB.lean` and `scratch/PriceDropB.log`. The remote and local SHA-256 agreed. Preflight reported 81% free and load averages 1.55 1.67 1.71. Command `~/.elan/bin/lean -j1 -M 4000 PriceDropB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.PriceDropB.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDropB.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCXCII · High labels at short parities
+
+**PROVED, bookkeeping convention.** Remove \(K_E\) for now. We add its full norm (1983) at the end. For every remaining pair of blocks of (1961) put
+\[
+ a=\pi(n),\quad b'=\pi(m),\quad c=a\triangle b',\quad B=a\cap b',
+ \quad k=|c|,\qquad D=|a|+|b'|=k+2|B| .                            \tag{1992}
+\]
+Here \(\pi\) keeps just the odd edges. Both \(a,b'\) are nonempty Eulerian edge sets. Each vertex sees even degree by the sign of its gauge transformation. We need only \(c\) with trivial winding by (1963), so each directional count in \(c\) is even, in particular \(k\) is even. Say a block is *basic* on its parity when all labels are exactly the bits. Only the basic blocks on simple circuits of lengths \(3,4,5\) enter \(K_L\).
+
+### CCXCII.1 Summing whole extensions by Bessel
+
+**PROVED.** Use \(u=0.2064,\ w=0.02881,\ j=0.00304\) as caps for \(r_1,r_2,r_3\) again at \(17/20\). For \(a\) a simple circuit of length \(i=3,4,5\), or at \(i=7\) the edge-disjoint union of a winding triangle and a square, we have
+\[
+ \begin{split}
+ \max_{\pi(n)=a,\ n\ne a,\ {\cal H}_n\ne0} r(n)&\le u^i \lambda_i,\\
+ \sup_A\sum_{\pi(n)=a}r(n)\sum_l |F_{nl}(A)|^2 &\le u^i L_i^*,\\
+ \begin{array}{c|rrrr}
+ i&3&4&5&7\\\hline
+ \lambda_i&0.000024&0.000831&0.02881&0.02881\\
+ L_i^*&41&78&195&1600
+ \end{array}
+ \end{split}                                                       \tag{1993}
+\]
+For the first line, every extra occupied link has even label and costs at most \(w\). Without extra edges a nonbasic labelling costs a ratio at most \(j/u<w\) on each altered odd edge, and changes the entire simple circuit by bivalence. A triangle or a square has no chord. A triangle with just two extra edges and no leaf would have a path of length two between two of its vertices through an outside site, impossible since the unique common neighbor is the third vertex. Thus we can use \(w^3,w^2,w,w\) respectively before rounding.
+
+For the second line take the diagonal of the parity projection of the Haar kernel \(Q\), acting with signs on the **first** copy. This is an integral over one unit quaternion per vertex with edge factors \(\cosh(bx)/\Phi(b)\) off \(a\) and \(\sinh(bx)/\Phi(b)\) on \(a\). On each edge \(x\) is an inner product up to fixed orthogonal transformations of its arguments. Indeed it is \(x(A_e g_y A_e^{-1}g_x^{-1})\) in a choice of orientation. We may take absolute values. Integrate all vertices outside \(V(a)\) in any order. For each remaining cosh edge removed at such a vertex pay the one-link sixth norm by Hölder since at most six are present. Its sixth power is bounded by \(Y=1.13\) by expanding \(\cosh^6\), see `Extensions`. On internal off-circuit edges pay \(C=1.27\) by the cosh series. There are at most \(0,0,1,4\) such edges respectively. For five, a simple pentagon winds three steps in one axis, with two opposite steps in another. They separate two nonempty runs of lengths one and two in the first axis, leaving only the missing chord of the latter row. For seven a vertex off the triangle has at most one neighbor on it and the square has no chord.
+
+On the remaining circuit use a second norm per edge. For independent vertex variables and edge functions on a cycle this follows by integrating a variable at a time with Schwarz on its at most two incident factors, replacing each by its second norm in the variable removed. For a triangle meeting a square fix their shared vertex first and use the same argument on the two resulting paths, the last single-link integrals being constant in the shared value. The square and line can meet in at most one vertex since otherwise they share an edge. The square of the one-link second norm is \((\Phi(2b)-1)/(2\Phi(b)^2)<0.171\). Thus the test for \(l\) internal off-circuit edges compares \(Y^{81-i}C^{6l}(0.171)^{3i}\) to \((L_i^*u^i)^6\), overcharging the internal edges in the first factor. This proves (1993).
+
+**PROVED.** With a fixed ordered pair of these parities of sizes \(i,j'\) (write \(j'\) as \(h\) in the formula), the contribution of terms with at least one nonbasic label is at most
+\[
+ u^{i+h} H_c
+ \left[L^0_i\lambda_h+ L^0_h\lambda_i+
+              \min(\lambda_i L_h^*,\lambda_h L_i^*)\right].          \tag{1994}
+\]
+Here \(L_i^0=4\) for the simple circuits, \(L_7^0=16\). First fix one basic network and use (1962) summed on the nonbasic side. For the doubly nonbasic sum use the maximum weight on one side and (1993) on the other, in either order. For the seven-edge bound fix a spanning forest on the union, trivialize its links, and use the two independent Haar loop variables left over. The basic space lies in the product of the two fundamental matrix-element spaces, whose full projection diagonal is 16. This also proves \(L^0_i=4\) as a cap in the simple cases.
+
+On \(c=0\) the double high-total-degree part was bounded at the end of CCXC.1. Use \(H_0<2.31\) now. For basic short against higher use only the first two terms of (1994), since doubly high was included already. The total **additional** cost at zero beyond \(K_L^2\) is less than
+\[
+   2.31(0.000082+
+      8(27u^6\lambda_3+81u^8\lambda_4+324u^{10}\lambda_5))
+          <0.000219 .                                             \tag{1995}
+\]
+
+### CCXCII.2 When the common part is a winding triangle
+
+**PROVED.** Let \(c=\partial p\), \(B\) a winding triangle \(T\) edge-disjoint from \(p\). The two orders are \(T,T\cup\partial p\), since a proper nonempty subset of a square is not Eulerian. For the two basic labels the inner sum of (1961) costs at most
+\[
+ \begin{cases}
+ (0.431+3(0.29)^3(1.061))^2 &\text{if they share no vertex},\\
+ (0.431+12(0.29)^3)^2       &\text{if they meet}.
+ \end{cases}                                                       \tag{1996}
+\]
+In the spatial Wilson law condition on all links outside \(T\). No spatial plaquette contains two of its parallel collinear links. The three conditional link probabilities are independent, each a left or right translate of \(k_t\) with \(t\le4b=3.4\), because four staples add as vectors in the quaternion ball. Hence the label-two part of the conditional holonomy density of \(T\) has norm at most \(3r_2(3.4)^3\le3(0.29)^3\), by character convolution with the three fixed translations. Inversion does not affect the bound. Monotonicity of \(r_2(t)\) follows since \(3r_2(t)\) is the expectation of \(4x^2-1\) under the even weight \(\cosh(tx)\); the log derivative \(x\tanh(tx)\) is also increasing in \(|x|\) and their covariance is nonnegative by independent copies. Use `AmplifyPrice` for the endpoint.
+
+With no shared vertex the product is \(\chi_p\chi_T^2\), where \(\chi_T^2=1+\chi_2(T)\). Use (1988) and \(\sqrt{1.125}<1.061\). With a shared vertex use the two holonomies based at it. The Haar projection onto the triangle character in its variable maps the basic space into multiples of \(\chi_p\), and the product \(\chi_p\chi_T\) realizes the unit vector for this projection. Indeed simultaneous conjugation leaves only the character after contraction in the triangle variable. For any unit vector of the basic space, fixing the square variable leaves a function of the triangle of second norm at most two by evaluation in the fundamental matrix-element space on the square. After multiplying by \(\chi_T\) the norm is at most four and only labels zero and two can remain in that variable. The conditional error beyond Haar therefore costs at most \(12(0.29)^3\) in the dual norm, proving (1996).
+
+**PROVED.** Each \(p\) excludes four of the 27 lines, leaving four perpendicular ones through its corners and 19 missing it. A further short term at this \(c\), \(D<10\), has \(D=8\) and \(|B|=2\). Indeed a single common edge would be a chord, and at \(|B|=2\) we need an outside path of length two between corners. Opposite corners have just the two other corners as common neighbors. For adjacent corners only the third point of their line works. Thus there are four paths and two orders, with parity sizes 3 and 5. For these take (1994) alone since their basic terms were included in (1982). For the 23 common triangles take both (1994) and (1996). After summing over the 81 choices of \(p\), using \(H_{\partial p}<0.45\), the total of these **additional** costs is
+\[
+                           <0.000312 .                              \tag{1997}
+\]
+This leaves paths of length three and the larger common parts for \(k=4\). For \(k\ge6,D<10\), the bracket in (1994) is bounded by \(0.0012\) at sizes \(3,3\) and \(0.121\) at \(3,5\) or \(4,4\), including the reversed orders. The guide is `scratch/fins_guide.py` and its log.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** All scalar tests for (1993)–(1997), with the two series tails bounded by the next term times the geometric factor. Files `scratch/Extensions.lean` and `scratch/Extensions.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.89 1.74 1.73. Command `~/.elan/bin/lean -j1 -M 4000 Extensions.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.Extensions.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+## Experiment CCXCIII · Count the short graphs without generating them
+
+**PROVED.** Let \(\mathcal C\) be the code of Eulerian subgraphs of \(K_3\square K_3\square K_3\) with even number of edges in each direction. Necessity of these conditions suffices for using it here. Write \(N_i\) for the number of elements with \(i\) edges. Then
+\[
+ \begin{array}{c|rrrrr}
+ i&4&6&8&10&12\\\hline
+ N_i&81&702&10449&138510&1804734
+ \end{array}                                                       \tag{1998}
+\]
+This supplies a completeness test for **any** classification on the primal graph. The calculation here sums over the dual code. It never enumerates simple cycles or splits into two temporal parities.
+
+### CCXCIII.1 The dual code
+
+**PROVED.** On every edge \(xy\) in direction \(i\), put the bit \(\eta_x+\eta_y+t_i\) with independent vertex bits and three direction bits, addition modulo two. These span the orthogonal space of \(\mathcal C\) since the defining tests are exactly their generators. The only redundancy is simultaneous spin flip, as can also be seen around the three odd lines through the origin, then by connectivity. For a dual word of weight \(d\) define \(K_m(d)\) by the coefficient of \(z^m\) in \((1+z)^{81-d}(1-z)^d\). Uniformly averaging this polynomial over the input bits gives \(\sum N_m z^m\) by orthogonality. The code with no direction bits set has a weight list \(W_0\) counting **all** vertex arrays including flips. Write \(W_1\) for a fixed single horizontal direction bit. The remaining one-bit choices give this same list by permutation, and complementing all edge bits gives the cases with two or three direction bits. For even \(m\), \(K_m(81-d)=K_m(d)\). Thus
+\[
+ 2^{29}N_m=\sum_d (W_0(d)+3W_1(d))K_m(d),\qquad
+ (l+1)K_{l+1}=(81-2d)K_l-(82-l)K_{l-1}.                           \tag{1999}
+\]
+For the recurrence multiply the derivative of the defining product by \(1-z^2\), with \(K_0=1,\ K_1=81-2d\).
+
+### CCXCIII.2 Three layers in one integer calculation
+
+**PROVED.** For direction choice \(t=0,1\) let \(h_t(s)\) be the horizontal weight on nine bits of a layer \(s\). The three lines of each type contribute either zero or two per line before the direction bit. Thus \(h_t\) has parity \(t\), and \(h_t\le15\). Use \(B=2^{30}\), vector \(v_s=B^{\lfloor h_t(s)/2\rfloor}\), and at each of nine sites the two-by-two matrix \(M_e\) with entries 1 at row and column both equal to \(e\), and \(B\) everywhere else. Then
+\[
+ \sum_s v_s v^\mathsf T\bigotimes_{i=0}^8 M_{s_i} v
+                  = \sum_{l=0}^{30} W_t(2l+3t)B^l .                \tag{2000}
+\]
+Indeed the three spins over a site give zero or two vertical disagreements. The omitted low horizontal bit per layer accounts for the shift \(3t\). The expression for fixed \(s\) is unchanged by any common permutation of the three rows, of the three columns, or the two spin names. These preserve the selected direction bit. To find representatives sort the three base-eight rows in increasing order from low to high, minimizing this code over the six permutations of the columns and the two spin names. The histogram of these 512 representatives is checked by 10-bit digits and has 18 occupied positions.
+
+In `DualWeightB` pack the vector \(v\) into 512 fields of \(30\cdot31\) bits each. The fold producing the layer reverses the state order, which leaves it unchanged since \(v_s=v_{511-s}\). In `update` the mask has alternating blocks of \(2^i\) fields set, starting at the low end by the geometric series identity. The low and high halves, aligned on the low positions, are the two inputs to \(M_{s_i}\); shifts by 30 multiply by \(B\). The output in the same two positions is exactly the matrix action. The middle field of the product with \(v\) is the desired scalar product, again by \(v_s=v_{511-s}\). No degree exceeds \(3\lfloor15/2\rfloor+9=30\). Even in other fields of that last convolution there are at most \(512^2\) summands per digit, and in the final sum at most \(2^{27}\). Thus there are no carries, including in intermediate partial applications. The two lists `p0,p1` with entries below \(B\) are verified by (2000), and `count` implements (1999) with integer division exact by the polynomial identity. This proves (1998) by the kernel tests.
+
+**CHECKED by this reader.** The guide `scratch/dual_weight.py` and its log gave candidate digits and representatives. Separately, `csupport.py` generated simple circuits and unions of circuits on the primal graph, and `cgroup.py` found candidate orbits. Their logs and `guide_c*.pkl` are exploratory. The dual and primal counts agree on 4 through 10. The guide enumeration alone is not a proof of coverage.
+
+
+**CHECKED by this reader, failed Lean draft.** Type inference chose a list of integers for the recurrence index, incompatible with List.range. Used explicit conversion in the replacement. No use of this draft. Files `scratch/DualWeight.lean` and `scratch/DualWeight.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.DualWeight.classes' does not depend on any axioms
+'R2456.DualWeight.packing' does not depend on any axioms
+'R2456.DualWeight.zero' depends on axioms: [propext]
+'R2456.DualWeight.one' depends on axioms: [propext]
+'R2456.DualWeight.short' depends on axioms: [sorryAx]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Three-layer integer identity, orbit histogram and (1998). Files `scratch/DualWeightB.lean` and `scratch/DualWeightB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.66 1.69 1.71. Command `~/.elan/bin/lean -j1 -M 4000 DualWeightB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DualWeightB.classes' does not depend on any axioms
+'R2456.DualWeightB.packing' does not depend on any axioms
+'R2456.DualWeightB.zero' depends on axioms: [propext]
+'R2456.DualWeightB.one' depends on axioms: [propext]
+'R2456.DualWeightB.short' does not depend on any axioms
+```
+
+
+## Experiment CCXCIV · Pair the common graph and only then sum over it
+
+**PROVED, statement.** In (1961) continue to omit \(K_E\), \(K_L\) against itself, and the terms already paid for in (1995) and (1997). For \(c\ne0\) denote by \(F_c\) a nonnegative cap on the remaining contribution at \(c\) **divided by** \(H_c\). Set the price zero if \(H_c=0\). Then prices may be chosen with
+\[
+   \sum_{|c|=4}H_c F_c<0.000892,\qquad
+             \sum_{6\le|c|\le10} F_c^2<144\cdot10^{-9}.             \tag{2001}
+\]
+The sums include arbitrarily large spin labels. Here are the details, first for general \(k\), then the additional information about small \(k\).
+
+### CCXCIV.1 Sum the peeled skeletons of (1981)
+
+**PROVED.** Use \(u=0.2064,\ q=0.04261>u^2,\ R=4.01,\ z=0.09,\ t=0.0076\) locally, \(w=0.02881\). In (1979) we have
+\[
+        p_{\rm oo}\le Ru^2,\qquad p_{\rm oe}\le zu,\qquad
+                   p_{\rm ee}\le t .                              \tag{2002}
+\]
+Indeed cap the tails of the sums of \(d_n r_n\) at odd \(n\ge3\) and even \(n\ge4\) by \(O=4(0.00304)/(1-1.5m)\), \(E=5(0.000257)/(1-1.5m)\), with \(m=1/100\) bounding \(r_{n+2}/r_n\) at \(n\ge3\) by the Bessel series. At output label zero sum the squares of the individual terms with the squared geometric ratio; for positive even output divide the product of sums by at least three. For odd output one, an input one must pair with **two** on the positive even side, so pay \((2u\cdot 3w+O(3w+E))/2\); for larger odd outputs the full product divided by four suffices. These are the tests in `ForestPrice`.
+
+For an edge set \(G\) write \(r(G)=|G|-|V(G)|+\#\mathrm{components}(G)\), using incident vertices only. In (1981) first take a maximal forest on \(B\), then extend to \(B\cup J\). For a fixed pair of parities extract \(u^k (u^2)^{|B|} R^{r(B)} H_c\). Each edge of \(J\) then costs \(z\) on \(c\) and \(t\) off \(c\), except for an additional factor at most \(1/3\) on its forest edges since \(w/z,w^2/t<1/3\). At least two thirds as many forest edges of \(J\) are present as there are new vertices in \(V(J)\setminus V(B)\). Indeed connected parts meeting \(V(B)\) require at least one new forest edge per new vertex. Other connected parts have at least three vertices by the absence of leaves, and lose just one edge from that count. Thus we can pay 0.49 per new vertex instead.
+
+For \(s\in\{0,2,4,6\}\) define
+\[
+ T_s=(1+z)^s(1+t)^{6-s},\quad
+ f_s^2=1+(0.49)^2(T_s-1-sz-(6-s)t),\qquad d_s=\sqrt{T_s}/f_s .
+\]
+An upper bound per pair is
+\[
+    H_c u^k\Big(\prod_x f_{s_x}\Big)
+          (u^2)^{|B|}R^{r(B)}\prod_{x\in V(B)}d_{s_x},
+      \qquad s_x=\deg_c(x).                                        \tag{2003}
+\]
+To see this, sum the binary choices on the edges of \(J\). Split each edge factor into two square roots at its ends. The vertex factors on new sites equal 1 for an empty set, zero for a singleton, and 0.49 otherwise. On old sites they are 1. Allow all six possible edges in the upper sum. The product of the second norms of the resulting vertex functions in counting measure bounds the sum, by eliminating each edge variable by Schwarz in its two endpoint factors and continuing. The norms on the new and old sites are \(f_s,\sqrt{T_s}\) respectively. This proves (2003).
+
+Set \(v=|V(c)|,\ h=k-v,\ p=\#\mathrm{components}(c),\ r=h+p\). The following prices work:
+\[
+ \begin{array}{c|rrr}
+ h&0&1&\ge2\\\hline
+ A&1.217&1.263&1.307\\
+ J_*&1.106&1.190&1.275
+ \end{array}\qquad
+ f_*=(1.00011)^{27-v}(1.00171)^v(1.008)^h .                        \tag{2004}
+\]
+Indeed \(h=\sum_{x\in V(c)}(s_x/2-1)\), so the three columns allow maximal degrees \(2,4,6\). The scalar checks imply \(\prod f_{s_x}\le f_*,\ d_{s_x}\le J_*<A,\ 1.34 d_{s_x}\le A^2\).
+
+### CCXCIV.2 Endpoints and pairings
+
+**PROVED.** Given \(c\) and \(B\) disjoint, a split into two Eulerian parities as in (1992) amounts to solving a binary incidence equation on \(c\) with prescribed odd vertex set \(\partial B\). Thus the latter must be in \(V(c)\) and have even size on each component. If so there are \(2^r\) solutions before the nonempty conditions. This follows by assigning arbitrary values off a spanning forest, then solving for its edges from the leaves. When \(B=\varnothing\), omit two solutions since a whole side would be empty. For \(B\ne\varnothing\) both sides are nonempty.
+
+Pair the incident edges of \(B\) at each vertex, leaving one unpaired edge at each odd vertex. At \(x\in V(B)\) let \(l_x=\lceil\deg_B(x)/2\rceil\). There are \((2l_x-1)!!\) choices there, including which one to leave if necessary. The decomposition gives unoriented open trails with distinct endpoints and unoriented cyclic trails, without backtracking even at cyclic joins. With \(b_0\) cyclic trails we have
+\[
+          r(B)\le b_0+\sum_{x\in V(B)}(l_x-1).
+\]
+Indeed \(r(B)\) minus the sum on the right is the number of components minus half the number of odd vertices. Each component without odd vertices has at least one cyclic trail. Divide the cost in (2003) by the number of pairings and sum over them. For \(l=1,2,3\), we have
+\[
+       \frac{R^{l-1}d_{s_x}}{(2l-1)!!}\le A^l
+\]
+by (2004), \(R/3,R^2/15<1.34\). Thus each open trail of length \(i\) costs at most \(Ay^i\), each closed one \(Ry^i\), where \(y=Aq\). These are the factors in addition to \(u^k f_*H_c\) and the count of solutions.
+
+The multiset of the unoriented trails determines the original edges and their pairings. Its members are distinct by edge disjointness. Therefore their upper sum is bounded coefficient by coefficient in total length by the exponential of the sum of single-trail prices: in the ordinary exponential series the orderings of distinct members cancel the factorial exactly. We may allow extra walks in the single-trail prices. In particular use
+\[
+ \tau=R\left(27y^3+81y^4+324y^5+1148y^6+5508y^7+
+       26366y^8+108405y^9+\frac{81\cdot5^8 y^{10}}{10(1-5y)}\right) \tag{2005}
+\]
+for closed trails by (1984) and `CubicWalk`. Each edge-simple cyclic trail gives \(2i\) distinct rooted directed words. For \(i\ge10\) pay \(27\cdot6\cdot5^{i-2}/(2i)\) possible words after division, since the closing edge is forced. We retained the same upper polynomial at every \(c\), regardless of the edges actually available.
+
+### CCXCIV.3 Path prices on the complement
+
+**PROVED.** Let \(P_i,O_i\) count nonbacktracking walks of length \(i=1,2\) on the graph with edges \(c\) removed, from \(V(c)\) to \(V(c)\), within the same component of \(c\) or between different components respectively, with reversal identified. Let \(N_i'\) count half the directed walks for \(3\le i\le6\), with the same endpoint requirement, including returns. They upper bound the open trails we need. When \(k=4\) remove four from \(N_3'\), the four return triangles perpendicular to the square at its corners. The two orientations per corner use no edge of the square. Every nonbacktracking walk with distinct endpoints gives a pair of directions. A return also comes in a pair since an equal reversal would immediately backtrack in the middle or have a loop edge. Abbreviate
+\[
+ \begin{split}
+   x=AyP_1,\quad z'=AyO_1,\quad X=Ay^2P_2,\quad Z'=Ay^2O_2,\qquad
+   L=\frac{8v\cdot5^5 A y^7}{1-5y},\\
+   e=\tau+L+x+z'+X+Z'+A\sum_{i=3}^6 N_i' y^i,\qquad
+   G=e^{\,e}-(z'+Z')(1+x+X+\tau).
+ \end{split}                                                       \tag{2006}
+\]
+Here \(e^{\,e}\) means the exponential of the scalar \(e\). At lengths \(i\ge7\) an open walk can start at any of \(v\) sites with at most four first choices, at most five per intermediate step and at most **five** for the last step from a fixed penultimate vertex. The factor four implicit in \(8v\) requires a further justification given immediately below.
+
+
+**PROVED, the end correction.** For \(4\le k\le10\) the bound \(L\) follows by Schwarz at **both ends**, not by imposing a fourth-choice limit at the last step. Let \(b_0=6v-2k\), and \(d_w\) be the number of remaining neighbors of \(w\) in \(V(c)\). We have \(\sum d_w=b_0,\ \sum\binom{d_w}2=P_2+O_2\). An adjacent pair in the full graph has one common neighbor and every pair has at most two. At least \(k\) of the pairs inside \(V(c)\) are adjacent. Further, the paths of two edges entirely in \(c\) through its vertices use at least \(\sum_x\binom{s_x}2\ge k\) of these common neighbors counted with their endpoint pair. Therefore
+\[
+ P_2+O_2\le v(v-1)-2k\le 15b_0/8.
+\]
+For the last step use \(8v^2-98v+14k\le0\), by convexity on \(4\le v\le10\) with \(k\le10\). Here \(v\ge4\) since the graph is simple and \(k\ge4\).
+
+On the remaining directed edges let \(N\) be nonbacktracking transition. Its operator norm is at most five by the row and column sums. The squared norm of the vector counting two-step starts in \(V(c)\) ending with a given directed edge is
+\[
+ \sum_w ((\deg(w)-2)d_w^2+d_w)\le 5b_0+8(P_2+O_2)\le20 b_0,
+\]
+by summing \((d_w-{\bf1}_{z\in V(c)})^2\) over remaining edges \(w\to z\); \(\deg\) here is remaining degree. The reversed end has the same norm. At length \(i\ge3\) the pair uses \(N^{i-3}\) between these vectors, with the center edge shared at length three. After dividing by two we therefore pay at most \(8v\cdot5^{i-2}\), proving the \(L\) term. No such refinement will be assumed for \(k>10\).
+
+**PROVED.** The subtraction in \(G\) uses the fact that exactly one cross-component path of length one or two, with no other path crossing between components, is impossible by evenness on the components of \(c\). In the expanded exponential we remove only its product with the empty term, one short internal path, or one closed trail. In particular we do **not** remove the product with an arbitrary longer path. All subtractions can be made as deletions of whole classes of formal monomials, whether or not the price used for a class included extra walks.
+
+For brevity put \(T=27Ry^3,\ U=Ay^3 N_3'\). Write \(G_k,W_k\) for the following modified prices. The final cap at \(c\) is
+\[
+                       F_c=2^r u^k f_* G_k + W_k .                 \tag{2007}
+\]
+* At \(k=4\), put
+  \(G_4=G-1-X-U-T,\quad W_4=2 f_* u^{10} J_*^4 N_3'\).
+  The only class is a square, with no chord. The \(B\)'s through size two and the triangles at size three have been treated. For a three-edge open trail use (2003) with \(r(B)=0\), at most four vertices, and the actual factor \(u^6\) for the common edges. This explains the deletion of \(U\) and its replacement by \(W_4\).
+* At \(k=6\) take
+\[
+ \begin{split}
+ G_6={}&G-1-x-X-(x^2+(z')^2)/2-T\\
+   &+q^2\!\left(P_2 J_*^3+
+          \left(\binom{P_1}2+\binom{O_1}2\right)J_*^4\right)
+       +27 R(qJ_*)^3 ,\\
+ W_6={}&2\left(0.0012 u^6{\bf1}_{r=2}+0.121 u^8 P_1\right).
+ \end{split}
+\]
+  We defer \(B\) of sizes zero and one to \(W_6\). For size two every graph is a path or two disjoint edges. In the path case its endpoints are in one component. In the edge case use two different internal edges or two different crossing edges. The case \(xz'\) was already subtracted in (2006). These graphs are forests so (2003) gives the replacement at degree two. Likewise replace the single closed trail of length three by a line with at most three actual vertices and cycle rank one.
+* At \(k=8\), take \(G_8=G-1-x+q P_1 J_*^2,\ W_8=2(0.121)u^8{\bf1}_{r=2}\). For one common edge use the two endpoints in (2003). Only an internal edge works.
+* At \(k=10\) take \(G_{10}=G-2/2^r,\ W_{10}=0\), just removing the two inadmissible splits at empty \(B\).
+
+To verify \(W_6,W_8\), the short classifications below give \(r\le2\) at both sizes. At \(k=6\) every vertex has degree two. Thus at \(B=\varnothing\), in either size there are just two admissible orders if \(r=2\), and none otherwise. At \(k=6,|B|=1\), \(P_1\) has endpoints in a simple component. If two components occur they are triangles, which have no chords, so only a single component contributes and each such chord has the two orders. At \(D=6,8\) each individual nonempty Eulerian parity has size at most five, hence is a single simple circuit by cycle decomposition. Basic against basic has been paid for in (1982). For the remaining labels use exactly the two caps after (1997). This completes the derivation of the prices.
+
+### CCXCIV.4 Certifying the primal list and all its prices
+
+**PROVED.** These are the conventions and justification for `SquareOrbitB`, `HexOrbits`, `OctOrbits` and `DecOrbitsA` through `DecOrbitsG`. The input per class is a candidate least code, a list of edge indices, an orbit size, ten statistics, and a cap in units of \(10^{-12}\). The checks are on the whole listed graph, not one signature of the graph.
+1. Number vertices in base three, coordinate zero least significant. Edge \(3n+i\) is on the line in direction \(i\) through \(n\) and **misses** \(n\). Its endpoints result from adding 1 and 2 modulo three to that trit. Ordered distinct indices in range encode a graph by the sum of the corresponding powers of two. The XOR in `synd` checks evenness at each endpoint and in each of the three directions.
+2. The group has size \(6^4=1296\) from coordinate permutations and three independent permutations of the trit values. To send an edge to index zero, send its missing point to zero by tritwise subtraction and its axis to the first axis by cyclic permutation (`rel`). Choose any sign changes of the trits, then optionally swap the last two axes (`orbitIndex`). These are all sixteen maps for that edge since a permutation of three symbols fixing zero is a sign. Pack their images into 16 consecutive 81-bit words (`many`); adding over edges has no carries since all maps are bijections. The checked candidate graph has index zero occupied through this test: a positive multiplicity means some normalized image equals the candidate. The check rejects any smaller image by charging 10000, and otherwise counts the maps preserving it. Each such map arises once since the preimage of edge zero is unique. Thus the multiplicity is exactly the stabilizer order. The minimum among the images **rooted this way** suffices for comparing classes, since any two isomorphic graphs have the same set of images containing edge zero. We do not require that an unrooted minimum contain edge zero. The tests check the stabilizer times the claimed size, strict ordering of the class minima, and the sums of sizes. `OrbitSummary` checks the boundaries between batches. The totals exhaust (1998).
+3. In `stat`, `merge` unites the components hit by the next edge and keeps the rest. The components are disjoint sets, stored as 1 in fields of 20 bits at occupied vertices. Thus `x` is their union. The ten statistics are \(v,p,P_1,O_1,P_2,O_2\) and the four half-counts before the four-return correction at \(k=4\). To check the path counts on the remaining graph let \(A_0,D_0\) be its adjacency and degree matrices. Start with the indicator \(w_0\) of the target vertex set. Then
+\[
+  w_1=A_0 w_0,\quad w_2=A_0 w_1-D_0 w_0,\qquad
+  w_l=A_0w_{l-1}-(D_0-I)w_{l-2}\quad(l\ge3).
+\]
+  This counts nonbacktracking walks ending in the target set, by removing an initial reversal. At length two any edge out can be reversed, while at longer lengths one must exclude the first edge of the following walk. `lines` sums a three-point line into its position of trit zero by masks, copies against the three trits, and subtracts the input. `removeLinks` subtracts precisely the omitted neighbor or degree contributions. `both` masks to the required starts, sums the fields by reduction modulo \(2^{20}-1\), and halves. For lengths one and two the within-component counts sum the same computation over the separate components. These operations are exact: each start field at positive length \(l\le6\) is bounded on the full graph by \(6\cdot5^{l-1}\), and the total over selected starts is at most \(10\cdot4\cdot5^5\). Even the unreduced step sums and added two-step corrections before subtracting degrees fit in a field. All subtractions in the recurrence leave nonnegative entries. The indicator union also sums without carries. `okFact` checks the restrictions on \(v,r\) used in (2007).
+4. The `score` check uses (2004)–(2007) literally, with \(\exp e\) bounded by its terms through degree eight plus \(e^9/(9!(1-e/10))\) at checked \(0\le e<10\). The missing single path of length one on a square and the count \(20-4=16\) at length three are reflected in the statistics. For the square the cap is \(24444944/10^{12}\). For lengths six through ten sum the squared caps times the orbit sizes. The integer sums divided by \(10^{24}\) give the second inequality in (2001) by `OrbitSummary`. Multiply the square cap by \(81(0.45)\) for the first. The amount in (1997) is separate.
+
+**CHECKED by this reader, reproduction and a failed shortcut.** The guides `scratch/cfbound.py` and `cprice_guide.py` used truncated path lists; their first exponential formula discards a single short cross-component path **even if a longer path also crosses**, so that particular expression is unsafe. I used (2006) instead and proved the two-ended estimate for \(L\). The guide `orbit_bound.py` wrote `guide_orbits.json`. The generator `orbit_kernel.py` used `orbit_proof.txt` and that list to emit the independent input assertions, including per-class rounded-up price candidates. See their like-named logs, `orbit_kernel_S.log`, `orbit_kernel_D.log`, the individual Lean inputs and receipts. The graph proof does not assume that the generator found all classes or that its rounding was correct.
+
+
+**CHECKED by this reader, failed Lean draft.** I used a reserved Lean keyword for the subtraction of removed edges. Changed the identifier in the replacement. No use of this draft. Files `scratch/SquareOrbit.lean` and `scratch/SquareOrbit.log`. Verbatim `#print axioms` lines, including Lean’s placeholder after error, follow.
+
+```text
+'R2456.SquareOrbit.geom' depends on axioms: [propext, sorryAx]
+'R2456.SquareOrbit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The constants of (2002)–(2006). Files `scratch/ForestPrice.lean` and `scratch/ForestPrice.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.16 1.85 1.77. Command `~/.elan/bin/lean -j1 -M 4000 ForestPrice.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.ForestPrice.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ForestPrice.walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The end correction at k through ten. Files `scratch/EndpointSquare.lean` and `scratch/EndpointSquare.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.75 1.82 1.77. Command `~/.elan/bin/lean -j1 -M 4000 EndpointSquare.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.EndpointSquare.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices for the square. Files `scratch/SquareOrbitB.lean` and `scratch/SquareOrbitB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.94 1.80 1.75. Command `~/.elan/bin/lean -j1 -M 4000 SquareOrbitB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SquareOrbitB.geom' depends on axioms: [propext]
+'R2456.SquareOrbitB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at six. Files `scratch/HexOrbits.lean` and `scratch/HexOrbits.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.94 1.80 1.75. Command `~/.elan/bin/lean -j1 -M 4000 HexOrbits.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.HexOrbits.geom' depends on axioms: [propext]
+'R2456.HexOrbits.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at eight. Files `scratch/OctOrbits.lean` and `scratch/OctOrbits.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.94 1.81 1.75. Command `~/.elan/bin/lean -j1 -M 4000 OctOrbits.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.OctOrbits.geom' depends on axioms: [propext]
+'R2456.OctOrbits.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch A. Files `scratch/DecOrbitsA.lean` and `scratch/DecOrbitsA.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.81 1.78 1.74. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsA.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsA.geom' depends on axioms: [propext]
+'R2456.DecOrbitsA.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch B. Files `scratch/DecOrbitsB.lean` and `scratch/DecOrbitsB.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.81 1.78 1.74. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsB.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsB.geom' depends on axioms: [propext]
+'R2456.DecOrbitsB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch C. Files `scratch/DecOrbitsC.lean` and `scratch/DecOrbitsC.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.92 1.80 1.75. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsC.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsC.geom' depends on axioms: [propext]
+'R2456.DecOrbitsC.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch D. Files `scratch/DecOrbitsD.lean` and `scratch/DecOrbitsD.log`. The remote and local SHA-256 agreed. Preflight reported 81% free and load averages 1.84 1.79 1.75. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsD.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsD.geom' depends on axioms: [propext]
+'R2456.DecOrbitsD.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch E. Files `scratch/DecOrbitsE.lean` and `scratch/DecOrbitsE.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.77 1.78 1.74. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsE.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsE.geom' depends on axioms: [propext]
+'R2456.DecOrbitsE.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch F. Files `scratch/DecOrbitsF.lean` and `scratch/DecOrbitsF.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.71 1.76 1.74. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsF.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsF.geom' depends on axioms: [propext]
+'R2456.DecOrbitsF.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Geometry and prices at ten, batch G. Files `scratch/DecOrbitsG.lean` and `scratch/DecOrbitsG.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.53 1.72 1.72. Command `~/.elan/bin/lean -j1 -M 4000 DecOrbitsG.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.DecOrbitsG.geom' depends on axioms: [propext]
+'R2456.DecOrbitsG.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The arithmetic combining the batches in (2001). Files `scratch/OrbitSummary.lean` and `scratch/OrbitSummary.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 2.08 1.86 1.78. Command `~/.elan/bin/lean -j1 -M 4000 OrbitSummary.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.OrbitSummary.packing' does not depend on any axioms
+'R2456.OrbitSummary.separated' does not depend on any axioms
+'R2456.OrbitSummary.costs' does not depend on any axioms
+```
+
+
+## Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\)
+
+**PROVED by hand, unreviewed.** Let \(Z\) be the isotropic SU(2) Wilson partition function with normalized Haar links, plaquette exponent \(\beta\,\mathrm{tr}(U_p)/2\), periodic boundary conditions and every positively based plaquette included once. No seam is deleted. With \(S\) as in CCLXXXVI, at **\(\beta=17/20\)** I obtain
+\[
+ \boxed{\displaystyle
+   S(2;3^3)<0.00813,\qquad S(16;32^3)\le1/200,\qquad
+    0\le\log\frac{Z(16;32^3)^2}{Z(32;32^3)}\le1/100 .}              \tag{2008}
+\]
+The final two inequalities hold also with \(16,32\) replaced by \(32,64\). This bypasses the uniform test (T) at the level of a finite bare fold. I neither prove (T) nor use it. The estimates below finish the upper sum starting with (1960). Only the finite arithmetic and list checks are kernel results.
+
+### CCXCV.1 The high parity tail
+
+**PROVED.** Keep the notation of CCXCIV. I claim that
+\[
+                    \sum_{k\ge12}\sum_{|c|=k} F_c^2
+                      < 67\cdot10^{-9}.                            \tag{2009}
+\]
+Use \(A=1.307\) for all \(c\) in this tail, \(y=Aq\). Let \(m(v)\) be an upper bound for the number of internal edges of any \(v\) vertices of the cubic graph. Take the list `box` of `Crowding`. Indeed in one dimension the counts at sizes \(0,1,2,3\) are \(0,0,1,3\). At the next dimension take the three slice sizes \(i\ge j\ge l\); add the corresponding three old bounds and at most \(j+2l\) edges between slices, since the latter are bounded by the smaller slice in each pair. The code checks this recursion twice for all ordered sizes. We also always have \(m(v)\le3v\) as a separate upper bound by degree, whether or not the list is used.
+
+Put \(b_0=6v-2k\). There are \(a_1\le m(v)-k\) single-edge paths available on the complement between sites of \(V(c)\). For length two, with \(d_w\) as in CCXCIV.3, we have \(d_w\le4\) on \(V(c)\), \(d_w\le6\) outside and \(\sum_{w\in V(c)} d_w=2a_1\). Thus \(\sum\binom{d_w}2\le (5/2)b_0-2a_1\). For every length \(i\ge3\) take the full \(b_0\,5^{i-1}/2\) choices. The pairing argument of CCXCIV.2 now gives
+\[
+ \begin{split}
+ e_k(v)&=\tau+A\left((y-2y^2)(m(v)-k)+\frac{5y^2 b_0}{2(1-5y)}\right),\\
+ F_c^2&\le 4^{r(c)}q^k f_*^2\exp(2 e_k(v)).
+ \end{split}                                                       \tag{2010}
+\]
+Here \(e_k(v)\) is the upper exponent and \(\tau\) is (2005). We need no subtractions at all in this tail.
+
+This time pair **the edges of \(c\)**. Each vertex of degree \(2l\) has \((2l-1)!!\ge3^{l-1}\) pairings, \(1\le l\le3\). Each decomposition gives at least one cyclic trail per component. Hence
+\[
+       4^{r(c)}
+          \le(4/3)^{k-v}\sum_{\rm pairings}4^{\#\mathrm{trails}} .
+\]
+To retain the even directional counts, give every edge in direction \(i\) a common sign \(\sigma_i\) and average over all eight choices. Let \(N_\sigma\) be the nonbacktracking matrix on directed edges with each column multiplied by the sign of that edge. Define
+\[
+ \mathcal D(x)=\frac18\sum_{\sigma}\det(I-xN_\sigma)^{-2}
+         =\sum_{k\ge0}d_k x^k .
+\]
+For each \(k\), \(d_k\) bounds the sum of the last pairing sums over all \(c\in\mathcal C\) of that size. Use the exponential proof of (1984): each edge-simple cyclic trail receives a 4 and the product of its signs. A multiset of edge-disjoint trails encodes the graph and the pairing at every vertex. Other terms in the exponential, including all repeated walks, have nonnegative weights **after** averaging, since each monomial in signs averages to zero or one. This also gives \(0\le d_k\le [x^k]\det(I-xN)^{-2}\).
+
+**PROVED.** For even \(k\) only the determinants with zero or one negative direction need be computed, with weights \(1/4,3/4\), since simultaneous sign change is \(x\mapsto -x\). In (1984) the signed reversal still squares to one and the two opposite signs multiply to one. More explicitly, if \(D\) is the diagonal sign on arcs, extract \(I+xJD\) from \(I-x(TS^\mathsf{T}-J)D\). Then \(S^\mathsf{T}DT\) is signed adjacency, and \(S^\mathsf{T}DJDT=6I\). The determinant of the extracted factor is unchanged by the signs. With one direction negative, sum two copies of \(2,-1,-1\) and subtract the third. This gives \(5,2,-1,-4\) of multiplicities \(2,9,12,4\). The numbers used below are
+\[
+ \begin{array}{c|rrrrr}
+ k&12&14&16&18&20\\\hline
+ d_k&78234957&2037721860&52705291005&1395215107416&36979926365934\\
+ B_k&21&39&92&285&530
+ \end{array}                                                       \tag{2011}
+\]
+Here \(B_k\) bounds \((4/3)^{k-v} f_*^2\exp(2 e_k(v))\) for all possible \(v\). In `SignedWalk`, `trace` uses the two-root recurrence of `CubicWalk`. The coefficients \(c_n\) of each inverse squared determinant are produced in reverse order from \(c_0=1\) by \(n c_n=2\sum_{i=1}^n\mathrm{Tr}(N_\sigma^i)c_{n-i}\), by logarithmic differentiation. Integer division is exact since the determinant is integral with unit constant term. `Crowding` checks \(B_k\) for \(v\le k\) having \(m(v)\ge k\) by the same series cap as `score`, applied at \(e_k(v)/4\) and raised to power eight. Thus the sum here through 20 is less than \(65\cdot10^{-9}\).
+
+For \(k\ge22\) take \(m(v)=3v\) in (2010). The exponent is at most \(0.023+M(3v-k)\) with \(M=0.093\) by `Crowding.long`. Replace \(f_0\) in the bound (2004) by the larger \(1.00171\). In the resulting bound for \(B_k\), increasing \(v\) by one multiplies by \((3/4)\exp(6M)/(1.008)^2>1\), so use \(v=k\), even when this exceeds 27. We get
+\[
+    B_k\le (1.00171)^{54}\exp(0.046)\exp(4Mk)
+                           <1.16(1.46)^k.
+\]
+Bound the remaining sum by \(1.16(1.46 q/0.18)^{22}\det(I-0.18N)^{-2}\), using positivity and the unsigned determinant at \(0.18<1/5\). This costs less than \(2\cdot10^{-9}\), proving (2009).
+
+### CCXCV.2 Assembly without a pointwise estimate
+
+**PROVED.** Denote the nonconstant kernel with all-even labels removed by \(K'=K-K_E\). It contains every short block of \(K_L\). The mean of each Haar block is nonnegative under the two independent spatial Wilson samples, so we can subtract at least \((\mathbb E K_L)^2\) in the variance of \(K'\). In (1961) for \(K'\), every remaining squared coefficient has nonnegative weight. Use (1982) for both blocks short, (1995) for the rest at zero, (1997) and (2001) at size four, and the combined inequality of (1989) for sizes six and above, with (2001),(2009). There is no parity of size two. These cases exhaust (1992). We obtain
+\[
+ \begin{split}
+ \mathrm{Var}(K')
+    &<0.003317+0.000219+0.000312+0.000892
+                        +7.9\sqrt{211\cdot10^{-9}} < (0.0915)^2,\\
+ S(2;3^3)&\le\frac{\mathrm{Var}(K)}{M^2}
+       < \frac{(0.0915+0.00069)^2}{(1.0228)^2}<0.00813 .
+ \end{split}                                                       \tag{2012}
+\]
+In the last line \(M\) is again the mean in (1960). The centered norm of the even contribution is bounded by its uncentered norm (1983), so ordinary triangle inequality suffices. No independence of the block contributions is assumed.
+
+Now use (1957)–(1958) on the route
+\[
+   (2,3),(2,4),(3,5),(4,6),(5,8),(6,10),(8,13),(10,16),
+                      (13,20),(16,25),(16,32)
+\]
+with exactly the convention and integer tests of CCLXXXVI.1. The last cap in `SeedOne` is \(48862906/10^{10}\le1/200\). Use (1959) to get (2008), and for the second pair of lengths use the previously checked route from \(0.0085\) since \(0.00813<0.0085\). All scalar normalizations per unit volume cancel in the fold. In particular (2008) is an inequality on the **original** plaquette weights even though some of the auxiliary inequalities use normalized characters.
+
+**ARGUED, scope.** This is a test of method transfer at a specified strong coupling. The arithmetic papers suggested changing the auxiliary object while holding the desired output fixed. Here it was possible to change the period, include very short windings, and count what was needed by two dual descriptions. No estimate on the bare Wilson action at the couplings of a continuum limit follows merely from this calculation. In particular the physical entrance condition in the lane contract has not been proved. The proof is new work in this report, subject to review of the hand steps, not a claim of priority or a change to the team's official record.
+
+**CHECKED by this reader.** `scratch/tail_temp.py` and `seed_one.py` with their logs give exploratory prices and proposed moves. The finite tests are below.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The signed coefficients of (2011). Files `scratch/SignedWalk.lean` and `scratch/SignedWalk.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.53 1.69 1.72. Command `~/.elan/bin/lean -j1 -M 4000 SignedWalk.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SignedWalk.spectrum' does not depend on any axioms
+'R2456.SignedWalk.counts' depends on axioms: [propext]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The slice maxima, price bounds and tail in (2009). Files `scratch/Crowding.lean` and `scratch/Crowding.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.44 1.65 1.70. Command `~/.elan/bin/lean -j1 -M 4000 Crowding.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.Crowding.geometry' depends on axioms: [propext]
+'R2456.Crowding.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Crowding.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** The remaining monotonicity check and (2012). Files `scratch/SeedTotal.lean` and `scratch/SeedTotal.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.51 1.63 1.69. Command `~/.elan/bin/lean -j1 -M 4000 SeedTotal.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedTotal.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** All integer comparisons on the route to (16,32). Files `scratch/SeedOne.lean` and `scratch/SeedOne.log`. The remote and local SHA-256 agreed. Preflight reported 80% free and load averages 1.63 1.66 1.70. Command `~/.elan/bin/lean -j1 -M 4000 SeedOne.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.SeedOne.step0' does not depend on any axioms
+'R2456.SeedOne.step1' does not depend on any axioms
+'R2456.SeedOne.step2' does not depend on any axioms
+'R2456.SeedOne.step3' does not depend on any axioms
+'R2456.SeedOne.step4' does not depend on any axioms
+'R2456.SeedOne.step5' does not depend on any axioms
+'R2456.SeedOne.step6' does not depend on any axioms
+'R2456.SeedOne.step7' does not depend on any axioms
+'R2456.SeedOne.step8' does not depend on any axioms
+'R2456.SeedOne.step9' does not depend on any axioms
+'R2456.SeedOne.terminal' does not depend on any axioms
+```
+
+RESULT: Hand proof of the finite SU(2) Wilson seed (2008) at 17/20 via (2012), with arithmetic checked in Lean. No side-eight uniform slice proof, no solution of Jaffe–Witten. The first missing step on this path is control of an analogous seed at bounded physical scale on the actual weak-coupling family. The independent continuum criteria (1698), (1822), (1855), (1909) remain conditional on existence, ultraviolet identification and dynamical estimates.

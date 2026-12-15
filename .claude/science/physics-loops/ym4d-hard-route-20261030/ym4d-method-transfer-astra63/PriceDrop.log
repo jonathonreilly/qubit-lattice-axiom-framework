@@ -1,0 +1,6 @@
+Free 80%; load 2.04 1.76 1.74
+dae4f97eae4f07ae1e4709264298764bd15ebd67bf9f129d3ffab1b13d6e4cd4  PriceDrop.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PriceDrop.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PriceDrop.tail' depends on axioms: [propext, Classical.choice, Quot.sound]

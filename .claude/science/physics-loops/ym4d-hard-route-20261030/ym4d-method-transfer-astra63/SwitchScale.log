@@ -1,0 +1,4 @@
+Free 67%; load 1.40 1.57 1.61
+5d630b32ce0bf7b97816114673fa13e2fb129d4277534ddfbee976fa433f62e6  SwitchScale.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SwitchScale.rate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+Free 81%; load 1.78 1.61 1.59
+747276e23a1e094818b5379e73ca12dbaa3b766447636a42326210f8dfb44008  AxisShift.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.AxisShift.logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift1_800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift1_850' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift1_900' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_650' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_750' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift2_900' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_520' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_550' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_625' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_650' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AxisShift.Shift3_750' depends on axioms: [propext, Classical.choice, Quot.sound]

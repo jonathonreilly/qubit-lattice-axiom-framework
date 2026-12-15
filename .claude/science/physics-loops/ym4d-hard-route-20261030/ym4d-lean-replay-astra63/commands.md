@@ -33092,3 +33092,4505 @@ Only the file-backed retry test will use these paging thresholds.
 
 [exit 0]
 ```
+
+
+
+```text
+$ tail -n 7 _out/build-paged-Lumos-1.log
+working set rss=2361 MiB after 48 paging cycles
+working set rss=2394 MiB after 48 paging cycles
+working set rss=2425 MiB after 48 paging cycles
+paging 49, 221 blocks, 2450 to 1926 MiB in 428 ms, offset 512 MiB
+working set rss=1926 MiB after 49 paging cycles
+working set rss=1987 MiB after 49 paging cycles
+working set rss=2036 MiB after 49 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 3 _out/build-paged-Lumos-1.log
+working set rss=2137 MiB after 50 paging cycles
+working set rss=2176 MiB after 50 paging cycles
+working set rss=2215 MiB after 50 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ vm_stat | grep -E 'free:|inactive:|compressor:|Swapouts|Pageins'
+Pages free:                                     4124.
+Pages inactive:                               364046.
+Pages stored in compressor:                   591268.
+Pages occupied by compressor:                 134854.
+Pageins:                                   406659218.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ rg '^paging ' _out/build-paged-Lumos-1.log | tail -n 12
+paging 39, 11 blocks, 2451 to 1920 MiB in 568 ms, offset 2176 MiB
+paging 40, 11 blocks, 2450 to 1921 MiB in 1086 ms, offset 2880 MiB
+paging 41, 221 blocks, 2450 to 1935 MiB in 367 ms, offset 640 MiB
+paging 42, 12 blocks, 2450 to 1921 MiB in 309 ms, offset 1408 MiB
+paging 43, 11 blocks, 2450 to 1939 MiB in 709 ms, offset 2112 MiB
+paging 44, 11 blocks, 2450 to 1945 MiB in 374 ms, offset 2816 MiB
+paging 45, 221 blocks, 2450 to 1929 MiB in 540 ms, offset 576 MiB
+paging 46, 11 blocks, 2450 to 1925 MiB in 381 ms, offset 1280 MiB
+paging 47, 11 blocks, 2450 to 1940 MiB in 296 ms, offset 1984 MiB
+paging 48, 12 blocks, 2450 to 1911 MiB in 282 ms, offset 2752 MiB
+paging 49, 221 blocks, 2450 to 1926 MiB in 428 ms, offset 512 MiB
+paging 50, 11 blocks, 2450 to 1925 MiB in 583 ms, offset 1216 MiB
+
+[exit 0]
+```
+
+
+
+```sh
+mkdir -p _out/paged3 && cp _out/paged2/{Driver.lean,io.c,pages.c,compile.sh} _out/paged3/
+python3 - <<'PY'
+from pathlib import Path
+p=Path('_out/paged3')
+f=p/'compile.sh'
+f.write_text(f.read_text().replace('_out/paged2"','_out/paged3"'))
+f=p/'io.c'
+s=f.read_text().replace('static unsigned char* create_arena','static int backing;\nstatic unsigned char *origin;\nstatic unsigned char* create_arena')
+s=s.replace('  if(close(fd)!=0) abort();','  backing=fd; origin=b;')
+s=s[:s.index('#ifdef IO_TEST')]+'''/* Flush to the same temporary file, then reconnect the same range to that
+   file. This retains the ordinary reclaimable file cache. */
+static int writeback(unsigned char *b,size_t size){
+  if(msync(b,size,MS_ASYNC)!=0) return -1;
+  off_t off=(off_t)(b-origin);
+  if(mmap(b,size,PROT_READ|PROT_WRITE,MAP_FIXED|MAP_SHARED,backing,off)!=b)return -1;
+  return 0;
+}
+#ifdef IO_TEST
+int main(void){
+  size_t size=128*MB;
+  unsigned char *b=create_arena(size);
+  printf("base rss %zu MiB\\n",getrss());
+  for(int j=0;j<6;j++){
+    for(size_t i=0;i<size/8;i++)((uint64_t*)b)[i]=i*137+j;
+    size_t start=getrss();
+    uint64_t t=ms();
+    if(writeback(b,size)!=0){perror("writeback");return 2;}
+    printf("rss %zu -> %zu MiB in %llu ms\\n",start,getrss(),(unsigned long long)(ms()-t));
+    t=ms();
+    for(size_t i=0;i<size/8;i++)if(((uint64_t*)b)[i]!=i*137+j){fprintf(stderr,"bad bytes at %zu\\n",i);return 3;}
+    printf("readback in %llu ms\\n",(unsigned long long)(ms()-t));
+  }
+  printf("All data comparisons succeeded\\n");
+  if(munmap(b,size)!=0||close(backing)!=0)return 4;
+  return 0;
+}
+#endif
+'''
+f.write_text(s)
+f=p/'pages.c'
+s=f.read_text().replace('msync(arena+at,block,MS_ASYNC|MS_INVALIDATE)','writeback(arena+at,block)').replace('The only data operation after allocation is ordinary POSIX msync.', 'Use msync and remap the same file and offset, preserving all data.')
+f.write_text(s)
+PY
+/usr/bin/cc -O3 -Wall -DIO_TEST -o _out/paged3/IOTest _out/paged3/io.c && _out/paged3/IOTest
+```
+
+[Full output](build-paging-io-test-3.log)
+
+`build-paging-io-test-3.log` finished with exit status 0.
+
+
+
+```sh
+cat > _out/paged3/concurrent.c <<'C'
+#include "io.c"
+#include <pthread.h>
+#include <stdatomic.h>
+#define LEN (32*MB)
+static _Atomic int go=1;
+static volatile uint64_t* data;
+static uint64_t passes[2];
+static void *test(void* a) {
+  size_t j=(size_t)a;
+  uint64_t t=1;
+  while(atomic_load(&go)) {
+    for(size_t i=j;i<LEN/8;i+=2) {
+      if(data[i]!=t-1)abort();
+      data[i]=t;
+    }
+    ++t;
+  }
+  passes[j]=t-1;
+  return 0;
+}
+int main(void){
+  unsigned char *b=create_arena(LEN);
+  data=(uint64_t*)b;
+  pthread_t a,c;
+  if(pthread_create(&a,NULL,test,(void*)0)||pthread_create(&c,NULL,test,(void*)1))return 1;
+  for(int i=0;i<12;i++){
+    if(writeback(b,LEN)!=0){perror("writeback");return 2;}
+  }
+  atomic_store(&go,0);
+  if(pthread_join(a,NULL)||pthread_join(c,NULL))return 3;
+  for(size_t i=0;i<LEN/8;i++)if(data[i]!=passes[i%2])return 4;
+  printf("All bytes of two disjoint writers after 12 remaps agree. Completed sweeps %llu %llu. RSS %zu MiB, time %llu ms\n",(unsigned long long)passes[0],(unsigned long long)passes[1],getrss(),(unsigned long long)ms());
+  if(munmap(b,LEN)!=0||close(backing)!=0)return 5;
+  return 0;
+}
+C
+/usr/bin/cc -O3 -Wall -o _out/paged3/ConcurrentTest _out/paged3/concurrent.c && _out/paged3/ConcurrentTest
+```
+
+[Full output](build-paging-io-test-4.log)
+
+`build-paging-io-test-4.log` finished with exit status 0.
+
+
+
+```text
+$ tail -n 5 _out/build-paged-Lumos-1.log
+working set rss=2203 MiB after 53 paging cycles
+working set rss=2238 MiB after 53 paging cycles
+working set rss=2276 MiB after 53 paging cycles
+working set rss=2311 MiB after 53 paging cycles
+working set rss=2339 MiB after 53 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+import fcntl,struct,ctypes as c,os
+from pathlib import Path
+layout='qqihh'
+with Path('_tmp/lean.lock').open('a') as f:
+ result=fcntl.fcntl(f,fcntl.F_GETLK,struct.pack(layout,0,0,0,fcntl.F_WRLCK,0))
+ start,size,pid,typ,origin=struct.unpack(layout,result)
+ print('serial lock owner',pid,'lock type',typ)
+ if pid>0:
+  lib=c.CDLL('/usr/lib/libproc.dylib',use_errno=True)
+  kids=(c.c_int*4)()
+  n=lib.proc_listchildpids(pid,kids,c.sizeof(kids))
+  for k in kids:
+   if k<=0:continue
+   name=c.create_string_buffer(4096)
+   if lib.proc_pidpath(k,name,c.sizeof(name))>0:
+    print('job child',k,Path(os.fsdecode(name.value)).name)
+PY
+serial lock owner -1 lock type 3
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'proc_listpidspath|PROC_ALL_PIDS|PROC_LISTPIDSPATH' "$(xcrun --show-sdk-path)"/usr/include/{libproc.h,sys/proc_info.h} | sed 's|.*include/||' | head -n 12
+libproc.h:47: *       @define PROC_LISTPIDSPATH_PATH_IS_VOLUME
+libproc.h:52:#define PROC_LISTPIDSPATH_PATH_IS_VOLUME        1
+libproc.h:56: *       @define PROC_LISTPIDSPATH_EXCLUDE_EVTONLY
+libproc.h:61:#define PROC_LISTPIDSPATH_EXCLUDE_EVTONLY       2
+libproc.h:67: *       @function proc_listpidspath
+libproc.h:85:int     proc_listpidspath(uint32_t      type,
+sys/proc_info.h:51:#define PROC_ALL_PIDS           1
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged-Lumos-1.log
+working set rss=2319 MiB after 54 paging cycles
+working set rss=2351 MiB after 54 paging cycles
+working set rss=2381 MiB after 54 paging cycles
+working set rss=2410 MiB after 54 paging cycles
+working set rss=2436 MiB after 54 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '66,93p' "$(xcrun --show-sdk-path)"/usr/include/libproc.h
+/*!
+ *       @function proc_listpidspath
+ *       @discussion A function which will search through the current
+ *               processes looking for open file references which match
+ *               a specified path or volume.
+ *       @param type types of processes to be searched (see proc_listpids)
+ *       @param typeinfo adjunct information for type
+ *       @param path file or volume path
+ *       @param pathflags flags to control which files should be considered
+ *               during the process search.
+ *       @param buffer a C array of int-sized values to be filled with
+ *               process identifiers that hold an open file reference
+ *               matching the specified path or volume.  Pass NULL to
+ *               obtain the minimum buffer size needed to hold the
+ *               currently active processes.
+ *       @param buffersize the size (in bytes) of the provided buffer.
+ *       @result the number of bytes of data returned in the provided buffer;
+ *               -1 if an error was encountered;
+ */
+int     proc_listpidspath(uint32_t      type,
+    uint32_t      typeinfo,
+    const char    *path,
+    uint32_t      pathflags,
+    void          *buffer,
+    int           buffersize) __OSX_AVAILABLE_STARTING(__MAC_10_5, __IPHONE_2_0);
+
+int proc_listpids(uint32_t type, uint32_t typeinfo, void *buffer, int buffersize) __OSX_AVAILABLE_STARTING(__MAC_10_5, __IPHONE_2_0);
+int proc_listallpids(void * buffer, int buffersize) __OSX_AVAILABLE_STARTING(__MAC_10_7, __IPHONE_4_1);
+
+[exit 0]
+```
+
+
+
+```text
+$ cat > _out/paged/inspect.py <<'PY'
+"""Look only at the test program launched with our Lumos log open."""
+from pathlib import Path
+import ctypes as c,os
+p=Path(__file__).resolve().parent
+log=p.parent/'build-paged-Lumos-1.log'
+lib=c.CDLL('/usr/lib/libproc.dylib',use_errno=True)
+pids=(c.c_int*16)()
+n=lib.proc_listpidspath(1,0,os.fsencode(log),0,pids,c.sizeof(pids))
+print('Processes using the trial log',n//4,'errno',c.get_errno())
+for pid in pids:
+ if pid<=0:continue
+ name=c.create_string_buffer(4096)
+ if lib.proc_pidpath(pid,name,c.sizeof(name))<=0:continue
+ if Path(os.fsdecode(name.value))!=p/'Driver':continue
+ b=(c.c_uint64*16)()
+ if lib.proc_pidinfo(pid,4,c.c_uint64(0),c.byref(b),c.sizeof(b))!=96:continue
+ tb=(c.c_uint32*2)()
+ if c.CDLL(None).mach_timebase_info(c.byref(tb))!=0:raise RuntimeError()
+ print('Trial',pid,'MiB',int(b[1]/2**20),'user/sys CPU seconds',[round(x*tb[0]/tb[1]/1e9,2) for x in b[2:4]],'faults/pageins',b[6]>>32,b[7]&0xffffffff)
+PY
+python3 _out/paged/inspect.py
+Processes using the trial log 2 errno 22
+Trial 82435 MiB 2340 user/sys CPU seconds [15.05, 535.69] faults/pageins 7210762 2032899
+
+[exit 0]
+```
+
+
+
+```sh
+python3 _out/one.py sh _out/paged3/compile.sh
+```
+
+[Full output](build-paged3-1.log)
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+import ctypes as c,os,signal
+p=Path('_out/paged').resolve()
+log=p.parent/'build-paged-Lumos-1.log'
+lib=c.CDLL('/usr/lib/libproc.dylib')
+pids=(c.c_int*16)()
+assert lib.proc_listpidspath(1,0,os.fsencode(log),0,pids,c.sizeof(pids))>0
+pid=82435
+assert pid in pids
+name=c.create_string_buffer(4096)
+assert lib.proc_pidpath(pid,name,c.sizeof(name))>0
+assert Path(os.fsdecode(name.value))==p/'Driver'
+assert 'kernel (' not in log.read_text()
+os.kill(pid,signal.SIGTERM)
+print('Stopped only the first file-backed Lumos trial to replace uncached reads.')
+PY
+Traceback (most recent call last):
+  File "<stdin>", line 14, in <module>
+PermissionError: [Errno 1] Operation not permitted
+
+[exit 1]
+```
+
+
+
+```text
+$ tail -n 3 _out/build-usage.log
+2026-12-15T15:55:11.939 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Blot.lean
+2026-12-15T15:55:12.394 end /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Blot.lean 0 0.455s cached
+2026-12-15T16:10:12.036 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Wraith.lean
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 3 _out/build-paged-Lumos-1.log
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+[exit 0]
+```
+
+
+
+```text
+$ vm_stat | grep -E 'free:|inactive:|compressor:|Swapouts'
+Pages free:                                    83155.
+Pages inactive:                               321268.
+Pages stored in compressor:                   590042.
+Pages occupied by compressor:                 134100.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ uptime
+16:10  1 user, load averages: 2.19 2.25 2.39
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged/inspect.py
+Processes using the trial log 0 errno 22
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 3 _out/build-worker-before-1.log
+  ext Lean.Meta.Match.Extension.extension Δ=18ms rss=3015 peak=3136
+  fold Lean.Meta.instanceExtension 0/5717
+  ext Lean.Meta.instanceExtension Δ=259ms rss=3249 peak=3249
+
+[exit 0]
+```
+
+`build-paged3-1.log` finished with exit status 0.
+
+
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && MIMALLOC_ARENA_RESERVE=0 REPLAY_TRIAL=1 LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/paged3/Driver" YM/Planned/PRIMARY_INTEGRAL_295/Lumos
+```
+
+[Full output](build-paged3-Lumos-1.log)
+
+
+
+```text
+$ cat >> _out/replay.md <<'EOF'
+
+The first [disk-backed attempt](build-paged-Lumos-1.log) stayed below the intended RSS cap but spent nearly all its time faulting pages from storage. It did not finish. A direct signal to the local trial process was denied by the sandbox. I interrupted its own terminal session (exit 130) and confirmed the trial had stopped. I kept the original Lake job running. The revised allocator writes dirty pages and remaps the same file offset so the OS can keep clean pages in the file cache. [Serial](build-paging-io-test-3.log) and [concurrent](build-paging-io-test-4.log) byte comparisons checked this operation. The temporary file is created inside the workspace and unlinked immediately after opening.
+EOF
+tail -n 4 _out/build-paged3-Lumos-1.log
+extensions Δ=784ms rss=2833 peak=3099
+suggestions Δ=869ms rss=2935 peak=3099
+start elaboration Δ=5147ms rss=489 peak=3099
+worker pid 83559, working set rss=489 MiB after 0 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3317 MiB after 0 paging cycles
+worker pid 83559, working set rss=3325 MiB after 0 paging cycles
+worker pid 83559, working set rss=3331 MiB after 0 paging cycles
+worker pid 83559, working set rss=3336 MiB after 0 paging cycles
+worker pid 83559, working set rss=3342 MiB after 0 paging cycles
+worker pid 83559, working set rss=3403 MiB after 0 paging cycles
+worker pid 83559, working set rss=3411 MiB after 0 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ sed "s|build-paged-Lumos|build-paged3-Lumos|" _out/paged/inspect.py > _out/paged3/inspect.py && python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 22
+Trial 83559 MiB 3422 user/sys CPU seconds [9.55, 62.08] faults/pageins 1060185 219577
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3325 MiB after 0 paging cycles
+worker pid 83559, working set rss=3331 MiB after 0 paging cycles
+worker pid 83559, working set rss=3336 MiB after 0 paging cycles
+worker pid 83559, working set rss=3342 MiB after 0 paging cycles
+worker pid 83559, working set rss=3403 MiB after 0 paging cycles
+worker pid 83559, working set rss=3411 MiB after 0 paging cycles
+worker pid 83559, working set rss=3417 MiB after 0 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 9 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3231 MiB after 1 paging cycles
+worker pid 83559, working set rss=3238 MiB after 1 paging cycles
+worker pid 83559, working set rss=3246 MiB after 1 paging cycles
+worker pid 83559, working set rss=3253 MiB after 1 paging cycles
+worker pid 83559, working set rss=3293 MiB after 1 paging cycles
+worker pid 83559, working set rss=3278 MiB after 1 paging cycles
+worker pid 83559, working set rss=3285 MiB after 1 paging cycles
+worker pid 83559, working set rss=3291 MiB after 1 paging cycles
+worker pid 83559, working set rss=3297 MiB after 1 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 22
+Trial 83559 MiB 3300 user/sys CPU seconds [10.79, 154.01] faults/pageins 1845097 237033
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3297 MiB after 1 paging cycles
+worker pid 83559, working set rss=3304 MiB after 1 paging cycles
+worker pid 83559, working set rss=3347 MiB after 1 paging cycles
+worker pid 83559, working set rss=3354 MiB after 1 paging cycles
+worker pid 83559, working set rss=3359 MiB after 1 paging cycles
+worker pid 83559, working set rss=3359 MiB after 1 paging cycles
+worker pid 83559, working set rss=3367 MiB after 1 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ vm_stat | grep -E 'free:|inactive:|compressor:|Swapouts|Pageins'
+Pages free:                                     5947.
+Pages inactive:                               323730.
+Pages stored in compressor:                   650456.
+Pages occupied by compressor:                 169112.
+Pageins:                                   407503483.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 22
+Trial 83559 MiB 3368 user/sys CPU seconds [11.11, 182.85] faults/pageins 2090538 241425
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3427 MiB after 1 paging cycles
+worker pid 83559, working set rss=3430 MiB after 1 paging cycles
+worker pid 83559, working set rss=3438 MiB after 1 paging cycles
+worker pid 83559, working set rss=3445 MiB after 1 paging cycles
+worker pid 83559, working set rss=3452 MiB after 1 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'MINCORE|int.*mincore' "$(xcrun --show-sdk-path)/usr/include/sys/mman.h" | head -n 16
+226:#define MINCORE_INCORE           0x1     /* Page is incore */
+227:#define MINCORE_REFERENCED       0x2     /* Page has been referenced by us */
+228:#define MINCORE_MODIFIED         0x4     /* Page has been modified by us */
+229:#define MINCORE_REFERENCED_OTHER 0x8     /* Page has been referenced */
+230:#define MINCORE_MODIFIED_OTHER  0x10     /* Page has been modified */
+231:#define MINCORE_PAGED_OUT       0x20     /* Page has been paged out */
+232:#define MINCORE_COPIED          0x40     /* Page has been copied */
+233:#define MINCORE_ANONYMOUS       0x80     /* Page belongs to an anonymous object */
+265:int     mincore(const void *, size_t, char *);
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 3
+Trial 83559 MiB 3452 user/sys CPU seconds [11.55, 216.51] faults/pageins 2373648 247280
+
+[exit 0]
+```
+
+
+
+```sh
+mkdir -p _out/paged4 && cp _out/paged3/{compile.sh,Driver.lean,inspect.py,pages.c,concurrent.c} _out/paged4/
+sed -i '' 's|_out/paged3"|_out/paged4"|' _out/paged4/compile.sh
+sed -i '' 's|build-paged3-Lumos|build-paged4-Lumos|' _out/paged4/inspect.py
+cat > _out/paged4/io.c <<'C'
+/* Back a cold chunk of this process's private allocator arena with a
+   workspace file. No outside process or global operating-system setting
+   is used. Keep all the mutators in this process stopped across the short
+   copy, readback comparison and remap, then resume the same threads. */
+#include <sys/mman.h>
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <mach/mach.h>
+#include <pthread.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <time.h>
+#include <errno.h>
+#include <string.h>
+#define MB ((size_t)1024*1024)
+#define BLOCK (32*MB)
+static size_t getrss(void){
+  mach_task_basic_info_data_t b;
+  mach_msg_type_number_t n=MACH_TASK_BASIC_INFO_COUNT;
+  if(task_info(mach_task_self(),MACH_TASK_BASIC_INFO,(task_info_t)&b,&n)!=KERN_SUCCESS) abort();
+  return (size_t)b.resident_size/MB;
+}
+static uint64_t ms(void){return clock_gettime_nsec_np(CLOCK_UPTIME_RAW)/1000000;}
+static int backing;
+static unsigned char *origin, *verify;
+static size_t cap;
+static unsigned char which[1024];
+static unsigned char* create_arena(size_t size){
+  char path[4096];
+  if(snprintf(path,sizeof(path),"%s/lean-paging.XXXXXXXX",getenv("TMPDIR"))>=(int)sizeof(path)) abort();
+  int fd=mkstemp(path);
+  if(fd<0){perror("temporary data");abort();}
+  if(unlink(path)!=0){perror("unlink marker");abort();}
+  if(ftruncate(fd,size*2)!=0){perror("size");abort();}
+  unsigned char* b=mmap(NULL,size,PROT_READ|PROT_WRITE,MAP_ANON|MAP_PRIVATE,-1,0);
+  verify=mmap(NULL,BLOCK,PROT_READ|PROT_WRITE,MAP_ANON|MAP_PRIVATE,-1,0);
+  if(b==MAP_FAILED||verify==MAP_FAILED){perror("map");abort();}
+  backing=fd; origin=b; cap=size;
+  return b;
+}
+static int writeback(unsigned char *b,size_t size){
+  if(size!=BLOCK || b<origin || b+size>origin+cap)abort();
+  unsigned i=(unsigned)((b-origin)/BLOCK);
+  if(i>=sizeof(which))abort();
+  off_t off=(off_t)(b-origin)+(which[i]?0:cap);
+  thread_act_array_t threads;
+  mach_msg_type_number_t n=0;
+  mach_port_t task=mach_task_self(), mine=pthread_mach_thread_np(pthread_self());
+  if(task_threads(task,&threads,&n)!=KERN_SUCCESS) return -1;
+  unsigned j=0;
+  int rc=0;
+  for(;j<n;j++){
+    if(threads[j]==mine)continue;
+    if(thread_suspend(threads[j])!=KERN_SUCCESS){rc=-2;break;}
+  }
+  /* No allocation or logging while allocator clients are parked. */
+  if(!rc && pwrite(backing,b,size,off)!=(ssize_t)size) rc=-3;
+  if(!rc && pread(backing,verify,size,off)!=(ssize_t)size) rc=-4;
+  if(!rc && memcmp(b,verify,size)!=0) rc=-5;
+  if(!rc && mmap(b,size,PROT_READ|PROT_WRITE,MAP_FIXED|MAP_PRIVATE,backing,off)!=b) rc=-6;
+  if(!rc)which[i]^=1;
+  for(unsigned k=0;k<j;k++)if(threads[k]!=mine && thread_resume(threads[k])!=KERN_SUCCESS)rc=-7;
+  for(unsigned k=0;k<n;k++)if(mach_port_deallocate(task,threads[k])!=KERN_SUCCESS)rc=-8;
+  if(vm_deallocate(task,(vm_address_t)threads,n*sizeof(*threads))!=KERN_SUCCESS)rc=-9;
+  if(rc)fprintf(stderr,"private paging status %d\n",rc);
+  return rc;
+}
+C
+/usr/bin/cc -O3 -Wall -o _out/paged4/ConcurrentTest _out/paged4/concurrent.c && _out/paged4/ConcurrentTest
+```
+
+[Full output](build-paging-io-test-5.log)
+
+`build-paging-io-test-5.log` finished with exit status 0.
+
+
+
+```text
+$ cat _out/paged4/io.c
+/* Back a cold chunk of this process's private allocator arena with a
+   workspace file. No outside process or global operating-system setting
+   is used. Keep all the mutators in this process stopped across the short
+   copy, readback comparison and remap, then resume the same threads. */
+#include <sys/mman.h>
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <mach/mach.h>
+#include <pthread.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <time.h>
+#include <errno.h>
+#include <string.h>
+#define MB ((size_t)1024*1024)
+#define BLOCK (32*MB)
+static size_t getrss(void){
+  mach_task_basic_info_data_t b;
+  mach_msg_type_number_t n=MACH_TASK_BASIC_INFO_COUNT;
+  if(task_info(mach_task_self(),MACH_TASK_BASIC_INFO,(task_info_t)&b,&n)!=KERN_SUCCESS) abort();
+  return (size_t)b.resident_size/MB;
+}
+static uint64_t ms(void){return clock_gettime_nsec_np(CLOCK_UPTIME_RAW)/1000000;}
+static int backing;
+static unsigned char *origin, *verify;
+static size_t cap;
+static unsigned char which[1024];
+static unsigned char* create_arena(size_t size){
+  char path[4096];
+  if(snprintf(path,sizeof(path),"%s/lean-paging.XXXXXXXX",getenv("TMPDIR"))>=(int)sizeof(path)) abort();
+  int fd=mkstemp(path);
+  if(fd<0){perror("temporary data");abort();}
+  if(unlink(path)!=0){perror("unlink marker");abort();}
+  if(ftruncate(fd,size*2)!=0){perror("size");abort();}
+  unsigned char* b=mmap(NULL,size,PROT_READ|PROT_WRITE,MAP_ANON|MAP_PRIVATE,-1,0);
+  verify=mmap(NULL,BLOCK,PROT_READ|PROT_WRITE,MAP_ANON|MAP_PRIVATE,-1,0);
+  if(b==MAP_FAILED||verify==MAP_FAILED){perror("map");abort();}
+  backing=fd; origin=b; cap=size;
+  return b;
+}
+static int writeback(unsigned char *b,size_t size){
+  if(size!=BLOCK || b<origin || b+size>origin+cap)abort();
+  unsigned i=(unsigned)((b-origin)/BLOCK);
+  if(i>=sizeof(which))abort();
+  off_t off=(off_t)(b-origin)+(which[i]?0:cap);
+  thread_act_array_t threads;
+  mach_msg_type_number_t n=0;
+  mach_port_t task=mach_task_self(), mine=pthread_mach_thread_np(pthread_self());
+  if(task_threads(task,&threads,&n)!=KERN_SUCCESS) return -1;
+  unsigned j=0;
+  int rc=0;
+  for(;j<n;j++){
+    if(threads[j]==mine)continue;
+    if(thread_suspend(threads[j])!=KERN_SUCCESS){rc=-2;break;}
+  }
+  /* No allocation or logging while allocator clients are parked. */
+  if(!rc && pwrite(backing,b,size,off)!=(ssize_t)size) rc=-3;
+  if(!rc && pread(backing,verify,size,off)!=(ssize_t)size) rc=-4;
+  if(!rc && memcmp(b,verify,size)!=0) rc=-5;
+  if(!rc && mmap(b,size,PROT_READ|PROT_WRITE,MAP_FIXED|MAP_PRIVATE,backing,off)!=b) rc=-6;
+  if(!rc)which[i]^=1;
+  for(unsigned k=0;k<j;k++)if(threads[k]!=mine && thread_resume(threads[k])!=KERN_SUCCESS)rc=-7;
+  for(unsigned k=0;k<n;k++)if(mach_port_deallocate(task,threads[k])!=KERN_SUCCESS)rc=-8;
+  if(vm_deallocate(task,(vm_address_t)threads,n*sizeof(*threads))!=KERN_SUCCESS)rc=-9;
+  if(rc)fprintf(stderr,"private paging status %d\n",rc);
+  return rc;
+}
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 10 _out/build-paging-io-test-5.log
+All bytes of two disjoint writers after 12 remaps agree. Completed sweeps 1 1. RSS 65 MiB, time 1708062233 ms
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/checkpoint.md
+# Witness re-selection replay
+
+2026-12-15 20:31 UTC, deadline 2026-12-16 18:51:02 UTC. release/ on feature/witness-reselection pinned c1bb5a5566b2bad9d593980d470439f815895317. Root SOURCES.sha256 all 37,673 matched. Lean 4.32.0 arm64. Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997 cache 8,639 files. Cache timing wrapper sysctl denied, separate verification succeeded. Both Challenges have pre-existing placeholders, unchanged. Their Solution proofs are separate declarations with the same names. Command logs in commands.md and replay.md. No push.
+
+Unmodified serial Lake default build session 22686 in build-before.log and build-usage.log. Worker 63814 build-worker-before-1.log starting after 424 direct files. ~3,165 successes now. No changes to release. Single job lock. Direct lean -M4600 did not fit import Mathlib (probe). Same kernel, compiled frontend in _out/driver, active driver8 since 20:31:30 (build-driver8-2.log passed 26 byte comparisons and 29 complete Lean.finalizeImport table checks). build-driver-8.log 14 byte-identical .olean/.ilean/.c, build-driver6-4.log 20 comparisons and 23 full table checks vs Lean.finalizeImport including Mathlib. Check memory via vm_stat, uptime, build-parent-memory.log, peak logs. Drain worker between revisions and after each failure, stop at completion. 100-file smoke readback _out/recheck/KernelPass.lean checked 4764 entries with 9 unsafe/partial exclusions. Optional kernel pass on all 37655 nonchallenge files if time permits, or at minimum downstream plus tops.
+
+Pending mandatory steps
+1. Let baseline complete. Monitor python3 _out/watch.py and _out/times.py. 37,657 local modules. Capture errors and recover any resource failures. python3 _out/coverage.py before. CompareStatements.lean with stock LEAN_PATH=... lean -j1 -M4600 --run. _out/audit.py via _out/solo.py, separate ExistenceChallenge and MatchingChallenge using stock CLI, then ExistenceSolution MatchingSolution ExistingDeclarations ExistenceStatement MatchingStatement via driver with tables checked. Save #print axioms verbatim before edits.
+2. python3 _out/install.py part1 part1-1 apply to install only 7 candidates from _tmp/part1. Build YM.Integration.WilsonGraphPaperCorrelations to check exact section 7.1. Correct candidates as necessary, reapply keeping _tmp/proposed in sync. python3 _out/install.py slow slow-1 apply adds schedule to same files, test original spelling YM.Push.PriceCompiler.Delays first, suspected YM.RG.Supply.Delays. Then python3 _out/install.py proposed full-1 apply includes 11 calendars. Scripts propose.py and calendars.py did initial generation only. Install script refreshes git diff --stat, edits.patch and records usage offsets. git diff --check.
+3. Recompute graph via python3 _out/graph.py after. python3 _out/require-rebuild.py full1 after moves 2349 old Lake traces to _tmp/ so actual compiler invocations verify every affected file. Build all defaults. Resolve any errors from clock through nine higher layers. Check results via coverage.py after. Kernel readback. 
+4. After baseline commands repeat after plus NewDeclarations CalendarTypes and ReplayClaims.lean (extra sidecar proofs and actual types for 524 525 532) from audits/ via makechecks.py. If a sidecar needs correction change audits/ReplayClaims.lean then makechecks.py, other generated files change script. Read final full diff. Record verdict, exact fact carriers and all print/error texts in replay.md with final RESULT. Unpushed branch. No unrelated changes.
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/paged4/pages.c
+/* Drop only the process's own resident translations for the Lean region
+   mappings. Darwin MADV_DONTNEED does not lower the resident count. No
+   bytes are written or discarded. The call is made between serial steps. */
+#include <lean/lean.h>
+#include <mach/mach.h>
+#include <sys/mman.h>
+#include <sys/resource.h>
+#include <errno.h>
+#include <stdio.h>
+#include <stdlib.h>
+static size_t current_rss(void) {
+    mach_task_basic_info_data_t r;
+    mach_msg_type_number_t n = MACH_TASK_BASIC_INFO_COUNT;
+    if (task_info(mach_task_self(), MACH_TASK_BASIC_INFO, (task_info_t)&r, &n) != KERN_SUCCESS) {
+        fprintf(stderr, "task_info failed\n");
+        abort();
+    }
+    return r.resident_size;
+}
+LEAN_EXPORT size_t replay_rss(void) {
+    return current_rss() >> 20;
+}
+LEAN_EXPORT size_t replay_peak(void) {
+    struct rusage u;
+    if(getrusage(RUSAGE_SELF,&u)) {perror("getrusage");abort();}
+    return u.ru_maxrss >> 20;
+}
+LEAN_EXPORT lean_obj_res replay_page(lean_obj_arg rs, size_t hi, size_t lo) {
+    static size_t off = 0;
+    const size_t count = lean_array_size(rs);
+    if (current_rss() > (hi << 20)) {
+        for (size_t i=0; i<count; ++i) {
+            if(off >= count) off=0;
+            lean_object *r=lean_array_uget(rs,off++);
+            if(!lean_ctor_get_uint8(r,5*sizeof(void*))) continue;
+            uintptr_t root=(uintptr_t)lean_ctor_get(r,1);
+            size_t len=lean_ctor_get_usize(r,2);
+            uintptr_t start=root-lean_ctor_get_usize(r,4);
+            if(start!=lean_ctor_get_usize(r,3) || !start || !len) {
+                fprintf(stderr,"bad compacted region\n");
+                abort();
+            }
+            if(mprotect((void*)start,len,PROT_NONE)!=0 ||
+               mprotect((void*)start,len,PROT_READ|PROT_WRITE)!=0) {
+                perror("paging immutable regions");
+                abort();
+            }
+            if ((i&127)==127 && current_rss() < (lo << 20)) break;
+        }
+    }
+    lean_dec(rs);
+    return lean_box(0);
+}
+
+/* Temporary file-backed allocator arena for a single unusually heavy module.
+   Use msync and remap the same file and offset, preserving all data. No root
+   access, no change of system limits and no modification of Lean's kernel. */
+#include "io.c"
+#include <pthread.h>
+#include <stdatomic.h>
+#include <lean/mimalloc.h>
+static unsigned char *arena;
+static size_t length;
+static _Atomic int paging;
+static void *evict_pages(void *unused) {
+  (void)unused;
+  size_t at=0;
+  unsigned passes=0;
+  uint64_t last=0;
+  const size_t block=64*MB;
+  while(atomic_load(&paging)) {
+    size_t rss=getrss();
+    if(ms()>last+5000) {
+      last=ms();
+      fprintf(stderr,"worker pid %d, working set rss=%zu MiB after %u paging cycles\n",getpid(),rss,passes);
+    }
+    if(rss<3475) {usleep(25000);continue;}
+    size_t begin=rss;
+    unsigned count=0;
+    uint64_t start=ms();
+    while(rss>3025 && count<length/block && atomic_load(&paging)){
+      if(writeback(arena+at,block)!=0) {perror("arena writeback");abort();}
+      at=(at+block)%length;
+      count++;
+      rss=getrss();
+    }
+    passes++;
+    fprintf(stderr,"paging %u, %u blocks, %zu to %zu MiB in %llu ms, offset %zu MiB\n",passes,count,begin,rss,(unsigned long long)(ms()-start),at/MB);
+    if(count>=length/block) usleep(50000);
+  }
+  return NULL;
+}
+LEAN_EXPORT lean_obj_res replay_init_arena(void) {
+  const size_t align=256*MB;
+  length=16384*MB;
+  uintptr_t raw=(uintptr_t)create_arena(length+align);
+  arena=(unsigned char*)((raw+align-1)&~((uintptr_t)align-1));
+  mi_option_set(mi_option_purge_delay,-1);
+  mi_option_set(mi_option_eager_commit_delay,0);
+  mi_arena_id_t id;
+  if(!mi_manage_os_memory_ex(arena,length,true,false,true,-1,false,&id)) {fprintf(stderr,"arena initialization failed\n");abort();}
+  size_t actual=0;
+  void* area=mi_arena_area(id,&actual);
+  if(area!=arena || actual!=length) {fprintf(stderr,"arena size mismatch\n");abort();}
+  void *p=mi_malloc(16*MB);
+  fprintf(stderr,"mimalloc version %d, temporary file arena %zu MiB, test allocation in arena %d\n",mi_version(),actual/MB,(unsigned)((uintptr_t)p>=(uintptr_t)arena && (uintptr_t)p<(uintptr_t)arena+length));
+  mi_free(p);
+  return lean_box(0);
+}
+LEAN_EXPORT lean_obj_res replay_start_paging(void) {
+  pthread_t t;
+  atomic_store(&paging,1);
+  if(pthread_create(&t,NULL,evict_pages,NULL)!=0) abort();
+  if(pthread_detach(t)!=0) abort();
+  return lean_box(0);
+}
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3235 MiB after 4 paging cycles
+worker pid 83559, working set rss=3280 MiB after 4 paging cycles
+worker pid 83559, working set rss=3296 MiB after 4 paging cycles
+worker pid 83559, working set rss=3322 MiB after 4 paging cycles
+worker pid 83559, working set rss=3346 MiB after 4 paging cycles
+worker pid 83559, working set rss=3368 MiB after 4 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 22
+Trial 83559 MiB 3395 user/sys CPU seconds [13.68, 353.55] faults/pageins 3837955 276483
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/paged4/compile.sh
+#!/bin/sh
+set -eu
+cd "$REPLAY_ROOT/_out/paged4"
+export LEAN_NUM_THREADS=1
+tc="$HOME/.elan/toolchains/leanprover--lean4---v4.32.0"
+"$tc/bin/lean" -j1 -M4600 -c Driver.c -o Driver.olean Driver.lean
+/usr/bin/cc -O3 -I"$tc/include" -c pages.c -o pages.o
+"$tc/bin/leanc" -leanshared -Wl,-rpath,"$tc/lib/lean" -rdynamic -O3 -o Driver Driver.c pages.o
+
+[exit 0]
+```
+
+
+
+```text
+$ vm_stat
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4334.
+Pages active:                                 325162.
+Pages inactive:                               340367.
+Pages speculative:                               946.
+Pages throttled:                                   0.
+Pages wired down:                             179892.
+Pages purgeable:                                1742.
+"Translation faults":                     6202327730.
+Pages copy-on-write:                       203488964.
+Pages zero filled:                        2510099884.
+Pages reactivated:                         497406289.
+Pages purged:                               24038719.
+File-backed pages:                            513980.
+Anonymous pages:                              152495.
+Pages stored in compressor:                   645009.
+Pages occupied by compressor:                 163239.
+Decompressions:                            655638637.
+Compressions:                              726916585.
+Pageins:                                   407551972.
+Pageouts:                                    1080487.
+Swapins:                                     2486318.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ df -h .
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk7s1   931Gi   456Gi   475Gi    49%    3.6M  5.0G    0%   /Volumes/SANDISK SSD
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/driver/rescue.txt
+def run_paged(arguments,previous_rc=0,previous=b''):
+ # This rescue path re-elaborates the same named source and setup with the
+ # pinned kernel, with synchronous elaboration and a file-backed arena.
+ tag=datetime.datetime.now().strftime('%Y%m%d-%H%M%S-%f')
+ path=root/'_out'/('build-memory-retry-'+tag+'.log')
+ log(f'resource-attempt {mod} previous-rc={previous_rc} log={path.name}')
+ if request(['drain']):sys.exit('failed to drain worker before low-memory job')
+ env=os.environ.copy()
+ env.pop('LEAN_SYSROOT',None)
+ env.update(LEAN_NUM_THREADS='1',MIMALLOC_ARENA_RESERVE='0',LEAN_PATH=(root/'_out'/'lean-path.txt').read_text().strip())
+ driver=root/'_out'/'paged'/'Driver'
+ data=json.dumps(arguments,ensure_ascii=False).encode()+b'\n'
+ with path.open('xb') as f:
+  f.write(f'Initial attempt exit code {previous_rc}\n'.encode()+previous+b'\n')
+  f.write((str(driver)+' serve\n').encode()+data)
+  f.flush()
+  p=subprocess.run([driver,'serve'],env=env,input=data,stdout=subprocess.PIPE,stderr=f)
+  f.write(b'\nstdout\n'+p.stdout+b'\n')
+  f.write(f'Process exit {p.returncode} {resource.getrusage(resource.RUSAGE_CHILDREN)}\n'.encode())
+ marker=b'::replay-exit '
+ messages,sep,rest=p.stdout.rpartition(marker)
+ if not sep or not rest.strip().isdigit():
+  sys.stdout.buffer.write(p.stdout)
+  print('Low-memory process failed. See',path,file=sys.stderr)
+  return p.returncode or 1
+ sys.stdout.buffer.write(messages)
+ return p.returncode or int(rest.strip())
+def resource_failure(code,data,mod):
+ if not code:return False
+ if b'excessive memory consumption detected' in data:return True
+ if code not in (-6,-9,250):return False
+ logfile=root/'_out'/'build-worker-before-1.log'
+ with logfile.open('rb') as f:
+  f.seek(max(0,os.fstat(f.fileno()).st_size-32768))
+  tail=f.read().rpartition(('begin '+mod+'\n').encode())
+ return bool(tail[1]) and b'excessive memory consumption detected' in tail[2]
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/paged4/inspect.py
+"""Look only at the test program launched with our Lumos log open."""
+from pathlib import Path
+import ctypes as c,os
+p=Path(__file__).resolve().parent
+log=p.parent/'build-paged4-Lumos-1.log'
+lib=c.CDLL('/usr/lib/libproc.dylib',use_errno=True)
+pids=(c.c_int*16)()
+n=lib.proc_listpidspath(1,0,os.fsencode(log),0,pids,c.sizeof(pids))
+print('Processes using the trial log',n//4,'errno',c.get_errno())
+for pid in pids:
+ if pid<=0:continue
+ name=c.create_string_buffer(4096)
+ if lib.proc_pidpath(pid,name,c.sizeof(name))<=0:continue
+ if Path(os.fsdecode(name.value))!=p/'Driver':continue
+ b=(c.c_uint64*16)()
+ if lib.proc_pidinfo(pid,4,c.c_uint64(0),c.byref(b),c.sizeof(b))!=96:continue
+ tb=(c.c_uint32*2)()
+ if c.CDLL(None).mach_timebase_info(c.byref(tb))!=0:raise RuntimeError()
+ print('Trial',pid,'MiB',int(b[1]/2**20),'user/sys CPU seconds',[round(x*tb[0]/tb[1]/1e9,2) for x in b[2:4]],'faults/pageins',b[6]>>32,b[7]&0xffffffff)
+
+[exit 0]
+```
+
+
+
+```text
+$ uptime
+16:17  1 user, load averages: 2.14 2.22 2.31
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 35 _out/replay.md
+- [A larger test](build-driver2-3.log) matched 17 project modules and then exceeded the cap on a separate Mathlib stress case. The [next test](build-driver3-3.log) passed all 17 comparisons and the full-Mathlib stress case. It kept top-level name and constant headers together in memory and left the underlying declarations and proofs intact. The [switch](build-worker-switch-3.log) records the executable hash.
+- I prepared the [seven-file candidates](build-candidates-2.log) and [calendar candidates](build-candidates-clock-1.log) outside the repository while the baseline ran. No candidate was installed before the baseline. The calendar proof retains the dependent indices via the prediction parameter of `engageWithCustodyFactor`. It uses `HEq` for the rolls and other fields whose types depend on earlier choices.
+
+`build-transcript-split.log` finished with exit status 0.
+
+### Separate kernel readback
+
+The [auxiliary checker](recheck/KernelPass.lean) uses the pinned `Lean.Environment.replay` in a separate process, outside Lake. Its input is the raw `.olean` files and a dependency order. It builds a fresh base with `Lean.finalizeImport` at trust level zero, checks that requested targets are absent there, rejects project axiom or sorry declarations, and resubmits the safe declarations to the kernel. This is another data path to the same Lean kernel. Lean's replay API excludes unsafe and partial definitions and compares generated constructors and recursors. The log lists exclusions by name. A [first 100-file check](build-recheck-before-first100-3.log) completed with 4,764 entries and 9 exclusions. The two placeholder challenges are outside this proof check.
+
+### Checking the import cache and build coverage
+
+- The [coverage sample](build-coverage-sample-1.log) checked 1,000 compiler successes against their actual `.ilean` module names and imports, Lake output hashes, traces, C outputs and nonempty `.olean` files. The direct imports matched the corresponding source headers.
+- To keep the memory and time cost of large imports manageable, I tested cold reads and changes in import order outside the release. [Driver 4](build-driver4-3.log) again matched all 17 reference outputs. For [driver 5](build-driver5-2.log) and [driver 6](build-driver6-4.log) I compared the cache directly with the installed `Lean.finalizeImport`. The test requires the same number of constants and indices, identical module indices for every key and the exact same `ConstantInfo` objects. The last test passed 23 complete table comparisons and 20 byte comparisons of all three file formats, including the original 14 direct compiler samples. All auxiliary experiments and failed attempts are in [the command transcript](commands.md).
+- The [selected worker](build-worker-switch-6.log) uses [this Lean frontend](driver6/Driver.lean). It remaps retained constants to the current module order, removes departed modules, and resolves duplicate names in the current order. The cache retains no proofs from an earlier version of a file. This is a customized build invocation of the installed Lean libraries. A stock unmodified CLI run over the whole graph has not been performed.
+
+The [later frontend test](build-driver7-2.log) recompiled 27 existing modules including ten with more than 10,000 transitive imports each. All 27 produced identical `.olean`, `.ilean` and C files to their respective earlier builds. The [worker selected at 20:07 UTC](build-worker-switch-7.log) also retains partial results of Lean's ordered simplifier and instance folds. [The Lean code](driver7/Driver.lean) uses only an identical ordered prefix of contributing modules for these two pure folds. It leaves the kernel and source proof commands unchanged. [Lake's parent memory samples](build-parent-memory.log) supplement the worker's RSS measurements.
+
+Lake alternates branches with different import sets. [Driver 8](driver8/Driver.lean) keeps separate small and full-Mathlib index and frequency caches, with copy-on-write empty extension vectors. The [interleaved test](build-driver8-2.log) passed 29 `Lean.finalizeImport` comparisons and gave 26 byte-identical sets of module outputs, including the 14 direct samples. [Activation](build-worker-switch-8.log) was at 20:31 UTC.
+
+### First unmodified build failure
+
+At 20:50 UTC on Dec 15, the first default build encountered the following diagnostic in `YM.Planned.PrimaryIntegral295.Lumos.blaze`. This was before any edit. [The full invocation and output](build-before.log) start at line 5366. [The worker log](build-worker-before-1.log) records a peak of 5,205,999,616 bytes when the memory check terminated the process. The process had a 4,600 MiB limit and was over it at termination. Lake continued to work on independent modules.
+
+```text
+error: YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean:38:6: (kernel) excessive memory consumption detected
+info: stdout:
+Lean worker exited before completion
+
+
+error: Lean exited with code 250
+```
+
+A [cold, single-threaded retry](build-low-Lumos-1.log) reduced startup RSS to 489 MiB. The same unmodified file still ran out of memory, overshooting the limit to 5,478,236,160 bytes at termination. I lowered the limit for the next probe to 4,100 MiB. A local [temporary file paging test](build-paging-io-test-1.log) verified all stored words after each of four writeback and readback passes.
+
+The first [disk-backed attempt](build-paged-Lumos-1.log) stayed below the intended RSS cap but spent nearly all its time faulting pages from storage. It did not finish. A direct signal to the local trial process was denied by the sandbox. I interrupted its own terminal session (exit 130) and confirmed the trial had stopped. I kept the original Lake job running. The revised allocator writes dirty pages and remaps the same file offset so the OS can keep clean pages in the file cache. [Serial](build-paging-io-test-3.log) and [concurrent](build-paging-io-test-4.log) byte comparisons checked this operation. The temporary file is created inside the workspace and unlinked immediately after opening.
+
+[exit 0]
+```
+
+
+
+```text
+$ cat BRIEF.txt
+Task: kernel-check, in Lean, the witness re-selection edits proposed in check.md section 7 against the public repository yang-mills-group/OpenAI-YM-20261104 at commit c1bb5a5566b2bad9d593980d470439f815895317 (Lean project in its lean/ folder).
+
+Decisive outcome, one of:
+(A) REPLAYED: with the edits applied, the edited modules and every downstream module (at least YM.Integration.WilsonGraphPaperCorrelations, YM.Integration.WilsonGraphPaperPublication, YangMills.WilsonProof.PublishedLattice, YangMills.WilsonProof.Construction, Comparators.Matching.Solution, and the four default targets in lakefile.toml) compile with no errors and no sorry, and #print axioms for the new theorems (paperWithLicenses, licenses, funding, rowBefore, slowSchedulePaid, the Lemma 410 all-calendars theorems) and for the release's top theorems lists only the axioms the unmodified release already uses. Report every #print axioms output verbatim, before and after.
+(B) FAILED AT: the first edit that does not compile, with the exact Lean error, and whether a correct edit exists. If you can repair it, repair it and go on; say exactly what changed from check.md.
+
+Scope:
+1. Part I (check.md 7.1): the seven files, Lemma 198 (Terms and Inventory retained on the matched witness).
+2. Part II (check.md 7.2): SlowSchedule / slowSchedulePaid (Lemma 323), and the Lemma 410 pre-level split at lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean line 178 and the wrappers above it. check.md only sketches Part II's wrapper edits in prose: write them in full Lean.
+3. First build the unmodified release targets and record their #print axioms, so the comparison is clean. If the unmodified release does not build, report that first.
+4. Then state, for each of check.md's claims "(524), (525), (532) hold on the re-selected witness", which Lean declaration now carries the needed fact on construction g hg (the exact name and type), or that none does.
+
+Setup (the sandbox blocks writes outside this folder; do everything inside it):
+- Clone the repository into this folder (a blobless clone is fine) and check out the commit. Verify a few files against lean/SOURCES.sha256 if present.
+- The required toolchain is installed read-only at ~/.elan/toolchains/leanprover--lean4---v4.32.0 (lean and lake in its bin/). Call those binaries directly; do not run elan.
+- Mathlib: try `lake exe cache get` with XDG_CACHE_HOME and MATHLIB_CACHE_DIR pointing inside this folder. If no cache is available, building Mathlib from source is allowed.
+- Memory: the machine is shared and has a 6 GB budget for this work. Build with one Lake job at a time and keep Lean below about 5 GB (use Lake's jobs option and lean -M where possible). There is no timeout command. Check memory and load before heavy steps.
+
+Rules: no native_decide, no sorry, no new axiom, no edits to the release outside what the replay needs. #print axioms after each new theorem. Report command outputs verbatim. This is a mechanical replay: do not re-argue the mathematics of check.md sections 3-6.
+
+Write as you go, from your first action: _out/replay.md (log of commands, outputs and findings), _out/edits.patch (git diff of the release after your edits), _out/build-*.log. End _out/replay.md with one line starting "RESULT:" giving (A) or (B) and the list above.
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+p=Path('_out/paged4/pages.c')
+s=p.read_text().replace('Use msync and remap the same file and offset, preserving all data. No','Snapshot and remap only populated blocks, preserving all data. No').replace('const size_t block=64*MB;', '''const size_t block=BLOCK;
+  const size_t num_pages=BLOCK/getpagesize();
+  char vec[BLOCK/4096];
+  if(num_pages>sizeof(vec)) abort();''').replace('rss<3475','rss<3350').replace('rss>3025','rss>2900').replace('if(writeback(arena+at,block)!=0) {perror("arena writeback");abort();}', '''if(mincore(arena+at,block,vec)!=0) {perror("arena mincore");abort();}
+      unsigned populated=0;
+      for(size_t j=0;j<num_pages;j++) if(vec[j]&MINCORE_INCORE) populated++;
+      if(populated>=16 && writeback(arena+at,block)!=0) {perror("arena writeback");abort();}''')
+p.write_text(s)
+PY
+
+[exit 0]
+```
+
+
+
+```sh
+python3 _out/one.py sh _out/paged4/compile.sh
+```
+
+[Full output](build-paged4-1.log)
+
+
+
+```text
+$ cat _out/driver/launch.py
+#!/usr/local/bin/python3
+import datetime,fcntl,os,pathlib,resource,subprocess,sys,time,json,socket
+root=pathlib.Path(os.environ['REPLAY_ROOT'])
+real=pathlib.Path.home()/'.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean'
+args=sys.argv[1:]
+def log(line):
+ with (root/'_out'/'build-usage.log').open('a') as f: print(datetime.datetime.now().isoformat(timespec='milliseconds'),line,file=f)
+def request(params):
+ with socket.socket(socket.AF_UNIX,socket.SOCK_STREAM) as sock:
+  sock.connect(os.path.relpath(root/'_tmp'/'compiler.sock'))
+  sock.sendall(json.dumps(params).encode()+b'\n')
+  stream=sock.makefile('rb')
+  rc=int(stream.readline())
+  sys.stdout.buffer.write(stream.read())
+  return rc
+with (root/'_tmp'/'lean.lock').open('a') as lock:
+ fcntl.flock(lock,fcntl.LOCK_EX)
+ begin=time.monotonic()
+ mod=next((x for x in args if x.endswith('.lean')),args[0] if args else '?')
+ if args in (['stop'],['drain']):sys.exit(request(args))
+ log(f'begin {mod}')
+ server=(root/'_tmp'/'compiler.sock').exists()
+ if (server and not (root/'_tmp'/'stock').exists() and len(args)==10 and args[0].endswith('.lean')
+      and args[1::2]==['-o','-i','-c','--setup','--json']
+      and str(root/'release'/'lean')==os.getcwd() and '/.lake/packages/' not in args[0]):
+  # Once a minute measure this build's own Lake parent at a module boundary.
+  report=root/'_out'/'build-parent-memory.log'
+  if not report.exists() or time.time()-report.stat().st_mtime >= 60:
+   import ctypes as c
+   proc=c.CDLL('/usr/lib/libproc.dylib',use_errno=True)
+   b=(c.c_uint64*16)()
+   n=proc.proc_pidinfo(os.getppid(),4,c.c_uint64(0),c.byref(b),c.sizeof(b))
+   with report.open('a') as f:
+    print(datetime.datetime.now().isoformat(timespec='seconds'),os.getppid(),n,b[1],'bytes',c.get_errno(),mod,file=f)
+  rc=request([args[j] for j in (0,8,2,4,6)])
+  log(f'end {mod} {rc} {time.monotonic()-begin:.3f}s cached')
+ else:
+  if server and mod.endswith('.lean'):
+   if request(['drain']): sys.exit('failed to drain worker')
+  p=subprocess.run([real,'-j3','-M4600',*args])
+  rc=p.returncode
+  u=resource.getrusage(resource.RUSAGE_CHILDREN)
+  log(f'end {mod} {rc} {time.monotonic()-begin:.3f}s {u.ru_maxrss}B {u.ru_utime:.3f}u {u.ru_stime:.3f}s')
+ sys.exit(rc)
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/driver/add_rescue.py
+from pathlib import Path
+import shutil
+p=Path(__file__).resolve().parent
+launch=p/'launch.py'
+runner=p.parent.parent/'_toolchain'/'bin'/'lean'
+assert launch.read_bytes()==runner.read_bytes()
+s=launch.read_text()
+if 'def run_paged' not in s:
+ (p/'launch.before-paging.py').write_text(s)
+ s=s.replace('def request(params):','def request(params,collect=False):').replace('  sys.stdout.buffer.write(stream.read())','  if collect:return rc,stream.read()\n  sys.stdout.buffer.write(stream.read())')
+ s=s.replace("with (root/'_tmp'/'lean.lock').open",(p/'rescue.txt').read_text()+"\nwith (root/'_tmp'/'lean.lock').open")
+ s=s.replace("""  rc=request([args[j] for j in (0,8,2,4,6)])
+  log(f'end {mod} {rc} {time.monotonic()-begin:.3f}s cached')""","""  arguments=[args[j] for j in (0,8,2,4,6)]
+  if mod.endswith('/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean'):
+   rc=run_paged(arguments)
+   method='paged'
+  else:
+   rc,data=request(arguments,collect=True)
+   if resource_failure(rc,data,mod):
+    rc=run_paged(arguments,rc,data)
+    method='paged'
+   else:
+    sys.stdout.buffer.write(data)
+    method='cached'
+  log(f'end {mod} {rc} {time.monotonic()-begin:.3f}s {method}')""")
+ assert 'arguments=[args[j]' in s
+ compile(s,str(launch),'exec')
+ new=runner.with_suffix('.next')
+ shutil.copy2(runner,new)
+ new.write_text(s)
+ launch.write_text(s)
+ new.replace(runner)
+print('Ready for verified paging retry',launch.read_bytes()==runner.read_bytes())
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged3-Lumos-1.log
+worker pid 83559, working set rss=3346 MiB after 4 paging cycles
+worker pid 83559, working set rss=3368 MiB after 4 paging cycles
+worker pid 83559, working set rss=3428 MiB after 4 paging cycles
+worker pid 83559, working set rss=3428 MiB after 4 paging cycles
+worker pid 83559, working set rss=3434 MiB after 4 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 2 errno 22
+Trial 83559 MiB 3437 user/sys CPU seconds [13.85, 358.91] faults/pageins 3907026 279448
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-usage.log
+2026-12-15T16:10:12.036 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Wraith.lean
+2026-12-15T16:10:42.022 end /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Wraith.lean 0 29.986s cached
+2026-12-15T16:10:47.006 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Pond.lean
+2026-12-15T16:10:48.432 end /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Pond.lean 0 1.427s cached
+2026-12-15T16:17:40.765 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Shan.lean
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-1.log
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/watch.py
+"""Bounded live view of the compiler calls, memory and throughput of this build."""
+import os,statistics,datetime,re,sys,time
+from collections import deque
+from pathlib import Path
+out=Path(__file__).resolve().parent
+def tail(f,n):
+ with (out/f).open('rb') as stream:
+  stream.seek(max(0,os.fstat(stream.fileno()).st_size-n))
+  return stream.read().decode(errors='replace')
+inv=[]
+fail=[]
+for line in (out/'build-usage.log').open():
+ x=re.search(r' end .*/release/lean/([^ ]+)\.lean (-?\d+) ([.\d]+)s ',line)
+ if x:
+  (inv if x[2]=='0' else fail).append((datetime.datetime.fromisoformat(line.split()[0]),x[1],float(x[3])))
+stamp=datetime.datetime.now()
+n=len(set(y for _,y,_ in inv))
+latest=inv[-1]
+wall=lambda k: round((latest[0]-inv[-min(len(inv),k+1)][0]).total_seconds()/min(len(inv)-1,k),3)
+print(str(stamp)[:19],'ok',len(inv),'distinct',n,'failed attempts',len(fail),'last success',latest[1],int((stamp-latest[0]).total_seconds()),'s ago')
+print('s/module wall last 100/500/2000',wall(100),wall(500),wall(2000),'compiler mean last 500',round(statistics.mean(x[-1] for x in inv[-500:]),3))
+file=sys.argv[1] if len(sys.argv)>1 else 'build-worker-before-1.log'
+worker=tail(file,1000000)
+starts=re.findall(r'^start elaboration Δ=(\d+)ms',worker,re.M)
+print('elaboration starts after mean',round(statistics.mean(map(int,starts[-200:]))) if starts else '--','ms; latest',next((s for s in reversed(worker.splitlines()) if 'rss=' in s),None))
+print('imports',re.findall(r'^read (\d+) ',worker,re.M)[-1:],'parent MiB',int(tail('build-parent-memory.log',1500).splitlines()[-1].split()[3])//1048576)
+if fail:print('last failed',fail[-1])
+logfile=sys.argv[2] if len(sys.argv)>2 else 'build-before.log'
+log=tail(logfile,30000).splitlines()
+print('Lake',log[-1][:155])
+for l in [x for x in log if 'error:' in x or 'uses `sorry`' in x][-4:]:print(l[:200])
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged3/inspect.py
+Processes using the trial log 0 errno 22
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+p=Path('_out/checkpoint.md')
+s=p.read_text().replace('20:31 UTC, deadline','21:17 UTC, deadline').replace('~3,165 successes now.','~3,890 successes so far. First failure unmodified /YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean:38:6 (kernel) excessive memory consumption detected. Initial and low-memory cold retry both aborted. Paged and paged3 disk-backed trials interrupted after unacceptable throughput, confirmed stopped. Trying _out/paged4/Driver with private memory backed by verified cold blocks. If successful, adjust _out/driver/rescue.txt to use the successful directory, run _out/driver/add_rescue.py, and rerun Lake baseline under the same lock.')
+p.write_text(s)
+with Path('_out/replay.md').open('a') as f:
+ f.write("""
+The [second paging trial](build-paged3-Lumos-1.log) still had 13.85 seconds user time versus 358.91 seconds system time. I interrupted this trial via its terminal (exit 130) and verified the worker was gone. [Private mapping test](build-paging-io-test-5.log) compared every byte from two writers across 12 remaps. A revised [local allocator](paged4/io.c) stops only its own mutators while it writes, reads back, compares and privately remaps populated 32 MiB blocks.
+""")
+PY
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-1.log
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/solo.py
+"""Run one independent process after draining an existing Lean import cache. Same job lock as Lake."""
+import datetime,fcntl,json,os,pathlib,resource,shlex,socket,subprocess,sys,time
+root=pathlib.Path(os.environ['REPLAY_ROOT'])
+with (root/'_tmp'/'lean.lock').open('a') as f:
+ fcntl.flock(f,fcntl.LOCK_EX)
+ if (root/'_tmp'/'compiler.sock').exists():
+  with socket.socket(socket.AF_UNIX,socket.SOCK_STREAM) as sock:
+   sock.connect(os.path.relpath(root/'_tmp'/'compiler.sock'))
+   sock.sendall(b'["drain"]\n')
+   stream=sock.makefile('rb')
+   rc=int(stream.readline())
+   print('drain',rc,stream.read(),flush=True)
+   if rc: sys.exit(rc)
+ print('locked',datetime.datetime.now().isoformat(),shlex.join(sys.argv[1:]),flush=True)
+ t=time.monotonic()
+ child=subprocess.run(sys.argv[1:])
+ print('exit',child.returncode,'wall',round(time.monotonic()-t,3),resource.getrusage(resource.RUSAGE_CHILDREN),flush=True)
+ sys.exit(child.returncode)
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-worker-before-1.log
+2026-12-15T16:10:48.434 begin drain
+2026-12-15T16:10:48.534 worker-exit 0 maxrss 5205999616
+2026-12-15T16:10:48.534 end drain 0 0
+2026-12-15T16:17:40.771 begin /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Shan.lean
+2026-12-15T16:17:40.775 worker-start 84040
+setup YM.MergeProof.North.Shan Δ=64ms rss=70 peak=70
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/one.py
+"""Use exactly the same single-job lock for on-demand one-off compiler commands."""
+from pathlib import Path
+import datetime,os,sys,subprocess,fcntl,resource,time,shlex
+root=Path(os.environ['REPLAY_ROOT'])
+with (root/'_tmp'/'lean.lock').open('a') as f:
+ fcntl.flock(f,fcntl.LOCK_EX)
+ print('locked',datetime.datetime.now().isoformat(),shlex.join(sys.argv[1:]),flush=True)
+ t=time.monotonic()
+ r=subprocess.run(sys.argv[1:])
+ print('exit',r.returncode,'wall',round(time.monotonic()-t,3),resource.getrusage(resource.RUSAGE_CHILDREN),flush=True)
+ sys.exit(r.returncode)
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'switch|elab|page|setup|startPaging|import|main|REPLAY' _out/paged4/Driver.lean
+7:import all Lean.Environment
+8:import all Lean.Elab.Frontend
+9:import all Lean.LibrarySuggestions.SymbolFrequency
+10:import all Lean.LibrarySuggestions.SineQuaNon
+11:import all Lean.Compiler.LCNF.Specialize
+12:import Lean.Compiler.LCNF.EmitC
+13:import all Lean.Shell
+14:import Lean
+18:@[extern "replay_start_paging"] opaque startPaging : BaseIO Unit
+21:@[extern "replay_page"] opaque page (rs : Array CompactedRegion) (hi lo : USize) : BaseIO Unit
+43:   unaltered. When sharing the environment with Lean elaboration tasks the
+45:   host the original 16 KiB mapping pages alone overrun the RSS limit.
+72:def indexData (d : ModuleData) (main : Bool) : StateM Dictionary ModuleData := do
+73:  let imports ← d.imports.mapM fun i => return {i with module := ← intern i.module}
+79:    imports, entries, extraConstNames := d.extraConstNames.map copyKey,
+80:    constNames := if main then d.constNames.map copyKey else d.constNames,
+81:    constants := if main then d.constants.map copyInfo else d.constants}
+125:/-- In .private mode every transitive import is loaded at the same full level.
+126:    Repeat Lean's left-to-right DFS from *these* imports. -/
+127:partial def selectImports (all : ImportState) (imports : Array Import) :
+129:  for i in imports do
+132:    unless m.importAll && m.hasData && !m.isExported && m.irPhases == .all do
+133:      throw <| IO.userError s!"unexpected import mode: {i.module}"
+134:    let some d := m.mainModule? | throw <| IO.userError s!"no data for {i.module}"
+135:    selectImports all d.imports
+139:def loadMore (db : Warm) (imports : Array Import) (arts : NameMap ImportArtifacts)
+143:    throw <| IO.userError s!"refusing to overwrite imported module {dst}"
+145:  let (_,all) ← importModulesCore imports .private arts |>.run all
+156:    if i % 200 == 0 then page regions 3050 1550
+160:  page regions 3400 2200
+164:    its own import order and membership. -/
+171:def readImports (db : Warm) (imports : Array Import) (arts : NameMap ImportArtifacts)
+174:    if let some root ← IO.getEnv "REPLAY_ROOT" then
+178:  loadMore db imports arts dst
+179:  let (_,active) ← selectImports (← db.data.get) imports |>.run default
+189:assumption that the previous import order or even membership is preserved.
+209:def compareTables (s : ImportState) (imports : Array Import) (ts : Tables)
+211:  page rs 2000 1250
+212:  let env ← finalizeImport s imports {} 0 false false
+214:    throw <| IO.userError "reference import size mismatch"
+216:    if ts.indices[n]? != some i then throw <| IO.userError s!"reference import index mismatch {n}"
+221:  page rs 2550 1400
+245:      let some d := mod.mainModule? | throw <| IO.userError s!"lost module data {m}"
+286:    if added % 320 == 0 then page regions 3300 1800
+319:/- The three extensions below are pure folds of the entries in import order.
+342:/- Lean.LibrarySuggestions.SymbolFrequency uses a pointwise sum over all imported
+345:def importFrequencies (db : Warm) (s : ImportState) (env : Environment) : IO Unit := do
+378:  let all := state.importedEntries
+427:  /- For extensions starting at `startingAt`, ensure their `importedEntries` array have size `mods.size`. -/
+431:      { s with importedEntries := empty }
+440:          { s with importedEntries := s.importedEntries.set! modIdx entries }
+447:    -- Recall that the size of the array stored `persistentEnvExtensionRef` may increase when we import user-defined environment extensions.
+456:      if i % 8 == 0 then page regions 3650 2200
+464:          let newState ← foldExtension db names extDescr s.importedEntries { env := env, opts := opts }
+475:        -- a user-defined persistent extension is imported.
+476:        -- Thus, we invoke `sharedEmptyEntries` to update the array `importedEntries` with the entries for the new extensions.
+484:def prepare (db : Warm) (regions : Array CompactedRegion) (s : ImportState) (imports : Array Import) (opts : Options) (trustLevel : UInt32 := 0)
+490:    let some data := mod.mainModule? |
+500:  if (← IO.getEnv "REPLAY_COMPARE") == some "1" then compareTables s imports cache regions
+505:  page regions 3450 2150
+510:    quotInit        := !imports.isEmpty -- We assume `Init.Prelude` initializes quotient module
+514:      trustLevel, imports, moduleData, isModule
+531:    importRealizationCtx? := none
+550:    page regions 3150 1950
+553:    page regions 3350 2050
+554:    importFrequencies db s env
+563:  return { env with importRealizationCtx? := some {
+576:  else s.elabSnap.resultSnap.get.cmdState
+578:def checkFile (db : Warm) (source setupPath outO outI outC : System.FilePath) (json : Bool) :
+584:  let setup ← ModuleSetup.load setupPath
+585:  if !setup.plugins.isEmpty || !setup.dynlibs.isEmpty || setup.isModule || setup.imports?.isSome then
+586:    throw <| IO.userError "unexpected module setup"
+587:  let name := setup.name
+593:  let opts := Lean.internal.cmdlineSnapshots.setIfNotSet setup.options.toOptions true
+596:  stamp s!"setup {name}" start
+597:  let imports := stx.imports
+600:    let s ← readImports db imports setup.importArts name
+602:    let env ← prepare db (← db.regions.get) s imports opts 0 false true
+603:    return env.setMainModule name |>.setModulePackage setup.package?
+604:  let msgs := checkDeprecatedImports headerEnv imports opts inputCtx stx.startPos msgs stx stx
+613:      ngen := {namePrefix := `_import}
+615:        (Elab.Info.ofCommandInfo {elaborator := `header, stx})
+617:          Elab.InfoTree.node (Elab.Info.ofCommandInfo {elaborator := `import, stx := it})
+621:  page (← db.regions.get) 600 400
+622:  startPaging
+623:  stamp "start elaboration" start
+648:  page (← db.regions.get) 3150 1750
+658:    let .ok [src,setup,o,i,c] := fromJson? (α := List String) data | throw <| IO.userError "malformed arguments"
+660:    let rc ← checkFile db src setup o i c true
+667:public def main (args : List String) : IO UInt32 := do
+681:      let rc ← checkFile db (a ++ ".lean") (a ++ ".setup.json") (a ++ ".olean") (a ++ ".ilean") (a ++ ".c") false
+685:    let rc ← checkFile db (a ++ ".lean") (".lake/build/ir/" ++ a ++ ".setup.json")
+689:    if (← IO.getEnv "REPLAY_TRIAL") == some "1" then continue
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-1.log
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/paged4/ConcurrentTest.c
+cat: _out/paged4/ConcurrentTest.c: No such file or directory
+
+[exit 1]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-worker-before-1.log
+  ext Lean.Parser.parserExtension Δ=259ms rss=3731 peak=3731
+  ext Lean.PrettyPrinter.Delaborator.appUnexpanderAttribute Δ=17ms rss=2231 peak=3732
+  fold Lean.Meta.simpExtension 0/6621
+  ext Lean.Meta.simpExtension Δ=735ms rss=2676 peak=3732
+  ext Lean.Elab.macroAttribute Δ=28ms rss=2702 peak=3732
+  ext Lean.Meta.Grind.grindExt Δ=20ms rss=2731 peak=3732
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'maxMemory|\.async|limit|\bopts\b|initArena' _out/paged4/Driver.lean | tail -n 17
+45:   host the original 16 KiB mapping pages alone overrun the RSS limit.
+443:private partial def cachedExtensions (db : Warm) (names : Array Name) (regions : Array CompactedRegion) (env : Environment) (mods : Array ModuleData) (opts : Options) : IO Environment := do
+464:          let newState ← foldExtension db names extDescr s.importedEntries { env := env, opts := opts }
+471:        runInitAttrs env opts
+484:def prepare (db : Warm) (regions : Array CompactedRegion) (s : ImportState) (imports : Array Import) (opts : Options) (trustLevel : UInt32 := 0)
+551:    env ← cachedExtensions db s.moduleNames regions env moduleData opts
+566:    opts
+593:  let opts := Lean.internal.cmdlineSnapshots.setIfNotSet setup.options.toOptions true
+594:  let opts := Elab.async.set opts false
+595:  if debug.skipKernelTC.get opts then throw <| IO.userError "kernel checking required"
+602:    let env ← prepare db (← db.regions.get) s imports opts 0 false true
+604:  let msgs := checkDeprecatedImports headerEnv imports opts inputCtx stx.startPos msgs stx stx
+606:  let opts ← Language.Lean.reparseOptions opts
+607:  let cs := Command.mkState headerEnv msgs opts
+626:  let hasErrors ← snaps.runAndReport opts json
+630:  let finalOpts := final.scopes[0]!.opts
+668:  initArena
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 38 _out/paged4/Driver.lean
+    stamp s!"total {src}" ts
+    IO.println s!"::replay-exit {rc}"
+    stdout.flush
+    if rc != 0 then IO.Process.exit rc.toUInt8
+  return 0
+
+public def main (args : List String) : IO UInt32 := do
+  initArena
+  Lean.Internal.setMaxMemory (4250 * 1024 * 1024)
+  initSearchPath (← findSysroot)
+  let db ← Warm.new
+  if args == ["serve"] then return ← serve db
+  for a in args do
+    let start ← IO.monoMsNow
+    if a.startsWith "@" then
+      let names := ((← IO.FS.readFile (a.drop 1).toString).splitOn "\n").toArray
+      withImporting do initialRead db {} .anonymous ((names.filter (!·.isEmpty)).map String.toName)
+      stamp "preload" start
+      continue
+    if a.startsWith "../../_tmp/" then
+      let rc ← checkFile db (a ++ ".lean") (a ++ ".setup.json") (a ++ ".olean") (a ++ ".ilean") (a ++ ".c") false
+      stamp "trial" start
+      if rc != 0 then return rc
+      continue
+    let rc ← checkFile db (a ++ ".lean") (".lake/build/ir/" ++ a ++ ".setup.json")
+      "../../_tmp/probe.olean" "../../_tmp/probe.ilean" "../../_tmp/probe.c" false
+    stamp "iteration" start
+    if rc != 0 then return rc
+    if (← IO.getEnv "REPLAY_TRIAL") == some "1" then continue
+    for (ext,dir) in [("olean","lib/lean"),("ilean","lib/lean"),("c","ir")] do
+      let real ← IO.FS.readBinFile (".lake/build/" ++ dir ++ "/" ++ a ++ "." ++ ext)
+      let made ← IO.FS.readBinFile ("../../_tmp/probe." ++ ext)
+      if real != made then
+        IO.eprintln s!"mismatch {a}.{ext} {real.size} {made.size}"
+        return 2
+    IO.eprintln s!"identical {a} .olean .ilean .c"
+  (← IO.getStdout).flush
+  IO.Process.exit 0
+
+[exit 0]
+```
+
+
+
+```text
+$ ls -la _out/paged4
+total 224
+drwxr-xr-x@   9 jonBridger  staff    288 Dec 15 16:15 .
+drwxr-xr-x  148 jonBridger  staff   4736 Dec 15 16:17 ..
+-rwxr-xr-x@   1 jonBridger  staff  51760 Dec 15 16:15 ConcurrentTest
+-rw-r--r--@   1 jonBridger  staff  32986 Dec 15 16:15 Driver.lean
+-rw-r--r--@   1 jonBridger  staff    345 Dec 15 16:15 compile.sh
+-rw-r--r--@   1 jonBridger  staff   1093 Dec 15 16:15 concurrent.c
+-rw-r--r--@   1 jonBridger  staff    927 Dec 15 16:15 inspect.py
+-rw-r--r--@   1 jonBridger  staff   2962 Dec 15 16:15 io.c
+-rw-r--r--@   1 jonBridger  staff   4695 Dec 15 16:17 pages.c
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/watch.py
+2026-12-15 16:18:15 ok 3914 distinct 3914 failed attempts 1 last success YM/MergeProof/North/Shan 0 s ago
+s/module wall last 100/500/2000 15.618 4.834 2.551 compiler mean last 500 1.962
+elaboration starts after mean 1070 ms; latest total /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Shan.lean Δ=33694ms rss=2477 peak=3732
+imports ['13562'] parent MiB 54
+last failed (datetime.datetime(2026, 12, 15, 15, 50, 5, 146000), 'YM/Planned/PRIMARY_INTEGRAL_295/Lumos', 14.762)
+Lake Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean:38:6: (kernel) excessive memory consumption detected
+error: Lean exited with code 250
+
+[exit 0]
+```
+
+`build-paged4-1.log` finished with exit status 0.
+
+
+
+```text
+$ vm_stat
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4287.
+Pages active:                                 312235.
+Pages inactive:                               307813.
+Pages speculative:                              3635.
+Pages throttled:                                   0.
+Pages wired down:                             191733.
+Pages purgeable:                                1153.
+"Translation faults":                     6203718244.
+Pages copy-on-write:                       203513157.
+Pages zero filled:                        2510357351.
+Pages reactivated:                         497852230.
+Pages purged:                               24040711.
+File-backed pages:                            475617.
+Anonymous pages:                              148066.
+Pages stored in compressor:                   707805.
+Pages occupied by compressor:                 194232.
+Decompressions:                            655774811.
+Compressions:                              727122560.
+Pageins:                                   407864112.
+Pageouts:                                    1080764.
+Swapins:                                     2486318.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ uptime
+16:18  1 user, load averages: 1.92 2.14 2.27
+
+[exit 0]
+```
+
+
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && MIMALLOC_ARENA_RESERVE=0 REPLAY_TRIAL=1 LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/paged4/Driver" YM/Planned/PRIMARY_INTEGRAL_295/Lumos
+```
+
+[Full output](build-paged4-Lumos-1.log)
+
+
+
+```text
+$ tail -n 10 _out/build-worker-before-1.log
+extensions Δ=780ms rss=2828 peak=3732
+suggestions Δ=810ms rss=2852 peak=3732
+start elaboration Δ=1260ms rss=2852 peak=3732
+kernel (12 constants) Δ=1819ms rss=2900 peak=3732
+output YM.MergeProof.North.SkyFall Δ=1955ms rss=2909 peak=3732
+total /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/SkyFall.lean Δ=1955ms rss=2909 peak=3732
+2026-12-15T16:18:23.308 end /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/SkyFall.lean 0 0
+2026-12-15T16:18:23.309 begin drain
+2026-12-15T16:18:23.420 worker-exit 0 maxrss 5205999616
+2026-12-15T16:18:23.420 end drain 0 0
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+  ext Lean.Meta.simpExtension Δ=64ms rss=2799 peak=3098
+  ext Lean.Elab.macroAttribute Δ=9ms rss=2805 peak=3098
+  ext Mathlib.Meta.FunProp.functionTheoremsExt Δ=9ms rss=2831 peak=3098
+extensions Δ=721ms rss=2832 peak=3098
+suggestions Δ=800ms rss=2935 peak=3098
+start elaboration Δ=2231ms rss=488 peak=3098
+worker pid 84220, working set rss=488 MiB after 0 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-low-Lumos-1.log
+  ext Mathlib.Meta.FunProp.functionTheoremsExt Δ=10ms rss=2831 peak=3099
+extensions Δ=776ms rss=2833 peak=3099
+suggestions Δ=828ms rss=2935 peak=3099
+start elaboration Δ=13620ms rss=489 peak=3099
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+exit -6 wall 33.11 resource.struct_rusage(ru_utime=19.173524, ru_stime=3.018092, ru_maxrss=5478236160, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=656251, ru_majflt=109733, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=4227, ru_nivcsw=72281)
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n -C 7 'P.garment' release/lean/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean
+32-private lemma compactMap (hf:H=A*J*A.transpose): MapB ι H=(MapB ι A)*(MapB ι J)*star (MapB ι A):=by rw [hf,map_mul,map_mul,←conjTranspose_eq_transpose_of_trivial]; rw [show A.conjTranspose=star A from rfl,Tropics.starMap]
+33-end Logic
+34-
+35-variable (P:Torch G S) (z:Site c→G.El) (V:Config G c)(hb:S.patch.Branches S.kernel G)
+36-section
+37-include hb
+38-lemma blaze (h:(P.staged (Lattice.gauge z V)).PosSemidef): MeasurePreserving (P.vapor z) (multivariateGaussian 0 (P.staged V)) (multivariateGaussian 0 (P.staged (Lattice.gauge z V))) ∧ (P.staged V).PosSemidef :=by
+39:   have hp:= (P.garment z V hb 1).1
+40-   have hx:(P.staged V).PosSemidef:= litPlate (ι:=P.Index) (A:=(harp P.clan).paint (flatten (S:=S) z)⁻¹) h hp.bounce.character
+41-   exact ⟨stock (ι:=P.Index) (u:=P.vapor z) h hx (compactMap (ι:=P.Index) (A:=(harp P.clan).paint (flatten (S:=S) z)) hp.character),hx⟩
+42-
+43-lemma treasure {H:Hol G}(T : SectionData F)(ht:T.Sound H)(i:F.Index)(t ξ:ℝ)(h:(P.staged (Lattice.gauge z V)).PosSemidef) :
+44-     P.quest (Lattice.gauge z V) t ξ T i=P.quest V t ξ T i:=by
+45-   let W:=Lattice.gauge z V; have he:MeasurePreserving (P.vapor z) (multivariateGaussian 0 (P.staged V)) (multivariateGaussian 0 (P.staged W)):= (blaze P z V hb h).1
+46-   unfold Torch.quest; rw [show Lattice.gauge z V=W from rfl, ← he.map_eq, integral_map he.measurable.aemeasurable]
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 8 _out/build-paged4-Lumos-1.log
+  ext Lean.Meta.simpExtension Δ=64ms rss=2799 peak=3098
+  ext Lean.Elab.macroAttribute Δ=9ms rss=2805 peak=3098
+  ext Mathlib.Meta.FunProp.functionTheoremsExt Δ=9ms rss=2831 peak=3098
+extensions Δ=721ms rss=2832 peak=3098
+suggestions Δ=800ms rss=2935 peak=3098
+start elaboration Δ=2231ms rss=488 peak=3098
+worker pid 84220, working set rss=488 MiB after 0 paging cycles
+worker pid 84220, working set rss=1874 MiB after 0 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 8 _out/build-parent-memory.log
+2026-12-15T15:49:06 66367 96 373440512 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Blush/Sails.lean
+2026-12-15T15:50:21 66367 96 330170368 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Planned/PRIMARY_INTEGRAL_295/Largo.lean
+2026-12-15T15:51:22 66367 96 394477568 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Quartz.lean
+2026-12-15T15:52:27 66367 96 362348544 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Next/RANK/Bounty.lean
+2026-12-15T15:53:57 66367 96 284377088 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/ProjectorNext/REAL_REFLECTION_COMPRESSION/Kernel.lean
+2026-12-15T15:54:58 66367 96 403144704 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Nigella.lean
+2026-12-15T16:10:12 66367 96 408076288 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Wraith.lean
+2026-12-15T16:17:40 66367 96 57278464 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Shan.lean
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2716 user/sys CPU seconds [8.93, 1.07] faults/pageins 526238 5835
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 10 _out/build-paged4-Lumos-1.log
+extensions Δ=721ms rss=2832 peak=3098
+suggestions Δ=800ms rss=2935 peak=3098
+start elaboration Δ=2231ms rss=488 peak=3098
+worker pid 84220, working set rss=488 MiB after 0 paging cycles
+worker pid 84220, working set rss=1874 MiB after 0 paging cycles
+worker pid 84220, working set rss=3306 MiB after 0 paging cycles
+paging 1, 31 blocks, 3352 to 2899 MiB in 1105 ms, offset 992 MiB
+paging 2, 17 blocks, 3361 to 2892 MiB in 748 ms, offset 1536 MiB
+paging 3, 16 blocks, 3355 to 2864 MiB in 794 ms, offset 2048 MiB
+worker pid 84220, working set rss=2864 MiB after 3 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/driver/worker.py
+"""Handle local serial Lake jobs, with one immutable import cache per build."""
+import os, pathlib, sys, time, socket, json, subprocess, datetime, resource, fcntl
+root=pathlib.Path(os.environ['REPLAY_ROOT'])
+here=pathlib.Path(__file__).resolve().parent
+os.chdir(root/'release'/'lean')
+sockpath='../../_tmp/compiler.sock'
+os.environ['LEAN_PATH']=(root/'_out'/'lean-path.txt').read_text().strip()
+os.environ['LEAN_NUM_THREADS']='3'
+def info(*msg):
+ print(datetime.datetime.now().isoformat(timespec='milliseconds'),*msg,flush=True)
+p=None
+def done():
+ global p
+ if p is not None:
+  p.stdin.close()
+  rc=p.wait()
+  info('worker-exit',rc,'maxrss',resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+  p=None
+  return rc
+ return 0
+def job(args):
+ global p
+ if args==['stop'] or args==['drain']: return done(),b''
+ if len(args)!=5: raise ValueError('unexpected job')
+ if p is None:
+  p=subprocess.Popen([here/'Driver','serve'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+  info('worker-start',p.pid)
+ p.stdin.write(json.dumps(args,ensure_ascii=False).encode()+b'\n')
+ p.stdin.flush()
+ data=[]
+ while True:
+  line=p.stdout.readline()
+  if not line:
+   rc=done()
+   return rc or 1,b''.join(data)+b'Lean worker exited before completion\n'
+  if line.startswith(b'::replay-exit '):
+   rc=int(line.split()[1])
+   if rc: done()
+   return rc,b''.join(data)
+  data.append(line)
+with socket.socket(socket.AF_UNIX,socket.SOCK_STREAM) as s:
+ s.bind(sockpath)
+ try:
+  s.listen(1)
+  info('ready')
+  while True:
+   conn,_=s.accept()
+   with conn:
+    args=json.loads(conn.makefile('rb').readline())
+    info('begin',args[0])
+    rc,output=job(args)
+    info('end',args[0],rc,len(output))
+    conn.sendall(str(rc).encode()+b'\n'+output)
+    if args==['stop']:break
+ finally:
+  done()
+  os.unlink(sockpath)
+
+[exit 0]
+```
+
+
+
+```text
+$ head -n 30 _out/build-workload-1.log
+3000 11901 {'size': 5805.92, 'rewrites': 17.62, 'arithmetic': 4.45, 'basic': 26.67}
+done 3161 {'size': 7763.74, 'rewrites': 21.23, 'arithmetic': 6.17, 'basic': 36.66}
+10000 12377 {'size': 6081.39, 'rewrites': 11.1, 'arithmetic': 3.88, 'basic': 25.85}
+20000 2541 {'size': 4990.56, 'rewrites': 6.07, 'arithmetic': 3.16, 'basic': 18.15}
+30000 5663 {'size': 5149.75, 'rewrites': 4.98, 'arithmetic': 2.77, 'basic': 14.71}
+40000 2014 {'size': 6250.18, 'rewrites': 4.27, 'arithmetic': 1.96, 'basic': 13.74}
+
+[exit 0]
+```
+
+
+
+```text
+$ wc -l _out/driver8/Driver.lean _out/replay.md _out/commands.md _out/build-worker-before-1.log
+     693 _out/driver8/Driver.lean
+      61 _out/replay.md
+   34999 _out/commands.md
+   61926 _out/build-worker-before-1.log
+   97679 total
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 8 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=1874 MiB after 0 paging cycles
+worker pid 84220, working set rss=3306 MiB after 0 paging cycles
+paging 1, 31 blocks, 3352 to 2899 MiB in 1105 ms, offset 992 MiB
+paging 2, 17 blocks, 3361 to 2892 MiB in 748 ms, offset 1536 MiB
+paging 3, 16 blocks, 3355 to 2864 MiB in 794 ms, offset 2048 MiB
+worker pid 84220, working set rss=2864 MiB after 3 paging cycles
+paging 4, 16 blocks, 3352 to 2883 MiB in 944 ms, offset 2560 MiB
+paging 5, 14 blocks, 3359 to 2892 MiB in 845 ms, offset 3008 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3158 user/sys CPU seconds [13.56, 3.84] faults/pageins 1112676 6847
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 10 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=1874 MiB after 0 paging cycles
+worker pid 84220, working set rss=3306 MiB after 0 paging cycles
+paging 1, 31 blocks, 3352 to 2899 MiB in 1105 ms, offset 992 MiB
+paging 2, 17 blocks, 3361 to 2892 MiB in 748 ms, offset 1536 MiB
+paging 3, 16 blocks, 3355 to 2864 MiB in 794 ms, offset 2048 MiB
+worker pid 84220, working set rss=2864 MiB after 3 paging cycles
+paging 4, 16 blocks, 3352 to 2883 MiB in 944 ms, offset 2560 MiB
+paging 5, 14 blocks, 3359 to 2892 MiB in 845 ms, offset 3008 MiB
+paging 6, 18 blocks, 3351 to 2881 MiB in 2553 ms, offset 3584 MiB
+worker pid 84220, working set rss=2881 MiB after 6 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/times.py
+from pathlib import Path
+from collections import defaultdict
+import re,sys,statistics as stat
+o=Path(__file__).resolve().parent
+file=o/(sys.argv[1] if len(sys.argv)>1 else 'build-worker-before-1.log')
+with file.open('rb') as f:
+ f.seek(max(0,file.stat().st_size-6000000))
+ lines=f.read().decode(errors='replace').splitlines()
+records=[]
+for line in lines:
+ m=re.match(r' *(\w+) (.*?)?Δ=(\d+)ms rss=(\d+) peak=(\d+)',line)
+ if not m:continue
+ k,a,t,r,p=m[1],m[2].strip(),int(m[3]),int(m[4]),int(m[5])
+ if k=='setup': row=defaultdict(int)
+ if 'row' not in locals():continue
+ if k=='read':row['n']=int(a)
+ if k=='ext':row[a.split('.')[-1]]=t
+ else:row[k]=t
+ if k=='total' and 'maps' in row:
+  row['fromread']=row['read']-row['setup']
+  row['init']=row['entries']-row['maps']
+  row['fold']=row['extensions']-row['entries']
+  row['post']=row['start']-row['read']-row['extensions']
+  row['elab']=row['kernel']-row['start']
+  row['emit']=row['output']-row['kernel']
+  records.append(dict(row))
+for n,m in [(0,10000),(10000,15000),(15000,25000),(25000,35000),(35000,50000)]:
+ xs=[x for x in records if n<=x['n']<m][-250:]
+ if not xs:continue
+ def avg(k):return round(stat.mean(x.get(k,0) for x in xs))
+ print(n,'to',m,'latest',len(xs),'averages ms',{k:avg(k) for k in 'n setup fromread maps init fold post start elab emit total'.split()})
+ ext=['instanceExtension','specCacheExt','parserExtension','simpExtension','namespacesExt','extension','functionTheoremsExt','grindExt']
+ print('extension costs above 8ms (mean ms)',{k:avg(k) for k in ext},'median elaboration',round(stat.median(x['elab'] for x in xs)))
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2992 user/sys CPU seconds [14.04, 4.69] faults/pageins 1237866 7013
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 4, 16 blocks, 3352 to 2883 MiB in 944 ms, offset 2560 MiB
+paging 5, 14 blocks, 3359 to 2892 MiB in 845 ms, offset 3008 MiB
+paging 6, 18 blocks, 3351 to 2881 MiB in 2553 ms, offset 3584 MiB
+worker pid 84220, working set rss=2881 MiB after 6 paging cycles
+paging 7, 9 blocks, 3382 to 2891 MiB in 6222 ms, offset 3872 MiB
+worker pid 84220, working set rss=2891 MiB after 7 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/times.py
+0 to 10000 latest 250 averages ms {'n': 5188, 'setup': 17, 'fromread': 85, 'maps': 51, 'init': 20, 'fold': 203, 'post': 9, 'start': 386, 'elab': 943, 'emit': 72, 'total': 1402}
+extension costs above 8ms (mean ms) {'instanceExtension': 8, 'specCacheExt': 35, 'parserExtension': 37, 'simpExtension': 31, 'namespacesExt': 0, 'extension': 0, 'functionTheoremsExt': 5, 'grindExt': 0} median elaboration 352
+10000 to 15000 latest 250 averages ms {'n': 13187, 'setup': 50, 'fromread': 396, 'maps': 119, 'init': 51, 'fold': 446, 'post': 94, 'start': 1155, 'elab': 1044, 'emit': 299, 'total': 2500}
+extension costs above 8ms (mean ms) {'instanceExtension': 37, 'specCacheExt': 44, 'parserExtension': 56, 'simpExtension': 99, 'namespacesExt': 3, 'extension': 2, 'functionTheoremsExt': 11, 'grindExt': 2} median elaboration 661
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2910 user/sys CPU seconds [14.3, 5.46] faults/pageins 1321516 7098
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '1,187p' _out/driver8/Driver.lean
+/-
+Copyright (c) 2019 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura
+-/
+module
+import all Lean.Environment
+import all Lean.Elab.Frontend
+import all Lean.LibrarySuggestions.SymbolFrequency
+import all Lean.LibrarySuggestions.SineQuaNon
+import all Lean.Compiler.LCNF.Specialize
+import Lean.Compiler.LCNF.EmitC
+import all Lean.Shell
+import Lean
+
+open Lean
+@[extern "replay_rss"] opaque rss : BaseIO USize
+@[extern "replay_peak"] opaque peak : BaseIO USize
+@[extern "replay_page"] opaque page (rs : Array CompactedRegion) (hi lo : USize) : BaseIO Unit
+
+def stamp (label : String) (t : Nat) : IO Unit := do
+  IO.eprintln s!"{label} Δ={(← IO.monoMsNow)-t}ms rss={← rss} peak={← peak}"
+
+
+namespace Lean
+
+/- A cache lives for ONE forward topological Lake build. Kernel input is solely
+   published compiler artifacts and outputs of modules already compiled in that
+   build. Import order is per header. Exclude all other cached modules. -/
+abbrev Duplicates := Std.HashMap Name (List (Nat × Option ConstantInfo))
+
+structure Tables where
+  mods : Array Name := #[]
+  duplicates : Duplicates := {}
+  indices : Std.HashMap Name ModuleIdx := {}
+  consts : Std.HashMap Name ConstantInfo := {}
+  deriving Inhabited
+
+/- Hoist only the outer constructors of Name and ConstantInfo into a contiguous
+   heap working set, leaving all actual declarations, types, proofs and values
+   unaltered. When sharing the environment with Lean elaboration tasks the
+   runtime visits each hash-map key and value for reference counting. On this
+   host the original 16 KiB mapping pages alone overrun the RSS limit.
+   The copied headers are pinned only for this single process/build. -/
+@[noinline] def copyStr (p : Name) (s : String) : Name := .str p s
+@[noinline] def copyNum (p : Name) (n : Nat) : Name := .num p n
+def copyKey : Name → Name
+  | .anonymous => .anonymous
+  | .str p s => copyStr p s
+  | .num p n => copyNum p n
+@[noinline] def copyCtor {α : Type} (wrap : α → ConstantInfo) (v : α) : ConstantInfo := wrap v
+def copyInfo : ConstantInfo → ConstantInfo
+  | .axiomInfo x => copyCtor .axiomInfo x
+  | .defnInfo x => copyCtor .defnInfo x
+  | .thmInfo x => copyCtor .thmInfo x
+  | .opaqueInfo x => copyCtor .opaqueInfo x
+  | .quotInfo x => copyCtor .quotInfo x
+  | .inductInfo x => copyCtor .inductInfo x
+  | .ctorInfo x => copyCtor .ctorInfo x
+  | .recInfo x => copyCtor .recInfo x
+
+abbrev Dictionary := Std.HashMap Name Name
+def intern (n : Name) : StateM Dictionary Name := do
+  let keys ← get
+  if let some k := keys[n]? then return k
+  let k := copyKey n
+  modify (·.insert n k)
+  return k
+
+def indexData (d : ModuleData) (main : Bool) : StateM Dictionary ModuleData := do
+  let imports ← d.imports.mapM fun i => return {i with module := ← intern i.module}
+  let entries ← d.entries.mapM fun (k,a) => do
+    let k ← intern k
+    let copy := a.foldl (init := Array.emptyWithCapacity a.size) fun b x => b.push x
+    return (k,copy)
+  return {d with
+    imports, entries, extraConstNames := d.extraConstNames.map copyKey,
+    constNames := if main then d.constNames.map copyKey else d.constNames,
+    constants := if main then d.constants.map copyInfo else d.constants}
+
+def indexModule (m : ImportedModule) (dict : Dictionary) : IO (ImportedModule × Dictionary) := do
+  let mut parts := m.parts
+  let mut dict := dict
+  if let some (d,r) := parts.back? then
+    let (d,newDict) := indexData d true dict
+    dict := newDict
+    let d ← unsafe Runtime.markPersistent d
+    parts := parts.pop.push (d,r)
+  if parts.size == 3 then
+    let some (d,r) := parts[1]? | throw <| IO.userError "missing server data"
+    let (d,newDict) := indexData d false dict
+    dict := newDict
+    let d ← unsafe Runtime.markPersistent d
+    parts := parts.set! 1 (d,r)
+  let mut ir := m.irData?
+  if let some (d,r) := ir then
+    let (d,newDict) := indexData d false dict
+    dict := newDict
+    let d ← unsafe Runtime.markPersistent d
+    ir := some (d,r)
+  return ({m with parts, irData? := ir},dict)
+
+structure Segments (α σ : Type) where
+  names : Array Name
+  blocks : Array (σ × ScopedEnvExtension.ScopedEntries α)
+  last : σ × ScopedEnvExtension.ScopedEntries α
+
+structure Warm where
+  simpBlocks : IO.Ref (List (Segments Meta.SimpEntry Meta.SimpTheorems))
+  instBlocks : IO.Ref (List (Segments Meta.InstanceEntry Meta.Instances))
+  dict : IO.Ref Dictionary
+  data : IO.Ref ImportState
+  smallTables : IO.Ref Tables
+  tables : IO.Ref Tables
+  memo : IO.Ref (NameMap (List (Array Name × EnvExtensionState)))
+  smallFreq : IO.Ref (Std.HashMap Name (Array (NameMap Nat)) × NameMap Nat)
+  freq : IO.Ref (Std.HashMap Name (Array (NameMap Nat)) × NameMap Nat)
+  regions : IO.Ref (Array CompactedRegion)
+
+def Warm.new : IO Warm :=
+  return ⟨← IO.mkRef [], ← IO.mkRef [], ← IO.mkRef {}, ← IO.mkRef default, ← IO.mkRef {}, ← IO.mkRef {}, ← IO.mkRef {}, ← IO.mkRef ({},{}), ← IO.mkRef ({},{}), ← IO.mkRef #[]⟩
+
+/-- In .private mode every transitive import is loaded at the same full level.
+    Repeat Lean's left-to-right DFS from *these* imports. -/
+partial def selectImports (all : ImportState) (imports : Array Import) :
+    StateT ImportState IO Unit := do
+  for i in imports do
+    if (← get).moduleNameMap.contains i.module then continue
+    let some m := all.moduleNameMap[i.module]? | throw <| IO.userError s!"missing {i.module}"
+    unless m.importAll && m.hasData && !m.isExported && m.irPhases == .all do
+      throw <| IO.userError s!"unexpected import mode: {i.module}"
+    let some d := m.mainModule? | throw <| IO.userError s!"no data for {i.module}"
+    selectImports all d.imports
+    modify fun st => {moduleNameMap := st.moduleNameMap.insert i.module {m with isMeta := i.isMeta},
+                      moduleNames := st.moduleNames.push i.module}
+
+def loadMore (db : Warm) (imports : Array Import) (arts : NameMap ImportArtifacts)
+    (dst : Name) : IO Unit := do
+  let all ← db.data.swap default
+  if all.moduleNameMap.contains dst then
+    throw <| IO.userError s!"refusing to overwrite imported module {dst}"
+  let n := all.moduleNames.size
+  let (_,all) ← importModulesCore imports .private arts |>.run all
+  let mut regions ← db.regions.swap #[]
+  let mut all := all
+  let mut dict ← db.dict.swap {}
+  for i in n...all.moduleNames.size do
+    if let some m := all.moduleNameMap[all.moduleNames[i]!]? then
+      let (m,ds) ← indexModule m dict
+      dict := ds
+      all := {all with moduleNameMap := all.moduleNameMap.insert m.module m}
+      for part in m.parts do regions := regions.push part.2
+      if let some part := m.irData? then regions := regions.push part.2
+    if i % 200 == 0 then page regions 3050 1550
+  db.dict.set dict
+  db.regions.set regions
+  db.data.set all
+  page regions 3400 2200
+
+/-- When launching a cold worker on a large closure, stage the disk reads
+    in dependency order. The header traversal below still computes exactly
+    its own import order and membership. -/
+def initialRead (db : Warm) (arts : NameMap ImportArtifacts) (dst : Name)
+    (names : Array Name) : IO Unit := do
+  for i in [0:names.size:384] do
+    let pre : Array Import := (names.extract i (i+384)).map fun n => {module := n}
+    loadMore db pre arts dst
+
+def readImports (db : Warm) (imports : Array Import) (arts : NameMap ImportArtifacts)
+    (dst : Name) : IO ImportState := do
+  if arts.size > (← db.data.get).moduleNames.size + 11500 then
+    if let some root ← IO.getEnv "REPLAY_ROOT" then
+      let f := root ++ "/_out/required-before.txt"
+      let names := ((← IO.FS.readFile f).splitOn "\n").toArray.map String.toName
+      initialRead db arts dst (names.filter fun n => n != dst && arts.contains n)
+  loadMore db imports arts dst
+  let (_,active) ← selectImports (← db.data.get) imports |>.run default
+  return active
+
+
+/-
+Ordered reconstruction of the two maps returned by finalizeImport. One module
+occurs once. A key usually has just one provider. Keep that exact ConstantInfo
+for a retained module and reindex it to the module's current header position.
+For every key with multiple providers, keep ALL contributions (including IR-
+only names) and run Lean's conflict check in the current order. This makes no
+assumption that the previous import order or even membership is preserved.
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2881 MiB after 6 paging cycles
+paging 7, 9 blocks, 3382 to 2891 MiB in 6222 ms, offset 3872 MiB
+worker pid 84220, working set rss=2891 MiB after 7 paging cycles
+paging 8, 19 blocks, 3352 to 2882 MiB in 1517 ms, offset 4480 MiB
+paging 9, 393 blocks, 3380 to 2895 MiB in 4194 ms, offset 672 MiB
+worker pid 84220, working set rss=2895 MiB after 9 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '188,367p' _out/driver8/Driver.lean
+-/
+
+@[inline] def enterName (k : Name) (i : Nat) (v : Option ConstantInfo)
+    (idx : Std.HashMap Name ModuleIdx) (cs : Std.HashMap Name ConstantInfo)
+    (many : Duplicates) :
+    Std.HashMap Name ModuleIdx × Std.HashMap Name ConstantInfo × Duplicates :=
+  match idx.getThenInsertIfNew? k i with
+  | (none,idx) => (idx, if let some v := v then cs.insert k v else cs, many)
+  | (some j,idx) =>
+    -- The IR name list may repeat a definition owned by this same module.
+    -- Both map to exactly the same index and this adds no ConstantInfo.
+    if i == j.toNat && v.isNone then (idx,cs,many) else
+    let vs := match many[k]? with
+      | none => [(j.toNat,cs[k]?)]
+      | some vs => vs
+    (idx, cs, many.insert k ((i,v) :: vs))
+
+/-- Compare with the pinned implementation using all keys, all indices and
+    pointer identity of every ConstantInfo, not just hashes or counts. -/
+def compareTables (s : ImportState) (imports : Array Import) (ts : Tables)
+    (rs : Array CompactedRegion) : IO Unit := do
+  page rs 2000 1250
+  let env ← finalizeImport s imports {} 0 false false
+  if env.constants.map₁.size != ts.consts.size || env.const2ModIdx.size != ts.indices.size then
+    throw <| IO.userError "reference import size mismatch"
+  for (n,i) in env.const2ModIdx do
+    if ts.indices[n]? != some i then throw <| IO.userError s!"reference import index mismatch {n}"
+  for (n,c) in env.constants.map₁ do
+    let some d := ts.consts[n]? | throw <| IO.userError s!"reference constant missing {n}"
+    unless (unsafe ptrEq c d) do throw <| IO.userError s!"reference constant mismatch {n}"
+  IO.eprintln s!"checked with Lean.finalizeImport: {ts.indices.size} indices, {ts.consts.size} constants"
+  page rs 2550 1400
+
+def makeTables (db : Warm) (regions : Array CompactedRegion) (s : ImportState)
+    (moduleData irData : Array ModuleData) : IO Tables := do
+  let tables := if s.moduleNameMap.contains `Mathlib then db.tables else db.smallTables
+  if s.moduleNames.size > 19500 && s.moduleNameMap.contains `Mathlib then
+    db.smallTables.set {}
+    db.smallFreq.set ({},{})
+  let ⟨old,dups,ix,cs⟩ ← tables.swap {}
+  let mut pos : Std.HashMap Name Nat := Std.HashMap.emptyWithCapacity (capacity := s.moduleNames.size)
+  for m in s.moduleNames, j in [:s.moduleNames.size] do pos := pos.insert m j
+  let missing := s.moduleNames.size
+  let mut retained := Array.replicate missing false
+  let mut idx := ix
+  let mut cs := cs
+  let mut remap := Array.emptyWithCapacity old.size
+  let mut moved := 0
+  let mut removed := 0
+  let all ← db.data.get
+  for m in old, j in [:old.size] do
+    let t := pos.getD m missing
+    remap := remap.push t
+    if t == missing then
+      let some mod := all.moduleNameMap[m]? | throw <| IO.userError s!"lost module {m}"
+      let some d := mod.mainModule? | throw <| IO.userError s!"lost module data {m}"
+      let some ir := mod.interpData? .private | throw <| IO.userError s!"lost IR for {m}"
+      for k in d.constNames do
+        idx := idx.erase k
+        cs := cs.erase k
+      for k in ir.extraConstNames do idx := idx.erase k
+      removed := removed + 1
+    else
+      retained := retained.set! t true
+      if t != j then moved := moved + 1
+  -- Remove all collisions even when only one of their providers disappeared.
+  for (k,_) in dups do
+    idx := idx.erase k
+    cs := cs.erase k
+  if moved != 0 then
+    if moved * 16 < old.size then
+      for t in remap, j in [:old.size] do
+        if t != j && t != missing then
+          for k in moduleData[t]!.constNames do
+            if !dups.contains k then idx := idx.insert k t
+          for k in irData[t]!.extraConstNames do
+            if !dups.contains k then idx := idx.insert k t
+    else
+      idx := idx.map (fun _ j => remap[j]!)
+  if old.isEmpty then
+    let count := moduleData.foldl (init := 0) fun n d => n + d.constants.size
+    let extra := irData.foldl (init := 0) fun n d => n + d.extraConstNames.size
+    idx := Std.HashMap.emptyWithCapacity (capacity := count + extra)
+    cs := Std.HashMap.emptyWithCapacity (capacity := count)
+  let mut many : Duplicates := {}
+  for (k,vs) in dups do
+    for (j,v) in vs do
+      let t := remap[j]!
+      if t == missing then continue
+      let (newIdx,newCs,newMany) := enterName k t v idx cs many
+      idx := newIdx
+      cs := newCs
+      many := newMany
+  let mut added := 0
+  for j in [:missing] do
+    if retained[j]! then continue
+    if added % 320 == 0 then page regions 3300 1800
+    let data := moduleData[j]!
+    for k in data.constNames, c in data.constants do
+      let (newIdx,newCs,newMany) := enterName k j (some c) idx cs many
+      idx := newIdx
+      cs := newCs
+      many := newMany
+    for k in irData[j]!.extraConstNames do
+      let (newIdx,newCs,newMany) := enterName k j none idx cs many
+      idx := newIdx
+      cs := newCs
+      many := newMany
+    added := added + 1
+  for (k,vs) in many do
+    let ordered := vs.mergeSort (fun a b => a.1 ≤ b.1)
+    let (first,_) :: _ := ordered | throw <| IO.userError "empty collision list"
+    idx := idx.insert k first
+    let mut val := none
+    for (j,v) in ordered do
+      let some c := v | continue
+      if let some prev := val then
+        if subsumesInfo cs c prev then
+          val := some c
+        else if !subsumesInfo cs prev c then
+          throwAlreadyImported s idx j k
+      else
+        val := some c
+    if let some c := val then cs := cs.insert k c
+  let ts : Tables := { mods := s.moduleNames, duplicates := many, indices := idx, consts := cs }
+  tables.set ts
+  IO.eprintln s!"  indices {idx.size} constants {cs.size} multiple {many.size} moved {moved} removed {removed} added {added}"
+  return ts
+
+/- The three extensions below are pure folds of the entries in import order.
+   Memoize results ONLY for identical ordered sequences of nonempty contributor
+   modules within one immutable forward build. The empty arrays are identities.
+   See Lean.Meta.Instances, Lean.Meta.Tactic.Simp.{Attr,SimpTheorems},
+   Lean.ScopedEnvExtension, Lean.Compiler.LCNF.Specialize. -/
+def foldExtension (db : Warm) (mods : Array Name)
+    (d : PersistentEnvExtension EnvExtensionEntry EnvExtensionEntry EnvExtensionState)
+    (entries : Array (Array EnvExtensionEntry)) (ctx : ImportM.Context) :
+    IO EnvExtensionState := do
+  if d.name != Compiler.LCNF.Specialize.specCacheExt.name then
+    return ← d.addImportedFn entries ctx
+  if entries.size != mods.size then throw <| IO.userError "wrong extension arity"
+  let mut key := #[]
+  for m in mods, xs in entries do
+    unless xs.isEmpty do key := key.push m
+  let map ← db.memo.get
+  let recent := map.getD d.name []
+  if let some (_,v) := recent.find? (fun (k,_) => k == key) then
+    return v
+  let state ← d.addImportedFn entries ctx
+  db.memo.set <| map.insert d.name ((key,state) :: recent.take (if mods.size > 18000 then 1 else 3))
+  return state
+
+/- Lean.LibrarySuggestions.SymbolFrequency uses a pointwise sum over all imported
+   modules, each once. Keep the same Nat counts by subtracting modules absent from
+   this header and adding its new modules. Always recompute both local indexes. -/
+def importFrequencies (db : Warm) (s : ImportState) (env : Environment) : IO Unit := do
+  let maps := LibrarySuggestions.symbolFrequencyExt.getState env
+  if maps.size != s.moduleNames.size then throw <| IO.userError "wrong frequency arity"
+  let ref := if s.moduleNameMap.contains `Mathlib then db.freq else db.smallFreq
+  let (members,counts) ← ref.swap ({}, {})
+  let mut counts := counts
+  let mut names := members
+  for (m,ms) in members do
+    if s.moduleNameMap.contains m then continue
+    for vs in ms do
+      for (k,v) in vs do
+        let prev := counts.getD k 0
+        if prev < v then throw <| IO.userError "inconsistent suggestion count"
+        counts := if prev == v then counts.erase k else counts.insert k (prev - v)
+    names := names.erase m
+  for m in s.moduleNames, ms in maps do
+    if names.contains m then continue
+    for vs in ms do
+      for (k,v) in vs do
+        counts := counts.insert k (counts.getD k 0 + v)
+    names := names.insert m ms
+  ref.set (names,counts)
+  LibrarySuggestions.symbolFrequencyMapRef.set (some counts)
+
+/- Only for two SimpleScopedEnvExtensions with identity ofOLeanEntry and
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2877 user/sys CPU seconds [15.03, 7.4] faults/pageins 1617981 68784
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '367,570p' _out/driver8/Driver.lean
+/- Only for two SimpleScopedEnvExtensions with identity ofOLeanEntry and
+   finalizeImport. Exactly the fold in Lean.ScopedEnvExtension.addImportedFn,
+   retaining immutable partial results every 192 nonempty contributors. For a
+   new header reuse a partial result only for an identical ordered prefix. -/
+def scopedFold {α σ : Type} (cache : IO.Ref (List (Segments α σ)))
+    (ext : SimpleScopedEnvExtension α σ) (initial : σ) (addEntry : σ → α → σ)
+    (mods : Array Name) (env : Environment) : IO Environment := do
+  let e := ext.ext.toEnvExtension
+  let state := e.getState (asyncMode := .sync) env
+  let all := state.importedEntries
+  if all.size != mods.size then throw <| IO.userError "bad scoped extension arity"
+  let mut names := #[]
+  let mut data := #[]
+  for m in mods, xs in all do
+    unless xs.isEmpty do
+      names := names.push m
+      data := data.push xs
+  let stride := 192
+  let recent ← cache.swap []
+  let mut best := 0
+  let mut blocks := #[]
+  let mut acc := initial
+  let mut scopedEntries : ScopedEnvExtension.ScopedEntries α := {}
+  let mut rest := #[]
+  for t in recent do
+    let mut k := 0
+    for x in t.names, y in names do
+      if x != y then break
+      k := k + 1
+    if k == t.names.size && k == names.size then
+      cache.set recent
+      return e.setState (asyncMode := .sync) env {state with state := {
+        stateStack := [{state := t.last.1}], scopedEntries := t.last.2 }}
+    let n := k / stride
+    if n * stride > best then
+      best := n * stride
+      blocks := t.blocks.extract 0 n
+      let some (value,sc) := blocks.back? | throw <| IO.userError "missing partial fold"
+      acc := value
+      scopedEntries := sc
+    if k != t.names.size then rest := rest.push t
+  for i in best...data.size do
+    for item in data[i]! do
+      match item with
+      | .global a => acc := addEntry acc a
+      | .scoped ns a => scopedEntries := scopedEntries.insert ns a
+    if (i+1) % stride == 0 then blocks := blocks.push (acc,scopedEntries)
+  let current : Segments α σ := { names, blocks, last := (acc,scopedEntries) }
+  cache.set (current :: rest.toList.take 2)
+  IO.eprintln s!"  fold {ext.ext.name} {best}/{names.size}"
+  return e.setState (asyncMode := .sync) env {state with state := {
+    stateStack := [{state := acc}], scopedEntries := scopedEntries }}
+
+private def sharedEmptyEntries (states : Array EnvExtensionState) (mods : Array ModuleData)
+    (startingAt : Nat := 0) : IO (Array EnvExtensionState) := do
+  let mut states := states
+  let empty : Array (Array EnvExtensionEntry) := .replicate mods.size #[]
+  let extDescrs ← persistentEnvExtensionsRef.get
+  /- For extensions starting at `startingAt`, ensure their `importedEntries` array have size `mods.size`. -/
+  for extDescr in extDescrs[startingAt...*] do
+    -- safety: as in `modifyState`
+    states := unsafe extDescr.toEnvExtension.modifyStateImpl states fun s =>
+      { s with importedEntries := empty }
+  /- For each module `mod`, and `mod.entries`, if the extension name is one of the extensions after `startingAt`, set `entries` -/
+  let extNameIdx ← mkExtNameMap startingAt
+  for h : modIdx in *...mods.size do
+    let mod := mods[modIdx]
+    for (extName, entries) in mod.entries do
+      if let some entryIdx := extNameIdx[extName]? then
+        -- safety: as in `modifyState`
+        states := unsafe extDescrs[entryIdx]!.toEnvExtension.modifyStateImpl states fun s =>
+          { s with importedEntries := s.importedEntries.set! modIdx entries }
+  return states
+
+private partial def cachedExtensions (db : Warm) (names : Array Name) (regions : Array CompactedRegion) (env : Environment) (mods : Array ModuleData) (opts : Options) : IO Environment := do
+  loop 0 env
+where
+  loop (i : Nat) (env : Environment) : IO Environment := do
+    -- Recall that the size of the array stored `persistentEnvExtensionRef` may increase when we import user-defined environment extensions.
+    let pExtDescrs ← persistentEnvExtensionsRef.get
+    if h : i < pExtDescrs.size then
+      let extDescr := pExtDescrs[i]
+      -- Use `sync` to avoid `async` checks; there is only one environment branch at this point
+      -- anyway.
+      let s := extDescr.toEnvExtension.getState (asyncMode := .sync) env
+      let prevSize := (← persistentEnvExtensionsRef.get).size
+      let prevAttrSize ← getNumBuiltinAttributes
+      if i % 8 == 0 then page regions 3650 2200
+      let ts ← IO.monoMsNow
+      let mut env ←
+        if extDescr.name == Meta.simpExtension.ext.name then
+          scopedFold db.simpBlocks Meta.simpExtension {} Meta.SimpTheorems.addSimpEntry names env
+        else if extDescr.name == Meta.instanceExtension.ext.name then
+          scopedFold db.instBlocks Meta.instanceExtension {} Meta.addInstanceEntry names env
+        else do
+          let newState ← foldExtension db names extDescr s.importedEntries { env := env, opts := opts }
+          pure (extDescr.toEnvExtension.setState (asyncMode := .sync) env { s with state := newState })
+      if (← IO.monoMsNow) - ts > 8 then stamp s!"  ext {extDescr.name}" ts
+      if extDescr.name == `Lean.regularInitAttr then
+        -- Run `[init]` attributes now. We do this after `setState` so `runInitAttrs` can access
+        -- `getModule(IR)Entries` but we should also do it before attempting to run user-defined
+        -- extensions further down in `pExtDescrs` so they can access initialized declarations.
+        runInitAttrs env opts
+      env ← ensureExtensionsArraySize env
+      if (← persistentEnvExtensionsRef.get).size > prevSize || (← getNumBuiltinAttributes) > prevAttrSize then
+        -- This branch is executed when `pExtDescrs[i]` is the extension associated with the `init` attribute, and
+        -- a user-defined persistent extension is imported.
+        -- Thus, we invoke `sharedEmptyEntries` to update the array `importedEntries` with the entries for the new extensions.
+        env := env.setCheckedSync { env.base.private with extensions := (← sharedEmptyEntries env.base.private.extensions mods prevSize) }
+        -- See comment at `updateEnvAttributesRef`
+        env ← updateEnvAttributes env
+      loop (i + 1) env
+    else
+      return env
+
+def prepare (db : Warm) (regions : Array CompactedRegion) (s : ImportState) (imports : Array Import) (opts : Options) (trustLevel : UInt32 := 0)
+    (leakEnv loadExts : Bool) (level := OLeanLevel.private) (isModule := level != .private) :
+    IO Environment := do
+  let t ← IO.monoMsNow
+  let modules := s.moduleNames.filterMap (s.moduleNameMap[·]?)
+  let moduleData ← modules.mapM fun mod => do
+    let some data := mod.mainModule? |
+      throw <| IO.userError s!"missing data file for module {mod.module}"
+    return data
+  let irData ← modules.mapM fun mod => do
+    let some data := mod.interpData? level |
+      throw <| IO.userError s!"missing IR data file for module {mod.module}"
+    return data
+  if isModule || level != .private then throw <| IO.userError "non-module input required"
+  let cache ← makeTables db regions s moduleData irData
+  stamp "maps" t
+  if (← IO.getEnv "REPLAY_COMPARE") == some "1" then compareTables s imports cache regions
+  let const2ModIdx := cache.indices
+  let privateConstantMap := cache.consts
+  let publicConstantMap : Std.HashMap Name ConstantInfo := {}
+  stamp "constants" t
+  page regions 3450 2150
+  let exts ← mkInitialExtensionStates
+  let privateConstants : ConstMap := SMap.fromHashMap privateConstantMap false
+  let privateBase : Kernel.Environment := {
+    const2ModIdx, constants := privateConstants
+    quotInit        := !imports.isEmpty -- We assume `Init.Prelude` initializes quotient module
+    extensions      := exts
+    irBaseExts      := exts
+    header     := {
+      trustLevel, imports, moduleData, isModule
+      modules      := modules.map (·.toEffectiveImport)
+      regions      := modules.flatMap (·.parts.map (·.2)) ++ modules.filterMap (·.irData?.map (·.2))
+    }
+  }
+  let publicConstants : ConstMap := SMap.fromHashMap publicConstantMap false
+  let publicBase := { privateBase with constants := publicConstants, header.regions := #[] }
+  let extensions ← sharedEmptyEntries privateBase.extensions moduleData
+  -- fall back to basic data when not in server
+  let serverData := modules.mapIdx (fun idx mod => mod.serverData? level |>.getD moduleData[idx]!)
+  let privateBase := { privateBase with
+    extensions
+    irBaseExts := (← sharedEmptyEntries privateBase.extensions irData)
+  }
+  let mut env : Environment := {
+    base.private := privateBase
+    base.public  := publicBase
+    importRealizationCtx? := none
+    serverBaseExts := (← sharedEmptyEntries privateBase.extensions serverData)
+  }
+  if leakEnv then
+    /- Mark persistent a first time before `finalizePersistentExtensions`, which
+       avoids costly MT markings when e.g. an interpreter closure (which
+       contains the environment) is put in an `IO.Ref`. This can happen in e.g.
+       initializers of user environment extensions and is wasteful because the
+       environment is marked persistent immediately afterwards anyway when the
+       constructed extension including the closure is ultimately stored in the
+       initialized constant. We have seen significant savings in `open Mathlib`
+       timings, where we have both a big environment and interpreted environment
+       extensions, from this. There is no significant extra cost to calling
+       `markPersistent` multiple times like this.
+
+       Safety: There are no concurrent accesses to `env` at this point. -/
+    env ← unsafe Runtime.markPersistent env
+  if loadExts then
+    stamp "entries" t
+    page regions 3150 1950
+    env ← cachedExtensions db s.moduleNames regions env moduleData opts
+    stamp "extensions" t
+    page regions 3350 2050
+    importFrequencies db s env
+    stamp "suggestions" t
+    if leakEnv then
+      /- Ensure the final environment including environment extension states is
+        marked persistent as documented.
+
+        Safety: There are no concurrent accesses to `env` at this point, assuming
+        extensions' `addImportFn`s did not spawn any unbound tasks. -/
+      env ← unsafe Runtime.markPersistent env
+  return { env with importRealizationCtx? := some {
+    -- safety: `RealizationContext` is private
+    env := unsafe unsafeCast env
+    opts
+    realizeMapRef := (← IO.mkRef {})
+  } }
+
+end Lean
+
+open Lean.Elab
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2891 MiB after 7 paging cycles
+paging 8, 19 blocks, 3352 to 2882 MiB in 1517 ms, offset 4480 MiB
+paging 9, 393 blocks, 3380 to 2895 MiB in 4194 ms, offset 672 MiB
+worker pid 84220, working set rss=2895 MiB after 9 paging cycles
+paging 10, 8 blocks, 3367 to 2844 MiB in 2014 ms, offset 928 MiB
+paging 11, 7 blocks, 3354 to 2787 MiB in 1620 ms, offset 1152 MiB
+worker pid 84220, working set rss=2787 MiB after 11 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 9, 393 blocks, 3380 to 2895 MiB in 4194 ms, offset 672 MiB
+worker pid 84220, working set rss=2895 MiB after 9 paging cycles
+paging 10, 8 blocks, 3367 to 2844 MiB in 2014 ms, offset 928 MiB
+paging 11, 7 blocks, 3354 to 2787 MiB in 1620 ms, offset 1152 MiB
+worker pid 84220, working set rss=2787 MiB after 11 paging cycles
+paging 12, 9 blocks, 3361 to 2851 MiB in 2191 ms, offset 1440 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '571,693p' _out/driver8/Driver.lean
+
+partial def finalCommand (s : Language.Lean.CommandParsedSnapshot) : Command.State :=
+  if let some next := s.nextCmdSnap? then finalCommand next.get
+  else s.elabSnap.resultSnap.get.cmdState
+
+def checkFile (db : Warm) (source setupPath outO outI outC : System.FilePath) (json : Bool) :
+    IO UInt32 := do
+  let start ← IO.monoMsNow
+  LibrarySuggestions.localSymbolFrequencyMapRef.set none
+  LibrarySuggestions.symbolFrequencyMapRef.set none
+  LibrarySuggestions.SineQuaNon.sineQuaNonTriggersRef.set none
+  let setup ← ModuleSetup.load setupPath
+  if !setup.plugins.isEmpty || !setup.dynlibs.isEmpty || setup.isModule || setup.imports?.isSome then
+    throw <| IO.userError "unexpected module setup"
+  let name := setup.name
+  let fileName := source.toString
+  let inputCtx := Parser.mkInputContext (← IO.FS.readFile source) fileName
+  let (stx,ps,msgs) ← Parser.parseHeader inputCtx
+  let stx : HeaderSyntax := stx
+  if stx.isModule then throw <| IO.userError "expected non-module"
+  let opts := Lean.internal.cmdlineSnapshots.setIfNotSet setup.options.toOptions true
+  let opts := Elab.async.setIfNotSet opts true
+  if debug.skipKernelTC.get opts then throw <| IO.userError "kernel checking required"
+  stamp s!"setup {name}" start
+  let imports := stx.imports
+  unsafe enableInitializersExecution
+  let headerEnv ← withImporting do
+    let s ← readImports db imports setup.importArts name
+    stamp s!"read {s.moduleNames.size}" start
+    let env ← prepare db (← db.regions.get) s imports opts 0 false true
+    return env.setMainModule name |>.setModulePackage setup.package?
+  let msgs := checkDeprecatedImports headerEnv imports opts inputCtx stx.startPos msgs stx stx
+  let msgs := checkModuleNamePortability name inputCtx stx.startPos msgs
+  let opts ← Language.Lean.reparseOptions opts
+  let cs := Command.mkState headerEnv msgs opts
+  let cs := {cs with infoState := {
+    enabled := true
+    trees := #[Elab.InfoTree.context (.commandCtx {
+      env := headerEnv
+      fileMap := inputCtx.fileMap
+      ngen := {namePrefix := `_import}
+    }) (Elab.InfoTree.node
+        (Elab.Info.ofCommandInfo {elaborator := `header, stx})
+        (stx.raw[2].getArgs.toList.map (fun it =>
+          Elab.InfoTree.node (Elab.Info.ofCommandInfo {elaborator := `import, stx := it})
+            #[].toPArray')).toPArray'
+    )].toPArray'
+  }}
+  page (← db.regions.get) 3150 1800
+  stamp "start elaboration" start
+  let s := (← Language.Lean.processCommands inputCtx ps cs).get
+  let snaps := Language.toSnapshotTree s
+  let hasErrors ← snaps.runAndReport opts json
+  if hasErrors || msgs.hasErrors then return 1
+  let final := finalCommand s
+  let env := final.env
+  let finalOpts := final.scopes[0]!.opts
+  if debug.skipKernelTC.get finalOpts then throw <| IO.userError "kernel checking required"
+  -- Wait for every kernel task before output.
+  let n := env.toKernelEnv.constants.foldStage2 (fun n _ _ => n + 1) 0
+  stamp s!"kernel ({n} constants)" start
+  let commandLints := collectCommandLints snaps none #[]
+  let written ← Linter.recordLints inputCtx.fileMap env commandLints
+  writeModule (writeIR := !Compiler.compiler.postponeCompile.get finalOpts) written outO
+  let trees := #[cs.infoState.trees[0]!] ++ snaps.getAll.flatMap
+    (match ·.infoTree? with | some t => #[t] | _ => #[])
+  let references := Lean.Server.findModuleRefs inputCtx.fileMap trees (localVars := false)
+  let (moduleRefs,decls) ← references.toLspModuleRefs
+  let ilean := { module := name, directImports := Server.collectImports stx,
+                 references := moduleRefs, decls : Server.Ilean }
+  IO.FS.writeFile outI (toJson ilean).compress
+  let data ← Compiler.LCNF.emitC name |>.toIO' { fileName, fileMap := default } {env}
+  IO.FS.writeFile outC data
+  stamp s!"output {name}" start
+  page (← db.regions.get) 3150 1750
+  return 0
+
+def serve (db : Warm) : IO UInt32 := do
+  let stdin ← IO.getStdin
+  let stdout ← IO.getStdout
+  repeat
+    let line ← stdin.getLine
+    if line.isEmpty then IO.Process.exit 0
+    let .ok data := Json.parse line | throw <| IO.userError "malformed job"
+    let .ok [src,setup,o,i,c] := fromJson? (α := List String) data | throw <| IO.userError "malformed arguments"
+    let ts ← IO.monoMsNow
+    let rc ← checkFile db src setup o i c true
+    stamp s!"total {src}" ts
+    IO.println s!"::replay-exit {rc}"
+    stdout.flush
+    if rc != 0 then IO.Process.exit rc.toUInt8
+  return 0
+
+public def main (args : List String) : IO UInt32 := do
+  Lean.Internal.setMaxMemory (4600 * 1024 * 1024)
+  initSearchPath (← findSysroot)
+  let db ← Warm.new
+  if args == ["serve"] then return ← serve db
+  for a in args do
+    let start ← IO.monoMsNow
+    if a.startsWith "@" then
+      let names := ((← IO.FS.readFile (a.drop 1).toString).splitOn "\n").toArray
+      withImporting do initialRead db {} .anonymous ((names.filter (!·.isEmpty)).map String.toName)
+      stamp "preload" start
+      continue
+    if a.startsWith "../../_tmp/" then
+      let rc ← checkFile db (a ++ ".lean") (a ++ ".setup.json") (a ++ ".olean") (a ++ ".ilean") (a ++ ".c") false
+      stamp "trial" start
+      if rc != 0 then return rc
+      continue
+    let rc ← checkFile db (a ++ ".lean") (".lake/build/ir/" ++ a ++ ".setup.json")
+      "../../_tmp/probe.olean" "../../_tmp/probe.ilean" "../../_tmp/probe.c" false
+    stamp "iteration" start
+    if rc != 0 then return rc
+    for (ext,dir) in [("olean","lib/lean"),("ilean","lib/lean"),("c","ir")] do
+      let real ← IO.FS.readBinFile (".lake/build/" ++ dir ++ "/" ++ a ++ "." ++ ext)
+      let made ← IO.FS.readBinFile ("../../_tmp/probe." ++ ext)
+      if real != made then
+        IO.eprintln s!"mismatch {a}.{ext} {real.size} {made.size}"
+        return 2
+    IO.eprintln s!"identical {a} .olean .ilean .c"
+  (← IO.getStdout).flush
+  IO.Process.exit 0
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 3
+Trial 84220 MiB 3114 user/sys CPU seconds [15.56, 9.41] faults/pageins 2010773 124001
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 10, 8 blocks, 3367 to 2844 MiB in 2014 ms, offset 928 MiB
+paging 11, 7 blocks, 3354 to 2787 MiB in 1620 ms, offset 1152 MiB
+worker pid 84220, working set rss=2787 MiB after 11 paging cycles
+paging 12, 9 blocks, 3361 to 2851 MiB in 2191 ms, offset 1440 MiB
+paging 13, 11 blocks, 3386 to 2859 MiB in 7483 ms, offset 1792 MiB
+worker pid 84220, working set rss=2859 MiB after 13 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg '^\s*(def|namespace|theorem|noncomputable def|lemma|section|end|#print|variable|structure)' _out/recheck/KernelPass.lean
+def timeMark (t : Nat) : IO String := do
+def names (p : String) : IO (Array Name) := do
+namespace Lean
+def keyHeader : Name → Name
+def infoHeader : ConstantInfo → ConstantInfo
+def compactBase (s : ImportState) (rs : Array CompactedRegion) : IO ImportState := do
+def kernelBase (base : Array Name) (t : Nat) : IO (Environment × Std.HashSet Name × Array CompactedRegion) := do
+end Lean
+def checkFiles (base files requested : Array Name) (t : Nat) : IO Unit := do
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 3 errno 22
+Trial 84220 MiB 3360 user/sys CPU seconds [15.73, 9.83] faults/pageins 2070099 135450
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 13, 11 blocks, 3386 to 2859 MiB in 7483 ms, offset 1792 MiB
+worker pid 84220, working set rss=2859 MiB after 13 paging cycles
+paging 14, 8 blocks, 3381 to 2872 MiB in 4182 ms, offset 2048 MiB
+paging 15, 8 blocks, 3375 to 2865 MiB in 1918 ms, offset 2304 MiB
+worker pid 84220, working set rss=2865 MiB after 15 paging cycles
+paging 16, 15 blocks, 3387 to 2890 MiB in 3439 ms, offset 2784 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ vm_stat
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4144.
+Pages active:                                 304804.
+Pages inactive:                               298236.
+Pages speculative:                              6476.
+Pages throttled:                                   0.
+Pages wired down:                             180058.
+Pages purgeable:                                1166.
+"Translation faults":                     6206500869.
+Pages copy-on-write:                       203997378.
+Pages zero filled:                        2510813616.
+Pages reactivated:                         499159682.
+Pages purged:                               24046973.
+File-backed pages:                            349873.
+Anonymous pages:                              259643.
+Pages stored in compressor:                   913240.
+Pages occupied by compressor:                 220590.
+Decompressions:                            656620949.
+Compressions:                              728186099.
+Pageins:                                   408125388.
+Pageouts:                                    1081750.
+Swapins:                                     2486318.
+Swapouts:                                    6415879.
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3144 user/sys CPU seconds [16.2, 11.96] faults/pageins 2268421 224722
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/env.sh
+export REPLAY_ROOT="${REPLAY_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
+export TOOLCHAIN="$HOME/.elan/toolchains/leanprover--lean4---v4.32.0"
+export PATH="$TOOLCHAIN/bin:$PATH"
+export XDG_CACHE_HOME="$REPLAY_ROOT/_cache" MATHLIB_CACHE_DIR="$REPLAY_ROOT/_cache/mathlib" TMPDIR="$REPLAY_ROOT/_tmp/"
+export LEAN_NUM_THREADS=1 LAKE_OVERRIDE_LEAN=true LEAN_SYSROOT="$REPLAY_ROOT/_toolchain"
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/coverage.py
+"""Compare successful compiler invocations, Lake artifacts and actual .ilean imports to the source graph."""
+from pathlib import Path
+from hashlib import file_digest
+from collections import Counter,defaultdict
+import json,re,sys
+out=Path(__file__).resolve().parent
+base=out.parent/'release'/'lean'
+lib=base/'.lake'/'build'/'lib'/'lean'
+ir=base/'.lake'/'build'/'ir'
+stage=sys.argv[1]
+kind='before' if stage=='sample' else stage
+assert kind in ('before','after')
+expected=json.loads((out/('imports-'+kind+'.json')).read_text())
+order=(out/('required-'+kind+'.txt')).read_text().splitlines()
+edited=set((out/('edited-'+kind+'.txt')).read_text().splitlines())
+affected=set((out/('downstream-'+kind+'.txt')).read_text().splitlines())
+roots=(out/('roots-'+kind+'.txt')).read_text().splitlines()
+offset=0
+if stage=='after':
+ entries=[json.loads(l) for l in (out/'revisions.jsonl').read_text().splitlines()]
+ offset=next(e['usageOffset'] for e in entries if e['mode']=='proposed')
+with (out/'build-usage.log').open('rb') as f:
+ f.seek(offset)
+ lines=f.read().decode().splitlines()
+attempts=defaultdict(list)
+for line in lines:
+ m=re.search(r' end .*/release/lean/([^ ]+)\.lean (-?\d+) ([.\d]+)s ',line)
+ if m: attempts[m[1].replace('/','.')].append(int(m[2]))
+success={n for n,x in attempts.items() if x[-1]==0}
+must=affected if stage=='after' else set(order)
+if stage=='sample':
+ order=[n for n in order if n in success][:1000]
+ must=set(order)
+print('Stage',stage,'inputs',len(order),'required compiler calls',len(must),'successful paths',len(success),'usage offset',offset)
+missing=must-success
+print('Missing invocations',len(missing),sorted(missing)[:10])
+assert not missing
+rows=[]
+warnings=[]
+reports=[]
+different=[]
+actual={}
+counts=Counter()
+for n in order:
+ a=n.replace('.','/')
+ o=lib/(a+'.olean')
+ i=lib/(a+'.ilean')
+ c=ir/(a+'.c')
+ trace=json.loads((lib/(a+'.trace')).read_text())
+ assert trace['synthetic']==False and trace['outputs']['m']==False,n
+ for k,path in [('o',o),('i',i),('c',c)]:
+  Hash=Path(str(path)+'.hash').read_text().strip()
+  artifact=trace['outputs'][k]
+  if k=='o': artifact=artifact[0]
+  assert artifact==Hash+path.suffix and path.stat().st_size>0,(n,artifact,Hash)
+ for l in trace['log']:
+  text=l['message']
+  if 'depends on axioms:' in text or 'does not depend on any axioms' in text: reports.append(text)
+  if l['level']=='error': raise ValueError((n,text))
+  if l['level']=='warning':
+   counts['warnings']+=1
+   if 'uses `sorry`' in text: warnings.append((n,text))
+ r=json.loads(i.read_bytes())
+ assert r['module']==n,(n,r['module'])
+ actual[n]=list(dict.fromkeys(x[0] for x in r['directImports']))
+ if actual[n]!=expected[n]: different.append((n,actual[n],expected[n]))
+ with o.open('rb') as f: sha=file_digest(f,'sha256').hexdigest()
+ with (base/(a+'.lean')).open('rb') as f: source=file_digest(f,'sha256').hexdigest()
+ rows.append([n,source,sha,trace['depHash'],o.stat().st_mtime_ns,len(attempts[n])])
+ counts['oleans']+=1
+ counts['Lean declarations in index']+=len(r['decls'])
+ counts['bytes']+=o.stat().st_size
+ if len(rows)%4000==0: print('Checked',len(rows),flush=True)
+print('Indexes, traces and artifacts',dict(counts))
+print('Different import headers',len(different),different[:2])
+print('Pre-existing placeholder warnings',len(warnings))
+for n,text in warnings:print(text)
+print('Axiom reports from trace log',len(reports))
+(out/('reports-'+stage+'.txt')).write_text(''.join(x.rstrip('\n')+'\n' for x in reports))
+(out/('artifacts-'+stage+'.json')).write_text(json.dumps(rows,indent=1))
+assert not different
+assert {n for n,text in warnings}=={n for n in order if n.endswith('.Challenge')}
+if stage!='sample':
+ def closure(seeds,graph):
+  rest=list(seeds); seen=set()
+  while rest:
+   m=rest.pop()
+   if m in seen or m not in actual: continue
+   seen.add(m)
+   rest.extend(graph.get(m,[]))
+  return seen
+ rev=defaultdict(list)
+ for n,x in actual.items():
+  for v in x:rev[v].append(n)
+ fromRoots=closure(roots,actual)
+ downstream=closure(edited,rev)
+ assert fromRoots==set(order)
+ assert affected==downstream
+ print('Roots via actual .ilean headers',len(fromRoots),'downstream',len(downstream),'including edited',len(edited))
+ for n in roots+['YM.Integration.WilsonGraphPaperCorrelations','YM.Integration.WilsonGraphPaperPublication','YangMills.WilsonProof.PublishedLattice','YangMills.WilsonProof.Construction']:
+  print(n,'transitive project modules including self',len(closure([n],actual)),'last attempts',attempts[n][-3:])
+if stage=='after':
+ old={r[0]:r[1:] for r in json.loads((out/'artifacts-before.json').read_text())}
+ changed={n for n,s,o,dep,mtime,count in rows if s!=old[n][0]}
+ outputs={n for n,s,o,dep,mtime,count in rows if o!=old[n][1]}
+ newer={n for n,s,o,dep,mtime,count in rows if mtime>old[n][3]}
+ print('Compared to baseline. Changed source hashes',len(changed),'changed olean hashes',len(outputs),'newer outputs',len(newer))
+ print('Changed outside affected closure',sorted(outputs-affected)[:5])
+ assert changed==edited and outputs<=affected and affected<=newer
+print('Coverage verified',stage)
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n '^#{1,5} 7|^#{2,4} [78]\.|SlowSchedule|pre-level|all.calendars|L[ée]mma 410|\(524\)|\(525\)|\(532\)' check.md | tail -n 44
+8:- **CHECKED** (Lemma 198 and Lemma 410 existential edits, Check 1a): **HOLDS.** Every existential step cited in [build.md](file://~/ym4d-lead/check-2469/build.md#L8727-L8758) (§74, Lemma 198), [build.md](file://~/ym4d-lead/check-2469/build.md#L12287-L12295) (§130, Lemma 323), [build.md](file://~/ym4d-lead/check-2469/build.md#L14795-L14804) (§182, Lemma 410), and [build.md](file://~/ym4d-lead/check-2469/build.md#L17285-L17292) (§237, Lemma 502) exists at the cited file and line range in `OpenAI-YM-20261104` at commit `c1bb5a5566b2bad9d593980d470439f815895317`, has all required witnesses (`u₀`, `(V, clear)`, trees, tags, and `AllPrices` prepayments) canonically constructible in scope without import cycles, and leaves every downstream declaration (`WilsonGraphPaperPublication.construction`, `funding`, `rowBefore`, `publishedRun`, `matchedRun`) type-compatible with zero edits downstream of `WilsonGraphPaperCorrelations.lean`.
+9:- **CHECKED** / **PROVED** (`(524)`, `(525)`, `(532)` and deductions to `(530)`, `(533)`, `(542)`, Checks 1b & 2): **HOLDS.** The re-selected witness satisfies `(524)`, `(525)`, and `(532)` directly from the cited Lean theorems, and the draft's mathematical proofs of `(524)+(525) ⇒ (528) ⇒ (530)`, `(532) ⇒ (533)`, and `(530)+(533) ⇒ (534) ⇒ (536) ⇒ (537) ⇒ (539) ⇒ (540) ⇒ (542)` hold without gaps.
+13:- **CITED** ([build.md](file://~/ym4d-lead/check-2469/build.md#L8725-L8759), [CHECKPOINT.md](file://~/ym4d-lead/check-2469/CHECKPOINT.md#L92-L99)): Section 74 (Lemma 198) claims that re-selecting the witness at the existential chain starting from `H7JointVisionWeakBookElection.lean` through `PreElectedPublication.lean`, `PreElectedMeasuredPublication.lean`, `StageTemplateTariff.lean`, `WilsonGraphPaperElectedShapeEstimates.lean`, `WilsonGraphPaperPublishedCorrelation.lean`, and `WilsonGraphPaperCorrelations.lean` (propagated to `PublishedLattice.lean` and `Construction.lean`) retains `Terms` and `Inventory` at fixed `(u, V)` alongside the published matching properties, yielding the sixth-order coupling recursion (524) and derivative tensor decay (525).
+14:- **CITED** ([build.md](file://~/ym4d-lead/check-2469/build.md#L12287-L12295), [build.md](file://~/ym4d-lead/check-2469/build.md#L14795-L14804), [build.md](file://~/ym4d-lead/check-2469/build.md#L17285-L17292)): Section 130 (Lemma 323), Section 182 (Lemma 410), and Section 237 (Lemma 502) claim that unrolling the existential chain down through the `WilsonOriginalCollar*`, `WilsonOriginalSeparated*`, and `WilsonThermometerWeakMatrix*` files to `WilsonThermometerWeakMatrixClock.lean` line 178 allows fixing common profile, block lengths, kernel choices, delays, and final wait `Y`, and then substituting any collection of `(a, Paid Y a, AsDivisors a.S)` calendars simultaneously while retaining `Selected`, `Terms`, `Inventory`, and the slow-growth delay comparison of Lemma 323.
+15:- **CITED** ([build.md](file://~/ym4d-lead/check-2469/build.md#L8760-L9048)): Sections 75–80 claim that (524) and (525) imply finite-period coefficient comparison (528) and uniform bare-parameter spread (530); that the `Campaign` of the run gives partial-trajectory one-step sensitivity (532) and bounded bare-perturbation persistence (533); and that (530) and (533) together with local annulus conditioning and transfer convexity yield the volume-linear thermal count and pressure bound (542).
+48:### 3.2 Lemma 323 and Lemma 410 Edit Chain (Pre-Level Freedom and Multi-Calendar Sharing)
+54:- **CHECKED** (Lemma 410 existential chain down to `WilsonThermometerWeakMatrixClock.lean` L178, [build.md](file://~/ym4d-lead/check-2469/build.md#L14795-L14804)):
+64:## 4. Verification of (524), (525), and (532) on the Re-Selected Witness (Check 1b)
+66:### 4.1 Verification of (524): Sixth-Order Coupling Recursion
+71:- **CHECKED** (Coupling recursion and coefficient sum in (524)):
+78:  - Also **CHECKED** Lemma 412 ([build.md](file://~/ym4d-lead/check-2469/build.md#L14844-L14858)) against [WilsonReportingAbsoluteInletForecastSkyline.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/Integration/WilsonReportingAbsoluteInletForecastSkyline.lean#L10-L31), [Suez.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/MSbar/Alto/Suez.lean#L20-L39), and [Wild.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/MSbar/Ballet/Wild.lean#L43-L77): `(B, d)` is calendar-independent, and every eventual threshold in `booth`, `skyline`, `seedP`, and `sceneP` depends only on uniform divergence of `J(j)` and `b_j` and `(params j).order ≥ J(j)`, confirming uniformity of (524) across the calendar family of Lemma 411.
+80:### 4.2 Verification of (525): Derivative Tensor Decay
+88:  - On the right-hand side, `(regulatorRun R.family N per j)^(-1) = \sqrt{\beta_j} ≤ \sqrt{2 b_j} ≤ \sqrt{2}\, b_j` since `\beta_j ≤ 2 b_j` ([History.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/RG/History.lean#L209)) and `b_j > 1` ([History.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/RG/History.lean#L98)). Thus (525) holds verbatim.
+90:### 4.3 Verification of (532): Partial-History One-Step Sensitivity
+97:  - The four inequalities of (532) follow from:
+104:## 5. Audit of Mathematical Deductions from (524), (525), (532) to (530), (533), and (542) (Check 2)
+106:### 5.1 Deduction `(524) + (525) ⇒ (528) ⇒ (530)` ([build.md](file://~/ym4d-lead/check-2469/build.md#L8760-L8830))
+115:  - Truncating fine `A_{j+1}` vertices at fine diameter `\mathcal{D}_{j+1}` costs `\le C b_{j+1} \exp(-\mathcal{D}_{j+1}/(\log b_{j+1})^4) \ll e^{-b_j^{20}}` in row norm by `(525)` (including with two extra distance moments for the kinetic functional by reserving half the exponential), and replacing `K^{-1}, M` and non-`A_{j+1}` vertices by the common local rules of Lemma 199 costs `\le b_j^C e^{-b_j^{20}}`.
+117:- **PROVED** (Theorem 201 and `(530)`, [build.md](file://~/ym4d-lead/check-2469/build.md#L8812-L8828)): At fixed `N`, define the period-independent map `f_j(x) = x P_j(x^{-1/2})^2` using `P_j(z) = \sum_{e \le 6} c_e(N, 0, j) z^e`. By `(524)`, `(528)`, and `\beta_j \in [b_j/2, 2 b_j]`, `|\beta_{j+1}(N, p) - f_j(\beta_j(N, p))| \le C b_j^{-17/8}` uniformly in `N > j \ge j_0` and `p`. Because `c_0 = 1` and `c_1 = c_3 = c_5 = 0`, `P_j(x^{-1/2})^2 = 1 + 2 c_2 x^{-1} + (c_2^2 + 2 c_4) x^{-2} + \dots`, so `f_j(x) = x + 2 c_2 + (c_2^2 + 2 c_4) x^{-1} + \dots`; differentiating cancels the `2 c_2` term (`(2 c_2)' = 0`) and gives `|f_j'(x) - 1| \le C(2 + \log b_j)^C b_j^{-2}` on `[b_j/2, 2 b_j]` via the coefficient bound in `(524)`. Starting at a fixed `j_0` (where `|\beta_{j_0}(N, p) - \beta_{j_0}(N, p')| \le 2 b_{j_0}`) and propagating *upward* to `N` by the mean value theorem gives
+121:### 5.2 Deduction `(532) ⇒ (533)` ([build.md](file://~/ym4d-lead/check-2469/build.md#L8866-L8883))
+124:- **PROVED** (Theorem 203 and `(533)`): Fix `D \in (0, \infty)`. Because `(17/20)^2 = 289/400 < 3/4` and `5/4 < 529/400 = (23/20)^2`, and because `b_i`, `\text{drift}_{i+1}`, and the constant `C = |\text{pay}|/8` of `(532)` are independent of `N` and `p`, we can choose `m_*(D)` independent of `N, p, s` such that for all `i \ge m_*(D)`:
+130:  - Subtracting `Relays.drift` ([Criteria.lean](file://~/ym4d-lead/check-2469/scratch/src/lean/YM/Shoot/Criteria.lean#L90)) for the central and primed steps gives `|\beta'_i - \beta_i| \le |\beta'_{i+1} - \beta_{i+1}| + 2\,\text{drift}_{i+1} \le 2D + 2\,\text{drift}_{i+1}`, so `\beta'_i` satisfies `(531)` *prior* to applying `(532)` on `[i, N]` (no circularity).
+131:  - By `(532)` on `[i, N]` and strict monotonicity of `w_j = b_j^{31/32}`, `s_j \le |z_j|/w_j \le 2|s|/w_j` for `j \ge i+1`, `a_N \le s_N/16 \le 2|s|/w_N`, and descending in `j \ge i+1` gives `a_j \le \max(s_{j+1}, a_{j+1})/16 \le (2|s|/w_{j+1})/16 \le 2|s|/w_j`; hence `\max(a_j, s_j) \le 2|s|/w_j` for all `j \in [i+1, N]`.
+132:  - Summing the fourth bound of `(532)` over `j \in [i, N-1]` yields `|z_i - s| \le 2 C |s| \sum_{j=i}^{N-1} b_j^{-1/10}/w_{j+1} \le 2 C C_1 b_i^{-11/160} |s|` and `|z_i| \le |s| + |z_i - s| \le 2|s|` by (2), closing the induction to `m_*(D)` and proving `(533)`. `Starter`, `Lives`, and `Relays.link` supply all hypotheses of §§62–66 down to `m_*(D)`.
+154:  - Conjoining `Terms u₀ V` and `Inventory u₀ V` (and, for Lemma 323, `SlowSchedule`) at `H7JointVisionWeakBookElection.original` and threading the extra `BB E.paths.kit` conjunct through the 6 existential wrappers up to `WilsonGraphPaperCorrelations.lean` (or exposing the pre-level `(M, P, θ, Vx, D, Y)` quantifier before `Wait.engine Y hG` at `WilsonThermometerWeakMatrixClock.lean` L178 for Lemma 410) is completely well-typed in principle, introduces no import cycle, breaks no downstream module, and was simply not replayed in Lean by the draft author (as explicitly noted at [build.md](file://~/ym4d-lead/check-2469/build.md#L8754)).
+156:## 7. Exact Lean Replay Changes (Check 4)
+160:### 7.1 Part I: Lemma 198 Witness Re-Selection (7 files)
+496:### 7.2 Part II: Lemma 323 Slow-Schedule License and Lemma 410 Pre-Level Split
+498:- **CHECKED** (Lemma 323 `SlowSchedule` prepayment, joinable into `reselectionLicenses` above via `H7JointWeakBookPrices.joint`):
+500:  def SlowSchedule {G : YM.Gauge} :
+508:      YM.Integration.WilsonFundedWindowMenu.AllPrices (@SlowSchedule G) := by
+544:- **CHECKED** (Lemma 410 multi-calendar pre-level split at `lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean` line 178):
+556:RESULT: Lemma 198 HOLDS; Lemma 410 HOLDS; (524)-(525), (530), (532), (542) HOLDS; none mathematically (category (a): only the mechanical Lean replay of the Lemma 198 / Lemma 323 / Lemma 410 existential witness-retention edits was not executed in Lean).
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 17, 10 blocks, 3366 to 2889 MiB in 2342 ms, offset 3104 MiB
+worker pid 84220, working set rss=2889 MiB after 17 paging cycles
+paging 18, 11 blocks, 3381 to 2843 MiB in 2537 ms, offset 3456 MiB
+paging 19, 12 blocks, 3394 to 2888 MiB in 2923 ms, offset 3840 MiB
+worker pid 84220, working set rss=2888 MiB after 19 paging cycles
+paging 20, 8 blocks, 3382 to 2884 MiB in 1497 ms, offset 4096 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2932 user/sys CPU seconds [16.78, 14.89] faults/pageins 2556360 330958
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+paging 18, 11 blocks, 3381 to 2843 MiB in 2537 ms, offset 3456 MiB
+paging 19, 12 blocks, 3394 to 2888 MiB in 2923 ms, offset 3840 MiB
+worker pid 84220, working set rss=2888 MiB after 19 paging cycles
+paging 20, 8 blocks, 3382 to 2884 MiB in 1497 ms, offset 4096 MiB
+paging 21, 10 blocks, 3366 to 2880 MiB in 1856 ms, offset 4416 MiB
+paging 22, 18 blocks, 3352 to 2877 MiB in 3848 ms, offset 4992 MiB
+worker pid 84220, working set rss=2877 MiB after 22 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'read|peak' _out/build-low-Lumos-1.log | head -n 6
+3:setup YM.Planned.PRIMARY_INTEGRAL_295.Lumos Δ=22ms rss=57 peak=57
+4:read 5558 Δ=12748ms rss=1906 peak=3099
+6:maps Δ=131ms rss=2092 peak=3099
+7:constants Δ=131ms rss=2092 peak=3099
+8:entries Δ=152ms rss=2109 peak=3099
+10:  ext Lean.Meta.instanceExtension Δ=20ms rss=2394 peak=3099
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3249 user/sys CPU seconds [17.05, 16.12] faults/pageins 2700213 348948
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-Lumos-1.log
+paging 21, 10 blocks, 3366 to 2880 MiB in 1856 ms, offset 4416 MiB
+paging 22, 18 blocks, 3352 to 2877 MiB in 3848 ms, offset 4992 MiB
+worker pid 84220, working set rss=2877 MiB after 22 paging cycles
+paging 23, 7 blocks, 3373 to 2861 MiB in 4140 ms, offset 5216 MiB
+worker pid 84220, working set rss=3084 MiB after 23 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n '^set_option ' release/lean/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean
+8:set_option autoImplicit false
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3064 user/sys CPU seconds [17.34, 17.12] faults/pageins 2856856 363430
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-Lumos-1.log
+paging 23, 7 blocks, 3373 to 2861 MiB in 4140 ms, offset 5216 MiB
+worker pid 84220, working set rss=3084 MiB after 23 paging cycles
+paging 24, 355 blocks, 3381 to 2895 MiB in 3377 ms, offset 192 MiB
+paging 25, 13 blocks, 3358 to 2883 MiB in 2169 ms, offset 608 MiB
+worker pid 84220, working set rss=2883 MiB after 25 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 4 _out/build-before.log
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [12585/12595] Built YM.SectorNext.RECONNECTED_LOCALITY.Fleet (6.6s)
+✔ [12586/12595] Built YM.MergeProof.North.SkyFall (2.1s)
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/driver8/compile.sh
+#!/bin/sh
+set -eu
+cd "$REPLAY_ROOT/_out/driver8"
+export LEAN_NUM_THREADS=1
+tc="$HOME/.elan/toolchains/leanprover--lean4---v4.32.0"
+"$tc/bin/lean" -j1 -M4600 -c Driver.c -o Driver.olean Driver.lean
+/usr/bin/cc -O3 -I"$tc/include" -c pages.c -o pages.o
+"$tc/bin/leanc" -leanshared -Wl,-rpath,"$tc/lib/lean" -rdynamic -O3 -o Driver Driver.c pages.o
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3328 user/sys CPU seconds [17.79, 18.55] faults/pageins 3096622 400741
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/CompareStatements.lean
+import Lean
+open Lean
+
+/-- Read only the named module's unmodified output, without importing the
+    other module defining the same name into an elaboration environment. -/
+def theoremIn (mod decl : Name) : IO TheoremVal := do
+  let (d, _) ← readModuleData (← findOLean mod)
+  let some (.thmInfo value) := d.constants.find? (fun c => c.name == decl) |
+    throw <| IO.userError s!"missing theorem {decl} in {mod}"
+  return value
+
+def main : IO Unit := do
+  initSearchPath (← findSysroot)
+  for (k,n) in [("Existence", `YangMills.jointExistence), ("Matching", `YangMills.perturbativeMatching)] do
+    let a ← theoremIn ("Comparators." ++ k ++ ".Challenge").toName n
+    let b ← theoremIn ("Comparators." ++ k ++ ".Solution").toName n
+    IO.println s!"{n}"
+    IO.println s!"  same name: {a.name == b.name}"
+    IO.println s!"  same universe parameters: {a.levelParams == b.levelParams}"
+    IO.println s!"  equal type expressions: {a.type == b.type}"
+    IO.println s!"  Challenge type hasSorry: {a.type.hasSorry}, proof hasSorry: {a.value.hasSorry}"
+    IO.println s!"  Solution type hasSorry: {b.type.hasSorry}, proof hasSorry: {b.value.hasSorry}"
+    unless a.name == b.name && a.levelParams == b.levelParams && a.type == b.type do
+      throw <| IO.userError s!"different signatures for {n}"
+    if a.type.hasSorry || b.type.hasSorry || b.value.hasSorry then
+      throw <| IO.userError s!"unexpected placeholder for {n}"
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/audit.py
+"""Run the axiom / type commands as real Lean source. Do not import two versions of the same name."""
+from pathlib import Path
+import json,sys,os,shlex,subprocess
+out=Path(__file__).resolve().parent
+base=out.parent/'release'/'lean'
+root=out.parent
+tool=Path.home()/'.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean'
+stage,tag,*files=sys.argv[1:]
+assert stage in ('before','after','part1','slow')
+assert tag.replace('-','').isalnum() and files
+ext='before' if stage in ('before','part1','slow') else 'after'
+order=(out/('required-'+ext+'.txt')).read_text().splitlines()
+d=json.loads((out/('imports-'+ext+'.json')).read_text())
+assert all(f.isalnum() and (out/'audits'/(f+'.lean')).is_file() for f in files)
+for f in files:
+ text=(out/'audits'/(f+'.lean')).read_text()
+ assert (root/'_tmp'/(f+'.lean')).read_text()==text
+ print(f,'axiom commands',text.count('#print axioms'),'check commands',text.count('#check'))
+assert not any(n.endswith('Challenge') for n in files) or len(files)==1
+env=os.environ.copy()
+env.update(LEAN_PATH=(out/'lean-path.txt').read_text().strip(),LEAN_NUM_THREADS='1',REPLAY_ROOT=str(root))
+def writePreload():
+ queue=[]
+ for f in files:
+  queue.extend(l.split()[1] for l in (out/'audits'/(f+'.lean')).read_text().splitlines() if l.startswith('import '))
+ seen=set()
+ while queue:
+  n=queue.pop()
+  if n not in seen and n in d:
+   seen.add(n)
+   queue.extend(d[n])
+ deps=out/('preload-'+stage+'-'+tag+'.list')
+ deps.write_text(''.join(n+'\n' for n in order if n in seen))
+ assert not any(n.endswith('Challenge') for n in seen)
+ print('Local modules',len(seen))
+ return '@../../_out/'+deps.name
+raw=out/('build-audit-'+stage+'-'+tag+'-stdout.log')
+err=out/('build-audit-'+stage+'-'+tag+'-stderr.log')
+assert not raw.exists() and not err.exists(),tag
+mode=env.get('REPLAY_AUDIT','stock' if files[0].endswith('Challenge') else 'cached')
+if mode=='stock':
+ assert len(files)==1
+ cmd=[str(tool),'-j1','-M4600','-DmaxHeartbeats=0','-DmaxRecDepth=4096','../../_tmp/'+files[0]+'.lean']
+else:
+ env['REPLAY_COMPARE']=env.get('REPLAY_COMPARE','1')
+ env['LEAN_NUM_THREADS']='3'
+ cmd=[str(out/'driver'/'Driver')]
+ if not files[0].endswith('Challenge'): cmd.append(writePreload())
+ cmd+=['../../_tmp/'+n for n in files]
+print('Lean mode',mode,'REPLAY_COMPARE',env.get('REPLAY_COMPARE'),flush=True)
+print('Running',shlex.join(cmd),'in',base,flush=True)
+print('Verbatim stdout',raw,'stderr',err,flush=True)
+with raw.open('xb') as cout,err.open('xb') as cerr:
+ r=subprocess.run(cmd,cwd=base,env=env,stdout=cout,stderr=cerr)
+print('Lean status',r.returncode)
+print(raw.read_text(),end='')
+if r.returncode: print(err.read_text()[-1800:],end='')
+sys.exit(r.returncode)
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/makechecks.py
+"""Make separate before/after print drivers. Never import a Challenge and its Solution together."""
+from pathlib import Path
+import json,re,shutil
+out=Path(__file__).resolve().parent
+root=out.parent
+aud=out/'audits'
+tmp=root/'_tmp'
+paths=(out/'edited-before.txt').read_text().splitlines()
+def save(stem,s):
+ (aud/(stem+'.lean')).write_text(s)
+ print(stem,'#print axioms',s.count('#print axioms'),'#check',s.count('#check'))
+def series(prefix,rest):return [prefix+'.'+n for n in rest.split()]
+pub='YM.Integration.WilsonGraphPaperPublication'
+cc='YM.Answer.ContinuumLimit.PreElectedPublication'
+wk='PhysicalMatching.H7JointVisionWeakBookElection'
+clock='YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint'
+old=series(wk,'atCosts')+series(cc,'original measuredOriginal originalPaper')+[
+ 'YM.Integration.WilsonGraphPaperElectedShapeEstimates.paperOn',
+ 'YM.Integration.WilsonGraphPaperPublishedCorrelation.original']
+old+=series(pub,'paper construction funding rowBefore correlations independentOnGroup namedOnEveryVolume assemble')
+old+=series('YangMills.WilsonProof','publishedRun admissibleOnPublishedLattice smoothOnPublishedLattice matchedRun')
+old+=series(clock,'matrixClockWithOrdinaryPanels selectRunWithMatrixAndPanels selectRunWithFundedOriginalMatrix')
+old+=['YM.Integration.WilsonReportingAbsoluteInlet'+part+'.withMatrix' for part in ['Simultaneous','Prior','PhysicalSchool']]
+old+=['YM.Integration.WilsonReportingAbsoluteInletSchool.withMatrixSelected']
+old+=[n+'.original' for n in paths if n.startswith('YM.Integration.WilsonOriginal')]
+new=series(wk,'atCostsWith')+series(cc,'originalWith measuredOriginalWith originalPaperWith')+[
+ 'YM.Integration.WilsonGraphPaperElectedShapeEstimates.paperOnWith',
+ 'YM.Integration.WilsonGraphPaperPublishedCorrelation.paperOnPerspectiveWith']
+new+=series(pub,'defaultVoiceClear reselectionLicensesPaid slowSchedulePaid reselectionWithSchedulePaid paperWithLicenses licenses slowSchedule')
+new+=series(clock,'ForAllCalendars.map')+[n+'ForAllCalendars' for n in old[old.index(clock+'.matrixClockWithOrdinaryPanels'):]]
+assert len(set(new))==len(new)
+def prints(xs):
+ return ''.join('#print axioms '+n+'\n' for n in xs)
+for group,th in [('Existence','YangMills.jointExistence'),('Matching','YangMills.perturbativeMatching')]:
+ for kind in ('Challenge','Solution'):
+  body=f'import Comparators.{group}.{kind}\n\n#check @{th}\n'+prints([th])
+  save(group+kind,body)
+ # Prove the verbatim challenge statement under a distinct audit name with the solution.
+ st=(root/'release'/'lean'/'Comparators'/group/'Challenge.lean').read_text()
+ assert st.count('  sorry')==1
+ key=th if group=='Existence' else th.split('.')[1]
+ outname='replay'+group+'Statement'
+ st=st.replace('theorem '+key+' ','theorem '+outname+' ').replace('  sorry','  exact '+th+' g simple\n\n#print axioms '+outname)
+ save(group+'Statement','import Comparators.'+group+'.Solution\n'+st)
+save('ExistingDeclarations','import Comparators.Matching.Solution\n\n'+prints(old))
+save('NewDeclarations','import Comparators.Matching.Solution\n\n'+prints(new))
+save('CalendarTypes','import Comparators.Matching.Solution\n\n#print '+clock+'.ForAllCalendars\n'+
+      ''.join('#check @'+n+'\n' for n in new if 'ForAllCalendars' in n))
+for p in sorted(aud.glob('*.lean')):
+ assert 'sorry' not in p.read_text() and 'native_decide' not in p.read_text()
+ setup={'importArts':{},'plugins':[],'dynlibs':[],'name':p.stem,'isModule':False,
+        'package':'yang_mills','options':{'maxRecDepth':4096,'maxHeartbeats':0}}
+ shutil.copyfile(p,tmp/p.name)
+ (tmp/(p.stem+'.setup.json')).write_text(json.dumps(setup))
+print('source files under',aud)
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 4 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2883 MiB after 25 paging cycles
+paging 26, 10 blocks, 3362 to 2893 MiB in 2394 ms, offset 928 MiB
+paging 27, 14 blocks, 3376 to 2897 MiB in 3381 ms, offset 1376 MiB
+worker pid 84220, working set rss=2897 MiB after 27 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg --count '#print axioms' _tmp/proposed | wc -l
+      18
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n '#print axioms' _out/propose.py _out/calendars.py
+_out/calendars.py:12: return block.rstrip()+'\n\n#print axioms '+name+'\n'
+_out/calendars.py:62:#print axioms ForAllCalendars.map
+_out/propose.py:30:   chunks[i]=b+'\n\n#print axioms '+m.group(1).removeprefix('_root_.')
+_out/propose.py:37: print(candidate,path,'lines',s.count('\n'),'new axiom reports',s.count('#print axioms')-source(path).count('#print axioms'),'sha256',hashlib.sha256(s.encode()).hexdigest())
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3207 user/sys CPU seconds [18.13, 20.42] faults/pageins 3293832 461172
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 25, 13 blocks, 3358 to 2883 MiB in 2169 ms, offset 608 MiB
+worker pid 84220, working set rss=2883 MiB after 25 paging cycles
+paging 26, 10 blocks, 3362 to 2893 MiB in 2394 ms, offset 928 MiB
+paging 27, 14 blocks, 3376 to 2897 MiB in 3381 ms, offset 1376 MiB
+worker pid 84220, working set rss=2897 MiB after 27 paging cycles
+paging 28, 5 blocks, 3373 to 2897 MiB in 1373 ms, offset 1536 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'def collectAxioms|elabPrintAxioms' "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean" | head -n 18
+~/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Util/CollectAxioms.lean:149:public def collectAxioms [Monad m] [MonadEnv m] (constName : Name) : m (Array Name) := do
+~/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Elab/Print.lean:246:@[builtin_command_elab «printAxioms»] def elabPrintAxioms : CommandElab
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 3
+Trial 84220 MiB 2904 user/sys CPU seconds [18.33, 21.89] faults/pageins 3414643 512977
+
+[exit 0]
+```
+
+
+
+```text
+$ cat "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Util/CollectAxioms.lean"
+/-
+Copyright (c) 2020 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura
+-/
+module
+
+prelude
+public import Lean.MonadEnv
+
+namespace Lean
+
+namespace CollectAxioms
+
+structure State where
+  /-- Cache mapping constants to their (sorted) axiom dependencies. -/
+  seen   : NameMap (Array Name) := {}
+  /-- Axioms accumulated for the current constant being processed. -/
+  axioms : NameSet := {}
+
+abbrev M := ReaderT Environment $ StateM State
+
+def runM (env : Environment) (x : M α) : α :=
+  x.run env |>.run' {}
+
+private def insertArray (s : NameSet) (axs : Array Name) : NameSet :=
+  axs.foldl (init := s) fun acc ax => acc.insert ax
+
+/--
+Collect axioms reachable from constant `c`, using `extFind?` to look up pre-computed axioms
+for imported declarations. Results are cached in `State.seen`.
+
+When processing a constant not found in `extFind?` or the cache, the function temporarily
+clears the axiom accumulator, recurses into the constant's dependencies, caches the result
+in `seen`, and merges the collected axioms back.
+-/
+private partial def collect
+    (extFind? : Environment → Name → Option (Array Name))
+    (c : Name) : M Unit := do
+  let env ← read
+  -- Check extension for pre-computed axioms (imported declarations)
+  if let some axs := extFind? env c then
+    modify fun s => { s with axioms := insertArray s.axioms axs, seen := s.seen.insert c axs }
+    return
+  -- Check local cache
+  let s ← get
+  if let some axs := s.seen.find? c then
+    modify fun s => { s with axioms := insertArray s.axioms axs }
+    return
+  -- Recurse: temporarily clear axioms to isolate this constant's contribution.
+  -- Insert sentinel to prevent infinite recursion (e.g., inductives ↔ constructors).
+  let savedAxioms := s.axioms
+  modify fun s => { s with axioms := {}, seen := s.seen.insert c #[] }
+  let collectExpr (e : Expr) : M Unit := e.getUsedConstants.forM (collect extFind?)
+  -- Take constants from the kernel env, which may differ from the elab env for (async) errors.
+  match env.checked.get.find? c with
+  | some (.axiomInfo v)  =>
+      modify fun s => { s with axioms := s.axioms.insert c }
+      collectExpr v.type
+  | some (.defnInfo v)   => collectExpr v.type *> collectExpr v.value
+  | some (.thmInfo v)    => collectExpr v.type *> collectExpr v.value
+  | some (.opaqueInfo v) => collectExpr v.type *> collectExpr v.value
+  | some (.quotInfo _)   => pure ()
+  | some (.ctorInfo v)   => collectExpr v.type
+  | some (.recInfo v)    => collectExpr v.type
+  | some (.inductInfo v) => collectExpr v.type *> v.ctors.forM (collect extFind?)
+  | none                 => pure ()
+  -- Cache result (sorted for canonical order) and merge back into saved axioms
+  let collected := (← get).axioms
+  let result := collected.toArray.qsort Name.lt
+  modify fun s => { s with
+    seen   := s.seen.insert c result
+    axioms := insertArray savedAxioms result
+  }
+
+/-- Collect axioms for `c` and return its sorted axiom list from the cache. -/
+private def collectAndGet
+    (extFind? : Environment → Name → Option (Array Name))
+    (c : Name) : M (Array Name) := do
+  collect extFind? c
+  let some axs := (← get).seen.find? c | panic! s!"collectAndGet: '{c}' not in seen after collect"
+  return axs
+
+end CollectAxioms
+
+/--
+Extension state holding imported module entries for efficient lookup of
+pre-computed axiom data.
+
+We use `registerPersistentEnvExtension` with manual lookup instead of `MapDeclarationExtension`
+because `exportEntriesFnEx` needs to call `collect`, which needs the extension's `find?`, but
+`exportEntriesFnEx` is defined inside the `builtin_initialize` that creates the extension and
+thus cannot reference it. This state replicates `MapDeclarationExtension.find?`'s per-module
+binary search without requiring the extension object.
+-/
+private structure ExportedAxiomsState where
+  importedModuleEntries : Array (Array (Name × Array Name)) := #[]
+
+instance : Inhabited ExportedAxiomsState := ⟨{}⟩
+
+/-- Look up pre-computed axioms for an imported declaration. -/
+private def ExportedAxiomsState.find? (s : ExportedAxiomsState) (env : Environment)
+    (c : Name) : Option (Array Name) :=
+  match env.getModuleIdxFor? c with
+  | some modIdx =>
+    if h : modIdx.toNat < s.importedModuleEntries.size then
+      match s.importedModuleEntries[modIdx].binSearch (c, #[]) (fun a b => Name.quickLt a.1 b.1) with
+      | some entry => some entry.2
+      | none       => none
+    else none
+  | none => none
+
+/--
+Environment extension that records axiom dependencies for all declarations in a module.
+Entries are computed once by `beforeExportFn` when the olean is serialized, not during
+elaboration. During elaboration, `collectAxioms` walks bodies directly. Downstream modules
+look up pre-computed entries for imported declarations, so axiom collection never crosses
+module boundaries.
+-/
+private builtin_initialize exportedAxiomsExt :
+    PersistentEnvExtension (Name × Array Name) (Name × Array Name) ExportedAxiomsState ←
+  registerPersistentEnvExtension {
+    mkInitial     := pure {}
+    addImportedFn := fun importedEntries => pure { importedModuleEntries := importedEntries }
+    addEntryFn    := fun s _ => s
+    exportEntriesFnEx := fun env s =>
+      let exportedEnv := env.setExporting true
+      let privateEnv := env.setExporting false
+      -- Collect current-module declarations visible in the exported view.
+      -- By pre-computing axiom data for every exported declaration, downstream modules can
+      -- look up any imported declaration without walking its body, keeping collection
+      -- module-local.
+      let allNames := env.checked.get.constants.foldStage2
+        (fun names name _ =>
+          if (exportedEnv.find? name).isSome then names.push name
+          else names) #[]
+      -- Compute axioms within a shared state (for caching across declarations).
+      -- Use `privateEnv` so that `collect` can see all constant bodies.
+      let entries := CollectAxioms.runM privateEnv do
+        allNames.mapM fun name =>
+          return (name, ← CollectAxioms.collectAndGet s.find? name)
+      -- Sort by name for binary search at import time.
+      let entries := entries.qsort fun a b => Name.quickLt a.1 b.1
+      .uniform entries
+    asyncMode     := .mainOnly
+  }
+
+/-- Collect all axioms transitively used by a constant. -/
+public def collectAxioms [Monad m] [MonadEnv m] (constName : Name) : m (Array Name) := do
+  let env ← getEnv
+  let privateEnv := env.setExporting false
+  let s := exportedAxiomsExt.getState (asyncMode := .mainOnly) env
+  return CollectAxioms.runM privateEnv do
+    CollectAxioms.collectAndGet s.find? constName
+
+end Lean
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/recheck/KernelPass.lean
+/-
+Independent readback of compiler outputs. This program reads only oleans, never
+the compiler frontend's import cache. It asks Lean.Environment.replay (also used
+by the pinned leanchecker) to send the declarations back to the kernel. Order
+the project files by their imports. Check dependency availability, inputs and
+fallbacks explicitly and reject any additional axiom or sorry in the proofs.
+-/
+module
+import all Lean.Environment
+import Lean.Replay
+import Lean.Util.Sorry
+import all Lean.Shell
+open Lean
+
+@[extern "replay_rss"] opaque rss : BaseIO USize
+@[extern "replay_peak"] opaque peak : BaseIO USize
+@[extern "replay_page"] opaque page (rs : Array CompactedRegion) (hi lo : USize) : BaseIO Unit
+
+def timeMark (t : Nat) : IO String := do
+  return s!"elapsed_ms={(← IO.monoMsNow) - t} rss_MiB={← rss} peak_MiB={← peak}"
+
+def names (p : String) : IO (Array Name) := do
+  let lines := (← IO.FS.readFile p).splitOn "\n"
+  return ((lines.filter (!·.isEmpty)).map (·.toName)).toArray
+
+namespace Lean
+
+/-- Keep the raw compacted declaration values. The header copy is for memory
+    locality only. Name and ConstantInfo are ordinary Lean constructors. -/
+@[noinline] def strHeader (p : Name) (s : String) : Name := .str p s
+@[noinline] def numHeader (p : Name) (n : Nat) : Name := .num p n
+def keyHeader : Name → Name
+  | .anonymous => .anonymous
+  | .str p s => strHeader p s
+  | .num p n => numHeader p n
+@[noinline] def wrapHeader {α : Type} (wrap : α → ConstantInfo) (v : α) : ConstantInfo := wrap v
+def infoHeader : ConstantInfo → ConstantInfo
+  | .axiomInfo x => wrapHeader .axiomInfo x
+  | .defnInfo x => wrapHeader .defnInfo x
+  | .thmInfo x => wrapHeader .thmInfo x
+  | .opaqueInfo x => wrapHeader .opaqueInfo x
+  | .quotInfo x => wrapHeader .quotInfo x
+  | .inductInfo x => wrapHeader .inductInfo x
+  | .ctorInfo x => wrapHeader .ctorInfo x
+  | .recInfo x => wrapHeader .recInfo x
+
+def compactBase (s : ImportState) (rs : Array CompactedRegion) : IO ImportState := do
+  let mut s := s
+  for j in [:s.moduleNames.size] do
+    if j % 128 == 0 then page rs 2650 1250
+    let n := s.moduleNames[j]!
+    let some m := s.moduleNameMap[n]? | throw <| IO.userError s!"missing module {n}"
+    let some (d,r) := m.parts.back? | throw <| IO.userError s!"missing olean for {n}"
+    -- Editor and elaborator extensions are not used in a kernel-only check.
+    let d : ModuleData := {d with
+      constNames := d.constNames.map keyHeader
+      constants := d.constants.map infoHeader
+      extraConstNames := d.extraConstNames.map keyHeader
+      entries := #[] }
+    let d ← unsafe Runtime.markPersistent d
+    let ir ← m.irData?.mapM fun (i,r) => do
+      let i ← unsafe Runtime.markPersistent {i with extraConstNames := i.extraConstNames.map keyHeader, entries := #[]}
+      return (i,r)
+    let m := {m with parts := m.parts.pop.push (d,r), irData? := ir}
+    s := {s with moduleNameMap := s.moduleNameMap.insert n m}
+  return s
+
+def kernelBase (base : Array Name) (t : Nat) : IO (Environment × Std.HashSet Name × Array CompactedRegion) := do
+  let imports : Array Import := base.map fun n => {module := n}
+  let mut s : ImportState := default
+  let mut rs := #[]
+  let mut seen : Std.HashSet Name := {}
+  for j in [0:base.size:160] do
+    let k := s.moduleNames.size
+    let (_,state) ← importModulesCore (imports.extract j (j+160)) .private |>.run s
+    s := state
+    for l in [k:s.moduleNames.size] do
+      let n := s.moduleNames[l]!
+      let some m := s.moduleNameMap[n]? | throw <| IO.userError s!"missing {n}"
+      seen := seen.insert n
+      for part in m.parts do rs := rs.push part.2
+      if let some part := m.irData? then rs := rs.push part.2
+    page rs 2600 1400
+  IO.println s!"Read {s.moduleNames.size} imported modules before replay, {← timeMark t}"
+  s ← compactBase s rs
+  page rs 1500 750
+  let env ← finalizeImport s imports {} 0 false false
+  if env.toKernelEnv.header.trustLevel != 0 then throw <| IO.userError "trust level changed"
+  IO.println s!"Lean.finalizeImport, trustLevel=0, {env.constants.map₁.size} constants, {← timeMark t}"
+  return (env,seen,rs)
+
+end Lean
+
+def checkFiles (base files requested : Array Name) (t : Nat) : IO Unit := do
+  let (e,initial,regions) ← Lean.kernelBase base t
+  for n in requested do
+    if e.contains n then throw <| IO.userError s!"target already in imported base: {n}"
+  let mut env := e
+  let mut rs := regions
+  let mut seen := initial
+  let mut total := 0
+  let mut skipped := 0
+  for mod in files do
+    if seen.contains mod then throw <| IO.userError s!"module already imported: {mod}"
+    page rs 3072 1550
+    let path ← findOLean mod
+    let (d,r) ← readModuleData path
+    if d.isModule then throw <| IO.userError s!"expected non-module project file {path}"
+    rs := rs.push r
+    for imp in d.imports do
+      unless seen.contains imp.module do
+        throw <| IO.userError s!"missing import {imp.module} for {mod}"
+    let mut cs : Std.HashMap Name ConstantInfo := {}
+    if d.constNames.size != d.constants.size then throw <| IO.userError s!"misaligned names in {mod}"
+    for n in d.constNames, ci in d.constants do
+      if ci.name != n then throw <| IO.userError s!"bad constant name in {mod}"
+      if let .axiomInfo _ := ci then throw <| IO.userError s!"axiom in project {mod}: {n}"
+      if ci.type.hasSorry || (ci.value? true).any Expr.hasSorry then
+        throw <| IO.userError s!"sorry detected in {mod}: {n}"
+      if ci.isPartial || ci.isUnsafe then
+        skipped := skipped + 1
+        IO.println s!"leanchecker excludes unsafe or partial declaration {mod}: {n}"
+      cs := cs.insert n ci
+    if cs.size != d.constNames.size then throw <| IO.userError s!"duplicate name inside {mod}"
+    let start ← IO.monoMsNow
+    try
+      env ← env.replay cs
+    catch err =>
+      throw <| IO.userError s!"kernel replay of {mod} failed: {err}"
+    total := total + cs.size
+    seen := seen.insert mod
+    IO.println s!"replayed {mod} n={cs.size} kernel_ms={(← IO.monoMsNow) - start} {← timeMark t}"
+    (← IO.getStdout).flush
+  for n in requested do
+    let some ci := env.toKernelEnv.find? n | throw <| IO.userError s!"unchecked target {n}"
+    if ci.isUnsafe || ci.isPartial then throw <| IO.userError s!"unsafe/partial target {n}"
+    IO.println s!"verified in reconstructed kernel environment {n}"
+  IO.println s!"Completed {files.size} modules, {total} entries, {skipped} unsafe/partial exclusions, {requested.size} requested names, {← timeMark t}"
+  (← IO.getStdout).flush
+  IO.Process.exit 0
+
+public def main (args : List String) : IO UInt32 := do
+  Lean.Internal.setMaxMemory (4600*1024*1024)
+  initSearchPath (← findSysroot)
+  let [deps,project,req] := args | throw <| IO.userError "KernelPass base.list project.list requested.list"
+  checkFiles (← names deps) (← names project) (← names req) (← IO.monoMsNow)
+  return 0
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 28, 5 blocks, 3373 to 2897 MiB in 1373 ms, offset 1536 MiB
+paging 29, 16 blocks, 3356 to 2856 MiB in 4245 ms, offset 2048 MiB
+worker pid 84220, working set rss=2856 MiB after 29 paging cycles
+paging 30, 6 blocks, 3366 to 2891 MiB in 1571 ms, offset 2240 MiB
+paging 31, 11 blocks, 3364 to 2839 MiB in 2431 ms, offset 2592 MiB
+worker pid 84220, working set rss=2839 MiB after 31 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2887 user/sys CPU seconds [18.9, 24.04] faults/pageins 3777346 563369
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2856 MiB after 29 paging cycles
+paging 30, 6 blocks, 3366 to 2891 MiB in 1571 ms, offset 2240 MiB
+paging 31, 11 blocks, 3364 to 2839 MiB in 2431 ms, offset 2592 MiB
+worker pid 84220, working set rss=2839 MiB after 31 paging cycles
+paging 32, 8 blocks, 3360 to 2853 MiB in 1565 ms, offset 2848 MiB
+worker pid 84220, working set rss=2929 MiB after 32 paging cycles
+paging 33, 11 blocks, 3356 to 2882 MiB in 2066 ms, offset 3200 MiB
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 4 _out/build-recheck-before-first100-3.log
+replayed YM.Heat.Imaginary n=24 kernel_ms=51 elapsed_ms=11738 rss_MiB=1261 peak_MiB=2050
+verified in reconstructed kernel environment YangMills.GaugeGroup.IsSimple
+Completed 100 modules, 4764 entries, 9 unsafe/partial exclusions, 1 requested names, elapsed_ms=11852 rss_MiB=1261 peak_MiB=2050
+exit 0 wall 12.312 resource.struct_rusage(ru_utime=9.503254, ru_stime=1.009861, ru_maxrss=2150187008, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=155216, ru_majflt=13269, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=2294, ru_nivcsw=8539)
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/recheck/plan.py
+"""Select a topologically ordered project subgraph for Lean.Environment.replay."""
+from pathlib import Path
+import json,re,sys
+p=Path(__file__).resolve().parent
+out=p.parent
+stage,kind=sys.argv[1:]
+assert stage in ('before','after')
+d=json.loads((out/('imports-'+stage+'.json')).read_text())
+order=(out/('required-'+stage+'.txt')).read_text().splitlines()
+def closure(start):
+ q=list(start); seen=set()
+ while q:
+  a=q.pop()
+  if a not in seen and a in d:
+   seen.add(a)
+   q.extend(d[a])
+ return seen
+if kind=='smoke':
+ selected=closure(['YangMills.LatticeSections'])
+ req=['YangMills.Wilson.WilsonData.AdjointOn.orthogonalSection']
+elif kind.startswith('first'):
+ count=int(kind[5:])
+ current=[l.partition('/release/lean/')[2].split('.lean ')[0].replace('/','.') for l in (out/'build-usage.log').read_text().splitlines() if ' end ' in l and '.lean 0 ' in l and '/Challenge.lean' not in l]
+ selected=closure(current[:count])
+ req=['YangMills.GaugeGroup.IsSimple']
+else:
+ assert kind in ('solutions','downstream','existence')
+ selected=set(order)-{'Comparators.Matching.Challenge','Comparators.Existence.Challenge'}
+ if kind=='downstream': selected=set((out/('downstream-'+stage+'.txt')).read_text().splitlines())|{'Comparators.Existence.Solution'}
+ if kind=='existence': selected=closure(['Comparators.Existence.Solution'])
+ req=['YangMills.jointExistence']
+ if kind!='existence':
+  req+=['YangMills.perturbativeMatching']
+  for group in ['ExistingDeclarations']+(['NewDeclarations'] if stage=='after' else []):
+   req+=re.findall(r'^#print axioms (\S+)',(out/'audits'/(group+'.lean')).read_text(),re.M)
+assert selected<=set(order)
+need=closure(selected)
+pre=need-selected
+assert not (closure(pre)&selected)
+ext=sorted({m for n in need for m in d[n] if m not in d}|{'Init'})
+assert all(not n.endswith('.Challenge') for n in need)
+def save(k,ls):
+ f=p/(stage+'-'+kind+'-'+k+'.list')
+ assert len(set(ls))==len(ls)
+ f.write_text(''.join(l+'\n' for l in ls))
+ print(f.name,len(ls))
+save('deps',ext+[n for n in order if n in pre])
+save('project',[n for n in order if n in selected])
+save('required',req)
+missing=[n for n in need if not (out.parent/'release'/'lean'/'.lake'/'build'/'lib'/'lean'/(n.replace('.','/')+'.olean')).is_file()]
+print('Missing oleans',len(missing),sorted(missing)[:3])
+assert not missing
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3354 user/sys CPU seconds [19.59, 26.51] faults/pageins 4205216 622161
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2929 MiB after 32 paging cycles
+paging 33, 11 blocks, 3356 to 2882 MiB in 2066 ms, offset 3200 MiB
+paging 34, 7 blocks, 3351 to 2815 MiB in 1353 ms, offset 3424 MiB
+worker pid 84220, working set rss=2815 MiB after 34 paging cycles
+paging 35, 8 blocks, 3370 to 2861 MiB in 1555 ms, offset 3680 MiB
+worker pid 84220, working set rss=3032 MiB after 35 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n '^ *initial|^ *def |^ *if |^ *args|^ *cache' _out/driver/add_rescue.py
+8:if 'def run_paged' not in s:
+14:  if mod.endswith('/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.lean'):
+19:   if resource_failure(rc,data,mod):
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3139 user/sys CPU seconds [20.07, 28.48] faults/pageins 4503001 680868
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+p=Path('_out/times.py')
+s=p.read_text().replace('if n<=x[\'n\']<m','if n<=x[\'n\']<m and x["fromread"]<500').replace("[-250:]","[-500:]")
+(Path('_out/warm.py')).write_text(s)
+PY
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/warm.py
+0 to 10000 latest 500 averages ms {'n': 5205, 'setup': 17, 'fromread': 7, 'maps': 66, 'init': 20, 'fold': 218, 'post': 24, 'start': 352, 'elab': 861, 'emit': 80, 'total': 1295}
+extension costs above 8ms (mean ms) {'instanceExtension': 12, 'specCacheExt': 37, 'parserExtension': 36, 'simpExtension': 41, 'namespacesExt': 0, 'extension': 0, 'functionTheoremsExt': 5, 'grindExt': 0} median elaboration 343
+10000 to 15000 latest 500 averages ms {'n': 13001, 'setup': 49, 'fromread': 29, 'maps': 128, 'init': 50, 'fold': 453, 'post': 73, 'start': 782, 'elab': 982, 'emit': 258, 'total': 2026}
+extension costs above 8ms (mean ms) {'instanceExtension': 37, 'specCacheExt': 45, 'parserExtension': 54, 'simpExtension': 105, 'namespacesExt': 5, 'extension': 3, 'functionTheoremsExt': 11, 'grindExt': 2} median elaboration 639
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2757 MiB after 37 paging cycles
+paging 38, 7 blocks, 3361 to 2891 MiB in 1328 ms, offset 4352 MiB
+worker pid 84220, working set rss=2929 MiB after 38 paging cycles
+paging 39, 8 blocks, 3350 to 2802 MiB in 1811 ms, offset 4608 MiB
+worker pid 84220, working set rss=2744 MiB after 39 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 400 _out/build-worker-before-1.log | rg '  indices |  fold |  ext Lean.Parser.parserExtension|  ext .*specCacheExt' | tail -n 20
+  indices 1422780 constants 854469 multiple 918 moved 12907 removed 23 added 14
+  fold Lean.Meta.instanceExtension 192/5718
+  ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt Δ=63ms rss=3189 peak=3671
+  ext Lean.Parser.parserExtension Δ=56ms rss=3272 peak=3671
+  fold Lean.Meta.simpExtension 192/6621
+  indices 1422848 constants 854481 multiple 918 moved 0 removed 0 added 13562
+  fold Lean.Meta.instanceExtension 0/5718
+  ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt Δ=338ms rss=3612 peak=3612
+  ext Lean.Parser.parserExtension Δ=259ms rss=3731 peak=3731
+  fold Lean.Meta.simpExtension 0/6621
+  indices 790329 constants 416910 multiple 246 moved 0 removed 0 added 4439
+  fold Lean.Meta.instanceExtension 192/2194
+  ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt Δ=1335ms rss=2647 peak=3732
+  ext Lean.Parser.parserExtension Δ=217ms rss=2709 peak=3732
+  fold Lean.Meta.simpExtension 192/2701
+  indices 1432595 constants 855902 multiple 922 moved 49 removed 0 added 74
+  fold Lean.Meta.instanceExtension 5568/5719
+  ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt Δ=242ms rss=2576 peak=3732
+  ext Lean.Parser.parserExtension Δ=140ms rss=2694 peak=3732
+  fold Lean.Meta.simpExtension 6528/6624
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3305 user/sys CPU seconds [21.03, 32.31] faults/pageins 5025338 803519
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=2929 MiB after 38 paging cycles
+paging 39, 8 blocks, 3350 to 2802 MiB in 1811 ms, offset 4608 MiB
+worker pid 84220, working set rss=2744 MiB after 39 paging cycles
+worker pid 84220, working set rss=3289 MiB after 39 paging cycles
+paging 40, 7 blocks, 3351 to 2864 MiB in 1390 ms, offset 4832 MiB
+worker pid 84220, working set rss=2982 MiB after 40 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n -C 6 'initialize specCacheExt' "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Compiler/LCNF/Specialize.lean"
+24-  declName : Name
+25-  deriving Inhabited
+26-
+27-public def addEntry (cache : Cache) (e : CacheEntry) : Cache :=
+28-  cache.insert e.key e.declName
+29-
+30:builtin_initialize specCacheExt : SimplePersistentEnvExtension CacheEntry Cache ←
+31-  registerSimplePersistentEnvExtension {
+32-    addEntryFn    := addEntry
+33-    addImportedFn := fun es => (mkStateFromImportedEntries addEntry {} es).switch
+34-    exportEntriesFnEx? := some fun _ _ entries =>
+35-      { exported := #[], server := #[], «private» := entries.toArray }
+36-    asyncMode     := .sync
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'builtin_initialize parserExtension |initialize parserExtension |parserExtension : ' "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Parser"
+~/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Parser/Extension.lean:345:builtin_initialize parserExtension : ParserExtension ←
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=3289 MiB after 39 paging cycles
+paging 40, 7 blocks, 3351 to 2864 MiB in 1390 ms, offset 4832 MiB
+worker pid 84220, working set rss=2982 MiB after 40 paging cycles
+paging 41, 6 blocks, 3383 to 2843 MiB in 1327 ms, offset 5024 MiB
+worker pid 84220, working set rss=2984 MiB after 41 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ sed -n '291,375p' "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/src/lean/Lean/Parser/Extension.lean"
+    | ParserDescr.symbol tk                           => return symbol tk
+    | ParserDescr.nonReservedSymbol tk includeIdent   => return nonReservedSymbol tk includeIdent
+    | ParserDescr.unicodeSymbol tk asciiTk preserve   => return unicodeSymbol tk asciiTk preserve
+    | ParserDescr.parser constName                    => do
+      let (_, p) ← mkParserOfConstantAux constName visit;
+      pure p
+    | ParserDescr.cat catName prec                    =>
+      match getCategory categories catName with
+      | some _ => pure $ categoryParser catName prec
+      | none   => IO.ofExcept $ throwUnknownParserCategory catName
+  visit d
+
+def mkParserOfConstant (categories : ParserCategories) (constName : Name) : ImportM (Bool × Parser) :=
+  mkParserOfConstantAux constName (compileParserDescr categories)
+
+structure ParserAttributeHook where
+  /-- Called after a parser attribute is applied to a declaration. -/
+  postAdd (catName : Name) (declName : Name) (builtin : Bool) : AttrM Unit
+
+builtin_initialize parserAttributeHooks : IO.Ref (List ParserAttributeHook) ← IO.mkRef {}
+
+def registerParserAttributeHook (hook : ParserAttributeHook) : IO Unit := do
+  parserAttributeHooks.modify fun hooks => hook::hooks
+
+def runParserAttributeHooks (catName : Name) (declName : Name) (builtin : Bool) : AttrM Unit := do
+  let hooks ← parserAttributeHooks.get
+  hooks.forM fun hook => hook.postAdd catName declName builtin
+
+builtin_initialize
+  registerBuiltinAttribute {
+    name  := `run_builtin_parser_attribute_hooks
+    descr := "explicitly run hooks normally activated by builtin parser attributes"
+    add   := fun decl stx _ => do
+      Attribute.Builtin.ensureNoArgs stx
+      runParserAttributeHooks Name.anonymous decl (builtin := true)
+  }
+
+builtin_initialize
+  registerBuiltinAttribute {
+    name  := `run_parser_attribute_hooks
+    descr := "explicitly run hooks normally activated by parser attributes"
+    add   := fun decl stx _ => do
+      Attribute.Builtin.ensureNoArgs stx
+      runParserAttributeHooks Name.anonymous decl (builtin := false)
+  }
+
+private def ParserExtension.OLeanEntry.toEntry (s : State) : OLeanEntry → ImportM Entry
+  | token tk       => return Entry.token tk
+  | kind k         => return Entry.kind k
+  | category c d l => return Entry.category c d l
+  | parser catName declName prio => do
+    let (leading, p) ← mkParserOfConstant s.categories declName
+    return Entry.parser catName declName leading p prio
+
+builtin_initialize parserExtension : ParserExtension ←
+  registerScopedEnvExtension {
+    mkInitial       := ParserExtension.mkInitial
+    addEntry        := ParserExtension.addEntryImpl
+    toOLeanEntry    := ParserExtension.Entry.toOLeanEntry
+    ofOLeanEntry    := ParserExtension.OLeanEntry.toEntry
+  }
+
+def getParserCategory? (env : Environment) (catName : Name) : Option ParserCategory :=
+  (parserExtension.getState env).categories.find? catName
+
+def isParserCategory (env : Environment) (catName : Name) : Bool :=
+  getParserCategory? env catName |>.isSome
+
+def addParserCategory (env : Environment) (catName declName : Name) (behavior : LeadingIdentBehavior) : Except String Environment := do
+  if isParserCategory env catName then
+    throwParserCategoryAlreadyDefined catName
+  else
+    return parserExtension.addEntry env <| ParserExtension.Entry.category catName declName behavior
+
+def leadingIdentBehavior (env : Environment) (catName : Name) : LeadingIdentBehavior :=
+  match getCategory (parserExtension.getState env).categories catName with
+  | none     => LeadingIdentBehavior.default
+  | some cat => cat.behavior
+
+unsafe def evalParserConstUnsafe (declName : Name) (evalFallback? : Option ParserFn := none) : ParserFn := fun ctx s => unsafeBaseIO do
+  let categories := (parserExtension.getState ctx.env).categories
+  match (← (mkParserOfConstant categories declName { env := ctx.env, opts := ctx.options }).toBaseIO) with
+  | .ok (_, p) =>
+    -- We should manually register `p`'s tokens before invoking it as it might not be part of any syntax category (yet)
+    return adaptUncacheableContextFn (fun ctx => { ctx with tokens := p.info.collectTokens [] |>.foldl (fun tks tk => tks.insert tk tk) ctx.tokens }) p.fn ctx s
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2964 user/sys CPU seconds [21.58, 35.91] faults/pageins 5925455 869229
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 2 _out/build-parent-memory.log
+2026-12-15T16:10:12 66367 96 408076288 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Wraith.lean
+2026-12-15T16:17:40 66367 96 57278464 bytes 0 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/MergeProof/North/Shan.lean
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 42, 4 blocks, 3385 to 2732 MiB in 729 ms, offset 5152 MiB
+worker pid 84220, working set rss=3259 MiB after 42 paging cycles
+paging 43, 9 blocks, 3355 to 2893 MiB in 1242 ms, offset 5440 MiB
+paging 44, 22 blocks, 3405 to 2851 MiB in 1617 ms, offset 6144 MiB
+paging 45, 334 blocks, 3379 to 2830 MiB in 1438 ms, offset 448 MiB
+worker pid 84220, working set rss=2830 MiB after 45 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2983 user/sys CPU seconds [22.17, 41.4] faults/pageins 7508605 919402
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+paging 43, 9 blocks, 3355 to 2893 MiB in 1242 ms, offset 5440 MiB
+paging 44, 22 blocks, 3405 to 2851 MiB in 1617 ms, offset 6144 MiB
+paging 45, 334 blocks, 3379 to 2830 MiB in 1438 ms, offset 448 MiB
+worker pid 84220, working set rss=2830 MiB after 45 paging cycles
+paging 46, 6 blocks, 3386 to 2850 MiB in 1439 ms, offset 640 MiB
+worker pid 84220, working set rss=3065 MiB after 46 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+import ctypes as c,os
+lib=c.CDLL('/usr/lib/libproc.dylib',use_errno=True)
+pids=(c.c_int*1024)()
+n=lib.proc_listpidspath(1,0,os.fsencode(Path('_tmp/lean.lock').resolve()),0,pids,c.sizeof(pids))
+print('This job lock currently held or awaited by',n//4,'processes')
+PY
+This job lock currently held or awaited by 2 processes
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 5 _out/build-paged4-Lumos-1.log
+paging 47, 7 blocks, 3385 to 2798 MiB in 1511 ms, offset 864 MiB
+worker pid 84220, working set rss=2798 MiB after 47 paging cycles
+paging 48, 7 blocks, 3386 to 2890 MiB in 1162 ms, offset 1088 MiB
+worker pid 84220, working set rss=2872 MiB after 48 paging cycles
+worker pid 84220, working set rss=3098 MiB after 48 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ uptime
+16:21  1 user, load averages: 2.56 2.14 2.22
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2986 user/sys CPU seconds [25.12, 51.1] faults/pageins 10445261 969737
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=3065 MiB after 46 paging cycles
+paging 47, 7 blocks, 3385 to 2798 MiB in 1511 ms, offset 864 MiB
+worker pid 84220, working set rss=2798 MiB after 47 paging cycles
+paging 48, 7 blocks, 3386 to 2890 MiB in 1162 ms, offset 1088 MiB
+worker pid 84220, working set rss=2872 MiB after 48 paging cycles
+worker pid 84220, working set rss=3098 MiB after 48 paging cycles
+worker pid 84220, working set rss=3011 MiB after 48 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ wc -c _tmp/probe.olean
+  106312 _tmp/probe.olean
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 3092 user/sys CPU seconds [26.16, 53.49] faults/pageins 11149185 970416
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 7 _out/build-paged4-Lumos-1.log
+paging 47, 7 blocks, 3385 to 2798 MiB in 1511 ms, offset 864 MiB
+worker pid 84220, working set rss=2798 MiB after 47 paging cycles
+paging 48, 7 blocks, 3386 to 2890 MiB in 1162 ms, offset 1088 MiB
+worker pid 84220, working set rss=2872 MiB after 48 paging cycles
+worker pid 84220, working set rss=3098 MiB after 48 paging cycles
+worker pid 84220, working set rss=3011 MiB after 48 paging cycles
+worker pid 84220, working set rss=3004 MiB after 48 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ ls -1 _out/recheck | head -n 16
+KernelPass
+KernelPass.c
+KernelPass.ir
+KernelPass.lean
+KernelPass.olean
+KernelPass.olean.private
+KernelPass.olean.server
+before-first100-deps.list
+before-first100-project.list
+before-first100-required.list
+before-smoke-deps.list
+before-smoke-project.list
+before-smoke-required.list
+compile.sh
+pages.o
+plan.py
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2958 user/sys CPU seconds [27.31, 56.28] faults/pageins 11957875 971074
+
+[exit 0]
+```
+
+
+
+```text
+$ cat _out/recheck/compile.sh
+#!/bin/sh
+set -eu
+cd "$REPLAY_ROOT/_out/recheck"
+export LEAN_NUM_THREADS=1
+tc="$HOME/.elan/toolchains/leanprover--lean4---v4.32.0"
+"$tc/bin/lean" -j1 -M4600 -c KernelPass.c -o KernelPass.olean KernelPass.lean
+/usr/bin/cc -O3 -I"$tc/include" -c ../driver/pages.c -o pages.o
+"$tc/bin/leanc" -leanshared -Wl,-rpath,"$tc/lib/lean" -rdynamic -O3 -o KernelPass KernelPass.c pages.o
+
+[exit 0]
+```
+
+
+
+```text
+$ cat > _out/recheck/Scan.lean <<'LEAN'
+/- Read the serialized project terms separately from Lake, command warnings
+   and Lean's #print axioms cache. This is a term scan, not a kernel check. -/
+module
+import Lean.Environment
+import Lean.Util.Sorry
+import all Lean.Shell
+open Lean
+@[extern "replay_rss"] opaque rss : BaseIO USize
+@[extern "replay_peak"] opaque peak : BaseIO USize
+@[extern "replay_page"] opaque page (rs : Array CompactedRegion) (hi lo : USize) : BaseIO Unit
+
+public def main (args : List String) : IO UInt32 := do
+  Lean.Internal.setMaxMemory (4300*1024*1024)
+  initSearchPath (← findSysroot)
+  let [path] := args | throw <| IO.userError "provide one list of .olean module names"
+  let lines := ((← IO.FS.readFile path).splitOn "\n").filter (!·.isEmpty)
+  let mut entries := 0
+  let mut theories := 0
+  let mut challenges := 0
+  let mut faults := 0
+  let mut hits := 0
+  let mut rs := #[]
+  let mut count := 0
+  let t ← IO.monoMsNow
+  for m in lines do
+    if count % 100 == 0 then page rs 2200 980
+    let mod := m.toName
+    let (data,region) ← readModuleData (← findOLean mod)
+    if data.isModule then throw <| IO.userError s!"unexpected module mode {mod}"
+    rs := rs.push region
+    let challenge := mod == `Comparators.Existence.Challenge || mod == `Comparators.Matching.Challenge
+    if challenge then challenges := challenges + 1
+    for ci in data.constants do
+      entries := entries + 1
+      if let .thmInfo _ := ci then theories := theories + 1
+      if let .axiomInfo _ := ci then
+        IO.println s!"axiom {mod} {ci.name}"
+        faults := faults + 1
+      if ci.type.hasSorry then
+        IO.println s!"hasSorry in type {mod} {ci.name}"
+        faults := faults + 1
+      if (ci.value? true).any Expr.hasSorry then
+        IO.println s!"hasSorry in value {mod} {ci.name}"
+        if (mod == `Comparators.Existence.Challenge && ci.name == `YangMills.jointExistence) ||
+           (mod == `Comparators.Matching.Challenge && ci.name == `YangMills.perturbativeMatching) then
+          hits := hits + 1
+        else faults := faults + 1
+    count := count + 1
+    if count % 2000 == 0 then
+      IO.println s!"scanned {count} project modules, entries {entries}, RSS MiB {← rss}, elapsed_ms {(← IO.monoMsNow) - t}"
+      (← IO.getStdout).flush
+  IO.println s!"scanned {count} modules, {entries} constants, {theories} theorem entries, {challenges} Challenge modules, {hits} expected placeholder values, {faults} unexpected findings, peak MiB {← peak}, elapsed_ms {(← IO.monoMsNow) - t}"
+  (← IO.getStdout).flush
+  if hits != challenges || faults != 0 then return 1
+  IO.Process.exit 0
+LEAN
+
+[exit 0]
+```
+
+
+
+```text
+$ sed 's/KernelPass/Scan/g' _out/recheck/compile.sh > _out/recheck/scan.sh
+
+[exit 0]
+```
+
+
+
+```text
+$ tail -n 6 _out/build-paged4-Lumos-1.log
+worker pid 84220, working set rss=3087 MiB after 48 paging cycles
+worker pid 84220, working set rss=3069 MiB after 48 paging cycles
+worker pid 84220, working set rss=3002 MiB after 48 paging cycles
+worker pid 84220, working set rss=2955 MiB after 48 paging cycles
+paging 49, 5 blocks, 3357 to 2880 MiB in 849 ms, offset 1248 MiB
+worker pid 84220, working set rss=3142 MiB after 49 paging cycles
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 _out/paged4/inspect.py
+Processes using the trial log 2 errno 22
+Trial 84220 MiB 2987 user/sys CPU seconds [31.81, 68.3] faults/pageins 15448605 985372
+
+[exit 0]
+```
+
+
+
+```sh
+python3 _out/one.py sh _out/recheck/scan.sh
+```
+
+[Full output](build-scan-compile-1.log)

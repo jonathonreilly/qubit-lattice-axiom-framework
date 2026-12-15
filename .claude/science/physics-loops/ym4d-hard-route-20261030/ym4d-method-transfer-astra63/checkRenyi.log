@@ -1,0 +1,9 @@
+Starting Renyi
+Free 81%; load 2.12 1.90 1.77
+ced2bfece23ca60dd161000460d935f0dab951bbb3e676f3ea4649d8d692c1ee  Renyi.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Renyi.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Renyi.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Renyi.expo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Renyi.endcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished Renyi

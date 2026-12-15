@@ -58,7 +58,7 @@ for p in (O/'dl').glob('*/*.src'):
  if hashlib.sha1(b'blob '+str(len(d)).encode()+b'\x00'+d).hexdigest()!=items[1]: print('blob mismatch',p.name)
  src[items[0].split('/blob/')[-1][:40]]+=1
 print("extra blobs",dict(src))
-good=0;bad=0;nt=0
+good=0;bad=0;nt=0;stopped=0
 for p in sorted(S.glob("*.lean")):
  name=p.stem
  if name=='CircleArithmetic':
@@ -75,6 +75,9 @@ for p in sorted(S.glob("*.lean")):
  names=re.findall(r"^#print axioms (\w+)",code,re.M)
  if names!=decls: print('declarations',name,decls,names)
  out=[l for l in lines if l.startswith("'R2456.")]
+ if name=="BinaryLayer":
+  assert not out and len(lines)==3 and "I stopped `scratch/BinaryLayer.lean`" in report
+  stopped+=1;continue
  if name=="VacuumBand":
   assert "unexpected token 'partial'" in log and decls[-1]=="partial"
   assert len(out)==len(decls)-1,p
@@ -87,3 +90,4 @@ for p in sorted(S.glob("*.lean")):
  else:
   good+=1;nt+=len(out)
 print('good arithmetic logs, declarations, failed drafts',good,nt,bad)
+print('discontinued jobs',stopped)

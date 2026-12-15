@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [Chebyshev filter](followup/last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled.
+
 The [decorated sign control](followup/rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity.
 
 The [planar estimate](followup/stokes11.md) and [second Ward calculation](followup/signed11.md) give a bounded connected signal at lattice distances of order $\beta^{1/4}/\log\beta$ on sufficiently large even tori, improving the restriction on any seed to $\beta\le C n^4(\log n)^4$. A positive local signal at the physical scale remains open.

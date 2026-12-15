@@ -3,6 +3,8 @@ lease_until: 2026-12-15T22:27:00Z
 
 ## State of attack
 
+**Last crossing for a local time scale.** A [Chebyshev filter](../../../../../research/mass-gap/ym4d-20261215/followup/last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled. Prove bounded local overlap in growing volume or compare the last crossing with the bounded packet scale without assuming a bound on preparation costs.
+
 **A sharp test for the local witness.** The [decorated sign control](../../../../../research/mass-gap/ym4d-20261215/followup/rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity. Control concentration of normalized Wilson witnesses, including the case of exact local saturation. Check whether compact heat control changes the conclusion.
 
 **Signed Wilson transport errors.** The [planar estimate](../../../../../research/mass-gap/ym4d-20261215/followup/stokes11.md) and [second Ward calculation](../../../../../research/mass-gap/ym4d-20261215/followup/signed11.md) give a bounded connected signal at lattice distances of order $\beta^{1/4}/\log\beta$ on sufficiently large even tori, improving the restriction on any seed to $\beta\le C n^4(\log n)^4$. A positive local signal at the physical scale remains open. Test the signed two-factor error in (W11.6), including the derivatives of both factors. Improve (W11.5) and compare the two tunings without assuming the global eigenvector is locally detectable. Source follow-up in signed11.md.
@@ -82,6 +84,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Last crossing for a local time scale under the hypotheses above. Prove bounded local overlap in growing volume or compare the last crossing with the bounded packet scale without assuming a bound on preparation costs.
 
 - argued: A sharp test for the local witness under the hypotheses above. Control concentration of normalized Wilson witnesses, including the case of exact local saturation. Check whether compact heat control changes the conclusion.
 

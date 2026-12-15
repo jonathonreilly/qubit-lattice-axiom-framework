@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Last crossing for a local time scale
+
+A [Chebyshev filter](last12.md) suppresses low-energy tails uniformly in a local variational space on the Wilson cylinder. At its last crossing the chosen unit vectors concentrate at a prescribed energy. Their preparation cost in bounded marks and the ratio of the selected length to the spatial period are uncontrolled. [Check](last12.py) and [output](LAST12.txt).
+
 ## A sharp test for the local witness
 
 The [decorated sign control](rare12.md) saturates the tuned transfer norm on a singleton after any time smoothing while all bounded local covariances across disjoint regions vanish in the limit. It is a fixed isotropic non-Wilson action with growing heat multiplicity. [Check](rare12.py) and [output](RARE12.txt).

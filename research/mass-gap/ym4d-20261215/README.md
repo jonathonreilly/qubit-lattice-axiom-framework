@@ -6,7 +6,11 @@ For verification, each note has a corresponding diagnostic in tests, with one-bo
 
 See [the current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) for subsequent work.
 
-## The result to read first
+## Current lead result
+
+A [follow-up working proof](followup/polynomial.md) replaces the exponential tolerance below by an inverse power of $2H$. [Phase doubling](followup/phase.md) removes the dependence on (1667) and corrects the original necessity remark. These arguments by the investigation lead and scrutiny worker are pending independent verification. Run their finite diagnostics with python3 followup/polynomial.py and python3 followup/phase.py. No estimate satisfying the new criterion on the physical trajectory is known here.
+
+## Original test
 
 See [the one-box note](parts/one-box.md), especially (P4) through (P6). For one ordinary periodic cube of spatial side $s$ put $Z_j=Z(js/4;s^3)$ for $j=2,3,4$ and form
 

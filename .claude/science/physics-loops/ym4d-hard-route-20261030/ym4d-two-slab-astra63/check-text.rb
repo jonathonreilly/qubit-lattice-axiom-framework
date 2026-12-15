@@ -1,6 +1,7 @@
 # Document inventory only. No mathematical assertion is tested by this script.
 p=File.expand_path("../solution.md",__dir__)
 s=File.read(p)
+all_lines=s.lines
 issues=[]
 math=Hash.new(0)
 pieces=[]
@@ -27,7 +28,7 @@ s.each_line.with_index(1) do |line,num|
       if f==num
         a=line[off...hit.begin(0)]
       else
-        a=s.lines[(f-1)..(num-1)].join[off..-1]
+        a=all_lines[(f-1)..(num-1)].join[off..-1]
         a=a[0...a.rindex(delim)] if a.rindex(delim)
       end
       math[d]+=1
@@ -69,8 +70,9 @@ links.each do |l|
   end
 end
 issues<<['replay mismatch'] unless s.include?(File.read(File.expand_path('Row2459.log',__dir__)))
-puts "lines=#{s.lines.size} tags=#{tags.size} anchors=#{ids.size} links=#{links.size} math=#{math.inspect}"
+issues<<['thin replay mismatch'] unless s.include?(File.read(File.expand_path('Thin2459-436.log',__dir__)).lines.select{|l|l.start_with?("'Thin2459.")}.join)
+puts "lines=#{all_lines.size} tags=#{tags.size} anchors=#{ids.size} links=#{links.size} math=#{math.inspect}"
 puts "issues=#{issues.size}"
 issues.take(40).each{|i|p i}
-puts "last status present=#{s.lines.last.to_s.start_with?('RESULT:')}"
+puts "last status present=#{all_lines.last.to_s.start_with?('RESULT:')}"
 exit(issues.empty? ? 0 : 1)

@@ -1,0 +1,13 @@
+Python 3.12.16
+pair7.py
+nonuniform ground, chi squared 0.42504448, H 0.36016023
+nonuniform ground, chi squared 0.0075519227, H 0.058821444
+nonuniform ground, chi squared 4.6796583e-05, H 0.0048166047
+erase everything, apparent 1.000000 vs quotient 0.000014
+quotient projections, twist sums and period changes passed
+aligned7.py
+misaligned return loss 0.0 target loss 1.0
+36 two-frequency returns passed
+step 1 half log aspect less majorant -3.169990
+step 12 half log aspect less majorant -0.234646
+step 26 half log aspect less majorant 3.110728

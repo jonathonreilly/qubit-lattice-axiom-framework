@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Two observations on one circle
+
+The [two-collar estimate](pair7.md) shows that the affinity between the joint record law and its spatial translate on one side is bounded by eight times the special rectangular partition ratio plus explicit errors. It uses exact cancellation in a bridge second moment and the signed extension of Lemma 147. The [finite growth argument](aligned7.md) removes a continuum momentum assumption on aligned meshes. Its alternatives require either the two-record affinity or a stable fraction of predictions. Neither lower bound is proved. The gap implication remains conditional and phasewise. [Replay](PAIR7.txt) with [pair7.py](pair7.py) and [aligned7.py](aligned7.py).
+
 ## Finite observation
 
 The [quantized Wilson estimate](bin7.md) extends the color switch below to finite bins of diameter $1/(200\sqrt{\beta})$ in a slab of logarithmic lattice width. It also bounds the entropy of the gauge-fixed record and permits sparse independent erasures. [Replay](BIN7.txt) with [bin7.py](bin7.py). The size of the stable fraction remains unknown.

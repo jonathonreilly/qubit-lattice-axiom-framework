@@ -1,0 +1,4 @@
+Rooted counts, edge deletion, transfer and pressure normalization passed
+V=10000 theta at half, test, double 3.16782 0.25 0.00221131
+V=1000000 theta at half, test, double 8.36375 0.25 0.000316082
+V=100000000 theta at half, test, double 23.0303 0.25 4.1665e-05

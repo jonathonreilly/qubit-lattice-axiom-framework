@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [fixed three-state action](followup/escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](followup/entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](followup/endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class.
+
 A [flat holonomy integral](followup/tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation.
 
 Given the short seed (J9.1), [local total variation](followup/local9.md) is bounded by $C\sqrt{(w+n)/L}$ between periodic and Perron laws on eligible regions of width $w$. For bounded local words this yields a subsequential time reconstruction with a unique vacuum and a uniform spectral lower bound on its complement when $an$ stays bounded. That complement could be empty. This does not identify the physical theory.

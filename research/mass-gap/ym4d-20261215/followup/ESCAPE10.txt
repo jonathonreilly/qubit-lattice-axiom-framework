@@ -1,0 +1,3 @@
+Root-bound coefficients and cancellation on short cycles passed
+Decoration normalization and disagreement bounds passed
+Finite volume error checks at the asymptotic tuning passed

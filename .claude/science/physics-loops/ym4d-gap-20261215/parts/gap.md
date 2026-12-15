@@ -3,6 +3,8 @@ lease_until: 2026-12-15T20:22:00Z
 
 ## State of attack
 
+**Failure modes of the threshold tuning.** A [fixed three-state action](../../../../../research/mass-gap/ym4d-20261215/followup/escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](../../../../../research/mass-gap/ym4d-20261215/followup/entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class. Control earlier heat on a smaller Wilson box to exclude entropy escape, then bound the survival of a local signal as spatial volume grows. Finite-size energy alone cannot do this.
+
 **Existence of a threshold tuning.** A [flat holonomy integral](../../../../../research/mass-gap/ym4d-20261215/followup/tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation. Bound the growth of the crossing couplings and find a bounded local witness at spacing $1/n$. Test escape of the thermal weight into many modes or finite-volume states. No nontrivial matched construction is established.
 
 **Local total variation and time reconstruction.** Given the short seed (J9.1), [local total variation](../../../../../research/mass-gap/ym4d-20261215/followup/local9.md) is bounded by $C\sqrt{(w+n)/L}$ between periodic and Perron laws on eligible regions of width $w$. For bounded local words this yields a subsequential time reconstruction with a unique vacuum and a uniform spectral lower bound on its complement when $an$ stays bounded. That complement could be empty. This does not identify the physical theory. Establish the neutral seed and find a bounded pair in fixed opposite physical boxes with connected covariance bounded away from zero on the same trajectory. Verify continuum matching and completeness separately. Keep the Wilson prediction estimate and its exceptional tunings in view.
@@ -72,6 +74,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Failure modes of the threshold tuning under the hypotheses above. Control earlier heat on a smaller Wilson box to exclude entropy escape, then bound the survival of a local signal as spatial volume grows. Finite-size energy alone cannot do this.
 
 - argued: Existence of a threshold tuning under the hypotheses above. Bound the growth of the crossing couplings and find a bounded local witness at spacing $1/n$. Test escape of the thermal weight into many modes or finite-volume states. No nontrivial matched construction is established.
 

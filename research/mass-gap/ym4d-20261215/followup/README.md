@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Failure modes of the threshold tuning
+
+A [fixed three-state action](escape10.md) realizes a first crossing and bounded heat counts but loses all bounded local time correlations. A separate [countable model](entropy10.md) loses every finite-energy excitation even on the seed torus. [Symmetric examples](endpoint10.md) also allow a finite endpoint. These are controls outside the Wilson class. [Check](escape10.py) and [output](ESCAPE10.txt). [Check](entropy10.py) and [output](ENTROPY10.txt). [Check](endpoint10.py) and [output](ENDPOINT10.txt).
+
 ## Existence of a threshold tuning
 
 A [flat holonomy integral](tube10.md) forces the short neutral trace to cross the seed threshold at each fixed box. The first crossings converge to a common positive endpoint, possibly infinite. This gives a choice of coupling for (J9.2), without identifying a physical trajectory or exhibiting an excitation. [Check](tube10.py) and [output](TUBE10.txt).

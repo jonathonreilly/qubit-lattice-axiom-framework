@@ -1,0 +1,2 @@
+Strictly positive reversible matrices and local sign chains passed
+Two threshold parametrizations and volume suppression passed

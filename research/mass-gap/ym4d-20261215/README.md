@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [Poisson counts](followup/crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](followup/noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling.
+
 Under the full thermal tail and word matching assumptions, [two transfer directions](followup/alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](followup/twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established.
 
 A [positive decomposition](followup/blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](followup/gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements.

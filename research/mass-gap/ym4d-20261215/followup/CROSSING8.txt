@@ -1,0 +1,2 @@
+48 positive Poisson expansions passed
+39 translated Gram equalities and signed residual passed

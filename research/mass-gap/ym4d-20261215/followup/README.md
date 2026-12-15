@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Exact observations and weak signals
+
+The [Poisson counts](crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling. [Check](crossing8.py) and [output](CROSSING8.txt). [Check](noise8.py) and [output](NOISE8.txt).
+
 ## Neutral levels and phase multiplicity
 
 Under the full thermal tail and word matching assumptions, [two transfer directions](alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established. [Check](alternative8.py) and [output](ALTERNATIVE8.txt). [Check](twisted8.py) and [output](TWISTED8.txt).

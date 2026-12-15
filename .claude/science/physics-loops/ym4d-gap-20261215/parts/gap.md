@@ -3,6 +3,8 @@ lease_until: 2026-12-15T18:25:00Z
 
 ## State of attack
 
+**Exact observations and weak signals.** The [Poisson counts](../../../../../research/mass-gap/ym4d-20261215/followup/crossing8.md) give the exact shifted Wilson trace as an affinity. A [Gaussian crossing](../../../../../research/mass-gap/ym4d-20261215/followup/noise8.md) gives a second exact representation and a weak-signal bound from gauge symmetry. Comparison with a flat field incurs an extensive divergence at fixed small strength and logarithmic coupling. Estimate the intermediate and high strengths of (N8.1) after cancellation between translates. The comparison to a flat field cannot supply that bound on its own. The source rereading record is in noise8.md. Searches included the pinned notebook §§51, 253–257, open repo PRs on shifted Wilson momentum and erasure comparisons, the Giusti–Meyer thermal momentum literature and Polyanskiy–Wu §6 on erasures.
+
 **Neutral levels and phase multiplicity.** Under the full thermal tail and word matching assumptions, [two transfer directions](../../../../../research/mass-gap/ym4d-20261215/followup/alternative8.md) restrict phase probabilities to sums of thermal weights. [Twisted reflections](../../../../../research/mass-gap/ym4d-20261215/followup/twisted8.md) force the minimum scaled energy in each distinguished phase to occur in a neutral level. A single surviving neutral level therefore suffices for one phase. Neither the hypotheses nor uniqueness within a phase have been established. Attack second neutral thermal weight or equality of the signatures on all surviving neutral levels. The earlier stress detector alone does not give the required train data. Pinned readings include (107), (431)–(433), (465)–(466), Lemma 256 and YangMills/Phases.lean lines 10–48.
 
 **One-layer records and the massless control.** A [positive decomposition](../../../../../research/mass-gap/ym4d-20261215/followup/blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements. Bound the Wilson cost of refining the cells under the geometric mean law. Absolute entropy of the record does not control its translated affinity.
@@ -58,6 +60,9 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PoissonCrossing and GaussianSignalLoss at weak strength -> WilsonShiftedAffinity at partial resolution
+- open: TranslatedPosteriorCost over remaining strengths -> WilsonShiftedAffinity
 
 - argued: NeutralPhaseWeights given full thermal tail and common separated word, adjoint and train inputs -> phase count
 - open: NeutralThermalMultiplicity or identical thermal signatures -> one phase given those inputs

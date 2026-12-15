@@ -1,0 +1,3 @@
+60 mixture checks of the log derivative, tensor series and contraction passed
+Centering removes the linear radial loss, biased orientations restore it
+Exact binary square expression agrees with the fourth-power control

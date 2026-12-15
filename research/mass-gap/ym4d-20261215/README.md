@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [plane fourth moment](followup/perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate.
+
 A [changed-frame Ward estimate](followup/wick13.md) supplies local and separated moments for the [signed planar sum](followup/smooth13.md) and the [coefficient derivatives and real parts](followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments.
 
 A [shared sign projection](followup/sign13.md) gives a conditional local time gap even at a shorter bounded whole-slice crossing on divergent seeded sequences. A non-Wilson control passes both crossings while losing every bounded local signal. Separately, [a second field test](followup/fill13.md) reduces the needed potential radius to $m^{5/4}$ for $\lambda\ge m^{3/2+e}$ under the rectangle premise supplied by mart13 on sufficiently large cubes.

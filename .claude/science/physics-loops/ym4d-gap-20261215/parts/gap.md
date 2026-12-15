@@ -3,6 +3,8 @@ lease_until: 2026-12-15T23:28:00Z
 
 ## State of attack
 
+**A longer seeded perimeter range.** The [plane fourth moment](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter13.md) bounds the fourth norm of a rectangle deviation by $C\sqrt{u+v}/\lambda$ up to logarithms for sides at most $\sqrt\lambda$, under (J9.1) in sufficiently large periods. Keeping the exact plane convolution is necessary for the weight estimate. Test longer potential radii and use small-square averaging with this perimeter estimate. It does not supply transverse decorrelation on its own.
+
 **Signed transverse averaging below the cubic seed power.** A [changed-frame Ward estimate](../../../../../research/mass-gap/ym4d-20261215/followup/wick13.md) supplies local and separated moments for the [signed planar sum](../../../../../research/mass-gap/ym4d-20261215/followup/smooth13.md) and the [coefficient derivatives and real parts](../../../../../research/mass-gap/ym4d-20261215/followup/stopped13.md). Under (J9.1), the estimate gives $\beta\le C n^{2.998}$ for all large passing seeds. The seed remains essential to the area moments. Combine the first residual filling with deeper local moment estimates to test smaller exponents. Audit the transported multiplier and all orientation changes. A local witness at fixed physical separation is still missing.
 
 **Bounded slice tests and a separate signed filling.** A [shared sign projection](../../../../../research/mass-gap/ym4d-20261215/followup/sign13.md) gives a conditional local time gap even at a shorter bounded whole-slice crossing on divergent seeded sequences. A non-Wilson control passes both crossings while losing every bounded local signal. Separately, [a second field test](../../../../../research/mass-gap/ym4d-20261215/followup/fill13.md) reduces the needed potential radius to $m^{5/4}$ for $\lambda\ge m^{3/2+e}$ under the rectangle premise supplied by mart13 on sufficiently large cubes. Find Wilson-specific local support bounds for the slice supremum. Use the signed descendant estimates to test the packet derivative at smaller couplings.
@@ -98,6 +100,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A longer seeded perimeter range under the hypotheses above. Test longer potential radii and use small-square averaging with this perimeter estimate. It does not supply transverse decorrelation on its own.
 
 - argued: Signed transverse averaging below the cubic seed power under the hypotheses above. Combine the first residual filling with deeper local moment estimates to test smaller exponents. Audit the transported multiplier and all orientation changes. A local witness at fixed physical separation is still missing.
 

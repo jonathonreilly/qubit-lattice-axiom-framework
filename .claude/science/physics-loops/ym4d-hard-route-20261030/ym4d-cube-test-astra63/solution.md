@@ -2,20 +2,67 @@ OpenAI gpt-6.3-astra (launch label per FINISH 2466), persistent (Codex persisten
 
 # What the cube test would prove
 
+**CHECKED by this run • FINISH 2466, outcome (c).** The gap implication in 1204 and the sampling implication in 1207 hold conditionally. I could neither prove nor refute (2567) for four-dimensional \(SU(2)\). Even a success for \(SU(2)\) would leave the other compact simple groups in Jaffe–Witten. The construction and the interpretation of its perturbative reference are separate dependencies.
+
+**PROVED below • what would close.** Grant the matched Wilson and Wightman data M. Work at the same bare couplings in one ordered limit of the ordinary partition ratios. If the first ratio has a finite limit even just at the first size, a sufficiently small absolute tolerance in (2567) on the ray gives the **full physical gap** with (2566), on an **original matched theory** from a suitable subsequence. Equations (1)–(5) prove the thermal estimate. Arbitrarily high fixed exterior powers in (6)–(7) return it to the original tori without rate loss. Reflected words in (8) reach the whole Hilbert space. This avoids the change of state in B §§500–524, 665–676.
+
+**PROVED below • what the cube test amounts to.** Write \(M(t;{\bf L})=\sum_i e^{-t E_i({\bf L})}\) for the trace divided by its largest weight, \(d(s)\) for the left side of (2567), \(R_s\) for its first ratio. Use \(\mathcal C\) for success with small absolute tolerance on some whole late ray. On one ordinary representative each of the following is equivalent to \(\mathcal C\).
+
+* For some fixed \(r\), \(s E_{r+1}(s^3)/(1+\log M(s/8;s^3))\) is unbounded along \(s\to\infty\). This is the short spectral answer (9).
+* On **one** in-range cube, \(d(s)R_s(1+\log R_s)^L<c\), for absolute \(L,c>0\). A rank-independent tolerance works for a **finite** run of doublings through \(C R_{s_0}^{1/8}(1+\log R_{s_0})^C s_0\). See (20)–(28) and the cutoff version (63).
+* At one aspect \(p\ge2\), \(M(u;(pu)^3)<p/C\) with \(C\) sufficiently large and absolute. Equivalently one may use the information between two opposite slices, requiring it to be \(<\log p-\log C\), with \(u/2\) in range. See (19), (39)–(41), (61).
+* There is the bounded-energy test (67), with no requirement on the number of states above its fixed cutoff. In fact (69) characterizes success by a polynomial law in spatial volume for smooth counts at every fixed energy.
+
+**CHECKED by this run • first missing step.** For a concrete version under M alone take fundamental \(SU(2)\), two opposite time steps of the ordinary Wilson torus of time \(u\) and side \(pu\), and \(m=6l^3\) spatial links on the two faces of each step (\(l\) spatial steps per side). In temporal gauge on those steps add the random **linear** fields (64). Write \(C_{ij}\) for the resulting connected correlation of the half traces of two uniformly chosen links, one on each step. I cannot show
+\[
+     \sup_{u>0,\ p\in\mathbb N,\ p\ge2}
+         \left\{\log p-\liminf_{\rm ord}32\beta^2 m^2\,
+                              \mathbb E C_{ij}^{\,2}\right\}=\infty .
+\]
+Here \(\beta\) is the bare coefficient and the expectation includes the random fields. This is **equivalent** to some ordered ordinary representative passing (2567). A sufficiently large constant saving once suffices. The proof is at (60)–(66), and needs no thermal bound on any other shape. The external fields depend in law on the underlying Wilson sample. A bound on the signed mean would not control the square. Positive ordinary crossed traces alone cannot settle the question, as shown by the explicit model after (20).
+
+**Reading guide.** For closure use the [verdicts](#verdicts), [reduction](#the-thermal-reduction) and [direct return](#a-direct-return-with-no-loss-of-rate) through (8). See also the [spectral checks](#the-two-other-spectral-implications-in-the-draft) and [cylinder assumptions](#what-the-original-cylinder-proof-assumes-and-what-passes-the-checks). The [short attack](#attack-on-2567) through (12) is independent of the remaining refinements. The main additional steps for the [local test](#a-simpler-local-test-without-any-pins) are (18)–(20), Gaussian differentiation in (57) and (61). See also [finite sampling](#finitely-many-geometric-samples-with-only-a-lower-cutoff-on-lengths), [bounded energies](#a-criterion-involving-only-bounded-energies), the [spectral law](#equivalent-spectral-law-at-every-fixed-energy) and [observable rates](#what-the-local-link-test-measures-if-it-passes). No inference from a mass gap in a chosen phase back to \(\mathcal C\) is made.
+
 **CHECKED by the present run.** All three entries of `src/SHA256SUMS` match. Line references B refer to the unrefereed, previously unchecked `src/build.md`, SHA-256 `2ce0ef6088afe1bac6b57c647e949bfb5bfea3f6a06f8f60eac8e6c7f39f77d8`. A verdict on an implication does not certify its hypotheses.
 
-**PROVED below, conditional on the stated data.** There is a way of avoiding the entire change of vacuum and boundary condition in B §§500–524, 665–676 for the ordinary cube test. In fact one can put the gap with the rate (2566) on the **original** selected matched Wightman theory, on a suitable subsequence. Key points are to extend the tail estimate to every *fixed* aspect ratio, propagate exterior powers of arbitrarily high fixed order back on the lattice, and test all reflected words. No control of a changing number of zero modes in Wightman reconstruction is needed on this route.
+## Verdicts
+
+**CHECKED by this run**, with derivations below. Each conditional verdict uses the extra inputs specified in the section on the original cylinder proof.
+
+| Item in B | Verdict | What it establishes |
+|---|---|---|
+| \(Z\), 7024, 7269, 39676–39690 | HOLDS AFTER CORRECTION to a literal raw-limit reading | Use limiting ratios, normalized traces or symmetric bulk subtraction. This is the convention at 39831. |
+| §672, 37895–37935 | HOLDS | Pairwise limits with crossed projection in flux, pair bulk, available heat bound. (2431) uses (1000) for nontrivial flux. |
+| Matched hypotheses of 933, 1147, 1153 | GAP **if inferred just from public MatchedRun** | One needs common auxiliary heat bounds, signed seminorm and calibration controls specified below. B gives separate arguments and citations for them. |
+| 1147, 37863–37880 | HOLDS, conditional | The new bounded-approximation prescription yields \(m\) in case 1, \(m/2\) in case 2. No assertion of equality to the original phase. |
+| 1149, 37939–37981 | HOLDS | Small pressure times log length locks the rank. |
+| 1150, 37987–38037 | HOLDS | Three lengths control the centered variance. |
+| 1151, 38039–38041 | HOLDS | The eventual rank may be smaller. |
+| 1152, 38045–38094 | HOLDS | All fixed omitted positions converge to the same edge. |
+| 1153, 38100–38166 | HOLDS, conditional | (2443) needs the whole initial band. Rank-free passage and (2444) work. |
+| 1199, 39654–39668 | HOLDS, conditional | Fixed \(K=48\), common range or (2553). Not a premise of 1204. |
+| 1200, 39702–39720 | HOLDS | Use absolute error and keep the mean correction divided by rank. |
+| 1201, 39738–39756 | HOLDS | Compare a whole tail by (1), keeping the factor strictly below eight. |
+| 1202, 39758–39776 | HOLDS | The triangle absorbs the square sum independent of rank. |
+| 1203, 39780–39814 | HOLDS | Restore pressure before the two positive differences and interpolate. |
+| 1204, 39816–39838 | HOLDS | Use (2555) in range. Gives (2566) and the indicated cylinder conclusion under its hypotheses. Direct proof gives the physical conclusion on M itself. |
+| 1205, 39854–39878 | HOLDS | Count rank changes in absolute units. |
+| 1206, 39880–39918 | HOLDS | Control the weighted supremum with the initial interval retained. |
+| 1207, 39922–39938 | HOLDS | Some universal samples per doubling. The effective onset in the rate may be later. |
+
+**ARGUED • precise answer about closure.** For a group to which M and its physical identification apply, a successful ordinary test is sufficient for the full gap, including finiteness. It need not first be shown on magnetic tori, in all phases of all possible runs or at every finite cutoff. To claim the Jaffe–Witten result by this route one still needs the test or a replacement for **each** group, and the existence/identification input at the stated standard. The reference project itself explicitly omits the gap (N/../README.md 5–15). I find no refutation of 1204 or 1207.
 
 ## The two kinds of input
 
 **CITED, declarations CHECKED by this run.** N denotes the [November source at the requested commit](https://github.com/yang-mills-group/OpenAI-YM-20261104/tree/c1bb5a5566b2bad9d593980d470439f815895317/lean), Y its YangMills directory. The local copy is in `dl/november/src/lean`. The release manifest verified (log `scratch/november-manifest.log`). I read statements and proof entry points, did not build the release, and use its theorem as a citation.
 
-* **M (matching).** Fix a compact matrix group with nonabelian simple Lie algebra (Y/Geometry.lean 25–45). Use **one** Wilson construction and MatchedRun from N/Comparators/Matching/Solution.lean 8–12, Y/WilsonProof/Construction.lean 26–103, Y/PerturbativeMatching.lean 17–59. Its mesh denominators and supplied integer periods strictly increase. The coupling can depend on **both** indices. Prescribed labels are continuous gauge invariant finite stencils, translated covariantly, with a fixed microscopic reflected adjoint. Separated moments converge first on the prescribed torus at fixed physical period as the mesh goes to zero, then on a subsequence of any increasing period sequence to the unselected table. This includes point returns under grid approximation. See Y/WilsonLattice.lean 20–77, LatticeFields.lean 49–83, FiniteVolume.lean 33–42, VolumeLimit.lean 9–16, Existence.lean 18–46, CorrelationHierarchy.lean 11–22,117–143.
+* **M (matching).** Fix a compact matrix group with nonabelian simple Lie algebra (Y/Geometry.lean 25–45). Use **one** Wilson construction and MatchedRun from N/Comparators/Matching/Solution.lean 8–12, Y/WilsonProof/Construction.lean 26–103, Y/PerturbativeMatching.lean 17–59. Its mesh denominators and supplied integer periods strictly increase. The bare coefficient can depend on **both** indices. Its ratio to \(\log(1/a)\) tends to the same strictly positive constant uniformly in the period index (Y/LatticeFields.lean 50–54), so it is positive on the tails. Prescribed labels are continuous gauge invariant finite stencils, translated covariantly, with a fixed microscopic reflected adjoint. Separated moments converge first on the prescribed torus at fixed physical period as the mesh goes to zero, then on a subsequence of any increasing period sequence to the unselected table. This includes point returns under grid approximation. See Y/WilsonLattice.lean 20–77, LatticeFields.lean 49–83, FiniteVolume.lean 33–42, VolumeLimit.lean 9–16, Existence.lean 18–46, CorrelationHierarchy.lean 11–22,117–143.
 * **M continued.** The unselected table is a full-support probability mixture with continuous character readings. Each phase has a cyclic Wightman realization with the same adjoints, translations trivial on labels, positive joint spectrum, strongly continuous Poincaré action and unique invariant vacuum. The joint tempered boundary values and strictly ordered imaginary-time values are related by a holomorphic tube with polynomial bounds. All physical labels are reached. See Y/VacuumReconstruction.lean 14–31,89–149 and Wightman.lean 84–100,125–204,213–277. The selected sector has the nonzero centered trace test (Y/CorrelationHierarchy.lean 145–197). The Ward stress, filtered fields, OPE and matching of the **same** theory are retained (Y/Existence.lean 27–37, VacuumReconstruction.lean 50–87, FreeFields.lean 20–56,99–110, ShortDistance.lean 12–20,97–108, PerturbativeMatching/{Reference.lean 11–45, GraphCoefficients.lean 15–49, Correlations.lean 28–71, OperatorProducts.lean 17–70}).
 * **T (thermal data).** At the *unchanged* bare couplings of M one can take the common ordered representative B 18022–18026. The time powers at any one transverse section all refer to one transfer. One takes mesh limits at fixed tuning period, then an outer limit through unbounded tuning periods, for the **auxiliary** physical rectangles, kept fixed during both limits. Convergence can equivalently be on an ordered subfilter, so any finite open requirements on the limit hold for cofinally many tuning periods, at arbitrarily fine meshes at each. Thermodynamic subtractions are made at the same cutoff and coupling. I require finite normalized counts locally above a lower length, with the compactness and crossing justified below. In fact it suffices that there be a uniform normalized count at one shorter time on one cube in this order. Which physical lengths are in range matters for the quantitative onset. The thermal clause on auxiliary shapes is **not** a field in MatchedRun.
 
-**CITED and ARGUED, scope.** [Jaffe–Witten, §§3–4, pp. 5–6 including footnote 1](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=5) require nontriviality, positive **finite** mass and the gauge theory identification, for **every** compact simple group. They allow renormalization mixing of filtered fields. In particular an \(SU(2)\) proof alone would be one group. A lower bound just for a finite-volume singlet, a stress channel, or a theory of unspecified labels would not suffice. My direct implication retains M, including the specified perturbative reference and the invariant on-shell free jet description of its ultraviolet field spaces. Use for the Clay problem presumes the identification of this prescription with the intended gauge invariant local observables and perturbative singularities. I have not independently validated the graph evaluator against textbook perturbation theory. The argument needs no uniqueness across all limits, confinement or isolated particle shell.
+**CITED and ARGUED, scope.** [Jaffe–Witten, §§3–4, pp. 5–6 and notes 1–2](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=5) require nontriviality, positive **finite** mass and the gauge theory identification, for **every** compact simple group. They allow renormalization mixing of filtered fields. Footnote 2 rules out bare compactness without the required properties of the resulting limit. In particular an \(SU(2)\) proof alone would be one group. A lower bound just for a finite-volume singlet, a stress channel, or a theory of unspecified labels would not suffice. My direct implication retains M, including the specified perturbative reference and the invariant on-shell free jet description of its ultraviolet field spaces. Use for the Clay problem presumes the identification of this prescription with the intended gauge invariant local observables and perturbative singularities. I have not independently validated the graph evaluator against textbook perturbation theory. The argument needs no uniqueness across all limits, confinement or isolated particle shell.
 
+**CITED • external check on the scope of M.** The [Yang–Mills group's 25 November assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) of the 4 November submission, p. 1 §§1–3 (local extraction scratch/november-assessment.txt 5–16, 25–44), reports formal successes including a common-witness check, and explicitly keeps the all-order conventional identification under review. In particular, identifying renormalized composite operators, subtraction of overlapping subgraphs, finite terms from dimensional continuation, diagram signs and multiplicities, and the conversion on OPE outputs are substantive comparisons. A match to a specified reference is a theorem with a specified right side. Establishing that right side is the intended one is a separate obligation. Neither off-shell contact identities nor uniqueness of the infinite-volume limit are extra Clay conditions I impose. This external assessment is context, not a premise of the thermal proofs.
 
 ## The thermal reduction
 
@@ -258,6 +305,14 @@ In this case \(W\) tends to an integer \(r\). Away from the integers the derivat
 for some \(c>0\), by crossing to time \(Y_i\) on the section \(t_i\), using the fixed gap there for its tail and \(Q(Y_i)\) for the subtracted first \(r\) terms. Thus the liminf **on these sections** is at least \(\rho\). This proves (2443) after choosing pairs, then sections, then cutoffs, with errors tending to zero as in B 38166. The inner limsup in (2444) causes no difficulty.
 
 
+**CHECKED by this run • the draft's alternative for (2444), B 37939–38094.** For 1149 integrate the same differential inequality for \(\log W\) with \(\Phi(t)\le c/\log t,\ c<1/2\), to get \(\Phi W\to0\). This suffices in the integer and comparable-length argument above, even before bounding \(W\), since it already forbids upward crossings of large half-integers. The one-axis version of (6) or the proof for 1199 gives the fixed positive gap. For 1151, if the gap is initially just above \(s\) positions, the tail beyond them is exponentially small at each fixed aspect, as follows by reserving fixed time \(u\) and using \(g(u;L)\le Ld(u)+g(L;u)\) with \(d(u)\to0\). Thus \((K-1)\Phi(t)\le\log(s+o(1))\) for every fixed \(K>1\). Send \(K\) to infinity after the limsup, giving the alternate premise of 1149.
+
+For 1150 let \(b=\liminf E_{r+1}\). The same reserved-time bound costs \(O(e^{-ct})\) at every rate \(c<b\) on comparable rectangles. The triangle at \(t,2t,4t\) used above can be applied directly to the **uncentered** squares of \(\alpha_i=d-E_i\) since \(L\max|\alpha_i|\to0\). Thus \(\sum(L\alpha_i)^2=O(e^{-cL})\), and symmetry after division by the two lengths now gives
+\(\left|\sum\alpha_i(t)/t-\sum\alpha_i(2t)/(2t)\right|=O(e^{-ct}/t^2)\).
+Summing gives (2437), which suffices also at \(b=\infty\).
+
+For finite \(b\), (2441) follows by crossing with \(8t\le L\le Kt\), keeping two powers of \(L\) from the band at side \(t\) and using \(c\) close enough to \(b\) for the cubic error. The quadratic coefficient is nonnegative. Evaluate also at \(L/2\) to bound its contribution at \(L\ge16t\) by twice the tail plus the same error. Thus between \(L\) and \(kL\) for fixed bounded \(k\ge1\) the tail at \(t\) grows by a factor between \(k\) and \(2k^2\) up to additive \(O_K(e^{-6bt/5})\). At time \(H\log L\) the count on \([L,2L]\) is bounded for large \(H\) by crossing and (2437). With \(t=L/16\) a first omitted energy below \(11b/10\) therefore bounds all such energies on \([L,2L]\) from above by itself plus \(O((\log L)/L)\). Summing on doublings from points approaching the liminf gives actual convergence. With \(t=L/64\) the comparison at \(t,3t\) gives \(T(t,kL)^3/T(3t,kL)\ge(1-o(1))k/2\) for the normalized tail \(T\). The first sum can be restricted through \(b+\epsilon\) at relative cost \(o(1)\) by the reserved-time estimate. Hölder then bounds its cubed ratio by the square of the restricted count. Taking arbitrary fixed \(k\) proves 1152 for all positions. Finally the argument with \(Y_i\) above works also with \(Y=16t\) and the improved errors from (2437), giving \(\limsup(-\log\Phi)/t\le b\). The other side of (2440) follows from (2437).
+
 ## What the original cylinder proof assumes and what passes the checks
 
 **CHECKED by this run • scope of the verdicts.** “HOLDS” on a conditional theorem means with its actual input, including cited estimates. My checks of the longer route are mathematical checks using the indicated sources, not independent proofs of the November results. The ordinary direct proof above does not invoke a conclusion of the cylinder route.
@@ -295,26 +350,6 @@ for some \(c>0\), by crossing to time \(Y_i\) on the section \(t_i\), using the 
        \max\{u\,\sup_{\rm band}E,\ e^{-(m-o(1))t}\}
 \]
 up to grid rounding, \(K_t\) the normalized transfer. Use identical approximants for the shifted words. Both sides of the squared vector estimate pass by the Gram rule. Then remove approximation errors. For arbitrarily large \(t\) this excludes all of \((0,m)\) in the reconstruction, yielding the boost input. After selection the mean of the squared norm of the same filtered word is \(\le e^{-2mt}\|v\|^2\) by (1996). Apply Fatou with \(e^{2ct}\) for rational \(0<c<m\) on a countable common dense list to preserve the **full** gap. The positive spectrum in all these applications is nonempty by (1965).
-
-### Verdicts
-
-**CHECKED by this run**, with proofs and dependencies above. The extra inputs are part of the scope of each conditional verdict.
-
-| Item in B | Verdict | What it establishes |
-|---|---|---|
-| \(Z\), 7024, 7269, 39676–39690 | HOLDS AFTER CORRECTION to a literal raw-limit reading | Use limiting ratios, normalized traces or symmetric bulk subtraction. This is the convention at 39831. |
-| §672, 37895–37935 | HOLDS | Pairwise limits with crossed projection in flux, pair bulk, available heat bound. (2431) uses (1000) for nontrivial flux. |
-| Matched hypotheses of 933, 1147, 1153 | GAP **if inferred just from the public MatchedRun** | One needs common auxiliary heat bounds, signed seminorm and calibration controls as specified above. B gives separate arguments and citations for them. |
-| 1147, 37863–37880 | HOLDS, conditional | The new bounded-approximation prescription yields \(m\) in case 1, \(m/2\) in case 2. No assertion of equality to the original phase. |
-| 1153, 38100–38166 | HOLDS, conditional | (2443) needs the whole initial band. Rank-free passage and (2444) work. |
-| 1199, 39654–39668 | HOLDS, conditional | Fixed \(K=48\), common range or (2553). Not a premise of 1204. |
-| 1200–1203, 39702–39814 | HOLDS | Absolute error, pressure restored before squaring. |
-| 1204, 39816–39838 | HOLDS | Use (2555) in range. Gives (2566) and the indicated cylinder conclusion under its hypotheses. Direct proof gives the physical conclusion on M itself. |
-| 1205–1206, 39854–39918 | HOLDS | Add rank changes in absolute units. Control the weighted supremum with the initial interval retained. |
-| 1207, 39922–39938 | HOLDS | Some universal samples per doubling. The effective onset in the rate may be later. |
-
-**ARGUED • precise answer about closure.** For a group to which M and its physical identification apply, a successful ordinary test is sufficient for the full gap, including finiteness. It need not first be shown on magnetic tori, in all phases of all possible runs or at every finite cutoff. To claim the Jaffe–Witten result by this route one still needs the test or a replacement for **each** group, and the existence/identification input at the stated standard. The reference project itself explicitly omits the gap (N/../README.md 5–15). I find no refutation of 1204 or 1207. I next treat the test as an infrared problem, not as part of the matching input.
-
 
 ## Attack on (2567)
 
@@ -376,9 +411,6 @@ At distance at least \(8\delta\) from the integers the derivative is bounded str
         {\cal D}\le(m_1/m_2)(m_1-m_2)=O(\delta)
 \]
 with an absolute constant. Choose \(\delta\) sufficiently small for 1. This finishes the equivalences.
-
-
-**CITED • external check on the scope of M.** The [Yang–Mills group's 25 November assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) of the 4 November submission, p. 1 §§1–3 (local extraction scratch/november-assessment.txt 5–16, 25–44), reports formal successes including a common-witness check, and explicitly keeps the all-order conventional identification under review. In particular, identifying renormalized composite operators, subtraction of overlapping subgraphs, finite terms from dimensional continuation, diagram signs and multiplicities, and the conversion on OPE outputs are substantive comparisons. A match to a specified reference is a theorem with a specified right side. Establishing that right side is the intended one is a separate obligation. Neither off-shell contact identities nor uniqueness of the infinite-volume limit are extra Clay conditions I impose. This external assessment is context, not a premise of the thermal proofs.
 
 
 ### What one value of the defect controls
@@ -573,7 +605,7 @@ with cutoff lengths understood. This proves the first test from the third. Conve
 
 ### The aspect required at one size
 
-**PROVED • linear aspect test.** Take the ordinary Wilson limits with all fixed positive lengths available, as in B 17285–17293. Denote this version of T by T\({}^+\). I use the availability, not a bound uniform as a length tends to zero. Write \(R_s=1/J_s\). Each of the following at **one** size is equivalent, as an existence test, to \(\mathcal C\).
+**PROVED • linear aspect test.** Use T with \(u>Q\) in the aspect test. Write \(R_s=1/J_s\). Each of the following at **one** size is equivalent, as an existence test, to \(\mathcal C\).
 \[
   \begin{array}{ll}
      A(s)M(s;s^3)^3<c, & {\cal D}(s) R_s^{6}<c,\\
@@ -585,7 +617,7 @@ The constants may be different absolute constants. The last test gives a physica
 \[
            \frac c u\,\log\frac{L/u}{M(u;L^3)} .
 \]
-Compare the quadratic cost at B 17214–17259. The change here is to shift an additional spectator and take its **individual Fourier coefficients**. A cube gives the same geometry after the exchange, and orthogonality in the other shift is unnecessary. I include the proof of the momentum estimate this uses. Propagation uses a fixed prime, with a refinement of B §§231–235, 416 (B 16940–17250, 26508–26586) to avoid losing the rate.
+Compare the quadratic cost at B 17214–17259. The change here is to use a prime power and all three spatial translations. The two directions used to exchange periods save a logarithmic cost when the first two residues have a common divisor. Propagation uses a fixed prime, with a refinement of B §§231–235, 416 (B 16940–17250, 26508–26586) to avoid losing the rate.
 
 Necessity of the aspect test follows by condition 6, fixing sufficiently large but **constant** \(L/u\) once the final rank is known. The first test gives the last by (11), taking \(u=s,\ L/s=C'M(s;s^3)\) with large fixed \(C'\). The second and third give the first by (12), (18) and \(M(s;s^3)\le R_s\). All three are necessary somewhere under condition 6 and the half-translation result.
 
@@ -667,65 +699,57 @@ The logarithm series inside approximates \(-q\log z\) before subtraction to \(O(
 
 With \(m=r\), (20) follows by iteration without the extra rule. The loss is \(O(r)\) per step, so all exponents are at least a constant times the initial \(D\) multiplied by the growth factor in time, for large \(C_*\). At successive starting cubes \(E_{r+1}\) stays above a constant times the initial \(D/t\) and \(M(n/8)\le r+1\). This proves (9). The eventual rank is at most \(r\), so the rate in (30) is at least the same lower bound by its **all fixed positions** assertion. The qualitative implication uses no field input.
 
-*Starting (20). A Fourier estimate on the cube.* Put \(L=1\) by choice of units, \(N=L/u,\ M_0=M(1/N;1^3),\ H_0=1+\log M_0\). For a prime \(l\le N\) take time \(1/l\). In one spatial direction make a closing translation by \(d/l\), and in a spectator by \(a/l\). Denote the top-normalized trace by \(f(d,a)\). For \(d\ne0\) one has
+*Starting (20). Why the aspect cost is linear.* Put \(L=1\) by choice of units and \(N=L/u,\ M_0=M(1/N;1^3),\ H_0=1+\log M_0\). Suppose \(N>C M_0\) for a sufficiently large absolute \(C\). Use the **same fixed** prime \(p\) as in (20). Let \(q\) be the largest power of \(p\) with \(q\le N/2\), so \(q>N/(2p)\). Take time \(1/q\) on the unit spatial cube. Use three closing translations by fractions \(d_1/q,d_2/q,a/q\). The top-normalized trace has the form
 \[
-           f(d,a)=f(d^{-1},ad^{-1}),\qquad
-   f(d,a)=\sum_{b,s\bmod l} w_{b,s} e_l(bd+sa),
-   \qquad e_l(z)=e^{2\pi i z/l}.
+   f(d_1,d_2,a)=\sum_{b_1,b_2,s\bmod q} w_{b_1,b_2,s}
+                                 e_q(b_1d_1+b_2d_2+sa),
+              \qquad e_q(j)=\exp(2\pi i j/q).
 \]
-The \(w\)'s are **positive or zero**, sums of the ordinary excitation weights at these two residues. Indeed on the grid with equal sides divisible by \(l\), in the plane and spectator the periods include \((1,d,a)/l,(0,1,0),(0,0,1)\). They equally have the basis \((1,0,0),(d^{-1},1,ad^{-1})/l,(0,0,1)\), with the second vector reduced modulo integer periods as needed. Exchange the time and active axes. The top normalization is identical. This is an exact Wilson identity.
-
-For \(s\ne0\), Fourier transformation in \(a\) gives
+The \(w\)'s are nonnegative sums of excitation weights in the indicated joint residues. Work on any further limit with these readings, using equal grid sides divisible by \(q\) and exact fractions. The key bound is
 \[
-       \left|\sum_b w_{b,s} e_l(bd)\right|
-                      \le \sum_b w_{b,ds}\quad (d\ne0).
+                      q w_{b_1,b_2,s}\le C_1 M_0
+                                \qquad(p\nmid s).                  \tag{19a}
 \]
-Each nonzero spectator class occurs once on the right as \(d\) varies. Include \(d=0\) at cost at most \(M_0\), then invert. Thus
+In particular a position moving under the \(1/p\) translation in the third side has energy at least \(q\log(q/(C_1 M_0))\), and similarly in the other sides.
+
+For detail normalize first by the pair bulk in directions 0 and 1, writing \(F_2(x;y)\) with the remaining lengths 1. Its unshifted value on any rectangle with sides \(1/P,1/Q'\), \(P Q'=q\) positive integers, is at most \(C M_0\). Indeed put \(v=1/N\), use the shorter side \(x\) as time, the longer \(y\) as space. Then \(x(y-v)/(1-v)\ge v\). By (1)
 \[
-                    l w_{b,s}\le 2M_0\quad(s\ne0).
+ F_2(x;y)= e^{x\kappa(v)}\sum_i e^{-x D_i(y;v)}
+                \le e^{x\kappa(v)}M_0,\qquad
+ (1-v)\kappa(v)\le\log M_0.
 \]
-No bound on the number of terms in a cell is needed. The argument already works before refinement with \(M(1/l)\) there. In particular **each** energy with a nonzero spectator residue is at least \(l\log(l/(2M_0))\) in these units. Any axis can be the spectator.
+The factor is bounded since \(x\le1/\sqrt q\). All lengths needed are in range. Top normalization in the original reading just costs a factor \(e^{-\kappa(1)/q}\le1\) on the masses in this proof.
 
-*Why simultaneous divisibility is harmless.* I verify the following weak momentum estimate using the ideas of B 9266–9276, 17297–17395, 17859–17897. On this cube the limiting rational translations have integer labels \(k_i\). When \(N\) is large, \(M_0\le N\), every label at \(E_i\le N\log N\) has \(|k_i|\le N^C\) for an absolute \(C\). No control on the actual integer representatives of discarded mesh momenta is being assumed.
-
-Use the two pairs of axes \((1,0),(0,1)\) and \((1,1),(1,-1)\), leaving two spectators fixed at 1. Write \(A_0(t,b;r),D_0(t,b;r)\) for the masses with period vectors \(t e+rb f,b f\) in the respective frames \((e,f)\), with the all-open density subtracted using area \(tb,2tb\), respectively. Both have positive time transfers and unitary closing. For the diagonal cut by height \(x_0+x_1\), retain spectator links and a Gaussian variable for each face having two opposite corners at that height. If \(U,V\) are the path matrices along those two halves from one corner to the other, the face weight is \(e^{-\beta\|U-V\|^2/(2d)}\) in the real Hilbert–Schmidt metric, \(d\) the matrix dimension. It factors by averaging \(e^{\sqrt{\beta/d}\langle g,U\rangle-\beta\|U\|^2/d}\) times the same expression for \(V\) over a standard Gaussian \(g\). This follows by completing the square. Put half spectator weights at the cuts and integrate the crossing links in each strip. The strip kernels are Hilbert–Schmidt by bounded change of Gaussian linear terms. Reflection exchanges the two paths in the same traversal order. Thus the step of two heights, identified by \((1,1)\), is a strip times its adjoint and commutes with \((1,-1)\) translations.
-
-Unshifted diagonal log masses are bounded on compact rectangles. On the grid \(D_0(w,mw;0)\le A_0(w,2mw;0)\) for integers \(m\) by reading the first axis and dropping the shift. Upper bounds away from zero follow by decrease of log density in both directions. For a lower bound \(D_0(w,2w;0)\ge A_0(2w,2w;0)\) by adding the half shift before changing axes. Separate convexity then gives local lower bounds by bracketing this point with the target and an outside point in each coordinate. T\({}^+\) suffices here. For any fixed rational shift the identity (1022) holds in both frames within the frame. Uniform local derivative bounds in time follow by using an earlier time on the unshifted list and bounding the leading exponent by an unshifted sum. The reciprocal identity gives continuity in space, using times divided by that fixed denominator.
-
-Extract both traces on rational shifts by compactness. On a section, round to a multiple of slowly growing factorials. At each finite position retain all the residues along a subsequence. They give a character of \(\mathbb Q/\mathbb Z\). Positive powers and the earlier-time tail identify at each energy the sum of the characters, hence their finite multiset by Fourier inversion at all denominators. At a separated finite cluster that multiset is locally constant in the section. Indeed each fixed denominator gives local constancy by continuity and discreteness. On a connected interval where the cluster stays separated it is therefore constant at every denominator. This also proves continuity of any ordered sublist by label, as after (18).
-
-The pure lattice comparison
+Take the \(s\)-th Fourier coefficient in \(a\), calling the result \(c(d_1,d_2)\), with \(p\nmid s\). For \((d_1,d_2)\ne(0,0)\) write \(P=\gcd(d_1,d_2,q)\), \(Q'=q/P\). At least one reduced coordinate is a unit modulo \(Q'\). Say \(d_1=P u',\ d_2=P v'\), \(u'\) a unit. Write \(a=b+P j,\ 0\le b<P,\ 0\le j<Q'\), and choose \(h u'\equiv1\bmod Q'\). The period lattice, generated by
+\((1,u'P,v'P,a)/q\) and the three spatial unit vectors, also has basis
 \[
-                A_0(t,b;t/b)=D_0(b/2,t;b/(2t))
+ (1/P,0,0,b/P),\quad
+ (h/q,1/Q',h v'/Q',h a/q),\quad
+ (0,0,1,0),\quad (0,0,0,1).
 \]
-holds for rational \(t/b\), by the negative shift on the left and reflection symmetry. It forces ordinary integer labels. Here are details since mere compatibility of residues is insufficient. Set \(y=t/b\) near 1 rational holding \(b\) fixed. To any precision the two sides are finite sums of characters at \(y\) and \(1/(2y)\) with constant **positive** weights, by truncation at separated clusters and continuity near 1. If a label on the first side has character \(\chi\) which is not an ordinary integer frequency, include it and take approximation error smaller than a quarter of its weight. Multiply by \(\bar\chi(y)\), set \(y=xD/m\) with \(D\le m\le(1+\delta)D\) integers and \(x\) uniform on \(1+\{0,\ldots,\lfloor\delta n!\rfloor\}/n!\). Use small fixed \(\delta>0\). A nonordinary character at \(c x\) has mean tending to zero for fixed nonzero rational \(c\). Otherwise its angle in turns at \(c/n!\), reduced to \([-1/2,1/2]\), times \(n!\) has a bounded subsequence by geometric summation. A limit there gives a real frequency on every rational, hence an integer frequency for the original character. Thus in the limit \(n\to\infty\) the real average on the first side is at least the chosen weight. Other surviving differences have ordinary frequencies, so are nonnegative in real part for sufficiently small \(\delta\).
+These vectors are in the lattice and the covolume agrees. Read direction 1 as time \(1/Q'\). The spatial section is skew by \(b/P\) and is independent of \(u',v',j\). Varying \(j\) adds just translation by \(h j/Q'\) in the last axis to the closing. All translations commute.
 
-For a single character on the second side its value is \(z(x)^m\). The polynomial \(\sum_m\bar\chi(xD/m)z^m\) has expected supremum over the unit circle \(O(D^{3/4})\) in upper limit. Indeed square its modulus and use Cauchy–Schwarz in the \(O(D)\) Fourier coefficients. The mean fourth integral on the circle counts at most twice the squared number of terms, since integration forces equality of the two pair sums of indices, and averaging \(x\) in the limit forces equality of reciprocal sums. These determine the unordered pair. Divide by the number of terms and take \(D\to\infty\) for a contradiction. Fixing \(t\) and using \(y=b/(2t)\) proves the same for the second frame. The traces now extend continuously to real shifts by truncation.
+Averaging over \(j\) with the Fourier factor now projects onto one last-axis residue modulo \(Q'\), namely \(u's\) up to the sign convention. Its contribution in modulus is bounded by the ordinary heat weight of that residue on this skew section, by unitarity. As \(u'\) varies over the units, these residues are distinct. The total at fixed \(b\) is thus bounded by the unshifted-in-time mass on the skew section, at most \(F_2(1/P;1/Q')\) by reading in direction 0 and dropping the \(b/P\) closing. All these comparisons hold directly at cutoff before limits, including the projection on the skew section. Only the ordinary upper bound needs to pass to its limit. Average over \(b\), with its remaining unit-modulus factor. For each fixed \(v'\) we have obtained \(\sum_{u'\ {\rm unit}}|c(Pu',Pv')|\le C M_0\).
 
-For the quantitative bound take \(j=\lfloor N/8\rfloor,\ h=1/j+x,\ 0\le x\le d_0=1/(2j)\). The periods \((h,x),(0,1)\) give
+Interchange axes for the other unit case. This yields a bound \(2 C Q'M_0\) for the whole shell of common divisor \(P\). At zero use \(M_0\). Since the \(Q'\)'s sum to at most \(2q\), Fourier inversion in **both** first directions gives (19a) with divisor \(q^2\). The second direction here is important. With just one direction this argument pays separately for every divisor.
+
+Consequently every nonzero residue modulo \(p\) has energy \(\ge c N\log(N/M_0)\) on the cube, for large enough \(N/M_0\). With \(r=\lceil\sqrt{N M_0}\rceil\) the same bound holds above rank \(r\) by counting at time \(1/N\). Use \(R\) from (20), with \(n=1,\ t=1/p\). For the ordinary position \(r+1\) and each first nonzero residue modulo \(p\), apply (1) on \([1,R]^3\) with \(v=1/N\). The count and shift estimates of (10) bound the final log count at \(v\) and the additive losses in energy by \(C_R H_0\). Thus the energy lower bounds persist up to a fixed factor. Taking powers from \(1/N\) gives (20) with \(D=c' N\log(N/M_0)\), as large a multiple of \(r\) as required. For projected lists use the continuity argument following (18) at denominator \(p\), since the divided lengths are \(\ge1/p>1/N\). Any given readings can be further extracted on the path to an equal-sided cube of increasing divisibility, where the projection bound just proved applies. Restoring units proves (19). Neither a momentum estimate nor identification of arbitrary compatible rational characters with integer frequencies is required.
+
+**PROVED • removing stationary weights from (19a).** Here is a refinement already valid at cutoff. Continue to use spatial unit lengths, time \(1/q\) and *one common divisor* for partition sums, the original cube's top heat weight at this time. Write \(M_*=f(0,0,0)\), \(J\) for the sum of \(w\) off the all-zero triple, and \(A_P\) for the unshifted partition sum on \((1/Q',1/P,1,1)\) in this normalization. Thus \(A_1=M_*\). For any prime power \(q\), put
 \[
- A_0(h,1;x)=D_0(1/(2j),jh;\phi(x)),\qquad
-             \phi=1/j-1/(2j^2h).
+ {\cal J}=J+\sum_{1<P<q,\ P\mid q}\frac{(A_P-M_*)_+}{P}.
+ \qquad q\, w_{b_1,b_2,s}\le C {\cal J}\quad(p\nmid s).             \tag{19b}
 \]
-Indeed \(j\) times the first period plus the second is \((jh,jh)\). The identity extends from rational ratios. For \(K=k_i\ne0\) integrate both sides against
-\((1-x/d_0)e^{-C_0 H_0 x} e^{-2\pi i Kx}\) and take the real part. The cube top exponent satisfies \(\beta\le C H_0\). To see this, increase the four lengths one at a time to infinity. Each density drop is bounded by \(C H_0\) by the one-count bound from time \(1/N\), also at opened spectators. Choose \(C_0\) large. Every term on the left contributes nonnegatively since a convex decreasing exponential times the positive part of the triangle is a positive mixture of \((a-x)_+\) on \(x\ge0\) by its second derivative, with nonnegative cosine transform. The \(i\)-th term contributes at least
+Indeed \(\operatorname{Re}f\ge M_*-2J\) at **every** closing. In the proof of (19a), averaging in \(j\) without a Fourier factor therefore gives a lower bound \(M_*-2J\) on the unshifted heat weight in last-axis residue **zero** on the skew section, since the remaining closing is unitary. The other residues together weigh at most \(2J+A_P-M_*\). Use this bound instead of the whole mass when summing over \(u'\), since \(u's\) is never zero modulo \(Q'\). At the origin of the first two shifts use \(J\). After inversion, each shell costs at most \(2(2J+A_P-M_*)/P\) on the left of (19b). This proves the estimate by geometric summation. Even the excess in (19b) is bounded by twice a moving weight. Use \(d_1=P,d_2=a=0\) in the basis change. The new closing is by \(1/Q'\) of the \(1/P\) side, so \(A_P-M_*\) is at most the loss from this closing.
+
+For a prime \(q\) one has more. Write \(J_3\) for the heat weight with \(s\ne0\), and \(m_s\) for the weight with prescribed \(s\). Then \(q\sum_{b_2} w_{b_1,b_2,s}\le m_s+J_3\) for \(s\ne0\). In fact keep \(d_2=0\). The \(s\)-th Fourier coefficient in the third shift costs \(m_s\) at \(d_1=0\) and at most \(m_{d_1s}\) at every nonzero \(d_1\), since the reciprocal cube is the same up to permutation. Invert in \(d_1\). Thus conditional on moving in direction 3, no individual state has probability above \(2/q\), regardless of the number of stationary levels.
+
+One application under T is an alternative single measurement with a count only through a specified energy. Use the fixed prime of (20), \(q\ge p^2\) a power of it with \(1/q\) in range, \(H=1+\log M_*\). It suffices that for some \(r\ge1\)
 \[
-                     c\,e^{-E_i/j}/(j+H_0+E_i).
+        \min\{E_{r+1}(1^3),\, q\log(q/(C{\cal J}))\}
+                         > C'(r+H)
 \]
-
-On the right the heat weights, grouped by tangential momentum, have summed suprema and total variations at most \(e^{C H_0}\). For detail, on \(1\le b\le3/2\) the diagonal unshifted masses at \(1/(2j),1/(4j)\) are bounded by \(e^{C H_0}\) by density decrease from \(D_0(1/(4j),1/2;0)\le A_0(1/(4j),1;0)\). For \(t,b\ge1/2\) subtract \(C H_0 tb\) so the masses decrease separately, using \(D_0(1/2,1/2;0)\le A_0(1/2,1;0)\). The proof of (1) thus applies with \(D_i=C H_0 b-\alpha_i^\circ(b)\), where \(\alpha_i^\circ\) is the diagonal exponent before this last subtraction. It gives \(|(\alpha_i^\circ)'|\le C(H_0+|\alpha_i^\circ|)\) on the indicated interval, also on each ordered sublist at fixed momentum. Integrating the derivative of the weights and paying with the earlier time proves the variation assertion.
-
-For every integer \(h'\), the unweighted integral on every subinterval with phase \(2\pi(h'\phi-Kx)\) costs \(C/\sqrt{|K|}\). For \(|h'|<|K|\) use \(\phi'\le1/2\) and monotone phase derivative. Otherwise \(|h'\phi''|\ge c|K|\). Remove the portion with derivative smaller in modulus than \(\sqrt{|K|}\), of length \(O(1/\sqrt{|K|})\), then integrate by parts on each remaining interval. Partial integration with the amplitudes bounds the whole right side by \(e^{C H_0}/\sqrt{|K|}\). Comparison gives the claimed polynomial bound.
-
-*Using the primes.* There are primes in \([c_0 N,N]\) with product \(\ge e^{c_1 N}\) for large \(N\), with small fixed \(c_0,c_1>0\). Indeed the log least common multiple through the integer part of \(N\) is \(O(N)\) by summing costs of doublings. Prime powers in \((i,2i]\) each add a factor of their prime to the central binomial coefficient by the factorial valuation formula. Conversely the least common multiple through \(2i\) contains that coefficient by the same formula, giving a linear lower bound on the log by \(4^i/(2i+1)\). Powers other than primes cost \(O(\sqrt N\log^2 N)\). Subtract at \(c_0 N\).
-
-Consequently for \(N>C M_0\), with \(C\) large, all nonzero momentum positions on the cube satisfy
-\[
-                     E_i\ge c N\log(N/M_0).
-\]
-Otherwise every integer component is divisible by every one of those primes by the Fourier estimate, so all vanish by the polynomial bound. For \(r=\lceil\sqrt{N M_0}\rceil\) the same energy bound holds above rank \(r\) by counting at time \(1/N\).
-
-Use the **fixed** prime \(p\) and \(R\) from (20), with \(n=1,\ t=1/p\). For the ordinary position \(r+1\) and each first nonzero residue modulo \(p\), apply (1) on \([1,R]^3\) with \(v=1/N\). The count and shift estimates of (10) with fixed enlargement bound the final log count at \(v\) and the additive losses in energy by \(C_R H_0\). Thus the energy lower bounds persist up to a constant factor, and taking powers from \(1/N\) gives (20) with \(D=c' N\log(N/M_0)\), as large a multiple of \(r\) as required. For the readings at noncube sections use the projected-list comparison starting at the cube. A given reading can be further extracted on the relevant path. Its fixed-denominator labels at the equal cube agree with those obtained above, by the single-shift continuity and uniqueness argument. Restoring units proves (19).
+in these units, for sufficiently large absolute \(C,C'\). Use the upper limit of \({\cal J}\) over the indicated readings and \(+\infty\) for the log at zero. Indeed the minimum bounds both the omitted and the moving energies from below by (19b). Repeat the last paragraph of the proof of (19), using \(v=1/q\), losing a constant factor and \(O_R(H)\) in motion and paying \(O_R(H)\) in the log count before taking powers to \(1/p\). This reaches (20) with \(D\) a fixed fraction of the minimum. Conversely under \(\mathcal C\) take a fixed such \(q\) and let the physical unit go to infinity. The first \(r\) positions are stationary modulo \(q\) by the phase argument, \(J\) and all the excesses decay exponentially by (5), and the minimum diverges at bounded \(r,H\). This refinement still costs rank in (20). I cannot drop the shape excesses for general prime powers by the prime argument, since the shorter skew sections need not be the original cube.
 
 ### A check against overclaiming from positivity
 
@@ -770,11 +794,18 @@ Both products expand with unit state weights, a simple top and strictly positive
                   s_j\ \ge C_b\left(1+\frac{R_0}{\log(1/\epsilon)}\right)s_0 .
                                                                      \tag{21}
 \]
-This implies \(\mathcal C\), with gap at least \(c_b\log(1/\epsilon)/s_0\). For a qualitative conclusion one can also stop at \(s_j\ge C_{b,\theta} R_0^\theta s_0\) for any \(\theta>1/8\), as shown after (28). Existence of such a finite run is also necessary under \(\mathcal C\). In particular one sample per doubling works on the infinite ray. Here is a further one-size improvement under T alone, without integer momentum labels or T\({}^+\). For **any fixed** \(\xi>0\), the single test
+This implies \(\mathcal C\), with gap at least \(c_b\log(1/\epsilon)/s_0\). For existence one can also stop at \(s_j\ge C_b R_0^{1/8}(1+\log R_0)^{C}s_0\), as shown after (28). Existence of such a finite run is also necessary under \(\mathcal C\). In particular one sample per doubling works on the infinite ray.
+
+**PROVED • a single test under T alone.** For absolute \(L,c>0\), it suffices that
 \[
-                       {\cal D}(s) R_s^{1+\xi}<c_\xi                   \tag{22}
+                   d(s) R_s(1+\log R_s)^L<c.                          \tag{22}
 \]
-suffices. Under T\({}^+\) the gap is at least \(c'_\xi\log(1/{\cal D}(s))/[s(1+\log R_s)]\). In particular with the squared first ratio this is at least \(c/s\). The constants in these statements are existence constants. Gap assertions here and in (19) use M.
+This is also necessary **somewhere** if \(\mathcal C\) holds. Put \(\Lambda=\log(1/d(s))\), \(r\) as in (3), and set
+\[
+       \tau_*=\Lambda-\log r,\qquad
+       \mu=\Lambda(\tau_*/\Lambda)^{L_0}
+\]
+for an absolute \(L_0\ge1\) chosen below. A positive upper bound can replace a zero defect. The rate is at least \(c'\mu/[s(1+\log R_s)]\). In particular for any fixed \(\xi>0\), a single \(d(s)R_s^{1+\xi}<c_\xi\) gives at least \(c'_\xi\Lambda/[s(1+\log R_s)]\). Gap assertions here and in (19) use M. All constants are existence constants.
 
 
 **Proof, local control from two samples.** The following use of the triangle is helpful. At the second size \(p\) of a passing pair \(p/b,p\) we have \(A(p/b)\le C\sqrt\epsilon\) by (12). Thus by density monotonicity and (1), for a fixed small absolute \(a>0\), on \([(1-a)p,(1+a)p]^3\) the original rank \(r\) at \(p\) satisfies
@@ -798,7 +829,7 @@ Thus \(r\le C_b R_0\) at the second sample by (3). In subsequent comparisons fro
 This already proves the **infinite** sampling claim. For any late tested length \(s\) or length between tests choose \(p\le s/8<bp\) a sample with a predecessor. Take \(J=8b\) (or larger), use the weights \(e^{(s/8)\alpha'_i(s^3)}\) in (2) and test \(c=1\) there. On the band the cost is \(O_b(\epsilon)\), the tail costs as much, and the prefactor is bounded. Thus \({\cal D}(s)\le C_b\epsilon\) at all \(s\ge8b s_0\). This second proof of sampling does not require (2570).
 
 
-**Proof, entering (20).** Fix its \(k,p,R\). Use a scale \(P\) with an ordinary tail \(U_r(P)\le e^{-D}\) on \([P,H P]^3\), for fixed \(1<H<p\). Here \(D\ge L r\), with \(L\) a sufficiently large absolute constant depending on the fixed choices including \(H\). Suppose on the larger box through \(R p P\) we have the following bounds, with \(\zeta>0\) as small a fixed constant as needed:
+**Proof, entering (20).** Fix its \(k,p,R\). Use a scale \(P\) with an ordinary tail \(U_r(P)\le e^{-D}\) on \([P,H P]^3\), for fixed \(1<H<p\). Here \(D\ge L r\), with \(L\) a sufficiently large absolute constant depending on the fixed choices including \(H\). Suppose on the larger box through \(R p P\) the estimates below hold with \(\zeta>0\) a sufficiently small fixed constant.
 \[
   P E_r\le\zeta D,\qquad \log M(P/2)\le C+\log r,\qquad
   P k(v)\le\zeta D
@@ -864,7 +895,7 @@ for large fixed \(A\). Inductively \(D\ge D_0\sqrt P\), so \(m\le\rho D\) for la
 \]
 using \(\log D\ge(\log P)/2\). Thus the product of the retained fractions in (24) is bounded below, giving \(D\ge c_b D_0 P\). Consequently (21) reaches the fixed-prime entrance with \(D\ge Lr\) since \(r\le C_b R_0\). Its rate proves the claim.
 
-**Proof of (22).** Use units \(s=1\) and write \(d={\cal D}(s)>0\) (see (29) under M, or use a positive upper bound). Put \(\Lambda=\log(1/d)\), \(r\) as in (3). We may assume \(d r^{1+\xi}\le1\) and \(\Lambda\) arbitrarily large by decreasing \(c_\xi\). There was no earlier measurement. For a **fixed** small \(c_0>0\) we first prove
+**Proof of (22).** Use units \(s=1\) and write \(d={\cal D}(s)>0\) (see (29) under M, or use a positive upper bound). By (3), \(r\le 2R_s\). Thus we can require \(\Lambda\) arbitrarily large and \(\tau_*\ge L_1\log\Lambda\) with any fixed \(L_1\), by first taking \(L\) large and then \(c\) small. Indeed if \(\log r>\Lambda/2\) use \(\log R_s\ge\Lambda/2-\log 2\). Otherwise the assertion is immediate. There was no earlier measurement. For a **fixed** small \(c_0>0\) we first prove
 \[
                          \beta(v,1,1)\le C\sqrt d,\qquad v=1-c_0.   \tag{27}
 \]
@@ -878,30 +909,33 @@ For the changes with other lengths \(\ge1\), (27) bounds \(k(v;b,c)\le C\sqrt d\
 \]
 In particular the band energies are \(O_J(\sqrt d)\). The phase argument at (20)'s entrance after (23) shows that the entire band is stationary modulo its fixed prime. One can just use time 1 for the Rayleigh comparison in this case.
 
-*Opening just one side first.* Take \(t_0\ge1\) sufficiently large and fixed, \(D_0=t_0\Lambda/3,\ J=R p t_0\), with the constants of (20). This starts its three induction conditions by (28) and time powers. Use its extra rule for all three directions up to a round beginning at \(T\), chosen as the first grid value \(t_0 k^{3j}\ge K_\xi H_r\), where \(K_\xi\) is a large constant to be chosen. Thus \(T=O_\xi(1+\log r)\). Write \(n=pT\).
+*Opening just one side first.* Take \(t_0\ge1\) sufficiently large and fixed, \(D_0=t_0\Lambda/3,\ J=R p t_0\), with the constants of (20). This starts its three induction conditions by (28) and time powers. Use its extra rule for all three directions up to a round beginning at \(T\), chosen as the first grid value \(t_0 k^{3j}\ge K_0 H_r\Lambda/\mu\) where \(K_0\) is a large constant to be chosen. Write \(n=pT\).
 
 Now **freeze two spectators** \(b,c\) anywhere in \([2n,4n]\). Starting with the active interval \([n,R n]\), continue (20) on this one axis only. Use \(w=t\) in each step, enlarge \([p t,R p t]\) to \([p t,k R p t]\), then restrict to \([p k t,Rp k t]\). Retain \(I\) for the active direction. All the estimates still apply since the proof with \(j=0\) does not require either spectator to be comparable to \(w\). It uses the current count on that pair, its own \(\kappa\), and for \(C_0\) the fixed \(p_2(b,c)\).
 
-In both stages we show \(D/w\ge c'_\xi \Lambda\) throughout, uniformly in the choice of \(K_\xi\) once \(\Lambda\) is taken sufficiently large depending on that choice. Once \(D\ge C_*r\) one can use \(m=r\) nodes forever with the summable losses of (20). The variance rule need only run up to that point. Until then work provisionally up to \(w\le r\), assuming \(D/w\ge c'_\xi\Lambda\) and at least doubling of \(D\) per step. Throughout,
-\(\log(1+|C_0|)\le C(1+\log r)\)
-because all lengths are \(O(w)\), \(y\kappa(x)\le C H_r\), and \(p_2,|c_*|\le C\sqrt d\) by (12) and monotonicity. This meets the extra rule by large \(t_0\). The normalized quantity \(S/V^2\) stays below \(C_J' d\). On extension the spatial volume ratio is exactly \(p\), on the old part the energy threshold only decreases, and the errors sum to \(O(e^{-c D_0})\le d\) by the choice of \(t_0\).
-
-Let \(\eta=\xi/(1+\xi)\), so \(d r\le e^{-\eta\Lambda}\). Choose
+We show \(D/w\ge c_4\mu\) throughout, with \(c_4>0\) independent of \(K_0\). Once \(D\ge C_*r\) use \(m=r\) nodes forever with the summable losses of (20). Until then assume provisionally \(D/w\ge c_4\mu\) and at least doubling of \(D\) per step. This gives
 \[
-           a=e^{-\eta\Lambda/8},\qquad
-           m=\left\lceil C_3 D/(\eta\Lambda)\right\rceil
+  w\le C_* r/(c_4\mu)\le r\Lambda^{L_0+1},\qquad
+  \tau=\Lambda-\log w\ge\tau_*/2
+\]
+for large \(\Lambda\), provided \(L_1\) is sufficiently large compared with \(L_0\). The extra rule applies since \(\log(1+|C_0|)\le C(1+\log w+\log H_r)\), using \(y\kappa(x)\le C H_r\), \(p_2,|c_*|\le C\sqrt d\) by (12), and all lengths \(O(w)\). Moreover \(D\ge D_0(w/t_0)^{1/2}\). The normalized \(S/V^2\) stays below \(C'_J d\). On extension the spatial volume ratio is exactly \(p\), on the old part the energy threshold only decreases, and the errors sum to \(O(e^{-c D_0})\le d\) by large \(t_0\).
+
+Take
+\[
+            a=e^{-\tau/8},\qquad m=\left\lceil C_3 D/\tau\right\rceil
 \]
 with large absolute \(C_3\). In the truncated list for \(Q_h\) at spatial side \(p h\), use one exact node per outlier \(|\alpha_i-c_*V|>a\), now with \(V=p h b c\). There are at most
 \[
-            C_J' d V^2/a^2\le C d w^2 T^4/a^2\le w e^{-\eta\Lambda/2}
+            C'_J d V^2/a^2\le C d w^2 T^4/a^2\le w e^{-\tau/2}.
 \]
-for large \(\Lambda\). Indeed the two spectators in **both** stages are \(O(T)\), and \(T^4=O_\xi((1+\Lambda)^4)\) for fixed \(K_\xi\). This is less than \(m/2\). Use the remaining nodes at the central exponent \(c_*V\) with the same subtraction as in \(Q_h\), clamping to base one if necessary. Every non-outlier stride power is within \(C w a/m\) of this node, since the stride in \(Q_h\)'s time is \(B/(8pm)\) and the exponential is 1-Lipschitz on the negative half-line. Thus the required product integral costs at most
+Indeed both spectators in **both** stages are \(O(T)\) and \(T\le C K_0\Lambda^{1+L_0}\). Choose \(L_1\) a sufficiently large multiple of \(1+L_0\), then take \(\Lambda\) large given all constants. Since \(w/m\le C\Lambda^{L_0}/c_4\), the outliers cost less than \(m/2\). Use the remaining nodes at the central exponent \(c_*V\) with the same subtraction as in \(Q_h\), clamping to base one if necessary. Every other stride power is within \(C w a/m\) of this node, since the stride in \(Q_h\)'s time is \(B/(8pm)\) and the exponential is 1-Lipschitz on the negative half-line. Thus the product integral costs at most
 \[
-                 (r+1)(C w a/m)^m\le e^{-kD}.
+                 (r+1)(C w a/m)^m\le e^{-kD},
 \]
-Indeed \(w/m\) is bounded in terms of \(\xi,c_\xi'\) and \(\log(Cwa/m)\le-\eta\Lambda/10\) for large \(\Lambda\).
+since \(\log(Cwa/m)\le-\tau/10\) and \(D\gg H_r\).
 
-The relative losses in \(D/w\) are at most \(C(H_r/D+1/(\eta\Lambda))\). The first sum is bounded by geometric growth, and the second is bounded in terms of \(\xi\) since at most \(1+\log_k r\) steps are needed to exceed \(w=r\). Each loss is below \(1/2\) by large \(t_0,\Lambda\). The product of retained fractions, also including the subsequent \(m=r\) steps, has a positive lower bound depending only on \(\xi\), independent of the provisional \(c_\xi'\) and of \(K_\xi\). Choose \(c_\xi'\) smaller than a third of that bound. This closes the induction and reaches \(C_* r\) by the first crossing of \(w=r\), or at the start if \(t_0>r\) and \(\Lambda\) is sufficiently large. In particular **every** active nonzero residue on every \(y\ge n\), with these spectators, has energy at least \(c_\xi' \Lambda\), by its individual heat weight in the bound on \(I\).
+The relative losses in \(D/w\) are at most \(C(H_r/D+1/\tau)\). The first sum is bounded geometrically. The second is \(\le C(1+\log(\Lambda/\tau_*))\), since \(\tau\) decreases by \(\log k\) and stays above \(\tau_*/2\). Each loss is below \(1/2\) by large \(t_0,\Lambda\). Thus \(D\) at least doubles and the retained fraction, including any subsequent \(m=r\) steps, is at least \(c_5(\tau_*/\Lambda)^{C_5}\) with absolute constants independent of \(L_0,L_1,c_4,K_0\). Choose \(L_0\ge\max(1,C_5),\ c_4<c_5/3\), then \(L_1\) as above. This closes the induction. In particular **every** active nonzero residue on every \(y\ge n\), with these spectators, has energy at least \(c_4\mu\), by its individual heat weight in the bound on \(I\).
+
 
 *The return from long sections.* For \(n\le u\le 2n\) write \(\kappa(u)=k(u;b,c)\). We have \((n-T)\kappa(T)\le\log(r+1)\) and \(M(T;u,b,c), M(T;pu,b,c)\le r+1\) by the first stage, using \(R\ge2p\). For \(n\le u'\le u\le 2n\) with \(0<\kappa(u)\le\kappa(u')\le2\kappa(u)\), take \(Y=K H_r/\kappa(u)\) with a large absolute \(K\). This is at least \(2n\). By the reciprocal shift, dropping the shift in the other orientation, and bounding the active nonzero residues at time \(u\) from \(u'\),
 \[
@@ -909,39 +943,32 @@ The relative losses in \(D/w\) are at most \(C(H_r/D+1/(\eta\Lambda))\). The fir
    e^{Y\kappa(u)}\le F_2(u;Y)
      &\le F_2(Y/p;p u)+2 e^{u\kappa(Y)} I(u;Y)\\
      &\le (r+1)e^{Y\kappa(u)/p}
-        +2(r+1)e^{(u-u')\kappa(Y)+Y\kappa(u')-c'_\xi\Lambda(u-u')}.
+        +2(r+1)e^{(u-u')\kappa(Y)+Y\kappa(u')-c_4\mu(u-u')}.
  \end{split}
 \]
-The first term costs at most half the left side. Since \((u-u')\kappa(Y)\le C H_r\), this bounds \(u-u'\le C_\xi H_r/\Lambda\). Partition into dyadic bins of \(\kappa\) as in (18), now each of length at most that bound. Thus
+The first term costs at most half the left side. Since \((u-u')\kappa(Y)\le C H_r\), this bounds \(u-u'\le C H_r/\mu\). Partition into dyadic bins of \(\kappa\) as in (18), now each of length at most that bound. Thus
 \[
           n\kappa(2n;b,c)
-              \le C H_r\exp(-c''_\xi n\Lambda/H_r)
+              \le C H_r\exp(-c' n\mu/H_r)
 \]
-including the case of a zero value. The opening argument of (12) with ratio 2 works at \(2n\) for all the required spectator choices. Hence for any large fixed \(J_1\), taking \(K_\xi\) sufficiently large and then \(\Lambda\) sufficiently large,
+including the case of a zero value. The opening argument of (12) with ratio 2 works at \(2n\) for all the required spectator choices. Hence for any large fixed \(J_1\), taking \(K_0\) sufficiently large and then \(\Lambda\) sufficiently large,
 \[
                    A(2n)\le e^{-J_1\Lambda},\qquad
                           M(2n;(2n)^3)\le r+1 .
 \]
-Under T\({}^+\) use (11) at \(2n\) and \(L/(2n)=e^{J_1\Lambda/4}\), then (19), giving the rate claimed after restoring units. With T alone use the polynomial variant below. The fixed pair here changes only **after** the one-axis induction. There is no uniform gap assumption on two opening spectator periods.
+Use (11) at \(2n\) and \(L/(2n)=e^{J_1\Lambda/4}\), then (19) with sufficiently large \(J_1\), giving the rate claimed since \(\Lambda/n\ge c\mu/H_r\) before restoring units. The fixed pair changes only **after** the one-axis induction. There is no uniform gap assumption on two opening spectator periods.
 
-*Polynomial variant, with only T.* For completeness \(N=L/u>C M_0^{10},\ M_0=M(u;L^3),\ u>Q\) also suffices without short-period control. Use units \(L=1\), \(r_1=\lceil 2M_0\rceil\), a prime \(p\asymp r_1\) sufficiently large that \(p>4r_1\) and meeting the fixed lower bounds in (20), then \(R=C_4'p\) with large fixed \(C_4'\). The prime interval argument for (19) applies. The self-dual Fourier estimate with \(l=p\) works without integer labels. In its proof both contributions to \(p w_{b,s}\) can be bounded by the **total nonzero spectator weight** \(I(1/p)\) instead of \(M_0\), since \(ds\ne0\) for units \(d\). Hence
+**PROVED • a shorter finite run.** As announced one can replace (21) for existence by
 \[
-            I(1/p)\le (2r_1/p) I(1/p)+U_{r_1}(1/p).
+                        s_j\ge C_b R_0^{1/8}(1+\log R_0)^{1+L/8}s_0 .
 \]
-Here \(U_{r_1}(1/p)\le M_0\,2^{1-N/p}\) by powers. Thus the first nonzero-residue energies and \(E_{r_1+1}\) are \(\ge cN\) on the cube. For varying the shifted length \(\ge1\) the only divided lengths needed for continuity at this denominator are \(\ge 1/p>1/N\). The projected-list proof after (18) therefore still applies.
-
-Change three lengths in \([1,R]\) using (1) with \(v=1/N\). The final log count at \(v\) is \(\le C R^3 H_{r_1}\) and the energies in question are \(\ge c N/R^3\), by the three inequalities used in (10), with additive loss before division at most \(C R^5 H_{r_1}\). Thus at \(1/p\) we have starting bounds (20) with \(D=c_1 N/(pR^3)\). To check the constants when \(p\) grows, use only the \(m=r_1\) version. In the proof the costs \(\rho,\rho'\) and the earlier log count on the enlarged part are now \(O(R H_{r_1})\) instead of \(O(H_{r_1})\), by \((n-w)\kappa(w)\le\log(r_1+1)\) and the one-count inequality. All shape requirements \(v,p h\in[n,B]\) persist, the earlier tail margin only improves, and the Hermite target order is still \(O_k(m)\). Thus \(D'=kD-C(r_1+R H_{r_1})\) suffices throughout, with numerical \(C\), and the required initial multiple is available. This proves the variant, which applies at the end of (22) for sufficiently large \(J_1\).
-
-**PROVED • a shorter finite run.** For **any** \(\theta>1/8\), (21) can be replaced for existence by
-\[
-                         s_j\ge C_{b,\theta} R_0^\theta s_0 .
-\]
-Under T\({}^+\) this gives a rate at least \(c_{b,\theta}\log(1/\epsilon)/[s_0(1+\log R_0)]\). In the proof above \(D\ge c_b D_0 P\) on the grid up to \(Y\) did not use (21). So (26) also holds with \(\sqrt P\) replaced by \(P\), by the identical argument with the improved tail. At any \(8P\le Y,\ P\ge1\), (2) at \(c=1\) on the primed weights gives
+Indeed \(D\ge c_b D_0 P\) on the grid up to \(Y\) did not use (21). So (26) holds with \(\sqrt P\) replaced by \(P\), by the identical argument with the improved tail. At any \(8P\le Y,\ P\ge1\), (2) at \(c=1\) on the primed weights gives
 \[
        {\cal D}(8P)\le C_b[\epsilon (P/Y)^8+e^{-c_b D_0 P}],
                   \qquad R_{8P}\le C_b r .
 \]
-Here the tail estimate at time \(P\) on \((8P)^3\) follows by rounding down on the grid. Choose \(0<\xi<8\theta-1\) and \(P=K(1+\log R_0/D_0)\) with \(K\) sufficiently large. Then \(8P\le Y\) for large enough \(C_{b,\theta}\). Both terms meet (22) with slack since \(r\le C_b R_0\), and the positive excess power \(8\theta-1-\xi\) absorbs \((1+\log R_0)^8\). The log of the inverse defect is at least \(c_{b,\theta}(D_0+\log R_0)\) by the same estimates. Restore the length unit \(s_1=b s_0\) in (22) for the rate.
+Here the tail estimate at time \(P\) on \((8P)^3\) follows by rounding down on the grid. Choose \(P=K(1+\log R_0/D_0)\) with \(K\) sufficiently large. Then \(8P\le Y\) by taking the threshold constant large enough. Both terms meet (22) since \(r\le C_b R_0\). If using \(s_j\ge C_{b,\theta}R_0^\theta s_0\) for any fixed \(\theta>1/8\), take \(0<\xi<8\theta-1\) in the power version. Then \(8\theta-1-\xi>0\) absorbs \((1+\log R_0)^8\). The inverse defect log is at least \(c_{b,\theta}(D_0+\log R_0)\). Restoring the length unit \(s_1=b s_0\), this gives a rate at least \(c_{b,\theta}\log(1/\epsilon)/[s_0(1+\log R_0)]\).
+
 
 ### What the test exponent measures
 
@@ -977,35 +1004,96 @@ Indeed apply (5) at \(t\) and use time powers to \(y\). Fix \(n\) with \((n+1)m/
 
 By (31) the old tail supremum \(D(X)\) in the proof of (4) is now \(O(X^{C'}e^{-\Delta X})\). The triangle there bounds the square supremum \(J(X)\) at the same rate. Use these square bounds at \(s\) and (31) for the tail at \(s/8\). The choice \(c=1\) in (2) with the \(\alpha\) normalization gives \({\cal D}\le C s^{C'}e^{-\Delta s/8}\). The position \(r+1\) in (2) gives the matching lower bound up to powers since its weight tends to zero and \(m_2/m_3\to1\). Finally (31) on every \([s,A_k s]^3\) allows the high exterior argument for (7) with any \(\gamma<\Delta\). It remains to justify the assertion about **all** positions. We prove more.
 
-**PROVED • size of the edge population.** In fixed units let
-\(N_s=\#\{i>r:E_i({\bf L})\le\Delta+1/\log s\}\) for the same sections. For sufficiently large \(s\),
+**PROVED • a low-energy counting law and a sharper edge.** Write \(S\le L_i\le JS,\ V=\prod_i L_i,\ N_{\bf L}(h)=\#\{i>r:E_i({\bf L})\le\Delta+h\}\). Put \(b=3\) if \(r=1,\ b=6\) otherwise. For small fixed \(h_0>0\), sufficiently large \(S\) and suitable constants, one has
 \[
-              \frac{s^3}{(\log s)^C}\le N_s\le s^6(\log s)^C .       \tag{33}
+ \begin{split}
+  |E_{r+1}({\bf L})-\Delta|&\le C(\log S/S)^2,\\
+     c S^3 h^{3/2}/(\log S)^3
+             &\le N_{\bf L}(h)\le C S^b
+           \qquad \big[C(\log S/S)^2\le h\le h_0\big].
+ \end{split}                                                       \tag{33}
 \]
-For \(r=1\) the upper power improves to three. Also
+Thus each fixed \(E_{r+j}\) obeys the first bound with a \(j\)-dependent constant. An equivalent rate assertion for the defect, with more information about the prefactor, and bounds for the pressure are
 \[
- s^{-C}e^{-\Delta s}\le A(s)\le s^C e^{-\Delta s/2}.                \tag{34}
+ \begin{split}
+   c\,s^{3/2}/(\log s)^3
+      &\le e^{\Delta s/8}{\cal D}(s)\le C s^b,\\
+   c\,s^{3/2} e^{-\Delta s}/(\log s)^3
+      &\le A(s)\le C s^3 e^{-\Delta s/2}.
+ \end{split}                                                       \tag{34}
 \]
-For \(r=1\) the upper exponent improves to \(\Delta\). These statements concern the transfer lists, without assuming isolated particles.
+For \(r=1\) the last upper bound improves to \(C s^3 e^{-\Delta s}\).
 
-First, on fixed aspect ranges with shortest length \(u\),
+The main fact used is the following local spectral expansion. There are distributions \(\nu_1,\nu_2\) on a fixed open interval about \(\Delta\) such that for every smooth test supported compactly in that interval, for every \(N\),
 \[
-                 |F-r|\le C u^C e^{-\Delta u}.                     \tag{35}
+    \sum_{i>r}\phi(E_i({\bf L}))=
+           V\nu_1(\phi)+V^2\nu_2(\phi)+O_{N,J,\phi}(S^{-N}).       \tag{35}
 \]
-On cubes repeat the derivative argument after (3) with the new square and tail bounds. The latter covers the time derivative by reserving one unit of time in (31). Explicitly with \(b=\sum_{i\le r} u\alpha_i/r\), \(G-\log r=b+O(u^C e^{-\Delta u})\), \(\dot G=4b+O(u^C e^{-\Delta u})\). Integrate to infinity. For fixed aspects the new square bound extends by the two-point interpolation in (5). Thus \(F(x;{\bf L})-r=x\sum_{i\le r}\alpha_i({\bf L})+O(u^C e^{-\Delta u})\). Enlarge one period at a time in this formula, multiplying earlier estimates by at most the fixed aspect plus errors of the same order.
+They vanish below \(\Delta\). The second is a positive measure, identically zero if \(r=1\). The first is a positive measure off the support of the second. In particular on sufficiently small **fixed** windows at the edge, either the count has order \(V^2\) (if \(\Delta\) is in the support of \(\nu_2\)) or it has order \(V\). This follows by smooth bracketing, since if \(\nu_2\) vanishes near the edge then \(\nu_1\) must charge every neighborhood by the first line of (30). I do not assume or conclude existence of an isolated particle.
 
-For sufficiently small \(\delta>0\), and \(t\le L_i\le S\le e^{\delta t}\),
+*Proof of the dependence on volume.* Take \(t\in [S/K,5S/K]\) with fixed large \(K\), and a fixed \(J\ge8\), enlarging it as needed. For some \(\eta>0\),
 \[
-              |F(t;{\bf L})-r|\le C (S/t)^6 t^C e^{-\Delta t}.      \tag{36}
+         U_r(t;{\bf L})=a_1 V+a_2 V^2+O_J(e^{-(\Delta+\eta)t}).       \tag{36}
 \]
-To enlarge one side read the mass \(f(y)\) in that direction. Its top exponent \(\beta'\) satisfies \(S\beta'\le(S/t)^3 A(t)=o(1)\). If \(|f-r|\le D\) on \([t,2t]\), convexity gives \(|f'|\le C D/t\) on the middle half. Since \(e^{-y\beta'} f''(y)\) is nonnegative decreasing term by term and \(\int f''\le C D/t\) on that half, \(f''\le C D/t^2\) from its right end up to \(S\). This costs \(C(S/t)^2\). Enlarge three times from (35), taking \(S\ge 2t\) and keeping each needed period through \(2t\). The proof allows the original time in \([t,2t]\). For \(r=1\) the cost per step is linear, since at \(t\) the top excess \(e^{t\beta'}-1\) and the remaining sum are each \(\le D\), and at \(y\) their increases are by factors at most \(e^{S\beta'}y/t,\ e^{S\beta'}\), respectively.
+The coefficients here may depend on \(t,S\). To prove this, the square bound obtained after (32) holds on every fixed aspect by the \(V_2\) extension in (5). Thus \(F(t;{\bf L})-r\) differs from \(U_r\) by \(O_J(S^C e^{-\Delta S/2})\). Read any long coordinate \(y\) as time. The tail costs \(O_J(S^C e^{-\Delta S})\) by (31). The band minus \(r\) is a polynomial in \(y\) with powers 1, 2, up to \(O_J(S^C e^{-3\Delta t/2})\), by expanding through degree two. When \(r=1\) use just degree one. Indeed on cubes the estimates with \(b'=t\sum_{i\le r}\alpha_i/r\) are \(G-\log r=b'+O(t^C e^{-\Delta t}),\ \dot G=4b'+O(t^C e^{-\Delta t})\), by (31) reserving a unit of time for differentiation. Integrate as after (3), so \(b'=O(t^C e^{-\Delta t})\). For \(r=1\) this is \(A(t)\), bounding \(t\beta\) on these sections by density monotonicity up to a fixed factor.
 
-Apply \(V_2\) with fixed \(0<\sigma<1/2\) to (36), decreasing \(\delta\). The right side tends to zero, so continuity locks the rank from \(t^3\) and bounds \(Q(t)+T(t)\) throughout the box by a constant times that right side. Take \(S=Js,\ t=C_0\log s\) with large \(C_0\), and multiply the resulting bound on \(U_r\) by \(e^{t(\Delta+1/\log s)}\) to obtain the upper bound of (33).
+In each long coordinate interpolate from \(S,2S\) in the span of the two powers (one power for rank one). The interpolation operators have uniformly bounded norms and commute. Telescoping gives one polynomial in the three coordinates with error as in (36), for instance taking \(\eta=\Delta/4\) and large \(K\). To exclude mixed powers compare \((y,z)\) with \((2y,z/2)\) in two long directions, leaving \(t\) and the other side fixed. Use the reciprocal half shift as in (18). The band has zero cost for each shift by the phase argument there, since at time \(t\) on either section its energies times \(t\) tend to zero and the tail vanishes. The cost from each tail at the actual long time is \(O_J(S^C e^{-\Delta S})\). Thus the polynomial difference on the common subbox costs at most the error in (36). In coordinates divided by \(S\) each coefficient in this difference costs as little, by interpolation on fixed intervals of positive width. Each monomial with unequal powers in that pair has a nonzero factor \(1-2^{i-j}\) in the difference. Doing this for all pairs proves (36), with \(a_2=0\) for \(r=1\).
 
-Conversely, put \(v=K t\) for large fixed \(K\). By (31) and the first part of (30),
-\(F(t;v^3)-r\ge t^{-C} e^{-\Delta t}\), since the band error is \(O(v^C e^{-\Delta v/2})\). Enlarge each side from \(v\) to the target, \(Js\le e^{\delta t}\). Read the side as time. The sum \(f_0(y)\) of its first \(r\) terms is convex with \(f_0(0)=r\). The tail at \(v\) costs at most \((C(Js/t)^6 t^C e^{-\Delta t})^K\) by the \(V_2\) estimate and powers, hence is negligible. Thus \(f(y)-r\ge(y/v)(f_0(v)-r)\). The three changes give
-\(F(t;{\bf L})-r\ge c(s/v)^3 t^{-C}e^{-\Delta t}\).
-At \(t=C_1(\log s)^2\) the band error on the final box is negligible and this lower bound applies up to constants to \(U_r\). Higher positions than the specified window contribute at most \(C e^{-(t-C_0\log s)(\Delta+1/\log s)}\) by (11), negligible for \(C_1>C_0\Delta+2\). Each other term costs at most \(2e^{-\Delta t}\) by the first part of (30). This proves (33), completing (30). Finally read \(F(t;v^3)\) with time \(v\). The tail is again negligible and the band contributes at most \(r e^{v\beta(t,v,v)}\). The starting lower bound and \(v\beta(t,v,v)\le K^3 A(t)\) prove (34).
+*Local inversion.* Fix a large stride \(\tau\) and \(d_0<\Delta\) so close that \(z_*=\exp[-\tau(\Delta-d_0)]>15/16\). Use
+\[
+       z=e^{-\tau(E-d_0)},\quad q=\lceil S/(K\tau)\rceil .
+\]
+Only positions \(i>r\) enter, so \(0<z\le1\) eventually by (30). For a polynomial \(P\) of degree \(\le q\) with coefficient sum in modulus \(\le C_0^q\), test \(B_q(z)P(z)\) with the binomial filter of (20). Its sum over positions has the form \(A V+B V^2+O(e^{-c S})\), with \(B=0\) for \(r=1\). Indeed its powers have indices \(q\) through \(3q\). Multiply (36) at those times by \(e^{j\tau d_0}\), so each error is \(O_J(e^{-\eta \tau q})\). First fix \(C_0\) a sufficiently large numerical constant, then choose \(\tau\) large enough. The coefficient bounds below only use Chebyshev polynomials in \(2z/Z-1\) with \(Z\in[1/2,1]\), at cost \(C_0^q\) by the three-term recurrence for bounded sums of \(O(q)\) such polynomials or a square of half the degree.
+
+There are at most \(C S^C\) positions with \(z\ge1/256\), by the count at time \(C\log S\) before (31), and \(\sum z^{q/2}\) is bounded by (31). For a fixed \(\phi\) supported where \(15/16<z<1\), approximate it on \([0,1]\) as a function of \(z\) by the first \(q+1\) cosine terms after \(z=(1+\cos\theta)/2\). Uniform error is \(O_{m,\phi}(q^{-m})\) for every \(m\), by integration by parts on the circle. The coefficient bound holds up to a constant depending on the test. The filter is exponentially close to one on the support and \(\le2^{-q}z^{q/2}\) for \(z\le1/256\). Thus the unfiltered sum of the test has a volume polynomial with error \(O_{N,J,\phi}(S^{-N})\) for every \(N\).
+
+Fit the two coefficients exactly at cubes of sides \(S,2S\). Their changes under any scale increase by a factor in \([1,2]\) are \(O_{N,J,\phi}(S^{-N-3j})\) for coefficient \(j=1,2\), by fitting at the new cubes in the old box. Sum over doublings and use the intermediate comparisons. This gives (35), with distributional continuity because any one of the summable estimates uses only finitely many smooth seminorms on each compact support. Divide by \(V^2\), and by \(V\) where the quadratic term vanishes, for the positivity assertions (a positive functional on smooth tests is locally bounded in the sup norm by a positive cutoff). The upper count in (33) follows by a fixed smooth majorant, using (30) for positions below \(\Delta\).
+
+*Resolution at the edge.* For a threshold \(D\) between \(\Delta\) and \(\Delta+o(1)\), set \(z_D=e^{-\tau(D-d_0)}\). Take
+\[
+              P(z)=T_m(2z/z_D-1)^2,\qquad m=\lfloor q/2\rfloor
+\]
+with \(T_m(\cos\theta)=\cos(m\theta)\). Keep this polynomial fixed on dyadic scales \(R\) from \(S\) through the first \(R\ge S^3\), using \(q_R=\lceil R/(K\tau)\rceil\) in the filter. The statistic \(H({\bf L})=\sum_{i>r,\ E_i<D}P(z_i)\) has a local volume polynomial on each such box with error at most \(C S^C\). In fact for \(z\le z_D\) the polynomial is bounded by one. For \(z> z_D\) it is at most \(\exp(o(q_R))\) uniformly by (30) and \(T_m(\cosh v)=\cosh(mv)\). Thus the filter can be deleted there at exponentially small cost. The remaining errors use the two count bounds just given. Constants in the polynomial error may be taken independent of \(D\) in this argument, for \(D-\Delta\le S^{-1}\).
+
+A polynomial bound for \(H\) on any one whole box propagates to all these boxes. Indeed fit from the two cubes in each overlap. Passing up or down costs a fixed multiplicative constant and \(C S^C\) additively, for \(O(\log S)\) steps. For \(D=\Delta\) start on the largest box, where \(m\sqrt{(\Delta-E)_+}=o(1)\) for all positions by (30), and the count is polynomial. A single energy below \(\Delta\) at the original scale now gives \(e^{c m\sqrt{\Delta-E}}\le C S^C\), proving the lower edge estimate.
+
+Conversely suppose \(E_{r+1}\ge\Delta+\epsilon\) at a section of the original box with \(\epsilon=B_0(\log S/S)^2\). Take \(D=\Delta+\epsilon/2\). At that section and one with a side increased by a fraction \(c_J\epsilon\), \(H=0\), by (1) with \(v=S/2\) and the exponentially small shifts. Enlarge the fixed box if necessary. Solving from those two volumes costs \(O_J(1/\epsilon)\), so gives a polynomial bound on the full first box and hence the largest box, with exponent independent of \(B_0\ge1\). There (30) supplies an energy \(\le\Delta+\epsilon/4\). Its cost is at least \(c e^{c' m\sqrt\epsilon}\), a contradiction for large enough fixed \(B_0\). This proves the edge estimate.
+
+*Every residue occurs.* We prove the lower bound in (33) with more structure. For every prime power \(2\le p\le c_0 S\sqrt h/\log S\), **every triple** of spatial momentum residues modulo \(p\) occurs in this low window, for sufficiently small \(c_0>0\). Here use translations by \(1/p\) of the three sides with step counts divisible by increasing powers of \(p\). The assertion holds on every such cluster reading at fixed lengths. There is no assumption of integer labels on the continuum.
+
+First \(|F-r|\le C t^C e^{-\Delta t}\) at fixed aspects with shortest side \(t\). On cubes this follows from the estimate for \(b'\) in (36). Elsewhere read each successively enlarged length as time. The band excess is that time times the sum of the band exponents, up to the same type of error by the squares. The tail has the same bound, so lengthening at each step costs a fixed factor plus errors. Also
+\[
+          |F-r|\le C(S'/t)^6 t^C e^{-\Delta t}
+             \quad\text{on }[t,S']^4,\qquad S'\le e^{\delta t}
+\]
+for small enough \(\delta>0\). To see this enlarge one side at a time from \([t,2t]^4\). If \(|f(y)-r|\le D\) on \([t,2t]\) in that side, convexity gives \(|f'|\le C D/t\) on the middle half. Its top exponent \(\beta'\) has \(S'\beta'\le(S'/t)^3 A(t)=o(1)\). Since \(e^{-y\beta'}f''(y)\) is decreasing and nonnegative and \(\int f''\le C D/t\) on the middle half, \(f''\le C D/t^2\) from its right end up to \(S'\). This costs \(C(S'/t)^2\) per enlargement. Enlarge just three sides, keeping the shortest in \([t,2t]\). More generally for all four in \([t,S']\) apply the resulting bound at the actual minimum, increasing \(C\) if necessary. Using \(V_2\) with fixed short stride on the same bound (allow \(2S'\), decrease \(\delta\)) now bounds \(Q(t)+T(t)\) by that right side on spatial boxes \([t,S']^3\), by the same continuity argument as in (5). In particular all band residues are zero by the phase argument following (18), using the multiplier 2 for odd prime powers and 3 for powers of 2. Any nonzero character modulo a fixed prime power has order tending to infinity on the finer cyclic groups in these roundings.
+
+Let \(q=\lceil S/(p K\tau)\rceil\) in this paragraph, with \(K,\tau\) as in (36), increasing them as needed. Use times \(x=j\tau,\ q\le j\le3q\). Then \(x\ge B_1\log S/\sqrt h\) with \(B_1\) arbitrarily large by choosing \(c_0\). Consider a closing by \((d_1,d_2,d_3)/p\) in fractions of the three sides, with at least one nonzero fraction. Reduce by the common divisor of the four integers, if necessary, and permute so that \(d_1\) is a unit for the reduced denominator. In just this basis change use \(p\) and the \(d_i\)'s to denote the reduced quantities. The same basis change as in (19a) gives time \(L_1/p\), spatial lengths \(p x,L_2,L_3\), closing by \((d_1^{-1},d_1^{-1}d_2,d_1^{-1}d_3)/p\). All periods in this reading are \(\ge2x\), since \(x\le4S/(pK)\). On both sides the low band is stationary. Round the base time to increasing divisibility as well, so each basis change loses at most finitely many factors of \(p\). All comparisons use fixed \(S,p\) before increasing \(S\).
+
+In the second reading all lengths are in \([2x,JS]\), and the ordinary trace is \(r+O(S^C e^{-2\Delta x})\) by the extended bound. The shifted trace obeys the same estimate, since the shift costs only the tail by stationarity, using powers from \(2x\). In the original reading the band is \(r+O(S^C e^{-\Delta S/2})\). Thus for the joint character \(\chi_i\) of this nonzero closing,
+\[
+                  \left|\sum_{i>r}\chi_i e^{-x E_i}\right|
+                            \le C S^C e^{-2\Delta x}.
+\]
+The argument uses the symmetric bulk subtraction, unchanged by the basis change. Taking \(p\)-residue readings on one common grid identifies the same lists for all these powers by ordinary heat domination.
+
+Construct a polynomial \(P\) of degree \(\le q\), between zero and one on \([0,Z]\), \(Z=e^{-\tau(\Delta-h-d_0)}\), i.e. \(E\ge\Delta-h\). Take \(h_0\) small enough that \(Z<1\) and the entire energy window through \(\Delta+h\) has \(z>15/16\). The edge is within \(h/8\) of \(\Delta\) by increasing the constant in (33). Require \(P\) within \(S^{-M_0}\) of one for \(E\le\Delta+h/4\) on that interval, and \(\le S^{-M_0}\) for \(E\ge\Delta+h\), where \(M_0\) is an arbitrarily large fixed constant chosen first.
+
+Here are details of that approximation. In \(z=Z(1+\cos\theta)/2\) the transition has angular width \(\ge c\sqrt h\) by \(1-\cos\theta\asymp\theta^2\) and the mean value theorem. Convolve the indicator of the centered arc ending at its midpoint with the normalized kernel
+\[
+           \left(\frac{\sin(k\theta/2)}{k\sin(\theta/2)}\right)^{2m},
+                \quad k=\lceil C/\sqrt h\rceil,\quad
+                m=\lceil C'\log S\rceil .
+\]
+The unnormalized integral is \(\ge c^{2m}/k\) by \(|\theta|\le1/k\). Outside half the transition width the ratio in modulus is \(\le C''/(k\sqrt h)\) for \(|\theta|\le\pi\). Choose \(C\), then \(C'\), large enough since \(k=O(S)\). The even trigonometric polynomial has degree \(m(k-1)\), admissible by large \(B_1\). It meets the coefficient bound above by its bounded cosine coefficients.
+
+Consequently the weighted count with \(B_q P\) has all nonconstant Fourier sums \(O(S^{-10})\), by the shifted bound and coefficient estimate used for (35), with large \(B_1\). The total is at least \(1-o(1)\) by the edge. Fourier inversion gives at least \(1/(2p^3)\) in every cell. The total outside the window is \(O(S^{-10})\) for large \(M_0,B_1\), by the polynomial count down to \(1/256\), the accuracy of \(P\) and the filter bound below \(1/256\) with \(\sum z_i^{q/2}\) bounded by (31). Every cell therefore occurs **inside** the window. Taking \(p\) the largest power of 2 through the allowed upper bound proves (33), increasing the constant in the minimum \(h\).
+
+
+*Consequences.* For \(t\) a fixed positive multiple of \(S\), (33) with \(h=1/S\) gives \(U_r(t)\ge c S^{3/2} e^{-\Delta t}/(\log S)^3\). The upper bound \(C S^b e^{-\Delta t}\) follows from the fixed-window count and lower edge, with the higher tail exponentially negligible by the count at \(C\log S\). Apply (2) at \(t=s/8\), where all positions above the band have \(1-a x_i\ge1/2\) eventually and the band error costs only \(O(s^C e^{-\Delta s})\) in the upper bound with primed weights. This proves the defect estimates.
+
+For the lower pressure bound use \(F(t;(K t)^3)-r\) with large fixed \(K\). The band error is negligible compared with the lower tail just proved. Read in a long direction, where the tail is negligible and the band contributes at most \(r e^{K^3 A(t)}\) by density monotonicity. This proves the lower bound. For the upper bound the improved tail \(C S^b e^{-\Delta S}\) passes to the square bound by the triangle after (3), giving \(A(s)\le C s^3 e^{-\Delta s/2}\). For \(r=1\) the derivative argument for \(b'\) above now has errors \(O(s^3e^{-\Delta s})\) in \(G\) and \(O(s^4 e^{-\Delta s})\) in \(\dot G\), reserving one unit of time. Integration gives the stated improvement. This completes (30)–(35).
+
 
 **PROVED • observable exponent.** At \(t=s/8\) let \(b_r(s)\) be the ordered upper limit of the best **squared** Hellinger error for (15) against a uniform mixture of \(r\) independent pairs with disjoint class supports and the same law on the two sides of each class. For the eventual rank, \(-8\log b_r(s)=\Delta s+O(\log s)\). The approximating square root has operator rank at most \(r\). Projection onto its range captures at most the first \(r\) squared eigenvalues in sum, so error is at least \(U_r(t)/M(t)\). Conversely (30)–(31) and the improved square sum at \(s\) bound \(M_a(t)\eta\) in the ordered limit by \(Cs^C e^{-\Delta s/8}\), and similarly the squared distance from the uniform list of square roots, by Taylor expansion on the first \(r\) positions. Apply the class approximation proof following (17).
 
@@ -1023,7 +1111,7 @@ Indeed at cutoff \(S_m(p)=\frac1{m!}\int|\det[p(x_i,y_j)]|\prod_i dx_i\,dy_i\) b
 \[
                     L_m^m\le m! S_m,\qquad 1-S_m\le(m!/2)J .        \tag{38}
 \]
-For the first integrate the signed determinant on the product of the prescribed events, once per position on each side, and use positivity of the event matrix by (17). For the second bound the common mass of the two permutation mixtures by their affinity and expand by subadditivity of square roots. For a cross pair of permutations the relative permutation is nonidentity. Its affinity factors over cycles: a cycle of length \(l\) gives \(\operatorname{Tr}B^{2l}=\sum_i w_i^l\) by integration around an alternating polygon. One cycle has length at least two and costs \(\le J\), the others at most one. There are \(m!/2\) terms in each mixture.
+For the first integrate the signed determinant on the product of the prescribed events, once per position on each side, and use positivity of the event matrix by (17). For the second bound the common mass of the two permutation mixtures by their affinity and expand by subadditivity of square roots. For a cross pair of permutations the relative permutation is nonidentity. The affinity is the product over its cycles. Each cycle of length \(l\) gives \(\operatorname{Tr}B^{2l}=\sum_i w_i^l\) by integration around an alternating polygon. One cycle has length at least two and costs \(\le J\), the others at most one. There are \(m!/2\) terms in each mixture.
 
 Thus if \(S_m<1/2\) then \(1/J\le m!\), and the first inequality and (16) give the assertion. For example require also
 \[
@@ -1066,7 +1154,7 @@ After \(l\) steps each term contains \(k^l\) costs separated by at least \(4R_0\
 Now (37) passes to bare slices by reconstruction and the \(2me\) bound. Conversely the forward scopes fit inside disjoint slabs and use independent randomizations, so use the slab result. This proves the finite-alphabet version with the named inputs. The missing estimate concerns the output probabilities themselves.
 
 
-**PROVED • two pairs suffice if the aspect is free.** Under T\({}^+\), take a period \(u>Q\) on a cube of side \(pu\), now with *any integer* \(p\ge2\). Let \(e(u,p)\) denote any ordered cluster value of the **optimal error probability** for guessing whether the two \(Y\)'s were swapped, using the orbit readings. In particular one may use the lower limit. Then
+**PROVED • two pairs suffice if the aspect is free.** Under T, take a period \(u>Q\) on a cube of side \(pu\), now with *any integer* \(p\ge2\). Let \(e(u,p)\) denote any ordered cluster value of the **optimal error probability** for guessing whether the two \(Y\)'s were swapped, using the orbit readings. In particular one may use the lower limit. Then
 \[
              \boxed{\quad\mathcal C\quad\Longleftrightarrow\quad
                  \sup_{p,u}\ p\,e(u,p)=\infty .\quad}
@@ -1077,17 +1165,17 @@ One value \(p\,e(u,p)>C\) suffices with an absolute \(C\). Indeed \(2e=1-S_2\le 
 \[
            \sup_{p,u}\{\log p-\mathcal I(u,p)\}=\infty,
 \]
-where \(\mathcal I\) is *any* ordered limit point of the mutual information of \(X,Y\) in natural units. Again one success above an absolute constant suffices. There is no extra binned reconstruction input. For the full orbit law at cutoff, write \(\pi\) for the marginal and use \(B=\sqrt{p(x,y)}\) as in (15), here with time \(u\). Then
+where \(\mathcal I\) is *any* ordered limit point of the mutual information of \(X,Y\) in natural units. Again one success above an absolute constant suffices. There is no extra binned reconstruction input. For the full orbit law at cutoff, compare B 8050–8062 for the lower bound on a cube. Write \(\pi\) for the marginal and use \(B=\sqrt{p(x,y)}\) as in (15), here with time \(u\). Then
 \[
   \log M_a(u)\le -2\log\langle\sqrt\pi,B\sqrt\pi\rangle
      \le \mathcal I_a
      \le 2\log\operatorname{Tr} B=2\log M_a(u/2)-\log M_a(u).
 \]
-The first inequality uses the operator norm. For the next apply Jensen under the joint law to \(\sqrt{\pi(x)\pi(y)/p(x,y)}\). For the upper bound use \(p(x,y)\le B(x,x)B(y,y)\) by kernel positivity, then Jensen on \(B(x,x)/\pi(x)\) under the marginal. The trace is its diagonal integral by gluing. Use \(u/2>Q\), or T\({}^+\) throughout. Now (19) suffices, and conversely at every fixed aspect \(\mathcal I=\log r+O_p(e^{-c_p u})\) by condition 6. This shows precisely the relevant entropy is between two *distant* time slices. Neither marginal entropy nor a count of microscopic variables gives this bound.
+The first inequality uses the operator norm. For the next apply Jensen under the joint law to \(\sqrt{\pi(x)\pi(y)/p(x,y)}\). For the upper bound use \(p(x,y)\le B(x,x)B(y,y)\) by kernel positivity, then Jensen on \(B(x,x)/\pi(x)\) under the marginal. The trace is its diagonal integral by gluing. Use \(u/2>Q\) for this version. Now (19) suffices, and conversely at every fixed aspect \(\mathcal I=\log r+O_p(e^{-c_p u})\) by condition 6. This shows precisely the relevant entropy is between two *distant* time slices. Neither marginal entropy nor a count of microscopic variables gives this bound.
 
 ### Where a local Wilson estimate would suffice
 
-**PROVED • isolating the unsolved coupling range.** Use T\({}^+\) for (19). Let \(P_{n,l}(b)\) be the mean half trace of the elementary plaquette at bare coefficient \(b\), averaged over coordinate planes at one site of \((n,l,l,l)\) in steps. Use fundamental \(SU(2)\), or the same normalized real character throughout if choosing another Wilson representation. Fix \(b_0>0\) small with \(18(e^{4b_0}-1)<1\). For fixed \(u>Q\) and integer \(p>1\), round \(na\to u,\ l=pn\). Set
+**PROVED • isolating the unsolved coupling range.** Use T for (19). Let \(P_{n,l}(b)\) be the mean half trace of the elementary plaquette at bare coefficient \(b\), averaged over coordinate planes at one site of \((n,l,l,l)\) in steps. Use fundamental \(SU(2)\), or the same normalized real character throughout if choosing another Wilson representation. Fix \(b_0>0\) small with \(18(e^{4b_0}-1)<1\). For fixed \(u>Q\) and integer \(p>1\), round \(na\to u,\ l=pn\). Set
 \[
        I(u,p)=\lim_{\rm ord}2{4\choose2} n l^3
                     \int_{b_0}^{\beta_{N,P}}
@@ -1108,27 +1196,33 @@ Identify the common patch of link bases at distance below \(n/4\) from the teste
 Consequently \(I=\log R\) for the first ratio at time \(u\) on \((pu)^3\), between \(\log M(u)\) and \(2\log M(u)\). Condition 6 gives the first case. The last test of (19) gives (41) by contraposition. No sign of the integrand was assumed. The estimate for fixed strong coupling leaves the part up to the tuned coupling unresolved.
 
 
-### A logarithmic pressure test using only the ordinary heat sums
+### A pressure test averaged over scales
 
-**PROVED • a stronger endpoint.** There exists an absolute \(a_*>3/4\) such that
+**PROVED • a stronger endpoint.** There are absolute \(a_*>3/4,\ K_*<\infty\) such that, using \(x=\log s,\ A(x)=s^4p_3(s,s,s)\) in this section,
 \[
-            \limsup_{s\to\infty}(\log s)\, A(s)< a_*
-                   \quad\Longrightarrow\quad \mathcal C .          \tag{42}
+ \liminf_{X\to\infty}
+ \frac1{\log X}\int_{x_0}^X A(x)[1+K_*\min(1,A(x))]\,dx<a_*
+                  \quad\Longrightarrow\quad\mathcal C.             \tag{42}
 \]
-Here \(A=s^4p_3(s^3)\), without an opening of the last three periods. This is an equivalence by (5). Compare B 32723–32814 for the coefficient \(1/4\) in an envelope test, B 39417–39465 for the two-axis smoothing idea. No field or shift bound, or integer momentum labels, enter (42). I give details because even at \(3/4\) the first differential inequality would allow growth. The contradiction is between an inverse-volume law for the excited energies and symmetry in **four** periods.
+This is an equivalence by (5). When \(A(x)\to0\), the extra term inside the brackets is dispensable. In particular \(\limsup_{s\to\infty}(\log s)s^4p_3(s,s,s)<a_*\) suffices. Compare B 32723–32814 for a pointwise envelope with coefficient \(1/4\), B 39417–39465 for a smoothing idea. Here the finite sampling implication under T is used for one growth bound. The rest uses ordinary heat sums. The strict improvement at \(3/4\) comes from mixed fourth derivatives in the **four** periods.
 
-Put \(x=\log s,\ W=F(s;s^3),\ M=M(s;s^3),\ y_i=sE_i(s^3),\ H=\sum y_i e^{-y_i},\ h=H/M\), and use \(x\) as argument. Omit infinite entries. Suppose \(\mathcal C\) fails and on a tail \(A\le a/x,\ 3/4<a\le1\). From (4)–(11), \(M\) must tend to infinity, since \(A\to0\). In fact \(W\gtrsim x\). To see this put \(m=W e^{-a/x}\), \(z_i=e^{A-a/x-y_i}\). Then
+Put \(W=F(s;s^3),\ M=M(s;s^3),\ y_i=sE_i(s^3),\ H=\sum y_i e^{-y_i},\ h=H/M\). Omit infinite entries. As before
 \[
-    (\log W)'=4(A-h),\qquad
-    m'=(4a/x+a/x^2)m-4\sum_i z_i\log(1/z_i).
+                         (\log W)'=4(A-h).
 \]
-At the first later hit of the next half-integer strictly above \(m(x)\), \(m'\ge0\) and the entropy sum is at least \(1/4\) by the fractional-part argument in (9). This gives the asserted lower bound already at \(x\).
+Suppose \(\mathcal C\) fails. Take arbitrarily large \(X\) with the integral in (42) \(\le a\log X\), \(a\le1\). Then \(\int_{x_0}^X h\le a\log X+O(1)\) and \(W\le C X^4\) there. In \([X/2,X]\) some interval of length \(20\log X\) has \(\int(A+h)\le C(\log X)^2/X=:\eta\) by averaging. Write \(Y\) for its midpoint. On it \(W/W(Y)=1+O(\eta)\). Except in its first unit, \(A\le C\eta\) since \(e^{-4x}A\) decreases. Hence at each length with \(x\) at least four units from the ends, \(M(s/8;s^3)\le W(Y)(1+C\eta)\) by (11) applied at the shorter cube, and \(M(s;s^3)\ge W(Y)(1-C\eta)\). By (2) at \(c=1\), \(d(s)\le C W(Y)\eta,\ R_s\le C W(Y)\). If the first bound were below the fixed tolerance in (21) for \(b=2\), we could fit all required doublings in the interval, since \(\log R_s\le4\log X+O(1)\). Thus
+\[
+             \log W(Y)\ge(1-o(1))\log X .
+\]
+In particular the integral of \(h\) through \(Y\) is at most \((a-1/4+o(1))\log X\). This also proves an unweighted average test at coefficient \(1/4\) without any bound on peaks.
 
-For \(w=x^{-1/4}\), the one-axis inequalities (1) imply a.e.
+*The cost of growth.* Work by contradiction with counterexamples numbered \(n\), \(a=3/4+2^{-8n}\), \(K_*=2^{120n}\). All large-\(X\) choices can depend on \(n\) and its example. Put \(\epsilon_n=2^{-32n},\ w=2^{-8n}\). Flag unit intervals in \([x_0,Y]\) containing \(A>\epsilon_n\), and include initial and final partial intervals. Their number is at most \(C(1+2^{-56n}\log X)\), since in the preceding unit of length before a high point \(A\ge e^{-4}\epsilon_n\), with bounded overlap. Exclude the intervals and their \(20n\)-neighborhoods, calling the remainder good. Even with \(40n\)-neighborhoods the total excluded \(A\) is at most \(C 2^{-20n}\log X+O_n(1)\), using the penalty for \(A>\epsilon_n\), and counting the lengths for the rest.
+
+On good intervals (1) gives almost everywhere
 \[
-             -2y_i-Cw(1+y_i)\le y_i'\le 4y_i+Cw(1+y_i).          \tag{43}
+              -2y_i-Cw(1+y_i)\le y_i'\le 4y_i+Cw(1+y_i).          \tag{43}
 \]
-In fact use \(v=ws\), so \(s k(v)\le w^{-3} A(ws)\le Cw\) with either unchanged spectator at least \(s\). The variation of \(k\) costs at most \(k(v)/(s-v)\) per length by convexity. Thus each spatial change costs at most \((1+O(w))y_i+Cw\) per unit log change, while time contributes exactly \(y_i\). Local absolute continuity follows from the same secants in both directions. Differentiation after summation on compact intervals follows by heat domination from earlier times.
+Indeed use \(v=ws\), so \(s k(v)\le w^{-3} A(x+\log w)\le w\) with unchanged spectators at least \(s\). The variation of \(k\) costs at most \(k(v)/(s-v)\) per length by convexity. Thus each spatial change costs at most \((1+O(w))y_i+Cw\) per unit log change, while time contributes exactly \(y_i\). Local absolute continuity follows by the same secants in both directions. Differentiation after summation on compact intervals follows by heat domination from earlier times.
 
 For \(0<\delta<1/4\), define
 \[
@@ -1144,89 +1238,89 @@ Then \(1-\delta\le b_\delta\le R_\delta/M\le1\). By (43),
     (\log R_\delta)'\le (2+C\delta+Cw/\delta)h
                        -c(h_{\le\delta/2}+d_{\ge\delta}).           \tag{44}
 \]
-Indeed the derivative is the sum with weights \(e^{-y_i}\min(1,y_i/\delta)\) of \(2y_i-(y_i'+2y_i)\). The negative part of the bracketed residual costs at most \(CwH/\delta\) after weighting, and the multiplier is at most half on \(y_i\le\delta/2\).
+Indeed the derivative is the sum divided by \(R_\delta\) with weights \(e^{-y_i}\min(1,y_i/\delta)\) of \(2y_i-(y_i'+2y_i)\). The negative part of the bracketed residual costs at most \(CwH/\delta\) after weighting, and the multiplier is at most half on \(y_i\le\delta/2\).
 
-Use averages \((\log X)^{-1}\int_{x_0}^X\) for any sufficiently late \(x_0\). The upper limit of the average of \(h\) is \(\le a-1/4\) by \(\log W\). That of \(w h\) is zero by cutting at a large fixed point. Since \(R_\delta\gtrsim x\), (44) gives lower limit at least \(1/2\) for the average of \(h\) by letting \(\delta\to0\). Consequently
+Integrate this bound on each good component, using \(|\log W-\log R_\delta|\le\epsilon_n+2\delta\) at its ends. On excluded intervals just use \((\log W)'\le4A\). Hence for \(\delta=\delta_j=2^{-4j},\ 1\le j\le n\), the growth bound and the integral of \(h\) above imply
 \[
- \limsup_{X\to\infty}\frac1{\log X}
-  \int_{x_0}^X(a/x-A+h_{\le\delta/2}+d_{\ge\delta})\,dx
-                    \le C(a-3/4+\delta).                           \tag{45}
+ \limsup_{X\to\infty}
+   \frac1{\log X}\int_{\rm good}(h_{\le\delta/2}+d_{\ge\delta})\,dx
+                    \le C(2^{-4n}+\delta).                         \tag{45}
 \]
-Already this excludes any coefficient below \(3/4\), by running the same bounds with such an envelope (or using its better bound on the average of \(h\)).
+All upper limits use the selected \(X\)'s. The integral of \(A\) through \(Y\) is at least \((1/4-o(1))\log X\) by the log derivative, even after dropping the larger excluded sets up to \(C2^{-20n}\log X\).
 
-
-*Excluding approach to saturation.* Otherwise there are counterexamples with \(a=a_n=3/4+2^{-8n}\) on their respective tails. Choose \(x_n\to\infty\) on those tails. Write \(\mathcal N_n=W(x_n)/x_n\). We can arrange on each \(|t|\le K\), with all functions evaluated at \(x_n+t\),
+*Excluding approach to equality.* Choose centers \(x_n\to\infty\) with \(|t|\le n\) contained in good intervals for \(x=x_n+t\). Set \(z_n=\int_{-1}^1 A(x_n+t)\,dt\). We may require \(0<z_n\le2\epsilon_n\) and
 \[
  \begin{split}
-  x_n A&\to3/4\text{ in }L^1,\qquad
-   x_n\!\int_{-K}^K h\,dt\le C_K,\qquad x_n h(x_n)\le C,\\
-  x_n\!\int_{-K}^K d_{\ge\delta}\,dt&\to0\quad(\delta>0),\qquad
-   \lim_{\delta\downarrow0}\limsup_n x_n\!\int_{-K}^K h_{\le\delta}\,dt=0 .
- \end{split}                                                       \tag{46}
+ &h(x_n)+\int_{-n}^n e^{-|t|}\left(A+h+2^n d_{\ge\delta_n}
+                +\sum_{j=1}^n 2^j h_{\le\delta_j/2}\right)(x_n+t)\,dt\\
+ &\hspace{45mm}\le C z_n .                                         \tag{46}
+ \end{split}
 \]
-Indeed average centers \(x\) with weight \(dx/(x\log X)\) on \([2x_0+2n,X]\). Include \(x h(x)\) and the integrals in \(|t|\le n\) with weight \(x e^{-|t|}dt\) of
-\[
- h+2^n\big[a_n/(x+t)-A+d_{\ge\delta_n}\big]
-           +\sum_{j=1}^n 2^j h_{\le\delta_j/2},
-                         \qquad \delta_j=2^{-4j}.
-\]
-By (45) and Fubini the upper average is bounded absolutely, for each \(n\) as \(X\to\infty\). A center with bounded total gives (46).
+Indeed integrate the left side over all eligible centers, restricting also to \(x_n\ge n+x_0\). It costs \(O(\log X)\) by (45) and Fubini. The integral of the right side without \(C\) is at least \(c\log X\) by including all points outside the larger excluded sets, for large \(n,X\).
 
-In particular \(W(x_n+t)/W(x_n)=1+O_K(1/x_n)\) by its log derivative, and the same holds for \(M(x_n+t)/W(x_n)\). Hence \((W-M)/\mathcal N_n\to3/4\) in local \(L^1\). We claim
+Write \(s_n=e^{x_n},\ {\cal N}_n=W(x_n)z_n\). On bounded \(t\)-intervals \(A=O_K(z_n)\) by monotonicity of \(e^{-4x}A\) and (46), and both \(W,M\) at \(x_n+t\) are \(W(x_n)(1+O_K(z_n))\). Pass to local weak limits
 \[
-        H/\mathcal N_n \ \rightharpoonup\ 1/2,\qquad
-        (W(x_n+t)-W(x_n))/\mathcal N_n\longrightarrow t.             \tag{47}
+    A/z_n\to A_*,\qquad H/{\cal N}_n\to H_*,\qquad
+    (W-W(x_n))/{\cal N}_n\to W_* .
 \]
-The weak limit is of local measures in \(t\). Pass to a subsequence with such a limit \(H_*\), possible by (46). In distributions \(W'/\mathcal N_n\to3-4H_*\). On the other hand
+The first limit has locally bounded density and integral one on \([-1,1]\). The first two are integrable against \(e^{-|t|}\) by (46), initially as measures. We have in distributions
 \[
+        W_*'=4(A_*-H_*),\qquad (W_*-A_*)'=2H_* .                   \tag{47}
+\]
+For the second assertion note \((W-M)/{\cal N}_n\to A_*\) and
+\[
+ \begin{split}
  0\le R_\delta-b_\delta M
-       \le C\sum_i e^{-y_i}\min(y_i,\delta)
-       \le C M(h_{\le\sqrt\delta}+\sqrt\delta\,h).
+       &\le C\sum_i e^{-y_i}\min(y_i,\delta)
+        \le C M(h_{\le\sqrt\delta}+\sqrt\delta\,h),\\
+ |R_\delta'-2H|&\le C M(d_{\ge\delta}+h_{\le\delta}+w h/\delta).
+ \end{split}
 \]
-The first bound follows by translating the integral in \(f_\delta\). Also
-\[
-        |R_\delta'-2H|
-         \le C M(d_{\ge\delta}+ h_{\le\delta}+w h/\delta).
-\]
-This follows by the derivative formula above, using (43) below \(\delta\). Divide by \(\mathcal N_n\), take local integrals, then take \(n\to\infty\) in upper limit and \(\delta\downarrow0\). These estimates identify \(2H_*\) with the same distributional derivative \(3-4H_*\), since the limit of \((W-M)/\mathcal N_n\) is constant. Thus \(H_*=1/2\). Integration of \(W'\) gives (47), locally uniformly since the limiting positive measures have no atoms.
+The first bound follows by translating the defining integral, the other by the derivative formula and (43). Divide by \({\cal N}_n\), test locally, take \(n\to\infty\) then \(\delta\downarrow0\), using (46) and \(b_\delta\to1\). This proves (47).
 
-The energy moment in (47) cannot escape to infinity. Use a smooth nondecreasing cutoff \(\chi(y)\), zero below \(R\ge1\), one above \(2R\), \(\chi'\le C/R\). Then
+No first energy moment escapes to zero by (46). For infinity use a smooth nondecreasing cutoff \(\chi(y)\), zero below \(R\ge1\), one above \(2R\), \(\chi'\le C/R\). Then
 \[
  \left|\left(\sum_i e^{-y_i}\chi(y_i)\right)'
              -2\sum_i y_i e^{-y_i}\chi(y_i)\right|
                          \le C H/R+C M d_{\ge R}.
 \]
-The undifferentiated sum is at most \(H/R\). Integrate against a smooth time cutoff equal to one on the chosen compact interval. This gives \(O_K(1/R)\) in upper limit for the time-integrated normalized tail, as required. Escape to zero was excluded in (46).
+The undifferentiated sum is at most \(H/R\). Test against a nonnegative smooth time cutoff equal to one on the chosen compact interval. This gives \(O_K(1/R)\) in upper limit for the time-integrated normalized tail.
 
-Extract a vague limit \(\nu\) on \((0,\infty)\) of \(\mathcal N_n^{-1}\sum_i\delta_{y_i(x_n)}\), using the point bound for \(h\). On every compact range of positive energies and \(|t|\le K\), the spectrum is transported by \(y\mapsto e^{-2t}y\) in this limit. Indeed any position meeting that range stays in a larger compact range in \((0,\infty)\) throughout the time window by (43). Over all such positions the sum divided by \(\mathcal N_n\) of the maximum errors in this transport tends to zero, by integrating \(|y_i'+2y_i|\) with the bounded integrating factor and using (46). This proves the assertion on compactly supported Lipschitz tests. By both tail controls and (47),
+Extract a vague limit \(\nu\) on \((0,\infty)\) of \({\cal N}_n^{-1}\sum_i\delta_{y_i(x_n)}\), using the point bound in (46). On compact positive energy ranges and \(|t|\le K\), the spectrum is transported by \(y\mapsto e^{-2t}y\) in this limit. Indeed any position meeting the range stays in a larger compact range in \((0,\infty)\) throughout the time window by (43). Over all such positions the sum divided by \({\cal N}_n\) of the maximum errors in this transport tends to zero, by integrating \(|y_i'+2y_i|\) with the bounded integrating factor, using (46). This proves transport on compactly supported Lipschitz tests. By the two tail controls,
 \[
-                 \int z a e^{-za}\,d\nu(a)=1/2,\qquad z=e^{-2t}.
+       H_*(t)=g(-2t),\qquad
+       g(z)=\int e^z a\,\exp(-e^z a)\,d\nu(a).
 \]
-This holds first for almost every \(t\), then for all \(z>0\) by domination from any smaller admissible positive \(z\). Thus \(\nu(da)=da/(2a)\) by Laplace uniqueness (use the moments of \(e^{-a}\) under the finite measure \(ae^{-a}d\nu\)).
+The integral is finite almost everywhere, hence finite and smooth everywhere by domination from any smaller admissible \(z\). In particular (47) gives a continuous \(W_*\) with \(W_*(0)=0\), since convergence of the integrated derivatives is locally uniform when the positive limiting measures have no atoms.
 
-
-Write \(s_n=e^{x_n}\), and use fixed positive shape arguments \(l_0,l_1,l_2,l_3\). In the list for \((s_n l_1,s_n l_2,s_n l_3)\), the scaled energies \(s_n E_i\) are, in the same summed-error sense on compact energy ranges,
+Use fixed shape arguments \(l_0,l_1,l_2,l_3>0\). In the list for \((s_n l_1,s_n l_2,s_n l_3)\), the scaled energies \(s_n E_i\) are, in the same summed-error sense on compact positive energy ranges,
 \[
-                      y_i(x_n)/(l_1l_2l_3).
+                       y_i(x_n)/(l_1l_2l_3).
 \]
-Indeed bracket the three lengths by the two cubes at \(x_n\pm K\) and use (1) with \(v=s_n x_n^{-1/4}\). The additive errors per position in scaled units are \(O_K(x_n^{-1/4})\), as in (43). The lower bound from the small cube divides \(e^K y_i(x_n-K)\) by \(e^{3K}l_1l_2l_3+o(1)\). The upper bound from the large cube multiplies \(e^{-K}y_i(x_n+K)\) by \(e^{3K}/(l_1l_2l_3)+o(1)\). Both agree by the transport just proved. The two-sided comparison ensures that positions in either compact test range stay in larger compact ranges, and their number is \(O_K(\mathcal N_n)\) for each such range. In particular the vague limit on this section is again \(da/(2a)\), invariant under multiplication by positive constants.
+Indeed bracket the lengths by cubes at \(x_n\pm K\) and use (1) with \(v=s_n w\). The errors per position in scaled units from the additive terms are \(O_K(w)\) as in (43). The lower bound from the small cube divides \(e^K y_i(x_n-K)\) by \(e^{3K}l_1l_2l_3+o(1)\). The upper bound from the large cube multiplies \(e^{-K}y_i(x_n+K)\) by \(e^{3K}/(l_1l_2l_3)+o(1)\). Both agree by transport. Two-sided comparison ensures that positions in either compact test range stay in larger compact ranges, and their number is \(O_K({\cal N}_n)\) there.
 
 Consider the symmetric functions
 \[
-       B_n({\bf l})=\frac{F(s_n{\bf l})-W(x_n)}{\mathcal N_n}
+       B_n({\bf l})=\frac{F(s_n{\bf l})-W(x_n)}{{\cal N}_n}.
 \]
-in **four** arguments. They are bounded on compact shape ranges. Indeed on such ranges \(s_n\beta\le C_K/x_n\) by monotonicity of \(p_3\) and the envelope. Thus lengthening any period increases the log mass by at most \(C_K/x_n\). Compare both ways using the bounding cubes and (47). Separate convexity gives equicontinuity by secants. Pass to a locally uniform limit \(B\). Its second partial in \(l_0\) is
+On compact shape ranges \(s_n\beta\le C_K z_n\) by monotonicity of \(p_3\) and the local bound on \(A\). Thus lengthening any period increases the log mass by at most \(C_K z_n\). Comparing to the two bounding cubes gives local boundedness of \(B_n\). Separate convexity gives equicontinuity by secants. Pass to a locally uniform limit \(B\). In each coordinate
 \[
-        \int_0^\infty a^2 e^{-l_0 a}\frac{da}{2a}=\frac1{2l_0^2}.
+ l_i^2\partial_i^2 B=f(v_i),\qquad
+ v_i=\log\frac{l_i}{\prod_{j\ne i}l_j},\qquad
+ f(z)=\int(e^z a)^2\exp(-e^z a)\,d\nu(a).
 \]
-For detail, the first derivative of \(B_n\) is locally bounded by secants. Its formula and \(s_n\beta=O_K(1/x_n)\) bound \(\mathcal N_n^{-1}\sum_i s_n E_i\, e^{-l_0 s_n E_i}\) locally. This controls the small-energy end of the second derivative by \(O_K(\delta)\) below \(\delta\), and controls its tail by using \(l_0/2\). Restoring the top exponent in the second derivative changes it by \(o(1)\) using the same bounds and the total normalized mass \(O_K(x_n)\). This proves the assertion by vague convergence and bounded convergence for distributional derivatives.
+Indeed the first partials are locally bounded by secants. Their formula and \(s_n\beta=O_K(z_n)\) bound \({\cal N}_n^{-1}\sum_i s_n E_i e^{-l_0 s_n E_i}\) locally. This controls the small-energy end of the second derivative by \(O_K(\delta)\) below \(\delta\), and controls its tail by using \(l_0/2\). Restoring the top exponent in the second derivative changes it by \(o(1)\) using those bounds and total normalized mass \(O_K(1/z_n)\). This proves the claim by vague convergence and bounded convergence for distributional derivatives.
 
-Consequently \(B+\frac12\sum_{j=0}^3\log l_j\) is affine in each variable separately, hence a polynomial by successive two-point interpolation. On the diagonal \(l_j=e^t\) it equals \(3t\) by (47). No polynomial in \(e^t\) can do this. This contradiction proves (42).
+Now \(l_i^2\partial_i^2\) and \(l_j^2\partial_j^2\) commute for distinct coordinates. They are the second minus the first derivatives in log coordinates. Hence
+\[
+                   (f''+f')(v_i)=(f''+f')(v_j).
+\]
+The two arguments vary independently, since the two rows of their linear map in log lengths are independent in four dimensions. Thus \(f(z)=a z+b+c e^{-z}\). Since \(g'=g-f\), we have \(g(z)=a(z+1)+b+(c/2)e^{-z}+d e^z\). Nonnegativity and integrability of \(g(-2t)\) against \(e^{-|t|}\) force \(c=d=a=0\). Then (47) and the same integrability give \(A_*=3b/2,\ W_*=2bt,\ b>0\). But \(B+b\sum_j\log l_j\) is separately affine, hence polynomial by successive two-point interpolation. On the diagonal \(l_j=e^t\) it equals \(6bt\). No polynomial in \(e^t\) does this. The contradiction proves (42).
 
 
 ### A nonnegative single-link test at the actual \(SU(2)\) coupling
 
-**PROVED • another form of the first missing estimate.** This version uses T\({}^+\) and just one Wilson law per cutoff. There is no integral over other bare couplings, sign cancellation or optimization over a class of loop functions. The observable is local. Its **conditioning is not local**. The orbit or binned approximation input of (39) is unnecessary.
+**PROVED • another form of the first missing estimate.** This version uses T with \(u>2Q\) and just one Wilson law per cutoff. There is no integral over other bare couplings, sign cancellation or optimization over a class of loop functions. The observable is local. Its **conditioning is not local**. The orbit or binned approximation input of (39) is unnecessary.
 
 Use time \(u\), spatial side \(pu\), integer \(p\ge2\), step counts \(n,l=pn\) as in (40), \(n\) even. Denote the opposite slices by \(X,Y\). Order the positive spatial links of \(X\) as follows, once for all \(l\).
 
@@ -1290,3 +1384,599 @@ Here are details of the heat facts and the error at the upper end. The frame is 
 
 In particular neither exact gauge independence of the tree nor loss of information along the winding lines gives the required bound on the **other** \(2l^3-2\) conditional contributions. The unresolved estimate concerns the integrated squared change of the conditional mean under revealing a distant slice, on the scale \(1/l^3\) per link.
 
+
+**PROVED • a smaller interval in (48).** One can use just
+\[
+                  (1+\log l)^{-5}\le v\le\log(1+\log l)             \tag{50}
+\]
+without changing either ordered limit. Even a fixed sufficiently large upper endpoint works for an equivalence if a fixed multiplicative loss in (49) is allowed. This uses the size of the **whole** mutual information at that fixed physical shape, so the number of links need not multiply the relative losses.
+
+For the upper end, the heat channel for large \(v\) is a mixture of a Haar replacement and a channel of weight at most \(C e^{-3v}\), by the uniform kernel estimate. Hence each remaining information is at most \(C e^{-3v}\) times its value at zero by the log-sum inequality applied to this mixture and to the channel. The sum of the initial informations is bounded for fixed \(u,p\) by the mutual information estimate. For the lower end, put \(F=f_v,\ G=g_v,\ J=(F-G)/\sqrt{F+G}\), \(D_0=\int F\log(F/G)\). Uniformly over the evidence and \(v\ge0\),
+\[
+             \int F|D\log F-D\log G|^2
+                   \le C(1+\log l)^4 D_0 + O(l^{-8}).              \tag{51}
+\]
+Indeed each density is a positive mixture of single-link conditional densities, also after heat smoothing by random translations. Each component is the exponential of a sum of six character terms times \(\beta\), normalized. Along any of the three one-parameter circles of period \(2\pi\), its ratio to its real value at an imaginary increment of modulus at most \(c/(1+\beta)\) differs from one by less than \(1/4\) for small fixed \(c\). This follows by integrating the derivative of the exponent on the complex segment, bounded there by \(C\beta\) by the matrix exponential and unitarity of all real matrices in the products. The same ratio bound holds for a mixture. Thus \(J\) extends holomorphically along that circle to this strip with squared modulus at most \(C(F+G)\) evaluated at the real part. Its real directional derivative can be estimated in Haar \(L^2\) by taking Fourier series on the circle through each point. At height \(\pm c/(2+2\beta)\) Parseval and invariance bound the sum of the integrated squared coefficients weighted by \(e^{c|j|/(1+\beta)}\) by an absolute constant. The derivative therefore has squared norm at most
+\[
+                  m^2 \|J\|_2^2+C(1+\beta)^2 e^{-c m/(2+2\beta)}
+\]
+by splitting at \(m\). Use \(m=\lceil C_0(1+\beta)(1+\log l)\rceil\) for large \(C_0\), and \(\beta=O(\log l)\).
+
+Now \(\|J\|_2^2\le2\int(\sqrt F-\sqrt G)^2\le 2D_0\) by Jensen. The integrand in (51) is at most \(C(|DJ|^2+\beta^2 J^2)\). On \(F\ge G/2\) differentiate \(F-G=J\sqrt{F+G}\) and use both log derivative bounds \(C\beta\). On the remainder \(J^2\ge c F\) suffices. This proves (51). Since each smoothed divergence is no larger than its initial value, integrating up to the lower endpoint of (50) costs at most \(C/(1+\log l)\) times the total initial information plus \(o(1)\). This proves the truncation. It also allows an arbitrary real sequence of sufficiently fine cutoff refinements for the noise prescription, with the original physical order of limits unchanged.
+
+
+**PROVED • one prescribed site and direction.** An equivalent prescription in (48) takes \(e\) to be the link from the origin in direction 1, multiplies by \(3l^3\) instead of \(b_l\), and uses
+\[
+   P=(\lambda,S,(U_d)_{d\in S}),\qquad
+   \lambda\text{ uniform on }[0,1],\qquad
+   S\subseteq X\setminus\{e\}\text{ by independent inclusion at rate }\lambda .
+\]
+Here the set difference refers to links. The randomness in \(P\) is independent of the Wilson field before recording the values. Indeed give all links independent uniform priorities and expand the chain rule in their order. Given the priority of one link, the earlier set has exactly this distribution. All terms agree after averaging by translation and permutation of axes. This proves (49), (50) for the new prescription without needing any tree removal.
+
+In this version even the region \(\lambda\le l^{-3/4}/\log l\) contributes \(o(1)\). To check this, if the endpoints are in different pinned components and either component is a tree, gauges preserving all pins can act arbitrarily at that endpoint, transported along the tree. This makes the link Haar even given \(Y\). Otherwise the endpoints are joined by a path of at least three pinned edges, or both components contain a cycle. For large \(l\) either requires a connected set of three pinned edges touching a prescribed endpoint. There are only a bounded number of such sets by bounded degree. Conditional information is bounded by \(C\beta\) by the log range of the conditional link densities. Thus at inclusion rate \(\lambda\) the mean information costs \(O(\beta\lambda^3)\), giving the stated estimate upon integration. One cannot simply discard all disconnected endpoints, since cycles within the two components can constrain both gauge rotations. The estimate only removes a shrinking range of pin densities.
+
+
+### A bounded binary observable, with no assumptions on the reference history
+
+**PROVED • the same missing estimate in finite alphabets at the bare cutoff.** In (49) one can replace \(L_{\rm loc}\) by
+\[
+   \lim_{\rm ord} N_l^2\,{\mathbb E}\,
+         D\big(P_{ij}\,\big\|\,(P_{ij})_1\otimes(P_{ij})_2\big),
+           \qquad N_l=\lceil C l^3\rceil .                           \tag{52}
+\]
+Here the integrand is in \([0,\log 2]\). Take two strings of \(N_l\) bits from **three time slices each** in the Wilson law at the actual coefficients. Choose \(i,j\) uniformly and independently. \(P_{ij}\) is the \(2\)-by-\(2\) table of the two bits given their indices and both strictly earlier strings of bits, with its two marginals on the right. Use the ordinary finite relative entropy in nats. The string construction below is explicit and independent of the unknown rank. Its length grows with the cutoff, unlike (39). It uses no cancellation of large terms, continuous conditioning values, heat flow, or data about the law to generate its symbols. The prediction probabilities in (52) do require the law.
+
+**Construction.** Take the central slice and each immediate neighbor. Gauge fix its spatial tree as in (48), and both sets of intervening temporal links to identity. Use only these local changes, independently in the two disjoint slabs. These links are a forest, with the included trees rooted on the central slices. The values on any such forest can be set to identity for computing the other, transformed links in law. Indeed sample the old forest links as Haar parameters, and use left and right multiplication on the other links with these parameters fixed. The action in the new variables is independent of them.
+
+Use \(q(g)=1-\operatorname{ReTr}(g)/2\) for the fundamental representation. For another fixed faithful realization take its corresponding loss. In either case \(q(g)\) is comparable with \(|g-1|^2\) in quaternion coordinates, by injectivity, the positive quadratic term at the identity and compactness. Each temporal plaquette in the two gaps now has weight
+\[
+                 k(v,w)=e^{-\beta q(vw^{-1})}
+\]
+for two corresponding spatial links. For \(\beta\ge1\) take nested cubical partitions of the four quaternion coordinates with initial mesh \(1/\lceil\sqrt\beta\rceil\), halving thereafter, with deterministic boundary conventions. Let \(m_j(v,w)\) be the infimum of \(k\) in the pair of cells of level \(j=0,1,\ldots\), with \(m_{-1}=0\). Draw the level \(j\) with probability \((m_j-m_{j-1})/k(v,w)\), independently over these plaquettes conditional on the links. These are probabilities by continuity. Record \(j\) and both cells there. This gives one string of symbols per slab.
+
+Given the full two strings, the central slices can be sampled by **separate** kernels. Multiplying the probabilities into the action replaces each temporal plaquette weight by a constant times the two cell indicators. Thus each central slice has only its own spatial action restricted to the indicated cells and its fixed tree. There are no omitted factors involving its links. This also proves that one such kernel, given just its own string, works in the presence of arbitrary evidence in the opposite slab outside it. Restore independent random site gauges for full slice laws. Averaging over them gives precisely the original joint distribution by gauge invariance, since the tree prescriptions depend on the original central slice alone.
+
+**Length bound.** The following estimates use constants independent of \(l\) for each fixed representation. In the full torus with \(V_4=nl^3\) sites,
+\[
+                         \log[Z(\beta/2)/Z(\beta)]\le C V_4 .
+\]
+To see this extend the tree order in (48) by one more coordinate. Start on a three-dimensional hyperplane, add the nonwrapping links of the new coordinate everywhere to the tree, and include the extra winding circle at the origin. Propagate the old directions over successive layers, then the new wrapping links over a spanning tree of the transverse grid. After gauge fixing, each of the \(3V_4+1-4\) links after the four extra links completes one distinct face. For an upper bound retain only those faces and integrate the links in reverse order, at cost at most \(C\beta^{-3/2}\) apiece at \(\beta/2\), by the quadratic comparison. For a lower bound restrict all \(3V_4+1\) non-tree links to a ball of radius \(1/\sqrt\beta\), paying at most a constant in the exponent per face, and using Haar mass \(\ge c\beta^{-3/2}\) per link. The unmatched powers cost \(O(\log\beta)\) in the log, harmless by M.
+
+Let \(A_h\) be \(\beta\) times the temporal face losses of one step and the two half spatial sums on its boundaries. Then
+\[
+        {\mathbb E}e^{A_h/2}
+          =\frac{\operatorname{Tr}(T_{\beta/2} T_\beta^{n-1})}
+                    {\operatorname{Tr}T_\beta^n}
+          \le (Z(\beta/2)/Z(\beta))^{1/n}\le e^{C l^3}
+\]
+by trace Hölder. Thus the sum of the two step actions is \(\le C' l^3\) except with probability \(O(e^{-c l^3})\).
+
+Encode the coarse cells first. The tree is fixed and the three extra cells cost \(O(1+\log\beta)\) bits. Predict each other central cell by completing its prescribed plaquette with the earlier cell representatives, and each neighboring cell by the corresponding central representative. Round predictions on the ambient coordinate grid. The integer corrections in four coordinates are bounded in absolute value by \(C(1+\sqrt{\beta q_f})\) for the corresponding face loss \(q_f\), by invariance of distance under multiplication and the triangle inequality. Encoding signs and unary magnitudes therefore costs \(O(l^3)\) bits on the indicated action event. The faces used have bounded multiplicity. For each draw then record the level in unary and the cell refinements in \(8j\) bits. Conditionally,
+\[
+  {\mathbb P}(\text{level}>j\mid v,w)
+       \le C 2^{-j}(1+\sqrt{\beta q(vw^{-1})}) .
+\]
+Indeed \(q\) has derivative bounded by \(C\sqrt q\) by smoothness and the quadratic comparison, so the right side bounds the oscillation of \(\log k\) on the cell pair. This tail bounds the conditional exponential moment at a small positive parameter by \(C(1+\sqrt{\beta q})\). Multiply over draws and use the action bound again to get a total length \(\le C l^3\) except with probability \(O(e^{-c l^3})\), increasing \(C\). Reserve a failure flag and pad to \(N_l\) bits. The order, format and grids are known, so the encoding is invertible on success.
+
+**Information check.** The following gives equality with (48) to \(o(1)\), for fixed \(u,p\). It is useful since TV approximation without an entropy estimate would be insufficient. Read the joint law of the two full slabs before the local changes, with end slices \(x_0,x_1\) and \(y_0,y_1\). Interiors use independent bridges given the ends. With top-normalized transfer take \(L\) its two-step power and \(G\) its \((n/2-2)\)-step power. Set
+\[
+   w(x)=\sqrt{G(x,x)},\quad
+   r(x)=G^{1/2}(x,\cdot)/w(x),\quad
+   \rho(dx_0,dx_1)=c_0^{-1} L(x_0,x_1)w(x_0)w(x_1)\,dx_0 dx_1 .
+\]
+The rows are unit vectors by gluing. One may round \(n\) to a multiple of four. By Cauchy–Schwarz and contraction,
+\[
+    \operatorname{Tr} LG\le c_0\le\operatorname{Tr}G,\qquad
+    \mathbb E_\rho\|r(x_0)-r(x_1)\|^2
+                     =2(1-\operatorname{Tr}LG/c_0)=o(1),
+\]
+since both bounding traces tend to \(M(u/2)\). The joint density relative to \(\rho\otimes\rho\), extending by the same independent bridges, is
+\[
+     (c_0^2/M_a(u))\,\langle r(x_1),r(y_0)\rangle
+                           \langle r(y_1),r(x_0)\rangle .
+\]
+It is bounded by a constant \(C_{u,p}\) and within \(o(1)\) in reference \(L^1\) of a function of \(x_0,y_0\) alone, by replacing the two last endpoints by the first ones in the rows. Thus it differs from its conditional mean given \(x_0,y_0\) by \(o(1)\) in that norm. The same holds for either marginal using the corresponding first endpoint. Since \(z\log z\) is uniformly continuous on this bounded interval, subtracting both marginal divergences from joint divergence proves that the slab information differs from that of the two first endpoints by \(o(1)\). This last information equals that of the two central slices by translation.
+
+Hence the string information is at most the slice information plus \(o(1)\) by data processing, which follows by conditional Jensen for relative entropy. For the reverse bound decode separately, returning an erasure on failure. This gives exactly the joint law of the slices erased on those events by the factorization above. Each erasure of probability \(e\) loses at most \(e\log(C_{u,p}/e)\) in information. Indeed add the erased variable back alongside the decoded one and use the chain rule. Its conditional cost vanishes on success. On failure the conditional joint law with the other observation is dominated by \(C_{u,p}/e\) times a product, by the slab density bound, also after separate channels including the independent randomizations. Its information is bounded by the divergence from that product. This gives the reverse bound. Applying the chain rule to each of the two finite strings proves (52).
+
+The same construction works in (37) instead of the two slices. One direction follows by decoding with vanishing TV error, the other by the slab result there. Thus the finite strings retain the unsolved question even for the fixed-aspect parity experiment. In (52) the unresolved part is an upper bound, for suitable \(u,p\), on the **mean** information of a single pair of bits with both prefixes given, on the scale \((\log p)/l^6\). A bound on the memory required for the strings does not supply it.
+
+### A consequence for the bulk pressure with just one compact direction
+
+**PROVED • the thermal exponent.** Still assume success of the test. Put \(f(t)=t p_1(t)\), now opening **all** spatial periods. There is a limit
+\[
+             m_{\rm th}=\lim_{t\to\infty}-t^{-1}\log f(t),
+             \qquad \Delta/2\le m_{\rm th}\le\Delta.                \tag{53}
+\]
+It equals \(\Delta\) if \(r=1\). Equality at the **lower** end occurs exactly when \(\Delta\) is in the support of \(\nu_2\) of (35). There is also a formula without spectral test functions. On sections of volume \(V=L^3=e^{\lambda t}\), \(0<\lambda<m_{\rm th}\),
+\[
+    \lim_{t\to\infty}\frac{\log U_r(t;L^3)}{t}
+                =\max\{\lambda-\Delta,\,2\lambda-2m_{\rm th}\}.     \tag{54}
+\]
+For \(\lambda>m_{\rm th}\) one has \(\log M(t;L^3)\sim V f(t)\). All statements are on the limiting heat lists. In particular no rate of return on boxes growing during refinement is required.
+
+*Uniformity with a fixed compact direction.* Keep \(t\) as spectator. Take the other two spatial lengths \(b,c\ge t\). Uniformly at large \(t\),
+\[
+ \begin{split}
+       E_{r+1}(t,b,c)&\ge c_1>0,\qquad
+       M(\max(b,c)/p;t,b,c)\le r+1,\\
+       0\le p_3(t,b,c)-p_1(t)&\le C e^{-c_2\min(b,c)}
+                                        \qquad(b,c\ge2t).          \tag{55}
+ \end{split}
+\]
+Here \(p\) is the large fixed prime in (20). Start there with \(n=t,\ w=t/p\), \(b,c\in[n,Rn]\), and \(D=c_3 w\), using (5), (31) and stationarity. Apply the exact-node induction to the two varying sides only, then raise time by the third factor \(k\) by powers before restricting both sides to \([k^3 n,k^3 Rn]\). Neither step needs to move the fixed spectator. At any round one can freeze another spectator in the starting interval and continue with just one active direction as after (28). In all cases \(D/w\ge c_4>0\) by the same geometric sum. Thus to cover \(b\le c\) take the round with \(n\le b< k^3 n\), freeze \(b\) and continue to \(c\). The final induction time is \(\le c/p\). This proves the first line, and gives the same positive lower bound up to constants for every nonzero active residue on \(Y\ge n\) with that pair of spectators.
+
+For \(d\ge2t\) use a round with \(n\le d/2< k^3 n\). For spectators \(t,b\), \(d\le b\le2d\), the starting interval through \(Rn\) includes all these \(b\)'s, taking \(R\ge4k^3\). Repeat the bin proof after (28) on \([n,2n]\) with \(c_4\mu\) there replaced by the fixed active gap. It needs \(M(n/p;u,b,t)\) and \(M(n/p;p u,b,t)\) for \(n\le u\le2n\), supplied by the round. This gives \(k(d;t,b)\le k(2n;t,b)\le C e^{-c_2 d}\), decreasing \(c_2\). As in (12), \(p_2(t,d)-p_1(t)\) is bounded by a constant times \(p_2(t,d)-p_2(t,2d)\), in turn bounded by \(p_3(t,d,2d)-p_2(t,2d)\). Add \(p_3(t,d,d)-p_2(t,d)\), then use density monotonicity. This proves (55).
+
+Read \(F(t;L^3)\) in a long direction. Equations (55) and (34) give
+\[
+ -C e^{-cL}\le \log M(t;L^3)-V f(t)\le\log r+C e^{-cL}
+                                                        \quad(L\ge2t),
+\]
+by powers from \(L/p\) in the long reading. Also at \(L=K t\) for sufficiently large fixed \(K\), \(F(t;L^3)-r\ge c t^{3/2}e^{-\Delta t}/(\log t)^3\) by (33), with exponentially smaller band error. Comparing with the long reading gives
+\[
+       c\,t^{-3/2}(\log t)^{-3}e^{-\Delta t}\le f(t)
+                              \le A(t)/t^3.
+\]
+Thus \(m=\liminf(-\log f)/t\) is in the range asserted, already giving (53) for \(m=\Delta\).
+
+*Two terms before the crossover.* For \(L\ge 2K t,\ V=L^3\le e^{2\Delta t},\ V f(t)=o(1)\) we have, at large \(t\),
+\[
+  c\,[t^{-C}V e^{-\Delta t}+V^2 f(t)^2]
+         \le U_r(t;L^3)\le
+  C\,[t^C V e^{-\Delta t}+V^2 f(t)^2] .                           \tag{56}
+\]
+Here is a proof controlling the errors in such long boxes. Let \(Y=K t\), \(y,b,c\in[Y,L]\), \(v=ybc\). On these boxes, even allowing one length down to \(Y/2\), \(F(t;y,b,c)\) is bounded by a constant. Read the longest of \(y,b,c\), using (55) for the count and the top, since \(v f(t)=o(1)\). Thus in the reading at time \(y\) the tail beyond \(r\) is \(O(e^{-c' y})\) by (55) from time \(y/2\). In the reading at time \(t\) the band differs from \(r\) by \(O(e^{-c'Y})\), using the square estimate on growing boxes in the proof of (33) at the minimum long length. Take \(K\) sufficiently large that \(L\) is in that range and all these errors are \(\le e^{-10\Delta t}\), also for \(v\) times the pressure error in (55). In particular \(F-r\ge-e^{-10\Delta t}\) and \(F-r=U_r(t;y,b,c)+O(e^{-9\Delta t})\).
+
+Read in \(y\) again. Every band exponent times \(y\) is bounded above by \(v f(t)+e^{-10\Delta t}\) by (55). It is bounded below by \(-C(v f(t)+e^{-10\Delta t})\) since the full sum is \(\ge r-e^{-10\Delta t}\), the tail negligible, and \(r\) fixed. So the band excess is linear in \(y\) up to \(O(v^2 f(t)^2+e^{-9\Delta t})\). Its linear part bounds the excess from below by convexity. Lengthen one side at a time from \(Y\) to \(L\), using the lower bound for the linear approximation at the old endpoint and the upper bound at the new one. The multiplicative cost is \(L/Y\) in each side. Each quadratic error carried to the final box costs \(O(V^2 f(t)^2)\). This proves the upper bound from (31) and (30).
+
+For the first lower term, the band has value \(r\) at zero and is convex in the lengthened variable. Thus its excess at \(L\) is at least \(L/Y\) times its excess at \(Y\). Start with the fixed-aspect lower bound above and enlarge successively, subtracting the negligible tails each time. For the second lower term the band excess at \(L\) minus twice that at \(L/2\) is
+\(\sum_{i\le r}(e^{L\alpha_i(t,L,L)/2}-1)^2\ge V^2 f(t)^2/4\)
+by its first term. The excess at \(L/2\) is bounded below by minus the negligible errors. These errors are absorbed by the first lower term. This proves (56).
+
+*Why an exponential rate exists.* If \(m<\Delta\), fix \(2m-\Delta<\lambda<m\), and choose \(a>1\) near one and \(\epsilon>0\) small enough that \((2m+2\epsilon-\Delta)a<\lambda\). On \([T,aT]\) keep **one** volume \(V=e^{\lambda T}\). By (56)
+\[
+             g(t)=\log(f(t)+e^{-(m+\epsilon)t})
+\]
+differs by a bounded amount, uniformly for large \(T\), from
+\[
+    \tfrac12\log\big(U_r(t;L^3)+V^2e^{-2(m+\epsilon)t}\big)-\log V .
+\]
+Indeed \(V f(t)=o(1)\) by the liminf, and \(t^C V e^{-\Delta t}\) is absorbed by the added term. This last function is convex by positivity of the heat sum. Thus \(g\) satisfies every chord upper bound up to an absolute additive cost on these intervals (fixed data).
+
+Take a geometric grid with ratio \(b>1,\ b^3<a\). The slopes of \(g\) on successive grid intervals cannot drop by more than \(O(1/t)\), with \(t\) the left endpoint, by the chord bound on the union. These losses sum, and the slopes are bounded by the linear bounds on \(g\), so they have a limit. It is also the limit of \(g(t)/t\), first at grid points by summing slopes, then between them by the chord bound from above and the chord bound at the left grid point between the preceding point and the target from below. The limit is \(-m\) by the defining liminf. The added exponential can now be removed. This proves (53) and (56) gives (54).
+
+Lastly, if \(\Delta\) belongs to the support of \(\nu_2\), every fixed sufficiently small window supplies \(c_h V^2\) states. If \(m>\Delta/2\), choose \(h<\lambda<m\) with \(h<2m-\Delta\). Their contribution contradicts (54). Conversely if \(\nu_2\) vanishes near \(\Delta\) and \(m=\Delta/2\), fix a window through \(\Delta+h\) containing at most \(C V\) states by (35). Choose \(0<\theta<1\) with \((1-\theta)(\Delta+h)>\Delta\), then \(0<\lambda<\theta m\). At \(V=e^{\lambda t}\), \(M(\theta t;L^3)\) is bounded by the long reading above. Therefore
+\[
+ U_r(t;L^3)\le C V e^{-\Delta t+o(1)}
+                      +C e^{-(1-\theta)(\Delta+h)t}
+\]
+by (33) and powers. This contradicts (54), finishing the equivalence. These exponents do not by themselves identify the energy of the lightest **physical** state.
+
+
+### Two elementary plaquettes at separated times
+
+**PROVED • a connected correlation version of the missing estimate.** In particular one can avoid even the six-plaquette scores in (48). Take the two ordered lists in its tree construction, independently choose a uniform one of the last \(b_l=2l^3-2\) indices in each, and let \({\cal P}\) include the indices and the two **strict** prefixes of link values. Let \(U,V\) be the two elementary plaquette matrices completed there, in real unit quaternion coordinates. They are at times \(0,u/2\). Put
+\[
+ \begin{split}
+    Z_a&=\sqrt a\,U+G,\qquad Z'_b=\sqrt b\,V+G',\\
+    C_{ab}&=\mathbb E[UV^{\mathsf T}\mid{\cal P},Z_a,Z'_b]
+     -\mathbb E[U\mid{\cal P},Z_a,Z'_b]\,
+                         \mathbb E[V\mid{\cal P},Z_a,Z'_b]^{\mathsf T},
+ \end{split}
+\]
+where \(G,G'\) are independent standard normals in four real coordinates, independent of the Wilson sample. In this paragraph \(a,b\) are signal powers. Write \(d_l=1+\log l,\ w_l=1+\log d_l,\ H_l=d_l^2 w_l^3\). Then in (49) one can take
+\[
+ \boxed{\displaystyle
+    L_{\rm pair}(u,p)=\lim_{\rm ord}\frac{b_l^2}{2}
+         \int_{1/w_l}^{H_l}\int_{1/w_l}^{H_l}
+                   \mathbb E\|C_{ab}\|_{\rm HS}^2\,da\,db .}          \tag{57}
+\]
+The same is true on \([0,\infty)^2\). The observable inside the integral lies in \([0,1]\), by Cauchy–Schwarz on the centered vectors. Its mean is gauge invariant by simultaneous rotation of the Gaussian noises. The posteriors just pin earlier links and multiply the weights by \(\exp(\sqrt a\,Z_a\cdot U+\sqrt b\,Z'_b\cdot V)\) before normalizing. This characterization uses **two local observables** but nonlocal, random conditioning. An unconditioned plaquette correlation estimate would not establish it.
+
+*Information identity.* Given the prefixes, each of the two links is determined by its plaquette and conversely. The chain rule on both slices gives the sum over the indicated pairs of the conditional mutual informations \(I(U;V\mid{\cal P})\), with the indices fixed, up to \(o(1)\). Indeed the rows and columns discarded cost at most the sum of the tree and circle informations against the entire opposite slice, already bounded in (48).
+
+Fix the prefixes. Then
+\[
+      \partial_a\partial_b I(Z_a;Z'_b)=\tfrac12\mathbb E\|C_{ab}\|_{\rm HS}^2.
+\]
+Here is a derivation. In the joint density \(q\), differentiating the Gaussian in the first variable gives
+\(\partial_a q=-(2\sqrt a)^{-1}\operatorname{div}_z(q\hat U)\),
+where hats denote conditional means given the observations. Also \(\nabla_z\log q=-z+\sqrt a\,\hat U\). Integrating by parts gives the first derivative of the joint entropy as \((\mathbb E|U|^2-\mathbb E|\hat U|^2)/2\). For the first marginal entropy the corresponding formula uses just \(Z_a\). Thus only the joint mean square, with sign plus and coefficient \(1/2\), needs differentiating in \(b\). In
+\(2\hat U\cdot\partial_b(q\hat U)-|\hat U|^2\partial_b q\)
+use the same divergence rule in \(z'\), now with \(q\widehat{UV^{\mathsf T}}\) in the first term. Integrating gives the mean inner product of \(\nabla_{z'}\hat U=\sqrt b\, C_{ab}\) with \(C_{ab}/\sqrt b\). All these operations at positive powers are justified by bounded signals and Gaussian tails. Information vanishes on either axis and tends to the original information at infinite powers. For the latter, use data processing above and finite continuity-set partitions of the two directions after division by the square roots of the powers below. Partitions of arbitrarily small diameter recover the information by continuity and strict positivity of the two-link density at fixed cutoff. The same argument works with either variable alone observed without noise. Integrate the identity, then average, to obtain (57) with infinite intervals.
+
+*Uniform truncation.* At small power \(a\) the channel has a common subdensity of mass \(1-O(\sqrt a)\) for all inputs, by taking the standard normal density times \(\exp(-\sqrt a\,|z|-a/2)\). The information retained is at most \(C\sqrt a\) times the original by the mixture argument at (50). Thus the two omitted low strips cost \(o(1)\) in total by the fixed-shape information bound.
+
+For the high strips it suffices to bound the loss of divergence between two densities \(F,G_0\) of one plaquette when passed through the channel of power \(a=H_l\). These are the laws given prefixes with and without the other plaquette, and the roles can be reversed. They are positive mixtures of single-link conditional laws composed with isometries, since the other three edges are fixed. I give details of the accuracy to keep the power cutoff close to \((\log l)^2\). First, writing \(\ell=\log(F/G_0)\),
+\[
+        \int F |D\ell|^2
+          \le C d_l^2 w_l^2\,D(F\|G_0)+O(l^{-10}).                 \tag{58}
+\]
+This also improves (51). Both log gradients are bounded by \(C\beta\). Set \(W=F+G_0,\ P=F-G_0\). As in (51) the left integrand is bounded by \(C(|DP|^2+\beta^2 P^2)/W\), and \(\int P^2/W\le 2D(F\|G_0)\).
+
+On any generator circle truncate \(P\) at degree \(m=\lceil C_0d_l\rceil\). Indeed \(F,G_0\) and \(1/W\) on the real circle are bounded by \(e^{C d_l}\), and \(F,G_0\) in a fixed complex strip are bounded by \(e^{C d_l}\) by the same character formula as in (51), bounding the full complex exponent. Thus truncation costs \(O(l^{-A})\) even with one derivative for any fixed desired \(A\) by increasing \(C_0\). For a trigonometric polynomial \(P_m\) of this degree, write \(K_y\) for normalized circle Poisson convolution at radius \(e^{-y}\). Subharmonicity on each side gives
+\[
+  |P_m(\theta\pm i y)|^2
+    \le e^{2my}\exp(K_y\log W(\theta))\,
+                       K_y(|P_m|^2/W)(\theta).
+\]
+Indeed multiply by the frequency shift of order \(m\) to give a disk polynomial, take the Poisson upper bound for its log modulus and apply Jensen to the quotient on the boundary. One may regularize zeros by a decreasing positive addition to the squared boundary modulus. Since \(\log W\) is \(C\beta\)-Lipschitz, \(K_y\log W-\log W\le C\beta y\log(2/y)\) for \(0<y<1/2\), by integrating the Poisson kernel bounded by \(Cy/(y^2+\theta^2)\) on \([-\pi,\pi]\). On the circle of complex increments of radius \(c/(d_l w_l)\) the exponential costs after division by \(W(\theta)\) are bounded, including the horizontal displacement. Apply the Cauchy derivative formula, squared Jensen, and integrate in \(\theta\). Poisson convolution and real translations preserve integrals, so
+\[
+     \int |P_m'|^2/W\le C d_l^2 w_l^2\int |P_m|^2/W .
+\]
+Undo truncation with \(A\) large enough for the weight, then average over base points by Haar invariance. This proves (58).
+
+For clarity the Gaussian observation at \(a\ge C(1+\beta)^2\) loses at most
+\[
+                 (C/a)\int F|D\ell|^2                              \tag{59}
+\]
+of the divergence. To prove this let \(K(x,dy)\) be sampling the observation at input \(x\), then sampling \(y\) from the posterior with prior \(G_0\). This is reversible in \(G_0\). By Jensen on the posterior mean of \(e^\ell\), then reversibility, the loss is at most
+\[
+  \tfrac12\int G_0(x)\,dx\, K(x,dy)
+            (e^{\ell(x)}-e^{\ell(y)})(\ell(x)-\ell(y)).
+\]
+For \(h=\operatorname{dist}(x,y)\) on the sphere the transition density is bounded by \(C a^{3/2}e^{-c a h^2}\). Indeed write \(\varphi_x(z)\) for the observation density. The evidence density is at least
+\(c a^{-3/2}G_0(x)\varphi_x(z)e^{-|z-\sqrt a x|}\)
+by integrating over a ball of radius \(1/\sqrt a\), and likewise at \(y\). Divide \(G_0(y)\varphi_x\varphi_y\) by the geometric mean of these bounds, integrate over \(z\), and use Gaussian completion at the midpoint. This costs at most \(C a^{3/2}\exp(C\beta h+C\sqrt a h-c a h^2)\), giving the asserted bound with smaller \(c\).
+
+Integrate both differences along the shortest geodesic, with normalized parameter \(v\in[0,1]\) and point \(x_v\). By the log gradient bounds and squared Jensen their product times \(G_0(x)\) is at most
+\(h^2 e^{C\beta h}\int_0^1 F(x_v)|D\ell(x_v)|^2\,dv\).
+At fixed distance, averaging over uniform \(x\) and uniform tangent direction makes each \(x_v\) uniform by rotations. The remaining radial integral costs at most \(C a^{3/2}\int_0^\pi h^4 e^{-c a h^2+C\beta h}\,dh\le C/a\). This proves (59).
+
+By (58)–(59), either omitted high strip summed over pairs costs at most \(C/w_l\) times the full information plus \(O(l^6 l^{-10})\). This proves (57) on the stated interval. In particular the as yet unproved step can be taken to be an upper bound on the **integrated mean squared connected correlation** in (57) below \(2(\log p-K)/b_l^2\) in the ordered sense with strict slack, for arbitrarily large \(K\) and some \(u,p\) depending on \(K\).
+
+
+### The one-size aspect and local tests need no prior thermal assumption
+
+**PROVED • one measurement in the ordered Wilson family.** Fix M. In particular for \(SU(2)\) put
+\[
+  B(u,p)=\liminf_{P\to\infty}\liminf_{a_{\rm mesh}\to0}
+       \frac{b_l^2}{2}\int_{1/w_l}^{H_l}\int_{1/w_l}^{H_l}
+                   \mathbb E\|C_{ab}\|_{\rm HS}^2\,da\,db            \tag{60}
+\]
+on its supplied tuning periods \(P\) and refinements, with the grid convention of (48). No other limit data are required in this definition. Then
+\[
+ \begin{split}
+  &\text{some ordered ordinary representative has }\mathcal C\\
+  &\quad\Longleftrightarrow\quad
+    \sup_{0<u<\infty,\ p\in\mathbb N,\ p\ge2}(\log p-B(u,p))=\infty\\
+  &\quad\Longleftrightarrow\quad
+    \log p-B(u,p)>C\quad\text{at one pair} ,
+ \end{split}                                                       \tag{61}
+\]
+for a sufficiently large absolute \(C\). One such value gives a physical gap of at least \(c(\log p-B(u,p))/u\) on an original matched theory. One may replace \(B\) by the ordered lower limit of the full slice information, the log first ratio, or just the log count \(\log M_a(u;(pu)^3)\) at this shape. The latter assertion works for the general compact groups of M. No prior boundedness even at a single *other* shape is assumed. With this freedom to select, failure of the existence assertion forces \(B(u,p)\ge\log p-C\) for **every** pair.
+
+Indeed the two truncation errors in (57) at each cutoff sum to \(o(1)+o(1)\mathcal I_a\). This is a relative estimate even if boundedness has yet to be established. Thus a finite lower limit in (60) gives the same lower limit of \(\mathcal I_a\), which bounds \(\log M_a\) from above. The other comparisons are immediate. Conversely an ordered success supplies, for every fixed \(p\), all three upper bounds \(\log r+o(1)\) on sufficiently large shapes along its extraction by (5), (49) and (57). A lower limit through the full order can only be smaller. Thus it remains to give the one-count implication in (19) without T.
+
+*Where there is an issue.* Use \(N=L/u\) and just a cofinal ordered bound \(M_a(u;L^3)\le M_0\) with \(N>C M_0\). Here cofinal means at unbounded tuning periods, at arbitrarily fine refinements at each. Use strict slack in choosing the bound. To allow all roundings take the slightly larger \(L'=(1+1/N)L\) as unit length. From the one-count argument the ordinary data exist on an extraction with all spatial lengths \(>L/L'\) and times \(>u/L'\). In particular with \(v=2/N\),
+\[
+        M(v;1^3)\le M_0^{(1+O(1/N))}\le C_0 M_0,
+        \qquad (1-v)\kappa(v)\le\log(C_0 M_0).
+\]
+Indeed lengthen the three sides by the one-count inequality at the original time, then increase time. For each fixed pair of spectators \(\ge1\) the pair bulk and \(\kappa(z)\) exist at \(z>u/L'\), by opening the other length from above 1 and crossing. At \(z<1\) the lists in the other direction are needed initially only for times above 1. Formula (1) holds throughout this pair range with \(t_0>1\) in its proof.
+
+Now (20) with \(n=1,\ t=1/p_0\), \(p_0\) the fixed prime there, needs only these data. The original sections have spatial lengths \(\ge1\), and all the crossed sections with a shorter spatial length are read at a long time. For projected continuity on \([1,R]\) the long powers used just after (18) cross to times \(\ge1/p_0>v\) with long spatial sides. The only issue is (19a), which used unshifted traces with **two short** lengths. We cannot infer convergence of raw cutoff traces on those rectangles just from convergence of their long powers. Instead we need only the following continuation of a *closing*.
+
+*Proof at the short times.* Use the largest power \(q\le N/4\) of \(p_0\) in (19a), and its notation \(P,Q',u',v',b,j\) for a divisor, quotient, two reduced residues and the parts of the third shift. Here \(P\) no longer denotes the tuning period. Take the last two spatial lengths equal to 1. For \(Q'\le\sqrt q\) bound each Fourier coefficient trivially by \(C_0M_0\). These shells contain at most \(\sum Q'^2\le 2q\) pairs, including the origin. For \(Q'>\sqrt q\) put
+\[
+           z=1/P,\qquad x=1/Q',\qquad
+                    x(z-v)/(1-v)>v,\quad x\le1/\sqrt q .
+\]
+Use the shear basis of (19a). The unshifted-in-time spatial section in the new reading has periods \((z,0,b/P),(0,1,0),(0,0,1)\) in its three coordinates. Consider more generally a **variable** first length \(z>v\) here, keeping the offset \(b/P\) fixed. Use the same pair subtraction as in (19a).
+
+At times \(t>1\) the positive heat sums on this skew section are bounded by \(F_2(t;z)\) by reading in \(z\) and dropping the closing. They admit common limiting lists after extraction. In detail they are convex sums in \(t\) and, in \(z\), traces on an ordinary section with a unitary insertion. In \(z\) they are holomorphic for \(\Re z>v\) with local bounds by the ordinary trace at \(\Re z\), first using spectral powers at the cutoff. Thus compactness follows by secants in \(t\), derivative bounds in \(z\), then the moment argument. The true integer powers suffice throughout by rounding, since the bounds at slightly earlier powers give the same bounds for interpolation. The top exponent is \(\le\kappa(z)\) by long-time roots. Write the exponents as \(\alpha_i^{\rm sk}(z)\). For
+\[
+                   D_i^{\rm sk}(z)=\kappa(v)-\alpha_i^{\rm sk}(z)
+\]
+the **same (1)** holds. Indeed in its Gaussian proof take \(t_0>1\). The bound in complex \(t\) uses the positive list. The bound in complex \(z\) needs only modulus domination by the unshifted trace at the real part after the same linear subtractions. All the zero and branch arguments use only positivity of the list in \(t\). At \(z=1\), Fatou on the ordered terms gives
+\(\sum_i e^{-v D_i^{\rm sk}(1)}\le e^{-v\kappa(v)} F_2(v;1)\le C_0 M_0\),
+using the cutoff domination at this particular shape. Therefore
+\[
+          \sum_i e^{x\alpha_i^{\rm sk}(z)}
+                \le e^{x\kappa(v)} C_0 M_0\le C_1 M_0.             \tag{62}
+\]
+Here \(z=1/P\) again. This is a bound on the continued list. It also gives summability at a slightly earlier time by the strict inequality for \(x\). The last constant is absolute since \(x\le1/\sqrt q\).
+
+It remains to prove that the continued, shifted lists compute the **actual** Fourier coefficients at time \(1/q\) on the cube. Vary the original time \(h>v\) and first spatial length \(y\ge1\), keeping the closing fractions \(d_1/q,d_2/q,a/q\) fixed, with \(d_1/P\) a unit. Round that spatial length to multiples of \(q\) steps. Use pair normalization until the end. The closing trace \(G(h,y)\) on the original section is holomorphic in \(h\) for \(\Re h>v\), bounded on compact sets uniformly for \(y\) in real compact intervals here by ordinary traces. For \(2\le h\le3\) it is also holomorphic in \(y\) near every compact interval of \([1,\infty)\) with uniform bounds. Indeed the reciprocal reading has time \(y/Q'\), spatial lengths \(Q'h,1,1\) with the same offset \(b/P\), and a unitary closing independent of \(y\). Its modulus is bounded for complex \(y\) by \(F_2(\Re y/Q';Q'h)\), an available ordinary bound. These assertions pass together to a further extraction. One can first extract the reciprocal holomorphic functions at dense \(h\)'s in \([2,3]\), using actual integer time approximations to \(h\). For **any** rounded sequence tending to a real \(y\ge1\), the bounded analytic functions of \(h\) from the original reading then have unique limit, fixed by these dense values. This also shows continuity in real \(y\), including at 1. Compactness of bounded holomorphic families here follows from the Cauchy bounds and subsequences on a countable dense set.
+
+At **every** fixed real \(h>v\), \(G(h,y)\) is consequently real analytic in \(y>1\). For detail take the Chebyshev coefficients on any compact \(y\)-interval of positive width there. They are holomorphic in \(h\) and locally uniformly bounded in the index. On the dense set just used they are \(O(e^{-c j})\) at index \(j\) by shifting a cosine contour, with \(c>0\) common, hence also on \([2,3]\). The harmonic measure and disk chain argument used for (1) propagates exponential decay with a possibly smaller positive \(c\) to each compact subset of \(\Re h>v\). The series then converges in a complex neighborhood of the interval and equals the original function there on the real interval by uniqueness of continuous Fourier series.
+
+Now fix \(h=1/q\), using exactly \(1/q\) of the chosen grid side in steps. For \(y>Q'\), \(G(h,y)\) equals the reciprocal shifted sum on the skew list at \(z=1/P\) with time \(y/Q'\), by the lattice identity in (19a) and the long-time convergence. Extract all commuting translation characters together there for fixed \(q\), by simultaneous diagonalization before taking limits. They are unit phases, with the last-axis residues modulo \(Q'\) unchanged along a subsequence on each ordered position. By (62) this latter sum is analytic down through \(y=1\). Analytic uniqueness on \(y>1\) and continuity at 1 give the desired identity on the cube. The same argument uses direction 2 when its reduced residue is a unit.
+
+Thus averaging in \(j\) and summing over the units costs at most (62), exactly as in (19a). The trivial small shells have the same allowed total order. This proves (19a) up to absolute constants and closes the sole missing comparison. On any cluster of the target readings all auxiliary extractions can be made after fixing those readings. Using \(r=\lceil\sqrt{N M_0}\rceil\) as before now gives (20) and the rate \(c\log(N/M_0)/u\). The subsequent tests (7) use only arbitrarily large boxes with the same cofinal order. This proves (61), with no need for a field construction on the auxiliary shapes and without assuming that any fixed-shape **unsubtracted** partition integrals stay nonzero in the limit.
+
+
+**PROVED • exactly one ordinary cube with the same freedom.** In (61) the right sides may both be replaced by the following, using **only (2567)'s two ratios on one cube**. Let \(s>0\), choose the time grid as at (2), and write \(d_a,R_a\) for the cutoff defect and first ratio. For some \(s>0,\ \delta>0\),
+\[
+    \liminf_{\rm ord}\,(d_a+\delta)R_a(1+\log R_a)^L<c              \tag{63}
+\]
+with the absolute constants of (22), shrinking \(c\) if needed. Equivalently one can impose an arbitrary finite cap on \(R_a\) together with strict slack in (22), on one common cofinal selection. The added \(\delta\) serves only this purpose. In the finite-run test (21) and its shorter version one can similarly use just the indicated cutoff experiments together on such a selection, capping the first ratio at the start and using the cap for the stopping rule. No uniform thermal estimate prior to those measurements is needed.
+
+*Endpoint details.* Necessity follows from (5) with sufficiently small \(\delta\). For sufficiency use \(s=1\) in length units, \(v=1/8\). Keep the exact tested side in each grid as the unit, with the time step count at the first reading tending in these units to \(v\) after multiplication by mesh size. Along the indicated selection we have a uniform earlier count. Extract the ordered representative above the unit length as after (8). The following observations allow using the first cube itself.
+
+* For fixed spectators \(\ge1\) (round in the closed range), all pair comparisons (1) hold on \(y>v\), using \(t_0>1\) as after (61). The heat lists on spatial sections with all sides \(\ge1\) extend continuously to those closed endpoints. Indeed for **long** time \(t>1\), varying a spatial side down to 1 we can cross to time equal to that side and use the earlier count on the other three, all \(\ge1\). This gives a uniform bound even in a time neighborhood below 1, hence secant control, uniform in the other lengths on compact sets. One can use the symmetric subtraction since its spatial volume coefficient is bounded on compact sets of sections \(\ge1\) by the opening estimate. At long times the ordered exponents are thus identified also on these faces. At all times \(>v\) on these sections use the earlier count and the tail estimate again. For one shorter spatial side \(y>v\) and time \(>1\) the same crossed estimate works, with the pair subtraction and its top obtained from long powers. Bulk monotonicities used in (27) hold by passage from cutoff.
+* At exactly the tested time the limit of the first sum \(m_1\) may a priori include missing heat weight. The limiting list has **no more** than this mass by Fatou, and \(m_2,m_3\) converge without loss by domination. Thus \(R\) and \(d\) on the list are at most their cutoff limits, by (2) or directly by monotonicity in \(m_1\) for \(m_1\ge m_2^2/m_3\). We may take a positive upper bound on \(d\) with slack in (22).
+* Estimate (12) uses only these data, with the upper bound on the first cutoff count. At (27) one changes **one** side below 1. Tail estimates at \(1/2\) on the resulting lists follow by (1) from the cube as written, without needing a limiting heat sum of the cutoffs at \(1/2\) with that shortened side. In (23) for the symmetric interval about 1 at most one of the two compared lengths is below 1. When the longer one is exactly 1 and the other shorter, the equality with the crossed sum follows by taking time down to 1 from above on the shortened section. The long powers agree and the positive tail converges by the just obtained bound. The opposite reading uses time \(>v\) on a section with lengths \(\ge1\). When repeating (23) the other spectators stay \(\ge1\). Thus (28) and the rest of (22) apply. In the sampling proof only (12) and the count comparison need this initial endpoint, since the later sample \(p\) uses the **preceding** length as the comparison point and the actual times of its measurements are \(>v\).
+
+This proves (63) and the finite-run assertion. These tests do not require the first ratio to be uniformly bounded by an absolute constant independent of the chosen measurement. I have no proof using a small defect at one size independent of both the tolerance and the rank cost in (63).
+
+
+### A simpler local test without any pins
+
+**PROVED • single links and only external fields.** Here is my preferred version for \(SU(2)\). It removes **all** exact conditioning on Wilson links, including the prefixes in (57). It uses just one law of the gauge field with unchanged Wilson plaquette coefficients. There are no singular limits of noisy observations to justify. Equations (64)–(66) hold at finite cutoff.
+
+Take the ordinary torus of time \(u\) and spatial side \(pu\), integer \(p\ge2\), with \(n\) even time steps, \(l=pn\), at the actual bare coefficient \(\beta\) of M. This is the coefficient of \(1-\operatorname{ReTr}U_\square/d\) for each elementary face counted once, \(d\) the matrix dimension (CITED Y/WilsonLattice.lean 13, 20–33). Mark the steps \(0\to1\) and \(n/2\to n/2+1\). Use temporal gauge **only on the two marked steps**. This can be done by transporting the upper spatial links to the lower frame with the temporal links of that step, and setting those temporal links to identity. It is an exact change of variables, since the two sets of temporal links are a forest. Retain **all** site gauges on each lower face. Let \(X,Y\) denote the two resulting lists of \(m=6l^3\) spatial links each, including both faces of the marked step, in real unit quaternion coordinates.
+
+For each list use the following channel simultaneously on its \(m\) links. The two channels are independent given the field. Use powers \(a,b\) uniform and independent on \([0,2\beta]\), one common power per list. Conditional on them observe
+\[
+               Z_i=\sqrt a\,X_i+G_i,\qquad Z'_j=\sqrt b\,Y_j+G'_j
+\]
+with independent standard four-dimensional normals. Given the powers and observations use the **same** gauge-fixed Wilson law multiplied, before normalization, by
+\[
+        \exp\left\{\sqrt a\sum_i Z_i\cdot X_i+
+                     \sqrt b\sum_j Z'_j\cdot Y_j\right\}.           \tag{64}
+\]
+This is simply the posterior since every signal has norm one. For independent uniform indices \(i,j\), let \(C_{ij}\) be the conditional covariance in (64) of the two scalar half traces \(\operatorname{ReTr}(X_i)/2,\operatorname{ReTr}(Y_j)/2\). It lies in \([-1,1]\). Use the **fundamental** Wilson action for this formula. Define
+\[
+             B_{\rm mesh}^{\rm link}=32\,\beta^2 m^2\,\mathbb E C_{ij}^2 .  \tag{65}
+\]
+The expectation includes both powers, both indices, the original Wilson law and the observation noise. For another faithful matrix realization simply use the whole matrix divided by the square root of its dimension as a unit real vector (real and imaginary parts), replace \(32\) by 2 and the squared scalar covariance by the squared Hilbert–Schmidt norm of the vector covariance. The normalized real character of a plaquette is the scalar product of the two transported link vectors.
+
+Write \(M_{\rm mesh}(j)\) at this cutoff for the normalized count at \(j\) time **steps** on this same spatial side. Then
+\[
+          \log M_{\rm mesh}(n)\ \le B_{\rm mesh}^{\rm link}
+             \le 2\log M_{\rm mesh}(n/2-1)-\log M_{\rm mesh}(n)                       \tag{66}
+\]
+for \(n\ge4\). In particular in (61) one can use
+\[
+          B_{\rm link}(u,p)=\liminf_{\rm ord} B_{\rm mesh}^{\rm link}.
+\]
+This version needs neither T nor the power truncation in (57). In the fundamental case the remaining estimate is precisely to beat \(\log p\) by a sufficiently large constant in the ordered lower limit of (65). Equivalently require arbitrarily large savings. The test asks about a **mean square**, so cancellation of a signed covariance averaged over the external fields would be irrelevant.
+
+*Proof.* First (65) equals the information between the two entire lists of observations at the **fixed endpoint powers** \(a=b=2\beta\). Apply the Gaussian differentiation identity at (57) directly to the concatenated vectors without any prefix. Integrating over the square gives a factor \((2\beta)^2/2\) for the average of the squared norm of the whole covariance matrix. Each of its \(m^2\) blocks has sixteen entries. At given \(i,j\) their mean squares are identical. Indeed residual gauges at the initial vertex of each of the two links independently multiply those links on the left by any unit quaternion. They rotate the observations as well and preserve the joint sampling law. Using the quaternion units permutes the real row or column with any other up to signs. This proves the coefficient in (65), without requiring that an individual half trace in a fixed external field be gauge invariant.
+
+For the lower bound average the observations of the two faces of each step by **adding and dividing by \(\sqrt2\)**. At the endpoint this gives standard Gaussian noise on \(\sqrt\beta(U+V)\) for each pair of corresponding transported links. I show that the two averaged observations have the transfer spectrum of the original problem.
+
+Use \(b_0=3l^3\) just in this proof. Let \(W(X_0)\) be the half spatial weight on a **single** face \(X_0\), and \(d\gamma(z)\) the product standard Gaussian measure for \(b_0\) vectors. Set
+\[
+        K(X_0,z)=W(X_0)e^{-\beta b_0}
+             \int \exp\{\sqrt\beta\langle g X_0,z\rangle\}\,dg
+\]
+where \(g\) acts by site gauges and the bracket sums all real scalar products. With its raw normalization \(T=K K^*\). Indeed Gaussian integration gives the factor
+\(e^{-\beta b_0+\beta\langle gX_0,hX_1\rangle}\),
+and only the relative gauge needs integrating. Also this is an exact factorization of the **observed step**. In its original integral before temporal gauge fixing, write \(U=X_0,\ V=h X_1\). The temporal plaquette weight times the density of the averaged observation relative to \(\gamma\) equals
+\[
+  e^{-\beta b_0+\beta\langle U,V\rangle}
+   e^{\sqrt\beta\langle U+V,z\rangle-\beta|U+V|^2/2}
+             =e^{-2\beta b_0+\sqrt\beta\langle U+V,z\rangle}.
+\]
+The unmarked steps entering the lower faces are separately gauge invariant at their ends. So inside the integral also average \(X_0\) over its gauges independently, leaving the integrated upper factor unchanged. This gives \(K(X_0,z)K(X_1,z)\,d\gamma(z)\) on the marked step.
+
+Consequently the joint observation density after the addition is the pointwise square of the kernel
+\[
+           K^* T^{n/2-1} K/\sqrt{\operatorname{Tr}T^n}
+              =(K^*K)^{n/2}/\sqrt{\operatorname{Tr}T^n}.
+\]
+The kernel is nonnegative. The nonzero eigenvalues of \(K^*K\) and \(KK^*\) agree, by mapping the positive eigenspaces into each other with \(K,K^*\). The norm and Jensen bound after (39) gives information at least \(\log M_a(n)\), hence the full channels have at least this information.
+
+For the upper bound keep the two full marked steps including temporal links before gauge fixing. Normalize \(T\) by its top and put \(D=T^{n/2-1}\) in this normalization. Use as single-step reference its normalized weight times \(\sqrt{D(X_0,X_0)D(X_1,X_1)}\) at the two ends, divided by its integral \(c_0\). Then \(c_0\le\operatorname{Tr}D\) by contraction applied to the square root of the diagonal. Against the two independent reference steps the actual joint density is at most \(c_0^2/M_a(n)\), since both connecting kernels are bounded by the geometric means of their diagonal values. Thus information is at most the log of this bound, by comparison with the product and subtraction of the two nonnegative marginal divergences. The observations are separate channels of those steps. This proves (66). Under \(\mathcal C\) the right side tends to \(\log r+O_p(e^{-c_p u})\) after refinement at large \(u\) by (5). The lower bound and the one-count proof of (61) prove the claimed equivalence.
+
+
+### A criterion involving only bounded energies
+
+**PROVED • arbitrary fixed rank.** For an ordinary representative with T, \(\mathcal C\) is equivalent to the following. Choose units, a fixed \(m>0\), integer \(r\ge1\), and arbitrarily large \(R\). Put \(Y=R^3,\ n=R^{9/4}\). Require
+\[
+\begin{split}
+  E_r(x,2R,2R)\le 1/Y,\qquad E_{r+1}(x,2R,2R)&\ge m
+                      &&(R/4\le x\le Y),\\
+                   E_{r+1}(n,n,n)&\ge m,\\
+        \log\#\{i:E_i(Y,2R,2R)\le B\}&=o(R)
+                      &&\text{for every fixed }B>0 .
+\end{split}                                                       \tag{67}
+\]
+In the last line a bound \(mR/2\) at just one sufficiently large fixed \(B\) suffices. Constants may depend on \(m,r\) and the representative. The rank at successful large sizes need not be one. This uses the strip idea of B 26721–26747, 27543–27649. For a band, the single trace need not have the required nonvanishing proof. I use an **exterior trace** and an additive-error version of the maximum principle.
+
+Necessity follows from (5) and its growing-box extension in the proof of (33). The count through any fixed energy is at most polynomial by taking time \(C\log R\) as in (31), with \(C\) sufficiently large for these lengths.
+
+For sufficiency fix the two spectators \(2R,2R\), writing \(\kappa\) for the pair residual. Uniformly for \(R/8\le x\le 3rY\),
+\[
+ \kappa(x)\le C R^2/x,\qquad \log F_2(x;x)\le C R^2(1+\log Y).
+\]
+Indeed \(A(x)=O(x^2)\) as after (1), and the same bound holds for the diagonal log by raising the four lengths through a doubling, as in item 2 on the cylinder proof. This bounds the pair quantities at \(R/8\) by density monotonicity. Then \(x\kappa(x)\) decreases, and each further doubling increases the diagonal log by at most \(3x\kappa(x)\). One-sided secants now bound \(|\kappa'|\le C\) from \(R/4\) on. Also \(\log M(Y/6;Y)\le C R^2(1+\log Y)\) by increasing one side by a fixed factor from the pair diagonal. Since \(Y\gg R^2\log Y\), (67) gives \(M(Y/3;Y)\le r+o(1)\).
+
+Write \(g(t)=\log M(t;Y)\). For \(R/4\le t\le Y/2\) the sum on the transverse section of length \(t\), at time \(Y\) or longer, has normalized tail after \(r\) of at most \(e^{-c_m Y}\), by powers from time \(t\), the diagonal bound and (67). Use the holomorphic functions
+\[
+         A_j(z)={\cal N}_{r}\big(F_2(z;jY),\ldots,F_2(z;rjY)\big),
+                     \qquad j=1,\sqrt2 ,
+\]
+where \({\cal N}_{r}\) gives \(e_r\) from the first \(r\) power sums. On the real interval they are the \(r\)-th elementary sums on the transverse list at time \(jY\). Since the product of the first \(r\) normalized weights is at least \(e^{-r\sqrt2}\),
+\[
+ \log A_j(t)=jY\left(r\kappa(t)-\sum_{i\le r}E_i(t,2R,2R)\right)
+                     +O(e^{-c_m' Y}).
+\]
+Also \(\log|A_j(t+i y)|\le rjY\kappa(t)+C_r\) by the triangle inequality, homogeneity and the tail bound. All real estimates continue a fixed distance about the subinterval \([R/2,Y/3]\).
+
+Here are details of the nonvanishing argument. At a real center \(s\) in that subinterval take a disk of sufficiently small fixed radius, scaled to radius 8. Subtract from the two logs \(j rY\) times the minimum of \(\kappa\) on the real diameter minus a sufficiently large constant times \(j\), i.e. multiply the functions by positive constants with logs proportional to \(j\). Then the new functions \(f_j\) are real at least 1 on the diameter and bounded by \(e^{\eta Y}\) on the disk for arbitrarily small fixed \(\eta>0\) chosen first, by the slope estimate. Their real logs differ after the irrational scaling by \(O(e^{-c_m'Y})\). It follows that
+\[
+          f'_{\sqrt2} f_1-\sqrt2 f'_1 f_{\sqrt2}
+\]
+is \(O(e^{-c'Y})\) on the unit disk for a fixed \(c'>0\) if \(\eta\) is small enough. Indeed the real log difference on \([-3,3]\) has second derivative bounded by \(C e^{2\eta Y}\) by Cauchy estimates and the lower bound. Use a difference step \(e^{-c_m'Y/2}\) on \([-2,2]\), then the two-constants bound in either half disk of radius 2, whose diameter has uniformly positive harmonic measure in the closed unit half disk.
+
+Each \(f_j\) has \(O(\eta Y)\) zeros in radius 4 by Jensen at zero. On some common centered circle of radius in \([1/2,1]\) both moduli are at least \(e^{-C\eta Y}\). For detail divide out the disk Blaschke factors of the zeros up to radius 4, choosing a zero-free boundary of radius between 3 and 4 for this division and using its own enclosed zeros. The remaining log is harmonic, bounded above by \(\eta Y\) and nonnegative at zero, so bounded below by \(-C\eta Y\) on the unit disk by Harnack. Each factor is bounded below there by \(c\) times the absolute radial distance to the zero. The integral in the radius of the negative part of its log lower bound is bounded by a constant. Sum for both functions and average. On the resulting circle divide the displayed derivative estimate by the product and integrate. The zero counts satisfy \(|n_{\sqrt2}-\sqrt2 n_1|\le C e^{-c'Y/2}\) for sufficiently small \(\eta\), impossible for a nonzero pair by multiplying by \(n_{\sqrt2}+\sqrt2 n_1\) and using irrationality and integrality. This proves nonvanishing on a fixed smaller disk uniformly at each center.
+
+Thus on a fixed strip about \([R/2,Y/3]\), slightly extended at the ends (using the same proof), there is a holomorphic
+\[
+        H(z)=r^{-1}\log A_1(z)-z\kappa(Y)
+\]
+with the real branch on the axis. Crossing and the preceding bounds give
+\[
+       |H(t)-g(t)|\le C,\qquad
+               \Re H(t+i y)\le H(t)+C .                            \tag{68}
+\]
+In fact \(g(t)=Y\kappa(t)-t\kappa(Y)+\log M(Y;t)\), and the last log is between zero and \(\log(r+1)\). The second inequality does not assert modulus domination with constant one for an exterior polynomial.
+
+Suppose \(g(R)>L=\log(4r)+1\), and take \(s\in(R,Y/3)\) with \(g(s)=L\). Use a rectangle with left edge \(l=R/2\), right edge \(s+2h\) and half-height \(h=2\pi/\lambda\) sufficiently small and fixed inside the strip. On the left edge \(|H|\le C Y R\), by (68), the real bounds and the disk real-part estimate on a larger disk about \(l\). On the right edge \(|H|\le C_L\), using the disk of radius \(3h/2\) there, on which \(\Re H\le L+C\) by decrease of \(g\) and (68), with center value in \([-C,L+C]\). In either case the disk estimate follows by mapping the right half-plane to the unit disk after subtracting from a strict upper bound for the real part and using Schwarz's lemma.
+
+For \(b=s+2h\) apply the maximum principle to the real part of
+\[
+         e^{\lambda(z-b)}H(z)+C_1 e^{\lambda(z-b)/2}.
+\]
+At either horizontal boundary it is at most the value at the real point of the same abscissa, by (68), since the second term changes sign and \(C_1\) can be chosen large enough. Thus the maximum is bounded by the two vertical edges, uniformly in \(R\), because \(b-l\ge R/2\). Evaluating at \(s-1/\lambda\) yields \(g(s-1/\lambda)\le C_2\) with constants **independent of \(B\)**. At the stop, at most \(r+e^{-mR/2}\) of \(M(s;Y)=e^L\) can come from levels through \(B\), by (67) even with the stated weakened last bound. The rest increases by at least \(e^{B/\lambda}\) on going to \(s-1/\lambda\). This contradicts the uniform bound for sufficiently large fixed \(B\).
+
+We have proved \((Y-R)\kappa(R)\le g(R)\le L\). For this single spectator pair,
+\[
+                 A(2R)\le C R\,\kappa(R)=O(R^{-2}).
+\]
+Indeed \(p_3(R,2R,2R)-p_2(2R,2R)=\kappa(R)/(4R^3)\) bounds \(p_2(R,2R)-p_2(2R,2R)\) and the three-period increment at \(2R\). By the factor-four drop of the two-period increment from \(R\) to \(2R\) it also controls \(p_2(R,2R)-p_1(2R)\), hence \(p_1(R)-p_1(2R)\) and \(p_1(2R)\) as after (12). Now (11) gives
+\[
+        \log M(2R;n^3)\le C R^2+C R^{-2}(n/R)^3=o(n).
+\]
+The one additional cube gap in (67) thus gives \(M(n/2;n^3)\le r+o(1)\) by powers. This proves (9) and finishes the equivalence. The role of the additional cube is to control high-energy entropy after the pressure reduction. If the first line holds for every sufficiently large \(R\), that cube condition is already included by changing \(R\).
+
+
+### Equivalent spectral law at every fixed energy
+
+**PROVED.** Here is a stronger characterization using no high-energy heat tails in its statement. For T with M, \(\mathcal C\) is equivalent to existence of \(r\ge1\) integral, \(m_0>0\), and real distributions \(\nu_j\) supported in \([j m_0,\infty)\), \(j\ge1\), with the following property. Write \(V=L_1 L_2 L_3\). For each smooth compactly supported \(\phi\) on the real line, every fixed \(D>1\) and every \(N\), uniformly for \(S\le L_i\le S^D\),
+\[
+       \sum_{i\ge1}\phi(E_i({\bf L}))
+          =r\phi(0)+\sum_{j\ge1} V^j\nu_j(\phi)
+                                +O_{N,D,\phi}(S^{-N}).              \tag{69}
+\]
+Only finitely many powers enter any test. There are no surface or aspect terms here. Just the regime \(D=4\) suffices as a hypothesis. The coefficients are unique and one can take \(m_0=m_{\rm th}\). In fact
+\[
+     \inf\operatorname{supp}\nu_{2j}=2j m_{\rm th}\quad(j\ge1).
+                                                                        \tag{70}
+\]
+If \(r=1\) the support formula holds for all positive indices. All coefficients are determined by the first \(r\). In the algebra of distributions supported on the nonnegative half-line, with multiplication by convolution, put \(P_j=j!\nu_j\). Then as a **formal** series
+\[
+          \exp\!\left(-\sum_{j\ge1}P_j z^j/j\right)
+                            \text{ has degree at most }r.         \tag{71}
+\]
+The unit is \(\delta_0\). For example at rank one \(\nu_j=\nu_1^{*j}/j!\). These distributions need not be interpreted as counts of stable particles.
+
+*Proof of sufficiency.* Use a smooth cutoff between zero and one, one through \(m_0/3\) on the nonnegative side and zero above \(m_0/2\). Its count is \(r+O(S^{-N})\), so at most \(r\) levels occur through \(m_0/3\). A second such test supported below \(m_0/3\) shows there are at least \(r\) below that value by integrality. Test also the energy times the first cutoff. Positivity gives \(E_r=O(S^{-N})\) for every \(N\). At any fixed bounded energy a smooth majorant gives a polynomial count. These are more than the requirements of (67), using \(S=R/4\). No estimate on escaping energies was smuggled into this direction.
+
+*Proof of necessity at arbitrary energies.* Here are the changes to the proof of (35). For **any fixed** \(A>0\), take \(K\) large enough, \(S/K\le t\le5S/K\). In (36) we now have
+\[
+            U_r(t;{\bf L})=\sum_{j=1}^{d} a_j V^j + O(e^{-At})      \tag{72}
+\]
+for some fixed degree \(d\). Indeed all the square and tail errors from the growing-box proof at (33) are bounded by powers of \(S\) times \(e^{-\Delta s_*}\) at minimum side \(s_*\), since the other sides are at most polynomial. For the time-\(t\) band the minimum **spatial** side \(S\) gives error \(S^C e^{-\Delta S/2}\) in replacing the band by \(r\). Reading in any long direction, the tail at the long time is \(O(S^C e^{-\Delta S})\) by the spatial edge and a count at \(C'\log S\). Indeed (11) supplies that count and the growing-box \(V_2\) bound at \(t\), or its power from a shorter minimum, gives \(E_{r+1}\ge\Delta-O((\log S)/t)\) there. Expand the band through degree \(d\) with \((d+1)\Delta/2>A\). The discarded terms cost \(O(S^C e^{-(d+1)\Delta t/2})\). Increase \(K\) so the errors at scale \(S\) have strict slack too.
+
+Interpolate in each long length from \(S,2S,\ldots,dS\) in the span of powers 1 to \(d\). The cost over the entire range of the assertion is polynomial in \(S\). Remove unequal powers between two long directions as for (36), by comparing a half shift and its reciprocal on an open product of fixed aspect intervals. The low band has stationary residues and all long-time tails have the stated errors. In the coordinates divided by \(S\), interpolation on those fixed intervals bounds each offending coefficient by the same type of error, still sufficient on \([S,S^D]^3\) by the exponential slack. This gives (72).
+
+Now choose a **small** fixed \(\tau>0\) so \(z=e^{-\tau E}>15/16\) throughout the nonnegative support of the test. In (72) take \(A\) so large that \(A\tau\) beats the numerical exponential coefficient costs in the inversion of (36). With \(q=\lceil S/(K\tau)\rceil\), test \(B_q(z)\) times the degree-\(q\) cosine approximation of \(\phi(-\log z/\tau)\) from that proof, taken as zero near \(z=0\). The used times \(j\tau\) are in the stated range. The number of terms with \(z\ge1/256\) is polynomial by the count at \(C'\log S\), and \(\sum z_i^{q/2}\) is bounded by that same count. Thus (72) gives the claimed expansion for the tail with coefficients that may at first depend on \(S\). Fit at cubes of sides \(S,2S,\ldots,dS\) as after (36), using the fixed invertible matrix of powers of \(1^3,\ldots,d^3\). Errors in coefficient \(j\) on changing scales by any factor through two are \(O_{N,D,\phi}(S^{-N-3j})\) from the overlapping fits. Sum over doublings to obtain (69). The band itself contributes \(r\phi(0)\) up to the indicated error. Expansions obtained with different cutoffs and degrees agree on common tests by uniqueness of a polynomial from its asymptotic values on the cubes. Errors for tests on any fixed compact set cost a constant times finitely many smooth seminorms for each \(N,D\), by the cosine estimate with sufficiently many integrations by parts. This proves distributional continuity as well.
+
+To locate supports let \(m=m_{\rm th}\), and suppose \(\sup\operatorname{supp}\phi<B<jm\). Take \(V=e^{\lambda t}\) with \(0<\lambda<m\), \(j\lambda>B\) and \(B>0\). The count \(M(t;V)\) on that cube is bounded by (55) and (53), so the test costs at most \(C_\phi e^{Bt}\). The polynomial in (69) can have no nonzero power \(\ge j\). This proves \(\operatorname{supp}\nu_j\subset[jm,\infty)\). For tests supported below zero the same conclusion follows directly.
+
+*The leading powers and the convolution assertion.* Fix \(\lambda=m/2,\ S=e^{\lambda t/3}\) and write
+\[
+             b_i(t)=\alpha_i(t,S,S)/S^2,\qquad i\le r .
+\]
+As in (56), \(b_1=f(t)+O(e^{-c S})\) up to a harmless change of \(c\), and \(|b_i|\le C f(t)\). For the latter, at time \(S\) on that section the tail beyond \(r\) is \(O(e^{-cS})\) by (55) and the top bound. The total is at least \(r-O(e^{-cS})\) by reading instead in \(t\), and \(V f(t)=o(1)\) at \(V=S^3\). These bounds give the claimed estimate separately on each band position.
+
+Fix any finite index bound \(J\) and desired exponential accuracy \(A\). With a smooth compact cutoff \(\chi\) equal to one on a sufficiently large interval \([0,B]\) and in a neighborhood of zero,
+\[
+          P_j(\chi(E)e^{-tE})
+                      =\sum_{i\le r} b_i(t)^j+O(e^{-At}),
+                                  \qquad 1\le j\le J .              \tag{73}
+\]
+To verify it take volumes \(V'=k S^3\) for finitely many fixed positive integers \(k\), lengthening the **time in the \(S\) direction** to \(kS\). Crossing gives
+\[
+      \sum_{i\le r} e^{V' b_i(t)}
+           = r+U_r(t;kS,S,S)+O_k(e^{-cS})
+\]
+by the same estimates. Use (69) on \(\chi(E)e^{-tE}\). One can extend this test below zero over a fixed compact interval, with seminorms at most \(C(1+t)^C e^{C t}\). Hence the error can be made \(O(e^{-(A+1)t})\) by choosing \(N\). The omitted tail above \(B\) costs at most \(C e^{-Bt/4}\) by reserving time \(3t/4\), whose count is bounded by (55), since \(\lambda<3m/4\). Take \(B\) large. On the other side expand through a fixed degree high enough that the remainder is \(O(e^{-(A+1)t})\), possible since \(V'\max|b_i|\le e^{-(m-\lambda+o(1))t}\). Choose at least as many \(k\)'s as the larger degree of the two polynomials after deleting the constant. Interpolation in \(k\) proves (73). All constants can depend on these fixed choices.
+
+For even powers the right side before the error is at least \(b_1^j=e^{-(jm+o(1))t}\), and likewise for all powers if \(r=1\). The support cannot then start strictly higher than \(jm\), since a compactly restricted distribution supported above \(jm+\delta\) has test of size \(O((1+t)^C e^{-(jm+\delta/2)t})\) by a smooth cutoff. This proves (70).
+
+For (71) the usual elementary symmetric identity for \(r\) numbers gives zero in degrees \(>r\). Apply it to the \(b_i(t)\) using (73) to arbitrary exponential accuracy. Each such coefficient built from the compact restrictions \(\chi P_j\) is a compactly supported distribution whose Laplace transform is \(O(e^{-At})\). Indeed the transform of a convolution is the product by its definition on tensor products. For distributions with only lower-bounded support the same convolution is defined on compact tests by cutting the variables off beyond the support of the test, since the other variables are nonnegative. Thus the compact calculation agrees with the unrestricted coefficient below \(B\).
+
+Here is the support inference used in this last step. Push a compact distribution in \(E\ge0\) to \(x=e^{-E}\). Its moments at integers are \(O(e^{-An})\), so the expansion at infinity of its Cauchy transform on \(1/(z-x)\) converges throughout \(|z|>e^{-A}\), with equality from both half-planes by analytic uniqueness. The difference of its boundary values, integrated against a smooth test inside \(x>e^{-A}\), therefore vanishes. Divided by the signed \(2\pi i\) this difference evaluates the distribution on the test convolved with the Poisson kernel of the line, converging with every derivative on compact sets to the test. This follows by differentiating the test and splitting the kernel integral at an arbitrary positive radius. Thus the original distribution vanishes below \(A\). As \(A,B\) were arbitrarily large, this proves (71). Its coefficient at degree \(j>r\) has the linear term \(-P_j/j\) with all others involving earlier indices, proving the determination statement.
+
+
+### What the local link test measures if it passes
+
+**PROVED • a sharp exponent.** Use a fixed successful representative. Let \(B(u,p)\) in this paragraph be **any** ordered cluster reading of (65) on that representative, and let \(r,\Delta,m_{\rm th}\) be its data above. At any fixed integer \(p\ge3\) the following difference is eventually strictly positive and
+\[
+          \log\big(B(u,p)-\log r\big)=-\Delta u+O_p(\log u).
+                                                                        \tag{74}
+\]
+Thus at \(p=8,\ s=8u\) the local squared-correlation test after subtracting the rank contribution has the same exponential rate as (2567). In particular if \(r=1\) the test itself decays at this rate. If instead \(\log((pu)^3)/u\to\lambda>0\) with integer \(p=p(u)\), and \(m=m_{\rm th}\), then
+\[
+     \lim_{u\to\infty}\frac1u\log\big(B(u,p)-\log r\big)=
+      \begin{cases}
+            \max(\lambda-\Delta,2\lambda-2m)&0<\lambda\le m,\\
+            \lambda-m&\lambda\ge m.
+      \end{cases}                                                    \tag{75}
+\]
+Take the ordered limits first for each chosen shape. The unrestricted lower limit of (61) could also sample other representatives.
+
+Here is a useful sharpening of (66) in the limit. At any \(u>2Q\) on one representative,
+\[
+           \log M(u)\le B(u,p)
+                 \le -\sum_i w_i\log w_i
+                 =\log M(u)+u\,\frac{\sum_i E_i e^{-uE_i}}{M(u)},
+                    \qquad w_i=e^{-u E_i}/M(u).                      \tag{76}
+\]
+For the upper bound the two complete one-step slabs have information equal up to \(o(1)\) to that of the two lower slices, by the row proof of (52) with step width one. There \(G^{1/2}\) can be taken by positive spectral powers, with the row Gram identity by factorizing one step at both ends and applying the spectral theorem to the middle power, or by rounding the half-period minus one to an even number of steps. The slab information dominates the channel information. To bound the two-slice information use the positive square root kernel of (15) at this period, first at cutoff, with eigenvalues \(\sqrt{w_i}\) and eigenfunctions \(\phi_i\). In measure \(\pi\) of one marginal put \(e_i=\phi_i/\sqrt\pi\), with the density understood. Consider in \(L^2(\pi\otimes\pi)\)
+\[
+       f_z(x,y)=\sum_i w_i^{(1+z)/2} e_i(x)e_i(y), \qquad
+       H(z)=\int f_z\, f_0^{\,1+z}\,d\pi d\pi,\quad 0\le\Re z\le1 .
+\]
+Use only positive \(w_i\). The kernels have norm \(\le1\), and \(f_0\) is the strictly positive square root of the joint-to-product ratio. At the cutoff this is bounded above and away from zero on the compact space. The function \(H\) is bounded, continuous on the closed strip, holomorphic inside. On \(\Re z=0\) its modulus is at most one by Cauchy–Schwarz. On \(\Re z=1\) use \(\sum_i w_i e_i(x)^2=1\) almost everywhere by the marginal formula, giving \(|f_z|\le1\). Hence \(|H|\le1\) by the strip maximum principle (multiply by \(e^{\epsilon z^2}\), then let \(\epsilon\) decrease to zero). At zero \(H=1\). Its inward real derivative, justified by the earlier heat count, is half of
+\(\sum_i w_i\log w_i+I(X;Y)\),
+so this sum is nonpositive. This proves the upper bound after passing to the limit by earlier-time domination.
+
+For (74), (33) gives a tail at time \(u\) between \(e^{-\Delta u}\) times two powers of \(u\), and the same upper estimate at \(u-1\). The first \(r\) energies cost at most \(u^C e^{-\Delta pu/2}\) in the count and in its weighted derivative by the square bound, negligible since \(p>2\). Use \(E e^{-uE}\le e^{-(u-1)E}\) on the tail and (76).
+
+For (75) with \(0<\lambda<m\), (56) applies at \(u\) and \(u-1\), giving the two exponents as in (54), unchanged by \(o(u)\) in the volume log. The initial energy costs are now exponentially small in \(pu\). For \(\lambda\ge m\), convexity gives
+\[
+      \log M(u)+u\,\frac{\sum_i E_i e^{-uE_i}}{M(u)}
+                           \le (1+u)\log M(u-1).
+\]
+The long reading after (55) and (53) give the right upper exponent, and the matching lower exponent from \(\log M(u)\) if \(\lambda>m\). At equality use \(M(u)\ge M((1+\delta)u)\) with the **same** volume. The already proved lower estimate for \(\log M((1+\delta)u)-\log r\) has exponent, measured per \(u\), at least \(-2m\delta\). Send \(\delta\downarrow0\). This proves (75).
+
+
+**PROVED • improvement of the lower thermal prefactor.** In (34) and in the lower bound on \(f(t)\) following (55) one can replace the third power of the logarithm by its **\(3/2\) power**. Here is an argument that bypasses counting individual residues for this estimate. Put \(H_t({\bf L})=e^{\Delta t}U_r(t;{\bf L})\). For each fixed \(D>1\) and suitable \(K,c>0\), for large \(t\),
+\[
+          H_t({\bf L})\ge c\,\frac{V}{(t\log t)^{3/2}},
+           \qquad K\sqrt{t\log t}\le L_i\le t^D .                  \tag{77}
+\]
+
+Indeed on \([S, S^{D'}]^3\) with fixed sufficiently large \(D'\) we have (36) on \(S/J\le t\le5S/J\) for fixed large \(J\), by that proof with the polynomial-range enlargement in (72), still using just two powers and any sufficiently small fixed \(\eta>0\). Subtract the volume polynomial fit at the cubes of side \(S,2S\) from \(H_z({\bf L})\), calling the difference \(D_z\) for complex time \(z\). On that real interval \(|D_z|\le e^{-c_1 S}\). For \(\Re z\ge S/(2J)\),
+\[
+                  |e^{-\delta_S z}D_z|\le S^{C},\qquad
+                          \delta_S=C'(\log S/S)^2 .
+\]
+This uses the lower edge in (33), also on these longer boxes. To see the latter extension directly, in the proof at (33) with threshold \(\Delta\) fit the same Chebyshev statistic on the polynomially large range here, using (36) on this range. All counts and fitting costs remain polynomial. For deleting the filter above \(z_\Delta\) in that argument, the growing-box \(V_2\) estimate gives the preliminary lower edge \(\Delta-O_{D'}((\log S)/S)\), enough for the \(e^{o(q)}\) bound there. Thus the same logarithmic squared lower-edge error follows. The number of terms through a fixed energy and the control on the rest at \(S/(2J)\) use the count at \(C''\log S\).
+
+At real \(t\ge S\) the two-constants principle therefore gives
+\[
+         |D_t|\le S^C\exp\{\delta_S t-c_2 S^2/t\}.
+\]
+For detail on the exponent, divide times by \(S\) and subtract \(1/(2J)\). On the right half-plane slit along the resulting fixed real interval the harmonic weight is at least \(c/(t/S)\). One can use directly a small constant times \(\int_I\log |(w+a)/(w-a)|\,da\), where \(w\) is the new variable and \(I\) a closed subinterval interior to the slit. It vanishes on the imaginary axis and at infinity, is bounded on the slit by log integrability, and has the stated lower bound on the real ray. Apply the maximum principle to the log modulus with this barrier. Hence for \(S\le t\le c_3 S^2/\log S\) the fit error is \(\le S^{-10}\), by small enough \(c_3\).
+
+For each such \(S,t\), \(H_t(S^3)\) is bounded below by an absolute positive constant for large \(S\). In fact the fit divided by volume is affine in volume. Its value at \(2S\) in side length is at most a constant times its value at \(S\), plus \(O(S^{-10})\) **before division**, by nonnegativity at a smaller volume. For this comparison use the fit starting at \(S/2\) and reduce \(c_3\) throughout to allow it. Thus
+\[
+             H_{2t}((2S)^3)\le H_t((2S)^3)^2
+                           \le (C H_t(S^3)+C S^{-10})^2 .
+\]
+Starting below a sufficiently small constant would keep all simultaneous doublings below \(1/2\). This is impossible since the first tail level contributes a weight tending to 1 by (33) on those doublings.
+
+Finally take \(S=K\sqrt{t\log t}\) with large \(K\). The same affine fit is nonnegative up to its error also at a cube of volume at least \(2V\) (increase \(D'\)). Interpolating between the initial and that larger volume gives (77). Use time \(s/8\) in (2) for the defect and the long reading at \(L=K' t\) as for (34) and (55) for both pressures. This proves the improvement without changing the location of the still unknown Wilson estimate.
+
+
+## Boundary of the result
+
+**CHECKED by this run.** The shortest outstanding numerical inequality can also be stated using just one ratio. Under M for fundamental \(SU(2)\), with the same tuning on the two ordinary tori, it is
+\[
+ \sup_{u>0,\ p\in\mathbb N,\ p\ge2}
+ \left[\log p-\liminf_{P\to\infty}\liminf_{\text{mesh}\to0}
+    \log\frac{Z_a(u;(pu)^3)^2}{Z_a(2u;(pu)^3)}\right]=+\infty .
+\]
+The mesh and period limits here use the ordered family of M. This equivalence was proved in (61), including a one-value sufficient threshold. For the same question in the original probability law the outstanding upper bound is (65) below \(\log p-K\) with arbitrarily large \(K\), in the ordered sense. These are alternatives, not two estimates needed together. I have no dynamical bound of either kind at the actual couplings. Strong-coupling comparison in (40), gauge invariance of the tree, and the small circle information do not supply one. The massless table shows the limitation of a purely structural argument, without contradicting a Wilson claim.
+
+**CHECKED by this run • record.** The supplied source hashes were checked again (`scratch/source-hashes.log`). All 37,673 entries in the pinned November manifest check log read OK. Those are file checks. I used the November formal results as citations and did not compile that development. The arguments here are written mathematical proofs or the indicated checks and conditional uses, with no numerical, finite-search or machine-evaluated proof premises. I ran no Lean job and there is no `#print axioms` output. PDF text extraction was nonnumerical. The machine rejected the attempted priority and data-limit controls on that extraction. An intermediate edit of this report lost its then tail, which I reconstructed and checked. Frozen inputs were untouched. The new arguments are unrefereed.
+
+RESULT: PROVED conditionally that (2567) yields the full positive finite gap on an original matched theory, with finite sampling and one-size equivalents. CHECKED 1204 and 1207 without finding a false implication. Neither (2567) nor its failure is proved for SU(2). The first missing Wilson estimate is the unbounded saving against log p in the displayed ordered ratio or equivalently (65). The all-group and conventional identification requirements for Jaffe–Witten remain.

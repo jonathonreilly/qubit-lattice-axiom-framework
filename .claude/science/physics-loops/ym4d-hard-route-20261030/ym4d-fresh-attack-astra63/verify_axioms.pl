@@ -13,7 +13,7 @@ sub slurp {
 }
 my $book = slurp('../build.md');
 my $tot = 0;
-for my $id (qw(Radial Grid Wall First Face Weight)) {
+for my $id (qw(Radial Grid Wall First Face Weight Loop)) {
     my $log = slurp("$id.log");
     my $src = slurp("$id.lean");
     die "unexpected stderr $id" if length slurp("$id.stderr");

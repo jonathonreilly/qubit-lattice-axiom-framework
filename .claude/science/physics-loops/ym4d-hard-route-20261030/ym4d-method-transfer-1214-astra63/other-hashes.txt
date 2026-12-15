@@ -1,0 +1,6 @@
+b58787bac4e4f7099f1451022053aa1d78e667d2329c2b77da23f89c6ea3a574  ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/GOAL.md
+403df0ecb95b1ac033b3a1789d6fafa096f814472a0a10813e7a3947cdad4898  ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/FINISH.md
+4a527a761560b4b5e5fa822d74d0c0dd1a409834c079bdf6c975b5ad81357f11  ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmtev-contract-r8.md
+a17b34c61128716e9fe501053c3e53e0855f4e176e64c3c06618405097061267  ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmtev-skeleton-r1.md
+a6370d269f3477bf1f7478fd1f2c4b55e73fb094f25b58fd30dc1a58edba01ca  ~/ym4d-lead/method-transfer-2456/_out/reading.md
+3558403ca14c11e382f73a09e548222708540bfdf478cf96aa11c52d43e23e09  ~/ym4d-lead/grok-testcheck/dl/jw-official/yangmills.pdf

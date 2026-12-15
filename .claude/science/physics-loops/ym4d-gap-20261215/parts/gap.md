@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**Eight-thirds seed bound with fixed positive slack.** The [weighted filling](../../../../../research/mass-gap/ym4d-20261215/followup/fill14.md) and the [full calculation](../../../../../research/mass-gap/ym4d-20261215/followup/seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows. Test the zero-slack losses by keeping the two surviving transports as one color tensor. Extend the seeded perimeter range with the full plane convolution and track the residual norms under replication. Continue the local witness investigation.
+
 **Cancellation in individual square merges and signed derivatives.** The [smooth residual](../../../../../research/mass-gap/ym4d-20261215/followup/smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](../../../../../research/mass-gap/ym4d-20261215/followup/der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons. Check that the first filling can use the gain twice in the absence of independence. Count all stopped terms at $\lambda=m^{4/3+e}$.
 
 **A second residual test with iterated local moments.** The [combined estimate](../../../../../research/mass-gap/ym4d-20261215/followup/double13.md) uses a deeper local Ward expansion for unweighted moments and a signed filling of the first residual. It gives $\beta\le C n^{73/25}$ for every sufficiently large passing seed. The $m^{-1/200}$ margin is small and the proof remains subject to audit. Audit the local frame divergence and the depth-two residual. Test the plane fourth moment route against the quadratic error from small squares, with the goal of gaining beyond $m^3/(\lambda^2\sqrt S)$. Separately seek a Wilson-specific bounded local witness at the full-slice crossing.
@@ -104,6 +106,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Eight-thirds seed bound with fixed positive slack under the hypotheses above. Test the zero-slack losses by keeping the two surviving transports as one color tensor. Extend the seeded perimeter range with the full plane convolution and track the residual norms under replication. Continue the local witness investigation.
 
 - argued: Cancellation in individual square merges and signed derivatives under the hypotheses above. Check that the first filling can use the gain twice in the absence of independence. Count all stopped terms at $\lambda=m^{4/3+e}$.
 

@@ -1,0 +1,3 @@
+0 largest 0
+1/50 largest -1/50
+near label counts, endpoint and missing-gain controls passed

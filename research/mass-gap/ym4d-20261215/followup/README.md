@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Eight-thirds seed bound with fixed positive slack
+
+The [weighted filling](fill14.md) and the [full calculation](seed14.md) give $\beta\le C_\epsilon n^{8/3+\epsilon}$ for every fixed $\epsilon>0$ and all sufficiently large passing seeds. The comparison is conditional on (J9.1), with even periods chosen after all fixed parameters. No endpoint or matched gap follows. [Check](fill14.py) and [output](FILL14.txt). [Check](seed14.py) and [output](SEED14.txt).
+
 ## Cancellation in individual square merges and signed derivatives
 
 The [smooth residual](smooth14.md) gains $\Lambda^{-1/4}$ in second norm through a signed product at each merge for $\lambda\ge\Lambda$, $R\gtrsim\Lambda^{5/8}$ at the stated powers. The [signed derivative bound](der14.md) exploits the sum over a whole rectangle before charging a packet frame rotation. Both require the seeded volume comparisons. [Check](smooth14.py) and [output](SMOOTH14.txt). [Check](der14.py) and [output](DER14.txt).

@@ -1,0 +1,1 @@
+residual exponents, failed gains and path weights passed

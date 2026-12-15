@@ -1,0 +1,54 @@
+# The four-dimensional SU(2) mass gap
+
+Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
+
+For verification, each note has a corresponding diagnostic in tests, with one-box using one_box.py. No note is independently verified. All nine analytic verification obligations remain open. The lead of the OpenAI Codex investigation wrote the one-box and bridge notes, and the strong-coupling note with the seed worker. The cube, seed, scrutiny, detect, slab and outside workers wrote the corresponding notes. The lead read the material for synthesis. All are of the same lineage.
+
+See [the current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) for subsequent work.
+
+## The result to read first
+
+See [the one-box note](parts/one-box.md), especially (P4) through (P6). For one ordinary periodic cube of spatial side $s$ put $Z_j=Z(js/4;s^3)$ for $j=2,3,4$ and form
+
+$$
+ H=Z_2^2/Z_4,\qquad D=H(1-Z_3^2/(Z_2Z_4)).
+$$
+
+Under the matched construction and comparison assumptions specified there, $D\le e^{-CH}$ for a sufficiently large absolute $C$ is sufficient. We do not know $C$ numerically or whether the estimate holds. This is not the repo's (2567) with fewer boxes. The tolerance and times change. The proof combines earlier ordered heat comparisons, a geometric time allocation, and the imported motion bound (1667). For a version independent of the numerical constant, it suffices to bound $H$ and make $D$ tend to zero along some sequence of physical sides. All three times must come from one coherent tuning. Take the ordered limits at fixed physical shape first.
+
+Equations (P5) and (P6) reduce both inputs to integrals of connected correlations in separated time layers. Either color of cuts leaves identical open chains. The calculation is exact at finite cutoff. The strong-coupling comparison gives a bound on these integrals only in its own regime. The first outstanding Wilson task is to control their differences, keeping cancellation before taking absolute values, at the actual large inverse couplings.
+
+## Plan and outcome
+
+Six parallel investigations and a lead synthesis focused on different ways the argument could succeed or fail. Each produced a written argument with checks, an obstruction, or both. Claims labeled as prior results in the notes remain subject to their own original assumptions. Equation tags are local to each note.
+
+| Note | Route and outcome | Missing input or limitation |
+|---|---|---|
+| [01](parts/one-box.md) | One cube, ordinary sums, and two separated collections of plaquettes | Matched Wilson bound on both integrals |
+| [02](parts/seed.md) | Neutral trace lower bound and loss of information in long disjoint products of bare links | Excludes sublogarithmic transfer times. The physical-time upper bound remains open. |
+| [03](parts/strong.md) | Direct analytic extremization of the neighboring link influence and orientation-sensitive decay | The strong-coupling method ceases to contract. The known threshold has separate prior work. |
+| [04](parts/scrutiny.md) | An equal-time sufficient test with a relative heat tail, plus an insufficient-data counterexample | The condition is required throughout a tail of large physical sizes. |
+| [05](parts/cube.md) | Two discrete choices of spatial sizes | Time and grid spacing trade off. |
+| [06](parts/detect.md) | A rotation argument for sparse dips in normalized stress shear | Requires the implementing stress tensor, vacuum and local-net assumptions, and an infrared estimate. |
+| [07](parts/slab.md) | Local two-patch contraction | The strict critical-ratio saving for calibrated bounded marks is open. |
+| [08](parts/outside.md) | A quasi-local operation gives a relative entropy lower bound | Needs real-time localization, section matching and a pressure rate. A rate alone does not exclude extra vacua. |
+| [09](parts/bridge.md) | A single correlation difference can connect the stress and pressure approaches | Requires common phase and scale control. |
+
+We would prioritize (P6) and separately pursue the shear approach of Note 06, which does not use the ordered momentum comparison in Note 01. Do not use a finite-cutoff gap, a shrinking physical period, a restricted observable without a detection theorem, or near-Haar raw product readings as a substitute for a bound on the full low spectrum.
+
+## Running the checks
+
+Use Python 3.12 and SymPy 1.14.0 to reproduce the recorded environment. From this directory run
+
+    python3 -m pip install -r requirements.txt
+    python3 run_checks.py
+
+The checks are deterministic. [VERIFICATION.txt](VERIFICATION.txt) records the run. The scripts use rational or symbolic checks and some elementary floating-point controls in the entropy and combined arguments. They deliberately include examples in which a changed sign, an omitted term, or a weakened hypothesis would fail. They use no Wilson trajectory dataset. The controls cannot replace proof of the analytic bounds. No Lean replay was performed.
+
+## Pinned references
+
+- [Historical main branch](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/8b11ae2bb95e641494fe75ed83d108ee712fa3a9/research/mass-gap). Its status predates the working branch.
+- [PR 10132, working directory](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/db64d2c37fa8eccea74689296f248f39bc76d985/.claude/science/physics-loops/ym4d-hard-route-20261030). In this directory the “continuum notebook” or “December notebook” is ym4d-fresh-attack-astra63/build.md, the slab notebook is ym4d-two-slab-astra63/solution.md, and the neutral test is lean/gapchain/GapChain/Stage0.lean. The long files may require viewing the raw version. The main comparisons were (1008), (1017), Theorem 524, (1667), (1675), Proposition 791, (1688), (2228)–(2229), (2443), (2567), and the separate slab argument (822). Broadly, prior results include single-size tests and many-size tests. We did not treat the one-box idea itself as new.
+- [PR 10133, crossover calculation](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/89faef229ff6e6bde42baad15ed8270c2f4087d8/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/MASS_GAP_CW_CROSSOVER_ATTACK.md). Note 03 addresses the small-coupling comparison and its range.
+- [Earlier local-block witness](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/f76f6c649cff7dffbab664d8976e680e8f287fe9/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/MASS_GAP_LOCAL_BLOCK_ASTRA.md). Note 02 gives related finite-lattice estimates.
+- Other primary references and credits appear in each note. This was a targeted source review. The research directions share a model lineage and can share mistakes.

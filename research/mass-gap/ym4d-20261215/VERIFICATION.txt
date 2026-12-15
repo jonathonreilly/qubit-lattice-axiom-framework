@@ -1,0 +1,34 @@
+Python 3.12.16  SymPy 1.14.0
+
+bridge.py
+Truncation, scale comparison and thermal-loss controls passed.
+
+cube.py
+cube: exact list checks and negative controls passed
+
+detect.py
+Curl, shear, rotation, induction, finite frame and exponent controls verified.
+
+one_box.py
+One-box time budgets, distortion and failed small-energy control passed.
+Three partition sums, moment identities, level exclusions and normalization passed.
+Two-color seam cuts, noncommuting transfer control and failed recoloring passed.
+
+outside.py
+Entropy gain, failed stronger claims, and exact pressure exponent checked.
+
+scrutiny.py
+Equal-time controls passed. Relative-only test and sign mutation rejected.
+
+seed.py
+Plaquette packing, residual products, weights and threshold hold. Mutants rejected.
+
+slab.py
+Exact transfer, shift and exponent controls passed
+
+strong.py
+Sphere moment coefficients, variance sign and link counts passed.
+TV derivative and sign control passed. Rational threshold enclosure passed.
+Temporal walk counts and spectral crossing passed.
+
+All nine finite checks passed. No continuum or formal verification is implied.

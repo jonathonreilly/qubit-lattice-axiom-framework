@@ -15,5 +15,6 @@ standing. The rule is the row "Research sections" in
 Each part says who wrote it and who read it. Words such as "frozen" and
 "checked line by line" are defined in each section's README. They are project
 words, not the standing words of `docs/ai_methodology/RULES.md` section 1.
+| [mass-gap/ym4d-20261215/](mass-gap/ym4d-20261215/README.md) | SU(2) mass gap, one cube, Wilson layers and continuum alternatives | finite controls only, independent analytic verification open |
 
 A new section adds its row here in the PR that adds the section.

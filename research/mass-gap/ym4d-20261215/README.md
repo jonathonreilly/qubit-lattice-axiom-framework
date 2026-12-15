@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+A [positive decomposition](followup/blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](followup/gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements.
+
 The [electric projection](followup/center8.md) for odd scale factors pays the factor eight once over the whole sequence. It uses adjoint data with the twist partition weights. The required lower bound for that law is open.
 
 The [corrected sign record](followup/winding7.md) recovers the full normalized translated trace up to explicit errors at fixed shape by adding three winding bits to each of two finite observations. The [two-collar bound](followup/pair7.md) uses two binned observations on a single Wilson torus. The [finite recurrence](followup/aligned7.md) needs a lower bound on their shifted affinity or a sufficient fraction of stable predictions on aligned meshes. Both estimates remain open. See [the working extensions](followup/README.md) for the earlier score, obstacles and source readings. The imported gap conclusion through Theorem 144 concerns each nontrivial phase with the specified matching inputs. Vacuum uniqueness in a phase is a premise of the detector theorem. Uniqueness of the phase or vacuum of a mixture does not follow.

@@ -1,0 +1,6 @@
+shifted Gaussian negative log affinity 0.02120293
+five compressed cross-norm bounds passed
+n=8 relative variance of sign residual 0.142342
+n=16 relative variance of sign residual 0.070597
+n=32 relative variance of sign residual 0.035192
+n=64 relative variance of sign residual 0.017582

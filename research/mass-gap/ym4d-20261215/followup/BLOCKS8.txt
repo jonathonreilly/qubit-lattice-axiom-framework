@@ -1,0 +1,2 @@
+Gaussian integral and dyadic positive decompositions passed.
+24 geometric prefix chains and equivariant reconstructions passed.

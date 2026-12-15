@@ -12,6 +12,8 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "BLOCKS8.txt": ("blocks8", ""),
+    "GAUSSIAN8.txt": ("gaussian8", ""),
     "CENTER8.txt": ("center8", ""),
     "TENSOR-CHECKS.txt": (
         "atg-cube atg-outside atg-phase atg-seed atg-shared",

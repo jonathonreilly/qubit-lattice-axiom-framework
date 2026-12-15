@@ -3,6 +3,8 @@ lease_until: 2026-12-15T18:25:00Z
 
 ## State of attack
 
+**One-layer records and the massless control.** A [positive decomposition](../../../../../research/mass-gap/ym4d-20261215/followup/blocks8.md) gives a countable measurement of one spatial layer and its two adjacent crossings that lower-bounds the translated trace at every cutoff. Its finite version costs order $n^3+\log(2+\beta)$ bits with an explicit error. In the [massless Gaussian control](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian8.md), early small losses coexist with a total cost asymptotic to $\pi^2(L/u)^3/90$ even with sparse sign measurements. Bound the Wilson cost of refining the cells under the geometric mean law. Absolute entropy of the record does not control its translated affinity.
+
 **Neutral sector across odd periods.** The [electric projection](../../../../../research/mass-gap/ym4d-20261215/followup/center8.md) for odd scale factors pays the factor eight once over the whole sequence. It uses adjoint data with the twist partition weights. The required lower bound for that law is open. Try to control the conditional sign weight w under the geometric mean of the translated pair densities. Uniformly mixing the eight normalized measures gives the wrong weights. Keep the unprojected alternative.
 
 **Reproduction.** [Full replay](../../../../../research/mass-gap/ym4d-20261215/README.md#reproduce-the-research-record) includes the synthetic $H_0=40$ trial that missed a positive margin at step 26, alongside $H_0=34$. The initial value had been changed after the first trial. Neither is a measured Wilson input. The next mathematical obligation is unchanged.
@@ -54,6 +56,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PositiveSingleLayerRecord on Wilson and SparseGaussianControl in a separate massless model -> successive conditional losses
 
 - argued: NeutralPeriodTransport for odd factors given heat and shape hypotheses -> AlignedFiniteGrowth with projected affinity
 

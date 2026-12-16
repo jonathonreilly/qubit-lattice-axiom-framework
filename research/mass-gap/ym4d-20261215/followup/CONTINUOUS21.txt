@@ -1,0 +1,4 @@
+All-degree kinetic inequality samples, absolute block-tail and deletion constants: pass
+Exact correlated seed-factor integration and connected degree cancellation before wrapping: pass
+True per-period Perron subtraction, not division by kinetic reference: pass
+Massless, wrapping/degenerate controls and fixed-aspect scaling of anisotropic bound: pass

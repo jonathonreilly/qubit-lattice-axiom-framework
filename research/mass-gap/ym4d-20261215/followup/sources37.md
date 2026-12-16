@@ -13,6 +13,8 @@
 
 Next bound the physical-scale **neutral** heat or the TH37 paired information on the calibrated sequence, keeping track of precisely which algebra is controlled. A direct alternative is to exhibit nonzero spectral weight arbitrarily close to zero on that same sequence. To move beyond TH37, target joint spatial fluctuations of a pair of separated-time marks, using the four-axis Wilson law. W37 meets the one-time assumptions even with small heat. For either route control all zero directions, including new invariant variables in the several-time completion, and prove the needed reconstruction. Exclusion for selected probes or the complement of a growing projection is insufficient.
 
+As a sensitivity check, [SE37](sensitivity37.md) compares exactly identical one-time visible laws with opposite answers for the several-time gap. Its shared change in rates can be arbitrarily weak. Equation (2) is an exact test on the normalized Wilson cylinder. Its limiting value there remains open. No empirical measurement supplies a premise for these deductions.
+
 ## Primary proof passages and limits
 
 Reused the separate [OpenAI](reading-openai.md), [Alpöge](reading-alpoge.md) and [prior round](sources36.md) records. The direct passages in [AT37 §6](tensor37.md) and [TH37 §6](theta37.md) were also checked by the integrating lead.
@@ -30,12 +32,12 @@ The starting branch head was d57c4a4eb01a282061d53fd80cb12ddfbf2b3701. Main rule
 * tensor37, tensorcheck37, matching37 and phasecheck37 worked on local transitions, spatial entropy and the invariant algebra. theta37, thetacheck37 and coexistcheck37 worked on smoothed readings, the crossing and hidden windings.
 * outside37, independent37 and outcheck37 tested log-concavity and the replica comparison. words37 and wordcheck37 developed and checked the multitime control with the lead. The name independent37 does not signify independent verification.
 
-Run the following in the followup directory with Bash. The twelve programs and logs agreed here using Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0. Floating-point output can vary by platform. These are finite diagnostics of specific calculations and failure cases, with no trajectory inference or proof certification.
+Run the following in the followup directory with Bash. The thirteen programs and logs agreed here using Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0. Floating-point output can vary by platform. These are finite diagnostics of specific calculations and failure cases, with no trajectory inference or proof certification.
 
 ~~~bash
 set -eo pipefail
 export OPENBLAS_NUM_THREADS=1
-for file in angle37 coexist37 gas37 heat37 match37 other37 outside37 pairs37 tensor37 theta37 twist37 words37
+for file in angle37 coexist37 gas37 heat37 match37 other37 outside37 pairs37 tensor37 theta37 twist37 words37 sensitivity37
 do
   log=$(echo "$file" | tr 'a-z' 'A-Z')
   python3 "$file.py" | diff -u "$log.txt" -

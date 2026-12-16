@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:28:44Z
+lease_until: 2026-12-16T22:31:00Z
 
 ## State of attack
+
+**SE37.** Varying one coupling in the W37 controls gives identical single-time laws and arbitrarily close bounded product observations, yet opposite answers for a gap in the generated several-time space. A shared-rate test separates them with a signal of order ρ². Its formula is exact on true Wilson, with the limiting estimate open. [sensitivity37](../../../../../research/mass-gap/ym4d-20261215/followup/sensitivity37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sensitivity37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SENSITIVITY37.txt) · [sources37](../../../../../research/mass-gap/ym4d-20261215/followup/sources37.md)
 
 **W37 and round 37 handoff.** In a control with product SU(2) crossings and global rate switches, logarithmic-period heat tends to one and every visible one-time estimate passes, yet one separated-time word has a tail of order (1+T)⁻² above the kernel and fixed-increment return ratio tending to one. Versions have one or two vacuum directions. This control lacks the spatial interaction and four-axis symmetry of Wilson. [words37](../../../../../research/mass-gap/ym4d-20261215/followup/words37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/words37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WORDS37.txt) · [sources37](../../../../../research/mass-gap/ym4d-20261215/followup/sources37.md)
 
@@ -416,6 +418,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SE37 (2)–(3) → test spatially averaged reflected two-time products at the chosen calibration. State which assumptions distinguish the gapped and gapless controls and which are proved on the isotropic law. Keep nonzero momentum, hidden zero directions, physical matching and the GA30 bound separate.
 
 - argued: W37 §§5–7 → test the joint spatial fluctuations of separated-time readings with the actual four-axis Wilson law. Obtain the physical-scale neutral heat or paired information bound on a common nontrivial calibration or demonstrate arbitrarily low local weight there. The several-time completion, invariant directions and physical matching require separate control.
 

@@ -1,0 +1,5 @@
+strength 0.000000  max power change 0.0000000  scaled variance 0.0000000000
+strength 1.000000  max power change 0.0520002  scaled variance 0.0005086443
+strength 0.250000  max power change 0.0125789  scaled variance 0.0000307110
+strength 0.062500  max power change 0.0031191  scaled variance 0.0000019153
+strength 0.015625  max power change 0.0007782  scaled variance 0.0000001197

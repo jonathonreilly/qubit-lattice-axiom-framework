@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R23 integrated handoff
+
+[Complete replay and concrete next obligations](R23-REPLAY.md): 196 finite diagnostics, all 171 saved outputs matched; no proof verification.
+
 ## R23 stationary robust decoder collar and general signed mask costs
 
 [RC23](tube23.md) uses a simultaneous every-subset mark generating function and the true compression top ratio to prove local decoder surgery is robust also under its own stationary law, then integrates fixed full sign-flip tubes exactly into nonlinear staple partition-ratio collars with uniform exponential representation error. [TM23](tensor23-mixed.md) proves actual arbitrary signed small-mask normalized overlap and all-face action covariance edge via a two-link mixed variation; convexity extends its overlap lower cost to bounded signed masks after scaling the mask. [ND23](curvature23-degree.md) proves matching quadratic-in-beta degree necessity for uniform exponential accuracy of the one-link collar in the stated polynomial family. [DC23](curvature23-direct.md) removes fixed-cell Gaussian hypotheses from the ordinary action covariance floor; [MC23](curvature23-mask.md) extends a weaker signed inhomogeneous covariance/affinity bound without the inherited mark estimate. [Check](tube23.py) and [output](TUBE23.txt). [Check](tensor23-mixed.py) and [output](TENSOR23-MIXED.txt). [Check](curvature23-degree.py) and [output](CURVATURE23-DEGREE.txt). [Check](curvature23-direct.py) and [output](CURVATURE23-DIRECT.txt). [Check](curvature23-mask.py) and [output](CURVATURE23-MASK.txt).

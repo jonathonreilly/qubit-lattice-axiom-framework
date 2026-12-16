@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [combined bound](followup/fifth15.md) argues $\beta\le C_\epsilon n^{12/5+\epsilon}$ at all sufficiently large passing seeds for each $\epsilon>0$. It uses [an unbounded smooth multiplier](followup/three15.md), [signed products through triples](followup/residual15.md) and the cubic estimate. No endpoint or physical matching follows.
+
 The [path summation](followup/cube15.md) controls the original real cube terms at $\lambda\ge m^{6/5+e}$ with $R\asymp m^{1+e/2}$ under the neutral seed. Keeping the derivative location removes a loss of the full radius.
 
 The [centered planar merge](followup/quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain.

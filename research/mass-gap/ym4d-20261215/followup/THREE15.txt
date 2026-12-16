@@ -1,0 +1,1 @@
+list recursion, plane charge, interpolation and cubic costs passed

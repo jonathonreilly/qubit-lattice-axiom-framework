@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A self-test with centered products gives 12/5 with slack
+
+The [combined bound](fifth15.md) argues $\beta\le C_\epsilon n^{12/5+\epsilon}$ at all sufficiently large passing seeds for each $\epsilon>0$. It uses [an unbounded smooth multiplier](three15.md), [signed products through triples](residual15.md) and the cubic estimate. No endpoint or physical matching follows. [Check](three15.py) and [output](THREE15.txt). [Check](residual15.py) and [output](RESIDUAL15.txt). [Check](fifth15.py) and [output](FIFTH15.txt).
+
 ## Cubic stops at every fixed depth
 
 The [path summation](cube15.md) controls the original real cube terms at $\lambda\ge m^{6/5+e}$ with $R\asymp m^{1+e/2}$ under the neutral seed. Keeping the derivative location removes a loss of the full radius. [Check](cube15.py) and [output](CUBE15.txt).

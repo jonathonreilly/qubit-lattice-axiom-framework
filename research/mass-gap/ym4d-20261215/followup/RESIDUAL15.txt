@@ -1,0 +1,3 @@
+slack 0 single 0 first residual 0
+slack 1/100 single -3/200 first residual -1/50
+three signed gains and lost derivative margin passed

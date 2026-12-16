@@ -1,0 +1,3 @@
+Uniform finite local source and equal-time plaquette variance constants: pass
+Exact interacting circle source; prewrap Taylor cancellation and wrapping failure: pass
+Uniform centered reflection-semigroup contraction versus massless-volume control: pass

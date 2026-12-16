@@ -4,12 +4,12 @@ math \) 1082
 math \[ 52
 math \] 52
 headings 28 tags 0 theorems 0 corollaries 0
-transfer.md 5119 lines
-math \( 6677
-math \) 6677
-math \[ 586
-math \] 586
-headings 201 tags 332 theorems 38 corollaries 6
+transfer.md 6036 lines
+math \( 7735
+math \) 7735
+math \[ 695
+math \] 695
+headings 233 tags 392 theorems 44 corollaries 6
 34	Theorem 1. Compactness in physical momentum
 238	Corollary 1. No missing zero modes from rounding a side
 301	Theorem 2. A single stress correlation detects the whole gap, to a sharp factor of two
@@ -54,4 +54,10 @@ headings 201 tags 332 theorems 38 corollaries 6
 4705	Theorem 36. A larger one-box entrance
 4807	Theorem 37. A count at a single spatial transfer on the thermal tori
 4966	Theorem 38. A quantitative all-group implication on the October witness
+5125	Theorem 39. Every point in a momentum ball on the same incoming list
+5194	Theorem 40. An almost sharp price for a hard energy cutoff
+5356	Theorem 41. A three-dimensional pressure bound at the full mass rate
+5574	Theorem 42. Larger powers and a power at every exact momentum
+5778	Theorem 43. A full relative volume per free spatial position
+5877	Theorem 44. Three boxes, including arbitrarily close time lengths
 end structure checks

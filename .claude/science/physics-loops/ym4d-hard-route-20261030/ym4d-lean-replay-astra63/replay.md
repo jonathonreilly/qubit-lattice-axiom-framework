@@ -321,3 +321,175 @@ The independent OS footprint guard, which continued to work, stopped the alterna
 
 
 From 01:18 UTC the [local forwarding client](client/launch.c) runs the same locked compiler and passes Lean messages through. It avoids launching the Python interpreter for ordinary successful commands. [The isolated test](build-client-2.log) compared actual messages and outputs for a valid file and an intentional type error outside the release. Both exit codes and all bytes matched. The existing Python client still handles control commands and [its retry functions](client/finish.py) handle any nonzero result. [Installation receipt](build-client-3.log).
+
+The cold retry started at 497 MiB and ran out of memory as well. The next isolated trial passed with one in-memory unfolding hint for List.foldr. I interrupted the failed default build at a module boundary for this retry of the same source.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.RG08.Bands.Crest
+```
+
+[Full output](build-before-Crest.log)
+
+`build-before-Crest.log` finished with exit status 0.
+
+Resuming all four unmodified default targets after Lake accepted Crest.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-2.log)
+
+The [ordinary retry](build-memory-retry-20261215-204341-004882.log) and [cold single-threaded retry](build-cold-Crest-1.log) did not pass. The [isolated trial](build-hint-Crest2.log) and [Lake invocation](build-memory-retry-20261215-204742-277530.log) used only the List.foldr hint in the fresh process for this one file. I checked identical types and values by pointer, all import table entries through Lean.finalizeImport, and binary outputs against the trial. The interrupted [default target run](build-before-retry-1.log) returned exit 1 after the interrupt at the [locked boundary](build-lock-Crest.log). The terminal printed `^C`.
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+import hashlib
+o=Path('_out')
+lake=(o/'build-before-retry-1.log').read_text().splitlines()
+i=next(i for i,s in enumerate(lake) if s.startswith('error: YM/RG08/Bands/Crest.lean:60:6:'))
+print(*lake[i:i+4],sep='\n')
+for l in (o/'build-memory-retry-20261215-204742-277530.log').read_text().splitlines():
+ if l.startswith(('unfolding order:','checked with Lean.','kernel (','Process exit ')):print(l)
+for ext,folder in [('olean','lib/lean'),('ilean','lib/lean'),('c','ir')]:
+ p=Path('release/lean/.lake/build')/folder/('YM/RG08/Bands/Crest.'+ext)
+ t=Path('_tmp/test-Crest2')/('trial.'+ext)
+ for q in [t,p]:print(hashlib.sha256(q.read_bytes()).hexdigest(),q)
+ assert t.read_bytes()==p.read_bytes()
+PY
+error: YM/RG08/Bands/Crest.lean:60:6: (kernel) excessive memory consumption detected
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261215-204341-004882.log
+error: Lean exited with code 250
+unfolding order: List.foldr regular 1 -> abbrev, same type and value pointers
+checked with Lean.finalizeImport: 880231 indices, 476451 constants
+kernel (18 constants) Δ=11026ms rss=1019 peak=3091
+Process exit 0 resource.struct_rusage(ru_utime=2.067832, ru_stime=1.7626339999999998, ru_maxrss=3241508864, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=334365, ru_majflt=78240, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=1876, ru_nivcsw=46441)
+a3a4a0258015151fef5d5351e23fae2e62f8d9eda6995dbf283288740cbb4d44 _tmp/test-Crest2/trial.olean
+a3a4a0258015151fef5d5351e23fae2e62f8d9eda6995dbf283288740cbb4d44 release/lean/.lake/build/lib/lean/YM/RG08/Bands/Crest.olean
+3466185d0c9aee6d195233d7f514d6dd374145170bc47fb1a2fec57a74da8f02 _tmp/test-Crest2/trial.ilean
+3466185d0c9aee6d195233d7f514d6dd374145170bc47fb1a2fec57a74da8f02 release/lean/.lake/build/lib/lean/YM/RG08/Bands/Crest.ilean
+37ec340f2a575cea55993d9dbe0c835f01d7b4da14671b141bd1e9ee6775bd09 _tmp/test-Crest2/trial.c
+37ec340f2a575cea55993d9dbe0c835f01d7b4da14671b141bd1e9ee6775bd09 release/lean/.lake/build/ir/YM/RG08/Bands/Crest.c
+
+[exit 0]
+```
+
+After a kernel memory error I interrupted the failed Lake run at a module boundary (terminal exit 1). Retrying the unmodified module in a fresh process.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.XSpace.OnShell
+```
+
+[Full output](build-before-OnShell.log)
+
+`build-before-OnShell.log` finished with exit status 0.
+
+Resuming all four unmodified targets.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-3.log)
+
+The [first cold pass](build-memory-retry-20261215-211033-893241.log) failed in the kernel. I compared the successful [single-threaded trial](build-cold-OnShell1.log) with the Lake invocation. I kept all original unfolding priorities. Subsequent ordinary retries start in this configuration. [Launcher change](build-route-OnShell-1.log).
+
+```text
+$ python3 _out/fresh.py OnShell1 build-before-retry-2.log YM.XSpace.OnShell
+error: YM/XSpace/OnShell.lean:59:6: (kernel) excessive memory consumption detected
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261215-211033-893241.log
+error: Lean exited with code 250
+Retry logs build-memory-retry-20261215-211033-893241.log build-memory-retry-20261215-211531-146126.log
+checked with Lean.finalizeImport: 810840 indices, 431766 constants
+start elaboration Δ=1832ms rss=467 peak=3053
+kernel (38 constants) Δ=34869ms rss=3039 peak=3053
+Process exit 0 resource.struct_rusage(ru_utime=33.86941, ru_stime=1.187437, ru_maxrss=3214802944, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=486228, ru_majflt=0, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=6, ru_nivcsw=3601)
+98e96e6f5088bcbca57677567b62073d5650dae57fa896a3b3137f2bf550f330 _tmp/test-OnShell1/trial.olean
+98e96e6f5088bcbca57677567b62073d5650dae57fa896a3b3137f2bf550f330 release/lean/.lake/build/lib/lean/YM/XSpace/OnShell.olean
+6017dc682c7f25ffee568761e077bd3320e556cb64f2ef57e09c7d2700502453 _tmp/test-OnShell1/trial.ilean
+6017dc682c7f25ffee568761e077bd3320e556cb64f2ef57e09c7d2700502453 release/lean/.lake/build/lib/lean/YM/XSpace/OnShell.ilean
+2f4b077b1d3e27f4ea776fe2ee698c5623adce5992e2e9c474e252d92fadf838 _tmp/test-OnShell1/trial.c
+2f4b077b1d3e27f4ea776fe2ee698c5623adce5992e2e9c474e252d92fadf838 release/lean/.lake/build/ir/YM/XSpace/OnShell.c
+
+[exit 0]
+```
+
+The suffix of the other `OnShell` file, `YangMills.WilsonProof.NativeSupport.YM.XSpace.OnShell`, matched the same cold-start setting once. [It passed](build-memory-retry-20261215-211713-318137.log) with unchanged reduction priorities. I [qualified the special paths](build-route-precise-1.log) by the project root. The only files built with different reduction priorities so far are `YM.Planned.PRIMARY_INTEGRAL_295.Lumos` and `YM.RG08.Bands.Crest`.
+
+Both unmodified Challenge targets have now built, with the expected warnings. I ran their axiom queries separately with the installed stock Lean executable while the Solution builds were paused.
+
+```sh
+python3 _out/solo.py sh -c 'python3 _out/audit.py before ec1 ExistenceChallenge && python3 _out/audit.py before mc1 MatchingChallenge'
+```
+
+[Full output](build-audit-before-challenges-1.log)
+
+`build-audit-before-challenges-1.log` finished with exit status 0.
+
+These are the original Challenge imports only. I saved the exact corresponding command-log slices separately for validation.
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+p=Path('_out')
+s=(p/'build-audit-before-challenges-1.log').read_bytes()
+a=s.index(b'\nExistenceChallenge axiom commands ')+1
+b=s.index(b'\nMatchingChallenge axiom commands ')+1
+c=s.index(b'\nexit 0 wall ')+1
+for tag,block in [('ec1',s[a:b]),('mc1',s[b:c])]:
+ dest=p/('build-audit-before-'+tag+'.log')
+ data=(p/('build-audit-before-'+tag+'-stdout.log')).read_bytes()
+ assert block.endswith(data) and b'Lean status 0\n' in block
+ with dest.open('xb') as f:f.write(block)
+ print(data.decode(),end='')
+PY
+YangMills.jointExistence : ∀ (g : YangMills.GaugeGroup), g.IsSimple → ∃ free run, run.Realizes free
+'YangMills.jointExistence' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+YangMills.perturbativeMatching : ∀ (g : YangMills.GaugeGroup),
+  g.IsSimple → ∃ run, Nonempty (YangMills.PerturbativeMatching.MatchedRun run)
+'YangMills.perturbativeMatching' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+[exit 0]
+```
+
+The [fresh invocation index](retry-index.md) links the full logs for the dedicated jobs and guard retries, including any failed passes. Each cold retry operates on the same source and Lake setup.
+
+On larger import sets frequent page evictions cost over 200 ms per module. [Driver 17](driver17/pages.c) adjusts the eviction thresholds between warm steps, preserving the RSS and physical footprint guard and leaving over 1 GiB at the start of elaboration. Its [Lean and generated C](build-driver17-1.log) matched driver 15. [All ten original setup comparisons and module output comparisons](build-driver17-2.log) passed. The launcher selected it at 04:22 UTC.
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The unmodified `YM.Integration.FVA1Physical.MixedResets.LessonVac` hit the guard before elaboration. The [fresh retry](build-memory-retry-20261216-000120-350013.log) succeeded with the original unfolding priorities. In [driver 18](driver18/Driver.lean) the import step can drop resident mapped pages during large batches of changes in symbol counts. The [one-shot variant](cold18/Driver.lean) has the same paging changes. [Both compiled](build-driver18-1.log). The [comparison run](build-driver18-2.log) matched the Lake setup and all three output formats for each of the following files.
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+identical YM/Integration/FVA1Physical/MixedResets/LessonVac .olean .ilean .c
+identical YM/QuadraticLocal/Rebirth/Reprints .olean .ilean .c
+identical YM/QuadraticLocal/Rebirth/Tax .olean .ilean .c
+Selected /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/driver18/Driver sha256 40767a4fc6b1be6a6ef91a6e10fc109ff7a7029999ce98bcb429704a8dfa7fee
+```
+
+### Drafts and further unmodified build checks
+
+The [seven-file draft](draft-part1.patch) and [full draft](draft-proposed.patch) were rendered outside the release. The latter includes the literal schedule code (including the `Delays` spelling), the joined prediction, and complete candidate proofs for the calendar wrappers. [Git applicability test](build-draft-1.log) passed. These are initial drafts with **no Lean verdict**. The checkout diff in `edits.patch` remains separate.
+
+[Fresh launcher setup](build-route-18.log) selected the one-shot version with paging. The unmodified [Produce retry](build-memory-retry-20261216-001811-485673.log) completed successfully with ordinary unfolding priorities. [Driver 19](driver19/Driver.lean) overlaps the same two immutable folds for namespace visibility and specialization with map construction. A [harness build error](build-driver19-1.log) required moving the projection inside the `unsafe` expression, matching the installed `getModuleEntries` call. [Rebuild](build-driver19-2.log) and [18 original setup and output comparisons](build-driver19-3.log) passed. Both compilations of the harness printed
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The first cold worker with the new scheduling hit the guard at 4,516 MiB while assembling 19,632 imports of `YM.QuadraticLocal.Perspective.Grand`. [Worker log](build-worker-before-1.log). I restored driver 18 for the next worker during the automatic [single-file retry](build-memory-retry-20261216-003523-975054.log).
+
+The fresh Grand retry passed with ordinary priorities. [Driver 20](driver20/Driver.lean) brings down the working set before starting the overlapping folds on a large initial import. In selected nested array folds it avoids passing empty rows through the interpreter. Entries in each row and their order are unchanged. All indexable imported-entry arrays in the environment retain the original empty rows. See [the generator](sparse.py) and the registration code excerpts in [commands.md](commands.md) for the specific Batteries and Mathlib folds. The [build](build-driver20-1.log) printed
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[All 14 setup comparisons and all 14 sets of three byte comparisons](build-driver20-2.log) passed before selection at 05:38 UTC. The six comparable warm samples showed reduced extension time, but no material change in total import time between 19 and 20. No compiler proof errors were suppressed.

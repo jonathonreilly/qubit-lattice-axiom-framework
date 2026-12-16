@@ -1,0 +1,4 @@
+72 noncommuting plaquettes: interpolation and final conjugation verified
+Ending with reference multiplication alone fails the trace test
+Radial cost divided by s^3: 0.36538 0.96704 1.05388 1.06285
+Scale balance and slow-charge control passed

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:29:46Z
+lease_until: 2026-12-16T22:31:43Z
 
 ## State of attack
+
+**TW37.** The actual normalized Wilson transfer loses at least c exp(−C n²√β) in every nontrivial center sector over order β^(1/4) steps for n≥β^(1/3), with no neutral gap premise. There is also a smaller-box version and an unweighted endpoint overlap estimate. A frozen reference layer permits an exact Haar change of variables even for a charged test of tiny support. Still exponentially weak in area. Next reduce the interior cost before taking endpoint entropy. Same-family working result. [twist37](../../../../../research/mass-gap/ym4d-20261215/followup/twist37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/twist37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TWIST37.txt)
 
 **H37.** With the cited local Wilson estimates, log heat at even n,u is at most a polylogarithmic factor times (n/min(n,u,β^(1/3)))³. This improves the earlier β^(21/80) length. The reversal of the two derivatives and the second short score also give a local conditional action bound. A massless field and an extra slow state still pass. Next attack the mixed remainder at larger distances and the neutral heat at the matched physical period. Same-lineage only. [heat37](../../../../../research/mass-gap/ym4d-20261215/followup/heat37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/heat37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT37.txt)
 
@@ -404,6 +406,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SpreadTwist from TW37 (1) with RA37 -> integrate out interior fluctuations to lower the true cost seen at endpoints, then test the slowest surviving mode on the matched trajectory. Neutral vacuum and heat remain separate.
 
 - argued: ReversedHeat from H37 (1) under the stated earlier Wilson inputs -> control the true neutral trace at u of order log(L)/a. Beyond β^(1/3), improve the geometric transport and real-part errors. Retain the massless comparison.
 

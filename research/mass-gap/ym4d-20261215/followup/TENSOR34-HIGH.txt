@@ -1,0 +1,3 @@
+rational powers OK, odd-row gain necessary at the shorter margin
+order bookkeeping OK
+seam counts, weighted rows, offset and suffix controls OK

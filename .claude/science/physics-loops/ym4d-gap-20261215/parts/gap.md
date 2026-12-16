@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:48:28Z
+lease_until: 2026-12-16T19:53:17Z
 
 ## State of attack
+
+**UT34H.** The conditional permanent comparison for separated cube products now holds through $n\le\lambda^{7/5-\delta}$ on the specified periods at logarithmic degree, simultaneously in the coefficient array and integer lag. Two inner scores and an additional local Wick contraction reduce the cost of an unmatched endpoint to $O_{\log}(\lambda^{-21/10})$. The uncentered calculation gives the same error in the two-term action mean. With the AN34.7 and pressure inputs all unit cut vectors from the low fine band, including the isolated constant, have vanishing soft capped inverse moment for $T\to\infty$, $n^3T\le\lambda^{21/5-\xi}$, fixed $\xi>0$, and $n\ge8192\lambda^{5/8}$. Next compare different periods on the same local template and test inverse control in larger boxes. The Wick control remains massless. Same-family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/tensor34-high.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensor34-high.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR34-HIGH.txt)
 
 **CT34.** Under the §6 inputs, every even $n,u\ge4$ and $\beta\ge2$ satisfy $\log\operatorname{Tr}\mathcal R^u\lesssim (n/\min(n,u,\beta^{1/4}))^3$ up to powers of $\log(2\beta)$. The proof uses the ordinary Wilson law and actual Perron normalization. It keeps the same tree for observations and derivatives, charges only the surface columns and obtains the reduced-scale orientation mean directly by a signed sum. The volume dependence beyond $\beta^{1/4}$ and the massless control remain. Next reduce the entropy cost on larger collars, for example by conditioning the radial score errors before squaring them. Same-family only. [Proof and alternative powers](../../../../../research/mass-gap/ym4d-20261215/followup/collar34.md) · [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/collar34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/COLLAR34.txt)
 

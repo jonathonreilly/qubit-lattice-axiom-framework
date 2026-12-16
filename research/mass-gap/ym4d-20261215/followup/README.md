@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Extensive information and a necessary bound at the actual seed time
+
+The [dense noisy-label comparison](entropy16.md) gives $\log\operatorname{Tr}(\Pi R_{n^3}^{2m})\gtrsim(n/m)^3$ in the high-difference packet regime and hence $\beta\le C_\epsilon u^{16/7+\epsilon}$ for the actual passing time $u$ in (J9.1). It uses a conditional entropy estimate against all earlier labels, then the ordinary trace comparison back to side $n$. This remains a necessary condition. A slowly growing coupling such as $\log n$ at fixed short aspect is not excluded. [Check](entropy16.py) and [output](ENTROPY16.txt).
+
 ## Exterior conditioning and volume order spectral rank
 
 For the passing parameters of [the exterior estimate](exterior16.md), each fixed open positive interval for $-m\log R$ has neutral rank at least $c_I(L/m)^3$. Noisy shared labels give a separate lower bound $c_b(L/m^{1+b})^3$ on the logarithm of the neutral heat trace at time $2m$. Both use actual Wilson conditional averages. [Check](exterior16.py) and [output](EXTERIOR16.txt).

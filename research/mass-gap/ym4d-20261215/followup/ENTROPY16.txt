@@ -1,0 +1,1 @@
+powers, shell sums, parity-array failure and independent collision costs pass

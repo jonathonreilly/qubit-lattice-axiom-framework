@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**Extensive information and a necessary bound at the actual seed time.** The [dense noisy-label comparison](../../../../../research/mass-gap/ym4d-20261215/followup/entropy16.md) gives $\log\operatorname{Tr}(\Pi R_{n^3}^{2m})\gtrsim(n/m)^3$ in the high-difference packet regime and hence $\beta\le C_\epsilon u^{16/7+\epsilon}$ for the actual passing time $u$ in (J9.1). It uses a conditional entropy estimate against all earlier labels, then the ordinary trace comparison back to side $n$. This remains a necessary condition. A slowly growing coupling such as $\log n$ at fixed short aspect is not excluded. Try to falsify the single-derivative estimate with many labels, including cutoff-annulus hits. Then prioritize an upper bound on the neutral excess at a candidate passing time or exclusion of scalar weight with momentum at most energy in matched units. A sharper short-time lower bound alone cannot prove a gap.
+
 **Exterior conditioning and volume order spectral rank.** For the passing parameters of [the exterior estimate](../../../../../research/mass-gap/ym4d-20261215/followup/exterior16.md), each fixed open positive interval for $-m\log R$ has neutral rank at least $c_I(L/m)^3$. Noisy shared labels give a separate lower bound $c_b(L/m^{1+b})^3$ on the logarithm of the neutral heat trace at time $2m$. Both use actual Wilson conditional averages. Test the entropy cost for bits packed at spacing $Dm$ and bring the heat bound back to the original box. The present lengths obey $m/n\to0$.
 
 **Neutral multiplicity in every fixed packet energy interval.** In the passing regime of [the new rank argument](../../../../../research/mass-gap/ym4d-20261215/followup/multiplicity16.md), the neutral spectral rank in each open positive interval for $-m\log R$ divided by $(L/n)^3$ tends to infinity. The simultaneous trace-norm comparison uses all translates in a single Wilson field. The source follow-up records both tensor readings and the mirror dependency. Test polynomially many packets per block using a uniform two-probe estimate. Seek an obstruction at energies of order $1/n$ rather than $1/m$ with $m/n\to0$.
@@ -154,6 +156,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Extensive information and a necessary bound at the actual seed time under the hypotheses above. Try to falsify the single-derivative estimate with many labels, including cutoff-annulus hits. Then prioritize an upper bound on the neutral excess at a candidate passing time or exclusion of scalar weight with momentum at most energy in matched units. A sharper short-time lower bound alone cannot prove a gap.
 
 - argued: Exterior conditioning and volume order spectral rank under the hypotheses above. Test the entropy cost for bits packed at spacing $Dm$ and bring the heat bound back to the original box. The present lengths obey $m/n\to0$.
 

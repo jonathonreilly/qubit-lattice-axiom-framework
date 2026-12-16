@@ -1,0 +1,4 @@
+Exact arbitrary crossing sign fold (including noncommuting signed weights): 768
+Four cube incidences per face: 1536
+Cohomology multiplicity budget: 64 classes per achievable defect word
+Pressure exponent 0.803847577293368 hypothetical one-loop log n/beta 2.6917102912061885

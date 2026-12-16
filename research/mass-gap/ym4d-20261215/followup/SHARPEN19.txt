@@ -1,0 +1,6 @@
+same-bit tilt normalization: passed
+mixed orientation end count: passed 7680 branches
+bounded heat exponent alpha/4: 0.200961894323342 scale budget c=.20,.21: -439.9514972442717 7560.048502755713
+alpha = 0.803847577293368 alpha/7 = 0.11483536818476685
+scale separation (c=.11 passes, c=.12 fails) at beta=20000: -409.55738194888363 990.4426180511146
+massless sign-trivial heat at u/n=.001: 80.07851874074277

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:36:54Z
+lease_until: 2026-12-16T18:39:25Z
 
 ## State of attack
+
+**TS33.** Simultaneous color invariance permits a second Stein comparison of the recentered remainder. Under the listed Wilson inputs, a packet has norm response at most C log^C(2λ) m^8 λ^(−11/4) at t≥7 times the dyadic ceiling of λ^(3/16). With ε=1/4 and m≤λ^(1/64), all combinations contract for n≤λ^(7/4). The cyclic trace root at order ≥log dimension tends to zero even for n≤λ^4 with one unrestricted momentum coordinate and the other two away from zero. Next control the residual scalar covariance in larger boxes. Same-family only, no physical gap. [tensors33](../../../../../research/mass-gap/ym4d-20261215/followup/tensors33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensors33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSORS33.txt)
 
 **RP33.** Join oppositely oriented packet trees, correcting the base of reflected time-like plaquettes. With the AR30 Ward inputs the product of 2h centered radial marks on a common field has error at most C h 4^(−h) λ^(−ε) against matched independent Gaussian pairs for arbitrary integer lags and the stated spatial separation on each side. This now applies to the genuine reflected Gram entries. Match close partners first. Next control the operator norm over all product coefficients. Same-family only, no physical gap. [pairs33](../../../../../research/mass-gap/ym4d-20261215/followup/pairs33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/pairs33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PAIRS33.txt)
 

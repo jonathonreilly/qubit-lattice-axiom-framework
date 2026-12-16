@@ -1,0 +1,5 @@
+TS33 exponents -3/8 -3/4 -3/64 -51/64
+J31 refinement -81/64 -1/32
+Singular-color Stein moments 1215 zero gradients True
+Cyclic fifth moment 61/256 product trace 1
+Gapless common normalized squared overlaps 0.97631641 0.99850618 0.99990646

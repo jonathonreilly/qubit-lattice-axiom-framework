@@ -1,0 +1,7 @@
+fractional min=-0.02749, dyadic cases=240, max ratio=0.993446
+complex mixed-budget max=0.163170
+disjoint deletions=0.501510, coincident second=2.251503
+L=512, occupied modes=2196, lower log M=687.92
+L=2048, occupied modes=91124, lower log M=28545.66
+L=8192, occupied modes=3442950, lower log M=1078544.33
+folded-grid cases=21

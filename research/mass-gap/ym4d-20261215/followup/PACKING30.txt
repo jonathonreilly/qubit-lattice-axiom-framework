@@ -1,0 +1,4 @@
+dyadic cases 40 planted missing adjoints detected 22
+rounded site cuts and cyclic spacing verified
+fractional reblocking margins verified
+reflection means [1.0, 1.483199, 2.311077, 6.538571] without conjugation 0.516801

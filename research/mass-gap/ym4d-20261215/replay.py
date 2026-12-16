@@ -12,6 +12,10 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "REPLICA21-GLOBAL.txt": ("replica21-global", ""),
+    "MATCHING21.txt": ("matching21", ""),
+    "WARD21-TYPICAL.txt": ("ward21-typical", ""),
+    "CONTINUOUS21-HAMILTONIAN.txt": ("continuous21-hamiltonian", ""),
     "REPLICA21.txt": ("replica21", ""),
     "RESIDUAL21.txt": ("residual21", ""),
     "CONTINUOUS21.txt": ("continuous21", ""),

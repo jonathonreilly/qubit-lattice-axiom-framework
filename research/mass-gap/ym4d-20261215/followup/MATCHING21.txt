@@ -1,0 +1,5 @@
+Same-color first-component and second-real derivative linear edge errors vanish exactly.
+Dyadic seam-avoidance offset at every tested scale.
+Capped Hessian shell estimates uniform beyond the balancing scale.
+L8 interpolation, dyadic smooth residual and separated prediction exponents.
+Actual one-link SU(2) Haar quadratic and even-moment Ward identities numerically checked.

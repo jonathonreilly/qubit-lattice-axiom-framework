@@ -1,0 +1,3 @@
+One-link Casimir scaling at fixed sample degrees and exponential domination: pass
+Noncommuting norm limit, true top and trace convergence, min-max tail samples: pass
+Bare anisotropy product and massless spatial-volume failure controls: pass

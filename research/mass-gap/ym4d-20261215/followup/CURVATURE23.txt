@@ -1,0 +1,5 @@
+NC23 exact-form Haar axial/transverse conditional covariance, zero-resultant limit and rank: pass
+NC23 six-face orientation incidence and independently identifiable opposing edges: pass
+NC23 mean-zero massless Gaussian star covariance has a full ordinary lower edge: pass
+NC23 link conflict coloring and exact volume-free weighted coverage: pass
+NC23 even Chebyshev nonlinear collar approximation, including adversarial zero staple: pass

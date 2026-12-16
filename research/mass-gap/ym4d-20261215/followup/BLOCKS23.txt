@@ -1,0 +1,4 @@
+BC23 cap: worst pairs attain both branches; random and degenerate pair checks passed
+BC23 central Fourier bounds: sampled 9000 degrees/parameters passed
+BC23 orbit heat: exact finite product/mixture coefficients, matrix cycles and successive projections passed
+BC23 controls: massless long-wave local-variance and gauge-ratio cancellation passed

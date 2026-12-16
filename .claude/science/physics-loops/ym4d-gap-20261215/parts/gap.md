@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6/unspecified gap-20261215-links31
-lease_until: 2026-12-16T16:51:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
+lease_until: 2026-12-16T18:33:41Z
 
 ## State of attack
+
+**W33.** Two same-color Ward tests make the single-packet error quadratic. A second comparison on a larger patch bounds the squared response of every PW32 combination by C N³ log^C(2λ) m^16/λ^5 at t≥7 times the dyadic ceiling of √λ in the stated regime. This tends to zero for ε=1/4, m≤λ^(1/80) and n≤λ^(8/5), under the indicated Wilson inputs. A common slow Gaussian shows why the inner identity alone can lose N³. Next control the spatial covariance of the recentered residual, including zero momentum. Same-family only, no physical gap. [ward33](../../../../../research/mass-gap/ym4d-20261215/followup/ward33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/ward33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WARD33.txt)
 
 **ST32.** Every finite jet of one invertible two-leg Gram tensor lies in the identity orbit under unrestricted jet-dependent local maps, so those tensor prices still forget decay. A simultaneous pair (G0,Gt) retains the generalized transfer spectrum. Extracting its top eigenvalue from one raw trace moment has sharp multiplicity loss s^(1/j), while independent replicas produce a different Kronecker contraction. Next bound near-plane cyclic moments at j comparable to log s, or remove PW32's volume loss. Exact algebra only, no Wilson gap. [simultaneous32](../../../../../research/mass-gap/ym4d-20261215/followup/simultaneous32.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/simultaneous32.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SIMULTANEOUS32.txt)
 

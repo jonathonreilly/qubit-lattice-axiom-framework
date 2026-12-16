@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:55:23Z
+lease_until: 2026-12-16T18:29:08Z
 
 ## State of attack
+
+**SC33.** With DA33, separated undifferenced cube actions have a uniform cut floor and an inverse moment ≤Cχ on the entire span, with no volume ceiling. The fine low-energy, low-momentum inverse moment, including zero momentum in coefficient norm, is O(log^C(2λ) λ^(−5/12)) in log-coupling mean at window width λ_-^(−5/6). An exact alternating score inequality also gives a one-step transfer loss ≥c times the coefficient norm squared for every spatial action combination, including the pure constant, at sufficiently large β. Next bound the isolated fine constant in its own cut norm, control exceptional couplings and test full matched coverage. Same-family only, no physical gap. [scalar33](../../../../../research/mass-gap/ym4d-20261215/followup/scalar33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/scalar33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SCALAR33.txt)
 
 **DA33.** Under the listed unseeded moment and tree inputs, a two-cut moment recurrence, one summed Haar divergence and a quadratic identity give error O(log^C(2λ) λ^(−5/4)) in the scaled plaquette mean and its Wick-square covariance through distances R/8, R the dyadic ceiling of λ^(5/8). The averaged exterior conditional mean has the same first-norm error. In V14 the action spectral window extends to lengths up to λ^(5/32−κ). Next control the scalar inverse moment on the genuine cut and account for exceptional couplings. Compatible with massless curvature. Same-family only. [divergence33](../../../../../research/mass-gap/ym4d-20261215/followup/divergence33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/divergence33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DIVERGENCE33.txt)
 

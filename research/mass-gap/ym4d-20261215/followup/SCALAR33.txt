@@ -1,0 +1,3 @@
+inverse-moment identity, lag estimate, two scale balances
+unfiltered constant contains the fine zero and aliases
+alternating finite forms and their sharp gapless Gaussian limit

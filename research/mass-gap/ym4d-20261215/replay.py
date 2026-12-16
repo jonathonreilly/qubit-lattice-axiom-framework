@@ -12,6 +12,7 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "SCALAR33.txt": ("scalar33", ""),
     "DIVERGENCE33.txt": ("divergence33", ""),
     "WINDOWS33.txt": ("windows33", ""),
     "SYMMETRIC33.txt": ("symmetric33", ""),

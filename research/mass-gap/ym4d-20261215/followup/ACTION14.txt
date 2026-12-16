@@ -1,0 +1,1 @@
+separated pairing, vacuum factorization, spectral normalization and scale checks passed

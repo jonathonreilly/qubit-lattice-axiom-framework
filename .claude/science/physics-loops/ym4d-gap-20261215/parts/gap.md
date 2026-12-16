@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**A gapless scaling limit of separated local action probes.** The [separated action calculation](../../../../../research/mass-gap/ym4d-20261215/followup/action14.md) constructs a candidate nontrivial time representation with a simple invariant direction and lower edge **zero** for the specified observables in a weak-field regime. Spatial averages survive, and finite separated words have the free curvature Wick-square moments under subpower growth of $J$ in $\lambda$. This does not settle the interacting tuning. Test separated action bounds at slower coupling growth and a common matching of renormalized observables. Do not use this gapless scaling family as an interacting construction. Keep the signed transport target in the self-test entry alive.
+
 **One-plaquette spectral windows without the seed.** The [local action calculation](../../../../../research/mass-gap/ym4d-20261215/followup/plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units. Determine whether a renormalized smeared action can retain spectral weight on the matched scale. For the separate seed route, audit the large-seam Taylor loss and the proposed quarter-power pair gain in the preceding obligation.
 
 **A larger cutoff for smooth self-correlations.** The [self-test](../../../../../research/mass-gap/ym4d-20261215/followup/qpair14.md) argues $\|Q_R\|_2\lesssim\Lambda^{-11/9}$ for $\Lambda^{3/4}\le R\le M\asymp\Lambda^{8/9}$ with $\lambda\ge\Lambda$ under a passing seed, allowing logs. It uses an unbounded multiplier in one integral. Test the candidate $l=5/4+e$, $r=1+e/2$ by bounding the signed single transport to relative order $m^{-1/2}$ and centered pairs to $m^{-1/4}$, including derivatives and large-seam nonlinear remainders. The smooth estimate alone does not suffice.
@@ -118,6 +120,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A gapless scaling limit of separated local action probes under the hypotheses above. Test separated action bounds at slower coupling growth and a common matching of renormalized observables. Do not use this gapless scaling family as an interacting construction. Keep the signed transport target in the self-test entry alive.
 
 - argued: One-plaquette spectral windows without the seed under the hypotheses above. Determine whether a renormalized smeared action can retain spectral weight on the matched scale. For the separate seed route, audit the large-seam Taylor loss and the proposed quarter-power pair gain in the preceding obligation.
 

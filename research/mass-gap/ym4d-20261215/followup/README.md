@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R21 replay and priority handoff
+
+[Full replay and next obligations](R21-REPLAY.md): 169 finite diagnostics passed; 144 saved outputs matched. Same-lineage finite checks only.
+
 ## R21 joint Ward charge at maintained packet lag
 
 [IJ21](ward21-joint.md) combines two time-separated color forms in a common actual compact Wilson Ward field, accounts for deterministic mixed covariance and true-frame conversion, and removes the lag-discrepancy cost of IP21. Logarithmically growing product order gives log rank ≥c(log m)² at lattice energy C log m/m, with actual lag proportional to m and all polynomial packet hypotheses retained. Same-lineage checked. [Check](ward21-joint.py) and [output](WARD21-JOINT.txt).

@@ -1,0 +1,6 @@
+n= 8 n^4 Hellinger=1.7518739 n^4 max_cov_diff=1.0500458
+n=12 n^4 Hellinger=1.7530062 n^4 max_cov_diff=1.0369663
+n=16 n^4 Hellinger=1.7606057 n^4 max_cov_diff=1.0379444
+n=24 n^4 Hellinger=1.7715416 n^4 max_cov_diff=1.0421766
+n=32 n^4 Hellinger=1.7781073 n^4 max_cov_diff=1.0453188
+fixed singular curvature-record Hellinger n^-4 control: pass

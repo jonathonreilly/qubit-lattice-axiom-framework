@@ -1,0 +1,1 @@
+Outside central ordinary angle (8/5,12/5): exact F endpoint values: 1.591726984837537 1.6096327761872118 > 159/100

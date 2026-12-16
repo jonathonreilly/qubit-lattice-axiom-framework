@@ -1,0 +1,6 @@
+actual mixture weights, arithmetic message interpolation, normalized TV contraction pass
+strict timed marks, reversal-symmetric union norm and single endpoint energy price pass
+d=0.01, s=0.0396039604, activation=0.505, margin=0.005
+d=0.1, s=0.363636364, activation=0.55, margin=0.05
+d=0.5, s=0.5, activation=0.571428571, margin=0.428571429
+d=1, s=0.5, activation=0.571428571, margin=0.928571429

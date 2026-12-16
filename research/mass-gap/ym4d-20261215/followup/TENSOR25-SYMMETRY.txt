@@ -1,0 +1,1 @@
+approximate partition E=3.99999996e-08, D=1.60000152e-07, B=1.67030335e-05; exact cyclic permutation and polar intertwiner; caps recover all 3 true phases

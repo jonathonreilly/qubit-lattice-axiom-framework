@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [combined estimate](followup/power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](followup/color14.md) and a [second power audit](followup/sharp14.md). No endpoint, matching or existence assertion follows.
+
 An [unseeded calculation](followup/tail14.md) gives asymptotic packet weight proportional to $J^{-20}$ on intervals $[l/J,r/J]$ in packet units, subject to (T14.1). The calculation keeps a single reflected mark through the growing shifts.
 
 The [last crossing construction](followup/band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units.

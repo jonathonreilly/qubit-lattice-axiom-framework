@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**Centered transport pairs and the 18/7 bound.** The [combined estimate](../../../../../research/mass-gap/ym4d-20261215/followup/power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](../../../../../research/mass-gap/ym4d-20261215/followup/color14.md) and a [second power audit](../../../../../research/mass-gap/ym4d-20261215/followup/sharp14.md). No endpoint, matching or existence assertion follows. Improve the smooth and signed single transport gains together, and test a directly measured local action tail on the unseeded cylinder.
+
 **Moving energy intervals on the Wilson cylinder.** An [unseeded calculation](../../../../../research/mass-gap/ym4d-20261215/followup/tail14.md) gives asymptotic packet weight proportional to $J^{-20}$ on intervals $[l/J,r/J]$ in packet units, subject to (T14.1). The calculation keeps a single reflected mark through the growing shifts. Test whether an elementary local Wilson action insertion has a provable moving tail without growing packet support.
 
 **A bounded local excitation at a selected scale.** The [last crossing construction](../../../../../research/mass-gap/ym4d-20261215/followup/band14.md) gives a conditional local difference with at least half its spectral weight in a compact interval of positive energies. Packet units themselves yield spectrum down to zero. A rare-bit control separates a trace seed and last crossing from a lower edge in the selected units. Compare the selected scale to the seed scale or exclude small slow spectral weights by a bound uniform over the full local algebra.
@@ -112,6 +114,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Centered transport pairs and the 18/7 bound under the hypotheses above. Improve the smooth and signed single transport gains together, and test a directly measured local action tail on the unseeded cylinder.
 
 - argued: Moving energy intervals on the Wilson cylinder under the hypotheses above. Test whether an elementary local Wilson action insertion has a provable moving tail without growing packet support.
 

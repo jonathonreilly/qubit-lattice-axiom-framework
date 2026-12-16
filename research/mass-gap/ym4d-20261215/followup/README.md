@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Centered transport pairs and the 18/7 bound
+
+The [combined estimate](power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](color14.md) and a [second power audit](sharp14.md). No endpoint, matching or existence assertion follows. [Check](color14.py) and [output](COLOR14.txt). [Check](sharp14.py) and [output](SHARP14.txt). [Check](power14.py) and [output](POWER14.txt).
+
 ## Moving energy intervals on the Wilson cylinder
 
 An [unseeded calculation](tail14.md) gives asymptotic packet weight proportional to $J^{-20}$ on intervals $[l/J,r/J]$ in packet units, subject to (T14.1). The calculation keeps a single reflected mark through the growing shifts. [Check](tail14.py) and [output](TAIL14.txt).

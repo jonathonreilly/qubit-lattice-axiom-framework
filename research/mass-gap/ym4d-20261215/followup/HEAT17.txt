@@ -1,0 +1,3 @@
+selected face and winding bit ranks passed
+critical dyadic logarithm passed
+normalization and massless shell controls passed

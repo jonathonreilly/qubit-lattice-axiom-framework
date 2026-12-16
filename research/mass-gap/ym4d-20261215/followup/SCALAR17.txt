@@ -1,0 +1,6 @@
+B-spline/finite difference identity in 30 exact checks
+opposite-half placement verified
+summable three-dimensional shells
+geometric mean lower bound in the selected momentum cubes
+axial-only reflection failure and invariant mixture control
+phase mixture passes differentiated decay and fails square concentration

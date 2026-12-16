@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-16T02:35:00Z
+lead: OpenAI/GPT-6.2-thinking/unspecified gap-20261215-r17
+lease_until: 2026-12-16T03:30:00Z
 
 ## State of attack
+
+**Uniform Wilson pressure and adjoint transmission; positive-energy spatial density.** The [axial Haar calculation](../../../../../research/mass-gap/ym4d-20261215/followup/heat17.md) gives the two-sided rectangular partition estimate $Z(\beta)=e^{O(V)}\beta^{-9V/2+3/2}(1+\log\beta)$, uniformly for periods at least four and $\beta\ge2$, removing the length restriction for unseeded single-face exponential moments. The normalized heat upper is still extensive. The [weighted tensor comparison](../../../../../research/mass-gap/ym4d-20261215/followup/adjoint17.md) compresses the sign residual simultaneously across finitely many cuts with explicit deletion cost, and on passing packet sequences shows that the adjoint slice alone transmits extensive information; binary mixing cannot answer the full trace test. The [diagonal difference argument](../../../../../research/mass-gap/ym4d-20261215/followup/scalar17.md) gives the conditional uniform density bound $\mu(E\ge\epsilon, |q-q_0|_\infty\le h)\le C(h/\epsilon)^3$ for bounded local marks, excluding finite-momentum atoms at positive energy but not massless spectra or the joint vacuum atom. Same-lineage audit found no blocking issue after edits; all remain working estimates. Use the improved unseeded moments for local-law comparison without a temporal length restriction. For the normalized neutral excess seek a scale-sensitive bound on adjoint information decay, not mere low binary rank. At matched scale test the small-energy region $|q|\lesssim E$ and conditional vacuum uniqueness; the density estimate alone degenerates at zero.
 
 **Extensive information and a necessary bound at the actual seed time.** The [dense noisy-label comparison](../../../../../research/mass-gap/ym4d-20261215/followup/entropy16.md) gives $\log\operatorname{Tr}(\Pi R_{n^3}^{2m})\gtrsim(n/m)^3$ in the high-difference packet regime and hence $\beta\le C_\epsilon u^{16/7+\epsilon}$ for the actual passing time $u$ in (J9.1). It uses a conditional entropy estimate against all earlier labels, then the ordinary trace comparison back to side $n$. This remains a necessary condition. A slowly growing coupling such as $\log n$ at fixed short aspect is not excluded. Try to falsify the single-derivative estimate with many labels, including cutoff-annulus hits. Then prioritize an upper bound on the neutral excess at a candidate passing time or exclusion of scalar weight with momentum at most energy in matched units. A sharper short-time lower bound alone cannot prove a gap.
 
@@ -156,6 +158,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Uniform Wilson pressure and adjoint transmission; positive-energy spatial density under the hypotheses above. Use the improved unseeded moments for local-law comparison without a temporal length restriction. For the normalized neutral excess seek a scale-sensitive bound on adjoint information decay, not mere low binary rank. At matched scale test the small-energy region $|q|\lesssim E$ and conditional vacuum uniqueness; the density estimate alone degenerates at zero.
 
 - argued: Extensive information and a necessary bound at the actual seed time under the hypotheses above. Try to falsify the single-derivative estimate with many labels, including cutoff-annulus hits. Then prioritize an upper bound on the neutral excess at a candidate passing time or exclusion of scalar weight with momentum at most energy in matched units. A sharper short-time lower bound alone cannot prove a gap.
 

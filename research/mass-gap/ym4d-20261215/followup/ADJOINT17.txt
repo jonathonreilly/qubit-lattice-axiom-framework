@@ -1,0 +1,3 @@
+Cut quotient residual three bits, endpoint projection onto both parity spaces passed
+Hamming count and normalized deletion budgets passed
+Conditional entropy chain and collision lower bound passed (trivial sign still transmits information)

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Simultaneous neutral spectral compression
+
+The [spectral compression](compress18.md) gives a two-sided Perron-normalized thermal comparison with relative error controlled by $u p_*/a$, plus a bound on all low spectral weights, by a common spatial sign projection. The retained fiber has dimension at most $\exp[3N h(a)]$ over the continuous adjoint slice; the one-label model has an exact constrained temporal sign kernel. The actual finite-period insertion is essential; a rare stationary mode is a counterexample to using vacuum rarity alone. [Check](compress18.py) and [output](COMPRESS18.txt).
+
 ## Dimension-efficient local Gaussian comparison and information cost
 
 The [Euclidean and Hilbert–Schmidt Stein refinement](norm17.md) improves unseeded full exterior signed variation, including comparison directly to the nondegenerate cycle Gaussian, to every fixed dyadic cell power $b\le\lambda^\alpha$ with $\alpha<1/11$. It keeps signed Ward residuals, uses rank-two Hermite orthogonality and common-cell seam counts; the error is explicit. The [Haar heat entropy comparison](info17.md) upgrades this to vanishing mutual information per coordinate throughout that range, and vanishing **total** information for $\alpha<1/27$, charging arbitrary rare labels and shared-exterior replication using the true Wilson score. Entire-exterior massless controls pass. The audited bounds exclude a larger class of microscopic matching routes, still leaving dense physical smears and the neutral excess uncontrolled. [Check](norm17.py) and [output](NORM17.txt). [Check](info17.py) and [output](INFO17.txt).

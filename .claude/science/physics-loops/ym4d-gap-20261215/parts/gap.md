@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2-thinking/unspecified gap-20261215-r17
-lease_until: 2026-12-16T03:30:00Z
+lead: OpenAI/GPT-6.2-thinking/unspecified gap-20261215-r18
+lease_until: 2026-12-16T04:35:00Z
 
 ## State of attack
+
+**Simultaneous neutral spectral compression.** The [spectral compression](../../../../../research/mass-gap/ym4d-20261215/followup/compress18.md) gives a two-sided Perron-normalized thermal comparison with relative error controlled by $u p_*/a$, plus a bound on all low spectral weights, by a common spatial sign projection. The retained fiber has dimension at most $\exp[3N h(a)]$ over the continuous adjoint slice; the one-label model has an exact constrained temporal sign kernel. The actual finite-period insertion is essential; a rare stationary mode is a counterexample to using vacuum rarity alone. Seek an upper trace estimate for the actual projected adjoint kernel, including its preferred-sign compatibility and continuous variables. The comparison is not an upper seed without that estimate, and neither matching nor the full physical lower edge follows.
 
 **Dimension-efficient local Gaussian comparison and information cost.** The [Euclidean and Hilbert–Schmidt Stein refinement](../../../../../research/mass-gap/ym4d-20261215/followup/norm17.md) improves unseeded full exterior signed variation, including comparison directly to the nondegenerate cycle Gaussian, to every fixed dyadic cell power $b\le\lambda^\alpha$ with $\alpha<1/11$. It keeps signed Ward residuals, uses rank-two Hermite orthogonality and common-cell seam counts; the error is explicit. The [Haar heat entropy comparison](../../../../../research/mass-gap/ym4d-20261215/followup/info17.md) upgrades this to vanishing mutual information per coordinate throughout that range, and vanishing **total** information for $\alpha<1/27$, charging arbitrary rare labels and shared-exterior replication using the true Wilson score. Entire-exterior massless controls pass. The audited bounds exclude a larger class of microscopic matching routes, still leaving dense physical smears and the neutral excess uncontrolled. Attack a physical-support coarse observable whose positive reflected norm persists when normalized, or derive a scale-sensitive bound on adjoint conditional transmission. Improve the dependence estimates beyond separated weak-field Ward patches, with explicit error costs under dense replication. The existence of passing parameters, full interacting matching and positive lower spectral edge remain open.
 
@@ -162,6 +164,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Simultaneous neutral spectral compression under the hypotheses above. Seek an upper trace estimate for the actual projected adjoint kernel, including its preferred-sign compatibility and continuous variables. The comparison is not an upper seed without that estimate, and neither matching nor the full physical lower edge follows.
 
 - argued: Dimension-efficient local Gaussian comparison and information cost under the hypotheses above. Attack a physical-support coarse observable whose positive reflected norm persists when normalized, or derive a scale-sensitive bound on adjoint conditional transmission. Improve the dependence estimates beyond separated weak-field Ward patches, with explicit error costs under dense replication. The existence of passing parameters, full interacting matching and positive lower spectral edge remain open.
 

@@ -1,0 +1,5 @@
+Exact two-state compression and normalized powers: 17 periods.
+Hamming entropy bound: all radii, 1 through 80 bits.
+Rare stationary state: u*d = 0.0001 ; periodic bad fraction = 0.4975
+Pure-gauge endpoints; preferred crossing cochain has odd face parity.
+Massless control: zero compression error at arbitrarily small spectral rate.

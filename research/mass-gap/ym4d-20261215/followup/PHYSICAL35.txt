@@ -1,0 +1,3 @@
+cycles 648 contact 16 mutant 12
+pair endpoint -0.10071837 quadrature error 3.57e-08
+critical exponent 8 and hidden pole controls passed

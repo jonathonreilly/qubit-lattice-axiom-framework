@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:27:54Z
+lease_until: 2026-12-16T20:29:35Z
 
 ## State of attack
+
+**PH35.** The difference between two normalized Wilson periods cancels through Taylor degree 4b−1, for period b. A complex interpolation bound charges distinct unmatched zeros and can instead pay displaced pairs. At MC35 tuning with n of order m^(1+h), h>1, at least order b m^(−κ)/log m unmatched zeros occur in the specified domain for 0<κ<1 and 8m≤b=O(m log m). A sufficiently strong estimate at the critical width would bound the entire vacuum complement. Next control signed displacements there, since the available extensive count does not suffice. Same-family only. [physical35](../../../../../research/mass-gap/ym4d-20261215/followup/physical35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/physical35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PHYSICAL35.txt)
 
 **MC35.** Under the specified D15 and BL27 inputs a local gauge-invariant reading with a temporal and three spatial differences fixes a nonzero reflected norm at diverging coupling. A positive fraction of the limiting time-ergodic components have excitations and a simple time vacuum. They are realizable from deterministic past slices. If GA30.5 holds at that tuning, a transverse estimate gives spacetime stationarity and an edge throughout the generated buffered space of almost every phase without assuming boosts. Next upper-bound heat there, identify the full physical local family, and test whether the unconditioned phase mixture collapses. No unconditional physical gap or independent review. [matching35](../../../../../research/mass-gap/ym4d-20261215/followup/matching35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/matching35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING35.txt)
 

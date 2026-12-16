@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:59:48Z
+lease_until: 2026-12-16T22:55:08Z
 
 ## State of attack
+
+**MX38 / R38.** A charged triangle with very unequal losses pays the smaller loss times exp(C(d_large/Γ) log(Γ/d_small)). An unequal-arm chain requires that amplification up to constants. Sources38 maps the 62 further statements to the transfer arguments, limitations and diagnostics. [mixed38](../../../../../research/mass-gap/ym4d-20261215/followup/mixed38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/mixed38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MIXED38.txt) · [sources38](../../../../../research/mass-gap/ym4d-20261215/followup/sources38.md)
 
 **WD38.** For β≥10⁴n and x=βnΓ/b large, the actual seven first winding losses are at most CΓ exp(−c√x). Counting the constant first, the ninth loss is between (1−C/x)Γ and Γ. The straight winding deficit is between c n/β and C(n/β+1/x). Its sign record obeys one jump law up to C M exp(−c√x) variation at any M stationary observation times in b-step units. The source index covers all 62 further entries. [wind38](../../../../../research/mass-gap/ym4d-20261215/followup/wind38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/wind38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WIND38.txt) · [INDEX38](../../../../../research/mass-gap/ym4d-20261215/followup/INDEX38.tsv)
 
@@ -430,6 +432,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: MX38 (1), WD38 (1), SI38 and FD38 → test the signed differences or winding deficit on the calibrated sequence, alongside the physical neutral heat bound or paired information. Distinguish common from diffuse slow signals and prove the remaining local matching and vacuum statements. The 62-entry source review is recorded for reuse.
 
 - argued: WD38 (1)–(3) → bound the actual winding deficit beyond its n/β ultraviolet contribution or get a rate lower bound with exponent o(√(βL)) at fixed physical interval. Each could contradict a neutral cutoff gap. Test survival on the matched local algebra independently. No neutral lower bound or physical identification is obtained.
 

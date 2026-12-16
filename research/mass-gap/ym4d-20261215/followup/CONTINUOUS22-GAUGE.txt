@@ -1,0 +1,3 @@
+Small-ball gauge Fourier gap sampled through large SU(2) degrees: pass
+Actual common-intermediate transition Dirichlet cost in finite gauge-symmetry control: pass
+Polynomial reference mixing length versus exponential aspect and massless control: pass

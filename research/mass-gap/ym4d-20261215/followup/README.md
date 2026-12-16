@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 local coercivity, full-stiffness blocks and virtual syndrome coefficient
+
+[VS22](alternative22-staples.md) controls actual single-link conditional variation from the transfer Dirichlet with a staple-dependent activation tending to beta/2 on good staples. [GO22](continuous22-gauge.md) proves an actual full-link block gap at equal inverse coupling and extends passing references to a positive density of full-strength disjoint spatial plaquettes. [SV22](sector22-virtual.md) suppresses persistent wrong-label blocks by every-slice simultaneous marks, proves the hard-temporal decoded-zero top simple, and computes its leading virtual-syndrome and thermal coefficients exactly at fixed cutoff. [Check](alternative22-staples.py) and [output](ALTERNATIVE22-STAPLES.txt). [Check](continuous22-gauge.py) and [output](CONTINUOUS22-GAUGE.txt). [Check](sector22-virtual.py) and [output](SECTOR22-VIRTUAL.txt).
+
 ## R22 endpoint score and four-axis defect extension
 
 [EP22](matching22-endpoint.md) removes the exact gauge null from both rooted endpoint score directions and gives a seven-dimensional lower covariance edge c/lambda^2 at zero momentum; their optimal deterministic linear curvature projection still vanishes on physical scales. [AF22](replica22-fouraxis.md) raises the four-axis mixed root activation bound to 248/125, and gives an extensive raw pressure lower bound by conditional packing. [Check](matching22-endpoint.py) and [output](MATCHING22-ENDPOINT.txt). [Check](replica22-fouraxis.py) and [output](REPLICA22-FOURAXIS.txt).

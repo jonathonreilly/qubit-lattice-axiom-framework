@@ -1,0 +1,2 @@
+SV22 distinct single-defect syndromes, isolated top coefficient and resolvent tail: pass
+SV22 trace cyclic pair identity, zero-syndrome excursions and both-nonzero remainder: pass

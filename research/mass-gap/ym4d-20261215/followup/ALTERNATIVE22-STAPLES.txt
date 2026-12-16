@@ -1,0 +1,3 @@
+VS22 exact staple maximization and common-cap lower bound, including low-staple cases: pass
+VS22 true Z-weighted mixture, independent-copy error control and common cap variance comparison: pass
+VS22 actual-row log derivative and regulated Gaussian conditional-versus-global Poincare control: pass

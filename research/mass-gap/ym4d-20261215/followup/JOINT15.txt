@@ -1,0 +1,1 @@
+relative rotation, connector powers, three failed absolute bounds and line sums passed

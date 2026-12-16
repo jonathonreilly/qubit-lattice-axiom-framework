@@ -3,6 +3,8 @@ lease_until: 2026-12-16T01:30:00Z
 
 ## State of attack
 
+**A different expansion tree for each exposed test.** The [joint frame calculation](../../../../../research/mass-gap/ym4d-20261215/followup/joint15.md) extends the gapless color-singlet representation of bounded magnetic probes to $\lambda\ge m^{6/5+e}$ along passing sequences, with fixed difference order $k>4/e$ and the stated large periods. It controls the joint characteristic function even when the reflected and translated trees disagree on every scale. Try to break the random conversion multiplier argument at mixed orientations and at the first residual. Extend to lower derivative order or control a signal on the physical scale. The positive gap, matching and group generality remain open.
+
 **A gapless singlet representation from bounded local magnetic probes.** At $m^2\log^2(2m)=o(\sqrt\beta)$ the [hybrid path comparison](../../../../../research/mass-gap/ym4d-20261215/followup/frames15.md) controls translated and reflected local probes jointly. The [singlet calculation](../../../../../research/mass-gap/ym4d-20261215/followup/singlet15.md) identifies the time representation they generate with the color-invariant free magnetic Fock space. It has a simple vacuum and a gapless continuum. This excludes a positive gap with that matching and tuning only. Test the change of local tree using cancellation across subcells at slower coupling growth. Independently control even-slab concentration outside these weak-field scales. The physical matching and full positive lower edge remain open.
 
 **Packing conditional means and separating reflection parity.** The [conditional Gram argument](../../../../../research/mass-gap/ym4d-20261215/followup/witness15.md) reduces the replication cost to order $1/p$ for fixed angular accuracy with the stated spacing and volume. [Odd slabs](../../../../../research/mass-gap/ym4d-20261215/followup/odd15.md) have a sharp unconditional inverse-energy bound. A local inverse moment on the even part still needs concentration, and even this allows a gapless continuum. Control the even-slab variance at the selected scale, or use stronger time filters. Test against the massless $E^7$ density and invariant mixtures.
@@ -130,6 +132,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A different expansion tree for each exposed test under the hypotheses above. Try to break the random conversion multiplier argument at mixed orientations and at the first residual. Extend to lower derivative order or control a signal on the physical scale. The positive gap, matching and group generality remain open.
 
 - argued: A gapless singlet representation from bounded local magnetic probes under the hypotheses above. Test the change of local tree using cancellation across subcells at slower coupling growth. Independently control even-slab concentration outside these weak-field scales. The physical matching and full positive lower edge remain open.
 

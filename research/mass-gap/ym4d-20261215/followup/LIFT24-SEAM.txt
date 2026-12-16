@@ -1,0 +1,3 @@
+Cyclic spectral moment 0.7618087723 affinity 0.8327188172
+Replica/spatial independent-set supports verified at even and odd periods
+Gauge-mismatch majority control: -2 log A lower/J 4.7429814

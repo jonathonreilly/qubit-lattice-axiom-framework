@@ -1,0 +1,1 @@
+EP24 positive Haar cubature, Bessel odds, eta-weighted approximation and transport diagnostics passed.

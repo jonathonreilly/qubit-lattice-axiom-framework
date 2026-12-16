@@ -1,0 +1,3 @@
+AC24 symmetric crossing norm, exact energy identity/time offsets and energy-term negative control: pass
+AC24 shifted-exponential moment estimate uniform in arbitrary marked-set size: pass
+AC24 actual Gaussian stationary mixed increments bounded despite even physical excitation tending to zero: pass

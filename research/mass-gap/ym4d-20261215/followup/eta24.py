@@ -118,7 +118,7 @@ assert derivative == component_by_root
 # An elementary shape with an isolated void-pair has exact odds.
 p=avg(lambda r:r[4][0])
 vacant=avg(lambda r:event(r[2],fills[0])[1])
-rmin=z**2*eta**2*min(t[0] for t in trace_odds)**2 # deliberately weak
+rmin=z**2*eta**2*min(min(t[0],1/t[0]) for t in trace_odds)
 assert p >= rmin*vacant
 # Real normalized second-order response can vanish yet eta=1 changes heat.
 # Rank-two PSD version of the AL22 ordinary spin block countercontrol.

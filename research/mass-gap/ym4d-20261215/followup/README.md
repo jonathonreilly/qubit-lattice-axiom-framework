@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R24 integrated handoff
+
+[Complete replay, primary source scope and next estimates](R24-REPLAY.md): 212 finite diagnostics, all 187 saved outputs matched. No proof verification.
+
 ## R24 patch integration and costed normalized seam/phase lifts
 
 **R24 deterministic patch integration and normalized seam/phase cost.** [AC24](crossing24.md) controls arbitrary-region crossing curvature moments in actual slow-state endpoint laws including subphysical windows. [EP24](eta24-patch.md) integrates fixed component patches into positive local partition ratios and polynomial-in-beta cubature for fixed patches, retaining eta^q error and temporal-only decoder support. Actual coupled thermal/Perron transport is open. [LS24](lift24-seam.md) exactly obtains spectral trace moments by cyclic sewing of independent true Wilson periods, but proves extensive normalized importance cost (conditional D19.1 improves to mN log beta). [TW24](phase24-weighted.md) preserves phase-lift signal under normalized amplitude tilt without fourth-moment input, with explicit state-preparation cost. No cheap bridge/tilted sampler, matched construction or physical edge established. Same-lineage only. [Check](crossing24.py) and [output](CROSSING24.txt). [Check](eta24-patch.py) and [output](ETA24-PATCH.txt). [Check](lift24-seam.py) and [output](LIFT24-SEAM.txt). [Check](phase24-weighted.py) and [output](PHASE24-WEIGHTED.txt).

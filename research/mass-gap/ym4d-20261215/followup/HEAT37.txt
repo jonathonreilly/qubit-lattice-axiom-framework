@@ -1,0 +1,6 @@
+one SU(2) face, formal beta degrees 0..8: identity exact
+degree-zero defects, HS replacement and missing bracket: 29/12 7/6
+path trace, strict Cauchy, incorrect HS control: 1343088593/1088391168
+L 8 one-step ratio before/after wait in millionths: 500000 984374
+L 64 one-step ratio before/after wait in millionths: 500000 999755
+L 512 one-step ratio before/after wait in millionths: 500000 999996

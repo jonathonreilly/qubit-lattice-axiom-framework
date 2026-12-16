@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:29:07Z
+lease_until: 2026-12-16T22:29:46Z
 
 ## State of attack
+
+**H37.** With the cited local Wilson estimates, log heat at even n,u is at most a polylogarithmic factor times (n/min(n,u,β^(1/3)))³. This improves the earlier β^(21/80) length. The reversal of the two derivatives and the second short score also give a local conditional action bound. A massless field and an extra slow state still pass. Next attack the mixed remainder at larger distances and the neutral heat at the matched physical period. Same-lineage only. [heat37](../../../../../research/mass-gap/ym4d-20261215/followup/heat37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/heat37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT37.txt)
 
 **RA37.** A rectangular Wilson chord has a uniform exponential bound at squared scale area/β under an arbitrary normalized endpoint mark, before any extra conditioning. Spatial rectangles need one half step on each side. Smoothing only the missing gauge rotations avoids logarithmic coupling loss. Next use this under an actual slow eigenstate to spread an electric twist across a slab. No physical edge inferred. [angle37](../../../../../research/mass-gap/ym4d-20261215/followup/angle37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/angle37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ANGLE37.txt)
 
@@ -402,6 +404,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: ReversedHeat from H37 (1) under the stated earlier Wilson inputs -> control the true neutral trace at u of order log(L)/a. Beyond β^(1/3), improve the geometric transport and real-part errors. Retain the massless comparison.
 
 - argued: RectangleStateBound from RA37 (1)–(7) and FK36 on ordinary Wilson -> control the cost of a seam transformation in states whose stationary supports may be arbitrarily small.
 

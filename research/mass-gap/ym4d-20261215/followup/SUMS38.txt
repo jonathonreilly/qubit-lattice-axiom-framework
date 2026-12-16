@@ -1,0 +1,6 @@
+four-cycle gauge moment differences through degree 3 vanish, degree 4 = -0.125
+gauge recursion OK, likelihood ratios for doubled angle 15.9998 (mixed) 4.0009 (fixed axis)
+subdivision squared cost times sqrt(m) = 1 (pure powers)
+isolated return 0.778801, dyadic positive mixture ratios 0.683967 0.980491 0.999800
+fixed-axis perturbation and hidden sign controls OK
+shared-edge forest cycle exchange checks 4374

@@ -1,0 +1,5 @@
+Common tilts give ranks 4, 8, 12, 16. Coplanar four give 15.
+Fifth point has zero common volume. Independent time moves it off-plane.
+Boost bounds hold including null momenta. An edge with no boost margin fails.
+Summed slopes recover 0 and 1/4 despite identical normalized defects.
+Buffered limit survives a divergent raw norm. Band pairing restored.

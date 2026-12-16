@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:59:52Z
+lease_until: 2026-12-16T23:03:06Z
 
 ## State of attack
+
+**SU38 / DY38.** On every normalized slow input a bounded smoothed reading of disjoint rectangles is close to its flat value when the sum of squared short physical sides is small. At the CE37 crossing even fixed overlapping macroscopic rectangular networks lose their stationary variance. Separately, under open covariant buffered matching, an equal-time edge extends to arbitrary-time products of up to four scalar fields. The common hyperplane argument fails for five. [sums38](../../../../../research/mass-gap/ym4d-20261215/followup/sums38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sums38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SUMS38.txt) · [dynamics38](../../../../../research/mass-gap/ym4d-20261215/followup/dynamics38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/dynamics38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DYNAMICS38.txt)
 
 **SI38 / FD38.** A common exceptional set works over all normalized waits on one slow input, with a logarithmic charge for its lowest overlap and an open subvolume heat bound at the logarithmic period. Separately log Z at half the box period of order o(L) excludes a spatially common moving signal for general several-time words. FD38 (4) bounds moving momentum cubes before limits. The latter heat condition alone allows the actual high-end gapless control on the prior inputs. FR38's sampling bound is for relative variance. [sieve38](../../../../../research/mass-gap/ym4d-20261215/followup/sieve38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sieve38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SIEVE38.txt) · [finite38](../../../../../research/mass-gap/ym4d-20261215/followup/finite38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/finite38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/FINITE38.txt) · [frames38](../../../../../research/mass-gap/ym4d-20261215/followup/frames38.md)
 
@@ -424,6 +426,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SU38 (1)–(2a), DY38 (1)–(2) → match nonzero sharp-time scalar products to the same Wilson closure. Control normalized small outputs and exploit genuinely dense networks. The open one-time heat bound, matching and completeness must all be tested separately.
 
 - argued: SI38 (1)–(5), FD38 (2)–(4) → establish log Z at the logarithmic period below the massless order, or bound the information of the probes directly. Determine the static remainder in the separated-time test. Do not extrapolate from one-time marks or from disappearance of shared rates to a full gap.
 

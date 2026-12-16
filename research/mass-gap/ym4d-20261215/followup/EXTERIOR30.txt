@@ -1,0 +1,4 @@
+cutoff convolution and projection contraction passed
+64 conditional products orthonormal, naive centering rejected
+positive spectral convolution checks 15
+9 exact filters with coefficient costs

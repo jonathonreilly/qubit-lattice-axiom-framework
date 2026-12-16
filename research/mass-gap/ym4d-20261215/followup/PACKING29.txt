@@ -1,0 +1,3 @@
+16 nonsymmetric reflected insertions: endpoint sums, variation, Fourier bounds passed
+massless cube constant checked, denominator 10 rejected
+constant-mode negative control passed

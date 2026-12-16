@@ -1,0 +1,11 @@
+dual inverse exact ([[Fraction(3, 5), Fraction(-1, 5)], [Fraction(-1, 5), Fraction(2, 5)]], [[Fraction(-4, 25), Fraction(13, 25)], [Fraction(-17, 25), Fraction(-1, 25)]])
+pencil determinant factor 1
+trace power 1 40.030000000 62.080000000
+trace power 2 5.015785083 7.760000000
+trace power 4 1.786858870 2.743574311
+trace power 8 1.101003683 1.631339046
+trace power 16 0.972898361 1.257934368
+trace power 32 0.970001150 1.104624976
+trace power 64 0.970000000 1.035126189
+gapless and replication (0.9922179382602435, 16777216, 333, 0.9922179382602435, 8323327.8307423545)
+24 exact algebra and finite inequality checks

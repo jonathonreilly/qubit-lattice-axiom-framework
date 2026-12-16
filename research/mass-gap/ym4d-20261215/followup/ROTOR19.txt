@@ -1,0 +1,3 @@
+RF19 exact negative-center cochain including wrap faces: 840
+RF19 exact rank-two normalized heat and positive-padding controls: 4 parameters
+RF19 example parameter exponent accounting: 3 sizes; symbolic in true Haar c

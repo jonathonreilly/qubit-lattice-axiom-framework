@@ -1,0 +1,10 @@
+H19.1 exact noncommuting quaternions, inverse placements: 48
+H19.2 exact representation tilt checks: 260
+H19.5 exact cumulative-degree rank checks: 65
+H19.7 noncommuting repeated projections and normalized excess: 20
+H19.7 squared projection loss: 0.003158945
+Even rotor slow mode lower for n 20 : 0.96059601
+Even rotor slow mode lower for n 100 : 0.992030327
+Even rotor slow mode lower for n 500 : 0.998401267
+Massless neutral oscillator at aspect 0.01 : 0.881911378
+Massless neutral oscillator at aspect 0.05 : 0.533488091

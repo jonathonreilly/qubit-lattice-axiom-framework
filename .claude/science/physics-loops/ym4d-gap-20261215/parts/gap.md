@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**An extremal field average and averaged cube errors.** The [extremum over deterministic weights](../../../../../research/mass-gap/ym4d-20261215/followup/high16.md) controls arbitrary bounded weights on aligned cells, $\|Q_R\|_2\lesssim R^{-2}+G/M$. The [averaged real terms](../../../../../research/mass-gap/ym4d-20261215/followup/real16.md) vanish already at $\lambda\ge m^{1+e}$ for high differences under the seed, using ordinary area moments. Neither estimate alone controls the full phase. Combine the gains with signed derivative lists. Test the extremizing child restriction and the shared-prefix derivative at larger fillings.
+
 **Momentum control even for scalar marks.** The [multiscale spatial differences](../../../../../research/mass-gap/ym4d-20261215/followup/scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$. Control the low-momentum scalar sector. Check whether rotational or concentration estimates can exclude spectral mass all the way to a positive physical threshold.
 
 **Lower packet orders and a signed derivative bound.** The [joint profile estimates](../../../../../research/mass-gap/ym4d-20261215/followup/profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](../../../../../research/mass-gap/ym4d-20261215/followup/sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels. Complete the cubic and first-residual tests at seven sixths. Audit the cutoff gains in each experiment and keep the physical spectrum separate.
@@ -146,6 +148,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: An extremal field average and averaged cube errors under the hypotheses above. Combine the gains with signed derivative lists. Test the extremizing child restriction and the shared-prefix derivative at larger fillings.
 
 - argued: Momentum control even for scalar marks under the hypotheses above. Control the low-momentum scalar sector. Check whether rotational or concentration estimates can exclude spectral mass all the way to a positive physical threshold.
 

@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [extremum over deterministic weights](followup/high16.md) controls arbitrary bounded weights on aligned cells, $\|Q_R\|_2\lesssim R^{-2}+G/M$. The [averaged real terms](followup/real16.md) vanish already at $\lambda\ge m^{1+e}$ for high differences under the seed, using ordinary area moments. Neither estimate alone controls the full phase.
+
 The [multiscale spatial differences](followup/scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$.
 
 The [joint profile estimates](followup/profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](followup/sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels.

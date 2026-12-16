@@ -1,0 +1,5 @@
+48 periodic rotated chain checks passed; max increment/bound 0.00011834166792812188
+correlated exterior log loss / original Jensen bound 1.3063931990119093 2.613545458881018
+slow exterior: a, physical edge, normalized heat 0.1 0.1 1.8187307530779788
+slow exterior: a, physical edge, normalized heat 0.01 0.01 1.9801986733067247
+slow exterior: a, physical edge, normalized heat 0.001 0.001 1.9980019986672053

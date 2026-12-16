@@ -1,0 +1,9 @@
+S^3 inverse-square quadrature incl touching sphere: PASS
+local soft gauge numerator: PASS; observed max ratio 2.5131, sqrt-weight slope 1.5654
+nondivisible rectangle side geometry: PASS (240 cases)
+periodic Gaussian covariance and antipodal normalizer: PASS
+n= 8 Gaussian true Iplus+Iminus=0.000155856; smoothed full KL=15.2546; lower=10.4927
+n=16 Gaussian true Iplus+Iminus=9.93677e-05; smoothed full KL=65.4188; lower=44.805
+n=32 Gaussian true Iplus+Iminus=8.81417e-05; smoothed full KL=266.967; lower=182.648
+n=64 Gaussian true Iplus+Iminus=8.54954e-05; smoothed full KL=1073.62; lower=734.335
+all finite diagnostics PASS

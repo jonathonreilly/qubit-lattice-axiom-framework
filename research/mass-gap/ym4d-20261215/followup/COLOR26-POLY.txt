@@ -1,0 +1,5 @@
+beta=10000, ell=635, good-run M=5326766080, tau=1.2515411e-13, beta*tau=1.25154e-09
+beta=1e+06, ell=815, good-run M=6836715520, tau=9.7512711e-14, beta*tau=9.75127e-08
+beta=1e+09, ell=1085, good-run M=9101639680, tau=7.3246875e-14, beta*tau=7.32469e-05
+restricted block W1 degree-five and temporal graph-distance bound passes
+sampled four-color unions of fourth-power coloring have components <=4

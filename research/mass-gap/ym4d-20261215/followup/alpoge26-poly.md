@@ -1,0 +1,53 @@
+# Positive Wilson polynomial oracle with logarithmic time dependence in spatial base (AL26P)
+
+R26 strengthening of AL26.1--4, same finite isotropic Wilson SU(2) and normalized optional flat-neutral arc/circle law. This supersedes only the *cost upper bound* for iid generation in AL26.2. It does NOT replace Wilson by a polynomial theory: the final global rejection step gives genuine conditional Wilson samples. No proof of a physical gap, heat bound, reverse bound, or matched construction. Same-lineage.
+
+## AL26P.1. Pointwise polynomial proposal
+
+Fix beta>0, n>=4, N=n^3, h>=4, and any genuine arc/circle length <=h as in AL26.1. Use H<=4Nh hidden Haar links and F<=6Nh plaquette factors (endpoint half plaquettes may be separately counted with Fmax=8Nh sufficing). Flat-neutral twists retain their original eight-way prior per crossing; arbitrary arc endpoints remain fixed actual SU2 fields. Put b=beta for full plaquettes or beta/2 for endpoint halves, x=b(1+Re U_f) in [0,2beta]. For original face factor f_b=e^{-2b}e^x choose
+
+    p_b=e^{-2b} sum_(j=0)^k x^j/j!.
+
+This is strictly positive at every configuration, and not more than f_b. The Taylor remainder divided by e^x is bounded by x^(k+1)/(k+1)!, hence
+
+    0 <= 1-p_b/f_b <= [2e beta/(k+1)]^(k+1).
+
+Choose k>=1 with k+1>=4e beta and (k+1) log 2>=log(2Fmax). Thus each relative factor deficit <=delta=1/(2Fmax), and by positivity and -log(1-delta)<=2delta the full proposal weight W_p=prod p_b and true Wilson W satisfy pointwise
+
+    exp(-1) <= W_p/W <= 1.
+
+Both weights are densities against the *same* product probability Haar and optional independent uniform twist reference. For the polynomial path probability tilt W_p, final rejection acceptance e^-1 W/W_p lies in [e^-1,1]. Accepted independent proposals are therefore exactly independent genuine Wilson samples; expected attempts <=e. This works at every raw fixed endpoint, uniform in all twist labels and all cutoffs. Replica normalization and twist weights are part of the proposal, not inserted after acceptance.
+
+Degree: as a function of any one hidden real quaternion q in S^3 with all other variables fixed, each Re U_f is real-linear in q (or its real-linear inverse). Each hidden link is used once in each of at most six plaquettes under these nondegenerate extents. W_p is thus a polynomial of degree <=d=6k separately in each hidden quaternion. Fixed endpoint factors do not affect this. This remains true for all partial integrals over probability Haar and sums over prior twist labels by linearity, including when other hidden links have been fixed to arbitrary genuine non-grid values.
+
+## AL26P.2. Sample the continuous polynomial proposal by exact conditional integration and Haar rejection
+
+Let V_d be restrictions to S^3 of real polynomials of degree <=d. Its dimension M_d=(d+1)(d+2)(2d+3)/6, from the spherical harmonic degrees j=0,...,d (dim (j+1)^2 on S^3; alternatively use safe upper bound C(d+1)^4 from ambient monomials). For any probability-Haar orthonormal basis e_j of V_d, K(q,r)=sum_j e_j(q)e_j(r) reproduces V_d in L2. The space and measure are invariant under rotations of S^3, so K(q,q) is constant; its integral is M_d. By Cauchy--Schwarz |K(q,r)|<=M_d. Hence any nonnegative p in V_d obeys
+
+    p(q) = int K(q,r) p(r) dHaar(r) <= M_d int p(r) dHaar(r).
+
+This argument uses positivity of p, **not** individual monomials or a cubature approximation to its maximum.
+
+Take any deterministic variable ordering that traverses the slices and crossings. Conditional on *any* previously drawn actual continuous links and twist labels, let p(q) be the unnormalized single-link polynomial marginal obtained by integrating/summing W_p in all remaining variables, excluding current q. It is positive everywhere, degree <=d, and Zprev=int p(q)dHaar(q)>0. Both numbers are computed exactly by the positive, degree-d SU2 polynomial cubature of AL26.3 in every still-unfixed Haar variable. No relative error now: W_p separately has degree <=d and quadrature is exact for such polynomials, so sequential substitutions give exact value. The product cubature is not the sampled law.
+
+Draw q from probability Haar and accept this **one conditional link** with probability p(q)/(M_d Zprev). This is <=1 and >0; its mean acceptance is exactly 1/M_d under Haar, for every conditioning value. Therefore expected trials per actual proposal link equal M_d, independent of h,beta except via d, and all previously fixed continuous values. Accepted q has exact conditional target law p(q)/Zprev. For a flat twist label, instead compute all eight conditional partition weights exactly (include its 1/8 prior) and draw from that normalized list. Conditional sampling successively gives exactly normalized W_p, by the chain rule, with no need to retain any quadrature node as a sampled physical link. It is critical that partial integrals are computed for the **actual previously drawn and currently proposed quaternion**, not just the nearest cubature representative.
+
+Computations assume exact reals as in AL26; arbitrary-precision implementation with certified comparisons is not demonstrated. Positive partition sums avoid a sign problem at the mathematical level. The final whole-path rejection of AL26P.1 uses fresh randomness and rebuilds the actual polynomial path on rejection. Independent repetitions condition on no earlier random samples; only deterministic setup may be reused. The product of independent replicas from the proposal followed by separate final rejections is equivalent to fresh independent exact samples, not joint acceptance of a replica statistic tilted by its product.
+
+## AL26P.3. Exact evaluation with partial fixed fields, spatial exponential not spacetime exponential
+
+A degree-d Haar cubature has Q=O((d+1)^3) nodes by AL26.3. In a partially fixed path, regard each remaining spatial link as its Q-node list with probability weights and each already fixed link as a one-entry list with weight 1 (point-conditioning, no integration of that variable). Then each spatial slice t has a list of D_t<=D=Q^(3N) candidate full spatial fields including any arbitrary fixed actual fields. Temporal links at each crossing similarly each have at most Q choices; a twist list has at most eight. For fixed states x,y at adjacent slices, evaluate the crossing polynomial temporal plaquette product over its <=8Q^N temporal/label choices, using their weights. Include the correct spatial polynomial half weights on each adjacent slice, or use the actual boundary endpoint half factors; previous fixed actual quaternions participate directly in all affected plaquette words. Applying a center twist to the target slice does not change its spatial plaquettes. The result is a strictly positive rectangular matrix with left and right spatial weights square-rooted, dimensions D_t x D_(t+1). A product of these matrices contracts each hidden spatial slice's reference weight exactly once. For a circle take the trace of the time-ordered product (first and final slice list identical), for an arc take the corresponding scalar boundary contraction. Prior temporal and twist labels fixed to arbitrary values are excluded from further summation. The same construction with one additional fixed q computes p(q); without it computes Zprev. Gauge invariance of the original Wilson and its plaquette-wise polynomial proposal justifies equivalence of this raw path to the gauge-integrated crossing form. No discrete projection property needed.
+
+A crude fully rebuilt conditional partition-query arithmetic upper bound is
+
+    B_query = O(h [8 N (k+1) Q^N D^2 + D^3])
+
+(h crossing matrices, exact polynomial evaluation O(k+1) per face). This is valid also for every prior assignment, because fixing links/labels reduces list lengths. It does not rely on reusing transfer powers for the partially fixed path, whose crossings and slice lists generally differ. For a conditional Haar draw we compute Zprev once and then at most M_d trial marginal queries in expectation; for h possible flat labels at most 8h queries. Expected work for the full independent proposal <=O((H(M_d+1)+8h) B_query), including elementary control work; final whole-path test and repetition multiply by <=e. The latter bound follows by summing expected costs of independently fresh attempts: acceptance can correlate with each attempt's cost, but entry into attempt i depends only on earlier independent failures. With k=O(beta+log(Nh)+1), the budget has form
+
+    [C (beta+log(Nh)+1)]^{O(N)} poly(N,h,beta+log(Nh))
+
+per genuine exact independent circle/bridge, for every raw fixed endpoint. This improves the spatial exponential base max(1,beta Nh) of AL26.2 without presuming mixing or the mass gap. Temporal dependence outside the spatial exponential base is polynomial, not exponential in all hidden links. The stated work is exact arithmetic, not bit complexity or feasible physical-limit complexity. No lower bound on alternative algorithms; no independence between links under Wilson; no claim that actual exact SU2 draws are discrete cubature nodes. Positive finite matrix products alone would not prove a physical spectral gap.
+
+For AL25 equal-half moment and bridge readout: use the same actual beta and physical length, common polynomial degree charged by max requested period <=h, and genuine accepted independent paths/conditional arc draws. All partition/twist normalizations refer to their actual path weights. Outer K-group concentration remains valid at its original error, reusing no random full circles between independent groups, at the above per-path upper cost. This is a conditional-generator improvement, not a proof of bounded K or bridge count, nor of a uniform positive spectral edge. Massless controls of AL26 still apply: a strictly positive soft compact transfer is amenable to similar positive polynomial factor methods, even while its physical eigenvalue ratio tends to one; the Gaussian oscillator's heat and moment behavior cannot be removed by exact sampling.
+
+Next concrete estimate: avoid spatial-exponential slice contraction using a rigorously controlled local separator approximation **uniform for conditioned crossed endpoints** or prove the required uniform reverse information directly, including rare bridge configurations. The present exact nonnegative polynomial sampler gives no such locality. Source discipline: AL26 earlier distinct original Alpöge outline and December module reading applies; we borrow normalized common-period independent-copy accounting, not arithmetic multiplicity or any number-theoretic theorem. No additional source claim or independent formal verification in this appendix.

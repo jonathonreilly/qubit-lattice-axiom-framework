@@ -1,0 +1,7 @@
+pointwise Wilson polynomial envelope: k=13, per-face analytic deficit 2.2766e-05, final acceptance >=e^-1
+two-link polynomial marginal normalizer 0.087629878397, nongrid conditional quadrature difference=0; mean conditional accept=0.018181818182 exactly by algebra
+h=      4 degree per face= 43, per-link polynomial Haar trials=5824910, cell-base proxy beta*N*h=1024
+h=     16 degree per face= 43, per-link polynomial Haar trials=5824910, cell-base proxy beta*N*h=4096
+h=   1000 degree per face= 43, per-link polynomial Haar trials=5824910, cell-base proxy beta*N*h=256000
+h=1000000 degree per face= 43, per-link polynomial Haar trials=5824910, cell-base proxy beta*N*h=256000000
+AL26P diagnostics: PASS

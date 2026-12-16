@@ -1,0 +1,11 @@
+spin C 0.999832265 rate 0.000106162173 global local-boundary KL 9.71003057e-05 <= 0.000424648691
+spin C 0.999620305 rate 0.000279848604 global local-boundary KL 0.000217965614 <= 0.00111939441
+spin C 0.999273141 rate 0.000727122967 global local-boundary KL 0.000653095444 <= 0.00290849187
+Parity control: full complement sum is not bounded by joint entropy
+rare pi 0.01 exact rate 9.899995049836099e-05 physical edge 0.01
+rare pi 1e-100 exact rate 0.00010000000000000135 physical edge 0.01
+massless zero-mode a 0.01 edge 0.009999999995833335 heat lower 100.50083337361076
+massless zero-mode a 0.0001 edge 9.999999999999999e-05 heat lower 10000.500008333333
+massless zero-mode a 1e-06 edge 1e-06 heat lower 1000000.5000000834
+TE26 finite checks passed
+TE26.5 attachment KL unchanged; spacetime graph 832 degree 18 greedy colors 9

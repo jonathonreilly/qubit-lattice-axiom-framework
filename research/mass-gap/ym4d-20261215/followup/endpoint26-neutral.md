@@ -1,0 +1,23 @@
+# Flat-neutral common-window normalization of AE26 (AN26)
+
+R26 lead, 16 Dec 2026 UTC, same-lineage extension of AE26.1–3. Conditional on the prior neutral S19.3 mark bound, it removes the normalization caveat in AE26 for the **flat-neutral projected** transfer, without treating neutral marginal densities as eight times ordinary. No charged-sector conclusion or physical gap.
+
+Let G be the group of eight spatial flat center sign transformations on a 3D spatial periodic slice, acting by Haar-preserving coordinate maps, commuting with the gauge-averaged positive Wilson transfer T. Let Pi=|G|^-1 sum_g U_g, the orthogonal invariant projection. Use the AE26 pair of center windows on a 2s circle with s>2L+1. In each gap between the two windows put one flat twist on a designated crossing. Independently average the two group labels g,h with uniform reference weights, integrating all underlying Wilson links with the exact positive twisted crossing Boltzmann weights. This is an unnormalized construction; the normalized labels ordinarily are not individually uniform. For fixed center spatial configurations x,y the integrated weight of each half-arc is T^s Pi(x,y) (commuting the flat transformation along the half-arc, or averaging its exact operator composition). The two independent uniform reference sums therefore give precisely
+
+    J_N(dx dy) = (T^s Pi)(x,y)^2 dx dy / Tr(T^(2s) Pi),
+
+with normalizer from Pi²=Pi. This is not the single-seam raw pair weight T^s(x,y)(T^s Pi)(y,x). Marginals from this actual positive experiment are the two true neutral endpoint laws of LP25. It uses neutral projection on both half-arcs, not an assertion on all charged states.
+
+Condition on the exterior windows W_X,W_Y and their selected spatial-link endpoints. No marked twist crossing lies inside either window. The two selected interior center laws therefore factor into conditional lines exactly as AE26, and the local temporal gauge/anchor record and deterministic reference nu_W are unchanged. Hidden variables now include the two twist labels and the rest of both arcs; their conditional distribution may be arbitrarily correlated, but every mixture still has the AE26 likelihood ratio to nu_(W_X) tensor nu_(W_Y). Thus AE26.1–2, with the actual neutral J_N,U_N,J_W,U_W and their actual marginals, apply verbatim.
+
+For a predetermined set of mark faces inside the two windows, under fixed g,h perform the flat sign relabeling by g on all spatial slices strictly between the first twist crossing and the second twist crossing. On one seam the applied sign cancels g; on the other it multiplies h by g (inverses identical here). At every unmarked crossing both sides have the same added sign or identity, preserving its mixed face action; every spatial plaquette is unchanged because g is flat. All window marks (spatial and temporal) are preserved; windows do not straddle seams. Temporal links are not altered. The map preserves probability Haar, so after summing g,h with reference weights the marking integral equals precisely the one-effective-seam average, by the bijective relabeling (g,h)->(g,gh). The corresponding normalization is also the actual one-seam average Tr(T^(2s)Pi), by the same relabeling. Consequently, from neutral S19.3 with its single factor 8 outside the marked face power,
+
+    Q_N(all specified j run witnesses) <= 8 (K^4 exp(-beta h0/2))^j.
+
+This uses no bound of the neutral full density by the untwisted one, and does not multiply the constant 8 once per marker. All witnesses in AE26.2 are gauge/flat invariant spatial- and temporal-face action thresholds within windows. Thus the AE26 bad window probability is at most min(1,8 d_*raw), with d_*raw=2 k 2^M(13 ell p')^(M/2), not eight independently sampled experiments. We conclude
+
+    D(U_N||J_N) <= D(U_W||J_W)+4 eps+32 beta k min(1,8 d_*raw).
+
+All quantifiers, window size and arbitrarily fixed exponential error of AE26 unchanged. The same true thermal normalization is retained for forward info. Window record augmentation may increase residual information; no uniform bound on it, heat, or matched physical construction is obtained. The diagnostic checks commuting finite transfer seams and the equality of marked local traces after group relabeling, and controls a spurious single seam pair. The actual Wilson conditional/mark input remains same-lineage and not independently verified.
+
+Source motif as AE26: separate OpenAI simultaneous common comparison and Alpöge common-period averaging, no number-theory transfer. Independent U_N requires independently generated neutral whole-period samples (with labels drawn using original reweighted law), not a free uniform postweight twist or reuse of one path. General compact simple groups separate.

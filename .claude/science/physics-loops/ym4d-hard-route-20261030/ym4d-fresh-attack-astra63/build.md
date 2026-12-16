@@ -53940,4 +53940,1826 @@ Take two small neighborhoods of spacelike separated points in opposite wedges. P
 
 **ARGUED • next aim.** I will use the vector conclusion to study charges of the improved tensor. One test for this construction is whether it recovers a positive special conformal charge with the expected translation law.
 
-RESULT: PROVED in the author’s argument under the stated inputs, the four-dimensional pressure criterion (3502)–(3503), the triangle criterion (3250), the shrinking-circle spectral results (2933), (3457), the trace bound (3528) and a traceless translation tensor through two insertions in gapless limits under (3532). The compact results fail to control the ordinary four-dimensional infrared. The first missing step on the pressure route is establishing (3502) in Yang–Mills. No full solution or independent verification.
+## 1024. A small-momentum estimate for a local state seen by spin two
+
+**CITED • comparison.** A L1658–1669 and L2803–2834 use a low-energy estimate from compact spatial support on each mass band. In the quadratic charge the power obtained there cancels an explicit factor of the radius, then one still has strong convergence to zero on the shrinking positive mass bands. Here (3534) allows growth by a logarithm in the norm. I use one curl of a spin-two tensor to gain a power. This will also give a direct test for a possible contact term in the conformal Ward identity.
+
+Work in the limiting theory of §1016. Let \(Z\) be a translation-smooth vector in the real space of every wedge containing some double cone of radius \(D\), centered at the origin. This includes Hermitian compactly smeared polynomials within that cone and the mixed Hermitian vectors of §1023. Use only its projection onto the closed span of all the translates and components of \(t(f)\Omega\). By the two-point function, identify this space with the spin-two shell space, in measures \(d\rho^\infty(m^2)\,d^3p/(2E)\) up to an overall constant, \(E=(m^2+|{\bf p}|^2)^{1/2}\). The polarization of \(t\) is \(m^2 e^i_{\mu\nu}(p)\), for boosted orthonormal spatial symmetric traceless tensors, and \(p=(E,{\bf p})\). Indeed the five polarizations are spanned at each \(m>0,p\) by tensor components, and Schwartz tests are dense locally away from zero mass. Write \(z_i(p)\) for the projected vector and put
+\[
+  F_{\mu\nu}(p)= m^2\sum_i e^i_{\mu\nu}(p) z_i(p),\qquad
+  Z_m^2=\int (1+E)^{12}\sum_i|z_i(p)|^2\,\frac{d^3p}{2E}.          \tag{3549}
+\]
+Take real boosted bases. One can conjugate the convention for all of \(F\) by conjugating that for the pairing.
+
+**PROVED • Lemma 1686.** With the indicated localization, for almost every \(m\in(0,1]\) there is a representative of (3549) satisfying
+\[
+               |F_{\mu\nu}(p)|\le C_D E^3 Z_m\qquad (E\le1).
+                                                                    \tag{3550}
+\]
+The constant is independent of the mass measure.
+
+*Proof, uniform spatial Taylor estimates.* The imaginary part of the pairing with the translated real point field on the vacuum has spatial support \(|{\bf x}|\le D+|x^0|\). Here and below this statement means support as a distribution. Indeed one may separate a small test and the given cone by opposite wedges off this set and apply the real-space pairing rule as in (3548). The assertion continues to hold after restricting \(Z\) to any Borel mass band, since mass projections commute with both the wedge boosts and the geometric antiunitary wedge conjugations, hence preserve all the real spaces. Taking a countable dense family of tests off the closed set and disintegrating gives the assertion on almost every positive mass shell. Equivalently one can first restrict to bounded bands separated from zero and then exhaust the shells. We only need this for the displayed pairing with \(t\), so components of \(Z\) outside the stated span make no contribution.
+
+Consequently on each such shell
+\[
+    F(E,{\bf p})=A({\bf p})+E\,D_1({\bf p}),\quad
+    A=\tfrac12(F(E,{\bf p})+\overline{F(E,-{\bf p})}),\quad
+    D_1=(F(E,{\bf p})-\overline{F(E,-{\bf p})})/(2E)
+                                                                    \tag{3551}
+\]
+has \(A,D_1\) with spatial inverse transforms supported through radius \(D\). Use the time derivative and the value of the imaginary pairing at zero, respectively, with immaterial constants. These Cauchy values exist on each shell by the smooth distributional time dependence of the shell integral. The same assertion holds with \(F\) replaced by any component of \(i p\wedge F\), taking an antisymmetric derivative on the first index. This is just real differentiation of the causal pairing.
+
+The boost of a rest spatial unit vector has components bounded by \(C E/m\), while its wedge with \(p\) has components bounded by \(C E\). For the latter use a longitudinal and two transverse vectors relative to \({\bf p}\). The longitudinal wedge has only the electric longitudinal component of size \(m\), and the other two estimates are immediate. Thus
+\[
+           |F|\le C E^2 |z|,\qquad |p\wedge F|\le C m E^2 |z|.
+\]
+By Cauchy–Schwarz the two functions of (3551) are integrable with norms \(\le C Z_m\), and those for the curl with norms \(\le C m Z_m\). In fact the largest integral needed for the squared weight is bounded by a constant times \(\int E^5(1+E)^{-12}\,d^3p\) for \(E\ge1\), and by a fixed volume at small \(E\). Their inverse transforms are bounded with the indicated compact support. Hence spatial derivatives of each fixed order on the momentum side are bounded by \(C_{D,j} Z_m\), with an extra factor \(m\) for the curl.
+
+*Proof, finite jets.* Treat \(p^0\) as a variable, reducing polynomials by \((p^0)^2=m^2+|{\bf p}|^2\) to degree at most one in \(p^0\). The even and odd convention (3551) makes this rule valid also for the two coefficient functions of the curl. More explicitly they are found by multiplying \(A+p^0 D_1\) by \(i p\wedge\) and reducing. This follows by evaluating at both signs of \(p^0\), since on the negative sheet the extension is the conjugate at \(-p\), also for the curl.
+
+Taylor expand (3551) through total degree two, so through degree two in \(A\) and degree one in \(D_1\). Denote the homogeneous terms by \(C_0,C_1,C_2\) as polynomials in \(p\). The remainder for \(E\le C\) is bounded by \(C'_D E^3 Z_m\) at fixed \(C\). The reduced degree-three part of \(p\wedge C_2\), **now reduced on the null cone**, has coefficients bounded by \(C_D m Z_m\). Indeed this uses the degree-three jet of the curl, including degree two in its coefficient of \(p^0\). The only extra term from performing the reduction on the massive shell comes from multiplication of the coefficient \(D_1\) by \(m^2\), bounded by \(C_D m^2 Z_m\) through three derivatives.
+
+In the finite-dimensional space of such reduced polynomials of degree at most two in a unit-shell variable \(P\), consider the following linear tests on a symmetric tensor \(C\).
+* Take its trace and its contraction with \(P\) on the positive unit hyperboloid \(P^2=1,\ |{\bf P}|\le1\).
+* Take \(P\wedge C_{\rm top}\) on the future null cone, where \(C_{\rm top}\) is the quadratic part, allowed to vanish.
+
+These tests together have trivial kernel. In fact on the null cone the quadratic part must have the form \(P_\mu P_\nu f({\bf P}/P^0)\) by the wedge test and symmetry. At \(P^0=1\), its 00 component \(f\) is a spherical polynomial of degree at most two. Its 11 component is \(n_1^2 f(n)\), also of degree at most two. On any great circle through the first coordinate axis, \(n_1^2\) has a nonzero second harmonic. The highest Fourier modes of the product force \(f\) on that circle to be constant. All these constants agree, so the quadratic part is \(cP_\mu P_\nu\) modulo \(P^2\). To see the divisibility here, subtract this expression, reduce by the null equation and evaluate on both sheets by homogeneity. Both reduced coefficients vanish. Thus on the unit hyperboloid \(C=cP_\mu P_\nu+L_{\mu\nu}(P)+A_{\mu\nu}\), with \(L\) linear. A polynomial identity on an open positive-shell patch holds on both sheets: reduce to \(a({\bf P})+P^0 b({\bf P})\) and square, using that \(1+|{\bf P}|^2\) is not a square in the rational function field (it is square-free, for example by its partial derivatives). Odd and even degrees of the contraction now give \(A=-c\eta\) and \(P^\mu L_{\mu\nu}=0\). The latter homogeneous identity holds everywhere by rescaling. Its coefficient tensor is symmetric in the first two slots and antisymmetric in the first and third, hence zero by cycling those interchanges. The trace gives \(-3c=0\). This proves injectivity since a reduced polynomial vanishing on the shell has zero coefficients.
+
+Apply these tests to \(C=C_0+m C_1(P)+m^2 C_2(P)\). The first tests are \(O_D(m^3 Z_m)\) by the Taylor remainder at \(mP\) and the exact trace and contraction equations. The last test on the unit sphere has the same bound by the curl estimate. Equivalence of norms in this fixed finite-dimensional space bounds every coefficient by \(C_D m^3 Z_m\). This is a symbolic injectivity argument and uses no numerical matrix computation. Back at \(m\le E\le1\) each term is bounded by \(C_D m^{3-j} E^j Z_m\) with \(0\le j\le2\), proving (3550). \(\square\)
+
+## 1025. The charges on polynomial states
+
+**PROVED • Lemma 1687.** For any Schwartz tensor test \(f\) and any \(Z\) as in Lemma 1686,
+\[
+   \big|\langle Z,t(f_R)\Omega\rangle\big|
+        \le C_{f,Z} R^{-1}(1+\log R),\qquad
+              f_R(x)=R f(x/R),\qquad R\ge2 .                    \tag{3552}
+\]
+The constant is uniform on bounded sets of Schwartz tests.
+
+*Proof.* The pairing has a factor \(R^5\) and on \(E\le b\le1\) the integrated absolute amplitude before this factor is bounded by
+\[
+ C_D b^3 b^2\int_{m\le b} Z_m\,d\rho^\infty(m^2)
+       \le C'_Z b^6(1+|\log b|).
+\]
+Use (3550), the shell integral through \(b\), Cauchy–Schwarz, and (3534). Sum over \(E\le1/R\) and the dyadic shells above it with the rapidly decreasing Fourier multiplier at \(Rp\). For \(E>1\) use rapid decay, the tempered vacuum norm bound for \(t\), and the norm of \(Z\). This proves (3552). \(\square\)
+
+Use the real conformal Killing fields \(\xi\) on Minkowski space consisting of translations, infinitesimal Lorentz transformations, \(x\), the fields \(k_b(x)=2(b\cdot x)x-x^2 b\), and their sums. For a compact ordinary word \(A\) define on the limiting Hilbert space
+\[
+    Q_\xi A\Omega=\int \varphi(x^0)\lambda({\bf x})
+                    \xi^\nu(x)[t_{0\nu}(x),A]\Omega\,d^4x .       \tag{3553}
+\]
+Here the time smear is real, smooth, compact of integral one and the smooth compact spatial cutoff is one near the causal shadow of the supports on the slab. Write \(\mathcal C_c\) for the space of these polynomial vectors, with finite linear combinations and the vacuum allowed.
+
+**PROVED • Theorem 1688.** Formula (3553) is a well-defined symmetric operator on \(\mathcal C_c\) into the power domain \(\mathcal D\) of Theorem 1684. It annihilates the vacuum, is real-linear in \(\xi\), and has the exact covariance under Poincaré transformations by push-forward of vector fields. Moreover
+\[
+     Q_b=b\cdot P,\qquad
+  e^{is a\cdot P}Q_{k_b}e^{-is a\cdot P}
+   +e^{-is a\cdot P}Q_{k_b}e^{is a\cdot P}-2Q_{k_b}
+       =2s^2(2(b\cdot a)a-a^2 b)\cdot P                           \tag{3554}
+\]
+on \(\mathcal C_c\). The first identity uses the constant field \(b\).
+
+*Proof.* Both orders in (3553) are vectors in all power norms by Theorem 1684. The commutator has causal support and the current has zero divergence by (3542) and the conformal Killing equation. This proves independence of the choices by integrating a time primitive of the difference of two smears, and allows deformations among spacelike slabs as in Corollary 1682. For example the intervening region of two tilted spacelike planes meets the causal support in a bounded set because the absolute slopes are strictly less than one. The same argument gives the Poincaré covariance, initially on word representatives, by transforming both the slab and the current.
+
+For two compact words \(C,A\), use one common slab and cutoff for their supports. Subtract the adjoint evaluation of the charge on \(C\) from its evaluation on \(A\). The difference is the negative of the vacuum commutator of the same integrated current with \(C^\dagger A\), by adjunction of the one-insertion distributions. This vacuum commutator is itself independent of the choices. Use a time smear \(R^{-1}\varphi(x^0/R)\) and a spatial cutoff \(\lambda({\bf x}/R)\) with a sufficiently large fixed plateau. Each term is of the form in (3552) or its adjoint, with possible additional inverse powers of \(R\). Split the compact word into its two Hermitian parts to use that estimate. The difference thus vanishes. In particular if the ket represents zero, every such pairing is zero, proving well-definedness by density. The constant fields give translations by Corollary 1682. The second identity now follows by expanding \(k_b(x\pm sa)\) using covariance. \(\square\)
+
+**ARGUED • distinction between two issues.** This proves the even translation law for a symmetric operator directly from the local current. It does not yet identify a positive selfadjoint generator or prove that the linear moments are the geometric Lorentz and dilation generators. A L1658–1764 obtains the even law for a positive generator in a scale-invariant theory. I will next examine how much positivity can be obtained from the two wedges here.
+
+## 1026. Reading the charge in opposite wedges
+
+Fix \(n,\bar n\), \(n\cdot\bar n=2\), coordinates and wedges \(W,W'\) as in §873. Use compact Hermitian \(B\)-polynomials \(A,C\) in \(W,W'\), respectively, and \(Z=CA\Omega\). Choose a smooth increasing step \(\rho_0(u)\) across zero with derivative supported strictly between the two sets of \(u\) coordinates. Narrow this transition to a symmetric interval if necessary. With the conventions of (3135), write
+\[
+       J(g)=\int du\,d^2y\,\rho_0(u)g(y)\,
+              \mathcal C(t_{nn}(u,0,y)\Omega,Z).
+                                                                    \tag{3555}
+\]
+The expression \(\mathcal C\) is the difference of the two inner products, first with the displayed vacuum column as bra. It is a smooth function here by common translations of \(Z\) and the power estimate on the vacuum column. In this section the infinite integral is taken with smooth cutoffs. Initial assertions concern fixed Hermitian words and real \(g\), with extension to complex tests by linearity in the distribution argument, and by sesquilinearity to general bra and ket words.
+
+**PROVED • Lemma 1689.** For smooth \(g\) with \(|g(y)|\le c_g(1+|y|^2)\), (3555) converges on dyadic \(u\) intervals, and is continuous under pointwise convergence with a common such bound. Write \(p_0(y)=|y|^2\), and
+\[
+   \xi_i(x)=y_i n+2v e_i ,
+\]
+where \(e_i\) is the transverse spacetime vector along coordinate \(i\). Then
+\[
+    J(p_0)=\langle C\Omega,Q_{k_n}A\Omega\rangle,\quad
+    J(y_i)=\langle C\Omega,Q_{\xi_i}A\Omega\rangle,\quad
+    J(1)=\langle C\Omega,K A\Omega\rangle.                         \tag{3556}
+\]
+Here \(K=n\cdot P\). The \(\xi_i\) are the infinitesimal null rotations of Lemma 1462.
+
+*Proof, geometry.* Evaluate (3553) on the spacelike plane \(v=-\delta u\), \(\delta>0\), with surface vector \((n+\delta\bar n)\,du\,d^2y\). This follows directly from the future normal and the length \(2\sqrt\delta\) of the longitudinal tangent. Only positive \(u\) away from zero can contribute to the commutator with \(A\). There one can move \(C\) past \(t\), and the commutator evaluation is exactly the difference of the two end pairings as in (3555). One may first take a thin slab with the same separations and then its zero-width limit, since the end pairings are smooth. The spacelike margins hold uniformly near the step for \(0\le\delta\le\delta_0\) with \(\delta_0>0\) sufficiently small. In particular one may insert \(\rho_0\). On a large positive dyadic interval \(u\asymp R\), a nonzero pairing requires
+\[
+                   |y|\le C\sqrt R,\qquad \delta R\le C .
+\]
+Indeed the point must meet the causal cone of some ket point and is later in \(u\) than the whole ket. The same bounds apply for \(\delta=0\). Insert a smooth transverse cutoff through \(C'\sqrt R\), equal to one on this possible support. For the quadratic charge
+\[
+                 k_n(x)=|y|^2 n+4v y+4v^2\bar n ,
+\]
+with \(y\) here also denoting its transverse vector. For the linear and constant charges the formulas are the ones just given. This reduces (3556) to uniform control on the large intervals. The argument also makes the choice of the narrow step immaterial.
+
+*Proof, uniform estimate.* This adapts the angular estimate in A L1673–1729. In the spectral integral put \(k\asymp b/R,\ l\asymp d\), where \(b,d\) range over positive dyadic numbers. Then \(m^2\le C bd/R\), \(|p|\le C\sqrt{bd/R}\), with \(p\) now transverse. By (3534) the square root of the measure of the block in \(dk\,d^2p\,d\rho^\infty/(2k)\) is at most
+\[
+             C (bd/R)(1+|\log(bd/R)|).
+\]
+The bounds per tensor slot in (3127) give \(C(b+d)/R\) for the surface vector, and \(C(b+d)\) for each of the Killing fields on the displayed support. For (3555) use \(g n\) on \(v=0\). The same bounds apply under any fixed number of \(u/R\)-variable derivatives of the polynomial weights on the interval, with \(c_g\) as a factor for (3555). The coordinate volume is \(O(R^2)\). Integrating against the phase in \(u\) gives arbitrary powers of \((1+R|k-\delta l|)^{-1}\) by parts. Together with a high inverse power of \(1+H\) these give any prescribed joint inverse power of \(1+b+d\), since \(\delta R\) is bounded.
+
+The remaining state has the corresponding positive power of \(1+H\). It also has two rotation derivatives in norm. When \(b/(Rd)\) is small, the allowed directions have spherical area at most \(C b/(Rd)\), by the longitudinal momentum and the transverse bound. Apply the rotation Sobolev argument of Lemma 1465 to this state. When the ratio is larger increase the constant. The resulting bound on the pairing on this block is at most
+\[
+ C_N R^{-1/2} b^{3/2}d^{1/2}(1+b+d)^{-N}
+                 (1+|\log(bd/R)|) .                               \tag{3557}
+\]
+Here the factor \((b+d)^2\) was absorbed in the rapid weight. Thus the whole interval costs \(O(R^{-1/2}(1+\log R))\) and the tails are uniformly summable. Changing the smooth dyadic cutoff exhaustion with uniform rescaled derivatives gives the same limit by this estimate. Compact intervals allow ordinary dominated convergence. Let \(\delta\downarrow0\) to prove (3556), and use the same argument at \(\delta=0\) for the asserted continuity in \(g\). \(\square\)
+
+## 1027. Transverse inversion recovers a positive measure
+
+**ARGUED • idea.** Rather than take a limit of the original stress, take a limit of its measured transverse energy. The transverse Laplacian of the measure can be read using \(B\) alone. The ambiguity in the inverse Laplacian is harmless here because the energy is a finite measure. I will need no assumption of uniform integrability of its second moments.
+
+Use the sequence of scales from Proposition 1676, keeping \(A,C\) fixed as word tests, and denote their representatives in the scaled original theories by \(A_a,C_a\), with \(Z_a=C_a A_a\Omega_a\). In each such theory use its own translations, cuts, and \(T^{[a]}=a^{-4}T(x/a)\), with \(K^{[a]}=K_{\rm original}/a\). Theorem 1477 and (3148) apply at each fixed scale, with no uniform estimate required on the scalar measure. Denote by
+\[
+        \lambda_a(g)=\langle C_a\Omega_a,H^{[a]}_g A_a\Omega_a\rangle
+\]
+the resulting finite complex measure. Each of its two diagonal versions on an arbitrary single state is positive.
+
+**PROVED • Lemma 1690.** For every continuous compactly supported smooth \(g\),
+\[
+                         \lim_{a\to0}\lambda_a(g)=J(g).             \tag{3558}
+\]
+In fact the limit on these tests uniquely determines the weak limit on \(C_0(\mathbb R^2)\).
+
+*Proof.* The measures have uniformly bounded total variation by (3148), Cauchy–Schwarz and the bounded \(K^{[a]}\) moments of the word states. On compact smooth \(f\), (3147) and (3530) give
+\[
+   \lambda_a(\Delta_y f)
+      =\int \rho_0(u) f(y)\,
+          \mathcal C(B^{[a]}_{nn}(u,0,y)\Omega_a,Z_a)\,du\,d^2y .  \tag{3559}
+\]
+Indeed \(B_{nn}=\Delta_y T_{nn}-\partial_u\partial_v T_{nn}
+-\partial_u^2\Theta/3\). All terms involving derivatives of the step vanish by the strict spacelike gap to both words, also for the normal derivative. For the far endpoint use first a smooth cutoff at \(u\) of order \(R\to\infty\). In terms with differentiated cutoff, the \(u\) integration and one derivative together cost order one, with pointwise convergence to zero in spectral variables at \(k>0\) from the rescaled smooth Fourier transform. The remaining energy powers are integrable in the pairing by the fixed-scale vacuum bounds and smoothness of \(Z_a\). The vacuum part of the derivative terms is zero, and no other component has \(k=0\) by Lemma 1461. This justifies the integration by parts. The same calculation with \(t\) in the limit gives \(J(\Delta_y f)\) from its \(B\)-column. No scalar term then occurs.
+
+To pass through the limit on the right in (3559), common translations in the vacuum products give convergence of the end pairings uniformly on compact positions. Indeed there is distributional convergence by Proposition 1676 and local uniform control of all derivatives by (3533) and the word bounds. The large-\(u\) dyadic intervals have a common summable majorant. For \(u\asymp R\) use fixed transverse area and the \(nn\) amplitude \(k^2 m^2\) up to a bounded polarization in the measure (3531), where \(m\) is now scaled mass. In a block \(k\asymp b/R,\ l\asymp d\), the square root of the volume is bounded even with the coarse estimate
+\[
+ C(bd/R)^{1/2}\big(1+bd/R\big)^2 .
+\]
+Use (3533) above mass one and the total mass through one. The length \(R\) times \(k^2\) costs \(C b^2/R\), the factor \(m^2\) can be bounded by \(C bd/R\), and all positive large powers are absorbed as in (3557) by the energy weight and \(u\) tests. This proves the claimed summability without angular localization. Thus any subsequential weak limit \(\lambda\) satisfies \((\lambda-J)(\Delta_y f)=0\).
+
+Lemma 1689 bounds \(J(g)\) by \(C_{A,C}\|g\|_\infty\), so \(J\) itself is a finite measure, by extension to \(C_0\). In fact the bound in \(c_g\) proves absolute integrability of \(1+|y|^2\) for its variation, by testing on compact subsets. The difference is a finite measure annihilated by \(\Delta_y\). Its Fourier transform is continuous and vanishes off zero, hence vanishes identically. Weak subsequential compactness on the separable \(C_0\) now proves (3558). \(\square\)
+
+**PROVED • Lemma 1691.** On all fixed pairs of compact word vectors, dropping the opposite wedge condition, the scaled matrix elements of \(H_g^{[a]}\) for compact smooth real \(g\) converge to a form \(F_g\). It defines an operator on \({\rm Dom}\,K\) with
+\[
+            \|F_g\psi\|\le\|g\|_\infty\|K\psi\|,
+           \qquad F_g\ge0\ \text{if }g\ge0 .
+                                                                    \tag{3560}
+\]
+On this domain it is symmetric and commutes with the \(K\)-translation group. In particular it is linear in the profile. For any \(A\) compact in \(W\),
+\[
+       \sup_{0\le g\le p_0}\|F_g A\Omega\|<\infty .                \tag{3561}
+\]
+
+*Proof.* At fixed \(g\) all matrix elements are bounded by the norm estimate in (3560) in the scaled original spaces, with the corresponding norms converging by the word limit. The opposite wedge vectors on either side span dense sets even in the graph norm of \(K\), by the time smoothing and Reeh–Schlieder argument following (3147). Approximate the limiting vectors separately by these vectors. The errors of their word representatives in the original spaces tend to the same norms for fixed approximations, including the graph norms. Thus (3558) determines convergence on all compact pairs. Riesz representation of the resulting bra functional and graph continuity give (3560), and covariance in \(u\), symmetry, linearity, positivity follow on words and then on the domain.
+
+For (3561) use (3120)–(3122) to bound the original norms by \(\|H^{[a]}_{p_0} A_a\Omega_a\|\). Place the support inside \(W_{c p_0}\) for a fixed small \(c>0\), possible by compact inclusion in \(W\). For a Hermitian polynomial there, the vacuum vector belongs to the real space for that region by the affiliation and truncation argument of Lemma 1459. Thus \(e^{-icH^{[a]}_{p_0}} A_a\Omega_a\) lies in the flat wedge real space, with the norm of its \(e^{-\pi B_{\rm boost}}\) image equal to its norm. For any compact word take its two Hermitian parts. The boost derivatives of each fixed order have common bounds by the transformed word tests in Proposition 1676. Apply (3131) with \(r=1,\ s=2\), obtaining (3561) by testing against compact bras and using convergence. The proof also gives uniform bounds for every positive power of the original parabolic generator on this fixed family of states, but makes no claim about convergence of such powers. \(\square\)
+
+## 1028. Positivity of all future conformal charges
+
+**PROVED • Theorem 1692.** On the polynomial domain of (3553),
+\[
+      Q_{k_b}\ge0\quad (b\text{ future causal}),\qquad
+      Q_{\xi}=G_\xi\quad(\xi\text{ infinitesimal Lorentz}),         \tag{3562}
+\]
+where \(G_\xi\) is the geometric generator with unitaries \(e^{isG_\xi}\) implementing the flow of \(\xi\). The restrictions to polynomials in any one open wedge are jointly graph dense in the charges on \(\mathcal C_c\).
+
+*Proof.* Let \(0\le\chi\le1\) be a smooth compact cutoff through the unit ball, equal to one on that ball, and set \(\chi_R(y)=\chi(y/R)\). By (3558), (3556) and (3561),
+\[
+          F_{\chi_R p_0} A\Omega \ \rightharpoonup\
+                        Q_{k_n} A\Omega\qquad ({\rm supp}\,A\Subset W).
+\]
+Indeed the convergence holds against the opposite wedge polynomials, which are dense, and the vectors are bounded. Thus the charge is positive on these \(A\Omega\), by (3560). There was no need for uniform convergence of second transverse moments of the original measurements.
+
+For the null rotations use the first moment in (3148). In the original theories this moment is \(G_i=kY_i\) in the corresponding units. The error for \(\chi_R y_i\) is bounded on these localized ket vectors by
+\[
+              R^{-1}\|H^{[a]}_{p_0} A_a\Omega_a\| .
+\]
+Indeed the missing weight is bounded in absolute value by \(p_0/R\); the commuting calculus of (3148) and \(\kappa\le h\) give the norm estimate, also by truncation for the unbounded weights. The right side is \(O_A(R^{-1})\) by the proof of (3561). The geometric generator on the ket has the ordinary limit on matrix elements by differentiation of the compact word tests. Use (3556) and take \(R\to\infty\) against the opposite wedge bras. This proves the geometric identity for each \(\xi_i\) on these ket vectors.
+
+For the joint density statement choose a real basis of the finite-dimensional space of fields in (3553) and include the geometric Lorentz generators too. Any continuous linear functional on the direct sum of Hilbert spaces for this joint graph that vanishes on the wedge graph vanishes on the graph of \(U(x)A\Omega\) for an open set of translations \(x\), for any compact polynomial \(A\). Here the wedge can be any fixed open wedge, since any bounded set fits inside it after translation. By covariance all components of this graph vector are finite sums of translates of fixed vectors times polynomials in \(x\). This includes the geometric generators by the Poincaré law. The spectral support is one-sided, so vanishing extends to all translations by the tube argument of §1020. Orthogonal complementation proves the claimed graph density. It extends both conclusions already proved to \(\mathcal C_c\).
+
+Vary \(n\) by rotations. The corresponding null rotations span the Lorentz algebra: for each transverse coordinate direction the sum using \(e,-e\) gives a boost in that coordinate, and the difference gives the rotation with \(e\). Finally positive multiples and sums of future null vectors generate the whole future cone. This proves (3562). \(\square\)
+
+**CHECKED by the author • domain warning.** Graph density here means that the closure of the joint restriction contains the graph on \(\mathcal C_c\). It says nothing yet about essential selfadjointness of \(Q_{k_b}\). The first moment identification used only the comparison in (3148), so the stronger result (3163) was not needed for (3562).
+
+## 1029. The algebras to use at a curved cut
+
+**ARGUED • issue.** The operators \(F_g\) are weak limits on a possibly smaller Hilbert space. Compression of commuting operators alone would give no reason for the compressions to commute. Also \(t(f)\) was not shown to be affiliated with the local algebras generated by \(B\). I use a different family of regions for the modular argument in the limit. Taking the commutant of the exterior algebra at a *parabola* is particularly useful. The whole exterior lies on one side of a null hyperplane, exactly the placement available in (3541). And locality of two opposite such enlarged algebras will follow by inserting a flat wedge.
+
+For this discussion \(B\) is the limiting tensor and \(B_{\rm b}\) is the boost. Say a family of vectors in the theories at \(a\) represents a vector of the limit in norm if, with arbitrarily small limiting upper error, it can be approximated by the representatives of fixed finite compact \(B\)-polynomial vectors, which approximate the asserted vector with the same accuracy. Use the analogous definition in any specified energy power norm. Thus products of two representing vector families converge in inner product, by the word convergence and approximation. In the scaled original theories use the algebras of Lemma 1459.
+
+**PROVED • Lemma 1693.** There is a local covariant net \(\mathcal M_0\) in the limit, generated from double cones, satisfying (3119) with the \(B\)-polynomials. The closed ordinary letters are affiliated, and the net can be generated using bounded operators with the following property. Each generator has uniformly bounded representatives in the original theories in the same open region in scaled coordinates, taking polynomial families on the vacuum to representing vector families, also for its adjoint. The same holds for any fixed finite product of generators and their adjoints.
+
+*Proof.* Use Theorem 1034 with the \(B\)-letters, their adjoints and time translates, taking the bounded generators (2195) supported compactly in double cones, and include all their Poincaré and wedge-reflection transforms. The hypotheses on \(\mathcal D\) follow from Proposition 1676 and locality, extended from polynomial vectors by density in every fixed power norm. That density follows by small time convolutions of norm approximations, as after (3147). The new transforms have the same bounds with transformed translation directions, by the spectral cone. Equivalently run (2190) along each transformed timelike axis. Spacelike commutation of all these generators follows by the commuting rule in §585, or by passing commutation in the original theories through the approximation below. Affiliation follows already from the untransformed choices in Theorem 1034. The real wedge assertion is the proof of Lemma 1459 using ordinary fields, including geometric reflections by (3119).
+
+In fact take (2195) in the original spaces with the same choices and the scaled fields. The power bounds and (2192) are common in these units, by (3533) and their proofs. Write \(Q_a=1+\lambda S_a\) in this paragraph for the operators of (2190). For any ordinary polynomial ket \(V\) and any sufficiently high energy power, choose a compact polynomial ket \(D\) approximating \(Q^{-1}V\) so that \(Q D\) approximates \(V\) in this power. This is possible by (2192), continuity of \(Q\) on \(\mathcal D\), and power density. The norm of \(Q_a D_a-V_a\) in this power converges to that of \(QD-V\). The integrated squares use fixed compact test kernels in the common translation variable, giving ordinary smeared word tests, or one can take common Riemann sums with the bounds on time derivatives. Thus (2192) proves the approximation for the inverses. Apply the power bounds to obtain the required approximation for (2195) and its adjoint, with a higher input power for each fixed target power. Norm approximation on arbitrary representing families follows by the uniform operator bound in (2195). This also proves the assertion for products. The original operators are localized in the original algebras by their construction: the integrated positive square commutes on taking its closure with the local commutant, using affiliation of the letters and the core assertion in Theorem 1033. In detail one may first use small time averages of commutant operators in a slightly smaller localization as in §586. They preserve the common power domain, commute there with all the indicated letters by affiliation and hence with the inverse by §585. Removing the averages gives the assertion for the bounded generators. \(\square\)
+
+For a parabolic wedge \(W_q\) of §874, \(q=c|y-z|^2+c_0,\ c>0\), and its Poincaré images, let \(O'\) denote the open spacelike complement of a region \(O\), and define
+\[
+                 \mathcal N(O)=\mathcal M_0(O')'                  \tag{3563}
+\]
+with the second prime the operator commutant. Use this prescription also on flat wedges, where it gives the original wedge algebra. For the latter equality, besides (3119), wedge conjugation for \(\mathcal M_0\) is geometric, so the Tomita commutant is exactly the opposite wedge algebra. Write \(X_{\mathcal N}\) for the real space of such an algebra.
+
+**PROVED • Lemma 1694.** For real \(f\) compactly inside such a parabolic wedge \(O\), each real component of \(t(f)\Omega\) belongs to \(X_{\mathcal N}(O)\).
+
+*Proof.* Return first to \(O=W_q\). Its interior is
+\[
+     -D<v<0,\qquad u>c_0+\frac{|y-z|^2}{4(D+v)},\qquad
+                      D=1/(4c).
+\]
+Its open spacelike complement is \(v>0,\ u<c_0+|y-z|^2/(4(D+v))\). Indeed for \(v<0\) one can use arbitrarily large \(u\) in the wedge at a larger \(v\), and for \(v>0\) minimize the threshold over transverse positions on the wedge, or use the future cone of the lower tip. Consequently a compact test inside and finitely many double cones compactly inside the complement have the strict null separation of (3541) as well as strict spacelike separation. For small pieces of the test the same is true for an open set of nearby normals.
+
+Pair the end vector with a product \(Y\Omega\) of bounded generators in those exterior cones. The original pure spin-two end vectors of Lemma 1680 represent the limiting end vector in norm, by its approximation with the mass bounded away from zero and momenta bounded, followed by Schwartz approximation with compact position tests and (3533). Lemma 1693 allows the product on the other side of the pairing and likewise its adjoint. For the \(nn\) contraction and a small piece of the test, use precisely the separating cut \(g\) of Lemma 1680 for the whole union of exterior compact supports. The minimum separation is strict by compactness, and the same interpolation works using the maximum over the compact sets. Theorem 1679 makes the distance of the original end vector to the real space of this cut tend to zero. The bounded products in the original spaces lie in its commutant by locality. This proves the end equality for \(Y\) and \(Y^*\) in the limit. Vary the normal, use the traceless quadratic form argument of Lemma 1680, and reassemble the test. Thus the pairing is real against all Hermitian parts of products in the exterior algebra. Their real span on the vacuum is real dense in the real space of that algebra by weak operator density and real linear separation. Taking the symplectic complement gives (3563)'s real space by the Tomita commutant identity, since the vacuum is cyclic and separating by the open sets on both sides. Covariance and reflection give the other orientations. \(\square\)
+
+**PROVED • Lemma 1695.** For \(g\) as in Lemma 1461 set
+\[
+              \mathcal N(W_g)=
+               \bigvee_{q\ge g,\ q\ {\rm parabolic}}
+                              \mathcal N(W_q).                    \tag{3564}
+\]
+This agrees with (3563) for its flat and parabolic cases. Lemmas 1461–1463 hold for this family in the limit, with its own generators \(\widehat H_g=K\widehat h_g\) for bounded \(g\), and
+\[
+                 \widehat H_{p_0}=K(|Y|^2+\widehat h).
+\]
+No unproved locality of a net of closed \(t\)-fields is needed.
+
+*Proof.* Prescription (3563) is isotone and covariant, and contains the ordinary algebra of its region. These facts give agreement in the parabolic case and one inclusion in the flat case. For a flat wedge every compactly contained double cone is inside some \(W_q\) in it, by making the lower tip sufficiently remote. This proves the reverse inclusion by generation. The vacuum is cyclic and separating for (3564) by comparison with a parabolic and an outer flat wedge, since the profiles are bounded below. The inclusions for positive \(u\) translation and boost action for \(g\ge0\) follow by applying them to each parabolic generator of the algebra. Thus the half-sided proof of Lemma 1461 applies.
+
+For Lemma 1462 the tip stabilizer acts geometrically on (3563). Hence the proof of (3122) is unchanged. In the proof of (3123) one may take the join in (3564) over parabolas with coefficient strictly greater than the coefficient \(t\) of the unbounded part \(t p_z\) of the profile. Indeed a parabola exactly at that coefficient can be approached from inside by increasing its own coefficient at fixed center and constant. These are boosts about the appropriate point, tending to the identity, so the included algebras generate the full one by strong continuity and covariance. Subtraction of \(t p_z\) now gives exactly the family for the bounded remainder, with positive coefficients. This justifies the algebra transport in (3123).
+
+For the reflected comparison in Lemma 1463, each pair of generating parabolas in the two joins has an affine separator on the null plane. The upper profile \(q\) is convex quadratic, the lower \(-\widetilde q\) is concave quadratic and \(q+\widetilde q\ge0\). At the minimizer of the sum the two tangents are parallel, with the required intercept order. An intermediate affine profile determines a flat wedge and its reflected opposite by the inequalities of §874. The two regions lie inside these opposite wedges and so their algebras commute by (3563). This proves the reflected inclusion for the joins. Finally the translation in negative \(v\) used for (3125) takes each generating parabolic wedge to part of one with the new lower tip and upper plane still at zero. The new tip is in the closure of the larger \(W_{\lambda g}\) by the geometric inclusion in that proof. Thus its quadratic profile dominates \(\lambda g\) by the defining inequalities at the tip. Isotony in (3563) proves the required inclusion for the translated algebra. These are all the region steps of Lemmas 1461–1463; their operator estimates now follow verbatim from the indicated arguments. \(\square\)
+
+## 1030. A boost identity without an affiliated improved field
+
+**PROVED • Lemma 1696.** Let \(A\) be a bounded operator in \(\mathcal M_0(O)\) for a double cone \(O\), smooth in norm under translations. If the support of a real component test \(f\) is strictly spacelike to \(\overline O\), then
+\[
+           \langle t(f)D\Omega,A\Omega\rangle
+                    =\langle D\Omega,A t(f)\Omega\rangle
+              \qquad (D\text{ an ordinary polynomial}).          \tag{3565}
+\]
+In particular \(A\Omega\) belongs to the adjoint domain for this insertion on \(\mathcal C_c\).
+
+*Proof.* Partition \(f\) into pieces each separated from \(O\) by opposite flat wedges. To see that this is possible, put \(O\) in its rest frame about zero with radius \(d\). At each support point \(|{\bf x}|>d+|x^0|\) and a wedge in that spatial direction with edge displaced slightly beyond \(d\) works locally. For one piece take \(D\) in the wedge of \(O\). By locality the left side equals \(\langle D t(f)\Omega,A\Omega\rangle=\langle t(f)\Omega,D^\dagger A\Omega\rangle\). The last pairing equals \(\langle A^*D\Omega,t(f)\Omega\rangle\) by real wedge duality. In detail \(D^\dagger A\) on the natural product domain is affiliated after closure and its adjoint on the vacuum agrees with \(A^*D\), by power smoothness of \(A\Omega\) and the ordinary field domains. Take bounded polar truncations and use the real pairing for \(t(f)\Omega\) in the opposite wedge. This proves (3565) for the restricted tests.
+
+Now translate the whole product \(D\) by \(x\) with \(f,A\) fixed. The two sides have the same one-sided spectral support in this variable by the **suffix** spectrum of the mixed vector of Theorem 1684 and the ordinary spectrum, respectively. These are tempered matrix elements against fixed vectors. They agree for an open set of translations of any compact product into the designated wedge. Tube uniqueness proves the identity for all products and hence the assertion. \(\square\)
+
+The following proof uses bounded Hermitian \(A,C\), smooth by compact Poincaré convolution, in ordinary double cones compact in \(W,W'\), respectively. The cones can be chosen to contain all the transformed supports. As in (3132), \(C_s,A_s\) obtained by the bounded-profile cut group are localized in the **enlarged** algebras of those enclosures by (3121)–(3123) for Lemma 1695. For a real compact one-form \(f\) write \(Q(f)\Omega\) for the vacuum vector of the boost current of \(t\) paired with \(f\), with the conventions of (3137).
+
+**PROVED • Lemma 1697.** Identity (3137) holds with \(B_{\rm b},\widehat H_g,\mathcal N\) and the boost current of \(t\) in the limit.
+
+*Proof, time-zero partition.* Choose compact pieces \(Q_A,Q_C\) of the boost charge on a narrow ordinary time slab as in the proof of Lemma 1471. For a Hermitian polynomial \(C_0\) in the opposite wedge one has
+\[
+             \langle C_0\Omega,B_{\rm b} A\Omega\rangle
+                   =\mathcal C(Q_A\Omega,C_0 A\Omega).            \tag{3566}
+\]
+Here take the piece \(Q_A\) covering with margin the causal shadow of the *whole double cone* of \(A\). This shadow at zero is compact inside \(W\), and the slab support can be kept in \(W\). For \(C_0\) take a similar partition in \(W'\), narrowing the slab when necessary. We verify the claim before fixing the width for \(A\).
+
+For a real tensor piece \(t(f)\) spacelike to the double cone of \(A\), (3565) gives
+\[
+    \mathcal C(t(f)\Omega,C_0 A\Omega)
+           =\langle (C_0t(f)-t(f)C_0)\Omega,A\Omega\rangle .
+\]
+Use \(C_0 A\Omega=A C_0\Omega\), ordinary power adjunction for \(C_0\), and Hermiticity. In particular this vanishes if the piece is spacelike also to \(C_0\). The scalar current paired with \(C_0 A\Omega\) is conserved with this causal support. Its full flux vanishes by the same deformation and (3552) as for (3553). Indeed \(C_0 A\Omega\) is translation smooth and real localized in every enclosing wedge by ordinary affiliation on the natural domain and commutation of the two factors. The part at \(C_0\) is \(-\langle B_{\rm b} C_0\Omega,A\Omega\rangle\) by (3562) and the last display. This proves (3566). Within \(W\) the scalar pairing is supported in the causal shadow of the double cone of \(A\). Hence the original piece around \(A\) can be used, by deformation near the shadow inside \(W\), independently of \(C_0\). Both sides are continuous in the real argument \(C_0\Omega\), the right side because \(C_0 A\Omega=A C_0\Omega\). Thus (3566) holds with \(C_s\) by (3119).
+
+*Proof, the deformed piece.* In the region
+\[
+           v<0,\qquad u>-c-|y|^2/(4(D_0-v))
+\]
+of the proof of Lemma 1469, every point together with the localization of \(A\) lies in a flat wedge opposite to the reflected enclosure of \(C_s\). In fact use \(v<0,\ u>a\cdot y-|a|^2 v-D_0|a|^2-c\) and minimize over \(a\), using (3132) on both sides. For a small test at such a point also spacelike to the double cone of \(A\), the vector \(A t(f)\Omega\) is real in this wedge. To verify this, pair with any Hermitian ordinary polynomial \(D\) in the opposite wedge. Then
+\[
+ \langle D\Omega,A t(f)\Omega\rangle
+       =\langle t(f)D\Omega,A\Omega\rangle
+       =\langle D t(f)\Omega,A\Omega\rangle
+       =\langle A t(f)\Omega,D\Omega\rangle
+\]
+by (3565), locality and ordinary affiliation. Use real wedge duality. It follows that \(\mathcal C(t(f)\Omega,C_s A\Omega)=0\) there, since \(C_s\) is in the opposite algebra and commutes with \(A\).
+
+Thus in the indicated region the conserved scalar pairing with \(C_s A\Omega\) is supported in the causal shadow of the double cone of \(A\). We can replace \(Q_A\) by \(Q(\theta_- f)\) there. Explicitly, on this shadow the difference of the time step and \(\rho\) in (3134) vanishes near the lower \(u\) boundary, where both steps are zero by the estimate in Lemma 1469, and near \(v=0\), where both are one. At the latter boundary a causal point of the shadow must be in the future and the lower threshold in \(u\) is positive and grows quadratically in \(|y|\). The difference vanishes outside a compact set on the shadow by the infinity estimate in Lemma 1471. One can therefore integrate its differential using a smooth compact cutoff inside the region equal to one near its intersection with the shadow. On the negative transition the terms of \(d\rho\) meeting the shadow are in the plateau and away from \(v=0\), so \(\chi,\theta_-\) do not change this evaluation. This justifies the replacement even without any domain assertion for \(t\) on \(C_s A\Omega\). Apply the reflected argument to \(A_s,C\). The differentiation giving (3137) in Lemma 1471 now uses only bounded operators, (3133) and the modular covariance. Those facts hold for the present algebras by the same proof of Lemma 1468, since the enclosures and their inclusions were established in Lemma 1695, and the enclosing real space in the small-\(K\) estimate can be that of (3563). This proves Lemma 1697. \(\square\)
+
+## 1031. A summability estimate at the thin strip
+
+Use limits taken on the sets **selected in the proof** of Lemma 1675, or the all-scales case there. This is the choice for the next results; arbitrary sequences satisfying just the two displayed inequalities of (3533) need not have the summability used below. Write \(\nu=\rho^\infty\) with the normalization in the polarization convention of (3127).
+
+**PROVED • Lemma 1698.** In these limits
+\[
+       a_i=2^{-i}\nu([0,2^i]),\qquad
+       \sum_{i\in\mathbb Z}\frac{a_i}{(1+|i|)^2}<\infty .          \tag{3567}
+\]
+At fixed \(U,R\) the last term of (3137) for Lemma 1697 tends to zero along a sequence \(\delta\downarrow0\).
+
+*Proof.* For each fixed finite range of \(i\), majorize the closed-interval masses by continuous cutoffs through \(2^{i+1}\). Round the endpoints in the approximants up to dyadic mass, using \(w_{n-\lceil(i+1)/2\rceil}\) in (3527) times bounded factors. These indices are at most \(2N\) for sufficiently large \(N\). The common weighted sum bound used to select \(n\) in the proof of Lemma 1675 thus gives a bound independent of the finite range. This proves (3567), immediate also under the all-scales bound.
+
+Apply the squared amplitude estimate of Lemma 1472, valid by the tensor slots as in (3127), with \(\delta=2^{-j}\), \(j>0\). On \(2^i\le l<2^{i+1}\), \(i\ge0\), the norm of that part of the column after the weight \((1+L)^{-1/2}\) is bounded by
+\[
+             C\,2^{-|i-j|}\sqrt{A_i},\qquad
+          A_i=\sum_{r\in\mathbb Z}2^r(1+2^r)^{-6}a_{i+r+2}.
+                                                                    \tag{3568}
+\]
+In fact integrate the rapid weight in transverse momentum over the whole plane, and on \(2^r\le k<2^{r+1}\) use \(\nu([0,2^{i+r+2}])\). This contributes \(C 2^i A_i\) after summation. The bracket of the cited squared estimate times the remaining normal decay is at most \(C 2^{-2j}2^i(1+2^{i-j})^{-6}\), proving (3568). Below \(l=1\) use the same integral with \(i=0\) and the factor \(O(2^{-2j})\) in the squared bound. By (3567) and the exponential convolution, \(\sum_{i\ge0} A_i/(1+i)^2<\infty\).
+
+The norms \(z_i\) of the corresponding bands of \((1+L)^{1/2}Z_A\) have summable squares by (3133). Thus the absolute values of the strip pairings are summable in \(j\) with weight \(1/(1+j)\): the convolution of this weight with \(2^{-|i-j|}\) is at most \(C/(1+i)\), and \(\sum_i \sqrt{A_i}z_i/(1+i)<\infty\) by Schwarz. Divergence of the harmonic series proves the assertion. No limit at a prescribed strip width is used. \(\square\)
+
+## 1032. Identification of the bounded profiles in the limit
+
+**PROVED • Theorem 1699.** With the selection of §1031, on \({\rm Dom}\,K\) the intrinsic displacement of (3564) satisfies
+\[
+                         \widehat H_g= F_g                        \tag{3569}
+\]
+for compact smooth real \(g\). In particular the corresponding bounded multipliers commute.
+
+*Proof.* We give the changes in the proof of (3147) in detail. Lemma 1697 supplies the starting identity and Lemma 1698 removes the strip along a sequence at each fixed \(U,R\). The measure in (3127) now has no null atom, and is bounded through \(\sigma=S\) by \(C(1+S)\log^2(2+S)\). The tensor-slot bounds and the formulas in (3127) hold for \(t\Omega\) by the same rest-frame calculation. Lemma 1465 applies to \(Z\) from the ordinary bounded operators by (3124), since the local estimate (2198) for \(\mathcal M_0\) only needs the hypotheses stated in Theorem 1037, all satisfied by Lemma 1693 and Proposition 1676. Lemma 1468 and (3133) apply as in Lemma 1697.
+
+The full slab tends to zero at fixed \(U\) in the large-\(R\) limit by the positive-mass estimate of Lemma 1470: in the squared frequency integral replace \(C(1+b)^{-2m+1}\) by \(C_m(1+b)^{-2m+3}\), using the coarser mass bound \(C(1+S)^2\). In Lemma 1473 use \(C k(1+k)^2\) for the \(p,\nu\) integral with high inverse \(1+l\) powers, which has the same small-\(k\) estimate and leaves all limits unchanged. In the sum for \(\sigma>1\) in Lemma 1474 use the extra factor \(C(1+j)^2\) in its \(j\)-th term. For \(k<1\) split at \(2^j=k^{-1-\eta}\), obtaining \(C k^\eta(1+|\log k|)^3\), and for \(k\ge1\) use \(C/k\). This again gives the integrable majorant. There is no atom term in (3140).
+
+At the face, the inclusion needed in (3143) for \(t\Omega\) follows from Lemma 1694. A complex test gives a pair in the Tomita graph by real and imaginary parts, with the adjoint norm bounded by the conjugate test estimate. The \(j=1\) derivative combination has the same property by compact support. The mass bound in the scaled variables now gives (3142) with the extra factor \(C\log(2+\Lambda)\): use \(\log(2+D\Lambda)\le\log(2+D)+\log(2+\Lambda)\) for the larger bands, absorbing the first term by rapid decay. The remaining proof by boost regularity, (3131) and external point evaluation is unchanged. In Corollary 1476 the squared error for the first region becomes \(O_{U,R}(\delta(1+|\log\delta|)^2)\) by integration with \(\Lambda^2=k/\delta\). In the other region the extra factor \(\log^2(2+k/\delta)\) is absorbed by decay in \(p\) because \(k\le\delta(1+|p|^2)\). Thus (3144) holds. The weighted limit of the face with \(g(Y)\) in Theorem 1477 only changes by using a higher power of \(W\) and \(C(1+k)^2\) for the mass integral. All these changes hold at the cutoffs where they were used in that proof.
+
+In (3146) one needs vanishing in the common spacelike gap. For the two ordinary bounded operators this follows as in the deformed piece of Lemma 1697. Namely at a point spacelike to both choose a wedge containing it and \(A\) opposite \(C\), or the reflected choice. In the narrow step transition on the plane even ordinary flat wedges shifted slightly in \(u,v\) suffice. Lemma 1696 and real wedge duality give the vanishing. Thus the limit with \(\delta\) along Lemma 1698, followed by the two outer limits, gives (3147) for these bounded operators with \(t\Omega\) in place of \(T\Omega\). Only vacuum vectors of \(t\) entered. Take the passage to ordinary polynomials in the proof following (3147), now using the affiliated ordinary letters of Lemma 1693. Each compact support in the interior of a wedge fits in a single double cone inside the wedge: one can choose lower and upper tips in it with the unbounded coordinates taken sufficiently far and the other null margins strictly smaller than the given ones. Thus the polar truncations and small convolutions used there are among the allowed bounded operators. This proves
+\[
+        \langle C\Omega,\widehat H_g A\Omega\rangle=J(g)
+\]
+on opposite polynomials. Equations (3558), (3560) and the separate graph densities prove (3569). For commutation use now the proof of Corollary 1478, which only needs linearity on the bounded profiles, their spectral comparison, the covariance and the estimates of Lemmas 1461–1463. \(\square\)
+
+**PROVED • Corollary 1700.** There is a positive selfadjoint extension of the null special conformal charge on \(\mathcal C_c\) of the form
+\[
+  \mathcal K_n=K(|Y|^2+\widehat\kappa),\qquad
+        0\le\widehat\kappa\le\widehat h,\qquad
+    e^{ic\widehat H_{p_0}}X(W)\subset e^{ic\mathcal K_n}X(W)
+                                  \quad(c\ge0).                  \tag{3570}
+\]
+In particular the latter real space contains the real vectors of \(\mathcal N(W_{c p_0})\).
+
+*Proof.* With the commuting law constructed as in (3148), let \(\widehat\kappa\) be the internal second moment. Cutoffs \(\chi_R p_0\) increasing to \(p_0\) give strong convergence of the corresponding operators on \({\rm Dom}\,\widehat H_{p_0}\) by commuting domination. This domain contains all compact wedge polynomial vectors in \(W\) by (3131), since their supports fit inside some small parabolic cut. The weak limit in the proof of (3562) and (3569) prove agreement with \(Q_{k_n}\) on these vectors. Joint graph density in Theorem 1692 and closedness extend this to \(\mathcal C_c\). The difference of the two positive generators in (3570) is \(K(\widehat h-\widehat\kappa)\) in the commuting calculus. Its internal coefficient commutes with the boost, \(K\) and the wedge conjugation by (3121)–(3122) and the construction by bounded profiles. It thus preserves the wedge real space by its real spectral projections. The unitary of the difference at positive parameter takes this space into itself: approximate the coefficient by simple nonnegative functions and use inward translations on the spectral pieces. This gives the inclusion. \(\square\)
+
+**CHECKED by the author • domain.** The inclusion in (3570) suffices for comparison. I have not needed equality of the two moments in this limiting net or essential selfadjointness on just the ordinary polynomial domain.
+
+## 1033. The measured and parabolic generators in the limit
+
+**ARGUED • why compare again.** A simple use of (3570) would already give a separating vacuum in the forward cone by a tightness argument. I want the stronger identification with the generator of the increasing family of actual algebras (3563). It will allow me to take an operator limit of modular generators. The proof of (3163) simplifies at its large-radius end because (3534) holds.
+
+**PROVED • Theorem 1701.** For the choice of §1031 one has
+\[
+                     \widehat H_{p_0}=\mathcal K_n .              \tag{3571}
+\]
+
+*Proof, the strip algebra.* Put \(D=K(\widehat h-\widehat\kappa)\) on the vacuum complement, zero on the vacuum, using (3570). In (3149) use the strip algebra
+\[
+    \mathcal S_d=\bigvee_{q\ge0,\ {\rm coeff}(q)>1/(4d)}
+                                \mathcal N(W_q),
+\]
+where \(q\) is parabolic with the indicated coefficient of \(|y|^2\). Then
+\[
+               \mathcal S_d=\operatorname{Ad}(e^{iD/(4d)})
+                                             \mathcal M_0(W).
+\]
+In the exhaustion by \((p_0-p_0\gamma_R)/(4d)\) in Theorem 1479 every generating parabola can be taken with strict coefficient by the argument in Lemma 1695. Conversely each \(q\) in this join dominates the displayed profile for sufficiently large \(R\), by positivity and the strict coefficient. This proves exactly the required join identity, and (3569) gives the group limit as in Theorem 1479. The strip algebra contains the ordinary double cones compactly inside the geometric strip. It is invariant under transverse translations. Translation by \(-t\) in \(v\), \(t>0\), takes it inside \(\mathcal S_{d+t}\), by extending each translated truncated cone to the plane at zero with the same new tip. Indeed a tip of depth \(d'<d\) has new depth \(d'+t\) and its \(u\) coordinate remains nonnegative. Positive \(u\) translations preserve inclusion into the same strip.
+
+Consequently Lemmas 1480–1482 apply. In the form-density argument of Lemma 1481, real vectors of the strip may first be approximated simply by bounded Hermitian elements of \(\mathcal S_d\) on the vacuum. Smooth by small compact translation averages **inward** in \(u,v\), with supports \(u>0,v<0\). They are in \(\mathcal S_{d'}\) for a slightly larger \(d'\); subsequent common boost averaging enlarges this fixed width by a bounded factor. This supplies exactly the approximants in that argument. The commutation properties and (3151) follow from the strip identity and the inclusions just proved. Thus in particular (3153) holds.
+
+*Proof, differentiated identity.* As in Corollary 1483, the unitary \(e^{isD}\) for small \(|s|\) carries an ordinary operator compact in \(W\) into the enlarged parabolic enclosure (3132), and likewise on the other side. Indeed both \(e^{itD}\) and \(e^{it\mathcal K_n}\) act inward on the full wedge algebra at \(t\ge0\), by the strip identity and by strong limits from (3569), respectively. Commute the parabolic factors as in that corollary. Bound (3153) supplies the required \(L^{1/2}\) estimate for the differentiated operators on the vacuum. Use Lemma 1697 for the boost evaluation with these enclosures. Its proof only requires the stated enclosures for small parameters, the group law and boost covariance in the differentiation. The result is (3137) with \(D\) in place of the bounded-profile generator. In particular (3133) holds, by the proof of Corollary 1483 with the enlarged enclosures.
+
+For this use of (3137) translate \(C,A\) together by small \(t\) in \(v\) and smear in real smooth \(\beta(t)\) as in §894. Use compact Gevrey Poincaré averages as in §890. The supports have common strict margins. Lemma 1698 applies to the smeared strip term by using the averaged \(Z_A\), with its half-power bound locally uniform by (3153). The full slab vanishes in the large-\(R\) limit at fixed \(U\) by §1032. We next justify the estimates for the remaining two terms.
+
+*Proof, the plane and outer terms.* The estimate (3159) holds for the smeared vector \(D Z_\beta\). To check the inputs, the localized ordinary product and its derivatives satisfy the hypotheses of Lemma 1484 by the flat wedge theorem for \(\mathcal M_0\). Its arguments (3155)–(3156) are for the full state space and do not use a spectral growth bound for stress. Lemma 1485 is the same positive affine estimate. Lemma 1486 needs invariance of the strip under transverse translations and inclusion of ordinary compact double cones in it, which we have just proved, and the real spaces displaced by \(D\) from the flat wedge. Thus its analytic translation argument gives (3158) and Corollary 1487 applies by (3153). These estimates are independent of \(U,R,\delta\).
+
+Longitudinal removal at fixed \(\delta\) is the unweighted one of Lemma 1488. As in §1032 the high inverse energy integral in \(p,\nu\) now costs \(C k(1+k)^2\) and the rapid weights absorb the increase. At the face the interpolation in Lemma 1488 has an extra factor \(C\log(2+\Lambda)\) on the two norm bounds, as in §1032. Hence \(\|D P_\delta\|^2=O_{U,R}(\delta(1+|\log\delta|)^2)\). To verify this last integration one can use \(\log(2+\Lambda)\le C(1+|\log\delta|+\log(1+k))\) for \(0<\delta\le1\) and absorb the last term by rapid decay. Thus the face vanishes.
+
+For the outer term we can bound **all** \(N_\delta\) without a sharp-step limit. Combine (3141) with (3159), applying Schwarz first in \(dk/k\,d\nu\) at each \(p\), as in Lemma 1490, and then in \(\lambda=Rp\) with an integrable inverse weight. The prefactor \(R^2\) cancels. Write \(r^2=|\lambda|^2+R^2\sigma,\ b=Uk,\ a=r^2/b\). Since
+\[
+             \frac{1+\sqrt{a/b}}{1+a}\le(1+b)/r \ \cdot 2
+\]
+for \(r>0\) (use \(b/(b+r^2)\le\sqrt b/(2r)\)), the squared pairing is bounded for fixed \(U\ge1\) by
+\[
+ C\int (1+|\lambda|)^{-6}
+        \frac{\log(1+R^2/r^2)}{r^2}\,d^2\lambda\,d\nu(\sigma).
+                                                                    \tag{3572}
+\]
+Indeed the \(db/b\) integral of \((1+b)^{-4}(1+Ur^2/(R^2b))^{-1}\) is bounded by a constant times this logarithm, by splitting at one. The orthogonal projection to the stress sector for this estimate commutes with \(L,k,p\).
+
+For \(r<1\) the joint measure through \(r\le h\le1\) is at most \(C h^4 R^{-2}(1+\log(R/h))^2\) by (3534) and the transverse area. Dyadic summation there gives \(C R^{-2}(1+\log R)^3\). For \(1\le r\le R\) use the integrable transverse weight, so the weighted measure through \(r\le h\) costs \(C h^2 R^{-2}(1+\log(R/h))^2\); this yields \(C R^{-2}(1+\log R)^4\). Above \(R\), bound the integrand apart from the transverse weight by \(R^2/r^4\) and use \(C h^2 R^{-2}(1+\log(h/R))^2\) for that measure, giving \(O(R^{-2})\). All estimates here use \(R\ge2\). Hence (3572) tends to zero. Neither the pole argument nor the subsequence of radii from §893 is needed.
+
+Take the sequence in Lemma 1698 for the strip, then let \(R\) grow at fixed sufficiently large \(U\). We conclude that the pairing with \(D\) smeared in the common normal translation vanishes. Continuity at zero by (3131) for common strip enclosures gives \(\langle C\Omega,D A\Omega\rangle=0\). The allowed Gevrey-smoothed bounded ordinary vectors are separately total by ordinary cyclicity and strong approximation, using double cones inside each wedge. Thus \(D=0\) by selfadjointness. This proves (3571). \(\square\)
+
+**ARGUED • next use.** With (3571) there is now access to the actual increasing family of cone algebras. I will use their generators to study the infinitesimal dilation law of the limiting stress.
+
+## 1034. Actual dilations from the future cone
+
+Let \(D_0=Q_x\) be the symmetric operator in (3553) for the field \(x\mapsto x\), and put \(V(s)=e^{isL}\). Fix a future null direction \(n\) as above. Consider
+\[
+       O_R^+=V^+\cap\{v<R\},\qquad O_R^-=V^-\cap\{v>-R\},
+       \qquad
+       \mathcal N_\pm^n=\bigvee_{R>0}\mathcal N(O_R^\pm).
+\]
+The cones are open and based at zero, and (3563) is used on their truncations. These are increasing families by isotony. Write \(T_R^+\) for the modular generator \(-\log\Delta/(2\pi)\) of the future truncation, and \(T_R^-\) for **minus** that generator for the past one. Compare A L1978–2027, where the comparison is with an already given dilation operator.
+
+**PROVED • Theorem 1702.** In the limits under consideration both \(\mathcal N_\pm^n\) have cyclic separating vacuum. Their signed modular generators \(D_\pm^n\), with the same sign conventions as for \(T_R^\pm\), are selfadjoint extensions of \(D_0\), and
+\[
+    e^{isD_\pm^n} U(x)e^{-isD_\pm^n}=U(e^s x),\qquad
+           T_R^\pm\ \longrightarrow\ D_\pm^n
+                    \quad\text{in strong resolvent sense}.       \tag{3573}
+\]
+In particular the invariant mass on the positive-mass part of the **entire limiting Hilbert space** has absolutely continuous spectral type in \(m>0\).
+
+*Proof.* The future truncation is \(W_{p_0/(4R)}\) translated by \(R\bar n\). The past one is obtained by reflection. Thus by (3121), (3571) and wedge reflection,
+\[
+         T_R^\pm=B_{\rm b}\ \pm R L
+             \mp\frac{1}{4R} V(\pm R)\mathcal K_n V(\mp R)
+             =D_0\mp\frac{\mathcal K_n}{4R}
+                        \quad\text{on }\mathcal C_c .            \tag{3574}
+\]
+The first equality on this domain follows by strong differentiation of the product of groups since all the translated polynomial vectors are in the necessary generator domains. For the second use
+\[
+   k_n(x-s\bar n)
+       =k_n(x)-4s x+4s(u n-v\bar n)+4s^2\bar n ,
+\]
+and (3554), (3562) with the full translation covariance of Theorem 1688. This proves (3574) without a prior dilation law.
+
+For the future family, \(e^{-\pi T_R^+}\) has bounded norm on each fixed vector in any one of the increasing Tomita domains \(X_R+iX_R\) for all larger \(R\); in fact that norm is the norm of its fixed Tomita image. More importantly the spectral tails of \(T_R^+\) are tight on **every** vector as \(R\to\infty\): on the dense \(\mathcal C_c\) use the uniform norm bound in (3574) for \(R\ge1\), and approximate any other vector in norm. Suppose Hermitian elements of the increasing union on the vacuum approach a vector \(z\), and another such sequence approaches \(i z\). Take \(R_j\to\infty\) enclosing both \(j\)-th elements. The linear combinations approaching \(2z\) have Tomita images tending to zero, by the opposite sign of \(i\) under the Tomita operator. Hence \(e^{-\pi T_{R_j}^+}\) applied to these combinations tends to zero in norm. Every bounded spectral interval of \(T_{R_j}^+\) therefore has vanishing projection of \(z\) in the limit. Tightness implies \(z=0\). The closed real union is the real space of the limiting algebra by weak density, and its complex span is dense by cyclicity for one truncation. This proves separation, using the standard real-space criterion (or the graph of the Tomita map). The past argument interchanges the signs of the exponential.
+
+For precision on this last criterion, if \(A\Omega=0\), its Hermitian parts give a vector in that real intersection, hence \(A^*\Omega=0\) as well. The null left ideal is then a two-sided ideal, zero by cyclicity.
+
+The increasing Tomita graphs have union dense in the graph for the limiting algebra: decompose a graph pair as \(v+iw,v-iw\) in the two real variables and use the real density on each. The forms of \(\Delta_R\) are the restrictions of the ultimate modular form to these graphs. Thus \((1+\Delta_R)^{-1}\) converges strongly to \((1+\Delta)^{-1}\) by orthogonal projection in the form norm of the solution of this resolvent equation. The resolvents of signed \(\log\Delta_R/(2\pi)\) are continuous functions of \((1+\Delta_R)^{-1}\) vanishing at both endpoints. This proves the strong resolvent assertion. Since (3574) gives norm convergence on \(\mathcal C_c\), the limiting selfadjoint operators agree there with \(D_0\), by applying the converging resolvents to \((T_R^\pm-i)\psi\).
+
+For any future \(x\), translation by \(x\) sends \(O_R^+\) into \(O_{R+v(x)}^+\). Thus it acts inward on the increasing algebra at all positive parameters. Apply the Borchers relation cited in §873 with the nonnegative generator \(x\cdot P\); the past version follows by reversing the geometry and signs, or by reflection. Future translations generate the full group, proving (3573). For any Lebesgue null set of positive masses the spectral projection has vanishing expectation after averaging its rescalings against a smooth compact function of the log scale, by scalar Fubini on the spectral resolution. The expectations are continuous in that parameter by (3573), hence vanish already at zero. This proves the spectral type assertion. \(\square\)
+
+**ARGUED • issue.** We have neither identified the two signs with one another nor shown that the generators are independent of the null direction. Agreement on a dense domain need not identify selfadjoint extensions. Also (3573) describes the action on translations. It does not say that the local field \(B\) has scale dimension six. I next address the latter problem by studying its infinitesimal variation.
+
+## 1035. Differentiating a single improved vector
+
+For the rest of the argument choose any of the selfadjoint operators in (3573), denoted \(D\). Write
+\[
+  \delta_d F(x)=(d+x\cdot\partial)F(x),\qquad
+  (\delta_d F)(f)=F((d-4)f-x\cdot\partial f).
+\]
+Here \(F\) is a field or a vacuum vector distribution. We will use the dimension-four remainder
+\[
+               R_{\mu\nu}\Omega=
+                 iD t_{\mu\nu}\Omega-\delta_4 t_{\mu\nu}\Omega .
+                                                                    \tag{3575}
+\]
+In this use of \(R\), indices distinguish the remainder from the truncation parameter. For a tensor component test write \(f_r(x)=r^{-4} f(x/r)\), \(r>0\), reserving the convention of (3552) only for that estimate.
+
+**PROVED • Lemma 1703.** Formula (3575) is well defined as a tempered vector distribution, independent of the choice of \(D\). It is a translation-covariant symmetric conserved traceless Lorentz tensor on the vacuum and transforms with the same wedge reflections as \(t\Omega\). On real tests interior to any parabolic wedge its vector is in the real space of that wedge in (3563). Its two-point law is pure timelike spin two, with a mass measure \(\nu_R\) in the convention of (3127) obeying (3534) and (3567).
+
+*Proof, domain and scale estimate.* For \(v=t(f)\Omega\), first with compact support in a unit coordinate box, compare \(T_R^+\) at two large fixed values of \(R\). For the tests \(f_r\) take the values \(R=d r,2d r\) with the same fixed sufficiently large \(d\). These vectors need not be in the future cone real space. In the first expression of (3574) their translates by \(-R\bar n\) have support in \(v_{\rm coord}<0\) with margin of order \(r\). A further translation by \(b r n\) with fixed sufficiently large \(b\) puts them inside \(W_{\alpha p_0/r}\) for a fixed \(\alpha>0\), by the inequalities of Lemma 1694. This extra translation commutes with \(\mathcal K_n\). By Lemma 1694, (3571) and the estimate (3131) for \(\mathcal K_n/r\), both modular generators act on the given vector and their norms there are bounded by
+\[
+              C\sum_{j}\|t(f^{(j)}_r)\Omega\|.                   \tag{3576}
+\]
+Here and in this proof the right side allows finitely many test and component changes, including conjugation, polynomial factors in the **unit** coordinates and derivatives at unit scale. To see this directly, the boost derivatives on the translated vector use the original boosted test and translations of size \(O(r)\) multiplying first derivatives. Use two such derivatives in (3131). The Tomita norm in that estimate is bounded by the adjoint test norm, by Lemma 1694 and the exact modular translation of the real space. The term \(RL\) has the same bound. These are the domains required to differentiate the first product in (3574).
+
+For all larger \(R\) the same domains exist, with possibly different bounds. Pair against \(\phi\in\mathcal C_c\). By (3574) the pairings with \(T_R^+\) are affine in \(1/R\). Thus on our vector the intercept and coefficient are actual Hilbert vectors determined by the first two evaluations, by density. The intercept has (3576). Taking \(R\to\infty\) as in Theorem 1702 proves it is \(D_+^n t(f_r)\Omega\). The past calculation works with the opposite wedges using reflection. All choices have the same intercept since its pairing against \(\phi\) uses just \(D_0\phi\). This proves the domain and independence assertions for compact tests. For tests translated to a distant unit box use \(U(x)^{-1}D U(x)=D+x\cdot P\) by (3573). The bounds thus cost only a fixed polynomial in the center. A smooth unit partition and closedness give the assertions and temperateness for Schwartz tests.
+
+*Proof, covariance and localization.* By (3573) the inhomogeneous translation term cancels in (3575). Lorentz covariance follows by testing against the ordinary domain: \(D_0\) is a scalar under the connected Lorentz group by Theorem 1688. Under the antiunitary wedge reflection \(D_0\) changes sign. This follows from (3553) by taking the boost-axis frame, reflecting the time slab and using the reversed time orientation of the current flux, since \(x\mapsto x\) is invariant as a vector field. The tensor \(t\) has geometric reflection on its vacuum vector by division from \(B\), and in its one-insertion distributions by uniqueness from the ends in Lemma 1681. Thus \(iD\) on the displayed vectors transforms with the ordinary real tensor law. The trace and divergence identities follow from those for \(t\), commuting differentiation of tests with \(D\) and using \(\partial\delta_d=\delta_{d+1}\partial\). On real tests inside \(O_R^+\), choose two *smaller* truncations still strictly containing the support. Their modular generators act on the vector by the preceding domain argument, since each shift to the flat plane leaves a strictly negative \(v_{\rm coord}\) margin. The same affine interpolation yields \(iD\) as a real linear combination of \(iT_{R'}^+\) on this vector. Each of these two vectors is in the corresponding real space, by differentiating its modular group within the space. Both spaces are contained in \(X_{\mathcal N}(O_R^+)\). The differential term is real there too. Translation of the tip and covariance prove the claim for all the parabolic wedges. For a flat wedge one can either enclose the support by a parabolic one or use the same argument by inclusion.
+
+*Proof, mass law.* The timelike spectral subspace reduces \(D\) by (3573), so there is no zero-mass term. Rest rotations, transversality and zero trace give exactly the pure spin-two law as in §1016. In the normalization with rest factor \(m^2\), the bound (3576) implies, for \(b=1/r\),
+\[
+ b^{-2}\nu_R([0,b^2])
+       \le C_N\sum_{j\ge0}2^{-Nj}
+                    (2^j b)^{-2}\nu([0,2^{2j}b^2])               \tag{3577}
+\]
+for every fixed sufficiently large \(N\). Indeed choose a fixed compact test in the unit box with Fourier transform bounded below on the energy and spatial momentum box through four, by taking a small normalized bump. The squared \(nn\) norm on the left before rescaling bounds \(c b^6\nu_R([0,b^2])\) from below by integrating a spatial shell of order \(b\) with \(k\) bounded below by \(c b\). The \(nn\) rest polarization in that direction gives a nonzero fixed constant times \(k^4\) in the squared amplitude. On the right each test, including the one for the differential term, has arbitrarily rapid Fourier decay at energy divided by \(b\), and all tensor amplitudes cost at most \(C E^2\). Integrate in shells and absorb all fixed powers of \(2^j\) into the decay. This gives (3577). Now (3534) and (3567) pass by the geometric convolution, proving Lemma 1703. \(\square\)
+
+## 1036. The infinitesimal remainder inside words
+
+**PROVED • Lemma 1704.** There are local ordered distributions with one \(R_{\mu\nu}\) among ordinary \(B\)'s, defined by
+\[
+      R=i[D,t]-\delta_4 t .                                      \tag{3578}
+\]
+Their meaning is as forms with \(D\) on a polynomial exterior vector, for example
+\[
+ \langle C\Omega,i[D,t(f)]A\Omega\rangle
+       =i\langle D C\Omega,t(f) A\Omega\rangle
+             -i\langle t(\bar f) C\Omega,D A\Omega\rangle .
+\]
+They have the vacuum column (3575), the ordinary ordered spectra, covariance, adjunction, trace and conservation laws. They are vector-valued on the vacuum even with arbitrary other ordinary insertions. The conclusions of Theorem 1684 and Proposition 1685 about a single inserted vector and two-insertion distributions hold with \(R\) in place of \(t\), with wave equation
+\[
+               -\Box R=i[D,B]-\delta_6 B .                       \tag{3579}
+\]
+
+*Proof, the commutator with an ordinary product.* On compact words in a common bounded set, \(D A\Omega\) is the insertion of a compact \(t\)-charge in a commutator, by (3553). In particular it belongs to \(\mathcal D\). For a subword \(A_1\) the commutator of the charge with just \(A_1\), even inside the longer word, can be evaluated near the causal shadow of \(A_1\) with any time slab. This follows by causal support of the local interchanges and conservation in the one-insertion distributions. With an additional \(t\) spectator the same fact holds in the two-insertion distributions of Proposition 1685. This works also with fixed disjoint choices of the slabs for different subwords, since differentiation in the charge point still gives zero in each order as a distribution. For the single vector statements this is verified against the dense polynomial bras.
+
+The vectors \(D A\Omega\) are tempered in all the tests in each fixed power norm. Partition positions into unit boxes and use one fixed time slab and a spatial cutoff with radius bounded by a constant times one plus the sum of the absolute box centers. Its test seminorms including the linear factor grow at most polynomially. Theorem 1684 gives the required estimates on each box and the Schwartz summation gives the asserted distributions. Closedness gives the action of \(D\) on arbitrary Schwartz word smears. All suffix spectra of \(A\Omega\) persist by applying \(D\), as can be seen by testing against vectors in its domain. The same observations apply when the commutator \(i[D,B]\) is applied in the middle of a word: subtract the vector with \(D\) applied to the suffix after that letter from the one with \(D\) applied to the suffix including it, multiplying on the left by the corresponding ordinary letters. This is a tempered vector distribution on the vacuum, with the compact meaning just given.
+
+*Proof, locality and spectra in (3578).* The formula is a tempered distribution by the preceding estimates and Theorem 1684. The prefix spectra up through \(C^\dagger\) and suffix spectra from \(A\) follow in both terms by the vector spectra just described and those of Theorem 1684. These suffice for all the partial sums by common translation invariance. The latter follows from \(U(x)^{-1}D U(x)=D+x\cdot P\) on the exterior vectors: the extra term in the commutator is precisely canceled by translating the factor in \(\delta_4\). The Lorentz and reflection laws follow as in Lemma 1703. Taking adjoints is immediate, as are the trace, divergence and (3579), differentiating in the inserted variable.
+
+Locality of adjacent ordinary pairs follows by the ordinary vector identities and applying \(D\) to them, or by Theorem 1684 on the block containing \(t\). For the interchange with \(B(y)\), compare the two positions of \(B(y)\) relative to the insertion at \(x\). When \(D\) on the exterior product includes that letter, split off its commutator with the letter, by the first paragraph of the proof. All the terms in which \(D\) acts on the remaining exterior words cancel on the spacelike set by ordinary locality with \(t\). This cancellation uses the vector identity for \(t\) and \(B\) on the opposite block, or moving the ordinary letter by power adjunction. The remaining terms are minus the commutator of \(t(x)\) with \(i[D,B(y)]\) there. The latter insertion uses a compact \(t\)-charge which may be taken on an arbitrarily narrow slab about \(y\), localized in an arbitrarily small neighborhood of \(y\) upon restricting the \(y\) test correspondingly. For clarity, moving the ordinary letter off the block with \(D\) leaves the difference
+\[
+          D\,B(y)A\Omega-B(y)D A\Omega
+\]
+or its bra analogue. This is exactly the local charge commutator on that block, so both terms in the last interchange use just the two-insertion distributions of Proposition 1685, with no product of two \(t\)'s assumed as a vector. Both letters of this local commutator interchange with \(t(x)\) by that proposition. This proves locality.
+
+Finally the vacuum column is (3575) by Lemma 1703. Run the induction in Theorem 1684. The commutator wave source is now given by (3579), a known vector distribution by the first part, with causal support in the interchanged positions by the very locality just proved. Lemma 1683 applies with the same high negative patch. Thus all single-insertion words are vectors with every energy power. The proof of Proposition 1685 now gives the two-insertion distributions as asserted. \(\square\)
+
+## 1037. No boost or translation charge in the remainder
+
+**PROVED • Lemma 1705.** For every translation or Lorentz Killing field \(\xi\) the compact current commutator of \(R\) with any ket polynomial vanishes on the vacuum, paired with every ordinary polynomial bra.
+
+*Proof, allowing one mixed exterior word for a charge of \(t\).* If \(Y\Omega\) has a single \(t\) among ordinary letters, all compactly smeared, the compact translation or Lorentz charge commutator of \(t\) with \(Y\), in pairings against ordinary bras, gives \(G_\xi Y\Omega\). Here \(G_\xi\) is the known geometric generator. Indeed the deformation argument of Theorem 1688 works also between these two words by Proposition 1685. The complete vacuum commutator with their concatenation vanishes by (3552), applied to the two Hermitian parts with a single \(t\). These are real localized in every enclosing wedge by the proof of (3548). The charge can therefore be evaluated on the ordinary side by adjunction, where it gives \(G_\xi\) by (3554) and (3562). The mixed word vector is in its domain by differentiating the compact tests and the tensor laws. This proof does not require \(Y\Omega\) to be in the domain of \(D\).
+
+*Proof, differentiation.* Write \(\partial_D A\) for the formal sum with one \(i[D,B]\) in \(A\), realized on compact tests as the local commutators of the proof of Lemma 1704. Its vacuum vector is \(iD A\Omega\). Adjoint words give the formal adjoint of this sum. In a vacuum expectation with just one other \(t\), applying \(\partial_D\) to all the exterior letters and inserting \(i[D,t]\) at that \(t\) gives zero in sum. This is exactly (3578) before subtracting \(\delta_4 t\), since the bra occurrence of \(iD C\Omega\) has conjugated coefficient. It is a product rule for these matrix elements.
+
+For a current commutator around \(A\), take the slab to enclose also the compact realizations of the commutators in \(\partial_D A\). The preceding product rule gives, for the charge using \(i[D,t]\), the value
+\[
+   -\langle iD C\Omega,G_\xi A\Omega\rangle
+             -\langle C\Omega,G_\xi iD A\Omega\rangle .            \tag{3580}
+\]
+Use the mixed charge identity just proved on the two sides. The test for the charge itself was held fixed under the product rule.
+
+The value in (3580) is the form of \(i[D,G_\xi]\). It is zero for Lorentz transformations by covariance of \(D_0\), and gives \(G_\xi\) for translations by (3573). These differentiations are justified on compact tests by the word estimates in Lemma 1704; one may equally differentiate the exact transformed charges on that domain. For \(\delta_4 t\), differentiate the flux of \(e^{4s}t(e^s x)\) in the original slab. With a homogeneous weight of degree \(j=0,1\), the change of variables gives \(e^{(1-j)s}\) times the flux on another admissible slab, for sufficiently small \(|s|\) by taking a cutoff with margin. The extra power one comes from renormalizing the time smear to integral one. Thus the derivative gives exactly the same values, proving the claim. \(\square\)
+
+**PROVED • Corollary 1706.** For the compact opposite-wedge placements in (3555), all compact smooth \(g\), and every orientation,
+\[
+    \int \rho_0(u)g(y)\,\mathcal C(R_{nn}(u,0,y)\Omega,CA\Omega)
+                                           \,du\,d^2y=0 .         \tag{3581}
+\]
+
+*Proof.* Apply the argument giving (3569) to the boost current of \(R\). Here are the precise inputs for this substitution.
+1. For the adjoint identity (3565) and the locality steps in Lemma 1697 use Lemmas 1703 and 1704, including the suffix spectrum of the single-insertion vector. In (3566) and in its differentiated form (3137) the left side is now **zero**, by Lemma 1705. The full vacuum flux in (3566) vanishes by Lemmas 1686–1687 applied to the new two-point law: their proofs only used the spin-two form, (3534), flat wedge localization and energy powers.
+2. The displacing group remains that of \(\widehat H_g\) for the same net, independently of the tensor in the current. Thus the vectors \(Z,Z_A,Z_C\), the identities from (3133) and the enclosures are unchanged. The projection for the polarization estimates now uses the \(R\) vacuum subspace, which intertwines the external Poincaré operations of Lemma 1464, including \(G,K,B_{\rm b}\). The estimates on projected vectors do not require that projection to commute with the cut operators.
+3. The thin strip uses (3567) for \(\nu_R\). All changes in the proof of Theorem 1699 for the other terms apply by (3577), and the real parabolic inclusion needed at (3143) is Lemma 1703. The passage from bounded operators back to ordinary polynomials again uses only the power estimates of the vacuum column and ordinary polynomial products.
+This proves (3581). In particular we have used a size hypothesis on the current even though its compact Ward charge is zero. The higher derivative counterexample at A L463 warns against inferring (3581) just from the zero charge. \(\square\)
+
+## 1038. No spacelike transfer, with just two insertions available
+
+**PROVED • Lemma 1707.** Every component of \(R\) tested on an open set of spacelike momentum transfer annihilates the ordinary polynomial domain. In the two-insertion distributions of Lemma 1704, both remainder momenta separately are supported in the union of the two closed causal cones.
+
+*Proof.* I follow A L552–572, making explicit how to use the infinite integral here. For \(C,A\) on the two sides in (3581), the whole line integral of the **middle** matrix element of \(R_{nn}\) vanishes. Indeed the order at positive \(u\) past the gap is the end order reached through \(C\); before the gap it is the end order reached through \(A\). Equality holds in the common spacelike gap. This is an equality of distributions in the insertion point, with smooth end functions in these neighborhoods by energy powers. Thus the middle is the step times the end difference in (3581) plus the whole second end. With a smooth cutoff in \(u\) growing to one the latter contributes zero: its vacuum momentum has \(k>0\) and amplitude bounded by \(C k^2\). For example a cutoff of length \(S\) gives \(C_N S k^2(1+Sk)^{-N}\), tending to zero and bounded by \(C k\). Use an inverse energy weight on the column, available from the other vector, to integrate the squared bound. The statement also holds for Schwartz transverse tests by (3557) for the step and the same bound for the whole end. The cutoffs can be used uniformly in small open neighborhoods of the plane position and direction preserving the strict placements. The same estimates are uniform for compact sets of translations of the exterior tests preserving those placements.
+
+Vary the direction \(n=(1,\omega)\) on a small angular chart, with smooth transverse frame. Smear the normal displacement in \(v\) by a small compact smooth test, and take the transverse Fourier test compact in an annulus away from zero. Average in the chart against any smooth compact weight. In the transfer variable \(p\) this gives the smooth multiplier obtained with
+\[
+        2\pi\delta(n\cdot p)\, n^\mu n^\nu
+\]
+and the indicated angular, transverse and normal tests. Indeed the cutoff \(S\widehat\gamma(S n\cdot p)\) for \(\gamma(0)=1\) tends to the delta under the angular integration; the angular gradient of \(n\cdot p\) has length \(|p_\perp|\), bounded below on the transverse support. Locally use \(n\cdot p\) as one coordinate to get smooth convergence. At infinity, derivatives falling on the cutoff may first be moved by angular integration by parts along the gradient divided by its squared length. This costs only polynomials in \(p\) for each fixed order. The angular density in \(n\cdot p\) has bounded total cross-section on this support for \(|{\bf p}|\) bounded below, also seen by using the polar angle about \({\bf p}\). Arbitrary decay at large \(p\) then follows from the two longitudinal transforms, since \(|p_\perp|\) is bounded above and \(S\ge1\). These estimates give Schwartz convergence after angular averaging, sufficient for the middle matrix element. In particular the result is supported on spacelike transfer.
+
+For any two compact exterior products the averaged pairing as a function of their independent translations has the two one-sided spectra by Lemma 1704. A small angular chart and normal test allow an open set of translations with the required opposite placements, by taking sufficiently distant longitudinal centers. Thus tube uniqueness gives zero everywhere. The placements need not work simultaneously for a whole sphere; one can use a partition into arbitrarily small charts. Additional smooth compact multipliers in \(p\) are allowed by translating both exterior tests together. On a compact spacelike patch the normal transform and transverse test can be chosen nonzero near any specified incidence \(n\cdot p=0\), by taking the normal test sufficiently narrow. Density of product tests thus permits arbitrary angular tests on the incidence circles, with the nonzero coarea factor absorbed. The contraction therefore vanishes on all these circles as a distribution in \(p\) with smooth angular dependence. In the local frame \(p=(0,0,0,h)\), conservation kills the last row and column. The nulls \((1,\cos\theta,\sin\theta,0)\) on the orthogonal plane then force the remaining block to be a multiple of its metric by the constant, first and second harmonics. Its zero trace kills that multiple. This proves vanishing on the full spacelike set between the ordinary vectors. The vector conclusion follows by density, and the two-insertion conclusion follows by splitting between the insertions, using the vector conclusion separately and joint testing. \(\square\)
+
+**ARGUED • the missing four-point function.** A L575–700 uses the central commutator of a genuine polynomial field and then four copies of it. Here the data obtained for \(R\) allow only two copies. Also the spectral density is not known to be homogeneous. I next derive a norm estimate from the *weak* commutator and energy lowering. It is crucial to exclude a polynomial in the center coordinate in a scalar distribution before interpreting it as a Hilbert-space commutator.
+
+## 1039. The weak commutator and energy lowering
+
+**PROVED • Lemma 1708.** For Schwartz tensor tests \(f,g\), on ordinary polynomial vectors \(\psi,\phi\),
+\[
+  \langle R(\bar f)\psi,R(g)\phi\rangle
+        -\langle R(\bar g)\psi,R(f)\phi\rangle
+         = c(f,g)\langle\psi,\phi\rangle ,                       \tag{3582}
+\]
+where \(c\) is the left side on the two vacua. No operator product \(R(f)R(g)\) has been used on this domain.
+
+*Proof.* First use compact tests and compact polynomials. For the two adjacent remainder insertions, locality gives causal support in the difference variable and Lemma 1707 gives the two causal momentum supports. Lemma 1428 thus makes the left side a polynomial under simultaneous translation of \(f,g\). Evaluate this polynomial far out along any spacelike direction. With \(\psi=C\Omega,\phi=A\Omega\), ordinary locality on each vector gives, for the first term at displacement \(x\),
+\[
+   \langle U(x)R(\bar f)\Omega,\ C^\dagger A\, U(x)R(g)\Omega\rangle .
+\]
+The second term has the same form with the roles reversed. These expressions converge on the ray to the vacuum expectations of \(C^\dagger A\) times the two vacuum inner products respectively. Indeed approximate the two \(R\)-vectors by compact polynomial vectors in sufficiently high energy norms, with uniform error under translations by the power bounds on \(C^\dagger A\). For such polynomial approximants commute the translated left polynomial across \(C^\dagger A\) at large distance and use weak convergence of the spacelike translations to the vacuum projection.
+
+For this weak convergence change frame to a spatial ray. The spectral projection of the spatial origin off the vacuum vanishes by the small boost argument of Theorem 1037. For a Lebesgue null subset of the axis, rotation averaging its inverse image under component projection thus gives zero off the vacuum, since the component at fixed nonzero length has a density. Strong continuity of rotations gives zero for the original projection there. The spatial component therefore has absolutely continuous measures off the vacuum and their Fourier transforms tend to zero. This proves the asserted cluster limit. The translation polynomial must be constant on each spacelike ray and have that limit already at the origin. This proves (3582), with the general case by the tempered distributions. \(\square\)
+
+**PROVED • Theorem 1709.** The remainder \(R(f)\) on ordinary polynomials extends to a continuous map \(\mathcal D\to\mathcal D\), with Schwartz seminorm bounds, for every Schwartz \(f\). All products with ordinary letters are then defined on that domain, with the commutator (3582) as an operator identity and with the relative locality stated in Lemma 1704. Its vacuum four-point function is the sum of the three pairings.
+
+*Proof, fixed positive transfers.* Let \(X=R(f)\) raise energy by at least \(\epsilon>0\), meaning the test selects such transfers, and let \(Y=R(\bar f)\). On the Schwartz polynomial domain \(Y\) is its formal adjoint and lowers energy by at least \(\epsilon\). These support statements follow by translating the exterior product and the insertion independently, or from the joint spectra with transfer equal to the difference of the two exterior momenta. In particular a state filtered to energy at most \(E\) by a common time convolution with smooth compact Fourier support has \(Y\)-image through \(E-\epsilon\), zero when \(E<\epsilon\). Use first just these filtered states, including finite sums, and allow a slightly larger band for approximation of a sharp projection. By (3582) and \(Y\Omega=0\),
+\[
+            \|X\psi\|^2=\|Y\psi\|^2+
+                         \|X\Omega\|^2\|\psi\|^2.                \tag{3583}
+\]
+To bound \(Y\psi\), take its inner products with unit filtered ordinary vectors through \(E-\epsilon/2\) and put \(X\) on those vectors. Such testing suffices by density through \(E-\epsilon\), using a smooth filter one on that band. Starting at \(E<\epsilon\) and proceeding by intervals of length \(\epsilon/2\) proves
+\[
+           \max(\|X\psi\|,\|Y\psi\|)
+                \le C(1+E/\epsilon)^{1/2}\|X\Omega\|\,\|\psi\|.
+                                                                    \tag{3584}
+\]
+For example, each increase of the band by \(\epsilon/2\) adds at most \(\|X\Omega\|^2\) to the squared bound on unit vectors. The filtered vectors are Schwartz words by time translation of the tests. Passing to sharp bands with arbitrarily small enlargement and summing dyadic energy bands therefore gives extensions bounded by \(C(1+\epsilon^{-1/2})\|X\Omega\|\|(1+H)\psi\|\). On any Schwartz polynomial ket these extensions agree with the original action: pair against the dense filtered bras and put the formal adjoint on that side. Output powers of \(H\) are estimated on \(\mathcal D\) by commuting \(H\) through the letter, using time derivatives of its test. For justification the covariance of the extensions follows on the filtered domain and by continuity; differentiate the simultaneous orbit in norm with the derived bounds, or first use bounded transfer bands as below.
+
+*Proof, removing the cutoff at zero.* Use a smooth partition of the nonzero transfer energy into the two signs and dyadic intervals of absolute energy \(\asymp b\). The resulting series of operators converges from \(\mathcal D\) to \(\mathcal D\), with a fixed polynomial of sufficiently high energy on the input for each target power. Indeed for \(b\le1\) the raising vacuum norms in (3584) are \(O_f(b^4(1+|\log b|))\) by (3534) for \(\nu_R\) and integration of the squared tensor amplitude in this energy range. At \(b\ge1\) they have arbitrary rapid decrease from the original test. Include derivatives of the field by multiplying by powers of the transfer, which on the support relevant by Lemma 1707 are at most \(C b\) per power. Equivalently for output powers one can use band addition \(E+C b\) in (3584) before summing over input bands. All these estimates involve just fixed Schwartz seminorms of \(f\), with the same bounds for all real translates of a given test, since only absolute Fourier amplitudes enter. Denote the resulting operator by \(\widetilde R(f)\).
+
+Between ordinary compact word vectors the difference \(R-\widetilde R\) is supported at zero momentum by Lemma 1707, since the partition converges locally off zero transfer energy and neither distribution has spacelike support in momentum space. It is therefore polynomial on common translations of the test of this one field. For a compact \(f\) and large displacement on a spacelike ray the original matrix element tends to zero: commute \(R(f_x)\) past the entire ket, apply ordinary power adjunction and use the vacuum orthogonality of \(R(f)\Omega\) and weak convergence along the ray. The new matrix element is uniformly bounded there. Thus the polynomial is bounded on each such ray, so constant by the open set of directions.
+
+To see that the constant is zero, average the displacement on a smooth probability density dilated to radius \(S\to\infty\), supported before dilation in a compact spacelike patch. The original term tends to zero by dominated convergence, using the uniform bound from the same commutation on this patch. For the new term each fixed dyadic contribution tends to zero by (3584): multiplying by the Fourier transform of this spreading density kills its vacuum norm by dominated convergence away from zero. The summable majorants are uniform. This proves equality even at zero transfer, first on compact tests, then by temperedness. Since both actions on ordinary kets are vectors, these conclusions identify the extensions with the original ones. Power continuity and density extend (3582) as the operator commutator and the local interchanges with \(B\) to \(\mathcal D\).
+
+*Proof, products.* The finite transfer truncations split into raising and lowering parts, the lowering part killing the vacuum and the raising part killing the vacuum bra. Commute the leftmost lowering part to the right by (3582); each crossing gives the corresponding vacuum pairing times the identity. Iterating gives the pairing rule at every order. Both sign sums converge separately on \(\mathcal D\), with uniform seminorm estimates there, so the rule passes to the limit. This proves Theorem 1709. \(\square\)
+
+## 1040. Excluding a continuous Gaussian part
+
+**PROVED • Lemma 1710.** For real compact \(\alpha\) of integral one let
+\[
+      P_b=\tfrac14\int \alpha(x^0)\chi({\bf x}/b)\,
+                               |{\bf x}|^2 B_{00}(x)\,d^4x ,
+                                                                    \tag{3585}
+\]
+where \(\chi\) is a smooth real spatial cutoff through the unit ball, supported through radius two. On the vacuum the commutator of this charge with \(R(f)\), for compact \(f\) and \(b\) sufficiently large depending on the supports, equals that of \(H\) with \(R(f)\).
+
+*Proof.* The factor is \((3/2)/6\) from (2936) and (3530). It gives the compact Ward commutator on ordinary polynomials by Proposition 1676. To include \(R(f)\), use its relative locality, now on \(\mathcal D\). Between an ordinary bra and the vacuum the spatial integral in the commutator, without time smearing and with spatial cutoff removed on its causal support, is a polynomial of degree at most two in time. Indeed take the cutoff one on the whole shadow on every compact time interval. By conservation twice, the second derivative replaces the weight by the contraction of its spatial Hessian with \(B_{ij}\), thus a multiple of the integral of \(B_{00}\) by the trace. The third derivative is zero by conservation. These statements are distributional, and spatial boundary terms vanish by the causal support. Choose \(\alpha\) for the moment with first and second moments zero, allowing signed functions. Its rescaling \(S^{-1}\alpha(t/S)\) gives the same answer. Likewise one can test each of the first two moments separately by using a compact smooth \(\alpha_j\) whose first three moments are the \(j\)-th unit vector, \(j=0,1,2\), then \(S^{-j-1}\alpha_j(t/S)\). These exist by linear independence of the three monomials. Use a spatial cutoff at \(b=C S\) large enough for the shadows of both \(R(f)\) and the bra \(A\).
+
+On \(A\Omega\) the large charge \(P^{(j)}_S\) so obtained acts by
+\[
+          P^{(j)}_S A\Omega =
+                 {\bf1}_{j=0} H A\Omega + A P^{(j)}_S\Omega
+\]
+by the ordinary compact Ward identity. The vacuum column of this charge tends to zero in every fixed power norm. Indeed it is \(S^{5-j}\) times the \(B\)-column tested with a fixed Fourier amplitude at \(S p\). The extra pair of derivatives from \(t\) to \(B\) and (3534) give \(O(S^{-1-j}(1+\log S))\) by shell summation, with high energies absorbed by rapid decay. Move the charge to the ordinary bra in the first order of the commutator and use the power bounds in the second. This gives the stated action for the constant moment and zero for both other ones. Thus the assertion holds for any \(\alpha\) of integral one and all cutoffs as soon as they cover the fixed causal shadow. Density gives the vector identity. \(\square\)
+
+**PROVED • Theorem 1711.** \(R=0\) on \(\mathcal D\).
+
+*Proof, selecting bands.* I use the mass-filter argument of A L653–721 with (3585), replacing homogeneity by (3573). If \(R\) is nonzero, \(\nu_R\ne0\) by the proof of Theorem 1709. It is absolutely continuous off zero by Theorem 1702 and the shell representation (use wave packets with nonvanishing Fourier transform, and exhaust positive masses). Hence there is a positive finite support point \(m_*^2\) approached by disjoint bounded open intervals of positive measure with closures in \((0,\infty)\). Choose real smooth filters \(\vartheta_j\) supported in them with \(\int\vartheta_j^2\,d\nu_R=1\). Write \(f_j\) for the test obtained by the Fourier multiplier \(\vartheta_j(p^2)\) on a fixed real compact tensor test \(f\). This notation is for filtering within this proof, not the rescaling of §1035. Define \(F_j=R(f_j)\), and likewise \(G_j\) from another real compact \(g\).
+
+*Proof, one fixed charge.* Take \(f\) near zero, the cutoff in (3585) at one fixed sufficiently large \(b\), and \(g\) far enough into a spacelike region that one wedge contains \(g\) and the opposite wedge contains all of \(P_b\). For any real compact \(h\) in a wedge, the vacuum vector of its mass-filtered remainder is a norm limit of real **unfiltered** \(R\) test vectors in the same wedge. Indeed restrict to the one-field space of this Gaussian system. Its real wedge subspace from linear tests has geometric boosts and reflection by the field wedge theorem: apply the theorem on the vacuum cyclic Gaussian space, then project onto the one-field space. The projection of any Hermitian polynomial on the vacuum is in the real closure of real linear tests there by the pairing rule. More explicitly the one-field component is the sum of each single remaining letter times all contractions of the others, and reversal and adjunction conjugate these coefficients. The one-field space reduces the geometric modular objects by covariance and the reflection law, or directly by that formula. Thus the real closure is exactly the fixed space on this subspace of the wedge Tomita operator. A real mass filter preserves it. This justifies the approximation for arbitrary mass law here.
+
+For any other real Schwartz test \(u\), the four-point formula gives
+\[
+           \|R(v)R(u)\Omega\|
+                  \le\sqrt3\,\|R(v)\Omega\|\,\|R(u)\Omega\|
+\]
+for real Schwartz \(v\), by Schwarz on the three contractions. Thus in
+\(\langle R(u)\Omega,[B(l),R(v)]\Omega\rangle\) the approximation in the preceding paragraph suffices to pass to filtered tests even though it need not converge in energy norms. In the first term place \(B(l)\) on the fixed bra, and in the second place \(R(v)\) there. The commutator therefore still vanishes in these matrix elements if \(l\) is in the opposite wedge from the original test. In particular \(G_j\) commutes weakly in this sense with \(P_b\). Each piece of \(P_{b'}-P_b\), \(b'>b\), may be put in such a wedge opposite the original \(f\), by partition of the annulus and sufficient initial margin at \(b\). Consequently in these matrix elements the commutator with \(F_j\) is independent of \(b'\ge b\). As \(b'\to\infty\) it has the action of Lemma 1710, by multiplying the Schwartz test \(f_j\) by a spacetime bump equal to one in \(|x^0|+|{\bf x}|\le b'/4\) and zero outside \(b'/2\). The tail has arbitrarily rapid decay in each fixed Schwartz seminorm and the charge costs at most a polynomial for fixed \(j\). Thus this action holds already for \(P_b\).
+
+*Proof, overlaps.* At a fixed positive mass the spin-two projection in the two-point law has polynomial entries in momentum, with coefficients depending on mass. The antisymmetric pairing on spacelike separated tests therefore vanishes on each shell by causal support of the Pauli–Jordan distribution and its derivatives. Hence \([F_j,G_j]=0\) by (3582), even with the filters. Put
+\[
+       \Psi_j=(G_j F_j-\langle G_j\Omega,F_j\Omega\rangle)\Omega .
+\]
+These vectors are mutually orthogonal by the pairing formula and disjoint mass supports, with
+\[
+    \|\Psi_j\|^2
+       =\|F_j\Omega\|^2\|G_j\Omega\|^2+
+                         |\langle G_j\Omega,F_j\Omega\rangle|^2 .
+\]
+The right side is uniformly bounded by shell continuity on the compact mass range. By the preceding weak commutations and adjunction
+\[
+   |\langle G_j\Omega,H F_j\Omega\rangle|
+        =|\langle G_j\Omega,[P_b,F_j]\Omega\rangle|
+        =2|\operatorname{Im}\langle P_b\Omega,\Psi_j\rangle| .    \tag{3586}
+\]
+In detail move the charge onto \(G_j\Omega\) in the first term, then move it past \(G_j\) in the pairing with \(F_j\Omega\) by the weak identity. This gives \(\langle P_b\Omega,G_j F_j\Omega\rangle\), and the second term is its conjugate. The subtraction is real.
+
+To keep the left side away from zero it suffices to choose the tests with this property at \(m_*\), by continuity and normalization. Spatially separate the centers along coordinate three and also displace the second center by a small nonzero time. At spacelike separation the contraction of the full two-point tensor across the two index pairs with the metric is a positive constant times \(5m_*^4\) times the scalar shell kernel. Indeed contraction is Lorentz invariant and at rest sums the five orthonormal polarizations. The scalar kernel at invariant distance \(d\) is strictly decreasing with strictly negative derivative for \(d>0\). To see this take equal times by a boost and write \(1/\sqrt{|p|^2+m_*^2}\) as its positive Gaussian integral in a parameter \(s>0\). The spatial Gaussian transform gives a positive constant times
+\[
+                 \int_0^\infty s^{-2}
+                    e^{-s m_*^2-d^2/(4s)}\,ds .
+\]
+The formula follows distributionally by testing first with Schwartz functions, and is smooth off \(d=0\). Thus the time derivative at the specified spacelike displacement is nonzero. Some pair of real tensor components has nonzero derivative, and narrow real tests keep this property. All supports and the charge can be fixed by first choosing small support boxes with the stated separations, then narrowing within them. The time derivative is the matrix element in (3586) up to a unit phase. Bessel's inequality for \(P_b\Omega\) now contradicts the positive lower bound in infinitely many orthogonal bands with bounded norms. This proves Theorem 1711. \(\square\)
+
+## 1041. A compulsory scale-invariant limit
+
+**PROVED • Theorem 1712.** Suppose the original theory of §§1006–1008 is gapless and satisfies (3532). On the choices of §1031, every subsequential limit in Proposition 1676 is a nonzero gapless scale-invariant theory. There is one and the same dilation group for all the signs and directions in (3573). With \(U_D(s)=e^{isD}\),
+\[
+ \begin{split}
+      U_D(s) B_{\mu\nu}(x)U_D(-s)&=e^{6s}B_{\mu\nu}(e^s x),\\
+      U_D(s) t_{\mu\nu}(x)U_D(-s)&=e^{4s}t_{\mu\nu}(e^s x),\\
+               \rho^\infty(d\sigma)&=c_\infty\,d\sigma ,
+                                    \qquad 0<c_\infty<\infty .    \tag{3587}
+ \end{split}
+\]
+The first formula holds on the power domain, the second on ordinary polynomials. The polynomials with compact tests are a core for \(D\). There is no assumption of dilation symmetry of the original model.
+
+*Proof.* By (3579) and Theorem 1711, the infinitesimal identity \(i[D,B]=\delta_6 B\) holds on the ordinary polynomial domain in all the matrix elements there. Both sides are vectors on this domain, so it also holds as a vector identity. Acting on a compact polynomial vector by \(iD\) therefore differentiates the product by the sum of the individual dimension-six actions, since \(D\Omega=0\). For a fixed word with scaled tests and weights as on the first line of (3587), its vector \(v(s)\) is differentiable in Hilbert norm, remains in the same domain and satisfies \(v'(s)=iD v(s)\). Differentiate \(e^{-isD}v(s)\) to obtain equality with the original vector. This proves the group law on a dense space, so all the choices of \(D\) agree. The compact polynomial domain is invariant and a core: approximate in norm there, integrate against a smooth compact kernel of the group parameter to obtain graph approximation, use graph-continuous Riemann sums on that domain, and finally shrink the kernel. The first field identity follows on these vectors by multiplication, then on \(\mathcal D\) by power continuity and (3573).
+
+For the second identity the vacuum column follows by the positive-mass division, since the mass operator transforms with degree one. Equivalently use (3575) and Theorem 1711. Locality and the ordered spectra give uniqueness from this column as in the last part of Lemma 1681: move the insertion to the end on a real open set and use the tube uniqueness of §1020. The resulting matrix identities are vector equalities by Theorem 1684. Finally (3531) in the exactly scale-covariant theory gives \(\rho^\infty(a^2 E)=a^2\rho^\infty(E)\) for all \(a>0\). The measure is nonzero, locally finite and without a zero atom by Proposition 1676. Evaluate on initial intervals to obtain the last line of (3587). \(\square\)
+
+**ARGUED • what this buys.** The only bound on the original shear at the entrance to this argument was the finite lower limiting mean (3532) with the stated ultraviolet and theory inputs. The conclusion fixes the normalized two-point law in a selected infrared limit and the full dimension-six scaling of every ordinary word in that limit. It does not preclude a nonzero \(c_\infty\) in a gapless model. I next ask whether the charge identifications imply more than scale covariance.
+
+**CHECKED by the author • scope of the claim.** This is a conditional limit theorem. Neither (3532) nor the nonexistence of such limiting theories has been proved for Yang–Mills.
+
+## 1042. The special conformal variation of the stress
+
+For \(b\) any real four-vector put \(Q(b)=Q_{k_b}\) on \(\mathcal C_c\). For a conformal Killing field \(\xi\), put \(\sigma_\xi=\partial_\mu\xi^\mu/4\) and \(A^\rho_\mu=\partial_\mu\xi^\rho-\sigma_\xi\delta^\rho_\mu\). Define the local differential operation
+\[
+ (\mathcal L_\xi t)_{\mu\nu}=(\xi\cdot\partial+4\sigma_\xi)t_{\mu\nu}
+              +A^\rho_\mu t_{\rho\nu}+A^\rho_\nu t_{\mu\rho} .
+                                                                    \tag{3588}
+\]
+This is the proposed dimension-four primary action in the convention that a covariant index is evaluated on the transformed argument vector. For \(k_b\) the last matrix is \(2(b_\mu x^\rho-x_\mu b^\rho)\).
+
+**PROVED • Lemma 1713.** The following is a well-defined tempered vector distribution, with the adjoint taken from \(\mathcal C_c\):
+\[
+     S_{b;\mu\nu}(x)\Omega
+          =i Q(b)^* t_{\mu\nu}(x)\Omega
+                       -(\mathcal L_{k_b} t)_{\mu\nu}(x)\Omega .   \tag{3589}
+\]
+It is a translation-covariant Lorentz tensor on the vacuum, linear in the argument \(b\), symmetric, traceless and conserved in the last pair, and scales with dimension three.
+
+*Proof.* For \(b=n\) use the **coefficient** of \(1/R\) in the interpolation of Lemma 1703, instead of the intercept. It shows that \(t(f)\Omega\) belongs to \({\rm Dom}\,Q(n)^*\), with bound (3576) times \(C r\) at the indicated scales. The translation law for \(Q(n)\) on \(\mathcal C_c\) is the full quadratic polynomial from Theorem 1688. For the other terms of that polynomial the translation, Lorentz and dilation generators act on the test vector with the estimates of §1035 and ordinary covariance. Hence translations of a unit box again cost only a polynomial, giving temperateness and the adjoint assertion also on Schwartz tests. Take a finite null basis to cover all \(b\). Linearity and the Lorentz law follow by testing against \(\mathcal C_c\). The inhomogeneous terms under translations cancel because (3588) is linear in the vector field and its derivatives, and all the lower degree terms in the translated field \(k_b\) now act by (3588) on the vacuum column, by (3587) and the geometric Lorentz action.
+
+By (3553) and (3587) conjugation of \(Q(b)\) by \(U_D(s)\) on \(\mathcal C_c\) gives \(e^{-s}Q(b)\). Indeed the current measure has net scaling one and the changed quadratic weight contributes minus two to that exponent. The domain is invariant. This gives dimension three for the first term of (3589) and the explicit degrees give the same for the second. The trace identity follows by antisymmetry of \(A\) with both indices lowered. For the divergence of the second term, those derivatives on \(t\) coming from \(\partial\xi\) and from the first index rotation cancel by antisymmetry and conservation. The other rotation gives zero on a divergence of \(t\). The remaining three terms from derivatives of \(4\sigma_\xi,A^\rho_\mu,A^\rho_\nu\) for \(\xi=k_b\) are respectively \(8,-6,-2\) times \(b^\rho t_{\rho\nu}\), using symmetry and zero trace. This proves the assertion. \(\square\)
+
+**PROVED • Lemma 1714.** The translation spectrum of the column (3589) is confined to the punctured light cone, up to null sets for its spectral measure.
+
+*Proof.* Its matrix-valued spectral law is positive, of total scaling degree six in the sense of measure of dilated sets. Thus it has no atom at the origin and on the timelike orbit it is \(m^2\,d^4p\) times the boost transport from rest of a fixed positive matrix of tensors. To see the latter assertion, disintegrate by mass in the rest frames as in Theorem 90. Removing the boosts leaves the invariant shell volume and the rotation-invariant rest matrix measure. Scaling fixes this last measure up to a constant matrix to be \(m^2 d(m^2)\), because the shell measure has degree two. This disintegration also follows by smoothing locally over the transitive Lorentz and scale action on the open cone, which yields a smooth density there since the transformation law has finite-dimensional coefficients.
+
+Take any tensor \(C_{b;\mu\nu}\) in a decomposition of the rest matrix as a sum of vector squares. At rest its last indices are spatial by conservation. For momenta of spatial size between one and two, boosting back to rest gives a factor of order \(1/m\) on the expanding null argument \(h=(1,e)\), with \(e\) of unit length and the sign chosen for that boost, and leaves purely transverse vectors \(w\) unchanged. Hence
+\[
+                C_{h;hh}=0,\qquad C_{w;hh}=0
+                      \quad(w\text{ spatial},\ w\perp e).
+\]
+Otherwise on a nonempty angular patch a bounded contraction of the boosted law would give a positive divergent integral: the three expanding arguments cost \(m^{-6}\) in the square, and even two cost \(m^{-4}\), against \(m^2 d(m^2)\). Use a continuous local frame and positivity to separate the terms. Vary the direction. The first identity at both signs of \(e\) gives \(C_{e_0;ee}=C_{e;ee}=0\). The second now gives \(C_{b;ee}=0\) for all \(b,e\), and polarization proves \(C=0\). \(\square\)
+
+**ARGUED • residual question.** A massless dimension-three tensor is not excluded by just this boost argument. I will approximate \(t\) by ordinary letters on tests killing its leading longitudinal component. The cutoff error after two momentum derivatives can stay of order one in norm. Weak convergence is enough.
+
+## 1043. Removing the possible massless error
+
+**PROVED • Theorem 1715.** \(S_{b;\mu\nu}\Omega=0\) in (3589).
+
+*Proof, an off-shell approximation.* Use the Fourier convention \(\widehat f(p)=\int e^{ip\cdot x}f(x)\,d^4x\), with contravariant symmetric tensor test indices. Take a smooth compact momentum test \(F=\widehat f\) supported near a bounded patch of the punctured future light cone, with
+\[
+                  p_\mu p_\nu F^{\mu\nu}(p)=0
+                                \quad\text{on that cone}.         \tag{3590}
+\]
+Near this patch the vacuum tensor wave \(w_{\mu\nu}(p)\) of \(t\), represented in \(d^4p\) on timelike momenta, is uniformly a bounded multiple of \(p_\mu p_\nu\) in its polarization space plus an error of order \(m=\sqrt{p^2}\). Indeed in the boosted rest basis the longitudinal unit vector is \(p/m+O(m)\), while the transverse ones are bounded, and the overall tensor factor is \(m^2\). Use (3587) for the density. In particular \(p^\mu w_{\mu\nu}=0\), and \(w_{\mu\nu}F^{\mu\nu}=O(m)\) since the smooth expression in (3590) is \(O(m^2)\).
+
+Let \(s=p^2,\ \gamma_\epsilon(s)=\gamma(s/\epsilon)\) with \(\gamma\) zero through one and one above two, smooth and bounded. Replace \(F\) by \(\gamma_\epsilon F\). The \(t\) vectors converge in norm to the original one and the corresponding \(S\) vectors are zero by Lemma 1714. I claim that the vectors of \(\mathcal L_{k_b} t\) converge **weakly** to their value on the original test.
+
+Indeed in the momentum test for (3588) the scalar differential expression, up to the overall \(i\), is
+\[
+   (b\cdot p)\partial_p^2 F-2p^\alpha b^\beta
+        \partial_{p^\alpha}\partial_{p^\beta}F-8 b^\alpha\partial_{p^\alpha} F .
+\]
+This follows by transforming each \(x\) as \(-i\partial_p\) on the test at the phase \(e^{ip\cdot x}\), holding the derivative-on-field momentum fixed in the second-order term. Use the metric in the contraction of \(\partial_p^2\). The scalar terms in its product rule with differentiated cutoff are
+\[
+  -(b\cdot p)(4s\gamma_\epsilon''+12\gamma_\epsilon')F
+                    -4s\gamma_\epsilon' b\cdot\partial_p F .
+\]
+The terms differentiating the cutoff in the two index rotations are proportional, after pairing with \(w\), to
+\(\gamma_\epsilon' w_{\rho\nu}(b_\mu p^\rho-b^\rho p_\mu) F^{\mu\nu}\) and its transpose. Here the first summand vanishes by transversality. In the second the leading longitudinal term vanishes to order \(s\) by (3590), leaving \(O(m)\) before the cutoff derivative. Consequently on \(\epsilon\le s\le2\epsilon\) all the error terms together have size \(O(\epsilon^{-1/2})\) or smaller. This layer has four-volume \(O(\epsilon)\). The errors have bounded norm and tend weakly to zero by absolute continuity of the \(L^2\) integral on shrinking sets. The undifferentiated terms converge in norm. This proves the claim.
+
+Test (3589) against any compact ordinary polynomial vector. The adjoint term for the cutoff tests converges by norm convergence of the \(t\) vectors. The other term converges by the claim. Thus \(S_b(f)\Omega=0\) under (3590).
+
+*Proof, the remaining longitudinal law.* The vacuum vector has a positive matrix measure, so there can be no derivatives of a shell distribution in it. The annihilation just proved implies that on the punctured light cone the last two tensor indices carry precisely the factor \(p_\mu p_\nu\), if anything remains. In detail, take a local smooth frame of the kernel of contraction in (3590), extend its sections off the cone, and test with all compact multipliers. The positive law has range in the annihilator of that kernel almost everywhere. Double division by the two factors \(p_\mu p_\nu\) in this law gives a positive covector matrix measure for the first index. It is Lorentz covariant and homogeneous of degree two as a measure. Relative to invariant null shell volume it has a degree-zero density transported by the Lorentz group. The density statement follows as in Lemma 1714 by local group smoothing on the orbit. At a fixed null momentum this positive matrix is invariant under the two independent null rotations fixing that momentum. They act unipotently on covectors. Invariance of a positive matrix forces each such action to be trivial on its range: factor the matrix as an injective matrix times its adjoint, so the restriction to its range is similar to a unitary. The common fixed covectors are the multiples of the null momentum covector, as one sees from the two null rotations in Lemma 1462. Consequently the density is a constant times \(p\otimes p\) by transitivity. This has degree two instead of zero, so the constant vanishes. We have excluded every part of the positive measure. This proves Theorem 1715. \(\square\)
+
+## 1044. Making the variation work inside a word
+
+**PROVED • Lemma 1716.** Between ordinary compact polynomial states,
+\[
+       i[Q(b),t(x)]=\mathcal L_{k_b}t(x),\qquad
+       i[Q(b),B(x)]=\mathcal L^{(6)}_{k_b} B(x)-4 U_b t(x),        \tag{3591}
+\]
+where the first commutator is read as in Lemma 1704, the superscript changes the dimension in (3588), and
+\[
+              (U_b t)_{\mu\nu}=
+                 3\partial_b t_{\mu\nu}
+                      -\partial_\mu t_{b\nu}-\partial_\nu t_{\mu b}.
+\]
+Here \(\partial_b=b\cdot\partial\). The second identity also holds as a vector identity on the ordinary compact domain.
+
+*Proof.* Repeat the construction of (3578) through the locality assertion with the compact generator \(Q(b)\) in place of \(D\) and (3588) in place of \(\delta_4\). In detail \(Q(b)\) on a word is again a sum of local compact commutators sending it into \(\mathcal D\); the extra power of the coordinate in the slab costs just another polynomial factor in the unit-box estimates. Its action on Schwartz words follows by closed extension, with suffix spectra preserved, for example by taking sums of the closed null extensions in (3570) on the words. The spectra and locality arguments now use the same two-insertion distributions as before. The translated quadratic field has extra terms of degree at most one, which cancel against the translated differential action by (3587) and Poincaré covariance, including for interior placements. Thus the difference in the first identity is a local ordered distribution with zero end column by Theorem 1715. Moving it to that end on a real open set and using ordered tube uniqueness proves it vanishes. Apply \(-\Box\) at the insertion. The coordinate transport and dimension term give \(12\partial_b t\) in the first-derivative terms of \(\Box\mathcal L_{k_b}t\), and each index rotation contributes \(-4\partial_\mu t_{b\nu}\) or its transpose by conservation. The remaining terms are the dimension-six action on \(\Box t\). This proves (3591), including the vector assertion since \(B\) acts on \(\mathcal D\). \(\square\)
+
+Let \(\mathcal C_j\) for this and the next sections be the compact polynomial domain using **only** \(\Box^j B_{\mu\nu}\) and the vacuum. Thus \(\mathcal C_0=\mathcal C_c\) of §1025. One may require all supports to be in a prescribed open double cone.
+
+**PROVED • Lemma 1717.** Each \(\mathcal C_j\) is dense, even with that support restriction. On unrestricted compact supports \(Q(b)\mathcal C_j\subset\mathcal C_{j-1}\) for \(j\ge1\).
+
+*Proof.* Suppose a bra kills the restricted words. The scalar distributions with the corresponding \(\Box^j\) at all the slots vanish everywhere by ordered tube uniqueness, using the open cone of independent test positions. Fix the length \(m\). For a slot at the right end the power of \(\Box\) can be removed: when the other tests are fixed, the functional on the last vacuum column is given by pairing with an actual vector, by applying the adjoints to the bra if it is power smooth. For general bras there is a small technical point here. For separate unrestricted compact tests at the left slots their product is continuous from some energy power norm to the Hilbert space. Therefore the functional on the last vacuum column is a Hilbert pairing after putting a fixed positive energy weight \((1+H)^l\) on that column. This weighted column still has no null mass. Cutting to compact momentum ranges inside the timelike cone inverts \(\Box^j\); exhaustion converges on the original Schwartz tests in this weighted norm. Thus the last power is removable also for an arbitrary bra.
+
+To iterate, suppose the distribution vanishes with a power at just \(d\) specified slots. This assertion holds for **any** choice of \(d\) slots and any component order: on the open set where all points are mutually spacelike one can permute the letters with their differentiations, and then use uniqueness on the new ordered tube. In particular choose the last slot among the \(d\) and drop its power by the preceding argument. Starting at \(d=m\) and iterating gives zero on the ordinary domain. This proves density. Finally in (3591) apply \(\Box^j\) to the ordinary variation. Commuting through a first-order conformal action changes the weight by \(2j\) and adds only constant first derivatives on \(\Box^{j-1}B\), by the same differentiation as in (3591). The last term uses \(\Box t=-B\). Thus every term belongs to the stated family; compact support is preserved by all the test differentiations. Apply the commutator rule on each factor. \(\square\)
+
+**ARGUED • how to gain another insertion.** I will use this density in place of trying to prove essential selfadjointness of an unbounded special charge by itself on the whole ordinary domain. Supposing the all-stress words of length \(m\) are vectors with the expected special transformation law, insert \(B\) at the left. The carrier of this extra letter already has power bounds in energy. To get another undifferentiated \(t\) there, commute a special charge once and twice. The high-wave-derivative bras allow both operations on actual ordinary test states. The cost on the ket side is control of special charges on \(B\) applied to the known vector. For this I will propagate a real-space estimate to complex points of the ordered tube, initially at mutually spacelike positions.
+
+## 1045. An analytic estimate for the parabolic generator
+
+**PROVED • Lemma 1718.** Every compact word in ordinary fields with one \(t\), supported in a parabolic wedge \(O\), has its vector and formal adjoint vector in the Tomita graph of \(\mathcal N(O)\). In particular if it is compact in \(W\), its vector belongs to every positive power domain of \(\mathcal K_n\). On such vectors the action of \(\mathcal K_n\) agrees with \(Q(n)^*\).
+
+*Proof.* For a real component test \(f\) inside \(O\), and a bounded translation-smooth \(Y\) in the exterior algebra, one has
+\[
+          \langle t(f)C\Omega,Y A\Omega\rangle
+                       =\langle C\Omega,Y t(f) A\Omega\rangle     \tag{3592}
+\]
+for arbitrary compact ordinary products \(C,A\). First put all their individual tests in the exterior. Move \(t(f)\) past those letters on both vacuum vectors. The identity is then the real pairing rule of Lemma 1694 with \(C^\dagger Y A\) and its adjoint. The natural product is closable and affiliated on taking the closure, since the ordinary products and \(Y,Y^*\) preserve \(\mathcal D\), and commutant unitaries preserve the natural graph and act there. Use its polar truncations as in Lemma 1696. Now in the individual positions of \(C,A\) both sides of (3592) have the same one-sided partial spectra by Theorem 1684 and the ordinary vector spectra. In particular the positions of a whole block to the right of its \(t\) have the ordered tube including the translation of that block. Uniqueness extends from the exterior open sets to all positions.
+
+Put \(A,C\) in \(O\) instead and use that \(Y\) commutes with the ordinary factors on their domains. For instance the adjoint pair of \(C t(f) A\) is tested by moving \(A^\dagger\) off \(A^\dagger t(f) C^\dagger\Omega\) against \(Y\Omega\), applying (3592) with \(C^\dagger,A\), and moving \(C^\dagger\) to the other side. This yields
+\[
+       \langle (C t(f) A)^\dagger\Omega,Y\Omega\rangle
+                       =\langle Y^*\Omega,C t(f) A\Omega\rangle .
+\]
+Bounded exterior generators on compact subsets can be smoothed by small translations inside the exterior, and their span of products and adjoints is weakly dense. Thus the pair is in the Tomita graph, by taking real and imaginary parts and (3563). For compact support in \(W\) enclose it by \(W_{c p_0}\), \(c>0\). Equations (3131) and (3571) prove the domain claim since all finite boost derivatives exist. The adjoint agreement is automatic for an extension. \(\square\)
+
+For vector distributions on the vacuum with the ordered spectra, use the tube in which the imaginary parts of the first position and the successive differences from each predecessor are future timelike. Use \(Z=X+iY\) for the tuple, \(\delta\) the distance of \(Y\) to the boundary in this cone, and
+\[
+                      p(Z)=2+|Z|+\delta^{-1}.
+\]
+The letter \(B_{\rm b}\) denotes the boost as in §1029. All distribution estimates in the following lemma may have exponents depending on the fixed word length.
+
+**PROVED • Lemma 1719.** Suppose \(\Psi\) is a finite tensor multiplet of tempered vector distributions in these positions, with the ordered spectra and Lorentz covariance. For some nonempty real open box and some \(c>0\), suppose that on this box
+\[
+          e^{-\pi B_{\rm b}}e^{-ic\mathcal K_n}\Psi
+\]
+is defined on compact tests with a finite-order distribution bound on each smaller box, in Hilbert norm. Then in the ordered tube
+\[
+       \big\|\exp\big(a p(Z)^{-d}\mathcal K_n\big)\Psi(Z)\big\|
+                                    \le C p(Z)^d                 \tag{3593}
+\]
+for some \(a,d,C>0\). In particular all positive integer powers of this generator on the vector distribution give tempered vector distributions with the ordered spectra, with actual domain membership on smearing.
+
+*Proof, propagation of a small boundary estimate.* Let \(h\ge1\), set \(P_h={\bf1}_{B_{\rm b}<-h}\), and consider
+\[
+                    F_h(Z)=P_h e^{-ic\mathcal K_n}\Psi(Z).
+\]
+The bounds for the full tube and global tempered boundary are uniform in \(h\). On a smaller real box about \(X_0\) the boundary has a distribution bound \(C e^{-\pi h}\) of fixed order by hypothesis. I claim
+\[
+               \|F_h(Z)\|\le C p(Z)^d\exp(-a h p(Z)^{-d}) .       \tag{3594}
+\]
+Here and below constants and exponents may be increased in a polynomial prefactor or decreased in a positive exponent coefficient.
+
+Convolve the real variables with a smooth compact probability bump of radius \(\epsilon\), sufficiently small to keep a fixed interior box. The boundary estimate on that box becomes \(C\epsilon^{-m}e^{-\pi h}\), and the global bound on the closed tube becomes
+\(C\epsilon^{-m}(1+|Z|)^m\) for a common \(m\). For the latter use the rapidly decreasing Fourier multiplier of the bump against the fixed-order spectral distribution, extending the damping multiplier smoothly off the support. For example multiply the exponential by a fixed smooth cutoff in the scalar damping argument, one for argument at least \(-1/2\), zero below \(-1\), with the damping itself \(e^{-t}\) at argument \(t\). All required derivatives then cost only polynomials in \(|Y|\). This also gives continuity on the closed tube after convolution.
+
+To reach the specified \(Z\), use two real directions
+\[
+  Y_1=Y+\lambda(X-X_0),\qquad Y_2=Y-\lambda(X-X_0),\qquad
+  \lambda=\min\{1,\delta/[2(1+|X-X_0|)]\}.
+\]
+They are strictly in the cone. The product of upper half-planes at \(X_0+\zeta_1Y_1+\zeta_2Y_2\) reaches \(Z\) at \(\zeta_1=1/(2\lambda)+i/2,\ \zeta_2=-1/(2\lambda)+i/2\). Divide the convolved function on this product by sufficiently high fixed powers of \(\zeta_i+i\) to bound it by \(C\epsilon^{-m}p(Z)^{m'}\). Its boundary on the real square \(|\zeta_i|\le c_0/(1+|Y_1|+|Y_2|)\) has the additional exponential gain, for fixed small \(c_0\). The harmonic measures of these intervals at the indicated complex points are bounded below by reciprocal polynomials in \(p(Z)\), by the half-plane Poisson kernel. Apply the two-constants theorem successively, first with one parameter real in its interval, then with the other at its target, in scalar pairings. The product of these two harmonic measures still has a reciprocal polynomial lower bound. Restoring the denominators thus costs just a polynomial, and gives (3594) for the convolution with the extra factor \(\epsilon^{-m}\). Choose \(\epsilon=\epsilon_0\exp(-a' h p(Z)^{-d})\) with \(a'>0\) sufficiently small. The error in replacing the interior value by its convolution is at most \(C\epsilon p(Z)^{m''}\), by the first real derivatives on the tube. This proves (3594).
+
+*Proof, using the boost.* The tail bound (3594) puts \(e^{-ic\mathcal K_n}\Psi(Z)\) in the domain of \(e^{-\theta B_{\rm b}}\) with a polynomial norm bound at \(0\le\theta\le a_1 p(Z)^{-d_1}\), by summing unit negative boost bands. The same bound holds on a small complex boost orbit of \(Z\). Indeed for \(|\theta|\) at most a sufficiently small reciprocal polynomial, \(\Lambda_{i\theta} Z\) stays in the tube with comparable \(p\). Covariance and the finite tensor law give the analytic continuation of the vector boost orbit of \(\Psi(Z)\) there, with polynomial bounds. To justify domain membership from this continuation, project first onto bounded boost bands and continue the matrix identity, then exhaust the bands at the imaginary value. In particular \(w=e^{\theta B_{\rm b}}\Psi(Z)\) is a finite linear combination of the values at the complex boosted tuple, with bounded coefficients. Hence \(e^{-\theta B_{\rm b}}e^{-ic\mathcal K_n}w\) has the same polynomial bound.
+
+By the affine law the latter vector, on every bounded spectral band of \(\mathcal K_n\), is the restriction of
+\[
+             e^{-ic e^{i\theta}\mathcal K_n}
+                          e^{-\theta B_{\rm b}}w .
+\]
+For this step continue \(e^{isB_{\rm b}}e^{-ic\mathcal K_n}w
+=e^{-ic e^s\mathcal K_n}e^{isB_{\rm b}}w\) from real \(s\) to \(i\theta\), projecting both sides on the left by that band. The domain estimates give the strip of the left side, and on the right the projected multiplier is bounded on compact sets of complex parameters. The boundary identity gives the equality by reflection in scalar pairings. Exhausting the bands bounds \(\|e^{c\sin\theta\,\mathcal K_n}\Psi(Z)\|\). Take \(\theta\) a small reciprocal polynomial to obtain (3593).
+
+Finally for any fixed power one has holomorphy by spectral truncation with locally uniform control of the tail. The boundary argument of §1020 applies in norm using the polynomial bounds. On every bounded band the boundary is the corresponding power on the original boundary vector, so exhaustion proves domain membership and the claimed interpretation. \(\square\)
+
+## 1046. A construction by length, starting with no product domain
+
+Write \(\Phi_0=\Omega\). I will construct
+\[
+                   \Phi_m(x_1,\ldots,x_m)
+                    =t(x_1)\cdots t(x_m)\Omega                  \tag{3595}
+\]
+as tempered vector distributions with the following assertions at each length. At this stage (3595) is notation; no iterated domain is being assumed.
+* They have the ordered spectra, Poincaré and wedge-reflection covariance, the dimension-four dilation action in each slot, local interchanges, tracelessness, symmetry and conservation in each pair of field indices. They have all energy powers on smearing.
+* The recursion on compact ordinary bras \(C\Omega\in\mathcal C_2\) is
+\[
+  \langle C\Omega,\Phi_{m+1}(f,\mathbf g)\rangle
+      =\langle t(\bar f)C\Omega,\Phi_m(\mathbf g)\rangle .         \tag{3596}
+\]
+* In every null direction the following holds as an **actual generator** identity, with domain membership on smearing:
+\[
+       i\mathcal K_n\Phi_m
+             =\sum_{j=1}^m\mathcal L_{k_n}^{(j)}\Phi_m .          \tag{3597}
+\]
+These assertions at length zero use only invariance of the vacuum. The step will apply also from zero to one, necessarily returning the known column. The weak identities (3591) on ordinary bras are already available independently of this induction.
+
+**PROVED • Lemma 1720.** Suppose the assertions through \(m\) hold. In any fixed null direction the vector distribution
+\[
+                    V(x,\mathbf y)=B(x)\Phi_m(\mathbf y)
+\]
+satisfies (3593). In particular all powers of \(\mathcal K_n\) applied to \(V\) are tempered vector distributions with the ordered spectra.
+
+*Proof, the extra letter and a real configuration.* The power bounds of \(B\) allow this product as a vector distribution. Its ordered spectra follow from the suffix spectra of \(\Phi_m\) and the spectrum of the common translation of the whole word. It has Lorentz covariance. These assertions can first be read after smearing \(B\), using the energy power estimates for the suffix obtained by common translation differentiation. A joint tempered distribution follows by the cube and Fourier argument of Proposition 1676.
+
+Consider the open set of configurations with \(y_1\) and successive differences \(y_{j+1}-y_j\) strictly inside \(W\). For real individual tests in a small box there, the vector of \(\Phi_m\) belongs to \(X(W)\). To verify this, continue the common boost to rapidity \(s+i\theta\), \(0<\theta<\pi\). The imaginary parts of the boosted points and their successive differences in the specified list are future timelike by exactly the wedge inequalities. Use the ordered tube and the tensor transformation factors. At \(\theta=\pi\) the real positions are reflected and the tensor factors give the wedge reflection. The two distributional boundaries after smearing are therefore the original vector at real boost \(s\) and the corresponding boost of its \(J_W\) image. In this argument the order of the reflected product can be kept, since the reflection is antiunitary on the vectors; in any reversed-adjunction convention the points are mutually spacelike as well.
+
+For the boundary details write the Fourier integral in the successive differences. On the fixed compact test patch the damping dominates a positive constant times \(\sin\theta\) times the sum of the lengths of the ordered spectral variables, for \(s\) in a compact interval. Near either edge the real linear part of the complex boost is uniformly invertible. Integration by parts with the real phase gives rapid decay of the transformed test, since each derivative of the damping costs a power of \(\sin\theta\) times frequency and these powers are absorbed by half the damping. For a Schwartz multiplier on the full momentum space use on each frequency a smooth cutoff equal to one on the spectral cone, supported in a small angular enlargement outside a fixed ball, where this same inequality holds by the strict margins. The estimates persist with derivatives in frequency and give convergence on the edges by dominated bounds and compact convergence. Project now on a bounded spectral band of \(B_{\rm b}\). The continued distribution agrees after smearing with the exponential of the bounded boost generator on this band, by uniqueness from the lower edge. The upper boundary identity and exhaustion imply \(e^{-\pi B_{\rm b}}\Phi_m=J_W\Phi_m\) for the real tests, which proves the assertion.
+
+*Proof, moving the real configuration.* Equation (3597) integrates on compact real tests along the flow of \(k_n\) as long as the flow stays regular on the supports. Indeed solve the transport on the individual test functions with the finite-dimensional tensor action (3588), using the smooth flow and its Jacobian. The resulting vector curve is differentiable by differentiation of tests, lies in the generator domain by (3597), and solves the unitary evolution equation. Equivalently its derivative after multiplying by the inverse unitary is zero. In the coordinates here the flow at parameter \(s\) is
+\[
+           (u,v,y)\longmapsto
+          (u+s\gamma |y|^2,\ \gamma v,\ \gamma y),
+                    \qquad \gamma=(1-4sv)^{-1}.
+\]
+For \(s>0\) it sends \(W\) onto \(W_{s p_0}\), as seen by substitution. All test transformations are real and invertible there. Thus by (3571) and (3121) there is a real open box of the \(m\) positions in that parabolic wedge whose real component tests give vectors in its real space. This holds also after translation of the entire configuration.
+
+Choose a translated truncated cone \(O\) of this kind with its tip strictly inside a larger \(W_{c p_0}\) and its top at strictly negative \(v\). Choose the \(x\) box in the latter region and in the open spacelike complement of \(O\). For instance take the tip at positive \(u\) and transverse center zero, and take \(x\) at smaller positive \(u\) on the same axis with \(v\) between that top and zero. All inclusions persist for small translations of \(O\). For \(m=0\) just use the vacuum.
+
+A real vector \(w\) from the \(m\)-box is approximable by bounded Hermitian elements of \(\mathcal N(O)\) on the vacuum. These approximations can be made in any fixed energy power, in slightly enlarged localizations still satisfying the separations just given. First average with a small fixed real smooth translation kernel, giving convergence in that power by putting derivatives on the kernel. Then shrink the kernel on \(w\). Every translated approximant commutes with the \(x\)-letter by (3563), using ordinary affiliation on its exterior, and is in \(\mathcal N(W_{c p_0})\). For a real \(B\) test the product on the vacuum is therefore real in this latter space. For instance use ordinary Hermitian polar truncations in the \(x\) box, commuting the bounded approximant past the letter before passing to the limit. The power approximation of \(w\) then gives the same assertion for \(V\).
+
+For complex tests split into real and imaginary parts. Since \(e^{-ic\mathcal K_n}\) takes the resulting real vectors into \(X(W)\), the norm after \(e^{-\pi B_{\rm b}}\) on each such part equals the original norm. This gives the distribution estimate of Lemma 1719, also on joint tests by real product approximation or Fourier series with the common finite orders. That lemma proves the assertion. \(\square\)
+
+## 1047. Recovering the next vector from two derivatives of the group
+
+**PROVED • Lemma 1721.** Under the induction hypothesis through \(m\), (3596) is represented by a tempered vector distribution \(\Phi=\Phi_{m+1}\) with the ordered spectra, covariance and tensor equations required above. Moreover for every fixed \(n\) in the convention of §873 the vectors \(\partial_n^x\Phi\) belong, on smearing, to the domains of all powers of \(\mathcal K_n\). Here \(x\) is the first slot.
+
+*Proof, the weak differential law.* For each fixed compact ordinary \(C\), write \(F_C\) for the right side of (3596) as a scalar distribution. This also defines a joint tempered distribution with the positions in \(C\) free, using Theorem 1684. It has ordered spectra: the prefixes through \(C^\dagger\) and the suffixes on the other side of the first \(t\) have the required supports from the two vector distributions, and common translations give the full assertion. Covariance, the index laws, and the first wave equation give
+\[
+            -\Box_x F_C=\langle C\Omega,V\rangle .                \tag{3598}
+\]
+For the wave equation use power adjunction of \(B\). Write \(\mathscr L_d\) for the sum of (3588) with \(\xi=k_n\), dimension \(d\) and the two free indices at \(x\), and dimension four and the corresponding indices at all the \(\mathbf y\) slots. I claim
+\[
+                   i F_{\mathcal K_n C}=\mathscr L_4 F_C
+                                 \qquad (C\Omega\in\mathcal C_1). \tag{3599}
+\]
+Here the subscript means the compact ordinary state resulting from the generator, by Lemma 1717. This notation uses an inner product antilinear in the first variable.
+
+Indeed for the tests of \(C\) and \(x\) inside \(W\), \(t(\bar f) C\Omega\) is in the actual domain by Lemma 1718. The first identity of (3591) implies
+\[
+ i\mathcal K_n t(\bar f)C\Omega
+       = i t(\bar f)\mathcal K_n C\Omega
+                      +(\mathcal L_{k_n}t)(\bar f) C\Omega .
+\]
+This is tested first on the dense ordinary bras, using the agreement of the extension there and the fact that \(\mathcal K_n C\Omega\) is still ordinary. Move \(\mathcal K_n\) to \(\Phi_m\) in the scalar product and use (3597). This proves (3599) there, with the signs from antilinearity. Both sides have the full ordered spectra also as distributions in the individual underlying test positions of \(C\) built with \(\Box B\): the operation on \(C\) in Lemma 1717 uses polynomial coordinate coefficients and ordinary differentiated letters in the same order. Therefore uniqueness extends the identity to all positions. The same proof applies when the powers of \(\Box\) in \(C\) are larger.
+
+*Proof, solving for the column.* Apply \(-\Box_x\) to (3599). By (3591) and (3598),
+\[
+          U_n^x F_C=\langle C\Omega,W_n\rangle,\qquad
+          W_n=\tfrac14(\mathscr L_6 V-i\mathcal K_n V).           \tag{3600}
+\]
+All powers of \(\mathcal K_n\) are available on this vector by Lemma 1720, also after any of the indicated test operations. For \(C\Omega\in\mathcal C_2\) we may use (3600) on the generator-transformed bra as well. The identity
+\[
+ \begin{split}
+      U_n^x\mathscr L_4 F_C
+           &=\mathscr L_4 U_n^x F_C+ Z_n F_C,\\
+          (Z_n F)_{\mu\nu}
+           &=-8(n_\mu F_{n\nu}+n_\nu F_{\mu n})
+                                      +4\eta_{\mu\nu}F_{nn}
+ \end{split}                                                       \tag{3601}
+\]
+acts on the free tensor indices at \(x\). To check it, the derivative of a dimension-four tensor transforms in the first-derivative terms as a three-index tensor of dimension five. Contracting one argument with \(n\) makes the additional rotation \(A n=-2(n\cdot x)n\) cancel one unit of dimension. The terms with no derivatives in \(\partial_\lambda\mathcal L_{k_n}F\) are
+\[
+  8n_\lambda F_{\mu\nu}+
+   2(n_\mu F_{\lambda\nu}-\eta_{\lambda\mu}F_{n\nu}
+                  +n_\nu F_{\mu\lambda}-\eta_{\lambda\nu}F_{\mu n}).
+\]
+They vanish on \(\lambda=n\), and the other two contractions in \(U_n\) give exactly \(Z_n\).
+
+Consequently on this dense set of bras
+\[
+             Z_n F_C=\langle C\Omega,
+                             i\mathcal K_n W_n-\mathscr L_4 W_n\rangle .
+                                                                    \tag{3602}
+\]
+The right side is a vector pairing. The map \(F_{n\nu}\mapsto Z_n F\) is injective. First take two equal transverse arguments to determine \(F_{nn}\), and then \(n\otimes F_{n\cdot}+F_{n\cdot}\otimes n\) determines \(F_{n\cdot}\) by contraction with a vector pairing to one with \(n\). Thus a fixed linear inverse gives all the \(F_{n\nu}\) as vector pairings, in all power domains of this \(\mathcal K_n\). A finite spanning set of \(n\)'s gives a tensor vector \(\Phi\), initially tested on \(\mathcal C_2\). It is tempered with the suffix spectra by Lemma 1720 and the differential formulas.
+
+This proves (3596) on \(\mathcal C_2\), the domain specified for the recursion. I stress that norm density by itself does not extend (3596) to arbitrary ordinary bras: its right side contains an unbounded letter on that bra. In the arguments below it suffices to work on this restricted domain, including when a further \(\Box^2 B\) is appended to the bra. Formula (3598) and the density give \(-\Box_x\Phi=V\). Covariance, common scaling, field reflection and the index laws follow from the scalar recursion and density, since \(\mathcal C_2\) is invariant under these transformations. In particular common translation differentiation gives all energy powers.
+
+For the domain of the null derivative, (3602) gives \(\Phi_{n\nu}\) in all powers of the **same** generator \(\mathcal K_n\), as vector distributions. Also \(U_n^x\Phi=W_n\) by (3600) tested on \(\mathcal C_2\). Replacing the two differentiated contractions in the definition of \(U_n\) thus gives all the \(\partial_n^x\Phi_{\mu\nu}\) in every power domain on smearing. No mixed powers in different directions are required. \(\square\)
+
+## 1048. Removing wave factors from a zero by the conformal equation
+
+**PROVED • Lemma 1722.** Suppose a distribution \(F\), with one designated dimension-four symmetric traceless conserved rank-two slot \(x\), possibly with other variables and indices, obeys \(\Box_x^r F=0\) on an open set, \(r\ge1\). Suppose this vanishing holds also after any finite sequence of the total infinitesimal special operations \(\mathscr L_4\) there, in arbitrary directions \(b\) (other slots may have their own tensor actions on separate variables). Then \(F=0\) on that open set. It suffices to require sequences of length at most \(2r\).
+
+*Proof.* These operations preserve the tensor equations in \(x\) by Lemma 1713. Iterating the differentiation in (3591) at successive dimensions gives at this slot
+\[
+  \Box^r \mathcal L_{k_b} F
+   = \mathcal L_{k_b}^{(4+2r)}\Box^r F
+      +4r\big((r+2)\partial_b X_{\mu\nu}
+                 -\partial_\mu X_{b\nu}-\partial_\nu X_{\mu b}\big),
+              \qquad X=\Box^{r-1} F .                             \tag{3603}
+\]
+In fact the coefficient on the direct derivative at the \(j\)-th stage starting at \(j=0\) is \(12+8j\); the other two are \(-4\). Other slots commute with the wave powers. Thus \(\partial X=0\): the derivative tensor times \(r+2\) equals the sum of two permutations of itself, which is impossible for a nonzero tensor by the Euclidean component norm (test against a scalar test first).
+
+Apply this conclusion to the first variations as well, then contract the free derivative with the direction label \(b\) using the metric. By (3603) with \(j=r-1\) in place of \(r\), this yields
+\[
+            0=\big[8(4+2j)+4j(j+2)\big]X .
+\]
+Indeed \(\partial^b\) on the dimension term \(2(4+2j)(b\cdot x)X\) gives the first coefficient, differentiating the rotation matrix in this contraction gives zero, and terms with a derivative on \(X\) vanish. In the lower term of (3603) use conservation to kill both crossed derivatives. For \(j=0\) that term is absent. The displayed coefficient is strictly positive. This reduces the wave power by one using two variations. Repeat, applying the same argument to the shorter remaining sequences. \(\square\)
+
+**PROVED • Lemma 1723.** The vector \(\Phi_{m+1}\) of Lemma 1721 obeys all the required local interchanges.
+
+*Proof.* Pairs after the first slot follow from \(\Phi_m\) and (3596). Let \(\Sigma\) be the difference for the adjacent pair \(x,y\) at the beginning, with the indices and variables interchanged together. Pair against \(C\Omega\in\mathcal C_2\). On \((x-y)^2<0\),
+\[
+                \Box_y^3\langle C\Omega,\Sigma\rangle=0 .         \tag{3604}
+\]
+In the order beginning with \(y\) this replaces the first letter by \(-\Box^2 B(y)\) on the suffix vector. In the order beginning with \(x\), use the recursion and the same replacement at the start of the suffix. Move \(\Box^2 B(y)\) onto the bra by power adjunction and commute it through \(t(x)\) there by Theorem 1684. The resulting ordinary bra before the \(t(x)\) is still from \(\mathcal C_2\), so the recursion gives exactly the first reading. This proves (3604), including when that suffix after the pair is empty.
+
+By (3599), on \(\mathcal C_3\) the infinitesimal special variation of the full scalar recursion can be transferred to the bra as \(i F_{\mathcal K_n C}\), because the transformed bra still belongs to \(\mathcal C_2\). The same holds for \(\Sigma\), since the total action respects the interchange. Iterate up to six times on \(\mathcal C_8\), using linearity and a null basis for arbitrary directions. Equation (3604) thus gives all the hypotheses of Lemma 1722 on this dense set of bras for \(r=3\). The difference is zero there, hence is zero as a vector distribution. \(\square\)
+
+**PROVED • Lemma 1724.** The actual generator identity (3597) holds at length \(m+1\).
+
+*Proof.* Fix \(n\). On the open set where all the points are mutually spacelike, every individual \(\partial_n\) on a slot gives a vector in \({\rm Dom}\,\mathcal K_n\) upon compact smearing, by putting that slot first and using Lemmas 1721 and 1723. Equation (3599) on \(\mathcal C_3\) proves the actual identity after that derivative on both sides, by density, since \(\mathcal K_n\) agrees there with the compact charge and both differentiated sides are vectors. Sum over the slots. The sum of derivatives is common null translation, i.e. \(iK\) on the vector, and commutes with the total differential expression since \(k_n\), its conformal factor and the index matrices are independent of \(u\). Thus for each such joint test, writing \(v\) for the vector and \(w\) for the smeared total differential expression, one has
+\[
+                 i\mathcal K_n K v=K w .
+\]
+All uses of \(K\) here are justified by common translation differentiability.
+
+The two generators commute strongly by (3122). Restrict to \(1/N\le K\le N\), divide by \(K\), and remove the restriction by closedness. The kernel of \(K\) is just the vacuum by the punctured-ray argument of Lemma 1461; on this component \(w\) vanishes by (3599) on the vacuum, and the charge is zero. Consequently \(v\in{\rm Dom}\,\mathcal K_n\) and \(i\mathcal K_n v=w\) on the indicated open set.
+
+Finally test the identity against an arbitrary \(\psi\in{\rm Dom}\,\mathcal K_n\), placing the generator on that bra. The two scalar distributions now have the full ordered spectra, including the common translation, by Lemma 1721 and polynomial differentiation on the right. They agree on a real open set, so tube uniqueness gives equality everywhere. Selfadjointness now puts every vector of the smeared distribution in the domain, with the asserted action. This proves (3597) and closes the induction at all lengths. \(\square\)
+
+**ARGUED • remaining issue for products.** So far we have vectors with the indices of a word, on the same Hilbert space at all lengths. There is still an adjunction problem. In particular one could not simply replace a high-wave-derivative bra in (3596) by an arbitrary longer word. The same wave removal argument can compare the different readings of a scalar product without any such replacement.
+
+## 1049. Consistency and conformal covariance of all products
+
+**PROVED • Theorem 1725.** The vectors (3595) are the word vectors of a positive Wightman field \(t\) on the limiting space, with their span on compact tests an invariant dense domain. The field is symmetric in its tensor indices, traceless, conserved and Hermitian, and
+\[
+       -\Box t=B .
+\]
+On this domain it agrees with the one-insertion construction on ordinary polynomials and has the local translation charge of Corollary 1682. All its vacuum functions satisfy the primary special conformal Ward identities of dimension four. The associated null special flows, wherever regular from the identity on the given real supports, are implemented by \(e^{is\mathcal K_n}\).
+
+*Proof.* For any total number of slots split them into two consecutive blocks and take the scalar product of the formally adjointed first block and the second, using the two vector distributions. This is a joint tempered distribution and is annihilated by the total differential action of each \(k_n\) by (3597) on the two sides and selfadjointness. This statement includes the empty block and is linear in \(n\), hence applies also to \(k_b\) for every \(b\). Compare two adjacent splits. In both readings the slot moved across the split is at the beginning of its vector on the vacuum. Applying \(-\Box\) there replaces that letter by \(B\) on the remaining vector by (3598) and density. The results agree by ordinary power adjunction. Therefore the difference satisfies the hypotheses of Lemma 1722 for that slot with \(r=1\). It is zero. Thus every split, including the vacuum reading with no bra letters, gives the same distribution.
+
+This proves positivity and all adjunction identities. Define the operator by adding a letter at the left. If a linear combination of word vectors vanishes, pairing its image against the word vectors and shifting the split gives zero, so the operation is well defined: the word span is dense because by repeated application of (3598) it contains all ordinary polynomial vectors. Applying \(-\Box\) at the first letter gives the ordinary \(B\) on the rest of the word in its power domain. Locality, covariance, the differential equations and vacuum cyclicity now follow from the induction and the ordinary dense family. The distributional spectrum follows from the ordered vector spectra and the split identities. The group representation and the simple vacuum are the original limiting ones.
+
+The old and new single insertions among ordinary letters coincide by uniqueness from the end column and ordered tube locality, as in Lemma 1681. In particular actual multiplication on the ordinary domain agrees with the old one by density. The compact commutator for translations has the claimed action also on the new word domain. Indeed in pairings against ordinary bras the current can be moved to act on that side by the proof of Lemma 1705, now using (3552) on products with any fixed number of \(t\)'s. For its real wedge hypothesis one may use the field wedge theorem for the just constructed field. Its geometric boost and reflection are the same ones as on the ordinary fields, by covariance and the inclusion of the ordinary polynomial vectors as a dense family. Alternatively the real wedge spaces agree by locality, since the real closures are bracketed by the ordinary real spaces and the symplectic complements of the opposite ones. Finally integrate (3597) as in Lemma 1720, valid at all lengths. This gives the finite flows, at the level of all vectors and matrix elements with the stated support qualification. The same proof applies to Schwartz words for distributional assertions, by compact approximation using tempered vector estimates. \(\square\)
+
+**CHECKED by the author • distinction.** The finite transformation assertion concerns regions on which the paths remain regular. Global identifications between different paths on the conformal compactification require care about the covering group. I have not assumed a single-valued action on ordinary compactified Minkowski space. The Wightman construction also does not assert a common energy bound for \(t\) on the whole of \(\mathcal D\).
+
+**ARGUED • next direction.** The limiting theory of the shear has acquired strong structure under (3532). I will return to the question of whether that hypothesis can be derived and what would distinguish the allowed infrared endpoints.
+
+## 1050. Selecting one phase for the pressure test
+
+**ARGUED • new aim.** Return to the finite experiment in §1003. A phase might have extremely small probability in the cubical limit. Nevertheless one expects to have the *entire* pressure budget available to compare against a gas of excitations built over just this phase. I will prove such a comparison. It uses two different applications of spatial reflection, one before and the other after passage to infinite volume. Unbounded polynomials will suffice even when the experiments are bounded functions of the fields.
+
+Use the sequence of cubic lists for \(S^0\) and (3459) as in §1003. Take the closed support of the law in (1996), in the topology of the commutative algebra in the proof of Theorem 943. Use \(\chi\) for a point there and \(\omega_\chi\) for its reconstructed vacuum law. We will use the conclusions requiring simplicity only at points with that property. Write \(\omega_L\) for the uniform ground trace on a list. A polynomial below uses finitely many fields as in §552, including smooth compact spacetime tests. We allow compact integrations of continuously parametrized polynomials of bounded degree with common compact supports, bounded coefficients and bounded seminorms of the smooth tests of every fixed order. All identities and bounds needed here extend by Riemann approximation. In particular a product of such integrals first uses independent integration parameters.
+
+Use a spatial cubical tiling with \(2^j\) cells in each direction, \(N=2^{3j}\). The width \(\ell_L\) can vary in \([4h,8h]\), with \(h\) sufficiently large and fixed and \(L=2^j\ell_L\). For every expanding sequence one can take such a grid, and pass to a subsequence with \(\ell_L\to\ell\). Place a polynomial at each cell center in the coordinates of §552, with the strict support margins there for \(h\). Use reflected coordinates, labels and conjugations, applying the **spatial** rule (2069) in each direction with odd cell index, counting from zero. Denote a placement by \(\Theta_i\). A plane at a cell face maps one placement to the placement in the reflected cell, including its antilinear rule. In particular the placements of the same symbol are carried into each other. The reflection is multiplicative and preserves the formal adjoint.
+
+**PROVED • Lemma 1726.** For a fixed finite alphabet of such polynomials \(A\) and an assignment \(A(i)\), put
+\[
+    R_L(A(\cdot))=\omega_L\Big(\prod_i\Theta_i A(i)\Big),\qquad
+    b_L(A)=\left|\omega_L\Big(\prod_i\Theta_i A\Big)\right|^{1/N}.
+\]
+Then
+\[
+   |R_L(A(\cdot))|\le\prod_i b_L(A(i)),\qquad b_L(A)\le C_A .
+                                                                  \tag{3605}
+\]
+The latter bound is uniform in \(L\), also for bounded linear combinations in a fixed finite span. For any one Hermitian \(T\),
+\[
+           \liminf_{L\to\infty} b_L(T^2)
+                              \ \ge\ \omega_\chi(T^2)             \tag{3606}
+\]
+for **every** support point, with the polynomial held fixed as the volume grows.
+
+*Proof of the upper bounds.* For any division in equal halves through cell faces and any two half-arrays one has the reflection Schwarz inequality for \(\omega_L\). Indeed the proof of (2072) with one time layer gives positivity for a linear combination of the two half-arrays against its reflection. The Euclidean reflection inequality holds through the approximating site planes. One can approximate the centers and both planes with errors tending to zero at fixed \(L\), using the even period, and keep the entire support strictly on its side. In taking the boundary as in Lemmas 980–981 all distinct spatial cells have commutation with room for the prescribed real times. This proves the Schwarz assertion by polarization. Finite powers and derivatives on tests cause no change. Within a single cell keep the prescribed product order. The common power domain allows arbitrary ordering **between** cells.
+
+Divide each occurrence of \(A\) by \(b_L(A)+\delta\) with \(\delta>0\). At an assignment maximizing the absolute value after division, copying either half by reflection again gives a maximizer, by Schwarz. If the maximum is positive, start with any one cell and double the block of its symbol by copying halves across a far face of the block, in one coordinate up to a full period, then the next and then the last. At each step the current block fits inside the chosen half, and the doubled block has constant symbol in the placement convention. Thus a homogeneous assignment gives the maximum, which is at most one. This bound also holds for zero maximum. Let \(\delta\) decrease to zero to get the first inequality. The second follows from (2071) at zero energy. To use its slots, divide each interval of width \(\ell_L\) into two slots of width \(\ell_L/2\) and use every second one, choosing the origin of the division appropriately. The free length and count argument of §550 is unchanged. Compact integrations can also be bounded after expansion by a product of total integration masses and suprema of single-entry bounds, using (1975)–(1976) on the fixed reference with positive exterior heat.
+
+*Proof of the lower bound.* Vacuum polynomial expectations at fixed positions with the indicated tests are continuous in \(\chi\). At strict Euclidean times this follows by construction of (1996). The normal family argument of the first part of Lemma 1042 applies to any sequence of characters tending to the given point since (1972) holds with common constants, and the real-time boundary follows with the same uniform tail estimate as for (2212). This also gives convergence under moving cell positions converging in a fixed finite array, both on the lists and in character readings, using the corresponding separated Euclidean convergence and bounds. The law on these readings is exactly their average by (2212) and its polynomial proof.
+
+In each character, spatial reflection positivity on a finite array with clearances as above holds across any of its face planes separating the halves. At Euclidean arguments it follows by rotating the plane to the time plane in Theorem 953 and using reflection positivity in the character as in Theorem 943. The real-time extension again uses Lemmas 980–981. Here the proof of Lemma 980 uses the vacuum endpoints and the common power bounds on intermediate spectral intervals, equally valid with continuous spectrum. We may increase \(v_*\) to be at least the physical light speed when choosing \(\zeta\). The antilinear transformation is exactly (2069), since the Euclidean normal being reflected is a spatial direction and the approximating coefficients are conjugated. In particular Schwarz against the empty array gives the square of the absolute value as a lower bound for every doubling.
+
+Fix \(k\le j\). Begin with a subcube of \(M=2^{3k}\) cells in the common orientation starting at index zero. By successive doublings on the list,
+\[
+   b_L(T^2)\ \ge\
+       \omega_L\Big(\prod_{i\ \mathrm{in\ subcube}}\Theta_i T^2\Big)^{1/M}.
+\]
+All products here have nonnegative reading by writing them as squares. At fixed \(k\), in the limit along a subsequence with converging \(\ell_L\) the right side is a root of the character average at that spacing. Inside each character double from a single cell to the subcube in infinite space. This bounds the limit below by
+\[
+                       \left(\int\omega_\xi(T^2)^M
+                                         \,d\mathbb P(\xi)\right)^{1/M}.
+\]
+Send \(k\to\infty\). Continuity and support give (3606). The bound is independent of the limiting spacing, so applies to the full lower limit. \(\square\)
+
+**ARGUED • order of limits.** A single copy on the lists would only detect a phase average. Copying up to the entire volume *inside* one character would presume an identification with an extensive experiment in finite volume. The fixed intermediate cube and the two separate reflection arguments avoid this presumption.
+
+## 1051. A perturbation of the ground trace
+
+**PROVED • Lemma 1727.** For any **one** fixed Hermitian polynomial \(V\) in a grid cell and any \(\chi\) in (3606), there are states \(\rho_L\) on the lists, finite mixtures of power-domain vectors, such that
+\[
+ \begin{split}
+       N^{-1}\rho_L(H_L)&\ \longrightarrow\ 0 ,\\
+       \liminf_L N^{-1}\sum_i\rho_L(\Theta_i V)&\ \ge\ \omega_\chi(V) .
+ \end{split}                                                       \tag{3607}
+\]
+No upper bound on the degree, norm on energy bands or support size of \(V\), other than being fixed in the construction and satisfying the grid clearances, enters the right side.
+
+*Proof.* Write \(V_i=\Theta_i V,\ T_i=1+zV_i,\ F=\prod_i T_i,\ Z=\omega_L(F^2)\), with \(z\ge0\) real. The placement rules and (1984) apply also to the commutators \([H_L,V_i]\) by differentiating translates on the power domain. On a sufficiently small fixed interval \(0\le z\le z_0\) we have \(Z^{1/N}\ge1/2\). Indeed copy just one cell as in the last proof and use the uniform single-cell bound on \(\omega_L(V)\) and positivity of \(V^2\). Define
+\[
+                \rho_{L,z}(A)=Z^{-1}\omega_L(F A F).
+\]
+This notation uses the action of \(F\) only on the ground basis for a general \(A\). By (3605), uniformly in \(L,z,i\),
+\[
+   Z^{-1}\left|\omega_L\left(O_i\prod_{j\ne i}T_j^2\right)\right|
+                          \le C_O Z^{-1/N}\le 2C_O                \tag{3608}
+\]
+for a fixed polynomial replacement at \(i\), also with coefficients bounded uniformly in a fixed span. To use (3605) pull that replacement back to the base orientation. There are just finitely many reflection rules.
+
+The ground endpoints and commuting distinct cells give
+\[
+  \rho_{L,z}(H_L)
+     =\frac1{2Z}\omega_L([F,[H_L,F]])
+     =\frac{z^2}{2Z}\sum_i
+             \omega_L\left([V_i,[H_L,V_i]]\prod_{j\ne i}T_j^2\right).
+\]
+The replacements are fixed polynomials with differentiated tests. For the derivative of \(Z\) use \(T_i V_i\) at one cell and \(T_j^2\) elsewhere. In the actual expectation of \(V_i\) the replacement is \(T_i^2 V_i\), differing by \(z T_i V_i^2\). Thus (3608) gives
+\[
+  0\le N^{-1}\rho_{L,z}(H_L)\le C z^2,\qquad
+  \left|N^{-1}\sum_i\rho_{L,z}(V_i)
+                    -(2N)^{-1}\frac{d}{dz}\log Z\right|\le C z .
+                                                                  \tag{3609}
+\]
+In particular no inverse of a local factor \(T_i\) is needed.
+
+For fixed \(0<\delta<z_0\) average the states over \(0\le z\le\delta\). This still has finite rank with range in the power domain since \(F\) depends polynomially on \(z\) at fixed \(L\). Its mean reading of \(V_i\), averaged over \(i\), has lower limit at least
+\[
+            (2\delta)^{-1}\log\omega_\chi((1+\delta V)^2)
+                             -C\delta\ \ge\ \omega_\chi(V)-C'\delta ,
+\]
+by (3606), (3609) and \(Z(0)=1\). Its energy per cell is at most \(C\delta^2\). A diagonal choice sending \(\delta\) to zero sufficiently slowly proves (3607). \(\square\)
+
+**ARGUED • limitation.** This prepares a favorable spatial **average** for one test. It does not assert convergence of all local correlations over all sites to their values in the chosen phase. The linearity of (3492) is useful for this reason.
+
+## 1052. Polynomial lower bounds for bounded readings
+
+Use Hermitian bounded prescriptions as in §1003. In particular the starting letters are (2195) and their adjoints with compact smooth data, including constant multiples. Finite sums, products, common norm functional calculus and compact smooth time averages as there are allowed. For commutators with the Hamiltonian use the bounded prescriptions given there by differentiation. Reflect a prescription by applying (2069) throughout its expression, conjugating scalar coefficients and reflecting time translations where appropriate. This acts on the inverse by replacing \(Q=1+\lambda S\) by the corresponding new positive polynomial in (2190)–(2191). We only require the operations in which the uniform bounds on each step are also valid on the reflected expressions. This holds for (2195) by the same \(L^2\) bound with the reflected kernel, and for the functions used in (3492) by the same norm bounds on their arguments.
+
+**PROVED • Lemma 1728.** Given such a \(D\), a support character and \(\epsilon>0\), there is a Hermitian real-time polynomial \(P\), possibly using an arbitrarily enlarged but fixed compact support, with
+\[
+              \omega_\chi(P)\ge\omega_\chi(D)-\epsilon,\qquad
+                 P\ \le\ D                                        \tag{3610}
+\]
+in forms on the power domain on **every** sufficiently large list. The same inequality holds for the corresponding translates or reflected prescriptions and polynomials.
+
+*Proof.* Approximate norm functions to arbitrarily small common norm error by polynomials, proceeding from the outside inward with the uniform bounds. For an adjoint use the adjoint expression. Expand finite products of averages using integration variables in a compact product. After this step it suffices to treat words of the basic bounded letters and adjoints with compact continuous parameters in their tests, with uniform operator bounds. The words are bounded when integrated, and strong integration agrees with the expanded averages, by strong continuity on the power domain followed by uniform boundedness. For analytic time derivatives obtained by series one first approximates the convergent differentiated series in norm.
+
+For a single word \(B\) construct a polynomial output \(A\) and finitely many residual polynomials \(R_j\) such that on all lists, for power-domain inputs,
+\[
+                     \|(B-A)\psi\|\le C\sum_j\|R_j\psi\| .        \tag{3611}
+\]
+Start with the identity and add letters on the left. Preceding errors cost just the common bound on the next letter. For a current polynomial \(A_0\) and next letter \(V_f Q^{-1}\), take a polynomial \(A_1\), new output \(V_f A_1\), and residual \(A_0-QA_1\). This works by (2195). For \(Q^{-1} V_f^\dagger\) take new output \(A_1\) and residual \(V_f^\dagger A_0-QA_1\), using contraction. At each step choose \(A_1\) so that the residual is arbitrarily small on \(\Omega_\chi\). Indeed apply (2191) to the current right hand side on that vector and approximate the resulting vector in the necessary power norm by compact polynomial vectors as in (2213), now within this character. This proof of power density applies verbatim by cyclicity in the reconstruction of Theorem 943. The constant in (3611) uses only the length and the uniform operator bounds, independently of the approximations. The residual proof of (3611) itself applies after any allowed translation or reflection, with the corresponding residuals.
+
+For compact continuously varying parameters first do this at one point. Keeping the intermediate choices \(A_1\) fixed and using the true varying letters, the residuals on \(\Omega_\chi\) remain small in a neighborhood by (1975)–(1976). Take a finite subcover with continuous nonnegative partition of unity. Use the output and estimates averaged by this partition and the parameter integration. For clarity, if \(B\) occurs with scalar weight \(c(p)\) under a finite parameter measure \(d\nu\), use \(c(p)\) in the output integral and \(|c(p)|\) in the bounds. By Schwarz applied to the resulting positive integrals and finite sums, the squared norm error on \(\psi\) is at most
+\[
+             C'\langle\psi,E\psi\rangle,\qquad
+       E=\sum\int |c(p)|\,\alpha_m(p)
+                         R_{jm}(p)^\dagger R_{jm}(p)\,d\nu(p) .
+\]
+Here the sum includes words, residual indices and partition indices \(m\). The constant uses the total absolute weights, the fixed maximal number of residuals per word and (3611), **independently** of the size of the subcover. These integrated expressions are among the polynomials of §1050. One can make \(\omega_\chi(E)\) arbitrarily small at the fixed norm approximation and fixed \(C'\).
+
+Take the Hermitian part of the output integral and subtract \((\delta+\eta)1+C'E/(4\eta)\), where \(\delta\) bounds the first norm error and \(\eta>0\). This is a lower form bound by Schwarz and \(xy\le\eta x^2+y^2/(4\eta)\). At the target vacuum the loss is at most
+\[
+                  2\delta+\eta+\sqrt{C'\omega_\chi(E)}
+                                        +C'\omega_\chi(E)/(4\eta).
+\]
+Choose the two scalar errors small, then the residual tolerance small. The same lower form bound works for all placements since every residual identity and bound used to prove it does. This proves (3610). \(\square\)
+
+**ARGUED • why a lower bound.** A vacuum norm approximation with no residual penalty would fail to control the reading in the new state (3607). Conversely applying reflection directly to the denominator of a bounded operator would require a new positivity assertion. The polynomial penalty permits extensive sampling while only approximating inverses on one vector.
+
+## 1053. The pressure of an individual phase
+
+Use the constants and support convention of (3461), (3492). All experiments are fixed finite ones built as specified in §1052, in particular those of (3491) and Lemma 1661.
+
+**PROVED • Theorem 1729.** There is a fixed \(c_v''>0\) such that
+\[
+        \boxed{\displaystyle
+            \Pi(\beta/a)\ \ge\
+                   c_v''\,\beta^3 R^{-3}
+                 \sup_{\chi,\,s}\omega_\chi(D_s) .}               \tag{3612}
+\]
+Take the supremum over the support of the cubical character law and over any set of such experiments at the given parameters, including the null experiment. No uniform norm bound or common support for the approximating polynomials is required across these choices.
+
+*Proof.* Fix one phase and one experiment of positive score. Apply Lemma 1728 at any smaller positive error \(\epsilon\). Take \(h\) so large that the polynomial and the actual experiment each fit with room inside the support restrictions of §1050 at the center, even after spatial translations of max norm \(< h/32\). Increase \(h\) as necessary for §550 and the following packing. At a set of \(n\ge c(h a/R)^3\) such translations place the **original experiments** with the spacelike clearances of (3461). The polynomial supports are allowed to overlap. Put \(V\) equal to the sum of the \(n\) translated polynomials. Reflect this single polynomial as a block. Use (3607), for which the target value is \(n\omega_\chi(P)\) by translation invariance. The true experiments in distinct blocks also have spacelike separation with time margins.
+
+When a placement is antilinear use the reflected prescriptions for its unitaries and detectors. In this convention the score is precisely the reflected \(D_s\). Indeed the adjoint, multiplication and real probabilities are preserved. For a one-parameter unitary defined by an exponential the conjugated coefficient is used, and for a commutator with \(H_L\) the reversal of time cancels the conjugation of \(-i\) in the derivative. Thus the real \(b_i\)'s can be left unchanged. These facts can be checked on the expressions themselves by (2195) and the converging series, without an implementing symmetry of the state. Apply the proof of Lemma 1636 to these \(N n\) experiments starting from \(\rho_L\), without any invariance of that input. The same proof gives the **sum** of the separate gains evaluated on this input, since the cross commutations used there are unchanged. Replace each gain less price by the linear lower bound (3492), then use (3610) on the initial state. Consequently
+\[
+          \log\operatorname{Tr}e^{-t H_L}+t\rho_L(H_L)
+                    \ge \sum_i\rho_L(\Theta_i V),\qquad t=\beta/a.
+\]
+Divide by \(N\) and use (3607) and (3459), if necessary along a subsequence with \(\ell_L\to\ell\). This gives
+\[
+        (\ell/t)^3\Pi(t)\ \ge\ n(\omega_\chi(D_s)-\epsilon) .
+\]
+Use \(\ell\le8h\) and the packing bound. The resulting constant is independent of the enlarged supports, and \(\epsilon\) can go to zero. Take the supremum. \(\square\)
+
+**PROVED • Corollary 1730.** At **each** supported simple-vacuum character for which the hypotheses inside the event in (3497) hold, one has
+\[
+           \Pi\big(\beta_* /(aY)\big)
+                     \ge c_6\,(\log Y/\log\log Y)^2              \tag{3613}
+\]
+in the range of that proposition. At each such character with \(W_n\le u,\ m_\chi<2^{-n}/4\) in the range of Lemma 1661,
+\[
+                          \Pi(\beta_u 2^n)\ge c'_u>0 .            \tag{3614}
+\]
+Both statements use the same constants for the different characters.
+
+*Proof.* For (3613) use the actual choices in (3491) and their actual \(b_i=d_i\) in the phase. Apply (3612) and use (3484) as in the proof of Proposition 1659. For (3614) take the one experiment of Lemma 1661 on the given character. Its score and support bounds are those proved there. \(\square\)
+
+**ARGUED • scope.** Formula (3612) does not identify any phase's full thermodynamic free energy. It compares the ordinary pressure to an achievable entropy increase less the energy price of local operations evaluated in the phase, which is all that is needed here.
+
+## 1054. A uniform gap test allowing sparse observations in the past
+
+Retain \(s_0,F\) of §1004. Define the increasing-order scale
+\[
+             G(h)=\left(\frac{\log(2+h)}
+                                  {\log\log(e^e+h)}\right)^2 .
+\]
+We will only use \(G(h)\) at large \(h\), where it increases and \(G(c h)/G(h)\to1\) for every \(c>0\). Lengths of intervals in the following test are in \(s=\log_2 t\).
+
+**PROVED • Theorem 1731.** There are \(\alpha,\tau,\xi>0\) such that for any sufficiently large fixed \(h_0\) there are \(\epsilon,d>0\) with the following property. Suppose \(x\ge s_0\), \(\Pi(2^x)\le\epsilon\), and, for every \(h\ge h_0\), the set
+\[
+   \{s\in[x-h,x]: F(s)\ge \tau G(h)\}
+\]
+contains no family of disjoint-interior intervals, **each** of length at least \(\alpha\log h\), of total length at least \(\xi h\). Then in every supported simple-vacuum character of §1003
+\[
+                     \boxed{\quad m_\chi\ge d\,2^{-x}.\quad}       \tag{3615}
+\]
+In particular, the conclusion holds for (3502) with any \(0\le\gamma<2\), with constants depending on \(K,\gamma\), and for the past bound \(\int_{x-h}^x F\le c h G(h)\) for all \(h\ge h_0\) with sufficiently small fixed \(c>0\). It also holds if for each such \(h\) one samples below \(\tau G(h)\) with spacings, including both end clearances, strictly less than \(\alpha\log h\) on that past interval.
+
+*Proof.* Use \(W_n\) with a fixed slope, say \(\theta=1\). Suppose for an integer \(n\ge x\) that \(F\le1\) on \([x,n]\). If \(W_n\ge u\) for large \(u\), take \(j,H=u+n-j\) as in the proof of Lemma 1660. For some fixed constants \(c_1,c_2>0\) there are at least \(c_1 H\) integer records \(i\in[n-c_2H,n]\) of slope two with \(i\ge c_1 H,\ U_i\ge c_1 H\). The argument through (3498) was deterministic. Now at each such \(i\), **every** \(Y\) in
+\[
+                 H^{1/(3P)}\le Y\le H^{2/(3P)}
+\]
+satisfies (3613) for all sufficiently large \(u\). Indeed \(Y^P\le c_1H\), the scaled frequency radius of (3491) is in its permitted range, and the log times \(i+\log_2(\beta_*/Y)\) exceed \(s_0\). This forces
+\[
+         F(s)\ge c_3 G(H)
+          \quad\left(i+\log_2\beta_*-\tfrac{2\log_2 H}{3P}
+                        \le s\le i+\log_2\beta_*-\tfrac{\log_2 H}{3P}\right)
+                                                                  \tag{3616}
+\]
+with a common \(c_3>0\). If the pressure limit was initially taken on a dense set of times, one can use that set here and approach from the left or right with (1689) in the direction propagating a lower bound to smaller arguments, shrinking the intervals by a fixed unit if needed.
+
+All intervals are contained in \([n-C H,n]\), have common length at least \(c_4\log H\) and have left endpoints separated by at least one. Their union has length at least \(c_1 H\), by retaining just the first unit of each. For large \(u\) the lower bound exceeds one, so this entire union is in \([x-C H,x]\). Its components give disjoint-interior intervals of the required lengths. Use \(h=C H\), \(C\) fixed large, \(\xi<c_1/C,\ \alpha<c_4/2,\ \tau<c_3/2\). Choose \(u\) once sufficiently large also for \(C H\ge h_0\). The past test rules out this union. Thus \(W_n<u\) in **every** such character, uniformly for these \(n\).
+
+Take \(n=\lceil x-\log_2\beta_u\rceil\) as in Theorem 1662 and choose \(\epsilon\le\min(\beta_u^2/4,c'_u/8)\). By (1689) we have exactly \(F\le1\) on the needed interval and \(\Pi(\beta_u 2^n)\le4\epsilon<c'_u\). Equation (3614) excludes \(m_\chi<2^{-n}/4\), proving (3615) with \(d=\beta_u/8\). For the integral corollaries a forbidden family would cost at least \(\tau\xi h G(h)\). For the sampling corollary every one of its intervals would meet a sample. \(\square\)
+
+**PROVED • Corollary 1732.** If \(\limsup_{t\to\infty}\Pi(t)<\infty\), then \(B_*\) of (3504) is bounded with a common constant in all the supported simple-vacuum phases. Every gapless one then has the nonzero stress theories of Theorem 1725 on subsequences of **every** sequence of energies decreasing to zero, with the same original hypotheses on stress and its ultraviolet behavior as in §§1006–1049.
+
+*Proof.* On the tail take a single \(Y\) so large that (3613) contradicts the upper bound on the pressure. For large \(i\) at a running maximum of \(U_i\), (3476) holds by (3498), so \(U_i<Y^P\). The remaining fixed initial interval has a common bound by (3498). Taking maxima and passing between dyadic energies gives (3470) uniformly. The shell argument for (3472) then gives the bound down to zero for (3504). For the rest use the common ultraviolet and point bounds. Now use the all-scales part of (3533) and the deductions up to (3604). \(\square\)
+
+**ARGUED • what is still missing.** The constants are existential, and the upper pressure assumption in this corollary is unproved. The bound (3616) forces long intervals of high pressure **before** a large record. It does not control what can happen just after the last such interval. This prevents dropping the past test outright by this proof.
+
+**CHECKED by the author • two uses of localization.** I checked the scale and support convention in (3491), including \(l_1\) chosen larger than \(Y\) in Lemma 1651. The arbitrarily enlarged support of Lemma 1728 is used only inside a polynomial sum in (3607). The spacelike commutation used for the entropy estimate concerns the actual small prescriptions. Thus the large support changes how slowly the limit is taken, without changing the final constant in (3612).
+
+## 1055. An oscillating transverse test
+
+**ARGUED • purpose.** I want to bound the infrared shear even when there is no pressure upper bound. Return to (3508). The tests in (3516) required a bound at the large end, and used only positivity of the longitudinal term in a long logarithmic interval. Here I use a test with just a fourth power at infinity. Its apparently dangerous third derivative grows only linearly, and the linear part has *exactly* zero integral. The transform in the internal mass is a resolvent. This makes it possible to retain information from the other terms at the large end.
+
+**ARGUED • a failed simplification.** I tried also to use (3182) by putting resolvents on the two mass variables, clearing polynomial factors and evaluating both squared masses in the coefficients at the negative of the squared resolution. Formally the differences are powers of mass applied to sources. It would be wrong to discard them merely because a test of \(\mu\) vanishes near \(y=0\). A wave packet supported in \(r\le d\) can still see \(|y|>1\) with probability of order \(d^2\). This is insufficient against arbitrarily high derivatives of a source. For instance a centered probability measure with weights \(d^2/8\) at each of \((\pm 2,0)\) and the remaining weight at zero has second moment \(d^2\). This observation concerns the permitted estimate, not a claim that all these measures occur in the theory. I will use only cancellations with quantitative bounds or with a specified order of limits.
+
+Fix an energy resolution \(Q>0\). Use units in which it is one, with mass \(M=M_{\rm phys}/Q\), \(y=Q y_{\rm phys}\), \(r=Q r_{\rm phys}\), stress measure (3531) at \(a=Q\), and polarizations of (3505) in these units. The constants in the ultraviolet bounds (3126) and the scalar gain used in (3199) have common upper limits as the mass tends to infinity at *fixed* \(Q\), since the powers are homogeneous and \(\log(Q M)/\log M\to1\). The thresholds can depend on \(Q\). All cutoffs in the next argument will be removed first for each \(Q\). We need no uniform control on the norm of intermediate vectors over any initial mass interval as \(Q\downarrow0\).
+
+Use \(\mathsf J_j\) for the ordinary Bessel functions in the transverse plane, keeping \(J_\pm\) for polarization. Put
+\[
+ \begin{split}
+  K(x)&=1-x^2/4+x^4/64-\mathsf J_0(x),&
+       a(M)&=\frac{M^2}{M^2+1},\\
+  X&=6a S,& U_\pm&=-2a T_\pm,&
+          G_\pm&=4i\,a J_\pm/M .
+ \end{split}                                                       \tag{3617}
+\]
+The vectors are generalized amplitudes. We use their representatives on \(r>0\) as in (3220), with the three source types \(M^2 S,M^2 T_\pm,M J_\pm\), respectively, including the numerical factors. In the notation of (3511), \(\alpha_K=a\). Indeed the Bessel integral of \(\mathsf J_0(x)\) against \(K_0(Mx)\,x\,dx\) is \((1+M^2)^{-1}\) by the Fourier formula following (3510). The other three terms give \(M^{-2}-M^{-4}+M^{-6}\), by the first two Laplacians in the Fourier variable at zero or the same heat formula. Multiplication by \(M^8\) gives the assertion.
+
+Use the following multipliers, with \(\vartheta\) the polar angle of \(y\) and \(x=|y|\):
+\[
+ \begin{split}
+    A&=\mu(1-\mathsf J_0(x)),\qquad
+    B_\pm=\mu(\mathsf J_2(x)e^{\pm2i\vartheta}),\\
+    C_\pm&=\mu(\mathsf J_1(x)e^{\pm i\vartheta}),\qquad
+    E_\pm=-\mu(\mathsf J_3(x)e^{\pm3i\vartheta}).
+ \end{split}                                                       \tag{3618}
+\]
+All have modulus at most \(C\min(1,r^2)\). For \(C_\pm\) first subtract \(x e^{\pm i\vartheta}/2\) inside the integral, by centering. For \(A\) we have the sharper comparison
+\[
+    c\,\mu(\min(1,x^2))\le A\le C\,\mu(\min(1,x^2)),\qquad
+                          0\le A\le r^2/4 .                      \tag{3619}
+\]
+These follow by angular averaging of \(1-\cos(x\cos\varphi)\), strict positivity away from zero, the limit one at infinity and the elementary quadratic upper bound on \(1-\cos\). The decay and fixed derivative bounds for the ordinary Bessel functions follow by angular integration as in (3184). Boundedness near zero with the indicated powers follows also by the exponential series in that integral.
+
+**PROVED • Lemma 1733.** The multipliers \(\mu(K_4^b)\) at \(b=0,\pm2,\pm4\) equal \(A,B_\pm,-\mu(\mathsf J_4 e^{\pm4i\vartheta})\) respectively. At \(b=\pm1,\pm3\), \(\mu(K_5^b)=C_\pm,E_\pm\) and \(\mu(K_3^b)=-\mu(K_5^b)\). The last equality includes integration of the linearly growing part. In the corresponding vacuum slots the fourth derivatives give \(X,U_\pm,0\) in the same order. The fifth give \(G_\pm,0\) **apart from a source** at \(\pm1\); the third give \(-G_\pm,0\). The source in the fifth is \(-4i M J_\pm\).
+
+*Proof.* Apply \(D_\pm\) to the angular harmonics and use \(\Delta \mathsf J_0=-\mathsf J_0,\ D_+(\mathsf J_j e^{ij\vartheta})=-\mathsf J_{j+1}e^{i(j+1)\vartheta}\) for \(j\ge0\) and its conjugate. These formulas follow by differentiating the plane-wave integral. The cubic terms at order one have radial part \(x/2-\mathsf J_1(x)\); at order three it is \(\mathsf J_3(x)\). The fourth and fifth follow by differentiation. On the vacuum side use (3512) at every positive mass, with \(-4iM a J_\pm=G_\pm-4iM J_\pm\). All integrations by parts at zero in the indicated derivatives are valid by \(K=O(x^6)\) with differentiated bounds. The terms at infinity in the vacuum slot vanish by the exponential decay for each positive mass. Actual use after pairing requires the cutoffs below. \(\square\)
+
+## 1056. Removing cutoffs on the resolvent tests
+
+Use \(\chi\) as in (3516) and write \(K[d]=(1-\chi(x/d))K,\ a_d=\alpha_{K[d]}\) for \(0<d\le1\), dyadic. Attach the subscript \(d\) to \(X,U,G\) for these multipliers. Put
+\[
+                    H_{d,\pm}=4i(1+M^2)a_d J_\pm/M .             \tag{3620}
+\]
+Thus the fifth derivative in a vacuum slot gives \(G_{d,\pm}-H_{d,\pm}\) for order one. Here \(H_d\) denotes a packet and has no generator meaning.
+
+**PROVED • outer end.** For any fixed inner cutoffs, the identities of (3514) used in the combinations (3515) hold with \(K[d],K[e]\), \(e\le d\), without a further outer cutoff. They also hold for the contraction with \(v_i^*,v_j^*\) in place of the two vectors of the second equation of (3508), using the same minus sign between frames.
+
+*Proof.* The vectors \(v_i^*\) are fixed by the frame reflection of §1008, so the indicated identity has the very same subtraction proof. We use only external amplitudes bounded in norm with two extra mass powers, or limits for which the resulting bras converge in that norm. For the \(K[d]\) multipliers this follows from the zero at mass zero in (3617) and rapid decay at infinity.
+
+First multiply each of the tests by \(\chi(x/R)\), \(R\to\infty\). In the vacuum slots the discarded part of \(\alpha\) is bounded by
+\[
+                  C_p M^2(1+RM)^{-p}
+\]
+for \(R\ge2\), by \(K(x)=O(x^4)\) there and the substitution \(u=Mx\) in (3511). Thus even after the one inverse mass in (3512) at \(j=3\) we have norm convergence with any fixed further nonnegative mass powers. The flux slots of orders four and higher are uniformly bounded and converge strongly, by the derivative formulas and dominated convergence in each centered distribution. At order three the parts from the polynomial use at most linear growth. A bound \(C(1+r)\) follows by the second moment. In terms with an undifferentiated third order slot in (3515) one can put this bound on the fixed \(X_d,U_d\) bra by Lemma 1666. For a pair of third order tests used below it can be put on either of the corresponding fixed \(a_d\) packets in the vacuum or external slot. For clarity one may remove the cutoff on the first test only at fixed second test and fixed external bra, then on the second. For the first step a fixed bounded test in the other flux slot needs only ordinary convergence of the varying vacuum packet. For the second step the remaining unbounded flux slot has become bounded by centering in Lemma 1733, up to a bounded inner correction. The fixed packets have finite first radius norms by the estimates below. Thus the limits give the asserted identities in the indicated uses. The cancellation in (3515) can keep the external multiplier \(a_d\) fixed independently of the outer cutoff until the limit, by applying the separate frame identities. \(\square\)
+
+**PROVED • Lemma 1734.** For \(d\) sufficiently small at fixed \(Q\), the following norm bounds hold, also with the extra factor \(C R^{-5}\) after restriction to \(r>R d\), \(R\ge1\):
+\[
+ \begin{array}{c|c}
+      \text{packet}&\text{bound}\\ \hline
+       X_d-X_{2d},\ U_d-U_{2d}&C/d\\
+       G_d-G_{2d}&C\\
+       H_d&C/d^2 .
+ \end{array}                                                        \tag{3621}
+\]
+Here and below omit the signs when either choice works. The constants in (3621) are independent of \(Q\), though the starting threshold need not be. For each \(Q\), \(r^\beta X_d,r^\beta U_d\) converge in norm to the corresponding exterior readings for \(1<\beta\le 4\), and \(r^\beta G_d\) does so for \(0<\beta\le4\). Also
+\[
+     \|r X\|<\infty,\quad
+     \limsup_{d\downarrow0}d(\|U_d\|+\|X_d\|)\le C,\qquad
+         \limsup_{d\downarrow0}\frac{\|G_d\|}{\sqrt{\log(1/d)}}\le C .
+                                                                  \tag{3622}
+\]
+
+*Proof.* For the three packet types take respectively the sources \(M^2 S,M^2 T_\pm\), then \(M J_\pm\), then \(M J_\pm\), ignoring constant factors. The first two rows use the multiplier \((a_d-a_{2d})/M^2\), equal at \(t=dM\) to
+\[
+         d^2 t^6\int_0^\infty
+           [\chi(y/2)-\chi(y)]\,d^{-6} K(dy) K_0(t y)\,y\,dy .
+\]
+Here \(K(dy)\) means evaluation at the product \(d\cdot y\). The factor multiplying the Bessel function under the integral is supported in a fixed annulus, uniformly smooth by the sixth-order zero. The third row uses \(f_d(t)=(1+M^2)a_d/M^2\). At \(t\le1\) this is
+\[
+        1-(t^8+d^2 t^6)
+                   \int_0^\infty\chi(y)d^{-6} K(dy) K_0(t y)\,y\,dy.
+\]
+For \(t\ge1\) use instead \((t^8+d^2t^6)\) times the integral with \(1-\chi\) in place of \(\chi\), with no first term. The estimate \(|d^{-6}K(dy)|\le C y^6\) holds globally. These formulas give the uniform six integrable weak derivatives after multiplication by arbitrary fixed powers of \(t\), for the even multipliers with the displayed outside \(d^2\) removed in the first two rows, just as in Lemma 1667. Apply that Fourier cutoff proof. At \(M\le1/d\) the three source bounds have the required common constants for sufficiently small \(d\) by (3126), and on larger shells the bound is then uniform as well. This proves (3621), including finite weighted norms at each fixed inner cutoff with possibly nonuniform constants. The same fixed-cutoff argument applies to \(a_d/M^2\) itself at that cutoff, smooth through the required orders by the small-\(t\) formula and the factor \(1/(1+M^2)\).
+
+Summing (3621) gives the weighted limits, the ordinary \(1/d\) bound and bounded \(a_d\), the latter also clear from the formulas for \(f_d\). The ordinary \(G_d\) bound follows directly by dyadic mass summation up to \(1/d\), rapid decrease thereafter, and local finiteness at zero. To identify the weighted limits one can first use a fixed even Schwartz cutoff \(\varphi(vM)\) as in (3220) with \(\varphi(0)=1\). Alternatively, for a direct identification on \(r>\delta\), decompose
+\[
+               \frac{a_d}{M^2}=\frac{f_d(dM)}{1+M^2}.
+\]
+Replace \(f_d\) by its Fourier cutoff to \(|\xi|\le\delta/(2d)\) equal to one through \(\delta/(4d)\). The discarded norm on a source after division by \(1+M^2\) tends to zero by the same \(R^{-5}\) estimate, even with the full source bound \(O(d^{-3})\). For the retained part (3220) gives the claimed exterior vector times the value of the cut multiplier at \(i d\). That value tends to one, since its Fourier integrand has a common integrable bound, the extra exponential is bounded by \(e^{\delta/2}\), the Fourier tail tends uniformly to zero and \(f_d(0)=1\). The argument of (3220) applies equally to the sources with two mass powers, on sets bounded away from zero radius.
+
+Finally \(a S=S-(1+M^2)^{-1} S\). The second term is an ordinary vector by (3126), with its ordinary restrictions in this identity by testing with \(\varphi(vM)\) and sending \(v\to0\). The first has finite second moment on \(0<r\le1\) by (3198). This proves the first claim of (3622) since at \(r>1\) the higher weight already suffices. \(\square\)
+
+## 1057. A finite set of replacements in the angular identities
+
+For \(K=K[d],L=K[e]\) in (3515), let \(d=2^{-n}\), \(N\le n\le2N\), and \(e\downarrow0\) at fixed \(n\). Here an acceptable error has
+\[
+             \limsup_{N\to\infty}\frac1{N+1}\sum_{n=N}^{2N}
+                     \limsup_{e\downarrow0}|\mathrm{error}|\le C   \tag{3623}
+\]
+with \(C\) independent of \(Q\). The constants may use the ultraviolet bounds of this one theory.
+
+**PROVED • Lemma 1735.** In the combinations (3515) make the following replacements, up to acceptable errors.
+
+* Use the **uncut** flux multipliers of Lemma 1733 in both slots.
+* For the vacuum vectors of orders three through five use \(-G_d,(X_d,U_d),G_d\) in the respective harmonics of that lemma, in **both** slots. Keep the stated zeros for absent harmonics.
+* In the external bras use also the replacement of \(G_d-H_d\) by \(G_d\). In the notation (3513) this means replacing the external \(C_\epsilon\) there by \(-Z_\epsilon\). The other external bras keep the \(d\) cutoff. Here \(Z_\epsilon=G_{d,\epsilon}/(4i)\) in the notation of (3513).
+
+These are joint replacements in the combinations. No bound on the individual errors in an uncanceled cubic pair is asserted.
+
+*Proof.* Use the cancellations of Lemma 1666 first. They are algebraic also with the replacements, because the external and internal unprimed multipliers match on the terms used in the cancellation. After these cancellations the full list is (3523)–(3524) before making any approximations. A fourth order flux has size at most \(C\min(1,r^2)\), and the ordinary inner correction at \(\delta=d,e\) has size at most \(C\min(\delta^2,r^2)\). The fifth order correction has size \(C\min(\delta,r^2/\delta)\): use the linear term of the fifth derivative at zero, subtracting it everywhere by centering. The third order correction has size \(C\min(\delta^3,\delta r^2)\). These estimates follow by differentiating the removed \(\chi(x/\delta)K(x)\) and the sixth-order zero. In particular the full third order multiplier is bounded by \(C\min(1,r^2)\).
+
+Write \(V_d\) for either fourth order vector. In (3523) replace \(V_e\) by \(V_d\), using
+\[
+                    \|r^2(V_e-V_d)\|\le C d
+\]
+by the geometric sum of (3621). The cost is bounded in (3623) by (3622). Removing the fourth order correction between the resulting vectors costs \(C d^2\|V_d\|\|V'_d\|\), with the prime denoting another choice, again acceptable.
+
+For (3524), every occurrence of the order-five **vector** becomes a constant multiple of \(G_\delta-H_\delta\). The part with \(H_e\) occurs against fixed vectors through a multiplier bounded by \(C r^2\). It vanishes weakly as \(e\downarrow0\), since the multiplied packet is localized at \(e\) in the sense (3520) by (3621). The part with \(H_d\) occurs against \(G_d\) or \(G_e\) through a fourth order multiplier. It is acceptable by the following variant of (3522).
+
+For any vectors localized at \(d\) with common constants in (3520), the average absolute pairing against \(G_d\) or \(G_e\) satisfies (3623). Indeed extend the lower length cutoff to \(2^{-2N}\), using (3621) for differences even on smaller lengths, summing the pairwise bounds \(C\sqrt{F/d}\) for increments at \(F<d\) as in (3522). The common vector has norm at most \(C\sqrt N\) in upper limit after division by the indicated growth factor, by (3622). The Gram bound of Lemma 1670 applies with just the one average. The argument allows independent choices of the localized vectors and of the smaller cutoff for each \(n\), uniformly for sufficiently small \(e\).
+
+For the fifth order **multiplier** correction at \(d\) applied to \(V_e\) or \(V_d\) we again obtain such localized vectors. On annuli \(s<r\le2s\) the norm of either unmultiplied vector is bounded by \(C/s\) for all sufficiently small \(s\), by summing (3621), treating one fixed starting packet by its finite norm. The part on \(r>s_*\) has uniformly bounded norm for fixed \(s_*>0\) by (3621), possibly depending on \(Q,s_*\). For this last part one needs the large-radius clause of (3520) with a **common** constant. Instead discard it outright in the estimate: multiplied by \(C d\) its pairing against \(G_d\) or \(G_e\) tends to zero, using bounded norms of the latter there by weighted convergence. Take \(s_*\) small enough for the common annular bound on the rest. There the proof of Lemma 1669 gives (3520), including its vanishing on \(r=0\). The fifth order correction at \(e\) pairs fixed \(d\) vectors and tends to zero.
+
+It remains in (3524) to make the vector replacements and remove corrections for terms with no \(H\) or fifth order flux correction. The uncut multipliers are bounded by \(C\min(1,r^2)\). The products of \(G\)'s converge with these weights, as do pairings between a \(V\) and a \(G\), by using respectively weights \(r,r\) or \(r^{3/2},r^{1/2}\) in Lemma 1734. The fourth and third order corrections in these terms disappear as well, by the same convergence and dominated convergence on the weighted vectors. This proves the stated error bound. \(\square\)
+
+**ARGUED • reason for two cutoffs again.** In particular the vanishing of the pairing of \(H_e\) in the last cubic term is used against a fixed \(V_d\). Estimating \(\|V_d\|\) there while taking the two limits together would lose a power of the cutoff.
+
+## 1058. The remaining mixed polarization
+
+Define the following real forms, taking the real part and averaging simultaneous sign reversal as in (3514). Use subscripts \(d\) on the whole forms when the vectors in (3617) all have cutoff \(d\):
+\[
+\begin{array}{ll}
+ {\cal P}=\langle X,A X\rangle,&
+ {\cal G}=\operatorname{av}\langle G_+,A G_+\rangle,\\
+ {\cal D}_d=\operatorname{Re}\operatorname{av}\langle U_{d,+},B_+ X_d\rangle,&
+ {\cal B}=\operatorname{Re}\operatorname{av}\langle G_+,B_+G_-\rangle,\\
+ {\cal K}=\operatorname{Re}\operatorname{av}\langle G_+,C_+ X\rangle,&
+ {\cal L}=\operatorname{Re}\operatorname{av}\langle U_+,C_+ G_+\rangle,\\
+ {\cal N}=\operatorname{Re}\operatorname{av}\langle U_+,E_+ G_-\rangle .
+\end{array}                                                        \tag{3624}
+\]
+For example in \({\cal L}\) one also averages the term with all three minus signs. Apart from \({\cal D}_d\) we only need converging pairings or limits with controlled ultraviolet error. In particular \({\cal P}\) is finite by (3622), and
+\[
+                 {\cal P}\le\liminf_{d\downarrow0}{\cal P}_d
+\]
+by first restricting away from zero. We shall only need this direction for that term.
+
+**PROVED • Lemma 1736.** Up to errors of (3623), the following two expressions vanish:
+\[
+ \begin{split}
+   2{\cal P}_d-2{\cal D}_d+3{\cal G}-2{\cal B}
+                     +3{\cal K}-6{\cal L}+{\cal N},\\
+                         2{\cal D}_d+{\cal B}+{\cal L}.
+ \end{split}                                                       \tag{3625}
+\]
+
+*Proof.* Apply Lemma 1735. The \({\cal E}\) terms become zero since the two tests at order three now have identical rules and sign reversal exchanges them, including after the total derivatives. Use four times the two remaining imaginary parts in (3514). Here are details of the contractions. Suppress \(d\), and for an even index \(j\) write \(a_j,V_j\) for the fourth order flux and vector of Lemma 1733, with \(V_0=X,\ V_{\pm2}=U_\pm\) and zero otherwise. For an odd index use the fifth order rules after replacement, \(a_{\pm1}=C_\pm,\ a_{\pm3}=E_\pm,\ V_{\pm1}=G_\pm\) and all other odd \(V_j=0\). Put \(F(j,k)=a_j V_k+a_k V_j\). Thus an undifferentiated order-three entry contributes an extra minus sign in this rule. We write a positive sign choice before averaging.
+
+In the expression for \(4R_b\) set \(l=1-b,\ h=-1-b\). The longitudinal contribution is the real averaged pairing against \(X\) of
+\[
+                      F(l,b-1)-F(h,b+1).
+\]
+The transverse contribution is the analogous pairing against \(2U_+\) of
+\[
+             F(l,b+1)-F(l+1,b)-F(-h,1-b)+F(1-h,-b).
+\]
+Indeed the two derivatives on the order-four entry have canceled in (3514), as has the longitudinal derivative there. For the other one-derivative terms, differentiating that entry retains the extra minus sign on the cubic test. In the subtracted row change all the signs to use \(U_+\) in the bra.
+
+For the \(G\) pairing the no-derivative term gives \(F(l,b)-F(-h,-b)\) against \(G_+\). This uses \(\langle Z_+|=i\langle G_+|/4\) and \(\langle C_+|=-\langle Z_+|\) in the old bra notation of (3513). For two derivatives on the cubic test the additional contribution is half of
+\[
+          F(l,b)-F(h,b+2)+F(-l,2-b)-F(-h,-b).
+\]
+For one on each it is half of
+\[
+       F(2-b,b-1)-F(-b,b+1)+F(b,1-b)-F(2+b,-1-b).
+\]
+For example in the first bra the mixed \(\Delta\) terms give the two derivatives of opposite signs, while the mixed square in the subtracted row gives twice the second of them with a minus sign. For the second bra use sign reversal to write the pairing again against \(G_+\). Adding, and dropping \(F\)'s where both vectors vanish, gives
+\[
+    3F(0,1)-F(-2,3)-2F(2,-1),\qquad
+            2F(-2,3)+F(2,-1)
+\]
+at \(b=1,3\), respectively. Their pairings are
+\(3{\cal G}_d+3{\cal K}_d-{\cal N}_d-2{\cal B}_d-2{\cal L}_d\)
+and \(2{\cal N}_d+{\cal B}_d+{\cal L}_d\). The longitudinal pairings above give \(2{\cal P}_d-2{\cal D}_d,\ 2{\cal D}_d\), and the transverse ones give \(-4{\cal L}_d+2{\cal N}_d,\ -2{\cal N}_d\). This yields (3625) using the convergences in Lemma 1735. \(\square\)
+
+**PROVED • Lemma 1737.** There is an exact additional relation
+\[
+                      {\cal N}-{\cal B}+{\cal L}=0.              \tag{3626}
+\]
+
+*Proof.* Use twice the vector \(v_1^*-i v_2^*\) in the frame reflection, with the *same* vector in both slots, meaning bilinear contraction. In the first frame the expression is
+\[
+               w_-^2 A_{zz}-2m w_- A_{z,-}+2m^2 A_{-2} ,
+\]
+where \(A_{-2}=(A_{11}-A_{22})/2-i A_{12}\). After sign averaging one subtracts the exchanged order: the two vector signs from the half-turn cancel, and the sum of the test harmonics is even. Use the external multiplier \(a_d/m^2\), allowed by the bounds of Lemma 1734 including at zero mass. With \(w_-=-iD_-\) and an overall minus sign, take the real averaged value of
+\[
+    \left[\langle U_{d,+}|+\tfrac12\langle G_{d,+}|D_-
+              +\tfrac16\langle \widetilde X_d| D_-^2\right]
+        I_{\rm a}\big(K[d]_3^3,K[d]_3^{-1}\big),\qquad
+                 \widetilde X_d=6(a_d/M^2)S .
+\]
+It is zero by the frame identity. Now \(\widetilde X_d\to6 S/(1+M^2)\) in ordinary norm by the bound for \(f_d\) and (3126).
+
+In the first term only the order \(-1\) vacuum entry survives, giving \({\cal N}\) in the limit. In the derivative term the two differentiated tests have orders \(2,-2\) respectively. The three nonzero products in the \(G_+\) pairing are \(-B_+G_-, C_- U_+,-E_+U_-\) in the limit. They give \((-{\cal B}+{\cal L}-{\cal N})/2\) including the coefficient. The passage in these pairings follows by the weighted norm convergence, with the third and fourth order correction bounds of Lemma 1735.
+
+With two derivatives the mixed term cancels by sign reversal. Both derivatives on the second test give zero vacuum entries of absolute order three. Both on the first give
+\[
+               -C_+G_-+C_-G_+
+\]
+after the replacements, whose pairing cancels by sign reversal. In fact the extra \(H_d\) here occurs through a third order flux multiplier and tends weakly to zero after that multiplication by (3621)–(3520). The fifth order flux correction paired with \(G_d\) has norm at most \(C d\|G_d\|\to0\); the third order one paired with \(G_d\) tends to zero as well. Thus the last pairing tends to zero against the norm-convergent \(\widetilde X_d\). Adding the two remaining contributions proves (3626). \(\square\)
+
+**PROVED • Theorem 1738.** Without (3504) or (3532), there is a common finite \(C\) such that for **every** resolution \(Q\), in the units (3617),
+\[
+        \boxed{\displaystyle
+              \tfrac23{\cal P}+{\cal G}
+                     \ \le\ C+2{\cal L}-{\cal K}.}                \tag{3627}
+\]
+In fact the difference when \({\cal P}\) is replaced by the average of \({\cal P}_d\) in (3623) is bounded in absolute value in upper limit. To see this, add the two equations of (3625), use (3626) and divide by three. Take the cutoff averages and then the lower bound for \({\cal P}\). This proves the claims. \(\square\)
+
+**ARGUED • bottleneck.** The left side detects response at large transverse distance as well as short distance. The price is a mixed term involving the **centered first Bessel harmonic**, with a transverse polarization. I have not shown that the last two terms in (3627) can be absorbed.
+
+## 1059. The first interval above a coalescing band on a long cylinder
+
+**ARGUED • new objective.** The local measure in (2932) has a continuous energy variable even at fixed total momentum, in the shrinking-period limit. What is its nature **at a fixed pair** of short periods? Is there any particle statement as opposed to bounds on a mass? I return to (1082), including the sloping determinants of §§468–482, with the extension to arbitrary fixed positive lengths in Lemma 1119. I will use ordinary periodic weights throughout this investigation.
+
+Use fixed transverse periods, the other two lengths \(t,L\), shift by **distance** \(x\) on the \(L\)-circle and subtraction of the two-open bulk, writing
+\[
+ \begin{split}
+  F(t,L,x)&=\sum_j \exp(t\alpha_j(L)+i x p_j(L)),\\
+  \alpha_j(L)&=d(L)-E_j(L),\qquad p_j(L)=2\pi k_j(L)/L .
+ \end{split}                                                       \tag{3628}
+\]
+Here \(d=\kappa\) of (1889), using the notation of (2433). Thus \(F(t,L,0)=F(L,t,0)\). Assume for now that some fixed position in the ordered list stays bounded away from zero energy on all sufficiently long sections. Use Corollary 1151 and Theorem 1152, and suppose that
+\[
+         0<b=\lim_{L\to\infty} E_{r+1}(L)<\infty ,\qquad
+         \gamma=\liminf_{t\to\infty} -t^{-1}\log(t d(t))>b/2 .
+                                                                    \tag{3629}
+\]
+The first \(r\) positions are the coalescing band in (2435). We have \(\gamma\le b\), with equality if \(r=1\). The open energy window I will investigate is \(0<E<2\gamma\), excluding the band. The threshold \(2\gamma\) is allowed to be smaller than \(2b\). All constants can depend on the spectator pair and the matched choice. An application to (2933) will be given separately.
+
+**PROVED • Lemma 1739.** For \(0<c<\gamma\) and sufficiently large \(s\),
+\[
+ \max_{j\le r}|\alpha_j(s)|\le C_c e^{-cs},\qquad
+             k_j(s)=0\quad(j\le r).
+                                                                    \tag{3630}
+\]
+For \(u,v\) sufficiently large, \(v\ge u\), one has
+\[
+ \begin{split}
+ F(u,v,0)&\le C\exp(C v e^{-cu}),\\
+ |F(u,v,x)-r|+|F(v,u,y)-r|&\le C v e^{-cu}
+                       \quad\text{if }v e^{-cu}\le 1             \tag{3631}
+ \end{split}
+\]
+for arbitrary real \(x,y\).
+
+*Proof.* In (2437) use the mean bound at a rate strictly between \(c\) and \(b\), and use \(\alpha_j\le d\) and the definition of \(\gamma\) for the upper bound on each entry. Subtraction from the sum gives the lower bound. The integer vanishes by (1889), including the error \(s d(\delta_0 s)\). For the sum above the band at time \(v\) on section \(u\), use (2438) at \(u,u\) with a rate \(c'>c\) below \(b\) and advance to \(v\) using \(E_{r+1}(u)-d(u)\ge c'\) eventually. Thus the absolute sum above the band, including the bulk-adjusted leading power, is at most \(C e^{-c'v}\). Use (3630) for the band and exchange at zero shift. When \(v e^{-cu}\le1\), subtract the band on the opposite reading, whose distance from \(r\) is at most \(C u e^{-cv}\). This bounds the total positive weight above that band as well. In either reading the triangle inequality suffices for shifts by (3630). \(\square\)
+
+**ARGUED • where positivity will be needed.** At a nonzero real shift the crossed transfer need not be self-adjoint. In particular a small difference of a sum of \(r\) complex powers from \(r\) has little quantitative content for each exponent. The plan is to propagate *identities* using the gap at zero tilt, and then estimate the roots by going first to much longer circles on which all the powers are still controlled by the untwisted law.
+
+## 1060. Crossed powers near each rational shift
+
+Write \(Q_j(s_1,\ldots,s_r)\) for the power of order \(j\) of the multiset with first \(r\) power sums \(s_1,\ldots,s_r\), i.e. the sum of \(j\)-th powers. These are polynomials over the reals by the Newton recursion, or by constructing the elementary coefficients from \(\exp(-\sum_{h=1}^r s_h w^h/h)\) through degree \(r\), then taking its polynomial truncation's negative logarithmic derivative. The multiset is of size \(r\), allowing zeros. For \(j\le r\), \(Q_j=s_j\).
+
+**PROVED • Lemma 1740.** Fix a positive integer \(j\) or a reduced fraction \(l/q\) with \(q\ge2\). Consider either of the following discrepancies:
+\[
+ \begin{split}
+ H(t,L,x)&=F(t,jL,x)-
+                   Q_j\big((F(t,hL,x))_{1\le h\le r}\big),\\
+ H(t,L,x)&=F(t,L,lL/q+x)-F(qt,L/q,qx).
+ \end{split}                                                       \tag{3632}
+\]
+For some \(a>0\), independent of sufficiently large \(T\), there is an \(x_T>0\) with
+\[
+        |H(t,L,x)|\le C_T e^{-a L}
+         \qquad(T\le t\le2T,\ |x|\le x_T,\ L\ge L_T).             \tag{3633}
+\]
+The constants can depend on the chosen discrepancy.
+
+*Proof of the first assertion.* At the straight period \(t\) the first \(r\) crossed exponents are \(\alpha_i(t)\), tending uniformly to zero on these intervals. All the others are eventually below \(-3b/4\). Use the real compact determinant conclusion (1867), with the indicated bulk adjustment, and a contour at real part \(-b/2\). For a direct version choose a step \(\ell\) in a compact interval \([\ell_0,2\ell_0]\) of sufficiently large steps. On the circle \(|w|=e^{b\ell/2}\) the determinant (1846) has no zeros at \(x=0\). At each fixed \(T\) it stays nonzero there uniformly on a sufficiently small tilt interval by compactness and Lemmas 877, 1119. The \(r\) reciprocal zeros inside the contour can be required to have modulus at most \(e^{\epsilon\ell}\) for any prescribed small \(\epsilon>0\), taking \(T\) sufficiently large. For \(L=n\ell\), take their \(n\)-th powers. The sum of their \(h\)-th powers is \(F(t,hL,x)+O_T(e^{-b h L/2})\), by the logarithmic derivative as in (1850). We can take \(\ell=L/\lfloor L/\ell_0\rfloor\). Insert these sums in the fixed polynomial. Choosing \(\epsilon\) sufficiently small in terms of its finite degree and \(r\) gives (3633), for example with \(a=b/4\).
+
+*Proof of the second assertion, twisted determinant.* Put \(A=(qt,qx)\), \(Y=(0,L/q)\) in time and space coordinates. The original periods \((t,lL/q+x),(0,L)\) have the basis \(A,Y+(h/q)A\) where \(lh=1\bmod q\). The second trace in the difference uses \(A,Y\). This is a change of basis before passage to the limit, with the same area. The closing twist is along the compact direction of the **sloping** cylinder. I use only the real determinant assertion here.
+
+In detail take step \(\ell\) as above for this cylinder. For \(\theta=h/q\) define \(D_\theta\) as in (1846) for the \(n\)-piece trace with periods \(A,(0,n\ell)+n\theta A\). The untwisted version is \(D_0\). These powers have continuous limits. Indeed if \(n\theta=j'/p\bmod1\) in lowest terms, the periods can be taken to be
+\[
+              (qt/p,qx/p+m n\ell),\qquad(0,pn\ell)
+\]
+with \(m j'=1\bmod p\), taking \(m=0\) at \(p=1\). Use the continuous list (1082), imposing the fixed divisibilities of steps for this change at the meshes, and then taking limits.
+
+For clarity, the uniform entire determinant argument of (1847), (1878) applies in these original axes as follows. Use (1839) with sloping coordinate \(z=y-xs/t\) and one boundary translated upon closing a step by \(\theta A\). This translation preserves \(z\), commutes with the kernel and preserves boundary Haar. Thus one uses the columns with translated arguments in (1848), and (1840) with the same middle probability. The permanent cycles in (1841) acquire the accumulated translation. Moving them to a single closing translates the tests in the intervals by multiples of \(\theta A\). They still have the reference bounds with their lifted charts. In a cycle of length \(n\) the ordinary time is now \(qt/p\ge t\) by the preceding basis calculation. As in (1880) and Lemma 1119 choose the test patches sufficiently small relative to each fixed minimum size. Place a fixed weight fraction of the tests in an ordinary time half-period by choosing the seam. After lifting, their \(z\)'s remain separated modulo \(n\ell\), since the new period translations change \(z\) by multiples of \(n\ell\). In a single time interval the correction between the two spatial coordinates is bounded by \(q|x|\), so the spatial separations also suffice modulo \(pn\ell\). The Cauchy–Schwarz estimate removing the shift and (1844), with the smaller comparison patches of Lemma 1119, give (1845) at these sizes. The mass price is at most \(C_T^n\) by (3631) or the fixed-positive-size estimates before the limit. Thus the sum and permanent proof of (1847) applies, uniformly on this compact step and parameter range. This proves that \(D_\theta\) is entire and continuous in the real parameters on compact disks, including its argument derivative. It uses only finitely many possible denominators.
+
+*Proof, identifying the powers.* With \(\zeta=\exp(2\pi i/q)\) one has
+\[
+         \prod_{i=0}^{q-1}D_\theta(\zeta^i w)
+                   =\prod_{i=0}^{q-1}D_0(\zeta^i w).             \tag{3634}
+\]
+The logarithms near zero agree because for \(q\mid n\) the two closings are equivalent. At \(x=0\) all \(r\) leading reciprocal zeros in both determinants are identical, positive, by reading along the spatial direction and using the zero labels (3630). The others have modulus \(\le e^{-3b\ell/4}\). Thus on the contour at \(b/2\) and for sufficiently small tilt both lists inside continue to have just these \(r\) positions, with reciprocal arguments of absolute value less than \(\pi/(2q)\). By (3634) they coincide there as multisets. Now take \(L/q=n\ell\) with \(n=1\bmod q\), available by adjusting \(\ell\) in the fixed interval for large \(L\). Then \(n\theta=\theta\bmod1\) as required for the first trace. The logarithmic derivatives give (3633) with rate \(b/(2q)\). \(\square\)
+
+## 1061. An error smaller than any fixed spectral weight
+
+**PROVED • Lemma 1741.** Given any \(A<\infty\), for each discrepancy in (3632) there are \(P,c_1>0\) such that for all sufficiently large real \(t\), \(|x|\le A t\) and \(L\ge t^{P+2}\),
+\[
+                   |H(t,L,x)|\le C\exp(-c_1 L/t^P).              \tag{3635}
+\]
+No lower bound on \(x_T\) in (3633) as \(T\) increases is needed.
+
+*Proof.* Use the following elementary version of propagation. For a subharmonic function bounded above by \(B\ge0\) on a fixed connected open set and at most \(-D\le0\) on an interior nondegenerate real segment, its supremum on a prescribed interior compact set is at most \(B-\lambda D\), \(\lambda>0\) depending only on the geometry. For example apply the half-disk comparison of Lemma 887's application in §482 to the excess over \(B\), with a continuous boundary function on the diameter, and use area means along a finite chain of overlapping disks to reach the compact set. This also proves the assertion for logarithms with zeros.
+
+First hold \(x\) real, \(|x|\le x_T\), and propagate in \(t\). By (3628), (3631) both discrepancies are holomorphic there in complex time and satisfy
+\[
+       \log(|H|/C_0)\le C_1 L e^{-c_0 {\rm Re}\, t}
+\]
+when \({\rm Re}\,t\ge T/2,\ {\rm Re}\,t\le L/(2q^2)\), with \(q=1\) on the first line. Use the straight trace to bound each power sum and the fixed degree for the polynomial. All constants here are independent of large \(T\).
+
+Let \(T_i=2^i T\). Propagate from \([T_i,2T_i]\) to \([2T_i,4T_i]\) in a fixed scaled neighborhood, say \(T_i/2<{\rm Re}\,t<5T_i,\ |{\rm Im}\,t|<3T_i\). A negative bound \(-a_i L\) on the first segment gives a negative bound with coefficient
+\[
+                      a_{i+1}=\lambda a_i-C_1 e^{-c_0 T_i/2}
+\]
+on the next, with fixed \(0<\lambda<1\). Begin with \(a_0=a/2\) from (3633) at sufficiently large \(L\). Choose \(T\) once so large that \(\sum_{i\ge0}\lambda^{-i-1} C_1 e^{-c_0 T_i/2}<a_0/2\). This controls every step as far as needed at \(L\gg t\). We obtain a bound \(-c_2 L/t^{P_1}\), \(P_1<\infty\), on the original small \(x\) interval for all large \(t\).
+
+For real \(t\), (1892) applied to the individual terms in (3632) gives on \(|{\rm Im}\,x|\le \eta t\)
+\[
+             \log(|H|/C_0)\le C_2 L e^{-c_3 t}                    \tag{3636}
+\]
+at \(L\) above a fixed large multiple of \(t\), for some \(\eta,c_3>0\). Increase \(C_0\) from the start if necessary. Indeed the effective times are still at least half the real times. The extra logarithms from \(d\) in (1892), and restoring the leading powers, are bounded by \(C t e^{-c L}\) for some \(c>0\). The real shift \(lL/q\) costs nothing. All constants here are for fixed \(q\) or \(j\).
+
+Propagate from \([-u,u]\) to \([-2u,2u]\) in \(|x|<3u\), starting with \(u=x_T>0\) fixed, up to \(u\) comparable to \(\eta t/4\). This uses \(O(1+\log t)\) steps with a fixed factor \(\lambda'>0\) and error at most the right side of (3636) at each step. One final propagation in the scaled strip reaches \([-At,At]\) with a constant depending on \(A\). Thus the total loss of the negative coefficient is at worst a power of \(t\), and the positive errors are exponentially small in \(t\) times \(L\). This proves (3635), taking \(P\) larger as needed. \(\square\)
+
+**ARGUED • point of the order of continuation.** Starting with a tilt neighborhood at a growing \(t\) would have required quantitative separation estimates for a many-variable determinant. The iteration in the first variable needs only a fixed compact interval at the start, because its upper bound above zero *decreases* on the later intervals.
+
+## 1062. Squaring the low roots before linearizing the trace
+
+**PROVED • Lemma 1742.** Fix \(A<\infty\), an integer \(j\ge1\) and \(0<c<\gamma\). There is a finite \(K\) such that for all large \(t\), \(t^K\le L\le e^{ct}\), \(|x|\le A t\),
+\[
+ \begin{split}
+  |F(t,L,x)-r|&\le C L e^{-ct},\\
+  |F(t,jL,x)-r-j(F(t,L,x)-r)|&\le C L^2 e^{-2ct}.
+ \end{split}                                                       \tag{3637}
+\]
+
+*Proof.* Use (3635) with indices \(2,4,\ldots,2r\) and \(j\), taking the largest necessary \(P\), then \(K\) sufficiently large. At each \(S=2^n L\le e^{ct}\) form the formal multiset \(Z_S\) of \(r\) complex roots specified by the \(r\) powers \(F(t,hS,x)\). By (3631) with \(c'>c\) below \(\gamma\) these powers tend uniformly to \(r\), so all the roots are in \(|z-1|<1/10\) eventually. Indeed the monic polynomial tends to \((z-1)^r\) by the coefficient formula.
+
+Between successive such \(S,2S\), the power sums of the squared roots of \(Z_S\) differ from those of \(Z_{2S}\) by at most \(C e^{-c_1 S/t^P}\) through degree \(r\). This is just the first line of (3632) estimated in (3635). The same bound holds for the coefficient differences on this bounded range. Thus for each \(z\in Z_S\) some \(w\in Z_{2S}\) satisfies
+\[
+                          |z^2-w|\le C e^{-c_1 S/(r t^P)} .
+\]
+Evaluate the second monic polynomial at \(z^2\) and take the \(r\)-th root of the product bound. On these disks the principal logarithm of \(z^2\) equals twice that of \(z\). Hence the maximum absolute logarithm at \(S\) is at most half the next maximum plus this last error times a constant. Iterate up to the last \(2^n L\le e^{ct}\), where a constant bound suffices. This gives
+\[
+                 \max_{z\in Z_L}|\log z|\le C L e^{-ct}.
+\]
+Here the sum of the propagated errors is bounded by \(C e^{-c_1 L/(r t^P)}\), negligible even against \(e^{-2ct}\). The first bound in (3637) follows, and the second follows from \(z^j-1-j(z-1)=O_j(|z-1|^2)\) and (3635). \(\square\)
+
+**ARGUED • feature.** There is no loss in the threshold from a large \(r\). Taking a root directly in the small heat error at the initial length would generally cost a factor \(r\) in its exponent. The only such loss above occurs on the error proportional in its exponent to \(L/t^P\).
+
+## 1063. All the remaining displacements on the circle
+
+**PROVED • Lemma 1743.** Fix \(D<2\gamma\), \(D>0\). There are \(A,K,H<\infty\), \(K>4\), such that for all sufficiently large \(t\),
+\[
+ \begin{split}
+        &t^K\le L,\qquad H\log L\le t,\\
+        &A t\le |x|\le L/2\quad\Longrightarrow\quad
+                    |F(t,L,x)-r|\le C e^{-Dt}.                   \tag{3638}
+ \end{split}
+\]
+
+*Proof, the sampling points.* Fix \(0<c<\gamma\) with \(2c>D\). For any reduced \(l/q\) the basis change of Lemma 1740 at \(x=0\), read across the pure spatial displacement, gives
+\[
+                F(t,L,lL/q)=F(L/q,qt,h t),\qquad hl=1\bmod q      \tag{3639}
+\]
+up to a harmless reversal of the displacement. The normalization on both sides is identical. Take a large fixed \(J\ge3\), and use fractions with
+\[
+                       J\le q\le N=\lfloor L/(Jt)\rfloor .
+\]
+Both lengths on the right are at least \(Jt\), neither exceeds \(L\). Thus at these nodes the absolute difference from \(r\) is at most \(C L e^{-cJt}\) by (3631). This statement is uniform even at the largest denominators, since (3639) is an exact identity in the limit at every rational input.
+
+*Proof, the interpolation width.* By (1892) and (3631), \(F(t,L,x)-r\) is bounded by a constant in the strip \(|{\rm Im}\,x|\le \eta t\) for some fixed \(\eta>0\) and large enough \(H\). Use the same effective time argument as in (3636), now taking \(L\le e^{t/H}\) so that the resulting exponential is bounded. Set \(h_0=\eta/100\), reducing \(\eta\) to be less than one. Take \(n=\lceil M t\rceil\) with \(M\) a large fixed number. If either of the intervals
+\[
+      [x+h_0 t,x+2h_0t],\qquad [x-2h_0t,x-h_0 t]
+\]
+contains \(n\) such nodes separated by at least \(h_0t/(3n)\), the Lagrange estimate gives
+\[
+      |F(t,L,x)-r|\le C C_0^n L e^{-cJt}+ C (4h_0/\eta)^n .
+\]
+Indeed the absolute coefficient sum is at most \(C_0^n\) by the factorial denominators as in Lemma 891, with absolute \(C_0\), and Cauchy on radius \(\eta t/2\) bounds the divided difference remainder. Choose \(M\) first so the second exponent beats \(D\). Choose \(J\) next so the first does as well, taking \(H\ge1\). These choices need no dependence on \(K\).
+
+*Proof, geometry of the nodes.* Use all reduced fractions up to denominator \(N\), extended periodically and scaled by \(L\). Consecutive fractions with denominators \(q_1,q_2\) have distance \(L/(q_1 q_2)\), \(q_1+q_2>N\). For completeness the unscaled determinant is one by induction in \(N\) starting at denominator one. Between a pair with determinant one every intermediate reduced vector is a positive integer combination of the two vectors by integral inversion. Thus the first inserted vector is their sum, and the new determinants remain one. This also proves the sum condition. The gap in length units is therefore at most \(4Jt/\min(q_1,q_2)\) for large lengths.
+
+Take a fixed \(Q>J\) so large that \(4J/Q<h_0/4\), and then a fixed \(R_0\) large enough that \(4J/R_0<h_0/(20(M+1))\). In \([x-10Jt,x+10Jt]\) there can be at most one reduced node with denominator \(\le R_0 t\), since distinct ones have spacing at least \(L/(R_0t)^2\gg t\). For the moment suppose none there has denominator \(\le Q\). If there is an exceptional node of denominator \(\le R_0 t\), choose the interpolation interval on the side opposite it relative to \(x\). Otherwise choose either. Every gap touching the chosen interval has both endpoints inside the large interval by the crude \(4Jt\) bound. A gap incident to the exceptional node would be shorter than \(h_0t/4\), so cannot reach the chosen interval. Every touching gap is therefore shorter than \(h_0/(20(M+1))\). Taking the nearest nodes to the midpoints of \(n\) equal subdivisions gives the required separation and denominators, and proves (3638) in this case.
+
+*Proof, small denominators.* Choose \(A>10J+1\) to remove denominator one. If there is a node \(lL/q\) with \(2\le q\le Q\) at distance \(|s|\le10Jt\), use the second discrepancy in (3632) with shift \(s\) and (3635). This leaves \(F(qt,L/q,qs)\), which differs from \(r\) by at most \(C L e^{-c q t}\) by (3631). Take \(H\) also so large that \(2c-1/H>D\). The continuation errors beat this estimate for a sufficiently large fixed \(K\), since the list of needed rational classes modulo one is finite. This proves the assertion. \(\square\)
+
+**ARGUED • comparison with the earlier displacement bound.** The range (1899) stops before the rational neighborhoods in the middle of the circle. Here even the integral over the *whole complement* of the short interval, divided by the circle length, can be made smaller than the heat of an individual state at any fixed energy below \(2\gamma\). This will be needed for resolving exact momentum labels.
+
+## 1064. Sampling a momentum at two different lengths
+
+Let \({\cal P}_L=(2\pi/L)\mathbb Z\), and define
+\[
+       \sigma_{L,p}=\sum_{j>r:\ p_j(L)=p}\delta_{E_j(L)}
+                          \qquad(p\in{\cal P}_L) .                \tag{3640}
+\]
+It is an integer counting measure on the ordinary list, with all transverse multiplicities included. Use the shorthand \(\sigma(f)\) for integration. For one fixed \(A\) put
+\[
+       W_L(t,p)=\frac1L\int_{-At}^{At}
+                (F(t,L,x)-r)e^{-ipx}\,dx.                        \tag{3641}
+\]
+
+**PROVED • Theorem 1744.** Fix any \(0<D<2\gamma\) and any positive integer \(j\). There are finite \(A,K,H\) such that for large \(L\) and \(H\log L\le t\le L^{1/K}\),
+\[
+ \begin{split}
+ \sup_{p\in{\cal P}_L}
+          |W_L(t,p)-\sigma_{L,p}(e^{-tE})|&\le C e^{-Dt},\\
+ \sup_{p\in\mathbb R}|W_L(t,p)-W_{jL}(t,p)|&\le C_j e^{-Dt}.        \tag{3642}
+ \end{split}
+\]
+The first assertion holds also at \(jL\) for the same range of times. Each \(W_L(t,\cdot)\) is a bounded continuous function with Fourier support in \([-At,At]\). The same \(A\) can be used for all fixed \(j\), with the other constants allowed to depend on \(j\).
+
+*Proof.* Integrate first over the entire circle. The constant at zero label from the band differs from \(r\) by \(O(t e^{-cL})\), with all its labels zero by (3630). Removing the factor \(e^{t d(L)}\) on the rest costs at most this same error by (3631), choosing \(H\) large. Use Lemma 1743 at a strictly larger exponent than \(D\) to remove the complement of \([-At,At]\) at both lengths, increasing \(H,K\) as needed. This proves the first estimate. In that interval use (3637) with \(2c>D\), divide by length and integrate. The cost \(C_j t L e^{-2ct}\) is small enough after increasing \(H\). This comparison applies to every real \(p\). The Fourier assertion follows from the definition. \(\square\)
+
+**ARGUED • cautions about inversion.** This is a comparison at late times. Pointwise Laplace uniqueness for a fixed infinite-volume law would not suffice to invert it at the stated precision. Also, matching the same nonzero physical momentum through a succession of halvings can fail already at the first step. I will bound integer multiplicities using (3641) as a continuous interpolant. Its frequency cutoff is only linear in \(t\), even if approximating an energy test will require exponentially large linear combination coefficients.
+
+## 1065. An integer count from late heat
+
+Fix
+\[
+                0<E_0<b<B<D<2\gamma .
+\]
+For all sufficiently large \(L\) the measures (3640) are supported above \(E_0\). Write \(u(E)=e^{-\tau(E-E_0)}\), with \(\tau>0\) large and fixed, \(\rho=u(B)>0\). Let \(f\) be any bounded function on \([E_0,\infty)\) vanishing above \(B\), of norm at most one. Use
+\[
+       V_{n,f}(E)=\sum_{h=1}^n {n\choose h}u(E)^h(1-u(E))^{n-h}
+                      f\big(E_0-\tau^{-1}\log(h/n)\big) .        \tag{3643}
+\]
+Use \(V_{n,[U]}\) to mean the choice \(f={\bf1}_{[E_0,U]}\). For \(W_L[n,f]\) use (3643) expanded in exponentials \(e^{-\tau h E}\) and replace these by the functions \(W_L(\tau h,\cdot)\), with the coefficients unchanged.
+
+**PROVED • Lemma 1745.** For each fixed positive integer \(j\), there are \(a,\epsilon>0\) such that for all sufficiently large \(L\) and
+\[
+                 (\log L)^6\le n\le L^\epsilon
+\]
+the following bounds hold:
+\[
+ \begin{split}
+   \sup_{p\in{\cal P}_L}
+     |W_L[n,f](p)-\sigma_{L,p}(V_{n,f})|&\le C e^{-a n},\\
+   \sup_{p\in\mathbb R}|W_{jL}[n,f](p)-W_L[n,f](p)|&\le C_j e^{-a n}.
+ \end{split}                                                       \tag{3644}
+\]
+Again the first holds also at \(jL\). For \(E_0\le U\le B,\ 0<\delta\le1\), write \(N_{L,p}(U)=\sigma_{L,p}([E_0,U])\), zero for \(U<E_0\). Then
+\[
+ N_{L,p}(U-\delta)-C L^C e^{-a n\delta^2}
+ \ \le\ \sigma_{L,p}(V_{n,[U]})\
+ \le\ N_{L,p}(U+\delta)+C L^C e^{-a n\delta^2}.                   \tag{3645}
+\]
+
+*Proof.* Put \(v=u(D)\). The sum of absolute coefficients after expansion in (3643) weighted by the corresponding \(e^{-\tau h D}\) is at most
+\[
+ \sum_{h\ge\rho n}{n\choose h}v^h(1+v)^{n-h}
+             \le e^{nv}\sum_{h\ge\rho n}(e v/\rho)^h
+             \le C e^{-a n}.
+\]
+In the middle expression \(h\) indexes the original binomial summands. Choose \(\tau\) so \(v/\rho=e^{-\tau(D-B)}\) is sufficiently small. Every exponential actually used has time between \(\rho n\tau\) and \(n\tau\), so (3642) gives (3644) with sufficiently small \(\epsilon\).
+
+At real energy the expression is a binomial expectation. The probability of a deviation of \(h/n\) by at least \(s\) from \(u\) is at most \(2e^{-2ns^2}\). Indeed the second derivative of the log moment generating function for one Bernoulli variable is the variance of a tilted Bernoulli, at most \(1/4\). Taylor's formula and the exponential Markov inequality on either side give the bound. The separation in \(u\) at an energy distance \(\delta\) from \(U\) on either side is at least \(c\delta\) for a common \(c>0\). This gives the claimed errors per term up to any fixed energy \(B_1>B\). By (3631) the heat on the whole section at \(H_1\log L\) is bounded for some \(H_1\). Thus the cost through \(B_1\) is at most \(C L^{H_1 B_1}\) times the error. Beyond \(B_1\) use
+\[
+            |V_{n,f}(E)|\le 2^n e^{-\tau\rho n(E-E_0)} .
+\]
+Taking \(B_1\) sufficiently large gives an upper bound \(e^{-a n} e^{-H_1 E\log L}\) there for the indicated range of \(n\), with a possibly smaller \(a\). This proves (3645). The same tail bound applies to every \(f\) above. \(\square\)
+
+**PROVED • Theorem 1746.** For every \(B'<2\gamma\) there is a finite \(C_{B'}\) such that
+\[
+                \sup_{p\in{\cal P}_L} N_{L,p}(B')\le C_{B'}
+                      \qquad(L\text{ sufficiently large}).       \tag{3646}
+\]
+In particular the bound is on the **unweighted number** including degeneracies, uniform over every exact physical momentum on the section, at fixed spectators.
+
+*Proof.* Choose \(B'<B<D<2\gamma\) as above, increasing \(B'\) into \((b,B)\) if necessary. Use \(j=2\). A bounded function \(g=W_L[n,f]\) has
+\[
+ \|g'\|_\infty\le C n\|g\|_\infty,\qquad
+ \|g\|_\infty\le(1+C'n/L)\sup_{p\in{\cal P}_L}|g(p)|              \tag{3647}
+\]
+when \(n/L\) is sufficiently small. Indeed convolve with a Schwartz function dilated to frequency scale \(n\), whose Fourier transform is one on a neighborhood of \([-A\tau n,A\tau n]\). This leaves \(g\) unchanged by (3641) and the derivative has \(L^1\) norm \(C n\). Use the nearest grid point and absorb the derivative error. This step does not sum the absolute coefficients of the exponential test.
+
+Put \(n=\lceil(\log L)^7\rceil\), \(\delta=(\log L)^{-2}\), and write \(N_L=\sup_p N_{L,p}\) on the grid. For any \(B'\le U\le B-2\delta\), take the test with threshold \(U+\delta\). By (3645), (3644) from \(2L\) to \(L\), (3647) and (3645) again,
+\[
+                 N_{2L}(U)\le (1+C n/L)N_L(U+2\delta)+L^{-2}
+\]
+for all large \(L\). All errors with factor \(L^C\) are small enough since \(n\delta^2\ge(\log L)^3\). Iterate down by halving, ending at \(L_*\le L_{\rm end}<2L_*\) with \(L_*\) fixed sufficiently large. The sum of the \(2\delta\)'s is \(O(1/\log L_*)<B-B'\), and both the product of the prefactors and the sum of errors are bounded. On the final fixed compact interval the unshifted heat at one time bounds all these counts, uniformly by (1082). This proves (3646). \(\square\)
+
+## 1066. A common continuum of momentum grids
+
+For \(b<U<2\gamma\), cap the successive atoms of \(\sigma_{L,p}\), in increasing order and counting multiplicities, at \(U\), using \(U\) also at any missing positions. Denote these numbers by \(e^U_{h,L}(p)\), \(h\ge1\).
+
+**PROVED • Lemma 1747.** There are continuous functions \(e_h^U(p)\) on \(\mathbb R\) and \(\beta>0\) such that
+\[
+          \sup_{p\in{\cal P}_L,\ h\ge1}
+               |e^U_{h,L}(p)-e_h^U(p)|\le C L^{-\beta}.           \tag{3648}
+\]
+They are constant \(U\) at large \(|p|\) and at large \(h\), even in \(p\), and compatible on lowering the cap.
+
+*Proof.* In (3644) choose \(B>U\), leaving room also for (3646) through some \(B'>B\) below \(2\gamma\). For \(j\) fixed, take \(n=\lfloor L^\theta\rfloor\) with \(0<\theta<\min(\epsilon,1/2)\) and \(\delta=n^{-1/4}\). For each test with threshold \(u\in[E_0,U+\delta]\), (3645) and (3646) give a common bound at the grid points for the interpolant, hence everywhere by (3647), with derivative at most \(C n\). For \(p\in{\cal P}_L,\ p'\in{\cal P}_{jL}\), \(|p-p'|\le20/L\), (3644) shows that the interpolants at these two points differ by \(o(1)\), uniformly. The same is true within either grid.
+
+Using (3645) in both directions with \(u=v+\delta\) yields
+\[
+              N_{L,p}(v)\le N_{jL,p'}(v+2\delta),
+          \qquad N_{jL,p'}(v)\le N_{L,p}(v+2\delta)
+                         \quad(E_0\le v\le U).
+\]
+Here a uniform additive error less than one disappears by integrality. Thus all capped ordered energies at these nearby points differ by at most \(2\delta\), with the same conclusion within one grid. Interpolate the capped lists linearly between grid points, using \(g_{h,L}\) for these continuous functions. Any two endpoints used at the same \(p\) satisfy the preceding distance condition. By (1889) the functions are constant \(U\) outside a common compact range, and (3646) gives this constancy for large \(h\).
+
+Now \(g_{h,2^n L}\) has a uniform limit as \(n\to\infty\), with error at most \(C L^{-\beta}\) already at its first term, by the summable cost for \(j=2\), taking \(\beta=\theta/4\) for that comparison. The limit is continuous also in the starting \(L\) on the sufficiently large half-line. Each interpolant is so by Theorem 524 in each integer label, (3630) for removing the first \(r\) at zero, and the agreement at adjacent interpolation endpoints. The series of errors is locally uniform. The limit is unchanged on multiplying the starting length by **any** fixed positive integer \(j\), by the comparison above with its own \(\theta>0\). By applying this at both starting lengths with rational ratio, then using continuity, the limit is independent of the starting length. This is (3648). Evenness follows by reflection, and compatibility follows by taking limits on approximating grids, since the caps compose at every actual point. \(\square\)
+
+**PROVED • limiting lists.** We can therefore define a locally finite multiset \(\mathcal E(p)\) below \(2\gamma\) for each \(p\in\mathbb R\), with lower endpoint at least \(b\), by using the entries strictly below each cap. The lowest value \(b\) occurs at some finite \(p\), by (3629), (1889), compactness and (3648). The number below any fixed smaller threshold is uniformly bounded in \(p\). Here and below no convergence at \(2\gamma\) itself is asserted.
+
+## 1067. Analytic dispersions and stretched exponential accuracy
+
+**PROVED • Theorem 1748.** At any real \(p_0\), take a level \(U\) strictly between \(b\) and \(2\gamma\) absent from \(\mathcal E(p_0)\). On some neighborhood of \(p_0\) the whole multiset below \(U\) is given by finitely many real analytic functions, including multiplicities. There are \(a,\theta>0\) such that for all sufficiently large \(L\), on the momentum grid in a smaller neighborhood the number of occurrences above the band and below \(U\) is exactly this number and their ordered energy errors are at most
+\[
+                            C e^{-a L^\theta}.                    \tag{3649}
+\]
+Thus the assertion includes the continuum of lengths and also neighborhoods of crossings. It concerns the ordinary transfer before restriction to the local Hilbert space.
+
+*Proof, power sums separated in energy.* By (3648) with a higher cap and (3646), on a fixed open interval about \(p_0\) the count is constant, say \(m\), and a fixed collar of \(U\) is free of entries of both the limit and all sufficiently large grids. This proves the count claim. Assume \(m>0\). Use the tests of Lemma 1745 at threshold \(U\), with \(B>U\). For \(1\le l\le m\) multiply \(V_{n,[U]}\) by \(u(E)^l\) in the exponential expansion. Denote the resulting interpolant by \(G_{L,n,l}\). In (3644) the times used are increased by \(l\tau\) and the additional absolute coefficient factor is \(e^{l\tau E_0}\). Thus (3644) holds unchanged in form with these interpolants and tests, decreasing \(\epsilon\) as needed. The global real bound is \(C\) by (3645)–(3647), since \(u^l\le1\) on the support and a slightly higher fixed threshold still has bounded counts. Their Fourier supports lie in \([-C n,C n]\).
+
+At grid points of the interval we have
+\[
+        G_{L,n,l}(p)=\sum_{i=1}^m u(e_{i,L}(p))^l
+                                 +O(e^{-a n}),                   \tag{3650}
+\]
+where the energies are uncapped. Indeed use the binomial error of (3645) outside the fixed collar and the same high-energy tail, absorbing \(L^C\) by \(n\ge(\log L)^6\). At integer \(n_L=\lfloor L^\theta\rfloor\), \(0<\theta<\min(\epsilon,1/2)\), compare \(G_{L,n_L,l}\) and \(G_{2L,n_{2L},l}\) at points of the \(L\)-grid in this interval. Use (3644) at \(n_L\) and (3650) twice at \(2L\). They differ by \(O(e^{-a n_L})\).
+
+*Proof, from the grid to a complex disk.* The bound just obtained holds with a smaller exponent on any compact subinterval, including between grid points. To see this choose \(k=\lfloor c n_L\rfloor\) consecutive points starting at the point just to the right, all within the larger interval. The Lagrange cost is at most \(C_0^k\) as in (3638). By repeated convolution as in (3647) the real derivative of order \(k\) is bounded by \(C(C_1 n_L)^k\) on both functions. The interpolation remainder is at most \(C(C_1 n_L)^k(2\pi k/L)^k/k!\), hence bounded by \(C(C_2 n_L/L)^k\). Take \(c\) sufficiently small. The same derivative bounds at every order give a bound \(C\exp(C_1 n_L |{\rm Im}\,p|)\) in the complex plane by Taylor expansion, increasing \(C_1\) for the doubled length. Apply the subharmonic propagation used in Lemma 1741 in a small disk centered at \(p_0\), from a real diameter subinterval to a smaller disk. The geometry is fixed under scaling. Choose the disk so small that the positive coefficient \(C_1\) times its radius is less than half the propagated negative coefficient. We obtain a bound \(C e^{-a' n_L}\) there on this difference.
+
+Summing over doublings now gives holomorphic limits with the same error order. The limits on the real subinterval are the power sums of \(u\) on \(\mathcal E(p)\) below \(U\), by (3648), (3650), (3647) and the nearest grid point at distance \(O(1/L)\). Thus they are independent of the starting length, including in the disk by uniqueness. The elementary coefficients of the monic polynomial of degree \(m\) have the same estimates. To obtain ordered closeness of the real roots at a grid point with multiplicities, join the two coefficient lists by a line segment. All roots stay bounded, and evaluating the limiting polynomial at any root on the segment shows that it lies in a disk of radius \(C e^{-a' n_L/m}\) about one of the limiting roots. In each connected component of the union of the disks the multiplicity is preserved by continuity or the argument principle. Each component has diameter at most \(2m\) times the radius. Taking the real logarithm to return to energies preserves this bound up to a constant since \(u(U)>0\). This proves (3649).
+
+*Proof, real analytic selection.* Here is the local one-parameter argument for the limiting polynomial. Split distinct root clusters by small contours, using logarithmic derivatives to give monic factors with analytic coefficients. In a cluster of degree \(d_1>1\) with one common value at \(p_0\), subtract its analytic mean from all the roots. The sum of the real squares of these centered roots is analytic on the real axis. If identically zero, the cluster equals its mean. Otherwise its first nonzero order is \(2s\) even, with positive coefficient. Every real centered root is \(O(|p-p_0|^s)\), so the \(h\)-th elementary coefficient is divisible analytically by \((p-p_0)^{sh}\). Divide the roots by \((p-p_0)^s\) using these coefficients. The new polynomial still has only real roots at \(p_0\) by continuity, and they have zero sum but positive sum of squares. Thus they split into smaller clusters. Induction on degree, undoing the scaling and the shifts, proves the assertion. Apply the real logarithm on the positive values. \(\square\)
+
+## 1068. What this forces in the space of local fields
+
+**PROVED from the cited construction • Theorem 1749.** Under (3629) use an ordinary local cylinder of Theorem 1183 and Lemma 1282 on the same matched choice, opening the spatial section after the time direction as in Lemma 1184. On its **positive-energy** space, in the two open directions,
+\[
+ \begin{split}
+   (E,p)\in\operatorname{supp}(H,P),\quad E<2\gamma
+       &\ \Longrightarrow\ E\in\mathcal E(p),\\
+   \operatorname{spec}\sqrt{H^2-P^2}\ \cap\ (0,2\gamma)
+       &\ \subset\ \mathcal E(0)\ \subset\ [b,2\gamma).
+ \end{split}                                                       \tag{3651}
+\]
+Here joint support means support of the joint spectral projections. The positive-energy space has no null or zero-mass branch. Every mass strictly below \(2\gamma\) that occurs gives a genuine spectral projection onto a whole relativistic mass hyperbola. These masses form a finite set on any closed subinterval below \(2\gamma\), including at the lower edge \(b\).
+
+*Proof.* At fixed large \(L\), in the ordinary extraction of Theorem 1183 we may use the integer labels of (1082). Choose the eigenbases in joint energies and momenta at the meshes, then extract the bounded energy groups with their labels, using (1082) and its convergence. Translation by any fixed distance in the 3-direction acts on each such group in the limit by the actual characters \(e^{ixp_j}\). Indeed one uses the translated stencils at the grid positions, which give that covariance before passing to the limit. The bounded-energy matrix elements converge as in item 1 of Theorem 1183. Fixed Euclidean clearances remove the tails for products. The matrix extraction can always be extended this way from a converging ground table, since the normalized ground trace has no prescribed choice of basis. This reasoning needs just the successive sections in an opening.
+
+For clarity take Euclidean words with strictly positive ordered times, their linear combinations, and a positive additional time displacement \(s\) and spatial translation \(x\) of the ket relative to the reflected bra. The resulting correlations, including at \(s=0\) by the existing clearance, are integrals of \(e^{-sE+ixp}\) against finite complex measures, positive on the diagonal. At finite \(L\) use the operator \(V\) through the word, padded at time zero, acting on the ground projection as in Theorem 1183. For example the measures on the diagonal are the squared matrix elements of \(V\) from each normalized ground vector to the list, averaged over the ground. The ground list has momentum zero by (3630). The choice of sign for the translation can equivalently reverse \(p\) everywhere. The absolute bounds are uniform in \(L\) for each fixed word, by the padded operator bounds.
+
+These measures converge weakly on the opening, by convergence of the correlations and the spectral theorem for the reconstructed semigroup and translations. In detail the energies are tight on the diagonal by continuity at \(s=0\) of the limiting Laplace transform, and the momenta are tight by (1889). A subsequential weak limit is determined by the transforms for all nonnegative \(s\) and all \(x\) by Fourier uniqueness and polynomial approximation in \(e^{-E}\). Use polarization for the cross terms. The same argument applies to the average over the whole band with its energies taken as zero on the external legs in the limit, using a square periodic reading as made precise below.
+
+The first \(r\) positions can contribute only at the origin. Every possible positive limit point with energy below \(2\gamma\) is on (3648), using a slightly higher cap. Thus the same holds for the joint support on every word vector, hence on the cyclic space by density. In particular there is no positive energy below \(b\). The connected \(1+1\) Poincaré covariance and sharp cone in Theorem 1183 imply that the joint support is invariant under boosts. A nonzero null vector would give support at arbitrarily small positive energies. A timelike one gives support at its rest energy at momentum zero. Passing to possible limits of invariant masses does not require boundedness of the initial momenta, since each timelike point can first be moved to rest. Use local finiteness of \(\mathcal E(0)\) for the second inclusion and isolation. The spectral theorem gives a nonzero projection at every isolated spectral mass. This proves (3651), with the possible origin belonging only to the vacuum space. \(\square\)
+
+**ARGUED • significance and a limitation.** The full trace has supplied the upper bound on available channels. Actual relativistic dispersion here follows from the local cylinder's two-dimensional symmetry. The reasoning does not assign that symmetry to the full list, or assert that every analytic branch on the full list can be created by a local operator.
+
+## 1069. Matrix ranks on individual hyperbolas
+
+**ARGUED • issue.** A bound on the rank at a grid momentum need not survive weak convergence with changing grids. The spectral measure at each point can use a different one-dimensional subspace, for example. I will obtain convergence at individual momenta by reading the same square across a spatial separation. When \(r>1\) the relevant state for that comparison is a mixture.
+
+**PROVED • Lemma 1750.** In Theorem 1749 use any finite family of Euclidean words \(A_i\) as in its proof, taking the spatial coordinates in direction 3 distinct within each word. Denote their padded matrices by \(V_i\), oriented so that the resulting vectors are \(V_i\) applied to the ground vectors. We may keep a further fixed strictly positive clearance at the output of all \(V_i\). For the joint resolution \(P_L(dE,dp)\) and the projection \(R_L\) on the coalescing band use the matrix measure
+\[
+     d\Sigma_{L,ij}=\frac1r
+                {\rm Tr}\big(R_L V_i^* P_L(dE,dp) V_j R_L\big).   \tag{3652}
+\]
+It has bounded total diagonal masses. On a subsequence it has weak limit \(\Sigma\), dominating \(1/r\) times the matrix measure on the corresponding local vectors. Away from \(p=0\) this limit has the form
+\[
+       d\Sigma=\Sigma_p(dE)\,\frac{dp}{2\pi},\qquad
+       L\,\Sigma_L(dE,\{p_L\})\ \longrightarrow\ \Sigma_p(dE)
+                       \quad(p_L\to p\ne0,\ p_L\in{\cal P}_L)     \tag{3653}
+\]
+weakly, with \(\Sigma_p\) weakly continuous in \(p\ne0\).
+
+*Proof.* All external states have zero momentum. The uniform bounds follow by the fixed clearances and the operator bounds of Theorem 1183. In particular if the last free padding is \(h>0\) we can remove \(h/2\) of it, obtaining the measures multiplied by \(e^{h E}\), still with bounded total diagonal masses. This and (1889) give weak compactness. The trace from the actual ground, with its own normalization, is dominated in positive matrix order by \(r\) times (3652), as \(R_L\) includes the full fixed-section ground. Apply the weak convergence of that ground reading proved above.
+
+Fix \(s\ge0\) for the time displacement. Write \(K_L(s,x)\) for the transform with \(e^{-s E+i p x}\) of (3652). On each fixed compact \(s\)-range there is a matrix \(c_L(s)\), independent of \(x\), with
+\[
+         |K_L(s,x)-c_L(s)|\le C e^{-c |x|}
+                            \qquad (|x|\le L/2) .                 \tag{3654}
+\]
+For this estimate use the ordinary periodic reading on the square \(L,L\) with the reflected first word and translated second one. Use the same mesh limit at this fixed \(L\), with shifted positions in the limit. In time the complementary free interval has length \(L-O(1)\). Its transfer differs in trace norm from \(R_L\) by \(O(e^{-cL})\), since the first \(r\) energies satisfy (3630) and (2438) applies above them. The division is by \(r+O(e^{-cL})\) by the same argument. Moving each whole word by its required displacement uses ordinary unitary translation and its conjugate on the two ends, and the external momenta vanish. Thus the periodic result equals \(K_L(s,x)+O(e^{-cL})\). If the word widths are different, take the corresponding complementary free interval separately for each pair.
+
+Now read the same square in the 3-direction, using the positive separation \(x\bmod L\) up to a fixed choice of origins for the two words. When \(|x|\) exceeds a fixed constant the marked intervals are disjoint, of bounded widths with bounded transfer norms, since the coordinates within a word are distinct in this reading. The location in the other open direction is immaterial to these bounds. The longer free interval has length at least \(L/2-O(1)\), so again it can be replaced by the band projection with trace-norm error \(O(e^{-cL})\). The other interval can be replaced by that projection with **operator** error \(O(e^{-c|x|})\) by the gap above it and (3630). The resulting trace with the two projections divided by \(r\) is independent of \(x\), including across the choice of the longer interval by cyclicity. This is \(c_L(s)\). For bounded \(|x|\) use the uniform time-reading bound and the bound on the projected trace. This proves (3654). It applies as well with the output clearance shortened for all the words. These comparisons require the ordinary periodic table, with the possible compactification constants of Lemma 1282. In particular the same spatial estimate follows for genuine letters without replacing them by bounded approximants depending on the number of sites.
+
+On the weakly converging subsequence \(K_L(s,x)\) converges pointwise for fixed arguments. By (3654) any two subsequential limits of \(c_L(s)\) agree, by taking \(|x|\) arbitrarily large after the limit. For nonzero \(p_L\) on the grid, Fourier inversion therefore gives
+\[
+ L\int e^{-s E}\Sigma_L(dE,\{p_L\})
+       =\int_{-L/2}^{L/2} e^{-ip_Lx}(K_L(s,x)-c_L(s))\,dx
+                 \ \longrightarrow\
+       \int_{\mathbb R}e^{-ipx}(K(s,x)-c(s))\,dx .                \tag{3655}
+\]
+The right side is continuous and convergence is uniform on compact momentum intervals avoiding zero. The shortened-clearance version bounds the \(e^{hE}\) moment on the left uniformly at \(s=0\), by the same integral estimate without requiring convergence there for the shortened words. Thus the limiting measures \(\Sigma_p\) exist by tightness and uniqueness, and are weakly continuous. Testing in \(p\) away from zero and summing the grid by Riemann sums proves (3653). \(\square\)
+
+**PROVED • Corollary 1751.** Write \(n_m\) for the multiplicity of \(m\in[b,2\gamma)\) on the list \(\mathcal E(0)\), including \(m=b\) when it occurs. On the local space the multiplicity of that massive particle representation of the connected two-dimensional Poincaré group is at most \(r n_m\).
+
+*Proof.* For \(0<|p|\) small isolate a cluster near \(m\) by a fixed energy interval with no list values near its two ends, using (3648). It has exactly \(n_m\) entries. At \(p_L\) the left measure in (3653) restricted to this interval has total matrix of rank at most \(r n_m\) by (3652). All eigenvalues of the time transfer counted there are outside the band, by (3630). Rank bounded by a given integer is closed for finite matrices. Thus the matrix density there for any finite family has rank at most \(r n_m\), and this remains true on further restriction to the hyperbola by positivity. Domination gives this rank bound for the matrix densities of the local vectors almost everywhere on that momentum interval.
+
+For detail on multiplicity, take a countable dense collection of these words and their finite linear combinations. The distinct-coordinate restriction is dense by the separated Euclidean continuity, and the spectral projections of this set on the mass in question are total there. On a momentum interval as above the direct integral may be formed by taking the positive Gram matrices of the densities of this countable set, quotienting pointwise by zero norm and completing. Multiplication by bounded Borel functions of momentum on the vectors yields the simple sections in this construction, with the same norms by integration. Hence the fiber dimension is at most \(r n_m\) almost everywhere. There is no singular part there by (3653). In rapidity \(\xi=\operatorname{arsinh}(p/m)\) all translations are implemented unitarily by boosts. Countably many translates cover the axis, giving absolute continuity and the same fiber bound throughout. Multiplicity is constant almost everywhere, since for each integer threshold its level set is invariant modulo null sets under all translations, hence null or conull by integrating over the translation parameter. Equivalently this is the multiplicity of the massive orbit with trivial connected little group in \(1+1\) dimensions. One can identify the translation action on the fibers with the usual shift by choosing a frame transported by boosts. To see this without a pointwise transport assumption, in any measurable orthonormal frame each boost followed by the inverse shift commutes with all scalar multipliers, hence is multiplication by a unitary matrix, as is seen by applying to constant unit vectors on bounded intervals. Jointly measurable versions follow by strong continuity and approximation with interval averages in the base variable. The two-point transport matrices then compose for almost every triple by the group law and Fubini. Fix a base rapidity for which this holds for almost every pair and use the transports from it as the new frame. This gives pure shifts first for almost every boost, then for all by strong continuity. \(\square\)
+
+RESULT: PROVED in the author’s argument under the stated inputs, the individual phase pressure bound (3612) and gap criterion (3615), the triangle criterion (3250), the shrinking-circle spectral results (2933), (3457), the trace bound (3528), and compulsory nonzero conformally covariant stress theories (3587), (3595)–(3604) in selected gapless limits under (3532). The compact results fail to control the ordinary four-dimensional infrared. The first missing step on the pressure route is exhibiting a qualifying low pressure in Yang–Mills. No full solution or independent verification.

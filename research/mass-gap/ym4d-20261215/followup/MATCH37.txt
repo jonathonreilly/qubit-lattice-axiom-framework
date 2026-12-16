@@ -1,0 +1,13 @@
+iid line   score 1/4 information per site 0.17328680 exp moment 1.07683428
+repeated-triple control exceeds iid second-moment estimate
+static case   q 13/384 weighted overlap 37/2304 unweighted times q 91/6912
+four reversible label laws   meet, reflected difference and KL tested
+labels  3   collision 3/8   diffuse excitation 1/128   atom excitation 1/64
+labels  9   collision 9/32   diffuse excitation 1/512   atom excitation 1/64
+labels 65   collision 65/256   diffuse excitation 1/4096   atom excitation 1/64
+unweighted collision drops from 1 to 5/9 for an invisible child
+L   8   sign overlap at 1 0.50775178   at L^3 0.99983227
+L  32   sign overlap at 1 0.50048804   at L^3 1.00000000
+L 128   sign overlap at 1 0.50003052   at L^3 1.00000000
+boundary overlap 301/480 screened 301/480 leaking 41/144
+forest uniform, cycle retained, finite entropy and excitation bound checked

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:31:43Z
+lease_until: 2026-12-16T22:33:25Z
 
 ## State of attack
+
+**AT37 and MP37.** Under GA30.5, local insertions have power-small average transitions out of an entire shrinking band, uniformly on arbitrary normalized inputs there after any wait. A spatially moving label in the time-invariant algebra must carry a positive entropy rate. Uniform weighted overlap between one slice and a future box would select a common nontrivial simple-vacuum phase. The actual finite bound pays for the independent cycles of the boundary and still vanishes. Next estimate the local overlap and log heat on the same matched sequence. No unconditional edge or independent review. [tensor37](../../../../../research/mass-gap/ym4d-20261215/followup/tensor37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensor37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR37.txt) · [match37](../../../../../research/mass-gap/ym4d-20261215/followup/match37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/match37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH37.txt)
 
 **TW37.** The actual normalized Wilson transfer loses at least c exp(−C n²√β) in every nontrivial center sector over order β^(1/4) steps for n≥β^(1/3), with no neutral gap premise. There is also a smaller-box version and an unweighted endpoint overlap estimate. A frozen reference layer permits an exact Haar change of variables even for a charged test of tiny support. Still exponentially weak in area. Next reduce the interior cost before taking endpoint entropy. Same-family working result. [twist37](../../../../../research/mass-gap/ym4d-20261215/followup/twist37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/twist37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TWIST37.txt)
 
@@ -406,6 +408,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SlowInputTransitions and ExcitedPhaseSelection under AT37 (1) and MP37 (4) respectively -> control the surviving projection below L^(−γ) and obtain a positive local weighted overlap after the cutoff limit. Check unconditioned uniqueness separately.
 
 - argued: SpreadTwist from TW37 (1) with RA37 -> integrate out interior fluctuations to lower the true cost seen at endpoints, then test the slowest surviving mode on the matched trajectory. Neutral vacuum and heat remain separate.
 

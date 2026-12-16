@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [local action calculation](followup/plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units.
+
 The [self-test](followup/qpair14.md) argues $\|Q_R\|_2\lesssim\Lambda^{-11/9}$ for $\Lambda^{3/4}\le R\le M\asymp\Lambda^{8/9}$ with $\lambda\ge\Lambda$ under a passing seed, allowing logs. It uses an unbounded multiplier in one integral.
 
 The [combined estimate](followup/power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](followup/color14.md) and a [second power audit](followup/sharp14.md). No endpoint, matching or existence assertion follows.

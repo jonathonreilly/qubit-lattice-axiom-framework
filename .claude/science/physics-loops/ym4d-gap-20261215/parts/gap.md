@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**One-plaquette spectral windows without the seed.** The [local action calculation](../../../../../research/mass-gap/ym4d-20261215/followup/plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units. Determine whether a renormalized smeared action can retain spectral weight on the matched scale. For the separate seed route, audit the large-seam Taylor loss and the proposed quarter-power pair gain in the preceding obligation.
+
 **A larger cutoff for smooth self-correlations.** The [self-test](../../../../../research/mass-gap/ym4d-20261215/followup/qpair14.md) argues $\|Q_R\|_2\lesssim\Lambda^{-11/9}$ for $\Lambda^{3/4}\le R\le M\asymp\Lambda^{8/9}$ with $\lambda\ge\Lambda$ under a passing seed, allowing logs. It uses an unbounded multiplier in one integral. Test the candidate $l=5/4+e$, $r=1+e/2$ by bounding the signed single transport to relative order $m^{-1/2}$ and centered pairs to $m^{-1/4}$, including derivatives and large-seam nonlinear remainders. The smooth estimate alone does not suffice.
 
 **Centered transport pairs and the 18/7 bound.** The [combined estimate](../../../../../research/mass-gap/ym4d-20261215/followup/power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](../../../../../research/mass-gap/ym4d-20261215/followup/color14.md) and a [second power audit](../../../../../research/mass-gap/ym4d-20261215/followup/sharp14.md). No endpoint, matching or existence assertion follows. Improve the smooth and signed single transport gains together, and test a directly measured local action tail on the unseeded cylinder.
@@ -116,6 +118,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: One-plaquette spectral windows without the seed under the hypotheses above. Determine whether a renormalized smeared action can retain spectral weight on the matched scale. For the separate seed route, audit the large-seam Taylor loss and the proposed quarter-power pair gain in the preceding obligation.
 
 - argued: A larger cutoff for smooth self-correlations under the hypotheses above. Test the candidate $l=5/4+e$, $r=1+e/2$ by bounding the signed single transport to relative order $m^{-1/2}$ and centered pairs to $m^{-1/4}$, including derivatives and large-seam nonlinear remainders. The smooth estimate alone does not suffice.
 

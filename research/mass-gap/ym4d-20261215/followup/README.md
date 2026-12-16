@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## One-plaquette spectral windows without the seed
+
+The [local action calculation](plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units. [Check](plaquette14.py) and [output](PLAQUETTE14.txt).
+
 ## A larger cutoff for smooth self-correlations
 
 The [self-test](qpair14.md) argues $\|Q_R\|_2\lesssim\Lambda^{-11/9}$ for $\Lambda^{3/4}\le R\le M\asymp\Lambda^{8/9}$ with $\lambda\ge\Lambda$ under a passing seed, allowing logs. It uses an unbounded multiplier in one integral. [Check](qpair14.py) and [output](QPAIR14.txt).

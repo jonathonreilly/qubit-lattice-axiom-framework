@@ -1,0 +1,2 @@
+root-aligned wrap commutation, invertible exterior map and static rate 37921/20000
+PS24 finite checks passed (not proof verification)

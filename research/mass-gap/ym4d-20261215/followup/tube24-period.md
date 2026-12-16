@@ -1,0 +1,44 @@
+# Uniform entire-period Haar surgery on the actual face-syndrome Perron block
+
+R24, 16 December 2026 UTC, same-lineage working derivation using VT23.1--6, MS21 marks, RC23 compression, TS24/SS24. The true largest eigenvalue of the fixed single-face syndrome D_0,f is suppressed exponentially by SS24.2; the following matching-in-scale lower bound is strictly above exp(-2beta) relative to A_G, now at the **actual stationary spectral radius**. This does not assume near-flatness at all times or a fixed-length tube. It still does not bound the thermal-minus-Perron collar difference.
+
+## PS24.1. Exterior-only common chart, including time wrap
+
+Use a fixed spatial rectangular patch containing a plaquette f, its four boundary links E_f and all incident spatial faces. For each slice on a complete time period P>=6, choose a spatial tree in that patch excluding the four boundary links (each excluded edge bypasses via z=1 as TS24.1). Choose one root v_* and tree-gauge all patch spatial links at each slice j, initially with root gauge 1. The chart depends only on links outside E_f. The actual hard mixed-temporal crossing signs c_j are flat in each crossing after MS21 sign absorption; on this contractible patch they have a vertex primitive xi_{j,v} in {+1,-1} with xi_{j,v_*}=1 and c_j(e)=xi_{j,v}xi_{j,w}. This can be found along the tree and is independent of all spatial link values. Multiply temporal gauge links at v in crossing j by xi_{j,v}; this represents the signed temporal plaquette weights as ordinary plaquette weights in the patch, with no need to remove a global spatial flat twist. It is a Haar-preserving change at fixed c_j (or simply use these signed links in the chart). Temporal gauge links may be explicitly included as in RC23.3.
+
+After spatial tree gauge, denote these temporal links by ġ_{j,v} (j to j+1). Let a_0=1, a_{j+1}=a_j ġ_{j,v_*} for j<P-1 and perform additional common gauge a_j on slice j. The spatial tree remains identity. The temporal links now tau_{j,v}=a_j ġ_{j,v} a_{j+1}^(-1), indices cyclic. Thus the root temporal links are identity for j<P-1, and the root wrap link is H=prod_{j=0}^{P-1} ġ_{j,v_*}. Choose an imaginary unit I_H parallel to Im H if Im H!=0 and a fixed imaginary unit otherwise. Since H∈SU(2), I_H commutes with H; this is a Borel choice, no smoothness assumption. Every a_j, H, I_H uses only the unchanged temporal and spatial tree links and c_j, all in the common exterior of the P*4 modified spatial links.
+
+A spatial chart with all local spatial plaquettes small (chord distance <=eps) has each patch spatial link within C eps of identity, by the fixed finite patch filling argument in TS24.1, unaffected by the common gauges a_j. If the temporal plaquettes of the tree edges in crossing j are small, the tree links there are I at both endpoints, so |tau_{j,v}-tau_{j,w}|<=eps along each tree edge. Hence all tau_{j,v} are within C eps of tau_{j,v_*}, uniformly in j, P, n; the bound depends only on this fixed spatial patch and **not** on P. Root commutation allows the same rotation axis on every slice, including the time wrap. This is not a four-dimensional tree gauge over a growing time interval with an accumulating chord error.
+
+## PS24.2. Exact normalized all-slice comparison and stationary Perron estimate
+
+Fix t with cos t=19/20, sin t>0, and set q=exp(t I_H). At each time slice j, read the robust decoder event B_j from TS24.1, using the complement of its four E_f links. If B_j fails, multiply the four spatial boundary link coordinates (directed along the positive circulation of f) by q on the left in the chart of PS24.1. If B_j holds, leave that slice unchanged. This is a measurable bijective conditional Haar-preserving map T on the complete path's spatial boundary links: the chart, axis and selected slice decisions are all functions of their common exterior, and stay fixed during the map. Its inverse multiplies by q^(-1) on the same chosen directed coordinates. On selected slices robustness guarantees all completions keep G=1; on skipped slices T is identity. Therefore the product decoded-zero path support is preserved in both directions. No rare event that must occur on every slice is imposed.
+
+Let W_P=prod_{j=0}^{P-1} exp[-2 beta Re U_f(j)], and Q_G,P the true unperturbed A_G path law with its own trace denominator. Changing variables gives the exact identity
+
+    E_Q W_P = E_Q exp[-beta Delta],
+    Delta = H(TU)-H(U)+2 sum_j Re U_f(j;TU),                 (PS24.1)
+
+where H(U) here denotes the ordinary entire signed Wilson action (the earlier capital H denoting the root holonomy was confined to PS24.1). c_j signs remain fixed, so changes in temporal action can be evaluated in the local chart. Thus log E_Q W_P >= -beta E_Q Delta by Jensen, without requiring simultaneous goodness in a long period.
+
+Define bad slice events as B_j or some spatial patch face on slice j not eps-small. Define bad crossing events as a non-small temporal tree plaquette in crossing j or either adjoining bad slice. Take eps=beta^(-1/4). In a good slice the transformed spatial central face is close to q^4 and the twelve other affected faces close to q or q^-1, so combining the central tube weight with the ordinary action difference costs at most
+
+    e_sp+C eps,
+    e_sp = 1+cos(4t)+12(1-cos t) = 37921/20000 = 1.89605.
+
+On a bad slice a uniform upper charge of 26 suffices (13 such signed action terms each in [0,2], subtract original nonnegative ordinary action). For a good crossing the corresponding spatial rotated link values at both endpoints approach the same fixed q (or q^-1 in the opposite directed edge convention), and all temporal links approach the common root temporal link. Root links commute with q also at the time wrap. Therefore all four affected temporal plaquettes lie within C eps of identity and their transformed action cost is <=C eps². On a bad crossing a bound of 8 suffices (4 faces). All other terms cancel exactly. These constants are uniform in P and volume.
+
+Write tau_P=P^(-1)log[Tr A^P/Tr A_G^P]. The actual simultaneous marks under Q_A,P from MS21.3 and TS24.1 imply that every specific event B_j has probability under Q_G,P at most tau_P+(e-1)p_16, and every failure of one spatial or temporal face mark at most tau_P+(e-1)p_eps (same nonnegative product expansion and Jensen as RC23.1 at exponent parameter 1). For temporal face marks this is the crossing translate argument of TS24.1. The bad-slice/crossing probability is then at most C(tau_P+p_16+p_eps) by a **fixed** number of union bounds in the fixed patch (constants enlarged to cover both adjoining slices). We never estimate the probability there are no such events in P steps. Expected action per period therefore obeys
+
+    P^(-1) E_Q Delta <= e_sp + C(eps+tau_P+p_16+p_eps).
+    P^(-1) log E_Q W_P >=
+               -beta[e_sp+C(eps+tau_P+p_16+p_eps)].          (PS24.2)
+
+Here C is absolute for this fixed patch. Use VT23.1: the exact *full-period* trace identity is E_Q W_P = Tr D_0,f^P /Tr A_G^P by cyclicity, since D=R A_G R and R^2=F, no missing time insertion (W_P weights every slice). At each fixed n,beta take P→infinity; the PSD compact trace-class powers tend in P-th root to their actual top norms. Also tau_P→log(r/r_G)<=4delta from RC23.2. Therefore
+
+    ||D_0,f||/r_G >= exp[-beta(e_sp+C(eps+delta+p_16+p_eps))].
+                                                                (PS24.3)
+
+On the exponential n window this is >=exp[-(1.89605+o(1))beta]. Conversely SS24.2 yields upper norm ratio <=v_shell,n/(1-2delta) = exp[-(1.48-o(1))beta]. So at actual cutoff this fixed virtual-block spectral rate is bounded on both sides, with upper rate strictly below 2. The proof concerns hard temporal closure, true zero magnetic class and its decoded-zero continuous transfer. Any spatial fugacity z enters the actual excursion norm as the explicit scalar z². No nontrivial limit or physical spacing is assumed. This is not a claim that a full soft model's defect density is this rate.
+
+PS24 finite checks verify the root align/compact wrap commutation identities in quaternions and the exact trial constant. They do not certify that imported decoder/mark/Perron statements are true. Source scope and limitations as TS24: precise common-period cost is achieved by a shared exterior chart and exact normalized lower response, not inferred arithmetic multiplicity or theta nonvanishing. A massless model can pass a stable normalized comparison (VT23/AT23); (PS24.3) is an upper-rate obstruction to treating the virtual excursions as exp(-2beta) or smaller, not an assertion of their connected effect on spectrum. Next: compare their contributions to the thermal and Perron heat with actual subtraction/coupling -- one cannot infer either sign from these separate normalized estimates. Keep the matched continuum construction, vacuum uniqueness, physical spectral edge and compact-simple-group extension separate.

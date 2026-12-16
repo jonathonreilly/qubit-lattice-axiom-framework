@@ -1,0 +1,2 @@
+normalized rank, weighted hats and finite-level localization pass even with rare dominant amplitude
+global array Lipschitz and too-small-rank negative control pass

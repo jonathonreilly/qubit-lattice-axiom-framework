@@ -1,0 +1,13 @@
+32 positive PSD chains, both information directions and two-circle tests passed
+passing low-p control: p=0.1645626 t=0.003 q=0
+rare perturbed classes: K=3 b=0.6546458 E=3.577974e-06 cone/D1=1
+two labels: rho=2e-01 p=0.5 q=0.5 H=11.04292
+two labels: rho=1e-08 p=0.5 q=0.5 H=19.33697
+two labels: rho=1e-60 p=0.5 q=0.5 H=79.20418
+rare outlier: z=0.45 Pr(W=1)>=0.69156 H=6.488122
+rare outlier: z=0.3 Pr(W=1)>=0.84168 H=18.34467
+rare outlier: z=0.2 Pr(W=1)>=0.924556 H=45.97876
+bridge: L= 16 cone/D1=1.87521 hard/D=15.7693 hard/sqrt(BD)=1.54381
+bridge: L= 32 cone/D1=1.93388 hard/D=30.6414 hard/sqrt(BD)=1.50306
+bridge: L= 64 cone/D1=1.96592 hard/D=59.7706 hard/sqrt(BD)=1.46674
+bridge: L=128 cone/D1=1.9827 hard/D=119.768 hard/sqrt(BD)=1.46972

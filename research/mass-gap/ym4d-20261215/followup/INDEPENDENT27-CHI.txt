@@ -1,0 +1,9 @@
+Actual-marginal chi²=0.024872771, pair upper=0.177709063, bound=0.268253968
+Forward KL=0.012301085; reverse KL=0.012427816; additive upper=0.249206349
+Exact normalized arbitrary single rare-label readouts and Haar comparison passed
+Common-bit r=1000000, eps=0.0001, r eps²=0.01, linear squared correlation=0.009900990
+Common-bit r=1000000, eps=0.03, r eps²=900, linear squared correlation=0.998891120
+beta=100: joint sup log cost=23.938085; square log cost=-13.510124
+beta=200: joint sup log cost=46.435629; square log cost=-28.515037
+beta=400: joint sup log cost=91.434399; square log cost=-58.517495
+BL27Q finite diagnostics: PASS (not a proof verification)

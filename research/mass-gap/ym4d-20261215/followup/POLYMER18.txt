@@ -1,0 +1,7 @@
+allowed classes {0} full/small 1.0000008325041592 relaxed product 1.0018343335
+allowed classes {0, 1} full/small 1.0014998336696754 relaxed product 1.0018343335
+small/block 1.0009999999900001 relaxed product 100001.0
+beta 1000 log good cost -24339.305549013377 log bad cost 180.50023430395618
+beta 4000 log good cost -97839.30554901338 log bad cost 56.88626879117328
+beta 8000 log good cost -195839.30554901337 log bad cost -109.08729401381788
+beta 16000 log good cost -391839.3055490133 log bad cost -441.72750182673553

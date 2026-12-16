@@ -1,0 +1,10 @@
+I18.1 affinity, entropy, variation: 240 positive finite kernels.
+Projection-before-square differs from averaging ordinary squared weight.
+Replicated neutral heat: separate and diagonal projections differ.
+Rare stationary state: I_stat= 1.471425466515755e-07 ; I_neutral= 0.668857052418846
+Uniform lift fibers cost zero; binary entropy and finite-channel information checked.
+Finite Haar-entropy quantization loss identity verified.
+Smooth interval entropy-energy control at five concentrations (numerical only).
+Massless oscillator antipodal exact identity and neutral short-aspect failure.
+I18.4a finite matrix: orthogonal HS loss, min-max square weights, top cost.
+I18.4b/c Casimir multiset counting and two-endpoint weighted deletion.

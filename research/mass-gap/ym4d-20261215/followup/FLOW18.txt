@@ -1,0 +1,8 @@
+m=  4 v=0.402665307 m*adjacent=2.35423075 m*gradient_bound=6.22921657
+m=  8 v=2.31194259 m*adjacent=25.747704 m*gradient_bound=64.7500768
+m= 16 v=4.24566704 m*adjacent=77.1331273 m*gradient_bound=149.255076
+m= 32 v=6.13418684 m*adjacent=166.922883 m*gradient_bound=260.976992
+rho=3/4 K deficit=7/25; conditional two-copy cost=14/25; independent cost=2
+rho=15/16 K deficit=31/481; conditional two-copy cost=62/481; independent cost=2
+rho=63/64 K deficit=127/8065; conditional two-copy cost=254/8065; independent cost=2
+3D cell 32 edges/side charges [(2, 49152), (4, 24576), (8, 12288), (16, 6144), (32, 3072)] weighted charge 491520

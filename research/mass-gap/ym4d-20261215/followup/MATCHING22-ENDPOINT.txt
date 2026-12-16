@@ -1,0 +1,3 @@
+EP22 exact left/right non-tree pair coefficient and distinct-color derivative: pass
+EP22 ordered-pair equations have exactly global-gauge kernel: pass
+EP22 exact Fourier gauge null and quotient-projection bound: pass

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 endpoint score and four-axis defect extension
+
+[EP22](matching22-endpoint.md) removes the exact gauge null from both rooted endpoint score directions and gives a seven-dimensional lower covariance edge c/lambda^2 at zero momentum; their optimal deterministic linear curvature projection still vanishes on physical scales. [AF22](replica22-fouraxis.md) raises the four-axis mixed root activation bound to 248/125, and gives an extensive raw pressure lower bound by conditional packing. [Check](matching22-endpoint.py) and [output](MATCHING22-ENDPOINT.txt). [Check](replica22-fouraxis.py) and [output](REPLICA22-FOURAXIS.txt).
+
 ## R22 actual isotropic missing-face replication-cost exponent
 
 [IS22](continuous22-isotropic.md) derives the true shifted Perron top of the four-link one-face transfer at γ=aβ by uniform all-degree Bessel tail and a half-line Gaussian Hilbert-Schmidt limit. For a=1/2 actual isotropic coupling and u/logβ→∞, normalized whole-period likelihood chi-square grows exp(cu) for a single missing singleton face, and exp(cNu) for N/4 disjoint missing singleton faces under the specific PB22 reference, including its independent bridge base. No sequential Hamiltonian approximation is used at isotropy. [Check](continuous22-isotropic.py) and [output](CONTINUOUS22-ISOTROPIC.txt).

@@ -1,0 +1,3 @@
+AF22 all 6 face orientations, 109-face shell, repeated incidence and weights: pass
+AF22 exact small-component and shell energy thresholds: pass
+AF22 exact conditional mixed pressure bound including other hard constraints: pass

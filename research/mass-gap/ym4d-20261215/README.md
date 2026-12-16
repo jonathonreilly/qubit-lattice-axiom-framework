@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[EP22](followup/matching22-endpoint.md) removes the exact gauge null from both rooted endpoint score directions and gives a seven-dimensional lower covariance edge c/lambda^2 at zero momentum; their optimal deterministic linear curvature projection still vanishes on physical scales. [AF22](followup/replica22-fouraxis.md) raises the four-axis mixed root activation bound to 248/125, and gives an extensive raw pressure lower bound by conditional packing.
+
 [IS22](followup/continuous22-isotropic.md) derives the true shifted Perron top of the four-link one-face transfer at γ=aβ by uniform all-degree Bessel tail and a half-line Gaussian Hilbert-Schmidt limit. For a=1/2 actual isotropic coupling and u/logβ→∞, normalized whole-period likelihood chi-square grows exp(cu) for a single missing singleton face, and exp(cNu) for N/4 disjoint missing singleton faces under the specific PB22 reference, including its independent bridge base. No sequential Hamiltonian approximation is used at isotropy.
 
 [CF22](followup/alternative22.md) derives stationary pair entropy ≤9β||X||² for prescribed slice exterior, actual Fisher/near-eigenfunction derivative and reversible accepted-row Dirichlet comparison E_acc≤4E_T with collective angular-scale acceptance independent of box. [AL22](followup/audit22-local.md) constructs an explicit homogeneous local four-dimensional spin model with positive crossings in all axes, arbitrary nonnegative marked defect fugacities, exact local occurrence/deletion bounds, yet hard-to-soft true-normalized heat changes from 2 to 1. This is not microscopic SU(2) and does not preserve Wilson gauge sectors.

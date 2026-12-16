@@ -1,0 +1,3 @@
+two-ended projected gradient, nonzero skew remainder and cubic cancellation
+alternating score, endpoint factor four, Ward pairing and Gaussian normalization
+finite path stencil and exact Hessian residual, including both endpoint frequencies

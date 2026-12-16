@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:29:08Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
+lease_until: 2026-12-16T19:37:02Z
 
 ## State of attack
+
+**FK34 and AP34.** The true stationary Wilson crossing gives simultaneous upper bounds at both ends of the transfer spectrum for odd polynomial marks. For every spatial plaquette array the one-step loss is comparable to the squared coefficient norm, using B24.4 for the lower bound. With the stated local inputs the alternating spectral moment of the spatial action tends to the explicit Gaussian value at all momenta tending to zero, without a volume ceiling or coupling exception. Next separate a fixed-energy part from a possible soft contribution, then address the full cube projection and matched sector. Massless-compatible, same family only. [crossing](../../../../../research/mass-gap/ym4d-20261215/followup/fock34.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/fock34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/FOCK34.txt) · [calibration](../../../../../research/mass-gap/ym4d-20261215/followup/alternating34.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/alternating34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ALTERNATING34.txt) · [sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources34.md)
 
 **SC33.** With DA33, separated undifferenced cube actions have a uniform cut floor and an inverse moment ≤Cχ on the entire span, with no volume ceiling. The fine low-energy, low-momentum inverse moment, including zero momentum in coefficient norm, is O(log^C(2λ) λ^(−5/12)) in log-coupling mean at window width λ_-^(−5/6). An exact alternating score inequality also gives a one-step transfer loss ≥c times the coefficient norm squared for every spatial action combination, including the pure constant, at sufficiently large β. Next bound the isolated fine constant in its own cut norm, control exceptional couplings and test full matched coverage. Same-family only, no physical gap. [scalar33](../../../../../research/mass-gap/ym4d-20261215/followup/scalar33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/scalar33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SCALAR33.txt)
 

@@ -1,0 +1,3 @@
+normal ordering versus independent Hermite expansion; spectral forms and sign/degree mutations
+independent tensor square and same-sample square distinguished
+gapless Gaussian coordinate saturates (3)

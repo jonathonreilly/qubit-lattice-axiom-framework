@@ -4,12 +4,12 @@ math \) 1082
 math \[ 52
 math \] 52
 headings 28 tags 0 theorems 0 corollaries 0
-transfer.md 6036 lines
-math \( 7735
-math \) 7735
-math \[ 695
-math \] 695
-headings 233 tags 392 theorems 44 corollaries 6
+transfer.md 6659 lines
+math \( 8475
+math \) 8475
+math \[ 772
+math \] 772
+headings 258 tags 436 theorems 50 corollaries 6
 34	Theorem 1. Compactness in physical momentum
 238	Corollary 1. No missing zero modes from rounding a side
 301	Theorem 2. A single stress correlation detects the whole gap, to a sharp factor of two
@@ -60,4 +60,10 @@ headings 233 tags 392 theorems 44 corollaries 6
 5574	Theorem 42. Larger powers and a power at every exact momentum
 5778	Theorem 43. A full relative volume per free spatial position
 5877	Theorem 44. Three boxes, including arbitrarily close time lengths
+6046	Theorem 45. Propagation of a small exterior trace
+6174	Theorem 46. One exterior trace at one shape
+6265	Theorem 47. The neutral phase measure dominates a fixed fraction of the entire measure
+6380	Theorem 48. EV-STEP, including every sufficiently large integer target
+6446	Theorem 49. A bounded number of neutral levels and no other hypothesis on flux
+6585	Theorem 50. Subgroup description of all the limiting twists
 end structure checks

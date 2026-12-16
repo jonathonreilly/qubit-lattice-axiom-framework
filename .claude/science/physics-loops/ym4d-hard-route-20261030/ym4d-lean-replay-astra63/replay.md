@@ -493,3 +493,184 @@ The fresh Grand retry passed with ordinary priorities. [Driver 20](driver20/Driv
 ```
 
 [All 14 setup comparisons and all 14 sets of three byte comparisons](build-driver20-2.log) passed before selection at 05:38 UTC. The six comparable warm samples showed reduced extension time, but no material change in total import time between 19 and 20. No compiler proof errors were suppressed.
+
+On long warm sequences, the compiler spent up to 192 ms per file releasing mapped pages in a 40-file sample. [The new eviction order](driver21/pages.c) ranks groups of immutable mappings by the observed reduction in resident memory. It still visits every region when necessary. The [build](build-driver21-1.log) compared the Lean source and generated C byte for byte against driver 20. [Thirteen full byte comparisons](build-driver21-2.log) then passed on original LocalLTE files. The launcher selected this version at 06:12 UTC. The harness printed
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The next unmodified module failure was `YM.Qlocal.Skating.Bohem`. The initial and [fresh](build-memory-retry-20261216-023211-350727.log) passes stopped in the memory guard. A [lower Lean limit](build-diag-Bohem2.log) during elaboration exposed the exact kernel error on `YM.Qlocal.Skating.Rune.census`. The first [diagnostic harness](build-diag-Bohem1.log) needed a conversion from Nat to USize.
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+p=Path('_out')
+s=(p/'build-before-retry-3.log').read_text().splitlines()
+i=next(i for i,l in enumerate(s) if 'Building YM.Qlocal.Skating.Bohem ' in l)
+print(*s[i:i+5],sep='\n')
+w=(p/'build-worker-before-1.log').read_text().splitlines()
+k=next(i for i,l in enumerate(w) if l.startswith('setup YM.Qlocal.Skating.Bohem '))
+print(*[l for l in w[k:k+18] if l.startswith('budget guard ')],sep='\n')
+for f in ('build-memory-retry-20261216-023211-350727.log','build-diag-Bohem2.log'):
+ print(f)
+ print(*[l for l in (p/f).read_text().splitlines() if l.startswith(('budget guard ','libc++abi:', '{"caption":"","data":"(kernel)'))],sep='\n')
+PY
+✖ [25194/25232] Building YM.Qlocal.Skating.Bohem (133s)
+trace: .> LEAN_PATH=/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/Cli/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/batteries/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/Qq/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/aesop/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/importGraph/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/plausible/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/packages/mathlib/.lake/build/lib/lean:/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/build/lib/lean /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_toolchain/bin/lean /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Qlocal/Skating/Bohem.lean -o /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/build/lib/lean/YM/Qlocal/Skating/Bohem.olean -i /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/build/lib/lean/YM/Qlocal/Skating/Bohem.ilean -c /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/build/ir/YM/Qlocal/Skating/Bohem.c --setup /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/.lake/build/ir/YM/Qlocal/Skating/Bohem.setup.json --json
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261216-023211-350727.log
+error: Lean exited with code 88
+budget guard RSS 4059 footprint 4511 MiB
+build-memory-retry-20261216-023211-350727.log
+budget guard RSS 3795 footprint 4511 MiB
+build-diag-Bohem2.log
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+{"caption":"","data":"(kernel) excessive memory consumption detected","endPos":{"column":12,"line":74},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Qlocal/Skating/Bohem.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":6,"line":74},"severity":"error"}
+
+[exit 0]
+```
+
+Read back the raw proof from the first successful trial. Check the candidate set, try the original order under a diagnostic heartbeat cap, narrow the set, then retry the final selection without that test cap.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/one-proof/Isolate" ../../_tmp/test-Bohem5/trial.olean 750000 YM.Qlocal.Skating.Rune.born,YM.Qlocal.Versal.Freshet.sprout,YM.Qlocal.Versal.Pad.bark,YM.Qlocal.Versal.Freshet.marsh .lake/build/ir/YM/Qlocal/Skating/Bohem.setup.json ../../_out/required-before.txt YM.Qlocal.Skating.Rune.census
+```
+
+[Full output](build-one-proof-Bohem1.log)
+
+`build-one-proof-Bohem1.log` finished with exit status 0.
+
+[Changing only Rune.born](build-hint-Bohem3.log) did not avoid the guard. [Both Leaf projections](build-hint-Bohem4.log) already had the tested priority and that attempt also exceeded the cap. A [four-definition trial](build-hint-Bohem5.log) compiled all 93 constants and returned zero. A separate, exploratory [projection testing harness](build-bohem-probe-1.log) failed to compile and was never used for evidence. With the actual output of the successful trial available, the [raw proof readback](one-proof/Isolate.lean) could use `census` itself. The unmodified priority run timed out at the diagnostic heartbeat cap. One in-memory priority change sufficed for the raw proof.
+ 
+```text
+Read 19111 imported modules before replay, elapsed_ms=7570 rss_MiB=1383 peak_MiB=1383
+Lean.finalizeImport, trustLevel=0, 1008974 constants, elapsed_ms=33105 rss_MiB=1902 peak_MiB=2677
+raw theorem YM.Qlocal.Skating.Rune.census
+candidate count 4, heartbeat cap 750000
+passed raw proof initial n=4 ms=20, elapsed_ms=33560 rss_MiB=1216 peak_MiB=2677
+timeout YM.Qlocal.Skating.Rune.census hb=5+5453722 unaltered n=0 ms=186, elapsed_ms=33746 rss_MiB=1228 peak_MiB=2677
+passed raw proof repeat n=4 ms=16, elapsed_ms=33762 rss_MiB=1228 peak_MiB=2677
+timeout YM.Qlocal.Skating.Rune.census hb=14+5449906 left n=2 ms=179, elapsed_ms=33941 rss_MiB=1229 peak_MiB=2677
+passed raw proof right n=2 ms=16, elapsed_ms=33965 rss_MiB=1228 peak_MiB=2677
+passed raw proof left n=1 ms=17, elapsed_ms=33982 rss_MiB=1228 peak_MiB=2677
+selected #[YM.Qlocal.Versal.Pad.bark]
+passed raw proof final n=1 ms=16, elapsed_ms=33998 rss_MiB=1229 peak_MiB=2677
+timeout YM.Qlocal.Skating.Rune.census hb=5+5453722 without YM.Qlocal.Versal.Pad.bark n=0 ms=168, elapsed_ms=34166 rss_MiB=1229 peak_MiB=2677
+passed raw proof no heartbeat limit n=1 ms=17, elapsed_ms=34183 rss_MiB=1229 peak_MiB=2677
+```
+
+After a kernel memory error I interrupted the failed Lake run at a module boundary (terminal exit 1). Retrying the unmodified module in a fresh process.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.Qlocal.Skating.Bohem
+```
+
+[Full output](build-before-Bohem.log)
+
+`build-before-Bohem.log` finished with exit status 0.
+
+Resuming all four unmodified targets.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-4.log)
+
+[The single adjustment](build-hint-Bohem6.log) was enough for the whole file. [Launcher](build-route-hint-Bohem6.log) applies it solely to Bohem. The standalone Lake target succeeded. The following compares the outputs with the out-of-tree trials, including the one that used four priorities.
+
+```text
+$ python3 _out/fresh.py Bohem6 build-before-retry-3.log YM.Qlocal.Skating.Bohem && python3 - <<'PY'
+from pathlib import Path
+for ext in ('olean','ilean','c'):
+ a,b=[Path('_tmp/test-Bohem'+tag+'/trial.'+ext).read_bytes() for tag in ('5','6')]
+ assert a==b
+ print('identical Bohem5 Bohem6',ext,len(a))
+PY
+✖ [25194/25232] Building YM.Qlocal.Skating.Bohem (133s)
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261216-023211-350727.log
+error: Lean exited with code 88
+Retry logs build-memory-retry-20261216-023211-350727.log build-memory-retry-20261216-025234-594125.log
+unfolding order: YM.Qlocal.Versal.Pad.bark regular 51 -> abbrev, same type and value pointers
+checked with Lean.finalizeImport: 2488979 indices, 1008974 constants
+start elaboration Δ=72458ms rss=1017 peak=3651
+kernel (93 constants) Δ=79553ms rss=2037 peak=3651
+Process exit 0 resource.struct_rusage(ru_utime=13.422888, ru_stime=9.963428, ru_maxrss=3828482048, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=711248, ru_majflt=439928, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=28167, ru_nivcsw=366020)
+0c0baa7ba4bb7ed6db7f1f464a154bc044827eaca082bedccb13249552266363 _tmp/test-Bohem6/trial.olean
+0c0baa7ba4bb7ed6db7f1f464a154bc044827eaca082bedccb13249552266363 release/lean/.lake/build/lib/lean/YM/Qlocal/Skating/Bohem.olean
+a425dae00419781496b06186653bb496aec9d6f44ba1c46c0bb2361001413be3 _tmp/test-Bohem6/trial.ilean
+a425dae00419781496b06186653bb496aec9d6f44ba1c46c0bb2361001413be3 release/lean/.lake/build/lib/lean/YM/Qlocal/Skating/Bohem.ilean
+58dc94d856b2802c8931f590e174ba5e722d2122349df2493850d635970ffd06 _tmp/test-Bohem6/trial.c
+58dc94d856b2802c8931f590e174ba5e722d2122349df2493850d635970ffd06 release/lean/.lake/build/ir/YM/Qlocal/Skating/Bohem.c
+identical Bohem5 Bohem6 olean 2845816
+identical Bohem5 Bohem6 ilean 20313
+identical Bohem5 Bohem6 c 2132290
+
+[exit 0]
+```
+
+The fifth unresolved baseline attempt was `YM.SchemeConversionRG11.FirstW.Ship.Amend`, reported by Lake at lines 36675–36679 of [retry 4](build-before-retry-4.log). The memory guard stopped the initial cold retry. A second check at a smaller 2,600 MiB Lean cap localized the problem to `YM.RG11.FirstW.Deck.remote_mark`, still on the unmodified source.
+
+```text
+$ grep 'budget guard' _out/build-memory-retry-20261216-035048-435106.log && grep '"severity":"error"' _out/build-diag-Amend1.log
+budget guard RSS 4524 footprint 4332 MiB
+{"caption":"","data":"(kernel) excessive memory consumption detected","endPos":{"column":17,"line":56},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/SchemeConversionRG11/FirstW/Ship/Amend.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":6,"line":56},"severity":"error"}
+
+[exit 0]
+```
+
+Read back the raw proof from the first successful trial. Check the candidate set, try the original order under a diagnostic heartbeat cap, narrow the set, then retry the final selection without that test cap.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/proof-regular/Isolate" ../../_tmp/test-Amend13/trial.olean 750000 DFunLike.coe .lake/build/ir/YM/SchemeConversionRG11/FirstW/Ship/Amend.setup.json ../../_out/required-before.txt YM.RG11.FirstW.Deck.remote_mark
+```
+
+[Full output](build-one-proof-Amend1.log)
+
+`build-one-proof-Amend1.log` finished with exit status 0.
+
+Retrying unchanged `Amend` with an isolated fresh compiler and the unfolding order tested above. The failed default run ended via interruption with the compiler idle at a module boundary. [Lock record](build-lock-Amend.log).
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.SchemeConversionRG11.FirstW.Ship.Amend
+```
+
+[Full output](build-before-Amend.log)
+
+`build-before-Amend.log` finished with exit status 0.
+
+Resuming all four unmodified defaults.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-5.log)
+
+`Amend` is resolved. Broad trials [2](build-hint-Amend2.log), [3](build-hint-Amend3.log), [4](build-hint-Amend4.log) and [5](build-hint-Amend5.log) reached the memory guard. Two smaller-cap diagnostics [6](build-probe-Amend6.log) and [7](build-probe-Amend7.log) ended with a memory exception. With the diagnostic `maxHeartbeats` set to 11000, Lean's retained theorem value was available as input after a deterministic timeout. [8](build-probe-Amend8.log) and [9](build-probe-Amend9.log) replayed the seven required same-file constants in a clean header and tested possible priorities. An initial subterm probe [10](build-probe-Amend10.log) hit the guard because the temporary heartbeat setting reset before the pure query. [11](build-probe-Amend11.log) and [12](build-probe-Amend12.log) located the costly comparison under `hb` at the coercion of a linear map. These diagnostics wrote no compiler artifacts. The fresh unmodified [trial](build-hint-Amend13.log) and Lake used `DFunLike.coe` with regular height 1 instead of `abbrev`, permitting Lean to compare the arguments before unfolding the definition. The [separate kernel readback](build-one-proof-Amend1.log) used [_out/proof-regular/Isolate.lean](proof-regular/Isolate.lean) and passed the original proof from the successful trial with no heartbeat limit. The released files remain unchanged.
+
+```text
+$ python3 _out/fresh.py Amend13 build-before-retry-4.log YM.SchemeConversionRG11.FirstW.Ship.Amend && tail -n 2 _out/build-before-Amend.log
+✖ [26321/26406] Building YM.SchemeConversionRG11.FirstW.Ship.Amend (55s)
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261216-035048-435106.log
+error: Lean exited with code 88
+Retry logs build-memory-retry-20261216-035048-435106.log build-memory-retry-20261216-041133-063479.log
+unfolding order: DFunLike.coe abbrev -> regular 1, same type and value pointers
+checked with Lean.finalizeImport: 906110 indices, 502635 constants
+start elaboration Δ=2364ms rss=519 peak=3121
+kernel (21 constants) Δ=3685ms rss=1082 peak=3121
+Process exit 0 resource.struct_rusage(ru_utime=2.694549, ru_stime=0.8819239999999999, ru_maxrss=3272867840, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=432031, ru_majflt=0, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=1881, ru_nivcsw=992)
+662f6b09ba2d5a8b92783849e2330b5f7466c44dcd7b7b337ff713d5aeccb1fc _tmp/test-Amend13/trial.olean
+662f6b09ba2d5a8b92783849e2330b5f7466c44dcd7b7b337ff713d5aeccb1fc release/lean/.lake/build/lib/lean/YM/SchemeConversionRG11/FirstW/Ship/Amend.olean
+399001bba73646ef0242d182935046c2b8084dbc3bbf2bfa5e604e97746c4d1e _tmp/test-Amend13/trial.ilean
+399001bba73646ef0242d182935046c2b8084dbc3bbf2bfa5e604e97746c4d1e release/lean/.lake/build/lib/lean/YM/SchemeConversionRG11/FirstW/Ship/Amend.ilean
+2e5d89abbb29715c744ab553c48566cc885537692361f8ef8d34f9f0ea063d46 _tmp/test-Amend13/trial.c
+2e5d89abbb29715c744ab553c48566cc885537692361f8ef8d34f9f0ea063d46 release/lean/.lake/build/ir/YM/SchemeConversionRG11/FirstW/Ship/Amend.c
+✔ [4386/4386] Built YM.SchemeConversionRG11.FirstW.Ship.Amend (3.9s)
+Build completed successfully (4386 jobs).
+
+[exit 0]
+```

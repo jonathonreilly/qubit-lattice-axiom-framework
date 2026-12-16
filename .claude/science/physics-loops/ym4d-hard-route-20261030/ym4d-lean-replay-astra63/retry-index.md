@@ -28,3 +28,9 @@ Timestamps use the machine’s local time. Entries marked Requested ran directly
 | 2026-12-16T00:01:20.350 | `YM.Integration.FVA1Physical.MixedResets.LessonVac` | 88 | 0 | — | [Log](build-memory-retry-20261216-000120-350013.log) |
 | 2026-12-16T00:18:11.485 | `YM.QuadraticLocal.Perspective.Produce` | 88 | 0 | — | [Log](build-memory-retry-20261216-001811-485673.log) |
 | 2026-12-16T00:35:23.975 | `YM.QuadraticLocal.Perspective.Grand` | 88 | 0 | — | [Log](build-memory-retry-20261216-003523-975054.log) |
+| 2026-12-16T02:32:11.350 | `YM.Qlocal.Skating.Bohem` | 88 | 88 | — | [Log](build-memory-retry-20261216-023211-350727.log) |
+| 2026-12-16T02:52:34.594 | `YM.Qlocal.Skating.Bohem` | Requested | 0 | YM.Qlocal.Versal.Pad.bark | [Log](build-memory-retry-20261216-025234-594125.log) |
+| 2026-12-16T03:24:49.127 | `YM.OPE.Loom.Levels` | 88 | 0 | — | [Log](build-memory-retry-20261216-032449-126857.log) |
+| 2026-12-16T03:42:19.339 | `YM.SchemeConversionRG11.FirstW.Mark.Chit` | 88 | 0 | — | [Log](build-memory-retry-20261216-034219-339123.log) |
+| 2026-12-16T03:50:48.435 | `YM.SchemeConversionRG11.FirstW.Ship.Amend` | 88 | 88 | — | [Log](build-memory-retry-20261216-035048-435106.log) |
+| 2026-12-16T04:11:33.063 | `YM.SchemeConversionRG11.FirstW.Ship.Amend` | Requested | 0 | DFunLike.coe | [Log](build-memory-retry-20261216-041133-063479.log) |

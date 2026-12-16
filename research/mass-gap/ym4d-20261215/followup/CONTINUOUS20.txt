@@ -1,0 +1,5 @@
+Torus at n=6: 12 distinct adjacent plaquettes, parity labels distinct, zero internal block.
+Shared-link orthogonal masses: total 1, trivial 1/4, degree-two 3/4.
+Bessel curvature: negative at beta=.1,1; positive at 10,100,1000,10000; large-beta limit 11/105.
+Exact rational noncommuting finite-period trace pair formula and moving-top subtraction (u=2,4,9) passed.
+Short-aspect polynomial price versus c^u at logarithmic beta tends small (finite tests n=2^20,2^24).

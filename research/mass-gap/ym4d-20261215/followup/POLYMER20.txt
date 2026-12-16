@@ -1,0 +1,5 @@
+Exact rational all-z bit/edge Fourier crossing and PSD: pass
+Finite-period true-top normalization error bound: pass
+Spatial class and flat crossing factors: pass
+All-short-local-defect strict-positive transfer control: pass
+Shared-background local-activity annealed zero obstruction: pass

@@ -1,0 +1,6 @@
+D20.1 exact rational Fourier multipliers, including endpoints: pass
+D20.2 exact trace and spatial code/crossing normalization (abstract binary model): pass
+D20.3 elementary dual loop count and leading signed coefficient: pass
+D20.4 complex compatibility deletion and derivative check: pass
+D20.6 nonlocal extensive parity and massless tensor controls: pass
+D20.7-8 minimum filling and positive coset translation checks: pass

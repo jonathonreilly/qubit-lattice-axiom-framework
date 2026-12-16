@@ -86,3 +86,23 @@ For exact common-record coupling one can also use the unnormalized Hellinger dis
     p,p' ≤ C x k(β)^−145 exp(−399β/200).
 
 Indeed a bad root either lies in an elementary four-cycle with the 145-face [DR25.1](repair25.md) cost, or in a connected six-edge bad subset with cost >2 on ≤36 faces by [AF22.2](replica22-fouraxis.md). This follows from the Eulerian identity and large periods. In a stationary path use a buffer longer than these finite witnesses. Sum the bounded number of possible shapes with just the root designated. The Hellinger sufficient exponential rate for the continuous record is therefore strictly greater than 3c+d−399/400, uniformly over x, allowing polynomial losses. Existence of such a rate remains unknown. The signed error can be smaller.
+
+### Extension to faces of the fugacity cube and logarithmic heat ratios
+
+The integration above works even with **arbitrary other orientations held at zero**, without simplicity at those hard constraints. Fix an orientation or a nonempty set of orientations sharing the varying x, with 0<x≤1. Restrict spatial words to those satisfying all hard spatial constraints. Let H be the set of hard mixed slots on one crossing. For allowed spatial words b,b' the crossing is nonzero exactly when
+
+    (b+b')|_H ∈ im(c ↦ (d_s c)|_H).
+
+This fixed equivalence relation is independent of x>0 by the PT20 crossing sum over all temporal words c. Within each nonempty class crossed with the allowed continuous domain g=0 the kernel is strictly positive, since the link density has a fixed-cutoff strictly positive minimum. The classes are finite in number. On every compact positive x-interval each top is simple and locally analytic (the operator polynomial admits a norm-convergent resolvent series on a small isolating contour). Their maximum is locally Lipschitz. At differentiability points each active branch has the common derivative by tangency from both sides. Taking a nonnegative unit Perron vector on any active branch, the derivative of its eigenvalue is the corresponding one-step marked form (differentiate the normalized eigenvalue equation). The two spatial half weights count once by stationarity. Average this stationary law over spatial translations for the single-root expression. MA29.2 applies to every constituent with the same s. Conditional switching takes place in a buffered segment of the original B, with the chosen vector at both ends. The support relation therefore cannot obstruct the swap. A mixture of these buffered laws is allowed.
+
+Trace differentiation is direct. Integrate almost everywhere in d log x from any positive lower endpoint, then use continuity and MA29.3 to go to zero. The crude p+p' bound is integrable and a common-record coupling can be taken by the minimum of the two densities (or use independent record draws). Active choices can be made measurably by the first maximizing class. This gives the estimate along a coordinate path from the **all-hard** corner to the **all-soft** corner. By LS29 the estimates on the denominator used here extend to odd sides under the same scale margins. This still compares the decoded transfers, with a continuous transport error, not an identity of the two physical theories.
+
+For a consequence in the [MP29](packing29.md) regime, use heat M_B at the same n,β,P throughout. Write L=na→∞. It suffices for **preservation of a polynomial heat exponent** that
+
+    NP Σ_{path,orientation} ∫ E_J[|C−C'| ℓ] d log x = o(log L).
+
+This follows by integrating the pointwise inequality for |∂ log M_B|, choosing the fixed radius so boundary errors are o(1) at the indicated exponential scales. Measurable choices along the path are implicit. By TR28.2 the full heat M_T and decoded heat obey
+
+    (1/8−Pε) M_T ≤ M_B ≤ (1−ε)^(−P) M_T.
+
+Thus bounded log differences also cost o(log L), without any continuity in volume of a sector probability. At the all-hard endpoint the neutral untwisted Wilson heat is at most M_T by the PT20.1 decomposition with its exact top. At all-soft M_T is adjoint heat. Consequently a subcubic polynomial bound for adjoint heat plus the stated connected cost would suffice for MP29 on **neutral** Wilson with the required matching. This leaves both estimates open. It gives no upper bound on the full charged Wilson heat.

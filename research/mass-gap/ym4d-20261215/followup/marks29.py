@@ -69,3 +69,29 @@ T=np.diag([1.,.001])
 D=np.diag([1.,100.])
 assert norm(root(T)@D@root(T),2)==1 and D[1,1]>1
 print("arbitrary small-top compression needs a denominator")
+# Hard mixed constraints: enumerate a finite binary coboundary analogue,
+# including a spatial restriction, and test normalized heat comparisons.
+def cob(c):
+    return (c[0]^c[1],c[1]^c[2],c[2]^c[0])
+bits=list(product(range(2), repeat=3))
+for mask in bits:
+    H=[i for i,x in enumerate(mask) if x]
+    for spatial in (False, True):
+        allowed=[b for b in bits if not spatial or sum(b)%2==0]
+        def accepts(a,b,c):
+            return all(a[i]^b[i]==cob(c)[i] for i in H)
+        adj=np.array([[any(accepts(a,b,c) for c in bits) for b in allowed] for a in allowed])
+        assert np.all(adj.diagonal()) and np.array_equal(adj,adj.T)
+        assert np.array_equal(adj@adj,adj)
+for p in (4,7,13):
+    R=np.array([[1.,.01],[.01,1.]])
+    r=eigvalsh(R)[-1]
+    full=np.trace(matrix_power(R,p))
+    assert abs(full-(1.01**p+.99**p))<1e-12
+    raw_share=1/full
+    M_T=full/r**p
+    M_B=1.
+    eps=1-1/r
+    assert 1/8-p*eps<=raw_share<=1
+    assert (1/8-p*eps)*M_T<=M_B<=(1-eps)**(-p)*M_T
+print("16 hard crossing relations and normalization identities passed")

@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:17:51Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
+lease_until: 2026-12-16T21:34:45Z
 
 ## State of attack
+
+**PH36.** A binomial average over contact orders bounds all Fisher-zero contributions with real part of cosh(αζ) at most 1−p together. The normalized physical-period error has power 3+(4+γ)/h−8p exp(c) A on the stated MC35 sequence. A gapped comparison defeats the previous unsigned estimates, while a single arbitrarily slow mode must enter the remaining sum. Next control those signed contributions near the real path, including the tiny-overlap regime. No Wilson edge, construction or independent check. [physical36](../../../../../research/mass-gap/ym4d-20261215/followup/physical36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/physical36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PHYSICAL36.txt)
 
 **DG35 and SM35.** On spatial path graphs with sufficient private links, high Haar degrees have an explicit Bernoulli projection bound and a total-degree trace tail on the normalized Wilson slow band. In the true stationary norm, ordinary interaction degree at least Cq log²(2+q) gives exponential suppression in √(k/q), with q−1 the sum of the single-record costs in SM35. A three-record control defeats the identical Bernoulli bound in that norm. All slow vectors are tested but only through the selected records. Next attack the critical signed zero cost in PH35 on the MC35 sequence and bound low-degree and invisible contributions. The full physical contraction and vacuum problem remain open. Same family only. [degree35](../../../../../research/mass-gap/ym4d-20261215/followup/degree35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/degree35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DEGREE35.txt) · [smoothing35](../../../../../research/mass-gap/ym4d-20261215/followup/smoothing35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/smoothing35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SMOOTHING35.txt) · [sources35](../../../../../research/mass-gap/ym4d-20261215/followup/sources35.md)
 
@@ -386,6 +388,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SignedContactAverage under PH35 §1 and even periods -> physical heat reduced to the remaining signed contributions in PH36 (1). Bound these at the MC35 tuning or bound the pressure directly.
 
 - open: PhysicalHeatOrLocalizedInformation + MatchedLocalCoverage + UniqueVacuum -> fixed-interval contraction on the full physical complement
 

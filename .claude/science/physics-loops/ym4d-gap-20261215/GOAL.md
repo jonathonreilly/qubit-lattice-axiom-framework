@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:17:51Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
+lease_until: 2026-12-16T21:34:45Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+16 December 2026. Start from the physical-period test at the local calibration in MC35. First cancel signed contacts before pairing roots, and test the remaining cost on transfers having both early complex zeros and small physical energies. In parallel separate a possible zero sector, pursue local observation bounds on the true transfer and test independent dynamical estimates. Reassess the route if the unresolved signed terms cost as much as the physical pressure itself. No number-theory assertion is a premise.
 
 Revised 16 December 2026. Test the slowest surviving mode after any waiting time over a fixed physical interval. Prioritize the physical-period estimate in GA30 or a discriminating improvement, hidden-state exclusion, nontrivial matching and the zero-energy space. Test new tensor and other mathematical methods against genuinely massless controls. Reopen packet counts when they give an exclusion or a nontrivial calibration. A conditional test that a massless theory passes does not supply the missing estimate. Earlier route follows.
 

@@ -1,0 +1,4 @@
+rational restoration 24/24, extra-order and raw-slope mutants rejected
+root block inverse moments through 15 cancel, individual cost > 1000
+near-imaginary poles 2832 old log cost with contact > 0, filtered bases < .85
+critical exponent 4A, hidden log heat > .68, late ratio > .999

@@ -1,0 +1,8 @@
+Two-slice central, off/central quadratic ratio, links/faces: 96 43/48 56 208
+Two-slice strict per-face energy gain: 33/2048
+Static central, off/central quadratic ratio, links/faces: 481768131024 827659079378237268757/1611809250488597439504 3564 6093
+Finite m=10 and fixed-m-then-limit static upper action: 1.603736791953021 1.5793748584923115
+Cut support, levels, marked faces: 1782 138 6051
+K, J and tangent parameter maximum bound: 8.107975328357714 4.705869019570691 0.6460962613810022
+Exact-rational certified lower action: 1.5401839548441074 > 77/50
+Signed identity-field cost 2 exceeds lower bound; no >2 assertion.

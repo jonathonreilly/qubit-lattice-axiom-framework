@@ -1,0 +1,5 @@
+DR25 145-face enlarged shell: 6 orientations, counts, alias margins and exact rational energy bound pass
+DR25 exact finite projected-convolution structure and common-period one/joint mark bounds pass
+DR25 correlated actual common-record conditioning entropy/frequency algebra pass
+DR25 entropy floor cannot imply long-tail rate: limiting binomial entropy test pass
+DR25 compact conditional preferred-bit countercontrol: single central mixed negative, all spatial preferred signs zero

@@ -1,0 +1,4 @@
+angular orders 2,6: Gram positive; leading-only and missing difference fail
+circle lag signs and differing rows: diagonal-only bound fails, factor 3 holds
+inner rates 27/50 33/50 coefficient slack before logs 1/100
+analytic sign spike: capped weight decays, uncapped inverse diverges

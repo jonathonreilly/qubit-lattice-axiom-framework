@@ -2,13 +2,13 @@ reading words 24363 bytes 171677 sha256 a6370d269f3477bf1f7478fd1f2c4b55e73fb094
 delims \( 511 \) 511
 delims \[ 8 \] 8
 fences 0
-transfer words 940240 bytes 6555127 sha256 a6c444c72e2fd1650ad9573a9ca2576704bb0025f88937506bf1794f5893b50d
-delims \( 53891 \) 53891
-delims \[ 4667 \] 4667
-fences 628
-CHECKPOINT words 259 bytes 2122 sha256 1df52f85ee6e574fbd66e1aaefca6a8886139b1d3bdbd92964ca8c51bd829445
-tags 2724 2722 missing [] dupe [2616, 781]
-experiments 430 CDXXX
+transfer words 971597 bytes 6765310 sha256 f324379bfe78fb821807ae193f21d582e35e7a9e27b0d39028621c95a11af213
+delims \( 55441 \) 55441
+delims \[ 4799 \] 4799
+fences 636
+CHECKPOINT words 276 bytes 2213 sha256 12c97937f71be9e2232fe4f3ca8cb31d2fa24e920f7ead127ac82cc354b780d4
+tags 2818 2816 missing [] dupe [2616, 781]
+experiments 444 CDXLIV
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -54,6 +54,7 @@ failed replay draft PortPacket
 failed replay draft RelativeGauge
 failed replay draft RunningExpansions
 failed replay draft ScaleWindow
+failed replay draft SlabBridge
 failed replay draft SmallCylinder
 failed replay draft SquareOrbit
 failed replay draft TransferArithmetic
@@ -62,5 +63,5 @@ failed replay draft UniformBand
 failed replay draft UniformBandB
 failed replay draft VacuumBand
 failed replay draft WaveArithmetic
-good arithmetic logs, declarations, failed drafts 300 2258 37
+good arithmetic logs, declarations, failed drafts 303 2276 38
 discontinued jobs 1

@@ -1,0 +1,5 @@
+m=4: all time offsets and spatial endpoints checked; 67584 segment crossings
+m=8: all time offsets and spatial endpoints checked; 1818624 segment crossings
+alpha,gamma 1/4 3/4 relative error exponents (Fraction(-1, 16), Fraction(-9, 16), Fraction(-1, 2))
+alpha,gamma 3/10 3/10 relative error exponents (Fraction(-1, 100), Fraction(-41, 100), Fraction(-1, 5))
+alpha,gamma 8/25 1/10 relative error exponents (Fraction(-1, 125), Fraction(-46, 125), Fraction(-2, 25))

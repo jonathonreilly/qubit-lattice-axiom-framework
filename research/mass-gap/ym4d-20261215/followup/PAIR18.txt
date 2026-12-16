@@ -1,0 +1,4 @@
+Exact weighted pairing on 12 nonuniform/tied sign involutions.
+4^4 torus: distinct dual faces share at most one edge; each edge coboundary has even weight six.
+Geometric boundary price with minimal exact support six.
+Massless trivial-sign control: all relative sign pressures equal one.

@@ -1,0 +1,10 @@
+pair formula and constants OK, wrong denominator detected
+retained grid maximum 1.421250, omitted line can cost 102.777129
+n=128, fixed increment lower ratio 0.999965618715, heat 7.9997593310
+n=512, fixed increment lower ratio 0.999995506925, heat 7.9999685485
+n=10000, fixed increment lower ratio 0.999999948790, heat 7.9999996415
+n=1000000, fixed increment lower ratio 0.999999999949, heat 7.9999999996
+forward/reverse, signs, entropy and late-wait checks OK
+numerical radius, powers, rare starting support OK
+cycles and all activated degrees OK, false independence detected
+projection variance exact and sampled OK, high cosine 0.99999619, diagonal 3.81e-06

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
-lease_until: 2026-12-16T21:41:11Z
+lease_until: 2026-12-16T21:50:26Z
 
 ## State of attack
+
+**CW36 and FK36.** On ordinary Wilson SU(2) with β≥10⁴n, each nonempty center character has a trial with loss at most 513/(βn) per step, also after every wait. At ab=o(βL) the total heat is at least 8−o(1) and the global reverse cost grows at least as βn/b. A Gaussian marked bound for disjoint paths gives an excursion estimate even under a slow-state density of tiny support. The common eight-letter tensor tests distinguish exact averaging from sampling. The charged trials disappear from local neutral readings. The physical tuning, vacuum and gap are unresolved. Next bound neutral heat or local reverse cost on the MC35 sequence and test the patch estimate at physical size. [fock36](../../../../../research/mass-gap/ym4d-20261215/followup/fock36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/fock36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/FOCK36.txt) · [charge36](../../../../../research/mass-gap/ym4d-20261215/followup/charge36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/charge36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/CHARGE36.txt) · [sources36](../../../../../research/mass-gap/ym4d-20261215/followup/sources36.md)
 
 **PB36, WS36 and WG36.** A weighted finite-box test for all slow vectors allows bad boundaries when actual exterior updates reach good ones at bounded Dirichlet cost. A Wilson winding trial rules out this test on the stated smaller boxes. Angular estimates control long path increments in the marked transfer norm. The two temporal staples sharpen the lower bound in AD36 (5) to a denominator (1+β)². Next attack the patch hypothesis at physical size and bound signed costs after nonlinear smearing. Same-family arguments only. No physical gap. [strip36](../../../../../research/mass-gap/ym4d-20261215/followup/strip36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/strip36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/STRIP36.txt) · [patch36](../../../../../research/mass-gap/ym4d-20261215/followup/patch36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/patch36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PATCH36.txt) · [wedge36](../../../../../research/mass-gap/ym4d-20261215/followup/wedge36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/wedge36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WEDGE36.txt)
 
@@ -395,6 +397,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: WeakWindingSectors for β≥10⁴n via FK36 and CW36 -> global obstructions (1)–(8). Test whether the neutral heat or VM36 local average comparison evades the obstruction on the same trajectory as matching. Treat all seven nonlocal trials separately from the slowest neutral direction.
+
 - argued: WeightedPatchTest given local gap probability PB36 (3) at physical size -> physical transfer bound via KT28. On smaller boxes WS36 supplies an obstruction. Check the neutral part separately.
 
 - argued: SharedNoisyEstimator and LocalInverseStep -> bounds (TH36.3), (AD36.4). Control the same physical information, the AD36 separating tests and the missing multitime span. The calibrations and approximation assumptions differ.
@@ -622,6 +626,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit PB36 (1)–(8), WS36 (1)–(9) and WG36 at 6fed4cd2bd1acd748bc32a79c518e6d56abaedf9, especially the exterior update cost and the adjoint insertion used again in CW36. No independent or formal standing is claimed.
 
 - Independently check TH36 (1)–(10) and AD36 (1)–(5) at 6aed0fb1ba6c72e8b3533cfbde46058a29c3c837, including the distinction between buffered and norm matching. The same-family read grants no standing.
 

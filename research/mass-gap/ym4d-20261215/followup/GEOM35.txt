@@ -1,0 +1,2 @@
+m=2 fair=101993/98304 masked=99689/98304 independent-site surrogate=21025/20736 log second moment vs product=0.01854697
+m=3 fair=27561481/25165824 masked=25705289/25165824 independent-site surrogate=3048625/2985984 log second moment vs product=0.03400414

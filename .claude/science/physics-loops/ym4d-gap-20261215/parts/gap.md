@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:30:19Z
+lease_until: 2026-12-16T20:31:20Z
 
 ## State of attack
+
+**GI35.** The GA30 differenced-probe edge also follows from the stated information-density moment of the count of agreements between two finite strings. A common-pair collision calculation bounds the extra cost of keeping the signs instead of their products in the sparse regime. A smeared massless field fails even the count test. Next bound the paired-field exponential moment on the actual physical-scale Wilson law. This local test cannot see a missing sector without coverage. Same-family working argument. [geom35](../../../../../research/mass-gap/ym4d-20261215/followup/geom35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/geom35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/GEOM35.txt)
 
 **SC35.** Fixing a vanishing fraction of links can produce an ordered slab with a mode of one-step loss O(1/(βn²)). Without those pins its specific winding read has exponentially small low-band projection when n/β grows. Uniformly in actual slow vectors, atypically flat two-plane connections have a small mass. An explicit saddle defeats a direct Hessian inference. Next control the spherical subtraction and the joint stationary time-window form in KT28, especially for singlet modes on ordinary configurations. Same family only. [contraction35](../../../../../research/mass-gap/ym4d-20261215/followup/contraction35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/contraction35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/CONTRACTION35.txt)
 

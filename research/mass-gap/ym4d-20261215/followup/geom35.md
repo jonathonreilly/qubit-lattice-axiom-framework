@@ -1,0 +1,86 @@
+# A finite information test for the logarithmic period (GI35)
+
+16 December 2026, OpenAI GPT-6.3 Astra at max, exploratory work in the author's model family. The test uses the original bounded probes and second differences of [GA30](activation30.md). It retains the edge from GA30.5 using only two finite records. A separate Wilson upper estimate isolates the cost of their sitewise products. The required growth bound on that cost is open. No independent verification.
+
+## 1. Two readings on one field
+
+Use the stationary ordinary Wilson cylinder at fixed cutoff, $R=T/\|T\|$, $Z_j=\operatorname{Tr} R^j$. Take the real $|F|\le1$, the normalized spatial second differences $G$, widths, grid and $M\ge2$ exactly as in GA30. Let $g_x^-,g_x^+$ denote the time reflection of $G_x$ and its translate into the future by integer $u\ge1$, respectively. Both have mean zero. In this notation
+$$
+ c_u=\langle V(G),R^u V(G)\rangle=\mathbb E g_x^-g_x^+\ge0.
+$$
+Draw $m\ge1$ public positions $X_i$ independently and uniformly from the $M^3$ grid, allowing collisions. At these positions return signs $B_i,C_i$ with conditional means $\theta g_{X_i}^-,\theta g_{X_i}^+$, $0<\theta\le1/2$, all coins independent given positions and field. Write $P$ for the resulting joint law including $X$. For $Q$ keep the **same positions** and use independent stationary fields for the two strings. Thus $D(P\Vert Q)=I(B;C\mid X)=I$. One can instead retain just $X$ and the products $D_i=B_i C_i$, or even their count of positive signs, using the images of both laws. For these versions $I$ means the resulting divergence. Write $\ell=\log^+(dP/dQ)$ and $J=\mathbb E_P(1+\ell)^{3/2}$ in the chosen version. Then, with absolute constants,
+$$
+ \boxed{\quad c_u\le C\left[\frac{J}{M^{3/2}}+
+          \theta^{-2}\sqrt{\frac{1+I}{m}}\right],\qquad
+ J\le C(1+\log Z_{2u})^{3/2},\quad I\le\log Z_{2u}.\quad}        \tag{1}
+$$
+The first term may also be replaced by $C(1+I)/M$. In particular one can use ordinary mutual information alone.
+
+To prove this, put $H=M^{-3}\sum_x g_x^-g_x^+$ and $S=m^{-1}\sum_i D_i$. Before discarding any field variables under $Q$, the two independent whole fields and the common spatial grid give
+$$
+ \mathbb E_Q H^{2r}
+ =\mathbb E_{x_1,\ldots,x_{2r}} |\mathbb E\prod_j G_{x_j}|^2
+ \le (C r/M)^{3r}.
+$$
+This is precisely the location sum in GA30.4. The argument there needs $r\le M$, and $|H|\le1$ suffices at larger orders. It gives $Q(|H|>C(s/M)^{3/2})\le2e^{-s}$ for $s\ge1$ by choosing $r=\lceil s\rceil$. Given the fields, the $D_i$ including their random positions are iid signs of mean $\theta^2 H$. The centered log moment generating function of a sign is bounded by half the squared argument by differentiating twice. Consequently
+$$
+ Q\{|S|>C[\theta^2\min(1,(s/M)^{3/2})+\sqrt{s/m}]\}\le4e^{-s}.
+$$
+This tail bound involves only the count. On $j\le\ell<j+1$ use the threshold at $s=2(j+1)$. The expected excess under $P$ on that set is at most $e^{j+1}$ times its $Q$ expectation. Integration of the tail and summation in $j\ge0$ cost $O(\theta^2M^{-3/2}+m^{-1/2})$. Use $\mathbb E_P\ell\le I+1/e$ from $-z\log z\le1/e$ on $[0,1]$ and $\mathbb E_P S=\theta^2 c_u$. This proves both versions of the first bound.
+
+For the remaining bounds let $v$ be the positive unit vacuum in slice Haar measure. The stationary slice pair at 0 and $u$ has density $R^u(x,y)/(v(x)v(y))$ relative to $v^2 dx\otimes v^2dy$. Its integrated square is $Z_{2u}$. Drawing the past and future from these endpoints, attaching the public positions and applying the coins is the same channel on both inputs. Conditional Jensen gives $\mathbb E_P e^{\ell}\le1+Z_{2u}$ and $I\le\log Z_{2u}$ by Jensen on the untruncated likelihood. Integrating the tail beyond $\log(1+Z_{2u})$ proves (1). This uses the actual stationary normalizer. There is no lower bound on a vacuum wave function uniform in the cutoff.
+
+Take $L=na\to\infty$, $a\to0$, $2au\sim C_*\log L$, $M\asymp L$, fixed $\theta>0$. For each matched probe and displacement suppose $J\le L^{3\delta/2+o(1)}$ with $0\le\delta<1$, using $m=\lceil L^{3-2\delta}\rceil$. Then $1+I\le J^{2/3}$ and (1) gives $c_u\le L^{-3(1-\delta)/2+o(1)}$. Spectral Jensen $c_t\le c_u^{t/u}$ at $1\le t\le u$ gives the GA30 edge $3(1-\delta)/C_*$. With only $I\le L^{\delta+o(1)}$, $m=\lceil L^{2-\delta}\rceil$ gives edge $2(1-\delta)/C_*$. With $m\asymp M$ the same Shannon hypothesis gives $(1-\delta)/C_*$. These are exclusions for the limiting differenced spectral measures, taking $at\to T$ first, then $T\to\infty$. Extension to the reconstructed positive spectrum needs GA30's density, matching, rotation, boost and separability hypotheses. Vacuum uniqueness is separate.
+
+## 2. A direct upper estimate for the cost of the signs
+
+Retain positions in this section. Use fair independent signs at those positions as reference $U$, with the same distribution of $X$. Define $A_m=\log\int(dP/dU)^2dU$ for the two strings and $K_m$ analogously for just the product string against $m$ fair signs. Then $I(B;C\mid X)\le D(P\Vert U)\le A_m$, by subtraction of the marginal divergences and Jensen. At every Wilson coupling and for absolute $c>0$ sufficiently small,
+$$
+ K_m\le A_m\le \tfrac12 K_{2m}+C\theta^2 m M^{-3/2},
+ \qquad m\theta^2\le cM.                                      \tag{2}
+$$
+Thus in the sparse test it suffices to bound a scalar exponential moment of **two independent complete experiments**, without a charge proportional to the number of private signs.
+
+Indeed take an independent copy of the entire joint field pair, indicated by a tilde. Define $h_\pm=M^{-3}\sum_x g_x^\pm\tilde g_x^\pm$ and
+$W=M^{-3}\sum_x g_x^-g_x^+\tilde g_x^-\tilde g_x^+$. Summing the squares of the conditional sign densities by the fair averages and then averaging each public site gives the exact identities
+$$
+ e^{A_m}=\mathbb E(1+\theta^2(h_-+h_+)+\theta^4 W)^m,\qquad
+ e^{K_m}=\mathbb E(1+\theta^4W)^m.                              \tag{3}
+$$
+The independent copies are taken **before** reusing all $m$ labels. The $m$th power here comes from independent choices of public positions conditional on those two pairs, not from independence of site variables under one Wilson law. Each $h_\pm$ has the preceding null moment estimates. In particular $\mathbb E\exp(t|h_\pm|)\le1+Ct M^{-3/2}$ for $0\le t\le c_0 M$. To see this, integrate the tail $2\exp[-c_1 M x^{2/3}]$ on $[0,1]$, increasing its prefactor near zero. Use $x\le x^{2/3}$ to absorb $tx$. Since $1+\theta^4W\ge15/16$, bound the first integrand in (3) by $(1+\theta^4W)^m\exp[2m\theta^2(|h_-|+|h_+|)]$. Two Cauchy inequalities give (2). The lower inequality is data processing.
+
+A same-size version follows by Hölder with $p=1+\epsilon$, $0<\epsilon\le1$, $m\theta^2\le c\epsilon M$. The exponential factor still costs at most $C\theta^2m M^{-3/2}$ in log norm. Since $(1+\theta^4W)^{m\epsilon}\le e^{m\epsilon\theta^4}$ and $K_m\ge0$, this gives
+$$
+ 0\le A_m-K_m\le C(\theta^2m M^{-3/2}+m^2\theta^6/M)
+$$
+on choosing $\epsilon$ a sufficiently large absolute multiple of $m\theta^2/M$ in the stated range. Separately either one-string log collision cost is $O(\theta^4 m^2/M^3)$ by $\mathbb E h_\pm=0$ and the same tail integration with the linear term removed.
+
+The remaining moment $K_{2m}$ involves $W$ on the *actual paired field*. A second direct attempt is to use the GA30 displacement estimate again in $\mathbb E W^j$. At an occupied spatial site the past and future insertions now have the same coordinate in every direction. The independent singleton displacements used for $h_\pm$ cannot be made there. In fact $\mathbb E W=c_u^2$ and
+$$
+ m\log(1+\theta^4 c_u^2)\le K_m\le m\log(1+\theta^4).
+$$
+The lower bound is Jensen, the upper bound uses $W\le1$. The latter remains linear even for $m\asymp M$. A useful next estimate would be $\log\mathbb E\exp(2m\theta^4 W)\le L^{\delta+o(1)}$ at $m\asymp M$, $\delta<1$. It would make (2) sublinear and is stronger than just bounding the mean. A large-deviation estimate is required along this route. Neither (2) nor the single-string saving proves it. In particular (2) is a bound for the raw collision cost and does not assert that $A_m-K_m$ is a conditional Shannon entropy.
+
+## 3. Costs and controls
+
+A fresh iid repetition of the complete experiment, including its public list, adds $I,A_m,K_m$ exactly. Under $r$ repetitions the positive log likelihood is at most the sum of the $r$ positive parts, so $J$ costs at most $r^{3/2}J$ by Minkowski. With exact iid draws the estimator of $e^{K_m}$ in (3) has relative variance $(e^{K_{2m}-2K_m}-1)/r$, at most $((1+\theta^4)^m-1)/r$ since $e^{K_m}\ge1$. The count average estimates $\theta^2 c_u$ with variance at most $1/r$, with no general factor $1/m$ on the field part. Exact independent stationary draws and exact likelihoods are not supplied. Holding the field fixed through the list is essential. Replacing each site by a new experiment turns the second expression of (3) into $(1+\theta^4c_u^2)^m$.
+
+For a massless control use the periodic free real scalar with its zero oscillator removed, covariance $L^{-3}\sum_{p\ne0}e^{ip\cdot x-|p|T}/(2|p|)$, $p\in(2\pi/L)\mathbb Z^3$, and $F=\sin\phi(f)$ with a real smooth compactly supported spatial smearing of nonzero integral. Its variance parameter $\sigma_L^2=\mathbb E\phi(f)^2$ is bounded by summation. The linear Gaussian component is $e^{-\sigma_L^2/2}\phi(f)$ by integration by parts. All higher degrees contribute nonnegatively to the same reflected covariance after differencing, by the Gaussian power series in the covariance and convolution of its nonnegative Fourier weights. Restrict the linear component to $1/T\le p_i\le2/T$ in each axis at $T=au\asymp\log L$. The fixed positive difference steps give squared multiplier $\gtrsim T^{-12}$, the covariance per mode $\gtrsim T/L^3$, and there are $\gtrsim(L/T)^3$ modes. Thus $c_u\gtrsim T^{-14}$, incompatible with any of the power savings above. The lower bound on $K_m$ also directly rejects the sparse test.
+
+One can reject the information hypotheses directly on this control. Use an equally spaced periodic grid of fixed spacing with $M\asymp L$. On the union of its finitely many shifted copies in the stencil, the smeared field covariance has operator norm $O(L)$. Indeed the discrete Fourier transform on the grid gives blocks indexed by residue classes of frequencies modulo the reciprocal grid. Each entry is bounded by $M^3/L^3$ times the corresponding alias sum of $|\hat f(p)|^2/(2|p|)$. The nonzero minimum frequency costs $O(L)$, the separated remaining aliases cost $O(1)$ by rapid decay. Consequently under the independent-fields law, $H$ is a function of standard normals with gradient bounded by $C\sqrt L/M^{3/2}\le C'/L$, by the bounded signs, sines and fixed stencil. Its log moment generating function is at most $C t^2/L^2$. To see this for $H=h(Z)$ of mean zero, Jensen-subtract an independent $h(Z')$, integrate the derivative along $Z\cos s+Z'\sin s$ for $0\le s\le\pi/2$, and use Jensen in the uniform angle. The tangent at each fixed angle is a fresh independent standard Gaussian, so the exponential moment of the signed derivative times $t\pi/2$ is at most $\exp(Ct^2/L^2)$. Applying the conditional coin bound gives $\log\mathbb E_Q e^{tS}\le C t^2(L^{-2}+m^{-1})$. Jensen on the likelihood gives $I\ge t\mathbb E_P S-\log\mathbb E_Q e^{tS}$. Optimizing yields $I\gtrsim_\theta \min(m,L^2)/(\log L)^{28}$, even after keeping just the count. This violates each stated power budget.
+
+An independent hidden factor with $q=\lceil e^{L^2}\rceil$ states, uniform stationary law and transition $e^{-a/L^2}I+(1-e^{-a/L^2})\Pi_{\rm const}$ leaves every visible record unchanged. It adds $\log[1+(q-1)e^{-2au/L^2}]\sim L^2$ to log heat. Even a base of independent fair site signs refreshed every time step has $P=Q$ on its visible past and future. This strictly separates the criteria on product models. A claim about the whole reconstructed space would fail without the density test. No such extra factor has been identified in Wilson theory.
+
+[Exact finite diagnostic](geom35.py) enumerates the conditional transcripts and separately computes (3) for a translation-invariant three-state Markov chain. It checks data processing against the endpoint heat. At $m=2$ the product cost before the logarithm is $99689/98304$, compared with $21025/20736$ on resampling the latent states at each site. At $m=3$ they are $25705289/25165824$ and $3048625/2985984$. This is a self-test of the formulas, outside the Wilson theory.
+
+## 4. Source and scope
+
+The following are direct targeted readings of OpenAI's LaTeX at d8a83e95f2784780115951f4e26343f0de305676. No number-theoretic conclusion or unverified arithmetic comparison enters (1)–(3).
+
+* [Euclidean geometry, intro.tex 12–58](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L12-L58) and [166–202](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L166-L202). A shared alphabet costs normalized mean width times log cardinality over any field on a real Hilbert placement. Local invertible weights preserve that value. Here the spatial placement and position law are held fixed while the physical weights enter the likelihood.
+* [Arithmetic tensor geometry, main.tex 2373–2428](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L2373-L2428). For products of nontrivial shared labels over the reals or complexes, assuming a modular spectral flat, correlated signs cancel mismatches and a common permutation projects to the target line. Frobenius cosine $\gamma$ on power $b$ costs $\lceil\epsilon^{-2}\gamma^{-2b}\rceil$ independent samples in that averaging step. In (3) fair sign averaging instead projects out all but matching sign indices, with the count of choices retained by the exact power.
+* [Adelic comparison, main.tex 7644–7667](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L7644-L7667) and [7822–7929](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L7822-L7929). The swap test takes disjoint second-copy pools in its metric space. The entropy defect of a homomorphism on anchored finite abelian registers is a difference of Busemann readings on product states. This geometric entropy need not equal the Shannon divergence in (1).
+* [Simultaneous adelic comparison, main.tex 1826–1903](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L1826-L1903). Mixing two independently indexed nonzero tensors on a common finite abelian group, each with its own tap, bounds either tap increment by the mixed increment via a convexity interval. The independence premise fails between the two Wilson times. The independent factors in (3) are entire pairs. Bounding the other terms together is the substitute for a free mixed tap.
+* [Dedekind zeta, main.tex 3109–3176](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L3109-L3176), [3250–3287](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L3250-L3287) and [5852–5900](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L5852-L5900). In a context with an available finite label the reveal interpolates copies while preserving a diagonal. Normalized reads with a full central label subtract the zero-sum baseline. In a two-clause sensor the private row and shifted row leave exactly the signal degree after coefficient extraction. Here the binary analogue is keeping $B_i C_i$ and explicitly bounding what was lost from the private orientation by (2). No permitted Wilson change of basis removes an unpriced field correlation.
+
+Prior search included the pinned handoff, GA30, [EX30](exterior30.md) on stationary innovations and [J31](jet31.md), the local notes on overlap and entropy, main for “information density” with Wilson, and open PRs for Wilson entropy. No matching estimate identified in those searches. Background searches included [Konrad Osterwalder and Erhard Seiler](https://doi.org/10.1016/0003-4916(78)90039-8) on lattice reflection positivity and [Daniel Russo and James Zou](https://proceedings.mlr.press/v51/russo16.html) on information bounds for adaptive statistics. The argument above uses the existing Wilson displacement lemma and explicit change of measure. No priority claim.

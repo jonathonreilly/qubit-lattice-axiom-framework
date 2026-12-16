@@ -1,0 +1,6 @@
+power 1 all mixed assignments separated at mesh 1e-6
+power 2 all mixed assignments separated at mesh 1e-6
+power 9 all mixed assignments separated at mesh 1e-6
+spatial grid (2, 2, 2) height 2 cuts 256
+spatial grid (3, 2) height 3 cuts 4096
+fair sign extra heat <= 2, surviving loss <= 1/L^2 at every tested wait

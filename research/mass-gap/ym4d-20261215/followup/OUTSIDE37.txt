@@ -1,0 +1,9 @@
+Ladder unit-test variance, finite tilt and exact pins 39073/15625 4
+Exact parity erasure 4 1/81
+Exact parity erasure 7 1/2187
+Averaged gain needs subspace selection; invisible dimension 3
+Inverse spacing, massless and hidden costs 4 4 64
+Inverse spacing, massless and hidden costs 8 16 512
+Inverse spacing, massless and hidden costs 16 64 4096
+3D forest sizes and rung counts verified through d = 10
+bridge loop ABCDEFA chord norm below 0.965

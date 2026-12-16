@@ -1,0 +1,8 @@
+reversible projective and endpoint overlap checks 360
+cycle ratio at N=1000 0.250000617
+angular transfer norms and Lipschitz constants OK
+beta=1, improvement in log ratio per link 0.567239
+beta=3, improvement in log ratio per link 0.596981
+beta=10, improvement in log ratio per link 0.605006
+beta=30, improvement in log ratio per link 0.607149
+conditional plane parity OK, extra inter-plane coupling detected

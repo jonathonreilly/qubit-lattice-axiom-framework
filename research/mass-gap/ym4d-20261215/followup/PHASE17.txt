@@ -1,0 +1,3 @@
+exact group translations at increasing denominator sets
+constant kernel and translation difference controls
+unconditioned invariant multiplicity, phase Cesaro limit, and nontrivial difference

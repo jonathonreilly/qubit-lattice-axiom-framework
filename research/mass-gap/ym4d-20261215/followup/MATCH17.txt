@@ -1,0 +1,4 @@
+b=2; sites=16; non-tree cycles=17; d=51; independent
+b=4; sites=256; non-tree cycles=513; d=1539; independent
+Exact exponent margins and Gaussian quadratic covariance control passed.
+Polynomial-cell Stein exponent margins: (Fraction(-44, 25), Fraction(-1, 25), Fraction(-3, 50), Fraction(-2, 25), Fraction(-12, 25))

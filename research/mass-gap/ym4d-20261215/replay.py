@@ -12,6 +12,8 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "REPAIR25-THERMAL.txt": ("repair25-thermal", ""),
+    "LIFT25-PHASE.txt": ("lift25-phase", ""),
     "TIMELINE25-GOOD.txt": ("timeline25-good", ""),
     "ALT25-LOCAL.txt": ("alt25-local", ""),
     "ETA25-GAUSS.txt": ("eta25-gauss", ""),

@@ -1,0 +1,17 @@
+m 2 minus mean logW 0.577578873369 m/2 sym info 0.577578873369
+m 3 minus mean logW 0.866368310054 m/2 sym info 0.866368310054
+m 4 minus mean logW 1.155157746739 m/2 sym info 1.155157746739
+forward 0.267977242962 bound 0.69314718056 reverse 0.309601630407
+rare a 0.3 J off 0.00422972 forward 0.6137333 reverse 1.78890069 binary lower 1.75880133 forward D2 1.16111481
+rare a 0.1 J off 4.52095e-07 forward 0.68816592 reverse 6.54149419 binary lower 6.53899037 forward D2 1.36652497
+rare a 0.03 J off 3.12457e-18 forward 0.69267922 reverse 19.44184465 binary lower 19.44161053 forward D2 1.38442368
+rare a 0.01 J off 3.71992e-48 forward 0.69309718 reverse 53.90660868 binary lower 53.90658368 forward D2 1.38609438
+phase r,B,g,ell 2 3 0.8 2 reverse lower -0.63052985
+phase r,B,g,ell 2 3 0.8 20 reverse lower 1.15395564
+phase r,B,g,ell 2 3 0.8 100 reverse lower 10.14972605
+phase r,B,g,ell 3 5 0.9 2 reverse lower -0.63865911
+phase r,B,g,ell 3 5 0.9 20 reverse lower 0.05928968
+phase r,B,g,ell 3 5 0.9 100 reverse lower 5.91947869
+one-period a 0.001 eps 0.126428 reverse 10.819817237 coarse lower -0.693147181
+one-period a 0.0001 eps 0.039998 reverse 13.122413246 coarse lower -0.668999352
+one-period a 1e-05 eps 0.012649 reverse 15.424998471 coarse lower -0.639451723

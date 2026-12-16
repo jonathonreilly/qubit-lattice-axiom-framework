@@ -1023,4 +1023,45 @@ Its zero compact mode starts as a kinetic density mixing the two species. There 
 
 **GUESSED • next.** Compare the lower size from (3187) to the upper size from propagation of a local source, and look for a quantitative restriction on the timelike spectral measure of the source. The unknown dynamics is now in the way the source expands and returns in the radial variable.
 
-RESULT: PROVED by the author, the unit radial kinetic coefficient (3180) and the spin-two concentration bounds (3185)–(3187) under the stated continuum assumptions. The argument gives no atom exclusion for weight zero and no infrared decay beyond the kinematic constraints yet. First missing step toward the gap is control of the low-mass timelike weight. No full solution or independent verification.
+## A one-dimensional condition on the exterior
+
+**PROVED in build.md §§905–909.** The normalized transverse energy is a probability distribution measured by commuting operators. Mass waves have speed at most one in quadratic transportation distance. Local stress creates sources at zero radius, with the powers of invariant mass in (3195). Dividing the trace and longitudinal spin-two sources by mass squared gives opposite exterior fields, with finite weighted integral at the ultraviolet end. I could not prove finiteness at infinity or use an endpoint anomaly identity.
+
+**PROVED in build.md §§910–912.** The mixed polarization has just one power of mass. Its divided, regularized response would be large at distances of order the inverse regulator in any gapless character, by (3205). A Hardy inequality in one axial angular sector outside a fixed radius with coefficient \((1+1/(2\log r))^2/r^2\) suffices for the full mass gap, (3211)–(3214). There is also (3207) with an arbitrarily slowly accumulating improvement on one, when the test vectors can extend to the center. The estimates are sufficient conditions. They still require information about the physical invariant mass operator.
+
+**GUESSED • test the coefficient.** Understand how the unit coefficient arises in free gauge fields. Check whether it is sharp for just the mixed stress sector and whether any excess can be deduced from the nonabelian theory.
+
+**PROVED in build.md §§913–914.** Free Maxwell fields attain the unit coefficient even on color singlets. The gap test needs more than that angular calculation. A uniform unit lower bound with the core allowed would rule out unbounded enhancement of the critical spin-two weight, by (3215).
+
+**PROVED in build.md §§915–918.** I can test a single nonzero transverse momentum relative to zero in a three-stress measurement (3225)–(3228). No ultraviolet contact term is needed after the specified subtraction. There is a second version with a packet of the mixed polarization, a single transverse position and positive Euclidean time separations. See (3232)–(3237). It works because a gapless theory would have to put appreciable energy at intermediate distances in the transverse plane. I have not proved the required upper estimate. The Euclidean formula can amplify errors exponentially.
+
+## Removing the boost
+
+**PROVED in build.md §§919–925.** Multiply the three-point function by a polynomial in the three pairwise null-time differences, with high even powers. The resulting ordinary and null time orderings agree after the specified regularization. Near a purely spatial triangle the transform is smooth, and only one null ordering contributes at the chosen momenta. The answer is a sum of resolvent pairings against the measured null energy, (3243). Compact propagation bounds the radii of all those packets. The new proof uses one fixed **nonzero** triangle per scale and no large boost, (3240), (3250). I do not have (3250) for Yang–Mills.
+
+
+## One short circle and an electric screening estimate
+
+**PROVED in build.md §§926–938.** Retain the spatial connection averaged over the circle, which is unchanged by compact reflection. A center-neutral odd measurement has conditional mean zero. Static spatial fluctuations then enter the lower bound through a minimization over spatially varying test colors. The negative term of (3255) matters at a larger order than the net answer. Equations (3257), (3291) and (3293) recover the coefficient \(\kappa/(3\beta s^2)\) for the conditional scalar stiffness at very long wavelengths. In (3297) the decay rate for bounded readings on the actual Wilson law can approach its square root, over a growing interval in screening lengths. See §926 for the earlier physical prediction. This uses the stated initial weak histories and includes the original Wilson action without refinement.
+
+**ARGUED • next question.** The additive error in (3297) obstructs a mass inference at fixed coupling. A mechanism for paying for a collection of bad patches instead of requiring all the patches in the whole system to be good might remove that error. Even a sharp electric mass at small compact length leaves the even magnetic sector and the four-dimensional infrared question open.
+
+## After opening space on the bare lattice
+
+**PROVED in build.md §§939–946.** For the bare Wilson law I can remove the additive error. The lower bound on the strict center-neutral odd threshold in Theorem 1572 is asymptotically at least \(\sqrt{\kappa/3}/(s\sqrt\beta)\) in lattice units. In the proof I used the group curvature of the scalar action and the Haar correction, paid for excessive gradients by random marks preserving convexity, and charged a long failed factor for how far it can carry a disagreement. This last step is needed since the number of blocks touched by one factor need not be linear in its range.
+
+**ARGUED • continuing.** Here the main issue for the matched theory is the true dependence from integrating out arbitrarily many wavelengths smaller than the reference grid. An averaged TV estimate on one finite box permits very rare information about an odd state. The argument for (3317) would need an exact representation with spatially local failures. This is separate from finding a mass for even states or opening the short circle.
+
+## Passing from the bare screen to refining trajectories
+
+**PROVED in build.md §§947–953, under the stated construction inputs.** Theorem 1583 gives a strict electric lower bound on the ordinary continuum local sector at selected small periodic lengths \(a\), after opening all three other directions. In units of \(1/a\) the lower bound in (3339) is \(c/(\sqrt w\,(2+\log w))\), \(w=\log(1/a)\). The loss compared to the leading prediction comes from (3332) and the adaptive comparison. I used finite local changes whose inverses are also local, and compared one-site conditional laws in a product containing the whole finer history. The rate passes to the physical fields by first taking a spectral support bound at each bounded approximation, then taking the accuracy limit in moments.
+
+**ARGUED • missing physics.** A compact-reflection-odd field can test a momentum density, but at small circumference its gap does not exclude an effective gapless even theory or a change in the spectrum as the circumference becomes large. The main question is still a four-dimensional infrared one.
+
+## Paying for a rare conditional error
+
+**PROVED in build.md §§954–959, under the stated inputs.** The extra logarithm in (3339) can be removed. Equation (3353) gives the leading lower coefficient \(\sqrt{\kappa/3}\) in units of \(1/(a\sqrt{g_{\rm run}\log(1/a)})\). In Lemma 1587 the prediction of an error is made with the final exterior of its ball fixed. For disjoint balls with collars a product of such predictions, each stopped at its own high value, is a martingale even for a comparison reading the blocks in adaptive order. The weak bound with common pins lets one apply this device for large predictions originally made without the whole exterior.
+
+**ARGUED • what would complete this test.** A matching upper bound must come from an odd gauge-invariant local vector with nonzero overlap near that energy. The scalar mode in isolation is colored. One candidate is its product with a magnetic field, made into a singlet at the insertion. At momenta \(O(1/(a\sqrt w))\) one expects a nearly free magnetic field even without estimates at the longer magnetic scale. A second issue is the possible presence of low odd states at large \(a\), where there is no small parameter from the compactification.
+
+RESULT: PROVED by the author under the stated inputs, (3353) the leading Debye lower bound in the compact-reflection odd local sector with three directions open, (2933) a two-circle spectral asymptotic, and (3250) a four-dimensional gap criterion. The one-circle argument does not yet prove the matching upper bound or control even states. The first missing step for the full triangle route is the infrared estimate (3250) for actual Yang–Mills readings. No full solution or independent verification.

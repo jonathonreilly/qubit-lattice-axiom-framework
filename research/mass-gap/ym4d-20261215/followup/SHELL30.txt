@@ -1,0 +1,3 @@
+b, links U/S, max load, longest row 2 24 16772 728 29
+b, links U/S, max load, longest row 4 192 37612 1016 37
+Gaussian OU checks 3, transpose controls rejected 3, slack checks 49

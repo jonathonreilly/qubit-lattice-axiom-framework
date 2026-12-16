@@ -1,0 +1,1 @@
+all cubic powers, position charges and two failed estimates passed

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Cubic stops at every fixed depth
+
+The [path summation](cube15.md) controls the original real cube terms at $\lambda\ge m^{6/5+e}$ with $R\asymp m^{1+e/2}$ under the neutral seed. Keeping the derivative location removes a loss of the full radius. [Check](cube15.py) and [output](CUBE15.txt).
+
 ## Centering the nonlinear filling terms reaches five halves with slack
 
 The [centered planar merge](quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain. [Check](quarter14.py) and [output](QUARTER14.txt).

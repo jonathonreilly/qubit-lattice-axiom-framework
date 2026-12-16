@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6/unspecified gap-20261215
-lease_until: 2026-12-16T00:25:00Z
+lease_until: 2026-12-16T01:30:00Z
 
 ## State of attack
+
+**Cubic stops at every fixed depth.** The [path summation](../../../../../research/mass-gap/ym4d-20261215/followup/cube15.md) controls the original real cube terms at $\lambda\ge m^{6/5+e}$ with $R\asymp m^{1+e/2}$ under the neutral seed. Keeping the derivative location removes a loss of the full radius. Obtain the matching smooth residual and signed transport gains, and test the full assembly at these powers.
 
 **Centering the nonlinear filling terms reaches five halves with slack.** The [centered planar merge](../../../../../research/mass-gap/ym4d-20261215/followup/quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain. Audit the prefix error in (Z14.3) and the larger-grid self-test. A further improvement needs three-factor cancellation and better control of the first residual, or a different mechanism. In parallel test local spectral survival outside the gapless weak-field scales of action14.
 
@@ -122,6 +124,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Cubic stops at every fixed depth under the hypotheses above. Obtain the matching smooth residual and signed transport gains, and test the full assembly at these powers.
 
 - argued: Centering the nonlinear filling terms reaches five halves with slack under the hypotheses above. Audit the prefix error in (Z14.3) and the larger-grid self-test. A further improvement needs three-factor cancellation and better control of the first residual, or a different mechanism. In parallel test local spectral survival outside the gapless weak-field scales of action14.
 

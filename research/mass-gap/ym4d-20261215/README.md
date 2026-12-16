@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [path summation](followup/cube15.md) controls the original real cube terms at $\lambda\ge m^{6/5+e}$ with $R\asymp m^{1+e/2}$ under the neutral seed. Keeping the derivative location removes a loss of the full radius.
+
 The [centered planar merge](followup/quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain.
 
 The [separated action calculation](followup/action14.md) constructs a candidate nontrivial time representation with a simple invariant direction and lower edge **zero** for the specified observables in a weak-field regime. Spatial averages survive, and finite separated words have the free curvature Wick-square moments under subpower growth of $J$ in $\lambda$. This does not settle the interacting tuning.

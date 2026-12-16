@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[R22 full integration and exact next estimates](followup/R22-REPLAY.md): 183 finite diagnostics, all 158 saved outputs matched; no proof verification. The matched continuum remains unsolved.
+
 [VS22](followup/alternative22-staples.md) controls actual single-link conditional variation from the transfer Dirichlet with a staple-dependent activation tending to beta/2 on good staples. [GO22](followup/continuous22-gauge.md) proves an actual full-link block gap at equal inverse coupling and extends passing references to a positive density of full-strength disjoint spatial plaquettes. [SV22](followup/sector22-virtual.md) suppresses persistent wrong-label blocks by every-slice simultaneous marks, proves the hard-temporal decoded-zero top simple, and computes its leading virtual-syndrome and thermal coefficients exactly at fixed cutoff.
 
 [EP22](followup/matching22-endpoint.md) removes the exact gauge null from both rooted endpoint score directions and gives a seven-dimensional lower covariance edge c/lambda^2 at zero momentum; their optimal deterministic linear curvature projection still vanishes on physical scales. [AF22](followup/replica22-fouraxis.md) raises the four-axis mixed root activation bound to 248/125, and gives an extensive raw pressure lower bound by conditional packing.

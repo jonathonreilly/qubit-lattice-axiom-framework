@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 integrated handoff
+
+[Complete replay, source scope and next obligations](R22-REPLAY.md): 183 finite diagnostics, all 158 saved outputs matched. Same-lineage only.
+
 ## R22 local coercivity, full-stiffness blocks and virtual syndrome coefficient
 
 [VS22](alternative22-staples.md) controls actual single-link conditional variation from the transfer Dirichlet with a staple-dependent activation tending to beta/2 on good staples. [GO22](continuous22-gauge.md) proves an actual full-link block gap at equal inverse coupling and extends passing references to a positive density of full-strength disjoint spatial plaquettes. [SV22](sector22-virtual.md) suppresses persistent wrong-label blocks by every-slice simultaneous marks, proves the hard-temporal decoded-zero top simple, and computes its leading virtual-syndrome and thermal coefficients exactly at fixed cutoff. [Check](alternative22-staples.py) and [output](ALTERNATIVE22-STAPLES.txt). [Check](continuous22-gauge.py) and [output](CONTINUOUS22-GAUGE.txt). [Check](sector22-virtual.py) and [output](SECTOR22-VIRTUAL.txt).

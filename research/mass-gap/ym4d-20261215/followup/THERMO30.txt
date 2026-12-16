@@ -1,0 +1,4 @@
+TH30.7: exact rational square and six-edge gains, raw-flip control pass
+TH30.2 r=2: noncommuting star fillings 858, spare-direction fillings 6; translation bound pass
+TH30.2 r=3: noncommuting star fillings 5394, spare-direction fillings 6; translation bound pass
+TH30.5-6: hard and soft two-bit swap, clipped field term and omission control pass

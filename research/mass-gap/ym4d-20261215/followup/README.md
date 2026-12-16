@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A larger cutoff for smooth self-correlations
+
+The [self-test](qpair14.md) argues $\|Q_R\|_2\lesssim\Lambda^{-11/9}$ for $\Lambda^{3/4}\le R\le M\asymp\Lambda^{8/9}$ with $\lambda\ge\Lambda$ under a passing seed, allowing logs. It uses an unbounded multiplier in one integral. [Check](qpair14.py) and [output](QPAIR14.txt).
+
 ## Centered transport pairs and the 18/7 bound
 
 The [combined estimate](power14.md) argues $\beta\le C_\epsilon n^{18/7+\epsilon}$ at every sufficiently large passing seed, for each fixed $\epsilon>0$. It uses [color centering](color14.md) and a [second power audit](sharp14.md). No endpoint, matching or existence assertion follows. [Check](color14.py) and [output](COLOR14.txt). [Check](sharp14.py) and [output](SHARP14.txt). [Check](power14.py) and [output](POWER14.txt).

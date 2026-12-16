@@ -1,0 +1,3 @@
+M19.3 exact normalized one-slice prediction: 64 transfer/mark/lag cases.
+M19.2 exact pointwise budget and consecutive-frequency tail check (5 ratios).
+M19 cutoff/window exponents and massless/constant-mode controls.

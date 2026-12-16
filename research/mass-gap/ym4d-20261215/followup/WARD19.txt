@@ -1,0 +1,16 @@
+alpha 1/4 new relative powers (Fraction(-1, 1), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) old 0
+alpha 3/10 new relative powers (Fraction(-6, 5), Fraction(-1, 5), Fraction(-2, 5), Fraction(-1, 5)) old 1/5
+alpha 8/25 new relative powers (Fraction(-32, 25), Fraction(-2, 25), Fraction(-9, 25), Fraction(-2, 25)) old 7/25
+alpha 33/100 new relative powers (Fraction(-33, 25), Fraction(-1, 50), Fraction(-17, 50), Fraction(-1, 50)) old 8/25
+packing slack 1 order 3 magnetic cutoff power -1 electric relative square power -4
+packing slack 1/2 order 5 magnetic cutoff power -1/2 electric relative square power -2
+packing slack 1/4 order 9 magnetic cutoff power -1/4 electric relative square power -1
+packing slack 1/10 order 21 magnetic cutoff power -1/10 electric relative square power -2/5
+Aggregate electric cutoff and shell powers verified.
+Correlated bit control s 3 eps 1/8 rho 15/16 mean deficit 4960/41019 near-one centered dimension 6 threshold 9920/41019
+Correlated bit control s 4 eps 1/32 rho 63/64 mean deficit 431855124366042283037163988202113/13928560242675975437501509386581250 near-one centered dimension 10 threshold 431855124366042283037163988202113/6964280121337987718750754693290625
+Stationary transfer control m 8 lag 1 linear eigenvalue power 7/8 neutral count 5
+Stationary transfer control m 16 lag 2 linear eigenvalue power 225/256 neutral count 5
+Stationary transfer control m 32 lag 4 linear eigenvalue power 923521/1048576 neutral count 5
+Stationary transfer control m 64 lag 8 linear eigenvalue power 248155780267521/281474976710656 neutral count 5
+Conditional twin versus independent normalization verified.

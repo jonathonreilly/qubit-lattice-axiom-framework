@@ -1,0 +1,1 @@
+Two-Ward residual, cutoff, Gaussian modulus and shrinking-window exponent budgets match.

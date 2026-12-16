@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A necessary passing bound at sixteen sevenths with positive slack
+
+The [joint assembly](passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions. [Check](eight16.py) and [output](EIGHT16.txt). [Check](passing16.py) and [output](PASSING16.txt).
+
 ## An extremal field average and averaged cube errors
 
 The [extremum over deterministic weights](high16.md) controls arbitrary bounded weights on aligned cells, $\|Q_R\|_2\lesssim R^{-2}+G/M$. The [averaged real terms](real16.md) vanish already at $\lambda\ge m^{1+e}$ for high differences under the seed, using ordinary area moments. Neither estimate alone controls the full phase. [Check](high16.py) and [output](HIGH16.txt). [Check](real16.py) and [output](REAL16.txt).

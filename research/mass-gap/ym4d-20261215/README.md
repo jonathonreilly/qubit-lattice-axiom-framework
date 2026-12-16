@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [joint assembly](followup/passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](followup/eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions.
+
 The [extremum over deterministic weights](followup/high16.md) controls arbitrary bounded weights on aligned cells, $\|Q_R\|_2\lesssim R^{-2}+G/M$. The [averaged real terms](followup/real16.md) vanish already at $\lambda\ge m^{1+e}$ for high differences under the seed, using ordinary area moments. Neither estimate alone controls the full phase.
 
 The [multiscale spatial differences](followup/scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$.

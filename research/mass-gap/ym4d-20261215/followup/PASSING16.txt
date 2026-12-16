@@ -1,0 +1,4 @@
+slack 9/1000 raw first 1811/14000 filled -9/400 other stops except outer cutoff -9/500
+slack 1/317 raw first 613/4438 filled -5/634 other stops except outer cutoff -2/317
+slack 1/10000 raw first 19979/140000 filled -1/4000 other stops except outer cutoff -1/5000
+slack 0 raw first 1/7 filled 0 other stops except outer cutoff 0

@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**A necessary passing bound at sixteen sevenths with positive slack.** The [joint assembly](../../../../../research/mass-gap/ym4d-20261215/followup/passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](../../../../../research/mass-gap/ym4d-20261215/followup/eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions. Audit the closed derivative loops and first filling. Beat $Rh$ and $m^4h/\lambda^2$ simultaneously, or avoid their absolute costs. No divergent seeds, interacting matching or positive edge have been established.
+
 **An extremal field average and averaged cube errors.** The [extremum over deterministic weights](../../../../../research/mass-gap/ym4d-20261215/followup/high16.md) controls arbitrary bounded weights on aligned cells, $\|Q_R\|_2\lesssim R^{-2}+G/M$. The [averaged real terms](../../../../../research/mass-gap/ym4d-20261215/followup/real16.md) vanish already at $\lambda\ge m^{1+e}$ for high differences under the seed, using ordinary area moments. Neither estimate alone controls the full phase. Combine the gains with signed derivative lists. Test the extremizing child restriction and the shared-prefix derivative at larger fillings.
 
 **Momentum control even for scalar marks.** The [multiscale spatial differences](../../../../../research/mass-gap/ym4d-20261215/followup/scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$. Control the low-momentum scalar sector. Check whether rotational or concentration estimates can exclude spectral mass all the way to a positive physical threshold.
@@ -148,6 +150,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A necessary passing bound at sixteen sevenths with positive slack under the hypotheses above. Audit the closed derivative loops and first filling. Beat $Rh$ and $m^4h/\lambda^2$ simultaneously, or avoid their absolute costs. No divergent seeds, interacting matching or positive edge have been established.
 
 - argued: An extremal field average and averaged cube errors under the hypotheses above. Combine the gains with signed derivative lists. Test the extremizing child restriction and the shared-prefix derivative at larger fillings.
 

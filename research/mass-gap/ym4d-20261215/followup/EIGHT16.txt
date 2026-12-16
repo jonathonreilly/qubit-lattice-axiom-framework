@@ -1,0 +1,5 @@
+slack 0 old error excess 1/14 total 0
+slack 1/100 old error excess 179/2800 total -1/50
+slack 1/317 old error excess 613/8876 total -2/317
+slack 1/10000 old error excess 19979/280000 total -1/5000
+formal insertion checks passed

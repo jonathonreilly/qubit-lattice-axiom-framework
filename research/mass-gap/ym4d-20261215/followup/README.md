@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Undifferentiated packets at shorter length
+
+The [singleton expansion](low16.md) obtains the joint characteristic limit for arbitrary smooth magnetic profiles, including nonzero integral, at $\lambda\ge m^{3/2+e}$ under the passing and period assumptions. The centered products gain $m^{-1/2}$ even at large fixed depth. [Check](low16.py) and [output](LOW16.txt).
+
 ## A different expansion tree for each exposed test
 
 The [joint frame calculation](joint15.md) extends the gapless color-singlet representation of bounded magnetic probes to $\lambda\ge m^{6/5+e}$ along passing sequences, with fixed difference order $k>4/e$ and the stated large periods. It controls the joint characteristic function even when the reflected and translated trees disagree on every scale. [Check](joint15.py) and [output](JOINT15.txt).

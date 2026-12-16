@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [singleton expansion](followup/low16.md) obtains the joint characteristic limit for arbitrary smooth magnetic profiles, including nonzero integral, at $\lambda\ge m^{3/2+e}$ under the passing and period assumptions. The centered products gain $m^{-1/2}$ even at large fixed depth.
+
 The [joint frame calculation](followup/joint15.md) extends the gapless color-singlet representation of bounded magnetic probes to $\lambda\ge m^{6/5+e}$ along passing sequences, with fixed difference order $k>4/e$ and the stated large periods. It controls the joint characteristic function even when the reflected and translated trees disagree on every scale.
 
 At $m^2\log^2(2m)=o(\sqrt\beta)$ the [hybrid path comparison](followup/frames15.md) controls translated and reflected local probes jointly. The [singlet calculation](followup/singlet15.md) identifies the time representation they generate with the color-invariant free magnetic Fock space. It has a simple vacuum and a gapless continuum. This excludes a positive gap with that matching and tuning only.

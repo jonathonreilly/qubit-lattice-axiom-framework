@@ -1,0 +1,5 @@
+slack 1/100 depth 1000 residual -1/200 ratio -1/200
+slack 3/1000 depth 3334 residual -3/2000 ratio -3/2000
+slack 1/10000 depth 100000 residual -1/20000 ratio -1/20000
+slack 0 depth 1 residual 0 ratio 0
+finite kernel shells passed

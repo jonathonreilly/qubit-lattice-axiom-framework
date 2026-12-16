@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Actual Wilson hard-end parity transport suppression (R20)
+
+[hard20.md](hard20.md) uses an exact one-layer Wilson signed insertion with all eight temporal seams, simultaneous defect costs, Parseval, uniform-fiber lifting and product-reference transport. It bounds actual hard-end thermal/Perron kinetic parity Hamming transport by C N β^(18+108/min(n,u)) exp(−αβ), α=6−3√3, and the first normalized soft-crossing coefficient by u times the same quantity. This gains a dynamical exponential factor over the trivial volume estimate; the analytic remainder is fixed-cutoff only and finite softening is uncontrolled. Same-lineage checked. [Check](hard20.py) and [output](HARD20.txt).
+
 ## Common decoded flux block across fugacity endpoints and adjoint kinetic obstruction (R20)
 
 [flux20-wilson.md](flux20-wilson.md) directly bounds wrong decoded class in true Wilson and preserves its own normalized heat. [flux20-fugacity.md](flux20-fugacity.md) extends pinching uniformly through the full positive fugacity interpolation, without a simple endpoint vacuum, and controls the decoded-zero block at the all-closed endpoint relative to true neutral isotropic Wilson. [continuous20-adjoint.md](continuous20-adjoint.md) shows the same kinetic-reference monotonicity fails in the actual unrestricted cosh adjoint operator. Same-lineage audit only. [Check](flux20-wilson.py) and [output](FLUX20-WILSON.txt). [Check](flux20-fugacity.py) and [output](FLUX20-FUGACITY.txt). [Check](continuous20-adjoint.py) and [output](CONTINUOUS20-ADJOINT.txt).

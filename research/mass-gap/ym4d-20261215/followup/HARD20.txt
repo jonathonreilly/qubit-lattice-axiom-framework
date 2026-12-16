@@ -1,0 +1,2 @@
+HE20.2-3 exact Parseval, lift entropy and sequential coupling marginals: pass
+HE20.4 actual toy top derivative and non-suppressed-character control: pass

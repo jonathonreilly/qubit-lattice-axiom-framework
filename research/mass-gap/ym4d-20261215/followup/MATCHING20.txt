@@ -1,0 +1,7 @@
+compact curl exact rank lower + gradient upper 4 32 3/16
+compact curl exact rank lower + gradient upper 5 215 129/250
+compact curl exact rank lower + gradient upper 6 752 47/54
+compact curl exact rank lower + gradient upper 8 4064 381/256
+exact Gaussian compact-score Wick cov = variance 13/2 ; residual 23817/512
+conditional characteristic product bound and correlated boundary control passed
+shared-sign digital and rare-bit normalization controls passed

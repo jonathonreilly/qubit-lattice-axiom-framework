@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Unseeded stationary Wilson spectral rank and nonlinear matching obstruction (R20)
+
+[ward20.md](ward20.md) replaces the seeded sparse packet entropy estimate by conditional Haar Ward differentiation with summable tails and obtains an actual neutral Wilson low-energy rank floor at polynomial weak-coupling scales. [matching20.md](matching20.md) derives, conditionally on ordinary Wilson susceptibility saturation and the inherited Fourier cap, nonlinear block-score decoupling in dense smooth action smears via conditional CLT. Both are same-lineage checked, not independent proofs; neither gives a matched physical gap. [Check](ward20.py) and [output](WARD20.txt). [Check](matching20.py) and [output](MATCHING20.txt).
+
 ## R20 magnetic flux repair and Perron-normalized adjoint block separation
 
 [F20.1–10](flux20.md) use simultaneous defect-mark costs, local two-slice Eulerian filling, and a gauge-invariant nearest closed spatial-code decoder (all magnetic classes allowed, with tie label) to isolate actual adjoint magnetic blocks without deleting extensive small defects. At K=⌊β^(1/4)⌋ and n,P≥8K+20 the actual adjacent-label mismatch is at most C N[exp(−cβ^(5/4))+exp(−cnβ^(1/4))], uniformly in time period; the stationary limit at fixed spatial cutoff gives the same Rayleigh loss for the blockwise positive transfer. The true normalized heat ratio and relative HS powers agree as u times this error vanishes, including any fixed exponential n,u growing with β. This is a sector pinching, not individual block heat or Wilson equivalence; both source lines revisited with exact pins and mirror caveats. Same-lineage audit found no blocker under inherited S19.3. [Check](flux20.py) and [output](FLUX20.txt).

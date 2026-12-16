@@ -1,0 +1,5 @@
+Dense 3D shell majorants and summable differentiated-packet tails passed.
+Exact common-prefix radial commutator cancellation passed.
+Actual correlated finite stationary transfer, noisy bits, HS and martingale contraction passed.
+Independent-field control: collision heat proxy exactly one, mutual information zero.
+Massless independent oscillator control has extensive short-time log heat.

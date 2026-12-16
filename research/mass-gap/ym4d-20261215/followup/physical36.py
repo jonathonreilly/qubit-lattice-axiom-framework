@@ -87,3 +87,28 @@ for m in (10**5, 10**7):
     assert ratio(0) < .001 and ratio(3*log(L)) > .999
     assert L**3/(log(L)**3) > L**2
 print('critical exponent 4A, hidden log heat > .68, late ratio > .999')
+
+# Moving logarithmic family. Restrict attention to the principal branch
+# and enumerate both grids. The algebraic check of the depth formula
+# supplements the asymptotic count in the note.
+for power in (20, 40):
+    delta = 1/power
+    p = 1-2*delta
+    size = 1024
+    seen = 0
+    for depth in [delta, 1.5*delta, 2*delta]:
+        D = (2*cmath.atan(2).real)/(pi-depth)
+        for grid in (size,2*size):
+            for j in range(grid):
+                root = 2*cmath.exp(1j*pi*(2*j+1)/grid)
+                z = 2*cmath.atanh(root)/D
+                if abs(z.imag) >= pi:
+                    continue
+                seen += 1
+                w = cmath.tanh(z/4)
+                assert 0 < 1-abs(w)**2 < 3*delta
+                assert cmath.cosh(z/2).real < 2*delta
+                assert abs(1-p+p/w**2) < 1
+                assert abs(1/w**2) > 1
+    assert seen > 100
+print('moving family passes filtered region, unfiltered bases above one')

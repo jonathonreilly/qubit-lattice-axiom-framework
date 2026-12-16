@@ -1,0 +1,7 @@
+exact reflected pairs 124, diagonal 27/512, fourth difference and Jensen controls passed
+two windows, fast and slow signs, exact rational variance passed
+L, sign heat, reverse binary/log L, late tiny-overlap ratio
+1000 1.999994377 0.824817 0.655933
+100000 1.999999998 0.844897 0.788883
+10000000 2.000000000 0.853498 0.875157
+massless ratio at T=1000 0.997006, putative bound 0.324652

@@ -136,10 +136,34 @@ At the center the imaginary coordinate $4\arctan(R_0)/R_0$ decreases strictly in
 
 Each such zero costs at least $-\log((1/2+r_0)/(1+r_0/2))>0$ in $G(1/2)$. Choose $J$ large enough to exceed $4b\log2+b$ in total. In (1a) if any such charge is paired, its length is at least $c_J/b$ and its minimum modulus at most $r_0$, hence its weighted cost is exponential. If none is paired the displayed $G$ loss persists. The mechanism also explains why a single copy in a finite diagnostic need not defeat the contact term.
 
+### Retaining the full leading exponent
+
+One can even take $p\uparrow1$ in a family that defeats both estimates on the original disk. The constants of (1) are uniform for $p\ge1/2$ by its proof. Start afresh with $3n^3$ unit factors and append $J=\lceil\delta^{-2}\rceil$ factors, where $\delta=1/\log m$. Keep $\alpha=1/2$, $\beta=2\log m$, $s$ and $b$ as above. For equally spaced $\delta_j\in[\delta,2\delta]$ including the endpoints put
+$$
+ H_0=2\arctan(2),\qquad D_j=H_0/(\pi-\delta_j),\qquad
+ \lambda_{j,+}=\cosh^8(D_jz/2),\quad
+ \lambda_{j,-}=2^{-8}\sinh^8(D_jz/2).
+$$
+The new factors start at order $8b$ in the normalized trace and cost $O(b\log^2 m)$ extra in its unnormalized exponential type. Thus the order-$4b$ coefficient and the type bound used above still hold.
+
+The relevant roots satisfy $\tanh(D_j\zeta/2)=2e^{iy}$ for the two grids $(2l+1)\pi/(8b)$ and $(2l+1)\pi/(16b)$. The quotient $(1+2e^{iy})/(1-2e^{iy})$ has argument of absolute value
+$$
+ H(y)=\pi-\arctan(4|\sin y|/3)\ge H_0
+$$
+and absolute log modulus at most $\log 3$. Since $D_j<1$ eventually, only the principal branch can be in the strip $|\operatorname{Im}\zeta|<\pi$. There $|\operatorname{Re}\zeta|\le2$ and $\pi-2\delta\le|\operatorname{Im}\zeta|<\pi$. Consequently $\operatorname{Re}\cosh(\zeta/2)\le\delta\cosh(1)<2\delta$. Taking $p=1-2\delta$ discards every one of these roots by (2) and yields $X_b\le L^{3+4/h-8A+o(1)}$.
+
+On $|y-\pi/2|\le c_1\sqrt\delta$ with $c_1>0$ sufficiently small, $H(y)-H_0=O(c_1^2\delta)$, so the depth below the top edge is between $\delta/2$ and $2\delta$. Since
+$$
+ 1-|\tanh(\zeta/4)|^2=
+ \frac{2\cos(\operatorname{Im}\zeta/2)}
+ {\cosh(\operatorname{Re}\zeta/2)+\cos(\operatorname{Im}\zeta/2)},
+$$
+the original disk moduli after division by $s$ are $1-\Theta(\delta)$. The map from $(D,y)$ to $\zeta=2\operatorname{arctanh}(2e^{iy})/D$ has independent imaginary and real derivatives at $(H_0/\pi,\pi/2)$. All upper strip roots approach this chart because $H$ has a strict minimum there on the positive sine half. The two grids are disjoint, and $\delta/J\gg1/b$, so these roots are distinct and separated from opposite charges by $\gtrsim1/b$, also after mapping to the disk. At least order $Jb\sqrt\delta$ such roots each cost $\gtrsim\delta$ at $1/2$ in PH35. Hence the old unpaired log loss exceeds the contact by order at least $b/\sqrt\delta$. Pairing even one of them in PH35 (1a) costs at least $\exp(\Omega(b\delta))$ including its prefactor $r^{4b}$. This comparison only concerns these estimates on the specified disks. It illustrates the distinction between many unmatched zeros and their effect on physical heat.
+
 **Falsification tests.** Adjoin one more two-state factor with eigenvalues $\cosh^8(z/2),\sinh^8(z/2)$. The order-$4b$ coefficient is unchanged, but its physical energy $-8m\log\tanh(\beta/2)\sim16/m$ tends to zero. Its log heat tends to $\log 2$, so the active sum cannot be omitted when (6) tends to zero. An overlap squared $L^{-12}$ with that mode plus a unit fast weight at physical energy tending to 8 can pass a fixed early test. After physical waiting time $3\log L$ the ratio over one more physical unit tends to one. A static extra sign has exact ratio one. Finally the massless Bose control of GA30, with the zero oscillator already removed, contributes at least a constant times $(L/\log L)^3$ to log heat. The stronger vanishing test excludes both obstructions, whereas GA30.5 alone permits a single hidden sign.
 
 ## 4. Search, verification and next estimate
 
-The branch search used PH35 (1)–(8), MC35, GA30, [CP34](period34-common.md) and [the round 35 source record](sources35.md). GitHub default-branch searches for “signed zeros Taylor”, “Blaschke Fisher heat”, “Fisher zeros Wilson symmetry thermal” and open PRs for “Fisher zeros” and “pressure Wilson thermal” returned no matching result. Literature search revisited David Gamarnik's [graph interpolation discussion](https://arxiv.org/pdf/2011.04915), pp. 1–3, and Yannick Meurice and coauthors' [finite-size Fisher zeros](https://arxiv.org/pdf/1210.6969), pp. 1–3. The averaging is the elementary binomial idea of Euler–Knopp summation, for background see Paul Erdős, [On a high-indices theorem in Borel summability](https://www.renyi.hu/~p_erdos/1956-06.pdf), p. 265. No summability theorem or empirical zero location enters.
+The branch search used PH35 (1)–(8), MC35, GA30, [CP34](period34-common.md) and [the round 35 source record](sources35.md). GitHub default-branch searches for “signed zeros Taylor”, “Blaschke Fisher heat”, “Fisher zeros Wilson symmetry thermal” and open PRs for “Fisher zeros” and “pressure Wilson thermal” returned no matching result. Literature search revisited David Gamarnik's [graph interpolation discussion](https://arxiv.org/pdf/2011.04915), pp. 1–3, and Yannick Meurice and coauthors' [finite-size Fisher zeros](https://arxiv.org/pdf/1210.6969), pp. 1–3. For the elementary binomial idea in Euler–Knopp summation see Paul Erdős, [On a high-indices theorem in Borel summability](https://www.renyi.hu/~p_erdos/1956-06.pdf), p. 265. No summability theorem or empirical zero location enters.
 
 [Finite diagnostic](physical36.py) and [output](PHYSICAL36.txt) test the pole restoration and its derivative in rational arithmetic, the loss on individual inverse moments, the angular control and a tiny delayed overlap. Finite tests give no uniform Wilson estimate or independent verification. Next estimate the remaining signed contributions in (3) with $\operatorname{Re}\cosh(\alpha\zeta)>1-p$, including those close to the real path. An absolute count from PH35 (4) is still extensive there.

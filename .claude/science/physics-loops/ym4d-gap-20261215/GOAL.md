@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:44:07Z
+lease_until: 2026-12-16T22:28:44Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+16 December 2026, after CE37 and W37. The normalized-packet crossing coexists with seven static nonlocal winding directions on the indicated volumes. Focus the physical test on true neutral Wilson dynamics. Bound the heat or paired information on that same sequence, or find actual local gapless weight. Before extending a one-time estimate to a generated field theory, exclude the mechanism of shared slow rates in W37 by a several-time spatial estimate. Preserve the separate questions of continuum matching and invariant directions.
 
 16 December 2026, after ES36. Investigate the averaged seam ambiguity by moving a full center twist through a slab in local transported frames. Reverse course if the action price remains extensive at physical scale. Test neutral pressure by signed derivatives, activate physical probes on a shared trajectory and pursue nontrivial matching and the invariant space separately. Compare with massless controls and retain all volume, time and conditioning costs.
 

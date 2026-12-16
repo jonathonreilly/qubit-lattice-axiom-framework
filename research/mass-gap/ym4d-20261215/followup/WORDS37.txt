@@ -1,0 +1,11 @@
+m=  16  signed=-0.081309862  flat=4.91e-18  visible trace bound approx 5.705e-07
+m=  64  signed=-0.083679512  flat=-2.85e-17  visible trace bound approx 3.316e-09
+m= 256  signed=-0.083946126  flat=2.09e-19  visible trace bound approx 1.061e-11
+m=1024  signed=-0.084000860  flat=2.10e-16  visible trace bound approx 2.475e-14
+limiting signed overlap / v = -0.084018129
+block signs [0, 1, 2, 3, 4, 5] all singleton overlaps negative, last norm error 0.00034238
+block signs [1, 2, 3, 4, 5] all singleton overlaps negative, last norm error 0.00034682
+T 1 T^2 times tail 0.21903 fixed-increment ratio 0.66988847
+T 8 T^2 times tail 1.4213 fixed-increment ratio 0.79651896
+T 128 T^2 times tail 1.4428 fixed-increment ratio 0.98455950
+T 262144 T^2 times tail 1.4428 fixed-increment ratio 0.99999237

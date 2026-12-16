@@ -3,6 +3,8 @@ lease_until: 2026-12-16T01:30:00Z
 
 ## State of attack
 
+**A gapless singlet representation from bounded local magnetic probes.** At $m^2\log^2(2m)=o(\sqrt\beta)$ the [hybrid path comparison](../../../../../research/mass-gap/ym4d-20261215/followup/frames15.md) controls translated and reflected local probes jointly. The [singlet calculation](../../../../../research/mass-gap/ym4d-20261215/followup/singlet15.md) identifies the time representation they generate with the color-invariant free magnetic Fock space. It has a simple vacuum and a gapless continuum. This excludes a positive gap with that matching and tuning only. Test the change of local tree using cancellation across subcells at slower coupling growth. Independently control even-slab concentration outside these weak-field scales. The physical matching and full positive lower edge remain open.
+
 **Packing conditional means and separating reflection parity.** The [conditional Gram argument](../../../../../research/mass-gap/ym4d-20261215/followup/witness15.md) reduces the replication cost to order $1/p$ for fixed angular accuracy with the stated spacing and volume. [Odd slabs](../../../../../research/mass-gap/ym4d-20261215/followup/odd15.md) have a sharp unconditional inverse-energy bound. A local inverse moment on the even part still needs concentration, and even this allows a gapless continuum. Control the even-slab variance at the selected scale, or use stronger time filters. Test against the massless $E^7$ density and invariant mixtures.
 
 **A self-test with centered products gives 12/5 with slack.** The [combined bound](../../../../../research/mass-gap/ym4d-20261215/followup/fifth15.md) argues $\beta\le C_\epsilon n^{12/5+\epsilon}$ at all sufficiently large passing seeds for each $\epsilon>0$. It uses [an unbounded smooth multiplier](../../../../../research/mass-gap/ym4d-20261215/followup/three15.md), [signed products through triples](../../../../../research/mass-gap/ym4d-20261215/followup/residual15.md) and the cubic estimate. No endpoint or physical matching follows. Audit the full-range gain14 input and the shortened partner-hit estimate. Improve both the signed single and the smooth exponent or replace the expansion with a local spectral argument.
@@ -128,6 +130,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: A gapless singlet representation from bounded local magnetic probes under the hypotheses above. Test the change of local tree using cancellation across subcells at slower coupling growth. Independently control even-slab concentration outside these weak-field scales. The physical matching and full positive lower edge remain open.
 
 - argued: Packing conditional means and separating reflection parity under the hypotheses above. Control the even-slab variance at the selected scale, or use stronger time filters. Test against the massless $E^7$ density and invariant mixtures.
 

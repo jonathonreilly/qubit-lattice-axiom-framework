@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## A gapless singlet representation from bounded local magnetic probes
+
+At $m^2\log^2(2m)=o(\sqrt\beta)$ the [hybrid path comparison](frames15.md) controls translated and reflected local probes jointly. The [singlet calculation](singlet15.md) identifies the time representation they generate with the color-invariant free magnetic Fock space. It has a simple vacuum and a gapless continuum. This excludes a positive gap with that matching and tuning only. [Check](frames15.py) and [output](FRAMES15.txt). [Check](singlet15.py) and [output](SINGLET15.txt).
+
 ## Packing conditional means and separating reflection parity
 
 The [conditional Gram argument](witness15.md) reduces the replication cost to order $1/p$ for fixed angular accuracy with the stated spacing and volume. [Odd slabs](odd15.md) have a sharp unconditional inverse-energy bound. A local inverse moment on the even part still needs concentration, and even this allows a gapless continuum. [Check](witness15.py) and [output](WITNESS15.txt). [Check](odd15.py) and [output](ODD15.txt).

@@ -1,0 +1,4 @@
+One-plaquette sine trial, radial gap floors, and sampled oscillator scaling: pass
+Disjoint one-plaquette block incidence, missing singleton faces, bounded factor degree: pass
+Same-period likelihood-square with the reference normalizer; omitted-normalizer control: pass
+Sampled strong residual cost coefficient, optimal scalar sup barrier, massless control: pass

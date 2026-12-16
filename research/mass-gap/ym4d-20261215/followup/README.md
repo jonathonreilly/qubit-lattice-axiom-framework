@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 spatial closure release at the hard-temporal corner and interacting strong plaquette reference
+
+[SR22](sector22.md) proves exact true-top equality through all spatial fugacities at zero temporal cube fugacity, exponential spectral suppression of nonzero conserved spatial syndromes and individual decoded-zero heat comparison. A mixed short component energy bound permits a quantitative exponentially small temporal-soft corner; does not reach η=1. [PB22](continuous22.md) proves uniform full four-edge plaquette Hamiltonian gap ≥1/28 at arbitrary stiffness, then a genuine anisotropic Wilson passing interval with interacting disjoint strong plaquette reference (divergent bare products on N/4 spatial faces). Exact normalized one-missing-face chi-square grows exp(c t√κ) in the ordered Hamiltonian limit; spatially homogeneous isotropy remains outside the interval. [Check](sector22.py) and [output](SECTOR22.txt). [Check](continuous22.py) and [output](CONTINUOUS22.txt).
+
 ## R22 spatial face-admixture true normalized sector comparison
 
 [FN22](face22.md) gives a positive spatial face-noise interpolation from MS21 fully temporal-soft constant-class to unrestricted adjoint, raw twisted dominance all θ, pointwise log twist difference ≤C N(θ/(2θ_*))^(n²) at small θ, and hence actual separately normalized eigenvalues/heat even on arbitrary common decoded compressions. The zero-reference label is faithful near θ=1 by actual mark folds, but synthetic label recovery near θ=0 is at best chance 1/8 plus vanishing true-normalized replication cost. [Check](face22.py) and [output](FACE22.txt).

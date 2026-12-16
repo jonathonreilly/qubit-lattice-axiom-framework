@@ -1,0 +1,4 @@
+Local word-fill boundary identity: 225 closed words
+Minimum-weight connected-component half-error test: 4752 minimizers, 384 mixed-class ties
+Exact finite trace, stationary top and HS pinching: 9 periods
+Source-separation margins and growing-K exponent accounting: pass

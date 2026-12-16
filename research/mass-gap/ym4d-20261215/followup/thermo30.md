@@ -6,9 +6,9 @@
 
 Use the MA29 scales n=exp(cβ+o(β)), P=exp(dβ+o(β)) with c,d>0, and its decoded thermal and stationary laws at the same real orientation fugacities. Use even sides, or assume the odd-side denominator extension where needed. A designated cube at 0 has fugacity x in (0,1]. The other orientations can be hard. Let C denote its bad event, p and p' its probabilities. In a stationary mixture buffer the fixed entire patch strictly between the segment endpoints as in MA29. No state conditioning outside that experiment is imposed.
 
-Write ρ=399/200. Given 0<ε<ρ, D>0 and any fixed inner radius, there is a **fixed finite annulus** A outside that radius and a constant K (possibly extremely large), independent of the cutoffs and fugacities, such that for all sufficiently large β,
+Write ρ=399/200 and let y be the maximum fugacity of the three other cube orientations. Given 0<ε<ρ, D>0 and any fixed inner radius, there is a **fixed finite annulus** A outside that radius and a constant K (possibly extremely large), independent of the cutoffs and fugacities, such that for all sufficiently large β,
 
-    |p−p'| ≤ K x exp(−(ρ−ε)β) W_A + K x exp(−Dβ).             (TH30.1)
+    |p−p'| ≤ K x² y² exp(−(ρ−ε)β) W_A + K x exp(−Dβ).             (TH30.1)
 
 Here W_A is the infimum over couplings of the two actual continuous raw link records in A of the expectation of
 
@@ -16,7 +16,7 @@ Here W_A is the infimum over couplings of the two actual continuous raw link rec
 
 with unit-quaternion distance. The required links are only those of a fixed-thickness neighborhood of one cubical boundary. No latent sign bits enter this metric. One can use total variation of these records in place of W_A by coupling the common part. The same conclusion holds for the uncompressed laws, where no decoder argument is needed. The radius and K depend on ε,D and are chosen **before** the limit. The record is larger and different from the magnitude and syndrome record in MA29. This is a bound on the signed subtraction, not on every term after taking absolute values inside its switching estimate.
 
-For example a uniform exponential decay rate of W_A strictly greater than 3c+d−ρ suffices for vanishing total log-heat discrepancy on the MA29 coordinate path (choose ε within slack, D>3c+d). Integration is in dx here because x cancels the logarithmic singularity. The bound only needs the corresponding integrated estimate. For preservation of a polynomial heat exponent it suffices that NP exp(−(ρ−ε)β) times the sum of the integrals of W_A in dx is o(log L) in MA29's regime. No such full rate is proved.
+For example a uniform exponential decay rate of W_A strictly greater than 3c+d−ρ suffices for vanishing total log-heat discrepancy on the MA29 coordinate path (choose ε within slack, D>3c+d). Integration is in dx here because x cancels the logarithmic singularity. The bound only needs the corresponding integrated estimate. For preservation of a polynomial heat exponent it suffices that NP exp(−(ρ−ε)β) times the sum of the integrals of x y² W_A in dx is o(log L) in MA29's regime. No such full rate is proved.
 
 ## 2. Cubical extension with a summable cost over translations
 
@@ -66,11 +66,13 @@ More precisely use for F the exterior-measurable event that, allowing every bina
 
 The exterior of a cube fixes all links and face bits except those cells contained in the cube but not in its boundary. Every interaction involving a free cell belongs to the cube. On the robust exterior of Q_* the conditional distribution inside has ordinary probability-Haar and probability-bit references times the PT20.1 weights, with tangential boundary data fixed. Spatial half-weights have recombined. This also applies to each candidate cube given its exterior on the same robust event. For the stationary law keep endpoint factors beyond the entire patch. These facts follow by factorization of the finite density, including hard zero factors. The robust event is measurable outside each candidate.
 
-Let q(Y) be the ordinary conditional probability of C in Q_* as a function of its boundary links and face bits Y, with no decoder in the integral. Set it zero on infeasible boundary bits, whose feasibility depends only on bits. For a cheap candidate boundary, conditional on its exterior and robustness, the numerator for C is at most x exp(−ρβ): the local witnesses in DR25.1 and AF22.2 are entirely interior because the root is deep inside. In detail, a bad edge belongs to an elementary four-cycle or a connected six-edge subset by local Eulerian parity and the large periods. Their action costs ≥ρ. Omit terms entirely on the boundary in both numerator and denominator.
+Let q(Y) be the ordinary conditional probability of C in Q_* as a function of its boundary links and face bits Y, with no decoder in the integral. Set it zero on infeasible boundary bits, whose feasibility depends only on bits. For a cheap candidate boundary, conditional on its exterior and robustness, the numerator for C is at most x² y² exp(−ρβ). The local witnesses in DR25.1 and AF22.2 are entirely interior because the root is deep inside. In detail, a bad edge belongs to an elementary four-cycle or a connected six-edge subset by local Eulerian parity and the large periods. Their action costs ≥ρ. Omit terms entirely on the boundary in both numerator and denominator.
 
-The denominator is at least c_* exp(−2δβ). Use the extension of §2, keeping its exact free bits and an open product neighborhood of its free links. For the finite number of candidates continuity of face products gives a common positive Haar and bit volume c_* such that the face cost increases by at most δ. All free cube factors are one. Thus on each cheap candidate the conditional probability is at most c_*^{-1} x exp(−(ρ−2δ)β).
+For the x² y² factor, every boundary cube is good on a cheap boundary. Thus the bad cubes in Q correspond to a finite dual graph on the four-cells of Q with no escaping stubs. Every vertex has even degree since d²b=0. A circuit through the root has zero displacement in each coordinate. It uses the root direction at least twice and at least one other direction at least twice. This includes y=0, where C is impossible at such a boundary.
 
-Let B=K₀ x exp(−(ρ−ε)β), with K₀ large enough to sum over every candidate. On a robust outer exterior,
+The denominator is at least c_* exp(−2δβ). Use the extension of §2, keeping its exact free bits and an open product neighborhood of its free links. For the finite number of candidates continuity of face products gives a common positive Haar and bit volume c_* such that the face cost increases by at most δ. All free cube factors are one. Thus on each cheap candidate the conditional probability is at most c_*^{-1} x² y² exp(−(ρ−2δ)β).
+
+Let B=K₀ x² y² exp(−(ρ−ε)β), with K₀ large enough to sum over every candidate. On a robust outer exterior,
 
     q(Y) ≤ B + Pr(C and all candidates fail | outer exterior).
 
@@ -78,7 +80,7 @@ Indeed bound each event C and candidate cheap by conditioning on that candidate'
 
     |Pr(C)−E q_B(Y)| ≤ K x exp(−Dβ).                         (TH30.5)
 
-On F use Pr(C and F)+B Pr(F), with no inverse boundary probability. In particular the **same** [0,B]-valued test of distant boundary data works for both laws. For fixed boundary bits and two link records with maximum distance t, each free partition integral changes by factors between exp(±K_R βt) by telescoping the products at incident faces. Hence
+On F use Pr(C and F)+B Pr(F), with no inverse boundary probability. As a check, on every feasible outer boundary the untruncated q is at least u/(1+u) for u=x² y² exp(−2β). Indeed choose a face of the root cube whose four incident cubes have fugacities x,x,y,y. The flip toggles C with weight ratio between u and 1/u when u>0, and u=0 is trivial. This is the conditional version of AF22.4. In particular the **same** [0,B]-valued test of distant boundary data works for both laws. For fixed boundary bits and two link records with maximum distance t, each free partition integral changes by factors between exp(±K_R βt) by telescoping the products at incident faces. Hence
 
     |q_B(U,b)−q_B(U',b)| ≤ K_R B min(1,βt).                  (TH30.6)
 

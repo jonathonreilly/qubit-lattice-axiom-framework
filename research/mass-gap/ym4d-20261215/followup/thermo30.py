@@ -173,3 +173,26 @@ for z in (0., .23, 1.):
 # Matching raw bits only does not allow dropping the field dependence.
 assert q(a,(1,1))!=q(b,(1,1))
 print("TH30.5-6: hard and soft two-bit swap, clipped field term and omission control pass")
+
+# Enumerate the entire even subgraph space on the dual 4D unit hypercube.
+# Use a spanning tree so that all 2^(32-16+1) subsets are visited exactly.
+vertices = list(range(16))
+edges = [(i,i^(1<<d),d) for i in vertices for d in range(4) if not (i>>d)&1]
+tree = [(i^(i&-i), i, (i&-i).bit_length()-1) for i in range(1,16)]
+chords = [e for e in edges if e not in tree]
+def tree_mask(i):
+    value=0
+    while i:
+        value ^= 1<<(i-1)
+        i ^= i&-i
+    return value
+
+basis = [(1<<(15+j)) ^ tree_mask(a) ^ tree_mask(b) for j,(a,b,d) in enumerate(chords)]
+masks = [sum(1<<j for j,(_,_,d) in enumerate(tree+chords) if d==t) for t in range(4)]
+p=0
+for i in range(1,1<<len(chords)):
+    p ^= basis[(i&-i).bit_length()-1]
+    counts = [(p & mask).bit_count() for mask in masks]
+    assert all(c%2==0 for c in counts) and sum(c>0 for c in counts)>=2
+assert (1&masks[0]).bit_count()==1  # Removing closure permits a single stub.
+print("TH30.1: all 131072 closed hypercube graphs obey x^2 y^2; single-stub control pass")

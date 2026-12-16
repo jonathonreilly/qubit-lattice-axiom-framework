@@ -1,0 +1,7 @@
+exact swaps 193/242 shared raw 337/484 shared bounded covariance positive True
+plaquettes touching both region and separator 33696
+Gaussian shell information 0.9017405 trace bound 3.0636460
+massless cube 1024 log clipped upper -13709
+massless cube 16384 log clipped upper -1.9096e+07
+massless cube 262144 log clipped upper -3.6765e+10
+Gaussian moment and hidden flags, exponent threshold 1/7 in lambda

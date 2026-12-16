@@ -1,0 +1,5 @@
+open Wilson flow, gauge damping, reversed-edge and boundary controls
+curvature error ratios when halving the input 3.9781 3.9895
+point finite spatial grid, gap 2, centered covariance 1.019039e-06
+difference finite spatial grid, gap 2, centered covariance 2.2949254e-08
+point and difference low-frequency powers, centered spectral convolutions

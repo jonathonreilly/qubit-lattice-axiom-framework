@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 exact OS-null innovation obstruction and volume-free Ward aggregation
+
+[AU22](audit22.md) proves for the actual Wilson measure that the local block-exterior conditional innovation is a positive-time cylinder with exactly zero reflected norm, all physical state in the collar predictor. Under QW/QC21 the disjoint-block squared-weight Ward score TV stays O(λ⁻² log λ) regardless of number of separated blocks, and under ordinary mean saturation a gauge-invariant energy innovation CLT has nonzero ordinary variance 3/8 yet exact zero OS norm. [Check](audit22.py) and [output](AUDIT22.txt).
+
 ## R21 replay and priority handoff
 
 [Full replay and next obligations](R21-REPLAY.md): 169 finite diagnostics passed; 144 saved outputs matched. Same-lineage finite checks only.

@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2-thinking/unspecified gap-20261215-r21
-lease_until: 2026-12-16T07:30:00Z
+lead: OpenAI/GPT-6.2/unspecified gap-20261215-r22
+lease_until: 2026-12-16T08:30:00Z
 
 ## State of attack
+
+**R22 exact OS-null innovation obstruction and volume-free Ward aggregation.** [AU22](../../../../../research/mass-gap/ym4d-20261215/followup/audit22.md) proves for the actual Wilson measure that the local block-exterior conditional innovation is a positive-time cylinder with exactly zero reflected norm, all physical state in the collar predictor. Under QW/QC21 the disjoint-block squared-weight Ward score TV stays O(λ⁻² log λ) regardless of number of separated blocks, and under ordinary mean saturation a gauge-invariant energy innovation CLT has nonzero ordinary variance 3/8 yet exact zero OS norm. Do not use conditional-centering amplification as a physical witness. Attack collar-predictor coherent cross covariance at engineering normalization; keep Maxwell control and common-frame cost. Same-lineage only.
 
 **R21 verified replay and priority handoff.** [Final replay](../../../../../research/mass-gap/ym4d-20261215/followup/R21-REPLAY.md) records 169 passing finite diagnostics and 144 matching saved outputs; same-lineage only, not formal or independent proof. Highest priority: release spatial closure in MS21 or obtain an actual continuous-sector upper heat bound inside the true normalized zero block; develop a spatially interacting reference beyond CI21's bounded bare anisotropy product; control the coherent physical-scale Ward residual and construct a noncontact matched continuum witness. Isotropic SU(2) and the full general problem remain open.
 
@@ -218,6 +220,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: R22 exact OS-null innovation obstruction and volume-free Ward aggregation under the hypotheses above. Do not use conditional-centering amplification as a physical witness. Attack collar-predictor coherent cross covariance at engineering normalization; keep Maxwell control and common-frame cost. Same-lineage only.
 
 - argued: R21 joint Ward charge at maintained packet lag under the hypotheses above. No physical-scale rank or gap inference. Next extend beyond polynomial supports by a new coherent-residual estimate or use the sector-normalized continuous heat route; the nontrivial continuous-time spatial-lattice seed does not cover isotropic weak coupling.
 

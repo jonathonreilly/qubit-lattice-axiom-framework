@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[AU22](followup/audit22.md) proves for the actual Wilson measure that the local block-exterior conditional innovation is a positive-time cylinder with exactly zero reflected norm, all physical state in the collar predictor. Under QW/QC21 the disjoint-block squared-weight Ward score TV stays O(λ⁻² log λ) regardless of number of separated blocks, and under ordinary mean saturation a gauge-invariant energy innovation CLT has nonzero ordinary variance 3/8 yet exact zero OS norm.
+
 [IJ21](followup/ward21-joint.md) combines two time-separated color forms in a common actual compact Wilson Ward field, accounts for deterministic mixed covariance and true-frame conversion, and removes the lag-discrepancy cost of IP21. Logarithmically growing product order gives log rank ≥c(log m)² at lattice energy C log m/m, with actual lag proportional to m and all polynomial packet hypotheses retained. Same-lineage checked.
 
 [CI21](followup/continuous21-infinite.md) proves a thermodynamic continuous-time lattice cylinder limit inside CT21 anisotropic interval: local source coefficients cancel before wrapping, actual Perron limit then fixed-space Hamiltonian limit then infinite space, yielding reflection positivity, nonzero neutral plaquette variance, unique vacuum and uniform lower edge in this generated cylinder sector. [IP21](followup/ward21-products.md) derives an actual joint-history Ward bound and Bessel with exactly orthonormal conditional-noise innovation products, giving rank ≥c_h(L_box/m)^(3h) at lattice energy C_h/m for every fixed h, m≤λ^α, α<1/3. Same-lineage audited; this is a spatial lattice, not matched four-dimensional continuum.

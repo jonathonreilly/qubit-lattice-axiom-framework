@@ -1,0 +1,3 @@
+Exact normalized finite exterior predictor, reflected-null innovations and live collar state: pass
+Regulated Gaussian bridge ordinary variance and zero reflected norm; full correlation survives: pass
+Rotational one-color moment conversion yields action variance 3/8: pass

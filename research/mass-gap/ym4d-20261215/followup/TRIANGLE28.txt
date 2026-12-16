@@ -1,0 +1,3 @@
+exact autocorrelation, two cut records: ['21/160', '45/242']
+folded edges, min winding cycle, min opposite arc: 112 4 3
+symmetric offset and closing-edge controls passed

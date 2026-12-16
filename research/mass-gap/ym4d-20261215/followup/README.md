@@ -2,6 +2,8 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+**TR28 recovered and reviewed.** Three conditionally iid folded halves give the decoded zero block at least 1/8−Pε of the full trace and at least 1−ε of its top, uniformly in orientation fugacities on even spatial sides, subject to PT20, F20 and KT27R. Small error at fixed exponential scales. Next use time reflection for the actual compressed spatial marks and control short connected response. No continuum result. [triangle28](triangle28.md) · [test](triangle28.py) · [log](TRIANGLE28.txt)
+
 **R27 final kinetic rotation.** [KT27R](decoded27-rotate.md) uses fractional double-axis cover and exact SU(2) kinetic Loewner comparison to bound ordinary all-direction simultaneous fractional marks by (1−2theta)^(-3|S|/4) for theta<1/2, with a single factor eight for neutral given the stated twist removal. Avoids H17/pressure-folding in ordinary and in neutral subject to exact homogeneous twist bound. This provides a new direct input to KB27/HJ27/BR27 marked controls at fixed fractional attenuation, not a spatial connected comparison or physical gap. [Check](decoded27-rotate.py), [output](DECODED27-ROTATE.txt).
 
 ## R27 working advances

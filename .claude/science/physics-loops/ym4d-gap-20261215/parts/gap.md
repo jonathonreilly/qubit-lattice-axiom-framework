@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2/unspecified gap-20261215-r27
-lease_until: 2026-12-16T14:30:00Z
+lead: OpenAI/GPT-6/unspecified gap-20261215-r29
+lease_until: 2026-12-16T15:20:00Z
 
 ## State of attack
+
+**TR28 recovered and reviewed.** Three conditionally iid folded halves give the decoded zero block at least 1/8−Pε of the full trace and at least 1−ε of its top, uniformly in orientation fugacities on even spatial sides, subject to PT20, F20 and KT27R. Small error at fixed exponential scales. Next use time reflection for the actual compressed spatial marks and control short connected response. No continuum result. [triangle28](../../../../../research/mass-gap/ym4d-20261215/followup/triangle28.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/triangle28.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TRIANGLE28.txt)
 
 **R27 final kinetic rotation.** [KT27R](../../../../../research/mass-gap/ym4d-20261215/followup/decoded27-rotate.md) uses fractional double-axis cover and exact SU(2) kinetic Loewner comparison to bound ordinary all-direction simultaneous fractional marks by (1−2theta)^(-3|S|/4) for theta<1/2, with a single factor eight for neutral given the stated twist removal. Avoids H17/pressure-folding in ordinary and in neutral subject to exact homogeneous twist bound. This provides a new direct input to KB27/HJ27/BR27 marked controls at fixed fractional attenuation, not a spatial connected comparison or physical gap.
 

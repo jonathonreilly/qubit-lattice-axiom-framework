@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**TR28 recovered and reviewed.** Three conditionally iid folded halves give the decoded zero block at least 1/8−Pε of the full trace and at least 1−ε of its top, uniformly in orientation fugacities on even spatial sides, subject to PT20, F20 and KT27R. Small error at fixed exponential scales. Next use time reflection for the actual compressed spatial marks and control short connected response. No continuum result. [triangle28](followup/triangle28.md) · [test](followup/triangle28.py) · [log](followup/TRIANGLE28.txt)
+
 For verification, each note has a corresponding diagnostic in tests, with one-box using one_box.py. No note is independently verified. All nine analytic verification obligations remain open. The lead of the OpenAI Codex investigation wrote the one-box and bridge notes, and the strong-coupling note with the seed worker. The cube, seed, scrutiny, detect, slab and outside workers wrote the corresponding notes. The lead read the material for synthesis. All are of the same lineage.
 
 See [the current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) for subsequent work.

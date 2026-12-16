@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R21 joint Ward charge at maintained packet lag
+
+[IJ21](ward21-joint.md) combines two time-separated color forms in a common actual compact Wilson Ward field, accounts for deterministic mixed covariance and true-frame conversion, and removes the lag-discrepancy cost of IP21. Logarithmically growing product order gives log rank ≥c(log m)² at lattice energy C log m/m, with actual lag proportional to m and all polynomial packet hypotheses retained. Same-lineage checked. [Check](ward21-joint.py) and [output](WARD21-JOINT.txt).
+
 ## R21 nontrivial infinite spatial-lattice reconstruction and orthogonal products
 
 [CI21](continuous21-infinite.md) proves a thermodynamic continuous-time lattice cylinder limit inside CT21 anisotropic interval: local source coefficients cancel before wrapping, actual Perron limit then fixed-space Hamiltonian limit then infinite space, yielding reflection positivity, nonzero neutral plaquette variance, unique vacuum and uniform lower edge in this generated cylinder sector. [IP21](ward21-products.md) derives an actual joint-history Ward bound and Bessel with exactly orthonormal conditional-noise innovation products, giving rank ≥c_h(L_box/m)^(3h) at lattice energy C_h/m for every fixed h, m≤λ^α, α<1/3. Same-lineage audited; this is a spatial lattice, not matched four-dimensional continuum. [Check](continuous21-infinite.py) and [output](CONTINUOUS21-INFINITE.txt). [Check](ward21-products.py) and [output](WARD21-PRODUCTS.txt).

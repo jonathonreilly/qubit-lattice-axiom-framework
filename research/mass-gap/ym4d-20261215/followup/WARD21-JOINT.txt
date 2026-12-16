@@ -1,0 +1,1 @@
+IJ21 common-projection mixed-color cross contraction, exact lag identity and growing-product exponents: pass.

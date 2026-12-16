@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:23:13Z
+lease_until: 2026-12-16T22:29:07Z
 
 ## State of attack
+
+**RA37.** A rectangular Wilson chord has a uniform exponential bound at squared scale area/β under an arbitrary normalized endpoint mark, before any extra conditioning. Spatial rectangles need one half step on each side. Smoothing only the missing gauge rotations avoids logarithmic coupling loss. Next use this under an actual slow eigenstate to spread an electric twist across a slab. No physical edge inferred. [angle37](../../../../../research/mass-gap/ym4d-20261215/followup/angle37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/angle37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ANGLE37.txt)
 
 **GAS37.** A sign test using the one-step neutral loss and the lag-b endpoint overlap improves ES36 to a sharp abstract bound. It gives at least Γω/2 over the whole complement after every wait. A separate 172-record Dirichlet weight changes ordinary log heat by a bounded amount, leaving the GA30 estimate open. Same-family working proof. Next attack the averaged twist and neutral heat on the same matched trajectory. [gas37](../../../../../research/mass-gap/ym4d-20261215/followup/gas37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/gas37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/GAS37.txt)
 
@@ -400,6 +402,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: RectangleStateBound from RA37 (1)–(7) and FK36 on ordinary Wilson -> control the cost of a seam transformation in states whose stationary supports may be arbitrarily small.
 
 - argued: TwoScaleSign given GAS37 (3) -> control the actual endpoint ambiguity over a physical interval and the one-step neutral rate. The independent finite Dirichlet substitution in (2) does not supply either estimate.
 

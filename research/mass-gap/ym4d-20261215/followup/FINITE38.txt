@@ -1,0 +1,6 @@
+slot inequalities 54 ignoring collisions rejected True
+placements 360 fixed spatial origin without drift rejected True
+3D phased grid Parseval 0.002471923828125 single origin rejected True
+spatial mean variances massive 0.0066945 diffuse 0.0031377
+dynamic singleton rejected True static response 0.0
+massless period L/2 log heat, cube radius 8 0.492351300

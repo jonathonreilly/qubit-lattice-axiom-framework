@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:56:52Z
+lease_until: 2026-12-16T22:59:52Z
 
 ## State of attack
+
+**SI38 / FD38.** A common exceptional set works over all normalized waits on one slow input, with a logarithmic charge for its lowest overlap and an open subvolume heat bound at the logarithmic period. Separately log Z at half the box period of order o(L) excludes a spatially common moving signal for general several-time words. FD38 (4) bounds moving momentum cubes before limits. The latter heat condition alone allows the actual high-end gapless control on the prior inputs. FR38's sampling bound is for relative variance. [sieve38](../../../../../research/mass-gap/ym4d-20261215/followup/sieve38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sieve38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SIEVE38.txt) · [finite38](../../../../../research/mass-gap/ym4d-20261215/followup/finite38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/finite38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/FINITE38.txt) · [frames38](../../../../../research/mass-gap/ym4d-20261215/followup/frames38.md)
 
 **AN38.** At the CE37 joint limit a spatial reflection and entropy argument gives eight orthogonal isometric copies of the full local time evolution in the winding extension, even without a simple local vacuum. Adjoining these static windings preserves spectral support above the full kernel. Under the two CE37 period requirements the full heat liminf is at least 8 D₀ with no cap. [anchors38](../../../../../research/mass-gap/ym4d-20261215/followup/anchors38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/anchors38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ANCHORS38.txt)
 
@@ -422,6 +424,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SI38 (1)–(5), FD38 (2)–(4) → establish log Z at the logarithmic period below the massless order, or bound the information of the probes directly. Determine the static remainder in the separated-time test. Do not extrapolate from one-time marks or from disappearance of shared rates to a full gap.
 
 - argued: AN38 (4)–(6) → test the remaining time-invariant neutral algebra and determine whether small positive energies occur in the local space. Equality of spectral support after adjoining the indicated static windings neither proves local simplicity nor identifies the physical observable algebra.
 

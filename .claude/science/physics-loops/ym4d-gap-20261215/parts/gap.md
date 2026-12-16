@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T23:03:30Z
+lease_until: 2026-12-16T22:59:48Z
 
 ## State of attack
+
+**WD38.** For β≥10⁴n and x=βnΓ/b large, the actual seven first winding losses are at most CΓ exp(−c√x). Counting the constant first, the ninth loss is between (1−C/x)Γ and Γ. The straight winding deficit is between c n/β and C(n/β+1/x). Its sign record obeys one jump law up to C M exp(−c√x) variation at any M stationary observation times in b-step units. The source index covers all 62 further entries. [wind38](../../../../../research/mass-gap/ym4d-20261215/followup/wind38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/wind38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WIND38.txt) · [INDEX38](../../../../../research/mass-gap/ym4d-20261215/followup/INDEX38.tsv)
 
 **AR38.** A common first return sandwiches every leading charged loss between two nonnegative jump laws with coordinate error O((dχ²/Γ) log(eΓ/dχ)) for D/Γ small. A fixed relative violation forces a slow neutral direction. The logarithm is necessary for general reversible controls. The joint sign process converges at finitely many rescaled times along convergent rate subsequences. [artin38](../../../../../research/mass-gap/ym4d-20261215/followup/artin38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/artin38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ARTIN38.txt)
 
@@ -428,6 +430,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: WD38 (1)–(3) → bound the actual winding deficit beyond its n/β ultraviolet contribution or get a rate lower bound with exponent o(√(βL)) at fixed physical interval. Each could contradict a neutral cutoff gap. Test survival on the matched local algebra independently. No neutral lower bound or physical identification is obtained.
 
 - argued: AR38 (1)–(4) → bound a signed combination of the three actual cubic losses at their own scale or bound Γ directly. Test whether any obstruction persists on the matched local algebra. Nonnegative rates alone also occur with gapless neutral controls.
 

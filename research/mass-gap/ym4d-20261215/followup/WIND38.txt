@@ -1,0 +1,4 @@
+squared derivative norms 3 18 72
+odd character choices 5000 largest value -0.083395
+relative exponent comparison checks 800040
+neutral controls have identical winding spectra at fixed winding rate

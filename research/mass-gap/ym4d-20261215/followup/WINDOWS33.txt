@@ -1,0 +1,3 @@
+assigned interval separations, sparse count and a per-axis row bound
+power budget, fixed spacing failure and total momentum stencil
+exact tilted moments and opposite signs for the two tail bounds

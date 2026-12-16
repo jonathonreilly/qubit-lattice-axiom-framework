@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:45:24Z
+lease_until: 2026-12-16T18:49:11Z
 
 ## State of attack
+
+**BW33.** Under SP33 the labeled boxes remove a factorial cost and give operator control for h≤c log λ on the smaller product space. For growing T with ν h log T≤(ε/64) log λ, spacing the original packet centers by order T gives every retained vector at least (c_I T^(−ν))^h of its spectral weight in the prescribed window mTE/h∈I. This supplies rank there. It admits the massless comparison. Next attack an undifferenced scalar retaining the true zero mode, and the loss at much larger physical T. Same-family only. [windows33](../../../../../research/mass-gap/ym4d-20261215/followup/windows33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/windows33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WINDOWS33.txt)
 
 **SP33.** Under RP33 and GA30, a uniform operator comparison with compressed symmetric powers holds at every nonnegative integer lag, with no volume ceiling, for h≤c log λ/log log λ. It covers all coefficients of separated spatial differences, or a proportion tending to one of the original degree-h coefficient dimension after local moment restrictions. For growing degrees the spectral weight of every retained vector concentrates exponentially near one positive packet energy per factor. The estimate uses an earlier Wilson cut. It admits the massless reference. Next bound undifferenced scalar block averages at near-zero momentum and establish matched coverage. Same-family only. [symmetric33](../../../../../research/mass-gap/ym4d-20261215/followup/symmetric33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/symmetric33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SYMMETRIC33.txt)
 

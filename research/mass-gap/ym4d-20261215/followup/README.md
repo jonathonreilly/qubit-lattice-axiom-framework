@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Exterior conditioning and volume order spectral rank
+
+For the passing parameters of [the exterior estimate](exterior16.md), each fixed open positive interval for $-m\log R$ has neutral rank at least $c_I(L/m)^3$. Noisy shared labels give a separate lower bound $c_b(L/m^{1+b})^3$ on the logarithm of the neutral heat trace at time $2m$. Both use actual Wilson conditional averages. [Check](exterior16.py) and [output](EXTERIOR16.txt).
+
 ## Neutral multiplicity in every fixed packet energy interval
 
 In the passing regime of [the new rank argument](multiplicity16.md), the neutral spectral rank in each open positive interval for $-m\log R$ divided by $(L/n)^3$ tends to infinity. The simultaneous trace-norm comparison uses all translates in a single Wilson field. The source follow-up records both tensor readings and the mirror dependency. [Check](multiplicity16.py) and [output](MULTIPLICITY16.txt).

@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+For the passing parameters of [the exterior estimate](followup/exterior16.md), each fixed open positive interval for $-m\log R$ has neutral rank at least $c_I(L/m)^3$. Noisy shared labels give a separate lower bound $c_b(L/m^{1+b})^3$ on the logarithm of the neutral heat trace at time $2m$. Both use actual Wilson conditional averages.
+
 In the passing regime of [the new rank argument](followup/multiplicity16.md), the neutral spectral rank in each open positive interval for $-m\log R$ divided by $(L/n)^3$ tends to infinity. The simultaneous trace-norm comparison uses all translates in a single Wilson field. The source follow-up records both tensor readings and the mirror dependency.
 
 The [joint assembly](followup/passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](followup/eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions.

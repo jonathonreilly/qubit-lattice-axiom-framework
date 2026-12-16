@@ -1,0 +1,5 @@
+correlation 0 noisy covariance 0 collision 1
+correlation 1/10 noisy covariance 1/40 collision 1601/1600
+correlation 3/4 noisy covariance 3/16 collision 265/256
+correlation 1 noisy covariance 1/4 collision 17/16
+powers and independent control passed

@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**Exterior conditioning and volume order spectral rank.** For the passing parameters of [the exterior estimate](../../../../../research/mass-gap/ym4d-20261215/followup/exterior16.md), each fixed open positive interval for $-m\log R$ has neutral rank at least $c_I(L/m)^3$. Noisy shared labels give a separate lower bound $c_b(L/m^{1+b})^3$ on the logarithm of the neutral heat trace at time $2m$. Both use actual Wilson conditional averages. Test the entropy cost for bits packed at spacing $Dm$ and bring the heat bound back to the original box. The present lengths obey $m/n\to0$.
+
 **Neutral multiplicity in every fixed packet energy interval.** In the passing regime of [the new rank argument](../../../../../research/mass-gap/ym4d-20261215/followup/multiplicity16.md), the neutral spectral rank in each open positive interval for $-m\log R$ divided by $(L/n)^3$ tends to infinity. The simultaneous trace-norm comparison uses all translates in a single Wilson field. The source follow-up records both tensor readings and the mirror dependency. Test polynomially many packets per block using a uniform two-probe estimate. Seek an obstruction at energies of order $1/n$ rather than $1/m$ with $m/n\to0$.
 
 **A necessary passing bound at sixteen sevenths with positive slack.** The [joint assembly](../../../../../research/mass-gap/ym4d-20261215/followup/passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](../../../../../research/mass-gap/ym4d-20261215/followup/eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions. Audit the closed derivative loops and first filling. Beat $Rh$ and $m^4h/\lambda^2$ simultaneously, or avoid their absolute costs. No divergent seeds, interacting matching or positive edge have been established.
@@ -152,6 +154,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Exterior conditioning and volume order spectral rank under the hypotheses above. Test the entropy cost for bits packed at spacing $Dm$ and bring the heat bound back to the original box. The present lengths obey $m/n\to0$.
 
 - argued: Neutral multiplicity in every fixed packet energy interval under the hypotheses above. Test polynomially many packets per block using a uniform two-probe estimate. Seek an obstruction at energies of order $1/n$ rather than $1/m$ with $m/n\to0$.
 

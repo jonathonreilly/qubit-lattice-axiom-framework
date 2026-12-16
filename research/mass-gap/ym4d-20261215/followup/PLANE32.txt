@@ -1,0 +1,5 @@
+lambda exponents -1.925000000000 -0.684375000000 1.293750000000 -2.556250000000 -0.075000000000
+Gram dimensions checked 8
+spectral points checked 16
+coherent control 0.168100000000 0.000100000000 0.010000000000
+31 deterministic and seeded finite checks

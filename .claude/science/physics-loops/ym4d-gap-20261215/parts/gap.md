@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
-lease_until: 2026-12-16T21:35:51Z
+lease_until: 2026-12-16T21:37:51Z
 
 ## State of attack
+
+**TH36 and AD36.** Disjoint noisy time-zero records have a common Wilson inverse-form bound. A separate tuning with nonzero filtered norm yields log heat at least c L³ exp(−TE)/m and an overlapping polynomial test. In the stated very weak regime the actual Wilson Gaussian limit forces heat exponent at least three. Separately, a signed inverse step annihilates arbitrary complementary-link predictors and has a three-slice cost. Linear plaquette smearing with coefficient norm bounded below fails that cost for a(1+β)³→0. Next bound information for the calibrated strings, control the signed cost for better detectors and prove coverage. No unconditional physical edge or independent check. [theta36](../../../../../research/mass-gap/ym4d-20261215/followup/theta36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/theta36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/THETA36.txt) · [adjacent36](../../../../../research/mass-gap/ym4d-20261215/followup/adjacent36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/adjacent36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ADJACENT36.txt)
 
 **VM36 and PH36 §3.** Given GA30.5 the spectral weight of every bounded local Wilson probe in [L^(−γ),e] is power small for γ<1−δ and 0<e<3(1−δ)/C. Each limiting vacuum then costs a full unit of heat at shorter polynomial orders than L^(1−δ). A second test uses the reverse relative entropy of two local time averages. Separately, taking p→1 in PH36 retains the leading exponent while removing a region near the strip boundary. Next prove the physical heat bound at the MC35 tuning and bound long-period neutral heat below two or the reverse cost by o(log L). No unconditional physical edge or independent check. [matching36](../../../../../research/mass-gap/ym4d-20261215/followup/matching36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/matching36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING36.txt) · [physical36](../../../../../research/mass-gap/ym4d-20261215/followup/physical36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/physical36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PHYSICAL36.txt)
 
@@ -391,6 +393,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SharedNoisyEstimator and LocalInverseStep -> bounds (TH36.3), (AD36.4). Control the same physical information, the AD36 separating tests and the missing multitime span. The calibrations and approximation assumptions differ.
+
 - argued: ShrinkingVacuumWindow under GA30.5 and the two finite Wilson bounds -> unconditioned vacuum test via VM36 (6) or (9), plus a positive-probability preparation if the long heat stays bounded. The physical estimates remain open.
 
 - argued: SignedContactAverage under PH35 §1 and even periods -> physical heat reduced to the remaining signed contributions in PH36 (1). Bound these at the MC35 tuning or bound the pressure directly.
@@ -614,6 +618,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check VM36 (1)–(9) and PH36 §3 at d631cd2306b860f479a4cc472b719e8759c4a492 independently, particularly the shrinking window, common phase and the moving family of zeros.
 
 - Read PH36 (1)–(7) at 0ece715621c8026a51e1e6876987d9fca00af17b, including its use of PH35 and MC35, before using the signed reduction for a physical edge. Same-family evidence only.
 

@@ -1,0 +1,7 @@
+S3 tilted Gaussian real=0.49717624 omitted shift rejected
+four signs variance=0.01558531 degree-three=0.00024477
+predictor max inverse cost=8.823701e-11 bound=0.00204702
+ring lower=1.6311e-09 residual=0.00001463 information=0.00001465 logZ=0.25790204
+repeated-site forward cost=0.22826003 defeats disjoint-site bound
+gapless wait ratio=0.95193218 doubling=0.03203514
+overlap correction j=5 iid extra covariance=1.0

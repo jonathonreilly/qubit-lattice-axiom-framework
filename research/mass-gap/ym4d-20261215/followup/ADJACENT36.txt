@@ -1,0 +1,13 @@
+finite crossing   pair=1.06071418 single=3.15185382 forward defect=0.01719803
+finite pressure   lower=0.00029253 information=0.21929345 log_heat=0.35077364
+broken crossing   inverse-step defect=0.03389603
+SU(2) multipliers 21 character integrals agree with Bessel series
+spatial side=4 private opposite edges=768 colors=7
+spatial side=5 private opposite edges=1500 colors=9
+SU(2) staple covariance axial/transverse scales on six test strengths
+oscillator a=0.125000000 cost=0.70066960 single/pair=21.9227
+oscillator a=0.007812500 cost=0.70000262 single/pair=364.7184
+oscillator a=0.000488281 cost=0.70000001 single/pair=5850.4288
+gapless L=  1024 T=2 log L heat-log floor=2.28368e+02
+gapless L= 16384 T=2 log L heat-log floor=2.85905e+05
+gapless L=262144 T=2 log L heat-log floor=5.59100e+08

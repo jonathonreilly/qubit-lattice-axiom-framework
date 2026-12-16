@@ -1,0 +1,3 @@
+M 2 prefix/suffix checks 128
+M 4 prefix/suffix checks 4096
+partial-square counts and 4 exact leakage/amplification budgets passed

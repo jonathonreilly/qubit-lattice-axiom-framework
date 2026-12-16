@@ -1,0 +1,8 @@
+k 1 actual residual pairing 0.2932540482
+k 2 actual residual pairing 0.0236903101
+k 3 actual residual pairing 0.0136301758
+k 4 actual residual pairing 0.0012416038
+k 5 actual residual pairing 0.0005894034
+delta 0.1 ratio to proposed tail 3.7692747
+delta 0.25 ratio to proposed tail 2.80701754
+delta 0.4 ratio to proposed tail 1.71990172

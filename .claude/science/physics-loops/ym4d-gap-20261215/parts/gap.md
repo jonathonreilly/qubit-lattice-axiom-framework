@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:36:11Z
+lease_until: 2026-12-16T20:17:51Z
 
 ## State of attack
+
+**DG35 and SM35.** On spatial path graphs with sufficient private links, high Haar degrees have an explicit Bernoulli projection bound and a total-degree trace tail on the normalized Wilson slow band. In the true stationary norm, ordinary interaction degree at least Cq log²(2+q) gives exponential suppression in √(k/q), with q−1 the sum of the single-record costs in SM35. A three-record control defeats the identical Bernoulli bound in that norm. All slow vectors are tested but only through the selected records. Next attack the critical signed zero cost in PH35 on the MC35 sequence and bound low-degree and invisible contributions. The full physical contraction and vacuum problem remain open. Same family only. [degree35](../../../../../research/mass-gap/ym4d-20261215/followup/degree35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/degree35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DEGREE35.txt) · [smoothing35](../../../../../research/mass-gap/ym4d-20261215/followup/smoothing35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/smoothing35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SMOOTHING35.txt) · [sources35](../../../../../research/mass-gap/ym4d-20261215/followup/sources35.md)
 
 **QC35.** A local filter, binary detection bound and sparse excitations give a lower bound cL³ T exp(−αT) on log heat for any α above a visible positive energy, under the stated locality and positivity assumptions. At T∼C log L an upper power δ<3 would exclude (0,(3−δ)/C) in a densely generated matched local sector and bound even polynomially small overlaps. No time-zero cyclicity needed. The finite entropy inequality is valid for the normalized Wilson transfer. Next bound the physical heat or finite ensemble cost and verify locality in the correct limit. No unconditional edge or zero-space conclusion. Same family only. [coding35](../../../../../research/mass-gap/ym4d-20261215/followup/coding35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/coding35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/CODING35.txt)
 
@@ -604,5 +606,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independent review requested before relying on QC35 §§2–5 at 9ccafe8e79b9b60a9d5f48ee9d577e05a351a26f, MC35 §§2–4 at a584c3ad6a93e58d0fa966efe4c5918a48ec32eb and PH35 (1a), (7)–(8) at 679a848f49ab023d66c5ed53e17951d81a634984 for a physical edge. In particular check limit order, zero-energy sectors, costs for small overlaps and unmatched pole displacements. The same-family readings in round 35 confer no independent standing.
+
 
 An independent reader should first try to invalidate the transfer of the moving-state exclusion through (P1), then the physical identification and quantifier order of Proposition 791. No request sent externally.

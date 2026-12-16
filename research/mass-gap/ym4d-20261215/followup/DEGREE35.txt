@@ -1,0 +1,5 @@
+1 mixture HS squared, averaged bound 0.2507441195 0.3158022652
+2 mixture HS squared, averaged bound 0.0211794559 0.0259009867
+3 mixture HS squared, averaged bound 0.0008827624 0.0010239766
+4 mixture HS squared, averaged bound 1.79407e-05 1.93687e-05
+5 mixture HS squared, averaged bound 1.377e-07 1.377e-07

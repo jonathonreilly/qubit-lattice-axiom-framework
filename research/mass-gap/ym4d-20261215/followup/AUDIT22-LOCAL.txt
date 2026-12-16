@@ -1,0 +1,3 @@
+Strict local marked PSD crossings, nested deletion and normalized conditional-soft rarity: pass
+Actual finite heat (full ring analogue), disagreement count and HS spectral-tail control: pass
+Exponential-scale comparison and linear bare-coupling margins: pass

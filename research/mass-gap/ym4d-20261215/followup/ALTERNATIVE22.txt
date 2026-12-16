@@ -1,0 +1,4 @@
+CF22 actual periodic slice incidence (spatial 4, temporal 2) and directional quaternion second derivative: pass
+CF22 finite normalized accepted common-row law, detailed balance, TV, Dirichlet inequality and rejected-mass control: pass
+CF22 conditional single-link Fisher anti-concentration and disjoint neutral Haar directional-Poincare control: pass
+CF22 massless Gaussian Fisher and even slow-mode/short-aspect control: pass

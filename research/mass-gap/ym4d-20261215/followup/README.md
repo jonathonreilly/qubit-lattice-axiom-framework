@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 actual stationary conditional Fisher comparison and local all-axis falsification
+
+[CF22](alternative22.md) derives stationary pair entropy ≤9β||X||² for prescribed slice exterior, actual Fisher/near-eigenfunction derivative and reversible accepted-row Dirichlet comparison E_acc≤4E_T with collective angular-scale acceptance independent of box. [AL22](audit22-local.md) constructs an explicit homogeneous local four-dimensional spin model with positive crossings in all axes, arbitrary nonnegative marked defect fugacities, exact local occurrence/deletion bounds, yet hard-to-soft true-normalized heat changes from 2 to 1. This is not microscopic SU(2) and does not preserve Wilson gauge sectors. [Check](alternative22.py) and [output](ALTERNATIVE22.txt). [Check](audit22-local.py) and [output](AUDIT22-LOCAL.txt).
+
 ## R22 coherent score obstruction and near-optimal microscopic defect exponent
 
 [CW22](matching22.md) uses exact actual noncommuting local mixed-color Ward tests to prove a polynomial floor μ≥c/λ² in common-chart color score covariance, and hence even optimal deterministic all-color linear score projection has norm squared O(λ²|k|²) vanishing at physical exponentially low momenta; the orthogonal curvature residual remains unknown. [RP22](replica22.md) charges exterior cube shell action for the minimum component to get actual single-layer defect exponent 1.965 with lower bound η⁴e^(-2β)/(1+η⁴e^(-2β)). Disjoint conditional bit packing proves necessarily extensive raw pressure, so absolute rarity alone cannot beat physical volume; no normalized lower bound claimed. [Check](matching22.py) and [output](MATCHING22.txt). [Check](replica22.py) and [output](REPLICA22.txt).

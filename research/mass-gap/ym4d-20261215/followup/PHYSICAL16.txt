@@ -1,0 +1,2 @@
+periods, trace exponents, odd subsums pass
+signed permutations 384 maximum shortest length 10

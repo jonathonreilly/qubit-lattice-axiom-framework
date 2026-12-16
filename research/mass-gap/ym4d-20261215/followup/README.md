@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## An inverse-energy estimate outside the hypercubic scalar
+
+The [diagonal reflection argument](physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua. [Check](physical16.py) and [output](PHYSICAL16.txt).
+
 ## Perimeter estimates through every fixed sublinear power
 
 The [boundary moment induction](plane16.md) argues a perimeter bound in every fixed moment through $T\le\lambda^a$, each fixed $a<1$, using the passing seed and sufficiently large even volumes. The multiplier is a power of the same Wilson loop. The induction keeps signed planar merges and all partner hits. [Check](plane16.py) and [output](PLANE16.txt).

@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**An inverse-energy estimate outside the hypercubic scalar.** The [diagonal reflection argument](../../../../../research/mass-gap/ym4d-20261215/followup/physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua. Test the comparison at the second cut. Control the hypercubic scalar separately and seek support exclusion beyond inverse moments.
+
 **Perimeter estimates through every fixed sublinear power.** The [boundary moment induction](../../../../../research/mass-gap/ym4d-20261215/followup/plane16.md) argues a perimeter bound in every fixed moment through $T\le\lambda^a$, each fixed $a<1$, using the passing seed and sufficiently large even volumes. The multiplier is a power of the same Wilson loop. The induction keeps signed planar merges and all partner hits. Stress the induction at shared sites and near the endpoint. Apply it to a smooth residual and to phase derivatives, keeping the actual replication costs.
 
 **Undifferentiated packets at shorter length.** The [singleton expansion](../../../../../research/mass-gap/ym4d-20261215/followup/low16.md) obtains the joint characteristic limit for arbitrary smooth magnetic profiles, including nonzero integral, at $\lambda\ge m^{3/2+e}$ under the passing and period assumptions. The centered products gain $m^{-1/2}$ even at large fixed depth. Improve the residual at the largest cutoff and the phase frame estimates to reach slower growth. The matched physical gap remains open.
@@ -136,6 +138,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: An inverse-energy estimate outside the hypercubic scalar under the hypotheses above. Test the comparison at the second cut. Control the hypercubic scalar separately and seek support exclusion beyond inverse moments.
 
 - argued: Perimeter estimates through every fixed sublinear power under the hypotheses above. Stress the induction at shared sites and near the endpoint. Apply it to a smooth residual and to phase derivatives, keeping the actual replication costs.
 

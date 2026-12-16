@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [diagonal reflection argument](followup/physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua.
+
 The [boundary moment induction](followup/plane16.md) argues a perimeter bound in every fixed moment through $T\le\lambda^a$, each fixed $a<1$, using the passing seed and sufficiently large even volumes. The multiplier is a power of the same Wilson loop. The induction keeps signed planar merges and all partner hits.
 
 The [singleton expansion](followup/low16.md) obtains the joint characteristic limit for arbitrary smooth magnetic profiles, including nonzero integral, at $\lambda\ge m^{3/2+e}$ under the passing and period assumptions. The centered products gain $m^{-1/2}$ even at large fixed depth.

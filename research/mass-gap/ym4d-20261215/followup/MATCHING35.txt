@@ -1,0 +1,3 @@
+both-leg correlation 5391549507944817/29648391741106192 omitting right leg 5393211700396401/29648391741106192
+phase second moment 7/36 positive remainder at b=12 214748381/10167463313316
+filtered Wick sum 4825/5832 without exchange 8425/11664

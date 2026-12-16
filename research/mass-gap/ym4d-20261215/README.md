@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [centered planar merge](followup/quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain.
+
 The [separated action calculation](followup/action14.md) constructs a candidate nontrivial time representation with a simple invariant direction and lower edge **zero** for the specified observables in a weak-field regime. Spatial averages survive, and finite separated words have the free curvature Wick-square moments under subpower growth of $J$ in $\lambda$. This does not settle the interacting tuning.
 
 The [local action calculation](followup/plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units.

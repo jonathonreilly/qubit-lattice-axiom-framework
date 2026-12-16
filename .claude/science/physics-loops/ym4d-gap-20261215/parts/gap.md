@@ -3,6 +3,8 @@ lease_until: 2026-12-16T00:25:00Z
 
 ## State of attack
 
+**Centering the nonlinear filling terms reaches five halves with slack.** The [centered planar merge](../../../../../research/mass-gap/ym4d-20261215/followup/quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain. Audit the prefix error in (Z14.3) and the larger-grid self-test. A further improvement needs three-factor cancellation and better control of the first residual, or a different mechanism. In parallel test local spectral survival outside the gapless weak-field scales of action14.
+
 **A gapless scaling limit of separated local action probes.** The [separated action calculation](../../../../../research/mass-gap/ym4d-20261215/followup/action14.md) constructs a candidate nontrivial time representation with a simple invariant direction and lower edge **zero** for the specified observables in a weak-field regime. Spatial averages survive, and finite separated words have the free curvature Wick-square moments under subpower growth of $J$ in $\lambda$. This does not settle the interacting tuning. Test separated action bounds at slower coupling growth and a common matching of renormalized observables. Do not use this gapless scaling family as an interacting construction. Keep the signed transport target in the self-test entry alive.
 
 **One-plaquette spectral windows without the seed.** The [local action calculation](../../../../../research/mass-gap/ym4d-20261215/followup/plaquette14.md) argues $J^{-8}$ spectral weight on intervals $[l/J,r/J]$ for one elementary spatial plaquette at weak coupling. It gives explicit leading constants for both the scaled Wilson density and a bounded mark on the infinite-time cylinder. The weight vanishes and the energy units are lattice units. Determine whether a renormalized smeared action can retain spectral weight on the matched scale. For the separate seed route, audit the large-seam Taylor loss and the proposed quarter-power pair gain in the preceding obligation.
@@ -120,6 +122,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Centering the nonlinear filling terms reaches five halves with slack under the hypotheses above. Audit the prefix error in (Z14.3) and the larger-grid self-test. A further improvement needs three-factor cancellation and better control of the first residual, or a different mechanism. In parallel test local spectral survival outside the gapless weak-field scales of action14.
 
 - argued: A gapless scaling limit of separated local action probes under the hypotheses above. Test separated action bounds at slower coupling growth and a common matching of renormalized observables. Do not use this gapless scaling family as an interacting construction. Keep the signed transport target in the self-test entry alive.
 

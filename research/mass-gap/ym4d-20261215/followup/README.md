@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Centering the nonlinear filling terms reaches five halves with slack
+
+The [centered planar merge](quarter14.md) argues $\beta\le C_\epsilon n^{5/2+\epsilon}$ for every sufficiently large passing neutral seed at fixed $\epsilon>0$. A second use of rotation symmetry controls nonlinear errors inside the signed edge estimate. The argument needs the smooth self-test, positive slack and review of its full dependency chain. [Check](quarter14.py) and [output](QUARTER14.txt).
+
 ## A gapless scaling limit of separated local action probes
 
 The [separated action calculation](action14.md) constructs a candidate nontrivial time representation with a simple invariant direction and lower edge **zero** for the specified observables in a weak-field regime. Spatial averages survive, and finite separated words have the free curvature Wick-square moments under subpower growth of $J$ in $\lambda$. This does not settle the interacting tuning. [Check](action14.py) and [output](ACTION14.txt).

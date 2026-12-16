@@ -1,0 +1,4 @@
+slack 0 coefficient 0 first filling 0
+slack 1/100 coefficient -1/50 first filling -1/40
+slack 1/1000 coefficient -1/500 first filling -1/400
+centered merge and sharp powers passed

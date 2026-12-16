@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [boundary moment induction](followup/plane16.md) argues a perimeter bound in every fixed moment through $T\le\lambda^a$, each fixed $a<1$, using the passing seed and sufficiently large even volumes. The multiplier is a power of the same Wilson loop. The induction keeps signed planar merges and all partner hits.
+
 The [singleton expansion](followup/low16.md) obtains the joint characteristic limit for arbitrary smooth magnetic profiles, including nonzero integral, at $\lambda\ge m^{3/2+e}$ under the passing and period assumptions. The centered products gain $m^{-1/2}$ even at large fixed depth.
 
 The [joint frame calculation](followup/joint15.md) extends the gapless color-singlet representation of bounded magnetic probes to $\lambda\ge m^{6/5+e}$ along passing sequences, with fixed difference order $k>4/e$ and the stated large periods. It controls the joint characteristic function even when the reflected and translated trees disagree on every scale.

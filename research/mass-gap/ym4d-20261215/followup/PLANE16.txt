@@ -1,0 +1,1 @@
+perimeter exponent after 12 iterations 12287/12288

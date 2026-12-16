@@ -1,0 +1,4 @@
+4D SU(2) signed plaquette/cube incidence, soft/hard and fixed-spatial switch: pass
+normalized conditional common-minimum toy: 96 soft/hard/mismatch cases pass
+exact hard-end integral branch and uniform log envelope: pass
+identical conditional channels, order-p connected rare-state failure: pass

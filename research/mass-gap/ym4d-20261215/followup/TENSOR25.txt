@@ -1,0 +1,9 @@
+joint hat geometry: max sampled Lipschitz ratio 7.58877 <= 76.9013
+common phase projector: rank 3, min pi_j A_j^2 1
+nonvacuous illustrative bounds W,E,eta: 2.4e-6 1.9426874e-5 3.840775e-5
+phase 1e-120 circle acceptance 0.3333333333 lower 0.3332053293 exact slice TV 2.3612e-50 upper 0.0089561
+phase .37 circle acceptance 0.3333333333 lower 0.3332053293 exact slice TV 2.3612e-50 upper 0.0089561
+phase .63 circle acceptance 0.3333333333 lower 0.3332053293 exact slice TV 2.3612e-50 upper 0.0089561
+stationary path exact enumeration: max vector displacement moment 0.35464141, bound 17.290746
+conditional all-step survival: 0.912673 0.944364879 0.967068262
+rare two-state zero-gap control: stationary rho ~ e^-1000000; circle rare probability 0.49925 massless oscillator heat 1000.50008

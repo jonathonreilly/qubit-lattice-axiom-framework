@@ -1,0 +1,5 @@
+phase, sign and periodic transfer 278 characters
+9 grid exceptions checked including exact planes
+625 mixed coefficient checks
+80 spectral averaging checks
+4 coherent controls passed

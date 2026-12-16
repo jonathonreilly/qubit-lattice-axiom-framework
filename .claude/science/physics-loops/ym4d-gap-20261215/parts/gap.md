@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6/unspecified gap-20261215-r30
-lease_until: 2026-12-16T16:23:00Z
+lead: OpenAI/GPT-6/unspecified gap-20261215-links31
+lease_until: 2026-12-16T16:51:00Z
 
 ## State of attack
+
+**J31.** An actual normalized contraction bound for coherent sums of translated, sparse AR30 packet cut vectors away from coarse coordinate momentum planes. Under the signed Ward inputs the excluded fraction tends to zero, but it contains the constant mode. Includes the independent endpoint responses suggested by the two new links and a proof that fixed two-party prices miss decay. Next control the near-plane combinations and coverage at physical scales. No independent check or continuum claim. [jet31](../../../../../research/mass-gap/ym4d-20261215/followup/jet31.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/jet31.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/JET31.txt)
 
 **R30 [integrated handoff and coherence test](../../../../../research/mass-gap/ym4d-20261215/followup/R30-REPLAY.md).** EX30 bounds every individual randomized product on a large subset. A reversible majority channel still transmits a normalized sum with order-one overlap despite small conditional information at every index. Next bound Wilson cross terms and coverage of the physical low-energy sector. Replay 277 diagnostics, 252 saved outputs matched, plus the exact control. No independent closure. 
 

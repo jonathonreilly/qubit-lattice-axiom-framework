@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:49:11Z
+lease_until: 2026-12-16T18:55:23Z
 
 ## State of attack
+
+**DA33.** Under the listed unseeded moment and tree inputs, a two-cut moment recurrence, one summed Haar divergence and a quadratic identity give error O(log^C(2λ) λ^(−5/4)) in the scaled plaquette mean and its Wick-square covariance through distances R/8, R the dyadic ceiling of λ^(5/8). The averaged exterior conditional mean has the same first-norm error. In V14 the action spectral window extends to lengths up to λ^(5/32−κ). Next control the scalar inverse moment on the genuine cut and account for exceptional couplings. Compatible with massless curvature. Same-family only. [divergence33](../../../../../research/mass-gap/ym4d-20261215/followup/divergence33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/divergence33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DIVERGENCE33.txt)
 
 **BW33.** Under SP33 the labeled boxes remove a factorial cost and give operator control for h≤c log λ on the smaller product space. For growing T with ν h log T≤(ε/64) log λ, spacing the original packet centers by order T gives every retained vector at least (c_I T^(−ν))^h of its spectral weight in the prescribed window mTE/h∈I. This supplies rank there. It admits the massless comparison. Next attack an undifferenced scalar retaining the true zero mode, and the loss at much larger physical T. Same-family only. [windows33](../../../../../research/mass-gap/ym4d-20261215/followup/windows33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/windows33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WINDOWS33.txt)
 

@@ -1,0 +1,3 @@
+noncommuting adjoint identity 655/48 bracket contribution -4/3
+mean and action covariance power 5/4 unmatched derivative fails
+offsets and seam moment counts at six scales

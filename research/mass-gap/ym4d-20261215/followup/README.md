@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Lower packet orders and a signed derivative bound
+
+The [joint profile estimates](profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels. [Check](profiles16.py) and [output](PROFILES16.txt). [Check](sign16.py) and [output](SIGN16.txt).
+
 ## One cancellation with the previous perimeter range
 
 The [single-difference estimate](one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost. [Check](one16.py) and [output](ONE16.txt).

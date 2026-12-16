@@ -1,0 +1,4 @@
+slack 0 residual -2/3 frame -2/3 outer derivative 0
+slack 1/100 residual -2/3 frame -403/600 outer derivative -1/50
+slack 1/317 residual -2/3 frame -1271/1902 outer derivative -2/317
+slack 1/10000 residual -2/3 frame -40003/60000 outer derivative -1/5000

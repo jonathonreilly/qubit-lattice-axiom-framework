@@ -1,0 +1,6 @@
+4/3 1/100 unrestricted -1/200 zero mean -1/200
+4/3 1/503 unrestricted -1/1006 zero mean -1/1006
+4/3 1/10000 unrestricted -1/20000 zero mean -1/20000
+6/5 1/100 unrestricted 39/200 zero mean -1/200
+6/5 1/503 unrestricted 1001/5030 zero mean -1/1006
+6/5 1/10000 unrestricted 3999/20000 zero mean -1/20000

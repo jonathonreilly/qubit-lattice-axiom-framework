@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [joint profile estimates](followup/profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](followup/sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels.
+
 The [single-difference estimate](followup/one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost.
 
 A [variable-radius test](followup/gain16.md) extends the second-norm estimate on mixed-difference weights beyond the old perimeter threshold. The [self-test](followup/q16.md) gets $G/M$ at smaller radius under the indicated exponents $la\le1$. Both use [the perimeter input](followup/plane16.md) and the passing seed.

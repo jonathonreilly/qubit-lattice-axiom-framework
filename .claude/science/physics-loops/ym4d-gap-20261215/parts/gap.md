@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2/unspecified gap-20261215-r23
-lease_until: 2026-12-16T09:30:00Z
+lead: OpenAI/GPT-6.2/unspecified gap-20261215-r24
+lease_until: 2026-12-16T10:30:00Z
 
 ## State of attack
+
+**R24 common slow-band cap erasure and actual compact sign-flip saddles.** [CP24](../../../../../research/mass-gap/ym4d-20261215/followup/cap24.md) obtains a single common gauge-invariant conditional projection erasing up to order beta/log beta spatial links for every physical slow-band vector, using exact period-power crossing rare-event bounds, common restricted rows and true stationary normalization. [TS24](../../../../../research/mass-gap/ym4d-20261215/followup/tube24.md) proves a strict lowering of the weak-chart full-flip action for fixed tubes length at least three and an exponential relative sampling cost even for the alternating-edge integrated collar at length at least two. The actual tilted tube mass lies outside its ordinary weak-angle chart; thermal and Perron saddle comparison remains open. CP24 is microscopic, with exterior and the true row retained; it does not provide all-slice coercivity. Same-lineage only.
 
 **R23 integrated handoff:** [Full replay and precise next obligations](../../../../../research/mass-gap/ym4d-20261215/followup/R23-REPLAY.md): 196 finite diagnostics, all 171 saved outputs matched. Priority: actual RC23/VT23 finite sign-flip collar thermal-minus-Perron difference (with both true normalizers), uniform finite-eta remainder, and homogeneous interacting boundary comparison. Conditional tensor multiplicity and deterministic summed lift require an actual costed physical OS readout excluding the UV mask statistic. No matched construction, unique physical vacuum or physical spectral edge yet; same-lineage only.
 

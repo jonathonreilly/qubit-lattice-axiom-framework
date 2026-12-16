@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R24 slow-band cap and compact saddle
+
+**R24 common slow-band cap erasure and actual compact sign-flip saddles.** [CP24](cap24.md) obtains a single common gauge-invariant conditional projection erasing up to order beta/log beta spatial links for every physical slow-band vector, using exact period-power crossing rare-event bounds, common restricted rows and true stationary normalization. [TS24](tube24.md) proves a strict lowering of the weak-chart full-flip action for fixed tubes length at least three and an exponential relative sampling cost even for the alternating-edge integrated collar at length at least two. The actual tilted tube mass lies outside its ordinary weak-angle chart; thermal and Perron saddle comparison remains open. CP24 is microscopic, with exterior and the true row retained; it does not provide all-slice coercivity. Same-lineage only. [CP24 check](cap24.py) and [output](CAP24.txt). [TS24 check](tube24.py) and [output](TUBE24.txt).
+
 ## R23 integrated handoff
 
 [Complete replay and concrete next obligations](R23-REPLAY.md): 196 finite diagnostics, all 171 saved outputs matched; no proof verification.

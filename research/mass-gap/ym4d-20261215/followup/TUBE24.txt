@@ -1,0 +1,4 @@
+exact spatial/temporal face incidences and alternating selection checked
+exact tail gain 70397/6291456
+exact integrated-collar second-moment gain 3/35
+TS24 finite checks passed (not proof verification)

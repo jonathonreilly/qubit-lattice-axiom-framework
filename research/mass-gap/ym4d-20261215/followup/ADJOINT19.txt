@@ -1,0 +1,9 @@
+Quotient near-commutation includes antipodal SU(2) commutators: pass
+4^4 cochain dimensions and six independent closed twist seams: pass
+Exact bit-code normalizer; magnetic sector cannot be dropped: pass
+Good-fiber Haar mass and flat-crossing factors: pass
+Actual Perron factor in finite positive-kernel comparison: pass
+Long-probe exponential scale threshold c < 0.019139
+Massless even-mode heat with trivial comparison error: 8.468216
+Actual normalized HS weights and ordered spectral comparison: pass
+Bounded-heat seed inversion avoids long-probe threshold c < 0.033494

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R19 magnetic-sector-selective positive adjoint transfer
+
+[A19.1–14](adjoint19.md) extend the uniform winding pressure bound to near-commutation modulo center, and use the augmented SO(3) cosh Wilson law with face bits. Exact bit-fiber normalizations, removal of all twist sectors, and a slice projection selecting exact preferred spatial parity give true relative finite-period trace bounds. Then compare both actual Perron tops and even power operators in HS norm. With κ=1−√3/2 the relative error vanishes when Nu(N+logβ)e^(−κβ)→0, and absolute spectral-weight comparison when either heat is bounded and Nu e^(−κβ)→0, by an explicit top-inversion inequality. This is a positive continuous adjoint operator comparison, not equality of all sectors or a heat bound. Inherited H17.1–3 and C18.2; same-lineage adversarial check only. [Check](adjoint19.py) and [output](ADJOINT19.txt).
+
 ## R19 holomorphic neutral cutoff and its dynamical obstruction
 
 [H19.1–8](heat19.md) prove a relative complex endpoint tilt, exponential total Peter–Weyl degree tail, rank bound and repeated-compression neutral *excess* comparison with the compressed operator's own Perron normalization. At log(β)+log(K/σ)=O(N), rank is at most [Cβ^(3/2)]^(2N+1), with additive KΔ≤σ and multiplicative exp(σ/(1−σ)) errors simultaneously through K blocks. [RF19.1–2](rotor19.md) give a spatially cubic/gauge/flat-invariant analytic positive rank-two kernel (also injectable with padding) with bounded normalized heat and genuinely slow neutral eigenvalue. It is not a microscopic Wilson-local 4D kernel; exact finite rank and analytic tails alone are insufficient. Same-lineage check only. [Check](heat19.py) and [output](HEAT19.txt). [Check](rotor19.py) and [output](ROTOR19.txt).

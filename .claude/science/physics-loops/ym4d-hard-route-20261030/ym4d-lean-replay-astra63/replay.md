@@ -59,3 +59,265 @@ A [cold, single-threaded retry](build-low-Lumos-1.log) reduced startup RSS to 48
 The first [disk-backed attempt](build-paged-Lumos-1.log) stayed below the intended RSS cap but spent nearly all its time faulting pages from storage. It did not finish. A direct signal to the local trial process was denied by the sandbox. I interrupted its own terminal session (exit 130) and confirmed the trial had stopped. I kept the original Lake job running. The revised allocator writes dirty pages and remaps the same file offset so the OS can keep clean pages in the file cache. [Serial](build-paging-io-test-3.log) and [concurrent](build-paging-io-test-4.log) byte comparisons checked this operation. The temporary file is created inside the workspace and unlinked immediately after opening.
 
 The [second paging trial](build-paged3-Lumos-1.log) still had 13.85 seconds user time versus 358.91 seconds system time. I interrupted this trial via its terminal (exit 130) and verified the worker was gone. [Private mapping test](build-paging-io-test-5.log) compared every byte from two writers across 12 remaps. A revised [local allocator](paged4/io.c) stops only its own mutators while it writes, reads back, compares and privately remaps populated 32 MiB blocks.
+
+The [private allocator trial](build-paged4-Lumos-1.log) got further in the unchanged file. At 21:23 UTC, a measurement using `proc_pid_rusage`, including compressed allocations, revealed a large discrepancy. Both measurements are in [the transcript](commands.md).
+
+```text
+Trial 84220 MiB 2914 user/sys CPU seconds [39.0, 105.08] faults/pageins 27050873 1167395
+RSS and physical footprint MiB 2914 9575 virtual MiB 449321
+```
+
+I interrupted this trial immediately on detecting that the broader footprint exceeded 6 GB (terminal exit 130), verified that it was gone and added [footprint measurements](measures.py) for the normal compiler. The earlier measurements using just RSS and Lean's memory limit cannot establish compliance under the broader measure. No output from an interrupted attempt is used as a successful compilation. A separate [term scanner](recheck/Scan.lean) checks project declaration types and bodies directly for placeholders in addition to the compiler warnings and the axiom reports.
+
+I tested and enabled [a process budget guard](guard.c) for normal Lake work, with Lean's own cap lowered to 4,400 MiB. Its [four output comparisons](build-driver9-2.log) passed. [Another allocator trial](build-paged5-Lumos-1.log) recorded peaks of 3,815 MiB RSS and 3,419 MiB process footprint up to the last periodic report. Machine-wide compression still increased rapidly. I stopped it (exit 130) as progress dropped to 0.08 seconds of user CPU in 12 seconds. [A small writeback experiment](build-pressure-5d.log) showed allocations released only on final unmapping. I switched to [isolated temporary mappings](paged7/io.c) and added a further check of machine-wide anonymous and compressed memory growth. [The small repeat test](build-pressure-7b.log) and [a byte check with two writers](build-paging-io-test-9.log) passed. These experiments did not change any release files.
+
+The guards ended [trial 7](build-paged7-Lumos-1.log) at 4,538 MiB RSS and 4,507 MiB footprint (exit 88) and [trial 8](build-paged8-Lumos-1.log) after 707.832 seconds at 2,414 MiB of machine-wide compressor growth (exit 89). I abandoned the disk-backed heap. None of these trials supplied build outputs.
+
+I isolated expensive definitional-equality checks outside the release. [Diagnostic probes](build-driver9-Lumos-facts1.log) timed out twice at `whnf` with a deliberately reduced heartbeat cap. Lean printed messages for the failed test names as well. Those messages do not establish theorems. Experiments changing the order on a few other names, or across all definitions, did not complete successfully. See [the transcript](commands.md) and `build-order*.log`.
+
+The [first successful kernel run](build-order2-Lumos-2.log) on this source used a broad set of unfolding priorities. It then exited 1 on a file comparison because no previous Lumos.olean existed. I [preserved those outputs](build-order2-artifacts.log) for comparison. The [readback program](isolate/Isolate.lean) reads those five raw proofs, rejects placeholders, and resubmits them to the installed kernel in a separate environment with trust level zero. Earlier narrowing attempts [1](build-isolate-search-1.log) and [2](build-isolate-search-2.log) had problems with the cumulative heartbeat count and memory. [Attempt 3](build-isolate-search-3.log) uses a fresh thread per serial test. It narrowed the 1,864 candidates to two. Omitting either hit the test cap. With both, all five passed again with no heartbeat limit.
+
+The [single-file frontend](loworder/Driver.lean) changes only the in-memory `ReducibilityHints` fields for two definitions before assembling the input environment. Lean 4.32.0 documents their role in `src/lean/Lean/Declaration.lean:17–43`. The type and body pointers are checked for identity. This is a change to the kernel's choice of which definition to unfold first. No installed library, dependency file, theorem type, proof term or kernel binary was edited. The special frontend rejects other module names. Later imports use the original dependencies. [Lake worker log](build-memory-retry-20261215-170517-935898.log). The hash comparison below is against the first successful probe. There was no stock output to compare for this particular module.
+
+### Single-file comparison using two reduction hints
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && REPLAY_COMPARE=1 LEAN_NUM_THREADS=2 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/loworder/Driver" YM/Planned/PRIMARY_INTEGRAL_295/Lumos
+```
+
+[Full output](build-loworder-Lumos-1.log)
+
+`build-loworder-Lumos-1.log` finished with exit status 0.
+
+The original Lake run had already failed at this module. I drained the worker at a module boundary and interrupted Lake (exit 130) to retry the unchanged module.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.Planned.PRIMARY_INTEGRAL_295.Lumos
+```
+
+[Full output](build-before-Lumos.log)
+
+`build-before-Lumos.log` finished with exit status 0.
+
+
+
+```text
+$ vm_stat | head -n 8
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    59031.
+Pages active:                                 354359.
+Pages inactive:                               342781.
+Pages speculative:                             19232.
+Pages throttled:                                   0.
+Pages wired down:                             166146.
+Pages purgeable:                                1726.
+
+[exit 0]
+```
+
+
+
+```text
+$ uptime
+17:05  1 user, load averages: 2.09 4.30 4.26
+
+[exit 0]
+```
+
+
+
+```text
+$ rg -n 'unfolding order:|checked with|kernel \(|::replay-exit|Process exit' _out/build-memory-retry-*.log
+6:unfolding order: ContinuousLinearMap.opNorm regular 9 -> abbrev, same type and value pointers
+7:unfolding order: ContinuousLinearMap.flip regular 23 -> abbrev, same type and value pointers
+11:checked with Lean.finalizeImport: 853571 indices, 467187 constants
+25:kernel (5 constants) Δ=3461ms rss=2556 peak=3099
+30:::replay-exit 0
+32:Process exit 0 resource.struct_rusage(ru_utime=3.226366, ru_stime=0.7587039999999999, ru_maxrss=3249717248, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=375380, ru_majflt=0, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=676, ru_nivcsw=1360)
+
+[exit 0]
+```
+
+
+
+```text
+$ python3 - <<'PY'
+from pathlib import Path
+from hashlib import sha256
+root=Path("release/lean/.lake/build")
+for suffix,folder in (("olean","lib/lean"),("ilean","lib/lean"),("c","ir")):
+ a=root/folder/("YM/Planned/PRIMARY_INTEGRAL_295/Lumos."+suffix)
+ b=Path("_tmp/lumos-comparison/probe."+suffix)
+ print(sha256(a.read_bytes()).hexdigest(),str(a))
+ print(sha256(b.read_bytes()).hexdigest(),str(b))
+ assert a.read_bytes()==b.read_bytes()
+PY
+595d63c7fe98df1e9d9d817a4eedac20abdbb4f923eee5d51a72ba314a492165 release/lean/.lake/build/lib/lean/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.olean
+595d63c7fe98df1e9d9d817a4eedac20abdbb4f923eee5d51a72ba314a492165 _tmp/lumos-comparison/probe.olean
+4888b9a8ad5ca06db588fad7e588735eba8c5caff093919d62ddd8971f1dbfc0 release/lean/.lake/build/lib/lean/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.ilean
+4888b9a8ad5ca06db588fad7e588735eba8c5caff093919d62ddd8971f1dbfc0 _tmp/lumos-comparison/probe.ilean
+f886140bcf883793361a93e7227c25c16533543627b1ab7aa2eebf08cf94a5d7 release/lean/.lake/build/ir/YM/Planned/PRIMARY_INTEGRAL_295/Lumos.c
+f886140bcf883793361a93e7227c25c16533543627b1ab7aa2eebf08cf94a5d7 _tmp/lumos-comparison/probe.c
+
+[exit 0]
+```
+
+Resumed all four default targets, still at the unmodified release.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-1.log)
+
+### Checking the cost of the editor index
+
+The [timing probe](build-profile-standard1.log) first compared sources by relative path. The eighth file's .olean differed by 80 bytes. The probe had used a relative path for a warning where Lake used an absolute path. Its .ilean and C files matched. Repeating with the same path as Lake reproduced all three outputs exactly, including that module. The [first run of the revised frontend](build-driver10-4.log) passed 22 comparisons before the import guard refused to recompile an already-imported module. The remaining [three comparisons in a fresh process](build-driver10-5.log) passed, including three full table checks. Driver 10 was selected at 22:11 UTC.
+
+The [revised Lean frontend](driver10/Driver.lean) looks up the module before projecting the module name when producing editor references. This change is downstream of kernel checking and .olean generation. On the seven modules compared successfully in both tests, the mean time to collect references fell from about 418 ms to 16 ms. The lookup agrees with Lean's original function by a kernel-checked proof. Early attempts needed a visible function body and a conversion from ModuleIdx to Nat. The [first](build-driver10-1.log) and [second](build-driver10-2.log) failed diagnostic scripts produced the following output respectively. These were both failed compilations of the external helper.
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+```
+
+[Successful helper compilation](build-driver10-3.log)
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[Driver 11](driver11/Driver.lean) schedules the independent simplifier and instance folds within one compilation. It checks the identity of the ordered input vectors and installs the results in the original order. The worker still accepts only one Lean source at a time. All [25 file comparisons](build-driver11-2.log) passed before [selection](build-worker-switch-11.log). The lookup equality in this build printed the following [output](build-driver11-1.log).
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Checking references in serialized proof terms.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/recheck/AxiomWalk" ../../_out/recheck/before-smoke-{deps,project,required}.list
+```
+
+[Full output](build-walk-before-smoke-1.log)
+
+`build-walk-before-smoke-1.log` finished with exit status 0.
+
+[The raw dependency walk](recheck/AxiomWalk.lean) loads the compiled types and values with extension data removed and builds a graph of the constants actually referenced. This is separate from the precomputed per-module lists used by Lean 4.32.0's `#print axioms`. On the first available release example it visited 36,043 declarations and 1,040,723 edges. [The comparison](build-validate-smoke-1.log) with its release trace passed.
+
+The [name-probe syntax test](build-name-probe-2.log) uses only `import Lean`, so its messages carry no evidence about the release. The first attempt ran out of memory at a 640 MiB limit. I retested in a drained worker with a higher limit. The actual absence check is [WitnessBefore.lean](audits/WitnessBefore.lean), importing the unmodified matching solution.
+
+After about 5,400 project files I measured higher retained memory between compilations. The [allocator instrumentation](driver12/pages.c) calls mimalloc's free-memory collection function after the first file and every 40 files and logs the measured effects. The [build](build-driver12-1.log) checks that the Lean source and generated C are unchanged from driver 11. [Three further comparisons](build-driver12-2.log) were byte-identical before the switch at 22:36 UTC.
+
+On larger closures the compiler was repeatedly evicting all file pages without reaching its low memory target. [Driver 13](driver13/pages.c) leaves more of the read-only data resident between steps, retaining the same process cap and kernel. [The build](build-driver13-1.log) verified that the Lean and generated C code were identical to driver 11. [Nine further comparisons](build-driver13-2.log) passed before selection.
+
+[Driver 14](driver14/Driver.lean) caches JSON decoding by the exact bytes of each setup entry and builds a fresh artifact map for each module. This avoids decoding the same long file paths repeatedly. The [helper](driver14/split.c) falls back to Lean's ordinary reader on unsupported JSON layouts. [Two decodes for each of 11 large setup files](build-json-bench-2.log) matched the installed reader. [Ten more setup comparisons and ten byte comparisons](build-driver14-2.log) passed before selection at 23:13 UTC. The [helper build](build-driver14-1.log) printed the following.
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The memory guard stopped a warm pass on `YM.RG08.Fete.Olds`. The [fresh retry](build-memory-retry-20261215-185648-676740.log) used the same unmodified source, setup and kernel. Lake accepted the result.
+
+```text
+budget guard RSS 3983 footprint 4511 MiB
+✔ [16228/16290] Built YM.RG08.Fete.Olds (128s)
+```
+
+[Driver 15](driver15/Driver.lean) prepares two independent arrays for the same Lean invocation while reconstructing the import maps. It joins the tasks before any eviction. It shares an array only after verifying identity of every server and main input. It copies the header of a public module to keep its flag local and interns module keys. The [comparison](build-driver15-4.log) verified all table entries against Lean.finalizeImport, compared the setup with Lean's installed reader, and matched each .olean, .ilean and .c file byte for byte on 15 modules. Selected on 2026-12-16 at 00:02 UTC. The [first](build-driver15-1.log) and [second](build-driver15-2.log) harness compilations needed a type annotation and a binder rename. The [third](build-driver15-3.log) passed. Their helper theorem outputs follow in order.
+
+```text
+Driver.lean:604:26: error(lean.invalidField): Invalid field notation: Type of
+  mod
+is not known; cannot resolve field `serverData?`
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Driver.lean:110:11: error: mutable variable `dict` cannot be shadowed
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+[Driver 16](driver16/pages.c) uses mimalloc's direct OS allocation option for future segments and records its commit sizes. This is local to one process. [The build](build-driver16-1.log) compared the Lean sources and generated C byte for byte with driver 15. [Five additional module comparisons](build-driver16-2.log) passed before the switch at 00:44 UTC.
+
+```text
+'_private.Driver.0.Lean.Server.replayModuleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The alternate allocator caused repeated memory-guard stops in warm runs. I reverted the local process option and kept the verified Lean compiler.
+
+```sh
+python3 _out/solo.py python3 _out/switch.py driver15
+```
+
+[Full output](build-return-driver15-1.log)
+
+`build-return-driver15-1.log` finished with exit status 0.
+The independent OS footprint guard, which continued to work, stopped the alternate allocator on 11 files. Its own allocator commit counter also wrapped. I excluded that counter as evidence and restored driver 15. Each failed pass exited 88 and the unchanged source passed in a fresh process. Here are the exact Lake lines and individual logs.
+
+[Retry log](build-memory-retry-20261215-194742-841930.log)
+
+```text
+⚠ [16812/16837] Built YM.FullVolume.Relay.Anchors (57s)
+```
+
+[Retry log](build-memory-retry-20261215-195319-657779.log)
+
+```text
+✔ [16856/16859] Built YM.FullVolume.Fares.Fio (49s)
+```
+
+[Retry log](build-memory-retry-20261215-195714-857802.log)
+
+```text
+✔ [16897/16934] Built YM.RG12.Shadows.Fare (51s)
+```
+
+[Retry log](build-memory-retry-20261215-195937-830141.log)
+
+```text
+✔ [16937/16945] Built YM.RG12.Shadows.Team (55s)
+```
+
+[Retry log](build-memory-retry-20261215-200250-797107.log)
+
+```text
+✔ [17003/17027] Built YM.Frontier6.Multi.Scene.Botan (38s)
+```
+
+[Retry log](build-memory-retry-20261215-200443-229502.log)
+
+```text
+✔ [17033/17054] Built YM.Frontier6.Multi.Bonds.With (38s)
+```
+
+[Retry log](build-memory-retry-20261215-200638-247976.log)
+
+```text
+✔ [17072/17087] Built YM.Frontier6.Exact.AnchorDual (36s)
+```
+
+[Retry log](build-memory-retry-20261215-200830-493554.log)
+
+```text
+✔ [17112/17224] Built YM.Frontier6.Multi.Diff.Perturb (42s)
+```
+
+[Retry log](build-memory-retry-20261215-201052-247656.log)
+
+```text
+✔ [17150/17244] Built YM.OPE.Log.Silken (35s)
+```
+
+[Retry log](build-memory-retry-20261215-201246-185755.log)
+
+```text
+✔ [17180/17263] Built YM.OPE.Log.Spill (38s)
+```
+
+[Retry log](build-memory-retry-20261215-201442-714792.log)
+
+```text
+⚠ [17216/17279] Built YM.Frontier6.Bouquet.Truth.Worship (37s)
+```
+
+
+From 01:18 UTC the [local forwarding client](client/launch.c) runs the same locked compiler and passes Lean messages through. It avoids launching the Python interpreter for ordinary successful commands. [The isolated test](build-client-2.log) compared actual messages and outputs for a valid file and an intentional type error outside the release. Both exit codes and all bytes matched. The existing Python client still handles control commands and [its retry functions](client/finish.py) handle any nonzero result. [Installation receipt](build-client-3.log).

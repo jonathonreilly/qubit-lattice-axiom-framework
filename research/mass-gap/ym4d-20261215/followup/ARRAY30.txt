@@ -1,0 +1,5 @@
+99 slack budgets passed
+spatial quadrature 8 c 0.000205868 gamma 1.98665e-09
+spatial quadrature 16 c 0.000213997 gamma 2.14663e-09
+spatial quadrature 32 c 0.000213235 gamma 2.13137e-09
+retained mass 11/15 predictor HS squared 4/5 channel HS squared 25/33

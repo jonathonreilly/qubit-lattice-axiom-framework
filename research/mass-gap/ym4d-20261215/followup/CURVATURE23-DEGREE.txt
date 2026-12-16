@@ -1,0 +1,3 @@
+ND23 realizable three-plus-three staple trace and scalar restriction: pass
+ND23 exact geometric cosine coefficient of a single reciprocal: pass
+ND23 same-sign Bessel-pole expansion and first-pole degree obstruction on finite modes: pass

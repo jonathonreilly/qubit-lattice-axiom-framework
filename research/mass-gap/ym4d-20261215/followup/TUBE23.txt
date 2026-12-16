@@ -1,0 +1,3 @@
+RC23 stationary exponential-frequency compression control: pass
+RC23 alternating spatial edges have no common spacetime plaquette: pass
+RC23 exact sign-flip ratio, zero staple and full-support bound: pass

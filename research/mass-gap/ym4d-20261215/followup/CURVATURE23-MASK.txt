@@ -1,0 +1,2 @@
+MC23 axial and transverse finite covariance scale and affine trace: pass
+MC23 normalized midpoint affinity, both likelihood moments and TV on signed control: pass

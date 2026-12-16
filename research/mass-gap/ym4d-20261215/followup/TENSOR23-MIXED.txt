@@ -1,0 +1,4 @@
+TM23 opposite-link block packing and exact signed star cancellation: pass
+TM23 exact orthogonal quaternion bilinear and conditional loss identity: pass
+TM23 mixed fluctuation unaffected by unary cancellations and tangent overlap: pass
+TM23 signed directional affinity Hessian coefficient: pass

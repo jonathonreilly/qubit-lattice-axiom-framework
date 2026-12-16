@@ -1,0 +1,2 @@
+DC23 transverse projection overlap and normalized vMF transverse variance: pass
+DC23 second-link geometry preserves the other five staples at tested periods: pass

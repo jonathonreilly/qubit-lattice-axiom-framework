@@ -1,0 +1,5 @@
+(1, 3, 5, 7) sum a^2/h^5 0.24799
+(8, 6, 4, 3) sum a^2/h^5 0.73828
+(11, 4, 5, 8) sum a^2/h^5 0.79637
+7056 splits per axis, opposite order rejected
+P34+ exponents and 24 bootstrap steps, absolute local estimate stalls at 2/5

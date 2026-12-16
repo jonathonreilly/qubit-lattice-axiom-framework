@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R21 actual large-support conditional Gaussian score
+
+[QC21](matching21-char.md) derives expected conditional singleton score total variation O(λ⁻² log λ) uniformly to exponential Green localization radii, and conditioned Gaussian convolution against the actual residual, by scalar Stein and same-color Hessian estimates; no mean/susceptibility saturation. [Check](matching21-char.py) and [output](MATCHING21-CHAR.txt).
+
 ## R21 independent-replica cost, quadratic Ward and interacting continuous-time lattice matching
 
 [RG21](replica21-global.md) pays explicitly for two independent colored components, log chi-square ≤ C|R|(1−η²)v⁸. [QW21](matching21.md) obtains actual compact singleton Hessian discrepancy uniformly through exponential localization radii and polynomial separated action covariance, without susceptibility saturation. [TY21](ward21-typical.md) uses typical entropy truncation to strengthen isotropic stationary many-body rank. [CH21](continuous21-hamiltonian.md) obtains the interacting fixed-spatial-lattice Hamiltonian small-coupling limit with norm, trace and moving-top convergence, unique finite-volume ground and uniform spatial-box edge. Same-lineage audit, no independently verified result. [Check](replica21-global.py) and [output](REPLICA21-GLOBAL.txt). [Check](matching21.py) and [output](MATCHING21.txt). [Check](ward21-typical.py) and [output](WARD21-TYPICAL.txt). [Check](continuous21-hamiltonian.py) and [output](CONTINUOUS21-HAMILTONIAN.txt).

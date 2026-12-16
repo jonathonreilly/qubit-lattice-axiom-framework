@@ -1,0 +1,2 @@
+Finite-radius Maxwell score covariance and exact characteristic integrating factor checked.
+Scalar Gaussian Stein normalization and derivative checked numerically.

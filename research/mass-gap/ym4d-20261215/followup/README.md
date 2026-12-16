@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R21 constant magnetic-sector dominance and sharper defect rate
+
+[MS21](sector21.md) proves actual constant magnetic-zero trace dominance and a within-zero-sector simultaneous Wilson mark bound through all temporal fugacities while spatial cubes remain exactly closed. Decoded-zero heat now compares to its true-zero heat with separate Perron normalization and exponential-size error C uN exp(−cβn); the local log approximation can be made inside that block. [REn21](replica21-energy.md) uses single-layer incidence and an explicit supporting tangent to improve the actual per-defect exponent to γ=0.26156…>1/4, including the normalized scalar comparison all η, still extensive. [AU21F](audit21-fold.md) extends the nonmicroscopic finite sign countermodel to arbitrary nested deletion and actual-soft occurrence bounds, so these statistics alone do not imply normalized heat cancellation. [Check](sector21.py) and [output](SECTOR21.txt). [Check](replica21-energy.py) and [output](REPLICA21-ENERGY.txt). [Check](audit21-fold.py) and [output](AUDIT21-FOLD.txt).
+
 ## R21 actual large-support conditional Gaussian score
 
 [QC21](matching21-char.md) derives expected conditional singleton score total variation O(λ⁻² log λ) uniformly to exponential Green localization radii, and conditioned Gaussian convolution against the actual residual, by scalar Stein and same-color Hessian estimates; no mean/susceptibility saturation. [Check](matching21-char.py) and [output](MATCHING21-CHAR.txt).

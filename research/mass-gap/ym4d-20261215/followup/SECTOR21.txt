@@ -1,0 +1,3 @@
+MS21.2 transverse partial-bit crossing PSD, anisotropic Fourier factors and commuting spatial sign flip: pass
+MS21.2 signed spatial-axis Schatten fold retains the coupled bit variables: pass
+MS21.5 exact finite true-sector dominance example, mismatch and actual-top normalized trace arithmetic: pass

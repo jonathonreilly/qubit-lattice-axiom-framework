@@ -1,0 +1,315 @@
+lean/YM/AnalyticBridge/SECTOR_COVARIANCE_JETS/Wall.lean:12:definitions. Longer paths: only pay growth from *hit* letters, not untouched
+lean/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/AuthorizedLoans.lean:27:lemma fund_sheet (hT : Pt.Funds S H) : Sheet H.up Pt.top.width Pt.top.paths := by
+lean/YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Forecast.lean:175:  have hy : 0 < P.top.paths := P.top.paths_pos
+lean/YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Forecast.lean:188:      have H : SumBudget A P.top.paths := hA.rows _
+lean/YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Speed.lean:76:    have hs : SumBudget b P.top.paths := h1.rows _
+lean/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/RootCap.lean:63:  have hC : 0 ≤ P.top.paths := P.top.paths_pos.le
+lean/YM/AnalyticNext/QUARTIC_MATCH/Estimate/Collective.lean:11:Watch for frame patch paths: when the mark comes from one leg of a path
+lean/YM/Extra/ITERATION_NO_LOSS/Pre.lean:123:    paths := e
+lean/YM/Extra/ITERATION_NO_LOSS/Roots.lean:101:    (paths : ℝ) (hR : rootPrice η A ≤ paths) (hC : three ≤ paths) (hQ : four ≤ paths) : W.Bounds C η paths two :=
+lean/YM/Extra/WILSON_STARTUP/Cake.lean:53:  paths : B.bake.path N N=Design.top G (B.a.params N).clip
+lean/YM/Extra/WILSON_STARTUP/Match.lean:54:  paths : (top G p.clip).Bounds p.clip p.width p.paths 0
+lean/YM/FVAAlt2/Moving/Supplier.lean:56:    pillar : Notebook (R.profile Y Z C t ht).desk Y G Z g (Rocket.native _) F p
+lean/YM/FormalBulk08/Broc/Tomes.lean:23:    paths: Freeze P.arr (issue P.field) P.u
+lean/YM/Frontier6/Bouquet/Audit/Airspace.lean:79:def paths : Set Room:= {x:Room|∃ i:P,x∈ Accounts (normal i.val) (r i)}
+lean/YM/FullVolume/Artes/Palm.lean:36:    ∀ᶠ k in atTop,‖(f k).sold.a‖≤ a.clock.loopCap i∧ ‖(f k).sold.b‖≤ (a.params i).paths∧ ‖(f k).sold.c‖≤ (a.params i).paths:=h.mono fun i hi=> let Q:= hi.stories.shape; ⟨Q.2.1,Q.2.2.2.1,Q.2.2.2.2.2⟩
+lean/YM/FullVolume/Canvas/Mails.lean:74:  have hk i : A i ≤ (s.profile i).paths := (hw i).trans_eq (hB.fields i).2.symm
+lean/YM/FullVolume/Fields/Cement.lean:32:    have hl :∀ᶠ n in atTop,(R n).path.Bounds h σ c v:= (H.lawful.and H.paid).mono fun i hi=> (hi.2.2 ▸ hi.1.paths : _)
+lean/YM/FullVolume/Roll/Fiscal.lean:37:  paths : k.Planned Q
+lean/YM/FullVolume/Tess/Lease.lean:46:   paths : ∀ᶠ N in atTop,∀ x y:Positions n,tag (R.family.S.a N) x∈K → dist (tag (R.family.S.a N) y) (tag (R.family.S.a N) x) ≤ v→ ∀ s:sun, dist (kFilm F V₀ l N (scaleSun w s) y) (kFilm F V₀ l N (scaleSun w s) x)≤ L*dist (tag (R.family.S.a N) y) (tag (R.family.S.a N) x)
+lean/YM/Further/STRONG_STARTUP_CREDIT/Pricing.lean:138:    paths := max (a i) (C.profile i).paths
+lean/YM/Integration/ActualCoinRequestedCalibration.lean:75:        (C.path.levels.params i).paths :=
+lean/YM/Integration/ActualOriginalFieldCost.lean:146:  have hpath : 0 ≤ 1 + p.paths := by have h := p.paths_pos; linarith
+lean/YM/Integration/ActualOriginalQPackets.lean:139:  paths : ∀ x : TestSpace (ActualRunQlocalNativeTuple.orbit D),
+lean/YM/Integration/ActualPacketAdaptiveCopies.lean:182:      paths := ?_
+lean/YM/Integration/ActualPacketCouplingFreeze.lean:47:      paths := hP.paths
+lean/YM/Integration/ActualPacketFiniteCopies.lean:209:      paths := ?_
+lean/YM/Integration/ActualRunPacketRetuning.lean:147:      paths := ?_
+lean/YM/Integration/ActualRunQlocalTuplePayment.lean:25:  paths : ∀ x : TestSpace (orbit D),
+lean/YM/Integration/ConditionalAffineLoadPrices.lean:319:  have hW : Sheet T.up b Pt.top.paths := H₁.rows
+lean/YM/Integration/FVA1Physical/Exchange/CovarianceExpansionFullPhysicalMask.lean:61:  have paths:=original_path_mask_price p c P pay licensed β e D U V out cold after
+lean/YM/Integration/FVA1Physical/Marked/QuaySpatial.lean:56:    (paths : ∀ i : ℕ,LocalLTE.FrameBox.Grove (0:Site (A.B.a.S.side i n)))
+lean/YM/Integration/FVA1Physical/Marked/QuaySpatialSum.lean:76:    (paths : ∀ i : ℕ,LocalLTE.FrameBox.Grove (0:Site (A.B.a.S.side i n)))
+lean/YM/Integration/FullQLocalCostEnlargement.lean:200:  paths := H.paths
+lean/YM/Integration/FullQLocalFixedRadiusScaling.lean:70:      paths := h.paths
+lean/YM/Integration/LocalComparisonAddressRestriction.lean:40:  paths := h.paths
+lean/YM/Integration/ManuscriptQLocalBarePackets.lean:23:    paths := H.paths
+lean/YM/Integration/ManuscriptQLocalEffectiveInput.lean:116:      paths := ?_
+lean/YM/Integration/NativeFinitePacketPayment.lean:124:    paths := hpaths
+lean/YM/Integration/QLocalFiniteMeasuredRadius.lean:31:    paths:=H.paths
+lean/YM/Integration/QLocalLaurentOrderTail.lean:34:          paths:=fun i T h=>H.paths i T (actual P p h),
+lean/YM/Integration/QLocalThermalPacketDivision.lean:53:      paths := fun i T e=>H.paths i T (original P e)
+lean/YM/Integration/VacuumAuxiliaryInput.lean:71:  paths := by simp [packets]
+lean/YM/Integration/WilsonAddressedPublicFirstRoseCampus.lean:104:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonAddressedPublicFirstRoseElection.lean:103:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonAddressedPublicFirstRoseElection.lean:159:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonGraphPaperCorrelations.lean:120:noncomputable def publicPick (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+lean/YM/Integration/WilsonIndependentConditionedMovingSeat.lean:34:    let paths:=entry flag X a c φ y o
+lean/YM/Integration/WilsonIndependentMatchedCoverDouble.lean:23:  have paths:Y.ax=X.ax:=congrArg (fun L:Torch H T p v E W K=>L.L.V.draws) school
+lean/YM/Integration/WilsonIndependentMovingRosterNormalizedMask.lean:69:  let paths:=fun s=>entry (flag s) (X s) (a s) (col s) (φ s) (c s) o
+lean/YM/Integration/WilsonIndependentMovingRosterStableMask.lean:67:  let paths:=fun s=>entry (flag s) (X s) (a s) (dose (X s) (a s)) (φ s) (c s) o
+lean/YM/Integration/WilsonMatrixOriginalGermSelectedSpring.lean:62:    (paths:FundedOriginalVacuumPaths.prices R.kit) {B:ℕ} (wide:17≤B)
+lean/YM/Integration/WilsonMatrixOriginalGermSlabHearing.lean:76:    (paths:FundedOriginalVacuumPaths.prices R.kit) (d e K load:ℕ) {δ η:ℝ} (dp:0<δ) (fp:0<η):
+lean/YM/Integration/WilsonMatrixTicketLanesVacuumCourse.lean:68:    (paths:FundedOriginalVacuumPaths.prices R.kit) {B:ℕ} (wide:17≤B)
+lean/YM/Integration/WilsonMeasuredPointNominatedReturn.lean:176:    (paths:FundedOriginalVacuumPaths.prices R.kit)(opening:WilsonOriginalPrimerPostCover.opening R simple v funded paths k ≤ m)
+lean/YM/Integration/WilsonMeasuredPurchasedGraphAward.lean:187:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonMeasuredPurchasedGraphField.lean:123:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonMeasuredPurchasedGraphField.lean:170:      (o:=probes) (v:=v) (funded:=funded) (paths:=paths) (opening:=fundedDate)
+lean/YM/Integration/WilsonMovingForkReporterBasisHousehold.lean:28:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonNeutralDatedChildPosition.lean:113:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralDatedChildReset.lean:110:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralFundedFieldTable.lean:94:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralFundedPointSource.lean:116:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralPointField.lean:116:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralPointPosition.lean:115:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonNeutralPointPupilReset.lean:110:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshGraphAdjacent.lean:149:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshGraphAdjacent.lean:198:    (formal:=formal) (probes:=probes) (v:=v) (funded:=funded) (paths:=paths) (fundedDate:=fundedDate)
+lean/YM/Integration/WilsonOlderFreshGraphDatedAward.lean:177:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshGraphDatedAward.lean:197:    (formal:=formal) (probes:=probes) (v:=v) (funded:=funded) (paths:=paths) (fundedDate:=fundedDate)
+lean/YM/Integration/WilsonOlderFreshGraphFundedPupil.lean:148:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshGraphFundedPupil.lean:201:    (o:=probes) (v:=v) (funded:=funded) (paths:=paths) (opening:=fundedDate)
+lean/YM/Integration/WilsonOlderFreshLocatedCofinal.lean:78:    (v:ℕ  →  WilsonCoeffUV.Bank.Gear G  →  ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedFaculty.lean:75:    (source:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedFork.lean:99:    (v:ℕ → WilsonCoeffUV.Bank.Gear G → ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedIssued.lean:69:    (v:ℕ  →  WilsonCoeffUV.Bank.Gear G  →  ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedRegistered.lean:89:    (v:ℕ  →  WilsonCoeffUV.Bank.Gear G  →  ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedSharedRoom.lean:91:    (v:ℕ  →  WilsonCoeffUV.Bank.Gear G  →  ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshLocatedSource.lean:161:    (v:ℕ→WilsonCoeffUV.Bank.Gear G→ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshPointDeclaredPupil.lean:150:    (paths:FundedOriginalVacuumPaths.prices R.kit)(opening:WilsonOriginalPrimerPostCover.opening R simple v funded paths k ≤ m)
+lean/YM/Integration/WilsonOlderFreshPointEarnedEdge.lean:161:    (v:ℕ→WilsonCoeffUV.Bank.Gear G→ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshPointFiledEdge.lean:150:    (paths:FundedOriginalVacuumPaths.prices R.kit)(opening:WilsonOriginalPrimerPostCover.opening R simple v funded paths k ≤ m)
+lean/YM/Integration/WilsonOlderFreshPointFiledEdge.lean:194:    (paths:FundedOriginalVacuumPaths.prices R.kit)(opening:WilsonOriginalPrimerPostCover.opening R simple v funded paths k ≤ m)
+lean/YM/Integration/WilsonOlderFreshPointNamedCubic.lean:199:    (v:ℕ→WilsonCoeffUV.Bank.Gear G→ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshPointOriginalReturn.lean:187:    (v:ℕ→WilsonCoeffUV.Bank.Gear G→ℝ)(funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshSoftSocketDay.lean:61:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketFigureCurve.lean:97:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room (prepared s) R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketOriginalCommission.lean:165:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOlderFreshSoftSocketOriginalWorkshop.lean:138:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationAbsoluteTerminal.lean:170:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationAbsoluteWages.lean:163:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationBerth.lean:140:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room (prepared s) R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationCampaign.lean:133:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room (prepared s) R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationChronology.lean:136:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room (prepared s) R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationLedger.lean:134:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room (prepared s) R simple)
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationMarket.lean:154:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationPooledFigures.lean:131:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationPooledRestored.lean:165:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationScaledFigure.lean:141:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationUnscaledFigure.lean:110:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationUnscaledTerminal.lean:129:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOlderFreshSoftSocketStationUnscaledWages.lean:118:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOriginalCensusAttendanceVacuum.lean:57:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)(vac:ℕ) :
+lean/YM/Integration/WilsonOriginalCensusFiledAttendance.lean:82:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalDatedPrimerCover.lean:43:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonOriginalGaussianMeasuredVacuum.lean:25:    (rows:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonOriginalGeneralRosterLowerInvoice.lean:109:    (paths:FundedOriginalVacuumPaths.prices R.kit)(lamp:WilsonReportLampForecast.Ready R.family.path.levels)
+lean/YM/Integration/WilsonOriginalGeneralRosterOriginalCourse.lean:71:    (paths:FundedOriginalVacuumPaths.prices R.kit)(lamp:WilsonReportLampForecast.Ready R.family.path.levels):Prop:=
+lean/YM/Integration/WilsonOriginalGeneralRosterOriginalCourse.lean:79:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonOriginalMeasuredOccupiedForest.lean:52:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonOriginalObservedRoseBornBook.lean:42:    (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRoseBornCourse.lean:43:    (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalObservedRoseBornInventory.lean:38:    (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalObservedRoseBornOwnedCourse.lean:39:    (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalObservedRoseBornThermometer.lean:129:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOriginalObservedRoseEnrolledMarket.lean:131:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRoseMovingKinetic.lean:63:    (paths:FundedOriginalVacuumPaths.prices R.kit)(Q target L:ℕ)(enough:7+target+2≤Q):
+lean/YM/Integration/WilsonOriginalObservedRosePooledConnected.lean:148:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOriginalObservedRosePooledFigure.lean:120:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOriginalObservedRosePooledMarket.lean:152:    (paths:FundedOriginalVacuumPaths.prices R.kit)(T h:ℕ){δ:ℝ}
+lean/YM/Integration/WilsonOriginalObservedRosePooledRestore.lean:121:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalObservedRosePrintedCells.lean:123:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRosePrintedTail.lean:126:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRosePrintedTouch.lean:141:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRosePublicFigureConnected.lean:143:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalObservedRosePublicFigureGross.lean:124:    (paths:FundedOriginalVacuumPaths.prices R.kit):
+lean/YM/Integration/WilsonOriginalPointLowerPupil.lean:88:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalPrimerCourseTariff.lean:47:    (paths:FundedOriginalVacuumPaths.prices R.kit)(k:ℕ)
+lean/YM/Integration/WilsonOriginalPrimerLowerPupil.lean:87:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalPrimerPostCover.lean:43:variable (funded:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)(k:ℕ)
+lean/YM/Integration/WilsonOriginalReflectedFirstCourse.lean:98:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalRelativePageTail.lean:30:    (paths:∀i,(separation root (locate h site p i):ℝ) ≤ A): (n.val:ℝ) ≤ A+D:=by
+lean/YM/Integration/WilsonOriginalStationaryLightPurchase.lean:31:  have hk i : A i ≤ (s.profile i).paths := (hw i).trans_eq (hB.fields i).2.symm
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolCertified.lean:157:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolFiscalCalendar.lean:140:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolFolioGrades.lean:147:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolIssuedBudget.lean:162:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolOriginalCommission.lean:159:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolOwnedCommission.lean:156:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolOwnedGrid.lean:271:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolOwnedSourceBook.lean:114:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolOwnedStop.lean:168:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolPanelHearing.lean:160:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolStoredStop.lean:190:    (stage:ℕ)(color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolThermometer.lean:139:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolThermometerFolio.lean:152:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatIRPoolThermometerHearing.lean:164:    ∀{I:Type} [Fintype I] (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonOriginalTwoFlatRoseMerClock.lean:71:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)
+lean/YM/Integration/WilsonPhysicalCorrelationAndOrdinaryOPE.lean:45:variable {T : Campaign R} {pillar : Campaign.Pillars R T} {a₀ : Axis} {κ : ℝ}
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringAllFiled.lean:32:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringFiledJoint.lean:31:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringFiledMarked.lean:30:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringGrowth.lean:58:  have paths:=D.paths_pos.le
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringIncoming.lean:56:  have paths : K.Bounds D.clip D.width D.paths (R.family.path.levels.clock.loopCap j) := by
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringLocalFiled.lean:34:    (paths : FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringMaskFiled.lean:33:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e K load q : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringMaskIncome.lean:40:    (direct : |c.direct|≤1) (D0 : 0≤D) (paths : D≤w) (u0 : 0<u) (width : u⁻¹≤w)
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringMeasured.lean:32:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e : ℕ) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringRankFiled.lean:30:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order load : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringReading.lean:41:  have paths : (R.family.path.rep N per j).path.Bounds D.clip D.width D.paths
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringRosterFiled.lean:31:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringTariff.lean:51:  have paths:=D.paths_pos.le
+lean/YM/Integration/WilsonPhysicalHistoryRetainedSpringTariff.lean:52:  have q : 0≤quadraticBill D.clip D.paths:=by unfold quadraticBill; positivity
+lean/YM/Integration/WilsonPhysicalPositionWeakRoofHousehold.lean:32:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedEnrolledRun.lean:79:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickCommission.lean:116:                (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit),
+lean/YM/Integration/WilsonPhysicalStationMixedWickCommissionBudget.lean:30:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickCommissionRun.lean:97:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickFlowRun.lean:95:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickOriginalRun.lean:101:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickRose.lean:109:                (color:G.ColorIndex)(paths:FundedOriginalVacuumPaths.prices R.kit),
+lean/YM/Integration/WilsonPhysicalStationMixedWickSelected.lean:94:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickWeakRoseRawProductAtlasWardScientificPermanentPublicEndowment.lean:39:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickWeakRoseRawProductAtlasWardScientificPermanentPublicMarkedVolumes.lean:31:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickWeakRoseRawProductAtlasWardScientificPermanentPublicPeriodChoices.lean:30:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickWeakRoseRawProductAtlasWardScientificPermanentPublicRoseBudget.lean:33:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPhysicalStationMixedWickWeakRoseRawProductAtlasWardScientificPermanentPublicVolumeSelector.lean:44:    ∃lamp:WilsonReportLampForecast.Ready R.family.path.levels,∃paths:FundedOriginalVacuumPaths.prices R.kit,
+lean/YM/Integration/WilsonPointChildDeckAngular.lean:67:    (paths:∀p x j,(separation root (locate h site p j):ℝ)≤ span p x)
+lean/YM/Integration/WilsonPointChildDeckAngular.lean:90:  have paths:∀p x j,(separation root (locate h site p j):ℝ) ≤ span p x:=
+lean/YM/Integration/WilsonPositionProgramFullReceivingMass.lean:60:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonPrescribedPacketTail.lean:46:    paths := fun i T hi=>H.paths i T (kept hi)
+lean/YM/Integration/WilsonReceivedChronologicalFixedDay.lean:66:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedRoseGridCampus.lean:192:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedRoseGridCertified.lean:271:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedRoseGridCohort.lean:280:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedRoseGridSourceBook.lean:114:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedSchool.lean:75:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalFixedWindow.lean:87:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalMaterialGrant.lean:74:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterCertified.lean:100:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterCertified.lean:166:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterCourse.lean:101:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterCourse.lean:162:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterDenseFiled.lean:102:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterDenseFiled.lean:186:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterDenseRoute.lean:100:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterDenseRoute.lean:176:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterFork.lean:194:    (paths:FundedOriginalVacuumPaths.prices R.kit){arity:ℕ}(head:Fin arity)(subjects:Fin arity→ℕ)(adult:∀i,0<subjects i)(D:Fin arity → ℕ)(pt:Fin arity → Chamber)
+lean/YM/Integration/WilsonReceivedChronologicalRosterForkCampus.lean:103:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterForkCampus.lean:153:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterFunded.lean:111:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterFunded.lean:170:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterInteriorCourse.lean:99:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterInteriorPortal.lean:102:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterInteriorPortal.lean:145:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterJointCalendar.lean:27:  {paths:FundedOriginalVacuumPaths.prices R.kit}{reserve window:ℕ}{η:ℝ}{tube:LinkTube G}
+lean/YM/Integration/WilsonReceivedChronologicalRosterJointPeriod.lean:27:  {paths:FundedOriginalVacuumPaths.prices R.kit}{reserve window:ℕ}{η:ℝ}{tube:LinkTube G}
+lean/YM/Integration/WilsonReceivedChronologicalRosterJointSchools.lean:59:    (paths:FundedOriginalVacuumPaths.prices R.kit)(tasks:I→Experiment)(reserve window:ℕ)(η:ℝ)(tube:LinkTube G) where
+lean/YM/Integration/WilsonReceivedChronologicalRosterJointSchools.lean:67:    (paths:FundedOriginalVacuumPaths.prices R.kit)(tasks:I→Experiment)(reserve window:ℕ)
+lean/YM/Integration/WilsonReceivedChronologicalRosterLocatedSchool.lean:185:    (paths:FundedOriginalVacuumPaths.prices R.kit){arity:ℕ}(head:Fin arity)(subjects:Fin arity→ℕ)(adult:∀i,0<subjects i)(D:Fin arity → ℕ)(pt:Fin arity → Chamber)
+lean/YM/Integration/WilsonReceivedChronologicalRosterRoute.lean:101:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterRoute.lean:177:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedChronologicalRosterWindow.lean:187:    (paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonReceivedQPartitionFibre.lean:29:  (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (A:Unit→Set ℂ)
+lean/YM/Integration/WilsonRegisteredFiledInvoice.lean:59:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e vertices order load : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonRegisteredSpringPriorCourse.lean:76:    (paths : FundedOriginalVacuumPaths.prices R.kit) (e K load : ℕ) {ε η : ℝ} (ep : 0<ε) (hp : 0<η) :
+lean/YM/Integration/WilsonReportSamePillars.lean:55:    pillar := funding.2.1.coverage
+lean/YM/Integration/WilsonRootedHeldAffineFiled.lean:39:    (rows:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)(e q:ℕ)
+lean/YM/Integration/WilsonSeparatedPrefixKineticAdmitted.lean:66:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)
+lean/YM/Integration/WilsonSeparatedPrefixKineticAppointed.lean:53:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)(vac q A:ℕ)(enough:q+1 ≤ Burn.horizon vac):
+lean/YM/Integration/WilsonSeparatedPrefixKineticBerth.lean:86:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)(slow:WilsonWindowReportingPace.Slow R.kit)
+lean/YM/Integration/WilsonSeparatedPrefixKineticDegree.lean:59:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)
+lean/YM/Integration/WilsonSeparatedPrefixKineticForecast.lean:48:    (paths:FundedOriginalVacuumPaths.prices R.kit)(k q:ℕ)(paid:q+1≤Burn.horizon k){ε:ℝ}(eps:0<ε):
+lean/YM/Integration/WilsonSeparatedPrefixKineticSocket.lean:99:    (paths:FundedOriginalVacuumPaths.prices R.kit)(room:Room s R simple)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedBucket.lean:17:variable (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (χ:ℂ) (test:ξ→ℂ)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedLedger.lean:14:variable (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (χ:R.Mode→ℂ) (test:ξ→ℂ)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedMaterial.lean:19:variable (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (Q:Poly J) (A:Unit→Set ℂ)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedReading.lean:27:variable (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (χ:R.Mode→ℂ) (test:ξ→ℂ)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedSector.lean:15:variable (paths:Fin 3→Walk) (S:Earn.Binder B D) (t:α) (χ:R.Mode→ℂ) (A:Unit→Set ℂ)
+lean/YM/Integration/WilsonThermometerRegisteredCapturedUncut.lean:19:variable (paths:Fin 3→Walk) (S:Earn.Binder B K) (t:α) (Q:Poly J) (A:Unit→Set ℂ)
+lean/YM/Integration/WilsonVacuumPreResetDatedCourse.lean:44:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetDatedDeposit.lean:36:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetFiledQuote.lean:21:    (paths:FundedOriginalVacuumPaths.prices R.kit)(issued:WilsonVacuumPreResetRenderCalendar.Issued R.kit)
+lean/YM/Integration/WilsonVacuumPreResetFoldedInlet.lean:56:    (rows:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonVacuumPreResetFundedOutput.lean:22:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetIndependentForecast.lean:61:    (paths:FundedOriginalVacuumPaths.prices R.kit)(k q:ℕ)(paid:q+1≤Burn.horizon k){ε:ℝ}(eps:0<ε):
+lean/YM/Integration/WilsonVacuumPreResetMassCall.lean:91:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetMeasuredBeta.lean:44:    (paths:FundedOriginalVacuumPaths.prices R.kit)(k q:ℕ)(paid:q+1≤Burn.horizon k){ε:ℝ}(eps:0<ε):
+lean/YM/Integration/WilsonVacuumPreResetMeasuredCoin.lean:59:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetTorusFundedConditional.lean:34:    (rows:FundedMarkedCoverRows.prices v R.kit)(paths:FundedOriginalVacuumPaths.prices R.kit)
+lean/YM/Integration/WilsonVacuumPreResetTorusFundedMassLimit.lean:39:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Integration/WilsonVacuumPreResetTorusSeasonFiled.lean:50:    (paths:FundedOriginalVacuumPaths.prices R.kit)(e:ℕ):
+lean/YM/Juniper/Bright/Banner.lean:63:lemma reception : 100*(1+(B).B) ≤ c.val → ∃ Y:Chartlet R.shape A N m hp (hut N m hp β), SeekR R.shape A N m hp Y:=fun h'=> Pane.affords A N hp hm h' L₁ R.pledging.conducts.income.grow.1 R.pledging.conducts.full h  -- include h
+lean/YM/Juniper/Orrery/Distant.lean:15: Special kinetic E labels with very long paths:
+lean/YM/LocalLTE/Pond/Rune.lean:66:        have hx:0≤ β^Urns.dust j:= Real.rpow_nonneg hβ.le _; have hh₂:0≤ anchoredFee p lowCount*lowerSize Q.clip Q.paths:= by unfold anchoredFee lowerSize; have he:=Q.clip.quadratic_pos; have he':=Q.paths_pos; positivity
+lean/YM/LocalTaylorR2/King/Beacon.lean:54:abbrev pillar := Trio.ornament (J) (perpetual Ξ R H x p φ) (c:=Z)
+lean/YM/LocalTaylorR2/Strange/Beacon.lean:55:abbrev pillar := Trio.ornament (J) (perpetual Ξ R H x p φ) (c:=Z)
+lean/YM/MS/ScaleForest/QuadraticLabel.lean:27:structure Pupil where
+lean/YM/MSbar/Atlas/Drive.lean:63:    have hp':0< B.paths:=B.paths_pos; have hs':=meter_pos B.width_pos
+lean/YM/MSbar/Mosaic/Model.lean:64:    paths :∀ i≤p,Tin (Measuring.chart A.f G) (Alto.cWidth (A.passage x)) s m (hatW (A.passage x)) (PowerSeries.coeff i A.T) (Alto.purse Alto.Dean (hatW (A.passage x)) i)
+lean/YM/MSbar/Pole/Feynman/Graph.lean:37:  paths : Finset (I × I)
+lean/YM/MergeProof/Almandine.lean:24:structure Chateau {M:Metals G}{P:Rolls M.p}{A:Alloy M P}{X:Factor A}{C:ℕ→ℝ}{K:Bid.Worth}(b:Bandage X C K) (Q:ℕ→ℕ) (T:Bolt A) (t:ℕ→ℕ) (Y:∀ d N p,TransferData ((Labels.frames G).level d) (Issue.trail T) N p) (D:∀ N p m:ℕ,m<N→GaugeDoor ((Issue.trail T).rep N p (m+1)) ((Issue.trail T).rep N p m)) : Prop where
+lean/YM/MergeProof/Almandine.lean:31:  reception:
+lean/YM/MergeProof/Heat.lean:57:  have hx(p: BudgetPoint) : 0 ≤ summer p S.clip S.width S.paths:=by
+lean/YM/MergeProof/Seaside.lean:36:  paths : k.Planned Q
+lean/YM/Next/FLUCTUATIONS/Slots.lean:130:    have hw : SumBudget W m.paths := hP.rows x.2
+lean/YM/Next/RANK/Fleet.lean:30:  have hr:0≤ a.paths := a.paths_pos.le
+lean/YM/Next/RANK/StagePass.lean:25:  paths : ReadySh (A:=C.path.levels) ξ.band X ξ.horizon ξ.era.coast.Q k R
+lean/YM/Next/SCHEDULE/Continuing.lean:85:    classicalFee L (q.classicalCost.classic j i) (s.melt q j).paths ≤ (s.melt q i).paths := by
+lean/YM/Next/SCHEDULE/Melt.lean:123:  paths := q.classicalCost.cap j
+lean/YM/Next/STATIONARY/Level/Recurse.lean:384:  have hk i : A i ≤ (s.profile i).paths := (hw i).trans_eq (hB.fields i).2.symm
+lean/YM/OPE/Cluster/Order.lean:5:Projection paths: every active slot keeps one leaf of the original sources
+lean/YM/OPE/Compatible/Tony/Femme.lean:37:structure Visionτ (h:G.Simple)(a:Axis):Prop where
+lean/YM/OPE/ElementaryLog.lean:22:structure Facilities (C:Family G)(F:Extraction.Order)(S:Table C.book) : Prop extends Services C F S where
+lean/YM/Pert/Kinetic/Polynomial.lean:12:    paths : |C| ≤ s
+lean/YM/Pert/Triangle/Cylinder.lean:83:lemma reception :
+lean/YM/PhysicalNext/ACTUAL_SECTOR_FACTOR_DICTIONARY/Postage.lean:43:  reception : ∃ v C η b r : ℝ,
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Acreage.lean:38:structure Pupil (v : Dyed G S) (x W q vK : ℝ) : Prop where
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Desk.lean:46:  paths : v.things.up=v.source.path
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Offers.lean:26:  paths : v.things.up=v.source.path
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Soft/Coupons.lean:40:lemma paths : ReadySh (A:=C.path.levels) ξ.band X ξ.horizon ξ.era.coast.Q k R:= F.backing.choose_spec.choose_spec.1.paths
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Soft/Echelon.lean:25:  have hu n : E n * p.threshold^3*A.paths ≤ E n *t^3*A.paths:= by
+lean/YM/PhysicalNext/RANK_COVARIANCE_ATLAS/Consumer.lean:40:  paths : ∀ N i, i≤N → ∀ p, Attached (world.H N i) (C.path.rep N p i).path
+lean/YM/PhysicalNext/UNMASKED_THROUGH_LAUNCH/Merchant.lean:52:  paths : k.Planned Q
+lean/YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Enrollment.lean:177:  paths : v.coin x*v.lifetime P G < 1
+lean/YM/Pier/Base/Certificate.lean:51:    pillar : SharpGram.Dense.Coverage R.family R.makes
+lean/YM/Planned/PRIMARY_INTEGRAL_295/Belays.lean:35:   have hh : (∑ s∈D,|r s| * (A*Real.exp (p.width*s.length))) ≤ A*p.paths:=by
+lean/YM/Planned/PRIMARY_INTEGRAL_295/Menders.lean:47:    paths : ∀ k, k≤p.order → Tender B J j d k F t ξ A.mix A.tower A.roof δ
+lean/YM/Progress/DIRECTED_RECIPE/Marks.lean:45:  paths : B.path=A.path
+lean/YM/Progress/STATIONARY_SCENES/Entrance.lean:218:  have hL : bill t.width (K.Ω (a.clock.J m)) ≤ t.paths := he ▸ hΩ
+lean/YM/Push/ABSOLUTE_SUMS/Breadth.lean:38:  paths : ∀ i j, R i j → d j ≤ d i+1
+lean/YM/Push/LOOP_COEFFICIENT/Admission.lean:23:  paths : ∃ σ C Λ, W.Bounds p σ C Λ
+lean/YM/Push/PRICE_COMPILER/Flows.lean:88:  have hw : classicalCost (P.amount.sends j i) L b.paths ≤ q.paths := by
+lean/YM/Push/PRICE_COMPILER/Flows.lean:97:    have he : P.amount.born (a.clock.J N) ≤ (a.params N).paths := by
+lean/YM/Push/PRICE_COMPILER/Pre.lean:78:  paths := P.amount.active i
+lean/YM/Qlocal/Leasing.lean:121:structure Facilities (ν:ℕ → ℕ) : Prop where
+lean/YM/QuadraticLocal/Class/Room.lean:86:structure Pupil {G:Gauge} {n:Side}(R': Rep G n) {Vp:Type} [DecidableEq Vp] (R: Marker.Census Vp)(α:Type): Type 1 where
+lean/YM/QuadraticLocal/PurchaseExtra/Light.lean:160:  have hk i : A i ≤ (s.profile i).paths := (hw i).trans_eq (hB.fields i).2.symm
+lean/YM/RG/History.lean:42:  paths : ℝ
+lean/YM/RG/History.lean:173:  paths : R.path.Bounds R.clip σ C Λ
+lean/YM/RG01Estimate/RoutedAdapter.lean:34:  paths : U.path = A.B.kin.path N (m+1)
+lean/YM/RG08/Lyt/Spindle.lean:23:  paths : Tin (wallY X) (strideP X b p) (fun i=> U i e r) (fun i=> ώ M i.i)
+lean/YM/RG08/Vale/Styles.lean:18:def pillar : Place.Dev T.stencil G→ ℝ := Complex.re ∘ Place.column T b.label
+lean/YM/RG3/Forms/Rewrite.lean:184:What caller must do for paths: register actual discrepancies separated with
+lean/YM/RGComparison/Core16/Witness/Assemble.lean:24:    paths : OPE.Levy.Ticket F R X
+lean/YM/RGComparison/Core16/Witness/Assemble.lean:43:              approaches:=hE, paths:= OPE.Levy.tickets F R X ha U hT },h_extra0,hRR⟩
+lean/YM/RemainderComparison/Cadenza/Bayou.lean:65:    intro h₀ hV hU hx hT he; obtain ⟨W,y,z,hu⟩:= h.forever v H ζ h₀ hV hU hx hT he; have hh : 0≤ headwind G M X.clip X.width X.paths:= mul_nonneg (hitPower_pos ..) (budget_pos M G X.clip X.width_pos X.paths_pos.le).2.2
+lean/YM/RemainderComparison/Lacuna/Yarn.lean:15:structure Vision : Prop where
+lean/YM/SharpGram/Matrix/Cellar.lean:81:  let paths := Cellar.paths S v R U0 d n
+lean/YM/SignedWilsonExpansion/Public/World.lean:44:   paths : PhysicalNext.Repeat.Legato.Run G
+lean/YM/SignedWilsonExpansion/Public/World.lean:65:structure Vision where
+lean/YM/SignedWilsonExpansion/Warehouse/Wish.lean:20:  pillar:OPE.Facilities R.family f S
+lean/YM/TraceExtension/Pills/Joy.lean:24:   pillar : LocalOn P U
+lean/YM/TraceExtension/Prom/Hill/StagePass.lean:26:  paths : ReadyShSky (A:=C.path.levels) ξ.band X ξ.horizon ξ.era.coast.Q k R
+lean/YM/TraceExtension/Prom/Port/Soft/Coupons.lean:38:lemma paths : ReadyShSky (A:=C.path.levels) ξ.band X ξ.horizon ξ.era.coast.Q k R:= F.backing.choose_spec.choose_spec.1.paths
+lean/YM/UVExtension/Case/Wing.lean:30:  paths : k.Planned Q
+lean/YM/UVExtension/Lamppost/Grace.lean:33:structure Chateau (G:Gauge) (L:Side)(ε:ℝ)(C:RG.Stage) (x:ℝ) : Prop where
+lean/YM/UVExtension/Oasis/Flora.lean:47:    paths : Reward.Ends A.B.a A.B.kin.path A.B.kin.alpha
+lean/YM/UVExtension/Reward/Clocks.lean:74:  have he i : D i ≤ (s.profile i).paths := (hw i).trans_eq (hB.fields i).2.symm
+lean/YM/UVExtension/Reward/Clocks.lean:75:  have hk i : A i ≤ (s.profile i).paths := ((le_max_left ..).trans (le_max_left ..)).trans (he i)
+lean/YM/UVExtension/Reward/Clocks.lean:87:    have he': D i ≤ (a.params m).paths:=by rw [hM]; exact he _
+lean/YM/UVNext/COUPLING_RESET/Catalog.lean:30:  paths : ∃ σ C Λ, A.path.Bounds A.clip σ C Λ
+lean/YM/UVNext/PRICED_KERNELS/Crews.lean:120:  have he' : P.amount.born (a.clock.J N) ≤ (a.params N).paths := by rw [params_eq h.paid]; exact P.amount.born_le _
+lean/YM/UVNext/PRICED_KERNELS/Sector.lean:35:nonlinear paths: e.g. obtain Teller's offer on these actual Beds/Tubes and
+lean/YM/WilsonCoeffUV/Emit/PhysicalLease.lean:53:   paths : C.params=hol G
+lean/YM/Work/E04.lean:165:lemma back_sum_le (p : Cell n) : ∑ u, crunch T R d u p ≤ Fintype.card PlaqAxes * a.paths := by

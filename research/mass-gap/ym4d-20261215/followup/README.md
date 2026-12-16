@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R22 actual isotropic missing-face replication-cost exponent
+
+[IS22](continuous22-isotropic.md) derives the true shifted Perron top of the four-link one-face transfer at γ=aβ by uniform all-degree Bessel tail and a half-line Gaussian Hilbert-Schmidt limit. For a=1/2 actual isotropic coupling and u/logβ→∞, normalized whole-period likelihood chi-square grows exp(cu) for a single missing singleton face, and exp(cNu) for N/4 disjoint missing singleton faces under the specific PB22 reference, including its independent bridge base. No sequential Hamiltonian approximation is used at isotropy. [Check](continuous22-isotropic.py) and [output](CONTINUOUS22-ISOTROPIC.txt).
+
 ## R22 actual stationary conditional Fisher comparison and local all-axis falsification
 
 [CF22](alternative22.md) derives stationary pair entropy ≤9β||X||² for prescribed slice exterior, actual Fisher/near-eigenfunction derivative and reversible accepted-row Dirichlet comparison E_acc≤4E_T with collective angular-scale acceptance independent of box. [AL22](audit22-local.md) constructs an explicit homogeneous local four-dimensional spin model with positive crossings in all axes, arbitrary nonnegative marked defect fugacities, exact local occurrence/deletion bounds, yet hard-to-soft true-normalized heat changes from 2 to 1. This is not microscopic SU(2) and does not preserve Wilson gauge sectors. [Check](alternative22.py) and [output](ALTERNATIVE22.txt). [Check](audit22-local.py) and [output](AUDIT22-LOCAL.txt).

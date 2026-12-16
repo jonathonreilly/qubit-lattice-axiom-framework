@@ -1,0 +1,4 @@
+Finite-beta radial character quadrature approaches the explicit shifted true-top value: pass
+Sampled contour-envelope arithmetic and one-link trace cost: pass
+Odd-Gaussian eigenfunction integral, strict replication exponent, scalar cancellation and massless control: pass
+Positive-density disjoint missing-face family, product cost and bounded bridge-law density control: pass

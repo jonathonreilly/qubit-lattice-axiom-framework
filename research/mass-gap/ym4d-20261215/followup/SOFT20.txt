@@ -1,0 +1,1 @@
+SE20.2-4 exact single-layer Hölder, shifted-character inversion, KL density and derivative: pass

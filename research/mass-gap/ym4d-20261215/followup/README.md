@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Finite-softening actual kinetic parity transport (R20)
+
+[soft20.md](soft20.md) propagates a charge-law comparison through all finite soft crossing fugacities on the spatial-code-constrained transfer. A single-layer Schatten Hölder cost, exact Fourier shift identity and biased independent-reference lifting give actual thermal/Perron Hamming transport O(N t²), with t=Cβ^(9/2+27/min(n,u))exp(−αβ/4), uniform in softening and at the fixed-cutoff stationary limit. Direct scalar pressure subtraction already gives the stronger numerical heat bound O(uN(ηt)^4); this is a dynamical law estimate, not a stronger mass-gap estimate. Same-lineage audit only. [Check](soft20.py) and [output](SOFT20.txt).
+
 ## Actual Wilson hard-end parity transport suppression (R20)
 
 [hard20.md](hard20.md) uses an exact one-layer Wilson signed insertion with all eight temporal seams, simultaneous defect costs, Parseval, uniform-fiber lifting and product-reference transport. It bounds actual hard-end thermal/Perron kinetic parity Hamming transport by C N β^(18+108/min(n,u)) exp(−αβ), α=6−3√3, and the first normalized soft-crossing coefficient by u times the same quantity. This gains a dynamical exponential factor over the trivial volume estimate; the analytic remainder is fixed-cutoff only and finite softening is uncontrolled. Same-lineage checked. [Check](hard20.py) and [output](HARD20.txt).

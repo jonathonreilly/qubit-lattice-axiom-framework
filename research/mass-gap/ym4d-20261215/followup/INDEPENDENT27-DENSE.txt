@@ -1,0 +1,8 @@
+Balanced priority finite selections: conflict-free and all quotas met (diagnostic)
+Straight blocked box (6, 6, 6, 6): 64 coarse links, 64 internal fine links, 7776 conflict checks
+Straight blocked box (7, 7, 8, 6): 64 coarse links, 96 internal fine links, 14112 conflict checks
+Endpoint retention conflict control: two outgoing perpendicular links share a unit face
+beta=100: log(r x) upper -13.515118
+beta=200: log(r x) upper -28.517535
+beta=400: log(r x) upper -58.518745
+BL27D finite diagnostics: PASS (not a proof verification)

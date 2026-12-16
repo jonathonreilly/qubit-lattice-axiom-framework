@@ -1,0 +1,6 @@
+common diffusion identity, product circle quadrature residual 8.929e-14
+gradient integral 0.153687318, exact transfer deficit 0.235692264
+fixed positive diffusion factor for full vMF fails high-degree control
+explicit uniform clock-union exponents: PASS
+massless slow oscillator: physical edge tends to zero despite low transfer energy
+KB27 finite checks: PASS

@@ -1,0 +1,6 @@
+HJ27 geometry: separated full squares, actual unanchored interiors and separator paths passed
+HJ27 weighted comparison: degree-six unweighted failure, Dirichlet sine-weight margin for h=2..199
+HJ27 cap-entry and center coefficients: exact trial/candidate bounds on four square sizes
+HJ27 normalized path anchor geometry: quaternion transport, Cauchy witness and gauge covariance passed
+HJ27 massless controls: exact Dirichlet-Schur zero mode preserved; positive residual heat approaches 2
+HJ27 finite diagnostics passed; same-lineage, no continuum or independent verification.

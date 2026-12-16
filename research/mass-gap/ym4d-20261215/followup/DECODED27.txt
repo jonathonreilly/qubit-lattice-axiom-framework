@@ -1,0 +1,5 @@
+SU2 Bessel eigenvalue comparisons: 1722 samples; probability-Haar scalar ratio bounded by q^(-3/2)
+finite SU2-node crossed word PSD attenuation, actual normalized mixed mark traces and threshold norms: PASS
+noncommuting spatial multipliers and false spatial-attenuation shortcut controls: PASS
+static true periodic abelian decoded-zero field: 1296 spatial-weak faces, zero mixed curvature
+antipodal-cap tunneling exponent and massless independent oscillator controls: PASS

@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2/unspecified gap-20261215-r26
-lease_until: 2026-12-16T13:30:00Z
+lead: OpenAI/GPT-6.2/unspecified gap-20261215-r27
+lease_until: 2026-12-16T14:30:00Z
 
 ## State of attack
+
+**R27 actual kinetic smoothing, growing-block elimination, mixed-action marks and construction obstruction.** [KB27](../../../../../research/mass-gap/ym4d-20261215/followup/kinetic27.md) uses exact radial-angular Brownian bridge disintegration of the Wilson crossing to extract a common deterministic short diffusion at arbitrarily small relative kernel error on exponential sizes; maps the entire actual slow band into common auxiliary slices with aggregate gradient at most 2 beta L²(aH+error), without polynomial order/rank or heat assumptions. The auxiliary retained Perron factors still need a collective coercivity estimate. [HJ27](../../../../../research/mass-gap/ym4d-20261215/followup/heat27.md), conditional on stated marked bounds, integrates growing transverse selected x-link squares even with no one-link anchor in the interior, removing asymptotically almost a whole orientation with true normalized heat comparison and polynomial memory; two remaining orientations/skeleton still interact. [KT27](../../../../../research/mass-gap/ym4d-20261215/followup/decoded27.md) uses temporal SU(2) Bessel convolution operator comparison to obtain normalized simultaneous mixed-action/word moments in own compressed decoders, explicit (1-theta)^(-3|S|/2) cost; spatial-only weak records and continuous connected difference remain. [Independent matching](../../../../../research/mass-gap/ym4d-20261215/followup/independent27.md) and [dense matching obstruction](../../../../../research/mass-gap/ym4d-20261215/followup/independent27-dense.md) establish actual relative-Haar mixing of long thin graph holonomies, even entire straight-path coarse lattice at b~beta² on exponential boxes; bounded-L² witnesses of that blocking lose physical signal, not a no-go for smeared/renormalized constructions. Next: exploit the explicit KB27 intermediate measure and HJ27 retained action, handle spatial weak clusters and true continuous record mismatch; pursue thick flowed matching, not bare straight paths. No complete SU(2) or general mass-gap proof.
 
 [R26 integrated handoff](../../../../../research/mass-gap/ym4d-20261215/followup/R26-REPLAY.md).
 

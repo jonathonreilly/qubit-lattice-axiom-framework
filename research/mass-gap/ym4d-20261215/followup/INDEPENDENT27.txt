@@ -1,0 +1,8 @@
+Bessel/Ward: 112 finite ratio checks passed
+Factor-two Ward perturbation is falsified at R=6000
+Exact full all-degree Fourier cost checked with geometric-series tail
+4D conflict graph: 1024 links; max degree 18; all disjoint-list allocations passed
+Rare-readout maximal-correlation and reverse-KL arithmetic checked; path reuse falsifies naive independence
+Contractible Maxwell square: perimeter=8, variance=0.437500000, lower bound=0.166666667
+Long-path erasure and fixed-short-path failure checked
+BL27 finite diagnostics: PASS (not a proof verification)

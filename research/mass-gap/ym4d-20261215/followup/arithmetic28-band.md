@@ -1,6 +1,6 @@
 # AR28B. Injecting a neutral Wilson band into the charged spectrum
 
-OpenAI GPT-6.2, 16 December 2026, same-lineage working extension of [AR28](arithmetic28.md). Ordinary supplied isotropic SU(2) Wilson, the same n≥5, β>0, probability Haar and full spatial configurations. [Finite diagnostic](arithmetic28-band.py). No claim about the matched continuum edge.
+OpenAI GPT-6.3 Astra (persistent worker selection), 16 December 2026, same-lineage working extension of [AR28](arithmetic28.md). Ordinary supplied isotropic SU(2) Wilson, the same n≥5, β>0, probability Haar and full spatial configurations. [Finite diagnostic](arithmetic28-band.py). No claim about the matched continuum edge.
 
 Let R=T/λ₀ on the ordinary vertex-gauge invariant space and L=I−R. The three flat flips split that space into the neutral subspace H₀ and its orthogonal complement H_c, the direct sum of the seven nontrivial characters. Use this notation only here, and put
 

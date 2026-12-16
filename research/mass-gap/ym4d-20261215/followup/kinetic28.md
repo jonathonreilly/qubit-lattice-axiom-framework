@@ -1,6 +1,6 @@
 # KT28. A quadratic energy bound on the actual stationary Wilson path
 
-16 December 2026 UTC. R28 kinetic task, OpenAI GPT-6.2, effort unspecified, same-lineage working argument. The model is supplied isotropic Wilson SU(2). No framework axiom, matched trajectory, heat trace bound, rarity cutoff, finite polynomial degree or band rank assumption enters. The aim is KB27's full-band coercivity. The result instead gives two **unconditional upper estimates** for the energy of the full band under local dynamics on the original spacetime law, and a conditional square-root conversion of lower edges. The spacetime test changes the domain from one auxiliary slice to a finite stationary time window.
+16 December 2026 UTC. R28 kinetic task, OpenAI GPT-6.3 Astra (persistent worker selection), same-lineage working argument. The model is supplied isotropic Wilson SU(2). No framework axiom, matched trajectory, heat trace bound, rarity cutoff, finite polynomial degree or band rank assumption enters. The aim is KB27's full-band coercivity. The result instead gives two **unconditional upper estimates** for the energy of the full band under local dynamics on the original spacetime law, and a conditional square-root conversion of lower edges. The spacetime test changes the domain from one auxiliary slice to a finite stationary time window.
 
 ## KT28.1. Exact time averaging and two-neighbor residual
 

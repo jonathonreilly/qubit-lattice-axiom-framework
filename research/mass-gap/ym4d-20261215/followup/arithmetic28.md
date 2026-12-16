@@ -1,6 +1,6 @@
 # AR28. Arithmetic of the Wilson exterior read and a charged variational bound
 
-16 December 2026 UTC. OpenAI GPT-6.2, same-lineage working argument on supplied isotropic Wilson SU(2). Handoff 433cc2c06d5b30062d169ec7f1f9728d2c9bcacd. No independent check, formal standing, continuum construction or mass-gap claim. [Diagnostic](arithmetic28.py).
+16 December 2026 UTC. OpenAI GPT-6.3 Astra (persistent worker selection), same-lineage working argument on supplied isotropic Wilson SU(2). Handoff 433cc2c06d5b30062d169ec7f1f9728d2c9bcacd. No independent check, formal standing, continuum construction or mass-gap claim. [Diagnostic](arithmetic28.py).
 
 **Decisive test.** Can finite-place divisibility of the actual polynomial exterior read of [AL27](alpoge27.md), even with arbitrary finite precision, rule out a high real read? We construct opposite real behaviors with *the same* denominator budget and prescribed congruences. The real control needed for this test gives a variational bound for the original interacting transfer, independent of polynomial approximation. Everything below uses natural logarithms.
 

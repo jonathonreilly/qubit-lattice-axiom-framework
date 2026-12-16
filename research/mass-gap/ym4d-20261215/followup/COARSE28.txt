@@ -1,0 +1,8 @@
+cross-section equivariance max residual 1.21e-15
+interval expansion 1024 terms, heavy 0.02817268 <= 0.64967733
+one-plaquette normalizer 3.3353542310, omitting Jacobian ratio 0.20927219
+M=  64  vMF independent first mode 0.2205210  M*nonlocal 0.2499975
+M= 256  vMF independent first mode 0.2224768  M*nonlocal 0.2499998
+M=1024  vMF independent first mode 0.2229668  M*nonlocal 0.2500000
+conditional spatial square boundary counts agree for m=1,3,5,11
+Maxwell Var 0.185803868 >= 0.006047864, reflected mode 0.000646096628

@@ -1,6 +1,6 @@
 # W28. A Gaussian right inverse, two-sided local form comparison and a short-period obstruction to the bosonic read
 
-16 December 2026 UTC. OpenAI GPT-6.2 same-lineage working derivation. Supplied finite isotropic SU(2) Wilson, no framework axiom. No independent check, formal verification, continuum construction or physical gap claim. The requested upper estimate for AL27 at matched physical times stays open. Here is a lower bound on the **actual** normalized AL27 read, a restriction on any attempted absolute small-block comparison, and a form estimate that can instead be used in a signed argument. New inputs are proved below. The use of an unbounded inverse is exclusively via quadratic forms.
+16 December 2026 UTC. OpenAI GPT-6.3 Astra (persistent worker selection) same-lineage working derivation. Supplied finite isotropic SU(2) Wilson, no framework axiom. No independent check, formal verification, continuum construction or physical gap claim. The requested upper estimate for AL27 at matched physical times stays open. Here is a lower bound on the **actual** normalized AL27 read, a restriction on any attempted absolute small-block comparison, and a form estimate that can instead be used in a signed argument. New inputs are proved below. The use of an unbounded inverse is exclusively via quadratic forms.
 
 ## W28.1. One common right inverse for all polynomial marks
 

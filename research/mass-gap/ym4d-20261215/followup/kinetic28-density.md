@@ -1,6 +1,6 @@
 # KT28D. Linear growth of stochastic low-energy multiplicity in time
 
-16 December 2026 UTC, R28 kinetic task, OpenAI GPT-6.2, effort unspecified. Same-lineage follow-up to [KT28](kinetic28.md), with precisely its stationary Wilson model, sectors, normalization and inputs. The near-constant temporal mode creates a problem for a naive replication of KT28. For a transfer eigenvalue u arbitrarily close to one, sums on separate windows can be almost identical. The following normalized temporal difference gives a uniform time density even for these extreme eigenvalues. All operators below are evaluated at each fixed finite cutoff first.
+16 December 2026 UTC, R28 kinetic task, OpenAI GPT-6.3 Astra (persistent worker selection). Same-lineage follow-up to [KT28](kinetic28.md), with precisely its stationary Wilson model, sectors, normalization and inputs. The near-constant temporal mode creates a problem for a naive replication of KT28. For a transfer eigenvalue u arbitrarily close to one, sums on separate windows can be almost identical. The following normalized temporal difference gives a uniform time density even for these extreme eigenvalues. All operators below are evaluated at each fixed finite cutoff first.
 
 Let m≥1000 and let V be the centered invariant (optionally neutral) spectral subspace for exp(−1/m)≤R<1. Write r=dim V. For every integer K≥1 there exist subspaces of centered invariant cylinders supported in **K(2m+2)** consecutive spatial slices and their intervening temporal links of dimension Kr, respectively with
 ```

@@ -1,0 +1,7 @@
+PR28 root-prefix trace and inverse orientations: 136 masks, constant-word control passed
+PR28 positive-mark law, local binary row duality and face likelihood bound passed
+PR28 staggered and cyclic rectangle geometry: 315 spatial tiles passed
+PR28 separated temporal gaps and duality, diagonal-deletion control passed
+PR28 displacement, retained-record, massless and rare-state controls passed
+PR28 normalized tensor parity decomposition and rank-overcount control passed
+PR28 arbitrary lift-sign reduction passed

@@ -1,0 +1,4 @@
+shared shift-invariant chain, Gram, Jensen and collision control passed
+cyclic count and factorial bounds M=2..8 passed
+dyadic traces, odd/even sides and three simultaneous displacements passed
+even replication optimization passed

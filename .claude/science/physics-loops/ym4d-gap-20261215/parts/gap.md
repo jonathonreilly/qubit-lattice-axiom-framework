@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6/unspecified gap-20261215-r29
-lease_until: 2026-12-16T15:20:00Z
+lead: OpenAI/GPT-6/unspecified gap-20261215-r30
+lease_until: 2026-12-16T16:23:00Z
 
 ## State of attack
+
+**GA30.** Simultaneous displaced insertions and a growing common-period Gram product give an actual correlation upper bound by a power of (2+log heat)/M, M the number of spatial grid positions per direction. A log heat bound L^(δ+o(1)), δ<1 at physical period C log L suffices for an edge 3(1−δ)/C on a matched dense bounded local family under the stated reconstruction hypotheses and separate vacuum uniqueness. Next attack sublinear log heat at the matched scale. Same-lineage only. [activation30](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/activation30.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ACTIVATION30.txt)
 
 **R29 integrated handoff in research/mass-gap/ym4d-20261215/followup/R29-REPLAY.md.** MA29 now integrates up to hard constraints on other orientations using fixed communication classes. To transfer a polynomial heat exponent from adjoint to neutral Wilson, target o(log L) total continuous-record cost along the path and a subcubic adjoint heat estimate at logarithmic physical time. Independently bound ordinary Wilson momentum counts via MP29. Nontrivial matching, unique vacuum and the physical edge remain open. 
 

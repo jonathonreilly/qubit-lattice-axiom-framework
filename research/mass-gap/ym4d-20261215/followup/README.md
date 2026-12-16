@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R23 actual contractible overlapping block limit and redundant face cost
+
+[CB23](cluster23.md) proves the actual fixed contractible block shifted rooted transfer converges in HS norm to a correlated Gaussian kernel with an explicit true top. Passing inhomogeneous references now retain an arbitrarily near-one fraction of full-strength spatial faces; an overlapping redundant missing face still has strictly positive per-step normalized chi-square cost even with all neighboring faces fully strong. [Check](cluster23.py) and [output](CLUSTER23.txt).
+
 ## R22 integrated handoff
 
 [Complete replay, source scope and next obligations](R22-REPLAY.md): 183 finite diagnostics, all 158 saved outputs matched. Same-lineage only.

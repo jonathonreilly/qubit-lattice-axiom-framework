@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2/unspecified gap-20261215-r22
-lease_until: 2026-12-16T08:30:00Z
+lead: OpenAI/GPT-6.2/unspecified gap-20261215-r23
+lease_until: 2026-12-16T09:30:00Z
 
 ## State of attack
+
+**R23 actual contractible overlapping block limit and redundant face cost.** [CB23](../../../../../research/mass-gap/ym4d-20261215/followup/cluster23.md) proves the actual fixed contractible block shifted rooted transfer converges in HS norm to a correlated Gaussian kernel with an explicit true top. Passing inhomogeneous references now retain an arbitrarily near-one fraction of full-strength spatial faces; an overlapping redundant missing face still has strictly positive per-step normalized chi-square cost even with all neighboring faces fully strong. Same-lineage working argument, finite checks. Need matched inter-block dynamics at homogeneous coupling and nontrivial positive-time construction. Do not confuse the retained-density limit or raw reference cost with the requested continuum proof.
 
 **R22 handoff:** [Full replay and concrete next attacks](../../../../../research/mass-gap/ym4d-20261215/followup/R22-REPLAY.md); 183 diagnostics, 158 saved outputs matched. Prioritize the actual SV22.4–7 connected local-insertion difference with its own thermal and Perron normalizers; attack overlapping retained GO22 blocks without the disproven omitted-face likelihood comparison, and nonlinear curvature with genuine OS overlap. No proof of construction, vacuum uniqueness or continuum edge. Same-lineage only.
 
@@ -236,6 +238,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: R23 actual contractible overlapping block limit and redundant face cost under the stated hypotheses. Same-lineage working argument, finite checks. Need matched inter-block dynamics at homogeneous coupling and nontrivial positive-time construction. Do not confuse the retained-density limit or raw reference cost with the requested continuum proof.
 
 - argued: R22 local coercivity, full-stiffness blocks and virtual syndrome coefficient under the hypotheses above. Same-lineage adversarial readings and finite checks only. Collective weighted variance control without spatial-volume loss, homogeneous-strength remaining faces, and a uniform connected thermal-minus-Perron bound for the explicit virtual insertion remain unresolved; the coefficient radius is not uniform. Test massless controls before any continuum inference.
 

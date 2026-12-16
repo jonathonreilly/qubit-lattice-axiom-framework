@@ -1,0 +1,4 @@
+CB23 oriented cube, five-face disk rank and exact shared-noise covariance: pass
+CB23 redundant sixth face: independent determinant integral, positive bound and zero-coupling control: pass
+CB23 Gaussian top integral and one-face limit: pass
+CB23 retained fraction and periodic harmonic countercontrol: pass

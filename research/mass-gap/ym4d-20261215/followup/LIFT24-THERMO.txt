@@ -1,0 +1,2 @@
+Endpoint geodesic integral including antipodes: [-0.44084039 -2.57921602 -0.22173008 -1.0411678  -0.00483716 -0.02306852]
+Recursive rejection work all ladders: 6.00627735 second moment 4.6467763

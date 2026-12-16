@@ -1,0 +1,4 @@
+two-cube exact spatial shell has 57 faces, incidence counts verified
+rational shell energy bound 37/25
+integrated-collar lower cost exponents 7/100 19/25
+SS24 finite checks passed (not proof verification)

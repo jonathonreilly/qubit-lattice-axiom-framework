@@ -1,0 +1,8 @@
+36-shift mixed difference and rank-three tangent covariance verified; fixed-direction control fails.
+Q8 Haar-permutation normalization, simultaneous min-mass and four-corner variance comparison verified.
+Distinct opposite-edge faces, conflict-color packing, weighted square capture verified on 3D/4D period four.
+Independent vMF analytic product control: beta^-2 mixed variance scale persists.
+Weighted generator adjoint identity and nonnormal Schur norm bound verified on circle polynomials.
+Product conditional variance sum charges interaction order, not total site count; high-order control identified.
+Contact variance floors coexist with a massless even oscillator at growing physical side.
+B24 finite diagnostics passed; no independent or formal proof verification.

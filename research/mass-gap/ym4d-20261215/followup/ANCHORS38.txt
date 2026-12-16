@@ -1,0 +1,4 @@
+AN38 adjoint square identity, incorrect orientation detected
+dyadic scales 6 Jensen sum 0.065152609 minimum 0.000094253
+phase-dependent norm floor 1/64 conditional countercontrol detected
+unit-step returns at wait 100, mass 0 and 1: 0.980488274 0.360701478

@@ -1,0 +1,5 @@
+conditional cube parity maximum checked
+toroidal disjoint cubes: 198 of 1280
+finite geometric loop-filling boundary checks passed
+entropy/data-processing bound checked on finite conditional law
+hypothetical SU(2) one-loop exponent 2.691710; spatial exponent 8.075131; global event threshold 2

@@ -1,0 +1,6 @@
+phase lifts: norm, zeros, integer-sign Lipschitz and local sharpness pass
+true-normalizer reversible test: lag Dirichlet, character Gram and heat bound pass
+common-label projection: uniform marginals, pair mixture, two normalized costs and reflected readout bound pass
+zero-momentum slow-factor control: edge tends to zero at bounded heat
+rare-amplitude control: full phase lift survives, bounded projected signal vanishes
+massless dispersion: fixed-box obstruction absent, expanding-box low mode survives at growing heat

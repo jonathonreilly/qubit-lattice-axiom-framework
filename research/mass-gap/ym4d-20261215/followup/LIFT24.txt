@@ -1,0 +1,5 @@
+Gram mean-square identities 0.0686314557 0.0343157278
+Diagonal-reset control: global fourth moment 1000 off-diagonal integrated variance 0.999
+Fixed-complement bridge mixed variance and affinity [0.91818062 2.13052777 3.37934882]
+Hidden-sign control: TV 0.38827131 collision bound 0.99958827
+Massless even oscillator: ratios [0.28460954 0.88191138 0.98751226] edge [1.25663706 0.12566371 0.01256637]

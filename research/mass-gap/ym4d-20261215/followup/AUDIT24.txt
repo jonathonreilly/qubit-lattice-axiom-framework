@@ -1,0 +1,3 @@
+AB24 positive spectral-band forms, mixed thresholds, true compression and rarity negative control: pass
+AB24 disjoint-face coloring, good-staple threshold and Chernoff algebra: pass
+AB24 coupled rare-bit bounded-heat gapless toy, explicit connected difference and normalized replication: pass

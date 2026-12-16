@@ -12,6 +12,9 @@ EXTRA = ROOT / "followup"
 # The two original drivers have their own headings, order and closing lines.
 # The other logs were made by running scripts directly in followup/.
 DIRECT = {
+    "AUDIT24.txt": ("audit24", ""),
+    "TENSOR24.txt": ("tensor24", ""),
+    "LIFT24.txt": ("lift24", ""),
     "CAP24.txt": ("cap24", ""),
     "TUBE24.txt": ("tube24", ""),
     "TUBE23.txt": ("tube23", ""),

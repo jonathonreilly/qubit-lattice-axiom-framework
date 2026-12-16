@@ -1,0 +1,103 @@
+# Common-period summed spectral Gram, and the hidden arc normalization price
+
+16 December 2026 UTC, R24 OpenAI GPT-6.2 Alpöge lane, same-lineage working derivation. The question from [ALP23](alpoge23.md) and [AS23](alpoge23-slow.md) is whether the deterministic sum of the lift histories can really remove their exponential sample price. Here is a different exact common-period lift (no Chebyshev coefficient or signed trajectory expansion): it compresses the true thermal operator into a finite positive Gram, and an additional independent common-period average realizes the entries with a **dimension-independent mean-square error** even for arbitrarily peaked endpoint densities. This requires access to the true density or the summed arc integrals. We then prove a new obstruction for evaluating those integrals by ordinary independent hidden-Haar importance: its cost is exponential in the number of interior spatial faces even with *arbitrary endpoints fixed*. None of these results establishes the needed heat budget, uniform physical spectral separation, or continuum construction.
+
+## L24.1. Exact common-period Gram identity at the supplied Wilson action
+
+Let n>=4, N=n^3, beta>0, and s>=2 integer. Use the original gauge-averaged isotropic SU(2) transfer T of [heat19](heat19.md) and probability Haar dx on raw spatial links. It is positive semidefinite, compact, continuous, real symmetric and strictly positive as a kernel. Put r=||T||, with simple top, A=T^s, M=Tr A^2, and
+
+    J(dx dz)=A(x,z)^2 dx dz/M,
+    mu(dx)=A^2(x,x) dx/M,
+    h_x(z)=sqrt(M) A(x,z)/(sqrt(A^2(x,x)) sqrt(A^2(z,z))).     (L24.1)
+
+These are respectively the actual opposite-slice law on one complete 2s circle, its slice marginal, and the nonnegative square root of dJ/d(mu tensor mu). In particular h_x(z)=h_z(x), and int h_x(z)^2 mu(dz)=1 for every x, without a uniform pointwise upper bound on h. The operator H with kernel h in L2(mu) is unitarily equivalent to A/sqrt(M): multiplication by sqrt(dmu/dx) gives the conjugacy by direct integration. Set C=H^2. Then
+
+    C = int |h_x><h_x| mu(dx),  Tr C=1,
+    c_j := lambda_j(C)=lambda_j(T)^(2s)/M,
+    c_0=1/B_s,  B_s=Tr (T/r)^(2s).                          (L24.2)
+
+The index starts at zero for the vacuum. The formula also works for the flat-sign-neutral projected operator T Pi (Pi the commuting finite-group average as in H19). Its kernel is positive by averaging strictly positive translates, and its circle is the **neutral projected** circle (equivalently a normalized mixture of twisted periodic paths), not the ordinary unprojected torus. There is no identification of the other flat sectors' edges with the neutral one. Full gauge-averaged T already controls the nonzero gauge-invariant transfer spectrum.
+
+Take k>=2 independent landmarks X_i~mu (one slice from each independent complete 2s circle). In L2(mu) define C_k=k^(-1) sum_i |h_Xi><h_Xi|. Unit norm of every h_Xi and independence give the exact operator mean-square error
+
+    E ||C_k-C||_HS^2 = (1-Tr C^2)/k.                         (L24.3)
+
+Indeed the expectation of the centered operator is zero and its squared HS norm has expectation 1-Tr C^2. Each rank-one covariance norm equals one. The k-by-k Gram G with entries k^(-1) <h_Xi,h_Xj> has exactly the nonzero spectrum of C_k; missing entries of either nonnegative spectrum are zero. This follows by using the map from R^k into L2(mu) with columns h_Xi/sqrt(k). Diagonal entries of G are known, exactly 1/k.
+
+## L24.2. The extra averaging removes the fourth-moment cost
+
+Instead of assuming G already known, draw L>=1 further independent slices Z_l from further independent complete 2s circles, independent of the entire landmark batch. Reuse the same Z_l for EVERY off-diagonal entry; set
+
+    Ghat_ii=1/k,
+    Ghat_ij=(1/(k L)) sum_l h_Xi(Z_l) h_Xj(Z_l), i!=j.        (L24.4)
+
+The entries are not independent and Ghat need not be PSD. They are individually unbiased conditional on all landmarks. Setting the diagonal to the known exact value is essential: sampling h_Xi(Z_l)^2 could require its arbitrarily large fourth moment. For distinct i,j, independence of the landmark draws and the **column** normalization in (L24.1) yield
+
+    E_Xi,Xj int h_Xi(z)^2 h_Xj(z)^2 mu(dz)
+      = int (int h_x(z)^2 mu(dx))^2 mu(dz) = 1.
+
+After subtracting the squared conditional mean, the exact total variance becomes
+
+    E ||Ghat-G||_F^2 = (1-1/k)(1-Tr C^2)/L.                 (L24.5)
+
+This is a common-period comparison, using the actual conditional law rather than independent field substitutes. The Frobenius norm sums entry squares, so it does not require independence of entries. Conditioning on the landmarks accounts for reuse of the same integration samples.
+
+In particular for every eps>0, with probability at least
+
+    1 - (4/eps^2)(1-Tr C^2)(1/k+1/L),                      (L24.6)
+
+the first k ordered eigenvalues of Ghat differ from those of C by at most eps (take both operator errors <=eps/2 by Markov and use min-max twice; eigenvalues of Ghat may be negative). Also c_k<=eps/2, since the rank of C_k is at most k on this event. If C is rank deficient, all padded zero eigenvalues are included. No Perron state or T/r oracle is needed for this lifted reading: all h values are normalized by the same thermal M and endpoint densities.
+
+Consequently, given q in (0,1), if measured Ghat eigenvalues d_0,d_1 satisfy
+
+    d_0>eps,  d_1+eps <= q(d_0-eps),                       (L24.7)
+
+then on the event above the actual full finite-cutoff energy edge relative to the top is at least -log(q)/(2sa), where a is the eventual physical lattice spacing. If lambda_1(T)=0 the same conclusion holds with infinite edge. This certificate counts the vacuum once and does not assume multiplicity of any labels. It is probabilistic, not a rigorous deterministic proof claim based on one random sample. Conversely, if the exact cutoff c_1/c_0<=q'<q and B_s<=B, choose eps<=(q-q')/(8 B); then on the event above (L24.7) holds. For failure probability at most gamma it suffices to take k,L>=max(2,8/(gamma eps^2)). Thus the number of independent complete-period draws is polynomial in the true physical heat B, tolerance and inverse failure probability. There are k L distinct density values to compute, O(k^2 L) scalar products and finite symmetric eigensolve. A low mode of physical energy E has c_j/c_0=exp(-2sa E), not attenuated arbitrarily when sa is fixed. At physical sa>0 the rank with c_j/c_0>=exp(-2sa E) is at most B_s exp(2sa E), directly by Tr C=1. The heat bound B and a uniform measured/analytic margin are **unproved** at matched Wilson scales. The large-period evaluation at physical depth s~a^-1 is not a square-root-depth algorithm; it escapes ALP23's sampled square-root filter obstructions by summing complete arcs, and pays the full common physical period for every independent replication.
+
+There is a direct deterministic error budget for the density-readout premise. Suppose computed nonnegative htilde satisfies e^(-eta)h<=htilde<=e^eta h at every evaluated pair in the two batches. Keep the exact diagonal. Each off-diagonal entry differs multiplicatively by factors between e^(-2eta) and e^(2eta). Thus the Frobenius norm of the systematic matrix error is <=(e^(2eta)-1)||Ghat_off||_F, where Ghat_off is the exact-density sampled matrix with diagonal removed. On the same event ||Ghat_off||_F <=1+eps/2, since ||G||_F<=Tr G=1. This suffices to include a further O(eta) absolute margin without any bound on the largest pointwise h. It requires truly controlled relative endpoint evaluations, not noisy unconditional estimates of local loops.
+
+## L24.3. Actual Wilson open-arc likelihood cost, uniform in the endpoints
+
+We can quantify part of the new density-oracle obligation without any large-beta marked-plaquette or typical boundary premise. Fix any real endpoints x,y, n>=4 and s>=2. The arc T^s(x,y), with raw probability-Haar internal spatial and temporal links, is up to an overall scalar the partition function of exp(-beta H), where H is the sum of full temporal and interior spatial Wilson face defects h_f=1-Re U_f and the spatial endpoint half weights (constants with fixed x,y). If using the unprojected gauge-averaged T, the temporal link integrations implement the gauge averages; composition gives this actual open arc. Write nu_0 for product Haar of **all hidden links** and nu_t for its true normalized tilt at real coupling t>=0. Let g(t)=log int exp(-t H) dnu_0. We show, with a universal c>0,
+
+    -2 log A(nu_0,nu_beta) >= c N(s-1),
+    D_2(nu_beta||nu_0) >= c N(s-1),   beta>=1,              (L24.8)
+
+where A is Hellinger affinity and D_2 log second likelihood moment. Constants are independent of endpoints, beta,n,s. This bound for the arc is not inferred from an unproved conditioned version of D19.1.
+
+There are 3 N(s-1) spatial faces on interior slices. For each choose two opposite parallel links in its smaller axis as in [TM23](tensor23-mixed.md). Both are hidden and each pair shares exactly its own face (periods >=4). Color faces by the conflict that chosen links coincide or a plaquette meets chosen links of two different pairs. Each chosen link is in at most six plaquettes meeting at most 18 other links, and in at most six candidate pairs. Thus greedy 229 coloring suffices; a class E has |E|>=3N(s-1)/229. Condition on the common complement z of these disjoint pairs under nu_t. The pair distributions are conditionally independent; all shared constants and endpoint contributions can be removed. For a chosen pair, at 0<=t<=1 its true conditional density dominates e^-22 times the product Haar law of u,v in S^3: at most eleven distinct unit-weight faces meet these two links, each h_f in [0,2], hence the unnormalized density is in [e^-22,1] after removing constants, and the conditional normalizer is <=1.
+
+The conditional variable H for this pair is a constant, two unary terms, and the bilinear term -u.M v with M real orthogonal, fixed by z. Under product Haar its double-centered projection (subtract the expectation in each variable) is exactly -u.M v, since E u=E v=0. Its squared norm is Tr(M M^T)/16=1/4, using Haar covariance I_4/4. Orthogonal projection onto this component gives variance of the full pair variable >=1/4, regardless of all unary terms. The infimum-over-centers characterization transfers variance to the actual conditional probability at cost e^-22. Conditional independence and law of total variance therefore yield
+
+    g''(t)=Var_nu_t(H) >= (e^-22/4)|E|,
+                                      all 0<=t<=1.          (L24.9)
+
+Differentiation is exact at every finite cutoff. Since -2 log affinity =g(beta)+g(0)-2g(beta/2), at beta=1 (L24.9) gives the lower bound e^-22 |E|/16. For beta>=1 the same midpoint defect is nondecreasing by convexity of g on [0,infinity) (its derivative is g'(beta)-g'(beta/2)>=0). D_2>=-2 log affinity by Holder as in MC23.2. This proves (L24.8). The same lower proof applies to any single fixed flat-sign-twisted endpoint and hence each component of a neutral arc average. No independence of entire arcs conditional on a common orbit label is asserted.
+
+For ordinary unbiased estimation of the individual arc integral by averaging K independent hidden-Haar draws with weight exp(-beta H), relative variance is exactly (exp(D_2(nu_beta||nu_0))-1)/K. Thus fixed relative RMS error requires at least exp(c N(s-1)) times a constant number of such draws, uniformly over all endpoint choices. The actual h computation in (L24.1) uses T^s, diagonal T^(2s), and the complete-period partition function; simple independent Haar estimates of all individual integrals cannot provide its cheap density oracle. This lower bound does not obstruct correlated numerator/denominator control variates, direct importance on actual matched bridges, deterministic integration, or an independently computed normalized kernel. It charges a concrete naive evaluation mechanism, not any algorithm.
+
+A finite deterministic (but enormous) alternative exists. For each SU(2) hidden-link quaternion partition S^3 by angular grids with exact Haar cell masses from spherical coordinates, and cell geodesic diameter <=d. The number of cells is <=C max(1,d^-3). Changing one face trace by replacing its links costs <=4d by telescoping products of unit quaternions and their inverses. For a length u arc there are <=6Nu weighted faces, so use d<=epsilon/(24 beta N u) to ensure every product cell Wilson density is within factors e^±epsilon of the representative. The weighted Riemann sum then controls individual log-integral error by epsilon for arbitrary endpoints. The whole-period version is identical. The number of cells to evaluate for h at period 2s can therefore be as large as [C max(1,beta Ns/epsilon)]^(24Ns), since <=8Ns hidden links suffice. This is an explicit upper work budget for one naive exact-arithmetic quadrature (not a lower bound for deterministic algorithms or a floating-point complexity estimate). The h oracle is still the predominant cost, not the polynomial number of positive Gram evaluations.
+
+## L24.4. Controls: fixed-box gapless transfer and hidden-label pair data
+
+For a scalar massless long-wave harmonic oscillator on a physical spatial box of side L_box with omega=2pi/L_box, the ground-normalized transfer at spacing a has eigenvalues exp(-a omega j), j>=0, with simple top. On even observables the low mode is j=2. Its Gaussian bridge has strictly positive symmetric normalized kernel; the same same-period h construction, Gram and HS estimates apply at each finite L_box. At fixed time t=2sa, the heat in the full oscillator is B_s=1/(1-exp(-t omega)), finite on each box (in the even restriction use 2omega). The ratio c_1/c_0=exp(-t omega) (even: exp(-2t omega)) tends to one as L_box grows, although the Gram realization is exact and the sign-history issue has been completely avoided. At t proportional to box side the heat stays uniformly bounded while the finite-cutoff edge scales as 1/L_box; that does not give positive physical mass. Thus neither a bounded number of Gram replications at these aspects nor the lifted identity produces a uniform mass gap or arithmetic multiplicity. This test does not include the massless scalar zero mode, which is not a finite trace oscillator.
+
+Can the need for actual density access be omitted merely by collecting many ordinary pair observations with independent periods? No in the class of symmetric positive transfers, even at uniformly bounded heat. Let D be even, choose an unknown uniformly random balanced sign sigma on D labels, and use the transfer Markov matrix P_sigma(i,j)=(1+rho sigma_i sigma_j)/D (counting measure), 0<rho<1. Its only nonzero eigenvalues are 1,rho. Compare to P_0(i,j)=1/D, rank-one. Their genuine normalized 2s circle marginal is exactly uniform, with heat 1+rho^(2s)<=2, and an opposite pair under P_sigma has density
+
+    Q(i,j)=(1+rho^s sigma_i sigma_j)^2/[D^2(1+rho^(2s))].
+
+Take k independent complete circles conditioned on the same sigma, but reveal no sigma or density oracle. Average their observation law over sigma. For any two distinct time indices on the same circle, the probability of a repeated label equals
+
+    [(1+rho^d)(1+rho^(2s-d))]/[D(1+rho^(2s))] <=4/D,
+
+where d is the separation in steps. Between distinct circles the probability is exactly 1/D by uniform marginals and conditional independence. Under P_0 the same collision probabilities are 1/D. For b=2sk all labels observed, the probability of at least one collision under either model is <=4 binom(b,2)/D by a union bound. Both laws are invariant under simultaneous arbitrary permutations of D labels, because of prior averaging over balanced sigma for the alternative. Conditional on no collisions the full b-tuples are uniformly distributed over distinct tuples in both laws. Thus their total variation distance (sup event difference) is <=4 binom(b,2)/D, small whenever b=o(sqrt(D)). This is an information lower bound for uniformly distinguishing rank-one and rank-two near-vacuum transfers without density access or label structure; one may make rho arbitrarily close to one. A uniformly high success probability for each fixed sigma would also be high averaged over sigma, contradicting the bound. Not a microscopic SU(2) model or information-theoretic lower bound for the known Wilson arc. Its role is to demonstrate that replacing density evaluations by unstructured independent common-law observations is not a valid general inference from trace budget or positivity.
+
+## Source steps and scope
+
+The traditional spectral Gram method is related to Nyström empirical spectral approximation; search "Koltchinskii Gine random matrix approximation spectra integral operators" located V. Koltchinskii and E. Giné, *Random Matrix Approximation of Spectra of Integral Operators*, Bernoulli 6 (2000), 113–167, and related later works. No result from that paper (not read in full) is imported; the exact second moment and shared-extra-batch estimates above are elementary. Repo prior search followup/*.md for Nyström/landmark/leverage/empirical Gram gave no matching method (prior [lift-test](lift-test.md) gives rows and their thermal/prediction norm identities, not the sampling bound, and H19 pays deterministic degree-rank costs). This records a bridge-specific adaptation, not a priority claim.
+
+Separately read Levent Alpöge's original November [remark.pdf](https://alpo.ge/remark.pdf), web extraction p.1 lines 22–31, p.3 lines 101–109 and 138–151, p.4 lines 168–203. Items 8–10 discuss iterated theta lifts and the level/divisibility price, 12 common Bessel period via seesaw, and 14–16 separate cost calculation, extra Hecke-character averaging, and approximate orthogonality. The additional common-law integration (L24.4–5) gives an exact finite Wilson Gram construction with relative eigenvalue readout, but does not generate new low-energy states. Neither theta lift existence, multiplicity growth nor arithmetic divisibility is a Wilson input.
+
+For the distinct December Alpöge–Anonymous–Claude release, reread [source distribution](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html) lines 0–18 and [verification page](https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html) lines 0–23 and 85–107. These describe the reported formal checks on the Dedekind zeta assertion, not on this physics adaptation. At separately identified unofficial [mirror pin e4d4ff2f](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P) inspected by GitHub connector M29208 lines 12–71, M56340 **entire lines 1–375**, M62381 **entire lines 1–181** (previous records ended at 75). M56340 w621260 imports substantial hypotheses; lines 155–180 construct clipped nonnegative depths and control their size, 205–257 match denominators and budget terms including the explicit factor 2^e and product of auxiliary primes before invoking hineq, 260–372 normalize using the Frobenius share weights and close via a separately quantified analytic summation. The pressure price is not vanished by the common denominator. M62381 w525077 lines 47–62 choose ceiling sqrt(x); lines 85–111 enforce the displaced x' comparison, 121–178 control the finite-prime weighted error and logarithmic loss using delta<1/2. The arithmetic hypotheses (as in prior [reading-alpoge](reading-alpoge.md)) remain unverified here; the official tarball and mirror byte-identity and local Lean replay were not done. No arithmetic theorem, theta correspondence, or zeta conclusion is assumed. The specific transferable mechanism tested is the price of a common-period Gram under an extra average, and then the necessity of paying for accurate comparison entries.
+
+Next: find a direct normalized bridge comparison for h or g with cost independent of microscopic volume (cancellation before individual arc likelihood normalization), or derive actual uniform physical spectral margin analytically from Wilson dynamics. For oracle-based readings exact common-period Gram removes the previous signed-history sampling issue, but (L24.8) excludes naive hidden-Haar integration of individual arcs, and the massless and hidden-label controls exclude automatic mass or multiplicity from the lift. Actual heat, continuum OS nontriviality, vacuum uniqueness and a positive uniform physical edge are all open, even for SU(2); general compact simple groups are a separate task. [Finite check](lift24.py) tests exact mean-square identities by exhaustive finite cases, diagonal-reset necessity, bridge curvature/affinity and gapless/hidden-label controls. Same-lineage only; no formal verification.

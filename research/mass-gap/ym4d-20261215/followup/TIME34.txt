@@ -1,0 +1,7 @@
+shell and volume powers checked
+a capped vanishing pole can have inverse moment T^2
+white path floor coexists with final cut weight 2.91e-11
+separated symmetric compression, permanent and independent-power checks passed
+geometric ages spectrum [0.82008,1.1826], shifted ratios 39.022 and 2.0652e-05
+dense neighboring ages fail the uniform floor in this control
+exact Cauchy determinant, all six cofactor ratios and oscillator weight passed

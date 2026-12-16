@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:53:55Z
+lease_until: 2026-12-16T19:26:46Z
 
 ## State of attack
+
+**TW34.** Under the stated Wilson inputs the low fine band has absolute covariance comparison summed over a growing time window and vanishing capped soft inverse moment in actual cut norm under (1), even for slowly growing spatial side. In the narrower polynomial regime of §§5–7, coherent same-field space-time products retain a controlled denominator after prediction on a family of order $\log^2(T/t_0)$ ages per character. At degree one this gives at least that many spectral directions at total momentum zero in $[c/T,C/t_0]$ in **lattice units**. The massless comparison passes. Next extend the prediction and pressure estimates to physical times, test coverage and control spectral weight beyond the cap. No independent review, matched construction, vacuum conclusion or physical gap. [Derivation](../../../../../research/mass-gap/ym4d-20261215/followup/time34.md) · [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/time34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TIME34.txt)
 
 **CP34.** On the stated unseeded inputs, compare the ordinary periods before taking the Perron limit. The mixed core and annulus pairing gains a power by a zero color contraction. For every even $n,u\ge4$ and $\beta\ge2$, $\log\operatorname{Tr}\mathcal R^u\lesssim (n/\min(n,u,\beta^{21/80}))^3$ up to logarithms. The proof of this bound does not assume a second action coefficient. A separate corollary using UT34H (10) gives a remainder of order $p^{-4}+\lambda^{-21/10}$ up to logs, $p$ the shortest period. Next test the smaller-volume normalized inverse moment and reduce the remaining squared annular cost. A massless control passes. Same-family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/period34-common.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period34-common.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD34-COMMON.txt)
 

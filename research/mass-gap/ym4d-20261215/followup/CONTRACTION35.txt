@@ -1,0 +1,2 @@
+gamma 0.02 floors/gamma^2 [0.749928 1.972166 5.990813 1.499425] curvature/(n gamma)^2 -5.9985
+gamma 0.01 floors/gamma^2 [0.749982 1.972801 5.997701 1.499856] curvature/(n gamma)^2 -5.999625

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:29:35Z
+lease_until: 2026-12-16T20:30:19Z
 
 ## State of attack
+
+**SC35.** Fixing a vanishing fraction of links can produce an ordered slab with a mode of one-step loss O(1/(βn²)). Without those pins its specific winding read has exponentially small low-band projection when n/β grows. Uniformly in actual slow vectors, atypically flat two-plane connections have a small mass. An explicit saddle defeats a direct Hessian inference. Next control the spherical subtraction and the joint stationary time-window form in KT28, especially for singlet modes on ordinary configurations. Same family only. [contraction35](../../../../../research/mass-gap/ym4d-20261215/followup/contraction35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/contraction35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/CONTRACTION35.txt)
 
 **PH35.** The difference between two normalized Wilson periods cancels through Taylor degree 4b−1, for period b. A complex interpolation bound charges distinct unmatched zeros and can instead pay displaced pairs. At MC35 tuning with n of order m^(1+h), h>1, at least order b m^(−κ)/log m unmatched zeros occur in the specified domain for 0<κ<1 and 8m≤b=O(m log m). A sufficiently strong estimate at the critical width would bound the entire vacuum complement. Next control signed displacements there, since the available extensive count does not suffice. Same-family only. [physical35](../../../../../research/mass-gap/ym4d-20261215/followup/physical35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/physical35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PHYSICAL35.txt)
 

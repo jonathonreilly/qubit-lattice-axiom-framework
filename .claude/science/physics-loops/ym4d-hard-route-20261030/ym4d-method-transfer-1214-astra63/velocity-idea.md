@@ -5,3 +5,6 @@ High-frequency tail across multiple resets. For α=r−1/q, β=1/(2q²r)−1/q, 
 
 Microlocal plan: high angular frequencies m on H at α=0 analytically propagate in spectator ratio r at fixed α. Direct q,p maps to G at β=(1−2ph)/(2pq) with |ν|≈2p² m. Conversely G at same β with ratio r' varying to intersection p'/q' family maps back H at generic α and m'≈2q'²r'² ν. Frequencies scale like squared length; choose near aspect fixed compositions? 
 
+
+21:32 revisited linear velocity. The two angular conormals (on a comparison surface r=y/x) are proportional, so reparametrization or scaling preserves the high-frequency ray m/x² = |ν|/(2(qy)²). Analytic amplitudes do not remove the stationary phase term. Thought about general lattices including shapes with no bounded axial/diagonal generator, for which even a pressure estimate in terms of Euclidean systole is missing. CS on arbitrary rectangles prices corners with conical singularities. T5 still the proved estimate. Seek different input before improving log m. 
+

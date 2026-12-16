@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:31:00Z
+lease_until: 2026-12-16T22:55:16Z
 
 ## State of attack
+
+**FR38.** A maximal-minor choice controls simultaneous loss of rank in local color frames. Requiring regular frames in every translated cube of logarithmic volume changes any normalized transfer eigenvalue and log heat at any prescribed polynomial period by less than any prescribed inverse power, with the cube constant chosen accordingly. The proof uses uniform conditional probabilities, including on the twisted circles for neutral heat. [frames38](../../../../../research/mass-gap/ym4d-20261215/followup/frames38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/frames38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/FRAMES38.txt)
 
 **SE37.** Varying one coupling in the W37 controls gives identical single-time laws and arbitrarily close bounded product observations, yet opposite answers for a gap in the generated several-time space. A shared-rate test separates them with a signal of order ρ². Its formula is exact on true Wilson, with the limiting estimate open. [sensitivity37](../../../../../research/mass-gap/ym4d-20261215/followup/sensitivity37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sensitivity37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SENSITIVITY37.txt) · [sources37](../../../../../research/mass-gap/ym4d-20261215/followup/sources37.md)
 
@@ -418,6 +420,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: FR38 (3)–(5) → exploit the resulting regular frames in a quantitative comparison for the actual neutral dynamics. A rare-set estimate alone does not imply a gap. Account for scaled link and path derivatives and retain all intermediate frame contractions on a common history.
 
 - argued: SE37 (2)–(3) → test spatially averaged reflected two-time products at the chosen calibration. State which assumptions distinguish the gapped and gapless controls and which are proved on the isotropic law. Keep nonzero momentum, hidden zero directions, physical matching and the GA30 bound separate.
 

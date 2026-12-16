@@ -1,0 +1,6 @@
+cube side 7 private links 8
+cube side 10 private links 27
+cube side 19 private links 216
+128 largest minors, polar stability and shared contractions passed
+uniform conditional cost 0.01 restricted top 0.99
+same rare mass, bad compression norm 0.99901

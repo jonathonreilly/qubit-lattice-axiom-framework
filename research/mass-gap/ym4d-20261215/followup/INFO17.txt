@@ -1,0 +1,3 @@
+Entropy modulus and total microscopic information exponents passed
+Shared-label chain rule and rare high-cardinality counterexample passed
+Gaussian variance-ratio entropy control passed

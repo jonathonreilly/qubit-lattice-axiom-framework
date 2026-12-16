@@ -1,1 +1,3 @@
 charge, pressure, slope, and normalization controls passed
+Hermite matrix and improved Stein exponent controls passed
+stable-sort face multiplicity, seam sums and refined exponent checks passed

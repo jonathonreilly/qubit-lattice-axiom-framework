@@ -1,0 +1,7 @@
+dyadic b= 2 seam counts= {2: 96}
+dyadic b= 4 seam counts= {2: 1536, 4: 768}
+dyadic b= 8 seam counts= {2: 24576, 4: 12288, 8: 6144}
+alpha= 1/100 eta= 97/400 exponents= (Fraction(-39, 20), Fraction(-89, 400), Fraction(-89, 400), Fraction(-89, 200), Fraction(-281, 400))
+alpha= 1/12 eta= 3/16 exponents= (Fraction(-19, 12), Fraction(-1, 48), Fraction(-1, 48), Fraction(-1, 24), Fraction(-17, 48))
+alpha= 999989/11000000 eta= 8000033/44000000 exponents= (Fraction(-3400011, 2200000), Fraction(-11, 4000000), Fraction(-11, 4000000), Fraction(-11, 2000000), Fraction(-14000209, 44000000))
+Hermite exact inner products and strict-slack exponents passed.

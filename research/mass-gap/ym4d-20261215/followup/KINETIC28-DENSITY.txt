@@ -1,0 +1,3 @@
+past cancellation, innovation lower bound and normalized residual: PASS
+near-vacuum ordinary-window obstruction: PASS
+KT28D finite diagnostics: PASS

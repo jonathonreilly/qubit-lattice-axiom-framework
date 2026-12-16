@@ -1,0 +1,4 @@
+Z7 x 4 internal labels, all sector sums and contraction tests passed
+angle cost 2.467166e-17 <= 8.444791e-10
+angle cost 2.771129e-05 <= 0.2292256
+rare trace 0.49999750, growing rank, moved-cell and massless controls passed

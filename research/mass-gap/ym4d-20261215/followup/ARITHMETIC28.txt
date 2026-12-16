@@ -1,0 +1,3 @@
+AR28.1-3 winding, derivative Gram, equilateral and factor controls passed
+AR28.4-5 exact Haar denominators through h=64, n=4 extra-cycle control passed
+AR28.6-8 exact one-square local valuations, paired precision, replication passed

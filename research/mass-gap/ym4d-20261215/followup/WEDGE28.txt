@@ -1,0 +1,8 @@
+cubic Wick radial and transverse moments, missing correction detected
+finite full Gram right inverse and Jensen bounds, wrong top detected
+vMF quadrature sampled max noise/variance=202.64 (diagnostic only)
+periodic plaquette packing and chosen-edge separation n=4..9
+P=n=16 UV/rare/massless reads 0, 0.332900, 0.939413
+P=n=128 UV/rare/massless reads 0, 0.333327, 0.992218
+P=n=1024 UV/rare/massless reads 0, 0.333333, 0.999024
+latitude energy tridiagonal identity and deleted-neighbor control

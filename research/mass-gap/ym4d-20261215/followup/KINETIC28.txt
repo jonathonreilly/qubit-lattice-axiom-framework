@@ -1,0 +1,6 @@
+stationary spin sweep, both exterior defects and finite parity identity: PASS
+unswept parity direct summation fails as required
+conditional derivative control including cancelling endpoints and high modes: PASS
+temporal-frame factor 12 attained by checkerboard tangent
+Gaussian quadratic sharpness and gapless matched-window control: PASS
+KT28 finite diagnostics: PASS

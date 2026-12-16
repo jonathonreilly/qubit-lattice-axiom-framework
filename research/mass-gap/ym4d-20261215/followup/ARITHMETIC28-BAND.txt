@@ -1,0 +1,1 @@
+AR28B character orthogonality, frame, sharp band factor and signed derivative controls passed

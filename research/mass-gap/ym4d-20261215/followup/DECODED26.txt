@@ -1,0 +1,4 @@
+4D incidence: 1536 faces, four cubes/face; 11 free faces, exact score and conditional strong-bit checks passed
+relative boundary ratio, weighted derivative and rarity-weighted tanh inequality passed
+low-fugacity strong-coupling and gapless tensor-factor controls passed
+rare-logistic relative sampling envelope and scan coupling iterations passed

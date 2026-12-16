@@ -1,0 +1,5 @@
+cycle max discrepancy 1.11e-16; bridge max discrepancy 2.22e-16; postweight flat label need not uniform
+reject min acceptance 0.135335283; expected attempts 1.224549070; exact accepted law checked
+cubature exact-degree monomial max residual 1.2e-16; 16000 nodes, factor bound=1.12e-21, observed=4.44e-16
+massless oscillator rows (p4,B,p4 at growing time): [(0.16264015856425462, 1.5819767068693265, 0.16264015856425462), (0.0002487552908041272, 10.50833194477505, 0.16264015856425462), (2.4998750053122827e-07, 100.50083333194443, 0.16264015856425462)]
+AL26 diagnostics: PASS

@@ -1,0 +1,8 @@
+conditional chain rule, likelihood ratio budget and endpoint data processing pass
+hidden phase switching=1e-02, residual KL=1.61446, conditional loss=0
+hidden phase switching=1e-06, residual KL=6.21461, conditional loss=0
+hidden phase switching=1e-12, residual KL=13.1224, conditional loss=0
+beta=100, log k=300, M=734, log conditional epsilon≤-200
+beta=1000, log k=3000, M=7230, log conditional epsilon≤-2000
+beta=10000, log k=30000, M=72154, log conditional epsilon≤-20000
+AE26 finite diagnostics passed; no physical entropy bound inferred.

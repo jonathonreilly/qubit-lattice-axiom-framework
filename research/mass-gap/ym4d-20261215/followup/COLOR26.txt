@@ -1,0 +1,8 @@
+conflict graph 192 links; 32 square colors; largest two-color component 2
+actual quaternion staple sums, external deficiency and internal product telescoping pass
+discrete interacting block worst mean bad fraction 5.76222767e-14; arbitrary terminal-weight TV contraction passes
+guard-separated spatial and crossing marked norm multiplication passes
+redundant-label a=0.1, max proper-set projection error²=0.00039996, physical gap=0.100503
+redundant-label a=0.01, max proper-set projection error²=4e-06, physical gap=0.0100005
+redundant-label a=0.001, max proper-set projection error²=4e-08, physical gap=0.001
+CB26 fixed good-run cap/energy constants and arbitrary positive activation arithmetic pass

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:40:36Z
+lease_until: 2026-12-16T18:45:24Z
 
 ## State of attack
+
+**SP33.** Under RP33 and GA30, a uniform operator comparison with compressed symmetric powers holds at every nonnegative integer lag, with no volume ceiling, for h≤c log λ/log log λ. It covers all coefficients of separated spatial differences, or a proportion tending to one of the original degree-h coefficient dimension after local moment restrictions. For growing degrees the spectral weight of every retained vector concentrates exponentially near one positive packet energy per factor. The estimate uses an earlier Wilson cut. It admits the massless reference. Next bound undifferenced scalar block averages at near-zero momentum and establish matched coverage. Same-family only. [symmetric33](../../../../../research/mass-gap/ym4d-20261215/followup/symmetric33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/symmetric33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SYMMETRIC33.txt)
 
 **P33E and P33R.** Under the P33 inputs the mutual information of the entire raw h⁴ cube with the indicated distant exterior is ≤C h⁴ log^C(2λ)/λ through h of order √λ. It tends to zero for h≤λ^(1/4−ε). The [companion rectangle estimate](../../../../../research/mass-gap/ym4d-20261215/followup/period33-rect.md) gives fourth norm of scaled holonomy deviation at most square root of the area up to logs for area ≤√λ. Next control dependence of adjoining tiles without losing earlier conditioning. Same-family only, massless-compatible. [period33-ext](../../../../../research/mass-gap/ym4d-20261215/followup/period33-ext.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period33-ext.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD33-EXT.txt)
 

@@ -1,0 +1,5 @@
+symmetric compression, tensor order and two normalization defects
+12th difference, fine alias and polynomial complement
+capped cyclic rows and a fixed-cap failure
+binomial filter in spectral and moment coordinates, rounding range
+signed cut moments, active support and an endpoint kernel defect

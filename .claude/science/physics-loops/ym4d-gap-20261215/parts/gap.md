@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
-lease_until: 2026-12-16T20:31:20Z
+lease_until: 2026-12-16T20:36:11Z
 
 ## State of attack
+
+**QC35.** A local filter, binary detection bound and sparse excitations give a lower bound cL³ T exp(−αT) on log heat for any α above a visible positive energy, under the stated locality and positivity assumptions. At T∼C log L an upper power δ<3 would exclude (0,(3−δ)/C) in a densely generated matched local sector and bound even polynomially small overlaps. No time-zero cyclicity needed. The finite entropy inequality is valid for the normalized Wilson transfer. Next bound the physical heat or finite ensemble cost and verify locality in the correct limit. No unconditional edge or zero-space conclusion. Same family only. [coding35](../../../../../research/mass-gap/ym4d-20261215/followup/coding35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/coding35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/CODING35.txt)
 
 **GI35.** The GA30 differenced-probe edge also follows from the stated information-density moment of the count of agreements between two finite strings. A common-pair collision calculation bounds the extra cost of keeping the signs instead of their products in the sparse regime. A smeared massless field fails even the count test. Next bound the paired-field exponential moment on the actual physical-scale Wilson law. This local test cannot see a missing sector without coverage. Same-family working argument. [geom35](../../../../../research/mass-gap/ym4d-20261215/followup/geom35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/geom35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/GEOM35.txt)
 

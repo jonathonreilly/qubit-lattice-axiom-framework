@@ -1,0 +1,2 @@
+local information entropy compressed log-heat total log-heat response-error 0.106021 0.1900956 0.430441 1.4354796 0.0
+shared information entropy compressed log-heat total log-heat response-error 0.0551956 0.1415468 0.1907396 0.3588699 0.0569599

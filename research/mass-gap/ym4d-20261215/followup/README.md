@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Packing conditional means and separating reflection parity
+
+The [conditional Gram argument](witness15.md) reduces the replication cost to order $1/p$ for fixed angular accuracy with the stated spacing and volume. [Odd slabs](odd15.md) have a sharp unconditional inverse-energy bound. A local inverse moment on the even part still needs concentration, and even this allows a gapless continuum. [Check](witness15.py) and [output](WITNESS15.txt). [Check](odd15.py) and [output](ODD15.txt).
+
 ## A self-test with centered products gives 12/5 with slack
 
 The [combined bound](fifth15.md) argues $\beta\le C_\epsilon n^{12/5+\epsilon}$ at all sufficiently large passing seeds for each $\epsilon>0$. It uses [an unbounded smooth multiplier](three15.md), [signed products through triples](residual15.md) and the cubic estimate. No endpoint or physical matching follows. [Check](three15.py) and [output](THREE15.txt). [Check](residual15.py) and [output](RESIDUAL15.txt). [Check](fifth15.py) and [output](FIFTH15.txt).

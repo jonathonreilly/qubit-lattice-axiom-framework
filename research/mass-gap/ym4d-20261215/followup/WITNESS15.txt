@@ -1,0 +1,1 @@
+conditional Gram, rare-copy, band and dyadic weight checks passed

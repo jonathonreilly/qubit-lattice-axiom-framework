@@ -6,6 +6,8 @@ For verification, each note has a corresponding diagnostic in tests, with one-bo
 
 See [the current research handoff](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) for subsequent work.
 
+**R25 entire-color short-window comparison.** [TL25](followup/timeline25.md) derives uniform conditional L2 correlation contraction tanh(beta) along each actual Wilson temporal line with arbitrary fixed exterior and normalized messages. All links of one independent spatial-link color can be erased simultaneously from the center-slice readout of the entire bounded physical energy band using only a short exterior time window, with no volume cost beyond log(k) in its length, on trajectories a<=exp(-(2+d)beta), n<=exp(C beta). Does not assume heat budget. The projection is into path records; successive colors may reintroduce earlier erased variables (correlated-bit and massless controls). Next: actual cross-color projection angle or jointly compatible elimination in short windows; matching and physical gap open. Same-lineage only.
+
 ## Reproduce the research record
 
 The [research goal](../../../.claude/science/physics-loops/ym4d-gap-20261215/GOAL.md) and [active obligations](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md) are the starting points for a new session. The [follow-up index](followup/README.md) links the arguments, source studies, failed approaches and their individual outputs.

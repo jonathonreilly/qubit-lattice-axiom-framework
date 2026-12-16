@@ -1,0 +1,12 @@
+beta=0.1 TV=0.05945048 singular=0.02758509 bound=0.09966799 two-step=0.00118595
+beta=0.7 TV=0.08186062 singular=0.08550117 bound=0.60436778 two-step=0.01599117
+beta=2.0 TV=0.44330184 singular=0.36893944 bound=0.96402758 two-step=0.16008470
+beta=4.0 TV=0.98750542 singular=0.89718798 bound=0.99932930 two-step=0.54336600
+correlated labels epsilon=0.1 one-color-erasure=0.36, global variance=1
+correlated labels epsilon=0.01 one-color-erasure=0.0396, global variance=1
+correlated labels epsilon=0.001 one-color-erasure=0.003996, global variance=1
+massless n=8 physical_edge=0.12499873 conditional_var_bound=0.0026041402
+massless n=32 physical_edge=0.031249999 conditional_var_bound=0.00016276041
+massless n=128 physical_edge=0.0078125 conditional_var_bound=1.0172526e-05
+massless n=512 physical_edge=0.001953125 conditional_var_bound=6.3578288e-07
+TL25 diagnostics passed

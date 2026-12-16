@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.2/unspecified gap-20261215-r24
-lease_until: 2026-12-16T10:30:00Z
+lead: OpenAI/GPT-6.2/unspecified gap-20261215-r25
+lease_until: 2026-12-16T11:30:00Z
 
 ## State of attack
+
+**R25 entire-color short-window comparison.** [TL25](../../../../../research/mass-gap/ym4d-20261215/followup/timeline25.md) derives uniform conditional L2 correlation contraction tanh(beta) along each actual Wilson temporal line with arbitrary fixed exterior and normalized messages. All links of one independent spatial-link color can be erased simultaneously from the center-slice readout of the entire bounded physical energy band using only a short exterior time window, with no volume cost beyond log(k) in its length, on trajectories a<=exp(-(2+d)beta), n<=exp(C beta). Does not assume heat budget. The projection is into path records; successive colors may reintroduce earlier erased variables (correlated-bit and massless controls). Next: actual cross-color projection angle or jointly compatible elimination in short windows; matching and physical gap open. Same-lineage only.
 
 **R24 integrated handoff:** [Full replay and concrete next obligations](../../../../../research/mass-gap/ym4d-20261215/followup/R24-REPLAY.md): 212 diagnostics, all 187 outputs matched. Priority now EC24.8/EP24.3 actual all-real-fugacity connected bounded component-patch response, genuine within-decoded interior mark/tail normalization; no global Taylor radius needed for full law. Use CL24 and actual slow-state AC24/CP24 without confusing rarity with connected cancellation; TS24/SS24/PS24 require rare tilted compact saddle comparison. Neutral homogeneous comparison B24 remains restricted to controlled order; TP24/IH24 multiplicity/finite-level diagnostic needs actual cutoff-uniform physical fixed-box heat, and collective zero-momentum rare-shell exclusion. Separate matched OS nontriviality/vacuum/gap and general groups. Same-lineage only.
 

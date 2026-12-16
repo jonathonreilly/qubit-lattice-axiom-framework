@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R25 entire-color short-window comparison
+
+**R25 entire-color short-window comparison.** [TL25](timeline25.md) derives uniform conditional L2 correlation contraction tanh(beta) along each actual Wilson temporal line with arbitrary fixed exterior and normalized messages. All links of one independent spatial-link color can be erased simultaneously from the center-slice readout of the entire bounded physical energy band using only a short exterior time window, with no volume cost beyond log(k) in its length, on trajectories a<=exp(-(2+d)beta), n<=exp(C beta). Does not assume heat budget. The projection is into path records; successive colors may reintroduce earlier erased variables (correlated-bit and massless controls). Next: actual cross-color projection angle or jointly compatible elimination in short windows; matching and physical gap open. Same-lineage only. [Check](timeline25.py) and [output](TIMELINE25.txt).
+
 ## R24 integrated handoff
 
 [Complete replay, primary source scope and next estimates](R24-REPLAY.md): 212 finite diagnostics, all 187 saved outputs matched. No proof verification.

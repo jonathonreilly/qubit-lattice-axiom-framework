@@ -1,0 +1,3 @@
+interior faces, usable faces, separated pairs: 4096 3511 184
+six edge choices, minimum tangent trace 2.00000000
+minimum P2 slack 0.22980490, largest RHS 0.91463446

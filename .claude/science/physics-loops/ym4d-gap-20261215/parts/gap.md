@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:33:25Z
+lease_until: 2026-12-16T22:36:19Z
 
 ## State of attack
+
+**TH37 and PA37.** A single Gaussian observation of variance m/β gives inverse-step cost at most j/m for degree j≤m. This permits a conditional edge (3−δ)/C on the generated time-zero span. On logarithmic coupling these bounded local readings become constant. For a unit-normalized variant, disjoint pairs in the actual noisy packets force β≥c m³ at a nonzero filtered crossing, conditional on existence from the cited high-end inputs. Next test hidden windings and local matching on that same crossing. No full physical construction. [theta37](../../../../../research/mass-gap/ym4d-20261215/followup/theta37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/theta37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/THETA37.txt) · [pairs37](../../../../../research/mass-gap/ym4d-20261215/followup/pairs37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/pairs37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PAIRS37.txt)
 
 **AT37 and MP37.** Under GA30.5, local insertions have power-small average transitions out of an entire shrinking band, uniformly on arbitrary normalized inputs there after any wait. A spatially moving label in the time-invariant algebra must carry a positive entropy rate. Uniform weighted overlap between one slice and a future box would select a common nontrivial simple-vacuum phase. The actual finite bound pays for the independent cycles of the boundary and still vanishes. Next estimate the local overlap and log heat on the same matched sequence. No unconditional edge or independent review. [tensor37](../../../../../research/mass-gap/ym4d-20261215/followup/tensor37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensor37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR37.txt) · [match37](../../../../../research/mass-gap/ym4d-20261215/followup/match37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/match37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH37.txt)
 
@@ -408,6 +410,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SmoothedPacketCrossing from TH37 (1)–(9), PA37 (P1)–(P3) given the TH36 inputs -> at the actual crossing compare the neutral two-string information with massless behavior and test the phase and several-time coverage. Do not assume the separate MC35 tuning coincides.
 
 - argued: SlowInputTransitions and ExcitedPhaseSelection under AT37 (1) and MP37 (4) respectively -> control the surviving projection below L^(−γ) and obtain a positive local weighted overlap after the cutoff limit. Check unconditioned uniqueness separately.
 

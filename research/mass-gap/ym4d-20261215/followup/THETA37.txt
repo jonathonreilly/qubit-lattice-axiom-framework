@@ -1,0 +1,4 @@
+split j=4 m=15 largest tested variance ratio 0.25217638 ceiling 0.26666667
+paired signs lower=6.82418447e-07 information=0.000418700395 log heat=0.446813492
+bridge z(1-s_z) at 1,10,100,1000: [0.852245, 3.20539, 3.92, 3.992]
+massless unit increment ratios at 8,32,128,512: [0.7076884, 0.9118179, 0.976924, 0.9941634]

@@ -1,0 +1,5 @@
+fast axes 0 survival 0.96008 0.98981 0.99744 0.99936
+fast axes 1 survival 0.95343 0.98806 0.997 0.99925
+fast axes 2 survival 0.9442 0.98564 0.99638 0.99909
+24 tagged bounds, 3072 exact conservation checks
+4 high-power price radius checks

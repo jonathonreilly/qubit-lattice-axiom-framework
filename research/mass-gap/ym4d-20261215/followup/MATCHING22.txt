@@ -1,0 +1,4 @@
+CW22 binary-cell tree and rectangular non-tree witness: pass
+CW22 local distinct-color Hessian signs and tree/commuting controls: pass
+CW22 exact local-score projection symbol, low-frequency suppression, and massless Maxwell control: pass
+CW22 residual spectral spike versus per-cell trace budget: pass

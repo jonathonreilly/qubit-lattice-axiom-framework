@@ -1,0 +1,3 @@
+RP22 shell incidence, 75 distinct faces and allocation weights: pass
+RP22 exact square-completion rho, angle controls and size thresholds: pass
+RP22 exact conditional disjoint-bit factorization, involution and raw pressure: pass

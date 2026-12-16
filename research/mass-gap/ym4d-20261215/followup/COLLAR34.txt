@@ -1,0 +1,6 @@
+rational checks including the square-root chart tail passed
+11 pair sum / h^4, tangential sum / h^3: 11024.42 654.25
+60 pair sum / h^4, tangential sum / h^3: 9270.78 565.96
+257 pair sum / h^4, tangential sum / h^3: 24218.13 888.07
+4096 pair sum / h^4, tangential sum / h^3: 33957.43 1044.03
+signed tree variation max error 2.85e-10, largest Taylor ratio 0.8678

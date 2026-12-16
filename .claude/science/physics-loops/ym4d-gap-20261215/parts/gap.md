@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:46:30Z
+lease_until: 2026-12-16T19:48:28Z
 
 ## State of attack
+
+**CT34.** Under the §6 inputs, every even $n,u\ge4$ and $\beta\ge2$ satisfy $\log\operatorname{Tr}\mathcal R^u\lesssim (n/\min(n,u,\beta^{1/4}))^3$ up to powers of $\log(2\beta)$. The proof uses the ordinary Wilson law and actual Perron normalization. It keeps the same tree for observations and derivatives, charges only the surface columns and obtains the reduced-scale orientation mean directly by a signed sum. The volume dependence beyond $\beta^{1/4}$ and the massless control remain. Next reduce the entropy cost on larger collars, for example by conditioning the radial score errors before squaring them. Same-family only. [Proof and alternative powers](../../../../../research/mass-gap/ym4d-20261215/followup/collar34.md) · [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/collar34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/COLLAR34.txt)
 
 **P34+ and P34H.** Under the stated elementary, angular and signed Ward inputs, scaled rectangle chords have order-$p$ norm at most $\sqrt{s}$ up to logs for longer side $s\le C\sqrt\lambda$ and $2\le p\le\log(2\lambda)$. P34H differentiates the summed inner score before estimating it, with no use of the mean-action expansion. A separate low-moment argument and P34+.1 give $\log Z_u\lesssim n^3\beta^{-3/5}$ on the specified periods. Next sum the two-direction seam costs, cycle derivatives only on the observed surfaces, and the unmatched high-order tensor errors at this longer scale. Compatible with a massless Gaussian field, same family only. [Two comparisons](../../../../../research/mass-gap/ym4d-20261215/followup/period34-plus.md) · [growing moments](../../../../../research/mass-gap/ym4d-20261215/followup/period34-high.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period34-plus.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD34-PLUS.txt)
 

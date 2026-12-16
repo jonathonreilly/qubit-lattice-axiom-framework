@@ -1,0 +1,7 @@
+mixed positive-crossing matrix folds incl closing twist: 48
+one-sided layer-replacement inequality fails on rank-one alternating steps: 21381376
+exact four-fold orientation expectations checked on 6400 branches
+spatial closed-dual-edge minimum cycle four (4^3 torus)
+fractional-moment log and geometric bounds checked
+actual != test law; conditional cross entropy dominates: 0.414902 0.813633
+massless neutral-even sign-trivial heat counterexample retained

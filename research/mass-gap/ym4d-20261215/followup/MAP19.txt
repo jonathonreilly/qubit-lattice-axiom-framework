@@ -1,0 +1,5 @@
+64 orientation masks: connectivity, retained forest, exact finite-group triangular inverse.
+4096 simultaneous branches preserve every orientation mark fraction.
+Actual Abelian SU(2) slice: preferred negative pattern is invalid; valid MAP keeps the lift.
+Nonexact family root overhead (3n^3)^(1/n) < 4 for n>=4.
+Massless trivial-sign control: no MAP deletion, yet spectral rate can vanish.

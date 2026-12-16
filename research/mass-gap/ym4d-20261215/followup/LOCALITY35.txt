@@ -1,0 +1,2 @@
+private 4 lower, information, log heat 0.2738 0.280417 0.513221
+shared 4 lower, information, log heat 0.06845 0.070104 0.128305

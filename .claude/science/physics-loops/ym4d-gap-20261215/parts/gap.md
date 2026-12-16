@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:27:24Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead35
+lease_until: 2026-12-16T20:26:53Z
 
 ## State of attack
+
+**TP35 and LI35.** A single sparse collection of Wilson past records predicts every bounded local low-band test up to an explicit residual, with actual polynomial-scale savings under CP34. A positive-frequency commutator removes the missing predictor for matched bounded time-zero readings under the stated locality limits. Log heat at physical period C log L with exponent δ<3 then gives edge (3−δ)/C on their generated space. The local two-string alternative takes the cutoff limit first. Massless oscillators fail the heat test. Next bound the visible information at physical separations, justify locality and coverage, and handle the zero space. Same-family working arguments. [theta35](../../../../../research/mass-gap/ym4d-20261215/followup/theta35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/theta35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/THETA35.txt) · [locality35](../../../../../research/mass-gap/ym4d-20261215/followup/locality35.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/locality35.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALITY35.txt)
 
 **TW34 §8.** Under §§5–7, enlarge the spatial bandwidth to $1/T$ at every degree. A two-leg collision count leaves a fraction $1-o(1)$ of the input dimension separately in each total momentum sector. With $d_0\asymp(n/T)^3$ and $d_t\asymp\log^2(T/t_0)$ this gives spectral rank at least $(1-o(1)){d_0d_t+h-1\choose h}$ in $[ch/T,Ch/t_0]$ in lattice units. No upper rank or physical edge follows. Next control larger ages, the discarded directions and coverage, with the massless model as a continuing test. Same family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/time34.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/time34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TIME34.txt)
 
@@ -372,6 +374,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: PhysicalHeatOrLocalizedInformation + MatchedLocalCoverage + UniqueVacuum -> fixed-interval contraction on the full physical complement
 
 - argued: R23 stationary robust decoder collar and general signed mask costs under the stated hypotheses. Same-lineage working estimates. Need actual thermal-vacuum joint collar comparison in physical units and finite-eta continuation; no ordinary covariance floor or polynomial degree count implies OS multiplicity. Seek projected IR comparison avoiding raw action sufficient-statistic costs, with actual reflected state. No proof of construction or mass gap.
 

@@ -1,0 +1,2 @@
+selected [0] log heat 0.668094 max low residual squared 0.00038
+Walsh and shared-randomness controls passed, factor variance 0.052734375

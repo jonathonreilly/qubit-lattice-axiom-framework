@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Independent-replica softened parity law sharpening (R20)
+
+[replica20.md](replica20.md) executes the immediately preceding two-independent-period test: an exact chi-square overlap identity and positive equal-kinetic-charge tensor insertion, common-period Hölder and colored Eulerian union counting yield W1_Ham ≤ C N t² max(η,t)² for thermal versus actual Perron parity laws. This uniformly recovers the stronger hard-end order in η≤t. Same-lineage checked; direct scalar pressure normalization still gives a better scalar heat bound than integrating these transport estimates. [Check](replica20.py) and [output](REPLICA20.txt).
+
 ## Finite-softening actual kinetic parity transport (R20)
 
 [soft20.md](soft20.md) propagates a charge-law comparison through all finite soft crossing fugacities on the spatial-code-constrained transfer. A single-layer Schatten Hölder cost, exact Fourier shift identity and biased independent-reference lifting give actual thermal/Perron Hamming transport O(N t²), with t=Cβ^(9/2+27/min(n,u))exp(−αβ/4), uniform in softening and at the fixed-cutoff stationary limit. Direct scalar pressure subtraction already gives the stronger numerical heat bound O(uN(ηt)^4); this is a dynamical law estimate, not a stronger mass-gap estimate. Same-lineage audit only. [Check](soft20.py) and [output](SOFT20.txt).

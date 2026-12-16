@@ -1,0 +1,19 @@
+# Two independent whole-period replicas at finite softening
+
+R20 lead companion to [soft20](soft20.md) and [hard20](hard20.md), conditional on the inherited signed Wilson fold D19.2 and neutral transfer identities. Same-lineage working result. Define B=im d, X_w=M^(1/2) C U_z(w) M^(1/2), B_eta=sum_w eta^|w| X_w, eta in (0,1), on neutral Hilbert space. At period P>=4 the actual one-layer defect marginal is eta^|w| Tr[X_w B_eta^(P-1)]/Tr B_eta^P. Let t=t_{beta,min(n,P)} as in HE20.2. Under the independent biased-face reference rho_eta of soft20, E_rho chi_q(v)=eta^|v|. SE20.3 gives density dnu/d rho(q)=E_w eta^(-|w|)chi_q(w). Taking two **independent whole actual thermal experiments**, not two layers of one experiment, gives exactly
+
+RE20.1: 1+chi²(nu||rho_eta)=E_{w,w'} eta^(-2|w intersect w'|).
+
+Indeed expand the square of the density and use the character moment at w+w'. Define the joint insertion J_eta=sum_{w,w'} eta^|w+w'| X_w tensor X_w'. On kinetic labels q,q' its sign multiplier is |B| times 1_{q=q'} times sum_v eta^|v| chi_q(v), nonnegative by D20.1. Hence J_eta is PSD (commutes with product crossing before multiplication by spatial weights). The trace ratio with J_eta in one layer and B_eta tensor B_eta in all others is RE20.1; apply Schatten Hölder at precisely the common period:
+
+RE20.2: 1+chi² <= [Tr J_eta^P/(Tr B_eta^P)^2]^(1/P).
+
+Expand both replicas over all layers. D19.2 bounds the twisted Wilson partition product divided by W0(P)^2 by 64 times t raised to the sum of sizes of the two words over every layer. The pair of empty histories has exactly weight 1, not 64. Each layer pair (w,w') comprises two closed spatial dual-edge sets. Put s=max(t²,eta t). Their combined weight eta^|w+w'| t^(|w|+|w'|) <= s^|w union w'|: an overlapped edge costs t², a single-color edge eta t. Each connected nonempty component of the union contains a closed component of one of the words and therefore has size at least four. Color count at most 3^k on k edges, rooted connected count A^k uniformly n>=5. Relax compatibility and exactness for upper counting. The layer enumerator is <=exp(CN s^4) by summing the geometric rooted count at small s, uniformly eta. Consequently Tr J_eta^P/W0(P)^2 <=1+64[exp(CNP s^4)-1] <=exp(C'NP s^4). Tr B_eta^P>=W0(P). Thus RE20.2 implies
+
+RE20.3: log(1+chi²(nu_{P,lambda}||rho_eta)) <= C N t^4 max(eta,t)^4.
+
+KL <=log(1+chi²). Lift with the same conditional biased-product reference on each d^T fiber preserving KL exactly, and apply sequential Bernoulli maximal coupling as SE20.4 (cost <=4 sqrt(3N KL/2)). At fixed n,beta,eta let P->infinity to the actual Perron law, finite parity space has full-support reference; t_{beta,n} <= t_{beta,min(n,u)}. Triangle through the common rho_eta proves
+
+RE20.4: W1_Ham(nu_{u,lambda},nu_{0,lambda}) <= C N t² max(eta,t)².
+
+This strengthens SE20.4 for small eta and recovers order CN t^4 throughout the hard subwindow eta<=t, with no new long-probe factor. D20.6 yields an actual charge-Lipschitz derivative bound <=C uN eta^4 t² max(eta,t)². The direct scalar pressure subtraction bound O(uN(eta t)^4) in soft20 is already numerically stronger than integrating that derivative; this is a stronger **law** estimate, not a stronger total heat estimate. No inverse-volume thermal-minus-Perron cancellation at the matched scale has been proved. No proof of a continuous-sector heat or mass gap. Two copies are genuinely independent, all seam costs paid; no independent actual face sampling. This is a concrete simultaneous weighted character comparison motivated separately by the two source records in flux20, not an arithmetic inference. Massless trivial-parity factors again preserve all estimates. Next: try to exploit the controlled law for local signed-insertion differences after the actual vacuum subtraction, or redirect to an independent continuous matched-construction route. Same-lineage check of the derivation by defect worker; no independent verification.

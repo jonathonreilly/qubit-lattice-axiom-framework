@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:53:17Z
+lease_until: 2026-12-16T19:53:55Z
 
 ## State of attack
+
+**CP34.** On the stated unseeded inputs, compare the ordinary periods before taking the Perron limit. The mixed core and annulus pairing gains a power by a zero color contraction. For every even $n,u\ge4$ and $\beta\ge2$, $\log\operatorname{Tr}\mathcal R^u\lesssim (n/\min(n,u,\beta^{21/80}))^3$ up to logarithms. The proof of this bound does not assume a second action coefficient. A separate corollary using UT34H (10) gives a remainder of order $p^{-4}+\lambda^{-21/10}$ up to logs, $p$ the shortest period. Next test the smaller-volume normalized inverse moment and reduce the remaining squared annular cost. A massless control passes. Same-family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/period34-common.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period34-common.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD34-COMMON.txt)
 
 **UT34H.** The conditional permanent comparison for separated cube products now holds through $n\le\lambda^{7/5-\delta}$ on the specified periods at logarithmic degree, simultaneously in the coefficient array and integer lag. Two inner scores and an additional local Wick contraction reduce the cost of an unmatched endpoint to $O_{\log}(\lambda^{-21/10})$. The uncentered calculation gives the same error in the two-term action mean. With the AN34.7 and pressure inputs all unit cut vectors from the low fine band, including the isolated constant, have vanishing soft capped inverse moment for $T\to\infty$, $n^3T\le\lambda^{21/5-\xi}$, fixed $\xi>0$, and $n\ge8192\lambda^{5/8}$. Next compare different periods on the same local template and test inverse control in larger boxes. The Wick control remains massless. Same-family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/tensor34-high.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensor34-high.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR34-HIGH.txt)
 

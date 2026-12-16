@@ -1,0 +1,3 @@
+powers and necessity of a mixed-term improvement checked
+34952 annular paths checked, aligned-seam countertest detected
+scalar color covariance cancels, a nonsymmetric perturbation survives

@@ -1,0 +1,5 @@
+rational powers OK
+crossing partition counts and noncommuting strip order OK
+common-field permanent OK, maximal majorant row 6478181/3375000
+fine collision mask and permanent normalization OK
+temporal Fourier recurrence OK, max entry error 5.23e-17

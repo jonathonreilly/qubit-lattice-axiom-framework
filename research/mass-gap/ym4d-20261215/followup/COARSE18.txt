@@ -1,0 +1,3 @@
+finite cosine sums, exact derivative and monotonicity at D=4,6: PASS
+finite rank-three projection; Wick/cube susceptibility: 135/32 = (9/2)*(1-1/16)
+microscopic-invisible constant-mode spike (c/V) adds chi = 7/3

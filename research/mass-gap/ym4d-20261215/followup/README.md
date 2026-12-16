@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Actual Wilson susceptibility saturation in log-coupling windows
+
+The [susceptibility argument](coarse18.md) proves coordinatewise monotonicity of the cube-action Fourier covariance using the ordinary transfer. Local Gaussian moments and the exact Wilson differentiation identity give convergence of susceptibility to $9/2$ in growing, and suitable shrinking, log-coupling windows. On that set of couplings every central-limit-normalized linear four-dimensional action smear at diverging $n=o(L)$ has contact-only limiting covariance. Massless and rare constant-mode controls pass. This excludes that normalization as a nontrivial reflected witness there, not other renormalizations or exceptional tuning. [Check](coarse18.py) and [output](COARSE18.txt).
+
 ## Simultaneous neutral spectral compression
 
 The [spectral compression](compress18.md) gives a two-sided Perron-normalized thermal comparison with relative error controlled by $u p_*/a$, plus a bound on all low spectral weights, by a common spatial sign projection. The retained fiber has dimension at most $\exp[3N h(a)]$ over the continuous adjoint slice; the one-label model has an exact constrained temporal sign kernel. The actual finite-period insertion is essential; a rare stationary mode is a counterexample to using vacuum rarity alone. [Check](compress18.py) and [output](COMPRESS18.txt).

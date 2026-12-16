@@ -126,3 +126,28 @@ def exact_determinants():
 
 if __name__=='__main__':
     exact_determinants()
+
+
+def momentum_sectors():
+    # One cyclic coordinate, equality as the forbidden spatial event.
+    from itertools import combinations_with_replacement
+    n=29
+    labels=list(range(-3,4))
+    p=np.arange(n)
+    f={k:np.exp(2j*np.pi*k*p/n)/np.sqrt(n) for k in labels}
+    for k in range(-6,7):
+        cols=[]
+        for i,j in combinations_with_replacement(labels,2):
+            if i+j==k:
+                cols.append(f[i]*f[j]*(1 if i==j else np.sqrt(2)))
+        diag=np.column_stack(cols)
+        H=diag.conj().T@diag
+        eig=np.linalg.eigvalsh(H)
+        assert eig[0]>-1.e-12 and eig[-1]<=1+1.e-12
+        assert np.trace(H).real<=2*len(cols)/n+1.e-12
+        assert (eig>1/8).sum()<=16*len(cols)/n
+    print('two-leg collision trace and compression checked in 13 momentum sectors')
+
+
+if __name__=='__main__':
+    momentum_sectors()

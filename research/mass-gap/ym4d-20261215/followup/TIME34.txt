@@ -5,3 +5,4 @@ separated symmetric compression, permanent and independent-power checks passed
 geometric ages spectrum [0.82008,1.1826], shifted ratios 39.022 and 2.0652e-05
 dense neighboring ages fail the uniform floor in this control
 exact Cauchy determinant, all six cofactor ratios and oscillator weight passed
+two-leg collision trace and compression checked in 13 momentum sectors

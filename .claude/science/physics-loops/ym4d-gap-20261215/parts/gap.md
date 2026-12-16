@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead34
-lease_until: 2026-12-16T19:26:46Z
+lease_until: 2026-12-16T19:27:24Z
 
 ## State of attack
+
+**TW34 §8.** Under §§5–7, enlarge the spatial bandwidth to $1/T$ at every degree. A two-leg collision count leaves a fraction $1-o(1)$ of the input dimension separately in each total momentum sector. With $d_0\asymp(n/T)^3$ and $d_t\asymp\log^2(T/t_0)$ this gives spectral rank at least $(1-o(1)){d_0d_t+h-1\choose h}$ in $[ch/T,Ch/t_0]$ in lattice units. No upper rank or physical edge follows. Next control larger ages, the discarded directions and coverage, with the massless model as a continuing test. Same family only. [Proof](../../../../../research/mass-gap/ym4d-20261215/followup/time34.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/time34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TIME34.txt)
 
 **TW34.** Under the stated Wilson inputs the low fine band has absolute covariance comparison summed over a growing time window and vanishing capped soft inverse moment in actual cut norm under (1), even for slowly growing spatial side. In the narrower polynomial regime of §§5–7, coherent same-field space-time products retain a controlled denominator after prediction on a family of order $\log^2(T/t_0)$ ages per character. At degree one this gives at least that many spectral directions at total momentum zero in $[c/T,C/t_0]$ in **lattice units**. The massless comparison passes. Next extend the prediction and pressure estimates to physical times, test coverage and control spectral weight beyond the cap. No independent review, matched construction, vacuum conclusion or physical gap. [Derivation](../../../../../research/mass-gap/ym4d-20261215/followup/time34.md) · [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/time34.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TIME34.txt)
 

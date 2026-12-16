@@ -198,3 +198,20 @@ Every argument takes the stationary limit first at fixed cutoff. Neither (2) nor
 The integrating lead wrote the time-window and prediction estimates. Two separate readers checked the lag sum, pressure and geometric conditioning in the same model family. The tensor researcher also proposed geometric spacing and suggested the denser family in §7 with a continuous-kernel argument. The lead used the Cauchy cofactor bound and Schur products. The tensor researcher checked the oscillator weight and inverse-diagonal argument. None of this supplies independent standing.
 
 **Exact total spatial momentum.** As the tensor researcher observed, the separation, prediction and spectral projection all commute with simultaneous translations. For a band of $d_0=(2q+1)^3$ spatial characters, the rank in (10) at **total momentum zero** alone is at least $(d_0 d_t)^h/[h!(2hq+1)^3]$. Indeed the integer sum of $h$ box labels has its maximum multiplicity at zero, by coordinatewise convolution of symmetric unimodal interval indicators. This property follows by decomposing each symmetric unimodal sequence as a nonnegative sum of centered intervals and counting overlaps of two intervals. Divide the total number of ordered labels by the number of possible sums, insert the time labels and divide by at most $h!$ for orbits. An integer sum of zero suffices even if some other sums wrap. In degree one this retains the entire family of $d_t$ ages on the isolated spatial constant.
+
+## 8. The wider spatial band in every degree
+
+The tensor researcher proposed the following trace refinement, which the integrating lead checked. Keep §7's ages and $|k|_\infty\le1/T$ in **every** degree. The same spectral interval and bounds hold on a subspace of relative dimension $1-o(1)$ in each nonempty total-momentum sector, with $d_0\asymp(n/T)^3$ for the new band. Thus a lower rank bound is
+$$
+ (1-o(1)){d_0d_t+h-1\choose h},
+$$
+and the total-zero lower bound in the preceding paragraph also holds up to $1-o(1)$ with this larger $d_0$. This does not assert that every wide-band input survives spatial separation.
+
+Indeed let $P$ project to the symmetric power of the wider band and the age labels, and $S$ be the same geometric mask. On any total-momentum sector of dimension $d$ inside $P$,
+$$
+ \operatorname{Tr}_{\rm sector} P(1-S)P
+     \le C d\, h^2(V/n)^3 .
+$$
+Use its orthonormal basis of normalized symmetric products of spatial plane waves with specified ages, including repeated labels. In each basis state, read any two legs. Their reduced law is a convex combination of the two-label symmetric laws. To verify this, expand in ordered tensors of orthonormal one-leg labels, grouping by the ordered list on all other legs. Tracing those legs eliminates cross terms between different lists. The remaining two terms have equal amplitudes for distinct labels and there is just one term for identical labels. At a pair of points, the squared amplitude of a normalized symmetrization of two distinct labels is at most the sum of the squared amplitudes in the two orders, by Cauchy. For repeated labels the product law suffices. Each ordered product has independent uniform spatial positions, so the forbidden spatial event has probability $O((V/n)^3)$. A union bound over leg pairs proves the trace estimate. This calculation concerns the input coefficients only.
+
+The positive compression preserves total momentum. Discard the eigenvalues of $P(1-S)P$ above $1/8$, at fraction at most $C h^2(V/n)^3=o(1)$ separately in each sector since $n>\lambda^{4/5}$ and $V\le\lambda^{3/4}$. On the retained subspace $\|PSx\|\ge7/8$ for unit inputs. The reference lower bound in §7 costs $(2 R^{-1/10})^h (7/8)^2$, which still pays for the absolute Wilson error and leaves the same $R^{-h/10}$ floor. Both tail estimates there use operator upper bounds and are unchanged. This proves the claimed ranks, conditional on the same comparisons. No ensemble independence is used on the Wilson field.

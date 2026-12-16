@@ -1,0 +1,4 @@
+4D side 2 edges 32 cycles 17 Hodge and second-index curl
+4D side 3 edges 216 cycles 136 Hodge and second-index curl
+unsmoothing needs its correction
+powers including chart tail, noise and geometric endpoint

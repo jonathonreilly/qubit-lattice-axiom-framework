@@ -1,0 +1,2 @@
+ordered strip boundary and reversed-order control
+area and perimeter hypotheses

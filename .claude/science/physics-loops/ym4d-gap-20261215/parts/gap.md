@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:39:25Z
+lease_until: 2026-12-16T18:40:36Z
 
 ## State of attack
+
+**P33E and P33R.** Under the P33 inputs the mutual information of the entire raw h⁴ cube with the indicated distant exterior is ≤C h⁴ log^C(2λ)/λ through h of order √λ. It tends to zero for h≤λ^(1/4−ε). The [companion rectangle estimate](../../../../../research/mass-gap/ym4d-20261215/followup/period33-rect.md) gives fourth norm of scaled holonomy deviation at most square root of the area up to logs for area ≤√λ. Next control dependence of adjoining tiles without losing earlier conditioning. Same-family only, massless-compatible. [period33-ext](../../../../../research/mass-gap/ym4d-20261215/followup/period33-ext.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period33-ext.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD33-EXT.txt)
 
 **TS33.** Simultaneous color invariance permits a second Stein comparison of the recentered remainder. Under the listed Wilson inputs, a packet has norm response at most C log^C(2λ) m^8 λ^(−11/4) at t≥7 times the dyadic ceiling of λ^(3/16). With ε=1/4 and m≤λ^(1/64), all combinations contract for n≤λ^(7/4). The cyclic trace root at order ≥log dimension tends to zero even for n≤λ^4 with one unrestricted momentum coordinate and the other two away from zero. Next control the residual scalar covariance in larger boxes. Same-family only, no physical gap. [tensors33](../../../../../research/mass-gap/ym4d-20261215/followup/tensors33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/tensors33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/TENSORS33.txt)
 

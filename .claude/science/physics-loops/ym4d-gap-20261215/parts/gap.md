@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**One cancellation with the previous perimeter range.** The [single-difference estimate](../../../../../research/mass-gap/ym4d-20261215/followup/one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost. Replace the short induction by the signed boundary argument and test the threshold $6/5$ for one difference.
+
 **Smooth residuals with a variable comparison radius.** A [variable-radius test](../../../../../research/mass-gap/ym4d-20261215/followup/gain16.md) extends the second-norm estimate on mixed-difference weights beyond the old perimeter threshold. The [self-test](../../../../../research/mass-gap/ym4d-20261215/followup/q16.md) gets $G/M$ at smaller radius under the indicated exponents $la\le1$. Both use [the perimeter input](../../../../../research/mass-gap/ym4d-20261215/followup/plane16.md) and the passing seed. Check the prefix insertion in the local frame. Extend the self-test to $la>1$ using improved descendant estimates.
 
 **An inverse-energy estimate outside the hypercubic scalar.** The [diagonal reflection argument](../../../../../research/mass-gap/ym4d-20261215/followup/physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua. Test the comparison at the second cut. Control the hypercubic scalar separately and seek support exclusion beyond inverse moments.
@@ -140,6 +142,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: One cancellation with the previous perimeter range under the hypotheses above. Replace the short induction by the signed boundary argument and test the threshold $6/5$ for one difference.
 
 - argued: Smooth residuals with a variable comparison radius under the hypotheses above. Check the prefix insertion in the local frame. Extend the self-test to $la>1$ using improved descendant estimates.
 

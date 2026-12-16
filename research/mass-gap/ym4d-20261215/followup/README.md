@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## One cancellation with the previous perimeter range
+
+The [single-difference estimate](one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost. [Check](one16.py) and [output](ONE16.txt).
+
 ## Smooth residuals with a variable comparison radius
 
 A [variable-radius test](gain16.md) extends the second-norm estimate on mixed-difference weights beyond the old perimeter threshold. The [self-test](q16.md) gets $G/M$ at smaller radius under the indicated exponents $la\le1$. Both use [the perimeter input](plane16.md) and the passing seed. [Check](gain16.py) and [output](GAIN16.txt). [Check](q16.py) and [output](Q16.txt).

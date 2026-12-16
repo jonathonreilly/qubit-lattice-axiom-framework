@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+The [single-difference estimate](followup/one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost.
+
 A [variable-radius test](followup/gain16.md) extends the second-norm estimate on mixed-difference weights beyond the old perimeter threshold. The [self-test](followup/q16.md) gets $G/M$ at smaller radius under the indicated exponents $la\le1$. Both use [the perimeter input](followup/plane16.md) and the passing seed.
 
 The [diagonal reflection argument](followup/physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua.

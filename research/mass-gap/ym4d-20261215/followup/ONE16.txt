@@ -1,0 +1,5 @@
+slack 1/100 depth 1000 outer residual -1/100 ratio -1/200
+slack 1/317 depth 3170 outer residual -1/317 ratio -1/634
+slack 1/10000 depth 100000 outer residual -1/10000 ratio -1/20000
+slack 0 depth 20 outer residual 0 ratio 0
+summation by parts passed

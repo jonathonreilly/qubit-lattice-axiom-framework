@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[FN22](followup/face22.md) gives a positive spatial face-noise interpolation from MS21 fully temporal-soft constant-class to unrestricted adjoint, raw twisted dominance all θ, pointwise log twist difference ≤C N(θ/(2θ_*))^(n²) at small θ, and hence actual separately normalized eigenvalues/heat even on arbitrary common decoded compressions. The zero-reference label is faithful near θ=1 by actual mark folds, but synthetic label recovery near θ=0 is at best chance 1/8 plus vanishing true-normalized replication cost.
+
 [AU22](followup/audit22.md) proves for the actual Wilson measure that the local block-exterior conditional innovation is a positive-time cylinder with exactly zero reflected norm, all physical state in the collar predictor. Under QW/QC21 the disjoint-block squared-weight Ward score TV stays O(λ⁻² log λ) regardless of number of separated blocks, and under ordinary mean saturation a gauge-invariant energy innovation CLT has nonzero ordinary variance 3/8 yet exact zero OS norm.
 
 [IJ21](followup/ward21-joint.md) combines two time-separated color forms in a common actual compact Wilson Ward field, accounts for deterministic mixed covariance and true-frame conversion, and removes the lag-discrepancy cost of IP21. Logarithmically growing product order gives log rank ≥c(log m)² at lattice energy C log m/m, with actual lag proportional to m and all polynomial packet hypotheses retained. Same-lineage checked.

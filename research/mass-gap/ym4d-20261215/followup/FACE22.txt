@@ -1,0 +1,2 @@
+FN22 finite spatial code: reference bit average, exact cycles, winding area and first possible coefficient: pass
+FN22 actual-top compressed min-max, common decoder chance and massless control: pass

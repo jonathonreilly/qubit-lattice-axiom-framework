@@ -1,0 +1,5 @@
+cut endpoint expansion vs radial series, maximum relative discrepancy 8.291e-62
+omitting final-to-cut step and dropping one endpoint power both fail
+lambda=2^20, log10 order-three signal scales 354.613 -1364.87
+lambda=2^40, log10 order-three signal scales 707.42 -2717.1
+mixed spatial multiplier identity and one coarse-zero alias verified

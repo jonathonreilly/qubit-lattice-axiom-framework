@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:33:41Z
+lease_until: 2026-12-16T18:34:35Z
 
 ## State of attack
+
+**R33.** A fixed eight-shift spatial difference gives a volume-independent bound Cδ log³(2/δ) on the squared transfer response of all normalized coherent combinations, δ the one-packet squared response. This includes the coarse constant via aliases and kills the true spatial zero mode. A Gaussian control with the original radial channel and per-bit comparisons defeats every fixed temporal order on the same sequence. Next isolate the undiscarded low-momentum scalar contribution. Same-family only, no physical gap. [response33](../../../../../research/mass-gap/ym4d-20261215/followup/response33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/response33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/RESPONSE33.txt)
 
 **W33.** Two same-color Ward tests make the single-packet error quadratic. A second comparison on a larger patch bounds the squared response of every PW32 combination by C N³ log^C(2λ) m^16/λ^5 at t≥7 times the dyadic ceiling of √λ in the stated regime. This tends to zero for ε=1/4, m≤λ^(1/80) and n≤λ^(8/5), under the indicated Wilson inputs. A common slow Gaussian shows why the inner identity alone can lose N³. Next control the spatial covariance of the recentered residual, including zero momentum. Same-family only, no physical gap. [ward33](../../../../../research/mass-gap/ym4d-20261215/followup/ward33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/ward33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WARD33.txt)
 

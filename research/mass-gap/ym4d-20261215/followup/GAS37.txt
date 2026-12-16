@@ -1,0 +1,6 @@
+Reciprocal at -1/2 and +1/2 137.035999189566 224.716208536379
+Dirichlet sums: tilted scalar, shifted heat and replica comparisons exact
+Three points violate log convexity. A smaller tail constant fails.
+Gate q=0 p=999/1000: all character blocks and three flips, equality at lags 1..6
+Gate q=2/3 p=1/4: all character blocks and three flips, equality at lags 1..6
+Gate q=1/8 p=3/5: all character blocks and three flips, equality at lags 1..6

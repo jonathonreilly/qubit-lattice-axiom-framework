@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
-lease_until: 2026-12-16T21:58:34Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
+lease_until: 2026-12-16T22:23:13Z
 
 ## State of attack
+
+**GAS37.** A sign test using the one-step neutral loss and the lag-b endpoint overlap improves ES36 to a sharp abstract bound. It gives at least Γω/2 over the whole complement after every wait. A separate 172-record Dirichlet weight changes ordinary log heat by a bounded amount, leaving the GA30 estimate open. Same-family working proof. Next attack the averaged twist and neutral heat on the same matched trajectory. [gas37](../../../../../research/mass-gap/ym4d-20261215/followup/gas37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/gas37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/GAS37.txt)
 
 **ES36.** Over b steps with neutral loss Γ, every charged sector loses at least Γ/4 after removing its first exact eigenvector. When the first loss is o(Γ), the next is at least (1−o(1))Γ. An averaged endpoint twist overlap ω suffices for a whole-complement loss Γω/4 after any wait. Integrating two actual crossings improves the unconditional charge bound by an exponential factor in area at weak coupling, still far short of physical scale. Next test the neutral loss and average overlap on the same matched sequence. No unconditional continuum gap or independent verification. [sector36](../../../../../research/mass-gap/ym4d-20261215/followup/sector36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sector36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SECTOR36.txt)
 
@@ -398,6 +400,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TwoScaleSign given GAS37 (3) -> control the actual endpoint ambiguity over a physical interval and the one-step neutral rate. The independent finite Dirichlet substitution in (2) does not supply either estimate.
 
 - argued: ChargedComplement from ES36 (1)–(4) -> estimate neutral loss and average endpoint twist overlap at a fixed physical interval on a matched sequence. The universal two-crossing bound is too small. Keep the neutral-only VM36 route alive for contractible local probes.
 

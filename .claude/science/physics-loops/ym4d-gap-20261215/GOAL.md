@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
-lease_until: 2026-12-16T21:58:34Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
+lease_until: 2026-12-16T22:23:13Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+16 December 2026, after ES36. Investigate the averaged seam ambiguity by moving a full center twist through a slab in local transported frames. Reverse course if the action price remains extensive at physical scale. Test neutral pressure by signed derivatives, activate physical probes on a shared trajectory and pursue nontrivial matching and the invariant space separately. Compare with massless controls and retain all volume, time and conditioning costs.
 
 16 December 2026. Start from the physical-period test at the local calibration in MC35. First cancel signed contacts before pairing roots, and test the remaining cost on transfers having both early complex zeros and small physical energies. In parallel separate a possible zero sector, pursue local observation bounds on the true transfer and test independent dynamical estimates. Reassess the route if the unresolved signed terms cost as much as the physical pressure itself. No number-theory assertion is a premise.
 

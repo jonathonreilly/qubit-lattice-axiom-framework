@@ -1,0 +1,4 @@
+two earlier components, protected wall roots, new chords 2
+uncorrected pairing 1.819e-06, corrected < 1e-15
+conditioning the shared label costs one bit despite marginal independence
+cell powers, chart tails, naive single-seam loss and beta exponent 15/32

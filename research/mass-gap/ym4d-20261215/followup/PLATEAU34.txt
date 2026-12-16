@@ -1,0 +1,3 @@
+Wick contact, exact AR replacement and preserved alternating score
+rank-one excess at every tested frequency, larger mixed defect fails
+bounded hard moment, local comparison cost and cubic cut suppression

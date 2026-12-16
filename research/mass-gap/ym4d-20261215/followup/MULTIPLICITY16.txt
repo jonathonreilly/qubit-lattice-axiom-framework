@@ -1,0 +1,5 @@
+copies 1 retained rank fraction 5/6
+copies 2 retained rank fraction 25/36
+copies 10 retained rank fraction 9765625/60466176
+copies 40 retained rank fraction 9094947017729282379150390625/13367494538843734067838845976576
+profile, plane costs, rank loss, small-entry failure passed

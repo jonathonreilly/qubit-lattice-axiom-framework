@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Neutral multiplicity in every fixed packet energy interval
+
+In the passing regime of [the new rank argument](multiplicity16.md), the neutral spectral rank in each open positive interval for $-m\log R$ divided by $(L/n)^3$ tends to infinity. The simultaneous trace-norm comparison uses all translates in a single Wilson field. The source follow-up records both tensor readings and the mirror dependency. [Check](multiplicity16.py) and [output](MULTIPLICITY16.txt).
+
 ## A necessary passing bound at sixteen sevenths with positive slack
 
 The [joint assembly](passing16.md) gives $\beta\le C_\epsilon n^{16/7+\epsilon}$ at every sufficiently large short neutral seed for each $\epsilon>0$. It uses [exact derivative loops](eight16.md), the extremal field estimate, and averaged cube errors. It also extends the gapless joint packet limit to $\lambda\ge m^{8/7+e}$ for $k>4/e$ under the stated assumptions. [Check](eight16.py) and [output](EIGHT16.txt). [Check](passing16.py) and [output](PASSING16.txt).

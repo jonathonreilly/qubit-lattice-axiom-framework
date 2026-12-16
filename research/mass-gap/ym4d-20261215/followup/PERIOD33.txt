@@ -1,0 +1,5 @@
+cycle-Hodge identities (3, 4, 3) 40 pivots
+cycle-Hodge identities (4, 4, 4) 81 pivots
+side wall taper rejects omitted internal seam
+drift plus nonsymmetric defect and entropy derivative
+shared-circle overlap differs from iid product

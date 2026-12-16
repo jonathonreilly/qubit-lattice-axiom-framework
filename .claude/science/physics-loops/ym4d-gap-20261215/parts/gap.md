@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:34:35Z
+lease_until: 2026-12-16T18:35:54Z
 
 ## State of attack
+
+**P33.** Under the earlier unseeded rectangle and Ward inputs, log Tr ℛ^u ≤ C n³ β^(−1/4) log^C(2β) on SH30’s even boxes. A common cutoff makes the linearized curvature exact on nine graphs. Controlling the inverse covariance on all nine together permits an entropy estimate with small smoothing cost. The coefficient improves, but the bound is still extensive and admits massless fields. Next keep earlier-tile conditioning through the time interval. Same-family only. [period33](../../../../../research/mass-gap/ym4d-20261215/followup/period33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD33.txt)
 
 **R33.** A fixed eight-shift spatial difference gives a volume-independent bound Cδ log³(2/δ) on the squared transfer response of all normalized coherent combinations, δ the one-packet squared response. This includes the coarse constant via aliases and kills the true spatial zero mode. A Gaussian control with the original radial channel and per-bit comparisons defeats every fixed temporal order on the same sequence. Next isolate the undiscarded low-momentum scalar contribution. Same-family only, no physical gap. [response33](../../../../../research/mass-gap/ym4d-20261215/followup/response33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/response33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/RESPONSE33.txt)
 

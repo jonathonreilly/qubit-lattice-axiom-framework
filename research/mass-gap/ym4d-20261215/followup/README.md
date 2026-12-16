@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Momentum control even for scalar marks
+
+The [multiscale spatial differences](scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$. [Check](scalar16.py) and [output](SCALAR16.txt).
+
 ## Lower packet orders and a signed derivative bound
 
 The [joint profile estimates](profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels. [Check](profiles16.py) and [output](PROFILES16.txt). [Check](sign16.py) and [output](SIGN16.txt).

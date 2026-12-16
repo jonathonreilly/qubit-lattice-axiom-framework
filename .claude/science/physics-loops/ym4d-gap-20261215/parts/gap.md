@@ -3,6 +3,8 @@ lease_until: 2026-12-16T02:35:00Z
 
 ## State of attack
 
+**Momentum control even for scalar marks.** The [multiscale spatial differences](../../../../../research/mass-gap/ym4d-20261215/followup/scalar16.md) give $\int P/E\,d\mu\le C'(C)$ for all the bounded marks of physical16 on passing sequences, $P=\min(1,t\max_i |p_i|)$. This confines any zero-energy atom to zero scaled momentum and still allows $P=E\downarrow0$. Control the low-momentum scalar sector. Check whether rotational or concentration estimates can exclude spectral mass all the way to a positive physical threshold.
+
 **Lower packet orders and a signed derivative bound.** The [joint profile estimates](../../../../../research/mass-gap/ym4d-20261215/followup/profiles16.md) reach $4/3+e$ for unrestricted smooth magnetic profiles and $6/5+e$ for integral zero, in powers of $m$ for $\lambda$ on passing sequences. For high differences the [signed list calculation](../../../../../research/mass-gap/ym4d-20261215/followup/sign16.md) controls all coefficient derivatives at $7/6+e$ with four induction levels. Complete the cubic and first-residual tests at seven sixths. Audit the cutoff gains in each experiment and keep the physical spectrum separate.
 
 **One cancellation with the previous perimeter range.** The [single-difference estimate](../../../../../research/mass-gap/ym4d-20261215/followup/one16.md) uses only the earlier two-thirds perimeter range and obtains the joint limit at $\lambda\ge m^{9/7+e}$ for one difference or a smooth spatial-face profile of integral zero. Its borderline potential has logarithmic cost. Replace the short induction by the signed boundary argument and test the threshold $6/5$ for one difference.
@@ -144,6 +146,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: Momentum control even for scalar marks under the hypotheses above. Control the low-momentum scalar sector. Check whether rotational or concentration estimates can exclude spectral mass all the way to a positive physical threshold.
 
 - argued: Lower packet orders and a signed derivative bound under the hypotheses above. Complete the cubic and first-residual tests at seven sixths. Audit the cutoff gains in each experiment and keep the physical spectrum separate.
 

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:36:19Z
+lease_until: 2026-12-16T22:41:16Z
 
 ## State of attack
+
+**CE37.** On the same first PA37 crossing with m² ≪ n ≪ m³ (both ratios diverge), a filtered local norm squared q coexists with seven static charged directions in the winding extension. A simple local vacuum factors the extension. The winding law is uniform on the eight corners or has support size at least 20. With both period requirements, TH37 plus full trace liminf below 16 would suffice for simplicity on its one-time translated span. [coexist37](../../../../../research/mass-gap/ym4d-20261215/followup/coexist37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/coexist37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/COEXIST37.txt)
 
 **TH37 and PA37.** A single Gaussian observation of variance m/β gives inverse-step cost at most j/m for degree j≤m. This permits a conditional edge (3−δ)/C on the generated time-zero span. On logarithmic coupling these bounded local readings become constant. For a unit-normalized variant, disjoint pairs in the actual noisy packets force β≥c m³ at a nonzero filtered crossing, conditional on existence from the cited high-end inputs. Next test hidden windings and local matching on that same crossing. No full physical construction. [theta37](../../../../../research/mass-gap/ym4d-20261215/followup/theta37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/theta37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/THETA37.txt) · [pairs37](../../../../../research/mass-gap/ym4d-20261215/followup/pairs37.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/pairs37.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PAIRS37.txt)
 
@@ -410,6 +412,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CE37 (1)–(5) under PA37 and CW36 → rule out hidden neutral vacuum labels and positive spectrum below a fixed edge on the **same** generated space, or establish gapless local weight there. Do not remove winding directions by asserting a full cutoff gap. Prove the neutral heat or paired information upper estimate and an admissible longer-period simplicity test, with full matching outstanding.
 
 - argued: SmoothedPacketCrossing from TH37 (1)–(9), PA37 (P1)–(P3) given the TH36 inputs -> at the actual crossing compare the neutral two-string information with massless behavior and test the phase and several-time coverage. Do not assume the separate MC35 tuning coincides.
 

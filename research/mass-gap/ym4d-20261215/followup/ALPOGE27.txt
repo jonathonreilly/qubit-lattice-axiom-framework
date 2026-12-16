@@ -1,0 +1,10 @@
+m=2: exact bosonic/fermionic normalization, read=0.203129890454, rank cap=False
+m=3: exact bosonic/fermionic normalization, read=0.0115778861748, rank cap=False
+m=4: exact bosonic/fermionic normalization, read=0, rank cap=True
+positive cycle law recursion checked for all permutations through m=7
+1400 exact ordered-tail monotonicity checks and unordered counterexample passed
+bounded determinant/permanent read perturbations passed
+massless geometric and rare two-phase controls passed
+spatial tree gauge, mixed face invariance and restoration passed
+exact rectangular plane separator and prior fixed-list normalization passed
+AL27 diagnostics: PASS; finite controls only

@@ -1,0 +1,7 @@
+Auxiliary normalization and flip: PASS; partial-flip wrong control: PASS
+Finite analogue TV 0.15571114 <= spanning 0.23356671; affinity 0.95150808
+Planar duality 4096 masks and staggered induced-block cut control: PASS
+Quaternion forest gauge, native fill and mixed-face bounds: PASS
+Weighted simultaneous moments and Haar upper envelope: PASS
+Massless retained heat/rare reverse-KL controls: PASS
+BR27 finite diagnostics: PASS; no analytic proof verification implied.

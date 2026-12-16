@@ -1,0 +1,32 @@
+r=    0 quantile derivative max 1.07770269
+  contraction numeric errors -0.0536 -0.67
+r=  0.1 quantile derivative max 1.04292469
+  contraction numeric errors -0.0156 -0.196
+r=    1 quantile derivative max 0.83401293
+  contraction numeric errors -0.0069 -0.0863
+r=    2 radial squared Gaussian cost 0.0571043284 < 1.25
+r=    2 quantile derivative max 0.77026400
+  contraction numeric errors -0.00181 -0.0227
+r=    6 radial squared Gaussian cost 0.00201998047 < 0.138888889
+r=    6 quantile derivative max 0.71869382
+  contraction numeric errors -0.000338 -0.00423
+r=   30 radial squared Gaussian cost 5.6033123e-05 < 0.00555555556
+r=   30 quantile derivative max 0.20587665
+  contraction numeric errors -0.0001 -0.00126
+r=  100 radial squared Gaussian cost 4.78910745e-06 < 0.0005
+r=  100 quantile derivative max 0.10340760
+  contraction numeric errors -1.01e-05 -0.000122
+r= 1000 radial squared Gaussian cost 4.69739153e-08 < 5e-06
+r= 1000 quantile derivative max 0.03172617
+rare south derivative 0.555087705: uniform 1/sqrt(r) hemisphere bound fails globally
+correlated Gaussian shared triangular cost 3.432500000 <= 3.682285055
+phase mass 0.1 block 1 exit 0.000656681194 KL 0.000662687206 bound 0.149447092
+phase mass 0.1 block 2 exit 0.00197844246 KL 0.00201461735 bound 0.224170639
+phase mass 0.1 block 3 exit 0.0039746639 KL 0.00408364347 bound 0.298894185
+phase mass 0.1 block 6 exit 0.0141173037 KL 0.0148916816 bound 0.523064823
+phase mass 1e-08 block 1 exit 7.41020449e-11 KL 7.48474621e-11 bound 0.166763216
+phase mass 1e-08 block 2 exit 2.242165e-10 KL 2.28685968e-10 bound 0.250144824
+phase mass 1e-08 block 3 exit 4.52557865e-10 KL 4.65954588e-10 bound 0.333526432
+phase mass 1e-08 block 6 exit 1.63428428e-09 KL 1.72770923e-09 bound 0.583671256
+massless physical edge 0.0001, entropy rate bound 9.9994247e-09
+TE27 diagnostics PASS (finite controls, not a proof of physical gap)

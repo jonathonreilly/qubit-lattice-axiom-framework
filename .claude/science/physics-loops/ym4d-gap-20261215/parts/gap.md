@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T23:03:06Z
+lease_until: 2026-12-16T23:03:30Z
 
 ## State of attack
+
+**AR38.** A common first return sandwiches every leading charged loss between two nonnegative jump laws with coordinate error O((dχ²/Γ) log(eΓ/dχ)) for D/Γ small. A fixed relative violation forces a slow neutral direction. The logarithm is necessary for general reversible controls. The joint sign process converges at finitely many rescaled times along convergent rate subsequences. [artin38](../../../../../research/mass-gap/ym4d-20261215/followup/artin38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/artin38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ARTIN38.txt)
 
 **SU38 / DY38.** On every normalized slow input a bounded smoothed reading of disjoint rectangles is close to its flat value when the sum of squared short physical sides is small. At the CE37 crossing even fixed overlapping macroscopic rectangular networks lose their stationary variance. Separately, under open covariant buffered matching, an equal-time edge extends to arbitrary-time products of up to four scalar fields. The common hyperplane argument fails for five. [sums38](../../../../../research/mass-gap/ym4d-20261215/followup/sums38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/sums38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/SUMS38.txt) · [dynamics38](../../../../../research/mass-gap/ym4d-20261215/followup/dynamics38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/dynamics38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/DYNAMICS38.txt)
 
@@ -426,6 +428,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: AR38 (1)–(4) → bound a signed combination of the three actual cubic losses at their own scale or bound Γ directly. Test whether any obstruction persists on the matched local algebra. Nonnegative rates alone also occur with gapless neutral controls.
 
 - argued: SU38 (1)–(2a), DY38 (1)–(2) → match nonzero sharp-time scalar products to the same Wilson closure. Control normalized small outputs and exploit genuinely dense networks. The open one-time heat bound, matching and completeness must all be tested separately.
 

@@ -1,0 +1,15 @@
+memory free % 66
+load averages 2.84 2.67 2.44
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'SpinImpact.eliminate0to5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate6to11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate12to17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate18to23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate24to29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate30to35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate36to41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate42to47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate48to53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate54to59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate60to65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinImpact.eliminate66to71' depends on axioms: [propext, Classical.choice, Quot.sound]

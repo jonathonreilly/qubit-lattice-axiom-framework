@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead33
-lease_until: 2026-12-16T18:35:54Z
+lease_until: 2026-12-16T18:36:54Z
 
 ## State of attack
+
+**RP33.** Join oppositely oriented packet trees, correcting the base of reflected time-like plaquettes. With the AR30 Ward inputs the product of 2h centered radial marks on a common field has error at most C h 4^(−h) λ^(−ε) against matched independent Gaussian pairs for arbitrary integer lags and the stated spatial separation on each side. This now applies to the genuine reflected Gram entries. Match close partners first. Next control the operator norm over all product coefficients. Same-family only, no physical gap. [pairs33](../../../../../research/mass-gap/ym4d-20261215/followup/pairs33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/pairs33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PAIRS33.txt)
 
 **P33.** Under the earlier unseeded rectangle and Ward inputs, log Tr ℛ^u ≤ C n³ β^(−1/4) log^C(2β) on SH30’s even boxes. A common cutoff makes the linearized curvature exact on nine graphs. Controlling the inverse covariance on all nine together permits an entropy estimate with small smoothing cost. The coefficient improves, but the bound is still extensive and admits massless fields. Next keep earlier-tile conditioning through the time interval. Same-family only. [period33](../../../../../research/mass-gap/ym4d-20261215/followup/period33.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/period33.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD33.txt)
 

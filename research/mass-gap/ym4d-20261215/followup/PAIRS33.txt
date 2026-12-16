@@ -1,0 +1,2 @@
+Prefix and suffix checks completed for 12 small configurations.
+The interior connector and omitted plaquette conjugation both fail.

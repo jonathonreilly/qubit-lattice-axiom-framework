@@ -1,0 +1,5 @@
+CH29.7 direct word enumeration and noncommuting control passed
+CH29.2 all six-link derivative insertions and cubic-term control passed
+CH29.1 signed complex form, isometry and unnormalized control passed
+CH29.5 periodic lattice and near-sharp noncommuting field passed
+CH29.3 and §4 Haar bounds, Schur tail and eight flat characters passed

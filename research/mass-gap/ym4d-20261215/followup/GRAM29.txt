@@ -1,0 +1,4 @@
+Weighted gradient quadrature, degree majorant and two omitted-term controls passed.
+Tilted product projection and mixed-order expansion passed. Haar contraction rejected.
+Fractional cover n=4 through 23 passed, including periodic seams.
+Temporal innovation bounds passed. Missing prediction factor and ordinary windows detected.

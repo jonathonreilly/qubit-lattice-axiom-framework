@@ -1,0 +1,3 @@
+72 noncommuting contractions and alternating compressed traces
+exact local orbit comparisons including hard zeros 10080
+arbitrary small-top compression needs a denominator

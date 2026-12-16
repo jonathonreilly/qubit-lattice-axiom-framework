@@ -1,0 +1,3 @@
+nonempty unit 4-cube cycles, section equalities: 131071 31
+translated seam rectangles, shell negative control: 216 passed
+exact corner laws, linear and offset controls: 5 passed

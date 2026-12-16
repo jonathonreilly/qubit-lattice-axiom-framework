@@ -1,0 +1,4 @@
+shift comparisons 4845 flat-row defects 1237
+cofacial counts by base distance [3, 12, 3]
+parity refresh has positive cost covered by commuting terms True
+limiting lower coefficient 21.683396, refreshed upper fraction 0.583357

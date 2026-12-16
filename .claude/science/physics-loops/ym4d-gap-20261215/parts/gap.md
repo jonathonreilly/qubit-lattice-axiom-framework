@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead36
-lease_until: 2026-12-16T21:37:51Z
+lease_until: 2026-12-16T21:41:11Z
 
 ## State of attack
+
+**PB36, WS36 and WG36.** A weighted finite-box test for all slow vectors allows bad boundaries when actual exterior updates reach good ones at bounded Dirichlet cost. A Wilson winding trial rules out this test on the stated smaller boxes. Angular estimates control long path increments in the marked transfer norm. The two temporal staples sharpen the lower bound in AD36 (5) to a denominator (1+β)². Next attack the patch hypothesis at physical size and bound signed costs after nonlinear smearing. Same-family arguments only. No physical gap. [strip36](../../../../../research/mass-gap/ym4d-20261215/followup/strip36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/strip36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/STRIP36.txt) · [patch36](../../../../../research/mass-gap/ym4d-20261215/followup/patch36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/patch36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/PATCH36.txt) · [wedge36](../../../../../research/mass-gap/ym4d-20261215/followup/wedge36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/wedge36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/WEDGE36.txt)
 
 **TH36 and AD36.** Disjoint noisy time-zero records have a common Wilson inverse-form bound. A separate tuning with nonzero filtered norm yields log heat at least c L³ exp(−TE)/m and an overlapping polynomial test. In the stated very weak regime the actual Wilson Gaussian limit forces heat exponent at least three. Separately, a signed inverse step annihilates arbitrary complementary-link predictors and has a three-slice cost. Linear plaquette smearing with coefficient norm bounded below fails that cost for a(1+β)³→0. Next bound information for the calibrated strings, control the signed cost for better detectors and prove coverage. No unconditional physical edge or independent check. [theta36](../../../../../research/mass-gap/ym4d-20261215/followup/theta36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/theta36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/THETA36.txt) · [adjacent36](../../../../../research/mass-gap/ym4d-20261215/followup/adjacent36.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/adjacent36.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/ADJACENT36.txt)
 
@@ -393,6 +395,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: WeightedPatchTest given local gap probability PB36 (3) at physical size -> physical transfer bound via KT28. On smaller boxes WS36 supplies an obstruction. Check the neutral part separately.
+
 - argued: SharedNoisyEstimator and LocalInverseStep -> bounds (TH36.3), (AD36.4). Control the same physical information, the AD36 separating tests and the missing multitime span. The calibrations and approximation assumptions differ.
 
 - argued: ShrinkingVacuumWindow under GA30.5 and the two finite Wilson bounds -> unconditioned vacuum test via VM36 (6) or (9), plus a positive-probability preparation if the long heat stays bounded. The physical estimates remain open.
@@ -618,6 +622,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check TH36 (1)–(10) and AD36 (1)–(5) at 6aed0fb1ba6c72e8b3533cfbde46058a29c3c837, including the distinction between buffered and norm matching. The same-family read grants no standing.
 
 - Check VM36 (1)–(9) and PH36 §3 at d631cd2306b860f479a4cc472b719e8759c4a492 independently, particularly the shrinking window, common phase and the moving family of zeros.
 

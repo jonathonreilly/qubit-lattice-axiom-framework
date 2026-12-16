@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R23 virtual finite-tube reduction and actual normalized transfer obstructions
+
+[VT23](virtual23.md) identifies the actual virtual insertion with finite Wilson face tubes and proves common-period Schatten truncation of BOTH thermal and Perron tails at exponential box scales. [TC23](tensor23.md) bounds the Hellinger overlap of actual isotropic Wilson and bounded same-sign face-coupling masks by exp(-c sum alpha_f^2/(1+D)^2), with both normalized second-moment costs extensive; gives a conditional multiplicity contradiction with explicit unproved premises. [ALP23](alpoge23.md) tests square-root-depth spectral lifts, showing exponential signed/forward sampled coefficient costs but a deterministic endpoint-kernel escape. [AT23](audit23.md) builds a coupled compact gauge toron countermodel where connected cancellation survives a massless mode and records exact mixed-fugacity parity. [Check](virtual23.py) and [output](VIRTUAL23.txt). [Check](tensor23.py) and [output](TENSOR23.txt). [Check](alpoge23.py) and [output](ALPOGE23.txt). [Check](audit23.py) and [output](AUDIT23.txt).
+
 ## R23 actual contractible overlapping block limit and redundant face cost
 
 [CB23](cluster23.md) proves the actual fixed contractible block shifted rooted transfer converges in HS norm to a correlated Gaussian kernel with an explicit true top. Passing inhomogeneous references now retain an arbitrarily near-one fraction of full-strength spatial faces; an overlapping redundant missing face still has strictly positive per-step normalized chi-square cost even with all neighboring faces fully strong. [Check](cluster23.py) and [output](CLUSTER23.txt).

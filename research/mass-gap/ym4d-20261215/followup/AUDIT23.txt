@@ -1,0 +1,4 @@
+AT23 curl projection, integer-curl embedding controls and weighted flux bounds: pass
+AT23 finite shifted lattice Poisson ratio control: pass
+AT23 Villain mark/replication normalization and physical Gaussian scaling controls: pass
+AT23 even-lattice syndrome conjugation and odd-walk minimum: pass

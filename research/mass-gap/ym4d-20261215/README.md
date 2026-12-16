@@ -21,6 +21,8 @@ To rebuild the original nine-note brief from the maintained Markdown, use [brief
 
 ## Current lead result
 
+[VT23](followup/virtual23.md) identifies the actual virtual insertion with finite Wilson face tubes and proves common-period Schatten truncation of BOTH thermal and Perron tails at exponential box scales. [TC23](followup/tensor23.md) bounds the Hellinger overlap of actual isotropic Wilson and bounded same-sign face-coupling masks by exp(-c sum alpha_f^2/(1+D)^2), with both normalized second-moment costs extensive; gives a conditional multiplicity contradiction with explicit unproved premises. [ALP23](followup/alpoge23.md) tests square-root-depth spectral lifts, showing exponential signed/forward sampled coefficient costs but a deterministic endpoint-kernel escape. [AT23](followup/audit23.md) builds a coupled compact gauge toron countermodel where connected cancellation survives a massless mode and records exact mixed-fugacity parity.
+
 [CB23](followup/cluster23.md) proves the actual fixed contractible block shifted rooted transfer converges in HS norm to a correlated Gaussian kernel with an explicit true top. Passing inhomogeneous references now retain an arbitrarily near-one fraction of full-strength spatial faces; an overlapping redundant missing face still has strictly positive per-step normalized chi-square cost even with all neighboring faces fully strong.
 
 [R22 full integration and exact next estimates](followup/R22-REPLAY.md): 183 finite diagnostics, all 158 saved outputs matched; no proof verification. The matched continuum remains unsolved.

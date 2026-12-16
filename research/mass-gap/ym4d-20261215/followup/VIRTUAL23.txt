@@ -1,0 +1,3 @@
+adjacent cost and noncommuting tube/common-period Holder: pass
+scalar determinant finite-size n^-4 diagnostic: pass
+untamed curl divergence, tamed curl and massless zero-mode heat: pass

@@ -1,0 +1,4 @@
+TC23 weighted deterministic packed-link incidence: pass
+TC23 vMF radial/transverse lower Hessian and midpoint cost (finite quadrature): pass
+TC23 true normalized overlap chain, nonindependent exterior and failure control: pass
+TC23 exact Gaussian normalized divergence scale control: pass

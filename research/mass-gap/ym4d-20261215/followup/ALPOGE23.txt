@@ -1,0 +1,1 @@
+ALP23 polynomial, physical-pair lift, common-period covariance, tagged signed-history, endpoint-HS, massless controls passed.

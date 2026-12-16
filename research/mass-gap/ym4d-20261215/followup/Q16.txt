@@ -1,0 +1,1 @@
+passed 24 triples, worst old excess exponent 483/1000

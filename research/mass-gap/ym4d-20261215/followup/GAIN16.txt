@@ -1,0 +1,1 @@
+passed 861 shell checks, old squared excess 32768

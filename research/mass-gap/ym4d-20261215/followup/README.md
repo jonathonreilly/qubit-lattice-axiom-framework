@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Smooth residuals with a variable comparison radius
+
+A [variable-radius test](gain16.md) extends the second-norm estimate on mixed-difference weights beyond the old perimeter threshold. The [self-test](q16.md) gets $G/M$ at smaller radius under the indicated exponents $la\le1$. Both use [the perimeter input](plane16.md) and the passing seed. [Check](gain16.py) and [output](GAIN16.txt). [Check](q16.py) and [output](Q16.txt).
+
 ## An inverse-energy estimate outside the hypercubic scalar
 
 The [diagonal reflection argument](physical16.md) bounds the inverse first moment by $6800C$ for unit-bounded marks minus their signed-permutation average at width $w\le Ct$, $t=o(L)$, $L/n\to\infty$, on passing sequences. It compares local laws through a skew quotient. This excludes zero atoms in that sector while permitting gapless continua. [Check](physical16.py) and [output](PHYSICAL16.txt).

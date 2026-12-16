@@ -1,0 +1,4 @@
+Exact Haar adjoint character first/second/third moments 0,1,1; cosh spatial coefficient identity.
+Even-label kinetic asymptotic rates 4,12 and high-sector threshold verified at selected beta.
+Rational common-period transfer jet: top derivative zero and positive surviving excitation coefficient.
+Finite even-PW high-sector bound price at logarithmic beta and short aspect.

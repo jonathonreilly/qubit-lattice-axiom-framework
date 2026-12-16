@@ -1,0 +1,3 @@
+Winding half-error counting, including mixed-class ties: pass.
+Exact finite original-top and compressed-top trace comparisons: pass.
+Exponential spatial/temporal cutoff arithmetic and normalization guard: pass.

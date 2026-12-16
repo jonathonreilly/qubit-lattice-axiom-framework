@@ -1,0 +1,2 @@
+Degenerate Perron projection and exact pinched normalized trace checked.
+Zero true class with small decoded leakage and distinct moving top checked.

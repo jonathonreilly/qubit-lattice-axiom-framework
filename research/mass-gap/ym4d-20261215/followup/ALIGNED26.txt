@@ -1,0 +1,7 @@
+beta=100, log k=0.693, run=92, L=1288, message_eps=0.39063
+beta=100, log k=300, run=92, L=41032, message_eps=0.34207
+beta=1000, log k=0.693, run=112, L=2016, message_eps=0.24414
+beta=1000, log k=3e+03, run=112, L=486752, message_eps=0.12949
+beta=10000, log k=0.693, run=134, L=2948, message_eps=0.15259
+beta=10000, log k=3e+04, run=134, L=5802468, message_eps=0.13764
+AG26 convexity/marker constants, influence envelope and conditional mixture checks passed.

@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## R26 polynomial short-window entire-color erasure
+
+**R26 aligned-staple polynomial entire-color time window.** [AG26](aligned26.md) uses strong adjacent actual exterior staple alignment, convex cap coordinate Hessians and a W1 single-site influence contraction on each finite conditional line run, with arbitrary endpoint fields. Actual spatial/crossing marked norms suppress the whole rare bad-run union with one low-band energy price. Conditional on AB24/S19.3/AC24, replaces exponential TG25 horizon by O(log beta (log beta+log k)) for k erased links and all bounded physical energy vectors in true stationary path space. Requires a times beta log beta→0 for exponential spatial sizes; matching unproved. Does not control interacting cross-color angle; massless and correlated-label controls retained. Same-lineage only. [Check](aligned26.py) and [output](ALIGNED26.txt).
+
 ## R25 integrated handoff
 
 **R25 integrated handoff:** [Full replay and exact next obligations](R25-REPLAY.md): 225 finite diagnostics, all 200 saved outputs matched. New LP25 quantitative fixed-period reverse endpoint information + bounded heat sufficiency (both actual estimates open); TG25 whole-color subphysical time projection with improved exponent, CT25 local bit mismatch removal, DR25 own-decoded density, AS25 compact virtual activation bracket/localization, TP25/SP25 exact conditional persistent cells and symmetries. Priority actual reverse endpoint KL/heat, CT25 continuous rarity-weighted comparison and within-decoded stationary tail, collective cross-color projection angle, matched OS construction. No proof of physical gap, no independent/formal verification.

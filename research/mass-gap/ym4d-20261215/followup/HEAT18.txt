@@ -1,0 +1,9 @@
+folding marked/volume weight: 23/280
+connected exact swap sizes: [6, 6] nonexact sheet size: 16
+compression N, l, log union bound, coarse log bound: 64 1 -8.742504627972219 -2.90138771133189
+compression N, l, log union bound, coarse log bound: 1000 1 -5.993632432349754 -2.90138771133189
+compression N, l, log union bound, coarse log bound: 100000 34 -172.04836007109674 -134.9013877113319
+rare-state joint L1: 3.803960161560398e-08 normalized excess: 0.9509900499
+charged ratio s**u: 1e-05 neutral excess: 0.9509900499
+charged ratio s**u: 0.9509900499 neutral excess: 0.9509900499
+massless even two-quanta lower excess: 0.5334880910911033

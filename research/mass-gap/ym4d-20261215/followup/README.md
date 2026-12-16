@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Joint sparse-face moments and exact common-adjoint parity transport
+
+The [joint sparse-face estimate](heat18.md) uses four successive positive trace Holder replications to bound arbitrary joint Wilson action tails, including electric-twisted weights. The resulting exact common-adjoint twin swap gives exponential decay of the integrated parity-code dependence with separation or nontrivial cohomology area, and a MAP decoder bound for the electric twist given the whole adjoint record. It sharpens the compression deletion error to at most $3\exp(-\beta\lceil k/3\rceil/8)$ for $k=\lfloor3N e^{-\beta/4}\rfloor+1$ at sufficiently large coupling. Rare-state and massless controls show that this does not control the remaining neutral adjoint heat. [Check](heat18.py) and [output](HEAT18.txt).
+
 ## Actual Wilson susceptibility saturation in log-coupling windows
 
 The [susceptibility argument](coarse18.md) proves coordinatewise monotonicity of the cube-action Fourier covariance using the ordinary transfer. Local Gaussian moments and the exact Wilson differentiation identity give convergence of susceptibility to $9/2$ in growing, and suitable shrinking, log-coupling windows. On that set of couplings every central-limit-normalized linear four-dimensional action smear at diverging $n=o(L)$ has contact-only limiting covariance. Massless and rare constant-mode controls pass. This excludes that normalization as a nontrivial reflected witness there, not other renormalizations or exceptional tuning. [Check](coarse18.py) and [output](COARSE18.txt).

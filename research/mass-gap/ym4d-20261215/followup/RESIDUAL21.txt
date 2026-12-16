@@ -1,0 +1,2 @@
+LG21.1–2 boundary influence, exact preferred chain and pointwise log lower envelope: pass
+LG21.7 exact Gaussian determinant and growing-box tiny local coefficient / true-heat countercontrol: pass

@@ -1,0 +1,1 @@
+RL21 exact flat projection normalization, nonuniform partial-bit PSD blocks, joint face/cube fold count, local lifted marginal and independent-replica chi-square/PSD insertion: pass

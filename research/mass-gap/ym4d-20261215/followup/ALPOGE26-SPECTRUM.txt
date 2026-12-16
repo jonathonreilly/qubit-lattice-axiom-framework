@@ -1,0 +1,3 @@
+polynomial exact-spectrum matrix dimension 300, nonzero rank 14, max eig discrepancy 1.74e-16
+r_p=0.071889400922; one-link actual fundamental ratio ~0.074720322597; illustrative finite sandwich=[0.033301382488,0.107889400922]
+AL26S diagnostics: PASS (finite toy; not physical Wilson cube)

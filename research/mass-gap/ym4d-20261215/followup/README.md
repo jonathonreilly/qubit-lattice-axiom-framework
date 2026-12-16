@@ -2,6 +2,10 @@
 
 All results are exploratory in the sense of [the research record](../README.md). No study here proves the continuum gap. No independent review, formal verification or priority is claimed. Lead and parallel authors are from one OpenAI Codex investigation. The notes are separate attempts with local notation and explicit premises. All require independent analytic review.
 
+## Magnetic Fourier-cost obstruction and signed-fold countermodel (R21)
+
+[magnetic21.md](magnetic21.md) extends the actual adjoint local repair to the sampled-bit decoder and proves contrast of any exact-shift-invariant conditional face-bit function across a synthetic nonzero closed shift ≤2 tanh(β)^(n²) times its actual expected Fourier ℓ¹ norm. The nonlinear decoder succeeds with probability 1−o(1), so its cost diverges superexponentially for n=e^(cβ+o(β)), c>1; bounded-positive Fourier selectors cannot recover both laws, including by uncharged replication. [audit21.md](audit21.md) constructs a strictly positive finite sign-group convolution with spatial multiplication, simple top and exact all-history signed cost at least as strong as D19.2, yet order-one hard/soft normalized heat discrepancy; this is not microscopic Wilson. Same-lineage review only. [Check](magnetic21.py) and [output](MAGNETIC21.txt). [Check](audit21.py) and [output](AUDIT21.txt).
+
 ## Independent-replica softened parity law sharpening (R20)
 
 [replica20.md](replica20.md) executes the immediately preceding two-independent-period test: an exact chi-square overlap identity and positive equal-kinetic-charge tensor insertion, common-period Hölder and colored Eulerian union counting yield W1_Ham ≤ C N t² max(η,t)² for thermal versus actual Perron parity laws. This uniformly recovers the stronger hard-end order in η≤t. Same-lineage checked; direct scalar pressure normalization still gives a better scalar heat bound than integrating these transport estimates. [Check](replica20.py) and [output](REPLICA20.txt).

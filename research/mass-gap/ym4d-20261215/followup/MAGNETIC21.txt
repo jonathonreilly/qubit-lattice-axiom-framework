@@ -1,0 +1,2 @@
+Spatial dual line translates, exact differences, sharp plane char and n=2 exhaustive area bound: pass.
+Exact conditional product-character attenuation and independent-copy cost: pass.

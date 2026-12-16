@@ -1,0 +1,2 @@
+AU21 exact group Fourier positivity, arbitrary short signed histories and strict pin: pass
+AU21 actual top-normalized heat crossover, trivial slow factor: pass

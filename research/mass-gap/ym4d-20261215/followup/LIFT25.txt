@@ -1,0 +1,17 @@
+m 2 trace 0.762428925499 E W^2 1.0 E F 0.762428925499 relative-var W 0.72028844 relative-var F 0.132924004
+   true c1/c0 0.1296 certificate bound 0.220607944
+m 3 trace 0.650099851462 E W^2 1.0 E F 0.650099851462 relative-var W 1.366136889 relative-var F 0.201558164
+   true c1/c0 0.1296 certificate bound 0.199570331
+m 4 trace 0.561686476336 E W^2 1.0 E F 0.561686476336 relative-var W 2.169655516 relative-var F 0.295142936
+   true c1/c0 0.1296 certificate bound 0.188666864
+unequal arc: e 0.1 one contribution to E W² 11.083318
+unequal arc: e 0.01 one contribution to E W² 1415.038944
+unequal arc: e 0.001 one contribution to E W² 144655.52341
+unequal arc: e 0.0001 one contribution to E W² 14497131.92913
+margin power: B 2 m 9 relative tolerance 9.0075e-05
+margin power: B 5 m 12 relative tolerance 2.33806e-05
+margin power: B 10 m 13 relative tolerance 1.51389e-05
+massless L 10 omega 0.628318531 fixed-time purity 0.304216193 fixed-aspect purity 0.996272076
+massless L 100 omega 0.062831853 fixed-time purity 0.031405595 fixed-aspect purity 0.996272076
+massless L 1000 omega 0.006283185 fixed-time purity 0.003141582 fixed-aspect purity 0.996272076
+sech bounded relative stability and covariance target control pass

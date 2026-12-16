@@ -1,0 +1,8 @@
+quaternion anchor completion: both orientations pass
+sharp overlap attained; arbitrary finite ratios satisfy it
+correlated finite rows: exact projection, marked costs, min-overlap and relative shell classifier pass
+physical-lag smoothing inequalities pass for even and odd periods
+massless control n=10: physical E=0.0999995833, conditional error upper=0.003
+massless control n=100: physical E=0.01, conditional error upper=5e-06
+massless control n=1000: physical E=0.001, conditional error upper=7e-09
+massless control n=10000: physical E=0.0001, conditional error upper=1e-11

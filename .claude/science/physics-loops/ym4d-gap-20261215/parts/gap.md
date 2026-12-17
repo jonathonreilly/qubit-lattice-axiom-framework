@@ -3,6 +3,8 @@ lease_until: 2026-12-17T04:23:00Z
 
 ## State of attack
 
+**TS43 and OD43.** Two spatial slopes and whole-row reflection give a conditional bound T^(−2/15+o(1)) on the low spectral weight integrated against min(Tx,1), T=L/(1+log Z₂ᵤ). An exactly static label still evades every change test. Separately the Wilson derivative of the next prediction has an upper price after every wait, with sublinear dependence on the number of links for bounded inputs at controlled loss. A changed spatial weight obstructs a uniform one-link improvement over that larger class. [tensor43.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor43.md) · [tensor43.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor43.py) · [TENSOR43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR43.txt) · [outside43.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside43.md) · [outside43.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside43.py) · [OUTSIDE43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE43.txt)
+
 **LF43 and AC43.** A full fixed-aspect collision with −log at most 1/4096 would propagate an explicit bound on every larger cube at the same coupling. A bounded mean of common spatial shifts on one short circle can then pay for the original short heat. Separately, selection of a common change on an entire block of reflected time rows weakens the long return test when the long heat grows. Neither Wilson input is proved at an interacting matching. [lift43.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift43.md) · [lift43.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift43.py) · [LIFT43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT43.txt) · [critic43.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic43.md) · [critic43.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic43.py) · [CRITIC43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC43.txt)
 
 **CE43.** On the true stationary transfer the low-energy weight tested with min(1,Lx)² is bounded by a constant times Zₙ⁄₂² [E² + (1 + log L)³/L²] for fixed physical support. On any positively matched total bounded family, liminf Zₙ⁄₂ < 2 would suffice for vacuum simplicity without a short heat assumption. A separate short heat would still be needed here for the positive edge. Neither bound has been obtained at the interacting matching. [cone43.md](../../../../../research/mass-gap/ym4d-20261215/followup/cone43.md) · [cone43.py](../../../../../research/mass-gap/ym4d-20261215/followup/cone43.py) · [CONE43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONE43.txt)
@@ -525,6 +527,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: TS43 (8) and OD43 (1), (1a), (4)–(6) → bound the original undifferenced pair or prove a derivative lower response on the actual Wilson law. Preserve all rare transitions.
+
 - argued: LF43 (1)–(5) and AC43 (1)–(6) → obtain the short shift lower bound and a compatible collision on one tuning, or prove decay of the long original pair at the AC43 costs. Rule out trivial matching separately.
 
 - argued: CE43 (1) on the GA30 and DT40 transfer inputs → vacuum simplicity for total matched bounded words if the full long heat has liminf below two. Prove this heat test or exclude the remaining o(1/L) weight. No positive edge from CE43 alone.
@@ -878,6 +882,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently challenge the sloping projection counts, whole-row conditioning and high-band filter of TS43, and the conditioning, equatorial Laplace estimates and all-wait sharpness of OD43.
 
 - Independently test the triangular closure and all four pressure slopes in LF43 and the deterministic selector in AC43 before using these arguments.
 

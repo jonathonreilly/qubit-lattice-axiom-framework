@@ -1,0 +1,12 @@
+exhaustive m=3 M=7 D=2: 16384
+one level m, K1, K2: 17 1 9
+one level m, K1, K2: 257 1 129
+one level m, K1, K2: 1025 1 513
+weighted toy entropy 1.739643, divergence 6.578123, E K 217/243 217/243
+entropy, selected, high band, L threshold: 2/5 1/10 1/10 1/11
+copied telegraph m=2^8, sqrt(m) Pr(active)=2.641027
+copied telegraph m=2^16, sqrt(m) Pr(active)=22.073037
+copied telegraph m=2^32, sqrt(m) Pr(active)=2889.025383
+static count 0, two-level collision bounds OK
+trimmed run groups, max signed reuse: 173 2
+refined moving band 2/15, L threshold 2/17

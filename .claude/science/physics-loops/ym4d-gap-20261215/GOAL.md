@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TS43 makes a copied change costly in two different spatial projections on the same data. Try conditional versions with a common threshold and prove an upper heat or a genuine long-pair loss. OD43 shows why a matching lower derivative estimate must use the actual spatial law. Abandon a general one-link improvement if its hypotheses include the constructed second well.
+
 17 December 2026 UTC. First try to lower-bound the common shift mean at the original short period and to pass the fixed-aspect test. A fixed physical seed would suffice for the edge itself, but has no evident surviving local state. Abandon a full seed on a particular tuning if winding directions make the threshold fail there. Retain the centered-pair route with the measured long heat.
 
 17 December 2026 UTC. CE43 combines a positive first spectral difference from an eighth-order stencil with growing differences to control the modes missed by spatial averaging. Seek a strict long threshold without presupposing the vacuum. If a slow level at energy o(1/L) is visible, test the sector and the original late pair before any physical conclusion.

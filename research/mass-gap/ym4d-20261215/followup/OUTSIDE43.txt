@@ -1,0 +1,10 @@
+q=0.063128059 S-4=0.007972954 isolated maxima=2 derivative price=3/2
+plaquette quadrature beta, log(loss), derivative²/(beta loss), finer-grid changes
+ 40   -2.35147   0.14773 2.4e-05 5.1e-06
+100   -9.45207   0.18701 7.7e-05 1.6e-05
+300  -36.07621   0.22267 0.00028 6.1e-05
+700  -91.19878   0.23622 0.00067 0.00016
+ambient low/high matrix split ok
+shifted crossing and two-step moments ok
+unit-increment ratios, late massive / soft / tiny static
+0.36787944 0.99999000 1.00000000

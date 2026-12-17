@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**DF44.** On SW44 and its Wilson inputs, the entire localized three-color six-component curvature distribution at spacing $1/r$ converges in first Wasserstein distance on $H^{-s}(\mathbb T^4)$, $s>2$. The expected exterior-conditional distance is at most $C_{\chi,s} D^{-2}$ in upper limit, for a fixed list with actual common-root paths. Dyadic random signs sum all high frequencies. A parity decomposition implements the sign and base shift for reflection of time faces. [distribution44.md](../../../../../research/mass-gap/ym4d-20261215/followup/distribution44.md)
+
 **SW44.** For any fixed list of the moving arrays in EH44, the expected first Wasserstein distance of the list conditioned on the actual remote exterior to its Gaussian comparison is at most $C_k D^{-2}$ in cutoff upper limit. This includes singular comparison covariances. The local score is uniform over exterior-dependent Lipschitz tests after smoothing, including arbitrary finite selection. Absolute first moments converge unconditionally. [shellcritic44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shellcritic44.md)
 
 **EH44.** On the indicated local inputs, for each fixed $0<\delta<1/100$, $\lambda=\sqrt\beta$ large, every integer $1\le u\le\lambda^{37/36-\delta}$ and even $n\ge K_\delta u$, $\log Z^0_{2u}(n)\ge c_\delta(n/u)^3$. This contradicts GA30.5 at logarithmic periods in reach. For dyadic spacings $1/r$ in that range with $r,n/r\to\infty$, a centered bounded radial probe has limiting return $\sim A T^{-8}$ and fixed-increment ratio tending to one after **every** diverging wait. Even a small-box neutral seed $\le5\cdot10^{-5}$ at $s/4$ is excluded uniformly for $8\mid s$, $16\le s\le B\lambda^{37/36-\delta}$ for any fixed $B$. No edge conclusion at the positive MC35 crossing. [exterior44.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.md) · [exterior44.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.py) · [EXTERIOR44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR44.txt)
@@ -569,6 +571,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: DF44 → Determine the zero-energy projection and arbitrarily late ratios on the **whole** observed bounded local functional class under the same marking and rate assumptions. Track exactly which additional lattice states the approximation can miss.
+
 - argued: SW44 → Control the dependence on dimension and separation before growing the array. Test whether one can bound the second moment conditionally without losing the first-moment scale.
 
 - argued: EH44 → At the actual stationary positive crossing, prove or disprove $\log Z^0_{2u}\le L^{\xi+o(1)}$ for some $\xi<1$ at $2u/m\sim C\log L$. Try to close the local moving-frame loss $\lambda^{-1}(r/M)^3\sqrt M$ beyond this window. Keep a total matched system, charged survival and exclusion of all zero modes as separate obligations.
@@ -964,6 +968,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Try to break the countable frequency tail or the passage of joint, reflected time-component probes through a common gauge frame.
 
 - Check selector uniformity in the compact score proof and seek hidden rare fluctuations which defeat second-moment control.
 

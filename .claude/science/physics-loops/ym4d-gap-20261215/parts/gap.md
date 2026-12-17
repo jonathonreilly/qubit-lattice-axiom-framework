@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**RT54.** The positive convolution square root of the SU(2) kinetic density removes every crossing on a forest at unit mass, preserving the actual invariant pair and positivity. This avoids the exponential price of the Gaussian rank-one term. Higher powers need fresh conditional gauge averages. A cycle with the same kinetic density has a matched gap one but a vanishing held-label test. The coupled end weights and the fresh walk remain essential. [root54.md](../../../../../research/mass-gap/ym4d-20261215/followup/root54.md) · [root54.py](../../../../../research/mass-gap/ym4d-20261215/followup/root54.py) · [ROOT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROOT54.txt)
+
 **HD54 (6).** At $M=16p$ the full earlier excited heat $S(8p)\le5$ and the squared filter at $z=2/5$ at most seven suffice for the $1/44$ seed. This charges each spectral level at its own weight. The massless zero-momentum oscillator fails the budget at every allowed shift. ET54 (3) specifies cylinder support explicitly. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
 
 **TN54.** Conditioning on a forest of Gaussian directions loses no joint invariant pair information. A geometric walk tests relative loss after every wait. Keeping just one rank-one replacement costs $\exp[-\Theta(|F|/\beta)]$ even in the variational comparison, so that uncorrected lower cannot suffice on a full large tree. The positive expansion retains only $O(|F|/\beta)$ active tree crossings on average. The relative lower on surviving covariance is open. [tensor54.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.md) · [tensor54.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.py) · [TENSOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR54.txt)
@@ -820,6 +822,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Lower-bound the true fresh walk loss in RT54 (5) on surviving low-momentum probes under the geometric physical clock of TN54. Quantify the loss from the conditional gauge update as well as the held walk, with the original Perron weight and total matching.
+
+- argued: RT54 (1)–(5), Hartman and Kent divisibility rederived here at the required multipliers, with the exact unit-mass forest disintegration, higher powers and the gapped cycle counterexample to necessity of the held test.
 
 - open: Prove the earlier heat and filtered trace bounds after HD54 (6) with the actual Wilson vacuum on the same cube. Test a massless and a lone collapsing mode for any proposed estimator.
 

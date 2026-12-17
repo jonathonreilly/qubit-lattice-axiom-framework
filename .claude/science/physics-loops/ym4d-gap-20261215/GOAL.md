@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Prefer the exact midpoint of RT54 when removing a forest. Use the chord walk including fresh gauge averages. Keeping only the held walk can erase the entire physical rate even when the true gap is one. Try to control both contributions on the ordinary stationary cubic Wilson limit.
+
 17 December 2026 UTC. Use the whole weighted spectral sum in HD54 (6) instead of first excluding all levels with a hard threshold. Apply the thermal mixture at the specified periods and test the centered kernel before any large-volume extrapolation.
 
 17 December 2026 UTC. TN54 (6a) excludes paying for just the one rank-one term over a large forest. Try the whole positive expansion, or a different exact positive factorization of the Wilson kernel. Keep the distinction between holding a shared label fixed and redrawing it, including for very small surviving signals.

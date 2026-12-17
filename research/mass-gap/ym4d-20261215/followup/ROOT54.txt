@@ -1,0 +1,9 @@
+triangle invariant masses equal, incorrect row rejected
+fresh and held nonconstant eigenvalues 800/5609 3500/5561
+beta 1.0 sampled convolution max error below 1e-9
+beta 3.0 sampled convolution max error below 1e-9
+beta 6.0 sampled convolution max error below 1e-9
+cycle 10 fresh held static 0.5126015 0.0913235 0.0913235
+cycle 100 fresh held static 0.501251 0.0099015 0.0099015
+cycle 1000 fresh held static 0.500125 0.000999 0.000999
+cycle 10000 fresh held static 0.5000125 0.0001 0.0001

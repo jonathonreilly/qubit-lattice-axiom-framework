@@ -1,0 +1,2 @@
+zero sum, private vs reused 16/41 24/41
+adaptive edges, sides 4 to 14: stride 4 passes, stride 2 fails

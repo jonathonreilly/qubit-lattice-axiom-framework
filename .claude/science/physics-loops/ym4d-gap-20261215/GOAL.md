@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use actual mass-gap proofs on main and at f469b373 for comparison. They already contain a periodic thick-measurement threshold. The new stationary comparison and necessary bounded witness are separate gains. The unsmoothed signal's mismatch with logarithmic running at equal resolution prevents combining the calibrations without further work. The physical mass gap remains open.
+
 17 December 2026 UTC. Use the original source proofs on main and the current hard-route branch. The subcubic periodic criterion already exists there. Target the pressure itself at its own parameters, or the stricter common seed on the chosen cubes. The new stationary comparison has different input and volume quantifiers. Treat the two criteria separately.
 
 17 December 2026 UTC. Apply the Gaussian comparison to the actual raw time transfer via two independent completions at its middle variable. Price the entire path by entropy with both endpoint charges retained. Common information must be computed under the path tilt. A comparison with a different stationary schedule needs new matching.

@@ -1,0 +1,6 @@
+scalar derivative evaluations 1683
+partition bounds through order 36
+h exponent, rank exponent, controlled time multiplier exponent 0 1 1
+h exponent, rank exponent, controlled time multiplier exponent 1/4 3/4 3/2
+h exponent, rank exponent, controlled time multiplier exponent 7/8 1/8 11/4
+h exponent, rank exponent, controlled time multiplier exponent 1 0 3

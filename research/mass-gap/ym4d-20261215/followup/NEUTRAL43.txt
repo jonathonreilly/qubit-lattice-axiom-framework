@@ -1,0 +1,13 @@
+dyadic support witnesses 1357503 interpolation edge cases 5914
+power 2 order two paired price 76/9
+power 4 order two paired price 176
+power 6 order two paired price 972
+oriented plaquette identities 204 missing transports caught 204
+cosine degree 8 minimum squared norm on quadrature grid 0.426274
+cosine degree 27 minimum squared norm on quadrature grid 0.404592
+cosine degree 64 minimum squared norm on quadrature grid 0.398536
+rank exponent 1/32 tent, bulk, rotation, projection -1/8 -5/8 -15/32 -1/32
+rank exponent 27/160 tent, bulk, rotation, projection -1/10 -1/10 -53/160 -1/32
+circle partial heats 16 1.386319 4.044908
+circle partial heats 256 1.386319 14.679631
+circle partial heats 4096 1.386319 57.218523

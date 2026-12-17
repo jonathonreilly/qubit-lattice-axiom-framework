@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**TR44 and VC44.** With maximum charged loss D small relative to neutral loss Γ, the list of N consecutive center label displacements on returns to one common set differs from the independent product law by at most C N(D/Γ)² in total variation. The same set works on every slower character subgroup, with its own D. This gives a slow-clock path limit, including the random times of return. Hidden neutral modes can escape every sign observation. Separately, aligning the initial axis with a transverse winding improves the three VT44 exponents to C[β+n² log(2 min(n,√β))]. [tensor44.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor44.md) · [tensor44.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor44.py) · [TENSOR44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR44.txt) · [vortexcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/vortexcheck44.md) · [vortexcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/vortexcheck44.py) · [VORTEXCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VORTEXCHECK44.txt)
+
 **RO44.** On the stated local Maxwell inputs, rotating one direction on a slab with positive mean squared amplitude costs at least c θ²(nℓ+βn/ℓ) in summed relative entropy for the two signs, with the stated derivative restriction. At n≳√β and θ√β bounded below, full-law total variation cannot vanish for both signs, whatever the slab thickness. The proof keeps the adjacent-layer covariance, the gradient score and the Jacobian. The angular marginal and the neutral energy at physical size remain open. OT44 §5 now explicitly states the direction of its mean action bound. [rotation44.md](../../../../../research/mass-gap/ym4d-20261215/followup/rotation44.md) · [rotation44.py](../../../../../research/mass-gap/ym4d-20261215/followup/rotation44.py) · [ROTATION44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROTATION44.txt) · [outside44.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.md)
 
 **VT44 and OT44.** For n≥√β the single twist ratio, stationary endpoint overlap and loss of every charged state over B comparable with √β steps are at least c exp(−C n² log(2β)) on the ordinary isotropic Wilson law. The proof moves both normal directions, retaining the controlling transports on reserved paths. The negative log affinity on full trajectories for this profile is at least c n² log β. A wider obstruction applies to comparisons leaving whole planes unread. These prices remain compatible with TH44. No neutral or physical gap follows. [vortex44.md](../../../../../research/mass-gap/ym4d-20261215/followup/vortex44.md) · [vortex44.py](../../../../../research/mass-gap/ym4d-20261215/followup/vortex44.py) · [VORTEX44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VORTEX44.txt) · [outside44.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.md) · [outside44.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.py) · [OUTSIDE44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE44.txt)
@@ -553,6 +555,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: TR44 and VC44 → test the sign reduction at deterministic observation times and control the neutral low spectrum directly. The refined twist bounds still pay area on large boxes.
+
 - argued: RO44 → estimate the marginalized angular displacement or vary more directions and pay the determinant. Do not extrapolate the NT43 small-box argument by refining its positive-mass full-law comparison alone.
 
 - argued: VT44 and OT44 → estimate the discrepancy after projecting to the two endpoints, or compare by maps reading most planes. A full-path cost bound of the same order cannot contradict TH44.
@@ -932,6 +936,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Assess the invariant harmonic extension and inverse clock in TR44 §§2–4, and the first-tree initialization, transverse cuts and moment bounds of VC44 §§2–3, independently.
 
 - Test RO44 (3)–(12) against T17.4, especially arbitrary adaptive selection, the projected mixed plaquette sign and the order of the fixed-cube and cutoff limits.
 

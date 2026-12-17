@@ -1,0 +1,2 @@
+axis loss 196/625 bound 112/125 smaller-axis control 64/25
+wrapped edges 8 tree links 6 inverse exact, reversed-side control failed as intended

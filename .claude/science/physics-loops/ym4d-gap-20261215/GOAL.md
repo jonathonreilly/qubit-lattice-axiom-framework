@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A common set now controls the whole record of consecutive returns, but a slower independent neutral mode can leave every sign statistic unchanged. Test the actual neutral fluctuations and their visibility on scaled supports.
+
 17 December 2026 UTC. The two-layer lower bound rules out an extension of NT43 through the same full-law closeness estimate in its stated class at n of order √β or larger. A different marginal comparison or a compensated change of more link directions is needed.
 
 17 December 2026 UTC. VT44 and OT44 narrow the twist comparison. On large cubes the present full-trajectory argument has the correct logarithmic order for its prescribed transformation. The unresolved price is after the interior variables are eliminated. Revisit the trajectory approach if most planes can be read without losing control of the Jacobian.

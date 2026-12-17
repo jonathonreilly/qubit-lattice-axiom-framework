@@ -1,0 +1,5 @@
+r 1/16 TV2/r^2 1/2 TV8/r^2 9754595649/2147483648
+r 1/64 TV2/r^2 1/2 TV8/r^2 97816609908091/17592186044416
+r 1/256 TV2/r^2 1/2 TV8/r^2 53063525934904959/9007199254740992
+hidden loss 1/2 all 32 record probabilities unchanged
+hidden loss 1/131072 all 32 record probabilities unchanged

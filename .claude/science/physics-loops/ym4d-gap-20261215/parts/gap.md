@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead40
-lease_until: 2026-12-17T01:40:02Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead41
+lease_until: 2026-12-17T02:22:00Z
 
 ## State of attack
+
+**TB41.** Under the stated Wilson estimates, arbitrary deterministic weights bounded by l⁻² on a side-l dyadic cell give a uniformly bounded second moment for the transported curvature at m^(6/5+δ) ≤ √β ≤ m⁹. This uses the actual marked row kernel. The crude divergence bound on a row fails the power test. [tree41.md](../../../../../research/mass-gap/ym4d-20261215/followup/tree41.md) · [tree41.py](../../../../../research/mass-gap/ym4d-20261215/followup/tree41.py) · [TREE41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TREE41.txt)
 
 **Round 40 handoff.** The high-β local-state argument is a conditional massless comparison even for arbitrary bounded localized words. It is separate from the sharper unsmoothed first-crossing bound in CR40 and from the conditional tensor and pressure tests. Sources40 collects dependencies, adverse evidence, primary passages and the seventeen reproduced diagnostics. No interacting construction, independent review or solution. [sources40.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources40.md)
 
@@ -478,6 +480,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TB41 (1)–(4) → bound the entire central chart using a gauge averaged over shifted dyadic trees. Check the cutoff under all exterior laws and the nonlinear curl cost independently. Still require one loss over a fixed physical interval after arbitrarily long waits on the matched vacuum complement.
 
 - open: Audit LC40 and LV40 from the original law before relying on the local-state exclusion. In parallel attack the smallest-seam residual of CR40 with another localized score, test the actual unsmoothed crossing, and seek a nontrivial matched trajectory outside the massless window. Require one common loss over a fixed physical interval on the full complement, including all waited signals, with separate control of the invariant space.
 

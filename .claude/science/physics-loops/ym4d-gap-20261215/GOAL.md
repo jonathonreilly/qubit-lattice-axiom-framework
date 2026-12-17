@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead40
-lease_until: 2026-12-17T01:40:02Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead41
+lease_until: 2026-12-17T02:22:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. At b6d4a836 the admissible path test reached lower coupling than the full local vacuum analysis. Compare whole local records using a shifted average of frames and second moments on individual tree cells. A large coherent gauge rotation or an uncontrolled product after a change of frame would stop this argument. In parallel attack true heat and pressure on thin rectangles, conditional sign histories, the unsmoothed crossing and adaptive scores. The main rules remain at 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Launcher model and effort unconfirmed, dispatch and relay only. Lead41 and all fresh researchers explicitly selected OpenAI GPT-6.3 Astra at max. No independent or formal standing.
 
 17 December 2026 UTC, following LC40 and LV40. Conditional on the preceding Wilson arguments, the local theory on the noisy trajectory has the invariant Maxwell comparison even for bounded local words outside the original packet algebra. The positive edge fails in that window for every nontrivial such system. Challenge the whole argument from the ordinary Wilson law, then seek another nontrivial matched trajectory. The unsmoothed crossing itself is still below both the chart comparison and the narrower path test. A positive result must bound every direction orthogonal to the vacuum with one rate.
 

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:23:00Z
 
 ## State of attack
 
+**TC48.** A terminal observation interval of order $\log(\beta N)/N$ can be deleted with uniformly bounded cost on both tilted entropy laws and a vanishing relative cost in the vector test. The loss-weighted Gaussian noise has an exact radial identity. An aligned sign fails a larger-interval generalization. The interior price is open. Same-family, uncertified sign quadrature. [tscritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/tscritic48.md) · [tscritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/tscritic48.py) · [TSCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TSCRITIC48.txt)
+
 **LC48.** With $D=H_j-H_{2j}$ the signed LT48 upper would force $1-r^j\gtrsim t^2 D\gtrsim t^2Y$, including moving thresholds with LT48's extra premises. A distinct two-circle target suffices with finer additive precision. A three-state positive semigroup checks the role of the half-period ratio. The actual Wilson upper remains open. [liftcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/liftcritic48.md) · [liftcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/liftcritic48.py) · [LIFTCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTCRITIC48.txt)
 
 **MP48.** Assuming only PC46 (2), bounded heat at one fixed physical size with the specified margins, the entire bounded local ball has uniform spatial continuity after any positive buffer and polynomial approximation ranks. The signed packing keeps the two gaps and the tangential seam. The fixed-volume test alone admits the massless gas. Obtain it at MC35 and separately test the original growing volume. No independent review. [match48.md](../../../../../research/mass-gap/ym4d-20261215/followup/match48.md) · [match48.py](../../../../../research/mass-gap/ym4d-20261215/followup/match48.py) · [MATCH48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH48.txt)
@@ -688,6 +690,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TC48 → control the loss-weighted radial noise or posterior covariance on the interior precision range, including arbitrarily weak signals.
 
 - argued: LC48 → test $q(t^2)$ against the calibrated signed or pair-only thresholds. Account for opposite half-period factors and any invisible eigenstates in the reserve.
 

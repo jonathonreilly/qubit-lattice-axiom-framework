@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Keep the latent pair fixed in the endpoint integration by parts. A coherent-sign comparison limits uniform extension of the terminal interval without a Wilson-specific estimate.
+
 17 December 2026 UTC. Price the unmarked signs by the loss of heat across a period. Compare the signed three-circle test with the two-circle version at its finer additive tolerance. Retain the half-period correction in the stress case.
 
 17 December 2026 UTC. Pack the signed reflected pair and vary two gaps separately before undoing transverse shifts. Use the resulting continuity and approximation ranks for positive-time coverage. The required one-size heat upper remains open.

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T03:55:00Z
 
 ## State of attack
 
+**QB42.** A single public threshold and exact dyadic spacings gain a factor log log T over the critical scale T = L/A, A = 1 + log Z₂ᵤ. A fixed surviving centered low-band weight forces Z at L/2 minus one to be at least exp[−O(A/log log T)]. In particular polynomial-in-log L short heat itself and long heat tending to one would give simplicity and the TR42 edge on a total matched construction. The needed Wilson heat bounds remain open. [quant42.md](../../../../../research/mass-gap/ym4d-20261215/followup/quant42.md) · [quant42.py](../../../../../research/mass-gap/ym4d-20261215/followup/quant42.py) · [QUANT42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/QUANT42.txt)
+
 **BF42.** A true binary threshold, alternating row orientations and a transverse reflection sharpen PL42. With A = 1 + log Z₂ᵤ = o(L) at length C log L, every tested low band concentrates strictly below ε A/L for every ε > 0, even at exponent one. A bounded later heat by length O(L/√A) when log L = O(L/A), together with limsup Z at L/2 below two, would also eliminate all extra vacua on a total matched system. No Wilson heat upper bound at an interacting matching is asserted. [freeze42.md](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.md) · [freeze42.py](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.py) · [FREEZE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FREEZE42.txt)
 
 **PL42.** A finite Wilson bound controls a time difference against every bounded reading of a distant transverse slab. Site reflection extends the limiting prediction to the opposite half at all times. Under TR42’s short heat on the original side, one sparse line mean recovers the low band in mean square. With A = 1 + log Z₂ᵤ = o(L) at length C log L the band is tight in energy units A/L, including A = L^(1+o(1)). Later heats can shrink this scale further. The proof retains a possible static sector, and a growing multiplicity can arrest the improvement. [plane42.md](../../../../../research/mass-gap/ym4d-20261215/followup/plane42.md) · [plane42.py](../../../../../research/mass-gap/ym4d-20261215/followup/plane42.py) · [PLANE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PLANE42.txt)
@@ -512,6 +514,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: QB42 (1)–(3) → bound the long excess Z at L/2 minus one against A/log log(L/A) with the actual short heat A on the same trajectory. Alternatively bound the information between transverse grids without paying the entire physical heat. A static variable defeats a row entropy upper alone.
 
 - argued: BF42 (1)–(10) → seek sublinear log heat and a bounded later heat no later than the two-scale threshold, together with strict long heat below two, or exhibit a retained vacuum obstructing that threshold. Check the quantitative gain over repeated binary spacings.
 

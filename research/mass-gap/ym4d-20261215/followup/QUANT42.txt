@@ -1,0 +1,19 @@
+exact public threshold pairs 361
+log2 T and doublings 64 8
+log2 T and doublings 128 24
+log2 T and doublings 256 56
+log2 T and doublings 512 120
+K, c_K and c_K log K 10 0.29451771 0.67815210
+K, c_K and c_K log K 100 0.15998456 0.73675614
+K, c_K and c_K log K 1000 0.11155314 0.77058176
+K, c_K and c_K log K 10000 0.08653821 0.79704636
+K, c_K and c_K log K 100000 0.07104005 0.81787883
+b, x*T, b min(x*T,1), normalized long deficit 4 1 4 2
+b, x*T, b min(x*T,1), normalized long deficit 4 0.25 1 0.5
+b, x*T, b min(x*T,1), normalized long deficit 4 0.00390625 0.015625 0.0078125
+b, x*T, b min(x*T,1), normalized long deficit 16 1 16 8
+b, x*T, b min(x*T,1), normalized long deficit 16 0.0625 1 0.5
+b, x*T, b min(x*T,1), normalized long deficit 16 1.5258789e-05 0.00024414062 0.00012207031
+b, x*T, b min(x*T,1), normalized long deficit 64 1 64 32
+b, x*T, b min(x*T,1), normalized long deficit 64 0.015625 1 0.5
+b, x*T, b min(x*T,1), normalized long deficit 64 5.9604645e-08 3.8146973e-06 1.9073486e-06

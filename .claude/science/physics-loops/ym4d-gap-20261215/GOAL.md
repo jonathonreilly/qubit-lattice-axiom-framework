@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the original source proofs on main and the current hard-route branch. The subcubic periodic criterion already exists there. Target the pressure itself at its own parameters, or the stricter common seed on the chosen cubes. The new stationary comparison has different input and volume quantifiers. Treat the two criteria separately.
+
 17 December 2026 UTC. Apply the Gaussian comparison to the actual raw time transfer via two independent completions at its middle variable. Price the entire path by entropy with both endpoint charges retained. Common information must be computed under the path tilt. A comparison with a different stationary schedule needs new matching.
 
 17 December 2026 UTC. Price the short-circle tilt, the number of consecutive arcs and the spacing of the signed average separately. CW51 cuts splittings relative to a later period. Keep the mesh correction when $G$ is large. Revert to the full weighted estimate if a rare level dominates a minimum splitting.

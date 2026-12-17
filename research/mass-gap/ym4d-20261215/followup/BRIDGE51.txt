@@ -1,0 +1,6 @@
+dyadic time price, powers 6 and 5 0.758814 1.2137309
+charge and seed recursion: strict margins hold
+massless constant, required normalized charge 0.2284785
+independent pivots on n=4,6,8; leaving z unrestricted fails
+two-sphere cap in an arbitrary ball: 1728 comparisons
+terminal square failures: fixed and vanishing costs distinguished

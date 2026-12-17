@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**LR55.** Two independent conditional Wilson lines with the same sampled exterior rarely separate wherever the four spatial staples have nonzero resultant bounded away from zero. Their common force test applies even after pinning both stride readings. A period-ten conditional obstruction meets the new suppression estimate when both wells are populated. The remaining two-versus-two configuration and coherent exterior prediction stay open. A second estimate prices the total action on every interior cube. [line55.md](../../../../../research/mass-gap/ym4d-20261215/followup/line55.md) · [line55.py](../../../../../research/mass-gap/ym4d-20261215/followup/line55.py) · [LINE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LINE55.txt)
+
 **SC55.** Even with arbitrary spatial rows pinned, the probability of staple norm at most $q$ in the true Wilson slab has an explicit exponential upper for fixed $q<3573/4000$ as $\beta$ grows. By splitting the exceptional clusters according to which readings are held, (3)–(4) bound their effect on the four-arc angle for every normalized test, including rare ones. No gap or typical-boundary hypothesis enters this local estimate. [star55.md](../../../../../research/mass-gap/ym4d-20261215/followup/star55.md) · [star55.py](../../../../../research/mass-gap/ym4d-20261215/followup/star55.py) · [STAR55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAR55.txt)
 
 **RC55.** An arbitrarily fast hidden process with very rare endpoints forces the worst four-arc angle to one at every bounded physical stride. The revised test (2) removes rows and arc histories at their true periodic thermal cost. On Wilson a connected high-action set in a single arc can be suppressed at cost $e^{-2\lambda m}$ above explicit size $O(1+m/\beta)$. The new test passes the gapped obstruction. Pricing by stationary mass would miss a collapsing state. [rare55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.md) · [rare55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.py) · [RARE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RARE55.txt)
@@ -861,6 +863,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Control the two-versus-two field arrangement of LR55 or the prediction carried by the exterior itself. Test against rare conditional wells with tiny weights. An average over random sites cannot replace the full angle.
+
+- argued: LR55 (1)–(6) by the signed version of SC55, two marginal force estimates and an open-box calculation. For the ten-layer obstruction the product of the two conditional well probabilities has an explicit upper in expectation over the common Wilson exterior.
+
 - open: On a four-arc Wilson bridge with no high-density clusters of weak staples, control the actual middle prediction on coherent long-wavelength directions. Do not transfer a one-link influence bound or assume the retained neighbors are independent.
 
 - argued: SC55 (1)–(4). Seven free links suffice for the field estimate. A finite coloring and conditional budgets on both sides control the discarded bilinear form. A second endpoint path combines the result with soft arc penalties.
@@ -1572,6 +1578,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test SC55 at 94f51d7030fb72b25f492587eadbd2ba62c50f41, in particular the six-neighbor choice, radial derivative, directed packing and one-way angular error.
 
 - Review RC55 at 96ebd24efe18963c5d79da3a11b67e79e1cbe897 independently, including the tilted endpoints, retained kernel and infinite-speed gapped obstruction.
 

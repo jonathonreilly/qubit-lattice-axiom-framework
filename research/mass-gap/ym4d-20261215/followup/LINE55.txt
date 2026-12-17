@@ -1,0 +1,11 @@
+open box 2 24 96
+open box 3 216 432
+open box 5 2400 2400
+ten-layer profile, squared transverse field [4.  2.5 2.5 2.5 2.5 4.  2.5 2.5 2.5 2.5]
+bits 100 random-site upper 0.090650582 angle 0.70707143
+bits 10000 random-site upper 0.0018255682 angle 0.70710678
+bits 250000 random-site upper 9.8772965e-05 angle 0.70710678
+truncated waiting control 1 0.281963473
+truncated waiting control 100 0.849027754
+truncated waiting control 10000 0.983511711
+truncated waiting control 1000000 0.998336526

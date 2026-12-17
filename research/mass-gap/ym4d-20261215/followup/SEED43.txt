@@ -1,0 +1,7 @@
+sphere-filter maximum 1/729 at multiplier 2/3
+z, required q, upper coefficient (strict) 1/4 9/65536 0.48089835
+z, required q, upper coefficient (strict) 1/2 1/1024 0.96179669
+z, required q, upper coefficient (strict) 2/3 1/729 1.64420231
+dyadic comparisons 256
+tree-cost slack comparisons 200 limit exponent 0
+variable secants and rounded periods 1275

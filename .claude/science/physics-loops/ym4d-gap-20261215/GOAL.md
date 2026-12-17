@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
-lease_until: 2026-12-17T04:51:00Z
+lease_until: 2026-12-17T04:52:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. Keep a quantitative lower bound on the neutral heat at the actual positive crossing when seeking an upper bound on another cube. The two-tree comparison makes the filtered reading stable in a larger range. Neither result locates a nontrivial matched spectrum.
 
 17 December 2026 UTC. Projecting out the seven charges does not remove every slow state. NT43 and PW43 exclude a bounded neutral heat on the indicated smaller boxes. The next problem is an actual bound on neutral heat or an adverse mode at a large fixed physical seed size, and which modes survive nontrivial local matching.
 

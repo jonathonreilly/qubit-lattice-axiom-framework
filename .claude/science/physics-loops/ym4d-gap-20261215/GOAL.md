@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Keep individual record indices through four reflections. Price every duplicated copy by its square root and every untwisting by a plain partition upper. This gives a nuclear map at long delay under the fixed-size test.
+
 17 December 2026 UTC. Use nested thinner resampling regions followed by one proportional margin. The latter is needed to remove logarithmic losses before the reflected absorption. A harmonic profile defeats its omission.
 
 17 December 2026 UTC. Use the auxiliary short period itself to shorten the record delay and test the sharpness of the product comparison. Try to separate spatial mirrors before applying Hölder.

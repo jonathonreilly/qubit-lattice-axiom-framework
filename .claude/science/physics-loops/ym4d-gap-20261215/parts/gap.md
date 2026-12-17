@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:42:00Z
 
 ## State of attack
 
+**HF48.** With just PC46 (2), spatial diagonal cuts give a squared-density bound on the actual pair of records at gap $j_0$, hence fourth-power summability of the local prediction map from a weighted $L^2$. At a sufficiently long fixed physical delay, four cuts give a product majorant, Hilbert–Schmidt summability and a nuclear map on bounded local inputs. These are conditional coverage results, compatible with massless heat at fixed size. No claim of relativistic nuclearity. [fold48.md](../../../../../research/mass-gap/ym4d-20261215/followup/fold48.md) · [fold48.py](../../../../../research/mass-gap/ym4d-20261215/followup/fold48.py) · [FOLD48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOLD48.txt)
+
 **OC48 and MG48.** On the named chart and terminal inputs $\log H_j\lesssim_{\log}(n/\min(n,j,\sqrt\beta))^3$, where the hidden factor is a fixed power of $\log(2\sqrt\beta)$. The sharper thin-step recurrence costs $K^2$ before a final broad step. The bound remains extensive and does not exclude massless behavior at MC35. Check the restored marginal, anchor and pressure endpoint. Same-family only. [margincritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/margincritic48.md) · [margincritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/margincritic48.py) · [MARGINCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MARGINCRITIC48.txt) [pressurecritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/pressurecritic48.md) · [pressurecritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/pressurecritic48.py) · [PRESSURECRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PRESSURECRITIC48.txt)
 
 **MC48.** Using $d=j_0/2$ in MP48's four-layer comparison permits approximation exponent $P>16\max(1,\limsup j_0/(2mt))$, independently of support radius. The weighted singular-value bound passes to selected local limits. A reversible block law saturates the exponent for the product premise alone. Test whether Wilson geometry gives a stronger premise. Both heat inputs remain open. [matchcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.md) · [matchcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.py) · [MATCHCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRITIC48.txt)
@@ -694,6 +696,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: HF48 → verify skew closure and mixture measures on every intermediate torus. Try to retain a signed pair across mixed cuts to reach Hilbert–Schmidt summability already at gap $j_0$. Prove PC46 (2) at the same calibrated coupling.
 
 - argued: OC48 and MG48 → verify the nested resamplings and final absorption against the actual chart. Beyond this scale seek a lower cost per physical volume and a decay with period.
 

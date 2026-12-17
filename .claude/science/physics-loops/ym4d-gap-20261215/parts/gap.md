@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead44
-lease_until: 2026-12-17T05:29:27Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead45
+lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
+
+**Round 45.** [Starting evidence and decisive tests](../prior/round45.md). At the actual positive MC35 crossing, estimate ordinary neutral heat at logarithmic physical time or find low-energy local weight. In particular test whether conditional information can pay for a full array of differentiated placements, whether the rotating local comparisons extend, and which charged or invariant states evade the probes. Preserve the full complement and the nontrivial identification problem separately.
 
 **Round 44 handoff.** For $r\le(\sqrt\beta)^{37/36-\delta}$ on the stated Wilson inputs, the whole regular localized curvature system has a single observed vacuum and edge zero. Every compact reading with nonzero centered reflected norm has soft spectral weight, and every surviving bounded uniformly Lipschitz sequence loses a vanishing fraction over fixed increments at arbitrary diverging waits. The cubic neutral log-heat lower bound rules out GA30.5 at periods in reach. At the separate positive MC35 crossing the hardest upper estimate, total matching and vacuum test are open. See the source paths, adverse examples, limitations and replay. [sources44.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources44.md)
 

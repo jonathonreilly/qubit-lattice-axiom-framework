@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead44
-lease_until: 2026-12-17T05:29:27Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead45
+lease_until: 2026-12-17T07:32:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. [Round 45](prior/round45.md). At the original positive stationary crossing test whether many distant placements can be charged to one heat without losing control to their common history. Preserve the neutral and undifferenced tests. Reverse any proposed gain that also certifies a massless Bose comparison or mistakes a hidden invariant for a unique vacuum.
 
 17 December 2026 UTC. The [round 44 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources44.md) records a whole class of bad scalings and the open positive calibration. Preserve both the arbitrarily late ratio and the heat discriminator. Test the observable matching for completeness before identifying a vacuum or dropping charged directions.
 

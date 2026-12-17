@@ -1,0 +1,15 @@
+# Round 45. A pressure test at the stationary crossing
+
+17 December 2026 UTC. Lead45, OpenAI GPT-6.3 Astra max. [Starting head](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/c19b73b6c63098c65422d1611c1441331b4c4754), [previous search](round44.md). The following locations are in research/mass-gap/ym4d-20261215/followup/. Keep the actual coupling fixed in changes of geometry.
+
+| Primary passage on the branch | What to try or reject |
+|---|---|
+| activation30.md 9–24, 55–67, matching35.md §§1,4 | “The left side in the second estimate involves a single local state.” Try to remove the one-dimensional congestion of the product test. Use genuine many-cell information only if the conditional history cost can be bounded. Reject a discriminator passed by a massless Bose field. |
+| sources44.md 9–18, matching44.md 141–205 | “There is no joint sampling requirement on the couplings in different patches.” Seek cancellation at the level of the signed expectation, tracking moving frames and the exact Wilson law. Test the chart errors adversarially. A larger adverse window still need not reach the crossing. |
+| liftcheck43.md §§1,7, theta44.md §§1–3 | “Possible other top vectors are charged to the heat.” Search for a neutral estimate on the ordinary box or a competing pressure estimate which allows the seven charges. Test the common-period comparison where flux and Haar normalization are fixed. |
+| tensor44.md §§1,5, sources44.md 24–34 | “The common core and slowness scales matter.” Transfer tensor comparisons with all conditioning and replication costs. Try an extra hidden neutral mode and a mixture with an extra invariant. |
+| sources44.md 10–11, 22–23, localedge44.md | “No claim of a total continuum Yang–Mills matching.” Attack the survival and zero space of the actual matched system. Pursue additional recent tools and try to disprove their hypotheses. |
+
+Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Targeted connector searches for quoted “mass gap”, “MC35” and “Wilson” with “heat trace” returned no default-branch hits. The open-PR search for “mass gap” returned #10133, #10114, #10134, #10135, #10172, #10129. Reuse the supplied [pinned comparisons](../../../../research/mass-gap/ym4d-20261215/README.md#pinned-references) and previous digests. The literature screen for a four-dimensional Wilson weak-coupling heat bound included [arXiv 2612.00849](https://arxiv.org/abs/2612.00849), fixed compactification with flux as previously scoped in RO44. No matching resolution identified in this limited screen. No imported assertion from a search result.
+
+Main rules, settings and procedures read via connector. No local lab_ops checkout, worktree or preflight available. The owner specifies the model for all roles and one integration writer on this dedicated branch. The launcher, with model and effort unconfirmed, only dispatches and relays. All research and same-model adversarial probes use explicitly selected OpenAI GPT-6.3 Astra max, fresh contexts. No independent check or formal standing.

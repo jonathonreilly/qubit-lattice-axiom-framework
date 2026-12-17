@@ -1,0 +1,7 @@
+Row eigenvalues 0.995783368 0.995153721
+Erasure cap 0.000, shifted singular values 0.840938909, 0.819414098, chi-square 1.378617712
+Erasure cap 0.025, shifted singular values 0.828295813, 0.807843193, chi-square 1.338684578
+Noncommuting comparison p=8, x 1.000416711 > y 0.965393140, error norm 0.086400000
+Conditional correlation 0.492160769, bound 0.575200119, false halved exponent 0.316389489
+Rare bit q=1.0e-07, eigenvalue 0.9999, shifted correlation 0.997702534
+Rare bit q=1.0e-07, eigenvalue 0.8000, shifted correlation 0.006086419

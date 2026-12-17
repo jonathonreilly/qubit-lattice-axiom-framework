@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**ST56.** Two sparse wall records on a genuine stationary Wilson path control the entire slow band after arbitrary waits. Different grids are allowed. The centered singular values have two-sided bounds. Every even Schatten test for the two records gives a full heat comparison with linear error, including a chi-square test at order two. An arbitrarily rare coherent bit defeats independence of disjoint records. [stationary56.md](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.md) · [stationary56.py](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.py) · [STATIONARY56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STATIONARY56.txt)
+
 **OP56 and WS56.** One sparse Wilson wall operator approximates the full $H$-step transfer in every even Schatten norm and operator norm with relative error $\eta=1-e^{-2K\omega}+K\xi$. The estimate charges arbitrary disjoint marked arcs jointly before the large-power limit. Ordered spectral deficits and the full excited heat have explicit comparisons, including vectors normalized after arbitrary waits. Short strips reduce the polynomial length requirement. A conditional cap lower bound shows that the current all-face test fails at $\beta=o(b^4\log b)$. The normalized wall spectrum is still uncontrolled. [operator56.md](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.md) · [operator56.py](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.py) · [OPERATOR56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OPERATOR56.txt) · [wallstrip56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.md) · [wallstrip56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.py) · [WALLSTRIP56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLSTRIP56.txt)
 
 **WA56.** A positive kernel split uses a convexity correction vanishing on small-face windows. Summing both assignments of every mixed pair restores the full Wilson integral. For $\beta\ge C b^4\log(2+\beta b)$ and $L\ge C b^8\log(2+\beta b)$ the simultaneous box cross ratio in SW56 (1) and its thermal exception both cost at most $e^{-cL/b}$ with absolute constants. This permits polynomial wall spacing. The uncorrected Wilson Hessian has a negative direction even on arbitrarily small fixed component boxes of size $u/b$. [wallalt56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.md) · [wallalt56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.py) · [WALLALT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLALT56.txt)
@@ -883,6 +885,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Bound ST56 (6) on the true stationary two-record law with physical separation. Replace the unbounded density read by a bounded test under ordinary thermal circles while retaining the same discrimination.
+
+- argued: ST56 (1)–(7) on OP56's joint witness inputs. No uniform decay estimate between shifted walls.
+
 - open: Bound the full excited wall heat in OP56 (7) by $e^{-2mh+o(m)}$ for some fixed $h>0$. Test genuine stationary wall correlations as an alternative, protecting fast multiplicities as well as small-overlap slow states. Match on the same physical sequence.
 
 - argued: OP56 (1)–(7) and WS56 (1)–§3. A product of separate one-block exceptional probabilities would be unjustified. OP56 §3 uses the joint witnesses. The unordered positive test in (5) need not have small heat.
@@ -1634,6 +1640,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check OP56 and WS56 at 5a3944129a4de70905f18572bec192d98b16457f, including the full marked product, the projection of strip entropies and the normalization of the positive wall kernel.
 
 - Independently check WA56 at 1e2d65276046b65a40c5e950fdd939c2ce6283e4, especially the boundary extension, weighted covariance with free temporal links and return of both assignments of the mixed labels.
 

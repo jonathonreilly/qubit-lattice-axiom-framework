@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**AW54.** On the volume-first Wilson laws with swap positivity, (1) holds for all vectors at every cutoff and wait. Its constant tends to $0.45806652\ldots$ with an explicit correction. For bounded local words the slack is strictly positive for positive loss, at least cubic in the loss before refinement and of order at least its $5/3$ power under the continuum inputs. The massless lattice scalar attains the operator constant as a supremum for every duration. A common linear gain would force a positive edge. [angular54.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.md) · [angular54.py](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.py) · [ANGULAR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR54.txt)
+
 **MW54.** On the matched law of ST54, the first-component transfer inequality (5) only on $1/4<\ell |p_1|<\log 2$ would give a physical edge greater than $0.19/\ell$ above the full kernel. The signed moments of (1) on a total family have separate tests for that edge and simplicity. One extra static sign passes boundedness and fails convergence to the squared mean. Exact sign sampling costs $4^n-1$ in variance even on a constant input. The Wilson inequality is open. [modulated54.md](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.md) · [modulated54.py](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.py) · [MODULATED54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MODULATED54.txt)
 
 **ST54.** Conditional on the common continuum law and analytic inputs of MA54 §5, a zero edge above the whole kernel forces **every nonzero axial light ray into the support**. A hole in any fixed axial energy window now has a sharp implication. At any fixed physical length $\ell$, the best ratio of the forward minus diagonal reflected correlation to the initial reflected norm squared is $M(\ell\mu)$ from (9), over all buffered words and linear combinations. The sharp massless value is $e^{-\pi/2}$. Neither a strict Wilson inequality nor simplicity on the unconditioned law follows. [strict54.md](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.md) · [strict54.py](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.py) · [STRICT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STRICT54.txt)
@@ -830,6 +832,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: On a total matched algebra force a uniform positive fraction of the loss measure outside the near-equality region in AW54 (3), or otherwise beat $d_*$ in (4). Use a property of the Wilson action absent from the free scalar. Exclude additional zero states separately.
+
+- argued: AW54 (1)–(6) for the indicated swap-positive Wilson laws, including the cutoff and continuum estimates for strict slack and the sharp lattice scalar comparison. The estimates do not give a uniform linear gain.
 
 - open: Establish MW54 (5) at some fixed physical $\ell$ on matched volume-first Wilson laws, or on ordinary stationary cubes with the same analytic inputs. The sufficient bound must include arbitrary states within each first-component sector. Control any extra static contribution independently or obtain the second limit in §1 directly.
 

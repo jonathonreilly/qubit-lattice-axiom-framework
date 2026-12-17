@@ -1,0 +1,12 @@
+y*, d*, cutoff and mass coefficients 0.50365316 0.45806652 0.01232528 1.14926911
+L, y_L, d_L, scaled correction 1 0.52006182 0.44576043 0.0123061
+L, y_L, d_L, scaled correction 2 0.5077267 0.45498611 0.01232167
+L, y_L, d_L, scaled correction 4 0.50466952 0.45729625 0.01232445
+L, y_L, d_L, scaled correction 8 0.50390712 0.45787394 0.01232508
+L, y_L, d_L, scaled correction 32 0.50366903 0.45805449 0.01232527
+L, y_L, d_L, scaled correction 128 0.50365416 0.45806577 0.01232528
+L, y_L, d_L, scaled correction 512 0.50365323 0.45806648 0.01232528
+continuum curvature and transverse localization
+radius, relative deficit/radius^2 0.01 3.617909
+radius, relative deficit/radius^2 0.001 3.618643
+radius, relative deficit/radius^2 0.0001 3.61865

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:23:00Z
 
 ## State of attack
 
+**CR49.** One shorter positive power and disjoint ratio shells improve the mixed-sign error to $O(\delta\sqrt{D/\log(1/D)}/t^2)$ when $H\le9/4$, $\delta\le D\to0$. A separate test compares full $X$ against the defect on the even-translation quotient. The charge from the physical calibration stays on the full spectrum. The Wilson comparison, matching and independent verification are open. [critic49.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic49.md) · [critic49.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic49.py) · [CRITIC49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC49.txt)
+
 **Round 49 source clarification.** The three-dimensional bounded-range comparison in the previous search is [hexagon:2612.00919v2](https://hexagonmath.org/pdf/2612.00919v2). The same arXiv number denotes a different subject. It supplies no four-dimensional premise. See [prior/round49.md](../prior/round49.md).
 
 **Round 48 handoff.** Start with [sources48.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources48.md). Prioritize the full normalized DP48 two- and three-circle means or the ordinary TS48 drift. Check the one-size heat separately for EP48 and test whether SP48 cells disagree under the unconditioned law. The pressure estimate reaches near $\sqrt\beta$ on the stated inputs and still allows massless behavior. All physical upper and construction claims remain conditional. All sixteen diagnostics replayed. Independent verification open.
@@ -708,6 +710,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CR49 → estimate the separate full and projected circle means at MC35. Test whether many dyadic shells can carry the large mixed term at once under all the integer Wilson subdivisions.
 
 - open: Round 49 → test the mixed-label integral on positive subdivisions, the independent-circle price and the TS48 interior drift. Seek unconditioned phase agreement and physical heat independently.
 

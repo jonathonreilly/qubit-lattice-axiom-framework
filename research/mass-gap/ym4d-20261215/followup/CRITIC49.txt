@@ -1,0 +1,12 @@
+full H, X, Z and projected H, X, Z 2.05963135 0.08296133 0.05544519 1.93847656 0.00000000 0.00003353
+mean squared arc / square of mean, integrated 17/16
+rare sign exponent, opposite mass, bounded centered visibility 12 0.4999999702 9.763e-04
+rare sign exponent, opposite mass, bounded centered visibility 28 0.5000000000 1.490e-08
+rare sign exponent, opposite mass, bounded centered visibility 60 0.5000000000 3.469e-18
+bridge power, D, delta, max truncation ratio, mixed / (delta sqrt(D/ell)) 32 7.6393e-03 1.7347e-18 1.2177e-01 4.2605e-02
+bridge power, D, delta, max truncation ratio, mixed / (delta sqrt(D/ell)) 64 5.9264e-05 1.8808e-37 1.4927e-01 3.5018e-02
+bridge power, D, delta, max truncation ratio, mixed / (delta sqrt(D/ell)) 128 3.5126e-09 1.1054e-75 1.5206e-01 2.5110e-02
+character order, full and even-shift heat 8 7.875 1.96875
+L, first and waited norm ratios 10 0.367879453 0.990049834
+L, first and waited norm ratios 100 0.367879441 0.999900005
+L, first and waited norm ratios 1000 0.367879441 0.999999000

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the clipped defect of the normalized slow sign on one shorter positive power. Retain the full determinant and pay the opposite-pair price on a spatial quotient. Test whether spatial averaging can be justified at polynomial heat.
+
 17 December 2026 UTC. Test short positive transfer powers on the mixed-sign integral as well as the angular and pressure costs at the physical period. Check the exact sampling and common-period multiplicities first. Keep phase selection distinct from agreement in the original state.
 
 17 December 2026 UTC. The current priority is the DP48 integral on three independent neutral circles. Keep the TS48 ordinary-field drift, pressure beyond the chart and EP48 one-size matching tests active. Any failure must be separated from failure of the gap itself. See the round 48 source handoff in the research record.

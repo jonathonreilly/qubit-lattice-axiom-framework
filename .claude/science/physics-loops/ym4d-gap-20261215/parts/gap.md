@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead48
-lease_until: 2026-12-17T09:51:00Z
+lease_until: 2026-12-17T09:44:00Z
 
 ## State of attack
+
+**Round 48 handoff.** Start with [sources48.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources48.md). Prioritize the full normalized DP48 two- and three-circle means or the ordinary TS48 drift. Check the one-size heat separately for EP48 and test whether SP48 cells disagree under the unconditioned law. The pressure estimate reaches near $\sqrt\beta$ on the stated inputs and still allows massless behavior. All physical upper and construction claims remain conditional. All sixteen diagnostics replayed. Independent verification open.
 
 **DP48.** On three independent neutral circles, a squared determinant normalized by all six assignments and a bounded two-circle defect give the PM48 comparison as a difference of nonnegative means. If $\liminf p\ge11/25$ one may require only a fixed fraction above $5/7$ of the determinant mean, with the indicated additive error and $t^2\le1/2$. Fixed coefficient slack allows $O(1/u)$ independent triples at additive allowance $u$ and fixed confidence. Neither the Wilson comparison nor the purity floor is established. [det48.md](../../../../../research/mass-gap/ym4d-20261215/followup/det48.md) · [det48.py](../../../../../research/mass-gap/ym4d-20261215/followup/det48.py) · [DET48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DET48.txt)
 
@@ -705,6 +707,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: Round 48 → on the unchanged MC35 trajectory determine whether the DP48 determinant can be paid for by the bounded two-circle defect with its stated precision. If the near-diagonal set dominates, quantify its probability and local visibility. Continue the TS48 ordinary-field bound, PC46 (2) and unconditioned phase agreement in parallel.
+
 - argued: DP48 → bound the two symmetrized integrals under the actual common-period law. Nearly diagonal three-state matrices rule out a pointwise comparison. Preserve the entire normalization, the fixed purity hypothesis for fractions and the independent-trial price.
 
 - argued: PM48 → attack the actual hinge upper at the unchanged MC35 coupling. Test whether the smaller Wilson powers give the same logarithmic gain on the mixed pairs as on like signs. Carry the joint arc and independent-circle costs into comparisons.
@@ -1212,6 +1216,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit the [round 48 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources48.md) through [e0b3282d](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/e0b3282d983814ab0a2503bc9ee53289e38d77ce). Prioritize the mixed kernel composition in PM48, the restored spectrum in DP48, both tilted priors and every slow direction in TS48, the endpoint seam and one-sided padding in EP48, SP48's exceptional cells, and the resampling margins in OC48. Check the passage to the entire matched vacuum complement after unbounded waiting.
 
 - Independently audit the [round 47 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources47.md) through [d5be5d5b](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/d5be5d5b81cb96740cb4c01f66536dfa3749a4f0), especially the SC47 unequal-period tangential action, both time cuts in PC47, the CH47 moment at moving threshold, and the limiting projection in VS47. Check the proposed vacuum charge and conditional edge on the entire matched span. Challenge the transfer to auxiliary sides, including sectors concentrated on rare stationary sets.
 

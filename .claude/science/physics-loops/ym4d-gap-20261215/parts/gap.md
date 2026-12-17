@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**SH40.** On the specified earlier local Wilson estimates, with m³ = o(β) and √β ≤ m⁹, expected total variation of all raw links inside side m against the exterior beyond side Dm has limsup at most C/D. This makes the time vacuum simple on every compatible countable bounded local extension at the noisy CE37 crossing. Adjoining the nonlocal windings instead gives a tensor factor with at least eight invariant directions. The surviving calibrated local signal still fails fixed-interval contraction. [shield40.md](../../../../../research/mass-gap/ym4d-20261215/followup/shield40.md) · [shield40.py](../../../../../research/mass-gap/ym4d-20261215/followup/shield40.py) · [SHIELD40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHIELD40.txt)
+
 **WT40.** Given log heat ≤ L^(δ+o(1)) at C log L with 0 ≤ δ < 1, the conditional edge on a densely matched span improves to min(3−δ,9(1−δ))/C. The proof trims two lists before propagation and charges common projection indices. With long-period heat retained, specific binary endpoint comparisons can replace short-period heat. A missing static or very slow factor can evade an incomplete test. [witness40.md](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.md) · [witness40.py](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.py) · [WITNESS40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WITNESS40.txt)
 
 **HP40.** The working upper bound on log physical heat extends the effective length from β¹ᐟ³ to β¹¹ᐟ³². For β = m^(b+o(1)), 32/11 < b < 20 and polynomially growing physical side, the neutral log heat at C log L agrees up to logarithms with the massless volume order. Uses SR40, CW40, SF40 and the indicated earlier estimates. This excludes the needed heat saving there. [heat40.md](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.md) · [heat40.py](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.py) · [HEAT40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT40.txt)
@@ -461,6 +463,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SH40 (1)–(20) → test the anchored determinant across an annulus, sharpen the changes of frame and compare the resulting coupling range to the separate MC35 crossing. Seek an estimate for relative late response. This absolute decorrelation is compatible with a massless local spectrum.
+
 - argued: WT40 (3)–(8) → bound the binary events for the same shifted marks at each threshold and distinguish a local critical tuning from a massive one. Do not replace a pair of exact tilted laws by independent placements inside a given Wilson history. The heat hypothesis, matching and vacuum still need proof.
 
 - argued: HP40 (1)–(7) → refine unequal-shell and far-shell errors. Seek a simultaneous estimate at smaller couplings that distinguishes a massless state and rules out hidden slow levels, including after long waits. Verify the second-norm refinement and secant sum independently.
@@ -754,6 +758,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check WT40 at 4476413db15257ce69a9cc72e60548a6bde6a3c8, especially the rank-three witness alternative, the rejection cost before propagation, the shifted strip argument and whether the two endpoint laws are the correct tilts.
 
 - Check HP40 at 129548579913589eac12fbcd55ab38f8ca3ff1eb independently, in particular unequal core shells, the far-shell doubled moment orders, and comparison of periods at fixed spatial side.
 

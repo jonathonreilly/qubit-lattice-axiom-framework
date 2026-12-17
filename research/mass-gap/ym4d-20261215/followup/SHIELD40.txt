@@ -1,0 +1,6 @@
+rooted square Jacobian 62.93047 wrong sign 0.0019
+divergence fixed under insertion; raw change 0.26377
+cube 81 216 216 interior projection 64
+power margins -3/100 -83/200 -3/25 -1/10 -1/5 -2/5 determinant borderline
+16-step flip 0 TV 1/2
+16-step flip 1/8 TV 43046721/8589934592

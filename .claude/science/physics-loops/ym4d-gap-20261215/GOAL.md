@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC, following SH40. At the noisy crossing, challenge the new absolute separation of entire local records and the resulting local vacuum statement. The nonlocal windings and arbitrarily small positive local energies give distinct failures of a positive edge after removing only the constant. Test the separate unsmoothed crossing and seek the relative loss of a surviving signal over a fixed physical interval. Confirm all local inputs independently.
+
 17 December 2026 UTC, after AR39. Use the larger rectangle range to lower the power at which the calibrated observations must have a Maxwell limit. A gapped matching must escape any such exclusion. Reverse this route if the local comparisons fail a normalization or scale test. In parallel attack simultaneous comparison, the common-period pressure and invisible local invariants. The launcher (model and effort unconfirmed) only dispatches and relays. Lead40 and the fresh researchers use explicitly selected OpenAI GPT-6.3 Astra at max. No independent verification.
 
 17 December 2026 UTC, following PA39. Conditional on the stated earlier local estimates, the specific PA37 packet fixing the coupling already sees arbitrarily low positive energy. Its generated continuum system has a simple time vacuum and fails positive contraction. Keep this branch of the argument as a discriminating control. Challenge the premises independently and seek a different nontrivial matched tuning. No general SU(2) or Yang–Mills conclusion follows.

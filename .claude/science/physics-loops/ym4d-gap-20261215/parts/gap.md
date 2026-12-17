@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
-lease_until: 2026-12-17T04:39:08Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead44
+lease_until: 2026-12-17T05:24:00Z
 
 ## State of attack
+
+**Round 44 probes.** [Starting record](../prior/round44.md). At the positive MC35 reading, can ordinary neutral heat be small for any sufficiently large fixed physical seed? Try to contradict it by an explicit slowly returning neutral function on the actual stationary law. Test the long return on the local algebra and the matching inputs even if this seed fails.
 
 **Round 43 handoff.** [Estimates, limits, sources and 21 reproduced checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources43.md). The full heat proposal fails in a growing charged window, and projection still leaves arbitrarily slow neutral states in smaller boxes. On the positive unsmoothed calibration the most direct remaining test is an ordinary neutral heat upper bound at a sufficiently large fixed physical size, consistent with CS43. Nontrivial matching, totality, the simple vacuum and the physical gap remain open.
 

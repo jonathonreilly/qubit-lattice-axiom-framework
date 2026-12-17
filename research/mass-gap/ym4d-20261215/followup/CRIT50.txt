@@ -1,0 +1,11 @@
+interpolation remainder -1732227814059678344089979252683583776399863/6871947673600000000000000000000000000000000
+root weight second moment 58081/6400
+stationary vs omitted weight 0.64275497 0.83641837
+gapped L= 2 thermal stationary price 0.758117689 0.050311662 0.250000000
+gapped L= 4 thermal stationary price 0.874988233 0.000007629 0.175347222
+gapped L= 8 thermal stationary price 0.885416667 0.000000000 0.155056424
+gapped L=16 thermal stationary price 0.888020833 0.000000000 0.149881999
+gapped L=32 thermal stationary price 0.888671875 0.000000000 0.148582035
+corridor endpoint density, normalized overlap tail 33554431/281474976710656 352/625
+corridor independent vs lagged 0.14745600 3.5156247e-08
+cross covariance before and after selecting erasure 4/5 -1

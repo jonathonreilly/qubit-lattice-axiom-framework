@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**CR50.** At polynomial projected heat a simple matched vacuum would follow if the normalized row overlap of two independent stationary slices has vanishing lower tail along the subsequences of (1) at $L^2/\log^2 L$. At bounded heat a resolvent test detects bounded slow witnesses. A gapped control with rare states violates the thermal PR49 comparison. Test (1) on the unchanged Wilson model. [crit50.md](../../../../../research/mass-gap/ym4d-20261215/followup/crit50.md) · [crit50.py](../../../../../research/mass-gap/ym4d-20261215/followup/crit50.py) · [CRIT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRIT50.txt)
+
 **JD50.** On the actual short-side plane with $r\asymp L$, the paired-time moment at order $v\le\sqrt L$ costs $(Cv/L)^v$ times one diagonal price. At polynomial projected heat, fixed separated changes of the whole spatial mean cost $e^{-c\mathcal W_+}$ through the stated lags, $\mathcal W_+=L^{3/2}/\log L$. Under bounded projected heat and matching, an extra invariant requires bounded witnesses at that scale. Prove the heat upper and bound visible splittings on the same coupling. [diagonal50.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.md) · [diagonal50.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.py) · [DIAGONAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL50.txt)
 
 **QV50.** Two reflected Wilson tilts bound a long sum by its actual squared increments, and those by any fixed higher time difference with a boundary and deviation cost. Test the moment of the sum of squares on the same plane at all sampled times, retaining the repeated time of each pair. No physical heat upper or independent verification. [variation50.md](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.md) · [variation50.py](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.py) · [VARIATION50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VARIATION50.txt)
@@ -737,6 +739,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CR50 → bound the probability of very small normalized overlaps between two independent **stationary** slices at the original calibration. Check whether the positive crossing constrains the separated events without replacing stationary weights by thermal ones.
+
 - argued: JD50 → verify the paired-color forest and cycle count in (2), geometric mean of simultaneous mixed displacements and QV50 (3)–(4) before using the enlarged window. Test stationary-pair and projected long-arc estimates on the fixed MC35 trajectory.
 
 - argued: QV50 → at order $v$ comparable to $\sqrt L$, estimate the moment of $Y$ in (3) using simultaneous time and space displacements on one actual short-side circle. Check the quadratic penalty and negative reflection. Continue the projected heat and crossing tests.
@@ -1276,6 +1280,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test JD50 (2)–(6) at 74604c8c8115fad88a962cbcab4203b6c20beb73. Check paired times, equality of the displaced products, the final probability root, distinct-node interpolation and the transfer to matched predictions.
 
 - Independently test QV50 (1)–(4) at d88c0a505f2cf40b98db3b441ed1e09d5dab0e72, including the actual boundary half weights, the skew insertion and the second reflected sign.
 

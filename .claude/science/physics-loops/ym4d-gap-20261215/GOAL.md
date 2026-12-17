@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A stationary comparison at just one period can use the stronger short-lag exponent of CR50 without extending it to all delays. Keep the longer JD50 estimate where the test needs bounded witnesses. Reject a direct thermal substitution if one vanishing-mass state changes the result.
+
 17 December 2026 UTC. Two signed diagonal lists retain a time constraint on every component without a prescribed pair. A repeated pair saves a counting factor instead. Use the longer JD50 window to test for slow states invisible to packet estimates. Challenge the color-cycle argument before extending it.
 
 17 December 2026 UTC. Charge the squared short changes themselves in the physical-period comparison. Try simultaneous positive and negative diagonal projections for the remaining quadratic variation. A time coincidence must retain its full weight. In parallel test the actual projected arc, independent circles, conditional spectral loss, continuum identification and hidden states against the [round prior](prior/round50.md).

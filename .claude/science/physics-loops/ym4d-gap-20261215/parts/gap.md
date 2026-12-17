@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**DT40.** On the normalized transfer a fourth time difference and variable multiplicities give a conditional positive-band estimate for bounded several-time observations, without spatial rotation or boost assumptions. For log heat bounded by L^(δ+o(1)), δ < 3, a power saving below linear growth of the scaled pressure defect at one eligible smaller physical side suffices for some positive edge on a matched span. Both hypotheses need proof at a nontrivial tuning. The estimate leaves the kernel open. [diagonal40.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.md) · [diagonal40.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.py) · [DIAGONAL40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL40.txt)
+
 **MV40.** Under SR40 and the stated local inputs the second-moment perimeter estimate extends to side β²ᐟ⁵. The proof uses the signed quadratic terms in the rectangle splits. Higher moments at this scale remain open. Corrected the path_third diagnostic in SF40 to charge 1/√λ as in its proof. The corrected term has relative power −1/8 at the endpoint and leaves all conclusions and the log unchanged. [margin40.md](../../../../../research/mass-gap/ym4d-20261215/followup/margin40.md) · [margin40.py](../../../../../research/mass-gap/ym4d-20261215/followup/margin40.py) · [MARGIN40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MARGIN40.txt) · [suffix40.py](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.py)
 
 **SF40.** Given the earlier Wilson estimates, SR40 and CW40, the particular MC35 paths admit a Maxwell comparison whenever m^(5/4+ε) ≤ √β ≤ m¹⁰. The centered and filtered marks then have limiting returns of orders T⁻²⁰ and T⁻³⁴. Both fixed-increment ratios tend to one after every diverging physical wait. The first crossing must instead satisfy c_q m ≤ β_m = o(m^(5/2+δ)) for each fixed δ > 0. Its own late response remains open. [suffix40.md](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.md) · [suffix40.py](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.py) · [SUFFIX40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SUFFIX40.txt)
@@ -455,6 +457,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: DT40 (1)–(7) on stated inputs → target a strict power saving below physical side in Δ_S at one allowed common volume, together with the logarithmic-period heat bound. Falsify using low-positive-band witnesses and challenge the closing shift and two independent lists. No inference to all cutoff outputs after tiny normalizations.
+
 - argued: MV40 given SR40 and the earlier local inputs → test whether second moments suffice in the SF40 curl and third integration by separating the factors requiring high moments. Pursue the true two-period pressure difference without assuming a mass gap.
 
 - argued: SF40 (3)–(11) given SR40, CW40 §§1–2 and the earlier local estimates → an adverse long-wait test on the high-coupling side and a smaller crossing window. Improve the large-loop moment cost in the transported curl, third integration and real cube terms at λ = m^(5/4). Test the pressure and full vacuum separately. The comparison does not reach the first crossing.
@@ -742,6 +746,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge MV40 (1)–(6) at 695edd99b538610047a1b0b1d37d5ab352012981 including the real part, the transfer of colors at shared child prefixes and the use of a single grid. No independent reading yet.
 
 - Independently challenge SF40 at e5dd2a4975c28f0d6c212e5823b79531c2028367, including the outer multiplier, signed suffix contractions and singular long-wait normalization. Use the corrected diagnostic for the square-root cost. Same-family readings confer no standing.
 

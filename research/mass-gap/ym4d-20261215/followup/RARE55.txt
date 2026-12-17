@@ -1,0 +1,12 @@
+L 12 angle^2 lower 0.57904231 outer atom lower 0.71653131
+L 40 angle^2 lower 0.96020335 outer atom lower 0.90483742
+L 160 angle^2 lower 0.99750078 outer atom lower 0.97530991
+L 2000 angle^2 lower 0.999984 outer atom lower 0.998002
+visible tilted maximum 0.2241965074
+soft retained thermal fraction 0.0066391002
+slow bit L 10 thermal one-row exclusion 0.450166003
+slow bit L 100 thermal one-row exclusion 0.495000167
+slow bit L 1000 thermal one-row exclusion 0.4995
+hypothetical beta=m 5000 k 144
+hypothetical beta=m 20000 k 122
+hypothetical beta=m 50000 k 118

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**RC55.** An arbitrarily fast hidden process with very rare endpoints forces the worst four-arc angle to one at every bounded physical stride. The revised test (2) removes rows and arc histories at their true periodic thermal cost. On Wilson a connected high-action set in a single arc can be suppressed at cost $e^{-2\lambda m}$ above explicit size $O(1+m/\beta)$. The new test passes the gapped obstruction. Pricing by stationary mass would miss a collapsing state. [rare55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.md) · [rare55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.py) · [RARE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RARE55.txt)
+
 **ST55.** A two-copy Haar estimate gives the Wilson bridge bound at every stride and every side at least four for $0<\beta<50/243$. At large coupling a zero-field link configuration defeats positive comparison matrices that use the worst influence of each neighbor separately, including with arbitrary row weights. Also repairs the prior-work link in PB55. [staple55.md](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.md) · [staple55.py](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.py) · [STAPLE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAPLE55.txt)
 
 **LA55 and RP55.** On the common scaling law, if at least half the surviving loss is near the axial massless saddle after wait $w$, its fraction of the initial price is at most $\exp[-c w\log\log(w/(1+D))]$ for $w/(1+D)$ large. Here $D$ bounds the initial time and first spatial spans in test units. There is one fixed slack threshold. The proof continues the mass-conditioned density through coalescing poles. A massless temporal-difference family prevents this rate for unrestricted time span. [late55.md](../../../../../research/mass-gap/ym4d-20261215/followup/late55.md) · [late55.py](../../../../../research/mass-gap/ym4d-20261215/followup/late55.py) · [LATE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LATE55.txt) · [rapid55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.md) · [rapid55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.py) · [RAPID55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RAPID55.txt)
@@ -857,6 +859,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Estimate the middle prediction uniformly on the retained Wilson bridges in RC55, including one tilted boundary and low-action coherent fields. Control the price on the actual periodic law for any further deletion.
+
+- argued: RC55 §§1–4. A thermally weighted retained kernel gives the original heat bound (2), even without positivity as a quadratic form for this kernel. Formula (3) bounds the cost for connected plaquette sets. The gapped and rare slow controls require different outcomes.
+
 - open: At physical stride and diverging coupling, bound actual conditional expectations retaining gauge cancellations. Separate near-zero staple fields from the cumulative cost of seeing them in a waited direction.
 
 - argued: ST55 (1)–(2) and §5. The chord-Lipschitz field derivative is bounded above by $27/100$ and reaches at least $1/4$. The worst-link matrix cannot contract at $\beta\ge5/18$, or for all sufficiently large strides at any $\beta>2/9$.
@@ -1560,6 +1566,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check ST55 at 36ca0c2e2be2de7c09b4829c5ac7781f5790637e independently, including the two-copy covariance identity and the obstruction for weighted comparisons.
 
 - Independently check LA55 and RP55 at ff3702e0747ed296870094d56efe457e570a0f7f. Test the mass-shell disintegration, pole collision and quantifiers for fixed slack against arbitrarily small weights.
 

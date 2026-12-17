@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:42:00Z
 
 ## State of attack
 
+**PM48.** At the LT48 calibration write $Q(t)=E(1-W/t^2)_+$, $D=H_j-H_{2j}$. The weaker upper $Q(t)\le2(p-c_3)+o(\min(1,Y))$ with LT48's threshold conditions would give $1-r^j\gtrsim\min(D,t^2\sqrt D)$ and the full LW47 conclusion after matching. The new finite lower holds for every hidden sign regardless of its stationary mass. Finite positive kernels attain this order, and the checked positive semigroup loses a logarithm. The removed-zero massless gas fails the upper. [pair48.md](../../../../../research/mass-gap/ym4d-20261215/followup/pair48.md) · [pair48.py](../../../../../research/mass-gap/ym4d-20261215/followup/pair48.py) · [PAIR48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PAIR48.txt)
+
 **EP48.** Under PC46 (2) the prediction map at $d=j_0/2$ is uniformly Hilbert–Schmidt on a weighted $L^2$ and nuclear on bounded local readings. One more reference change gives product domination of the actual pair. This reaches the endpoint left by SK48. At delay $\lfloor mt\rfloor$ use any $P>2\max(1,\limsup j_0/(2mt))$ for approximation and the MC48 selection and limit conventions. This gives no Wilson heat upper. [endpoint48.md](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint48.md) · [endpoint48.py](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint48.py) · [ENDPOINT48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENDPOINT48.txt)
 
 **SK48.** Under PC46 (2), retain signed tests and the half-gap Hilbert–Schmidt features when the two axes of a pair exchange. At delay $j_0/2$ a common reference permits every fixed Schatten exponent above two. All constants can depend on that exponent. Fixed-depth comparisons do not justify an infinite iteration. The sign-cube control separates this step from high finite density moments. [skewcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/skewcritic48.md) · [skewcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/skewcritic48.py) · [SKEWCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SKEWCRITIC48.txt)
@@ -700,6 +702,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PM48 → attack the actual hinge upper at the unchanged MC35 coupling. Test whether the smaller Wilson powers give the same logarithmic gain on the mixed pairs as on like signs. Carry the joint arc and independent-circle costs into comparisons.
 
 - argued: EP48 → recover the shared-boundary kernel on the spatially skew torus and test the partition projection on all finite corners. Establish PC46 (2) at MC35. Keep the growing-volume heat and the vacuum tests separate.
 

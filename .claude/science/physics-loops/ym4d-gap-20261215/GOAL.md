@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Keep both opposite slices in each sign mark. The clipped ratio has no discontinuous threshold and the extra composition controls the error even in a cluster of almost-invariants. The Wilson upper at the calibrated period is still missing.
+
 17 December 2026 UTC. Use the two spatial records within a layer as one joint test. Pad only away from the short gap, keep shared boundary links, and contract the two joint densities against the same partition projection.
 
 17 December 2026 UTC. Use a conditional Bessel estimate for each mixed fold. The singular exponents approach two at short delay. Try a last spatial split after padding only the exterior of each time layer.

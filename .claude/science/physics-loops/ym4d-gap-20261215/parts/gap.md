@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:46:38Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
+lease_until: 2026-12-17T04:23:00Z
 
 ## State of attack
+
+**Round 43 attack.** [Prior evidence and falsification tests](../prior/round43.md). Test whether a second spatial direction can make a hidden slow label pay more than the one-row price. In parallel attack the actual normalized short collision and the nonlinear loss at the specified crossing. A positive edge above a potentially large kernel leaves the vacuum problem open.
 
 **Round 42 handoff.** [The first-flip target, alternative pressures, crossing, two reading records and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources42.md). At physical period C log L, a fixed polynomial upper on the normalized heat itself and decay of every original centered return at L/2 would suffice for a unique vacuum and edge at least 3/C on a total nontrivial matching. Both estimates and the interacting construction remain open. The local massless comparison outside the first crossing violates the short test. No claim for general Yang–Mills.
 

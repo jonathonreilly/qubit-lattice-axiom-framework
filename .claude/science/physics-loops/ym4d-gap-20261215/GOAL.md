@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. SP46 retains the heat left after removing one potentially invisible top direction in the two-circle read. A lower bound near one half would suffice in a specified logarithmic interval. The Wilson estimate is open.
+
 17 December 2026 UTC. PC46 gives a conditional subsequential construction for the whole bounded positive-time local class. The original-side heat test can approach two within the cubic delay margin and sometimes exceed it by a controlled power. CC46 controls each component of physical momentum under sublinear long log heat. The required heat bounds and Yang–Mills identification are open.
 
 17 December 2026 UTC. MX46 bounds the information in two entire local records on the original cylinder by ordinary heat on an auxiliary cube. It removes the coupling restriction for a calibration obstruction on growing physical boxes. Test the actual information and heat costs at fixed and logarithmic times.

@@ -1,0 +1,6 @@
+1331 ordered spectra and two-state equality passed
+L, scaled margins 8 -3.870758 -0.374266 0.062806
+L, scaled margins 16 -7.873987 -0.374908 0.093784
+L, scaled margins 32 -15.874752 -0.374989 0.109379
+L, scaled margins 64 -31.874938 -0.374999 0.117188
+weighted swap, tail and repeated-pair read 881/1681 104329/215168 1

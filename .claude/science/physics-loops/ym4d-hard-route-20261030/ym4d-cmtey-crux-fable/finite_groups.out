@@ -1,0 +1,40 @@
+Q_8: order 8; c_4 = N(0) = 736; c_4/|G| = 92; 15 log(c_4/|G|) = 67.826829
+  single-plane twist in plane (0, 1): N = 96, ratio = 3/23
+  single-plane twist in plane (0, 2): N = 96, ratio = 3/23
+  single-plane twist in plane (0, 3): N = 96, ratio = 3/23
+  single-plane twist in plane (1, 2): N = 96, ratio = 3/23
+  single-plane twist in plane (1, 3): N = 96, ratio = 3/23
+  single-plane twist in plane (2, 3): N = 96, ratio = 3/23
+  time-space twist v = (0, 0, 0): N = 736, z_v = 1
+  time-space twist v = (0, 0, 1): N = 96, z_v = 3/23
+  time-space twist v = (0, 1, 0): N = 96, z_v = 3/23
+  time-space twist v = (0, 1, 1): N = 96, z_v = 3/23
+  time-space twist v = (1, 0, 0): N = 96, z_v = 3/23
+  time-space twist v = (1, 0, 1): N = 96, z_v = 3/23
+  time-space twist v = (1, 1, 0): N = 96, z_v = 3/23
+  time-space twist v = (1, 1, 1): N = 96, z_v = 3/23
+  zbar = mean of z_v over the eight v = 11/46 = 0.239130
+  c_1 = 8
+  c_2 = 40
+  c_3 = 176
+  c_4 = 736
+2T (binary tetrahedral): order 24; c_4 = N(0) = 5856; c_4/|G| = 244; 15 log(c_4/|G|) = 82.457523
+  single-plane twist in plane (0, 1): N = 96, ratio = 1/61
+  single-plane twist in plane (0, 2): N = 96, ratio = 1/61
+  single-plane twist in plane (0, 3): N = 96, ratio = 1/61
+  single-plane twist in plane (1, 2): N = 96, ratio = 1/61
+  single-plane twist in plane (1, 3): N = 96, ratio = 1/61
+  single-plane twist in plane (2, 3): N = 96, ratio = 1/61
+  time-space twist v = (0, 0, 0): N = 5856, z_v = 1
+  time-space twist v = (0, 0, 1): N = 96, z_v = 1/61
+  time-space twist v = (0, 1, 0): N = 96, z_v = 1/61
+  time-space twist v = (0, 1, 1): N = 96, z_v = 1/61
+  time-space twist v = (1, 0, 0): N = 96, z_v = 1/61
+  time-space twist v = (1, 0, 1): N = 96, z_v = 1/61
+  time-space twist v = (1, 1, 0): N = 96, z_v = 1/61
+  time-space twist v = (1, 1, 1): N = 96, z_v = 1/61
+  zbar = mean of z_v over the eight v = 17/122 = 0.139344
+  c_1 = 24
+  c_2 = 168
+  c_3 = 1008
+  c_4 = 5856

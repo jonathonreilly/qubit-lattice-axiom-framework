@@ -1,0 +1,5 @@
+cycle sizes [2, 2, 2, 2] pairings 105 nonzero rank deficit 104
+cycle sizes [3, 3, 4] pairings 945 nonzero rank deficit 46
+joint count exponent at v=L^(3/5), per pair -8/5
+independent plaquette stencil factor 1832624140942590534
+one shared time, exact double-tie probability at L=16 1/256

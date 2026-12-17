@@ -3,6 +3,8 @@ lease_until: 2026-12-17T12:40:00Z
 
 ## State of attack
 
+**FP51.** At every positive coupling, the actual squared order-32 time differences of a Wilson plane satisfy $E Y^v\le D_1[C/L+Cv^4/L^3]^v$ for every integer $v\ge1$. Both signs in both spatial coordinates are used. A dependency of the time rows restricts the matching of their active positions. The high-difference estimate at order $L^{3/5}$ does not by itself control a long change. [four51.md](../../../../../research/mass-gap/ym4d-20261215/followup/four51.md) · [four51.py](../../../../../research/mass-gap/ym4d-20261215/followup/four51.py) · [FOUR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOUR51.txt)
+
 17 December 2026 UTC. [Round 51 prior](../prior/round51.md). Test both signs of both spatial diagonals with shared times in JD50. Preserve the actual heat price and seek an improvement at long lag. Keep the stationary overlap, scalar conditional test, common-period tensors and the calibrated matching problem live. A hidden sign, a massless gas and a rare state test different failures.
 
 **RAD50.** In the stationary Wilson law both forward and reverse endpoint informations are at least $c(n/j)^3$ for $\sqrt\beta\ge Cj^4$, $n\ge C j^{1+\varepsilon}$, even after exact flat and spatial averaging. Two decreasing radial tests have opposite biases under the correlated Gaussian. A conditional comparison up to arbitrary shifts pays for exponential upper tails. This makes SEAM50 sharp at fixed microscopic lags in the volume regime. The physical period lies outside the hypothesis. [radial50.md](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.md) · [radial50.py](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.py) · [RADIAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RADIAL50.txt)
@@ -754,6 +756,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: FP51 → avoid charging the maximum over short increments in the recovery of the plane change. Try a conditioned path of high increments with a relative entropy budget paid under the real thermal closure. Check the common-time rank count and the conversion to the original stationary law.
 
 - argued: RAD50 (1) rules out subvolume reverse cost at fixed weak-field lattice lag. Next exploit bridge length, integrating ultraviolet modes before the two-end comparison. At the physical period bound the exterior-dependent part of the conditional shifts or disprove its required smallness using the massless control. Retain the direction $D(\pi^2\Vert K_j\pi^2)$.
 

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:44:35Z
+lease_until: 2026-12-17T15:47:45Z
 
 ## State of attack
+
+**OD53.** On MA53’s volume-first laws the part of a local word left after subtracting its 01 square average has squared mass below energy r at most a constant times (Rr)² times its raw squared norm. A massless Gaussian saturates this power and defeats relative contraction. In the continuous construction eight offsets per word at each support size recover every bounded positive band, with a fifth-root loss down to zero. BA53’s surviving packets force surviving square averages. [odd53.md](../../../../../research/mass-gap/ym4d-20261215/followup/odd53.md) · [odd53.py](../../../../../research/mass-gap/ym4d-20261215/followup/odd53.py) · [ODD53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ODD53.txt)
 
 **AS53 and SP53 sharpened.** The massive gas passes (6) on every DS52 lattice at physical periods at least 50 in its units, for every allowed width. The light gas violates it by a positive scaled margin uniformly in those choices in the ordered limits. In the ordinary full-range estimator, finite trial variance forces an infinite second moment of the number of endpoint samples. All smaller positive moments can be bounded simultaneously. [angular53.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.md) · [ANGULAR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR53.txt) · [sampling53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.md) · [SAMPLING53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SAMPLING53.txt)
 
@@ -802,6 +804,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: OD53 (1)–(9) in the paired-period setting of MA53. Sign under reflection followed by tangential averaging buys two powers without a seed. Quantitative recovery uses a polynomial in the joint translation multipliers and (8) at very small momentum.
+
+- open: Bound the norm ratio after every wait by one common factor below one over a fixed physical increment for the positive parts of all buffered square averages. Eight offsets per local word suffice for band detection, but no finite list suffices. Control the full zero sector separately and justify the target matching and volume comparison.
 
 - argued: the all-width separation in AS53 and sharp batch moment threshold after SP53 (7) → prove the genuine thermal loss lower or bound the full integrated prediction analytically, without presuming a sampler, a concentration rate on computational cost or an identification of the Gaussian control with Wilson.
 

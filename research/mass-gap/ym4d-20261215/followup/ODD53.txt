@@ -1,0 +1,9 @@
+square order and maximal generator length 8 4
+least sampled real multiplier, proved floor 0.7608448626836213 0.32770991402245986
+wait, return, massless ratio, unit mass shifted ratio 1 0.1111111111111111 0.36 0.04872070196518057
+wait, return, massless ratio, unit mass shifted ratio 10 0.0022675736961451248 0.833648393194707 0.11282204141275275
+wait, return, massless ratio, unit mass shifted ratio 1000000 2.499997500001875e-13 0.999998000004 0.13533501256658756
+momentum, odd multiplier 0.5 0.012587856692363118
+momentum, odd multiplier 0.05 0.001021344940137456
+momentum, odd multiplier 0.0005 1.018917546318358e-05
+momentum, odd multiplier 5e-07 1.0189173035255783e-08

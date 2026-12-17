@@ -1,0 +1,6 @@
+gradient, missing spatial term, moment, missing shift 0.3565290 0.1344144 1.1139881 1.0122231
+equal precision factor and late tilted ratio OK
+repeated-sign sufficient statistic OK
+B 4 equal / narrow / mean rate 1.00000 0.88118 0.36838
+B 16 equal / narrow / mean rate 1.00000 0.98234 0.09388
+B 64 equal / narrow / mean rate 1.00000 0.99770 0.00101

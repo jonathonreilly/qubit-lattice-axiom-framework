@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. XC46 uses opposite central rotations for directions selected from an observed exterior. A coherent gapped comparison exposes the extra terminal cost of fixed randomized rates. Retain the ordinary-field and arbitrary-wait tests.
+
 17 December 2026 UTC. MW46 uses reflected absorption and two returns to compare bounded packet lists through a larger weak-coupling range. Keep the additional MC46 pairing conditional while testing the fourth-moment and support steps.
 
 17 December 2026 UTC. RC46 transfers conditional row entropy and ZC46 handles repeated projections at cubic cost. In the long-heat regime they constrain a band of translations and the absolute overlap of slow states. Neither result excludes invisible invariants.

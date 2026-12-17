@@ -1,0 +1,6 @@
+weight 1/100 swap 15061626/13260001 log and Jensen 0.1273981 -0.0534666
+weight 1/1000000000 swap 15061626/13260001 log and Jensen 0.1273981 -0.0534666
+m 100 g 0.01 conditional return 0.9900498
+m 100 g 1.0 conditional return 0.3678794
+m 10000 g 0.0001 conditional return 0.9999000
+m 10000 g 1.0 conditional return 0.3678794

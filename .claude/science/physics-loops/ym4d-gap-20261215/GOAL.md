@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead58
-lease_until: 2026-12-17T23:22:47Z
+lease_until: 2026-12-17T22:57:14Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. [SW58](../../../../research/mass-gap/ym4d-20261215/followup/swap58.md) compares all events by integrating two annuli before exchanging their interiors. It does not control ratios after normalization by a vanishing return. Try [CR58 (6)](../../../../research/mass-gap/ym4d-20261215/followup/critic58.md) on the actual paired-row predictions, and the exact information threshold and matching tests in [the handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources58.md).
 
 17 December 2026 UTC. [CR58 (6)](../../../../research/mass-gap/ym4d-20261215/followup/critic58.md) needs vector fields for the actual predictions at only a positive fraction of radii, without a uniform path diffusion gap. Attack that cost or the [CHC58](../../../../research/mass-gap/ym4d-20261215/followup/chc58.md) residual. The [CHT58](../../../../research/mass-gap/ym4d-20261215/followup/cht58.md) seed uses the exact positive square root and cannot be assumed on [PE58](../../../../research/mass-gap/ym4d-20261215/followup/period58.md) slabs. Keep [CHM58](../../../../research/mass-gap/ym4d-20261215/followup/chm58.md) for normalized rare directions. Reject any sufficient test that misses a single slow independent mode.
 

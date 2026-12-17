@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead58
-lease_until: 2026-12-17T23:22:47Z
+lease_until: 2026-12-17T22:57:14Z
 
 ## State of attack
+
+**SW58 and round 58 handoff.** On the CHM58 inputs, two independently pinned interiors give an exact likelihood-ratio bound $e^{C(\beta+m^3\beta^{1/4})}$ uniformly over all interior events, even after rare conditioning. The conditional mean on a wider surface is an exact bounded representative in reflected space. A collapsing bit still meets a growing allowance of this size. The required loss after arbitrary waits remains open. [swap58.md](../../../../../research/mass-gap/ym4d-20261215/followup/swap58.md) · [swap58.py](../../../../../research/mass-gap/ym4d-20261215/followup/swap58.py) · [SWAP58.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SWAP58.txt) · [sources58.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources58.md)
 
 **TT58, CHT58 and PE58.** For the two complete opposite rows or PE57's exact labels at $n=4M$, $I\le0.1678$ nats implies $x_{2M}\le1/44$ by comparing the second eigenvalue to a nonnegative rank-two projection. The prefix comparison costs $4V$ in place of $9V$, and the fixed-tolerance expected draw count is $O(BN\log^3(128BN))$ with potentially exponential cost per draw. Separate thicker slabs use precision $A\sqrt{\beta\log\beta}$ and extra labels whose entropy can still be large.
 
@@ -909,6 +911,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: At growing inverse coupling obtain integrated divergence cost $Cj$ and a fixed relative error below one on a positive fraction of CR58 radii, or the exact CHT58 information upper on the stated shape. SW58 requires distant pins and gives no such decay alone. Seek a nonvanishing bounded signal under MA58 (10) and a total continuum match.
+
+- argued: SW58 (1)–(5) on the stated CHM58 and geometry inputs, including the exact comparison of arbitrarily rare events. No independent closure.
+
 - open: Construct CR58 (6) on a positive fraction of the thermal radii at integrated cost $Cj$ with relative squared residual $r^2<1$, for $M=2mj$, $n=2M$, $aj$ bounded and $m/\log(2+\beta j)\to\infty$. Or prove $\limsup I<0.1678$ nats on the two exact cuts at $n=4M$ with bounded $aM$. Control all normalized sectors. Establish MA58's growing upper interval, a nonvanishing witness in (10), and total nontrivial field matching.
 
 - argued: TT58 (1)–(6), CHT58 (1) and its threshold, PE58 (1)–(9), CR58 (1)–(6), OF58 (1)–(4), CHC58 (1), MA58 (1)–(10), CHM58 (1)–(6) under the respective inputs. None supplies the large-coupling thermal upper.
@@ -1704,6 +1710,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check the conditional shell comparison against [CHM58](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/6fdc9551599a2356d26f4b7527326d134e8f0908), including disjoint exterior support, partition cancellation and uniformity given both a rare event and a remote pin. Check the recent thermal threshold and row tests at the same revision.
 
 - Challenge both signs of the two-prefix cost, the projection tangent at the seed endpoint, sparse disclosure normalization, row-force metric, terminal Gaussian independence and the last unpaired row. Reconstruct the boundary gauge, annulus and conditional errors independently. Same-family probes only.
 

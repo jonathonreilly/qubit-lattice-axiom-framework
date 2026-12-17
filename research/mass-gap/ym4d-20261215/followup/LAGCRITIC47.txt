@@ -1,0 +1,5 @@
+Filter degree, exact absolute coefficient sum, tail ceiling 26 1393 1393/16777216
+Aliased points recovered, unmodulated miss 8 yes
+Width, splitting ratio, other heat ceiling 8 1.00000338 0.0345817
+Width, splitting ratio, other heat ceiling 32 1.00000000 0.00669672
+Width, splitting ratio, other heat ceiling 128 1.00000000 0.00141494

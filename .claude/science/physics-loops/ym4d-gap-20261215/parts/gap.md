@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**EH44.** On the indicated local inputs, for each fixed $0<\delta<1/100$, $\lambda=\sqrt\beta$ large, every integer $1\le u\le\lambda^{37/36-\delta}$ and even $n\ge K_\delta u$, $\log Z^0_{2u}(n)\ge c_\delta(n/u)^3$. This contradicts GA30.5 at logarithmic periods in reach. For dyadic spacings $1/r$ in that range with $r,n/r\to\infty$, a centered bounded radial probe has limiting return $\sim A T^{-8}$ and fixed-increment ratio tending to one after **every** diverging wait. Even a small-box neutral seed $\le5\cdot10^{-5}$ at $s/4$ is excluded uniformly for $8\mid s$, $16\le s\le B\lambda^{37/36-\delta}$ for any fixed $B$. No edge conclusion at the positive MC35 crossing. [exterior44.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.md) · [exterior44.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.py) · [EXTERIOR44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR44.txt)
+
 **SHL44.** On the local MW44 and WB43 estimates the entire DC44 window needs only $n/r\to\infty$. All deterministic real arrays bounded by $C r^{-2}$ on the cell have bounded first moment. Their Fourier tests have signed error $O(D^{-2})+o_D(1)$ against the complete exterior beyond $C_* Dr$ on the original Wilson law. A bounded derivative test controls a compact exact plus coexact source. Reflection on the even sublattice and a same-scale absorption control the far error. This supplies the conditional input of HI39, without assuming independence of the boxes. [shell44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.md) · [shell44.py](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.py) · [SHELL44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHELL44.txt)
 
 **SL44.** For $k$ separated raw spacetime $b$-cubes, the weighted exterior and the product of their true marginals approximate the joint law in signed variation to $C\sqrt{k}\, b^2\log(2R)/R$ with arbitrary unit endpoint vectors. Here $R\le\beta^{1/4}$, $n\ge64R$, end distance $\ge32R$, separation $\ge48R$, $b\le\sqrt R$. One Gaussian comparison acts on the whole array. The same price bounds every unit spatial mark centered and compressed to the entire band $1_{[1-a,1]}(T)$ when $aR$ is bounded. No survival of a fixed physical cell follows. [criticslow44.md](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.md) · [criticslow44.py](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.py) · [CRITICSLOW44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITICSLOW44.txt)
@@ -565,6 +567,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: EH44 → At the actual stationary positive crossing, prove or disprove $\log Z^0_{2u}\le L^{\xi+o(1)}$ for some $\xi<1$ at $2u/m\sim C\log L$. Try to close the local moving-frame loss $\lambda^{-1}(r/M)^3\sqrt M$ beyond this window. Keep a total matched system, charged survival and exclusion of all zero modes as separate obligations.
+
 - argued: SHL44 → Derive actual Perron heat obstruction at all periods in reach, with centered long-wait witnesses. Push the scale beyond $r=\lambda^{37/36-\delta}$ by controlling the moving-frame cost.
 
 - argued: SL44 → Control marks reaching the physical scale or a complementary coarse record under the same endpoint norms. Explain how any estimate excludes a static global bit invisible to a sparse array.
@@ -956,6 +960,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Falsify the scale joins, parity absorption and history accounting in EH44, or test if a common exterior estimate can be made for a positive-crossing observable after arbitrary waits.
 
 - Challenge SHL44's change of trees at the even sublattice, conditional history test, and the order of fixed-D shell absorption.
 

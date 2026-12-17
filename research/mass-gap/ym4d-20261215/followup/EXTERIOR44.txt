@@ -1,0 +1,5 @@
+middle scale exponents -13/36 -181/900 -11/18
+LC43 threshold at 5e-5 passes, 6e-5 fails
+radial power control and increasing unit-lag ratios 0.100088 0.648860 0.969526 0.998050 0.999992
+small overlap, gapless cube and mass penalty controls pass
+pair information, independent four, copied four 0.130812 0.523248 0.130812

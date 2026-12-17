@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The bounded radial witness now forces a fixed-increment ratio approaching one at every diverging wait in the indicated Wilson window. The entire neutral log heat there grows at least cubically in the spatial-to-time ratio. Seek the upper test only on trajectories escaping this obstruction. Reverse course if the local chart inputs or the passage to an exterior score fail.
+
 17 December 2026 UTC. The corrected drift constrains the stationary positive crossing to a smaller coupling range. The smooth Gaussian limit has soft local signals and therefore gives an adverse test for the heat proposal. Test the same estimates against arbitrary exterior readings before applying them to a growing array.
 
 17 December 2026 UTC. A common set now controls the whole record of consecutive returns, but a slower independent neutral mode can leave every sign statistic unchanged. Test the actual neutral fluctuations and their visibility on scaled supports.

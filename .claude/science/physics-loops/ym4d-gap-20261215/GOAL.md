@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The two-layer lower bound rules out an extension of NT43 through the same full-law closeness estimate in its stated class at n of order √β or larger. A different marginal comparison or a compensated change of more link directions is needed.
+
 17 December 2026 UTC. VT44 and OT44 narrow the twist comparison. On large cubes the present full-trajectory argument has the correct logarithmic order for its prescribed transformation. The unresolved price is after the interior variables are eliminated. Revisit the trajectory approach if most planes can be read without losing control of the Jacobian.
 
 17 December 2026 UTC. The projected heat test entails an area exponent for a single twist on all sufficiently large cubes. Compare against a genuine lower bound using smooth changes of the original link variables. If they still pay area, attack the cost after integrating out the interior.

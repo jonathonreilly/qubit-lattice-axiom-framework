@@ -1,0 +1,3 @@
+Symmetric quaternion cost and reversed-sign rejection passed
+Free cube transverse and boundary ranks 81 55
+Adjacent-layer multiplier controls passed

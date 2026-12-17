@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead54
-lease_until: 2026-12-17T16:34:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead55
+lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
+
+[Round 55](../prior/round55.md) bounds the angle of a near-saturating loss vector with **every** strip at once. Its best single-strip relative error tends to one for any bounded width ratio. Test gain on delocalized states in the entire axial band. Keep the stationary heat, matching and simplicity obligations separate.
 
 **Round 54 handoff.** [sources54.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources54.md) gives the separate constructions, exact source boundaries and 14 replayed checks. The main open estimate is a uniform increase above $d_*=0.45806652\ldots$ in AW54 (4) on a total matched algebra. SL54 gives it in a fixed-width time-zero strip. A massless fixed-support control defeats extending it to unrestricted waits. Nontrivial physical matching and the entire zero sector remain separate.
 

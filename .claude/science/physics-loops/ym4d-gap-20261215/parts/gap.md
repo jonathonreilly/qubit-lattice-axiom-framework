@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**DS56.** A joint rotation and force comparison suppresses the remaining two-versus-two split of a resampled Wilson line. The exponential moment of $\lambda\beta\sum_{i\in I}|u_i-u'_i|^2$ is at most $e^{2|I|}$ on every specified set of free times with arbitrary spatial rows pinned. This averages over the sampled common exterior. Next carry it through changes of the line endpoints. [split56.md](../../../../../research/mass-gap/ym4d-20261215/followup/split56.md) · [split56.py](../../../../../research/mass-gap/ym4d-20261215/followup/split56.py) · [SPLIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPLIT56.txt)
+
 **Round 56, first step.** [The temporal force test](../prior/round56.md) controls the change in a split across one crossing, using both real and imaginary parts of the relative quaternion. Next exclude long splits in the actual pinned law and attack the shared exterior.
 
 **Round 55 handoff.** [sources55.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources55.md) gives the two routes and their dependencies. The next estimate is a uniform margin below $1/\sqrt2$ for the middle prediction on a four-arc Wilson bridge at a physical stride, after the two conditional budgets of SC55 and LR55. Control prediction through the shared exterior and the near-cancelling two-versus-two arrangement. RC55 gives a thermally charged alternative if rare endpoints defeat the uniform test. Nontrivial matching and the continuum gap remain open.
@@ -866,6 +868,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Use DS56 to control the endpoint kernel of a line for simultaneous alternatives. Then test all coherent directions left in the exterior, with the exact physical stride and common matching.
+
+- argued: DS56 (1) with SC55 and LR55, via rotation of a 32-site segment, a transverse response and the single-crossing force.
 
 - open: Control the long split forced by small temporal forces at a spatial cancellation. Test a second variation on a fixed free interval and the case next to a pinned row.
 

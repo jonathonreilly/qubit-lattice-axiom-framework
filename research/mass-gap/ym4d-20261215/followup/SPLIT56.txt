@@ -1,0 +1,6 @@
+side 4 distinct shifted faces 384 adjacent-time defect detected
+side 5 distinct shifted faces 384 adjacent-time defect detected
+side 6 distinct shifted faces 384 adjacent-time defect detected
+average gain per shift 1/16 block surplus 42/25
+propagation and exponential moment constants valid
+wrong scalar branch at equal imaginary part detected

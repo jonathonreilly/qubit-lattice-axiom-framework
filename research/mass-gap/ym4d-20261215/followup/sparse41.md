@@ -51,7 +51,7 @@ The common-color projection in RL40 (3) bounds the normalized correlation by $C(
 
 ## 3. Consequences for the slowest signals
 
-In LS41 §3, choose $D\asymp C_0\mu^{-1/8}$ with $C_0$ large, $N\asymp(L/D)^3$. For $u=O(m\log L)$ and $\mu=L^{-o(1)}$, $D^2=o(A)$. Replace $B_i$ there by $B_i^*$ and $D+\log L$ in (7) by $D^2+\log L$. That estimate uses only the size of the local supports and the count at distance $O(M)$, unchanged here. The frozen martingale argument (8) applies without change. Thus the same event $S\ge\mu/2$ is typical under $P$, with product probability at most $\exp(-N\mu^2/32)$. Under the true laws both log likelihoods of LS41 (9) are at least
+In LS41 §3, choose $D\asymp C_0\mu^{-1/8}$ with $C_0$ large, $N\asymp(L/D)^3$. For $u=O(m\log L)$ and $\mu=L^{-o(1)}$, $D^2=o(A)$. Replace $B_i$ there by $B_i^*$ and $D+\log L$ in (7) by $D^2+\log L$. That estimate uses only the size of the local supports and the count at distance $O(M)$, unchanged here. For cylinders delayed far from their cuts use the intermediate chart in LS41 §3 and replace the same term by $D^2/A+A^{-1/2}$. The frozen martingale argument (8) applies without change. Thus the same event $S\ge\mu/2$ is typical under $P$, with product probability at most $\exp(-N\mu^2/32)$. Under the true laws both log likelihoods of LS41 (9) are at least
 $$
                             c L^3\mu^{19/8}                        \tag{5}
 $$

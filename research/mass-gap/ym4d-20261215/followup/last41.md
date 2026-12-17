@@ -81,6 +81,8 @@ $$
 $$
 since at most $C(A/D)^3$ positions can be near each site. For $K=\lceil\mu^{-2}\log L\rceil$, (7) is smaller than every fixed power of $\mu$ times $o(1)$. Thus the raw pair average is $\mu+o_P(\mu)$.
 
+**Time location of the cylinder.** Estimate (7) as displayed uses a patch within $O(m\log L)$ of its cut, as for the fixed buffered words above. For a future cylinder shifted farther from the cut there is an additional step, pointed out by sparsecheck41. Apply (4) first at dyadic $M'\asymp m\sqrt A$, still within its power window. If the two patch centers are separated by at least $2M'$ the other patch is exterior and centering gives $\mu\le C(m/M'+(M')^{-.07})$. This is polynomially small in $L$, impossible under the hypothesis on $\mu$ for all sufficiently large indices. Thus the product is contained in a box of side $O(M')$. In (7) use $D/A+A^{-1/2}$ in place of $(D+\log L)/A$ for this case. All error comparisons used below persist. The same correction in [SP41](sparse41.md) uses $D^2/A+A^{-1/2}$.
+
 For either corresponding preceding filtration $\mathcal F_{i-1}$ let $Y_i=B_i^2-\mathbb E B_i^2$. Then
 $$
   \left\|N^{-1}\sum_i\mathbb E[Y_i\mid\mathcal F_{i-1}]\right\|_1

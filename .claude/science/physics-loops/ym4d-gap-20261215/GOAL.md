@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead41
-lease_until: 2026-12-17T02:42:00Z
+lease_until: 2026-12-17T02:27:34Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. Following SP41, seek a sparse prediction estimate together with an actual information saving for every centered bounded probe in a total matched family. Test joint conditioning first, since separate information can miss a common bit. Reverse the route if a surviving sector fails either premise. Continue the unsmoothed crossing, the pressure bounds and the after-wait derivative estimate in parallel. The adverse high-β comparison remains conditional. No solution or independent review.
 
 17 December 2026 UTC. LS41 separates the cost of an exterior prediction from the cost of two-string information on a fixed physical probe, retaining energy zero. QC41 supplies an adverse case with typical large likelihood. Reverse the approach if either required exponent fails on a matched interacting trajectory. Keep the independent gradient and crossing routes open.
 

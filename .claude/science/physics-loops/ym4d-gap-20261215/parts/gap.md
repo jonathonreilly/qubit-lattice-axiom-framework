@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead41
-lease_until: 2026-12-17T02:42:00Z
+lease_until: 2026-12-17T02:27:34Z
 
 ## State of attack
+
+**Round 41 handoff.** A sparse two-string criterion could test the entire centered matched span including energy zero. The required pair of bounds remains open at an interacting matching. On the conditional Maxwell trajectories a surviving fixed signal violates the information bound. An intermediate chart covers arbitrarily delayed patches in LS41 §3. [Sources, failed tests, fourteen reproduced diagnostics and next estimates](../../../../../research/mass-gap/ym4d-20261215/followup/sources41.md)
 
 **SP41.** In LS41 a smaller conditioning record suffices, giving a less demanding hypothesis for detecting extra vacua. In the QC41 regime the squared prediction cost drops from O(D⁻⁴) to O(D⁻⁸) plus explicit cutoff errors, by summing squared Green columns over a three-dimensional spatial packing. The typical log likelihood bound for each surviving fixed word improves to c L³ μ^(19/8). A static common bit passes a small information budget and fails the prediction test. [sparse41.md](../../../../../research/mass-gap/ym4d-20261215/followup/sparse41.md) · [sparse41.py](../../../../../research/mass-gap/ym4d-20261215/followup/sparse41.py) · [SPARSE41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPARSE41.txt)
 
@@ -496,6 +498,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: on one new nontrivial matching bound sparse histories by shells without losing joint conditioning, obtain the independent information or heat estimate there, and prove totality including all sectors. In parallel test the seam obstruction m⁴/λ^(37/10) and a physical-interval lower gradient response after arbitrary waits. Verify the chart, projection, matching and power limits independently before relying on them.
 
 - argued: SP41 (1)–(5) → estimate only the sparse predictions for a total matched centered family, or exhibit a slow mode that makes this impossible. Need a common strict rate with the information bound to infer a physical edge.
 

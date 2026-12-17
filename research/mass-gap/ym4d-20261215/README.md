@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**HD54.** On the full stationary Wilson cubes a single excited heat at most $1/44$ at time $M\ge1024$, side $2M$, suffices for a rate of at least $(\log44-3.775)/M$ in lattice units on every cube of side $b\ge2M$. Incremental stretching uses an earlier transverse period. The ratio of the ordinary doubled partition function to the squared single one need only reach $1937/2025$. Both tests are open on the physical trajectory. [hard54.md](followup/hard54.md) · [hard54.py](followup/hard54.py) · [HARD54.txt](followup/HARD54.txt)
+
 **ET54.** At any fixed positive coupling, the full remote tail equals the joint translation-invariant algebra of any translation-invariant Wilson Gibbs law, on the CU52 inputs. A joining with conditionally independent interiors can share only the phases. The finite bound uses exterior-dependent signs. A static limit defeats uniform extrapolation. [tail54.md](followup/tail54.md) · [tail54.py](followup/tail54.py) · [TAIL54.txt](followup/TAIL54.txt)
 
 **Round 53 handoff.** [sources53.md](followup/sources53.md) isolates the remaining fixed-interval tests, branch-specific hypotheses, primary readings, adverse examples and replay at 7cbe5409. The slowest surviving signal, vacuum simplicity on the target construction and nontrivial matching there remain open.

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**HD54.** On the full stationary Wilson cubes a single excited heat at most $1/44$ at time $M\ge1024$, side $2M$, suffices for a rate of at least $(\log44-3.775)/M$ in lattice units on every cube of side $b\ge2M$. Incremental stretching uses an earlier transverse period. The ratio of the ordinary doubled partition function to the squared single one need only reach $1937/2025$. Both tests are open on the physical trajectory. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
+
 **ET54.** At any fixed positive coupling, the full remote tail equals the joint translation-invariant algebra of any translation-invariant Wilson Gibbs law, on the CU52 inputs. A joining with conditionally independent interiors can share only the phases. The finite bound uses exterior-dependent signs. A static limit defeats uniform extrapolation. [tail54.md](../../../../../research/mass-gap/ym4d-20261215/followup/tail54.md) · [tail54.py](../../../../../research/mass-gap/ym4d-20261215/followup/tail54.py) · [TAIL54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TAIL54.txt)
 
 **Round 53 handoff.** [sources53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources53.md) isolates the remaining fixed-interval tests, branch-specific hypotheses, primary readings, adverse examples and replay at 7cbe5409. The slowest surviving signal, vacuum simplicity on the target construction and nontrivial matching there remain open.
@@ -810,6 +812,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Prove $p\ge1937/2025$ for the ordinary partition ratio of HD54 §3 on some refining cubes with bounded physical $aM$ and compatible nontrivial matching, or prove the earlier full filtered test (4). Check actual stationary pairings and density, including all possible near-zero sectors.
+
+- argued: HD54 (1)–(5) at common coupling on the full cubes under the stated transfer hypotheses. The physical bound conditional on matching is a loss at a fixed increment after every wait.
 
 - open: Obtain a bound uniform through refinement on the prediction from the exterior of physical boxes or on the slowest surviving signal over a fixed physical interval at all waits. Price the inverse in ET54 (3) for a whole class of slice readings. Check AS53 (6) on Wilson or lower the necessary input to the finite seed. Simplicity on the prescribed continuum and nontrivial matching there remain separate.
 

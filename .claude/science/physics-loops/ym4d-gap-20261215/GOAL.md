@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. HD54 uses the cost of one small increment of each side. Try to reach the seed by the exact independent-row overlap or the filtered moments on the same box. The signed crossed heat terms in HD54 (2) remain available. A single collapsing state defeats both tests.
+
 17 December 2026 UTC. [Round 54](prior/round54.md). ET54 identifies the full exterior tail with joint translation invariants at fixed coupling. This gives extremality within a translation phase. Attack the cost for arbitrary bounded slice readings, the uniform physical problem on the stationary cubes, and matching on the same law. A static limit of ergodic laws prevents exchanging limits here.
 
 17 December 2026 UTC. The [round 53 research handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources53.md) separates the full-cube heat bound from the paired-period concentration estimate. Start with AS53 (6) using Wilson-specific terms. PS53 rules out a universal improvement from common integer powers. Attack the square-averaged survivors of OD53 in parallel, with explicit matching and zero-mode tests.

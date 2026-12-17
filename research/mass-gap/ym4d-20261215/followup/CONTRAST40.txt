@@ -1,0 +1,6 @@
+compact form norm^2 / orthogonal pairing / wrong adjoint 78 0 2
+projection variances for 1,2,4,8 hidden bits 1/4 1/8 1/16 1/32
+true product / shared-color null / iid-site null 1567605649/1099511627776 1689310673/1099511627776 5764801/4294967296
+iid events P(miss), Q(hit) 6.849e-10 1.053e-68
+mixture at N=256, mean log ratio / N and negative probability 0.343866 0.500000
+shared-list score, P0 square / raw even moment 1957201/26873856 433731553/1719926784

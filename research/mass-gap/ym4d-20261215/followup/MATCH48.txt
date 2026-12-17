@@ -1,0 +1,4 @@
+Projected minimum gap fraction 1/128 unshifted distinct centers 4
+Three packing exponents, including positive remainders, agree
+Backward recurrence recovered 7 including aliases
+Rare diagonal contribution exponent -9/7 versus 1 for the squared density

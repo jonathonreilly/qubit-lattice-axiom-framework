@@ -1,0 +1,6 @@
+w=1/2      fixed independent=1.000000000 reused=1.0
+w=1/2      slow  independent=0.500000000 reused=1.0
+w=1/100000 fixed independent=1.000000000 reused=1.0
+w=1/100000 slow  independent=0.500000016 reused=1.0
+dz=0.04 A(1)=0.62155890 A(.79)=0.61125316 -D'=0.17088192 2I=0.17088192
+dz=0.02 A(1)=0.62155890 A(.79)=0.61125316 -D'=0.17088192 2I=0.17088192

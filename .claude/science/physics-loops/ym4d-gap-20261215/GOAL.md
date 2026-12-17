@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. SC51 tests a raw and a tilted completion instead of the variance-weighted pair from DY50. It gives a strict threshold sensitive to a single extra level. Reverse if the directed resistance or low density of the remaining coupling costs more than the physical scale on gapped controls.
+
 17 December 2026 UTC. FP51 uses the rank defects in both signed graphs. Test whether the high difference can control the sum of large first increments by a reflected chain. A worst-case bound on one increment still limits the exponent to $\sqrt L$.
 
 17 December 2026 UTC. [Round 51 prior](prior/round51.md). Test both signs of both spatial diagonals with shared times in JD50. Preserve the actual heat price and seek an improvement at long lag. Keep the stationary overlap, scalar conditional test, common-period tensors and the calibrated matching problem live. A hidden sign, a massless gas and a rare state test different failures.

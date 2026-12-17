@@ -3,6 +3,8 @@ lease_until: 2026-12-17T12:40:00Z
 
 ## State of attack
 
+**SC51.** Keep a long-arc column almost unpredictable in mean during Gaussian preparation. An independent terminal draw from each of the raw and projected posteriors has scalar success probability $p\le e^\epsilon/B+C\sqrt{K\Delta}$ with $\Delta=\log(B_{j-1}/B_j)$. A strict majority at $K=C_0m/(1+\log B)$ on enough odd periods would give heat below two for sufficiently large feasible $C_*$. An exponentially slow sign reaches the half threshold. The population bound remains open. [scalar51.md](../../../../../research/mass-gap/ym4d-20261215/followup/scalar51.md) · [scalar51.py](../../../../../research/mass-gap/ym4d-20261215/followup/scalar51.py) · [SCALAR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SCALAR51.txt)
+
 **FP51.** At every positive coupling, the actual squared order-32 time differences of a Wilson plane satisfy $E Y^v\le D_1[C/L+Cv^4/L^3]^v$ for every integer $v\ge1$. Both signs in both spatial coordinates are used. A dependency of the time rows restricts the matching of their active positions. The high-difference estimate at order $L^{3/5}$ does not by itself control a long change. [four51.md](../../../../../research/mass-gap/ym4d-20261215/followup/four51.md) · [four51.py](../../../../../research/mass-gap/ym4d-20261215/followup/four51.py) · [FOUR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOUR51.txt)
 
 17 December 2026 UTC. [Round 51 prior](../prior/round51.md). Test both signs of both spatial diagonals with shared times in JD50. Preserve the actual heat price and seek an improvement at long lag. Keep the stationary overlap, scalar conditional test, common-period tensors and the calibrated matching problem live. A hidden sign, a massless gas and a rare state test different failures.
@@ -756,6 +758,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SC51 (1)–(4) → prove a fixed positive lower for the probability on actual projected odd Wilson circles under the positive MC35 calibration. To reach strict vacuum dominance via this bound seek a uniform margin above one half. Preserve the independent completion from the other law, the preparatory history and all long-arc weights.
 
 - argued: FP51 → avoid charging the maximum over short increments in the recovery of the plane change. Try a conditioned path of high increments with a relative entropy budget paid under the real thermal closure. Check the common-time rank count and the conversion to the original stationary law.
 

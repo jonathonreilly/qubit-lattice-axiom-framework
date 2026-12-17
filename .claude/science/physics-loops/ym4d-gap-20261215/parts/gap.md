@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**SHL44.** On the local MW44 and WB43 estimates the entire DC44 window needs only $n/r\to\infty$. All deterministic real arrays bounded by $C r^{-2}$ on the cell have bounded first moment. Their Fourier tests have signed error $O(D^{-2})+o_D(1)$ against the complete exterior beyond $C_* Dr$ on the original Wilson law. A bounded derivative test controls a compact exact plus coexact source. Reflection on the even sublattice and a same-scale absorption control the far error. This supplies the conditional input of HI39, without assuming independence of the boxes. [shell44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.md) · [shell44.py](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.py) · [SHELL44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHELL44.txt)
+
 **SL44.** For $k$ separated raw spacetime $b$-cubes, the weighted exterior and the product of their true marginals approximate the joint law in signed variation to $C\sqrt{k}\, b^2\log(2R)/R$ with arbitrary unit endpoint vectors. Here $R\le\beta^{1/4}$, $n\ge64R$, end distance $\ge32R$, separation $\ge48R$, $b\le\sqrt R$. One Gaussian comparison acts on the whole array. The same price bounds every unit spatial mark centered and compressed to the entire band $1_{[1-a,1]}(T)$ when $aR$ is bounded. No survival of a fixed physical cell follows. [criticslow44.md](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.md) · [criticslow44.py](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.py) · [CRITICSLOW44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITICSLOW44.txt)
 
 **DL44.** On TR44 separation, order the basis by charged loss. At any $N$ successive deterministic gaps the true label increments differ in variation from the product of their true lag laws by $\le CN D_J/\Gamma$ on every tested subgroup $J$. A vanishing-mesh deterministic grid with $N D_J/\Gamma\to0$ recovers the walk. An exact one-step excess condition suffices to recover the microscopic path. Rapid correlated reversals defeat this stronger conclusion from separation alone, even at strictly positive spectrum. [labelcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.md) · [labelcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.py) · [LABELCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LABELCHECK44.txt)
@@ -563,6 +565,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SHL44 → Derive actual Perron heat obstruction at all periods in reach, with centered long-wait witnesses. Push the scale beyond $r=\lambda^{37/36-\delta}$ by controlling the moving-frame cost.
+
 - argued: SL44 → Control marks reaching the physical scale or a complementary coarse record under the same endpoint norms. Explain how any estimate excludes a static global bit invisible to a sparse array.
 
 - argued: DL44 → Bound or refute one-step excess $o(D_J)$ for the Wilson sign labels on a separated sequence. The neutral seed and sector survival in a matched limit remain open.
@@ -952,6 +956,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge SHL44's change of trees at the even sublattice, conditional history test, and the order of fixed-D shell absorption.
 
 - Try to break SL44 (11) with a hidden selector shared across all cells, and check its matrix derivatives at dyadic seams and inside the positive hemisphere.
 

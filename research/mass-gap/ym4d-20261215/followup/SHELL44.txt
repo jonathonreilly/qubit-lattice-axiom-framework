@@ -1,0 +1,5 @@
+cochain cross term, reversed one face sign: 0 12
+parity cells and reflected path sign: exact
+reflection triples, saturation checks: 125 96
+delta 0 score and tree powers 0 -1/18 -1/36 0
+delta 1/200 score and tree powers -19/1600 -4351/72000 -67/1440 -19/1600

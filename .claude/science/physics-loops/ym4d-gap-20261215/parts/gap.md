@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:37:00Z
 
 ## State of attack
 
+**CP49.** The triangle and two infinite cycle sums weaken DP48 at the same threshold. Conditional on the corresponding Wilson upper and calibration, they imply $1-r^j\gtrsim D,D^2,D^{5/2}$ respectively. The last two exponents are sharp under the scalar tests on the comparison semigroups. The independent-copy cost can be exponential in the cap. No Wilson upper or independent check. [period49.md](../../../../../research/mass-gap/ym4d-20261215/followup/period49.md) · [period49.py](../../../../../research/mass-gap/ym4d-20261215/followup/period49.py) · [PERIOD49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD49.txt)
+
 **DR49.** On the actual Gaussian read of the odd neutral seam, replacing the full drift with the opposite-end covariance of (4) costs at most $2\tanh(\Delta/2)$ in integrated half-square, where $\Delta=h_{j-1}-h_j$. The regularized log error is at most three. Equation (5) covers every centered neutral direction. The large conditional cross covariance in (7) remains open. [drift49.md](../../../../../research/mass-gap/ym4d-20261215/followup/drift49.md) · [drift49.py](../../../../../research/mass-gap/ym4d-20261215/followup/drift49.py) · [DRIFT49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DRIFT49.txt)
 
 **ZM49.** Write $D=1+\log Z_{n/2}$. At physical delay $L^2$, the whole nonzero lattice momentum contribution to every bounded local return is $O((D+\log L)/L)$ when $D=o(L)$. This uses time smoothing on the actual field, diagonal displacement and axial convexity. At $n/m^2\to\infty$ the LW47 spectral price can then use just the exact zero-momentum neutral sector with no loss of its $L^{4/3}/\log L$ window for polynomial heat. Test the projected hinge or that sector's heat at the unchanged calibration. Same-family only. [zero49.md](../../../../../research/mass-gap/ym4d-20261215/followup/zero49.md) · [zero49.py](../../../../../research/mass-gap/ym4d-20261215/followup/zero49.py) · [ZERO49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ZERO49.txt)
@@ -716,6 +718,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CP49 → attack the resolvent integral for heat between two and seven with both roots and true normalization. Control larger heat separately. Test the exact zero sector using its own independent-circle law.
 
 - argued: DR49 → bound the posterior cross covariance on the loss-weighted high-covariance set in (7). For heat, test the intermediate measure of (4), with the actual long arc, at a positive fraction of the odd periods.
 

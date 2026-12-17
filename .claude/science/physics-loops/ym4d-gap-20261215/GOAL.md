@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Compare every possible exchange on two common roots, using one fixed choice of labels and paying the multiplicity of the actual splits. Try this on the exact spatial sector.
+
 17 December 2026 UTC. Keep the law tilted by the true long arc until its denominator cancels. Bound the remaining opposite-end covariance in the directions carrying the terminal loss.
 
 17 December 2026 UTC. Use axial convexity on a time average to remove all nonzero momentum, including aliases and momenta approaching zero. Test the exact translation-invariant heat and look for a second visible zero mode there. No coverage claim for unmatched states.

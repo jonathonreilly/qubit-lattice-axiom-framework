@@ -1,0 +1,11 @@
+tilt 0   1e6 * lower Var(x0) floor 250000
+tilt 1   1e6 * lower Var(x0) floor 221725
+tilt 3   1e6 * lower Var(x0) floor 109539
+tilt 12   1e6 * lower Var(x0) floor 9918
+tilt 30   1e6 * lower Var(x0) floor 1637
+tilt 60   1e6 * lower Var(x0) floor 413
+tilt 100   1e6 * lower Var(x0) floor 149
+noise t 1/2 two-link second moment 374839/3600 mixed term 19849/400
+noise t 1/9 two-link second moment 30410503/2657205 mixed term 152366/531441
+noise t 1/25 two-link second moment 6081080689/732421875 mixed term 16176314/732421875
+four-torus orbits by nonempty subset size [1, 7, 7, 14, 7, 7, 1, 1]

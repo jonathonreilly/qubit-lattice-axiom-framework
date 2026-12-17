@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. On the projected law require a reserve beyond the first excited level, even if the latter is arbitrarily slow. Use the cubic correction to the true conditional read and test whether physical-scale marks increase the reserve.
+
 17 December 2026 UTC. Use the differentiated gauge equation at fixed raw links to test the curl error. Keep the second use of one annulus. Do not interpret the chart exponent as a physical scaling law.
 
 17 December 2026 UTC. Keep the local chart below the square-root coupling scale. Test the same outer annulus twice and vary only auxiliary normals to probe the soft coefficient. Check the affine derivatives, polynomial powers and margins.

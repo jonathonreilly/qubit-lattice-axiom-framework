@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:37:00Z
 
 ## State of attack
 
+**MA49.** On all link-multiaffine polynomials of degree at most $d$ the true normalized raw transition has Rayleigh quotient at least $5000^{-d}$ for $\beta\ge2$, uniformly in volume. On three centered spatial plaquette sums this supplies the tail needed for ZM49 even at zero-sector heat $B_j=2$ without strict slack. A heat upper and the construction are separate. [multiaffine49.md](../../../../../research/mass-gap/ym4d-20261215/followup/multiaffine49.md) · [multiaffine49.py](../../../../../research/mass-gap/ym4d-20261215/followup/multiaffine49.py) · [MULTIAFFINE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MULTIAFFINE49.txt)
+
 **CK49.** The gauge derivative in a common frame bounds the change of the soft curl directly. The listed OU49 estimates would extend the pressure bound to $\lambda^{51/50}$ by new choices of the shell powers. These require the same unverified chart inputs and still allow gapless heat. [check49.md](../../../../../research/mass-gap/ym4d-20261215/followup/check49.md) · [check49.py](../../../../../research/mass-gap/ym4d-20261215/followup/check49.py) · [CHECK49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK49.txt)
 
 **OU49.** With the listed chart inputs and the proposed cancellations, the pressure bound extends to $\log H_j\lesssim_{\log}(n/\min(n,j,\lambda^{1+10^{-5}}))^3$, $\lambda=\sqrt\beta$. The estimate remains extensive on the stated scaling inputs and permits massless behavior. The Jacobian bounds, exterior normal shift and packet comparison require independent review. [outside49.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside49.md) · [outside49.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside49.py) · [OUTSIDE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE49.txt)
@@ -722,6 +724,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: MA49 → sharpen the exponentially small reserve at the actual MC35 positive calibration and test the endpoint upper in the spatially invariant neutral sector. Check the multiplicative correction and one-link estimates.
 
 - argued: CK49 → check the shifted central linear moment and each higher derivative estimate with growing b and l before relying on the extended power. Control the remaining physical scales.
 

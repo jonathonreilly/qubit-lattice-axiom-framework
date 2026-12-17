@@ -1,0 +1,4 @@
+Lag and padding tests 24750 overlaps after reducing five classes to four 12738
+Rational moving thresholds 42 two balanced costs and both residuals
+Stay weight 3 padded and direct traces 58 gap perturbations detected 36 missing heat factor detected 0
+Stay weight 49 padded and direct traces 58 gap perturbations detected 36 missing heat factor detected 4

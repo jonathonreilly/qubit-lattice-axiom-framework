@@ -1,0 +1,12 @@
+L, D, log L powers of V 4/3 -5/3 -1
+Time price and plane exponent match. Newton and group scales match.
+D exponent 0 log(k/L^gamma) 314.9127
+D exponent 1/2 log(k/L^gamma) 307.2374
+D exponent 1 log(k/L^gamma) 299.5621
+log L 10 log(V0/L^(13/10)) -1.96925
+log L 100 log(V0/L^(13/10)) -1.27184
+log L 1000 log(V0/L^(13/10)) 26.42558
+bits 32 initial slow share at most 2^-30 waited squared slow/fast above 2^32
+bits 128 initial slow share at most 2^-126 waited squared slow/fast above 2^128
+bits 512 initial slow share at most 2^-510 waited squared slow/fast above 2^512
+Slow sign beyond V0 rejected by the infinite cost test.

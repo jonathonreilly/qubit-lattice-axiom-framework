@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. LW47 supersedes the SW47 window. Compose tilted absolute changes on separate time intervals before reflecting in space. This preserves the exponent of a short interval after paying the real circumference price.
+
 17 December 2026 UTC. PC47 uses two conditional cuts and an antisymmetric clipped insertion. The resulting SW47 delay window has logarithm small compared with $L^{5/4}/(\log L)^{3/4}$ at bounded heat. Extend the increments by comparing time intervals before the short-direction reflection.
 
 17 December 2026 UTC. SC47 computes the actual tangential seam at unequal periods. Time alone can grow by an arbitrary integer factor at linear log-heat cost. Use this to extend the plane probability beyond a single spatial side.

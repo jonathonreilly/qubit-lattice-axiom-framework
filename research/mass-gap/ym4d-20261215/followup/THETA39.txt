@@ -1,0 +1,6 @@
+weighted path 0.17228501, Jensen 0.00088103 <= 0.04557437
+fresh-list pair 0.04675320, incorrectly tied 0.05622435
+paired spatial trace 0.00509261 <= 0.01031600, remainder 2
+early 0.50000000, late 0.99999905
+log heat controls, massless >= 1.5398e+08, massive <= 8.8079e-20
+dyadic occupancy, 18 rare and dense controls

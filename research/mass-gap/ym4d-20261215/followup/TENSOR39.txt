@@ -1,0 +1,7 @@
+partitions 21147 common 3/2 1 distinct 333/140 0
+ordinary, twisted, unshifted 48002415106 48002415106 51347048962
+slow ratio 0.367879 0.999900
+delta, edge times C 1/5 14/5
+delta, edge times C 123/263 666/263
+delta, edge times C 4/5 333/350
+late Jensen, dropped normalization and shared-field controls passed

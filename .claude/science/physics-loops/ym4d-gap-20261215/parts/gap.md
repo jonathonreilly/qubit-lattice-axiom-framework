@@ -3,6 +3,8 @@ lease_until: 2026-12-17T02:22:00Z
 
 ## State of attack
 
+**SY41.** With two cuts at aB=L^(σ+o(1))→∞, sublinear rectangular defect and sublinear log heat at n/2, a short log-heat power δ < 3−2σ gives edge (3−2σ−δ)/C above the kernel on a densely matched bounded span. A retained histogram bound alone cannot pay for a near-cubic list of uncut placements. [sy41.md](../../../../../research/mass-gap/ym4d-20261215/followup/sy41.md) · [sy41.py](../../../../../research/mass-gap/ym4d-20261215/followup/sy41.py) · [SY41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SY41.txt)
+
 **AF41+, AF41R and QC41.** Conditional on the stated Wilson inputs, the whole bounded local comparison extends from √β ≥ m^(4/3+δ) to m^(40/37+δ) ≤ √β ≤ m⁹. Every compatible countable reflected system there has a simple local time vacuum. Every centered buffered localized word with positive limiting reflected norm has weight in every open positive-energy band and its fixed-increment ratio tends to one after any diverging physical Perron wait. The generator paths used for the Maxwell identification are restricted as in SF40. This still misses the unsmoothed first crossing. [frameplus41.md](../../../../../research/mass-gap/ym4d-20261215/followup/frameplus41.md) · [frameplus41.py](../../../../../research/mass-gap/ym4d-20261215/followup/frameplus41.py) · [FRAMEPLUS41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRAMEPLUS41.txt) · [frameradius41.md](../../../../../research/mass-gap/ym4d-20261215/followup/frameradius41.md) · [frameradius41.py](../../../../../research/mass-gap/ym4d-20261215/followup/frameradius41.py) · [FRAMERADIUS41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRAMERADIUS41.txt) · [curl41.md](../../../../../research/mass-gap/ym4d-20261215/followup/curl41.md) · [curl41.py](../../../../../research/mass-gap/ym4d-20261215/followup/curl41.py) · [CURL41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CURL41.txt)
 
 **ET41 and TH41.** A two-string information bound gives the conditional edge (3−δ)/C above the entire kernel for log heat ≤ L^(δ+o(1)) at C log L, δ < 3, if the scaled pressure defect is sublinear on one diverging subpower physical side. In the indicated high-β Wilson window, every surviving bounded localized word instead requires mutual information L^(3−o(1)) on those inputs. A different common-period argument replaces small cubes by one or two rectangular heat tests. The heat and pressure assumptions at an interacting tuning and the zero sector remain open. [et41.md](../../../../../research/mass-gap/ym4d-20261215/followup/et41.md) · [et41.py](../../../../../research/mass-gap/ym4d-20261215/followup/et41.py) · [ET41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ET41.txt) · [th41.md](../../../../../research/mass-gap/ym4d-20261215/followup/th41.md) · [th41.py](../../../../../research/mass-gap/ym4d-20261215/followup/th41.py) · [TH41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TH41.txt)
@@ -489,6 +491,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SY41 (1)–(3) → look for decay of the actual Wilson integrals even on coincident projected histograms. On the same trajectory test long rectangular heat, the surviving normalized signals and zero sectors. The alternative to shorter cuts must pay for any shared histories.
+
 - argued: QC41 (1)–(6) with AF41R and CR41 §4 → attack the macroscopic first moment on the original tree independently of the characteristic equation. Track whether the extra factor can come from the perimeter, the curvature residual or a direct change to odd rows. Seek a nontrivial matched calibration outside any proven adverse interval. Explicitly require one physical loss on the entire complement including arbitrarily late returns and an independent argument for the zero sector.
 
 - argued: ET41 (1)–(5) and TH41 (1)–(5) → test prediction with the actual marginal on one or two shortened axes. Preserve the pressure and sample costs. Bound the resulting information at an interacting matched tuning, and separately test hidden invariant sectors that time differences remove.
@@ -810,6 +814,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently challenge AF41+, AF41R and QC41 (1)–(6) at 40bdda886664c444e02d4530c1099e1fb672e74b. Check the supremum after taking the norm, the anchoring errors and the generator path restriction. Also check whether the averaged whole-box comparison admits uniform error control for smaller interior boxes.
 
 - Seek an independent reading of ET41 and TH41 at b3e8d22c861f78f6a7a08d4484d679e5469003d4. Check the real tilted marginal, zero-sector sensitivity, full energy translation and all powers before relying on the physical implication.
 

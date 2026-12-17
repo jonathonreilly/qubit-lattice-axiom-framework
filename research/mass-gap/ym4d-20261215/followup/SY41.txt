@@ -1,0 +1,14 @@
+field M=16 m=4  log collision=0.02320992  per sign=0.005802481
+field M=64 m=14  log collision=0.08777473  per sign=0.006269624
+field M=256 m=64  log collision=0.4845825  per sign=0.007571602
+field M=1024 m=180  log collision=0.9724588  per sign=0.005402549
+one axis M=256 m=64  log majorant=5.007444  per sign=0.07824132
+one axis M=4096 m=512  log majorant=20.43535  per sign=0.0399128
+one axis M=65536 m=4096  log majorant=83.8587  per sign=0.02047332
+one axis M=1048576 m=32768  log majorant=341.1381  per sign=0.01041071
+disjoint lists share pair histograms, exact match probability 8447/2097152
+joint pairs M=2^10  log majorant/m >= 0.01236992
+joint pairs M=2^16  log majorant/m >= 0.1847701
+joint pairs M=2^24  log majorant/m >= 0.2197312
+joint pairs M=2^32  log majorant/m >= 0.2228668
+edge difference signs for one and two cuts [-1, 0, 1] [0, 1]

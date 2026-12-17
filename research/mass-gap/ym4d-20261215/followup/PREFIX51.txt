@@ -1,0 +1,6 @@
+three signed cut margins 16381/131072 8191/65536 16383/65536 seven-image gap 16383/131072
+reversed cuts and purely spatial cuts rejected
+signed Taylor tests through degree 8
+same-plane Walsh expansion retains earlier-plane dependence
+negative frequency with combined shift 8.315287191e-07
+side barrier, r times lower value 0.00827146

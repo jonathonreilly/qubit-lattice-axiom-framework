@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead51
-lease_until: 2026-12-17T12:40:00Z
+lease_until: 2026-12-17T12:59:00Z
 
 ## State of attack
+
+**PX51.** Three diagonal reflections separate a bounded mark of fixed physical time width from all seven of its reflected images. Polynomial approximation and both chronological orders remove a whole spatial prefix at positive energies. Under $D_0=1+\log Z_{n/2}(n)=o(L)$ a fixed positive band signal forces $\log Z_j(s)\gtrsim(S/\log S)^3e^{-ET}$ at $S=s/m\to\infty$, $S^2\le\log\min(m,L/D_0)$, or in the specified iterated order. The resulting subcubic auxiliary heat test covers the full bounded buffered completion on the complement of the whole kernel. The heat upper and vacuum simplicity remain open. [prefix51.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefix51.md) · [prefix51.py](../../../../../research/mass-gap/ym4d-20261215/followup/prefix51.py) · [PREFIX51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PREFIX51.txt)
 
 **TN51.** A common label for an odd Wilson circle costs its actual information about the other endpoint. Simultaneous gauge fixing can be free. A defective log-Sobolev estimate on the component laws would imply polynomial projected heat. Given that heat, an invariant weak Poincaré estimate of order $o(L^3/\log^2 L)$ for a noisy sum of a single consecutive stationary pair would suffice for simplicity. Both estimates are open. [tensor51.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor51.md) · [tensor51.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor51.py) · [TENSOR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR51.txt)
 
@@ -764,6 +766,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PX51 (2)–(9) → seek $\log Z_j(s)\le S^{\delta+o(1)}$, $\delta<3$, on the allowed same-coupling auxiliary cube at $j/m\sim C_*\log S$, and $D_0=o(L)$ on the original. Test transfer from a shorter-period entropy estimate on each auxiliary cube with its own Perron value. Independently challenge the eighth root, the $2^M$ Walsh cost, the two rectangular barriers and both chronological signs. No insertion into an already normalized disappearing cutoff sector.
 
 - argued: TN51 (2),(5),(6a),(8) → bound the true noisy successive-pair law in a common gauge. Attack the weighted gradient cost with the projected conditional densities, not arbitrary changes of the two initial gauges. At bounded later heat test the transfer to the stationary invariant sets.
 

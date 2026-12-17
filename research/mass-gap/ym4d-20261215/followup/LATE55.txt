@@ -1,0 +1,5 @@
+N=16  mode E=0.5243265  var(x)=0.00288468  cost rate=1.613546
+N=64  mode E=0.5087816  var(x)=0.00073471  cost rate=1.580427
+N=1024  mode E=0.5039729  var(x)=0.00004618  cost rate=1.565987
+N=65536  mode E=0.5036582  var(x)=0.00000072  cost rate=1.564582
+fixed-window interpolation rates and doubled-wait mutation passed

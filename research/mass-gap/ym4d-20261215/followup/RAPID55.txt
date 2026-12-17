@@ -1,0 +1,4 @@
+mass 0.7  max error 1.34e-14  wrong sign 5.41  one pole 0.0107  wrong cross 4.1
+mass 0.12  max error 3.99e-15  wrong sign 1.12  one pole 0.0128  wrong cross 1.1
+mass 1e-08  max error 3.11e-15  wrong sign 1.07  one pole 0.0129  wrong cross 1.05
+mass 0  max error 4.56e-15  wrong sign 1.07  one pole 0.0129  wrong cross 1.05

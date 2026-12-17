@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**LA55 and RP55.** On the common scaling law, if at least half the surviving loss is near the axial massless saddle after wait $w$, its fraction of the initial price is at most $\exp[-c w\log\log(w/(1+D))]$ for $w/(1+D)$ large. Here $D$ bounds the initial time and first spatial spans in test units. There is one fixed slack threshold. The proof continues the mass-conditioned density through coalescing poles. A massless temporal-difference family prevents this rate for unrestricted time span. [late55.md](../../../../../research/mass-gap/ym4d-20261215/followup/late55.md) · [late55.py](../../../../../research/mass-gap/ym4d-20261215/followup/late55.py) · [LATE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LATE55.txt) · [rapid55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.md) · [rapid55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.py) · [RAPID55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RAPID55.txt)
+
 **MA55 and EN55.** A cumulative calibration leaves a nonzero signal at every sufficiently fine scale in almost every simple time phase. A separate calibration gives simplicity on the entire unconditioned packet algebra. The entropy estimate for a pattern of parallel faces and a two-difference annular bound allow the lower calibration scale $\beta^{1/4}/\sqrt{\log(2+\beta)}$. A bounded packet still sees zero lower edge in the massless Gaussian control. Neither stop identifies the intended Yang–Mills limit. [match55.md](../../../../../research/mass-gap/ym4d-20261215/followup/match55.md) · [match55.py](../../../../../research/mass-gap/ym4d-20261215/followup/match55.py) · [MATCH55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH55.txt) · [entropy55.md](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.md) · [entropy55.py](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.py) · [ENTROPY55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY55.txt)
 
 **PB55.** One four-arc test at side $4mj$ bounds the full Wilson excited heat at time $2mj$ by (2). The decay exponent grows linearly in $m$, so the seed can yield a fixed physical loss with bounded $aj$, even if $m$ grows. Given HD54 and PE55 this also controls the full volume-first law and its vacuum. The opposite estimate (7) forces the worst bridge angle up to the critical value or higher at strides small compared with a surviving packet. The decisive test at physically matched stride remains open. [pinned55.md](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.md) · [pinned55.py](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.py) · [PINNED55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PINNED55.txt)
@@ -853,6 +855,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Exclude survivors even when the initial price divided by the surviving loss grows faster than every exponential. Compare against SL54 §3 and the masked chains of AC55. A fixed positive fraction after the wait is still required.
+
+- argued: LA55 (1) and RP55 (1)–(2) conditional on MC55, the two reflected completions and the local system. The cost is absolute relative to the initial price.
+
 - open: Test the bridge angle of PB55 on this very sequence or prove nontrivial matching at the prescribed logarithmic running. Exclude Gaussian behavior at the enlarged calibration before using a moment discrepancy as a physical discriminator.
 
 - argued: MA55 (1)–(5) and the EN55 improvement under MA53–54, W11, the local packet and cutoff tail inputs. Finite deterministic preparation uses a remote patch and an outer boundary sent away first at fixed cutoff.
@@ -1548,6 +1554,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check MA55 and EN55 at 0217a4123e3a1026f382f9fe5ac3eaa205d21d61. Test the moving bases, entropy bound, stopping order and deterministic phase preparation.
 
 - Independently review PB55 (1)–(7) at a5b29a3ab0904593734e2b5f1282a53f00e5aa5d, in particular the alternating-center sum, Chebyshev predictor, averaged score and actual law comparison.
 

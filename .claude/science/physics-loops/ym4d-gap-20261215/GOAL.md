@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A thin band of splittings can be tested without counting the rest by applying the JD50 probabilities to a Chebyshev polynomial. Spatial continuity on the matched system tests missed positive energies, leaving all extra invariants for a separate argument.
+
 17 December 2026 UTC. Test the Euclidean energy cone by deforming scalar correlations through the signed axis domains on the same limiting law. Target (13) on the actual filtered crossing, with the unfiltered norm kept separately. Positive threshold geometry alone permits both a massless cone and additional invariant states.
 
 17 December 2026 UTC. Keep the two common-period transfers distinct. Compare conditional path products and overlapping independent layers with an estimator using additional longer Wilson circles. Both charge each shared random draw exactly. Stop a population estimate that only detects the sampling law and misses the matched stationary sector.

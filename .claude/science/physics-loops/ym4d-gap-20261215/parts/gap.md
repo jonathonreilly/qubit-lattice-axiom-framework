@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**CC50 and JC50.** Under sublinear long-period log heat and the stated bounded local construction, the positive-energy spatial measure is absolutely continuous, with an analytic density off zero for regular words before a spectral cutoff. Separately, at polynomial projected heat only the splittings closest to zero need be counted in the JC50 Chebyshev criterion. Neither result rules out an extra invariant without additional input. [cone50.md](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.md) · [cone50.py](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.py) · [CONE50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONE50.txt) · [jdcheck50.md](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.md) · [jdcheck50.py](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.py) · [JDCHECK50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/JDCHECK50.txt)
+
 **MAT50.** With $1+\log Z_{n/2}=o(L)$ the bounded buffered local completion would obey $H\ge|P|_2$ and, after removal of the entire zero projection, contain the whole lower mass hyperboloid in the support of each local word with positive threshold. This does not require an assumed boost symmetry. The filtered mark and its unfiltered norm together strictly improve the energy in PR49 under the HF46 hypotheses, with a separate large-heat case. PER50 also records a shorter-window comparison. [mat50.md](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.md) · [mat50.py](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.py) · [MAT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MAT50.txt)
 
 **TN50 and PER50.** With exact integrated arcs, growing projected heat can be tested by a capped sum of exchange cycles, with a strict $e^{-2}$ threshold on independent products. Only polynomially many short circles in the cap and scale are needed at fixed tolerance. A different construction prices each original weighted cycle by at most two longer circles with second moment at most 16. A stationary exchange comparison admits negligible-mass slow directions and tests all bounded witnesses. None supplies the needed Wilson population inequality. [ten50.md](../../../../../research/mass-gap/ym4d-20261215/followup/ten50.md) · [ten50.py](../../../../../research/mass-gap/ym4d-20261215/followup/ten50.py) · [TEN50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TEN50.txt) · [per50.md](../../../../../research/mass-gap/ym4d-20261215/followup/per50.md) · [per50.py](../../../../../research/mass-gap/ym4d-20261215/followup/per50.py) · [PER50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PER50.txt)
@@ -745,6 +747,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CC50 and JC50 → estimate the thin band of splittings in JC50 (1) or the stationary lower tail of CR50. Check the absolute continuity proof and the extension of the contour estimates to all spatial directions at fixed radius.
+
 - argued: MAT50 → independently challenge the compatibility of the nested angular continuations, the spectral cone on the generated completion, the threshold after removing all invariants and the two norm budgets in (13). Establish the Wilson heat upper or detect unmatched low states on the same unshifted trajectory.
 
 - argued: TN50 and PER50 → attack the capped projected exchange on the actual Wilson arcs. Verify the $e^{-2}$ control, the conditional mean at unequal lengths, the variance prices after clipping and the entropy rounding. Test where reverse entropy is too strong because of tiny stationary masses.
@@ -1292,6 +1296,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test MAT50 (1)–(14) and PER50's shorter-window argument at 1b56833fe08d7aeea46054ccf217a990ff0bae3d, especially the angular contour neighborhoods, approximation of the buffered predictions and the separation of short and long heat inputs.
 
 - Independently test TN50 (1)–(8) and PER50 (1)–(10) at a4eb77123c89907757f38e8f17bfce3594f5eed9. Use independent layers and roots, and distinguish the stationary and thermal populations and the oracle costs.
 

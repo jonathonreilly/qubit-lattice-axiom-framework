@@ -1,0 +1,4 @@
+delta, deflating order, full degree, tested grid size 1/2 1 28 51
+delta, deflating order, full degree, tested grid size 1/5 2 31 51
+delta, deflating order, full degree, tested grid size 1/9 3 34 51
+delta, deflating order, full degree, tested grid size 1/16 4 37 51

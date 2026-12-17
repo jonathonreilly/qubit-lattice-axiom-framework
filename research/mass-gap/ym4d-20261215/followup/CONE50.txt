@@ -1,0 +1,6 @@
+finite positive Laplace sum, squared second difference 20195/124416
+shell radius 1 weighted return 114/1105
+shell radius 3 weighted return -82/16575
+shell radius 16 weighted return 2643/3383510884
+shell radius 256 weighted return 1286819103/15124258481505259765940
+tail linear exponent -5/16 reversed 5/16 Jacobian imaginary part -3/160

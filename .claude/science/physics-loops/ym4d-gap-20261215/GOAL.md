@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use axial convexity on a time average to remove all nonzero momentum, including aliases and momenta approaching zero. Test the exact translation-invariant heat and look for a second visible zero mode there. No coverage claim for unmatched states.
+
 17 December 2026 UTC. Test whether a slow doublet has a nonscalar action response, keeping any retuned trajectory distinct. The local scalar pressure does not distinguish all cells.
 
 17 December 2026 UTC. Use the clipped defect of the normalized slow sign on one shorter positive power. Retain the full determinant and pay the opposite-pair price on a spatial quotient. Test whether spatial averaging can be justified at polynomial heat.

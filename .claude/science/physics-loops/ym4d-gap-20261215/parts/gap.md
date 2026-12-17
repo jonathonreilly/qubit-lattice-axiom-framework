@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:23:00Z
 
 ## State of attack
 
+**ZM49.** Write $D=1+\log Z_{n/2}$. At physical delay $L^2$, the whole nonzero lattice momentum contribution to every bounded local return is $O((D+\log L)/L)$ when $D=o(L)$. This uses time smoothing on the actual field, diagonal displacement and axial convexity. At $n/m^2\to\infty$ the LW47 spectral price can then use just the exact zero-momentum neutral sector with no loss of its $L^{4/3}/\log L$ window for polynomial heat. Test the projected hinge or that sector's heat at the unchanged calibration. Same-family only. [zero49.md](../../../../../research/mass-gap/ym4d-20261215/followup/zero49.md) · [zero49.py](../../../../../research/mass-gap/ym4d-20261215/followup/zero49.py) · [ZERO49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ZERO49.txt)
+
 **PH49.** At the prescribed coupling, different mean actions in persistent cells force a pressure cusp at the indicated resolution. With bounded heat and a separated doublet response, a controlled change of the isotropic coupling retains a positive MC35 reading and provides the splitting needed for a simple vacuum on a matched completion. Near a last crossing even higher compressed responses are nearly scalar off a small exceptional set. These tests do not give uniqueness at the original crossing. [phase49.md](../../../../../research/mass-gap/ym4d-20261215/followup/phase49.md) · [phase49.py](../../../../../research/mass-gap/ym4d-20261215/followup/phase49.py) · [PHASE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PHASE49.txt)
 
 **CR49.** One shorter positive power and disjoint ratio shells improve the mixed-sign error to $O(\delta\sqrt{D/\log(1/D)}/t^2)$ when $H\le9/4$, $\delta\le D\to0$. A separate test compares full $X$ against the defect on the even-translation quotient. The charge from the physical calibration stays on the full spectrum. The Wilson comparison, matching and independent verification are open. [critic49.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic49.md) · [critic49.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic49.py) · [CRITIC49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC49.txt)
@@ -712,6 +714,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: ZM49 → bound the true spatially averaged half-kernel after squaring, with its own normalization. Recover the odd spatial stride, reflected parities and whole-slice interpolation independently. Test the endpoint heat two using a second projected excitation.
 
 - argued: PH49 → test the second derivative of the compressed cluster at the prescribed positive crossing, including its full complementary resolvent. Seek a local discriminator if the action responses agree.
 

@@ -1,0 +1,10 @@
+ring n,u,tail,nonconstant 1024 3 0.03409265 0.23840560
+ring n,u,tail,nonconstant 4096 5 0.01468139 0.23840583
+ring n,u,tail,nonconstant 8192 5 0.00752564 0.23840584
+cycle H,B,common/independent 3 64/27 40/27 797/500
+cycle H,B,common/independent 4 625/256 357/256 1199315/722211
+cycle H,B,common/independent 6 117649/46656 59299/46656 19038036431125/10974595142521
+projected/full acceptance 8/17
+massless log zero-sector floor 512 1.16331
+massless log zero-sector floor 2048 49.87682
+massless log zero-sector floor 8192 2272.08528

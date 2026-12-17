@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:23:00Z
 
 ## State of attack
 
+**MC48.** Using $d=j_0/2$ in MP48's four-layer comparison permits approximation exponent $P>16\max(1,\limsup j_0/(2mt))$, independently of support radius. The weighted singular-value bound passes to selected local limits. A reversible block law saturates the exponent for the product premise alone. Test whether Wilson geometry gives a stronger premise. Both heat inputs remain open. [matchcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.md) · [matchcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.py) · [MATCHCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRITIC48.txt)
+
 **TC48.** A terminal observation interval of order $\log(\beta N)/N$ can be deleted with uniformly bounded cost on both tilted entropy laws and a vanishing relative cost in the vector test. The loss-weighted Gaussian noise has an exact radial identity. An aligned sign fails a larger-interval generalization. The interior price is open. Same-family, uncertified sign quadrature. [tscritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/tscritic48.md) · [tscritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/tscritic48.py) · [TSCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TSCRITIC48.txt)
 
 **LC48.** With $D=H_j-H_{2j}$ the signed LT48 upper would force $1-r^j\gtrsim t^2 D\gtrsim t^2Y$, including moving thresholds with LT48's extra premises. A distinct two-circle target suffices with finer additive precision. A three-state positive semigroup checks the role of the half-period ratio. The actual Wilson upper remains open. [liftcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/liftcritic48.md) · [liftcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/liftcritic48.py) · [LIFTCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTCRITIC48.txt)
@@ -690,6 +692,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: MC48 → separate the spatial images before taking the joint layer moment. Distinguish the bounded terminal tests prepared by SP48 from an unproved unbounded change of density.
 
 - argued: TC48 → control the loss-weighted radial noise or posterior covariance on the interior precision range, including arbitrarily weak signals.
 

@@ -1,0 +1,5 @@
+Pure spatial periods and nonzero ordinary seams agree
+Moment price and projected rank exponents agree at short and long delays
+Exact mean sign residual 8/147
+Squared conditional norm amplification 23
+Block moment and refresh inequalities hold

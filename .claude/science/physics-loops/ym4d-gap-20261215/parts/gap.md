@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**MW44 and DC44.** On the named chart and moment inputs, the shared Maxwell characteristic comparison extends to compact smooth face profiles for λ^0.9 ≤ m ≤ λ^(37/36−δ), λ=√β, with fixed small δ>0. The correction keeps the determinant, tests the scalar remainder on a divergence and controls the constant component by a site reflection. In this range the selected MC35 reads fail every fixed physical loss at diverging waits. Every stationary crossing at 0<q<q_* must instead satisfy β_m=o(m^(72/37+ε)) for every ε>0, using the earlier high-end inputs. The law and gap at those crossings remain open. [matching44.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching44.md) · [matching44.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching44.py) · [MATCHING44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING44.txt) · [driftcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/driftcheck44.md) · [driftcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/driftcheck44.py) · [DRIFTCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DRIFTCHECK44.txt)
+
 **TR44 and VC44.** With maximum charged loss D small relative to neutral loss Γ, the list of N consecutive center label displacements on returns to one common set differs from the independent product law by at most C N(D/Γ)² in total variation. The same set works on every slower character subgroup, with its own D. This gives a slow-clock path limit, including the random times of return. Hidden neutral modes can escape every sign observation. Separately, aligning the initial axis with a transverse winding improves the three VT44 exponents to C[β+n² log(2 min(n,√β))]. [tensor44.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor44.md) · [tensor44.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor44.py) · [TENSOR44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR44.txt) · [vortexcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/vortexcheck44.md) · [vortexcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/vortexcheck44.py) · [VORTEXCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VORTEXCHECK44.txt)
 
 **RO44.** On the stated local Maxwell inputs, rotating one direction on a slab with positive mean squared amplitude costs at least c θ²(nℓ+βn/ℓ) in summed relative entropy for the two signs, with the stated derivative restriction. At n≳√β and θ√β bounded below, full-law total variation cannot vanish for both signs, whatever the slab thickness. The proof keeps the adjacent-layer covariance, the gradient score and the Jacobian. The angular marginal and the neutral energy at physical size remain open. OT44 §5 now explicitly states the direction of its mean action bound. [rotation44.md](../../../../../research/mass-gap/ym4d-20261215/followup/rotation44.md) · [rotation44.py](../../../../../research/mass-gap/ym4d-20261215/followup/rotation44.py) · [ROTATION44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROTATION44.txt) · [outside44.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.md)
@@ -555,6 +557,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: MW44 and DC44 → test the conditional packet law against exterior predictors. Improve the loss from summing patch seams and derivative errors before attempting the crossing itself. No statement at zero exponent slack.
+
 - argued: TR44 and VC44 → test the sign reduction at deterministic observation times and control the neutral low spectrum directly. The refined twist bounds still pay area on large boxes.
 
 - argued: RO44 → estimate the marginalized angular displacement or vary more directions and pay the determinant. Do not extrapolate the NT43 small-box argument by refining its positive-mass full-law comparison alone.
@@ -936,6 +940,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently examine MW44 (2)–(14) with the rooted determinant, dependence of the chart on the added normals, and control of the harmonic part. Check DC44 §4 including the reflected-face base shift, shared rotation and order of limits before using the crossing conclusion.
 
 - Assess the invariant harmonic extension and inverse clock in TR44 §§2–4, and the first-tree initialization, transverse cuts and moment bounds of VC44 §§2–3, independently.
 

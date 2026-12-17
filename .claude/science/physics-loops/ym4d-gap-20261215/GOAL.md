@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The corrected drift constrains the stationary positive crossing to a smaller coupling range. The smooth Gaussian limit has soft local signals and therefore gives an adverse test for the heat proposal. Test the same estimates against arbitrary exterior readings before applying them to a growing array.
+
 17 December 2026 UTC. A common set now controls the whole record of consecutive returns, but a slower independent neutral mode can leave every sign statistic unchanged. Test the actual neutral fluctuations and their visibility on scaled supports.
 
 17 December 2026 UTC. The two-layer lower bound rules out an extension of NT43 through the same full-law closeness estimate in its stated class at n of order √β or larger. A different marginal comparison or a compensated change of more link directions is needed.

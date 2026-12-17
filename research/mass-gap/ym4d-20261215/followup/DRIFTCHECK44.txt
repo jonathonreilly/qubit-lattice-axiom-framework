@@ -1,0 +1,7 @@
+delta 1/1000 largest power -104003/48000000
+delta 1/500 largest power -52003/12000000
+delta 1/200 largest power -20803/1920000
+endpoint lacks strict slack, giant seam rejected
+alternating ancestors retain quarter margin, repeated lower child fails
+reversed face needs base transport and minus sign
+odd reflection loss 5/2 wrong sign 3/2 floor 2

@@ -1,0 +1,5 @@
+corrected derivative -294600/354571 annular term 10/7 wrong sign rejected
+projected covariance 132 opposite orientation rejected
+m exponent 9/10 powers -37417/100000 -7973/25000 -183/1000 -13/20 -2/5
+m exponent 201/200 powers -5917/100000 -22897/500000 -39/500 -1/8 -253/1000
+three adverse charges rejected

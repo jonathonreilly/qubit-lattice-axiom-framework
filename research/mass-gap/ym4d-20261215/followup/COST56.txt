@@ -1,0 +1,6 @@
+posterior plus, reuse error, fresh product, copied 36/73 -14/3285 1/5329 1
+trials, stopped mean 2 0.9075
+trials, stopped mean 8 0.24729394
+trials, stopped mean 32 0.00032437189
+three translated Q8 trees have mass 49/324
+assigned faces, largest path price, Haar moments 5040 415 20

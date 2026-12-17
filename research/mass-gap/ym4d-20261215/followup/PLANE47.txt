@@ -1,0 +1,3 @@
+Both symmetric stencils have exact order eight. Last-sign error caught.
+Exact lag comparisons 18795
+Lower bound 1400, odd sign and contact endpoint passed. Reversed sign caught.

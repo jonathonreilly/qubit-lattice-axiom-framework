@@ -1,0 +1,10 @@
+Stationary square, fourth-power enlargement, three-strip bound passed
+Dropping adjoints or using independent strips rejected
+Raw crossing, exact thermal cancellation and enlargement passed
+Omitting the residual top correction rejected
+log heat exponent 0 plane margin 1 uncombined 1
+log heat exponent 3/25 plane margin 1/25 uncombined -23/25
+log heat exponent 1/8 plane margin 0 uncombined -1
+log heat exponent 13/100 plane margin -1/25 uncombined -27/25
+L 10000 splitting log / sqrt(L), / L 9.96681 0.0996681
+L 100000000 splitting log / sqrt(L), / L 99.9996 0.00999996

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use RP47 in place of the single-row estimate at bounded logarithmic-time heat. The full-plane argument requires no mixed-box heat input and reaches all waits with log duration sublinear in the side. Isolate the remaining exponentially split candidate sectors, including rare ones.
+
 17 December 2026 UTC. TC47 makes simultaneous visibility of rare sectors explicit. A corrected contact term on the ordinary circle keeps the factor that vanishes when two levels coalesce. Compare the two diagonal laws as well as the one-period heat.
 
 17 December 2026 UTC. GC47 and XC47 control larger intervals at the two ends of distinct precision experiments. Generic composition attains the EX47 bound, while even a gapped sign can miss the strong TG47 target. Test the intervening drift on the true stationary and closure laws separately.

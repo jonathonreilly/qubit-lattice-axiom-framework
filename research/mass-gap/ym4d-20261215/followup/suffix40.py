@@ -154,7 +154,7 @@ def powers(a):
         "real": r+d-a, "ext_grad": r+t+3*l-2,
         "path_short": 1-2*a, "path_grad": b+1+2*t-2*a,
         "path_face": 2*b+2*t-a, "path_curl": b+max(0,3*t/2-a),
-        "path_third": max(2+j-2*a,3*j/2-a),
+        "path_third": max(2+j-2*a,3*j/2-a/2),
         "row": F(1,2)+max(b,F(1,2)-a,1+b-a),
         "cubic": r+max(-1,b), "direct": 1-a,
     }
@@ -175,6 +175,7 @@ for a in (lo, lo+F(1,1000), hi):
         assert max(v.values()) < 0
     print("a =", a, "largest normalized exponent", max(v.values()),
           "at", ", ".join(k for k in v if v[k] == max(v.values())))
+assert powers(lo)["path_third"] == -F(1,8)
 assert powers(lo)["curl"] == 0 and max(powers(lo-F(1,1000)).values()) > 0
 assert F(5,2)+2*F(5,6)-3*lo > 0  # using full HS on mixed product
 assert 3-lo-2*F(5,6) > 0         # deleting the whole exterior by norm

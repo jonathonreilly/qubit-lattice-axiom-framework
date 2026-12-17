@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use two ordinary chart scores on the smaller member of a pair. The resulting pressure estimate still allows a massless sector. Attack the larger scales separately from the local chart inputs.
+
 17 December 2026 UTC. Use a single Gaussian observation on the odd neutral circle. At the full crossing coupling it separates the endpoints without extending the observation. Keep both priors and test the drift on ordinary fields, including every direction in the slow subspace.
 
 17 December 2026 UTC. Test coordinate swaps on the actual torus with its tangential seam. Odd insertions and a product tilt give discrete symmetry and positivity for each macroscopic SP48 selection. Continuous rotations remain separate.

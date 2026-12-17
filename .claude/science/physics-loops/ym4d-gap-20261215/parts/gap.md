@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:23:00Z
 
 ## State of attack
 
+**OU48.** On the stated Wilson chart, fixed-moment and OS40 inputs the scaled face expectation differs by at most $O_{\log}(M^{-4})$ on any two even tori with minimum period much larger than $M$, $\lambda^{3/4}\le M\le\lambda^{1-\eta}$, $\lambda=\sqrt\beta$. This gives $\log H_j\lesssim_{\log}(n/\min(n,j,\lambda^{1-\eta}))^3$ with the true top. Improve the chart range or control the remaining physical pressure. The bound is extensive, permits massless modes and awaits independent checking. [outside48.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside48.md) · [outside48.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside48.py) · [OUTSIDE48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE48.txt)
+
 **TS48.** At precision $\beta$ the stationary reference endpoints become conditionally iid. On the actual odd neutral circle, the information gained is at least $h_j=\log H_j$ and the remaining cost at most $2(h_{j-1}-h_j)$. Four-dimensional polynomial estimates bound the contribution from small or large fields relative to the true remaining cost, with a version for an entire subspace. Test the retained drift on the unmodified Wilson pair. Neither the physical heat upper nor independent verification follows. [tensor48.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.md) · [tensor48.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.py) · [TENSOR48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR48.txt)
 
 **AD48.** At bounded $H_j$, the macroscopic cells of SP48 retain all signed permutations of the four axes and reflection positivity on coordinate and swap planes in matched local limits. The finite error includes $O(1/(p_A\sqrt L))$ and the shift errors. A twisted trace can reverse a pair sign. Its magnitude is controlled by a sum in the plain trace. Verify the conditioned transfer to continuum rotations and ordinary heat. Same-family only. [adverse48.md](../../../../../research/mass-gap/ym4d-20261215/followup/adverse48.md) · [adverse48.py](../../../../../research/mass-gap/ym4d-20261215/followup/adverse48.py) · [ADVERSE48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ADVERSE48.txt)
@@ -680,6 +682,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: OU48 → verify the anchored Jacobian derivatives, central coupling moments and curl-score comparison. Seek a nonextensive upper on the actual physical period, retaining sectors that sparse adaptive reads miss.
 
 - argued: TS48 → bound $K_{\rm ord}\le\log m+O(1)$ on a fixed positive fraction of the odd steps. Challenge the equilibrium tilt, signed Taylor error and matrix version on invisible states.
 

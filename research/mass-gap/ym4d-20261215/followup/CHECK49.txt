@@ -1,0 +1,2 @@
+reflected, untransported, wrong base (imaginary, x25) (-12, -12, 16) (-12, -12, -16) (0, 20, 0)
+power margins 61/6000 17/2000 1/500 1/1000

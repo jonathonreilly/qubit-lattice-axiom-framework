@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the differentiated gauge equation at fixed raw links to test the curl error. Keep the second use of one annulus. Do not interpret the chart exponent as a physical scaling law.
+
 17 December 2026 UTC. Keep the local chart below the square-root coupling scale. Test the same outer annulus twice and vary only auxiliary normals to probe the soft coefficient. Check the affine derivatives, polynomial powers and margins.
 
 17 December 2026 UTC. Compare every possible exchange on two common roots, using one fixed choice of labels and paying the multiplicity of the actual splits. Try this on the exact spatial sector.

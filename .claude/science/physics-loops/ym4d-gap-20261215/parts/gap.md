@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:37:00Z
 
 ## State of attack
 
+**CK49.** The gauge derivative in a common frame bounds the change of the soft curl directly. The listed OU49 estimates would extend the pressure bound to $\lambda^{51/50}$ by new choices of the shell powers. These require the same unverified chart inputs and still allow gapless heat. [check49.md](../../../../../research/mass-gap/ym4d-20261215/followup/check49.md) · [check49.py](../../../../../research/mass-gap/ym4d-20261215/followup/check49.py) · [CHECK49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK49.txt)
+
 **OU49.** With the listed chart inputs and the proposed cancellations, the pressure bound extends to $\log H_j\lesssim_{\log}(n/\min(n,j,\lambda^{1+10^{-5}}))^3$, $\lambda=\sqrt\beta$. The estimate remains extensive on the stated scaling inputs and permits massless behavior. The Jacobian bounds, exterior normal shift and packet comparison require independent review. [outside49.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside49.md) · [outside49.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside49.py) · [OUTSIDE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE49.txt)
 
 **CP49.** The triangle and two infinite cycle sums weaken DP48 at the same threshold. Conditional on the corresponding Wilson upper and calibration, they imply $1-r^j\gtrsim D,D^2,D^{5/2}$ respectively. The last two exponents are sharp under the scalar tests on the comparison semigroups. The independent-copy cost can be exponential in the cap. No Wilson upper or independent check. [period49.md](../../../../../research/mass-gap/ym4d-20261215/followup/period49.md) · [period49.py](../../../../../research/mass-gap/ym4d-20261215/followup/period49.py) · [PERIOD49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD49.txt)
@@ -720,6 +722,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CK49 → check the shifted central linear moment and each higher derivative estimate with growing b and l before relying on the extended power. Control the remaining physical scales.
 
 - argued: OU49 → independently recover (5), (9) and (11), especially the anchored fifth derivative, true tilted marginal and transfer of the dipole estimate. Test larger shells before using the bound at physical size.
 

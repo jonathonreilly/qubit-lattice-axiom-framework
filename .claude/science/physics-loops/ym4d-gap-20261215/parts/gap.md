@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:41:16Z
+lease_until: 2026-12-17T15:42:58Z
 
 ## State of attack
+
+**AS53.** Redrawing a whole time slab of the ordinary Wilson circle has two exact cost bounds. Angular variation alone can miss a rare state. The change in the neighbor transition recovers a nonzero contribution for that example. A finite heat recurrence would reach the fixed-box seed from a lower bound on the combined loss. With half the radial weight, the ordered massless ratio is $20/31$, exceeding the sufficient coefficient $1/2$. Commuting positive kernels with incompatible arc powers refute a stronger shortcut. The lower bound for the actual Wilson arcs remains open. [angular53.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.md) · [angular53.py](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.py) · [ANGULAR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR53.txt)
 
 **RT53 and SP53.** The whole-slice cost has an explicit cap exponent and a variance correction for small heat drops. The early posterior has many large eigenvalues even on the full space. Their gauge contribution can be absorbed. For the repeated prediction test an unbiased estimate over the full precision range has bounded expected endpoint draws given exact conditional samplers. The signed cost can still be exponential. [rate53.md](../../../../../research/mass-gap/ym4d-20261215/followup/rate53.md) · [rate53.py](../../../../../research/mass-gap/ym4d-20261215/followup/rate53.py) · [RATE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RATE53.txt) · [sampling53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.md) · [sampling53.py](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.py) · [SAMPLING53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SAMPLING53.txt)
 
@@ -798,6 +800,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: AS53 (1)–(5), (6) implies (7) at arbitrary finite scale, and the adverse tests → establish (6) on a common trajectory and every required even period with the same cube inside each comparison. Test the common semigroup structure beyond reversibility. The pressure, uniform initial heat, identification of the matching and uniqueness hypotheses stay separate.
 
 - argued: RT53 cap price and global spectral subspaces, SP53 (5)–(7) under exact sampling → estimate the full prediction integral along an identified Wilson trajectory. The variance price does not supply that upper or an exact sampler. Guard against a rare prediction carried by almost every exterior.
 

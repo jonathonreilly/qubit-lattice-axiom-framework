@@ -674,3 +674,254 @@ Build completed successfully (4386 jobs).
 
 [exit 0]
 ```
+
+The sixth failure on the unmodified revision was `YM.Integration.ActualLeadingSeries` in [retry 5](build-before-retry-5.log#L39880). The cold process hit the memory guard during elaboration. The failed Lake build was interrupted at a module boundary ([lock](build-lock-Actual.log)).
+
+```text
+$ grep -E 'start elaboration|budget guard|Process exit' _out/build-memory-retry-20261216-051350-525866.log
+start elaboration Δ=64372ms rss=937 peak=3560
+budget guard RSS 3843 footprint 4511 MiB
+Process exit 88 resource.struct_rusage(ru_utime=38.845578, ru_stime=9.949214, ru_maxrss=4029956096, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=817992, ru_majflt=408759, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=39664, ru_nivcsw=317174)
+
+[exit 0]
+```
+
+Read back the raw proof from the first successful trial. Check the candidate set, try the original order under a diagnostic heartbeat cap, narrow the set, then retry the final selection without that test cap.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/proof-regular/Isolate" ../../_tmp/test-Actual6/trial.olean 750000 PowerSeries.mk .lake/build/ir/YM/Integration/ActualLeadingSeries.setup.json ../../_out/required-before.txt YM.Integration.ActualLeadingSeries.series_leading
+```
+
+[Full output](build-one-proof-Actual1.log)
+
+`build-one-proof-Actual1.log` finished with exit status 0.
+
+Retrying unchanged `ActualLeadingSeries` with an isolated fresh process and `PowerSeries.mk` regular height 1. The successful [trial](build-hint-Actual6.log) and kernel-only test above both used this priority.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.Integration.ActualLeadingSeries
+```
+
+[Full output](build-before-Actual.log)
+
+Diagnostic [2](build-probe-Actual2.log) and [3](build-probe-Actual3.log) used an intentionally reduced heartbeat setting (11000) to locate the expensive comparison. Lines 155 and 173 depend on `series_leading`. [Trial 1](build-hint-Actual1.log) and [trial 4](build-hint-Actual4.log) reached the guard. [Diagnostic 5](build-probe-Actual5.log) identified `PowerSeries.mk` as sufficient, using the retained term only as input to the kernel. The restored compiler run uses the normal Lake limits.
+
+```text
+$ grep '"severity":"error"' _out/build-probe-Actual3.log && grep -E 'selected mode=|passed raw proof no heartbeat limit' _out/build-probe-Actual5.log
+{"caption":"","data":"(kernel) deterministic timeout","endPos":{"column":22,"line":125},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Integration/ActualLeadingSeries.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":8,"line":125},"severity":"error"}
+{"caption":"","data":"(kernel) unknown constant 'YM.Integration.ActualLeadingSeries.series_leading'","endPos":{"column":18,"line":155},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Integration/ActualLeadingSeries.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":8,"line":155},"severity":"error"}
+{"caption":"","data":"(kernel) unknown constant 'YM.Integration.ActualLeadingSeries.series_leading'","endPos":{"column":21,"line":173},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Integration/ActualLeadingSeries.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":8,"line":173},"severity":"error"}
+selected mode=1 #[PowerSeries.mk]
+passed raw proof no heartbeat limit n=1 ms=27, elapsed_ms=62548 rss_MiB=1631 peak_MiB=3566
+
+[exit 0]
+```
+
+`build-before-Actual.log` finished with exit status 0.
+
+Resuming all four unmodified defaults.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-6.log)
+
+`ActualLeadingSeries` is resolved. The compiler set the temporary regular height of `PowerSeries.mk` to 1 from 8 in this isolated invocation. It preserved the type and definition body. [Kernel readback](build-one-proof-Actual1.log) checked the seven local prerequisites and `series_leading` from the successful trial. The [route](route.py) records these per-module priorities in [isolated.json](isolated.json) and [heights.json](heights.json).
+
+```text
+$ python3 _out/fresh.py Actual6 build-before-retry-5.log YM.Integration.ActualLeadingSeries && tail -n 2 _out/build-before-Actual.log
+✖ [27788/27802] Building YM.Integration.ActualLeadingSeries (108s)
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261216-051350-525866.log
+error: Lean exited with code 88
+Retry logs build-memory-retry-20261216-051350-525866.log build-memory-retry-20261216-052625-416971.log
+unfolding order: PowerSeries.mk regular 8 -> regular 1, same type and value pointers
+checked with Lean.finalizeImport: 1944080 indices, 948768 constants
+start elaboration Δ=42616ms rss=966 peak=3670
+kernel (17 constants) Δ=43676ms rss=1904 peak=3670
+Process exit 0 resource.struct_rusage(ru_utime=4.437978, ru_stime=6.493429, ru_maxrss=3848585216, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=746287, ru_majflt=241095, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=20829, ru_nivcsw=202054)
+d4da47dd6f1d7ba1c662ca13fa8c8169bc65f4eb6e08287cf10f20e970c74c25 _tmp/test-Actual6/trial.olean
+d4da47dd6f1d7ba1c662ca13fa8c8169bc65f4eb6e08287cf10f20e970c74c25 release/lean/.lake/build/lib/lean/YM/Integration/ActualLeadingSeries.olean
+b941b2aac351a704ee6c5614fdafe36c51fa51130617b48d8905804176078937 _tmp/test-Actual6/trial.ilean
+b941b2aac351a704ee6c5614fdafe36c51fa51130617b48d8905804176078937 release/lean/.lake/build/lib/lean/YM/Integration/ActualLeadingSeries.ilean
+1bb9f3048c4b2dd65bb03cc572bc79f4b4a11f8cbc6bfcb47daf9698694b92b8 _tmp/test-Actual6/trial.c
+1bb9f3048c4b2dd65bb03cc572bc79f4b4a11f8cbc6bfcb47daf9698694b92b8 release/lean/.lake/build/ir/YM/Integration/ActualLeadingSeries.c
+✔ [14693/14693] Built YM.Integration.ActualLeadingSeries (44s)
+Build completed successfully (14693 jobs).
+
+[exit 0]
+```
+
+At about 21,000 unmodified modules the largest alternating import groups spent substantial time rebuilding symbol counts. [Driver 22](driver22/Driver.lean) retains two additional past counts, each with its entire contributing module set. It always adds all new modules and removes every absent one. The checks in [the mixed test](build-driver22-3.log) compared the counts against a history-free fold of the imported frequency maps, as in Lean's `Lean/LibrarySuggestions/SymbolFrequency.lean`, then compared all three emitted files with existing outputs before switching. [Construction](frequency22.py) and [compilation](build-driver22-2.log) are outside the release.
+
+```text
+$ grep -E '^checked [0-9]|^frequency members|^identical |^Selected ' _out/build-driver22-3.log
+checked 49159 counts against original fold
+frequency members 11577 symbols 49159 changes 11577
+identical YM/FormalBulk08/Annex/Rits .olean .ilean .c
+checked 65421 counts against original fold
+frequency members 15824 symbols 65421 changes 4985
+identical YM/Integration/WilsonOffsetSourceBasis .olean .ilean .c
+checked 50581 counts against original fold
+frequency members 11901 symbols 50581 changes 340
+identical YM/FormalBulk08/Vale/Ways .olean .ilean .c
+checked 65887 counts against original fold
+frequency members 16074 symbols 65887 changes 486
+identical YM/Integration/WilsonReportPartialCumulant .olean .ilean .c
+checked 50587 counts against original fold
+frequency members 11906 symbols 50587 changes 5
+identical YM/FormalBulk08/Basin/Nurture .olean .ilean .c
+checked 64972 counts against original fold
+frequency members 16238 symbols 64972 changes 900
+identical YM/Integration/WilsonOffsetEquationLaw .olean .ilean .c
+checked 71901 counts against original fold
+frequency members 18702 symbols 71901 changes 2464
+identical YM/Integration/WilsonOffsetCompensatedGraph .olean .ilean .c
+checked 65426 counts against original fold
+frequency members 15876 symbols 65426 changes 682
+identical YM/Integration/WilsonReportingAbsoluteInletColorMenu .olean .ilean .c
+Selected /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/driver22/Driver sha256 5037796c07739c80e1d98187a96ac8205c047f4d38184094c068e00c1b3ff379
+
+[exit 0]
+```
+
+The seventh resource failure on the unmodified revision was `YM.Integration.ConditionalAffineForcing` in [retry 6](build-before-retry-6.log#L45899). Lake was stopped after the failed attempt at a file boundary ([lock](build-lock-Forcing.log)). The 11000-heartbeat diagnostic [1](build-probe-Forcing1.log) hit elaboration limits. Raising the diagnostic limit to 38000 in [2](build-probe-Forcing2.log) locates two slow kernel checks, `YM.Integration.ConditionalAffineRowDifference.direct` and `YM.Integration.ConditionalAffineRowDifference.noise`, both proved by `rfl`. The smaller heartbeat limits are diagnostic only.
+
+```text
+$ grep -E 'budget guard|Process exit' _out/build-memory-retry-20261216-095916-780727.log && grep '"severity":"error"' _out/build-probe-Forcing2.log
+budget guard RSS 4369 footprint 4512 MiB
+Process exit 88 resource.struct_rusage(ru_utime=26.010715, ru_stime=6.650671, ru_maxrss=4581949440, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=771043, ru_majflt=255066, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=29498, ru_nivcsw=190270)
+{"caption":"","data":"(kernel) deterministic timeout","endPos":{"column":14,"line":260},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Integration/ConditionalAffineForcing.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":8,"line":260},"severity":"error"}
+{"caption":"","data":"(kernel) deterministic timeout","endPos":{"column":13,"line":263},"fileName":"/Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/release/lean/YM/Integration/ConditionalAffineForcing.lean","isSilent":false,"keepFullRange":false,"kind":"[anonymous]","pos":{"column":8,"line":263},"severity":"error"}
+
+[exit 0]
+```
+
+Read back the raw proof from the first successful trial. Check the candidate set, try the original order under a diagnostic heartbeat cap, narrow the set, then retry the final selection without that test cap.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/proof-deps/Isolate" ../../_tmp/test-Forcing7/trial.olean 5000000 Finset.sum,Function.uncurry,List.map,Matrix.mulVec,Multiset.foldr,Multiset.map,Multiset.ofList,Multiset.sum .lake/build/ir/YM/Integration/ConditionalAffineForcing.setup.json ../../_out/required-before.txt YM.Integration.ConditionalAffineRowDifference.direct
+```
+
+[Full output](build-one-proof-Forcing1.log)
+
+`build-one-proof-Forcing1.log` finished with exit status 0.
+
+Read back the raw proof from the first successful trial. Check the candidate set, try the original order under a diagnostic heartbeat cap, narrow the set, then retry the final selection without that test cap.
+
+```sh
+export LEAN_PATH=$(cat _out/lean-path.txt) && cd release/lean && LEAN_NUM_THREADS=1 python3 "$REPLAY_ROOT/_out/solo.py" "$REPLAY_ROOT/_out/proof-deps/Isolate" ../../_tmp/test-Forcing7/trial.olean 5000000 Finset.sum,Function.uncurry,List.map,Matrix.mulVec,Multiset.foldr,Multiset.map,Multiset.ofList,Multiset.sum .lake/build/ir/YM/Integration/ConditionalAffineForcing.setup.json ../../_out/required-before.txt YM.Integration.ConditionalAffineRowDifference.noise
+```
+
+[Full output](build-one-proof-Forcing2.log)
+
+`build-one-proof-Forcing2.log` finished with exit status 0.
+
+Compiling `ConditionalAffineForcing` unmodified in one fresh process. The [direct](build-one-proof-Forcing1.log) and [noise](build-one-proof-Forcing2.log) proof checks both succeeded with the same four priorities and the original definition bodies.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build YM.Integration.ConditionalAffineForcing
+```
+
+[Full output](build-before-Forcing.log)
+
+`build-before-Forcing.log` finished with exit status 0.
+
+Resuming all four unmodified defaults.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && lake --no-ansi build
+```
+
+[Full output](build-before-retry-7.log)
+
+`ConditionalAffineForcing` is resolved. [3](build-probe-Forcing3.log) and [4](build-probe-Forcing4.log) did not find a fast set, and [5](build-diag-Forcing5.log) hit the guard even with synchronous elaboration. [6](build-probe-Forcing6.log) used the actual elaborated proof in memory and narrowed a broad search to eight names. [Trial 7](build-hint-Forcing7.log) with all eight passed. The two subsequent proof readbacks narrowed the set to the same four under a larger diagnostic cap. Both readbacks passed again with no heartbeat limit. The outputs of [trial 8](build-hint-Forcing8.log) with only four were byte-identical to trial 7 and to Lake. The only change during this unmodified file's compilation was to give the four listed definitions earlier unfolding priority.
+
+```text
+$ python3 _out/fresh.py Forcing8 build-before-retry-6.log YM.Integration.ConditionalAffineForcing && tail -n 6 _out/build-before-Forcing.log
+✖ [33062/33066] Building YM.Integration.ConditionalAffineForcing (73s)
+info: stderr:
+Low-memory process failed. See /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/build-memory-retry-20261216-095916-780727.log
+error: Lean exited with code 88
+Retry logs build-memory-retry-20261216-095916-780727.log build-memory-retry-20261216-101411-635623.log
+unfolding order: Function.uncurry regular 1 -> abbrev, same type and value pointers
+unfolding order: Multiset.ofList regular 2 -> abbrev, same type and value pointers
+unfolding order: Multiset.foldr regular 3 -> abbrev, same type and value pointers
+unfolding order: Multiset.sum regular 4 -> abbrev, same type and value pointers
+checked with Lean.finalizeImport: 1392053 indices, 837377 constants
+start elaboration Δ=7367ms rss=806 peak=3091
+kernel (58 constants) Δ=11796ms rss=1857 peak=3091
+Process exit 0 resource.struct_rusage(ru_utime=7.091519, ru_stime=2.379829, ru_maxrss=3241197568, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=820733, ru_majflt=12067, ru_nswap=0, ru_inblock=0, ru_oublock=0, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=8730, ru_nivcsw=15746)
+33cf9dc0efeb8dda1f740c42b108490f4963e5a3b1eb9e80f785d2ff771fb838 _tmp/test-Forcing8/trial.olean
+33cf9dc0efeb8dda1f740c42b108490f4963e5a3b1eb9e80f785d2ff771fb838 release/lean/.lake/build/lib/lean/YM/Integration/ConditionalAffineForcing.olean
+2850e6ceebe86f425118c2f38592de0b853b08e89f374863a90032c38f81de54 _tmp/test-Forcing8/trial.ilean
+2850e6ceebe86f425118c2f38592de0b853b08e89f374863a90032c38f81de54 release/lean/.lake/build/lib/lean/YM/Integration/ConditionalAffineForcing.ilean
+22884cd4b146ec77f9289d4e7934c7b3c102e802083a7fa35b66cfca6c5e0ef3 _tmp/test-Forcing8/trial.c
+22884cd4b146ec77f9289d4e7934c7b3c102e802083a7fa35b66cfca6c5e0ef3 release/lean/.lake/build/ir/YM/Integration/ConditionalAffineForcing.c
+ℹ [11202/11202] Built YM.Integration.ConditionalAffineForcing (12s)
+info: YM/Integration/ConditionalAffineForcing.lean:178:4: Try this:
+  [apply] abel_nf
+info: YM/Integration/ConditionalAffineForcing.lean:183:4: Try this:
+  [apply] abel_nf
+Build completed successfully (11202 jobs).
+
+[exit 0]
+```
+
+At 25,713 modules some warm sessions were lasting only tens of files before the next cold start. In [driver 23](driver23/pages.c) the same allocator now purges free memory promptly and avoids eager commitment. The [build](build-driver23-1.log) checked that the Lean source and emitted C matched driver 22. All 12 mixed [test compilations](build-driver23-2.log) produced byte-identical `.olean`, `.ilean` and `.c` data. The first test file had 34,232 imports and took 206.248 seconds including its cold start. The independent process guard remains unchanged.
+
+```text
+$ rg -c '^identical ' _out/build-driver23-2.log && grep -E '^mimalloc v|^process (1|10) |^Selected ' _out/build-driver23-2.log
+12
+mimalloc v223 eager=0 arena eager=0 purge delay=0 decommits=1
+process 1 regions 85195 footprint 2237 internal 793 external 2092 compressed 1000 reusable 0 delta 443 MiB
+process 10 regions 95721 footprint 3620 internal 1872 external 1607 compressed 1362 reusable 0 delta 385 MiB
+Selected /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/driver23/Driver sha256 45093fffe773f0c45a323ce4ae09c98d137e8fc3944277166ea91a9385c12ad0
+
+[exit 0]
+```
+
+[Driver 24](driver24/Driver.lean) requests collection of unused allocator blocks on the threads that prepare extension arrays and folds. The [build](build-driver24-1.log) and [comparison](build-driver24-2.log) ran serially under the same one-job lock. Each comparison included the original setup and byte comparison of all three outputs. The following numbers are samples, not additive memory requirements. Several stages may run on one thread. After each guard exit on an existing warm compiler, the [launcher](client/finish.py) can now retry the same single job with its original settings in a new reusable process before resorting to the existing cold fallback. [Restart log index](restart-index.md).
+
+```text
+$ rg -c '^identical ' _out/build-driver24-2.log && grep -E '^Selected |^process (1|10) |^task heap 10 ' _out/build-driver24-2.log
+12
+process 1 regions 52517 footprint 893 internal 765 external 984 compressed 20 reusable 0 delta 107 MiB
+task heap 10 stage 2 thread 6147 live 137 large 0 committed 138 reserved 139 MiB collect and sample 745 us
+task heap 10 stage 0 thread 6667 live 208 large 0 committed 210 reserved 211 MiB collect and sample 1057 us
+task heap 10 stage 4 thread 3075 live 141 large 0 committed 145 reserved 147 MiB collect and sample 3399 us
+task heap 10 stage 3 thread 6147 live 144 large 0 committed 146 reserved 147 MiB collect and sample 13 us
+task heap 10 stage 1 thread 6667 live 241 large 0 committed 243 reserved 245 MiB collect and sample 29 us
+task heap 10 stage 5 thread 3075 live 143 large 1 committed 148 reserved 150 MiB collect and sample 19 us
+task heap 10 stage 8 thread 6147 live 144 large 0 committed 146 reserved 147 MiB collect and sample 58 us
+task heap 10 stage 6 thread 6403 live 179 large 0 committed 183 reserved 184 MiB collect and sample 927 us
+task heap 10 stage 7 thread 6403 live 179 large 0 committed 183 reserved 185 MiB collect and sample 17 us
+task heap 10 stage 9 thread 6147 live 144 large 0 committed 146 reserved 148 MiB collect and sample 10 us
+process 10 regions 72930 footprint 2286 internal 1593 external 1673 compressed 378 reusable 0 delta 314 MiB
+Selected /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/driver24/Driver sha256 fa74452670de6d4061488a9bbdc0da0fe63234187981f418fa7ea771b9d40de7
+
+[exit 0]
+```
+
+Both first reusable-process retries [succeeded](restart-index.md), including one whose 34,339-import cold start took over three minutes. [Driver 25](driver25/Driver.lean) keeps just the most recent specialization and simplifier/instance prefix results, makes the prefix interval 384, and uses one Lean worker thread within one Lake job. [Build](build-driver25-1.log) and [all comparisons](build-driver25-2.log). The allocator's internal commit counter wrapped again. I have excluded it. RSS and physical footprint are guarded by separate OS measurements.
+
+```text
+$ rg -c '^identical ' _out/build-driver25-2.log && grep -E '^Selected |^process 10 |^allocations 10 |^mi counters 10 ' _out/build-driver25-2.log && python3 _out/restart-index.py
+12
+process 10 regions 65619 footprint 1770 internal 1124 external 2054 compressed 310 reusable 0 delta 335 MiB
+allocations 10 mapped 13237 MiB non-mapped 54 MiB (183 regions) libc in use 56 allocated 73 MiB
+mi counters 10 commit 17592185983172 peak 2 MiB
+Selected /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471/_out/driver25/Driver sha256 aa73ed121aa723860b4c009a9f6da062e6b79247ad3c22a5631831147b1527f0
+2 restarts, pending []
+
+[exit 0]
+```
+
+I stopped [retry 7](build-before-retry-7.log) with Ctrl-C at [a completed-file boundary](build-lock-Grouped1.log) after 26,012 successes and zero unresolved jobs. The cold start on the last file took 228 seconds. [The grouping script](batches.py) now requests official Lake targets with similar numbers of imports to avoid continually discarding and reloading unrelated sets. The order calculation checks closure and strict increase of import counts along every project dependency edge. It checks successful compiler invocations after each group and then runs the ordinary default build. Each command and its full output are in the linked log.
+
+```sh
+cd 'release/lean' && source "$REPLAY_ROOT/_out/env.sh" && python3 -u "$REPLAY_ROOT/_out/batches.py" before run
+```
+
+[Full output](build-before-retry-8.log)

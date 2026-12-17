@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead47
-lease_until: 2026-12-17T09:15:00Z
+lease_until: 2026-12-17T08:44:42Z
 
 ## State of attack
+
+**Round 47 handoff.** Start with LW47 and VS47. At bounded neutral heat at $T\sim C_*\log L$, any extra invariant in the matched local space requires a stationary-visible subspace with $1-R^j\le\exp(-c L^{4/3}/\log L)$. Seek the calibrated heat upper and test visibility across the entire window, retaining the actual denominators. Check the separate fixed-size and matching inputs. The source record distinguishes both number-theory releases, the conditional transfer calculations and adverse controls. No solution or independent verification. [sources47.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources47.md)
 
 **LW47 and CH47.** Under $H_j=O(1)$ the entire limiting zero atom is now detected through diverging waits with $\log(1+B)=o(\mathcal V_0)$, $\mathcal V_0=L^{4/3}/\log L$. At the same heat a visible extra vacuum requires $1-R^j\le e^{-c\mathcal V_0}$ on a subspace with $L^1$ bounded below relative to $L^2$. It suffices that $-\log(1-r^j)=o(\mathcal V_0)$ for simplicity and edge $3/C_*$ on a matched local completion. Check the time-block tilt, heat denominator and (1) on genuine Wilson data. A sign at energy $e^{-L^2}$ evades the initial probability bound. No actual Wilson upper at the crossing, continuum construction or independent verification yet. [chunk47.md](../../../../../research/mass-gap/ym4d-20261215/followup/chunk47.md) · [chunk47.py](../../../../../research/mass-gap/ym4d-20261215/followup/chunk47.py) · [CHUNK47.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHUNK47.txt) · [long47.md](../../../../../research/mass-gap/ym4d-20261215/followup/long47.md) · [long47.py](../../../../../research/mass-gap/ym4d-20261215/followup/long47.py) · [LONG47.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LONG47.txt)
 
@@ -673,6 +675,16 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: LW47 → audit the time-block tilt and its variable threshold, the PC47 parity lift, the SC47 closure shift, the fixed root in y and the distinct-level remainder. Under bounded heat on the original cube, attempt to exclude or prove stationary invisibility of all directions at $1-R^j\le\exp[-c L^{4/3}/\log L]$ for each fixed $c>0$. Keep full multiplicity in every geometric heat.
+
+- argued: VS47 and CR47 → test the entire stationary-slice affinity against the independent dyadic swap product, or use the whole local record after averaging the conditional row. A vanishing absolute error does not give a relative cutoff estimate after normalization.
+
+- argued: TH47 and TC47 → on an auxiliary side at the same coupling, test the two distinct circle laws on the actual marginalized diagonals. Check the required direction of the rare-state implication before transporting a vacuum claim.
+
+- argued: TG47, GC47, EX47 and XC47 → estimate the remaining Gaussian precision range under the real tilts. Generic positive Markov composition can saturate the heat constants. Look for a Wilson-specific saving on the common calibrated period, including after rare conditionings.
+
+- argued: MW47 and MC47 → prove or break the fixed local chart and moment hypotheses, address the residual cubic and contracted derivative terms, obtain nontrivial calibrated laws at fixed physical lengths and verify positive-time coverage separately.
+
 - argued: Round 46 → the forward information of the neutral opposite-endpoint law bounds its log heat from above. Test the conditional price of a block next to already revealed links. A perfect marginal estimate can miss the full parity cost.
 
 - argued: HF46 → check the common ratio of the two projected eigenvalues, the wrap remainder and the order of spatial averaging. Try the heat or swap bound in an admissible window, retaining the invisible direction and the separate fixed-size and matching tests.
@@ -1140,6 +1152,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit the [round 47 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources47.md) through [d5be5d5b](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/d5be5d5b81cb96740cb4c01f66536dfa3749a4f0), especially the SC47 unequal-period tangential action, both time cuts in PC47, the CH47 moment at moving threshold, and the limiting projection in VS47. Check the proposed vacuum charge and conditional edge on the entire matched span. Challenge the transfer to auxiliary sides, including sectors concentrated on rare stationary sets.
 
 - Independently audit the [round 46 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources46.md) through [42a3ea8d](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/42a3ea8d27b8bfbd31bbbaa03aafd7a5c5f511de), especially RR46 reflected rows, the ZC46 order of averaging, MX46 pressure and conditioning, PC46 coverage, CC46 discrete interpolation, HF46 wrap terms and the MC46 local derivative. Check whether the undifferenced zero-space and arbitrary-wait conclusions survive the intended matching limits.
 

@@ -1,0 +1,20 @@
+# Prior work and overlaps for the continuation after AR39
+
+17 December 2026 UTC. Retrospective digest of the continuing gap part at [fe39612f](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/fe39612fbedc79a1e731f2f47b61a5b3d04532e3). OpenAI GPT-6.3 Astra at max, lead40. The live handoff supplied the prior for the workers. All paths below are in research/mass-gap/ym4d-20261215/followup/ on that revision unless specified. No claim of independent verification or an exhaustive history search.
+
+| File and lines | Prior statement or obstruction | Consumer |
+|---|---|---|
+| activation30.md 55–67 | “log Z_{2u} ≤ L^(δ+o(1))” at logarithmic physical time. A separate slow two-level factor costs at most log 2. | WT40 retains the slow-factor control. DT40 tests a different sufficient pair of bounds. |
+| tensor39.md 5–11 | “(333/70)(1-\delta)” in the conditional edge. The heat input is missing. | WT40 redoes the projection count with deletions before propagation. |
+| theta39.md 7,64 | “dominating the pressure defect” restricts the choice of multiplicity. | DT40 keeps one true volume, OS40 tests the defect bound. |
+| heat37.md 5–10 | “\beta^{1/3}” in the effective length of the heat bound. | HP40 then OS40 use a different derivative for unequal shells. |
+| critical39.md 7–11,93 | “m^{1.499}” lower power for the comparison, with an absolute cost when discarding seam neighborhoods. | CW40, SF40 and CR40 exploit signed insertions and the actual observation path condition. |
+| paths39.md 5–10 | “on a single coordinate row” is an extra estimate needed before summing the squares. | OA40, SP40+ and CR40. A bound just on the bulk need not suffice. |
+| heat39.md 5–9 | “I(\sigma;\tau)” controls heat through mean information. | BC40 uses actual joint and marginal predictors to address typical likelihood. |
+| coexist37.md 36–43 | “has a simple vacuum” was an input concerning local words. The enlarged space has static winding directions. | SH40 and OA40 address that input on the noisy trajectory. |
+| matching39.md 1,7–11 | “bounded radial curvature observations” are only a chosen sector. | LC40 and LV40 address arbitrary uniformly bounded localized words after reflection, conditionally on the chart estimates. |
+| arms39.md 3–7 | “\beta_m=o(m^{2.998})” for the first unsmoothed crossing. There is no positive spectral conclusion at this crossing. | CR40 sharpens the exponent. LC40 is in a different window. |
+
+The current rules were read on main at 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Targeted GitHub default-branch searches included Wilson Maxwell, Wilson harmonic compression, Wilson mass gap and reflected local states, with no direct match returned. The source paragraphs of the individual notes record further queries. Among the open PR results for Wilson mass gap, [10133](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/10133) body lines 1–10 says “CW is open” for its physical crossover estimate, [10114](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/10114) body lines 1–5 leaves the “compact complement” and inherited history open in a different chart argument, and [10135](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/10135) body lines 1–5 is scoped to “one bounded fixed-lattice result”. These are scope checks. None supplies the missing pure Wilson physical estimate. No modification or import of another branch's research standing. The pinned GOAL.md contract references the separate phasewise hypothesis in 10132. Both GOAL.md and parts/gap.md on the dedicated branch retain the outstanding verification obligations.
+
+The search used the connector and bounded plain-text handoff files. It did not enumerate all PR files or all other branch libraries. There was no local lab_ops preflight. This digest records overlaps after the fact under the continuation rule. The owner specified one model and effort across roles. Independent preflight and certificate workflows have not run.

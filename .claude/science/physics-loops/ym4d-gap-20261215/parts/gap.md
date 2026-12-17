@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead40
-lease_until: 2026-12-17T01:53:00Z
+lease_until: 2026-12-17T01:40:02Z
 
 ## State of attack
+
+**Round 40 handoff.** The high-β local-state argument is a conditional massless comparison even for arbitrary bounded localized words. It is separate from the sharper unsmoothed first-crossing bound in CR40 and from the conditional tensor and pressure tests. Sources40 collects dependencies, adverse evidence, primary passages and the seventeen reproduced diagnostics. No interacting construction, independent review or solution. [sources40.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources40.md)
 
 **LC40 and LV40.** Conditional on the chart and earlier Wilson arguments, for m^(4/3+δ) ≤ √β ≤ m⁹ all compatible bounded local gauge-invariant words after reflection embed into the common-color invariant Maxwell space, onto on adjoining the specified bounded curl generators. Every surviving centered localized vector has positive weight in every open positive band and a return asymptotic to a positive constant times T^(−b), b even ≥ 8. Its fixed-increment ratio tends to one after every diverging physical Perron wait. This includes the noisy crossing on the earlier inputs. No interacting identification, general no-gap conclusion or independent verification. [local40.md](../../../../../research/mass-gap/ym4d-20261215/followup/local40.md) · [local40.py](../../../../../research/mass-gap/ym4d-20261215/followup/local40.py) · [LOCAL40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCAL40.txt) · [localized40.md](../../../../../research/mass-gap/ym4d-20261215/followup/localized40.md) · [localized40.py](../../../../../research/mass-gap/ym4d-20261215/followup/localized40.py) · [LOCALIZED40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALIZED40.txt)
 
@@ -477,6 +479,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Audit LC40 and LV40 from the original law before relying on the local-state exclusion. In parallel attack the smallest-seam residual of CR40 with another localized score, test the actual unsmoothed crossing, and seek a nontrivial matched trajectory outside the massless window. Require one common loss over a fixed physical interval on the full complement, including all waited signals, with separate control of the invariant space.
+
 - argued: LC40 (1)–(7) and LV40 (1)–(2) → audit the whole-field comparison, finite compression, removal of gradients, locality, energy normalization and limits. Find the first obstruction to extending the local chart toward lower coupling. A nontrivial positive-gap tuning must escape this adverse window if the working argument holds. Target the same full-complement and long-wait tests elsewhere.
 
 - argued: CR40 (1)–(7) → seek a signed estimate on the near residual, including real terms, where H d/λ and H/d³ meet. Quantify any proposed saving for the original observation paths and on one row. Do not extrapolate the waited ratios to the first crossing.
@@ -786,6 +790,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently challenge LC40 (1)–(7) and LV40 (1)–(2) at c41ef9783b1a75413727b6060fb750879f0ad78e, including the chart comparison before orbit projection, conditioning on all microscopic coordinates, dilation at the harmonic boundary, Gaussian divergence removal, common roots, localization of the projected words, cone analyticity through the raw closure and the ordered wait limits. These are needed for the adverse local-state conclusion.
 
 - Check CR40 at 1fb87cf773d3171d5928e4cccd7b4fd1cb7a1ff0 independently. Test the inner radius, near-second moments against high orders, mixed reversal, the row cost and application to the actual calibrated bridge.
 

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**ZR46.** If $D=1+\log Z_{n/2}=o(L)$ and $S=L/D$, every diverging physical delay $B=o(S^2/\log^3(2S))$ detects the full limiting zero mass on each matched bounded local reading. This includes the half-side delay for $D=o(\sqrt L/\log^{3/2}L)$. A spatially identical telegraph bit of energy $L^{-2}$ fails a stronger simultaneous-change bound. An unseen factor can still escape. [zero46.md](../../../../../research/mass-gap/ym4d-20261215/followup/zero46.md) · [zero46.py](../../../../../research/mass-gap/ym4d-20261215/followup/zero46.py) · [ZERO46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ZERO46.txt)
+
 **TF46.** On the true stationary pair at any wait, the exterior-conditioned sum of the largest $r$ gradient eigenvalues is bounded by the actual squared norm loss $d$ times $C\beta(\sqrt{rR}+R)$ after averaging, with an explicit loss-weighted logarithmic tail $R$. The calibrated signal has both absolute and relative estimates. A lower bound to force loss remains open. [tensor46.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.md) · [tensor46.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.py) · [TENSOR46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR46.txt)
 
 **EX46.** For independent randomized observation rates, rare extreme fields and small fields in a bounded neighborhood account for a vanishing fraction of the drift uniformly over Wilson volumes and waits at the stated thresholds. The remaining ordinary-field integral still needs a sharp bound. [external46.md](../../../../../research/mass-gap/ym4d-20261215/followup/external46.md) · [external46.py](../../../../../research/mass-gap/ym4d-20261215/followup/external46.py) · [EXTERNAL46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL46.txt)
@@ -618,6 +620,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: ZR46 → bound the conditional excess in (7) at $j=\lceil\log S\rceil$ and $\lambda=S^{-2+\eta}$, $0<\eta<2$ fixed, or exhibit persistent centered weight. Test the full measured family before claiming simplicity.
 
 - argued: TF46 → seek a lower bound on the gradient sum in (4) over a fixed physical interval after all waits, retaining increment tails and the full sector.
 

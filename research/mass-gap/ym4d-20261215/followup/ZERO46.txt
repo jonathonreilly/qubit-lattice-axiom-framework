@@ -1,0 +1,6 @@
+256 bad sets covered; one-pair sheet loses factor 12
+598 parity forms passed; contact coefficient 12870
+dyadic conditional excess passed
+replica conditional excess at margin 1/2 7/18
+synchronized jump minimum 0.00781250; scaled probability 4.00000000
+Bose 79-shell long upper sum 1.350778; waited ratios 0.36787944 1.00000000

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**ZR46.** If $D=1+\log Z_{n/2}=o(L)$ and $S=L/D$, every diverging physical delay $B=o(S^2/\log^3(2S))$ detects the full limiting zero mass on each matched bounded local reading. This includes the half-side delay for $D=o(\sqrt L/\log^{3/2}L)$. A spatially identical telegraph bit of energy $L^{-2}$ fails a stronger simultaneous-change bound. An unseen factor can still escape. [zero46.md](followup/zero46.md) · [zero46.py](followup/zero46.py) · [ZERO46.txt](followup/ZERO46.txt)
+
 **TF46.** On the true stationary pair at any wait, the exterior-conditioned sum of the largest $r$ gradient eigenvalues is bounded by the actual squared norm loss $d$ times $C\beta(\sqrt{rR}+R)$ after averaging, with an explicit loss-weighted logarithmic tail $R$. The calibrated signal has both absolute and relative estimates. A lower bound to force loss remains open. [tensor46.md](followup/tensor46.md) · [tensor46.py](followup/tensor46.py) · [TENSOR46.txt](followup/TENSOR46.txt)
 
 **EX46.** For independent randomized observation rates, rare extreme fields and small fields in a bounded neighborhood account for a vanishing fraction of the drift uniformly over Wilson volumes and waits at the stated thresholds. The remaining ordinary-field integral still needs a sharp bound. [external46.md](followup/external46.md) · [external46.py](followup/external46.py) · [EXTERNAL46.txt](followup/EXTERNAL46.txt)

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use [ZR46](../../../../research/mass-gap/ym4d-20261215/followup/zero46.md) with the long log heat alone for the atom at zero. A spatially identical Markov sign with a polynomial jump rate fails the simultaneous jump test at fixed amplitude. Try to exclude slower and localized changes by a two-replica conditional bound.
+
 17 December 2026 UTC. Test arbitrarily late directions by TF46 with its measured overlap cost. For the randomized observations of EX46 the ordinary-field drift is the remaining term. An equal-rate conclusion would require a further comparison.
 
 17 December 2026 UTC. At the positive MC35 calibration, try (1) of [RR46](../../../../research/mass-gap/ym4d-20261215/followup/rows46.md) on the original spatial box. A subquadratic short log heat now suffices for positive-band exclusion if the half-side log heat is sublinear. Challenge the placement of reflected copies and the change to the ordinary four-torus. Keep the centered return and full matching as separate tests.

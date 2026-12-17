@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the centered information on the projected long arc. Predict its third slice with the terminal posterior under changed noise. Charge retained precisions by the actual Gaussian determinant and fill erased reads from disjoint Wilson plaquettes. A visible invariant forces an interior loss-weighted covariance even after this deletion.
+
 17 December 2026 UTC. PR49 uses one common projection after multiplication and the two-mark collision estimate (8a). At the positive crossing a heat upper or purity lower with physical inverse-power tolerance now suffices on the exact sector. The opposing estimate, matched limit and independent checks are outstanding.
 
 17 December 2026 UTC. On the projected law require a reserve beyond the first excited level, even if the latter is arbitrarily slow. Use the cubic correction to the true conditional read and test whether physical-scale marks increase the reserve.

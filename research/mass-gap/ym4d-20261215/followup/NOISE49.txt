@@ -1,0 +1,13 @@
+terminal 1/2 1 normalizers 1 68/65 68/65 1 1
+terminal 2/3 2 normalizers 1 61353/60073 61353/60073 1 1
+terminal 99/100 5 normalizers 1 181790693759723087088919866054433618980010000/180163058953904597655850360719950389962307801 181790693759723087088919866054433618980010000/180163058953904597655850360719950389962307801 1 1
+determinant 2 moment squared between 1033 and 1034 per mille
+determinant 7 moment squared between 1069 and 1070 per mille
+determinant 32 moment squared between 1082 and 1083 per mille
+side 4 disjoint plaquettes 16
+side 6 disjoint plaquettes 54
+side 8 disjoint plaquettes 128
+side 32 disjoint plaquettes 8192
+one missing sign, variance inflation 100
+one missing sign, variance inflation 100000
+one missing sign, variance inflation 1000000000

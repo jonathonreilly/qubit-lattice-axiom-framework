@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:36:00Z
+lease_until: 2026-12-17T03:40:00Z
 
 ## State of attack
+
+**HT42 and PM42.** For dyadic curl generators a change of the common prefix on each cell and a short time displacement extend the conditional local Maxwell comparison to m^(1+δ) ≤ √β ≤ m⁹ for every fixed δ > 0. On the stated local inputs the first unsmoothed crossing has βₘ = o(m^(2+γ)) for every γ > 0. Its own limiting spectrum remains open. At the higher test couplings the surviving buffered local words defeat a strict late contraction. Separately, retaining the swept planes extends the second-moment perimeter estimate to side λ^(6/7), λ = √β. HT42 uses only the earlier λ^(4/5) estimate. [chartcheck42.md](../../../../../research/mass-gap/ym4d-20261215/followup/chartcheck42.md) · [chartcheck42.py](../../../../../research/mass-gap/ym4d-20261215/followup/chartcheck42.py) · [CHARTCHECK42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHARTCHECK42.txt) · [xrcheck42.md](../../../../../research/mass-gap/ym4d-20261215/followup/xrcheck42.md) · [xrcheck42.py](../../../../../research/mass-gap/ym4d-20261215/followup/xrcheck42.py) · [XRCHECK42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/XRCHECK42.txt)
 
 **XR42.** On the named earlier Wilson estimates, conditional reflection of a rectangle extends its second moment with a factor of √2 per doubling. Together with a translated row estimate the local Maxwell comparison now reaches m^(30/29+δ) ≤ √β ≤ m⁹. This implies βₘ = o(m^(60/29+γ)) for each γ > 0 at the unsmoothed first crossing, without identifying the crossing itself. The conditional massless comparison still defeats every strict fixed-increment contraction on the surviving localized words there. [cross42.md](../../../../../research/mass-gap/ym4d-20261215/followup/cross42.md) · [cross42.py](../../../../../research/mass-gap/ym4d-20261215/followup/cross42.py) · [CROSS42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CROSS42.txt)
 
@@ -506,6 +508,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: HT42 (1)–(5) and PM42 (1)–(8) → verify the chart comparison and the actual dyadic crossing, separately the new perimeter estimate. To reach λ ≤ m improve at least one of the two nonlinear curl costs with product (m/λ)². The simple vacuum and gapless spectrum under HT42 concern the high test window only.
 
 - argued: XR42 (1)–(5) → attack the two terms of size m³/λ^(29/10) by separating the large rotation from the local path change. The chart, the generator comparison and the first-crossing law still need separate checks.
 

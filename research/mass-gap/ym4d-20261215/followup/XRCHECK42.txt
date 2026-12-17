@@ -1,0 +1,4 @@
+square shell energy checked through l=32, dense 4d control rejected
+v exponent 4/5 row and divergence excess, signed power, merge excess -1/10 -1/35 -1/7 -1/35
+v exponent 6/7 row and divergence excess, signed power, merge excess 0 0 -1/7 0
+older estimates exceed the endpoint budget by powers 2/7 and 1/7

@@ -1,0 +1,9 @@
+prefix and slide cases 16384 largest slid area 4 direct top interchange 16
+coarse worst endpoint powers 0 -11/250
+box worst endpoint powers 0 -1/5
+row worst endpoint powers 0 -1/20
+ball worst endpoint powers 0 -1/20
+Hodge worst endpoint powers 0 -1/4
+frame worst endpoint powers 0 -1/30
+curl worst endpoint powers 0 -1/20
+at 101/100 unsplit box 71/1000 coarse prefix -3/100

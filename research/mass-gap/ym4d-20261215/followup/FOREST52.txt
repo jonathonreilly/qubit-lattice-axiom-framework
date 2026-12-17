@@ -1,0 +1,13 @@
+q, forest probability, expected paid edges 1/64 2199022993377/2199023255552 524351/68719476736
+q, forest probability, expected paid edges 1/8 1048061/1048576 1031/262144
+q, forest probability, expected paid edges 1/5 77872/78125 254/15625
+sign square chi-square 1/6561
+concentration, mean polar cosine 0 0.679061091
+concentration, mean polar cosine 1 0.768674397
+concentration, mean polar cosine 50 0.992491044
+concentration, mean polar cosine 500 0.999249907
+m, directional upper, radial scale 100000 131.8193 100000
+m, directional upper, radial scale 100000000 0.8635436 1e+08
+m, directional upper, radial scale 1000000000000 0.0004371686 1e+12
+m, directional upper, radial scale 1000000000000000000 2.213166e-09 1e+18
+shared / fresh bound (single square) 1330.998

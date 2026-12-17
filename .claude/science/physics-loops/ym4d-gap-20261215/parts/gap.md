@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead51
-lease_until: 2026-12-17T12:59:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead52
+lease_until: 2026-12-17T14:39:00Z
 
 ## State of attack
+
+**FC52.** A noisy direction at every link of the actual Wilson midpoint input costs at most $C n^3s^4$ in tilted information at small Gaussian strength $s$. A finite charge before closing each cycle avoids revealing an exact continuous holonomy. At $s=\beta a/t$ and logarithmic running the scaled charge vanishes. Keeping radial information can cost at least $c n^3s^2/\beta^2$ for the full input on the same path. Cheap directions preserve most of the hard entropy on fixed physical boxes. The remaining conditional estimate, matching and simplicity stay open. [forest52.md](../../../../../research/mass-gap/ym4d-20261215/followup/forest52.md) · [forest52.py](../../../../../research/mass-gap/ym4d-20261215/followup/forest52.py) · [FOREST52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOREST52.txt)
 
 **LB51 and [round 51 comparison with original repository proofs](../../../../../research/mass-gap/ym4d-20261215/followup/sources51.md).** At either private zero-noise occurrence on the true path, any common-gauge orbit ball of sufficiently small fixed radius per link has probability at most $e^{-c n^3}$ even after arbitrary reweighting of integer slices. Charging small cells by label entropy cannot reach BP51. The unproved quantity is their actual information about the distant slice together with the stationary component constant. [labels51.md](../../../../../research/mass-gap/ym4d-20261215/followup/labels51.md) · [labels51.py](../../../../../research/mass-gap/ym4d-20261215/followup/labels51.py) · [LABELS51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LABELS51.txt)
 
@@ -775,6 +777,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: FC52 (1)–(6) → control the entropy remaining on the true long columns after the weak directional readings. At fixed physical aspect the forest probability approaches one, so a uniform conditional logarithmic Sobolev estimate here is almost as strong as the unconditional one. Test the actual column losses before assuming such a uniform bound.
+
 - argued: LB51 (1) and BP51 (1)–(5) → use information under the tilted path, retaining the stationary conditional inequality. Check the first two dyadic times on one matched pressure representative. Seek a coarse label with an explicit thermal information price and test failure on independent massless oscillators. Preserve the difference between phase selection and a simple vacuum of the unselected matched completion.
 
 - argued: BP51 (1)–(5) → on one joint pressure representative, seek the stated dyadic gradient bound with normalized tilted charge tending to zero. Start with a randomized coarse label whose actual information and residual cost are estimated separately. Do not substitute a small-cell count. At equal resolution use genuinely matched observables instead of the unsmoothed MC35 signal for the logarithmic schedule.
@@ -1350,6 +1354,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently read HS51, BP51 and LB51 at f96f146adb2bbbb2c3506da9adfefc0f22f9f360, particularly the private completion, entropy charge, pressure representative and unsmoothed calibration mismatch.
 
 - Independently check SEAM50 and HAT50 at 66ee246d30aed4f83e2636ad7d453e37ba7512ca. Test the frozen frame, the leading coefficient of the interpolation recursion and the distinction between stationary and projected thermal measures.
 

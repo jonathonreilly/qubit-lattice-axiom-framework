@@ -1,0 +1,4 @@
+rounded interpolation k=2..12, last exact pole error 6.6484028e-31
+complete path supports disjoint, every proper subset blind
+two starts with shared child leak joint sign before the end
+at y*=0.50365316, mass 1,1/8,1/64,0 slack 0.68275062 0.03745569 0.00061209 0.00000000

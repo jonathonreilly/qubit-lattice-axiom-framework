@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**AC55 and MC55 (6).** The crossed measure also gives mutual transfer of the same mass null sets between axial and diagonal cuts. MC55 §6 now uses a nonnegative bump, since positivity near one point alone could annihilate the whole free shell. AC55 fits separated products into a single future strip, with a finite-mesh error. A simple-vacuum non-Wilson control has exactly the same strip data as a gapped control for each fixed strip width while retaining masses tending to zero in the full system. [axcrit55.md](../../../../../research/mass-gap/ym4d-20261215/followup/axcrit55.md) · [axcrit55.py](../../../../../research/mass-gap/ym4d-20261215/followup/axcrit55.py) · [AXCRIT55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/AXCRIT55.txt)
+
 **MC55.** For each buffered local word on the common matched law, its positive-energy measure in invariant mass squared and spatial momentum is equivalent to the product of its own mass law and Lebesgue momentum. The diagonal reflection gives a Fourier to Laplace identity conditional on plane mass and transverse momentum, and (5) prices narrow windows by the two corresponding projected norms. The proof does not require a continuous rotation action. Arbitrarily light masses can still have arbitrarily small weight. [mass55.md](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.md) · [mass55.py](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.py) · [MASS55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MASS55.txt)
 
 [Round 55](../prior/round55.md) bounds the angle of a near-saturating loss vector with **every** strip at once. Its best single-strip relative error tends to one for any bounded width ratio. Test gain on delocalized states in the entire axial band. Keep the stationary heat, matching and simplicity obligations separate.
@@ -843,6 +845,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Test approximation of connected Wilson readings in the violation band by products separated across a grid, and obtain a common gain on all future readings in one strip. AC55 §4 rules out an unrestricted locality argument.
+
+- argued: AC55 (1) and its masked-path control, plus the two-sided mass projection inequalities in MC55 (6) under their stated hypotheses.
+
 - open: On the volume-first law use MC55 (4)–(5) to exclude small invariant masses on a positive-measure momentum set for each word of a total family at one common mass threshold. Test the cancellation cost in the signed diagonal measure. An unconditioned static space must be checked separately.
 
 - argued: MC55 (1)–(5) given the common reflection, matching and continuity hypotheses. Neither positive mass exclusion nor lower overlap bounds are obtained.
@@ -1518,6 +1524,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently examine MC55 §§1–5 at 24128c3b13c74a24c40ce4e4ad11991484736e06. Check both spectral charts, the two regularization limits and disintegration at zero plane mass. Use the corrected control in the next revision.
 
 - Check the projection-angle bound in prior/round55.md at cde6af683dc48cd1d0d4ce80d530b163b7a3b3fc independently, especially its single-strip interpretation.
 

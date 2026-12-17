@@ -1,0 +1,10 @@
+m, grid peak and first root at 0.004 4 0.67 0.300743934
+m, grid peak and first root at 0.004 16 0.68 0.321479658
+m, grid peak and first root at 0.004 64 0.68 0.321667117
+m, grid peak and first root at 0.004 256 0.68 0.321713968
+finite slopes, failed uncapped concavity and two-atom tests passed
+even-stride signs, odd-stride counterexample and tied removal passed
+critical power, log correction and costs 6 1 0.218429 0.19421 0.191052
+critical power, log correction and costs 6 2 4.40803 15.8892 61.2971
+critical power, log correction and costs 9 2 0.0187706 0.0168281 0.0161179
+critical power, log correction and costs 9 3 0.382127 1.33285 5.17648

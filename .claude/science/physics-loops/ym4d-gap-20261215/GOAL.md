@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. JC46 uses an increasing concave majorant and translation symmetry to retain the finite calibration root while charging an arbitrary slow direction. This gives testable logarithmic endpoint margins with no volume growth assumption beyond the calibration.
+
 17 December 2026 UTC. SP46 retains the heat left after removing one potentially invisible top direction in the two-circle read. A lower bound near one half would suffice in a specified logarithmic interval. The Wilson estimate is open.
 
 17 December 2026 UTC. PC46 gives a conditional subsequential construction for the whole bounded positive-time local class. The original-side heat test can approach two within the cubic delay margin and sometimes exceed it by a controlled power. CC46 controls each component of physical momentum under sublinear long log heat. The required heat bounds and Yang–Mills identification are open.

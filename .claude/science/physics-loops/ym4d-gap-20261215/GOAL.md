@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. [Round 56 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources56.md). First attack the integrated odds of two assignments at fixed physical duration, for example on the spatial side $4M$. Keep both hidden completions and the actual thermal weighting. A selection from a small family of direct replica permutations has vanishing complete-path overlap. This does not decide the marginal. Pursue nontrivial matching and the independent stationary norm route in parallel.
+
 17 December 2026 UTC. [BS56](../../../../research/mass-gap/ym4d-20261215/followup/bounded56.md) gives a bounded sign test on two sparse records, using the actual ordinary thermal circles. The separate [operator](../../../../research/mass-gap/ym4d-20261215/followup/operator56.md) and [stationary](../../../../research/mass-gap/ym4d-20261215/followup/stationary56.md) comparisons keep all slow directions. Attack the shared signal between the records. Blindness to the rare positive bit or acceptance of the massless oscillator reverses a proposal. Keep the matching question separate.
 
 17 December 2026 UTC. [A temporal force test](prior/round56.md) propagates a surviving two-versus-two split. Try an unstable second variation on a fixed stretch, and independently seek a bound through the exterior itself. Reject an estimate that admits hidden slow or static states. Keep the thermal test, the logarithmic physical-period test and matching active.

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**Round 56 handoff.** [sources56.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources56.md) gives the fixed-duration upper to try, the full normalized operator and stationary alternatives, the two primary reading records and the replay. A bound $|\log(u/v)|\le4/5$ on the integrated two-seam odds except at true displayed probability at most $1/16$ would suffice at $n=4M$ with vanishing wall errors. Establishing it or another sharp enough bound and achieving nontrivial matching remain open.
+
 **MT56.** A field-dependent choice among $N$ raw link permutations that would switch the second wall record and preserve the first has vanishing complete-path overlap with the original Wilson pair whenever $\log N=o((n^3/b)\log\beta)$ as $\beta\to\infty$. The witnesses are vertex-disjoint mixed faces. This rules out a direct coupling on this lift. It gives no lower bound on the true marginal assignment score. [menu56.md](../../../../../research/mass-gap/ym4d-20261215/followup/menu56.md) · [menu56.py](../../../../../research/mass-gap/ym4d-20261215/followup/menu56.py) · [MENU56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MENU56.txt)
 
 **SC56.** Bisection of the Wilson volume and two common seams bound the expected work for one original thermal assignment and a fresh posterior draw by $O(Mn^3)e^{94\beta n^3}$ for $4\le M\le n$, in the stated exact-draw model. The exponent uses surface area. Spanning-tree integration proves a lower cost for naive Haar seam rejection and removes that factor in a tilted proposal. Stopping the full draw history yields a deterministic finite upper with arbitrary tolerance at rational coupling. It remains impractical and nonuniform. [cost56.md](../../../../../research/mass-gap/ym4d-20261215/followup/cost56.md) · [cost56.py](../../../../../research/mass-gap/ym4d-20261215/followup/cost56.py) · [COST56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/COST56.txt)
@@ -893,6 +895,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: On a common scaling sequence with $aM$ bounded and spatial side $4M$, prove the FI56 upper on the displayed assignment mean square. Test the integrated ratio in the round 56 handoff before replacing the arc interiors by samples. Check the contribution of rare sectors. Establish nontrivial matched totality on this same sequence.
+
+- argued only: The conditional thermal, full operator, stationary and fixed-duration comparisons in the round 56 handoff. Twenty finite replays give no independent or formal standing.
+
 - open: Price a marginal assignment coupling with hidden fields re-equilibrated, or a different family of transformations. Preserve the rare and massless controls of BS56. Do not infer a marginal lower bound from the complete-path obstruction.
 
 - argued: MT56 (1) for the specified equal-grid mask family.
@@ -1664,6 +1670,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check MT56 and the round 56 proof chain at 02142cafb0a031f122450bcb5417fac1824333a3, especially the mixed-face witnesses, BS56 cyclic switching, WS56 and OP56 at all powers, and the confirmed scope of the continuum claims. Preserve adverse evidence. No critical-path item is independently closed.
 
 - Independently check SC56 at a1b548f9d6ba53605a5ee33e487beeea43a98d0d, especially the common proposal law, sign redraw, area recursion and the boundaries of the finite deterministic claim.
 

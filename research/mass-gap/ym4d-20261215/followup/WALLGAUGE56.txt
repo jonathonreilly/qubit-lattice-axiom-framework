@@ -1,0 +1,8 @@
+Noncommuting boxes b=2,3,5: frames, strips, final increments, wall and mixed faces agree.
+Signed order agrees. Omitting the temporal rotations or the final sign bond fails.
+Unseeded square root fails at the cut. Polar bounds tested at 1000 midpoint radii.
+Spatial constant before rounding 977.850249. Reusing a seed fails product Jensen.
+b= 3  top/(S b^3)=0.1065533  top/(S b^2)=0.319660
+b= 9  top/(S b^3)=0.0976747  top/(S b^2)=0.879072
+b=27  top/(S b^3)=0.0967894  top/(S b^2)=2.613315
+b=81  top/(S b^3)=0.0966923  top/(S b^2)=7.832078

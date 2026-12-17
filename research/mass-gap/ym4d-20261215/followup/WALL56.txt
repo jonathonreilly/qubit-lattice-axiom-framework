@@ -1,0 +1,9 @@
+step, faces checked, interior links 2 1536 224
+frame and crossing test 2 6
+step, faces checked, interior links 3 5184 1408
+frame and crossing test 3 36
+step, faces checked, interior links 5 24000 9728
+frame and crossing test 5 240
+unpenalized signs, max fraction of purity budget 80 80 0.00018522
+wrong shared normalization detected
+positive nonsymmetric or indefinite transfers need not have log heat >= 0

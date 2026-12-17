@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**SW56 and WG56.** On the true thermal torus a grid retaining at most $9/(4b)$ of all links suffices for the log normalized heat up to a finite error $4(n/b)^3 M\epsilon$, with explicit two-period and order-prediction versions. The cost is smaller than every $e^{-c m}$ in the stated regime $b^5=o(\log j)$ with $b\to\infty$. Whole interacting box interiors, including their time links, are integrated. A randomized change of gauge gives the sharp spatial power $b^2$ by spreading column holonomies. The wall pressure can still carry an entire slow sector. [wall56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.md) · [wall56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.py) · [WALL56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALL56.txt) · [wallgauge56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.md) · [wallgauge56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.py) · [WALLGAUGE56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLGAUGE56.txt)
+
 **MA56 and MC56, conditional chart route.** A gauge derivative removes the locally constant harmonic field in a distant conditional prediction. On the cited chart inputs, bounded fixed-support readings at dyadic inverse spacing $\lambda^{3/4}\le m\le\lambda/\log^b(2\lambda)$, $\lambda=\sqrt\beta$, have an equal-cube centered return bound of order $(r/T)^8$ after refinement. This can give a simple local vacuum while a matched Gaussian packet has zero edge. Its fixed-increment return ratio tends to one after every divergent physical wait. A rare bit tests the boundedness assumption. Neither the long chain of chart premises nor the intended interacting scaling is settled. [match56.md](../../../../../research/mass-gap/ym4d-20261215/followup/match56.md) · [match56.py](../../../../../research/mass-gap/ym4d-20261215/followup/match56.py) · [MATCH56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH56.txt) · [matchcrit56.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.md) · [matchcrit56.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.py) · [MATCHCRIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRIT56.txt)
 
 **TT56 and WT56.** An order sign under the two normalized thermal wirings reads the purity defect of the full transfer. Its posterior at successive times admits a weighted conditional loss test. A positive-gap bit defeats the original last-center test at short strides. The weighted version passes every smaller rate on that bit and fails collapsing and massless controls. Sequential Wilson color integrations bound each predictor with relative errors. The remaining shared signal is open. [tensor56.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor56.md) · [tensor56.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor56.py) · [TENSOR56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR56.txt) · [weighted56.md](../../../../../research/mass-gap/ym4d-20261215/followup/weighted56.md) · [weighted56.py](../../../../../research/mass-gap/ym4d-20261215/followup/weighted56.py) · [WEIGHTED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WEIGHTED56.txt)
@@ -877,6 +879,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Obtain exponential suppression in $m$ on the surviving walls in SW56 (5), (6) or (7) on a common matching sequence. Preserve the exact raw weights and both Perron subtractions. Test hidden energies on every retained variable. Try to reduce the time cost of (1).
+
+- argued: SW56 (1)–(7) and WG56 (1)–(9) on ordinary thermal tori. The replacement in SW56 (4) has no asserted positivity as an operator.
+
 - open: Verify the chart and reflection dependencies of MA56 at each indicated scale. Go beyond the Gaussian packet regime on a common sequence with a total class of matched words and genuine heat loss. Track normalized rare readings, not just bounded additive errors.
 
 - argued conditionally: MA56 (1) on its chart inputs, with MC56 scope repairs and adverse late-wait and normalization controls. The farther extension in MA56 §5 concerns packets only.
@@ -1616,6 +1622,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check MA56 and MC56 at f91c2a3e41f5373d13778927b28508386bd21449, including all conditional chart, tiling, matching and totality inputs.
 
 - Independently check TT56 and WT56 at c8002d527d24421f6fcf9652090feb5efca2f0a4, especially the midpoint weighting, conditional redraws and the short-stride obstruction.
 

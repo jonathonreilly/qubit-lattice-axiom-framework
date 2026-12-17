@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead41
-lease_until: 2026-12-17T02:22:00Z
+lease_until: 2026-12-17T02:42:00Z
 
 ## State of attack
+
+**LS41.** For one fixed bounded centered word the actual return divided by four is at most the exterior prediction square plus √(8I/N) for the two strings. Joint polynomial bounds would test even energy zero without differences. On QC41 power-volume trajectories a word surviving the local match forces typical endpoint log likelihood ≥ c L³ μ^(11/4) at logarithmic physical wait, where μ is its return divided by four. This is L^(3−o(1)) even for very small limiting low-band weights. A common history test can search the thresholds. Exact-law predictors may cost exponentially many independent histories. No matching at an interacting scale or general gap follows. [last41.md](../../../../../research/mass-gap/ym4d-20261215/followup/last41.md) · [last41.py](../../../../../research/mass-gap/ym4d-20261215/followup/last41.py) · [LAST41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LAST41.txt)
 
 **OA41 and OB41.** For bounded Wilson predictions the ordered derivative cost improves to O(β k log²(2k)) with additive tail O(Nβ² exp(−4k)) times the squared sup norm, 1 ≤ k ≤ β. A distinct even-moment argument allows polynomial tests across multiple times, charged to one endpoint loss. Neither supplies a lower response on a total family. [oa41.md](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.md) · [oa41.py](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.py) · [OA41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OA41.txt) · [ob41.md](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.md) · [ob41.py](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.py) · [OB41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OB41.txt)
 
@@ -493,6 +495,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: LS41 (1)–(9) → control the predicted collar square and joint information of every member of a total matched centered family with common strict exponents (2) outside QC41. Test static sectors and disappearing cutoff weights separately. A bound on word counts does not suffice.
+
 - argued: OA41 (1)–(3) and OB41 (1)–(3) → estimate the fraction of the gradient seen by a single common ordering or by low-degree spacetime tests. Require a positive lower response at every fixed physical wait, including on arbitrarily small overlaps. Recheck how the absolute tail compares with the surviving norm.
 
 - argued: SY41 (1)–(3) → look for decay of the actual Wilson integrals even on coincident projected histograms. On the same trajectory test long rectangular heat, the surviving normalized signals and zero sectors. The alternative to shorter cuts must pay for any shared histories.
@@ -818,6 +822,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Seek independent review of the last determinant split, collar projection using true Wilson conditionals, block martingale estimate and matching at zero in LS41.
 
 - Independently verify the paired cuts and strip removal of SY41 at a315b9fd562b3d3c56a69f1f4f11dce78604dd71 against the actual projected and unprojected kernels. The histogram obstruction concerns the majorant only.
 

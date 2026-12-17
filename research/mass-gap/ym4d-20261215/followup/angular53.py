@@ -117,3 +117,10 @@ for b in (12,32,100,10000):
         print("exact commuting witness",purity,z/(k0+b))
     print('commuting pieces' ,b,float(purity),float(z/(k0+b)))
 assert purity < z/(k0+b)
+
+# Uniform-width comparison uses only the two endpoint constants.
+gamma=F(1,32)
+assert 2*(1+gamma)*(gamma+F(2,10))<F(1,2)
+margin=F(15,8)-16*((1-gamma)**(-3)-1)
+assert margin>F(1,8)
+print("massless all-width margin in units of scaled heat",margin)

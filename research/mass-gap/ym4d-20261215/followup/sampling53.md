@@ -122,6 +122,20 @@ Finally the conditional second moment matrix of each averaged endpoint is
 $T=f f^\top+(C_W+C_{\rm const})/M$.
 Given the chain the expected squared dot product is $\operatorname{Tr}(T_0 T_r)$ by fresh endpoint randomness. By Cauchy and stationarity its average is bounded by $E\|T\|_{\rm HS}^2$. Substitute this in (2), integrate against $1/p$, and use (7), the covariance estimate and $\int E a\,du=2I$. This gives (6). A bound on $I$ is needed to turn its improvement over (5) into an advance trial count.
 
+### How variable the work must be
+
+The following upper and lower bounds are due to trialcrit53. For (6) use the same $p$ and take $M=1$ up to $R$, then
+$$
+ M=\left\lceil\sqrt{u/R}\,(1+\log(u/R))\right\rceil .
+$$
+Now $E M^q$ is bounded for every fixed $0<q<2$, by integrating $t^{q/2-2}(1+\log t)^q$ from one to infinity. In §4 the high-precision weight $1/(M^2g)$ is bounded by $w=u/(1+\log(u/R))^2$. Integration by parts still costs $O(N)$ because $w'\le(1+\log(u/R))^{-2}$ and $\int_R^\infty du/[u(1+\log(u/R))^2]=1$. Thus (6) stays valid.
+
+For the ordinary independent endpoint draws in (2), **every** deterministic batch schedule $M(u)\ge1$ and precision density $p>0$ on the full range with $E S^2<\infty$ has $E M^2=\infty$. The result holds even at fixed cutoff for any nonzero coefficient list. Indeed both endpoint second moment matrices dominate $C_{\rm const}/M$ in positive semidefinite order at the same $d$. Their trace pairing in expectation is at least $h_{\rm const}^2/(4N M^2)$ by trace Cauchy. For $u\ge R$, further condition on the original rest as in §3. Each link posterior has covariance trace $1-|m_e|^2\ge c/(1+|h+d_e|)$. For a field of length $k\ge1$ the mean deficit has this lower bound by retaining angles $[1/\sqrt k,2/\sqrt k]$ in the numerator of the polar integral and using the Gaussian upper on the denominator. For smaller $k$ use compactness. On $|B_{u,e}|\le u/4$ the field is at most $3u/2$, with probability bounded below uniformly. Total variance therefore gives $h_{\rm const}\ge cN/u$ after averaging. Hence
+$$
+ E S^2\ge cN L_F^2\int_R^\infty \frac{du}{u^2 p(u) M(u)^2}.
+$$
+Multiplying the integral by $E M^2$ and applying Cauchy on truncated intervals gives a lower bound of $(\int_R^Tdu/u)^2$. This excludes a finite second moment of the batch size in this estimator class. It leaves the stronger spherical-mean sampler and different estimators open.
+
 ## 5. Scope
 
 For absolute error $\epsilon>0$ and failure probability $0<\delta<1$, given a second moment upper $V$ above, averaging $\lceil V/(\delta\epsilon^2)\rceil$ independent full trials suffices by Chebyshev. Constants in the estimates are absolute. With spatial side $na$ and period $ja$, estimating the scaled quantity multiplies the second moment by $(j/n)^6$, so the volume factor $N^2$ in (5) becomes $9j^6$. No running time for producing exact samples or controlling approximation bias follows.

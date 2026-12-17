@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:42:58Z
+lease_until: 2026-12-17T15:44:35Z
 
 ## State of attack
+
+**AS53 and SP53 sharpened.** The massive gas passes (6) on every DS52 lattice at physical periods at least 50 in its units, for every allowed width. The light gas violates it by a positive scaled margin uniformly in those choices in the ordered limits. In the ordinary full-range estimator, finite trial variance forces an infinite second moment of the number of endpoint samples. All smaller positive moments can be bounded simultaneously. [angular53.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.md) · [ANGULAR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR53.txt) · [sampling53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.md) · [SAMPLING53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SAMPLING53.txt)
 
 **AS53.** Redrawing a whole time slab of the ordinary Wilson circle has two exact cost bounds. Angular variation alone can miss a rare state. The change in the neighbor transition recovers a nonzero contribution for that example. A finite heat recurrence would reach the fixed-box seed from a lower bound on the combined loss. With half the radial weight, the ordered massless ratio is $20/31$, exceeding the sufficient coefficient $1/2$. Commuting positive kernels with incompatible arc powers refute a stronger shortcut. The lower bound for the actual Wilson arcs remains open. [angular53.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.md) · [angular53.py](../../../../../research/mass-gap/ym4d-20261215/followup/angular53.py) · [ANGULAR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR53.txt)
 
@@ -800,6 +802,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: the all-width separation in AS53 and sharp batch moment threshold after SP53 (7) → prove the genuine thermal loss lower or bound the full integrated prediction analytically, without presuming a sampler, a concentration rate on computational cost or an identification of the Gaussian control with Wilson.
 
 - argued: AS53 (1)–(5), (6) implies (7) at arbitrary finite scale, and the adverse tests → establish (6) on a common trajectory and every required even period with the same cube inside each comparison. Test the common semigroup structure beyond reversibility. The pressure, uniform initial heat, identification of the matching and uniqueness hypotheses stay separate.
 

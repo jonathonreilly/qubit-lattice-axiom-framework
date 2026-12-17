@@ -71,3 +71,12 @@ def check():
 
 if __name__ == "__main__":
     check()
+
+# Finite harmonic check on a dyadic log-precision grid.
+for top in (8,32,64):
+    weights=[Q(1,2**i) for i in range(top)]
+    batches=[(1+i)*2**(i//2) for i in range(top)]
+    cost=sum(w*b*b for w,b in zip(weights,batches))
+    reciprocal=sum(1/(w*b*b) for w,b in zip(weights,batches))
+    assert cost*reciprocal>=top**2 and reciprocal<4
+    print("log bins, cost second moment, reciprocal",top,float(cost),float(reciprocal))

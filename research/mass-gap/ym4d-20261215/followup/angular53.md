@@ -101,7 +101,7 @@ Capping $v$ costs at most $v_T$ at the future argument, paid by the added consta
 
 For the [BP51 §2A](bridge51.md) application, start at a sufficiently late fixed physical $aJ$ and refine on cubes $n=2T$ with $aT$ a larger **fixed** physical time. Assume a finite initial $C$ uniform over these larger sizes, and the charge ceiling in (6) as small as desired by starting sufficiently late. First fix the start for a sufficiently small $\epsilon$, then choose a sufficiently large finite ratio $T/J$, then refine. This gives $(T/n)^3h_T<\log(1+1/5041)/8$ with strict slack, the seed on main, subject to the original comparison and matching hypotheses. A joint-limit use of (7) instead needs its own initial heat and aspect assumptions. For example a bound on scaled heat tending to zero alone need not give [GA30.5](activation30.md#limits-and-discrimination) on logarithmic periods. A second invariant remains a separate test.
 
-More generally any coefficient $\kappa/\gamma$ with $\kappa<5/8$ works on a sufficiently short relative range since at $p=3$ the margin at $\gamma=0$ is $2-1/8-3\kappa>0$. Use continuity to choose $p>3$, an upper on $\gamma$, and the corresponding positive margin in place of $1/8$. This concerns a fixed physical heat interval. It does not assert exponential decay merely from comparing two different waiting times.
+More generally any coefficient $\kappa/\gamma$ with $0\le\kappa<5/8$ works on a sufficiently short relative range since at $p=3$ the margin at $\gamma=0$ is $2-1/8-3\kappa>0$. Use continuity to choose $p>3$, an upper on $\gamma$, and the corresponding positive margin in place of $1/8$. This concerns a fixed physical heat interval. It does not assert exponential decay merely from comparing two different waiting times.
 
 ## 4. Attempts to break the comparisons
 
@@ -136,6 +136,26 @@ $$
                     \frac{2/3}{1+\theta/15}.                        \tag{10}
 $$
 As in DS52 §6 multiply by $(t/L)^3$ and integrate against $z^2 dz$ up to the common angular constant. Massive terms vanish in the late limit. The second term of (9) at unit weight has $1/16$ of the integrated $z/(e^z-1)$ by dilation, and the first has the other $15/16$. The numerator integral is $2/3$ of the first by integration by parts. At $\theta=1/2$ the result is $20/31>1/2$. The scaled denominator stays positive. Thus (6) fails with vanishing scaled charges even for a species of arbitrarily small fixed amplitude. For **any** allowed varying widths the same massless gas also contradicts (7) under the initial and vanishing error hypotheses. Take $n=2T$ and refine at fixed $aT$. The light zero-momentum oscillator alone then gives $(T/n)^3 h_T\ge -\log(1-e^{-1/2})/8$ in the limit. The initial scaled heat is bounded uniformly in the larger sides for fixed positive starting time by the same radial sums (the isolated logarithm grows only as $\log L$). Now send the ratio $T/J$ to infinity and the starting charge ceiling to zero in the order of §3. The failure persists on a fixed reading by DS52 §3, whose return is asymptotic to a positive multiple of the inverse sixteenth power of the wait. Its ratio under a further fixed increment tends to one.
+
+**Separation at every allowed width.** A stronger comparison due to testcrit53 does not fix $k$ before seeing the other parameters. In the massive case $d_z$ in (2) is constant as a function of the two endpoint rows for these Gaussian bridges. Here use $z_i$ for the scaled mode energies to avoid confusion with the pair of rows. By the second term of $L_{j,k}$ and (8),
+$$
+ L_{j,k}\ge\tfrac14\sum_i\log(1+w_i),\qquad
+ w_i=2\tanh(\gamma z_i/2)/\sinh z_i\le\gamma .
+$$
+The odd power series bounds each global cost by $1/\sinh z_i$. Use $\log(1+w_i)\ge w_i/(1+\gamma)$ and $\coth y\le1+1/y$. At $z_{\min}\ge10$,
+$$
+ \frac{\gamma Q_j}{L_{j,k}}
+   \le 2(1+\gamma)\gamma\coth(\gamma z_{\min}/2)
+   \le 2(1+\gamma)(\gamma+2/z_{\min})<1/2 .
+$$
+Thus $aj\ge50$ suffices at **every** lattice spacing $a\le1$ and every spatial volume of DS52 §5.
+
+Conversely extend $h$ to real positive times by spectral powers. Convexity and $L_{j,k}\le\Delta$ give $L_{j,k}/(2\gamma)\le16(h_{31j/32}-h_j)$ for every allowed width. Let $A_*>0$ be the limiting scaled log heat of the light species from the same radial integral as in (10). In the ordered refinement, large-side and late-time limits,
+$$
+ \liminf (j/n)^3\big[Q_j-L_{j,k}/(2\gamma)\big]\ge
+     \left[15/8-16((32/31)^3-1)\right]A_*>A_*/8 .
+$$
+Indeed $h_{\lambda j}$ at the common normalization $(j/n)^3$ tends to $\lambda^{-3}A_*$. This gives a pointwise obstruction with a positive margin even if $k$ depends on the full spectrum and all cutoffs.
 
 **Why (5) has a half.** A tempting strengthening is $-\log(1-D)\le\Delta$ on positivity and independent incoming columns alone. Even commuting positive semidefinite Markov operators need not give it if the two arc lengths are no longer powers of one transfer. Here is angularcrit53's construction. On words of length $b$ over an alphabet of size $m=b^2$ with uniform probability, use as short step $T$ independent coordinatewise retention with probability $r\in(0,1)$, redrawing uniformly otherwise. For the remaining column kernel use
 $$

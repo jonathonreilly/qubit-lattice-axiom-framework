@@ -3,3 +3,6 @@ m 1 power weight norm 1 conditional mean 1/9
 m 4 power weight norm 9 conditional mean 1/144
 m 8 power weight norm 2601 conditional mean 1/576
 m 16 power weight norm 865948329 conditional mean 1/2304
+log bins, cost second moment, reciprocal 8 144.0 1.8833248299319727
+log bins, cost second moment, reciprocal 32 8448.0 2.010253896189171
+log bins, cost second moment, reciprocal 64 66560.0 2.0329723171158687

@@ -1,0 +1,7 @@
+orders 19931/1594323 635/19683 missing exterior power 4025/177147
+contour sampled margins 0.098210 undeformed -0.018275
+signs independent 8.371970 lower 0.500000 repeated 0.130812
+inside 0 full 1
+L   8 fast 0.000244141 soft 0.195306 slow 1.000000 bounded weight <= 0.437500
+L  32 fast 0.000000954 soft 0.506366 slow 1.000000 bounded weight <= 0.121094
+L 128 fast 0.000000004 soft 0.788066 slow 1.000000 bounded weight <= 0.031006

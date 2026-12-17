@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. MA51 removes the contact and locality premises in the small-time-width class under MAT50 (1). Keep the fixed-width marks separate. Compression alone can erase a product at contact and a hidden sector can survive every positive-frequency test.
+
 17 December 2026 UTC. SC51 tests a raw and a tilted completion instead of the variance-weighted pair from DY50. It gives a strict threshold sensitive to a single extra level. Reverse if the directed resistance or low density of the remaining coupling costs more than the physical scale on gapped controls.
 
 17 December 2026 UTC. FP51 uses the rank defects in both signed graphs. Test whether the high difference can control the sum of large first increments by a reflected chain. A worst-case bound on one increment still limits the exponent to $\sqrt L$.

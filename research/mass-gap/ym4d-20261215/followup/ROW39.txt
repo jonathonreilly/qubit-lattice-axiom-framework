@@ -1,0 +1,5 @@
+row powers -59/1000 -59/500 -119/1000 -189/500 -1017/2000 -139/1000 coarse 241/1000
+magnetic fixed-mode errors 0.00123 0.000308 7.72e-05 1.93e-05
+equal-time electric multipliers 7.308215 15.305213 31.304456 63.304267
+spatial face counts by side [(2, 256), (4, 320), (8, 208), (16, 116), (32, 61)] with time neighbor 961
+spike control at m=1000 1.001 1003.006

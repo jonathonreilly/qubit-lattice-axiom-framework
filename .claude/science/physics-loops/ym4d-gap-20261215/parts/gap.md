@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:41:50Z
+lease_until: 2026-12-17T00:44:52Z
 
 ## State of attack
+
+**SR39 / NS39.** The local comparison reaches sharp-time magnetic smears and their second moments, including an averaged exterior transportation bound. On the cubic Wilson range an estimator with shifted paths averaged before clipping recovers bounded radial marks in the span of polynomials of smoothed TH37 readings. This still leaves the particular PA37 packet law open. [row39.md](../../../../../research/mass-gap/ym4d-20261215/followup/row39.md) · [row39.py](../../../../../research/mass-gap/ym4d-20261215/followup/row39.py) · [ROW39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROW39.txt) · [noise39.md](../../../../../research/mass-gap/ym4d-20261215/followup/noise39.md) · [noise39.py](../../../../../research/mass-gap/ym4d-20261215/followup/noise39.py) · [NOISE39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NOISE39.txt)
 
 **NT39 / TH39.** Nine simultaneous spatial projections with the closing shift retained improve the conditional edge for bounded Wilson cylinders. A distinct successive period reduction keeps spatial multiplicity and prices its small-cube pressure. This gives a finite shrinking-band estimate and a conditional fixed edge for log-heat exponents below three with the extra pressure bound. Neither supplies its physical-period heat hypothesis. WM39 now specifies common scalar smearing in the radial assertion. [tensor39.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor39.md) · [tensor39.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor39.py) · [TENSOR39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR39.txt) · [skew39.py](../../../../../research/mass-gap/ym4d-20261215/followup/skew39.py) · [SKEW39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SKEW39.txt) · [theta39.md](../../../../../research/mass-gap/ym4d-20261215/followup/theta39.md) · [theta39.py](../../../../../research/mass-gap/ym4d-20261215/followup/theta39.py) · [THETA39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THETA39.txt) · [pressure39.py](../../../../../research/mass-gap/ym4d-20261215/followup/pressure39.py) · [PRESSURE39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PRESSURE39.txt)
 
@@ -439,6 +441,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SR39 and NS39 on the earlier local inputs → sharp magnetic rows and bounded averaged auxiliary variance. Challenge the use of the unprojected transfer, the noisy common prefix and the conditional second moments. Test whether a single bounded smoothed reading must detect arbitrarily low positive energy.
+
 - argued: NT39 and TH39 on the normalized transfer → conditional exclusion of a positive band above the entire kernel. Bound neutral heat and, for TH39, the smaller periodic cube defect together on a sequence escaping HI39. Test the diagonal factorization and the small-period comparison independently.
 
 - argued: WM39, PC39, MA39 and HI39 given the stated earlier local inputs → adverse physical-scale test at CE37. Challenge the moving-frame derivative and order of limits independently. Seek a nonzero filtered crossing at slower coupling growth and control the full local algebra and its invariants. Dropping the new radial directions would require a physical justification.
@@ -710,6 +714,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test NT39 and TH39 at 4bd90cf0977725891d22a1339b5d4c5483bee4c3. Check the diagonal closing shift, rank cost and four-axis estimate without assuming a heat upper bound.
 
 - Independently test WM39 §§2–3, PC39, HI39 and MA39 at 58305988babaf65066d20cfc9d054cfa8ed1d7f4, especially the moving color frame, conditional entropy and power margins at the cubic crossing.
 

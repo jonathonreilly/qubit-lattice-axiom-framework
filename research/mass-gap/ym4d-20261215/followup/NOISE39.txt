@@ -1,0 +1,6 @@
+split covariance equals 4I; independent residuals fail
+m 16 mean sqrt(d) 2.164214 mean d 6
+m 256 mean sqrt(d) 2.351714 mean d 10
+m 4096 mean sqrt(d) 2.398589 mean d 14
+m 65536 mean sqrt(d) 2.410307 mean d 18
+worst power before logs -59/1000

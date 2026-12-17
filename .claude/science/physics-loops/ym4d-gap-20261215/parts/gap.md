@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**Round 55 handoff.** [sources55.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources55.md) gives the two routes and their dependencies. The next estimate is a uniform margin below $1/\sqrt2$ for the middle prediction on a four-arc Wilson bridge at a physical stride, after the two conditional budgets of SC55 and LR55. Control prediction through the shared exterior and the near-cancelling two-versus-two arrangement. RC55 gives a thermally charged alternative if rare endpoints defeat the uniform test. Nontrivial matching and the continuum gap remain open.
+
 **LR55.** Two independent conditional Wilson lines with the same sampled exterior rarely separate wherever the four spatial staples have nonzero resultant bounded away from zero. Their common force test applies even after pinning both stride readings. A period-ten conditional obstruction meets the new suppression estimate when both wells are populated. The remaining two-versus-two configuration and coherent exterior prediction stay open. A second estimate prices the total action on every interior cube. [line55.md](../../../../../research/mass-gap/ym4d-20261215/followup/line55.md) · [line55.py](../../../../../research/mass-gap/ym4d-20261215/followup/line55.py) · [LINE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LINE55.txt)
 
 **SC55.** Even with arbitrary spatial rows pinned, the probability of staple norm at most $q$ in the true Wilson slab has an explicit exponential upper for fixed $q<3573/4000$ as $\beta$ grows. By splitting the exceptional clusters according to which readings are held, (3)–(4) bound their effect on the four-arc angle for every normalized test, including rare ones. No gap or typical-boundary hypothesis enters this local estimate. [star55.md](../../../../../research/mass-gap/ym4d-20261215/followup/star55.md) · [star55.py](../../../../../research/mass-gap/ym4d-20261215/followup/star55.py) · [STAR55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAR55.txt)
@@ -863,6 +865,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: On a common sequence with bounded physical stride and unbounded coupling, prove the full retained angle margin of SC55 including the additional cube deletion of LR55, or prove the RC55 tests with exponentially small periodic cost. Separately verify nontrivial matching at the prescribed running, with all reflected Grams and a total limiting family. Test a second invariant on the same law.
+
 - open: Control the two-versus-two field arrangement of LR55 or the prediction carried by the exterior itself. Test against rare conditional wells with tiny weights. An average over random sites cannot replace the full angle.
 
 - argued: LR55 (1)–(6) by the signed version of SC55, two marginal force estimates and an open-box calculation. For the ten-layer obstruction the product of the two conditional well probabilities has an explicit upper in expectation over the common Wilson exterior.
@@ -1578,6 +1582,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check LR55 (1)–(6) at 8aeda2aad951f031585a088eaee1a8afbc408bd3. Test conditional replication, the exterior force identity, the signed radial estimate, the temporal spacing and the box boundary count. No critical-path item is independently closed.
 
 - Independently test SC55 at 94f51d7030fb72b25f492587eadbd2ba62c50f41, in particular the six-neighbor choice, radial derivative, directed packing and one-way angular error.
 

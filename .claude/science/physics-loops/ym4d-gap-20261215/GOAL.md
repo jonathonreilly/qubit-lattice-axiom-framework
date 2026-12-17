@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A four-arc conditional norm can bound the full heat on one cube with an exponent proportional to its length in strides. Low-action interior cubes and weak-staple clusters now have conditional budgets that protect rare test directions. Try to bound the remaining prediction through the shared exterior on these bridges. If very rare endpoints dominate, use the thermal version and test it against the fast hidden process as well as a collapsing level. Keep the whole-space late loss and independent matching tests active. [Round 55](../../../../research/mass-gap/ym4d-20261215/followup/sources55.md).
+
 17 December 2026 UTC. A near-saturating sequence asymptotically misses each strip of bounded width ratio in loss norm, uniformly in its position. Test whole-band bounds and the dynamics of shared and resampled labels. Reject an estimate that misses a single slow mode or a nonconstant invariant in its claimed scope.
 
 17 December 2026 UTC. The next step is a Wilson estimate on the loss-weighted measure at the nonzero axial saddle. Compare the attainable error of approximating cut vectors in one strip to the gain in SL54. Keep the independent stationary heat, fresh gauge and signed divergence tests available. All arguments remain exploratory.

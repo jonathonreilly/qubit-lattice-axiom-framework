@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**LT54.** The stationary diagonal restricted to a high-mass set controls the number of slow eigenvalues of its first-return transition. The clock allowing excursions has an explicit cost after pruning, with a bound using only the omitted mass. A three-row chain defeats pricing it before pruning. A second invariant on the matched construction would still give a bounded witness on the full slice under the stated short heat and count assumptions. [lift54.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.md) · [lift54.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.py) · [LIFT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT54.txt)
+
 **MA54.** A finite alphabet approximation with two vanishing interactions gives one translation-invariant Wilson Gibbs law at each fixed coupling with all six coordinate-swap reflections positive. The argument controls the joint correction at a shared cut. With the stated scaling inputs, one time phase can retain all spatial translations, a simple time vacuum and simultaneous bands in three momentum coordinates. The full momentum bound still permits arbitrarily low energy near zero. This selects a law, without identifying it with the ordinary stationary cubes or prescribing logarithmic running. [match54.md](../../../../../research/mass-gap/ym4d-20261215/followup/match54.md) · [match54.py](../../../../../research/mass-gap/ym4d-20261215/followup/match54.py) · [MATCH54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH54.txt)
 
 **HD54.** On the full stationary Wilson cubes a single excited heat at most $1/44$ at time $M\ge1024$, side $2M$, suffices for a rate of at least $(\log44-3.775)/M$ in lattice units on every cube of side $b\ge2M$. Incremental stretching uses an earlier transverse period. The ratio of the ordinary doubled partition function to the squared single one need only reach $1937/2025$. Both tests are open on the physical trajectory. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
@@ -814,6 +816,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Bound the actual LT54 (1), final-set discounted occupation (2) and unrestricted rare-overlap tail (5) for the stationary matched law. Test the fallback after (8) with the same restricted count. Keep the full short heat.
+
+- argued: LT54 (1)–(8) conditional on the stated short-window and zero-atom inputs of CW51, without using its later count. No comparison of the discounted occupations before and after deletion is implicit.
 
 - open: Establish a positive edge near zero momentum on the MA54 laws or transfer the full Wilson seed to compatible physical pairings. Check the matching and mesh running and the unconditioned zero sector. Compare all six swap laws to ordinary tori without assuming uniqueness.
 

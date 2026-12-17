@@ -1,0 +1,7 @@
+rectangular paths 72
+v = 1/2  D = 3.096  h = 0.271
+v = 15/16  D = 0.20607594  h = 0.00311526255
+v = 1023/1024  D = 0.00293398276  h = 7.15954399e-07
+oscillator sE = 6.2831853  deficit = 0.086481697
+oscillator sE = 48  deficit = 7.5502691e-11
+rare bit and signed-power controls passed

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**VT44 and OT44.** For n≥√β the single twist ratio, stationary endpoint overlap and loss of every charged state over B comparable with √β steps are at least c exp(−C n² log(2β)) on the ordinary isotropic Wilson law. The proof moves both normal directions, retaining the controlling transports on reserved paths. The negative log affinity on full trajectories for this profile is at least c n² log β. A wider obstruction applies to comparisons leaving whole planes unread. These prices remain compatible with TH44. No neutral or physical gap follows. [vortex44.md](../../../../../research/mass-gap/ym4d-20261215/followup/vortex44.md) · [vortex44.py](../../../../../research/mass-gap/ym4d-20261215/followup/vortex44.py) · [VORTEX44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VORTEX44.txt) · [outside44.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.md) · [outside44.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside44.py) · [OUTSIDE44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE44.txt)
+
 **TH44.** At fixed coupling a passing all-positive LC43 collision on side s forces each single center twist ratio on every sufficiently large even four-cube of side n to be at most exp(−c(n/s)²). Each of the seven charged tops on the spatial cube has lattice energy at most exp(−c(n/s)²)/s. The proof extends two periods quadratically before powering the other two, so the full excitation error is paid. This excludes a uniform edge on the full cutoff complement under that seed, without identifying any charged continuum state. The seed and total neutral matching are open. [theta44.md](../../../../../research/mass-gap/ym4d-20261215/followup/theta44.md) · [theta44.py](../../../../../research/mass-gap/ym4d-20261215/followup/theta44.py) · [THETA44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THETA44.txt)
 
 **Round 44 probes.** [Starting record](../prior/round44.md). At the positive MC35 reading, can ordinary neutral heat be small for any sufficiently large fixed physical seed? Try to contradict it by an explicit slowly returning neutral function on the actual stationary law. Test the long return on the local algebra and the matching inputs even if this seed fails.
@@ -549,6 +551,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: VT44 and OT44 → estimate the discrepancy after projecting to the two endpoints, or compare by maps reading most planes. A full-path cost bound of the same order cannot contradict TH44.
+
 - argued: TH44 → at the same coupling seek a subarea upper bound on the ordinary vortex free energy or a subarea exponent for the actual assignment error on opposite endpoints. A bound on partially observed endpoints would not suffice.
 
 - argued: Round 43 → prove or disprove LC43 (9) at a large fixed physical side on the actual matched sequence. In parallel test GA30 short heat, original undifferenced late pairs, and the Wilson equation for exact forms. Do not infer totality from winding probes.
@@ -924,6 +928,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge VT44 (2)–(9) and OT44 §§2–5 independently. Test the smoothed gauge kernels under arbitrary endpoint weights, triangular Haar preservation, covariance on the bad set, odd-square charges and the two law normalizations.
 
 - Independently test TH44 §§2–4, in particular the rectangular log heat, paired electric powers, two transverse exponents and recovery of almost static charges at the much longer period.
 

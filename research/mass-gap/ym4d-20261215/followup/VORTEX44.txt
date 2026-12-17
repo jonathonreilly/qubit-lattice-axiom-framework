@@ -1,0 +1,6 @@
+dual length, curl support, square price / pi^2 4 10 1.64506173
+dual length, curl support, square price / pi^2 8 31 2.13230159
+dual length, curl support, square price / pi^2 16 109 2.60672023
+dual length, curl support, square price / pi^2 32 409 3.07510824
+opposite edge orientation, interpolation and inverse passed
+single-sign perturbation rejected, paired action estimate passed

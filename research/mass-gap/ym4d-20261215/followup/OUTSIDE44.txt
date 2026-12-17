@@ -1,0 +1,10 @@
+terminal alone misses the two adjacent prices 0 8 8
+period and number of odd nearest-sign faces 8 1
+period and number of odd nearest-sign faces 16 1
+period and number of odd nearest-sign faces 32 1
+sum of squared dual currents on shells 2 through 32 1.8824311
+spectator energy, return, twisted/ordinary ratio 1.0 0.3678794 1
+spectator energy, return, twisted/ordinary ratio 0.0009765625 0.9990239 1
+spectator energy, return, twisted/ordinary ratio 0.0 1.0 1
+gapless early and late unit ratios 0.6839397 0.9961089
+hidden early and late unit ratios 0.3678794 1.0

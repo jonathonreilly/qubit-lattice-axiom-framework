@@ -1,0 +1,3 @@
+increment chi-square, upper, tilted count 12/121 24/121 39/22
+curvature, Gaussian envelope and opposite-center test passed
+orbit isometry, covariance commutation and copied-sign control passed

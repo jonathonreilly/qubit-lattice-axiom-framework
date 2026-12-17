@@ -1,0 +1,5 @@
+zero-step endpoint mean, independent and copied: 1/9 2
+m 1 power weight norm 1 conditional mean 1/9
+m 4 power weight norm 9 conditional mean 1/144
+m 8 power weight norm 2601 conditional mean 1/576
+m 16 power weight norm 865948329 conditional mean 1/2304

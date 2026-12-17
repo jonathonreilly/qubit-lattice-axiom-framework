@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:38:28Z
+lease_until: 2026-12-17T15:41:16Z
 
 ## State of attack
+
+**RT53 and SP53.** The whole-slice cost has an explicit cap exponent and a variance correction for small heat drops. The early posterior has many large eigenvalues even on the full space. Their gauge contribution can be absorbed. For the repeated prediction test an unbiased estimate over the full precision range has bounded expected endpoint draws given exact conditional samplers. The signed cost can still be exponential. [rate53.md](../../../../../research/mass-gap/ym4d-20261215/followup/rate53.md) · [rate53.py](../../../../../research/mass-gap/ym4d-20261215/followup/rate53.py) · [RATE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RATE53.txt) · [sampling53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.md) · [sampling53.py](../../../../../research/mass-gap/ym4d-20261215/followup/sampling53.py) · [SAMPLING53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SAMPLING53.txt)
 
 **MA53 and BA53.** In an infinite-volume limit of Wilson tori with paired periods, $H\ge |P_1|$ after refinement. Every state with $|P_1|\ge\delta$ loses a fixed fraction after every wait. Under the cited packet inputs, some time phases retain nonempty bands at arbitrarily many scales, with a simple time vacuum in each selected phase. A real local excitation with positive-energy weight already sees both momentum half-axes. This leaves arbitrarily low energy near zero momentum, the unselected vacuum and physical matching at logarithmic running open. [match53.md](../../../../../research/mass-gap/ym4d-20261215/followup/match53.md) · [bands53.md](../../../../../research/mass-gap/ym4d-20261215/followup/bands53.md) · [match53.py](../../../../../research/mass-gap/ym4d-20261215/followup/match53.py) · [MATCH53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH53.txt)
 
@@ -796,6 +798,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: RT53 cap price and global spectral subspaces, SP53 (5)–(7) under exact sampling → estimate the full prediction integral along an identified Wilson trajectory. The variance price does not supply that upper or an exact sampler. Guard against a rare prediction carried by almost every exterior.
 
 - argued: MA53 (2), (5)–(7) and BA53 (1)–(3) on the paired volume-first law with its stated inputs → control the spectral weight at jointly small energy and first momentum on the same law, retain full spatial stationarity in the time phases, and construct a calibrated mark on the trajectory used for the heat estimate. A continuous massless measure passes the one-axis cone.
 

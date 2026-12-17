@@ -22,7 +22,7 @@ $$
  \exp\!\left(\beta \sum_p \mathrm{Re}\,x_p+
        \beta\sum_e (V_e/\sqrt\beta+z_e)\cdot x_e\right),               \tag{2}
 $$
-where $p$ indexes spatial faces, real part is quaternion scalar part, and $z$ is its own preceding neighbor. Indeed the Gaussian at $V$ cancels the actual crossing. Given $V$ the private completion has density proportional to $h_0(\widehat x)e^{\sqrt\beta V\cdot\widehat x}$ by [LB51 §2](labels51.md). Its own one-step Perron extension produces the full spatial weight in (2). All other factors, including its normalization and the opposite integer arc, integrate to a function of $Z$. In particular the private slice does not have the ordinary torus marginal.
+where $p$ indexes spatial faces, real part is quaternion scalar part, and $z$ is its own preceding neighbor. Indeed the Gaussian at $V$ cancels the actual crossing. Given $V$ the private completion has density proportional to $h_0(\widehat x)e^{\sqrt\beta V\cdot\widehat x}$ by [LB51 §2](labels51.md). Its own one-step Perron extension produces the full spatial weight in (2). All other factors, including its normalization and the opposite integer arc, integrate to a function of $Z$. In particular no ordinary torus marginal is assumed for the private slice.
 
 ## 2. Cost of the private displacement
 

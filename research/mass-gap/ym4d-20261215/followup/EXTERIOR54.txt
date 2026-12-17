@@ -1,0 +1,3 @@
+true and corrected 11025/16384 wrong weight -6075/32768 one end 79425/32768
+higher modes left over 516375/524288
+exact bridge checks 80

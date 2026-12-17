@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**QR54.** The exterior prediction of a one-step change of any bounded gauge-invariant mark on a spatial rectangle of $q$ internal links is at most $e^{C_\eta\beta q}R^{-1/3+\eta}$ in mean at distance $R$. This holds even in total variation on the block quotient. Projecting in the interior Wilson weight before tiling leaves only linear fields to invert. Constants and slow signs defeat transfer to the undifferenced mark. [exterior54.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.md) · [exterior54.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.py) · [EXTERIOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR54.txt)
+
 **ND54, PF54 and PX54.** A triangular divergence identity prices the true stationary loss at any wait. The Poincaré bound for one link now has exponential coefficient $J+12-2\sqrt{26}$ with $J$ unresolved spatial staples. When $J=4$ an additional temporal link saves another $10^{-4}$ in the exponent at a polynomial cost, below the sharp worst rate for the five-slice mixture class. A Gaussian chain shows why the accumulated effect of the other links is essential. [new54.md](../../../../../research/mass-gap/ym4d-20261215/followup/new54.md) · [prefix54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.md) · [prefixplus54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefixplus54.md) · [new54.py](../../../../../research/mass-gap/ym4d-20261215/followup/new54.py) · [NEW54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NEW54.txt) · [prefix54.py](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.py) · [PREFIX54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PREFIX54.txt)
 
 **RT54.** The positive convolution square root of the SU(2) kinetic density removes every crossing on a forest at unit mass, preserving the actual invariant pair and positivity. This avoids the exponential price of the Gaussian rank-one term. Higher powers need fresh conditional gauge averages. A cycle with the same kinetic density has a matched gap one but a vanishing held-label test. The coupled end weights and the fresh walk remain essential. [root54.md](../../../../../research/mass-gap/ym4d-20261215/followup/root54.md) · [root54.py](../../../../../research/mass-gap/ym4d-20261215/followup/root54.py) · [ROOT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROOT54.txt)
@@ -824,6 +826,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Bound the exterior prediction of the **undifferenced** centered mark at physical distances, with errors relative to its surviving norm, including growing blocks, growing coupling and late waits. A fixed-cutoff first difference cannot exclude a zero sector.
+
+- argued: QR54 (1)–(4), quantitative on every translation-invariant infinite Wilson Gibbs law for $\beta\ge1$, using the free cylinder and tiled boundary comparison of ET54 and CU52.
 
 - open: Control the signed propagation in ND54 (2) on the actual slow sources, using the prefix laws of PF54 and PX54 or the costs before bounding them. Target (7) with one common constant on a total matched family.
 

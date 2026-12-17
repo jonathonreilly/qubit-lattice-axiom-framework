@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**PE56, FH56 and EX56.** A Gaussian observation gives one integrated parity-return test on the true Wilson thermal law. The sharp one-link chord response is bounded by its transverse value at the same tilt. Pricing periodic holonomies after a line restriction gives $\log\operatorname{Tr} R^M\le C_\beta n^3 M(3\beta)^{M/2}$ for $0<\beta<1/3$ and $n=2M,\ M=4m\ge28$. Separately a weak Poincaré estimate allows rare large bridge angles with two averaged charges on geodesics between independent thermal rows. Typical pinned bridges alone miss an explicit two-phase control. [period56.md](../../../../../research/mass-gap/ym4d-20261215/followup/period56.md) · [period56.py](../../../../../research/mass-gap/ym4d-20261215/followup/period56.py) · [PERIOD56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD56.txt) · [forest56.md](../../../../../research/mass-gap/ym4d-20261215/followup/forest56.md) · [forest56.py](../../../../../research/mass-gap/ym4d-20261215/followup/forest56.py) · [FOREST56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOREST56.txt) · [external56.md](../../../../../research/mass-gap/ym4d-20261215/followup/external56.md) · [external56.py](../../../../../research/mass-gap/ym4d-20261215/followup/external56.py) · [EXTERNAL56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL56.txt)
+
 **XS56 and CV56.** On true pinned Wilson slabs, a swap entropy bound gives simultaneous control for every boundary choice on a line outside a sampled-exterior event of cost at most $e^{-L}$. This gives whole-color prediction bounds on four arcs and a stationary approximation on the full bounded physical band in a window $L=O(\log(2+\beta)+\log(1+k))$ for $k$ selected links. A 17-link variation also gives a local predictor with errors. A soft copy preserves any finite entrywise positive symmetric PSD transfer's nonzero heat, defeating the inference to a joint gap even with both colors under uniform control. [swap56.md](../../../../../research/mass-gap/ym4d-20261215/followup/swap56.md) · [swap56.py](../../../../../research/mass-gap/ym4d-20261215/followup/swap56.py) · [SWAP56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SWAP56.txt) · [critic56.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic56.md) · [critic56.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic56.py) · [CRITIC56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC56.txt)
 
 **DS56.** A joint rotation and force comparison suppresses the remaining two-versus-two split of a resampled Wilson line. The exponential moment of $\lambda\beta\sum_{i\in I}|u_i-u'_i|^2$ is at most $e^{2|I|}$ on every specified set of free times with arbitrary spatial rows pinned. This averages over the sampled common exterior. Next carry it through changes of the line endpoints. [split56.md](../../../../../research/mass-gap/ym4d-20261215/followup/split56.md) · [split56.py](../../../../../research/mass-gap/ym4d-20261215/followup/split56.py) · [SPLIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPLIT56.txt)
@@ -871,6 +873,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: At $\beta\to\infty$ bound PE56 (3)'s projected tail, or EX56's two charges together on the actual interpolated bridges. Check resistance to very small overlaps. Distinguish these from FH56's strict small-coupling result.
+
+- argued: PE56 (1)–(6), FH56 (1) for $0<\beta<1/3$ and EX56 (2) with conditional asymptotic consequences. Same-family readings only.
+
 - open: Estimate the remaining prediction through a shared record on the Wilson law. Exclude CV56 §3's soft copies by an actual joint estimate. Test the thermal order signal and the angular loss on rare as well as typical directions.
 
 - argued: XS56 (1)–(6) from DS56 or CV56 and the true conditional factorization. CV56 (1)–(4) give a one-site alternative and allow mismatch of exterior records.
@@ -1598,6 +1604,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check XS56 and CV56 at 3ac6d4bbe9795adbbc6c4c9a64a63ef0b318e024, especially change of pins with entropy cost and the conditional exterior loss.
 
 - Independently challenge DS56 at d4fd962b927896134ffe4e87964d02ea045e3adb, including Jacobian, sampling, the temporal pin and the exponential moment.
 

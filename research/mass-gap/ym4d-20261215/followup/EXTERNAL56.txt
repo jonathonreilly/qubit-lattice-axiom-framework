@@ -1,0 +1,12 @@
+pinned x 0.29 F 0 G 0 bare surplus 0.308168
+pinned x 0.94 F 0.470265 G 0 bare surplus -0.0733188
+hidden m 2 heat 1.99712198 typical 0.043606123 thermal excess 0.000335708
+hidden m 3 heat 2.0000008 typical 0.023291269 thermal excess 3.8495e-07
+hidden m 4 heat 2.00000001 typical 0.023290759 thermal excess 3.63356e-09
+deleting rare diagonal: c^2 1 d 0.004975 retained c^2 0
+fast hidden m 4 common TV 0.0374164 rare sign covariance 0.894423 thermal rare 6.2512e-14
+fast hidden m 6 common TV 0.00640884 rare sign covariance 0.967871 thermal rare 3.9836e-31
+fast hidden m 8 common TV 0.000973309 rare sign covariance 0.989925 thermal rare 2.53935e-55
+log heat 0.0010276159 integrated half rectangle 0.0010281444
+oscillator omega 1 squared angle 0.209987171
+oscillator omega 0.0001 squared angle 0.499999995

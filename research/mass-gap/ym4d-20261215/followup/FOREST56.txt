@@ -1,0 +1,3 @@
+sites 1152 cycles 204 faces 6912 active degree 12
+split-product change preserved every half trace, dropped holonomy rejected
+pair log heat=0.000024883 wrong common top shift=3.4657359

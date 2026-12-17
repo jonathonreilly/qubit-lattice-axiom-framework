@@ -1,0 +1,14 @@
+m=4 fixed=0.03396187 one-too-far=0.01894601 stale=0.00902954 score=0.00534695 copied=-0.72905787 L1=14.280
+m=5 fixed=0.01325114 one-too-far=0.00816444 stale=0.00352632 score=0.00486170 copied=-0.72954311 L1=14.280
+m=6 fixed=0.00516830 one-too-far=0.00344620 stale=0.00137555 score=0.00023305 copied=-0.73417177 L1=54.372
+log heat=0.042078413 binary I=0.081240081 observed I=0.081240081
+t=0.5 Haar risk=0.8885127 affine upper=0.8888889
+t=4 Haar risk=0.4811230 affine upper=0.5000000
+t=128 Haar risk=0.0231625 affine upper=0.0303030
+r=0.2 chord rate=0.24958437 axial energy=0.9950218 omitted flux error=0.0000519
+r=2 chord rate=0.21656371 axial energy=0.6567467 omitted flux error=0.0038660
+r=12 chord rate=0.07315409 axial energy=0.0768137 omitted flux error=0.0063589
+r=64 chord rate=0.01526024 axial energy=0.0121851 omitted flux error=0.0005090
+L=8 antipodal c^2>=0.707558 fast J<=1.348e-02 slow J>=0.575939 massless J>=0.272341
+L=16 antipodal c^2>=0.938181 fast J<=4.246e-05 slow J>=0.632599 massless J>=0.272341
+L=32 antipodal c^2>=0.984466 fast J<=2.052e-09 slow J>=0.662385 massless J>=0.272341

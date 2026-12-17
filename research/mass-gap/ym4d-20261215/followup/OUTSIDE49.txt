@@ -1,0 +1,4 @@
+Gaussian affine contact, direct / formula / transpose / flipped: 8 8 -17 36
+Circle, direct / same shell / mixed / false square: 71/72 71/72 71/72 107/72
+Exterior shift, interior increment / scaled mixed entries: 1/12 6 8 12 10 15 20
+Strict power margins, shell / polynomial / shifts / hats: 11/12500 47/1000 99599/100000 1247/6250

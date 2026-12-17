@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. MW47 treats a whole axial row and a distant sum at once. Retain its chart and moment dependencies explicitly. Test the seams, derivative contraction and joint drift before relying on a sharper coupling range.
+
 17 December 2026 UTC. TG47 and EX47 keep the conditioned Wilson density throughout a Gaussian interpolation or a central-link reveal. Attack the intermediate precisions and test the real tilt even on the rarest surviving modes.
 
 17 December 2026 UTC. CR47 tests stationary whole records and shows precisely when removal of rare events preserves the local vacuum test. A wrong first-endpoint distribution reverses the half threshold in the control.

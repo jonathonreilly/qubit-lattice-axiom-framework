@@ -1,0 +1,10 @@
+strip direct (-6186, -1030, 2812) dyadic (-6186, -1030, 2812) reversed order (-11426, -2898, 37728)
+reflected differential 45 wrong base 32 rotated residue (0, 0, 45)
+support row maximum 1296 column maximum 276
+delta 0 largest price power 0 wrong powers 1/3 1/4 1/6
+whitened price at a=2 delta/5 -9/20000 same argument at endpoint 1/20000
+delta 1/200 largest price power -49/10000 wrong powers 9701/30000 18411/80000 35821/240000
+whitened price at a=2 delta/5 -9/10000 same argument at endpoint 1/10000
+delta 1/100 largest price power -49/5000 wrong powers 1567/5000 8411/40000 15821/120000
+smallest 1-transfer 1/8 positive differenced norm retained with two invariant states
+smallest 1-transfer 1/32 positive differenced norm retained with two invariant states

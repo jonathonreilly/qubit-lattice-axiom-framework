@@ -1,0 +1,7 @@
+Distinct inputs 5 positive levels counting multiplicity 27
+24 exact polynomials. Ties, missed points, zero padding and budgets passed.
+L, D, log L powers of U 5/4 -5/4 -3/4
+Plane clipping, heat loss, union and Newton exponents agree.
+L 1000000 splitting log / U0 0.226607 smaller splitting log / U0 226608
+L 1000000000000 splitting log / U0 0.01205168 smaller splitting log / U0 1.205168e+10
+L 1000000000000000000000000 splitting log / U0 2.026843e-05 smaller splitting log / U0 2.026843e+19

@@ -1,0 +1,8 @@
+stay 1 both cuts iid 8 single cut failures 0 tilted path/trace pairs 12 wrong gaps caught 0 unsigned current fails quadratic bound yes clip probability 1567/2048
+stay 3 both cuts iid 8 single cut failures 4 tilted path/trace pairs 12 wrong gaps caught 6 unsigned current fails quadratic bound yes clip probability 468694438083/549755815936
+stay 7 both cuts iid 8 single cut failures 4 tilted path/trace pairs 12 wrong gaps caught 6 unsigned current fails quadratic bound yes clip probability 105477704037557498143/147620804260624173056
+grid side 2 one-axis nearest weights v=1,2,3 17/32 5/8 55/64
+grid side 3 one-axis nearest weights v=1,2,3 3/8 13/36 103/216
+grid side 4 one-axis nearest weights v=1,2,3 737/2592 16955/73728 6817/24576
+grid side 5 one-axis nearest weights v=1,2,3 149/648 5659/36000 51287/300000
+All tuple and rooted-gap sums agree. Removing the tie divisor changes each sum.

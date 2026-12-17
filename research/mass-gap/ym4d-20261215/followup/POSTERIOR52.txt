@@ -1,0 +1,11 @@
+old/new chain residual 0.31 -0.619100664425587 2.220446049250313e-16
+old/new chain residual 1e-07 -1.7118095601009742e-06 -2.220446049250313e-16
+k, sqrt(1+k)*maximum row and column, too-narrow-envelope failure 0.0 0.665362526726083 1.0000045692759114 False
+k, sqrt(1+k)*maximum row and column, too-narrow-envelope failure 1.0 1.041155615491131 1.5785280300522118 True
+k, sqrt(1+k)*maximum row and column, too-narrow-envelope failure 10.0 0.9589586588638209 1.5578630715640216 True
+k, sqrt(1+k)*maximum row and column, too-narrow-envelope failure 100.0 0.9015665526222716 1.4270684463407048 True
+k, sqrt(1+k)*maximum row and column, too-narrow-envelope failure 1000.0 0.9259981958352848 1.3558107721854558 True
+energy, Gaussian ratio and guaranteed fraction 1.0 0.07300257126260733 0.0019569371894610295
+energy, Gaussian ratio and guaranteed fraction 1e-06 0.020942701387206615 1.953125006512925e-09
+uniform private rate before thresholds 0.322343960117
+finite centered kernel passes, excessive deletion constant fails

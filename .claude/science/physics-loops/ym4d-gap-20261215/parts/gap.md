@@ -3,6 +3,8 @@ lease_until: 2026-12-17T14:39:00Z
 
 ## State of attack
 
+**PO52.** On the actual tilted Wilson law the loss in CR52 (2) is at least $c/(1+\beta)$ times the conditional information from simultaneous changes to a full color of spatial links in both the true slice and its private completion. A constant fraction survives up to exponentially small cost per selected link. For actual links alone with ordinary gauge projection one can take half the conditional information up to $C_c|S|e^{-c\beta}$ for every $c<9/2$, at either temporal parity. This does not control what the exterior already predicts. [posterior52.md](../../../../../research/mass-gap/ym4d-20261215/followup/posterior52.md) · [postsharp52.md](../../../../../research/mass-gap/ym4d-20261215/followup/postsharp52.md) · [posterior52.py](../../../../../research/mass-gap/ym4d-20261215/followup/posterior52.py) · [POSTERIOR52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/POSTERIOR52.txt)
+
 **OB52.** A transverse plaquette cannot be moved across the full diagonal Wilson row to arbitrary accuracy on fixed input support. Polynomial signed Haar densities annihilate the step but detect the marked kernel. For uniform error, unbounded transverse changes still fail if only boundedly many longitudinal positions vary on any of the four lines. Identities required only on physical states remain open. An untwisted torus limit retains one specified diagonal reflection in its ergodic components. [oblique52.md](../../../../../research/mass-gap/ym4d-20261215/followup/oblique52.md) · [oblique52.py](../../../../../research/mass-gap/ym4d-20261215/followup/oblique52.py) · [OBLIQUE52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OBLIQUE52.txt)
 
 **CU52 and LT52.** At fixed $\beta$, an axial reflection estimate for every translation-invariant Wilson DLR law identifies its axial and joint invariant algebras. With the inherited packet inputs and the volume limit first, one can select a translation-ergodic component at each cutoff with a common nonzero spectral band test at every fixed finer dyadic scale. This construction uses $m\le C(1+\beta)$ and supplies no logarithmic matching or positive edge. Separately LT52 filters the unchanged normalized Wilson transfer after paying stationary avoidance of a deleted set. Even for bounded projected heat at logarithmic time this sharpens the extra-vacuum witness scale to $\exp(-c L^{3/2}/\sqrt{\log L})$. FC52 §3 now handles defects averaged under the tilt. **Correction to EX52 §5** — the zero Gaussian response used a constant label. A magnitude label in the tails can break it. [continuum52.md](../../../../../research/mass-gap/ym4d-20261215/followup/continuum52.md) · [continuum52.py](../../../../../research/mass-gap/ym4d-20261215/followup/continuum52.py) · [CONTINUUM52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONTINUUM52.txt) · [lifts52.md](../../../../../research/mass-gap/ym4d-20261215/followup/lifts52.md) · [lifts52.py](../../../../../research/mass-gap/ym4d-20261215/followup/lifts52.py) · [LIFTS52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTS52.txt) · [forest52.md](../../../../../research/mass-gap/ym4d-20261215/followup/forest52.md) · [external52.md](../../../../../research/mass-gap/ym4d-20261215/followup/external52.md)
@@ -783,6 +785,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: PO52 local contraction at fixed regulator, including the ordinary thermal cost and the asymmetric private estimate → control the information already predicted by the exteriors on the same tilted law. At $\beta=o(j)$ it would suffice for the best color to carry a sufficiently large multiple of $(1+\beta)/j$ of the total, with the CR52 scaled defects. Test a hidden coherent slow variable before summing or iterating any conditional estimates.
+
 - argued: OB52 fixed-support diagonal obstruction and one untwisted example → estimate the approximation error after physical projection or with growing longitudinal supports on all four lines, including the operator and disjoint-tile costs in a refining limit.
 
 - argued: CU52 fixed-cutoff axial projection and conditional packet-scale selection, LT52 deleted-set filter → control the local inverse or replace it uniformly for fixed physical marks. Test the stationary survival cost together with retained heat on one matched sequence. A heat estimate with an uncontrolled residual invariant algebra does not close the gap.
@@ -1366,6 +1370,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Open independent check of the private completion, target redraw, uniform radial inequality, spatial bond deletion and five-neighbor average for PO52, and OB52's growing-support variant at [the previous commit](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/1efb7509f6f5d7c486752e1ff09e9f40371f3d27).
 
 - Open independent check of the signed witness after restoration of the true longitudinal links, the singular test for the uniform bound and the restricted disintegration implication. Compare [CU52](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/12cf7ed8506813858fb5e47ebb5d63e4a7410ce9).
 

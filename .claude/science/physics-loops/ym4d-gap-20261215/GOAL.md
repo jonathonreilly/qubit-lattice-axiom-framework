@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The loss upper for the genuine tilted path now has a lower comparison allowing simultaneous variation of non-cofacial links. The target must be redrawn from its exact conditional distribution given the private sum. Without a bound on information common to the exteriors even an exact local estimate is insufficient. Test mesoscopic resampling or a direct collective loss.
+
 17 December 2026 UTC. The one-link injectivity used axially fails for a finite active diagonal strip even with longitudinal mixing. A growing-support approximation must change more longitudinal positions along all tested lines. Keep the obstructed full-kernel identity separate from estimates on physical states.
 
 17 December 2026 UTC. CU52 works at fixed cutoff with a local inverse and a boundary-volume comparison. Its inverse cost can blow up on refining. The multiscale component selection uses only fixed lists at each comparison, then diagonalizes. Keep the logarithmic heat and matching problem separate. LT52 tests simplicity without bounding the trace on sets costly to enter. Revert to the full trace if the selected set has too much stationary exposure.

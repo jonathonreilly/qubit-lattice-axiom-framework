@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**SL54.** Every time-zero Wilson reading in a strip of width $O(L)$ in the first coordinate beats the AW54 relative loss constant uniformly at zero wait on the swap-positive volume-first law. This includes arbitrary transverse widths and small norms. After waiting the estimate prices the surviving loss fraction. Bounded sine readings of high spatial derivatives of a massless scalar approach equality after long waits even with a fixed support. [slice54.md](../../../../../research/mass-gap/ym4d-20261215/followup/slice54.md) · [slice54.py](../../../../../research/mass-gap/ym4d-20261215/followup/slice54.py) · [SLICE54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SLICE54.txt)
+
 **GS54.** A Gaussian displacement of the true normalized Wilson transfer keeps unit coefficient mass only with the right phase and independent label law for its powers. The continuum positive returns have the bound (2). A mixture with arbitrarily light masses gains an extra $\exp(-2\ell\sqrt n)$ on the massless rate, beating every polynomial improvement while retaining zero edge. [gaussian54.md](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian54.md) · [gaussian54.py](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian54.py) · [GAUSSIAN54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/GAUSSIAN54.txt)
 
 **AW54.** On the volume-first Wilson laws with swap positivity, (1) holds for all vectors at every cutoff and wait. Its constant tends to $0.45806652\ldots$ with an explicit correction. For bounded local words the slack is strictly positive for positive loss, at least cubic in the loss before refinement and of order at least its $5/3$ power under the continuum inputs. The massless lattice scalar attains the operator constant as a supremum for every duration. A common linear gain would force a positive edge. [angular54.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.md) · [angular54.py](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.py) · [ANGULAR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR54.txt)
@@ -835,6 +837,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Exclude AW54 near-equality sequences after arbitrary waits and superpositions. Test whether their cut representatives admit approximation to vanishing relative error in the loss form in a single strip of width $CL$ with one fixed $C$. Do not assume localization from the initial word or from density of the union of strips.
+
+- argued: SL54 (1)–(5), including the uniform linear gain at time zero in a strip, the raw fourth-power estimate and a fixed-support massless obstruction to removing the surviving loss fraction.
+
 - open: Seek a uniform positive improvement in the exponent $3/4$ of GS54 on a total matched family with a common physical scale. Distinguish the massless scalar, the mixture (3), any extra zero projection and the cost of independent sampling.
 
 - argued: GS54 (1)–(3) under the stated matching, density and threshold inputs. The gapless mixture has a sharp stretched exponential correction for the bounded sine reading.
@@ -1500,6 +1506,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit the change to raw norms in SL54, the effect of a growing wait, the support of any cut representative, and the separate limits in the free control.
 
 - Independently check ST54 §§2–6, especially agreement on the deformed axial overlaps, the outer contour at fixed delay, projection versus support, the one-word symmetry and all zero sectors.
 

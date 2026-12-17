@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The raw norm of a time difference gives uniform linear slack for arbitrary time-zero readings in a strip. It avoids paying for a small raw overlap. Fixed support of the initial word fails to give the same slack after waiting in a gapless control. Look for a mechanism excluding late concentration on the matched Wilson space.
+
 17 December 2026 UTC. A positive-contraction variant using fresh Gaussian labels has a severe signal-to-noise problem. Even a stretched exponential improvement of the individual return rate can miss light sectors in GS54. Demand an exponential gain or use the relative criterion of AW54.
 
 17 December 2026 UTC. Push beyond the massless relative loss constant of AW54. The finite-cutoff Wilson bound already forces concentration of the loss-weighted measure in any approach to equality. The nonlinear strictness estimate survives waits but weakens for small loss or large support. Seek control uniform in both.

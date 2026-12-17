@@ -1,0 +1,6 @@
+rational raw and reflected checks, including fourth power
+N, relative slack, quadrature change 2 0.408476 6.33e-08
+N, relative slack, quadrature change 8 0.129923 8.75e-07
+N, relative slack, quadrature change 32 0.034003 4.5e-06
+N, relative slack, quadrature change 128 0.008587 1.9e-05
+N, relative slack, quadrature change 512 0.002176 7.58e-05

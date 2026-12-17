@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Abandon the projected operator budget as a uniform criterion on arbitrary volumes. Direct posterior estimates show many large directions even after projection to symmetric plaquette readings. Keep the fixed-observable drift route distinct, and test it for both long waits and rare fields.
+
 17 December 2026 UTC. Test both gains on the actual joint sampling. Height averaging inside a single Wilson polynomial works only after paying the sign count and keeping shared-height correlations. For nearly dependent marks use the projected current norm before truncation. Reverse either extension if the shared-input or exceptional-set costs exceed its stated margins.
 
 17 December 2026 UTC. Keep the original periodic box central. Conditional innovations charge the transverse cut to the same short heat, yielding a quantitative forbidden range for GA30 at a positive calibration. Reopen that range if the spatial reserve, one-sided conditioning or positivity on the rotated cut fails. Auxiliary winding strips extend a separate diagnostic without controlling the original upper.

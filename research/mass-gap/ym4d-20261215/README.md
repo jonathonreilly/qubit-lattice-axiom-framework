@@ -2,6 +2,12 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**EL45.** Stochastic localization on the true adjacent-slice pair gives a conditional loss criterion. For small precision the radius information is of order $Nt^2/\beta^2$ and the additional directional information on the orbit is of order $Nt^4/\beta^2$ up to a winding error. The full covariance budget fails. [external45.md](followup/external45.md) · [external45.py](followup/external45.py) · [EXTERNAL45.txt](followup/EXTERNAL45.txt)
+
+**EC45.** Even the projected covariance operator pays order $\beta$ on the late observation interval on some admissible large volumes. Four separate gauge- and flat-invariant plaquette readings realize the local obstruction. [elcheck45.md](followup/elcheck45.md) · [elcheck45.py](followup/elcheck45.py) · [ELCHECK45.txt](followup/ELCHECK45.txt)
+
+**ER45.** At even $n$ just above $\exp(m^2)$ chosen before the crossing, this failure survives deletion of $\lfloor N^{1-\epsilon}\rfloor$ adaptive score directions for each fixed $\epsilon>0$, $N=3n^3$, on RH41 and DC44. [eccheck45.md](followup/eccheck45.md) · [eccheck45.py](followup/eccheck45.py) · [ECCHECK45.txt](followup/ECCHECK45.txt)
+
 **AH45.** Averaging the height in each independent derivative class removes a logarithm in the WS45 price. This reaches $s\le c_*m\beta$ under the same $s\le\beta^{2-\epsilon}$ and raises the separate small-collision crossover to $(\beta\log^2(2\beta))^{1/3}$. [stripcheck45.md](followup/stripcheck45.md) · [stripcheck45.py](followup/stripcheck45.py) · [STRIPCHECK45.txt](followup/STRIPCHECK45.txt)
 
 **NC45.** Localization by outward primitives bounds the Maxwell shell error by the projected norm, allowing nearly dependent bounded selectors on the local chart inputs, including buffered reflected lists. [crcheck45.md](followup/crcheck45.md) · [crcheck45.py](followup/crcheck45.py) · [CRCHECK45.txt](followup/CRCHECK45.txt)

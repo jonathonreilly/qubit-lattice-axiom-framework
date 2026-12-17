@@ -1,0 +1,2 @@
+Four paths, neutral projection and residual sign control OK
+Independent, shared parity and weighted block controls OK 586/1323 20/189

@@ -3,6 +3,12 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**EL45.** Stochastic localization on the true adjacent-slice pair gives a conditional loss criterion. For small precision the radius information is of order $Nt^2/\beta^2$ and the additional directional information on the orbit is of order $Nt^4/\beta^2$ up to a winding error. The full covariance budget fails. [external45.md](../../../../../research/mass-gap/ym4d-20261215/followup/external45.md) · [external45.py](../../../../../research/mass-gap/ym4d-20261215/followup/external45.py) · [EXTERNAL45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL45.txt)
+
+**EC45.** Even the projected covariance operator pays order $\beta$ on the late observation interval on some admissible large volumes. Four separate gauge- and flat-invariant plaquette readings realize the local obstruction. [elcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/elcheck45.md) · [elcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/elcheck45.py) · [ELCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ELCHECK45.txt)
+
+**ER45.** At even $n$ just above $\exp(m^2)$ chosen before the crossing, this failure survives deletion of $\lfloor N^{1-\epsilon}\rfloor$ adaptive score directions for each fixed $\epsilon>0$, $N=3n^3$, on RH41 and DC44. [eccheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/eccheck45.md) · [eccheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/eccheck45.py) · [ECCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ECCHECK45.txt)
+
 **AH45.** Averaging the height in each independent derivative class removes a logarithm in the WS45 price. This reaches $s\le c_*m\beta$ under the same $s\le\beta^{2-\epsilon}$ and raises the separate small-collision crossover to $(\beta\log^2(2\beta))^{1/3}$. [stripcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/stripcheck45.md) · [stripcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/stripcheck45.py) · [STRIPCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STRIPCHECK45.txt)
 
 **NC45.** Localization by outward primitives bounds the Maxwell shell error by the projected norm, allowing nearly dependent bounded selectors on the local chart inputs, including buffered reflected lists. [crcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/crcheck45.md) · [crcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/crcheck45.py) · [CRCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRCHECK45.txt)
@@ -596,6 +602,12 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: EL45 → bound drift for fixed matched observables and their late iterates after conditioning. Initial information does not bound terminal-time loss.
+
+- argued: EC45 → test polynomial volumes or fixed readings. Integrated adaptive maximization loses control on the stated large-volume crossing.
+
+- argued: ER45 → estimate which part of the exceptional set a single physical prediction visits. The obstruction gives no slow physical mode by itself.
 
 - argued: AH45 → find a lower bound on the marginal twist ratio in the new window. Overlapping heights do not give product Wilson observations.
 

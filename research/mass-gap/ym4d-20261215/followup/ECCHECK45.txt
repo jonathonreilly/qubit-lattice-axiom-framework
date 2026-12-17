@@ -1,0 +1,2 @@
+Centered block controls, asymmetric costs 1/4 1/4 1/20
+Late prediction, rank concentration and noncommuting projection OK

@@ -1,0 +1,3 @@
+Gauge orbit, tree and cycle, radial variance, star exponents OK
+Noisy channel comparisons 330
+Gaussian factorization, late return and hidden sign OK

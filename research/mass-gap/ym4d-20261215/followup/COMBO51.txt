@@ -1,0 +1,7 @@
+squared HS, short trace, long trace 5.36547 11.32293 28.59743
+tilt and mesh cases 18
+refined price at G=L^.50 L^(-.35) vs L^(-.20)
+nodes, distinct, M 20 3 12.873882
+relative cuts and momentum sums 3
+truncated off-diagonal / splitting 1.499908
+intermediate slow sign rejected by displacement, not by heat

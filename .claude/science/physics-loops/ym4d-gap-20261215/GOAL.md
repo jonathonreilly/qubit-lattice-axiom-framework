@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Price the short-circle tilt, the number of consecutive arcs and the spacing of the signed average separately. CW51 cuts splittings relative to a later period. Keep the mesh correction when $G$ is large. Revert to the full weighted estimate if a rare level dominates a minimum splitting.
+
 17 December 2026 UTC. Use a diagonal reflection at each of three cuts of a spatial prefix, moving the removed copies into the past. The unreflected mark can be thick. PX51 pays the number of same-plane labels and uses both chronological intervals to remove that cost. Stop the transfer to faster-growing auxiliary volumes unless the finite continuation errors are still small.
 
 17 December 2026 UTC. TN51 pays a common frame once, then tests both heat on the circle and alignment at stationary mass. A thermal component of weight one half can occupy a vanishing stationary set. Use the one-sided comparison only at its proved mass scale.

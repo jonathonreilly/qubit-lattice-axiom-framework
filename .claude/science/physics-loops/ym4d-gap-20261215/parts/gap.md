@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**SW44.** For any fixed list of the moving arrays in EH44, the expected first Wasserstein distance of the list conditioned on the actual remote exterior to its Gaussian comparison is at most $C_k D^{-2}$ in cutoff upper limit. This includes singular comparison covariances. The local score is uniform over exterior-dependent Lipschitz tests after smoothing, including arbitrary finite selection. Absolute first moments converge unconditionally. [shellcritic44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shellcritic44.md)
+
 **EH44.** On the indicated local inputs, for each fixed $0<\delta<1/100$, $\lambda=\sqrt\beta$ large, every integer $1\le u\le\lambda^{37/36-\delta}$ and even $n\ge K_\delta u$, $\log Z^0_{2u}(n)\ge c_\delta(n/u)^3$. This contradicts GA30.5 at logarithmic periods in reach. For dyadic spacings $1/r$ in that range with $r,n/r\to\infty$, a centered bounded radial probe has limiting return $\sim A T^{-8}$ and fixed-increment ratio tending to one after **every** diverging wait. Even a small-box neutral seed $\le5\cdot10^{-5}$ at $s/4$ is excluded uniformly for $8\mid s$, $16\le s\le B\lambda^{37/36-\delta}$ for any fixed $B$. No edge conclusion at the positive MC35 crossing. [exterior44.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.md) · [exterior44.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior44.py) · [EXTERIOR44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR44.txt)
 
 **SHL44.** On the local MW44 and WB43 estimates the entire DC44 window needs only $n/r\to\infty$. All deterministic real arrays bounded by $C r^{-2}$ on the cell have bounded first moment. Their Fourier tests have signed error $O(D^{-2})+o_D(1)$ against the complete exterior beyond $C_* Dr$ on the original Wilson law. A bounded derivative test controls a compact exact plus coexact source. Reflection on the even sublattice and a same-scale absorption control the far error. This supplies the conditional input of HI39, without assuming independence of the boxes. [shell44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.md) · [shell44.py](../../../../../research/mass-gap/ym4d-20261215/followup/shell44.py) · [SHELL44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHELL44.txt)
@@ -567,6 +569,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SW44 → Control the dependence on dimension and separation before growing the array. Test whether one can bound the second moment conditionally without losing the first-moment scale.
+
 - argued: EH44 → At the actual stationary positive crossing, prove or disprove $\log Z^0_{2u}\le L^{\xi+o(1)}$ for some $\xi<1$ at $2u/m\sim C\log L$. Try to close the local moving-frame loss $\lambda^{-1}(r/M)^3\sqrt M$ beyond this window. Keep a total matched system, charged survival and exclusion of all zero modes as separate obligations.
 
 - argued: SHL44 → Derive actual Perron heat obstruction at all periods in reach, with centered long-wait witnesses. Push the scale beyond $r=\lambda^{37/36-\delta}$ by controlling the moving-frame cost.
@@ -960,6 +964,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check selector uniformity in the compact score proof and seek hidden rare fluctuations which defeat second-moment control.
 
 - Falsify the scale joins, parity absorption and history accounting in EH44, or test if a common exterior estimate can be made for a positive-crossing observable after arbitrary waits.
 

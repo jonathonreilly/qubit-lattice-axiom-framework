@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead44
-lease_until: 2026-12-17T05:32:00Z
+lease_until: 2026-12-17T05:29:27Z
 
 ## State of attack
+
+**Round 44 handoff.** For $r\le(\sqrt\beta)^{37/36-\delta}$ on the stated Wilson inputs, the whole regular localized curvature system has a single observed vacuum and edge zero. Every compact reading with nonzero centered reflected norm has soft spectral weight, and every surviving bounded uniformly Lipschitz sequence loses a vanishing fraction over fixed increments at arbitrary diverging waits. The cubic neutral log-heat lower bound rules out GA30.5 at periods in reach. At the separate positive MC35 crossing the hardest upper estimate, total matching and vacuum test are open. See the source paths, adverse examples, limitations and replay. [sources44.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources44.md)
 
 **LE44.** On DF44 and EH44, for any fixed positive-time cell list and bounded, uniformly Lipschitz, jointly color-invariant readings of its localized curvature, the entire cutoff low-energy projection of the centered prediction has squared norm at most $C_K E^8$ in upper limit, sharp in order. Every such sequence of positive limiting lower norm has fixed-increment return ratio tending to one after **any** diverging physical wait. Every nonzero compact Gaussian reading has a leading even power at least eight, via analytic radial evaluation in each chaos. The observed singlet completion has one vacuum and edge zero. This leaves rough lattice selectors and the actual positive crossing open. [localedge44.md](../../../../../research/mass-gap/ym4d-20261215/followup/localedge44.md) · [localedge44.py](../../../../../research/mass-gap/ym4d-20261215/followup/localedge44.py) · [LOCALEDGE44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALEDGE44.txt)
 
@@ -573,6 +575,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: Round 44 → At $0<q<q_*$ with $n/m^2\to\infty$, work at the actual $\beta_m$ on both boxes. Test the neutral logarithmic-period upper bound and the undifferenced zero-energy space there. Challenge or improve the $O_{\log}((r/M)^3\sqrt M/\lambda)$ seam term by comparing chart overlaps before taking absolute values. A vanished winding or a static sector missed by the matching needs its own explanation.
+
 - argued: LE44 → Test the common-frame distribution in a scale escaping EH44, especially at $0<q<q_*$. Show totality of any proposed positive-energy construction and test for a static sector invisible to all bounded regular readings.
 
 - argued: DF44 → Determine the zero-energy projection and arbitrarily late ratios on the **whole** observed bounded local functional class under the same marking and rate assumptions. Track exactly which additional lattice states the approximation can miss.
@@ -972,6 +976,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently reconstruct the drift, parity, conditional comparison and radial analytic expansion. Seek a zero-energy or slowly decaying Wilson sequence outside the regular compact class. Test the endpoint marginal after all interior rotations are integrated out.
 
 - Audit LE44 for contraction from the ordinary local Gaussian current norm, direction-dependent analyticity of all Hilbert tensor waves and possible failure of the uniform cutoff passage.
 

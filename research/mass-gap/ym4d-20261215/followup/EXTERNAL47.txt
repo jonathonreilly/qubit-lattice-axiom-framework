@@ -1,0 +1,9 @@
+circle B, 2d_(s+1), adjacent sum, log-heat drop 0.10550662 0.18643107 0.15797594 0.17686943
+log ratio at precision 24, exact terminal 1.9427590 1.9427687
+radial channel triangular discrimination 0.0065437438 0.00041164479 2.574551e-05
+m, m b_j massive, m b_j with hidden sign 32 0.998023 0.007290
+m, m b_j massive, m b_j with hidden sign 128 0.998327 0.007121
+m, m b_j massive, m b_j with hidden sign 512 0.998346 0.007080
+L, massless one-mode upper on m b_j 256 0.327965
+L, massless one-mode upper on m b_j 1024 0.177806
+L, massless one-mode upper on m b_j 4096 0.109438

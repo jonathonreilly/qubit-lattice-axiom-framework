@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TG47 and EX47 keep the conditioned Wilson density throughout a Gaussian interpolation or a central-link reveal. Attack the intermediate precisions and test the real tilt even on the rarest surviving modes.
+
 17 December 2026 UTC. CR47 tests stationary whole records and shows precisely when removal of rare events preserves the local vacuum test. A wrong first-endpoint distribution reverses the half threshold in the control.
 
 17 December 2026 UTC. SL47 extends detection of hidden zero weight past polynomial waits. Test the conditional sum at the critical half threshold even at larger fixed logarithmic periods. Keep absolute and normalized returning signals distinct.

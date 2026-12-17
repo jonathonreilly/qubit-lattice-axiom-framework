@@ -1,0 +1,8 @@
+two-point crossing, Gaussian quadrature
+H2 H3 H4 D/beta 1.20496850 1.09279631 1.04201209 0.16199263
+E B(0) B(16beta) noise_bound drift 0.18448470 0.11462703 0.00047443 0.08099631 0.04994360
+unsmoothed reverse/forward 168.04274
+m= 16 exp(K)/m massive=14.65564 massless=362.11118
+m= 64 exp(K)/m massive=14.88452 massless=5288.90404
+m=256 exp(K)/m massive=14.94119 massless=83603.54361
+parity first bit=0 final conditional=0.685817

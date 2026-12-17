@@ -1,0 +1,6 @@
+finite sign ring, split defect without quadratic = 0.000373
+regression and terminal variance 0.369348 0.479473
+quaternion log volumes, full and horizontal 21.050837 11.094632
+j, cap, soft peak, log volume/site 20 398.417 2560000 1.389709
+j, cap, soft peak, log volume/site 60 3598.417 23040000 1.387432
+j, cap, soft peak, log volume/site 180 32398.417 207360002 1.386674

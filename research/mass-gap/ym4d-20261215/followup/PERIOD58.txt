@@ -1,0 +1,11 @@
+face delta 0.04    bare -0.2791131   with correction 28.520907
+length 25 delta 0.04   response 0.002731311586   rate/sqrt(delta) 0.998340789
+face delta 0.01    bare -0.17988917   with correction 28.7473
+length 50 delta 0.01   response 0.001352145229   rate/sqrt(delta) 0.999583801
+face delta 0.0025    bare -0.099986154   with correction 28.885409
+length 100 delta 0.0025   response 0.000674386914   rate/sqrt(delta) 0.999895863
+bit g 5   D 0.01329611337   fresh 0.01329611337   reused 1
+bit g 1e-06   D 0.5   fresh 0.5   reused 1
+thresholds 0.2276865669 0.1404188329   oscillator sign floor 0.8756469982
+word order 24 direct 0.07562122768   split 0.04272317781 + 2*0.01400478136 + 0.004888366491  error -1.21e-07
+word order 64 direct 0.07562019173   split 0.04272321367 + 2*0.01400440343 + 0.004888171216  error 6.74e-14

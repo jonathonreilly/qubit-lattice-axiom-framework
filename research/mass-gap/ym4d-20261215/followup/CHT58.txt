@@ -1,0 +1,2 @@
+log and F sum exceeds 0.1678, endpoint below 0.3882
+fair bit information between 0.1650 and 0.1651, x_2M = 13845841/1600000000

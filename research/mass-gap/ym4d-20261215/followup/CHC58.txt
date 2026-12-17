@@ -1,0 +1,4 @@
+Exact increment identities for both sources 186
+j 16 product residual lower 1.4040859
+j 32 product residual lower 1.4061425
+j 64 product residual lower 1.4066574

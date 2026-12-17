@@ -1,0 +1,8 @@
+thin model count 1 1 (22464, 14480)
+thin model count 2 1 (47872, 32560)
+thin model count 1 2 (270080, 218864)
+count in range 100 1 defect/r^3 138.889936
+count in range 1000 1 defect/r^3 129.059268
+count in range 1000 10 defect/r^3 139.829647
+count in range 1000000000 10000000 defect/r^3 139.93472
+left multiplication identities 1024

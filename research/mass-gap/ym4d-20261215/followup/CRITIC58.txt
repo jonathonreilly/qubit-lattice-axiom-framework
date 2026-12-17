@@ -1,0 +1,5 @@
+three-row entropy identity, five spacings. Rare stationary 0.000000194 thermal 0.693147181 upper 0.693147181
+Gaussian metric and posterior energy. Maximum loss fraction 1.00000000
+pinned beta 0.6 weighted divergence plus covariance 3.25364206 one missing neighbor 0.02655474
+pinned beta 2.0 weighted divergence plus covariance 4.96000966 one missing neighbor 0.05439896
+pinned beta 7.0 weighted divergence plus covariance 5.79970956 one missing neighbor 0.07643026

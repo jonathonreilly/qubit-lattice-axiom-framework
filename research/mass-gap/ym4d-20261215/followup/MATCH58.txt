@@ -1,0 +1,6 @@
+surface squares 12288, projected and ridge pairs 31752, longest boundary path 3, naive failures 24
+fan maximum target multiplicity [369, 65, 15, 15, 8, 8, 1, 1]
+flat square half-power quaternion numerator (2, 0, 2, 0) over sqrt(8)
+rare-event covariance 9.989995e-07, normalized 0.9990005
+unit wait ratios with tiny slow components 0.5263742 0.9225015 0.9917339 0.9991680
+mixed direction L1 0.707107, square tail 0.500000, sign pairing 0.800000

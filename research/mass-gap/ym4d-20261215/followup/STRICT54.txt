@@ -1,0 +1,10 @@
+A, log scale, kappa, mean abs(u) below 2 0.25 11 0.7915313 True
+A, log scale, kappa, mean abs(u) below 2 0.9 81 0.6003736 True
+signed permutations, retained 24 1
+u, supremum 0.0 0.207879576
+u, supremum 0.01 0.207872960
+u, supremum 0.1 0.207220016
+u, supremum 0.4 0.197807619
+u, supremum 1.0 0.157083400
+u, supremum 3.0 0.038647390
+heavy plus tiny light term misses saturation without linear combinations

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**ST54.** Conditional on the common continuum law and analytic inputs of MA54 §5, a zero edge above the whole kernel forces **every nonzero axial light ray into the support**. A hole in any fixed axial energy window now has a sharp implication. At any fixed physical length $\ell$, the best ratio of the forward minus diagonal reflected correlation to the initial reflected norm squared is $M(\ell\mu)$ from (9), over all buffered words and linear combinations. The sharp massless value is $e^{-\pi/2}$. Neither a strict Wilson inequality nor simplicity on the unconditioned law follows. [strict54.md](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.md) · [strict54.py](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.py) · [STRICT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STRICT54.txt)
+
 **QR54.** The exterior prediction of a one-step change of any bounded gauge-invariant mark on a spatial rectangle of $q$ internal links is at most $e^{C_\eta\beta q}R^{-1/3+\eta}$ in mean at distance $R$. This holds even in total variation on the block quotient. Projecting in the interior Wilson weight before tiling leaves only linear fields to invert. Constants and slow signs defeat transfer to the undifferenced mark. [exterior54.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.md) · [exterior54.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.py) · [EXTERIOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR54.txt)
 
 **ND54, PF54 and PX54.** A triangular divergence identity prices the true stationary loss at any wait. The Poincaré bound for one link now has exponential coefficient $J+12-2\sqrt{26}$ with $J$ unresolved spatial staples. When $J=4$ an additional temporal link saves another $10^{-4}$ in the exponent at a polynomial cost, below the sharp worst rate for the five-slice mixture class. A Gaussian chain shows why the accumulated effect of the other links is essential. [new54.md](../../../../../research/mass-gap/ym4d-20261215/followup/new54.md) · [prefix54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.md) · [prefixplus54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefixplus54.md) · [new54.py](../../../../../research/mass-gap/ym4d-20261215/followup/new54.py) · [NEW54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NEW54.txt) · [prefix54.py](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.py) · [PREFIX54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PREFIX54.txt)
@@ -827,6 +829,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Beat $e^{-\pi/2}$ in ST54 (10) at a common physical length on the total matched algebra, or exclude one fixed axial spectral tube on the 24 averages (7). Control the full zero space separately. Check massless saturation, hidden low masses and heavy probes.
+
+- argued: ST54 (1)–(10), subject to MA54 §5, CC50 and MAT50 continuation on the same positive law. This gives a quantitative return estimate for nonzero tube mass and a sharp implication for a hole.
+
 - open: Bound the exterior prediction of the **undifferenced** centered mark at physical distances, with errors relative to its surviving norm, including growing blocks, growing coupling and late waits. A fixed-cutoff first difference cannot exclude a zero sector.
 
 - argued: QR54 (1)–(4), quantitative on every translation-invariant infinite Wilson Gibbs law for $\beta\ge1$, using the free cylinder and tiled boundary comparison of ET54 and CU52.
@@ -1476,6 +1482,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check ST54 §§2–6, especially agreement on the deformed axial overlaps, the outer contour at fixed delay, projection versus support, the one-word symmetry and all zero sectors.
 
 - Independently audit [ET54 and HD54](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/09a72d52476234daa56eb82494f244e32b4ce478). Prioritize CU52 cut errors, unrestricted tails, the transverse secant, uniform larger cubes and physical transfer normalization. Same-family scrutiny supplies no standing.
 

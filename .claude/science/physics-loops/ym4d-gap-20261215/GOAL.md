@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. At fixed physical separation, estimate the three reflected pairings of ST54 (10) before passing to the common law. The axial continuation ties an arbitrarily small edge to saturation at a nonzero momentum. A single set of selected words, or absolute continuity on the exact ray, does not test a support hole.
+
 17 December 2026 UTC. A weighted local projection prices the skew comparison in the exterior problem uniformly over bounded marks. The estimate kills changes of a tail prediction. Even a stationary zero sector survives it.
 
 17 December 2026 UTC. The single-link bounds leave the accumulated divergence cost of ND54 (2). Track it on the sources at every physical wait in (7), preferably using the exact variance at each prefix. Small individual prices and zero spectral radius of a triangular operator do not control its inverse.

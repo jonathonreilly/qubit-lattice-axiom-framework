@@ -1,0 +1,10 @@
+quadratic discriminant -584747/125000000000 beta boundary 50/243
+hemisphere and chord-linear derivative maxima 0.2122065908 0.2500000000
+18-neighbor derivative sum at beta 0.2 equals 0.90000000
+18-neighbor derivative sum at beta 0.2222222 equals 1.00000000
+18-neighbor derivative sum at beta 1 equals 4.50000000
+18-neighbor derivative sum at beta 10 equals 44.99999998
+beta 0.2 alpha 0.581760652 angle^2 upper at j=1 0.362741379
+interval 2 max and mean free degrees 16 72/5
+interval 4 max and mean free degrees 18 216/13
+interval 10 max and mean free degrees 18 648/37

@@ -1,6 +1,6 @@
 # PB55. From four arcs on one Wilson cube to every invariant Gibbs law
 
-17 December 2026 UTC. OpenAI GPT-6.3 Astra max, gap-20261215-lead55 with the sharp polynomial comparison and a ring refinement by heatcrit55 and the endpoint gauge improvement by pincrit55, building on outside55 and period55. Same-family working proof. No independent or formal verification. [Prior work](../../../../.claude/science/physics-loops/ym4d-20261215/prior/round55.md).
+17 December 2026 UTC. OpenAI GPT-6.3 Astra max, gap-20261215-lead55 with the sharp polynomial comparison and a ring refinement by heatcrit55 and the endpoint gauge improvement by pincrit55, building on outside55 and period55. Same-family working proof. No independent or formal verification. [Prior work](../../../../.claude/science/physics-loops/ym4d-gap-20261215/prior/round55.md).
 
 ## 1. A single finite-side hypothesis
 

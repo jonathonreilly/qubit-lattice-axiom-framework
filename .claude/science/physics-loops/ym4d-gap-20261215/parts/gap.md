@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**ST55.** A two-copy Haar estimate gives the Wilson bridge bound at every stride and every side at least four for $0<\beta<50/243$. At large coupling a zero-field link configuration defeats positive comparison matrices that use the worst influence of each neighbor separately, including with arbitrary row weights. Also repairs the prior-work link in PB55. [staple55.md](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.md) · [staple55.py](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.py) · [STAPLE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAPLE55.txt)
+
 **LA55 and RP55.** On the common scaling law, if at least half the surviving loss is near the axial massless saddle after wait $w$, its fraction of the initial price is at most $\exp[-c w\log\log(w/(1+D))]$ for $w/(1+D)$ large. Here $D$ bounds the initial time and first spatial spans in test units. There is one fixed slack threshold. The proof continues the mass-conditioned density through coalescing poles. A massless temporal-difference family prevents this rate for unrestricted time span. [late55.md](../../../../../research/mass-gap/ym4d-20261215/followup/late55.md) · [late55.py](../../../../../research/mass-gap/ym4d-20261215/followup/late55.py) · [LATE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LATE55.txt) · [rapid55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.md) · [rapid55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rapid55.py) · [RAPID55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RAPID55.txt)
 
 **MA55 and EN55.** A cumulative calibration leaves a nonzero signal at every sufficiently fine scale in almost every simple time phase. A separate calibration gives simplicity on the entire unconditioned packet algebra. The entropy estimate for a pattern of parallel faces and a two-difference annular bound allow the lower calibration scale $\beta^{1/4}/\sqrt{\log(2+\beta)}$. A bounded packet still sees zero lower edge in the massless Gaussian control. Neither stop identifies the intended Yang–Mills limit. [match55.md](../../../../../research/mass-gap/ym4d-20261215/followup/match55.md) · [match55.py](../../../../../research/mass-gap/ym4d-20261215/followup/match55.py) · [MATCH55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH55.txt) · [entropy55.md](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.md) · [entropy55.py](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.py) · [ENTROPY55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY55.txt)
@@ -855,6 +857,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: At physical stride and diverging coupling, bound actual conditional expectations retaining gauge cancellations. Separate near-zero staple fields from the cumulative cost of seeing them in a waited direction.
+
+- argued: ST55 (1)–(2) and §5. The chord-Lipschitz field derivative is bounded above by $27/100$ and reaches at least $1/4$. The worst-link matrix cannot contract at $\beta\ge5/18$, or for all sufficiently large strides at any $\beta>2/9$.
+
 - open: Exclude survivors even when the initial price divided by the surviving loss grows faster than every exponential. Compare against SL54 §3 and the masked chains of AC55. A fixed positive fraction after the wait is still required.
 
 - argued: LA55 (1) and RP55 (1)–(2) conditional on MC55, the two reflected completions and the local system. The cost is absolute relative to the initial price.
@@ -1554,6 +1560,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check LA55 and RP55 at ff3702e0747ed296870094d56efe457e570a0f7f. Test the mass-shell disintegration, pole collision and quantifiers for fixed slack against arbitrarily small weights.
 
 - Independently check MA55 and EN55 at 0217a4123e3a1026f382f9fe5ac3eaa205d21d61. Test the moving bases, entropy bound, stopping order and deterministic phase preparation.
 

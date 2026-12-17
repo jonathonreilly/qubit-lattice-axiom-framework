@@ -1,0 +1,3 @@
+Swap KL identity and marginal data processing hold. Crossing cost nonzero.
+All 81 endpoint orders satisfy the signed identity. Equal mixing fails.
+Logarithmic boundary price recurrence holds at three scales.

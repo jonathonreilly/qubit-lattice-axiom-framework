@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**XS56 and CV56.** On true pinned Wilson slabs, a swap entropy bound gives simultaneous control for every boundary choice on a line outside a sampled-exterior event of cost at most $e^{-L}$. This gives whole-color prediction bounds on four arcs and a stationary approximation on the full bounded physical band in a window $L=O(\log(2+\beta)+\log(1+k))$ for $k$ selected links. A 17-link variation also gives a local predictor with errors. A soft copy preserves any finite entrywise positive symmetric PSD transfer's nonzero heat, defeating the inference to a joint gap even with both colors under uniform control. [swap56.md](../../../../../research/mass-gap/ym4d-20261215/followup/swap56.md) · [swap56.py](../../../../../research/mass-gap/ym4d-20261215/followup/swap56.py) · [SWAP56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SWAP56.txt) · [critic56.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic56.md) · [critic56.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic56.py) · [CRITIC56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC56.txt)
+
 **DS56.** A joint rotation and force comparison suppresses the remaining two-versus-two split of a resampled Wilson line. The exponential moment of $\lambda\beta\sum_{i\in I}|u_i-u'_i|^2$ is at most $e^{2|I|}$ on every specified set of free times with arbitrary spatial rows pinned. This averages over the sampled common exterior. Next carry it through changes of the line endpoints. [split56.md](../../../../../research/mass-gap/ym4d-20261215/followup/split56.md) · [split56.py](../../../../../research/mass-gap/ym4d-20261215/followup/split56.py) · [SPLIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPLIT56.txt)
 
 **Round 56, first step.** [The temporal force test](../prior/round56.md) controls the change in a split across one crossing, using both real and imaginary parts of the relative quaternion. Next exclude long splits in the actual pinned law and attack the shared exterior.
@@ -869,6 +871,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Estimate the remaining prediction through a shared record on the Wilson law. Exclude CV56 §3's soft copies by an actual joint estimate. Test the thermal order signal and the angular loss on rare as well as typical directions.
+
+- argued: XS56 (1)–(6) from DS56 or CV56 and the true conditional factorization. CV56 (1)–(4) give a one-site alternative and allow mismatch of exterior records.
+
 - open: Use DS56 to control the endpoint kernel of a line for simultaneous alternatives. Then test all coherent directions left in the exterior, with the exact physical stride and common matching.
 
 - argued: DS56 (1) with SC55 and LR55, via rotation of a 32-site segment, a transverse response and the single-crossing force.
@@ -1592,6 +1598,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently challenge DS56 at d4fd962b927896134ffe4e87964d02ea045e3adb, including Jacobian, sampling, the temporal pin and the exponential moment.
 
 - Independently check LR55 (1)–(6) at 8aeda2aad951f031585a088eaee1a8afbc408bd3. Test conditional replication, the exterior force identity, the signed radial estimate, the temporal spacing and the box boundary count. No critical-path item is independently closed.
 

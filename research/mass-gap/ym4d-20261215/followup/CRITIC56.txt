@@ -1,0 +1,9 @@
+Geometry n=4,5,6 all axes: affected 62 noncentral loss 641/320 gain 23560703/104857600000
+No temporal variation: gain certificate negative. Jacobian lower > 9/20
+Pinned SU(2) slab: 12 gains exceed lower bound, four 51D determinants within 2e-7
+Deliberately reversed neighbor motion violates gain and polar determinant
+Omitting E: identical records and zero force, signed scores 2, chord 2
+Rational bounds for the sign split and local moment hold
+All binary fields length 1-4 and all endpoint orders: both inequalities hold
+Independent duplicate fails both the pair moment and the order-bias tests
+All 16 pinned orders for each of two kernels: squared four-arc angle within 1e-12

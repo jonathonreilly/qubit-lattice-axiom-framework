@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Two signed diagonal lists retain a time constraint on every component without a prescribed pair. A repeated pair saves a counting factor instead. Use the longer JD50 window to test for slow states invisible to packet estimates. Challenge the color-cycle argument before extending it.
+
 17 December 2026 UTC. Charge the squared short changes themselves in the physical-period comparison. Try simultaneous positive and negative diagonal projections for the remaining quadratic variation. A time coincidence must retain its full weight. In parallel test the actual projected arc, independent circles, conditional spectral loss, continuum identification and hidden states against the [round prior](prior/round50.md).
 
 17 December 2026 UTC. Start the next work with the explicit NE49 integral on the projected long arc and the PR49 §5 comparison at the very same parameters. Keep the full raw pair in the observation law. A second invariant in the matched completion would force a large interior response after deletion on most of the RD49 masks. Retain PH49 at the original crossing and the separate fixed-size matching test. Every decisive upper remains open.

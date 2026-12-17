@@ -1,0 +1,11 @@
+v=1 n, shared time, independent times 2 4369/16384 14456689/107495424
+v=1 n, shared time, independent times 3 1343651461/11019960576 273920190725251961/6611976345600000000
+v=1 n, shared time, independent times 5 425451474828058562521/9447840000000000000000 118241571238745541463117298905391/12705575949697075200000000000000000
+v,n, three-list exact moment 2 3 393317338231693/8226356490141696
+v,n, three-list exact moment 3 2 590147/2097152
+v, total, minimum rank with no internal pairs 1 1 None
+v, total, minimum rank with no internal pairs 2 3 1
+v, total, minimum rank with no internal pairs 3 15 2
+v, total, minimum rank with no internal pairs 4 105 2
+v, total, minimum rank with no internal pairs 5 945 3
+v, total, minimum rank with no internal pairs 6 10395 3

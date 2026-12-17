@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**JD50.** On the actual short-side plane with $r\asymp L$, the paired-time moment at order $v\le\sqrt L$ costs $(Cv/L)^v$ times one diagonal price. At polynomial projected heat, fixed separated changes of the whole spatial mean cost $e^{-c\mathcal W_+}$ through the stated lags, $\mathcal W_+=L^{3/2}/\log L$. Under bounded projected heat and matching, an extra invariant requires bounded witnesses at that scale. Prove the heat upper and bound visible splittings on the same coupling. [diagonal50.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.md) · [diagonal50.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.py) · [DIAGONAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL50.txt)
+
 **QV50.** Two reflected Wilson tilts bound a long sum by its actual squared increments, and those by any fixed higher time difference with a boundary and deviation cost. Test the moment of the sum of squares on the same plane at all sampled times, retaining the repeated time of each pair. No physical heat upper or independent verification. [variation50.md](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.md) · [variation50.py](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.py) · [VARIATION50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VARIATION50.txt)
 
 **Round 49 handoff.** Start with [sources49.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources49.md). First bound NE49 (5) up to the earlier precision with the actual projected long arc. Alternatively bound the exact spatial heat in PR49 (2) or estimate its §5 integral and exclude heat at least seven. With bounded projected heat, challenge NE49 (12) on typical RD49 masks for every possible extra invariant. Keep the prescribed crossing distinct from the PH49 shift. All eleven finite diagnostics replayed. The physical upper, matching, uniqueness and gap remain open.
@@ -735,6 +737,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: JD50 → verify the paired-color forest and cycle count in (2), geometric mean of simultaneous mixed displacements and QV50 (3)–(4) before using the enlarged window. Test stationary-pair and projected long-arc estimates on the fixed MC35 trajectory.
+
 - argued: QV50 → at order $v$ comparable to $\sqrt L$, estimate the moment of $Y$ in (3) using simultaneous time and space displacements on one actual short-side circle. Check the quadratic penalty and negative reflection. Continue the projected heat and crossing tests.
 
 - open: on the unshifted MC35 trajectory prove or refute the interior bound $K\le\log m+O(1)$ of NE49 (5) on a positive fraction of odd periods with a feasible constant. Keep the true tilted law, endpoint denominator and rare fields. With bounded projected heat alone, test the high conditional cross covariance on two independently chosen masks and their joint reads. Independently pursue the projected circle upper and physical matching.
@@ -1272,6 +1276,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test QV50 (1)–(4) at d88c0a505f2cf40b98db3b441ed1e09d5dab0e72, including the actual boundary half weights, the skew insertion and the second reflected sign.
 
 - Independently audit the [round 49 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources49.md) through [a8568803](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/a8568803084bbf9ad551285a312d41f3cb6e37e7). Check the diagonal displacement and zero-sector interpolation, two-mark deletion, common-cycle charge, posterior decompositions and uniform mask likelihoods, and the continuum Gram and coverage inputs. Test the pressure exponents and the distinction between fixed and shifted couplings. No same-family or finite check establishes independent standing.
 

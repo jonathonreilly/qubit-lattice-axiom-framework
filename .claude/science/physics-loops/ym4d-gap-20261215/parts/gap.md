@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**CW40.** A third integration by parts controls the inner residual of the signed Wilson sum without expanding both long words. The working Maxwell comparison reaches every fixed power λ = √β ≥ m^(4/3+ε) for deterministic paths of logarithmically many straight runs. With the old perimeter input alone the threshold is 16/11. This narrows the MC35 first crossing to β = o(m^(8/3+δ)) for every δ > 0, on stated inputs. No spectral conclusion at that crossing. [carry40.md](../../../../../research/mass-gap/ym4d-20261215/followup/carry40.md) · [carry40.py](../../../../../research/mass-gap/ym4d-20261215/followup/carry40.py) · [CARRY40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CARRY40.txt)
+
 **SR40.** In the ordinary Wilson law, given the earlier local estimates, the high-moment square-root perimeter bound extends from side β¹ᐟ⁴ to β¹ᐟ³. The full plane is summed before the second score test. In the remaining signed comparison the large-scale subdivision term changes from m² β⁻³ᐟ⁸ to m² β⁻¹ᐟ². This bound is compatible with a massless theory. [surface40.md](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.md) · [surface40.py](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.py) · [SURFACE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SURFACE40.txt)
 
 **AR39 / round 39 handoff.** For the separate unsmoothed MC35 crossing, four conditioned root rays in each packet force β ≳ m, while the high-coupling comparison gives β = o(m²·⁹⁹⁸) at the first crossing. Its low-energy spectrum remains open. For the noisy crossing see XC39 and PA39 immediately below. Sources39 collects the conditional dependencies, adverse controls, independent review requests in the active part and reproduction commands. [arms39.md](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.md) · [arms39.py](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.py) · [ARMS39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ARMS39.txt) · [sources39.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources39.md)
@@ -449,6 +451,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CW40 (1)–(8) given the earlier Wilson inputs and, for the improved exponent, SR40 → test the actual derivative of the suffix from each insertion to its observation before dropping large seams. For the crossing itself a nonzero norm does not decide the late return or zero-energy multiplicity.
+
 - argued: SR40 (1) given CT34 §6 and the stated local inputs → the dyadic large-seam cost in WM39 (8) permits λ above m^(4/3) by a fixed power. Bound the remaining differentiated coefficient and inner residual in that window by a third integration before drawing any spectral conclusion.
 
 - argued: AR39 given BL27 and WM39 → a smaller window for the MC35 first crossing. Open: use the actual crossing to control the commutator at the large seams in WM39 (8), or establish a different matching at slower growth. A massless controlled sequence, even with a simple vacuum in its generated algebra, does not settle the required existence and gap problem.
@@ -730,6 +734,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check SR40 (1)–(4) at 8b10c69efd65b777edd31cd2b9e09c470ece7d97 before using the improved loop estimate in CW40. In particular recheck selection of one grid, reversed insertions in a row, the aggregated Hessian costs and the period and moment ranges. No standing from same-family tests.
 
 - Independently review DS39, XC39 and PA39 at aa2da692ee189c13a9597be470df1b180184bf32 and the Wilson premises they use. In particular verify the reused-link noise expansion and the common moving frame, and try to falsify the survival of arbitrarily low positive energy in the crossing observable itself.
 

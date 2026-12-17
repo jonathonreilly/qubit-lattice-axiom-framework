@@ -1,0 +1,6 @@
+contract 0 768/125 drop_R 192/25 mismatch 96/25
+contract 1 102/25 drop_R 126/25 mismatch 582/25
+signed_sweeps max_visits 10 reject_unit_multiplicity 16
+powers 4/3 margin 1/500 below 3/1000 full_HS 247/1000
+powers 16/11 margin 1/500 below 1/500 full_HS -533/11000
+third_margin 1/500 below 3/1000

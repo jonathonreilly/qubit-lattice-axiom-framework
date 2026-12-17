@@ -1,0 +1,6 @@
+side 8 sign 1 distances 896 naive failures 96
+bilinear form -14860 HS squared 1481472
+side 8 sign -1 distances 896 naive failures 96
+bilinear form -26324 HS squared 1472416
+side 16 sign 1 distances 7680 naive failures 896
+side 16 sign -1 distances 7680 naive failures 896

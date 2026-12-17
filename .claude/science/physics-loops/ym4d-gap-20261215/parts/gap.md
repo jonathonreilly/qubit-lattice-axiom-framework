@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:51:40Z
+lease_until: 2026-12-17T00:54:08Z
 
 ## State of attack
+
+**XC39 / DS39 / PA39.** The working argument now covers the actual unit-normalized PA37 observable. Its first crossing has β ∼ [2η² C_B / log(Q_hi/q)] m³ log m. The logarithm comes from the reused noises of the dyadic trees. The calibrated reading has a nonconstant Gaussian-field functional as limit, with weight in every open positive-energy band. For small fixed η and nonzero bump integral the centered return is asymptotic to a positive constant times T⁻²⁰. Every diverging physical cutoff wait gives fixed-increment ratio tending to one. Simple time vacuum on this generated system only. Conditional on earlier local estimates, with no independent or full continuum identification. [seams39.md](../../../../../research/mass-gap/ym4d-20261215/followup/seams39.md) · [seams39.py](../../../../../research/mass-gap/ym4d-20261215/followup/seams39.py) · [SEAMS39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMS39.txt) · [crossing39.md](../../../../../research/mass-gap/ym4d-20261215/followup/crossing39.md) · [crossing39.py](../../../../../research/mass-gap/ym4d-20261215/followup/crossing39.py) · [CROSSING39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CROSSING39.txt) · [pa39.md](../../../../../research/mass-gap/ym4d-20261215/followup/pa39.md) · [pa39.py](../../../../../research/mass-gap/ym4d-20261215/followup/pa39.py) · [PA39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PA39.txt)
 
 **SA39 / FP39.** A single bounded noisy sign mean with fixed clips has a limiting spectral measure dominating c E⁷ dE near zero on the cubic Wilson range. Localizing a quadratic Maxwell test outside the reading preserves the low-frequency factor in the clipping error. Its paired information has exponent three. Separately, FP39 splits the actual PA37 packet before the sine into its Wilson and independent noise terms, with vanishing error even at the cubic scale. [single39.md](../../../../../research/mass-gap/ym4d-20261215/followup/single39.md) · [single39.py](../../../../../research/mass-gap/ym4d-20261215/followup/single39.py) · [SINGLE39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SINGLE39.txt) · [face39.md](../../../../../research/mass-gap/ym4d-20261215/followup/face39.md) · [face39.py](../../../../../research/mass-gap/ym4d-20261215/followup/face39.py) · [FACE39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FACE39.txt)
 
@@ -443,6 +445,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: DS39, XC39 and PA39 on the stated Wilson inputs → the original PA37 crossing has positive spectrum down to zero even for the calibrated reading. Recheck the logarithmic coefficient, gauge-frame variation and limiting law independently. Keep the crossing as a massless control. Pursue a different coupling and observable family with a demonstrated nonzero matched limit before seeking uniform heat and kernel bounds there.
+
 - argued: SA39 and FP39 given SR39 and NS39 → one fixed slow sign channel and separation for the calibrated packet. Test the localized potential and far-field variation at singular time zero. Compute the pure noise characteristic in FP39 with both tree orientations to decide the calibrated reading itself.
 
 - argued: SR39 and NS39 on the earlier local inputs → sharp magnetic rows and bounded averaged auxiliary variance. Challenge the use of the unprojected transfer, the noisy common prefix and the conditional second moments. Test whether a single bounded smoothed reading must detect arbitrarily low positive energy.
@@ -718,6 +722,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test SA39 and FP39 at adda80a6eb7040483018e949e9a71d7901dcf365. Check the time-zero exterior Ward identity against the full Wilson derivative and the graded covariance cancellation on the reflected tree.
 
 - Independently test SR39 and NS39 at d9673f28703ecdaeca41e167ae4672b48793976f, especially seam averaging before clipping and convergence of second moments at a sharp magnetic row.
 

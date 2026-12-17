@@ -1,0 +1,9 @@
+path [5] coefficients ((-3, -6, 8), (Fraction(44, 1), Fraction(-13, 1), Fraction(15, 1)))
+path [5, -1] coefficients ((-3, -6, 8), (Fraction(24, 1), Fraction(37, 1), Fraction(45, 1)))
+beta / (m^3 log m) for I_B=1 7.37072592 Q/Q_hi 0.23
+k 8 cubic log error 0.3843693 absolute error 0.0052066
+k 8 scaled log error 0.0074745 absolute error 0.0042748
+k 32 cubic log error 0.3983372 absolute error 0.0
+k 32 scaled log error 0.0004832 absolute error 0.0002886
+k 128 cubic log error 0.4021319 absolute error 0.0
+k 128 scaled log error 3.04e-05 absolute error 1.84e-05

@@ -1,0 +1,1 @@
+angular moment (times pi^2) 1/126 Wick factor 8/675 squared filter 1/100

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:23:00Z
 
 ## State of attack
 
+**LT48.** On independent true neutral circles of the same even period, the lower tail of the two-circle swap ratio is charged by all pairs with different labels and at least one marked row. The target $q(t^2)\le2(p-c_3)+o(\min(1,Y))$ for some fixed $0<t<1$ would imply bounded heat and $1-r^j\gtrsim Y$ on the MC35/TH47 calibration, even for a rare second state. A gapped product can pass with $p<1/2$. The massless and hidden-sign comparisons fail. No Wilson proof of that upper or independent verification. [lift48.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift48.md) · [lift48.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift48.py) · [LIFT48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT48.txt)
+
 **OU48.** On the stated Wilson chart, fixed-moment and OS40 inputs the scaled face expectation differs by at most $O_{\log}(M^{-4})$ on any two even tori with minimum period much larger than $M$, $\lambda^{3/4}\le M\le\lambda^{1-\eta}$, $\lambda=\sqrt\beta$. This gives $\log H_j\lesssim_{\log}(n/\min(n,j,\lambda^{1-\eta}))^3$ with the true top. Improve the chart range or control the remaining physical pressure. The bound is extensive, permits massless modes and awaits independent checking. [outside48.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside48.md) · [outside48.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside48.py) · [OUTSIDE48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE48.txt)
 
 **TS48.** At precision $\beta$ the stationary reference endpoints become conditionally iid. On the actual odd neutral circle, the information gained is at least $h_j=\log H_j$ and the remaining cost at most $2(h_{j-1}-h_j)$. Four-dimensional polynomial estimates bound the contribution from small or large fields relative to the true remaining cost, with a version for an entire subspace. Test the retained drift on the unmodified Wilson pair. Neither the physical heat upper nor independent verification follows. [tensor48.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.md) · [tensor48.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.py) · [TENSOR48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR48.txt)
@@ -682,6 +684,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: LT48 → estimate the calibrated ratio tail using actual marginalized kernels, including the rows missed by sector marks. Test against the three-circle reserve before taking volume limits.
 
 - argued: OU48 → verify the anchored Jacobian derivatives, central coupling moments and curl-score comparison. Seek a nonextensive upper on the actual physical period, retaining sectors that sparse adaptive reads miss.
 

@@ -1,0 +1,14 @@
+nonuniform       excess 3.81471e-06  middle 3.8147e-06  min ratio 0.631016
+unit bit         excess 1.523e-08  middle 1.523e-08  min ratio 0.77392
+hidden slow      excess 0.982161  middle 0.333297  min ratio 0.0820502
+rare fast        excess 1.523e-08  middle 1.523e-08  min ratio 0.77392
+SU2 square 8     excess 3.6912e-18  middle 3.6912e-18  min ratio 0.997431
+SU2 square 10    excess 3.69726e-18  middle 3.69726e-18  min ratio 0.997431
+SU2 square 12    excess 3.69727e-18  middle 3.69727e-18  min ratio 0.997431
+two colors: endpoint 0.00196853 upper 0.841779, A reappears
+thresholded squares: q 0.041754 mean 0.0413689 max second/(h^2 B) 4.82013
+independent copies at 0.5 oscillator time: middle values
+1 0.6065306597
+3 0.9710424632
+20 1.0000000000
+static bit: p=1/2, v=1/3, Gram singular

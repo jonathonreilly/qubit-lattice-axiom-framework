@@ -1,0 +1,6 @@
+t, rho 4/5 7/10
+last ratio, defect, v_m, upper, corrected upper 0.3701946482 -0.003700981269 0.0273558261 0.04126413664 0.02740851919
+t, rho 999/1000 17/20
+last ratio, defect, v_m, upper, corrected upper 0.2500057555 0.1002191167 0.3333048622 0.3333087156 0.3333049826
+t, rho 1/3 1/2
+last ratio, defect, v_m, upper, corrected upper 0.81 -5.126004768e-05 2.323057259e-08 0.0003042074806 7.861930979e-05

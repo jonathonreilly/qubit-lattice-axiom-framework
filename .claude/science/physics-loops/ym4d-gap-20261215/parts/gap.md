@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**TN54.** Conditioning on a forest of Gaussian directions loses no joint invariant pair information. A geometric walk tests relative loss after every wait. Keeping just one rank-one replacement costs $\exp[-\Theta(|F|/\beta)]$ even in the variational comparison, so that uncorrected lower cannot suffice on a full large tree. The positive expansion retains only $O(|F|/\beta)$ active tree crossings on average. The relative lower on surviving covariance is open. [tensor54.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.md) · [tensor54.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.py) · [TENSOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR54.txt)
+
 **LT54.** The stationary diagonal restricted to a high-mass set controls the number of slow eigenvalues of its first-return transition. The clock allowing excursions has an explicit cost after pruning, with a bound using only the omitted mass. A three-row chain defeats pricing it before pruning. A second invariant on the matched construction would still give a bounded witness on the full slice under the stated short heat and count assumptions. [lift54.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.md) · [lift54.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.py) · [LIFT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT54.txt)
 
 **MA54.** A finite alphabet approximation with two vanishing interactions gives one translation-invariant Wilson Gibbs law at each fixed coupling with all six coordinate-swap reflections positive. The argument controls the joint correction at a shared cut. With the stated scaling inputs, one time phase can retain all spatial translations, a simple time vacuum and simultaneous bands in three momentum coordinates. The full momentum bound still permits arbitrarily low energy near zero. This selects a law, without identifying it with the ordinary stationary cubes or prescribing logarithmic running. [match54.md](../../../../../research/mass-gap/ym4d-20261215/followup/match54.md) · [match54.py](../../../../../research/mass-gap/ym4d-20261215/followup/match54.py) · [MATCH54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH54.txt)
@@ -816,6 +818,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Obtain a strict common lower in TN54 (7) for the surviving signal on all generating readings, including after unbounded fixed waits. Use the exact conditional kernel, its nonnegative mixture or another factorization preserving the true pair. An absolute discarded mass is insufficient.
+
+- argued: TN54 (1)–(7) with H17.3 where indicated. The upper (6a) rules out the uncorrected lower for a growing ratio of forest size to coupling. It does not rule out exact positive factorizations or stronger comparisons.
 
 - open: Bound the actual LT54 (1), final-set discounted occupation (2) and unrestricted rare-overlap tail (5) for the stationary matched law. Test the fallback after (8) with the same restricted count. Keep the full short heat.
 

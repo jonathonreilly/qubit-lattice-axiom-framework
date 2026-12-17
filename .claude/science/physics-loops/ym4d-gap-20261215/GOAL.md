@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TN54 (6a) excludes paying for just the one rank-one term over a large forest. Try the whole positive expansion, or a different exact positive factorization of the Wilson kernel. Keep the distinction between holding a shared label fixed and redrawing it, including for very small surviving signals.
+
 17 December 2026 UTC. Use the LT54 restricted diagonal and discounted occupation on the final set, or the mass-only consequence of (8). This pays for returns through deleted rows. Test the corresponding long overlap on the original slice, keeping the separate short heat and matching requirements.
 
 17 December 2026 UTC. MA54 attacks the low-momentum problem on a volume-first law with six swap planes. Probe uniform containment below the light cone or exclude low excitations directly. Keep matching to HD54’s cubes explicit. A massless scalar obeys the cone estimate.

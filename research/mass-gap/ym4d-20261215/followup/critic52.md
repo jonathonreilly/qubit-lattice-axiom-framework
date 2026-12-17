@@ -81,12 +81,12 @@ $$
 The last step uses the actual density $FG/B_j$. Thus (3) proves (4), including when a one-step heat ratio is exponentially large. This proves the second case of (1).
 
 **No improvement in the optimal charge from marking this experiment.** As observed by crreview52, with the stated fresh randomization
-$
+$$
  \begin{split}
  I_R(W;Y\mid D)&=I_R(W;Y)-I_R(D;Y),\\
  I_R(W;Y\mid U,D)&=I_R(W;Y\mid U)-I_R(D;Y\mid U).
  \end{split}
-$
+$$
 Thus (2) always implies its unmarked version with $e'_j=b_j$ and the same $\lambda_j$. Marks may make proving a conditional bound easier. For the channel of [FC52 (2)](forest52.md), both marked quantities on the left are at least $p_{\rm f}$ times their unmarked counterparts, by applying (2) of that note also conditionally on $U$. Even an exceptional long-arc direction receives this protection on a fixed box at the strength of FC52 §3. These conclusions concern the observation test. They do not identify the optimal stationary functional inequality.
 
 This adapts the single-noise test of Shuchen Li and Ilias Zadik, [arXiv 2611.05831v1](https://arxiv.org/abs/2611.05831), [Theorem 3.1 and Lemma 6.2, proof §6.1, (48)–(51), mirror](https://arxiv.cnoctave.top/pdf/2611.05831#page=31). Their general equivalence assumes a log-concave prior and smooth $\Phi$ with $\Phi''>0$ and $1/\Phi''$ concave. The entropy difference for the posterior mean is a Bayes risk. Their (49) uses strong log concavity of the posterior. Here (5) and the specific trial give an upper **only for this family** without postulating that property. No general reverse implication to a Wilson log-Sobolev inequality is asserted. For the Gaussian semigroup convention see also [the discussion of Borell after (52)](https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/cor-fra-lan-2409.05541v1.pdf#page=30).

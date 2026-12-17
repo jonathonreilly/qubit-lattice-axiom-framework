@@ -139,3 +139,20 @@ if __name__ == '__main__':
     constants()
     orbit_test()
     controls()
+
+
+# Revealing only magnitude in the tails contradicts uniform-over-labels
+# Gaussian entropic stability. Test the conditional sign inequality directly.
+if __name__ == '__main__':
+    ln2 = log(2)
+    margin = []
+    for i in range(1, 101):
+        sigma = i/100
+        kl = ((1+sigma)*log(1+sigma)
+              + ((1-sigma)*log(1-sigma) if i < 100 else 0.))/2
+        assert kl <= ln2*sigma**2 + 1e-14
+        bound = (3.**2/2-4*ln2)*sigma**2
+        excess = 3.**2*sigma**2/2-4*kl
+        assert excess+1e-14 >= bound > 0
+        margin.append(excess)
+    print("Magnitude label, smallest conditional excess on grid", f"{min(margin):.9f}")

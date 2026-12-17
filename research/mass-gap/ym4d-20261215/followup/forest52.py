@@ -93,3 +93,36 @@ k, s = 11, 1e-7
 ratio = (-expm1(-k*s)/(-expm1(-s)))**3
 assert 0.999 < ratio/k**3 < 1.001
 print("shared / fresh bound (single square)", format(ratio, ".7g"))
+
+
+# Variable posterior defects. The likelihood induced by a normalized test
+# must still pay for its own KL even when a different tilt sees tiny defects.
+p = (F(1, 4), F(3, 4))
+tilt = (F(1, 100), F(99, 100))
+Q = ((F(97, 100), F(3, 100)), (F(99, 100), F(1, 100)))
+f = (4, 0)
+label = [sum(p[i]*Q[i][j] for i in range(2)) for j in range(2)]
+ref = [sum(tilt[i]*Q[i][j] for i in range(2)) for j in range(2)]
+def phi(x):
+    return x*log(x)-x+1 if x else 1
+base = sum(p[i]*phi(f[i]) for i in range(2))
+a = [sum(p[i]*f[i]*Q[i][j] for i in range(2))/label[j] for j in range(2)]
+ent = [sum(p[i]*Q[i][j]*phi(f[i]) for i in range(2))
+       - label[j]*phi(a[j]) for j in range(2)]
+cap = max(sum(u*log(u/v) for u,v in zip(row, other))
+          for row in Q for other in Q)
+eps = float(ref[1])+sqrt(cap/2)
+assert abs(sum(ent)+sum(label[j]*phi(a[j]) for j in range(2))-base) < 1e-12
+assert ent[0] >= (1-eps)*base-cap
+assert ent[0] < base  # simply dropping the exceptional component fails
+print("integrated good entropy, full entropy", f"{ent[0]:.8f}", f"{base:.8f}")
+
+from math import exp
+nu = [a[j]*label[j] for j in range(2)]
+g = [min(1,ref[j]/nu[j]) for j in range(2)]
+c0 = exp(-cap)/(1+min(1,sqrt(cap/2)))
+assert all(sum(u*v for u,v in zip(g,row)) >= c0 for row in Q)
+assert all(u*v <= w for u,v,w in zip(g,nu,ref))
+weighted = sum(u*v for u,v in zip(g,ent))
+assert weighted >= c0*base-cap
+print("weighted lower coefficient, weighted entropy", f"{c0:.8f}", f"{weighted:.8f}")

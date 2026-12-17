@@ -1,0 +1,4 @@
+total, kept, flow, row energy 209/128 384817/331776 5/144 81/512
+auxiliary, mean, fresh product, reused product 1 7/16 49/256 51289/30400
+auxiliary, mean, fresh product, reused product 3 7/16 49/256 98679469/188492800
+flatness without and with correction (rounded) 0.01940289 0.99999628

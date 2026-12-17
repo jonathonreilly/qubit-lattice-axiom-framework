@@ -61,11 +61,30 @@ $$
        \ge p_{\rm f}\operatorname{Ent}_{\rho}(f^2).                \tag{4}
 $$
 The same statement holds for variance by perturbation about one. Also, writing $m_f=E_\rho f^2$, (1) and joint convexity give
-$
+$$
   \operatorname{Ent}_\rho(f^2)-E_D\operatorname{Ent}_{\rho_D}(f^2)
   =m_f\,{\rm KL}(((f^2/m_f)\rho)Q\|\rho Q)\le m_f\mathcal B
-$
-when $m_f>0$. Thus a common integrated conditional inequality with $A,b$ implies one with $A,b+\mathcal B$ even on very large cubes. This is useful when $p_{\rm f}$ is small. A variable defect controlled only under a different tilt is a separate question. Thus a uniform conditional logarithmic Sobolev bound with constant $A$ and defect $b$ for invariant functions already implies an unconditional one with $A/p_{\rm f},b/p_{\rm f}$. Even an integrated conditional bound suffices. In particular on fixed boxes as above a cheap direction channel cannot explain away an arbitrarily bad original constant. Equations (1)–(4) say nothing comparable after revealing the hidden gauges.
+$$
+when $m_f>0$. Thus a common integrated conditional inequality with $A,b$ implies one with $A,b+\mathcal B$ even on very large cubes. This is useful when $p_{\rm f}$ is small.
+
+**Variable defect.** Suppose instead each stationary component inequality of HS51 has common $A$ but nonnegative defect $b_D$ with only $\bar b=E_{\mathcal R} b_D<\infty$ under the tilt. This refinement is due to crreview52 and couplingcritic52. Write $\Delta=\min(1,\sqrt{\mathcal B/2})$, $R$ for the tilted label law, $F=f^2/m_f$, $\nu=(F\rho)Q$. Then
+$$
+ c_0\operatorname{Ent}_\rho f^2
+ \le 2A E_\rho|\nabla f|^2+\bar b\,m_f+
+       \min\{\mathcal B m_f,(1-p_{\rm f})\operatorname{Ent}_\rho f^2\},
+ \qquad c_0=\frac{e^{-\mathcal B}}{1+\Delta}.
+$$
+Indeed $R,\nu$ are mixtures of the same label kernels, so (1) bounds $\mathrm{KL}(Q_w\|R)$ and $\mathrm{KL}(\nu\|R)$ by $\mathcal B$. Fix $f$ first and multiply each component inequality by $g=1/\max(1,d\nu/dR)$ before integrating under $\rho Q$. Thus $g\nu\le R$, $E_R(1/g)=1+{\rm TV}(\nu,R)\le1+\Delta$, and
+$$
+ -\log E_{Q_w}g\le E_{Q_w}\log(1/g)
+   \le {\rm KL}(Q_w\|R)+\log E_R(1/g)\le-\log c_0
+$$
+by Jensen and entropy duality. With $\Phi(x)=x\log x-x+1$ integrate
+$$
+ \operatorname{Ent}_{\rho_D} F=E_{\rho_D}\Phi(F)-\Phi(E_{\rho_D} F).
+$$
+The first term gives at least $c_0\operatorname{Ent}_\rho F$ by positivity. The subtracted term costs at most $\mathrm{KL}(\nu\|\rho Q)$ since $g\le1$. Apply (1), (2) and undo the normalization. This yields coefficient $c_0+p_{\rm f}-1\to1$ at fixed box on the stated schedule with no defect beyond $\bar b$, even without uniform control of the largest defect. For **constant** defect $b$, (4) alone already gives an unconditional inequality with $A/p_{\rm f}, b/p_{\rm f}$. On fixed boxes a cheap direction channel cannot explain away an arbitrarily bad original constant. Equations (1)–(4) say nothing comparable after revealing the hidden gauges.
+
 * For $k$ independent noises on the **same** rotated field, an orthogonal transform of the observations leaves one channel of strength $ks$ and ancillary noise. The small-strength bound then costs $O(n^3 k^4s^4)$. With fresh hidden gauges each time the conditional output laws given $W$ are product, so the pairwise bound costs only $k\mathcal B$. For independent full paths the corresponding channel costs also add. If a label is copied verbatim there is no additional information. None of this supplies iid Wilson paths. A bounded scalar of magnitude at most one needs at most $\lceil1/(\delta u^2)\rceil$ independent exact draws for additive error $u$ at failure probability $\delta$ by the variance bound. Estimating a log likelihood requires its own integrability and sampling analysis.
 
 ## 4. Lower bounds on the actual tilted input and the radial failure

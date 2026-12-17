@@ -1,0 +1,10 @@
+cut residual maximum 9/17
+omitting the spatial weight or the double residual changes the kernel
+skew cancellation fails for the symmetric perturbation
+two run signs 17/12 one sign 1/12
+mesh 8 unit-time covariance 0.36846409 half-space shift 0.16764524
+mesh 64 unit-time covariance 0.42358309 half-space shift 0.18849030
+mesh 512 unit-time covariance 0.43122554 half-space shift 0.19129563
+mesh 4096 unit-time covariance 0.43219380 half-space shift 0.19164962
+finite records preserving the doubled failure 672
+nonzero conditional mean leaves a Cesaro variance floor

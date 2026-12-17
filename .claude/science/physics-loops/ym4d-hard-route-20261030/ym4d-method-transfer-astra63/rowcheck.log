@@ -2,13 +2,13 @@ reading words 24363 bytes 171677 sha256 a6370d269f3477bf1f7478fd1f2c4b55e73fb094
 delims \( 511 \) 511
 delims \[ 8 \] 8
 fences 0
-transfer words 1030614 bytes 7174271 sha256 4e15d72e9f8722dbead0d268c13fc314db1e5536b67322ee54653a2b6ee472cc
-delims \( 58452 \) 58452
-delims \[ 5139 \] 5139
-fences 670
-CHECKPOINT words 316 bytes 2502 sha256 66784211abdc79b915b055635c7be7a65c703266d8b3d90ed506309e5be3e48c
-tags 3029 3027 missing [] dupe [2616, 781]
-experiments 482 CDLXXXII
+transfer words 1047124 bytes 7291098 sha256 ae40567aca86ec723aed9a1825faf0bdf864e19be0cf14921e20db9dd1629f23
+delims \( 59248 \) 59248
+delims \[ 5223 \] 5223
+fences 678
+CHECKPOINT words 250 bytes 2027 sha256 932c35fd60a85b20235ff98c77f3be2e91b3309d3851badc2e04513b3d81eaa3
+tags 3080 3078 missing [] dupe [2616, 781]
+experiments 487 CDLXXXVII
 reading hashes 109
 range H 16844 off 0
 range Z 1706 off 0
@@ -64,5 +64,5 @@ failed replay draft UniformBand
 failed replay draft UniformBandB
 failed replay draft VacuumBand
 failed replay draft WaveArithmetic
-good arithmetic logs, declarations, failed drafts 319 2367 39
+good arithmetic logs, declarations, failed drafts 323 2379 39
 discontinued jobs 1

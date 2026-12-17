@@ -36,6 +36,14 @@ This second test would give a **common** gap. Here \(T\) is inverse temperature.
 
 **PROVED by hand at cutoff.** In [the continuous version](#experiment-cdlxxvii--a-local-wilson-derivative-on-each-side), independently add SU(2) heat noise for time \(s\) to every spatial link. The negative log derivative is exactly a sum of connected pairs of the **one-link Wilson action derivative** against its reflection. One must apply the same heat weight on both rows. Equation (3004) uses a single ordinary row at time \(t\) to choose the external fields. For spatial side \(2t\) the sufficient threshold from (2044) is an integrated mean of \(0.032/(24t^3)\) per link. I can remove the [low-noise](#experiment-cdlxxviii--noise-on-every-link-at-once) and [high-noise](#experiment-cdlxxix--subtract-the-flat-plaquette-before-estimating-noise) ends under a thermal bound. I have no such estimate through the middle. No assertion about the continuum enters the integral identity itself.
 
+**PROVED by hand at cutoff, my preferred variant.** [Move the cut halfway across one time step](#experiment-cdlxxxvii--put-the-observation-halfway-across-a-time-step). Choose a fresh gauge and add each spatial link on one row to its partner on the next, transported back along the intervening time links. Observe that sum in independent Gaussian noise. At precision \(\beta\) this is an *exact* cut of the Wilson law. In a single periodic box of time \(t\), spatial side \(2t\), ask how much knowing an opposite cut changes the best estimate of **one** link sum, given the noisy interface. If the mean squared change integrated in precision from zero to \(\beta\) is at most
+\[
+                       \frac{0.064}{24t^3},
+\]
+the box passes (2036). Equation (3070) even accounts exactly for the total using two independent boundary values, with the sharper threshold in (3072). Neither statement needs the October or the thermal inputs. I cannot prove the integral is that small. The [step to physical lengths](#cdlxxxiv4--both-ends-on-the-same-wilson-law) needs the additional comparison assumptions.
+
+**PROVED conditionally by hand, unreviewed.** How much of this price can occur when the first reading is very weak? Even observing every link of a thin slab at a fixed sufficiently weak strength costs a vanishing amount in the limit. The [proof](#experiment-cdlxxxv--what-one-can-pay-for-a-fixed-weak-observation) subtracts each short cluster's value at a flat field. Its linear term vanishes by gauge invariance. The initial Wilson penalty pays for every flag in the exceptional regions. It then takes a [second estimate on the very same integrals](#experiment-cdlxxxvi--a-second-estimate-for-the-same-one-step-integrals) to propagate the resulting small factor per site. This requires a **new choice** in the unrefereed construction. On that choice (3062) leaves strengths between a fixed \(a_0>0\) and \(114\beta\) for a slab. Equation (3078) removes a bounded *stopped* initial reading for the Gaussian cut. I have no such result for an arbitrary previously chosen trajectory or for a deterministic fixed initial Gaussian precision.
+
 ### A test on two ordinary samples
 
 **PROVED conditionally by hand, unreviewed.** In the matched SU(2) comparison take a spatial cube of side \(R\) and a time circle of length \(T\le R/2\). If there is no common gap, two opposite raw spatial rows from the **same periodic sample** must be distinguishable from a pair of independent rows with sum of errors at most
@@ -53704,4 +53712,544 @@ Indeed (3051) gives (2036) with \(n\) there equal to \(t\). Choose \(T=2000\max(
 'R2456.Capture.retained' does not depend on any axioms
 ```
 
-RESULT: Conditional positive slab test (3051)–(3052) for the original SU(2) fold. Proved the endpoint bounds, including uniform screening at strong observation. The integrated connected signal in between has not been bounded by 0.032 with slack. No Clay solution.
+
+
+## Experiment CDLXXXV · What one can pay for a fixed weak observation
+
+**ARGUED.** The power \(129\) in (3051) is a cost of estimating an insertion on *every* configuration by the same number. At weak coupling the entire short loop is nearly flat on a good region. Use that gain before the first blocking. On a bad region one has to pay once for every touched flag, even for an arbitrarily thick collection of observations. There is room in the **initial** Wilson weight to pay for this. The other large loss is a price for differentiation of an arbitrary bounded mark. I separate these two problems.
+
+### CDLXXXV.1 · Recover the actual initial weight
+
+**PROVED by hand on the campaign of CDLXXXIII.** Use \(P=H_N\), \(B=\lceil(\log P)^2\rceil\), \(\sigma=\sigma_N\), \(M=\exp((\log\log P)^2)\), threshold \(b=P^{-1/2}M\) in the construction's chord units (`YM/RG/History.lean` 79–85, 141–156). By (795), (1086), \(e^\sigma=P^{o(1)}\). Denote the initial unmarked profile in (3028) by \(K(p)\), \(p=(S,I)\) with inventory \(I\). For every fixed \(A,c_0,c_1>0\),
+\[
+ \sup_x\sum_{p:x\in S}e^{(\sigma+c_0)c_{P_N}(S)+c_1|I|}
+                              \|K(p)\|_\infty
+                        \le P^{-A}                                 \tag{3053}
+\]
+eventually. Here \(P_N\) in the subscript denotes the actual RG budget. The threshold, the chord of the construction and the quaternion distance on \(\mathrm{SU}(2)\) are in fixed conventions. In the local comparison below a fixed constant between the two distances is immaterial. At the identity both have injective nondegenerate tangent embeddings, and compactness handles the complement of a small neighborhood.
+
+**Proof, identification.** The bare density alone does not specify a profile. In particular one cannot infer (3053) from a Wilson marginal on the bad event. Retain the `Campaign` in `YM/FullVolume/Stage/Crests.lean` 20–27, 35–36. Use its `center` and `gains` in `YM/FullVolume/Gain/Motion.lean` 54–60, 68–74, 82. Thus the top representation on the chosen trail **equals** `Tent.launch` at its own \(\beta\in[P/2,2P]\). The weaker condition `PeriodFuture` with arbitrary permissions would not show this. Use `YM/FullVolume/Rise/Lemon.lean` 21–33, with `Clever` and `Lead` in that `Plato`. It gives `Allows`, in particular `Decent`, and `Planned.Port.card` with the ingredients for this very \(\beta\). By `YM/Planned/RECIPE_STARTUP_PORT/Layout.lean` 27–28, 52–71 the pipes and tap there are exactly `Start.dictionary` and `Start.payload`. Use `ingredients.address` with `Start.enumeration` as in `YM/Further/ITERATION_RECIPE_PRODUCER/Oven.lean` 76–81, now with the equality just proved. The address change preserves every support, inventory and forced **function**, and all other forced functions are zero (`YM/Progress/DIRECTED_RECIPE/Padding.lean` 131–139). We use no converse about eligibility of the extra codes.
+
+**Proof, counting.** Abbreviate `YM/Extra/WILSON_STARTUP/Foo.lean` by `WS/Foo`. By `WS/Labels` 59–79 and `YM/Ovens/Coffee.lean` 46–58, 68–78, a nonzero fused entry contains no logarithmic label, since such a factor is \(\exp(0)-1\). Its forced labels are pairwise disjoint in support and the family is connected for overlap, so it is a singleton. For each inventory \(I\) its support must be the union of the \(2B\)-balls about that inventory and these balls must be intersection-connected. There is at most one nonzero entry, since the name is prescribed and the copy must be the fixed one. On a nonzero value all inventory vertices are flagged. Use `WS/Packets` 79–113 and `WS/Channels` 66–67. With \(k=|I|\ge1\) the bound on the entry is
+\[
+               \exp(-\beta\,k\,{\rm share}\ b^2/16)
+                       \le \exp(-c M^2 k)
+\]
+for a fixed \(c>0\). The connected cover number is at most \(Ck\) by covering each pad as in `WS/Funds` 54–66. The covering unions are connected because they contain the original overlapping pads. For a site \(x\) in their original support there are at most \(C(1+B)^4\) choices of a first inventory point within \(2B\) of it. The others are recovered from a doubled spanning tree walk of the inventory with each step of length at most \(4B\), hence at most \([C(1+B)^4]^{2k}\) walks. This uses upper bounds, so wrapping is harmless. Summing over \(k\) proves (3053), since \(M^2/\log P\to\infty\). In particular each nonzero box contains the whole pad around each of its flags.
+
+### CDLXXXV.2 · Insert smooth sources of a fixed small size
+
+**PROVED conditionally by hand.** On the observed link graph of one or both slabs in (3051), use arbitrary one-link multipliers \(1+u_e(x)\) with
+\[
+                    \max_e\|u_e\|_{C^2}\le \rho                     \tag{3054}
+\]
+for sufficiently small constant \(\rho>0\), independent of \(P,n\). Take the norm in fixed unit tangent frames including the zeroth derivative. They may be complex. Gauge-average as in CDLXXXIII.5. It is unnecessary for the factors to have unit Haar mass in this argument. As before \(D_\Gamma\) is the actual endpoint set of a connected nonempty selection of \(d_\Gamma\) links, and \(f_\Gamma\) its averaged product of the \(u_e\). Use the two labels per component in (3035) and impose the exclusion by \(D_\Gamma\) only **at the end**.
+
+Then (3035) at the top is exactly obtained, by substitution, from a scalar exponential times an array containing **only independent bounded marks**. Each mark has an anchor among the original endpoints and a history of total length \(\ell\ge\) the sum of the original lengths in it. At any anchor the following estimate holds for their bounded sizes in (3029),
+\[
+               \sum e^{\ell/4}a_{\rm bounded}
+                          \le P^{-1+o(1)}.                         \tag{3055}
+\]
+The separate scalar logarithm is a sum of single-component terms with
+\(\sup_x\sum_{D_\Gamma\ni x} e^{2d_\Gamma/8}|c_\Gamma|\le C\rho\).
+In particular this logarithm does not connect the two slabs.
+
+**Proof.** Price each half variable of \(\Gamma\) at \(e^{16d_\Gamma}\). Call \(d=d_\Gamma\le\lfloor\log P\rfloor\) short. For these components extract \(c_\Gamma=f_\Gamma(1)\) exactly. It satisfies the stated bound by the doubled edge walk count \(8^{2d}\) in four dimensions, with the constant uniform for small \(\rho\). Put \(U_\Gamma\) equal to the max-distance cube of radius \(d\) about a chosen endpoint. It contains the whole component and is inside one \(B\)-ball. Use the enlarged cube to read health, including unobserved directions.
+
+On the healthy part of this cube,
+\[
+     |f_\Gamma(X)-c_\Gamma|
+                   \le C d^6(C\rho)^d b^2.                         \tag{3056}
+\]
+Indeed choose the gauge at its vertices by following ordered coordinate paths out from its center. For any edge in the cube, the two paths with the edge appended on one side differ by swapping a unit step past at most \(4d\) other steps, and by cancellations. Every swap uses one elementary face in the cube. This is true for either sign in each coordinate and the paths stay inside by changing just the order of the final coordinate segments. The resulting link differs from the identity by at most \(C d^2 b\) by the triangle inequality and left and right invariance. The coarser \(d^2\) bound suffices. The first derivative of the averaged function at the identity in **each link** is zero, since it is an invariant linear functional under the common adjoint action and the Lie algebra is simple nonabelian. On the product geodesic from identity to the gauged configuration the second derivative is bounded by \(C d^2(C\rho)^d\) times the square of the maximum speed. Differentiate the factors before the Haar average, using that gauge actions are isometries and the group is compact. This proves (3056). The healthy part of \(\xi_\Gamma(f_\Gamma-c_\Gamma)\) goes in the exponential with this support. At exponent \(\sigma+4\) the site price (3030) is at most \(P^{-1+o(1)}\), since there are at most \(C(1+d)^4 8^{2d}\) choices with \(U_\Gamma\ni x\). Here and below \(\rho\) is chosen small enough to absorb each fixed exponential in \(d\).
+
+On the bad part, multiply **each** original profile \(K(S,I)\) by
+\[
+       \exp\Big(\sum_{\Gamma\ {\rm short}:\ I\cap U_\Gamma\ne\varnothing,\
+                           U_\Gamma\subset S}
+                          \xi_\Gamma(f_\Gamma-c_\Gamma)\Big).
+\]
+In every nonzero term of the disjoint exact cover, each bad \(U_\Gamma\) is assigned to exactly one such box, by (3053)'s support property and \({\rm diam}\,U_\Gamma\le2B\). A healthy one is assigned to none. This is the simultaneous version of `WS/Cylinder` 20–33. A zero term remains zero. Thus the multiplier is exact. All local data used in the profile are available on its support. The price of the exponential is bounded by \(e^{C|I|}\) by the preceding count at each inventory vertex, using just \(\|f_\Gamma-c_\Gamma\|_\infty\le 2\rho^d\). Equation (3053) now gives price at most \(P^{-A}\) for every fixed \(A\), even at exponent \(\sigma+4\). There is no small exceptional probability multiplied by the number of sites.
+
+For \(d>\lfloor\log P\rfloor\) use \(f_\Gamma\) itself, with the actual endpoint support and no flat subtraction. The connected cover number is at most \(1+2d/B\), by spacing centers every \(B\) steps on the doubled walk. Thus the price at \(\sigma+4\) is at most
+\[
+     e^{\sigma+4}\sum_{d>\lfloor\log P\rfloor}
+         \left(64 e^{32}\rho\, e^{2(\sigma+4)/B}\right)^d
+                        \le P^{-10}
+\]
+for sufficiently small \(\rho\). Split into a healthy exponential and bad attachments as for (3035). Apply `MP/Vale` 39–70 to the **already decorated** profile above and just these long bad attachments. The condition for `branch` holds since \((2B+1)^4(P^{-10}+P^{-10})\le3\) eventually. It yields (3030) of size at most \(P^{-9}\) at \(\sigma+1\). The quiet part is exactly the old unmarked profile, by the same component identity as before.
+
+Finally use (3036) **before the first step**, at level \(N\), on every nonquiet monomial in each array, including the healthy exponential entries. Replace each by a new independent bounded mark. Its size includes the full \(e^{\sigma c_{P_N}}\), and the length surcharge is paid by the extra unit of exponent just retained. Anchor at the chosen endpoint of one of its constituent labels, which is in the support. All original leaf endpoints are within the diameter of this support, since its members include the endpoints even for a bad short component. The coefficient prices cover \(e^{\sum d_j/4}\) for the constituent half labels. This proves (3055) including the two real components, and substitution of the child products proves the exact assertion. Simply using a bound at \(\sigma-4\) before this early replacement would have left a deficit in cover exponent.
+
+
+
+## Experiment CDLXXXVI · A second estimate for the same one-step integrals
+
+**ARGUED.** The cost \(H\) in the second line of (3029) is fatal for (3055). One can ask for a weaker power of smallness of the **optional activities** in the one-step expansion. This increases the radius available to test marked terms. It would be wrong to change the accuracy requirement in the entire construction. The unmarked terms are used in the tuning and the rigid estimates on the regular insertions. I use a second estimate with the unmarked terms held fixed.
+
+### CDLXXXVI.1 · Selection before any cutoff or period
+
+**PROVED conditionally by hand.** One can select a run with the inputs of CDLXXXIII and all original purchases in `O/IndependentConstructionRun` 14–28, and with the following additional numerical conditions. This assertion concerns a **new choice of run**, and uses the quantifiers of the unrefereed construction. I have no assertion that the old choice of `fundedRun` has these extra properties.
+
+For a step \(i+1\to i\) write \(j=J_{i+1}, k=J_i\), \(x=H_i,\ L=L_i,\ H=H_{i+1}=\mathrm{betaF}(G,x,L)\). Let \(Q\) and \(E\) be the original target and expense for this stage pair, \(W,\mu,C,o\) the register data, \(h\) the stage \(k\) profile. Use a prime to change **only**
+\[
+            Q'.{\rm rate}=-1/128,\qquad
+            E'.{\rm wanting}=-1/256.                              \tag{3057}
+\]
+Here \(E'\) is formed over the primed target with the same degrees, earn, one and two. Abbreviate `YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Foo.lean` by `E6/Foo`. This gives legal data by `E6/OptionCost` 62–76 and `E6/IssuePlan` 34–45. We can have, on all actual steps,
+* `amnesty` of `Repeat/Mallow/Eco` 23–25 with \(Q',E',L,W,o,\mu,x,h.{\rm order},h.{\rm power}\), and `Buy` of `E6/OptionCost` 86–100 with \(Q',L,\mu,C,x\) for all \(\beta\ge H/2\);
+* `shipPrice` of `MP/Permit` 35–36 with \(Q',L,x\), occupancy \(L^4\), cost \(H^{-1/64}\);
+* the inequality on `MP/North/Freckles` 58 with \(d=3,\ Q'\) in the inverse goal, right side \(H^{1/64}\);
+* \({\rm straw}\le H^{-1}\) in the notation of (3032).
+
+**Proof.** Use `YM/Integration/NativePreselectedPostnumericPeriodRun.lean` 49–96 in place of its corollary 99–114, in line 21 of `O/IndependentConstructionRun`. Keep all original arguments, obtaining the extra property on the **actual factor** at line 56 of that selection theorem. We must prove `AllPrices` of `YM/Integration/NativeSelection/FundedPredictionSupply.lean` 13–14 for our prediction. Take as prediction the above purchasing conditions for all stage transitions at all \(x\) above the resulting `betaEntry` for stage \(j\), and \(Q.{\rm rate}<-7/16\). Conditions can refer to the actual factor's sheet, rolls, targets, expenses and register by `YM/Integration/NativeSelection/FundedCompanySelection.lean` 22–42. In those quantifiers \(E.{\rm wanting}=-7/16\) gives the last inequality by `reach`.
+
+First choose the extra floor at \(j\) by `Repeat/Mallow/Eco` 27–35 (`adopter`, then `fromMax` as there) for the primed targets and expenses. Both are already known, before the rolls are chosen. This gives the first amnesty request eventually in \(x\) for each later \(L,W,o,\mu\) with \(W,\mu>0\). In particular the cost exponent `earn` here is **the old one**. Now the rolls and register have been given. For each fixed stage pair the constants are fixed with \(W,\mu>0,\ C\ge0\) by `Repeat/Rent` 26–29 and `E6/IssuePlan` 89–94. Thus `pay_for` gives the second request in the first bullet. For the shipping inequality, `Repeat/Daisy/Solvent` 23–24 gives ribbon \(H^{-1/128}\exp(Q.{\rm relative}\,{\rm preCost}(Q.{\rm halo}+5))\). After division by this, the left side tends to zero since \({\rm siteFactor}(\mathrm{radiusB}(x))\) is polylogarithmic in \(H\). In the third bullet `coinFee` and `host` are fixed, and `volt` is bounded by a fixed power of \(1+\log H\) by `Repeat/Graces/Aspire` 21–27, `Repeat/Mercury/Assure` 23 and the shift in `Repeat/Daisy/Sparks` 54. Thus the expression on the left is \(O((1+\log H)^C H^{1/128})\) with a possibly different fixed exponent \(C\). For the fourth request use `Repeat/Mallow/Eco` 52–53, `Repeat/Mallow/Stove` 20 and `MP/Revenue` 50–52, where the monitor exponential beats this power on each stage pair.
+
+Take the conjunction of these eventual predicates with \(H\ge2\) and use `collect_upper` and `eventually_transitions` on the incoming delays exactly as in `MP/Tray` 38–55. Increasing `betaEntry` is permitted before the levels are chosen and the new inequalities persist for every larger delay. This proves `Prepaid` in the indicated order. On the actual levels use `A.B.valid.pays` and `step_paid` as at `MP/North/Morsel` 82, and the identity for \(H\) as at `MP/North/Freckles` 73. This proves the selection claim. The actual setup has \(C\) at exactly the indicated register entry by `Repeat/Opera` 44, `Repeat/Roof/Moment` 30 and `Repeat/Mallow/Seminal` 42. No increase depending on the chosen trajectory is needed.
+
+### CDLXXXVI.2 · Why it is the same integral
+
+**PROVED conditionally.** At the actual fine input \(R\) let \(Y\) be the witness `houseS` of the class `Cash`. There is also a \(Y'\) of this class for \(Q'\) with the same numerical data \({\rm alarms},v,w\). Indeed:
+
+* The original band gives \(R.\beta\ge H/2\). The geometric and analytic inputs in `E6/Issue` 51–71 and the intake are unchanged. Use the new `Buy` for `acquired`, with the step length equality as on `MP/Garden` 41–43.
+* In `YM/Push/ABSOLUTE_SUMS/Buy.lean` 31–43 and `E6/OptionCost` 78–84, only the optional and root bounds in the quotation change. In particular the cap, spend, gain, mark and packet ratio are unchanged. All quotes in `E6/Batch` 82–97 and the last clause of `E6/Issue` 73–88 thus hold with the original data. In the sales inequalities raise the old goal to \(H^{-1/128}\) by `E6/Weights` 27–35. This verifies all the fields of \(Y'\).
+
+Under the identity on molecule labels the sets of thin and thick molecules, cluster and chapter indices, flags, supports and overlap relations agree. Indeed the supports use only the halo, geometry and intake (`E6/SalesRoot` 28–31, `E6/Colony` 26–41, `E6/Powder` 27–36). The unmarked entries use the same coat, chart, tube and field. For one mark, the functions `matin`, principal test `prince`, and support `locus` agree by `Repeat/Daisy/Rhyme` 24–31 and `Repeat/Daisy/Rising` 50–62. For simultaneous switches the formula `MP/Palette` 33–46 for `color` uses the same \({\rm lotus}\) with exactly \(T,x,\chi,o.K,W,o.a,Q.{\rm table},Q.{\rm halo}\). Thus also the cluster products, sums before exponentiation and forced entries agree **as functions of the switches**. Numerical majorants such as `tune` in `MP/Wreath` 69–84 can of course differ. Keep all original addresses in passing from a chapter to an output code. These observations do not assert that running the algorithm again with arbitrary new choices would return the same integrals.
+
+
+
+### CDLXXXVI.3 · An improved step
+
+**PROVED conditionally by hand, extended from the cited proofs.** On this selection, on sufficiently late steps in the sense of (3029), use
+\[
+ \begin{gathered}
+  |c|+a'\le C L^{-3} H^{1/64}a\quad\text{for a bounded mark},\\
+  \sup_x\sum_{o_j=x} w_j a_j\le H^{-1/32}
+       \quad\Longrightarrow\quad
+                  \text{the conclusion of (3032)}                 \tag{3058}
+ \end{gathered}
+\]
+for singleton-only inputs. The stronger bound \(C L^{-3-2/5}a\) on regular inputs is retained. The output-tale costs in (3029) change in exactly the same way as the bounded mark estimate.
+
+**Proof, one mark.** Use the original proof of (3029) through `MP/North/Morsel` 81–82, including the change of anchor. On 83–85 take the primed amnesty of (3057) on \(Y'\) and apply `MP/North/Shawl` 37–64 to the same two leaves. The amnesty supplies `Bikes`, `Captain` and `Herd` there. The earned exponent is the original one, so line 84 still supplies its lower bound. This application of `shelves` gives a bound on the principal contribution with \(Q'.{\rm goal}\) in the denominator. It concerns exactly the same functions at exactly the same supports by CDLXXXVI.2. Use this estimate on 86–90, with the original `suppliesLeaf` and `coinFee` for everything else, and the new bound in the third bullet on 91. This achieves \(H^{1/64}\) in place of \(H\) in the coupon. The sums and unscaling are unchanged. In particular no improvement to the forcings or the regular singletons has been assumed.
+
+**Proof, simultaneous offer.** Repeat CDLXXXIII.3. By (1086), both site factors and \(L\) are \(H^{o(1)}\) on this tail. Hence the constant \(T\) in part 1 of that proof is at most \(H^{-1/32+o(1)}\) and \(T+e^T T\le H^{-1/64}\). For part 2 of that proof use `MP/Permit` 35–82 as before with the auxiliary occupations \(L^4\), now with the second shipping estimate and \(Y'\). The hypotheses on the exp, relative, halo, support and \(B\)'s are identical. The result is `Plot` for \(Y'\). Take the primed amnesty at the very same step for the new `Bikes` and `Captain`.
+
+Here are details on using that pair of hypotheses inside `MP/Tanger` 78–91. They matter because the quiet forced code and the responses of the original singletons are **prescribed**.
+
+1. For the switched list \(M\), fees \(r_A\), use the primed data for `Palette.field`, `sizes`, `assembled` and the estimates on the unfused marked terms (`MP/Garden` 37–79 and `MP/Steps` 43–61). These estimates include absolute summability for every actual switch \(0\le t\le1\) and subset of the list. Use the same molecule sets and functions as in CDLXXXVI.2. Keep the original `Refrain.visa`, `read` and base witness. To see this explicitly, `MP/Steps` 68–86 defines `shootK` by placing the function `smilesMill` at those addresses. It has the original value at zero and is a lawful forced entry by the same proof, which uses no `Plot` or `Bikes` there. For `ready`, lines 90–98, place the primed upper bounds `bold` at the **old** addresses, zero elsewhere. The proof uses only `fairs`, `bright` for the primed data, the old address injection and equality of the old address support with the same library support. This gives the stated switch and site bounds for those codes. Similarly on lines 100 ff. push the absolute sum of `assembled` forward by the **old** maps on finite sets. The identities about admitted families, inventories and the gas use the old `present` and the unchanged functions. Thus the equality of `chorus` with the pushed integral still holds. No comparison between two possible choices of injections is needed.
+2. In `MP/Signed` 62–94 and `MP/Pep` 62–85 this gives the two costs for the same code before the last fusions, with
+\[
+        z_0=e^{-Q'.{\rm mark}}\,(2\,{\rm pledgeQ}')
+                           \le e^{-Q.{\rm mark}} .
+\]
+Indeed the mark is unchanged and `Bikes.gains` gives \(2\,{\rm pledgeQ}'\le1\). The upper bounds for the unmarked functions in `fanning` and `fan2` are unchanged. In particular the \(H^{-1/8}\) estimate on `p3` in `MP/Pep` 85 is still available with the indicated fixed halo factor there. Use the **original** `Arrives` and `Pungent` on \(z_0\) with these unmarked bounds, followed by their second fusion bounds on `stems` and the unmarked final logarithms (`MP/Signed` 86–109, `MP/Paprika` 63–87, `MP/Tray` 34–37). This yields both `crowd` and `crowd2` with the same `straw`. The identities of the original fusions still follow by `Motion.winter` in `MP/Echo` 62–68 with these bounds.
+3. Thus in `MP/Echo` 74–102 use the primed `assembled` and the preceding equality after the old relabeling. At zero the `homesteadPool` is the original unmarked one. On line 101 use the original `cone`, with its original captain. This gives the exact `valueP`. We now have `Usable` of `MP/Record` 22–32 for \(Y'\) with the **original** `pupilK`. Indeed use `MP/Stage` 79–88 with the primed bounds for `lace` and the exponential cost. The gas payment and equality are just proved and the support assertion `listens`, lines 63–72, is independent of the new majorants. The first switch coefficient at each original code is still the old hinge by `MP/Mirrored` 72–78. In particular use `MP/Shaded` 31–54 with the primed usable witness but the original door, soundness, hinge and second gas bound. The resulting `Canopy` no longer records \(Y'\). The weakening of the exponential bounds in `MP/Tanger` 87–91 uses only `earn`, the new `allow` and `gains`, and the new `Palette.field` inequalities. This gives the original exponent \(\sigma_E+1/2\) with cost one, and the forced exponent \(\sigma_E+1\) with cost `straw`.
+
+Finally the sum of output fees per parent is at most
+\(C L^4 H^{1/64}H^{-1/32}=H^{-1/64+o(1)}\)
+by the first part of (3058), allowing the unneeded factors of \(L\) for simplicity. Use this new sum times \({\rm siteFactor}(B_E)\) for the response array in part 3 of CDLXXXIII.3. Together with \({\rm straw}\le H^{-1}\) its total \(v\) still satisfies \((2B_E+1)^4v\le1/2,\ e^v-1\le1\) on the tail. These are the only smallness conditions used in `MP/Close` 49–63 after inserting the aggregate bound in `branch` on line 58. Reversal, the identity of the first profiles and closing proceed as before. This proves (3058).
+
+
+
+### CDLXXXVI.4 · A whole weak slab can be removed at a fixed strength
+
+**PROVED conditionally on this selection and the hand extensions above.** For two slabs as in (3051), of half-width at most \(P^{17/16}\), allow arbitrary one-link factors satisfying (3054). Write \(B_1,B_2\) for their two products. For each \(0<\gamma<2/5\) at fixed \(p\), (3034) holds **uniformly** over the choices, with nonvanishing of all three expectations. In particular there exist \(a_0>0,\ s_0<\infty\) independent of \(p,N\) for which this applies to arbitrary external fields of the type (3048) at strengths in \([0,a_0]\), or heat observations of times at least \(s_0\), varying link by link. 
+
+**Proof.** Choose \(1/3\le\lambda<2/5\) with \(\gamma<\lambda\). Use the preparation of (3055), then (3058), (3036) at each step, with the following estimates. Define
+\[
+       A_i=\sup_x\sum_{o_j=x}e^{\ell_j/4}
+              (a_{j,\rm regular}+P^{1/32}a_{j,\rm bounded}).
+\]
+At level \(N\) the bound is \(P^{-31/32+o(1)}\). At step \(i+1\to i\) for \(0<A_{i+1}\le P^{-1/4}\) use
+\[
+                   w_j=e^{\ell_j/4}P^{-1/32}/A_{i+1}.
+\]
+Then (3058) applies because \(H_{i+1}\le P\). With the \(P^{1/32}\) factor included, newly produced bounded marks cost at most
+\[
+                        4P^{3/32} A_{i+1}^2                         \tag{3059}
+\]
+per anchor by (3032) and \(|S|\ge2\). When all incoming sizes vanish, keep no marks.
+
+Let \(r\) bound the two half-widths. At a given parent there are at most \(2 L_i^3 v_i\) possible occupied sites where \(v_i=L_i\) if \(D_{i+1}\le 2r\), and \(v_i=1\) otherwise. Indeed the repeated odd block rounding is direct rounding on a block of side the product. This follows in one coordinate by adjoining intervals of consecutive residues about the centers, then by products. The centers of the two observed slabs at 0 and half the period are embedded on every grid since each \(D_i\) is odd and the full side is even. Once \(D_{i+1}>2r\) each slab therefore contributes just one image row. The anchor of a new mark is always on the parent image of a participating site.
+
+By the singleton estimates the retained costs plus the weighted scalar extractions cost at most
+\[
+           2C v_i(L_i^{-2/5}+P^{-1/64}) A_{i+1}.
+\]
+Take \(m_0\) sufficiently late. The first term uses a strictly smaller power of \(L_i\) than \(L_i^{-\lambda}\). By (1086), \(\max_{m_0\le i<N} L_i=P^{o(1)}\) as \(N\) increases, by splitting off finitely many \(i\)'s for each exponent. Thus the second term and (3059) are absorbed too. With \(C_i\) the scalar cost at this step,
+\[
+ \begin{split}
+      A_i+C_i&\le v_i L_i^{-\lambda}A_{i+1}\\
+        &\le P^{-31/32+o(1)}
+              D_i^{-\lambda}\min(D_i,P^{17/16+o(1)}).
+ \end{split}                                                       \tag{3060}
+\]
+Indeed the product of the \(v_i\)'s stops at the first block size greater than \(2r\), with at most one block ratio of overshoot. For the bound with \(r=0\) take the product empty. The maximum on the right is at most \(P^{-31/32+(17/16)(1-1/3)+o(1)}=P^{-25/96+o(1)}\), less than \(P^{-1/4}\) eventually. This closes the induction.
+
+For localization the \(P\) in (3041) can be replaced by \(U=C(1+\log^2 P)\) by `YM/RG/History.lean` 82. The initial length now includes its initial cover cost, and initial supports include all leaf endpoints as shown in CDLXXXV.2. For each original vertex and length \(l\) there are at most \(C(1+Ul)^4\) possible anchors per level, hence the total weighted charge of subsequent scalar extractions at this vertex is \(o(1)\). Indeed \(\sum_i C_i\le P^{-25/96+o(1)}\) by summing the increasing and decreasing geometric sides of (3060). The terminal linear and nonlinear costs still obey (3039)–(3040). For mixed terms use the last bounded-mark creation as in (3042). There were no mixed terms at preparation. From (3060), \(A_i\le P^{3/32+o(1)}D_i^{-\lambda}\). Thus (3059) is at most \(P^{9/32+o(1)}D_i^{-2\lambda}\) per site. The subsequent individual singleton charges are again contractions. This gives total mixed cost at \(e^{l/8}\) at most
+\[
+ C_{p,m_0}P^{9/32+o(1)} n^{-2\lambda}
+  \left(1+\sum_{m_0\le i<N}(n/D_i)^{4+2\lambda}
+                                e^{-c_p n/(U D_i)}\right)
+                           \le n^{-2\lambda+o(1)}.                  \tag{3061}
+\]
+Here the series costs at most a fixed power of \(U\) by geometric growth, and \(P\asymp\log n\). In the vertex logarithm (3043) the first bound becomes \(C\rho+o(1)\) because of the flat scalar terms. Choose \(\rho\) small enough that this is at most \(1-e^{-1/8}\) eventually. The deletion proof of (3043) applies unchanged. This proves the assertion. The fixed strength for the exponential follows from its smooth dependence at zero on the compact group. For heat one can differentiate the character expansion twice with uniform convergence for \(s\ge1\) by the polynomial derivative bounds there, giving \(O(e^{-3s})\) in (3054). More explicitly the degree \(m\) representation on symmetric tensors of \(\mathbb C^2\) has infinitesimal norm at most \(m\) in unit frames, by the sum over its tensor factors. The character derivative of order two is thus bounded by \((m+1)m^2\) up to an absolute factor. This suffices for the convergent heat series.
+
+**PROVED consequence.** On the new run, with \(r=\lceil16\log_2 t\rceil\), the following strengthens (3051),
+\[
+     \boxed{\qquad
+       h(A)\le
+         2\int_{a_0}^{114\beta}\sum_{e\in C_r} I_e(a)\,da
+                         +O_{p,\gamma}(n^{-2\gamma}) .
+           \qquad}                                                  \tag{3062}
+\]
+Use the last assertion at \(a_0\), integrate the diagonal square root, then use (3048)–(3049). The larger allowance \(P^{17/16}\) includes the indicated \(r\) for every fixed \(p\). As in (3051) the reverse inequality up to the same error holds under the thermal bound there. The sufficient condition (3052) can thus start at the **constant** \(a_0\), provided the additional comparison inputs there apply on this choice. This does not by itself raise the lower endpoint for an arbitrarily specified different lattice sequence.
+
+**ARGUED.** It would be a mistake to conclude from the small price of a fixed weak link observation that the unobserved theory is already massive. Even for a massless theory it is possible that a dilute set of microscopic signals per wavelength contains virtually no information about the physical polarization. Here gauge averaging made the first short signals quadratic in the field fluctuations, and the cap-three calculation explicitly removed the unit. The proof is silent about strong observation, where the external field can fix relative frames over large distances.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Integer comparisons of cover, charge and exponent margins in (3053)–(3062). The step extensions and iteration are hand arguments. Files `scratch/AuxBudget.lean` and `scratch/AuxBudget.log`. The remote and local SHA-256 agreed. Preflight reported 65% free and load averages 2.87 2.58 2.45. Command `~/.elan/bin/lean -j1 -M 4000 AuxBudget.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.AuxBudget.attachments' does not depend on any axioms
+'R2456.AuxBudget.changePrice' does not depend on any axioms
+'R2456.AuxBudget.slabCosts' does not depend on any axioms
+```
+
+
+
+## Experiment CDLXXXVII · Put the observation halfway across a time step
+
+**ARGUED.** The Gaussian factorization dismissed for a particular purpose at the start of CDLXXXIV has another use. The right hidden variable for it consists of **two** adjacent rows and their joining temporal links. At its full precision the observed Gaussian field is itself an exact cut. This gives the whole fold on **one** interface, including the end where the independent single-row heat argument had failed. There is also a version entirely on the **short** circle.
+
+### CDLXXXVII.1 · The exact midpoint
+
+**PROVED at finite cutoff.** Use the notation of I.1 and take \(\beta>0\). For spatial rows \(x,y\) let \(x^g,y^k\) be their independent vertex gauge transforms before putting in the time action. Write \(d\Gamma_\beta\) for independent four-real-coordinate centered Gaussians with covariance \(\beta I\) on each of the \(M\) spatial links, and \(b(x)\) for the square root of the spatial row Boltzmann weight. Define an operator \(D:L^2(\Gamma_\beta)\to L^2(dx)\) with positive kernel
+\[
+          D(x,z)=c_\beta b(x)\int dg\,\exp\Big(\sum_e z_e\cdot x_e^g\Big).
+                                                                     \tag{3063}
+\]
+The scalar \(c_\beta\) includes the vacuum normalization. Indeed write the original vacuum-normalized kernel as
+\(c b(x)b(y)\int dh\,\exp(\beta\sum_e x_e\cdot y_e^h)\),
+absorbing link-independent weights into \(c\). Gaussian integration of two copies of (3063) gives exactly this with \(c_\beta^2 e^{M\beta}=c\), by simultaneous gauge invariance and the change from \(g,k\) to \(g,h\) with \(y^k=(y^h)^g\). In particular
+\[
+        P=DD^*,\qquad P_* =D^*D,\qquad
+                       {\rm Tr}\,P_*^j=N_j,\quad j\ge1.             \tag{3064}
+\]
+These are Hilbert–Schmidt factors by the Gaussian exponential moment. The nonzero eigenvalues with multiplicity agree by applying \(D\) or \(D^*\) on positive eigenspaces. All cyclic kernel integrations can be done with nonnegative terms. The law on the new \(z\)'s is the ordinary periodic transfer law with \(P_*\). The original Wilson law on links is recovered on forgetting the new variables with \(h\) retained as the temporal links in the convention of I.1.
+
+In particular one can **sample a full new row** at any collection of distinct time interfaces. Given the original Wilson configuration choose independent Haar \(g\)'s at the spatial vertices at each such interface, use its actual \(h\), and measure
+\[
+    S_e=x_e^g+(y_e^h)^g,\qquad Z_e(u)=u S_e+W_e(u),
+                               \quad 0\le u\le\beta .              \tag{3065}
+\]
+Here \(W_e\) are independent standard Brownian motions in \(\mathbb R^4\), independent of the field and frames. At \(u=\beta\) this is exactly the required conditional Gaussian by completing the square. In particular \(|S_e|\le2\). Given \(Z(\beta)\), the past adds only independent ordinary Brownian bridges. This follows by the Gaussian conditional mean \(uZ_e(\beta)/\beta\) and covariance \((\min(u,v)-uv/\beta)I\), with no dependence on the drift. One must use the ordered pair of links in the *same* frame at both endpoints of each spatial link. Putting independent random frames on each edge would not give (3064).
+
+### CDLXXXVII.2 · One integral with no endpoint error
+
+**PROVED.** Observe (3065) and its opposite on the **ordinary** torus of time \(2t\), with \(t\ge4\) even. Reflect the two interfaces into one another by the reflection fixing the two midpoint rows a distance \(t/2\) from them. Include the changes of frame, or use the half-step kernel (3063) throughout. The reversed interface interchanges the two summands in \(S\), so it has precisely the reflected law. Use as reference the law of zero-drift paths. At equal observation times \(u\) the likelihood at one interface is
+\[
+           F_u(z,S)=\exp\left(\sum_e \big(z_e\cdot S_e
+                                    -\tfrac12 u|S_e|^2\big)\right),      \tag{3066}
+\]
+where both terms are summed over \(e\). Denote by \(\langle\,\cdot\,\rangle_{u,z}\) expectation on the two interfaces and the original law tilted by \(F_u(z,S)F_u(z,\theta S)\), with normalization. Define
+\[
+ \begin{split}
+     g_u(z)&=(\mathbb E_{2t} F_u(z,S)F_u(z,\theta S))^{1/2},
+                   \quad H_u=\mathbb E_{\Gamma_u}g_u,\\
+     C_e(u,z)&=\langle S_e\cdot\theta S_e\rangle_{u,z}
+                                   -|\langle S_e\rangle_{u,z}|^2 .
+ \end{split}
+\]
+Then \(0\le C_e\le4\) and
+\[
+ \boxed{\qquad
+       h(A)=\int_0^\beta
+                  \mathbb E_{g_u d\Gamma_u/H_u}\sum_e C_e(u,Z)\,du ,
+ \qquad
+       e^{-h(A)/2}
+         =\mathbb E_t \exp\!\left[-\tfrac12
+                   \int_0^\beta\sum_e C_e(u,Z(u))\,du\right] .
+       \qquad}                                                     \tag{3067}
+\]
+On the right use **one** actual time-\(t\) sample with (3065) for the external fields, evaluating the covariances in the indicated \(2t\) law. The interval is exactly \([0,\beta]\). There are no extra layers, no exceptional strength on a chosen link and no higher powers of \(\beta\) multiplying the integrand.
+
+**Proof.** Condition on the two fixed midpoint rows, collected as \(B\). The two arcs are independent given \(B\), by the alternating product \(D,D^*\), and have the same reflected conditional law. The law of the two hidden \(S\)'s at the measured interfaces is included in this disintegration by integrating their own midpoint Gaussians. Thus \(g_u\) is the wall \(L^2\) norm of \(r_u(z)=\mathbb E[F_u(z,S)\mid B]\). Under the wall law reweighted by \(r_u^2/g_u^2\), \(C_e\) is the variance of the conditional mean of \(S_e\), proving the asserted bounds. At \(u=\beta\) (2985) with \(P_*\) gives \(H_\beta=e^{h(A)/2}\) and \(g_\beta d\Gamma_\beta/H_\beta\) is precisely the **shorter** midpoint marginal. At zero \(H_0=1\).
+
+The likelihood satisfies \((\partial_u+\Delta_z/2)r_u=0\), hence
+\[
+        (\partial_u+\Delta_z/2)g_u=\tfrac12 g_u\sum_e C_e(u,z).
+\]
+Differentiate the Gaussian integral to obtain the first identity of (3067). For the second, along the zero-drift Gaussian path multiply \(g_u\) by \(\exp[-\tfrac12\int_0^u\sum C_e]\). The mean is constant by the same equation. For example expand the bounded potential exponential in an ordered integral, differentiate the upper time in the resulting series of Gaussian expectations, and cancel the term at the last insertion with the displayed equation. Gaussian convolution gives the generator \(\Delta/2\) between the fixed times. All derivatives used here have at most exponential growth in \(\sum |z_e|\) at this finite cutoff, from (3066), \(|S_e|\le2\) and the corresponding lower bound on \(g_u\). The series and its integrated differentiated terms are dominated by the exponential series for a bounded potential times a finite Gaussian exponential moment. Finally tilt by \(g_\beta/H_\beta\) and use the bridge assertion after (3065). This proves the second identity. Jensen gives a sufficient bound \(h(A)\le\mathbb E_t\int_0^\beta\sum C_e\). One can use different deterministic nondecreasing clocks per link, with \(du_e\) on the corresponding summand, by the identical argument.
+
+**PROVED, interpretation of the conditioning.** In the reweighted integral at this interface the original temporal interaction in the chosen frames is
+\[
+       (\beta-u)x_e^g\cdot(y_e^h)^g+
+           z_e\cdot x_e^g+z_e\cdot (y_e^h)^g-u                       \tag{3068}
+\]
+in log units, before integrating \(g,h\). At \(u=\beta\) the residual direct interaction vanishes. The independence of the two frame integrations then gives the exact cut. For \(u<\beta\) the residual is ferromagnetic in the two quaternion vectors at that link, even for atypical \(z\). This is not a global correlation inequality for the other Wilson interactions.
+
+
+
+### CDLXXXVII.3 · Use only conditional means on the short circle
+
+**PROVED at finite cutoff.** Here even the expectations needed inside the integrand use only the ordinary \(t\) experiment. Write \(A_0\) for the full opposite midpoint, a distance \(t/2\) away from (3065), with probability law \(\mu_*\) from \(P_*\). Draw \(a,b\) **independently** from that marginal. Define
+\[
+ \begin{split}
+      p_a(u,z)&=\mathbb E_t[F_u(z,S)\mid A_0=a],\\
+      m_{a,e}(u,z)&=\mathbb E_t[F_u(z,S)S_e\mid A_0=a]/p_a(u,z),\\
+      k_{ab}(u)&=\int\sqrt{p_a(u,z)p_b(u,z)}\,d\Gamma_u(z).
+ \end{split}                                                       \tag{3069}
+\]
+These are the conditional density of the reading, the ordinary updated mean of a local link sum, and the affinity of the two reading laws. All are defined without knowing any absolute partition function. In particular the density is against the **zero-drift** Gaussian, and \(p_a\) integrates to one. Then
+\[
+ \boxed{\quad
+  1-e^{-h(A)}
+     =\frac14\int_0^\beta\sum_e
+         \mathbb E_{a,b}\!\left[k_{ab}(u)
+           \int \sqrt{p_a p_b}\,|m_{a,e}-m_{b,e}|^2\,d\Gamma_u
+                           \right]du .
+           \quad}                                                  \tag{3070}
+\]
+The same external field must be used when testing both boundary values. There is no normalization by a small overlap in this formula.
+
+**Proof.** The two backward heat equations for \(p_a,p_b\) give
+\[
+  (\partial_u+\Delta/2)\sqrt{p_a p_b}
+       =-\tfrac18\sqrt{p_a p_b}\sum_e |m_{a,e}-m_{b,e}|^2
+\]
+by the logarithmic derivatives. Thus \(k_{ab}\) starts at one and decreases. At \(u=\beta\) there is an exact expression
+\[
+  p_a(\beta,z)=\frac{P_*^{t/2}(a,z)^2}{P_*^t(a,a)},\quad
+  k_{ab}(\beta)=
+        \frac{P_*^t(a,b)}{\sqrt{P_*^t(a,a)P_*^t(b,b)}} .
+\]
+Both use positivity of the actual kernels, and \(\mu_*(da)=P_*^t(a,a)d\Gamma_\beta(a)/N_t\). Hence \(\mathbb E_{a,b} k_{ab}(\beta)^2=N_{2t}/N_t^2\). Integrate the derivative of \(k_{ab}^2\) as for (3067), proving (3070).
+
+**PROVED, a simpler sufficient bound.** Let \(p=\int p_a\,d\mu_*(a)\), \(m_e=\nabla_{z_e}\log p\). Put
+\[
+          J(u)=\sum_e\mathbb E_t
+            |m_{A_0,e}(u,Z(u))-m_e(u,Z(u))|^2 .
+\]
+Then
+\[
+       \log N_t\le \tfrac12\int_0^\beta J(u)\,du,\qquad
+                 h(A)\le\int_0^\beta J(u)\,du .                   \tag{3071}
+\]
+Indeed \(I(A_0;Z(u))=\mathbb E_{\mu_*}\int p_a\log(p_a/p)d\Gamma_u\) has derivative \(J/2\) by the backward equations, or by applying the product rule to relative entropy and integrating. At the endpoint the affinity of the joint with the product is
+\(\langle\sqrt{\mu_*},P_*^{t/2}\sqrt{\mu_*}\rangle/\sqrt{N_t}\le1/\sqrt{N_t}\)
+using densities against \(\Gamma_\beta\). Jensen under the joint gives the reverse bound \(e^{-I/2}\). Use \(N_{2t}\ge1\). This is the Gaussian information calculation of CDLXXII in a new observation with a finite terminal time. It estimates the effect of revealing the far row on predicting **one link sum in the original field**. It uses no rare realizations sampled from a law proportional to a diagonal norm.
+
+**PROVED, exact threshold.** On side \(2t\) use one representative link \(e\) and put
+\[
+          B(u)=\mathbb E_{a,b} k_{ab}(u)
+                 \int\sqrt{p_a p_b}\,|m_{a,e}-m_{b,e}|^2d\Gamma_u .
+\]
+By translations and permutations it is the same for all \(M=24t^3\) links. The equivalent of (2036) is
+\[
+                 \int_0^\beta B(u)\,du
+                    \le \frac{4(1-e^{-0.064})}{M}.                \tag{3072}
+\]
+Equivalently replace \(4(1-e^{-0.064})\) by a strictly smaller fixed number for a test with slack. With (3071) it suffices that the integral of the one-link squared prediction difference there be at most \(0.064/M\). These thresholds are only tests. The bound \(|m_{a,e}-m_{b,e}|\le4\) gives no power of the side.
+
+### CDLXXXVII.4 · A density matrix along any observation
+
+**PROVED.** The following also explains why the weak-end estimate on the **long** cube can be useful on the shorter circle. Take any channel from a full midpoint \(Z(\beta)\), and temporarily use \(z\) for its output with reference \(\nu\), likelihood \(K(z\mid y)\) given a full midpoint \(y\). For singular channels use disintegration with the marginal as reference. With \(T=P_*^{t/2}\) set
+\[
+       D_z=\frac{1}{N_t}\int
+         |T(\cdot,y)\rangle\langle T(\cdot,y)|\,K(z\mid y)d\Gamma_\beta(y),
+                 \qquad \rho=\frac{P_*^t}{N_t}.                    \tag{3073}
+\]
+These are positive operators with \(\int D_z d\nu=\rho\). Precisely, for any channel \(D_z\) can be formed by conditioning the rank-one matrix of the unit vector \(T(\cdot,y)/\sqrt{P_*^t(y,y)}\) under the *short* joint law, then multiplying by the short output density. Trace class follows in this form. Put \(p(z)={\rm tr}\,D_z\). The opposite midpoint and output have ordinary short joint density \(D_z(a,a)\) in the sense of these positive mixtures. On the \(2t\) circle, let \(q(z,w)\) be the opposite output pair density and \(q_1(z)\) its marginal. Then
+\[
+ \begin{split}
+       q(z,w)&=\frac{{\rm tr}(D_zD_w)}{\|\rho\|_2^2},\qquad
+           q_1(z)=\frac{{\rm tr}(D_z\rho)}{\|\rho\|_2^2},\\
+       \|D_z-q_1(z)\rho\|_2^2
+                         &=\|\rho\|_2^2\,[q(z,z)-q_1(z)^2].
+ \end{split}                                                       \tag{3074}
+\]
+Here \(\|\cdot\|_2\) is Hilbert–Schmidt norm. This follows by composing the two half-circle kernels in (3073), and then orthogonal projection onto the line of \(\rho\). In particular the normalized matrix \(D_z/p(z)\) is a martingale under progressive observations on the short circle. Its mean squared Hilbert–Schmidt movement from blank to full is \(1-\|\rho\|_2^2=1-e^{-h(A)}\).
+
+**PROVED, diagonal recovery.** Suppose \(N_{t/2}\le C_*\). For \(0<\epsilon\le1\) suppose \(q(z,z)\le(1+\epsilon^2)q_1(z)^2\) almost everywhere. Then
+\[
+             \int\|D_z-q_1(z)\rho\|_1\,d\nu(z)
+                          \le C(C_*)\sqrt\epsilon .                \tag{3075}
+\]
+Indeed keep the first \(l=\lceil1/\epsilon\rceil\) eigenvectors of \(\rho\), or the whole space if smaller, with projection \(\Pi\). If \(r_i\) are its ordered eigenvalues, \(\sum\sqrt{r_i}=N_{t/2}/\sqrt{N_t}\le C_*\). Thus \(\sum_{i>l}r_i\le C_*^2/l\) by bounding a tail square root by \(C_*/l\). For the kept block use \(\sqrt l\) times the integrated Hilbert–Schmidt bound from (3074). For the diagonal complement the sum of the two integrals of the positive traces is at most \(2C_*^2/l\). For a positive matrix \(D\) the cross block has trace norm at most \(\sqrt{{\rm tr}(\Pi D){\rm tr}((1-\Pi)D)}\) by factoring through \(\sqrt D\) and Hilbert–Schmidt Schwarz. Integrate using Schwarz once more. This proves (3075).
+
+In particular the short joint density of the weak output with the opposite full midpoint differs in \(L^1\) from \(q_1(z)d\nu(z)\otimes\mu_*\) by at most the right hand side. Test the difference by multiplication operators of norm at most one and use the trace norm, taking a sign at each \(z\). In (3069) at such a reading this implies
+\[
+          1-\mathbb E_{a,b} k_{ab}^2\ \le C'(C_*)\sqrt\epsilon,     \tag{3076}
+\]
+since \(1-k_{ab}\) is at most half the mass of variation of the two conditional output laws, and \(1-k_{ab}^2\le2(1-k_{ab})\). These implications use the extra thermal bound to control the trace. A Hilbert–Schmidt error alone could have many small diagonal entries.
+
+
+
+### CDLXXXVII.5 · Start with a bounded random amount of the field
+
+**PROVED under CDLXXXVI on the selected run.** Fix a sufficiently small numerical \(\delta>0\) independent of \(t,P,\beta\). Assume \(\beta\ge2\delta\), as holds eventually. At each link first reveal (3065) to the stopping time
+\[
+           \tau_e=\min(\delta,\ \inf\{u:|Z_e(u)|\ge\delta\}),
+\]
+independently across links conditional on \(S\). Keep time and position. Next, with the first reading \(z^0\) fixed, increase the clocks to
+\(u_e(v)=\tau_e+v(\beta-\tau_e)\), \(0\le v\le1\).
+Use as reference the first zero-drift readings and independent zero-drift Gaussian continuations at these clocks. Use the likelihood
+\[
+             \prod_e\exp\{Z_e(u_e)\cdot S_e-u_e|S_e|^2/2\}.          \tag{3077}
+\]
+For example, to justify it first take the first grid time just above \(\tau_e\). On each grid event the stopped likelihood follows by ordinary Gaussian increments and remains the same with the indicated further observation. Pass to finer grids by continuity and bounded exponential moments of the supremum up to \(2\beta\) at this cutoff (bound one-coordinate tails by the reflection argument, then sum over the finitely many coordinates). The limiting identity holds against bounded continuous functions of the recorded data and thus as an identity of measures. Equivalently one can take the zero-drift paths and tilt at time \(\beta\), conditioning on the recorded data. The continuing increments under the reference are independent Brownian increments conditional on the first reading, by the same grid argument.
+
+With this reference and likelihood let \(C_e(v)\) be defined as in (3067). Let \(k_{ab}(v),p_a(v),m_{a,e}(v)\) be defined as in (3069) with the current reference \(\nu_v\). For every \(0<\gamma<2/5\),
+\[
+ \begin{split}
+        h(A)&=\int_0^1\mathbb E_{g_vd\nu_v/H_v}
+                    \sum_e(\beta-\tau_e) C_e(v)\,dv
+                          +O_{p,\gamma}(n^{-2\gamma}),\\
+     1-e^{-h(A)}
+        &=\tfrac14\int_0^1\mathbb E_{a,b}\left[
+             k_{ab}(v)\int\sqrt{p_a(v)p_b(v)}
+                 \sum_e(\beta-\tau_e)|m_{a,e}(v)-m_{b,e}(v)|^2
+                                        \,d\nu_v\right]dv
+                           +O_{p,\gamma,C_*}(n^{-\gamma/2}).
+ \end{split}                                                       \tag{3078}
+\]
+The remainders are nonnegative. The second line assumes \(N_{t/2}\le C_*\), the first does not. Only \(M\) clocks are used. The initial reveal is not equivalent to a whole fixed deterministic time \(\delta\) in (3070).
+
+**Proof.** On the first reading each factor in (3077) differs from one by at most \(C\delta\) in \(C^2\) as a function of the original links, uniformly over the extra frames. This uses the bound on **both** stopped time and position. At later times the same bound would be false. Repeat CDLXXXV.2 for these first factors as follows.
+
+* The support of one factor is the four corners and links of its temporal plaquette. Include the independent auxiliary \(g\)'s at the two spatial endpoints. At a vertex of the interface there are only a bounded number of plaquettes of this list. For \(d\) of them connected by shared vertices, the number at a specified vertex is at most \(C^d\) by the doubled walk on a spanning tree of the intersection graph, starting with a plaquette at that vertex. The walk records all plaquettes. There are at most \(4d\) vertices and the support is connected by lattice links. Disjoint components use disjoint frames. Integrate the \(g\)'s and the vertex gauges in each component. Products of the differences from one have size at most \((C\delta)^d\) even after averaging, with a second derivative along a linkwise path as in (3056) costing at most \(C d^2\) times this and the square of the speed. Each factor has a bounded number of arguments. Independence of the gauge averages is legitimate because the two observed interfaces are disjoint and all other inserted functions are absent. Averaging leaves the Wilson integrals unchanged.
+* Assign length \(2d\) to each half. For short components enlarge the cube radius to \(4d\), still less than \(B\) with \(B\) as in (3053), and for long ones use a walk of length at most \(8d\) to cover the vertices. In the proof of (3055) this only changes fixed exponential factors and polynomial constants. In particular the absolute convergent sums, including (3053) with a fixed \(c_1\), still work on decreasing \(\delta\). Both projections of the proof to a single interface have the same bounds. The iteration in (3060)–(3061) applies to these bounded thicknesses exactly as stated.
+
+Consequently the joint density of **two** opposite first readings on the \(2t\) cube divided by the product of their marginals differs from one uniformly by \(O_{p,\gamma}(n^{-2\gamma})\). This gives the required initial \(\log H_0\) for the first line. It also gives (3076) with \(\epsilon=C_{p,\gamma}n^{-\gamma}\) for the second line, because the first reading is a channel of the full midpoint by the bridge identity. In particular we have not invoked the cube estimate on a rectangle of the wrong shape. Now integrate the backward heat equations conditional on each first reading with generator \(\sum_e(\beta-\tau_e)\Delta_e/2\), then integrate out that reading. At the full endpoint the extra record is a drift-independent channel given the endpoint. This preserves all the terminal affinities and diagonal integrals. This proves (3078).
+
+**ARGUED, where the obstruction is now.** Equations (3070) and (3078) ask for the sensitivity of a *posterior mean* to replacing a very distant midpoint. The entire external field lies on a single interface of the original theory. There is no cost of disclosing a layer at a time, and (3070) itself has no unrefereed RG hypothesis. The weak initial calculation in (3078) is more expensive in proof inputs. It rules out some possible locations for the cost. It has not bounded that cost on the rest of the path.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Small integer factors in the twice differentiated square root, the link count and support conversions for (3063)–(3078). The integral identities are hand proofs. Files `scratch/HalfStep.lean` and `scratch/HalfStep.log`. The remote and local SHA-256 agreed. Preflight reported 66% free and load averages 2.53 2.55 2.53. Command `~/.elan/bin/lean -j1 -M 4000 HalfStep.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.HalfStep.square' does not depend on any axioms
+'R2456.HalfStep.gauges' does not depend on any axioms
+```
+
+
+
+## Experiment CDLXXXVIII · How precise can a local reading be?
+
+**ARGUED.** An observation at bounded strength cannot resolve a fluctuation of order \(\beta^{-1/2}\). A Gaussian reading of precision \(u\) instead has noise of order \(u^{-1/2}\). I will get to \(u=\beta^{1-o(1)}\) simultaneously at **every** spatial link, with a stopping rule. Two details are important. We keep a common frame through a growing box, and use separate frames in different boxes. At very unlikely readings the rule can stop early. The proof does not discard those histories.
+
+### CDLXXXVIII.1 · A variant of the one-step budget with an arbitrarily small power
+
+**PROVED conditionally by hand.** On one selection in CDLXXXVI one can arrange a numerical sequence \(F=F_N\), depending only on the purchased levels through \(N\), with
+\[
+ \begin{gathered}
+     \exp((\log\log P)^2)\le F=P^{o(1)},\quad
+     \max_{m_0\le i<N}(L_i,e^{\sigma_i},e^{\sigma_{i+1}},
+                               {\rm siteFactor}(B_i))\le F ,
+ \\
+      |c|+a'\le C L_i^{-3}F a\quad \text{for bounded marks},\qquad
+      \sup_x\sum_{j:o_j=x}w_j a_j\le F^{-1}
+             \quad\Longrightarrow\quad (3032)                     \tag{3079}
+ \end{gathered}
+\]
+on singleton-only steps, for sufficiently late fixed \(m_0\). Here and below maximum of several quantities denotes the maximum of the whole listed family.
+
+**Proof.** In (3057) replace \(128\) by \(128(j+1)\) for each **stage** \(j\), and \(256\) by twice this. Use denominators \(64(j+1)\) in the shipping offer and bounded cost and \(32(j+1)\) in the input. All comparisons on fixed stage pairs in CDLXXXVI.1 remain strict comparisons of powers. Include in the same delayed predicate the numerical requirements in the proof of (3058) that used subpower bounds. In detail for \(\alpha=1/[128(j+1)]\), input \(H^{-4\alpha}\), require
+\[
+ \begin{split}
+ T+e^T T&\le H^{-2\alpha},\qquad
+       T=2C_0\,{\rm siteFactor}(\mathrm{radiusB}(H))H^{-4\alpha},\\
+ (2B_E+1)^4 V&\le 1/2,\quad e^V-1\le1,\qquad
+ V= H^{-1}+C_0 L^4{\rm siteFactor}(B_E)H^{-2\alpha}.
+ \end{split}
+\]
+Use a fixed upper constant \(C_0\ge1\) for the cap-three input costs and the unscaling constants of (3029), (3058). Only the late levels with cap three available are used. The factors here are fixed or polylogarithmic for a stage pair. The regular cost is still \(C L_i^{-3-2/5}a\). Thus every estimate through (3058) follows with these denominators. This is a single new choice of the prediction, compatible with all the **conclusions** (3058)–(3078), since the new marked costs are smaller and the accepted inputs larger. It does not require the actual rate of the original target to approach zero.
+
+Now take \(F\) to be the maximum of the indicated entries including the monitor, the site factor at \(N\), and all \(H_{i+1}^{4\alpha_i}\) through this interval. Since \(J_{i+1}\to\infty,\ H_{i+1}\le P\), the last maximum is \(P^{o(1)}\) by splitting off finitely many indices. Equations (795), (1086) and `YM/RG/History.lean` 82 bound the other entries. This proves (3079).
+
+### CDLXXXVIII.2 · A box test for an arbitrary positive local multiplier
+
+**PROVED under (3079).** In each of two opposite one-step interfaces take a finite product of gauge-invariant multipliers \(1+f_j\). Their supports are boxes \(U_j\) of radius at most \(B\) meeting the interface, with a designated anchor on it, and each site belongs to at most a fixed number of boxes. The boxes can overlap. It suffices that \(f_j\) use the final data on \(U_j\) and obey
+\[
+   \sup_{{\rm healthy}\ U_j}|f_j|\le F^{-40},\qquad
+   \log(1+\|f_j\|_\infty)=o\!\left(\exp(2(\log\log P)^2)\right)     \tag{3080}
+\]
+uniformly. Then (3034) holds for the two products at every fixed \(0<\gamma<2/5\). Arbitrary positive scalar prefactors may also be included.
+
+**Proof.** In (3035) use a **single** variable \(\eta_j\) per multiplier, price \(e^{16}\), length one. There is now no disjointness requirement on the spatial supports. The final disjointness will only forbid using the *same multiplier* twice. Use a healthy entry and multiply \(K(S,I)\) by \(\exp(\sum \eta_j f_j)\) over all boxes meeting \(I\) and contained in \(S\). The exactness proof of CDLXXXV.2 works, including when several intersect at a flag. At each inventory point only a bounded number of factors enter. The cost of the exponential is bounded by the product of \(1+e^{16}\|f_j\|_\infty\), since each variable is square-zero. In particular its log is \(o(M_0^2)|I|\), with \(M_0=\exp((\log\log P)^2)\). The proof of (3053) absorbs this, retaining e.g. half the original negative exponent. Thus the forced part even at \(\sigma+1\) is smaller than every power of \(P^{-1}\). The healthy part there costs \(O(F^{-39})\). Promote all nonquiet monomials at the outset as in (3055). Include the support cover in the new length.
+
+In (3060) replace the extra price on bounded inputs by \(F^2\) and use \(w_j=e^{\ell_j/4}F^{-1}/A_{i+1}\). Then \(A_N\le F^{-36}\), and the cost of new bounded marks is at most \(4F^4 A_{i+1}^2\) per anchor. There are only a bounded number of image times. The retained and scalar costs are at most \(C(L_i^{-2/5}+F^{-1})A_{i+1}\) by (3079). For \(\gamma<\lambda<2/5\) choose \(m_0\) late and then \(N\) large. Since \(L_i\le F\), induction gives
+\[
+                      A_i+C_i\le F^{-36} D_i^{-\lambda}.
+\]
+Indeed at \(A_{i+1}\le F^{-36}\) both the new quadratic term and \(C F^{-1}A_{i+1}\) are \(o(L_i^{-\lambda})A_{i+1}\). Apply (3040)–(3043) and (3061) with **labels** as the final vertices. A test for one label uses its chosen endpoint to bound the possible anchors as before. The initial support includes this endpoint, and every final set has size at most its charged length. The sum at each label tends to zero since \(F\) dominates any fixed power of \(\log P\). The mixed bound is \(n^{-2\lambda+o(1)}\). Deletion proves the claim, since the sum of coefficients of \(\prod_j(1+\eta_j f_j)\) is exactly the unrestricted product.
+
+
+
+### CDLXXXVIII.3 · All links to almost the full exponent in precision
+
+**PROVED conditionally.** Write \(l=\log P\), \(U=\beta/F^{128}\) with \(F\) of (3079). Split each spatial coordinate circle into consecutive intervals of lengths between \(\lceil l\rceil\) and \(2\lceil l\rceil\), by putting the remainder in the last full interval. Assign every positive spatial link to the box of its base point. Retain all endpoints, including those in a neighboring box. In the experiment (3065), rotate the increments on each box by **independent** fresh Haar vertex gauges at its endpoints. This is orthogonal on the quaternion vectors. Keep the whole observation within a box in its common frame up to a box stopping time specified below. Do not include these extra gauges in the record. Then for the joint records \(Z,Z'\) on the two interfaces in the \(2t=P_p n\) cube one has, for each \(\gamma<2/5,\ \gamma>0\),
+\[
+ \boxed{\quad
+  \sup_{z,z'}\left|\frac{q(z,z')}{q_1(z)q_2(z')}-1\right|
+                       \le C_{p,\gamma} n^{-2\gamma},\qquad
+               U=\beta^{1-o(1)} .
+        \quad}                                                      \tag{3081}
+\]
+Use the versions on the possible stopped records below. On either the ordinary short or long Wilson law the probability for any given link that its clock stops **before** \(U\) is \(O_A(P^{-A})\) for every fixed \(A\). This is an expected fraction bound. A union bound over the spatial volume would not follow.
+
+Here are the stopping rule and proof. Drop the box index. There are \(m=O(l^3)\) assigned links. Write \(h\) for the actual temporal links on the box's vertices and \(V\) for the collection of actual links on the two rows and these temporal links. Let \(s(V)=x+y^h\) on the assigned links and
+\[
+       {\cal F}=\{s(1)^g:\ g\text{ a vertex gauge on this box}\}.
+\]
+In this definition the frame action uses both endpoints of **each assigned edge**. The set is compact. Starting at zero, stop the box at \(U\) or when
+\[
+             {\rm dist}(Z(u),u{\cal F})^2=l^{12}(1+u)              \tag{3082}
+\]
+is first reached, whichever comes first. The distance uses the full Euclidean norm. The record consists of this time \(u\) and position \(z\). It is a channel on the exact midpoint with an independent rotation and a bridge, by (3065). Conditional on \(V\), its likelihood against the stopped zero-drift record is
+\[
+        L(V)=\int \exp\{\langle z,s(V)^g\rangle
+                               -u|s(V)|^2/2\}\,dg .                \tag{3083}
+\]
+The integrated gauge includes the original common frame of (3065). Indeed the extra gauges make the products of the original with the new ones independent Haar across the boxes even where the endpoints coincide. Conditional on these gauges the driving noises stay independent. Thus (3083) multiplies exactly across the whole collection. This likelihood is gauge invariant in \(V\). The argument for stopped likelihoods in CDLXXXVII.5 applies.
+
+**Proof, size at an arbitrary stopped reading.** Take as \(U_j\) in (3080) a cube about a designated vertex of radius \(C\lceil l\rceil\) enclosing both rows of the box, with \(C\) fixed. The overlap is bounded and eventually this radius is less than \(B\). Put \(f=L/L(1)-1\). For \(0\le u\le1\) the bounds on \(z\), \(\|s\|\le2\sqrt m\) and the exponential show \(|\log L(V)|\le C l^{C'}\) everywhere, and logarithmic derivatives through order two along any product geodesic are bounded by a fixed polynomial in \(l\) times the corresponding speed powers. For \(u\ge1\) discard the common factor \(e^{|z|^2/(2u)}\). The remaining integrand is
+\[
+                 e^{-D_g(V)},\qquad
+          D_g(V)=|z-u s(V)^g|^2/(2u).
+\]
+At \(V=1\) the minimum of \(D_g\) is at most \(l^{12}\). Restrict integration to gauges within \(1/[(1+u)(1+m)]\) at every vertex of a minimizing gauge. Bi-invariance gives \(D_g(1)\le C(l^{12}+1)\) there, by the change of at most \(C u\sqrt m/[(1+u)(1+m)]\) in the numerator's vector. The logarithm of the Haar mass lost is at most \(C(1+m)\log((2+u)(2+m))\) by the polar volume of a small ball. Consequently the integral at \(1\) is at least \(e^{-C l^{12}}\), and the numerator is at most one. This proves the second bound in (3080).
+
+On the healthy part first choose the gauge of (3056) throughout \(U_j\), then use product geodesics to the identity over unit parameter time, each speed at most \(d=C l^2 M_0 P^{-1/2}\). For each intermediate \(V\), \(\sqrt u\,|s(V)-s(1)|\le C\sqrt{um}\,d=o(1)\) since \(u\le U\) and \(\beta\le2P\). Thus the lower bound \(e^{-C l^{12}}\) persists with a larger constant. Under the measure proportional to \(e^{-D_g(V)}dg\) all fixed moments of \(D_g\) are polynomial in \(l\), by the tail \(\min(1,e^{Cl^{12}-s})\) above \(s\). The first two ordinary derivatives along the paths satisfy
+\[
+       |D'_g|\le C\sqrt{um}\,d\sqrt{D_g},\qquad
+       |D''_g|\le C u m d^2+C\sqrt{um}\,d^2\sqrt{D_g}.
+\]
+These follow by differentiating the products of the few unit quaternions at one link. The second derivative of \(\log L\) is the negative mean of \(D_g''\) plus the variance of \(D_g'\). Thus its absolute value is bounded by \(C l^{C'}(1+u)d^2\), also for \(u\le1\). Its first derivative at the identity vanishes by the common conjugation argument of (3056). We conclude
+\[
+              |\log L(V)-\log L(1)|
+                          \le C l^{C'} M_0^2 F^{-128}.
+\]
+Here \(U\to\infty\) by (3079). Since \(M_0\le F\), this proves the first bound of (3080) eventually. Apply the box test to every possible record, keeping the scalar \(L(1)\) in front, to get (3081).
+
+**Proof, frequency of early stopping.** By the single-face exponential moment in I.3, except on a set of probability \(C l^{C'}e^{-c l^2}\) every face in \(U_j\) has chord at most \(C l/\sqrt P\). The bound is uniform in the shape here and uses \(\beta\ge P/2\). Then the same coordinate gauge shows
+\(\operatorname{dist}(s(V),{\cal F})\le C\sqrt m\, l^3/\sqrt P\).
+The deterministic contribution to the distance in (3082) divided by \(\sqrt{1+u}\) is \(o(1)\) uniformly up to \(U\). For the Brownian part use \([0,1]\) and the \(O(1+\log P)\) subsequent dyadic intervals up to \(U\). On each use the maximum of every coordinate to the right endpoint with the denominator at the left. The one-coordinate Gaussian reflection bound gives failure probability at most \(C m(1+\log P)\exp(-c l^{12}/m)\). Both errors beat every negative power of \(P\).
+
+**PROVED, joint rarity.** For any \(k\) boxes with disjoint enlarged cubes the probability that all stop early is at most \(\exp(-c k l^2)\) eventually. For any subset attributed to bad faces, select one offending face per box and apply (2083) to their union. The number of choices is at most \(l^{Ck}\). The other boxes use the independent Brownian maximum bounds given the true field. Sum over the at most \(2^k\) attributions. With bounded overlap of these grid boxes the same bound up to a constant in the exponent holds for arbitrary \(k\) specified boxes by greedily keeping a fixed fraction disjoint. This does not use spatial independence of the Wilson field.
+
+**ARGUED, cost not yet paid.** The exponent of \(U\) approaches that of \(\beta\), while the **ratio** \(U/\beta\) tends to zero. For (3070) the refinement still has to disclose higher precision and the missing relative frames. The latter cannot be removed by calling them gauge transformations. The frame of one vertex is shared between different edges of the physical cut.
+
+
+**CHECKED by the Lean 4.36.0 kernel on the designated Mini.** Denominators and power margins in (3079)–(3083) only. Files `scratch/BoxPrice.lean` and `scratch/BoxPrice.log`. The remote and local SHA-256 agreed. Preflight reported 58% free and load averages 2.48 2.53 2.42. Command `~/.elan/bin/lean -j1 -M 4000 BoxPrice.lean` in the assigned row directory. Verbatim `#print axioms` output follows.
+
+```text
+'R2456.BoxPrice.stage' does not depend on any axioms
+'R2456.BoxPrice.costs' does not depend on any axioms
+'R2456.BoxPrice.precision' does not depend on any axioms
+```
+
+RESULT: Conditional uniform decorrelation of stopped box observations (3081) at precision beta to power 1−o(1). The full cut is accounted for by (3070). Missing control of the final precision and relative frames. No Clay solution.

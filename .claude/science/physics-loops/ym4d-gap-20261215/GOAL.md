@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The one-link injectivity used axially fails for a finite active diagonal strip even with longitudinal mixing. A growing-support approximation must change more longitudinal positions along all tested lines. Keep the obstructed full-kernel identity separate from estimates on physical states.
+
 17 December 2026 UTC. CU52 works at fixed cutoff with a local inverse and a boundary-volume comparison. Its inverse cost can blow up on refining. The multiscale component selection uses only fixed lists at each comparison, then diagonalizes. Keep the logarithmic heat and matching problem separate. LT52 tests simplicity without bounding the trace on sets costly to enter. Revert to the full trace if the selected set has too much stationary exposure.
 
 17 December 2026 UTC. Use the two positive factors at a single midway occurrence and the reversed Gaussian inequality on one of them. CR52 takes either parity. At each own-period constant the contraction threshold is 1/3 after refinement, with a different threshold for a single ceiling. Test both the actual posterior loss and EX52’s signed covariance excess. QC52 and FC52 do not justify a uniform gradient bound by themselves.

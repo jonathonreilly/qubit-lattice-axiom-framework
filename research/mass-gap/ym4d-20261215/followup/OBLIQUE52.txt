@@ -1,0 +1,7 @@
+Radial recurrence, wrong dimension, L=1 antisymmetry and signal OK
+L 1 sufficient dyadic N 16
+L 2 sufficient dyadic N 128
+L 3 sufficient dyadic N 1024
+L 6 sufficient dyadic N 524288
+L 12 sufficient dyadic N 68719476736
+L 32 sufficient dyadic N 39614081257132168796771975168

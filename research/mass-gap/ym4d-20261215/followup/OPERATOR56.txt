@@ -1,0 +1,7 @@
+wall normalization, two deficits, signed cyclic trace, p = 2,4,6,12 passed
+positive surrogate gap, true gap, eta 0.9997251 0.9997248 0.008381672
+one cheap event reused for eight blocks, eighth root 0.56234133
+m, excited p-root for fixed, falling, massless first 8 0.6065307 0.8824969 0.9692332
+m, excited p-root for fixed, falling, massless first 64 0.6065307 0.9844964 0.9961014
+m, excited p-root for fixed, falling, massless first 512 0.6065307 0.9980488 0.9995118
+fresh independent wall sides give projection, copying gives identity

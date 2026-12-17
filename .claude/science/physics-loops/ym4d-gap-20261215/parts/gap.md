@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**OP56 and WS56.** One sparse Wilson wall operator approximates the full $H$-step transfer in every even Schatten norm and operator norm with relative error $\eta=1-e^{-2K\omega}+K\xi$. The estimate charges arbitrary disjoint marked arcs jointly before the large-power limit. Ordered spectral deficits and the full excited heat have explicit comparisons, including vectors normalized after arbitrary waits. Short strips reduce the polynomial length requirement. A conditional cap lower bound shows that the current all-face test fails at $\beta=o(b^4\log b)$. The normalized wall spectrum is still uncontrolled. [operator56.md](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.md) · [operator56.py](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.py) · [OPERATOR56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OPERATOR56.txt) · [wallstrip56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.md) · [wallstrip56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.py) · [WALLSTRIP56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLSTRIP56.txt)
+
 **WA56.** A positive kernel split uses a convexity correction vanishing on small-face windows. Summing both assignments of every mixed pair restores the full Wilson integral. For $\beta\ge C b^4\log(2+\beta b)$ and $L\ge C b^8\log(2+\beta b)$ the simultaneous box cross ratio in SW56 (1) and its thermal exception both cost at most $e^{-cL/b}$ with absolute constants. This permits polynomial wall spacing. The uncorrected Wilson Hessian has a negative direction even on arbitrarily small fixed component boxes of size $u/b$. [wallalt56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.md) · [wallalt56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.py) · [WALLALT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLALT56.txt)
 
 **SW56 and WG56.** On the true thermal torus a grid retaining at most $9/(4b)$ of all links suffices for the log normalized heat up to a finite error $4(n/b)^3 M\epsilon$, with explicit two-period and order-prediction versions. The cost is smaller than every $e^{-c m}$ in the stated regime $b^5=o(\log j)$ with $b\to\infty$. Whole interacting box interiors, including their time links, are integrated. A randomized change of gauge gives the sharp spatial power $b^2$ by spreading column holonomies. The wall pressure can still carry an entire slow sector. [wall56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.md) · [wall56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.py) · [WALL56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALL56.txt) · [wallgauge56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.md) · [wallgauge56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.py) · [WALLGAUGE56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLGAUGE56.txt)
@@ -881,6 +883,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Bound the full excited wall heat in OP56 (7) by $e^{-2mh+o(m)}$ for some fixed $h>0$. Test genuine stationary wall correlations as an alternative, protecting fast multiplicities as well as small-overlap slow states. Match on the same physical sequence.
+
+- argued: OP56 (1)–(7) and WS56 (1)–§3. A product of separate one-block exceptional probabilities would be unjustified. OP56 §3 uses the joint witnesses. The unordered positive test in (5) need not have small heat.
+
 - open: Extend the WA56 bound to a comparison of the normalized operators on the **entire** space. Test whether many copies of the exceptional event can share a hidden variable. Attack the shared wall pressure at these larger spacings.
 
 - argued: WA56 (1)–(7) under its scale constraints, including the adverse Hessian test and the side-pin correction. A common field can still survive the entire reduction.
@@ -1628,6 +1634,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check WA56 at 1e2d65276046b65a40c5e950fdd939c2ce6283e4, especially the boundary extension, weighted covariance with free temporal links and return of both assignments of the mixed labels.
 
 - Independently check SW56 and WG56 at cd5b45b8735a51cd3df385b25c87e10a405d4518, especially the crossing change of gauge and the pointwise direction of the partition comparison.
 

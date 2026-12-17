@@ -1,0 +1,4 @@
+Core entropy 0.17119347 before and after frame change. Swap upper 3.33603602.
+Including the outgoing link changes entropy from 0.19808539 to 0.23406617.
+Exact recursion at three scales. Halving the strip width breaks the half-factor bound.
+Disjoint faces on odd and even boxes. Adjacent faces share an edge. Cap bounds hold.

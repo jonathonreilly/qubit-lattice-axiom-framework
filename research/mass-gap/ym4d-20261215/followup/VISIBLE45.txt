@@ -1,0 +1,5 @@
+axis 2 ordered-pair checks 252
+axis 3 ordered-pair checks 260
+numerical reserve 0.034633771 0.035427641 0.022408212
+numerical prediction/innovation 0.050896251 0.138636569
+numerical delayed takeover, massive and zero-oscillator-removed controls OK

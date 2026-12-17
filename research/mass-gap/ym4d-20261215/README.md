@@ -2,6 +2,12 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**VH45.** On the original stationary box, the positive MC35 calibration and CS43 mark geometry give neutral log heat $h_{2u}\gtrsim_q L\min(1,\max(1,L/(1+T))^2\zeta^T)$ at every integer $u\ge1$, $T=2u/m$. Spatial reflection improves $\zeta$ strictly over the earlier $z$. Thus GA30 with exponent $\delta<1$ at $T\sim C_*\log L$ requires $C_*|\log\zeta|\ge3-\delta$. [visible45.md](followup/visible45.md) · [visible45.py](followup/visible45.py) · [VISIBLE45.txt](followup/VISIBLE45.txt)
+
+**VC45.** A partial parity projection reduces the spatial cut surcharge to $\log4$ per split. For triple differences the Gram sum removes the additive floor on the heat lower bound at arbitrarily small overlap. [vhcheck45.md](followup/vhcheck45.md) · [vhcheck45.py](followup/vhcheck45.py) · [VHCHECK45.txt](followup/VHCHECK45.txt)
+
+**WS45.** Individually signed winding strips extend TH45 at the original coupling to growing $8\mid s$, $s\le\min(n,\beta^{2-\epsilon})$, $s=o(m\beta/\log(2\beta))$ on auxiliary cubes. Separately, on the TH44 small-collision hypothesis they amplify twist suppression with coefficient $Y/\log^2(2Y)$ per $(n/s)^2$, $Y=\min(n/s,(\beta\log(2\beta))^{1/3})$. [thcheck45.md](followup/thcheck45.md) · [thcheck45.py](followup/thcheck45.py) · [THCHECK45.txt](followup/THCHECK45.txt)
+
 **CR45.** On the named inputs, fixed finite packet lists with uniformly positive projected covariance admit exterior total variation error $O(D^{-2})$ in the upper limit. Even cutoff-dependent bounded Borel singlet selections with positive limiting lower reflected norm have ratio tending to one after every diverging wait. The observed algebra in §6 has a simple vacuum and edge zero. The enlarged $13/12-\delta$ range uses MW45 as well. Singular stacks can hide an invariant. [critic45.md](followup/critic45.md) · [critic45.py](followup/critic45.py) · [CRITIC45.txt](followup/CRITIC45.txt)
 
 **MP45.** Two translated grids with a common prescribed residue remove the $M^{3/2}/\lambda^2$ term from the averaged local packet comparison. The global $N^4/\lambda$ strip cost remains on the MW45 inputs. [mwcheck45.md](followup/mwcheck45.md) · [mwcheck45.py](followup/mwcheck45.py) · [MWCHECK45.txt](followup/MWCHECK45.txt)

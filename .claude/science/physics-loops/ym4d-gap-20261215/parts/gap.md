@@ -3,6 +3,12 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**VH45.** On the original stationary box, the positive MC35 calibration and CS43 mark geometry give neutral log heat $h_{2u}\gtrsim_q L\min(1,\max(1,L/(1+T))^2\zeta^T)$ at every integer $u\ge1$, $T=2u/m$. Spatial reflection improves $\zeta$ strictly over the earlier $z$. Thus GA30 with exponent $\delta<1$ at $T\sim C_*\log L$ requires $C_*|\log\zeta|\ge3-\delta$. [visible45.md](../../../../../research/mass-gap/ym4d-20261215/followup/visible45.md) · [visible45.py](../../../../../research/mass-gap/ym4d-20261215/followup/visible45.py) · [VISIBLE45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VISIBLE45.txt)
+
+**VC45.** A partial parity projection reduces the spatial cut surcharge to $\log4$ per split. For triple differences the Gram sum removes the additive floor on the heat lower bound at arbitrarily small overlap. [vhcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/vhcheck45.md) · [vhcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/vhcheck45.py) · [VHCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VHCHECK45.txt)
+
+**WS45.** Individually signed winding strips extend TH45 at the original coupling to growing $8\mid s$, $s\le\min(n,\beta^{2-\epsilon})$, $s=o(m\beta/\log(2\beta))$ on auxiliary cubes. Separately, on the TH44 small-collision hypothesis they amplify twist suppression with coefficient $Y/\log^2(2Y)$ per $(n/s)^2$, $Y=\min(n/s,(\beta\log(2\beta))^{1/3})$. [thcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/thcheck45.md) · [thcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/thcheck45.py) · [THCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THCHECK45.txt)
+
 **CR45.** On the named inputs, fixed finite packet lists with uniformly positive projected covariance admit exterior total variation error $O(D^{-2})$ in the upper limit. Even cutoff-dependent bounded Borel singlet selections with positive limiting lower reflected norm have ratio tending to one after every diverging wait. The observed algebra in §6 has a simple vacuum and edge zero. The enlarged $13/12-\delta$ range uses MW45 as well. Singular stacks can hide an invariant. [critic45.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic45.md) · [critic45.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic45.py) · [CRITIC45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC45.txt)
 
 **MP45.** Two translated grids with a common prescribed residue remove the $M^{3/2}/\lambda^2$ term from the averaged local packet comparison. The global $N^4/\lambda$ strip cost remains on the MW45 inputs. [mwcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/mwcheck45.md) · [mwcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/mwcheck45.py) · [MWCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MWCHECK45.txt)
@@ -584,6 +590,12 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: VH45 → obtain a sublinear original-box upper at an admissible logarithmic interval, or exhibit slow weight contradicting each such interval.
+
+- argued: VC45 → control the undifferenced invariant sector and the actual inter-row information. Neither is bounded by decay of the triple differences.
+
+- argued: WS45 → test for an opposing lower bound on the integrated twist marginal for $1\ll n/s\le(\beta\log(2\beta))^{1/3}$ at proposed seeds.
 
 - argued: CR45 → Control whitened, nearly singular stacks, then test differences of transports of the very same packet. Preserve the full matching and separate zero-sector tests.
 

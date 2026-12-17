@@ -1,0 +1,4 @@
+partition at order 18, four classes 2798806985
+distinct maximizing signs 16 common-sign loss 2
+single strip obstruction exponent 9/16 many strips residual exponent -3/32
+window and both independent transverse powers hold

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**PC46 and CC46.** One bounded fixed-physical-size ordinary neutral heat yields uniform finite covers for **all** bounded local predictions at every positive time. At logarithmic time $C_*\log L$ on the original cube, a neutral trace at most $2-\eta_m$ with $\eta_m L^3/\log L\to\infty$ would give a simple vacuum and edge $\ge3/C_*$ on the matched bounded local completion. PC46 (13)–(14) also admit a small excess over two in a calibrated range after explicitly charging possible hidden weight. Under $\log Z_{n/2}=o(L)$, squared local weight at $E\le A$, $|p_i|\ge E+\delta$ is exponentially small in $L$ for each fixed $A,\delta>0$. This controls individual momentum components. The heat upper tests and physical identification are unproved. [compact46.md](../../../../../research/mass-gap/ym4d-20261215/followup/compact46.md) · [compact46.py](../../../../../research/mass-gap/ym4d-20261215/followup/compact46.py) · [COMPACT46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/COMPACT46.txt) · [compactcritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/compactcritic46.md) · [compactcritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/compactcritic46.py) · [COMPACTCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/COMPACTCRITIC46.txt)
+
 **MX46.** On any even $n\ge s$, local divergence to the ordinary $s^4$ torus is at most $16\log Z_{s/2}(s)$ for a record inside its half box. Two records at separation $u$ there have stationary mutual information at most $35\log Z_{2u}(s)$ if $2u\le s/2$. The positive-band test now works with both heat budgets taken on the auxiliary cube. At MC35 for $S=s/m\to\infty$, even $2\le j\le s/4$ and every fixed $z<\xi$ positive, $h_j(s)\gtrsim_z\min(S,S^3 z^{j/m})$ with no winding premise. [mixcritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/mixcritic46.md) · [mixcritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/mixcritic46.py) · [MIXCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MIXCRITIC46.txt)
 
 **LT46.** If $128^2(M^+_j(s^3)-1)\le X\le1/2$, $4\le j\le s/4$, stationary expectations of **every** unit-bounded local gauge-invariant word of span $\le v/2$ on $v^3$ and any larger even cube differ by at most $20X^{v/(2j)}$, at the same coupling, for dyadic multiples $v$ of $s$. On TC46's winding range this implies $h_j(s)\ge c_z\min\{1,(s/m)^3z^{j/m}\}$ at the MC35 calibration for each fixed $0<z<\xi$. There is no additional upper on $s/(m\beta)$. [transport46.md](../../../../../research/mass-gap/ym4d-20261215/followup/transport46.md) · [transport46.py](../../../../../research/mass-gap/ym4d-20261215/followup/transport46.py) · [TRANSPORT46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TRANSPORT46.txt)
@@ -633,6 +635,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: PC46 and CC46 → challenge the entropy truncation, the limiting Gram coverage, the charged trace and the near-two threshold, and the mesh interpolation when $L$ grows arbitrarily fast. Check sectors outside the buffered local class separately.
+
 - argued: MX46 → test the arbitrary-ratio chessboard pressure loss, the two-record product likelihood and the concentration of charged eigenfunction moduli. Use these to challenge or obtain the ordinary neutral upper on a growing auxiliary side at the same $(m,n,\beta_m)$.
 
 - argued: LT46 → check the common seams and the entire spectral remainder on mixed rectangles. At fixed physical size, prove or falsify the strict neutral heat threshold of §3 with its aspect margin on the original calibration. It would control all neutral waits. Charged sectors and identification require separate work.
@@ -653,7 +657,7 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 - argued: RR46 → try to remove the cost of the remaining cut by testing the conditional density of a plane. Do not factor the row laws.
 
-- open: GA30 → on the original MC35 crossing box, prove or falsify $1+\log Z_{2u}=o(L^2)$ at $2au\sim C_*\log L$ and $1+\log Z_{n/2}=o(L)$ together. Bound undifferenced centered returns for a total nontrivial match on that same construction. Test the slowest signal after every wait.
+- open: GA30 → at the actual stationary MC35 calibration, prove or falsify PC46 (2) at one fixed physical size and the original neutral trace upper in §4 at $j/m\sim C_*\log L$ with an admissible $C_*$. On a growing auxiliary side use (9) or (10). Keep the weaker RR46 and MX46 pressure targets with a separate vacuum test alive. Match the resulting bounded local observable class to the physical theory and test missing sectors and arbitrarily late signals.
 
 - argued: DG45 → estimate the undifferenced return with intermediate mean interval $o(T^{5/4}/\log^{5/2}T)$ and diverging mean at unit tick. Separate the initial short histories before using a trace.
 

@@ -1,0 +1,10 @@
+rare labels, information and squared density 16 1.6538 17
+rare labels, information and squared density 256 1.4719 257
+rare labels, information and squared density 65536 1.30293 65537
+rare labels, information and squared density 4294967296 1.18378 4294967297
+net prices and odd-stride control passed
+side and cubic threshold ratios 64 63.87 0.99997 0.015625
+side and cubic threshold ratios 4096 4096 1 0.00024414
+side and cubic threshold ratios 262144 2.6214e+05 1 3.8147e-06
+side and cubic threshold ratios 16777216 1.6777e+07 1 5.9605e-08
+one removed eigenvector, multiplicity gain and missed regime passed

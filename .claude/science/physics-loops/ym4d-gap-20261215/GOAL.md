@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. PC46 gives a conditional subsequential construction for the whole bounded positive-time local class. The original-side heat test can approach two within the cubic delay margin and sometimes exceed it by a controlled power. CC46 controls each component of physical momentum under sublinear long log heat. The required heat bounds and Yang–Mills identification are open.
+
 17 December 2026 UTC. MX46 bounds the information in two entire local records on the original cylinder by ordinary heat on an auxiliary cube. It removes the coupling restriction for a calibration obstruction on growing physical boxes. Test the actual information and heat costs at fixed and logarithmic times.
 
 17 December 2026 UTC. LT46 transports a whole local law using rectangular changes in the positive flux sum. In the small-heat regime the calibrated lower constraint on the auxiliary cube gains its full volume factor. Next test how much of the local positive-time space this comparison covers.

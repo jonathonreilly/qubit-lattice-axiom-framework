@@ -1,0 +1,5 @@
+Gram forward differences 1953125/67108864 phase deletion rejected
+physical grid distinct counts 8150 8193 minimum repaired step 2
+product ellipses half and widened 0.5 83.6677
+log disc ellipse cost 0.968822 widened radius rejected
+alternating mode mean squared differences 2 0

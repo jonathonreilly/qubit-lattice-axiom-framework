@@ -1,0 +1,11 @@
+rational contact pairs 66 fail without wrap factor 3
+oriented path pair 0.0321779  wrong adjoint 0.0556705
+compression defect 0.2015321  commutator price 0.0139336
+cross-period read 0.55839819  reused 1
+S=32  stationary 0.00097656  circle 0.26939271  change 0.00022084  L1 0.06246947  H 1.89741244
+cross-period read 0.50927655  reused 1
+S=256  stationary 0.00001526  circle 0.26894847  change 0.00000345  L1 0.00781244  H 1.97857218
+cross-period read 0.50140381  reused 1
+S=2048  stationary 0.00000024  circle 0.26894153  change 0.00000005  L1 0.00097656  H 1.99628396
+massless log heat lower 41796.314
+row G -0.05963057  linear variance 0.00158910  mean remainder 0.00153530  false positive 0.13321547

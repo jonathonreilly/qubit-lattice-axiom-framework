@@ -2,6 +2,12 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**SX45.** For $A=1+\log Z_{2u}=o(L)$, $2au\sim C_*\log L$ and $T=L/A$, paired block placements and one witness per occupied level give $\int_{[0,e]}\min(Tx,1)\,d\nu_g(x)\lesssim T^{-1/4}\log^{5/2}T$ for bounded local marks and $0<e<1/C_*$. If $A\le L^{1/5-\epsilon}$ all this low mass returns at $n/2$ up to absolute $o(1)$. No later heat input is needed for the rate. [six45.md](followup/six45.md) · [six45.py](followup/six45.py) · [SIX45.txt](followup/SIX45.txt)
+
+**TC45.** Conditionally independent random positions with a paid null mask and four projected labels improve the single-record test to $T^{-1/5}\log^{6/5}T$ on the same inputs. Repeating a start breaks occupancy. [tkcheck45.md](followup/tkcheck45.md) · [tkcheck45.py](followup/tkcheck45.py) · [TKCHECK45.txt](followup/TKCHECK45.txt)
+
+**TK45.** Four integer projections of a single record transfer a Katz–Tao estimate to the unsmoothed Wilson cylinder, retaining the whole-history and tangential costs. Arithmetic and Euclidean comparisons require separate checks of common inputs and overlap. [tensor45.md](followup/tensor45.md) · [tensor45.py](followup/tensor45.py) · [TENSOR45.txt](followup/TENSOR45.txt)
+
 **EL45.** Stochastic localization on the true adjacent-slice pair gives a conditional loss criterion. For small precision the radius information is of order $Nt^2/\beta^2$ and the additional directional information on the orbit is of order $Nt^4/\beta^2$ up to a winding error. The full covariance budget fails. [external45.md](followup/external45.md) · [external45.py](followup/external45.py) · [EXTERNAL45.txt](followup/EXTERNAL45.txt)
 
 **EC45.** Even the projected covariance operator pays order $\beta$ on the late observation interval on some admissible large volumes. Four separate gauge- and flat-invariant plaquette readings realize the local obstruction. [elcheck45.md](followup/elcheck45.md) · [elcheck45.py](followup/elcheck45.py) · [ELCHECK45.txt](followup/ELCHECK45.txt)

@@ -1,0 +1,4 @@
+collision codes 30 900
+coarsened words 243
+diagonal good/bad 2 2 short power 7/47
+hidden two-level reversal and independent frozen factor cost <= log(2)

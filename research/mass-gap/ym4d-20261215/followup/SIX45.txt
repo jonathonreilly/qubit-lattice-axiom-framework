@@ -1,0 +1,4 @@
+rectangle discrepancies 25/1296 1/4
+positive starts, tokens 38 81
+cube masks and radii 6561 CRT modulus 43225
+threshold 1/5, gapped, late hidden signal and long-return controls OK

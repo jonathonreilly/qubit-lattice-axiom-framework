@@ -3,6 +3,12 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**SX45.** For $A=1+\log Z_{2u}=o(L)$, $2au\sim C_*\log L$ and $T=L/A$, paired block placements and one witness per occupied level give $\int_{[0,e]}\min(Tx,1)\,d\nu_g(x)\lesssim T^{-1/4}\log^{5/2}T$ for bounded local marks and $0<e<1/C_*$. If $A\le L^{1/5-\epsilon}$ all this low mass returns at $n/2$ up to absolute $o(1)$. No later heat input is needed for the rate. [six45.md](../../../../../research/mass-gap/ym4d-20261215/followup/six45.md) · [six45.py](../../../../../research/mass-gap/ym4d-20261215/followup/six45.py) · [SIX45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SIX45.txt)
+
+**TC45.** Conditionally independent random positions with a paid null mask and four projected labels improve the single-record test to $T^{-1/5}\log^{6/5}T$ on the same inputs. Repeating a start breaks occupancy. [tkcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/tkcheck45.md) · [tkcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/tkcheck45.py) · [TKCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TKCHECK45.txt)
+
+**TK45.** Four integer projections of a single record transfer a Katz–Tao estimate to the unsmoothed Wilson cylinder, retaining the whole-history and tangential costs. Arithmetic and Euclidean comparisons require separate checks of common inputs and overlap. [tensor45.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor45.md) · [tensor45.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor45.py) · [TENSOR45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR45.txt)
+
 **EL45.** Stochastic localization on the true adjacent-slice pair gives a conditional loss criterion. For small precision the radius information is of order $Nt^2/\beta^2$ and the additional directional information on the orbit is of order $Nt^4/\beta^2$ up to a winding error. The full covariance budget fails. [external45.md](../../../../../research/mass-gap/ym4d-20261215/followup/external45.md) · [external45.py](../../../../../research/mass-gap/ym4d-20261215/followup/external45.py) · [EXTERNAL45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL45.txt)
 
 **EC45.** Even the projected covariance operator pays order $\beta$ on the late observation interval on some admissible large volumes. Four separate gauge- and flat-invariant plaquette readings realize the local obstruction. [elcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/elcheck45.md) · [elcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/elcheck45.py) · [ELCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ELCHECK45.txt)
@@ -602,6 +608,12 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SX45 → prove the short upper and bound the undifferenced centered long return on a total matched family on the same trajectory. A surviving extra invariant cannot evade the latter under these premises.
+
+- argued: TC45 → test whether the conditional copy cost can be reduced before any label selection.
+
+- argued: TK45 → look for a stronger whole-row estimate which survives correlated noise and both orderings. A global static sign is invisible to changes.
 
 - argued: EL45 → bound drift for fixed matched observables and their late iterates after conditioning. Initial information does not bound terminal-time loss.
 

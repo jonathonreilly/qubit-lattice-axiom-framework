@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the sparse paired placements in SX45 for the zero-space test. Paying for one witness per occupied level works even for block counts much larger than any power of the row length. Discard the gain if projected level coverage, the time-half square bound or uniform discrepancy fails. A later sub-two heat or a vanishing undifferenced return is still needed under the indicated short upper.
+
 17 December 2026 UTC. Abandon the projected operator budget as a uniform criterion on arbitrary volumes. Direct posterior estimates show many large directions even after projection to symmetric plaquette readings. Keep the fixed-observable drift route distinct, and test it for both long waits and rare fields.
 
 17 December 2026 UTC. Test both gains on the actual joint sampling. Height averaging inside a single Wilson polynomial works only after paying the sign count and keeping shared-height correlations. For nearly dependent marks use the projected current norm before truncation. Reverse either extension if the shared-input or exceptional-set costs exceed its stated margins.

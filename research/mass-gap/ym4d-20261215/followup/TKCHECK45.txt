@@ -1,0 +1,5 @@
+two-cube assignments 6561
+common change, side 4 mean distinct labels > 4, repeated start = 4
+common change, side 9 mean distinct labels > 4, repeated start = 4
+common change, side 16 mean distinct labels > 4, repeated start = 4
+spectral power 1/5 short exponent 1/6

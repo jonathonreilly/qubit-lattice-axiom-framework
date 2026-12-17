@@ -1,0 +1,10 @@
+ring 7 r 2 projected norm 15/224 return 165/3584 distinct part 617/25088 independent fields 5/512
+ring 7 r 4 projected norm 90903/4917248 return 1336941/157351936 distinct part 171951/157351936 independent fields 905/3670016
+ring 8 r 2 projected norm 309/4096 return 729/16384 distinct part 53/2048 independent fields 35/4096
+ring 8 r 4 projected norm 95679/4194304 return 68475/8388608 distinct part 104229/67108864 independent fields 905/4194304
+side 7 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 1]
+side 8 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 2]
+side 18 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 2]
+side 31 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 1]
+side 64 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 2]
+side 96 seven mixed fiber maxima [1, 1, 1, 1, 1, 1, 2]

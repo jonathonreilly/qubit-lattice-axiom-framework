@@ -3,6 +3,8 @@ lease_until: 2026-12-17T10:37:00Z
 
 ## State of attack
 
+**PR49.** At the MC35 calibration the exact zero-momentum neutral heat after deleting the two leading levels exceeds $L^{3-2\alpha+2\kappa}$ eventually, $\alpha=C_* E_c$, some fixed $\kappa>0$. The two-mark estimate handles antipodal aliases. Thus $B_j\le2+O(L^{3-2\alpha})$ or $p_P\ge1/2-O(L^{3-2\alpha})$ suffices for ZM49 at infinity when $\alpha>3$. The projected CP49 comparison can use the same tolerance. These are sufficient tests. No such upper or full matching is proved. [reserve49.md](../../../../../research/mass-gap/ym4d-20261215/followup/reserve49.md) · [reserve49.py](../../../../../research/mass-gap/ym4d-20261215/followup/reserve49.py) · [RESERVE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RESERVE49.txt)
+
 **MA49.** On all link-multiaffine polynomials of degree at most $d$ the true normalized raw transition has Rayleigh quotient at least $5000^{-d}$ for $\beta\ge2$, uniformly in volume. On three centered spatial plaquette sums this supplies the tail needed for ZM49 even at zero-sector heat $B_j=2$ without strict slack. A heat upper and the construction are separate. [multiaffine49.md](../../../../../research/mass-gap/ym4d-20261215/followup/multiaffine49.md) · [multiaffine49.py](../../../../../research/mass-gap/ym4d-20261215/followup/multiaffine49.py) · [MULTIAFFINE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MULTIAFFINE49.txt)
 
 **CK49.** The gauge derivative in a common frame bounds the change of the soft curl directly. The listed OU49 estimates would extend the pressure bound to $\lambda^{51/50}$ by new choices of the shell powers. These require the same unverified chart inputs and still allow gapless heat. [check49.md](../../../../../research/mass-gap/ym4d-20261215/followup/check49.md) · [check49.py](../../../../../research/mass-gap/ym4d-20261215/followup/check49.py) · [CHECK49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK49.txt)
@@ -724,6 +726,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PR49 → bound projected heat at the positive crossing, or exclude $B_j\ge7$ and estimate the integrated projected resolvent of §5 on $2<B_j<7$. Verify the two-mark deletion, the full stationary interpolation, and matching on all bounded generating families.
 
 - argued: MA49 → sharpen the exponentially small reserve at the actual MC35 positive calibration and test the endpoint upper in the spatially invariant neutral sector. Check the multiplicative correction and one-link estimates.
 

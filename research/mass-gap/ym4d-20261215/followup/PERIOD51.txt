@@ -1,0 +1,5 @@
+signed integral 0.000104703153  spectral loss 0.000102343561  coefficient mass 1006.54499
+wrong first orientation rejected
+cluster cap 0.665415321  nearest-only miss 4.79895817
+dyadic z 0.999984741  off 2.27089318e-05  tail 0.21875  reused 0
+dyadic z 0.25  off 0.800536931  tail 0  reused 0

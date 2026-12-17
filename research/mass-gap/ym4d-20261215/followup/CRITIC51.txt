@@ -1,0 +1,5 @@
+circle event 2277462456/68963617361 hit fraction 3/5 auxiliary row 731/1410
+transition charge and allowance (rounded) 2.2456582 3.4684131
+mean length and odd variation at third hit 13/3 3178256/496349
+folded variation below required lower bound 792536/496349 < 4
+reversal comparisons 56 missing-last-hit control 3936438/51833017 0

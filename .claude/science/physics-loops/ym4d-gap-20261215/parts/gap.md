@@ -3,6 +3,8 @@ lease_until: 2026-12-17T12:40:00Z
 
 ## State of attack
 
+**CV51 and PER51.** A reversible path stopped at large increments pays the two thermal endpoints and recovers a plane tail with exponent $c\min(\eta^2 L,\eta L^{3/5})$ and explicit heat price. A separate common-period polynomial bounds weighted returns without a rank bound, prices clusters of splittings together and treats invisible levels separately via a positive mixture of dyadic periods. The short heat and visible-state tests remain open. [critic51.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic51.md) · [critic51.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic51.py) · [CRITIC51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC51.txt) · [period51.md](../../../../../research/mass-gap/ym4d-20261215/followup/period51.md) · [period51.py](../../../../../research/mass-gap/ym4d-20261215/followup/period51.py) · [PERIOD51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD51.txt)
+
 **MA51.** Under the open long-heat hypothesis of MAT50, bounded marks of vanishing physical time width commute at spacelike separation on the buffered completion, and products agree at disjoint spatial boxes. This gives a positive-energy exclusion for these marks with any subcubic power of auxiliary log heat in the specified iterated limit. A missed low band must disappear from every fixed local slice prediction in (9). [match51.md](../../../../../research/mass-gap/ym4d-20261215/followup/match51.md) · [match51.py](../../../../../research/mass-gap/ym4d-20261215/followup/match51.py) · [MATCH51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH51.txt)
 
 **SC51.** Keep a long-arc column almost unpredictable in mean during Gaussian preparation. An independent terminal draw from each of the raw and projected posteriors has scalar success probability $p\le e^\epsilon/B+C\sqrt{K\Delta}$ with $\Delta=\log(B_{j-1}/B_j)$. A strict majority at $K=C_0m/(1+\log B)$ on enough odd periods would give heat below two for sufficiently large feasible $C_*$. An exponentially slow sign reaches the half threshold. The population bound remains open. [scalar51.md](../../../../../research/mass-gap/ym4d-20261215/followup/scalar51.md) · [scalar51.py](../../../../../research/mass-gap/ym4d-20261215/followup/scalar51.py) · [SCALAR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SCALAR51.txt)
@@ -760,6 +762,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CV51 (2), PER51 (5),(7)–(11) → compose at $\lambda\asymp\sqrt{L\log L}$, including the real price of every short circle. Enlarge the thin frequency band using the later heat. Test the resulting witness on the stationary dyadic mixture at the original coupling.
 
 - argued: MA51 (2),(5),(9) → bound the residual for the original fixed-width filtered MC35 mark in (7), or detect every occupied low band by one bounded slice predictor. Inspect whether the spatial separation argument can control an entire remote prefix for finite-width marks, and retain the auxiliary-box upper in the right limit order.
 

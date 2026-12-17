@@ -1,0 +1,8 @@
+Prefix purities 39593/77618 39593/77618 1
+Prefix purities 39593/77618 144913/271663 1
+Nonzero remainders caught on omitted points 61
+Two-node extrapolation absolute coefficient cost 189.415706
+Omitting the width offset fails at all tested waits
+L, degree, massive log heat, Bose log heat floor, bit log cost 1000 4 0.001 0.8749 6.6817
+L, degree, massive log heat, Bose log heat floor, bit log cost 1000000 72 1e-06 1.111e+08 95.988
+L, degree, massive log heat, Bose log heat floor, bit log cost 1000000000 1525 1e-09 3.2923e+16 995.58

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. SL47 extends detection of hidden zero weight past polynomial waits. Test the conditional sum at the critical half threshold even at larger fixed logarithmic periods. Keep absolute and normalized returning signals distinct.
+
 17 December 2026 UTC. [Round 47](../../../../research/mass-gap/ym4d-20261215/followup/sources46.md) starts by resolving the exact two-circle purity loss into bounded nonnegative conditional increments. Attack size bounds on the priced signal, keeping the stationary calibration and independent controls.
 
 17 December 2026 UTC. Resume with the [round 46 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources46.md). Work at the unretuned positive calibration. Seek the conditional information price of the actual opposite slices and test the slowest direction in an admissible logarithmic window. Verify the physical identification separately.

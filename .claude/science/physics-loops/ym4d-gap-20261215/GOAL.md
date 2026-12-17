@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Keep the two common-period transfers distinct. Compare conditional path products and overlapping independent layers with an estimator using additional longer Wilson circles. Both charge each shared random draw exactly. Stop a population estimate that only detects the sampling law and misses the matched stationary sector.
+
 17 December 2026 UTC. The scalar density of EX50 (7) gives a concrete interior estimate for the projected heat. Use the full conditional variance measure, including rare histories. Fixed directions can pass a concentration test in a gauge model with an exponentially slow sign. Abandon any argument that drops the adaptive choice.
 
 17 December 2026 UTC. A stationary comparison at just one period can use the stronger short-lag exponent of CR50 without extending it to all delays. Keep the longer JD50 estimate where the test needs bounded witnesses. Reject a direct thermal substitution if one vanishing-mass state changes the result.

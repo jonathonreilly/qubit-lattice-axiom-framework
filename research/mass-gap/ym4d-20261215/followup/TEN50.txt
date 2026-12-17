@@ -1,0 +1,8 @@
+weighted cycle means and second moments, shared-index expansion
+k=4 roots=(0, 1) MSE=0.1759101 independent-path error=0.0870851343
+k=4 roots=(0, 2) MSE=0.199856174 independent-path error=0.091874349
+k=4 roots=(0, 3) MSE=0.1759101 independent-path error=0.0870851343
+k=3 roots=() MSE=0.103772554 independent-path error=0.030624783
+L=16 reset B=15 A=1, rare cell Q in [0.1171875000,0.1171875000] A in [0.1361117386,0.1361117386]
+L=64 reset B=63 A=1, rare cell Q in [0.0307617188,0.0307617188] A in [0.1353803906,0.1353803906]
+Reused-root and independent-path errors detected. No Wilson sampling.

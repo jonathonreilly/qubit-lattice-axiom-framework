@@ -1,0 +1,13 @@
+circle B, c11, c13, c33, mixture 2.5625 0.282590839 0.337198186 0.498786449 0.416376435
+circle mixture at 5 0.550988955
+stationary q, Q, EW^2, wrong circle mean 0.0616666667 0.254392628 9.79889748 0.462515182
+float r, TV, mean variance, mean energy, chord^2, 2D 1 0.354965278 0.303380843 0.129877769 0.135738761 0.449656029
+float r, TV, mean variance, mean energy, chord^2, 2D 7 0.0197447193 0.0163046501 0.00659521708 0.000413381194 0.00134770305
+legs, scaled mean, second 0 1 0.176719572 4
+legs, scaled mean, second 2 0 0.119179038 1.41375657
+legs, scaled mean, second 1 2 0.0846950146 5.65502629
+legs, scaled mean, second 2 3 0.0468668038 0.957905069
+legs, scaled mean, second 3 3 0.0357483082 0.459087711
+sign eta, stationary TV, heat, purity 0.5 0.5 2 0.5
+sign eta, stationary TV, heat, purity 1e-06 1.999998e-06 2 0.5
+Reusing one segment gives swap 1, whereas the stationary hinge above is positive.

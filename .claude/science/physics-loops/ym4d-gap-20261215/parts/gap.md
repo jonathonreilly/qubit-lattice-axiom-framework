@@ -3,6 +3,8 @@ lease_until: 2026-12-17T02:22:00Z
 
 ## State of attack
 
+**CR41 and RH41.** Conditional on the stated local estimates, the unsmoothed first crossing has βₘ = o(m^(80/37+δ)) for every δ > 0. The explicit lower bound on liminf βₘ/m improves by 16/3 at the same margin. At β/m tending to a positive constant the selected rays have a non-Haar conditional heat law after centering. This is not the physical transfer heat. The crossing’s spectrum remains open. [cr41.md](../../../../../research/mass-gap/ym4d-20261215/followup/cr41.md) · [cr41.py](../../../../../research/mass-gap/ym4d-20261215/followup/cr41.py) · [CR41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CR41.txt) · [rh41.md](../../../../../research/mass-gap/ym4d-20261215/followup/rh41.md) · [rh41.py](../../../../../research/mass-gap/ym4d-20261215/followup/rh41.py) · [RH41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RH41.txt)
+
 **AF41.** Given earlier Wilson inputs, averaging aligned quaternions before imposing the random divergence gives a chart with polylogarithmic maximum scaled link for √β ≥ M^(1+δ) through M¹⁰. At √β ≥ M^(6/5+δ), TB41 also controls the centered curvature against every deterministic ball weight in this frame. The quadratic curl cost still needs a separate estimate. [averagedframe41.md](../../../../../research/mass-gap/ym4d-20261215/followup/averagedframe41.md) · [averagedframe41.py](../../../../../research/mass-gap/ym4d-20261215/followup/averagedframe41.py) · [AVERAGEDFRAME41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/AVERAGEDFRAME41.txt)
 
 **TB41.** Under the stated Wilson estimates, arbitrary deterministic weights bounded by l⁻² on a side-l dyadic cell give a uniformly bounded second moment for the transported curvature at m^(6/5+δ) ≤ √β ≤ m⁹. This uses the actual marked row kernel. The crude divergence bound on a row fails the power test. [tree41.md](../../../../../research/mass-gap/ym4d-20261215/followup/tree41.md) · [tree41.py](../../../../../research/mass-gap/ym4d-20261215/followup/tree41.py) · [TREE41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TREE41.txt)
@@ -482,6 +484,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CR41 §§1–4 and RH41 (1)–(3) → recheck the rebase of each omitted derivative on its actual suffix. At β comparable with m replace independent Haar erasure by the centered conditional heat convolution, retaining the correlated modal rotations. Estimate the surviving long-wait energy weight before calibrating a gap.
 
 - argued: AF41 (1)–(5) → estimate the quadratic curl in SH40 (16) without losing a short radius on every term. Recheck the boundary of the shifted lifts and the derivative at the anchoring corner.
 

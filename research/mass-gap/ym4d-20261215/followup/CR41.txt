@@ -1,0 +1,11 @@
+a 40/37 largest exponent 0 at near,deletion,contraction,box_residual
+third, sweep, phase, outer, prefix, row residual -1/74 -7/37 -17/37 -9/37 -27/37 -3/74
+a 40037/37000 largest exponent -1/500 at deletion,box_residual
+a 11/10 largest exponent -7/185 at deletion,box_residual
+adverse old_small_core 1963/18500
+adverse absolute_prefix 12889/37000
+r,s 2 4 ceiling of weighted sum / target 3259 kernel replaced by 1 105664
+r,s 4 2 ceiling of weighted sum / target 487 kernel replaced by 1 46481
+r,s 4 4 ceiling of weighted sum / target 406 kernel replaced by 1 46481
+r,s 8 4 ceiling of weighted sum / target 712 kernel replaced by 1 363733
+r,s 8 8 ceiling of weighted sum / target 594 kernel replaced by 1 363733

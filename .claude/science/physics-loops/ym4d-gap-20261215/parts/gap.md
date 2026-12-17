@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:47:45Z
+lease_until: 2026-12-17T15:50:36Z
 
 ## State of attack
+
+**PS53.** The logarithmic angular upper bound has sharp factor two even with both arcs powers of one strictly positive reversible transfer and a nonnegative crossing factorization. Four coordinates already refute factor one by exact bounds. The example has vanishing radial costs in the stated limits. The Wilson lower test stays open. [powers53.md](../../../../../research/mass-gap/ym4d-20261215/followup/powers53.md) · [powers53.py](../../../../../research/mass-gap/ym4d-20261215/followup/powers53.py) · [POWERS53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/POWERS53.txt)
 
 **OD53.** On MA53’s volume-first laws the part of a local word left after subtracting its 01 square average has squared mass below energy r at most a constant times (Rr)² times its raw squared norm. A massless Gaussian saturates this power and defeats relative contraction. In the continuous construction eight offsets per word at each support size recover every bounded positive band, with a fifth-root loss down to zero. BA53’s surviving packets force surviving square averages. [odd53.md](../../../../../research/mass-gap/ym4d-20261215/followup/odd53.md) · [odd53.py](../../../../../research/mass-gap/ym4d-20261215/followup/odd53.py) · [ODD53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ODD53.txt)
 
@@ -804,6 +806,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: PS53 (1)–(3) and §3. Even the common powers in AS53 do not allow the factor in front of the negative log overlap to exceed one half by a universal positivity argument. The sharp family varies the alphabet with the period.
+
+- open: Exploit the half-trace Wilson kernel or matched initial heat beyond this obstruction. Bound the actual combined loss of AS53 (6) from below, with vanishing scaled charges over the required periods. The example does not decide this lower bound.
 
 - argued: OD53 (1)–(9) in the paired-period setting of MA53. Sign under reflection followed by tangential averaging buys two powers without a seed. Quantitative recovery uses a polynomial in the joint translation multipliers and (8) at very small momentum.
 

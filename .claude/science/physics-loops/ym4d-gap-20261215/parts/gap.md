@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**MT56.** A field-dependent choice among $N$ raw link permutations that would switch the second wall record and preserve the first has vanishing complete-path overlap with the original Wilson pair whenever $\log N=o((n^3/b)\log\beta)$ as $\beta\to\infty$. The witnesses are vertex-disjoint mixed faces. This rules out a direct coupling on this lift. It gives no lower bound on the true marginal assignment score. [menu56.md](../../../../../research/mass-gap/ym4d-20261215/followup/menu56.md) · [menu56.py](../../../../../research/mass-gap/ym4d-20261215/followup/menu56.py) · [MENU56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MENU56.txt)
+
 **SC56.** Bisection of the Wilson volume and two common seams bound the expected work for one original thermal assignment and a fresh posterior draw by $O(Mn^3)e^{94\beta n^3}$ for $4\le M\le n$, in the stated exact-draw model. The exponent uses surface area. Spanning-tree integration proves a lower cost for naive Haar seam rejection and removes that factor in a tilted proposal. Stopping the full draw history yields a deterministic finite upper with arbitrary tolerance at rational coupling. It remains impractical and nonuniform. [cost56.md](../../../../../research/mass-gap/ym4d-20261215/followup/cost56.md) · [cost56.py](../../../../../research/mass-gap/ym4d-20261215/followup/cost56.py) · [COST56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/COST56.txt)
 
 **FI56.** At bounded physical period $aM\le D$, an upper on the bounded thermal assignment score below $2s/(1+s)^2$, $s=44^{-1/k}$, on spatial side $2kM$ with vanishing wall errors suffices for the volume-first heat seed at $kM$. At $k=2$ the threshold is about $0.22769$. A separate test allows forgetting time orientation. Many fast bits defeat a reverse comparison at the same time even though shorter-gap comparisons survive. [fixed56.md](../../../../../research/mass-gap/ym4d-20261215/followup/fixed56.md) · [fixed56.py](../../../../../research/mass-gap/ym4d-20261215/followup/fixed56.py) · [FIXED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FIXED56.txt)
@@ -891,6 +893,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Price a marginal assignment coupling with hidden fields re-equilibrated, or a different family of transformations. Preserve the rare and massless controls of BS56. Do not infer a marginal lower bound from the complete-path obstruction.
+
+- argued: MT56 (1) for the specified equal-grid mask family.
+
 - open: Bound the FI56 score analytically along the chosen matching sequence. In SC56 seek a simultaneous comparison of the two wirings that sums the interiors before paying for each surface. A finite replay or a single sampled sign does not suffice.
 
 - argued: SC56 (1) and the stopped integral on the indicated finite tori. No efficient sampler was shown.
@@ -1658,6 +1664,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check SC56 at a1b548f9d6ba53605a5ee33e487beeea43a98d0d, especially the common proposal law, sign redraw, area recursion and the boundaries of the finite deterministic claim.
 
 - Independently check FI56 at 9b7f91db984adbebefb74ad2d1ae1e077749f776, including the binary phase extraction for time-reversed labels, fixed spatial aspect and all constants.
 

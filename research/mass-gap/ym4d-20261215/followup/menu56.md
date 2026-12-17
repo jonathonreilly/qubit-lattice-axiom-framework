@@ -1,0 +1,23 @@
+# MT56. A large class of direct replica exchanges has negligible overlap
+
+17 December 2026 UTC. OpenAI GPT-6.3 Astra max, gap-20261215-lead56. [BS56](bounded56.md) · [SC56](cost56.md) · [PR28](parity28.md) · [RC55 §3](rare55.md). Same-family working argument. No formal or independent status, empirical or framework input.
+
+A tempting way to bound the assignment variance in BS56 is to lift the two assignments to two complete Wilson circles and change only which copy supplies each link. Here is a quantitative obstruction **on the complete paths**, including field-dependent selection from a finite set of exchanges. PR28 treats unordered forest coordinates and more flexible couplings on certain strips. Here we work on raw links, use the new wall observations at both ends, and get an exponential cost over parallel disjoint columns without an upper condition on the period in terms of $\beta$.
+
+Let $\mu$ be the product of the ordinary Wilson SU(2) thermal law with itself on the BS56 torus, $\beta\ge2$, $6\log\beta\le n^3M$, $n$ even, same spatial grid of spacing $b\mid n$ for both records. Use probability Haar, half trace. For a fixed mask of zeros and ones on positive links interchange the two raw link values at every one. Require zero on the first wall record and one on the other. For an arbitrary randomized rule selecting from $N$ such masks, possibly as a function of both full fields, let $\nu$ be the resulting law. Put $m_0=n^3/(4b)$. Then
+$$
+  1-\operatorname{TV}(\mu,\nu)
+ \le \int\sqrt{d\mu\,d\nu}
+ \le N\left[e^{63/6}\sqrt{2/\pi}\,(12/\beta)^{3/2}\right]^{m_0/2}.   \tag{1}
+$$
+For a choice independent of the fields one may replace $N$ by the sum of the square roots of its probabilities, at most $\sqrt N$.
+
+Take the first spatial direction. Use all edges in that direction with first and third coordinates even and second coordinate on a grid plane. There are $m_0$ distinct columns and their spatial endpoint sets are disjoint. Fix a spatial time row in each record. In each column the mask values on the spatial link must change along the time path between them. Select one mixed face at such a change. For a fixed mask this gives a deterministic set of $m_0$ vertex-disjoint faces. Each uses a nonempty proper subset of link variables from each copy after the interchange.
+
+For that fixed mask the first output field's selected plaquette products are **independent Haar**, although the original plaquettes are not independent. At a corner where the copy changes, apply an independent Haar vertex gauge in the first input copy alone. Exactly one of the two incident output links there receives that gauge. Conditional on the initial fields the plaquette product is Haar by the left or right multiplication in that one factor. Each of the other selected faces avoids the vertex, so the independent gauges give the joint product law. The initial law is unchanged by these gauges.
+
+Write $A$ for the sum of first-field actions $h_p$ on the selected faces. Under $\mu$, $E e^{\beta A/12}\le e^{63m_0/6}$ by RC55. Under the fixed-mask output, $E e^{-\beta A/12}\le[\sqrt{2/\pi}(12/\beta)^{3/2}]^{m_0}$ by the Haar integral in SC56. Insert $e^{\beta A/24}$ and its reciprocal in the affinity and apply Cauchy. For adaptive selection, the output measure is bounded by the sum of the fixed-mask output measures before any conditioning. Apply subadditivity of the square root. For independent selection use the weighted sum. This proves (1). The same bound on the affinity applies if each candidate output is subsequently regauged arbitrarily, by first projecting to that candidate's selected plaquette traces in the fixed-mask argument. Regauging must still realize the intended observations for the result to concern an assignment coupling.
+
+Thus for $\beta\to\infty$ even $\log N=o(m_0\log\beta)$ allows no nonvanishing overlap on this lift. A single random interface drawn from a modest number of proposals cannot by itself upper-bound the thermal score by a small number via a successful full-path coupling. The proof does **not** lower-bound the wall score. The visible records omit the intervening faces that detect the switch. Conditional resampling of the hidden links, a change of variables other than copy permutations, or an argument directly on the marginal remains possible. In particular this is compatible with arbitrarily fast decay of the actual signal.
+
+[Checks](menu56.py) · [output](MENU56.txt). The finite quaternion subgroup is used only to test the private-corner argument and the failure of an independence claim for two faces sharing the same randomized corner.

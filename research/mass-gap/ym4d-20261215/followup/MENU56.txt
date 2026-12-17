@@ -1,0 +1,8 @@
+14 proper masks, 64 independent outputs, 8 with a shared gauge
+side, spacing, disjoint witnesses 8 2 64
+side, spacing, disjoint witnesses 12 3 144
+side, spacing, disjoint witnesses 16 4 256
+side, spacing, disjoint witnesses 24 6 576
+beta, log fixed-mask upper per witness 100 3.54690667
+beta, log fixed-mask upper per witness 1000000 -3.36084861
+beta, log fixed-mask upper per witness 1000000000000 -13.72248153

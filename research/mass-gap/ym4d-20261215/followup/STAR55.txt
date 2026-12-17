@@ -1,0 +1,9 @@
+radial threshold limit 0.89325
+beta 2 minimum tested derivative margin 0.098716364
+beta 8 minimum tested derivative margin 0.025222257
+beta 50 minimum tested derivative margin 0.0093500173
+beta 200 minimum tested derivative margin 0.022511275
+geometry n,j 4 1 max discarded 94
+geometry n,j 5 2 max discarded 97
+geometry n,j 8 1 max discarded 97
+planted false pass, mass 1e-07 correlation 0.999999900

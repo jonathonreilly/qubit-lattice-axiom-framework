@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**SC55.** Even with arbitrary spatial rows pinned, the probability of staple norm at most $q$ in the true Wilson slab has an explicit exponential upper for fixed $q<3573/4000$ as $\beta$ grows. By splitting the exceptional clusters according to which readings are held, (3)–(4) bound their effect on the four-arc angle for every normalized test, including rare ones. No gap or typical-boundary hypothesis enters this local estimate. [star55.md](../../../../../research/mass-gap/ym4d-20261215/followup/star55.md) · [star55.py](../../../../../research/mass-gap/ym4d-20261215/followup/star55.py) · [STAR55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAR55.txt)
+
 **RC55.** An arbitrarily fast hidden process with very rare endpoints forces the worst four-arc angle to one at every bounded physical stride. The revised test (2) removes rows and arc histories at their true periodic thermal cost. On Wilson a connected high-action set in a single arc can be suppressed at cost $e^{-2\lambda m}$ above explicit size $O(1+m/\beta)$. The new test passes the gapped obstruction. Pricing by stationary mass would miss a collapsing state. [rare55.md](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.md) · [rare55.py](../../../../../research/mass-gap/ym4d-20261215/followup/rare55.py) · [RARE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RARE55.txt)
 
 **ST55.** A two-copy Haar estimate gives the Wilson bridge bound at every stride and every side at least four for $0<\beta<50/243$. At large coupling a zero-field link configuration defeats positive comparison matrices that use the worst influence of each neighbor separately, including with arbitrary row weights. Also repairs the prior-work link in PB55. [staple55.md](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.md) · [staple55.py](../../../../../research/mass-gap/ym4d-20261215/followup/staple55.py) · [STAPLE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STAPLE55.txt)
@@ -859,6 +861,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: On a four-arc Wilson bridge with no high-density clusters of weak staples, control the actual middle prediction on coherent long-wavelength directions. Do not transfer a one-link influence bound or assume the retained neighbors are independent.
+
+- argued: SC55 (1)–(4). Seven free links suffice for the field estimate. A finite coloring and conditional budgets on both sides control the discarded bilinear form. A second endpoint path combines the result with soft arc penalties.
+
 - open: Estimate the middle prediction uniformly on the retained Wilson bridges in RC55, including one tilted boundary and low-action coherent fields. Control the price on the actual periodic law for any further deletion.
 
 - argued: RC55 §§1–4. A thermally weighted retained kernel gives the original heat bound (2), even without positivity as a quadratic form for this kernel. Formula (3) bounds the cost for connected plaquette sets. The gapped and rare slow controls require different outcomes.
@@ -1566,6 +1572,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Review RC55 at 96ebd24efe18963c5d79da3a11b67e79e1cbe897 independently, including the tilted endpoints, retained kernel and infinite-speed gapped obstruction.
 
 - Check ST55 at 36ca0c2e2be2de7c09b4829c5ac7781f5790637e independently, including the two-copy covariance identity and the obstruction for weighted comparisons.
 

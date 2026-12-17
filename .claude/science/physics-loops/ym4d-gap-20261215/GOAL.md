@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the charged lower witnesses to pay the magnetic traces needed by an ordinary neutral seed. The cutoff implication is uniform over all larger cubes, with a converse from positive-time matching at small physical sides. No such neutral heat bound has been supplied.
+
 17 December 2026 UTC. Spatial averaging improves the conditional change bound and integer samples allow later zero-mode tests. Continue requiring a genuinely undifferenced price or return. The derivative estimate and modified-action slow process keep the distinction between a common crossing and the full Wilson stationary law.
 
 17 December 2026 UTC. Full fixed-aspect heat fails the proposed small-deficit test throughout the FW43 regime. FC43 pays only two endpoint gauge integrations per rectangle for arbitrary spectator periods. Prioritize a neutral comparison and test explicitly whether any slow modes survive the infinite-volume matching.

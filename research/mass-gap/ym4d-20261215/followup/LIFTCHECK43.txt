@@ -1,0 +1,7 @@
+character projections 256 forced flux classes 8
+all shear-invariant point masses [0, 7]
+solvable seam repairs 216
+mixed signed reads ['1815/35569', '2719/106707', '1815/71138', '2635/213414', '6205/213414', '1005/71138', '2087/142276', '3521/426828']
+signed acceptance, shift, purity 106021/853656 7042/106021 2010613503/44961809764 negative products 768
+projection gcd cases 18411 squeeze coefficient upper 6.024931318681318 massless parity log lower 0.0018657012282980762
+charged lower witness bound 0.00011237304490277054

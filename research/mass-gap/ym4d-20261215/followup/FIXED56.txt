@@ -1,0 +1,9 @@
+shape k, limiting ordered threshold 1 0.04345679012
+shape k, limiting ordered threshold 2 0.2276865669
+shape k, limiting ordered threshold 5 0.4347190002
+shape k, limiting ordered threshold 500 0.49999284
+balanced reversal, Gram, mean occupancy and 126 cuts passed
+L, true excess upper, observed D lower 4 0.0644945 0.39346934
+L, true excess upper, observed D lower 10 0.000977039 0.39346934
+L, true excess upper, observed D lower 30 9.31323e-10 0.39346934
+L, true excess upper, observed D lower 100 7.88861e-31 0.39346934

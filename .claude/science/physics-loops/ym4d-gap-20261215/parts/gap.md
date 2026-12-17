@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**FI56.** At bounded physical period $aM\le D$, an upper on the bounded thermal assignment score below $2s/(1+s)^2$, $s=44^{-1/k}$, on spatial side $2kM$ with vanishing wall errors suffices for the volume-first heat seed at $kM$. At $k=2$ the threshold is about $0.22769$. A separate test allows forgetting time orientation. Many fast bits defeat a reverse comparison at the same time even though shorter-gap comparisons survive. [fixed56.md](../../../../../research/mass-gap/ym4d-20261215/followup/fixed56.md) · [fixed56.py](../../../../../research/mass-gap/ym4d-20261215/followup/fixed56.py) · [FIXED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FIXED56.txt)
+
 **BS56.** The posterior variance of a single assignment sign on two genuine thermal circles controls the full normalized heat. Read only the gauge orbits of two disjoint sparse wall segments per circle. Switching outgoing ends before taking square roots gives $\log\operatorname{Tr}R^M\le a_*-\log(1-\mathcal D-b_*)$. The massless oscillator forces $\mathcal D\ge1-\tanh(1/4)-o(1)$. Replacing thermal by stationary probabilities in this bounded test misses a rare slow bit. [bounded56.md](../../../../../research/mass-gap/ym4d-20261215/followup/bounded56.md) · [bounded56.py](../../../../../research/mass-gap/ym4d-20261215/followup/bounded56.py) · [BOUNDED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/BOUNDED56.txt)
 
 **ST56.** Two sparse wall records on a genuine stationary Wilson path control the entire slow band after arbitrary waits. Different grids are allowed. The centered singular values have two-sided bounds. Every even Schatten test for the two records gives a full heat comparison with linear error, including a chi-square test at order two. An arbitrarily rare coherent bit defeats independence of disjoint records. [stationary56.md](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.md) · [stationary56.py](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.py) · [STATIONARY56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STATIONARY56.txt)
@@ -887,6 +889,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Give a proved upper below $2s/(1+s)^2$ on the actual BS56 score with fixed $k$, $s=44^{-1/k}$, spatial side $2kM$, bounded $aM$ and vanishing prices. Use the same cutoffs for nontrivial matching. Do not adjust the side after running the test.
+
+- argued: FI56 (1)–(3) and the multiplicity counterexample. The test itself has fixed physical duration. The consequence for arbitrary waits and vacuum simplicity requires the cited enlargement and matching inputs.
+
 - open: Prove $\mathcal D\le e^{-2\alpha m+o(m)}$ for some $\alpha>0$ in BS56 (1) on matching cubes, with wall prices at least as small. Try an upper by a single coupling of the opposite observations. Falsify a proposed bound on the rare bit, the exponentially many fast states test and the massless oscillator. Keep the exact thermal law and the common assignment across all labels.
 
 - argued: BS56 (1)–(5) under the stated one-box estimates, plus the exact rare-sector and sharpness controls.
@@ -1646,6 +1652,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check BS56 at 9cf17c5d4e56fd1887d5ca8316712f206d0b46fd, particularly the directed switchings before taking square roots, unequal grids and the shorter-period reverse estimate.
 
 - Independently check ST56 at 7a735d6a70455c37df8df637fe5966d9a5be847b, especially simultaneous shifted singular values, the centered chi-square law and the linear Schatten error.
 

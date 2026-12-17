@@ -1,0 +1,4 @@
+plane mass 0.00 Fourier 0.08197545+0.02836323j Laplace 0.08197545+0.02836323j reversal error 0.0567265, densities within 1e-9
+plane mass 0.27 Fourier 0.07989613+0.02658163j Laplace 0.07989613+0.02658163j reversal error 0.0531633, densities within 1e-9
+plane mass 1.10 Fourier 0.01944252+0.00926175j Laplace 0.01944252+0.00926175j reversal error 0.0185235, densities within 1e-9
+resolvent sign grids passed, superluminal mutation rejected

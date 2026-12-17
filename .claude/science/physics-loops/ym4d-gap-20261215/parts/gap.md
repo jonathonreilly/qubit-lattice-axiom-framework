@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**MC55.** For each buffered local word on the common matched law, its positive-energy measure in invariant mass squared and spatial momentum is equivalent to the product of its own mass law and Lebesgue momentum. The diagonal reflection gives a Fourier to Laplace identity conditional on plane mass and transverse momentum, and (5) prices narrow windows by the two corresponding projected norms. The proof does not require a continuous rotation action. Arbitrarily light masses can still have arbitrarily small weight. [mass55.md](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.md) · [mass55.py](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.py) · [MASS55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MASS55.txt)
+
 [Round 55](../prior/round55.md) bounds the angle of a near-saturating loss vector with **every** strip at once. Its best single-strip relative error tends to one for any bounded width ratio. Test gain on delocalized states in the entire axial band. Keep the stationary heat, matching and simplicity obligations separate.
 
 **Round 54 handoff.** [sources54.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources54.md) gives the separate constructions, exact source boundaries and 14 replayed checks. The main open estimate is a uniform increase above $d_*=0.45806652\ldots$ in AW54 (4) on a total matched algebra. SL54 gives it in a fixed-width time-zero strip. A massless fixed-support control defeats extending it to unrestricted waits. Nontrivial physical matching and the entire zero sector remain separate.
@@ -841,6 +843,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: On the volume-first law use MC55 (4)–(5) to exclude small invariant masses on a positive-measure momentum set for each word of a total family at one common mass threshold. Test the cancellation cost in the signed diagonal measure. An unconditioned static space must be checked separately.
+
+- argued: MC55 (1)–(5) given the common reflection, matching and continuity hypotheses. Neither positive mass exclusion nor lower overlap bounds are obtained.
+
 - open: Establish the common linear gain beyond AW54 (4) for arbitrary matched superpositions and late survivors, or the physical heat test with the actual stationary vacuum and matched limits. Alongside either approach prove nontrivial physical matching and exclude extra invariant sectors on that same construction. See the ordered next steps in [sources54](../../../../../research/mass-gap/ym4d-20261215/followup/sources54.md).
 
 - open: Exclude AW54 near-equality sequences after arbitrary waits and superpositions. Test whether their cut representatives admit approximation to vanishing relative error in the loss form in a single strip of width $CL$ with one fixed $C$. Do not assume localization from the initial word or from density of the union of strips.
@@ -1512,6 +1518,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check the projection-angle bound in prior/round55.md at cde6af683dc48cd1d0d4ce80d530b163b7a3b3fc independently, especially its single-strip interpretation.
 
 - Seek independent checks of MA54 finite-alphabet perturbations and limiting laws, ST54 deformed contour bounds, AW54 stability and SL54 normalized late controls. No same-family replay supplies independent standing.
 

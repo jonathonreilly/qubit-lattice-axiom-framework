@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead48
-lease_until: 2026-12-17T09:42:00Z
+lease_until: 2026-12-17T09:51:00Z
 
 ## State of attack
+
+**DP48.** On three independent neutral circles, a squared determinant normalized by all six assignments and a bounded two-circle defect give the PM48 comparison as a difference of nonnegative means. If $\liminf p\ge11/25$ one may require only a fixed fraction above $5/7$ of the determinant mean, with the indicated additive error and $t^2\le1/2$. Fixed coefficient slack allows $O(1/u)$ independent triples at additive allowance $u$ and fixed confidence. Neither the Wilson comparison nor the purity floor is established. [det48.md](../../../../../research/mass-gap/ym4d-20261215/followup/det48.md) · [det48.py](../../../../../research/mass-gap/ym4d-20261215/followup/det48.py) · [DET48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DET48.txt)
 
 **PM48.** At the LT48 calibration write $Q(t)=E(1-W/t^2)_+$, $D=H_j-H_{2j}$. The weaker upper $Q(t)\le2(p-c_3)+o(\min(1,Y))$ with LT48's threshold conditions would give $1-r^j\gtrsim\min(D,t^2\sqrt D)$ and the full LW47 conclusion after matching. The new finite lower holds for every hidden sign regardless of its stationary mass. Finite positive kernels attain this order, and the checked positive semigroup loses a logarithm. The removed-zero massless gas fails the upper. [pair48.md](../../../../../research/mass-gap/ym4d-20261215/followup/pair48.md) · [pair48.py](../../../../../research/mass-gap/ym4d-20261215/followup/pair48.py) · [PAIR48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PAIR48.txt)
 
@@ -702,6 +704,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: DP48 → bound the two symmetrized integrals under the actual common-period law. Nearly diagonal three-state matrices rule out a pointwise comparison. Preserve the entire normalization, the fixed purity hypothesis for fractions and the independent-trial price.
 
 - argued: PM48 → attack the actual hinge upper at the unchanged MC35 coupling. Test whether the smaller Wilson powers give the same logarithmic gain on the mixed pairs as on like signs. Carry the joint arc and independent-circle costs into comparisons.
 

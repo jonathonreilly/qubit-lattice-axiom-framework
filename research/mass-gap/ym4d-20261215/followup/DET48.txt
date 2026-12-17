@@ -1,0 +1,7 @@
+classes 2 ratio 1 cut 1/8 prices 0 0
+classes 2 ratio 5/6 cut 1/2 prices 0 18432/329417454601
+classes 2 ratio 99/100 cut 1/8 prices 0 107307892224/34710525171296881
+classes 3 ratio 1 cut 1/8 prices 2/9 0
+classes 3 ratio 5/6 cut 1/2 prices 16875/79507 121/4792608
+classes 3 ratio 99/100 cut 1/8 prices 720447007500/3242449164401 23587399/567828405792
+restored tail tests 491

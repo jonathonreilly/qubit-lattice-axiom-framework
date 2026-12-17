@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:33:00Z
+lease_until: 2026-12-17T03:36:00Z
 
 ## State of attack
+
+**XR42.** On the named earlier Wilson estimates, conditional reflection of a rectangle extends its second moment with a factor of √2 per doubling. Together with a translated row estimate the local Maxwell comparison now reaches m^(30/29+δ) ≤ √β ≤ m⁹. This implies βₘ = o(m^(60/29+γ)) for each γ > 0 at the unsmoothed first crossing, without identifying the crossing itself. The conditional massless comparison still defeats every strict fixed-increment contraction on the surviving localized words there. [cross42.md](../../../../../research/mass-gap/ym4d-20261215/followup/cross42.md) · [cross42.py](../../../../../research/mass-gap/ym4d-20261215/followup/cross42.py) · [CROSS42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CROSS42.txt)
 
 **LF42 and OM42.** One skew partition gives the conditional positive edge (3−σ₁−σ₂−δ)/C on a total matched bounded span under a sublinear skew defect and short-time log heat power δ. A separate two-slice formula represents the exact normalized loss after each wait by all Gaussian derivative orders of a midpoint function plus its error in fitting an endpoint average. A midpoint Poincaré bound of order βa would suffice. The four-site control defeats substitution of a single noisy endpoint for general reversible Gaussian crossings. The required lower bound, both pressure inputs and vacuum simplicity remain open. [lift42.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift42.md) · [lift42.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift42.py) · [LIFT42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT42.txt) · [outside42.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside42.md) · [outside42.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside42.py) · [OUTSIDE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE42.txt)
 
@@ -504,6 +506,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: XR42 (1)–(5) → attack the two terms of size m³/λ^(29/10) by separating the large rotation from the local path change. The chart, the generator comparison and the first-crossing law still need separate checks.
 
 - argued: LF42 (1)–(3) and OM42 (1)–(5) → test the common skew defect against the short heat on a matching and bound the centered midpoint Poincaré quotient at scale βa on functions with both projection error and derivative cost O(a) in squared-norm units. Do not infer simplicity from pressure alone.
 

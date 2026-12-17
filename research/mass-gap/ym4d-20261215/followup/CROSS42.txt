@@ -1,0 +1,5 @@
+conditional chord identity and fourth-moment adverse ratio 32768/4225
+translated centered seam counts through h=16
+largest strict powers, box and row (m), cell (lambda), chart (M) -2/29 -31/580 -7/600 -13/2900
+both box residuals critical at 30/29 with failure of both coarser prices
+late ratio > .99 for gamma or static, < 1/8 after positive shift alone

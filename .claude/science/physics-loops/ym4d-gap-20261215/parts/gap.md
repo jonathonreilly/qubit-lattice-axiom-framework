@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**MA54.** A finite alphabet approximation with two vanishing interactions gives one translation-invariant Wilson Gibbs law at each fixed coupling with all six coordinate-swap reflections positive. The argument controls the joint correction at a shared cut. With the stated scaling inputs, one time phase can retain all spatial translations, a simple time vacuum and simultaneous bands in three momentum coordinates. The full momentum bound still permits arbitrarily low energy near zero. This selects a law, without identifying it with the ordinary stationary cubes or prescribing logarithmic running. [match54.md](../../../../../research/mass-gap/ym4d-20261215/followup/match54.md) · [match54.py](../../../../../research/mass-gap/ym4d-20261215/followup/match54.py) · [MATCH54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH54.txt)
+
 **HD54.** On the full stationary Wilson cubes a single excited heat at most $1/44$ at time $M\ge1024$, side $2M$, suffices for a rate of at least $(\log44-3.775)/M$ in lattice units on every cube of side $b\ge2M$. Incremental stretching uses an earlier transverse period. The ratio of the ordinary doubled partition function to the squared single one need only reach $1937/2025$. Both tests are open on the physical trajectory. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
 
 **ET54.** At any fixed positive coupling, the full remote tail equals the joint translation-invariant algebra of any translation-invariant Wilson Gibbs law, on the CU52 inputs. A joining with conditionally independent interiors can share only the phases. The finite bound uses exterior-dependent signs. A static limit defeats uniform extrapolation. [tail54.md](../../../../../research/mass-gap/ym4d-20261215/followup/tail54.md) · [tail54.py](../../../../../research/mass-gap/ym4d-20261215/followup/tail54.py) · [TAIL54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TAIL54.txt)
@@ -813,6 +815,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Establish a positive edge near zero momentum on the MA54 laws or transfer the full Wilson seed to compatible physical pairings. Check the matching and mesh running and the unconditioned zero sector. Compare all six swap laws to ordinary tori without assuming uniqueness.
+
+- argued: MA54 §§1–4 select one Gibbs law with all swaps at fixed coupling via a finite alphabet and removal of two perturbations. The joint scaling assertions use the previous translated Grams and packet hypotheses, plus MAT50 and CC50 where indicated.
+
 - open: Prove $p\ge1937/2025$ for the ordinary partition ratio of HD54 §3 on some refining cubes with bounded physical $aM$ and compatible nontrivial matching, or prove the earlier full filtered test (4). Check actual stationary pairings and density, including all possible near-zero sectors.
 
 - argued: HD54 (1)–(5) at common coupling on the full cubes under the stated transfer hypotheses. The physical bound conditional on matching is a loss at a fixed increment after every wait.
@@ -1434,6 +1440,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit [ET54 and HD54](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/09a72d52476234daa56eb82494f244e32b4ce478). Prioritize CU52 cut errors, unrestricted tails, the transverse secant, uniform larger cubes and physical transfer normalization. Same-family scrutiny supplies no standing.
 
 - Independent audit requested at [7cbe5409](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/7cbe5409948a1740620fc2cfadeed864cb38807d). Prioritize AS53 (3)–(7), PS53 (2)–(3), MA53’s paired-period reflection and local inputs, BA53’s time phases, and OD53 (1)–(9). Separately check the full-slice cap error in HC53 and RT53, the fixed-label redraws in TN53 and SP53, and the retained diagonal and late test in LT53. Same-family readings and ten finite replays confer no independent standing.
 

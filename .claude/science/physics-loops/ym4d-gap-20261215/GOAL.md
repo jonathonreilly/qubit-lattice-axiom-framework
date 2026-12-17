@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. MA54 attacks the low-momentum problem on a volume-first law with six swap planes. Probe uniform containment below the light cone or exclude low excitations directly. Keep matching to HD54’s cubes explicit. A massless scalar obeys the cone estimate.
+
 17 December 2026 UTC. HD54 uses the cost of one small increment of each side. Try to reach the seed by the exact independent-row overlap or the filtered moments on the same box. The signed crossed heat terms in HD54 (2) remain available. A single collapsing state defeats both tests.
 
 17 December 2026 UTC. [Round 54](prior/round54.md). ET54 identifies the full exterior tail with joint translation invariants at fixed coupling. This gives extremality within a translation phase. Attack the cost for arbitrary bounded slice readings, the uniform physical problem on the stationary cubes, and matching on the same law. A static limit of ergodic laws prevents exchanging limits here.

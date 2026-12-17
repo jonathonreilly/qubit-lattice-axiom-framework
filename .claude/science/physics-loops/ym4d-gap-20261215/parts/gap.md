@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**OA40.** The rooted inverse gains M⁻¹ from an interior column block to distant rows. Together with telescoping the frame changes and the improved perimeter estimate this extends the SH40 working separation and simple local vacuum argument to m^(4/3+ε) ≤ √β ≤ m⁹. It still allows arbitrarily low positive energies and misses the unsmoothed first crossing. [annulus40.md](../../../../../research/mass-gap/ym4d-20261215/followup/annulus40.md) · [annulus40.py](../../../../../research/mass-gap/ym4d-20261215/followup/annulus40.py) · [ANNULUS40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS40.txt)
+
 **SH40.** On the specified earlier local Wilson estimates, with m³ = o(β) and √β ≤ m⁹, expected total variation of all raw links inside side m against the exterior beyond side Dm has limsup at most C/D. This makes the time vacuum simple on every compatible countable bounded local extension at the noisy CE37 crossing. Adjoining the nonlocal windings instead gives a tensor factor with at least eight invariant directions. The surviving calibrated local signal still fails fixed-interval contraction. [shield40.md](../../../../../research/mass-gap/ym4d-20261215/followup/shield40.md) · [shield40.py](../../../../../research/mass-gap/ym4d-20261215/followup/shield40.py) · [SHIELD40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHIELD40.txt)
 
 **WT40.** Given log heat ≤ L^(δ+o(1)) at C log L with 0 ≤ δ < 1, the conditional edge on a densely matched span improves to min(3−δ,9(1−δ))/C. The proof trims two lists before propagation and charges common projection indices. With long-period heat retained, specific binary endpoint comparisons can replace short-period heat. A missing static or very slow factor can evade an incomplete test. [witness40.md](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.md) · [witness40.py](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.py) · [WITNESS40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WITNESS40.txt)
@@ -463,6 +465,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: OA40 (1)–(5) → test if directional cancellation at the remaining comparison, frame and short-field terms survives near the unsmoothed calibration. Absolute separation alone does not control a fixed interval after long waits.
+
 - argued: SH40 (1)–(20) → test the anchored determinant across an annulus, sharpen the changes of frame and compare the resulting coupling range to the separate MC35 crossing. Seek an estimate for relative late response. This absolute decorrelation is compatible with a massless local spectrum.
 
 - argued: WT40 (3)–(8) → bound the binary events for the same shifted marks at each threshold and distinguish a local critical tuning from a massive one. Do not replace a pair of exact tilted laws by independent placements inside a given Wilson history. The heat hypothesis, matching and vacuum still need proof.
@@ -758,6 +762,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check SH40 at b6d33d3a3b0bc1dbd26bf1d515f0f163a037ca2c, in particular the change of variables, raw insertions, cubic Hessian boundary terms, second-moment and first-moment estimates on the chart, conditional restoration and the extension to the limit space.
 
 - Check WT40 at 4476413db15257ce69a9cc72e60548a6bde6a3c8, especially the rank-three witness alternative, the rejection cost before propagation, the shifted strip argument and whether the two endpoint laws are the correct tilts.
 

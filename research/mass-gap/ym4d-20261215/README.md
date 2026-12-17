@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**EN57.** On spatial side $4M$ with vanishing wall prices, $|\log(u/v)|\le6/5$ except at displayed probability at most $1/16$ suffices by affinity. It remains open. The Wilson information entering the record from its immediate neighbors costs $O(n^3+\log\beta)$ after canceling the gauge tree and testing independent Haar faces. [enter57.md](followup/enter57.md) · [enter57.py](followup/enter57.py) · [ENTER57.txt](followup/ENTER57.txt)
+
 **Round 56 handoff.** [sources56.md](followup/sources56.md) gives the fixed-duration upper to try, the full normalized operator and stationary alternatives, the two primary reading records and the replay. A bound $|\log(u/v)|\le4/5$ on the integrated two-seam odds except at true displayed probability at most $1/16$ would suffice at $n=4M$ with vanishing wall errors. Establishing it or another sharp enough bound and achieving nontrivial matching remain open.
 
 **MT56.** A field-dependent choice among $N$ raw link permutations that would switch the second wall record and preserve the first has vanishing complete-path overlap with the original Wilson pair whenever $\log N=o((n^3/b)\log\beta)$ as $\beta\to\infty$. The witnesses are vertex-disjoint mixed faces. This rules out a direct coupling on this lift. It gives no lower bound on the true marginal assignment score. [menu56.md](followup/menu56.md) · [menu56.py](followup/menu56.py) · [MENU56.txt](followup/MENU56.txt)

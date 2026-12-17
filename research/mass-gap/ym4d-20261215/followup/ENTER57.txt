@@ -1,0 +1,6 @@
+target and new lower 0.772313433 0.790828770
+target and new lower 0.772313433 0.786256334
+stationary rare mass, thermal affinity, wrong argument 1e-07 0.5000005005 0.5000005005
+stationary rare mass, thermal affinity, wrong argument 0.3333333333 0.5392 0.5221334378
+stationary rare mass, thermal affinity, wrong argument 0.5 0.99980004 0.9992017556
+triangular Haar count leaves three windings

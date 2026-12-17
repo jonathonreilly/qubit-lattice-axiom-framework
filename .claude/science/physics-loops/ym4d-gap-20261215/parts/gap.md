@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead56
-lease_until: 2026-12-17T18:35:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead57
+lease_until: 2026-12-17T19:40:24Z
 
 ## State of attack
+
+**EN57.** On spatial side $4M$ with vanishing wall prices, $|\log(u/v)|\le6/5$ except at displayed probability at most $1/16$ suffices by affinity. It remains open. The Wilson information entering the record from its immediate neighbors costs $O(n^3+\log\beta)$ after canceling the gauge tree and testing independent Haar faces. [enter57.md](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.md) · [enter57.py](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.py) · [ENTER57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENTER57.txt)
 
 **Round 56 handoff.** [sources56.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources56.md) gives the fixed-duration upper to try, the full normalized operator and stationary alternatives, the two primary reading records and the replay. A bound $|\log(u/v)|\le4/5$ on the integrated two-seam odds except at true displayed probability at most $1/16$ would suffice at $n=4M$ with vanishing wall errors. Establishing it or another sharp enough bound and achieving nontrivial matching remain open.
 
@@ -894,6 +896,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Drive the EN57 information to a constant below $\log(1+1/\sqrt{44})$ at side $4M$ and bounded $aM$, or to exponential smallness at growing physical time. Test low diffusion modes under the same thermal law. Match a nonzero total system at those couplings.
+
+- argued: EN57 (1)–(3) at finite volume, conditional on BS56, H17 and the stated thermal estimates.
 
 - open: On a common scaling sequence with $aM$ bounded and spatial side $4M$, prove the FI56 upper on the displayed assignment mean square. Test the integrated ratio in the round 56 handoff before replacing the arc interiors by samples. Check the contribution of rare sectors. Establish nontrivial matched totality on this same sequence.
 

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:40:00Z
+lease_until: 2026-12-17T03:55:00Z
 
 ## State of attack
+
+**BF42.** A true binary threshold, alternating row orientations and a transverse reflection sharpen PL42. With A = 1 + log Z₂ᵤ = o(L) at length C log L, every tested low band concentrates strictly below ε A/L for every ε > 0, even at exponent one. A bounded later heat by length O(L/√A) when log L = O(L/A), together with limsup Z at L/2 below two, would also eliminate all extra vacua on a total matched system. No Wilson heat upper bound at an interacting matching is asserted. [freeze42.md](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.md) · [freeze42.py](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.py) · [FREEZE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FREEZE42.txt)
 
 **PL42.** A finite Wilson bound controls a time difference against every bounded reading of a distant transverse slab. Site reflection extends the limiting prediction to the opposite half at all times. Under TR42’s short heat on the original side, one sparse line mean recovers the low band in mean square. With A = 1 + log Z₂ᵤ = o(L) at length C log L the band is tight in energy units A/L, including A = L^(1+o(1)). Later heats can shrink this scale further. The proof retains a possible static sector, and a growing multiplicity can arrest the improvement. [plane42.md](../../../../../research/mass-gap/ym4d-20261215/followup/plane42.md) · [plane42.py](../../../../../research/mass-gap/ym4d-20261215/followup/plane42.py) · [PLANE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PLANE42.txt)
 
@@ -510,6 +512,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: BF42 (1)–(10) → seek sublinear log heat and a bounded later heat no later than the two-scale threshold, together with strict long heat below two, or exhibit a retained vacuum obstructing that threshold. Check the quantitative gain over repeated binary spacings.
 
 - argued: PL42 (1)–(10) → test the original short log heat and vanishing line variance independently on a total matched system. Try a source bound uniform in sparse placement. Defeat a common static bit without assuming its absence, and test a gapless survivor against the short heat.
 

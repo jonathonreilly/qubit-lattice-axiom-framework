@@ -1,0 +1,13 @@
+oriented chain, lambda, spacing, q2/2, MSE/4, h 1/2 5 0.10876465 0.10935646 0.43948275
+oriented chain, lambda, spacing, q2/2, MSE/4, h 1/2 9 0.10937262 0.10937493 0.43956486
+oriented chain, lambda, spacing, q2/2, MSE/4, h 9/10 5 0.02400389 0.02436481 0.13619769
+oriented chain, lambda, spacing, q2/2, MSE/4, h 9/10 9 0.02421525 0.02437150 0.13632601
+oriented chain, lambda, spacing, q2/2, MSE/4, h 99/100 5 0.00248781 0.00249371 0.02037814
+oriented chain, lambda, spacing, q2/2, MSE/4, h 99/100 9 0.00248827 0.00249371 0.02038032
+j, flip/eta, entropy/eta 4 0.48469550 2.17217310
+j, flip/eta, entropy/eta 8 0.49902471 3.61259048
+j, flip/eta, entropy/eta 16 0.49999619 6.39170418
+j, flip/eta, entropy/eta 24 0.49999999 9.16433949
+D, A, later / half log heat 32 19.902285 0.024536116 3.6011254e-06
+D, A, later / half log heat 128 84.962749 0.00011921729 2.0528779e-26
+D, A, later / half log heat 512 349.69104 6.5833053e-10 3.3875257e-109

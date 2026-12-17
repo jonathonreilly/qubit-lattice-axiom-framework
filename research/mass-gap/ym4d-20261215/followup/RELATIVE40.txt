@@ -1,0 +1,7 @@
+rho 8/17 radial correlation 64/289 HS squared 64/75
+rho 20/101 radial correlation 400/10201 HS squared 400/3267
+rho 100/2501 radial correlation 10000/6255001 HS squared 10000/2081667
+harmonic energy 4/15 perturbed 143/480
+wait 10 power ratio 0.83020712 positive rate log(2) ratio 1/2
+wait 100 power ratio 0.98034458 positive rate log(2) ratio 1/2
+wait 10000 power ratio 0.99980003 positive rate log(2) ratio 1/2

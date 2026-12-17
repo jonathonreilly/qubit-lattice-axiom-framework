@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:53:00Z
 
 ## State of attack
 
+**RL40.** Under SH40 and OA40 the whole central chart field is close in total variation to a common symmetric reference on a larger cube. In bounded local limits, covariance of two readings in boxes of sides r,s at distance R is bounded by C(rs/R²)² times both raw standard deviations. A late normalized slow signal cannot be approximated to the indicated accuracy with bounded support and raw variance together. [relative40.md](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.md) · [relative40.py](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.py) · [RELATIVE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RELATIVE40.txt)
+
 **SP40 and SP40+.** Variable inner radii and a third integration even on a single row bring the SF40 comparison for the prescribed monotone suffixes to √β ≥ m^(9/8+ε) through m¹⁰. This is a bound against the characteristic phase with its exterior multiplier. On the earlier inputs the first unsmoothed crossing now satisfies c_q m ≤ β_m = o(m^(9/4+δ)) for every δ > 0. Its actual spectrum remains unknown. [seamphase40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.md) · [seamphase40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.py) · [SEAMPHASE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMPHASE40.txt) · [seamrow40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.md) · [seamrow40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.py) · [SEAMROW40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMROW40.txt)
 
 **BC40.** The actual retained-list binary comparison of WT40 fails at the noisy Wilson crossing and on the stated high-coupling controls, even without assuming the long-period heat estimate. On an enlarged packet scale a distinct sign test accepts typical true histories and has independent probability at most exp[−c(L/log L)³]. Its likelihood per site is within O(D⁻⁴) in the stated iterated limit. The short-scale inputs do not hold by assumption at the unsmoothed crossing. [contrast40.md](../../../../../research/mass-gap/ym4d-20261215/followup/contrast40.md) · [contrast40.py](../../../../../research/mass-gap/ym4d-20261215/followup/contrast40.py) · [CONTRAST40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONTRAST40.txt)
@@ -471,6 +473,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: RL40 (1)–(6) → test whether the near-quadratic reference compresses dependence on an entire intervening record to finitely many potential tests. Determine whether the curl projection is complete after reflection, with all zero modes treated separately.
+
 - argued: SP40 (1)–(14), SP40+ (1) → improve the seam split and the row test further. At the unsmoothed crossing itself, still test the conditional history likelihood, the loss over a fixed physical increment and the vacuum independently.
 
 - argued: BC40 (1)–(9) → look for comparable typical conditional history estimates at the unsmoothed MC35 crossing itself. Verify the private-coin projection, the compact corrected smears and both orders of limits. Do not infer a positive edge from the failure of a different sufficient test.
@@ -774,6 +778,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check SP40 and SP40+ at f1c39bebe592d2c2293ad20bb328772c9fd622ca independently, especially the two moment orders, the phase pairing, variable radii, and the new third integration confined to a row.
 
 - Check BC40 (1)–(9) at c4d8b29fb1c736bac5f6680fc8e13ec8f854a99e independently, especially the compact corrected observables, the unobserved conditional projections, the denominator law and threshold powers.
 

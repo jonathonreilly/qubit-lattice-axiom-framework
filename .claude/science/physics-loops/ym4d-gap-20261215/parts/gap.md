@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead49
-lease_until: 2026-12-17T10:45:00Z
+lease_until: 2026-12-17T10:38:00Z
 
 ## State of attack
+
+**Round 49 handoff.** Start with [sources49.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources49.md). First bound NE49 (5) up to the earlier precision with the actual projected long arc. Alternatively bound the exact spatial heat in PR49 (2) or estimate its §5 integral and exclude heat at least seven. With bounded projected heat, challenge NE49 (12) on typical RD49 masks for every possible extra invariant. Keep the prescribed crossing distinct from the PH49 shift. All eleven finite diagnostics replayed. The physical upper, matching, uniqueness and gap remain open.
 
 **RD49.** Uniformly deleting $k$ candidate link readings among disjoint plaquettes costs $O(k(k/N)^a)$ in log moment for $a=1/8192$, on both the raw pair and the projected circle. At $\mathcal W=L^{4/3}/\log L$ the necessary covariance test survives deletion of order $\mathcal W(N/\mathcal W)^{a/(1+a)}$ readings for typical fixed masks on the NE49 hypotheses. The charge for worst-case masks and the interior upper are separate. [random49.md](../../../../../research/mass-gap/ym4d-20261215/followup/random49.md) · [random49.py](../../../../../research/mass-gap/ym4d-20261215/followup/random49.py) · [RANDOM49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RANDOM49.txt)
 
@@ -731,6 +733,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: on the unshifted MC35 trajectory prove or refute the interior bound $K\le\log m+O(1)$ of NE49 (5) on a positive fraction of odd periods with a feasible constant. Keep the true tilted law, endpoint denominator and rare fields. With bounded projected heat alone, test the high conditional cross covariance on two independently chosen masks and their joint reads. Independently pursue the projected circle upper and physical matching.
+
 - argued: RD49 → control the interior large-covariance integrand for a positive fraction of deterministic masks at the stated scale. Allow arbitrary linear combinations on the true input, and keep the high-loss rare fields.
 
 - argued: NE49 → control (5) up to the earlier precision on the projected Wilson arc. Separately for bounded projected heat, try to violate (12) by choosing the deleted sites before observing the field. Audit the uniform witness Gram and projected face moments.
@@ -1264,6 +1268,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit the [round 49 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources49.md) through [a8568803](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/a8568803084bbf9ad551285a312d41f3cb6e37e7). Check the diagonal displacement and zero-sector interpolation, two-mark deletion, common-cycle charge, posterior decompositions and uniform mask likelihoods, and the continuum Gram and coverage inputs. Test the pressure exponents and the distinction between fixed and shifted couplings. No same-family or finite check establishes independent standing.
 
 - Independently audit the [round 48 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources48.md) through [e0b3282d](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/e0b3282d983814ab0a2503bc9ee53289e38d77ce). Prioritize the mixed kernel composition in PM48, the restored spectrum in DP48, both tilted priors and every slow direction in TS48, the endpoint seam and one-sided padding in EP48, SP48's exceptional cells, and the resampling margins in OC48. Check the passage to the entire matched vacuum complement after unbounded waiting.
 

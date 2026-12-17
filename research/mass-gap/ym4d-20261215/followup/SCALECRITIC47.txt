@@ -1,0 +1,6 @@
+Both signs, level chart and closure on 15808 rectangle vertices
+t,x (4, 4) ordinary = shifted 48002415106 plain 51347048962
+t,x (8, 4) ordinary = shifted 1750423024163769580546 plain 2386461068596926878722
+Dropping the closing shift or using half the tangent period rejected
+Crossed prices and time tilt passed for b = 1, 2, 5, 9
+Dropping the residual top factor or leaving the raw power at two rejected

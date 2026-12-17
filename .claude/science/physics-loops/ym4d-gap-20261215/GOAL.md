@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. SC47 computes the actual tangential seam at unequal periods. Time alone can grow by an arbitrary integer factor at linear log-heat cost. Use this to extend the plane probability beyond a single spatial side.
+
 17 December 2026 UTC. A visible extra invariant forces a whole slow subspace with stationary L¹ bounded below in terms of L². Test this via the stationary versus closure affinity and a dyadic product of bounded swaps. The test permits invisible rare states and retains the stationary reference cost.
 
 17 December 2026 UTC. Use RP47 in place of the single-row estimate at bounded logarithmic-time heat. The full-plane argument requires no mixed-box heat input and reaches all waits with log duration sublinear in the side. Isolate the remaining exponentially split candidate sectors, including rare ones.

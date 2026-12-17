@@ -1,0 +1,4 @@
+75 rational hyperbolic weights, omission of boundary charge rejected
+j, scaled threshold, soft information 10 5.376494 1.4068291
+j, scaled threshold, soft information 50 5.294856 1.4068291
+j, scaled threshold, soft information 200 5.291712 1.4068291

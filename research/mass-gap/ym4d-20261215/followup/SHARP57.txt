@@ -1,0 +1,4 @@
+prefix checks 10000
+rare marginal, D/I 0.01 2.2175476
+rare marginal, D/I 0.001 2.2295635
+rare marginal, D/I 0.0001 2.2307576

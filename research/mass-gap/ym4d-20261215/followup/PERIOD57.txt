@@ -1,0 +1,7 @@
+curvature 9 32 direct 0.0467604699 square 0.0448265645 signed 0.0019338726 error 3.3e-08
+curvature 15 64 direct 0.0467604662 square 0.0448265856 signed 0.0019338806 error -8.8e-12
+curvature 20 96 direct 0.0467604662 square 0.0448265856 signed 0.0019338806 error -1.8e-14
+paired sign direct 0.0105171723 square 0.0105813449 signed -0.0000641724 error -2e-10
+score, single-copy sufficient information, direct heat information 0.227686567 0.085561113 0.140418833
+row controls D,I: gapped 0.013296113 0.040179603 hidden 0.500000000 0.693147181
+oscillator I 2.084630969 D lower 0.875646998

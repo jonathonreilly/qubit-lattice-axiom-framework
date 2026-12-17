@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead57
-lease_until: 2026-12-17T20:48:19Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead58
+lease_until: 2026-12-17T22:24:33Z
 
 ## State of attack
+
+**TT57, SS57, PE57 and AN57.** The full Wilson heat is bounded through two transported Gaussian observations at precision exactly $\beta$. The mixed derivative gives a nonnegative integral for information and a signed integral for the swap score. For sparse displays the opposite conditionals admit a uniform output harmonic truncation, and the bounded score costs at most $36V$. The thermal parity comparison leaves the low projection of one averaged source at diffusion rates below order $\beta/j^2$ on the elongated sequence. A large-coupling upper on that projection is open. [tensor57.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor57.md) · [tensor57.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor57.py) · [TENSOR57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR57.txt) · [sharp57.md](../../../../../research/mass-gap/ym4d-20261215/followup/sharp57.md) · [sharp57.py](../../../../../research/mass-gap/ym4d-20261215/followup/sharp57.py) · [SHARP57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHARP57.txt) · [period57.md](../../../../../research/mass-gap/ym4d-20261215/followup/period57.md) · [period57.py](../../../../../research/mass-gap/ym4d-20261215/followup/period57.py) · [PERIOD57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD57.txt) · [annulus57.md](../../../../../research/mass-gap/ym4d-20261215/followup/annulus57.md) · [annulus57.py](../../../../../research/mass-gap/ym4d-20261215/followup/annulus57.py) · [ANNULUS57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS57.txt)
 
 **OD57, CO57 and CP57.** For $0\le\beta_W\le0.42$ the ordinary thermal assignment on side $4096$ at $M=1024,L=16$ has mean squared sign below $10^{-9}$ by a two-line integration with all torus holonomies. This fixed-coupling estimate gives no nontrivial continuum limit. A separate stationary divergence estimate would imply uniform norm loss on the corresponding sequence of volumes. Absolute seam-odds tails can use either true assignment alone, correcting EN57. [critic57.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic57.md) · [critic57.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic57.py) · [CRITIC57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC57.txt) · [enter57.md](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.md) · [outside57.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside57.md) · [outside57.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside57.py) · [OUTSIDE57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE57.txt) · [critod57.md](../../../../../research/mass-gap/ym4d-20261215/followup/critod57.md) · [critod57.py](../../../../../research/mass-gap/ym4d-20261215/followup/critod57.py) · [CRITOD57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITOD57.txt)
 
@@ -899,6 +901,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: At $M=2mj$, $n=2M$, $aj$ bounded and $m/\log(2+\beta j)\to\infty$, bound AN57's $B_{1,mj}$ by $e^{-2\alpha m+o(m)}$ for some $\alpha>0$ at $h=\alpha/j$. Alternatively bound PE57 (3) strictly below $\log(1+1/\sqrt{44})$ on side $4M$ at bounded physical period. Give a total nontrivial matched construction on the same trajectory.
+
+- argued: TT57 (1)–(8), SS57 (1), PE57 (1)–(6), AN57 (1) at the stated finite cutoffs, with enlargement and matching conditional on their named inputs. Replay diagnostics only.
+
 - open: Build the CP57 (8) fields at bounded $aN$ with one pair of constants on an unbounded sequence of spatial sides. On the thermal route, overcome the OD57 obstruction to extending the worst-case comparison to large $\beta$. Match a nontrivial total system.
 
 - argued: OD57 (1)–(2) and CO57 on their specified even tori, CP57 (1)–(10) and the EN57 sampling correction. The strong-coupling lattice rate would erase excited returns on refinement.
@@ -1682,6 +1688,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge the chain rule and opposite pin truncation, PE57's full label law and AN57's two parity updates including incident time links. Test the full-heat comparison from the normalized transfer.
 
 - Check EN57 at 26641dbf4a63a3ed2a4fefb9e64512d1997f2400 with the subsequent sampling correction and CP57 §5. Test the ordinary gauge tree cancellation, two assignment probabilities and rare-bit rounding.
 

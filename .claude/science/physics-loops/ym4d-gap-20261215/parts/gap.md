@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead49
-lease_until: 2026-12-17T10:38:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead50
+lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
+
+**QV50.** Two reflected Wilson tilts bound a long sum by its actual squared increments, and those by any fixed higher time difference with a boundary and deviation cost. Test the moment of the sum of squares on the same plane at all sampled times, retaining the repeated time of each pair. No physical heat upper or independent verification. [variation50.md](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.md) · [variation50.py](../../../../../research/mass-gap/ym4d-20261215/followup/variation50.py) · [VARIATION50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VARIATION50.txt)
 
 **Round 49 handoff.** Start with [sources49.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources49.md). First bound NE49 (5) up to the earlier precision with the actual projected long arc. Alternatively bound the exact spatial heat in PR49 (2) or estimate its §5 integral and exclude heat at least seven. With bounded projected heat, challenge NE49 (12) on typical RD49 masks for every possible extra invariant. Keep the prescribed crossing distinct from the PH49 shift. All eleven finite diagnostics replayed. The physical upper, matching, uniqueness and gap remain open.
 
@@ -732,6 +734,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: QV50 → at order $v$ comparable to $\sqrt L$, estimate the moment of $Y$ in (3) using simultaneous time and space displacements on one actual short-side circle. Check the quadratic penalty and negative reflection. Continue the projected heat and crossing tests.
 
 - open: on the unshifted MC35 trajectory prove or refute the interior bound $K\le\log m+O(1)$ of NE49 (5) on a positive fraction of odd periods with a feasible constant. Keep the true tilted law, endpoint denominator and rare fields. With bounded projected heat alone, test the high conditional cross covariance on two independently chosen masks and their joint reads. Independently pursue the projected circle upper and physical matching.
 

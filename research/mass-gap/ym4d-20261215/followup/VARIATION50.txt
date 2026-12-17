@@ -1,0 +1,3 @@
+rational single and double domination kernels 84 324
+wrong reflection and negative-spectrum flip detected
+positive flip exponent 17/5000

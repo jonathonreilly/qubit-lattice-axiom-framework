@@ -1,0 +1,10 @@
+Adjoint increments agree for both signs. Erasing the current word or reversing the sign fails.
+Grid 4 link-level pairs 270 occurrences 1536
+Grid 8 link-level pairs 4380 occurrences 57344
+Grid 16 link-level pairs 70200 occurrences 1966080
+Coordinate-order substitution violates the coarse link-count bound: 32768
+lambda power 60/53 largest relative power 0 at seam_tail,seam_res,path_V
+lambda power 600053/530000 largest relative power -1/5000 at seam_res
+lambda power 51/40 largest relative power -17/160 at path_U
+At lower endpoint near divergence -1/53 phase -3/53 row residual -1/106
+High-only replacement costs 12/53 in path_V. Spike fourth/second norm ratio 64

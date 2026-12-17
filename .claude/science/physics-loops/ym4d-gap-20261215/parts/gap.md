@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:53:00Z
 
 ## State of attack
 
+**SP40 and SP40+.** Variable inner radii and a third integration even on a single row bring the SF40 comparison for the prescribed monotone suffixes to √β ≥ m^(9/8+ε) through m¹⁰. This is a bound against the characteristic phase with its exterior multiplier. On the earlier inputs the first unsmoothed crossing now satisfies c_q m ≤ β_m = o(m^(9/4+δ)) for every δ > 0. Its actual spectrum remains unknown. [seamphase40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.md) · [seamphase40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.py) · [SEAMPHASE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMPHASE40.txt) · [seamrow40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.md) · [seamrow40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.py) · [SEAMROW40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMROW40.txt)
+
 **BC40.** The actual retained-list binary comparison of WT40 fails at the noisy Wilson crossing and on the stated high-coupling controls, even without assuming the long-period heat estimate. On an enlarged packet scale a distinct sign test accepts typical true histories and has independent probability at most exp[−c(L/log L)³]. Its likelihood per site is within O(D⁻⁴) in the stated iterated limit. The short-scale inputs do not hold by assumption at the unsmoothed crossing. [contrast40.md](../../../../../research/mass-gap/ym4d-20261215/followup/contrast40.md) · [contrast40.py](../../../../../research/mass-gap/ym4d-20261215/followup/contrast40.py) · [CONTRAST40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONTRAST40.txt)
 
 **OS40.** On the local inputs a single oriented derivative of the larger shell in HP40 improves the heat scale to β³ᐟ⁸ and the scaled plaquette comparison error to O_log(w⁻⁴+β⁻³ᐟ²). At polynomial physical side, 8/3 < b < 20 and β = m^(b+o(1)), neutral log heat at C log L now has the massless volume order up to logs. No positive edge inferred. [oneside40.md](../../../../../research/mass-gap/ym4d-20261215/followup/oneside40.md) · [oneside40.py](../../../../../research/mass-gap/ym4d-20261215/followup/oneside40.py) · [ONESIDE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ONESIDE40.txt)
@@ -469,6 +471,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SP40 (1)–(14), SP40+ (1) → improve the seam split and the row test further. At the unsmoothed crossing itself, still test the conditional history likelihood, the loss over a fixed physical increment and the vacuum independently.
+
 - argued: BC40 (1)–(9) → look for comparable typical conditional history estimates at the unsmoothed MC35 crossing itself. Verify the private-coin projection, the compact corrected smears and both orders of limits. Do not infer a positive edge from the failure of a different sufficient test.
 
 - argued: OS40 (1)–(10) → exploit the one-shell bound and the averaged exterior gain at the unsmoothed calibration. Find a further cancellation in the moving coefficient of (7)–(8), and check that it produces a bound that a massless theory violates.
@@ -770,6 +774,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check BC40 (1)–(9) at c4d8b29fb1c736bac5f6680fc8e13ec8f854a99e independently, especially the compact corrected observables, the unobserved conditional projections, the denominator law and threshold powers.
 
 - Challenge OS40 (1)–(10) at dae453f7434a41d397e0456448a1661be4c5d7ee independently. Check signs in the direct derivative, the shellwise radius including the action remainder, the annular endpoint and the coefficient limit.
 

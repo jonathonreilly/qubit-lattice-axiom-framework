@@ -21,7 +21,7 @@ $$
                                                                         \tag{2}
  \end{split}
 $$
-Here $P,P'$ can be any laws of the input field, and (2) also holds starting at $W$. All logarithms are natural. For constant $s_e=s$ and $q=1-e^{-s}<1/5$,
+Here $P,P'$ can be any laws of the input field, and (2) also holds starting at $W$. All logarithms are natural. If $p_{\rm f}=1$ the output is independent of the input and the bound is zero also for infinite input divergence. For constant $s_e=s$ and $q=1-e^{-s}<1/5$,
 $$
  \mathcal B\le 6 n^3\,s(5q)^3/(1-5q),\qquad
  p_{\rm f}\ge 1-3 n^3 q(5q)^3/(1-5q).                              \tag{3}
@@ -60,7 +60,12 @@ $$
  E_D\operatorname{Ent}_{\rho_D}(f^2)
        \ge p_{\rm f}\operatorname{Ent}_{\rho}(f^2).                \tag{4}
 $$
-The same statement holds for variance by perturbation about one. Thus a uniform conditional logarithmic Sobolev bound with constant $A$ and defect $b$ for invariant functions already implies an unconditional one with $A/p_{\rm f},b/p_{\rm f}$. Even an integrated conditional bound suffices. In particular on fixed boxes as above a cheap direction channel cannot explain away an arbitrarily bad original constant. Equations (1)–(4) say nothing comparable after revealing the hidden gauges.
+The same statement holds for variance by perturbation about one. Also, writing $m_f=E_\rho f^2$, (1) and joint convexity give
+$
+  \operatorname{Ent}_\rho(f^2)-E_D\operatorname{Ent}_{\rho_D}(f^2)
+  =m_f\,{\rm KL}(((f^2/m_f)\rho)Q\|\rho Q)\le m_f\mathcal B
+$
+when $m_f>0$. Thus a common integrated conditional inequality with $A,b$ implies one with $A,b+\mathcal B$ even on very large cubes. This is useful when $p_{\rm f}$ is small. A variable defect controlled only under a different tilt is a separate question. Thus a uniform conditional logarithmic Sobolev bound with constant $A$ and defect $b$ for invariant functions already implies an unconditional one with $A/p_{\rm f},b/p_{\rm f}$. Even an integrated conditional bound suffices. In particular on fixed boxes as above a cheap direction channel cannot explain away an arbitrarily bad original constant. Equations (1)–(4) say nothing comparable after revealing the hidden gauges.
 * For $k$ independent noises on the **same** rotated field, an orthogonal transform of the observations leaves one channel of strength $ks$ and ancillary noise. The small-strength bound then costs $O(n^3 k^4s^4)$. With fresh hidden gauges each time the conditional output laws given $W$ are product, so the pairwise bound costs only $k\mathcal B$. For independent full paths the corresponding channel costs also add. If a label is copied verbatim there is no additional information. None of this supplies iid Wilson paths. A bounded scalar of magnitude at most one needs at most $\lceil1/(\delta u^2)\rceil$ independent exact draws for additive error $u$ at failure probability $\delta$ by the variance bound. Estimating a log likelihood requires its own integrability and sampling analysis.
 
 ## 4. Lower bounds on the actual tilted input and the radial failure

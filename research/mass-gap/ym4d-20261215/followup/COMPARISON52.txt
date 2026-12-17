@@ -1,0 +1,10 @@
+quaternion plaquette: common-frame coefficient 1/2500
+beta kernels: moments and all nonzero coefficients through b=14
+line 100 43 n^3 rho^2 1.387154 n^2 rho 11.77775
+line 10000 2171 n^3 rho^2 1.013151 n^2 rho 100.6554
+line 1000000 144764 n^3 rho^2 1.000193 n^2 rho 1000.096
+posterior entropy: single-label transfer factor 1.05366011
+rare event 32 negative log mass / k 0.6695787 log odds 0.8488264
+rare event 64 negative log mass / k 0.6010203 log odds 0.8488264
+rare event 128 negative log mass / k 0.5586286 log odds 0.8488264
+rare event 256 negative log mass / k 0.5333745 log odds 0.8488264

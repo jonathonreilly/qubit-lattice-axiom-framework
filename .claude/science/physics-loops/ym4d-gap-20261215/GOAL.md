@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use the two positive factors at a single midway occurrence and the reversed Gaussian inequality on one of them. CR52 takes either parity. At each own-period constant the contraction threshold is 1/3 after refinement, with a different threshold for a single ceiling. Test both the actual posterior loss and EX52’s signed covariance excess. QC52 and FC52 do not justify a uniform gradient bound by themselves.
+
 17 December 2026 UTC. [Round 52 prior](prior/round52.md). Stop exact revelations before a cycle closes, paying the noisy edge only. FC52 pays the tilted direction price on the trajectory of BP51. Reverse the choice of label if the residual conditional entropy still costs too much. Test a direct estimate on the separate tilted columns, including late and small-overlap states. Keep the actual physical heat, a second invariant and nontrivial matching as separate targets.
 
 17 December 2026 UTC. Use actual mass-gap proofs on main and at f469b373 for comparison. They already contain a periodic thick-measurement threshold. The new stationary comparison and necessary bounded witness are separate gains. The unsmoothed signal's mismatch with logarithmic running at equal resolution prevents combining the calibrations without further work. The physical mass gap remains open.

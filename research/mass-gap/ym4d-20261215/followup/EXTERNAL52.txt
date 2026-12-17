@@ -1,0 +1,4 @@
+Riccati weights and conjugate directions verified in rational arithmetic
+Orbit tilt. Forward and reverse KL, excess 0.06110343 0.14046809 0.07429133
+Dropping the future drift changes the derivative by 0.16033124
+Gaussian slow and gapped controls separate. Gapped and hidden sign controls verified

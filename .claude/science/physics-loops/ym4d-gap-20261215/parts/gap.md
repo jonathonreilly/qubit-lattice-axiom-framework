@@ -3,6 +3,8 @@ lease_until: 2026-12-17T14:39:00Z
 
 ## State of attack
 
+**CR52, QC52 and EX52.** One private occurrence per tested period suffices. Adding independent noise of half the remaining variance loses at most the explicit trace cost in CR52 (4). A lower bound on that loss with $\lambda_j\le\alpha j$, $\alpha<1/3$, would contract scaled pressure after refinement on each fixed cube. The new test uses more periods than BP51. A rare posterior inequality can separately recover the original gradient test, and large observed fields have an exponentially small directional cost on the actual tilted path. The needed lower bound and controlled response on the remaining links are open. [critic52.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic52.md) · [critic52.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic52.py) · [CRITIC52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC52.txt) · [comparison52.md](../../../../../research/mass-gap/ym4d-20261215/followup/comparison52.md) · [comparison52.py](../../../../../research/mass-gap/ym4d-20261215/followup/comparison52.py) · [COMPARISON52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/COMPARISON52.txt) · [external52.md](../../../../../research/mass-gap/ym4d-20261215/followup/external52.md) · [external52.py](../../../../../research/mass-gap/ym4d-20261215/followup/external52.py) · [EXTERNAL52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL52.txt)
+
 **FC52.** A noisy direction at every link of the actual Wilson midpoint input costs at most $C n^3s^4$ in tilted information at small Gaussian strength $s$. A finite charge before closing each cycle avoids revealing an exact continuous holonomy. At $s=\beta a/t$ and logarithmic running the scaled charge vanishes. Keeping radial information can cost at least $c n^3s^2/\beta^2$ for the full input on the same path. Cheap directions preserve most of the hard entropy on fixed physical boxes. The remaining conditional estimate, matching and simplicity stay open. [forest52.md](../../../../../research/mass-gap/ym4d-20261215/followup/forest52.md) · [forest52.py](../../../../../research/mass-gap/ym4d-20261215/followup/forest52.py) · [FOREST52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOREST52.txt)
 
 **LB51 and [round 51 comparison with original repository proofs](../../../../../research/mass-gap/ym4d-20261215/followup/sources51.md).** At either private zero-noise occurrence on the true path, any common-gauge orbit ball of sufficiently small fixed radius per link has probability at most $e^{-c n^3}$ even after arbitrary reweighting of integer slices. Charging small cells by label entropy cannot reach BP51. The unproved quantity is their actual information about the distant slice together with the stationary component constant. [labels51.md](../../../../../research/mass-gap/ym4d-20261215/followup/labels51.md) · [labels51.py](../../../../../research/mass-gap/ym4d-20261215/followup/labels51.py) · [LABELS51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LABELS51.txt)
@@ -777,6 +779,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CR52 (1)–(6), QC52 (1)–(7), EX52 (1)–(7) → lower-bound the conditional information lost at the specified Gaussian observation on the matched trajectory or bound the integrated excess on the remaining links at the stated rate. Preserve the true tilted label charge. Test a hidden sign and a massless gas. Retain the distinct unprojected seed, phasewise pressure and fixed-scale projected heat tests.
+
 - argued: FC52 (1)–(6) → control the entropy remaining on the true long columns after the weak directional readings. At fixed physical aspect the forest probability approaches one, so a uniform conditional logarithmic Sobolev estimate here is almost as strong as the unconditional one. Test the actual column losses before assuming such a uniform bound.
 
 - argued: LB51 (1) and BP51 (1)–(5) → use information under the tilted path, retaining the stationary conditional inequality. Check the first two dyadic times on one matched pressure representative. Seek a coarse label with an explicit thermal information price and test failure on independent massless oscillators. Preserve the difference between phase selection and a simple vacuum of the unselected matched completion.
@@ -1354,6 +1358,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently read FC52 at 14d42cf57bd3b34f4816685b0f5f7e071e2a5608, especially the stopped conditioning on an exact forest and the use of the private posterior for an antipodal sum. Same-model criticism only.
 
 - Independently read HS51, BP51 and LB51 at f96f146adb2bbbb2c3506da9adfefc0f22f9f360, particularly the private completion, entropy charge, pressure representative and unsmoothed calibration mismatch.
 

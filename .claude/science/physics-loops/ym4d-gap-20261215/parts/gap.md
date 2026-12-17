@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead52
-lease_until: 2026-12-17T14:37:30Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
+lease_until: 2026-12-17T15:24:11Z
 
 ## State of attack
+
+**Round 53.** [Prior evidence and failure tests](../prior/round53.md). After the local loss in PO52, compare lifting larger resamplings with controlling the full remaining information directly. Keep arbitrary late waits, the order of volume and mesh limits and the extra zero-energy sector explicit.
 
 **DS52 and the next Wilson estimate.** A fixed gapped and gapless pair of comparison theories agree on every fixed finite list of short-scale sine moments to every algebraic order, with strict doubled failure and bands on all finer dyadic scales. One bounded filtered signal still has return asymptotic to a positive multiple of $t^{-16}$ in the gapless theory. After any fixed physical increment its late squared-norm ratio tends to one. The logarithmic heat test separates them. On the corresponding normalized Gaussian transfers the ordered ratio of total information to $2j$ times its loss tends to $2/3$ with the light species. It is at most $2/t$ after refinement in the massive theory. The Wilson ratio, matching and vacuum remain open. [discrimination52.md](../../../../../research/mass-gap/ym4d-20261215/followup/discrimination52.md) · [discrimination52.py](../../../../../research/mass-gap/ym4d-20261215/followup/discrimination52.py) · [DISCRIMINATION52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DISCRIMINATION52.txt) · [sources52.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources52.md)
 
@@ -786,6 +788,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: price what is shared across exteriors of the tilted Wilson sum or bound the long-period heat by another mechanism. Test the strongest estimate on a massless signal with arbitrarily small weight.
 
 - open: bound the collective part of $I_j$ in CR52 on one matched construction. In the ordered test, seek $\alpha<1/3$ and vanishing scaled residual as in sources52 §1, or the GA30 heat size with separate vacuum control. DS52 §6 gives a quantitative failure case for the precise observation test. Check whether further conditioning preserves a mode of arbitrarily small positive weight or a static sector. Prove physical-scale matching and uniform projection estimates on the same family before interpreting a lower edge.
 

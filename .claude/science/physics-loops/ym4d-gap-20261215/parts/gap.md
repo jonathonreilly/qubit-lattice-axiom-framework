@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead58
-lease_until: 2026-12-17T22:24:33Z
+lease_until: 2026-12-17T23:02:18Z
 
 ## State of attack
+
+**MA57 and CM57.** On the stated positivity, symmetry and initial-signal inputs, a last local correlation crossing gives a nonzero vector, a simple vacuum and a low-energy power strictly greater than three in the buffered Gram system with bounded raw second norm. Existence of a last crossing at each large coupling is open. A gapless Gaussian control passes the crossing test. A separate log-period heat upper would give an edge, with a boundary growth condition for the full normalized class. The Yang–Mills identification remains open. The round 57 handoff includes both reading trails and the replay. [match57.md](../../../../../research/mass-gap/ym4d-20261215/followup/match57.md) · [match57.py](../../../../../research/mass-gap/ym4d-20261215/followup/match57.py) · [MATCH57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH57.txt) · [critma57.md](../../../../../research/mass-gap/ym4d-20261215/followup/critma57.md) · [critma57.py](../../../../../research/mass-gap/ym4d-20261215/followup/critma57.py) · [CRITMA57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITMA57.txt) · [sources57.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources57.md)
 
 **TT57, SS57, PE57 and AN57.** The full Wilson heat is bounded through two transported Gaussian observations at precision exactly $\beta$. The mixed derivative gives a nonnegative integral for information and a signed integral for the swap score. For sparse displays the opposite conditionals admit a uniform output harmonic truncation, and the bounded score costs at most $36V$. The thermal parity comparison leaves the low projection of one averaged source at diffusion rates below order $\beta/j^2$ on the elongated sequence. A large-coupling upper on that projection is open. [tensor57.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor57.md) · [tensor57.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor57.py) · [TENSOR57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR57.txt) · [sharp57.md](../../../../../research/mass-gap/ym4d-20261215/followup/sharp57.md) · [sharp57.py](../../../../../research/mass-gap/ym4d-20261215/followup/sharp57.py) · [SHARP57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SHARP57.txt) · [period57.md](../../../../../research/mass-gap/ym4d-20261215/followup/period57.md) · [period57.py](../../../../../research/mass-gap/ym4d-20261215/followup/period57.py) · [PERIOD57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD57.txt) · [annulus57.md](../../../../../research/mass-gap/ym4d-20261215/followup/annulus57.md) · [annulus57.py](../../../../../research/mass-gap/ym4d-20261215/followup/annulus57.py) · [ANNULUS57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS57.txt)
 
@@ -901,6 +903,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Prove eventual $b(t)<q$ at each cutoff in MA57 §1 and a seed duration $M\le Dm$, or its auxiliary heat estimate (3) at the selected scale. Check nontrivial bounded products, uniform integrability, totality and continuum field identification separately.
+
+- argued: MA57 (1)–(8) and CM57 (1)–(5), subject to the displayed inputs. The stationary or thermal upper for growing inverse coupling has not been obtained.
+
 - open: At $M=2mj$, $n=2M$, $aj$ bounded and $m/\log(2+\beta j)\to\infty$, bound AN57's $B_{1,mj}$ by $e^{-2\alpha m+o(m)}$ for some $\alpha>0$ at $h=\alpha/j$. Alternatively bound PE57 (3) strictly below $\log(1+1/\sqrt{44})$ on side $4M$ at bounded physical period. Give a total nontrivial matched construction on the same trajectory.
 
 - argued: TT57 (1)–(8), SS57 (1), PE57 (1)–(6), AN57 (1) at the stated finite cutoffs, with enlargement and matching conditional on their named inputs. Replay diagnostics only.
@@ -1688,6 +1694,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge the axial swaps, large-volume comparison, rare conditional replacement and last-crossing calibration. Separately challenge AN57 (1), PE57 (3) and TT57 (5) at 3e10b24ec7ed2b6c0a60a35a021ca8018ccdf35d.
 
 - Challenge the chain rule and opposite pin truncation, PE57's full label law and AN57's two parity updates including incident time links. Test the full-heat comparison from the normalized transfer.
 

@@ -1,0 +1,5 @@
+alpha 3.82497248   spatial shell factor 0.55731879
+beta 1/4   18-neighbor lower 1.12208171
+late ratios 0.3681887 0.8411737 0.9225015 0.9742623 0.9917339 0.9973732
+rare bit l=10000   normalized 0.9999000   bounded variance ≤ 4.00e-08
+without concentration   Shannon 0.9744405   mean / null scale 16

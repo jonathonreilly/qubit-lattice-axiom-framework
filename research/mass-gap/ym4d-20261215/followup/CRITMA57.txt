@@ -1,0 +1,4 @@
+(2, 3, 4) max expected load 2 corner load 8
+(4, 2, 5) max expected load 12/5 corner load 5
+(5, 5, 5) max expected load 12/5 corner load 20
+rare-event loss with one fixed deletion 1, with radius averaging 1/65536

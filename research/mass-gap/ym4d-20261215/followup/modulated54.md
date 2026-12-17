@@ -86,9 +86,9 @@ The combined tests are conditional on ST54's common continuum hypotheses. In par
 ## 4. Cost comparison without the momentum localization
 
 The finite band in (5) is the point of this choice of filter. If only two late-time readings are sought, an elementary control from heatcrit54 is cheaper. For $a_n=2^n/(n+1)$ use
-$
+$$
       \tfrac12(1+a_n)G_F(n\ell,0)-\tfrac12(a_n-1)G_F((n+1)\ell,0).
-$
+$$
 At $x=e^{-\ell E}$ the multiplier is $x^n[(1+x)+a_n(1-x)]/2$. Its coefficient cost is $a_n$ for $n\ge1$. It tends to zero at every $0\le x\le1/2$ even with an atom at $1/2$, and equals one at $x=1$. It tends to infinity for $1/2<x<1$. Fatou's lemma and totality give the two tests of §1 with threshold $(\log 2)/\ell$ in place of $u_*/\ell$, without ST54 or CC50. It prices every small energy down to zero. This comparison precludes reading the cost $2^n$ itself as a gain.
 
 [Checks](modulated54.py) · [output](MODULATED54.txt). The replay tests coefficient signs, sampling costs and the projected trace ratio on a finite positive transfer, with a hidden slow level and repeated labels as adverse controls. The replay is not a Wilson proof.

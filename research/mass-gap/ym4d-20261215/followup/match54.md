@@ -135,7 +135,7 @@ For the countably generated continuous system, disintegrate by raw time invarian
 
 For nontriviality use the packet hypotheses and local DLR extension of [MA53 §3](match53.md) and exactly its first dyadic crossing with threshold $0<q<q_*$. The inputs are the common-field limit $q_r\to q_*$ for $r^2\log^2(2r)=o(\sqrt\beta)$ and the local bound $q_r\le C\exp(-c r/(1+\beta))$ at large $r$. These are prior proof inputs. They apply to the resulting Wilson DLR law, never to the approximating alphabets. At the selected inverse spacing $c_q\beta^{1/4}/\log(2+\beta)\le m\le C_q(1+\beta)$, the filtered packet $v_h$ of physical size $u=2^{-h}$ has squared norm at least $q$ for every fixed $h\ge0$ on the common scaling law. With $c=q/2$, a positive-measure set of time phases has squared norm at least $c$ for infinitely many $h$ by the boundedness and limsup argument of BA53. In **each** such success,
 $$
- \left\|\mathbf 1_{\{\min_i |P_i|\ge 2(c/2)^{1/4}/u,\
+ \left\|\mathbf 1_{\{\min_i |P_i|\ge 2(c/2)^{1/4}/u,
                     |P|_2\le H\le\log(2/c)/(4u)\}}v_h\right\|^2
        \ge c/2 .                                                    \tag{8}
 $$

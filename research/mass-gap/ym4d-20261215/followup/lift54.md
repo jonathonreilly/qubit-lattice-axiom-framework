@@ -140,10 +140,10 @@ $$
  \le (1-\alpha/2)^N+\frac{4\pi(C)}{\alpha(N+1)} .                   \tag{8}
 $$
 The identity follows by reversing the path and differencing the discount expectations at $N$ and $N+1$, since $X^{1/2}1=1$. The spectral part at $y\le1-\alpha/2$ costs at most $(1-\alpha/2)^N D_0$. Above it the mass is bounded by $4\pi(C)$ since $(G_0-(1-\alpha)I)1=\alpha X^{1/2}1_C$. Use $(1-y)y^N\le1/(N+1)$. This general bound can leave only a logarithmic exponent. It does give a useful option without any separate occupation input. Put $D_*=W/\sqrt p\to\infty$, $Z_*=\min(D_*,\log(D_*^2/\pi(C)))$ with the logarithm infinite when $\pi(C)=0$, $N=\lceil W^2/Z_*\rceil$. Then
-$
+$$
  D_N\le e^{-D_*^2/(4Z_*)}+8 Z_*\pi(C)/D_*^2
        \le e^{-Z_*/4}+8 Z_*e^{-Z_*}.
-$
+$$
 Hence $B\gtrsim Z_*$ and $M=o(Z_*)$ suffices for (2). The upper $\pi(C)\le3\pi(A_0^c)$ is safe here. Conversely $D_N\ge\pi(A)(1-1/(2p))^N$ forces $B\lesssim D_*+o(1)$ by balancing $N/p$ against $W^2/N$. These observations and the pruning test below are from liftcrit54.
 
 A pre-deletion estimate on $D_N$ itself is unsafe. On three rows $0,e,c$ use masses $1-\epsilon,\epsilon/8,7\epsilon/8$, $\epsilon=1/L$. Let $X$ refresh within the current block of $\{0\},\{e,c\}$ according to its conditional law with probability $1-a$, and globally with probability $a=W^{-3}$. This is strictly positive and positive semidefinite. At $p=1$, the initial set $\{0,e\}$ has count at most two by contraction, and every row enters it with probability at least $1/8$. Its putative $D_N$ is at most $(1-1/16)^N$. The rule deletes $e$, leaving $\{0\}$. The final $D_N$ is at least $(1-\epsilon)a\epsilon(1-a)^{N-1}$ by entering the second block immediately and never refreshing globally again. For $N\le W^2$ this is inverse polynomial in $L$, for larger $N$ the middle term in (2) is at most one. No Wilson identification is intended.

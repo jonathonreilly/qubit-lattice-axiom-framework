@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead54
-lease_until: 2026-12-17T16:43:00Z
+lease_until: 2026-12-17T16:34:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. The next step is a Wilson estimate on the loss-weighted measure at the nonzero axial saddle. Compare the attainable error of approximating cut vectors in one strip to the gain in SL54. Keep the independent stationary heat, fresh gauge and signed divergence tests available. All arguments remain exploratory.
 
 17 December 2026 UTC. The raw norm of a time difference gives uniform linear slack for arbitrary time-zero readings in a strip. It avoids paying for a small raw overlap. Fixed support of the initial word fails to give the same slack after waiting in a gapless control. Look for a mechanism excluding late concentration on the matched Wilson space.
 

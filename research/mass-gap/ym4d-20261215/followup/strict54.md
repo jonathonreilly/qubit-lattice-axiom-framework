@@ -109,7 +109,7 @@ $$
 $$
 Choose
 $$
- L=\min\left(\varepsilon_0 ar,\
+ L=\min\left(\varepsilon_0 ar,
        \frac{\log(1/\beta_F(r))}{(B-A)N}\right),
 $$
 using $+\infty$ for the second entry at zero. This is one fixed disc for the comparison. The parenthesis in (5) is at most two.

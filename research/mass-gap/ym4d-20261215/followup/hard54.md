@@ -72,10 +72,10 @@ This uses the power inequality after all three stretches. Since $3.775<\log44$, 
 On a matched sequence with $aM\le D<\infty$ and growing $M$, (1) gives the uniform physical rate $(\log44-3.775)/D$. At every wait $w$ and additional time $\tau$ in lattice units the stationary vacuum-complement norm ratio, when defined, is at most $e^{-d\tau}$. For a continuum conclusion require the actual full stationary vacuum pairings, convergence of centered norms at fixed positive physical times on a dense generating family, a strongly continuous reconstruction and compatible volumes as in [the limit passage on main][limit]. Then pass the squared inequality to the fixed times, extend by density and send the initial wait to zero by continuity. A second invariant in that completion violates the inequality. Nontrivial matching, identification with any other construction, and the seed itself remain open. No log-period assumption of [GA30](activation30.md) is used.
 
 **A test without a separate estimate of the vacuum energy.** On the same cube let $\mathcal Z(t)$ be the ordinary torus partition function. With the same normalization of the action for both periods, put
-$
+$$
  p=\mathcal Z(2M)/\mathcal Z(M)^2
    =\frac{1+S(2M)}{(1+s)^2}.
-$
+$$
 Then $p\ge1937/2025$ suffices for (1). Indeed $p\le1/(1+s)$ and for $s\le1$ also $p\le (1+s^2)/(1+s)^2$, decreasing up to one and equal to $1937/2025$ at $s=1/44$. The last bound is attained with just one excited level. For even $M$, $p$ is the [AS53 (2)](angular53.md) mean squared overlap of **independent** thermal centers. For the massless comparison of [DS52](discrimination52.md) the oscillator of mass $1/L$ at zero spatial momentum already gives $p\le\tanh(1/4)$ after refining at physical side $L=2aM$. A fixed-mass free gas instead tends to one on these shapes as $aM$ tends to infinity after refinement, by exponential suppression against polynomial growth in the mode count. Duplicating one sample gives one on both models and is invalid.
 
 ## 4. An earlier window that detects one level
@@ -106,18 +106,18 @@ The same projected coordinates work simultaneously for every $z$ because $x^4P_z
 ### 4.1. Paying for the whole filtered trace
 
 A less restrictive **seed** test, due to seedcrit54, does not first exclude each $x\ge1/2$. It permits such levels so long as their total cost is small. At the same times,
-$
+$$
  750 S(16p;B)\le 2 S(8p;B)+
               \inf_{0\le z\le2/5}[5(1-2z)]^4 F_z .                  \tag{6}
-$
+$$
 In particular $S(8p;B)\le5$ and $F_{2/5}\le7$ suffice since $17/750<1/44$. The second reading now has 1792 times the earlier numerical allowance. It remains a full spectral test. Its scalar comparison is
-$
+$$
                  750 x^8\le2+(10x-10z)^4\quad(0\le x\le1).
-$
+$$
 For $x\le2/5$ drop the fourth power. Otherwise the hardest $z$ is $2/5$. With $t=2x-1$, it suffices that
-$
+$$
  f(t)=128[2+(1+5t)^4]-375(1+t)^8\ge0 .
-$
+$$
 On $[-1,0]$, $1+5t\le(1+t)^3$ gives $f'(t)\le2560(1+t)^9-3000(1+t)^7\le0$. On $[0,1]$ bound powers five to eight by $t^4$ in the subtractions. This leaves
 $9-440t+8700t^2+43000t^3+18875t^4>0$
 by the negative discriminant of the quadratic part. Multiply by $x^8$ and sum. With coefficients $100(z^2,-2z,1,-(1-z)^2)$ the thermal experiment above directly reads the rescaled term with the same absolute coefficient ceiling.

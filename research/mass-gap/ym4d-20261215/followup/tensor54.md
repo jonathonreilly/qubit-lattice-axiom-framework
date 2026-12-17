@@ -83,9 +83,9 @@ $$
 Normalize the resulting pair by its own total mass, and denote its transition by $T_F$. The crossing is now entirely on $F^c$. Indeed the new one-end weight on $F^c$ is the projection of
 $h(x)\prod_{e\in F}H(1+\operatorname{Re}x_e)\,dx$
 up to a constant. Positive powers have the same reduction as in §1 with conditional expectation in this changed measure. In particular for its full marginal $\nu_F$, $v_F=E_{\nu_F}[v\mid x_{F^c}]$ and its reduced operator $\bar T_F$, one must keep
-$
+$$
  \ell(T_F)[v]=\|v-v_F\|_{\nu_F}^2+\ell(\bar T_F)[v_F].
-$
+$$
 The discarded directions have $\ell(0)=1$. This remains a positive transfer. Let $J_e$ be the log ratio of the old tree factor to its replacement, $J=\sum_F J_e$, $\alpha=E_{\bf1}e^{-J}$ under the conditional pair (1). Then
 $$
  \boxed{\qquad \ell(P)[v]\ge\alpha\,\ell(T_F)[v],\qquad
@@ -104,22 +104,22 @@ $$
 and likewise for $Y_e$. Use [H17.3](heat17.md) for the fourth moment of the temporal face, $E|X_e-Y_e|^4\le C\beta^{-2}$. At fixed side and coupling the periodic temporal face bound passes to infinite time by Perron convergence. In temporal gauge the projected transition has the same expectation of this face with the adjacent crossing left raw and the seam elsewhere. Equivalently the other arc converges to the invariant Perron projector. Since $1-X_e\cdot\theta_e=|X_e-\theta_e|^2/2$, Cauchy gives $E_{\bf1}J_e\le C/\beta$. Sum and use Jensen. No independence of the tree links was used. For $|F|=o(\beta)$ the two normalized pairs even differ by $o(1)$ in total variation because the original is a mixture with weight $\alpha$ on the replacement.
 
 **Sharp order of the paid deletion.** In fact for an absolute $c>0$ and every bounded invariant $v$ (tensorcrit54),
-$
+$$
  \alpha\le e^{-c|F|/\beta},\qquad
  \alpha\,\ell(T_F)[v]\le e^{-c|F|/\beta}\ell(P)[v].                   \tag{6a}
-$
+$$
 Condition on the initial pair $X,Y$. The directions $\theta_e$ are now independent. Each has density against probability Haar bounded by $C\beta^{3/2}$, by integrating $r^3 e^{-(r-|m|)^2/2}$ for shift length $|m|\le2\sqrt\beta$. Choose an absolute $\delta\in(0,1)$ small. The two caps of chord radius $\delta/\sqrt\beta$ about $X_e,Y_e$ have total probability at most $1/2$ by the three-dimensional cap volume. Outside, each deficit is at least $\delta^2/(2\beta)$. Restrict the rectangle for $J_e$ to $[1-\delta^2/(2\beta),1]^2$. Throughout it the radial variance is bounded below by a positive constant. Indeed at radial location $m'=\sqrt\beta u\ge\sqrt\beta$ the density is proportional to $r^3e^{-(r-m')^2/2}$ with integral at most $C(m')^3$. Both $[m',m'+1/4]$ and $[m'+1,m'+5/4]$ have positive absolute mass. Thus $J_e\ge c'/\beta$ on the cap complement. Independence conditional on the pair gives
-$
+$$
  E_G\!\left[e^{-J(X\cdot\theta,Y\cdot\theta)}\mid X,Y\right]
      \le e^{-c|F|/\beta},
-$
+$$
 with the dots taken per link. For any nonnegative jointly invariant cost the law after rotating to identity gives the same weighted expectation in (1). Use the constant cost and then the cost of (5) with the **original** minimizer for $P$, which is invariant since $P$ commutes with vertex gauges. The infimum for $T_F$ can only decrease the second value. This proves (6a). In particular the uncorrected test using the right side of (6) cannot succeed for any nonzero matched reading when $|F|/\beta\to\infty$. This obstruction is specific to paying for just the indicated submeasure.
 
 **Retaining the other terms.** The difference between a radial crossing and its rank-one replacement is a positive semidefinite kernel by orthogonal projection of $r\mapsto e^{\sqrt\beta ra_0}$ off the vector for $a_0=1$ in the radial integral. It is also entrywise nonnegative by $J_e\ge0$. Expand the product in (1), selecting this difference on a subset $S\subseteq F$ and the replacement elsewhere. The one-end weights and the off-tree crossing preserve both positivities. Ignore terms of mass zero. The result is a probability mixture of reversible positive conditional transfers $T_S$ with weights $\omega_S$ on normalized pairs. By (5),
-$
+$$
  \ell(P)[v]\ge\sum_S\omega_S\ell(T_S)[v],
  \qquad \sum_S\omega_S |S|\le C|F|/\beta .                          \tag{6b}
-$
+$$
 Indeed sample (1) first and select each link independently given that pair with probability $1-e^{-J_e}\le J_e$. Thus at fixed $K>0$ dropping all terms with $|S|>K|F|/\beta$ discards mass at most $C/K$. In the quadratic estimate with $|v|\le M$ this loses at most $CM^2/K$ since $0\le\ell\le1$. This is an **absolute** bound, inadequate by itself at large waits or tiny overlaps. A chosen subset is held fixed within its test. Reweighting after every step changes the experiment. Empty $S$ alone is exactly (6). No sampling or mixing bound for $T_S$ follows.
 
 **Alternatively keep the actual Gaussian on $F$.** With $Z=V_F$, (2) holds with all crossings on $F$ deleted from the conditional kernel, now with random unary fields $\sqrt\beta V_e$. For every invariant reading $A=A(X,Y)$,

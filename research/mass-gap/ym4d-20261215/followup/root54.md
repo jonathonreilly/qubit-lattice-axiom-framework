@@ -82,17 +82,17 @@ For another description put $\mathcal D=D^{\otimes N}$. The full midpoint law ha
 ## 4. An actual SU(2) crossing control for the two walks
 
 The distinction in (4) survives a scaling limit. The following test from rootcrit54 uses the **same single-link kernels**, on an $m$-cycle with $M=h=1$, no spatial potential. It is outside four-dimensional Wilson theory. Use spacing $a=1/m$ and choose $\beta$ so that $r=a_1(\beta)=e^{-a^2}$. This is possible by continuity, the limit one and the zero limit at $\beta\downarrow0$. Gauge invariants identify with class functions of the loop holonomy. Its Haar law gives the common orthonormal basis $v_l=\chi_l(\mathrm{loop})$ and independent convolution sends $v_l$ to $a_l(\beta)^m v_l$. The matched semigroup at wait $w$ has eigenvalues $e^{-w l(l+2)/3}$. Indeed
-$
+$$
  \frac{1-a_l(\beta)}{1-r}\ \longrightarrow\ l(l+2)/3
-$
+$$
 by averaging $(1-\chi_l(t)/(l+1))/(1-\cos t)$ against the angular law tilted by $1-\cos t$. The tilt still concentrates at zero by exponential comparison to any smaller positive angular interval. The character's Taylor expansion gives the ratio at zero. Use $m\lfloor w/a\rfloor$ link convolutions and extend by density. Thus the invariant theory has a unique vacuum and physical gap one.
 
 Hold a spanning path of $m-1$ edges. Then $H=1$, $Cv_1=r^{(m-1)/2}\chi_1(\mathrm{chord})$ and $L$ on this character has eigenvalue $r$. Consequently with $1-\rho=a/\tau$,
-$
+$$
  \frac{g(P)[v_1]}{\langle v_1,Pv_1\rangle}=\ell(r^m)\to\frac{\tau}{1+\tau},
  \qquad
  \frac{g(L)[Cv_1]}{\langle v_1,Pv_1\rangle}=\ell(r)\to0 .
-$
+$$
 Even the discarded variance $1-r^{m-1}$ tends to zero. A held-label test can therefore fail on a gapped gauge-invariant completion. For $r=e^{-a^3}$ the true surviving ratio in this last display instead tends to zero as well, and the physical increment loses no fixed fraction on the loop. Neither the exact single-link density nor positivity of every factor distinguishes the two schedules without the fresh walk estimate.
 
 ## 5. Scope and sources

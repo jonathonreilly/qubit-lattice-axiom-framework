@@ -1,0 +1,6 @@
+rare mass 0.5 rho 1.00 upper 1.000000 affinity 1.00
+rare mass 0.05 rho 0.1900 upper 0.4358899 affinity 0.7179449
+rare mass 0.0001 rho 0.00039996 upper 0.01999900 affinity 0.5099995
+rare mass 1E-16 rho 4.000000e-16 upper 2.000000e-8 affinity 0.5000000
+Dyadic product to depth 7 exact. Reversing exponents rejected.
+Separate charge and swap deficit passed for ranks 2 through 8.

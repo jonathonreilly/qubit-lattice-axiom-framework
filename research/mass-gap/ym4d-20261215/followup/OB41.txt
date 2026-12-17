@@ -1,0 +1,10 @@
+tensor 1 45
+tensor 2 1422
+tensor 3 33264
+tensor 5 13088880
+length, wait, squared loss 1 0 9/25
+length, wait, squared loss 1 7 2415919104/152587890625
+length, wait, squared loss 4 0 325089/390625
+length, wait, squared loss 4 7 87265413955584/2384185791015625
+length, wait, squared loss 8 0 148292923329/152587890625
+length, wait, squared loss 8 7 39807078495393153024/931322574615478515625

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T02:22:00Z
 
 ## State of attack
 
+**OA41 and OB41.** For bounded Wilson predictions the ordered derivative cost improves to O(β k log²(2k)) with additive tail O(Nβ² exp(−4k)) times the squared sup norm, 1 ≤ k ≤ β. A distinct even-moment argument allows polynomial tests across multiple times, charged to one endpoint loss. Neither supplies a lower response on a total family. [oa41.md](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.md) · [oa41.py](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.py) · [OA41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OA41.txt) · [ob41.md](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.md) · [ob41.py](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.py) · [OB41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OB41.txt)
+
 **SY41.** With two cuts at aB=L^(σ+o(1))→∞, sublinear rectangular defect and sublinear log heat at n/2, a short log-heat power δ < 3−2σ gives edge (3−2σ−δ)/C above the kernel on a densely matched bounded span. A retained histogram bound alone cannot pay for a near-cubic list of uncut placements. [sy41.md](../../../../../research/mass-gap/ym4d-20261215/followup/sy41.md) · [sy41.py](../../../../../research/mass-gap/ym4d-20261215/followup/sy41.py) · [SY41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SY41.txt)
 
 **AF41+, AF41R and QC41.** Conditional on the stated Wilson inputs, the whole bounded local comparison extends from √β ≥ m^(4/3+δ) to m^(40/37+δ) ≤ √β ≤ m⁹. Every compatible countable reflected system there has a simple local time vacuum. Every centered buffered localized word with positive limiting reflected norm has weight in every open positive-energy band and its fixed-increment ratio tends to one after any diverging physical Perron wait. The generator paths used for the Maxwell identification are restricted as in SF40. This still misses the unsmoothed first crossing. [frameplus41.md](../../../../../research/mass-gap/ym4d-20261215/followup/frameplus41.md) · [frameplus41.py](../../../../../research/mass-gap/ym4d-20261215/followup/frameplus41.py) · [FRAMEPLUS41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRAMEPLUS41.txt) · [frameradius41.md](../../../../../research/mass-gap/ym4d-20261215/followup/frameradius41.md) · [frameradius41.py](../../../../../research/mass-gap/ym4d-20261215/followup/frameradius41.py) · [FRAMERADIUS41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRAMERADIUS41.txt) · [curl41.md](../../../../../research/mass-gap/ym4d-20261215/followup/curl41.md) · [curl41.py](../../../../../research/mass-gap/ym4d-20261215/followup/curl41.py) · [CURL41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CURL41.txt)
@@ -491,6 +493,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: OA41 (1)–(3) and OB41 (1)–(3) → estimate the fraction of the gradient seen by a single common ordering or by low-degree spacetime tests. Require a positive lower response at every fixed physical wait, including on arbitrarily small overlaps. Recheck how the absolute tail compares with the surviving norm.
+
 - argued: SY41 (1)–(3) → look for decay of the actual Wilson integrals even on coincident projected histograms. On the same trajectory test long rectangular heat, the surviving normalized signals and zero sectors. The alternative to shorter cuts must pay for any shared histories.
 
 - argued: QC41 (1)–(6) with AF41R and CR41 §4 → attack the macroscopic first moment on the original tree independently of the characteristic equation. Track whether the extra factor can come from the perimeter, the curvature residual or a direct change to odd rows. Seek a nontrivial matched calibration outside any proven adverse interval. Explicitly require one physical loss on the entire complement including arbitrarily late returns and an independent argument for the zero sector.
@@ -814,6 +818,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently verify the paired cuts and strip removal of SY41 at a315b9fd562b3d3c56a69f1f4f11dce78604dd71 against the actual projected and unprojected kernels. The histogram obstruction concerns the majorant only.
 
 - Independently challenge AF41+, AF41R and QC41 (1)–(6) at 40bdda886664c444e02d4530c1099e1fb672e74b. Check the supremum after taking the norm, the anchoring errors and the generator path restriction. Also check whether the averaged whole-box comparison admits uniform error control for smaller interior boxes.
 

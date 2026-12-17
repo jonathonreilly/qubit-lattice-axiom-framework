@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. PL42 tests even raw all-time observations on a distant spatial half. A line mean and a moving energy window use the same short heat. A large spectral multiplicity can stop the later-heat improvement. Retain both pressure and vacuum tests until one supplies the other.
+
 17 December 2026 UTC. HT42 removes the whole-box residual obstruction for the dyadic generators at every strict power above one. Try to falsify the extension at its smallest margin. The new obstacle is already present in the averaged nonlinear curl. Continue the original physical heat and vacuum tests at the crossing itself. Do not take the Maxwell law at the upper comparison point to be the law at the crossing.
 
 17 December 2026 UTC. TR42 and AX42 replace joint sign conditioning by the actual one-string information budget. Seek a bound on the dependence between parallel rows that is cheaper than repeating a full torus heat per row. Test whether the predicted static variable can be approximated by a single line, including a shared sector. Reverse if the proposed simplification admits AX42’s gapless control.

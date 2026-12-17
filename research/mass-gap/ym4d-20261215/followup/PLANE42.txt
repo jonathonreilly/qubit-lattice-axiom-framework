@@ -1,0 +1,13 @@
+separated layouts 18 range of slot counts 3 9
+unpaired grid collision detected
+k, raw / private / reused risks 1 1/4 15/4 15/4
+k, raw / private / reused risks 2 1/8 15/8 13/4
+k, raw / private / reused risks 3 1/12 5/4 37/12
+k, raw / private / reused risks 4 1/16 15/16 3
+log L, log heat, initial ratio, late ratio, lag response 64 0.00033540637 0.3678795 0.8824969 0.86466472
+log L, log heat, initial ratio, late ratio, lag response 256 1.1253517e-07 0.36787944 0.93941306 0.86466472
+log L, log heat, initial ratio, late ratio, lag response 1024 1.2664166e-14 0.36787944 0.96923323 0.86466472
+unit-rate-only ratio after every wait 0.36787944
+D, short / middle / half-period log heats 32 31.133566 28.016626 1.2664166e-14
+D, short / middle / half-period log heats 128 127.69675 124.02166 2.5722094e-56
+D, short / middle / half-period log heats 512 511.90253 508.00704 4.377491e-223

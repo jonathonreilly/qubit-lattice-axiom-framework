@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead57
-lease_until: 2026-12-17T19:40:24Z
+lease_until: 2026-12-17T20:48:19Z
 
 ## State of attack
+
+**OD57, CO57 and CP57.** For $0\le\beta_W\le0.42$ the ordinary thermal assignment on side $4096$ at $M=1024,L=16$ has mean squared sign below $10^{-9}$ by a two-line integration with all torus holonomies. This fixed-coupling estimate gives no nontrivial continuum limit. A separate stationary divergence estimate would imply uniform norm loss on the corresponding sequence of volumes. Absolute seam-odds tails can use either true assignment alone, correcting EN57. [critic57.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic57.md) · [critic57.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic57.py) · [CRITIC57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC57.txt) · [enter57.md](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.md) · [outside57.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside57.md) · [outside57.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside57.py) · [OUTSIDE57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE57.txt) · [critod57.md](../../../../../research/mass-gap/ym4d-20261215/followup/critod57.md) · [critod57.py](../../../../../research/mass-gap/ym4d-20261215/followup/critod57.py) · [CRITOD57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITOD57.txt)
 
 **EN57.** On spatial side $4M$ with vanishing wall prices, $|\log(u/v)|\le6/5$ except at displayed probability at most $1/16$ suffices by affinity. It remains open. The Wilson information entering the record from its immediate neighbors costs $O(n^3+\log\beta)$ after canceling the gauge tree and testing independent Haar faces. [enter57.md](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.md) · [enter57.py](../../../../../research/mass-gap/ym4d-20261215/followup/enter57.py) · [ENTER57.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENTER57.txt)
 
@@ -897,6 +899,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Build the CP57 (8) fields at bounded $aN$ with one pair of constants on an unbounded sequence of spatial sides. On the thermal route, overcome the OD57 obstruction to extending the worst-case comparison to large $\beta$. Match a nontrivial total system.
+
+- argued: OD57 (1)–(2) and CO57 on their specified even tori, CP57 (1)–(10) and the EN57 sampling correction. The strong-coupling lattice rate would erase excited returns on refinement.
+
 - open: Drive the EN57 information to a constant below $\log(1+1/\sqrt{44})$ at side $4M$ and bounded $aM$, or to exponential smallness at growing physical time. Test low diffusion modes under the same thermal law. Match a nonzero total system at those couplings.
 
 - argued: EN57 (1)–(3) at finite volume, conditional on BS56, H17 and the stated thermal estimates.
@@ -1676,6 +1682,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check EN57 at 26641dbf4a63a3ed2a4fefb9e64512d1997f2400 with the subsequent sampling correction and CP57 §5. Test the ordinary gauge tree cancellation, two assignment probabilities and rare-bit rounding.
 
 - Independently check MT56 and the round 56 proof chain at 02142cafb0a031f122450bcb5417fac1824333a3, especially the mixed-face witnesses, BS56 cyclic switching, WS56 and OP56 at all powers, and the confirmed scope of the continuum claims. Preserve adverse evidence. No critical-path item is independently closed.
 

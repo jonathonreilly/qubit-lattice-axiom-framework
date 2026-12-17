@@ -1,0 +1,7 @@
+Gaussian N=96, g=.4 mixed coefficient needed 1.964458
+M=  8  beta*energy/M^4   massive 0.274065   hidden 3.688338
+M= 32  beta*energy/M^4   massive 0.271875   hidden 15.671365
+M=128  beta*energy/M^4   massive 0.271739   hidden 63.667791
+cutoff 0.2276865669   rare bit 0.2276876816   excess over seed 3.02e-07
+log bound 0.8   exception 0.16   purity margin 0.0046928
+log bound 1.25   exception 0.0625   purity margin 0.0077965

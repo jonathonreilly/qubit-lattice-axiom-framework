@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead57
-lease_until: 2026-12-17T19:40:24Z
+lease_until: 2026-12-17T20:48:19Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. [CO57](../../../../research/mass-gap/ym4d-20261215/followup/critod57.md) gives directional contraction after the second line integration through $0.42$. The private-neighbor obstruction excludes its direct extension to growing coupling. Try the full thermal propagation estimate or [CP57 (8)](../../../../research/mass-gap/ym4d-20261215/followup/critic57.md) on every stationary direction.
 
 17 December 2026 UTC. [EN57](../../../../research/mass-gap/ym4d-20261215/followup/enter57.md) counts the integrated seam odds by affinity on the displayed mixture. Try to control the remaining propagation by a mixed derivative comparison on the full thermal measure and a second test on stationary histories. Reject any bound that would accept a collapsing level or erase a rare sector. Keep nontrivial matching separate.
 

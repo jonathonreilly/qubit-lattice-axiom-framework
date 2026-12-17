@@ -1,0 +1,5 @@
+32 retained residues, private counts {((1, 20), (2, 10)): 32} overlap rejected
+tilted fourth moment upper 0.164643814, linear covariance upper 0.254754627
+direct 0.059344501, indirect 0.064272613, rounded row 0.995954400
+fast / hidden bit purity 0.834710744 / 0.500000001, oscillator log cost 2.084630969
+M=100000, n=4M, L=100, D upper (float) 7.9821889e-18

@@ -1,0 +1,13 @@
+triangular shift triples 2464 dyadic phase averages OK
+one-circle shift and two-circle collision, exact sizes 3..9
+line system pressure comparisons 75 dyadic constants OK
+4 massive log d, shift cost, collision cost -1762.6 9.0152e-11 1.803e-10
+4 vanishing log d, shift cost, collision cost 14.438 9.1717e+13 1.2101e+14
+8 massive log d, shift cost, collision cost -21337 1.1164e-17 2.2328e-17
+8 vanishing log d, shift cost, collision cost 2.3697 1.2788e+19 1.4094e+19
+16 massive log d, shift cost, collision cost -2.2728e+05 9.7967e-25 1.9593e-24
+16 vanishing log d, shift cost, collision cost -36.192 1.0608e+24 1.0923e+24
+32 massive log d, shift cost, collision cost -2.2732e+06 5.5666e-32 1.1133e-31
+32 vanishing log d, shift cost, collision cost -131.39 6.9369e+28 6.9944e+28
+static bit shift cost 0, aspect cost log(2)
+one massless oscillator aspect cost 0.086482

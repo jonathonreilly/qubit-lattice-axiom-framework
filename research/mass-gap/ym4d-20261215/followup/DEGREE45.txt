@@ -1,0 +1,2 @@
+fixed-total slots 756 distinct covariance -74695/14880348
+budget, common reuse, product, resolvent and span controls OK

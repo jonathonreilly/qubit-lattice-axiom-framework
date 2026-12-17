@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**DG45.** The simultaneous comparison's fixed-degree average gives an exact geometric waiting law for one Wilson slot, with nonpositive slot covariances and an explicit supply cost. The product replacement can be exponentially wrong. At the positive crossing, a polynomial increase in mean waiting cannot remove the VH45 obstruction to a bounded mixed heat for $C_*|\log\zeta|<3$. [degree45.md](../../../../../research/mass-gap/ym4d-20261215/followup/degree45.md) · [degree45.py](../../../../../research/mass-gap/ym4d-20261215/followup/degree45.py) · [DEGREE45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DEGREE45.txt)
+
 **SX45.** For $A=1+\log Z_{2u}=o(L)$, $2au\sim C_*\log L$ and $T=L/A$, paired block placements and one witness per occupied level give $\int_{[0,e]}\min(Tx,1)\,d\nu_g(x)\lesssim T^{-1/4}\log^{5/2}T$ for bounded local marks and $0<e<1/C_*$. If $A\le L^{1/5-\epsilon}$ all this low mass returns at $n/2$ up to absolute $o(1)$. No later heat input is needed for the rate. [six45.md](../../../../../research/mass-gap/ym4d-20261215/followup/six45.md) · [six45.py](../../../../../research/mass-gap/ym4d-20261215/followup/six45.py) · [SIX45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SIX45.txt)
 
 **TC45.** Conditionally independent random positions with a paid null mask and four projected labels improve the single-record test to $T^{-1/5}\log^{6/5}T$ on the same inputs. Repeating a start breaks occupancy. [tkcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/tkcheck45.md) · [tkcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/tkcheck45.py) · [TKCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TKCHECK45.txt)
@@ -608,6 +610,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: DG45 → estimate the undifferenced return with intermediate mean interval $o(T^{5/4}/\log^{5/2}T)$ and diverging mean at unit tick. Separate the initial short histories before using a trace.
 
 - argued: SX45 → prove the short upper and bound the undifferenced centered long return on a total matched family on the same trajectory. A surviving extra invariant cannot evade the latter under these premises.
 

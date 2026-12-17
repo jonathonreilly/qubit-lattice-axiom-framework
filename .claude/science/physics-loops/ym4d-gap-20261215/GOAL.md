@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Conditioning on total degree changes a product estimate even when individual slot distributions have the stated geometric limit. Retain the absolute one-slot test and its supply charge. A mean waiting time is insufficient for a heat upper estimate in the presence of early histories.
+
 17 December 2026 UTC. Use the sparse paired placements in SX45 for the zero-space test. Paying for one witness per occupied level works even for block counts much larger than any power of the row length. Discard the gain if projected level coverage, the time-half square bound or uniform discrepancy fails. A later sub-two heat or a vanishing undifferenced return is still needed under the indicated short upper.
 
 17 December 2026 UTC. Abandon the projected operator budget as a uniform criterion on arbitrary volumes. Direct posterior estimates show many large directions even after projection to symmetric plaquette readings. Keep the fixed-observable drift route distinct, and test it for both long waits and rare fields.

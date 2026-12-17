@@ -1,0 +1,6 @@
+powers for closedness, tree change and earlier reflection -3/800 -3/800 19/1500
+boundary and bulk substitutes at unit depth -1003/6000 1997/3000
+depth pieces (0, 0, 0, 0) [2465, 544, 80, 16]
+depth pieces (16, 16, 16, 16) [0, 0, 0, 81]
+depth pieces (1, 15, 18, 29) [5780, 1458, 205, 36]
+rooted inverse agrees with direct deletion for both corners and all 12 sources

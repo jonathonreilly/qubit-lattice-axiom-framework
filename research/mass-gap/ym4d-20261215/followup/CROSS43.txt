@@ -1,0 +1,10 @@
+reference -59/100
+coarse harmonic -63/100
+coarse remainder -121/200
+Taylor face -7/10
+fine harmonic -23/25
+fine remainder -113/200
+closed, changed at upper endpoint -13/1000 -7/250
+unsplit Taylor, full seam at m=lambda 1/4 7/50
+largest absolute patch pairing, with and without differentiated hat 0 11637
+ordered subtree insertion ((0, 0, 0), (0, 0, 0), (1, 0, 2))

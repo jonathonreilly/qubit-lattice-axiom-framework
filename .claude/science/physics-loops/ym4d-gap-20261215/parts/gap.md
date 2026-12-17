@@ -3,6 +3,8 @@ lease_until: 2026-12-17T02:42:00Z
 
 ## State of attack
 
+**SP41.** In LS41 a smaller conditioning record suffices, giving a less demanding hypothesis for detecting extra vacua. In the QC41 regime the squared prediction cost drops from O(D⁻⁴) to O(D⁻⁸) plus explicit cutoff errors, by summing squared Green columns over a three-dimensional spatial packing. The typical log likelihood bound for each surviving fixed word improves to c L³ μ^(19/8). A static common bit passes a small information budget and fails the prediction test. [sparse41.md](../../../../../research/mass-gap/ym4d-20261215/followup/sparse41.md) · [sparse41.py](../../../../../research/mass-gap/ym4d-20261215/followup/sparse41.py) · [SPARSE41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPARSE41.txt)
+
 **LS41.** For one fixed bounded centered word the actual return divided by four is at most the exterior prediction square plus √(8I/N) for the two strings. Joint polynomial bounds would test even energy zero without differences. On QC41 power-volume trajectories a word surviving the local match forces typical endpoint log likelihood ≥ c L³ μ^(11/4) at logarithmic physical wait, where μ is its return divided by four. This is L^(3−o(1)) even for very small limiting low-band weights. A common history test can search the thresholds. Exact-law predictors may cost exponentially many independent histories. No matching at an interacting scale or general gap follows. [last41.md](../../../../../research/mass-gap/ym4d-20261215/followup/last41.md) · [last41.py](../../../../../research/mass-gap/ym4d-20261215/followup/last41.py) · [LAST41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LAST41.txt)
 
 **OA41 and OB41.** For bounded Wilson predictions the ordered derivative cost improves to O(β k log²(2k)) with additive tail O(Nβ² exp(−4k)) times the squared sup norm, 1 ≤ k ≤ β. A distinct even-moment argument allows polynomial tests across multiple times, charged to one endpoint loss. Neither supplies a lower response on a total family. [oa41.md](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.md) · [oa41.py](../../../../../research/mass-gap/ym4d-20261215/followup/oa41.py) · [OA41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OA41.txt) · [ob41.md](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.md) · [ob41.py](../../../../../research/mass-gap/ym4d-20261215/followup/ob41.py) · [OB41.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OB41.txt)
@@ -495,6 +497,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SP41 (1)–(5) → estimate only the sparse predictions for a total matched centered family, or exhibit a slow mode that makes this impossible. Need a common strict rate with the information bound to infer a physical edge.
+
 - argued: LS41 (1)–(9) → control the predicted collar square and joint information of every member of a total matched centered family with common strict exponents (2) outside QC41. Test static sectors and disappearing cutoff weights separately. A bound on word counts does not suffice.
 
 - argued: OA41 (1)–(3) and OB41 (1)–(3) → estimate the fraction of the gradient seen by a single common ordering or by low-degree spacetime tests. Require a positive lower response at every fixed physical wait, including on arbitrarily small overlaps. Recheck how the absolute tail compares with the surviving norm.
@@ -822,6 +826,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Seek a separate check of the disconnected energy estimate (4), common-color cancellation and the transfer to the actual conditional patch records.
 
 - Seek independent review of the last determinant split, collar projection using true Wilson conditionals, block martingale estimate and matching at zero in LS41.
 

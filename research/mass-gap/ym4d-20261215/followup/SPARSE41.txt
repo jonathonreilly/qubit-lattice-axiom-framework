@@ -1,0 +1,15 @@
+k D normalized patch+annulus 0 4 2.000244141
+k D normalized patch+annulus 0 16 2.000244141
+k D normalized patch+annulus 0 64 2.000244141
+k D normalized patch+annulus 0 256 2.000244141
+k D normalized patch+annulus 1 4 1.142857147
+k D normalized patch+annulus 1 16 1.142857143
+k D normalized patch+annulus 1 64 1.142857143
+k D normalized patch+annulus 1 256 1.142857143
+static n normalized mean square 0 0.000000000
+static n normalized mean square 1 0.111111111
+static n normalized mean square 4 0.341176471
+static n normalized mean square 16 0.753837600
+static n normalized mean square 64 0.990838140
+static n normalized mean square 128 0.999841609
+four-dimensional zeroth-order normalized patch budget grows with levels

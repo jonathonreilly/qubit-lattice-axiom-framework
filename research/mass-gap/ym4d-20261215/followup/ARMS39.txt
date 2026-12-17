@@ -1,0 +1,4 @@
+four-dimensional paths 6561 used axes [0, 1, 2, 3]
+mean vector zero, squared length 29
+numerator [1, 6, 1] Plancherel fourth-power price 1.178742e-09
+direct spherical coefficient 1024/9

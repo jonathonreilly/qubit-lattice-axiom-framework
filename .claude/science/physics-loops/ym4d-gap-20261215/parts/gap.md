@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:54:08Z
+lease_until: 2026-12-17T00:31:15Z
 
 ## State of attack
+
+**AR39 / round 39 handoff.** For the separate unsmoothed MC35 crossing, four conditioned root rays in each packet force β ≳ m, while the high-coupling comparison gives β = o(m²·⁹⁹⁸) at the first crossing. Its low-energy spectrum remains open. For the noisy crossing see XC39 and PA39 immediately below. Sources39 collects the conditional dependencies, adverse controls, independent review requests in the active part and reproduction commands. [arms39.md](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.md) · [arms39.py](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.py) · [ARMS39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ARMS39.txt) · [sources39.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources39.md)
 
 **XC39 / DS39 / PA39.** The working argument now covers the actual unit-normalized PA37 observable. Its first crossing has β ∼ [2η² C_B / log(Q_hi/q)] m³ log m. The logarithm comes from the reused noises of the dyadic trees. The calibrated reading has a nonconstant Gaussian-field functional as limit, with weight in every open positive-energy band. For small fixed η and nonzero bump integral the centered return is asymptotic to a positive constant times T⁻²⁰. Every diverging physical cutoff wait gives fixed-increment ratio tending to one. Simple time vacuum on this generated system only. Conditional on earlier local estimates, with no independent or full continuum identification. [seams39.md](../../../../../research/mass-gap/ym4d-20261215/followup/seams39.md) · [seams39.py](../../../../../research/mass-gap/ym4d-20261215/followup/seams39.py) · [SEAMS39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMS39.txt) · [crossing39.md](../../../../../research/mass-gap/ym4d-20261215/followup/crossing39.md) · [crossing39.py](../../../../../research/mass-gap/ym4d-20261215/followup/crossing39.py) · [CROSSING39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CROSSING39.txt) · [pa39.md](../../../../../research/mass-gap/ym4d-20261215/followup/pa39.md) · [pa39.py](../../../../../research/mass-gap/ym4d-20261215/followup/pa39.py) · [PA39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PA39.txt)
 
@@ -445,6 +447,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: AR39 given BL27 and WM39 → a smaller window for the MC35 first crossing. Open: use the actual crossing to control the commutator at the large seams in WM39 (8), or establish a different matching at slower growth. A massless controlled sequence, even with a simple vacuum in its generated algebra, does not settle the required existence and gap problem.
+
 - argued: DS39, XC39 and PA39 on the stated Wilson inputs → the original PA37 crossing has positive spectrum down to zero even for the calibrated reading. Recheck the logarithmic coefficient, gauge-frame variation and limiting law independently. Keep the crossing as a massless control. Pursue a different coupling and observable family with a demonstrated nonzero matched limit before seeking uniform heat and kernel bounds there.
 
 - argued: SA39 and FP39 given SR39 and NS39 → one fixed slow sign channel and separation for the calibrated packet. Test the localized potential and far-field variation at singular time zero. Compute the pure noise characteristic in FP39 with both tree orientations to decide the calibrated reading itself.
@@ -722,6 +726,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently review DS39, XC39 and PA39 at aa2da692ee189c13a9597be470df1b180184bf32 and the Wilson premises they use. In particular verify the reused-link noise expansion and the common moving frame, and try to falsify the survival of arbitrarily low positive energy in the crossing observable itself.
 
 - Independently test SA39 and FP39 at adda80a6eb7040483018e949e9a71d7901dcf365. Check the time-zero exterior Ward identity against the full Wilson derivative and the graded covariance cancellation on the reflected tree.
 

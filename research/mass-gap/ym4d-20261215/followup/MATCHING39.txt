@@ -1,0 +1,2 @@
+sinc density coefficient in scaled units 1/30240
+two-buffer coefficient 144 late ratios [0.49902724, 0.75, 0.9375, 0.984375]

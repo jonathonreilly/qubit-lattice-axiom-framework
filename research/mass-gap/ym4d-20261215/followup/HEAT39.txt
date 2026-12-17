@@ -1,0 +1,4 @@
+PC39 exponents, full / row / crude -59/1000 -619/1000 101/1000
+HI39 paired information / residual bound / floor 0.000206768632 0.00016316966 4.07924149e-05
+Shared sign, actual / spurious sum 0.6931472 2.5
+Row cost, odd varying / even equal 1.0812304 4.9574958

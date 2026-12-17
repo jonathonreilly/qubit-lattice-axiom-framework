@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:29:21Z
+lease_until: 2026-12-17T00:35:26Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC, following WM39. Conditional on earlier local estimates, CE37 has arbitrarily low positive local spectral weight even in time phases retaining the additional bounded radial readings. This calibration violates every subcubic power bound on log neutral heat at C log L. Challenge this conclusion from the original Wilson law. Pursue a genuinely different calibration with nontrivial continuum matching and preserve the earlier constructions as controls.
 
 17 December 2026 UTC. The PA37 lower bound puts the proposed crossing at the borderline where the sum of the first absolute local Ward errors can cost order one. Test cancellation of the odd color terms on that same law, then compare the entire translated array or a single pair against its exterior. Reverse the choice of calibration for a positive gap if this produces a genuine local signal at arbitrarily small positive energy. Keep the spectrum of the selected algebra separate from full matching, time invariants and other tunings. Continue the simultaneous and common-period estimates in parallel. Use the present main rules at 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. The launcher has unconfirmed model and effort and only dispatches and relays. Lead39 and the fresh parallel researchers use explicitly selected OpenAI GPT-6.3 Astra at max. No independent standing.
 

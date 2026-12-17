@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:29:21Z
+lease_until: 2026-12-17T00:35:26Z
 
 ## State of attack
+
+**WM39 / PC39 / MA39 / HI39.** The working comparison to three Gaussian Maxwell colors reaches the PA37 crossing on CE37 volumes, conditional on earlier local estimates. On this Wilson law a bounded additional neutral spacetime mark has limiting spectral density asymptotic to a positive multiple of E⁷. Its fixed-increment ratio tends to one along every diverging physical wait. The radial system has a simple time vacuum. The joint algebra may have extra invariants. At period C log L the log neutral heat is at least c(L/log L)³, ruling out GA30.5 there. No full matching or independent verification. [critical39.md](../../../../../research/mass-gap/ym4d-20261215/followup/critical39.md) · [critical39.py](../../../../../research/mass-gap/ym4d-20261215/followup/critical39.py) · [CRITICAL39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITICAL39.txt) · [paths39.md](../../../../../research/mass-gap/ym4d-20261215/followup/paths39.md) · [heat39.md](../../../../../research/mass-gap/ym4d-20261215/followup/heat39.md) · [heat39.py](../../../../../research/mass-gap/ym4d-20261215/followup/heat39.py) · [HEAT39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT39.txt) · [matching39.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching39.md) · [matching39.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching39.py) · [MATCHING39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING39.txt)
 
 **OP39.** In a common transported frame, normalized four-dimensional averages of deterministic lists of local linear and cubic face products vanish in second norm for m^1.499 ≤ √β ≤ m^10. This includes coalescing faces and overlapping paths. The intended use is to cancel the terms of size m³/β in the physical-scale Ward test at the normalized crossing. No estimate on the full gap. [odd39.md](../../../../../research/mass-gap/ym4d-20261215/followup/odd39.md) · [odd39.py](../../../../../research/mass-gap/ym4d-20261215/followup/odd39.py) · [ODD39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ODD39.txt)
 
@@ -435,6 +437,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: WM39, PC39, MA39 and HI39 given the stated earlier local inputs → adverse physical-scale test at CE37. Challenge the moving-frame derivative and order of limits independently. Seek a nonzero filtered crossing at slower coupling growth and control the full local algebra and its invariants. Dropping the new radial directions would require a physical justification.
+
 - argued: OP39 given CT34 and the stated Wilson inputs → reduce the order-m³/β residuals to local odd products, including the inner-frame derivative. Bound arbitrary annular smears and test the surviving scalar law on CE37 after all waits.
 
 - argued: MX38 (1), WD38 (1), SI38 and FD38 → test the signed differences or winding deficit on the calibrated sequence, alongside the physical neutral heat bound or paired information. Distinguish common from diffuse slow signals and prove the remaining local matching and vacuum statements. The 62-entry source review is recorded for reuse.
@@ -702,6 +706,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test OP39 at 7355b680f7edafa2e39b7830af9d0dab2c658548, especially the common-frame contraction, repeated inputs and raw divergence estimate.
 
 - Independently check FK36 (3)–(5) and CW36 (1)–(9) at ec40fe456be3a660119a530878aa3ea777c101f3, particularly disjoint-path contractions, joint adjoint insertions, the numerical-radius argument and the scope of the charged tests. The same-family checks confer no standing.
 

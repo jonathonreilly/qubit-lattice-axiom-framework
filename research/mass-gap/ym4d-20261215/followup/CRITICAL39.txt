@@ -1,0 +1,4 @@
+largest error powers [('seams', Fraction(-3, 1000)), ('boundary', Fraction(-3, 1000)), ('inner tail', Fraction(-1, 125)), ('curl', Fraction(-119, 1000))]
+crude gradient and lower coupling seam budgets 401/500 3/200
+linear coefficient, premature reset -8.0004 8e-05
+real-product scaled limit -3.999992

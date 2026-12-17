@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:55:00Z
+lease_until: 2026-12-17T03:46:38Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. Round 42 closes with a stronger conditional heat and late-pair target and an upper power for the prescribed crossing. First test the normalized pair collision on a matched sequence, keeping independent replicas. The next comparison needs a price beyond the critical nonlinear curl product. Stop this argument if a retained massless local signal defeats the short heat.
 
 17 December 2026 UTC. RF42 uses disjoint rare events before and after site reflection to charge their location entropy. The log-log gain of QB42 improves to a logarithm. The Markov bit saturation requires a new input for any further gain. Compare a fixed polynomial bound on short heat to the long original return on the same matching.
 

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:53:00Z
 
 ## State of attack
 
+**CR40.** Pricing the near residual, the omitted exterior and the mixed gradient separately improves the SP40 comparison to m^(12/11+ε) ≤ √β ≤ m¹⁰. The working bound at the first unsmoothed crossing is c_q m ≤ β_m = o(m^(24/11+δ)) for each δ > 0. The Maxwell comparison and waited ratio one concern the higher window only. [cubicroot40.md](../../../../../research/mass-gap/ym4d-20261215/followup/cubicroot40.md) · [cubicroot40.py](../../../../../research/mass-gap/ym4d-20261215/followup/cubicroot40.py) · [CUBICROOT40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CUBICROOT40.txt)
+
 **RL40.** Under SH40 and OA40 the whole central chart field is close in total variation to a common symmetric reference on a larger cube. In bounded local limits, covariance of two readings in boxes of sides r,s at distance R is bounded by C(rs/R²)² times both raw standard deviations. A late normalized slow signal cannot be approximated to the indicated accuracy with bounded support and raw variance together. [relative40.md](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.md) · [relative40.py](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.py) · [RELATIVE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RELATIVE40.txt)
 
 **SP40 and SP40+.** Variable inner radii and a third integration even on a single row bring the SF40 comparison for the prescribed monotone suffixes to √β ≥ m^(9/8+ε) through m¹⁰. This is a bound against the characteristic phase with its exterior multiplier. On the earlier inputs the first unsmoothed crossing now satisfies c_q m ≤ β_m = o(m^(9/4+δ)) for every δ > 0. Its actual spectrum remains unknown. [seamphase40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.md) · [seamphase40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamphase40.py) · [SEAMPHASE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMPHASE40.txt) · [seamrow40.md](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.md) · [seamrow40.py](../../../../../research/mass-gap/ym4d-20261215/followup/seamrow40.py) · [SEAMROW40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAMROW40.txt)
@@ -473,6 +475,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CR40 (1)–(7) → seek a signed estimate on the near residual, including real terms, where H d/λ and H/d³ meet. Quantify any proposed saving for the original observation paths and on one row. Do not extrapolate the waited ratios to the first crossing.
+
 - argued: RL40 (1)–(6) → test whether the near-quadratic reference compresses dependence on an entire intervening record to finitely many potential tests. Determine whether the curl projection is complete after reflection, with all zero modes treated separately.
 
 - argued: SP40 (1)–(14), SP40+ (1) → improve the seam split and the row test further. At the unsmoothed crossing itself, still test the conditional history likelihood, the loss over a fixed physical increment and the vacuum independently.
@@ -778,6 +782,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check RL40 (1)–(6) at 00455cae0317e52f78b1fdf4585d5747527d30dc independently, including the central chart comparison before gauge projection, the conditional Lipschitz estimate, the Hilbert–Schmidt sum and the distinction of raw from reflected norm.
 
 - Check SP40 and SP40+ at f1c39bebe592d2c2293ad20bb328772c9fd622ca independently, especially the two moment orders, the phase pairing, variable radii, and the new third integration confined to a row.
 

@@ -1,0 +1,11 @@
+12/11 largest cost power 0 at near,residual,tail,contraction
+box square, face, curl, residual and row residual -19/55 -14/55 -14/55 -2/55 -1/44
+12011/11000 largest cost power -1/500 at residual,tail
+8/7 largest cost power -8/77 at residual,tail
+old_split residual 1489/5500
+crude_mixed box_square 1167/22000
+high box_face 3967/22000
+m 2048 maximum retained s/ell^3 1/512
+m 4194304 maximum retained s/ell^3 1/262144
+m 8589934592 maximum retained s/ell^3 1/134217728
+m 17592186044416 maximum retained s/ell^3 1/68719476736

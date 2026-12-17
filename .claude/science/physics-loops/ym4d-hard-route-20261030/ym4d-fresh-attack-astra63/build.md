@@ -55762,4 +55762,436 @@ The right side is continuous and convergence is uniform on compact momentum inte
 
 For detail on multiplicity, take a countable dense collection of these words and their finite linear combinations. The distinct-coordinate restriction is dense by the separated Euclidean continuity, and the spectral projections of this set on the mass in question are total there. On a momentum interval as above the direct integral may be formed by taking the positive Gram matrices of the densities of this countable set, quotienting pointwise by zero norm and completing. Multiplication by bounded Borel functions of momentum on the vectors yields the simple sections in this construction, with the same norms by integration. Hence the fiber dimension is at most \(r n_m\) almost everywhere. There is no singular part there by (3653). In rapidity \(\xi=\operatorname{arsinh}(p/m)\) all translations are implemented unitarily by boosts. Countably many translates cover the axis, giving absolute continuity and the same fiber bound throughout. Multiplicity is constant almost everywhere, since for each integer threshold its level set is invariant modulo null sets under all translations, hence null or conull by integrating over the translation parameter. Equivalently this is the multiplicity of the massive orbit with trivial connected little group in \(1+1\) dimensions. One can identify the translation action on the fibers with the usual shift by choosing a frame transported by boosts. To see this without a pointwise transport assumption, in any measurable orthonormal frame each boost followed by the inverse shift commutes with all scalar multipliers, hence is multiplication by a unitary matrix, as is seen by applying to constant unit vectors on bounded intervals. Jointly measurable versions follow by strong continuity and approximation with interval averages in the base variable. The two-point transport matrices then compose for almost every triple by the group law and Fubini. Fix a base rapidity for which this holds for almost every pair and use the transports from it as the new frame. This gives pure shifts first for almost every boost, then for all by strong continuity. \(\square\)
 
-RESULT: PROVED in the author’s argument under the stated inputs, the individual phase pressure bound (3612) and gap criterion (3615), the triangle criterion (3250), the shrinking-circle spectral results (2933), (3457), the trace bound (3528), and compulsory nonzero conformally covariant stress theories (3587), (3595)–(3604) in selected gapless limits under (3532). The compact results fail to control the ordinary four-dimensional infrared. The first missing step on the pressure route is exhibiting a qualifying low pressure in Yang–Mills. No full solution or independent verification.
+## 1070. A growing set of isolated particles in the compactified theories
+
+**PROVED from the cited construction • Theorem 1752.** Take the ordinary local cylinder of Theorem 1370, with two equal spectator periods in its selections, decreasing to zero. Use the same symbols \(\mathfrak M=\mathfrak M(a)\), \(\Psi_a\). The finite choices there may include the additional spatial translations below. Write \(\mathcal M_{\rm loc}=\sqrt{H_{a,a}^2-P_3^2}\). Then, uniformly on the selected windows, the following assertions hold.
+
+* For each \(\epsilon>0\), all positive invariant masses below \((4-\epsilon)\mathfrak M\) are isolated spectral values of finite particle multiplicity for all sufficiently late windows. In particular the bottom \(\mathfrak m_{\rm loc}(a)\) is such a particle mass, with (2933).
+* In **every** nonempty open interval \(I\) strictly inside \((2,4)\) the number of distinct masses with \(m/\mathfrak M\in I\) and nonzero projection of \(\Psi_a\) tends to infinity. The assertion holds simultaneously for any prescribed finite list of such intervals.
+* The measures of \(\mathcal M_{\rm loc}/\mathfrak M\) on \(\Psi_a\) converge weakly to the pushforward of (2932), now understood as its measure in \((p,q)\), by
+\[
+                 (p,q)\longmapsto
+                   \sqrt{(\omega_p+\omega_q)^2-(p+q)^2}.          \tag{3656}
+\]
+In particular on any compact subinterval of \((2,4)\) the mass of the largest atom there tends to zero, even when the masses of all the vectors at a degenerate value are combined for this test.
+
+*Proof, verifying the hypothesis.* Use the ordinary matched lists at each fixed pair, retaining (1082), (1889) and the determinant estimates as in Lemma 1119. This is compatible with the positive-size extraction in Lemma 1282. On all sufficiently long sections there is one low level for each character of the two compact cuts by (2827) and Theorems 1350–1351. To pass the count explicitly, fix the small pair and take a positive rate with fixed slack in (2879), (2827), in physical units. At each sufficiently large physical \(L\) the threshold on the lengths holds on the refining tail. There are exactly \(r=|\mathcal A|\) bottom positions with energies \(O(L^{-1} e^{-c_a L})\) and the rest are bounded away from zero, with \(c_a>0\). These assertions use just those finite ordered positions and the lower bound on the entire complement, so persist in the ordered limits. This is the rank of (2435). By (2882) and Theorem 1152,
+\[
+              b=(2+o(1))\mathfrak M .
+\]
+By (2830) in the strengthened form in Theorem 1351, \(\gamma\ge(2-\xi)\mathfrak M\) for every fixed \(\xi>0\) on sufficiently late windows, while \(\gamma\le b\). Hence (3629) applies and
+\[
+                        2\gamma=(4+o(1))\mathfrak M.              \tag{3657}
+\]
+Use (3651) and Corollary 1751. The bottom of the positive Hamiltonian spectrum on this local cylinder equals the lowest positive mass by the boost action and (2933), and is strictly below \(2\gamma\) eventually. This proves the first assertion.
+
+*Proof, the joint test.* In the proof of (2932) translate the positive-time test also by a displacement in direction 3 of \(\lfloor X r_0\rfloor\) embedded steps, with \(X\in\mathbb R\) fixed. The rescaled displacement in the limiting field table is \(X_a=\lfloor X r_0\rfloor/r_0\to X\). The tests are still separated in time and their supports in the comparison calculation are in a fixed bounded rescaled region. Thus Theorem 1368 and Lemma 1369 apply exactly as there. The new factor in the spectral integral is \(e^{i X(p+q)}\), up to a possible reversal of the spatial orientation which has the same limiting integral for real \(w\). Indeed the two spatial Fourier phases translating the two propagators in (2929) multiply. The location dependence is through the translated test, and integration by parts giving the multiplier is unchanged.
+
+Use a countable dense set of \(X\) and the time translations of §823, by including finite successive lists at each stage. The joint measures are tight since their energy marginals converge and \(|P_3|\le H_{a,a}\) by Theorem 1183. Thus one may replace \(X_a\) by \(X\) and the rounded time by its limit by uniform continuity on compact energy ranges first, including at time displacement zero. Laplace and Fourier uniqueness identify the whole weak limit as the measure of the two variables \((\omega_p+\omega_q,p+q)\) with the weight in (2932). The stated mass convergence follows by continuity on the closed cone. All these conclusions apply along any sequence of choices in the successive windows.
+
+*Proof, the number of masses.* Write \(p=\sinh u,\ q=\sinh v\). The function (3656) is \(2\cosh((u-v)/2)\), so each level has planar measure zero. The pushforward is atomless and has positive mass on every open interval above 2. In fact take \(v=-u\) giving the desired interior mass and total momentum zero. At that point \(\widetilde w(E,0)>0\) by the choice of \(w\), and all the other weights in (2932) are strictly positive. Thus a whole open neighborhood contributes. Weak convergence gives the lower bound in each of arbitrarily many disjoint open subintervals of \(I\). By the first assertion each contains a mass with nonzero projection eventually. If an atom in a fixed compact subinterval retained positive weight on a sequence, take its location converging on a subsequence and test closed neighborhoods of the limit, contradicting atomlessness. \(\square\)
+
+**ARGUED • interpretation.** The two momenta in (2932) can give a continuum in the limit even though the actual theories have isolated particles throughout this interval. The proof distinguishes the two behaviors without hypothesizing an effective binding potential. It has no counting asymptotic or level spacing formula yet. In particular it says nothing about the number of these particles surviving as the spectator periods are **increased**.
+
+## 1071. A second-order test for the missing sign in four dimensions
+
+**ARGUED • return to (3627).** I now use two different contractions fixed by the frame reflection. In one the spin-two term is paired with itself against a nonnegative multiplier that vanishes to fourth order in the transverse *position of the measured energy*. The corresponding fourth power of the radius is integrable at the ultraviolet end by (3621), but these two fourth powers must not be identified. I keep an explicit bound through the second moment.
+
+Use §§1055–1058 and the same units. Put
+\[
+   D=\mu(x^2/4-1+\mathsf J_0(x))=r^2/4-A,\qquad
+    \widetilde X=6 S/(1+M^2),\quad
+    \widetilde U_\pm=-2T_\pm/(1+M^2).                             \tag{3658}
+\]
+These tilded vectors are ordinary Hilbert vectors by (3126). Use \(D_X=\langle X,D X\rangle\), \(D_U=\operatorname{av}\langle U_+,D U_+\rangle\) on the exterior, allowing infinite values initially. The latter subscript has no connection with \({\cal D}_d\). Continue to take real parts and the average of the two signs in all scalar pairings.
+
+**PROVED • Lemma 1753.** For a common constant, independent of the resolution,
+\[
+ \begin{split}
+   2D_U\ \le\ C+\tfrac13 D_X
+         +2\langle U_+, B_+ \widetilde X\rangle
+         -\tfrac13\langle X,A\widetilde X\rangle
+                       +{\cal G}-{\cal K}-{\cal B}+{\cal L}.      \tag{3659}
+ \end{split}
+\]
+In particular \(D_U\) is finite at every fixed \(Q\).
+
+*Proof, exact cancellation at a common cutoff.* Use \(k=K[d]\) for **both** tests, \(a_d\) for the external multiplier as before, and \(D_d=\mu(k_2^0)\), \(A_d=\mu(k_4^0), B_{d,+}=\mu(k_4^2)\). In (3508) also use the contraction \(u,u\), with the difference between frames since both vectors change sign. Add \(e,e\). The polynomial contraction in the first frame is
+\[
+               (m^2-|w|^2) A_{zz}+2m w_i A_{zi}.
+\]
+Use the multiplier \(6a_d/m^2\). Compare with **six times** the contraction in Lemma 1737 in its displayed differential form. Suppress \(d\) on the vectors, with \(\widetilde X_d=6(a_d/M^2)S\). The two zero expressions, always with the real sign average, are
+\[
+ \begin{split}
+ &\left[\langle X|+\tfrac32\big(\langle G_+|D_+
+                +\langle G_-|D_-\big)+\langle\widetilde X|\Delta\right]
+                                   I_{\rm a}(k_2^0,k_4^0),\\
+ &\left[6\langle U_+|+3\langle G_+|D_-
+                       +\langle\widetilde X|D_-^2\right]
+                                   I_{\rm a}(k_2^0,k_4^2).
+ \end{split}                                                       \tag{3660}
+\]
+The allowed inverse powers at fixed \(d\) follow from \(a_d=O(M^2)\) at zero. To justify the tests at infinity first use the same outer cutoff on \(k\) throughout. The vacuum entries at order two are \(X_d/M^2,\ U_{d,\pm}/M^2\), by (3512). The removed portion tends to zero strongly by the outer estimate in §1056 with the two mass powers canceled. The flux entries of order two grow at most as \(C(1+r^2)\) with strong pointwise convergence in the commuting representation by the second moment. In (3660) they can be paired at fixed inner cutoff against the fourth order vectors, which have finite second radius norms by (3621). For example for the undifferentiated term the fourth order vector converges with the needed pairings by putting the radius weight instead on the fixed external \(X_d,U_d\). The first-order terms use at most a first radius weight on \(G_d\). For the last terms one can subtract first, as follows.
+
+Subtract the first from the second. Both derivatives on the second test agree. Both on the first give \(I_{\rm a}(k_4^{-2},k_4^2)\) or \(I_{\rm a}(k_4^0,k_4^0)\), zero after sign averaging. The mixed terms give twice \(I_{\rm a}(k_3^{-1},k_5^1)\) versus this term and its sign reverse. Thus the whole \(\widetilde X\) **bra** disappears exactly. Similarly the single derivative on the second test cancels by sign reversal and \(D_- k_4^2=D_+ k_4^0\). The remaining one-derivative term divided by three is
+\[
+       \langle G_+|
+        \left[I_{\rm a}(k_3^{-1},k_4^2)- I_{\rm a}(k_3^1,k_4^0)\right].
+\]
+It tends to \({\cal B}-{\cal L}-{\cal G}+{\cal K}\) by (3618), the signs in Lemma 1733 and weighted convergence in Lemmas 1734–1735. There is no order-five source in this expression.
+
+*Proof, the second-order multiplier.* We have \(0\le D\le r^2/4\) by (3619), and
+\[
+      |D_d-D|\le C d^2\min(d^2,r^2)
+\]
+since \(\Delta K=x^2/4-1+\mathsf J_0\) and the inner correction to that derivative is bounded by \(C x^4{\bf1}_{x\le2d}\). Thus replacing \(D_d\) by \(D\) between two \(X_d\)'s or two \(U_d\)'s costs \(o(1)\) by (3622). For \(A_d,B_{d,+}\) paired with \(\widetilde X_d\), use \(|A_d|+|B_{d,+}|\le Cr^2\), the norm convergence of \(\widetilde X_d\) and of \(r^2 U_d,r^2 X_d\), and pointwise convergence of the ratios off \(r=0\). This gives precisely the two mixed terms in (3659).
+
+I give the upper bound needed on the negative term of the difference:
+\[
+             \limsup_{d\downarrow0}\|D^{1/2} X_d\|^2
+                                     \le D_X+C .                  \tag{3661}
+\]
+Here \(D_X<\infty\) by (3622). Choose \(X'_d=6\varphi(dM) S\) for an even Schwartz function of Fourier support in \([-1,1]\), \(\varphi(0)=1\). By (3196), \(X'_d=6 S_{\rm ext}\) on \(r>d\), and on \(r\le d\), \(d\|X'_d\|\) has a common finite upper limit by (3126). In §1056 write \(X_d=6 f_d(dM)(S-S/(1+M^2))\). The term with \(S/(1+M^2)\) tends in ordinary norm to \(\widetilde X\), so has arbitrarily small weighted norm on \(r\le\delta\) for small \(\delta\) at this fixed resolution. For the difference from \(X'_d\), the multipliers
+\[
+                     \frac{f_d(t)-\varphi(t)}{t^2}
+\]
+are uniformly rapidly decreasing, with four integrable weak derivatives also after multiplication by any fixed nonnegative integer power of \(t\). Indeed near zero the logarithmic remainder in \(f_d\) has factor \(t^8+d^2t^6\) by §1056, and the quotient is smooth up to such a remainder divided by \(t^2\). Apply the Fourier cutoff estimate of (3621) now with four derivatives to \(d^2 M^2 S\), a source times \(d^2\). This gives norm at most \(C/d\) and tail norm at \(r>R d\) at most \(C R^{-3}/d\), \(R\ge1\). More explicitly, cutting the multiplier in its Fourier variable below \(R\) drops the retained part by (3193), and the tail and its fixed derivatives have \(L^1\) bounds \(C R^{-3}\) by integration by parts. The retained part is Schwartz after smooth Fourier cutoff. Dyadic mass summation as in (3621) gives the claim. Consequently the difference from the first term \(6 f_d(dM)S\) to \(X'_d\) has uniformly bounded first radius norm. The constants here are common for \(d\) sufficiently small depending on \(Q\). By (3198) the contribution of \(S_{\rm ext}\) in this norm on \(0<r\le\delta\) tends to zero as \(\delta\downarrow0\). These estimates give an upper limit bounded by a common constant for the inner part in (3661). Outside that region use (3621) for norm convergence with the weight and then let \(\delta\) decrease. This proves (3661).
+
+For \(D^{1/2}U_d\) use just the lower limit by restricting to \(r>\delta\) and exhausting. Thus the no-derivative terms of (3660) after subtraction and division by three give (3659), with the indicated one-sided error. \(\square\)
+
+
+## 1072. A second relation for the transverse polarizations
+
+Use (3658) and in the same conventions set
+\[
+ F_\pm=\mu\big((x^2/8-\mathsf J_2(x))e^{\pm2i\vartheta}\big),
+       \qquad V_\pm=-\mu\big(\mathsf J_4(x)e^{\pm4i\vartheta}\big).
+                                                                    \tag{3662}
+\]
+Use the letter \(F\) here only as an angular moment. With \(d\nu(\alpha)=d\alpha/(2\pi)\), \(t=x\cos(\vartheta-\alpha)\), \(F_+\) is the coefficient
+\[
+              \int e^{2i\alpha}\mu(t^2/2-1+\cos t)\,d\nu(\alpha).
+\]
+The zeroth coefficient is \(D\). These formulas follow by Fourier integration on the circle, or the derivative formulas for the Bessel functions in §1055. In particular \(|F_\pm|\le D\). Likewise \(A,B_\pm,V_\pm\) are the zeroth, second and fourth coefficients of \(\mu(1-\cos t)\), so \(|B_\pm|,|V_\pm|\le A\). The two odd moments \(C_+,E_+\) are the first and third coefficients of \(\mu(\sin t-t)\) by centering. These descriptions include all phases of the harmonics.
+
+**PROVED • Lemma 1754.** The following sum has absolute value bounded by a common constant at all resolutions. All pairings use the real sign average of §1058.
+\[
+ \begin{split}
+   &4\langle U_+,F_+ X\rangle
+      -6\langle U_+,A\widetilde U_+\rangle
+      -6\langle U_+,V_+\widetilde U_-\rangle\\
+   &\hspace{15mm}
+       +2\langle X,B_-\widetilde U_+\rangle+3({\cal G}-{\cal K}).
+ \end{split}                                                       \tag{3663}
+\]
+
+*Proof.* In the second row of (3660) use in turn the two pairs of indices
+\((2_2,4_0),(2_{-2},4_4)\) in place of \((2_0,4_2)\), where the former superscript on a test has been written as an index on the order. Add the results. Subtract twice the first row using \((2_2,4_{-2})\). In the second-order derivatives the two on the first test give zero by sign reversal and antisymmetry for each row. The mixed derivatives in the first two expressions give twice the antisymmetric operations on \((3_1,5_{-1}),(3_{-3},5_3)\), respectively. The subtracted expressions give their negatives after reversal. The two derivatives on the second test lead for both sums to the same operation on \((2_2,6_{-2})\) after reversal. The single derivatives on the second test likewise cancel, as \((2_2,5_{-1}),(2_{-2},5_3)\) cancel their counterparts. All cancellations hold on compact tests before taking limits.
+
+In the no-derivative terms use \(\mu(k_2^{\pm2})\to F_\pm\) by differentiation, \({\cal B}(k_2^{\pm2})=\widetilde U_{d,\pm}\). The limiting expressions with a second-order **flux** give \(6\langle U_+,F_+ X\rangle-2\langle X,F_-\! U_+\rangle\), using the zero vacuum entry of index four. At the common cutoff the two contributions combine by Hermiticity. For the single derivatives on the first test one gets three times the \(G_+\) pairing with the operations on
+\[
+                 (3_1,4_0)+(3_{-3},4_4)
+                          -(3_3,4_{-2})-(3_{-1},4_2).
+\]
+The limiting value of that pairing is
+\(-{\cal K}+{\cal G}+0+{\cal N}+{\cal L}-{\cal B}\)
+by the third order minus signs, equal to \({\cal G}-{\cal K}\) by (3626). The terms with second-order vacuum entries give exactly the other three terms on the first two lines of (3663).
+
+The outer cutoff is removed as for (3660), with the two-order-two polarizations now bounded by the same estimates after division by mass squared. The inner limits on orders three and four with \(G_d\) use just the last paragraph of the proof of Lemma 1735. With a tilded vacuum entry use norm convergence and the two-radius weight on the other vector as for (3659). The second-order flux correction is bounded by \(C d^2\min(d^2,r^2)\) from the sixth-order zero, hence negligible here. On \(r>\delta>0\) the remaining \(F_\pm\) pairing converges by weighted convergence. At the origin apply (3661) in its local version from the proof, and
+\[
+            \limsup_{d\downarrow0}
+                \|D^{1/2}U_{d,+}\|^2<\infty                       \tag{3664}
+\]
+at this fixed resolution. Indeed the equality preceding the inequality (3659) has all terms bounded, the one with \(D^{1/2}X_d\) by (3661). To see that the possible **error** is common, the same local proof as for (3661) applies to \(U\) on replacing \(S\) by \(T_+\), using \(D_U<\infty\) from (3659). More explicitly for the leading comparison \(-2\varphi(dM)T_+\) on \(r>d\) the weighted exterior term is \(D^{1/2}(U_++\widetilde U_+)\), whose norm on \(0<r\le\delta\) tends to zero by that finiteness. For \(r\le d\) use the common ultraviolet estimate as before. The difference with multiplier \((f_d-\varphi)/t^2\) uses the other \(M^2\) source of the same order. Thus the upper limits for the two weighted norms on \(r\le\delta\), as \(\delta\downarrow0\), are bounded by common constants. Cauchy–Schwarz and \(|F_\pm|\le D\) give the asserted error. \(\square\)
+
+
+## 1073. The two second derivatives in the two tests
+
+Write
+\[
+  \widetilde{\cal L}=\langle \widetilde U_+,C_+G_+\rangle,\quad
+  \widetilde{\cal K}=\langle G_+,C_+\widetilde X\rangle,\quad
+  D_G=\langle G_+,D G_+\rangle,\quad
+  F_G=\langle G_+,F_+ G_-\rangle.
+\]
+These numbers are finite at each fixed resolution by (3621), (3618)–(3619), (3662) and the stated norm properties of the tildes.
+
+**PROVED • Lemma 1755.** In these conventions
+\[
+\begin{split}
+ 3(D_G-F_G)={}&6\langle U_+,D\widetilde U_+\rangle
+       -7\langle U_+,F_+\widetilde X\rangle
+       -3\widetilde{\cal L}+3\widetilde{\cal K}\\
+    &+\langle\widetilde X,B_-\widetilde U_+\rangle
+       -\langle\widetilde X,A\widetilde X\rangle
+       +\langle\widetilde X,D X\rangle .
+\end{split}                                                        \tag{3665}
+\]
+The left side is nonnegative.
+
+*Proof.* Apply the second bracket in (3660) to the antisymmetric operation on \((2_0,2_2)\). The two undifferentiated terms give the first term and \(-6\langle U_+,F_+\widetilde X\rangle\). One derivative gives the pairing with \(3G_+\) of
+\[
+    -C_-\widetilde U_+ + F_+G_- - D G_+ + C_+\widetilde X .
+\]
+For two derivatives the mixed term vanishes by reversal. The other two give the \(\widetilde X\) pairing of
+\[
+                B_-\widetilde U_+ - F_+U_- + D X-A\widetilde X.
+\]
+This accounts for the seventh copy of the indicated off-diagonal term. Use the outer limit as in (3660). For a term with a flux of order two against a tilded vector use the norm convergence of the latter with the two radius powers on its partner, since \(|F|,D\le r^2/4\) and the corrections satisfy the bounds in §1072. For \(D_G,F_G\) put one power on each side. The remaining terms converge by the same estimates, or just ordinary norm convergence with bounded uniformly convergent multipliers for two tildes. Thus there is no error in this equation. The sign is by \(|F|\le D\) and sign averaging. \(\square\)
+
+
+## 1074. Exchange in a scalar bra, including a null orbit
+
+Use Lemma 1664 and the incoming formula (3506). Let \(b\) in this section be a scalar internal amplitude, meaning an outgoing orbital scalar, with finite norm on compact mass bands, including at zero. We need only the scalar amplitude \(c_{\rm sc}\) of (3195) times Schwartz mass cutoffs or its null part alone. The phase on the null part is the one fixed in §880. The full external vacuum at zero four-momentum is excluded.
+
+**PROVED • Lemma 1756.** For smooth annular tests \(f,g\), one has
+\[
+       \left\langle b,\mu(f){\cal B}(g)\right\rangle
+           =\left\langle b,\mu(g\circ\mathsf R)
+                                  {\cal B}(f\circ\mathsf R)\right\rangle
+                                                                    \tag{3666}
+\]
+for the indicated ordinary vectors \(b\). In particular the real sign average of the pairing with \(I_{\rm a}(f,g)\) vanishes for a pair of opposite angular harmonics with real radial factors.
+
+*Proof for positive masses.* On timelike compact bands in the outgoing scalar use the proof of Lemma 1664 with the scalar component in the outgoing slot, equivalently the projection onto the rest trace of the spatial stress components followed by division by mass squared and a fixed normalization. The two null directions rotate into each other by the same transformation. The external scalar does not change axes, so the order comparison needs no multiplier in \(w\) and uses the difference. The harmonic degree argument has an even smaller bound. All other subtractions and the incoming computation are identical. Approximate by compact positive bands since \(\mu(f),\mu(g)\) are bounded and the tested incoming vectors have finite norm. This leaves the null atom, if present.
+
+*Proof on the atom, the fixed splitting.* Use \(n\cdot\bar n=1\) as in §1007, and take \(p_0=\bar n\). At this outgoing momentum, take the distribution of the commutator of the two inner fields as in §1007, keeping their full tensor indices. There is a tempered distribution in the relative coordinate at this fixed momentum. Here are details of the orbit argument at zero mass. First project the exterior Hilbert vector on the massless scalar copy with the specified amplitude. A Schwartz test on the two inner fields gives a Hilbert vector continuously, and the measure of the null orbit on compact charts is finite with smooth positive density. One can use the relative coordinate and the coordinate of the second insertion, with Fourier transform in the latter. Translation covariance extracts the total momentum in that transform. For instance the distribution defined on the exterior momentum chart and on the Fourier variable of the common translation is annihilated by each difference of these two momenta. Taylor subtraction of a test in that difference gives the delta with no derivatives. This leaves a distribution in the orbit and the relative coordinate, tempered in the latter locally uniformly on the chart. Pull it back to the Lorentz group by a smooth local section with the stabilizer coordinate adjoined, dividing out the invariant orbital density. Transport the relative coordinate and the tensor indices back by the group element. The result is invariant under left translations, hence constant in the group variable as in §902. This also gives the distribution at \(p_0\) by evaluation against a compact smooth probability on the group. Right translation by the stabilizer shows the required little group covariance. This construction respects causal support, and the two orders separately have their usual spectral supports, by transport of the corresponding closed sets.
+
+Split the distribution at \(p_0\) by the extension with Taylor subtraction of §1007, using **any** such fixed splitting. Denote the transforms by \(R^+,R^-\) with difference the commutator, choosing the signs as in §1007. They have the same tube bounds as there. For a real little group element \(h\), covariance holds modulo a common polynomial,
+\[
+               R^\pm(hk)=h R^\pm(k)+P_h(k).                       \tag{3667}
+\]
+This is initially a distribution identity. The notation \(h\) on the tensor includes the action on all the indices. The errors for the two signs are equal by covariance of the difference, with inverse transforms supported at the intersection of the causal cones. Their degrees are bounded by a common integer by the finite distribution orders at the origin. These polynomial coefficients are smooth in \(h\) by testing. On the transverse rotation group we may and do take \(P_h=0\), by averaging the split there.
+
+For the stabilizer translations write
+\[
+   k=t n+\beta\bar n+q,\qquad
+   N_\gamma k=t n+(\beta+\gamma\cdot q+t|\gamma|^2/2)\bar n
+                                                 +(q+t\gamma).
+\]
+The coefficients of \(P_{N_\gamma}\) are polynomials in \(\gamma\). Indeed
+\(P_{h'h}(k)=h'P_h(k)+P_{h'}(hk)\).
+Differentiate in \(h=N_{\epsilon e_i}\) at zero along \(h'=N_\gamma\), or equivalently take the derivative on the left factor at the identity and use the resulting constant matrix differential equation. In the first version this gives
+\[
+     \partial_i P_{N_\gamma}(k)=
+       N_\gamma\,\partial_i P_{N_0}(k)
+          + (d_kP_{N_\gamma})(k)\,(N'_i k)
+\]
+where \(N'_i\) is the linear infinitesimal null rotation. More directly, in the second version the inhomogeneous term is the fixed infinitesimal polynomial evaluated at \(N_\gamma k\), and the homogeneous action is by the infinitesimal tensor matrix. Integrate on the ray from zero to \(\gamma\); the propagator is the tensor action of \(N_{u\gamma}\), polynomial, so the result is polynomial. On the whole little group the dependence is polynomial in the matrix entries: remove the rotation visible in the transverse block and read the translation vector from the image of \(n\). There is no dilation in the group fixing \(p_0\).
+
+*Proof on the atom, a dispersion line.* Fix \(s>0\), \(q\) real with \(|q|^2=s\). On the line \(k=t n+q\), \(z=-(p_0-k)^2=s+2t\). For \({\rm Im}\,t\ne0\) use the continuation given by
+\[
+        N_{q/t} R^\pm(t n-s\bar n/(2t))
+                 +P_{N_{q/t}}(t n-s\bar n/(2t)),                 \tag{3668}
+\]
+with the signs in the respective half-planes. Complex parameters in \(N\) and \(P\) mean evaluation of the polynomials just established with the bilinear square. The argument of \(R^\pm\) lies inside the corresponding tube, since the two imaginary null coefficients are \({\rm Im}\,t\) and \(s\,{\rm Im}\,t/(2|t|^2)\). Its distance to the boundary has inverse at most \(C_s(1+|t|^2)/|{\rm Im}\,t|\). This proves the required polynomial growth with inverse imaginary part, including near zero, with degrees independent of the positive \(s\).
+
+For real \(t\ne0\) the curve inside the argument has timelike derivative \(n+s\bar n/(2t^2)\). The same integration by parts as in §1007 gives the boundary distribution and the real restriction. In more detail, one may integrate also in \(s\) and in an independent transverse component \(q'\), using \(N_{q'/t}\) on the real boundary. The three variables \(t,s,q'\) parametrize full momentum on this patch. At \(q'=0\) the restriction is the one obtained by the timelike tangent argument, since near \(q'=0\) the tangent remains timelike and the convergence holds in distributions of \(t\) smoothly in the parameters. At general \(q'\) the transported formula for real distributions follows from (3667), by first adjoining the independent group parameter and then using that \(q'=t\gamma\). Equivalently, in these coordinates applying the inverse tensor transport and subtracting the polynomial makes the expression translation invariant in \(\gamma\). It is constant there, with value read at zero. Thus evaluation at \(q'=q\) is legitimate. This reasoning applies also to the jump, which has no polynomial. In particular restricting to \(n\cdot k=0\) here gives the actual measured jump: the approximate restriction can vary \(\beta\) slightly, changing \(s=|q|^2-2t\beta\) smoothly in these coordinates. At \(q\ne0\) one can use \(s\) as a coordinate in place of the transverse length, avoiding differentiation of any singularity of the jump in \(t\). The identification by averaging over null directions in §1008 applies unchanged.
+
+There is no spurious jump at \(t=0\). I give details since the rational frame rotation in (3668) alone would allow a pole. On the real double spacelike region the two transforms agree and are smooth functions. To see smoothness, localize to that region by a compact smooth multiplier. Its inverse transform is Schwartz. Either cone-supported distribution convolved with that Schwartz function decays rapidly in every closed cone of directions disjoint from its supporting cone, by the tempered bounds with a slightly enlarged angular cutoff. The two convolutions agree and the corresponding open directions cover the sphere, proving rapid decay and thus smoothness. For \(t\ne0\) near zero both boundary values in (3668) are this same smooth function on the real line. Their possible remaining difference is supported at \(t=0\), hence is a finite sum of delta derivatives. Subtract the corresponding common rational principal part, with the two boundary prescriptions, to kill this difference, using the distributional jump of \(1/t\) and its derivatives. The resulting restrictions on an interval have continuous analytic continuation in the interior across that interval in the following precise sense. With the polynomial bounds one may subtract a sufficiently subtracted Cauchy integral of the remaining jump supported away from the interval, as in (3509). The difference has equal boundary distributions on the whole line and hence is a polynomial by the support argument there. The integral is holomorphic near zero. Thus on the real punctured interval the uncorrected values are a holomorphic germ plus the principal part. Their boundedness forces that part to be zero. The jump in \(z\) of (3668) is therefore just the measured one on \(z\le0\).
+
+
+## 1075. The ambiguity between two null splittings
+
+*Proof of Lemma 1756, continued.* At \(w=q+v\ne0\) choose
+\[
+         p=\bar n+a n+w,\qquad a=|w|^2/2,\qquad
+                     k=a n+q,\quad p-k=\bar n+v .
+\]
+Transport from \(p_0\) by the null rotation fixing \(n\) that sends \(\bar n\) to \(p\), with transverse parameter \(w\); call it \(L_w\). It sends the base momentum \(t n+q\) to \(k\) at \(t=a-w\cdot q=(|v|^2-|q|^2)/2\). In the inner indices use \(nn,\bar n\bar n\) as in §1008. The tensor transport has entries polynomial in \(w\). Thus on the double spacelike region \(q,v\ne0\), dispersing in \(z\) by §1074 and evaluating at \(z=|v|^2\) gives the expression of §1008 up to a polynomial in \(v\) of common finite degree with coefficients in \(q\). In particular the same formula with the two subtractions of (3510) can be used. To check this, keep the tensor transport fixed during the dispersion and vary \(t\), so that \(p-k\) has fixed longitudinal \(n\)-pairing one and transverse component \(v\). The change \(dz=2\,dt\) and the factors in the two null indices give precisely (3509), with the outgoing scalar projected onto \(b\) at \(p_0\). All dependence of the subtraction ambiguity on \(w\) comes from the finite tensor transport and the polynomial evaluation in \(z\). The incoming null term drops by the same polynomial division as in (3510).
+
+For the reverse calculation interchange the two inner slots. One may use the opposite cone split with the relative momentum changed from \(k\) to \(p-k\), since the commutator changes sign and multiplication by the total-momentum phase preserves cone support. In particular the two real answers before dispersion can be compared using the same split when both virtualities are positive. For the transported second calculation take \(n'=\bar n/a,\ \bar n'=a n\), transverse basis reflected by \(\mathsf R\); then \(p\cdot n'=1\). The two rescaling factors in the contracted tensor cancel exactly. In these coordinates use the null rotation with parameter \(\mathsf R w\) in the new frame. The total transformation \(L'_w\) from the base frame to this one again sends \(p_0\) to \(p\). **In the new basis** the polynomial dependence of the contraction on \(\mathsf R w\) is exactly as before: the rescaling to that basis contributes no residual factor in the contraction. The ambiguity in this calculation is therefore polynomial in \(q\) with coefficients in \(v\). For the change of split at \(p_0\) on reversing the two slots one may fix the reversed split there from the beginning by the same reversal of the relative variable. It is rotation equivariant and has (3667) with the corresponding reversed polynomial.
+
+In comparing the actual two splittings at \(p\) one must also account for \((L'_w)^{-1}L_w\), in the little group of \(p_0\). This extra discrepancy in the double spacelike functions is the value of a polynomial (3667) with the necessary tensor transport and contraction. All entries of both transformations and inverses in the original frame are rational in \(w\) with powers of \(|w|^2\) as the only possible denominators. Hence the discrepancy is of the form
+\[
+                    \frac{P(q,w)}{|w|^{2l}}                       \tag{3669}
+\]
+for a polynomial \(P\) and a nonnegative integer \(l\). This conclusion would not follow merely from smooth dependence of the little group error, which is why the polynomial property was needed.
+
+Here is how to drop the denominator. Fix a compact smooth \(\psi(q)\) supported away from zero. In the comparison multiply by \(\psi(q)\), set \(v=w-q\), and integrate in \(q\) for small \(w\). Every term except possibly (3669) is smooth in \(w\) through zero. Indeed in either dispersive expression the factor carrying the measure multiplier is bounded and continuous in **one** momentum, and the rational vector in the **other** momentum after the two subtractions of (3510) is smooth away from zero in Hilbert norm. The latter follows by the same mass bounds for every fixed number of momentum derivatives on compact subsets away from zero. Keep the first momentum fixed when differentiating, using the change of integration variable to \(v\) when needed. Polynomial ambiguities with coefficients in one variable also have this property, even for distributional coefficients. Thus the integral of (3669) is smooth at zero. A polynomial in \(w\) divided by \(|w|^{2l}\), smooth there, is a polynomial. For example multiply the Taylor expansion of the smooth function at zero through the degree of the numerator by \(|w|^{2l}\) and compare homogeneous terms. As \(\psi\) varies one can recover separately all coefficients of \(q\) in \(P\), by invertibility of the finite monomial Gram matrix against a smooth probability positive on an open set away from zero. This proves the polynomial claim for (3669) itself.
+
+We now have the same decomposition into two polynomial ambiguities as in §1008 off \(q=0,v=0\), also through \(w=0\). More explicitly the individual coefficient functions can be taken smooth off the coordinate origins: the real split at double spacelike points is smooth by §1074 and the polynomial in the dispersion variable there is recovered by interpolation at fixed distinct positive values, where for the subtracted representation through (3510) one can also vary the transverse direction smoothly. Alternatively keep distributions throughout. For this latter version, the comparison extends through \(w=0\) without a distribution supported there: integrals against arbitrary \(\psi(q)\) as just used are smooth on both sides there and agree off zero, and product tests in \((q,w)\) suffice locally. Apply the two complementary polynomial projections of §1008. The two dispersive expressions with the indicated subtractions are continuous everywhere in \(q,v\), so the resulting identity extends across the coordinate origins by continuity. The Fourier evaluation on the two annular tests gives (3666), since the scalar copy undergoes no change of spin in either basis. For opposite harmonics the two reflection phases multiply to \(+1\), proving the final assertion. \(\square\)
+
+**ARGUED • scope of the pole removal.** This calculation does not assume that a scalar massless pole in the vacuum stress is absent, or that the associated massless particle would have a pointlike energy distribution. Neither follows just from the absence of a null spin-two polarization.
+
+
+## 1076. Two identities with the exterior longitudinal amplitude
+
+Set \(L=6S_{\rm ext}=X+\widetilde X\) on \(r>0\). This notation is local to the angular calculation. By (3198) its first radius norm is finite at the inner end, though it need not have an ordinary norm there. At the large end we know its ordinary norm is finite by (3196).
+
+**PROVED • Proposition 1757.** Without an assumption on the infrared, one has in the real sign average
+\[
+       \boxed{\begin{split}
+          \langle L,D X\rangle &=\langle L,A\widetilde X\rangle,\\
+          \langle L,F_-U_+\rangle &=\langle L,B_-\widetilde U_+\rangle .
+       \end{split}}                                                \tag{3670}
+\]
+In particular both displayed integrals on the left exist absolutely as pairings in the commuting representation.
+
+*Proof.* In (3666) use first fixed annular tests. Take \(b=-6\varphi(dM)c_{\rm sc}\) with the even real Schwartz cutoff of (3661) and send \(d\downarrow0\). On \(r>d\) the vector is \(L\) by (3196), (3198), including any atom. On \(r\le d\) the norm is at most \(C/d\) by (3126), whereas each annular flux there is at most a fixed constant times \(d^2\) by the second moment. Thus the identity holds with \(L\) itself, using only exterior integrals. This step precedes **all** changes in the annular tests.
+
+Use \((2_0,4_0)\) and \((2_{-2},4_2)\) for the two tests using \(K[e]\) at fixed \(e\), first with a common outer cutoff. Remove that outer cutoff. For the terms with a second-order flux the bound is \(C r^2\), and we need convergence of the fourth-order vacuum vector with two radius powers at the outer end since we now use \(L\). Here is also a way of making the removals separately. Keep the fourth-order test fixed while removing the outer cutoff on the second-order one. Its vacuum packet converges in ordinary norm by §1056 and the fourth-order flux makes a finite norm vector of \(L\). A fixed fourth-order annular vacuum packet has finite second radius norm by (3193) and the Fourier cutoff proof of Lemma 1734. For the second removal, if \(R\ge2\) is the fourth-order outer radius, write the discarded multiplier of \(M^2 S\) or \(M^2 T_+\) at \(t=RM\) as
+\[
+         t^6\int_0^\infty(1-\chi(y))R^{-4}K(Ry)K_0(ty)y\,dy .
+\]
+On \(t\ge1\) it is rapidly decreasing with all fixed derivatives uniformly, since \(R^{-4}|K(Ry)|\le C y^4\) and \(y\) stays away from zero. At zero use the explicit uncut \(1/(1+M^2)\) minus the integral with \(\chi\) in place of \(1-\chi\), with \(R^{-4}K(Ry)\) bounded by \(C y^4\) on the bounded interval as well. The even multipliers admit four integrable weak derivatives uniformly, also after multiplication by fixed powers. The Fourier cutoff estimate now bounds the discarded vector and its tail at \(r>B R,\ B\ge1\), respectively by
+\[
+          C R^{-2}\varepsilon_R,\qquad
+                    C R^{-2} B^{-3}\varepsilon_R,\qquad
+                             \varepsilon_R\longrightarrow0 .
+\]
+Indeed on mass shells the residual multiplier has arbitrary fixed powers of decrease in \(RM\), with the extra factor \(B^{-3}\) for the discarded Fourier tail. Factor out \(R^{-2}\) from the source \(M^2\) and use dominated convergence with a sufficiently decreasing weight on the remaining polarization, of finite mass near zero with no atom there. This proves convergence also with \(r^2\) by dyadic summation. Fourth-order fluxes against \(L\) converge in norm by dominated convergence with \(C\min(r^2,1)\); the derivatives of the outer cutoff preserve this bound as they occur at \(x\ge R\). These estimates justify both outer limits.
+
+At \(e\downarrow0\) use the weighted convergence from (3621) away from the origin, placing both radius powers on the fourth-order vector at large \(r\). Near zero the tilded vacuum terms converge by the boundedness of the fourth-order multipliers by \(C\min(r^2,1)\). For the other terms the second-order flux corrections have size at most \(C e^2\min(e^2,r^2)\); their pairing with \(L\) and a fourth-order vector costs \(O(e^2)\) or less, by Cauchy–Schwarz with \(rL\) at the inner end, ordinary norm at the outer end and (3622). Finally \(\|{\bf1}_{0<r\le\delta}D^{1/2}L\|\to0\) and the partner norms with \(D^{1/2}\) are bounded at this resolution by (3661), (3664). Use also \(|F|\le D\). This proves absolute convergence and (3670). \(\square\)
+
+**PROVED • Corollary 1758.** The following two expressions are bounded in absolute value by a common constant independent of \(Q\):
+\[
+ \begin{split}
+  & 2D_U -2\langle U_+,B_+\widetilde X\rangle
+       +\tfrac13\langle\widetilde X,D X-A\widetilde X\rangle
+                    -{\cal G}+{\cal K}+{\cal B}-{\cal L},\\
+  & -4\langle\widetilde X,F_- U_+\rangle
+          +4\langle\widetilde X,B_-\widetilde U_+\rangle
+          +6\langle X,B_-\widetilde U_+\rangle\\
+  &\hspace{9mm}
+          -6\langle U_+,A\widetilde U_++V_+\widetilde U_-\rangle
+                        +3({\cal G}-{\cal K}).
+ \end{split}                                                       \tag{3671}
+\]
+Indeed in (3659) the common bound on the absolute error follows now by the two local upper bounds in §1072 and convergence off the origin. Use the first line of (3670) there and its second line in (3663). \(\square\)
+
+
+## 1077. A mixed even and odd choice
+
+Define, in addition to the previous pairings,
+\[
+        p'=\langle X,A\widetilde X\rangle,\quad
+        q'=\langle U_+,B_+\widetilde X\rangle .
+\]
+Neither prime denotes differentiation here.
+
+**PROVED • Lemma 1759.** At all resolutions the following expression has absolute value bounded by a common constant:
+\[
+        \boxed{\displaystyle
+         2D_G+2D_U+D_X+2\widetilde{\cal K}+2q'+p'
+                          +3{\cal L}-2{\cal G}-{\cal B}.}         \tag{3672}
+\]
+
+*Proof.* In the first line of (3513) use the indices \((2_0,3_1)\) in the notation of §1072 and the sign average. These tests give zero by the proof of (3514), since the sum of the indices is one. Use \(k=K[d]\) throughout, with an outer cutoff initially and the external multiplier fixed as in (3513). On taking four times the imaginary part, the rule in the notation of (3617) and (3620) is to take the real part of
+\[
+   \left[
+    \langle H_{d,+}-G_{d,+}| + 2\langle U_{d,+}|D_+
+        +\langle X_d|D_-+\tfrac12\langle G_{d,+}|\Delta
+                       +\tfrac12\langle G_{d,-}|D_-^2
+   \right] I_{\rm s}(k_2^0,k_3^1).                               \tag{3673}
+\]
+In particular the first sign here uses complex conjugation in the bra. For the outer removal at fixed \(d\), the flux growth is at most \(C(1+r^2)\) and we may always place that weight on the fixed bra by (3621). Vacuum vectors converge as in §1071.
+
+For clarity write \({\cal B}\) for the form in (3624) and refer to the incoming vectors by their orders. Drop the \(H_d\) terms in both (3673) and the fifth-order incoming vector, with errors treated below. The undifferentiated incoming and flux entries of order three are both given by the **negative** of their fifth-order replacements. Thus the five brackets in order, including their coefficients, give the following limiting expressions:
+\[
+ \begin{array}{c|l}
+  1 & D_G+\widetilde{\cal K}\\
+  2 & 4{\cal L}+2D_U+2q'\\
+  3 & 2{\cal K}+D_X+p'\\
+  4 & (-2{\cal G}-2{\cal K}-{\cal L}-{\cal B}
+                              +D_G+\widetilde{\cal K})/2\\
+  5 & (-{\cal B}-{\cal L}-2{\cal K}-2{\cal G}
+                              +D_G+\widetilde{\cal K})/2 .
+ \end{array}                                                       \tag{3674}
+\]
+For example in the fourth bracket the operations are on \((4_0,3_1),(3_1,4_0),(3_{-1},4_2),(2_0,5_1)\), with multiplicity one. In the fifth they are on \((4_{-2},3_1),(3_{-1},4_0),(2_0,5_{-1})\), with multiplicities one, two and one respectively. The terms without dropped packets have the claimed limits up to common errors by §1072 for the two \(D\) terms with fourth-order partners, and otherwise ordinary weighted convergence as in (3665). A fifth-order flux correction against a tilded vector and \(G_d\) costs \(O(d\|G_d\|)\) by §1057.
+
+For the dropped packets \(H_d\) paired with \(G_d\) the flux is \(D_d\) of §1071, bounded by \(C r^2\). Hence \(D_d H_d\) obeys (3520) by (3621), multiplying by the two radius powers on both the inner and outer regions. Its mean absolute pairing with \(G_d\) for \(d=2^{-n},\ N\le n\le 2N\), is bounded in upper limit by a common constant by the one-average argument of §1057. The only other \(H_d\) pairing is with \(\widetilde X_d\) through a third-order flux bounded by \(C r^2\); the multiplied \(H_d\) tends weakly to zero by the same localization, while the tilded vector converges in norm. This proves the required error estimates. Adding (3674) gives (3672). \(\square\)
+
+**PROVED • a combination.** In particular, with the same absolute error convention,
+\[
+    D_G+2D_U+\tfrac13 D_X+\widetilde{\cal K}+\tfrac23p'
+               +{\cal L}-\tfrac32{\cal G}+\tfrac12{\cal K}=O(1). \tag{3675}
+\]
+Add the first line of (3671) before the substitution by (3670) to (3672) and divide by two. The previously uncontrolled longitudinal \(D_X\) now has the positive sign with no \(q'\) cost. This calculation leaves the indicated tilded terms.
+
+
+## 1078. An identity without the auxiliary low-pass vectors
+
+Here are a few more real pairings in the same sign convention:
+\[
+ \begin{split}
+ f_*&=\langle U_+,F_+X\rangle,&
+ q''&=\langle X,B_-\widetilde U_+\rangle,&
+ \widetilde{\cal N}&=\langle\widetilde U_+,E_+G_-\rangle,\\
+ R_*&=\langle U_+,A\widetilde U_+\rangle,&
+ T_*&=\langle U_+,V_+\widetilde U_-\rangle .
+ \end{split}
+\]
+Their finiteness follows from §§1071–1073. In this section write \(\doteq\) for equality up to an additive quantity bounded in absolute value uniformly in the resolution. All limiting estimates are taken at fixed resolution before using this bound.
+
+**PROVED • Lemma 1760.** One has
+\[
+       -6T_*-f_*+q''+
+         \tfrac32(\widetilde{\cal L}-\widetilde{\cal N}-F_G)
+                                                        \doteq 0. \tag{3676}
+\]
+
+*Proof.* In §1072 use just the second of the two pairs in the second bracket of (3660), namely \((2_{-2},4_4)\), subtracting **one** first bracket with pair \((2_2,4_{-2})\). The double derivatives hitting just one test again cancel by reversal. Those hitting both give the difference of the antisymmetric operations on \((3_{-3},5_3)\) and \((3_1,5_{-1})\) against \(\widetilde X\). The first operation vanishes by the incoming orders. The second vanishes in the limit: by the replacements in Lemma 1733 its two products are the same after sign reversal, the third-order flux times \(H_d\) is weakly null against the norm-convergent tilded vector, and the fifth-order flux correction on \(G_d\) tends to zero as in Lemma 1737.
+
+For the single derivative on the first test, the \((3_{-3},4_4)\) pair gives zero and the two subtracted terms pair as
+\[
+   -\tfrac32\langle G_+,
+               -E_+U_- - C_-U_+ + B_+G_-\rangle=0
+\]
+in the limit by (3626). On the second test one obtains \(3/2\) times the difference of the operations on \((2_{-2},5_3)\) and \((2_2,5_{-1})\), giving the last three terms of (3676). Here \(F_+ H_{d,-}\) against \(G_{d,+}\), including the flux correction, costs a bounded error by the one-average argument for (3673), since the multiplier is bounded by \(C r^2\). The other corrections have exactly the convergence estimates given there. The no-derivative terms give \(-6T_*-f_*+q''\) up to a common error, by §1072. This proves (3676). \(\square\)
+
+**PROVED • Lemma 1761.** With the same bound,
+\[
+ \begin{split}
+ &\tfrac32(F_G+\widetilde{\cal L}+{\cal N}+{\cal K})
+       +\tfrac12\widetilde{\cal N}
+       +3f_*+2R_*+q''-\tfrac32{\cal B}-2{\cal L}-{\cal G}
+                                                          \doteq0,\\
+ &\tfrac12(F_G+\widetilde{\cal L})
+       +\tfrac32\widetilde{\cal N}+2T_*+f_*+q''-{\cal L}
+                                                          \doteq0 .
+ \end{split}                                                       \tag{3677}
+\]
+
+*Proof.* Use (3673) with the other pairs of total index one, \((2_2,3_{-1})\) and \((2_{-2},3_3)\). To give the full arithmetic, the table lists the contributions by bracket in the order used there, multiplying each of the last two rows by two to suppress halves:
+\[
+ \begin{array}{c|l|l}
+ & (2_2,3_{-1}) &(2_{-2},3_3)\\ \hline
+  1& F_G+\widetilde{\cal L}&\widetilde{\cal N}\\
+  2& 2{\cal N}+2f_*+2R_* &2{\cal N}+2T_*\\
+  3& 2{\cal K}+f_*+q'' & f_*+q''\\
+  2\cdot4&-{\cal B}-2{\cal L}-{\cal N}-{\cal G}
+                     +F_G+\widetilde{\cal L}
+               &-{\cal N}-{\cal L}-{\cal B}+\widetilde{\cal N}\\
+  2\cdot5&-{\cal G}-{\cal K}-2{\cal L}-2{\cal B}
+                           +\widetilde{\cal N}
+               &-2{\cal N}+F_G+\widetilde{\cal L}
+ \end{array}
+\]
+For instance for the fourth row on \((2_i,3_j)\) the differentiated index pairs are
+\((4_i,3_j),(3_{i+1},4_{j-1}),(3_{i-1},4_{j+1}),(2_i,5_j)\).
+For the fifth they are
+\((4_{i-2},3_j),(3_{i-1},4_{j-1}),(2_i,5_{j-2})\)
+with the middle one twice. Use the same signs as in (3674). The correction estimates are as in that table with \(D\) sometimes replaced by \(F\), and the auxiliary norm-convergent packet now \(\widetilde U\). In particular \(|F|\le D\) handles the inner ends of the mixed fourth-order pairing as in §1072. Add each column, using (3626) in the second one. \(\square\)
+
+**PROVED • Proposition 1762.** At every resolution,
+\[
+                 \boxed{\displaystyle
+           4F_G+8 f_*+{\cal K}-5{\cal L}\doteq0.}               \tag{3678}
+\]
+Only the three polarizations in (3617) occur in this relation.
+
+*Proof.* The second line of (3677) plus one third of (3676) gives
+\[
+     \widetilde{\cal L}+\widetilde{\cal N}
+                  \doteq {\cal L}-2f_*/3-4q''/3 .
+\]
+Add both lines of (3677) and one third of the expression in (3663). Using (3626) gives
+\[
+       2F_G+2(\widetilde{\cal L}+\widetilde{\cal N})
+          +{\cal K}/2+16 f_*/3+8q''/3-9{\cal L}/2 \doteq0 .
+\]
+Substitute the preceding identity and double the result. \(\square\)
+
+RESULT: PROVED in the author’s argument under the stated inputs, isolated massive particles of finite multiplicity and a growing set seen by local fields at shrinking spectator pairs (3651)–(3657), the sharp compact results (2933), (3457), the pressure criterion (3615) and the conditional conformal stress result (3604). The compact argument fails to control opening the spectator periods. The first missing step on the pressure route is exhibiting a qualifying low pressure in Yang–Mills. No full solution or independent verification.

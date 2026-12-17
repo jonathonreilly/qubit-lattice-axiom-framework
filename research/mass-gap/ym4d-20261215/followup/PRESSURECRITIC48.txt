@@ -1,0 +1,6 @@
+rooted outgoing source 2 diagonal -1/4
+rooted outgoing source 4 diagonal -1/4
+asymmetric contact 1 wrong orders 19/10 1/10
+constant transfer 4 one-site heat above top 81/256
+constant transfer 8 one-site heat above top 5764801/16777216
+constant transfer 16 one-site heat above top 6568408355712890625/18446744073709551616

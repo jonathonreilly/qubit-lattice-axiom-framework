@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead48
-lease_until: 2026-12-17T09:23:00Z
+lease_until: 2026-12-17T09:42:00Z
 
 ## State of attack
+
+**OC48 and MG48.** On the named chart and terminal inputs $\log H_j\lesssim_{\log}(n/\min(n,j,\sqrt\beta))^3$, where the hidden factor is a fixed power of $\log(2\sqrt\beta)$. The sharper thin-step recurrence costs $K^2$ before a final broad step. The bound remains extensive and does not exclude massless behavior at MC35. Check the restored marginal, anchor and pressure endpoint. Same-family only. [margincritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/margincritic48.md) · [margincritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/margincritic48.py) · [MARGINCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MARGINCRITIC48.txt) [pressurecritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/pressurecritic48.md) · [pressurecritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/pressurecritic48.py) · [PRESSURECRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PRESSURECRITIC48.txt)
 
 **MC48.** Using $d=j_0/2$ in MP48's four-layer comparison permits approximation exponent $P>16\max(1,\limsup j_0/(2mt))$, independently of support radius. The weighted singular-value bound passes to selected local limits. A reversible block law saturates the exponent for the product premise alone. Test whether Wilson geometry gives a stronger premise. Both heat inputs remain open. [matchcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.md) · [matchcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcritic48.py) · [MATCHCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRITIC48.txt)
 
@@ -692,6 +694,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: OC48 and MG48 → verify the nested resamplings and final absorption against the actual chart. Beyond this scale seek a lower cost per physical volume and a decay with period.
 
 - argued: MC48 → separate the spatial images before taking the joint layer moment. Distinguish the bounded terminal tests prepared by SP48 from an unproved unbounded change of density.
 

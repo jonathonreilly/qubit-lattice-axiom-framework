@@ -1,0 +1,6 @@
+projection sites 16 correct defect 0, missing collar 151/8
+K 4 floors of scaled value, first and second differences [0, 2, 6] broad [0, 2, 6]
+K 8 floors of scaled value, first and second differences [1, 8, 61] broad [0, 1, 9]
+K 16 floors of scaled value, first and second differences [2, 34, 521] broad [0, 0, 1]
+K 32 floors of scaled value, first and second differences [4, 138, 4299] broad [0, 0, 0]
+K 64 floors of scaled value, first and second differences [8, 554, 34930] broad [0, 0, 0]

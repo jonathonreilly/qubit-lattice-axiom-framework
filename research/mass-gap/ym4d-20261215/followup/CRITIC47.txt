@@ -1,0 +1,12 @@
+prefix p[0:3] 216017/525625 641/841 1 wrong stationary start 600617/1030225
+unmixed cycle bias detected True
+pooled C rho (exact fractions) 190847876797/7836472396900 387/1960
+kept mass and purity 6/7 390881/410881
+L 32 norm^2 ratios at 0 and log2(L) 0.27203786 0.97656044
+L 1024 norm^2 ratios at 0 and log2(L) 0.25073099 0.99926758
+L 1048576 norm^2 ratios at 0 and log2(L) 0.25000072 0.99999928
+L 16 gapped H upper 16/15 soft H lower 1025
+L 64 gapped H upper 64/63 soft H lower 65537
+labels 64 p2 p4 C*labels 0.23529968 0.95865361 0.59989337
+labels 4096 p2 p4 C*labels 0.24632601 0.99948893 0.72727269
+labels 262144 p2 p4 C*labels 0.24951530 0.99999233 0.74708171

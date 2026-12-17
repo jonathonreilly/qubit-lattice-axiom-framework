@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:42:00Z
 
 ## State of attack
 
+**EP48.** Under PC46 (2) the prediction map at $d=j_0/2$ is uniformly Hilbert–Schmidt on a weighted $L^2$ and nuclear on bounded local readings. One more reference change gives product domination of the actual pair. This reaches the endpoint left by SK48. At delay $\lfloor mt\rfloor$ use any $P>2\max(1,\limsup j_0/(2mt))$ for approximation and the MC48 selection and limit conventions. This gives no Wilson heat upper. [endpoint48.md](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint48.md) · [endpoint48.py](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint48.py) · [ENDPOINT48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENDPOINT48.txt)
+
 **SK48.** Under PC46 (2), retain signed tests and the half-gap Hilbert–Schmidt features when the two axes of a pair exchange. At delay $j_0/2$ a common reference permits every fixed Schatten exponent above two. All constants can depend on that exponent. Fixed-depth comparisons do not justify an infinite iteration. The sign-cube control separates this step from high finite density moments. [skewcritic48.md](../../../../../research/mass-gap/ym4d-20261215/followup/skewcritic48.md) · [skewcritic48.py](../../../../../research/mass-gap/ym4d-20261215/followup/skewcritic48.py) · [SKEWCRITIC48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SKEWCRITIC48.txt)
 
 **HF48.** With just PC46 (2), spatial diagonal cuts give a squared-density bound on the actual pair of records at gap $j_0$, hence fourth-power summability of the local prediction map from a weighted $L^2$. At a sufficiently long fixed physical delay, four cuts give a product majorant, Hilbert–Schmidt summability and a nuclear map on bounded local inputs. These are conditional coverage results, compatible with massless heat at fixed size. No claim of relativistic nuclearity. [fold48.md](../../../../../research/mass-gap/ym4d-20261215/followup/fold48.md) · [fold48.py](../../../../../research/mass-gap/ym4d-20261215/followup/fold48.py) · [FOLD48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOLD48.txt)
@@ -698,6 +700,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: EP48 → recover the shared-boundary kernel on the spatially skew torus and test the partition projection on all finite corners. Establish PC46 (2) at MC35. Keep the growing-volume heat and the vacuum tests separate.
 
 - argued: SK48 → test the endpoint by bounding the two-record layer measure on a product of individual references. Keep exterior padding on the side away from the short gap, the actual seam and all conditioning costs.
 

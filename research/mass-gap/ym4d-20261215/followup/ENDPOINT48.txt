@@ -1,0 +1,3 @@
+x projection 2P, seam order 512, spatial and temporal gaps agree
+boundary-sharing square 306/625
+16 nonuniform binary partitions satisfy the tensor contraction

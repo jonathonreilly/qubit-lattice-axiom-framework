@@ -1,0 +1,4 @@
+exterior response after 0,1,4,16,36,64 samples 0.983311 0.649270 0.494617 0.193911 0.065488 0.000000
+pairwise-only independence rejected; shared hidden sign covariance 1.0
+same orientation contraction 14, independent orientations 0
+transverse 5, wrong reflection 23

@@ -1,0 +1,4 @@
+transverse pairing 241/9 reversed temporal sign 191/9
+degree 2, Taylor order 2, simplex 1/4620 Laplace at 1 8640
+positive transfer 2/3 11/16 31/44 89/124 259/356 761/1036
+negative eigenvalue 1/3 11/8 23/44 89/92 227/356 761/908

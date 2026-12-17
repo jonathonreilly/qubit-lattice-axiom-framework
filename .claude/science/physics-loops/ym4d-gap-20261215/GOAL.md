@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC, following LC40 and LV40. Conditional on the preceding Wilson arguments, the local theory on the noisy trajectory has the invariant Maxwell comparison even for bounded local words outside the original packet algebra. The positive edge fails in that window for every nontrivial such system. Challenge the whole argument from the ordinary Wilson law, then seek another nontrivial matched trajectory. The unsmoothed crossing itself is still below both the chart comparison and the narrower path test. A positive result must bound every direction orthogonal to the vacuum with one rate.
+
 17 December 2026 UTC, following SH40. At the noisy crossing, challenge the new absolute separation of entire local records and the resulting local vacuum statement. The nonlocal windings and arbitrarily small positive local energies give distinct failures of a positive edge after removing only the constant. Test the separate unsmoothed crossing and seek the relative loss of a surviving signal over a fixed physical interval. Confirm all local inputs independently.
 
 17 December 2026 UTC, after AR39. Use the larger rectangle range to lower the power at which the calibrated observations must have a Maxwell limit. A gapped matching must escape any such exclusion. Reverse this route if the local comparisons fail a normalization or scale test. In parallel attack simultaneous comparison, the common-period pressure and invisible local invariants. The launcher (model and effort unconfirmed) only dispatches and relays. Lead40 and the fresh researchers use explicitly selected OpenAI GPT-6.3 Astra at max. No independent verification.

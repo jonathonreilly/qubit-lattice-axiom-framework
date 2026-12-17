@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:53:00Z
 
 ## State of attack
 
+**LC40 and LV40.** Conditional on the chart and earlier Wilson arguments, for m^(4/3+δ) ≤ √β ≤ m⁹ all compatible bounded local gauge-invariant words after reflection embed into the common-color invariant Maxwell space, onto on adjoining the specified bounded curl generators. Every surviving centered localized vector has positive weight in every open positive band and a return asymptotic to a positive constant times T^(−b), b even ≥ 8. Its fixed-increment ratio tends to one after every diverging physical Perron wait. This includes the noisy crossing on the earlier inputs. No interacting identification, general no-gap conclusion or independent verification. [local40.md](../../../../../research/mass-gap/ym4d-20261215/followup/local40.md) · [local40.py](../../../../../research/mass-gap/ym4d-20261215/followup/local40.py) · [LOCAL40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCAL40.txt) · [localized40.md](../../../../../research/mass-gap/ym4d-20261215/followup/localized40.md) · [localized40.py](../../../../../research/mass-gap/ym4d-20261215/followup/localized40.py) · [LOCALIZED40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALIZED40.txt)
+
 **CR40.** Pricing the near residual, the omitted exterior and the mixed gradient separately improves the SP40 comparison to m^(12/11+ε) ≤ √β ≤ m¹⁰. The working bound at the first unsmoothed crossing is c_q m ≤ β_m = o(m^(24/11+δ)) for each δ > 0. The Maxwell comparison and waited ratio one concern the higher window only. [cubicroot40.md](../../../../../research/mass-gap/ym4d-20261215/followup/cubicroot40.md) · [cubicroot40.py](../../../../../research/mass-gap/ym4d-20261215/followup/cubicroot40.py) · [CUBICROOT40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CUBICROOT40.txt)
 
 **RL40.** Under SH40 and OA40 the whole central chart field is close in total variation to a common symmetric reference on a larger cube. In bounded local limits, covariance of two readings in boxes of sides r,s at distance R is bounded by C(rs/R²)² times both raw standard deviations. A late normalized slow signal cannot be approximated to the indicated accuracy with bounded support and raw variance together. [relative40.md](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.md) · [relative40.py](../../../../../research/mass-gap/ym4d-20261215/followup/relative40.py) · [RELATIVE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RELATIVE40.txt)
@@ -475,6 +477,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: LC40 (1)–(7) and LV40 (1)–(2) → audit the whole-field comparison, finite compression, removal of gradients, locality, energy normalization and limits. Find the first obstruction to extending the local chart toward lower coupling. A nontrivial positive-gap tuning must escape this adverse window if the working argument holds. Target the same full-complement and long-wait tests elsewhere.
+
 - argued: CR40 (1)–(7) → seek a signed estimate on the near residual, including real terms, where H d/λ and H/d³ meet. Quantify any proposed saving for the original observation paths and on one row. Do not extrapolate the waited ratios to the first crossing.
 
 - argued: RL40 (1)–(6) → test whether the near-quadratic reference compresses dependence on an entire intervening record to finitely many potential tests. Determine whether the curl projection is complete after reflection, with all zero modes treated separately.
@@ -782,6 +786,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check CR40 at 1fb87cf773d3171d5928e4cccd7b4fd1cb7a1ff0 independently. Test the inner radius, near-second moments against high orders, mixed reversal, the row cost and application to the actual calibrated bridge.
 
 - Check RL40 (1)–(6) at 00455cae0317e52f78b1fdf4585d5747527d30dc independently, including the central chart comparison before gauge projection, the conditional Lipschitz estimate, the Hilbert–Schmidt sum and the distinction of raw from reflected norm.
 

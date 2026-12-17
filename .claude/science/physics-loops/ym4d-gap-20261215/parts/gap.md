@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**DY50.** The information inside any partition with total orbit diameter $D/\beta$ on the projected odd circle costs at most $C(1+D)e^{2D}\log(B_{j-1}/B_j)$. This permits a finite balanced path of bounded scores at logarithmically growing $D$ with no floor on the heat. A positive weighted share of independent scalar readings in common regular intervals would suffice for the physical recursion. [dyad50.md](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.md) · [dyad50.py](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.py) · [DYAD50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DYAD50.txt)
+
 **CC50 and JC50.** Under sublinear long-period log heat and the stated bounded local construction, the positive-energy spatial measure is absolutely continuous, with an analytic density off zero for regular words before a spectral cutoff. Separately, at polynomial projected heat only the splittings closest to zero need be counted in the JC50 Chebyshev criterion. Neither result rules out an extra invariant without additional input. [cone50.md](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.md) · [cone50.py](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.py) · [CONE50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONE50.txt) · [jdcheck50.md](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.md) · [jdcheck50.py](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.py) · [JDCHECK50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/JDCHECK50.txt)
 
 **MAT50.** With $1+\log Z_{n/2}=o(L)$ the bounded buffered local completion would obey $H\ge|P|_2$ and, after removal of the entire zero projection, contain the whole lower mass hyperboloid in the support of each local word with positive threshold. This does not require an assumed boost symmetry. The filtered mark and its unfiltered norm together strictly improve the energy in PR49 under the HF46 hypotheses, with a separate large-heat case. PER50 also records a shorter-window comparison. [mat50.md](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.md) · [mat50.py](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.py) · [MAT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MAT50.txt)
@@ -747,6 +749,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: DY50 → on a positive fraction of the NE49 odd periods, keep a fixed positive fraction of the squared score difference of two conditionally independent completions inside a common interval with Hardy cost $O(m)$ in (5). Use the actual distribution of prefixes and histories. Test any proposal on the Gaussian soft mode and on suppressed rare channels.
+
 - argued: CC50 and JC50 → estimate the thin band of splittings in JC50 (1) or the stationary lower tail of CR50. Check the absolute continuity proof and the extension of the contour estimates to all spatial directions at fixed radius.
 
 - argued: MAT50 → independently challenge the compatibility of the nested angular continuations, the spectral cone on the generated completion, the threshold after removing all invariants and the two norm budgets in (13). Establish the Wilson heat upper or detect unmatched low states on the same unshifted trajectory.
@@ -1296,6 +1300,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test CC50 and JC50 at 92fd51f4571c84077d7f30705c526dc80fb1dd5c, especially conditional absolute continuity, the subtraction of zero energy and the Chebyshev threshold when many eigenvalues approach the top.
 
 - Independently test MAT50 (1)–(14) and PER50's shorter-window argument at 1b56833fe08d7aeea46054ccf217a990ff0bae3d, especially the angular contour neighborhoods, approximation of the buffered predictions and the separation of short and long heat inputs.
 

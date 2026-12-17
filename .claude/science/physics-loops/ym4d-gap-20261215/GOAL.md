@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use a conditional Bessel estimate for each mixed fold. The singular exponents approach two at short delay. Try a last spatial split after padding only the exterior of each time layer.
+
 17 December 2026 UTC. Keep individual record indices through four reflections. Price every duplicated copy by its square root and every untwisting by a plain partition upper. This gives a nuclear map at long delay under the fixed-size test.
 
 17 December 2026 UTC. Use nested thinner resampling regions followed by one proportional margin. The latter is needed to remove logarithmic losses before the reflected absorption. A harmonic profile defeats its omission.

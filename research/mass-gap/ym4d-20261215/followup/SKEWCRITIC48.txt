@@ -1,0 +1,2 @@
+depths 1..6: periods, seam collision, volumes and divisibility agree
+Bessel extreme and mixed features, adverse fourth moment agree

@@ -1,0 +1,5 @@
+paired cuts work, cross-cut obstructed, product trace 1/4
+swapped gain cancels, mismatched maximum 381857/20897
+slower branch squared gain 5100/4951
+static squared retention, waits 0 and 24 4194305/16777217 67108865/67108868
+full gapless return ratio after wait 1000 2001/2003

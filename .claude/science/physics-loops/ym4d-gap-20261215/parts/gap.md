@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:37:23Z
+lease_until: 2026-12-17T15:38:28Z
 
 ## State of attack
+
+**MA53 and BA53.** In an infinite-volume limit of Wilson tori with paired periods, $H\ge |P_1|$ after refinement. Every state with $|P_1|\ge\delta$ loses a fixed fraction after every wait. Under the cited packet inputs, some time phases retain nonempty bands at arbitrarily many scales, with a simple time vacuum in each selected phase. A real local excitation with positive-energy weight already sees both momentum half-axes. This leaves arbitrarily low energy near zero momentum, the unselected vacuum and physical matching at logarithmic running open. [match53.md](../../../../../research/mass-gap/ym4d-20261215/followup/match53.md) · [bands53.md](../../../../../research/mass-gap/ym4d-20261215/followup/bands53.md) · [match53.py](../../../../../research/mass-gap/ym4d-20261215/followup/match53.py) · [MATCH53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH53.txt)
 
 **LT53.** A bounded change of weights makes the retained transition stochastic. Counting its actual cycles, or bounding one retained diagonal with the junction weight, removes the separate small entrance-rate hypothesis in this conditional test. A long passage through deleted rows can invalidate the return to unrestricted paths. The required Wilson heat, late overlap and matching remain open. [lifts53.md](../../../../../research/mass-gap/ym4d-20261215/followup/lifts53.md) · [lifts53.py](../../../../../research/mass-gap/ym4d-20261215/followup/lifts53.py) · [LIFTS53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTS53.txt)
 
@@ -794,6 +796,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: MA53 (2), (5)–(7) and BA53 (1)–(3) on the paired volume-first law with its stated inputs → control the spectral weight at jointly small energy and first momentum on the same law, retain full spatial stationarity in the time phases, and construct a calibrated mark on the trajectory used for the heat estimate. A continuous massless measure passes the one-axis cone.
 
 - argued: LT53 (1)–(8) with the weighted count → bound the short heat and exhibit a high-mass set with a small weighted diagonal and a lower tail estimate for the same retained bridges. To use unrestricted paths instead prove (9) or control excursions by a separate argument.
 

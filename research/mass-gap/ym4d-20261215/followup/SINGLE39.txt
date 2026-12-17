@@ -1,0 +1,6 @@
+curl at zero 1 radial times pi^2 1/6
+Wick / sym 6 simplex 1/140
+integral on (d,2d) / d^8 255/8
+L 100 ratio 0.99005 fixed shell mass 0
+L 1000 ratio 0.999 fixed shell mass 0
+L 10000 ratio 0.9999 fixed shell mass 0

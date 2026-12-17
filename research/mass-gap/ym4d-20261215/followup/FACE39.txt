@@ -1,0 +1,6 @@
+reverse=False peels=0, ordered pairs=80700, opposite contacts=2674
+peel=0, reversed face=False, signed k component=544/625
+peel=1, reversed face=False, signed k component=32/1875
+reverse=True peels=73, ordered pairs=81064, opposite contacts=3122
+peel=0, reversed face=True, signed k component=-544/625
+peel=1, reversed face=True, signed k component=-32/1875

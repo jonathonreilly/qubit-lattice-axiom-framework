@@ -101,6 +101,23 @@ $$
 $$
 The negative part of $-\log W_{11}$ costs at most one by (2). The forward entropy is at most $\log B_2$. **The reverse entropy** or the weaker lower tail in (1) remains to be controlled. Even (5) can be stronger than the visible test if one extremely rare cell has a much smaller transition probability. The elementary Wilson endpoint comparison of [LT48 §5](lift48.md) pays order $\beta n^3$ and does not give (5).
 
+### A shorter window allowing much larger heat
+
+There is a separate sufficient test using (3) **without** polynomial heat. Suppose
+$
+ D=1+\log Z_{n/2}=o(\sqrt L),\qquad \log B=o(L^2),\qquad
+ Q\to0,\qquad a(j/m)/t=o((L/D)^3).
+$
+Here $Q$ is from (1) or its conditional average, and $Z$ still denotes full heat at the indicated number of lattice steps. The two projected log-heat bounds can also be used at those exact lengths by $Z_i\le8n^3\operatorname{Tr}P\Pi_0R^i$ and $\log n=O(\log L)$. On the same matching this gives simplicity and the RR46 edge $1/C_*$. Compared with the local swap of [ZR46 §6](zero46.md), the score here takes the fully marginalized stationary slice kernels and requires no mark-dependent comparison.
+
+Indeed let $T=j/m$ and choose $d$ a multiple of $aT$ such that
+$
+          L(D+\log L)+aT/t=o(d),\qquad d=o((L/D)^3).
+$
+This is possible since $D^3(D+\log L)=o(L^2)$, for example by rounding the geometric mean of the lower and upper scales upward. Then (3) with $r=d/(aT)$ controls the projected contribution. To handle the rest, use [ZM49 §1](zero49.md) with the length of its time average changed from $L^2$ to $d$. In the notation there keep $h$ unchanged and take $N=\lfloor md/h\rfloor$. The fraction of close pairs is $O(n/(hN)+1/N)=O(L/d)$, and the remaining pairs still cost $O(L^{-5})$ by ZM49 (3). In its convexity calculation the initial differences at $u,2u$ now cost $O(L/d+L^{-5})$ by the same Fourier tail. The secant extension costs at most $O(D+\log L)$ times this quantity, which vanishes. The final squared multiplier dominates $e^{-dx}$ by Jensen. This removes all nonzero momenta of bounded local returns at this delay. Now [ZC46 (1)](zcritic46.md) identifies the full limiting zero atom at $d$. The positive edge uses [RR46 (1)–(2)](rows46.md) at its exponent two since $\log Z_j\le\log B+O(\log L)$.
+
+Alternatively take the **flat-neutral** transition $\Pi_0 R^{aj}$ throughout (1)–(3), keeping both heat hypotheses but allowing $D=o(L)$. Only $aT/t=o(d)$ and $d=o((L/D)^3)$ are then needed. Every bounded local prediction considered is already flat neutral, so this law has the full local return without the nonzero-momentum estimate. The actual lower tail and both thermal bounds are still open at the prescribed calibration.
+
 ## 2. A two-circle comparison allowing polynomial heat
 
 Here do **not** assume the preceding polynomial bound. For a projected circle of period $aj$ use the opposite pair law $J_a=S^a(x,y)^2d\pi^2/B_a$, the square of a kernel **entry** after composition. On independent $J_a,J_b$ put

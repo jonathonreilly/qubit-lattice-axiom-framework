@@ -1,0 +1,5 @@
+rational Schatten 2,4,8,16,32; caught even mark and indefinite base
+outer sampled minimum margin 0.096509; caught r=1
+inner sampled minimum gap 7.302e-07; squared 4.835423; caught constant radius
+component and pair counterexamples; massive shell, clock, zero sign, massless edge
+synthetic root 1.25, smaller c 1.10, normalized bound/q 0.443648; caught missing filter

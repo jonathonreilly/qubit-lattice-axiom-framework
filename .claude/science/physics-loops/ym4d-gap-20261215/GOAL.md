@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Test the Euclidean energy cone by deforming scalar correlations through the signed axis domains on the same limiting law. Target (13) on the actual filtered crossing, with the unfiltered norm kept separately. Positive threshold geometry alone permits both a massless cone and additional invariant states.
+
 17 December 2026 UTC. Keep the two common-period transfers distinct. Compare conditional path products and overlapping independent layers with an estimator using additional longer Wilson circles. Both charge each shared random draw exactly. Stop a population estimate that only detects the sampling law and misses the matched stationary sector.
 
 17 December 2026 UTC. The scalar density of EX50 (7) gives a concrete interior estimate for the projected heat. Use the full conditional variance measure, including rare histories. Fixed directions can pass a concentration test in a gauge model with an exponentially slow sign. Abandon any argument that drops the adaptive choice.

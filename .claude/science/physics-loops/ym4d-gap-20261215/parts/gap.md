@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**MAT50.** With $1+\log Z_{n/2}=o(L)$ the bounded buffered local completion would obey $H\ge|P|_2$ and, after removal of the entire zero projection, contain the whole lower mass hyperboloid in the support of each local word with positive threshold. This does not require an assumed boost symmetry. The filtered mark and its unfiltered norm together strictly improve the energy in PR49 under the HF46 hypotheses, with a separate large-heat case. PER50 also records a shorter-window comparison. [mat50.md](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.md) · [mat50.py](../../../../../research/mass-gap/ym4d-20261215/followup/mat50.py) · [MAT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MAT50.txt)
+
 **TN50 and PER50.** With exact integrated arcs, growing projected heat can be tested by a capped sum of exchange cycles, with a strict $e^{-2}$ threshold on independent products. Only polynomially many short circles in the cap and scale are needed at fixed tolerance. A different construction prices each original weighted cycle by at most two longer circles with second moment at most 16. A stationary exchange comparison admits negligible-mass slow directions and tests all bounded witnesses. None supplies the needed Wilson population inequality. [ten50.md](../../../../../research/mass-gap/ym4d-20261215/followup/ten50.md) · [ten50.py](../../../../../research/mass-gap/ym4d-20261215/followup/ten50.py) · [TEN50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TEN50.txt) · [per50.md](../../../../../research/mass-gap/ym4d-20261215/followup/per50.md) · [per50.py](../../../../../research/mass-gap/ym4d-20261215/followup/per50.py) · [PER50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PER50.txt)
 
 **EX50.** An adaptive sequence of Gaussian readings leaves most of each score variance for a single scalar observation, with the full terminal law unchanged. A positive share inside intervals of density at least $c/\sqrt m$ would imply the physical heat recursion. A second matched invariant under bounded projected heat requires a wide interval of exponentially small density on almost every corresponding history. The test survives erasing random dense directions at rank of order $\sqrt{N\mathcal W}$. The scalar estimate is open. JD50 now states the dependence on grid size explicitly. [ext50.md](../../../../../research/mass-gap/ym4d-20261215/followup/ext50.md) · [ext50.py](../../../../../research/mass-gap/ym4d-20261215/followup/ext50.py) · [EXT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXT50.txt)
@@ -743,6 +745,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: MAT50 → independently challenge the compatibility of the nested angular continuations, the spectral cone on the generated completion, the threshold after removing all invariants and the two norm budgets in (13). Establish the Wilson heat upper or detect unmatched low states on the same unshifted trajectory.
+
 - argued: TN50 and PER50 → attack the capped projected exchange on the actual Wilson arcs. Verify the $e^{-2}$ control, the conditional mean at unequal lengths, the variance prices after clipping and the entropy rounding. Test where reverse entropy is too strong because of tiny stationary masses.
 
 - argued: EX50 → bound (6) for the exact projected long arc at MC35, keeping the tilt-dependent observation directions. Challenge (8) on ordinary histories with the Wilson half-partition, including at the JD50 scale. Check the final sufficient statistic and the two distinct changes of law in the random masks.
@@ -1288,6 +1292,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test TN50 (1)–(8) and PER50 (1)–(10) at a4eb77123c89907757f38e8f17bfce3594f5eed9. Use independent layers and roots, and distinguish the stationary and thermal populations and the oracle costs.
 
 - Independently test EX50 (1)–(12) and the JD50 grid-constant clarification at c2edb3d06ed600dca48dc2884ccb7c0e13c703f6. In particular price selected directions and the discarded histories before making an inference about heat or hidden states.
 

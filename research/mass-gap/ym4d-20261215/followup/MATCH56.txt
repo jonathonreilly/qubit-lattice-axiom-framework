@@ -1,0 +1,7 @@
+two tilts, singular norm ratio, one charge, two charges 1.0397878 1.0346585 1.0705182
+gauge velocity exact, wrong sign squared residual 1392/5
+Gaussian divergence, trace, Frobenius 11 11 12
+Gaussian divergence, trace, Frobenius 0 0 4
+reflection powers 1,2,4,8. Antipodal coupling fails
+scaled derivative-square return, unfiltered control 71.99885 2e+24
+unit-delay ratios at waits 10000 (gap, massless), 50 (hidden static) 0.36787944117 0.99920051970 0.99999999988

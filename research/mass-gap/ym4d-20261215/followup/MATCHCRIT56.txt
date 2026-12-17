@@ -1,0 +1,17 @@
+conditional derivative -47/105
+10 color quadratic projection normalized by t^2 0.9900990099009901
+10 unscaled variance, scaled Gram, scaled rare tail 0.0099 0.99 0.9801
+10 repeated-loop necessary C 0.6097560975609756
+10 reversible scaled Gram at delay 5 0.5989560064661613
+100 color quadratic projection normalized by t^2 0.9999000099990001
+100 unscaled variance, scaled Gram, scaled rare tail 9.999e-05 0.9999 0.99980001
+100 repeated-loop necessary C 6.234413965087282
+100 reversible scaled Gram at delay 5 0.9511319235669484
+1000 color quadratic projection normalized by t^2 0.999999000001
+1000 unscaled variance, scaled Gram, scaled rare tail 9.99999e-07 0.999999 0.999998000001
+1000 repeated-loop necessary C 62.48437890527368
+1000 reversible scaled Gram at delay 5 0.9950114816926727
+10000 color quadratic projection normalized by t^2 0.9999999900000001
+10000 unscaled variance, scaled Gram, scaled rare tail 9.9999999e-09 0.99999999 0.9999999800000001
+10000 repeated-loop necessary C 624.9843753906152
+10000 reversible scaled Gram at delay 5 0.9995001149816692

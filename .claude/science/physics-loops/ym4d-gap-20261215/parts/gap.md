@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**MA56 and MC56, conditional chart route.** A gauge derivative removes the locally constant harmonic field in a distant conditional prediction. On the cited chart inputs, bounded fixed-support readings at dyadic inverse spacing $\lambda^{3/4}\le m\le\lambda/\log^b(2\lambda)$, $\lambda=\sqrt\beta$, have an equal-cube centered return bound of order $(r/T)^8$ after refinement. This can give a simple local vacuum while a matched Gaussian packet has zero edge. Its fixed-increment return ratio tends to one after every divergent physical wait. A rare bit tests the boundedness assumption. Neither the long chain of chart premises nor the intended interacting scaling is settled. [match56.md](../../../../../research/mass-gap/ym4d-20261215/followup/match56.md) · [match56.py](../../../../../research/mass-gap/ym4d-20261215/followup/match56.py) · [MATCH56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH56.txt) · [matchcrit56.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.md) · [matchcrit56.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.py) · [MATCHCRIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRIT56.txt)
+
 **TT56 and WT56.** An order sign under the two normalized thermal wirings reads the purity defect of the full transfer. Its posterior at successive times admits a weighted conditional loss test. A positive-gap bit defeats the original last-center test at short strides. The weighted version passes every smaller rate on that bit and fails collapsing and massless controls. Sequential Wilson color integrations bound each predictor with relative errors. The remaining shared signal is open. [tensor56.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor56.md) · [tensor56.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor56.py) · [TENSOR56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR56.txt) · [weighted56.md](../../../../../research/mass-gap/ym4d-20261215/followup/weighted56.md) · [weighted56.py](../../../../../research/mass-gap/ym4d-20261215/followup/weighted56.py) · [WEIGHTED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WEIGHTED56.txt)
 
 **PE56, FH56 and EX56.** A Gaussian observation gives one integrated parity-return test on the true Wilson thermal law. The sharp one-link chord response is bounded by its transverse value at the same tilt. Pricing periodic holonomies after a line restriction gives $\log\operatorname{Tr} R^M\le C_\beta n^3 M(3\beta)^{M/2}$ for $0<\beta<1/3$ and $n=2M,\ M=4m\ge28$. Separately a weak Poincaré estimate allows rare large bridge angles with two averaged charges on geodesics between independent thermal rows. Typical pinned bridges alone miss an explicit two-phase control. [period56.md](../../../../../research/mass-gap/ym4d-20261215/followup/period56.md) · [period56.py](../../../../../research/mass-gap/ym4d-20261215/followup/period56.py) · [PERIOD56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD56.txt) · [forest56.md](../../../../../research/mass-gap/ym4d-20261215/followup/forest56.md) · [forest56.py](../../../../../research/mass-gap/ym4d-20261215/followup/forest56.py) · [FOREST56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FOREST56.txt) · [external56.md](../../../../../research/mass-gap/ym4d-20261215/followup/external56.md) · [external56.py](../../../../../research/mass-gap/ym4d-20261215/followup/external56.py) · [EXTERNAL56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL56.txt)
@@ -875,6 +877,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Verify the chart and reflection dependencies of MA56 at each indicated scale. Go beyond the Gaussian packet regime on a common sequence with a total class of matched words and genuine heat loss. Track normalized rare readings, not just bounded additive errors.
+
+- argued conditionally: MA56 (1) on its chart inputs, with MC56 scope repairs and adverse late-wait and normalization controls. The farther extension in MA56 §5 concerns packets only.
+
 - open: Bound the weighted excess WT56 (2)–(3) on one Wilson thermal law for $m\to\infty$, $k=o(m)$ and $aj\le D$. Quantify loss of the part predictable from the common exterior after TT56 (3a), including all late signals.
 
 - argued: TT56 (1)–(4) and WT56 (1)–(3), with distinct independent sampling costs. Conditional consequences only.
@@ -1610,6 +1616,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check TT56 and WT56 at c8002d527d24421f6fcf9652090feb5efca2f0a4, especially the midpoint weighting, conditional redraws and the short-stride obstruction.
 
 - Independently check PE56, FH56 and EX56 at 361fccb6f819e5a89c15f804f9738b49c1ecd59c, especially the oblique chord inequality, periodic holonomy cost and two-scale charges.
 

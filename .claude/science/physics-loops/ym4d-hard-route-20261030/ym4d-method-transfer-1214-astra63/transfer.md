@@ -8657,3 +8657,387 @@ The first term is the backward difference of the quadratic part of \(Q_{jk}\), t
 \]
 These coefficients use the Lie bracket of the actual matrix representation. There is no sign convention left to choose for a coupling in this computation.
 
+
+
+#### Wick computation of the Wilson answer
+
+**PROVED.** In the first line of (565) replace \(C\) by \(C-M_{12}\) by (569), including before division by \(t\). After division use (570), and in \(V,H\) use their linear-curl inputs. One can do this on a fixed local tree at each point, using the large tree of Theorem 63 to compare the frames. In the local tree the scaled log arguments are \(O(l)\) by the fixed loop estimate on the good event. They are the corresponding sums of the large-tree \(F=da\) up to \(O(R^4l^2/\sqrt\beta)\), just as in the proof of (547). Invariance permits fixing the local root gauge to be one. In particular the polynomial \({\cal Q}\) is evaluated on these linear curls. The total error after multiplying by \(n^{16}\) is \(o(1)\) by the bounds in (545) with the scaling power 16. Division on the exceptional event costs only another fixed power of \(\beta\). We have reduced to expectation under the one-color \(P_\infty\) Gaussian, independently in the colors, of a quartic at zero times the two quadratic differences with \(H\) replaced by its linear part. In this paragraph denote the linear curls by \(F\).
+
+Here are the cancellations including terms that would otherwise grow with \(n\). Each \(H_{ij}\) on linear inputs is the average of the four neighboring \(ij\) curls with positive orientation. It changes sign on flipping just one of its two axes through the center. The Gaussian law is invariant under signed permutations about lattice sites, by invariance of the inner product and the image of \(d\) on finite support. Thus the same-color self-pairing at one center is independent of the axis pair, so it cancels in each difference of (566). The four components \(13,12,23,14\) have four distinct sets of spatial sign changes under flips of axes \(1,2,3\). Each such flip fixes both distant centers. Hence **every** covariance across the two distant readings is zero in this Gaussian calculation, exactly at the lattice level. All four distant legs must therefore pair into the central quartic.
+
+Now apply (541) to these four pairs. Each bounded offset in the central stencil is invisible at leading order. Thus the central polynomial in this calculation can be read on constant curls, where by (572) it is
+\[
+             -2\,\langle [F_{13},F_{23}],
+                          [F_{13},F_{23}]+[F_{14},F_{24}]\rangle .           \tag{573}
+\]
+All the cross entries between different axis pairs vanish at leading order by (541) at a displacement on axis four. A spatial face component paired with itself at the two scaled distances has positive coefficient \(1/\pi^2\) and \(1/(2^4\pi^2)\), respectively, after multiplication by \(n^4\). Thus only the terms \(13\) at the first distant point and \(23\) at the second can contribute, and only the bracket square in (573). Each of the two same-component pairs of legs can be matched in two orders. The color sum is \(\sum_{a,b}\|[T_a,T_b]\|^2={\cal F}_G\). This gives the first line of (565).
+
+#### A separate comparison with exponentiated free potentials
+
+**PROVED.** Take the centered real Gaussian law on positive link coordinates \(A_i^a(x)\) of covariance
+\[
+  \delta_{ab}\delta_{ij}\int_{[-\pi,\pi]^4}
+     \frac{e^{ik\cdot(x-y)}}{\sum_\ell |e^{ik_\ell}-1|^2}
+                    \frac{d^4k}{(2\pi)^4}.
+\]
+Only finite-dimensional Gaussian laws are needed, well defined by nonnegativity and integrability of the symbol. Set \(U_{x,i}=\exp(t A_i(x))\). The linear curls have exactly the covariance \(P_\infty\) of (541). The zeroth term in (565) before multiplication by \(n^{16}/t\) has odd Gaussian degree. At order \(t\), any term still containing \(C_{12}^{(0)}=\Delta dA\) is zero. This linear variable has zero covariance with all link arguments off the four boundary links of its face, by cancelling the Fourier multiplier of \(\Delta\). All arguments in the other factors, including their transport corrections, avoid these links. Centered Gaussianity gives the claim. Taylor expansion under expectation to this order has error \(O(t^2)\) uniformly in \(n\). Derivatives of the exponentials along the real parameter are bounded by powers of the link arguments, the numerator of each \(X\) vanishes at zero, and all Gaussian moments of the finitely many arguments are uniformly bounded by Hölder and the common diagonal variance.
+
+There remains just the contribution with \(C_{12}^{(1)}\) and other linear inputs. The two distant cancellations still apply. In \(V\), the two factors of the bracket must pair at leading order with \(13\) at \(ne_4\) and \(23\) at \(2ne_4\), by (541). To justify that no lower-order offset can be promoted here by a large potential covariance, consider the response on each positive link to a linear \(H_{ij}(sn e_4)\), \(s=1,2\), in one color. Write \(a_k(x)=\operatorname{Cov}(A_k(x),H_{ij}(sn e_4))\). In a bounded neighborhood of zero it satisfies
+\[
+ \begin{split}
+     a_k(x)&=a_k(0)+\sum_\ell x_\ell \nabla_\ell a_k(0)+O(n^{-5}),
+                         \qquad a_k(0)=O(n^{-3}),\\
+      n^4 \nabla_\ell a_k(0)&\ \longrightarrow\
+          D_{\ell i}(s e_4)\delta_{kj}-D_{\ell j}(s e_4)\delta_{ki}.
+ \end{split}                                                             \tag{574}
+\]
+For **spatial** \(i,j\), \(a_k(0)=o(n^{-3})\). Indeed the covariance involves one difference of the scalar inverse Laplacian, from the second argument. Scaled by \(n^3\) it converges to the corresponding derivative in the second argument of \(1/(4\pi^2|x-y|^2)\), zero for a spatial derivative on this axis. Formula (574) uses a further first-argument difference. The annulus proof of (541) applies word for word with the following degrees. For \(m\ge1\) differences of the inverse Laplacian the symbol on radius \(u\) has derivative bounds \(C_j u^{m-2-j}\), so the scaled annulus bound is \(C_A(nu)^{m+2}(1+nu)^{-A}\). In particular the third differences are \(O(n^{-5})\), which gives the Taylor remainder in (574) by summing differences a fixed number of times.
+
+On two such responses the polarized quadratic \(C^{(1)}\) is \(O(n^{-8})\), **including** the case of a nonspatial face. Indeed \(C^{(1)}\) is the positive lattice Laplacian on \(Q_{12}(A)\) plus the first transport corrections on \(dA\). In the polarization between a constant and an affine argument the Laplacian kills the affine result. The constant transport corrections on a constant curl cancel between the two directions, and the constant argument itself has zero curl. Thus two constant terms or one constant and a linear term give zero. All other products in (574) are \(O(n^{-8})\). This verifies the leading-order restriction on \(V\) even for the discarded components of (566).
+
+For spatial \(i,j\) the limit in (574) is the linear radial connection with curvature of amplitude \(1/(\pi^2 s^4)\) in the \(ij\) slot. The term with a constant times a Taylor remainder is now \(o(n^{-8})\). Hence at leading order on the two remaining legs of \(C^{(1)}\) one uses **(571)** instead of (572). All other pairings and powers are as in the computation of (573). The result is one quarter of the first coefficient. Since \(t n^{16}\to0\) in the stated range with \(\epsilon\) sufficiently small, the Taylor error vanishes. This proves (565).
+
+**ARGUED.** This calculation uses a local equation of motion and a particular operator basis. The three-cylinder signal tests an interaction in an explicitly specified bare scheme. It includes the contribution missed by using noncommutative holonomies of a specified free potential as input. Rewriting the insertion using the equation of motion moves that contribution into a local quartic. It would be incorrect to regard it as an invariant definition of a running coupling under general finite redefinitions of the composite operators. These three cylinders are also distinct from a proof about all the terminal October operators. Their utility here is that (569) removes a term **exactly** while (566) cancels the large self-pairings at finite lattice spacing in the remaining Gaussian comparison. The order-zero error alone would have swamped the effect.
+
+
+
+## Two stopping levels for a mark on an arbitrary cube
+
+**ARGUED.** The order issue after (529) has a partial resolution. We can now bound the signal on the **actual finite cubes**, uniformly as the distance in lattice units and the period both increase, with no restriction to a blocking subsequence. There is a loss in the power of the logarithm. The main point is a second stop. Use the response at the scale of the mark. Continue its **positive majorant** much farther, to the scale needed to control the box. This last propagation is valid after all the supports have run into each other. For that propagation it is important to keep the one in a bound of the form one plus a small error, as in a normalization problem in the reading.
+
+### Theorem 67. Finite-volume no escape for the unscaled action
+
+**PROVED here given the cited SA inputs**, for the defining \(SU(2)\) Wilson action. Use the same \(M_\beta\) as in (524) and \(\beta\to\infty\). For
+\[
+       1\le n=o(M_\beta),\qquad x=\log(M_\beta/n),\qquad D\ge 10n
+\]
+on **any integer** periodic cube of side \(D\), put
+\[
+       H=x^{1/100}+(n/D)x^{1/25}.
+\]
+Then
+\[
+          |C_{D^4}(n)|\le x^{-2+o(1)} H^8
+                        \le x^{-42/25+o(1)} .                               \tag{575}
+\]
+Here the pair is (524), centered at its own torus means. In particular if \(D/n\ge x^{3/100}\), the exponent in the last bound can be replaced by \(-48/25\). The \(o(1)\) exponents mean the estimates with any fixed positive loss, uniformly in the indicated tail. The following more general version gives both (575) and a pressure estimate. Take a fixed finite number \(p\) of real plaquette sums with weights of sup norm at most \(C\), Lipschitz constant at most \(C/n\) on barycenters, supported together inside a coordinate cube of side \(3n\), and with different supports separated by at least \(c n\) in maximum norm. Write \(A_i\) for the sums. There is a **single reference cube** \(R^4\) depending only on \(\beta,n,D\) and the fixed data, with \(R\le D\), such that
+\[
+   \left|\mathbb E_{D^4}\prod_{i=1}^p
+               (A_i-\mathbb E_{R^4}A_i)\right|
+             \le \left(x^{-1+o(1)} H^4\right)^p .                            \tag{576}
+\]
+When the weights are specified by their sampled values they travel with the selected patch under integral translations and reflections. For the Lipschitz condition it is enough to use all orientation pairs on the set of geometric barycenters, with the weights extended by zero. The estimate holds also with each mean taken on the target cube, and for connected functions of order at least two. Constants can depend on \(c,C,p\). Finitely many bounds can use the same reference. No sign is needed.
+
+#### Inputs for the two stops
+
+**CITED and CHECKED at the indicated source interfaces by this reader.** All SA inputs are unrefereed at the revision fixed at Theorem 1. The local file convention there continues. This argument needs some bounds **inside** the proof of the fixed reference calibration. I give details because using a bound for tori of side \(2L^m\) with an unrelated terminal side would leave an important gap.
+
+* Use a common auxiliary table in (4), (445), (528) with the following extra estimates. `MomentsOfTheFlow` 10–44, `ScoredTowerSelection` 10–43, 46–56, `StoppedSecondMoment` 12–45 and `CovarianceAtTheStoppingLevel` 27–41 allow finite conjunction before choosing the scored flow. Here a scored flow consists of the auxiliary marked probability on successive gauge fields, the intermediate responses and nonnegative scores with their estimates. Take the response parameters supplied by `onScoredTowers`. The fixed passage of (445) can still use other response parameters, just as at `FixedReferenceLevelBound` 77–87. The new estimates below of type `AtResponseParameters` can be conjoined directly. For `HoldsOnParameterFamilies` forget the response parameters, and for `HoldsAtAdmissibleParameters` use the same restriction of the table choices as in `CovarianceAtTheStoppingLevel` 27–33. All the step bounds used in the score climb may be included by the choices in `MomentsOfTheMajorantsProof` 177–220. The floor in (445) can be increased by a fixed amount. By Theorem 62 changing to this table changes \(x\) by at most \(O(1)\). Below we work with this auxiliary length \(M=L^K\) itself.
+* `CurvatureOnTheBareTorus` 11–16, `StatesAlongTheChain` 74–106, `FromTheFourPointLawOnTheWindowProof` 204–211, `WeightsOfAnExpansion` 7–41, `LumpsOnATorus` 35–39, `TestFunctionsAcrossTheLevels` 14–15 and `MomentsOfTheFlow` 21–30 specify the bare law, its preservation under truncation of the marked law, and the weights. Thus the bottom field has the exact Wilson distribution. At level \(u\) a support counts sites whose \(L^u\) block contains a vertex of a weighted plaquette. These are centered blocks by the displayed parent rule applied repeatedly. The response test norm is the maximum of the sup norm and \(L^u\) times the lattice Lipschitz constant, using maximum distance. A fine function required only at the indicated barycenters can realize any of our weights. For example assign its values on that finite set of representatives and zero on the rest of Euclidean space. The norm is on the sampled data. The parity of the doubled barycenter identifies the orientation and the remaining coordinates identify the base site.
+* `FromProductsUpOneStepProof` 61–72, 176–177, `MomentsOfTheMarksBelowALevel` 9–17, `ProductsOnATowerDefs` 10–29, `ManyLevelsOfSupportsApart` 9–23 and `ProductsAlongTheChain` 10–25 give a separated product rule, detailed below. It works on **every** side divisible by \(L\) above the fixed lower bound \(L n_0\), by `EffectiveDensityOfAStep` 94. In `MomentsOfTheFlow` 24–44 the flow assumptions restrict to any prefix, with the extra coupling at the next level given by `CovarianceAtTheStoppingLevel` 35–41.
+* `FromTheFourPointLawOnTheWindowProof` 150–155, 204–211, `PlaquettesAreSmall` 10–18, `ScoresOfTheTopLevel` 8–15 and `MomentsOfTheFlow` 46–53 give the plaquette tail and top exponential moment used below. The tail requires divisibility by \(2L\). `EffectiveDensityOfAStep` 10–14, 78–87, 118–124, `LumpsOnATorus` 40–48, `CutsLumpsBasesAndContours` 52–54, `FieldsOnATorus` 43–49, 83–92, `ExpansionOfTheResponse` 10–18, 45–52, 101–104 and `ResponseOfAStep` 19–24, 75–77 specify the live hull, the scores and their positive lower bound on that hull at every positive level. A hull is the marked set of sites \(Y\). If every plaquette is below the fixed cold threshold in chord, it is empty in every live state, since every nonempty chain component must meet a hot lump. The field coordinate of a stage state is precisely the top field. We use almost sure liveness as at `StoppedSecondMoment` 107–125.
+
+
+#### From the scale of the whole box back to each site
+
+**PROVED given those inputs.** Set
+\[
+ \begin{split}
+   D_* &= \min(D,M\exp(-(\log x)^2)),\quad
+         s=\log(M/D_*),\qquad (\log x)^2\le s\le x,\\
+   a_s&=s^{1/25}(\log s)^2,\qquad
+   v=\lfloor\log_L(D_*/a_s)\rfloor,\\
+   d&=2L\lfloor D_*/(2L^{v+1})\rfloor,\qquad R=dL^v .
+ \end{split}                                                               \tag{577}
+\]
+Here and below \(x=\log(M/n)\) after the table change. Use (577) for \(D_*/a_s\ge L\), so \(d\asymp a_s\) and \(1-R/D_*=O(1/a_s)\). For insubstantial lengths use the convention below. The level \(v\) is still well before \(K\). By (445) and the run estimates, \(x_v\asymp s\), since \(K-v=(s+\log a_s)/\log L+O(1)\). More generally \(x_i\asymp 1+K-i\) above this floor for \(i\le K\), by the linear descent and bounded steps used at (439), (445). Work on the cube of side \(R\). At level \(i\le v\) its side in current units is \(d_i=dL^{v-i}\) so the extra even divisibility is preserved.
+
+Write \(S_i(z)\) for the nonnegative score at site \(z\), extended by zero off the hull, and \(T_i\) for the sum over all sites. On the last torus, for some \(b>0\),
+\[
+      \mathbb E e^{T_v}\le \exp(Cd^4(1+\log s)),\qquad
+      \Pr\{Y_v\ne\varnothing\}\le e^{-b s}.                                 \tag{578}
+\]
+For the second assertion choose a fixed plaquette energy strictly below the positive tail cutoff and the energy of the chord threshold. The one-plaquette tail is \(\exp(C\log x_v-b' x_v)\) for some \(b'>0\), and there are only \(6d^4\) plaquettes. For every fixed integer \(p\ge1\) this implies
+\[
+                       \mathbb E(1+T_v)^p\le 1+C_p e^{-b''s}.
+\]
+Indeed the exponential moment gives polynomial bounds in \(s\) on fixed moments by integrating the tail bounded by \(\min(1,\exp(Cd^4(1+\log s)-t))\). Apply Cauchy–Schwarz on the exceptional event in (578). The precise constant one here is useful.
+
+**CITED, including the step before a weakening in the source.** At every level \(i<v\) take \(p\) nonempty sets \(B_a\) of sites. Use
+\[
+          Q_i(B)=1+|B|^{-1}\sum_{z\in B} S_i(z).
+\]
+The sets need not be disjoint and may even be identical. If \(\pi\) is the parent map, the bound used is
+\[
+   \mathbb E\prod_a Q_i(B_a)
+   \le \exp\{2^p p!\exp(-7\,\mathrm{gasRate}\,x_i)\}
+                     \mathbb E\prod_a Q_{i+1}(\pi B_a).                    \tag{579}
+\]
+See `SeveralSupportsInOneStep` 10–15, `MajorantsOfAStep` 10–17, `MomentsOfTheMajorantsProof` 93–123, 128–143, 227–282, with its inputs supplied in `FromTheFourPointLawOnTheWindowProof` 204–211. To specify the use of those lines, the bound on the case mean conditional on the next state applies to an arbitrary indexed collection and gives the factor in (579) times the product with the next scores. The empty collection gives integrability for the constant one in that case. Positive case integration then integrates this inequality, with truncation of the marked sample preserving the lower-level distribution. This is the step proved at 240–279 there. We stop **before** replacing the sum of exponentials in the iterated cost by one and bounding the top moments by a multiple of the exponential moment. The constant `gasRate` is positive by `ParametersOfARenormalizationStep` 66–67, 92–96, 110, 118.
+
+**PROVED.** Sum the inner exponentials from \(i\) to \(v-1\). The lower bound on \(x_j\) and the geometric series give \(O(e^{-c s})\). Apply (579) with \(p\) copies of a singleton and use (578). Uniformly in every site and \(1\le i\le v\),
+\[
+ \mathbb E(1+S_i(z))^p\le 1+C_p e^{-c_p s},\qquad
+           \Pr\{z\in Y_i\}\le C e^{-c s}.                                 \tag{580}
+\]
+The second inequality follows by subtracting one in the first moment, since the coarse-label score adds the fixed positive \(s_1\) even for an empty stored label. This uses the hypothesis \(i>0\). In particular an event involving marks in only polynomially many sites in \(x\) is not charged for the number of sites of the entire intermediate torus. It could have been exponential in \(x\).
+
+#### The scale of a separated product
+
+**PROVED.** Put
+\[
+ H_* = x^{1/100}+(n/D_*)a_s .
+\]
+Thus \(H_*\le C H(\log x)^2\), using \(n/D_*=\exp(-x+(\log x)^2)\) in the capped case. For \(n\le C_0 H_*\) with any fixed \(C_0\), one has \(\log n=O(\log x)\), so \(x\asymp\beta\). Each plaquette costs \(O((\log x)^2/x)\) in every fixed \(L^p\) norm by the fixed-cell argument preceding (532). That argument needs just a cell of fixed side fitting in each axis, say four for a single plaquette, and works for every \(D\ge10\). The trivial bound of \(O(n^4)\) plaquettes per mark suffices by Hölder. We can take \(R=D\) in this case. The exceptional case \(D_*/a_s<L\) is included by taking \(C_0\) large, since it implies \(n<L H_*\).
+
+In the remaining case take
+\[
+    u=\min\{v,\ \lfloor \log_L(n/(A x^{1/100}))\rfloor\},\qquad
+    h=L^u,\qquad q=n/h .                                                     \tag{581}
+\]
+Choose \(A\) sufficiently large for the required relative separations, then \(C_0\) sufficiently large for \(u\ge1\). Thus \(A x^{1/100}\le q\le C H_*\), \(x_u\asymp x\), \(d_u\ge (10-o(1))q\). The upper bound follows by considering which member of the minimum was used, and \(K-u=(x+\log q)/\log L\). We will need any fixed separated collection with support diameters \(O(n)\), including all subcollections after reflection in a cell of side \(R/2\). The full collection need not lie in one patch on \(R^4\).
+
+At level \(u\) each test has \(O(q^4)\) support sites. Make their response norms at most one by a fixed scaling. Given an individual support site \(z\), take a box of radius \(r=\lceil\mathrm{clusterRange}(x_u)\rceil+2\) about it. We can use a fixed enlargement of the box, say twice this radius, since \(A\) can be taken large. Except on an event of probability \(O_J(x^{-J})\) for **every** fixed \(J\), for all these sites at once,
+\[
+   Y_u\text{ misses the boxes},\qquad
+   |\text{plaquette chord}|\le t=(\log x)/\sqrt x
+                   \quad\text{throughout the boxes}.                       \tag{582}
+\]
+Indeed (580) and the one-plaquette tail at energy \(t^2/2\) give the assertion by a union bound. The energy exponent is a negative constant times \((\log x)^2\) up to \(O(\log x)\). The number of sites and faces in question is only polynomial in \(x\).
+
+
+**CITED.** The extra response bounds are in `FromSharesAtEveryLevelProof` 56–58, `SharesAtEveryLevel` 6–13, `SharesAreACurvatureFamily` 10–13, `FamiliesAtConstantCurvature` 9–26, `ExpansionOfTheResponse` 56–65, 83–95, 105–133, 158–172, 189–197, 206–211, `WeightsOfAnExpansion` 44–53, `FieldsOnATorus` 63–77 and `EffectiveDensityOfAStep` 10–22. In detail, on a globally cold field the constant-weight response centered at the trivial field is a bounded multiple of the level share plus a centered density. Both have second derivatives in any two unit bond directions bounded by \(C\exp(-c\,\mathrm{diam})\), with the base site of the response included in the diameter. For a general weight subtract the block mean times the constant response. That remainder has the same second-derivative bound times the weight Lipschitz constant. The mean has modulus at most one by the vertex average over the six orientations and the subsequent block averages. The cold response is gauge invariant. At a live state agreeing with a globally cold field on the ball of radius \(r\) and with no hull there, its centered hull response differs from the corresponding centered cold response by at most \(e^{-c r}\) at unit norm. The unrestricted centered hull bound is \(C+S_u(z)\). These are uniform in the depth, a property needed even for an estimate without a specified rate of convergence.
+
+**PROVED.** To apply these bounds locally on (582), gauge the links in the radius \(r\) box using ordered coordinate paths from \(z\). Each link in this gauge has chord at most \(C(1+j)^2t\) with \(j\) the distance of its base from \(z\), by sorting the loop as at (532). Set other links to one. This field, including the interpolation obtained by multiplying every link logarithm by the same \(\lambda\in[0,1]\), is globally cold, since \(r^2t\to0\). Gauge the endpoint back with an extension of the inverse change of gauge to obtain exact agreement where required, and use gauge invariance of the cold response to evaluate it in the small gauge.
+
+The first derivative at zero is zero by simultaneous constant conjugation. Indeed a linear form on an individual copy of the imaginary quaternions invariant under all rotations vanishes. Along the interpolation the second derivative has modulus at most
+\[
+   C t^2\sum_{b,b'}(1+j_b)^2(1+j_{b'})^2
+                       e^{-c\max(j_b,j_{b'})}\le C't^2 .
+\]
+The sum is bounded independently of the torus size by counting pairs in increasing balls. These are the indicated mixed derivatives, since along each link the small increment and the previous exponential have the same generator. The estimate is valid also for identical bonds. Taylor's integral formula therefore bounds the absolute centered hull response per site by \(C(t^2+e^{-c r})\). A fitted response, the sum of these terms over support sites, is at most \(C q^4(\log x)^2/x\) on (582). In every fixed \(L^p\) norm it satisfies the same bound, since the unrestricted bound, (580), the triangle inequality and Cauchy–Schwarz on the exceptional event cost \(O_J(x^{-J})\) there for arbitrary \(J\).
+
+**PROVED, recovering the original product.** For a fixed collection indexed by \(I\) there are deterministic numbers \(\kappa_i\), each depending only on its own test and the common scored tower, for which
+\[
+ \left|\mathbb E_{R^4}\prod_{i\in I}(A_i-\kappa_i)
+                  -\mathbb E\prod_{i\in I}\mathrm{fit}_i\right|
+                    \le C_I e^{-c_I q}.                                    \tag{583}
+\]
+Use the centering in `ProductsOnATowerDefs` 19–26, restoring the fixed test scalings. First use the marked moment identity of `MomentsOfTheMarksBelowALevel` with these constants. It changes the product of bare observables into the product of the completed ones by adding the auxiliary sources. Now take conditional expectation at level \(u\). The separated product rule bounds its difference from the product of the fitted responses by the deterministic separation error times the product of the support averages \(Q_u\). The latter have bounded product expectation by (580) and Hölder, including empty supports with the convention \(Q_u=1\).
+
+To see the error bound and the separation hypotheses explicitly, at each \(a<u\) the two different supports in level \(a+1\) units are separated by at least \(c' q L^{u-1-a}-C\) by the centered parent rule. Use \(D(a)=c'' q L^{u-1-a}\) with a smaller fixed \(c''>0\). This absorbs the additive four and exceeds eight and \(2^{10}\mathrm{clusterRange}(x_a)\), since \(x_a\le C(x+u-a)\) and \(A\) in (581) can be chosen large. For a singleton the same choice works. At level \(a\) the size of each support is \(O((q L^{u-a})^4)\). Thus the error in `ProductsAlongTheChain` 19–25 is bounded by
+\[
+      C_I\sum_{l\ge0} (qL^{l+1})^{C_I}\exp(-c q L^l)
+                              \le C'_I\exp(-c' q).
+\]
+This proves (583) without any assertion about how its constants grow with \(|I|\). The bound holds for every subcollection, including one-element collections. The one-element bounds put \(\kappa_i\) within \(C q^4(\log x)^2/x\) of the actual mean. Expanding the centered product, (583) and the fitted norm bound give
+\[
+     \left|\mathbb E_{R^4}\prod_{i\in I}
+                       (A_i-\mathbb E_{R^4}A_i)\right|
+                   \le \left(C_I q^4(\log x)^2/x\right)^{|I|}.              \tag{584}
+\]
+We use reflection and translation symmetry only on the bare means. There is no assertion that the deterministic subtractions along a fixed blocking tree have those symmetries.
+
+
+#### Changing the size without losing a power
+
+**PROVED.** The two-volume estimate (4) gives, for every rectangle with sides at least \(R/4\) and volume \(V\),
+\[
+   0\le \log W\le C E_s V/R^4,\qquad E_s=s^{1/25}(1+\log s).               \tag{585}
+\]
+Indeed use the level \(j=\lfloor\log_L(R/(C_1 s^{1/100}))\rfloor\). It is nonnegative for large \(s\) by (577), \(K-j=(s+O(\log s))/\log L\), and \(x_j\le C_2 s\) for any fixed \(C_1\) and large \(s\), with \(C_2\) independent of \(C_1\). A multiple of \(L\) meeting the lower bound in (4) fits below \(R/(4 L^j)\) by choosing \(C_1\) large. Send the other side to infinity and use monotonicity of density as at (7). Sending one period to infinity in (585) gives \(\log\|R_{\rm tr}\|\le C E_s V_\perp/R^4\) for the corresponding bulk-scaled transfer with transverse volume \(V_\perp\).
+
+On the reference cube put the whole product in a single cell of side \(w=R/2\). This can be done with margins at least a fixed multiple of \(n\) since \(R\ge (10-o(1))n\), the patch has side at most \(3n\), and in the present case \(n\to\infty\). Integral translations suffice. The sixteen copies by alternate reflections occupy the reference cube with all supports still separated by at least \(c' n\). Use (584) on the \(16p\) factors. In the target cube of side \(D\) use (440) with this single product as a cell function. Doubling, then shortening by (441), as at (442), gives for the centered product \(A\) in (576) and its sixteenfold replication \(A^{\rm rep}\)
+\[
+ |\mathbb E_{D^4} A|
+       \le |\mathbb E_{R^4} A^{\rm rep}|^{1/16}
+          \begin{cases}
+             \exp(C E_s (D-R)/R),&R\le D< 2R,\\
+             \exp(C E_s),&D\ge2R .
+          \end{cases}                                                       \tag{586}
+\]
+Here are the normalization details. In the first case there are two cells per direction and an empty length \(D-R\). The four shortenings give the cost \(\exp(C E_s(D-R)/R)\) by the transfer norm bound. There is in addition the sixteenth root of \(W(R^4)/W(D^4)\). With the other periods fixed between \(R\) and \(2R\), the log of the transfer trace is convex in the integer length by Cauchy–Schwarz. Its successive differences on this interval are bounded in absolute value by \(C E_s/R\), by (585) on the larger interval from \(\lfloor R/2\rfloor\) to \(3R\) and nonnegativity. This bounds the extra ratio with the same cost. In the second case, with \(b\) the largest power of two at most \(D/w\), the array size is \(b^4\). At each shortening the empty-transfer cost in log is at most \(C E_s D^4/R^4\) including the previous powers of \(b/2\), by \(bR/2\le D\). The bulk reference factor has exponent \(b^4/16\), and the denominator \(W(D^4)\) is at least one. Taking the \(b^4\)-th root gives the stated cost.
+
+When \(D_*=D\) the logarithmic cost is \(O(E_s/a_s)=o(1)\). Otherwise \(s=(\log x)^2\), so even \(C E_s=o(\log x)\). Both give (576) by (584), (581). Expanding means and then using the moment-cumulant polynomial proves the remaining assertions. Taking the two smears in (524) gives (575).
+
+**PROVED, consequence for the order of limits.** For an October-type mesh \(1/h\to0\), let the cube have any side \(D\) in lattice units, with \(D\ge10n\) at the reading under consideration. If along such a sequence there are \(n\in[1,C h]\) with \(|C_{D^4}(n)|\ge c_0>0\) and \(\beta\to\infty\), then
+\[
+                              M_\beta=O(h).                                \tag{587}
+\]
+Otherwise on a subsequence \(n/M_\beta\to0\), contradicting (575). This conclusion works without first taking the volume to infinity. It also holds if both raw sums are multiplied by \(z\) with \(|z|\le C(1+\log_+(M_\beta/n))^\delta\) for fixed \(\delta<21/25\). When joint good meshes at arbitrarily large physical periods exhibit such a **common** lower bound at bounded physical scale, the conclusion is uniform on that tail by the same sequential proof. With the order of choices of (446), this supplies the corresponding upper bound on the shift. No lower bound on the shift follows.
+
+**ARGUED.** This disposes of the finite-volume issue for a lower bound on the raw signal. The ratio version of (527) would require much more. A power bound with an exponent arbitrarily close to the correct one still allows the ratio to oscillate by order one. And the very small distance calculation for \(V^*\) in Theorem 64 does not justify using (587) on a physical-scale \(V^*\) pair.
+
+
+
+## A kernel calculation for the Wilson measure
+
+**ARGUED.** One might try to remove the remaining insertion issue by doing more Taylor tests, or by treating the remainder in (549) as higher-dimensional at every distance. There is a fairly severe obstruction. The following construction gives both a negative result for this method and an exact way to read the Wilson observable using a different kind of insertion. It comes from asking, as in A, what a null vector of the current tests can still do to the other readings. Here the answer is unusually large.
+
+### Theorem 68. The kernel of arbitrarily many classical tests contains representatives of every local observable
+
+**PROVED here.** Let \(G\) be a compact connected matrix group with the metric of Theorem 63. Use any nonzero \(\beta\). A polynomial will mean a polynomial in entries of positive link matrices and their conjugates, depending on a fixed finite stencil in lattice units. On the cover use the smooth radial substitution of (549). In fact use parallel transports of **any** smooth local connection on edges dilated by a parameter \(h\) about the origin, differentiating at \(h=0\).
+
+For every gauge-invariant polynomial \(F\) and every \(d\ge0,\ k\ge1\) there is a gauge-invariant polynomial \(B_{d,k}(F)\), independent of \(\beta\), with
+\[
+ \begin{array}{ll}
+    [h^j]B_{d,k}(F)=0 & (0\le j\le d),\\[2pt]
+    F=\beta^k B_{d,k}(F)+c(\beta)\mathbf1 &
+            \text{in expectations with all separated spectators}.          
+ \end{array}                                                               \tag{588}
+\]
+Here \(c\) is a polynomial of degree less than \(k\). Coefficients refer to Taylor coefficients of the indicated substitution. The identity on the second line means equality after multiplying by **any** bounded measurable function of the links outside a fixed enlarged stencil and integrating. It holds for the finite Wilson tori once the stencil embeds, and in any infinite-volume Gibbs state. For \(k=1\) the spectators may use every link except the original links differentiated in the construction, even links of the new stencil. In this case \(c\) is the product Haar average of \(F\). The construction can be taken linear on any prescribed finite-dimensional space, real on real inputs and equivariant under the signed lattice group on any such stable space. In particular separate use of the same construction in disjoint patches is allowed. In a connected function of order at least two, replace every \(F\) by \(\beta^k B_{d,k}(F)\) with **exactly zero error**.
+
+**PROVED.** Use a finite set \(E\) of positive links containing the dependencies of \(F\). Let \(\nabla_e\) denote the components of differentiation by \(\exp(tT_a)U_e\) in a real orthonormal basis of the Lie algebra. Identify the vector with its coordinates in that basis, complexifying by linearity when necessary. Dot products in identities of complex-valued functions are bilinear. Write
+\[
+                    \Delta_E=\sum_{e\in E,a}\nabla_{e,a}^2 .
+\]
+On the finite-dimensional restricted polynomial space of any fixed maximal total degree this operator is self-adjoint nonpositive for product Haar. Link differentiation preserves that space. The kernel consists exactly of constants since the integrated squared derivatives vanish and the product group is connected. Thus there is a unique mean-zero polynomial \(P\) in this space with
+\[
+                \Delta_E P=F-\mathbb E_{\rm Haar}F .
+\]
+Self-adjointness follows directly by differentiating translation invariance of Haar. Equality of continuous functions in this \(L^2\) space implies pointwise equality by full support. The metric is bi-invariant, so the operator commutes with independent vertex changes of frame. Consequently \(P\) is gauge invariant. The vector \(Z_e=\nabla_e P\) transforms by the adjoint action at the initial vertex of \(e\).
+
+Take a positive unit direction \(v_e\) transverse to \(e\) and a fixed integer \(J\) larger than twice the diameter of the stencil plus two. At the translate by \(Jj v_e\) evaluate the translated formula for \(Z_e\), and bring the vector back to the initial vertex of \(e\) by adjoint transport on the straight coordinate path. Call the result \(Z_e(j)\). Then \(Z_e(0)=Z_e\), while **every** \(Z_e(j)\) for \(1\le j\le d+1\) is independent of the link \(e\). This uses transversality for the path and the large fixed stride for the translated stencil. Put
+\[
+    V_e=\sum_{j=0}^{d+1}(-1)^j{d+1\choose j}Z_e(j),\qquad
+    B_{d,1}(F)=\sum_{e\in E} V_e\cdot\nabla_e {\cal A},
+          \qquad {\cal A}=\sum_p{\cal A}_p .                               \tag{589}
+\]
+Only the incident faces occur in the gradient. Every term is a polynomial, since matrix inversion here is conjugate transposition and the adjoint action on the Lie algebra is matrix conjugation. Each \(V_e\) has the same gauge transformation as the force at that link. Its divergence equals that of \(Z_e\). For any spectator independent of the variables in \(E\), Haar integration by parts against \(e^{-\beta{\cal A}}\) therefore gives exactly (588). One can integrate conditionally on the exterior links. This also proves the assertion for Gibbs states.
+
+For the Taylor assertion a translated unit link has a transport equation whose coefficient of \(h^r,\ r\ge1\), in the connection along the link is polynomial in \(j\) of degree at most \(r-1\). There is one factor of \(h\) from the tangent. The long straight transport can be viewed as one path with tangent \(Jj v_e\) in unscaled coordinates, so this degree is at most \(r\) on it. Concatenation gives this same transport by uniqueness of the transport equation. Iterated integration of the equation gives polynomials of degree at most \(r\) in coefficient \(r\) of each transport, also for the inverses. Equivalently differentiate the integral equation \(r\) times and induct on \(r\), adding the degrees of products. The same bound holds for \(Z_e(j)\). The alternating sum in (589) kills every such polynomial through degree \(d\) by \(d+1\) successive differences. This proves the first line. In particular all the derivatives vanish on the exact radial tests of `YM/Source/Local` 30–40, 55–62, 77–89. No convergence of a formal series was needed.
+
+Iterate with \(B_{d,1}(F)\) in place of \(F\), enlarging the stencil first. This gives (588) by induction, including the degree assertion about the constants. On a fixed space use a common stencil, degree bound and choices for every basis element and extend linearly. To obtain equivariance average the construction conjugated by the finite signed group, enlarging the stencil by the same symmetries. These changes preserve the Taylor assertion and the Haar identities, since the metric, Wilson action and the class of smooth connections are preserved under signed changes, including link reversal. For the stronger spectator assertion at \(k=1\) take the original \(E\) signed-stable in the equivariant construction.
+
+**PROVED, two consequences.** First, at a fixed \(\beta\), modulo constants and equality on exterior spectators, the entire algebra of local gauge-invariant polynomials is represented linearly by polynomials in the kernel of the Taylor tests. Even the unit has a representative there if constants must be kept. Indeed take any \(F\) with zero jets through \(d\) and positive product Haar mean, for instance a sufficiently large positive power of a plaquette cost for a nontrivial group. Subtract \(\beta B_{d,1}(F)\) and divide by the mean. This last representative depends on \(\beta\). It follows also that at a fixed \(\beta\) any specified classical jets attainable by a gauge-invariant polynomial can be attained by a polynomial that gives zero with all separated spectators. To do this subtract from that polynomial its representative with vanishing classical jets, including the constant just dealt with.
+
+Second, in a reflection-positive Wilson reconstruction, whenever the enlarged stencil is strictly in the positive half, (588) holds as an identity of state vectors. Pair with an arbitrary reflected test in the negative half or just reflect the difference itself to see it has norm zero. With additional factors on the original side disjoint from the enlarged stencil, use the same argument with them as spectators. This explains why positivity of the Hilbert norm does not rescue an estimate based only on the classical jets.
+
+
+
+### An example inside the actual class of slot polynomials
+
+**PROVED here.** Suppose the representation of \(G\) in Theorem 63 is complex irreducible. Use an incident positive edge \(e=(x,i)\) of a plaquette \(p\). Orient and base the face so that it starts by traversing \(e\) positively, using the inverse face if necessary. Write
+\[
+    X_{p,e}=\operatorname{proj}_{\mathfrak g}
+                  \big((U_{p,e}-U_{p,e}^*)/2\big),\qquad
+    S_e=\sum_{r\ni e} X_{r,e} .
+\]
+The projection uses the real Frobenius metric. The normalized inner product on colors is that of Theorem 63. Use \(Z_e(j)\)'s transport convention in (589), now denoting the shifted, transported \(X_{p,e}\) by \(X_{p,e}(j)\). Then
+\[
+ \begin{split}
+   B_{p,d}&=-\frac1{d_G}
+          S_e\cdot\sum_{j=0}^{d+1}(-1)^j{d+1\choose j} X_{p,e}(j),\\
+         \beta B_{p,d}&\ \simeq\ {\cal A}_p-1 .                             \tag{590}
+ \end{split}
+\]
+Here \(\simeq\) is the exterior expectation identity in (588). The function on the first line is a **quadratic in transported curvature slots**, regardless of \(d\). To verify (590), differentiation of the normalized real trace gives \(\nabla_e{\cal A}_p=X_{p,e}\) and \(\nabla_e{\cal A}=S_e\). Indeed the Hermitian part pairs to zero with a skew-Hermitian matrix in the real trace. The Hermitian matrix \(\sum_a T_a^2\) commutes with the representation by invariance of the metric. Its eigenspaces are invariant, so it is scalar, and its normalized trace is \(-d_G\). Hence
+\[
+                 \Delta_e {\cal A}_p=d_G(1-{\cal A}_p).
+\]
+Apply (589) with only this \(e\) differentiated, using \(-X_{p,e}/d_G\). In particular at nonzero \(\beta\) the right side of (590) is represented even in **uncentered** expectations.
+
+For a site \(z\) use the signed-permutation average of these choices for its incident plaquettes, with
+\[
+        B^\circ_d(z)=\tfrac14\sum_{p\ni z} B_{p,d},
+   \qquad {\cal A}^\circ(z)=\tfrac14\sum_{p\ni z}{\cal A}_p,
+       \qquad \beta B^\circ_d\simeq {\cal A}^\circ-6 .                     \tag{591}
+\]
+In this notation the summands on the left can include the average over choices for that plaquette relative to \(z\). Equivalently average the entire first expression under signed permutations about \(z\). Every term of the dot product can be put in the frame at \(z\) by a common additional path, which leaves the value unchanged. If the edge direction is reversed in making a signed copy, just use the pulled-back polynomial. There are four vertices per face and six orientations per site in the sum over the whole lattice. This accounts for the coefficients.
+
+**CITED and CHECKED by this reader.** Compare the unrefereed October files `YM/Gauge/Colors` 64–75, 96–106, 114–122, 172–177 and `YM/RG/PathActions` 37–62. These are the normalization, projection, adjoint action, curvature and `Slot.eval` used here. `YM/Work/G06/TurnSlot` 24–78, 85–104 gives exactly the conversion of any oriented corner to a signed slot, with the required fixed path. `YM/Bid/Source` 39–56, 62–74 gives `lows`, `pop`, `Credit`, G07 and the `Learns` specification. See also `YM/Next/FOUNDATIONS/Primary` 96–107, `YM/Push/RELAY_MARK/Portfolio` 22–46, 51–58, 65–69, 92–105, `YM/Push/RELAY_MARK/Assembly` 5–17, 27–41, `YM/Push/RELAY_MARK/Micro` 25–33. The latter requirements distinguish an identity with all exterior tests **at all nonzero couplings for a fixed function** from realizing and calibrating a whole family.
+
+**PROVED from the definitions.** At degree four take any sound section with `pop`. One can add an arbitrary real multiple of (591)'s \(B^\circ_d\), \(d\ge4\), to its \(V_*\), retaining those two properties. Indeed project a label to its quadratic part, average it over signed permutations and take the coefficient of \(Q_*\) by the argument of (551). Multiply the addition by that linear functional. This kills the unit and respects signed symmetries and reality. The sum is still gauge invariant, and has the required jets since the addition vanishes on those tests. Enlarge the stencil to a signed box containing the old stencil and the new paths. The slot representation gives degree at least two in every added monomial. Every frame element at this horizon has grade in number of factors at most two. Take the union of the slot lists and sum the polynomials, or use the construction of `columns` cited above. Thus the lower power requirements are preserved. The G07 credit conclusion then applies for every fixed budget order and power, with constants allowed to depend on the section.
+
+There is an independent pointwise obstruction for this same `pop` requirement. In defining \(SU(2)\), on any configuration of central links all slots vanish. Thus **every** such section, its linear combinations and any terminal repricing, takes the same value on all of those configurations. The Wilson scalar \({\cal A}^\circ\) does not. Flip one incident edge from \(1\) to \(-1\) starting on the all-one configuration. Each face using the edge now costs two. At finite \(\beta\), continuity and full Haar support also exclude almost-sure equality up to a nonzero multiplier and a constant. Compare `YM/PertExtension/BareWords` 65–88 for the exact repricing identity. The agreement in (590) avoids this obstruction by integration.
+
+**ARGUED.** The new sections here need not admit a selected history or satisfy the remaining calibration and rank conditions. In particular (590) does not give a `Micro` identity for the difference with an arbitrary *fixed*, coupling-independent coefficient. Nor may one change the section in the October theorem and import its estimates unchanged.
+
+
+#### Size of the invisible signal
+
+**PROVED given the same unrefereed SA inputs.** For defining \(SU(2)\), let \(D^\circ_\nu(n)\) denote the covariance using the two site sums of \(B^\circ_d\) with \(f_i(z/n)\) as in (524). Keep \(d\) fixed, however large. Then
+\[
+ \begin{array}{ll}
+       \displaystyle
+       \beta^2 D^\circ_\nu(n)
+           = \frac{B_f}{\log^2(M_\beta/n)}(1+o(1))&
+                   (1\ll n\ll M_\beta), \\[4pt]
+       \displaystyle
+       \liminf_{\beta\to\infty}\inf_\nu
+               \beta^2 D^\circ_\nu(\rho M_\beta)>0&
+                   (\rho>0\ \text{fixed sufficiently small}).
+ \end{array}                                                               \tag{592}
+\]
+The double inequalities on the first line mean both ratios tend to zero in the small-to-large direction. States and scale are as in Theorem 62. The second assertion holds also on the periodic tori of side \(2L^m M_\beta\) of that theorem's first passage, \(m\ge1\), with a lower bound uniform in \(m\). In particular this is an obstruction to **any** fixed positive power of mesh saving from Taylor vanishing and the minimum degree in slots alone, even for a fixed quadratic, a signed scalar and fixed physical separation. Here the mesh is \(1/M_\beta\). The factor \(\beta^2\) grows only as its squared logarithm.
+
+**PROVED.** The enlarged stencils at the two smears have disjoint dependence for large \(n\). After applying (591), \(\beta^2D^\circ\) is the raw covariance with face weight
+\[
+                         b_{p,i}=\tfrac14\sum_{z\in p} f_i(z/n).
+\]
+At \(x_p/n\) this differs from \(f_i(x_p/n)\) by \(O(n^{-2})\), by second derivatives and cancellation of the first derivatives. In coordinates scaled by \(n\), correct \(f_i\) at each such point by a tent function of radius \(1/(6n)\) and the required signed height, and take the positive part. The centers are at least \(1/(2n)\) apart. Thus the result has exactly the prescribed samples, differs uniformly by \(O(n^{-2})\), has a uniformly bounded Lipschitz constant, and has support in an \(O(1/n)\) enlargement of the original support. Indeed the disjoint tent correction has Lipschitz constant \(O(1/n)\), also across its boundaries by restriction to straight segments. The positive part preserves the samples. These tests have the same fixed shape margin as used in the proof of (528), decreasing the shape parameter if needed. After both rescalings the eighth-kernel integral changes by \(o(1)\) by uniform convergence on bounded sets separated by a fixed positive distance in the scaled coordinates.
+
+Use the proofs of (528)–(529) on these actual bump pairs, and below (529) use (531) with the same Riemann sums. For the periodic tori use `FourPointFunctionDefs` 67–75, 77–95 with `SeparatedBumpPairs` 13–31 and the torus clause as at (528). At sufficiently small fixed \(\rho\), the depth test holds eventually independently of \(m\), and one common positive constant follows already from the intervals for field, coupling and relative error. The common ball for lifting can be chosen strictly inside a quarter period. Any allowed such lift gives the same kernel, since all displacements of support points in one small lifted patch are strictly less than half a period and are then the unique shortest representatives. This proves (592).
+
+**PROVED, application to (551).** For the three sections giving \(V_*, V_*+B^\circ_d,V_*-B^\circ_d\), take their unpriced two-smear covariances at \(n=\rho M_\beta\). The second difference is \(2D^\circ\), independent of any cross terms. Thus the diameter of the three numbers is at least \(D^\circ\), and on every such tail some discrepancy is at least \(c/\beta^2\). In particular even a uniform estimate comparing all these sections to one supposed universal value up to \(O(M_\beta^{-\epsilon})\) for fixed \(\epsilon>0\) fails. This argument neither computes the selected \(V_*\) covariance nor rules out a **relative** leading comparison at these scales.
+
+
+
+## Removing the moving coefficients from the stress test
+
+### Theorem 69. A single fixed polynomial for the sign criterion
+
+**PROVED under the October hypotheses of (26)–(27).** Use the **actual** degree-four section of that family. Use (546)'s variables and take
+\[
+    Q_{\mathrm D}(A)
+           =\sum_{j\ne 1}|A_{1j}|^2-\sum_{j\ne 2}|A_{2j}|^2,\qquad
+           V_{\mathrm D}=V(Q_{\mathrm D}) .                                \tag{593}
+\]
+This is one fixed real cylinder polynomial, independent of the cutoff, period, bare coupling, terminal maps and phase. It can depend on the group, representation and section. The sign criterion (27), including its converse and all moving separations in that criterion, works with
+\[
+                   W=\sum_z f(z/h_N)\, V_{\mathrm D}(z)                     \tag{594}
+\]
+in place of the calibrated sum. Use the physical representatives of the sites as there. The same statement holds with \(V_{\mathrm D}\) replaced by \(B_{d,k}(V_{\mathrm D})\) of (588) for **any fixed** \(d,k\), equivariantly constructed. Thus just one sign in unnormalized Wilson integrals suffices in the sense of (27). There are no factors from the time-zero partition sum, no division by a small matrix element, and no fitted coefficients of fields in (594).
+
+**CITED and CHECKED at source level.** Use the October sources in (26)–(27) and (549). In particular `YM/Euclid/Stress` 31–39, 57–70, `YM/Spec/Closed` 28–47 and `YM/Euclid/Null` 74–91, 115–147 give the degree four, tensor law, reality and signed and real descent to the quotient. `YM/Labels/Action` 78–100, `YM/Labels/Reference` 71–87 and `YM/Source/Construction` 74–98 identify those signed actions. Quotient here always means testing with **all** separated spectators.
+
+**PROVED.** On the reference space impose invariance under each coordinate sign flip, negation under interchange of 1 and 2, and invariance under interchange of the two remaining axes. These conditions project by averaging over the subgroup generated by the indicated transformations with weight the sign of the permutation on the pair \(1,2\). They kill the unit. Sign flips force every quadratic to be a sum of diagonal color quadratics in single \(A_{ij}\)'s. By the Lie ideal argument after (550) each is a multiple of the metric. Of the six coefficients the ones on \(\{1,2\}\) and on its complement must vanish, the two joining 1 to its complement must agree, and the two joining 2 to that complement must be their negatives. The common subspace is exactly the line of (593).
+
+The class \(X=J_{11}-J_{22}\) obeys those symmetries and is real. Lift it by any linear section, average as above and take the real part. The result still projects to \(X\). It is a real multiple \(b Q_{\mathrm D}\) with \(b\ne0\), by \(D_{\rm per}(0)>0\) after (26). Here and below a polynomial used as a token denotes its frame coordinates. The invertible operator preceding (550), now on the **whole** reference space, preserves the same line by its exact signed symmetries. Thus for all sufficiently fine cutoffs
+\[
+            h_N^{-4} O_{Np}(b Q_{\mathrm D})=z^{\mathrm D}_{Np} V_{\mathrm D}
+              \qquad (z^{\mathrm D}_{Np}\in\mathbb R\setminus\{0\}).         \tag{595}
+\]
+There is no constant. The Wilson means vanish identically by interchange of axes on the periodic cubes. The \(a^4\) at each point cancels \(h_N^4\). One can use this lift throughout the proof of Corollary 3, since its projection is \(X\). The finite readings for this lift differ from those for (594) by the **same positive** \((z^{\mathrm D}_{Np})^2\) at all four times. This reasoning compares the signs for the new lift and (594) exactly at each cutoff. A different lift in Corollary 3 could have different signs at individual cutoffs.
+
+For the replacement in (588), the Haar averages in the equivariant construction vanish at every stage by antisymmetry and invariance of product Haar, using common invariant stencils. For all sufficiently fine meshes the enlarged patches in the two sum factors are disjoint through the four times in (27). This follows from the positive physical margins, or directly from the constants in the support condition and \(t+4<P/2\). Each summand uses only one anchor in each of the two patches. Apply (588) to the ordered pair and use the common positive factor \(\beta^{2k}\). The result follows. With smaller margins allowed on the return arc, disjointness must be imposed for the enlarged stencil.
+
+**PROVED, another component.** The off-diagonal \(J_{12}\) also has such a fixed lift, with
+\[
+               Q_{\mathrm O}(A)=\sum_{j\notin\{1,2\}}
+                                          \langle A_{1j},A_{2j}\rangle .
+\]
+Indeed the sign character now changes sign on 1 and 2 only. This keeps just the bilinear pairings of \(A_{1j}\) with \(A_{2j}\). Permuting 1 and 2 enforces a symmetric bilinear form, then polarization and permutation of the remaining axes give the line asserted. The component is nonzero, since spatial rotation takes \(X\) to twice this component up to sign. The fixed smear is not required to be rotation symmetric for the positive-energy support conclusion, by strict positivity of the multiplier in (20). It follows that (594) works also with \(V(Q_{\mathrm O})\). In general one cannot cancel the two potentially different scalars in a **mixed** expression by this argument.
+
+
+#### What can be lost in the kernel on the actual tori
+
+**CITED and CHECKED by this reader.** `YM/Lattice/Scale` 39–41, 67–76, 99–124, `YM/Work/D01` 21–35, 65–71, 90–125, `YM/Push/RELAY_MARK/Dollar` 21–29, 53–81, 96–105, 117–165 and `YM/Push/RELAY_MARK/Budget` 23–35. By the cited bound on the inverse terminal map its norm on the unit ball is eventually at most \(e^{\epsilon\log h_N}\) for **every** \(\epsilon>0\), uniformly in \(p\). The inverse threshold is at most the square root of a fixed positive affine function of \(\log h_N\), by the formula in `warm`. At a fixed horizon \(r\), scaling the coordinates back costs at most the inverse threshold to the power \(r\). Also \(\beta/\log h_N\) tends uniformly to a positive constant by `HierarchyBridge` 17–25, `PublicWilson` 20–46 on this witness.
+
+**PROVED.** In particular \( |z^{\mathrm D}_{Np}|,\ |z_{Np}|\le h_N^{o(1)}\) as upper bounds. There is no inverse estimate in this inference. Write \(D_B(t)\) for (28) using just (594) with \(B=B_{d,k}(V_{\mathrm D})\). For every fixed nonnegative integer \(t\) there are \(c_t>0\) and a tail of refined periods such that at each of those periods, on all sufficiently fine meshes depending on the period,
+\[
+     (\beta^k z^{\mathrm D}_{Np})^2 D_B(t)\ \ge c_t,\qquad
+      D_B(t)\ \ge h_N^{-\epsilon}
+             \quad\text{eventually for every fixed }\epsilon>0 .           \tag{596}
+\]
+Indeed the leftmost quantity has iterated limit \(D_{\rm per}(t)>0\) by (20), (26) and (595). Use the subpower bound with strictly smaller exponent than needed in the second assertion. One fixed \(B\) works simultaneously for every \(t\), with thresholds depending on \(t\). Thus in this example of a general polynomial, even on the actual Wilson sequence entering the full hierarchy, there is no automatic power suppression of a vanishing Taylor remainder at a fixed physical scale. The statement for the quadratic in slots in (592) has separate hypotheses and a different class of tori.
+
+More generally, at each fixed degree \(r\), write \(V_i\) for the finite list of section polynomials of the basis vectors and \(c_i(N,p)\) for the coefficients of the scaled-back terminal inverse on a bounded reference vector. Every \(|c_i|\) is at most \(h_N^{o(1)}\). For an arbitrary chosen \(d,k\) replace the whole degree by the fixed list \(B_{d,k}(V_i)\), with coefficients
+\[
+                            h_N^r\beta^k c_i(N,p).
+\]
+Restore the explicit constant from (588) if using raw moments. All separated joint smeared moments eventually agree exactly, since the support of a fixed separated test has a positive minimum distance, and the enlarged lattice stencils are fixed. The equality first holds for each tuple of sites. It passes through the finite sums and gives the same limits. Connected readings of order at least two need no restoration. This is a way of representing the separated data **given** the original family. No assertion of `Makes` for the new list, or of a universal replacement independent of the choice of section, follows.
+
+**ARGUED.** The key distinction for the mass gap is that a Taylor test can miss even the observables whose correlations would settle the gap. For the converse direction there is a simplification. Under the cited October hypotheses one need not know which coefficients of a large basis could combine to make the translation stress for (27). One needs a bound for a single classical label (593) through its actual section, or a bound uniform on the allowed stencils. Even the latter arithmetic can be done without a choice of section by taking the Hermitian matrix of (27) on a finite polynomial basis of a given stencil and degree with the indicated signed symmetry. Negative semidefiniteness suffices if these bounds on support and degree include the actual polynomial. For example it would suffice to have this for arbitrarily large bounds on both with common \(q\) in the order of Corollary 3. Necessity of such a matrix bound has not been shown.
+

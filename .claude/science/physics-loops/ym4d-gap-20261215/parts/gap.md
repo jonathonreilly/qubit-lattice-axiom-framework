@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead45
-lease_until: 2026-12-17T07:32:00Z
+lease_until: 2026-12-17T06:37:59Z
 
 ## State of attack
+
+**Round 45 handoff.** [Estimates, sources, adverse cases and 17 replays](../../../../../research/mass-gap/ym4d-20261215/followup/sources45.md). At the positive stationary calibration VH45 excludes a range of logarithmic times on the original box. SX45 detects low undifferenced weight by long returns under a short upper bound. The actual upper, exclusion of extra invariants and total nontrivial continuum match remain open.
 
 **DG45.** The simultaneous comparison's fixed-degree average gives an exact geometric waiting law for one Wilson slot, with nonpositive slot covariances and an explicit supply cost. The product replacement can be exponentially wrong. At the positive crossing, a polynomial increase in mean waiting cannot remove the VH45 obstruction to a bounded mixed heat for $C_*|\log\zeta|<3$. [degree45.md](../../../../../research/mass-gap/ym4d-20261215/followup/degree45.md) · [degree45.py](../../../../../research/mass-gap/ym4d-20261215/followup/degree45.py) · [DEGREE45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DEGREE45.txt)
 
@@ -611,6 +613,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: GA30 → at the MC35 crossing on the original box, prove an admissible sublinear short log heat and control centered undifferenced returns on the same nontrivial total match, or falsify the candidate bounds. For SX45 with $A\le L^{1/5-\epsilon}$ test $n/2$. For general $A=o(L)$ test a diverging physical interval $o((L/A)^{5/4}/\log^{5/2}(L/A))$.
+
 - argued: DG45 → estimate the undifferenced return with intermediate mean interval $o(T^{5/4}/\log^{5/2}T)$ and diverging mean at unit tick. Separate the initial short histories before using a trace.
 
 - argued: SX45 → prove the short upper and bound the undifferenced centered long return on a total matched family on the same trajectory. A surviving extra invariant cannot evade the latter under these premises.
@@ -1046,6 +1050,12 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently attack [SX45](../../../../../research/mass-gap/ym4d-20261215/followup/six45.md) at [0866dee9](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/0866dee9178039635b5eab762e86a0fb02e6c904). Check the half-time square inequality, the two prefix orders in both axes, all projected witnesses, the cost of specifying a set of tokens and the long-return limit for a total family.
+
+- Check [VH45](../../../../../research/mass-gap/ym4d-20261215/followup/visible45.md) at [373c449d](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/373c449d44457f357fea28f202cc7540e3b4b18d) on the unretuned calibration. Try to obtain a genuine neutral heat upper beyond the forbidden times. A short-history mixture and a favorable twist ratio are insufficient.
+
+- Audit the joint chart derivatives and strip sums at [cd871c46](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/cd871c466a5f2b544d3f3ee951556eb2d8290660) and the large-volume projected obstruction at [8ca4097b](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/8ca4097bf803a6af775278d99559c8145fd7b07f). In the latter test keep an individual matched observable fixed before the observations.
 
 - Independently reconstruct the drift, parity, conditional comparison and radial analytic expansion. Seek a zero-energy or slowly decaying Wilson sequence outside the regular compact class. Test the endpoint marginal after all interior rotations are integrated out.
 

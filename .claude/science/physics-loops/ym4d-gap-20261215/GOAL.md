@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:24:11Z
+lease_until: 2026-12-17T15:33:52Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. Use the Hessian difference to cancel gauge directions even on an exceptional observation. Keep a sum of fourth powers, since a common binary sector breaks a test based only on separate small fields. Price the unabsorbed collective covariance next.
 
 17 December 2026 UTC. Attack the part common to all exterior predictors in PO52. Charge a collective comparison only at its actual tilt. Test the information fraction against DS52 and distinguish pressure, invisible sectors and the choice of matched field. Reverse if the residual price already equals a whole heat or the comparison passes a gapless signal.
 

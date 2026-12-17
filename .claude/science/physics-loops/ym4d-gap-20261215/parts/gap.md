@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:24:11Z
+lease_until: 2026-12-17T15:33:52Z
 
 ## State of attack
+
+**OS53.** Gauge rotations pay for a subset of large covariance directions on the actual tilted Wilson law. The cancellation uses the Hessian of the posterior likelihood and a fourth-power budget. A shared phase in a comparison system can defeat discarding every weakly observed star. The remaining directional covariance cost is open. [outside53.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside53.md) · [outside53.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside53.py) · [OUTSIDE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE53.txt)
 
 **Round 53.** [Prior evidence and failure tests](../prior/round53.md). After the local loss in PO52, compare lifting larger resamplings with controlling the full remaining information directly. Keep arbitrary late waits, the order of volume and mesh limits and the extra zero-energy sector explicit.
 
@@ -788,6 +790,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: OS53 (1)–(6) at the true private occurrence → bound the integrated directional response on the stars left after removal, including exceptional observations, at the CR52 charge and coefficient. A direction selected by the target can detect a phase shared by many individually weak stars.
 
 - open: price what is shared across exteriors of the tilted Wilson sum or bound the long-period heat by another mechanism. Test the strongest estimate on a massless signal with arbitrarily small weight.
 

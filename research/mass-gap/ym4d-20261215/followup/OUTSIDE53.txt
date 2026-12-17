@@ -1,0 +1,4 @@
+rational primitive and allowance verified on finite grid
+Gaussian signed identity 0.17449811, omit Hessian 0.22785376
+phase n=4 sum_r4=3.1748 excess/star=-3.02565
+phase n=4096 sum_r4=3251 excess/star=98.3503

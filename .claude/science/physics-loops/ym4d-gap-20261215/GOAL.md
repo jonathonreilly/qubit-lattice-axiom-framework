@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The common flux comparison now pays for weighted translations directly in the tilted Wilson kernel. A passing positive collision would force a larger area exponent. Try to contradict it after integrating the interior. Avoid inferring a gap from a twist ratio alone.
+
 17 December 2026 UTC. Averaging the raw transports allows the partition derivatives to sum before changing frames on the stated local inputs. This enlarges the window of adverse Wilson scalings. Test the derivative and return costs separately, including against changes of tree, and keep the crossing heat open.
 
 17 December 2026 UTC. [Round 45](prior/round45.md). At the original positive stationary crossing test whether many distant placements can be charged to one heat without losing control to their common history. Preserve the neutral and undifferenced tests. Reverse any proposed gain that also certifies a massless Bose comparison or mistakes a hidden invariant for a unique vacuum.

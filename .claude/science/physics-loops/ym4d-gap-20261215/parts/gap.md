@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**TH45.** At the stationary calibration, for growing $8\mid s$ through $\min(n,\beta_m^{1-\epsilon}\sqrt m)$, the auxiliary neutral heat excess at $s/4$ is at least $c_q(1+s/m)^{-3/4}z^{s/(4m)}$ on the stated premises. A common positive collision passing at $\sqrt\beta\le s\le C\beta$ would force single center twist ratios at most $\exp[-c\beta^a(n/s)^2]$ on all even $n\ge s\lceil\beta^b\rceil$ for fixed $0<a<b<1/3$. [theta45.md](../../../../../research/mass-gap/ym4d-20261215/followup/theta45.md) · [theta45.py](../../../../../research/mass-gap/ym4d-20261215/followup/theta45.py) · [THETA45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THETA45.txt)
+
 **MW45.** On the named local estimates a common family of averaged raw transports extends the exterior comparison to dyadic $r\le(\sqrt\beta)^{13/12-\delta}$ for fixed small $\delta>0$. It gives $\beta_m=o(m^{24/13+\epsilon})$ for every $\epsilon>0$ on the indicated stationary MC35 crossings. On the other EH44 premises $\log Z^0_{2u}(n)\ge c_\delta(n/u)^3$ through the same enlarged power for $n\ge K_\delta u$. No edge conclusion at the crossing. [matching45.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching45.md) · [matching45.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching45.py) · [MATCHING45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING45.txt)
 
 **Round 45.** [Starting evidence and decisive tests](../prior/round45.md). At the actual positive MC35 crossing, estimate ordinary neutral heat at logarithmic physical time or find low-energy local weight. In particular test whether conditional information can pay for a full array of differentiated placements, whether the rotating local comparisons extend, and which charged or invariant states evade the probes. Preserve the full complement and the nontrivial identification problem separately.
@@ -578,6 +580,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TH45 → Seek a lower bound on the marginal twist after eliminating the interior, or bound the ordinary neutral excess on the original box. The charged tower and the physical matching require separate tests.
 
 - argued: MW45 → Test the ordered Hessian and derivative powers and the raw common frame. Reduce the moving-prefix strip cost and the local multiplier substitution at the same time. Seek the neutral upper heat on the actual $\beta_m$ sequence.
 

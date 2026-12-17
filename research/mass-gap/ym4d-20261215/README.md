@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**OP39.** In a common transported frame, normalized four-dimensional averages of deterministic lists of local linear and cubic face products vanish in second norm for m^1.499 ≤ √β ≤ m^10. This includes coalescing faces and overlapping paths. The intended use is to cancel the terms of size m³/β in the physical-scale Ward test at the normalized crossing. No estimate on the full gap. [odd39.md](followup/odd39.md) · [odd39.py](followup/odd39.py) · [ODD39.txt](followup/ODD39.txt)
+
 **MX38 / R38.** A charged triangle with very unequal losses pays the smaller loss times exp(C(d_large/Γ) log(Γ/d_small)). An unequal-arm chain requires that amplification up to constants. Sources38 maps the 62 further statements to the transfer arguments, limitations and diagnostics. [mixed38](followup/mixed38.md) · [test](followup/mixed38.py) · [log](followup/MIXED38.txt) · [sources38](followup/sources38.md)
 
 **WD38.** For β≥10⁴n and x=βnΓ/b large, the actual seven first winding losses are at most CΓ exp(−c√x). Counting the constant first, the ninth loss is between (1−C/x)Γ and Γ. The straight winding deficit is between c n/β and C(n/β+1/x). Its sign record obeys one jump law up to C M exp(−c√x) variation at any M stationary observation times in b-step units. The source index covers all 62 further entries. [wind38](followup/wind38.md) · [test](followup/wind38.py) · [log](followup/WIND38.txt) · [INDEX38](followup/INDEX38.tsv)

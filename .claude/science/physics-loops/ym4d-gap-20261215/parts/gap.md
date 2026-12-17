@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead37
-lease_until: 2026-12-16T22:55:08Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
+lease_until: 2026-12-17T00:29:21Z
 
 ## State of attack
+
+**OP39.** In a common transported frame, normalized four-dimensional averages of deterministic lists of local linear and cubic face products vanish in second norm for m^1.499 ≤ √β ≤ m^10. This includes coalescing faces and overlapping paths. The intended use is to cancel the terms of size m³/β in the physical-scale Ward test at the normalized crossing. No estimate on the full gap. [odd39.md](../../../../../research/mass-gap/ym4d-20261215/followup/odd39.md) · [odd39.py](../../../../../research/mass-gap/ym4d-20261215/followup/odd39.py) · [ODD39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ODD39.txt)
 
 **MX38 / R38.** A charged triangle with very unequal losses pays the smaller loss times exp(C(d_large/Γ) log(Γ/d_small)). An unequal-arm chain requires that amplification up to constants. Sources38 maps the 62 further statements to the transfer arguments, limitations and diagnostics. [mixed38](../../../../../research/mass-gap/ym4d-20261215/followup/mixed38.md) · [test](../../../../../research/mass-gap/ym4d-20261215/followup/mixed38.py) · [log](../../../../../research/mass-gap/ym4d-20261215/followup/MIXED38.txt) · [sources38](../../../../../research/mass-gap/ym4d-20261215/followup/sources38.md)
 
@@ -432,6 +434,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: OP39 given CT34 and the stated Wilson inputs → reduce the order-m³/β residuals to local odd products, including the inner-frame derivative. Bound arbitrary annular smears and test the surviving scalar law on CE37 after all waits.
 
 - argued: MX38 (1), WD38 (1), SI38 and FD38 → test the signed differences or winding deficit on the calibrated sequence, alongside the physical neutral heat bound or paired information. Distinguish common from diffuse slow signals and prove the remaining local matching and vacuum statements. The 62-entry source review is recorded for reuse.
 

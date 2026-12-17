@@ -1,0 +1,2 @@
+frame residual 3.553e-15, omitted rotation 1.417, perturbations 0.005167 0.0005167
+residual, divergence, loop powers -9/10 -34/25 -581/1000

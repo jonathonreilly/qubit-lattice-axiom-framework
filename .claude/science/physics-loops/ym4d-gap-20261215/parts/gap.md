@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**ND54, PF54 and PX54.** A triangular divergence identity prices the true stationary loss at any wait. The Poincaré bound for one link now has exponential coefficient $J+12-2\sqrt{26}$ with $J$ unresolved spatial staples. When $J=4$ an additional temporal link saves another $10^{-4}$ in the exponent at a polynomial cost, below the sharp worst rate for the five-slice mixture class. A Gaussian chain shows why the accumulated effect of the other links is essential. [new54.md](../../../../../research/mass-gap/ym4d-20261215/followup/new54.md) · [prefix54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.md) · [prefixplus54.md](../../../../../research/mass-gap/ym4d-20261215/followup/prefixplus54.md) · [new54.py](../../../../../research/mass-gap/ym4d-20261215/followup/new54.py) · [NEW54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NEW54.txt) · [prefix54.py](../../../../../research/mass-gap/ym4d-20261215/followup/prefix54.py) · [PREFIX54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PREFIX54.txt)
+
 **RT54.** The positive convolution square root of the SU(2) kinetic density removes every crossing on a forest at unit mass, preserving the actual invariant pair and positivity. This avoids the exponential price of the Gaussian rank-one term. Higher powers need fresh conditional gauge averages. A cycle with the same kinetic density has a matched gap one but a vanishing held-label test. The coupled end weights and the fresh walk remain essential. [root54.md](../../../../../research/mass-gap/ym4d-20261215/followup/root54.md) · [root54.py](../../../../../research/mass-gap/ym4d-20261215/followup/root54.py) · [ROOT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROOT54.txt)
 
 **HD54 (6).** At $M=16p$ the full earlier excited heat $S(8p)\le5$ and the squared filter at $z=2/5$ at most seven suffice for the $1/44$ seed. This charges each spectral level at its own weight. The massless zero-momentum oscillator fails the budget at every allowed shift. ET54 (3) specifies cylinder support explicitly. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
@@ -822,6 +824,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Control the signed propagation in ND54 (2) on the actual slow sources, using the prefix laws of PF54 and PX54 or the costs before bounding them. Target (7) with one common constant on a total matched family.
+
+- argued: ND54 (1)–(8) and the local mixture estimates PF54 and PX54. The larger class has explicitly adverse fields. A strictly better upper on the Wilson prefix does not yet imply its propagated bound.
 
 - open: Lower-bound the true fresh walk loss in RT54 (5) on surviving low-momentum probes under the geometric physical clock of TN54. Quantify the loss from the conditional gauge update as well as the held walk, with the original Perron weight and total matching.
 

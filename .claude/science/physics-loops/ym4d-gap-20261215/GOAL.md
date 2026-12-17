@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TH46 and TC46 compare the all-flux pressure with ordinary neutral heat at the same short time. A small positive rate there would give a uniform neutral bound on all larger cubes. An upper at the stationary calibration remains open.
+
 17 December 2026 UTC. Use [ZR46](../../../../research/mass-gap/ym4d-20261215/followup/zero46.md) with the long log heat alone for the atom at zero. A spatially identical Markov sign with a polynomial jump rate fails the simultaneous jump test at fixed amplitude. Try to exclude slower and localized changes by a two-replica conditional bound.
 
 17 December 2026 UTC. Test arbitrarily late directions by TF46 with its measured overlap cost. For the randomized observations of EX46 the ordinary-field drift is the remaining term. An equal-rate conclusion would require a further comparison.

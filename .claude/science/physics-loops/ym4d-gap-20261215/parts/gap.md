@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**TH46 and TC46.** At the same coupling use even $4\le j\le s$, $s\le\beta^{2-\epsilon}$ and $\beta j/s\gg\log^4(2\beta)$ with diverging ratio. Log heat on the common positive closure sum costs at most $C[h_j(s)+e^{-c\beta j/s}]$ with ordinary neutral log heat $h$. Rotate first, subtract seven charge witnesses and power the entire positive remainder. For $j\le s/4$, small $X=C_1[h_j(s)+e^{-c\beta j/s}]\le1$ suffices for $r_n^j\le X$ and $h_b(n)\le\max(1,nj/(sb))^3 X^{b/j}$ at all even $n\ge s$, integral $b\ge j$, where $r_n$ is the neutral norm off the top. The heat upper at the crossing is open. [theta46.md](../../../../../research/mass-gap/ym4d-20261215/followup/theta46.md) · [theta46.py](../../../../../research/mass-gap/ym4d-20261215/followup/theta46.py) · [THETA46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THETA46.txt) · [thcritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/thcritic46.md) · [thcritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/thcritic46.py) · [THCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THCRITIC46.txt)
+
 **ZR46.** If $D=1+\log Z_{n/2}=o(L)$ and $S=L/D$, every diverging physical delay $B=o(S^2/\log^3(2S))$ detects the full limiting zero mass on each matched bounded local reading. This includes the half-side delay for $D=o(\sqrt L/\log^{3/2}L)$. A spatially identical telegraph bit of energy $L^{-2}$ fails a stronger simultaneous-change bound. An unseen factor can still escape. [zero46.md](../../../../../research/mass-gap/ym4d-20261215/followup/zero46.md) · [zero46.py](../../../../../research/mass-gap/ym4d-20261215/followup/zero46.py) · [ZERO46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ZERO46.txt)
 
 **TF46.** On the true stationary pair at any wait, the exterior-conditioned sum of the largest $r$ gradient eigenvalues is bounded by the actual squared norm loss $d$ times $C\beta(\sqrt{rR}+R)$ after averaging, with an explicit loss-weighted logarithmic tail $R$. The calibrated signal has both absolute and relative estimates. A lower bound to force loss remains open. [tensor46.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.md) · [tensor46.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.py) · [TENSOR46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR46.txt)
@@ -620,6 +622,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TH46 and TC46 → test one small ordinary neutral heat or its independent swap deficit on a short auxiliary circle, with $\beta j/s$ paying the twist error. Check the thin-aspect argument, four pressure secants and sector normalization separately. Neither the required upper nor exclusion of extra sectors has been shown.
 
 - argued: ZR46 → bound the conditional excess in (7) at $j=\lceil\log S\rceil$ and $\lambda=S^{-2+\eta}$, $0<\eta<2$ fixed, or exhibit persistent centered weight. Test the full measured family before claiming simplicity.
 

@@ -1,0 +1,4 @@
+Fourier and independently randomized endpoints, neutral swap = 6817/9409
+Quadratic absorption, period cases = 20955 107732
+Spherical maximum on grid, time average limit = 0.19025458 0.94905887
+Massive, massless, hidden slow, static controls passed

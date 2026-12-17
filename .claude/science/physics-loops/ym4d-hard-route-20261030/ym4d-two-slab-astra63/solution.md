@@ -70,7 +70,7 @@ including for the corresponding raw readings. Here \(I\) is Shannon mutual infor
 \]
 **PROVED implication.** The integrand is the squared Hellinger distance for shifting one of two opposite raw slices. The [single-shape argument (218)–(223)](#integral) and [integer constraint (285)–(294)](#integer) show sufficiency under the stated pressure bound. Other routes are available.
 
-* [Wilson window comparison (2)](#window), [thermal criterion (186)–(202)](#rank) and [polynomial aspect ratio (245)–(252)](#polynomial). A bounded number of thermally significant states at sufficiently large spatial aspect suffices. These transfer arguments require no effective action.
+* [Wilson window comparison (2)](#window), [thermal criterion (186)–(202)](#rank) and [polynomial aspect ratio (245)–(252)](#polynomial), with [the explicit bound (1210)–(1229)](#cubic-aspect). A bounded number of thermally significant states at sufficiently large spatial aspect suffices. These transfer arguments require no effective action.
 * [A single family of measurements (305)–(312)](#one-shape) on \((r,4r,2r,2r)\), [three dyadic shapes (207)–(217)](#dyadic) and [(287)](#integer), [one fixed aspect (257)](#fixed-aspect), [a rate criterion (258)–(264)](#rate) or [several ordinary tests on equal cubes in one interval (300)](#interval). These are sufficient conditions. None has been verified for the actual theory.
 * [Three relative-shift tests at growing aspect (331)–(337)](#growing-aspects). Even overlaps tending to zero at certain power rates suffice. Under the thermal criterion, the [diagonal transfer proof (338)–(342)](#all-translations) gives exponential forgetting of **every** mesh shift on cubes and up to a small exponential spatial size.
 * [Thermal information density (343)–(347)](#thermal-density), [infinite-volume gap from a pressure rate (348)–(354)](#pressure-gap) and [fixed transverse torus estimate (355)](#rational-pressure). The density result takes the spatial limit first. Its positive exponential rate is an unproved input for (348) to give a positive gap.
@@ -20894,4 +20894,240 @@ Remove any finite sublist of \(H\) outside \(P\) by the same Haar-equivalence ar
 One may drop the outgoing \(x\) links of the current cell from \(W\) and those of the earlier cells at \(x=0\) from \(\mathcal P\) in this formula, by the independence of \(V\) from \(L,H\). Here \(H\) has two spatial directions besides time. Equation (1208) does not remove an **infinite** set from \(H\), such as the part with bounded time and unbounded transverse coordinates. Nor does it move the plane through a positive gap in \(x\).
 
 **ARGUED remaining difficulty.** A positive residual would therefore require the same conditional prediction both from (1207), which can use just a sparse time list on one spatial side, and from arbitrarily remote portions of the one perpendicular plane in (1209). We would need to show that this prediction already equals the one from \(\mathcal P\) alone. Triviality of the unconditioned exterior tail in a translation-ergodic state does not justify exchanging intersection with adjoining this entire infinite past. I have no such exchange here.
+
+
+<a id="cubic-aspect"></a>
+
+## An explicit aspect threshold for the one-box test
+
+**PROVED.** In (186) one may use the following requirement, with an absolute constant \(C\) sufficiently large. Write \(k=L/t\) and \(G_H=\log(e+\log H)\), \(H\ge1\).
+\[
+ \boxed{\displaystyle
+             k\ge C H^3 G_H .}          \tag{1210}
+\]
+This holds already on the fine lattice with \(t\ge4\). No pressure assumption is needed for this test on the Wilson transfer.
+
+**PROVED consequence under the common-top and observation hypotheses of (200).** With \(i(k),o(k)\) as in (206), at a sufficiently large single integer aspect \(k\) either of
+\[
+ i(k)\le \frac{\log k-\log G_k}{3}-C',
+        \qquad
+ o(k)\ge C'\left(\frac{G_k}{k}\right)^{1/6}                       \tag{1211}
+\]
+suffices, for an absolute sufficiently large \(C'\). Indeed the transfer to raw slices in (200), (206) gives \(H\le \exp(i(k)+3)\) or \(H\le C''/o(k)^2\), with \(L=krd_N\) at a chosen fixed \(r\) and sufficiently large cutoffs. Here \(G_H\le G_k\) when \(H\le k\), so (1210) gives the implication. Both inputs are unproved. These thresholds refer to comparison to a product.
+
+**PROVED method.** In (245) the Newton polynomial for going to a wider box calls for time lengths up to \((M+1)s\) when keeping \(M\) states. Here the range of times in that step will be \([s,(K+2)s]\) for an **absolute** \(K\). To do this we estimate a count to less than one state and a sum to exponentially small absolute error. They use different polynomials. In particular this will work on the integer lattice, even for enlargements to odd spatial lengths.
+
+### Two functions of the thermal weight
+
+**PROVED.** Fix three numbers \(1<c_m<c_h<c_n<2\). These subscripts mean mass, intermediate threshold and number. We give the estimates with some \(\eta>0\) small. Choose a sufficiently large fixed integer \(K\), then a sufficiently small fixed \(\alpha>0\). For \(U\) sufficiently large, \(U\le n\le 2U\) with \(n\) real, \(0\le x\le1\), put \(a=\alpha U\), \(z=x^{1/n}\), and
+\[
+    Q_c(x)=z^{Kn}\sum_{j=0}^{\lfloor Kc a\rfloor}
+             \frac{(Kn)(Kn+1)\cdots(Kn+j-1)}{j!}(1-z)^j .
+                                                                    \tag{1212}
+\]
+At \(j=0\) the coefficient is one. Write \(Q_n^*=Q_{c_n}\), \(Q_m^*=Q_{c_m}\). Both functions have values in \([0,1]\), by summing the full binomial series for \(z>0\), with value zero for the truncated functions at \(z=0\). The series follows also by successive differentiation of \((1-u)^{-Kn}\) at \(u=0\). The estimates we use are
+\[
+\begin{array}{rlrl}
+ Q_n^*(x)&\le e^{(1-\eta)a}\sqrt x,
+   & 1-Q_n^*(x)&\le e^{-\eta a}\quad(x\ge e^{-c_h a}),\\
+ x(1-Q_m^*(x))&\le e^{-(1+\eta)a},
+   & Q_m^*(x)&\le e^{-\eta a}\quad(x\le e^{-c_h a}).
+\end{array}                                                        \tag{1213}
+\]
+Each of \(Q_n^*(x), x(1-Q_m^*(x))\) is a linear combination of powers \(x^p\) with \(p\in[1,K+2]\) and \(p\in\mathbb Z+\{j/n:j\in\mathbb Z_{\ge0}\}\), of total absolute coefficient sum at most \(e^{U/10}\). The same is true of \(Q_m^*\).
+
+For the proof let \(E=-\log x\) and first suppose \(x>0\). For \(0<\rho<1\) use the full series at \(\rho(1-z)\) to get
+\[
+ Q_c(x)\le \rho^{-Kca}
+       \left(\frac z{1-\rho+\rho z}\right)^{Kn}
+    \le \exp\big(-Kca\log\rho-K(1-\rho)E\big).
+\]
+The last inequality uses weighted arithmetic-geometric means. Take \(\rho=1-b/K\), \(1/2<b<1/c_n\). Since \(-K\log(1-b/K)\to b\), this proves the first and last estimates of (1213) with strict margins. For \(E\le c_h a\) take \(\rho=1+b'/K\), \(1/c_m<b'<1\). Then \(\rho(1-z)<1\) for small \(\alpha\), and using the complementary series gives
+\[
+ 1-Q_c(x)\le \rho^{-Kca}
+       \left(1-\frac{b'}K(e^{E/n}-1)\right)^{-Kn}
+      \le \exp\big(-Kca\log\rho+(b'+\epsilon)E\big).
+\]
+Here \(\epsilon>0\) may be taken as small as desired by decreasing \(\alpha\) since \(E/n\le c_h\alpha\). Use \(K\log(1+b'/K)\to b'\) and the strict inequalities \(c_h<c_n,\ b'c_m>1,\ b'<1\). This gives the two other estimates on this range. At \(E>c_h a\) the mass bound is immediate from \(x\le e^{-c_h a}\). The case \(x=0\) follows by continuity.
+
+Finally \(\lfloor Kca\rfloor/n\le Kc\alpha\le1\). Expansion of \((1-z)^j\) costs \(2^j\) in coefficient sum. For \(j>0\) its term including the binomial coefficient therefore costs at most \((C_K U/j)^j\) by \(j!\ge(j/e)^j\). The log of the total, including a possible extra unit term, is at most \(C_K\alpha U\log(C_K/\alpha)+O_K(\log(2U))\). This proves the coefficient claim by the indicated order of choices. \(\square\)
+
+### Enlarging the box with \(B\) absolute
+
+**PROVED.** Use \(M=\lceil 4H\rceil\), \(D=M+1\), and take a fixed integer \(B\), a multiple of four sufficiently large in terms of the filter constants, in particular \(B>2(K+2)\) and \(B\alpha/4>2\). Retain \(A_s,h_s\) from (188), (246), and call the leading-normalized tail at \(s\)
+\[
+              T_s(\boldsymbol w)
+               =\sum_{j\ge M}(\lambda_j/\lambda_0)^s .
+\]
+Use the following pair of estimates on \([s,Bs]^3\), in fine units.
+\[
+          T_s\le e^{-\alpha U},\qquad
+          h_s(2y;w,w')\le e^{-U}\quad(2y\ge 2s).                 \tag{1214}
+\]
+As in (246), the second estimate is for an even specified transverse length, and we allow any choice of this axis. Suppose \(U\ge C_0 M\), \(s\ge C_0 M U\), with \(C_0\) a sufficiently large absolute constant. Then the pair extends to \([s,(7/4)Bs]^3\), with
+\[
+          T_s\le e^{-\alpha U},\qquad h_s\le e^{-U+C_1 M}        \tag{1215}
+\]
+and the same length convention. The absolute \(C_1\) is independent of \(C_0\).
+
+Induct again on the number of long sides, those exceeding \(Bs\). In the previous stage suppose the bound for \(h_s\) is \(e^{-U+C_2 M}\), initially \(C_2=0\). There will be only three increments by an absolute constant. In any direction with transverse lengths satisfying that stage, \(A_s\le M+1\). At powers \(z\ge Bs/4\) the tail is at most \(e^{-2U}\), by the power inequality. The first extension in the proof of (248) therefore gives
+\[
+                  h_s\le e^{-U+(C_2+C_3)M}.                      \tag{1216}
+\]
+For clarity, in a long shifted direction \(2y\) use the ordinary \(2y\) and signed \(y\) powers with the common normalization from (198), sampling \(y\) in \([Bs/4,Bs/2]\). The first \(M\) terms in each suffice up to \(e^{-2U}\). The coefficient bound for (192) here is \(e^{C M}\) since \(\theta\le C M\) with the spacing used after (249). In a long spectator use (247), also of cost \(e^{C M}\), with the ordinary tail at \(Bs/2\). On the starting intervals the normalized differences are bounded by \(2(M+1)e^{-U+C_2 M}\). The normalizations and the lower bound one on the ordinary sum are exactly as in that extension. This works even out to \(2Bs\) for the chosen long side, with the other two in the desired enlarged range. Taking \(C_0\) large keeps (1216) below \(e^{-3U/4}\) at all steps.
+
+
+**PROVED, comparison of weighted lists.** Choose a side \(v>Bs\) for the tail extension. Keep \(w,w'\) fixed as above. Write \(b_0\) for the top eigenvalue in direction \(v\) with transverse sides \(s,w,w'\), and omit the two spectators from the traces. For integers \(Bs/2\le v\le 2Bs\), form a list, with a second list when \(v\) is even,
+\[
+     x_i=\frac{\lambda_i(v,w,w')^s}{4M b_0^v},
+         \qquad y_i=\frac{\lambda_i(v/2,w,w')^{2s}}{4M b_0^v}.   \tag{1217}
+\]
+These are time-transfer eigenvalues. Since the \(v\)-direction satisfies the preceding stage,
+\[
+            (4M)^{-1}\le \sum_i x_i\le (M+1)/(4M).
+\]
+For even \(v\) and \(1\le p\le K+2\) with \(ps\) integral,
+\[
+      \sum_i y_i^p\le2\sum_i x_i^p,\qquad
+      \left|\sum_i x_i^p-\sum_i y_i^p\right|\le e^{-U/2}.         \tag{1218}
+\]
+Indeed use \(Y(ps,v)=Y(v/2,2ps)\) between \(Z(ps,v)\) and \(Z(2ps,v/2)\) as in (250), now dividing all three by \((4M b_0^v)^p\). The discrepancy from the first is at most \(2(h_s(v)\sum_i x_i)^p\) by the power inequality and (1216) or the preceding stage. The discrepancy from the second, relative to that second sum, is at most
+\(2((M+1)e^{-3U/4})^{v/(2s)}\) since \(2s\le2ps\le Bs\). These estimates imply (1218). In particular the entries of both lists are in \([0,1]\), and
+\[
+                          \sum_{i\ge M}\sqrt{y_i}\le e^{-a}       \tag{1219}
+\]
+by the preceding stage at length \(v/2\), since \(y_0\le1\) and \(a=\alpha U\).
+
+Take \(\Delta=\lfloor s/U\rfloor\), \(n=s/\Delta\in[U,2U]\), ensuring that every power in (1212), (1213) has integral \(ps\). Consider
+\[
+                F(v)=\sum_i Q_n^*(x_i),\qquad
+                J(v)=\sum_i x_i(1-Q_m^*(x_i)).
+\]
+At the even \(v\)'s just considered, replacing \(x\) by \(y\) costs at most \(e^{-2U/5}\) in either sum. Apply (1213) on the first \(M\) entries, then (1219) on the tail, bounding \(\sum_{i\ge M}y_i\) by \(e^{-2a}\). We get, decreasing \(\eta\) if needed,
+\[
+            0\le F(v)\le M+2e^{-\eta a},\qquad
+            0\le J(v)\le (M+2)e^{-(1+\eta)a}.                    \tag{1220}
+\]
+In this calculation the choice of \(\alpha\) ensures \((1+\eta)\alpha<2/5\).
+
+**PROVED, interpolation to odd lengths while keeping count precision.** Both functions are analytic on \({\rm Re}\,v>s\), with modulus at most \(e^{U/10}\). In fact a power sum in their formulas extends there by
+\[
+                  \frac{Z(ps,v,w,w')}{(4M)^p b_0^{pv}}.
+\]
+The bases in the \(v\) direction after division by \(b_0^p\) are at most one by the ordinary power inequality followed by large \(v\) roots. Their absolute sum at power \(s\) is at most \(M+1\) by the preceding stage since \(ps\le Bs\). Use (1212) and the coefficient bound. At integers these analytic expressions agree with the indicated sums.
+
+Let \(v_*\) be odd, \(Bs<v_*\le (7/4)Bs\), and take \(j=\lceil U\rceil\). Choose an even integer \(h\) between \(C_4 M\) and \(2 C_4 M\), with \(C_4\) sufficiently large and fixed. Around \(v_*-1\) use the even nodes of offsets
+\[
+                    0,\quad\pm h,\quad \pm2ih\quad (1\le i\le j).
+\]
+They fit the interval in (1220) for large \(C_0\). The sum of absolute Lagrange coefficients for evaluation at offset one is at most \(1+C/h\) with **no** dependence on \(j\). To check it, scale the nodes by \(2h\), and put \(u=1/(2h)\). The central coefficient has modulus at most one by pairing. On the integer nodes alone, the coefficient at \(i\ne0\) has modulus at most
+\[
+           \frac{u}{|i|-u}
+                \frac{(j!)^2}{(j+|i|)!(j-|i|)!}
+                  \le C u/|i|
+\]
+by the product formula. The added two nodes multiply this by \(|(u^2-1/4)/(i^2-1/4)|\le C/i^2\). The coefficients at \(1/2,-1/2\) are \(O(u)\) since
+\(\prod_{i=1}^j(1-1/(4i^2))\) is bounded away from zero, by summability of its log losses. This proves the bound. The extra pair avoids a growing harmonic sum.
+
+On disks of radius \(Bs/8\) about the real interpolation interval the analytic bounds apply. By Cauchy's estimate and the real interpolation remainder, the error for each function is at most
+\[
+       e^{U/10}\left(\frac{8(2jh+1)}{Bs}\right)^{2j+3}\le e^{-U}
+\]
+by increasing \(C_0\) after \(C_4\). Thus at **all** the required new lengths
+\[
+              F(v)\le M+1/3,\qquad
+              J(v)\le C(M+2)e^{-(1+\eta)a}.                      \tag{1221}
+\]
+By (1213) there can be at most \(M\) entries \(x_i\ge e^{-c_h a}\), since \((M+1)(1-e^{-\eta a})>M+1/3\). On the subsequent entries \(1-Q_m^*\ge1-e^{-\eta a}\), hence their sum is at most \(2J(v)\). The lower bound \(\sum x_i\ge1/(4M)\) implies \(x_0\ge 1/(8M^2)\) by taking \(C_0\) large. Dividing the tail by \(x_0\) gives at most \(e^{-a}\), as \(a=\alpha U\) absorbs all the polynomial factors with the strict exponent margin in (1221). This proves the tail extension and finishes the induction for (1215). \(\square\)
+
+**PROVED iteration.** Use \(s'=\lceil 3s/2\rceil\), and
+\[
+                         U'=(s'/s)(U-C_5 M) .                    \tag{1222}
+\]
+The tail bound of (1215) improves by taking the power \(s'/s\). For the half-shift a factor \(M+1\) inside this power suffices, by the leading-normalized sum at \(s\) and the leading term at \(s'\). Thus (1214) holds at \(s'\) with (1222) for \(C_5\) large. Starting at \(U_0=C_6 M\), \(s_0\ge C_0 M U_0\), with \(C_6\) large after all preceding constants, \(U_i/s_i\) stays between \(U_0/(2s_0)\) and \(U_0/s_0\), by summing \(C_5 M/s_i\) geometrically. All size requirements persist. Choosing \(n/16<s_i\le n/8\) at large \(n/s_0\), the ordinary sum on the spatial \(n\)-cube at \(s_i\) is at most \(M+1\) and the odd sum in leading units is at most \((M+1)e^{-U_i}\). Thus (2) gives (187) when \(s_0=4L\), increasing the threshold on \(n/L\) if needed. Only the initialization remains.
+
+
+### Initializing on a fixed multiple of the box
+
+**PROVED.** For any fixed \(C_7\), increasing \(C\) in (1210) in terms of \(C_7\) and the fixed \(B\) suffices for
+\[
+               E_{2L}(\boldsymbol w)\le e^{-C_7 M^2}
+                   \qquad(2L\le w_i\le 4BL),                     \tag{1223}
+\]
+using \(E\) of (188) with \(D=M+1\). Two details matter for the threshold. A positive fraction of the \(D\) factors at the starting lengths are small. Also the continuation from the short interval can be made in all three coordinates together, losing just one \(G_H\).
+
+Normalize as in (190) and use the polynomial
+\[
+ Q(\boldsymbol w)=P_D\left(
+             (\widehat Z(2Lp,\boldsymbol w))_{p=1}^D\right)
+\]
+of (204). For \(\gamma=c_0/\log(2H)\) with \(c_0\) small, \(1\le w_i/L\le1+\gamma\) implies \(\widehat Z(t,\boldsymbol w)\le\sqrt2 H\). All normalized time bases are at most one. At most \(\lfloor 2H\rfloor\) of their \(t\)-th powers can exceed \(1/\sqrt2\). Each term of the elementary sum uses at least \(D/2\) factors at or below this threshold. Thus
+\[
+        0\le Q(\boldsymbol w)
+               \le(\sqrt2 H)^D(1/\sqrt2)^{(2k-1)D/2}
+               \le e^{-c kD} .                                   \tag{1224}
+\]
+Here we left one \(t\)-th power on every factor before summing, and used (1210) for the last inequality. With the other two transverse lengths integral in \([L,4BL]\), \(Q\) is analytic in a single length \(y\) on the strip \(L/2\le{\rm Re}\,y\le 8BL\), with
+\[
+                |Q|\le e^{A},\qquad A=C_B D\log(2H).             \tag{1225}
+\]
+Indeed read the trace in that direction. Use (190) at neighboring integers with \(y\) as time and \(2Lp,w,w'\) as transverse lengths, and log convexity between integers. The bound for the \(p\)-th power sum is \(H^{C_B p}\), and \(P_D\) has weighted degree \(D\) and coefficient sum at most one in absolute values as proved at (205). Here and below \(L\) is large enough that all strips used are in the domain of the absolutely convergent power traces.
+
+**PROVED, joint interpolation from separate estimates on a grid.** We detail the argument to avoid assuming that discrete transfer traces have a joint holomorphic extension. Use coordinates \(z_i=w_i/L-1\), and write \(f\) for \(Q\) in those coordinates. The following construction uses a small absolute constant \(b>0\), unrelated to the coupling. In each variable let \(I_r\), \(1\le r\le N\le b L/2\), be polynomial interpolation with \(r\) nodes beginning at zero of spacing \(\lfloor bL/r\rfloor/L\). Let \(I_0=0\). On \(|z|\le 2b\) the absolute coefficient sum for evaluation from the nodes is at most \(e^{C r}\) with \(C\) independent of \(b\). For \(r>1\) use distances at most \(3b\) and spacing at least \(b/(2r)\), and sum the reciprocal factorial products as in the proof of (204). For the one-variable functions at other integral lengths in the little box the approximation error on this disk is at most
+\[
+                         C e^A(C b)^r .
+\]
+Indeed integrate on the circle of radius \(1/4\) about zero, with kernel \(1/(\zeta-z)\) multiplied by the ratio at \(z,\zeta\) of the monic node polynomial. Cauchy's formula and the residues at the nodes give the error formula, and the denominator factors are bounded below by \(1/4-b\). This applies coordinate by coordinate by (1225).
+
+For sufficiently small fixed \(b\), the tensor polynomial \(P=(I_N\otimes I_N\otimes I_N) f\) therefore satisfies
+\[
+    \sup_{|z_i|\le2b}|P|\le C e^A,\qquad
+    |P-f|\le C e^{A-cN}\quad
+       (z_i\in [0,b]\cap L^{-1}\mathbb Z).                        \tag{1226}
+\]
+For the first claim, telescope each \(I_N\) in differences \(I_r-I_{r-1}\), and in each tensor term apply the largest index \(r\) first. It costs at most \(C e^A(C b)^{r-1}\) on the disk by the error bound, with the two other arguments still on their grids. The remaining two operators cost at most \(C e^{2Cr}\) by the absolute coefficient estimates. Sum over the at most \(3r^2\) triples at that maximum, choosing \(b\) small. For the second claim write the difference of the tensor interpolation and evaluation as three terms with one \(I_N-\mathrm{Id}\) and at most two \(I_N\)'s. Apply the difference first. This costs \(C e^A(C b)^N\) and the remaining interpolations at most \(e^{2CN}\), proving (1226).
+
+We may take \(c_0\) in (1224) small enough that \(\gamma<b/16\). Choose a large integer \(J\), \(J\le\gamma L/2\), and \(N=\lceil C_8 J\log(C_8/\gamma)\rceil\), \(N\le b L/2\), \(kD\ge C_8 N\). The constant \(C_8\) here can be sufficiently large and fixed. We claim
+\[
+      |f|\le C e^{A-cJ}
+                \quad (0\le z_i\le b',\ z_i\in L^{-1}\mathbb Z)   \tag{1227}
+\]
+for a fixed \(0<b'<b/16\), decreasing \(c_0\) so \(\gamma\le b'\).
+
+To see this, expand the polynomial \(P\) in the product Newton basis in the three variables. In each variable use the first \(J\) nodes \(0,\delta,\ldots,(J-1)\delta\) with \(\delta=\lfloor\gamma L/J\rfloor/L\), and then additional distinct real nodes in \([0,\gamma]\) up to the degree needed. For a multi-index of orders \(r_1,r_2,r_3\) the coefficient is the iterated divided difference of \(P\) at the first \(r_i+1\) nodes in each coordinate. The product basis term has absolute value at most \((2b')^{\sum r_i}\) on the evaluation box. By the product Cauchy formula on circles of radii \(b\) the coefficient is at most \(C e^A (2/b)^{\sum r_i}\), using (1226). Indeed each divided difference uses the denominator \(\prod_{j=0}^{r_i}(\zeta-z_j^{\rm node})\) in its contour integral, by residues or the one-variable interpolation formula. The terms of total order at least \(J\) are therefore bounded in sum by \(C e^{A-cJ}\).
+
+For the others only the actual small grid is used. The node values there are at most \(e^{-ckD}+C e^{A-cN}\) by (1224) and (1226). A divided difference at order \(r<J\) on the equispaced nodes costs at most \(2^r/(\delta^r r!)\) in absolute coefficients. Summing the bounds for all terms of total order below \(J\) thus costs at most
+\[
+        \sum_{r<J}\frac{(C J/\gamma)^r}{r!}
+                      \le (C'/\gamma)^J .
+\]
+The multinomial theorem gives the first bound and the factorial bound gives the second, increasing the absolute constants. This is a single loss for the **total** order. Our choices of \(N,kD\) absorb it, proving (1227) after restoring the approximation error.
+
+
+**PROVED, finishing (1223).** From (1227) enlarge the three intervals in turn up to \(4BL\). Use the interpolation step of (204) with a fixed small relative width, since the starting interval now has length \(b'L\). One may take the step factor \(1+a'\) there with \(a'\) small depending on \(b'\), and \(w=a'/2\) throughout. There are only a bounded number of steps depending on \(B,b'\), with initial log saving a fixed multiple of \(J\), and \(L\) at least a sufficiently large fixed multiple of \(J\). By (1225) this yields \(Q\le C e^{A-c_B J}\), with \(c_B>0\) fixed. The lower bound argument of (191) gives
+\(\widehat\lambda_0^{2L}\ge H^{-C_B}\) throughout. In detail the three slope comparisons cost \(O_B(\log H)\) in log, and one uses \(\widehat\lambda_0^{L-t}\ge\widehat Z(L,\boldsymbol w)/\widehat Z(t,\boldsymbol w)\), \(k\ge2\). Dividing by \(\widehat\lambda_0^{2LD}\) costs at most \(\exp(C_B D\log H)\).
+
+Choose \(J=\lceil C_9 M^2\rceil\) with \(C_9\) sufficiently large depending on \(C_7\) and the fixed constants. Then \(N=O_{C_9}(M^2 G_H)\) and all the stated requirements on \(J,N,kD,L\) hold by (1210) with its constant large enough, since \(L\ge4k\) and \(M^2\log(2H)\le C M^3\). This proves (1223).
+
+**PROVED, finishing (1210).** With \(s_0=4L,\ U_0=C_6 M\), (1223) gives the first part of (1214) by (188), taking \(C_7\) large after \(C_6\). Already at \(2L\) the tail is at most \(2M(D!e^{-C_7 M^2})^{1/M}\). To get the other estimate we apply the continuation directly to the **difference of traces**. This avoids asking (1223) for an exponent \(M^4\) on a grid which might have too few points.
+
+On \([L,(1+\gamma)L]^3\), (190) and the leading-power lower bound just proved give \(A_t\le \sqrt2 H\,H^{C_B/k}\le2H\). Consequently \((\lambda_M/\lambda_0)^t\le1/2\) there. Since \(1-u^t\le t(1-u)\) on \([0,1]\), the phase powers of (196) imply
+\[
+                 1-\lambda/\lambda_0\ge c/(M^2 t)                 \tag{1228}
+\]
+on translation characters of order greater than \(M\) on this little cube. Let \(b_1\) be the first power of two larger than \(M\), \(q=2b_1\). When the specified length \(v=2y\) is a multiple of \(q\), all the half-shift odd characters have order greater than \(M\), as in (251). Hence
+\[
+ 0\le f_1(v,w,w')
+       :=\widehat Z(s_0,v,w,w')-\widehat Y(s_0,v,w,w')
+                       \le C H e^{-c k/M^2}                       \tag{1229}
+\]
+on this little cube at those multiples, summing the \(t\)-th powers first and taking the remaining \(s_0-t\) powers using (1228). The two hats divide by the same volume factor as in (190).
+
+For each separate length the bound analogous to (1225) for \(f_1\) holds with \(A=C_B\log(2H)\). The others must be integral in \([L,4BL]\), with \(v\) even when it is a fixed length. In \(v\) use (198), the signed \(v/2\)-power expansion for the shear with transverse lengths \(2s_0,w,w'\). Its absolute sum is bounded by the ordinary trace at \({\rm Re}\,v/2\), with the matching volume normalization. Use (190) and log convexity. In either spectator use the positive expansion in (248), bounded on the integers by the ordinary trace in the original geometry. This proves the assertion, taking \(\lfloor L/4\rfloor\ge t\).
+
+Let \(L'=q\lceil L/q\rceil\). Use the common subgrid of multiples of \(q\) in all three variables in (1226)–(1227), with \(z_i=w_i/L'-1\) for the three lengths, and grid denominator \(L'/q\). The small box of relative width \(\gamma/2\) is contained in \([L,(1+\gamma)L]^3\) since \(q=O(M)\) and \(L\ge4k\). The Cauchy disks used there lie in the available strips. Take \(J=\lceil C_{10} M\rceil\), \(N=\lceil C_8 J\log(2C_8/\gamma)\rceil\). Now \(L'/q\ge c M^2 G_H\) with as large a fixed multiplier as needed, so \(J\le(\gamma/2)(L'/q)/2\) and \(N\le b(L'/q)/2\). In place of \(kD\) use \(k/M^2\ge C_8 N\), increasing the constant of (1210) after \(C_{10}\). The harmless \(CH\) in (1229) is covered by \(e^A\). Thus the argument gives the saving \(cJ\) on the grid up to \((1+b')L'\).
+
+Extend in one coordinate at a time as after (1227), using grid spacing \(q\) as the unit for the interpolation nodes. Evaluation is allowed at **all** later lengths of interest, even off this subgrid. The real remainder bound in (204) applies at arbitrary real points and each extension includes its subgrid, permitting the next step. More precisely, extend the first coordinate to all the desired integral lengths in \([2L,4BL]\) with the other two still on the small grid, then the second with the first fixed at any such value, then the third. In the specified direction only even lengths are retained so that both spectator expansions remain available. The starting upper endpoint is less than \(2L\). There are boundedly many steps and \(L'/q\) is sufficiently large compared with \(J\) throughout. This yields \(f_1\le \exp(C_B\log(2H)-c_B C_{10} M)\) there. The ordinary denominator \(\widehat Z(s_0,v,w,w')\) is at least \(H^{-C_B}\) by the same leading-power lower bound as in (1223). Thus \(h_{s_0}\le e^{-C_6 M}\) in (1214) by taking \(C_{10}\) large enough. Also \(s_0\ge C_0 M U_0\) by (1210). This initializes (1222), completing the proof. \(\square\)
+
+**ARGUED limitation.** The exponent of \(H\) in the aspect condition pays two powers for the phase maps of (196) and another for extrapolating sums of \(O(H)\) exponentials. Nothing here rules out a better procedure. In particular a bound for \(I(A;B)\) divided by the spatial volume, even with the power saving in (990), does not supply (1211).
 

@@ -1,0 +1,3 @@
+adjoint and both ray signs exact, nonzero curl tests 6
+uncorrected cutoff creates curl of size 3 times gradient amplitude
+largest restored exponent -5 delta/8, naive prefix sum fails

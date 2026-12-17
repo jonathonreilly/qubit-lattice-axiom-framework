@@ -3,6 +3,12 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**AH45.** Averaging the height in each independent derivative class removes a logarithm in the WS45 price. This reaches $s\le c_*m\beta$ under the same $s\le\beta^{2-\epsilon}$ and raises the separate small-collision crossover to $(\beta\log^2(2\beta))^{1/3}$. [stripcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/stripcheck45.md) · [stripcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/stripcheck45.py) · [STRIPCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STRIPCHECK45.txt)
+
+**NC45.** Localization by outward primitives bounds the Maxwell shell error by the projected norm, allowing nearly dependent bounded selectors on the local chart inputs, including buffered reflected lists. [crcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/crcheck45.md) · [crcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/crcheck45.py) · [CRCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRCHECK45.txt)
+
+**NS45.** Successive returns to true dyadic cells separate score and derivative costs. For $r\le\lambda^{13/12-\delta}$, $0<\delta<1/100$, one can allow joint covariance $V\ge c\lambda^{-2a}I$, $a<3\delta$ or $a<4\delta$ with MP45, on the indicated local estimates. [nccheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/nccheck45.md) · [nccheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/nccheck45.py) · [NCCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NCCHECK45.txt)
+
 **VH45.** On the original stationary box, the positive MC35 calibration and CS43 mark geometry give neutral log heat $h_{2u}\gtrsim_q L\min(1,\max(1,L/(1+T))^2\zeta^T)$ at every integer $u\ge1$, $T=2u/m$. Spatial reflection improves $\zeta$ strictly over the earlier $z$. Thus GA30 with exponent $\delta<1$ at $T\sim C_*\log L$ requires $C_*|\log\zeta|\ge3-\delta$. [visible45.md](../../../../../research/mass-gap/ym4d-20261215/followup/visible45.md) · [visible45.py](../../../../../research/mass-gap/ym4d-20261215/followup/visible45.py) · [VISIBLE45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VISIBLE45.txt)
 
 **VC45.** A partial parity projection reduces the spatial cut surcharge to $\log4$ per split. For triple differences the Gram sum removes the additive floor on the heat lower bound at arbitrarily small overlap. [vhcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/vhcheck45.md) · [vhcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/vhcheck45.py) · [VHCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/VHCHECK45.txt)
@@ -590,6 +596,12 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: AH45 → find a lower bound on the marginal twist ratio in the new window. Overlapping heights do not give product Wilson observations.
+
+- argued: NC45 → test exact null currents and arrays outside the positive projected-covariance range. Keep contact terms separate.
+
+- argued: NS45 → reduce the $N^4/\lambda$ score loss on the signed strip sum before absolute values. The new whitening does not reach the positive crossing.
 
 - argued: VH45 → obtain a sublinear original-box upper at an admissible logarithmic interval, or exhibit slow weight contradicting each such interval.
 

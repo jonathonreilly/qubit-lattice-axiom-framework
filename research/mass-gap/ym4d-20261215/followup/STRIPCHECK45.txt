@@ -1,0 +1,2 @@
+all integer lengths, widths 4 through 9
+routes per height, averaged, fixed, shared-height covariance 512 10531/4096 1785/256 114111215/16777216

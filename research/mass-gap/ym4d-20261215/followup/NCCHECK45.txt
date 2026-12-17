@@ -1,0 +1,2 @@
+exponent caps 9/8, 3, 4 times delta. Single old scale fails at 2 delta
+dyadic sums exact through depth 11. Crude second norms lose a scale factor

@@ -2,6 +2,12 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**AH45.** Averaging the height in each independent derivative class removes a logarithm in the WS45 price. This reaches $s\le c_*m\beta$ under the same $s\le\beta^{2-\epsilon}$ and raises the separate small-collision crossover to $(\beta\log^2(2\beta))^{1/3}$. [stripcheck45.md](followup/stripcheck45.md) · [stripcheck45.py](followup/stripcheck45.py) · [STRIPCHECK45.txt](followup/STRIPCHECK45.txt)
+
+**NC45.** Localization by outward primitives bounds the Maxwell shell error by the projected norm, allowing nearly dependent bounded selectors on the local chart inputs, including buffered reflected lists. [crcheck45.md](followup/crcheck45.md) · [crcheck45.py](followup/crcheck45.py) · [CRCHECK45.txt](followup/CRCHECK45.txt)
+
+**NS45.** Successive returns to true dyadic cells separate score and derivative costs. For $r\le\lambda^{13/12-\delta}$, $0<\delta<1/100$, one can allow joint covariance $V\ge c\lambda^{-2a}I$, $a<3\delta$ or $a<4\delta$ with MP45, on the indicated local estimates. [nccheck45.md](followup/nccheck45.md) · [nccheck45.py](followup/nccheck45.py) · [NCCHECK45.txt](followup/NCCHECK45.txt)
+
 **VH45.** On the original stationary box, the positive MC35 calibration and CS43 mark geometry give neutral log heat $h_{2u}\gtrsim_q L\min(1,\max(1,L/(1+T))^2\zeta^T)$ at every integer $u\ge1$, $T=2u/m$. Spatial reflection improves $\zeta$ strictly over the earlier $z$. Thus GA30 with exponent $\delta<1$ at $T\sim C_*\log L$ requires $C_*|\log\zeta|\ge3-\delta$. [visible45.md](followup/visible45.md) · [visible45.py](followup/visible45.py) · [VISIBLE45.txt](followup/VISIBLE45.txt)
 
 **VC45.** A partial parity projection reduces the spatial cut surcharge to $\log4$ per split. For triple differences the Gram sum removes the additive floor on the heat lower bound at arbitrarily small overlap. [vhcheck45.md](followup/vhcheck45.md) · [vhcheck45.py](followup/vhcheck45.py) · [VHCHECK45.txt](followup/VHCHECK45.txt)

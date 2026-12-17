@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:35:46Z
+lease_until: 2026-12-17T15:37:23Z
 
 ## State of attack
+
+**LT53.** A bounded change of weights makes the retained transition stochastic. Counting its actual cycles, or bounding one retained diagonal with the junction weight, removes the separate small entrance-rate hypothesis in this conditional test. A long passage through deleted rows can invalidate the return to unrestricted paths. The required Wilson heat, late overlap and matching remain open. [lifts53.md](../../../../../research/mass-gap/ym4d-20261215/followup/lifts53.md) · [lifts53.py](../../../../../research/mass-gap/ym4d-20261215/followup/lifts53.py) · [LIFTS53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTS53.txt)
 
 **HC53 and TN53.** The conditional estimate now lets all links of both spatial slices vary simultaneously under the actual tilted path. It costs any factor above $11/3$ and an explicit error. Keep one observation of the opposite target fixed across all redraws. A signed average of depth proportional to the square root of the period or an unsigned average at linear depth tests the remaining information. The required Wilson contraction, charge at the chosen running and matched continuum inputs are open. [hostile53.md](../../../../../research/mass-gap/ym4d-20261215/followup/hostile53.md) · [hostile53.py](../../../../../research/mass-gap/ym4d-20261215/followup/hostile53.py) · [HOSTILE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HOSTILE53.txt) · [tensor53.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor53.md) · [tensor53.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor53.py) · [TENSOR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR53.txt)
 
@@ -792,6 +794,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: LT53 (1)–(8) with the weighted count → bound the short heat and exhibit a high-mass set with a small weighted diagonal and a lower tail estimate for the same retained bridges. To use unrestricted paths instead prove (9) or control excursions by a separate argument.
 
 - argued: HC53 (1) and TN53 (1)–(5) and the whole-slice comparison → establish TN53 (6) for one fixed observation and full posterior updates. Check the added scaled price $j^4 e^{-c\beta}$ before using the constant factor. The fresh-noise experiment avoids that price. In either case distinguish true large-time spectral losses from disappearing rare sectors.
 

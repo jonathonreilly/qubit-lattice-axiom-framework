@@ -1,0 +1,5 @@
+weighted diagonal upper 495471407345412334571268140209/435203971282211590552776933376
+retained and weighted trace 365208675217/549755813888 1933389988112102982268618177/1700015512821139025596784896
+stationary weights and interior correction 543/557 14/557 8/7
+direct and harmonic energies 1/192 11/64
+small retained entries on independent and reused core rows 1/2 0

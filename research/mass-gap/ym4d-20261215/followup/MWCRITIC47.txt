@@ -1,0 +1,4 @@
+nested leaf sum [1140, 2095, -2969] reversed factor [-9118, 7547, -2379]
+differentiated hats 319480 lost transpose 1444400 absolute 5191928
+closed face maxima -1/50 -99/5000 -49/5000 0
+interior -123/62500 unsplit pairs 627/62500 uncombined velocity 501/31250

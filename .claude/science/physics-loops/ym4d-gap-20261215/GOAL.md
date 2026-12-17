@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The matching review MC47 relaxes the covariance margin on the stated local inputs. Keep the residual cubic and differentiated terms explicit. The power range and the open physical crossing question persist.
+
 17 December 2026 UTC. LC47 found no failure in the stated SL47 implications. The one-dimensional diffusion saturates the row probability scale yet fails the Wilson product test. Keep joint moments and price distinct low levels separately.
 
 17 December 2026 UTC. TH47 transfers the calibrated lower cost to the low-input space of a different box. Check the common state, distinct periods and sign compression before attempting to transfer a simple-vacuum claim at near degeneracy.

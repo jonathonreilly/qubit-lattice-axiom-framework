@@ -1,0 +1,11 @@
+paired cut, exact on side 8, slab 3: 2010118697/195689447424 squared / bound 0.11105472
+common-path orders (0,2), (2,4), (4,2): 343097/2654208 7154888243/660451885056 231694457/15479341056
+cuts 1 L   256  short/L^delta 0.99239  rect 4.287e+06  cube/L^4 0.46440
+cuts 1 L  4096  short/L^delta 0.99953  rect 1.095e+06  cube/L^4 0.56182
+cuts 1 L 65536  short/L^delta 0.99997  rect 4.263e-03  cube/L^4 0.61772
+cuts 1 L 281474976710656  short/L^delta 1.00000  rect underflow  cube/L^4 0.69225
+cuts 2 L   256  short/L^delta 0.99408  rect 4.009e+09  cube/L^4 0.69226
+cuts 2 L  4096  short/L^delta 0.99963  rect 3.272e+14  cube/L^4 0.69312
+cuts 2 L 65536  short/L^delta 0.99997  rect 8.042e+18  cube/L^4 0.69315
+cuts 2 L 281474976710656  short/L^delta 1.00000  rect 1.182e-23  cube/L^4 0.69315
+free lower and upper 7.023e+14 4.898e-25, early and late ratios 0.3678794412 0.9999999963

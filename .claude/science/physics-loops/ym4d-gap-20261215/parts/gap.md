@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**DL44.** On TR44 separation, order the basis by charged loss. At any $N$ successive deterministic gaps the true label increments differ in variation from the product of their true lag laws by $\le CN D_J/\Gamma$ on every tested subgroup $J$. A vanishing-mesh deterministic grid with $N D_J/\Gamma\to0$ recovers the walk. An exact one-step excess condition suffices to recover the microscopic path. Rapid correlated reversals defeat this stronger conclusion from separation alone, even at strictly positive spectrum. [labelcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.md) · [labelcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.py) · [LABELCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LABELCHECK44.txt)
+
 **CC44, RC44.** The two bulk drift coefficients in MW44 are $3/4-4g$ and its negative by a periodic derivative, $g=\int L^{-1}$. This checks the cancellation separately from its passage to the bulk. At arbitrary relative rates $n,\beta\to\infty$, $a\downarrow0$, the entire spectral band $P_a=1_{[1-a,1]}(R)$ has $\sup_M\|P_a(M-\pi M)P_a\|\to0$ on bounded gauge-invariant unit marks of any fixed cell. The argument uses RA37, includes arbitrary unit endpoints and removes a possible harmonic residual by square holonomies. A rare static factor can pass. [chartcritic44.md](../../../../../research/mass-gap/ym4d-20261215/followup/chartcritic44.md) · [chartcritic44.py](../../../../../research/mass-gap/ym4d-20261215/followup/chartcritic44.py) · [CHARTCRITIC44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHARTCRITIC44.txt) · [rotationcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/rotationcheck44.md) · [rotationcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/rotationcheck44.py) · [ROTATIONCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROTATIONCHECK44.txt)
 
 **MW44 and DC44.** On the named chart and moment inputs, the shared Maxwell characteristic comparison extends to compact smooth face profiles for λ^0.9 ≤ m ≤ λ^(37/36−δ), λ=√β, with fixed small δ>0. The correction keeps the determinant, tests the scalar remainder on a divergence and controls the constant component by a site reflection. In this range the selected MC35 reads fail every fixed physical loss at diverging waits. Every stationary crossing at 0<q<q_* must instead satisfy β_m=o(m^(72/37+ε)) for every ε>0, using the earlier high-end inputs. The law and gap at those crossings remain open. [matching44.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching44.md) · [matching44.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching44.py) · [MATCHING44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING44.txt) · [driftcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/driftcheck44.md) · [driftcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/driftcheck44.py) · [DRIFTCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DRIFTCHECK44.txt)
@@ -559,6 +561,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: DL44 → Bound or refute one-step excess $o(D_J)$ for the Wilson sign labels on a separated sequence. The neutral seed and sector survival in a matched limit remain open.
+
 - argued: RC44 → Enlarge the cell quantitatively under arbitrary unit endpoint weights and determine whether a bounded-overlap cover can control global low states without assuming they are visible on any one cell.
 
 - argued: MW44 and DC44 → test the conditional packet law against exterior predictors. Improve the loss from summing patch seams and derivative errors before attempting the crossing itself. No statement at zero exponent slack.
@@ -944,6 +948,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge the near-zero sign behavior on rare Wilson paths and the use of the same basis for slower subgroups.
 
 - Test CC44's anchored determinant and periodic derivative, and challenge the total variation step in RC44 on vanishing-mass endpoint pairs.
 

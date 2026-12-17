@@ -1,0 +1,4 @@
+orbit h 168/289 sum of nonzero overlaps 1392/289
+rare 1/64 TV2/d 0.120955 irregular TV/d 0.363807
+rare 1/256 TV2/d 0.124014 irregular TV/d 0.462333
+rare 1/1024 TV2/d 0.124755 irregular TV/d 0.490345

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**PB55.** One four-arc test at side $4mj$ bounds the full Wilson excited heat at time $2mj$ by (2). The decay exponent grows linearly in $m$, so the seed can yield a fixed physical loss with bounded $aj$, even if $m$ grows. Given HD54 and PE55 this also controls the full volume-first law and its vacuum. The opposite estimate (7) forces the worst bridge angle up to the critical value or higher at strides small compared with a surviving packet. The decisive test at physically matched stride remains open. [pinned55.md](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.md) · [pinned55.py](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.py) · [PINNED55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PINNED55.txt)
+
 **PE55.** A stationary comparison law reproduces the entire inner time history of a translation-invariant Wilson Gibbs state. One nonnegative boundary vector works for every horizon, with entropy cost at most duration times the spatial pressure deficit. The translated estimate (4b) and array bound (8) move two stationary tests to the volume-first law, conditional on explicit costs. [period55.md](../../../../../research/mass-gap/ym4d-20261215/followup/period55.md) · [period55.py](../../../../../research/mass-gap/ym4d-20261215/followup/period55.py) · [PERIOD55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD55.txt)
 
 **OF55 and FR55.** A four-arc conditional correlation strictly below $1/\sqrt2$ bounds the full stationary transfer, with an averaged version and a direct check for $0<\beta<1/9$. Unconditional averaging misses a rare slow level. The fresh gauge correction in FR55 (1) recovers an order-one loss missed by repeated held labels. The excited heat is bounded above by spatial operators with explicit jump density and moving equilibrium weight. Their small energies are still uncontrolled. [outside55.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside55.md) · [outside55.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside55.py) · [OUTSIDE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE55.txt) · [fresh55.md](../../../../../research/mass-gap/ym4d-20261215/followup/fresh55.md) · [fresh55.py](../../../../../research/mass-gap/ym4d-20261215/followup/fresh55.py) · [FRESH55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRESH55.txt)
@@ -849,6 +851,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Bound the four-arc midpoint angle or the weighted reciprocal in PB55 (1) on one periodic cube at stride comparable to a passing packet scale. Use the full conditional law. By (7) at much shorter strides no common margin can survive on suitable growing boxes.
+
+- argued: PB55 (1)–(7) conditional on the stated bridge, transfer and local inputs. The chain and heat conversion uses both pinned boundary rows, without a separate angle hypothesis at either endpoint.
+
 - open: Bound the spatial pressure deficit jointly with the observed columns of PE55 (5), or force the boundary vector into the ordinary vacuum by a full heat estimate. Preserve the order of limits in the static test.
 
 - argued: PE55 (1)–(8), including the Dirichlet translation bound and the physical first-momentum transfer under vanishing scaled pressure error. The compressed heat and simplicity tests remain open.
@@ -1536,6 +1542,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check PE55 at 48349443162660447873b2318b8cdd799195d3bc. Test the spatial tiling, common stationarized extension, conditional entropy and mesh continuation before applying it to fixed-coupling uniqueness.
 
 - Check OF55 and FR55 independently at 923a2576d7e244177ea0c66381aa139c0da91cbc. Especially test the exterior-resampling budget, generator limit and comparison of all excited eigenvalue sums.
 

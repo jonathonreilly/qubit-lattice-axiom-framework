@@ -1,0 +1,7 @@
+binary x 0.230 free 7 gap 0.59636757 max endpoint 0.00014020 bound 0.00029607
+binary x 0.840 free 7 gap 0.08998733 max endpoint 0.11328698 bound 0.62541358
+ring reciprocal excess, old lower 0.000251174 new upper -0.000115189
+integrated score 0.094936874 trace 0.023729763 upper 0.048613103
+hypothetical j 32 seed 1.201e-42 rate per stride 0.15458338
+hypothetical j 1024 seed 7.874e-38 rate per stride 0.13609946
+one-bit pass 0.00247875 independent excited trace 0.28090712

@@ -1,0 +1,5 @@
+rectangles 19 ordered pairs 45 derivative 4715/496 weight/variance 2.082894
+Haar gradient, log overlap cost 38.55286699 1.77216123
+m 64 linear fast/soft 0.62232 0.00153277 rare-bit R 11.74378 hidden return 0.99999207
+m 4096 linear fast/soft 0.631966 3.74507e-07 rare-bit R 22.14099 hidden return 1.00000000
+filtered Jensen and increment bounds OK

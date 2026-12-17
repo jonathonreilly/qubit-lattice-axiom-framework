@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Test arbitrarily late directions by TF46 with its measured overlap cost. For the randomized observations of EX46 the ordinary-field drift is the remaining term. An equal-rate conclusion would require a further comparison.
+
 17 December 2026 UTC. At the positive MC35 calibration, try (1) of [RR46](../../../../research/mass-gap/ym4d-20261215/followup/rows46.md) on the original spatial box. A subquadratic short log heat now suffices for positive-band exclusion if the half-side log heat is sublinear. Challenge the placement of reflected copies and the change to the ordinary four-torus. Keep the centered return and full matching as separate tests.
 
 17 December 2026 UTC. Use the [round 45 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources45.md) and the open GA30 obligation at restart. Seek an original-box upper beyond the VH45 threshold and test for returning low neutral weight by SX45 on that same construction. If the proposed upper fails, look for an explicit surviving slow component. Preserve the distinction between a failed test and a physical counterexample.

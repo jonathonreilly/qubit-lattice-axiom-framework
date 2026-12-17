@@ -3,6 +3,10 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**TF46.** On the true stationary pair at any wait, the exterior-conditioned sum of the largest $r$ gradient eigenvalues is bounded by the actual squared norm loss $d$ times $C\beta(\sqrt{rR}+R)$ after averaging, with an explicit loss-weighted logarithmic tail $R$. The calibrated signal has both absolute and relative estimates. A lower bound to force loss remains open. [tensor46.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.md) · [tensor46.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor46.py) · [TENSOR46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR46.txt)
+
+**EX46.** For independent randomized observation rates, rare extreme fields and small fields in a bounded neighborhood account for a vanishing fraction of the drift uniformly over Wilson volumes and waits at the stated thresholds. The remaining ordinary-field integral still needs a sharp bound. [external46.md](../../../../../research/mass-gap/ym4d-20261215/followup/external46.md) · [external46.py](../../../../../research/mass-gap/ym4d-20261215/followup/external46.py) · [EXTERNAL46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERNAL46.txt)
+
 **RR46.** At $2au\sim C_*\log L$, $A=1+\log Z_{2u}=o(L^2)$ with $A\le L^{\delta+o(1)}$, $0\le\delta\le2$, and $D=1+\log Z_{n/2}=o(L)$ exclude positive energies below $(3-\delta)/C_*$ on a total bounded matched span. One spatial reflection controls the whole conditional row. A diagonal displacement separates each original from its reflected copy. Neither heat upper nor simplicity follows. [rows46.md](../../../../../research/mass-gap/ym4d-20261215/followup/rows46.md) · [rows46.py](../../../../../research/mass-gap/ym4d-20261215/followup/rows46.py) · [ROWS46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROWS46.txt)
 
 **Round 45 handoff.** [Estimates, sources, adverse cases and 17 replays](../../../../../research/mass-gap/ym4d-20261215/followup/sources45.md). At the positive stationary calibration VH45 excludes a range of logarithmic times on the original box. SX45 detects low undifferenced weight by long returns under a short upper bound. The actual upper, exclusion of extra invariants and total nontrivial continuum match remain open.
@@ -614,6 +618,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TF46 → seek a lower bound on the gradient sum in (4) over a fixed physical interval after all waits, retaining increment tails and the full sector.
+
+- argued: EX46 → test (11) after all waits. Attack ordinary fields for precisions from one to log m first. Randomizing all rates need not preserve the desired terminal precision.
 
 - argued: RR46 → try to remove the cost of the remaining cut by testing the conditional density of a plane. Do not factor the row laws.
 

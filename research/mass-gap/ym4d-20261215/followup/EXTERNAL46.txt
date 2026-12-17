@@ -1,0 +1,9 @@
+bridge square relative error < 1e-11
+two-link variance gain 0.470665676
+m=  64 E=1          narrow part / terminal 0.478309
+m=  64 E=0.01562    narrow part / terminal 0.469830
+m=  64 E=0.0002441  narrow part / terminal 0.463889
+m=4096 E=1          narrow part / terminal 0.490652
+m=4096 E=0.0002441  narrow part / terminal 0.486847
+m=4096 E=5.96e-08   narrow part / terminal 0.484111
+hidden slow squared weight > .999 after late wait

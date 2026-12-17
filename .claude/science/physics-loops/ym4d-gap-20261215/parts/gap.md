@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**WA56.** A positive kernel split uses a convexity correction vanishing on small-face windows. Summing both assignments of every mixed pair restores the full Wilson integral. For $\beta\ge C b^4\log(2+\beta b)$ and $L\ge C b^8\log(2+\beta b)$ the simultaneous box cross ratio in SW56 (1) and its thermal exception both cost at most $e^{-cL/b}$ with absolute constants. This permits polynomial wall spacing. The uncorrected Wilson Hessian has a negative direction even on arbitrarily small fixed component boxes of size $u/b$. [wallalt56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.md) · [wallalt56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallalt56.py) · [WALLALT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLALT56.txt)
+
 **SW56 and WG56.** On the true thermal torus a grid retaining at most $9/(4b)$ of all links suffices for the log normalized heat up to a finite error $4(n/b)^3 M\epsilon$, with explicit two-period and order-prediction versions. The cost is smaller than every $e^{-c m}$ in the stated regime $b^5=o(\log j)$ with $b\to\infty$. Whole interacting box interiors, including their time links, are integrated. A randomized change of gauge gives the sharp spatial power $b^2$ by spreading column holonomies. The wall pressure can still carry an entire slow sector. [wall56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.md) · [wall56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wall56.py) · [WALL56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALL56.txt) · [wallgauge56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.md) · [wallgauge56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallgauge56.py) · [WALLGAUGE56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLGAUGE56.txt)
 
 **MA56 and MC56, conditional chart route.** A gauge derivative removes the locally constant harmonic field in a distant conditional prediction. On the cited chart inputs, bounded fixed-support readings at dyadic inverse spacing $\lambda^{3/4}\le m\le\lambda/\log^b(2\lambda)$, $\lambda=\sqrt\beta$, have an equal-cube centered return bound of order $(r/T)^8$ after refinement. This can give a simple local vacuum while a matched Gaussian packet has zero edge. Its fixed-increment return ratio tends to one after every divergent physical wait. A rare bit tests the boundedness assumption. Neither the long chain of chart premises nor the intended interacting scaling is settled. [match56.md](../../../../../research/mass-gap/ym4d-20261215/followup/match56.md) · [match56.py](../../../../../research/mass-gap/ym4d-20261215/followup/match56.py) · [MATCH56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH56.txt) · [matchcrit56.md](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.md) · [matchcrit56.py](../../../../../research/mass-gap/ym4d-20261215/followup/matchcrit56.py) · [MATCHCRIT56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHCRIT56.txt)
@@ -879,6 +881,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Extend the WA56 bound to a comparison of the normalized operators on the **entire** space. Test whether many copies of the exceptional event can share a hidden variable. Attack the shared wall pressure at these larger spacings.
+
+- argued: WA56 (1)–(7) under its scale constraints, including the adverse Hessian test and the side-pin correction. A common field can still survive the entire reduction.
+
 - open: Obtain exponential suppression in $m$ on the surviving walls in SW56 (5), (6) or (7) on a common matching sequence. Preserve the exact raw weights and both Perron subtractions. Test hidden energies on every retained variable. Try to reduce the time cost of (1).
 
 - argued: SW56 (1)–(7) and WG56 (1)–(9) on ordinary thermal tori. The replacement in SW56 (4) has no asserted positivity as an operator.
@@ -1622,6 +1628,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check SW56 and WG56 at cd5b45b8735a51cd3df385b25c87e10a405d4518, especially the crossing change of gauge and the pointwise direction of the partition comparison.
 
 - Independently check MA56 and MC56 at f91c2a3e41f5373d13778927b28508386bd21449, including all conditional chart, tiling, matching and totality inputs.
 

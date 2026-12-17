@@ -1,0 +1,5 @@
+top seam in units of b*delta, b=21: naive 21, extended 1
+curl b=3 r=5 n=152: min 1.000000, tilted 0.998955, excessive tilt -18.488345
+mixed labels: exact 5-step bias -161051/2476099 single assignment fails
+b=512 raw action Hessian / b^3 -0.24118322, with test penalty 25.81985576
+b=32768 raw action Hessian / b^3 -0.31876381, with test penalty 1677.24923992

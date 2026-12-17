@@ -1,0 +1,10 @@
+disjointness for k=4..80; widening fails at even k
+periodic posterior squares, reflected sum, single-event bound 1/16 0 1/64
+log2 m, case, m h, m p* log m, endpoint prob times log m 8 fast 6.543222 5.229 2.400295
+log2 m, case, m h, m p* log m, endpoint prob times log m 8 saturating 1.489178 0.9894853 0.8400136
+log2 m, case, m h, m p* log m, endpoint prob times log m 12 fast 9.317644 8.190795 3.596314
+log2 m, case, m h, m p* log m, endpoint prob times log m 12 saturating 1.374906 0.9981525 0.888882
+log2 m, case, m h, m p* log m, endpoint prob times log m 16 fast 12.09035 11.04729 4.794742
+log2 m, case, m h, m p* log m, endpoint prob times log m 16 saturating 1.30712 0.9996492 0.9150171
+log2 m, case, m h, m p* log m, endpoint prob times log m 20 fast 14.86294 13.84943 5.993401
+log2 m, case, m h, m p* log m, endpoint prob times log m 20 saturating 1.261793 0.9999296 0.9312127

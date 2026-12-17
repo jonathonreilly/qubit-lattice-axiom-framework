@@ -3,6 +3,8 @@ lease_until: 2026-12-17T03:55:00Z
 
 ## State of attack
 
+**RF42.** The location of a first flip after a constant run costs a full logarithm by site reflection. This gains log T in the energy scale for T = L/(1 + log Z₂ᵤ), improving QB42. In particular a polynomial bound on Z₂ᵤ itself at physical length C log L, plus vanishing return of every centered mark at L/2, would imply a simple vacuum and edge at least 3/C on a total matched system. Long heat tending to one is an alternative. The required interacting upper bounds and construction remain open. [rare42.md](../../../../../research/mass-gap/ym4d-20261215/followup/rare42.md) · [rare42.py](../../../../../research/mass-gap/ym4d-20261215/followup/rare42.py) · [RARE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RARE42.txt)
+
 **QB42.** A single public threshold and exact dyadic spacings gain a factor log log T over the critical scale T = L/A, A = 1 + log Z₂ᵤ. A fixed surviving centered low-band weight forces Z at L/2 minus one to be at least exp[−O(A/log log T)]. In particular polynomial-in-log L short heat itself and long heat tending to one would give simplicity and the TR42 edge on a total matched construction. The needed Wilson heat bounds remain open. [quant42.md](../../../../../research/mass-gap/ym4d-20261215/followup/quant42.md) · [quant42.py](../../../../../research/mass-gap/ym4d-20261215/followup/quant42.py) · [QUANT42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/QUANT42.txt)
 
 **BF42.** A true binary threshold, alternating row orientations and a transverse reflection sharpen PL42. With A = 1 + log Z₂ᵤ = o(L) at length C log L, every tested low band concentrates strictly below ε A/L for every ε > 0, even at exponent one. A bounded later heat by length O(L/√A) when log L = O(L/A), together with limsup Z at L/2 below two, would also eliminate all extra vacua on a total matched system. No Wilson heat upper bound at an interacting matching is asserted. [freeze42.md](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.md) · [freeze42.py](../../../../../research/mass-gap/ym4d-20261215/followup/freeze42.py) · [FREEZE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FREEZE42.txt)
@@ -514,6 +516,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: RF42 (1)–(5) → prove Z₂ᵤ ≤ L^K for fixed K on the same tuned Wilson sequence and rule out a persistent centered reflected pair at physical length L/2. Try separately to certify a small transverse grid information cost if a full heat bound is too expensive. A stationary Markov bit saturates the logarithmic row gain.
 
 - argued: QB42 (1)–(3) → bound the long excess Z at L/2 minus one against A/log log(L/A) with the actual short heat A on the same trajectory. Alternatively bound the information between transverse grids without paying the entire physical heat. A static variable defeats a row entropy upper alone.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. RF42 uses disjoint rare events before and after site reflection to charge their location entropy. The log-log gain of QB42 improves to a logarithm. The Markov bit saturation requires a new input for any further gain. Compare a fixed polynomial bound on short heat to the long original return on the same matching.
+
 17 December 2026 UTC. A common threshold integrated after the entropy comparison keeps a power saving at small spacings. QB42 gains log log T and makes the necessary cost of a hidden vacuum quantitative. The remaining target is a Wilson upper on the two heats, or a stronger test on a matched total family.
 
 17 December 2026 UTC. The Shannon cost of rare flips sharpens the moving band in PL42. Direct copying at a logarithmic gap failed at exponent one. The transverse reflected comparison repairs it. An exactly static bit still passes the row test. Keep the long heat threshold separate.

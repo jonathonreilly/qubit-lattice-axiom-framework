@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The late signed moments of MW54 reduce the edge estimate to a single fixed physical interval of the first momentum component. Try comparing the momentum-resolved Wilson partition sums at long times in (6). A short ratio can give a false pass. Simplicity needs the unconditioned moment limit or other information.
+
 17 December 2026 UTC. At fixed physical separation, estimate the three reflected pairings of ST54 (10) before passing to the common law. The axial continuation ties an arbitrarily small edge to saturation at a nonzero momentum. A single set of selected words, or absolute continuity on the exact ray, does not test a support hole.
 
 17 December 2026 UTC. A weighted local projection prices the skew comparison in the exterior problem uniformly over bounded marks. The estimate kills changes of a tail prediction. Even a stationary zero sector survives it.

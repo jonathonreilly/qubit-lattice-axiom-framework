@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**MW54.** On the matched law of ST54, the first-component transfer inequality (5) only on $1/4<\ell |p_1|<\log 2$ would give a physical edge greater than $0.19/\ell$ above the full kernel. The signed moments of (1) on a total family have separate tests for that edge and simplicity. One extra static sign passes boundedness and fails convergence to the squared mean. Exact sign sampling costs $4^n-1$ in variance even on a constant input. The Wilson inequality is open. [modulated54.md](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.md) · [modulated54.py](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.py) · [MODULATED54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MODULATED54.txt)
+
 **ST54.** Conditional on the common continuum law and analytic inputs of MA54 §5, a zero edge above the whole kernel forces **every nonzero axial light ray into the support**. A hole in any fixed axial energy window now has a sharp implication. At any fixed physical length $\ell$, the best ratio of the forward minus diagonal reflected correlation to the initial reflected norm squared is $M(\ell\mu)$ from (9), over all buffered words and linear combinations. The sharp massless value is $e^{-\pi/2}$. Neither a strict Wilson inequality nor simplicity on the unconditioned law follows. [strict54.md](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.md) · [strict54.py](../../../../../research/mass-gap/ym4d-20261215/followup/strict54.py) · [STRICT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STRICT54.txt)
 
 **QR54.** The exterior prediction of a one-step change of any bounded gauge-invariant mark on a spatial rectangle of $q$ internal links is at most $e^{C_\eta\beta q}R^{-1/3+\eta}$ in mean at distance $R$. This holds even in total variation on the block quotient. Projecting in the interior Wilson weight before tiling leaves only linear fields to invert. Constants and slow signs defeat transfer to the undifferenced mark. [exterior54.md](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.md) · [exterior54.py](../../../../../research/mass-gap/ym4d-20261215/followup/exterior54.py) · [EXTERIOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXTERIOR54.txt)
@@ -828,6 +830,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Establish MW54 (5) at some fixed physical $\ell$ on matched volume-first Wilson laws, or on ordinary stationary cubes with the same analytic inputs. The sufficient bound must include arbitrary states within each first-component sector. Control any extra static contribution independently or obtain the second limit in §1 directly.
+
+- argued: MW54 (1)–(6) under ST54 and the indicated matching. The cheaper two-time control of §4 tests all positive energies reaching zero. The finite band of (5) uses support at positive momentum, not just a zero eigenvalue comparison.
 
 - open: Beat $e^{-\pi/2}$ in ST54 (10) at a common physical length on the total matched algebra, or exclude one fixed axial spectral tube on the 24 averages (7). Control the full zero space separately. Check massless saturation, hidden low masses and heavy probes.
 

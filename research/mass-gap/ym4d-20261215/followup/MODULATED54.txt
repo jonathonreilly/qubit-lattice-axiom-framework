@@ -1,0 +1,5 @@
+signed sums, total variation, and one-label error through n=25
+grid y, threshold 0.53911 0.19872598
+projected first-component ratio 0.71 hidden rate 1.00e-07
+early factor 0.605020, limiting factor 1.203990
+two-time baseline checks static, threshold atom and slower state

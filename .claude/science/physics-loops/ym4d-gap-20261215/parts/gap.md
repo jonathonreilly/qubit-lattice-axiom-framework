@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**RAD50.** In the stationary Wilson law both forward and reverse endpoint informations are at least $c(n/j)^3$ for $\sqrt\beta\ge Cj^4$, $n\ge C j^{1+\varepsilon}$, even after exact flat and spatial averaging. Two decreasing radial tests have opposite biases under the correlated Gaussian. A conditional comparison up to arbitrary shifts pays for exponential upper tails. This makes SEAM50 sharp at fixed microscopic lags in the volume regime. The physical period lies outside the hypothesis. [radial50.md](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.md) · [radial50.py](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.py) · [RADIAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RADIAL50.txt)
+
 **SEAM50 and HAT50.** On the true stationary Wilson pair, for every lag including the exact zero-momentum and flat-neutral average, forward plus reverse information costs at most $C(n^3+\beta n)$. This removes the $\exp(C\sqrt{\log\beta})$ loss in the spatial-volume regime, also for the ordinary and flat-neutral thermal comparison at the stated periods. A short log-free perimeter estimate and linear gauge interpolation with a second moment and a higher moment enter the proof. An extra slow sign still fits the bound. [seam50.md](../../../../../research/mass-gap/ym4d-20261215/followup/seam50.md) · [seam50.py](../../../../../research/mass-gap/ym4d-20261215/followup/seam50.py) · [SEAM50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAM50.txt) · [hat50.md](../../../../../research/mass-gap/ym4d-20261215/followup/hat50.md) · [hat50.py](../../../../../research/mass-gap/ym4d-20261215/followup/hat50.py) · [HAT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HAT50.txt)
 
 **DY50.** The information inside any partition with total orbit diameter $D/\beta$ on the projected odd circle costs at most $C(1+D)e^{2D}\log(B_{j-1}/B_j)$. This permits a finite balanced path of bounded scores at logarithmically growing $D$ with no floor on the heat. A positive weighted share of independent scalar readings in common regular intervals would suffice for the physical recursion. [dyad50.md](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.md) · [dyad50.py](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.py) · [DYAD50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DYAD50.txt)
@@ -751,6 +753,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: RAD50 (1) rules out subvolume reverse cost at fixed weak-field lattice lag. Next exploit bridge length, integrating ultraviolet modes before the two-end comparison. At the physical period bound the exterior-dependent part of the conditional shifts or disprove its required smallness using the massless control. Retain the direction $D(\pi^2\Vert K_j\pi^2)$.
+
 - argued: SEAM50 (7) → at $j/m\sim C_*\log L$ and polynomial projected heat, save spatial volume by using the bridge length in the reverse comparison, targeting $I_j^-=o(L^2/\log^2 L)$ or the weaker CR50 lower-tail requirement. Isolate the actual microscopic cost on this projection first. A bound uniform per site is far too weak.
 
 - argued: DY50 → on a positive fraction of the NE49 odd periods, keep a fixed positive fraction of the squared score difference of two conditionally independent completions inside a common interval with Hardy cost $O(m)$ in (5). Use the actual distribution of prefixes and histories. Test any proposal on the Gaussian soft mode and on suppressed rare channels.
@@ -1304,6 +1308,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check SEAM50 and HAT50 at 66ee246d30aed4f83e2636ad7d453e37ba7512ca. Test the frozen frame, the leading coefficient of the interpolation recursion and the distinction between stationary and projected thermal measures.
 
 - Independently test DY50 at 5206de9cda1c188f315440a1cdec0191e78b0a7b, especially the orbit cell change of row, dyadic straddlers at tiny heat and score centering after conditioning.
 

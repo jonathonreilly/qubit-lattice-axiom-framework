@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. RAD50 tests both directions of the microscopic comparison. A shift left by conditional Gaussian integration suffices for a lower, with opposite radial tests and different uses of the unknown translation. Do not carry this lower past its weak-field hypothesis. The long-bridge upper requires new dynamics.
+
 17 December 2026 UTC. SEAM50 and HAT50 remove the weak-coupling loss in the volume estimate by preserving the exact leading interpolation coefficient. The sufficient stationary target is subextensive. Abandon a one-step comparison for that target if its reverse cost really is extensive.
 
 17 December 2026 UTC. DY50 uses the one-step transfer to pay for information inside cells before reducing the remaining scores to scalar observations. Reverse if conditioning leaves most of the weighted separation across deep valleys even on gapped controls.

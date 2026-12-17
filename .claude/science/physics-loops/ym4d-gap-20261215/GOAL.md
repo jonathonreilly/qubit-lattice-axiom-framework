@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
-lease_until: 2026-12-17T04:49:00Z
+lease_until: 2026-12-17T04:50:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. Use the anisotropic AT43 rectangle proof to bypass the block-lift heat hypothesis. It tests the seven directions through side β^(2−ε) and strengthens the neutral comparison at the same sides. The endpoint β², the matched volume and the genuinely neutral dynamics require separate analysis.
 
 17 December 2026 UTC. Use the charged lower witnesses to pay the magnetic traces needed by an ordinary neutral seed. The cutoff implication is uniform over all larger cubes, with a converse from positive-time matching at small physical sides. No such neutral heat bound has been supplied.
 

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
-lease_until: 2026-12-17T04:49:00Z
+lease_until: 2026-12-17T04:50:00Z
 
 ## State of attack
+
+**AT43, YS43 and SP43.** Iterating narrow detours on the shorter side gives a Wilson rectangle chord ≤C(k,q) log^(k+3)(2β) √(b/β) ℓ^(1/(2k+2)) outside probability β^(−q), 1≤ℓ≤b≤min(n/4,β). This extends all seven slow charges, the full-seed obstruction and the charged input of LC43 §7 to even n≤β^(2−ε) for each fixed ε>0. This argument needs no heat hypothesis, no divisibility by block lengths and no independence of strips. The neutral heat and matching at the physical calibration remain open. [thin43.md](../../../../../research/mass-gap/ym4d-20261215/followup/thin43.md) · [thin43.py](../../../../../research/mass-gap/ym4d-20261215/followup/thin43.py) · [THIN43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THIN43.txt) · [yshift43.md](../../../../../research/mass-gap/ym4d-20261215/followup/yshift43.md) · [spread43.md](../../../../../research/mass-gap/ym4d-20261215/followup/spread43.md) · [spread43.py](../../../../../research/mass-gap/ym4d-20261215/followup/spread43.py) · [SPREAD43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SPREAD43.txt)
 
 **LC43.** All common linear twist sums with the stated positivity and ordinary neutral projection pay seven magnetic rows. Their heat can be bounded from charged lower witnesses. With FW43, a single ordinary neutral heat excess ≤10⁻⁵ at a quarter of a growing seed side s≤β^(3/2−ε) would give norm ≤2^(−2/s) on the neutral vacuum complement of every larger even cube, at every wait. The full test fails there. A vanishing physical seed would force trivial centered matching. The ordinary triangular contrast at a balanced seed measures inverse short heat in both directions. [liftcheck43.md](../../../../../research/mass-gap/ym4d-20261215/followup/liftcheck43.md) · [liftcheck43.py](../../../../../research/mass-gap/ym4d-20261215/followup/liftcheck43.py) · [LIFTCHECK43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFTCHECK43.txt)
 
@@ -535,6 +537,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: AT43 → test the borderline width and look for slow states invariant under all center flips. Determine how much of this regime is seen in actual continuum matching and in the ordinary neutral seed.
+
 - argued: LC43 (9) → estimate the ordinary neutral excess at a large fixed physical seed size with correct tuning, or produce slow neutral states. The converse excludes a vanishing physical seed under nontrivial matching.
 
 - argued: SC43, CC43 and OD43B → supply a short heat estimate and a discriminating late pair or long heat at a common matched tuning. Test the missing lower gradient bound against truly rare normalized directions.
@@ -898,6 +902,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check the differentiated Taylor feature, thin-path overlap bound, short-side iteration and its passage to the infinite-time stationary transfer on arbitrary even spatial cubes.
 
 - Audit the signed twist cohomology on a skew slice, the integer sector weights and deletion, and the adversarial implications for matching at both small and fixed physical sides.
 

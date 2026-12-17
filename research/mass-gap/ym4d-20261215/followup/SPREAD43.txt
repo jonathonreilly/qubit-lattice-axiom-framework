@@ -1,0 +1,8 @@
+path length, number, mean shared links 4 2 7/2
+path length, number, mean shared links 8 16 83/16
+path length, number, mean shared links 16 512 1785/256
+path length, number, mean shared links 31 512 2265/256
+all enumerated paths 8331
+ordered quaternion lift and extraction tests 256
+recurrences 0..300 and all integer block partitions through side 499
+partition bounds 1..64, surjections 1..15, Taylor remainder A=64

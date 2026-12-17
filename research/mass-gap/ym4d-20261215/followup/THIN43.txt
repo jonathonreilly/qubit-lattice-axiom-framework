@@ -1,0 +1,2 @@
+thin geometry cases 374 paths 71978
+short-side recurrences 0..100, width powers epsilon=1/j j=2..500

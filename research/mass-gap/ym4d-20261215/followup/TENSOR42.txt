@@ -1,0 +1,4 @@
+slab KL 0.0020642, rotated correlation 0.0095589, max k2/trace 2.10266
+average square 0.0220492, wrong reversal 0.0201430
+static bit prediction MSE 0.787369 0.220376 0.002010
+unit increment 0.367879 0.953881 0.999999

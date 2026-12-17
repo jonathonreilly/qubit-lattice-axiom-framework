@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TR42 and AX42 replace joint sign conditioning by the actual one-string information budget. Seek a bound on the dependence between parallel rows that is cheaper than repeating a full torus heat per row. Test whether the predicted static variable can be approximated by a single line, including a shared sector. Reverse if the proposed simplification admits AX42’s gapless control.
+
 17 December 2026 UTC. Test the spectral projection on the undifferenced marginal innovation before the wait, since a vanishing prediction error there could suffice. A hidden sector defeating the marginal premise requires a separate zero-energy test. Attack heat at physical periods, the crossing and after-wait loss independently. Main rules still at 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Unconfirmed launcher only dispatches and relays. Research roles use OpenAI GPT-6.3 Astra at max, same family.
 
 17 December 2026 UTC. Following SP41, seek a sparse prediction estimate together with an actual information saving for every centered bounded probe in a total matched family. Test joint conditioning first, since separate information can miss a common bit. Reverse the route if a surviving sector fails either premise. Continue the unsmoothed crossing, the pressure bounds and the after-wait derivative estimate in parallel. The adverse high-β comparison remains conditional. No solution or independent review.

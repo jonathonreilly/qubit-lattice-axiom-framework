@@ -1,0 +1,3 @@
+line 4 max E p^2=0.000061044, reflected pair=0.062500000
+line I=0.002096043682, projected lhs=0.56250000, rhs=1.03594129
+corners pairwise independent, last E p^2=0.00390625, field I=0.52129375

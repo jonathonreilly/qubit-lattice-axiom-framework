@@ -3,6 +3,8 @@ lease_until: 2026-12-17T03:21:00Z
 
 ## State of attack
 
+**TR42 and AX42.** On the original spatial side, log heat at physical time C log L of order L^(δ+o(1)), δ < 1, or δ = 1 with log heat o(L), gives the conditional positive edge (3−δ)/C on a total matched bounded family above the entire kernel. The predictor of an undifferenced sign from preceding signs on its side, divided by a slowly decreasing sign strength, recovers the whole projection below each fixed interior threshold in averaged second norm. Joint sign conditioning adds at most 2I/N to the average prediction square. A second route uses axial reflection and line information. A clustering, gapless control with log heat L^(1+o(1)) defeats an extrapolation beyond this range. The requisite Wilson heat, vacuum simplicity and interacting identification remain open. [tensor42.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor42.md) · [tensor42.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor42.py) · [TENSOR42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR42.txt) · [critic42.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic42.md) · [critic42.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic42.py) · [CRITIC42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC42.txt)
+
 **Round 42 target.** Test each original undifferenced word on the low-energy projection of its one-string innovation. This targets the joint-conditioning and strict-rate costs together. Look for an unobserved static variable before relying on the marginal estimate. [Prior work](../prior/round42.md)
 
 **Round 41 handoff.** A sparse two-string criterion could test the entire centered matched span including energy zero. The required pair of bounds remains open at an interacting matching. On the conditional Maxwell trajectories a surviving fixed signal violates the information bound. An intermediate chart covers arbitrarily delayed patches in LS41 §3. [Sources, failed tests, fourteen reproduced diagnostics and next estimates](../../../../../research/mass-gap/ym4d-20261215/followup/sources41.md)
@@ -500,6 +502,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TR42 (1)–(7), AX42 (1)–(4) and appendix → obtain log Z at the physical logarithmic period of order o(L), or test the line divergences and paired information separately. Rule out a shared zero-energy variable by the vanishing axial plateau or a different estimate. Independently verify the n⁴ torus comparison, tilt and large-volume limit.
 
 - open: on one new nontrivial matching bound sparse histories by shells without losing joint conditioning, obtain the independent information or heat estimate there, and prove totality including all sectors. In parallel test the seam obstruction m⁴/λ^(37/10) and a physical-interval lower gradient response after arbitrary waits. Verify the chart, projection, matching and power limits independently before relying on them.
 

@@ -1,0 +1,8 @@
+4 1 mixture second 5/4 block bound 5/4 fixed 2
+6 2 mixture second 26/15 block bound 16/9 fixed 4
+7 3 mixture second 96/35 block bound 27/8 fixed 8
+6 6 mixture second 64 block bound 64 fixed 64
+block 2 growing raw second 2 average second 3/2
+block 4 growing raw second 4 average second 7/4
+block 16 growing raw second 16 average second 31/16
+block 128 growing raw second 128 average second 255/128

@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead49
-lease_until: 2026-12-17T10:37:00Z
+lease_until: 2026-12-17T10:45:00Z
 
 ## State of attack
+
+**RD49.** Uniformly deleting $k$ candidate link readings among disjoint plaquettes costs $O(k(k/N)^a)$ in log moment for $a=1/8192$, on both the raw pair and the projected circle. At $\mathcal W=L^{4/3}/\log L$ the necessary covariance test survives deletion of order $\mathcal W(N/\mathcal W)^{a/(1+a)}$ readings for typical fixed masks on the NE49 hypotheses. The charge for worst-case masks and the interior upper are separate. [random49.md](../../../../../research/mass-gap/ym4d-20261215/followup/random49.md) · [random49.py](../../../../../research/mass-gap/ym4d-20261215/followup/random49.py) · [RANDOM49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RANDOM49.txt)
 
 **NE49.** At fixed polynomial tolerance the centered information at precision $\beta/(1+c/\sqrt{N\log m})$ is $O(\Delta+m^{-2})$ on either quotient. With bounded projected heat and the cited matching, each extra invariant would give a bounded linear family visible even after deleting $c_1 L^{4/3}/\log L$ suitably located link observations and increasing noise on the others. There is no bound yet on the remaining interior integral. [noise49.md](../../../../../research/mass-gap/ym4d-20261215/followup/noise49.md) · [noise49.py](../../../../../research/mass-gap/ym4d-20261215/followup/noise49.py) · [NOISE49.txt](../../../../../research/mass-gap/ym4d-20261215/followup/NOISE49.txt)
 
@@ -728,6 +730,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: RD49 → control the interior large-covariance integrand for a positive fraction of deterministic masks at the stated scale. Allow arbitrary linear combinations on the true input, and keep the high-loss rare fields.
 
 - argued: NE49 → control (5) up to the earlier precision on the projected Wilson arc. Separately for bounded projected heat, try to violate (12) by choosing the deleted sites before observing the field. Audit the uniform witness Gram and projected face moments.
 

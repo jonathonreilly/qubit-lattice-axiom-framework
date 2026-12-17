@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Track the rectangle and radial orders explicitly. The window now has a subpower loss from β². For arbitrary marked blocks, control the skew part at the same period before using the trace. Tests of the full and neutral heat stay separate.
+
 17 December 2026 UTC. Use the anisotropic AT43 rectangle proof to bypass the block-lift heat hypothesis. It tests the seven directions through side β^(2−ε) and strengthens the neutral comparison at the same sides. The endpoint β², the matched volume and the genuinely neutral dynamics require separate analysis.
 
 17 December 2026 UTC. Use the charged lower witnesses to pay the magnetic traces needed by an ordinary neutral seed. The cutoff implication is uniform over all larger cubes, with a converse from positive-time matching at small physical sides. No such neutral heat bound has been supplied.

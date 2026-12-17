@@ -1,0 +1,3 @@
+dyadic endpoint cases 1546 factor 2 fails True
+degrees checked through p=24, zero-gradient omissions 23
+integer short-side choices 7599 strict margins verified

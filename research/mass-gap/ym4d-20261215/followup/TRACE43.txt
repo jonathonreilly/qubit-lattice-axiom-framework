@@ -1,0 +1,2 @@
+cases 240 largest pair, HS and trace ratios 0.9999988186 0.9999985088 0.9999987584
+bipartite single ratio 1.0093502962 paired identity residual 1.1e-16

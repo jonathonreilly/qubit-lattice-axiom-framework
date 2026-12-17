@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead43
-lease_until: 2026-12-17T04:41:00Z
+lease_until: 2026-12-17T04:49:00Z
 
 ## State of attack
+
+**FW43 and FC43.** For every fixed 0<ε<1/2, even n→∞ with n≤β^(3/2−ε), seven different electric charges on the ordinary Wilson transfer have one-step losses o(1/n), uniformly after all waits. Thus liminf Z_{n/2}≥8. Spreading a winding over one strip keeps a transverse frequency sum and an adjoint reflection norm floor. A circle estimate restores the two endpoint gauges at a single polynomial cost, removing the heat assumption also for the trial states. This rules out LF43’s full small-deficit seed on growing sides n=O(m) under RH41. The states are nonlocal and no neutral or matched edge follows. [fan43.md](../../../../../research/mass-gap/ym4d-20261215/followup/fan43.md) · [fan43.py](../../../../../research/mass-gap/ym4d-20261215/followup/fan43.py) · [FAN43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FAN43.txt) · [fancheck43.md](../../../../../research/mass-gap/ym4d-20261215/followup/fancheck43.md) · [fancheck43.py](../../../../../research/mass-gap/ym4d-20261215/followup/fancheck43.py) · [FANCHECK43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FANCHECK43.txt)
 
 **BC43 and WB43.** On the named local chart and true tree inputs, the signed Bianchi pairing vanishes for the stated deterministic coexact tests, and two dyadic transports agree in first norm, for λ^0.9 ≤ m ≤ λ^(37/36−δ), λ=√β, with fixed small δ>0. Local coupling at every distance from the chart boundary controls the second moment of the nonlinear curl. A massive Gaussian curl passes the same closedness test. The law on exact forms, the crossing and the gap remain open. [cross43.md](../../../../../research/mass-gap/ym4d-20261215/followup/cross43.md) · [cross43.py](../../../../../research/mass-gap/ym4d-20261215/followup/cross43.py) · [CROSS43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CROSS43.txt) · [bccheck43.md](../../../../../research/mass-gap/ym4d-20261215/followup/bccheck43.md) · [bccheck43.py](../../../../../research/mass-gap/ym4d-20261215/followup/bccheck43.py) · [BCCHECK43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/BCCHECK43.txt)
 
@@ -529,6 +531,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: FW43 and FC43 → extend the rectangle range and determine the fate of the charged trial states under matching. Obtain an actual neutral heat upper bound or an adverse slow neutral trial at the requested calibration.
+
 - argued: BC43 and WB43 given the indicated local estimates → control the true drift on the exact forms on the same overlap without putting the signed residual back in absolute value.
 
 - argued: TS43 (8) and OD43 (1), (1a), (4)–(6) → bound the original undifferenced pair or prove a derivative lower response on the actual Wilson law. Preserve all rare transitions.
@@ -886,6 +890,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Reconstruct the FC43 circle reflection, projection price and FW43 seven-sector norm floor independently, including the stationary order of limits.
 
 - Independently examine the localized restoration and determinant at the original chart boundary, the ordered subtree Hessian and the dyadic prefix changes in BC43 and WB43.
 

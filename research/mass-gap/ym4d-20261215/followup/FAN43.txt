@@ -1,0 +1,9 @@
+length, paths, squared usage, bound 5 4 4.1111111 6.3333333
+length, paths, squared usage, bound 16 22 6.8726190 10.7464286
+length, paths, squared usage, bound 31 80 8.5986106 13.3354160
+length, paths, squared usage, bound 64 324 10.4789039 16.2027308
+exact radial checks 606
+power balances passed
+side, initial, late, pure slow 8 0.368086224 0.984230948 0.984496437
+side, initial, late, pure slow 64 0.367879441 0.999755889 0.999755889
+side, initial, late, pure slow 512 0.367879441 0.999996185 0.999996185

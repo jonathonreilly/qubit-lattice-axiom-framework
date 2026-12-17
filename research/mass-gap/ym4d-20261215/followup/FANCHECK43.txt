@@ -1,0 +1,4 @@
+marked cuts 486 maximum cut and penalized ratios 0.8625204979 0.5882539820
+arc 1 physical MGF, HS upper, wrong-sign squared norm / correct 1.130636386 1.191625405 0.816571857
+arc 2 physical MGF, HS upper, wrong-sign squared norm / correct 1.159740450 1.257193785 0.733617131
+arc 3 physical MGF, HS upper, wrong-sign squared norm / correct 1.166364125 1.376545478 0.527797803

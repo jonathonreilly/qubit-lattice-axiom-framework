@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**HD54 (6).** At $M=16p$ the full earlier excited heat $S(8p)\le5$ and the squared filter at $z=2/5$ at most seven suffice for the $1/44$ seed. This charges each spectral level at its own weight. The massless zero-momentum oscillator fails the budget at every allowed shift. ET54 (3) specifies cylinder support explicitly. [hard54.md](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.md) · [hard54.py](../../../../../research/mass-gap/ym4d-20261215/followup/hard54.py) · [HARD54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HARD54.txt)
+
 **TN54.** Conditioning on a forest of Gaussian directions loses no joint invariant pair information. A geometric walk tests relative loss after every wait. Keeping just one rank-one replacement costs $\exp[-\Theta(|F|/\beta)]$ even in the variational comparison, so that uncorrected lower cannot suffice on a full large tree. The positive expansion retains only $O(|F|/\beta)$ active tree crossings on average. The relative lower on surviving covariance is open. [tensor54.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.md) · [tensor54.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor54.py) · [TENSOR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR54.txt)
 
 **LT54.** The stationary diagonal restricted to a high-mass set controls the number of slow eigenvalues of its first-return transition. The clock allowing excursions has an explicit cost after pruning, with a bound using only the omitted mass. A three-row chain defeats pricing it before pruning. A second invariant on the matched construction would still give a bounded witness on the full slice under the stated short heat and count assumptions. [lift54.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.md) · [lift54.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift54.py) · [LIFT54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT54.txt)
@@ -818,6 +820,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Prove the earlier heat and filtered trace bounds after HD54 (6) with the actual Wilson vacuum on the same cube. Test a massless and a lone collapsing mode for any proposed estimator.
+
+- argued: HD54 (6) via the scalar positive polynomial. The earlier strict filter (4) has a separate individual-level conclusion.
 
 - open: Obtain a strict common lower in TN54 (7) for the surviving signal on all generating readings, including after unbounded fixed waits. Use the exact conditional kernel, its nonnegative mixture or another factorization preserving the true pair. An absolute discarded mass is insufficient.
 

@@ -121,6 +121,18 @@ def edge():
 
 
 if __name__ == "__main__":
+    # Independent exact Bernstein certificate on x in [2/5,1].
+    from math import comb
+    def bernstein(lo,hi):
+        # Polynomial 2+(10x-4)^4-750x^8 on a local unit interval.
+        a = [F(2)*(j==0) + (comb(4,j)*(10*lo-4)**(4-j)*(10*(hi-lo))**j if j<=4 else 0)
+             - 750*comb(8,j)*lo**(8-j)*(hi-lo)**j for j in range(9)]
+        return [sum(a[j]*F(comb(i,j),comb(8,j)) for j in range(i+1)) for i in range(9)]
+    floor = min(min(bernstein(F(k,100),F(k+1,100))) for k in range(40,100))
+    assert floor > 0 and 750*F(2,5)**8<2
+    assert 2+(10*F(1,2)-4)**4 < 800*F(1,2)**8
+    assert F(17,750) < F(1,44)
+    print("minimum Bernstein coefficient", floor, "coefficient 800 fails at 1/2")
     constants()
     crossing()
     edge()

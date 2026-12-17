@@ -103,6 +103,29 @@ $$
 $$
 The same projected coordinates work simultaneously for every $z$ because $x^4P_z(x)\ge1/16$. Apply Markov to $e^{-\lambda\chi_r^2}$ with expectation $(1+2\lambda)^{-r/2}$ and $2\lambda=q^{-1}-1$. Thus a proved probability above the last bound would exclude that level even with adaptive $z$, and the early heat premise would then give (1). Reusing one Gaussian $r$ times loses the exponent. A Gaussian prior of small variance in the dangerous direction loses the threshold. An unsmoothed standard Gaussian in the infinite-dimensional Hilbert space is not a random unit vector. No access to these images is inferred from the thermal oracle.
 
+### 4.1. Paying for the whole filtered trace
+
+A less restrictive **seed** test, due to seedcrit54, does not first exclude each $x\ge1/2$. It permits such levels so long as their total cost is small. At the same times,
+$
+ 750 S(16p;B)\le 2 S(8p;B)+
+              \inf_{0\le z\le2/5}[5(1-2z)]^4 F_z .                  \tag{6}
+$
+In particular $S(8p;B)\le5$ and $F_{2/5}\le7$ suffice since $17/750<1/44$. The second reading now has 1792 times the earlier numerical allowance. It remains a full spectral test. Its scalar comparison is
+$
+                 750 x^8\le2+(10x-10z)^4\quad(0\le x\le1).
+$
+For $x\le2/5$ drop the fourth power. Otherwise the hardest $z$ is $2/5$. With $t=2x-1$, it suffices that
+$
+ f(t)=128[2+(1+5t)^4]-375(1+t)^8\ge0 .
+$
+On $[-1,0]$, $1+5t\le(1+t)^3$ gives $f'(t)\le2560(1+t)^9-3000(1+t)^7\le0$. On $[0,1]$ bound powers five to eight by $t^4$ in the subtractions. This leaves
+$9-440t+8700t^2+43000t^3+18875t^4>0$
+by the negative discriminant of the quadratic part. Multiply by $x^8$ and sum. With coefficients $100(z^2,-2z,1,-(1-z)^2)$ the thermal experiment above directly reads the rescaled term with the same absolute coefficient ceiling.
+
+For fixed $z=2/5$ and $F_z>0$ the probability of a Gaussian mean at most $qF_z$, $0<q<1$, is at most $(qe^{1-q})^{r/2}$. Normalize the eigenvalues of $A_z^*A_z$ to weights $w_j$ of sum one. Independence in an eigenbasis gives the negative exponential moment of the normalized sum as $\prod_j(1+2\lambda w_j)^{-r/2}\le(1+2\lambda)^{-r/2}$ for $\lambda>0$, by expansion and limits. Optimize as in (5). This claim uses fixed $z$. Equation (6) with an infimum is a deterministic bound. Selecting a minimum from random data requires its own validation.
+
+For the [DS52](discrimination52.md) free gas at $aM=t$, $L=2t$ after refinement, the light zero-momentum oscillator already has $x=e^{-1/32}$ on its first excitation. Thus $x^8(10x-10z)^4>7$ for **all** allowed $z$. Massive free modes instead satisfy (6)'s sufficient inequalities at sufficiently large fixed $t$ after refinement since $S(8p)$ tends to zero as $t\to\infty$ and the polynomial is bounded on $[0,1]$. Adding a single level $x\to1$ to a visible massive spectrum violates the rescaled budget even when its overlap with selected inputs is negligible.
+
 ## 5. Attempts to break the tests
 
 * On $5001$ equally weighted states take $R=\rho I+(1-\rho)\Pi$, $\rho^p=2/5$. With $z=2/5$ the second reading vanishes while $S(8p)=3.2768$ and $S(12p)>0.08$. Both earlier raw traces miss the $1/44$ threshold. The final trace is below that threshold. The strict pass in (4) and the failure of the earlier $1/44$ tests persist at $\rho^p=0.39$ and $0.41$. At fixed $ap$ these are gapped comparisons. They have strictly positive reversible kernels and a nonnegative crossing square root.

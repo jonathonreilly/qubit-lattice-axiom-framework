@@ -17,7 +17,7 @@ Here is a proof via arbitrary dependent replicas. Let $\nu$ be a jointly transla
 
 Translate only the second field by one step and reapply reflection symmetry. The new law satisfies exactly the same DLR specification because each interaction uses only one layer, and it is still invariant under simultaneous translations. Pull back and compose the two reflections. This proves invariance under the translation of the **second field alone** by two steps. Consequently for bounded cylinder functions $F,G$ and second marginal $\nu_2$,
 $$
-       E_\nu F(X)G(Y)=E_\nu F(X)\,E_{\nu_2}(G\mid\mathcal I)(Y).   \tag{2}
+       E_\nu[F(X)G(Y)]=E_\nu[F(X)\,E_{\nu_2}(G\mid\mathcal I)(Y)].   \tag{2}
 $$
 Indeed average over these even shifts, use mean ergodicity and CU52 (1) and §3 on $\nu_2$. Gauge invariance of the laws under independent finitely supported transformations follows from DLR, so reflection symmetry on gauge-invariant tests implies the assertion on cylinders by local gauge averaging. Repeating on the first factor leaves only the joining of the two invariant algebras. No independence of the unconditional fields has been assumed.
 
@@ -32,7 +32,7 @@ A pair of identical samples is not a permitted joining. At fixed positive coupli
 
 ## 2. A finite bound before conditioning at infinity
 
-Let $\mathcal B_R$ be the exterior of the links with both endpoints in $[-R,R]^4$. For each fixed real continuous gauge-invariant axial-odd mark $G$, $|G|\le1$, and $\epsilon\in(0,1]$, let $d,K$ be the pitch and skew operator bound of CU52 §2 at tolerance $\epsilon$. Enlarge $d$ to contain the mark and all the moved supports. Uniformly over translation-invariant DLR laws, for $R\ge C d$,
+Let $\mathcal B_R$ be the exterior of the links with both endpoints in $[-R,R]^4$. For each fixed real continuous gauge-invariant axial-odd cylinder mark $G$, $|G|\le1$, and $\epsilon\in(0,1]$, let $d,K$ be the pitch and skew operator bound of CU52 §2 at tolerance $\epsilon$. Enlarge $d$ to contain the mark and all the moved supports. Uniformly over translation-invariant DLR laws, for $R\ge C d$,
 $$
  E|E(G\mid\mathcal B_R)|\le \epsilon+
           C(1+K)d^2\sqrt{(1+\beta)/R}.                             \tag{3}
@@ -44,7 +44,7 @@ $$
  \frac1M\sum_b |E(G_b\mid\text{box exterior})|
      \le\epsilon+(4+K^2/2)t+C(1+\beta)R^3/(Mt).
 $$
-No union over signs is needed. The radius-$R$ box centered at each tile contains the tiled box. Its exterior is a smaller sigma algebra, so the expected absolute conditional mean can only decrease there. Average, use stationarity and optimize $t$, using the trivial bound 1 when the choice exceeds $1/4$. This proves (3). Alternatively (3) alone implies that the tail projection kills odd marks. Composition of site and bond reflections then makes every projected cylinder translation invariant.
+No union over signs is needed. The radius-$R$ box centered at each tile contains the tiled box. Its exterior is a smaller sigma algebra, so the expected absolute conditional mean can only decrease there. Average, use stationarity and optimize $t$, using the trivial bound 1 when the choice exceeds $1/4$. This proves (3). For local gauge averaging against a finite exterior take all edges incident to the transformed vertices strictly inside the box. Alternatively (3) alone implies that the tail projection kills odd marks. Composition of site and bond reflections then makes every projected cylinder translation invariant.
 
 For any fixed bounded real local $F$, $\|F\|_\infty\le1$, put $a_R(F)=\|E(F\mid\mathcal B_R)\|_2$. For a time shift $U$, let $b_R=E|E(F-UF\mid\mathcal B_R)|$. For $1\le k\le R/2$,
 $$

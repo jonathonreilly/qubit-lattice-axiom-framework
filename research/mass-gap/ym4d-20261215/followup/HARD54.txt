@@ -1,3 +1,4 @@
+minimum Bernstein coefficient 307483563811/10000000000000 coefficient 800 fails at 1/2
 rational bounds on A, B, log(44) (display rounded) 1.2565287 3.7746826 3.7841840
 rounded one-step upper map within bound
 Ising signed increments 360, max residual <1e-10, deleting convex term fails by >1e-4

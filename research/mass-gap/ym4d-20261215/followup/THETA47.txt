@@ -1,0 +1,18 @@
+rows b=2 G=0.01893961 prefix=0.91749453 last=0.06356586 reuse=1
+rows b=4 G=-0.06042667 prefix=0.93740825 last=0.12301843 reuse=1
+rows b=6 G=-0.09297102 prefix=0.91434245 last=0.17862857 reuse=1
+insertion product=0.97261858 vacuum replacement error off vacuum=0.04361387
+Gram translated signal=0.22940399 bound=20.62985171 remainder=0.00082743
+spectrum b=2 hidden G=-0.000001000 leading tail=-0.000001000
+spectrum b=4 hidden G=-0.000002000 leading tail=-0.000002000
+spectrum b=8 hidden G=-0.000004000 leading tail=-0.000004000
+spectrum b=32 hidden G=-0.000016000 leading tail=-0.000016000
+spectrum b=128 hidden G=-0.000063996 leading tail=-0.000064000
+spectrum b=512 hidden G=-0.000255935 leading tail=-0.000256000
+L=512 massive logH=7.451e-09 hidden W=1.49e-08 massless subset=26
+L=1024 massive logH=9.313e-10 hidden W=1.863e-09 massless subset=124
+L=2048 massive logH=1.164e-10 hidden W=2.328e-10 massless subset=342
+common input rank=2 rare sign probability=0.001
+empirical k=4 G=-0.038816 mean=0.137911 false sign=0.970600
+empirical k=16 G=-0.038816 mean=-0.020957 false sign=0.852499
+empirical k=64 G=-0.038816 mean=-0.036327 false sign=0.525610

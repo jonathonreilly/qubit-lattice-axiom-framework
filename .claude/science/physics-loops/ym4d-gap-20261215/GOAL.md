@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. CE43 combines a positive first spectral difference from an eighth-order stencil with growing differences to control the modes missed by spatial averaging. Seek a strict long threshold without presupposing the vacuum. If a slow level at energy o(1/L) is visible, test the sector and the original late pair before any physical conclusion.
+
 17 December 2026 UTC. Follow the two-circle estimate at the original period and challenge the row saturation with other spatial directions. Reverse this route if a common low-information sector still saturates it. Keep the unsmoothed crossing separate from the comparison at higher test couplings.
 
 17 December 2026 UTC. Round 42 closes with a stronger conditional heat and late-pair target and an upper power for the prescribed crossing. First test the normalized pair collision on a matched sequence, keeping independent replicas. The next comparison needs a price beyond the critical nonlinear curl product. Stop this argument if a retained massless local signal defeats the short heat.

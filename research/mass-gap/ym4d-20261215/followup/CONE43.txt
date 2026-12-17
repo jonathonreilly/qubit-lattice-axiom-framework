@@ -1,0 +1,10 @@
+HS identity and Perron price, including rank-one negative control: exact
+odd sign, 4th and 8th cancellations and deletion control: exact
+shell exponents 2 and 4: exact
+bare b=1, L=512, scaled required constant 267.119
+bare b=1, L=8192, scaled required constant 25891
+bare b=1, L=131072, scaled required constant 3.18482e+06
+bare b=0.0001, L=512, scaled required constant 1.72817e-06
+bare b=0.0001, L=8192, scaled required constant 0.000167232
+bare b=0.0001, L=131072, scaled required constant 0.0205604
+bare L^-2 level survives order test

@@ -3,6 +3,8 @@ lease_until: 2026-12-17T04:23:00Z
 
 ## State of attack
 
+**CE43.** On the true stationary transfer the low-energy weight tested with min(1,Lx)² is bounded by a constant times Zₙ⁄₂² [E² + (1 + log L)³/L²] for fixed physical support. On any positively matched total bounded family, liminf Zₙ⁄₂ < 2 would suffice for vacuum simplicity without a short heat assumption. A separate short heat would still be needed here for the positive edge. Neither bound has been obtained at the interacting matching. [cone43.md](../../../../../research/mass-gap/ym4d-20261215/followup/cone43.md) · [cone43.py](../../../../../research/mass-gap/ym4d-20261215/followup/cone43.py) · [CONE43.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONE43.txt)
+
 **Round 43 attack.** [Prior evidence and falsification tests](../prior/round43.md). Test whether a second spatial direction can make a hidden slow label pay more than the one-row price. In parallel attack the actual normalized short collision and the nonlinear loss at the specified crossing. A positive edge above a potentially large kernel leaves the vacuum problem open.
 
 **Round 42 handoff.** [The first-flip target, alternative pressures, crossing, two reading records and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources42.md). At physical period C log L, a fixed polynomial upper on the normalized heat itself and decay of every original centered return at L/2 would suffice for a unique vacuum and edge at least 3/C on a total nontrivial matching. Both estimates and the interacting construction remain open. The local massless comparison outside the first crossing violates the short test. No claim for general Yang–Mills.
@@ -521,6 +523,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: CE43 (1) on the GA30 and DT40 transfer inputs → vacuum simplicity for total matched bounded words if the full long heat has liminf below two. Prove this heat test or exclude the remaining o(1/L) weight. No positive edge from CE43 alone.
+
 - open: next use RF42 on one specified tuning. Estimate the bounded independent-pair collision read at length C log L from below by an inverse power of L, then test the undifferenced reflected pair at L/2 without subtracting a candidate phase. Try to falsify both on the actual crossing. In parallel improve a nonlinear curl cost at √β of order m. Neither sign of the gap is presumed.
 
 - argued: RF42 (1)–(5) → prove Z₂ᵤ ≤ L^K for fixed K on the same tuned Wilson sequence and rule out a persistent centered reflected pair at physical length L/2. Try separately to certify a small transverse grid information cost if a full heat bound is too expensive. A stationary Markov bit saturates the logarithmic row gain.
@@ -870,6 +874,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently examine CE43 (1)–(10), especially temporal parity, the closing shift, the factorial price and the small-energy cutoff. Same-family readings cannot confer standing.
 
 - Seek independent review of the research texts through 9c445110422622e3a677bae0e5ece9483c7dd5e1, especially TR42 (1)–(7), AX42 §1 and appendix, PL42 (1)–(10), BF42 (3)–(9), QB42 §§2–3 and RF42 (1)–(5). Try to invalidate the diagonal comparison, symmetry of the time bit, reflected disjointness, rare-prefix entropy, scale choices or passage to the full vacuum complement. Also check LF42’s skew closure and OM42’s representation and loss. No external review was requested through a message or PR.
 

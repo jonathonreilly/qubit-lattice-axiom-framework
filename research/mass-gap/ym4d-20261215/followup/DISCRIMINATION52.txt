@@ -1,0 +1,15 @@
+double and simple roots 2 exact, total variation of b 3.56790123
+double and simple roots 4 exact, total variation of b 3.85784100
+double and simple roots 8 exact, total variation of b 3.87790744
+double and simple roots 12 exact, total variation of b 3.87798603
+wait, fixed increment ratio, double ratio 10 0.367879441 4.53999298e-05
+wait, fixed increment ratio, double ratio 100 0.367879587 4.95234341e-12
+wait, fixed increment ratio, double ratio 1000 0.984150903 1.53812567e-05
+wait, fixed increment ratio, double ratio 1000000 0.999984000 1.52589111e-05
+side, massive upper, light lower 100000 3.15268e-20 1.14595e+06
+side, massive upper, light lower 10000000 5.57939e-26 4.2104e+11
+side, massive upper, light lower 1000000000 1.27481e-31 1.98075e+17
+finite lattice dispersion and source normalization pass
+Gaussian tilted factors, both parities pass
+radial quotient at spacing 0.02 0.66666669667
+radial quotient at spacing 0.005 0.66666666714

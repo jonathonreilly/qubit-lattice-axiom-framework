@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead52
-lease_until: 2026-12-17T14:39:00Z
+lease_until: 2026-12-17T14:37:30Z
 
 ## State of attack
+
+**DS52 and the next Wilson estimate.** A fixed gapped and gapless pair of comparison theories agree on every fixed finite list of short-scale sine moments to every algebraic order, with strict doubled failure and bands on all finer dyadic scales. One bounded filtered signal still has return asymptotic to a positive multiple of $t^{-16}$ in the gapless theory. After any fixed physical increment its late squared-norm ratio tends to one. The logarithmic heat test separates them. On the corresponding normalized Gaussian transfers the ordered ratio of total information to $2j$ times its loss tends to $2/3$ with the light species. It is at most $2/t$ after refinement in the massive theory. The Wilson ratio, matching and vacuum remain open. [discrimination52.md](../../../../../research/mass-gap/ym4d-20261215/followup/discrimination52.md) · [discrimination52.py](../../../../../research/mass-gap/ym4d-20261215/followup/discrimination52.py) · [DISCRIMINATION52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DISCRIMINATION52.txt) · [sources52.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources52.md)
 
 **PO52.** On the actual tilted Wilson law the loss in CR52 (2) is at least $c/(1+\beta)$ times the conditional information from simultaneous changes to a full color of spatial links in both the true slice and its private completion. A constant fraction survives up to exponentially small cost per selected link. For actual links alone with ordinary gauge projection one can take half the conditional information up to $C_c|S|e^{-c\beta}$ for every $c<9/2$, at either temporal parity. This does not control what the exterior already predicts. [posterior52.md](../../../../../research/mass-gap/ym4d-20261215/followup/posterior52.md) · [postsharp52.md](../../../../../research/mass-gap/ym4d-20261215/followup/postsharp52.md) · [posterior52.py](../../../../../research/mass-gap/ym4d-20261215/followup/posterior52.py) · [POSTERIOR52.txt](../../../../../research/mass-gap/ym4d-20261215/followup/POSTERIOR52.txt)
 
@@ -785,6 +787,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: bound the collective part of $I_j$ in CR52 on one matched construction. In the ordered test, seek $\alpha<1/3$ and vanishing scaled residual as in sources52 §1, or the GA30 heat size with separate vacuum control. DS52 §6 gives a quantitative failure case for the precise observation test. Check whether further conditioning preserves a mode of arbitrarily small positive weight or a static sector. Prove physical-scale matching and uniform projection estimates on the same family before interpreting a lower edge.
+
 - argued: PO52 local contraction at fixed regulator, including the ordinary thermal cost and the asymmetric private estimate → control the information already predicted by the exteriors on the same tilted law. At $\beta=o(j)$ it would suffice for the best color to carry a sufficiently large multiple of $(1+\beta)/j$ of the total, with the CR52 scaled defects. Test a hidden coherent slow variable before summing or iterating any conditional estimates.
 
 - argued: OB52 fixed-support diagonal obstruction and one untwisted example → estimate the approximation error after physical projection or with growing longitudinal supports on all four lines, including the operator and disjoint-tile costs in a refining limit.
@@ -1370,6 +1374,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Open independent audit of DS52, including cancellation to every order, finite-cube cyclicity, Gaussian crossing normalization and ordered limits. Independently audit the [PO52 comparison](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/72c7c23bdd70dd7c8acbaead4bbdf3c962f58ba6), the earlier six-color reductions and unresolved hypotheses in sources52. Same-family rereadings confer no independent standing.
 
 - Open independent check of the private completion, target redraw, uniform radial inequality, spatial bond deletion and five-neighbor average for PO52, and OB52's growing-support variant at [the previous commit](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/1efb7509f6f5d7c486752e1ff09e9f40371f3d27).
 

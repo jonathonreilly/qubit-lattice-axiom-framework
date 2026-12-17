@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**AF41.** Given earlier Wilson inputs, averaging aligned quaternions before imposing the random divergence gives a chart with polylogarithmic maximum scaled link for √β ≥ M^(1+δ) through M¹⁰. At √β ≥ M^(6/5+δ), TB41 also controls the centered curvature against every deterministic ball weight in this frame. The quadratic curl cost still needs a separate estimate. [averagedframe41.md](followup/averagedframe41.md) · [averagedframe41.py](followup/averagedframe41.py) · [AVERAGEDFRAME41.txt](followup/AVERAGEDFRAME41.txt)
+
 **TB41.** Under the stated Wilson estimates, arbitrary deterministic weights bounded by l⁻² on a side-l dyadic cell give a uniformly bounded second moment for the transported curvature at m^(6/5+δ) ≤ √β ≤ m⁹. This uses the actual marked row kernel. The crude divergence bound on a row fails the power test. [tree41.md](followup/tree41.md) · [tree41.py](followup/tree41.py) · [TREE41.txt](followup/TREE41.txt)
 
 **Round 40 handoff.** The high-β local-state argument is a conditional massless comparison even for arbitrary bounded localized words. It is separate from the sharper unsmoothed first-crossing bound in CR40 and from the conditional tensor and pressure tests. Sources40 collects dependencies, adverse evidence, primary passages and the seventeen reproduced diagnostics. No interacting construction, independent review or solution. [sources40.md](followup/sources40.md)

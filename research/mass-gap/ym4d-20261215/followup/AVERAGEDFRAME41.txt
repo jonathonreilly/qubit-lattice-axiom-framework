@@ -1,0 +1,5 @@
+translated seam counts exact, telescope exponents at 6/5 are -1/10, 0
+aligned frame equivariant, largest single-shift excess 0.457119
+lambda   64  scaled derivative error 1.220841  aligned 0.045881  misaligned 2.403700
+lambda  256  scaled derivative error 1.215366  aligned 0.011450  misaligned 2.404302
+lambda 1024  scaled derivative error 1.213961  aligned 0.002861  misaligned 2.404340

@@ -1,0 +1,4 @@
+planar sum, Abel, lost edges: -2546 -2546 -922
+single, double predictor squares: 729/4096 10133375554529489391/18001175986476941312
+gapped, rare static, gapless at wait 700: 1/4 1.000000 1401/1403
+two walls, error upper without refresh: 0.003163

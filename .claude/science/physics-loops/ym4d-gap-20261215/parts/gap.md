@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**MA55 and EN55.** A cumulative calibration leaves a nonzero signal at every sufficiently fine scale in almost every simple time phase. A separate calibration gives simplicity on the entire unconditioned packet algebra. The entropy estimate for a pattern of parallel faces and a two-difference annular bound allow the lower calibration scale $\beta^{1/4}/\sqrt{\log(2+\beta)}$. A bounded packet still sees zero lower edge in the massless Gaussian control. Neither stop identifies the intended Yang–Mills limit. [match55.md](../../../../../research/mass-gap/ym4d-20261215/followup/match55.md) · [match55.py](../../../../../research/mass-gap/ym4d-20261215/followup/match55.py) · [MATCH55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH55.txt) · [entropy55.md](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.md) · [entropy55.py](../../../../../research/mass-gap/ym4d-20261215/followup/entropy55.py) · [ENTROPY55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY55.txt)
+
 **PB55.** One four-arc test at side $4mj$ bounds the full Wilson excited heat at time $2mj$ by (2). The decay exponent grows linearly in $m$, so the seed can yield a fixed physical loss with bounded $aj$, even if $m$ grows. Given HD54 and PE55 this also controls the full volume-first law and its vacuum. The opposite estimate (7) forces the worst bridge angle up to the critical value or higher at strides small compared with a surviving packet. The decisive test at physically matched stride remains open. [pinned55.md](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.md) · [pinned55.py](../../../../../research/mass-gap/ym4d-20261215/followup/pinned55.py) · [PINNED55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PINNED55.txt)
 
 **PE55.** A stationary comparison law reproduces the entire inner time history of a translation-invariant Wilson Gibbs state. One nonnegative boundary vector works for every horizon, with entropy cost at most duration times the spatial pressure deficit. The translated estimate (4b) and array bound (8) move two stationary tests to the volume-first law, conditional on explicit costs. [period55.md](../../../../../research/mass-gap/ym4d-20261215/followup/period55.md) · [period55.py](../../../../../research/mass-gap/ym4d-20261215/followup/period55.py) · [PERIOD55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD55.txt)
@@ -851,6 +853,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Test the bridge angle of PB55 on this very sequence or prove nontrivial matching at the prescribed logarithmic running. Exclude Gaussian behavior at the enlarged calibration before using a moment discrepancy as a physical discriminator.
+
+- argued: MA55 (1)–(5) and the EN55 improvement under MA53–54, W11, the local packet and cutoff tail inputs. Finite deterministic preparation uses a remote patch and an outer boundary sent away first at fixed cutoff.
+
 - open: Bound the four-arc midpoint angle or the weighted reciprocal in PB55 (1) on one periodic cube at stride comparable to a passing packet scale. Use the full conditional law. By (7) at much shorter strides no common margin can survive on suitable growing boxes.
 
 - argued: PB55 (1)–(7) conditional on the stated bridge, transfer and local inputs. The chain and heat conversion uses both pinned boundary rows, without a separate angle hypothesis at either endpoint.
@@ -1542,6 +1548,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently review PB55 (1)–(7) at a5b29a3ab0904593734e2b5f1282a53f00e5aa5d, in particular the alternating-center sum, Chebyshev predictor, averaged score and actual law comparison.
 
 - Independently check PE55 at 48349443162660447873b2318b8cdd799195d3bc. Test the spatial tiling, common stationarized extension, conditional entropy and mesh continuation before applying it to fixed-coupling uniqueness.
 

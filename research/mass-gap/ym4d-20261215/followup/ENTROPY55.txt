@@ -1,0 +1,6 @@
+noncommuting patterns 16 equalities 2
+noncommuting patterns 64 equalities 2
+noncommuting patterns 256 equalities 2
+J, cost / J capped, uncapped 4.158883 1.00000 4.158883
+J, cost / J capped, uncapped 9.010913 1.00000 9.010913
+J, cost / J capped, uncapped 21.487563 1.00000 21.487563

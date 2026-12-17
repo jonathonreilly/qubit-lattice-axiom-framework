@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**LE44.** On DF44 and EH44, for any fixed positive-time cell list and bounded, uniformly Lipschitz, jointly color-invariant readings of its localized curvature, the entire cutoff low-energy projection of the centered prediction has squared norm at most $C_K E^8$ in upper limit, sharp in order. Every such sequence of positive limiting lower norm has fixed-increment return ratio tending to one after **any** diverging physical wait. Every nonzero compact Gaussian reading has a leading even power at least eight, via analytic radial evaluation in each chaos. The observed singlet completion has one vacuum and edge zero. This leaves rough lattice selectors and the actual positive crossing open. [localedge44.md](../../../../../research/mass-gap/ym4d-20261215/followup/localedge44.md) · [localedge44.py](../../../../../research/mass-gap/ym4d-20261215/followup/localedge44.py) · [LOCALEDGE44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALEDGE44.txt)
+
 **DF44.** On SW44 and its Wilson inputs, the entire localized three-color six-component curvature distribution at spacing $1/r$ converges in first Wasserstein distance on $H^{-s}(\mathbb T^4)$, $s>2$. The expected exterior-conditional distance is at most $C_{\chi,s} D^{-2}$ in upper limit, for a fixed list with actual common-root paths. Dyadic random signs sum all high frequencies. A parity decomposition implements the sign and base shift for reflection of time faces. [distribution44.md](../../../../../research/mass-gap/ym4d-20261215/followup/distribution44.md)
 
 **SW44.** For any fixed list of the moving arrays in EH44, the expected first Wasserstein distance of the list conditioned on the actual remote exterior to its Gaussian comparison is at most $C_k D^{-2}$ in cutoff upper limit. This includes singular comparison covariances. The local score is uniform over exterior-dependent Lipschitz tests after smoothing, including arbitrary finite selection. Absolute first moments converge unconditionally. [shellcritic44.md](../../../../../research/mass-gap/ym4d-20261215/followup/shellcritic44.md)
@@ -571,6 +573,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: LE44 → Test the common-frame distribution in a scale escaping EH44, especially at $0<q<q_*$. Show totality of any proposed positive-energy construction and test for a static sector invisible to all bounded regular readings.
+
 - argued: DF44 → Determine the zero-energy projection and arbitrarily late ratios on the **whole** observed bounded local functional class under the same marking and rate assumptions. Track exactly which additional lattice states the approximation can miss.
 
 - argued: SW44 → Control the dependence on dimension and separation before growing the array. Test whether one can bound the second moment conditionally without losing the first-moment scale.
@@ -968,6 +972,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Audit LE44 for contraction from the ordinary local Gaussian current norm, direction-dependent analyticity of all Hilbert tensor waves and possible failure of the uniform cutoff passage.
 
 - Try to break the countable frequency tail or the passage of joint, reflected time-component probes through a common gauge frame.
 

@@ -1,0 +1,6 @@
+reflected current projection and opposite sign checked
+degrees 1 1 power 8 simplex coefficient 1/1120
+degrees 1 1 1 power 12 simplex coefficient 1/2217600
+degrees 4 4 power 20 simplex coefficient 1/18475600
+degrees 4 11 power 34 simplex coefficient 1/31470753600
+late ratio 0.99920044 and spectral isolation cost

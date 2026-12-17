@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Arbitrarily late returns now discriminate every surviving member of the regular compact class on the indicated bad tunings. Its simple observed vacuum coexists with zero lower edge. This separates the two tests explicitly. Preserve the hidden-sector check outside that class.
+
 17 December 2026 UTC. The bounded radial witness now forces a fixed-increment ratio approaching one at every diverging wait in the indicated Wilson window. The entire neutral log heat there grows at least cubically in the spatial-to-time ratio. Seek the upper test only on trajectories escaping this obstruction. Reverse course if the local chart inputs or the passage to an exterior score fail.
 
 17 December 2026 UTC. The corrected drift constrains the stationary positive crossing to a smaller coupling range. The smooth Gaussian limit has soft local signals and therefore gives an adverse test for the heat proposal. Test the same estimates against arbitrary exterior readings before applying them to a growing array.

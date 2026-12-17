@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Test coordinate swaps on the actual torus with its tangential seam. Odd insertions and a product tilt give discrete symmetry and positivity for each macroscopic SP48 selection. Continuous rotations remain separate.
+
 17 December 2026 UTC. Use a spectral interval with no levels and one random grid to select a phase before choosing any future tests. Try to separate the surviving cells by actual local Wilson readings. The original heat, unconditioned uniqueness and physical identification remain open.
 
 17 December 2026 UTC. Round 47 handoff. Start with LW47 and the VS47 whole-subspace test. Attack the actual calibrated thermal upper and the visible ultra-slow sector in parallel with positive-time coverage. Nineteen reproducible controls and same-family critiques leave independent verification open.

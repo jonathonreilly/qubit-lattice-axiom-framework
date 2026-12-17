@@ -1,0 +1,4 @@
+b=8 W=100131328 Z=99869184 16*Z*E(sum odd)^2=483139584 64*Z*E(tilt)=5526225760
+b=9 W=1000524800 Z=999476224 16*Z*E(sum odd)^2=4812570624 64*Z*E(tilt)=55328318272
+Seam sign reversal, noncommuting marks, negative tilt direction and missing-adjoint control detected.
+Ordered endpoints retained, half trace 481/625; reversing one path changes it.

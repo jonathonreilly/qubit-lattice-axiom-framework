@@ -1,0 +1,5 @@
+two-block KL transfer, omitted-law-cost control passed
+m,p,first moment order,l1 2 2 4 1.0000000
+m,p,first moment order,l1 4 6 8 1.6350241
+m,p,first moment order,l1 7 12 14 1.9350777
+m,p,first moment order,l1 10 16 18 2.0786742

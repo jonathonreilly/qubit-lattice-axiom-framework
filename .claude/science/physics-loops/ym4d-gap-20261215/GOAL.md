@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. RC46 transfers conditional row entropy and ZC46 handles repeated projections at cubic cost. In the long-heat regime they constrain a band of translations and the absolute overlap of slow states. Neither result excludes invisible invariants.
+
 17 December 2026 UTC. TH46 and TC46 compare the all-flux pressure with ordinary neutral heat at the same short time. A small positive rate there would give a uniform neutral bound on all larger cubes. An upper at the stationary calibration remains open.
 
 17 December 2026 UTC. Use [ZR46](../../../../research/mass-gap/ym4d-20261215/followup/zero46.md) with the long log heat alone for the atom at zero. A spatially identical Markov sign with a polynomial jump rate fails the simultaneous jump test at fixed amplitude. Try to exclude slower and localized changes by a two-replica conditional bound.

@@ -1,0 +1,8 @@
+30 occupancy moments equal their rational power-series values
+3D product moment 2 4 1092727/8
+3D product moment 3 3 148877/729
+3D product moment 4 2 343/64
+collapsed one-axis lower contribution to second moment M^(M+1)
+cyclic nearest gaps and q-gap selection including ties passed
+exact k=8 even contact residual positive on [0,1) by Bernstein coefficients
+visible L^-2 level fails cubic rate at bounded D, L^-8 weight can pass

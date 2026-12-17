@@ -3,6 +3,8 @@ lease_until: 2026-12-17T16:43:00Z
 
 ## State of attack
 
+**GS54.** A Gaussian displacement of the true normalized Wilson transfer keeps unit coefficient mass only with the right phase and independent label law for its powers. The continuum positive returns have the bound (2). A mixture with arbitrarily light masses gains an extra $\exp(-2\ell\sqrt n)$ on the massless rate, beating every polynomial improvement while retaining zero edge. [gaussian54.md](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian54.md) · [gaussian54.py](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian54.py) · [GAUSSIAN54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/GAUSSIAN54.txt)
+
 **AW54.** On the volume-first Wilson laws with swap positivity, (1) holds for all vectors at every cutoff and wait. Its constant tends to $0.45806652\ldots$ with an explicit correction. For bounded local words the slack is strictly positive for positive loss, at least cubic in the loss before refinement and of order at least its $5/3$ power under the continuum inputs. The massless lattice scalar attains the operator constant as a supremum for every duration. A common linear gain would force a positive edge. [angular54.md](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.md) · [angular54.py](../../../../../research/mass-gap/ym4d-20261215/followup/angular54.py) · [ANGULAR54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANGULAR54.txt)
 
 **MW54.** On the matched law of ST54, the first-component transfer inequality (5) only on $1/4<\ell |p_1|<\log 2$ would give a physical edge greater than $0.19/\ell$ above the full kernel. The signed moments of (1) on a total family have separate tests for that edge and simplicity. One extra static sign passes boundedness and fails convergence to the squared mean. Exact sign sampling costs $4^n-1$ in variance even on a constant input. The Wilson inequality is open. [modulated54.md](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.md) · [modulated54.py](../../../../../research/mass-gap/ym4d-20261215/followup/modulated54.py) · [MODULATED54.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MODULATED54.txt)
@@ -832,6 +834,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Seek a uniform positive improvement in the exponent $3/4$ of GS54 on a total matched family with a common physical scale. Distinguish the massless scalar, the mixture (3), any extra zero projection and the cost of independent sampling.
+
+- argued: GS54 (1)–(3) under the stated matching, density and threshold inputs. The gapless mixture has a sharp stretched exponential correction for the bounded sine reading.
 
 - open: On a total matched algebra force a uniform positive fraction of the loss measure outside the near-equality region in AW54 (3), or otherwise beat $d_*$ in (4). Use a property of the Wilson action absent from the free scalar. Exclude additional zero states separately.
 

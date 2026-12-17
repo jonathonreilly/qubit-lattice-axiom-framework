@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A positive-contraction variant using fresh Gaussian labels has a severe signal-to-noise problem. Even a stretched exponential improvement of the individual return rate can miss light sectors in GS54. Demand an exponential gain or use the relative criterion of AW54.
+
 17 December 2026 UTC. Push beyond the massless relative loss constant of AW54. The finite-cutoff Wilson bound already forces concentration of the loss-weighted measure in any approach to equality. The nonlinear strictness estimate survives waits but weakens for small loss or large support. Seek control uniform in both.
 
 17 December 2026 UTC. The late signed moments of MW54 reduce the edge estimate to a single fixed physical interval of the first momentum component. Try comparing the momentum-resolved Wilson partition sums at long times in (6). A short ratio can give a false pass. Simplicity needs the unconditioned moment limit or other information.

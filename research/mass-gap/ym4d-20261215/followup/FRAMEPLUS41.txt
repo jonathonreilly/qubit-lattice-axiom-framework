@@ -1,0 +1,4 @@
+p=8/7, full radius, critical / L1 / L2 exponents 0 -3/35 1/7
+L2 loss at r=M^(47/50), r=M^(23/25) 4/175 -3/175
+Hodge tail exponents -22/25 -6/7
+ordered quaternion prefix identity exact, reversed products rejected

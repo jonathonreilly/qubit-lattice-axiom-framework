@@ -1,0 +1,11 @@
+short part times s -112/925
+divergence times s -56/925
+self-pair coefficient -131/925
+long pair absorption -3/37
+quadratic residual -6/37
+long pair after averaging -38/925
+chart coupling -1/10
+crude pointwise curl and absolute residual lose 369/925 91/925
+scalar-kernel regrouping exact, wrong order rejected
+threshold 0 fixed-increment ratios 0.367879441 0.984174413
+threshold 1 fixed-increment ratios 0.367879441 0.367879441

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**RR46.** At $2au\sim C_*\log L$, $A=1+\log Z_{2u}=o(L^2)$ with $A\le L^{\delta+o(1)}$, $0\le\delta\le2$, and $D=1+\log Z_{n/2}=o(L)$ exclude positive energies below $(3-\delta)/C_*$ on a total bounded matched span. One spatial reflection controls the whole conditional row. A diagonal displacement separates each original from its reflected copy. Neither heat upper nor simplicity follows. [rows46.md](followup/rows46.md) · [rows46.py](followup/rows46.py) · [ROWS46.txt](followup/ROWS46.txt)
+
 **Round 45 handoff.** [Estimates, sources, adverse cases and 17 replays](followup/sources45.md). At the positive stationary calibration VH45 excludes a range of logarithmic times on the original box. SX45 detects low undifferenced weight by long returns under a short upper bound. The actual upper, exclusion of extra invariants and total nontrivial continuum match remain open.
 
 **DG45.** The simultaneous comparison's fixed-degree average gives an exact geometric waiting law for one Wilson slot, with nonpositive slot covariances and an explicit supply cost. The product replacement can be exponentially wrong. At the positive crossing, a polynomial increase in mean waiting cannot remove the VH45 obstruction to a bounded mixed heat for $C_*|\log\zeta|<3$. [degree45.md](followup/degree45.md) · [degree45.py](followup/degree45.py) · [DEGREE45.txt](followup/DEGREE45.txt)

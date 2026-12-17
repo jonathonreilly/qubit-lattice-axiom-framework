@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead45
-lease_until: 2026-12-17T06:37:59Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead46
+lease_until: 2026-12-17T07:50:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+17 December 2026 UTC. At the positive MC35 calibration, try (1) of [RR46](../../../../research/mass-gap/ym4d-20261215/followup/rows46.md) on the original spatial box. A subquadratic short log heat now suffices for positive-band exclusion if the half-side log heat is sublinear. Challenge the placement of reflected copies and the change to the ordinary four-torus. Keep the centered return and full matching as separate tests.
 
 17 December 2026 UTC. Use the [round 45 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources45.md) and the open GA30 obligation at restart. Seek an original-box upper beyond the VH45 threshold and test for returning low neutral weight by SX45 on that same construction. If the proposed upper fails, look for an explicit surviving slow component. Preserve the distinction between a failed test and a physical counterexample.
 

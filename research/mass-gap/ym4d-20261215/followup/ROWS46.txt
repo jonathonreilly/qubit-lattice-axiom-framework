@@ -1,0 +1,5 @@
+conditional KL, squared density, reflection 0.001397947 1.002863929 1.047611237
+diagonal levels, axial levels 30 15
+L, short/L, massless floor/L^2, late ratio 1024 32.0004883 0.00683435485 0.999999046
+L, short/L, massless floor/L^2, late ratio 65536 256.000008 0.102059641 1
+L, short/L, massless floor/L^2, late ratio 16777216 4096 7.73869612 1

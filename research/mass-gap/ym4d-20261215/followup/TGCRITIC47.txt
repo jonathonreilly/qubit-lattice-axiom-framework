@@ -1,0 +1,7 @@
+Haar S3 B0 residual lower omitted_precision 0.08985214 0.02861242 0.02561519 0.08985107
+sign gauge cycle length 2 chi2=0.06349206
+sign gauge cycle length 4 chi2=0.00097680
+m=256 gapped K_lower=15.91009 heat=1.00001521
+m=256 hidden K_lower=103.38499 heat=2.00000000
+m=4096 gapped K_lower=26.79674 heat=1.00000006
+m=4096 hidden K_lower=158.44380 heat=2.00000000

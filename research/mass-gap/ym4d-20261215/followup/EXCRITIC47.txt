@@ -1,0 +1,12 @@
+four-step sign ratio in (1.004, 1.005), rational enclosure
+quadric p=3 full exact convolution, altered eigenvalue rejected
+p=3 quadric ratio 1.211613029 product saving/b 1.053438405
+p=11 quadric ratio 1.568727377 product saving/b 0.681474715
+p=101 quadric ratio 1.908870429 product saving/b 0.530530858
+p=1009 quadric ratio 1.986294793 product saving/b 0.504158354
+p=1000003 quadric ratio 1.999972369 product saving/b 0.500007629
+m=8 squared return 1.25494e-05 next ratio 0.996097565
+m=16 squared return 2.18716e-10 next ratio 0.999511778
+m=32 squared return 5.31616e-20 next ratio 0.999938966
+m=64 squared return 2.92157e-39 next ratio 0.999992371
+rotation Taylor value and derivative, Parseval degree factor

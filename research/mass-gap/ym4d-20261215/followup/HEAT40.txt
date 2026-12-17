@@ -1,0 +1,5 @@
+core worst pair -3/4 unseparated -5/8
+far 5/8 normalized costs -1/10 -21/40 -1/10 -5/8
+far 11/16 normalized costs -1/10 -47/80 -1/10 -5/8
+normalized trace derivative and finite-period subtraction OK
+hidden level: heat factor below 2, late ratio above 1-2/L^2

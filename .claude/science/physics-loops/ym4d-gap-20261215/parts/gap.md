@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**HP40.** The working upper bound on log physical heat extends the effective length from β¹ᐟ³ to β¹¹ᐟ³². For β = m^(b+o(1)), 32/11 < b < 20 and polynomially growing physical side, the neutral log heat at C log L agrees up to logarithms with the massless volume order. Uses SR40, CW40, SF40 and the indicated earlier estimates. This excludes the needed heat saving there. [heat40.md](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.md) · [heat40.py](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.py) · [HEAT40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT40.txt)
+
 **DT40.** On the normalized transfer a fourth time difference and variable multiplicities give a conditional positive-band estimate for bounded several-time observations, without spatial rotation or boost assumptions. For log heat bounded by L^(δ+o(1)), δ < 3, a power saving below linear growth of the scaled pressure defect at one eligible smaller physical side suffices for some positive edge on a matched span. Both hypotheses need proof at a nontrivial tuning. The estimate leaves the kernel open. [diagonal40.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.md) · [diagonal40.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.py) · [DIAGONAL40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL40.txt)
 
 **MV40.** Under SR40 and the stated local inputs the second-moment perimeter estimate extends to side β²ᐟ⁵. The proof uses the signed quadratic terms in the rectangle splits. Higher moments at this scale remain open. Corrected the path_third diagnostic in SF40 to charge 1/√λ as in its proof. The corrected term has relative power −1/8 at the endpoint and leaves all conclusions and the log unchanged. [margin40.md](../../../../../research/mass-gap/ym4d-20261215/followup/margin40.md) · [margin40.py](../../../../../research/mass-gap/ym4d-20261215/followup/margin40.py) · [MARGIN40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MARGIN40.txt) · [suffix40.py](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.py)
@@ -457,6 +459,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: HP40 (1)–(7) → refine unequal-shell and far-shell errors. Seek a simultaneous estimate at smaller couplings that distinguishes a massless state and rules out hidden slow levels, including after long waits. Verify the second-norm refinement and secant sum independently.
+
 - argued: DT40 (1)–(7) on stated inputs → target a strict power saving below physical side in Δ_S at one allowed common volume, together with the logarithmic-period heat bound. Falsify using low-positive-band witnesses and challenge the closing shift and two independent lists. No inference to all cutoff outputs after tiny normalizations.
 
 - argued: MV40 given SR40 and the earlier local inputs → test whether second moments suffice in the SF40 curl and third integration by separating the factors requiring high moments. Pursue the true two-period pressure difference without assuming a mass gap.
@@ -746,6 +750,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge DT40 at cd11984725055922a24f5d68ed367e94576b97f9. Test the common cube closing shift, two independent lists, several-time sector projection and the status of the kernel.
 
 - Challenge MV40 (1)–(6) at 695edd99b538610047a1b0b1d37d5ab352012981 including the real part, the transfer of colors at shared child prefixes and the use of a single grid. No independent reading yet.
 

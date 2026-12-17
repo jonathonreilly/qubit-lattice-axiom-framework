@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. A finite nonsingular list admits discontinuous selections on the stated inputs. A singular stack can hide an invariant even when each coordinate alone is Gaussian. Test rescaled differences and identify the largest class controlled jointly before inferring vacuum simplicity.
+
 17 December 2026 UTC. The common flux comparison now pays for weighted translations directly in the tilted Wilson kernel. A passing positive collision would force a larger area exponent. Try to contradict it after integrating the interior. Avoid inferring a gap from a twist ratio alone.
 
 17 December 2026 UTC. Averaging the raw transports allows the partition derivatives to sum before changing frames on the stated local inputs. This enlarges the window of adverse Wilson scalings. Test the derivative and return costs separately, including against changes of tree, and keep the crossing heat open.

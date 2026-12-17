@@ -3,6 +3,10 @@ lease_until: 2026-12-17T07:32:00Z
 
 ## State of attack
 
+**CR45.** On the named inputs, fixed finite packet lists with uniformly positive projected covariance admit exterior total variation error $O(D^{-2})$ in the upper limit. Even cutoff-dependent bounded Borel singlet selections with positive limiting lower reflected norm have ratio tending to one after every diverging wait. The observed algebra in §6 has a simple vacuum and edge zero. The enlarged $13/12-\delta$ range uses MW45 as well. Singular stacks can hide an invariant. [critic45.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic45.md) · [critic45.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic45.py) · [CRITIC45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC45.txt)
+
+**MP45.** Two translated grids with a common prescribed residue remove the $M^{3/2}/\lambda^2$ term from the averaged local packet comparison. The global $N^4/\lambda$ strip cost remains on the MW45 inputs. [mwcheck45.md](../../../../../research/mass-gap/ym4d-20261215/followup/mwcheck45.md) · [mwcheck45.py](../../../../../research/mass-gap/ym4d-20261215/followup/mwcheck45.py) · [MWCHECK45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MWCHECK45.txt)
+
 **TH45.** At the stationary calibration, for growing $8\mid s$ through $\min(n,\beta_m^{1-\epsilon}\sqrt m)$, the auxiliary neutral heat excess at $s/4$ is at least $c_q(1+s/m)^{-3/4}z^{s/(4m)}$ on the stated premises. A common positive collision passing at $\sqrt\beta\le s\le C\beta$ would force single center twist ratios at most $\exp[-c\beta^a(n/s)^2]$ on all even $n\ge s\lceil\beta^b\rceil$ for fixed $0<a<b<1/3$. [theta45.md](../../../../../research/mass-gap/ym4d-20261215/followup/theta45.md) · [theta45.py](../../../../../research/mass-gap/ym4d-20261215/followup/theta45.py) · [THETA45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/THETA45.txt)
 
 **MW45.** On the named local estimates a common family of averaged raw transports extends the exterior comparison to dyadic $r\le(\sqrt\beta)^{13/12-\delta}$ for fixed small $\delta>0$. It gives $\beta_m=o(m^{24/13+\epsilon})$ for every $\epsilon>0$ on the indicated stationary MC35 crossings. On the other EH44 premises $\log Z^0_{2u}(n)\ge c_\delta(n/u)^3$ through the same enlarged power for $n\ge K_\delta u$. No edge conclusion at the crossing. [matching45.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching45.md) · [matching45.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching45.py) · [MATCHING45.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING45.txt)
@@ -580,6 +584,10 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: CR45 → Control whitened, nearly singular stacks, then test differences of transports of the very same packet. Preserve the full matching and separate zero-sector tests.
+
+- argued: MP45 → Bound the signed sum of coarse plaquette defects against the weighted curls and control the return to the measured paths.
 
 - argued: TH45 → Seek a lower bound on the marginal twist after eliminating the interior, or bound the ordinary neutral excess on the original box. The charged tower and the physical matching require separate tests.
 

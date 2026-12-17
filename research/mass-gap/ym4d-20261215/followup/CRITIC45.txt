@@ -1,0 +1,3 @@
+ordered derivative exact, all three contributions nonzero
+strict power margins for positive slack, crude large-window bound fails
+singular stack, individual parity returns 0, product return 1

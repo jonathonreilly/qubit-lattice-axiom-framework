@@ -1,0 +1,6 @@
+shift classes: 528 distinct shapes mixed mod 1: 16
+parallel majorant, h = 16 independent: 793517/322560 mod 8: 32/9 same shift: 16
+parallel majorant, h = 32 independent: 1299687743/482549760 mod 8: 464/153 same shift: 32
+ordered mixed derivative: [[0, 0, -4], [0, 0, 0], [4, 0, 0]]
+return, strip, local, adverse shift powers: 0 0 0 -1/4 1/12
+slopes: -21/8 -9/8 -3 -9/4 -11/8

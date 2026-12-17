@@ -1,0 +1,11 @@
+M=7 k=2 exact=19/72 ordered=205/504
+M=11 k=4 exact=144679/1437480 ordered=7393/26136
+M=7 k=6 exact=38443/201684 ordered=121465/67228
+M=4 k=8 exact=13405/24576 ordered=32235/512
+19 skew closures
+K=4 normalized bits/L=4 rectangle bits/L=1.875
+K=16 normalized bits/L=4 rectangle bits/L=0.492188
+K=256 normalized bits/L=4 rectangle bits/L=0.0312195
+L=10000 massless lower=334.374 massive upper=3.30297e-15
+L=100000000 massless lower=4.24663e+13 massive upper=4.12784e-24
+L=10000000000000000 massless lower=5.30829e+36 massive upper=5.15981e-41

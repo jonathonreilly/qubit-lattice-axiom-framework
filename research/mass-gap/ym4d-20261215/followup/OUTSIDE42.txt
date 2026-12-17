@@ -1,0 +1,4 @@
+Finite pair. Total cost 0.799861, endpoint fit error 0.001659
+Polynomial Hermite costs. 6.320612 4.367247 1.486033 0.174472 0.014305
+Endpoint-noise risk floor / loss. 1.905 125.217 50540.052
+Early, late gapped, late with slow signal. 0.678629 0.632121 0.000100

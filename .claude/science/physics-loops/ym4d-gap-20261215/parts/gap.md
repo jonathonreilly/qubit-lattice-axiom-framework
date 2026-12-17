@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead42
-lease_until: 2026-12-17T03:21:00Z
+lease_until: 2026-12-17T03:33:00Z
 
 ## State of attack
+
+**LF42 and OM42.** One skew partition gives the conditional positive edge (3−σ₁−σ₂−δ)/C on a total matched bounded span under a sublinear skew defect and short-time log heat power δ. A separate two-slice formula represents the exact normalized loss after each wait by all Gaussian derivative orders of a midpoint function plus its error in fitting an endpoint average. A midpoint Poincaré bound of order βa would suffice. The four-site control defeats substitution of a single noisy endpoint for general reversible Gaussian crossings. The required lower bound, both pressure inputs and vacuum simplicity remain open. [lift42.md](../../../../../research/mass-gap/ym4d-20261215/followup/lift42.md) · [lift42.py](../../../../../research/mass-gap/ym4d-20261215/followup/lift42.py) · [LIFT42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LIFT42.txt) · [outside42.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside42.md) · [outside42.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside42.py) · [OUTSIDE42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE42.txt)
 
 **TR42 and AX42.** On the original spatial side, log heat at physical time C log L of order L^(δ+o(1)), δ < 1, or δ = 1 with log heat o(L), gives the conditional positive edge (3−δ)/C on a total matched bounded family above the entire kernel. The predictor of an undifferenced sign from preceding signs on its side, divided by a slowly decreasing sign strength, recovers the whole projection below each fixed interior threshold in averaged second norm. Joint sign conditioning adds at most 2I/N to the average prediction square. A second route uses axial reflection and line information. A clustering, gapless control with log heat L^(1+o(1)) defeats an extrapolation beyond this range. The requisite Wilson heat, vacuum simplicity and interacting identification remain open. [tensor42.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor42.md) · [tensor42.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor42.py) · [TENSOR42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR42.txt) · [critic42.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic42.md) · [critic42.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic42.py) · [CRITIC42.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC42.txt)
 
@@ -502,6 +504,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: LF42 (1)–(3) and OM42 (1)–(5) → test the common skew defect against the short heat on a matching and bound the centered midpoint Poincaré quotient at scale βa on functions with both projection error and derivative cost O(a) in squared-norm units. Do not infer simplicity from pressure alone.
 
 - argued: TR42 (1)–(7), AX42 (1)–(4) and appendix → obtain log Z at the physical logarithmic period of order o(L), or test the line divergences and paired information separately. Rule out a shared zero-energy variable by the vanishing axial plateau or a different estimate. Independently verify the n⁴ torus comparison, tilt and large-volume limit.
 

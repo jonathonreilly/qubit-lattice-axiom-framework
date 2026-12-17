@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:33:52Z
+lease_until: 2026-12-17T15:35:46Z
 
 ## State of attack
+
+**HC53 and TN53.** The conditional estimate now lets all links of both spatial slices vary simultaneously under the actual tilted path. It costs any factor above $11/3$ and an explicit error. Keep one observation of the opposite target fixed across all redraws. A signed average of depth proportional to the square root of the period or an unsigned average at linear depth tests the remaining information. The required Wilson contraction, charge at the chosen running and matched continuum inputs are open. [hostile53.md](../../../../../research/mass-gap/ym4d-20261215/followup/hostile53.md) · [hostile53.py](../../../../../research/mass-gap/ym4d-20261215/followup/hostile53.py) · [HOSTILE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HOSTILE53.txt) · [tensor53.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor53.md) · [tensor53.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor53.py) · [TENSOR53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR53.txt)
 
 **OS53.** Gauge rotations pay for a subset of large covariance directions on the actual tilted Wilson law. The cancellation uses the Hessian of the posterior likelihood and a fourth-power budget. A shared phase in a comparison system can defeat discarding every weakly observed star. The remaining directional covariance cost is open. [outside53.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside53.md) · [outside53.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside53.py) · [OUTSIDE53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE53.txt)
 
@@ -790,6 +792,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: HC53 (1) and TN53 (1)–(5) and the whole-slice comparison → establish TN53 (6) for one fixed observation and full posterior updates. Check the added scaled price $j^4 e^{-c\beta}$ before using the constant factor. The fresh-noise experiment avoids that price. In either case distinguish true large-time spectral losses from disappearing rare sectors.
 
 - argued: OS53 (1)–(6) at the true private occurrence → bound the integrated directional response on the stars left after removal, including exceptional observations, at the CR52 charge and coefficient. A direction selected by the target can detect a phase shared by many individually weak stars.
 

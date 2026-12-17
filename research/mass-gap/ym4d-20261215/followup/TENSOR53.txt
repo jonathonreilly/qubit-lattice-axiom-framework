@@ -1,0 +1,6 @@
+binary conditioning: loss / variance = 14552327/54526905
+reflections m=7: common / variance = 0.003422713
+stale conditional projection error = 0.00605387574
+Gaussian z=0.25: common / I=0.961753261  j loss / I=0.118684894  mesh change=1.12e-09
+Gaussian z=1: common / I=0.912056206  j loss / I=0.275579659  mesh change=3.41e-10
+Gaussian z=24: common / I=0.067843499  j loss / I=6.000549300  mesh change=1.39e-17

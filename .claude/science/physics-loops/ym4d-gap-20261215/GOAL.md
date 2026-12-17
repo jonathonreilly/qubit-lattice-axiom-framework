@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Spatial averaging improves the conditional change bound and integer samples allow later zero-mode tests. Continue requiring a genuinely undifferenced price or return. The derivative estimate and modified-action slow process keep the distinction between a common crossing and the full Wilson stationary law.
+
 17 December 2026 UTC. Full fixed-aspect heat fails the proposed small-deficit test throughout the FW43 regime. FC43 pays only two endpoint gauge integrations per rectangle for arbitrary spectator periods. Prioritize a neutral comparison and test explicitly whether any slow modes survive the infinite-volume matching.
 
 17 December 2026 UTC. The estimates for the Bianchi identity now reach past the earlier single-chart scale on their local inputs. Test the actual Wilson drift on exact forms over the same patches, keeping the derivative of each frame and each cutoff. A massive Gaussian curl already passes this necessary test.

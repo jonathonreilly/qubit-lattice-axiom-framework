@@ -1,0 +1,7 @@
+one-link identity 3*rho**2/4 residual variance (1-rho^2)/8
+missing geometric or density divergence breaks the identity
+two-link Haar cubature, common denominator 64
+derivative -1076 geometric -1088 density 12 cross-block derivative 12
+color-block HS^2 195 profile 399 before averaging 2209
+finite all-wait model, normalized loss within 5/n when b=p/n
+negative control b=p, normalized late loss below 1/4

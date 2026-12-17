@@ -1,0 +1,9 @@
+Both orientations and both level parities, seam order and skew area exact
+Half-offset mesh, missed endpoint and central weight exact
+Odd eighth difference, parity control and positive first difference exact
+Character multipliers including an alias and a lost-mean control exact
+j   CE43 factor   CC43 factor   Z_n
+ 16     0.083726    3.3352e-06 1.2500153
+ 32   1.6567e+05    2.8579e-08 1.25
+ 64   1.2598e+21    2.8451e-10 1.25
+128   1.6346e+56    3.2606e-12 1.25

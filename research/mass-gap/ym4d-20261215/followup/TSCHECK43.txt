@@ -1,0 +1,12 @@
+order  1, exact moments 0..1, contraction 0.0625000
+order  2, exact moments 0..2, contraction 0.0553409
+order  3, exact moments 0..3, contraction 0.0545625
+order  8, exact moments 0..8, contraction 0.0551389
+order 16, exact moments 0..16, contraction 0.0559896
+order 32, exact moments 0..32, contraction 0.0567851
+diagonal moments through degree 32, 561 time and phase cases
+289 threshold pairs, fixed factor 1, adaptive factor 2
+time and spatial gains 3/4 1/4 rate 1/6 heat thresholds 1/7 1/5
+L=10000, massless log heat lower/L 0.3145594, hidden long heat 1.9999500012
+L=1000000, massless log heat lower/L 806.5421, hidden long heat 1.9999995000
+L=100000000, massless log heat lower/L 3397415, hidden long heat 1.9999999950

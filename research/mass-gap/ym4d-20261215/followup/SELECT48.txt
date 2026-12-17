@@ -1,0 +1,3 @@
+two scales: exact stationary law, endpoint leakage, averaged row variation
+wrong iid reference rejected; rare worst row and local invisibility distinguished
+late weak component overtakes a visible faster component

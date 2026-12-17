@@ -1,0 +1,14 @@
+collision -3123/5000
+fine -2959/50000
+coarse -2959/50000
+prefix -4191/10000
+A1 -347/10000
+A2 -1059/5000
+A3/I -19/2000
+A4 -267/2500
+A5 -293/1250
+reversed -171/500
+frame -1171/10000
+absolute and unshortened 61/2000 21/2000
+coarse cost before lambda 680
+coincident rails 3/5 1

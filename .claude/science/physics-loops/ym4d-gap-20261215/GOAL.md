@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. MW46 uses reflected absorption and two returns to compare bounded packet lists through a larger weak-coupling range. Keep the additional MC46 pairing conditional while testing the fourth-moment and support steps.
+
 17 December 2026 UTC. RC46 transfers conditional row entropy and ZC46 handles repeated projections at cubic cost. In the long-heat regime they constrain a band of translations and the absolute overlap of slow states. Neither result excludes invisible invariants.
 
 17 December 2026 UTC. TH46 and TC46 compare the all-flux pressure with ordinary neutral heat at the same short time. A small positive rate there would give a uniform neutral bound on all larger cubes. An upper at the stationary calibration remains open.

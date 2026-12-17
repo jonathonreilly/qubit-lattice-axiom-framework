@@ -1,0 +1,8 @@
+Whitney children [1, 16, 256, 3840, 44800]
+D^2 times signed harmonic sum 1/2 1/4 1/8 1/16
+slab path count, squared inclusion 512 1785/256
+double, twice single, leaked connector 32/25 8/5 4/5
+p = 47/42    upper powers -5/84 -5/42 -1/84 0 -1/7
+p = 23/20    upper powers -1/20 -5/8 -1/5 -19/40 -11/20
+p = 5/4    upper powers -1/20 -9/40 0 -1/8 -1/4
+single-return and absolute-strip adverse powers 1/4 1/7

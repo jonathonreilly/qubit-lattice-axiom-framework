@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead46
-lease_until: 2026-12-17T07:50:00Z
+lease_until: 2026-12-17T07:43:21Z
 
 ## State of attack
+
+**Round 46 handoff.** [Proof map, calibrated thresholds, adverse controls, sources and 18 replays](../../../../../research/mass-gap/ym4d-20261215/followup/sources46.md). PC46 covers the whole bounded positive-time local class conditionally. Test the information between true opposite endpoints block by block, keeping the previously revealed raw links. An exact parity control loses the entire price if conditioning is dropped. The Wilson upper, full continuum identification and independent verification remain open.
 
 **HF46.** On the original unsmoothed mark, the squared costs of the two transverse filters and the bridge-axis filter are at most $0.679+o(1)$ and $0.8025+o(1)$ respectively, relative to their inputs. Use the improved finite calibration roots in (5). With $\alpha=C_*|\log\xi^{(1)}|>3$, at $j/m\sim C_*\log L$, an upper $H\le2+O(L^{3-\alpha})$ for $\alpha\le6$ or a lower $p\ge1/2-O(L^{3-\alpha})$ for $\alpha\le9$ would suffice in PC46 §4. Check feasibility first against the stronger root. The bounds on $H,p$ are open. [filter46.md](../../../../../research/mass-gap/ym4d-20261215/followup/filter46.md) · [filter46.py](../../../../../research/mass-gap/ym4d-20261215/followup/filter46.py) · [FILTER46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FILTER46.txt)
 
@@ -641,6 +643,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: Round 46 → the forward information of the neutral opposite-endpoint law bounds its log heat from above. Test the conditional price of a block next to already revealed links. A perfect marginal estimate can miss the full parity cost.
+
 - argued: HF46 → check the common ratio of the two projected eigenvalues, the wrap remainder and the order of spatial averaging. Try the heat or swap bound in an admissible window, retaining the invisible direction and the separate fixed-size and matching tests.
 
 - argued: JC46 → test the exact finite-root thresholds using only data from the original law. Challenge the removal of the simple real translation character, the multiplicity alternative and the concavity cutoff. An estimate proved at a later period cannot be moved backward.
@@ -669,7 +673,7 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 - argued: RR46 → try to remove the cost of the remaining cut by testing the conditional density of a plane. Do not factor the row laws.
 
-- open: GA30 → at the actual stationary MC35 calibration, prove or falsify PC46 (2) at one fixed physical size and the original neutral trace upper in §4 at $j/m\sim C_*\log L$ with an admissible $C_*$. On a growing auxiliary side use (9) or (10). Keep the weaker RR46 and MX46 pressure targets with a separate vacuum test alive. Match the resulting bounded local observable class to the physical theory and test missing sectors and arbitrarily late signals.
+- open: GA30 → at fixed MC35 $(m,n,\beta_m)$ seek PC46 (2) at one fixed physical size by estimating conditional block information in the true opposite-slice law, then test the HF46 upper on the original neutral trace or lower on the independent swap at an admissible $j/m\sim C_*\log L$. Keep RR46 or MX46 with a separate zero-space test if that fails. Challenge arbitrarily small late signals, unmatched sectors and the physical identification.
 
 - argued: DG45 → estimate the undifferenced return with intermediate mean interval $o(T^{5/4}/\log^{5/2}T)$ and diverging mean at unit tick. Separate the initial short histories before using a trace.
 
@@ -1106,6 +1110,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently audit the [round 46 arguments](../../../../../research/mass-gap/ym4d-20261215/followup/sources46.md) through [42a3ea8d](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/42a3ea8d27b8bfbd31bbbaa03aafd7a5c5f511de), especially RR46 reflected rows, the ZC46 order of averaging, MX46 pressure and conditioning, PC46 coverage, CC46 discrete interpolation, HF46 wrap terms and the MC46 local derivative. Check whether the undifferenced zero-space and arbitrary-wait conclusions survive the intended matching limits.
 
 - Independently attack [SX45](../../../../../research/mass-gap/ym4d-20261215/followup/six45.md) at [0866dee9](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/0866dee9178039635b5eab762e86a0fb02e6c904). Check the half-time square inequality, the two prefix orders in both axes, all projected witnesses, the cost of specifying a set of tokens and the long-return limit for a total family.
 

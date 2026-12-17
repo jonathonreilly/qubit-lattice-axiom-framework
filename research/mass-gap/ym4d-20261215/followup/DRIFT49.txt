@@ -1,0 +1,6 @@
+posterior d, bounded part, residual 5976/19057 24/323 240/1003
+iid corrected residual 4096/3675
+adapted exponential, second/price 0.70620711 0.11370881
+Gaussian m=32 E=1 K=4.15896446 cross=2.69008987
+Gaussian m=32 E=0.0078125 K=9.01091335 cross=7.51115749
+one unit after waits 0, 200 0.36787944 0.99900050

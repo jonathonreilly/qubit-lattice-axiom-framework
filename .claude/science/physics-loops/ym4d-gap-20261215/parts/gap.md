@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**SF40.** Given the earlier Wilson estimates, SR40 and CW40, the particular MC35 paths admit a Maxwell comparison whenever m^(5/4+ε) ≤ √β ≤ m¹⁰. The centered and filtered marks then have limiting returns of orders T⁻²⁰ and T⁻³⁴. Both fixed-increment ratios tend to one after every diverging physical wait. The first crossing must instead satisfy c_q m ≤ β_m = o(m^(5/2+δ)) for each fixed δ > 0. Its own late response remains open. [suffix40.md](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.md) · [suffix40.py](../../../../../research/mass-gap/ym4d-20261215/followup/suffix40.py) · [SUFFIX40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SUFFIX40.txt)
+
 **CW40.** A third integration by parts controls the inner residual of the signed Wilson sum without expanding both long words. The working Maxwell comparison reaches every fixed power λ = √β ≥ m^(4/3+ε) for deterministic paths of logarithmically many straight runs. With the old perimeter input alone the threshold is 16/11. This narrows the MC35 first crossing to β = o(m^(8/3+δ)) for every δ > 0, on stated inputs. No spectral conclusion at that crossing. [carry40.md](../../../../../research/mass-gap/ym4d-20261215/followup/carry40.md) · [carry40.py](../../../../../research/mass-gap/ym4d-20261215/followup/carry40.py) · [CARRY40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CARRY40.txt)
 
 **SR40.** In the ordinary Wilson law, given the earlier local estimates, the high-moment square-root perimeter bound extends from side β¹ᐟ⁴ to β¹ᐟ³. The full plane is summed before the second score test. In the remaining signed comparison the large-scale subdivision term changes from m² β⁻³ᐟ⁸ to m² β⁻¹ᐟ². This bound is compatible with a massless theory. [surface40.md](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.md) · [surface40.py](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.py) · [SURFACE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SURFACE40.txt)
@@ -451,6 +453,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SF40 (3)–(11) given SR40, CW40 §§1–2 and the earlier local estimates → an adverse long-wait test on the high-coupling side and a smaller crossing window. Improve the large-loop moment cost in the transported curl, third integration and real cube terms at λ = m^(5/4). Test the pressure and full vacuum separately. The comparison does not reach the first crossing.
+
 - argued: CW40 (1)–(8) given the earlier Wilson inputs and, for the improved exponent, SR40 → test the actual derivative of the suffix from each insertion to its observation before dropping large seams. For the crossing itself a nonzero norm does not decide the late return or zero-energy multiplicity.
 
 - argued: SR40 (1) given CT34 §6 and the stated local inputs → the dyadic large-seam cost in WM39 (8) permits λ above m^(4/3) by a fixed power. Bound the remaining differentiated coefficient and inner residual in that window by a third integration before drawing any spectral conclusion.
@@ -734,6 +738,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Seek an independent derivation of CW40 §§1–4 at 88bf959c170f5959b13c59a9a7f4ce396906e9a9, particularly (5)–(6), repeated faces and the long–short reversed pair, before relying on the extended comparison. Same-family exploratory readings only.
 
 - Independently check SR40 (1)–(4) at 8b10c69efd65b777edd31cd2b9e09c470ece7d97 before using the improved loop estimate in CW40. In particular recheck selection of one grid, reversed insertions in a row, the aggregated Hessian costs and the period and moment ranges. No standing from same-family tests.
 

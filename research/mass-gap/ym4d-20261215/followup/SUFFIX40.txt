@@ -1,0 +1,8 @@
+Exact quaternion derivative and cross term agree. Wrong reverse prefix fails.
+Projected 128-grid support separation holds at d=16,32. Seam offset fails.
+Four runs can have suffix length 79 one step from the endpoint.
+a = 5/4 largest normalized exponent 0 at curl, third, row, cubic
+a = 1251/1000 largest normalized exponent -1/1000 at row
+a = 27/20 largest normalized exponent -1/10 at row
+Full HS on mixed product and absolute exterior deletion both fail near 5/4.
+Spatial leading filter has degree 12 and kills opposite third momenta.

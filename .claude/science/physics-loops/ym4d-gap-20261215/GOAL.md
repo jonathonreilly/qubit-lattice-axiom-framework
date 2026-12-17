@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. The scalar density of EX50 (7) gives a concrete interior estimate for the projected heat. Use the full conditional variance measure, including rare histories. Fixed directions can pass a concentration test in a gauge model with an exponentially slow sign. Abandon any argument that drops the adaptive choice.
+
 17 December 2026 UTC. A stationary comparison at just one period can use the stronger short-lag exponent of CR50 without extending it to all delays. Keep the longer JD50 estimate where the test needs bounded witnesses. Reject a direct thermal substitution if one vanishing-mass state changes the result.
 
 17 December 2026 UTC. Two signed diagonal lists retain a time constraint on every component without a prescribed pair. A repeated pair saves a counting factor instead. Use the longer JD50 window to test for slow states invisible to packet estimates. Challenge the color-cycle argument before extending it.

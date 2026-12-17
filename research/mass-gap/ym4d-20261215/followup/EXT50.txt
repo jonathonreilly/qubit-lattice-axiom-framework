@@ -1,0 +1,7 @@
+rank drop: step 25/17 remaining eigenvalue 26/17
+mesh loss ratio for a fourfold step, orthogonal / contaminated: 15.757282982 3.969217189
+conditional KL direct / score integral / missing weight: 0.1585188446 0.1585188444 0.4179493912
+mask second moment angular / radial / same direction: 1.4078341125 1.4078341125 2.7182818285
+gauge sign exact r: 369/881 terminal loss: 256/881
+Gaussian (V-1)/m gapped / soft at L = 32 1.99219767 10.17810586
+Gaussian (V-1)/m gapped / soft at L = 256 1.99219767 81.47951861

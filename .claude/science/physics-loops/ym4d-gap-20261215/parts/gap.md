@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**EX50.** An adaptive sequence of Gaussian readings leaves most of each score variance for a single scalar observation, with the full terminal law unchanged. A positive share inside intervals of density at least $c/\sqrt m$ would imply the physical heat recursion. A second matched invariant under bounded projected heat requires a wide interval of exponentially small density on almost every corresponding history. The test survives erasing random dense directions at rank of order $\sqrt{N\mathcal W}$. The scalar estimate is open. JD50 now states the dependence on grid size explicitly. [ext50.md](../../../../../research/mass-gap/ym4d-20261215/followup/ext50.md) · [ext50.py](../../../../../research/mass-gap/ym4d-20261215/followup/ext50.py) · [EXT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXT50.txt)
+
 **CR50.** At polynomial projected heat a simple matched vacuum would follow if the normalized row overlap of two independent stationary slices has vanishing lower tail along the subsequences of (1) at $L^2/\log^2 L$. At bounded heat a resolvent test detects bounded slow witnesses. A gapped control with rare states violates the thermal PR49 comparison. Test (1) on the unchanged Wilson model. [crit50.md](../../../../../research/mass-gap/ym4d-20261215/followup/crit50.md) · [crit50.py](../../../../../research/mass-gap/ym4d-20261215/followup/crit50.py) · [CRIT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRIT50.txt)
 
 **JD50.** On the actual short-side plane with $r\asymp L$, the paired-time moment at order $v\le\sqrt L$ costs $(Cv/L)^v$ times one diagonal price. At polynomial projected heat, fixed separated changes of the whole spatial mean cost $e^{-c\mathcal W_+}$ through the stated lags, $\mathcal W_+=L^{3/2}/\log L$. Under bounded projected heat and matching, an extra invariant requires bounded witnesses at that scale. Prove the heat upper and bound visible splittings on the same coupling. [diagonal50.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.md) · [diagonal50.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal50.py) · [DIAGONAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL50.txt)
@@ -739,6 +741,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: EX50 → bound (6) for the exact projected long arc at MC35, keeping the tilt-dependent observation directions. Challenge (8) on ordinary histories with the Wilson half-partition, including at the JD50 scale. Check the final sufficient statistic and the two distinct changes of law in the random masks.
+
 - argued: CR50 → bound the probability of very small normalized overlaps between two independent **stationary** slices at the original calibration. Check whether the positive crossing constrains the separated events without replacing stationary weights by thermal ones.
 
 - argued: JD50 → verify the paired-color forest and cycle count in (2), geometric mean of simultaneous mixed displacements and QV50 (3)–(4) before using the enlarged window. Test stationary-pair and projected long-arc estimates on the fixed MC35 trajectory.
@@ -1280,6 +1284,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test CR50 (1)–(5) at 30b6062650992d696f5c4d63552b5c869efcb2d1 against stationary weights, vanishing overlaps and the true spectral truncation.
 
 - Independently test JD50 (2)–(6) at 74604c8c8115fad88a962cbcab4203b6c20beb73. Check paired times, equality of the displaced products, the final probability root, distinct-node interpolation and the transfer to matched predictions.
 

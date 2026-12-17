@@ -1,0 +1,7 @@
+exact susceptibility and indicator bound: 9 cases
+biased q center,+,-: 0.676000 0.360000 0.640000
+minimum relative split: 3.051711e-5 cusp: 1.000000
+second derivative from fast level: 0.125000 raw second derivative: 0
+L=512 gapped log H=0.00195312 massless log H>=0.458675 fair/hidden/rare zero-weight proxy=1/0/0.00778207
+L=2048 gapped log H=0.000488281 massless log H>=99.0738 fair/hidden/rare zero-weight proxy=1/0/0.00195122
+L=8192 gapped log H=0.000122070 massless log H>=3669.4 fair/hidden/rare zero-weight proxy=1/0/0.000488162

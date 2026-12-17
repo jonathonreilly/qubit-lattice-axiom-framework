@@ -3,6 +3,8 @@ lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
 
+**WT40.** Given log heat ≤ L^(δ+o(1)) at C log L with 0 ≤ δ < 1, the conditional edge on a densely matched span improves to min(3−δ,9(1−δ))/C. The proof trims two lists before propagation and charges common projection indices. With long-period heat retained, specific binary endpoint comparisons can replace short-period heat. A missing static or very slow factor can evade an incomplete test. [witness40.md](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.md) · [witness40.py](../../../../../research/mass-gap/ym4d-20261215/followup/witness40.py) · [WITNESS40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WITNESS40.txt)
+
 **HP40.** The working upper bound on log physical heat extends the effective length from β¹ᐟ³ to β¹¹ᐟ³². For β = m^(b+o(1)), 32/11 < b < 20 and polynomially growing physical side, the neutral log heat at C log L agrees up to logarithms with the massless volume order. Uses SR40, CW40, SF40 and the indicated earlier estimates. This excludes the needed heat saving there. [heat40.md](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.md) · [heat40.py](../../../../../research/mass-gap/ym4d-20261215/followup/heat40.py) · [HEAT40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HEAT40.txt)
 
 **DT40.** On the normalized transfer a fourth time difference and variable multiplicities give a conditional positive-band estimate for bounded several-time observations, without spatial rotation or boost assumptions. For log heat bounded by L^(δ+o(1)), δ < 3, a power saving below linear growth of the scaled pressure defect at one eligible smaller physical side suffices for some positive edge on a matched span. Both hypotheses need proof at a nontrivial tuning. The estimate leaves the kernel open. [diagonal40.md](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.md) · [diagonal40.py](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal40.py) · [DIAGONAL40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DIAGONAL40.txt)
@@ -459,6 +461,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: WT40 (3)–(8) → bound the binary events for the same shifted marks at each threshold and distinguish a local critical tuning from a massive one. Do not replace a pair of exact tilted laws by independent placements inside a given Wilson history. The heat hypothesis, matching and vacuum still need proof.
+
 - argued: HP40 (1)–(7) → refine unequal-shell and far-shell errors. Seek a simultaneous estimate at smaller couplings that distinguishes a massless state and rules out hidden slow levels, including after long waits. Verify the second-norm refinement and secant sum independently.
 
 - argued: DT40 (1)–(7) on stated inputs → target a strict power saving below physical side in Δ_S at one allowed common volume, together with the logarithmic-period heat bound. Falsify using low-positive-band witnesses and challenge the closing shift and two independent lists. No inference to all cutoff outputs after tiny normalizations.
@@ -750,6 +754,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Check HP40 at 129548579913589eac12fbcd55ab38f8ca3ff1eb independently, in particular unequal core shells, the far-shell doubled moment orders, and comparison of periods at fixed spatial side.
 
 - Challenge DT40 at cd11984725055922a24f5d68ed367e94576b97f9. Test the common cube closing shift, two independent lists, several-time sector projection and the status of the kernel.
 

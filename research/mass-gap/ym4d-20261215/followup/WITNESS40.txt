@@ -1,0 +1,13 @@
+partitions 21147 minimum ranks [3, 4, 5, 6, 7, 7, 8, 9, 9]
+determinant -2 images over integers / modulo 4 64 32
+M,D 3 0 E N1, E N2, shared witnesses 53/729 53/19683 35/6561
+M,D 4 1 E N1, E N2, shared witnesses 1967/8192 3793/262144 32243/524288
+nine equal histograms on disjoint supports, tenth direction separates
+retained Jensen and tilt verified, binary test 2.50836530, heat 2.56467906
+wrong product measure and independent placement lists both rejected
+delta 1/2 C times old and new edge 333/140 5/2
+delta 3/4 C times old and new edge 333/280 9/4
+delta 9/10 C times old and new edge 333/700 9/10
+delta 99/100 C times old and new edge 333/7000 9/100
+first and waited ratios 0.36787944 0.99999900
+massless cube, massive bound and invisible-factor controls verified

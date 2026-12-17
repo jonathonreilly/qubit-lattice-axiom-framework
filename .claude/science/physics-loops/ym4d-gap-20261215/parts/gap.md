@@ -3,6 +3,8 @@ lease_until: 2026-12-17T09:23:00Z
 
 ## State of attack
 
+**TS48.** At precision $\beta$ the stationary reference endpoints become conditionally iid. On the actual odd neutral circle, the information gained is at least $h_j=\log H_j$ and the remaining cost at most $2(h_{j-1}-h_j)$. Four-dimensional polynomial estimates bound the contribution from small or large fields relative to the true remaining cost, with a version for an entire subspace. Test the retained drift on the unmodified Wilson pair. Neither the physical heat upper nor independent verification follows. [tensor48.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.md) · [tensor48.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor48.py) · [TENSOR48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR48.txt)
+
 **AD48.** At bounded $H_j$, the macroscopic cells of SP48 retain all signed permutations of the four axes and reflection positivity on coordinate and swap planes in matched local limits. The finite error includes $O(1/(p_A\sqrt L))$ and the shift errors. A twisted trace can reverse a pair sign. Its magnitude is controlled by a sum in the plain trace. Verify the conditioned transfer to continuum rotations and ordinary heat. Same-family only. [adverse48.md](../../../../../research/mass-gap/ym4d-20261215/followup/adverse48.md) · [adverse48.py](../../../../../research/mass-gap/ym4d-20261215/followup/adverse48.py) · [ADVERSE48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ADVERSE48.txt)
 
 **SP48.** If $H_j\le M$ at $T\sim C_*\log L$, one past slice per macroscopic cell prepares the **entire future law** up to exponentially small total variation at a delay with logarithm $O_M(L)$. There are at most $\lfloor8M\rfloor$ cells. All bounded local predictions relax in absolute mean square to the cell means through the LW47 window. Every matched macroscopic cell has a simple time vacuum and edge at least $3/C_*$. With the MC35 inputs at least one such cell carries a nonzero time difference. No original heat upper or proof that the cells agree, no Yang–Mills identification or independent check. [select48.md](../../../../../research/mass-gap/ym4d-20261215/followup/select48.md) · [select48.py](../../../../../research/mass-gap/ym4d-20261215/followup/select48.py) · [SELECT48.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SELECT48.txt)
@@ -678,6 +680,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TS48 → bound $K_{\rm ord}\le\log m+O(1)$ on a fixed positive fraction of the odd steps. Challenge the equilibrium tilt, signed Taylor error and matrix version on invisible states.
 
 - argued: AD48 → audit the twisted skew-insertion inequality and tilted dyadic padding. Test continuous rotations separately.
 

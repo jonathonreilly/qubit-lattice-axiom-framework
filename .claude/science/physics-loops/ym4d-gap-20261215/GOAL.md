@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Use a single Gaussian observation on the odd neutral circle. At the full crossing coupling it separates the endpoints without extending the observation. Keep both priors and test the drift on ordinary fields, including every direction in the slow subspace.
+
 17 December 2026 UTC. Test coordinate swaps on the actual torus with its tangential seam. Odd insertions and a product tilt give discrete symmetry and positivity for each macroscopic SP48 selection. Continuous rotations remain separate.
 
 17 December 2026 UTC. Use a spectral interval with no levels and one random grid to select a phase before choosing any future tests. Try to separate the surviving cells by actual local Wilson readings. The original heat, unconditioned uniqueness and physical identification remain open.

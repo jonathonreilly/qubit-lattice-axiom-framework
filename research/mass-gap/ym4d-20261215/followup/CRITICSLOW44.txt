@@ -1,0 +1,3 @@
+dyadic residue levels 24 verified prefixes 57344
+periodic cycles 17 curl, whitening, energy < 1e-11
+open path curl defect > 0.1

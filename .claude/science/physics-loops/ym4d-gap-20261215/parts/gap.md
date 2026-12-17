@@ -3,6 +3,8 @@ lease_until: 2026-12-17T05:32:00Z
 
 ## State of attack
 
+**SL44.** For $k$ separated raw spacetime $b$-cubes, the weighted exterior and the product of their true marginals approximate the joint law in signed variation to $C\sqrt{k}\, b^2\log(2R)/R$ with arbitrary unit endpoint vectors. Here $R\le\beta^{1/4}$, $n\ge64R$, end distance $\ge32R$, separation $\ge48R$, $b\le\sqrt R$. One Gaussian comparison acts on the whole array. The same price bounds every unit spatial mark centered and compressed to the entire band $1_{[1-a,1]}(T)$ when $aR$ is bounded. No survival of a fixed physical cell follows. [criticslow44.md](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.md) · [criticslow44.py](../../../../../research/mass-gap/ym4d-20261215/followup/criticslow44.py) · [CRITICSLOW44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITICSLOW44.txt)
+
 **DL44.** On TR44 separation, order the basis by charged loss. At any $N$ successive deterministic gaps the true label increments differ in variation from the product of their true lag laws by $\le CN D_J/\Gamma$ on every tested subgroup $J$. A vanishing-mesh deterministic grid with $N D_J/\Gamma\to0$ recovers the walk. An exact one-step excess condition suffices to recover the microscopic path. Rapid correlated reversals defeat this stronger conclusion from separation alone, even at strictly positive spectrum. [labelcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.md) · [labelcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/labelcheck44.py) · [LABELCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LABELCHECK44.txt)
 
 **CC44, RC44.** The two bulk drift coefficients in MW44 are $3/4-4g$ and its negative by a periodic derivative, $g=\int L^{-1}$. This checks the cancellation separately from its passage to the bulk. At arbitrary relative rates $n,\beta\to\infty$, $a\downarrow0$, the entire spectral band $P_a=1_{[1-a,1]}(R)$ has $\sup_M\|P_a(M-\pi M)P_a\|\to0$ on bounded gauge-invariant unit marks of any fixed cell. The argument uses RA37, includes arbitrary unit endpoints and removes a possible harmonic residual by square holonomies. A rare static factor can pass. [chartcritic44.md](../../../../../research/mass-gap/ym4d-20261215/followup/chartcritic44.md) · [chartcritic44.py](../../../../../research/mass-gap/ym4d-20261215/followup/chartcritic44.py) · [CHARTCRITIC44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CHARTCRITIC44.txt) · [rotationcheck44.md](../../../../../research/mass-gap/ym4d-20261215/followup/rotationcheck44.md) · [rotationcheck44.py](../../../../../research/mass-gap/ym4d-20261215/followup/rotationcheck44.py) · [ROTATIONCHECK44.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ROTATIONCHECK44.txt)
@@ -561,6 +563,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SL44 → Control marks reaching the physical scale or a complementary coarse record under the same endpoint norms. Explain how any estimate excludes a static global bit invisible to a sparse array.
+
 - argued: DL44 → Bound or refute one-step excess $o(D_J)$ for the Wilson sign labels on a separated sequence. The neutral seed and sector survival in a matched limit remain open.
 
 - argued: RC44 → Enlarge the cell quantitatively under arbitrary unit endpoint weights and determine whether a bounded-overlap cover can control global low states without assuming they are visible on any one cell.
@@ -948,6 +952,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Try to break SL44 (11) with a hidden selector shared across all cells, and check its matrix derivatives at dyadic seams and inside the positive hemisphere.
 
 - Challenge the near-zero sign behavior on rare Wilson paths and the use of the same basis for slower subgroups.
 

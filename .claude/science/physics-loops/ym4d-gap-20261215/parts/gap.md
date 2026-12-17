@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead50
-lease_until: 2026-12-17T11:36:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead51
+lease_until: 2026-12-17T12:40:00Z
 
 ## State of attack
+
+17 December 2026 UTC. [Round 51 prior](../prior/round51.md). Test both signs of both spatial diagonals with shared times in JD50. Preserve the actual heat price and seek an improvement at long lag. Keep the stationary overlap, scalar conditional test, common-period tensors and the calibrated matching problem live. A hidden sign, a massless gas and a rare state test different failures.
 
 **RAD50.** In the stationary Wilson law both forward and reverse endpoint informations are at least $c(n/j)^3$ for $\sqrt\beta\ge Cj^4$, $n\ge C j^{1+\varepsilon}$, even after exact flat and spatial averaging. Two decreasing radial tests have opposite biases under the correlated Gaussian. A conditional comparison up to arbitrary shifts pays for exponential upper tails. This makes SEAM50 sharp at fixed microscopic lags in the volume regime. The physical period lies outside the hypothesis. [radial50.md](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.md) · [radial50.py](../../../../../research/mass-gap/ym4d-20261215/followup/radial50.py) · [RADIAL50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/RADIAL50.txt)
 

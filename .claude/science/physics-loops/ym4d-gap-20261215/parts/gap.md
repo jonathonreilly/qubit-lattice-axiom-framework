@@ -3,6 +3,8 @@ lease_until: 2026-12-17T11:36:00Z
 
 ## State of attack
 
+**SEAM50 and HAT50.** On the true stationary Wilson pair, for every lag including the exact zero-momentum and flat-neutral average, forward plus reverse information costs at most $C(n^3+\beta n)$. This removes the $\exp(C\sqrt{\log\beta})$ loss in the spatial-volume regime, also for the ordinary and flat-neutral thermal comparison at the stated periods. A short log-free perimeter estimate and linear gauge interpolation with a second moment and a higher moment enter the proof. An extra slow sign still fits the bound. [seam50.md](../../../../../research/mass-gap/ym4d-20261215/followup/seam50.md) · [seam50.py](../../../../../research/mass-gap/ym4d-20261215/followup/seam50.py) · [SEAM50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SEAM50.txt) · [hat50.md](../../../../../research/mass-gap/ym4d-20261215/followup/hat50.md) · [hat50.py](../../../../../research/mass-gap/ym4d-20261215/followup/hat50.py) · [HAT50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/HAT50.txt)
+
 **DY50.** The information inside any partition with total orbit diameter $D/\beta$ on the projected odd circle costs at most $C(1+D)e^{2D}\log(B_{j-1}/B_j)$. This permits a finite balanced path of bounded scores at logarithmically growing $D$ with no floor on the heat. A positive weighted share of independent scalar readings in common regular intervals would suffice for the physical recursion. [dyad50.md](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.md) · [dyad50.py](../../../../../research/mass-gap/ym4d-20261215/followup/dyad50.py) · [DYAD50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/DYAD50.txt)
 
 **CC50 and JC50.** Under sublinear long-period log heat and the stated bounded local construction, the positive-energy spatial measure is absolutely continuous, with an analytic density off zero for regular words before a spectral cutoff. Separately, at polynomial projected heat only the splittings closest to zero need be counted in the JC50 Chebyshev criterion. Neither result rules out an extra invariant without additional input. [cone50.md](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.md) · [cone50.py](../../../../../research/mass-gap/ym4d-20261215/followup/cone50.py) · [CONE50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CONE50.txt) · [jdcheck50.md](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.md) · [jdcheck50.py](../../../../../research/mass-gap/ym4d-20261215/followup/jdcheck50.py) · [JDCHECK50.txt](../../../../../research/mass-gap/ym4d-20261215/followup/JDCHECK50.txt)
@@ -749,6 +751,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: SEAM50 (7) → at $j/m\sim C_*\log L$ and polynomial projected heat, save spatial volume by using the bridge length in the reverse comparison, targeting $I_j^-=o(L^2/\log^2 L)$ or the weaker CR50 lower-tail requirement. Isolate the actual microscopic cost on this projection first. A bound uniform per site is far too weak.
+
 - argued: DY50 → on a positive fraction of the NE49 odd periods, keep a fixed positive fraction of the squared score difference of two conditionally independent completions inside a common interval with Hardy cost $O(m)$ in (5). Use the actual distribution of prefixes and histories. Test any proposal on the Gaussian soft mode and on suppressed rare channels.
 
 - argued: CC50 and JC50 → estimate the thin band of splittings in JC50 (1) or the stationary lower tail of CR50. Check the absolute continuity proof and the extension of the contour estimates to all spatial directions at fixed radius.
@@ -1300,6 +1304,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test DY50 at 5206de9cda1c188f315440a1cdec0191e78b0a7b, especially the orbit cell change of row, dyadic straddlers at tiny heat and score centering after conditioning.
 
 - Independently test CC50 and JC50 at 92fd51f4571c84077d7f30705c526dc80fb1dd5c, especially conditional absolute continuity, the subtraction of zero energy and the Chebyshev threshold when many eigenvalues approach the top.
 

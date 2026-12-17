@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. SEAM50 and HAT50 remove the weak-coupling loss in the volume estimate by preserving the exact leading interpolation coefficient. The sufficient stationary target is subextensive. Abandon a one-step comparison for that target if its reverse cost really is extensive.
+
 17 December 2026 UTC. DY50 uses the one-step transfer to pay for information inside cells before reducing the remaining scores to scalar observations. Reverse if conditioning leaves most of the weighted separation across deep valleys even on gapped controls.
 
 17 December 2026 UTC. A thin band of splittings can be tested without counting the rest by applying the JD50 probabilities to a Chebyshev polynomial. Spatial continuity on the matched system tests missed positive energies, leaving all extra invariants for a separate argument.

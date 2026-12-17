@@ -1,0 +1,4 @@
+Linear edge identities 3264 cubic control 11/32 > 1/4
+Rounded grids 2224
+Power 9/4 smaller dilation control 2
+Rescaled recurrence tests 20

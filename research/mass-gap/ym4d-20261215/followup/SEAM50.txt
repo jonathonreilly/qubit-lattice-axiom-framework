@@ -1,0 +1,10 @@
+active edges 162 tree 624 intersection 0
+scale 0.08 errors/allowed powers 0.1607 0.0115
+scale 0.04 errors/allowed powers 0.1648 0.0057
+scale 0.02 errors/allowed powers 0.1668 0.0028
+scale 0.01 errors/allowed powers 0.1678 0.0014
+L=16 reverse slow 127.144 fast 0.001957
+L=32 reverse slow 511.032 fast 0.000489
+L=64 reverse slow 2046.941 fast 0.000122
+L=128 reverse slow 8190.864 fast 0.000031
+Float tolerances illustrative only. No Wilson sampling.

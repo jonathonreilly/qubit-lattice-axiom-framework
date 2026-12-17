@@ -1,0 +1,6 @@
+projected heat 472158/456533 free gauge bit independent, raw iid substitution rejected
+Gaussian channel ratio 1.0000001
+midpoint cost 401.386294; halving the distance charge fails
+rare 0.500000 thermal 0.500000 distinct 0.500000 reused 0
+rare 0.000010 thermal 0.500000 distinct 0.000020 reused 0
+quadratic envelope and active slopes pass, zero loss rejected

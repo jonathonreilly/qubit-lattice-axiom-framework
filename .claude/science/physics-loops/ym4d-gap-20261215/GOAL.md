@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. TN51 pays a common frame once, then tests both heat on the circle and alignment at stationary mass. A thermal component of weight one half can occupy a vanishing stationary set. Use the one-sided comparison only at its proved mass scale.
+
 17 December 2026 UTC. CV51 stops a reversible chain at a prescribed number of large blocks. Charge its initialization and terminal row before transferring back. PER51 chooses a common period in a signed average separately from the heat period. Keep the real coefficient cost and the degree needed at the slowest nodes.
 
 17 December 2026 UTC. MA51 removes the contact and locality premises in the small-time-width class under MAT50 (1). Keep the fixed-width marks separate. Compression alone can erase a product at contact and a hidden sector can survive every positive-frequency test.

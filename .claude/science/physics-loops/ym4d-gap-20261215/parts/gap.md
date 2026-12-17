@@ -3,6 +3,8 @@ lease_until: 2026-12-17T12:40:00Z
 
 ## State of attack
 
+**TN51.** A common label for an odd Wilson circle costs its actual information about the other endpoint. Simultaneous gauge fixing can be free. A defective log-Sobolev estimate on the component laws would imply polynomial projected heat. Given that heat, an invariant weak Poincaré estimate of order $o(L^3/\log^2 L)$ for a noisy sum of a single consecutive stationary pair would suffice for simplicity. Both estimates are open. [tensor51.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor51.md) · [tensor51.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor51.py) · [TENSOR51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR51.txt)
+
 **CV51 and PER51.** A reversible path stopped at large increments pays the two thermal endpoints and recovers a plane tail with exponent $c\min(\eta^2 L,\eta L^{3/5})$ and explicit heat price. A separate common-period polynomial bounds weighted returns without a rank bound, prices clusters of splittings together and treats invisible levels separately via a positive mixture of dyadic periods. The short heat and visible-state tests remain open. [critic51.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic51.md) · [critic51.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic51.py) · [CRITIC51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC51.txt) · [period51.md](../../../../../research/mass-gap/ym4d-20261215/followup/period51.md) · [period51.py](../../../../../research/mass-gap/ym4d-20261215/followup/period51.py) · [PERIOD51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD51.txt)
 
 **MA51.** Under the open long-heat hypothesis of MAT50, bounded marks of vanishing physical time width commute at spacelike separation on the buffered completion, and products agree at disjoint spatial boxes. This gives a positive-energy exclusion for these marks with any subcubic power of auxiliary log heat in the specified iterated limit. A missed low band must disappear from every fixed local slice prediction in (9). [match51.md](../../../../../research/mass-gap/ym4d-20261215/followup/match51.md) · [match51.py](../../../../../research/mass-gap/ym4d-20261215/followup/match51.py) · [MATCH51.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH51.txt)
@@ -762,6 +764,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: TN51 (2),(5),(6a),(8) → bound the true noisy successive-pair law in a common gauge. Attack the weighted gradient cost with the projected conditional densities, not arbitrary changes of the two initial gauges. At bounded later heat test the transfer to the stationary invariant sets.
 
 - argued: CV51 (2), PER51 (5),(7)–(11) → compose at $\lambda\asymp\sqrt{L\log L}$, including the real price of every short circle. Enlarge the thin frequency band using the later heat. Test the resulting witness on the stationary dyadic mixture at the original coupling.
 

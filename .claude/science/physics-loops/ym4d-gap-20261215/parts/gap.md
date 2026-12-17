@@ -3,6 +3,8 @@ lease_until: 2026-12-17T17:40:00Z
 
 ## State of attack
 
+**OF55 and FR55.** A four-arc conditional correlation strictly below $1/\sqrt2$ bounds the full stationary transfer, with an averaged version and a direct check for $0<\beta<1/9$. Unconditional averaging misses a rare slow level. The fresh gauge correction in FR55 (1) recovers an order-one loss missed by repeated held labels. The excited heat is bounded above by spatial operators with explicit jump density and moving equilibrium weight. Their small energies are still uncontrolled. [outside55.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside55.md) · [outside55.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside55.py) · [OUTSIDE55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE55.txt) · [fresh55.md](../../../../../research/mass-gap/ym4d-20261215/followup/fresh55.md) · [fresh55.py](../../../../../research/mass-gap/ym4d-20261215/followup/fresh55.py) · [FRESH55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FRESH55.txt)
+
 **AC55 and MC55 (6).** The crossed measure also gives mutual transfer of the same mass null sets between axial and diagonal cuts. MC55 §6 now uses a nonnegative bump, since positivity near one point alone could annihilate the whole free shell. AC55 fits separated products into a single future strip, with a finite-mesh error. A simple-vacuum non-Wilson control has exactly the same strip data as a gapped control for each fixed strip width while retaining masses tending to zero in the full system. [axcrit55.md](../../../../../research/mass-gap/ym4d-20261215/followup/axcrit55.md) · [axcrit55.py](../../../../../research/mass-gap/ym4d-20261215/followup/axcrit55.py) · [AXCRIT55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/AXCRIT55.txt)
 
 **MC55.** For each buffered local word on the common matched law, its positive-energy measure in invariant mass squared and spatial momentum is equivalent to the product of its own mass law and Lebesgue momentum. The diagonal reflection gives a Fourier to Laplace identity conditional on plane mass and transverse momentum, and (5) prices narrow windows by the two corresponding projected norms. The proof does not require a continuous rotation action. Arbitrarily light masses can still have arbitrarily small weight. [mass55.md](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.md) · [mass55.py](../../../../../research/mass-gap/ym4d-20261215/followup/mass55.py) · [MASS55.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MASS55.txt)
@@ -845,6 +847,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Pay the conditional correlation at a common physical stride at growing coupling or use the spatial operators in FR55 (4). Try converting the conditional estimate itself into a heat bound by differentiating the endpoints of a pinned path.
+
+- argued: OF55 (1)–(4) at fixed cutoff, strong-coupling calibration and rare-state control. FR55 (1)–(6) in stationary coordinates, with a finite but exponentially costly Perron approximation.
+
 - open: Test approximation of connected Wilson readings in the violation band by products separated across a grid, and obtain a common gain on all future readings in one strip. AC55 §4 rules out an unrestricted locality argument.
 
 - argued: AC55 (1) and its masked-path control, plus the two-sided mass projection inequalities in MC55 (6) under their stated hypotheses.
@@ -1524,6 +1530,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test AC55 and MC55 (6) at 398706dcd3445de2efd422bb87acbee608f52cba, particularly the interpolation through time overlap, the observation algebra and the second cross pairing.
 
 - Independently examine MC55 §§1–5 at 24128c3b13c74a24c40ce4e4ad11991484736e06. Check both spectral charts, the two regularization limits and disintegration at zero plane mass. Use the corrected control in the next revision.
 

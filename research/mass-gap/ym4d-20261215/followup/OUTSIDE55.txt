@@ -1,0 +1,7 @@
+three-state lower on worst angle squared, upper on payment 0.5462319 0.7958987
+rare bit Rayleigh, upper on unconditional mean, lower on payment 0.9989980 0.2593189 1.0010288
+rare bit Rayleigh, upper on unconditional mean, lower on payment 0.9999990 0.2592593 1.0007416
+binary sharpness and late overlap passed
+five-row projection gap 0.5622195
+sphere variance identities passed
+Wilson slab barriers passed

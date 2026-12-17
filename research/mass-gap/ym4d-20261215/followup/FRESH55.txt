@@ -1,0 +1,14 @@
+beta 0.76  held 0.52661446  corrected 0.57047943  actual 0.57091609
+  energy partial-sum margins [0.24138249 0.39532091 0.85800019]
+beta 1.27  held 0.35882899  corrected 0.39514208  actual 0.39611435
+  energy partial-sum margins [0.53780419 1.02252687 2.90722885]
+m   32 E 1.0000000 cycle-held 0.0303174 signs-first 0.0307668 full 0.5039163
+m   32 E 0.0312500 cycle-held 0.0009756 signs-first 0.0009761 full 0.0303174
+m  512 E 1.0000000 cycle-held 0.0019493 signs-first 0.0019512 full 0.5002442
+m  512 E 0.0019531 cycle-held 0.0000038 signs-first 0.0000038 full 0.0019493
+m 2048 E 1.0000000 cycle-held 0.0004880 signs-first 0.0004882 full 0.5000610
+m 2048 E 0.0004883 cycle-held 0.0000002 signs-first 0.0000002 full 0.0004880
+E 0.0001 tiny-return ratios 0.13533528 0.99980002
+E 0.0000 tiny-return ratios 0.13533528 1.00000000
+SU2 beta 2 restricted/full multipliers [0.37182842 0.46331327 0.55049598 0.55032139 0.54517686]
+SU2 beta 8 restricted/full multipliers [0.39857465 0.4107063  0.48288936 0.56457794 0.56121725]

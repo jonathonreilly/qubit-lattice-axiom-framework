@@ -96,10 +96,10 @@ It follows, for instance, that the positive edge of a single word is the infimum
 ### The same mass sets in two completions
 
 Here is a useful converse to the comparison in (5), suggested by axcrit55. Shift the raw word so $t>|x|$ and $x<0$ strictly on its support. Write $a_F(B),b_F(B)$ for the squared projected norms in time and diagonal time respectively, using the same $(r,b)$ selection. Then
-$
+$$
             a_F(B)^2\le b_{SJF}(B)b_F(B),\qquad
             b_F(B)^2\le a_{JSF}(B)a_F(B).                             \tag{6}
-$
+$$
 The first follows from (4) at $u=0$ by Cauchy. For the second use the time cross measure with **left** mark $G=JSF$ and right mark $F$. The first is strictly future by $x<0$ and $SJG=F$ is strictly in $d>0$. Thus (2) holds for these marks and (3) goes through for the finite cross measures. With $u=0$ the diagonal side is now positive, which gives the second inequality.
 
 In particular the two positive measures of the same shifted word have identical null sets in $(r,b)$, hence in $r-|b|^2$. Further finite translations that keep the words in their respective halves preserve those null sets, by the strictly positive normal multiplier and unitary tangential translations. Any two such placements can be compared by moving to a common later one. This applies to the full measures, without asserting that an atom at zero invariant mass is a vacuum. The numerical sizes in (6) still depend on the placements.

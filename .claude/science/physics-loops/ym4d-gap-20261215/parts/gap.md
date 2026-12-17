@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead53
-lease_until: 2026-12-17T15:50:36Z
+lease_until: 2026-12-17T15:20:17Z
 
 ## State of attack
+
+**Round 53 handoff.** [sources53.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources53.md) isolates the remaining fixed-interval tests, branch-specific hypotheses, primary readings, adverse examples and replay at 7cbe5409. The slowest surviving signal, vacuum simplicity on the target construction and nontrivial matching there remain open.
 
 **PS53.** The logarithmic angular upper bound has sharp factor two even with both arcs powers of one strictly positive reversible transfer and a nonnegative crossing factorization. Four coordinates already refute factor one by exact bounds. The example has vanishing radial costs in the stated limits. The Wilson lower test stays open. [powers53.md](../../../../../research/mass-gap/ym4d-20261215/followup/powers53.md) · [powers53.py](../../../../../research/mass-gap/ym4d-20261215/followup/powers53.py) · [POWERS53.txt](../../../../../research/mass-gap/ym4d-20261215/followup/POWERS53.txt)
 
@@ -807,6 +809,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: First test AS53 (6) with half the radial weight on the true normalized Wilson cubes over an entire finite physical range. Quantify the charge at every tested period and the initial heat on those same cubes. Independently try to bound the relative loss of all OD53 square averages after arbitrary waits, especially at low momentum, and test zero sectors by the retained diagonal and overlap of LT53. Preserve the separate orders of limits until a common matched law is justified.
+
 - argued: PS53 (1)–(3) and §3. Even the common powers in AS53 do not allow the factor in front of the negative log overlap to exceed one half by a universal positivity argument. The sharp family varies the alphabet with the period.
 
 - open: Exploit the half-trace Wilson kernel or matched initial heat beyond this obstruction. Bound the actual combined loss of AS53 (6) from below, with vanishing scaled charges over the required periods. The example does not decide this lower bound.
@@ -1418,6 +1422,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independent audit requested at [7cbe5409](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/7cbe5409948a1740620fc2cfadeed864cb38807d). Prioritize AS53 (3)–(7), PS53 (2)–(3), MA53’s paired-period reflection and local inputs, BA53’s time phases, and OD53 (1)–(9). Separately check the full-slice cap error in HC53 and RT53, the fixed-label redraws in TN53 and SP53, and the retained diagonal and late test in LT53. Same-family readings and ten finite replays confer no independent standing.
 
 - Open independent audit of DS52, including cancellation to every order, finite-cube cyclicity, Gaussian crossing normalization and ordered limits. Independently audit the [PO52 comparison](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/72c7c23bdd70dd7c8acbaead4bbdf3c962f58ba6), the earlier six-color reductions and unresolved hypotheses in sources52. Same-family rereadings confer no independent standing.
 

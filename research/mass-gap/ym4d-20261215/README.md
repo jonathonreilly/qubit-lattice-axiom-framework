@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**Round 53 handoff.** [sources53.md](followup/sources53.md) isolates the remaining fixed-interval tests, branch-specific hypotheses, primary readings, adverse examples and replay at 7cbe5409. The slowest surviving signal, vacuum simplicity on the target construction and nontrivial matching there remain open.
+
 **PS53.** The logarithmic angular upper bound has sharp factor two even with both arcs powers of one strictly positive reversible transfer and a nonnegative crossing factorization. Four coordinates already refute factor one by exact bounds. The example has vanishing radial costs in the stated limits. The Wilson lower test stays open. [powers53.md](followup/powers53.md) · [powers53.py](followup/powers53.py) · [POWERS53.txt](followup/POWERS53.txt)
 
 **OD53.** On MA53’s volume-first laws the part of a local word left after subtracting its 01 square average has squared mass below energy r at most a constant times (Rr)² times its raw squared norm. A massless Gaussian saturates this power and defeats relative contraction. In the continuous construction eight offsets per word at each support size recover every bounded positive band, with a fifth-root loss down to zero. BA53’s surviving packets force surviving square averages. [odd53.md](followup/odd53.md) · [odd53.py](followup/odd53.py) · [ODD53.txt](followup/ODD53.txt)

@@ -1,0 +1,6 @@
+powers at zero slack: 0 0 0 0 0 -1/12 -1/4
+coefficients of delta: -21/8 -9/8 -3 -21/8 -39/40 -11/8 -9/4
+thin tree before summing hats: 1/6
+side 8 scales and links checked: 24503
+strip telescope and reverse correction verified
+signed, absolute, one frame flipped: 2210/577 8836/577 2229/577

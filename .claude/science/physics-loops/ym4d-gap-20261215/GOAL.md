@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. Averaging the raw transports allows the partition derivatives to sum before changing frames on the stated local inputs. This enlarges the window of adverse Wilson scalings. Test the derivative and return costs separately, including against changes of tree, and keep the crossing heat open.
+
 17 December 2026 UTC. [Round 45](prior/round45.md). At the original positive stationary crossing test whether many distant placements can be charged to one heat without losing control to their common history. Preserve the neutral and undifferenced tests. Reverse any proposed gain that also certifies a massless Bose comparison or mistakes a hidden invariant for a unique vacuum.
 
 17 December 2026 UTC. The [round 44 handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources44.md) records a whole class of bad scalings and the open positive calibration. Preserve both the arbitrarily late ratio and the heat discriminator. Test the observable matching for completeness before identifying a vacuum or dropping charged directions.

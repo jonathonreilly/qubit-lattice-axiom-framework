@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead39
-lease_until: 2026-12-17T00:31:15Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead40
+lease_until: 2026-12-17T01:32:00Z
 
 ## State of attack
+
+**SR40.** In the ordinary Wilson law, given the earlier local estimates, the high-moment square-root perimeter bound extends from side β¹ᐟ⁴ to β¹ᐟ³. The full plane is summed before the second score test. In the remaining signed comparison the large-scale subdivision term changes from m² β⁻³ᐟ⁸ to m² β⁻¹ᐟ². This bound is compatible with a massless theory. [surface40.md](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.md) · [surface40.py](../../../../../research/mass-gap/ym4d-20261215/followup/surface40.py) · [SURFACE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SURFACE40.txt)
 
 **AR39 / round 39 handoff.** For the separate unsmoothed MC35 crossing, four conditioned root rays in each packet force β ≳ m, while the high-coupling comparison gives β = o(m²·⁹⁹⁸) at the first crossing. Its low-energy spectrum remains open. For the noisy crossing see XC39 and PA39 immediately below. Sources39 collects the conditional dependencies, adverse controls, independent review requests in the active part and reproduction commands. [arms39.md](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.md) · [arms39.py](../../../../../research/mass-gap/ym4d-20261215/followup/arms39.py) · [ARMS39.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ARMS39.txt) · [sources39.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources39.md)
 
@@ -446,6 +448,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: SR40 (1) given CT34 §6 and the stated local inputs → the dyadic large-seam cost in WM39 (8) permits λ above m^(4/3) by a fixed power. Bound the remaining differentiated coefficient and inner residual in that window by a third integration before drawing any spectral conclusion.
 
 - argued: AR39 given BL27 and WM39 → a smaller window for the MC35 first crossing. Open: use the actual crossing to control the commutator at the large seams in WM39 (8), or establish a different matching at slower growth. A massless controlled sequence, even with a simple vacuum in its generated algebra, does not settle the required existence and gap problem.
 

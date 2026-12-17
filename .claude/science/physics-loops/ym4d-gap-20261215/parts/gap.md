@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead55
-lease_until: 2026-12-17T17:40:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead56
+lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
+
+**Round 56, first step.** [The temporal force test](../prior/round56.md) controls the change in a split across one crossing, using both real and imaginary parts of the relative quaternion. Next exclude long splits in the actual pinned law and attack the shared exterior.
 
 **Round 55 handoff.** [sources55.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources55.md) gives the two routes and their dependencies. The next estimate is a uniform margin below $1/\sqrt2$ for the middle prediction on a four-arc Wilson bridge at a physical stride, after the two conditional budgets of SC55 and LR55. Control prediction through the shared exterior and the near-cancelling two-versus-two arrangement. RC55 gives a thermally charged alternative if rare endpoints defeat the uniform test. Nontrivial matching and the continuum gap remain open.
 
@@ -864,6 +866,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- open: Control the long split forced by small temporal forces at a spatial cancellation. Test a second variation on a fixed free interval and the case next to a pinned row.
 
 - open: On a common sequence with bounded physical stride and unbounded coupling, prove the full retained angle margin of SC55 including the additional cube deletion of LR55, or prove the RC55 tests with exponentially small periodic cost. Separately verify nontrivial matching at the prescribed running, with all reflected Grams and a total limiting family. Test a second invariant on the same law.
 

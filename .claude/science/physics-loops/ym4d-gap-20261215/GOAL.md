@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. [A temporal force test](prior/round56.md) propagates a surviving two-versus-two split. Try an unstable second variation on a fixed stretch, and independently seek a bound through the exterior itself. Reject an estimate that admits hidden slow or static states. Keep the thermal test, the logarithmic physical-period test and matching active.
+
 17 December 2026 UTC. A four-arc conditional norm can bound the full heat on one cube with an exponent proportional to its length in strides. Low-action interior cubes and weak-staple clusters now have conditional budgets that protect rare test directions. Try to bound the remaining prediction through the shared exterior on these bridges. If very rare endpoints dominate, use the thermal version and test it against the fast hidden process as well as a collapsing level. Keep the whole-space late loss and independent matching tests active. [Round 55](../../../../research/mass-gap/ym4d-20261215/followup/sources55.md).
 
 17 December 2026 UTC. A near-saturating sequence asymptotically misses each strip of bounded width ratio in loss norm, uniformly in its position. Test whole-band bounds and the dynamics of shared and resampled labels. Reject an estimate that misses a single slow mode or a nonconstant invariant in its claimed scope.

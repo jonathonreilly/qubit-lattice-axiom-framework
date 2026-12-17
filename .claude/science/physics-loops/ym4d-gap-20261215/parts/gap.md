@@ -3,6 +3,8 @@ lease_until: 2026-12-17T18:35:00Z
 
 ## State of attack
 
+**BS56.** The posterior variance of a single assignment sign on two genuine thermal circles controls the full normalized heat. Read only the gauge orbits of two disjoint sparse wall segments per circle. Switching outgoing ends before taking square roots gives $\log\operatorname{Tr}R^M\le a_*-\log(1-\mathcal D-b_*)$. The massless oscillator forces $\mathcal D\ge1-\tanh(1/4)-o(1)$. Replacing thermal by stationary probabilities in this bounded test misses a rare slow bit. [bounded56.md](../../../../../research/mass-gap/ym4d-20261215/followup/bounded56.md) · [bounded56.py](../../../../../research/mass-gap/ym4d-20261215/followup/bounded56.py) · [BOUNDED56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/BOUNDED56.txt)
+
 **ST56.** Two sparse wall records on a genuine stationary Wilson path control the entire slow band after arbitrary waits. Different grids are allowed. The centered singular values have two-sided bounds. Every even Schatten test for the two records gives a full heat comparison with linear error, including a chi-square test at order two. An arbitrarily rare coherent bit defeats independence of disjoint records. [stationary56.md](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.md) · [stationary56.py](../../../../../research/mass-gap/ym4d-20261215/followup/stationary56.py) · [STATIONARY56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/STATIONARY56.txt)
 
 **OP56 and WS56.** One sparse Wilson wall operator approximates the full $H$-step transfer in every even Schatten norm and operator norm with relative error $\eta=1-e^{-2K\omega}+K\xi$. The estimate charges arbitrary disjoint marked arcs jointly before the large-power limit. Ordered spectral deficits and the full excited heat have explicit comparisons, including vectors normalized after arbitrary waits. Short strips reduce the polynomial length requirement. A conditional cap lower bound shows that the current all-face test fails at $\beta=o(b^4\log b)$. The normalized wall spectrum is still uncontrolled. [operator56.md](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.md) · [operator56.py](../../../../../research/mass-gap/ym4d-20261215/followup/operator56.py) · [OPERATOR56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OPERATOR56.txt) · [wallstrip56.md](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.md) · [wallstrip56.py](../../../../../research/mass-gap/ym4d-20261215/followup/wallstrip56.py) · [WALLSTRIP56.txt](../../../../../research/mass-gap/ym4d-20261215/followup/WALLSTRIP56.txt)
@@ -885,6 +887,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Prove $\mathcal D\le e^{-2\alpha m+o(m)}$ for some $\alpha>0$ in BS56 (1) on matching cubes, with wall prices at least as small. Try an upper by a single coupling of the opposite observations. Falsify a proposed bound on the rare bit, the exponentially many fast states test and the massless oscillator. Keep the exact thermal law and the common assignment across all labels.
+
+- argued: BS56 (1)–(5) under the stated one-box estimates, plus the exact rare-sector and sharpness controls.
+
 - open: Bound ST56 (6) on the true stationary two-record law with physical separation. Replace the unbounded density read by a bounded test under ordinary thermal circles while retaining the same discrimination.
 
 - argued: ST56 (1)–(7) on OP56's joint witness inputs. No uniform decay estimate between shifted walls.
@@ -1640,6 +1646,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check ST56 at 7a735d6a70455c37df8df637fe5966d9a5be847b, especially simultaneous shifted singular values, the centered chi-square law and the linear Schatten error.
 
 - Independently check OP56 and WS56 at 5a3944129a4de70905f18572bec192d98b16457f, including the full marked product, the projection of strip entropies and the normalization of the positive wall kernel.
 

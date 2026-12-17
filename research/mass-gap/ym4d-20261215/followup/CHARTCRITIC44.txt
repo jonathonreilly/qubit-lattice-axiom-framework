@@ -1,0 +1,4 @@
+rooted Jacobian matches full map, mean-zero substitution rejected
+rooted inverse exact, bare subtraction rejected
+log determinant jets 1-3 exact, mixed and cyclic omissions rejected
+three bulk symbols sum to the derivative, missing Haar term rejected

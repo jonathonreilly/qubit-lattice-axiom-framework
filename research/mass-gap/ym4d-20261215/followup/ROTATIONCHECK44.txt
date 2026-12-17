@@ -1,0 +1,3 @@
+Nonzero Hodge symbols and swapped-projection rejections 255
+Constant flux passes both local equations and fails linear square growth
+Local compression misses the rare static state, hidden mark detects it

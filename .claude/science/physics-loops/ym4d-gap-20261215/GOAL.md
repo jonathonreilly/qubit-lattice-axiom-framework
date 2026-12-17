@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. LT46 transports a whole local law using rectangular changes in the positive flux sum. In the small-heat regime the calibrated lower constraint on the auxiliary cube gains its full volume factor. Next test how much of the local positive-time space this comparison covers.
+
 17 December 2026 UTC. XC46 uses opposite central rotations for directions selected from an observed exterior. A coherent gapped comparison exposes the extra terminal cost of fixed randomized rates. Retain the ordinary-field and arbitrary-wait tests.
 
 17 December 2026 UTC. MW46 uses reflected absorption and two returns to compare bounded packet lists through a larger weak-coupling range. Keep the additional MC46 pairing conditional while testing the fourth-moment and support steps.

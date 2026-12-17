@@ -1,0 +1,7 @@
+Flux coboundary, local vertex restriction and nonlocal winding checked
+Rectangle extensions 540
+Dyadic excess, telescoping and fractional multiplicity control checked
+Translated shell sums including nonintegral physical sides checked
+S, one massless oscillator, one slow sign 16 0.233042 0.685365
+S, one massless oscillator, one slow sign 64 0.233042 0.691196
+S, one massless oscillator, one slow sign 256 0.233042 0.692659

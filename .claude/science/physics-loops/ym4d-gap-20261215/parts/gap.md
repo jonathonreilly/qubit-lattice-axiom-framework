@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**LT46.** If $128^2(M^+_j(s^3)-1)\le X\le1/2$, $4\le j\le s/4$, stationary expectations of **every** unit-bounded local gauge-invariant word of span $\le v/2$ on $v^3$ and any larger even cube differ by at most $20X^{v/(2j)}$, at the same coupling, for dyadic multiples $v$ of $s$. On TC46's winding range this implies $h_j(s)\ge c_z\min\{1,(s/m)^3z^{j/m}\}$ at the MC35 calibration for each fixed $0<z<\xi$. There is no additional upper on $s/(m\beta)$. [transport46.md](../../../../../research/mass-gap/ym4d-20261215/followup/transport46.md) · [transport46.py](../../../../../research/mass-gap/ym4d-20261215/followup/transport46.py) · [TRANSPORT46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TRANSPORT46.txt)
+
 **XC46.** A conditional rotation gives $C\beta d\sqrt{r+H}$ for the exterior-selected gradient sum with loss entropy $H$, also after sequential reveal. Fixed tail mass in EX46 can reject a gapped sign coherently spread over many links. Tuning repairs that comparison. A separate price bound works for all Wilson readings at a loss in the small-field threshold. [excritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/excritic46.md) · [excritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/excritic46.py) · [EXCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/EXCRITIC46.txt)
 
 **MW46 and MC46.** On the stated local inputs a boundary-cell absorption and two returns extend the packet comparisons to $r\le\lambda^{5/4-\delta}$ with $\lambda=\sqrt\beta$, for small fixed $\delta>0$. This gives $\beta_m=o(m^{8/5+\epsilon})$ for each $\epsilon>0$ at the prescribed positive crossing. The strip argument at the old chart size separately gives power $84/47$. The proposed further change to $400/251$ depends on the additional paired-error argument MC46 (A)–(D). No matching of the full crossing follows. [matching46.md](../../../../../research/mass-gap/ym4d-20261215/followup/matching46.md) · [matching46.py](../../../../../research/mass-gap/ym4d-20261215/followup/matching46.py) · [MATCHING46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING46.txt) · [mwcritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/mwcritic46.md) · [mwcritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/mwcritic46.py) · [MWCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MWCRITIC46.txt)
@@ -628,6 +630,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: LT46 → check the common seams and the entire spectral remainder on mixed rectangles. At fixed physical size, prove or falsify the strict neutral heat threshold of §3 with its aspect margin on the original calibration. It would control all neutral waits. Charged sectors and identification require separate work.
 
 - argued: XC46 → test for a coercive lower at a fixed positive physical interval in (5) or bound the ordinary-field integral with the terminal cost retained. Challenge coherent and rare signals after arbitrarily long waits.
 

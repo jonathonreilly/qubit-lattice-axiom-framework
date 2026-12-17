@@ -1,0 +1,7 @@
+far radius 1/2 normalized powers 0 -1/2 0 -1/2 -1/2
+far radius 3/4 normalized powers -1/4 -1/2 -1/4 -1/4 -1/2
+annular reset at endpoint 0 without far saving -1/4
+all core vertices at most -1; both altered estimates lose a power
+compact pair, derivative, no correction, half derivative 0.6839054653 0.6839054653 1.0258581979 0.3419527326
+oriented contact -1.0 2.0 -0.5 reset error ratio 10.00735
+unit-increment ratios before and after wait 0.36787944 0.99975589

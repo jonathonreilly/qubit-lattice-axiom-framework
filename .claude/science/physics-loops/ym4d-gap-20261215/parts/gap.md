@@ -1,7 +1,9 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead40
-lease_until: 2026-12-17T01:32:00Z
+lease_until: 2026-12-17T01:53:00Z
 
 ## State of attack
+
+**OS40.** On the local inputs a single oriented derivative of the larger shell in HP40 improves the heat scale to β³ᐟ⁸ and the scaled plaquette comparison error to O_log(w⁻⁴+β⁻³ᐟ²). At polynomial physical side, 8/3 < b < 20 and β = m^(b+o(1)), neutral log heat at C log L now has the massless volume order up to logs. No positive edge inferred. [oneside40.md](../../../../../research/mass-gap/ym4d-20261215/followup/oneside40.md) · [oneside40.py](../../../../../research/mass-gap/ym4d-20261215/followup/oneside40.py) · [ONESIDE40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ONESIDE40.txt)
 
 **OA40.** The rooted inverse gains M⁻¹ from an interior column block to distant rows. Together with telescoping the frame changes and the improved perimeter estimate this extends the SH40 working separation and simple local vacuum argument to m^(4/3+ε) ≤ √β ≤ m⁹. It still allows arbitrarily low positive energies and misses the unsmoothed first crossing. [annulus40.md](../../../../../research/mass-gap/ym4d-20261215/followup/annulus40.md) · [annulus40.py](../../../../../research/mass-gap/ym4d-20261215/followup/annulus40.py) · [ANNULUS40.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS40.txt)
 
@@ -465,6 +467,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- argued: OS40 (1)–(10) → exploit the one-shell bound and the averaged exterior gain at the unsmoothed calibration. Find a further cancellation in the moving coefficient of (7)–(8), and check that it produces a bound that a massless theory violates.
+
 - argued: OA40 (1)–(5) → test if directional cancellation at the remaining comparison, frame and short-field terms survives near the unsmoothed calibration. Absolute separation alone does not control a fixed interval after long waits.
 
 - argued: SH40 (1)–(20) → test the anchored determinant across an annulus, sharpen the changes of frame and compare the resulting coupling range to the separate MC35 crossing. Seek an estimate for relative late response. This absolute decorrelation is compatible with a massless local spectrum.
@@ -762,6 +766,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently test OA40 at 2e72b2e100eb449218c7fb5775fca7be06506ae4. Check the root correction and the nonsymmetric off-diagonal inverse bound, the varying exponents, the restricted law and its fixed-buffer limit.
 
 - Check SH40 at b6d33d3a3b0bc1dbd26bf1d515f0f163a037ca2c, in particular the change of variables, raw insertions, cubic Hessian boundary terms, second-moment and first-moment estimates on the chart, conditional restoration and the extension to the limit space.
 

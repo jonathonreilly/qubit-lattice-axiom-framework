@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+17 December 2026 UTC. HF46 uses the same transfer ratio across 25 harmonics and certifies two spatial bounds with rational Bernstein coefficients. The gain sharpens the admissible heat window and the slow-state tests. Retain the adverse cases where the proposed upper now fails.
+
 17 December 2026 UTC. JC46 uses an increasing concave majorant and translation symmetry to retain the finite calibration root while charging an arbitrary slow direction. This gives testable logarithmic endpoint margins with no volume growth assumption beyond the calibration.
 
 17 December 2026 UTC. SP46 retains the heat left after removing one potentially invisible top direction in the two-circle read. A lower bound near one half would suffice in a specified logarithmic interval. The Wilson estimate is open.

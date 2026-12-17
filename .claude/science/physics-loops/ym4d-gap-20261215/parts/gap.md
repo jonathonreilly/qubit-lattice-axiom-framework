@@ -3,6 +3,8 @@ lease_until: 2026-12-17T07:50:00Z
 
 ## State of attack
 
+**HF46.** On the original unsmoothed mark, the squared costs of the two transverse filters and the bridge-axis filter are at most $0.679+o(1)$ and $0.8025+o(1)$ respectively, relative to their inputs. Use the improved finite calibration roots in (5). With $\alpha=C_*|\log\xi^{(1)}|>3$, at $j/m\sim C_*\log L$, an upper $H\le2+O(L^{3-\alpha})$ for $\alpha\le6$ or a lower $p\ge1/2-O(L^{3-\alpha})$ for $\alpha\le9$ would suffice in PC46 §4. Check feasibility first against the stronger root. The bounds on $H,p$ are open. [filter46.md](../../../../../research/mass-gap/ym4d-20261215/followup/filter46.md) · [filter46.py](../../../../../research/mass-gap/ym4d-20261215/followup/filter46.py) · [FILTER46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FILTER46.txt)
+
 **JC46.** On the original calibration, $H=\operatorname{Tr}\Pi_0 R_n^j$ and $T=j/m\ge5$ give $H-1-r_n^j\ge cL^3 M\xi_m^T$ with the first finite root from the true translation average. The critical trace and two-circle tests can reach coefficients $6$ and $9$ in $|\log\xi_m|T$, respectively, by subtracting more than $1$ or $2$ times $\log\log L$. No upper on $H$ or lower on the swap has been established. [lastcritic46.md](../../../../../research/mass-gap/ym4d-20261215/followup/lastcritic46.md) · [lastcritic46.py](../../../../../research/mass-gap/ym4d-20261215/followup/lastcritic46.py) · [LASTCRITIC46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/LASTCRITIC46.txt)
 
 **SP46.** On the original cube let $p=Z^0_{2j}/(Z^0_j)^2$ with $j/m\sim C_*\log L$. At the positive calibration, $3\le C_*|\log\xi|<9$, the lower $p\ge1/2-O(L^{-d})$ for $d>C_*|\log\xi|-3$ would suffice for the simple vacuum and edge of PC46 on its matched class. This uses the calibrated heat after subtracting **one** possibly hidden level. Neither this swap lower nor PC46's bounded heat for uniform covers has been established. The PC46 statement now makes its calibration restrictions explicit. [swap46.md](../../../../../research/mass-gap/ym4d-20261215/followup/swap46.md) · [swap46.py](../../../../../research/mass-gap/ym4d-20261215/followup/swap46.py) · [SWAP46.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SWAP46.txt)
@@ -638,6 +640,8 @@ The hardest open step is to exploit cancellation in the two integrals (P6) of th
 Next attack the sign and possible cancellation of the two layer differences, weak-coupling conditional estimates, and independent stress and entropy obstructions. Use controls at the exact hypotheses of the statement. Distinguish lower-dimensional examples and abstract moment lists from four-dimensional Wilson counterexamples.
 
 ## Obligations
+
+- argued: HF46 → check the common ratio of the two projected eigenvalues, the wrap remainder and the order of spatial averaging. Try the heat or swap bound in an admissible window, retaining the invisible direction and the separate fixed-size and matching tests.
 
 - argued: JC46 → test the exact finite-root thresholds using only data from the original law. Challenge the removal of the simple real translation character, the multiplicity alternative and the concavity cutoff. An estimate proved at a later period cannot be moved backward.
 

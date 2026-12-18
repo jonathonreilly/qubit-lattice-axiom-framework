@@ -1,0 +1,5 @@
+beta=1 info=0.44546049 test=0.00146379 projected=0.14826817
+beta=3 info=0.24741982 test=0.00331122 projected=0.33542617
+beta=8 info=0.02357581 test=0.00051681 projected=0.05261806
+4 weighted polynomial energies agree with quadrature
+120 orders retain 1/5 of the gradient energy

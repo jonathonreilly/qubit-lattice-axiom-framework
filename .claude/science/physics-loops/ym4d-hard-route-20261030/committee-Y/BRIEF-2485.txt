@@ -14,7 +14,7 @@ WHAT WE WANT. A proof that four-dimensional SU(2) Yang-Mills theory has a mass g
 
 WHY. The team has proved steps that turn this estimate into a gap on released constructions of the theory, so it is the open piece. Our cluster expansion controls the measure only at strong coupling (beta up to 0.816), and our weak-coupling control exists only in an existential form; nothing is proved in between, and the physical scale lies in between. More than twenty equivalent restatements of the gap are already on file. Each holds for a massive free field and fails for a massless one, just as the gap does, so one more restatement does not help. What would help is new mathematics that controls the real SU(2) measure where neither end reaches. The owner wants the Clay problem solved and nothing less.
 
-The committee's brief follows unchanged. It is background: its advice on how to spend the session is advice, and the method is yours. Its deliverable and its process appendix describe what the checker needs from your output.
+The committee's brief follows, with its advice on method removed at the owner's request (2026-12-18). What remains is background, the record, house rules, and what the checker needs from your output. The method is yours.
 
 Probe: the SU(2) mass gap at the physical scale (the crux)
 
@@ -27,8 +27,7 @@ Yang-Mills theory on R^4 with the Osterwalder-Schrader axioms, full O(4) symmetr
 clustering, and a positive Hamiltonian gap. You may argue for a different target if it is a better
 path to the full problem.
 
-Solve it. First consider how best to attack it, then do it. Choose your own method. Work
-independently. Another model may run this brief; do not read its output. Do not read committee
+Work independently. Another model may run this brief; do not read its output. Do not read committee
 reports or the committee folders.
 
 WHAT IS MISSING. The team works on released constructions of SU(2) lattice theories whose limits are
@@ -41,19 +40,9 @@ exp(3 pi^2 beta / 11) lattice spacings. This run tries to prove that estimate in
 one of the forms below, or a different sufficient estimate together with its consumer, or to show by
 a model or a computation that it is false.
 
-HOW TO SPEND THE SESSION. The record and an outside thread (both described below) already hold many
-sufficient criteria for the gap (more than twenty by the committee's count). Each one tested on free
-fields holds for a massive free field and fails for a massless one, as the gap does. A new criterion
-of that kind, or a reduction whose new input is open and not shown strictly weaker, is recorded at
-its scope but is not progress (rows 2420, 2433, 2434, 2468, 2475). The record also holds many
-results that hold only at strong coupling, at short times, on boxes of a power of beta lattice
-spacings, on thin slabs, or uniformly over all coupling profiles; on the families these do not reach
-the physical scale. Spend the session on the estimate itself. When a line of attack stops, write in
-a few lines where and why, then start a different line. Kill rule: two rounds of a line without a
-proved lemma at a named coupling or scale inside the band (see THE TWO ENDS) end that line. Keep a
-provisional RESULT line at the end of your file and update it after each line. Stop early only with
-a complete proof or a counterexample. Do not claim a proof that you have not written out in full: a
-checker from another provider redoes every step.
+HOUSE RULES FOR THE RECORD. Keep a provisional RESULT line at the end of your file and update it as
+you go (a run can stop at a usage limit). Do not claim a proof that you have not written out in full:
+a checker from another provider redoes every step.
 
 THE RECORD. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N"
 is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md); notes are in LANE/library/. Unless this
@@ -296,8 +285,7 @@ OUTSIDE WORK ON THE SAME ESTIMATE (credit it; read it before you claim a result 
 
 DELIVERABLE
 
-Before you compute, write down the criteria of one cheap falsifier for your mechanism (an exact small
-case or a guide), then run it. Then give: the proof, the lemma or the counterexample; which of the
+Give: the proof, the lemma or the counterexample; which of the
 theories above each step tells apart, and the Wilson property it uses; where each upper bound comes
 from (a convergent expansion: in which parameter and at which coupling or scale; gluing or a
 variational principle: what the seam costs; neither: what it is); for each estimate you prove, the

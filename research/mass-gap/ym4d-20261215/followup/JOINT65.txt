@@ -1,0 +1,6 @@
+tile beta 1/4 log 1/2
+error beta -1/4 log 1/2
+scale beta 1/16 log -1/8
+fourth moment target beta -1/2 log -1
+tangent at shorter side beta -1/2 log -1/2
+radial, tangent, fringe, time-density and path balances passed

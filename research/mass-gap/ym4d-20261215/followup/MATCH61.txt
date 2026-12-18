@@ -1,0 +1,6 @@
+mixed plaquettes [432, 2400, 7056] max link count 6
+sign sum norm2/lower 4.6002342 3.3855410, ambient energy/upper 0.6333401 1.0508323
+pinned beta*form/energy 0.0093157, discrete coefficient 289.55386
+escape 0.8560181, rare energy coefficient 153.247687
+sech(5) 0.01347528, last absolute error 0.00000531
+gapped 0.3678794, 160-rate truncation 0.5812744 0.9225015 0.9742623

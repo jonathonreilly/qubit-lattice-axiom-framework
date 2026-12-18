@@ -1,0 +1,12 @@
+bridge inverse columns passed
+Gaussian n=32 i^2 J=40.7168445 radial/J=0.0048320097 N radial/J=158.335294
+Gaussian n=64 i^2 J=24.7963569 radial/J=0.000757283442 N radial/J=198.517311
+Gaussian n=128 i^2 J=20.0642239 radial/J=0.000110281333 N radial/J=231.276718
+Gaussian n=256 i^2 J=18.1816597 radial/J=1.49951634e-05 N radial/J=251.577095
+two-link radial diagnostic amplitude_rel_sq=0.0009756311 sign_MSE=7.520448e-07
+exact conditional score identities passed
+bit b=0.5 t=0.062500 penultimate=0.00391218 terminal=0.00389099 score=0.00226581
+bit b=1e-12 t=0.999999 penultimate=0.33333333 terminal=0.33333333 score=0.33333333
+tree shape=(4, 4, 4, 4) selected=765 independent wraps=4
+tree shape=(4, 4, 4, 7) selected=1341 independent wraps=4
+tree shape=(5, 5, 5, 4) selected=1497 independent wraps=4

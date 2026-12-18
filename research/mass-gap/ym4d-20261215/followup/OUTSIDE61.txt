@@ -1,0 +1,6 @@
+intervals 6913 largest outward ratio 1.071198323
+weighted cap sums 0.990695027 0.989287266
+Gaussian radial ratio 0.0294372515
+M=8 suppressed=1.0704019e-11 collapsing=0.68925865 oscillator=1.4068291
+M=64 suppressed=1.3463713e-90 collapsing=0.69308615 oscillator=1.4068291
+M=192 suppressed=6.1014709e-271 collapsing=0.6931404 oscillator=1.4068291

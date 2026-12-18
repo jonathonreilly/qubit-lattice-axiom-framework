@@ -1,0 +1,12 @@
+4^4 vertices, negative faces, signed eigenvalue: 256 256 -4
+unbalanced False fifth power gain / lower: 1.009803847 1.009803847
+unbalanced True fifth power gain / lower: 1.009803847 1.006527393
+bit bridge equality, adjacent-row failure, asymptotic ceiling: 1/49
+j, fixed/vanishing rate ceilings: 2 0.21355227 0.05998515
+j, fixed/vanishing rate ceilings: 8 0.21355227 0.00389610
+j, fixed/vanishing rate ceilings: 32 0.21355227 0.00024410
+minimum entropy ascent slack: 0.002900661
+ambiguous ordered endpoints on cycles of 10 / 8 vertices: 0 8
+half-step arm length and relative error: 2 0.02979999
+half-step arm length and relative error: 4 0.02999796
+half-step arm length and relative error: 6 0.02999798

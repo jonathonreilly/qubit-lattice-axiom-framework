@@ -1,0 +1,4 @@
+3 paired transverse modes vanish on the axial tree
+m=2 beta=1 log Jacobian 0.048091 matches
+m=4 beta=9 log Jacobian -0.008001 matches
+m=32 beta=16 log Jacobian 0.019916 matches

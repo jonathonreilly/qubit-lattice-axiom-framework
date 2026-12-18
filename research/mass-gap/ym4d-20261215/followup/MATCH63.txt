@@ -1,0 +1,4 @@
+Exact conditional comparisons 18480
+Endpoint stride n-1 exact. Shift to n rejected
+Aliased scalar cone holds. Half rate rejected. Power two saturated
+Static and unit collapsing modes rejected. Small slow overlap survives late

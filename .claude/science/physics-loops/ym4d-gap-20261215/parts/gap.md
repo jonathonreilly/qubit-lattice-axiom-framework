@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead60
-lease_until: 2026-12-18T02:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead61
+lease_until: 2026-12-18T02:42:00Z
 
 ## State of attack
+
+**AR60.** At a growing MA57 crossing the volume-first logarithmic-period test now gives the conditional physical edge $(3-\delta)/C_*$ on the whole local raw-second-norm completion for $\delta<1$ and $\beta+m^3\beta^{1/4}=o(\log S)$. The earlier exponent there was $3(1-\delta)/C_*$. Uniformly bounded readings allow log heat $o(S/\log S)$ and $\delta=1$. The same heat ceiling on an unbounded sequence at a single fixed coupling would imply a gap there under the stated ergodicity and positivity hypotheses. The heat upper, crossing and continuum identification remain open. [array60.md](../../../../../research/mass-gap/ym4d-20261215/followup/array60.md) · [array60.py](../../../../../research/mass-gap/ym4d-20261215/followup/array60.py) · [ARRAY60.txt](../../../../../research/mass-gap/ym4d-20261215/followup/ARRAY60.txt)
 
 **CR60.** Given the fixed-list DLR packet comparison at $r=o(m)$, swapping across an integrated annulus at most $r$ thick has expected acceptance tending to zero. Even arbitrarily many consecutive edges cannot rescue MA59 (3) at fixed retries on this implementation. The exact two-record test is distinct. A strict bound on returns of all sufficiently rare events after one suitable fixed artificial lag would give a uniform $L^{2+\epsilon}$ bound for a whole upper band of the record operator. That bound and the physical spectral estimate are open. [critic60.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic60.md) · [critic60.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic60.py) · [CRITIC60.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC60.txt)
 
@@ -915,6 +917,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Bound the three AR60 information prices or establish (2) at the last crossing. Produce that crossing and identify a total nontrivial construction.
+
+- argued: AR60 (1) on PE55, including the unbounded-amplitude extension on the collar inputs. The physical conclusion uses the specified limiting reconstruction.
+
 - open: At the growing last crossing show $\Phi(c_j)<q^j$ at one fixed artificial lag on actual rare records. Prove a full normalized physical heat upper and match a nontrivial total system.
 
 - argued: CR60 (1) on the fixed-list packet premises and the rare-event and upper-band implications CR60 (2). Neither is a bound on the physical-time edge.
@@ -1722,6 +1728,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Independently check AR60's uses of PE55 on differently oriented records, the one-sided coin cost and the order of volume, cutoff and waiting limits.
 
 - Challenge CR60's order of packet and volume limits, and the compression to a common rare set before taking the lag large. Same-family readings only.
 

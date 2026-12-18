@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead60
-lease_until: 2026-12-18T02:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead61
+lease_until: 2026-12-18T02:42:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+18 December 2026 UTC. Use [AR60 (1)](../../../../research/mass-gap/ym4d-20261215/followup/array60.md) on the volume-first law. The true reverse reading needs only its second moment. Aim for the heat bound in (2) or bound all three information costs separately, including the earlier lines in each plane. The massless Bose modes violate the required heat upper. A static bit is an obstruction if the spatial return is dropped. Retain the finite-shape thermal alternative where the auxiliary side would be too large.
 
 18 December 2026 UTC. Retire the thin annulus implementation of MA59 on [CR60 §1](../../../../research/mass-gap/ym4d-20261215/followup/critic60.md)'s packet inputs. It distinguishes the two assignments already at distances far below the proposed matching scale. Instead test [CR60 (2)](../../../../research/mass-gap/ym4d-20261215/followup/critic60.md) at one fixed artificial lag using the actual record marginal. A rare bit still saturates the test. Continue the separate whole-spectrum physical heat problem.
 

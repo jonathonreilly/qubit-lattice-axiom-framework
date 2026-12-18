@@ -1,0 +1,7 @@
+orientation 1 corrected mean 1/44112 uncorrected 491/2757
+orientation -1 corrected mean -1/44112 uncorrected 491/2757
+period 4 ambiguous products 0
+period 5 ambiguous products 16
+period 6 ambiguous products 0
+signed, projected absolute, full absolute, total 9252960000 9252960000 9710272000 106959850000
+signed, projected absolute, full absolute, total 123018750000 131329950000 139901594160 918605610000

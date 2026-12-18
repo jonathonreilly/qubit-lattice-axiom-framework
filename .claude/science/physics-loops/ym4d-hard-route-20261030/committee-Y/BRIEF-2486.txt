@@ -1,3 +1,21 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT. A proof that four-dimensional SU(2) Yang-Mills theory has a mass gap: the Clay Millennium problem as Jaffe and Witten state it, SU(2) first. Standing in the way is one piece: an upper bound on the actual SU(2) lattice measure at the physical scale, uniform in the cutoff (the estimate in the committee's brief below, in any of its forms, or any other estimate that is enough for the gap, together with the step that turns it into the gap). A proof that the estimate is false is just as welcome.
+
+WHY. The team has proved steps that turn this estimate into a gap on released constructions of the theory, so it is the open piece. Our cluster expansion controls the measure only at strong coupling (beta up to 0.816), and our weak-coupling control exists only in an existential form; nothing is proved in between, and the physical scale lies in between. More than twenty equivalent restatements of the gap are already on file. Each holds for a massive free field and fails for a massless one, just as the gap does, so one more restatement does not help. What would help is new mathematics that controls the real SU(2) measure where neither end reaches. The owner wants the Clay problem solved and nothing less.
+
+The committee's brief follows unchanged. It is background: its advice on how to spend the session is advice, and the method is yours. Its deliverable and its process appendix describe what the checker needs from your output.
+
 Probe: the SU(2) mass gap at the physical scale (the crux)
 
 THE PROBLEM. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay

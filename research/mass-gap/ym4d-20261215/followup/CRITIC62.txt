@@ -1,0 +1,6 @@
+exact paired move, omitted central weight error 0 1652042/8019
+rank, skew, paired-move error 6 0 2627905/183744
+rank, skew, paired-move error 9 0 0
+j, early ratio, late ratio, static-control log heat 20 0.367879445 0.997503121 0.0113581424
+j, early ratio, late ratio, static-control log heat 50 0.367879441 0.99960008 0.000848965232
+j, early ratio, late ratio, static-control log heat 100 0.367879441 0.999900005 4.53988992e-05

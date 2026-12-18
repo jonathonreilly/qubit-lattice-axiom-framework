@@ -1,0 +1,4 @@
+Exchange numerator, denominator, ratio 400 105400 2/527
+Alternating break counts through length 10 passed
+Two arms 4 coupled False masks 256 changed after internal break 0 exact products agree True
+Two arms 4 coupled True masks 256 changed after internal break 42 exact products agree False

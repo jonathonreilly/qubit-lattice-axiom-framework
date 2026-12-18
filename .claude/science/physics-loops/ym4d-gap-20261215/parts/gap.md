@@ -3,6 +3,8 @@ lease_until: 2026-12-18T03:18:00Z
 
 ## State of attack
 
+**MA62, OA62 and handoff.** Four alternating reflected copies of a Wilson event force compact torus mass at least $e^{-\Delta}(P_4/P_2)^{216}$. A uniform margin of the bulk-subtracted pressure below $\log2$ along unbounded fixed physical widths would exclude a second time invariant on the indicated normalized completion. A separate winding expansion defeats arbitrary rectangular grids under the cycle rules, then gives a stretched exponential upper for the grouped bent shells in OA62 (8). The remaining supports, pressure estimates, matching and physical edge stay open. [match62.md](../../../../../research/mass-gap/ym4d-20261215/followup/match62.md) · [match62.py](../../../../../research/mass-gap/ym4d-20261215/followup/match62.py) · [MATCH62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH62.txt) · [outside62.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside62.md) · [outside62.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside62.py) · [OUTSIDE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE62.txt) · [sources62.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources62.md)
+
 **FR62.** The exact pressure difference $2G_B-G_{2B}$ is the integrated squared difference of two conditional forces at one uniform spatial link, times the number of links. The force has six plaquette terms, with full-circle conditional means. At artificial noise time $t$ the integrand per link is at most $3/(t+1/(12\beta))$ and, for $t$ large, $C e^{-24t}(\beta^{-2}+e^{-cs})$ at $\beta\ge2$. This exponential is in the added noise time. The required decay in the physical period $B$ remains open. The thermodynamic pressure rate in (5) lower-bounds the full centered lattice edge under CR62 and ET54. [force62.md](../../../../../research/mass-gap/ym4d-20261215/followup/force62.md) · [force62.py](../../../../../research/mass-gap/ym4d-20261215/followup/force62.py) · [FORCE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FORCE62.txt)
 
 **TT62 and PE62.** Blocking transverse lines and using both chronological orders allows a short-period log heat power $\delta+2\kappa<3$ when the longer-period log heat times the squared amplitude is $o(s)$ in the spatial side in links. This can apply at smaller auxiliary sizes than CR62. A different estimate compares full log heat to a Laplace transform of squared Gaussian prediction changes on one pair of independent circles. It charges both deleted precision intervals even at exponentially small affinity. No required middle-precision bound is established. [tensor62.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.md) · [tensor62.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.py) · [period62.md](../../../../../research/mass-gap/ym4d-20261215/followup/period62.md) · [period62.py](../../../../../research/mass-gap/ym4d-20261215/followup/period62.py) · [TENSOR62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR62.txt) · [PERIOD62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD62.txt)
@@ -23,6 +25,10 @@ lease_until: 2026-12-18T03:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- open: Prioritize FR62 (7) below. On a common nontrivial matching prove MA62 (6)'s pressure premise for an unbounded list of fixed physical widths, or a direct simplicity estimate. Control the remaining signed pressure outside OA62 (8), starting with splitting corridors.
+
+- argued: MA62 (1)–(7) with its stated reflection, calibration and compact pressure inputs where used, and OA62 (2), (3), (7), (8) only for their classes of fillings. Same-family only.
 
 - open: For some fixed $a>0$ bound $\limsup_{s\to\infty}J_{s,B}$ in FR62 (7) by $e^{-(\gamma_\beta-o(1))B}$ along unbounded even periods at each coupling, with $\liminf m_\beta\gamma_\beta>0$ on a nontrivial total matching. The force difference has to be small across the whole intermediate noise interval in integrated mean.
 
@@ -57,6 +63,8 @@ lease_until: 2026-12-18T03:18:00Z
 - argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Audit the MA62 transverse reflection turns, the last torus normalization and the normalized completion. Check OA62's disjoint intervals, exterior-square trace tail and branching obstruction.
 
 - Independently check the square-root tilt, sum versus difference of conditional forces, seven-derivative localization, and the fixed-coupling order in the pressure lower (6).
 

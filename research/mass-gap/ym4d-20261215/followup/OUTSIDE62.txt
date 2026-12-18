@@ -1,0 +1,11 @@
+H=256 winding=1 disks=744 planar area=1572519 shell area=6290766 strip range=[7060,9278]
+H=196 winding=3 disks=2016 planar area=2765805 shell area=11063514 strip range=[4548,6860]
+variable walls cut count=192 planar area=603979776 width range=[4096,8192]
+width recovery=729 closed nonempty cap-free annulus choices=1
+rational noncommuting trace identity, truncated 2nd exterior fraction=0.000421559029
+H=10^6 limiting cut cost exponent per column=5.656339
+H=10^18 limiting cut cost exponent per column=5.656884
+H=10^48 limiting cut cost exponent per column=5.656914
+B=16 gapped bit=0.1173506 collapsing bit=0.69217173 oscillator spacing 1/n=3.4660613 hidden normalized increment=0.93941306
+B=256 gapped bit=0.0077820222 collapsing bit=0.69314337 oscillator spacing 1/n=6.2383259 hidden normalized increment=0.99610137
+B=4096 gapped bit=0.00048816205 collapsing bit=0.69314717 oscillator spacing 1/n=9.0109134 hidden normalized increment=0.99975589

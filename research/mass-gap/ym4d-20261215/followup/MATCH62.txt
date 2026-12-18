@@ -1,0 +1,9 @@
+signed box placements 216 odd skipped-cell defect detected
+rational ordered event tests 60 pair vs four 0.125000000025 6.25000000078125e-12
+six equal staples beta=1.5 median angle 0.51047983, finer mass 0.499999997
+alternating trace fold, missing adjoint defect detected
+two disjoint near-static labels, log sum 0.693145021, log two 0.693147181
+wait 1, one-unit ratios massless 0.421875000 gapped 0.367879441
+wait 20, one-unit ratios massless 0.875154105 gapped 0.367879441
+wait 2000, one-unit ratios massless 0.998502994 gapped 0.367879441
+exact finite identities and floating diagnostics, no Wilson pressure bound

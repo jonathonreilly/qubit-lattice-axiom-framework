@@ -1,0 +1,5 @@
+open side, torus period, faces 3 5 216 interior columns 8 difference rank 129 coupling cost per colour 28.1728
+gap, scaled linear and radial correlations 32 0.069755894 0.0001201453
+gap, scaled linear and radial correlations 1024 0.100140731 0.000247609
+gap, scaled linear and radial correlations 65536 0.101302633 0.0002533882
+range, covariance and decay controls passed, floating only

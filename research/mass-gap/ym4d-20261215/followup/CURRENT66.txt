@@ -1,0 +1,4 @@
+5 noncommuting frame tests, wrong incoming sign rejected
+m=4  scaled returns 0.152194 0.018803  pin bound holds
+m=8  scaled returns 0.150560 0.018550  pin bound holds
+m=16  scaled returns 0.150154 0.018458  pin bound holds

@@ -3,6 +3,8 @@ lease_until: 2026-12-18T03:18:00Z
 
 ## State of attack
 
+**FR62.** The exact pressure difference $2G_B-G_{2B}$ is the integrated squared difference of two conditional forces at one uniform spatial link, times the number of links. The force has six plaquette terms, with full-circle conditional means. At artificial noise time $t$ the integrand per link is at most $3/(t+1/(12\beta))$ and, for $t$ large, $C e^{-24t}(\beta^{-2}+e^{-cs})$ at $\beta\ge2$. This exponential is in the added noise time. The required decay in the physical period $B$ remains open. The thermodynamic pressure rate in (5) lower-bounds the full centered lattice edge under CR62 and ET54. [force62.md](../../../../../research/mass-gap/ym4d-20261215/followup/force62.md) · [force62.py](../../../../../research/mass-gap/ym4d-20261215/followup/force62.py) · [FORCE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FORCE62.txt)
+
 **TT62 and PE62.** Blocking transverse lines and using both chronological orders allows a short-period log heat power $\delta+2\kappa<3$ when the longer-period log heat times the squared amplitude is $o(s)$ in the spatial side in links. This can apply at smaller auxiliary sizes than CR62. A different estimate compares full log heat to a Laplace transform of squared Gaussian prediction changes on one pair of independent circles. It charges both deleted precision intervals even at exponentially small affinity. No required middle-precision bound is established. [tensor62.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.md) · [tensor62.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.py) · [period62.md](../../../../../research/mass-gap/ym4d-20261215/followup/period62.md) · [period62.py](../../../../../research/mass-gap/ym4d-20261215/followup/period62.py) · [TENSOR62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR62.txt) · [PERIOD62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD62.txt)
 
 **CR62.** At fixed coupling on a translation-ergodic volume-first law, the log heat test at period $C_*\log s$ now allows $s^{\delta+o(1)}$ with **any** $0\le\delta<3$. Given that upper along an unbounded sequence, the entire centered edge is at least $(3-\delta)/C_*$. A refining version covers all buffered spacetime generators of bounded raw second norm under (6), excluding compact positive bands. Vacuum simplicity there requires another input such as MA57. The heat upper remains open. [critic62.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic62.md) · [critic62.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic62.py) · [CRITIC62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC62.txt)
@@ -21,6 +23,10 @@ lease_until: 2026-12-18T03:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- open: For some fixed $a>0$ bound $\limsup_{s\to\infty}J_{s,B}$ in FR62 (7) by $e^{-(\gamma_\beta-o(1))B}$ along unbounded even periods at each coupling, with $\liminf m_\beta\gamma_\beta>0$ on a nontrivial total matching. The force difference has to be small across the whole intermediate noise interval in integrated mean.
+
+- argued: FR62 (1)–(7) on the full positive transfer, the TT61 and RC55 action estimates, and the CR62 and ET54 volume-first hypotheses for the lower edge. Same-family only.
 
 - open: Prove PE62 (2) with its endpoint costs for the short and long periods of TT62 on one sequence of cubes. Establish vanishing returns in both orders, total matching and a surviving bounded Wilson system.
 
@@ -51,6 +57,8 @@ lease_until: 2026-12-18T03:18:00Z
 - argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Independently check the square-root tilt, sum versus difference of conditional forces, seven-derivative localization, and the fixed-coupling order in the pressure lower (6).
 
 - Challenge the strip interpolation at the last scale in TT62, and the conditional covariance localization, six rotation colors and moment powers in PE62.
 

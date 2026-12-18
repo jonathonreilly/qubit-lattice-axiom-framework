@@ -1,0 +1,12 @@
+one square: −log purity, four-link force integral 0.092190564 0.092190564
+t=0.025 d=0.3061977288 (1−A)exp(24t)=0.08679145
+t=0.100 d=0.04686313063 (1−A)exp(24t)=0.08493406
+t=0.250 d=0.001255347432 (1−A)exp(24t)=0.08436869
+t=0.500 d=3.109477383e-06 (1−A)exp(24t)=0.08434695
+large-noise coefficient 0.08434689
+coin p=0.05 expected trials 4.4721360
+coin p=0.25 expected trials 2.0000000
+coin p=0.75 expected trials 1.1547005
+j=8 D=0.6778019 thermal rare=0.4378652 late ratio=0.9842309
+j=32 D=0.6921717 thermal rare=0.4843801 late ratio=0.9990239
+j=128 D=0.6930861 thermal rare=0.4960938 late ratio=0.9999390

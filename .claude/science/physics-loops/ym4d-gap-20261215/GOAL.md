@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+18 December 2026 UTC. Try the thermodynamic test [FR62 (7)](../../../../research/mass-gap/ym4d-20261215/followup/force62.md). It removes a quantitative moving exterior estimate if spatial volume tends to infinity first at each coupling and period. A mode of any nonzero local weight forces the pressure floor (6). The added-noise power 24 is saturated by one gauge-invariant square on a different transfer, so the next estimate must exploit physical separation. Compare the two pinned forces under the common tilt, retaining [PE62](../../../../research/mass-gap/ym4d-20261215/followup/period62.md) as an alternative without that tilt.
+
 18 December 2026 UTC. Use [TT62 (5)](../../../../research/mass-gap/ym4d-20261215/followup/tensor62.md) for bounded readings at intermediate sides and [PE62 (2)](../../../../research/mass-gap/ym4d-20261215/followup/period62.md) for both thermal periods. At fixed coupling use CR62. The massless control rejects the short-period test. Retire a direct common-refresh bound at the required periods because its cost is exponential in the spatial volume, although its coupling gives a finite-variance replay of log heat.
 
 18 December 2026 UTC. Prioritize [CR62 (1)](../../../../research/mass-gap/ym4d-20261215/followup/critic62.md) at fixed coupling. A remote exterior now handles the entire spatial history by ET54, leaving only the time information. Recover a uniform physical rate by letting the required side depend freely on coupling, or work at simultaneous sizes with (6). A collapsing rare sign shows why a single joint-limit heat estimate cannot settle the vacuum. Keep AR60 where the new exterior cost is too high.

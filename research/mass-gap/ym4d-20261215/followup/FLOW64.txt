@@ -1,0 +1,7 @@
+Enumerated rows 8 price and telescoped bound 0.0417565294 0.0426489812 wrong-index error 1.48e-05
+Enumerated rows 8 price and telescoped bound 0.09494360389 0.1086555549 wrong-index error 0.00129
+Enumerated rows 12 price and telescoped bound 0.00626824801 0.02444222549 wrong-index error 4.14e-09
+Enumerated rows 12 price and telescoped bound 0.03718340504 0.07494734437 wrong-index error 2.35e-05
+Rational directional identities and Haar divergence, d 2
+Rational directional identities and Haar divergence, d 3
+Rational directional identities and Haar divergence, d 5

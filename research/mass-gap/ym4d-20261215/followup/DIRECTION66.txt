@@ -1,0 +1,3 @@
+s=8 k=4  tilted mean 0.0207466  variance 0.0205751
+s=64 k=8  tilted mean 0.0207470  variance 0.0205755
+s=512 k=16  tilted mean 0.0207470  variance 0.0205755

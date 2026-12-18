@@ -1,0 +1,8 @@
+You are continuing an existing research lane as its lead. This folder is a git checkout of branch codex/ym4d-gap-20261215 (sparse: the lane's own folders, the rules and the axioms file; fetch anything else with git show origin/main:<path>). The owner asked on 2026-12-18 for this lane to keep going on this machine.
+
+1. Run git pull --rebase origin codex/ym4d-gap-20261215. Read AGENTS.md and the rules it routes to, then .claude/science/physics-loops/ym4d-gap-20261215/GOAL.md, its parts/gap.md, and research/mass-gap/ym4d-20261215/README.md.
+2. Lease. If the lease_until line in GOAL.md is in the future, and git log shows a push to this branch by another lead in the last two hours, do nothing else and end your answer with the line STATUS: LEASE-HELD. Otherwise set the lead line in GOAL.md and parts/gap.md to "OpenAI/GPT-6.3-Astra/max gap-20261215-mini63" and lease_until to three hours from now (UTC), commit, and push.
+3. Continue the lane exactly as its GOAL.md "Work cycle" says, from the newest "Route, choice and reversal" entry and the open obligations in parts/gap.md. Renew the lease when less than an hour is left.
+4. Commits: end each message with the line "Provenance: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63". Push with git pull --rebase origin codex/ym4d-gap-20261215 followed by git push origin HEAD:codex/ym4d-gap-20261215. Never force-push, rewrite history, merge to main, open a pull request, or post anything outside this machine. Never write absolute home paths into any file.
+5. Numerics: nice, one BLAS thread (OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1), under 2 GB of memory.
+6. Before you end: push everything, record the handoff the way the lane does, and end your answer with one line "STATUS: <one sentence on what changed>".

@@ -1,0 +1,7 @@
+rare 1/2 single failure 1/128 long root 1/128
+rare 1/17 single failure 1/578 long root 1/68
+rare 1/100000000 single failure 99999999/320000000000000000 long root 99999999/6400000000
+three-state even-power inequality holds on the signed grid
+L 100 k 100 root / c in [0.3678793, 0.3704383]
+L 100 k 10000 root / c in [0.9900497, 0.9901186]
+L 1000 k 1000000 root / c in [0.9990004, 0.9990013]

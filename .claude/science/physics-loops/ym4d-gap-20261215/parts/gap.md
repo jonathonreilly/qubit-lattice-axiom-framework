@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead58
-lease_until: 2026-12-17T22:57:14Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead59
+lease_until: 2026-12-18T00:38:00Z
 
 ## State of attack
+
+**CR59 and MA59.** With the collar inputs, the worst full-row log cross ratio at distance $d$ is of order $\beta n^3/d^3$ for $d\le n$, $d=o(\beta^{1/4})$, $\beta\to\infty$. Constructed Wilson waves give the lower bound. A separate thermal test compares two different tails after centering. Consecutive failed exchanges test rare normalized maximizers of the local crossing. A single high acceptance probability can miss them. Neither the required tail upper nor bounded matching at a growing crossing is proved. [critic59.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic59.md) · [critic59.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic59.py) · [CRITIC59.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC59.txt) · [match59.md](../../../../../research/mass-gap/ym4d-20261215/followup/match59.md) · [match59.py](../../../../../research/mass-gap/ym4d-20261215/followup/match59.py) · [MATCH59.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH59.txt)
 
 **SW58 and round 58 handoff.** On the CHM58 inputs, two independently pinned interiors give an exact likelihood-ratio bound $e^{C(\beta+m^3\beta^{1/4})}$ uniformly over all interior events, even after rare conditioning. The conditional mean on a wider surface is an exact bounded representative in reflected space. A collapsing bit still meets a growing allowance of this size. The required loss after arbitrary waits remains open. [swap58.md](../../../../../research/mass-gap/ym4d-20261215/followup/swap58.md) · [swap58.py](../../../../../research/mass-gap/ym4d-20261215/followup/swap58.py) · [SWAP58.txt](../../../../../research/mass-gap/ym4d-20261215/followup/SWAP58.txt) · [sources58.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources58.md)
 
@@ -911,6 +913,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: Prove CR59 (4)'s two tails at bounded physical duration or another heat upper controlling every thermal mode. Bound MA59 (3) at fixed retry count and an actual last crossing. Establish total matching, vacuum uniqueness and physical norm contraction after all waits.
+
+- argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
+
 - open: At growing inverse coupling obtain integrated divergence cost $Cj$ and a fixed relative error below one on a positive fraction of CR58 radii, or the exact CHT58 information upper on the stated shape. SW58 requires distant pins and gives no such decay alone. Seek a nonvanishing bounded signal under MA58 (10) and a total continuum match.
 
 - argued: SW58 (1)–(5) on the stated CHM58 and geometry inputs, including the exact comparison of arbitrarily rare events. No independent closure.
@@ -1710,6 +1716,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Seek independent readings of CR59’s three-torus gauge extension and winding and wave lower bounds, and the conditional annulus exchange in MA59, before relying on them for a spectral or matching claim.
 
 - Check the conditional shell comparison against [CHM58](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/6fdc9551599a2356d26f4b7527326d134e8f0908), including disjoint exterior support, partition cancellation and uniformity given both a rare event and a remote pin. Check the recent thermal threshold and row tests at the same revision.
 

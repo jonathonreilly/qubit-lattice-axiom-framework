@@ -1,0 +1,7 @@
+packets 1 relative covariance deviation 0.0009141
+packets 2 relative covariance deviation 0.0024787
+packets 7 relative covariance deviation 0.0024843
+packets 32 relative covariance deviation 0.0024849
+predictor lower, information, doubled pressure 0.041487477 0.692023704 0.693041907
+odd correlations 1.2743e-06 8.18e-08 8.1e-08
+packet, entropy, telescope and convexity controls passed, floating only

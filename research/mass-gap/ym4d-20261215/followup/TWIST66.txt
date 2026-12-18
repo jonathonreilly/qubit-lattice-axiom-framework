@@ -1,0 +1,3 @@
+20 paths including antipodes, reversed curvature sign rejected
+12 line identities, a winding beats the long-angle continuation
+9 opposite-step moment comparisons on the circle model

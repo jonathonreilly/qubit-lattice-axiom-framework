@@ -1,0 +1,5 @@
+d=2  divergence=0.07742007  paired test=0.000004779  linear=0.1196870
+d=3  divergence=0.04611962  paired test=0.000005192  linear=0.1300218
+d=5  divergence=0.03226098  paired test=0.000005639  linear=0.1412075
+d=7  divergence=0.02117370  paired test=0.000005160  linear=0.1292424
+all cut positions tested, reversed adjoint order rejected

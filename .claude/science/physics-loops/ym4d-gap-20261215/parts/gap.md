@@ -3,7 +3,11 @@ lease_until: 2026-12-19T01:31:09Z
 
 ## State of attack
 
-**18 December 2026, round 65 selection.** Input 05ce812, main 8b11ae2. Test OA64 (4) on the full graph by integrating out arbitrary spatial regions before taking the absolute value. A positive lower bound on the resulting log ratio per spatial site, independent of period, kills that upper for FR62 (7). Try a local plaquette decision with two neighbouring assignments, then test a grouping which keeps their signs. Separately attack the actual FL64 rate. Charging the endpoint through one noisy outgoing step leaves uncontrolled posterior covariances. Conditioning the row information on spatial prefixes leaves a tail given an infinite partial row, beyond ET54. Removing the auxiliary interaction in VE64 at fixed volume has no uniform inverse. No framework input, assumed mixing, or transfer between those laws.
+**18 December 2026, round 65.** Write $\epsilon_\beta=\beta^{-1/4}\sqrt{\log(2\beta)}$. At $B,\beta\to\infty$ with $B^4\epsilon_\beta\to0$, $B^3 D_{s,B}/s^3\to\pi^2/8$ and $B^4 j_{s,B}(0)/\beta\to\pi^2/4$ on ordinary Wilson tori of sufficiently large side. For fixed box radius and sufficiently large coupling the signed complement of BX64 retains an exponential lower bound at all $B\ge H M$ with fixed large $H$. With $M=\lfloor\alpha\epsilon_\beta^{-1/4}\rfloor$ for small absolute $\alpha$, the two tests allow lattice rates at most $C/M$, even on jointly growing sizes at fixed large coupling. The required exponential **upper** beyond $M$ remains open. [BR65](../../../../../research/mass-gap/ym4d-20261215/followup/bridge65.md) · [TP65](../../../../../research/mass-gap/ym4d-20261215/followup/pressure65.md) · [PN65](../../../../../research/mass-gap/ym4d-20261215/followup/pin65.md) · [LP65](../../../../../research/mass-gap/ym4d-20261215/followup/long65.md) · [JT65](../../../../../research/mass-gap/ym4d-20261215/followup/joint65.md)
+
+**SG65 and WG65.** An observed cube with a fixed positive fraction of the side length on both sheets at every time detects the even-period join parity after integration of the temporal links. Taking an absolute value there still loses the pressure rate. Separately, in the stated volume-first limits the whole scaled face array admits a conditional Gaussian coupling. A bounded local reading at inverse spacing $m\to\infty$ with $m^4\epsilon_\beta\to0$ has a nonzero centered reflected correlation of order $\tau^{-8}$ at long physical times in its limit. The gapless sector excludes these spacings for a match retaining that reading. The intended interacting construction is unidentified. [SG65](../../../../../research/mass-gap/ym4d-20261215/followup/sign65.md) · [WG65](../../../../../research/mass-gap/ym4d-20261215/followup/window65.md) · [handoff and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources65.md)
+
+**Next attack.** Beyond $M$, test the conditional outgoing-force variance in spatially coherent directions on the same-coupling Wilson bridges. Then estimate the cost of shifting the common future row over a run of nearby origins as in PN65 §3. An extensive Gaussian comparison at fixed coupling leaves a nonvanishing error per site. Preserve the true conditional weights including rare rows. No independent check or total matching is in hand.
 
 **FL64 and DE64.** On ordinary doubled Wilson tori the exact four-pin force difference per link in CI62 has mean square $j(0)\le C\beta\sqrt{(1+\log(1+\beta))/(B/2-1)}$. On any local limit with both sizes growing at fixed coupling, spectral mass in $(0,E]$ forces $\liminf j(0)^{1/B}\ge e^{-E}$. The upper still needs an exponential rate and a nontrivial total matching. [FL64](../../../../../research/mass-gap/ym4d-20261215/followup/flow64.md) · [DE64](../../../../../research/mass-gap/ym4d-20261215/followup/detect64.md) · [handoff and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources64.md)
 
@@ -39,10 +43,17 @@ lease_until: 2026-12-19T01:31:09Z
 - open: endpoint-rate -> DE64 positive edge and the continuum contract
   On an unbounded common sequence of sides and periods at fixed coupling, prove $j(0)\le e^{-(\gamma_\beta-o(1))B}$ with $\gamma_\beta>0$. Require $\liminf m_\beta\gamma_\beta>0$, a surviving bounded field and totality on the same chosen components.
 
+- argued: BR65 given FL64 and H17.3 with the DE64 move for general steps -> endpoint-rate
+- argued: PN65 given TP65 and FL64 (3) -> endpoint-rate
+- argued: JT65 given LP65, the strip bound and axial positivity -> endpoint-rate
 - argued: FL64 given the ordinary Wilson circle of CI62 -> endpoint-rate
 - argued: DE64 given FL64 (3), the local convolution move and CU52 for the component statement -> endpoint-rate
 - open: pressure-complement -> FR62 (7)
-  Bound the signed sum over the complement of BX64 (1), retaining one spatial volume factor. In OA64 (4) test the signed integral on extensive crossings before taking any absolute values.
+  Bound the signed sum over the complement of BX64 (1), retaining one spatial volume factor at the physical exponential rate. SG65 excludes taking an absolute value after keeping the stated cube. LP65 bounds this complement below for fixed radius at sufficiently large coupling and period, leaving its exponential upper open.
+
+- argued: SG65 given the two-copy Wilson law of OA64 (4) -> pressure-complement
+- argued: TP65 given H17.3 and the thin strips of BR65 -> pressure-complement
+- argued: LP65 given TP65, PN65, FL64, DE64 and BX64 for the complement -> pressure-complement
 
 - argued: OA64 given the stated small graphs and the cap restriction only for (5) -> pressure-complement
 - argued: BX64 given OA64 (1) with its two levels of cut control -> pressure-complement
@@ -51,6 +62,7 @@ lease_until: 2026-12-19T01:31:09Z
 - open: matched-edge -> continuum contract
   Prove the physical exponential upper in FR62 (7) on a nontrivial matched calibration. Audit the simultaneous reflection and phase selection of MA54 used in MA63. Identify the fields and totality on the intended continuum theory.
 
+- argued: WG65 given BR65, H17.3 and Gaussian transport on the specified volume-first limits -> matched-edge
 - argued: MA63 given MA53 and simultaneous reflections -> matched-edge
   MA63 (1)–(7) on MA53 and MA54 with cutoff joint ergodicity, raw norms, physical supports and buffers as specified. Same-family derivation and finite controls only.
 
@@ -116,6 +128,11 @@ lease_until: 2026-12-19T01:31:09Z
 
 ## Requests
 
+- Check BR65 at 9cc1a3d5a and TP65 at 74a664a03 for the signed pressure. Attack the reverse frame, uniformity in the transverse side, mixed-face sign, determinant and both entropy comparisons.
+- Check PN65 at c6f3792c9 for the exact endpoint. Rebuild the shared-row chain rule, low-frequency twist variance and recovery of both relative rotations from the displays.
+- Check LP65 at e5a928124 and JT65 at 541900df8 for both rate obligations. Test the packet product domination, mode predictors, odd difference, finite strips, joint limits and spectral interval.
+- Check WG65 at d7a6eef18 for matched-edge. Test conditional independence of the Gaussian from the exterior after changing the root, the open projection defect and the scalar reflected limit.
+- Check SG65 at 225b5882b for pressure-complement. Try to break the classifier with a rare assignment, omitted exterior temporal links or ties at even period.
 - Independent check of DE64 at 99bed621e for the full local edge. Test the two opposite projections, finite-slab replacement on both reflected windows and passage to components.
 - Independent check of FL64 at 486f73e80 for the endpoint rate. Reconstruct the conditional duplicate, divergence charge and nonlocal comparison.
 - Independent check of OA64 at edebaa87f and BX64 at dfe27e3dc for the remaining pressure. Attack the free-end plaquette bound, first and last break cancellation and the strict majority spatial count.

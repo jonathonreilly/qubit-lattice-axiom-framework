@@ -1,0 +1,8 @@
+Period 4 assignments 16 union true 5
+Period 6 assignments 64 union true 13
+Period 8 assignments 256 union true 45
+Period 10 assignments 1024 union true 96
+Period 12 assignments 4096 union true 359
+Period 14 assignments 16384 union true 694
+Cyclic intersections through R=5 and 6561 anchor words passed
+Half-period separation and double minority start reproduced

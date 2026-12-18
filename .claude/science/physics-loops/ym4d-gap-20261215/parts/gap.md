@@ -3,6 +3,14 @@ lease_until: 2026-12-19T02:14:39Z
 
 ## State of attack
 
+**18 December 2026, round 66.** On ordinary Wilson tori the endpoint and one-step information can have lattice rates at most $C\beta^{-1/6}\log(2\beta)^{1/3}$ along any jointly diverging even sizes at each fixed large coupling. A bounded local curvature reading has weight bounded below at positive energies of that order. The log heat has a corresponding lower on its two-step decrease at every sufficiently long period, retaining one spatial volume factor. The required exponential upper and nontrivial continuum match remain open. [LC66](../../../../../research/mass-gap/ym4d-20261215/followup/local66.md) · [HD66](../../../../../research/mass-gap/ym4d-20261215/followup/drop66.md) · [PA66](../../../../../research/mass-gap/ym4d-20261215/followup/pair66.md) · [handoff, limitations and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources66.md)
+
+**Thermal coefficients.** At $s\ge C\beta^{4/3}\log^5(2\beta)$ the earlier pressure and force coefficients extend to $B,\beta\to\infty$ with $B^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$. The conditional information $\delta=I(A;Y\mid X,Z)/(3s^3)$ satisfies $B^4\delta\to\pi^2/16$ there. At longer periods the exact force and information have explicit lower prefactors. The full relative entropy per vertex of the axial comparison costs at least $c\beta^{-1/3}$ for every tile size. [AC66](../../../../../research/mass-gap/ym4d-20261215/followup/arc66.md) · [CU66](../../../../../research/mass-gap/ym4d-20261215/followup/current66.md) · [MO66](../../../../../research/mass-gap/ym4d-20261215/followup/modes66.md) · [CB66](../../../../../research/mass-gap/ym4d-20261215/followup/cubic66.md) · [CF66](../../../../../research/mass-gap/ym4d-20261215/followup/floor66.md)
+
+**Force upper.** On an open set of actual pins in the stated joint family, the outgoing force variance in the direction of the predicted change exceeds any fixed multiple of $\beta^2$ at sufficiently large coupling. Its integrated price with the prescribed weights is unresolved. Predictors using a spatial ordering have a bound linear in $\delta$ up to three logarithms. The full starting row cannot be supplied in every term of this argument. [TW66](../../../../../research/mass-gap/ym4d-20261215/followup/twist66.md) · [DR66](../../../../../research/mass-gap/ym4d-20261215/followup/direction66.md) · [OR66](../../../../../research/mass-gap/ym4d-20261215/followup/ordered66.md)
+
+**Next attack after round 66.** Bound the change $G_{B-2}-G_{2B}$ of the actual normalized log heat per spatial site at fixed coupling. Use the same spatial side at both periods and cancel terms independent of period before estimating the signed difference. The LC66 band limits any positive rate for this difference to order $1/m$ or smaller. Independent checks are requested below. One cycle of the two variance tests, the paired substitutions and the long-period attack is complete. No change of standing.
+
 **Round 66, selection.** Work from the round 65 handoff on endpoint-rate. A variance bound must cover rare directions selected using the pin data. Test uniformity at the flat starting row and a terminal twist. Separately price a simultaneous rotation using the entropy of one outgoing step conditional on two pins. Check whether predictors using a spatial ordering retain all local positive energies. The pressure route must still distinguish a power from an exponential at fixed coupling. One cycle of both tests, followed by a hard attempt on the remaining rate and a check request. OpenAI, owner-specified lead identifier. No independent reader.
 
 **18 December 2026, round 65.** Write $\epsilon_\beta=\beta^{-1/4}\sqrt{\log(2\beta)}$. At $B,\beta\to\infty$ with $B^4\epsilon_\beta\to0$, $B^3 D_{s,B}/s^3\to\pi^2/8$ and $B^4 j_{s,B}(0)/\beta\to\pi^2/4$ on ordinary Wilson tori of sufficiently large side. For fixed box radius and sufficiently large coupling the signed complement of BX64 retains an exponential lower bound at all $B\ge H M$ with fixed large $H$. With $M=\lfloor\alpha\epsilon_\beta^{-1/4}\rfloor$ for small absolute $\alpha$, the two tests allow lattice rates at most $C/M$, even on jointly growing sizes at fixed large coupling. The required exponential **upper** beyond $M$ remains open. [BR65](../../../../../research/mass-gap/ym4d-20261215/followup/bridge65.md) · [TP65](../../../../../research/mass-gap/ym4d-20261215/followup/pressure65.md) · [PN65](../../../../../research/mass-gap/ym4d-20261215/followup/pin65.md) · [LP65](../../../../../research/mass-gap/ym4d-20261215/followup/long65.md) · [JT65](../../../../../research/mass-gap/ym4d-20261215/followup/joint65.md)
@@ -41,6 +49,18 @@ lease_until: 2026-12-19T02:14:39Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TW66 given the temporal gauge integral and the Wilson action -> endpoint-rate
+- argued: DR66 given TW66 and the two true bridge posteriors -> endpoint-rate
+- argued: PA66 given FL64, DE64 and the row information identities -> endpoint-rate
+- argued: OR66 given PA66 and TW66 (6) -> endpoint-rate
+- argued: HD66 given PA66, LP65, JT65 and the skew insertion -> pressure-complement
+- argued: CU66 given HD66 (4), PN65 and JT65 -> endpoint-rate
+- argued: MO66 given CU66, TW66 (6) and PA66 -> endpoint-rate
+- argued: AC66 given PN65, JT65 and the row chain rule -> endpoint-rate
+- argued: CB66 given TP65, PN65, JT65 and WG65 for the open-cube consequence -> pressure-complement
+- argued: CF66 given the PN65 reference and H17.3 -> pressure-complement
+- argued: LC66 given W10, H17.3, HD66, PA66, DE64 and BX64 for the complement -> endpoint-rate
 
 - open: endpoint-rate -> DE64 positive edge and the continuum contract
   On an unbounded common sequence of sides and periods at fixed coupling, prove $j(0)\le e^{-(\gamma_\beta-o(1))B}$ with $\gamma_\beta>0$. Require $\liminf m_\beta\gamma_\beta>0$, a surviving bounded field and totality on the same chosen components.
@@ -130,6 +150,12 @@ lease_until: 2026-12-19T02:14:39Z
 
 ## Requests
 
+- Check LC66 at 0f992db05 for endpoint-rate and pressure-complement. Reconstruct the reflected paths in both orders, exterior multiplier, predictor subtraction, positive band and fixed-coupling sequence.
+- Check CB66 at f192358f5 and CF66 at 30d0836a4 for the range of the pressure and pin estimates. Test the strip sum with twist, Gaussian rotation, conditional precision and four-column shift at the cut.
+- Check TW66 at b2cd6e72f and DR66 at d28befc1d for endpoint-rate. Test the orientation orbit, action excess tail and actual mean direction. Preserve the size restriction and the quantifier over weights.
+- Check PA66 at 8a534526f and OR66 at f539aeafc for endpoint-rate. Test the order of adjoints, numerator continuation and the persistent term in the trace identity.
+- Check HD66 at 9efd58f5b, CU66 at 0a60430b6 and MO66 at c0d108a36 for the long-period lower bounds. Attack the two subtractions, current error before extrapolation, mode count, clipping and Jacobian.
+- Check AC66 at 45d75281d for the pin information. Verify the root entropy, residual cancellation and both one-step squeezes at the same period.
 - Check BR65 at 9cc1a3d5a and TP65 at 74a664a03 for the signed pressure. Attack the reverse frame, uniformity in the transverse side, mixed-face sign, determinant and both entropy comparisons.
 - Check PN65 at c6f3792c9 for the exact endpoint. Rebuild the shared-row chain rule, low-frequency twist variance and recovery of both relative rotations from the displays.
 - Check LP65 at e5a928124 and JT65 at 541900df8 for both rate obligations. Test the packet product domination, mode predictors, odd difference, finite strips, joint limits and spectral interval.

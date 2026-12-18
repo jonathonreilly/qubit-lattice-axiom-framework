@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead59
-lease_until: 2026-12-18T00:38:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead60
+lease_until: 2026-12-18T02:17:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+18 December 2026 UTC. Retire the thin annulus implementation of MA59 on [CR60 §1](../../../../research/mass-gap/ym4d-20261215/followup/critic60.md)'s packet inputs. It distinguishes the two assignments already at distances far below the proposed matching scale. Instead test [CR60 (2)](../../../../research/mass-gap/ym4d-20261215/followup/critic60.md) at one fixed artificial lag using the actual record marginal. A rare bit still saturates the test. Continue the separate whole-spectrum physical heat problem.
 
 18 December 2026 UTC. [CR59](../../../../research/mass-gap/ym4d-20261215/followup/critic59.md) gives an obstruction to small worst-case diameter at short times. Try its two centered thermal tails at $n=4d$ on the true path instead. At the local crossing test the probability of a long run of rejected exchanges in [MA59](../../../../research/mass-gap/ym4d-20261215/followup/match59.md), where a rare persistent direction defeats a one-attempt bound. Keep the two choices of law and normalization distinct.
 

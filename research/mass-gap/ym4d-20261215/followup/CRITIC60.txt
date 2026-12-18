@@ -1,0 +1,6 @@
+two steps, p=1/16, return=901/6400, restricted norm squared=0.088134766
+Gaussian mark covariance at c=0.6, v=1: 0.0224734989
+fair q=1/64, 2^18 coordinates, overlap upper=1.2639453e-14
+wait=  0 gapped=0.36787944 mixture=0.44712682
+wait= 16 gapped=0.36787944 mixture=0.82586396
+wait=256 gapped=0.36787944 mixture=0.95024473

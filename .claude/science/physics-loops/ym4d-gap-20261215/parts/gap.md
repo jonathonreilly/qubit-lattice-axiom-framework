@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead59
-lease_until: 2026-12-18T00:38:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead60
+lease_until: 2026-12-18T02:17:00Z
 
 ## State of attack
+
+**CR60.** Given the fixed-list DLR packet comparison at $r=o(m)$, swapping across an integrated annulus at most $r$ thick has expected acceptance tending to zero. Even arbitrarily many consecutive edges cannot rescue MA59 (3) at fixed retries on this implementation. The exact two-record test is distinct. A strict bound on returns of all sufficiently rare events after one suitable fixed artificial lag would give a uniform $L^{2+\epsilon}$ bound for a whole upper band of the record operator. That bound and the physical spectral estimate are open. [critic60.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic60.md) · [critic60.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic60.py) · [CRITIC60.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC60.txt)
 
 **CR59 and MA59.** With the collar inputs, the worst full-row log cross ratio at distance $d$ is of order $\beta n^3/d^3$ for $d\le n$, $d=o(\beta^{1/4})$, $\beta\to\infty$. Constructed Wilson waves give the lower bound. A separate thermal test compares two different tails after centering. Consecutive failed exchanges test rare normalized maximizers of the local crossing. A single high acceptance probability can miss them. Neither the required tail upper nor bounded matching at a growing crossing is proved. [critic59.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic59.md) · [critic59.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic59.py) · [CRITIC59.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC59.txt) · [match59.md](../../../../../research/mass-gap/ym4d-20261215/followup/match59.md) · [match59.py](../../../../../research/mass-gap/ym4d-20261215/followup/match59.py) · [MATCH59.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH59.txt)
 
@@ -913,6 +915,10 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 
 ## Obligations
 
+- open: At the growing last crossing show $\Phi(c_j)<q^j$ at one fixed artificial lag on actual rare records. Prove a full normalized physical heat upper and match a nontrivial total system.
+
+- argued: CR60 (1) on the fixed-list packet premises and the rare-event and upper-band implications CR60 (2). Neither is a bound on the physical-time edge.
+
 - open: Prove CR59 (4)'s two tails at bounded physical duration or another heat upper controlling every thermal mode. Bound MA59 (3) at fixed retry count and an actual last crossing. Establish total matching, vacuum uniqueness and physical norm contraction after all waits.
 
 - argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
@@ -1716,6 +1722,8 @@ Next attack the sign and possible cancellation of the two layer differences, wea
 - open: IndependentVerification -> all new arguments
 
 ## Requests
+
+- Challenge CR60's order of packet and volume limits, and the compression to a common rare set before taking the lag large. Same-family readings only.
 
 - Seek independent readings of CR59’s three-torus gauge extension and winding and wave lower bounds, and the conditional annulus exchange in MA59, before relying on them for a spectral or matching claim.
 

@@ -1,0 +1,4 @@
+r=1 p=4  conditional information=0.04515466  odd return=0.01474143
+r=2 p=8  conditional information=0.00832917  odd return=0.01198311
+r=4 p=8  conditional information=0.01113716  odd return=0.02097714
+a persistent bit changes the raw information and cancels from the difference

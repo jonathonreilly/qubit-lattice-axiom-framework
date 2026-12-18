@@ -1,0 +1,6 @@
+layers=16  normalized fourth difference -1.997109
+layers=16  shift energy 111.151605  reversed temporal sign rejected
+layers=64  normalized fourth difference -1.999819
+layers=64  shift energy 116.590473  reversed temporal sign rejected
+layers=256  normalized fourth difference -1.999989
+layers=256  shift energy 117.972946  reversed temporal sign rejected

@@ -1,0 +1,12 @@
+L=2 phase=0.0  direct projection agrees
+L=2 phase=0.21  direct projection agrees
+L=2 phase=2.1  direct projection agrees
+L=3 phase=0.0  direct projection agrees
+L=3 phase=0.21  direct projection agrees
+L=3 phase=2.1  direct projection agrees
+L=4 phase=0.0  direct projection agrees
+L=4 phase=0.21  direct projection agrees
+L=4 phase=2.1  direct projection agrees
+independent symmetric cubature verifies three nonzero contractions
+exponential quadratic remainder
+stereographic quadratic remainder

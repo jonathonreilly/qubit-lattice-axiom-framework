@@ -1,0 +1,4 @@
+D, initial KL, integrated relative Fisher 0.062723168 0.062723168 0.062723168
+t 0.01, negative KL slope 1.85646872, relative Fisher 1.85646872
+t 0.05, negative KL slope 0.27119226, relative Fisher 0.27119226
+t 0.10, negative KL slope 0.02539494, relative Fisher 0.02539494

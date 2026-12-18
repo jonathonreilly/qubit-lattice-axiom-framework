@@ -3,6 +3,8 @@ lease_until: 2026-12-18T03:18:00Z
 
 ## State of attack
 
+**CI62.** All four rows can be displayed on one ordinary doubled Wilson circle. Its relative entropy to two shorter circles at zero noise equals the full doubled pressure defect. Noise dissipation now prices that defect by a single posterior force change, with no geometric tilt in the display sampling. The two posterior periods differ. The same weak observation upper survives. Physical separation is open. [circle62.md](../../../../../research/mass-gap/ym4d-20261215/followup/circle62.md) · [circle62.py](../../../../../research/mass-gap/ym4d-20261215/followup/circle62.py) · [CIRCLE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CIRCLE62.txt)
+
 **MA62, OA62 and handoff.** Four alternating reflected copies of a Wilson event force compact torus mass at least $e^{-\Delta}(P_4/P_2)^{216}$. A uniform margin of the bulk-subtracted pressure below $\log2$ along unbounded fixed physical widths would exclude a second time invariant on the indicated normalized completion. A separate winding expansion defeats arbitrary rectangular grids under the cycle rules, then gives a stretched exponential upper for the grouped bent shells in OA62 (8). The remaining supports, pressure estimates, matching and physical edge stay open. [match62.md](../../../../../research/mass-gap/ym4d-20261215/followup/match62.md) · [match62.py](../../../../../research/mass-gap/ym4d-20261215/followup/match62.py) · [MATCH62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH62.txt) · [outside62.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside62.md) · [outside62.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside62.py) · [OUTSIDE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE62.txt) · [sources62.md](../../../../../research/mass-gap/ym4d-20261215/followup/sources62.md)
 
 **FR62.** The exact pressure difference $2G_B-G_{2B}$ is the integrated squared difference of two conditional forces at one uniform spatial link, times the number of links. The force has six plaquette terms, with full-circle conditional means. At artificial noise time $t$ the integrand per link is at most $3/(t+1/(12\beta))$ and, for $t$ large, $C e^{-24t}(\beta^{-2}+e^{-cs})$ at $\beta\ge2$. This exponential is in the added noise time. The required decay in the physical period $B$ remains open. The thermodynamic pressure rate in (5) lower-bounds the full centered lattice edge under CR62 and ET54. [force62.md](../../../../../research/mass-gap/ym4d-20261215/followup/force62.md) · [force62.py](../../../../../research/mass-gap/ym4d-20261215/followup/force62.py) · [FORCE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/FORCE62.txt)
@@ -25,6 +27,10 @@ lease_until: 2026-12-18T03:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- open: Estimate the period change in CI62 (3) under the ordinary doubled display, with the physical rates, totality and order in FR62 (7). Compare histories with the same first two pins and different ways of completing the remote path.
+
+- argued: CI62 (1)–(3) with the FR62 inputs. The improved display sampling still has exponentially costly conditionals.
 
 - open: Prioritize FR62 (7) below. On a common nontrivial matching prove MA62 (6)'s pressure premise for an unbounded list of fixed physical widths, or a direct simplicity estimate. Control the remaining signed pressure outside OA62 (8), starting with splitting corridors.
 
@@ -63,6 +69,8 @@ lease_until: 2026-12-18T03:18:00Z
 - argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check CI62's four-row entropy cancellation, posterior entropy price, count of conditional draws and the sum over all spatial links.
 
 - Audit the MA62 transverse reflection turns, the last torus normalization and the normalized completion. Check OA62's disjoint intervals, exterior-square trace tail and branching obstruction.
 

@@ -1,0 +1,9 @@
+Block projection cost 0.17420258, bound 0.17537474
+Shrinking strip final margin / width 0.06139553, single step fails
+Rows 2 purity 0.865449219 no shared mark 0.624543445
+Rows 3 purity 0.958107979 no shared mark 0.418725829
+Rows 4 purity 0.987914649 no shared mark 0.289314926
+Rows 5 purity 0.996590403 no shared mark 0.202109216
+Hidden level early and late ratios 0.36799690, 0.99990000
+S 1000000 Bose massless lower 1.00567e+08, massive upper 7.02962e-19
+S 1000000000 Bose massless lower 2.98253e+16, massive upper 4.11895e-25

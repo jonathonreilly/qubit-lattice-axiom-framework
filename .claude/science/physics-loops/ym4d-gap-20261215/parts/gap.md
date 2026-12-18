@@ -3,6 +3,8 @@ lease_until: 2026-12-18T03:18:00Z
 
 ## State of attack
 
+**TT62 and PE62.** Blocking transverse lines and using both chronological orders allows a short-period log heat power $\delta+2\kappa<3$ when the longer-period log heat times the squared amplitude is $o(s)$ in the spatial side in links. This can apply at smaller auxiliary sizes than CR62. A different estimate compares full log heat to a Laplace transform of squared Gaussian prediction changes on one pair of independent circles. It charges both deleted precision intervals even at exponentially small affinity. No required middle-precision bound is established. [tensor62.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.md) · [tensor62.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor62.py) · [period62.md](../../../../../research/mass-gap/ym4d-20261215/followup/period62.md) · [period62.py](../../../../../research/mass-gap/ym4d-20261215/followup/period62.py) · [TENSOR62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR62.txt) · [PERIOD62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD62.txt)
+
 **CR62.** At fixed coupling on a translation-ergodic volume-first law, the log heat test at period $C_*\log s$ now allows $s^{\delta+o(1)}$ with **any** $0\le\delta<3$. Given that upper along an unbounded sequence, the entire centered edge is at least $(3-\delta)/C_*$. A refining version covers all buffered spacetime generators of bounded raw second norm under (6), excluding compact positive bands. Vacuum simplicity there requires another input such as MA57. The heat upper remains open. [critic62.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic62.md) · [critic62.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic62.py) · [CRITIC62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC62.txt)
 
 **TT61, PE61, MA61, CR61 and OA61.** At fixed side and period the Wilson heat has order $\beta^{3/2}\log\beta$. At growing sizes the constants do not suffice. A positive lower on the squared gradient of a particular sum of smoothed surface predictions at one physical width would suffice for an edge. The two-circle test can use the signed posterior response at comparable likelihood. Block updates may miss even a gapped process. Grouping each specified winding shell with all its caps suppresses that part of the pressure at large coupling. The remaining supports are uncontrolled. [tensor61.md](../../../../../research/mass-gap/ym4d-20261215/followup/tensor61.md) · [tensor61.py](../../../../../research/mass-gap/ym4d-20261215/followup/tensor61.py) · [period61.md](../../../../../research/mass-gap/ym4d-20261215/followup/period61.md) · [period61.py](../../../../../research/mass-gap/ym4d-20261215/followup/period61.py) · [match61.md](../../../../../research/mass-gap/ym4d-20261215/followup/match61.md) · [match61.py](../../../../../research/mass-gap/ym4d-20261215/followup/match61.py) · [critic61.md](../../../../../research/mass-gap/ym4d-20261215/followup/critic61.md) · [critic61.py](../../../../../research/mass-gap/ym4d-20261215/followup/critic61.py) · [outside61.md](../../../../../research/mass-gap/ym4d-20261215/followup/outside61.md) · [outside61.py](../../../../../research/mass-gap/ym4d-20261215/followup/outside61.py) · [CRITIC61.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC61.txt) · [MATCH61.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH61.txt) · [OUTSIDE61.txt](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE61.txt) · [PERIOD61.txt](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD61.txt) · [TENSOR61.txt](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR61.txt)
@@ -19,6 +21,10 @@ lease_until: 2026-12-18T03:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- open: Prove PE62 (2) with its endpoint costs for the short and long periods of TT62 on one sequence of cubes. Establish vanishing returns in both orders, total matching and a surviving bounded Wilson system.
+
+- argued: TT62 (2)–(7) and PE62 (1)–(7) on their stated inputs, including RC55 and TT61 for the gauge estimate. No independent closure.
 
 - open: Prove a strictly subcubic log heat bound on unbounded sides at each cutoff with a positive lower limit of $m(3-\delta_\beta)/C_\beta$, or bound the time information in CR62 (1) directly. Identify a nontrivial total matched system.
 
@@ -45,6 +51,8 @@ lease_until: 2026-12-18T03:18:00Z
 - argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Challenge the strip interpolation at the last scale in TT62, and the conditional covariance localization, six rotation colors and moment powers in PE62.
 
 - Check the two-ended Haar projection, the shared middle weight in CR62 (5), the comparison with ET54 and the order of fixed coupling, volume, spectral projection and waiting limits.
 

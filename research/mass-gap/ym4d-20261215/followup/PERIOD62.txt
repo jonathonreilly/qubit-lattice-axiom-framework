@@ -1,0 +1,11 @@
+Q8 square  linear 1/4 cubic change -1/160
+six channels  log second moment 0.003646946  highest order 66
+posterior Poisson  first 0.669575660  second 0.649065124
+oscillator z 0.08  G 0.006420568  F 0.006522961  extrapolated 0.006522961
+oscillator z 0.45  G 0.226273444  F 0.322411712  extrapolated 0.322411712
+oscillator z 0.89  G 1.570698084  F 2.596250060  extrapolated 2.596249993
+L  128  massless first mode F 0.56477058  g=1 zero momentum F 2.910383e-11
+L 1024  massless first mode F 2.72035  g=1 zero momentum F 8.8817842e-16
+L 8192  massless first mode F 5.1973161  g=1 zero momentum F 2.7105054e-20
+hidden bit z 0.010000  stationary 1e-20  thermal 9.9990001e-05
+hidden bit z 0.999999  stationary 1e-20  thermal 0.4999995

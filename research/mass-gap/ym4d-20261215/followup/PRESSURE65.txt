@@ -1,0 +1,12 @@
+side 2 steps 4 twist False scalar modes 5 logdet direct and spectral 112.96265944 112.96265944
+side 2 steps 4 twist True scalar modes 5 logdet direct and spectral 112.98499296 112.98499296
+side 2 steps 7 twist False scalar modes 5 logdet direct and spectral 197.71734368 197.71734368
+side 2 steps 7 twist True scalar modes 5 logdet direct and spectral 197.71738307 197.71738307
+side 3 steps 4 twist False scalar modes 28 logdet direct and spectral 639.27254332 639.27254332
+side 3 steps 4 twist True scalar modes 28 logdet direct and spectral 639.48066068 639.48066068
+B 4 scaled Gaussian heat and doubled pressure 0.9065437 1.7254163
+B 16 scaled Gaussian heat and doubled pressure 0.6678327 1.2531623
+B 64 scaled Gaussian heat and doubled pressure 0.6585298 1.2348416
+B 256 scaled Gaussian heat and doubled pressure 0.6579627 1.233725
+predicted limits 0.6579736 1.2337006
+floating controls passed without certified errors

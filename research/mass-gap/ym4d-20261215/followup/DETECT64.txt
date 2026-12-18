@@ -1,0 +1,6 @@
+Period 8 positive odd correlation 98/1175 bounded by squared prediction 123/1175
+Period 12 positive odd correlation 7/575 bounded by squared prediction 278/16905
+d 2 scaled force 6.00324152364 series tail at most 1.6e-08 (rounded)
+d 4 scaled force 6.0000051201 series tail at most 7.8e-27 (rounded)
+d 8 scaled force 6.00000000001 series tail at most 3.5e-63 (rounded)
+d 16 scaled force 6 series tail at most 7.1e-136 (rounded)

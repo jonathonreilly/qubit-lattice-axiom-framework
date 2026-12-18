@@ -1,0 +1,3 @@
+exact paths 6561 conditional checks 36
+largest drift at one row 443813/298220
+both predictions, projection and signed telescope passed

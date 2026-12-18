@@ -1,0 +1,6 @@
+seed<0.02071234 fair=0.00389099 rare=0.33333333 stationary<1e-10
+reset log10(N)=80 binary=0.00194932 information=0.69128280
+bit ring v_1,...,v_5 0.0883470 0.0259796 0.0074597 0.0023445 0.0009749
+Wilson one-link raw divergence second moment 4.902689
+S^3 joined local weight D=233 nodes=3230604
+class rotor 24x36 heat=1.4419099 binary=0.2596941

@@ -1,0 +1,11 @@
+four-copy 0.433795976  posterior 0.433795976  reused 1.393200178
+reverse-KL and mismatch quadrature errors 7.15e-16 3.96e-16
+Q integral 0.0306688231  drift 0.000759212124  1-affinity 0.00384495921
+Q8 linear 0.49000619  cycle-difference cubic 0.031250781
+rotation chi-square / angle^4 53.561733  limit 53.565168
+subset derivative error 1.39e-17
+seeds 4M 0.0045967063227  2M 0.00075752780027  collapse floor 0.019857167377
+gapped-family L upper 0.00048828125  information lower 1.4615e+48
+doublet S 8  ratio 0.761594155956  L lower 0.01386096105
+doublet S 32  ratio 0.999329299739  L lower 0.01984108818
+doublet S 128  ratio 1  L lower 0.01985716738

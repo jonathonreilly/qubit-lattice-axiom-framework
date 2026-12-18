@@ -1,0 +1,6 @@
+ordinary   traversal/p=0.00781250055 sum mismatch/p=6.99999993
+rare bit   c=0.0078125099 simultaneous miss=1.19999847e-06 cost=4.8520289939
+three-state cost=2.1544309348 endpoint correction=0.0114438237
+circles    d=1048576 exchange upper=1.2664166e-14 cut upper=0.000579474 s=0.011718750
+shield     bits=56 one-step entropy/scaled target <= 0.00073569025
+gapped increment=0.015625 mixture ratios=0.7714120 0.9048442 0.9643531 0.9871362

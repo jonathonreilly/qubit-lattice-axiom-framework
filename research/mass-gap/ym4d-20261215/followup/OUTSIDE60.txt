@@ -1,0 +1,10 @@
+geometry: 32 oriented residues, 32 symmetries
+short walks: {4: 4, 6: 168, 8: 1428, 10: 29440, 12: 536620, 14: 10214792} C even: {4: 0, 6: 24, 8: 4, 10: 360, 12: 2808, 14: 22008}
+half-walk squares: {2: 6, 4: 34, 6: 350, 8: 3746, 10: 55462, 12: 940138, 14: 17185822, 16: 330253218, 18: 6553835398, 20: 133293520786, 22: 2764437834174, 24: 58260088966154}
+walk majorants Z, Y, block: 0.0428167904 0.0101634444 0.0141733850
+q0, price upper, q: 0.1762340178 0.1869073280 0.1870000000
+B=64 upper=26830485 gapped=0.60166748 collapsing=0.69308615 oscillator=1.4068291
+B=1024 upper=2.577882e+11 gapped=7.1423148e-05 collapsing=0.69314694 oscillator=1.4068291
+B=32768 upper=7.2339398e-11 gapped=9.8042452e-143 collapsing=0.69314718 oscillator=1.4068291
+p(4) lower: 585/889 6p^4 lower: 1.12503924
+tubes: 216 distinct, orientable, Euler zero, doubled preimages connected

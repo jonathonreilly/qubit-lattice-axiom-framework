@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+18 December 2026 UTC. Prioritize the exact pin of [FL64](../../../../research/mass-gap/ym4d-20261215/followup/flow64.md) on a growing sequence of ordinary tori. [DE64](../../../../research/mass-gap/ym4d-20261215/followup/detect64.md) detects all finite positive energies of their local limit. The achieved algebraic upper leaves the exponential rate open. Retain FR62 for its different choice of laws and full trace conclusion. [Round 64](../../../../research/mass-gap/ym4d-20261215/followup/sources64.md) records the restricted signed pressure estimates, alternative reflection construction, failed extensions and the order needed for matching.
+
 18 December 2026 UTC. Use [MA63 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/match63.md) on the selected volume-first laws. This replaces [MA62 (6)](../../../../research/mass-gap/ym4d-20261215/followup/match62.md) for simplicity where all six comparisons and cutoff ergodicity hold. It does not exclude small overlaps of order energy squared. Retain [FR62 (7)](../../../../research/mass-gap/ym4d-20261215/followup/force62.md) for that reason and seek a bounded nontrivial calibration with total field matching on the same laws.
 
 18 December 2026 UTC. Try [CI62 (3)](../../../../research/mass-gap/ym4d-20261215/followup/circle62.md) first in the order of [FR62 (7)](../../../../research/mass-gap/ym4d-20261215/followup/force62.md). It removes the geometric tilt by pricing the short posterior against true doubled displays in relative entropy. Retain FR62 for its stronger bound at small noise. The massless pressure still fails the target.

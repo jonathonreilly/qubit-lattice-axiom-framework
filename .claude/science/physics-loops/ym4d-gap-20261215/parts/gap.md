@@ -3,6 +3,10 @@ lease_until: 2026-12-18T23:34:32Z
 
 ## State of attack
 
+**FL64 and DE64.** On ordinary doubled Wilson tori the exact four-pin force difference per link in CI62 has mean square $j(0)\le C\beta\sqrt{(1+\log(1+\beta))/(B/2-1)}$. On any local limit with both sizes growing at fixed coupling, spectral mass in $(0,E]$ forces $\liminf j(0)^{1/B}\ge e^{-E}$. The upper still needs an exponential rate and a nontrivial total matching. [FL64](../../../../../research/mass-gap/ym4d-20261215/followup/flow64.md) · [DE64](../../../../../research/mass-gap/ym4d-20261215/followup/detect64.md) · [handoff and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources64.md)
+
+**OA64, BX64 and VE64.** The signed pressure has an exponential estimate through bounded temporal graphs, including a split and rejoin with both walls required under the cap restrictions. Summing the positions for a strict majority run in a fixed box costs one volume factor and permits full spatial interactions. The extensive complement remains open. A separate vertex-spin approximation supplies all six diagonal tests on a selected Wilson law. It need not select the thermal limit above. [OA64](../../../../../research/mass-gap/ym4d-20261215/followup/outside64.md) · [BX64](../../../../../research/mass-gap/ym4d-20261215/followup/boxes64.md) · [VE64](../../../../../research/mass-gap/ym4d-20261215/followup/vertex64.md)
+
 **MA63.** On a jointly ergodic volume-first law with all six reflection comparisons at each cutoff, a centered box reading of raw second norm $b$ and width $w$ has squared spectral weight through lattice energy $h$ at most $C b^2(wh)^2$. This removes the last crossing and compact pressure hypotheses for simplicity on the specified normalized buffered completion. The free massless pole is consistent with this bound. Neither physical exponential decay nor identification of the limiting fields follows. [match63.md](../../../../../research/mass-gap/ym4d-20261215/followup/match63.md) · [match63.py](../../../../../research/mass-gap/ym4d-20261215/followup/match63.py) · [MATCH63.txt](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH63.txt)
 
 **CI62.** All four rows can be displayed on one ordinary doubled Wilson circle. Its relative entropy to two shorter circles at zero noise equals the full doubled pressure defect. Noise dissipation now prices that defect by a single posterior force change, with no geometric tilt in the display sampling. The two posterior periods differ. The same weak observation upper survives. Physical separation is open. [circle62.md](../../../../../research/mass-gap/ym4d-20261215/followup/circle62.md) · [circle62.py](../../../../../research/mass-gap/ym4d-20261215/followup/circle62.py) · [CIRCLE62.txt](../../../../../research/mass-gap/ym4d-20261215/followup/CIRCLE62.txt)
@@ -30,51 +34,90 @@ lease_until: 2026-12-18T23:34:32Z
 
 ## Obligations
 
-- open: Prove the physical exponential upper in FR62 (7) on a nontrivial matched calibration. Audit the simultaneous reflection and phase selection of MA54 used in MA63. Identify the fields and totality on the intended continuum theory.
+- open: endpoint-rate -> DE64 positive edge and the continuum contract
+  On an unbounded common sequence of sides and periods at fixed coupling, prove $j(0)\le e^{-(\gamma_\beta-o(1))B}$ with $\gamma_\beta>0$. Require $\liminf m_\beta\gamma_\beta>0$, a surviving bounded field and totality on the same chosen components.
 
-- argued: MA63 (1)–(7) on MA53 and MA54 with cutoff joint ergodicity, raw norms, physical supports and buffers as specified. Same-family derivation and finite controls only.
+- argued: FL64 given the ordinary Wilson circle of CI62 -> endpoint-rate
+- argued: DE64 given FL64 (3), the local convolution move and CU52 for the component statement -> endpoint-rate
+- open: pressure-complement -> FR62 (7)
+  Bound the signed sum over the complement of BX64 (1), retaining one spatial volume factor. In OA64 (4) test the signed integral on extensive crossings before taking any absolute values.
 
-- open: Estimate the period change in CI62 (3) under the ordinary doubled display, with the physical rates, totality and order in FR62 (7). Compare histories with the same first two pins and different ways of completing the remote path.
+- argued: OA64 given the stated small graphs and the cap restriction only for (5) -> pressure-complement
+- argued: BX64 given OA64 (1) with its two levels of cut control -> pressure-complement
+- argued: VE64 given the volume-first alphabet limit and CU52 for unit bond positivity -> MA63
 
-- argued: CI62 (1)–(3) with the FR62 inputs. The improved display sampling still has exponentially costly conditionals.
+- open: matched-edge -> continuum contract
+  Prove the physical exponential upper in FR62 (7) on a nontrivial matched calibration. Audit the simultaneous reflection and phase selection of MA54 used in MA63. Identify the fields and totality on the intended continuum theory.
 
-- open: Prioritize FR62 (7) below. On a common nontrivial matching prove MA62 (6)'s pressure premise for an unbounded list of fixed physical widths, or a direct simplicity estimate. Control the remaining signed pressure outside OA62 (8), starting with splitting corridors.
+- argued: MA63 given MA53 and simultaneous reflections -> matched-edge
+  MA63 (1)–(7) on MA53 and MA54 with cutoff joint ergodicity, raw norms, physical supports and buffers as specified. Same-family derivation and finite controls only.
 
-- argued: MA62 (1)–(7) with its stated reflection, calibration and compact pressure inputs where used, and OA62 (2), (3), (7), (8) only for their classes of fillings. Same-family only.
+- open: noisy-period -> FR62 (7)
+  Estimate the period change in CI62 (3) under the ordinary doubled display, with the physical rates, totality and order in FR62 (7). Compare histories with the same first two pins and different ways of completing the remote path.
 
-- open: For some fixed $a>0$ bound $\limsup_{s\to\infty}J_{s,B}$ in FR62 (7) by $e^{-(\gamma_\beta-o(1))B}$ along unbounded even periods at each coupling, with $\liminf m_\beta\gamma_\beta>0$ on a nontrivial total matching. The force difference has to be small across the whole intermediate noise interval in integrated mean.
+- argued: CI62 given FR62 -> noisy-period
+  CI62 (1)–(3) with the FR62 inputs. The improved display sampling still has exponentially costly conditionals.
 
-- argued: FR62 (1)–(7) on the full positive transfer, the TT61 and RC55 action estimates, and the CR62 and ET54 volume-first hypotheses for the lower edge. Same-family only.
+- open: compact-test -> matched-edge and pressure-complement
+  Prioritize FR62 (7) below. On a common nontrivial matching prove MA62 (6)'s pressure premise for an unbounded list of fixed physical widths, or a direct simplicity estimate. Control the remaining signed pressure outside OA62 (8), starting with splitting corridors.
 
-- open: Prove PE62 (2) with its endpoint costs for the short and long periods of TT62 on one sequence of cubes. Establish vanishing returns in both orders, total matching and a surviving bounded Wilson system.
+- argued: MA62-OA62 given their reflection, calibration and filling hypotheses -> compact-test
+  MA62 (1)–(7) with its stated reflection, calibration and compact pressure inputs where used, and OA62 (2), (3), (7), (8) only for their classes of fillings. Same-family only.
 
-- argued: TT62 (2)–(7) and PE62 (1)–(7) on their stated inputs, including RC55 and TT61 for the gauge estimate. No independent closure.
+- open: force-rate -> matched-edge
+  For some fixed $a>0$ bound $\limsup_{s\to\infty}J_{s,B}$ in FR62 (7) by $e^{-(\gamma_\beta-o(1))B}$ along unbounded even periods at each coupling, with $\liminf m_\beta\gamma_\beta>0$ on a nontrivial total matching. The force difference has to be small across the whole intermediate noise interval in integrated mean.
 
-- open: Prove a strictly subcubic log heat bound on unbounded sides at each cutoff with a positive lower limit of $m(3-\delta_\beta)/C_\beta$, or bound the time information in CR62 (1) directly. Identify a nontrivial total matched system.
+- argued: FR62 given TT61, RC55, CR62 and ET54 -> force-rate
+  FR62 (1)–(7) on the full positive transfer, the TT61 and RC55 action estimates, and the CR62 and ET54 volume-first hypotheses for the lower edge. Same-family only.
 
-- argued: CR62 (1)–(6) on the stated reflection, transfer and exterior inputs, with separate hypotheses for simplicity in the simultaneous limit.
+- open: joint-heat -> matched-edge
+  Prove PE62 (2) with its endpoint costs for the short and long periods of TT62 on one sequence of cubes. Establish vanishing returns in both orders, total matching and a surviving bounded Wilson system.
 
-- open: On the true Wilson law, bound PE61 (5) below its sufficient ceiling with vanishing endpoint cost, or obtain MA61 (3) at one width uniformly over each bounded support class. Show a surviving bounded local reading and identify the continuum fields on a total system.
+- argued: TT62-PE62 given the stated inputs including RC55 and TT61 -> joint-heat
+  TT62 (2)–(7) and PE62 (1)–(7) on their stated inputs, including RC55 and TT61 for the gauge estimate. No independent closure.
 
-- argued: TT61 bridge and fixed-volume heat, PE61 affinity and signed covariance test, MA61 (1) and its conditional edge, CR61 block implications and OA61 cap sum on the stated inputs. Same-family work only.
+- open: subcubic-heat -> matched-edge
+  Prove a strictly subcubic log heat bound on unbounded sides at each cutoff with a positive lower limit of $m(3-\delta_\beta)/C_\beta$, or bound the time information in CR62 (1) directly. Identify a nontrivial total matched system.
 
-- open: Prove the TT60 score upper $1/199$ or PE60 (5) at growing coupling. Test the MA60 (5a) first collar with the same endpoint tilt. Establish the crossing, a total nontrivial continuum match and a uniform all-wait loss.
+- argued: CR62 given the reflection, transfer and exterior inputs -> subcubic-heat
+  CR62 (1)–(6) on the stated reflection, transfer and exterior inputs, with separate hypotheses for simplicity in the simultaneous limit.
 
-- argued: TT60 grid comparison, PE60 capped implication, MA60 entropy budget and OA60 restricted lattice expansion on their stated inputs. No independent closure.
+- open: surface-loss -> matched-edge
+  On the true Wilson law, bound PE61 (5) below its sufficient ceiling with vanishing endpoint cost, or obtain MA61 (3) at one width uniformly over each bounded support class. Show a surviving bounded local reading and identify the continuum fields on a total system.
 
-- open: Bound the three AR60 information prices or establish (2) at the last crossing. Produce that crossing and identify a total nontrivial construction.
+- argued: round61 given the individual hypotheses below -> surface-loss
+  TT61 bridge and fixed-volume heat, PE61 affinity and signed covariance test, MA61 (1) and its conditional edge, CR61 block implications and OA61 cap sum on the stated inputs. Same-family work only.
 
-- argued: AR60 (1) on PE55, including the unbounded-amplitude extension on the collar inputs. The physical conclusion uses the specified limiting reconstruction.
+- open: grid-loss -> matched-edge
+  Prove the TT60 score upper $1/199$ or PE60 (5) at growing coupling. Test the MA60 (5a) first collar with the same endpoint tilt. Establish the crossing, a total nontrivial continuum match and a uniform all-wait loss.
 
-- open: At the growing last crossing show $\Phi(c_j)<q^j$ at one fixed artificial lag on actual rare records. Prove a full normalized physical heat upper and match a nontrivial total system.
+- argued: round60 given the individual hypotheses below -> grid-loss
+  TT60 grid comparison, PE60 capped implication, MA60 entropy budget and OA60 restricted lattice expansion on their stated inputs. No independent closure.
 
-- argued: CR60 (1) on the fixed-list packet premises and the rare-event and upper-band implications CR60 (2). Neither is a bound on the physical-time edge.
+- open: last-crossing -> matched-edge
+  Bound the three AR60 information prices or establish (2) at the last crossing. Produce that crossing and identify a total nontrivial construction.
 
-- open: Prove CR59 (4)'s two tails at bounded physical duration or another heat upper controlling every thermal mode. Bound MA59 (3) at fixed retry count and an actual last crossing. Establish total matching, vacuum uniqueness and physical norm contraction after all waits.
+- argued: AR60 given PE55 and the collar estimates -> last-crossing
+  AR60 (1) on PE55, including the unbounded-amplitude extension on the collar inputs. The physical conclusion uses the specified limiting reconstruction.
 
-- argued: CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
+- open: rare-return -> last-crossing
+  At the growing last crossing show $\Phi(c_j)<q^j$ at one fixed artificial lag on actual rare records. Prove a full normalized physical heat upper and match a nontrivial total system.
+
+- argued: CR60 given the fixed-list packet premises -> rare-return
+  CR60 (1) on the fixed-list packet premises and the rare-event and upper-band implications CR60 (2). Neither is a bound on the physical-time edge.
+
+- open: thermal-tails -> matched-edge
+  Prove CR59 (4)'s two tails at bounded physical duration or another heat upper controlling every thermal mode. Bound MA59 (3) at fixed retry count and an actual last crossing. Establish total matching, vacuum uniqueness and physical norm contraction after all waits.
+
+- argued: CR59-MA59 given their thermal and exchange hypotheses -> thermal-tails
+  CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Independent check of DE64 at 99bed621e for the full local edge. Test the two opposite projections, finite-slab replacement on both reflected windows and passage to components.
+- Independent check of FL64 at 486f73e80 for the endpoint rate. Reconstruct the conditional duplicate, divergence charge and nonlocal comparison.
+- Independent check of OA64 at edebaa87f and BX64 at dfe27e3dc for the remaining pressure. Attack the free-end plaquette bound, first and last break cancellation and the strict majority spatial count.
+- Independent check of VE64 at e8e9f8f5a for MA63. Test the conditional rank estimate, crossing conjugation with changing shared spins and the midpoint normal used in phase selection.
 
 - Audit MA63's conditional Fourier measures, no-alias claim, endpoint stride, and time-kernel conclusion including unbounded normalized events. Verify the all-swap input before relying on this conclusion.
 

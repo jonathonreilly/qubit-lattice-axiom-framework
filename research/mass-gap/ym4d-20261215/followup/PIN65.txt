@@ -1,0 +1,8 @@
+3 0.025 twisted trace 1.65922826 near excess 0.16664545
+3 0.025 closed trace 0.99959502 near excess 0.16664545
+5 1.3 twisted trace 0.25298383 near excess 0.03288489
+5 1.3 closed trace 0.23565326 near excess 0.03288489
+11 4.0 twisted trace 0.00149687 near excess 0.00026697
+11 4.0 closed trace 0.00149631 near excess 0.00026697
+radial and predicted 2.4674011003 2.4674011003
+inverse, prediction, variance and orientation checks passed, floating only

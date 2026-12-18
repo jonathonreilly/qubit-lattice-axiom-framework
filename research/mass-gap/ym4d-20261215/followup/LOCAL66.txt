@@ -1,0 +1,6 @@
+m=2  reflected paths 81
+m=4  reflected paths 81
+m=8  reflected paths 81
+m=16  reflected paths 81
+m=1  r=6  lag=24  facing gap 8  all four terms agree
+m=2  r=12  lag=48  facing gap 16  all four terms agree

@@ -1,0 +1,4 @@
+48 time and 2 compressed tests   max error 1.315e-13
+unchanged contrast max excess 0.595078
+6 misaligned wiring costs   min excess 0.000611155
+PASS

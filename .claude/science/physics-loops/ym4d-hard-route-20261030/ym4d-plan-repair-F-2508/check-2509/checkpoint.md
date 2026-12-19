@@ -1,0 +1,5 @@
+Row 2509 · Complete
+Staged lane 3cc1fd0a9, outside 45d75281d24b796f54f64a754a2e62fda690f4b4, November release c1bb5a5566b2bad9d593980d470439f815895317. Source inventory in sources.log.
+Primary verdict on R:1–237 recorded before earlier W/P assessments. Final report ../astra-check.md, claim register §7.1, receipts §8, disposition §9. No pending work for this check.
+Decision for lead is to close the allocated repair and keep F open. Direct summation and transfer of the unfiltered lag bound to the posterior do not establish the required estimate. First unproved is W:(45) for one common finite positive noise time, refinement before spatial density for every sufficiently large fixed physical time.
+Lean 4.36.0, 70% free on each start. Initial plain decide stalled on Rat (lean1.log). Replaced with decide +kernel. Successful runs in lean2.log and lean3.log cover 20 and 7 lemmas. No numerical guide rerun or full upstream build. Process inventory via pgrep was unavailable. verify.log confirms 31 hashes, receipts and 545 report lines.

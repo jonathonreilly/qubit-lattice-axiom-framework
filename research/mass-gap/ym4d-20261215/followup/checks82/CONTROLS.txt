@@ -1,0 +1,4 @@
+PO82  exact bivariate feature pairings 54, repeated end fails 54
+BT82  exact cycle contractions 1024, nonzero 192, proper subsets 14
+ST82  HP82  finite tilted channel laws 27, three partitions per law
+HP82  minimum one-heated minus two-heated pair information 3.03557526e-05

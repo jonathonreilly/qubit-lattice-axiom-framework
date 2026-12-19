@@ -1,0 +1,19 @@
+UF71 exterior power -1/2 unrestricted absolute derivative -1/4
+PS71 mesh 79/100 plane max -4121/20000 bulk max -21/100
+PS71 mesh 17/18 plane max -61/1200 bulk max 0
+tight near delete contact wrong sweep 13/90 wrong triple 1117/3600
+RE71 block savings 17/36 19/144 13/72
+RE71 block savings 2/5 5/16 13/40
+BR71 r=16 weighted max 228.91943 misplaced 731.11421
+BR71 r=64 weighted max 241.01732 misplaced 2571.67485
+BR71 r=256 weighted max 246.07577 misplaced 9859.94413
+BR71 r=1024 weighted max 248.45459 misplaced 38972.67791
+BR71 inverse step 0 response 0.0000000 wrong-prefix error 1.999809
+BR71 inverse step 0.01 response 0.0398897 wrong-prefix error 1.988074
+BR71 inverse step 0.001 response 0.0039894 wrong-prefix error 1.998605
+GX71 mean overlap 1.5 one-step Q8 increment 0.41230036
+Gaussian transverse control d=4 d^4 j/beta=0.17465902
+Gaussian transverse control d=8 d^4 j/beta=0.15124230
+Gaussian transverse control d=16 d^4 j/beta=0.14652166
+Gaussian transverse control d=32 d^4 j/beta=0.14539121
+finite controls passed

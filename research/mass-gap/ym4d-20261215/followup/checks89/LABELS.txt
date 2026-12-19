@@ -1,0 +1,10 @@
+Python 3.12.8 numpy 2.4.1 nice 10
+grid 80 labelled False t=0.034 gain 0.000688802711 slope error 1.04e-15 cross error 8.33e-17 score error 4.17e-16 omit 0.45682
+grid 80 labelled False t=0.27 gain 0.0122949346 slope error 2.26e-13 cross error 1.39e-17 score error 2.6e-16 omit 0.3344
+grid 80 labelled True t=0.034 gain 0.000871586332 slope error 1.96e-14 cross error 2.78e-17 score error 4.49e-16 omit 0.45705
+grid 80 labelled True t=0.27 gain 0.0138950608 slope error 3.24e-14 cross error 0 score error 2.79e-16 omit 0.33726
+grid 120 labelled False t=0.034 gain 0.000688802711 slope error 1.73e-14 cross error 0 score error 6.92e-16 omit 0.45682
+grid 120 labelled False t=0.27 gain 0.0122949346 slope error 5.27e-14 cross error 2.78e-17 score error 3.6e-16 omit 0.3344
+grid 120 labelled True t=0.034 gain 0.000871586332 slope error 8.8e-15 cross error 2.78e-17 score error 7.18e-16 omit 0.45705
+grid 120 labelled True t=0.27 gain 0.0138950608 slope error 5.43e-14 cross error 0 score error 3.65e-16 omit 0.33726
+movement controls passed

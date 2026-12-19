@@ -1,0 +1,4 @@
+ordered frame pairs 256 noncommuting 224
+maximum absolute second derivative at scale 16 944
+summed derivatives at scale 16 [0, 0, 0, 0, 8957952]
+through cubic order cancelled exactly

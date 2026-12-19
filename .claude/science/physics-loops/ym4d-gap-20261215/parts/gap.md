@@ -3,6 +3,8 @@ lease_until: 2026-12-19T16:05:26Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 85 selection.** [Search and choice](../prior/round85.md). Test NW84 (2) on the ordinary torus. Compare nearby rows in a common gauge, then try pinned-slab contraction and a weak-coupling decomposition with all winding links retained. Require prediction from the original pins alone. Test the residual separately.
+
 **19 December 2026 UTC, round 84 handoff.** [Proofs, modified examples, finite controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources84.md) through bf940be08d. TL84 and RF84 localize the opposite-pin force and bound its direct substitution error under heat at all couplings. AP84 gives a stretched exponential clean tail and a linear information bound on the actual law for $18T(\beta)<1$. DP84 and NW84 control the prediction of the clean one-arm change on fixed and shrinking heat intervals. PC84 and SP84 retain the initial interactions and the square but change the arm law. SP84 exhibits loss concentrating at zero despite those averaged bounds. All 13 named open items remain. No independent verification, physical exponential rate through refinement, zero residual, unique vacuum or matched nontrivial total construction.
 
 **Next test.** Estimate $K(h)$ of NW84 (2) down to zero on the actual law of the starting row given the middle and opposite pins. FL64 and NW84 (5) restrict any failure of uniform vanishing to a subsequence with fixed $d$ and growing spatial side. Start with the one interior row at $d=2$. Retain the intervening spatial plaquettes. Keep the signed three-row test of TR82 separate.

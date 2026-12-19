@@ -1,0 +1,6 @@
+Nice level 10
+PS83 exact ratios on 81 fibers, shifted cost 0.0309435929
+Missing denominator and unshifted indices rejected
+AR83 relative and projected areas, TR83 force, SQ83 J-I
+0.0431310355 0.0439573579 0.4132698672 0.0065806342
+DG83 norm derivative and both quadrature orders passed

@@ -1,0 +1,4 @@
+bridge entropy for 3 partitions, missing end and non-Markov controls rejected
+middle strip and displaced grids 9 wire comparisons passed
+four-copy bounds 27 channels and both missing-term controls
+wire model in bits budget 24 aligned 0 outer pair 0 one shift 12 two shifts 24 four-copy inequality fails

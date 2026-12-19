@@ -1,0 +1,12 @@
+arc g=3 h=3 omit=0.027777777777777776 joint=0.000194902 KL=0.000384109 I=0.000004052
+arc g=6 h=2 omit=0.65 joint=0.000000737 KL=0.000000159 I=0.000001798
+omission comparison joint > return KL True joint > pressure drop False
+arc g=3 h=3 omit=0.027777777777777776 joint=0.048889469 KL=0.091741346 I=0.611160403
+arc g=6 h=2 omit=0.65 joint=0.557281882 KL=0.065166866 I=0.077951046
+omission comparison joint > return KL True joint > pressure drop True
+incidences 24 max child/parent 6621/6758
+angle size=14 odd=-0.1880688204 error=0 ratio=0.9684511244
+angle size=28 odd=-0.1880688205 error=2.78e-17 ratio=0.9684511245
+angle size=32 odd=-0.1880688205 error=0 ratio=0.9684511245
+mesh masks=4096 bias=0.8934759 corrected<1e-9 naive failures=4095
+tree gauge error<1e-12, successive error ratios 7.7319 7.8688 7.9351

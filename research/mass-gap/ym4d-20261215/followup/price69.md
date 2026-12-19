@@ -61,7 +61,7 @@ $$
 $$
 Indeed the ordinary curl uses $\||w|\sqrt{s}\|_{\ell^2}\lesssim r^{-1}$, the final face discrepancy costs $\lesssim1/\lambda$ in the square, and even the full squared gradient fits here. Summing these terms with the outside factor gives $\lesssim R^{-2}$.
 
-In the core retain a specific representative of $C_z$ from FP69 (3):
+In the core use the representative from FP69 (3) defined by
 $$
       V_z=C_z-\sum_i c_i(L_i-W_i)
 $$
@@ -88,7 +88,8 @@ $$
 $$
 Here are details to control the possible accumulation of path derivatives.
 
-Clip a Euclidean variable radially by a smooth map equal to identity up to radius $J^b$ times its indicated size, bounded by twice that radius, with bounded first differential. Take fixed $b$ sufficiently large. Clip elementary scaled chords $\lambda(U-I)$ at size one before transport. Clip an outer framed link **deviation** $V-I$ at size $\sqrt u/\lambda$ for its local side $u$ before forming each $C_z$, using the natural smooth polynomial extensions of the local products, inverse on unit words expressed by quaternion conjugation. Leave the contraction in (5) unchanged. Use the following implementation for the inner singletons:
+Clip a Euclidean variable radially by a smooth map equal to identity up to radius $J^b$ times its indicated size, bounded by twice that radius, with bounded first differential. Take fixed $b$ sufficiently large. Clip elementary scaled chords $\lambda(U-I)$ at size one before transport. Clip an outer framed link **deviation** $V-I$ at size $\sqrt u/\lambda$ for its local side $u$ before forming each $C_z$, using the natural smooth polynomial extensions of the local products, inverse on unit words expressed by quaternion conjugation. Leave the contraction in (5) unchanged. The inner singletons require two clipping steps.
+
 * Use $W_i=L_i-B_i-\mathcal D a_i$ with its literal sum of incident faces in the action derivative, clipping scaled face chords in all three terms. The pure frame divergence vanishes by IM69. Clip the resulting $W_i$ itself at size one. In fact the **unmodified** $W_i$ has norm $\lesssim1$ at order $C_0 J$. In IM69 §2 the shell has bounded absolute weight sum. For the local errors apply SR40 directly, using $\sum |w_z|\sqrt{s_z}\lesssim T$ and the outside factor $1/\lambda$. The real errors use H17.3.
 * Use this $W_i$ and the clipped $L_i$ in the literal formula for $V_z$ preceding (5). Use clipped faces in $B_z$, $L_z$, $F_z^G$, and in the real errors and outer shell. The separate occurrences need only agree with the originals when no clip is active.
 

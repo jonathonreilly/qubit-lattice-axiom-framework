@@ -16,7 +16,7 @@ $$
  O_t&=\sqrt m\,\nabla\Phi(M_t)\cdot D_t .
  \end{split}                                                       \tag{1}
 $$
-Here $F$ is the scaled imaginary face, $E$ its electric version and $g$ the temporal link as in [SH67](shell67.md). Both $B$ and $O$ are gauge invariant. In contrast to the tree-link reading of [RW68](row68.md), the magnetic reading uses the **faces themselves**. The current uses $w$ directly. It need not be the row derivative of $B$.
+Here $F$ is the scaled imaginary face, $E$ its electric version and $g$ the temporal link as in [SH67](shell67.md). Both $B$ and $O$ are gauge invariant. The magnetic reading uses the **faces themselves**, with the same spatial paths as [RW68](row68.md). The current uses $w$ directly. It need not be the row derivative of $B$.
 
 There exists a finite absolute power $A$ such that for
 $$

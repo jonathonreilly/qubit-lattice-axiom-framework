@@ -56,7 +56,7 @@ Indeed use [PR68 (4)](product68.md) and the gradient bound $C\sqrt T/\lambda$ on
 
 ## 2. Images and boundary
 
-Use [SH67 (3)](shell67.md)'s even cut scalar Green function $g$ at $T$, with $\psi=\mathbf1_0-\Delta g$. Translate spatial coordinates to the marked base $y=(a,0)$. Use just the marked component of a two-form $H$:
+Use [SH67 (3)](shell67.md)'s even cut scalar Green function $g$ at $T$, with $\psi=\mathbf1_0-\Delta g$. Translate spatial coordinates to the marked base $y=(a,0)$. Take the two-form $H$ with only the marked component given by
 $$
  \begin{array}{ll}
  H_{0i}(t,x)=g(t-a,x)+g(t+a+1,x) &\text{for an electric face},\\
@@ -73,7 +73,8 @@ $$
 $$
 over the forward links other than bottom spatial links and over cubes based at nonnegative time. For every electric face at nonnegative time and every spatial face at strictly positive time the coefficient is the full $\Delta H$. Indeed all its contributing cubes are present and the only omitted incident link coefficients are zero. For a bottom spatial face define $b_{\rm bot}$ to be its coefficient in this sum. Only the bottom of a temporal cube can contribute, so it equals $-l_{0ij}(0,x)$ in increasing orientations. This fixes $B_y=-\langle b_{\rm bot}, F^P_{\rm bot}\rangle$. Its norm bound follows from the $O(J)$ absolute sum of $K$ on that three-dimensional plane. The shell from the two $\psi$ terms costs $\lesssim T^{-2}+\lambda^{-1}$ by (4), which permits the actual restrictions of the image supports.
 
-Subtract $\mathcal D a_y$ with scalar field $h$ in the indicated frames on the varied links. The preceding path observation makes the ordinary frame divergence zero. For the link part moving the inserted generator around the face gives the signed counting incidence with an additional rotation by a bounded word of neighboring framed links. For a cube compare the two orders of adjacent swaps reversing three steps, as in [EP68 §2](endpoint68.md). The difference of the two products of the three transported ratios vanishes. Its linear imaginary terms give the signed cube incidence with such rotations. Quadratic imaginary terms give cross products of imaginary faces. A term containing an extra real defect or at least three chords costs $O(\lambda^{-2})$ in second norm after scaling, by H17.3 and $1-\operatorname{Re}U=|1-U|^2/2$. In particular the error left after subtracting the divergence is a sum with these bounds:
+Subtract $\mathcal D a_y$ with scalar field $h$ in the indicated frames on the varied links. The preceding path observation makes the ordinary frame divergence zero. For the link part moving the inserted generator around the face gives the signed counting incidence with an additional rotation by a bounded word of neighboring framed links. For a cube compare the two orders of adjacent swaps reversing three steps, as in [EP68 §2](endpoint68.md). The difference of the two products of the three transported ratios vanishes. Its linear imaginary terms give the signed cube incidence with such rotations. Quadratic imaginary terms give cross products of imaginary faces. A term containing an extra real defect or at least three chords costs $O(\lambda^{-2})$ in second norm after scaling, by H17.3 and $1-\operatorname{Re}U=|1-U|^2/2$. The remaining error has the following three properties.
+
 * weights $|w_z|\le C K(z-y)$ and bounded multiplicities,
 * summands $\lambda^{-1}C_z F_z^P$, with $C_z=\lambda f(V)$, $f$ smooth, $f(I)=0$, in boundedly many framed links $V$ within bounded distance of $z$,
 * total additional second norm $\lesssim T/\lambda^2$.

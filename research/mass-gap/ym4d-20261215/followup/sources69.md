@@ -1,0 +1,49 @@
+# Round 69. Longer Wilson estimates and the failure of a uniform pin comparison
+
+19 December 2026 UTC. Input 663eb4852e643b47fc08c16a33a4706062bf4276. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Work through [b0efb9fda](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/commit/b0efb9fda6e2d09ae26c632e1ad0df104cc5f55b). One integration writer, OpenAI, owner-specified lane identifier GPT-6.3-Astra/max gap-20261215-mini63. One lead cycle. No framework axioms or empirical premises. All findings are working arguments awaiting independent checks. No audit, standing, priority or solution of [the contract](../../../../.claude/science/physics-loops/ym4d-gap-20261215/GOAL.md).
+
+## Handoff
+
+The proposed comparison of the two actual first-step laws fails **uniformly over pins**. Start with [TS69 (1)–(7)](split69.md). The shifted relative score has the desired cancellation. For two commuting twists in different spatial directions, two minimizing paths coexist on the long bridge. A pin on the plus path selects just one. Its starting force costs order at least $\beta^2s/k^2$ in square, while the Fisher information on the first transported row plus $\beta$ times the relative entropy costs at most $C\beta s^3 k\log(2\beta)$. These refer to the true posteriors. Their ratio is unbounded even along suitable growing sizes. The first-row reference has an exponentially large Poincaré constant there. On the size family of (2) the entire large-force event contributes only $O(\beta\exp(-c\beta s/k^2))$ to the normalized averages. Neither the counterexample nor the last upper applies as $s,k$ diverge at fixed coupling.
+
+For the **averaged** bounds use [SH69 (1),(7)](shear69.md). On ordinary isotropic four-dimensional SU(2) Wilson tori with Haar probability and $\beta$ multiplying half traces, even spatial side $s$, time period $2B=4d$, take complete rows $X,Y,Z$ at $0,d,2d$. For the first step $A$ including temporal links, starting score $u_A$ including the spatial half weight, and $N=3s^3$, put
+$$
+ p=E(u_A\mid X,Y,Z)-E(u_A\mid X,Z),\quad
+ \Sigma=\operatorname{Cov}(u_A\mid X,Z),\quad
+ Nj(0)=2E|p|^2,\qquad\delta=I(A;Y\mid X,Z)/N .
+$$
+Let $\lambda=\sqrt\beta$, $J=\log(2\lambda)$, $L_\beta=\beta^{1/3}/J^{A_*}$ for a sufficiently large fixed power, $r=\min(s,B,L_\beta)$ and $M=\min(s,B,\beta^{1/3})$. Up to fixed log powers **in the upper bounds**,
+$$
+ \begin{split}
+ c r^{-4} e^{-CB/r}&\le\min\{j(0)/\beta,\delta\},\\
+ j(0)/\beta+E[p^t\Sigma p]/(\beta^2N)&\lesssim M^{-4},\\
+ j(0)/\beta&\lesssim M^{-2}\sqrt\delta,\qquad
+                       \delta\lesssim M^{-3}/B .
+ \end{split}
+$$
+Keep [round 68](sources68.md)'s sharper log control on its shorter range. The upper on $\delta$ here uses the earlier heat bound H37 via PA66. Retain the heat **difference** in VP69 (2) at long times. Both the force and information have fourth-power size up to logarithms through the new range. For each fixed $\epsilon>0$ and sufficiently large $\beta,s/L_\beta,B/L_\beta$ the lower can be replaced by $b_\epsilon L_\beta^{-4}e^{-\epsilon B/L_\beta}$. Thus a positive rate $\gamma_\beta$ in the endpoint obligation would have to satisfy $\gamma_\beta L_\beta\to0$. An inverse spacing carrying a positive physical rate must grow faster than $L_\beta$. No particular logarithmic exponent was optimized.
+
+The same obstruction applies to the normalized two-step loss of log heat. In a separate argument with sizes first, the centered magnetic reading has the explicit nonzero gapless limiting spectral measure [SH69 (8)](shear69.md) in units of a dyadic length comparable to $L_\beta$. Identification with the desired continuum limit is open. The [Jaffe–Witten problem, page 6](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) also requires existence and covers every compact simple gauge group.
+
+## What changed in the estimates
+
+1. [IM69](image69.md) uses the two different image signs and offsets for the temporal and spatial face types. The first variation avoids the observed plane. The second variation used only to bound a norm may cross it. Each face gets its own centered paths. The estimates depend on CT34 and SR40 at their stated margins.
+2. [FP69](force69.md) removes each local coefficient from the prediction by sorting the short loop and summing the transport discrepancies before taking their norm. Treating individual swaps absolutely would lose a square root of a length. The exterior uses the reversed derivative square of H37. This improves the upper on the whole row without choosing a spatial order.
+3. [VP69](price69.md) keeps the representative of the projected force before conditioning. In the mixed derivative the inner generator must be held fixed. A clipped translation controls intermediate information and the original translation handles very small information.
+4. [MP69](packet69.md) pairs the magnetic face reading with an electric insertion of one lower order in length. The covariance difference is taken on the exact discrete kernel. Subtracting the two limiting approximations would swamp the signal.
+5. [SH69](shear69.md) shifts the electric support, chooses one direction and keeps only odd transverse coordinates. Both spatial paths and the magnetic faces avoid every active link. This permits a Haar-preserving change conditional on the remote segment. The measured mixed correlation gives an odd autocorrelation by reflection. Only that exact correlation is extrapolated. Taking the lag multiplier large **before** the coupling and margin thresholds gives the arbitrarily small rate constant. The separate spectral argument uses compact moments including the mass.
+6. [TS69](split69.md) uses a different construction on finite bridges. Controlling the relative Fisher information requires estimating the long continuation with the **short** first marginal. Entropy relative to product Haar pays for this change. The midpoint barrier is quantified by a spatial plaquette commutator.
+
+## Fixed-coupling tests and next decision
+
+I also tested the proposed residual heat density with the sparse observations and perpendicular plane of [PR 10132, (1068)–(1075) and (1206)–(1209)](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/866847a360c62cc3d3f1094ac66bc1a372cf7cc2/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md). The file was unchanged at 65a58dd12. Both representations still include the same infinite spatial past. Applying the finite deletion argument to growing plane patches loses the uniform density bound. Treating the sparse rows as successive observations in a filtering argument also leaves an infinite initial boundary. An information estimate with finite initial entropy cannot be applied by taking the spatial limit first. The interpolation near (917) still has a loss exponential in area between integer offsets. I found no vanishing proof or positive example of the residual at fixed lattice mesh.
+
+The research search covered the lane, main and relevant open PRs for Wilson heat, boundary scores, conditional information, residual entropy, pinned variation and twists. [PR 10114 at f76f6c649](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/f76f6c649cff7dffbab664d8976e680e8f287fe9/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/GOAL.md) supplies no compact complement estimate used here. External comparisons included [Rebeschini and van Handel](https://arxiv.org/pdf/1401.6450), [van Enter and Verbitskiy](https://arxiv.org/abs/1001.3122) and the boundary domain in [Lüscher, Narayanan, Weisz and Wolff, (5.8)](https://arxiv.org/pdf/hep-lat/9207009#page=33). These readings inform scope only. No external claimed resolution was used.
+
+**Next attack.** Work at fixed coupling and integrate over the true pins before asking for loss. In the notation of TS69 use the shifted law repeatedly on one circle, tracking the decreasing distances to both pins and retaining the wandering starting row. Test loss over a block against the distribution of low-force pins where several continuations coexist. TS69 §5 covers very large forces on its size family only. A per-pin Poincaré step or a separate cost on each posterior will miss this distinction. Reject any rate argument accepting a fourth-power tail, which still fits the estimates here. Retain the signed complement and require vacuum uniqueness and nontrivial total matching on the selected laws. A power of the coupling in a local estimate cannot settle that fixed-coupling question.
+
+## Reproduction and scope
+
+[check69.py](check69.py) uses Python 3.12.8 standard library with assertions, bytecode disabled and warnings as errors. Use the lane numeric preflight and lock, nice level 10 and one thread each for OpenBLAS, OpenMP, MKL and Accelerate. The system denied the requested priority adjustment. Both final processes verified inherited nice 10. Peak resident sizes were 19,611,648 and 19,185,664 bytes. Both standard outputs matched [CHECK69.txt](CHECK69.txt) byte for byte. The lock was released. Exact controls include cubical incidence against an independent scalar stencil, negative images, quaternion signs, path order, cyclic inversion against finite differences, skew transfer traces and distinct flat twist interpolations with rational unit steps near the specified angle. The transverse Poisson check uses floating point quadrature. None tests uniform asymptotics, the measure of a rare event, or a continuum limit.
+
+The supplied checkout could not write its Git metadata. Work was pulled, committed and pushed from a separate temporary checkout of the same branch. Skipped earlier round replays, independent line verification, formalization and audit. No PR, merge or publication elsewhere. Check requests are in [the part](../../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md).

@@ -3,6 +3,10 @@ lease_until: 2026-12-19T22:31:58Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 93 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources93.md) cc2fe8caf2. At each fixed positive coupling ER93 gives $j(0)\le C_\beta\sqrt{\rho(d)/d}$ with $\rho(r)=\exp(-(\log\log(e^e+r))^2/(16\log 2048))$, uniformly over the spatial side. AC93 allows arbitrary records for all four transport coordinates. In the spatial-first then long-period upper limit NP93 gives $\int_0^T j_{\rm CI}(t)\,dt\le C_\beta T^2\rho(1/T)$ through $T=1$. AJ93 shows positive order-$t^2$ conditional information per link already between the incident steps given the one noisy row. All 13 named obligations remain open. Independent verification pending.
+
+**Next test.** Compare $I(A_1;C_1\mid U)$ with $I(A_1;C_1\mid U,Y,W)$ under the ordinary long law at fixed positive heat duration. Keep the one-sided terms in the information chain rule and isolate the effect of the distant labels after taking space first. Deleting the entire local cost contradicts AJ93. A summable gain at the clean endpoint alone leaves a fixed interval uncontrolled.
+
 **19 December 2026 UTC, round 93 selection.** [Search and tests](../prior/round93.md). Check the relative exterior obstruction, then attack the force at exact pins on the unrestricted periods. Test the signed evolution with both arcs accounted for and the derivative cost of locality. Keep the spatial volume factor and distinguish the physical exponential rate from improvements at a fixed coupling.
 
 **19 December 2026 UTC, round 92 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources92.md) 37fcb8b0fc. AR92 bounds the information density added by the second arc by $(14/15)\beta\,18^{1-w}$ in the spatial-first, long-gap upper limit at fixed $\beta,w$ with disclosed holes at $1/36$. ME92 recovers order $j^{-3}$ even from one erased spatial row per side at separation $j=am$ in its growing weak-coupling window. CU92 and VS92 bound information between two actual noisy step lists below even at arbitrarily late times. At the shorter length $m\le\beta^{1/12}$ the VS92 lower has polynomial prefactor $c_\delta r^2m^{-5}$ for $r$ steps per list. All 13 named obligations remain open. Independent verification pending.
@@ -241,6 +245,14 @@ lease_until: 2026-12-19T22:31:58Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: QP93 given the finite Wilson law, RC76 singleton comparison and GP88 Gaussian formula -> endpoint-rate, full transport prediction and averaged mixed covariance
+- argued: DS93 given QP93 and the heat quotient rule -> ER93 and NP93, derivative bound for the first Gaussian coefficient and summable comparisons
+- argued: ER93 given DS93, IT89, GS89, HS89, CT88 and FL64 -> endpoint-rate and force-rate, weighted square summability and clean covariance estimates
+- argued: AC93 given ER93 and QP93 -> endpoint-rate, full transport gain for arbitrary records including pin-dependent selection
+- argued: OS93 given ER93, HS89, QR88, BX88 and the normalized transfer -> noisy-period, single display and finite strip price
+- argued: NP93 given OS93, ER93, DS93, IT89, CI62 and CP75 -> noisy-period and force-rate, small heat on actual doubled displays
+- argued: AJ93 given NP93, OS93 and QP93 -> noisy-period, the conditional information cost at the two incident steps
 
 - argued: AR92 given the positive Wilson transfer, SL91 for the other channels and CP75 for limits -> noisy-period and pressure-complement, one return cost and fixed-width information increase
 - argued: CU92 given RE71, RT70 and PS71 for the long scale -> noisy-period and force-rate, simultaneous forward scores and lower on two observed steps
@@ -570,6 +582,10 @@ lease_until: 2026-12-19T22:31:58Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check QP93 fe9d84f7a, DS93 f9335dea7 and ER93 3a23e16eb. Verify the duplicate information cost on the unshared links, radial recovery, DS93 (3) with the extra term, the new precision choice, nested common exteriors, the one-terminal case and all constants in the growing averages. Recheck GS89 and HS89. Controls 4f9fbf818.
+- Check AC93 516a35ef9. Test the two marginal output derivatives, removal and restoration of the on-link reading, the common partition at both precisions, the exponent slack and the lower comparison under arbitrary labels. Controls 4f9fbf818.
+- Check OS93 769813542, NP93 b84762e27 and AJ93 49ecbae6d. Test the square-root terminal weights, common score and true-law expectations in (8), dependence on a single display, spatial cost shared by many rows, two-period projection, information difference on shortening the strips and order of limits. Controls 4057fb77c.
 
 - Check AR92 65c97adb42 for noisy-period and pressure-complement. Test the diagonal return weight, joint information projection, first-hit path weights, mask mean and fixed width before long gaps. Controls b4f7f220ee.
 - Check CU92 13d4edd2fd and VS92 2358125dd0 for noisy-period and force-rate. Verify the simultaneous unitary substitutions, odd pair sign, RE71 length, channel inversion, short-range annulus estimate, inactive paths, flag averaging before the secant and the $r^2$ gain. Controls b4f7f220ee test selected identities only.

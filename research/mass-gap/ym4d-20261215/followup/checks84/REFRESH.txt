@@ -1,0 +1,6 @@
+RF84 divergence, conditional information, alternating sum, substitution error
+t=0.050 0.0015972899 0.0001390941 0.0033193670 0.0090744833
+t=0.025 0.0004234938 0.0000388634 0.0017011646 0.0046305078
+NW84 Fisher drop, integrated squared Hessian with factor two, Ricci term
+0.1741885591 0.0643426450 0.1098459141
+Both sphere grids and negative controls passed

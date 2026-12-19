@@ -1,0 +1,4 @@
+nodes 16 cut vs price 4.44957119e-05 0.01078303 two scores 0.0381881825 0.032489996 wrong-law error 0.00142 max identity error 3.95e-10
+nodes 24 cut vs price 4.44957119e-05 0.01078303 two scores 0.0381881825 0.0324899959 wrong-law error 0.00142 max identity error 9.61e-11
+nodes 32 cut vs price 4.44957119e-05 0.01078303 two scores 0.0381881825 0.0324899959 wrong-law error 0.00142 max identity error 1.01e-10
+Finite circle transfer only.

@@ -1,0 +1,5 @@
+BX71 sides (4, 5, 6, 7) rim copies 1344 trimmed face links 2528 omitted orbits 1131 retained 3909
+BX71 sides (8, 8, 8, 8) rim copies 2944 trimmed face links 9408 omitted orbits 2736 retained 21840
+BX71 projected 254834169951928576/43046721 one axis joined 6013363310656/729 both axes 10237168888
+BX71 nonsymmetric 90.25 versus 34 joint face weight 1.568 versus 1
+finite face controls passed

@@ -75,4 +75,16 @@ The upper uses the same conditional tiling on a single face. For equal $s_i=s$, 
 
 These formulas are consistent with a nonzero $s$. For instance the arithmetic choice $I_i=s_i A_i$ and zero total correlation among the four pairs satisfies (4)'s face budget and (5). This is no example of a Wilson state. Establishing a vanishing density or an exponential upper on the heat decrease remains a separate problem.
 
+## 4. Why the joint boundary substitution fails
+
+It is tempting to replace the product in (3) by the square root of the **joint** density of the boundary. Its expected log would gain half the total correlation, exactly what could force a zero residual. There is no such inequality from symmetry and positivity alone, even for the leading eigenvalue normalization at fixed block size.
+
+Take a square vertex model with an independent binary link variable on each edge under uniform reference. With $a,b$ the left and right arguments and $c,d$ the bottom and top ones, take the weight $4M_{ab}M_{cd}$, with $M$ the symmetric stochastic matrix having diagonal $0.9$ and off-diagonal $0.1$. Every line is a separate chain. On an $n$ by $n$ torus the partition function is $(1+0.8^n)^{2n}$ and the limiting log per site vanishes. In the stationary limit the one-vertex boundary density against the reference is the weight itself. The single edge tests are one. The proposed joint integral instead equals
+$$
+               2(0.9^{3/2}+0.1^{3/2})^2=1.568>1.
+$$
+This refutes the unrestricted finite projection step. The small model has no persistent density and says nothing against a possible large-box estimate with subarea error for Wilson theory.
+
+[Finite controls](face71.py) and [output](FACE71.txt) check the incidence count on two four-dimensional grids and a separate cyclic contraction with nontrivial face reversals. For the role of symmetry take the entrywise positive matrix with rows $(1,16)$ and $(1,1)$. Its quadratic form on the normalized constant vector squared is $90.25$ while the trace of its square is $34$.
+
 [grid]: https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/06bd3e33e39249e5ae1ed3067dc115c6438695eb/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md#face-grid

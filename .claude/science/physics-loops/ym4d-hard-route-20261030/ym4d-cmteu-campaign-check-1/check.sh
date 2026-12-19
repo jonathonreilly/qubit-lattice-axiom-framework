@@ -7,7 +7,7 @@ log="$work/logs"
 mod=CheckpointChecks
 tail -1 "$log/replay.log" | grep -q 'CampaignCheck exit=0$'
 cp "$dir/$mod.lean" "$work/src/$mod.lean"
-cd /Users/jonBridger/ym4d-papers/sa-ym4-lean-full
+cd /Users/(user)/ym4d-papers/sa-ym4-lean-full
 while :; do
   free=$(memory_pressure -Q | awk '/free percentage/{gsub("%","",$NF); print $NF}')
   [[ "$free" =~ ^[0-9]+$ ]] || exit 2

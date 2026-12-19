@@ -11,12 +11,12 @@ $ pwd
 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471
 $ ls -la
 total 192
-drwxr-xr-x   6 jonBridger  staff    192 Dec 15 13:50 .
-drwxr-xr-x  10 jonBridger  staff    320 Dec 15 13:50 ..
--rw-r--r--   1 jonBridger  staff   3300 Dec 15 13:50 BRIEF.txt
--rw-r--r--   1 jonBridger  staff    242 Dec 15 13:50 README-check.txt
-drwxr-xr-x   4 jonBridger  staff    128 Dec 15 13:51 _out
--rw-r--r--   1 jonBridger  staff  88427 Dec 15 13:50 check.md
+drwxr-xr-x   6 (user)  staff    192 Dec 15 13:50 .
+drwxr-xr-x  10 (user)  staff    320 Dec 15 13:50 ..
+-rw-r--r--   1 (user)  staff   3300 Dec 15 13:50 BRIEF.txt
+-rw-r--r--   1 (user)  staff    242 Dec 15 13:50 README-check.txt
+drwxr-xr-x   4 (user)  staff    128 Dec 15 13:51 _out
+-rw-r--r--   1 (user)  staff  88427 Dec 15 13:50 check.md
 ```
 
 
@@ -2075,19 +2075,19 @@ Pages copy-on-write:                       200612346.
 ```text
 $ ls -al ~/.elan/toolchains/leanprover--lean4---v4.32.0/bin
 total 18728
-drwxr-xr-x  13 jonBridger  staff      416 Dec 15 13:49 .
-drwxr-xr-x   9 jonBridger  staff      288 Dec 15 13:49 ..
--rwxr-xr-x   1 jonBridger  staff  1045496 Jul 13 06:29 cadical
--rwxr-xr-x   1 jonBridger  staff   164376 Jul 13 06:29 clang
--rwxr-xr-x   1 jonBridger  staff    51840 Jul 13 06:38 lake
--rwxr-xr-x   1 jonBridger  staff  5656848 Jul 13 06:29 ld64.lld
--rwxr-xr-x   1 jonBridger  staff    49968 Jul 13 06:38 lean
--rwxr-xr-x   1 jonBridger  staff    75008 Jul 13 06:38 leanc
--rwxr-xr-x   1 jonBridger  staff    78128 Jul 13 06:38 leanchecker
--rwxr-xr-x   1 jonBridger  staff   206432 Jul 13 06:38 leanir
--rwxr-xr-x   1 jonBridger  staff      839 Jul 13 06:29 leanmake
--rwxr-xr-x   1 jonBridger  staff  2108320 Mar 16  2026 leantar
--rwxr-xr-x   1 jonBridger  staff   120088 Jul 13 06:29 llvm-ar
+drwxr-xr-x  13 (user)  staff      416 Dec 15 13:49 .
+drwxr-xr-x   9 (user)  staff      288 Dec 15 13:49 ..
+-rwxr-xr-x   1 (user)  staff  1045496 Jul 13 06:29 cadical
+-rwxr-xr-x   1 (user)  staff   164376 Jul 13 06:29 clang
+-rwxr-xr-x   1 (user)  staff    51840 Jul 13 06:38 lake
+-rwxr-xr-x   1 (user)  staff  5656848 Jul 13 06:29 ld64.lld
+-rwxr-xr-x   1 (user)  staff    49968 Jul 13 06:38 lean
+-rwxr-xr-x   1 (user)  staff    75008 Jul 13 06:38 leanc
+-rwxr-xr-x   1 (user)  staff    78128 Jul 13 06:38 leanchecker
+-rwxr-xr-x   1 (user)  staff   206432 Jul 13 06:38 leanir
+-rwxr-xr-x   1 (user)  staff      839 Jul 13 06:29 leanmake
+-rwxr-xr-x   1 (user)  staff  2108320 Mar 16  2026 leantar
+-rwxr-xr-x   1 (user)  staff   120088 Jul 13 06:29 llvm-ar
 
 [exit 0]
 ```
@@ -5358,11 +5358,11 @@ def unlockAsync (env : Environment) : Environment :=
 
 ```text
 $ ls -ld _toolchain/*
-drwxr-xr-x@ 13 jonBridger  staff  416 Dec 15 13:54 _toolchain/bin
-lrwxr-xr-x@  1 jonBridger  staff   70 Dec 15 13:54 _toolchain/include -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/include
-lrwxr-xr-x@  1 jonBridger  staff   66 Dec 15 13:54 _toolchain/lib -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib
-lrwxr-xr-x@  1 jonBridger  staff   68 Dec 15 13:54 _toolchain/share -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/share
-lrwxr-xr-x@  1 jonBridger  staff   66 Dec 15 13:54 _toolchain/src -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/src
+drwxr-xr-x@ 13 (user)  staff  416 Dec 15 13:54 _toolchain/bin
+lrwxr-xr-x@  1 (user)  staff   70 Dec 15 13:54 _toolchain/include -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/include
+lrwxr-xr-x@  1 (user)  staff   66 Dec 15 13:54 _toolchain/lib -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib
+lrwxr-xr-x@  1 (user)  staff   68 Dec 15 13:54 _toolchain/share -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/share
+lrwxr-xr-x@  1 (user)  staff   66 Dec 15 13:54 _toolchain/src -> ~/.elan/toolchains/leanprover--lean4---v4.32.0/src
 
 [exit 0]
 ```
@@ -5975,9 +5975,9 @@ $ rg -n 'def (get|check|main)|usage' "$HOME/.elan/toolchains/leanprover--lean4--
 
 ```text
 $ ls -lah release/lean/.lake/build/ir/YM/RG/Block*
--rw-r--r--@ 1 jonBridger  staff   3.0K Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.c
--rw-r--r--@ 1 jonBridger  staff    16B Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.c.hash
--rw-r--r--@ 1 jonBridger  staff   1.8M Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.setup.json
+-rw-r--r--@ 1 (user)  staff   3.0K Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.c
+-rw-r--r--@ 1 (user)  staff    16B Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.c.hash
+-rw-r--r--@ 1 (user)  staff   1.8M Dec 15 13:57 release/lean/.lake/build/ir/YM/RG/Block.setup.json
 
 [exit 0]
 ```
@@ -6139,11 +6139,11 @@ $ tail -n 10 _out/build-before.log
 ```text
 $ ls -lh _tmp | head -10
 total 32
--rw-r--r--@ 1 jonBridger  staff     0B Dec 15 13:54 lean.lock
--rw-------@ 1 jonBridger  staff    36B Dec 15 13:57 replay.6QAFxas3
--rw-------@ 1 jonBridger  staff    32B Dec 15 13:57 replay.HM71mII5
--rw-------@ 1 jonBridger  staff    46B Dec 15 13:57 replay.IxfKNMg4
--rw-------@ 1 jonBridger  staff    96B Dec 15 13:57 replay.xUl7Fucy
+-rw-r--r--@ 1 (user)  staff     0B Dec 15 13:54 lean.lock
+-rw-------@ 1 (user)  staff    36B Dec 15 13:57 replay.6QAFxas3
+-rw-------@ 1 (user)  staff    32B Dec 15 13:57 replay.HM71mII5
+-rw-------@ 1 (user)  staff    46B Dec 15 13:57 replay.IxfKNMg4
+-rw-------@ 1 (user)  staff    96B Dec 15 13:57 replay.xUl7Fucy
 
 [exit 0]
 ```
@@ -6589,35 +6589,35 @@ $ rg -n "get_memory_size|resident_size|phys_footprint|task_info\(|madvise\(|MADV
 ```text
 $ ls -lah "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean" | head -30
 total 866232
-drwxr-xr-x   55 jonBridger  staff   1.7K Dec 15 13:49 .
-drwxr-xr-x   11 jonBridger  staff   352B Dec 15 13:49 ..
-drwxr-xr-x  246 jonBridger  staff   7.7K Dec 15 13:49 Init
--rw-r--r--    1 jonBridger  staff   1.6K Jul 13 06:34 Init.ilean
--rw-r--r--    1 jonBridger  staff   5.6K Jul 13 06:34 Init.ir
--rw-r--r--    1 jonBridger  staff   5.6K Jul 13 06:34 Init.olean
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:34 Init.olean.private
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:34 Init.olean.server
-drwxr-xr-x   54 jonBridger  staff   1.7K Dec 15 13:49 Lake
--rw-r--r--    1 jonBridger  staff   310B Jul 13 06:37 Lake.ilean
--rw-r--r--    1 jonBridger  staff   1.9K Jul 13 06:37 Lake.ir
--rw-r--r--    1 jonBridger  staff   2.0K Jul 13 06:37 Lake.olean
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:37 Lake.olean.private
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:37 Lake.olean.server
--rw-r--r--    1 jonBridger  staff   815B Jul 13 06:37 LakeMain.ilean
--rw-r--r--    1 jonBridger  staff   2.9K Jul 13 06:37 LakeMain.ir
--rw-r--r--    1 jonBridger  staff    12K Jul 13 06:37 LakeMain.olean
--rw-r--r--    1 jonBridger  staff   3.9K Jul 13 06:37 LakeMain.olean.private
--rw-r--r--    1 jonBridger  staff   624B Jul 13 06:37 LakeMain.olean.server
-drwxr-xr-x  331 jonBridger  staff    10K Dec 15 13:49 Lean
--rw-r--r--    1 jonBridger  staff   1.7K Jul 13 06:38 Lean.ilean
--rw-r--r--    1 jonBridger  staff   5.9K Jul 13 06:38 Lean.ir
--rw-r--r--    1 jonBridger  staff   6.0K Jul 13 06:38 Lean.olean
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:38 Lean.olean.private
--rw-r--r--    1 jonBridger  staff    96B Jul 13 06:38 Lean.olean.server
--rw-r--r--    1 jonBridger  staff   9.1K Jul 13 06:35 LeanChecker.ilean
--rw-r--r--    1 jonBridger  staff   428K Jul 13 06:35 LeanChecker.olean
--rw-r--r--    1 jonBridger  staff    20K Jul 13 06:37 LeanIR.ilean
--rw-r--r--    1 jonBridger  staff   391K Jul 13 06:37 LeanIR.ir
+drwxr-xr-x   55 (user)  staff   1.7K Dec 15 13:49 .
+drwxr-xr-x   11 (user)  staff   352B Dec 15 13:49 ..
+drwxr-xr-x  246 (user)  staff   7.7K Dec 15 13:49 Init
+-rw-r--r--    1 (user)  staff   1.6K Jul 13 06:34 Init.ilean
+-rw-r--r--    1 (user)  staff   5.6K Jul 13 06:34 Init.ir
+-rw-r--r--    1 (user)  staff   5.6K Jul 13 06:34 Init.olean
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:34 Init.olean.private
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:34 Init.olean.server
+drwxr-xr-x   54 (user)  staff   1.7K Dec 15 13:49 Lake
+-rw-r--r--    1 (user)  staff   310B Jul 13 06:37 Lake.ilean
+-rw-r--r--    1 (user)  staff   1.9K Jul 13 06:37 Lake.ir
+-rw-r--r--    1 (user)  staff   2.0K Jul 13 06:37 Lake.olean
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:37 Lake.olean.private
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:37 Lake.olean.server
+-rw-r--r--    1 (user)  staff   815B Jul 13 06:37 LakeMain.ilean
+-rw-r--r--    1 (user)  staff   2.9K Jul 13 06:37 LakeMain.ir
+-rw-r--r--    1 (user)  staff    12K Jul 13 06:37 LakeMain.olean
+-rw-r--r--    1 (user)  staff   3.9K Jul 13 06:37 LakeMain.olean.private
+-rw-r--r--    1 (user)  staff   624B Jul 13 06:37 LakeMain.olean.server
+drwxr-xr-x  331 (user)  staff    10K Dec 15 13:49 Lean
+-rw-r--r--    1 (user)  staff   1.7K Jul 13 06:38 Lean.ilean
+-rw-r--r--    1 (user)  staff   5.9K Jul 13 06:38 Lean.ir
+-rw-r--r--    1 (user)  staff   6.0K Jul 13 06:38 Lean.olean
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:38 Lean.olean.private
+-rw-r--r--    1 (user)  staff    96B Jul 13 06:38 Lean.olean.server
+-rw-r--r--    1 (user)  staff   9.1K Jul 13 06:35 LeanChecker.ilean
+-rw-r--r--    1 (user)  staff   428K Jul 13 06:35 LeanChecker.olean
+-rw-r--r--    1 (user)  staff    20K Jul 13 06:37 LeanIR.ilean
+-rw-r--r--    1 (user)  staff   391K Jul 13 06:37 LeanIR.ir
 
 [exit 0]
 ```
@@ -8116,11 +8116,11 @@ $ tail -n 6 _out/build-usage.log
 
 ```text
 $ ls -l ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/*.dylib
--rw-r--r--  1 jonBridger  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libInit_shared.dylib
--rw-r--r--  1 jonBridger  staff    9614304 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libLake_shared.dylib
--rw-r--r--  1 jonBridger  staff  171057008 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared.dylib
--rw-r--r--  1 jonBridger  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared_1.dylib
--rw-r--r--  1 jonBridger  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared_2.dylib
+-rw-r--r--  1 (user)  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libInit_shared.dylib
+-rw-r--r--  1 (user)  staff    9614304 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libLake_shared.dylib
+-rw-r--r--  1 (user)  staff  171057008 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared.dylib
+-rw-r--r--  1 (user)  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared_1.dylib
+-rw-r--r--  1 (user)  staff      16736 Jul 13 06:38 ~/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/libleanshared_2.dylib
 
 [exit 0]
 ```
@@ -14711,12 +14711,12 @@ $ pwd
 /Volumes/SANDISK SSD/Mac Storage/Work/Codex/ym4d/lean-replay-2471
 $ ls -la
 total 192
-drwxr-xr-x   6 jonBridger  staff    192 Dec 15 13:50 .
-drwxr-xr-x  10 jonBridger  staff    320 Dec 15 13:50 ..
--rw-r--r--   1 jonBridger  staff   3300 Dec 15 13:50 BRIEF.txt
--rw-r--r--   1 jonBridger  staff    242 Dec 15 13:50 README-check.txt
-drwxr-xr-x   4 jonBridger  staff    128 Dec 15 13:51 _out
--rw-r--r--   1 jonBridger  staff  88427 Dec 15 13:50 check.md
+drwxr-xr-x   6 (user)  staff    192 Dec 15 13:50 .
+drwxr-xr-x  10 (user)  staff    320 Dec 15 13:50 ..
+-rw-r--r--   1 (user)  staff   3300 Dec 15 13:50 BRIEF.txt
+-rw-r--r--   1 (user)  staff    242 Dec 15 13:50 README-check.txt
+drwxr-xr-x   4 (user)  staff    128 Dec 15 13:51 _out
+-rw-r--r--   1 (user)  staff  88427 Dec 15 13:50 check.md
 ```
 
 
@@ -18400,8 +18400,8 @@ $ rg -c '^identical ' _out/build-driver3-3.log
 
 ```text
 $ ls -l _out/driver/Driver _out/driver3/Driver
--rwxr-xr-x@ 1 jonBridger  staff  252512 Dec 15 14:11 _out/driver/Driver
--rwxr-xr-x@ 1 jonBridger  staff  325184 Dec 15 14:20 _out/driver3/Driver
+-rwxr-xr-x@ 1 (user)  staff  252512 Dec 15 14:11 _out/driver/Driver
+-rwxr-xr-x@ 1 (user)  staff  325184 Dec 15 14:20 _out/driver3/Driver
 
 [exit 0]
 ```
@@ -27086,7 +27086,7 @@ Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
 
 ```text
 $ ls -l release/lean/.lake/build/ir/YangMills/Geometry.setup.json
--rw-r--r--@ 1 jonBridger  staff  1903491 Dec 15 13:54 release/lean/.lake/build/ir/YangMills/Geometry.setup.json
+-rw-r--r--@ 1 (user)  staff  1903491 Dec 15 13:54 release/lean/.lake/build/ir/YangMills/Geometry.setup.json
 
 [exit 0]
 ```
@@ -29751,8 +29751,8 @@ constants Δ=72ms rss=2421 peak=3062
 
 ```text
 $ ls -l _toolchain/bin/lean _out/driver/launch.py
--rw-r--r--@ 1 jonBridger  staff  1701 Dec 15 14:11 _out/driver/launch.py
--rwxr-xr-x@ 1 jonBridger  staff  1701 Dec 15 14:11 _toolchain/bin/lean
+-rw-r--r--@ 1 (user)  staff  1701 Dec 15 14:11 _out/driver/launch.py
+-rwxr-xr-x@ 1 (user)  staff  1701 Dec 15 14:11 _toolchain/bin/lean
 
 [exit 0]
 ```
@@ -32193,10 +32193,10 @@ $ rg -n 'mi_manage_os_memory|mi_reserve|mi_collect|mi_get_version|mi_version|mi_
 
 ```text
 $ ls -l "$HOME/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean/" | grep -E 'lean(shared|rt)|mimalloc' | head -n 8
--rw-r--r--    1 jonBridger  staff     955416 Jul 13 06:32 libleanrt.a
--rw-r--r--    1 jonBridger  staff  171057008 Jul 13 06:38 libleanshared.dylib
--rw-r--r--    1 jonBridger  staff      16736 Jul 13 06:38 libleanshared_1.dylib
--rw-r--r--    1 jonBridger  staff      16736 Jul 13 06:38 libleanshared_2.dylib
+-rw-r--r--    1 (user)  staff     955416 Jul 13 06:32 libleanrt.a
+-rw-r--r--    1 (user)  staff  171057008 Jul 13 06:38 libleanshared.dylib
+-rw-r--r--    1 (user)  staff      16736 Jul 13 06:38 libleanshared_1.dylib
+-rw-r--r--    1 (user)  staff      16736 Jul 13 06:38 libleanshared_2.dylib
 
 [exit 0]
 ```
@@ -34710,15 +34710,15 @@ public def main (args : List String) : IO UInt32 := do
 ```text
 $ ls -la _out/paged4
 total 224
-drwxr-xr-x@   9 jonBridger  staff    288 Dec 15 16:15 .
-drwxr-xr-x  148 jonBridger  staff   4736 Dec 15 16:17 ..
--rwxr-xr-x@   1 jonBridger  staff  51760 Dec 15 16:15 ConcurrentTest
--rw-r--r--@   1 jonBridger  staff  32986 Dec 15 16:15 Driver.lean
--rw-r--r--@   1 jonBridger  staff    345 Dec 15 16:15 compile.sh
--rw-r--r--@   1 jonBridger  staff   1093 Dec 15 16:15 concurrent.c
--rw-r--r--@   1 jonBridger  staff    927 Dec 15 16:15 inspect.py
--rw-r--r--@   1 jonBridger  staff   2962 Dec 15 16:15 io.c
--rw-r--r--@   1 jonBridger  staff   4695 Dec 15 16:17 pages.c
+drwxr-xr-x@   9 (user)  staff    288 Dec 15 16:15 .
+drwxr-xr-x  148 (user)  staff   4736 Dec 15 16:17 ..
+-rwxr-xr-x@   1 (user)  staff  51760 Dec 15 16:15 ConcurrentTest
+-rw-r--r--@   1 (user)  staff  32986 Dec 15 16:15 Driver.lean
+-rw-r--r--@   1 (user)  staff    345 Dec 15 16:15 compile.sh
+-rw-r--r--@   1 (user)  staff   1093 Dec 15 16:15 concurrent.c
+-rw-r--r--@   1 (user)  staff    927 Dec 15 16:15 inspect.py
+-rw-r--r--@   1 (user)  staff   2962 Dec 15 16:15 io.c
+-rw-r--r--@   1 (user)  staff   4695 Dec 15 16:17 pages.c
 
 [exit 0]
 ```

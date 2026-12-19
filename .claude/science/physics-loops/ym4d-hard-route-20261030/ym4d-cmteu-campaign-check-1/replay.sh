@@ -2,7 +2,7 @@
 # Run once in a fresh r2352. The SA release supplies only prebuilt external imports.
 set -euo pipefail
 lane=$(cd "$(dirname "$0")/.." && pwd)
-release=/Users/jonBridger/ym4d-papers/sa-ym4-lean-full
+release=/Users/(user)/ym4d-papers/sa-ym4-lean-full
 work="/Volumes/SANDISK SSD/lean-replay/r2352"
 mkdir "$work"
 mkdir -p "$work/src/GapChain" "$work/out/GapChain" "$work/logs"

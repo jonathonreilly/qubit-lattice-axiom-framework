@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eu -o pipefail
 lane=$(cd "$(dirname "$0")/.." && pwd)
-release=/Users/jonBridger/ym4d-papers/sa-ym4-lean-full
+release=/Users/(user)/ym4d-papers/sa-ym4-lean-full
 work="/Volumes/SANDISK SSD/lean-replay/r2348"
 stage="$work/src/GapChain"
 log="$work/logs"

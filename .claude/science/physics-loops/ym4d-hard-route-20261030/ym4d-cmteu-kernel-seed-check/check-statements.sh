@@ -3,7 +3,7 @@
 set -eu -o pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 work="/Volumes/SANDISK SSD/lean-replay/r2348"
-release=/Users/jonBridger/ym4d-papers/sa-ym4-lean-full
+release=/Users/(user)/ym4d-papers/sa-ym4-lean-full
 log="$work/logs"
 test -f "$work/out/GapChain/SeedCheck.olean"
 cp "$here/StatementChecks.lean" "$work/src/StatementChecks.lean"

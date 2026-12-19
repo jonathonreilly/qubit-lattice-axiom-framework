@@ -1,0 +1,7 @@
+AT91 bit information n=64 0.693147144 ceiling=0.693147181
+FU91 independent=0.240033644 shared=0.217157882
+CH91 hidden rate=0.134447883 integrated=0.134447883 error<5e-11
+CH91 heat entropy loss=0.054520103 centered=0.054520103
+SG91 base=0 signed/n=-0.006243524 absolute/n=0.057585810 integral=0.061058144
+SG91 base=1 signed/n=-0.006347612 absolute/n=0.056849218 integral=0.060420519
+WI91 ratio=-5 character blocks=96 swapped failures=27

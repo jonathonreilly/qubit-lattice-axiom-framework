@@ -3,6 +3,10 @@ lease_until: 2026-12-19T10:01:03Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 77 handoff.** [Results, sources, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources77.md) through 627fa9fdea. [OB77](../../../../../research/mass-gap/ym4d-20261215/followup/observe77.md) at f52d160301 and [PT77](../../../../../research/mass-gap/ym4d-20261215/followup/posterior77.md) at 27873e5462 bound the noisy full Wilson prediction on average and pointwise. For $U=N j(0)/(2\beta)>0$, $L=1+\log_+(\sqrt N/U)$ the half-signal interval extends through $c/\min(\beta N,N/U,\sqrt{NL}+L)$. [CA77](../../../../../research/mass-gap/ym4d-20261215/followup/caps77.md) at 5ffbca83a0 shows a square-root volume loss after separate restrictions of the arcs. [SY77](../../../../../research/mass-gap/ym4d-20261215/followup/symbols77.md) at a432a92956 and [LC77](../../../../../research/mass-gap/ym4d-20261215/followup/local77.md) at ac0f2e3efb bound both the entropy rate loss and the one-site error for relative-tail symbols given a noisy distant plane and the masked starting plane. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks77/CONTROLS.txt) at 627fa9fdea. All 13 named open obligations remain. No matched physical exponent, proof of nontrivial totality or vacuum uniqueness, or independent check.
+
+**Next test.** In the exact derivative split the unlabelled covariance into the mean within labels and the covariance of label means. Use the positive variance of the within-label covariance against the two negative traces in the handoff. Track the spatial directions selected by the label before spending a full squared overlap. A posterior pair at positive time must share the same observation. For the residual, bound how far the decoder must look in the starting plane when a small extra fraction of those readings is withheld. Keep the inner and outer probabilities distinct.
+
 **19 December 2026 UTC, round 76 handoff.** [Results, sources, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources76.md) through 5d65b97671. [RT76](../../../../../research/mass-gap/ym4d-20261215/followup/rate76.md) at 01cff6b8dc compares $N j(0)$, the alternating loss and information from a full bridge prefix with excited traces at the corresponding powers. On $N=o(B)$ the endpoint sees the moving second eigenvalue ratio, including nonlocal modes. [RC76](../../../../../research/mass-gap/ym4d-20261215/followup/recovery76.md) at fcc3fdbd29 recovers full quaternion means at constant cost at fixed coupling and entire joint distributions with the support and signal costs of (7). [SD76](../../../../../research/mass-gap/ym4d-20261215/followup/signed76.md) at 8d7aa7fa80 gives the signed observation derivative with the covariance cost cancelled for scalar readings. [AN76](../../../../../research/mass-gap/ym4d-20261215/followup/annulus76.md) at cf14853e3e removes nearby pairs in the residual upper and gives trivial relative tails for some masks with nonsummable squared missing probabilities. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks76/CONTROLS.txt) at 5d65b97671. One integration writer. All 13 named open obligations remain. No exponential upper on a matched scale, nontrivial total construction, vacuum uniqueness or independent review.
 
 **Next test.** In SD76 (6) use the difference of normalized arc Laplacians for the weighted divergence. Control the signed sum against the squared predictions before completing a square. Test the contribution of far-separated links using the two conditional centerings, the positive divergence square and the true pin density. The covariance cancellation at zero noise does not persist automatically through the observation integral. At large spatial volume keep the suffix in AP75 on doubling. For AN76 (2) try interchanging the inner and outer entropy derivatives while retaining the two mask probabilities. Clean pair summability is insufficient.
@@ -155,6 +159,12 @@ lease_until: 2026-12-19T10:01:03Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PT77 given VA67, SD76 and OB77 -> endpoint-rate, pointwise interval with volume and signal cost
+- argued: OB77 given VA67 and SD76 -> endpoint-rate, conditional entropy and interval average
+- argued: CA77 given the restricted Wilson arc laws and SD76 (3) -> endpoint-rate, obstruction only under additional path restrictions
+- argued: LC77 given SY77, PL75 and two-slab (708), (723), (1070)–(1074) -> pressure-complement, one-site prediction
+- argued: SY77 given PL75 and two-slab (708), (721)–(723), (1070)–(1074) -> pressure-complement, size and noisy entropy of the shared field
 
 - argued: RT76 given the Wilson transfer, FL64 and AP75 -> endpoint-rate and thermal-tails, uniform in period at exponential volume cost
 - argued: RC76 given the ordinary Wilson pins, FL64 and the PH70 multiplier -> endpoint-rate, local inverse and full means
@@ -347,6 +357,10 @@ lease_until: 2026-12-19T10:01:03Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PT77 at 27873e5462 and OB77 at f52d160301 for endpoint-rate. Reconstruct both likelihood experiments, the location of the log, the single denominator, rare covariance truncation and the derivative comparison including the positive-time posterior. Check uniformity in period, sublist size and small signal. Controls 627fa9fdea.
+- Check CA77 at 5ffbca83a0 for endpoint-rate. Verify the sign symmetry with the far pin fixed at $d=2$, the gauge moment and conditional Fourier bounds with spatial action, the entropy of the temporal links and all errors after dividing by the small normalization. Controls 627fa9fdea.
+- Check SY77 at a432a92956 and LC77 at ac0f2e3efb for pressure-complement. Rebuild the triangular integral, the conditional rate comparison through the opposite plane, conditioning on a missing site, the exceptional sets and the shift choice before the limsup in distance. Controls 627fa9fdea.
 
 - Check RT76 at 01cff6b8dc for endpoint-rate and thermal-tails. Verify uniformity in the power before taking roots, rank-one costs with the long-circle pin weight and the $B-2l$ exponent at fixed bridge ends. Controls 5d65b97671.
 - Check RC76 at fcc3fdbd29 for endpoint-rate. Verify deletion at $d=2$, radial flux on the four-ball, factorial weights for touching faces after factoring out the full spatial action, data-dependent tests and endpoint enlargement in (7).

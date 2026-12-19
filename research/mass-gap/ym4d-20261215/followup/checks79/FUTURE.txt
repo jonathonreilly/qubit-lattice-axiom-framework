@@ -1,0 +1,10 @@
+Three-symbol identity, error 0.005588664185553819 budget 0.0055886641855537903
+j 2 k 1 paths 64 mean correction 0.016956946 shared future 0.006723742
+j 2 k 2 paths 64 mean correction 0.014534697 shared future 0.006723742
+j 3 k 1 paths 128 mean correction 0.020021692 shared future 0.006788837
+j 3 k 2 paths 256 mean correction 0.030145121 shared future 0.006788837
+j 3 k 3 paths 256 mean correction 0.029360999 shared future 0.006788837
+j 4 k 1 paths 256 mean correction 0.025230121 shared future 0.006795269
+j 4 k 2 paths 512 mean correction 0.032293769 shared future 0.006795269
+j 4 k 3 paths 1024 mean correction 0.042942616 shared future 0.006795269
+j 4 k 4 paths 1024 mean correction 0.045551513 shared future 0.006795269

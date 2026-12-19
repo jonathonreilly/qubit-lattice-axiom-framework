@@ -1,0 +1,14 @@
+48 circle inversions and posterior maps agree
+Maximum mismatch without log Jacobian 0.47144127
+Rotation tests, 400 copy inequalities, slab spectra and wrap counts agree
+t   Phi   negative derivative   fraction remaining
+       0 0.15421256877 1.8505508252 1
+    0.01 0.13779051499 1.4587332176 0.893510277
+     0.1 0.071126045922 0.38170871879 0.46122081
+     0.5 0.021708635125 0.040187927021 0.140770855
+       1 0.010886274854 0.01156153657 0.0705926562
+      10 0.00064938387285 8.7376136683e-05 0.00421096593
+     100 2.5437763417e-05 3.6881571478e-07 0.000164952595
+   10000 2.7851495769e-08 4.163633453e-12 1.80604577e-07
+Tail ratio at last grid time 0.98992748
+All finite checks passed. No Wilson asymptotics tested numerically.

@@ -1,0 +1,10 @@
+cut comparisons 144 step sums 3, XOR conditioning reversal
+free profile 0.625 0.875 = 0.8737969617
+free profile 0.625 0.75 = 7.0142473339
+free profile 0.75 0.875 = 7.0146590379
+four-row normalization at periods 32 and 3200
+raw multiplicity 2, ratio 13.000695, limit 13
+binary squared alignment 1, ratio 26.000000, limit 26
+binary squared alignment 0.25, ratio 6.500000, limit 6.50
+binary squared alignment 0, ratio absolute 1.414E-66, limit 0
+one and all sites 26.000000 and 2.000000

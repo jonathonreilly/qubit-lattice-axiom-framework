@@ -1,0 +1,15 @@
+G1' Interface — row 2472 leaves the identification of the OpenAI November evaluator with conventional renormalized perturbation theory open. The handover here is from Diagram.ambient and Diagram.insertions to the connected labelled Wick sum at arbitrary finite order.
+G2 — this concerns the short-distance clause (S) only. It does not replace a spectral input.
+G3 — there is no imposed physical side.
+
+WHAT WE WANT
+
+Settle the equality of the combinatorial weights and graded signs, at every finite coupling order, between the actual November bulk and single distinguished insertion histories and the conventional connected Wick expansion for the same interaction and insertion. State the precise identity at the level before subtraction with labelled external legs and shell variables, with the domain of kernels and any exceptional terms explicit. A discrepancy must be at identical conventions in a surviving coefficient. Give the full proof or a verified counterexample and its exact scope.
+
+WHY
+
+Agreement with an internally specified evaluator does not by itself identify the short-distance expansion required for the Clay theory. This step is needed already when those connected components enter a larger calculation. Low-order bubbles have been checked. The all-order multiplicities and signs, including closed ghost loops and repeated vertices, have a different burden. A proof would leave the analytic and subtraction questions visible.
+
+The primary object is NOV/lean/YangMills/PerturbativeMatching/GraphCoefficients.lean and the definitions it calls, in particular NOV/lean/YM/MS/Graphical/{Enumeration,Ladder,Diagram,Lines,Block,Panels}.lean. See LANE/library/check-graph-evaluator-carbon.md:30–73,179–208 for the outstanding comparison. Start with SU(2). State what generality the proof has. Preservation of order, marked versus unmarked component factors, orientation, external shuffles, Koszul signs, rank truncation, free or vanishing terms, and the relation of partial scale orders to the labelled Wick weights are part of the equality. State the conventions for the vector antifield and the ghost contraction. Account for the exact place the compared unrenormalized terms occur in the implemented recursion. A theorem for an independent toy recursion is insufficient.
+
+Separate the algebra established from any unproved passage through continued loop integrals, child pole terms, overlapping forests, finite calibration, evanescent operators, multiple insertions or OPE conversion. A different convention is not a scheme-independent failure of (S). State the first still missing equality. Cite public sources by name. No novelty judgment, no modification of the release and no claim that a standalone arithmetic check replays the release.

@@ -1,0 +1,21 @@
+G1' Interface — the missing pure-gauge statement is a uniform deficit in the fraction of scales occupied by each finite positive pressure interval in (3459). Row 2480 §3.2 leaves open a radiative infrared sector. A positive constant thermal coefficient must fail this deficit.
+G2 — unlimited escape to large pressure is permitted. Neither a low pressure point, a seed, a projected trace nor a covariance bound is assumed or requested.
+G3 — leave the physical reference length free and fixed independently of refinement.
+
+WHAT WE WANT
+
+For the same admissible SU(2) extraction and reference length as any supplied checked A witness, prove
+
+         sup_{0<l<M<∞} limsup_{J→∞} ρ_J([l,M]) < 1.                 (B)
+
+If there is no supplied witness, the intended scope is any common extraction and any sufficiently large fixed reference length. A result on a specified subclass is useful only with its exact selection requirements and the status of their realization. Do not assume A. The deficit may depend on the chosen construction and reference length. It must stay positive as the interval expands.
+
+WHY
+
+This is the step that should fail for four-dimensional radiation with a positive limiting thermal coefficient, even if it looks asymptotically free in the ultraviolet. A large local difference between the circle and SU(2) counts here only to the extent that it affects this physical observable. We need the part of the argument particular to pure four-dimensional Yang–Mills. A thermal coefficient diverging to infinity would pass B. A separate bound on the frequency of large values would convert B to low pressure with a controlled past in the full-spectrum criterion. A finite number of invisible zero-energy labels in a density is a different issue from a gas of propagating modes.
+
+The object is ordinary pure SU(2) Wilson theory, fundamental normalized real trace, product probability Haar, periodic in four dimensions. Use the OpenAI 4 November matched family with the selection and common limits of BUILD = LANE/ym4d-fresh-attack-astra63/build.md, §§67, 77–80, 256, 592, 993, 1004 and 1054, especially (540), (542), (3459) and (3615). All fields, heat lists and pressures used jointly must be compatible on one extraction. It suffices to work conditional on explicitly named upstream construction results. No infrared bound, gap, phase uniqueness in the parent, extra field or change of bare action is granted.
+
+At each fixed physical time t in range, P(t)=t^4 p_1(t)=lim_{L→∞}(t/L)^3 log Tr exp(-t H_L), on the full spatial lists above the ground after the common refinement at fixed physical dimensions. Let t_j=2^j t_* for j≥0, with t_* fixed and sufficiently large in this range. Put C_j=2P(t_j)-P(2t_j)/8. Equivalently this is the corresponding limit of (B/n)^3 [2 log Z(B,n)-log Z(2B,n)] with spatial side n, temporal period B, B/d_N→t_j, n/d_N→L. The two tori have the same coupling and spatial sides. Use only compatible periods and limits. Write ρ_J(E)=#{0≤j<J : C_j∈E}/J. Count scales after the physical limits.
+
+State and prove the Wilson assertion at its actual quantifiers, or give the strongest proved input toward it with the precise cost left. State exactly what it rules out, what can still happen, and the first unproved step. A different sufficient condition without a proved input or a verified strict weakening on the same background does not advance the task. No bare-coupling increment. Cite public sources by name. Do not judge novelty. Keep a provisional RESULT line as the work proceeds.

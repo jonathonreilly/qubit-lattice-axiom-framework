@@ -1,0 +1,3 @@
+binary strips 243 path sums, factorizations and spectral inequalities
+seam coefficient needed in 205 norm tests
+pointwise order fails for trace norm on two-by-two matrices

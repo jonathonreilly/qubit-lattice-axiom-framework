@@ -1,0 +1,5 @@
+4D box: 96 ports, 64 independent constraints, boundary and total rank 32
+1120 invertible four-port projections, four screens and single-to-pair tests
+diagonal cell: 28 distinct pairs, 1960 free projections, 8 repeat failures
+direct projected ranks of paired ends 432 widths, 54 increment lists
+wires: 100 grids, 2900 four-time identities, 748 need correction

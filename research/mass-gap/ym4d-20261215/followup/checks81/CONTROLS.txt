@@ -1,0 +1,10 @@
+SQ81 and MV81 pairs of multipliers 729 unequal marginals 696
+RA81 thermal ratio tests 1792 indefinite swap mean 41/9
+SP81 stationary cells 16 one-end substitution failures 8
+EX81 posterior pairs 6
+SP81 circle length 4 strict Markov remainder 0.0298901077
+SP81 circle length 6 strict Markov remainder 0.0217725624
+SP81 circle length 8 strict Markov remainder 0.0117511795
+SC81 quaternion sphere slope 1/4 squared difference 11332/103041
+SC81 quaternion sphere slope -2/3 squared difference 6104/76547
+SC81 quaternion sphere slope 4/5 squared difference 14122/118521

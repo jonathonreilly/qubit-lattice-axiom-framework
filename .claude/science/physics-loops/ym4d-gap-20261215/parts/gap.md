@@ -3,6 +3,10 @@ lease_until: 2026-12-19T08:39:25Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 75 handoff.** [Results, sources, failures, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources75.md) through adce2cc3ad. [AP75](../../../../../research/mass-gap/ym4d-20261215/followup/alternate75.md) at 57e3fffd29 controls the entire alternating experiment, $2\int j_{\rm alt}=\mathcal A_{s,B}\le 2(G_B-G_{2B})/N$, and gives the positive-energy lower test (8). [AW75](../../../../../research/mass-gap/ym4d-20261215/followup/window75.md) at 38cfa08863 gets a two-sided third power up to logs in (3) and the long lower in (2). [DB75](../../../../../research/mass-gap/ym4d-20261215/followup/doubling75.md) at adce2cc3ad tests a product at both the growing magnetic scale and arbitrarily late times. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks75/CONTROLS.txt) at f9785a7460. The untouched rows retain their divergence at complete alternating noise. This exposed the cancellation in AP75 (3). RS75 prior construction credit and quadratic sharpness at 037f745b0a. One integration writer. The 13 open obligations remain. No positive physical rate, nontrivial total match, proof of uniqueness or independent review.
+
+**Next test.** For the exact $h_B$ of AP75, double the period by taking the normalized inner product of the two overlap functions against the true $\mu_B$. Measure the log change in a spatial order, keeping the suffix overlap and the new endpoint law. Look for contraction of the sum of the conditional costs on sufficiently long scales. The full small-time and fixed-multiplicity tests in DB75 preclude dropping the distribution of the cost over space without an estimate. For the homogeneous mask test distinguish local pairs in IM75 §4 from the far tail. Retain the signed exterior comparison in SH74 as a separate alternative.
+
 **Round 75, relative tails.** [PR75](../../../../../research/mass-gap/ym4d-20261215/followup/predict75.md) at 9f2555b1f3 bounds the actual force gain by $C\beta^2t$ when $\beta t\le c$ and the information about one missing triple from the entire remaining hidden list by $C_\beta(1-p)$ at reveal probability $p$. [SM75](../../../../../research/mass-gap/ym4d-20261215/followup/sparse75.md) at 13b8bd64b7 gives spatial decay with a known surrounding region. [IM75](../../../../../research/mass-gap/ym4d-20261215/followup/mask75.md) at f4adb82e77 proves relative tail triviality for independent erasures of the true plane with square-summable probabilities. Additional search in the lane and pinned two-slab text for dual total correlation, missing sets, sparse masks, conditional prediction and binding information. No conclusion at fixed positive missing density. Test a split that charges only interactions between far groups after removing the local pair cost in IM75 §4.
 
 **Round 75, continuation.** [DP75](../../../../../research/mass-gap/ym4d-20261215/followup/display75.md) at f8596fcf73 estimates the noisy CI62 integrand itself at each small time under the actual doubled law. [RS75](../../../../../research/mass-gap/ym4d-20261215/followup/restart75.md) at de839eb348 tests CP75 (4) with a smooth positive gauge-invariant transfer. The clean moment difference per link vanishes while the noisy one remains positive. Its loss of order $t^2$ in the indicated family uses a nonlocal choice of the whole pattern. The Wilson estimate would need more than the likelihood moments. Next check the score and ratio signs, mask entropy order, three trace powers and a failed restart on finite controls.
@@ -147,6 +151,10 @@ lease_until: 2026-12-19T08:39:25Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DB75 given AP75 and AW75 -> endpoint-rate, restrictions on multiplying the whole normalized cost
+- argued: AW75 given AP75, RT70, RE71 and OS40 -> endpoint-rate and matched-edge, alternating integral on magnetic scales
+- argued: AP75 given the ordinary Wilson transfer and DE64 for (8) -> endpoint-rate and matched-edge, all-noise alternating upper and positive-energy test
 
 - argued: IM75 given PR75 and two-slab (1070) for the time comparison -> pressure-complement, independent sparse masks
 - argued: SM75 given PR75 and PL75 -> pressure-complement, known region with a growing group of holes
@@ -330,6 +338,9 @@ lease_until: 2026-12-19T08:39:25Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AP75 at 57e3fffd29 for endpoint-rate and matched-edge, controls f9785a7460. Derive the conditional loss with the unchanged pair retained. Check the skew adjoint, factorization before mixing, packing, sign at the opposite pin and DE64 density and limit inputs. The all-four terminal entropy is different.
+- Check AW75 at 38cfa08863 and DB75 at adce2cc3ad for endpoint-rate and matched-edge. Test the direction of the time-information increments, moved pin versus opposite pin, disjoint translated velocities, regime overlap and order of large coupling and late period. Verify the multiplicity prefactor, including the surviving divergence at fixed side.
 
 - Check IM75 at f4adb82e77 and SM75 at 13b8bd64b7 for pressure-complement. Rebuild the mask conditioning on every prefix, the entropy derivative before Fatou, full-field measurability and finite changes. Verify the number of available translates through a hole-free rim and the exponential factor.
 - Check PR75 at 9f2555b1f3 and DP75 at f8596fcf73 for noisy-period and pressure-complement. Verify the independent halves given the entire clean plane, the noised-cube predictor with its own site removed, the score change under an entropy tilt and the use of the two different posteriors. Test (6) of PR75 for a joint replacement.

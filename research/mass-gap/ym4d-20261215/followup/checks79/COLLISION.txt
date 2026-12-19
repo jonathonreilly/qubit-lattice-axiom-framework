@@ -1,0 +1,12 @@
+coupling 0.0 lag 1 full 0.575710119 projected 0.575710119
+coupling 0.0 lag 2 full 0.275243301 projected 0.275243301
+coupling 0.0 lag 4 full 0.056967302 projected 0.056967302
+coupling 0.0 lag 8 full 0.002560656 projected 0.002560656
+coupling 0.06 lag 1 full 0.597995210 projected 0.594420470
+coupling 0.06 lag 2 full 0.313862100 projected 0.304771228
+coupling 0.06 lag 4 full 0.092116090 projected 0.080692736
+coupling 0.06 lag 8 full 0.011412411 projected 0.007640602
+coupling -0.13 lag 1 full 0.606790535 projected 0.595591839
+coupling -0.13 lag 2 full 0.349292197 projected 0.324514230
+coupling -0.13 lag 4 full 0.138833982 projected 0.112390716
+coupling -0.13 lag 8 full 0.028110930 projected 0.019867772

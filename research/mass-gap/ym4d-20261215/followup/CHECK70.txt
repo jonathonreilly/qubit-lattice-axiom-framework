@@ -1,0 +1,8 @@
+PH70  S^3 conditional inverse vs Haar quadrature, 7 positions, wrong inverse rejected
+XC70  constant-mode ratio vs quadrature, 188 strict higher-mode comparisons
+PL70  plane slack 1/60 and 3/80, old cutoff loss 1/16, unreversed loss 1/3
+RT70  diffuse endpoint powers nonpositive, zero powers need logarithmic slack
+MV70  exact two-state scores and variation, block KL and derivative, wrong pin rejected
+RT70  Fourier integral vs Poisson derivative at 4 lags
+MF70  normal-frequency tail converges for tangential component, control diverges
+Finite controls only. No sampling or check of uniform limits.

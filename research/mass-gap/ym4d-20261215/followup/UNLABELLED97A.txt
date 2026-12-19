@@ -1,0 +1,6 @@
+two square denominators 96 max absolute error 0
+duplicated short square 48 max absolute error 37404061305/921304609
+sign 1/4 agreement 289/514 posterior 25/34 one-sided 5/8
+sign 1/2 agreement 25/34 posterior 9/10 one-sided 3/4
+sign 2/3 agreement 169/194 posterior 25/26 one-sided 5/6
+Wilson seams spatial 2688 temporal 1536 half trace sum change 2 spatial only 0

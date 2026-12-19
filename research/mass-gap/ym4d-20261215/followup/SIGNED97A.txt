@@ -1,0 +1,5 @@
+plaquette tensor squared norm 64 mixed slope 1 paired linear term 0 paired quadratic term 94271
+two squares reveal 1/64 isolated, exceptional 3969/536870912 16255/68719476736
+two squares reveal 1/12 isolated, exceptional 121/124416 551/2985984
+two squares reveal 1/2 isolated, exceptional 1/16 11/64
+hidden parity: local gain 0 bits, full gain 1 bit

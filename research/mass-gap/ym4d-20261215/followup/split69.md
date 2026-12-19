@@ -113,4 +113,15 @@ by the quaternion commutator. Their summed squared chord is at least $c_3/s$. Th
 
 Take a smooth odd function of $U/v_0$ equal to the respective signs outside $[-1/4,1/4]$, with bounded derivative. The mean vanishes by reflection. Its variance is bounded below and its gradient is supported on the central interval with norm at most $C/v_0$, since $|\nabla_a U|\le1$. This proves (6). The same test persists on open sets by continuity, with the neighborhoods of pins allowed to shrink with $\beta$. For the first-step measure this excludes a uniform Poincaré constant even on the indicated growing sides and periods.
 
-This refutes the proposed **uniform pointwise** comparison of the actual posteriors, even though the midpoint is on a minimizing arc and the relative score cancels the common action exactly. It leaves open a comparison after integration over the true law of $(X,Y,Z)$, a contraction with constants depending on $\beta$ in the large-size regime, and the rate itself. No bound on the contribution of these exceptional neighborhoods to the average is inferred.
+This refutes the proposed **uniform pointwise** comparison of the actual posteriors, even though the midpoint is on a minimizing arc and the relative score cancels the common action exactly. It leaves open a comparison after integration over the true law of $(X,Y,Z)$, a contraction with constants depending on $\beta$ in the large-size regime, and the rate itself.
+
+## 5. How much of the actual average can these examples occupy?
+
+There is a uniform upper for the part of the average just exhibited. Fix the threshold $c_1$ from (2), let $\mathcal B=\{|p|^2\ge c_1\beta^2 s/k^2\}$, and decrease the absolute $c$ there if necessary. Then uniformly in $Z$,
+$$
+ \Pr(\mathcal B\mid Z)\le e^{-c_6\beta s/k^2}.
+                                                                    \tag{7}
+$$
+Indeed for each deterministic unit vector $v$, $v\cdot p$ is the conditional expectation of $v\cdot(u_A-u_C)$ given $X,Y,Z$. By Jensen and TW66 (6) its exponential moment given $Z$ is at most $e^{9\beta t^2}$ at parameter $t$. A half-net of at most $5^{3N}$ directions in the real tangent coordinate array detects at least half the length, by the usual packing of disjoint quarter balls. The union bound costs $\exp(C s^3-c_7\beta s/k^2)$. The size condition in (2) absorbs the entropy of the net. This covers even the union over gauges and spatial rotations of the examples, without fixing the direction in advance.
+
+At arbitrary pins $|p|\le2\beta\sqrt N$ and $\mathcal J(P,Q)\le4\beta^2 N$ since in either difference in (1) only the forward temporal terms remain. Also $D(P\Vert Q)\le2\pi\beta N$ by integrating the gradient of the log ratio over the diameter $\pi\sqrt N$ and using normalization. Thus the contributions from $\mathcal B$ to the normalized $j(0)/\beta$, $\delta$ and $E\mathcal J(P,Q)/(\beta N)$ are each $O(\beta e^{-c_6\beta s/k^2})$. This estimate only applies on the size family in (2). At fixed $\beta$ it does not control the relevant tail as $k,s$ diverge. In particular it cannot justify removing all pins with poor conditional Poincaré constants, which need not have this large a starting score.

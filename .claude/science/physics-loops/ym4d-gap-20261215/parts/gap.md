@@ -3,6 +3,12 @@ lease_until: 2026-12-19T06:58:53Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 73 handoff.** [Results, sources, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources73.md) through 83b284a3c. One integration writer, one lead cycle. No positive large-coupling exponential upper, calibrated nontrivial total match or proof of the physical gap. Independent review open.
+
+**Ordinary torus.** [QS73 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/slabs73.md) at 7321bd269 and 85d8dfb96 keeps the ordinary FL64 circle, $N=3s^3$, $2B=4d$, $w=\lfloor d/8\rfloor$. With cell diameter $1/(512\sqrt{1+\beta})$ and independent deletion probability up to $1/8192$, put $C_d=I(O_{\lfloor d/2\rfloor};O_d\mid O_{3d})$ for the three closed strips of half width $w$. Then $I(A;Y\mid X,Z)\le C_d+C\beta N 2^{-w}$ and $\sum_{k\ge4}C_{2^k}/N\le C[1+\log(1+\beta)]$ at fixed side, uniformly in the side. The necessary length exclusion RE71 (2) persists for $C_d/N$. Next estimate the actual likelihood of the first two observations given the opposite strip by inserting an exact row between them. Keep the long arc when doubling the gap. Test on a signal carried by one site before assuming any product bound on the two densities per volume. Summability alone still allows a power.
+
+**Pressure.** [TS73](../../../../../research/mass-gap/ym4d-20261215/followup/seam73.md) sharpens [EA73](../../../../../research/mass-gap/ym4d-20261215/followup/amplitude73.md) and the earlier likelihood bound (751). For a cube of side $L$ the log cost beyond $G_{2j}$ for prediction from the entire future is $O_\beta(jL^2)$. For individual exteriors the pointwise bound costs an extra $1+\log(L/j)$ at $1\le j\le L$. [HR73](../../../../../research/mass-gap/ym4d-20261215/followup/refresh73.md) splits off an independent Haar component on the full lattice. The erasure calculation there uses an auxiliary input. [GR73](../../../../../research/mass-gap/ym4d-20261215/followup/grid73.md) and [NP73](../../../../../research/mass-gap/ym4d-20261215/followup/nested73.md) control the conditional face gains. [FC73](../../../../../research/mass-gap/ym4d-20261215/followup/faces73.md) shows that the stated finite entropy tests still allow a positive residual. The Wilson residual remains open.
+
 **Round 73, actual recorded links.** [HR73](../../../../../research/mass-gap/ym4d-20261215/followup/refresh73.md) at 3ed253111 changes the input law. Try instead independent deletion and finite precision on the ordinary FL64 circle, keeping the true conditional pin cost. Use connectivity in two independent draws with the same observations, as motivated by [Alberto Gandolfi's abstract](https://arxiv.org/abs/1804.04247). Give the argument for the present continuous weights directly. Test the swap of components, the missing pin and a lost interaction term. Read FL64 §§1–3, RE71 (1)–(3), PE58 §1 and the pinned two-slab text at (343), (899)–(902). Searched the lane and draft for quantization, active plaquettes and disagreement percolation. Require a rate for the observation error uniform in spatial volume, and separate that error from the information still in the finite observations.
 
 **Round 73, noise test.** After [TS73](../../../../../research/mass-gap/ym4d-20261215/followup/seam73.md) at ffc9bcfcb, try to split off a product Haar refresh on the full lattice at fixed coupling. Amplification on distant records has to be controlled in both directions, with the same residual as in [two-slab](../prior/round73.md) (737), (893)–(898), (1072)–(1075). Additional targeted reading at 13184–13362 and 15509–15632. Searched the draft and followup notes for inverse noise, deconvolution, Haar refresh and thinning. Check the signed inverse by small interacting tables and separate reconstruction. Reverse a claim about the original observations if the law before erasure has itself changed.
@@ -109,6 +115,14 @@ lease_until: 2026-12-19T06:58:53Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: QS73 given ordinary Wilson weights, two-slab (343), FL64 §§2–3 for (4), RE71 (2) for (5) and (345) for the joint limit -> endpoint-rate and pressure-complement, finite observations
+- argued: TS73 given EA73, two-slab (708)–(710), (742), (721)–(722), (737) and (747)–(748) at 6fb75b7de -> pressure-complement, full future and exterior comparison
+- argued: EA73 given two-slab (708), (721)–(722), (737), (742)–(744), (751)–(752) and QC35 §2 -> pressure-complement, exterior amplitude
+- argued: HR73 given the finite Gibbs rule and two-slab (708), (721)–(724), (737) for the residual -> pressure-complement, independent Haar component
+- argued: GR73 given BX71, MC71 and two-slab (708), (824), (915) -> pressure-complement, fourth side
+- argued: NP73 given GR73 §1, MC71, DW72 and ZP72 -> pressure-complement, displaced pair increments
+- argued: FC73 given the finite entropy tests in its §1 -> pressure-complement, scope of the finite face method
 
 - argued: DW72 given BX71, MC71 and two-slab (703), (708), (823)–(826) at 6b5b0ef8c -> pressure-complement, finite wall
 - argued: ZP72 given DW72, MC71 and the stated copy inequality -> pressure-complement, aligned profiles
@@ -262,6 +276,11 @@ lease_until: 2026-12-19T06:58:53Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check QS73 (1)–(8) at 7321bd269 and 85d8dfb96 for endpoint-rate and pressure-complement, with controls 83b284a3c. Verify the mixed difference for inverted links, mark swap with pinned values, alternating plaquettes, deletion of the tested report, opposite-arc conditioning, signs in the three-row entropy subtraction, dyadic summation and the RE71 range.
+- Check TS73 at ffc9bcfcb and EA73 at 93978bc6e with attribution 6b46a63e4 for pressure-complement, controls 0f7ee2b and d3a64014a. Test the two divisions before projection with singular exterior pairs, Perron-vector pairing, simultaneous null sets, doubling uniform in the exterior, all positive powers in the seam expansion and the infinite-label measurement inequality.
+- Check HR73 at 3ed253111 for pressure-complement with controls 83b284a3c. Test positivity of the inverse with a fixed exterior, projective consistency, posterior locality, separated lists, strip enlargements and dependence of the flags on the Wilson field.
+- Check GR73 at 4458881cc and NP73 at dd082c31c for pressure-complement with controls d3a64014a. Verify the two limits, the uniform width bound, both endpoint screens in NP73 (5) and the distinction between a conditional increment and an empty gap. Check FC73 at 4630cd49a for generic rank under a change of incoming faces, shared diagonal spectator ports, repeated draws and both bounds on (4).
 
 - Check DW72 at 98b648f11 and ZP72 at 082deeff9 for pressure-complement with controls fc9f05818. Test access to the augmented diagonal, the third independent half, each changed joint marginal, finite cuts on the side wall, rounding, the order of limits and the convex dyadic iteration.
 - Check BP72 at e7e699688 and DR72 at 52799cdfa for pressure-complement with the latter's grid and copy controls. Verify the entropy of the complement of the thin strips, right derivative before growing the grid, both exterior gaps, lost central pieces, four conditional draws and the chain of disjoint translates. Check CH72 at ffc32d3cc for the operator comparison, entropy cost and limits of the example.

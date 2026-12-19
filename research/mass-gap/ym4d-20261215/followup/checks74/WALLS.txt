@@ -1,0 +1,5 @@
+faces touching 1, 2 and 3 blocks 7350 5880 1176
+row sum, mask, path and blocked constants checked
+noncommuting face, maximum remainder per squared displacement 2.623225
+256 record weights, full integration error 1.254e-13
+truncated maximum log error 6.208e-06, partition error 1.421e-06

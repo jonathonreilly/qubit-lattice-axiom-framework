@@ -3,6 +3,10 @@ lease_until: 2026-12-19T12:38:30Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 80 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources80.md) through 93900fe1cd. [Prior search](../prior/round80.md). At fixed coupling write $s=\lim J(j)$ and $s_*=\lim a(2j)$. With two finite cubes the lower order-two rate is at least $\max(J(j),a(2j)-s_*)$ by FC80. Given only the initial exterior, BE80 recovers the rate $a(2j)$, whereas SE80 gives mean Shannon rate $J(j)-s$ and a surface bound on the cost of adding the remote exterior. IB80 tests bands by this transient term. MH80 and RM80 give power decay and conditional exponential moments for missing links against the full distant exterior. AP80 gives any exterior information power below $1/12$ for a fixed spatial patch given invariants at $\beta\ge1$. RS80 and GF80 allow simultaneous rotations in a cube of side proportional to distance $R$ with $\beta\sum_i|\theta_i|^2=O(R^{1/4-\epsilon})$ at fixed coupling and bounded sum of fourth powers. All 13 named open obligations remain. No independent verification, vanishing fixed-coupling residual, positive physical exponent or nontrivial matched total construction with unique vacuum.
+
+**Next test.** With $b$ fixed in BE80, normalize $U_{j,b}^2$ as a probability. Bound its large positive conditional log likelihood tail on the exponential scale, at fixed coupling and late lag after the spatial limit. Retain the normalization when shifting the starting law in GF80. SE80 on the original conditional law leaves this tail uncontrolled. Keep the physical decay of $J(j)-s$ and the matching question separate.
+
 **19 December 2026 UTC, round 79 handoff.** [Results, sources, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources79.md) through 7834ea342c. [Prior search](../prior/round79.md). For any stationary Wilson law, [RI79](../../../../../research/mass-gap/ym4d-20261215/followup/collision79.md) at 3d4c8d9153 identifies the order-two divergence rate of the joint law from the product for an initial cube versus the whole remote plane with $a(2j)$. The error per spatial base is $O(\beta(j/L)[1+\log(L/j)])$ for $1\le j\le L$. Hence $d(j)=a(2j)-J(j)$ is the integrated variance rate in RI79 (8). [FD79](../../../../../research/mass-gap/ym4d-20261215/followup/fold79.md) at 50218033cb detects every positive finite energy in both $d(j)$ and $J(j-1)-J(j)$. [SS79](../../../../../research/mass-gap/ym4d-20261215/followup/spread79.md) at 3af43180e6 bounds $d(j)$ and $J(j)-s$ below by $c r^{-3}e^{-Cj/r}$ at large $\beta,j$, with $r=\min(j,\beta^{17/36}/\log^A(2\sqrt\beta))$. The one-step loss has the same lower divided by $r$. [TP79](../../../../../research/mass-gap/ym4d-20261215/followup/typical79.md) at 4c9d92e04f gives corresponding typical endpoint tests. [NC79](../../../../../research/mass-gap/ym4d-20261215/followup/comparison79.md) at 94af14a226 loses the fraction for nonlocal transfers on growing tori. It is outside the Wilson hypotheses. All 13 named open obligations remain. Independent verification, a fixed-coupling zero residual, a physical exponential upper and a matched nontrivial total construction with unique vacuum remain open.
 
 **Next test.** At fixed coupling in a maximizing state, split RI79 (9) into the initial marginal cost and the conditional divergence from the true remote law to its normalized likelihood tilt. Reveal blocks of the remote plane successively. Keep the ratios of conditional normalizers. Seek a joint lower proportional to $VJ(j)$ at arbitrarily late $j$ after taking the spatial limit. Neither the variance at zero tilt alone nor a truncated remote cube gives the required lower. Keep the upper-rate question separate.
@@ -167,6 +171,18 @@ lease_until: 2026-12-19T12:38:30Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: UP80 given TS73, EA73, RI79 and two-slab (708), (710), (722), (737) -> pressure-complement, uniform exterior approximation
+- argued: FC80 given UP80 and RI79 -> pressure-complement and thermal-tails, finite readings
+- argued: OS80 given both operator positivities and the Wilson prior before two-slab (865) for the application -> BE80, one-step heat comparison
+- argued: BE80 given OS80, UP80, TS73 and two-slab (708) -> thermal-tails, transfer given the starting exterior
+- argued: SE80 given UP80, BE80 (6) and two-slab (708), (721)–(724), (737) -> subcubic-heat and pressure-complement, transient information
+- argued: IB80 given SE80, ET54 and two-slab (708), (710), with AP80 for the quantitative patch -> subcubic-heat and matched-edge, full-plane band test
+- argued: MH80 given PL75, QJ78, PR75, FD79 and two-slab (708) -> pressure-complement and thermal-tails, remote exterior after removing links
+- argued: RM80 given MH80 -> thermal-tails, positive conditional moments
+- argued: AP80 given MH80, QR54, PW78 and TR78 -> subcubic-heat, adjacent and spatial exterior powers
+- argued: RS80 given MH80, NS75, FD79 and gauge symmetry -> endpoint-rate and thermal-tails, rotated conditional predictions
+- argued: GF80 given RS80 and the finite Gibbs rule -> endpoint-rate and thermal-tails, fourth-order cost for averaged frames
 
 - argued: RI79 given TS73 and two-slab (708), (710), (721)–(724), (742)–(748) -> pressure-complement and thermal-tails, reverse diagonal and full-plane order-two rate
 - argued: NC79 given the displayed nonlocal transfer following FL64 §4, SM35 §5 and RS75 -> pressure-complement, negative control on tori outside the Wilson hypotheses
@@ -388,6 +404,12 @@ lease_until: 2026-12-19T12:38:30Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check UP80 at 14037962cd and FC80 at 821e0a3b88 for pressure-complement. Verify the common column subspace including the last step, the rank lower with the changed measurement, compression positivity and the reflected square for singular weights.
+- Check OS80 at 8695ee4d1e and BE80 at 65d12ad80c for thermal-tails. Test the sign of each bridge inequality, odd lags, the exterior event test, net and both true conditional marginals. Finite controls 626f065645.
+- Check SE80 at f60b1081fb and IB80 at 3b00f5a92f for subcubic-heat. Reconstruct the two positive conditional costs, the entire remote plane, spatial tiling and the projection of past readings. Controls 626f065645.
+- Check MH80 at e2c51c5074, RM80 at 4c8d0924c2 and AP80 at 04ee53c49f for pressure-complement and thermal-tails. Check the common exterior and layer choice, replacement odds, unweighted integral in RM80, one-step inverse and averaging powers. Controls 626f065645.
+- Check RS80 at b0e8a0b3b7 and GF80 at 036c36d42a for endpoint-rate and thermal-tails. Verify the score projection, overlap of selected plaquettes, bias under frame displacement and resampling order. Control 93900fe1cd.
 
 - Check RI79 at 3d4c8d9153 for pressure-complement and thermal-tails. Reconstruct TS73 (5)–(6), the symmetrization on the nonnegative cone, iteration at fixed interior argument, extension of densities to the diagonal, conditional square with the entire plane and both normalizations in (9). Controls 7834ea342c.
 - Check FD79 at 50218033cb for pressure-complement and endpoint-rate. Verify the two different reference laws, prefix cost with finite endpoints, transpose cancellation and density of the spectral tests. Controls 7146a55b99.

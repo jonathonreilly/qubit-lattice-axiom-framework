@@ -3,6 +3,8 @@ lease_until: 2026-12-19T23:12:19Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 94 selection.** [Prior and tests](../prior/round94.md). On the true circle bound the one-sided terms of the signed information difference for arbitrary noise. Attack the remaining signal at fixed coupling by a spatial comparison and a test of how much noise can precede one Wilson step. Keep the physical exponent and the total continuum match separate.
+
 **19 December 2026 UTC, round 93 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources93.md) cc2fe8caf2. At each fixed positive coupling ER93 gives $j(0)\le C_\beta\sqrt{\rho(d)/d}$ with $\rho(r)=\exp(-(\log\log(e^e+r))^2/(16\log 2048))$, uniformly over the spatial side. AC93 allows arbitrary records for all four transport coordinates. In the spatial-first then long-period upper limit NP93 gives $\int_0^T j_{\rm CI}(t)\,dt\le C_\beta T^2\rho(1/T)$ through $T=1$. AJ93 shows positive order-$t^2$ conditional information per link already between the incident steps given the one noisy row. All 13 named obligations remain open. Independent verification pending.
 
 **Next test.** Compare $I(A_1;C_1\mid U)$ with $I(A_1;C_1\mid U,Y,W)$ under the ordinary long law at fixed positive heat duration. Keep the one-sided terms in the information chain rule and isolate the effect of the distant labels after taking space first. Deleting the entire local cost contradicts AJ93. A summable gain at the clean endpoint alone leaves a fixed interval uncontrolled.

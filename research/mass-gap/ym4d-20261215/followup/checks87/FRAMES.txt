@@ -1,0 +1,3 @@
+Exact face score checks 288 global sign failures 288
+Exact noncommuting flat-frame curl checks 288
+Joint driver moment coefficients exact through order 12, leading 12 t^2

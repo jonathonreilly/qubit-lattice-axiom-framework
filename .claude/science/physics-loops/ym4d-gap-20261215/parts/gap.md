@@ -3,6 +3,10 @@ lease_until: 2026-12-19T13:19:50Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 81 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources81.md) through 9a4996aa75. [Prior search](../prior/round81.md). SQ81 and MV81 bound the error from both marginal logs on the normalized conditional square and the changes under extensive rotations and replacements. RA81 gives a surface error for the lower tail of its normalization. SP81, SC81 and EX81 bound the transition cost, averaged local scores and changes in information under an independent exterior. FP81 separates one bridge exponential from the product sharing its pins. TC81 controls the difference of the symmetrized four-row force integral from its conditional mean simultaneously at all noise durations. At fixed $\beta\ge2$, IN81 bounds both late order-two divergences and shows that on a fixed middle interval the ordinary long integrated force for one pairing per row link is within $\epsilon$ of $s_*/3$ off an exponentially small event, for large periods and then large spatial sides. All 13 named open obligations remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
+
+**Next test.** For arbitrarily small $\epsilon>0$ and the fixed interval and endpoint errors of IN81 (4), seek ordinary long trajectories on which $Q_{a,T}\le\epsilon N$ at probability at least $\exp(-o(N))$. Use the two posterior completions on the same displays and retain the cost on all spatial links. In the conditional square the absolute upper tail of $\log(P^{2j}(x,x)/p_b(x))$ remains open. Keep the physical transient decay and the matching problem separate.
+
 **19 December 2026 UTC, round 80 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources80.md) through 93900fe1cd. [Prior search](../prior/round80.md). At fixed coupling write $s=\lim J(j)$ and $s_*=\lim a(2j)$. With two finite cubes the lower order-two rate is at least $\max(J(j),a(2j)-s_*)$ by FC80. Given only the initial exterior, BE80 recovers the rate $a(2j)$, whereas SE80 gives mean Shannon rate $J(j)-s$ and a surface bound on the cost of adding the remote exterior. IB80 tests bands by this transient term. MH80 and RM80 give power decay and conditional exponential moments for missing links against the full distant exterior. AP80 gives any exterior information power below $1/12$ for a fixed spatial patch given invariants at $\beta\ge1$. RS80 and GF80 allow simultaneous rotations in a cube of side proportional to distance $R$ with $\beta\sum_i|\theta_i|^2=O(R^{1/4-\epsilon})$ at fixed coupling and bounded sum of fourth powers. All 13 named open obligations remain. No independent verification, vanishing fixed-coupling residual, positive physical exponent or nontrivial matched total construction with unique vacuum.
 
 **Next test.** With $b$ fixed in BE80, normalize $U_{j,b}^2$ as a probability. Bound its large positive conditional log likelihood tail on the exponential scale, at fixed coupling and late lag after the spatial limit. Retain the normalization when shifting the starting law in GF80. SE80 on the original conditional law leaves this tail uncontrolled. Keep the physical decay of $J(j)-s$ and the matching question separate.
@@ -171,6 +175,16 @@ lease_until: 2026-12-19T13:19:50Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SQ81 given BE80, SE80 and UP80 for the Wilson application -> thermal-tails, two conditional errors under the square
+- argued: MV81 given SQ81, GF80 and NS75 -> thermal-tails and endpoint-rate, displaced likelihood under the square
+- argued: SP81 given TS73, PL75, EL79 and two-slab (708), (710) -> pressure-complement, conditional cost of attaching an independent exterior
+- argued: SC81 given SP81, two-slab (708) and the Wilson rule -> endpoint-rate and thermal-tails, local predictions under an independent exterior
+- argued: RA81 given UP80, BE80 (6) and two-slab (708), (710), with MV81 and NS75 for displacement -> thermal-tails, reciprocal moments and the ordinary circle comparison
+- argued: EX81 given RA81, TS73, UP80, NS75 and GF80 -> subcubic-heat, exponential information losses for one noisy cube
+- argued: FP81 given FR62, CI62, AP75 and CP75 for (6) -> force-rate and noisy-period, full path moments with exact alternating pins
+- argued: TC81 given FP81 (2) -> noisy-period, simultaneous force and likelihood comparison along one path
+- argued: IN81 given FP81, TC81, CP75, CI62 and FR62 orbit and subset bounds -> noisy-period and force-rate, late density ratios and ordinary middle interval tails
 
 - argued: UP80 given TS73, EA73, RI79 and two-slab (708), (710), (722), (737) -> pressure-complement, uniform exterior approximation
 - argued: FC80 given UP80 and RI79 -> pressure-complement and thermal-tails, finite readings
@@ -404,6 +418,12 @@ lease_until: 2026-12-19T13:19:50Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SQ81 at 1450a70f75 and MV81 at dbc7441794 for thermal-tails. Test the conditional signs, the two different true marginals, the extension to the whole remote plane and the displaced density on the normalized square. Controls 0650c66c82.
+- Check SP81 at 7bd8f6919f and SC81 at 52f389a9f5 for pressure-complement and endpoint-rate. Reconstruct the exterior measure before projection, the stationary subtraction, the circle Markov remainder, appended half derivative and flow estimate. Controls 0650c66c82.
+- Check RA81 at 107bd822b0 and EX81 at c91a92a9bc for thermal-tails and subcubic-heat. Verify positivity of the two exterior compressions, the direction of each ratio, the actual and frozen exterior pairings and the disclosed erasure calculation. Controls 0650c66c82.
+- Check FP81 at b927f5b9fa and TC81 at 240e2c8f91 for force-rate and noisy-period. Derive the path potential and both pin weights, the reverse martingale and both tail constants independently. Controls 233fd36f8f.
+- Check IN81 at 85f5187c17 for noisy-period. Verify the orbit moment under each law, propagation of the order in both directions, the initial random log ratio and the order of the volume and period limits. Controls 9a4996aa75.
 
 - Check UP80 at 14037962cd and FC80 at 821e0a3b88 for pressure-complement. Verify the common column subspace including the last step, the rank lower with the changed measurement, compression positivity and the reflected square for singular weights.
 - Check OS80 at 8695ee4d1e and BE80 at 65d12ad80c for thermal-tails. Test the sign of each bridge inequality, odd lags, the exterior event test, net and both true conditional marginals. Finite controls 626f065645.

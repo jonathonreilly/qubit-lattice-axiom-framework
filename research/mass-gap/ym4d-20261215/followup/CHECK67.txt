@@ -1,0 +1,13 @@
+pass VA67 both conditional projections and failure without centering
+pass LT67 true duplicate step changes the cross term by prediction energy
+pass WA67 divergence identity uses the trace of the square
+pass LT67 substitution with both off-diagonal derivatives
+pass SH67 reversed temporal link needs its sign and adjoint
+pass HT67 paired long insertions leave a mixed quadratic term
+pass SH67 paired Green sources remove all pinned variations
+pass KL67 half-space identity retains the positive bottom curl
+pass KL67 window compensation and rotated precision lower bound
+pass HT67 dyadic paths are a tree and shifted seam counts obey the bound
+pass HT67 Gaussian information with nonsymmetric affine trial
+pass one shared Gaussian mode saturates the square-root power
+finite controls only

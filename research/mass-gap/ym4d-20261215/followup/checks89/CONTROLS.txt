@@ -1,0 +1,19 @@
+Python 3.12.8 numpy 2.4.1 nice 10
+array identity 2.22e-16  row drop 1.56750535  wall 0.68153991  time drop 1.24606671  omit time deficit 0.88596543
+Gaussian 40 r=0.032  A/r 1.09217681  derivative 1.07883514  target 1.10381079  KL/r^2 0.53203137  adjusted 0.53647948  omitted 0.81808690
+Gaussian 40 r=0.008  A/r 1.10126651  derivative 1.09858475  target 1.10381079  KL/r^2 0.54712671  adjusted 0.54826397  omitted 0.82573203
+Gaussian 40 r=0.002  A/r 1.10320134  derivative 1.10258273  target 1.10381079  KL/r^2 0.55072649  adjusted 0.55101246  omitted 0.82734983
+Gaussian 40 r=0.0005  A/r 1.10366016  derivative 1.10350895  target 1.10381079  KL/r^2 0.55161172  adjusted 0.55168332  omitted 0.82773254
+sphere 40 t=0.004  I/t^2 0.44383622 vs 0.45336537  loss/(2t) 0.55224762 vs 0.56749867  delta 0.05539279 vs 0.05583783  tilt -2.22e-16  omit norm /t^2 0.25777852
+sphere 40 t=0.001  I/t^2 0.45096848 vs 0.45336537  loss/(2t) 0.56362904 vs 0.56749867  delta 0.05572694 vs 0.05583783  tilt -2.22e-16  omit norm /t^2 0.25782360
+sphere 40 t=0.00025  I/t^2 0.45276524 vs 0.45336537  loss/(2t) 0.56652766 vs 0.56749867  delta 0.05581013 vs 0.05583783  tilt -2.22e-16  omit norm /t^2 0.25783519
+sphere 40 t=6.25e-05  I/t^2 0.45321529 vs 0.45336537  loss/(2t) 0.56725569 vs 0.56749867  delta 0.05583091 vs 0.05583783  tilt -2.22e-16  omit norm /t^2 0.25783811
+Gaussian 64 r=0.032  A/r 1.09217681  derivative 1.07883514  target 1.10381079  KL/r^2 0.53203137  adjusted 0.53647948  omitted 0.81808690
+Gaussian 64 r=0.008  A/r 1.10126651  derivative 1.09858475  target 1.10381079  KL/r^2 0.54712671  adjusted 0.54826397  omitted 0.82573203
+Gaussian 64 r=0.002  A/r 1.10320134  derivative 1.10258273  target 1.10381079  KL/r^2 0.55072649  adjusted 0.55101246  omitted 0.82734983
+Gaussian 64 r=0.0005  A/r 1.10366016  derivative 1.10350895  target 1.10381079  KL/r^2 0.55161172  adjusted 0.55168332  omitted 0.82773254
+sphere 64 t=0.004  I/t^2 0.44383622 vs 0.45336537  loss/(2t) 0.55224762 vs 0.56749867  delta 0.05539279 vs 0.05583783  tilt 2.22e-16  omit norm /t^2 0.25777852
+sphere 64 t=0.001  I/t^2 0.45096848 vs 0.45336537  loss/(2t) 0.56362904 vs 0.56749867  delta 0.05572694 vs 0.05583783  tilt 2.22e-16  omit norm /t^2 0.25782360
+sphere 64 t=0.00025  I/t^2 0.45276524 vs 0.45336537  loss/(2t) 0.56652766 vs 0.56749867  delta 0.05581013 vs 0.05583783  tilt 0  omit norm /t^2 0.25783520
+sphere 64 t=6.25e-05  I/t^2 0.45321528 vs 0.45336537  loss/(2t) 0.56725569 vs 0.56749867  delta 0.05583091 vs 0.05583783  tilt 0  omit norm /t^2 0.25783817
+finite controls passed

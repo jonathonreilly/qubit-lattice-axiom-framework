@@ -4,3 +4,4 @@ largest relative tangent error (replacement) 8.57e-10
 maximum Fisher and information derivative errors 2.38e-10
 transfer cases 60, maximum violation 5.61e-16
 reversing the pair likelihood changes log moment by up to 0.06295293
+opposite pairs, max initial error 0, integral error 2.22e-16

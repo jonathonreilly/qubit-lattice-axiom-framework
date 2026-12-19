@@ -1,4 +1,4 @@
-"""Finite checks for BC86, HM86, UC86 and MP86. No large-volume inference."""
+"""Finite checks for BC86, HM86, UC86, MP86 and OP86. No large-volume inference."""
 import itertools
 import math
 import os
@@ -192,6 +192,49 @@ def transfer():
     print(f"reversing the pair likelihood changes log moment by up to {wrong:.8f}")
 
 
+def opposite(order, points):
+    # One SU(2) variable per row. The transfer between adjacent marks
+    # is 1+k*x*y for scalar parts x,y. No spatial gauge projection.
+    theta = math.pi*np.arange(1, order+1)/(order+1)
+    x, y, z, w = [np.cos(theta).reshape([order if k == i else 1 for k in range(4)])
+                  for i in range(4)]
+    wt = 2*np.sin(theta)**2/(order+1)
+    weights = np.einsum("i,j,k,l->ijkl", wt, wt, wt, wt)
+    nodes, coeff = np.polynomial.legendre.leggauss(points)
+    errors = []
+    for k in (0.28, 0.56, 0.82):
+        l = k*k/4
+        norm = 1+(k/4)**4
+        pair = (1+l*x*z)**2/norm
+        clean = (1+k*x*y)*(1+k*y*z)*(1+k*z*w)*(1+k*w*x)/norm
+        q0 = np.sum(weights*clean*np.log(clean/(pair*(1+l*y*w)**2/norm)))
+        short = math.log1p((k/4)**2)
+        long = math.log(norm)
+        assert long <= q0 <= long+4*(short-long)
+        assert np.max(abs(np.einsum("ijkl,j,l->ik", clean, wt, wt)
+                          - pair[:, 0, :, 0])) < 1e-12
+
+        def gain(a):
+            # a=exp(-t), heat both X and Z. Y,W are exact.
+            def second(v):
+                return 0.25+(v*v-0.25)*a**8
+
+            def arm(v):
+                return 1+k*(y+w)*a**3*v+k*k*y*w*second(v)
+
+            heated = arm(x)*arm(z)/norm
+            joint_score = (k*(y+w)*a**3+2*k*k*y*w*a**8*x)/arm(x)
+            marginal_score = ((2*l*a**6*z+2*l*l*a**8*x*second(z))
+                              / (1+2*l*a**6*x*z+l*l*second(x)*second(z)))
+            return np.sum(weights*heated*(1-x*x)*(joint_score-marginal_score)**2)
+
+        diff = k*y/(1+k*x*y)-k*w/(1+k*x*w)
+        clean_ci = np.sum(weights*clean*(1-x*x)*diff**2)
+        integrated = sum(c*gain((1+b)/2)/((1+b)/2) for b, c in zip(nodes, coeff))
+        errors.append([abs(clean_ci-gain(1)), abs(q0-integrated)])
+    return np.max(errors, axis=0)
+
+
 if __name__ == "__main__":
     np.seterr(all="raise")
     low, high = sphere(64), sphere(112)
@@ -201,6 +244,10 @@ if __name__ == "__main__":
     print(f"largest relative tangent error (replacement) {np.max(abs(high[:, 1]-1)):.3g}")
     print(f"maximum Fisher and information derivative errors {np.max(high[:, 2:]):.3g}")
     transfer()
+    coarse = opposite(14, 24)
+    fine = opposite(20, 40)
+    assert max(coarse) < 1e-7 and max(fine) < 1e-10
+    print(f"opposite pairs, max initial error {fine[0]:.3g}, integral error {fine[1]:.3g}")
     print("python", sys.version.split()[0], "numpy", np.__version__,
           "nice", os.getpriority(os.PRIO_PROCESS, 0), "peak bytes", resident(),
           file=sys.stderr)

@@ -1,0 +1,4 @@
+numpy 2.4.1
+paths trials=9 max_error=2.2204e-16 jac_error=3.3395e-11 min_wrong=0.0058279 failed_crossing=detected
+bridges twisted_and_clean=27 max_error=1.2932e-12 min_loss=0.082193 min_wrong=0.033475
+checks passed

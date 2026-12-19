@@ -1,0 +1,12 @@
+SY77 monotone pairs 1764, integer slice identity and area bound OK
+LC77 binary q=0.00 added-tail=0.000000000 TV2 sum=0.090000000 chain=0.053199825
+LC77 binary q=0.17 added-tail=0.117835021 TV2 sum=0.117200000 chain=0.175978964
+LC77 binary q=0.50 added-tail=0.346573590 TV2 sum=0.170000000 chain=0.414314942
+OB77 Gaussian derivative error 8.17e-11, integral error 3.44e-11, dual=0.071314438 information=0.081209956
+OB77 pooled log excess 0.002470261, omitting signal cost fails
+PT77 posterior pair error 7.81e-18, tail=0.007664212, bound=0.247640138, missing denominator mass=1.013956850
+CA77 sign channel 25 comparisons, max error 2.22e-15
+CA77 normal surrogate sqrt(N)= 32 1.19491073 3.60927434 0.46423247
+CA77 normal surrogate sqrt(N)=128 1.19670671 3.72288875 0.45592737
+CA77 normal surrogate sqrt(N)=512 1.19681933 3.75072325 0.45391803
+CA77 target 1.19682684 3.75994241 0.45325470

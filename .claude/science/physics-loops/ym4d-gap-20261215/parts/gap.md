@@ -3,6 +3,10 @@ lease_until: 2026-12-19T18:36:02Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 88 handoff.** [Working proofs, controls and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources88.md) 1baed5ba19. On the ordinary OP86 Wilson circle at fixed $\beta>0$, with $\Lambda(r)=\log\log(e^e+r)$, CT88 and JP88 give $f(0)=j(0)\le C_\beta/\sqrt{d\Lambda(d)}$ and $f(h)-f(0)\le C_\beta h(1/\Lambda(d)+1/\sqrt{\Lambda(1/h)})$ for $0<h\le1$. The clean covariance has a uniform spatial square tail and its directional price in VA67 vanishes with the squared prediction. JP88 (1)–(2) control both ends together, even for bounded periods. Separately, under the stated two-slab inputs, GP88 and TZ88 give $T(t)=o(1)$ and $s_{\rm res}-r(t)=o(t^2)$ on the entire infinite plane, space first. All 13 named open issues remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
+
+**Next test.** On a fixed $[0,T]$ keep the sign of $A_0-A_1$ in WP88 (4). At each fixed positive precision both terms stay positive away from zero noise by (3). Try bounding their precision-averaged difference by a strict fraction of the remote gain plus a multiple of its time integral and a vanishing separation error. Use the negative squared variation with the same label in the handoff's derivative formula. Reopen the one-end heat calculation if the predictor reads the other end. Recheck the wall and terminal information costs before applying the square tail. WP88 (7) alone incurs exponential growth in inverse precision. Even success at each fixed duration would leave the physical exponent in OP86 (4) and the continuum obligations.
+
 **19 December 2026 UTC, round 88 selection.** [Search and reversal tests](../prior/round88.md). Target the whole-plane excess at fixed coupling by regularizing a hidden prediction while keeping its exact plane mean. Test a positive interval separately. The first test must respect the exterior inside the square, the second the order of spatial and period limits.
 
 **19 December 2026 UTC, round 87 handoff.** [Working proofs, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources87.md) ddd08a6757. BM87 gives $f(h/\beta)/\beta\le C(n^{-2}+(1+h)^2\sqrt n/\beta)$ on the OP86 circle when $1\le n\le\beta^{2/7}$ and $32(n+2)\le\min(s,d)$. Hence absolute loss up to $H/\beta$ vanishes along arbitrary joint $s,d,\beta\to\infty$ with $H=o(\min(s^2,d^2,\beta^{2/7}))$. On the entire infinite plane RW87 bounds the small-noise upper limit of $T(t)/\beta^2$ by $C\beta^{-4/7}$. LC87 proves local approximation including plane derivatives. A positive excess would require divergence of the clean covariance row for every forward exhaustion. All 13 open items remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
@@ -211,6 +215,14 @@ lease_until: 2026-12-19T18:36:02Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: WP88 given JP88, GP88 and OP86 -> noisy-period, weak observation on each fixed interval and a positive cost for either separate error
+- argued: JP88 given CT88, QR88, RF84 and BX88 -> noisy-period and endpoint-rate, both clean ends and the integrated posterior covariance square
+- argued: CT88 given QR88, BX88, TL84 and FL64 -> endpoint-rate, uniform spatial square tail and improved exact-pin bound
+- argued: QR88 given BX88, the finite flow in TZ88 and FL64 -> noisy-period, quantitative initial force increment on the ordinary circle
+- argued: BX88 given GP88 finite observation identities, FL64 and TL84 -> noisy-period and endpoint-rate, local predictions with the exact clean mean
+- argued: TZ88 given GP88, EX86, VL87, LC87, PL75, FL64 and two-slab (708), (733), (895) -> noisy-period, vanishing whole-plane excess and joint small-noise limit
+- argued: GP88 given the Wilson Gibbs rule and two-slab (708) -> noisy-period, exact conditional mean and full derivative approximation on the plane
 
 - argued: BM87 given PI87, XC70 and two-slab (895) -> noisy-period, growing heat interval on the circle and whole-plane absolute loss
 - argued: PI87 given RW87 §§2–4, H17.3, AN34 and OP86 -> noisy-period, positive-noise prediction in transported frames
@@ -504,6 +516,11 @@ lease_until: 2026-12-19T18:36:02Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check WP88 at f62b9b739c for noisy-period. Verify both entropy derivatives, the added channel contribution, the uniform order of the precision and heat integrals, and the single-vertex lower bound with both displays. Controls 43e616f4d9.
+- Check JP88 at ba06424444 and CT88 at f5eea75631 for endpoint-rate and noisy-period. Verify the short terminal, common precision record at two ends, regression with singular covariance, the one-step entropy price with the same actual middle label, and the covariance correction in the label derivative. Controls 43e616f4d9.
+- Check QR88 at 7f10b1ff34 and BX88 at a27a13782a for noisy-period and endpoint-rate. Rebuild the cut transition cancellation, derivative bounds, conditional single-link tilt and comparison of the two prediction losses before dropping the signed trace. Controls 317beab564.
+- Check GP88 at d2566917c0 and TZ88 at 7e1008a270 for noisy-period. Keep the same exterior in each square. Check the two Gaussian channels, the derivative at the moving observation, hidden conditional mean, strip rim, rejoined copies and infinite-plane order against two-slab 0b913bf9d5 (708), (733), (895). Controls 317beab564.
 
 - Check BM87 at 70010919f2 and PI87 at 6202d2880d for noisy-period. Rebuild the rotation identity with the Brownian driver, both spatial differences on the split walk, positivity at odd powers with actual transports and the infinite-law passage. Controls ddd4ad893d and 1f14ec91a9.
 - Check RW87 at ff8d2fb21a and LC87 at 1c97252096 for noisy-period. Verify the score incidence, cube and strip errors including scaled derivatives, reflected wall, odd terminal sum and the convex combinations preserving the exact hidden mean. Distinguish one row from an offset-averaged trace.

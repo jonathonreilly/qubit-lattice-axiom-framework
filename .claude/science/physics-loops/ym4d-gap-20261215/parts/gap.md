@@ -3,6 +3,12 @@ lease_until: 2026-12-19T03:42:34Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 68.** On the ordinary period $2B=4d$ Wilson circle put $J=\log(2\beta)$, $r=\min(s,B,\beta^{1/4}/J)$ and $M=\min(s,B,\beta^{1/4}/J^{3/4})$. For large sizes and coupling both the full $j(0)/\beta$ and $\delta=I(A;Y\mid X,Z)/(3s^3)$ lie between $c r^{-4} e^{-CB/r}$ and $C M^{-4}$. The actual weighted variance normalized by $\beta^2 N$ has the same upper, and $j(0)/\beta\le C M^{-2}\sqrt\delta$. In particular both pin quantities have order $B^{-4}$ for $B\le\min(s,\beta^{1/4}/J)$. [CU68](../../../../../research/mass-gap/ym4d-20261215/followup/current68.md) · [EP68](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint68.md) · [KS68](../../../../../research/mass-gap/ym4d-20261215/followup/step68.md)
+
+**Spectral consequence.** The heat drop per spatial site has a lower $c r_l^{-4}e^{-Cl/r_l}$ at even period $l$, using $r_l$ as above with $l$ for $B$. A bounded one-row reading has nonzero mass in a band at energies of order $J/\beta^{1/4}$ on every fixed-coupling local limit. At $m$ steps per unit with $m J/\beta^{1/4}\to0$ the specified dyadic reading has a gapless limiting spectral measure in the order of sizes first. No positive physical rate, unique vacuum or nontrivial total match follows. [SP68](../../../../../research/mass-gap/ym4d-20261215/followup/spectrum68.md) · [Handoff and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources68.md)
+
+**Next attack.** The shifted interpolation lost a factor exponential in area, and the two earlier lists still require a relative tail comparison. The second variation controls an unconditional norm on the growing local range. At fixed coupling compare the two actual first-step posterior scores before taking norms, keeping the change in distance to the remote pin. The Gaussian comparison with each posterior separately retains a common cost at arbitrarily late times. Reject a proposed rate argument if it accepts the fourth power in SP68 §4. One lead cycle completed. All arguments await independent checking.
+
 **19 December 2026 UTC, round 68 selection.** Start at 2e4aa19fc, main 8b11ae2bb. Spend one lead cycle on the long-period heat at fixed coupling. Test the possible residual by spatial ordering across several rows and by translating one of the two observations before comparison. Require a bound on the original Wilson law, retaining the cost per spatial volume. Test both on the lattice before any continuum use. A constant bound or a growth estimate only inside the local probe length will not decide the residual. Even its removal would still require an exponential rate and a nontrivial total match. One writer, OpenAI, no independent reader.
 
 **19 December 2026 UTC, round 67.** Put $J=\log(2\beta)$ and $r=\min(s,2B,\beta^{1/6}J^{-1/3})$ on the ordinary Wilson circle of period $2B=4d$. At large sizes and coupling, the full endpoint $j(0)/\beta$, the actual prediction-weighted variance divided by $\beta^2 N$, and the conditional information per link $\delta$ are each at most $C r^{-4}$. The bound $j(0)/\beta\le C(\delta^{7/10}+r^{-2}\sqrt\delta)$ retains the gain at longer periods. The paired Green functions remove the variation of the starting row. The one-sided calculation retains its spatial boundary term. [VA67](../../../../../research/mass-gap/ym4d-20261215/followup/variance67.md) · [SH67](../../../../../research/mass-gap/ym4d-20261215/followup/shell67.md) · [WA67](../../../../../research/mass-gap/ym4d-20261215/followup/ward67.md) · [KL67](../../../../../research/mass-gap/ym4d-20261215/followup/kernel67.md) · [LT67](../../../../../research/mass-gap/ym4d-20261215/followup/long67.md)
@@ -59,6 +65,14 @@ lease_until: 2026-12-19T03:42:34Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IN68 given H17.3, W10.6, VA67 and the two finite martingales -> endpoint-rate
+- argued: PR68 given IN68 and the weighted divergence identity -> endpoint-rate
+- argued: EP68 given PR68, SH67, WA67 and the duplicate step of LT67 -> endpoint-rate
+- argued: KS68 given EP68, PR68 and the chart estimate of KL67 -> endpoint-rate
+- argued: RW68 given IN68, PR68 and the paired sum of EP68 -> endpoint-rate and field matching
+- argued: CU68 given RW68, EP68, KS68 and positive Wilson transfer -> endpoint-rate
+- argued: SP68 given CU68, PA66, RW68 and local reflection positivity -> pressure-complement and field matching
 
 - argued: VA67 given FL64 and the two true conditionally independent arcs -> endpoint-rate
 - argued: SH67 given VA67, H17.3 and the reflected Wilson circle -> endpoint-rate
@@ -169,6 +183,12 @@ lease_until: 2026-12-19T03:42:34Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IN68 at 1cf32f135 and PR68 at 4d6b345d7 for endpoint-rate. Test the moving pin, two path martingales, full derivative bounds, commutator and color contraction including reverse occurrences.
+- Check EP68 at 1921866cf for endpoint-rate. Trace the bottom sign, derivatives on the pin, averaged Jacobian majorant and two choices of the direction through the three ranges of information.
+- Check KS68 at a935a1c74 for endpoint-rate. Reconstruct the time strip comparison on the actual plaquettes, the reassembly of edge paths and the precision on every starting row.
+- Check RW68 at efb02648a and CU68 at 5c23fc5ed for endpoint-rate. Test the fixed seams, Wilson law of one row, time interpolation, both end velocities, fourth moments and constants before long-time extrapolation.
+- Check SP68 at 87c418260 for pressure-complement and matching. Test both period choices, the mass at time zero, any extra invariant component and the scope of the scaling exclusion. Finite controls at 032332a1c do not verify these steps.
 
 - Check VA67 at a4cd7acb0 and LT67 at 5b385e3fe on the complete pin law. Recompute both conditional centers, the Jacobian with overlapping supports and the duplicate step at fixed arc.
 - Check SH67 at 374dd76e9 and WA67 at 2f0c35e7e for endpoint-rate. Test even-lag signs for varying spatial weights, the paired source at the pin, the clamped paths and derivatives through common prefixes.

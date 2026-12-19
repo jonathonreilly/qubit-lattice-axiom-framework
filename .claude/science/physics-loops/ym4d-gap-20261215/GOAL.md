@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-20T00:53:38Z
+lease_until: 2026-12-20T01:51:40Z
 
 ## Contract
 

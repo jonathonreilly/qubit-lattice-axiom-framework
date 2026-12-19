@@ -13,6 +13,8 @@ lease_until: 2026-12-19T23:18:00Z
 
 **The slowest signal.** [PE97a (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) bounds the whole log heat $G_B$ between $L_K/2$ and $8L_K$. At fixed side $L_K$ adds the alternating overlap cost and a one-row divergence on the interlaced period lists $2^kB$ and $3\cdot2^{k-1}B$. One list alone can miss an arbitrarily large multiplicity. The finite stopping rule can require periods exponential in the volume. [Replays](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD97A.txt) test the normalization, independence and omissions. Keep both log costs. A bound on their weighted sum after space first estimates the drop only.
 
+**Placement matters.** In the joint CB66 weak-coupling window [WM97a (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/wires97a.md) gives deterministic meshes of $O_\delta(s^3/d)$ prescribed forward links retaining all but $\delta s^3/d^3$ of the leading information. Independent bonds with the same individual chances have vanishing leading term. In the smaller window $d^8\log^4(2\beta)\epsilon_*\le1$, order $s^3/d$ links are necessary for any fixed positive fraction. [Exact replay](../../../../../research/mass-gap/ym4d-20261215/followup/wires97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WIRES97A.txt). Retire comparisons by density alone. The weak-coupling errors prevent extrapolation to fixed-coupling late times.
+
 ## Obligations
 
 - open: matched-edge -> [contract](../GOAL.md). At the intended calibration prove reflected approximation of unbounded generators by matched bounded-raw tests, nontriviality, totality and a positive physical rate on that same space.
@@ -25,8 +27,11 @@ lease_until: 2026-12-19T23:18:00Z
 - open: joint-heat -> matched-edge. For physical $aB\sim C_*\log(as)$ bound $L_K$ in PE97a (3) by $(as)^{\delta+o(1)}$ for some $\delta<1$ under the GA30 hypotheses. Start by testing the one-row posterior change in §5 and controlling the unweighted late sum before taking space first.
 - argued: PE97a for the full norm-normalized transfer and two separate period lists -> joint-heat
 
+- argued: WM97a given CB66, SI94, DT96, PC96 and TH96 on the stated joint windows -> noisy-period, limits of sparse sampling
+
 ## Requests
 
 - Challenge the order of the filter limits, all swap comparisons, and the distinction between a new diagonal completion and a vector in the old space. Audit the comparison's bin re-randomization and the signed cancellation before transferring any inference to Wilson.
 - Test the backward-time multiplier, alias sum, simultaneous cone and contact projection for SM97a.
 - Challenge the finite stopping rule, positivity of the two summands, diagonal control with increasing multiplicity, and normalization of the independent arc estimator in PE97a.
+- Verify the mesh fill multiplicities, compression denominator with hidden longitudinal noise, and the two distinct windows in WM97a. Test the fixed-coupling estimate for a full mesh together with the omitted conditional information.

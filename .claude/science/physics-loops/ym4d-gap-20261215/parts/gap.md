@@ -3,6 +3,8 @@ lease_until: 2026-12-19T06:58:53Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 73 selection.** Starting at f739e0495. Test the fixed-coupling residual of pressure-complement using the entropy of whole grids and the reflection joinings. Hold the order of limits of (721)–(722) fixed. Keep the rate, calibration, total match and vacuum obligations separate. [Search, premise and reversal record](../prior/round73.md). One integration writer, one lead cycle.
+
 **19 December 2026 UTC, round 72 handoff.** [Results, failed routes and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources72.md) through ffc32d3cc. One writer, one lead cycle. No large-$\beta$ exponential upper or nontrivial total continuum match. No independent verification. Next test $I(X;Y_i\mid Y_1,\ldots,Y_{i-1})$ in spatial strips of the two displaced ends in BP72 (2), keeping both times of $Y$. Separately test the signed response of sequential blocks and the true shifted pin release beyond the necessary length of RE71.
 
 **Ordinary lattice transfer.** [HC72](../../../../../research/mass-gap/ym4d-20261215/followup/cycles72.md) proves $0\le G_p\le 2G_p-G_{2p}\le Cpn^3(11/10)^{-p/2}$ for $G_p=\log\operatorname{Tr}(T_n/\|T_n\|)^p$, $0\le\beta\le21/50$, all even $n\ge4096$ and even $p\ge64$. The spectral ratio is at most $10/11$, with upper limit at most $(100/107)^2$ as $n$ grows. The exact FL64 pins satisfy $j(0)\le C\beta\sqrt B(11/10)^{-B/8}$ at even $B\ge136$, $p=2B$. [IR72](../../../../../research/mass-gap/ym4d-20261215/followup/response72.md) finds limiting absolute row sum three on typical fields at large $\beta$, and a signed expanding direction for any fixed number of simultaneous updates. This concerns the specified one-site kernels.

@@ -1,0 +1,9 @@
+RW87 exact mixed identities 1500 reversed boundary failures 374
+RW87 fold and integrated telescope through step 7 exact
+PI87 Gaussian score cases 42 max error < 2e-12, omitting boundary error > 1
+RV87 VL87 forward target  0.8500429 extrapolated  0.8500429
+RV87 VL87 reverse target  0.8500429 extrapolated  0.8500429
+RV87 VL87 cross   target  1.7000858 extrapolated  1.7000858
+RV87 VL87 div     target  0.8500429 extrapolated  0.8500429
+RV87 VL87 flow    target -4.2604439 extrapolated -4.2604439
+Omitting the Haar Jacobian gives error > 1 in this test

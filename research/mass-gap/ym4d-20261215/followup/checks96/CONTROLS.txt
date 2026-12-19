@@ -1,0 +1,7 @@
+IV n=192 tests=18 max_error=2.22e-15 wrong_sign=32.1155 min_sample=0.0178462
+MX/OU n=192 max_error=9.333e-12 wrong_product=3.87258 loss_ratios=1.724174,0.6641752,0.09452316,0.001195563
+IV n=384 tests=18 max_error=2.22e-15 wrong_sign=32.1155 min_sample=0.0178439
+MX/OU n=384 max_error=5.834e-13 wrong_product=3.87258 loss_ratios=1.724174,0.6641752,0.09452316,0.001195563
+high_precision_grid_difference=2.1684e-19
+JO rings=12 max_error=8.285e-15 min_slack=3.05567e-07 wrong_conditioning_excess=0.69314718
+checks passed

@@ -3,6 +3,8 @@ lease_until: 2026-12-19T18:36:02Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 88 selection.** [Search and reversal tests](../prior/round88.md). Target the whole-plane excess at fixed coupling by regularizing a hidden prediction while keeping its exact plane mean. Test a positive interval separately. The first test must respect the exterior inside the square, the second the order of spatial and period limits.
+
 **19 December 2026 UTC, round 87 handoff.** [Working proofs, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources87.md) ddd08a6757. BM87 gives $f(h/\beta)/\beta\le C(n^{-2}+(1+h)^2\sqrt n/\beta)$ on the OP86 circle when $1\le n\le\beta^{2/7}$ and $32(n+2)\le\min(s,d)$. Hence absolute loss up to $H/\beta$ vanishes along arbitrary joint $s,d,\beta\to\infty$ with $H=o(\min(s^2,d^2,\beta^{2/7}))$. On the entire infinite plane RW87 bounds the small-noise upper limit of $T(t)/\beta^2$ by $C\beta^{-4/7}$. LC87 proves local approximation including plane derivatives. A positive excess would require divergence of the clean covariance row for every forward exhaustion. All 13 open items remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
 
 **Next test.** At each fixed coupling estimate the projection difference of the errors in BM87 (6) given $(U,V,Y,W)$ and $(U,V)$ before taking absolute values. For LC87 (1) try just one sequence of hidden boxes with bounded second moment of the covariance row, keeping the actual exterior inside the square. BC86 controls the square after averaging that exterior. Keep the same-label test in UC86 open. Small-noise vanishing alone leaves the rest of OP86 (3) and all physical-rate and matching work.

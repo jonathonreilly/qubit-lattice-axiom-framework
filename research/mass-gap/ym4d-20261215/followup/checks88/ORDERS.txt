@@ -1,0 +1,8 @@
+CT88 exact noncommuting singular regression, strict slack 1449062123/7761663000
+JP88 grids 64 and 80, joint heat loss derivative 0.387763650, errors < 1e-8
+omitting either covariance term gives error > 0.01
+WP88 normalized information 0.001923191, gain 0.001887262
+display score gains 0.032915685 and 0.031365390
+time and precision derivative errors < 1e-8
+omitting channel differentiation gives errors > 1e-4
+finite algebra and floating controls only

@@ -1,0 +1,3 @@
+subgraphs=512 increment_comparisons=9216 max_exceptions=6
+center_rank_tie=3 nullity_difference=1 joining_trace_change=0.75
+checks passed

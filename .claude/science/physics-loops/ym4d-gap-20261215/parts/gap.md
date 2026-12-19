@@ -3,6 +3,10 @@ lease_until: 2026-12-19T08:39:25Z
 
 ## State of attack
 
+**Round 75, relative tails.** [PR75](../../../../../research/mass-gap/ym4d-20261215/followup/predict75.md) at 9f2555b1f3 bounds the actual force gain by $C\beta^2t$ when $\beta t\le c$ and the information about one missing triple from the entire remaining hidden list by $C_\beta(1-p)$ at reveal probability $p$. [SM75](../../../../../research/mass-gap/ym4d-20261215/followup/sparse75.md) at 13b8bd64b7 gives spatial decay with a known surrounding region. [IM75](../../../../../research/mass-gap/ym4d-20261215/followup/mask75.md) at f4adb82e77 proves relative tail triviality for independent erasures of the true plane with square-summable probabilities. Additional search in the lane and pinned two-slab text for dual total correlation, missing sets, sparse masks, conditional prediction and binding information. No conclusion at fixed positive missing density. Test a split that charges only interactions between far groups after removing the local pair cost in IM75 §4.
+
+**Round 75, continuation.** [DP75](../../../../../research/mass-gap/ym4d-20261215/followup/display75.md) at f8596fcf73 estimates the noisy CI62 integrand itself at each small time under the actual doubled law. [RS75](../../../../../research/mass-gap/ym4d-20261215/followup/restart75.md) at de839eb348 tests CP75 (4) with a smooth positive gauge-invariant transfer. The clean moment difference per link vanishes while the noisy one remains positive. Its loss of order $t^2$ in the indicated family uses a nonlocal choice of the whole pattern. The Wilson estimate would need more than the likelihood moments. Next check the score and ratio signs, mask entropy order, three trace powers and a failed restart on finite controls.
+
 **Round 75, small noise.** [NS75 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/noise75.md) at 8fc75d5ab4 gives a uniform likelihood moment before and after projection. [PL75 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/plane75.md) at 95b4aa2bd4 gives a quadratic bound on the residual information lost to independent thinning of the original plane. [CP75 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/period75.md) at fa73192a61 controls both pressure integrals on an initial interval and gives the exact noisy trace difference needed to repeat its cyclic estimate. In particular neither the original clean spectrum nor a finite removal argument has yet justified adding only quadratic errors. Seek a uniform test for the noisy spectrum and try a local cut through the missing links in (1072). Searched the pinned two-slab draft and the followups for inverse noise, channels before erasure, Blackwell comparison, seam interpolation and coupling. A disclosed flag correlated with a missing input would not be the required independent mask. Test a positive finite table with an uncertain common label. Keep the large-coupling exponential bound open.
 
 **19 December 2026 UTC, round 75 selection.** [Search, competing tests and scope](../prior/round75.md). Test the zero residual and the pressure rate at fixed coupling on the true plane with independent erasures or heat, including the likelihood on the paired circle. Compare the jointly observed row and its neighbors before projecting to a remote prediction. A one-site estimate with a constant exponential in the number of erased links or an additive error of residual size would fail. Retain the signed exterior alternative below.
@@ -143,6 +147,12 @@ lease_until: 2026-12-19T08:39:25Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IM75 given PR75 and two-slab (1070) for the time comparison -> pressure-complement, independent sparse masks
+- argued: SM75 given PR75 and PL75 -> pressure-complement, known region with a growing group of holes
+- argued: DP75 given CP75 and the double centering of PR75 -> noisy-period, pointwise ordinary posterior bound
+- argued: PR75 given PL75 and two-slab (708), (733), (895), (1070) as indicated -> pressure-complement, force and one missing site
+- argued: RS75 given CP75 and FR62 for (1) -> noisy-period, limitation of the clean spectral substitution
 
 - argued: CP75 given FR62, CI62 and NS75 -> noisy-period and pressure-complement, two small-noise integrals and the moment after smoothing
 - argued: PL75 given NS75 and for the tail identities two-slab (708), (723), (895), (1073) -> pressure-complement, prediction after independent thinning of the original plane
@@ -320,6 +330,10 @@ lease_until: 2026-12-19T08:39:25Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IM75 at f4adb82e77 and SM75 at 13b8bd64b7 for pressure-complement. Rebuild the mask conditioning on every prefix, the entropy derivative before Fatou, full-field measurability and finite changes. Verify the number of available translates through a hole-free rim and the exponential factor.
+- Check PR75 at 9f2555b1f3 and DP75 at f8596fcf73 for noisy-period and pressure-complement. Verify the independent halves given the entire clean plane, the noised-cube predictor with its own site removed, the score change under an entropy tilt and the use of the two different posteriors. Test (6) of PR75 for a joint replacement.
+- Check RS75 at de839eb348 for noisy-period. Verify the order of limits, positivity, moment constants uniform in loop length, small Hilbert–Schmidt errors relative to both cyclic traces, and the scope of the counterexample.
 
 - Check NS75 at 8fc75d5ab4 and PL75 at 95b4aa2bd4 for pressure-complement. Test the one-link moment at large coupling, the exponent characteristic for noninteger powers, cancellation of both endpoint entropies in the open strip, the sign of its mass bound and every order of conditioning and averaging in (3)–(5). Distinguish marked erasure from hidden replacement.
 - Check CP75 at fa73192a61 for noisy-period and pressure-complement. Verify the $3B$ period, four pins versus two, the factor $k$ in Hölder, positivity of the cyclic integrals and data processing at the restart. Challenge any substitution of a clean spectrum at positive noise.

@@ -1,0 +1,7 @@
+distance 1, log ratio 8.0003e-02, rare probability 1.2857e-150
+distance 2, log ratio 7.8750e-04, rare probability 7.8168e-151
+distance 3, log ratio 7.7544e-06, rare probability 1.2794e-150
+distance 4, log ratio 7.6356e-08, rare probability 7.8164e-151
+distance 5, log ratio 7.5186e-10, rare probability 1.2794e-150
+distance 6, log ratio 7.4034e-12, rare probability 7.8164e-151
+all 18 normalizer checks passed, changing the center label breaks the bound

@@ -3,6 +3,12 @@ lease_until: 2026-12-19T05:25:21Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 71 handoff.** [Handoff and failed routes](../../../../../research/mass-gap/ym4d-20261215/followup/sources71.md) · [Pin and path tests](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK71.txt) · [Face tests](../../../../../research/mass-gap/ym4d-20261215/followup/FACE71.txt). Results through 0a99f9e01. No positive exponential upper at fixed large coupling or nontrivial total match. Next split each of the two records along the same spatial cut, omitting the overlap. Test whether their shared information is of smaller order than the separating wall as the aspect shrinks. Retain the heat decrease and relative release on lengths growing faster than the new $L$ as separate routes. One writer, one lead cycle complete, checks requested below.
+
+**Fixed coupling.** [BX71](../../../../../research/mass-gap/ym4d-20261215/followup/box71.md) proves $H(W)=h_4 V+\sum_i h_i A_i+o(A)$ for closed boxes by restoring one set of face identifications at a time. In two-slab (913) this fixes $e(D)$ at subarea order. Total face correlation has leading term $\sum_i s_i A_i$, as does information with a distant shell at bounded aspect and enlargement. [MC71](../../../../../research/mass-gap/ym4d-20261215/followup/cuts71.md) gives $o(A)$ conditional information at finite cuts. At equal residual $s$, every limiting information per site for a pair of cubes at temporal aspect $t>0$ is decreasing in the weak sense, convex and between $\max(0,s(1-3t))$ and $s$. This permits positive $s$.
+
+**Large coupling.** Use the round 70 pins, $J=\log(2\sqrt\beta)$, $M=\beta^{3/8}/J^{A_1}$, $L=\beta^{17/36}/J^{A_2}$ with sufficiently large powers and $m=\min(s,d,M)$, now $s$ the spatial side. [UF71](../../../../../research/mass-gap/ym4d-20261215/followup/upper71.md) and [VI71](../../../../../research/mass-gap/ym4d-20261215/followup/price71.md) give $j(0)/\beta\le C\min(m^{-4},m^{-2}\sqrt\delta)$, with the fourth power attained for $s\ge d$, $d\le C_0 M$. [RE71](../../../../../research/mass-gap/ym4d-20261215/followup/rate71.md) extends the round 70 lower envelopes and necessary $L\gamma_\beta\to0$ to this $L$. [GX71](../../../../../research/mass-gap/ym4d-20261215/followup/gibbs71.md) extends the gapless magnetic sector to these inverse spacings in stationary laws on the earlier reflection and matching inputs. Neither conclusion covers longer physical scales.
+
 **19 December 2026 UTC, round 71 selection.** Starting from a67db2f40, rules at 8b11ae2bb. Try to prove an actual rate with no growing volume constant. First test the shifted block on the two separate scales and the fixed mesh residual against separation by a closed boundary. Compare a second mechanism, local harmonic propagation on the original links, with OD57's absolute influence matrix. Require a bound for arbitrary large spatial sides at the same coupling, with every representation and every holonomy accounted for. A restricted coupling interval must say where and why it ends. Only an estimate along the refining trajectory with a surviving field, total matching and simple vacuum can give the contract. One lead cycle and one integration writer, independent checks open.
 
 **19 December 2026 UTC, round 70 handoff.** The hardest open estimate remains a positive exponential rate in $B$ at fixed coupling for the actual endpoint, with a nonvanishing physical rate on a nontrivial total match. Next compare the sum of $M_F(h)-M_F(h+1)$ for $d\le h<2d$ in MV70 with a shorter interval on the same circle, using the conditional law of row $h$ and the local inverse PH70 (5). Keep the cost of its support and degree. The previous absolute estimate permits a fourth power. A uniform contraction across all shifted starts would require a block length growing faster than the $L$ below. The infinite spatial past still obstructs the pressure residual argument. One lead cycle complete. [Handoff and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources70.md) · [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK70.txt) at db8a7abde. Checks requested below, no independent verification.
@@ -83,6 +89,17 @@ lease_until: 2026-12-19T05:25:21Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BX71 (1)–(3) given the finite Wilson Gibbs rule and bulk entropy -> pressure-complement, closed-box entropy
+- argued: BX71 (4)–(5) given two-slab (824), (913)–(916) at 06bd3e33e -> pressure-complement, residual allocation
+- argued: MC71 given BX71 -> pressure-complement, conditional information and limiting aspect profiles
+- argued: BR71 given IM69 and FP69 -> endpoint-rate, projected inner shells
+- argued: UF71 given BR71, SF40, CW40, H37, IM69 and RT70 -> endpoint-rate, two-sided force
+- argued: VI71 given UF71, BR71, VP69, WA67 and EP68 -> endpoint-rate, integrated variance and information
+- argued: PC71 given PL70, OS40, AT43 and CS43 -> endpoint-rate and matching, magnetic path change
+- argued: PS71 given PC71, MV40, SF40, SP40, CW40, CR41 and RT70 -> endpoint-rate and matching, phase pairing
+- argued: GX71 given PS71, PC71, FK36, XC70 and MF70 with its simplicity inputs -> matched-edge, excluded calibrations
+- argued: RE71 given PS71, RT70, MV70, PA66, OS40 and VI71 -> endpoint-rate and pressure-complement, necessary length
 
 - argued: PH70 given CU52 and two-slab (703)–(708) at 65a58dd12 -> matched-edge, physical cutoff sector
 - argued: PL70 given SR40, CW40, SF40 and their centered singleton and time-odd estimates -> endpoint-rate and matching
@@ -215,6 +232,12 @@ lease_until: 2026-12-19T05:25:21Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check BX71 at a52908937 with the negative controls at 12f5d8216 for pressure-complement. Test link multiplicities at intersections, self-adjointness at each intermediate join and the sign of both entropy comparisons. Reconcile the two face counts with (913)–(916) at 06bd3e33e. Check MC71 at 0a99f9e01 for finite conditioning, midpoint spacings and limiting slope.
+- Check BR71 at 7ef0bfba8 and UF71 at 7a3eaefbe for endpoint-rate. Verify the bottom image bound with height, the clamped seam count, inverse letters, the two-path exterior contractions and the absolute constant across the radius transition.
+- Check VI71 at 71567b8a8 for endpoint-rate. Test the forward representative, strip restriction on starting derivatives, clipped column sums, tiny-information choice and the version with the nearer pin moved used in RE71.
+- Check PC71 at 495a64f76 and PS71 at 52abbaba1 for endpoint-rate and matching. Verify the mixed derivative product, tangential phase counts at the join, omitted-shell derivative, three borderline powers and fixed enlargement before the coupling limit.
+- Check GX71 at edfc7a503 for matched-edge. Test the overlapping-path Gram on arbitrary stationary phases, endpoint rails at bond reflection, moment interpolation and the inherited buffered Gram limits. Check RE71 at 00a599100 for endpoint-rate and pressure-complement, especially the amplified first moment, secant margins and separate shifted block bounds.
 
 - Check PH70 at b0a46b8a2 for matched-edge. Verify the common-cut argument with two-slab (703)–(708) at 65a58dd12, polynomial inversion with moving exterior, cancellation of the first temporal gauges and absence of a physical null sector.
 - Check PL70 at 616609bed and RT70 at a42aaf078 for endpoint-rate and pressure-complement. Test the three-plane convolution before the third integration, the reflected join in every suffix bound, the angular layer error, the log margin, the multiplied electric source and the order of the two large constants.

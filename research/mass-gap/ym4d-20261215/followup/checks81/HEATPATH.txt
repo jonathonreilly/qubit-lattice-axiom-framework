@@ -1,0 +1,11 @@
+FP81 one moment 1.2930826469 joint moment 2
+TC81 exact exponent and time-uniform parameter pairs 1600
+Zonal heat errors at t=0.5 for weight, conditional mean, second moment
+lambda 1 start 0 steps 32 6.466e-05 5.811e-05 1.261e-05
+lambda 1 start 0 steps 256 1.011e-06 9.085e-07 1.970e-07
+lambda 0.5 start 0 steps 32 3.064e-05 5.811e-05 1.261e-05
+lambda 0.5 start 0 steps 256 4.791e-07 9.085e-07 1.970e-07
+lambda -0.5 start 0 steps 32 2.757e-05 5.811e-05 1.261e-05
+lambda -0.5 start 0 steps 256 4.311e-07 9.085e-07 1.970e-07
+lambda 0.5 start 0.25 steps 32 1.035e-06
+lambda 0.5 start 0.25 steps 256 1.617e-08

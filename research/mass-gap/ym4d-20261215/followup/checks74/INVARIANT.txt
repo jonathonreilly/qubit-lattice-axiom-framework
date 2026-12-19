@@ -1,0 +1,8 @@
+normal and tangent choices 12
+normal integrals 14 max scaled error 5.65e-14
+patch 3 v/a^2 0.00654058 c/v 0.34111015 loss/a 0.01292856
+patch 6 v/a^2 0.01043631 c/v 0.47726079 loss/a 0.03273283
+patch 12 v/a^2 0.01270487 c/v 0.62895819 loss/a 0.05656846
+patch 24 v/a^2 0.01372117 c/v 0.76366436 loss/a 0.07782725
+four noiseless readings, conditional bits 4 mean variation 0.9375
+four noiseless readings, conditional bits 1 mean variation 0.5

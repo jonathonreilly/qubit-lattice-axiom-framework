@@ -64,7 +64,7 @@ Take $b=1$. The extra terms in $\mathcal B$ cost at most $C s^3 u\log(2\beta)/L$
 
 There are $3s^2u$ spatial wrap links. In each time row take the wrap link on axis $i$ through the origin as $G_{it}$, and put $G_i=G_{i0}$. On that axis the other links are tree identities. Use $H_0=h_0\cdots h_{u-1}$ in place of $h_{u-1}$, leaving the preceding roots Haar. This gives four initial seed variables $G_1,G_2,G_3,H_0$ with unweighted product Haar.
 
-In $b$ take the following normalized kernels, conditional on the roots and the indicated earlier variables. A kernel at $y$ with scale $a$ has density proportional to $\exp[-\beta|w-y|^2/a^2]$ against Haar, with integral before normalization at most $C a^3\beta^{-3/2}$ by radial integration.
+In $b$ first normalize the four-seed density below jointly against product Haar on $(G_1,G_2,G_3,H_0)$. Then use the following normalized wrap kernels, conditional on the roots and the indicated earlier variables. A kernel at $y$ with scale $a$ has density proportional to $\exp[-\beta|w-y|^2/a^2]$ against Haar, with integral before normalization at most $C a^3\beta^{-3/2}$ by radial integration.
 
 * For each $t=1,\ldots,u-1$, use scale $s$ at $h_{t-1}^{-1}G_{i,t-1}h_{t-1}$ for $G_{it}$.
 * For each nonaxis wrap in direction $i$ at $t$, use scale $s^2$ at $G_{it}$.
@@ -85,9 +85,9 @@ $$
 $$
 for $u<L$. For $u\ge L$ the missing seed term costs at most $C\log(2\beta)$, absorbed by $u\,e(s,\beta)$. This establishes the upper comparison. In particular the scale growing with $u$ was used only for **one** integral.
 
-For the lower comparison change frames by constant spatial rotations in successive time rows to put all root links except the last equal to identity and the last equal to $H_0$. This is Haar preserving with the preceding roots retained. The spatial tree identities are preserved.
+For the lower comparison change frames by constant spatial rotations in successive time rows to put all root links except the last equal to identity and the last equal to $H_0$. This is Haar preserving with the preceding roots retained. The spatial tree identities are preserved. In both cases put $h=\beta^{-1/2}\le s^{-3/2}$.
 
-* When $u<L$ restrict the four seeds in the positive hemisphere to radius $c s^{-3/2}$ in imaginary coordinates and cross magnitudes at most $\beta^{-1/2}$. This has mass at least $c'\beta^{-3}(1+\log\beta)$. Indeed set $h=\beta^{-1/2}$. In the cylinder proof of H17.4 integrate the first radius from $2\sqrt h$ to $c s^{-3/2}$, the other axial components up to $r/2$ in absolute value and perpendicular radii up to $h/(4r)$. The integral dominates $c'h^6\int dr/r$ and $1/4-3/14>0$. Restrict every other wrap to radius $h$ about $G_i$ in these rotated frames.
+* When $u<L$ restrict the four seeds in the positive hemisphere to radius $c s^{-3/2}$ in imaginary coordinates and cross magnitudes at most $\beta^{-1/2}$. This has mass at least $c'\beta^{-3}(1+\log\beta)$. In the cylinder proof of H17.4 integrate the first radius from $2\sqrt h$ to $c s^{-3/2}$, the other axial components up to $r/2$ in absolute value and perpendicular radii up to $h/(4r)$. The integral dominates $c'h^6\int dr/r$ and $1/4-3/14>0$. Restrict every other wrap to radius $h$ about $G_i$ in these rotated frames.
 * When $u\ge L$ restrict $H_0$ and every wrap to radius $h$ at identity. The extra log cost over the specified benchmark is $O(\log(2\beta))$.
 
 Use the same penalized identity trial on the internal coordinates as in §2. The comparison field with identity interior, constant wraps and one root holonomy has only commutators on seam intersections. They have chord $O(h)$. Each crossing face has bounded mean action because the additional restricted deviations have chord $\le h$ and every incident internal deviation is penalized. For internal mixed faces the last root adds at most $C s^{-3/2}\sqrt s=C/s$ in second norm of the scaled linearization error, by the variance estimate. All other trial estimates hold as before. In the first case the log mass contribution is at least

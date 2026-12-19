@@ -43,7 +43,7 @@ $$
 $$
 and the backward half has $+O_{u-1}^*F_{u-1}$ in place of $-F_0$. Extend by zero across cuts. For the temporal signs see [PN65 §2](pin65.md). For a spatial face the derivative in each left multiplication direction pairs with minus the scaled imaginary part transported by the preceding factors, with the oriented incidence sign and the half weight. In the gauged box the short prefixes differ from identity by $O(l/\sqrt\beta)$ in every fixed moment. Use WT85 §1 for the linearizations and H17.3 for the unexpanded derivatives. Links touching a crossing face have fraction $O(1/l)$ and bounded second moment. Tree links also carry scores. The frame change is made **after** differentiating.
 
-For $k=d,2d$ take as displays $X,X_k$ for a forward prediction, or $X,X_{u-k}$ for a backward one. Enlarge them by $H$. Under the reference the extra spatial data are exactly the specified internal $x$ rows, equivalently $q$ rows by invertibility of $\Pi R$ there. Write $R_{+k}=O_0\cdots O_{k-1}$, $R_{-k}=(O_{u-k}\cdots O_{u-1})^*$. The reference prediction of the half score on a transverse mode is
+For $k=d,2d$ take as displays $X,X_k$ for a forward prediction, or $X,X_{u-k}$ for a backward one. Enlarge them by $H$. In this enlarged experiment take the specified internal $x$ rows as Euclidean coordinates under both laws, equivalently $q$ rows by invertibility of $\Pi R$ there. With $H$ they carry exactly the raw displayed information plus $H$ under the true law by the principal chart. The Gaussian coordinates can exceed that chart, so do not exponentiate them before conditioning under the reference (compare PN65 §2). Write $R_{+k}=O_0\cdots O_{k-1}$, $R_{-k}=(O_{u-k}\cdots O_{u-1})^*$. The reference prediction of the half score on a transverse mode is
 $$
  L_{\pm k}=-(\lambda/2+1-a_k)q_0+b_k R_{\pm k}q_{\pm k}            \tag{4}
 $$
@@ -61,9 +61,9 @@ We show visibility without revealing $H$. We allow the first displayed row to be
 $$
  U_e X_e^{-1}=1+\eta_e/\sqrt\beta+o_{L^a}(\beta^{-1/2})
 $$
-in every fixed finite moment, where $\eta_e$ are independent isotropic imaginary Gaussians of fixed covariance $\sigma^2 I$ independent of the experiment. The clean case has $\sigma=0$. Work in the **original** tree frames for the proof, rotating the noises there too. The Gaussian coupling can be taken independently of the noises.
+in every fixed finite moment uniformly over links, where $\eta_e$ are independent isotropic imaginary Gaussians of fixed covariance $\sigma^2 I$ independent of the experiment. The clean case has $\sigma=0$. Work in the **original** tree frames for the proof, rotating the noises there too. The Gaussian coupling can be taken independently of the noises.
 
-For each output tail $z$, take the $12$ spatial faces in a translated cube of side $R$ (one orientation, one face per site). In each displayed row take the imaginary parts multiplied by $\sqrt\beta$ and transport to $z$ by short spatial paths in that row. Denote these three-vectors by $m_{t,z}(v)$ for the face based at $z+v$. Use the matrix
+For each output tail $z$, take the spatial faces oriented in directions $1,2$ in a translated cube of side $R$ (one orientation, one face per site). In each displayed row take the imaginary parts multiplied by $\sqrt\beta$ and transport to $z$ by short spatial paths in that row. Denote these three-vectors by $m_{t,z}(v)$ for the face based at $z+v$. Use the matrix
 $$
   B_{k,z}=\frac1{c_k R^3}\sum_{v\in\{0,\ldots,R-1\}^3}
            m_{0,z}(v)\,m_{k,z}(v)^*,\qquad

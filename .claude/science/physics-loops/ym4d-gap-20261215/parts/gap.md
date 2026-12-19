@@ -68,6 +68,13 @@ lease_until: 2026-12-19T04:15:50Z
 
 ## Obligations
 
+- argued: IM69 given H17.3, SR40, CT34 §6, H37 and PR68 -> endpoint-rate
+- argued: FP69 given IM69, the reversed pairing of H37 and EP68 -> endpoint-rate
+- argued: VP69 given FP69, IM69, WA67, EP68 and PA66 -> endpoint-rate and pressure-complement
+- argued: MP69 given the local estimates of IM69, FP69, VP69 and the time-odd sum of SH67 -> endpoint-rate and field matching
+- argued: SH69 given MP69, PA66, CU68, H37 and positive Wilson transfer -> endpoint-rate, pressure-complement and field matching
+- argued: TS69 given TW66 and the two actual first-step posterior laws -> endpoint-rate, obstruction to uniform pinwise comparison only
+
 - argued: IN68 given H17.3, W10.6, VA67 and the two finite martingales -> endpoint-rate
 - argued: PR68 given IN68 and the weighted divergence identity -> endpoint-rate
 - argued: EP68 given PR68, SH67, WA67 and the duplicate step of LT67 -> endpoint-rate
@@ -185,6 +192,12 @@ lease_until: 2026-12-19T04:15:50Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IM69 at 3673d6bb4 and FP69 at 39c704605 for endpoint-rate. Verify the clamped frames on both kinds of faces, signed swaps in individually centered frames, and each use of a divergence across the pin.
+- Check VP69 at 0e3f27e14 for endpoint-rate. Reconstruct the mixed derivative with a fixed contracting generator, then the simultaneous clipped translations and the two choices at small information.
+- Check MP69 at dc01da082 for endpoint-rate and matching. Check the two reflected descents, temporal indexing, the signed path derivative, the absolute error after scaling by the length and the order of constants.
+- Check SH69 at b7b3f4623 for endpoint-rate, pressure-complement and matching. Check the parity restriction, the nonzero shifted pairing, all active links, the secant with a large fixed lag and the scope of the gapless spectral limit.
+- Check TS69 at 8727b8857 against a pointwise posterior comparison for endpoint-rate. Test both directions of the boundary twist, midpoint gauge orbit, the changed long law in the Fisher estimate, and the barrier in growing volume. The finite calculations at d0cbc861f do not verify the uniform results.
 
 - Check IN68 at 1cf32f135 and PR68 at 4d6b345d7 for endpoint-rate. Test the moving pin, two path martingales, full derivative bounds, commutator and color contraction including reverse occurrences.
 - Check EP68 at 1921866cf for endpoint-rate. Trace the bottom sign, derivatives on the pin, averaged Jacobian majorant and two choices of the direction through the three ranges of information.

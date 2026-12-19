@@ -3,6 +3,12 @@ lease_until: 2026-12-19T07:47:41Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 74 handoff.** [Results, sources, controls and reversals](../../../../../research/mass-gap/ym4d-20261215/followup/sources74.md) through 606299a6eb. One integration writer. No positive physical rate, nontrivial total match, proof of vacuum uniqueness or independent review. The 13 open obligations remain open.
+
+**Fixed aspect.** [DM74 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/domain74.md) at 8dcff452c1 identifies the limiting conditional predictions of invariant magnetic plane functions given the full raw exterior of a rectangle. Use precisely DM74 (1) with shortest period divided by $m$ tending to infinity or the indicated stationary Gibbs laws. [CH74](../../../../../research/mass-gap/ym4d-20261215/followup/channel74.md) at 4f20b40642, [controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks74/CHANNEL.txt) at a600742c24. In a unit-width box the sharp large-$T$ exponent for the mean absolute conditional covariance is $\pi\sqrt2$ after that limit. For one length function the full covariance still has order $T^{-8}$. [SH74 (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/shell74.md) at 606299a6eb finds a positive multiple of that order in the signed product of the changes of exterior predictions over a single interval of widths $[\epsilon T,2\epsilon T]$ for small fixed $\epsilon>0$. The magnetic range is already excluded as a gap calibration. These statements do not take time large first at fixed coupling.
+
+**Next test.** Use two independent interiors at a common exterior for each of two nested boxes on the true fixed-cutoff law. Difference their cross expectations before taking absolute values. Compare successive widths around the separation, with the endpoint buffers included. Keep the last exterior covariance. Test the signed sum at unbounded times and sides and with the actual WT74 visible weights. The error in those weights is exponentially small with the stated growing range. This does not estimate their contribution. IB74 obstructs absolute influence comparisons. SP74 (6)–(8) and LT74 (6) obstruct a product of densities in the respective windows, leaving the full eventual comparison open.
+
 **Round 74, fixed aspect.** [BF74](../../../../../research/mass-gap/ym4d-20261215/followup/buffer74.md) at 81c5b5029 needs much larger width than separation. Search for an exterior Gaussian or Maxwell projection, compactly supported curl and interior Dirichlet comparison in the lane. Compare [WG65](../../../../../research/mass-gap/ym4d-20261215/followup/window65.md) and [MF70 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/field70.md). At fixed aspect the exterior might predict part of the signal. Test a compactly supported variation in the interior using PS71, then approximate the complementary signal by readings on paths lying entirely in the exterior. Evaluate the surviving conditional covariance on a rectangular box, including a long box after the large coupling limit. Track every normalization and keep this order distinct from the endpoint rate.
 
 **Round 74, separated layers.** [IB74](../../../../../research/mass-gap/ym4d-20261215/followup/invariant74.md) at b77d38baf and 8d889da3f overcomes the gauge objection and yields an area lower even given the outside. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks74/INVARIANT.txt) at d0411179f. Compare [WG65 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/window65.md) on whole arrays, [PS71 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/phase71.md) for the local adjunctions, [RT70 §1](../../../../../research/mass-gap/ym4d-20261215/followup/rate70.md) for the precise planes and [GX71 §3](../../../../../research/mass-gap/ym4d-20261215/followup/gibbs71.md) for stationary states. Test a growing **empty** separation between the layers. A simple conditional application of the unconditional Gaussian law is invalid. Track every transfer of a derivative onto a test of the exterior. Seek an information lower in the number of separated patches, including at the longest magnetic scales tested so far.
@@ -133,6 +139,18 @@ lease_until: 2026-12-19T07:47:41Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SH74 given DM74 and CH74 -> endpoint-rate and matched-edge, signed prediction differences across nested widths
+- argued: CH74 given DM74 (2) and GX71 §3 -> matched-edge, interior conditional rate and exterior tail in the magnetic limit
+- argued: DM74 given IM69 §2, PC71, PS71, GX71, MF70 and BF74 §2 -> matched-edge, prediction given all exterior links at fixed aspect
+- argued: BF74 given RT70 (4), PS71, GX71, MF70 and IB74 §5 -> endpoint-rate, separated invariant layers
+- argued: IB74 given H17 (1) and the local Wilson rule -> pressure-complement and endpoint-rate, invariant block comparisons
+- argued: VB74 given WT74 (5) and the ordinary torus -> pressure-complement, raw block comparisons
+- argued: RL74 given WT74 (4), WS74 and GX71 §3 for the example -> matched-edge and rare-return, fixed labels
+- argued: WT74 given the ordinary Wilson integral, QS73 §2 and FR62 §1 -> pressure-complement, log error on removal of hidden variables
+- argued: WS74 given QS73 §2 and two-slab (708)–(710) at fea0e6055 for the transfer -> matched-edge, detection on sparse walls
+- argued: LT74 given QS73, DE64 (6), SP74 and RE71 (2) -> endpoint-rate, fixed-side late tests
+- argued: SP74 given QS73, AC66, FL64, RE71, OS40 (2) and CB66 §4 -> endpoint-rate and pressure-complement, consecutive gaps
 
 - argued: QS73 given ordinary Wilson weights, two-slab (343), FL64 §§2–3 for (4), RE71 (2) for (5) and (345) for the joint limit -> endpoint-rate and pressure-complement, finite observations
 - argued: TS73 given EA73, two-slab (708)–(710), (742), (721)–(722), (737) and (747)–(748) at 6fb75b7de -> pressure-complement, full future and exterior comparison
@@ -294,6 +312,12 @@ lease_until: 2026-12-19T07:47:41Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check DM74 at 8dcff452c1 and BF74 at 81c5b5029b for matched-edge and endpoint-rate. Rebuild the compact action estimate with zero cube coefficient in PS71, including support of every derivative moved to the phase, volume slice sums, exterior roots and separate rotations. Test the density of the exterior projection and the two limiting steps in DM74 §4.
+- Check CH74 at 4f20b40642 and SH74 at 606299a6eb for matched-edge, controls a600742c24. Verify the tangential boundary, zero cosine sector, random Gaussian means, absolute vs signed asymptotics, width normalization and the cutoff tail. Challenge any exchange of width, time, coupling and testing limits.
+- Check VB74 at 8f54d7d923 and IB74 at b77d38bafd and 8d889da3f1 for pressure-complement, controls d0411179f5. Test the label oscillation, conditional adjunction, lazy walk remainder, loss on taking lengths and fixed margins before packing. Check the off-diagonal conditional product in BF74 §4.
+- Check WS74 at 001ac9e401, WT74 at 661792de8f and RL74 at b0dd85712a for matched-edge and pressure-complement, controls 242e8a334d and 7395ecc5ee. Verify shortest paths with missing labels, spectral inclusion at continuous spectrum, all crossing interactions, common rule at multiples, tilted column sums and the outside collar.
+- Check SP74 at 712219dd85 and LT74 at a7a85af224 for endpoint-rate, controls d7e9c25e20. Challenge each conditioning change on the circle, force factor, log powers, likelihood normalizers at fixed side, reflection under time-link inversion and processing of the first eigenspace.
 
 - Check QS73 (1)–(8) at 7321bd269 and 85d8dfb96 for endpoint-rate and pressure-complement, with controls 83b284a3c. Verify the mixed difference for inverted links, mark swap with pinned values, alternating plaquettes, deletion of the tested report, opposite-arc conditioning, signs in the three-row entropy subtraction, dyadic summation and the RE71 range.
 - Check TS73 at ffc9bcfcb and EA73 at 93978bc6e with attribution 6b46a63e4 for pressure-complement, controls 0f7ee2b and d3a64014a. Test the two divisions before projection with singular exterior pairs, Perron-vector pairing, simultaneous null sets, doubling uniform in the exterior, all positive powers in the seam expansion and the infinite-label measurement inequality.

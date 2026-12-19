@@ -19,6 +19,8 @@ lease_until: 2026-12-19T23:18:00Z
 
 **Closer tests of the obstructions.** [LR97a](../../../../../research/mass-gap/ym4d-20261215/followup/localratio97a.md) replaces the two random stopping times of PE97a by two tilted inner histories and a common link and interpolation parameter. The signed plaquette read is bounded. Generating the three independent draws conditional as specified can still be exponentially costly. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/localratio97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALRATIO97A.txt). [ST97a](../../../../../research/mass-gap/ym4d-20261215/followup/separated97a.md) strengthens the SF97a obstruction to include convergence of all separated raw two-point functions of the added readings. Keep the near-origin test. [WM97a §7](../../../../../research/mass-gap/ym4d-20261215/followup/wires97a.md) needs no spanning component.
 
+**Interrupted calculations from the round 63 starting point.** [PE63](../../../../../research/mass-gap/ym4d-20261215/followup/period63.md) (four rows) and [TT63](../../../../../research/mass-gap/ym4d-20261215/followup/tensor63.md) (one opposite pair) are recovered as working arguments. The disconnection argument in both drafts needed correction. A constant gauge conjugates pins. Transport along a tree works. PE63 now allows $s+2$ exceptional links per row, with their vanishing volume-first cost. TT63 §7 combines the two estimates and SE97a to bound the sparse squared conditional force. [OA63](../../../../../research/mass-gap/ym4d-20261215/followup/outside63.md) charges all corridors of restricted thick tubes under signed subtraction. The unrestricted absolute sum already fails on single paths. Each note links the runner and output. Earlier sources and assumptions remain subject to review. No inference of priority or independent replication.
+
 ## Obligations
 
 - open: matched-edge -> [contract](../GOAL.md). At the intended calibration prove reflected approximation of unbounded generators by matched bounded-raw tests, nontriviality, totality and a positive physical rate on that same space.
@@ -40,6 +42,9 @@ lease_until: 2026-12-19T23:18:00Z
 - argued: LR97a given PE97a -> joint-heat, actual sampling cost
 - argued: ST97a given the SF97a inputs -> matched-edge, insufficiency of separated-time tests
 
+- argued: PE63 given PF54 and the stated single-link hypotheses, TT63 given the indicated transfer inputs -> joint-heat, alternate pressure estimates
+- argued: OA63 given the OA62 character and Bessel estimates -> joint-heat, restricted groups only
+
 ## Requests
 
 - Challenge the order of the filter limits, all swap comparisons, and the distinction between a new diagonal completion and a vector in the old space. Audit the comparison's bin re-randomization and the signed cancellation before transferring any inference to Wilson.
@@ -48,3 +53,4 @@ lease_until: 2026-12-19T23:18:00Z
 - Verify the mesh fill multiplicities, compression denominator with hidden longitudinal noise, and the two distinct windows in WM97a. Test the fixed-coupling estimate for a full mesh together with the omitted conditional information.
 - Challenge the two-axis use of the cone, factorial summation and recovery of phases from Bernoulli flags in SE97a. Audit the temporal plaquettes, entropy signs and adaptive tile lower in UL97a.
 - Try an upper on the signed plaquette difference under the two separate tilted laws, retaining their shared outer pair. Challenge the damping and symmetric support of the filters in ST97a.
+- Test the PE63 transported gauges on the exceptional planes and the independent six-staple changes. Check TT63 (5) for degenerate losses and OA63 (7) on every lifted cut. Do not sum rough tube bounds in absolute value without new cancellation.

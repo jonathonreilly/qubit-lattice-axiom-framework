@@ -1,0 +1,5 @@
+8 1536 7 3
+10 3000 9 3
+12 5184 11 3
+constant gauge i sends a pin j to -j
+single-link inequality at H=12/7, margin after division by H 72677/4681950

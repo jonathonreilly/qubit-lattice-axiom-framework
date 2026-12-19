@@ -1,0 +1,9 @@
+theta exact signed odds 9 distinct nonunit terms sign of log 1
+mutations omitting adjacent cuts and erasing sheet crossing detected
+dimension identities through 74 and simple based paths 4125
+H 100 Gaussian gap times sqrt(H) 3.9933632
+H 10000 Gaussian gap times sqrt(H) 3.9999333
+H 1000000 Gaussian gap times sqrt(H) 3.9999993
+B 8 massless count scale, massive scale, collapsing defect 0.00089585 6.82322e-06 0.689259
+B 32 massless count scale, massive scale, collapsing defect 1.39977e-05 4.54556e-15 0.692903
+B 128 massless count scale, massive scale, collapsing defect 2.18713e-07 2.34704e-46 0.693132

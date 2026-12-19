@@ -1,0 +1,11 @@
+two-letter G=0.04916008 I=0.11706386 Renyi-upper=0.37652054
+conditional square=0.09416190 same-draw error gives 0.76966552
+single-link S3 W,I,V 0.76670750 0.32919658 1.48171168
+Gaussian precision inverse B=14 transfer=3/4 terminal=0.0415884155
+Gaussian precision inverse B=16 transfer=31/32 terminal=0.239603565
+B=  64 frequency=0.12000000 derivative=0.12148012 direct=0.12955774
+B=  64 frequency=0.01562500 derivative=0.04991836 direct=0.05656266
+B= 512 frequency=0.12000000 derivative=0.12018497 direct=0.12119447
+B= 512 frequency=0.00195312 derivative=0.01034732 direct=0.01114397
+B=4096 frequency=0.12000000 derivative=0.12002312 direct=0.12014931
+B=4096 frequency=0.00024414 derivative=0.00180180 direct=0.00190087

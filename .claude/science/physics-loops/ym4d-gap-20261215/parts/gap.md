@@ -3,6 +3,10 @@ lease_until: 2026-12-19T16:53:28Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 86 handoff.** [Working arguments, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources86.md) d376b75806. On the ordinary circle of period $4d$ heat $X,Z$ to $U,V$ and keep $Y,W$ exact. OP86 compares the force predictions given $(U,Y,W)$ and $(U,V)$ on that same circle. Its full integral sees the pressure residual. The squared difference per link is $O_{\beta,\epsilon}(d^{-1/2+\epsilon})$ through $Nt^2\le c_{\beta,\epsilon}\log(2d)$, $N=3s^3$, $0\le t\le1$. For the original CI62 wiring HM86 retains an extra cost. On the infinite plane BC86 and EX86 give sharp small-noise results with an exact exterior and bounded total squared heat time. The estimates for a fully noisy plane still allow large covariance eigenvalues. All 13 named open items remain. Same-family exploratory work only. Zero residual, the physical gap, vacuum uniqueness and nontrivial total matching remain unproved.
+
+**Next test.** At each fixed coupling, bound the OP86 (3) integral on every fixed positive interval with the spatial limit first. In (896) of the pinned two-slab input control the Hessian in the direction of this force difference, keeping the negative derivative square. The operator norm bound of HM86 grows with volume. In parallel test the positive covariance tail above $\delta/t$ in EX86 (7) for an entire noisy plane. Retain the same-label term of UC86 (4) on the actual pinned slab. Even vanishing in OP86 (3) would still leave the physical rate in (4) and the separate construction and vacuum work.
+
 **19 December 2026 UTC, round 86 selection.** [Search, tests and reversal](../prior/round86.md). Attack the spatial-first loss on the true Wilson field using remote ends conditional on the observed middle row, then test independent masks and multiple readings. Keep the finite-separation pinned curvature question separate. A zero residual alone would still leave the physical rate open.
 
 **19 December 2026 UTC, round 85 handoff.** [Arguments, finite controls, failure and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources85.md) 98a439a23e. GW85 gives a nonconstant pressure profile in the noise variable $\beta\tau/d$ for $d,\beta\to\infty$, $d\le\beta^{1/1024}$, $s\ge\lfloor\beta^{1/64}\rfloor$. EH85 and WT85 give an actual counterexample on unrestricted joint sizes. HT85 bounds the clean endpoint at all couplings with the logarithm confined to three spatial windings. HK85 rules out a curvature loss concentrating at zero as $\beta\to\infty$ uniformly over $s,d$, and SL85 gives a linear bound in a restricted strong-coupling interval. The fixed intermediate couplings remain open. All 13 named open obligations remain. Same-family exploratory review only. No physical exponential upper, zero residual, unique vacuum or matched nontrivial total construction.
@@ -199,6 +203,13 @@ lease_until: 2026-12-19T16:53:28Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: OP86 given HM86, FL64, AP75 and FR62 -> noisy-period and force-rate, pressure lower and short heat interval on one circle
+- argued: HM86 given two-slab (708), (721)–(724), (896), PL75, PR75, FL64 and CP75 -> noisy-period, moment growth with the actual pair likelihood
+- argued: EX86 given BC86, HM86, PR75 and two-slab (733), (895) -> noisy-period, local prediction coefficient and necessary covariance tail
+- argued: BC86 given two-slab (708), (733) -> noisy-period, conditional information at bounded total squared heat time
+- argued: UC86 given RF84 and NW84 -> endpoint-rate, size bound and unequal-pin covariance at the same middle label
+- argued: MP86 given CI62, TR82 and FL64 -> noisy-period, anchor discrepancy and a signed failure outside the Wilson class
 
 - argued: CT85 given FL64, H17.3, RF84 and NW84 -> endpoint-rate, common temporal frame and two curvature bounds
 - argued: HT85 given CT85 and PS83 (2) -> endpoint-rate, three winding links carry the logarithm
@@ -478,6 +489,11 @@ lease_until: 2026-12-19T16:53:28Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check OP86 at ef831ed1bc and HM86 at cacd1777c7 for noisy-period and force-rate. Reconstruct the opposite-pair information, the factor of two in (4), the joint heat moments and the change of law for the distinct all-four test. Verify the initial entropy decrement with the full remote half. Controls 9b87eb957f.
+- Check BC86 at 8abb22ce32 and EX86 at d28a4b69f2 for noisy-period. Verify the conditional grids, uniform expansions over arbitrary sets, hidden replacements, mixed noise derivative and moving covariance threshold with the two exterior conventions. Inputs #10132 at 0b913bf9d5. Controls 5b878cbb86.
+- Check UC86 at 9e73ce2d92 for endpoint-rate. Verify the weighted divergence, skew part, squared Hessian and paired versus resampled label at the actual unequal pins. Test the SP84 comparison separately.
+- Check MP86 at c01ad9d13b for noisy-period. Rebuild the anchor estimates and the two signs in (4) including the negative square, code selection, shrinking chart and true short posterior in the spatially nonlocal comparison. Controls 5b878cbb86.
 
 - Check GW85 at 2775285dec corrected bd16aea4b8 and SC85 at 945ffe159c for noisy-period. Rebuild the growing annulus argument, vanishing boundary cost, signed Jacobian and the first-norm convergence, then check the tail after the limit. Controls 49dc574957.
 - Check QL85 at 54ba51c7b1, QU85 at c6b35b539a with 99091dbde2, FP85 at 897ffda09e with bd16aea4b8 for noisy-period. Keep all displays fixed during the hidden integration. Test bad boxes, determinant weights, the paired transport and the wrong-period posterior. Controls 49dc574957.

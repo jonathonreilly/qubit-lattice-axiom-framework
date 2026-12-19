@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+19 December 2026 UTC. [Round 96](../../../../research/mass-gap/ym4d-20261215/followup/sources96.md) 4fba40c38. The RP95 forward information per $s^3/d^3$ concentrates at the spatial bond threshold on the joint CB66 window. Two independent masks switch according to the probability of their union. This rules out a uniform small probe estimate on that window. At fixed coupling LO96 charges a surface error for replacing each new link by a box trace list. Keep all earlier observations in the conditioning. Estimate the signed change from the exterior with and without the distant rows as in the handoff. The fixed-coupling residual and physical gap remain open.
+
 19 December 2026 UTC. [Round 96 selection](prior/round96.md). For fixed coupling attack the remaining forward information integral of RP95. Separate what is attainable by cancelling the Wilson crossing from what is possible when only the two distant rows matter. Reject an omission rule depending on an unseen input or an extensive error at fixed precision. Keep the physical rate and matched construction in view.
 
 19 December 2026 UTC. [Round 95](../../../../research/mass-gap/ym4d-20261215/followup/sources95.md) c08e1243 gives full first-norm force profiles for CI62 and FR62 on the CB66 weak-coupling range. SP95 and RP95 give a fixed-coupling bound with independent probes at a single step. For Gaussian starting readings of precision $h>0$ test the information added by forward probes up to reveal probability $1-e^{-4\beta^2/h}$. The remaining interval now costs $o(s^3/d)$ after space first. A positive physical rate and matched continuum construction remain open.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T00:53:38Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 96 handoff.** [Results, proofs and tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources96.md) 4fba40c38 and [prior](../prior/round96.md) 056edf62d. All results are author arguments pending independent checks. Put $S=s^3/d^3$ on period $4d$. In the joint CB66 window $d,\beta\to\infty$, $d^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$ after space first, TH96 gives a point mass of weight $9\pi^2/1024$ at the three-dimensional bond threshold for the RP95 incremental measure divided by $S$ at bounded ambient starting precision. BA96 locates the switch for two independent incident masks at $1-\sqrt{1-p_c}$ per arm. The separate lists can each carry $o(S)$ and the union the full leading term. Neither statement takes arbitrarily long periods at fixed coupling.
+
+**Fixed coupling.** IV96 and JO96 give an extensive lower against approximate separation by arbitrary joint processing outside the feasible region. OU96 improves the reveal range when only the distant label is required. With no starting observation, LO96 bounds the integrated cost of local trace substitution by $C s^3\log(2+\beta)/m$ for boxes of side comparable to $m$. The prior observations remain global. Test the signed difference of the two exterior gains in [§3 of the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources96.md) at fixed box, keeping the local term. Take space first, then $d$, then conditioning radius and box size. All 13 open obligations remain, including the late physical upper and nontrivial total match.
+
 **19 December 2026 UTC, round 96 selection.** [Plan and tests](../prior/round96.md). Test the missing interval of RP95 (4) by recovering the inverse crossing from noisy readings, by an obstruction for general separating outputs and by an information comparison for the true remote label. Retain the one-sided return cost on the actual torus.
 
 **19 December 2026 UTC, round 95 handoff.** [Results, proofs and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources95.md) c08e1243 and [prior and tests](../prior/round95.md) 8b07f6ad. At fixed $\beta>0$, $X$ the starting row on period $4d$, $A$ the forward step, $R$ both rows at distance $d$, SP95 and RP95 give $I(X,A;R\mid U,M)=o(s^3/d)$ after space first. Here $U=\sqrt h X+N$ with independent standard ambient Gaussian noise per link and $M$ reveals each forward transported link independently with probability $1-e^{-4\beta^2/h}$ at fixed $h>0$. There is also an independent two-list bound for round heat. On the separate joint limit $d,\beta\to\infty$, $d^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$ after space first, CP95 and FD95 locate the remaining $34/81$ of CI62. CT95 and GF95 give the actual geometric force profile of FR62. Both scaled densities converge in first norm. No late physical upper. All 13 open obligations remain and the author arguments await checks.
@@ -259,6 +263,17 @@ lease_until: 2026-12-20T00:53:38Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IV96 given the ordinary single Wilson crossing -> noisy-period, independent omissions for exact separation
+- argued: JO96 given IV96, IC94 and SP95 -> noisy-period, joint processing obstruction on the true circle
+- argued: MX96 given conditional sphere tilt mixtures -> noisy-period, sharp loss orders for the mixture class
+- argued: OU96 given MX96 and SP95 -> noisy-period, extended probe integral via the time-two link
+- argued: DT96 given CB66, JT65, H17.3, TP65 and the supercritical crossing estimate -> noisy-period, masked recovery with frame cost
+- argued: PC96 given DT96, SI94, CH94 and AC66 -> noisy-period, leading information at supercritical probabilities
+- argued: CY96 given CB66, JT65 and subcritical cluster moments -> noisy-period, change of chord coordinates for exact loops
+- argued: TH96 given CY96, PC96, SI94 and AC66 -> noisy-period, weak concentration at the spatial bond threshold
+- argued: BA96 given TH96, DT96, CB66 and IC94 -> noisy-period, union threshold of both incident masks
+- argued: LO96 given the single-link rule and vertex gauge invariance -> noisy-period, surface cost of local trace lists
 
 - argued: SP95 given IC94, AR92 and the Gaussian log-Sobolev contraction -> noisy-period, independent probes on one step
 - argued: RP95 given SP95 and the single-link Gibbs rule -> noisy-period, sharper probabilities and incremental bound above threshold
@@ -614,6 +629,11 @@ lease_until: 2026-12-20T00:53:38Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check DT96 5622b3032 and PC96 a119c70cd. Verify the translated overlapping good cubes, cell traces, signed face filling, neighbor tree difference, low-mode covariance on restricted cells, finite rotation charge, noisy test and all scales. Test the information comparison of heat and ambient noise per changed coordinate. Controls 73aa300c6.
+- Check CY96 2bd118db6, TH96 38589ff78 and BA96 d579a83c4. Recompute the Haar Jacobian, conditional precision and affine skew term, transfer of the exact cycles, common gauge at the noisy row, frequency sum and subcritical mask moments. Test the two-arm chart change including the next temporal deviations, root price, parallel edges and both transport orientations. Controls 73aa300c6.
+- Check IV96 8daed6d95 and JO96 b2f681e7f. Verify the exit-kernel floor, complex disk with singular reports, compactness, both outer-row charges, the product after conditioning and unrestricted joint postprocessing. Check MX96 7ae81b500 and OU96 b8725289c for the Poincaré powers, label-conditional interpolation, noisy overlap exponents, common hemisphere and time-two conditional laws. Controls 823aaa168.
+- Check LO96 55adc59ff for local versus global fixing groups, discrete sign when two components join, separation by triple words, exception count and full conditioning at each priority. Controls 9a5291247.
 
 - Check SP95 a585def7 and RP95 61f117be for noisy-period. Verify the return cost on the true step with temporal links, both one-sided terms, log-Sobolev conventions, conditional priors at each mixed replacement, independence of masks and conversion from Gaussian precision. Controls 45ecb3ca.
 - Check AM95 81d855a1 and FT95 beaf2665 for noisy-period and force-rate. Test the tangential dimension loss, extension across internal faces, low momenta at arbitrary winding, joint face moments under the tilt, root averaging, frozen frame likelihood, uniform changes and product conditional normalization. Recheck the CB66 side range. Controls 84054e08.

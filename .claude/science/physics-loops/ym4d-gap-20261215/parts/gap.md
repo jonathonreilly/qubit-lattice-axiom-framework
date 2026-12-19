@@ -3,6 +3,10 @@ lease_until: 2026-12-19T16:05:26Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 85 handoff.** [Arguments, finite controls, failure and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources85.md) 98a439a23e. GW85 gives a nonconstant pressure profile in the noise variable $\beta\tau/d$ for $d,\beta\to\infty$, $d\le\beta^{1/1024}$, $s\ge\lfloor\beta^{1/64}\rfloor$. EH85 and WT85 give an actual counterexample on unrestricted joint sizes. HT85 bounds the clean endpoint at all couplings with the logarithm confined to three spatial windings. HK85 rules out a curvature loss concentrating at zero as $\beta\to\infty$ uniformly over $s,d$, and SL85 gives a linear bound in a restricted strong-coupling interval. The fixed intermediate couplings remain open. All 13 named open obligations remain. Same-family exploratory review only. No physical exponential upper, zero residual, unique vacuum or matched nontrivial total construction.
+
+**Next test.** For each fixed $\beta\ge2$ and each fixed $h>0$, does the CI62 loss $[L(0)-L(h/\beta)]/s^3$ vanish in upper spatial limit followed by $B\to\infty$? This is already a zero-pressure-residual test by the uniform late tail in CI62 (2) on sending $h\to\infty$ last. Compare two completions at the same displays in EH85 (3) before taking any absolute bulk upper. A shift chosen from the rows can violate that trace bound. Keep the distinct NW84 slab and TR82 signed tests. Even a vanishing answer lacks the physical rate.
+
 **19 December 2026 UTC, round 85 selection.** [Search and choice](../prior/round85.md). Test NW84 (2) on the ordinary torus. Compare nearby rows in a common gauge, then try pinned-slab contraction and a weak-coupling decomposition with all winding links retained. Require prediction from the original pins alone. Test the residual separately.
 
 **19 December 2026 UTC, round 84 handoff.** [Proofs, modified examples, finite controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources84.md) through bf940be08d. TL84 and RF84 localize the opposite-pin force and bound its direct substitution error under heat at all couplings. AP84 gives a stretched exponential clean tail and a linear information bound on the actual law for $18T(\beta)<1$. DP84 and NW84 control the prediction of the clean one-arm change on fixed and shrinking heat intervals. PC84 and SP84 retain the initial interactions and the square but change the arm law. SP84 exhibits loss concentrating at zero despite those averaged bounds. All 13 named open items remain. No independent verification, physical exponential rate through refinement, zero residual, unique vacuum or matched nontrivial total construction.
@@ -193,6 +197,20 @@ lease_until: 2026-12-19T16:05:26Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CT85 given FL64, H17.3, RF84 and NW84 -> endpoint-rate, common temporal frame and two curvature bounds
+- argued: HT85 given CT85 and PS83 (2) -> endpoint-rate, three winding links carry the logarithm
+- argued: WT85 given H17 and TP65 box identities -> pressure-complement and noisy-period, joint pressure and entropy with winding correction
+- argued: LP85 given WT85, CT85 and PN65 bridge algebra -> endpoint-rate, weak pin scores and clean polynomial tails
+- argued: HK85 given LP85, CT85 and NW84 (4) -> endpoint-rate, exact single-row heat loss and joint vanishing at zero
+- argued: SL85 given the chord calculation, AP84 and RF84 -> endpoint-rate, restricted slab comparison and linear information bound
+- argued: CP85 given MC71 and the ZP72 diagonal experiments -> pressure-complement, inverse-aspect estimate
+- argued: QL85 given WT85, LP85, HK85 and CI62 -> noisy-period, lower by a clipped four-row test
+- argued: QU85 given QL85 and H17.3 -> noisy-period, matching upper by paired bridge transport
+- argued: FP85 given QL85, QU85, HK85 and LP85 -> noisy-period, pointwise paired forces at long-law observations
+- argued: GW85 given WT85, QL85, QU85 and FP85 with the stated size controls -> noisy-period, full noise profile on growing weak periods
+- argued: SC85 given GW85 -> noisy-period, scalar integral and limiting tail
+- argued: EH85 given the CI62 transfer, heat projection and WT85 for the example -> noisy-period, all-period bound and escape on slowly growing sides
 
 - argued: TL84 given the unrestricted Wilson circle and the two-step flow -> endpoint-rate, spatial approximation of the opposite prediction
 - argued: AP84 given TL84 and the direct single-link estimate for the restricted interval -> endpoint-rate, clean degree tails and a strong coupling information bound
@@ -458,6 +476,12 @@ lease_until: 2026-12-19T16:05:26Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check GW85 at 2775285dec corrected bd16aea4b8 and SC85 at 945ffe159c for noisy-period. Rebuild the growing annulus argument, vanishing boundary cost, signed Jacobian and the first-norm convergence, then check the tail after the limit. Controls 49dc574957.
+- Check QL85 at 54ba51c7b1, QU85 at c6b35b539a with 99091dbde2, FP85 at 897ffda09e with bd16aea4b8 for noisy-period. Keep all displays fixed during the hidden integration. Test bad boxes, determinant weights, the paired transport and the wrong-period posterior. Controls 49dc574957.
+- Check WT85 at 5e5969e3a3 with 2edaa0fbdf and EH85 at bc80eb7864 with 80183bd6af for noisy-period and pressure-complement. Verify the singular factor, all-period uniformity, actual trace comparison and escaping integral. Controls 49dc574957 and 80183bd6af.
+- Check CT85 at 6344367d6e, HT85 at 5000323e4e, LP85 at bc8f59a6bc with 2edaa0fbdf and HK85 at 564ee777a3 for endpoint-rate. Test both changes of gauge, unwrapped pin conditioning, empirical transport, low-mode deletion and the order of the limits. Controls 49dc574957.
+- Check SL85 at 6740f2a6da for endpoint-rate and CP85 at a7818751bf for pressure-complement. Recompute the chord seminorm and slab adjacency with arbitrary pins, and the directed copy inequality on the two ordinary triples. Controls 49dc574957.
 
 - Check TL84 at 8da43b48f1 and AP84 at 2c35d21f8d for endpoint-rate. Rebuild the two bridge entropy comparisons, the flow with its original incoming step, the polynomial tube estimate and the concentration estimate at arbitrary fixed pins. Controls b040d128b6.
 - Check DP84 at db18c513cf and NW84 at 9877de17ed for endpoint-rate. Test the off-tile conditioning, inverse heat frequency cutoff, posterior insertions, shrinking-time exponents, curvature normalization and the two different time arguments in NW84 (2). Controls b040d128b6 and b4030504ff.

@@ -1,0 +1,20 @@
+sphere r=0.5 KL/t^2=0.28560974 half-square=0.28605777
+sphere r=2 KL/t^2=5.49033656 half-square=5.50308860
+sphere r=6 KL/t^2=73.31862347 half-square=73.67732659
+loop m=4 heat m*time endpoints 1.6013067 1.6179873
+loop m=4 marked m*time endpoints 9.6412728 9.7413561
+loop m=20 heat m*time endpoints 1.6013063 1.6179869
+loop m=20 marked m*time endpoints 9.6141673 9.7142507
+loop m=128 heat m*time endpoints 1.6013062 1.6179868
+loop m=128 marked m*time endpoints 9.6088158 9.7088993
+circle both=False extra KL=0.007655931 clean=0.220469200
+circle both=False terminal KL=0.026782869
+circle both=True extra KL=0.007587192 clean=0.220469200
+circle both=True terminal KL=0.000000000
+6561 paths, alternating cost=0.193686331 drop=0.106526452
+opposite odd covariance with reversed sign=2581714/22644557, exact
+strip replacement=0 exact centered cross and error=531041716427/6878702476800
+strip replacement=1/5 exact centered cross and error=570225319503560461/1447584721228800000
+strip replacement=1 exact centered cross and error=35091416498719111/34742033309491200
+32 masks, mean dual=0.166889859 after reveal=0.090184574
+All finite controls passed

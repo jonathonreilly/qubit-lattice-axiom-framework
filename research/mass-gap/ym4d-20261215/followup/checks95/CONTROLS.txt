@@ -1,0 +1,7 @@
+path kernel 64 -> 40   max error 4.263e-14
+without boundary restriction min discrepancy 0.0291581
+36 time solves and force identities   max error 3.553e-14
+without posterior cost max discrepancy 0.83219
+9 endpoint laws   max error 2.22e-16   max KL 0.688046
+conditioning both paths on a match changes marginal by 0.137068
+PASS

@@ -1,0 +1,11 @@
+WD78/MR78 priority integrals 4/4, signed local difference -0.693147181
+TR78/MR78 j=3 conditional cost 0.024070457, trace 0.726762438, wrong power error 0.006797250
+TR78/MR78 j=4 conditional cost 0.015427141, trace 0.719360404, wrong power error 0.003088718
+TR78/MR78 j=6 conditional cost 0.006568021, trace 0.712459658, wrong power error 0.001193463
+QJ78 shared-label excess 0.006002304, independent gain 0
+PW78 shift cost 0.085380908, before projection 0.105719749
+PW78 averaged density below raw return for both classes
+QJ78 conditioning on every other patch overcharges parity by factor 3
+QJ78 missing-site information 0.074366938, upper 0.195228598
+ER78/CY78 pruned cycles [(0, 313), (4, 9), (6, 3)]
+CY78 rectangle label full information 0.130812036, logarithmic slope 5

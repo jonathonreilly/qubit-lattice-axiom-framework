@@ -29,3 +29,24 @@ $$
 These three bounds and the affinity lower of OP86 prove (1).
 
 For clarity, the affinity lower uses the pointwise square of the kernel of $R^B$ divided by $\exp G_{2B}$ as the density of the pair. Integrating its square root against the product of the square roots of its marginal densities gives at most $e^{-G_{2B}/2}$ by the operator norm. Jensen gives the stated information lower bound. The period in this lower bound is $2B$ in lattice units. There is no bound here making $I(P;Q)/l^3$ small at a growing gap. Using the conditional estimate inside a strip to conclude that two strip displays are almost independent would assume the missing estimate.
+
+## Matching upper for the separated observations
+
+There is a reverse comparison which also determines the limiting density. Put $b=w+1$ and take $B=8b$ with the intervals in the example above. Then
+$$
+ \boxed{\qquad G_{16b}-144\pi\beta l^3\lambda^{b-1}
+                \le I(P;Q)\le 2G_{2b}-G_{16b}.\qquad}              \tag{2}
+$$
+In particular after dividing by $l^3$, **both** spatial limits (upper and lower) tend to the same fixed-cutoff residual on letting $b$ increase. This uses the existence and monotonicity of the spatial pressure limits as in [CP75](period75.md). The upper below also works with fixed width while the margins grow. In that case the error in (1) can stay positive.
+
+Indeed take the two spatial rows $x,x'$ at the ends of the segment containing $P$ and the two rows $y,y'$ bounding the segment containing $Q$. In cyclic order the segments have lengths $6b,2b,6b,2b$. The two middle data sets can be drawn by **separate** channels from their respective pairs of rows, using the conditional bridges inside the two length-$6b$ segments. Data processing bounds their information by that of the endpoint pairs. With $a(x)=R^{2b}(x,x)$, Cauchy–Schwarz on the two half kernels gives
+$$
+       R^{2b}(x,y)\le\sqrt{a(x)a(y)} .
+$$
+Apply this to both empty gaps in the joint four-row density. What remains is bounded above by $e^{-G_{16b}}$ times the product, one factor per pair, of
+$$
+             \sqrt{a(x)}\,R^{6b}(x,x')\sqrt{a(x')}.
+$$
+Each factor has integral at most $\int a=e^{G_{2b}}$ by the operator norm. Normalize them separately. The log density relative to this trial product is at most $2G_{2b}-G_{16b}$. Mutual information is bounded by the divergence to that product, proving (2). With other disjoint placements having two equal gaps of length $g\ge2$, replace $2b$ by $g$ in the upper and $16b$ by the actual period. The retained segment lengths need not agree. For an odd gap use the positive quadratic form of $R$ between the two integer powers of length $(g-1)/2$ in the Cauchy–Schwarz step.
+
+Thus, in the proportional geometry the error in replacing $G_{16b}/l^3$ by the noisy information density on the upper side is at most $2(G_{2b}-G_{16b})/l^3$, which vanishes in the iterated limits. Neither this error nor the small loss on the lower side bounds the common limiting value by zero.

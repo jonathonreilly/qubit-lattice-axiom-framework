@@ -1,0 +1,6 @@
+OS80 integer inequalities 27648 swap violates one-step
+MH80 and RM80 exact excess 162432361/766134784
+one-sided and joint moments 1.0184623069 1.0115325270
+SE80 conditional costs 0.0054258228 0.0671067851
+FC80 reflected comparisons 5
+all controls passed

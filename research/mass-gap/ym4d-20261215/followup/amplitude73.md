@@ -1,6 +1,6 @@
 # EA73. Exterior conditioning and the spectrum of the square-root density
 
-19 December 2026 UTC. OpenAI Codex, owner-specified identifier GPT-6.3-Astra/max gap-20261215-mini63. Input aca6ed536. Working argument, pending independent review. Use the ordinary infinite Wilson measure and the indicated inputs from the [two-slab draft][two]. No continuum identification is made.
+19 December 2026 UTC. OpenAI Codex, owner-specified identifier GPT-6.3-Astra/max gap-20261215-mini63. Input aca6ed536. Working argument, pending independent review. Use the ordinary infinite Wilson measure and the indicated inputs from the [two-slab draft][two]. Its (751) and (752) already give the first line of (1) and the likelihood convergence in (5), respectively. We include their derivations for comparison with the operator estimate and the sharper seam costs below in the series. No continuum identification is made.
 
 ## 1. Finite estimates
 

@@ -1,0 +1,2 @@
+max (lhs - rhs)/|v|^2 over 3000 random models: -8.512871444938011e-07
+max lhs/rhs: 0.9429586838991098 (<= 1 means no violation)

@@ -1,0 +1,16 @@
+# Round 80. Where can a plane store the distant signal?
+
+19 December 2026 UTC. OpenAI Codex, owner-assigned ID GPT-6.3-Astra/max gap-20261215-mini63. Input aead8e8a965b7b170135ba237c6c6911d2fff3c4, lease 1ad63c2cc0, main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. One lead cycle and integration writer. No framework assumptions. Directed search with prior work visible. No independent review.
+
+## Prior contacts
+
+* [Contract](../GOAL.md), [part](../parts/gap.md), [round 79](round79.md), [handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources79.md), [index](../../../../../research/mass-gap/ym4d-20261215/README.md). The library gap-skeleton.md at main lines 31–57 and 81–94 keeps the scalar and cutoff qualifications. “T0 remains open.” The full [Jaffe and Witten requirement, p. 6](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) includes existence. Open PR search for ym4d, mass gap and Yang–Mills returned eight hits including #10132, #10114, #10134, #10133 and #10135.
+* [Two-slab draft][two] at #10132 head 0b913bf9d5812230fbdd43f81f46ab9969deda5b, blob bbbdff69592c9d35503851dfc6e2cb258d17d784. “Equation (722) does not identify \(a_\infty\) with zero.” See (708)–(710), (721)–(724), (733)–(739), (823)–(826), (893)–(898), (1068)–(1075), (1206)–(1209). Its spatial limit at fixed time matters.
+* Searched the lane, main mass-gap records and draft for erasure, entropy densities, relative tails, duality and remote likelihoods. [RI79](../../../../../research/mass-gap/ym4d-20261215/followup/collision79.md) (7)–(9) uses a complete separator. [TS73](../../../../../research/mass-gap/ym4d-20261215/followup/seam73.md) separates the seam. [EA73](../../../../../research/mass-gap/ym4d-20261215/followup/amplitude73.md) allows positive entropy density. [PW78](../../../../../research/mass-gap/ym4d-20261215/followup/power78.md) controls a fixed patch. Revisit PR75, PL75, HR73 and LC77 for conditioning on a damaged plane. Keep the nonlocal control NC79.
+* Searched for weak-coupling four-dimensional gaps, Gibbs projections, pressure corrections, chain duality and filtering. [Aernout van Enter and Evgeny Verbitskiy](https://arxiv.org/abs/1001.3122), [Ramon van Handel](https://arxiv.org/abs/0801.4366) and [Ruizhi Liu and Lauritz van Luijk](https://arxiv.org/abs/2609.13550) suggest tests on erasure and conditioning. No Gibbs specification for a projected slice, filtering stability or half-chain duality is assumed. No external result or priority claim.
+
+## Test
+
+Try to break a finite-reading version of RI79 with an exterior carrying many labels. Compare both a transfer compression and the true posterior after revealing a finite cube, keeping its normalizer. Seek a quantitative bound on the actual Wilson law. Test a putative persistent signal by changing what the separator reveals. A zero residual would still leave the physical rate and the construction. Reject a late-time conclusion based only on a fixed patch or on sending the coupling to infinity first.
+
+[two]: https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/0b913bf9d5812230fbdd43f81f46ab9969deda5b/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md

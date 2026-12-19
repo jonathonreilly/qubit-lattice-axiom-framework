@@ -3,7 +3,9 @@ lease_until: 2026-12-19T14:01:45Z
 
 ## State of attack
 
-**19 December 2026 UTC, round 82 active.** [Prior and tests](../prior/round82.md). Test IN81 by separating the two pair marginals from their dependence and comparing heat on every link with a random disclosure. Count the surviving cycles against the full exterior. Keep the mass scale and continuum matching separate.
+**19 December 2026 UTC, round 82 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources82.md) through 942d71f2d6. [Prior search](../prior/round82.md). PO82 gives a uniform plaquette exterior prediction estimate. BT82 and HP82 improve the late mean four-row bound and the upper with fixed slack to $C\sqrt{1+t}e^{-28t}$ in auxiliary heat time, at fixed $\beta\ge1$ with spatial volume first. ST82 fixes the information of every clean pair under selections of cost $o(V)$. HP82 identifies the whole force profile with one row heated against any other clean row. In the middle interval TR82 and DS82 require a signed contribution from simultaneous high singular values on three pairs even after deleting a growing neighborhood, if $s_*>0$. All 13 named open obligations remain. No independent verification, zero residual, physical exponential upper or matched nontrivial total construction with unique vacuum.
+
+**Next test.** In TR82 (6) bound the integrated positive part of the expected trace on the three high singular subspaces after subtracting the squared third derivative with the stated coefficient. Retain the distant matrices of DS82 and test the events of (2) against ST82 and HP82. A small error on every fixed spatial patch does not control these events. Keep the physical-rate and construction obligations separate.
 
 **19 December 2026 UTC, round 81 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources81.md) through 9a4996aa75. [Prior search](../prior/round81.md). SQ81 and MV81 bound the error from both marginal logs on the normalized conditional square and the changes under extensive rotations and replacements. RA81 gives a surface error for the lower tail of its normalization. SP81, SC81 and EX81 bound the transition cost, averaged local scores and changes in information under an independent exterior. FP81 separates one bridge exponential from the product sharing its pins. TC81 controls the difference of the symmetrized four-row force integral from its conditional mean simultaneously at all noise durations. At fixed $\beta\ge2$, IN81 bounds both late order-two divergences and shows that on a fixed middle interval the ordinary long integrated force for one pairing per row link is within $\epsilon$ of $s_*/3$ off an exponentially small event, for large periods and then large spatial sides. All 13 named open obligations remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
 
@@ -177,6 +179,13 @@ lease_until: 2026-12-19T14:01:45Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PO82 given the Wilson Gibbs rule and TR78 (5) for the undifferenced estimate -> thermal-tails, fixed polynomial exterior predictions
+- argued: BT82 given PO82, CP75 (3), CI62 and the sphere heat expansion -> noisy-period, late four-row mean
+- argued: ST82 given CU52, CP75, FP81, IN81 and two-slab (722), (737), (824) -> subcubic-heat, saturation on selected paths
+- argued: HP82 given ST82, BT82, IN81 and two-slab (895) -> force-rate and noisy-period, one heated row and four-row bounds
+- argued: TR82 given FP81 (4), FL64, FR62 and the ordinary Wilson transfer -> noisy-period, signed three-row bound
+- argued: DS82 given TR82 and ST82 -> pressure-complement and noisy-period, distant singular subspaces
 
 - argued: SQ81 given BE80, SE80 and UP80 for the Wilson application -> thermal-tails, two conditional errors under the square
 - argued: MV81 given SQ81, GF80 and NS75 -> thermal-tails and endpoint-rate, displaced likelihood under the square
@@ -420,6 +429,10 @@ lease_until: 2026-12-19T14:01:45Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PO82 at 0caa4281f8 and BT82 at deab3b27d2 for thermal-tails and noisy-period. Verify the polynomial insertion, its uniform cost, the two normal directions, the sign channel and the conditioning on finite shells in mixtures. Controls 606a975424.
+- Check ST82 at b66f987689 and HP82 at dd09844f1f for subcubic-heat and force-rate. Reconstruct the time-reflection estimate under subextensive selection, the conditional tile bounds, saturation and the path-grid argument. Controls 606a975424.
+- Check TR82 at 0954c67a01 and DS82 at 942d71f2d6 for noisy-period and pressure-complement. Recompute all boundary terms, the signed source, the level-crossing argument and the singular truncation after degree-limited deletions. Controls 3df65887f4.
 
 - Check SQ81 at 1450a70f75 and MV81 at dbc7441794 for thermal-tails. Test the conditional signs, the two different true marginals, the extension to the whole remote plane and the displaced density on the normalized square. Controls 0650c66c82.
 - Check SP81 at 7bd8f6919f and SC81 at 52f389a9f5 for pressure-complement and endpoint-rate. Reconstruct the exterior measure before projection, the stationary subtraction, the circle Markov remainder, appended half derivative and flow estimate. Controls 0650c66c82.

@@ -3,6 +3,8 @@ lease_until: 2026-12-19T08:39:25Z
 
 ## State of attack
 
+**Round 75, small noise.** [NS75 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/noise75.md) at 8fc75d5ab4 gives a uniform likelihood moment before and after projection. [PL75 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/plane75.md) at 95b4aa2bd4 gives a quadratic bound on the residual information lost to independent thinning of the original plane. [CP75 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/period75.md) at fa73192a61 controls both pressure integrals on an initial interval and gives the exact noisy trace difference needed to repeat its cyclic estimate. In particular neither the original clean spectrum nor a finite removal argument has yet justified adding only quadratic errors. Seek a uniform test for the noisy spectrum and try a local cut through the missing links in (1072). Searched the pinned two-slab draft and the followups for inverse noise, channels before erasure, Blackwell comparison, seam interpolation and coupling. A disclosed flag correlated with a missing input would not be the required independent mask. Test a positive finite table with an uncertain common label. Keep the large-coupling exponential bound open.
+
 **19 December 2026 UTC, round 75 selection.** [Search, competing tests and scope](../prior/round75.md). Test the zero residual and the pressure rate at fixed coupling on the true plane with independent erasures or heat, including the likelihood on the paired circle. Compare the jointly observed row and its neighbors before projecting to a remote prediction. A one-site estimate with a constant exponential in the number of erased links or an additive error of residual size would fail. Retain the signed exterior alternative below.
 
 **19 December 2026 UTC, round 74 handoff.** [Results, sources, controls and reversals](../../../../../research/mass-gap/ym4d-20261215/followup/sources74.md) through 606299a6eb. One integration writer. No positive physical rate, nontrivial total match, proof of vacuum uniqueness or independent review. The 13 open obligations remain open.
@@ -141,6 +143,10 @@ lease_until: 2026-12-19T08:39:25Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CP75 given FR62, CI62 and NS75 -> noisy-period and pressure-complement, two small-noise integrals and the moment after smoothing
+- argued: PL75 given NS75 and for the tail identities two-slab (708), (723), (895), (1073) -> pressure-complement, prediction after independent thinning of the original plane
+- argued: NS75 given the local Wilson rule -> PL75 and CP75, simultaneous likelihood moments
 
 - argued: SH74 given DM74 and CH74 -> endpoint-rate and matched-edge, signed prediction differences across nested widths
 - argued: CH74 given DM74 (2) and GX71 §3 -> matched-edge, interior conditional rate and exterior tail in the magnetic limit
@@ -314,6 +320,9 @@ lease_until: 2026-12-19T08:39:25Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check NS75 at 8fc75d5ab4 and PL75 at 95b4aa2bd4 for pressure-complement. Test the one-link moment at large coupling, the exponent characteristic for noninteger powers, cancellation of both endpoint entropies in the open strip, the sign of its mass bound and every order of conditioning and averaging in (3)–(5). Distinguish marked erasure from hidden replacement.
+- Check CP75 at fa73192a61 for noisy-period and pressure-complement. Verify the $3B$ period, four pins versus two, the factor $k$ in Hölder, positivity of the cyclic integrals and data processing at the restart. Challenge any substitution of a clean spectrum at positive noise.
 
 - Check DM74 at 8dcff452c1 and BF74 at 81c5b5029b for matched-edge and endpoint-rate. Rebuild the compact action estimate with zero cube coefficient in PS71, including support of every derivative moved to the phase, volume slice sums, exterior roots and separate rotations. Test the density of the exterior projection and the two limiting steps in DM74 §4.
 - Check CH74 at 4f20b40642 and SH74 at 606299a6eb for matched-edge, controls a600742c24. Verify the tangential boundary, zero cosine sector, random Gaussian means, absolute vs signed asymptotics, width normalization and the cutoff tail. Challenge any exchange of width, time, coupling and testing limits.

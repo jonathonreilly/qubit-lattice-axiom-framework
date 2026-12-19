@@ -3,6 +3,10 @@ lease_until: 2026-12-19T04:49:33Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 70 estimates.** Put $L=\beta^{2/5}/\log^{A_0}(2\sqrt\beta)$ for a sufficiently large fixed power. Use the same $j(0),\delta$ and ordinary Wilson circles as round 69. Their lower bounds hold with this larger $L$ in place of $L_\beta$, including arbitrarily small exponential constant at large margins. Thus $L\gamma_\beta\to0$ for any positive endpoint rate on the specified joint sequences. The upper radius has not moved. At $d\asymp L$, $s\ge d$, at least one of two pin pairs has nearly unchanged **averaged** score square for most shifted starts at the block lengths in MV70 (6). A uniform strict block contraction through lengths $O(L)$ fails even after integrating over the pins. [PL70](../../../../../research/mass-gap/ym4d-20261215/followup/plane70.md) · [RT70](../../../../../research/mass-gap/ym4d-20261215/followup/rate70.md) · [MV70](../../../../../research/mass-gap/ym4d-20261215/followup/shift70.md)
+
+**Same-state test.** On every sequence of stationary Wilson Gibbs states the fixed magnetic plane lists in MF70 give a color-invariant free Maxwell sector at diverging inverse spacing $m\le C L$. Its centered buffered reading has a $T^{-8}$ return and no positive edge. Selecting jointly ergodic phases gives the simple vacuum on the whole MA63 buffered completion there. The argument uses the prior infinite-plane join. It does not identify the intended continuum theory. [PH70](../../../../../research/mass-gap/ym4d-20261215/followup/phase70.md) · [XC70](../../../../../research/mass-gap/ym4d-20261215/followup/cross70.md) · [MF70](../../../../../research/mass-gap/ym4d-20261215/followup/field70.md)
+
 **19 December 2026 UTC, round 70 selection.** Use one lead cycle from 271d14e6f with main 8b11ae2bb. Try the summed score of shifted bridges and the loss of conditional information in both directions, including low forces. Test the spatial-tail and displaced-circle alternatives at fixed coupling. Require the same spatial normalization and no assumption of a gap in the estimates. Reverse a comparison that still accepts a massless power as a proof of the rate. Keep the separate nontrivial calibration, totality and vacuum obligations. One writer, no independent check.
 
 **19 December 2026 UTC, round 69.** For the ordinary Wilson circle in round 68 put $J=\log(2\sqrt\beta)$, $L_\beta=\beta^{1/3}/J^{A_*}$ for a sufficiently large fixed power, $r=\min(s,B,L_\beta)$, $M=\min(s,B,\beta^{1/3})$. Each of $j(0)/\beta$ and $\delta$ is at least $c r^{-4}e^{-CB/r}$. Up to log powers, $j(0)/\beta+E[p^t\Sigma p]/(\beta^2N)\lesssim M^{-4}$, $j(0)/\beta\lesssim M^{-2}\sqrt\delta$ and $\delta\lesssim M^{-3}/B$. The last uses PA66 and H37. Keep round 68 for its sharper logs on the shorter range. [IM69](../../../../../research/mass-gap/ym4d-20261215/followup/image69.md) · [FP69](../../../../../research/mass-gap/ym4d-20261215/followup/force69.md) · [VP69](../../../../../research/mass-gap/ym4d-20261215/followup/price69.md)
@@ -75,6 +79,13 @@ lease_until: 2026-12-19T04:49:33Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PH70 given CU52 and two-slab (703)–(708) at 65a58dd12 -> matched-edge, physical cutoff sector
+- argued: PL70 given SR40, CW40, SF40 and their centered singleton and time-odd estimates -> endpoint-rate and matching
+- argued: RT70 given PL70, MP69, SH69, PA66 and positive transfer -> endpoint-rate and pressure-complement, necessary length
+- argued: XC70 given CU52 and the harmonic expansion in PH70 -> stationary-law inputs for field matching
+- argued: MF70 given PL70, RT70, XC70 and their local estimates, PH70 and MA63 for simplicity -> matched-edge, excluded calibrations
+- argued: MV70 given FL64, PA66, H37, FP69 and RT70 -> endpoint-rate, loss over shifted blocks
 
 - argued: IM69 given H17.3, SR40, CT34 §6, H37 and PR68 -> endpoint-rate
 - argued: FP69 given IM69, the reversed pairing of H37 and EP68 -> endpoint-rate
@@ -200,6 +211,11 @@ lease_until: 2026-12-19T04:49:33Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check PH70 at b0a46b8a2 for matched-edge. Verify the common-cut argument with two-slab (703)–(708) at 65a58dd12, polynomial inversion with moving exterior, cancellation of the first temporal gauges and absence of a physical null sector.
+- Check PL70 at 616609bed and RT70 at a42aaf078 for endpoint-rate and pressure-complement. Test the three-plane convolution before the third integration, the reflected join in every suffix bound, the angular layer error, the log margin, the multiplied electric source and the order of the two large constants.
+- Check XC70 at 77094137a and MF70 at e662cf911 for matched-edge. Test the modified crossing in unprojected temporal gauge, open-color bond reflection, the DLR use of the high moments, arbitrary normals and the inherited semigroup on bounded invariant products.
+- Check MV70 at 307231c11 for endpoint-rate. Verify both remaining distances, the backward mean, block entropy versus terminal Fisher information and the two distinct quantifiers in §3.
 
 - Check IM69 at 3673d6bb4 and FP69 at 39c704605 for endpoint-rate. Verify the clamped frames on both kinds of faces, signed swaps in individually centered frames, and each use of a divergence across the pin.
 - Check VP69 at 0e3f27e14 for endpoint-rate. Reconstruct the mixed derivative with a fixed contracting generator, then the simultaneous clipped translations and the two choices at small information.

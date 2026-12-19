@@ -3,6 +3,10 @@ lease_until: 2026-12-19T21:53:07Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 92 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources92.md) 37fcb8b0fc. AR92 bounds the information density added by the second arc by $(14/15)\beta\,18^{1-w}$ in the spatial-first, long-gap upper limit at fixed $\beta,w$ with disclosed holes at $1/36$. ME92 recovers order $j^{-3}$ even from one erased spatial row per side at separation $j=am$ in its growing weak-coupling window. CU92 and VS92 bound information between two actual noisy step lists below even at arbitrarily late times. At the shorter length $m\le\beta^{1/12}$ the VS92 lower has polynomial prefactor $c_\delta r^2m^{-5}$ for $r$ steps per list. All 13 named obligations remain open. Independent verification pending.
+
+**Next test.** At fixed coupling take one strip of fixed width observed as in AR92 and one entirely raw distant row. Expand the information by random priorities on spatial cubes of the strip. Bound the change in each prediction from adjoining the earlier observations outside radius $R$ when the remote row is given. The required bound must survive space first and arbitrary time separation before $R$ grows. The local contribution alone misses this term. Test uniformity against ME92 and the size-dependent binary transfer in the handoff. The physical pressure rate needs a separate estimate.
+
 **19 December 2026 UTC, round 92 selection.** [Search and tests](../prior/round92.md). Open a single empty arc and account for both noisy cuts against one normalization. Then test the surviving density at fixed width using repeated and partial observations. Preserve the spatial limit first.
 
 **19 December 2026 UTC, round 91 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources91.md) 3115156da7. At fixed coupling SL91 gives a Wilson strip conditional information upper of $36\pi\beta\lambda^w$ per spatial site under the stated channels with $\lambda\le1/2$. For two groups of noisy cuts separated by unobserved gaps on the ordinary torus, MG91 (2) places the information density between $G_{16b}/l^3-144\pi\beta\lambda^{b-1}$ and $(2G_{2b}-G_{16b})/l^3$, $b=w+1$. The possible residual survives in those readings. AT91 bounds the entropy lost on removing tied cells. FU91 and CH91 recover the relative tail from sparse future readings and the starting observation. SG91 controls the second label on bounded-degree lists. WI91 rules out a uniform absolute comparison for all masks. All 13 named obligations remain open. Independent verification pending.
@@ -235,6 +239,11 @@ lease_until: 2026-12-19T21:53:07Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AR92 given the positive Wilson transfer, SL91 for the other channels and CP75 for limits -> noisy-period and pressure-complement, one return cost and fixed-width information increase
+- argued: CU92 given RE71, RT70 and PS71 for the long scale -> noisy-period and force-rate, simultaneous forward scores and lower on two observed steps
+- argued: ME92 given H17.3, BF74 (4), MG91 and GI78 (3) -> noisy-period, recovery and two-sided order in the short weak-coupling window
+- argued: VS92 given CU92, ME92, H17.3, MF70 §2, PL70 §4 and RT70 §1 -> noisy-period, polynomial prefactor at late times for disclosed erasure
 
 - argued: MG91 given SL91, OP86 and CP75 -> noisy-period and pressure-complement, two-sided comparison for four separated noisy strips
 - argued: SL91 given PL75 and two-slab (708), (723), (896), (1072) -> noisy-period, exponential conditional screening in strip width
@@ -559,6 +568,10 @@ lease_until: 2026-12-19T21:53:07Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AR92 65c97adb42 for noisy-period and pressure-complement. Test the diagonal return weight, joint information projection, first-hit path weights, mask mean and fixed width before long gaps. Controls b4f7f220ee.
+- Check CU92 13d4edd2fd and VS92 2358125dd0 for noisy-period and force-rate. Verify the simultaneous unitary substitutions, odd pair sign, RE71 length, channel inversion, short-range annulus estimate, inactive paths, flag averaging before the secant and the $r^2$ gain. Controls b4f7f220ee test selected identities only.
+- Check ME92 a6cf4bfa29 for noisy-period and VS92. Verify joint connectivity of the planar grids, locality and centering in (2), tree-gauge error, BF74 conditional entropy packing, typical masks and the GI78 pressure window. Controls b4f7f220ee.
 
 - Check SL91 5e3d8cd530 and MG91 f9ba18208e with upper da79306b02 for noisy-period and pressure-complement. Verify the heat trace differential inequality, Lipschitz constants, erased paths, comparison under the actual display, both retained margins, four-row normalization and period versus gap. Controls 9f9e7195f4 and 3147a2314b.
 - Check CH91 c214def15f and FU91 04619691ec for noisy-period. At two-slab 0b913bf9d5 verify (708), (723), (737), (895), (1070)–(1074), reverse entropy with a single common row, output projection, the countable exception, finite return for the singular channel and joint deconvolution. Check AT91 2528b7cbd8 especially (4) for every translated cell and the increasing quantizations. Controls 7606b5ab1e.

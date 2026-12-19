@@ -3,6 +3,10 @@ lease_until: 2026-12-19T10:41:00Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 78 handoff.** [Results, sources, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources78.md) through 1d0a6e4f78. [GI78](../../../../../research/mass-gap/ym4d-20261215/followup/growing78.md) at 9e7734744b gives $J_\eta(j)=-3\int\log(1-e^{-2jE})+O(\sqrt\epsilon/j)$ uniformly for $1\le j\le\epsilon^{-1/4}$, $\epsilon=\beta^{-1/3}\log^{2/3}(2\beta)$. With $j\to\infty$, $j^4\epsilon\to0$ the coefficients of $j^{-3}$ in the information and $j^{-4}$ in the one-step loss are $\pi^2/240$ and $\pi^2/80$. This uses the earlier CB66 pressure estimate. [PW78](../../../../../research/mass-gap/ym4d-20261215/followup/power78.md) at e13b97bd59 gives fixed-patch information decay $O_{\beta,A}(R^{-1/128})$ against the entire exterior, conditional on invariants. [WD78](../../../../../research/mass-gap/ym4d-20261215/followup/width78.md) at f3a5fe7100 gives linear common reading radius at fixed advantage for a hypothetical LC77 symbol. [AX78](../../../../../research/mass-gap/ym4d-20261215/followup/aspect78.md) at 5d194168d4 defeats a uniform extrapolation from [CY78](../../../../../research/mass-gap/ym4d-20261215/followup/loops78.md)'s cubic coefficient by a factor at least of order $j^5$ with $\beta$ taken large first. All 13 named open obligations remain. No independent verification, fixed-coupling zero residual, positive physical exponent or matched nontrivial total construction with unique vacuum.
+
+**Next test.** Keep the endpoint pair in the doubled trial of two-slab (721). Bound the divergence per spatial base $a_\beta(2j)-J_\eta(j)$ from below by a positive fraction of $a_\beta(2j)$ along unbounded separations at each fixed large coupling in a maximizing state of (722). GI78 supplies the fraction only on the short range. Test the retained and discarded endpoint tails separately with MR78. A bound on $J(j)-2J(4j)+J(7j)$ cannot see a constant residual. Preserve the independent physical-rate question and the round 77 endpoint test.
+
 **19 December 2026 UTC, round 77 handoff.** [Results, sources, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources77.md) through 627fa9fdea. [OB77](../../../../../research/mass-gap/ym4d-20261215/followup/observe77.md) at f52d160301 and [PT77](../../../../../research/mass-gap/ym4d-20261215/followup/posterior77.md) at 27873e5462 bound the noisy full Wilson prediction on average and pointwise. For $U=N j(0)/(2\beta)>0$, $L=1+\log_+(\sqrt N/U)$ the half-signal interval extends through $c/\min(\beta N,N/U,\sqrt{NL}+L)$. [CA77](../../../../../research/mass-gap/ym4d-20261215/followup/caps77.md) at 5ffbca83a0 shows a square-root volume loss after separate restrictions of the arcs. [SY77](../../../../../research/mass-gap/ym4d-20261215/followup/symbols77.md) at a432a92956 and [LC77](../../../../../research/mass-gap/ym4d-20261215/followup/local77.md) at ac0f2e3efb bound both the entropy rate loss and the one-site error for relative-tail symbols given a noisy distant plane and the masked starting plane. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks77/CONTROLS.txt) at 627fa9fdea. All 13 named open obligations remain. No matched physical exponent, proof of nontrivial totality or vacuum uniqueness, or independent check.
 
 **Next test.** In the exact derivative split the unlabelled covariance into the mean within labels and the covariance of label means. Use the positive variance of the within-label covariance against the two negative traces in the handoff. Track the spatial directions selected by the label before spending a full squared overlap. A posterior pair at positive time must share the same observation. For the residual, bound how far the decoder must look in the starting plane when a small extra fraction of those readings is withheld. Keep the inner and outer probabilities distinct.
@@ -159,6 +163,21 @@ lease_until: 2026-12-19T10:41:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GI78 given CB66, AC66, TP65, PN65, BR65, XC70 and two-slab (708), (721)–(724) -> pressure-complement and thermal-tails, uniform short range and one-step loss
+- argued: TP78 given the Wilson torus and the normalization of (721) -> thermal-tails, separate fixed-period calculation including period two
+- argued: ME78 given FG78, the density bound of AX78 and two-slab (721)–(724) -> pressure-complement, fixed-lag entropy
+- argued: AX78 given FG78, CY78 and two-slab (721)–(723) -> pressure-complement, eighth power and failure of uniform sparse extrapolation
+- argued: FG78 given GX71 (2) for a single path and the Wilson Gibbs rule -> AX78 and ME78, fixed geometry
+- argued: TH78 given SC78, TR78, ER78 and two-slab (1070) -> pressure-complement, sparse reveals and adaptive queries without feedback
+- argued: SC78 given QJ78, PW78, TR78 and two-slab (500)–(504), (708) -> pressure-complement, site count independent of diameter
+- argued: CY78 given MR78, QJ78, PW78 and two-slab (708), (710) -> pressure-complement, first sparse coefficient
+- argued: PW78 given QJ78, MA63, TR78, ER78 and two-slab (500), (708) -> pressure-complement, power for the whole exterior
+- argued: QJ78 given PL75 and two-slab (500)–(506), (512)–(514), (708), (721)–(724) -> pressure-complement, conditional exterior power
+- argued: ER78 given MR78, TR78, WD78 and two-slab (506), (512)–(514), (698)–(701), (708), (823)–(825), (1070), (1074) -> pressure-complement, missing annulus
+- argued: MR78 given TR78, WD78, SY77 and the stated two-slab inputs -> pressure-complement, masked starting cube
+- argued: TR78 given MA63, WD78 and two-slab (708), (710), (721)–(723), (747) -> pressure-complement, clean cube against entire plane
+- argued: WD78 given SY77, LC77, BX71, ZP72, PL75 and two-slab (708), (721)–(723), (747), (1070)–(1074) -> pressure-complement, common reading radius
 
 - argued: PT77 given VA67, SD76 and OB77 -> endpoint-rate, pointwise interval with volume and signal cost
 - argued: OB77 given VA67 and SD76 -> endpoint-rate, conditional entropy and interval average
@@ -357,6 +376,13 @@ lease_until: 2026-12-19T10:41:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check GI78 at 9e7734744b for pressure-complement and thermal-tails. Verify the infinite-state fourth moments, cubic comparison on the wrapped marginal, seam cost, division by the number of intervals before changing the conditioning, root disclosure, exponential moments at arbitrary endpoints and the weighted induction through the last scale. Controls 1d0a6e4f78.
+- Check ME78 at 8ca0c96341 and TP78 at 7374349537 for the same obligations. Reconstruct the common frame, compact extensions with the exact complement, both entropy inequalities and the determinant limits. Verify the twist extremum and both vertex factors, including period two. Compare TP65 and CB66. Controls 8d8b7c5756.
+- Check FG78 at f06b6e772a and AX78 at 5d194168d4 for pressure-complement. Check the zero atom, conditional fiber and bad event before removing the chart cutoff, the simultaneous color average, uniform trace estimate, packing and successive limits. Controls 8d8b7c5756.
+- Check QJ78 at f26559dbcc and PW78 at e13b97bd59 for pressure-complement. Verify the cancellation across the chosen strip, conditioning on the complement of the union, resampling with the shared exterior, inversion, growth of dimensions and averaging against unchanged exterior data. Controls 242cc0dfaf.
+- Check CY78 at 3006450bdc, SC78 at 5f1aa31e8f and TH78 at c083d509a7 for pressure-complement. Verify loop multiplicities and the uniform remainder, thinning of connected components, induction over separated lists and adaptive density estimates on one answer space. Controls 242cc0dfaf.
+- Check WD78 at f3a5fe7100, TR78 at 17af471bce, MR78 at c10aa5942e and ER78 at c4fb6255ce for pressure-complement. Rebuild the priority sums with infinite transverse reach, the almost-everywhere step, truncation against the true and rejoined laws, the trace exponent, ergodic decomposition and the two exterior limits. Controls 242cc0dfaf.
 
 - Check PT77 at 27873e5462 and OB77 at f52d160301 for endpoint-rate. Reconstruct both likelihood experiments, the location of the log, the single denominator, rare covariance truncation and the derivative comparison including the positive-time posterior. Check uniformity in period, sublist size and small signal. Controls 627fa9fdea.
 - Check CA77 at 5ffbca83a0 for endpoint-rate. Verify the sign symmetry with the far pin fixed at $d=2$, the gauge moment and conditional Fourier bounds with spatial action, the entropy of the temporal links and all errors after dividing by the small normalization. Controls 627fa9fdea.

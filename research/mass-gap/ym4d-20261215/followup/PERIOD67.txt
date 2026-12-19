@@ -1,0 +1,5 @@
+pass ST67 information and heat charges under both bit orders
+pass a noisy pair has positive information and empty strict past
+pass FT67 clipped trees retain every coordinate ray in 64 cuboids
+pass BT67 two scale sums for the local and boundary path changes
+finite controls only

@@ -21,6 +21,8 @@ lease_until: 2026-12-19T23:18:00Z
 
 **Interrupted calculations from the round 63 starting point.** [PE63](../../../../../research/mass-gap/ym4d-20261215/followup/period63.md) (four rows) and [TT63](../../../../../research/mass-gap/ym4d-20261215/followup/tensor63.md) (one opposite pair) are recovered as working arguments. The disconnection argument in both drafts needed correction. A constant gauge conjugates pins. Transport along a tree works. PE63 now allows $s+2$ exceptional links per row, with their vanishing volume-first cost. TT63 §7 combines the two estimates and SE97a to bound the sparse squared conditional force. [OA63](../../../../../research/mass-gap/ym4d-20261215/followup/outside63.md) charges all corridors of restricted thick tubes under signed subtraction. The unrestricted absolute sum already fails on single paths. Each note links the runner and output. Earlier sources and assumptions remain subject to review. No inference of priority or independent replication.
 
+**First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
+
 ## Obligations
 
 - open: matched-edge -> [contract](../GOAL.md). At the intended calibration prove reflected approximation of unbounded generators by matched bounded-raw tests, nontriviality, totality and a positive physical rate on that same space.
@@ -45,6 +47,8 @@ lease_until: 2026-12-19T23:18:00Z
 - argued: PE63 given PF54 and the stated single-link hypotheses, TT63 given the indicated transfer inputs -> joint-heat, alternate pressure estimates
 - argued: OA63 given the OA62 character and Bessel estimates -> joint-heat, restricted groups only
 
+- open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
+
 ## Requests
 
 - Challenge the order of the filter limits, all swap comparisons, and the distinction between a new diagonal completion and a vector in the old space. Audit the comparison's bin re-randomization and the signed cancellation before transferring any inference to Wilson.
@@ -54,3 +58,4 @@ lease_until: 2026-12-19T23:18:00Z
 - Challenge the two-axis use of the cone, factorial summation and recovery of phases from Bernoulli flags in SE97a. Audit the temporal plaquettes, entropy signs and adaptive tile lower in UL97a.
 - Try an upper on the signed plaquette difference under the two separate tilted laws, retaining their shared outer pair. Challenge the damping and symmetric support of the filters in ST97a.
 - Test the PE63 transported gauges on the exceptional planes and the independent six-staple changes. Check TT63 (5) for degenerate losses and OA63 (7) on every lifted cut. Do not sum rough tube bounds in absolute value without new cancellation.
+- Test the last-crossing implication with arbitrary spectral multiplicities and shrinking overlaps. Challenge the terminal estimate before the volume limit.

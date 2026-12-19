@@ -119,3 +119,17 @@ Related sources include the [two-slab draft][two] (442), (727) for different obs
 
 [mirror]: https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P
 [two]: https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/0b913bf9d5812230fbdd43f81f46ab9969deda5b/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md
+
+## 6. An absolute threshold test on just one list
+
+There is a simpler sufficient test for the **full** orthogonal complement. The threshold here is absolute on the entire volume. Let $K$ satisfy (3). Then
+$$
+ \max_{0\le k<K}J_{2^k B}<1/400
+ \quad\Longrightarrow\quad
+ J_B\le Z_B-1\le12J_B,\qquad r_1^B\le12J_B.                       \tag{5}
+$$
+No small terminal heat assumption is needed beyond the finite stopping rule. Indeed put $x=Z_b-1$, $y=Z_{2b}-1$. Then $y\le x^2$ by summing over the excited spectrum, and the proof of (3) gives $Z_{2^K B}-1\le e^{-2A}(Z_B-1)/16\le1/16$. If $Z_B-1>1/3$, some consecutive pair has $x>1/3$, $y\le1/3$. At this crossing the probability of the excited set drops by more than $1/20$. For $x\le1/2$ it drops from above $1/4$ to at most $1/5$ by $y\le x^2$. For $x>1/2$ it drops from above $1/3$ to at most $1/4$. But total variation is at most $\sqrt{\delta_b}$ by factoring the difference of squares of the root probabilities, Cauchy and the Hellinger bound in §1. Thus (1) precludes that crossing. Apply the one-period corollary of §1. This is also a rational check of the threshold, since $(1/4-1/5)^2=1/400$.
+
+In particular, for a sequence of boxes, it suffices to bound the later costs separately by the same absolute threshold and the first by $e^{-g aB}/12$ at periods with $aB\to\infty$, $g>0$. Then $r_1^u\le e^{-g a u}$ for every integer $u\ge1$, uniformly after every surviving wait. This removes summation, the second list and an exponential accuracy requirement at every later period in this small-heat regime. It cannot replace (2) for general large heat. It leaves the actual Wilson bounds, the match of these boxes and nontriviality open.
+
+For a check against an invisible sector take just a vacuum and one excited eigenvalue $r=e^{-a/L^2}$, and a symmetric two-state kernel with uniform Perron vector. The first cost satisfies $J_B\to0$ if $aB=o(L^2)$ despite $r^B\to1$. In this symmetric example use $J_B\le G_B-G_{2B}\to0$ and do not assume equality with $\delta_B$. Some later dyadic cost must exceed $1/400$ by the crossing argument. For a massive Bose control with $mC_*>3$ in §3, $G_B=o(1)$ makes the maximum small by (1). For the massless control the divergent $G_B$ forces a crossing on the infinite list for every sufficiently large finite box. These uses only need $\delta_b\le J_b\le\Delta_b$ and a simple top. For an abstract spectrum one may take $\delta_b$ itself as the cost. An additional exact vacuum would break the terminal argument.

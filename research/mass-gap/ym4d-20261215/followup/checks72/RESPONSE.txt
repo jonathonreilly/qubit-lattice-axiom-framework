@@ -1,0 +1,5 @@
+local rows by absolute coefficient in units 1/30 {((1, 40), (2, 6), (5, 2), (7, 4)): 32}
+local solve and periodic minimization agree 1024 entries
+two-periodic exact Rayleigh above ten True value 10.591397147
+raw and eliminated energies 384 1024/3
+parity signed action Counter({64: 32}) Rayleigh 32/3

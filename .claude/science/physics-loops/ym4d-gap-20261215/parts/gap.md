@@ -3,6 +3,10 @@ lease_until: 2026-12-19T14:42:01Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 83 handoff.** [Results, failed extensions, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources83.md) through cf4f687a91. AR83 and PS83 control the clean force predicted from a heated starting row with all three other pins available. DG83 gives the corresponding weighted sum of clean polynomial projections. TR83 controls a recomputed conditional score as starting links are heated and outgoing links revealed. BN83 rules out a uniform clean inference for arbitrary inputs of the single-color channel. SQ83 shows why that example fails for two identical arms. All 13 named open obligations remain. No independent verification, physical exponential upper, zero residual, unique vacuum or matched nontrivial total construction.
+
+**Next test.** Bound the unweighted high-degree tail in DG83 (3) on the squared Wilson law, or refute the stretched exponential proposed in the handoff there. Keep the information decay question separate. For the residual continue the signed three-row test in TR82.
+
 **19 December 2026 UTC, round 83 selection.** [Prior search and tests](../prior/round83.md). Work on endpoint-rate at the two true pins. Try to improve the square-root information loss for the full force using both step mixtures and an observation interval. Test the Jacobian, the covariance sign and the spatial volume dependence. The residual and the continuum contract remain separate.
 
 **19 December 2026 UTC, round 82 handoff.** [Results, failures, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources82.md) through 942d71f2d6. [Prior search](../prior/round82.md). PO82 gives a uniform plaquette exterior prediction estimate. BT82 and HP82 improve the late mean four-row bound and the upper with fixed slack to $C\sqrt{1+t}e^{-28t}$ in auxiliary heat time, at fixed $\beta\ge1$ with spatial volume first. ST82 fixes the information of every clean pair under selections of cost $o(V)$. HP82 identifies the whole force profile with one row heated against any other clean row. In the middle interval TR82 and DS82 require a signed contribution from simultaneous high singular values on three pairs even after deleting a growing neighborhood, if $s_*>0$. All 13 named open obligations remain. No independent verification, zero residual, physical exponential upper or matched nontrivial total construction with unique vacuum.
@@ -181,6 +185,13 @@ lease_until: 2026-12-19T14:42:01Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AR83 given FL64 and PA66 for the physical sum -> endpoint-rate, simultaneous predictions over a heat interval
+- argued: PS83 given AR83, FL64 and PA66 -> endpoint-rate, four-row projections with the shifted price
+- argued: DG83 given AR83, PS83 and GR29 (GR5) -> endpoint-rate, weighted clean polynomial projections
+- argued: TR83 given the Wilson conditional product and PA66 for summability -> endpoint-rate, simultaneous heat and revelation
+- argued: BN83 given the single-color channel of TR83 with arbitrary input -> endpoint-rate, counterexample outside the full Wilson law
+- argued: SQ83 given BN83 -> endpoint-rate, suppression of the example by squaring
 
 - argued: PO82 given the Wilson Gibbs rule and TR78 (5) for the undifferenced estimate -> thermal-tails, fixed polynomial exterior predictions
 - argued: BT82 given PO82, CP75 (3), CI62 and the sphere heat expansion -> noisy-period, late four-row mean
@@ -431,6 +442,10 @@ lease_until: 2026-12-19T14:42:01Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AR83 at 0801a0e6b2 and PS83 at b06b425414 for endpoint-rate. Verify the two conditional reference densities, opposite invariant frames, signs in the heat equations, retained arc data and shift of both time indices. Controls cf4f687a91.
+- Check DG83 at c33d7dcc03 for endpoint-rate. Test the norm of the inverse heat lift with arbitrary simultaneous polynomial coefficients, the rotated conditional product, degree weights and the dyadic sum.
+- Check TR83 at 99110a27b8, BN83 at 7334307bcd and SQ83 at f65817280f for endpoint-rate. Check the reveal derivative and both information costs. Verify the two list sizes, the marginal score bound without a density lower bound and the same-collection quantifier after squaring.
 
 - Check PO82 at 0caa4281f8 and BT82 at deab3b27d2 for thermal-tails and noisy-period. Verify the polynomial insertion, its uniform cost, the two normal directions, the sign channel and the conditioning on finite shells in mixtures. Controls 606a975424.
 - Check ST82 at b66f987689 and HP82 at dd09844f1f for subcubic-heat and force-rate. Reconstruct the time-reflection estimate under subextensive selection, the conditional tile bounds, saturation and the path-grid argument. Controls 606a975424.

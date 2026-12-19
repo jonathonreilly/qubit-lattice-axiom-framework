@@ -63,7 +63,7 @@ On bounded energy sets (5) converges uniformly on the cone to
 $M(E,P)=\widehat g(P)\int a(t)e^{-tE}dt$
 by rapid decay and ordinary Riemann sums. Thus the inverses converge uniformly on the spectral supports. The exponential estimate controls the region beyond any fixed energy.
 
-Here are two consequences at the cutoff. Write $b_*^2=\sup_m D_m(\psi)$, and take $Wm$ as an upper bound on every width of the enlarged box, increasing $W$ for rounding. By (4), (6), raw contraction and [MA63 (2)](match63.md) applied to $G_m$,
+Here are two consequences at the cutoff. Write $b_*^2=\sup_m D_m(\psi)$, and take $Wm$ as an upper bound on every width of the enlarged box, increasing $W$ for rounding. For all sufficiently fine cutoffs, by (4), (6), raw contraction and [MA63 (2)](match63.md) applied to $G_m$,
 $$
  \|1_{[0,h]}(H_m)[F_m]\|^2\le C b_*^2\min(1,W^2h^2),\qquad
  \|1_{[K,\infty)}(H_m)[F_m]\|^2\le C b_*^2 e^{-uK/4},             \tag{7}
@@ -78,7 +78,7 @@ Conversely multiply $M$ by a continuous energy cutoff equal to one through $K$ a
 
 ## 4. Scope checks and decision
 
-* If the only desired conclusion is simplicity, even **one** compactly supported smooth smear within the buffer with nonzero integral and bounded raw second norm suffices. Its multiplier converges uniformly near the cone vertex to a continuous function nonzero there. Apply MA63 to that average and divide on a small energy interval. A sign-changing or zero-integral average can lose the zero sector. This simpler test gives no inverse at arbitrary energies.
+* If the only desired conclusion is simplicity, even **one** compactly supported smooth smear within the buffer with nonzero integral and bounded raw second norm suffices. Its multiplier converges uniformly near the cone vertex to a continuous function nonzero there. Apply MA63 to that average and divide on a small energy interval. A zero-integral average can lose the zero sector. This simpler test gives no inverse at arbitrary energies.
 * In [SF97a](filters97a.md) every added static direction must fail (1), indeed its values tend to infinity by (7) and concentration in shrinking bands. The example has convergent reflected two-point Grams at all finite forward delays. Hence these Grams alone cannot replace (1). Subtracting contact terms before testing $D_m$ also need not bound its **actual** pairing with $\psi$.
 * On any nontrivial total construction meeting (1) generator by generator, simplicity follows on these ergodic phases. The same conclusion need not hold on a mixture with a static label. On a chosen physical calibration test (1) on genuinely proposed renormalized observables, then test nonzero norm of their bounded-raw averages and the late spectral rate there. If the raw contact term diverges on $\psi$, this sufficient route for that observable stops. Neither the physical bare running nor density of such fields has been proved.
 

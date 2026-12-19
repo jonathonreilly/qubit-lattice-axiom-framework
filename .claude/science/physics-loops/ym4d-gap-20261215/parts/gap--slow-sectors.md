@@ -17,6 +17,8 @@ lease_until: 2026-12-19T23:18:00Z
 
 **Fixed coupling on the true transfer.** [SE97a (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/signed97a.md) bounds prediction of a plaquette from exterior radius $r$ given the invariant component by $C_\beta\sqrt{\log(2+r)/r}$ in information. The first $p\le1/12$ of the signed reveal integral costs at most $C_\beta p^{14/3}\sqrt{\log(2/p)}$ per base. [UL97a (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/unlabelled97a.md) and SE97a §5 remove the integrated unlabelled exterior and local terms in the spatial-first order. Even adaptive bounded tiles and conditional Gibbs predictors with a bounded spatial first moment of oscillations pay at least the full residual $a(\infty)$ in relative entropy density. [SE replay](../../../../../research/mass-gap/ym4d-20261215/followup/signed97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/SIGNED97A.txt), [UL replay](../../../../../research/mass-gap/ym4d-20261215/followup/unlabelled97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/UNLABELLED97A.txt). Retire the empty-neighborhood argument at fixed positive density. Disjoint extra cycles have overwhelming probability. Only the exterior conditional on both distant rows remains in that integral.
 
+**Closer tests of the obstructions.** [LR97a](../../../../../research/mass-gap/ym4d-20261215/followup/localratio97a.md) replaces the two random stopping times of PE97a by two tilted inner histories and a common link and interpolation parameter. The signed plaquette read is bounded. Generating the three independent draws conditional as specified can still be exponentially costly. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/localratio97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALRATIO97A.txt). [ST97a](../../../../../research/mass-gap/ym4d-20261215/followup/separated97a.md) strengthens the SF97a obstruction to include convergence of all separated raw two-point functions of the added readings. Keep the near-origin test. [WM97a §7](../../../../../research/mass-gap/ym4d-20261215/followup/wires97a.md) needs no spanning component.
+
 ## Obligations
 
 - open: matched-edge -> [contract](../GOAL.md). At the intended calibration prove reflected approximation of unbounded generators by matched bounded-raw tests, nontriviality, totality and a positive physical rate on that same space.
@@ -35,6 +37,9 @@ lease_until: 2026-12-19T23:18:00Z
 - argued: UL97a (1)–(2) finite unconditionally, conditional minimum given the fixed-list collar argument in SE97a -> noisy-period
 - open: labelled-exterior -> noisy-period. Estimate the weighted polynomial conditional means of SE97a §§2–4 at fixed revealed cycles, uniformly in their increasing count. Control the moving denominator. Test approximation of the labelled action to arbitrarily small entropy density by predictors with finite first spatial moment at each accuracy.
 
+- argued: LR97a given PE97a -> joint-heat, actual sampling cost
+- argued: ST97a given the SF97a inputs -> matched-edge, insufficiency of separated-time tests
+
 ## Requests
 
 - Challenge the order of the filter limits, all swap comparisons, and the distinction between a new diagonal completion and a vector in the old space. Audit the comparison's bin re-randomization and the signed cancellation before transferring any inference to Wilson.
@@ -42,3 +47,4 @@ lease_until: 2026-12-19T23:18:00Z
 - Challenge the finite stopping rule, positivity of the two summands, diagonal control with increasing multiplicity, and normalization of the independent arc estimator in PE97a.
 - Verify the mesh fill multiplicities, compression denominator with hidden longitudinal noise, and the two distinct windows in WM97a. Test the fixed-coupling estimate for a full mesh together with the omitted conditional information.
 - Challenge the two-axis use of the cone, factorial summation and recovery of phases from Bernoulli flags in SE97a. Audit the temporal plaquettes, entropy signs and adaptive tile lower in UL97a.
+- Try an upper on the signed plaquette difference under the two separate tilted laws, retaining their shared outer pair. Challenge the damping and symmetric support of the filters in ST97a.

@@ -1,0 +1,12 @@
+pass PR68 forward and reverse contractions vanish in flat frames only with aligned colors
+pass RW68 perpendicular defects and the final face chord
+pass IN68 paired shell leaves a second difference
+pass KS68 time strips, spatial seams and separate first and second moments
+pass IN68 rounding slack for the two interior lengths
+pass CU68 cubic trapezoid error with both terminal signs tested
+pass CU68 common conjugation and a nonzero derivative through the paths
+pass CU68 high-precision trace against squared spectral entries
+pass CU68 skew two-step insertion and late lower extrapolation
+pass Gaussian reference pin variance via independent Schur complements
+Gaussian ratios at B=8,16,32,64 [[1.19217, 2.21094], [1.04035, 1.36638], [1.00975, 1.15217], [1.00242, 1.06994]]
+pass Gaussian force and information approach the fourth-power benchmark

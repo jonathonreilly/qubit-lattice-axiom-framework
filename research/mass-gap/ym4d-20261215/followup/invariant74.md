@@ -106,3 +106,23 @@ The second line uses the equality event against the joint conditional law and th
 Already $K=2$ and one sufficiently large **fixed** $a$ give a lower limit above $1/3$ in (8). One can store only these eight invariant bits, one on each face, in every block and take the other blocks' bits as $Z$. The resulting nonnegative influence matrix has lower limiting spectral radius at least $8/3$. In particular this version uses neither antipodal changes of exterior labels nor conditioning on a specially arranged background.
 
 The obstruction concerns absolute one-block conditional comparisons **across a common boundary**. It does not concern tests restricted to block cores a positive fraction of the block length away, or a signed estimate using the relative orientation of propagating modes. Sending the patch size to infinity first, using a uniform-in-exterior Gaussian assertion or inferring long-range propagation from agreement across one step would exceed the proof. No mass-gap conclusion follows from the failure of this contraction test.
+
+## 5. A conditional information lower bound proportional to the face area
+
+The agreement cannot be explained by a single latent bit on the whole face. For the full invariant and WT74 block data in §1, with $Z$ still allowed to be the entire exterior of the pair, there is an absolute $c>0$ such that for all sufficiently large $k,\beta$,
+$$
+                       I(X;Y\mid Z)\ge c k^3 .                      \tag{9}
+$$
+The same lower holds if each block keeps just the invariant bits of the following separated patches. Only a fixed number of links per patch is needed. It is not asserted for the eight-bit test alone.
+
+Take $K=2$ and fix $a$ large enough so that the Gaussian disagreement probability in §3 is below $1/200$. There is a **fixed** patch margin $M$ and fixed lower thresholds on $\beta,k$ with both of the following properties anywhere with that margin from the lateral edges. The disagreement probability is at most $1/100$. The entropy of the first bit conditioned on **all links outside a box of radius $M$ about the pair of readings** is at least $(3/4)\log 2$. Indeed the proof of (2) works for any conditioning outside expanding boxes about the patch. Otherwise take increasing margins and diverging thresholds witnessing failure, with the box containing both finite readings inside the two blocks. Equation (2) gives convergence in mean of the conditional bit probability to $1/2$, hence convergence of its mean binary entropy to $\log 2$. This contradiction gives fixed margins. One can take $M$ to include the whole fixed paths with room to spare. Enlarge the size thresholds so that the box fits also in the normal direction. No uniform statement over particular exterior assignments is used.
+
+Pack $J\ge c_M k^3$ such patches with disjoint padded boxes by a regular grid in the middle half of the face. Denote the two lists of bits by $(S_i)$ and $(T_i)$. For any ordering the earlier $S$ bits and $Z$ are all outside the current box, so the chain rule gives
+$$
+ \begin{aligned}
+ I(X;Y\mid Z)
+ &\ge H((S_i)\mid Z)-H((S_i)\mid (T_i),Z)\\
+ &\ge J\{(3/4)\log 2-H_2(1/100)\}.
+ \end{aligned}
+$$
+For the second entropy bound each summand by the binary entropy of its disagreement indicator with $T_i$. Neither estimate assumes independence of the patches. This proves (9), including for both identified choices of readings. It measures transmission across one interface. The ability of a block to relay those same bits to a different face has not been established.

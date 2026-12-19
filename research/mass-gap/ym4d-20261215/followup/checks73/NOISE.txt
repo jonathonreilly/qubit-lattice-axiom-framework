@@ -1,0 +1,4 @@
+inverse: 32 reconstructions and separated posteriors, large noise rejected
+component swap: 3136 disconnected pairs, 800 need mark exchange
+quaternion remainders: 1536 plaquettes, 1524 fail with one term lost
+circle pin, three reports and heat: 16 cases, 6 fail without observation loss

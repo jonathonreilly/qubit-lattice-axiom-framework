@@ -1,0 +1,19 @@
+FD79 j 2 k 1 divergence 0.1206814101 moment 0.2862990667
+FD79 j 2 k 2 divergence 0.0795288763 moment 0.2862990667
+FD79 j 3 k 1 divergence 0.0487966118 moment 0.1860943934
+FD79 j 3 k 2 divergence 0.1694780219 moment 0.1860943934
+FD79 j 3 k 3 divergence 0.0367879928 moment 0.1860943934
+FD79 j 4 k 1 divergence 0.0205895071 moment 0.1209613557
+FD79 j 4 k 2 divergence 0.0693861190 moment 0.1209613557
+FD79 j 4 k 3 divergence 0.1900675291 moment 0.1209613557
+FD79 j 4 k 4 divergence 0.0160345904 moment 0.1209613557
+FD79 j 5 k 1 divergence 0.0087877431 moment 0.0786248812
+FD79 j 5 k 2 divergence 0.0293772502 moment 0.0786248812
+FD79 j 5 k 3 divergence 0.0781738621 moment 0.0786248812
+FD79 j 5 k 4 divergence 0.1988552721 moment 0.0786248812
+FD79 j 5 k 5 divergence 0.0068279174 moment 0.0786248812
+UC79 quaternion group image sizes 512 112
+SS79 curvature samples 216 failures without holonomy term 31
+SS79 dyadic side 4 transverse edges 576
+SS79 dyadic side 8 transverse edges 10752
+SS79 dyadic side 16 transverse edges 184320

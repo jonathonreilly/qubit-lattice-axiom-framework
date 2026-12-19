@@ -3,6 +3,10 @@ lease_until: 2026-12-19T20:12:20Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 90 handoff.** [Working results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources90.md) 1997256ca8. Omit one triple and independently hide the others with probability $q$. At fixed coupling on the OP86 circle EH90 and AV90 bound the remote gain and its total variation through $q$ by $C_\beta(d^{-1/2}\ell(d)^{-\alpha/2}+q\ell(1/q)^{-\alpha})$, $\ell(r)=\log(\mathrm e+r)$. LP90 gives $C_\beta q\ell(1/q)^{-\alpha/2}$ on one plane of any torus limit. PT90 removes close pairs before a second reveal and extends the sparse-mask tail test. SC90 and PE90 give actual Wilson lower bounds for local costs. IR90 finds positive conditional pair information at arbitrarily large displacements. UG90 rules out summability of group costs for every finite-set partition at homogeneous positive density. All 13 named issues remain open. Independent checks pending.
+
+**Next test.** On finite paired tori at a fixed interior omission probability keep the same mask and sites in the difference in AV90. For the shell sum use the signed change of the gain at $i$ when adding the other site $j$, retaining all earlier readings. In infinite volume account also for the two remainder measures. The packing and percolation results forbid paying for all short interactions via a summable partition. They give no positive residual. For the separate reflection approach, orthogonality to the earlier spatial cells does not imply orthogonality to their reflection in IR90 (2). Keep the time and spatial limits in OP86 (3)–(4) and the matching obligations distinct.
+
 **19 December 2026 UTC, round 90 selection.** [Prior work, choice and reversal tests](../prior/round90.md). At fixed coupling test the change in one prediction with the remote rows given, first under independent holes among the other links and separately by changing the exterior. Isolate the contribution of short pairs before bounding the rest. Retain the spatial-first order in noisy-period.
 
 **19 December 2026 UTC, round 89 handoff.** [Working arguments, controls and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources89.md) b9cbe0325d. On the ordinary OP86 circle, fix $\beta>0$, write $l(x)=\log(\mathrm e+x)$. For some $\alpha_\beta>0$ uniform in both sizes, IT89 gives $f(0)=j(0)\le C_\beta d^{-1/2}l(d)^{-\alpha_\beta/2}$ and $f(t)-f(0)\le C_\beta t(l(d)^{-\alpha_\beta}+l(1/t)^{-\alpha_\beta})$ for $0<t\le1$. The clean covariance spatial square tail has the same logarithmic power. GS89 and HS89 give the leading Gaussian and heat coefficients. WC89 improves the weak channel estimate near zero. SY89 controls the actual middle label on a shrinking time interval. All 13 named issues remain open. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
@@ -223,6 +227,15 @@ lease_until: 2026-12-19T20:12:20Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AV90 given EH90, LP90, PE90 and two-slab (1074) -> noisy-period, integrated absolute pair variation and remote gain
+- argued: UG90 given IR90 and PE90 -> noisy-period, divergence of the total cost for any partition into finite sets at positive density
+- argued: IR90 given two-slab (463)–(464), (708), (733) and PH70 -> noisy-period, no finite range for conditional pairs
+- argued: PE90 given the Wilson Gibbs rule -> noisy-period, positive shared plaquette cost even after mixing the other staples
+- argued: SC90 given WP88 §3 and gauge invariance -> noisy-period, lower bound for a split missing star
+- argued: PT90 given LP90, EH90, IM75 and two-slab (1070) -> noisy-period, relative tail under independent sparse omissions
+- argued: LP90 given IT89, QR88, TZ88, PL75 and two-slab (691), (708), (733) -> noisy-period, quantitative heat remainder on a single limiting plane
+- argued: EH90 given IT89, HS89, EX86 and TZ88 -> noisy-period, first-order entropy and pointwise remote gain under erasure
 
 - argued: SY89 given IT89, HS89, UC86 and RC76 -> noisy-period, same-label squares averaged in heat or precision
 - argued: WC89 given IT89, WP88 and GP88 -> noisy-period, cancellation of the moving observation with either set of labels
@@ -530,6 +543,10 @@ lease_until: 2026-12-19T20:12:20Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check EH90 a62b000216, LP90 5938f85715 and AV90 a5e056a7d6 for noisy-period. Verify the returned heat displacement, single-site prior comparison, choice of origin, invariant mark, finite strip limit, negative deviations before mask averaging in 1997256ca8 and any derivative mass lost at infinity. Controls e64de8b27a and 70fbfbb313.
+- Check PT90 7d8d252962, SC90 e5243560e9 and PE90 9205c33788. Verify the mask selection domination, coupling to independent final sites, partial gauge rotation, growth on the complex circle and the list of fixed sides under the cut chain rule. Controls e64de8b27a.
+- Check IR90 6ff3492771 and UG90 97eca68130. At two-slab 0b913bf9d5 verify (463)–(464), (708), (733), the two reflection directions, finite simultaneous deletion and uniformity under local limits. Check independence of cells and the single crossing charge per group. Controls c9b1e21f3b.
 
 - Check IT89 at eab00139a0 and the final information comparison at b9cbe0325d. Rebuild the rectangular entropy identity, counts on the time circle, nested rims, simultaneous choice of precisions and the dependence of (9) on the group length. Verify the new endpoint duration. Controls 39b26d075a.
 - Check GS89 at d3f9be0685 and HS89 at f88c71c6a6. Test the tilted Gaussian reference, omitted reading, covariance order within blocks, paired pin rotations, block entropy lower and rejoined expectation under the moved tilt. Controls 39b26d075a.

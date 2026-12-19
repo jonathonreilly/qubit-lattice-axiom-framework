@@ -3,6 +3,10 @@ lease_until: 2026-12-19T23:12:19Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 94 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources94.md) 636995445 and [prior and test record](../prior/round94.md) 61adc1f0d. On period $4d$ let $X$ be row zero, $R$ the rows at $\pm d$, $A,C$ the two incident steps and $U$ any observation of $X$ alone. IC94 gives $I(A;C\mid U)-I(A;C\mid U,R)=I(X;R\mid U)+o(s^3/d)$ after space first at fixed coupling, uniformly over observations. NS94 rules out simulating the entire step after positive heat with vanishing divergence per link. For fixed positive heat time and $d^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$ with $d,\beta\to\infty$ after space, the signed difference times $d^3/s^3$ tends to $9\pi^2/1024$ by SI94. FP94 locates the CI62 median and controls the FR62 tail there. All 13 open obligations remain.
+
+**Next test.** At fixed finite positive coupling put $h_{s,d}(t)=I(X;R\mid U_t)/s^3$ with independent unit-sphere heat. For every fixed $T>0$ try to bound $h_{s,d}(t)$ by $C_{\beta,T}\int_0^t h_{s,d}(r)\,dr$ plus a uniform error vanishing on taking space first then $d\to\infty$, for $0\le t\le T$. Test the integrated squared change of display score due to $R$. A fixed short-time allowance survives that limit in NP93. Keep the one-sided correction and avoid replacing the full step. Even success would still require the physical rate and matched total reconstruction.
+
 **19 December 2026 UTC, round 94 selection.** [Prior and tests](../prior/round94.md). On the true circle bound the one-sided terms of the signed information difference for arbitrary noise. Attack the remaining signal at fixed coupling by a spatial comparison and a test of how much noise can precede one Wilson step. Keep the physical exponent and the total continuum match separate.
 
 **19 December 2026 UTC, round 93 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources93.md) cc2fe8caf2. At each fixed positive coupling ER93 gives $j(0)\le C_\beta\sqrt{\rho(d)/d}$ with $\rho(r)=\exp(-(\log\log(e^e+r))^2/(16\log 2048))$, uniformly over the spatial side. AC93 allows arbitrary records for all four transport coordinates. In the spatial-first then long-period upper limit NP93 gives $\int_0^T j_{\rm CI}(t)\,dt\le C_\beta T^2\rho(1/T)$ through $T=1$. AJ93 shows positive order-$t^2$ conditional information per link already between the incident steps given the one noisy row. All 13 named obligations remain open. Independent verification pending.
@@ -247,6 +251,14 @@ lease_until: 2026-12-19T23:12:19Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IC94 given the ordinary Wilson transfer and the OS93 terminal comparison -> noisy-period, both one-sided costs and dyadic variation
+- argued: TG94 given H17.3, W10.6, SEAM50 and HAT50 -> force-rate, two-sided spatial gauge price for all periods at least four
+- argued: HC94 given TG94, IC94, FR62, CI62 and CB66 for the window -> noisy-period and force-rate, both positive-time integral tails
+- argued: CH94 given JT65 and CB66 in the TP65 chart -> noisy-period, conditional entropy cost of heating the internal links
+- argued: SI94 given IC94, CH94, CB66 and AC66 -> noisy-period, signed profile on the weak-coupling window
+- argued: FP94 given SI94, CH94, OP86, CP75, FR62 and CI62 -> force-rate and noisy-period, integral profiles and median on the same window
+- argued: NS94 given the ordinary Wilson weight and FR62 spherical expansion -> noisy-period, obstruction to simulation of a full step after heat
 
 - argued: QP93 given the finite Wilson law, RC76 singleton comparison and GP88 Gaussian formula -> endpoint-rate, full transport prediction and averaged mixed covariance
 - argued: DS93 given QP93 and the heat quotient rule -> ER93 and NP93, derivative bound for the first Gaussian coefficient and summable comparisons
@@ -584,6 +596,10 @@ lease_until: 2026-12-19T23:12:19Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IC94 9ee60f025 and HC94 da81d81cb. Verify temporal link conditioning before adding the display, each arm index, the terminal comparison, gauge coupling after conditioning and both pressure normalizations. Check TG94 4663998bd for the frozen paths at short time, the twist supremum inside the sum, time components from the cutoff, scale recursion and winding lower.
+- Check CH94 e83041e78, SI94 4ca1a61ca and FP94 c8f76ef8c. Test the unit-sphere normalizer, recomputed tree and Jacobian, mixed cancellation, omitted seams and roots, determinant penalty including empty minors, entropy errors at the tail, coefficients and uniform limits. Recheck CB66 (2) on this side range. Finite controls 75502dfe9.
+- Check NS94 190f3cffe. Verify the uniform compact separation with arbitrary prefix selection, the backward transport, angular integral and slit plane bound, and multiplication of affinities including singular simulated outputs. Test only the full incident step claim. No obstruction is asserted for the distant label alone.
 
 - Check QP93 fe9d84f7a, DS93 f9335dea7 and ER93 3a23e16eb. Verify the duplicate information cost on the unshared links, radial recovery, DS93 (3) with the extra term, the new precision choice, nested common exteriors, the one-terminal case and all constants in the growing averages. Recheck GS89 and HS89. Controls 4f9fbf818.
 - Check AC93 516a35ef9. Test the two marginal output derivatives, removal and restoration of the on-link reading, the common partition at both precisions, the exponent slack and the lower comparison under arbitrary labels. Controls 4f9fbf818.

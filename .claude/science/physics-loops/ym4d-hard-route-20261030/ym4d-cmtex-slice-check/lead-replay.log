@@ -1,0 +1,79 @@
+== Budget.lead.log
+'SliceR2.Bsq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.Bsq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.d_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceR2.xi_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CarbonCheck.lead.log
+'CarbonSliceCheck.bsq_exact_cleared' does not depend on any axioms
+'CarbonSliceCheck.bsq_lt_bhi' does not depend on any axioms
+'CarbonSliceCheck.remp_d_ok' does not depend on any axioms
+'CarbonSliceCheck.remp_budget_ok' does not depend on any axioms
+'CarbonSliceCheck.remp_xi_ok' does not depend on any axioms
+'CarbonSliceCheck.bstar_bound_cleared' does not depend on any axioms
+'CarbonSliceCheck.spectral_ratio_constant_cleared' does not depend on any axioms
+== Chords.lead.log
+'atRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chordMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'price6' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Decorations.lead.log
+'baseComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'augmentedPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squareAndSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Ears.lead.log
+'singleLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'earAndCyclePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'logPerturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Fine.lead.log
+'refinedChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'refinedBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'refinedVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'refinedFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Finite.lead.log
+'edgeReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'closingTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+== HalfWalks.lead.log
+'four' depends on axioms: [propext]
+'six' depends on axioms: [propext]
+'eight' depends on axioms: [propext]
+'ten' depends on axioms: [propext]
+'valuesEight' depends on axioms: [propext]
+'valuesTen' depends on axioms: [propext]
+'flatPath' depends on axioms: [propext]
+'bentPath' depends on axioms: [propext]
+'skewPath' depends on axioms: [propext]
+== HarmonicTail.lead.log
+'spin6' does not depend on any axioms
+'spin4' does not depend on any axioms
+'spin1' does not depend on any axioms
+'expBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'haarPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Overlap.lead.log
+'overlapPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'augmentedOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cumulantPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'variancePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'completePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Prices.lead.log
+'walkPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'treePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'facePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Refinement.lead.log
+'tightenedRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tightenedDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Response.lead.log
+'squareTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'derivativePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fullSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Seven.lead.log
+'treeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pairBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pairExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'residualPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Wind.lead.log
+'windInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'windSum' depends on axioms: [propext, Classical.choice, Quot.sound]

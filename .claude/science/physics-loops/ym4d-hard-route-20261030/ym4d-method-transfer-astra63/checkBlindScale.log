@@ -1,0 +1,7 @@
+Starting BlindScale
+Free 80%; load 2.02 1.98 1.97
+1a653743107778c3793402d6c323e674038a4c7e1a60b8a5cdde4b04a7e835b1  BlindScale.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BlindScale.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.BlindScale.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished BlindScale

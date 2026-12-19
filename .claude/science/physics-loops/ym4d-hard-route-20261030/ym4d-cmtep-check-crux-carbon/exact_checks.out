@@ -1,0 +1,14 @@
+order two, sides=(4, 4, 4): 7
+order two, sides=(8, 4, 4): 7
+order two, sides=(8, 8, 4): 7
+order two, sides=(8, 8, 8): 7
+elongated witness: index 3, side 24, character order 8
+real band counts: even D + 1, odd D, for 2 through 41
+cyclic segments, sides=(8, 8, 8): ((8,), (8,), (8,))
+cyclic segments, sides=(16, 8, 8): ((6, 10), (8,), (8,))
+cyclic segments, sides=(16, 16, 8): ((7, 9), (7, 9), (8,))
+cyclic segments, sides=(16, 16, 16): ((7, 9), (7, 9), (7, 9))
+two-charge ceiling 15/4096, remaining 649/102400
+one-charge ceiling 15/8192, remaining 1673/204800
+six quadratic doublings, nine subsequent folds and purity constants: verified
+Peak resident bytes 18120704 niceness 15

@@ -1,0 +1,11 @@
+Starting ImpactProfile
+Free 65%; load 1.39 1.66 1.76
+062688d08c650e5a776f1dd098da7249f4eca0abe843c9837e38ce8abfb2ea5f  ImpactProfile.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ImpactProfile.radiusPowers' does not depend on any axioms
+'R2456.ImpactProfile.derivativePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ImpactProfile.normalization' does not depend on any axioms
+'R2456.ImpactProfile.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ImpactProfile.intervals' does not depend on any axioms
+'R2456.ImpactProfile.hardyConstants' does not depend on any axioms
+Finished ImpactProfile

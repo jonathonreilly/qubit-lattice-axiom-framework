@@ -1,0 +1,1230 @@
+H	151	\section*{Introduction}
+H	286	\part{Adelic comparison and transport energy}
+H	287	\section{Arithmetic tensor geometry and the adelic comparison theorem}\label{sec:A}
+H	305	\subsection{A product inequality for tensors}\label{sec:A1}
+H	504	\subsection{Spectral comparison with bounded blocks}\label{sec:A2}
+H	836	\subsection{The height estimate}\label{sec:A3}
+H	919	\subsection{Amplification on a square}\label{sec:A4}
+H	1174	\subsection{Tensor comparison on the retained points}\label{sec:A5}
+H	1302	\subsection{Lifting the maps and taking a trace}\label{sec:A6}
+H	1503	\subsection{An envelope of local functionals}\label{sec:A7}
+H	1655	\subsection{The product inequality and shared labels}\label{sec:A8}
+H	1840	\subsection{Continuity, stationarity and plurisubharmonicity}\label{sec:A9}
+H	1908	\subsection{The Frobenius norm and the bridge inequality}\label{sec:A10}
+H	2011	\section{A metric on tensor presentations}\label{sec:B}
+H	2035	\subsection{Normalized log volume from a functional at an archimedean place}\label{sec:B1}
+H	2143	\subsection{Linear presentations and log volume as a valuation}\label{sec:B2}
+H	2347	\subsection{Distance between presented lattices and nonpositive curvature}\label{sec:B3}
+H	2657	\subsection{Small lattices and duality}\label{sec:B4}
+H	2803	\subsection{Tensor products of small presentations}\label{sec:B5}
+H	3016	\subsection{Representing two filtrations on one register}\label{sec:B6}
+H	3140	\subsection{The Gaussian law for a wire in the cold limit}\label{sec:B7}
+H	3436	\subsection{A mask representation for the cold apartments}\label{sec:B8}
+H	3675	\subsection{Comparison with local functionals}\label{sec:B9}
+H	3785	\subsection{Equality of the thermal and cold distances}\label{sec:B10}
+H	4014	\section{Complex interpolation and transport energy}\label{sec:C}
+H	4016	\subsection{From meromorphic sections to transport energy}\label{sec:C1}
+H	4101	\subsection{Arrays and holomorphic families of presentations}\label{sec:C2}
+H	4196	\subsection{Boundary conditions on a surface with holes}\label{sec:C3}
+H	4522	\subsection{Comparison and disk interpolation}\label{sec:C4}
+H	4760	\subsection{First variation at a boundary circle}\label{sec:C5}
+H	4856	\subsubsection{Localization in angle and frequency}\label{sec:C5a}
+H	5131	\subsubsection{Evaluation of the first variations}\label{sec:C5b}
+H	5249	\subsection{Intrinsic energy on surfaces with holes}\label{sec:C6}
+H	5455	\subsection{From holes to closed surfaces}\label{sec:C7}
+H	5812	\subsection{Gluing and the reflection formula}\label{sec:C8}
+H	5838	\subsubsection{Changing the edge pairings}\label{sec:C8a}
+H	5938	\subsubsection{Evaluation on the doubled tiles}\label{sec:C8b}
+H	6091	\subsubsection{A local primitive for the orientation-dependent term}\label{sec:C8c}
+H	6216	\subsection{Stability and inequalities on surfaces}\label{sec:C9}
+H	6594	\subsection{Heat flow and interpolation on small disks}\label{sec:C10}
+H	6638	\subsubsection{Relaxation and the variational inequality}\label{sec:C10a}
+H	6773	\subsubsection{Comparison on the universal cover}\label{sec:C10b}
+H	6917	\subsubsection{Approximation by repeated disk interpolation}\label{sec:C10c}
+H	7055	\subsection{The transport energy density of an orbit}\label{sec:C11}
+H	7144	\subsection{A bound for meromorphic transport}\label{sec:C12}
+H	7395	\part{Finite measurements of Hodge filtrations}
+H	7469	\section{Measurements on finite groups and their quotients}\label{sec:D}
+H	7500	\subsection{Stabilization and the test for a product}\label{sec:D1}
+H	7669	\subsection{Anchor lines and readings}\label{sec:D2}
+H	7822	\subsection{Entropy and arrows}\label{sec:D3}
+H	7931	\subsection{Temperature bounds and shear displacement}\label{sec:D4}
+H	8080	\subsection{Projection onto products}\label{sec:D5}
+H	8130	\subsection{Passing to a subgroup and a quotient}\label{sec:D6}
+H	8287	\subsection{The macroscopic order and its lattice}\label{sec:D7}
+H	8408	\subsection{The metric and preservation of intervals}\label{sec:D8}
+H	8583	\subsection{Clipping and purity}\label{sec:D9}
+H	8702	\section{Real changes of basis on binary registers}\label{sec:E}
+H	8729	\subsection{Digits and localization}\label{sec:E1}
+H	8889	\subsection{Localized states from readings}\label{sec:E2}
+H	8965	\subsection{Linear action by limits of permutations}\label{sec:E3}
+H	8976	\subsubsection{Permutations of small support}\label{sec:E3a}
+H	9044	\subsubsection{Independence of the grid permutations}\label{sec:E3b}
+H	9208	\subsubsection{Arbitrary determinants}\label{sec:E3c}
+H	9286	\subsubsection{Refolding copies}\label{sec:E3d}
+H	9311	\subsection{Grading and slicing on the pad}\label{sec:E4}
+H	9313	\subsubsection{Coordinate flags and the comparator}\label{sec:E4a}
+H	9353	\subsubsection{Temperature slicing}\label{sec:E4b}
+H	9419	\subsection{One-sided estimates for the comparator}\label{sec:E5}
+H	9505	\subsection{Defects and rotational symmetry}\label{sec:E6}
+H	9651	\subsection{Construction of Maxwell states}\label{sec:E7}
+H	9840	\subsection{Macroscopic order and finite restrictions}\label{sec:E8}
+H	9988	\subsection{Transport energy and integral monodromy}\label{sec:E9}
+H	10127	\section{The two Hodge lines of an elliptic curve}\label{sec:F}
+H	10185	\subsection{Holomorphic gates and their displacement}\label{sec:F1}
+H	10305	\subsection{Transmitting a small matrix entry between temperatures}\label{sec:F2}
+H	10521	\subsection{Bounding the displacement of a diagonal phase}\label{sec:F3}
+H	10665	\subsection{Crossing two cyclic registers}\label{sec:F4}
+H	10724	\subsection{The lower bound for the phase test}\label{sec:F5}
+H	10854	\subsection{Attaining the bound by holomorphic disks}\label{sec:F6}
+H	10999	\subsection{Passing the test after averaging over rotations}\label{sec:F7}
+H	11139	\subsection{The meet and join of conjugate activations}\label{sec:F8}
+H	11297	\subsection{The elliptic field and its theta functions}\label{sec:F9}
+H	11566	\subsection{An energy estimate at the cusps}\label{sec:F10}
+H	11715	\subsection{Theta functions and the knot readings}\label{sec:F11}
+H	11876	\subsection{Descent to classical registers}\label{sec:F12}
+H	12016	\subsection{Identification of the classical readings}\label{sec:F13}
+H	12118	\subsection{Heat comparison on the fixed modular curve}\label{sec:F14}
+H	12186	\section{From the elliptic pair to a Hodge filtration}\label{sec:G}
+H	12188	\subsection{Adjacent Hodge summands and elliptic energy}\label{sec:G1}
+H	12266	\subsection{Energy of two nodes}\label{sec:G2}
+H	12403	\subsection{The first variation at a diagonal pair}\label{sec:G3}
+H	12552	\subsection{Conservation of length by sweeping}\label{sec:G4}
+H	12779	\subsection{Clamping and hyperbolic heat}\label{sec:G5}
+H	12923	\subsection{Extending a path in both directions}\label{sec:G6}
+H	13053	\subsection{Transversality of opposite complex orientations}\label{sec:G7}
+H	13204	\subsection{The grid and its resolution on finite bands}\label{sec:G8}
+H	13392	\subsection{The field of a variation of Hodge structure}\label{sec:G9}
+H	13557	\subsection{Reading the two flags separately}\label{sec:G10}
+H	13583	\subsubsection{Assignments and flags}\label{sec:G10a}
+H	13684	\subsubsection{Moving frames and the cold anchor}\label{sec:G10b}
+H	13744	\section*{Comparison across embeddings}
+H	13779	\section{Arithmetic transport}\label{sec:H}
+H	13781	\subsection{Comparison on two sets of embeddings}\label{sec:H1}
+H	13800	\subsubsection{Variations and generators}\label{sec:H1a}
+H	13844	\subsubsection{Arcs, wires and tests}\label{sec:H1b}
+H	13927	\subsubsection{Displacement and conditional entropy}\label{sec:H1c}
+H	14011	\subsection{Recentering at a finite bottom temperature}\label{sec:H2}
+H	14221	\subsection{The geometry of the swap experiment}\label{sec:H3}
+H	14229	\subsubsection{Units and quadratic tails}\label{sec:H3a}
+H	14314	\subsubsection{Entropy at the origin}\label{sec:H3b}
+H	14487	\subsubsection{A displacement bound from the quadrilateral inequality}\label{sec:H3c}
+H	14560	\subsubsection{Reading the displacement from a rectangle}\label{sec:H3d}
+H	14640	\subsubsection{Ideal shears}\label{sec:H3e}
+H	14719	\subsection{Calibrating Cauchy transport}\label{sec:H4}
+H	14730	\subsubsection{Frames and short paths}\label{sec:H4a}
+H	14830	\subsubsection{From the transport energy of a field to leakage}\label{sec:H4b}
+H	14923	\subsubsection{Realizing a finite set of comparisons}\label{sec:H4c}
+H	15005	\subsubsection{A determinant-one operator for a loop}\label{sec:H4d}
+H	15050	\subsection{Rank-two transport and the size of a block}\label{sec:H5}
+H	15246	\subsection{Choosing the same loop at both sets of embeddings}\label{sec:H6}
+H	15275	\subsubsection{Choosing the paths over a number field}\label{sec:H6a}
+H	15319	\subsubsection{Descent and calibration}\label{sec:H6b}
+H	15401	\subsection{Heights of the matrix series}\label{sec:H7}
+H	15430	\subsubsection{Radii on a level cover}\label{sec:H7a}
+H	15595	\subsubsection{From radii to coefficients}\label{sec:H7b}
+H	15693	\subsection{Propagation of a lower bound across the annulus}\label{sec:H8}
+H	15728	\subsubsection{Laws of the comparisons on a circle}\label{sec:H8a}
+H	15880	\subsection{Arithmetic comparison of normalized log volumes}\label{sec:H9}
+H	15903	\subsubsection{From distances to matrix coefficients}\label{sec:H9a}
+H	16021	\subsubsection{A common value for a volume test}\label{sec:H9b}
+H	16326	\subsection{Simultaneous choice of embeddings and phases}\label{sec:H10}
+H	16372	\subsubsection{Selection at unboundedly many replica levels}\label{sec:H10a}
+H	16451	\subsubsection{Calibration after selection}\label{sec:H10b}
+H	16492	\subsubsection{Equality of displacements and the entropy bound}\label{sec:H10c}
+H	16539	\section*{Notation and normalizations}
+Z	101	\section{Introduction}\label{sec:intro}
+Z	121	\subsection{The Hoffman basis and Zagier's conjecture}
+Z	185	\subsection{Irrationality and linear independence}
+Z	219	\subsection{Outline of the proof}
+Z	313	\section{Multiple zeta values as periods}\label{sec:system}
+Z	318	\subsection{The comparison torsor}
+Z	363	\subsection{Multiple zeta values as matrix coefficients}
+Z	446	\section{Realizing paths in smooth affine cohomology}\label{sec:paths}
+Z	459	\subsection{Ordinary and tangential endpoints}\label{sub:path-generators}
+Z	568	\subsection{Compatibility of the realizations}\label{sub:residual-etale}
+Z	601	\subsection{Relative cohomology at distinct endpoints}\label{sub:path-pair}
+Z	769	\subsection{Suspending the boundary divisors}
+Z	877	\section{Density of the 2-adic Galois image}\label{sec:density}
+Z	892	\subsection{Extensions and the unipotent radical}
+Z	929	\subsection{Detecting extensions by 2-adic realization}\label{sub:residual-kummer}
+Z	1060	\subsection{From extension classes to density}
+Z	1118	\section{Proof of the main theorems}\label{sec:eval}
+Z	1120	\subsection{Injectivity of the period map}
+Z	1192	\subsection{Odd zeta values and the Hoffman basis}
+Z	1240	\section{Étale realization on diagrams of cochains}\label{app:etale}
+Z	1249	\subsection{Finite coefficients and diagrams of cochains}
+Z	1323	\subsection{Passage to \texorpdfstring{\(p\)}{p}-adic coefficients}
+Z	1392	\subsection{Tensor comparison with Betti realization}
+Z	1470	\subsection{Reduction of extension classes}
+A	107	\section{Introduction}
+A	125	\subsection{Copying an index in the plane}
+A	217	\subsection{Two simultaneous errors}
+A	336	\subsection{Diophantine approximation and the field trace}
+A	430	\part{Spectral functionals and shared indices}
+A	432	\section{A rank bound with two errors}\label{sec:rank-estimates}
+A	583	\section{Spectral points and distances between points}\label{spatial:sec:preliminaries}
+A	591	\subsection{Restrictions and spectral points}
+A	637	\subsection{Points and distances}
+A	729	\section{Copying an index within a Euclidean region}
+A	910	\part{Comparing tensors with two kinds of error}
+A	912	\section{Modular comparison and Euclidean flats}\label{modular:sec:geometry}
+A	925	\subsection{Asymptotic comparison over the dyadic rationals}
+A	1120	\subsection{Geodesic extensions and Euclidean flats}
+A	1330	\subsection{Separate precision bounds for wire substitutions}
+A	1438	\section{A lower bound for shared indices at high precision}\label{modular:sec:transfer}
+A	1700	\section{Recovering a lower bound from boundary data}\label{modular:sec:flux}
+A	1768	\subsection{Moving indices and copying labels}\label{subsection.17.1}
+A	1908	\subsection{Decoding at distant points}
+A	2000	\section{The two-error bound for products of shared indices}\label{modular:sec:hyperedge}
+A	2066	\subsection{Testing flat values using wires}
+A	2110	\subsection{Proof of the two-error bound}
+A	2373	\subsection{Correlation and simultaneous tests}
+A	2461	\subsection{The two-error bound for the trace argument}
+A	2526	\part{Existence of modular spectral flats}
+A	2528	\section{Induction on the dimension of a flat}
+A	2615	\subsection{Replicating a computation}
+A	2765	\subsection{How substitution affects precision}
+A	2866	\section{Compressing the internal wires of a replicated network}
+A	2879	\subsection{Compression to prescribed precision}
+A	3011	\subsection{Energy of a wire substitution}
+A	3129	\subsection{A uniform decrease of energy}
+A	3357	\subsection{Repacking while preserving open intervals}
+A	3515	\subsection{Halving the load and controlling numerical errors}\label{modular:subsec:halve}
+A	3643	\subsection{Dividing the computation into bounded tasks}\label{modular:subsec:compress-tasks}
+A	3816	\subsection{Matching and sorting the records}
+A	3857	\section{Reducing compression to exact permutation calls}\label{modular:sec:speed}
+A	4089	\section{Local distance tests for permutation routing}\label{modular:sec:activation}
+A	4363	\section{Routing tagged permutations with shorter calls}\label{modular:sec:routing}
+A	4434	\subsection{Bounding the wire length for one permutation}
+A	4639	\subsection{Truncating the sum and classifying the terms}
+A	4695	\subsection{Transporting data and verifying the routes}
+A	4778	\section{Iterating the compression step}\label{modular:sec:assembly}
+A	5102	\section{Recovering the identity on the original rails}\label{modular:sec:controller}
+A	5141	\subsection{The controller and its input}
+A	5221	\subsection{Routing the pin intervals}
+A	5275	\subsection{Compressing the accelerated contraction}
+A	5405	\subsection{Executing a plan on the original factors}
+A	5558	\part{Tensor approximation over number fields}
+A	5560	\section{Spectral bounds and approximation across places}\label{sec:A}
+A	5594	\subsection{Polynomial certificates and dyadic approximation}\label{sub:A1}
+A	5826	\subsection{Choosing the trace multiplier}\label{sec:multiplier}
+A	5920	\subsection{Archimedean transfer}\label{sub:A2}
+A	6116	\subsection{Transfer through a finite prime}\label{sub:A3}
+A	6448	\section{Spectral bounds for matrix products}\label{sec:B}
+A	6460	\subsection{A polynomial certificate from a circuit}\label{sub:B1}
+A	6593	\subsection{Weighted wire length for prescribed routes}\label{sub:B2}
+A	6784	\subsection{Selecting the correct transitions by degeneration}\label{sub:B3}
+A	6991	\section{The Gaussian cut formula for abelian codes}
+A	7067	\subsection{Copying a code along a segment}\label{sec:extrusion}
+A	7183	\subsection{Reading a code in projection order}\label{sec:chambers}
+A	7399	\section{Spectral values of scored exterior powers}
+A	7524	\subsection{Splitting the colors into blocks}
+A	7585	\subsection{Spans and submodularity for lists of columns}
+A	7642	\subsection{Adding a common segment}
+A	7692	\subsection{The logistic law in rank one}
+A	7810	\subsection{Recovering the maximum over bases}
+P	185	\section{Introduction}\label{sec:intro}
+P	270	\subsection{Finiteness and degree bounds}
+P	356	\subsection{Earlier work}
+P	367	\subsection{Outline of the proof}
+P	518	\section{Special closures in a product}\label{sec:geometry}
+P	534	\subsection{The central quotient}
+P	603	\subsection{The smallest special subdomain}
+P	663	\subsection{Closedness and dimension}
+P	764	\subsection{Projection and change of level}
+P	847	\subsection{Canonical flags on a smooth cover}\label{sec:flags}
+P	949	\section{Reduction to a family over the algebraic numbers}\label{sec:family}
+P	973	\subsection{Closures and degrees}
+P	1009	\subsection{Choosing the same section for all optima}
+P	1120	\subsection{A universal family}
+P	1170	\section{From individual estimates to a degree bound}\label{sec:numerical}
+P	1180	\subsection{Counting Chow forms}
+P	1277	\subsection{Atypical intersections and nondensity}\label{sec:atypical}
+P	1314	\section{Changes of presentation}\label{sec:presentations}
+P	1369	\section{Canonical periods}\label{sec:P}
+P	1376	\subsection{Hodge flags, their orbits and monodromy}\label{sec:P2}
+P	1660	\subsection{Finite descriptions of the period maps}\label{sec:P3}
+P	1780	\subsection{The finite record}\label{sec:record}
+P	1809	\subsection{Arithmetic realizations of the canonical variation}
+P	2224	\section{Period comparison at finite precision}\label{sec:logic}
+P	2239	\subsection{Scales and uniform bounds}\label{sec:P1}
+P	2302	\subsection{How to compute a bound}\label{sec:proof-search}
+P	2399	\subsection{Standard data in a realization}\label{sec:P4}
+P	2486	\subsection{Algebraic data at a prescribed scale}\label{sec:P5}
+P	2666	\subsection{Loci, residues and the gap condition}\label{sec:P6}
+P	2792	\subsection{The finite-precision comparison theorem}\label{sec:P7}
+P	2943	\section{Individual bounds and the proof of Theorem~\ref*{thm:main}}\label{sec:individual}
+P	2979	\subsection{Choosing a point on the optimum}
+P	3113	\subsection{The dimension inequality}
+P	3233	\section{Outline of the proof of finite-precision comparison}\label{sec:guide}
+P	3244	\subsection{The mean-order argument}
+P	3354	\subsection{Arithmetic transport and the choice of conjugates}
+P	3531	\subsection{Scales in the rank argument}\label{sec:parameters}
+P	3587	\section{Generating transverse filtrations on the canonical systems}\label{sec:G}
+P	3653	\subsection{Smooth families with coefficients}\label{sec:G1}
+P	3780	\subsubsection*{Finite data in regime $\regR$}
+P	3970	\subsubsection*{The Kummer system and its arithmetic normalization}
+P	4034	\subsection{Restriction and tangential limits}\label{sec:G2}
+P	4334	\subsection{A single principal open}\label{sec:G3}
+P	4447	\subsection{Realization at a puncture}\label{sec:G4}
+P	4902	\subsection{Detecting endomorphisms by moving a section}\label{sec:G5}
+P	5103	\subsection{Generating transverse flags}\label{sec:G6}
+P	5450	\subsection{Metrics at a moving cusp}\label{sec:G7}
+P	5462	\subsubsection*{The scaled norm and the depth convention}
+P	5523	\subsubsection*{Several rates of degeneration}
+P	5589	\subsubsection*{Comparison along a bridge}
+P	5873	\subsubsection*{Bounds in the original variation}
+P	5980	\subsection{Spreading the generated flags}\label{sec:G8}
+P	6080	\section{Measuring filtrations at conjugate points}\label{sec:F}
+P	6103	\subsection{Finite groups, order and grading}\label{sec:F1}
+P	6319	\subsection{Two flags on a lattice}\label{sec:F2}
+P	6496	\subsection{Arithmetic availability}\label{sec:F3}
+P	6588	\section{The active length of a filtration}\label{sec:L}
+P	6607	\subsection{Register spaces and the Hodge grid}\label{sec:L1}
+P	6626	\subsubsection{Metric and order}
+P	6719	\subsubsection{Allowing arbitrarily many digits}
+P	6792	\subsubsection{The grid}
+P	6832	\subsection{Standard constants in the grid construction}\label{sec:L2}
+P	6885	\subsubsection{Localization and order}
+P	6929	\subsubsection{Activation and heat comparison}
+P	7054	\subsubsection{From the heat estimate to a finite band}
+P	7148	\subsubsection{Rank-two transport}
+P	7233	\subsection{Splitting and the active length}\label{sec:L3}
+P	7353	\subsubsection*{A test of the fractional part}
+P	7411	\subsubsection*{Isolating one block}
+P	7452	\subsubsection*{Amplification by an auxiliary label}
+P	7529	\subsubsection*{From a character test to length}
+P	7588	\subsection{Two flags in moving frames}\label{sec:L4}
+P	7603	\subsubsection{The two orientations}
+P	7684	\subsubsection{Changing to a common frame}
+P	7793	\subsection{Gauges and passage to digit bands}\label{sec:L5}
+P	7834	\subsubsection{Resolution and size}
+P	7891	\subsubsection{Counting short characters}
+P	7971	\subsubsection{Residues with a nonorthogonal coordinate splitting}
+P	8027	\subsection{The profile of a seed and its limit}\label{sec:L6}
+P	8280	\subsection{Interpolating a transverse flag}\label{sec:L7}
+P	8436	\subsection{Arithmetic specialization and the deduction of availability}
+P	8649	\section{Arithmetic transport}\label{sec:T}
+P	8680	\subsection{Linear presentations and units}\label{sec:T1}
+P	8871	\subsection{From a residue to a distance on a disk}\label{sec:T2}
+P	9044	\subsection{A common Cauchy transport for the seed product}\label{sec:T3}
+P	9529	\subsection{Recovering the seed product by a square}\label{sec:T4}
+P	9545	\subsubsection{The three inputs}
+P	9584	\subsubsection{The long diagonal}
+P	9655	\subsubsection{Calibration at the seed product}
+P	9803	\subsubsection{Reconstruction from the diagonal}
+P	10006	\subsection{Recovering the center by arithmetic volume tests}\label{sec:T5}
+P	10590	\subsection{Simultaneous selection and specialization}\label{sec:T6}
+P	10704	\section{Conjugates on prescribed sheets}\label{sec:B}
+P	10719	\subsection{A small polydisk at one embedding}\label{sec:B1}
+P	10759	\subsubsection{The polynomial obstruction}
+P	10864	\subsubsection{Concentration by arithmetic intersection}
+P	11013	\subsection{Fine and coarse returns to a locus}\label{sec:B2}
+P	11161	\subsection{Prescribing the transport}\label{sec:B-transport}
+P	11214	\section{Arithmetic orbits and comparison of Hodge tensors}\label{sec:M}
+P	11261	\subsection{An integral bound for the span of an orbit}\label{sec:M1}
+P	11461	\subsection{The arithmetic image and the generic group}\label{sec:M2}
+P	11640	\subsection{Bounds in Betti coordinates}\label{sec:M3}
+P	11685	\subsection{Comparing opposite sheets at a low point}\label{sec:M4}
+P	11821	\subsection{Recovering the horizontal section}\label{sec:M5}
+P	11907	\section{The rank of period comparison}\label{sec:J}
+P	11933	\subsection{A sheet on which the rank is deficient}\label{sec:J1}
+P	12000	\subsection{The jet filtration and its realization}\label{sec:J2}
+P	12057	\subsection{Bounds for the mean jet order}\label{sec:J3}
+P	12098	\subsubsection{The orbit lattice}
+P	12129	\subsubsection{A change of lattice by grading}
+P	12188	\subsubsection{Transport on short bands}
+P	12253	\subsection{Cutting the moving germ by integer polynomials}\label{sec:J4}
+P	12297	\subsection{Two transverse filtrations for jets}\label{sec:J5}
+P	12332	\subsubsection{Jet flags and bounds for subquotients}
+P	12384	\subsubsection{Comparison with an ambient polynomial}
+P	12414	\subsubsection{Multiplication by a power}
+P	12506	\subsection{Simultaneous multiplication by the defining equations}\label{sec:J6}
+P	12733	\section{Computing the optimal subvarieties}\label{sec:listing}
+P	12753	\subsection{Tensor bounds and a separation test at an algebraic point}
+P	12807	\subsection{Computing the comparison}
+P	12881	\subsection{Recognizing generic Hodge vectors}
+P	12933	\subsection{The list and the special closures}
+E.catalysts	1	\section{Borrowed wires and the cost of an error}\label{sec:catalysts}
+E.catalysts	44	\subsection{Approximation on an ordered Euclidean frame}
+E.compaction	1	\subsection{Compacting active records}
+E.compressor-appendix	1	\subsection{Packing the wire slots}\label{sec:compressor-slots}
+E.compressor	1	\part{Descent and contradiction}
+E.compressor	4	\section{Fixed wire identities from metric inequalities}
+E.compressor	146	\subsection{Two layouts on six parties}
+E.compressor	256	\section{Compression of a wire network}\label{sec:compressor}
+E.compressor	267	\subsection{Wire networks and local identities}
+E.compressor	344	\subsection{The energy estimate for one shrinking step}\label{subsec:shrink}
+E.compressor	447	\subsection{Restoring the degree}\label{subsec:refresh}
+E.compressor	511	\subsection{Iteration}
+E.compressor	553	\subsection{Computing the local contraction records}\label{app:descriptors}
+E.curvature	1	\section{From crossing decompositions to nonpositive curvature}
+E.curvature	14	\subsection{The integral crossing identity}\label{app:crossing}
+E.curvature	87	\subsection{Rigidity of normed planes}
+E.curvature	170	\subsection{Nonpositive curvature}\label{sec:curvature}
+E.curvature	231	\subsection{Filling rectangles and cubes}
+E.descent	1	\section{From tagged permutations to amortized simulation}
+E.descent	34	\subsection{Pricing error on a grid}
+E.descent	173	\subsection{Iteration of the descent step}
+E.diagonal	1	\section{A diagonal argument on the external wires}\label{sec:diagonal}
+E.diagonal	25	\subsection{The exact grid and its accelerated evaluator}
+E.diagonal	143	\subsection{Distributing the evaluator's trace}\label{app:trace}
+E.diagonal	189	\subsection{Programming the exact computation}
+E.ew	1	\section{The cost of sharing a label on a Euclidean flat}
+E.ew	38	\subsection{The incremental cost of a common label}
+E.ew	140	\subsection{Mean width on Euclidean flats}
+E.exact	1	\section{Exact descent with tagged-permutation gates}\label{sec:exact}
+E.exact	33	\subsection{Length lifting}
+E.exact	98	\subsection{Realizing the compressed expansion}
+E.hilbert	1	\section{Isometry-invariant prices on Hilbert space}
+E.hilbert	138	\subsection{Sharpness of the crossing decomposition}
+E.intro	1	\section{Introduction}
+E.intro	99	\subsection{Why a spectral point is needed}
+E.intro	131	\subsection{Relation to earlier work}
+E.intro	166	\subsection{Proof strategy}
+E.main	27	\part{The geometry of spectral prices}
+E.port-graphs	1	\section{Port graphs from cube exclusion}\label{sec:ports}
+E.ports-appendix	1	\subsection{Construction of the port graphs}\label{app:refresh-graph}
+E.ports-appendix	33	\subsubsection{A strict inequality on the Grassmannian}
+E.ports-appendix	110	\subsubsection{Sparse matrices on rapidly growing sets}
+E.ports-appendix	168	\subsubsection{Bounded-degree amplification}
+E.ports	1	\part[When there are too few Euclidean directions]{When there are too few \titlebreak Euclidean directions}
+E.ports	2	\section{Field transfer and cube exclusion}\label{sec:prices}
+E.prices	1	\section{The calculus of prices}\label{sec:spectra}
+E.prices	8	\subsection{Spectral points and prices}
+E.prices	36	\subsection{Placement}
+E.prices	152	\subsection{Limits of spectral spaces}\label{sec:limits}
+E.prices	167	\subsection{Turning prices into restrictions}
+E.prices	272	\section{Geodesic extension}
+E.prices	281	\subsection{Extending a spectral point by one party}
+E.prices	407	\subsection{Relocating one tensor index}
+E.prices	494	\subsection{Moving several indices together}
+E.protocol	1	\section{Routing protocols from local spectral prices}\label{sec:protocol}
+E.protocol	96	\subsection{Adaptive probing with several catalysts per column}
+E.protocol	206	\subsection{The routing layout}
+E.protocol	342	\subsection{Local Euclidean coordinates}
+E.protocol	478	\subsection{Detecting signed motion}
+E.protocol	564	\subsection{Purchasing the probes}
+E.width	1	\section{Approximate tagged permutations at logarithmic width}\label{sec:width}
+E.width	37	\subsection{Amplification by sparse exact corrections}
+E.width	130	\subsection{The width profile and stable radix packing}
+E.width	211	\subsection{Pruning the routing identity and counting shorter calls}
+E.width	357	\subsection{Closing the induction}
+M	139	\section{Introduction}\label{sec:intro}
+M	261	\subsection{The fixed line test and the arithmetic orbit}
+M	364	\part{Approximation and arithmetic returns}\label{part:transport}
+M	371	\section{Approximation on every sheet}\label{sec:approx}
+M	478	\subsection{Choosing the independent coordinates}\label{sec:branch-scales}
+M	603	\subsection{An algebraic branch close to the given point}\label{sec:branch}
+M	699	\subsection{A uniform lower bound on a polydisk}\label{sec:branch-ball}
+M	806	\subsection{Heights and arithmetic intersections}
+M	840	\subsection{A single point for all height tests}
+M	1162	\subsection{Concentrating mass at small height}
+M	1245	\subsection{Testing the sheets by heights}\label{sec:packetsheets}
+M	1336	\section{The index of Kummer translations}\label{sec:kummer}
+M	1569	\section{Arithmetic returns on two scales}\label{sec:N}
+M	1587	\subsection{Two sheets of one cover}\label{sec:N1}
+M	1780	\subsection{Conjugate points with prescribed transports}\label{sec:N2}
+M	1884	\part{Orders of vanishing and arithmetic orbits}\label{part:arithmetic}
+M	1924	\section{Measuring two filtrations on a lattice}\label{sec:L12}
+M	1950	\subsection{Finite groups, residues and size}\label{sec:L1}
+M	2221	\subsection{Flag states}\label{sec:L2}
+M	2235	\subsubsection{The two frames and the scale of deformation}\label{sec:L2a}
+M	2297	\subsubsection{Size, functoriality and residues}\label{sec:L2b}
+M	2453	\subsubsection{Disks of flag states}\label{sec:L2c}
+M	2491	\subsubsection{Recovering Hodge filtrations at a cusp}\label{sec:L2d}
+M	2568	\subsection{Comparing transverse flags at conjugate points}\label{sec:M4}
+M	2700	\section{Rationality and index of the arithmetic orbit span}\label{sec:N3}
+M	2972	\section{Mean orders of vanishing and period relations}\label{sec:P34}
+M	3334	\section{Generating transverse filtrations}\label{sec:M}
+M	3354	\subsection{Mixed cohomology at a cusp}\label{sec:M1}
+M	4028	\subsection{Detecting endomorphisms by varying a hyperplane section}\label{sec:M2}
+M	4374	\subsection{Differential operators and the generation theorem}\label{sec:M3}
+M	4462	\subsubsection{Scalar graphs and one-step flags}
+M	4575	\subsubsection{Bounding the order of an operator}
+M	4713	\subsubsection{Recovering the span of the derivatives of a vector}
+M	4796	\subsection{Reduction of the comparison theorem to specialization on a disk}\label{sec:M4proof}
+M	5033	\section{Separating the scales of a flag}\label{sec:L36}
+M	5053	\subsection{Splitting the grid}\label{sec:L3}
+M	5055	\subsubsection{Order on the full pad}\label{sec:L3a}
+M	5134	\subsubsection{The Fitting decomposition for dilations}\label{sec:L3b}
+M	5224	\subsubsection{A uniform lower bound for the active increment}\label{sec:L3c}
+M	5342	\subsection{The calculus of two flags}\label{sec:L4}
+M	5350	\subsubsection{Separating the two indices of the Hodge grid}\label{sec:L4a}
+M	5407	\subsubsection{Conditioning and stability}\label{sec:L4b}
+M	5503	\subsubsection{Construction and size of the flag state}\label{sec:L4c}
+M	5568	\subsubsection{Maps, subspaces and quotients}\label{sec:L4d}
+M	5685	\subsection{Extracting a mixed Hodge structure at a cusp}\label{sec:L5}
+M	5730	\subsubsection{The rescaled Hodge metric}\label{sec:L5a}
+M	5816	\subsubsection{The residue at the puncture}\label{sec:L5b}
+M	5860	\subsubsection{The profile on one-sided bands}\label{sec:L5c}
+M	5893	\subsection{Interpolating transverse flags}\label{sec:L6}
+M	5903	\subsubsection{From small transport energy to uniform interpolation}\label{sec:L6a}
+M	5986	\subsubsection{An auxiliary Hermitian form}\label{sec:L6b}
+M	6088	\subsubsection{Restriction and recovery of the prescribed flags}\label{sec:L6c}
+M	6176	\part{Arithmetic specialization on a disk}
+M	6178	\section{Recovering a limiting filtration from a disk}
+M	6202	\subsection{The specialization theorem}\label{sec:K1}
+M	6464	\subsection{Residues by geodesic interpolation}\label{sec:K2}
+M	6485	\subsubsection{Measuring the length of a residue}\label{sec:K2.4}
+M	6520	\subsubsection{Separation of the graded factors}\label{sec:K2.1}
+M	6628	\subsubsection{From labels to linear spaces}\label{sec:Kcloud}
+M	6810	\subsubsection{Recentering and the choice of a section}\label{sec:K2.2}
+M	6914	\subsubsection{A finite construction of a residue}\label{sec:K2.3}
+M	6978	\subsubsection{Recentering the reference and the disk}\label{sec:K2refs}
+M	7012	\section{Arithmetic preparation of the boundary data}\label{sec:K3}
+M	7127	\subsection{Transport in normalized coordinates}\label{sec:K3.1}
+M	7363	\subsection{Heights of the two-variable series}\label{sec:K3.2}
+M	7557	\subsection{Continuity after taking the cloud limit}\label{sec:K3.3}
+M	7701	\subsection{Realizing comparisons and bounding a disk}\label{sec:K3.4}
+M	7883	\subsection{Calibrating a seed against an external reading}\label{sec:K3.5}
+M	8052	\subsection{The diagonal estimate and recovery of the seed}\label{sec:K3.6}
+M	8272	\subsection{Approximating the disk and its reference reading}\label{sec:K3.7}
+M	8369	\section{Recovering the center by Fourier windows}\label{sec:K4}
+M	8402	\subsection{Arrays in the cloud}\label{sec:K4.1}
+M	8516	\subsection{Conditioning on earlier frequencies}\label{sec:K4.2}
+M	8619	\subsection{Comparison on two circles}\label{sec:K4.3}
+M	8923	\section{Log volumes of Fourier windows at different places}\label{sec:K5}
+M	8954	\subsection{A common input for the lattice expressions}\label{sec:K5.1}
+M	9086	\subsection{A log volume formula for the middle Fourier window}\label{sec:K5.2}
+M	9168	\subsection{Arithmetic tensors for the two log volumes}\label{sec:K5.3}
+M	9281	\subsection{Concentration on two circles of unequal radii}\label{sec:K5.4}
+M	9679	\section{Simultaneous specialization of the filtrations}\label{sec:K6}
+M	9745	\subsection{Prescribing the tests}\label{sec:K6prescribe}
+M	9778	\subsection{Choosing the embeddings and local functionals}\label{sec:K6select}
+M	9860	\subsection{Choosing the diagram, replica number and phases}\label{sec:K6phases}
+M	9917	\subsection{Recovering the prescribed measurement}\label{sec:K6center}
+S	138	\section{Introduction}
+S	216	\subsection*{Applications of Schanuel's conjecture}
+S	217	\subsubsection*{Algebraic independence of special values}
+S	262	\subsubsection*{Logarithms of algebraic numbers and four exponentials}
+S	323	\subsubsection*{Iterated exponentials and logarithms}
+S	344	\subsubsection*{Decidability of the real exponential field}
+S	379	\subsection{Differential independence on the exponential graph}
+S	479	\subsection{Outline of the proof}
+S	571	\section{The residue argument and the affine group}\label{sec:residue}
+S	731	\section{The arithmetic action on loops and paths}\label{sec:kummer}
+S	747	\subsection{Periods of the loop and the marked paths}
+S	797	\subsection{The Galois action on roots of the endpoints}
+S	950	\subsection{Translation on polynomials and the fixed line test}
+S	1031	\section{The image of a branch in the arithmetic monodromy group}\label{sec:sheets}
+S	1054	\subsection{Galois conjugates on the fine and coarse sheets}
+S	1171	\subsection{From approximate relations to equations on the branch}
+S	1248	\section{Jets on the intersection of the subgroup and the image germ}\label{sec:jets}
+S	1338	\subsection{A transverse filtration by order of vanishing}
+S	1436	\section{An arithmetic upper bound for the mean order of vanishing}\label{sec:size}
+S	1472	\subsection{The mean order estimate for transverse filtrations}
+S	1549	\subsection{The jet filtration at conjugate points}
+S	1728	\section{Proof of the subgroup inclusion at the original point}\label{sec:finish}
+T	86	\section{Introduction}
+T	150	\subsection{The Mumford--Tate conjecture for 1-motives}
+T	175	\subsection{Outline of the proof}
+T	243	\section{Reduction to the normalizer criterion}\label{sec:descent}
+T	275	\subsection{The Galois orbit of a basis of endomorphisms}
+T	338	\subsection{Recovering the monodromy group from the orbit span}
+T	362	\subsection{From normality to equality at every prime}
+T	381	\section{The normalizer criterion and Hecke points}\label{sec:normalizer}
+T	432	\subsection{Level structures and conjugation}
+T	539	\subsection{Separation of Hecke points by the Hodge circle}
+T	585	\subsection{Bounding the isogeny degrees}\label{sub:words}
+T	614	\section{Interpolation at the Hecke points}\label{sec:jets}
+T	647	\subsection{Area and the variation of the Hodge circle}
+T	703	\subsection{Truncation near the boundary}\label{sub:cusp}
+T	792	\subsection{Exponential decay of the energy}
+T	850	\subsection{The multiplicity bound}
+T	885	\subsection{Simultaneous interpolation of jets}\label{sub:jet}
+T	916	\section{Proof of the normalizer criterion}\label{sec:det}
+T	925	\subsection{Heights of the Hecke points}
+T	995	\subsection{The interpolation determinant}
+T	1030	\subsection{Local bounds for the Taylor coefficients}
+T	1089	\subsection{Conjugate Hecke points in a common chart}
+T	1161	\subsection{The product formula for the interpolation determinant}
+T	1242	\subsection{Removing the isotropy hypothesis}
+T	1270	\section{Consequences and extension to 1-motives}\label{sec:one}
+T	1272	\subsection{Tate classes, periods and the integral Galois image}
+T	1321	\subsection{The weight filtration of a 1-motive}
+T	1525	\subsection{Specialization over finitely generated fields}
+B	116	\section{Introduction}\label{sec:intro}
+B	166	\subsection{Moving divisors}
+B	212	\subsection{Marked curves}
+B	252	\subsection{Exceptional ranges of height}
+B	274	\subsection{The exponent of the radical}\label{sec:history}
+B	397	\subsection{Earlier work}
+B	409	\subsection{Outline of the direct proof}
+B	703	\section{A finite obstruction for integral probes}\label{sec:interface}
+B	724	\subsection{Witt polynomials and jets}
+B	762	\subsection{The obstruction theorem}\label{interface:finite}
+B	851	\subsection{Substitution and translation}\label{interface:witt}
+B	960	\section{Simultaneous vanishing in Witt coordinates}\label{sec:wit}
+B	1026	\subsection{Counting the conditions}
+B	1190	\subsection{Divisibility under translation}
+B	1245	\subsection{A zero estimate in the base slots}
+B	1372	\subsection{Nonvanishing at the target}
+B	1435	\section{From a finite list of triples to integral matrices}\label{sec:rational}
+B	1452	\subsection{The length of the list}
+B	1504	\subsection{The digit coordinates}
+B	1539	\subsection{Integral probes and the balance of norms}
+B	1648	\subsection{The coefficient pairing}
+B	1738	\subsection{Three polynomial representatives of one jet}
+B	1807	\subsection{Separating the ordinary Taylor coordinates}\label{rational:split}
+B	1863	\section{Polarization of Witt polynomials}\label{sec:polar}
+B	1883	\subsection{Extension and translation}
+B	1989	\subsection{Dualizing translations}
+B	2058	\subsection{From Witt addition to linear forms}
+B	2129	\subsection{Separating the channel bounds}
+B	2209	\subsection{Simultaneous freeness for linear forms}
+B	2312	\section{Packets of jets and robust decoding}\label{sec:decoder}
+B	2337	\subsection{Central translations and elementary moves}
+B	2435	\subsection{One set of coordinates for every packet}
+B	2523	\subsection{Decoding with unrestricted factors}
+B	2638	\section{Rational transport of packets}\label{sec:transport}
+B	2656	\subsection{Transport between lists}
+B	2750	\subsection{Lowering the degree on an elementary line}
+B	2823	\subsection{A rational change of interpolation nodes}
+B	2929	\subsection{Expansion by elementary moves}
+B	3090	\section{A common input for all labels}\label{sec:assembly}
+B	3107	\subsection{Data for the tensor comparison}
+B	3245	\subsection{Constructing the two error terms}
+B	3412	\section{Arithmetic tensor geometry}\label{sec:prices}
+B	3430	\subsection{Placed tensors and the adelic comparison theorem}
+B	3592	\subsection{A height inequality with a choice at each place}
+B	3718	\subsection{Comparison with the residue field}
+B	3814	\section{Moving indices and copying a shared label}\label{sec:convex}
+B	3838	\subsection{Convexity in all the positions}
+B	4028	\subsection{Copying a shared label}
+B	4094	\subsection{Two matrix ranks over the residue field}
+B	4134	\section{Geometric tensor functional with a distinguished position}\label{sec:stack}
+B	4159	\subsection{Four points in the auxiliary plane}
+B	4213	\subsection{Transport matrices with copies of the masks}
+B	4337	\subsection{Choosing the label and inserting its first probe}
+B	4462	\section{Testing the distinguished position}\label{sec:activation}
+B	4496	\subsection{Testing one factor}
+B	4735	\subsection{One test among many positions}
+B	4906	\section{Exceptional ranges and the least multiplier}\label{sec:effective}
+B	4908	\subsection{Counting the ranges}
+B	4962	\subsection{Effective \texorpdfstring{$abc$}{abc} on the three-marked line}\label{sec:constant}
+B	5075	\section{Moving linear factors and integer parameters}\label{sec:moving}
+B	5108	\subsection{Changing the field}
+B	5200	\subsection{Prescribing the sizes at infinity}
+B	5232	\subsection{Normalizing the linear factors}
+B	5299	\subsection{Factoring the values of the linear forms}
+B	5364	\subsection{A fixed family of simple roots}
+B	5449	\subsection{Integer digits}
+B	5491	\subsection{Choosing the labels and the prime}
+B	5550	\section{Eliminating the algebraic coordinates}\label{sec:branch}
+B	5571	\subsection{Witt coordinates of simple roots}
+B	5651	\subsection{Vanishing in directions depending on the roots}
+B	5783	\subsection{Ordinary Taylor coefficients of the roots}
+B	5860	\subsection{Eliminating the roots from the Witt variables}
+B	6072	\section{The local minimum for moving divisors}\label{sec:finish}
+B	6082	\subsection{Integral matrices on the chosen branches}
+B	6150	\subsection{The saving at one label}
+B	6291	\section{Uniform heights on marked curves}\label{sec:curves}
+B	6309	\subsection{The contribution of ramification}
+B	6361	\subsection{Uniform control of finite sets}
+B	6473	\subsection{Subtracting the extra points}
+B	6588	\subsection{Comparing the counts}
+B	6662	\section{Effective choices for a finite list}\label{sec:quant}
+L	164	\section{Introduction}\label{sec:introduction}
+L	185	\subsection{The weak \texorpdfstring{\(p\)}{p}-adic Schanuel conjecture}
+L	295	\subsection{Application to the conjectures of Leopoldt and Gross--Kuz'min}
+L	420	\subsection{Further applications}
+L	428	\subsubsection{The \texorpdfstring{\(p\)}{p}-adic four exponentials conjecture}
+L	501	\subsubsection{Gross's conjecture on \texorpdfstring{\(p\)}{p}-adic \texorpdfstring{\(L\)}{L}-functions}
+L	585	\subsubsection{The strong Leopoldt conjecture and regulators of subfields}
+L	613	\subsubsection{Measures of algebraic independence}
+L	636	\subsection{Outline of the proof}
+L	836	\subsection{Sharing an index at two or three points}
+L	932	\section{Deducing the conjectures of Leopoldt and Gross--Kuz'min}\label{sec:logarithms}
+L	950	\subsection{The kernel of the \texorpdfstring{\(p\)}{p}-adic logarithm}
+L	1018	\subsection{Specializing a determinant}\label{applications:sec:logalgebra}
+L	1085	\subsection{Proof of Theorem~\ref{thm:regulator-ranks}}\label{applications:sec:regulators}
+L	1271	\part{Proof of the weak \texorpdfstring{\(p\)}{p}-adic Schanuel conjecture}
+L	1273	\section{Reduction to two interpolation estimates}\label{sec:setup}
+L	1289	\subsection{The Galois action on division points}
+L	1378	\subsection{Adding a Taylor variable to separate characters}
+L	1448	\subsection{Vandermonde matrices and restriction to a subspace}
+L	1495	\subsection{Bounds required for interpolation}
+L	1559	\subsection{The two interpolation estimates}
+L	1636	\subsection{Deducing algebraic independence}
+L	1690	\subsection{A measure of algebraic independence for \texorpdfstring{\(p\)}{p}-adic logarithms}
+L	1782	\section{An arithmetic obstruction for matrix products}\label{sec:obstruction}
+L	1802	\subsection{Copying a binary word by a matrix product}
+L	1902	\subsection{Obstructions at complex and finite places}
+L	2012	\section{Bounding the geometric tensor functional of a matrix product with repeated blocks}\label{sec:price}
+L	2032	\subsection{Geometric tensor functional in the plane}\label{spatial:sec:preliminaries}
+L	2147	\subsection{Routing an index between the endpoints}
+L	2342	\subsection{Encoding the active index by a slope and an intercept}
+L	2507	\subsection{A lower bound with two errors}\label{price:sec:errors}
+L	2580	\section{Combining the local models by a field trace}\label{sec:trace}
+L	2609	\subsection{Choosing a trace multiplier}
+L	2723	\subsection{Isolating the distinguished complex place}
+L	2891	\subsection{Rounding the parameters of the matrix product}
+L	3016	\section{Realizing the character operations by algebraic matrices}\label{sec:operators}
+L	3042	\subsection{Sharing the auxiliary Taylor variables}
+L	3188	\subsection{Choosing a basis for the jets}
+L	3259	\subsection{Coupling the jets to the interpolation variables}
+L	3424	\subsection{Translating one frequency}
+L	3506	\section{Reading the binary digits of a Fourier label}\label{sec:construction}
+L	3523	\subsection{From cyclic translations to bits}
+L	3621	\subsection{Isolating one selection by a mixed difference}
+L	3691	\subsection{Approximating binary tests by Fourier sums}
+L	3749	\subsection{Controlling the rank and size of the corrections}
+L	3844	\section{Repeated blocks from restriction to a rational subspace}\label{sec:compression}
+L	3878	\subsection{Translation of frequencies on a coset}
+L	3934	\subsection{Localizing the jet multipliers}
+L	4046	\subsection{Completing the approximation in norm}
+L	4090	\subsection{Centering the frequencies within each box}
+L	4220	\subsection{A common basis for the short translations}
+L	4311	\subsection{Assembling the repeated-block matrices}
+L	4418	\section{Construction of the character basis by Kummer theory}\label{sec:descent}
+L	4459	\subsection{Detecting a subspace by small values}
+L	4552	\subsection{Separating the interpolation nodes}
+L	4670	\subsection{Moving a proper subspace by Kummer conjugation}
+L	4779	\subsection{Averaging over the complements}
+L	4875	\subsection{A measure of algebraic independence for complex logarithms}
+L	4949	\section{Interpolation at the places above \texorpdfstring{\(p\)}{p}}
+L	4987	\subsection{Correcting the direction of differentiation}
+L	5060	\subsection{Separating the root of unity from the exponential}
+L	5147	\subsection{Local approximation and interpolation}
+L	5219	\subsection{Heights and compression of the samples}
+L	5325	\part{Further applications}
+L	5328	\section{The \texorpdfstring{\(p\)}{p}-adic four exponentials conjecture and matrices of logarithms}\label{sec:regulators}
+L	5342	\subsection{Proof of Corollary~\ref{cor:four-exponentials}}
+L	5370	\subsection{The matrix coefficient conjecture and zero blocks}
+L	5459	\section{Regulator cofactors and Gross's order of vanishing}\label{applications:sec:consequences}
+L	5491	\subsection{Keeping unit logarithms fixed}
+L	5596	\subsection{Transcendence of the cofactors}
+L	5649	\subsection{Computing the order of vanishing in Gross's conjecture}\label{applications:sec:gross}
+L	5930	\section{Ranks of logarithm maps and the strong Leopoldt conjecture}\label{applications:sec:ranks}
+L	5973	\subsection{Making the logarithm map equivariant}
+L	6090	\subsection{Computing the ranks for units and \texorpdfstring{\(p\)}{p}-units}
+L	6203	\subsection{The strong Leopoldt conjecture of Calegari and Mazur}
+L	6291	\subsection{Restricting the map to selected places}
+L	6394	\section{Comparing regulator determinants across subfields}\label{applications:sec:determinants}
+L	6420	\subsection{Choosing lifts simultaneously}
+L	6487	\subsection{Factorization of the subfield regulators}
+L	6603	\subsection{Artin \texorpdfstring{\(L\)}{L}-functions and archimedean regulators}
+L	6854	\subsection{Gross's leading term formula for totally odd representations}\label{applications:sec:artin}
+L	7142	\subsection{Cofactors for separate choices of lifts}
+L	7196	\subsection{All proper minors at a completely split prime}
+R	85	\section{Introduction}\label{r:intro}
+R	124	\subsection{Earlier work}
+R	143	\subsection{Sketch of the ideas}
+R	160	\subsubsection{Stepanov's method}
+R	209	\subsubsection{The proof of RH}
+R	530	\section{Outline of the proof of RH}\label{r:outline}
+R	546	\subsection{One determinant for all primes}\label{r:determinant}
+R	586	\subsection{Multiplicity in Bombieri's argument}\label{r:curve}
+R	652	\subsection{The prime sum and the height bound}\label{r:outline-primes}
+R	729	\subsection{From matrix rank to tensor functionals}\label{r:outline-prices}
+R	959	\subsection{The adelic comparison}\label{r:outline-adelic}
+R	1087	\subsection{The upper bound from the prime sum}\label{r:outline-upper}
+R	1228	\subsection{The lower bound from the extra digits}\label{r:outline-lower}
+R	1483	\subsection{Notation and conventions}
+R	1531	\part{From zeros to a finite comparison}\label{part:reduction}
+R	1533	\section{A persistent excess of primes}
+R	1554	\subsection{A criterion for a strip zero off the critical line}
+R	1718	\subsection{Cyclic restriction and the explicit formula}
+R	1874	\subsection{Choosing a zero by Gaussian smoothing}
+R	2005	\subsection{A fundamental domain common to the chosen dilations}
+R	2100	\subsection{The converse by averaging}
+R	2130	\subsection{Representatives of bounded height}\label{a:widths}
+R	2167	\section{Tensor functionals and the product formula}
+R	2189	\subsection{Placed tensors and shared labels}
+R	2244	\subsection{Two functionals on placed tensors}
+R	2342	\subsection{Adelic comparison over all number fields}
+R	2479	\subsection{Reduction at a finite place}
+R	2544	\subsection{Convexity under simultaneous motion}
+R	2665	\section{Two bounds for the excess per output}
+R	2680	\subsection{The excess per output}
+R	2740	\subsection{Height and angular budgets}
+R	2786	\subsection{A local test for multiplicity}
+R	2969	\subsection{Proof of the main theorem from the two bounds}
+R	3051	\part{Copies, powers and geometric tensor functionals}\label{part:reads}
+R	3053	\section{Reading a finite value}
+R	3078	\subsection{The increment from another copy}
+R	3191	\subsection{Additive sharing and its normalization}
+R	3403	\subsection{Marginal increment in characteristic \texorpdfstring{$q$}{q}}
+R	3501	\subsection{Reads with zero increment}
+R	3607	\section{Pressure and masks for symmetric algebras}
+R	3654	\subsection{Finite sectors and their pressure}
+R	3747	\subsection{Coefficients and powers}
+R	3909	\subsection{Comparison with independent variables}
+R	3977	\subsection{The Bose measure}
+R	4089	\subsection{The symmetric-algebra formula}
+R	4139	\subsubsection{Translating a layer of taps}
+R	4182	\subsubsection{One row}
+R	4248	\subsubsection{Inserting a linear form}
+R	4313	\subsection{Masks and increments in pressure}
+R	4524	\subsection{Recovering a finite value from one band}
+R	4566	\section{Radial probes for finite tensors}
+R	4594	\subsection{Depth and the increment from a probe}
+R	4733	\subsection{From pressure to probe increments}
+R	4752	\subsubsection{Approximation by masks}
+R	4796	\subsubsection{Realizing a depth derivation}
+R	4880	\subsection{Comparison with finite tensors}
+R	4882	\subsubsection{Dominating finite reads}
+R	4910	\subsubsection{Completing a shell to exact copies}
+R	4983	\part{Multiplicity and the product formula}\label{part:arithmetic}
+R	4985	\section{Frobenius and the pressure of a product}
+R	5005	\subsection{Tag certificates}
+R	5071	\subsection{The local inequality}
+R	5117	\subsubsection{Counting powers and exchanging rows with taps}
+R	5193	\subsubsection{The valuation required of a phase}
+R	5225	\subsubsection{Reduction along a certificate}
+R	5314	\subsection{Adding the tags of two factors}
+R	5369	\subsubsection{Separating the two phases}
+R	5440	\subsection{Comparing arbitrary masks}
+R	5501	\section{From spectral cuts to finite certificates}
+R	5513	\subsection{The transfer theorem}
+R	5567	\subsection{Failure sets and finite cuts}
+R	5672	\subsection{A limiting algebra of counterexamples}
+R	5744	\subsection{The product rule in the limiting algebra}
+R	5813	\section{The activation inequality for powers}
+R	5852	\subsection{The degree of a signal in a mask}
+R	5960	\subsection{The activation inequality}
+R	5970	\subsubsection{Differentiating the normalized pressure increment}
+R	6023	\subsubsection{The gain at the finite places}
+R	6161	\subsection{The pressure increment when the gain exceeds the height}
+R	6227	\section{From prime excess to exact copies}
+R	6263	\subsection{Low sensors}
+R	6265	\subsubsection{Pressure and archimedean norms}
+R	6342	\subsubsection{The local consequence of the tag test}
+R	6383	\subsection{High sensors}
+R	6416	\subsubsection{The shape of a batch}
+R	6451	\subsubsection{Using the prime excess}
+R	6480	\subsubsection{Propagation to smaller scales}
+R	6536	\subsubsection{Covering the dilation classes}
+R	6559	\subsection{Extraction of residues and exact values}\label{r:extraction}
+R	6573	\subsubsection{Extraction in characteristic zero}
+R	6681	\subsubsection{Proof of Theorem~\ref{r:bound}}
+R	6694	\subsection{The full depth of the tag test}
+R	6876	\part{The construction from independent digits}\label{part:assembly}
+R	6878	\section{Multiplicity and the contribution of one digit}
+R	6895	\subsection{The two roles of a digit}
+R	6990	\subsection{Precision and the read profile}
+R	7043	\subsection{Increments of \texorpdfstring{$H$ and $J$}{H and J} during construction}\label{t:birth}
+R	7069	\subsection{The digit theorem}
+R	7134	\section{Combining the digits}
+R	7146	\subsection{Sharing the difference}
+R	7249	\subsection{Reading a digit with a carry}
+R	7290	\subsection{Cancellation of the sharing term}
+R	7436	\subsection{Three choices of precision}
+R	7539	\part{Reflection and the construction of a digit}\label{part:pulse}
+R	7541	\section{Splitting an integer signal by direction}
+R	7572	\subsection{An exact split in the integer lattice}
+R	7655	\subsection{Controlling the error in an angular partition}
+R	7769	\subsection{The starting data for a high digit}
+R	7845	\section{Reflection by a controlled permutation}
+R	7978	\subsection{Spectral geometry and simultaneous bounds}
+R	7980	\subsubsection{Widths in a flat region}
+R	8083	\subsubsection{Simultaneous upper and lower bounds}
+R	8152	\subsection{Vectors controlled from one side of a line}
+R	8291	\subsection{The increment from a permutation}
+R	8374	\subsubsection{A wire of maximal value}
+R	8448	\subsection{Unfolding the two pages}
+R	8625	\section{A filtered power of one signal}
+R	8661	\subsection{The angular restriction on products}
+R	8770	\subsection{Parameters}
+R	8810	\subsection{The circuit}
+R	8819	\subsubsection{Input and assigned degree}
+R	8862	\subsubsection{Two exact splits}
+R	8888	\subsubsection{Filtered multiplication}
+R	8943	\subsubsection{Output signals}
+R	8963	\subsection{The initial bounds and the structure of the seed}
+R	9085	\section{A lower bound for the increment from the filtered power}
+R	9097	\subsection{Propagation through the filter}
+R	9145	\subsubsection{The horizontal fractions}
+R	9197	\subsubsection{One induction for three estimates}
+R	9307	\subsubsection{The low digit}
+R	9337	\subsection{A difference quotient for the probe increment}
+R	9354	\subsubsection{Conditioning and the transfer of depth}
+R	9403	\subsubsection{Two bounds for probe increments}
+R	9517	\subsubsection{From the secant to finite reads}
+R	9614	\subsection{Localization at a tangent}
+R	9644	\subsubsection{A graded ideal for the depth estimates}
+R	9722	\subsubsection{Local representatives}
+R	9777	\subsubsection{The circuit modulo the ideal}
+R	9899	\subsubsection{Recovering the Frobenius power}
+R	9977	\part{The high digits}\label{part:clock}
+R	9979	\section{Ordered factorization by angular displacement}
+R	9982	\subsection{Multiplicity from angular displacement}
+R	10103	\subsection{Polarization and slope windows}
+R	10233	\subsection{An identity for bit multiplication}
+R	10332	\subsection{Evaluating windows on vectors}
+R	10427	\section{An integral circuit for the high digits}
+R	10486	\subsection{The angular clock}
+R	10558	\subsection{Low signals for the binary digits}
+R	10637	\subsection{The correction terms}
+R	10727	\subsection{Integral realization and estimates}
+R	10870	\subsection{The clock in a tag test}\label{a:tagmod}
+R	10895	\subsubsection{Localizing the product}
+R	10944	\subsubsection{Commuting operators and the integral circuit}
+R	11038	\subsection{Speed and multiplicity}\label{a:speed}
+R	11048	\subsubsection{Displacement along a contributing path}
+R	11114	\subsubsection{Eliminating the slow and Keep terms}
+R	11173	\subsubsection{Cancellation in the adjusted packet}
+R	11205	\subsection{The correction leaves the increment unchanged}\label{a:peel}
+R	11227	\subsubsection{Finite auxiliary splits}
+R	11258	\subsubsection{The cell decomposition}
+R	11346	\subsubsection{Displacement of a pad}
+R	11397	\subsubsection{Completion of the construction for high digits}
+R	11427	\subsection{Proof of the main theorem}\label{r:final-proof}
+R	11479	\section{Primes in short intervals}\label{sec:short}
+pS	201	\section{Introduction}\label{sec:intro}
+pS	300	\subsection{Equality and isolated intersections}
+pS	360	\subsection{Finiteness and dimension on a fixed variety}
+pS	424	\subsection{Related work}\label{sec:history}
+pS	518	\subsection{Outline of the proof of Theorem A}
+pS	765	\section{Differential rank and descent}\label{sec:rank}
+pS	778	\subsection{Rational subspaces and closed forms}
+pS	922	\subsection{Differential rank as a minimum over rational subspaces}
+pS	989	\subsection{Simple zeros and complete extensions}
+pS	1152	\section{Equality and intersections with the exponential graph}\label{sec:equality}
+pS	1197	\subsection{Discrepancies and exponential derivations}
+pS	1246	\subsection{The minimum over auxiliary coordinates}
+pS	1335	\subsection{The field of implicit solutions}
+pS	1408	\subsubsection{Fixed points of scaled exponentials}
+pS	1454	\subsubsection{Successive exponentials on the disk}
+pS	1515	\subsection{Rational planes for a fixed variety}\label{sec:uniform}
+pS	1725	\section{Uniform contact at a minimal relation}\label{sec:contact}
+pS	1742	\subsection{The hypersurface at a minimal relation}
+pS	1878	\subsection{A uniform bound for intersection jets}
+pS	1996	\section{Reduction to simultaneous realization of jets}\label{sec:endgame}
+pS	2030	\subsection{Length and systems of equations}\label{endgame:lengths}
+pS	2149	\subsection{Jet conditions at the common point and on the arc}\label{endgame:jets}
+pS	2354	\subsection{The simultaneous realization theorem}\label{endgame:realization}
+pS	2493	\subsection{Division on the arc}
+pS	2605	\subsection{Bounds for the kernel and its constant terms}
+pS	2783	\subsection{Interpolation on short intervals of digits}\label{endgame:interpolation}
+pS	2897	\section{Algebraic approximation and Kummer translations}\label{sec:approx}
+pS	3023	\subsection{Selection of independent coordinates and analytic sections}
+pS	3189	\subsection{A lower bound for the Gauss norm in arbitrary degree}
+pS	3282	\subsection{Vertical divisors and the measure of a disk}
+pS	3486	\subsection{Counting conjugates on the sheets}
+pS	3638	\subsection{Kummer translations and the choice of embeddings}\label{sec:kummer}
+pS	3780	\subsection{From roots to the evaluation grid}
+pS	3908	\subsection{Sampling a common point and its markings}
+pS	4056	\section{Measuring solution spaces at a finite place}\label{sec:cloud}
+pS	4111	\subsection{The geometric tensor functional and the functionals at the places}\label{sec:cloud-prices}
+pS	4343	\subsection{Distance between presented lattices}\label{sec:cloud-volumes}
+pS	4714	\subsection{Reference points of prescribed temperature}\label{sec:cloud-templates}
+pS	5019	\subsection{Support, anchor lines and lengths on quotients}\label{sec:cloud-support}
+pS	5187	\subsection{Shears and grading along exact sequences}\label{sec:cloud-calculus}
+pS	5491	\subsection{Lengths of solutions and their specialization}\label{sec:lengths}
+pS	5958	\section{Comparison of solution lengths at two places}\label{sec:comparison}
+pS	6026	\subsection{Radii, matrices and the comparison theorem}
+pS	6294	\subsection{Log volumes at matched radii and under specialization}
+pS	6638	\subsection{Coefficient estimates from torus evaluations}\label{sec:recovery}
+pS	7008	\subsection{From log volumes to increments and distances}\label{sec:comparison-calls}
+pS	7294	\subsection{Simultaneous selection and specialization}\label{sec:limits}
+pS	7886	\section{From flags to Taylor equations}\label{sec:seeds}
+pS	7922	\subsection{Markers and flags at two scales}\label{seeds:scales}
+pS	8233	\subsection{Preparing Tate lines}\label{seeds:lines}
+pS	8553	\subsection{Polynomial flags and polylogarithmic extensions}\label{sec:polylog}
+pS	8875	\subsection{From the moving flag to Taylor transport}\label{sec:energy}
+pS	8896	\subsubsection{Rescaling the columns near the punctures}
+pS	9197	\subsubsection{Transport of Taylor coefficients between two centers}
+pS	9535	\section{Arithmetic frames for Taylor transport}\label{sec:frames}
+pS	9553	\subsection{Frames on the finite registers}\label{sec:frames-formula}
+pS	9662	\subsection{Cancellation of denominators over the roots of a monomial}\label{sec:frames-root}
+pS	9770	\subsection{Allowed substitutions and monomials}\label{sec:frames-data}
+pS	10020	\subsection{Exactness after specialization}\label{sec:frames-output}
+pS	10230	\section{Power series over the rationals on the exponential graph}\label{sec:arc}
+pS	10257	\subsection{Interpolation by bounded digits}\label{arc:digits}
+pS	10369	\subsection{The complex center and specialization at the finite place}\label{arc:evaluations}
+pS	10426	\subsection{Denominators after division at the origin}\label{arc:quotients}
+pS	10552	\subsection{Prescribing Taylor coefficients with polylogarithms}\label{sec:digit}
+pS	10823	\subsection{Controlling denominators with auxiliary logarithms}\label{sec:clocks}
+pS	11114	\section{Proof of the simultaneous realization theorem}\label{sec:ordinary}
+pS	11133	\subsection{The centers of expansion and the output space}
+pS	11237	\subsection{Taylor equations and the ranks of ordinary columns}
+pS	11449	\subsection{The two Taylor equations for the polynomial input}\label{ordinary:input}
+pS	11675	\subsection{A single input for the logarithms of the clocks}\label{sec:guards}
+pS	12018	\subsection{A common choice for all evaluation rows}\label{sec:assembly}
+pS	12203	\section{Base-five labels at the prime two}\label{sec:radix}
+pS	12216	\subsection{Fourier transforms at the two places}
+pS	12329	\subsection{Controls and finite bands}
+pS	12509	\subsection{The two orientations of the grid}
+pS	12843	\subsection{Flags and arithmetic preparation}
+pS	12991	\section{Parameters for simultaneous realization}\label{sec:scales}
+pS	13004	\subsection{Exponent ranges and the choice of systems}
+pS	13111	\subsection{Errors at the selected embeddings}
+pS	13332	\subsection{Simultaneous selection of embeddings, exponents and phases}
+V	172	\section{Introduction}\label{sec:intro}
+V	223	\subsection{The height inequality}
+V	298	\subsection{The three-marked line}
+V	370	\subsection{The geometric exceptional locus}
+V	462	\subsection{Height inequalities and exceptional sets}
+V	533	\subsection{Earlier work}
+V	544	\subsection{Outline of the proof}
+V	774	\section{Heights and proof search}\label{sec:search}
+V	795	\subsection{A search principle}
+V	893	\subsection{What the search tests}\label{search:tests}
+V	939	\subsection{The height scale and the generic inequality}\label{search:abc}
+V	1047	\subsection{Heights on proper varieties}\label{cv:sec:models}
+V	1105	\subsection{Heights and reduction in a model}
+V	1211	\subsection{Products of lines and the three marks}\label{search:marks}
+V	1259	\section{The obstruction for one target}\label{sec:obs}
+V	1294	\subsection{Witt jets and the two kinds of primes}
+V	1453	\subsection{How the obstruction is proved and used}
+V	1505	\section{Transport at the simulation primes}\label{sec:transport}
+V	1533	\subsection{The transport statement}
+V	1659	\subsection{Packets and decoding}
+V	1751	\subsection{Transport along an elementary line}
+V	1868	\subsection{Expanding the mask box}
+V	1942	\subsection{The target and the buffer}
+V	1991	\subsection{Repairing the matches at a helper}
+V	2086	\subsection{Composition of the transports and bounds for the errors}
+V	2145	\section{Adelic comparison and the obstruction}\label{sec:adelic}
+V	2158	\subsection{Local approximation and the geometric tensor functional}
+V	2280	\subsection{Encoding the probes}
+V	2422	\subsection{A distinguished position}
+V	2525	\subsection{Testing one factor in the residue field}
+V	2717	\subsection{Recovering the position}
+V	2788	\subsection{Computable thresholds for the obstruction}\label{subsec:thresholds}
+V	2958	\section{Auxiliary polynomials for simultaneous contacts}\label{sec:aux}
+V	2994	\subsection{Recording the contacts}
+V	3144	\subsection{Degree and energy in Witt coordinates}
+V	3188	\subsection{One Witt variable for the common divisor}
+V	3383	\subsection{Eliminating the positive slots}
+V	3544	\section{Nonvanishing at one target and simulation}\label{sec:gluing}
+V	3566	\subsection{Short rows for all the base equations}
+V	3639	\subsection{Integer labels and digits}\label{glue:target}
+V	3717	\subsection{Divisibility on the jets of all labels}
+V	3811	\subsection{The correction at the target}
+V	3915	\subsection{Integral probes and local simulation}\label{subsec:probes}
+V	4124	\subsection{A certificate for the two blocks}\label{subsec:certificate}
+V	4275	\section{Rational points and logarithmic Jacobians}\label{sec:switch}
+V	4296	\subsection{Marked lines and the local maximum}
+V	4379	\subsection{Changes of variables and the primes they introduce}
+V	4550	\subsection{Choosing a chart at each place}
+V	4625	\subsection{Algebraic charts and rational points}\label{subsec:rational}
+V	4837	\subsection{Genericity over the rational numbers}\label{subsec:rat-descent}
+V	4921	\section{Cotangent slopes and the support of residues}\label{sec:slope}
+V	4942	\subsection{The numerical class of a point}
+V	4973	\subsection{The determinant estimate}
+V	5198	\section{Short logarithmic tangent vectors}\label{sec:tangent}
+V	5215	\subsection{The local direction}
+V	5293	\subsection{Norms and the basis theorem}
+V	5415	\subsection{The dual lattice at a rational point}
+V	5480	\subsection{The height of a varying rational line}
+V	5632	\subsection{Lifting through the conjugates}
+V	5788	\subsection{Computing the bounds for tangent vectors}
+V	5816	\section{Cotangent determinants and the proof of Theorem A}\label{sec:det}
+V	5832	\subsection{The Euler pairing on a cotangent plane}
+V	5891	\subsection{Evaluating the determinant}
+V	5990	\subsection{From the Euler length to the different}
+V	6108	\subsection{Descent to a proper pair}\label{subsec:proper}
+V	6289	\section{Twisted Witt sections and heights}\label{sec:transfer}
+V	6311	\subsection{Witt coordinates and the transfer theorem}
+V	6406	\subsection{Substitution and Taylor expansions}
+V	6496	\subsection{The symbols of Witt functions}
+V	6544	\section{The height of the canonical bundle}\label{sec:construction}
+V	6569	\subsection{Concentration of the row weights}
+V	6632	\subsection{The canonical twist}
+V	6753	\section{A uniform bound for log canonical divisors}\label{sec:geometric-bound}
+V	6814	\subsection{Resolutions and markings}\label{geo:resolutions}
+V	6853	\subsection{Logarithmic Witt jets and the negative twist}
+V	6978	\subsection{Poles under Witt translation}\label{geo:translation}
+V	7164	\subsection{Nonvanishing of low-weight derivatives}\label{geo:norm}
+V	7236	\subsection{From the symbol to the log canonical class}
+V	7362	\subsection{Varying the containing hypersurface}\label{geo:open}
+V	7485	\subsection{The exceptional locus}
+V	7538	\section{Heights on the geometric open}\label{sec:open}
+V	7613	\section{Finiteness over finitely generated fields and rings}\label{sec:lang}
+V	7629	\subsection{The boundary on a model over a curve}
+V	7672	\subsection{One closed point}
+V	7729	\subsection{Induction on transcendence degree}
+V	7888	\section{An explicit bound for integer triples}\label{sec:tower}
+V	8229	\section{Agreement of ambient Witt jets}\label{sec:ambient}
+V	8239	\subsection{Two sets of homogeneous coordinates}
+V	8299	\subsection{Lifting from the multicone}
+V	8418	\subsection{Polynomials for the coordinate pairs}
+V	8649	\section{From sections to heights}\label{sec:arithmetic}
+V	8660	\subsection{The finite obstruction}
+V	8747	\subsection{A common set of primes}
+V	8782	\subsection{The height deficit and the digit inputs}
+V	8891	\subsection{Taylor matrices and the product formula}
+V	8998	\subsection{Separating the ordinary variables from the Witt coordinates}
+V	9102	\subsection{The polynomial matrix at the target}
+Ru	144	\section*{I.0\quad The strategy in eight steps}\addcontentsline{toc}{section}{I.0\quad The strategy in eight steps}
+Ru	248	\section{From zeros to a sum over primes}
+Ru	345	\section{Chebyshev's method, and where it stalls}
+Ru	388	\section{A divisible number with smooth exponents}
+Ru	467	\section{Repairing the three defects}
+Ru	476	\subsection*{I.4.1\quad What is differentiated: theta series with a variable}
+Ru	559	\subsection*{I.4.2\quad Repair of (D3): squared Gaussian norms}
+Ru	600	\subsection*{I.4.3\quad Repair of (D1): a huge order, and a weight}
+Ru	687	\subsection*{I.4.4\quad Repair of (D2): characters, and a table}
+Ru	713	\subsection*{I.4.5\quad What the reader can check, and what is quoted}
+Ru	731	\section{The inequality that comes out}
+Ru	819	\section{From the table to $G(x)$}
+Ru	900	\section[Where (M) comes from]{Where the main inequality (M) comes from}
+Ru	1016	\section{Why the exponent is one half}
+Ru	1035	\section{Dictionary with Alp\"oge's announcement}
+Ru	1116	\section{The same proof for Dirichlet $L$-functions}
+Ru	1132	\section{Notes on the literature}
+Ru	1223	\section{Summary: what is proved where}
+Ru	1328	\section*{1. What a zero forces}\addcontentsline{toc}{section}{1. What a zero forces}
+Ru	1364	\section*{2. How divisibility counts primes}\addcontentsline{toc}{section}{2. How divisibility counts primes}
+Ru	1391	\section*{3. The reduction to one prime sum}\addcontentsline{toc}{section}{3. The reduction to one prime sum}
+Ru	1430	\section*{4. The main inequality (M)}\addcontentsline{toc}{section}{4. The main inequality (M)}
+Ru	1432	\subsection*{4.1 Which prime powers are counted?}
+Ru	1453	\subsection*{4.2 How a weight determines a cutoff}
+Ru	1486	\subsection*{4.3 What the arithmetic construction must prove}
+Ru	1526	\section*{5. From the table to a single prime sum}\addcontentsline{toc}{section}{5. From the table to a single prime sum}
+Ru	1528	\subsection*{5.1 Subtracting the main term cell by cell}
+Ru	1563	\subsection*{5.2 Arithmetic check of the centering}
+Ru	1597	\subsection*{5.3 What translation preserves}
+Ru	1633	\subsection*{5.4 Discarding the other scale with a uniform estimate}
+Ru	1663	\section*{6. Where the main inequality (M) comes from}\addcontentsline{toc}{section}{6. Where the main inequality (M) comes from}
+Ru	1667	\subsection*{6.1 A theta lift in classical terms}
+Ru	1697	\subsection*{6.2 Composing maps and clearing their denominators}
+Ru	1716	\subsection*{6.3 A genuine local example and an elementary minor calculation}
+Ru	1741	\subsection*{6.4 How the weight cuts down the local exponent}
+Ru	1781	\subsection*{6.5 Which theta function is differentiated?}
+Ru	1817	\subsection*{6.6 Size of a derivative, its period, and the count of forms}
+Ru	1850	\subsection*{6.7 Why the linear term has precisely the required sign}
+Ru	1880	\subsection*{6.8 From one determinant to lattices}
+Ru	1911	\subsection*{6.9 Why many independent images improve the estimate}
+Ru	1944	\subsection*{6.10 From the rank bound to (M)}
+Ru	1977	\section*{Sources}\addcontentsline{toc}{section}{Sources}
+Ru	2119	\section{The auxiliary primes: proof of Estimate B}
+Ru	2163	\subsection*{Proof of Theorem \ref{thm:pair}}
+Ru	2416	\section{The large scale: proof of Estimate C}
+Ru	2577	\section{The sets of columns $T_2$ and $T$}
+Ru	2585	\subsection*{The set $T_2$: a construction of Behrend}
+Ru	2650	\subsection*{The set $T$: a random choice}
+Ru	2724	\section{The size of the theta kernels}
+Ru	3561	\section{Divisibility at inert primes}
+Ru	3590	\subsection*{1.\quad The statement in the source}
+Ru	3706	\subsection*{2.\quad Weights, and the inverse of the logarithm}
+Ru	3753	\subsection*{3.\quad From integrality to a bound for $\beta$}
+Ru	3850	\subsection*{4.\quad One Taylor coefficient, with weights on the variables}
+Ru	3908	\subsection*{5.\quad The choice of the weights}
+Ru	4106	\subsection*{6.\quad Assumed here, from the source}
+Ru	4191	\section{Divisibility: from derivatives to lattices}\label{lt:sec}
+Ru	4252	\subsection*{1.\quad Lattices over a number field: three lemmas}
+Ru	4404	\subsection*{2.\quad The glued lattice: statement and proof}
+Ru	4695	\subsection*{3.\quad What \texttt{LinkG} is, and where the valuation statement lives}
+Ru	4763	\subsection*{4.\quad From Theorem~J to a gain at a place}
+Ru	5033	\subsection*{5.\quad The sum over the primes}
+Ru	5231	\subsection*{6.\quad A model computation: how the terms would cancel}
+Ru	5315	\subsection*{7.\quad Assumed here, from the source}
+Ru	5411	\section{The size bound: the arithmetic inputs}\label{sa:sec}
+Ru	5434	\subsection*{1.\quad Notation}
+Ru	5592	\subsection*{2.\quad The inputs}
+Ru	5733	\subsection*{3.\quad The assembly}
+Ru	5991	\subsection*{4.\quad The mean of the periods of the integral lines}
+Ru	6191	\subsection*{5.\quad The remaining inputs: statements and status}
+Ru	6391	\subsection*{6.\quad Assumed here, from the source}
+Ru	6447	\subsection*{7.\quad What this section proves, and what it assumes}
+Ru	6465	\subsection*{8.\quad What remains}
+Ru	6483	\section{The images in general position: the trace-formula estimates}\label{tr:sec}
+Ru	6560	\subsection*{1.\quad The three statements in the source}
+Ru	6694	\subsection*{2.\quad From the three statements to the hypotheses of Part~II, \S6.9}
+Ru	7022	\subsection*{3.\quad The mechanism in a finite model}
+Ru	7137	\subsection*{4.\quad The statements behind \textup{(S)}, \textup{(I)} and \textup{(P)} in the source}
+Ru	7277	\subsection*{5.\quad The interlacing of the weights}
+Ru	7303	\subsection*{6.\quad Assumed here, from the source}
+Ru	7376	\section{The bound for Galois cohomology}\label{gc:sec}
+Ru	7438	\subsection*{1.\quad The statement in the source}
+Ru	7528	\subsection*{2.\quad From lengths to indices of lattices}
+Ru	7616	\subsection*{3.\quad Why the statement is of Vandiver type}
+Ru	7664	\subsection*{4.\quad The structure of the proof in the source}
+Ru	7934	\subsection*{5.\quad The simplest case: the field $\Q$, and $\Q(i)$}
+Ru	8242	\subsection*{6.\quad Assumed here, from the source}
+Ru	8360	\section{The objects of the construction}\label{ob:sec}
+Ru	8397	\subsection*{1.\quad The field $E$}
+Ru	8635	\subsection*{2.\quad Hermitian spaces and lattices}
+Ru	8784	\subsection*{3.\quad The standing parameters}
+Ru	8888	\subsection*{4.\quad The spaces, the lattices and the chain of lifts}
+Ru	9068	\subsection*{5.\quad The theta kernels}
+Ru	9246	\subsection*{6.\quad The family, the pairing and what is averaged}
+Ru	9353	\subsection*{7.\quad The dictionary}
+Ru	9472	\subsection*{8.\quad A toy instance}
+Ru	9535	\subsection*{Letters of this section}
+Ru	9561	\subsection*{9.\quad Correspondence with the Lean development}
+Ru	9672	\section{The proof of (M) from its inputs}\label{as:sec}
+Ru	9800	\subsection*{1.\quad The plan of the proof of (M)}
+Ru	9887	\subsection*{2.\quad The statement of (M)}
+Ru	9979	\subsection*{3.\quad Slopes: one map, and many maps}
+Ru	10173	\subsection*{4.\quad The Hypotheses}
+Ru	10441	\subsection*{4a.\quad The largest slope of the glued lattice}
+Ru	10530	\subsection*{5.\quad The inequality for one translate}
+Ru	10664	\subsection*{6.\quad The size of the error; Theorem~M}
+Ru	10796	\subsection*{7.\quad The scales and the primes: Hypothesis (H12) and the Riemann hypothesis}
+Ru	11057	\subsection*{8.\quad Numerical checks}
+Ru	11115	\subsection*{9.\quad Correspondence with the Lean development}
+Ru	11334	\section{The simplest case in full: the lemniscate}\label{el:sec}
+Ru	11462	\subsection*{1.\quad The lemniscate functions}
+Ru	11630	\subsection*{1a.\quad The functions $\sigma$ and $\zeta_{\rm w}$ of Weierstrass}
+Ru	11734	\subsection*{2.\quad The theta series of the Gaussian integers}
+Ru	11904	\subsection*{3.\quad The size of $A_n$}
+Ru	11982	\subsection*{4.\quad Formal groups}
+Ru	12041	\subsection*{5.\quad The functional equation of the logarithm at an inert prime}
+Ru	12322	\subsection*{6.\quad Divisibility at inert primes}
+Ru	12417	\subsection*{7.\quad The Chebyshev inequality that results, and its three defects}
+Ru	12471	\subsection*{8.\quad The split primes}
+Ru	12578	\subsection*{9.\quad The example of \S III.5: hypothesis \textup{(B)} in all degrees}
+Ru	12841	\subsection*{10.\quad Correspondence with the Lean development}
+Ru	12885	\section{What the proof takes from outside analytic number theory: a census}\label{cs:sec}
+Ru	12934	\subsection*{1.\quad Where the rows are passed}\label{cs:codes}
+Ru	12979	\subsection*{2.\quad The census}\label{cs:tab}
+Ru	13462	\subsection*{3.\quad Summary}\label{cs:sum}
+Ru	13505	\subsection*{4.\quad Discussion}\label{cs:disc}
+Ru	13603	\section*{Computations}\addcontentsline{toc}{section}{Computations}
+Ru	13622	\section*{Acknowledgements}\addcontentsline{toc}{section}{Acknowledgements}
+Sr	71	\section{The outline}\label{sec:list}
+Sr	97	\subsection*{Notation}
+Sr	118	\subsection*{Background and status}
+Sr	129	\section{A one-sided bound is enough}\label{sec:landau}
+Sr	164	\section{A sum over inert primes}\label{sec:sum}
+Sr	240	\section{Why it is not circular}\label{sec:box}
+Sr	317	\section{Choosing $d$ by a zero-density estimate}\label{sec:density}
+Sr	327	\subsection*{Why this is plausible although zeros get denser}
+Sr	344	\subsection*{The proof in outline}
+Sr	373	\section{Chebyshev's principle}\label{sec:cheb}
+Sr	408	\section{Complex multiplication forces divisibility by the inert primes}\label{sec:cm}
+Sr	410	\subsection*{The fields $K$ and $E$, and the partner congruence}
+Sr	476	\subsection*{The lemniscate model}
+Sr	530	\subsection*{Why the inert primes divide}
+Sr	547	\subsection*{Two kinds of CM functions}
+Sr	563	\subsection*{In the proof}
+Sr	567	\section{A Gaussian norm and the period}\label{sec:norm}
+Sr	643	\section{A Gram determinant}\label{sec:det}
+Sr	663	\subsection*{Why a Gram determinant}
+Sr	695	\subsection*{How the vectors are built}
+Sr	760	\subsection*{The vectors $v_i$}
+Sr	779	\subsection*{How large $D$ and $n$ are}
+Sr	794	\subsection*{How the inner products are used}
+Sr	836	\section{One main term, bounded from both sides}\label{sec:abc}
+Sr	838	\subsection*{The main inequality}
+Sr	860	\subsection*{Two scales in one identity}
+Sr	901	\subsection*{Why a single number fails}
+Sr	908	\subsection*{The proof's way out}
+Sr	928	\subsection*{The cancellation}
+Sr	954	\section{Iteration and the square root}\label{sec:sqrt}
+Sr	962	\subsection*{From (M) to the bound for $R$}
+Sr	1001	\section{The seesaw identity}\label{sec:seesaw}
+Sr	1005	\subsection*{The data at scale $x$}
+Sr	1032	\subsection*{Spaces, lifts and twists}
+Sr	1041	\subsection*{The Poincar\'e series and the finite group}
+Sr	1048	\subsection*{The identity}
+Sr	1058	\section{Short forms: Theorem A}\label{sec:thmA}
+Sr	1060	\subsection*{The statement}
+Sr	1079	\subsection*{Where $h_{\mathrm{main}}-m\cdot\mathrm{rem}$ comes from}
+Sr	1124	\subsection*{What goes into the divisibility}
+Sr	1151	\section{Enough forms: Theorem B}\label{sec:thmB}
+Sr	1179	\section{Integral forms are long: Theorem C}\label{sec:thmC}
+Sr	1204	\section{Dirichlet $L$-functions}\label{sec:dirichlet}
+Sr	1219	\section*{What is classical and what is new}
+Sr	1228	\section{Worked examples}\label{sec:examples}
+Sr	1232	\subsection*{A.1. One vector: size against the prime sum}
+Sr	1274	\subsection*{A.2. An $8\times8$ Gram determinant}
+Sr	1319	\subsection*{A.3. Three classes: $K=\Q(\sqrt{-23})$}
+Sr	1365	\subsection*{A.4. Class sums and a chain of lifts}
+Sr	1411	\subsection*{A.5. How the proof deals with the cofactor}

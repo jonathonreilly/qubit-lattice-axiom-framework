@@ -1,0 +1,6 @@
+memory free % 62
+load averages 1.97 2.19 2.15
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'MatrixVirial.scalarFactor' does not depend on any axioms
+'MatrixVirial.normRatio' does not depend on any axioms
+'MatrixVirial.strictTriangle' does not depend on any axioms

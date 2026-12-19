@@ -1,0 +1,52 @@
+04:56:38Z start SequenceLemma free=66
+04:57:08Z ok SequenceLemma
+04:57:08Z start LemmaM1 free=56
+04:57:12Z ok LemmaM1
+04:57:12Z start TheoremS free=55
+04:57:16Z ok TheoremS
+04:57:16Z start Wilson free=53
+04:57:22Z ok Wilson
+04:57:22Z start Transfer free=53
+04:57:27Z ok Transfer
+04:57:27Z start Periodic free=49
+04:57:30Z ok Periodic
+04:57:30Z start Trace free=51
+04:57:33Z ok Trace
+04:57:33Z start Assembly free=51
+04:57:35Z ok Assembly
+04:57:35Z start Stage0 free=51
+05:00:12Z ok Stage0
+05:00:12Z start Stage2 free=53
+05:02:58Z ok Stage2
+05:02:58Z start Stage3 free=52
+05:07:22Z ok Stage3
+05:07:22Z start Stage3b free=52
+05:10:01Z ok Stage3b
+05:10:01Z start Stage4 free=47
+05:13:22Z ok Stage4
+05:13:22Z start Final free=52
+05:15:37Z ok Final
+05:15:37Z start Purity free=52
+05:17:52Z ok Purity
+05:17:52Z start PurIo free=52
+05:20:14Z ok PurIo
+05:20:14Z start Offset free=52
+05:22:37Z ok Offset
+05:22:37Z start CubicDefect free=53
+05:22:48Z ok CubicDefect
+05:22:48Z start CubicSeed free=53
+05:25:04Z ok CubicSeed
+05:25:04Z DONE SequenceLemma LemmaM1 TheoremS Wilson Transfer Periodic Trace Assembly Stage0 Stage2 Stage3 Stage3b Stage4 Final Purity PurIo Offset CubicDefect CubicSeed
+05:25:22Z start SeedStatement free=53
+05:27:56Z ok SeedStatement
+05:27:56Z start SeedContraction free=52
+05:28:12Z ok SeedContraction
+05:28:12Z start SeedConsumer free=53
+05:30:41Z ok SeedConsumer
+05:30:41Z DONE SeedStatement SeedContraction SeedConsumer
+05:31:06Z start SeedConsumer free=54
+05:33:28Z ok SeedConsumer
+05:33:28Z DONE SeedConsumer
+05:33:41Z start SeedCheck free=54
+05:35:53Z ok SeedCheck
+05:35:53Z DONE SeedCheck

@@ -1,0 +1,27 @@
+Starting PlanePrice
+Free 80%; load 2.36 1.95 1.86
+056ce7e561aa6f05ab8c94946a2862231074904d713e5e6690cba69500b4be83  PlanePrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PlanePrice.lean:24:40: error: Tactic `decide` failed to reduce
+  @decide
+    ((C / h ^ 2) ^ 9 * (1 + T 9) < 45 / 10 ∧
+      V 9 < 2 / 10 ^ 5 ∧
+        1 + V 9 < 1001 / 1000 ∧
+          (2 * a - 2 * d 8) / (1 + d 9) > 4127 / 10000 ∧
+            2 * u + 2 * d 8 < 413 / 1000 ∧
+              (1 + 3 * w) * (1 + d 8) < 1087 / 1000 ∧
+                (2 * u) ^ 2 + 4 * d 7 < 171 / 1000 ∧ (1 + V 6) * u ^ 3 + 4 * V 6 < 92 / 10000)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match 0 - (((C / h ^ 2) ^ 9 * (1 + T 9)).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+'R2456.PlanePrice.measures' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.PlanePrice.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PlanePrice.finish' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Starting FlatBand
+Free 81%; load 1.58 1.63 1.67
+11b6454ce5c3a5aec1433fbad15e8b979e711071c84917eb5246286f155950df  FlatBand.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FlatBand.constants' does not depend on any axioms
+'R2456.FlatBand.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlatBand.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FlatBand.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished FlatBand

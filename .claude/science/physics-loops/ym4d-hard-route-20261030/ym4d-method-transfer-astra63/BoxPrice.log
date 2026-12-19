@@ -1,0 +1,6 @@
+Free 58%; load 2.48 2.53 2.42
+646047cb97a7989391b63bdcb21dedaf6288a1cdc82f27d94edf1ad4b82d70b2  BoxPrice.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.BoxPrice.stage' does not depend on any axioms
+'R2456.BoxPrice.costs' does not depend on any axioms
+'R2456.BoxPrice.precision' does not depend on any axioms

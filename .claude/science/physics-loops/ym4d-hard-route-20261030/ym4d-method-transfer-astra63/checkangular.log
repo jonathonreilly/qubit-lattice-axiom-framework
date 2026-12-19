@@ -1,0 +1,140 @@
+Starting TwoHorizons
+Free 67%; load 1.98 1.78 1.80
+238fd425baf2e80c19a52215d2fa63efa4f4083fb0ed97a83ebffd7edee92e3c  TwoHorizons.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.TwoHorizons.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoHorizons.lean:13:29: error: `grind` failed
+case grind.1.2.2.2.2.2.2
+r m : Int
+h :
+  ¬r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2 = 0 ∨
+    ¬-1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0 ∨
+      ¬-1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+h_1 : -5 * r + m = -8 * r + 4 * m
+h_2 : ¬m = r + -5 * m
+h_3 : ¬r = r + -1 * m
+h_4 : ¬r + m = r + -1 * m
+h_5 : ¬r + -1 * m = r + -5 * m
+h_6 : ¬m = r + m
+h_7 : ¬r + m = r + -5 * m
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] ¬r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2 = 0 ∨
+          ¬-1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0 ∨
+            ¬-1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+    [prop] -5 * r + m = -8 * r + 4 * m
+    [prop] ¬m = r + -5 * m
+    [prop] ¬r = r + -1 * m
+    [prop] ¬r + m = r + -1 * m
+    [prop] ¬r + -1 * m = r + -5 * m
+    [prop] ¬m = r + m
+    [prop] ¬r + m = r + -5 * m
+  [eqc] True propositions
+    [prop] ¬r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2 = 0
+    [prop] ¬r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2 = 0 ∨
+          ¬-1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0 ∨
+            ¬-1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+    [prop] r = m
+    [prop] -1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0
+    [prop] -1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+    [prop] -5 * r + m = -8 * r + 4 * m
+  [eqc] False propositions
+    [prop] ¬-1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0
+    [prop] ¬-1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+    [prop] ¬-1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2 = 0 ∨
+          ¬-1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2 = 0
+    [prop] r = r + m
+    [prop] r = r + -1 * m
+    [prop] r = r + -5 * m
+    [prop] r = -5 * r + m
+    [prop] r = -8 * r + 4 * m
+    [prop] m = r + m
+    [prop] m = r + -1 * m
+    [prop] m = r + -5 * m
+    [prop] m = -5 * r + m
+    [prop] m = -8 * r + 4 * m
+    [prop] r + m = r + -1 * m
+    [prop] r + m = r + -5 * m
+    [prop] r + -1 * m = r + -5 * m
+    [prop] r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2 = 0
+  [eqc] Equivalence classes
+    [eqc] {r, m}
+    [eqc] {0,
+        r + -1 * m,
+        -1 * ((-5 * r + m) * (r + m)) + -1 * (2 * m * r) + -6 * r ^ 2 + (r + -1 * m) ^ 2,
+        -1 * ((-8 * r + 4 * m) * (r + m)) + -4 * m * (r + -1 * m) + -8 * r ^ 2}
+    [eqc] {r + -5 * m, -5 * r + m, -8 * r + 4 * m}
+    [eqc] {r * (r + -5 * m) + -1 * (m * r) + 5 * r * (r + m) + -6 * r ^ 2, -1 * (r * m), -1 * (m * r)}
+    [eqc] {r * m, m * r}
+    [eqc] {-1 * ((-5 * r + m) * (r + m)), -1 * ((-8 * r + 4 * m) * (r + m))}
+    [eqc] {-5 * r, -5 * m}
+    [eqc] {(-5 * r + m) * (r + m), (-8 * r + 4 * m) * (r + m)}
+    [eqc] {r ^ 2, m ^ 2}
+  [cases] Case analyses
+    [cases] [1/2]: -5 * r + m = -8 * r + 4 * m
+      [cases] source: Model-based theory combination at argument #4 of
+            (-8 * r + 4 * m) * (r + m)
+          and
+            (-5 * r + m) * (r + m)
+    [cases] [2/2]: m = r + -5 * m
+      [cases] source: Model-based theory combination at argument #5 of
+            r * m
+          and
+            r * (r + -5 * m)
+    [cases] [2/2]: r = r + -1 * m
+      [cases] source: Model-based theory combination at argument #4 of
+            (r + -1 * m) ^ 2
+          and
+            r ^ 2
+    [cases] [2/2]: r + m = r + -1 * m
+      [cases] source: Model-based theory combination at argument #5 of
+            -4 * m * (r + -1 * m)
+          and
+            5 * r * (r + m)
+    [cases] [2/2]: r + -1 * m = r + -5 * m
+      [cases] source: Model-based theory combination at argument #5 of
+            -4 * m * (r + -1 * m)
+          and
+            r * (r + -5 * m)
+    [cases] [2/2]: m = r + m
+      [cases] source: Model-based theory combination at argument #5 of
+            r * m
+          and
+            5 * r * (r + m)
+    [cases] [2/2]: r + m = r + -5 * m
+      [cases] source: Model-based theory combination at argument #5 of
+            5 * r * (r + m)
+          and
+            r * (r + -5 * m)
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] r := 1
+    [assign] m := 1
+    [assign] 「r ^ 2」 := 0
+    [assign] 「m ^ 2」 := 0
+    [assign] 「(r + -1 * m) ^ 2」 := 0
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] r + -1 * m = 0
+    [diseqs] Disequalities
+      [_] ¬-1 * m ^ 2 = 0
+      [_] ¬5 * m = 0
+      [_] ¬5 * m = 0
+      [_] ¬5 * m = 0
+      [_] ¬5 * m = 0
+      [_] ¬5 * m = 0
+      [_] ¬5 * m = 0
+      [_] ¬m = 0
+      [_] ¬m = 0
+      [_] ¬2 * m = 0
+      [_] ¬4 * m = 0
+      [_] ¬-1 * m = 0
+      [_] ¬-1 * m = 0
+      [_] ¬6 * m = 0
+'R2456.TwoHorizons.subtraction' depends on axioms: [sorryAx]
+'R2456.TwoHorizons.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoHorizons.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.TwoHorizons.nullChart' depends on axioms: [propext, Classical.choice, Quot.sound]

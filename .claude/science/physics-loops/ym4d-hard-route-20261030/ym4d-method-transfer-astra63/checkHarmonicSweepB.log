@@ -1,0 +1,9 @@
+Starting HarmonicSweepB
+Free 59%; load 1.42 1.60 1.65
+8d3c239de473d0ee1f4702a197654b7b6c682a19f069567fae6c0b87012d7f0a  HarmonicSweepB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.HarmonicSweepB.safe' does not depend on any axioms
+HarmonicSweepB.lean:59:34: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+'R2456.HarmonicSweepB.sums' depends on axioms: [sorryAx]

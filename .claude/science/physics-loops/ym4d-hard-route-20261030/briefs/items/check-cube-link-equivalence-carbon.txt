@@ -1,0 +1,16 @@
+CHECK ONE CLAIMED EQUIVALENCE: THE CUBE TEST (2567) VERSUS THE LINK-COVARIANCE ESTIMATE (65) (FINISH row 2475)
+
+Decisive outcome first. Write check.md in this folder. Its last line is
+RESULT: (66) <HOLDS | HOLDS AFTER CORRECTION | GAP | FALSE>; (2567) => [sup (log p - liminf B) = infinity] <...>; converse <...>; the first failing or unproved step.
+
+Background. build.md (frozen, another AI run, FINISH row 2453) reduces the Yang-Mills mass gap, under its matched construction hypotheses, to the cube test (2567) near line 39829. row2466-solution.md (frozen, a second AI run of the same model family, FINISH row 2466; nobody else has checked it) claims in its summary (near lines 10-23) and in (60)-(66) (near lines 1630-1735) that the first missing estimate can be stated as one fixed-scale SU(2) quantity:
+  on the ordinary SU(2) Wilson torus of time u and side pu (integer p >= 2, n even time steps, l = pn), mark two opposite time steps, use temporal gauge on those two steps only, observe the m = 6 l^3 spatial links on the faces of each marked step through Gaussian channels of powers a, b uniform on [0, 2 beta] (64), and let C_ij be the conditional covariance of two half traces, one per step; then B = 32 beta^2 m^2 E C_ij^2 (65) satisfies log M(n) <= B <= 2 log M(n/2-1) - log M(n) (66), and (2567) for some ordered representative is equivalent to sup over u, p of [log p - liminf_ord B] = infinity.
+Both the summary and (19)-(28), (39)-(41), (57)-(63) feed this. Theorems 1204 and 1207 of build.md were checked separately; take them as given.
+
+Check:
+1. (64)-(66): is (64) the correct posterior; are the I-MMSE / information identities behind (65)-(66) correct, with the right constants (32, m^2, the factor 2 in the upper bound, the n/2-1 shift); is M_mesh(j) the normalized count the draft says. Re-derive; do not trust the labels.
+2. The two directions linking (66) to (2567): from (2567) on an ordered representative to the unbounded saving, and back. Name each cited step of build.md or row2466-solution.md and check it.
+3. Test on solvable cases: a single SU(2) link (or a 1D chain) and the free massive and massless fields where (2567) is known to hold or fail (row 2468 found massless fields and Maxwell fail it at every size, the free massive scalar satisfies it). Does the B criterion give the same verdicts?
+4. Classify: (a) the equivalence holds as stated, (b) holds after correction (state it), (c) only one direction holds (which), (d) false, with the failing step.
+
+Rules. Try to break the claim, not to confirm it. No numerics as proof steps; exact arithmetic in scratch/ is fine as a guide. Read only files in this folder and public sources you name. Label every claim PROVED, CHECKED or CITED. Write check.md as you go: create it with a header on your first action and add to it after each step. Its first line is one provenance line (model, "not an audit"). Scratch work goes in scratch/. Never copy extracted text of papers into this folder.

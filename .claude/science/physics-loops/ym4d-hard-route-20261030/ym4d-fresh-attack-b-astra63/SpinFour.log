@@ -1,0 +1,7 @@
+memory free % 68
+load averages 2.35 2.52 2.44
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Row2467.coefficients' does not depend on any axioms
+'Row2467.currentNorm' does not depend on any axioms
+'Row2467.divergenceNorm' does not depend on any axioms
+'Row2467.exponent' does not depend on any axioms

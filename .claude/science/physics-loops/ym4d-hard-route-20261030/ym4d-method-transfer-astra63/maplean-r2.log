@@ -1,0 +1,13 @@
+Extra solution root JSON []
+Unmatched OAI imports 299 ['OAI.Analysis.GradedUnitaryMatrices', 'OAI.Analysis.MatrixNorm.BlockDiagonal', 'OAI.Analysis.Nash.AlgebraicBranch', 'OAI.Analysis.AnalyticRank', 'OAI.Analysis.AnalyticRetraction', 'OAI.Analysis.AnalyticPathAvoidance', 'OAI.Analysis.MatrixCalculus', 'OAI.Analysis.MatrixDerivatives']
+Traceback (most recent call last):
+  File "~/ym4d-lead/method-transfer-2456/_out/scratch/low.py", line 13, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "_out/scratch/maplean.py", line 63, in <module>
+    trees=subprocess.check_output(['git','-C',str(A),'ls-tree','-r','--name-only','HEAD','lean/OAI'],env=dict(os.environ, GIT_NO_LAZY_FETCH='1')).decode().splitlines()
+                                                                                                              ^^
+NameError: name 'os' is not defined. Did you mean: 's'? Or did you forget to import 'os'?

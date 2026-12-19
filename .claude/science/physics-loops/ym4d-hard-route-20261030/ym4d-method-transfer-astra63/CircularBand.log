@@ -1,0 +1,8 @@
+Free 81%; load 1.97 1.77 1.82
+452085c5ec87c4e023039aedd4e28a29948581b636a4f4574d70a7aa4f29316c  CircularBand.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CircularBand.profile' does not depend on any axioms
+'R2456.CircularBand.weights' does not depend on any axioms
+'R2456.CircularBand.detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CircularBand.row' does not depend on any axioms
+'R2456.CircularBand.difference' depends on axioms: [propext, Quot.sound]

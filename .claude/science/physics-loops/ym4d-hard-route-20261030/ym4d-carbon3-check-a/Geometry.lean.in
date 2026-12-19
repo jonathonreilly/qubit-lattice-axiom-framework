@@ -1,0 +1,28 @@
+import Square
+
+namespace SquareCheck
+-- At row 3 include every spoke and both rung groups before any pin or deletion.
+def rowShape (n i : Nat) : Bool := Id.run do
+  let allIds := List.range (nSpokes n+2*n)
+  let links := allIds.map (rowLink n 3)
+  let target := rowLink n 3 i
+  let incident := faces target
+  if links.count target != 1 || incident.length != 6 then return false
+  if !(incident.all (fun p => (p.filter links.contains).length ≤ 2)) then return false
+  return allIds.all fun j => i == j ||
+    (incident.filter fun p => p.contains (rowLink n 3 j)).length ==
+      (if adjacent n i j then 1 else 0)
+
+def entryShape (n a : Nat) : Bool := Id.run do
+  let allIds := List.range (nSpokes n+2*n)
+  let childLinks := allIds.map (rowLink n 3)
+  let parent := rowLink n 2 a
+  let cross := (faces parent).filter (fun p => p.any childLinks.contains)
+  let rung := rowLink n 3 (nSpokes n + sectionOf n a)
+  if let [p] := cross then
+    return p.contains (rowLink n 3 a) && p.contains rung &&
+      (p.filter childLinks.contains).length == 2
+  return false
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 0

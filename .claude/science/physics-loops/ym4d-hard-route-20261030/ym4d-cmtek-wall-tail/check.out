@@ -1,0 +1,7 @@
+Niceness 15, OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1
+Maximum absolute discrepancy in electric action: 1.332e-15
+Maximum absolute discrepancy in wall loop cosine: 1.110e-16
+Maximum absolute discrepancy in log packet integral: 3.553e-15
+Maximum absolute discrepancy in crossing magnetic action: 4.441e-16
+Maximum absolute discrepancy in grounded versus Fourier resistance: 4.996e-16
+Peak resident memory 15.3 MiB

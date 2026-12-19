@@ -1,0 +1,55 @@
+right side: applied sample 1 entries 7 8
+right side: applied sample 2 entries 11 14
+right side: applied sample 3 entries 16 22
+right side done: log terms 19 ratio terms 27
+done bulk 1 0 nonzero 63 bad so far 0
+done bulk 1 1 nonzero 1 bad so far 0
+done bulk 1 2 nonzero 0 bad so far 0
+done bulk 1 3 nonzero 0 bad so far 0
+done bulk 2 0 nonzero 27 bad so far 0
+done bulk 2 1 nonzero 426 bad so far 0
+done bulk 2 2 nonzero 10 bad so far 0
+done bulk 2 3 nonzero 1 bad so far 0
+done bulk 3 0 nonzero 0 bad so far 0
+done bulk 3 1 nonzero 0 bad so far 0
+done bulk 3 2 nonzero 63 bad so far 0
+done bulk 3 3 nonzero 64 bad so far 0
+done mark 0 0 nonzero 24 bad so far 0
+done mark 0 1 nonzero 1 bad so far 0
+done mark 0 2 nonzero 0 bad so far 0
+done mark 0 3 nonzero 0 bad so far 0
+done mark 1 0 nonzero 26 bad so far 0
+done mark 1 1 nonzero 185 bad so far 0
+done mark 1 2 nonzero 3 bad so far 0
+done mark 1 3 nonzero 0 bad so far 0
+done mark 2 0 nonzero 0 bad so far 0
+done mark 2 1 nonzero 0 bad so far 0
+done mark 2 2 nonzero 27 bad so far 0
+done mark 2 3 nonzero 28 bad so far 0
+bulk order 1 labels 0: histories with that node count      1, nonzero words    63
+bulk order 1 labels 1: histories with that node count      1, nonzero words     1
+bulk order 1 labels 2: histories with that node count      1, nonzero words     0
+bulk order 1 labels 3: histories with that node count      1, nonzero words     0
+bulk order 2 labels 0: histories with that node count      1, nonzero words    27
+bulk order 2 labels 1: histories with that node count      2, nonzero words   426
+bulk order 2 labels 2: histories with that node count      4, nonzero words    10
+bulk order 2 labels 3: histories with that node count      7, nonzero words     1
+bulk order 3 labels 0: histories with that node count      1, nonzero words     0
+bulk order 3 labels 1: histories with that node count      3, nonzero words     0
+bulk order 3 labels 2: histories with that node count      9, nonzero words    63
+bulk order 3 labels 3: histories with that node count     23, nonzero words    64
+mark order 0 labels 0: histories with that node count      1, nonzero words    24
+mark order 0 labels 1: histories with that node count      1, nonzero words     1
+mark order 0 labels 2: histories with that node count      1, nonzero words     0
+mark order 0 labels 3: histories with that node count      1, nonzero words     0
+mark order 1 labels 0: histories with that node count      1, nonzero words    26
+mark order 1 labels 1: histories with that node count      2, nonzero words   185
+mark order 1 labels 2: histories with that node count      4, nonzero words     3
+mark order 1 labels 3: histories with that node count      7, nonzero words     0
+mark order 2 labels 0: histories with that node count      1, nonzero words     0
+mark order 2 labels 1: histories with that node count      3, nonzero words     0
+mark order 2 labels 2: histories with that node count      9, nonzero words    27
+mark order 2 labels 3: histories with that node count     23, nonzero words    28
+multiset sizes: ambient [5, 182, 16389] insertions [4, 126, 10872]
+checked 30624 word values; mismatches 0
+RESULT AGREE

@@ -1,0 +1,13 @@
+System-wide memory free percentage: 75%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'DirectHurwitz.q8_card_and_norm' does not depend on any axioms
+'DirectHurwitz.bt_card_and_norm' does not depend on any axioms
+'DirectHurwitz.bt_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectHurwitz.bt_assoc' does not depend on any axioms
+'DirectHurwitz.bt_unit' does not depend on any axioms
+'DirectHurwitz.bt_inv' does not depend on any axioms
+'DirectHurwitz.bt_minus_one' does not depend on any axioms
+'DirectHurwitz.q8_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectHurwitz.bt_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectHurwitz.constant_bounds' does not depend on any axioms
+rc=0

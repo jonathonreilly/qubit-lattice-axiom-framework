@@ -1,0 +1,15 @@
+Sum a complete winding column before estimating it on the two Wilson tori
+
+Consider the Haar-normalized SU(2) Wilson integral on N⁴ and (qN)⁴ at the same calibrated β_K, N=n₀L^K, fixed even n₀≥8 and fixed integer q≥256. The scalar pressure target is Φ_q=q⁴ log Z(N)−log Z(qN) ≤ τ=(q−1)/81. Exact straight-product blocking into cells of fine width h assigns each fine plaquette to the cell containing its base point. Inclusion-exclusion on the logarithms of the masked Wilson masses gives an integrated coefficient for each coarse support. Local supports lift between the two periods. An entire time-winding column contains exponentially many bent fine tubes even when its transverse footprint is one cell.
+
+For that full column let m=N/h, p_h(m) be its cyclic log mass, and f_h(k) the log mass of an open run of k cells on the same footprint with its true free transverse boundary. The signed column coefficient is
+
+    C_h(m) = p_h(m) − m [f_h(m−1)−f_h(m−2)].
+
+It already sums all its fine face sets. For the four orientations its two-volume contribution is 4m³ q³ [q C_h(m)−C_h(qm)]. Straight sheets have a separate bound and must be subtracted if counted there. The existing estimate through a uniform one-step refresh exp(−6β_K h³) fails on refinement.
+
+Try a transfer estimate on this actual masked cylinder. For example separate the gauge and free boundary variables, use the gauge-invariant transfer near its flat configurations and estimate the trace and the open-end matrix element together. Keep any almost flat or low-energy modes and their multiplicities. Can the signed difference after multiplication by 4m³q³ be bounded by τ/8? Start at h=L or L², but derive the dependence on h and test a growing h dividing N. At the physical endpoint h=L^K and m=n₀. If a single column admits a price, make the first transverse join. One choice is the cyclic coefficient for two neighboring columns activated jointly at each occupied time, with both one-column coefficients subtracted. State which carriers this difference includes and what remains on the physical tori.
+
+A usable result would give an explicit range of h and a scale or width dependence for the signed bound, or a Wilson contribution that defeats a proposed estimate. Agreement on a fixed-width open cylinder is compatible with a large full pressure defect. Check the coexisting weight exp(−b d)+exp(t−Hb d), d=1−p_f, against any claimed inference to the full torus. Preserve all scalar normalization factors.
+
+Source the definitions and the bent-tube lower bound from ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/cmte-exactblock-astra62.md, especially (2)–(4), (9)–(18). The strong-coupling expansion check in the same library, gap-effkp-check-opus.md §9, specifies what an eventual claim of entry into that class would require.

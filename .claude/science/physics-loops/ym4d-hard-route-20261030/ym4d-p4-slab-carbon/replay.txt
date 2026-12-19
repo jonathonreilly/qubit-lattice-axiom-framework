@@ -1,0 +1,7 @@
+PASS:Check1_WeylCollapse
+PASS:Check2_StartBoundAnd1Loop
+PASS:Check3_StepParityAndFisher
+PASS:Check4_WallTelescoping
+PASS:Check5_ConsumerCarry
+TOTAL: PASS=5 FAIL=0
+Lean replay pending. Set LEAN to the Lean 4.36.0 executable.

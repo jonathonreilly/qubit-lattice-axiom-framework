@@ -1,0 +1,92 @@
+def cs (x : C) : C := if x.1 ≤ x.2 then x else revC x
+def ty (x : C) := (if x.1 > 3 then 1 else 0) + (if x.2 > 3 then 1 else 0)
+def yp (p : C → C → C → Int) (a b c : C) : Int :=
+  p a b c+p a (revC b) c+p (revC a) b c+p (revC a) (revC b) c
+def plusT (a b c : C) : Int := fEat a b c + fEat (revC a) b c
+def plusPlus (a b c : C) : Int := yp fEaa a b c + yp fEaa b a c
+def plusMinus (a b c : C) : Int := yp fEab a b c - yp fEab b a (revC c)
+def bothT (a b c : C) : Int := fEtt a b c + fEtt b a c -
+    fEtt (revC a) (revC b) (revC c) - fEtt (revC b) (revC a) (revC c)
+-- Types in order 0 < 1 < 2. The third slot is the dual on B_ij.
+def ordered (s t : Nat) (a b c : C) : Int :=
+  if s == 0 then
+     if t == 0 then plusPlus a b c
+     else if t == 1 then plusT a b c else plusMinus a b c
+  else if s == 1 then
+     if t == 1 then bothT a b c else -plusT b (revC a) (revC c)
+  else -plusPlus a b (revC c)
+def ee (x y z : C) : Int :=
+  let a := cs x
+  let b := cs y
+  if ty a ≤ ty b then ordered (ty a) (ty b) (sC a) (sC b) z
+  else ordered (ty b) (ty a) (sC b) (sC a) z
+def j0 (a : C) (y z : C) : Int :=
+  let b := sC (cs y)
+  if ty y == 1 then fJm a b z+fJm (revC a) b z+
+     fJm a (revC b) (revC z)+fJm (revC a) (revC b) (revC z)
+  else yp fJa a b (if ty y == 2 then revC z else z)
+def jsp (a : Triple) (y z : C) : Int :=
+  let b := sC (cs y)
+  if ty y == 1 then perm3 (fun k => fKm k b z - fKm k (revC b) (revC z)) a
+  else
+    let c := if ty y == 2 then revC z else z
+    (if ty y == 2 then (-1 : Int) else 1) *
+       perm3 (fun k => fKa k b c+fKa k (revC b) c) a
+def jj (a b c : Nat) (y z : C) : Int :=
+  if (a == 0 && (b == 0 || c == 0)) || (b == 0 && c == 0) then
+    if a+b+c == 0 then -(s3 fun i => j0 (i,i) y z)
+    else -(s3 fun i => jsp (i,i,a+b+c) y z)
+  else if a == 0 then j0 (b,c) y z
+  else if b == 0 then j0 (a,c) y z
+  else if c == 0 then j0 (a,b) y z
+  else jsp (a,b,c) y z
+def actS (l i : Nat) (f : Nat → Int) : Int :=
+  if l == sp i then 0
+  else
+    let k := 6-l-sp i
+    sgn i*eps l (sp i) k*f (mate i k)
+def actC (l : Nat) (c : C) (f : C → Int) : Int :=
+  actS l c.1 (fun a => f (a,c.2)) + actS l c.2 (fun b => f (c.1,b))
+def actB (l : Nat) (c : C) (f : C → Int) : Int :=
+  actS l c.1 (fun a => f (a,c.2)) - actS l c.2 (fun b => f (c.1,b))
+def actZ (l i : Nat) (f : Nat → Int) : Int :=
+  if i == 0 then f l else if i == l then -(f 0) else 0
+def ed (l : Nat) (x y z : C) : Int :=
+  if l == 0 then -2*ee x y z
+  else -actC l x (fun a => ee a y z) - actC l y (fun b => ee x b z)
+         - actB l z (fun c => ee x y c)
+def jd (l a b c : Nat) (y z : C) : Int :=
+  if l == 0 then -3*jj a b c y z
+  else -actZ l a (fun k => jj k b c y z) - actZ l b (fun k => jj a k c y z)
+       -actZ l c (fun k => jj a b k y z)
+       -actC l y (fun p => jj a b c p z) -actB l z (fun p => jj a b c y p)
+def divOp (b c : Nat) (y z : C) : Int := s4 fun l => jd l l b c y z
+def applied (q : Terms) (y z : C) : Int :=
+  sumT q fun l i j => if l < 4 then ed l (i,j) y z else jj (l-4) i j y z
+-- Charge M(e_0, e_k; C_ij) represented on the dual z.
+def m0 (k i j : Nat) (z : C) : Int :=
+  let a := sp i
+  let b := sp j
+  let p := z.1
+  let q := z.2
+  if i ≤ 3 && 3 < j then
+    X 19 * (s3 fun u => s3 fun v => eps p a u * eps q b v * tm 0 k u v)
+  else
+    let w := if i ≤ 3 then
+      3*(d p a*tm 0 k b q+d p b*tm 0 k a q) - 2*d a b*tm 0 k p q
+    else 3*(d q a*tm 0 k p b+d q b*tm 0 k p a) - 2*d a b*tm 0 k p q
+    X 20 * d a b*tm 0 k p q + X 21*w
+def n0 (z : C) (u : Triple) : Int :=
+   d u.1 3*tm u.2.1 u.2.2 z.1 z.2 +
+   3*d u.1 0*(d u.2.1 0*tm 3 u.2.2 z.1 z.2 - d u.2.1 3*tm 0 u.2.2 z.1 z.2)
+def sn (z : C) (a b c : Nat) : Int := perm3 (n0 z) (a,b,c)
+def trn (z : C) (a : Nat) : Int := s4 fun i => sn z i i a
+def n1 (a b c : Nat) (z : C) : Int :=
+  X 20 * (6*sn z a b c - d a b*trn z c - d b c*trn z a - d a c*trn z b)
+def v0 (l : Terms) (z : C) : Int :=
+  sumT l fun k i j =>
+  if k == 1 then m0 2 i j z
+  else if k == 2 then -m0 1 i j z
+  else if k < 4 then 0 else n1 (k-4) i j z
+def wardOp (x y z : C) (qa qb a5 : Terms) : Int :=
+  applied qa y z - applied qb x z - v0 a5 z

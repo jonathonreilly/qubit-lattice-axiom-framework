@@ -1,0 +1,5 @@
+L=6 beta=1.2: r=0.283478, walk-test threshold 1/r+5r=4.944998
+  therm sweep 100: plaquette 0.2864
+meas 0: plaquette 0.2917; lambda_max lower bound 4.5560 (threshold 4.9450); beta where walk test dies at this lambda 1.6290; local ratio k=11 median 4.3111 max 4.3630
+meas 1: plaquette 0.2936; lambda_max lower bound 4.5727 (threshold 4.9450); beta where walk test dies at this lambda 1.5933; local ratio k=11 median 4.3333 max 4.4338
+meas 2: plaquette 0.2961; lambda_max lower bound 4.5499 (threshold 4.9450); beta where walk test dies at this lambda 1.6435; local ratio k=11 median 4.3096 max 4.3808

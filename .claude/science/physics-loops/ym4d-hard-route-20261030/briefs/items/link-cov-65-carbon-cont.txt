@@ -1,0 +1,7 @@
+CONTINUATION OF FINISH row 2476: SOLVE THE LINK-COVARIANCE ESTIMATE (65) AT WEAK COUPLING
+
+Read BRIEF.txt in this folder first; the task, sources and rules there are unchanged. Your first session's work is in solution-session1.md (copy kept) and solution.md. Continue in solution.md: append a new part headed "Session 2"; do not delete session 1. The last line of solution.md is again one line beginning "RESULT:" for both sessions together.
+
+Where session 1 stopped. Every positive result holds at strong coupling (beta < 1/12) or at short time. On the matched trajectory beta grows like log(1/mesh), and session 1 proved that single-scale Bakry-Emery curvature, latent-Gaussian convexity, small-power concavity, magnetic conjugation and short-time perturbation theory all fail there. Its first unproved step: at one macroscopic pair (u, p), liminf_ord B < log p - C_abs.
+
+This session. Attack (65) in the regime that matters: large beta at fixed physical (u, p). The obstruction you proved for one-scale methods suggests a multi-scale argument, but choose your own route and name its mechanism. Do not repeat the failed routes unless you change the ingredient that made them fail, and say which ingredient. If you reach a sharper first unproved step, state it exactly; if you find a uniform obstruction (B >= log p - C for all u, p), prove it.

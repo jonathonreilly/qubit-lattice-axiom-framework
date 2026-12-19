@@ -1,0 +1,125 @@
+Probe: the finite-size criterion for SU(2) Wilson theory at one physical size
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+The record reduces the gap to one finite-volume inequality, stated below. Solve it: prove it, or
+find the model or computation that shows it cannot be reached this way. Choose the method freely.
+You may also argue that a different finite target is better. If you do, give the consumer that
+turns it into the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file. Another run of this same brief may be in progress on a model of
+another provider. Do not read its output.
+
+THE INEQUALITY
+
+- Measure. Haar probability on SU(2) links of the periodic torus (Z/n)^4, weight
+  prod_p exp(-beta (1 - Re tr U_p / 2)). Z_beta(n^4) is the full untwisted partition function.
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Entrance. Fix one physical side r. On ONE of the two calibrated families below, prove
+  Phi_2(D; beta) <= 1/100 with D = r/a, at the family's own coupling, along the quantifiers its
+  consumer needs:
+  (Oct) October family (github.com/yang-mills-group/OpenAI-YM-20261028 at 3456e5e75cf8): coupling
+        beta_{N,P}, mesh a_N. For cofinally many periods P of the refined order, at arbitrarily fine
+        N, some D in [3, r/a_N]. The consumer is row 2245 (library/cmteh-thermalport-astra62.md),
+        CHECKED by Claude Opus 5.5 in row 2260 (library/cmtei-checkthermalport-opus.md). It gives the
+        October selected theory a gap >= log(10/7)/(2r).
+  (SA)  Sussman-Alpoge family: beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean
+        L151), a = L^{-k}, D = r L^k, infinitely many k. The consumer is row 2214 R-E
+        (library/cmte-pressure-opus.md L111-130) with the release's Offset theorem.
+  Neither family's seed implies the other's without a calibration bridge (row 2260 §0). A proof
+  that is uniform over couplings with the right asymptotic freedom (beta/log(1/a) -> 11/(3 pi^2))
+  serves both.
+- Contraction. Once Phi_2 <= 1/100, doubling contracts it: Phi_2(2x) <= 70 Phi_2(x)^2 (row 2206,
+  library/cmte-contraction-opus.md, checked). One D per cutoff suffices.
+
+THE SAME INEQUALITY AS A THERMAL LEDGER (row 2262, library/cmtei-boxgap-fable.md §4; unchecked)
+
+With theta_j the full thermal sum (all eight flux sectors, all multiplicities) at period D on the
+spatial box (2D)^j x D^(3-j), and W = 8 theta_0 + 4 theta_1 + 2 theta_2 + theta_3:
+(9801/5000) W <= Phi_2 <= 2W whenever Phi_2 <= 1/100. So the entrance is W <= 1/200 up to 1.02.
+Necessary at D: theta_0 <= 1/1568; summed temporal-twist deficit <= 1/196; vacuum (Casimir) ledger
+V(D) <= 21/2000. Free photons keep V near 25.1 and theta_0 near 0.0266 at every size (GUIDE).
+A neutral crossing bound with a free constant does NOT suffice. The neutral part needed is purity
+near 1 at the same side (row 2262 §5; row 2263, library/cmtei-checkcrossing-opus.md, item 8,
+checked: the crossing bound (9) is not sufficient).
+
+WHAT IS PAID AND WHAT IS LEFT (results, not limits on your method; overturn any you can)
+
+- Paid at the calibrated couplings (unchecked; a check runs in parallel). Single columns decorrelate
+  faster than any power of D, because 2 * 11/(3 pi^2) < 1 (row 2261 eq. (1),
+  library/cmtei-boxgap-astra62.md L41-52). All diagonal conditional responses and all localization
+  errors in the two-replica form of 2A_i are smaller than every inverse power of D on both families
+  (row 2272 eqs. (8)-(9), library/cmtei-signedseams-astra62.md, sections "Distant marked patches"
+  and "The physical meshes").
+- Left on every route. A signed, zero-momentum covariance of conditional means under the true
+  exterior law at physical size. Its forms are: (10) of row 2272 (allowance 1/750 minus the
+  localization error); (7) of row 2261 (one slice, a local curvature reading); V_pi of row 2271
+  (library/cmtei-neutralslice-opus.md §§4, 8: the joint law of a fixed coarse observation of two
+  opposite slices); (17) of row 2275; (8) of row 2268; (13) of row 2277.
+- MUST AVOID (checked by a second provider): product or dressed-product references in open cells
+  (rows 2244, 2256; checked in 2266 and 2273; the repair in 2270 also failed); stiffness hypotheses
+  on all profiles or all pins (row 2241 Theorem K, checked in 2254); the crossing bound (9) as a
+  sufficient target (2263).
+- UNCHECKED; you may challenge: event-crossing tests are passed by both twins (row 2261 T4); the
+  static analogue of (7) holds for massless Gaussian Maxwell (row 2261, last PROVED section); the
+  single-link response (14) of row 2247 grows like 1/a in a massive free field (row 2271 §6);
+  an additive O(1) error cannot be carried across exponentially many scales under two-loop drift
+  (row 2268, conditional); no cluster form at the calibrated couplings (row 2249); entry of a
+  blocked action into the strong-coupling class needs Wilson purity near 1e-137 (row 2197).
+- Ends of the band. Strong coupling: the entrance holds for 0 <= beta <= 0.816009490 on even tori
+  with periods >= 26 (FINISH.md L72). Weak coupling: the stiffness is controlled only to a
+  polynomial range in beta (rows 2246, 2268, 2275). Physical size is exp(beta / g_1) lattice units.
+- In 2D O(N) the band is crossed by a pinned-cell stiffness iteration uniform over all pins (rows
+  1009, 1010). Its 4D analogue is the class refuted by Theorem K, and stiffness sees only flux
+  sectors.
+
+THE TASK
+
+1. Before any computation is read, write down the criteria of a GUIDE (cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove the entrance on one family. A proved lemma at a named coupling or scale that is a step of
+   your proof counts as a partial deliverable. State it exactly. The lemma must bear on the
+   collective term above, not only on terms already paid.
+3. If a step of the reduction fails, give the model or computation that shows it.
+
+TESTS (fixed now; a valid mechanism must meet all six)
+
+T1. Strong coupling (beta <= 0.816): it must pass.
+T2. Four-dimensional compact U(1) at weak coupling (Coulomb, no gap): it must fail. Name the step
+    and the ledger.
+T3. Five-dimensional SU(2) at weak coupling (no gap expected; a heuristic is enough): it must fail.
+T4. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md, first part): they fail the entrance at every D >= 3. Name the
+    property of the Wilson weight that they lack and where the proof uses it.
+T5. Massless Gaussian Maxwell: any static or local bound your proof uses either fails there, or you
+    must say which later step fails there.
+T6. Log-affinity is not enough. Compact U(1) Wilson and SU(N >= 5) Wilson are log-affine. Both
+    show bulk first-order transitions in four dimensions (literature, recalled, not re-read: Arnold,
+    Lippert, Neuhaus and Schilling for U(1); Lucini, Teper and Wenger for SU(N)). Name the
+    non-Abelian, SU(2)-specific property that the proof uses, or show why it does not apply at those
+    transitions.
+
+Kill rule. A mechanism that passes T2, T3, T4, T5 or T6 is not a proof of the entrance. Record it as
+a K3 for that style and change style. If the run ends without a proved lemma at a named coupling or
+scale, write the first unproved step exactly. That step must not be the entrance itself, the
+collective term above, or an equivalent restatement (FINISH rule 13 (d)). If it is, say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the partial lemma, or the counterexample;
+T1-T6; the first unproved step exactly; and a RESULT line. Lean 4.36.0 kernel for any finite
+computation that is a proof step. In that kernel decide does not reduce comparisons of rational
+numbers: state them over Nat or Int with the denominators cleared. Say exactly which statement the
+kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of the entrance on the October family, given row 2245, gives the SU(2) gap for the October
+selected theory. On the SA family it does so through Offset. A model of another provider will check
+any proof before anything builds on it. A separate probe asks whether a zero-flux seed would
+suffice. If it would, a proof that pays only the neutral ledgers is also a deliverable. Say which
+ledgers your argument pays.

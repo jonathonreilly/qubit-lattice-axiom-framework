@@ -1,0 +1,9 @@
+N=8 x=0.11
+normal events 320 (formula 320); planar events 306 (formula 306)
+alpha_normal  worst-choice 0.750947  best-choice 0.750266
+alpha_planar  worst-choice 0.769905  best-choice 0.761219
+max normal-source event price 0.323261 (claim < 0.382)
+max planar-source event price 0.388447 (claim <= 0.528)
+root states: max z 4.085190, max z/v 3.375359
+child states (all pins, all root rows, upper bound): max z 9.005219, max z/v 5.817125
+child within-subtree cost: normal 3.5257 (cap U=3.8), end/1.2 3.4725 (cap U=3.8), rung 4.1621 (cap Y=4.4), outward 4.1621 (cap Y=4.4)

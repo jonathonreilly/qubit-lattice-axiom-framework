@@ -1,0 +1,27 @@
+Free 76%; load 1.64 1.62 1.90
+883985451c7a6acac112640cb51074d2591ca18c384cd7aa0c8283b381bed57b  ChargeSymbol.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.ChargeSymbol.scalarKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChargeSymbol.lean:8:7: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ChargeSymbol.lean:9:7: warning: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.ChargeSymbol.euclideanPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChargeSymbol.lean:26:26: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.ChargeSymbol.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.ChargeSymbol.spinCount' depends on axioms: [propext, Classical.choice, Quot.sound]

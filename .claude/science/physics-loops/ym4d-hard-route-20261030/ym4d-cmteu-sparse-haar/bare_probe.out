@@ -1,0 +1,8 @@
+nice 15, OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1
+side 4, beta 0.2, log single -1.025097645392
+  distance 2, connected -0.000000000000, slope at zero -0.000000000
+  distance 1, connected 0.111665870323, slope at zero 1.000000016
+side 8, beta 0.2, log single -1.025097645392
+  distance 2, connected -0.000000000000, slope at zero -0.000000000
+  distance 1, connected 0.111665870323, slope at zero 1.000000016
+peak RSS 15106048 bytes

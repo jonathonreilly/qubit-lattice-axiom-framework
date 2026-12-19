@@ -1,0 +1,11 @@
+nice: setpriority: Operation not permitted
+Complementary graph: two parity cycles of length eight, both meeting all axes.
+Periodic flux 2pi/3: 32 centre classes, 64 oriented link stars.
+Box of 22 sites: one escaping path at step eleven for the chosen adjacent arc.
+Haar moments, Bessel and box margins, flat partition bounds: verified.
+b=167/200, d=137/200, price power 1: pass.
+b=169/200, d=9/10, price power 1: fail.
+b=847/1000, d=467/500, price power 1: fail.
+b=1651/2000, d=349/1000, price power 2: pass.
+b=207/250, d=57/125, price power 2: fail.
+b=829/1000, d=12/25, price power 2: fail.

@@ -1,0 +1,30 @@
+Starting CurrentSourceB
+Free 80%; load 1.74 1.72 1.72
+18fc61c6923839255a6e29b50873ff3b4f65a6ae0423d3e5746de3e88adc4994  CurrentSourceB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.CurrentSourceB.rhs0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.rhs21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.CurrentSourceB.pair' does not depend on any axioms
+'R2456.CurrentSourceB.projFactor' does not depend on any axioms
+'R2456.CurrentSourceB.mom' does not depend on any axioms
+Finished CurrentSourceB

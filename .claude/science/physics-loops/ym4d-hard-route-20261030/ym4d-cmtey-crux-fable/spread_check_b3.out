@@ -1,0 +1,30 @@
+Part B: periods (2, 3, 2), beta 2.0, ell 3, 20000 independent chains, 30 measurements per chain
+  observable                              E[u_p]    factor*E[u_p]  E[s_p u_p o tau]   difference   standard error
+  plane(0,1) level 0 site (0, 0, 0)      +0.46258   +0.23129       +0.23011       -0.00118    0.00055
+  plane(0,1) level 0 site (0, 0, 1)      +0.46268   +0.23134       +0.23142       +0.00008    0.00055
+  plane(0,1) level 1 site (0, 1, 0)      +0.46321   +0.23160       +0.23219       +0.00059    0.00053
+  transverse(0,2) level 1 site (0, 1, 0) +0.47510   +0.11877       +0.11878       +0.00001    0.00063
+  plane(0,1) level 1 site (0, 1, 1)      +0.46268   +0.23134       +0.23118       -0.00015    0.00053
+  transverse(0,2) level 1 site (0, 1, 1) +0.47481   +0.11870       +0.11863       -0.00007    0.00063
+  plane(0,1) level 2 site (0, 2, 0)      +0.46224   +0.23112       +0.23091       -0.00021    0.00052
+  transverse(0,2) level 2 site (0, 2, 0) +0.47401   +0.11850       +0.11796       -0.00055    0.00062
+  plane(0,1) level 2 site (0, 2, 1)      +0.46331   +0.23165       +0.23249       +0.00083    0.00051
+  transverse(0,2) level 2 site (0, 2, 1) +0.47579   +0.11895       +0.11859       -0.00036    0.00062
+  largest |difference| / standard error over 10 observables: 2.14
+Part B: periods (2, 4, 2), beta 2.5, ell 4, 12000 independent chains, 30 measurements per chain
+  observable                              E[u_p]    factor*E[u_p]  E[s_p u_p o tau]   difference   standard error
+  plane(0,1) level 0 site (0, 0, 0)      +0.55587   +0.39306       +0.39196       -0.00111    0.00058
+  plane(0,1) level 0 site (0, 0, 1)      +0.55655   +0.39354       +0.39466       +0.00112    0.00058
+  plane(0,1) level 1 site (0, 1, 0)      +0.55688   +0.39378       +0.39345       -0.00032    0.00055
+  transverse(0,2) level 1 site (0, 1, 0) +0.57284   +0.28642       +0.28829       +0.00186    0.00073
+  plane(0,1) level 1 site (0, 1, 1)      +0.55630   +0.39337       +0.39409       +0.00073    0.00055
+  transverse(0,2) level 1 site (0, 1, 1) +0.57395   +0.28697       +0.28751       +0.00054    0.00073
+  plane(0,1) level 2 site (0, 2, 0)      +0.55755   +0.39425       +0.39364       -0.00061    0.00053
+  transverse(0,2) level 2 site (0, 2, 0) +0.57344   +0.00000       +0.00171       +0.00171    0.00089
+  plane(0,1) level 2 site (0, 2, 1)      +0.55566   +0.39291       +0.39275       -0.00016    0.00053
+  transverse(0,2) level 2 site (0, 2, 1) +0.57353   +0.00000       -0.00001       -0.00001    0.00090
+  plane(0,1) level 3 site (0, 3, 0)      +0.55688   +0.39377       +0.39381       +0.00004    0.00052
+  transverse(0,2) level 3 site (0, 3, 0) +0.57360   +0.28680       +0.28765       +0.00085    0.00068
+  plane(0,1) level 3 site (0, 3, 1)      +0.55581   +0.39302       +0.39356       +0.00054    0.00052
+  transverse(0,2) level 3 site (0, 3, 1) +0.57262   +0.28631       +0.28584       -0.00047    0.00068
+  largest |difference| / standard error over 14 observables: 2.54

@@ -1,0 +1,68 @@
+reading words 24363 bytes 171677 sha256 a6370d269f3477bf1f7478fd1f2c4b55e73fb094f25b58fd30dc1a58edba01ca
+delims \( 511 \) 511
+delims \[ 8 \] 8
+fences 0
+transfer words 1047124 bytes 7291098 sha256 ae40567aca86ec723aed9a1825faf0bdf864e19be0cf14921e20db9dd1629f23
+delims \( 59248 \) 59248
+delims \[ 5223 \] 5223
+fences 678
+CHECKPOINT words 250 bytes 2027 sha256 932c35fd60a85b20235ff98c77f3be2e91b3309d3851badc2e04513b3d81eaa3
+tags 3080 3078 missing [] dupe [2616, 781]
+experiments 487 CDLXXXVII
+reading hashes 109
+range H 16844 off 0
+range Z 1706 off 0
+range A 8156 off 0
+range P 13307 off 0
+range M 10231 off 0
+range S 1877 off 0
+range T 1725 off 0
+range B 7129 off 0
+range L 7696 off 0
+range R 11823 off 0
+range pS 13705 off 0
+range V 9427 off 0
+range Ru 13700 off 0
+range Sr 1464 off 0
+extra blobs {'3456e5e75cf8d4cd558955a5c7638fba2d68f464': 402, '3932084a9b82fc79466b4a2faad9ec032b637445': 317}
+failed replay draft AllModes
+failed replay draft AnomalyRatio
+failed replay draft AxisBoth
+failed replay draft AxisCenter
+failed replay draft CornerPrice
+failed replay draft CurlStressArithmetic
+failed replay draft CurrentRows
+failed replay draft CurrentSource
+failed replay draft DiagonalSpin
+failed replay draft DiagonalSpinV2
+failed replay draft DiagonalSpinV2Part36
+failed replay draft DualWeight
+failed replay draft FlipAxisCheck
+failed replay draft FlipWeight
+failed replay draft HankelPrice
+failed replay draft HarmonicSweep
+failed replay draft HarmonicSweepB
+failed replay draft HeatPrice
+failed replay draft MatchedArithmetic
+failed replay draft MergeArithmetic
+failed replay draft MirrorGroups
+failed replay draft MirrorGroupsB
+failed replay draft MirrorGroupsC
+failed replay draft NullPlaneArithmetic
+failed replay draft PilotPoly
+failed replay draft PlanePrice
+failed replay draft PortPacket
+failed replay draft RelativeGauge
+failed replay draft RunningExpansions
+failed replay draft ScaleWindow
+failed replay draft SlabBridge
+failed replay draft SmallCylinder
+failed replay draft SquareOrbit
+failed replay draft TransferArithmetic
+failed replay draft TwoHorizons
+failed replay draft UniformBand
+failed replay draft UniformBandB
+failed replay draft VacuumBand
+failed replay draft WaveArithmetic
+good arithmetic logs, declarations, failed drafts 323 2379 39
+discontinued jobs 1

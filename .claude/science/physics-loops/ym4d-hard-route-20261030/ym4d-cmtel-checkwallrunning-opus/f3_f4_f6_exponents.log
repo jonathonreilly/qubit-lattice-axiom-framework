@@ -1,0 +1,17 @@
+F3c (4) b s^1.5 R^3 ~ (s^15/b)^(1/2): exponent of b at gamma=1/15: 0  FAIL
+F3c (4) M s R^2 ~ s^9/b: exponent of b at gamma=1/15: -2/5  OK (<0)
+F3c chart s^1.5 R ~ (s^7/b)^(1/2): exponent of b at gamma=1/15: -4/15  OK (<0)
+F3c (5) s^(11/2)/sqrt b: exponent of b at gamma=1/15: -2/15  OK (<0)
+F3c (6) s^11/b: exponent of b at gamma=1/15: -4/15  OK (<0)
+F3c insertion s^14/b: exponent of b at gamma=1/15: -1/15  OK (<0)
+F3c replacement s^6/sqrt b: exponent of b at gamma=1/15: -1/10  OK (<0)
+F3c replacement s^9/b: exponent of b at gamma=1/15: -2/5  OK (<0)
+F3c Q_K contact s^(7/2)/sqrt b: exponent of b at gamma=1/15: -4/15  OK (<0)
+F3c s <= b: exponent of b at gamma=1/15: -14/15  OK (<0)
+F3c main hypothesis at s=(b/L^4)^(1/15): s^15 L^3/b = 1/L -> 0  OK
+F4 p: 15*(1/30) - 1 = -1/2 ; log(r/p)/log(beta) -> 1/30
+F6 beta=100: (1+log q)^2/beta=1.2100  L_B^3/q=1.860e+02  log(q/p)=10.00  delta*log(q/p)=0.0542
+F6 beta=400: (1+log q)^2/beta=1.1025  L_B^3/q=6.754e-02  log(q/p)=20.00  delta*log(q/p)=0.1084
+F6 beta=10000: (1+log q)^2/beta=1.0201  L_B^3/q=1.524e-34  log(q/p)=100.00  delta*log(q/p)=0.5419
+F6 beta=1e+06: (1+log q)^2/beta=1.0020  L_B^3/q=0.000e+00  log(q/p)=1000.00  delta*log(q/p)=5.4186
+delta=0.0054186232

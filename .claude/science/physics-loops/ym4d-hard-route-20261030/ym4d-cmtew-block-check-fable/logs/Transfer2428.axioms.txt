@@ -1,0 +1,3 @@
+'decrement_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_decrement_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]

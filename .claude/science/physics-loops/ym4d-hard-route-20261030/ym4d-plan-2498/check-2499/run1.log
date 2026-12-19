@@ -1,0 +1,26 @@
+'Check2499.cnt_zero' does not depend on any axioms
+'Check2499.cnt_succ' does not depend on any axioms
+'Check2499.cnt_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.cnt_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.slack' depends on axioms: [propext, Quot.sound]
+'Check2499.step_cover3' does not depend on any axioms
+'Check2499.step_split' does not depend on any axioms
+'Check2499.cnt_cover3' depends on axioms: [propext, Quot.sound]
+'Check2499.cnt_split' depends on axioms: [propext, Quot.sound]
+'Check2499.cnt_exists' depends on axioms: [propext]
+'Check2499.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.cube_double' depends on axioms: [propext]
+'Check2499.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.sandwich1689' depends on axioms: [propext, Quot.sound]
+'Check2499.scalarTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.boxExponents' does not depend on any axioms
+'Check2499.momentExponents' does not depend on any axioms
+'Check2499.observationExponents' does not depend on any axioms
+'Check2499.cellConstants' does not depend on any axioms
+'Check2499.kappaExponent' depends on axioms: [propext, Quot.sound]
+'Check2499.chessPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.chessPolyL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2499.chessBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+nice -n 10 ~/.elan/bin/lean -j1 -M 4000 Check2499.lean  0.35s user 0.29s system 28% cpu 2.225 total
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)

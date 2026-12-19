@@ -1,0 +1,250 @@
+Probe: the SU(2) mass gap at one physical size
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4 with
+the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a positive Hamiltonian
+gap. The team's record reduces the gap to one finite-volume estimate at one physical size, stated below.
+Solve it. Prove it; or prove a different sufficient estimate together with its consumer; or find the
+model or computation that shows a proof of your kind cannot reach it. Work independently. Another model
+may run this brief; do not read its output.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file. Earlier attempts at this estimate are rows 2243, 2259, 2261, 2262, 2282, 2283 and
+2298. You may read them. Do not read committee reports.
+
+THE MEASURE, THE FAMILIES AND THE TWO SEEDS
+
+- Measure. Haar probability on each SU(2) link of the periodic torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)), one factor per geometric plaquette. Z_beta(n^4) is the untwisted,
+  unnormalized partition function and Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Families. Prove a seed on ONE family, at the family's own coupling:
+  (Oct) the October construction (github.com/yang-mills-group/OpenAI-YM-20261028 at
+        3456e5e75cf8d4cd558955a5c7638fba2d68f464). Fix one witness and its refinement. Mesh a_N = 1/d_N.
+        Coupling beta = C.path.beta N p N, the same on both auxiliary boxes, for target period
+        P = period(p). The estimate is needed on arbitrarily fine good meshes N at each of cofinally many
+        refined periods P. Mesh limits come before volume limits.
+  (SA)  the Sussman-Alpoge family. Fix one common choice of L, M, delta and 0 < g0 < delta. Use
+        a = L^{-k} and beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean line 151), on
+        infinitely many compatible k, with aligned sides D = r L^k.
+  On both, beta/log(1/a) -> 11/(3 pi^2). Neither scheme supplies the other's finite-volume estimate: the
+  releases relate their couplings only to o(log(1/a)) (row 2313).
+- Seed E(r), the full seed: for a fixed physical side r, some side D with 3 <= D <= r/a and
+  Phi_2(D; beta) <= 1/100, on the cutoffs the family requires. Once Phi_2 <= 1/100, doubling contracts:
+  Phi_2(2D) <= 70 Phi_2(D)^2 (row 2206, checked).
+- Fold form (row 2325 (A); re-derived in rows 2328 and 2329). With B_j = (2D)^j D^(3-j) the spatial
+  boxes, j = 0..3, and z_B(t) = Tr (T_B/lambda_B)^t = 1 + theta_B(t) for the probability-Haar transfer,
+  Phi_2 = sum_j 2^(3-j) L_j with log z_{B_j}(D) <= L_j <= 2 log z_{B_j}(D). So theta_{B_j}(D) <= 1/4096
+  on all four shapes gives Phi_2 <= 1/100. This needs the absolute sewing identity Z(B,t) = Tr T_B^t.
+- Seed N(r), the neutral seed, on October: on the periodic spatial cube of side n = r/a_N (4 | n,
+  n >= 2^70), Tr(P_el0 T^u)/lambda_0^u - 1 <= 1/2 with u = floor(n/512). T is the positive one-step
+  transfer; P_el0 keeps every momentum and multiplicity in the sector even under the three centre flips;
+  lambda_0 is the full largest eigenvalue. Use the October quantifiers above.
+- Relation (row 2297): E(r) gives N(2^15 r). For Wilson SU(2), N(r) together with the open condition (13)
+  of row 1161 (a sublinear elementary twist cost) gives E(r). E(r) is the form that makes sense for
+  groups without centre.
+- Consumers.
+  - October, E(r): a gap of at least log(10/7)/(2r) for the October selected theory (row 2245, checked by
+    rows 2260 and 2274).
+  - October, N(r): one gapped phase of weight at least 1/8, with a nonzero normalized local excitation
+    and gap at least 2 log(52)/r (row 2281 Theorem 7.1, checked with correction by row 2297; row 2279,
+    checked by rows 2280 and 2289). Equality of that phase with the publicly selected phase needs proof.
+  - SA: row 2214 states a consumer (its Offset theorem); its row records no check by another model.
+  If you prove a seed on SA, say which consumer you use. If you prove a different sufficient estimate,
+  prove its consumer too, and state its family, phase, field domain and multiplicities.
+- Normalization. Both seeds concern unnormalized partition functions. A factor c per connected torus adds
+  15 log c to Phi_2. A factor per site cancels (rows 2313, 2320, 2323, 2326).
+
+SUFFICIENT FORMS WITH PROVED CONSUMERS (their inputs are open)
+
+- Collar budget (rows 2326, 2327). Take two copies of B_j (now 4-dimensional: j sides 2D, 4-j sides D),
+  exchange arrival sheets at two cuts D/2 apart, tilt by exp(s J_0 + t J_1). Then
+  2 log Z(B_j) - log Z(B_{j+1}) = (1/2) int int Cov(J_0, J_1). With collars of half-width floor(D/8)
+  around the cuts and m_i the conditional mean of the centered cut score given the collar boundaries,
+  Cov(J_0, J_1) = <m_0, m_1>, so Phi_2 <= U = (1/2) sum_j 2^(3-j) int int ||m_0|| ||m_1||. For a
+  massive free scalar, U < 1/100 is PROVED for m r >= 110 (row 2326, a cross-provider check; GUIDE
+  threshold m r about 25.5). On Wilson tori the identities are PROVED in row 2327 (unchecked).
+- Complete cuts (rows 2325, 2328, 2329, checked by 2329). Let K be the k-layer kernel, k = floor(D/2),
+  on the gauge quotient of a slice. If sup K(x,y)K(x',y')/(K(x,y')K(x',y)) <= 1 + 1/64 on all four
+  shapes, then theta(2k) <= 1/4096. Theorem V (row 2328 section 5): the same follows from (H1) the cross
+  ratio on a good set G, (H2) escape from G, (H3) the vacuum mass of G^c and (H4) its periodic-torus
+  mass. Identity (I): log of the cross ratio is an integrated covariance, in the slab with both ends
+  pinned, between the first and the last layer.
+- Flux consequence (Lemma F, row 2328, completed for joint sectors by row 2329): the unrestricted cross
+  ratio bound implies Tr(T^k P_e) <= rho_* Tr(T^k P_0) for every nonzero flux e, rho_* about 1/258.
+
+WHAT IS PROVED AT THE TWO ENDS
+
+- Strong coupling: the full seed holds for 0 <= beta <= 0.816009490 on even tori with periods >= 26
+  (FINISH.md yardstick line, checked).
+- Weak coupling and cutoff-uniform finite-volume facts:
+  - The ultraviolet anchor (row 2299, checked by row 2306): on one existential choice of SA data,
+    0 <= Phi_2(n L^K; beta_K) <= S_0 n^4 at every late cutoff, for every multiple n of L above a
+    threshold n_*. S_0 is finite and not explicit. The anchor's unit mesh has inverse coupling at least
+    2^1600.
+  - The slow-level count (row 2300, checked by row 2307): a bounded raw defect bounds the number of
+    transfer levels with rescaled energy at most one. It allows one level to approach the vacuum. It
+    holds for free massless and massive fields too.
+  - Ultraviolet boxes (row 2298 section 2, checked by rows 2310 and 2311): limit statements on boxes
+    whose physical size tends to zero.
+  - Wall running (row 2312 with its input row 2212 (7); checked by rows 2317 and 2318): a one-wall
+    stiffness decrement at one Wilson coupling. Propagation to physical sizes and an exit to a periodic
+    observable are open.
+  - October's first blocking step, Gaussian part (row 2320, checked by row 2323).
+  - Effective actions (row 2194, checked by row 2197): full Kotecky-Preiss for Wilson densities with
+    gauge-invariant perturbations ||K_X|| <= eps e^(-kappa n_X), for example
+    (beta_0, eps, kappa) = (7/10, 1/2, 368). The proof forces a per-cell decay of about 278 at 7/10.
+  - The record's weak construction is existential, with threshold y_F > 2^2800 (rows 1464, 1467).
+- GUIDES (not proofs): the full seed is expected near r sqrt(sigma) = 2.9-3.2, with the flux sectors
+  carrying most of the budget (rows 2283, 2286, 2302). For N(r), the period r/512 is above the
+  deconfinement temperature unless r sqrt(sigma) is at least several hundred (row 2302).
+
+WHAT EARLIER ROUNDS FOUND (results, not limits on your method)
+
+- Every estimate of the collective term on one box reduced to the gap at physical size: rows 2272 (10),
+  2282 (9) and (11), 2287, 2288, 2295, 2301 (8), 2315, 2319 section 4.
+- Every comparison with strong coupling worked only far inside the strong region: rows 2291, 2292,
+  2287, 2278, 2301, 2321.
+- Nonzero spatial momentum on odd cubes (row 2319 section 2): on SA, at a suitable cube side, every level
+  with nonzero spatial momentum is suppressed uniformly in the cutoff. A free massless field passes this
+  too. The zero-momentum part can contain a translation-invariant near-vacuum label in full.
+- Four recent formulations, by two providers, stop at the same kind of estimate: a covariance at
+  positive physical separation between two local responses, uniformly in the cutoff, after the fast,
+  conditional, bare-visible or kinematic parts are paid.
+  - Row 2322 (local stress, October): kinematic inverse moments below order 6 are PROVED; free Maxwell
+    passes them. Open: the full-law covariance of two retained-link conditional means.
+  - Row 2324 (October's first pinned push, two cuts): conditional and fast parts PROVED. Open: the
+    signed slow covariance (15). Later increments and the final coarse integral also remain.
+  - Row 2327 (collar, ordinary tori): the bare boundary-graph part (from the noise of bare transports)
+    and a fast resampling band PROVED. Open: the joint boundary covariance (17). A pointwise one-step
+    Birkhoff contraction has ratio tending to one on the running tail.
+  - Row 2328 (complete cuts): for V_G, the first unproved step is (H1), an integrated pinned covariance
+    across r/2; row 2329 checked that it is not equivalent to the trace.
+- Row 2325 (a cross-provider check of an earlier claim) found these upper-bound sources outside
+  convergent expansions, seam-paying gluing and the extensive anchor: row 667 (positive-kernel
+  minorization; degenerates like exp(12 beta N^3)); row 1843 (heat-bath conditional-law comparison,
+  beta <= 88/201); 2D exact Wilson convolution, which bounds the full trace at every coupling because a
+  spatial circle has one holonomy; Ding-Huang-Yang loop-soup connectivity for 2D O(N). None is shown to
+  reach an order-one coupling in 4D at a fixed physical size. Finite-group Peierls needs a strict cost
+  gap that SU(2) lacks. Shen-Zhu-Zhu needs beta < 1/12.
+- Twisted pairs (row 2321) give an absolute LOWER bound on the neutral excited trace.
+- No exit is known from a stiffness bound to a seed (row 2241 Theorem K, checked by row 2254).
+- The 2D O(3) and O(4) mass-gap proofs (OpenAI, 2026; rows 1006-1012) cross their band with a pinned-cell
+  stiffness iteration.
+
+MUST AVOID (checked by a second provider; the scope is exact)
+
+- Product, dressed-product or register-product references in open cells (rows 2244, 2256; checked by
+  2266, 2273; 2290 re-derives 2273 on Wilson).
+- Stiffness hypotheses over all coupling profiles as an exit (row 2241 Theorem K, checked by 2254).
+- The neutral crossing bound (9) with a free constant as a sufficient target (row 2263).
+- Collision-weighted bin sampling in the neutral slice test (row 2271 (CS); corrected in rows 2282 (1)
+  and 2284).
+- Pointwise transverse adjoint-line ordering (row 2264, confirmed by row 2292).
+- The fundamental-character, width-projected recursion with blocking factor L, reset after each step to
+  the Wilson or heat-kernel density with the same fundamental coefficient (row 2298 (3); scope in row
+  2310 section 3). Other resets are not covered.
+- Total-variation comparison of the exact even density with one Gaussian in the rooted slab chart at
+  width e^{sqrt beta} (row 2312 (11), checked by row 2317).
+- Unmarked same-transfer folds, their telescoping products and projections onto commuting subspaces that
+  keep the vacuum: reflection positivity and Schwarz give only Phi_2 >= 0 and lower bounds on the excess
+  there; spatial rotations and changes of sewing variables alone are identities (row 2325, C2). This
+  does not cover reflected insertions, disseminated events, twists, or endpoints priced independently.
+- The all-pin Hessian bound for fixed-colour left-link twists in terms of the ordinary scalar curl
+  energy of an extension, and row 1016's homogeneous free-pin average for its boundary test (row 2325,
+  C3). Covariant, optimized, averaged or restricted-pin bounds are outside this.
+- Deriving the unrestricted complete-cut bound (sup over ALL pins of the cross ratio <= 1 + 1/64 at time
+  r/2) from a gap or a small excited trace alone (row 2328, checked with corrections by row 2329): a
+  massive free lattice field at m r = 30 meets theta(2k) <= 1/4096 on all four shapes and violates it on
+  fine meshes; the cause is pin amplitude. The generic claim that every gapped field satisfies it is
+  false. Wilson's own cross-ratio bound is NOT excluded: it is undecided at every radius.
+
+UNCHECKED; you may challenge
+
+- Row 2327: the Wilson collar identities, the bare-graph price (11), the fast-band bound (14), and the
+  failed pointwise boundary-influence bound.
+- Row 2197's assessment that entry of a blocked marginal into the effective-action class of row 2194
+  contains the whole weak-to-strong crossover (a single-cell term near 1e-137 at 7/10). The checker
+  calls this an assessment, not a proof.
+- Row 2328: the Nielsen-Olesen argument that the abelian growth mechanism does not transfer to SU(2)
+  (ARGUED), and its flux-sector table (GUESSED). Row 2329: opposite-sign Cartan pins are
+  gauge-equivalent, so a literal transplant gives cross ratio one.
+- Row 2319, controls: a translation-invariant two-state label cancels exactly in the ratio of a shifted
+  to an unshifted cylinder of the same length.
+- Row 2309 (3): bare coarse-grid holonomies see o(D^{-N}) of the excited trace; a hidden almost-vacuum
+  label adds log 2 to the fold while every observed quantity is unchanged.
+- Row 2324: on the schedule the small-field localization gives no bad-cell tail.
+- Row 2313: the October and SA schemes are not related beyond one loop by any release declaration.
+- Row 2283: log-concavity of the one-plaquette Haar density is not an SU(2)-specific property.
+- If you find a source of upper bounds that works at order-one coupling, that is a result: state it.
+
+THE TASK
+
+1. Before reading any computation, write down the criteria of a GUIDE (a cheap falsifier) for your
+   mechanism, then run it. Exact small cases or numerics are guides, never proof steps.
+2. Prove E(r) or N(r) on one family, or a different sufficient estimate with its consumer. Any style.
+3. A partial deliverable is a lemma at a named scale or coupling inside the band, uniform in the cutoff,
+   that bears on the collective term: the coarse, signed, zero-momentum part that U(1), the coexistence
+   twins and massless Maxwell keep. Give its size, sign, remaining terms, and how it would enter an
+   iteration or propagation. These do not count:
+   - a lemma only on terms already paid, or a second proof of a paid Gaussian term;
+   - a lemma only at nonzero spatial momentum;
+   - a lemma only at the fine end of a blocking step, only at beta below a fixed small constant, or on
+     boxes of vanishing physical size;
+   - a lemma only on bare coarse readings, only on normalized quantities, only on a conditional
+     covariance, or only on a resampling band;
+   - an identity that leaves the whole size of the term as an assumption.
+4. If a step fails, give the model or computation that shows it. Distinguish an actual contradiction to
+   the estimate from a failure of one particular upper bound.
+Spend at most about 20 percent of the run on obstructions, unless an obstruction is your result.
+
+TESTS (fixed now; a valid mechanism must meet all of them)
+
+T1. Strong coupling (beta <= 0.816): it must pass.
+T2. Four-dimensional compact U(1) at weak coupling: it must fail. Name the step and the ledger.
+T3. Five-dimensional SU(2) at weak coupling (a heuristic is enough): it must fail.
+T4. The coexistence twins of rows 1948 (library/gap-select-astra62.md) and 1953
+    (library/gap-wpar-astra62.md): they fail the seed at every size. Name the property of the Wilson
+    weight that they lack and the step that uses it.
+T5. Massless Gaussian Maxwell: every static or local bound you use either fails there, or you name the
+    later step that fails there. A massive free field must pass whatever you require of the Wilson
+    theory at a fixed m r; a requirement that a gapped field violates is stronger than the target.
+T6. If your proof works at a fixed intermediate bare coupling, it must use a quantitative SU(2) fact
+    there: SU(N >= 5) Wilson theory has first-order bulk transitions at fixed bare couplings (row 2283
+    section 3, ARGUED; row 2282 T6).
+T7. Normalization: the spectator of row 2214 section 4 (library/cmte-pressure-opus.md), the hidden label
+    of row 2309, the translation-invariant two-state factor of row 2319 section 3.1 (its fold
+    (1+x)^2/(1+x^2) tends to 2 as x -> 1), and a factor c per connected torus (adds 15 log c). Name the
+    dynamical input your step uses that these lack, and show your bound controls the unnormalized
+    partition functions.
+T8. Two-loop drift (row 2268): no additive O(1) error carried across exponentially many scales. If your
+    proof crosses between cutoffs, track additive errors and the two-loop calibration drift.
+
+Say where each upper bound on the excited trace comes from. If it comes from a convergent expansion,
+say in which parameter and at which coupling or scale it converges. If it comes from gluing or a
+variational principle, say what the seam costs. If it comes from neither, say what it is: that is the
+most useful thing you can report, even without a full lemma.
+
+Kill rule. The team's kill kinds: K1, the target inequality is false, shown by a counterexample to it;
+K2, a proof step is wrong and a corrected step might still work; K3, one proof style fails while the
+target stays open. A mechanism that passes T2, T3, T4, T5 or T7 is not a proof: record a K3 for that
+style. If the run ends without a deliverable of task 2 or 3, write the first unproved step exactly. If
+that step is the seed itself, the collective term, a covariance at physical separation, or an
+equivalent restatement, say so plainly.
+
+DELIVERABLE
+
+A note with: the GUIDE criteria and results; the proof, the lemma, or the counterexample; T1-T8; which
+ledgers your argument pays (neutral, flux, vacuum scalar, multiplicity); the source of each upper bound;
+the precise family, phase, range, field domain and multiplicities covered; the first unproved step
+exactly; and a RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In that
+kernel decide does not reduce comparisons of rational numbers: state them over Nat or Int with the
+denominators cleared. Say exactly which statement the kernel checked.
+
+HOW THE RESULT WILL BE USED
+
+A proof of E(r) on the October family, given row 2245, gives the SU(2) gap for the October selected
+theory. A proof of N(r) gives one gapped October phase through rows 2281 and 2279. A seed on the SA
+family goes through the consumer you name. A model of another provider will check any proof or lemma
+before anything builds on it.

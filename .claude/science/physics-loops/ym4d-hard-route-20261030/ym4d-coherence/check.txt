@@ -1,0 +1,5 @@
+Flat corner, direct quotient 480/91, analytic floor 68/13
+Corner forest, component sizes [36, 45], chord count 29
+Pressure allowance strictly between 157/1000 and 4/25
+Necessary price test has unique cutoff strictly between 49/100 and 1/2
+At both registered couplings the tested upper estimate exceeds one

@@ -1,0 +1,4 @@
+N=16 x=0.125
+normal events 1152 (formula 1152); planar events 1122 (formula 1122)
+alpha_normal  worst-choice 1.083611  best-choice 1.081210
+alpha_planar  worst-choice 1.182286  best-choice 1.179563

@@ -1,0 +1,13 @@
+6j^2 {1 1 0; 0 0 1} (labels) = 1/2  expect 1/2
+6j^2 {1 1 2; 1 1 2}        = 1/36  expect 1/36
+beta 7/10 NMAX 3 r1 0.171533044266
+  labelled face sets (nonempty, admissible, nonzero): {'all': 5552920, 'span': 5527748, 'thin': 153, 'thick': 5527595}
+  absolute sums: all 8.175455e-04  spanning-connected B 3.902129e-09  thin part 3.667499e-09  thick part 2.346305e-10
+  thin spanning sheets by (area, label):  {(14, 1): 48, (14, 2): 48, (14, 3): 48, (16, 1): 3, (16, 2): 3, (16, 3): 3}
+  check 4 r1^14 = 7.637111e-11,  r1^16 = 5.617780e-13
+beta 1 NMAX 3 r1 0.240193723870
+  labelled face sets (nonempty, admissible, nonzero): {'all': 5552920, 'span': 5527748, 'thin': 153, 'thick': 5527595}
+  absolute sums: all 6.222623e-03  spanning-connected B 4.646296e-07  thin part 4.088422e-07  thick part 5.578740e-08
+  thin spanning sheets by (area, label):  {(14, 1): 48, (14, 2): 48, (14, 3): 48, (16, 1): 3, (16, 2): 3, (16, 3): 3}
+  check 4 r1^14 = 8.509875e-09,  r1^16 = 1.227401e-10
+python3 -I -B fourcube.py 3  380.26s user 0.47s system 99% cpu 6:21.15 total

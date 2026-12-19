@@ -1,0 +1,30 @@
+rLo, rHi, rhoMin: 2040/9889 16140267857/78207130080 9889/14400
+2178 common-tail witness slack: [11014, 11015) / 10^16
+2182 common-tail witness slack: [-852473773306, -852473773305) / 10^16
+2182 split-tail witness slack: [2840, 2841) / 10^16
+minimum interval slack (interval 10, left 210703/1000000): [41604, 41605) / 10^12
+minimum same-left-point slack (interval 14, left 210921/1000000): [76749549, 76749550) / 10^12
+2U at the right end: [1048711742953, 1048711742954) / 10^12
+0.2105 T=0 U: [232812725342, 232812725343) / 10^12
+0.2105 T=0 Z: [4931112016, 4931112017) / 10^12
+0.2105 T=0 chain: [2330818353, 2330818354) / 10^12
+0.2105 T=0 residue: [528798970, 528798971) / 10^12
+0.2105 T=0 total: [7790729341, 7790729342) / 10^12
+0.2105 T=1 U: [246763328355, 246763328356) / 10^12
+0.2105 T=1 Z: [4969872778, 4969872779) / 10^12
+0.2105 T=1 chain: [2644352634, 2644352635) / 10^12
+0.2105 T=1 residue: [580003174, 580003175) / 10^12
+0.2105 T=1 total: [8194228587, 8194228588) / 10^12
+0.2105 relaxed room: [8056096597, 8056096598) / 10^12
+0.2105 zero-tail slack: [265367256, 265367257) / 10^12
+0.2105 cost of one unit: [403499245, 403499246) / 10^12
+formal patch ratio x=2040/9889: [961971336046, 961971336047) / 10^12
+  fixed adjacent factors valid at this x (one, two): True False
+formal patch ratio x=21/100: [994468345197, 994468345198) / 10^12
+  fixed adjacent factors valid at this x (one, two): True True
+formal patch ratio x=421/2000: [998907345963, 998907345964) / 10^12
+  fixed adjacent factors valid at this x (one, two): True True
+formal patch ratio x=2107/10000: [1000686943589, 1000686943590) / 10^12
+  fixed adjacent factors valid at this x (one, two): True True
+pieceSector: q = 385947/350000 and tail at N=15000 bounded by 1/1638400
+All exact rational checks passed.

@@ -1,0 +1,9 @@
+Free 66%; load 2.47 2.20 1.99
+5c913b0a45672c0dc26cf7c60425f48dd18600aa4863637b60b5bf6b70e4881a  FirstMoment.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.FirstMoment.nullMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FirstMoment.nullMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FirstMoment.annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FirstMoment.capPrices' does not depend on any axioms
+'R2456.FirstMoment.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.FirstMoment.inverseMoment' depends on axioms: [propext, Classical.choice, Quot.sound]

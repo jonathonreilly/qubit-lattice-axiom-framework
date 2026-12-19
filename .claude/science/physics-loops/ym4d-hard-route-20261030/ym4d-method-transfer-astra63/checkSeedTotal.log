@@ -1,0 +1,22 @@
+Starting SeedTotal
+Free 80%; load 1.51 1.63 1.69
+f9e35e14f10c251b2f0768c0e47564b058b154211ee740c05191d27d0f638279  SeedTotal.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedTotal.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished SeedTotal
+Starting SeedOne
+Free 80%; load 1.63 1.66 1.70
+c3c3eb10c1b8f870c003b7c9d074144242389747204ad6ca37793d513d95570b  SeedOne.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SeedOne.step0' does not depend on any axioms
+'R2456.SeedOne.step1' does not depend on any axioms
+'R2456.SeedOne.step2' does not depend on any axioms
+'R2456.SeedOne.step3' does not depend on any axioms
+'R2456.SeedOne.step4' does not depend on any axioms
+'R2456.SeedOne.step5' does not depend on any axioms
+'R2456.SeedOne.step6' does not depend on any axioms
+'R2456.SeedOne.step7' does not depend on any axioms
+'R2456.SeedOne.step8' does not depend on any axioms
+'R2456.SeedOne.step9' does not depend on any axioms
+'R2456.SeedOne.terminal' does not depend on any axioms
+Finished SeedOne

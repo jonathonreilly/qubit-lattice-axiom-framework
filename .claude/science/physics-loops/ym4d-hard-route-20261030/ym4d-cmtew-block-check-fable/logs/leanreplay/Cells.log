@@ -1,0 +1,28 @@
+'Cell2425.cosTable' does not depend on any axioms
+'Cell2425.band7' depends on axioms: [propext]
+'Cell2425.band6' depends on axioms: [propext]
+'Cell2425.band5' depends on axioms: [propext]
+'Cell2425.band4' depends on axioms: [propext]
+'Cell2425.band3' depends on axioms: [propext]
+'Cell2425.band2' depends on axioms: [propext]
+'Cell2425.band1' depends on axioms: [propext]
+'Cell2425.band0' depends on axioms: [propext]
+'Cell2425.cellsTotal' does not depend on any axioms
+       85.52 real        83.76 user         1.34 sys
+          2984361984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              199177  page reclaims
+                 708  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+                3110  involuntary context switches
+        561417471196  instructions retired
+        307706044764  cycles elapsed
+          2667144720  peak memory footprint

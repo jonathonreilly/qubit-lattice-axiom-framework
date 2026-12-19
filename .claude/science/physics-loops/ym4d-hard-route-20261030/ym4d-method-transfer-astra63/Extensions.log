@@ -1,0 +1,6 @@
+Free 80%; load 1.89 1.74 1.73
+9b656c67eac8079b01ca1ebf7becfe0ac61c56cd11bf4cdf627f1452de018afb  Extensions.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.Extensions.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.Extensions.prices' depends on axioms: [propext, Classical.choice, Quot.sound]

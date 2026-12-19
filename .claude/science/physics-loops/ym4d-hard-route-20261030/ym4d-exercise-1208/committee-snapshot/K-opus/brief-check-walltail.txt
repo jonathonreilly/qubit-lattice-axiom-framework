@@ -1,0 +1,98 @@
+Check: a sub-Gaussian tail for the wall alignment in the height-two SU(2) Wilson slab
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This brief asks for a check of one result, not for a new proof of the gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+Unless this brief says otherwise, no second model has checked a result cited here. Check what you
+use against the primary file.
+
+THE RESULT UNDER CHECK
+
+Row 2303, library/cmtek-wall-tail.md (Codex gpt-6.2-astra max; no other model has checked it).
+Numerical guide: LANE/ym4d-cmtek-wall-tail/check.py and check.out. Read the whole note (170 lines).
+
+- The setting. The compact SU(2) Wilson slab of height two, action beta sum_p (1 - halfTrace U_p),
+  Haar probability, periodic spatial torus of side n = ceil(exp(sqrt(beta))), V = n^3, the wall
+  conditions of row 2294, zero source angle on the moving wall. The observable w_x is the temporal
+  column frame at site x, rooted at w_o = 1; d is the bi-invariant angle on SU(2).
+- The claim. For every n >= 3, beta >= 1, 0 <= eta <= pi and all x, o:
+  P_beta{d(w_x, w_o) > eta} <= 8 exp[-beta eta^2/(64 pi^2)].
+  So L = 24 pi, C = 8, epsilon = 3, beta_0 = 1 meet the requested single-site bound
+  P(d > L beta^(-1/4)) <= C exp(-(6 + epsilon) sqrt(beta)). Equation (12): the global wall-chart
+  complement has probability at most 8 V e^{-9 sqrt(beta)}, which is o(beta^-2 / V).
+- The route. §1: the exact law (1) in pairs p_z = (v_z, u_z) of unit quaternions, with the electric
+  action (1/2)|p_z - A_e p_y|^2. §2: the bilinear identity (2), F(p) = a.w_z = (1/2) p.Mp with
+  M(Ap) = A(Mp), and a deformation of each electric factor by Gaussian packets, giving the bond
+  likelihood (3) and the normalizers (4). §3: Z_g <= Z_0 for every real profile g, by a Gram
+  representation (5)-(6) of the crossing weight with the Haar projection P over the normal middle
+  links, reflection through bond midpoints (7), and a maximizer argument. §4: the pointwise bound
+  (8), the exponential moment (9)-(10) with the effective resistance R <= 4, and the tail (11).
+  §5: the Gaussian check and the global event (12).
+- The note says that reflection at fixed middle links misses the Haar projection in (6), and that
+  integrating those links supplies the bound.
+
+The consumer is row 2294, library/cmtej-signed-stiffness.md §5.1 (Claude Opus 5.5, unchecked). It
+needs the wall-chart complement paid with the factor 36 beta^2 h^3 V. The framed-link change of
+variables is row 2275's library/cmtei-widestiffness-astra62.md §1 (unchecked).
+
+WHY THE CHECK MATTERS
+
+Row 2294 named this tail as its first unproved step. If the tail holds, that line moves to the
+background-adapted soft-current covariance estimate at height two. The team will build on the tail
+only after a model of another provider checks it.
+
+LOAD-BEARING STEPS, in order of weight
+
+C1. §3, Z_g <= Z_0. Check each of these:
+    - The slice decomposition: which factors sit in omega(d) and which in the crossing weight T(d, d')
+      of (5); that the second product in (5) is exactly the set of middle magnetic plaquettes that
+      cross between the slices, with the link order and orientation of the Wilson action.
+    - The Gram representation (6): that each factor in (5) at k = 1 is an inner product of unit
+      packets; that k acts by one orthogonal representation U(k) on all packets at once; that U(k)
+      commutes with the deformations D_r (by (2)); and that P = integral of U(k) dk is a self-adjoint
+      projection, so that T(d, d') = <P Phi(d), P Phi(d')>.
+    - The reflection: that the reflected half-measure is the measure of the mirrored profile, for
+      even and for odd n, with the normal-link inversions; and that Cauchy-Schwarz gives (7).
+    - The maximizer argument: the finite set of values, the count of agreeing bonds after each
+      reflection, and the conclusion that a maximizing profile is constant.
+C2. §2, the bond likelihood (3). Re-derive (2), the packet inner product K_0, the deformed kernel
+    K_{g_z,g_y}, the prefactor (cosh s)^-4, the coefficients tanh s and (1 - sech s), and F(q) = F(p_y)
+    for q = A_e p_y with a noncommuting link. Check that D_r is unitary although e^{rM} is not
+    orthogonal.
+C3. §1, the observable and the law. Check that (1) is the compact Wilson law of the slab that row
+    2294 uses: the wall conditions, the two boundary conventions, the electric action
+    (1/2)|p_z - A_e p_y|^2, the magnetic weight W(A) at t = 1, and the rooting w_o = 1. Check that
+    d(w_x, w_o) in these variables is the observable row 2294 needs.
+C4. The normalizers (4) and E_0 prod_e B_e = Z_g / Z_0.
+C5. §4. The pointwise bound (8) with |p.q| <= 2 and |F(p_z) - F(p_y)| <= 2; the summation by parts
+    in (10); the bound R <= 4 from the Fourier sum, including the shell count and the sine chord
+    inequality; the choice of t_*, the four quaternion directions, the passage from the unrooted to
+    the rooted law, and the constants in (11) for beta >= 1.
+C6. §5 and scope. Check (12), V <= 8 e^{3 sqrt(beta)}, and the match with the factor
+    36 beta^2 h^3 V of row 2294 §5.1. State which uses of the tail need only h = 2, and whether any
+    step needs n = ceil(exp(sqrt(beta))) beyond the count in (12).
+
+METHOD
+
+- Re-derive each step in your own words. Read rows 2294 and 2275 only as needed.
+- Before any computation, write down what result of each finite check would falsify the step.
+- Exact finite constants go to the Lean kernel (Lean 4.36.0). In that kernel, decide does not reduce
+  comparisons of rational numbers: state them over Nat or Int with the denominators cleared. Say
+  exactly which statement the kernel checked.
+- Spend at most about 20 percent of the run on obstructions beyond these steps.
+
+DELIVERABLE
+
+A note with one verdict per step C1-C6: HOLDS, HOLDS WITH CORRECTION (give the correction), or FAILS
+(give the first failing step and a counterexample or model where one exists). Then the scope of what
+is proved: heights, sides, couplings, angles and constants. End with a RESULT line.
+
+HOW THE RESULT WILL BE USED
+
+The team lead relays the verdict to the owner. If the tail holds, the team records it as a checked
+input to row 2294 and briefs the soft-current covariance estimate next. If it fails, the wall-chart
+complement stays open. A model of another provider checks any counterexample before it is used.

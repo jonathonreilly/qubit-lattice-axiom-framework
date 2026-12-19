@@ -1,0 +1,216 @@
+Construction.lean	4	import YM.Nonperturbative.Headlines
+Construction.lean	32	  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+HierarchyBridge.lean	4	import YM.Nonperturbative.HeadlineSpec
+Solution.lean	3	/-- The core comparator asks only for existence, reconstruction, the OPE and the trace test. -/
+YM.lean	1	import YM.Nonperturbative.Headlines
+YM/AnalyticBridge/ANNULUS_GAUSSIAN_INTERFACE_1AD/Read.lean	113	actual input array passed to the Gaussian jet, not just the existence of
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Lens.lean	119	/-- Local field-read requirements, NOT estimates or asserting existence.
+YM/AnalyticBridge/MARGINAL_MULTIPLIER_3B1D/Watches.lean	6	No proof of derivative existence used here for raw switched V formulas.
+YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Corners.lean	24	/-- Exact mask, no hypothesis of realizability (the existence here is
+YM/AnalyticBridge/RESET_INCOME_PORT/Income.lean	15	of the inputs, nor dial motion from a value estimate, nor the existence of
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Kilns.lean	8	(e.g. use ANY forest; not proving yet existence for successive steps),
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Kilns.lean	103	-- not as postulated existence of monadic partition.
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Station.lean	14	existence of unmarked partition.
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Eider.lean	31	-- Chart tuner: existence independent of χ and x and V. For U actual run in this Order post R.
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Sections.lean	7	paths; compulsory block-block already uniquely coupled. Layout existence
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Wall.lean	7	concrete possible extension in deadlines. No asserting existence of a
+YM/AnalyticNext/CUBIC_MATCH/Handover.lean	11	needed hypotheses on cubic curvature correction existence, gauge completion,
+YM/Bid/Tar.lean	26	/-- Entire open tube holomorphy and existence of Lens test. -/
+YM/Branch/Pick.lean	80	lemma existence (l : List Axis) (r : ℕ) (o : Cover) (U : CoverConfig G) (hl : l.Nodup) (ho : o ∈ box r) :
+YM/Branch/Pick.lean	123	  have he := existence l R 0 U ((List.nodup_finRange _).map o.injective) (center_box _)
+YM/Cells/Chess.lean	62	  obtain ⟨c,hc⟩ := T.existence Q Hx B rfl
+YM/Cells/Flood.lean	110	theorem existence (H : T.Reflects Q) (f : T.Cell → α) (hf : Q f) : ∃ c, Q fun _ => c := by
+YM/Contacts/Layers/Conclusion.lean	19	approach to contact strata, not yet distributional existence through strata. -/
+YM/Contacts/Solstice/Result.lean	76	The existence conclusion is combined here, no consumer needs a strengthened
+YM/Contacts/Solstice/Result.lean	77	existence oracle. -/
+YM/Euclid/Table.lean	5	# Candidate continuum hierarchy (no existence claim)
+YM/EveryPhase/Compatibility.lean	6	pruned existence proof and its import graph intact.
+YM/EveryPhase/Decree.lean	166	-- existence goes through all labels over the actual performance at common heights
+YM/Examples/SU2.lean	1	import YM.Nonperturbative.Headlines
+YM/Examples/SU2.lean	5	/-! Concrete application of the combined Wilson existence theorem to SU(2).
+YM/Examples/SU2.lean	109	theorem existence : Nonperturbative.Headline.WilsonExistence.{0,0} SUtwo simple 1 :=
+YM/Examples/SU2.lean	110	  Nonperturbative.existence SUtwo simple 1 zero_lt_one
+YM/Extension/UV/Canon/Core.lean	26	stationary paths, for potential comparison; existence separately would not coincide. -/
+YM/Extra/FREE_DETECTOR_ALGEBRA/Solutions.lean	18	Independent of existence/selection
+YM/Extra/MULTISOURCE_BOUNDS/Application.lean	16	Neither history construction nor any continuum existence conclusion is implied
+YM/Extra/MULTISOURCE_TRAJECTORIES/Service.lean	13	Exactness, convergence, smoothness and existence of *some*
+YM/Extra/MULTISOURCE_TRAJECTORIES/Stubs.lean	175	and vacuum sup tests rather than the existence of packet receipts. Uniform
+YM/Extra/SOURCE_HISTORIES/Issue.lean	12	No assumption of coherence+existence of column families/their
+YM/Extra/WEAK_SCALING_ACTLAW/Line.lean	80	-- For existence it suffices to get a one-way injection at each type,
+YM/Fields/Lo.lean	5	# Vector limits and existence of ACTUAL polynomial word action given
+YM/FullVolume/Fares/Grand.lean	26	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/FullVolume/Forge.lean	25	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/FullVolume/Phases/Grand.lean	26	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/FullVolume/Rank/Brunch.lean	71	   -- choose headings only for `a≤`. Tare existence emissions needed: budgetJ not even requiring E.Result.Coll
+YM/FullVolume/Rods.lean	11	range. Even one-off forward curve existence without a tie to an
+YM/FullVolume/Roll/Ariva.lean	25	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/FullVolume/Stage/Grand.lean	24	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/FullVolume/Stage/Rods.lean	12	range. Even one-off forward curve existence without a tie to an
+YM/FullVolume/Tess/End.lean	58	-- existence of witnessing arc simultaneous real cutoffs on fixed p.
+YM/FullVolume/Tess/Lease.lean	87	/-- existence with total field of power series. -/
+YM/FullVolume/Tess/Pier.lean	2	/- Resize existence independent of x (scale). Linear→ polynomial root bounds. -/
+YM/Further/DENSE_MIXED_KERNELS/Throng.lean	18	No physical existence of a forced cell asserted (indeed e.g. impossible
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Bought.lean	47	bill BEFORE restoring equations. All on the Family, no continuum existence
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Bought.lean	78	port; no such existence claim here. -/
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Bought.lean	119	just the Final existence after some refinements. The endpoint doesn't
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/FreeRanks.lean	17	identity follows from existence of MaxwellData. We analyze any normalized
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Joint.lean	199	-- alternate continuation with Fixed Jobs. No assumption of their existence
+YM/Further/PHYSICAL_PERIOD_LIMIT_F933/Symphony.lean	90	-- returning only *existence of some* normalized field. No stationarity of witnesses
+YM/Further/ROOTED_INTERACTING_REMAINDER/Normalization.lean	89	-- kinetic or even existence of output history would require much more).
+YM/Further/THRESHOLD_SOURCE_RESTART/Receipts.lean	19	also produced. This file not claiming existence of compatible leases stage by
+YM/Integrated.lean	172	compatibility premises; this does not assert full Yang–Mills existence.
+YM/Integration/ChronPreconstruction/Clock.lean	22	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Integration/ChronPreconstruction/ClockCustody.lean	23	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Integration/ChronPreconstruction/ClockTreasury.lean	23	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Integration/NativePreselectedPostnumericPeriodClock.lean	41	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Integration/RG05Preconstruction/PeriodClock.lean	26	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/MergeProof/Close.lean	48	-- exact existence after projection, independently Pareto bounds n. Need F+ci.. Setting d<E, etc by user.
+YM/MergeProof/Noel.lean	21	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/MergeProof/North/Ariose.lean	25	-- exact existence after projection, independently Pareto bounds n. Need F+ci.. Setting d<E, etc by user.
+YM/MergeProof/Summit.lean	38	/-- E-route Yang–Mills existence (endpoint Spec.CLOSED). -/
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Orientation.lean	12	through transitions beyond the aligned camp. Not a proof of existence of
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Pattern.lean	29	on cover using SolvesLink uniqueness, no assertion of existence of
+YM/MultiNext/VACUUM_STABILITY/Arrival/Projection.lean	14	constant explicit at fixed pre-L res & L. Do not infer Estimate from the existence of a
+YM/MultiNext/VACUUM_STABILITY/Gaussian/Foundation.lean	131	from the cost inequality to prove existence. -/
+YM/MultipleContact/Bunch/Summit.lean	23	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/MultipleContact/Matching/Choice.lean	22	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Next/BOUNDARY/Assembly.lean	144	/-- **Conditional** on the ledger. This is NOT existence. -/
+YM/Next/BOUNDARY/Stage.lean	15	Further compatibility at RStage. Do not condition on the existence of the
+YM/Next/BOUNDARY/Stage.lean	51	/-- Strengthening of contour existence: Preserves the chosen B. -/
+YM/Next/EXTRACTION/Relay.lean	12	separating limit existence out from `RelayBin`. Only the step projection data
+YM/Next/FOUNDATIONS/Primary.lean	91	/-- Constructed using the actual all-time transport existence theorem. -/
+YM/Next/FREE_KERNELS/Calendar.lean	14	required here so using the proxy Sheet doesn't assume existence of a
+YM/Next/RANK/Compass.lean	32	  or obtain any C/Y or Wχ existence. -/
+YM/Next/RANK/Concord.lean	15	  certified continuation MarketGrant of *that* reworking. existence of
+YM/Next/RANK/Concord.lean	78	-- simultaneous demands before comparison (post-L gates and actual existence of all these inputs on these k stamps)
+YM/Next/RANK/Happen.lean	10	& lattices of labels for producing other gates -- their existence must still
+YM/Next/RANK/LedgerGate.lean	26	- `Pleases`: existence of LOCAL output labellings on the unscaled-r gyroscope
+YM/Next/RANK/Matrices.lean	65	maps together with the mixed-source receipt, not just existence of some map
+YM/Next/RANK/Possible.lean	10	must be simultaneous, poses **no** Factory existence claim. Don't apply this
+YM/Next/RANK/Ratios.lean	122	-- numerical gates on this stall; HTwist existence before L.Est partial
+YM/Next/RANK/Value.lean	119	-- Prop-only existence, but no loss of budgets: depends on exact unnormalized density,
+YM/Next/RANK/Voucher.lean	117	-- This only proves room, NEVER instantiate existence
+YM/Next/ROTATIONS.lean	45	in euclidean-existence, outer-flux/collinear part.
+YM/Next/STATIONARY/Joint/Regulator.lean	253	Unlike eq CLg and cMst in euclidean-existence this keeps just ordinary first-order R (not R with a polynomial S),
+YM/Next/STATIONARY/Spectral/RealGap.lean	216	/-- Representative estimate existence and zero of χ. -/
+YM/Next/UV_STRESS/Local.lean	44	not infer existence of a hierarchy. -/
+YM/Next/UV_STRESS/Station.lean	9	Input boundary to the stress-grade argument. NO existence proof for these
+YM/Next/UV_STRESS/Station.lean	16	regimes in E; it's not a consequence here of just the rank or of the existence
+YM/Nonperturbative/HeadlineSpec.lean	12	namespace YM.Nonperturbative.Headline
+YM/Nonperturbative/HeadlineSpec.lean	141	/-- A single Wilson existence claim, including reconstruction, OPE, trace
+YM/Nonperturbative/HeadlineSpec.lean	157	end YM.Nonperturbative.Headline
+YM/Nonperturbative/Headlines.lean	1	import YM.Nonperturbative.HeadlineSpec
+YM/Nonperturbative/Headlines.lean	2	import YM.Nonperturbative.Continuum
+YM/Nonperturbative/Headlines.lean	19	theorem existence (G : Gauge) (hG : G.Simple) (b : ℝ) (hb : 0 < b) :
+YM/OPE/Log/Entrance.lean	17	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/OPE/Rough/Supply.lean	26	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/OPE/Single.lean	56	/-- Joint existence extending CLOSED for these estimates. -/
+YM/OPE/Subpower.lean	6	A joint strengthened existence theorem on the Wilson constructions of
+YM/OPE/Subpower.lean	51	existence (SUBPOWER cost). -/
+YM/OS/Train.lean	4	# Dyadic trains actual expectations to bounded slab existence
+YM/Org/Input.lean	17	INTERSECTIONS in single existence obligations because choices COULD otherwise
+YM/Org/Phase.lean	48	/-- Separate cases: (1) unselected slab bound & existence (2) with
+YM/Overlay/Pays.lean	8	total absolute bound uses that relaxation as an inequality, proving existence
+YM/Pert/Asymptotics/RawAxis.lean	4	No statement that this proxy equals the physical X-scheme coupling beyond the extracted comparison; in particular its numeric existence does not implement the tangent-one `bUU` test.
+YM/Pert/Deeper.lean	22	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/Pert/Position/Detect.lean	4	/-! Finite-position-scheme existence from pointwise leading-orbit rigidity. -/
+YM/PertExtension/BarePrescription.lean	9	vacuum law. This is only the *input* to position renormalization: existence and
+YM/PertExtension/FiltrationRule.lean	10	required top Wick compensation, nor existence of the limits after solving the
+YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Discs.lean	96	-- existence of exact *Lamprad* from funded schedule
+YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Soft/Diana.lean	36	-- simultaneous demands before comparison (post-L gates and actual existence of all these inputs on these k stamps)
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/Grades.lean	13	No claim of its existence.
+YM/PhysicalNext/ORDERED_AFFINE_2B/SymStencils.lean	11	regular-capable **internal** link. Thus the test for existence detects
+YM/PhysicalNext/ORDERED_AFFINE_2B/SymStencils.lean	12	just the existence of a remote parent in the span. This shows the actual
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Song/Procession.lean	10	 iteration conclusion from the existence of these prices. -/
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Psalm/Home.lean	7	at a different configuration. Not attempting an existence of physical
+YM/Planned/ATOM_REGULAR_ESTIMATE/LargeL.lean	9	not global existence of calendars, not claiming analytic receipts can be met. -/
+YM/Planned/ATOM_REGULAR_ESTIMATE/Localization.lean	104	padded here. No claim of existence of these localized measures under just
+YM/Planned/PRIMARY_INTEGRAL_295/Little.lean	17	Calls fderiv actual G.Color vectors. To use, must check existence and equality
+YM/Planned/PRIMARY_INTEGRAL_295/Novas.lean	7	Not any existence theorem, kernel identity etc. Lantern inv on ACTUAL V even
+YM/Planned/PRIMARY_INTEGRAL_295/Rails.lean	8	is used by CONTACT transfer for post σ estimates. No existence L assertions.
+YM/Planned/STATIONARY_JET_PORT/InUse.lean	114	/-- Extra analytic input, no open comparison or scheduled existence
+YM/Pressure/Cost.lean	91	  obtain ⟨b,-,hb⟩ := existence l R 0 V ((List.nodup_finRange _).map (1:Lattice.Order).injective) (center_box _)
+YM/Primitives/TWO_WAVE_TRACE_DENSITY/Seats.lean	8	Entry costs; we just test uniform existence of scalar ceilings here,
+YM/Progress/CLASSICAL_KIN_RECURSION/Descend.lean	9	# One *branch* over each cutoff, not one path-existence theorem used
+YM/Progress/DIRECTED_RECIPE/Deploy.lean	20	At `engage` take `Kin.Planned` for that very chosen Horizon. Its existence has
+YM/Progress/JOINT_CALENDAR/Branches.lean	11	Invoices, not separate existence of either branch. .
+YM/Progress/STATIONARY_SCENES/Entrance.lean	13	not a Gaussian or existence of an interacting trajectory. In particular
+YM/Progress/STATIONARY_SCENES/Green.lean	12	existence lemmas. Bounds even principal restrictions and the resolvent for ANY
+YM/ProjectorNext/EQUATION_CAMPAIGN/Receiving.lean	13	a useful (nonuniform!) extension for an existence check about solely financial finiteness
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Commission.lean	101	We only need existence of a cap for this exact-encoding check. -/
+YM/ProjectorNext/PROJECTOR_EQUIVARIANCE/Matrices.lean	8	Major hypotheses: existence of the Campaign / relevant `ComesFrom`, physical
+YM/Push/COMMON_WITNESSES/Link.lean	48	finite RBin/Short invoices (which themselves have existence quantifiers as in
+YM/Push/COMMON_WITNESSES/Orders.lean	16	mesh-then-period estimate and not the existence of both limits.
+YM/Push/COMMON_WITNESSES/RankBills.lean	10	and continuum components. No existence assertion without exact hypotheses.
+YM/Push/CORRECTED_COLUMNS/Program.lean	148	not necessarily uniform in p. `solves` needs existence along `late`.
+YM/Push/CORRECTED_COLUMNS/Recruit.lean	28	-- geometry is not an existence hypothesis about labels
+YM/Push/CUTOFF_PROJECTORS/Equations.lean	290	needed will be separate inputs. Not an existence assertion for a campaign
+YM/Push/FREE_RESOLVENT/Probe.lean	30	use width-existence for finite patch costs here since the pre-L loop exchange
+YM/Push/GRID_APPROXIMATION/Produce.lean	8	Precise difference from assuming existence of plots comparing to pair
+YM/Push/LOCAL_SPLITTING/Projection.lean	69	/-- Totalized `Π_o`; statements on it will ensure existence (even on wrapping
+YM/Push/LOOP_COEFFICIENT/Producer/Proceeds.lean	28	  existence {c f : Side} (h : f.val=c.val*P.L.val) (F : Forest (StepData.mk P K h).ratio) : ∃ ρ,Critical F (S:=StepData.mk P K h) p W ρ
+YM/Push/PRICE_COMPILER/Compiler.lean	8	inhabited. Collects exact pre/post-L branches. No existence of e.g.,
+YM/Push/RELAY_DIFFERENCE/Matching.lean	76	fee, not existence of a matched hierarchy or its downward attenuation.
+YM/Push/SECTOR_MEASURE/Presented.lean	12	integrability at this T. No assuming the existence of an input/output
+YM/Push/STRESS_FLUX/Color.lean	78	/-- Scale is specified, not just existence. -/
+YM/Push/STRESS_FLUX/Conserved.lean	90	/-- existence part using *only* H-ranks at four and five. The coefficients live
+YM/R2I/Campaign/Accepted.lean	13	OPE. No all-order comparison. Does combine Trace.Target, real UV existence
+YM/R2I/Campaign/Clock.lean	52	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/RG/History.lean	29	the measure independently. This is a formulation with *existence* of such a
+YM/RG08/Bands/Majesty.lean	46	-- existence invariant of Jam whole not every product leg separately after births
+YM/RG08/Rudder/Sym/Oaks.lean	63	/-- Fully symmetrized LITERAL curvature-coefficient existence, cost and Lipschitz difference
+YM/RG08/Rudder/Trials.lean	5	# A simultaneous choice of lift: orthogonal calibration of any existence theorem
+YM/RG17/DensityClock.lean	21	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/RG17/Feather.lean	29	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/RG17/Witness.lean	24	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/RemainderComparison/Auxiliary/Proxy.lean	8	 this projection does NOT assert existence of support-index data on other tori,
+YM/RemainderComparison/Chron/Magnify.lean	20	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/RemainderComparison/Seasons/King.lean	93	    let hN:= Hills.sounding (α:=α) (n:=n') (T₀).down (T₀).low R₀ R.beta Δ hF hD hk hW; have hh := Breeze.refers _ (div_nonneg (p).width_pos.le (by norm_num : (0:ℝ)≤32)) hN -- existence
+YM/RemainderComparison/Seedlings/Binge.lean	38	-- existence reverse pure structural registration. Allows empty types of Π
+YM/RemainderComparison/Seedlings/Palate.lean	9	on uncut cores. Does not assert existence of an input stencil w/o Alma.
+YM/RemainderComparison/Timbre/Sax.lean	51	-- archelight.F. Power.Alive enlarge only for proof existence aperture's birth.
+YM/SectorNext/RECONNECTED_LOCALITY/Deal.lean	25	propagate through the inner increment when proving existence of a derivative!
+YM/SectorNext/RECONNECTED_LOCALITY/Imprint.lean	30	law is not hidden in existence hypotheses on coarse activities: see `Bind` below and the tie-in
+YM/SectorNext/VACUUM_NORMALIZATION/Ledger.lean	14	atoms go through cover hits at *this* b. No assumption on existence,
+YM/SectorNext/VACUUM_NORMALIZATION/Station.lean	25	here about the flat germs / vectors, not the existence of stationary
+YM/Source/Local.lean	16	The ODE existence proof is in a separate module.
+YM/Source/ODE.lean	16	near fixed parameters is separate from existence.
+YM/Spec/Closed.lean	9	`Final` puts the cutoff, ordered limit, field algebra, phase and Wightman reconstruction on one family and table. The existence theorem is `YM.Nonperturbative.continuum`. The gauge input specifies a compact matrix image and its Lie algebra. The hierarchy includes arity zero.
+YM/Spectral/Frequencies.lean	10	Don't conflate existence of the projections with the criterion.
+YM/Spectral/Projection.lean	9	No postulated existence. Later ports consume scalarized dominating positive
+YM/TraceExtension/Atlas/Crash.lean	26	 about all-order existence or differentiating a pointwise asymptotic. This is an
+YM/TraceExtension/Endpoint.lean	26	All existence is proved; no premise about coefficients from some other
+YM/TraceExtension/Made/Noel.lean	21	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/TraceExtension/Made/Noel.lean	24	theorem noelT {b:ℝ} (h:0<b) : ∃ C:Family G, C.path.levels.clock.kernel.penalty=b ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧
+YM/TraceExtension/Made/World.lean	15	    obtain ⟨C,hB,hC,hM,hW,H,hQ,hF⟩:= YM.PhysicalNext.Repeat.Legato.noelT h hb
+YM/TraceExtension/Pith/Orders.lean	6	 existence of either a full asymptotic series or a higher-order formal prediction.
+YM/TraceExtension/Prom/Port/Soft/Diana.lean	20	-- simultaneous demands before comparison (post-L gates and actual existence of all these inputs on these k stamps)
+YM/Tree/Pines.lean	31	/-- local potential existence: use first misplaced coordinate per vertex (later
+YM/UVExtension/Lamppost/Barley.lean	58	lemma setK (N:ℕ) : let K:=luck h hp N ι; ∀ (U q w:ℝ) (e:Plot ι→ X) (S:BoxR ι r→ D), (∀ f,M.call (S f)=e (hoist f.val))→ IsOpen M.span→ Differentiable ℂ e → v< q → (∀ x:Plot ι,(∀ i, ‖x i‖≤q)→ e x∈ M.span)→∀ (s:D→P.Slot) (_H:Atlas P M s (fun _=>U)), 0≤U→ 0≤w→ (∀ d,P.MeasureP (s (S d)) w)→ U*(v/q)^N*(1-v/q)⁻¹≤w→ Nonempty (Atlas P (envelope h hp) (fun i=>s (S i)) (fun _=>2*K^(Fintype.card ι)*w)) := by -- K existence order adjust later
+YM/UVExtension/Oasis/Birch.lean	80	-- This is uniqueness and existence for this one prescription in these bands.
+YM/UVExtension/Oasis/Hall.lean	23	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/UVExtension/Poppy/Arcade.lean	22	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/UVExtension/Upland/Noel.lean	22	-- Unconditional existence through the actual Wcmain, ranks and Seed.
+YM/UVExtension/Upland/Summit.lean	8	 family, not an existence claim for a converging Bolt elsewhere.
+YM/UVNext/COMMON_GRADE_ASSEMBLY/Campaign.lean	45	selection physics, etc. Nor any existence of `Stock`/Sustained/Convergence
+YM/UVNext/COMMON_GRADE_ASSEMBLY/Campaign.lean	93	  -- the existence of centered nonzero current as in main campaign; use
+YM/UVNext/COMMON_GRADE_ASSEMBLY/Persistence.lean	51	existence of a new table with the estimates. Doesn't assume that the
+YM/UVNext/COMMON_GRADE_ASSEMBLY/Stage.lean	30	`∃ ... Playing` or assumption of existence of grades.
+YM/UVNext/COUPLING_RESET/Advance.lean	20	signal under changing dictionaries, the existence of labelled estimates with
+YM/UVNext/COUPLING_RESET/Sectors.lean	22	income of this form by themselves. No assertion of existence of such a split
+YM/UVNext/COUPLING_RESET/Stability.lean	22	to C.Makes or existence. Additional extraction tests & simultaneous-witness
+YM/UVNext/COUPLING_RESET/Stability.lean	35	*existence* of activities/masks themselves, even with varying inputs and at
+YM/UVNext/PHASE_COARSE_ERROR/Marginal.lean	13	already require, inter alia, Active and existence of Radial prices on a
+YM/UVNext/PRICED_KERNELS/Crews.lean	180	/-- Both numerical + actual existence, ∀ all provisional profile costs
+YM/UVNext/PRICED_KERNELS/Order.lean	24	Obtain joint existence **retaining** those free
+YM/WilsonBulk/Agenda/Schedule.lean	42	/-! Reader note casting along `A.clock.kernel = K` is intentional. The existence theorem chooses one `S : Lit` BEFORE issuing length or `K'`, not each realized level. To carry all cone computations without roleT period p. The parameters `Will` and `Rolls` of actual Grantor need only pay these requests; if not, do not apply invoice. Consumer: uniform all T & κ adjust expansions. -/
+YM/WilsonBulk/Cash/Teles.lean	18	-- sessions; existence needed for Phi correction exact ident
+YM/WilsonBulk/Slice/Print.lean	69	-- V̂ insertion = centered pwr. Log meaning load equality ANY fixed-demand all orders if someone has FrameBound etc. No existence assumed.
+YM/Work/E08.lean	91	  obtain ⟨a,-,ha⟩ := Axial.existence l r 0 V
+verification/Comparator.lean	12	    Nonperturbative.Headline.WilsonExistence.{u,v} G hG b :=
+verification/Comparator.lean	13	  Nonperturbative.existence G hG b hb
+verification/Comparator.lean	15	/-- The original Wilson existence requirement follows from this same result. -/
+verification/Comparator.lean	18	  obtain ⟨C,_,_,orders⟩ := Nonperturbative.existence.{0,0} G hG 1 zero_lt_one
+verification/Comparator.lean	23	example : Nonperturbative.Headline.WilsonExistence.{0,0} Next.Foundations.SUtwo Examples.SU2.simple 1 :=
+verification/Comparator.lean	24	  Examples.SU2.existence
+verification/Comparator.lean	28	  for name in [`YM.Examples.SU2.simple, `YM.Examples.SU2.existence] do

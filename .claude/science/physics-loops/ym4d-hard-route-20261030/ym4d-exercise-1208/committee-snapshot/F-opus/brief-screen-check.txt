@@ -1,0 +1,23 @@
+Check: the Gaussian-order engine screens of rows 2060 and 2064
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+BACKGROUND
+The team looks for an "engine": a scale-stepping bound on a stiffness that keeps a net gain above (2/3) of the one-loop rate g_1 = 11/(3 pi^2) per unit log-scale. That threshold comes from Theorem T (row 1332, cross-provider check 1335) and Theorem 5.2 of row 2078 (check 2082). Two Gaussian-order screens tested candidate dressed moves. A finite-slab calculation that runs now uses row 2064's value as its benchmark. Neither screen is checked by a second provider. This is a targeted check of their load-bearing steps.
+
+ROWS AND FILES
+- Row 2060: LANE/library/gap-engine-screen-astra62.md and LANE/ym4d-engine-screen/. RESULT (GUIDE, lower bounds on a projected current variance): design I (one face, reference Coulomb frame) keeps 2/11 of g_1; design II (opposite faces, moving Coulomb frame) keeps 8/11; controls: 4D U(1) zero, 5D no logarithm, thin box 1/pi. The lead's note: the raw fraction is 4w(1+r)^2/11 for window w, so the projected variance depends on the test. Steps to check: equation (1) and the factor (1+r)^2.
+- Row 2064: LANE/library/gap-net-screen-astra62.md and LANE/ym4d-net-screen/. RESULT (GUIDE; hand proofs at Gaussian order): the dressed slab class keeps net fraction 1 in the bulk; with pinned outer walls the net fraction lies in (35/44, 1), margin above 17/132; the quantity is a change-of-variables-invariant net stiffness. The lead's note names (1), (3), (6) and (7b) as the steps to check.
+
+THE TASK
+For each named step: does it hold at its stated scope? Is the direction of each bound stated correctly? A screen that tests chosen directions gives a lower bound on a supremum: it can refute, but a passing value does not show that the hypothesis holds. Is row 2064's net quantity invariant under the changes of variables it claims? Is (35/44, 1) right for the pinned-wall case? Do the controls hold? Re-derive by a route other than the author's where you can. A rerun of the author's code is not an independent check.
+
+DELIVERABLE
+A verdict per step (HOLDS, HOLDS WITH CORRECTION, or WRONG at a named line), with line numbers. Corrected statements where needed. One paragraph on what the screens do and do not show for a finite slab of height d and spatial side n.
+
+HOW THE RESULT WILL BE USED
+A failed step changes the benchmark of the finite-slab calculation and the standing of the dressed slab class.

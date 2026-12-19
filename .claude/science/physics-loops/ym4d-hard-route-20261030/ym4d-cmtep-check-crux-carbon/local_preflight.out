@@ -1,0 +1,9 @@
+ok      disk: 145 GB free, limit 10
+ok      memory: 48% free, limit 25
+ok      load: 2.8, limit 8
+note    model floor: no target named, no floor checked
+ok      nice: works here
+note    memory cap: ulimit unavailable; a job must watch its own memory
+note    network: origin not reachable from here
+ok      numeric lock: free
+preflight: go

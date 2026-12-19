@@ -1,0 +1,15 @@
+Can a broad superposition of typical electric labels account for neutral Wilson purity?
+
+Work on a periodic SU(2) spatial cube of side n=ℓL^K at the release's actual β_K. Fix ℓ>0 divisible by 1024, let u=n/512, and use all three electric centre projections together, P₀ the average of the eight cuts. Write F for the positive neutral transfer and ρ=F^u/Tr F^u on its gauge-invariant Hilbert space. Passing means Tr ρ² ≥ 457/625 on every prescribed cube at infinitely many original K for one ℓ.
+
+In a spatial spanning-tree description there are r=2n³+1 chords, with label q_e twice its spin. A written estimate concentrates Σ_e q_e(q_e+2) about 3β_K r/2 at periods u and 2u. The contribution to purity of pairs of label configurations within d_ε√β_K on even an ε fraction of the chords is exponentially small in n³. Inspect the shell and block estimates before using them. The unknown positive quantity is the sum of squared Hilbert–Schmidt norms of the other blocks between typical configurations. A lower bound on that sum or an actual subthreshold upper bound would discriminate between possible pictures of the neutral state.
+
+Try a coherent observable that reads many such blocks at once. For example take a normalized gauge- and centre-invariant cap vector v, propagate it a specified fraction w of u, and use ψ=F^w v/‖F^w v‖ as a rank-one witness. Its overlap with ρ is
+
+    ⟨v,F^(u+2w)v⟩ / [⟨v,F^(2w)v⟩ Tr F^u].
+
+An overlap at least √457/25 suffices. A cap constructed from the Wilson action, possibly optimized at a shorter scale, gives open-cylinder amplitudes that can be compared with the closed trace. Try to bound their signed boundary free-energy difference after the bulk cancels, keeping the actual centre and gauge averages. A replica or spatial-holonomy calculation of the same coherence is equally welcome. A top eigenvector whose overlap is itself unknown would only rename the problem.
+
+Price at least one typical family of far-separated blocks or a term in the cap comparison on a fixed physical side, and state the residual against the threshold. As a discriminator compare a coherent density and its dephasing in the joint chord labels, which have the same shell probabilities. State separately whether a failure rules out your cap, a class of caps, or the Wilson purity bound. Finitely many failing cutoffs do not refute infinite passing.
+
+The research lane is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. See library/cmte-opencrux-astra62.md (17), (19)–(23), and the exact definition of passingCutoffs in lean/gapchain/GapChain/PurIo.lean. Whole-slice information identities and their limitations already appear in library/gap-compress-check-astra.md and library/gap-wmix-solve-neon.md.

@@ -1,0 +1,19 @@
+./runF.sh: line 3: 40077 Terminated: 15          nice -n 10 python3 gaussFv.py 32 32 64
+     2134.69 real      2120.93 user        10.41 sys
+           717045760  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              383038  page reclaims
+                1017  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 904  voluntary context switches
+               70379  involuntary context switches
+            32261549  instructions retired
+            19119934  cycles elapsed
+             1081656  peak memory footprint

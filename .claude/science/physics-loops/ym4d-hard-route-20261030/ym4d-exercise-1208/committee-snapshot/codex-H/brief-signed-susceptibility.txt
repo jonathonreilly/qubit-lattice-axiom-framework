@@ -1,0 +1,15 @@
+Does the spatially summed Wilson current retain the weak-coupling stiffness decrement?
+
+In a four-dimensional SU(2) slab of height r and periodic spatial side n, fix both spatial endpoint configurations to the identity, then twist the direction-1 links on one wall by exp(θ iσ₃). Define H_r=(r/n³)(−log Z_r)″(0). Use the homogeneous Wilson law at identical β and n when comparing heights. The long-step target is a positive loss per logarithmic increase of height that could eventually be iterated toward a fixed physical size. Focus on the first interacting two-height test.
+
+Here is an exact variational starting point to verify. In the harmonic lift of library/cmteg-longstep-astra62.md let V_r be its range-4r polynomial response, J_r the wall score and δ_β the Gibbs divergence. Write σ_r=(r/n³) E(J_r−E J_r+δ_β V_r)², E_r for the Gaussian residual, ξ_r=σ_r−E_r and b_r for the error of the local variational ceiling. Then H_r=β+F_r(n)+b_r−ξ_r, where F_r is the full Gaussian coefficient. The author claims |b_r|≤20/K_r for K_r=[10^8(r+1)]^1000 on its very weak growing range. For 2≤d, 64d≤β^[1/(2·10^9)], n≥64d, the specific target is
+
+ξ_d−ξ_(64d) ≤ F_d(n)−F_(64d)(n)−κ log 64−20/K_d−20/K_(64d).
+
+The proposed κ is 2g₁/3+1/(50 log 64), g₁=11/(3π²). If a smaller κ or a restricted, genuinely growing range is what you can prove, give it and its consequence. The Gaussian slack needs a proof on the geometries you use. A ratio compatible with an odd release dilation can replace 64 if its budget is recomputed.
+
+Find a way to sum the off-site covariances with their signs. For example, derive a Ward or integration-by-parts identity for the zero-spatial-momentum residual, or use a joint coupling of the two heights that preserves the actual cut law. Recheck the local pieces you need by a different estimate. A true rectangle moment bound under the flat-wall law pays the diagonal but leaves a volume factor if every pair of sites is estimated separately. Keep the mixed variations, the far-wall transporter and the time-cut normalization. Trace one more sewing to see precisely which bound you would have to reproduce there. Compare commuting SU(2) configurations or U(1) at weak coupling to identify which saving is non-Abelian.
+
+Give a signed bound, a controlled leading correction with its error and aspect dependence, or a specific surviving correlation showing the proposed argument has insufficient margin. State whether the result compares two actual stiffnesses and how far the proven heights extend relative to exp(cβ).
+
+The lane is ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. Use library/cmteg-longstep-astra62.md (A), (N), (O), cmteg-framerect-astra62.md, cmteg-checktwist-astra62.md and cmte-slabkernel-astra62.md for the response and Gaussian definitions.

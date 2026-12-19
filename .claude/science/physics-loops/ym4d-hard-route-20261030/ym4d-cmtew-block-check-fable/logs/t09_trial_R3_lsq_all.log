@@ -1,0 +1,6 @@
+R = 3 mode lsq
+own trial:  T = -0.600472791  N = 1.157640698  N_I = 12.308466325  E_F = 2.474647e-02  E_I = 1.215872e-01  E_A = 3.904770e-05
+submission: T = -0.602491756  N = 1.454250330  N_I = 13.795902973  E_F = 1.087516e-03  E_I = 5.147746e-03  E_A = 2.332920e-06
+trace price: Re<tr C'A> in [-0.630978, -0.569968]  (half-width 3.050e-02)
+quadratic price: |C'F|^2/4 <= 2.686778   (lower trial value N/4 = 0.289410)
+float upper endpoint for J_ell: 1.928193 ; for J_perp: 1.924480 ; for J: 1.677809

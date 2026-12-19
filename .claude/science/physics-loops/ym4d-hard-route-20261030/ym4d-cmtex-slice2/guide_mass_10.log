@@ -1,0 +1,5 @@
+selected links: 768  N diag: 1.01034  N nearest: 0.22583  row sum: 3.3297
+l= 6: rooted walks through the link (first step fixed)=      44  G1=5.157099e-04  plain 2u^l sum=6.799375e-03  ratio to previous G1=-  k-hist={2: 16, 4: 24, 6: 4}
+l= 8: rooted walks through the link (first step fixed)=     765  G1=1.630043e-04  plain 2u^l sum=5.035082e-03  ratio to previous G1=0.316  k-hist={2: 60, 4: 528, 6: 156, 8: 21}
+l=10: rooted walks through the link (first step fixed)=   14900  G1=4.610275e-05  plain 2u^l sum=4.176958e-03  ratio to previous G1=0.283  k-hist={2: 268, 4: 5768, 6: 7152, 8: 1632, 10: 80}
+sum of G1 through l=10: 7.248170e-04   (u=0.206378, v=0.212)  time 0 s

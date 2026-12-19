@@ -1,0 +1,26 @@
+'Row2500.crossedTriangle' depends on axioms: [propext, Quot.sound]
+'Row2500.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.twoDrops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.shapeFactors' does not depend on any axioms
+'Row2500.rankLoss' depends on axioms: [propext, Quot.sound]
+'Row2500.interpolationSlack' depends on axioms: [propext, Quot.sound]
+'Row2500.shiftedEvents' depends on axioms: [propext, Quot.sound]
+'Row2500.variation' depends on axioms: [propext, Quot.sound]
+'Row2500.compression' depends on axioms: [propext]
+'Row2500.densityWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row2500.separation' depends on axioms: [propext, Quot.sound]
+'Row2500.densityFactors' does not depend on any axioms
+'Row2500.arraySlack' does not depend on any axioms
+'Row2500.subsetThreshold' depends on axioms: [propext, Quot.sound]
+'Row2500.informationTail' depends on axioms: [propext, Quot.sound]
+Row2500.lean:141:8: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `pref a
+  (j + 2 + 1)` is a value of type
+  Nat
+Row2500.lean:138:24: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pref]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Row2500.twoEndpoints' depends on axioms: [propext, sorryAx, Quot.sound]

@@ -1,0 +1,67 @@
+Probe: check of row 2247 (a Wilson block test that survives a time join)
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+This probe checks the only test on file that reproduces itself when two Wilson blocks are joined.
+Check it line by line. Where you can, re-derive a step by a different route.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/. Unless
+this brief says otherwise, no second model has checked a result cited here. Check what you use against
+the primary file.
+
+CONTEXT (enough to read the note)
+
+- The team's remaining inequality is the pressure entrance: for one integer r >= 1 and the calibrated
+  couplings beta_k, the set of k with 16 log Z((r L^k)^4) - log Z((2 r L^k)^4) <= 1/100 is infinite
+  (library/cmte-pressure-opus.md L111-130). A sufficient form is a thermal bound <= 1/3000 on the four
+  boxes (2D)^i x D^(3-i), D = r L^k, with all eight electric-flux sectors (same note L127-130).
+- H is the one-wall stiffness of a flat-wall slab; chi is a one-plaquette susceptibility. The note
+  defines both.
+
+THE OBJECT OF THE CHECK
+
+Row 2247, library/cmteh-nexitc-astra62.md (647 lines), written by a Codex model. Nobody else has read
+it. Its RESULT line is L647. Lean files it replayed are named in its verification section (L601-646).
+
+THE TASK
+
+Give a verdict on each item: HOLDS, HOLDS WITH CORRECTION (state it), FAILS (give the reason and, if
+possible, a counterexample), or NOT CHECKED (say why).
+
+1. L23-107: the profile mixture, the coexistence input, the quantifier claim, and what chi reads.
+2. L109-202: the neutral block test: setup, the measured family of conditional staple moments, and the
+   uniform price of discarding the other moments.
+3. L204-309: the join. The exterior and both fluctuations, the contraction on the same spatial shape,
+   and the numerical margin: two children at <= 1/64 give a joined block that passes.
+4. L311-356: from the joined kernel to the periodic excited trace: <= 1/7688 for all neutral channels
+   with full multiplicity (the Rayleigh argument), and the charged budget <= 1/6000 that gives the
+   total below 1/3000 on the four shapes.
+5. L358-420: strong coupling (beta < 1/18 for arbitrary pins; beta <= 1/36 with margin).
+6. L422-485: the ordered spectral tail <= 1/65536 in vacuum units at every cutoff.
+7. L487-573: the inversion-odd six-link word: positive weight, zero single-plaquette overlap, and the
+   cost of testing all pins.
+8. L575-599: the statement of the open inequality (14) and the claim that on the other three shapes
+   translations reduce the test to sums of the same supremum.
+9. The Lean replay: say exactly which statements the kernel checked and whether they are the ones the
+   proofs use.
+
+Then answer one question by your own derivation: can the test of items 2-3 be made to reproduce itself
+under a doubling of the spatial box as well as under a time join? Answer yes with a proof, no with a
+reason, or open with the first missing estimate. This is a question, not a request for a new theory;
+keep it short.
+
+Rules. One check of this proof; do not review other reviews. A finite example or floating-point
+computation is a guide, never a verdict. If an item depends on an earlier item that FAILS, say so and
+check it conditionally.
+
+DELIVERABLE
+
+A note with one table row per item (lines checked, verdict, label, correction), the answer to the
+question, and a RESULT line that states whether the propagation theorem (items 2-4) holds.
+
+HOW THE RESULT WILL BE USED
+
+If the propagation theorem holds, the team treats (14) at physical size as the base case of a possible
+induction and gives it to the next attacks on the entrance. If it fails, those attacks drop it.

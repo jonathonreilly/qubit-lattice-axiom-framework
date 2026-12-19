@@ -1,0 +1,4 @@
+max violation / Var(g) (a) Var <= HM-sum      : 1.3427829276655694e-30
+max violation / Var(g) (a) HM-sum <= E[gX gY] : 2.1266893982199046e-16
+max violation / Var(g) (b) filtered Var <= HM : 3.2993899828387455e-14
+(a value <= ~1e-12 means no violation found in 4000 random models)

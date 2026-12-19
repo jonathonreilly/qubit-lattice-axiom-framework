@@ -1,0 +1,28 @@
+Starting DiagonalSpinV2Part03
+Free 76%; load 2.55 2.36 2.96
+3ea7468b091c72d63a57171437a3bb7d0156d421149321ec858c2d7fd22cfa27  DiagonalSpinV2Part03.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DiagonalSpinV2Part03.bit0' does not depend on any axioms
+'R2456.DiagonalSpinV2Part03.bit1' does not depend on any axioms
+'R2456.DiagonalSpinV2Part03.bit2' does not depend on any axioms
+Finished DiagonalSpinV2Part03
+Starting DiagonalSpinV2Part36
+Free 76%; load 2.26 2.31 2.92
+0b67e448426a951688041f91628d12cbe7cddb459bd1cb32692aef73fab4398e  DiagonalSpinV2Part36.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DiagonalSpinV2Part36.bit3' does not depend on any axioms
+DiagonalSpinV2Part36.lean:57:52: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpinV2Part36.lean:57:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpinV2Part36.bit4' depends on axioms: [bit4]
+DiagonalSpinV2Part36.lean:59:54: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpinV2Part36.lean:59:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpinV2Part36.bit5' depends on axioms: [bit5]
+DiagonalSpinV2Part36.lean:61:132: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+DiagonalSpinV2Part36.lean:61:8: error: (kernel) excessive memory consumption detected
+'R2456.DiagonalSpinV2Part36.add' depends on axioms: [sorryAx, add]

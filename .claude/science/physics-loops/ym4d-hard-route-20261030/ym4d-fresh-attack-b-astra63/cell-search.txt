@@ -1,0 +1,858 @@
+lean/YM/AllOrder/Construction/Noel.lean:31:    (∃ W r D, OPE.Package C W r D) ∧ (∀ d,Bid.pop (C.localSection d)) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F∧Trace.Over.Gallery C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/AllOrder/Horizon/Garland.lean:36:    (∃ W r D, OPE.Package C W r D) ∧ (∀ d,Bid.pop (C.localSection d)) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F∧Trace.Over.Gallery C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Bid/Fetch.lean:40:    Interior (A.chamber 0) (E.cuts N p 0) ∧ A.rootTest (C.beta N p) (E.cuts N p 0) ≤ g+ε
+lean/YM/Cells/Certificate.lean:17:    ‖moment β (fun x => ∏ i, T.copy i (F i) x)‖ ≤ ∏ i, T.rootTest β (F i)
+lean/YM/Cells/Certificate.lean:19:    T.rootTest β (F+F') ≤ T.rootTest β F + T.rootTest β F'
+lean/YM/Cells/Chess.lean:21:theorem root_nonneg (F : Config G n → ℂ) : 0 ≤ T.rootTest β F := Real.rpow_nonneg (norm_nonneg _) _
+lean/YM/Cells/Chess.lean:23:theorem powering (F : Config G n → ℂ) : (T.rootTest β F)^(Fintype.card T.Cell) = T.rootPower β (fun _ => F) := by
+lean/YM/Cells/Chess.lean:81:    T.rootPower β F ≤ ∏ i : T.Cell, T.rootTest β (F i) := by
+lean/YM/Cells/Chess.lean:82:  have he (ε : ℝ) (he : 0 < ε) : T.rootPower β F ≤ ∏ i : T.Cell, (T.rootTest β (F i)+ε) := by
+lean/YM/Cells/Chess.lean:83:    let r i := T.rootTest β (F i)+ε
+lean/YM/Cells/Chess.lean:101:  have hx : Tendsto (fun ε : ℝ => ∏ i : T.Cell, (T.rootTest β (F i)+ε)) (𝓝[>] (0:ℝ))
+lean/YM/Cells/Chess.lean:102:      (𝓝 (∏ i : T.Cell, T.rootTest β (F i))) := by
+lean/YM/Cells/Chess.lean:103:    have ht : Continuous (fun ε : ℝ => ∏ i : T.Cell, (T.rootTest β (F i)+ε)) := by fun_prop
+lean/YM/Cells/Chess.lean:110:    T.rootTest β (F+P) ≤ T.rootTest β F + T.rootTest β P := by
+lean/YM/Cells/Chess.lean:127:    _ ≤ ∑ i : T.Cell → Bool, ∏ v, T.rootTest β (V i v) := Finset.sum_le_sum (fun i _ => hm i)
+lean/YM/Cells/Chess.lean:128:    _ = (T.rootTest β F + T.rootTest β P) ^ Fintype.card T.Cell := by
+lean/YM/Cells/Chess.lean:130:      have hx : T.rootTest β F + T.rootTest β P = ∑ b : Bool, T.rootTest β (A b) := by simp [A]
+lean/YM/Cells/Corrected.lean:120:      T.rootTest (C.beta N p) (Z.subtract1 k N p i c s) ≤ Z.gap k + ε ∧
+lean/YM/Cells/Corrected.lean:121:      ∀ t, s<t → T.rootTest (C.beta N p) (Z.subtract2 k N p i c s t) ≤ Z.gap k + ε
+lean/YM/Cells/Embedded.lean:17:@[simp] lemma root_one (β : ℝ) : T.rootTest (G := G) β 1=1 := by simp [rootTest,moment]
+lean/YM/Cells/Embedded.lean:27:    ‖moment β (fun U => ∏ i, T.copy (c i) (v i) U)‖ ≤ ∏ i, T.rootTest β (v i) := by
+lean/YM/Cells/Embedded.lean:37:  simp_rw [hᵣ,T.receiving _ c hc (fun i hi => show T.rootTest β (F i)=1 by rw [hp i hi,T.root_one]),he] at ht
+lean/YM/Cells/Packing.lean:63:structure CellHyp (C : Family G) (f : Extraction.Order) : Prop where
+lean/YM/Cells/Packing.lean:74:        (center C.S p h x).rootTest (C.beta N p) (C.O N p (d := d) v x) ≤ A * (C.S.a m) ^ (-(d:ℝ)-ε) + η
+lean/YM/Cells/Packing.lean:81:theorem recur {C : Family G} {f : Extraction.Order} (h : CellHyp C f) (g : Extraction.Order) :
+lean/YM/Cells/Packing.lean:82:    CellHyp C (f.refine g) := by
+lean/YM/Cells/Present.lean:80:    (he : T.rootTest β F≤A) (hr : T.rootTest β J≤A) :
+lean/YM/Cells/Present.lean:108:    (fun i _ => show T.rootTest β (f i) ≤ A from by cases i; exacts [hr,he])
+lean/YM/Cells/Slide.lean:62:    T.rootTest β F ^ 2 ≤ T.rootTest β (F ∘ translate (-step b))*T.rootTest β (F ∘ translate (step b)) := by
+lean/YM/Cells/Slide.lean:66:  have ht : T.rootTest β F ^ Fintype.card T.Cell ≤ ∏ i : T.Cell, T.rootTest β (W i) := by
+lean/YM/Cells/Slide.lean:75:  let w (i) := T.rootTest β (W i)
+lean/YM/Cells/Slide.lean:76:  let ξ := T.rootTest β (F ∘ translate (-step b))*T.rootTest β (F ∘ translate (step b))
+lean/YM/Cells/Slide.lean:92:    (A : ℝ) (hf : T.rootTest β (F 0) ≤ A) (hh : T.rootTest β (F s)≤A) : ∀ u ≤ s, T.rootTest β (F u) ≤ A := by
+lean/YM/Cells/Slide.lean:93:  refine max_end (fun u => T.rootTest β (F u)) s (fun u _ => T.root_nonneg ..) A ?_ hf hh
+lean/YM/Cells/Slide.lean:94:  intro i hi; set f := F (i+1); change T.rootTest β (F (i+1))^2 ≤ _
+lean/YM/Contact/Arose.lean:47:   ∃ z:C.label D,Next.UVStress.quota C D m N p z ≤ 2*e∧ Interior ((τ).chamber 0) (f z) ∧ (τ).rootTest (C.beta N p) (f z) ≤ 2*(stakes C J k / c):=by
+lean/YM/Contact/Branch.lean:31:    corners : ∀ x:Cover, rad/16≤ ‖C.S.gridPoint j x‖→ ‖C.S.gridPoint j x‖≤4*(ranula C.path.levels m) → ∃ z:ℕ×ℕ→ C.label D,∃ A' :ℝ, F.late fun N p=> ∃ hJ: J≤N, ‖z (N,p)‖≤ A' ∧ Interior ((center C.S p hJ 0).chamber 0) (f x N p (z (N,p)))∧ (center C.S p hJ 0).rootTest (C.beta N p) (f x N p (z (N,p))) ≤ ε
+lean/YM/Contact/Branch.lean:46:   have hw':∀ᶠ i:ℕ×ℕ in F.fuse,∃ (ht:J ≤ i.fst) (v:C.label D),‖v‖≤ Qtt∧ Interior ((center C.S i.2 ht 0).chamber 0) (f x i.1 i.2 v)∧ (center C.S i.2 ht 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v)≤A':=by
+lean/YM/Contact/Branch.lean:63:   let pred (i:ℕ×ℕ)(v:C.label D):Prop:=∃ hV:J ≤ i.1, ‖v‖≤ Qtt ∧ Interior ((center C.S i.2 hV 0).chamber 0) (f x i.1 i.2 v) ∧ (center C.S i.2 hV 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v) ≤ A'
+lean/YM/Contact/Nested.lean:103:   X.rootTest (C.beta N p) (clusterAt x O) ≤ ∏ i,fees i :=by
+lean/YM/Contact/NestedRaw.lean:94:     suffices hz': (center C.S p hmN 0).rootTest (C.beta u.1 u.2) (clusterAt (x u) Y) ≤ ∏ i:I,A i by exact ht'.symm ▸ hz'
+lean/YM/Contact/NestedRaw.lean:97:lemma rough_cluster (f:Extraction.Order)(hh:C.Makes)(hv:CellHyp C f)(R:ℕ→ℝ)(hR:Note C.S R (-1))
+lean/YM/Contact/NestedRaw.lean:120:       change (center C.S _ hp 0).rootTest _ _ ≤ AM i * C.S.a (k j) ^ R' + C.S.a (k j)^R' at hr
+lean/YM/Contact/Palm.lean:119:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) (f false*f true-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/Contact/PlantBundle.lean:15:    amount: (center Q p stop 0).rootTest β F ≤ A
+lean/YM/Contact/PlantBundle.lean:23:    (hp:Cells.span Q h.stop p ∣ T.side.val) (ht:o∈T.margin v (3*Cells.span Q h.stop p)) {s:Signed}(hi:diag s)(b:Bool)(hs: Seam G (Q.side N p) β) : ∃ U:Config G (Q.side N p) →ℂ, T.copy v U=RelayDifference.oriented F b s o ∧ Interior (T.chamber 0) U∧ T.rootTest β U ≤ A :=by
+lean/YM/Contact/PlantBundle.lean:72:        simp_rw [← h1]; exact (T.planted holds (fun i=>T.which (y i)) (clear T hT (fun i=>(hM i).1)) U h2).trans (Finset.prod_le_prod (f:=fun i=>T.rootTest (C.beta N p) (U i)) (g:=fun i=>A i) (fun i _=> T.root_nonneg _ _) (fun i _=> h3 i))
+lean/YM/Contacts/Costar/Duo.lean:30:      Interior (T.chamber 0) F ∧ T.rootTest (C.beta N p) F ≤  ∏ i, B i := by
+lean/YM/Contacts/Costar/Duo.lean:106:    (A:ι→ℝ) (hr:∀ i, Interior (T.chamber 0) (F i))(hA:∀ i,T.rootTest (C.beta N p) (F i)≤ A i)
+lean/YM/Contacts/Costar/Duo.lean:126:  have ht i : T.rootTest (C.beta N p) (V i) ≤ W i := by
+lean/YM/Contacts/Costar/Duo.lean:129:    change T.rootTest _ (E i) ≤ ∏ j : {x // f x=i}, B j.val
+lean/YM/Contacts/Costar/Valet.lean:24:    (hp: ((center C.S p (e.trans hk) 0).newly w').rootTest (C.beta N p) Z ≤ A)
+lean/YM/Contacts/Costar/Valet.lean:51:   have hp i:T.rootTest (C.beta N p) (Z' i)≤ A:=by unfold Z'; split; rw [rootTest_star];exact hp; exact hp
+lean/YM/Contacts/Costar/Valet.lean:64:       0∈ T.chamber 0 ∧ Interior (T.chamber 0) Z ∧ T.rootTest (C.beta c.1 c.2) Z ≤ A ∧
+lean/YM/Contacts/Epochs/Casa.lean:23:    (∃ W r D, OPE.Package C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Contacts/Pulse/Synced.lean:47:    (∃ W r D, OPE.Package C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Contacts/Sentry/Particle.lean:56:       0∈ T.chamber 0 ∧ Interior (T.chamber 0) Z ∧ T.rootTest (C.beta c.1 c.2) Z ≤ D ∧
+lean/YM/EveryPhase/Extension.lean:31:(F.phase), `Maxwell.Ranks` (F.phase.transport.comparator), F.room's CellHyp
+lean/YM/Extension/UV/Build.lean:48:  plate f : Cells.CellHyp X.C f→ Grill X.C f ∧ East.CompleteWeak X.C f
+lean/YM/Extra/MULTISOURCE_BOUNDS/Application.lean:18:side; CellHyp is not by definition a bound for every coarse cutoff at every
+lean/YM/Extra/MULTISOURCE_BOUNDS/Application.lean:126:    (hK : ∀ᶠ N in atTop,∀ p,Thick C N p) (h : Offer C t) : Wcmain C ∧ ∀ f : Extraction.Order,CenterPort C f ∧ CellHyp C f := by
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:60:    (hf : Interior (T.chamber 0) F) : ‖moment β F‖ ≤ T.rootTest β F := by
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:67:      Interior (T.chamber 0) Y ∧ T.rootTest (C.beta N p) Y ≤ η) :
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:113:        let Y := corrected b k N p v u s; Interior (T.chamber 0) Y ∧ T.rootTest (C.beta N p) Y ≤ η
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:156:        let Y := corrected b k w.1 w.2 v u s; Interior (T.chamber 0) Y ∧ T.rootTest (C.beta w.1 w.2) Y ≤ η/L := hk u hu hv
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:219:  have he (i) : Interior (T.chamber 0) (O (B i)) ∧ T.rootTest (C.beta N p) (O (B i)) ≤ D := (ht i).choose_spec.2 x
+lean/YM/Extra/WEAK_SCALING_ACTLAW/Rooted.lean:220:  change Interior _ (O v) ∧ T.rootTest _ (O v) ≤ _
+lean/YM/Extraction/Around.lean:61:    X.rootTest (C.beta N p) (C.seen u o) ≤ A := by
+lean/YM/Extraction/Around.lean:79:  have hr i : C.ref (B i).1 ≤ N ∧ Interior (V.chamber 0) (C.seen (B i) v) ∧ V.rootTest β (C.seen (B i) v) ≤ A := by
+lean/YM/Extraction/Around.lean:98:    (o) (H : o∈X.margin 0 (3*Cells.span C.S h p)) : X.rootTest (C.beta N p) (C.seen u o) ≤ A := by
+lean/YM/Extraction/Around.lean:108:  let S (q : Axis → ℕ) := X.rootTest (C.beta N p) (C.seen u (Q q))
+lean/YM/Extraction/Center.lean:23:    (center C.S p h o).rootTest (C.beta N p) (C.seen v o) ≤ A
+lean/YM/Extraction/Center.lean:34:  cells : CellHyp C f
+lean/YM/Extraction/Difference.lean:58:      (center C.S p ho o).rootTest (C.beta N p) (C.seen w o) ≤ c) :
+lean/YM/Extraction/Difference.lean:97:      (center C.S p hD (x i)).rootTest (C.beta N p) (C.seen w (x i)) ≤ c i)
+lean/YM/Extraction/Held.lean:106:  have HD i : X.rootTest (C.beta N p) (f i) ≤ A := by
+lean/YM/FormalBulk08/Borough/Cloud.lean:36:lemma uv_canopies {O:FormalBulk08.Spigot.Herald} (X₀:FormalBulk08.Borough.Window G K) (χ:ℕ→ℕ)(P : Levels G → Prop) (hP:∀ (s:Sheet G),s.kernel=K→∀ (D:Rolls s)(T:Protection D)(V: Delays T),∃ Y: Delays T,DelayLe V Y∧∀ Z: Delays T,DelayLe Y Z→∀ (A:Bar Z) (I:Wait A)(L:Levels G), Paid I L→ P L): ∃ C:Family G, C.path.levels.clock.kernel=K ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F) ∧ (∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin) ∧ Provenance G C (chart G) ∧ FormalBulk08.Borough.Evergreens K O (Labels.frames G).level (hol G) (chart G) X₀ C.path.levels ∧ C.path.levels.clock.J 0=v.first ∧ (χ≤ fun i=>(C.path.levels.clock.factor i).val)∧P C.path.levels := by
+lean/YM/FormalBulk08/Borough/Cloud.lean:64:lemma uv_shaded {O:FormalBulk08.Spigot.Herald} (X₀:FormalBulk08.Borough.Window G K) (χ:ℕ→ℕ): ∃ C:Family G, C.path.levels.clock.kernel=K ∧ Spec.Calibrated C ∧ C.Makes ∧ Extraction.Wcmain C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F) ∧ (∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin) ∧ Provenance G C (chart G) ∧ FormalBulk08.Borough.Evergreens K O (Labels.frames G).level (hol G) (chart G) X₀ C.path.levels ∧ C.path.levels.clock.J 0=v.first ∧ χ≤ fun i=>(C.path.levels.clock.factor i).val := by
+lean/YM/Frontier6/Multi/Bonds/Deep.lean:34:    Realm C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Frontier6/Multi/Capture/Stamp.lean:54:    ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e ∧ (center C.S p (hm.trans (m.le_succ.trans (hj.le.trans hN.le))) 0).rootTest (C.beta N p) ((∏ i,F i)-C.O N p z 0) ≤ 2*(stakes C J k/b):=by
+lean/YM/Frontier6/Multi/Seams/Bricks.lean:28:    (hp:∀ x:V, ∀ᶠ i:ℕ×ℕ in ξ,∃ h:r x ≤ i.1,let T:=center C.S i.2 h 0; Interior (T.chamber 0) ((X x).cost k i.1 i.2) ∧ T.rootTest (C.beta i.1 i.2) ((X x).cost k i.1 i.2) ≤ π x) (hr:Org.Grill C F)
+lean/YM/Frontier6/Multi/Seams/Centers.lean:24:def Centered (C: Family G)(ξ: Ultrafilter (ℕ×ℕ))(j:ℕ)(x: (i:ℕ×ℕ)→ Config G (C.side i.1 i.2)→ℂ)(w:ℝ):Prop := ∀ᶠ i in ξ.toFilter, ∃ h:j ≤ i.1, let T:=center C.S i.2 h 0; Interior (T.chamber 0) (x i) ∧ T.rootTest (C.beta i.1 i.2) (x i)≤ w
+lean/YM/Frontier6/Multi/Seams/Display.lean:85:    (hp:∀ x:V, ∀ᶠ i:ℕ×ℕ in ξ,∃ h:r x ≤ i.1,let T:=center C.S i.2 h 0; Interior (T.chamber 0) ((X x).cost k i.1 i.2) ∧ T.rootTest (C.beta i.1 i.2) ((X x).cost k i.1 i.2) ≤ π x) : ‖poll S (state K s) (∏ i:V,(X i).syntaxR k (C.S.gridPoint m (c i)) S)‖ ≤ ∏ i:V,π i:=by
+lean/YM/Frontier6/Multi/Seams/Display.lean:89:   choose hL g hH hv hY using fun i=> show ∃ (h:r i ≤ N)(g:Config G (C.side N p)→ℂ), Interior (T.chamber 0) g∧ T.rootTest (C.beta N p) g≤ π i ∧ T.copy (wrap T.period (v i)) g=(X i).cost k N p ∘ Lattice.translate (Cells.location C.S m N p (c i)) from ⟨(hT i).choose,moved_basis K.room.cutoff (hT i).choose (hB _) _ (hT i).choose_spec.1 (hT i).choose_spec.2 (at_margin C.S p _ _ hb hN (hT i).choose (ht i))⟩
+lean/YM/Frontier6/Multi/Seams/Shift.lean:33:   (hT:Interior ((center C.S p hk 0).chamber 0) G')(hp:(center C.S p hk 0).rootTest (C.beta N p) G' ≤ B)
+lean/YM/Frontier6/Multi/Seams/Shift.lean:35:     Interior (T.chamber 0) (G' ∘ Lattice.translate x)∧ T.rootTest (C.beta N p) (G' ∘ Lattice.translate x) ≤ B:=by
+lean/YM/Frontier6/Multi/Seams/Shift.lean:40:   (hf:Interior ((center C.S p hk 0).chamber 0) F)(hp:(center C.S p hk 0).rootTest (C.beta N p) F ≤ B)(he:x∈(center C.S p (hb.trans hk) 0).margin v (3*Cells.span C.S hk p)) :
+lean/YM/Frontier6/Multi/Seams/Shift.lean:42:   ∃ G', Interior (T.chamber 0) G' ∧ T.rootTest (C.beta N p) G' ≤ B ∧ T.copy v G'=F ∘ Lattice.translate x:=by
+lean/YM/Frontier6/Multi/Toll/Stamps.lean:52:       m≤ i.1∧ Next.UVStress.quota C d m i.1 i.2 (Z i) ≤ Q₀ ∧ Interior (X0.chamber 0) a∧ X0.rootTest (C.beta i.1 i.2) a ≤ y
+lean/YM/Frontier6/Multi/Toll/Stamps.lean:62:    let pred (i:ℕ×ℕ)(z:C.label d):Prop:=∃ hN:b≤ i.1,m ≤ i.1∧ Next.UVStress.quota C d m i.1 i.2 z ≤ 2*E ∧ Interior ((center C.S i.2 hN 0).chamber 0) (leafGap C j d t x v i.1 i.2 z)∧ (center C.S i.2 hN 0).rootTest (C.beta i.1 i.2) (leafGap C j d t x v i.1 i.2 z) ≤ 2*(stakes C b k/B)
+lean/YM/Frontier6/Pair/FixedWord.lean:13:lemma services_one (y:C.book.Token) (h:CellHyp C F)(hC:C.Makes) : ∀ᶠ k:ℕ in atTop, ∀ (b l:ℕ)(x:Cover)(u:Cover), b ≤ k → b ≤ l → atStop C.S b u (3*C.S.a k) (C.S.gridPoint l x) →
+lean/YM/Frontier6/Pair/FixedWord.lean:16:      Interior (T.chamber 0) g ∧ T.rootTest (C.beta i.1 i.2) g ≤ Real.exp (((y.1:ℝ)+2)*C.S.scale k) ∧
+lean/YM/Frontier6/Pair/Folio.lean:19:     Interior (T.chamber 0) (C.O i.1 i.2 (X i) 0)∧ T.rootTest (C.beta i.1 i.2) (C.O i.1 i.2 (X i) 0)≤ ε:=by
+lean/YM/Frontier6/Pair/Folio.lean:31:   apply (mul_le_mul_of_nonneg_left (show T.rootTest _ _ ≤ Z from (hQ 0).2) hr.le).trans
+lean/YM/Frontier6/Pair/Folio.lean:37:       Interior (T.chamber 0) u ∧ T.rootTest (C.beta i.1 i.2) u ≤ ε
+lean/YM/Frontier6/Pair/Folio.lean:42:       Interior (T.chamber 0) u ∧ T.rootTest (C.beta i.1 i.2) u ≤ ε) : RealPair B U z b j x ε' f:=by
+lean/YM/Frontier6/Pair/Folio.lean:51:    refine ⟨hN,?_⟩; change Interior (T.chamber 0) (f z) ∧ T.rootTest _ (f z) ≤ _; rw [he]; refine ⟨hZ.plus hU,?_⟩
+lean/YM/Frontier6/Pair/Folio.lean:120:          Interior (T.chamber 0) g ∧ T.rootTest (C.beta i.1 i.2) g ≤ r j ∧
+lean/YM/Frontier6/Pair/Folio.lean:133:   · change Interior (T.chamber 0) (f i) ∧ T.rootTest _ (f i) ≤ _
+lean/YM/Frontier6/Pair/Folio.lean:134:     refine Fin.cases (motive:=fun i=> Interior (T.chamber 0) (f i) ∧ T.rootTest (C.beta N p) (f i) ≤ r' i) ⟨h',h''⟩ (fun i=> ?_) i
+lean/YM/Frontier6/Pair/GridCapture.lean:44:        (center C.S i.2 hJ 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 (z i)) ≤ ε
+lean/YM/Frontier6/Pair/GridCapture.lean:69:   let pred (i:ℕ×ℕ)(v:C.label D):Prop:=∃ hJ:J ≤ i.1, m ≤ i.1 ∧ Next.UVStress.quota C D m i.1 i.2 v ≤ 2*e! ∧ Interior ((center C.S i.2 hJ 0).chamber 0) (f x i.1 i.2 v) ∧ (center C.S i.2 hJ 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v) ≤ A'
+lean/YM/Frontier6/Pair/Mutation.lean:54:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) (f false*f true-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/Frontier6/Pair/Trains.lean:58:     (∀ i, Interior (T.chamber 0) (g i) ∧ T.rootTest (C.beta N p) (g i) ≤ ε i) ∧
+lean/YM/Frontier6/Pair/Trains.lean:72:   have he (x) : Interior (T.chamber 0) (v x) ∧ T.rootTest β (v x) ≤ ε x.2:=by
+lean/YM/Frontier6/Trajectory/Exports.lean:33:    PairProducer C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/FullVolume/Cohort.lean:20:    (hF : Interior ((center C.S p h 0).chamber 0) (X N p 0)) (hh : (center C.S p h 0).rootTest (C.beta N p) (X N p 0) ≤ u):
+lean/YM/FullVolume/Cohort.lean:21:    ∃ F : Config G (C.side N p) → ℂ,T.copy v F=X N p y ∧ Interior (T.chamber 0) F∧ T.rootTest (C.beta N p) F ≤ u:=by
+lean/YM/FullVolume/Cohort.lean:27:  have hk: (center C.S p h 0).rootTest (C.beta N p) (Y 0) ≤ u := (center_price h 0 P b q hz hF _).trans_le hh
+lean/YM/FullVolume/Dusk/Earp.lean:32:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/FullVolume/Dusk/Graff.lean:41:   change (center C.S p' hn j).rootTest (C.beta N p') (C.O N p' (d:=d) v' j) ≤ _; rw [Stock.translate_s (C:=C) hn j ⟨d,v'⟩ (hh p' 0 v')]; exact (tentF C N X i p' d v' g hg B H (h.costs _ _ _ ((h.tabs d).trans (hi.trans hX.1))) hx hX hi hN hp).trans hW
+lean/YM/FullVolume/Dusk/Mauve.lean:41:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/FullVolume/Dusk/Penny.lean:22:    (hf':Fiesta C.path (C.labels.level d) ζ ψ k)(hu: Retain C.path r δ u D N p k)(hi:∀ i,k ≤ i→ φ i ≤1)(hr:Brine C.path k δ φ)(hR:Monotone r)(hc:Continuous b) : (Cells.center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (dance x b) ≤ stakes C m k/w:=by
+lean/YM/FullVolume/Dusk/Rain.lean:26:    have hw : ∀ᶠ i in FullVolume.mesh, ∃ v:C.label d, ‖(C.factory d i.1 i.2).terminal.symm v‖ ≤ 2*E i ∧ ∀ m k:ℕ,C.ref d ≤ k→k < i.1 → Stock.Tabs.opens C.path.levels 1 m k →∀ hn:m ≤ i.1,(center C.S i.2 hn 0).rootTest (C.beta i.1 i.2) (C.O i.1 i.2 v 0-F i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-γ) i:= by
+lean/YM/FullVolume/Dusk/Realt.lean:29:       have hlx(j:(C.labels.level d).Index):∃ w:C.label d,(F).coeffSize (Size.axis F j-w) ≤ sliver F∧∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p w 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p):=by
+lean/YM/FullVolume/Dusk/Rupee.lean:25:    have hw : ∀ᶠ i in f.fuse, ∃ v:C.label d, ‖(C.factory d i.1 i.2).terminal.symm v‖ ≤ 2*E i ∧ ∀ m k:ℕ,C.ref d ≤ k→k < i.1 → Stock.Tabs.opens C.path.levels 1 m k →∀ hn:m ≤ i.1,(center C.S i.2 hn 0).rootTest (C.beta i.1 i.2) (C.O i.1 i.2 v 0-F i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-γ) i:= by
+lean/YM/FullVolume/Dusk/Tackle.lean:22:    (Cells.center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (C.O N p v 0) ≤ Real.exp (expense C a m k d):=by
+lean/YM/FullVolume/Finale/Program.lean:116:same per subsequence. Not asserting CellHyp etc on that order. -/
+lean/YM/FullVolume/Ocean.lean:49:       change O.rootTest M (f (Motion.patch F g b) - A (Motion.patch F g (s' a.2))) ≤ _; apply le_trans ?_ hp; apply le_of_eq; rw [unitsC,_root_.neg_sub]; rw [show dance g (initial V C.path i.1 i.2 (s' a.2) 0-initial T C.path i.1 i.2 b 0) = A (Motion.patch F g (s' a.2)) - f (Motion.patch F g b) from ?_]
+lean/YM/FullVolume/Paid.lean:24:    (hP:∀ᶠ i in FullVolume.mesh, ∀ m k:ℕ,C.ref d ≤ k → k < i.1 → Stock.Tabs.opens C.path.levels 1 m k → ∀ h:m ≤ i.1,(center C.S i.2 h 0).rootTest (C.beta i.1 i.2) (F i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-Push.RelayDifference.gamma) i) : Owed F (flight C (-(1/16))) :=by
+lean/YM/FullVolume/Paid.lean:36:    have hw : ∀ᶠ i in FullVolume.mesh, ∃ v:C.label d, ‖(C.factory d i.1 i.2).terminal.symm v‖ ≤ 2*E i ∧ ∀ m k:ℕ,C.ref d ≤ k→k < i.1 → Stock.Tabs.opens C.path.levels 1 m k →∀ hn:m ≤ i.1,(center C.S i.2 hn 0).rootTest (C.beta i.1 i.2) (C.O i.1 i.2 v 0-F i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-γ) i:= by
+lean/YM/FullVolume/Rent.lean:22:        (center C.S i.2 h 0).rootTest (C.beta i.1 i.2) (F i.1 i.2 0) ≤ u m i
+lean/YM/FullVolume/Rent.lean:42:      ∀ x∈T.margin 0 (T.side.val/J), Interior (T.chamber 0) (F i.1 i.2 x) ∧ T.rootTest (C.beta i.1 i.2) (F i.1 i.2 x) ≤ u k i := by
+lean/YM/FullVolume/Rent.lean:76:  change X.rootTest β (z-w) ≤ u m i+v m i
+lean/YM/FullVolume/Rent.lean:94:  have hu(n:Side)(X:Tiling n)(β:ℝ): X.rootTest β (fun _ : Config G n=> (0:ℂ))=0:= by simpa using! Next.Extract.root_smul X β (0: Config G n → ℂ) 0
+lean/YM/FullVolume/Silent.lean:89:  change X.rootTest b f ≤ 0
+lean/YM/Further/PHYSICAL_PERIOD_LIMIT_F933/CoupledShell.lean:105:      (terrace C.S m hN j.2).rootTest (C.beta j.1 j.2) (fragment (d:=d) (C:=C) (D:=D) h (e i) (v a b) B y z j.1 j.2 u) ≤ x
+lean/YM/GapsContact/Dusk/Constructor.lean:32:    (∃ W r D, OPE.Log.LogPackage C W r D ∧ GapsContact.Dusk.Shipper C.path r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F ∧ Trace.Over.Gallery C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/GapsContact/Earn/Buoys.lean:94:   have hx(t:PegC C d): Cells.Interior (p.chamber 0) (f (K t)) ∧ p.rootTest β (f (K t))≤ A t:= (hu t).choose_spec.2 0
+lean/YM/GapsContact/Stamps/Invoice.lean:121:  have hX : L.rootTest β P' ≤ costHint i := by
+lean/YM/GapsContact/Stamps/Invoice.lean:133:  change (center C.S p hw o).rootTest β (C.O N p (v N p 0) o)≤1+P
+lean/YM/GapsContact/Stamps/Invoice.lean:134:  rw [show (center C.S p hw o).rootTest β _= L.rootTest β a from Stock.translate_s hw o ⟨d,v N p 0⟩ hv,show a=P'+ b i • 1 by rw [hπ,sub_add_cancel]]
+lean/YM/GapsContact/Stamps/Invoice.lean:137:  change L.rootTest β P' + L.rootTest β (b i • (1:Config G (C.side N p)→ℂ)) ≤ _
+lean/YM/GapsContact/Stamps/Reading.lean:34:  have hx(t:PegC C d): Interior (L.chamber 0) (F (b t)) ∧ L.rootTest β (F (b t)) ≤ A t := (hu t).choose_spec.2 o
+lean/YM/GapsContact/Stamps/Reading.lean:35:  change Interior _ (F v) ∧ L.rootTest _ (F v) ≤ _
+lean/YM/GapsContact/Travel/Budget.lean:34:    (hV:Stock.Tabs.opens C.path.levels 1 J m) (n:ℕ) (hc:GridApprox.room C.path.levels J k n)(hh:Interior (GridApprox.window 0 n) (a)) (hG:G.Simple)(K':Shipper T r D) (h_X:Club T C.params Y! (ζ d) ψ J k N p (stair φ w m) D Z g hN.le) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le a-U!) ≤ endpointT C J m/(w):=by
+lean/YM/GapsContact/Travel/Budget.lean:117:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le (∑ i,(-s i) • lens C N k p d (Size.axis F i))-(-f)) ≤ endpointT C J m / w:=by
+lean/YM/GapsContact/Travel/Join.lean:44:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(endpointT C J k / b) :=by
+lean/YM/GapsContact/Travel/Yield.lean:41:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label d,Next.UVStress.quota C d k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(endpointT C J m / w):=by
+lean/YM/GapsContact/Travel/Yield.lean:60:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/GapsContact/Travel/Yield.lean:68:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/GapsContact/Travel/Yield.lean:69:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/Integration/ActualFoundryDetectorReadout.lean:47:          (center C.S w.2 hN x).rootTest (C.beta w.1 w.2) (C.O w.1 w.2 e x) ≤
+lean/YM/Integration/ActualFoundryFiniteDetector.lean:103:    (hsharp : (center C.S p hQ 0).rootTest (C.beta N p)
+lean/YM/Integration/ActualFoundryFiniteDetector.lean:250:          (∀ i, (center C.S w.2 (hQN i) 0).rootTest (C.beta w.1 w.2)
+lean/YM/Integration/CalibratedCellMatch.lean:127:      have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/Integration/CalibratedCellMatch.lean:135:      change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/Integration/CalibratedCellMatch.lean:136:      suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/Integration/FundedIntrinsicProduct.lean:46:      cell.rootTest (C.beta N p) (source - C.O N p z 0) ≤ price
+lean/YM/Integration/FundedIntrinsicProduct.lean:140:    (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2) gap ≤ price
+lean/YM/Integration/FundedIntrinsicReadout.lean:30:    (center C.S w.2 live 0).rootTest (C.beta w.1 w.2) gap ≤ price
+lean/YM/Integration/FundedIntrinsicReadout.lean:51:        (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2)
+lean/YM/Integration/FundedProductCellMatch.lean:35:       Next.UVStress.quota C n m N p z ≤ g ∧ Cells.Interior (V.chamber 0) g' ∧ V.rootTest (C.beta N p) g' ≤ o
+lean/YM/Integration/FundedProductCellMatch.lean:90:    (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2) (leafGap C j D d x v w.1 w.2 (Z w)) ≤ price
+lean/YM/Integration/FundedProductCellMatch.lean:108:    (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2) (leafGap C j D d x v w.1 w.2 z) ≤ price
+lean/YM/Integration/FundedProductCellMatch.lean:175:      (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2)
+lean/YM/Integration/FundedProductCellMatch.lean:181:      (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2) gap ≤ ∑ u, ‖weight v u‖ * price u
+lean/YM/Integration/FundedProductCellMatch.lean:195:        (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2)
+lean/YM/Integration/IntrinsicPhysicalCell.lean:53:      (center C.S w.2 live 0).rootTest (C.beta w.1 w.2) gap ≤ fee
+lean/YM/Integration/IntrinsicPhysicalCell.lean:69:      (center C.S w.2 hn 0).rootTest (C.beta w.1 w.2) (C.O w.1 w.2 z 0) ≤ ‖z‖ * bill) :
+lean/YM/Integration/IntrinsicPhysicalCell.lean:91:  have rootError : (center C.S w.2 hn 0).rootTest (C.beta w.1 w.2) E ≤ chart C D b * bill * paid :=
+lean/YM/Integration/IntrinsicPhysicalCell.lean:97:  · change (center C.S w.2 hn 0).rootTest _ (leafGap C j D d x v w.1 w.2 candidate) ≤ _
+lean/YM/Integration/JointDetectorReadout.lean:88:        (T i).rootTest (C.beta N p) (detectorDiscrepancy A U v r x z N p i)) :=
+lean/YM/Integration/JointSignedReadout.lean:25:    ‖moment β F‖ ≤ T.rootTest β F := by
+lean/YM/Integration/JointSignedReadout.lean:39:      columnPrice L (fun i => (T i).rootTest β (F i)) :=
+lean/YM/Integration/JointSignedReadout.lean:47:    (a : I → ℝ) (ha : ∀ i, (T i).rootTest β (F i) ≤ a i) :
+lean/YM/Integration/JointSignedReadout.lean:65:        (fun i => (T i).rootTest (C.beta N p) (F i)) := by
+lean/YM/Integration/MultilinearCellCapture.lean:39:      (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2)
+lean/YM/Integration/MultilinearCellCapture.lean:46:        cell.rootTest (C.beta w.1 w.2) gap ≤ (∑ t, ‖c t‖ * price t) := by
+lean/YM/Integration/MultilinearCellCapture.lean:55:      Interior (T.chamber 0) (A' t) ∧ T.rootTest (C.beta w.1 w.2) (A' t) ≤ price t :=
+lean/YM/Integration/MultilinearCellCapture.lean:87:        cell.rootTest (C.beta w.1 w.2) gap ≤ (∑ t, ‖c t‖ * price t) := by
+lean/YM/Integration/MultilinearCellCapture.lean:222:          Interior (cell.chamber 0) gap ∧ cell.rootTest (C.beta w.1 w.2) gap ≤
+lean/YM/Integration/OriginalProductCellMatch.lean:81:      (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) := by
+lean/YM/Integration/PricedWholeProduct.lean:65:      (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) := by
+lean/YM/Integration/ReplicatedSignedCellBound.lean:37:    (center C.S p hb 0).rootTest (C.beta N p) A ≤
+lean/YM/Integration/ReplicatedSignedCellBound.lean:100:    (center C.S p hb 0).rootTest (C.beta N p) (fun U =>
+lean/YM/Integration/StampedPhysicalDetector.lean:60:          (center C.S k.2 hb x).rootTest (C.beta k.1 k.2) (C.O k.1 k.2 v x) ≤
+lean/YM/Integration/StampedPhysicalDetector.lean:67:          (center C.S k.2 hb' x).rootTest (C.beta k.1 k.2) (C.O k.1 k.2 v x) ≤
+lean/YM/Integration/StampedPhysicalDetector.lean:106:              T.rootTest (C.beta k.1 k.2) A ≤ price +
+lean/YM/Integration/StampedPhysicalDetector.lean:153:        T.rootTest (C.beta w.1 w.2) gap ≤ price
+lean/YM/Integration/StampedPhysicalDetector.lean:168:    (center C.S w.2 hb 0).rootTest (C.beta w.1 w.2) (leafGap C j D d x v w.1 w.2 z) ≤ price
+lean/YM/Integration/WilsonAddressedEquationShelf.lean:46:       have hlx(j:(C.labels.level d).Index):∃ w:C.label d,(F).coeffSize (Size.axis F j-w) ≤ sliver F ∧ Issued C V i p W u ψ ζ D j (E i) w ∧ ∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p w 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p):=by
+lean/YM/Integration/WilsonAddressedEquationTrajectory.lean:48:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/Integration/WilsonAddressedMatchedEquation.lean:80:        T.rootTest (R.family.beta N p) H ≤ 2*Fintype.card (F).Index*‖x‖*
+lean/YM/Integration/WilsonAddressedWeakActualExaminer.lean:52:    (Ship.yard C ξ.band c.allow p).rootTest (C.beta N p) (fun U=>(Poly.pass (-(Ship.targets C B fit))*raw U).part S) ≤ Ship.budget (C.path.levels) m k := by
+lean/YM/Integration/WilsonAddressedWeakCommonAxes.lean:45:          T.rootTest ((Rf).beta N p) (fun U=>(Read.cylinder (Ship.targets Rf (Atlas.jointX (d0:=fun _:Fin 2=>d) (val ∘ mark)) fit)
+lean/YM/Integration/WilsonAddressedWeakCommonAxes.lean:108:          T.rootTest ((Rf).beta N p) (fun U=>(Read.cylinder (Ship.targets Rf (Atlas.jointX (d0:=fun _:Fin 2=>d) (val ∘ mark)) fit)
+lean/YM/Integration/WilsonAddressedWeakCommonWindow.lean:53:      Interior (tile.chamber 0) f ∧ tile.rootTest ((Rf).beta N p) f≤ B*((2*WilsonThermometerSmallPanelRead.scaleCost (Rf) d)*((Rf).labels.level d).coeffSize v)
+lean/YM/Integration/WilsonAddressedWeakCorrectedCylinder.lean:61:      T.rootTest β H + ‖a 1‖*T.rootTest β (S 0) + ‖a 0‖*T.rootTest β (S 1) := by
+lean/YM/Integration/WilsonAddressedWeakCorrectedCylinder.lean:69:      ‖moment β F'‖ ≤ T.rootTest β F' := by
+lean/YM/Integration/WilsonAddressedWeakDetectorExpense.lean:35:        (Ship.yard R.family b live p).rootTest (R.family.beta N p)
+lean/YM/Integration/WilsonAddressedWeakOriginalSmallAxis.lean:60:        Interior (tile.chamber 0) f ∧ tile.rootTest β f≤C+Ship.budget (Lev) n k:=by
+lean/YM/Integration/WilsonAddressedWeakOriginalSmallBill.lean:41:      Interior (tile.chamber 0) f ∧ tile.rootTest β f≤C*((2*WilsonThermometerSmallPanelRead.scaleCost (Rf) d)*F.coeffSize v):=by
+lean/YM/Integration/WilsonAddressedWeakPackedCertificate.lean:49:      (hB:∀ U,part (P U) s=B U) : expense R d z y r live a q T s=T.rootTest β B := by
+lean/YM/Integration/WilsonAddressedWeakPhysicalReceipt.lean:55:      ∀ (m:modes (Fin 2)),m.val.Nonempty → T.rootTest ((Rf).beta N p)
+lean/YM/Integration/WilsonAddressedWeakSingletonRoot.lean:34:    T.rootTest β (field i)≤T.rootTest β (fun U=>(Read.cylinder (Ship.targets Rf tag fit) field U).part (slot i))+‖a‖:=by
+lean/YM/Integration/WilsonAddressedWeakSingletonRoot.lean:46:  have eq:T.rootTest β c=‖a‖:=by rw [const,Next.UVStress.root_smul,T.root_one,mul_one]
+lean/YM/Integration/WilsonAddressedWeakSoftTerminal.lean:26:    T.rootTest (C.beta N p) (fun U=>(Y U).part s) ≤ budget C.path.levels M k := by
+lean/YM/Integration/WilsonAddressedWeakTerminalPrice.lean:24:    T.rootTest (C.beta N p) (fun U=>(Y U).part s) ≤ budget C.path.levels M k := by
+lean/YM/Integration/WilsonCapturedPrimarySpatialFunds.lean:48:        Interior (M.chamber 0) Q ∧ M.rootTest ((CF).beta N p) Q ≤ K*r^((h:ℝ)+1/32) :=by
+lean/YM/Integration/WilsonCapturedPrimaryWardActualFiling.lean:26:theorem bounded (room : CellHyp R.family f) (simple : G.Simple)
+lean/YM/Integration/WilsonCapturedPrimaryWardActualFiling.lean:80:theorem original (room : CellHyp R.family f) (simple : G.Simple)
+lean/YM/Integration/WilsonCapturedPrimaryWardEnrolled.lean:49:theorem original (room : CellHyp R.family f) (simple : G.Simple)
+lean/YM/Integration/WilsonCapturedPrimaryWardFaces.lean:47:    Interior (T.chamber 0) (A-counter) ∧ T.rootTest (R.family.beta N p) (A-counter) =
+lean/YM/Integration/WilsonCapturedPrimaryWardFaces.lean:48:      T.rootTest (R.family.beta N p) (H-counter) := by
+lean/YM/Integration/WilsonCapturedPrimaryWardFile.lean:28:    T.rootTest β (A-C) = T.rootTest β (B-C) := by
+lean/YM/Integration/WilsonCapturedPrimaryWardFile.lean:60:    T.rootTest (R.family.beta N p) ((fun U =>
+lean/YM/Integration/WilsonCapturedPrimaryWardFile.lean:62:    T.rootTest (R.family.beta N p) ((fun U => ∏ i, (R.family.O N p (x i) (o i) U -
+lean/YM/Integration/WilsonCapturedPrimaryWardGapAperture.lean:46:theorem original (room : CellHyp R.family f) (simple : G.Simple)
+lean/YM/Integration/WilsonCapturedPrimaryWardGapFaces.lean:46:    Interior (T.chamber 0) (A-counter) ∧ T.rootTest (R.family.beta N p) (A-counter) =
+lean/YM/Integration/WilsonCapturedPrimaryWardGapFaces.lean:47:      T.rootTest (R.family.beta N p) (H-counter) := by
+lean/YM/Integration/WilsonCapturedPrimaryWardGapFile.lean:33:    T.rootTest (R.family.beta N p) ((fun U =>
+lean/YM/Integration/WilsonCapturedPrimaryWardGapFile.lean:35:    T.rootTest (R.family.beta N p) ((fun U => ∏ i, (R.family.O N p (x i) (o i) U -
+lean/YM/Integration/WilsonCapturedPrimaryWardGapRestoration.lean:36:theorem original {f : Extraction.Order} (room : CellHyp R.family f)
+lean/YM/Integration/WilsonCapturedPrimaryWardGapRestoration.lean:50:    Interior (T.chamber 0) (F-Y) ∧ T.rootTest (R.family.beta z.1 z.2) (F-Y) ≤
+lean/YM/Integration/WilsonCapturedPrimaryWardGapRestoration.lean:117:      T.rootTest (R.family.beta z.1 z.2) (∏ i,t.piecewise placedD placedF i) ≤
+lean/YM/Integration/WilsonCapturedPrimaryWardHome.lean:18:theorem measured {f : Extraction.Order} (room : CellHyp R.family f) (d : ℕ) :
+lean/YM/Integration/WilsonCapturedPrimaryWardHome.lean:149:      S.rootTest ((C).beta N p) (L (basis i)) ≤ Real.exp (-(1/32:ℝ)*(C).S.scale N) :=
+lean/YM/Integration/WilsonCapturedPrimaryWardMixed.lean:64:      T.rootTest β (∏ i,t.piecewise g f i) ≤ ∏ i,t.piecewise (fun j=>δ*fee j) fee i) :
+lean/YM/Integration/WilsonCapturedPrimaryWardMixed.lean:66:      T.rootTest β ((∏ i,f i) - ∏ i,(f i-g i)) ≤
+lean/YM/Integration/WilsonCapturedPrimaryWardMixed.lean:93:  have each (t : Finset I) (ht : t∈rest) : ‖sign t‖*T.rootTest β (atField t) ≤ δ*∏ i,fee i := by
+lean/YM/Integration/WilsonCapturedPrimaryWardNest.lean:35:        (center  (CF).S p (early.trans (fine.trans live)) 0).rootTest ( (CF).beta N p)
+lean/YM/Integration/WilsonCapturedPrimaryWardRestoration.lean:44:theorem original {f : Extraction.Order} (room : CellHyp R.family f)
+lean/YM/Integration/WilsonCapturedPrimaryWardRestoration.lean:56:    Interior (T.chamber 0) (F-Y) ∧ T.rootTest (R.family.beta z.1 z.2) (F-Y) ≤
+lean/YM/Integration/WilsonCapturedPrimaryWardRestoration.lean:120:      T.rootTest (R.family.beta z.1 z.2) (∏ i,t.piecewise placedD placedF i) ≤
+lean/YM/Integration/WilsonCapturedPrimaryWardThermometer.lean:64:theorem original (room : CellHyp R.family f) (simple : G.Simple)
+lean/YM/Integration/WilsonCapturedPrimaryWardTiling.lean:95:    T.rootTest ((R.family).beta N p) ((fun U => ∏ i, (R.family).O N p (b.step (d i) (N,p) (x i)) (o i) U) - (R.family).O N p c 0) =
+lean/YM/Integration/WilsonCapturedPrimaryWardTiling.lean:96:    T.rootTest ((R.family).beta N p) ((fun U => ∏ i, ((R.family).O N p (x i) (o i) U -
+lean/YM/Integration/WilsonCutoffEquationRows.lean:37:    ∀ x : C.label d, (center C.S p hm 0).rootTest (C.beta N p)
+lean/YM/Integration/WilsonCutoffEquationRows.lean:52:  have bnd (i : Motion.Tally F) : t.rootTest (C.beta N p) (A i) ≤ B := by
+lean/YM/Integration/WilsonCutoffEquationRows.lean:54:    change t.rootTest _ (WilsonSignedReportPrice.column V N p (U N p) i.2 i.1) ≤ B at raw
+lean/YM/Integration/WilsonMacroscopicRichRetainedCaptureComparison.lean:56:      (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p z 0) ≤ 2*(stakes C J m/w) ∧
+lean/YM/Integration/WilsonMacroscopicRichRetainedFilingSale.lean:43:      (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p z 0) ≤ 2*(stakes C J m/w) ∧
+lean/YM/Integration/WilsonMeasuredPublicCellGroup.lean:28:      Interior (W.chamber 0) Z ∧ W.rootTest β Z ≤ ∏ j,A j := by
+lean/YM/Integration/WilsonMeasuredPublicCellGroup.lean:46:    have ha(x:W.Cell×ι):∃ G':Config G (S.side N p)→ℂ,W.copy x.1 (g x.2) = W₀.copy (c x) G' ∧ Interior (W₀.chamber 0) G' ∧ W₀.rootTest β G' ≤ A x.2:= by
+lean/YM/Integration/WilsonMeasuredPublicCopies.lean:41:          T.rootTest (R.family.beta q.1 q.2) (h i) ≤ amount (F:=F) (B:=B) (s:=s) (v:=v) i := by
+lean/YM/Integration/WilsonMeasuredPublicPacket.lean:25:      Interior (board.wide.chamber 0) P ∧ board.wide.rootTest (R.family.beta q.1 q.2) P≤∏i,wage i ∧
+lean/YM/Integration/WilsonMeasuredPublicPacket.lean:36:  have single : ‖moment (R.family.beta q.1 q.2) (board.wide.copy board.cell P)‖≤board.wide.rootTest (R.family.beta q.1 q.2) P := by
+lean/YM/Integration/WilsonMeasuredPublicRough.lean:29:    Interior (W.chamber 0) Y ∧ W.rootTest (R.family.beta q.1 q.2) Y ≤ (∏ i,wage i)*(∏ e,w e) ∧
+lean/YM/Integration/WilsonMeasuredPublicScatteredCells.lean:61:        Interior (board.tile.chamber 0) (P i) ∧ board.tile.rootTest (R.family.beta N p) (P i)≤K i) ∧
+lean/YM/Integration/WilsonMeasuredPublicScatteredCells.lean:66:      W.rootTest (R.family.beta N p) Y≤K i := by
+lean/YM/Integration/WilsonMovingChildLease.lean:40:          R.family.S.a k^d*T.rootTest (R.family.beta w.1 w.2) X ≤ M*Real.exp (δ*R.family.S.scale k) ∧
+lean/YM/Integration/WilsonMovingChildLease.lean:66:      a*T.rootTest _ (X+Y) ≤ a*(T.rootTest _ X+T.rootTest _ Y) := mul_le_mul_of_nonneg_left triangle ha.le
+lean/YM/Integration/WilsonMovingChildLease.lean:67:      _ = a*T.rootTest _ X+a*T.rootTest _ Y := mul_add ..
+lean/YM/Integration/WilsonMovingChildProduct.lean:17:    (funded : ∀ i, ∃ X : Config G n → ℂ, Interior (T.chamber 0) X ∧ w i*T.rootTest β X ≤ M i ∧
+lean/YM/Integration/WilsonMovingChildProduct.lean:25:    _ ≤ (∏ i, w i)*(∏ i, T.rootTest β (X i)) :=
+lean/YM/Integration/WilsonMovingChildProduct.lean:27:    _ = ∏ i, w i*T.rootTest β (X i) := Finset.prod_mul_distrib.symm
+lean/YM/Integration/WilsonMovingChildReflection.lean:42:    (paid : ∃ X, Interior ((tilesAt S p h).chamber 0) X ∧ w*(tilesAt S p h).rootTest β X ≤ M ∧
+lean/YM/Integration/WilsonMovingChildReflection.lean:44:    ∃ Y, Interior ((tilesAt S p h).chamber 0) Y ∧ w*(tilesAt S p h).rootTest β Y ≤ M ∧
+lean/YM/Integration/WilsonMovingChildReflection.lean:51:  have hr : U.rootTest β Y = U.rootTest β X := root_oriented S h β s X inside
+lean/YM/Integration/WilsonMovingSignedEquation.lean:61:    (C).S.a k^d * (center (C).S p hm 0).rootTest ((C).beta N p)
+lean/YM/Integration/WilsonMovingSignedEquation.lean:94:  change (C).S.a k^d * (center (C).S p hm 0).rootTest ((C).beta N p) _ ≤ _
+lean/YM/Integration/WilsonObservedGridShift.lean:42:    (grid T q).rootTest β (X ∘ translate q) = T.rootTest β X := by
+lean/YM/Integration/WilsonObservedGridShift.lean:61:    (grid T q).rootTest (C.beta N p) (fun U => ∏ i, C.O N p (x i) (o i+q) U) =
+lean/YM/Integration/WilsonObservedGridShift.lean:62:      T.rootTest (C.beta N p) (fun U => ∏ i, C.O N p (x i) (o i) U) := by
+lean/YM/Integration/WilsonOffsetDiscrepancyLease.lean:41:          R.family.S.a k^d*T.rootTest (R.family.beta N p) X ≤ ‖x‖*A k ∧
+lean/YM/Integration/WilsonOffsetDiscrepancyLease.lean:64:  have bound : s.rootTest (C.beta N p) (residual C (V d) N p (P d (N,p)) y 0) ≤
+lean/YM/Integration/WilsonOffsetPrimaryLease.lean:33:          Interior (T.chamber 0) X ∧ T.rootTest (R.family.beta w.1 w.2) X ≤
+lean/YM/Integration/WilsonOffsetPrimaryLease.lean:44:    (R.family.O w.1 w.2 v o) ∧ (center R.family.S w.2 hn o).rootTest (R.family.beta w.1 w.2)
+lean/YM/Integration/WilsonOriginalPublicTrialPhaseTrace.lean:56:  have lower:‖moment ((C).beta N p) Y‖≤S.rootTest ((C).beta N p) Y:=by
+lean/YM/Integration/WilsonOriginalTwoFlatReflection.lean:23:    (root:(center (C).S p jN 0).rootTest ((C).beta N p) (Y-(C).O N p B 0) ≤ e):
+lean/YM/Integration/WilsonOriginalTwoFlatTelescope.lean:64:    (root:(center (C).S p jN 0).rootTest ((C).beta N p) (Y-(C).O N p B 0) ≤ e)
+lean/YM/Integration/WilsonReflectedPhysicalCounterterm.lean:30:      Interior (M.chamber 0) Q ∧ M.rootTest (R.family.beta N p) Q ≤ K*r^((h:ℝ)+1/32) :=by
+lean/YM/Integration/WilsonRegisteredSealedRoot.lean:19:    (center R.family.S per (ji.trans up) 0).rootTest (R.family.beta N per) (backTo A N per up F):=by
+lean/YM/Integration/WilsonReplicaTerminalCarrier.lean:62:    (T).rootTest (C.beta N p) F ≤ Real.exp ((C.S.a J/C.S.a u)^4*Vac.treasury A u+x+y+2*f)/w := by
+lean/YM/Integration/WilsonReplicatedChildPurchase.lean:26:      g a.2*T.rootTest β X ≤ M a.2 ∧ T.copy (v a) X = A.copy a.1 (F a.2)) :
+lean/YM/Integration/WilsonReplicatedChildPurchase.lean:27:    (∏ i, g i)*A.rootTest β (fun U => ∏ i, F i U) ≤ ∏ i, M i := by
+lean/YM/Integration/WilsonReplicatedChildPurchase.lean:54:          (∏ i, R.family.S.a k^(d i))*A.rootTest (R.family.beta w.1 w.2)
+lean/YM/Integration/WilsonReplicatedOffsetProducts.lean:59:        T.rootTest (R.family.beta N p) (fun U => ∏ i, R.family.O N p (x i) (o i) U) =
+lean/YM/Integration/WilsonReplicatedOffsetProducts.lean:60:        T.rootTest (R.family.beta N p) (fun U => ∏ i,
+lean/YM/Integration/WilsonReporterWeightedDeployment.lean:43:    (Ship.yardSky C ξ.band hN.le p).rootTest (C.beta N p) (fun U =>
+lean/YM/Integration/WilsonReporterWeightedOrdinary.lean:61:      (Ship.yardSky C b hN p).rootTest (C.beta N p) (fun U =>
+lean/YM/Integration/WilsonReporterWeightedReturn.lean:49:    (yardSky C b c.allow p).rootTest (C.beta N p) (fun U=> (invoiceSky X Y g N p U).part s) ≤ Ship.budget D' u k:=by
+lean/YM/Integration/WilsonSeparatedPhysicalCopies.lean:38:        W.rootTest (C.beta w.1 w.2) (err g) ≤ a g := by
+lean/YM/Integration/WilsonSignedEquationColumns.lean:74:    ∀ x : C.label d, (center C.S p hm 0).rootTest (C.beta N p)
+lean/YM/Integration/WilsonSignedEquationColumns.lean:87:  have bound (i : ρ) : t.rootTest (C.beta N p) (A i) ≤ B := by
+lean/YM/Integration/WilsonSignedReportPrice.lean:76:      (center C.S p hm 0).rootTest (C.beta N p) (column V N p (U N p) j a) ≤
+lean/YM/Integration/WilsonThermalReplicaChessboard.lean:52:  have positive (j : M.Cell) : 0 ≤ T.rootTest β (g j) := Real.rpow_nonneg (norm_nonneg _) _
+lean/YM/Integration/WilsonThermalReplicaChessboard.lean:53:  have root (j : M.Cell) : T.rootTest β (g j) ≤ e j := by
+lean/YM/Integration/WilsonThermometerEquationReturn.lean:45:        T.rootTest (R.family.beta N p) H ≤ (R.family.labels.level d).coeffSize v *
+lean/YM/Integration/WilsonThermometerEquationReturn.lean:61:      S.rootTest (R.family.beta N p) (L (basis i)) ≤ Real.exp (-(1/32:ℝ)*R.family.S.scale N) :=
+lean/YM/Integration/WilsonThermometerEquationReturn.lean:77:  have rate : S.rootTest (R.family.beta N p) (L v) ≤ (R.family.labels.level d).coeffSize v *
+lean/YM/Integration/WilsonThermometerExtractedColumns.lean:12:variable {G : Gauge} {C : Family G} {f : Extraction.Order} (makes : C.Makes) (room : CellHyp C f)
+lean/YM/Integration/WilsonThermometerExtractedColumns.lean:21:        T.rootTest (C.beta z.1 z.2) Y ≤ (A*C.S.a k^(-(d:ℝ)-1)+1)*(1+‖v‖) ∧
+lean/YM/Integration/WilsonThermometerExtractedColumns.lean:49:  have price : S.rootTest (C.beta (f.mesh p) (f.per N)) (C.O (f.mesh p) (f.per N) v 0) ≤
+lean/YM/Integration/WilsonThermometerFundedWeakCells.lean:65:            ∏ j,S.rootTest (R.family.beta z.1 z.2) (watch j) := by
+lean/YM/Integration/WilsonThermometerFundedWeakCells.lean:115:  have regular (i:Fin 3) : S.rootTest (R.family.beta z.1 z.2) (X i) ≤ M s := by
+lean/YM/Integration/WilsonThermometerFundedWeakCells.lean:129:  have defect (i:Fin 3) : S.rootTest (R.family.beta z.1 z.2) (D i) ≤
+lean/YM/Integration/WilsonThermometerMarchProduct.lean:101:    (fun i=>(show S.rootTest (R.family.beta N p) (X i) ≤ A₀ i from by have q₀ := raw i; rw [Real.rpow_one] at q₀; exact q₀).trans (capP i))
+lean/YM/Integration/WilsonThermometerMarchTerminalWatch.lean:47:            ∏ j,S.rootTest (R.family.beta z.1 z.2) (watch j) := by
+lean/YM/Integration/WilsonThermometerMarchTerminalWatch.lean:90:  have regular (i:Fin 3) : S.rootTest (R.family.beta z.1 z.2) (X i) ≤ M s := by
+lean/YM/Integration/WilsonThermometerMarchTerminalWatch.lean:94:  have defect (i:Fin 3) : S.rootTest (R.family.beta z.1 z.2) (D i) ≤
+lean/YM/Integration/WilsonThermometerMarchWard.lean:30:          S.rootTest (R.family.beta N p) Y ≤ 2*Fintype.card (R.family.labels.level (grade i)).Index *
+lean/YM/Integration/WilsonThermometerReflectedChange.lean:17:    (standard : ∀ i,T.rootTest β (P i) ≤ M) (error : ∀ i,T.rootTest β (D i) ≤ δ*M) :
+lean/YM/Integration/WilsonThermometerReflectedChange.lean:23:  have negPrice (i:Fin 3) : T.rootTest β (X i) = T.rootTest β (D i) := by
+lean/YM/Integration/WilsonThermometerReflectedChange.lean:24:    change T.rootTest β ((-1:ℂ) • D i) = _
+lean/YM/Integration/WilsonThermometerReflectedChange.lean:35:      (∏ i, T.rootTest β (branch P X s i)) ≤ δ*M^3 := by
+lean/YM/Integration/WilsonThermometerReflectedColumns.lean:35:            T.rootTest (R.family.beta N p) F ≤ Q i*((A).clock.hatBeta k)^ε*(cost C (g i)*‖w i‖) ∧
+lean/YM/Integration/WilsonThermometerReflectedColumns.lean:64:      T.rootTest (R.family.beta N p) F ≤ bill i ∧
+lean/YM/Integration/WilsonThermometerReflectedProducts.lean:38:        ∑ s ∈ (Finset.univ : Finset (Finset ι)).erase ∅, ∏ i, T.rootTest β (branch P D s i) := by
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:19:    (standard : ∀ i,T.rootTest β (P i) ≤ M) (error : ∀ i,T.rootTest β (D i) ≤ δ*M) :
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:22:      7*(δ*M^3)*(∏ j,T.rootTest β (W j)) := by
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:26:  have negPrice (i:Fin 3) : T.rootTest β (X i) = T.rootTest β (D i) := by
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:27:    change T.rootTest β ((-1:ℂ) • D i) = _
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:40:      (∏ i,T.rootTest β (branch P X s i))*(∏ j,T.rootTest β (W j)) := by
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:62:  have each {s : Finset (Fin 3)} (hs : s∈S) : (∏ i, T.rootTest β (branch P X s i)) ≤ δ*M^3 := by
+lean/YM/Integration/WilsonThermometerReflectedWatch.lean:77:    _ ≤ ∑ _ ∈ S, (δ*M^3)*(∏ j,T.rootTest β (W j)) := Finset.sum_le_sum fun s hs=>
+lean/YM/Integration/WilsonThermometerRelativeWard.lean:32:        S.rootTest (R.family.beta N p) D ≤ (R.family.labels.level d).coeffSize (gap R P (N:=N) (p:=p) x y) *
+lean/YM/Integration/WilsonThermometerSelectedDisplacements.lean:64:      T.rootTest (R.family.beta N p) F ≤ bill i ∧
+lean/YM/Integration/WilsonThermometerSmallPanelColumns.lean:48:  have basis (i : I) : Interior (T.chamber 0) (F i) ∧ T.rootTest β (F i) ≤ q i :=
+lean/YM/Integration/WilsonThermometerSmallPanelColumns.lean:64:  change Interior (T.chamber 0) (C.O N p (L v) s) ∧ T.rootTest β (C.O N p (L v) s) ≤ _
+lean/YM/Integration/WilsonThermometerSmallPanelColumns.lean:68:    ∑ i, ‖v i‖ * T.rootTest β (F i) ≤ ∑ i, ‖v i‖ * Q :=
+lean/YM/Integration/WilsonThermometerSmallPanelMoment.lean:55:   change (center C.S p hk i').rootTest β (C.O N p y i')≤1+‖r‖
+lean/YM/Integration/WilsonThermometerSmallPanelMoment.lean:56:   rw [show (center C.S p hk i').rootTest β _= W.rootTest β a from Stock.translate_s hk i' ⟨d,y⟩ hv,show a=x+r • 1 by rw [hπ,sub_add_cancel]]
+lean/YM/Integration/WilsonThermometerSmallPanelMoment.lean:58:   change W.rootTest β x+ W.rootTest β (r•(1:Config G (C.side N p)→ℂ)) ≤ _; rw [Next.Extract.root_smul,Tiling.root_one,mul_one]; exact add_le_add_left ((show W.rootTest β x≤ _ from hP).trans hz) _
+lean/YM/Integration/WilsonThermometerSmallStationPrice.lean:57:      (center C.S p width o).rootTest (C.beta N p) (C.O N p (ladd C b k N p d T u) o) ≤ _ at panel
+lean/YM/Integration/WilsonThermometerUnitFilingFourPool.lean:69:   have hx(t:PegC C d): Cells.Interior (p.chamber 0) (f (K t)) ∧ p.rootTest β (f (K t))≤ A t:= (hu t).choose_spec.2 0
+lean/YM/Integration/WilsonThermometerUnitFilingFourWall.lean:97:  have hX : L.rootTest β P' ≤ costHint i := by
+lean/YM/Integration/WilsonThermometerUnitFilingFourWall.lean:109:  change (center C.S p hw o).rootTest β (C.O N p (v N p 0) o)≤1+P
+lean/YM/Integration/WilsonThermometerUnitFilingFourWall.lean:110:  rw [show (center C.S p hw o).rootTest β _= L.rootTest β a from Stock.translate_s hw o ⟨d,v N p 0⟩ hv,show a=P'+ b i • 1 by rw [hπ,sub_add_cancel]]
+lean/YM/Integration/WilsonThermometerUnitFilingFourWall.lean:113:  change L.rootTest β P' + L.rootTest β (b i • (1:Config G (C.side N p)→ℂ)) ≤ _
+lean/YM/Integration/WilsonThermometerUnitFilingFourWeakWall.lean:42:      Cells.Interior (W.chamber 0) (op (K t)) ∧ W.rootTest b (op (K t)) ≤ bill t :=
+lean/YM/Integration/WilsonThermometerUnitFilingMeasured.lean:23:    (price : (center R.family.S p jN 0).rootTest (R.family.beta N p) (Y-R.family.O N p B 0) ≤ e) :
+lean/YM/Integration/WilsonThermometerUnitFilingMeasured.lean:88:        (center R.family.S p jN 0).rootTest (R.family.beta N p) (Y-R.family.O N p B 0) ≤ e →
+lean/YM/Integration/WilsonThermometerUnitFilingReflected.lean:56:  change T.rootTest (R.family.beta N p) (c • (1:Cut R.family N p)) ≤ E/gainChart R.family.path b u
+lean/YM/Integration/WilsonThermometerWeakDisplacedCross.lean:25:    (wage:(center (C).S p hχ 0).rootTest ((C).beta N p) (arm R r hk z₀ u)≤fee)
+lean/YM/Integration/WilsonThermometerWeakDisplacedCross.lean:28:    ∃Y, Interior (T.chamber 0) Y ∧ T.rootTest ((C).beta N p) Y≤fee ∧ T.copy v Y=arm R r hk z u:=by
+lean/YM/Integration/WilsonThermometerWeakDisplacedCross.lean:39:    (cash:∀i,T.rootTest ((C).beta N p) (Y i)≤q i):
+lean/YM/Integration/WilsonThermometerWeakDisplacedCross.lean:67:    Interior (T₀.chamber 0) (arm R r hk pivot u) → T₀.rootTest ((C).beta N p) (arm R r hk pivot u)≤F →
+lean/YM/Integration/WilsonThermometerWeakJointWardMenu.lean:47:    ∃Y,Interior (T.chamber 0) Y ∧ T.rootTest ((Rf).beta N p) Y≤B*(((Rf).labels.level d).coeffSize (u i)) ∧
+lean/YM/Integration/WilsonThermometerWeakJointWardSolve.lean:55:  have cap (a:Glyph D d):T.rootTest ((C).beta N p) (Z a)≤S*F:=
+lean/YM/Integration/WilsonThermometerWeakMeasuredExterior.lean:69:    ∃Y, Interior (T.chamber 0) Y ∧ T.rootTest ((C).beta N p) Y ≤ rate (R:=R) e k A*(1+‖v‖) ∧
+lean/YM/Integration/WilsonThermometerWeakMeasuredExterior.lean:72:theorem purchase (room:CellHyp (C) f) {J:Type} [Fintype J] (e:J→ℕ):
+lean/YM/Integration/WilsonThermometerWeakMixedCells.lean:24:    (wage:(center (C).S p hχ 0).rootTest ((C).beta N p) (arm R r hk z₀ u)≤fee)
+lean/YM/Integration/WilsonThermometerWeakMixedCells.lean:27:    ∃Y, Interior (T.chamber 0) Y ∧ T.rootTest ((C).beta N p) Y≤fee ∧ T.copy v Y=arm R r hk z u:=by
+lean/YM/Integration/WilsonThermometerWeakMixedCells.lean:38:    (cash:∀i,T.rootTest ((C).beta N p) (Y i)≤q i):
+lean/YM/Integration/WilsonThermometerWeakMixedCells.lean:61:    (∀ i,Interior (T₀.chamber 0) (X i) ∧ T₀.rootTest ((C).beta N p) (X i)≤q) →
+lean/YM/Integration/WilsonThermometerWeakPanelBorn.lean:42:    (∀ i,Interior (S.chamber 0) (X i) ∧ S.rootTest ((C).beta N p) (X i)≤q) →
+lean/YM/Integration/WilsonThermometerWeakPanelBorn.lean:44:    S.rootTest ((C).beta N p) (arm R r hk z v)≤q*((2*scaleCost C d)*(F).coeffSize v):=by
+lean/YM/Integration/WilsonThermometerWeakPanelBorn.lean:50:  calc (∑ i,‖c i‖*S.rootTest ((C).beta N p) (X i))≤∑ i,‖c i‖*q:=
+lean/YM/Integration/WilsonThermometerWeakPositionMoments.lean:72:  δ*∏i,U.rootTest ((C).beta N p) (watch i)
+lean/YM/Integration/WilsonThermometerWeakPublishedWatch.lean:105:    (pay:shifts (f:=f) V₀ d w Z a rad)(room:CellHyp (C) f)(φ:Test n)(W₁:Watch (C))(ρ:ℝ)
+lean/YM/Integration/WilsonThermometerWeakSameRunColumns.lean:35:            T.rootTest (R.family.beta N p) F ≤ Q i*((A).clock.hatBeta k)^ε*(cost C (g i)*‖w i‖) ∧
+lean/YM/Integration/WilsonThermometerWeakSameRunColumns.lean:64:      T.rootTest (R.family.beta N p) F ≤ bill i ∧
+lean/YM/Integration/WilsonThermometerWeakSameRunCross.lean:25:    (wage:(center (C).S p hχ 0).rootTest ((C).beta N p) (arm R r hk z₀ u)≤fee)
+lean/YM/Integration/WilsonThermometerWeakSameRunCross.lean:28:    ∃Y, Interior (T.chamber 0) Y ∧ T.rootTest ((C).beta N p) Y≤fee ∧ T.copy v Y=arm R r hk z u:=by
+lean/YM/Integration/WilsonThermometerWeakSameRunCross.lean:39:    (cash:∀i,T.rootTest ((C).beta N p) (Y i)≤q i):
+lean/YM/Integration/WilsonThermometerWeakSameRunCross.lean:67:    Interior (T₀.chamber 0) (arm R r hk pivot u) → T₀.rootTest ((C).beta N p) (arm R r hk pivot u)≤F →
+lean/YM/Integration/WilsonThermometerWeakWardChambers.lean:37:      ∀a:ℝ, Interior (T₀.chamber 0) (arm R r hk pivot v) → T₀.rootTest ((C).beta N p) (arm R r hk pivot v)≤a →
+lean/YM/Integration/WilsonThermometerWeakWardChambers.lean:38:        ∃Z,Interior (T.chamber 0) Z ∧ T.rootTest ((C).beta N p) Z≤a ∧ T.copy c₁ Z=arm R r hk (w 1+t) v:=by
+lean/YM/Integration/WilsonThermometerWeakWardLimit.lean:92:      δ*∏j,U.rootTest ((Rf).beta N p) (watch j)
+lean/YM/Integration/WilsonThermometerWeakWardLimit.lean:97:    (f:Extraction.Order)(hier:(Cells.standard Rf).Hierarchy)(room:CellHyp Rf f):
+lean/YM/Integration/WilsonThermometerWeakWardMoments.lean:78:      ∏ j,T.rootTest ((Rf).beta N p) (watch j)
+lean/YM/Integration/WilsonThermometerWeakWardMoments.lean:85:        T.rootTest ((Rf).beta N p) F ≤ (A i*(Rf).S.a ℓ^(-(d i:ℝ)-1)+1)*(1+‖x‖) ∧ T.copy v F=(Rf).O N p x o):
+lean/YM/Integration/WilsonThermometerWeakWardMoments.lean:92:  have std (i:I):T.rootTest ((Rf).beta N p) (F i)≤M i := (gross i).trans (le_add_of_nonneg_right (by
+lean/YM/Integration/WilsonThermometerWeakWardMoments.lean:95:  have priced (i:I):T.rootTest ((Rf).beta N p) (D i)≤rate R N*M i:=by
+lean/YM/Integration/WilsonThermometerWeakWardMoments.lean:112:    (μ ε:ℝ) (pos:0<ε) (f:Extraction.Order) (hier:(Cells.standard Rf).Hierarchy) (room:CellHyp Rf f):
+lean/YM/Integration/WilsonThermometerWeakWardPair.lean:21:      T.rootTest ((C).beta N p) (fields 0)*T.rootTest ((C).beta N p) (fields 1):=by
+lean/YM/Integration/WilsonThermometerWeakWardPair.lean:43:      Real.exp (-(3/128:ℝ)*(C).S.scale N)*T.rootTest ((C).beta N p) Z:=by
+lean/YM/Integration/WilsonThermometerWeakWardPair.lean:59:  have cash:T.rootTest ((C).beta N p) D≤(2*(Fintype.card ((C).labels.level d).Index*‖x‖+size y))*
+lean/YM/Integration/WilsonThermometerWeakWardPair.lean:67:  change ‖moment ((C).beta N p) (fun U=>T.copy v D U*T.copy u Z U)‖≤T.rootTest ((C).beta N p) D*T.rootTest ((C).beta N p) Z at paid
+lean/YM/Integration/WilsonThermometerWeakWardRoster.lean:60:      Interior (T.chamber 0) D ∧ T.rootTest ((Rf).beta N p) D ≤ leaf R (ℓ:=ℓ) x y * rate R N ∧
+lean/YM/Integration/WilsonThermometerWeakWardSolve.lean:32:      (∀i,Interior (T.chamber 0) (Z i)) → (∀i,T.rootTest ((C).beta N p) (Z i)≤right) →
+lean/YM/Integration/WilsonThermometerWeakWardSourceBall.lean:75:      ∏ j,T.rootTest ((Rf).beta N p) (watch j)
+lean/YM/Integration/WilsonThermometerWeakWardSourceBall.lean:94:    (f:Extraction.Order)(hier:(Cells.standard Rf).Hierarchy)(room:CellHyp Rf f):
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:19:    (standard : ∀ i,T.rootTest β (P i) ≤ M i) (error : ∀ i,T.rootTest β (D i) ≤ δ*M i) :
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:22:      (((2:ℕ)^Fintype.card I-1:ℕ):ℝ)*(δ*∏ i,M i)*(∏ j,T.rootTest β (W j)) := by
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:26:  have negPrice (i:I) : T.rootTest β (X i) = T.rootTest β (D i) := by
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:27:    change T.rootTest β ((-1:ℂ) • D i) = _
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:40:      (∏ i,T.rootTest β (branch P X s i))*(∏ j,T.rootTest β (W j)) := by
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:62:  have each {s : Finset (I)} (hs : s∈S) : (∏ i, T.rootTest β (branch P X s i)) ≤ δ*∏ i,M i := by
+lean/YM/Integration/WilsonThermometerWeakWardSubwords.lean:77:    _ ≤ ∑ _ ∈ S, (δ*∏ i,M i)*(∏ j,T.rootTest β (W j)) := Finset.sum_le_sum fun s hs=>
+lean/YM/Integration/WilsonUniformEquationPrice.lean:43:      R.family.S.a k^d*(center R.family.S p hm 0).rootTest (R.family.beta N p)
+lean/YM/Juniper/Provider/Nursery.lean:93:  order : ∀ f : Extraction.Order, Cells.CellHyp N.family f →
+lean/YM/Lane/Lease.lean:21:    ∀ x∈ T.margin 0 (T.side.val/(8*(j+1))), Interior (T.chamber 0) (F N p x) ∧ T.rootTest (C.beta N p) (F N p x) ≤ y N p
+lean/YM/Lane/Lease.lean:35:    T.copy z U=C.seen (q j) y ∧ Interior (T.chamber 0) U ∧ T.rootTest (C.beta N p) U ≤ A := by
+lean/YM/Lane/Lease.lean:114:  have ha i (h : i ∈ Finset.univ.erase u) : X.rootTest β (Y i) ≤ p i := by
+lean/YM/MSbar/Ballet/Rove.lean:28:    Acme.Aroma C ∧ (∃ (B : Horizon C.path.levels) (i:G.ColorIndex)(Z:Kin B (chart G)),Docket C i (chart G) B Z) ∧ Outfit C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/MSbar/Fusion/Low.lean:32:    Acme.Aroma C ∧ Outfit C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/MergeProof/Balloon.lean:23:    (Cells.center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (C.O N p v 0) ≤ Real.exp (expense C a m k d):=by
+lean/YM/MergeProof/Biscuit.lean:55:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/MergeProof/Canopy.lean:29:def matter (V:SectionData (C.labels.level d)) (i p:ℕ)(w:(C.labels.level d).Index→ C.label d)(j:(C.labels.level d).Index)(ζ:ℕ→ℕ→ℝ)(E:ℕ→ℝ):Prop:=∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p (w j) 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p)
+lean/YM/MergeProof/Canopy.lean:41:       have hlx(j:(C.labels.level d).Index):∃ w:C.label d,(F).coeffSize (Size.axis F j-w) ≤ sliver F∧∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p w 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p):=by
+lean/YM/MergeProof/Canyon.lean:48:       change O.rootTest M (f (Motion.patch F g b) - A (Motion.patch F g (s' a.2))) ≤ _; apply le_trans ?_ hp; apply le_of_eq; rw [unitsC,_root_.neg_sub]; rw [show dance g (initial V C.path i.1 i.2 (s' a.2) 0-initial T C.path i.1 i.2 b 0) = A (Motion.patch F g (s' a.2)) - f (Motion.patch F g b) from ?_]
+lean/YM/MergeProof/Dollars.lean:21:    (hP:∀ᶠ i in f.fuse, ∀ m k:ℕ,C.ref d ≤ k → k < i.1 → Stock.Tabs.opens C.path.levels 1 m k → ∀ h:m ≤ i.1,(center C.S i.2 h 0).rootTest (C.beta i.1 i.2) (Z i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-Push.RelayDifference.gamma) i) : CenterRents Z (flight C (-(1/16))) f:=by
+lean/YM/MergeProof/Dollars.lean:23:   have he := (Slow.const (cider C ζ d m k)).mul hh; have hx:= he.sink (show 1/16 < γ by norm_num [RelayDifference.gamma]); refine ⟨m,le_max_left ..,(Order.fused f (fun i=>∃ hn:m ≤ i.1, Interior ((center C.S i.2 hn 0).chamber 0) (Z i.1 i.2 0)∧ (center C.S i.2 hn 0).rootTest (C.beta i.1 i.2) (Z i.1 i.2 0) ≤ flight C (-(1/16)) i)).mp ?_⟩
+lean/YM/MergeProof/Dollars.lean:27:lemma unitsC (s : Side) (T:Tiling s) (F : Config G s→ℂ)(x:ℝ): T.rootTest x F= T.rootTest x (-F):= by rw [← neg_one_smul ℂ F,root_smul T]; simp
+lean/YM/MergeProof/Dollars.lean:35:    have hw : ∀ᶠ i in f.fuse, ∃ v:C.label d, ‖(C.factory d i.1 i.2).terminal.symm v‖ ≤ 2*E i ∧ ∀ m k:ℕ,C.ref d ≤ k→k < i.1 → Stock.Tabs.opens C.path.levels 1 m k →∀ hn:m ≤ i.1,(center C.S i.2 hn 0).rootTest (C.beta i.1 i.2) (C.O i.1 i.2 v 0-F i.1 i.2 0) ≤ cider C ζ d m k*E i*flight C (-γ) i:= by
+lean/YM/MergeProof/East/Latch.lean:43:    have hx(i): Interior (L.chamber 0) (E i) ∧ L.rootTest β (E i)≤ Q i:= (he i).choose_spec.2 x
+lean/YM/MergeProof/East/Latch.lean:44:    change Interior _ (A' (R v))∧ L.rootTest β (A' (R v)) ≤ _
+lean/YM/MergeProof/East/Reach.lean:31:       (Ship.yard C a he.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX y) (q_asked (C:=C) (d:=fun i=> (t i).val) v) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/MergeProof/East/Reach.lean:34:   let K (x:ℝ)(h:Fit A x k w):=(Ship.yard C x hN.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX y) (q_asked (C:=C) (d:=fun i=>(t i).val) v) h N p U).part s)
+lean/YM/MergeProof/East/Shine.lean:51:   change (center C.S i.2 hk i').rootTest β (C.O i.1 i.2 y i')≤1+‖r‖
+lean/YM/MergeProof/East/Shine.lean:52:   rw [show (center C.S i.2 hk i').rootTest β _= W.rootTest β a from Stock.translate_s hk i' ⟨d,y⟩ hv,show a=x+r • 1 by rw [hπ,sub_add_cancel]]
+lean/YM/MergeProof/East/Shine.lean:54:   change W.rootTest β x+ W.rootTest β (r•(1:Config G (C.side i.1 i.2)→ℂ)) ≤ _; rw [Next.Extract.root_smul,Tiling.root_one,mul_one]; exact add_le_add_left ((show W.rootTest β x≤ _ from hP).trans hz) _
+lean/YM/MergeProof/East/Suds.lean:80:       have he : ∀ s,s.val.Nonempty → (Ship.yard C b (show k ≤ N from hj.le) p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX (d0:=fun i=> (I i).val) v) W hf N p U).part s) ≤ Ship.budget (A) n k:=
+lean/YM/MergeProof/Emanate.lean:16:    (hx : CellHyp C F) (hw : W.Inclusions S) (hv : W.Derivatives S)
+lean/YM/MergeProof/Figment.lean:37:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/MergeProof/Gardens.lean:40:   change (center C.S p' hn j).rootTest (C.beta N p') (C.O N p' (d:=d) v' j) ≤ _; rw [Stock.translate_s (C:=C) hn j ⟨d,v'⟩ (hh p' 0 v')]; exact (tent C N X i p' d v' g hg B H h hx hX hi hN hp).trans hW
+lean/YM/MergeProof/Noel.lean:25:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/MergeProof/North/Brick.lean:54:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) (f false*f true-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/MergeProof/North/Brim.lean:35:    corners : ∀ x:Cover, rad/16≤ ‖C.S.gridPoint j x‖→ ‖C.S.gridPoint j x‖≤4*rad → ∃ z:ℕ×ℕ→ C.label D,∃ A' :ℝ, F.late fun N p=> ∃ hJ: J≤N, ‖z (N,p)‖≤ A' ∧ Interior ((center C.S p hJ 0).chamber 0) (f x N p (z (N,p)))∧ (center C.S p hJ 0).rootTest (C.beta N p) (f x N p (z (N,p))) ≤ ε
+lean/YM/MergeProof/North/Brim.lean:50:   have hw':∀ᶠ i:ℕ×ℕ in F.fuse,∃ (ht:J ≤ i.fst) (v:C.label D),‖v‖≤ Qtt∧ Interior ((center C.S i.2 ht 0).chamber 0) (f x i.1 i.2 v)∧ (center C.S i.2 ht 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v)≤A':=by
+lean/YM/MergeProof/North/Brim.lean:63:   let pred (i:ℕ×ℕ)(v:C.label D):Prop:=∃ hV:J ≤ i.1, ‖v‖≤ Qtt ∧ Interior ((center C.S i.2 hV 0).chamber 0) (f x i.1 i.2 v) ∧ (center C.S i.2 hV 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v) ≤ A'
+lean/YM/MergeProof/North/Siroco.lean:48:   ∃ z:C.label D,Next.UVStress.quota C D m N p z ≤ 2*e∧ Interior ((τ).chamber 0) (f z) ∧ (τ).rootTest (C.beta N p) (f z) ≤ 2*(stakes C J k / c):=by
+lean/YM/MergeProof/South/Block.lean:44:    (hV:Stock.Tabs.opens C.path.levels 1 J m) (n:ℕ) (hc:GridApprox.room C.path.levels J k n)(hh:Interior (GridApprox.window 0 n) (a)) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le a-U!) ≤ stakes C J m/w:=by
+lean/YM/MergeProof/South/Celery.lean:53:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le (∑ i,(-s i) • lens C N k p d (Size.axis F i))-(-f)) ≤ stakes C J m / w:=by
+lean/YM/MergeProof/South/Dine.lean:53:lemma dine (hV : Stock.Tabs.opens C.path.levels 1 J m)(hK : ℓ ≤ m)(hk : m≤k)(hw:0<w)(hc:GridApprox.room C.path.levels J k (lensScope C d))(ht:w*‖alto T m d‖*(4*(1+(T|>.levels.params k).columns)/gainChart T k m) ≤ ζ d m/2) : ∃ A:ℝ,0 ≤ A∧∀ N p,k<N → ∀ hf:J ≤ N,(∀ (v:C.label d), Interior ((center C.S p hf 0).chamber 0) (C.O N p v 0)) → ∃ B:Config G (C.side N p)→ℂ,(∀ U, ‖B U‖ ≤ A) ∧ Interior ((center C.S p hf 0).chamber 0) B∧(center C.S p hf 0).rootTest (C.beta N p) (B - C.O N p L 0) ≤ stockK C k d L * (stakes C J m/w):=by
+lean/YM/MergeProof/South/Dine.lean:70:   have hz(i): H0.rootTest (C.beta N p) (Z' i-f i) ≤ stakes C J m/w:= quakes C N k m p d H w (Size.axis F i) X h J K hN hK hk hw (hb' i) hL hC hQ hV _ hc (hY i)
+lean/YM/MergeProof/South/FinalG.lean:35:lemma realityC (hk : J ≤ N) (hc : C.ref d ≤ N) (hα:∀ x, ‖U' x‖ ≤ α) (hH:Interior ((center C.S p hk 0).chamber 0) U) (hY:Interior ((center C.S p hk 0).chamber 0) U') (ht : (center C.S p hk 0).rootTest (C.beta N p) (U'-U) ≤ ε) : ∃ V':Config G (C.side N p)→ ℝ, (∀ x,|V' x| ≤ α)∧ Interior ((center C.S p hk 0).chamber 0) (Next.UVStress.paint V') ∧ (center C.S p hk 0).rootTest (C.beta N p) (Next.UVStress.paint V'-U) ≤ ε:=by
+lean/YM/MergeProof/South/FinalG.lean:44:   rw [hh]; refine hs.trans ?_; have hm: t.rootTest C' (star w)= t.rootTest C' w:= Work.B15.rootTest_star t C' w
+lean/YM/MergeProof/South/FinalG.lean:72:   have hp(N p):∀ h:i<N, let z:=hV.1.trans (hk.trans h.le); (∀ (v:C.label d), Interior ((center C.S p z 0).chamber 0) (C.O N p v 0)) → ∃ B:Config G (C.side N p)→ℝ,(∀ x, |B x| ≤ A) ∧ Interior ((center C.S p z 0).chamber 0) (Next.UVStress.paint B) ∧ (center C.S p z 0).rootTest (C.beta N p) (Next.UVStress.paint B-C.O N p L 0) ≤ ε:=by
+lean/YM/MergeProof/South/FinalG.lean:76:lemma grilled (hs:CellHyp C f) : Org.Grill C f:=by
+lean/YM/MergeProof/South/Merman.lean:46:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label d,Next.UVStress.quota C d k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w):=by
+lean/YM/MergeProof/South/Merman.lean:64:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/MergeProof/South/Merman.lean:72:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/MergeProof/South/Merman.lean:73:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/MergeProof/South/Rapt.lean:52:   (hl:∀ i, (center C.S p (e.trans u) 0).rootTest (C.beta N p) (backTo T N p u (X i)- C.O N p (Y i) 0) ≤ A) (hR:GridApprox.room C.path.levels J k t): Interior (GridApprox.window (0:Site (C.side k p)) t) (Z) ∧ Interior ((center C.S p (e.trans u) 0).chamber 0) (backTo T N p u (Z)) ∧
+lean/YM/MergeProof/South/Rapt.lean:53:       (center C.S p (e.trans u) 0).rootTest (C.beta N p) (-backTo T N p u (Z)-C.O N p b 0) ≤ c*A :=by
+lean/YM/MergeProof/Strudel.lean:24:    (hf':Fiesta C.path (C.labels.level d) ζ ψ k)(hu: Moonlit C.path r δ u D)(hi:∀ i,k ≤ i→ φ i ≤1)(hr:Brine C.path k δ φ)(hR:Monotone r)(hc:Continuous b) : (Cells.center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (dance x b) ≤ stakes C m k/w:=by
+lean/YM/MergeProof/West/Blanca.lean:49:theorem tenet (hC : C.Makes) (hq : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/MergeProof/West/Bravo.lean:55:theorem annular_fieldA (hC : C.Makes) (hq : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/MergeProof/West/Compass.lean:15:variable {G:Gauge}{C:Family G}{F:Extraction.Order}{S:Table C.book}{n:ℕ}(hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MergeProof/West/Compass.lean:50:  have HD i : X.rootTest (C.beta N p) (f i) ≤ A i := by
+lean/YM/MergeProof/West/Compass.lean:60:lemma expanding (H : CellHyp C F) (x : C.book.Token) :
+lean/YM/MergeProof/West/Compass.lean:74:lemma spectra {v:Fin n→ C.book.Token} (H: CellHyp C F):∀ᶠ m in atTop, ∀ᶠ u:ℕ×ℕ in F.fuse, m≤u.1∧∀ i j, centeredBudget C (Extraction.Spin.token C.book (v i) j) (Real.exp ((((v i).1:ℝ)+2)*C.S.scale m)) m u.1 u.2 ∧ Fit (Extraction.Spin.token C.book (v i) j) m u.1 u.2:=by
+lean/YM/MergeProof/West/Equity.lean:81:    (yard C b c.allow p).rootTest (C.beta N p) (fun U=> (invoice X Y g N p U).part s) ≤ Ship.budget D' u k:=by
+lean/YM/MergeProof/West/Lys.lean:49:      (Ship.yard C ξ.band hN p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX v) (q_asked (C:=C) f) hz N p U).part s)≤ Ship.budget AX u k:= by
+lean/YM/MergeProof/West/News.lean:35:lemma acorns (hp : C.Makes) (h : CellHyp C F) (k : ℕ) (hg : I.t≤k) :
+lean/YM/MergeProof/West/News.lean:40:      ‖moment (C.beta i.1 i.2) (fun x => f x * I.plot i.1 i.2 x)‖ ≤ T.rootTest (C.beta i.1 i.2) f * B := by
+lean/YM/MergeProof/West/Orange.lean:33:lemma shells_law (hC : C.Makes) (hs : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/MergeProof/West/Ozone.lean:10:variable (hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MergeProof/West/Peak.lean:47:lemma beneath (he:Note C.S (R) (-1)) (hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy) (t:ℝ)(j:ℕ→ℕ) (hj:Tendsto j atTop atTop)(hJ:Tendsto (fun i:ℕ=>C.S.scale (j i)/C.S.scale i) atTop (𝓝 t)) (hp: q.fst+2+(Clouds (C:=C) (expose ∘ w):ℝ)<(D:ℝ)*t) {ε:ℝ}(hE:0<ε):
+lean/YM/MergeProof/West/Puppy.lean:9:variable (hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MergeProof/West/Sally.lean:8:variable {G:Gauge}{C:Family G}{F:Extraction.Order}{S:Table C.book}{n:ℕ}(hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MergeProof/West/Stencil.lean:8:variable {G:Gauge}{C:Family G}{F:Extraction.Order}{S:Table C.book}{n:ℕ}(hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MergeProof/West/Stencil.lean:31:       have hl:∀ᶠ u:ℕ×ℕ in F.fuse, ∃ hN:q≤u.1, ‖w u‖≤ Q∧ Interior ((center C.S u.2 hN 0).chamber 0) (Fw u) ∧ (center C.S u.2 hN 0).rootTest (C.beta u.1 u.2) (Fw u)≤ε:=hw
+lean/YM/MergeProof/West/Tael.lean:64:      (Ship.yard C α.band hk.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX g) (q_asked (C:=C) f) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/MultipleContact/Bunch/Box.lean:37:    corners : ∀ x:α → Cover, x default=0 → (∀s t':α,s≠t' → rad/16≤ ‖C.S.gridPoint j (x s- x t')‖)→ (∀s,‖C.S.gridPoint j (x s)‖≤4*topZone C.path.levels (lamp*C.S.block m) (m+1)) → ∃ z:ℕ×ℕ→ C.label D,  F.late fun N p=> ∃ hJ: J≤N, ‖z (N,p)‖≤ bgt ∧ Interior ((center C.S p hJ 0).chamber 0) ((loss!) x N p (z (N,p)))∧ (center C.S p hJ 0).rootTest (C.beta N p) ((loss!) x N p (z (N,p))) ≤ ε
+lean/YM/MultipleContact/Bunch/Box.lean:54:   have hw'':∀ᶠ i:ℕ×ℕ in F.fuse,∃ (ht:J ≤ i.fst) (v:C.label D),‖v‖≤ Qtt∧ Interior ((center C.S i.2 ht 0).chamber 0) ((loss!) x i.1 i.2 v)∧ (center C.S i.2 ht 0).rootTest (C.beta i.1 i.2) ((loss!) x i.1 i.2 v)≤A':=by
+lean/YM/MultipleContact/Bunch/Box.lean:73:   let pred (i:ℕ×ℕ)(v:C.label D):Prop:=∃ hV:J ≤ i.1, ‖v‖≤ Qtt ∧ Interior ((center C.S i.2 hV 0).chamber 0) ((loss!) x i.1 i.2 v) ∧ (center C.S i.2 hV 0).rootTest (C.beta i.1 i.2) ((loss!) x i.1 i.2 v) ≤ A'
+lean/YM/MultipleContact/Bunch/Corridor.lean:86:variable (hm:W.Derivatives S)(hc:S.Hierarchy)(hp:F.PointLimits C S)(hq:Cells.CellHyp C F)(hmk:C.Makes)(hT:Acme.Aroma C)(hh:Treasury C)(hG:G.Simple)
+lean/YM/MultipleContact/Bunch/Fill.lean:38:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Bunch/Grid.lean:92:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Bunch/Grid.lean:123:        (center C.S u.2 hN 0).rootTest (C.beta u.1 u.2) (g u) ≤ ε := hw
+lean/YM/MultipleContact/Bunch/Mutation.lean:53:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) ((∏ s,f s) - C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/MultipleContact/Bunch/Outer.lean:61:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Bunch/Sale.lean:51:   ∃ z:C.label D,Next.UVStress.quota C D m N p z ≤ 2*e∧ Interior ((τ).chamber 0) (sub! z) ∧ (τ).rootTest (C.beta N p) (sub! z) ≤ 2*(stakes C J k / c):=by
+lean/YM/MultipleContact/Bunch/Scale.lean:18:variable (H:S.Hierarchy)(hp:F.PointLimits C S)(hq:Cells.CellHyp C F)(hC:C.Makes){W:DiffPlan S}(hm:W.Derivatives S)
+lean/YM/MultipleContact/Bunch/Summit.lean:27:    Acme.Aroma C ∧ YM.MultipleContact.Matching.Matching C ∧ Treasury C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/MultipleContact/Matching/Arena.lean:77:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Matching/Broad.lean:49:    corners : ∀ x:Cover, rad/16≤ ‖C.S.gridPoint j x‖→ ‖C.S.gridPoint j x‖≤4*topZone C.path.levels (C.S.block m) (m+1) → ∃ z:ℕ×ℕ→ C.label D,  F.late fun N p=> ∃ hJ: J≤N, ‖z (N,p)‖≤ bgt ∧ Interior ((center C.S p hJ 0).chamber 0) (f x N p (z (N,p)))∧ (center C.S p hJ 0).rootTest (C.beta N p) (f x N p (z (N,p))) ≤ ε
+lean/YM/MultipleContact/Matching/Broad.lean:66:   have hw':∀ᶠ i:ℕ×ℕ in F.fuse,∃ (ht:J ≤ i.fst) (v:C.label D),‖v‖≤ Qtt∧ Interior ((center C.S i.2 ht 0).chamber 0) (f x i.1 i.2 v)∧ (center C.S i.2 ht 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v)≤A':=by
+lean/YM/MultipleContact/Matching/Broad.lean:79:   let pred (i:ℕ×ℕ)(v:C.label D):Prop:=∃ hV:J ≤ i.1, ‖v‖≤ Qtt ∧ Interior ((center C.S i.2 hV 0).chamber 0) (f x i.1 i.2 v) ∧ (center C.S i.2 hV 0).rootTest (C.beta i.1 i.2) (f x i.1 i.2 v) ≤ A'
+lean/YM/MultipleContact/Matching/Choice.lean:26:    Acme.Aroma C ∧ YM.MultipleContact.Matching.Matching C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/MultipleContact/Matching/Continuum.lean:48:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Matching/Estimates.lean:29:variable (hq:Cells.CellHyp C F)(hC:C.Makes)(hm:W.Derivatives S)
+lean/YM/MultipleContact/Matching/Mutate.lean:50:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) (f false*f true-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/MultipleContact/Matching/Pocket.lean:50:variable (hm:W.Derivatives S)(hc:S.Hierarchy)(hp:F.PointLimits C S)(hq:Cells.CellHyp C F)(hC:C.Makes)(hG:G.Simple)
+lean/YM/MultipleContact/Matching/Read.lean:75:variable (hq:Cells.CellHyp C F)(hC:C.Makes)
+lean/YM/MultipleContact/Matching/Read.lean:105:        (center C.S u.2 hN 0).rootTest (C.beta u.1 u.2) (g u) ≤ ε := hw
+lean/YM/MultipleContact/Matching/Seam.lean:58:def Acorn (I:Watch C) (J:ℕ) (A:ℝ) : Prop:=∀ᶠ i : ℕ×ℕ in F.fuse, ∃ hN : J+1 ≤ i.1, ∀ f : Config G (C.side i.1 i.2) → ℂ, let T := center C.S i.2 ((Nat.le_succ J).trans hN) 0; Interior (T.chamber 0) f → ‖moment (C.beta i.1 i.2) (fun x => f x * I.plot i.1 i.2 x)‖ ≤ T.rootTest (C.beta i.1 i.2) f * A
+lean/YM/MultipleContact/Matching/Seam.lean:59:lemma acornsS (hp:C.Makes)(h:CellHyp C F) (J:ℕ)(ℓ:Fin n→ Cover) (he: Function.Injective (Fin.cons (α:=fun _=>Cover) 0 ℓ)){r:ℝ}(hr:0<r):
+lean/YM/MultipleContact/Matching/Trade.lean:51:   ∃ z:C.label D,Next.UVStress.quota C D m N p z ≤ 2*e∧ Interior ((τ).chamber 0) (f z) ∧ (τ).rootTest (C.beta N p) (f z) ≤ 2*(stakes C J k / c):=by
+lean/YM/MultipleContact/Multi/Apply.lean:17:variable {P:DiffPlan S}(hA:Acme.Aroma C)(hT:Treasury C)(hc:CellHyp C F)(hM:F.PointLimits C S)(H:S.Hierarchy)(hP:P.Derivatives S)(hC:C.Makes)
+lean/YM/MultipleContact/Multi/Calendar.lean:62:lemma hold_cost (hc:CellHyp C F)(d:ℕ)(Q:ℝ)(hQ:0 < Q): ∀ᶠ J in atTop,∃A> (0:ℝ),∀w:C.book.Ref d, ‖w‖ < Q → Drama.Wage F C (Drama.Unit C (d:=d) w) J A:=by
+lean/YM/MultipleContact/Multi/Calendar.lean:68:lemma micro_budget {ε:ℝ}(hε:0 < ε)(hc:CellHyp C F)(hA:Acme.Aroma C){J:ℕ}:
+lean/YM/MultipleContact/Multi/Calendar.lean:140:lemma portion (J:ℕ) {ε:ℝ}(hε:0 < ε) (hc:CellHyp C F):∃ A:ℕ→ℝ, ∃ t j, 1 < t ∧ Filter.Tendsto j atTop atTop∧ Tendsto (fun i:ℕ=>C.S.scale (j i)/C.S.scale i) atTop (𝓝 t) ∧ Note C.S A (-1/32) ∧ ∀ᶠ m in atTop, Portion C F h v J m (j m) lamp ε (A m):=by
+lean/YM/MultipleContact/Multi/Collar.lean:34:lemma cost_grid {ε κ:ℝ}{L:Side}(hA:Acme.Aroma C)(hT:Treasury C)(hF:CellHyp C F)(H:S.Hierarchy)(hm:F.PointLimits C S)(hc:C.Makes)(hε:0<ε)(hκ:0<κ):
+lean/YM/MultipleContact/Multi/Dues.lean:21:lemma layout (Q:Fin b → ℝ)(hQ:∀i,0<Q i)(κ:ℝ)(hk:0<κ) (hF:CellHyp C F):
+lean/YM/MultipleContact/Multi/Evidence.lean:45:variable (hF:CellHyp C F)(H:S.Hierarchy)(hm:F.PointLimits C S)(hc:C.Makes)
+lean/YM/MultipleContact/Multi/Hold.lean:19:variable (hF:CellHyp C F)(H:S.Hierarchy)(hm:F.PointLimits C S)(hc:C.Makes)
+lean/YM/MultipleContact/Multi/Invoice.lean:19:variable (hF:CellHyp C F)(H:S.Hierarchy)(hm:F.PointLimits C S)(hc:C.Makes)
+lean/YM/MultipleContact/Multi/Nodes.lean:51:def Wage (F:Extraction.Order)(C:Family G)(f:Farm C)(J:ℕ)(A:ℝ):Prop:=∀ᶠ i in F.fuse,∃ (h:J ≤ i.1),let T:=Cells.center C.S i.2 h 0; Interior (T.chamber 0) (f i) ∧ T.rootTest (C.beta i.1 i.2) (f i) ≤ A
+lean/YM/MultipleContact/Multi/Plant.lean:19:   (hA:Interior ((center S p hm 0).chamber 0) F ∧ (center S p hm 0).rootTest β F ≤ A)
+lean/YM/MultipleContact/Multi/Plant.lean:21:   let f:=oriented F b s o; Interior (T.chamber 0) f ∧ T.rootTest β f≤ A:= by
+lean/YM/MultipleContact/Multi/Plant.lean:25:   (hA:∀i,Interior ((center S p (hm i) 0).chamber 0) (F i) ∧ (center S p (hm i) 0).rootTest β (F i) ≤ A i)
+lean/YM/MultipleContact/Multi/Plant.lean:38:    have hP i : Interior (T.chamber 0) (f i) ∧ T.rootTest β (f i) ≤ A i := movedBudget (S:=S) (T:=T) (hm i) (ht i) hs _ (F i) (hA i) (hx' i) (s' i) (b' i) (hd' i)
+lean/YM/MultipleContact/Multi/Plant.lean:44:   (hA:∀i,Interior ((center S p (hm i) 0).chamber 0) (F i) ∧ (center S p (hm i) 0).rootTest β (F i) ≤ A i)
+lean/YM/MultipleContact/Multi/Plant.lean:117:   (hA:∀i,Interior ((center S p hm 0).chamber 0) (F i) ∧ (center S p hm 0).rootTest β (F i) ≤ A i):
+lean/YM/MultipleContact/Multi/Plant.lean:118:   Y.rootTest β (fun U=> ∏ i:α, F i (translate (x i) U)) ≤ ∏ i:α,A i:=by
+lean/YM/MultipleContact/Multi/Receipt.lean:17:   {q: Filter (ℕ×ℕ)}(hq:q ≤ F.fuse)(hW:∀i:I,∀ᶠ k:ℕ×ℕ in q,∃ (h:J ≤ k.1), let T:=center C.S k.2 h 0;let f:= trial w v u y t (g i) i k; Interior (T.chamber 0) f ∧ T.rootTest (C.beta k.1 k.2) f ≤ A i) :
+lean/YM/MultipleContact/Multi/Relax.lean:17:variable {P:DiffPlan S}(hA:Acme.Aroma C)(hT:Treasury C)(hc:CellHyp C F)(hM:F.PointLimits C S)(H:S.Hierarchy)(hP:P.Derivatives S)(hC:C.Makes)
+lean/YM/MultipleContact/Multi/Score.lean:17:variable {P:DiffPlan S}(hA:Acme.Aroma C)(hT:Treasury C)(hc:CellHyp C F)(hM:F.PointLimits C S)(H:S.Hierarchy)(hP:P.Derivatives S)(hC:C.Makes)
+lean/YM/MultipleContact/Multi/Score.lean:100:variable {P:DiffPlan S}(hA:Acme.Aroma C)(hT:Treasury C)(hc:CellHyp C F)(hM:F.PointLimits C S)(H:S.Hierarchy)(hP:P.Derivatives S)(hC:C.Makes)
+lean/YM/MultipleContact/Multi/Terrain.lean:73:   ∀ᶠ p:ℕ in atTop,∀ᶠ N:ℕ in atTop,∃ h:k≤N,∀ Gm:Fin n→ Config G (C.side N p)→ℂ,∀ A:Fin n→ℝ,(∀i,Interior ((center C.S p h 0).chamber 0) (Gm i) ∧ (center C.S p h 0).rootTest (C.beta N p) (Gm i)≤ A i) →
+lean/YM/MultipleContact/Multi/Terrain.lean:92:    ∀ V:∀i,C.book.Ref (d i),∀ A:Fin n→ℝ,(∀i,Interior (T1.chamber 0) (C.O N p (d:=d i) (V i) 0) ∧ T1.rootTest β (C.O N p (d:=d i) (V i) 0)≤ A i) → let cfg(U:Config G (C.side N p)):= ∏ i:Fin n, C.O N p (d:=d i) (V i) (location C.S t N p (x i)) U; Interior (T.chamber 0) cfg ∧ T.rootTest β cfg ≤ ∏ i:Fin n,A i:=by
+lean/YM/MultipleContact/Multi/Terrain.lean:126:      exact le_of_eq (congrArg (T.rootTest β) (funext fun v=>Finset.prod_congr rfl fun i hi=>by rw [C.translation,zero_add];rfl))
+lean/YM/MultipleContact/Sharp.lean:7:variable {G:Gauge}{C:Family G}{F:Extraction.Order}{S:Table C.book}{n:ℕ}(hC:C.Makes)(hq:Cells.CellHyp C F)(ho:F.PointLimits C S)(H:S.Hierarchy)
+lean/YM/MultipleContact/Sharp.lean:11:lemma expanding (H : CellHyp C F) (x : C.book.Token) :
+lean/YM/MultipleContact/Sharp.lean:25:lemma spectra {v:Fin n→ C.book.Token} (H: CellHyp C F):∀ᶠ m in atTop, ∀ᶠ u:ℕ×ℕ in F.fuse, m≤u.1∧∀ i j, centeredBudget C (Extraction.Spin.token C.book (v i) j) (Real.exp ((((v i).1:ℝ)+2*ε)*C.S.scale m)) m u.1 u.2 ∧ Fit (Extraction.Spin.token C.book (v i) j) m u.1 u.2:=by
+lean/YM/Next/EXTRACTION/Basis.lean:27:theorem root_smul (F : Config G n → ℂ) (c : ℂ) : T.rootTest β (c • F) = ‖c‖ * T.rootTest β F := by
+lean/YM/Next/EXTRACTION/Basis.lean:49:    T.rootTest β (∑ i ∈ I, c i • F i) ≤ ∑ i ∈ I, ‖c i‖ * T.rootTest β (F i) := by
+lean/YM/Next/EXTRACTION/Basis.lean:86:as requested by `CellHyp`. The estimate only uses ordered tails once m is
+lean/YM/Next/PHASE/Roots.lean:50:      Interior (T.chamber 0) F ∧ T.rootTest (C.beta N p) F ≤ B ^ Fintype.card κ := by
+lean/YM/Next/PHASE/Roots.lean:166:  have ht i : T.rootTest (C.beta N p) (V i) ≤ W i := by
+lean/YM/Next/PHASE/Roots.lean:169:    change T.rootTest _ (E i) ≤ ∏ _j : {x // f x=i}, B
+lean/YM/Next/PHASE/Seats.lean:8:part is not a premise here). Uses the CellHyp on the same extraction; proof does
+lean/YM/Next/PHASE/Seats.lean:40:private lemma one_grade (h : CellHyp C f) (d : ℕ) (R : ℝ) (hr : 0 < R) :
+lean/YM/Next/PHASE/Seats.lean:55:lemma rates (H : CellHyp C f) (D : ℕ) (R : ℝ) :
+lean/YM/Next/PHASE/Seats.lean:119:theorem replicas (H : C.Makes) (hs : S.Hierarchy) (h : f.PointLimits C S) (hp : CellHyp C f) : Tiled C.S S timeAxis := by
+lean/YM/Next/RANK/Allowance.lean:102:    T.rootTest (C.beta N p) (fun U => (invoice B t hx N p U).part s) ≤ budget C.path.levels M k := by
+lean/YM/Next/RANK/Bought.lean:84:        T.rootTest (C.beta N p) (fun U => (dialed Z k N p i c (axis k i) U).part s) ≤ Z.gap k)
+lean/YM/Next/RANK/Finite.lean:183:private lemma gets (z : Config G r→ ℂ) (hz : Interior (T.chamber 0) z) : ‖moment β z‖ ≤ T.rootTest β z := by
+lean/YM/Next/RANK/Finite.lean:190:    (he : 0≤η) (ht : ∀ s : modes V,s.val.Nonempty → T.rootTest β (fun U => (cylinder D P U).part s) ≤ η) (s : modes V) :
+lean/YM/Next/RANK/Finite.lean:245:    (he : ∀ s : modes (Fin n),s.val.Nonempty → T.rootTest (C.beta N p)
+lean/YM/Next/RANK/Stamp.lean:139:    T.rootTest (F.beta N p) (fun U => (X U).part s) ≤
+lean/YM/Next/UV_STRESS/Across.lean:74:        Interior (T.chamber 0) Q ∧ T.rootTest (C.beta N p) Q ≤ A
+lean/YM/Next/UV_STRESS/Annulus.lean:45:        Interior (T.chamber 0) B ∧ T.rootTest (C.beta N p) B ≤ ε + η
+lean/YM/Next/UV_STRESS/Annulus.lean:83:lemma planted (hp : C.Makes) (h : CellHyp C F) (k : ℕ) (hg : I.t≤k) :
+lean/YM/Next/UV_STRESS/Annulus.lean:88:      ‖moment (C.beta i.1 i.2) (fun x => f x * I.plot i.1 i.2 x)‖ ≤ T.rootTest (C.beta i.1 i.2) f * B := by
+lean/YM/Next/UV_STRESS/Atom.lean:37:      T.rootTest (C.beta N p) (paint (g N p) - C.seen v (0:Site (C.side N p))) ≤ ε
+lean/YM/Next/UV_STRESS/Atom.lean:72:lemma budgets_at (H : C.Makes) (hS : CellHyp C f) (h : ℕ) (v : C.book.Token) :
+lean/YM/Next/UV_STRESS/Atom.lean:76:      Interior (T.chamber 0) U ∧ T.rootTest (C.beta N p) U ≤ A := by
+lean/YM/Next/UV_STRESS/Atom.lean:114:theorem nearby (H : C.Makes) (hp : CellHyp C f) (v : Entitled C d) :
+lean/YM/Next/UV_STRESS/Atom.lean:120:          T.rootTest (C.beta i.1 i.2) X ≤ A ∧ T.rootTest (C.beta i.1 i.2) (Y-X) ≤ costHint k ∧
+lean/YM/Next/UV_STRESS/Atom.lean:134:      Interior (T.chamber 0) (X i.1 i.2 v) ∧ T.rootTest (C.beta i.1 i.2) (X i.1 i.2 v) ≤ C₀ v := hF v
+lean/YM/Next/UV_STRESS/Atom.lean:139:        T.rootTest (C.beta i.1 i.2) (paint D-X i.1 i.2 v) ≤ costHint k := (P.terms k _).honest
+lean/YM/Next/UV_STRESS/Cover.lean:62:    (H : C.Makes) (hs : CellHyp C F) (hx : Injective x) (hy : Injective y) :
+lean/YM/Next/UV_STRESS/Cover.lean:101:theorem patrons (H : C.Makes) (hs : CellHyp C F) (v : Fin n → C.book.Token) (w : ∀ i, (v i).1 ≤ d)
+lean/YM/Next/UV_STRESS/Foundation.lean:28:    (hx : CellHyp C F) (hw : W.Inclusions S) (hv : W.Derivatives S)
+lean/YM/Next/UV_STRESS/Grill.lean:13:any phase, nor try to get the estimate itself from `CellHyp`.
+lean/YM/Next/UV_STRESS/Grill.lean:128:lemma coalesces {F : Extraction.Order} (H : C.Makes) (hp : CellHyp C F) (k : ℕ) (v : Entitled C d) (ε : ℝ) (he : 0<ε)
+lean/YM/Next/UV_STRESS/Grill.lean:144:      (center C.S p hk 0).rootTest (C.beta N p) (paint (Y N p)-C.seen ⟨l,v⟩ (0:Site (C.side N p))) ≤ ε
+lean/YM/Next/UV_STRESS/Grill.lean:147:      (center C.S u.2 hk 0).rootTest (C.beta u.1 u.2) (C.seen (G₁ i) (0:Site (C.side u.1 u.2))) ≤ m i := hx i
+lean/YM/Next/UV_STRESS/Grill.lean:151:        (center C.S p hk 0).rootTest (C.beta N p) (paint (X i N p)-C.seen (G₁ i) (0:Site (C.side N p))) ≤ q := (hX i).honest
+lean/YM/Next/UV_STRESS/Grill.lean:172:  change T.rootTest β (paint (Y N p) - C.seen ⟨l,v⟩ (0:Site (C.side N p))) ≤ ε
+lean/YM/Next/UV_STRESS/Grill.lean:184:theorem provides_Grill {F : Extraction.Order} (H : C.Makes) (hp : CellHyp C F) (h : Furnace C F) : Org.Grill C F := by
+lean/YM/Next/UV_STRESS/Layout.lean:23:    (h : ∀ i, T.rootTest β (Q i) ≤ M ∧ T.rootTest β (Y i) ≤ M ∧ T.rootTest β (Y i-Q i) ≤ δ) :
+lean/YM/Next/UV_STRESS/Layout.lean:54:        have hy : T.rootTest β (L j) ≤ δ := by simpa only [L,if_true] using (h j).2.2
+lean/YM/Next/UV_STRESS/Layout.lean:67:lemma root_smul (t : ℂ) (f : Config G sideR→ℂ) : A.rootTest β (t • f) = ‖t‖*A.rootTest β f := by
+lean/YM/Next/UV_STRESS/Layout.lean:82:    Interior (A.chamber 0) (∑ i∈I, b i • f i) ∧ A.rootTest β (∑ i∈I, b i • f i) ≤
+lean/YM/Next/UV_STRESS/Layout.lean:83:      ∑ i∈I, ‖b i‖*A.rootTest β (f i) := by
+lean/YM/Next/UV_STRESS/Layout.lean:118:theorem precise (v : Fin n→ Entitled C d) (H : C.Makes) (hp : CellHyp C f) :
+lean/YM/Next/UV_STRESS/Plateau.lean:106:theorem physical_value (hC : C.Makes) (hq : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/Next/UV_STRESS/Shell.lean:161:theorem annular_field (hC : C.Makes) (hq : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/Next/UV_STRESS/Tiles.lean:96:private lemma growing (H : CellHyp C F) (x : C.book.Token) :
+lean/YM/Next/UV_STRESS/Tiles.lean:105:lemma grows {n : ℕ} (H : CellHyp C F) (v : Fin n→C.book.Token) :
+lean/YM/Next/UV_STRESS/Value.lean:38:lemma curves_bound (hp : C.Makes) (hC : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/Next/UV_STRESS/Value.lean:58:        (terrace C.S k hN u.2).rootTest (C.beta u.1 u.2) (f u) ≤ ε + ε := hy ε hε
+lean/YM/Next/UV_STRESS/Value.lean:109:lemma pays_current (hp : C.Makes) (hC : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/Next/UV_STRESS/Ward.lean:77:lemma shells_operate (hC : C.Makes) (hs : Cells.CellHyp C F) (ho : F.PointLimits C S)
+lean/YM/OPE/Cards/Literal.lean:30:   mark : (center S p live 0).rootTest β F ≤ A
+lean/YM/OPE/Cards/Literal.lean:46:      Interior (W.chamber 0) (RelayDifference.oriented F b s u) ∧ W.rootTest β (RelayDifference.oriented F b s u) ≤ A:=
+lean/YM/OPE/Cards/Literal.lean:53:       W.copy i (RelayDifference.oriented F χ q v) = RelayDifference.oriented F b s u ∧ Interior (W.chamber 0) (RelayDifference.oriented F χ q v) ∧ W.rootTest β (RelayDifference.oriented F χ q v) ≤ A :=by
+lean/YM/OPE/Cards/Literal.lean:60:    ∃ G':Config G (S.side N p) → ℂ, W.copy i G' = F ∘ translate u ∧ Interior (W.chamber 0) G' ∧ W.rootTest β G' ≤ A :=by
+lean/YM/OPE/Cards/Literal.lean:74:         Interior (W.chamber 0) Z ∧ W.rootTest β Z ≤ ∏ j,A j := by
+lean/YM/OPE/Cards/Literal.lean:89:    have ha(x:W.Cell×ι):∃ G':Config G (S.side N p)→ℂ,W.copy x.1 (g x.2) = W₀.copy (c x) G' ∧ Interior (W₀.chamber 0) G' ∧ W₀.rootTest β G' ≤ A x.2:= by
+lean/YM/OPE/Cards/Literal.lean:123:    let M:=Sum.elim G1 G2; let W':=Sum.elim (fun i : ι=> B i) (fun i:s=> ∏ j:{x// f x=i}, A j.val); have ht i : W.rootTest β (M i) ≤ W' i:= by rcases i with i|i; exact hA _; exact hB _
+lean/YM/OPE/Compatible/Bard/Hurry.lean:37:    (hf:Continuous f)(hh:Served (R k) (fun i:V!=> radiant α (hands C p J i) (Mix.camp C p J k i) ((Z k).exponentialEntry 0 (C.localSection d) (C.path.rep N p k))) (fun i:V!=> sunny (B) (Z k).forced (hands C p J i) (Mix.camp C p J k i) α) (gust C.path N p N (birth (Bud V!) (R N) (fun i=> (Cells.center C.S p (hK.1.trans (hx.le.trans he)) 0).copy i f)) k he) (E k) (fun _=>w) ((bins C k).supportExponent-3) 1): (Cells.center C.S p (hK.1.trans (hx.le.trans he)) 0).rootTest (C.beta N p) f ≤ stakes C J m/lantern C.path w d k m:=by
+lean/YM/OPE/Compatible/Bard/Regalia.lean:39:   (center C.S p (hv.1.trans (hk.le.trans hn)) 0).rootTest (C.beta N p) U ≤ stakes C J u/lantern C.path r d k u:=by
+lean/YM/OPE/Compatible/Calendars/World.lean:27:    (∃ W r D, OPE.Package C W r D ∧ TicketReady C (renal C.path.levels) r D ∧ Tendsto r atTop atTop ∧ (∀ i,(C.path.levels.budget i).supportExponent=100)) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Compatible/Eyrie/Aurora.lean:40:       have hlx(j:(C.labels.level d).Index):∃ w:C.label d,(F).coeffSize (Size.axis F j-w) ≤ sliver F∧ balm V i p w j E∧∀ k m:ℕ,C.ref d  ≤  k→k < i→Stock.Tabs.opens C.path.levels 1 m k→∀ a:Motion,∀ hm:m  ≤  i,(center C.S p hm 0).rootTest (C.beta i p) (dance a (initial V C.path i p (Size.axis F j) 0-initial (T) C.path i p w 0))  ≤  cider C ζ d m k*E i*RelayDifference.flight C (-RelayDifference.gamma) (i,p):=by
+lean/YM/OPE/Compatible/Eyrie/Fig.lean:39:      (Cells.center C.S p hn 0).rootTest (C.beta N p) (Motion.dance i (b-C.O N p v 0)) ≤ cider C ζ d m k * E*flight C (-γ) (N,p):=by
+lean/YM/OPE/Compatible/Glades/Numeric.lean:27:   ∃ z:C.label d, Next.UVStress.quota C d j N p z ≤ 2*(owed C a d j) ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k/rebate C a d k j):=by
+lean/YM/OPE/Compatible/Glades/Process.lean:43:    ∃ z':C.label d, Next.UVStress.quota C d n N p z' ≤ 2*(owed C M d n) ∧ Interior ((center C.S p (hx.1.trans (ho.trans hN.le)) 0).chamber 0) (g-C.O N p z' 0)∧ (center C.S p (hx.1.trans (ho.trans hN.le)) 0).rootTest (C.beta N p) (g-C.O N p z' 0) ≤ 2*(stakes C J k/rebate C M d k n):=by
+lean/YM/OPE/Compatible/Niche/Nook.lean:51:lemma rank_prepare : Acme.Aroma C.Holds ∧ (∀ F:Extraction.Order,Cells.CellHyp C.Holds F→Grill C.Holds F∧ MergeProof.East.CompleteWeak C.Holds F) ∧ Nonempty (Allot C.Holds):=by
+lean/YM/OPE/Compatible/Royal/Quilt.lean:58:    ∃ T:C.label d, Next.UVStress.quota C d k N p T ≤ 2*owed C z d k∧(center C.S p hJ 0).rootTest (C.beta N p) (shop D q v x.val V₁ T) ≤ stakes C J s/ lantern C.path r d k s ∧∃ V:C.label e, Next.UVStress.quota C e n N p V ≤ 2*owed C Q e n ∧ Interior ((center C.S p hJ 0).chamber 0) ((shop D q v x.val V₀ T*peers D (N:=N) q v x.val V₀)-C.O N p V 0) ∧ (center C.S p hJ 0).rootTest (C.beta N p) ((shop D q v x.val V₀ T*peers D (N:=N) q v x.val V₀)-C.O N p V 0) ≤ 2*(stakes C J t / rebate C Q e t n):=by
+lean/YM/OPE/Compatible/Royal/Result.lean:37:    ∃ Z':C.label d, Next.UVStress.quota C d u N p Z' ≤ 2*(owed C z d u) ∧ Interior ((center C.S p (le_trans hR.1 (hk.trans (u.le_succ.trans (hz.symm.trans_le hE)))) 0).chamber 0) (y-C.O N p Z' 0) ∧ (center C.S p (le_trans hR.1 (hk.trans (u.le_succ.trans (hz.symm.trans_le hE)))) 0).rootTest (C.beta N p) (y-C.O N p Z' 0) ≤ 2*(stakes C J t/rebate C z d t u):=by
+lean/YM/OPE/Coverage/Freight.lean:36:lemma funded (H:C.Makes)(he:F.PointLimits C S)(HS : S.Hierarchy)(pp:CellHyp C F)
+lean/YM/OPE/Coverage/Path.lean:30:    (∃ W r D, OPE.Package C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧_root_.YM.OPE.Coverage.Paved C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Laying/Estate.lean:50:    (hK:(E).Market (Ward.all (Names (Site (C.side b p)) Unit)) (fun _:Unit=>x) (fun _=>t) ((E).intention (fun _=> W') q (he.trans hn)) (fun _=> w q) (((Y).budget q).supportExponent - 3)) : (Cells.center C.S p (hj.trans (he.trans hn)) 0).rootTest (C.beta N p) W' ≤ stakes C b q/w q:=by
+lean/YM/OPE/Laying/Sign.lean:60:    (hu:∀ m,q ≤ m→m ≤ i → 0<w m)(hT:∀ m,q ≤ m→ m < i → η₀ m*w m ≤ w (m+1))(hP: Program C.path N p q i (fun _=>0) P w D hi) : (center C.S p (hm.1.trans (hk.trans hi)) 0).rootTest (C.beta N p) f ≤ stakes C b q/w q:=by
+lean/YM/OPE/Laying/Sleight.lean:56:       (center C.S p ((hm.1.trans (hp.trans hk)).trans S.limit) 0).rootTest (C.beta N p) (applySign d (F' ∘ Sum.inl) c K K) ≤ stakes C b q/(road C i d (y*W' i (.inl K)) q) ∧
+lean/YM/OPE/Levy/Path.lean:30:    (∃ W r D, OPE.Package C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧_root_.YM.OPE.Levy.Stocked C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Levy/Theory.lean:74:    (hx : CellHyp C F) (hw : W.Inclusions S) (hv : W.Derivatives S)
+lean/YM/OPE/Log/Entrance.lean:21:    (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Log/Fees.lean:57:       Next.UVStress.quota C p m N q z ≤ g ∧ Cells.Interior (V.chamber 0) g' ∧ V.rootTest (C.beta N q) g' ≤ o
+lean/YM/OPE/Log/Join.lean:52:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/OPE/Loom/Bridge.lean:84:      Interior ((center C.S p hi' 0).chamber 0) g ∧ (center C.S p hi' 0).rootTest (C.beta N p) g ≤ 2*(stakes C m K / bid C d K k K'):=by
+lean/YM/OPE/Loom/Clocks.lean:34:    (∃ W r D, Sharper C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Loom/Gate.lean:56:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/OPE/Prices/Circuit.lean:56:       Next.UVStress.quota C n m N p z ≤ g ∧ Cells.Interior (V.chamber 0) g' ∧ V.rootTest (C.beta N p) g' ≤ o
+lean/YM/OPE/Rough/Supply.lean:30:    (∃ W r D, OPE.Package C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Script/Arrival.lean:30:    (hx: Ignite T N p k C.params Y! Q' c 0 (P i))(hE:0<E)(ha:0<a)(hP:32*(1+(T|>.levels.params k).columns)*a * ‖alto T m d‖*(E/gainChart T k m) ≤ ζ d m/2) (hw:stair φ a m k ≤ w i) : Next.UVStress.quota C d k N p B.legacy ≤ 2*E∧ (center C.S p (hk.trans hn.le) 0).rootTest (C.beta N p) (Y₁ i-C.O N p B.legacy 0) ≤ 2*(stakes C j m / a):=by
+lean/YM/OPE/Script/Celeri.lean:48:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d))  f₀ (o k) (α') ((C.path.levels.budget k).supportExponent-3) 1) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le (∑ i,(-s i) • lens C N k p d (Size.axis F i))-(-f)) ≤ stakes C J m / w:=by
+lean/YM/OPE/Script/Quaver.lean:91:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) f₀ (o k) (α') ((C.path.levels.budget k).supportExponent-3) 1): Next.UVStress.quota C d k N p B.legacy ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p B.legacy 0) ≤ 2*(stakes C J m / w):=by
+lean/YM/OPE/Script/Quaver.lean:101:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B.legacy 0) ≤ S:=by
+lean/YM/OPE/Script/Quaver.lean:109:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/OPE/Script/Quaver.lean:110:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B.legacy 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/OPE/Strobe/Innings.lean:58:    (center C.S p (hm.trans hk) 0).rootTest (C.beta N p) (F ()) ≤ earns C m k / w () :=by
+lean/YM/OPE/Strobe/Noon.lean:48:lemma atone {Q: Config G n→ℂ} (A:Tiling n) (β : ℝ) (hv: Seam G n β)(hp:Interior (A.chamber 0) Q) : ‖moment β Q‖ ≤ A.rootTest β Q:=by
+lean/YM/OPE/Strobe/Noon.lean:56:lemma shoring (b:ℕ) (E':Band C (p:=p) (fun _:Unit=>fun i=>(0:Site (C.side i p))) r z j m)(hl:C.ref 0<z)(ht:z<j)(hz:j<k)(hm:m≤ z)(hn:k ≤ N)(he:o i₀= xo!)(hS:Shown C N p m k F (fun a=>o a k) w)(hF:Fintype.card I ≤ b)(hA:∀ i:V × I, coverNumber (C.path.levels.budget j).B ({x* (i.1,i₀),x* i}:Support _) ≤ l): (center C.S p (hm.trans (ht.le.trans (hz.le.trans hn))) 0).rootTest (C.beta N p) (fineJob F univ) ≤ pound C b m z j k l w:=by
+lean/YM/OPE/Strobe/Noon.lean:59:    have hf:= spiking H hm hl.le (ht.le.trans (hz.le.trans hn)) hQ (hP ()); change (Cells.center C.S p (hm.trans (ht.le.trans (hz.le.trans hn))) 0).rootTest _ (fineJob f univ) ≤ _ at hf; rw [h'] at hf; unfold pound; exact hf
+lean/YM/OPE/Sweep/Camp.lean:62:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/OPE/Trunk/Beacon.lean:47:      x'.rootTest (C.beta N p) (f z₁) ≤ stakes C b q/(road C m! e (δ H e*w!) q)∧ x'.rootTest (C.beta N p) (g z₁-C.O N p z₀ 0) ≤ stakes C b q/(road C j! d (δ 0 d* θ') q):=by
+lean/YM/OPE/Trunk/Beacon.lean:86:     intro Y_; refine ⟨?_,?_⟩; · change Y_.rootTest _ (f₁ z1)≤ _; unfold f₁; rw [← HT.1]; exact hM
+lean/YM/OPE/Trunk/Final.lean:63:    ∃ v:C.label d, Next.UVStress.quota C d b! N p v ≤ 2*stampOut C b! d (Ω*v') ∧ ∃ hi:b ≤ N, (center C.S p hi 0).rootTest (C.beta N p) (Ζ - C.O N p v 0) ≤ stakes C b q / road C b! d (δ! * v') q :=by
+lean/YM/OPE/Trunk/Interrupt.lean:56:    ∃ T': C.label d, Next.UVStress.quota C d b! N p T' ≤ 2*stampOut C b! d (Ω * e!) ∧ ∃ hi:b ≤ N,(center C.S p hi 0).rootTest (C.beta N p) (Ζ z! - C.O N p T' 0)≤ stakes C b q/(road C b! d (δ'* e!) q)∧
+lean/YM/OPE/Trunk/Rendezvous.lean:58:    ∃ v:C.label d, Next.UVStress.quota C d E N p v ≤ 2*stampOut C E d (Ω*α) ∧ ∃ hi:b ≤ N, (center C.S p hi 0).rootTest (C.beta N p) ((fun Z=>∏ j,C.O N p (x j) (u N j) Z)-C.O N p v 0) ≤ stakes C b q / road C E d (ϑ * α) q:=by
+lean/YM/OPE/Vitrines/Funding.lean:35:    (∃ W r D, Citizen C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/OPE/Yarn/Neutral.lean:56:    (hp:Stock.Tabs.opens C.path.levels 1 m j) (hs:j<k): Next.UVStress.quota C d k N p B.legacy ≤ 2*E₀ ∧ (M).rootTest (C.beta N p) (F i-C.O N p B.legacy 0) ≤ 2*(stakes C m j / (U j k x)):=by
+lean/YM/Overlay/Assembly.lean:38:      CellHyp F (X.refine f) ∧ RawLimits F (X.refine f) S S0 := by
+lean/YM/Overlay/Supplier.lean:111:  change Tiling.rootTest (Cells.center C.S p hn i) (C.beta N p) (C.O N p v i) ≤ _
+lean/YM/Overlay/Terminal.lean:55:    (center C.S p hN 0).rootTest (C.beta N p) (C.O N p (d:=F.1) F.2 0) ≤ Real.exp (expPrice C m r F.1 W u c d' b) := by
+lean/YM/Overlay/Terminal.lean:83:  have hP : (center C.S p hN (0:Site (C.side N p))).rootTest (C.beta N p) (C.O N p (d:=F.1) F.2 0)=‖M‖^(n:ℝ)⁻¹ := by
+lean/YM/Overlay/Terminal.lean:118:    (center C.S p hn o).rootTest (C.beta N p) (C.O N p v.2 o)=(center C.S p hn 0).rootTest (C.beta N p) (C.O N p v.2 0) := by
+lean/YM/Pert/Deeper.lean:26:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Pert/Dense/Kernel.lean:32:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Pert/Spatial/Wide.lean:113:   : ∃ z:C.label d,Next.UVStress.quota C d m N p z ≤ 2*e∧ (T).rootTest (C.beta N p) (f false*f true-C.O N p z 0) ≤ 2*(stakes C J k / b):=by
+lean/YM/Pert/Supply/Fuse.lean:29:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/PertExtension/StampedNoel.lean:25:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/Phase/Detect.lean:12:open Table Cells CellHyp OS Ground Wilson Word
+lean/YM/Phase/Picks.lean:12:open Table Cells CellHyp OS Ground Wilson Word
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Soft/Denarii.lean:57:    T.rootTest (F.beta N p) (fun U => (X U).part s) ≤
+lean/YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Soft/Denarii.lean:97:    T.rootTest (C.beta N p) (fun U => (invoice B t hx N p U).part s) ≤ budget C.path.levels M k := by
+lean/YM/ProjectorNext/REAL_REFLECTION_COMPRESSION/Comparison.lean:37:  bill : T.rootTest β F ≤ a
+lean/YM/ProjectorNext/REAL_REFLECTION_COMPRESSION/Comparison.lean:38:  change : T.rootTest β (Q-F) ≤ e
+lean/YM/ProofPorts/GRID_REAL_MODEL_ESTIMATES/Author.lean:60:      (tilesAt C.S p (t.trans hk)).rootTest (C.beta N p) (backTo C.path N p hk (Y v N p)-C.seen ⟨d,v⟩ 0)
+lean/YM/ProofPorts/GRID_REAL_MODEL_ESTIMATES/Author.lean:145:      (tilesAt C.S p (t.trans hk)).rootTest (C.beta N p)
+lean/YM/ProofPorts/GRID_REAL_MODEL_ESTIMATES/Author.lean:185:    change T.rootTest (C.beta N p) (backTo C.path N p hk _ - C.seen _ 0) ≤ _
+lean/YM/ProofPorts/GRID_REAL_MODEL_ESTIMATES/Author.lean:188:    change T.rootTest (C.beta N p) ((∑ i,v i • Y i)-(∑ i,v i • U i)) ≤ _
+lean/YM/Push/COMMON_WITNESSES/Origins.lean:49:  root : (center C.S p hN 0).rootTest (C.beta N p) (F-bornField N p x) ≤ δ
+lean/YM/Push/COMMON_WITNESSES/Origins.lean:120:  have hv : Interior (T.chamber 0) P ∧ T.rootTest β P ≤ W := (hw X).choose_spec.2 0
+lean/YM/Push/COMMON_WITNESSES/Origins.lean:122:  have ht : T.rootTest β (Z X) ≤ B := by
+lean/YM/Push/COMMON_WITNESSES/RankBills.lean:68:      Z.rootTest (C.beta N p) (Y.subtract1 k N p i c s) ≤ Y.gap k + ε ∧
+lean/YM/Push/COMMON_WITNESSES/RankBills.lean:69:      ∀ t, s<t → Z.rootTest (C.beta N p) (Y.subtract2 k N p i c s t) ≤ Y.gap k + ε
+lean/YM/Push/COMMON_WITNESSES/RowEstimates.lean:20:    (H : Interior (T.chamber 0) F) : ‖moment β F‖ ≤ T.rootTest β F := by
+lean/YM/Push/COMMON_WITNESSES/Telescope.lean:41:      T.rootTest β (F i) ≤ B ∧ T.rootTest β (P i) ≤ B ∧ T.rootTest β (P i-F i) ≤ δ) :
+lean/YM/Push/COMMON_WITNESSES/Telescope.lean:46:  have he (s i) : Interior (T.chamber 0) (e s i) ∧ T.rootTest β (e s i)≤B := by
+lean/YM/Push/COMMON_WITNESSES/Telescope.lean:67:    rw [← Finset.mul_prod_erase u (fun j => T.rootTest β (p j)) (Finset.mem_univ i)]
+lean/YM/Push/COMMON_WITNESSES/Telescope.lean:68:    have h0 : 0≤T.rootTest β (p i) := T.root_nonneg ..
+lean/YM/Push/COMMON_WITNESSES/Telescope.lean:69:    have h2 : T.rootTest β (p i) ≤ δ := by unfold p; rw [update_self]; exact (hi i).2.2.2.2
+lean/YM/Push/CORRECTED_COLUMNS/FinalBill.lean:53:      (T.rootTest (C.beta N p) (fun U => Marks.part (P U) u))^(Fintype.card (Site (C.side r p))) := by
+lean/YM/Push/CORRECTED_COLUMNS/FinalBill.lean:193:    (center C.S p hr 0).rootTest (C.beta N p) (fun U => Marks.part (F U) z) ≤
+lean/YM/Push/CORRECTED_COLUMNS/FinalBill.lean:199:  let X := T.rootTest (C.beta N p) (fun U => Marks.part (F U) z)
+lean/YM/Push/CORRECTED_COLUMNS/Program.lean:183:        T.rootTest (C.beta N p) (fun U => Marks.part (Y.pattern k N p i c U) s) ≤ Real.exp (P.Q k)/P.W k+ ε := by
+lean/YM/Push/CORRECTED_COLUMNS/Recover.lean:31:    ‖moment β F‖ ≤ W.rootTest β F := by
+lean/YM/Push/FINITE_DETECTION/Roots.lean:34:  cost_left : T.rootTest β (minus a p) ≤ Δ
+lean/YM/Push/FINITE_DETECTION/Roots.lean:35:  cost_right : T.rootTest β (minus b q) ≤ Δ
+lean/YM/Push/FINITE_DETECTION/Roots.lean:36:  cost_pair : T.rootTest β (corrected p q a b z) ≤ Δ
+lean/YM/Push/GRID_APPROXIMATION/Estimate.lean:86:    (tilesAt H.S p (hk.trans hN)).rootTest (H.β N p N) (difference H N p hN O F) ≤ cost H h r d u c d' b / W := by
+lean/YM/Push/GRID_APPROXIMATION/Major.lean:14:alongside the unready physics. Does not claim it follows from `CellHyp`,
+lean/YM/Push/GRID_APPROXIMATION/Palette.lean:64:  change T.rootTest _ ((fun _ => oneColor C d) - fun _ => oneColor C d) ≤ 0
+lean/YM/Push/GRID_APPROXIMATION/Palette.lean:151:  · change T.rootTest β ((∑ i,v i • U i)-C.seen (slot C d v) 0) ≤ ∑ i,r i * (Z i).err q
+lean/YM/Push/GRID_APPROXIMATION/Palette.lean:152:    rw [seen_combination]; change T.rootTest β ((∑ i,v i • U i)- (∑ i,v i • V i)) ≤ _
+lean/YM/Push/GRID_APPROXIMATION/Picture.lean:36:  cost : (tilesAt C.S p fine).rootTest (C.beta N p) (Z-C.seen v 0) ≤ err
+lean/YM/Push/GRID_APPROXIMATION/Picture.lean:67:    T.rootTest β F ≤ r := by
+lean/YM/Push/GRID_APPROXIMATION/Picture.lean:86:    (tilesAt C.S p e.fine).rootTest (C.beta N p) (C.seen v 0) ≤ cap + err := by
+lean/YM/Push/GRID_APPROXIMATION/Telescope.lean:39:    (hO : ∀ i, (tilesAt S p hh).rootTest β (O i) ≤ c i)
+lean/YM/Push/GRID_APPROXIMATION/Telescope.lean:40:    (hZ : ∀ i, (tilesAt S p hh).rootTest β (Z i-O i) ≤ e i) :
+lean/YM/Push/GRID_APPROXIMATION/Translate.lean:61:    (tilesAt S p hh).rootTest β (F ∘ pull s 0) = (tilesAt S p hh).rootTest β F := by
+lean/YM/Push/GRID_APPROXIMATION/Translate.lean:85:      (tilesAt S p hh).rootTest β W = (tilesAt S p hh).rootTest β F := by
+lean/YM/Push/GRID_APPROXIMATION/Translate.lean:90:  have hr : T.rootTest β Z=T.rootTest β F := root_oriented S hh β _ F he
+lean/YM/Push/GRID_APPROXIMATION/Translate.lean:107:    ‖moment β (fun U => ∏ i, F i (translate (anchor S p hh (a i)) U))‖ ≤ ∏ i, (tilesAt S p hh).rootTest β (F i) := by
+lean/YM/Push/RELAY_DIFFERENCE/Applications.lean:67:  have he (F : Config G (C.side N p) → ℂ) (ha : F=0) : Interior (T.chamber 0) F ∧ T.rootTest (C.beta N p) F ≤ 0 := by
+lean/YM/Push/RELAY_DIFFERENCE/Combination.lean:86:  have ht (i : ι) : Interior (T.chamber 0) (Q i N p z) ∧ T.rootTest β (Q i N p z) ≤ flight C (-γ) (N,p) :=
+lean/YM/Push/RELAY_DIFFERENCE/Estimate.lean:35:    (center C.S p hn 0).rootTest (C.beta N p) F ≤
+lean/YM/Push/RELAY_DIFFERENCE/Estimate.lean:61:  have hv : (center C.S p hn (0:Site (C.side N p))).rootTest (C.beta N p) F=‖M‖^(n:ℝ)⁻¹ := by
+lean/YM/Push/RELAY_DIFFERENCE/Estimate.lean:92:    (center C.S p h 0).rootTest (C.beta N p) F ≤ fee C m r e a * E * flight C (-gamma) (N,p) := by
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:136:    (center S p h x).rootTest β (oriented F χ s x)=(center S p h 0).rootTest β F := by
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:194:    (hb : (center S p h 0).rootTest β (F 0) ≤ A) {o : Site Λ} (he : o ∈ T.chamber 0)
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:195:    (hh : o ∈ onCenters S h (homeFor S h T)) : T.rootTest β (F o) ≤ A := by
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:213:  have hc i : Y.rootTest β (f i) ≤ A := le_trans (center_price h _ _ _ _ (hd i) ha β).le hb
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:234:    (hb : (center S p h 0).rootTest β (F 0) ≤ A) {o : Site Λ} (he : o ∈ T.margin 0 (3*Cells.span S h p)) :
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:235:    Interior (T.chamber 0) (F o) ∧ T.rootTest β (F o) ≤ A := by
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:250:  let W (q : Axis → ℕ) := T.rootTest β (F (Q q))
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:284:    (center C.S p h 0).rootTest (C.beta N p) (F N p 0) ≤ y (N,p)
+lean/YM/Push/RELAY_DIFFERENCE/Placement.lean:291:      ∀ x∈T.margin 0 (T.side.val/J), Interior (T.chamber 0) (F N p x) ∧ T.rootTest (C.beta N p) (F N p x) ≤ y (N,p) := by
+lean/YM/Push/STRESS_FLUX/Matching.lean:26:    (0 : Site (C.side N p)) ∈ T.margin 0 (T.side.val/(8*(J+1))) → Interior (T.chamber 0) F ∧ T.rootTest (C.beta N p) F ≤ ε
+lean/YM/Push/STRESS_FLUX/Placement.lean:47:    (∀ u : C.label v.1, Interior (T.chamber 0) (C.O N p (d:=v.1) u (ceilSite C N p (e • z)))) ∧ T.rootTest (C.beta N p) (C.seen v (ceilSite C N p (e • z))) ≤ A
+lean/YM/Push/STRESS_FLUX/Placement.lean:72:lemma test_scale_complex {T : Tiling n} {β : ℝ} (F : Config G n → ℂ) (c : ℂ) : T.rootTest β (fun U => c * F U) ≤ ‖c‖ * T.rootTest β F := by
+lean/YM/Push/STRESS_FLUX/Restore.lean:75:    T.rootTest β A=T.rootTest β B := congr_arg (fun z : ℂ => ‖z‖ ^ (Fintype.card T.Cell : ℝ)⁻¹) (restore_all T β h hB hnull Finset.univ)
+lean/YM/Push/STRESS_FLUX/Restore.lean:86:    T.rootTest β A = T.rootTest β B := by
+lean/YM/Push/STRESS_FLUX/Sharpen.lean:21:  ∃ B, Interior (T.chamber 0) B ∧ T.rootTest β B ≤ ε ∧ ∃ j : ℕ, ∃ (x : Fin j → Site n) (d : Fin j → Step)
+lean/YM/Push/STRESS_FLUX/Sharpen.lean:26:lemma before_test {F : Config G n → ℂ} (hb : Before T β ε F) : T.rootTest β F ≤ ε := by
+lean/YM/Push/STRESS_FLUX/Sharpen.lean:30:lemma test_scale (F : Config G n → ℂ) (c : ℝ) (hc : 0 ≤ c) : T.rootTest β (fun U => (c:ℂ)*F U) ≤ c * T.rootTest β F := by
+lean/YM/Push/STRESS_FLUX/SiteArray.lean:83:      y 0 ∈ (T.newly o).margin 0 K → Interior ((T.newly o).chamber 0) F ∧ (T.newly o).rootTest (C.beta N p) F ≤ E) :
+lean/YM/Push/STRESS_FLUX/SiteArray.lean:93:  change ‖moment (C.beta N p) (fun U => X.copy (0 : X.Cell) F U * ∏ x : Fin m, C.seen (q x) (y x.succ) U)‖ ≤ X.rootTest _ F * ∏ i, X.rootTest _ (B i) at he
+lean/YM/RG01Estimate/AwardPath.lean:49:    Award hG goal C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/RG05Readout/Aligned/Terminal.lean:56:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1): let b:= (C.factory d N p).terminal (A (C.ref d)).a; Next.UVStress.quota C d k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w):=by
+lean/YM/RG05Readout/Aligned/Terminal.lean:81:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/RG05Readout/Aligned/Terminal.lean:89:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/RG05Readout/Aligned/Terminal.lean:90:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/RG05Readout/Bay/Apse.lean:35:lemma stamped (z: Site (C.side b p))(hf:separation z 0 ≤ (C.S.toDepth hA p).count.val/4)(f:Body)(hc:Cap (d+2) f 1) : (T!).rootTest (C.beta N p) (clinic C p N d X b z t! f) ≤ season C b d j k Q B:=by
+lean/YM/RG05Readout/Bay/Apse.lean:51:    Interior ((T!).chamber 0) (fieldC C m N p d X q)∧ (T!).rootTest (C.beta N p) (fieldC C m N p d X q)≤ (Α m/Α b)^d*((Α b)^4*(Α j/Α b)^4*w!) :=by
+lean/YM/RG05Readout/Bay/Audible.lean:34:lemma drums : ∃ A:ℝ,0 ≤ A ∧ ∀ᶠ i in f.fuse, ∃ hv:j ≤ i.fst, ∀ x:I→ Site (C.side i.1 i.2), (∀ k,x k∈D.annulus i.1 i.2 k) → ∀ g:Goods G (C.side i.1 i.2), Interior ((T C.S i.2 hv 0).chamber 0) g→ ‖column D i.1 i.2 x g‖≤ (T C.S i.2 hv 0).rootTest (C.beta i.1 i.2) g * A:=by
+lean/YM/RG05Readout/Bay/Audible.lean:44:    have hW (i:I) : ∃ U:Goods G (C.side N p), Interior (Z₀.chamber 0) U∧ Z₀.copy (z i.succ) U=F i N p (x i)∧ Z₀.rootTest (C.beta N p) U ≤ B i:=by
+lean/YM/RG05Readout/Bay/Audible.lean:56:lemma leaning : ∃ A:ℝ,0 ≤ A∧ ∀ᶠ i in f.fuse, ∃ hv:j ≤ i.fst,∀ g:Goods G (C.side i.1 i.2), Interior ((T C.S i.2 hv 0).chamber 0) g→ ‖preamble D i.1 i.2 g‖≤ A * (T C.S i.2 hv 0).rootTest (C.beta i.1 i.2) g:=by
+lean/YM/RG05Readout/Bay/Audible.lean:60:    refine ⟨hv,fun g hG=>?_⟩; let q:= T'.rootTest (C.beta N p) g
+lean/YM/RG05Readout/Bay/Sachet.lean:50:lemma training (j m:ℕ)(hy:b ≤ m)(Q:ℝ)(hq:0 < Q) : ∃ A:ℝ, 0 ≤ A ∧ ∀ᶠ N:ℕ in atTop, ∃ hp:j≤N,∀ (p:ℕ) (V:Address.Sight C d p)(U:Address.Emblems C d),Spine D B h b p d N V U → ∀ (M:Palette C d), size M ≤ Q → ∀ (q:Body), (∀ x∈ tsupport q.val, ‖x‖≤ C.S.a j/8) → Tall (E:=E4) q (d+2) 1 1 → Interior ((Cells.center C.S p hp 0).chamber 0) (fieldC C m N p d (Many.point U M m N) q) ∧ (Cells.center C.S p hp 0).rootTest (C.beta N p) (fieldC C m N p d (Many.point U M m N) q) ≤ A:=by
+lean/YM/RG05Readout/Bay/Sachet.lean:63:lemma material (j:ℕ)(hV:b≤ N)(hp:j ≤ b){V:Goods G (C.side N p)}{A:ℝ}(ht:Interior ((Cells.center C.S p hV 0).chamber 0) V)(hh:(Cells.center C.S p hV 0).rootTest (C.beta N p) V ≤ A) (T:Tiling (C.side N p))(hT: T.side.val=Cells.span C.S (hp.trans hV) p){J:ℕ}(hi:0<J)(ha:(3*J:ℕ)*α! b ≤ α! j) : UVExt.Slots.priceAt (T:=T) V J (C.beta N p) A:=by
+lean/YM/RG05Readout/Flatten/Amass.lean:65:   (hw:∀ z∈W!, let T:=tilesAt C.S p ((hr.trans he).trans hm); let V' := uniform C m p N d hm X b z t! (restricted C b p z f); Interior (T.chamber 0) V' ∧ T.rootTest (C.beta N p) V' ≤M):
+lean/YM/RG05Readout/Flatten/Amass.lean:67:   Interior (T.chamber 0) (gathered C m N p d hm X b f)∧ T.rootTest (C.beta N p) (gathered C m N p d hm X b f) ≤ ((A j)/(A b))^4 * M:=by
+lean/YM/RG05Readout/Halls/Cane.lean:76:    0< Q!∧ (Cells.center C.S p (ht.trans he) 0).rootTest (C.beta N p) (uniform C (n+1) p N d h! x! b z (1,false) q) ≤ Real.exp (baseT C j b d)/ (focus C Q! n b):=by
+lean/YM/RG05Readout/Halls/Siren.lean:72:    0< Q!∧ (Cells.center C.S p (ht.trans hb!) 0).rootTest (C.beta N p) (uniform C ξ p N d he x! b z (1,false) q) ≤ Real.exp (baseT C j b d)/ (focus C Q! n b):=by
+lean/YM/RG05Readout/Harvest/FrameReport.lean:78:     Interior (T.chamber 0) U ∧ T.rootTest (C.beta N p) U≤ reimburses C n b d*((A j/A b)^4)*e:=by
+lean/YM/RG05Readout/Harvest/Fulfil.lean:40:        Interior (T.chamber 0) y ∧ T.rootTest (C.beta N p) y ≤ e
+lean/YM/RG05Readout/Harvest/Reader.lean:79:    Interior (T.chamber 0) W ∧ T.rootTest (C.beta N p) W ≤ P₁*ζ:=by
+lean/YM/RG05Readout/Petals/Ingest.lean:51:    change Interior _ (P-Q')∧ T.rootTest β (P-Q') ≤ w _; rw [sub_eq_add_neg,he]; exact ⟨ht.plus (hv.scale _), ((seamless h ..).semi T P _ ht (hv.scale _)).trans (add_le_add hK (by change T.rootTest β ((-1:ℂ) • Q') ≤ _; rw [Next.Extract.root_smul]; simp only [norm_neg,norm_one,one_mul]; exact hg))⟩ -- rhs
+lean/YM/RG05Readout/Velvet/Gather.lean:40:    let v:=fun i:Fin v=> Many.point (Y (s i) (N,p)) (x i) m N; let z:= physicalEra q F g C m p N s v-fieldC C m N p d (Many.point (Y d (N,p)) M m N) g; Interior (T.chamber 0) z∧ T.rootTest (C.beta N p) z ≤ M2*ζ:=by
+lean/YM/RG05Readout/Velvet/Gather.lean:65:       let K:= (leaning h L H).choose; have hD : T.rootTest (C.beta N p) (V r L'-U r L')≤ A₁*(M2*ζ):= by rw [hf,Next.Extract.root_smul,Complex.norm_real, Real.norm_of_nonneg ha.le]; exact mul_le_mul_of_nonneg_left hP.2 ha.le
+lean/YM/RG08/Calendar/Actual.lean:27:   (W:∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)
+lean/YM/RG08/Reports/Roads.lean:44:    UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧(∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin) ∧ ∃ s price H,ExtraGates needs delay C s price H := by
+lean/YM/RG12/Arche/Unmarked.lean:57:  have hg: ∀ s,s.val.Nonempty→ (Ship.yard C a! (show k≤ Q from hx.le) p).rootTest (C.beta Q p) (fun U=> (Ship.invoice (jointX y) W hv Q p U).part s) ≤ Ship.budget (A) n k:=he T hT Q p hx q (h2.symm ▸ hr) hv
+lean/YM/RG12/Joint/Grant.lean:32:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ (A:YM.RG12.Commission.Port C) (hC:C.Makes), ∃ lit:ℕ→Prop,YM.RG12.Rail.Outbound A lit hC) ∧ (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RG12/Joint/Grant.lean:156:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ (A:YM.RG12.Commission.Port C) (hC:C.Makes), YM.RG12.Commission.Covered A hC) ∧ (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RG12/Joint/Grant.lean:162:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RG12/Joint/MeasureExtension.lean:36:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ (A:YM.RG12.Commission.Port C) (hC:C.Makes), ∃ lit:ℕ→Prop,YM.RG12.Alidade.Route A lit hC ∧ YM.RG12.Kintsugi.Ranked A) ∧ (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ Nonempty (UVExtension.Mast.Couture C hG ζ) ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RG12/Joint/MeasureExtension.lean:161:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ (A:YM.RG12.Commission.Port C) (hC:C.Makes), ∃ lit:ℕ→Prop,YM.RG12.Alidade.Route A lit hC) ∧ (∃ W r D, OPE.Log.LogPackage C W r D) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RG12/Rail/LampR.lean:42:       (Ship.yard C a! he.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX y) (q_asked (C:=C) (d:=fun i=> (t i).val) v) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/RG12/Rail/LampR.lean:45:   let K (x:ℝ)(h:Fit A x k w):=(Ship.yard C x hN.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX y) (q_asked (C:=C) (d:=fun i=>(t i).val) v) h N p U).part s)
+lean/YM/RG12/Rail/LampR.lean:111:  have hg: ∀ s,s.val.Nonempty→ (Ship.yard C a! (show k≤ Q from hx.le) p).rootTest (C.beta Q p) (fun U=> (Ship.invoice (jointX y) W hv Q p U).part s) ≤ Ship.budget (A) n k:=he T hT Q p hx q (h2.symm ▸ hr) hv
+lean/YM/RG12/Rail/ReachR.lean:60:      (Ship.yard C α.band hk.le p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX g) (q_asked (C:=C) f) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/RG16/Unmasked/Cluster.lean:59:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) ∧
+lean/YM/RG16/Unmasked/Exit.lean:77:       Interior (X₀.chamber 0) Δ ∧ X₀.rootTest (C.beta N p) Δ ≤
+lean/YM/RG16/Unmasked/Merits.lean:42:    (Y).rootTest (C.beta N p) (C.O N p w 0) ≤ ‖w‖ *
+lean/YM/RG16/Unmasked/Merits.lean:63:        (center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (C.O N p z 0) ≤
+lean/YM/RG16/Unmasked/Merits.lean:79:       Interior (M.chamber 0) (C.O N p y 0) ∧ M.rootTest (C.beta N p) (C.O N p y 0) ≤ A*mCost C e N p u ((C.factory e N p).terminal.symm y)) :
+lean/YM/RG16/Unmasked/Merits.lean:83:    Interior (X₀.chamber 0) W ∧ X₀.rootTest (C.beta N p) W ≤ 2*(stakes C J u/w)+A*(E/gainChart C.path b u) := by
+lean/YM/RG16/Unmasked/Purchased.lean:56:   packing : (center C.S p (hj.trans (hu.trans hi)) 0).rootTest (C.beta N p) (f-C.O N p z 0) ≤ 2*(stakes C J u/w)
+lean/YM/RG16/Unmasked/Retained.lean:109:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label d,Next.UVStress.quota C d k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w)
+lean/YM/RG16/Unmasked/Retained.lean:136:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/RG16/Unmasked/Retained.lean:144:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/RG16/Unmasked/Retained.lean:145:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/RG17/Agenda.lean:48:       apply le_trans (b:=B'.rootTest α φ) _ hx'.mark
+lean/YM/RG17/Cornice.lean:46:    (hZ:Served (R k) (fun i=> radiant (alto T k d) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k d)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label d,Next.UVStress.quota C d k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w) ∧ (∃ Z:∀ j:ℕ,Coefficient (C.labels.level d) (C.side j p),∀ j:ℕ,m ≤ j → ∀ hj:j ≤ k,
+lean/YM/RG17/Cornice.lean:66:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/RG17/Cornice.lean:79:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/RG17/Cornice.lean:80:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/RG17/Falcon.lean:44:    : ∃ z:C.label 0, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C 0 m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) ∧ (∀ (U₀:Config G (C.side k p)), flags (R k).p.threshold U₀=∅→ ‖GridApprox.pushTo C.path N p (hk.trans (h!).le) (fun U₁=>liftVac C.path N p N U₁*g U₁) U₀ / liftVac C.path N p k U₀ - RG17.send0 C z‖ ≤ 2/b + stakes C J k/b):=by
+lean/YM/RG17/Juniper.lean:45:    : ∃ z:C.label 0, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C 0 m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) ∧ (∃ Z:∀ j:ℕ,Coefficient (C.labels.level 0) (C.side j p),∀ j:ℕ,k ≤ j → ∀ hj:j ≤ m,
+lean/YM/RG17/Junta.lean:44:    : ∃ z:C.label 0, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C 0 m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) ∧ (∃ Z:∀ j:ℕ,Coefficient (C.labels.level 0) (C.side j p),∀ j:ℕ,k ≤ j → ∀ hj:j ≤ m,
+lean/YM/RG17/Maple.lean:40:    (hZ:Served (R k) (fun i=> radiant (alto T k 0) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k 0)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label 0,Next.UVStress.quota C 0 k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w) ∧ (∃ Z:∀ j:ℕ,Coefficient (C.labels.level 0) (C.side j p),∀ j:ℕ,m ≤ j → ∀ hj:j ≤ k,
+lean/YM/RG17/Maple.lean:60:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/RG17/Maple.lean:73:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/RG17/Maple.lean:74:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/RG17/Steep.lean:40:    (hZ:Served (R k) (fun i=> radiant (alto T k 0) (u' i) (o k i) (Q.exponentialEntry 0 Y! (R k))) (fun i=>sunny (R k) Q.forced (u' i) (o k i) (alto T k 0)) (gust T N p N (birth (Bt) (R N) (fun i=> (center C.S p (hV.1.trans (hk.trans hN.le)) 0).copy i f)) k hN.le) (o k) (α') (C.path.levels.budget k).supportExponent 1):∃ b:C.label 0,Next.UVStress.quota C 0 k N p b ≤ 2*E∧ (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (f-C.O N p b 0) ≤ 2*(stakes C J m / w) ∧ (∀ U:Config G (C.side m p), flags (R m).p.threshold U=∅→ ‖pushTo T N p (hk.trans hN.le) (fun U=>liftVac T N p N U*f U) U / liftVac T N p m U - RG17.send0 C b‖ ≤ 2/w + stakes C J m/w):=by
+lean/YM/RG17/Steep.lean:58:    have hPc:W₀.rootTest (C.beta N p) (-r' - C.O N p B 0) ≤ S:=by
+lean/YM/RG17/Steep.lean:73:         change W₀.rootTest (C.beta N p) b'' ≤ _ at hPc
+lean/YM/RG17/Steep.lean:75:            have he : ‖moment (C.beta N p) b''‖≤ W₀.rootTest (C.beta N p) b'':=by
+lean/YM/RG17/Steep.lean:82:    change W₀.rootTest (C.beta N p) _ ≤ 2*S
+lean/YM/RG17/Steep.lean:83:    suffices hy' : W₀.rootTest (C.beta N p) f' ≤ S by rw [show f-C.O N p B 0=f'+b'' from by unfold f' b'' V'; abel,two_mul]; exact ((seamless H N p).semi W₀ f' b'' (Next.UVStress.minus hZc hv) hPc').trans (add_le_add hy' hPc)
+lean/YM/RG17/Timbers.lean:53:    : ∃ z:C.label d, let g : Config G (C.side N p)→ℂ := (fun u=>∏ i,f i u); Next.UVStress.quota C d m N p z ≤ 2*e ∧ Interior ((T).chamber 0) (g-C.O N p z 0)∧ (T).rootTest (C.beta N p) (g-C.O N p z 0) ≤ 2*(stakes C J k / b) ∧ (∃ Z:∀ j:ℕ,Coefficient (C.labels.level d) (C.side j p),∀ j:ℕ,k ≤ j → ∀ hj:j ≤ m,
+lean/YM/RG20/Scene.lean:55:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ (A:YM.RG12.Commission.Port C) (hC:C.Makes), ∃ lit:ℕ→Prop,YM.RG12.Alidade.Route A lit hC ∧ YM.RG12.Kintsugi.Ranked A) ∧ (∃ W r D, OPE.Log.LogPackage C W r D ∧ Citizen C W r D) ∧ Acme.Aroma C ∧ Nonempty (Hem20 C hG ζ) ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin:=by
+lean/YM/RGComparison/Core16/Witness/Strengthen.lean:36:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ W r D,OPE.Package C W r D) ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧_root_.YM.OPE.Levy.Stocked C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/RGComparison/Core16/Witness/Strengthen.lean:70:    UVExtension.Oasis.Floral (hG:=hG) C ∧ (∃ W r D,OPE.Package C W r D) ∧ RGComparison.Core16.Witness.CalendarGate C.path.levels ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧_root_.YM.OPE.Levy.Stocked C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/RGComparison01/AgendaFlora.lean:89:    UVExtension.Oasis.RichFloral (hG:=hG) Ω C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/RemainderComparison/Chron/Magnify.lean:69:    Stagehands.Origin hG Ω C ∧ UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/SharpGram/Assembly/Flowers.lean:76:    UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∃ W r D, OPE.Log.LogPackage C W r D ∧ TrueSteps C W) ∧ (∃ h:C.Makes, Dense.Coverage C h) ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/SharpGram/Common.lean:45:      (∀ f, Cells.CellHyp C f → East.CompleteWeak C f) ∧
+lean/YM/SharpGram/Weak/Inspect.lean:69:    have he : ∀ s,s.val.Nonempty → (Ship.yard C b (show k ≤ N from hj.le) p).rootTest (C.beta N p) (fun U=> (Ship.invoice (jointX (d0:=t0) v) W hf N p U).part s) ≤ Ship.budget (A) n k:=
+lean/YM/Spec/Closed.lean:30:  copies : CellHyp C f
+lean/YM/Trace2/Quoted.lean:123:    (∃ W r D, OPE.Package C W r D) ∧ (∀ f:Extraction.Order, MergeProof.East.QuotedWeak C f) ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/TraceExtension/Anchor/Book.lean:33:lemma from_center (H:C.Makes) (h : CellHyp C F) (he:F.PointLimits C S) (hs:S.Hierarchy)
+lean/YM/TraceExtension/Anchor/Book.lean:39:       Interior (T.chamber 0) q ∧ T.rootTest (C.beta i.1 i.2) q ≤ E k):Book b X (fun k=>S.project D (u k)):=by
+lean/YM/TraceExtension/Anchor/Fields.lean:49:       Interior (T.chamber 0) q ∧ T.rootTest (C.beta i.1 i.2) q ≤ E k:=by
+lean/YM/TraceExtension/Anchor/Lenses.lean:37:    (hFL:profile (C.path.rep N p k).activities L.forced=0) (hV:Stock.Tabs.opens C.path.levels 1 J m) (n:ℕ) (hc:GridApprox.room C.path.levels J k n)(hh:Interior (GridApprox.window 0 n) (a)) : (center C.S p (hV.1.trans (hk.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le a-U!) ≤ stakes C J m/w:=by
+lean/YM/TraceExtension/Anchor/Persist.lean:67:lemma marks (h:Cells.CellHyp C f)(HE:f.PointLimits C S)(HS:S.Hierarchy)(K:Stock.Tabs C.path.levels)
+lean/YM/TraceExtension/Anchor/PriceTest.lean:32:lemma sails (I : Watch C) (hp : C.Makes) (h : CellHyp C F) (J : ℕ) (hg : I.t≤J) :
+lean/YM/TraceExtension/Anchor/PriceTest.lean:38:      ‖Wilson.moment (C.beta i.1 i.2) (fun x => f x * I.plot i.1 i.2 (translate (-v) x))‖ ≤ T.rootTest (C.beta i.1 i.2) f * B := by
+lean/YM/TraceExtension/Cask/Votive.lean:45:    (ht: ∀ i, plebe (markA Q) (highA Q) i=(tilesAt C.S p (hJ.trans hm.le)).copy i f)(x:ℕ)(hy: Interior (GridApprox.window 0 x) f) (hb:GridApprox.room C.path.levels J k x): (tilesAt C.S p (hJ.trans (hm.le.trans hk))).rootTest (C.beta N p) (backTo C.path N p hk f) ≤ Real.exp ((C.S.a J/C.S.a m)^4 * Vac.treasury C.path.levels m+4)/((w m)^2):=by
+lean/YM/TraceExtension/Chart/Dray.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Laurel.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Limits.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Masts.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Nectar.lean:77:variable (hc:CellHyp C F)
+lean/YM/TraceExtension/Chart/Orr.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Stage.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Chart/Time.lean:63:lemma Store_l (Tx:Marvel (Climb.Bel C.book) H.spin (materialB C none) P₁)(hc:CellHyp C F): Scribe F J V Z X₁ 𝓛 H' H:=by
+lean/YM/TraceExtension/Chart/Token.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Made/Noel.lean:25:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F∧Trace.Over.Gallery C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/TraceExtension/Prom/Front/West/Equity.lean:83:    (yardSky C b c.allow p).rootTest (C.beta N p) (fun U=> (invoiceSky X Y g N p U).part s) ≤ Ship.budget D' u k:=by
+lean/YM/TraceExtension/Prom/Front/West/Lys.lean:60:      (Ship.yardSky C ξ.band hN p).rootTest (C.beta N p) (fun U=> (Ship.invoiceSky (jointX v) (q_asked (C:=C) f) hz N p U).part s)≤ Ship.budget AX u k:= by
+lean/YM/TraceExtension/Prom/Front/West/Tael.lean:62:      (Ship.yardSky C α.band hk.le p).rootTest (C.beta N p) (fun U=> (Ship.invoiceSky (jointX g) (q_asked (C:=C) f) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/TraceExtension/Prom/Orion/Latch.lean:45:    have hx(i): Interior (L.chamber 0) (E i) ∧ L.rootTest β (E i)≤ Q i:= (he i).choose_spec.2 x
+lean/YM/TraceExtension/Prom/Orion/Latch.lean:46:    change Interior _ (A' (R v))∧ L.rootTest β (A' (R v)) ≤ _
+lean/YM/TraceExtension/Prom/Orion/Reach.lean:38:       (Ship.yardSky C (P k x).arc he.le p).rootTest (C.beta N p) (fun U=> (Ship.invoiceSky (jointX y) (q_asked (C:=C) (d:=fun i=> (t i).val) v) h N p U).part s) ≤ Ship.budget C.path.levels n k:=by
+lean/YM/TraceExtension/Prom/Orion/Reach.lean:42:   let K (x:ℝ)(h:FitSky A x k w):=(Ship.yardSky C x hN.le p).rootTest (C.beta N p) (fun U=> (Ship.invoiceSky (jointX y) (q_asked (C:=C) (d:=fun i=>(t i).val) v) h N p U).part s)
+lean/YM/TraceExtension/Prom/Orion/Shine.lean:59:   change (center C.S i.2 hk i').rootTest β (C.O i.1 i.2 y i')≤1+‖r‖
+lean/YM/TraceExtension/Prom/Orion/Shine.lean:60:   rw [show (center C.S i.2 hk i').rootTest β _= W.rootTest β a from Stock.translate_s hk i' ⟨d,y⟩ hv,show a=x+r • 1 by rw [hπ,sub_add_cancel]]
+lean/YM/TraceExtension/Prom/Orion/Shine.lean:62:   change W.rootTest β x+ W.rootTest β (r•(1:Config G (C.side i.1 i.2)→ℂ)) ≤ _; rw [Next.Extract.root_smul,Tiling.root_one,mul_one]; exact add_le_add_left ((show W.rootTest β x≤ _ from hP).trans hz) _
+lean/YM/TraceExtension/Prom/Orion/Suds.lean:85:       have he : ∀ s,s.val.Nonempty → (Ship.yardSky C b (show k ≤ N from hj.le) p).rootTest (C.beta N p) (fun U=> (Ship.invoiceSky (jointX (d0:=fun i=> (I i).val) v) W hf N p U).part s) ≤ Ship.budget (A) n k:=
+lean/YM/TraceExtension/Prom/Port/Soft/Denarii.lean:38:    T.rootTest (C.beta N p) (fun U => (invoiceSky B t hx N p U).part s) ≤ budget C.path.levels M k := by
+lean/YM/TraceExtension/Prom/Zoom/Boats.lean:29:       (Ship.yardSky C b h.le l).rootTest (C.beta N l) (fun U=> (Ship.invoiceSky (jointX (d0:=fun _=>w.val) y) (q_asked (C:=C) (d:=fun _=> w.val) v) ht N l U).part s) ≤ ε
+lean/YM/TraceExtension/Shelves/Dream.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shelves/Fame.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shelves/Final.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shelves/Lore.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Shelves/Pear.lean:72:variable (hc: CellHyp C F)
+lean/YM/TraceExtension/Shelves/Picnic.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shelves/Sapphire.lean:38:variable (ho': S₁.Orientation H'.spin)(hc:CellHyp C F) {i:Bend} {P':PaceBook C}(hv:Rod t i (𝓛:Filter (ℕ×ℕ)) P') (he:Prosper V h H s)
+lean/YM/TraceExtension/Shelves/Shape.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shelves/Tonic.lean:26:variable {S: Table C.book} (HE:S.Hierarchy)(hx:CellHyp C F)(hp:F.PointLimits C S) {Y:DiffPlan S}(hf:Y.Derivatives S)
+lean/YM/TraceExtension/Shepherd/Folly.lean:43:    (tilesAt C.S p (hJ.trans (hm.le.trans hK))).rootTest (C.beta N p) (backTo C.path N p hK (lensF R x d ν f n)) ≤ Real.exp ((C.S.a J/C.S.a m)^4 * Vac.treasury C.path.levels m+4)/(w m)^2 :=by
+lean/YM/TraceExtension/Shepherd/Stout.lean:32:    (tilesAt C.S p (hJ.trans hk)).rootTest (C.beta N p) (backTo C.path N p hk F) ≤ Real.exp (brinkP C J p k N b):=by
+lean/YM/TraceExtension/Slate/Cost.lean:46:lemma Trespass {S:Table C.book}(hS:S.Hierarchy)(hs:F.PointLimits C S)(HP: CellHyp C F) {q:Guilds C} (he:Credible q b!){L:Logs C d}(hx:Loan q b! L): Book b! (beamC C d (Tales q)) (fun k=> S.project d (L.x k)):=by
+lean/YM/TraceExtension/Soot/Coffer.lean:36:       ∀ (J m l:ℕ)(hF: Stock.Tabs.opens C.path.levels 1 J m), C.ref d ≤ m →∀ hk:m<k, GridApprox.room C.path.levels J k l → Interior (GridApprox.window 0 l) G'→ let w:= a*((ζ d m/2)/(‖alto T m d‖*(B/gainChart T k m))); (center C.S p (hF.1.trans (hk.trans hN|>.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le G'- C.O N p b 0) ≤ stakes C J m/w:=by
+lean/YM/TraceExtension/Soot/Thrifty.lean:38:    (Hup: march (fun _:Unit=>w/a) φ m k () * bond C.path N p X k (-b) ≤ ζ d k)(Hbuff:Buff (N:=N) G' E S L e)(Hbuy:march (fun _:Unit=>w) φ m k () * (‖alto T k d‖*e)≤ v')(Hs:Melts 1 (C.path.levels.budget k) a (C.path.levels.clock.forcedAllowance k) v') (hV:Stock.Tabs.opens C.path.levels 1 J m) (n:ℕ) (hc:GridApprox.room C.path.levels J k n)(hh:Interior (GridApprox.window 0 n) G') : (center C.S p (hV.1.trans (hk'.le.trans hN.le)) 0).rootTest (C.beta N p) (backTo T N p hN.le G'-U!) ≤ stakes C J m/w:=by
+lean/YM/TraceExtension/Terrace/Au.lean:59:    (tilesAt C.S p hi).rootTest (C.beta N p) (C.O N p v 0) ≤ Tau (A) i 5 :=by
+lean/YM/TraceExtension/Terrace/Au.lean:63:       ∃ g: Config G (C.side k p)→ℂ,(∀ V, ‖g V‖ ≤ Tau (A) i (25000*d+10000))∧ Interior (Push.GridApprox.window 0 (lensScope C d)) g ∧ Push.GridApprox.room (A) i k (lensScope C d)∧ Interior (T.chamber 0) (backTo C.path N p hn.le g)∧ T.rootTest (C.beta N p) (backTo C.path N p hn.le g-C.O N p x 0) ≤ Tau (A) i (-300):=by
+lean/YM/TraceExtension/Terrace/CabinBook.lean:49:lemma recordsBook {f:Films C}{q: ℕ→ℕ}(hq:CutQ C.path.levels q)(hc: ∀ᶠ k:ℕ in atTop, inside b! f k (q k)) {v x:ProbesC C d}{y}(hy:TravelsC b! f v x y) (HS: CellHyp C F) {S:Table C.book} (hV:F.PointLimits C S)(hp:S.Hierarchy): Book b! (beamC C d f) (fun k=>S.project d (y k)):=by
+lean/YM/TraceExtension/Terrace/Casa.lean:25:       (tilesAt C.S p (hk.trans hp)).rootTest (C.beta N p) (backTo C.path N p hp (alto C.path k d • g)- C.O N p x 0) ≤ nativeC C d i j k
+lean/YM/TraceExtension/Terrace/Cor.lean:37:      (∀ i:Axis, B.rootTest β (backTo C.path N p hn (Y i)) ≤ u (-1800000))→ ( ((Wicket.tower j (n:=C.side k p)).card:ℝ) ≤ t^m)→
+lean/YM/TraceExtension/Terrace/Crown.lean:18:             (∀ U,‖f U - g U‖ ≤ X 500000) ∧ (∀ U,Healthy (C.path.levels.clock.threshold k/16) Q U → ‖f U-g U‖ ≤ X (-500000)) ∧ B.rootTest (C.beta N p) (backTo C.path N p hp g) ≤ X (-1200000)
+lean/YM/TraceExtension/Terrace/Grid.lean:19:lemma fade {n:Side}(S:Tiling n)(V:Film G n)(β c:ℝ): S.rootTest β (c • V)= ‖c‖*S.rootTest β V:=by rw [RCLike.real_smul_eq_coe_smul (K:=ℂ)]; exact (root_smul S β (c:ℂ) V).trans (by simp)
+lean/YM/TraceExtension/Terrace/Grid.lean:58:    have hV(e:Axis): T'.rootTest b (P e-O (V e)) ≤ f (-200):=by
+lean/YM/TraceExtension/Terrace/Grid.lean:64:        have hy (M) (hp: Interior (Push.GridApprox.window 0 l) M)(v:C.label 5) (h:∃ s,Bill C N p 5 k M s v):T'.rootTest b (B (q • M)-O v) ≤ E:=by
+lean/YM/TraceExtension/Terrace/Grid.lean:65:           obtain ⟨w,h⟩:=h; change T'.rootTest _ (backTo _ _ _ _ (_ • M)-_)≤_; unfold O; rw [weighing,linC,toss,← smul_sub,fade,Real.norm_of_nonneg]; swap; · positivity [C.S.a_pos i]
+lean/YM/TraceExtension/Terrace/Grid.lean:73:    have hA : T'.rootTest b (G'-O (Z d)) ≤ f (-200):=by rw[hδ,hp',← Pi.sub_apply, ← map_sub]; exact (teamW C.S (u:=P-O ∘ V) b (hk.trans hl) d (seamless H N p) (fun e=> Next.UVStress.minus (hP _) (hF _)) (f (-200)) hV).2
+lean/YM/TraceExtension/Terrace/Heli.lean:41:        (tilesAt C.S p ((stellar A i).le.trans hk)).rootTest (C.beta N p) (backTo C.path N p hk (lensF R x j ν f d)) ≤ Tau (A) i (-1900000) :=by
+lean/YM/TraceExtension/Terrace/HomePort.lean:21:    ‖pew S h β x y F H‖ ≤ (T).rootTest β F*(T).rootTest β H:=by
+lean/YM/TraceExtension/Terrace/Meteor.lean:16:lemma anti_test {S:Schedule}{G:Gauge}{i j p:ℕ}(h:i≤ j)(U V:Config G (S.side j p)→ℂ)(β:ℝ): (tilesAt S p h).rootTest β (U-V)= (tilesAt S p h).rootTest β (V-U):=by
+lean/YM/TraceExtension/Terrace/Meteor.lean:27:             Interior (B.chamber 0) A0 ∧ B.rootTest β (A0-V) ≤ v (-200) ∧ ∀ x z,x≠z→∀ g:Config G (C.side (summit C.path.levels j) p)→ℂ,(∀ U, ‖g U‖ ≤ v 150000) → Interior (Push.GridApprox.window 0 (lensScope C 4)) g →
+lean/YM/TraceExtension/Terrace/Meteor.lean:36:    obtain ⟨hQ,g,hG,hC,hR,hB,hz₁⟩:= hg N p hn T0 hT b hz he (hF _ (by decide)); obtain ⟨f,hα,hχ,hD⟩:=hY.toll; let V:= backTo C.path N p hn.le g; let U:= backTo C.path N p hn.le f; have hp': Interior (T.chamber 0) P:= hF 5 le_rfl y; have hq': Interior (T.chamber 0) Q:= hF 4 (by decide) _; let F0:= T.rootTest (G:=G) β
+lean/YM/TraceExtension/Terrace/Oast.lean:59:lemma repast (hV : Stock.Tabs.opens C.path.levels 1 J m)(hK : ℓ ≤ m)(hk : m≤k)(hw:0<w)(hc:GridApprox.room C.path.levels J k (lensScope C d))(ht:w*‖alto T m d‖*(4*(1+(T|>.levels.params k).columns)/gainChart T k m) ≤ ζ d m/2) (hN : k<N )(hv:J ≤ N)(hf:∀ (v:C.label d), Interior ((center C.S p hv 0).chamber 0) (C.O N p v 0)) : ∃ B:Config G (C.side k p)→ℂ,let Qx:= center C.S p hv 0; Interior (GridApprox.window 0 (lensScope C d)) B∧ (∀ U, ‖B U‖ ≤ stockX C d k N p L * allowanceC C d k) ∧ Interior (Qx.chamber 0) (backTo C.path N p hN.le B)∧Qx.rootTest (C.beta N p) (backTo C.path N p hN.le B - C.O N p L 0) ≤ stockX C d k N p L * (stakes C J m/w):=by
+lean/YM/TraceExtension/Terrace/Oast.lean:75:   have hz(i): H0.rootTest (C.beta N p) (Z' i-f i) ≤ stakes C J m/w:= quakes C N k m p d H w (Size.axis F i) X h J K hN hK hk hw (hb' i) hL hC hQ hV _ hc (hY i)
+lean/YM/TraceExtension/Terrace/Stilt.lean:23:    (Cells.center C.S p (hm.1.trans hN.le) 0).rootTest (C.beta N p) (C.O N p v 0) ≤ Real.exp ((C.S.a m/C.S.a k)^4*Vac.treasury C.path.levels k+6)/a:=by
+lean/YM/TraceExtension/Terrace/Toil.lean:30:    Interior (Push.GridApprox.window 0 (townD x)) (marker m R x Y) ∧ room C.path.levels i k (townD x) ∧ B.rootTest (C.beta N p) (backTo C.path N p h (marker m R x Y)) ≤ Terrace.Tau C.path.levels i (-1800000):=by
+lean/YM/TraceExtension/Terrace/Toil.lean:36:    have hξ(a:Lip n G)(ht:a∈s): Interior (Push.GridApprox.window 0 (townD x)) (L a)∧ B.rootTest (C.beta N p) (backTo C.path N p hk (L a)) ≤ W (-1900000):=by
+lean/YM/TraceExtension/Terrace/Toil.lean:46:    change B.rootTest (C.beta N p) (backTo C.path N p hk t) ≤ _
+lean/YM/TraceExtension/Terrace/Trail.lean:27:lemma trailRoot (S:Schedule)(hk:i≤k)(s:Motion)(u:Film G (S.side k p))(β:ℝ)(hx: Interior ((tilesAt S p hk).chamber 0) u) : Interior ((tilesAt S p hk).chamber 0) (present _ s u) ∧ (tilesAt S p hk).rootTest β (present _ s u)=(tilesAt S p hk).rootTest β u:=by
+lean/YM/TraceExtension/Terrace/Trail.lean:42:    (hx:∀ a, Interior ((tilesAt S p hk).chamber 0) (u a)) (t:ℝ)(h:∀ a,(tilesAt S p hk).rootTest β (u a) ≤ t) : Interior ((tilesAt S p hk).chamber 0) (Reed (present _) u l) ∧ (tilesAt S p hk).rootTest β (Reed (present _) u l) ≤ t:=by
+lean/YM/TraceExtension/Terrace/Traveller.lean:25:    ∀ᶠ p:ℕ in atTop,∀ N:ℕ, k < N → ∀ (x:C.label 5), night V! x → (V!).coeffSize (columns C 5 k N p x) ≤ b^5*t^m → ∀ hj:j ≤ N, (tilesAt C.S p hj).rootTest (C.beta N p) (C.O N p x 0) ≤ Tau (A) j 5:=by
+lean/YM/TraceExtension/Terrace/Traveller.lean:43:    let V:=ladd C b i N p d T0 v;let B:= summit (A) i;let f:= tilesAt C.S p ((stellar (A) i).le.trans hN.le); let X:=Tau (A) i; (∀ v:C.label d,Interior (f.chamber 0) (C.O N p v 0)) → f.rootTest (C.beta N p) (C.O N p V 0) ≤ X 5 ∧ ∃ g: Config G (C.side B p)→ℂ,(∀ x, ‖g x‖ ≤ X 150000) ∧ Interior (Push.GridApprox.window 0 (lensScope C d)) g ∧ room (A) i B (lensScope C d) ∧ Interior (f.chamber 0) (backTo C.path N p hN.le g) ∧ f.rootTest (C.beta N p) (backTo C.path N p hN.le g-C.O N p V 0) ≤ X (-300) :=by
+lean/YM/TraceExtension/Verse/Curtain.lean:13:      Interior (T.chamber 0) (E.cuts t.1 t.2 0) ∧ T.rootTest (C.beta t.1 t.2) (E.cuts t.1 t.2 0) ≤ c)(x':p.X):‖p.character x' (E.cluster A)‖ ≤ c:=by
+lean/YM/TraceExtension/Verse/Part.lean:48:      (∀ x: Fin 2, Interior (T.chamber 0) (B.shoots i.1 i.2 x) ∧ T.rootTest (C.beta i.1 i.2) (cut1 B Z x i.1 i.2) ≤ c) ∧ T.rootTest (C.beta i.1 i.2) (cut2 B Z z i.1 i.2) ≤ c
+lean/YM/TraceExtension/Verse/Pears.lean:43:        have hx(s:modes (Fin 2))(hu:s.val.Nonempty): (Ship.yardSky C b hvN.le e).rootTest (C.beta N e) (fun U=> (Read.cylinder (Read.cumulants C Q (fun j=> ⟨d,T j⟩) (Ship.fittingSky h)) (B.shoots N e) U).part s) ≤ costHint i:= by
+lean/YM/TraceExtension/Verse/Pound.lean:17:    T.rootTest β (fun u => star (Z u)) = T.rootTest β Z := by
+lean/YM/TraceExtension/Verse/Pound.lean:88:    (hc : (center C.S p (e.trans hk) 0).rootTest (C.beta N p) (E.cuts N p 0) ≤ c) :
+lean/YM/TraceExtension/Verse/Pound.lean:93:  have hV (j) : T.rootTest (C.beta N p) (v j) ≤ c := by
+lean/YM/TraceExtension/Verse/Pound.lean:104:       _ ≤ ∏ j, T.rootTest (C.beta N p) (v j) := T.planted H _ (addr_inj T ht hsize) _ hI
+lean/YM/UVExt/MixedRent.lean:30:    Interior (T.chamber 0) (oriented F b s x) ∧ T.rootTest β (oriented F b s x) ≤ A
+lean/YM/UVExt/MixedRent.lean:33:      (show let p:=oriented F b s x; let q:= oriented P b s x; Interior (T.chamber 0) (p+q) ∧ T.rootTest β (p+q) ≤ _ from by
+lean/YM/UVExt/MixedRent.lean:46:    ∃ h:k≤N, Interior ((center C.S p h 0).chamber 0) (F N p 0) ∧ (center C.S p h 0).rootTest (C.beta N p) (F N p 0) ≤ A
+lean/YM/UVExt/StrongProduce.lean:68:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧
+lean/YM/UVExt/StrongProduce.lean:114:    Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧
+lean/YM/UVExtension/Fallow/Coal.lean:42:def bills (F:Stem μ p)(m N:ℕ)(b:ℝ): Prop:=∀ h:m≤N,(tilesAt μ.S p h).rootTest (μ.beta N p) (F N) ≤ b
+lean/YM/UVExtension/Fallow/Coal.lean:58:   refine ⟨Pasted.smulT h.1 a,h.2.mono fun k hk ε he=>?_⟩; filter_upwards [p,hk ε he] with i hi hV hM; change Tiling.rootTest _ _ (a i • F i) ≤ ε; rw [Next.Extract.root_smul]; exact le_trans (mul_le_of_le_one_left (Tiling.root_nonneg ..) hi) (hV hM)
+lean/YM/UVExtension/Fallow/Coal.lean:72:    (hw:Cells.Seam G (C.side N p) β) (hq:Cells.span C h p∣ T.side.val)(hp:Interior ((center C p h 0).chamber 0) A)(he:(center C p h 0).rootTest β A ≤ b)
+lean/YM/UVExtension/Fallow/Coal.lean:73:    (i:T.Cell)(hx:u∈ T.margin i (3*Cells.span C h p)): ∃ F':Config G (C.side N p)→ℂ, T.copy i F'=bloom A u∧Interior (T.chamber 0) F'∧ T.rootTest β F'≤ b:=by
+lean/YM/UVExtension/Fallow/Coal.lean:82:   change (center C p h _).rootTest β (F 0)≤ _; rw [ha,RelayDifference.center_price h _ _ _ _ hd hp β]; exact he
+lean/YM/UVExtension/Fallow/Fife.lean:54:   let L:= center C.S p hn 0; let g:=C.beta i p; have hT: L.rootTest g (P i) ≤ U i * flight C (- RelayDifference.gamma) (i,p):=by
+lean/YM/UVExtension/Fallow/Fife.lean:56:       change L.rootTest g (f (Motion.patch F K b) - A (Motion.patch F K (Size.axis F a'.2))) ≤ _; apply le_trans ?_ hp; apply le_of_eq; rw [MergeProof.unitsC,_root_.neg_sub]; rw [show dance K (initial V C.path i p (Size.axis F a'.2) 0-initial T C.path i p b 0)=A (Motion.patch F K (Size.axis F a'.2))-f (Motion.patch F K b) from ?_]
+lean/YM/UVExtension/Fallow/Fife.lean:58:   change L.rootTest g (S i • P i) ≤ _; rw [Next.Extract.root_smul]; exact (mul_le_mul_of_nonneg_left hT (norm_nonneg _)).trans ((mul_assoc ..).symm.trans_le hI)
+lean/YM/UVExtension/Fallow/Fife.lean:62:    | empty=> rw [Finset.sum_empty]; refine ⟨Pasted.nil,Eventually.of_forall fun i ε h=> Eventually.of_forall fun j k=>?_⟩; change (center C.S p k 0).rootTest (G:=G) (C.beta j p) 0 ≤ ε; rw [show (0: Config G (C.side j p)→ℂ)=(0:ℂ) • (fun _=> 1) from (zero_smul ..).symm, root_smul]; simp [h.le] -- use root_smul
+lean/YM/UVExtension/Fallow/Utah.lean:16:   let f(i)(x:C.label d):= ‖(V i).terminal.symm x‖ ≤ 2*E i ∧ ∀ m k:ℕ,C.ref d ≤ k→k < i →Stock.Tabs.opens C.path.levels 1 m k →∀ hm:m ≤ i,(center C.S p hm 0).rootTest (C.beta i p) (F i-C.O i p x 0) ≤ cider C ζ d m k*E i * flight C (-RelayDifference.gamma) (i,p)
+lean/YM/UVExtension/Gale/Flange.lean:94:    Interior (GridApprox.window (0:Site ((Pt).S.side k n)) (lensScope C0 d)) P' ∧ (Cells.center (U.yard v).S n (hz.1.trans (hy.trans hN.le)) 0).rootTest ((C0).beta N n) (GridApprox.backTo (C0).path N n hN.le P' - (yard v U).O N n (d:=d) x 0) ≤ stockK C0 k d x*(stakes C0 J m/w'):=by
+lean/YM/UVExtension/Gale/Stall.lean:82:    Interior (GridApprox.window (0:Site ((Pt).S.side q n)) (lensScope C0 d)) P' ∧ (Cells.center (U.yard v).S n (hz.1.trans (hy.trans h.le)) 0).rootTest ((C0).beta N n) (GridApprox.backTo (C0).path N n h.le P' - (yard v U).O N n (d:=d) f 0) ≤ stockK C0 q d f*(stakes C0 J m/w'):=by
+lean/YM/UVExtension/Hearth/Spices.lean:47:     Interior (GridApprox.window (0:Site (C.side k p)) (lensScope C d)) B∧ (tilesAt C.S p (hp.trans hn)).rootTest (C.beta N p) (GridApprox.backTo C.path N p hn B-C.O N p x 0) ≤ g*q:=by
+lean/YM/UVExtension/Hearth/Spices.lean:55:   have e(i): T.rootTest (C.beta N p) (S i)≤q:=(he i).gets _
+lean/YM/UVExtension/Hearth/Spices.lean:64:lemma peeling (f:C0|>.label d) (hd:L! ≤ m)(hk:m ≤ k)(hc:GridApprox.room A.B.a J k (lensScope (U.yard v) d))(hg:w*‖alto (Orchard.Path S v) m d‖*(4*(1+(A.B.a.params k).columns)/Bid.gainChart (Orchard.Path S v) k m) ≤ Legato.Bandage.fly A.B.a d m/2) : ∃ g:ℕ→ Config G ((yard v U).side k n)→ℂ, Tune atTop g ∧∀ᶠ N in atTop,∃ hN:k≤ N, Interior (GridApprox.window (0:Site ((yard v U).side k n)) (lensScope (yard v U) d)) (g N) ∧ (tilesAt A.B.a.S n (hz.1.trans (hk.trans hN))).rootTest ((yard v U).beta N n) (GridApprox.backTo (C0).path N n hN (g N) - (yard v U).O N n (d:=d) f 0) ≤ stockK (yard v U) k d f*(stakes (yard v U) J m/w) :=by
+lean/YM/UVExtension/Hearth/Table.lean:64:   (h:∀ᶠ N in atTop, ∃ hN:k ≤ N, let C':=yard v U; let T:= tilesAt A.B.a.S n (hk.trans hN); ∀ i, Interior (T.chamber 0) (C'.seen (u i) 0)∧ T.rootTest (C'.beta N n) (C'.seen (u i) 0) ≤ t i∧ Interior (GridApprox.window (0:Site (A.B.a.S.side k n)) r) (g i N) ∧ T.rootTest (C'.beta N n) (GridApprox.backTo C'.path N n hN (g i N)-C'.seen (u i) 0) ≤ q i) : ∃ F':ℕ→ℂ, UVExtension.Arrives F' ∧∀ᶠ N in atTop, ‖F' N-(yard v U).numeric N n u (fun i=> location A.B.a.S J N n (o i))‖ ≤ (∏ i,(q i+t i))-(∏ i,t i):=by
+lean/YM/UVExtension/Mast/Houses.lean:66:       F0.coeffSize (M-(P.tone k).index (Z (t d)).a) ≤ 1/4 ∧ Interior (GridApprox.window (0:Site (C.side k n)) (lensScope C d)) Bc ∧ sf.rootTest (C.beta N n) (GridApprox.backTo C.path N n hN.le Bc- C.O N n ((Cellar.gate v U d N n).terminal (Z (t d)).a) 0) ≤ stakes C J m/w := by
+lean/YM/UVExtension/Mast/Lark.lean:56:    f N k=Relay.pair H N n ((X).song N) (Extra.Histories.primary 0 (Size.axis F x)) 0∧ Quired (L:=fun i _=>paths S v R U d n i N) H N n O! ((X).song N) k0 k (f N) hN.le ∧ (F).coeffSize (z- ((X).song N|>.tone k|>.index b)) ≤ 1/4 ∧ Interior (GridApprox.window 0 (lensScope C' d)) U' ∧ (Cells.center (C').S n (hw.1.trans (hk.trans hN.le)) 0).rootTest ((C').beta N n) (GridApprox.backTo (C').path N n hN.le U' - (C').O N n (T.terminal b) 0) ≤ stakes C' J m/w:=by
+lean/YM/UVExtension/Mast/Lark.lean:63:    gets: ∀ hi:J ≤ N, (Cells.center P.S n hi 0).rootTest (P.beta N n) (GridApprox.backTo P.path N n hk (lens P N k n d (Size.axis (P.labels.level d) f)) - P.O N n (d:=d) v 0) ≤ q
+lean/YM/UVExtension/Oasis/Hall.lean:32:    UVExtension.Oasis.Floral (hG:=hG) C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/UVExtension/Poppy/Arcade.lean:32:    Getup hG C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/UVExtension/Tide/Falls.lean:43:     Interior (T'.chamber 0) f ∧ Interior (window (0:Site (A.B.a.S.side k n)) (len G d)) F ∧ T'.rootTest (h.beta N n) f ≤ expS (φ|>.S) (d+1) j ∧ T'.rootTest (h.beta N n) (backTo h.path N n hN.le F-f) ≤ expS (φ|>.S) (-1/16) k :=by
+lean/YM/UVExtension/Tide/Fjord.lean:62:    (l:ℕ)(hK: GridApprox.room A.B.a J m l) (f:Fin k→ Config G (A.B.a.S.side m n) →ℂ) (ht:let T':= GridApprox.tilesAt A.B.a.S n (hJ.trans hN); ∀ i, Interior (T'.chamber 0) ((yard v L).O N n (d:=(u i).1) (u i).2 0) ∧ Interior (GridApprox.window (0:Site (A.B.a.S.side m n)) l) (f i) ∧ T'.rootTest ((yard v L).beta N n) ((F).O N n (d:=(u i).1) (u i).2 0) ≤ t' i∧ T'.rootTest ((yard v L).beta N n) (GridApprox.backTo (F).path N n hN (f i)-(F).O N n (u i).2 0) ≤ p):
+lean/YM/UVExtension/Upland/Noel.lean:27:    Einstein hG C ∧ Acme.Aroma C ∧ (∀ F:Extraction.Order, Cells.CellHyp C F → Grill C F∧MergeProof.East.CompleteWeak C F)∧∀ f:Extraction.Order, ∃ (g:Extraction.Order) (A:Table C.book) (L:ℕ→Table C.book) (R:Bin A) (T:Table C.book) (E:DiffPlan T), Next.Extract.Base C (f.refine g) A L R T E ∧ ∃ s:Spec.Seed C (f.refine g) T,Maxwell.Ranks T s.kernel.spin := by
+lean/YM/UVNext/COMMON_GRADE_ASSEMBLY/Charges.lean:84:lemma charges (hC : C.Makes) (hs : CellHyp C f) (ho : f.PointLimits C S) (H : S.Hierarchy)
+lean/YM/UVNext/COMMON_GRADE_ASSEMBLY/Current.lean:47:        Interior (T.chamber 0) B ∧ T.rootTest (C.beta N p) B ≤ ε
+lean/YM/UVNext/COMMON_GRADE_ASSEMBLY/Current.lean:64:        Interior (T.chamber 0) B ∧ T.rootTest (C.beta u.1 u.2) B ≤ ε
+lean/YM/Work/B15.lean:17:    T.rootTest β (fun u => star (Z u)) = T.rootTest β Z := by
+lean/YM/Work/B15.lean:88:    (hc : (center C.S p (e.trans hk) 0).rootTest (C.beta N p) (E.cuts N p 0) ≤ c) :
+lean/YM/Work/B15.lean:93:  have hV (j) : T.rootTest (C.beta N p) (v j) ≤ c := by
+lean/YM/Work/B15.lean:104:       _ ≤ ∏ j, T.rootTest (C.beta N p) (v j) := T.planted H _ (addr_inj T ht hsize) _ hI

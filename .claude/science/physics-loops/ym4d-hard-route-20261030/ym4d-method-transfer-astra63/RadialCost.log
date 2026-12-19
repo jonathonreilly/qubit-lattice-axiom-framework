@@ -1,0 +1,7 @@
+Free 66%; load 1.46 1.75 1.90
+98b34b104aa91ac970510008950906ac48eb6a0d4f280b3f38cbfb3d55b91fd5  RadialCost.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RadialCost.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RadialCost.normalizations' does not depend on any axioms
+'R2456.RadialCost.formIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RadialCost.twoEnds' depends on axioms: [propext, Classical.choice, Quot.sound]

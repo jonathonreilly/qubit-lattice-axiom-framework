@@ -1,0 +1,62 @@
+set_option maxHeartbeats 0
+set_option maxRecDepth 50000
+def X (i : Nat) : Int := 2^(48*i)
+def ff (u : Nat) : Nat → Int
+ | 0 => 1
+ | k+1 => ff u k * Int.ofNat (u-k)
+def foldI (f : Nat → Int) : Nat → Int
+ | 0 => f 0
+ | k+1 => foldI f k+f (k+1)
+def bin (n k : Nat) : Int := ff n k / ff k k
+def con (a i b j u : Nat) : Int :=
+ if i > a || j > b then 0 else
+ foldI (fun k => (-1)^k*bin u k*ff (a-i) (u-k)*ff i k*ff (b-j) k*ff j (u-k)) u
+def delta (a b : Nat) : Int := if a == b then 1 else 0
+def entry (a b i j n x y d f p q ind : Nat) : Int :=
+ let h := 2+2*a
+ let l := 4-2*a
+ let r := 2*b
+ let s := 2-2*b
+ let e := d*b
+ let g := d*(1-b)
+ let c := h+r-2*e
+ let m := l+s-2*g
+ X ind * foldI (fun t =>
+    let u := t+a*i
+    let v := 2-t+(1-a)*i
+    let w := u+b*j
+    let z := v+(1-b)*j
+    let A := (-1)^t * bin 2 t * con h u r (b*j) e * con l v s ((1-b)*j) g
+    A * foldI (fun k =>
+      let U := k+f
+      let V := 1-k+1-f
+      let B : Int := if n == 0 && k == 1 then -1 else 1
+      B * con c (w-e) (1+2*f) U p * con m (z-g) (3-2*f) V q *
+        delta (x+p+e) (w+U) * delta (y+q+g) (z+V)
+    ) 1
+ ) 2
+def allowed (a b c : Nat) : Bool :=
+   decide (c ≤ a+b ∧ a ≤ b+c ∧ b ≤ a+c ∧ (a+b+c)%2 = 0)
+def mult (a b : Nat) : Int := foldI (fun d =>
+   let c := 2+2*a + 2*b - 2*d*b
+   let m := 4-2*a + 2*(1-b) - 2*d*(1-b)
+   foldI (fun f => if allowed c (1+2*f) 5 && allowed m (3-2*f) 1 then 1 else 0) 1) 2
+theorem sizes : [mult 0 0,mult 0 1,mult 1 0,mult 1 1] = [1,1,4,5] := by decide +kernel
+#print axioms sizes
+def cg (i j k : Nat) : Bool := allowed (2*i) (2*j) (2*k)
+def mysum (xs : List Nat) (f : Nat → Int) := (xs.map f).sum
+def tripleCount (s : Bool) (a b c : List Nat) : Int :=
+   mysum a fun i => mysum b fun j => mysum c fun k =>
+    if cg i j k && (!s || i < j || (i == j && k%2 == (if c == [2,3] then 1 else 0))) then 1 else 0
+def four (c : List Nat) : List Int :=
+ let a := [0,2]
+ let v := [1,3]
+ let l := [0,1,2]
+ let sym := tripleCount true
+ let gen := tripleCount false
+ let mix := gen a l c + gen a a c + gen v a c
+ [2*sym a a c + gen a a c + sym l l c + gen a l c + gen v l c,
+   if c == [2,3] then mix else 2*mix]
+theorem ranks : [four [1],four [3], four [0,1,2],four [1,2,3],four [2,3]] =
+ [[10,14],[8,12],[41,40],[37,44],[26,15]] := by decide +kernel
+#print axioms ranks

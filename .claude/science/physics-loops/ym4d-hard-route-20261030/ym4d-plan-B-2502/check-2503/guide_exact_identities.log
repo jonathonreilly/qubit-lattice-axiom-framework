@@ -1,0 +1,22 @@
+TEST 1: (1) and A(p_X)=M(2b)/M(b)^2. Expect G<=D<=2G, G<=I, A=exp(-D) to rounding.
+  200 random transfers: all inequalities held; max |A - exp(-D)| = 9.992007221626409e-16
+TEST 2: (3) slabs on a time circle. Expect I(slab0;slab1) <= G(g0)+G(g1)-G(b).
+  300 random cases, even gaps: violations = 0 ; smallest slack = -4.0726452136282536e-16
+  300 random cases, any positive gaps (PSD transfer): violations = 0
+TEST 3: (27) dropping labels. Expect A(tilde p) <= A(p) <= (r0 r1)^4 A(tilde p).
+  2000 random cases: violations = 0 ; largest (A/A_tilde)/(r0 r1)^4 = 1.0
+  designed case (perfectly correlated labels, r0=r1=2): A_tilde = 0.5000000000000002  A = 1, ratio = 1.9999999999999991  bound = 256
+TEST 4: (37) derivative of log affinity under unflagged letter refresh. Expect d/dz log A = E(z) >= 0.
+  40 random cases: max |finite difference - E(z)| = 2.9423992131683008e-09 ; log A(infinity)=0 held
+TEST 5: (47) error of the matching test. Expect e = (1/2)e^{-D}E_W e^{-|h|}, e^{-D}/(8 e k) <= e <= e^{-D}/2.
+  3000 random cases: violations = 0 ; smallest e/lower bound = 34.885968514354616
+TEST 6: Bessel inputs of (24). Expect I_{l+1}(z)/I_1(z) increasing in z; scalar ratio m0(beta/2)/m0(beta) bounded (-> 2^{3/2}).
+   beta=2  scalar ratio m0(beta/2)/m0(beta) = 1.931631
+   beta=3  scalar ratio m0(beta/2)/m0(beta) = 2.225708
+   beta=5  scalar ratio m0(beta/2)/m0(beta) = 2.519751
+   beta=10  scalar ratio m0(beta/2)/m0(beta) = 2.704414
+   beta=30  scalar ratio m0(beta/2)/m0(beta) = 2.791415
+   beta=100  scalar ratio m0(beta/2)/m0(beta) = 2.817679
+   beta=1000  scalar ratio m0(beta/2)/m0(beta) = 2.827365
+   beta=10000  scalar ratio m0(beta/2)/m0(beta) = 2.828321
+  monotone in beta for l<60 at the listed beta: True ; 2^{3/2} = 2.8284271247461903

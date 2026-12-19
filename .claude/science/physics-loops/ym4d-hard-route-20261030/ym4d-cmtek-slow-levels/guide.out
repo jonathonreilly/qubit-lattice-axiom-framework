@@ -1,0 +1,15 @@
+G1 worst relative excess of s_q over w: 1.149e-15; worst shortfall below 1-p_q: 3.442e-15
+G1b Haar moment formula, a=0..11, worst relative error 2.71e-14
+G2: 2D SU(2) on a spatial circle of D links (exact transfer eigenvalues (a_j/d_j)^D)
+  beta=2.0 q=2 D=16: max|lam~-lam|/lam0=1.000e+00 <= eps=1.000e+00; slow count exact=0 trunc=0
+  beta=2.0 q=4 D=16: max|lam~-lam|/lam0=9.618e-01 <= eps=9.994e-01; slow count exact=0 trunc=0
+  beta=2.0 q=8 D=16: max|lam~-lam|/lam0=9.093e-02 <= eps=2.921e-01; slow count exact=0 trunc=0
+  beta=2.0 q=16 D=16: max|lam~-lam|/lam0=2.294e-06 <= eps=1.813e-05; slow count exact=0 trunc=0
+G2 Weyl-sandwich violations: 0; Bessel normalization a_j/(d_j a_0)=I_(2j+1)/I_1 checked
+G3: free massive lattice scalar, Phi_2(D) vs log(1+theta) on the four shapes at time D
+  D=8 m=0.05: Phi_2=27.765952; w_j*log(1+theta_j) = 9.028418, 4.922545, 2.780899, 1.649463; sum=18.381324
+  D=8 m=0.2: Phi_2=8.748978; w_j*log(1+theta_j) = 1.937236, 1.261779, 0.868481, 0.632526; sum=4.700022
+  D=8 m=0.5: Phi_2=1.367304; w_j*log(1+theta_j) = 0.209855, 0.179695, 0.157282, 0.140196; sum=0.687028
+  D=8 m=1.0: Phi_2=0.077835; w_j*log(1+theta_j) = 0.010017, 0.009816, 0.009630, 0.009458; sum=0.038921
+G3 worst value of w_j log(1+theta_j) - Phi_2 (must be <= 0): -1.233e-02
+G3b worst (q-1)log(1+theta_qD(D)) - Phi_q(D) (must be <= 0): -4.589e+00

@@ -1,0 +1,11 @@
+scipy True
+numpy True
+pandas False
+cvxpy False
+clarabel False
+osqp False
+sympy True
+mpmath True
+ecos False
+highspy False
+scs False

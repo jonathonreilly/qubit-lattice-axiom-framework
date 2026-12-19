@@ -1,0 +1,9 @@
+beta=2.0 m=3: direct=3.976261e-05 formula=3.976261e-05 min c_i/c_0 (i<10)=-8.689e-29
+beta=2.0 m=4: direct=2.545516e-08 formula=2.545516e-08 min c_i/c_0 (i<10)=-8.689e-29
+beta=2.0 m=5: direct=1.527822e-11 formula=1.527669e-11 min c_i/c_0 (i<10)=-8.689e-29
+beta=8.0 m=3: direct=2.891878e-03 formula=2.891878e-03 min c_i/c_0 (i<10)=2.217e-23
+beta=8.0 m=4: direct=4.300386e-06 formula=4.300386e-06 min c_i/c_0 (i<10)=2.217e-23
+beta=8.0 m=5: direct=5.998853e-09 formula=5.998852e-09 min c_i/c_0 (i<10)=2.217e-23
+beta=32.0 m=3: direct=3.665889e-03 formula=3.665889e-03 min c_i/c_0 (i<10)=1.090e-13
+beta=32.0 m=4: direct=4.475142e-06 formula=4.475142e-06 min c_i/c_0 (i<10)=1.090e-13
+beta=32.0 m=5: direct=5.124125e-09 formula=5.124114e-09 min c_i/c_0 (i<10)=1.090e-13

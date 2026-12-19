@@ -1,0 +1,325 @@
+source	lines	object hit line numbers	last result or heading line	result/heading excerpt
+agy-exercise/APPROACH_REGISTRY.md	28		23	## Stop / Reopen Conditions
+agy-exercise/CruxExerciseAgy.lean	358			
+agy-exercise/README.md	26		12	## Deterministic Rerun Commands
+agy-exercise/emit_and_verify_lean.py	549			
+agy-exercise/exercise_certificates_results.json	129			
+agy-exercise/star_decimation_results.json	558			
+agy-exercise/test_star_decimation.py	520			
+agy-exercise/verify_exercise_certificates.py	661	556		
+briefs/items/gap-weakend-inventory-luna.item	3			
+library/cmtej-cruxledger-anthropic.md	174		174	RESULT: The entrance is not proved on either family, no lemma at a named coupling or scale is proved, and nothing in this run bears on the collective term. GUIDE (pre-registered, floating point): the candidate separating property 
+library/cmtej-cruxledger-openai.md	244		244	RESULT: PROVED that the literal collision-conditioned reduction in row 2271 can pass both proposed thresholds while a smooth neutral transfer has excited weight 1/256. Equation (1) repairs its sampling law. On the actual SA Wilson
+library/cmteu-campaign-check-1.md	169	11,115,169	167	RESULT: The replay proves the conditional implication to the faithful positive-side seed and its scalar gap consumer, together with F. Item 3 first fails when a floor and an anchor at S are used to identify B as the failing node w
+library/cmteu-campaign.md	543	541	543	RESULT: Stage 1 done; stopped at checkpoint 1; no stage 2 work. PROVED (Lean 4.33.1 kernel, axioms [propext, Classical.choice, Quot.sound], no sorry, own base build in r2350): the four-node architecture F, A, W, B implies the row 
+library/cmteu-check-coarse-links.md	161		161	RESULT: A HOLDS: for n >= max(p.n0, 5), cold V and late k above the floor, 16 log w_n(V) - log w_2n(V^up) <= 16 n^4 E/weight(floor(n/4)). It is proved by induction on depth (no minimizer needed; the infima are bounded below by 0),
+library/cmteu-check-cut-hulls.md	160		160	RESULT: All claimed estimates of row 2349 HOLD as hand proofs from the pinned release: (B), (H) for D^R (with an R-independent constant), (J), (K), (L), (M), (N), and the implications (O) ⇒ (P) and (P) ⇒ (Q) ⇒ (14); the depth-zero
+library/cmteu-check-sparse-haar.md	163		163	RESULT: All checked claims of row 2346 HOLD as hand proofs from the pinned release; no equation fails and no repair is needed. Proved: (2) for the whole log density from ColdExpansion plus level_shares_curvature_family at positive
+library/cmteu-cut-hulls.md	341		341	RESULT: The hand proofs establish the mixed cut-cost bound (B), uniform decay for the restricted Haar sum (H), and the same-exterior excursion bounds (J), (L) and (M) for the actual Wilson expansion. Matching one joined hull to tw
+library/cmteu-kernel-seed-check.md	158		158	RESULT: FAITHFUL for the three seed definitions and the requested conditional SU(2) gap and unique vacuum at ℓ = 2¹⁵r. CHECKED by Codex against the sources and by the Lean 4.33.1 kernel on replay. All 29 row-2344 theorems report p
+library/cmteu-kernel-seed.md	247		247	RESULT: PROVED (Lean 4.33.1 kernel, axioms [propext, Classical.choice, Quot.sound], no sorry): the seed is stated in Lean (`Phi2`, `entranceSet`, `SeedSA` in `GapChain/SeedStatement.lean`) and Reduction R-E is the kernel theorem `
+library/cmteu-owner-decisions-neon.md	22		7	## Q1. A sustained kernel-first campaign on the seed (OD-U1)
+library/cmteu-sparse-haar.md	230		230	RESULT: PROVED $|\Delta_A(k,n)|\le1/1000$ and row 2338's scalar allowance on the same common tail for every aligned $b\le n\le\eta_1 b^{4/3}$, including $n=8bL$ with $(8L)^4$ independent full-Haar links. On unbounded sides the fol
+library/exercise-skill-v2.md	1259	1211	1259	RESULT: process item, no physics claim. Delivered in this file: the evaluation of row 712 (productive as an audit of the lane's filters and habits: the valid form of the discard tests, the reading that the fixed-beta range is off 
+library/gap-afield-a-check-astra.md	537		537	RESULT: Row 1031 checked line by line from the pinned text before reading Opus; the core implications HOLD or HOLD AFTER CORRECTION as listed, NR-II's broad no-go claim FAILS at line 892, and A1–A10 require the stated scope correc
+library/gap-afield-a-check-opus.md	364		364	RESULT: Row 1033 check of row 1031 (W1), Claude Opus 5.5 max, same provider as the author, first failing step none: Theorem CR^c, Proposition VIR with Corollaries KB and ENT, the implication from (ENT-lat), Lemma Z4 with Z4', (P1)
+library/gap-afield-a-max.md	1057		1057	RESULT: Row 1031 (Claude Fable 5.2 max, one background agent of the MacBook lead session; checked by nobody; no numeric run; exercise skill at main 8b11ae2bb9, the slice of steps 6c-9). Ten ideas from probability and stochastic an
+library/gap-afield-b-check-astra.md	514		514	RESULT: HOLDS for BAR, CHAIN-4/NUC, RISE/AMP, NOCS, FP-U1 and TRI/SPH/SPH-LC on their stated domains; CAS-0/GS HOLD given CE/CR, and GS-dir/GS-eq HOLD given ZD-c, including the factor 15, the 5.7 x 10^(-10) instance and log 2 shar
+library/gap-afield-b-check-opus.md	428		428	RESULT: Row 1049 (Claude Opus 5.5 max, Mac mini worker 3, same provider as row 1032's author, not an audit, no numeric run): Section 7 of row 1032 has no failing line. HOLDS: BAR (with BAR-lat), CHAIN-4, NUC, CAS-0, RISE, AMP, GS-
+library/gap-afield-b-max.md	491		491	RESULT: Row 1032 (Claude Fable 5.2 max, Mac mini worker 2, one session at 594d6491b; checked by nobody; no numeric run; exercise skill at main 8b11ae2bb9, the slice of its steps 6c-9). Thirteen ideas from quantum many-body theory 
+library/gap-assume-opus.md	548	142,147,149,397,401	548	RESULT: no mass gap is proved and no route through the order-one regime was found; top ideas: (1) the binary icosahedral test does not bind at order one (freezing near beta 5.7, GUIDE) while Q_8 (about 1.15) and the binary tetrahe
+library/gap-band-ledger-opus.md	262	259	202	RESULT: In y = bare Wilson beta (card units, beta(1 - tr U_p/2)), the proved band is (0.36092, y_F): strong endpoint (sqrt 37 - 5)/3 = 0.36092 (row 836 seed and gap, check 841; Wilson weight only, no endpoint for effective actions
+library/gap-bridge-exercise-check-astra.md	440	257	440	RESULT: MON-T, NO-MON, CONT and MON-L-cov FALSE HOLD; RP-ANI's consequence, C4–C5, CA-FAIL, the U(1) filter and the route table need the corrections above; the MON-L class refutation, LIN-perp and BR-6/BR-7 strength claims FAIL at
+library/gap-bridge-exercise-check-opus.md	703		703	RESULT: Row 1075 (Claude Opus 5.5 max, laptop subagent; same-provider line-by-line check of row 1072, not independent): no item FAILS. HOLDS: Remark RP-ANI; Lemma MON-T (Schur step and analytic-zero step checked, Claim S2 re-deriv
+library/gap-bridge-exercise-opus.md	506		506	RESULT: Row 1072 (Claude Opus 5.5 high, laptop subagent, unchecked): no bridge is proved and (W) does not move. Surviving mechanisms: BR-2, face first then descent in beta_L (wounded; first open statements (FACE-SG) along the face
+library/gap-crux-exercise-agy.md	797	108,747	797	RESULT: Exercise Steps 0–9 completed (and adversarially audited/repaired) at the 4D SU(2) crux; intermediate-coupling band [0.44, 2^2800] along calibrated cutoffs remains OPEN (not solved), while Step 3 & Step 8 prove (repo standi
+library/gap-crux-exercise-astra.md	1533		1533	RESULT: ARGUED, not independently checked: GC1–GC3 refute the specified full-L² physical-block pair criterion on weak-bare-coupling Wilson SU(2); A1–A4/GC4 give a conditional gauge-invariant scalar-gap route, and B1–B4/C1–C2 delim
+library/gap-crux-exercise-max.md	60		46	## Step 1. The wall, stated twice
+library/gap-crux-exercise-r858-max.md	404		390	### 4.H Ranking, and what Step 4 gives
+library/gap-crux-exercise2-check-astra.md	360		360	RESULT: HOLDS — F5's variational inequality, TD and its zero-thermal-sum law, CX1, and untwisted Z2 TS for beta>=5/2 with theta=1,C=log2,n0=8; HOLDS AFTER CORRECTION — F5's square-root interpretation and Theorem E with its actual 
+library/gap-crux-exercise2-max.md	637		637	RESULT: no route past the wall and no mass gap; the fresh pass re-derived the lane's idea list (row 859) almost one for one, which I read as saturation of reformulations for this model (reading). PROVED here, elementary and unchec
+library/gap-crux-exercise3-check-astra.md	249		249	RESULT: W1 completed at df74a7421. PT(a)–(d) HOLD under their inputs; PT1, KF(c), KF1 and the specified filter rows require the stated domain and premise corrections; KF(a)–(b) HOLD conditionally; KF(d)'s compulsory-number inferen
+library/gap-crux-exercise3-check-opus.md	289		289	RESULT: Check of row 998 (W1; Claude Opus 5.5 max, Mac mini worker 3, same provider as the author Claude Fable 5.2; no numeric run, no fetch). HOLDS: Lemma PT (a)-(d) (the tensor product with the gauge projection, f = f_1 + f_2), 
+library/gap-crux-exercise3-max.md	977		977	RESULT: Row 998 (Claude Fable 5.2 max, Mac mini worker 1; author, checked by no one; no numeric run; exercise skill at main 8b11ae2bb9 followed, steps 0 to 9). The wall is NOT passed and NOT priced more exactly than rows 708 and 7
+library/gap-crux-exercise4-check-opus.md	506		506	RESULT: Check of row 1003 (Claude Opus 5.5 max, same provider as the author; not an audit). (i) Lemma NP0, Proposition NP and Section 6.1 HOLD (tests (a)-(e) pass; Lemma PT runs with an Ising factor). Corollary NP1 HOLDS AFTER COR
+library/gap-crux-exercise4-max.md	783		783	RESULT: Row 1003 (Claude Fable 5.2 max, Mac mini worker; checked by no one; one small control run under the numeric lock). (1) Audit of the row 1002 filter: PROVED as logic that the 2D O(N) filter is not a test in the skill's vali
+library/gap-exercise-check-astra.md	167		167	RESULT — Row 1306. The periodic cancellation, crossing inequalities, and both Casimir bounds HOLD. The universal $1/71$ ceiling, cancellation of unequal magnetic shifts, exclusion of mixed twisted products, and identification of a
+library/gap-exercise-check-astra62.md	72		72	RESULT: HOLDS AFTER CORRECTION for the volume-uniform rate five (PROVED) and the independent finite recounts (ARGUED). The printed numerical proof of Lemma T fails at the decimal ceiling (K2, repairable proof step). The corrected 
+library/gap-exercise-dirzeropoint-opus.md	972		972	RESULT: Row 1302 gap-exercise-dirzeropoint-opus (Claude Opus 5.5 max, laptop subagent, 15:54Z-16:42Z by date -u; repo exercise skill steps 0-9 at origin/main 8b11ae2bb, --subagents 0, GOAL.md contract in place of the framework ref
+library/gap-exercise-fable-2128.md	344		344	RESULT: success conditions met: (1) a corrected filter, with checked-by-author evidence only: filter (i) is answered by proof (Lemma L, PROVED unchecked: row 2120's rate 5 is volume-uniform, so the kill stands and the walk cap is 
+library/gap-face-exercise-check-astra.md	588		588	RESULT: C1, C2, C3, C7, C15, the factor-four conversion and N1a's source ranges HOLD; C2', C4, C5(a) and C6 HOLD AFTER CORRECTION; C14's unconditional classification and the stated F4-KP-to-T reduction FAIL. No mass gap or status 
+library/gap-face-exercise-check-opus.md	875		875	RESULT: Row 1105 (Claude Opus 5.5 max, laptop subagent; same-provider check of row 1103 by Claude Fable 5.2): HOLDS: beta = 4 beta_theirs and the N1a ranges (1/12, 1/6), C1, C2, C3, C7, C15. HOLDS AFTER CORRECTION: C2' (the total-
+library/gap-face-exercise-fable.md	1554		1554	RESULT: Row 1103 (Claude Fable 5.2 high, laptop subagent; checked by no one; two exact enumeration runs, guides only): no bridge is proved, the wall does not move, and no mass gap is claimed. ARGUED by hand: Lemma C2 (a leaf orien
+library/gap-flux-exercise-check.md	561		561	RESULT: All 20 requested named statements HOLD; EV-L survives. Correct the general admissibility, no-crossing and sequence-scope prose, and credit the earlier mixture argument. No seed or SU(2) (KP) is proved; no status is granted
+library/gap-flux-exercise.md	690		690	RESULT: argued, not checked by another model: (1) Theorem EV-L: on centre-blind local observables the periodic torus state equals the flux-free (centre-even) state up to an explicit error, so small even-sector thermal sums on all 
+library/gap-form-exercise.md	645	78,284,325,331,382,424,571	645	"RESULT: argued, not checked by another model: (1) F3: the form ""base, one-way step, sufficiency"" is satisfied by every model with a seed, with the base at the seed size; its only content is a base far below the seed size, which th"
+library/gap-invent-selective-check-astra.md	180		180	RESULT: WN(i)–(iii), WN2, TWIST, JEN(i)–(ii) and SLAB's identity HOLD; WN1/WN3 HOLD AFTER the common-mean/unpinned-torus corrections. The unrestricted pinned diagonal-cost claim and the stated JEN scaling FAIL by explicit hand-che
+library/gap-invent-selective-check.md	473		473	RESULT: Row 1015 (Claude Opus 5.5 max, Mac mini worker 3; check of row 1013's W1 and W2; same provider as the author, so not independent; no numeric run): W1 first failing step none, tests (a)-(e) PASS; Lemma WN (i)-(iii), Corolla
+library/gap-invent-selective-max.md	299		299	RESULT: Row 1013 (Claude Fable 5.2 max, Mac mini worker 2; author, checked by no one; no numeric run, no literature search). (1) Ten design rules R1-R10 reconstructed from OpenAI's 2D texts, each with its place (a reconstruction, 
+library/gap-obstruction-inventory.md	170		170	RESULT: 64 obstructions inventoried (12 HIGH, 18 MEDIUM, 34 LOW); the HIGH items are unchecked or numerically based closures that still steer: twin gates in the crux card (G1), the 0.5-0.55 local cap and Lemma FLOOR (S2), row 1867
+library/gap-outside-box-check.md	447		447	"RESULT: Row 1008 (check of row 1004, work items W1 and W2; Claude Opus 5.5 max, same provider as the author, not a cross-provider check; first failing step none). W1: (i-b) Lemma LYP2 HOLDS; (i) Lemma LYP HOLDS, and its sentence """
+library/gap-outside-box-max.md	442		442	RESULT: Row 1004 (frame changes for the gap; Claude Fable 5.2 max; checked by no one). No frame change found here moves the wall: of eighteen ideas in the five seed families, sixteen are already on file, twelve in whole and four i
+library/gap-registry-after-checks-max.md	859	124	859	RESULT: Row 1021 (Claude Fable 5.2 max, Mac mini worker 1; author, checked by no one; no numeric run, no literature search, no subagents). (1) Table of every discard verdict, filter and lead rule with its status after the fourteen
+library/gap-shape-exercise-astra.md	900		900	RESULT: SMALL-RANGE ADVANCE, MAIN CRUX OPEN — hand proofs of the tilted-S^3 gap 3 and the gauge-invariant reserve H_m>=9E/8 give the uniform twisted Wilson diffusion bound (C7) for beta<11/48; same-family diagnostic checks found n
+library/gap-wall-assume-check-astra.md	206		206	RESULT: Row 901: the VAR-SLAB moment identities, twisted symmetry, Poincare inequality and conditional FR reduction HOLD (correct G's force description); Proposition W1-t, W4-uni, W3-psi and W2-L2 HOLD on their stated domains; W1-
+library/gap-wall-assume-max.md	458		458	RESULT: Row 899 (Claude Fable 5.2 max; checked by no one): the assumptions exercise was run once on the five walls, each with what is proved, every assumption, and what follows if it is dropped (escapes marked REAL, COSMETIC, UNKN
+library/gap-wall-assumptions-opus.md	630	83,89,413,499,500,508,510,589	630	RESULT: Row 1052 (Claude Opus 5.5 high, unchecked): the first-principles exercise (inventory, 62 assumptions with what-if-wrong, Elon pass) mainly found again the lane's map (rows 712-1004, 838 above all); C8 corrected (2D O(N) ga
+library/gap-weakend-inventory-luna.md	122		122	RESULT: Explicit `y_F` is blocked by the existential eventual-floor witnesses `y_F,y_C,y_D,y_G,y_R,y_P` and existential admissible side/assignment `L₀,T`; explicit trajectory heights are separately blocked by `NoEscapingLevel`'s q
+library/open-registry.md	1032		1022	## Rows added 2026-11-27 (lead): (W-mix) and (T-down) rows 1600-1622
+ym4d-exercise-1208/ROW_INDEX.md	2334	1065,1103,1245,1567,2046,2184,2304,2334	1	# FINISH.md row index, rows 1-2352 (2330 rows)
+ym4d-exercise-1208/committee-snapshot/A-fable.md	290		266	## 9. Checks made, and what stays unchecked
+ym4d-exercise-1208/committee-snapshot/A-opus.md	693	86	665	result on layer X, and by what independent method was that checked?
+ym4d-exercise-1208/committee-snapshot/B-fable.md	283		277	## 10. Odds, and what I did and did not check
+ym4d-exercise-1208/committee-snapshot/B-opus.md	648		632	## 11. Credits
+ym4d-exercise-1208/committee-snapshot/C-fable.md	404	276	68	Result: most claims match. Ten do not (R7 to R10, R15 to R17, R19 to R21), and one more (R18) rests on a recalled result. The line numbers are those of `answer-R.md`.
+ym4d-exercise-1208/committee-snapshot/C-opus.md	586	84,584	538	## 6. Checks I ran, and what I did not check
+ym4d-exercise-1208/committee-snapshot/D-opus.md	1144	150	329	verdict. Its value is as the first rung of a ladder.
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-2d-average.txt	34			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-2d-check.txt	36			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-contraction-check.txt	25			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-junction.txt	37			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-neutral-twobox.txt	52			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-positivity-screen.txt	45			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-screen-check.txt	23			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-slab-kernel.txt	37			
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-stress-word.txt	31	1		
+ym4d-exercise-1208/committee-snapshot/F-opus/brief-target-transfer.txt	34	22		
+ym4d-exercise-1208/committee-snapshot/F-opus/consensus.md	283	121	19	"result row and no `library/cmte-*` output is on file yet. `index.md` lists the overlaps. ""LANE"" is"
+ym4d-exercise-1208/committee-snapshot/F-opus/index.md	107		92	## Wave 2 (briefs written after wave 1 reports, because they depend on its results)
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-check-junction.txt	65			
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-check-twist.txt	55			
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-check-wide.txt	62	25		
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-coupling-window.txt	63			
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-exit.txt	132	12	132	result before anything builds on it.
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-lit-crossover.txt	58		26	"result of Ding, Huang and Yang (row 2200 cites it as ""DHY, Theorem 1.1""). For each source: the exact"
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-long-step.txt	159	11		
+ym4d-exercise-1208/committee-snapshot/G-opus/brief-short-step.txt	136	12		
+ym4d-exercise-1208/committee-snapshot/G-opus/index.md	78		76	result; the direct-crossing neutral lines (rows 2199, 2211, 2213, 2216), which wait for a named
+ym4d-exercise-1208/committee-snapshot/G-opus/report.md	356	198	347	## 7. What I did not check
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-check-mixture.txt	88			
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-check-wallcharge.txt	91		8	result steers capacity only after a model of another provider checks it. You are that check.
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-flux-bridge.txt	106			
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-lit-neutral.txt	61			
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-neutral-exit.txt	148	116		
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-open-crux.txt	107			
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-window-step.txt	125			
+ym4d-exercise-1208/committee-snapshot/H-opus/brief-window-tool.txt	112			
+ym4d-exercise-1208/committee-snapshot/H-opus/index.md	29		1	# Phase H (Claude Opus synthesizer): briefs, providers and run order
+ym4d-exercise-1208/committee-snapshot/H-opus/report.md	131		124	## 9. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-box-gap.txt	107			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-check-blocktest.txt	67			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-check-crossing.txt	65			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-check-formL.txt	64		57	RESULT line that says whether the order-g^0 obstruction holds, for which class of references, and given
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-check-thermalport.txt	66			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-formL-noise.txt	75			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-lit-tools.txt	56			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-scale-reach.txt	89			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-su2-flux-order.txt	91			
+ym4d-exercise-1208/committee-snapshot/I-opus/brief-window-covariance.txt	80			
+ym4d-exercise-1208/committee-snapshot/I-opus/index.md	34		1	# Phase I (Claude Opus synthesizer): briefs, providers and run order
+ym4d-exercise-1208/committee-snapshot/I-opus/report.md	174		169	## 8. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-check-columntools.txt	70			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-check-ledgers.txt	76			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-check-neutralprop.txt	103			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-check-oneneutralphase.txt	77			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-crux-ledger.txt	125			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-ledger-guide.txt	65			
+ym4d-exercise-1208/committee-snapshot/J-opus/brief-neutral-propagation.txt	99	76	90	RESULT line. Lean 4.36.0 kernel for any finite computation that is a proof step. In that kernel,
+ym4d-exercise-1208/committee-snapshot/J-opus/index.md	49		1	# Phase J (Claude Opus synthesizer): briefs, providers and run order
+ym4d-exercise-1208/committee-snapshot/J-opus/report.md	300		295	## 8. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-check-mixedgrowth.txt	65	1	60	RESULT line.
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-check-neutralprop.txt	110			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-check-slowlevels.txt	108			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-check-uvanchor.txt	111			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-check-walltail.txt	98			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-crossover.txt	159			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-scale-guide.txt	63			
+ym4d-exercise-1208/committee-snapshot/K-opus/brief-uv-anchor.txt	111			
+ym4d-exercise-1208/committee-snapshot/K-opus/index.md	59		47	"## Check briefs for rows 2299, 2300 and 2303 (owner: ""Yes, write and run"")"
+ym4d-exercise-1208/committee-snapshot/K-opus/report.md	268		263	## 8. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/L-opus/brief-check-crossover.txt	82			
+ym4d-exercise-1208/committee-snapshot/L-opus/brief-check-wallrunning.txt	88			
+ym4d-exercise-1208/committee-snapshot/L-opus/brief-crux.txt	146			
+ym4d-exercise-1208/committee-snapshot/L-opus/brief-wall-running.txt	99		21	result carries to the next scale; do not claim more.
+ym4d-exercise-1208/committee-snapshot/L-opus/index.md	70		47	"## Check brief for row 2312 (owner: ""Yes, write and run"")"
+ym4d-exercise-1208/committee-snapshot/L-opus/report.md	367		361	## 10. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/M-opus/brief-crux.txt	169			
+ym4d-exercise-1208/committee-snapshot/M-opus/index.md	61		1	# Phase M (Claude Opus synthesizer): briefs, providers and run order
+ym4d-exercise-1208/committee-snapshot/M-opus/report.md	392		387	## 10. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/N-opus/brief-crux.txt	205			
+ym4d-exercise-1208/committee-snapshot/N-opus/index.md	69		1	# Phase N (Claude Opus synthesizer): briefs, providers and run order
+ym4d-exercise-1208/committee-snapshot/N-opus/report.md	253		247	## 10. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/O-opus/brief-check-complete-cuts.txt	101			
+ym4d-exercise-1208/committee-snapshot/O-opus/brief-complete-cuts.txt	128			
+ym4d-exercise-1208/committee-snapshot/O-opus/brief-crux.txt	239	119		
+ym4d-exercise-1208/committee-snapshot/O-opus/brief-sources-check.txt	117			
+ym4d-exercise-1208/committee-snapshot/O-opus/index.md	112		86	## Update after row 2328 (Phase O, Opus)
+ym4d-exercise-1208/committee-snapshot/O-opus/report.md	204	29,36,41,42	199	## 10. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/P-opus/brief-boundary-influence.txt	143			
+ym4d-exercise-1208/committee-snapshot/P-opus/brief-crux.txt	250	115		
+ym4d-exercise-1208/committee-snapshot/P-opus/index.md	98		89	## Owner decisions waiting (report.md §8)
+ym4d-exercise-1208/committee-snapshot/P-opus/report.md	250		246	## 11. Not checked in this synthesis
+ym4d-exercise-1208/committee-snapshot/Q-opus/brief-crux.txt	250			
+ym4d-exercise-1208/committee-snapshot/Q-opus/index.md	72		65	## Owner decisions waiting (report §8)
+ym4d-exercise-1208/committee-snapshot/Q-opus/report.md	291		285	## 9. Not checked, and limits
+ym4d-exercise-1208/committee-snapshot/R-opus/brief-crux.txt	146			
+ym4d-exercise-1208/committee-snapshot/R-opus/index.md	38		36	## Gate reading for other synthesizers' briefs (logistics; the lead applies Q5 mechanically)
+ym4d-exercise-1208/committee-snapshot/R-opus/report.md	383		376	## 9. Not checked, and limits
+ym4d-exercise-1208/committee-snapshot/S-opus/brief-crux.txt	167			
+ym4d-exercise-1208/committee-snapshot/S-opus/index.md	44		40	## Rows 2338 and 2339 (report §2)
+ym4d-exercise-1208/committee-snapshot/S-opus/report.md	233		226	## 9. Not checked, and limits
+ym4d-exercise-1208/committee-snapshot/S-opus/screen-grok.md	89		83	## 4. Limits
+ym4d-exercise-1208/committee-snapshot/T-opus/index.md	24		1	# Phase T (Claude Opus synthesizer): briefs, kinds, providers and run order
+ym4d-exercise-1208/committee-snapshot/T-opus/report.md	228		218	## 8. Limits
+ym4d-exercise-1208/committee-snapshot/U-opus/brief-campaign-check.txt	51			
+ym4d-exercise-1208/committee-snapshot/U-opus/brief-campaign.txt	157			
+ym4d-exercise-1208/committee-snapshot/U-opus/brief-kernel-seed-check.txt	55			
+ym4d-exercise-1208/committee-snapshot/U-opus/brief-kernel-seed.txt	85			
+ym4d-exercise-1208/committee-snapshot/U-opus/index.md	33		1	# Phase U (Claude Opus synthesizer): briefs, kinds, providers and run order
+ym4d-exercise-1208/committee-snapshot/U-opus/report.md	233		228	## 8. Limits
+ym4d-exercise-1208/committee-snapshot/U-opus/screen-qf.md	67		34	## Verdict and reasons
+ym4d-exercise-1208/committee-snapshot/carbon-A/A-carbon.md	243		231	## 7. What a Team Like Ours Should NOT Spend Effort On
+ym4d-exercise-1208/committee-snapshot/carbon/B-carbon.md	265	30,81,265	242	## 7. What a Team Like Ours Should NOT Spend Effort On
+ym4d-exercise-1208/committee-snapshot/carbon/C-carbon.md	250	240	237	### 4.3 Summary of Concrete Additions Adopted Into Our Revised Plan (`B-carbon.md`)
+ym4d-exercise-1208/committee-snapshot/carbon2-A/A-carbon.md	333	33,242,274	325	## Summary Architecture at a Glance
+ym4d-exercise-1208/committee-snapshot/carbon2/A-carbon.md	333	33,242,274	325	## Summary Architecture at a Glance
+ym4d-exercise-1208/committee-snapshot/carbon2/B-carbon.md	342	19,27,30,102,150	335	## Summary Blueprint at a Glance
+ym4d-exercise-1208/committee-snapshot/charter.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-A/A-codex.md	101	7,93	91	## The first allocation of work
+ym4d-exercise-1208/committee-snapshot/codex-B/B-codex.md	139	9,62,123,127	131	## How I would use the team
+ym4d-exercise-1208/committee-snapshot/codex-C/C-codex.md	59	57	51	## Decisions I would make now
+ym4d-exercise-1208/committee-snapshot/codex-D/D-codex.md	171	9	114	## Disagreements left open
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-common-limit.txt	15	5		
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-cutoff-carry.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-exact-blocking.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-local-spectrum.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-neutral-collars.txt	16			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-neutral-positivity.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-open-crux.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-pressure-or-purity.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-singlet-junction.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-slab-response.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-spin-sewing.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-spin-template.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-stress-words.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-F/brief-wilson-sewing.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-F/consensus.md	48	7	42	## What can wait
+ym4d-exercise-1208/committee-snapshot/codex-F/index.md	24		1	# Phase F dispatch
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-calibrated-carry.txt	17			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-frame-rectangle.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-local-weight.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-neutral-coherence.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-period-calibration.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-signed-pressure.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-spin-exit.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-thermal-fields.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-ward-moment.txt	14	1,3		
+ym4d-exercise-1208/committee-snapshot/codex-G/brief-winding-column.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-G/index.md	20		1	# Phase G dispatch
+ym4d-exercise-1208/committee-snapshot/codex-G/report.md	120	9	65	## Decisions for the next round
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-dressed-shell.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-neutral-exit.txt	9	9		
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-period-response.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-signed-exterior.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-signed-susceptibility.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-thermal-port.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-wall-floor.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-ward-normalization.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-H/brief-wilson-entrance.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-H/index.md	19		1	# Phase H dispatch
+ym4d-exercise-1208/committee-snapshot/codex-H/report.md	152	7	107	## Evidence and verification
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-averaged-step.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-loop-witness.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-neutral-slice.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-noise-vertex.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-one-neutral-phase.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-periodic-flux.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-selected-fields.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-signed-seams.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-I/brief-wide-stiffness.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-I/index.md	21		1	# Phase I dispatch
+ym4d-exercise-1208/committee-snapshot/codex-I/report.md	112		76	## Evidence and verification
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-compact-block.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-flux-average.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-loop-transfer.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-mixed-growth.txt	9	3		
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-neutral-phase.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-neutral-resolution.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-neutral-volume.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-odd-susceptibility.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-replica-response.txt	9			
+ym4d-exercise-1208/committee-snapshot/codex-J/brief-signed-stiffness.txt	11			
+ym4d-exercise-1208/committee-snapshot/codex-J/index.md	24		1	# Phase J dispatch
+ym4d-exercise-1208/committee-snapshot/codex-J/report.md	118		83	## Verification and provenance
+ym4d-exercise-1208/committee-snapshot/codex-K/brief-aligned-twists.txt	17			
+ym4d-exercise-1208/committee-snapshot/codex-K/brief-mixed-contacts.txt	15	1		
+ym4d-exercise-1208/committee-snapshot/codex-K/brief-neutral-seed.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-K/brief-slow-levels.txt	17			
+ym4d-exercise-1208/committee-snapshot/codex-K/brief-wall-tail.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-K/index.md	27		17	## Decisions after the first results
+ym4d-exercise-1208/committee-snapshot/codex-K/report.md	122		78	## The next tests and the stopping decisions
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-check-crossover.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-contact-radius.txt	13			
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-cylinder-splitting.txt	19			
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-integer-aspects.txt	17			
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-october-anchor.txt	17			
+ym4d-exercise-1208/committee-snapshot/codex-L/brief-wall-current.txt	19			
+ym4d-exercise-1208/committee-snapshot/codex-L/index.md	24		16	## Decisions that change priority
+ym4d-exercise-1208/committee-snapshot/codex-L/report.md	108		77	## Early exits and use of the machines
+ym4d-exercise-1208/committee-snapshot/codex-M/brief-october-vacuum.txt	27			
+ym4d-exercise-1208/committee-snapshot/codex-M/brief-slab-logarithm.txt	24			
+ym4d-exercise-1208/committee-snapshot/codex-M/brief-spatial-trace.txt	20			
+ym4d-exercise-1208/committee-snapshot/codex-M/brief-twisted-pair.txt	20			
+ym4d-exercise-1208/committee-snapshot/codex-M/index.md	27		23	## Existing holds
+ym4d-exercise-1208/committee-snapshot/codex-M/report.md	100		65	## Consensus, choices and stop conditions
+ym4d-exercise-1208/committee-snapshot/codex-N/brief-check-pinned-push.txt	18			
+ym4d-exercise-1208/committee-snapshot/codex-N/brief-crux.txt	26			
+ym4d-exercise-1208/committee-snapshot/codex-N/brief-infrared-stress.txt	22	10,20		
+ym4d-exercise-1208/committee-snapshot/codex-N/brief-pinned-cuts.txt	23			
+ym4d-exercise-1208/committee-snapshot/codex-N/index.md	23		14	## Decisions after each return
+ym4d-exercise-1208/committee-snapshot/codex-N/report.md	96	3,47,63	68	## Evidence and dispatch status
+ym4d-exercise-1208/committee-snapshot/codex-O/brief-collar-check.txt	18			
+ym4d-exercise-1208/committee-snapshot/codex-O/brief-collar-wilson.txt	19			
+ym4d-exercise-1208/committee-snapshot/codex-O/brief-crux.txt	23			
+ym4d-exercise-1208/committee-snapshot/codex-O/brief-neutral-seed.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-O/index.md	21		14	## How to use the returns
+ym4d-exercise-1208/committee-snapshot/codex-O/report.md	91	11,25	56	### Why test this budget at a shrinking mesh
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-check-crux-carbon.txt	44			
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-check-pinned-clusters.txt	30			
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-crux.txt	44	19		
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-neutral-seed.txt	15			
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-periodic-return-tail.txt	29			
+ym4d-exercise-1208/committee-snapshot/codex-P/brief-pinned-clusters.txt	39			
+ym4d-exercise-1208/committee-snapshot/codex-P/index.md	61		51	## Update after row 2333
+ym4d-exercise-1208/committee-snapshot/codex-P/report.md	89	9	62	## Agreement, remaining choices and use of the team
+ym4d-exercise-1208/committee-snapshot/codex-Q/brief-low-energy-complement.txt	42			
+ym4d-exercise-1208/committee-snapshot/codex-Q/index.md	24		17	## Earlier reservations and owner decisions
+ym4d-exercise-1208/committee-snapshot/codex-Q/report.md	84	7,53	48	## Consensus, disagreement and allocation
+ym4d-exercise-1208/committee-snapshot/codex-R/brief-crux.txt	250			
+ym4d-exercise-1208/committee-snapshot/codex-R/brief-flat-flow-check.txt	29			
+ym4d-exercise-1208/committee-snapshot/codex-R/index.md	20		14	## Decisions on return
+ym4d-exercise-1208/committee-snapshot/codex-R/report.md	132		77	## Consensus, disagreement and what would change the allocation
+ym4d-exercise-1208/committee-snapshot/codex-S/brief-crux.txt	146			
+ym4d-exercise-1208/committee-snapshot/codex-S/index.md	23		13	## What would change the run order
+ym4d-exercise-1208/committee-snapshot/codex-S/report.md	136		74	## Where the bake-off agrees and where it can still decide something
+ym4d-exercise-1208/committee-snapshot/codex-S/screen-grok.md	11		1	# Grok 4.7 mechanism screen
+ym4d-exercise-1208/committee-snapshot/codex-T/brief-crux.txt	167			
+ym4d-exercise-1208/committee-snapshot/codex-T/index.md	12		1	# Phase T probe index
+ym4d-exercise-1208/committee-snapshot/codex-T/report.md	114	64	66	## First calculations and stopping decisions
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-check-coarse-links.txt	23			
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-check-cut-hulls.txt	23			
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-check-sparse-haar.txt	21			
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-crux.txt	167			
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-cut-hulls.txt	25			
+ym4d-exercise-1208/committee-snapshot/codex-U/brief-sparse-haar.txt	32			
+ym4d-exercise-1208/committee-snapshot/codex-U/index.md	67		61	## Update after row 2351
+ym4d-exercise-1208/committee-snapshot/codex-U/report.md	127		127	RESULT: The last blocking kernel gives an exact expression for integrating any chosen coarse links and a uniform bound for adding one link. I derived a candidate two-volume bound on repeated cold fields. Cancellation for a positiv
+ym4d-exercise-1208/committee-snapshot/committee.log	194	192,193		
+ym4d-exercise-1208/committee-snapshot/dispatch-queue.md	193	148	182	"## 2026-12-08 Phase U (owner: ""Ok so how do we get past being stuck then? ... Do that for our problem?"")"
+ym4d-exercise-1208/committee-snapshot/grok2-A/A-grok.md	298	23,56,75,153,255	292	## Sources I actually used
+ym4d-exercise-1208/committee-snapshot/grok2/A-grok.md	298	23,56,75,153,255	292	## Sources I actually used
+ym4d-exercise-1208/committee-snapshot/grok2/B-grok.md	269	71	263	## Sources in the record I used
+ym4d-exercise-1208/committee-snapshot/neon-od/recommendations.md	83	26,29	75	## Summary Table
+ym4d-exercise-1208/committee-snapshot/neon-od2/recommendations.md	52		46	## Summary Table
+ym4d-exercise-1208/committee-snapshot/neon-od3/recommendations.md	22		7	## Q1. A sustained kernel-first campaign on the seed (OD-U1)
+ym4d-exercise-1208/committee-snapshot/process-appendix.txt	6			

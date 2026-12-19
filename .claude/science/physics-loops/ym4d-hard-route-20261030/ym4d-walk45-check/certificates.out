@@ -1,0 +1,26 @@
+cert_45_r10.out T,S,Z,H,U,P floors at 1e12 66944224320585 151698377046 3331255816 7547848467 148757610252 4929582119
+  at 1e15: r upper 194871275759812 x exp lower 195462381672873 fugacity margin lower 591105913061 c-b-P lower 417732589
+  displayed one-sided decimals: r upper True x exp lower False true x exp at 1e15 195462381672873 195462381672874
+  printed r_lower <= true r True true r floor at 1e22 1948712757598117316531
+cert_45_r10_row2165const.out T,S,Z,H,U,P floors at 1e12 67013939471208 151794306774 3331539198 7548415232 148853539980 4931453275
+  at 1e15: r upper 194871275759812 x exp lower 195449409047930 fugacity margin lower 578133288118 c-b-P lower 8546576871
+  displayed one-sided decimals: r upper True x exp lower False true x exp at 1e15 195449409047930 195449409047931
+  printed r_lower <= true r True true r floor at 1e22 1948712757598117316531
+cert_45_r11.out T,S,Z,H,U,P floors at 1e12 74351590981917 164145019090 3163945079 6762645381 161190897001 4772633962
+  at 1e15: r upper 194871275759812 x exp lower 195707706391574 fugacity margin lower 836430631762 c-b-P lower 365887638
+  displayed one-sided decimals: r upper True x exp lower False true x exp at 1e15 195707706391574 195707706391575
+  printed r_lower <= true r True true r floor at 1e22 1948712757598117316531
+cert_endpoint.out T,S,Z,H,U,P floors at 1e12 74352976649083 164146960675 3163946761 6762648746 161192838586 4772665041
+  at 1e15: r upper 195705830481693 x exp lower 195707601243641 fugacity margin lower 1770761948 c-b-P lower 334809174
+  displayed one-sided decimals: r upper True x exp lower False true x exp at 1e15 195707601243641 195707601243642
+  printed r_lower <= true r False true r floor at 1e22 1957058304816923119183
+optimum, reserve copies 0 beta bracket numerators / 1e10 8036186572 8036186573
+  beta numerator 8036186572 x bracket / 1e16 1986951484837155 1986951484837156 margin bounds / 1e18 22725242 22725342
+  beta numerator 8036186573 x bracket / 1e16 1986951484837143 1986951484837144 margin bounds / 1e18 -388085 -387985
+optimum, reserve copies 1 beta bracket numerators / 1e10 8036186568 8036186569
+  beta numerator 8036186568 x bracket / 1e16 1986951484801680 1986951484801681 margin bounds / 1e18 22163975 22164075
+  beta numerator 8036186569 x bracket / 1e16 1986951484801668 1986951484801669 margin bounds / 1e18 -949352 -949252
+cube-only ceiling exceeds 0.19805; fixed parameters fail at 0.80362
+x 397/2000 old Z,H and new Z,H floors 0.008053216121 0.021505733704 0.003316439985 0.007518866876
+x 3971/20000 old Z,H and new Z,H floors 0.008243367833 0.021896321424 0.003331255816 0.007547848467
+endpoint finite S, finite U, ordinary tail floors 0.059964209846 0.057010087757 0.104182750828

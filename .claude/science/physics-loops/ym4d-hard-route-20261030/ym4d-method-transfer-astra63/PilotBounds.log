@@ -1,0 +1,6 @@
+Free 80%; load 1.34 1.58 1.68
+61363d58f5991b4651f49c2908bea84d918fe52d75c25e026bba80a69d617af2  PilotBounds.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.PilotBounds.exps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotBounds.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.PilotBounds.tail' depends on axioms: [propext, Classical.choice, Quot.sound]

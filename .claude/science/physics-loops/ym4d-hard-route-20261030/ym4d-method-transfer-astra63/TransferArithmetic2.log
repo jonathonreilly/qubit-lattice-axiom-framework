@@ -1,0 +1,7 @@
+Free 71%; load 1.50 1.63 1.58
+23ca02119a41e20dd443c15b5a2f165d1b79d1ae38e3d83a2407d0dc093d5b1a  TransferArithmetic2.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rectangleScale' does not depend on any axioms
+'R2456.narrowMargins' does not depend on any axioms
+'R2456.transferShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.energyRepeat' does not depend on any axioms

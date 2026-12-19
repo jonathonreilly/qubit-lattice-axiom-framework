@@ -1,0 +1,7 @@
+Haar M2, M10, squared fundamental character norm: 1/4 21/512 1
+F(7/2) >= S5(7/2) = 52853/2764800
+F(15/4) <= S4(15/4) = -11/16384
+beta     strict lower L     strict upper L     test
+7/10     245/299            105/121            pass
+4/5      160/157            240/223            fail
+9/10     405/331            1215/943           fail

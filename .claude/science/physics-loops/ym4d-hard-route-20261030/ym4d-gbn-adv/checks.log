@@ -1,0 +1,19 @@
+{
+  "lock": {
+    "expires_at": "2026-12-01T12:40:44.563483+00:00",
+    "holder_id": "gbn-adv-check-20517",
+    "owner": "gbn-adv-check-20517",
+    "pid": 20526,
+    "purpose": "row 2012 frozen test replay",
+    "started_at": "2026-12-01T11:40:44.563483+00:00"
+  },
+  "status": "acquired"
+}
+nice: setpriority: Operation not permitted
+nice 15 minimum free 36 percent, peak RSS 2293760 bytes
+DONE 230 4 test 18 wall 3.61 rank held
+Peak response replay matched all 2048 held-out block moments exactly.
+{
+  "lock": null,
+  "status": "released"
+}

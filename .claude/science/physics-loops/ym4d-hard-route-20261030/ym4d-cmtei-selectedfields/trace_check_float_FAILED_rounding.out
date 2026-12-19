@@ -1,0 +1,5 @@
+trials 4000
+(iii) worst ratio (must be <= 1; id = abs error) 10.222283066505916
+(iv) worst ratio (must be <= 1; id = abs error) 13550.111431316043
+(1) worst ratio (must be <= 1; id = abs error) 1058510.5833785902
+id worst ratio (must be <= 1; id = abs error) 5.329070518200751e-15

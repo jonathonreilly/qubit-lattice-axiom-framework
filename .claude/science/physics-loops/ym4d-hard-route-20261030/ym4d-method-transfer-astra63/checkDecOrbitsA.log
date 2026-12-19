@@ -1,0 +1,49 @@
+Starting DecOrbitsA
+Free 80%; load 1.81 1.78 1.74
+eea6a895335c1db08d782e2b7ebf79deccb42c5bb21096b714a0162baeadc718  DecOrbitsA.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsA.geom' depends on axioms: [propext]
+'R2456.DecOrbitsA.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsA
+Starting DecOrbitsB
+Free 80%; load 1.81 1.78 1.74
+9370714427255cd4b6662ea8b4507b78d944a8b89afdd81df0baecec1127d5a4  DecOrbitsB.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsB.geom' depends on axioms: [propext]
+'R2456.DecOrbitsB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsB
+Starting DecOrbitsC
+Free 80%; load 1.92 1.80 1.75
+fc378119b8dcb1dbad3f408c4e585b111d293e768587805b8eda991202477425  DecOrbitsC.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsC.geom' depends on axioms: [propext]
+'R2456.DecOrbitsC.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsC
+Starting DecOrbitsD
+Free 81%; load 1.84 1.79 1.75
+eb37e39716ae4fea94f4c34a9d6a02fa7aa95ddfd616fac1b5d34c76db09b24b  DecOrbitsD.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsD.geom' depends on axioms: [propext]
+'R2456.DecOrbitsD.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsD
+Starting DecOrbitsE
+Free 80%; load 1.77 1.78 1.74
+68d7f6aca3fc2655ff586bcdcba8fd25bef16227eb0948abdd3a6f289a127340  DecOrbitsE.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsE.geom' depends on axioms: [propext]
+'R2456.DecOrbitsE.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsE
+Starting DecOrbitsF
+Free 80%; load 1.71 1.76 1.74
+c0afae813ba53051497dd33020c219e0df684ba357b76f8ef7c855af0bc441e8  DecOrbitsF.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsF.geom' depends on axioms: [propext]
+'R2456.DecOrbitsF.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsF
+Starting DecOrbitsG
+Free 80%; load 1.53 1.72 1.72
+5e40edab050b3ce3f4a4f217d0c7d98f44fe0085d37f17702711f766517f170e  DecOrbitsG.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DecOrbitsG.geom' depends on axioms: [propext]
+'R2456.DecOrbitsG.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DecOrbitsG

@@ -1,0 +1,27 @@
+Price the first periodic vacuum integral on the October Wilson family
+
+Try to prove one finite-size inequality at the first blocking step for four-dimensional SU(2) with Haar probability. Fix one October constructed witness and one admissible integer physical side r for which the two auxiliary tori can be blocked. On a target period P of the refinement and mesh a_N=1/d_N use its actual bare coupling beta=beta_(N,P)=C.path.beta N p N on BOTH auxiliary tori. The physical conclusion needs cofinally many P and, for each, arbitrarily fine N. The fine sides of the auxiliary tori are D=r d_N and 2D. Write b=b_(N-1) for this step's block factor and l=D/b=r d_(N-1). The terminal coupling called bar in the release is on the coarse end of an entire history. It is not the bare coupling in either fine integral.
+
+At the flat coarse field 1, define the first vacuum increment on a fine torus of side s as
+
+    Q(s) = log integral dprior(U) density_beta(U,1) exp[-beta E_s(U)] .
+
+E_s=sum_p (1-Re tr(U_p)/2). density_beta is the October transition density, including the branch likelihoods, the normalized noise per coarse link, and the sum over branch choices. Use exactly the release convention for its parameters. The target is
+
+    |16 Q(D) - Q(2D)| <= C(r)
+
+with C independent of P,N. If you can obtain decay as l grows, specify its rate and all dependence on b and beta. This is one step and one vacuum increment, a component of the raw pressure comparison. A one-sided bound is useful if it has the sign needed for the upper bound on the full pressure defect and the other terms are explicitly accounted for.
+
+Read the defining kernel and establish its domain first. Decide whether the same branch, base, forest and kernel prescriptions can actually be evaluated on both auxiliary tori at that target coupling. Exhibit the extension from their typed schedule domains if it is required. Establish the flat-point equality in the integral or identify the correct actual integral. Derive the multiplicity of every bulk normalization, including any global gauge orbit. An unverified assertion about the number of free forest links or a choice of an arbitrary Hessian is not a physical estimate.
+
+Try a different calculation from bounding each torus extensively. For a compatible constrained Hessian on the 2-fold cover in all four directions, decompose fluctuations into the sixteen sign characters of the deck translations. With H_D^eta the operator on the fundamental box and H_D^0 its periodic block, the Gaussian contribution to the difference would be
+
+    (1/2) sum_eta [log det H_D^eta - log det H_D^0] .
+
+Check exactly which quadratic form the physical first integral supplies, which null spaces, orbit volumes and gauge Jacobians occur, and whether the projection to the physical normal coordinates commutes with the deck translations. Use a resolvent, a heat kernel or traces of polynomials whose short paths cannot wind. Bound the range, spectral floor or low modes, number of degrees of freedom per block and growth of b. A positive eigenvalue at each finite mesh alone gives no uniform bound. Treat zero modes in the two boxes with their actual measure factors.
+
+For the remaining interacting contribution, derive its signed difference directly from the integral. One possible mechanism is cancellation of connected terms supported on patches lifting isomorphically to all sixteen sheets, leaving a summable winding tail. State the actual smallness, range and entropy estimates and where they come from on this trajectory. If a connected expansion fails, test whether a relative interpolation or a gluing inequality for the actual branch sum pays a nonextensive error. Decide independently whether bulk subtraction and the determinant/excess split asserted in row 2313 are established on the auxiliary boxes. If you only bound the determinant, give the quantitative bound on the true fluctuation matrix and state the remaining interacting expression. If no native decomposition is justified, work from Q itself and name the precise first unsupported identification or quantitative estimate.
+
+Before working on the physical increment, specify and execute a small cover calculation for a finite-range scalar with a uniform positive mass and for a discrete Laplacian with a constant mode and a specified zero-mode prescription. Give a criterion that would reject the proposed determinant bookkeeping and state whether each numerical result bounds the Wilson expression or merely tests the method. A per-site normalization must cancel, while an extra common multiplier per torus would shift the raw difference by 15 times its logarithm. These are controls for the bookkeeping. A determinant for a free comparison kernel, an equal one-loop slope in two schemes, or a reconstructed normalized field law is insufficient for this target.
+
+In ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/library/, cmtel-october-anchor.md sections 1–3 and 5 pin the release files, coupling conversion, kernel and qualifications. Sections 0 and 3 of cmtei-checkthermalport-opus.md give the order of limits for the downstream theorem. Inspect the pinned YM/RG/Block.lean, Push.lean, History.lean, and the Accounts.lean vacuum split cited there. Identify what a paid first step would leave at later steps and in the final integral over the coarse torus.

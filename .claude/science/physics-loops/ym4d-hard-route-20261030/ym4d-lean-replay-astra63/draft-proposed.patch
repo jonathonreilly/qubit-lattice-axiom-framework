@@ -1,0 +1,1245 @@
+diff --git a/lean/YM/Integration/WilsonGraphPaperCorrelations.lean b/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
+index cf409397a..1ab6b7cd0 100644
+--- a/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
++++ b/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
+@@ -1,4 +1,6 @@
+ import YM.Integration.WilsonGraphPaperPublishedCorrelation
++import YM.Integration.WilsonReportingAbsoluteInletForecastMarket
++import YM.Integration.WilsonConditionalTaylorPurchase
+ 
+ set_option autoImplicit false
+ noncomputable section
+@@ -66,20 +68,147 @@ theorem nominated (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     (perspective.{u} g hg).MS = WilsonCapturedPhysicalMSDatum.original g.core :=
+   (WilsonGraphPaperPublishedCorrelation.original.{u} (H := simple g hg) hg).choose_spec.1
+ 
++def defaultColor (G : YM.Gauge) (h : G.Simple) : G.ColorIndex :=
++  ⟨0, by
++    haveI := h.nontrivial_color
++    rw [YM.Gauge.lieDim, ← G.colorIso.finrank_eq]
++    exact Module.finrank_pos⟩
++
++noncomputable def defaultVoice (G : YM.Gauge) : YM.MSbar.Heath.Voice G :=
++  (YM.MSbar.Heath.vocals G).choose
++
++theorem defaultVoiceClear (G : YM.Gauge) : YM.MSbar.Heath.Clear G (defaultVoice G) :=
++  (YM.MSbar.Heath.vocals G).choose_spec
++
++#print axioms defaultVoiceClear
++
++def reselectionLicenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core :=
++  let u₀ := defaultColor g.core (simple g hg)
++  let V₀ := defaultVoice g.core
++  @YM.Integration.WilsonWindowJointPurchase.Together g.core
++    (@YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms g.core u₀ V₀)
++    (@YM.Integration.WilsonConditionalTaylorPurchase.Inventory g.core u₀ V₀)
++
++theorem reselectionLicensesPaid (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonFundedWindowMenu.AllPrices (@reselectionLicenses g hg) := by
++  let H := simple g hg
++  let u₀ := defaultColor g.core H
++  let V₀ := defaultVoice g.core
++  have clear := defaultVoiceClear g.core
++  exact PhysicalMatching.H7JointWeakBookPrices.joint
++    (@YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms g.core u₀ V₀)
++    (@YM.Integration.WilsonConditionalTaylorPurchase.Inventory g.core u₀ V₀)
++    (fun s M => YM.Integration.WilsonReportingAbsoluteInletForecastMarket.prepaid H u₀ V₀ clear s
++      (YM.ThroughLaunch.raging s M))
++    (fun s M => YM.Integration.WilsonConditionalTaylorPurchase.prepaid H u₀ V₀ clear s
++      (YM.ThroughLaunch.raging s M))
++
++#print axioms reselectionLicensesPaid
++
++def SlowSchedule {G : YM.Gauge} :
++    YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction G :=
++  fun {_M} {_D} {A} _F =>
++    ∀ m : ℕ, (A.B.a.clock.J (m+1) : ℝ) +
++      YM.MergeProof.East.DoorRate (A.B.a.params (m+1)) (A.B.a.S.block m).val ≤
++      Real.log (Real.log (Real.log (A.B.a.clock.hatBeta m)))
++
++theorem slowSchedulePaid {G : YM.Gauge} :
++    YM.Integration.WilsonFundedWindowMenu.AllPrices (@SlowSchedule G) := by
++  intro s price targets expenses flags programs wages baton
++  refine ⟨0, ?_⟩
++  intro l _hl D w u Z post scouts pocket θ stages P menu V quarter
++  let s' := YM.ThroughLaunch.raise s l
++  let t (j : ℕ) : ℝ :=
++    Real.exp (Real.exp (Real.exp (max 1 ((j : ℝ) +
++      YM.MergeProof.East.DoorRate (s'.profile j) (D.L j).val))))
++  let W : YM.Push.PriceCompiler.Delays θ := { V with betaEntry := t ⊔ V.betaEntry }
++  refine ⟨W, ⟨le_sup_right, le_rfl, le_rfl, le_rfl⟩, ?_⟩
++  intro W' hW' bar wait priced B0 archive origins rank
++  dsimp only
++  intro η q exchange aux rider booth sheltered works divides m
++  let j := B0.a.clock.J (m+1)
++  have hBeta : t j ≤ B0.a.clock.hatBeta m :=
++    ((le_sup_left : t ≤ W.betaEntry) j).trans ((hW'.beta j).trans (B0.valid.pays m))
++  have hStage : B0.a.params (m+1) = s'.profile j := by
++    change B0.a.clock.stage j = s'.profile j
++    rw [B0.valid.stage]
++  have hLen : B0.a.S.block m = D.L j :=
++    (B0.a.fits.sameFactor m).symm.trans (congr_fun B0.valid.lengths j)
++  rw [hStage, hLen]
++  have h1 : 0 < Real.exp (max 1 ((j : ℝ) + YM.MergeProof.East.DoorRate (s'.profile j) (D.L j).val)) :=
++    Real.exp_pos _
++  have h2 : 0 < Real.exp (Real.exp (max 1 ((j : ℝ) + YM.MergeProof.East.DoorRate (s'.profile j) (D.L j).val))) :=
++    Real.exp_pos _
++  have h3 : 0 < t j := Real.exp_pos _
++  have l1 := Real.log_le_log h3 hBeta
++  rw [Real.log_exp] at l1
++  have l2 := Real.log_le_log h2 l1
++  rw [Real.log_exp] at l2
++  have l3 := Real.log_le_log h1 l2
++  rw [Real.log_exp] at l3
++  exact (le_max_right 1 _).trans l3
++
++#print axioms slowSchedulePaid
++
++def reselectionWithSchedule (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core :=
++  @YM.Integration.WilsonWindowJointPurchase.Together g.core
++    (@reselectionLicenses g hg) (@SlowSchedule g.core)
++
++theorem reselectionWithSchedulePaid (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonFundedWindowMenu.AllPrices (@reselectionWithSchedule g hg) :=
++  PhysicalMatching.H7JointWeakBookPrices.joint
++    (@reselectionLicenses g hg) (@SlowSchedule g.core)
++    (reselectionLicensesPaid g hg) (slowSchedulePaid (G := g.core))
++
++#print axioms reselectionWithSchedulePaid
++
++theorem paperWithLicenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonGraphPaperPublishedCorrelation.PaperWith.{u} hg (simple g hg) 1 YM.timeAxis
++      (_root_.IssuedBridge.PostedGroupCalendar.schedule g) (perspective.{u} g hg)
++      (@reselectionWithSchedule g hg) :=
++  YM.Integration.WilsonGraphPaperPublishedCorrelation.paperOnPerspectiveWith.{u} hg
++    (perspective.{u} g hg) (nominated.{u} g hg) YM.timeAxis zero_lt_one
++    (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
++    (@reselectionWithSchedule g hg) (reselectionWithSchedulePaid g hg)
++
++#print axioms paperWithLicenses
++
+ theorem paper (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+-    YM.Integration.WilsonGraphPaperPublishedCorrelation.Paper.{u} hg (simple g hg) 1 YM.timeAxis (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
+-      (perspective.{u} g hg) :=
+-  (WilsonGraphPaperPublishedCorrelation.original.{u} (H := simple g hg) hg).choose_spec.2.2.2
+-    YM.timeAxis zero_lt_one (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
++    YM.Integration.WilsonGraphPaperPublishedCorrelation.Paper.{u} hg (simple g hg) 1 YM.timeAxis
++      (_root_.IssuedBridge.PostedGroupCalendar.schedule g) (perspective.{u} g hg) := by
++  obtain ⟨E, bills, budget, _extra, rest⟩ := paperWithLicenses.{u} g hg
++  exact ⟨E, bills, budget, rest⟩
++
++#print axioms paper
+ 
+ noncomputable def construction (g : YangMills.GaugeGroup) (hg : g.IsSimple) : ConstructionFor.{u} g hg :=
+-  (paper.{u} g hg).choose
++  (paperWithLicenses.{u} g hg).choose
+ 
+ theorem funding (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     let c := StageTariff.paperCosts g.core
+     let E := construction.{u} g hg
+     StageTariff.ActualBills c E.paths ∧ PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit :=
+-  ⟨(paper.{u} g hg).choose_spec.1,(paper.{u} g hg).choose_spec.2.1⟩
++  ⟨(paperWithLicenses.{u} g hg).choose_spec.1, (paperWithLicenses.{u} g hg).choose_spec.2.1⟩
++
++#print axioms funding
++
++theorem licenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    let E := construction.{u} g hg
++    let u₀ := defaultColor g.core (simple g hg)
++    let V₀ := defaultVoice g.core
++    YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms u₀ V₀ E.paths.kit ∧
++      YM.Integration.WilsonConditionalTaylorPurchase.Inventory u₀ V₀ E.paths.kit :=
++  (paperWithLicenses.{u} g hg).choose_spec.2.2.1.1
++
++#print axioms licenses
++
++theorem slowSchedule (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    SlowSchedule (construction.{u} g hg).paths.kit :=
++  (paperWithLicenses.{u} g hg).choose_spec.2.2.1.2
++
++#print axioms slowSchedule
+ 
+ theorem rowBefore (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     let E := construction.{u} g hg
+@@ -101,7 +230,9 @@ theorem rowBefore (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+         MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
+       (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
+         CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q) ∧ OnRun hg E pick Q :=
+-  (paper.{u} g hg).choose_spec.2.2
++  (paperWithLicenses.{u} g hg).choose_spec.2.2.2
++
++#print axioms rowBefore
+ 
+ noncomputable def pickFor (g : YangMills.GaugeGroup) (hg : g.IsSimple)
+     (cohort : Ultrafilter (ℕ × ℕ) → Prop)
+diff --git a/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean b/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
+index 0d5dd60af..0427315c3 100644
+--- a/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
++++ b/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
+@@ -64,6 +64,59 @@ theorem paperOn (hg : g.IsSimple)
+     have physical := Vision.standaloneFromActualField V Q
+     exact ⟨nominated ▸ physical,shapes,referenceCompact Z V Q shapes,referenceTested Z V Q shapes⟩
+ 
++def StageElectedWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : YM.Answer.ContinuumLimit.Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ oldQ : Perspective H Z lamp, oldQ.MS = A ∧
++        _root_.IssuedBridge.PostedAppointedConversion.filed Z oldQ.MS oldQ.matching (YM.FVA2.Teller.logNu 1) =
++          _root_.IssuedBridge.PostedAppointedConversion.filed Z Q.MS Q.matching (YM.FVA2.Teller.logNu 1) ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
++      (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
++        CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q)
++
++theorem paperOnWith (hg : g.IsSimple)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (nominated : Q.MS = YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core)
++    (a : YM.Axis) {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    StageElectedWith.{u} hg H ε a O (StageTariff.paperCosts g.core) Q (@BB) := by
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  obtain ⟨E,bills,budget,extra,row,fixed,clusters,admitted⟩ :=
++    YM.Answer.ContinuumLimit.PreElectedPublication.originalPaperWith.{u} hg a H positive O (@BB) payBB
++  refine ⟨E,bills,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,reads,comparisons,receipts⟩ := admitted cohort issued
++  refine ⟨pick,retained,reads,?_,receipts,?_⟩
++  · intro ξ lamp
++    obtain ⟨oldQ,appointed,paidRow⟩ := comparisons ξ lamp
++    exact ⟨oldQ,appointed,sameFiled Z Q oldQ (appointed.trans nominated.symm)
++      (YM.FVA2.Teller.logNu 1),paidRow⟩
++  · intro ξ
++    let V := pick ξ
++    have shapes := referenceCapped (R := E.paths) Z V Q
++      (atOneMatch E.paths Z Q (YM.FVA2.Teller.logNu 1))
++    have physical := Vision.standaloneFromActualField V Q
++    exact ⟨nominated ▸ physical,shapes,referenceCompact Z V Q shapes,referenceTested Z V Q shapes⟩
++
++#print axioms paperOnWith
++
+ theorem original (hg : g.IsSimple) :
+     let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
+     let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
+diff --git a/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean b/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
+index 7ddbc4245..f2aeba672 100644
+--- a/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
++++ b/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
+@@ -214,5 +214,47 @@ theorem original (hg : g.IsSimple) :
+     obtain ⟨pick,retained,outer,prior,receipts,prices⟩ := admitted cohort issued
+     exact ⟨pick,retained,outer,prior,receipts,prices,onRun hg E pick Q nominated receipts⟩
+ 
++def PaperWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let c := StageTariff.paperCosts g.core
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : YM.Answer.ContinuumLimit.Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ oldQ : Perspective H Z lamp, oldQ.MS = A ∧
++        _root_.IssuedBridge.PostedAppointedConversion.filed Z oldQ.MS oldQ.matching (YM.FVA2.Teller.logNu 1) =
++          _root_.IssuedBridge.PostedAppointedConversion.filed Z Q.MS Q.matching (YM.FVA2.Teller.logNu 1) ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
++      (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
++        CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q) ∧ OnRun hg E pick Q
++
++theorem paperOnPerspectiveWith (hg : g.IsSimple)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (nominated : Q.MS = WilsonCapturedPhysicalMSDatum.original g.core)
++    (a : YM.Axis) {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    PaperWith.{u} hg H ε a O Q (@BB) := by
++  obtain ⟨E,bills,budget,extra,row,fixed,clusters,admitted⟩ :=
++    WilsonGraphPaperElectedShapeEstimates.paperOnWith.{u} hg Q nominated a positive O (@BB) payBB
++  refine ⟨E,bills,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,outer,prior,receipts,prices⟩ := admitted cohort issued
++  exact ⟨pick,retained,outer,prior,receipts,prices,onRun hg E pick Q nominated receipts⟩
++
++#print axioms paperOnPerspectiveWith
++
+ end YM.Integration.WilsonGraphPaperPublishedCorrelation
+ end
+diff --git a/lean/YM/Integration/WilsonOriginalCollarCensusSeats.lean b/lean/YM/Integration/WilsonOriginalCollarCensusSeats.lean
+index 3f5762e52..780c1a436 100644
+--- a/lean/YM/Integration/WilsonOriginalCollarCensusSeats.lean
++++ b/lean/YM/Integration/WilsonOriginalCollarCensusSeats.lean
+@@ -89,6 +89,38 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple
+     a cap U mono simple positive C split permitted request additional bills tube (@extra) fund
+   exact ⟨R,T,W,on_house request simple C R house gates.1,gates,covered,house,rest⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
++    {ε : ℝ} (positive : 0 < ε) (C : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted C s (ThroughLaunch.raging s q))
++    (request : WilsonOriginalCollarTeacher.Request G)
++    (additional : ℕ → WilsonOriginalSmallStrip.Menu G) (bills : ℕ → ℕ → Gear G → ℝ)
++    (tube : Comparison.Density.Transport.LinkTube G)
++    (extra : Prediction G) (fund : AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      (∀ k (S : Syl.School k), 2 ≤ S.order → ∀ᶠ m in atTop, Dated request simple R S m) ∧
++      WilsonOriginalCollarPhysicalBooks.Gates request simple R ∧ Covered (WilsonEmittedDictionary.program tube) R ∧
++      House request simple C R ∧ WilsonOriginalCollarFiledRealm.Filed request R ∧ Neutral request R.kit ∧
++      extra R.kit ∧ OnRun.{u} cap simple ε C U (@WilsonOriginalSeparatedElection.demands G φ simple C split U bills
++        (Together (@WilsonOriginalSmallStrip.Filed G (WilsonOriginalSeparatedCalendar.calendar additional))
++          (@requests G φ request simple C split
++            (Together (@WilsonOriginalCollarPhysicalBooks.PatchBill G (WilsonEmittedDictionary.program tube)) (@extra))))) R T W ∧
++      WilsonOriginalSeparatedCalendar.Capped simple C R ∧ WilsonOriginalSeparatedCalendar.Open additional R ∧
++      WilsonPositionProgramNestedElection.course simple a OPE.Stroke.epsilonR R.kit ∧
++      R2I.RG05Joint.AcrossPanels R.kit ∧ (∀ i, (R.family.path.levels.budget i).supportExponent=100) ∧
++      WilsonOriginalSeparatedElection.Quiet R ∧ ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  have calendars :=
++    WilsonOriginalCollarPhysicalBooks.originalForAllCalendars.{u}
++    a cap U mono simple positive C split permitted request additional bills tube (@extra) fund
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,gates,covered,house,rest⟩ := facts
++  exact ⟨W,on_house request simple C R house gates.1,gates,covered,house,rest⟩
++
++#print axioms YM.Integration.WilsonOriginalCollarCensusSeats.originalForAllCalendars
++
+ /-- The physical aperture and the reporting subsidy both have original issuers. -/
+ abbrev physical (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
+     {ε : ℝ} (positive : 0 < ε) (request : Request G)
+diff --git a/lean/YM/Integration/WilsonOriginalCollarElection.lean b/lean/YM/Integration/WilsonOriginalCollarElection.lean
+index a14aa1aa8..650e32133 100644
+--- a/lean/YM/Integration/WilsonOriginalCollarElection.lean
++++ b/lean/YM/Integration/WilsonOriginalCollarElection.lean
+@@ -108,5 +108,36 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple
+     WilsonOriginalCollarFiledRealm.original R simple request sale.2.1,sale.2.2.1,sale.2.2.2,
+     school,prior,strips,nested,panels,alpha,quiet,geometry⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
++    {ε : ℝ} (positive : 0 < ε) (C : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted C s (ThroughLaunch.raging s q))
++    (request : WilsonOriginalCollarTeacher.Request G)
++    (additional : ℕ → WilsonOriginalSmallStrip.Menu G) (bills : ℕ → ℕ → Gear G → ℝ)
++    (extra : Prediction G) (fund : AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      House request simple C R ∧ WilsonOriginalCollarFiledRealm.Filed request R ∧ Neutral request R.kit ∧
++      extra R.kit ∧ OnRun.{u} cap simple ε C U (@WilsonOriginalSeparatedElection.demands G φ simple C split U bills
++        (Together (@WilsonOriginalSmallStrip.Filed G (WilsonOriginalSeparatedCalendar.calendar additional))
++          (@requests G φ request simple C split (@extra)))) R T W ∧
++      WilsonOriginalSeparatedCalendar.Capped simple C R ∧ WilsonOriginalSeparatedCalendar.Open additional R ∧
++      WilsonPositionProgramNestedElection.course simple a OPE.Stroke.epsilonR R.kit ∧
++      R2I.RG05Joint.AcrossPanels R.kit ∧ (∀ i, (R.family.path.levels.budget i).supportExponent=100) ∧
++      WilsonOriginalSeparatedElection.Quiet R ∧ ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  have calendars :=
++    WilsonOriginalSeparatedCourse.originalForAllCalendars.{u} a cap U mono simple positive C split permitted additional bills
++      (@requests G φ request simple C split (@extra)) (grant request simple C split permitted (@extra) fund)
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,school,prior,strips,nested,panels,alpha,quiet,geometry⟩ := facts
++  have sale := school.2.1.2.2.2.2
++  exact ⟨W,house request simple C split R sale.1 school.2.1.1.2,
++    WilsonOriginalCollarFiledRealm.original R simple request sale.2.1,sale.2.2.1,sale.2.2.2,
++    school,prior,strips,nested,panels,alpha,quiet,geometry⟩
++
++#print axioms YM.Integration.WilsonOriginalCollarElection.originalForAllCalendars
++
+ end YM.Integration.WilsonOriginalCollarElection
+ end
+diff --git a/lean/YM/Integration/WilsonOriginalCollarPhysicalBooks.lean b/lean/YM/Integration/WilsonOriginalCollarPhysicalBooks.lean
+index 42365b436..8aaad304c 100644
+--- a/lean/YM/Integration/WilsonOriginalCollarPhysicalBooks.lean
++++ b/lean/YM/Integration/WilsonOriginalCollarPhysicalBooks.lean
+@@ -121,6 +121,41 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple
+   exact ⟨R,T,W,original_gates R simple request C split sale.1,actual_patch R simple tariff tariffs.1,
+     house,realm,neutral,tariffs.2,school,prior,strips,nested,panels,alpha,quiet,geometry⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
++    {ε : ℝ} (positive : 0 < ε) (C : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted C s (ThroughLaunch.raging s q))
++    (request : WilsonOriginalCollarTeacher.Request G)
++    (additional : ℕ → WilsonOriginalSmallStrip.Menu G) (bills : ℕ → ℕ → Gear G → ℝ)
++    (tube : Comparison.Density.Transport.LinkTube G)
++    (extra : Prediction G) (fund : AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      Gates request simple R ∧ Covered (WilsonEmittedDictionary.program tube) R ∧
++      House request simple C R ∧ WilsonOriginalCollarFiledRealm.Filed request R ∧ Neutral request R.kit ∧
++      extra R.kit ∧ OnRun.{u} cap simple ε C U (@WilsonOriginalSeparatedElection.demands G φ simple C split U bills
++        (Together (@WilsonOriginalSmallStrip.Filed G (WilsonOriginalSeparatedCalendar.calendar additional))
++          (@requests G φ request simple C split
++            (Together (@PatchBill G (WilsonEmittedDictionary.program tube)) (@extra))))) R T W ∧
++      WilsonOriginalSeparatedCalendar.Capped simple C R ∧ WilsonOriginalSeparatedCalendar.Open additional R ∧
++      WilsonPositionProgramNestedElection.course simple a OPE.Stroke.epsilonR R.kit ∧
++      R2I.RG05Joint.AcrossPanels R.kit ∧ (∀ i, (R.family.path.levels.budget i).supportExponent=100) ∧
++      WilsonOriginalSeparatedElection.Quiet R ∧ ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  let tariff := WilsonEmittedDictionary.program tube
++  have calendars :=
++    WilsonOriginalCollarElection.originalForAllCalendars.{u} a cap U mono simple positive C split permitted
++      request additional bills (Together (@PatchBill G tariff) (@extra))
++      (fun s q => joint (buy_patch tariff s q) (fund s q))
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,house,realm,neutral,tariffs,school,prior,strips,nested,panels,alpha,quiet,geometry⟩ := facts
++  have sale := school.2.1.2.2.2.2
++  exact ⟨W,original_gates R simple request C split sale.1,actual_patch R simple tariff tariffs.1,
++    house,realm,neutral,tariffs.2,school,prior,strips,nested,panels,alpha,quiet,geometry⟩
++
++#print axioms YM.Integration.WilsonOriginalCollarPhysicalBooks.originalForAllCalendars
++
+ /-- The physical aperture and the reporting subsidy both have original issuers. -/
+ abbrev physical (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
+     {ε : ℝ} (positive : 0 < ε) (request : Request G)
+diff --git a/lean/YM/Integration/WilsonOriginalCollarWidthReceipt.lean b/lean/YM/Integration/WilsonOriginalCollarWidthReceipt.lean
+index 10b5468a7..80fe6ab4c 100644
+--- a/lean/YM/Integration/WilsonOriginalCollarWidthReceipt.lean
++++ b/lean/YM/Integration/WilsonOriginalCollarWidthReceipt.lean
+@@ -119,6 +119,40 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple
+       (fun s q => joint (buy request simple φ s q) (fund s q))
+   exact ⟨R,T,W,opened request simple φ R fees.1,seats,gates,covered,house,original,neutral,fees.2,rest⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
++    {ε : ℝ} (positive : 0 < ε) (C : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted C s (ThroughLaunch.raging s q))
++    (request : WilsonOriginalCollarTeacher.Request G)
++    (additional : ℕ → WilsonOriginalSmallStrip.Menu G) (bills : ℕ → ℕ → Gear G → ℝ)
++    (tube : Comparison.Density.Transport.LinkTube G)
++    (extra : Prediction G) (fund : AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      Open request simple φ R ∧
++      (∀ k (S : Syl.School k), 2 ≤ S.order → ∀ᶠ m in atTop, WilsonOriginalCollarCensusSeats.Dated request simple R S m) ∧
++      WilsonOriginalCollarPhysicalBooks.Gates request simple R ∧ Covered (WilsonEmittedDictionary.program tube) R ∧
++      House request simple C R ∧ WilsonOriginalCollarFiledRealm.Filed request R ∧ Neutral request R.kit ∧
++      extra R.kit ∧ OnRun.{u} cap simple ε C U (@WilsonOriginalSeparatedElection.demands G φ simple C split U bills
++        (Together (@WilsonOriginalSmallStrip.Filed G (WilsonOriginalSeparatedCalendar.calendar additional))
++          (@requests G φ request simple C split
++            (Together (@WilsonOriginalCollarPhysicalBooks.PatchBill G (WilsonEmittedDictionary.program tube)) (Together (@Bill G request simple φ) (@extra)))))) R T W ∧
++      WilsonOriginalSeparatedCalendar.Capped simple C R ∧ WilsonOriginalSeparatedCalendar.Open additional R ∧
++      WilsonPositionProgramNestedElection.course simple a OPE.Stroke.epsilonR R.kit ∧
++      R2I.RG05Joint.AcrossPanels R.kit ∧ (∀ i, (R.family.path.levels.budget i).supportExponent=100) ∧
++      WilsonOriginalSeparatedElection.Quiet R ∧ ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  have calendars :=
++    WilsonOriginalCollarCensusSeats.originalForAllCalendars.{u} a cap U mono simple positive C split permitted
++      request additional bills tube (Together (@Bill G request simple φ) (@extra))
++      (fun s q => joint (buy request simple φ s q) (fund s q))
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,seats,gates,covered,house,original,neutral,fees,rest⟩ := facts
++  exact ⟨W,opened request simple φ R fees.1,seats,gates,covered,house,original,neutral,fees.2,rest⟩
++
++#print axioms YM.Integration.WilsonOriginalCollarWidthReceipt.originalForAllCalendars
++
+ /-- The physical aperture and the reporting subsidy both have original issuers. -/
+ abbrev physical (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
+     {ε : ℝ} (positive : 0 < ε) (request : Request G)
+diff --git a/lean/YM/Integration/WilsonOriginalSeparatedCalendar.lean b/lean/YM/Integration/WilsonOriginalSeparatedCalendar.lean
+index ec0220314..bcff3218d 100644
+--- a/lean/YM/Integration/WilsonOriginalSeparatedCalendar.lean
++++ b/lean/YM/Integration/WilsonOriginalSeparatedCalendar.lean
+@@ -117,6 +117,35 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap)
+   exact ⟨R, T, W, school, semester R simple law split U school.2.1.1,
+     opened request R school.2.1.2.2.2.1, nested, panels, support, quiet, physical⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap)
++    (simple : G.Simple) {ε ξ : ℝ} (positive : 0 < ε) (finance : Glacier (a := a) simple ξ)
++    (law : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted law s (ThroughLaunch.raging s q))
++    (request : ℕ → Menu G) (bills : ℕ → ℕ → Gear G → ℝ) (extra : Prediction G)
++    (paid : WilsonFundedWindowMenu.AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      OnRun.{u} cap simple ε law U (@demands G φ simple law split U bills
++        (Together (@WilsonOriginalSmallStrip.Filed G (calendar request)) (@extra))) R T W ∧
++      Capped simple law R ∧ Open request R ∧ WilsonPositionProgramNestedElection.course simple a ξ R.kit ∧
++      R2I.RG05Joint.AcrossPanels R.kit ∧ (∀ i, (R.family.path.levels.budget i).supportExponent = 100) ∧
++      Quiet R ∧ ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  let supplement := @Together G (@WilsonOriginalSmallStrip.Filed G (calendar request)) (@extra)
++  have grant : WilsonFundedWindowMenu.AllPrices (@supplement) := fun s q =>
++    joint (WilsonOriginalSmallStrip.prepaid simple (calendar request) s _) (paid s q)
++  have calendars :=
++    WilsonOriginalSeparatedElection.originalForAllCalendars.{u} a cap U mono simple positive finance law split permitted
++      bills (@supplement) grant
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W, school, nested, panels, support, quiet, physical⟩ := facts
++  exact ⟨W, school, semester R simple law split U school.2.1.1,
++    opened request R school.2.1.2.2.2.1, nested, panels, support, quiet, physical⟩
++
++#print axioms YM.Integration.WilsonOriginalSeparatedCalendar.originalForAllCalendars
++
+ /-- The original physical-history scroll is permitted for every sheet. -/
+ abbrev physical (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap)
+     (simple : G.Simple) {ε ξ : ℝ} (positive : 0 < ε) (finance : Glacier (a := a) simple ξ)
+diff --git a/lean/YM/Integration/WilsonOriginalSeparatedCourse.lean b/lean/YM/Integration/WilsonOriginalSeparatedCourse.lean
+index 7f2fc64b4..c3aa054ea 100644
+--- a/lean/YM/Integration/WilsonOriginalSeparatedCourse.lean
++++ b/lean/YM/Integration/WilsonOriginalSeparatedCourse.lean
+@@ -25,6 +25,16 @@ abbrev original {φ : ℕ → ℕ} (a : Axis) (cap U : ℕ → ℕ) (mono : Mono
+   WilsonOriginalSeparatedCalendar.original.{u} a cap U mono simple positive
+     (OPE.Stroke.PoleC (OPE.Stroke.Earτ a simple)) law split permitted request bills (@extra) paid
+ 
++abbrev originalForAllCalendars {φ : ℕ → ℕ} (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
++    {ε : ℝ} (positive : 0 < ε) (law : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted law s (ThroughLaunch.raging s q))
++    (request : ℕ → Menu G) (bills : ℕ → ℕ → Gear G → ℝ) (extra : Prediction G)
++    (paid : WilsonFundedWindowMenu.AllPrices (@extra)) :=
++  WilsonOriginalSeparatedCalendar.originalForAllCalendars.{u} a cap U mono simple positive
++    (OPE.Stroke.PoleC (OPE.Stroke.Earτ a simple)) law split permitted request bills (@extra) paid
++
++#print axioms YM.Integration.WilsonOriginalSeparatedCourse.originalForAllCalendars
++
+ abbrev physical (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap) (simple : G.Simple)
+     {ε : ℝ} (positive : 0 < ε) (request : ℕ → Menu G) (bills : ℕ → ℕ → Gear G → ℝ) :=
+   WilsonOriginalSeparatedCalendar.physical.{u} a cap U mono simple positive
+diff --git a/lean/YM/Integration/WilsonOriginalSeparatedElection.lean b/lean/YM/Integration/WilsonOriginalSeparatedElection.lean
+index 3cc1495c4..8bbb108f4 100644
+--- a/lean/YM/Integration/WilsonOriginalSeparatedElection.lean
++++ b/lean/YM/Integration/WilsonOriginalSeparatedElection.lean
+@@ -99,6 +99,39 @@ theorem original (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap)
+     WilsonMacroscopicFundedReader.original.{u} R simple W physical
+       (WilsonMatrixTicketFuelPrice.lanes R finance.price finance.charge licence.1)⟩
+ 
++theorem originalForAllCalendars (a : Axis) (cap U : ℕ → ℕ) (mono : Monotone cap)
++    (simple : G.Simple) {ε ξ : ℝ} (positive : 0 < ε) (finance : Glacier (a := a) simple ξ)
++    (law : VowsR.LawScroll G φ) (split : MintClock.splits ≤ φ)
++    (permitted : ∀ (s : Sheet G) (q : MapPrices), Permitted law s (ThroughLaunch.raging s q))
++    (bills : ℕ → ℕ → Gear G → ℝ) (extra : Prediction G) (paid : WilsonFundedWindowMenu.AllPrices (@extra)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      OnRun.{u} cap simple ε law U (@demands G φ simple law split U bills (@extra)) R T W ∧
++      WilsonPositionProgramNestedElection.course simple a ξ R.kit ∧ R2I.RG05Joint.AcrossPanels R.kit ∧
++      (∀ i, (R.family.path.levels.budget i).supportExponent = 100) ∧ Quiet R ∧
++      ∀ cohort : Ultrafilter (ℕ × ℕ) → Prop,
++        (∀ (f : Extraction.Order) (l : Ultrafilter (ℕ × ℕ)), (l : Filter (ℕ × ℕ)) ≤ f.fuse → cohort l) →
++        WilsonMacroscopicFundedReader.Elected.{u} R simple cohort := by
++  obtain ⟨V, clear⟩ := MSbar.Heath.vocals G
++  have calendars :=
++    WilsonReportingAbsoluteInletSchool.withMatrixSelectedForAllCalendars.{u}
++    cap mono simple positive (WilsonPositionProgramNestedElection.funded simple finance)
++    V clear law split permitted U (@demands G φ simple law split U bills (@extra))
++    (prepaid simple law split permitted U bills (@extra) paid)
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W, licence, panels, school⟩ := facts
++  have physical : FundedOriginalProperties.{u} simple ε W := by
++    obtain ⟨_, _, _, _, _, _, _, _, _, _, h, _⟩ := school
++    exact h
++  have quiet := (WilsonVacuumPreResetFiniteHeatHierarchy.original G).choose_spec R simple
++    physical.2.2.2.2.2.2.1 school.2.1.2.1.1
++  exact ⟨W, school, licence, panels, physical.2.1.paid.fixed, quiet,
++    WilsonMacroscopicFundedReader.original.{u} R simple W physical
++      (WilsonMatrixTicketFuelPrice.lanes R finance.price finance.charge licence.1)⟩
++
++#print axioms YM.Integration.WilsonOriginalSeparatedElection.originalForAllCalendars
++
+ end YM.Integration.WilsonOriginalSeparatedElection
+ end
+ 
+diff --git a/lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean b/lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean
+index 22c5c6f99..5f54418f0 100644
+--- a/lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean
++++ b/lean/YM/Integration/WilsonThermometerWeakMatrixClock.lean
+@@ -207,6 +207,190 @@ theorem matrixClockWithOrdinaryPanels (cap : ℕ → ℕ) (mono : Monotone cap)
+   obtain ⟨hC,hM,hA,hS,hL₀,S',hA,hC,h₃⟩:= hX.reception
+   exact ⟨hM,SharpGram.Dense.covered M.K O (Next.Foundations.chart G) WP hWP hSlim hLate B.valid S' hC hM (Next.Rank.East.enclosing Xf hX.freight hM)⟩
+ 
++/-- Fix the sheet, rolls and final wait first. Every admitted calendar then
++gives an alloy on those data with the full original receipts. -/
++theorem matrixClockWithOrdinaryPanelsForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (Ω : RemainderComparison.Chron.Contemple G) (ℋ : CustodyR G) {β:ℝ} (h:0<β)
++    (δ : Decal G) (PB:ℕ→ℕ) (hPB:Monotone PB) (hPB2:∀ i, 2 ≤ PB i) (Λ Ξ : Levels G → Prop) (hΛ : EventuallyPaid Ξ)
++    (hfinish : ∀ a, Ξ a → YM.Integration.NativeFVAPlateau.Funded a → Λ a)
++    (Demand : Sheet G → Precision.MapPrices → Type u)
++    (hDemand : ∀ s T, Nonempty (Demand s T))
++    (extra : ∀ s T, Demand s T → ℕ → ℕ)
++    (numeric : ∀ s T, Demand s T → ℕ → ℕ → ℝ)
++    (postnumeric : ∀ s T, Demand s T → (ℕ → ℕ) → ℕ → ℕ → ℝ)
++    {claim : FundedCompanySelection.Prediction G}
++    (supply : YM.Integration.WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (prediction : FundedCompanySelection.Prediction G)
++    (paid : YM.Integration.WilsonFundedWindowMenu.AllPrices (@prediction)) :
++    ∃ (s : Sheet G) (T : Precision.MapPrices) (chosen : Demand s T) (n : ℕ → ℕ)
++      (M : Metals G) (P : Rolls M.p) (θ : Protection P) (Vx : Delays θ) (D : Bar Vx) (Y : Wait D),
++    (∀ t, cap t ≤ (M.p.profile t).order) ∧
++    (∀ j, j ≤ (M.p.profile j).order ∧ j ≤ (M.p.profile j).power) ∧
++    ∀ a : Levels G, YM.RG.Supply.Paid Y a → YM.RG.Supply.AsDivisors a.S →
++    ∃ (A : Alloy M P) (X : Factor A) (y : ℕ → ℝ) (K : Bid.Worth) (b : Bandage X y K),
++    A.B.a = a ∧ A.θ = θ ∧ HEq A.delay Vx ∧ HEq A.bar D ∧ HEq A.asks Y ∧
++    ((claim X ∧ prediction X) ∧ AcrossPanels X) ∧ s.floorL ≤ n ∧ extra s T chosen ≤ n ∧ M.p = ThroughLaunch.raise s n ∧
++    M.K = ThroughLaunch.raging s T ∧
++    YM.Integration.NativeDiagonalClockRequest.PaidRequests (numeric s T chosen) A.B.a ∧
++    YM.Integration.NativeDiagonalClockRequest.PaidRequests
++      (postnumeric s T chosen (fun i => (A.B.a.clock.factor i).val)) A.B.a ∧
++    YM.Integration.NativePostLengthPayment.StagePaid
++      (postnumeric s T chosen (fun i => (A.B.a.clock.factor i).val) 0) A.B.a ∧
++    Stationary.Artes.Cadre A.post A.B.kin ∧ Next.Free.Amplify A.B.M ∧ Jams.Wild X.shape A.delay ∧ A.B.a.clock.kernel.penalty=β ∧ Flick A.B.a ∧ OPE.Therm.Poetry A.B.a ∧
++    (∀ i, (A.B.a.params i).supportExponent = 100) ∧ OPE.Log.OnBudget A.B.a ∧
++    Mallow.FrameAccord X.target P A.delay ∧ YM.Integration.RG05Preconstruction.Extras Ω δ b ∧ Mallow.AccordV X.shape PB A.delay ∧
++    OPE.HaloGate A.B.a ∧ Λ A.B.a ∧ YM.Integration.CalendarTreasuryPurchase.TreasuryFunded A.B.a ∧ YM.Integration.CommonPeriodPurchase.Funded M.K M.O A.B.a ∧ Attentive b PB ∧ ∃ ξ t τ r, ∃ (V:Roof.Lyrics X t t), Muse.Plato V ξ r r τ ∧ ∃ θ1:Luna.Tableau ξ 300,ℋ.items A.post y K θ1 A.B.a ∧ Jams.PaysW X.shape r A.delay ∧ Luna.Spire θ1 X.shape (Luna.costP M.p P) A.delay ∧ (∀ i:ℕ,100 ≤ (A.B.a.budget i).supportExponent) ∧ (∀ i j,Push.PriceCompiler.StepStages i j→Real.exp (Release.base ((M.p.profile j).supportExponent+2) (X.span i j)) ≤ (P.L i).val) ∧ ∃ UX,FullVolume.Paint.Tower.Sav G M.p.profile y θ1 UX P.L ∧ Mallow.Canyon ξ X.shape y θ1 UX A.delay := by
++  obtain ⟨k,hb,hp⟩:= YM.Axial.viable G β h
++  let v: Orders:= ⟨4,fun i=>6+i+cap i,fun i=>2+i,fun _=>100⟩
++  have hE (i:ℕ): 100 ≤ v.supportExp i:= le_rfl
++  have he : Draft v:= by
++    refine ⟨le_rfl,fun i j hij=> Nat.add_le_add (Nat.add_le_add_left hij 6) (mono hij),fun i j hij=> Nat.add_le_add_left hij 2,fun i j hij=>?_,fun i=> lt_of_lt_of_le (by norm_num) (hE i),fun i=>by change _ ≤6+i+cap i; omega,fun i=>by change _≤2+i; omega⟩
++    exact le_rfl
++  obtain ⟨q,hq⟩:=Muse.concert.exists
++  obtain ⟨θ1⟩:= Luna.Tableau.access 300 (show 1≤q by linarith [hq.1])
++  let a':ℝ:= 1/1024; have hh:0<a':=by norm_num [a'];
++  obtain ⟨t,ht,hu,hU⟩:=Jams.ball_on (q:=q) (s:=a') (r:=1) (by linarith [hq.1]) hh (by norm_num [a']) (by norm_num)
++  obtain ⟨Y,hY,consistent⟩ := loch mile k he G
++  obtain ⟨seller⟩ := supply k hp v he Y hY
++  let s := seller.sheet
++  let T := seller.price
++  let K := seller.worth
++  have hX := seller.kernel
++  have HStage : WithStage s v := seller.stage
++  obtain ⟨l,hL,hK⟩ := originalMatrixPanelCampaign (Ω:=Ω) hG he PB hPB
++    (fun i=> (show 1≤2 from by decide).trans (hPB2 i)) θ1 hU hPB2 hE δ
++    seller (consistent s hX HStage) (@prediction) paid
++  obtain ⟨chosen⟩ := hDemand s T
++  have ho:Tendsto (fun i=>(s.profile i).order) atTop atTop:= tendsto_atTop_mono (f:=id) (g:=_) (fun i=> by rw [HStage.jets]; exact (le_max_right ..).trans (he.k i)) tendsto_id
++  obtain ⟨R,hR⟩:= Pert.Dense.bulletin s (ThroughLaunch.raging s T) ho
++  obtain ⟨O⟩:= Next.Rank.exists_budget G
++  obtain ⟨treasury⟩ := YM.Integration.CalendarTreasuryPurchase.plan_exists hG s.kernel
++  obtain ⟨periodPlan⟩ := YM.Integration.CommonPeriodPurchase.plan_exists G s.kernel
++    (ThroughLaunch.raging s T) (Next.Foundations.chart G)
++  let blockFloor := (((l ⊔ R) ⊔ treasury.floor) ⊔ periodPlan.floor) ⊔
++    (extra s T chosen ⊔ (YM.Integration.NativeFVAPlateau.floor s ⊔ seller.floor))
++  have hFVAFloor : YM.Integration.NativeFVAPlateau.floor s ≤ blockFloor :=
++    le_sup_left.trans (le_sup_right.trans le_sup_right)
++  have hSeller : seller.floor ≤ blockFloor := le_sup_right.trans (le_sup_right.trans le_sup_right)
++  have hOldFloor : l ⊔ R ≤ blockFloor :=
++    le_sup_left.trans (le_sup_left.trans le_sup_left)
++  have hOriginalFloor : s.floorL ≤ blockFloor :=
++    hL.trans (le_sup_left.trans hOldFloor)
++  let M := ThroughLaunch.bountyV s T blockFloor
++  have hOrders (j : ℕ) : j ≤ (M.p.profile j).order ∧
++      j ≤ (M.p.profile j).power := by
++    change j ≤ (s.profile j).order ∧ j ≤ (s.profile j).power
++    constructor
++    · rw [HStage.jets]
++      exact (le_max_right 6 j).trans (he.k j)
++    · rw [HStage.powers]
++      exact (le_max_right 2 j).trans (he.heights j)
++  have tall (t:ℕ):cap t ≤(M.p.profile t).order:=by
++    change cap t ≤(s.profile t).order
++    rw [HStage.jets]
++    exact Nat.le_add_left ..
++  have hOrders (j : ℕ) : j ≤ (M.p.profile j).order ∧
++      j ≤ (M.p.profile j).power := by
++    change j ≤ (s.profile j).order ∧ j ≤ (s.profile j).power
++    constructor
++    · rw [HStage.jets]
++      exact (le_max_right 6 j).trans (he.k j)
++    · rw [HStage.powers]
++      exact (le_max_right 2 j).trans (he.heights j)
++  obtain ⟨P₀,hP₀⟩ := seller.select blockFloor hSeller
++  let P : Rolls M.p := P₀
++  have admitted : seller.allowed blockFloor P := hP₀
++  have H := (hK blockFloor (le_sup_left.trans hOldFloor)).2 P admitted
++  have hz : Pert.Dense.Relay M.p M.K R:=by
++     obtain ⟨b,F,ψ,he,v⟩:= hR.bulletin
++     refine ⟨b,F,ψ,he,v.same,?_,?_,?_⟩
++     · intro i; exact ⟨(v.buys i).1,(v.buys i).2⟩
++     · intro i; exact ⟨(v.shops i).1⟩
++     intro i d j;exact v.lifts i d j
++  have hUQ : ∀ i, R i ≤ (P.L i).val := fun i =>
++    (le_sup_right (a := l) (b := R) i).trans ((hOldFloor i).trans (P.large i).need)
++  have hTreasuryFloor : ∀ i, treasury.floor i ≤ (P.L i).val := fun i =>
++    ((show treasury.floor ≤ blockFloor from le_sup_right.trans (le_sup_left.trans le_sup_left)) i).trans (P.large i).need
++  have hPeriodFloor : ∀ i, periodPlan.floor i ≤ (P.L i).val := fun i =>
++    ((show periodPlan.floor ≤ blockFloor from le_sup_right.trans le_sup_left) i).trans (P.large i).need
++  let Q (i j:ℕ): JointLoad.Clockwork.Menu:= ⟨Push.SectorMeasure.Chi.canonical,1,0,0,0,0,0,0,one_pos,le_rfl⟩
++  let J₀ (i j:ℕ):JointLoad.Folio.Aux:=⟨40,1,1,le_rfl⟩
++  let E : Next.Scheduling.Exchange:=⟨0,0,1,1,1,0,0,by norm_num⟩
++  obtain ⟨w,h⟩:= H
++  obtain ⟨F,hF⟩:= h w le_rfl (fun _ _=> ⟨1,1,1,1,le_rfl,zero_lt_one,zero_lt_one⟩) (fun _ _=> E)
++  obtain ⟨θ,-,hH⟩:= hF _ (fun _=>one_pos)
++  let U: Delays θ:=⟨fun _=>0,fun _ _=>0,fun _=>1,fun _=>1⟩
++  obtain ⟨Ugate,-,hgate⟩ := OPE.halo_delay U
++  obtain ⟨Ustep,hStep,hstep⟩:= flickDelay Ugate
++  obtain ⟨Upo,hPo,hpo⟩:= OPE.Therm.poetry_delay Ustep
++  have hBoth : EventuallyPaid (fun a => Ξ a ∧
++      YM.Integration.NativeDiagonalClockRequest.PaidRequests (numeric s T chosen) a ∧
++      YM.Integration.NativeDiagonalClockRequest.PaidRequests
++        (postnumeric s T chosen (fun i => (P.L i).val)) a ∧
++      YM.Integration.NativePostLengthPayment.StagePaid
++        (postnumeric s T chosen (fun i => (P.L i).val) 0) a) :=
++    joinMatrixNumericalRequests hΛ
++      (joinMatrixNumericalRequests
++        (YM.Integration.NativeDiagonalClockRequest.eventuallyPaid (numeric s T chosen))
++        (joinMatrixNumericalRequests
++          (YM.Integration.NativeDiagonalClockRequest.eventuallyPaid
++            (postnumeric s T chosen (fun i => (P.L i).val)))
++          (YM.Integration.NativePostLengthPayment.eventuallyPaid
++            (postnumeric s T chosen (fun i => (P.L i).val) 0))))
++  obtain ⟨Ucl,hCl,hcl⟩ := hBoth _ _ _ Upo
++  obtain ⟨Ucalendar, hCalendar, hCalendarPaid⟩ :=
++    YM.Integration.CalendarTreasuryPurchase.buy (s := M.p) (L := P) (θ := θ) treasury hTreasuryFloor Ucl
++  obtain ⟨Uperiod, hPeriod, hPeriodPaid⟩ :=
++    YM.Integration.CommonPeriodPurchase.buy (s := M.p) (D := P) (θ := θ) periodPlan hPeriodFloor Ucalendar
++  obtain ⟨Ubud,hBud,hbud⟩:= OPE.Log.aux_delay Uperiod
++  obtain ⟨Usilk,hS1,hsilk⟩:= RG12Joint.silk_extra Ubud
++  obtain ⟨Ucust,hCust,hCustody⟩:= ℋ.buys (M:=M) (D:=P) F Y K θ1 Usilk
++  obtain ⟨V,h₁,hK⟩:= hH Q J₀ Ucust
++  obtain ⟨V',H',Hp'⟩:=Tent.quotes V hh
++  obtain ⟨Vx,hx,hV⟩:=Muse.header hG V' hh q
++  obtain ⟨D,-⟩ := Bar.exists_above Vx 2
++  let I := Push.PriceCompiler.cushion D (fun _ => 0)
++    (fun i => YM.Integration.NativeFVAPlateau.width M.p i (P.L i)) 0
++  obtain ⟨Y0, ⟨_, _, hShoulder⟩, H⟩ := hK Vx (H'.trans hx) D I
++  let W0 : Wait D:= ⟨fun _ => 0,SharpGram.Dense.slim D,SharpGram.Dense.slimWindow hG D,0⟩
++  obtain ⟨W2,_,hSlim,WP,hWP⟩ := Pert.Dense.slim_wait_for M.K O (Next.Foundations.chart G) W0 hG hz hUQ (Next.Foundations.chart_ok G) rfl
++  obtain ⟨Y,hYT,hLate⟩:= SharpGram.Dense.loadBoth hG Y0 W2
++  refine ⟨s, T, chosen, blockFloor, M, P, θ, Vx, D, Y, tall, hOrders, ?_⟩
++  intro a ha hp
++  obtain ⟨X,B,hB,R,hPrediction,W,c,hExt,hU⟩ := H Y hYT.ready hYT.range hYT.minL a ha hp
++  obtain ⟨hA,hC,hM,hη,hW,hL,hU',hE,hR,hCσ,hPΩ,U₁,HΩ,hYe,hYv,hY₁,hYs,hAr⟩:=W
++  have ht':= Hp' Vx hx
++  obtain ⟨p,hh'⟩:= Tent.verses R ht' hR hE
++  have hmCust := h₁.trans (H'.trans hx)
++  have hm := hCust.trans hmCust
++  have hs₃ := hS1.trans hm
++  have hs₂ := hBud.trans hs₃
++  have hsPeriod := hPeriod.trans hs₂
++  have hsCalendar := hCalendar.trans hsPeriod
++  have hs₁ := hCl.trans hsCalendar
++  have hs₀ := hPo.trans hs₁
++  have h100 (i): (B.a.params i).supportExponent = 100 := by
++    rw [params_eq B.valid i]; exact HStage.prices (B.a.clock.J i)
++  have hFVA : YM.Integration.NativeFVAPlateau.Funded B.a :=
++    YM.Integration.NativeFVAPlateau.of_paid B.valid
++      (fun i => (hFVAFloor i).trans (P.large i).need)
++      (fun i t => (hShoulder i t).trans (hYT.range i t))
++  have hLengths : B.a.clock.factor = P.L := B.valid.lengths
++  have hPost : YM.Integration.NativeDiagonalClockRequest.PaidRequests
++      (postnumeric s T chosen (fun i => (B.a.clock.factor i).val)) B.a := by
++    simpa only [hLengths] using (hcl Vx hsCalendar _ Y B.a B.valid).2.2.1
++  have hStage : YM.Integration.NativePostLengthPayment.StagePaid
++      (postnumeric s T chosen (fun i => (B.a.clock.factor i).val) 0) B.a := by
++    simpa only [hLengths] using (hcl Vx hsCalendar _ Y B.a B.valid).2.2.2
++  refine ⟨_,_,_,_,c,hB,rfl,HEq.rfl,HEq.rfl,HEq.rfl,
++    hPrediction,hOriginalFloor,le_sup_left.trans le_sup_right,rfl,rfl,
++    (hcl Vx hsCalendar _ Y B.a B.valid).2.1,hPost,hStage,hCσ,hPΩ,hYs,(congr_arg KernelChoices.penalty (B.valid.kernel.trans hX)).trans hb,hstep Vx hs₀ _ _ B.a B.valid, hpo Vx hs₁ Y B.a B.valid,h100,hbud Vx hs₃ Y B.a B.valid,hsilk Vx hm _ _,hExt,hAr,hgate Vx (hStep.trans hs₀) Y B.a B.valid,hfinish B.a (hcl Vx hsCalendar _ Y B.a B.valid).1 hFVA, hCalendarPaid Vx hsPeriod _ Y B.a B.valid, hPeriodPaid Vx hs₂ _ Y B.a B.valid, ?_, q,t,a',a',p,⟨hL,hU',by norm_num [a', FullVolume.Amp.glint],hq, ht', hR,hB.symm ▸ hV Vx (DelayLe.refl _) D Y a ha,by norm_num [a', FullVolume.Amp.glint],hh',hG, Drifting.pay B.valid⟩,θ1,hCustody Vx hmCust _ _ B.a B.valid,U₁,HΩ,hYe,hYv,hY₁⟩
++  intro t u S v Xf K C hx hp ht
++  obtain ⟨hX,hq,hπ,hv,hS,hn,hL',hGal⟩:= hU t u S v Xf K hx hp ht; refine ⟨hX,hq,hπ,hv,hS,hn,hL',hGal,?_⟩
++  obtain ⟨hC,hM,hA,hS,hL₀,S',hA,hC,h₃⟩:= hX.reception
++  exact ⟨hM,SharpGram.Dense.covered M.K O (Next.Foundations.chart G) WP hWP hSlim hLate B.valid S' hC hM (Next.Rank.East.enclosing Xf hX.freight hM)⟩
++
++#print axioms matrixClockWithOrdinaryPanelsForAllCalendars
++
+ 
+ end YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint
+ end
+diff --git a/lean/YM/Integration/WilsonThermometerWeakMatrixDates.lean b/lean/YM/Integration/WilsonThermometerWeakMatrixDates.lean
+index 13c56aa33..789f08a9d 100644
+--- a/lean/YM/Integration/WilsonThermometerWeakMatrixDates.lean
++++ b/lean/YM/Integration/WilsonThermometerWeakMatrixDates.lean
+@@ -51,4 +51,35 @@ theorem selectRunWithFundedOriginalMatrix (cap : ℕ → ℕ) (mono : Monotone c
+     selectRunWithMatrixAndPanels cap mono Ω ℋ Δ b hb h hL hfinish Demand hDemand extra numeric postnumeric supply (@grant) financial
+   exact ⟨R,T,tall,⟨licensed,old⟩,penalty,pre,orders,levels,treasury,period,pillars,funded,news,reading,slow,Θ,v,custody,sky,
+     ⟨WilsonReportingAbsoluteInletLiveRun.on_run R h slow,panels⟩⟩
++
++theorem selectRunWithFundedOriginalMatrixForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (Ω : RemainderComparison.Chron.Contemple G) (ℋ : CustodyR G) {Λ Ξ : Levels G → Prop} (Δ : Decal G)(b:ℝ)(hb:0<b)(h:G.Simple)(hL : EventuallyPaid Ξ)
++    (hfinish : ∀ a, Ξ a → YM.Integration.NativeFVAPlateau.Funded a → Λ a)
++    (Demand : Sheet G → Precision.MapPrices → Type v) (hDemand : ∀ s q, Nonempty (Demand s q))
++    (extra : ∀ s q, Demand s q → ℕ → ℕ)
++    (numeric : ∀ s q, Demand s q → ℕ → ℕ → ℝ)
++    (postnumeric : ∀ s q, Demand s q → (ℕ → ℕ) → ℕ → ℕ → ℝ)
++    {claim : FundedCompanySelection.Prediction G} (supply:YM.Integration.WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (prediction : FundedCompanySelection.Prediction G)
++    (paid : YM.Integration.WilsonFundedWindowMenu.AllPrices (@prediction)) :
++    ForAllCalendars G fun R T =>
++      (∀ t,cap t≤(R.metals.p.profile t).order) ∧ (claim R.kit ∧ prediction R.kit) ∧ R.family.path.levels.clock.kernel.penalty=b ∧
++      PostnumericPreselection Demand extra numeric postnumeric R ∧
++      (∀ j, j ≤ (R.metals.p.profile j).order ∧
++        j ≤ (R.metals.p.profile j).power) ∧
++      Λ R.family.path.levels ∧ YM.Integration.CalendarTreasuryPurchase.TreasuryFunded R.family.path.levels ∧
++      YM.Integration.CommonPeriodPurchase.Funded R.metals.K R.metals.O R.family.path.levels ∧ Nonempty (Pillars R T) ∧ Funded Δ R T ∧ Stagehands.News R.kit Ω ∧ ReadoutPurchase R.b ∧
++      WilsonWindowReportingPace.Slow R.kit ∧
++      ∃Θ v,ℋ.items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Sky R T Θ v ∧ WilsonReportingAbsoluteInletLiveRun.OrdinaryDates R := by
++  let grant:FundedCompanySelection.Prediction G:=Together (@prediction) (@WilsonWindowReportingPace.Slow G)
++  have financial:WilsonFundedWindowMenu.AllPrices (@grant):=fun s M=>
++    joint (paid s M) (WilsonWindowReportingPace.prepaid h s _)
++  have calendars :=
++    selectRunWithMatrixAndPanelsForAllCalendars cap mono Ω ℋ Δ b hb h hL hfinish Demand hDemand extra numeric postnumeric supply (@grant) financial
++  refine ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨tall,⟨⟨licensed,old,slow⟩,panels⟩,penalty,pre,orders,levels,treasury,period,pillars,funded,news,reading,Θ,v,custody,sky⟩ := facts
++  exact ⟨tall,⟨licensed,old⟩,penalty,pre,orders,levels,treasury,period,pillars,funded,news,reading,slow,Θ,v,custody,sky,
++    ⟨WilsonReportingAbsoluteInletLiveRun.on_run R h slow,panels⟩⟩
++
++#print axioms YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithFundedOriginalMatrixForAllCalendars
+ end YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint
+diff --git a/lean/YM/Integration/WilsonThermometerWeakMatrixRun.lean b/lean/YM/Integration/WilsonThermometerWeakMatrixRun.lean
+index e29197eed..47b6ff469 100644
+--- a/lean/YM/Integration/WilsonThermometerWeakMatrixRun.lean
++++ b/lean/YM/Integration/WilsonThermometerWeakMatrixRun.lean
+@@ -83,6 +83,98 @@ theorem selectRunWithMatrixAndPanels (cap : ℕ → ℕ) (mono : Monotone cap) (
+       stoves := hP
+       hasSky := ⟨UΩ, Θ, hΘ⟩ }, hK'.news, hK'.readout, ⟨Θ, UΩ, hcR, hΘ⟩⟩
+ 
++/-- The choices through the final wait are shared. Each admissible calendar
++gets a run and campaign on exactly those dependent data. -/
++def ForAllCalendars (G : Gauge) (goal : (R : Run G) → Campaign R → Prop) : Prop :=
++  ∃ (M : Metals G) (P : Rolls M.p) (θ : Protection P) (Vx : Delays θ)
++    (D : Bar Vx) (Y : Wait D),
++    (∀ j, j ≤ (M.p.profile j).order ∧ j ≤ (M.p.profile j).power) ∧
++    ∀ a : Levels G, YM.RG.Supply.Paid Y a → YM.RG.Supply.AsDivisors a.S →
++    ∃ (R : Run G) (T : Campaign R),
++      (R.metals = M ∧ HEq R.rolls P ∧ HEq R.alloy.θ θ ∧ HEq R.alloy.delay Vx ∧
++        HEq R.alloy.bar D ∧ HEq R.alloy.asks Y ∧ R.family.path.levels = a) ∧ goal R T
++
++/-- Post-process each run without changing its calendar or reselecting the wait. -/
++theorem ForAllCalendars.map {p q : (R : Run G) → Campaign R → Prop}
++    (all : ForAllCalendars G p) (changeGoal : ∀ R T, p R T → q R T) :
++    ForAllCalendars G q := by
++  obtain ⟨M,P,θ,Vx,D,Y,orders,each⟩ := all
++  refine ⟨M,P,θ,Vx,D,Y,orders,?_⟩
++  intro a ha hp
++  obtain ⟨R,T,shared,facts⟩ := each a ha hp
++  exact ⟨R,T,shared,changeGoal R T facts⟩
++
++#print axioms ForAllCalendars.map
++
++theorem selectRunWithMatrixAndPanelsForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (Ω : RemainderComparison.Chron.Contemple G) (ℋ : CustodyR G) {Λ Ξ : Levels G → Prop} (Δ : Decal G)(b:ℝ)(hb:0<b)(h:G.Simple)(hL : EventuallyPaid Ξ)
++    (hfinish : ∀ a, Ξ a → YM.Integration.NativeFVAPlateau.Funded a → Λ a)
++    (Demand : Sheet G → Precision.MapPrices → Type v) (hDemand : ∀ s q, Nonempty (Demand s q))
++    (extra : ∀ s q, Demand s q → ℕ → ℕ)
++    (numeric : ∀ s q, Demand s q → ℕ → ℕ → ℝ)
++    (postnumeric : ∀ s q, Demand s q → (ℕ → ℕ) → ℕ → ℕ → ℝ)
++    {claim : FundedCompanySelection.Prediction G}
++    (supply : YM.Integration.WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (prediction : FundedCompanySelection.Prediction G)
++    (paid : YM.Integration.WilsonFundedWindowMenu.AllPrices (@prediction)) :
++    ForAllCalendars G fun R T =>
++      (∀ t, cap t ≤ (R.metals.p.profile t).order) ∧ ((claim R.kit ∧ prediction R.kit) ∧ AcrossPanels R.kit) ∧ R.family.path.levels.clock.kernel.penalty=b ∧
++      PostnumericPreselection Demand extra numeric postnumeric R ∧
++      (∀ j, j ≤ (R.metals.p.profile j).order ∧
++        j ≤ (R.metals.p.profile j).power) ∧
++      Λ R.family.path.levels ∧ YM.Integration.CalendarTreasuryPurchase.TreasuryFunded R.family.path.levels ∧
++      YM.Integration.CommonPeriodPurchase.Funded R.metals.K R.metals.O R.family.path.levels ∧ Nonempty (Pillars R T) ∧ Funded Δ R T ∧ Stagehands.News R.kit Ω ∧ ReadoutPurchase R.b ∧
++      ∃ Θ v, ℋ.items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Sky R T Θ v := by
++  let joined : FundedCompanySelection.Prediction G := fun X => (claim X ∧ prediction X) ∧ AcrossPanels X
++  let Q (i:ℕ):= i+2
++  obtain ⟨s,T0,chosen,n,M,P,θ,Vx,bar,wait,tall,hOrders,each⟩ :=
++    matrixClockWithOrdinaryPanelsForAllCalendars (Ω:=Ω) (ℋ:=ℋ) h cap mono hb Δ Q (fun i j hij=>Nat.add_le_add_right hij _) (fun _=>Nat.le_add_left ..) Λ Ξ hL hfinish Demand hDemand extra numeric postnumeric supply (@prediction) paid
++  refine ⟨M,P,θ,Vx,bar,wait,hOrders,?_⟩
++  intro levels hPaid hDiv
++  obtain ⟨A,X,Y,K,c,hLevels,hθ,hDelay,hBar,hWait,hPrediction,hFloor,hExtra,hSheet,
++    hKernel,hNumeric,hPost,hStage,H,hAmp,hWild,hB,hF,hP,hX,hT,hY,hK,hQ,hHalo,
++    hΛ,hTreasury,hPeriod,hA,ξ,v,t,a,D,Φ,θ1,hCustody,hν,hφ,hv,hψ,UΩ,hP',hZ⟩ :=
++    each levels hPaid hDiv
++  -- The factor prediction passes through engagement, including its dependent indices.
++  let same : FundedCompanySelection.Prediction G := fun {_} {P'} {A'} Z =>
++    joined Z ∧ HEq P' P ∧ HEq A'.θ θ ∧ HEq A'.delay Vx ∧ HEq A'.bar bar ∧ HEq A'.asks wait
++  have retained : same X := ⟨hPrediction,HEq.rfl,heq_of_eq hθ,hDelay,hBar,hWait⟩
++  obtain ⟨R,T,⟨hPredictionR,hRolls,hθR,hDelayR,hBarR,hWaitR⟩,
++    hMetals,hR,hG,hN,hW,hU,hK',hA',hAddr,hlim,hS,Θ,hcR,hΘ⟩ :=
++    engageWithCustodyFactor (Ω:=Ω) (ℋ:=ℋ) h Δ (q:=Q) (tendsto_atTop_mono (f:=id) (fun i=> Nat.le_add_right ..) tendsto_id) hA hQ hK hY hX Φ H hAmp hWild θ1 UΩ hCustody hν hφ hP' hv hψ hZ (@same) retained
++  rw [← hW] at hB hF hHalo hT hΛ hTreasury hPeriod hP hNumeric hPost hStage
++  have hSelected : PostnumericPreselection Demand extra numeric postnumeric R := by
++    refine ⟨s, T0, chosen, n, hFloor, hExtra, ?_, ?_, hNumeric, hPost, hStage⟩
++    · rw [hMetals]
++      exact hSheet
++    · rw [hMetals]
++      exact hKernel
++  have hRunOrders : ∀ j, j ≤ (R.metals.p.profile j).order ∧
++      j ≤ (R.metals.p.profile j).power := by
++    rw [hMetals]
++    exact hOrders
++  have hPeriodR : YM.Integration.CommonPeriodPurchase.Funded
++      R.metals.K R.metals.O R.family.path.levels := by
++    rw [hMetals]
++    exact hPeriod
++  have tallR : ∀ t, cap t ≤ (R.metals.p.profile t).order := by rw [hMetals]; exact tall
++  exact ⟨R,T,⟨hMetals,hRolls,hθR,hDelayR,hBarR,hWaitR,hW.trans hLevels⟩,
++    tallR, hPredictionR, hB, hSelected, hRunOrders, hΛ, hTreasury, hPeriodR, hN,
++    { localBudget := hK'.original
++      attentive := hA'
++      logCopy := hlim
++      locrian := hR
++      wild := hG
++      silk := hS
++      poly := hU
++      fixed := hAddr
++      tic := hT
++      halo := hHalo
++      paced := hF
++      stoves := hP
++      hasSky := ⟨UΩ, Θ, hΘ⟩ }, hK'.news, hK'.readout, ⟨Θ, UΩ, hcR, hΘ⟩⟩
++
++#print axioms selectRunWithMatrixAndPanelsForAllCalendars
++
+ 
+ end YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint
+ end
+diff --git a/lean/YM/Integration/WilsonThermometerWeakMatrixSchool.lean b/lean/YM/Integration/WilsonThermometerWeakMatrixSchool.lean
+index abab12f12..ca0c51cb0 100644
+--- a/lean/YM/Integration/WilsonThermometerWeakMatrixSchool.lean
++++ b/lean/YM/Integration/WilsonThermometerWeakMatrixSchool.lean
+@@ -55,6 +55,47 @@ theorem withMatrix (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε
+   exact ⟨R,T,W,tall,bill,station,A.correlations hG,original,slow,Θ,v,custody,sky,dates,report,
+     fun {_} hc P q b h income => WilsonReportingAbsoluteInletWholeWord.reported sky hG slow.2 slow.1 hc P q b h income⟩
+ 
++theorem withMatrixForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε : ℝ} (hε : 0 < ε)
++    {claim:Prediction G} (supply:WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (p : Prediction G) (credit : WilsonFundedWindowMenu.AllPrices (@p)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      (∀ j, cap j ≤ (R.metals.p.profile j).order) ∧ (claim R.kit ∧ p R.kit) ∧ StationInvoice R ∧
++      NativeFVAPlateau.Correlations R ∧ FundedOriginalProperties.{u} hG ε W ∧
++      WilsonWindowReportingPace.Slow R.kit ∧ ∃ Θ v,
++        (CustodyR.minted G).items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Campaign.Sky R T Θ v ∧
++        WilsonReportingAbsoluteInletLiveRun.OrdinaryDates R ∧ WilsonReportingAbsoluteInletFundedRun.Reported R Θ.price ∧
++        AllAnchors R Θ.price := by
++  let demand := fun (s : Sheet G) (_ : MapPrices) => NativeComponentRecipe.Choice s
++  have hTrue : R2I.EventuallyPaid (fun _ : Levels G => True) :=
++    fun _ _ _ delay => ⟨delay, DelayLe.refl _, by intros; trivial⟩
++  have calendars :=
++    R2I.RG05Joint.selectRunWithFundedOriginalMatrixForAllCalendars cap mono (Λ := NativeFVAPlateau.Funded)
++      (RiderResourceDynamics.defaultDynamics G).cultivate (CustodyR.minted G) (garment10 G)
++      ε hε hG hTrue (fun _ _ h => h) demand (fun s _ => NativeComponentRecipe.available hG s)
++      (WilsonPositionThermometerStationFunding.combined demand NativeComponentRecipe.floor)
++      NativeComponentRecipe.numeric ActualRunNativeComponentRecipe.postnumeric supply (@p) credit
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨tall,bill,penalty,station,orders,windows,treasury,period,⟨W⟩,funded,
++    _,readout,slow,Θ,v,custody,sky,dates⟩ := facts
++  have report : WilsonReportingAbsoluteInletFundedRun.Reported R Θ.price := by
++    intro c hc P q roster forecast income δ hd
++    exact WilsonReportingAbsoluteInletCaptured.roster sky hG slow.2 slow.1 hc P q roster forecast income hd
++  have selection := WilsonPositionThermometerStationFunding.previous demand NativeComponentRecipe.floor
++    NativeComponentRecipe.numeric ActualRunNativeComponentRecipe.postnumeric R station
++  let A : FundedPlateauRun.Purchase (garment10 G) ε
++      (fun s (_ : MapPrices) => NativeComponentRecipe.Choice s) NativeComponentRecipe.floor
++      NativeComponentRecipe.numeric ActualRunNativeComponentRecipe.postnumeric :=
++    ⟨R,T,W,penalty,selection,orders,treasury,period,funded,readout,windows⟩
++  have original := fundedOriginalRun_on.{u} hG A.pillars A.penalty A.funded
++    (ActualRunNativeComponentRecipe.of_preselection A.run A.selected)
++    A.orders A.treasury A.period A.readout
++  exact ⟨W,tall,bill,station,A.correlations hG,original,slow,Θ,v,custody,sky,dates,report,
++    fun {_} hc P q b h income => WilsonReportingAbsoluteInletWholeWord.reported sky hG slow.2 slow.1 hc P q b h income⟩
++
++#print axioms YM.Integration.WilsonReportingAbsoluteInletSimultaneous.withMatrixForAllCalendars
++
+ end YM.Integration.WilsonReportingAbsoluteInletSimultaneous
+ end
+ 
+@@ -84,6 +125,28 @@ theorem withMatrix (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε
+       (@Together G (@p) (@Menu G hG φ)) (fun s M => joint (paid s M) (credit hG φ s M))
+   exact ⟨R,T,W,tall,⟨licensed,other⟩,station,on_run hG φ R bill,continuum,original,slow,table⟩
+ 
++theorem withMatrixForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε : ℝ} (hε : 0 < ε)
++    {claim:Prediction G} (supply:WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (φ : ℕ → ℕ) (p : Prediction G) (paid : AllPrices (@p)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      (∀ j, cap j ≤ (R.metals.p.profile j).order) ∧ (claim R.kit ∧ p R.kit) ∧ StationInvoice R ∧
++      WilsonPhysicalHistoryPriorAperture.Paid R.rolls (roots hG R.metals.p R.metals.K) φ R.alloy.delay ∧
++      NativeFVAPlateau.Correlations R ∧ FundedOriginalProperties.{u} hG ε W ∧
++      WilsonWindowReportingPace.Slow R.kit ∧ ∃ Θ v,
++        (CustodyR.minted G).items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Campaign.Sky R T Θ v ∧
++        WilsonReportingAbsoluteInletLiveRun.OrdinaryDates R ∧ WilsonReportingAbsoluteInletFundedRun.Reported R Θ.price ∧
++        AllAnchors R Θ.price := by
++  have calendars :=
++    WilsonReportingAbsoluteInletSimultaneous.withMatrixForAllCalendars.{u} cap mono hG hε supply
++      (@Together G (@p) (@Menu G hG φ)) (fun s M => joint (paid s M) (credit hG φ s M))
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,tall,⟨licensed,other,bill⟩,station,continuum,original,slow,table⟩ := facts
++  exact ⟨W,tall,⟨licensed,other⟩,station,on_run hG φ R bill,continuum,original,slow,table⟩
++
++#print axioms YM.Integration.WilsonReportingAbsoluteInletPrior.withMatrixForAllCalendars
++
+ end YM.Integration.WilsonReportingAbsoluteInletPrior
+ end
+ 
+@@ -137,6 +200,48 @@ theorem withMatrix (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε
+   exact ⟨R,T,W,tall,⟨licensed,outside⟩,station,hard,⟨B,F,house_paid⟩,aperture,pace,archive,formal,correlations,
+     original,citizen,logBook,Θ,v,custody,sky,dates,report,anchors⟩
+ 
++theorem withMatrixForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε : ℝ} (hε : 0 < ε)
++    {claim:Prediction G} (supply:WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (C : VowsR.LawScroll G φ)
++    (split : MintClock.splits ≤ φ)
++    (external : ∀ (s : Sheet G) (M : MapPrices), Permitted C s (ThroughLaunch.raging s M))
++    (U : ℕ → ℕ) (more : Prediction G) (credit : WilsonFundedWindowMenu.AllPrices (@more)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      (∀ j, cap j ≤ (R.metals.p.profile j).order) ∧ (claim R.kit ∧ more R.kit) ∧ StationInvoice R ∧
++      WilsonWindowOriginalHardRadius.Booked R.kit ∧
++      (∃ B F, Treehouse.VariableHouse R (roots hG R.metals.p R.metals.K) (rollTab hG R.metals R.rolls)
++        C B R.family.path.levels.clock.kernel.penalty F (stages R.metals.p)) ∧
++      WilsonPhysicalHistoryPriorAperture.Paid R.rolls (roots hG R.metals.p R.metals.K) φ R.alloy.delay ∧
++      WilsonWindowReportingPace.Slow R.kit ∧ WilsonWindowOriginalRun.ArchivedInputs R.kit ∧
++      WilsonWindowFormalPurchase.Canonical U R.kit ∧ NativeFVAPlateau.Correlations R ∧
++      FundedOriginalProperties.{u} hG ε W ∧
++      Citizen R.family R.w (Bandage.mutt R.family.path.levels R.Q) R.doors ∧
++      OPE.Log.LogPackage R.family R.w (Bandage.mutt R.family.path.levels R.Q) R.doors ∧
++      ∃ Θ v, (CustodyR.minted G).items R.alloy.post R.y R.w Θ R.family.path.levels ∧
++        Campaign.Sky R T Θ v ∧ WilsonReportingAbsoluteInletLiveRun.OrdinaryDates R ∧
++        WilsonReportingAbsoluteInletFundedRun.Reported R Θ.price ∧
++        AllAnchors R Θ.price := by
++  let law := Tracks.vine (flow C) split
++  let p : Prediction G := @Together G (@Together G (@more) (@WilsonWindowOriginalHardRadius.Booked G))
++    (@Together G (@WilsonReportColumnSubsidy.Eligible G) (@WilsonWindowSchoolInvoice.grant G φ hG law U))
++  have school := WilsonWindowSchoolInvoice.prepaid hG law U
++    (fun s M => WilsonWindowCourseLaws.physical_course split (external s M))
++  have paid : WilsonFundedWindowMenu.AllPrices (@p) := fun s M =>
++    joint (joint (credit s M) (WilsonWindowOriginalHardRadius.allPrices s M)) (joint (WilsonReportColumnSubsidy.allPrices s M) (school s M))
++  have calendars :=
++    WilsonReportingAbsoluteInletPrior.withMatrixForAllCalendars.{u} cap mono hG hε supply φ (@p) paid
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,tall,⟨licensed,⟨outside,hard⟩,subsidy,booked⟩,station,aperture,correlations,original,_,Θ,v,custody,sky,dates,report,anchors⟩ := facts
++  obtain ⟨⟨B,chamber⟩,admit,pace,archive,formal⟩ := WilsonWindowSchoolInvoice.on_run hG R law U booked
++  obtain ⟨F,house_paid⟩ := house hG R _ _ C B split chamber admit
++  obtain ⟨citizen,logBook⟩ := WilsonReportCitizenRun.on_run.{u} hG W original subsidy
++  exact ⟨W,tall,⟨licensed,outside⟩,station,hard,⟨B,F,house_paid⟩,aperture,pace,archive,formal,correlations,
++    original,citizen,logBook,Θ,v,custody,sky,dates,report,anchors⟩
++
++#print axioms YM.Integration.WilsonReportingAbsoluteInletPhysicalSchool.withMatrixForAllCalendars
++
+ end YM.Integration.WilsonReportingAbsoluteInletPhysicalSchool
+ end
+ 
+@@ -188,6 +293,37 @@ theorem withMatrixSelected (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Sim
+   have money : Terms a V R.kit := remaining a (by simp [us])
+   exact ⟨on_run R hG a V money report, anchored R hG a V money anchors⟩
+ 
++theorem withMatrixSelectedForAllCalendars (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε : ℝ} (hε : 0 < ε)
++    {claim:Prediction G} (supply:WilsonMatrixTicketLengthsLender.Supply G (@claim))
++    (V : Voice G) (clear : Clear G V) (C : VowsR.LawScroll G φ)
++    (split : MintClock.splits ≤ φ)
++    (external : ∀ (s : Sheet G) (M : MapPrices), Permitted C s (ThroughLaunch.raging s M))
++    (U : ℕ → ℕ) (more : Prediction G) (credit : WilsonFundedWindowMenu.AllPrices (@more)) :
++    R2I.RG05Joint.ForAllCalendars G fun R T =>
++      ∃ W : Campaign.Pillars R T,
++      claim R.kit ∧ R2I.RG05Joint.AcrossPanels R.kit ∧ OnRun.{u} cap hG ε C U (@more) R T W := by
++  classical
++  let us := (Finset.univ : Finset G.ColorIndex).toList
++  let offers : G.ColorIndex → Prediction G := fun a => @Terms G a V
++  have sold (a : G.ColorIndex) : WilsonFundedWindowMenu.AllPrices (@offers a) :=
++    fun s M => WilsonReportingAbsoluteInletForecastMarket.prepaid hG a V clear s (ThroughLaunch.raging s M)
++  have calendars :=
++    WilsonReportingAbsoluteInletPhysicalSchool.withMatrixForAllCalendars.{u} cap mono hG hε supply C split external U
++      (@WilsonReportingAbsoluteInletColorMenu.colors G (@more) (@offers) us)
++      (WilsonReportingAbsoluteInletColorMenu.prices (@more) (@offers) credit sold us)
++  refine R2I.RG05Joint.ForAllCalendars.map calendars ?_
++  intro R T facts
++  obtain ⟨W,tall,⟨licensed,bill⟩,station,hard,house,aperture,pace,archive,formal,correlations,original,
++    citizen,logBook,Θ,v,custody,sky,dates,report,anchors⟩ := facts
++  obtain ⟨outside,remaining⟩ := WilsonReportingAbsoluteInletColorMenu.reads R (@more) (@offers) us bill
++  refine ⟨W,licensed,dates.panels,tall,outside,station,hard,house,aperture,pace,archive,formal,correlations,
++    original,citizen,logBook,Θ,v,custody,sky,⟨dates.dates,dates.panels.sky⟩,report,?_⟩
++  intro a
++  have money : Terms a V R.kit := remaining a (by simp [us])
++  exact ⟨on_run R hG a V money report, anchored R hG a V money anchors⟩
++
++#print axioms YM.Integration.WilsonReportingAbsoluteInletSchool.withMatrixSelectedForAllCalendars
++
+ /-- The original chamber, active subsidy and physical and formal receipts need
+ only the ordinary simple Wilson group and positive penalty. -/
+ theorem withMatrix (cap : ℕ → ℕ) (mono : Monotone cap) (hG : G.Simple) {ε : ℝ} (hε : 0 < ε)
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
+index e639fe525..15430b619 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
+@@ -81,4 +81,45 @@ theorem measuredOriginal (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε
+     exact full
+   exact ⟨Q,datum,full,coefficient,publicMeasuredOnPerspective (pick ξ) Z Q onThis⟩
+ 
++def MeasuredBeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z Q.MS Q.matching) ∧ Receipts hg E pick
++
++theorem measuredOriginalWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ}
++    (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    MeasuredBeforeAllWith.{u} hg H ε a O c (@BB) := by
++  obtain ⟨E,budget,extra,row,fixed,clusters,each⟩ := originalWith.{u} hg a H positive O c (@BB) payBB
++  refine ⟨E,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,outer,prices,published⟩ := each cohort issued
++  refine ⟨pick,retained,outer,?_,published⟩
++  intro ξ lamp
++  obtain ⟨Q,datum,full,coefficient⟩ := prices ξ lamp
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  have onThis : Vision.StandaloneCorrelation (pick ξ) Z Q.MS := by
++    rw [datum]
++    exact full
++  exact ⟨Q,datum,full,coefficient,publicMeasuredOnPerspective (pick ξ) Z Q onThis⟩
++
++#print axioms measuredOriginalWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
+index ec3d64e08..a676aee32 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
+@@ -137,5 +137,44 @@ theorem original (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ}
+     fun ξ lamp => SourceOnlyGraphSum.groupFiled hg (pick ξ) lamp,
+     onConstruction hg E row fixed cluster pick⟩
+ 
++def BeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1)) ∧ Receipts hg E pick
++
++theorem originalWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ} (positive : 0 < ε)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    BeforeAllWith.{u} hg H ε a O c (@BB) := by
++  obtain ⟨R,T,W,paid,budget,extra⟩ :=
++    PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith.{u} a H positive O c (@BB) payBB
++  let E : Construction.{u} H ε a O := ⟨R,T,W,paid⟩
++  obtain ⟨row,fixed,cluster⟩ := _root_.IssuedBridge.OriginalPointReturns.rows (g := g) E.receipts.paid
++  refine ⟨E,budget,extra,row,fixed,cluster,?_⟩
++  intro cohort issued
++  let chosen (ξ : YM.Extraction.Order) :=
++    _root_.IssuedBridge.PostedElectedMatrixRetainedContinuumLimitVision.original E cohort issued ξ
++  let pick (ξ : YM.Extraction.Order) : Vision E ξ := (chosen ξ).choose
++  exact ⟨pick, fun ξ => (chosen ξ).choose_spec, fun ξ => reads E row cluster (pick ξ),
++    fun ξ lamp => SourceOnlyGraphSum.groupFiled hg (pick ξ) lamp,
++    onConstruction hg E row fixed cluster pick⟩
++
++#print axioms originalWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+ 
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
+index 93df7a3cc..a53a85500 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
+@@ -170,4 +170,36 @@ theorem originalPaper (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple)
+   obtain ⟨E, earned, rest⟩ := measuredOriginal.{u} hg a H positive O c
+   exact ⟨E, StageTariff.onRun c E.paths earned, earned, rest⟩
+ 
++def StagePricedBeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z Q.MS Q.matching) ∧ Receipts hg E pick
++
++theorem originalPaperWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple)
++    {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    StagePricedBeforeAllWith.{u} hg H ε a O (StageTariff.paperCosts g.core) (@BB) := by
++  let c := StageTariff.paperCosts g.core
++  obtain ⟨E, earned, extra, rest⟩ := measuredOriginalWith.{u} hg a H positive O c (@BB) payBB
++  exact ⟨E, StageTariff.onRun c E.paths earned, earned, extra, rest⟩
++
++#print axioms originalPaperWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean b/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
+index dd9509a41..d3e90d614 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
+@@ -58,5 +58,22 @@ theorem _root_.PhysicalMatching.H7JointVisionWeakBookElection.atCosts (a : Axis)
+     (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c)
+     (PhysicalMatching.H7OriginalWeakBookBudget.paid c)
+ 
++theorem _root_.PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith (a : Axis)
++    (simple : G.Simple) {ε : ℝ} (positive : 0 < ε) (O : OrderS G)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs G)
++    (BB : Prediction G) (payBB : WilsonFundedWindowMenu.AllPrices (@BB)) :
++    ∃ (R : Run G) (T : Campaign R) (W : Campaign.Pillars R T),
++      PaidP.{u} a simple ε O R T W ∧
++      PhysicalMatching.H7OriginalWeakBookBudget.prediction c R.kit ∧ BB R.kit := by
++  obtain ⟨R, T, W, paid, ⟨budget, extra⟩⟩ :=
++    PhysicalMatching.H7JointVisionWeakBookElection.original.{u} a simple positive O
++      (@Together G (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c) (@BB))
++      (PhysicalMatching.H7JointWeakBookPrices.joint
++        (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c) (@BB)
++        (PhysicalMatching.H7OriginalWeakBookBudget.paid c) payBB)
++  exact ⟨R, T, W, paid, budget, extra⟩
++
++#print axioms PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith
++
+ end YM.Integration.Election
+ end

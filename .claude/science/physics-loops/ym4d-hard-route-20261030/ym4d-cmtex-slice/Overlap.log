@@ -1,0 +1,5 @@
+'overlapPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'augmentedOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cumulantPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'variancePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'completePrice' depends on axioms: [propext, Classical.choice, Quot.sound]

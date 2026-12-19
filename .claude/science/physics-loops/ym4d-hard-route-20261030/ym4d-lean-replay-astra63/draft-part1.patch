@@ -1,0 +1,395 @@
+diff --git a/lean/YM/Integration/WilsonGraphPaperCorrelations.lean b/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
+index cf409397a..6dfb6e033 100644
+--- a/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
++++ b/lean/YM/Integration/WilsonGraphPaperCorrelations.lean
+@@ -1,4 +1,6 @@
+ import YM.Integration.WilsonGraphPaperPublishedCorrelation
++import YM.Integration.WilsonReportingAbsoluteInletForecastMarket
++import YM.Integration.WilsonConditionalTaylorPurchase
+ 
+ set_option autoImplicit false
+ noncomputable section
+@@ -66,20 +68,83 @@ theorem nominated (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     (perspective.{u} g hg).MS = WilsonCapturedPhysicalMSDatum.original g.core :=
+   (WilsonGraphPaperPublishedCorrelation.original.{u} (H := simple g hg) hg).choose_spec.1
+ 
++def defaultColor (G : YM.Gauge) (h : G.Simple) : G.ColorIndex :=
++  ⟨0, by
++    haveI := h.nontrivial_color
++    rw [YM.Gauge.lieDim, ← G.colorIso.finrank_eq]
++    exact Module.finrank_pos⟩
++
++noncomputable def defaultVoice (G : YM.Gauge) : YM.MSbar.Heath.Voice G :=
++  (YM.MSbar.Heath.vocals G).choose
++
++theorem defaultVoiceClear (G : YM.Gauge) : YM.MSbar.Heath.Clear G (defaultVoice G) :=
++  (YM.MSbar.Heath.vocals G).choose_spec
++
++#print axioms defaultVoiceClear
++
++def reselectionLicenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core :=
++  let u₀ := defaultColor g.core (simple g hg)
++  let V₀ := defaultVoice g.core
++  @YM.Integration.WilsonWindowJointPurchase.Together g.core
++    (@YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms g.core u₀ V₀)
++    (@YM.Integration.WilsonConditionalTaylorPurchase.Inventory g.core u₀ V₀)
++
++theorem reselectionLicensesPaid (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonFundedWindowMenu.AllPrices (@reselectionLicenses g hg) := by
++  let H := simple g hg
++  let u₀ := defaultColor g.core H
++  let V₀ := defaultVoice g.core
++  have clear := defaultVoiceClear g.core
++  exact PhysicalMatching.H7JointWeakBookPrices.joint
++    (@YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms g.core u₀ V₀)
++    (@YM.Integration.WilsonConditionalTaylorPurchase.Inventory g.core u₀ V₀)
++    (fun s M => YM.Integration.WilsonReportingAbsoluteInletForecastMarket.prepaid H u₀ V₀ clear s
++      (YM.ThroughLaunch.raging s M))
++    (fun s M => YM.Integration.WilsonConditionalTaylorPurchase.prepaid H u₀ V₀ clear s
++      (YM.ThroughLaunch.raging s M))
++
++#print axioms reselectionLicensesPaid
++
++theorem paperWithLicenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    YM.Integration.WilsonGraphPaperPublishedCorrelation.PaperWith.{u} hg (simple g hg) 1 YM.timeAxis
++      (_root_.IssuedBridge.PostedGroupCalendar.schedule g) (perspective.{u} g hg)
++      (@reselectionLicenses g hg) :=
++  YM.Integration.WilsonGraphPaperPublishedCorrelation.paperOnPerspectiveWith.{u} hg
++    (perspective.{u} g hg) (nominated.{u} g hg) YM.timeAxis zero_lt_one
++    (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
++    (@reselectionLicenses g hg) (reselectionLicensesPaid g hg)
++
++#print axioms paperWithLicenses
++
+ theorem paper (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+-    YM.Integration.WilsonGraphPaperPublishedCorrelation.Paper.{u} hg (simple g hg) 1 YM.timeAxis (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
+-      (perspective.{u} g hg) :=
+-  (WilsonGraphPaperPublishedCorrelation.original.{u} (H := simple g hg) hg).choose_spec.2.2.2
+-    YM.timeAxis zero_lt_one (_root_.IssuedBridge.PostedGroupCalendar.schedule g)
++    YM.Integration.WilsonGraphPaperPublishedCorrelation.Paper.{u} hg (simple g hg) 1 YM.timeAxis
++      (_root_.IssuedBridge.PostedGroupCalendar.schedule g) (perspective.{u} g hg) := by
++  obtain ⟨E, bills, budget, _extra, rest⟩ := paperWithLicenses.{u} g hg
++  exact ⟨E, bills, budget, rest⟩
++
++#print axioms paper
+ 
+ noncomputable def construction (g : YangMills.GaugeGroup) (hg : g.IsSimple) : ConstructionFor.{u} g hg :=
+-  (paper.{u} g hg).choose
++  (paperWithLicenses.{u} g hg).choose
+ 
+ theorem funding (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     let c := StageTariff.paperCosts g.core
+     let E := construction.{u} g hg
+     StageTariff.ActualBills c E.paths ∧ PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit :=
+-  ⟨(paper.{u} g hg).choose_spec.1,(paper.{u} g hg).choose_spec.2.1⟩
++  ⟨(paperWithLicenses.{u} g hg).choose_spec.1, (paperWithLicenses.{u} g hg).choose_spec.2.1⟩
++
++#print axioms funding
++
++theorem licenses (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
++    let E := construction.{u} g hg
++    let u₀ := defaultColor g.core (simple g hg)
++    let V₀ := defaultVoice g.core
++    YM.Integration.WilsonReportingAbsoluteInletForecastMarket.Terms u₀ V₀ E.paths.kit ∧
++      YM.Integration.WilsonConditionalTaylorPurchase.Inventory u₀ V₀ E.paths.kit :=
++  (paperWithLicenses.{u} g hg).choose_spec.2.2.1
++
++#print axioms licenses
+ 
+ theorem rowBefore (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+     let E := construction.{u} g hg
+@@ -101,7 +166,9 @@ theorem rowBefore (g : YangMills.GaugeGroup) (hg : g.IsSimple) :
+         MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
+       (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
+         CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q) ∧ OnRun hg E pick Q :=
+-  (paper.{u} g hg).choose_spec.2.2
++  (paperWithLicenses.{u} g hg).choose_spec.2.2.2
++
++#print axioms rowBefore
+ 
+ noncomputable def pickFor (g : YangMills.GaugeGroup) (hg : g.IsSimple)
+     (cohort : Ultrafilter (ℕ × ℕ) → Prop)
+diff --git a/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean b/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
+index 0d5dd60af..0427315c3 100644
+--- a/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
++++ b/lean/YM/Integration/WilsonGraphPaperElectedShapeEstimates.lean
+@@ -64,6 +64,59 @@ theorem paperOn (hg : g.IsSimple)
+     have physical := Vision.standaloneFromActualField V Q
+     exact ⟨nominated ▸ physical,shapes,referenceCompact Z V Q shapes,referenceTested Z V Q shapes⟩
+ 
++def StageElectedWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : YM.Answer.ContinuumLimit.Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ oldQ : Perspective H Z lamp, oldQ.MS = A ∧
++        _root_.IssuedBridge.PostedAppointedConversion.filed Z oldQ.MS oldQ.matching (YM.FVA2.Teller.logNu 1) =
++          _root_.IssuedBridge.PostedAppointedConversion.filed Z Q.MS Q.matching (YM.FVA2.Teller.logNu 1) ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
++      (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
++        CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q)
++
++theorem paperOnWith (hg : g.IsSimple)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (nominated : Q.MS = YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core)
++    (a : YM.Axis) {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    StageElectedWith.{u} hg H ε a O (StageTariff.paperCosts g.core) Q (@BB) := by
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  obtain ⟨E,bills,budget,extra,row,fixed,clusters,admitted⟩ :=
++    YM.Answer.ContinuumLimit.PreElectedPublication.originalPaperWith.{u} hg a H positive O (@BB) payBB
++  refine ⟨E,bills,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,reads,comparisons,receipts⟩ := admitted cohort issued
++  refine ⟨pick,retained,reads,?_,receipts,?_⟩
++  · intro ξ lamp
++    obtain ⟨oldQ,appointed,paidRow⟩ := comparisons ξ lamp
++    exact ⟨oldQ,appointed,sameFiled Z Q oldQ (appointed.trans nominated.symm)
++      (YM.FVA2.Teller.logNu 1),paidRow⟩
++  · intro ξ
++    let V := pick ξ
++    have shapes := referenceCapped (R := E.paths) Z V Q
++      (atOneMatch E.paths Z Q (YM.FVA2.Teller.logNu 1))
++    have physical := Vision.standaloneFromActualField V Q
++    exact ⟨nominated ▸ physical,shapes,referenceCompact Z V Q shapes,referenceTested Z V Q shapes⟩
++
++#print axioms paperOnWith
++
+ theorem original (hg : g.IsSimple) :
+     let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
+     let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
+diff --git a/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean b/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
+index 7ddbc4245..f2aeba672 100644
+--- a/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
++++ b/lean/YM/Integration/WilsonGraphPaperPublishedCorrelation.lean
+@@ -214,5 +214,47 @@ theorem original (hg : g.IsSimple) :
+     obtain ⟨pick,retained,outer,prior,receipts,prices⟩ := admitted cohort issued
+     exact ⟨pick,retained,outer,prior,receipts,prices,onRun hg E pick Q nominated receipts⟩
+ 
++def PaperWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let c := StageTariff.paperCosts g.core
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : YM.Answer.ContinuumLimit.Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ oldQ : Perspective H Z lamp, oldQ.MS = A ∧
++        _root_.IssuedBridge.PostedAppointedConversion.filed Z oldQ.MS oldQ.matching (YM.FVA2.Teller.logNu 1) =
++          _root_.IssuedBridge.PostedAppointedConversion.filed Z Q.MS Q.matching (YM.FVA2.Teller.logNu 1) ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z oldQ.MS oldQ.matching) ∧ Receipts hg E pick ∧
++      (∀ ξ, Vision.StandaloneCorrelation (pick ξ) Z A ∧ ReferenceShape Z (pick ξ) Q ∧
++        CompactReference Z (pick ξ) Q ∧ TestedReference Z (pick ξ) Q) ∧ OnRun hg E pick Q
++
++theorem paperOnPerspectiveWith (hg : g.IsSimple)
++    (Q : Perspective H (_root_.IssuedMaxwell.ElectedPrescription.issued g hg) true)
++    (nominated : Q.MS = WilsonCapturedPhysicalMSDatum.original g.core)
++    (a : YM.Axis) {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    PaperWith.{u} hg H ε a O Q (@BB) := by
++  obtain ⟨E,bills,budget,extra,row,fixed,clusters,admitted⟩ :=
++    WilsonGraphPaperElectedShapeEstimates.paperOnWith.{u} hg Q nominated a positive O (@BB) payBB
++  refine ⟨E,bills,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,outer,prior,receipts,prices⟩ := admitted cohort issued
++  exact ⟨pick,retained,outer,prior,receipts,prices,onRun hg E pick Q nominated receipts⟩
++
++#print axioms paperOnPerspectiveWith
++
+ end YM.Integration.WilsonGraphPaperPublishedCorrelation
+ end
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
+index e639fe525..15430b619 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedMeasuredPublication.lean
+@@ -81,4 +81,45 @@ theorem measuredOriginal (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε
+     exact full
+   exact ⟨Q,datum,full,coefficient,publicMeasuredOnPerspective (pick ξ) Z Q onThis⟩
+ 
++def MeasuredBeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z Q.MS Q.matching) ∧ Receipts hg E pick
++
++theorem measuredOriginalWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ}
++    (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    MeasuredBeforeAllWith.{u} hg H ε a O c (@BB) := by
++  obtain ⟨E,budget,extra,row,fixed,clusters,each⟩ := originalWith.{u} hg a H positive O c (@BB) payBB
++  refine ⟨E,budget,extra,row,fixed,clusters,?_⟩
++  intro cohort issued
++  obtain ⟨pick,retained,outer,prices,published⟩ := each cohort issued
++  refine ⟨pick,retained,outer,?_,published⟩
++  intro ξ lamp
++  obtain ⟨Q,datum,full,coefficient⟩ := prices ξ lamp
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  have onThis : Vision.StandaloneCorrelation (pick ξ) Z Q.MS := by
++    rw [datum]
++    exact full
++  exact ⟨Q,datum,full,coefficient,publicMeasuredOnPerspective (pick ξ) Z Q onThis⟩
++
++#print axioms measuredOriginalWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
+index ec3d64e08..a676aee32 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/PreElectedPublication.lean
+@@ -137,5 +137,44 @@ theorem original (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ}
+     fun ξ lamp => SourceOnlyGraphSum.groupFiled hg (pick ξ) lamp,
+     onConstruction hg E row fixed cluster pick⟩
+ 
++def BeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1)) ∧ Receipts hg E pick
++
++theorem originalWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple) {ε : ℝ} (positive : 0 < ε)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    BeforeAllWith.{u} hg H ε a O c (@BB) := by
++  obtain ⟨R,T,W,paid,budget,extra⟩ :=
++    PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith.{u} a H positive O c (@BB) payBB
++  let E : Construction.{u} H ε a O := ⟨R,T,W,paid⟩
++  obtain ⟨row,fixed,cluster⟩ := _root_.IssuedBridge.OriginalPointReturns.rows (g := g) E.receipts.paid
++  refine ⟨E,budget,extra,row,fixed,cluster,?_⟩
++  intro cohort issued
++  let chosen (ξ : YM.Extraction.Order) :=
++    _root_.IssuedBridge.PostedElectedMatrixRetainedContinuumLimitVision.original E cohort issued ξ
++  let pick (ξ : YM.Extraction.Order) : Vision E ξ := (chosen ξ).choose
++  exact ⟨pick, fun ξ => (chosen ξ).choose_spec, fun ξ => reads E row cluster (pick ξ),
++    fun ξ lamp => SourceOnlyGraphSum.groupFiled hg (pick ξ) lamp,
++    onConstruction hg E row fixed cluster pick⟩
++
++#print axioms originalWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+ 
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
+index 93df7a3cc..a53a85500 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/ContinuumConstruction/StageTemplateTariff.lean
+@@ -170,4 +170,36 @@ theorem originalPaper (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple)
+   obtain ⟨E, earned, rest⟩ := measuredOriginal.{u} hg a H positive O c
+   exact ⟨E, StageTariff.onRun c E.paths earned, earned, rest⟩
+ 
++def StagePricedBeforeAllWith (hg : g.IsSimple) (H : g.core.Simple) (ε : ℝ) (a : YM.Axis)
++    (O : YM.Integration.Election.OrderS g.core)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core) : Prop :=
++  let Z := _root_.IssuedMaxwell.ElectedPrescription.issued g hg
++  let A := YM.Integration.WilsonCapturedPhysicalMSDatum.original g.core
++  ∃ E : Construction.{u} H ε a O,
++    StageTariff.ActualBills c E.paths ∧
++    PhysicalMatching.H7OriginalWeakBookBudget.prediction c E.paths.kit ∧ BB E.paths.kit ∧
++    ∃ row : Row E, Fixed E row ∧ Clusters E row ∧
++    ∀ (cohort : Ultrafilter (ℕ × ℕ) → Prop)
++      (_issued : ∀ (ξ : YM.Extraction.Order) (l : Ultrafilter (ℕ × ℕ)),
++        (l : Filter (ℕ × ℕ)) ≤ ξ.fuse → cohort l),
++    ∃ pick : (ξ : YM.Extraction.Order) → Vision E ξ,
++      (∀ ξ, Retained E cohort ξ (pick ξ)) ∧ (∀ ξ, Reads E row (pick ξ)) ∧
++      (∀ (ξ : YM.Extraction.Order) (lamp : Bool), ∃ Q : Perspective H Z lamp, Q.MS = A ∧
++        Vision.StandaloneCorrelation (pick ξ) Z A ∧ SourceOnlyGraphSum.EveryCoefficient Z A
++          (YM.FVA2.Teller.logNu 1) ∧
++        (cT Z < 0 ∧ ∀ r : ℝ, cT Z * (pick ξ).T Z r = (Signal (pick ξ) Z r).re) ∧
++        MeasuredMixedCompact (pick ξ) Z Q.MS Q.matching) ∧ Receipts hg E pick
++
++theorem originalPaperWith (hg : g.IsSimple) (a : YM.Axis) (H : g.core.Simple)
++    {ε : ℝ} (positive : 0 < ε) (O : YM.Integration.Election.OrderS g.core)
++    (BB : YM.Integration.WilsonLimitConstruction.FundedCompanySelection.Prediction g.core)
++    (payBB : YM.Integration.WilsonFundedWindowMenu.AllPrices (@BB)) :
++    StagePricedBeforeAllWith.{u} hg H ε a O (StageTariff.paperCosts g.core) (@BB) := by
++  let c := StageTariff.paperCosts g.core
++  obtain ⟨E, earned, extra, rest⟩ := measuredOriginalWith.{u} hg a H positive O c (@BB) payBB
++  exact ⟨E, StageTariff.onRun c E.paths earned, earned, extra, rest⟩
++
++#print axioms originalPaperWith
++
+ end YM.Answer.ContinuumLimit.PreElectedPublication
+diff --git a/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean b/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
+index dd9509a41..d3e90d614 100644
+--- a/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
++++ b/lean/YangMills/WilsonProof/NativeSupport/PhysicalMatching/H7JointVisionWeakBookElection.lean
+@@ -58,5 +58,22 @@ theorem _root_.PhysicalMatching.H7JointVisionWeakBookElection.atCosts (a : Axis)
+     (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c)
+     (PhysicalMatching.H7OriginalWeakBookBudget.paid c)
+ 
++theorem _root_.PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith (a : Axis)
++    (simple : G.Simple) {ε : ℝ} (positive : 0 < ε) (O : OrderS G)
++    (c : PhysicalMatching.H7JointWeakBookPrices.Costs G)
++    (BB : Prediction G) (payBB : WilsonFundedWindowMenu.AllPrices (@BB)) :
++    ∃ (R : Run G) (T : Campaign R) (W : Campaign.Pillars R T),
++      PaidP.{u} a simple ε O R T W ∧
++      PhysicalMatching.H7OriginalWeakBookBudget.prediction c R.kit ∧ BB R.kit := by
++  obtain ⟨R, T, W, paid, ⟨budget, extra⟩⟩ :=
++    PhysicalMatching.H7JointVisionWeakBookElection.original.{u} a simple positive O
++      (@Together G (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c) (@BB))
++      (PhysicalMatching.H7JointWeakBookPrices.joint
++        (@PhysicalMatching.H7OriginalWeakBookBudget.prediction G c) (@BB)
++        (PhysicalMatching.H7OriginalWeakBookBudget.paid c) payBB)
++  exact ⟨R, T, W, paid, budget, extra⟩
++
++#print axioms PhysicalMatching.H7JointVisionWeakBookElection.atCostsWith
++
+ end YM.Integration.Election
+ end

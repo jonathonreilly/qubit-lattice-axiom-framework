@@ -1,0 +1,8 @@
+reference values: 4 - 2 sqrt 2 = 1.1715728752538097 ; thin sheet = 2; proved lower bound = 1
+d=2 L=2: variables=16 unit vectors, twisted plaquettes=1, thin sheet J=2.000000, best J found=1.17157288, per transverse position=1.17157288  (restarts=60)
+d=2 L=3: variables=36 unit vectors, twisted plaquettes=1, thin sheet J=2.000000, best J found=1.17157288, per transverse position=1.17157288  (restarts=60)
+d=2 L=4: variables=64 unit vectors, twisted plaquettes=1, thin sheet J=2.000000, best J found=1.17157288, per transverse position=1.17157288  (restarts=60)
+d=3 L=2: variables=48 unit vectors, twisted plaquettes=2, thin sheet J=4.000000, best J found=4.00000000, per transverse position=2.00000000  (restarts=60)
+d=3 L=3: variables=162 unit vectors, twisted plaquettes=3, thin sheet J=6.000000, best J found=6.00000000, per transverse position=2.00000000  (restarts=40)
+d=4 L=2: variables=128 unit vectors, twisted plaquettes=4, thin sheet J=8.000000, best J found=8.00000000, per transverse position=2.00000000  (restarts=60)
+d=4 L=3: variables=648 unit vectors, twisted plaquettes=9, thin sheet J=18.000000, best J found=18.00000000, per transverse position=2.00000000  (restarts=24)

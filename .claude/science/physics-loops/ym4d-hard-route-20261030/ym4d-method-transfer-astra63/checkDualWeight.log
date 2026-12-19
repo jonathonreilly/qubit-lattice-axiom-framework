@@ -1,0 +1,40 @@
+Starting DualWeight
+Free 80%; load 1.55 1.67 1.70
+df00879aa1e9c3eea61bc45d7ffc390207444985af9e23ac3a72d60f91811b2d  DualWeight.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DualWeight.classes' does not depend on any axioms
+'R2456.DualWeight.packing' does not depend on any axioms
+'R2456.DualWeight.zero' depends on axioms: [propext]
+'R2456.DualWeight.one' depends on axioms: [propext]
+DualWeight.lean:62:16: error: Application type mismatch: The argument
+  List.range (n - 1)
+has type
+  List Nat
+but is expected to have type
+  List Int
+in the application
+  List.foldl
+    (fun v i =>
+      let k := i + 1;
+      (v.snd, (b * v.snd - (82 - k) * v.fst) / (k + 1)))
+    (1, b) (List.range (n - 1))
+DualWeight.lean:71:32: error: Tactic `decide` failed to reduce
+  @decide
+    (count 4 = 81 * 2 ^ 29 ∧
+      count 6 = 702 * 2 ^ 29 ∧ count 8 = 10449 * 2 ^ 29 ∧ count 10 = 138510 * 2 ^ 29 ∧ count 12 = 1804734 * 2 ^ 29)
+    instDecidableAnd
+to `true` or `false`.
+
+Reduction got stuck at
+  match count 4, 81 * 2 ^ 29 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+'R2456.DualWeight.short' depends on axioms: [sorryAx]

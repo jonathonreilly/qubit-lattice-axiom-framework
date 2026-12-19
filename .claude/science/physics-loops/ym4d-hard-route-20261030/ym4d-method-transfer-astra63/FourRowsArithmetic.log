@@ -1,0 +1,7 @@
+Free 71%; load 1.91 1.80 1.79
+30469b27aeab2477f4af68d9751e7ed4a5816d49727445812d5ac3635e01774b  FourRowsArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.fourRowsPrices' does not depend on any axioms
+'R2456.fourRowsSpacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.fourRowsMargins' does not depend on any axioms
+'R2456.fourRowsBlank' depends on axioms: [propext, Classical.choice, Quot.sound]

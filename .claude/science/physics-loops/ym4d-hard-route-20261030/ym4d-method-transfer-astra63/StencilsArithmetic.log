@@ -1,0 +1,6 @@
+Free 73%; load 2.10 1.97 1.81
+11cb45c9d2a36c7ca7541891988a810a7c4d2449239a5431238976d20ac2c9af  StencilsArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.scalarStep' does not depend on any axioms
+'R2456.stencilPowers' does not depend on any axioms
+'R2456.scalarMaxwell' does not depend on any axioms

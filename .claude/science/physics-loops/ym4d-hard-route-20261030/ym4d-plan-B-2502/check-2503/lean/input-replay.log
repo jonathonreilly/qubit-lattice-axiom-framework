@@ -1,0 +1,22 @@
+System-wide memory free percentage: 71%
+Frames exit=0 lines=9
+Gram exit=0 lines=3
+Margins exit=0 lines=3
+Sparse exit=0 lines=2
+'FrameCheck.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.readTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.squareProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.dotProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.overlapTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrameCheck.torusLabels' does not depend on any axioms
+'FrameCheck.pressureFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramCheck.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramCheck.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramCheck.evenAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundsCheck.faces' does not depend on any axioms
+'BoundsCheck.charts' does not depend on any axioms
+'BoundsCheck.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCheck.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCheck.testConstants' depends on axioms: [propext, Classical.choice, Quot.sound]

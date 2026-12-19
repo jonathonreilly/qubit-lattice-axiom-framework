@@ -1,0 +1,19 @@
+Independent check of a process review (FINISH row 2455). The owner asked, 2026-12-12, verbatim: "check that reco with astra 6.3 max".
+
+The review: ~/ym4d-lead/process-review/process-review-2026-12-12-fable.md, written by Claude Fable 5.2 at max effort. It reviews how a team runs its attempt on the Clay Yang-Mills existence and mass gap problem (Jaffe-Witten), gives a verdict, and recommends five changes (its section 2), with evidence from the team's record.
+
+Before you read the review, form your own view from the primary record of whether this process is set up to solve the problem, and what you would change. Write that view down first (section A of your output). Then read the review and check it:
+B. Facts. Check its load-bearing factual claims against the primary files: the counts (rows, shares, run times, budget use), the quotes, and the row and line citations. For each claim you check, say HOLDS, WRONG (with the correct value and source) or UNVERIFIABLE. Check every claim that one of the five changes rests on.
+C. The five changes. For each: is it right, wrong, or right with changes? Would it raise the chance of a real proof of the full problem? What would it break or lose? Is its one-week test a fair test? Say what you would do instead where you disagree.
+D. Its disagreements with the owner's rules (its section 3): for each, do you agree, and why.
+E. Anything important the review missed.
+F. Your verdict and recommendation to the owner, in under 300 words: which changes to adopt as written, which to adopt changed (say how), which to reject.
+Reach your own conclusions; neither the review's author nor the team lead's framing binds you.
+
+Primary sources (read-only):
+- Lane record: ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030/ . FINISH.md is the work log, about 5.6 MB: rules at the top (lines 1-80), then rows in a table ("| NNNN |"); search, then read ranges. GOAL.md, library/ (including library/test-registry.md, library/cmtev-contract-r8.md, library/cmtev-skeleton-r1.md, earlier process reviews library/process-review-2026-11-04.md and -11-06.md).
+- Model committee: ~/ym4d-lead/committee/ (charter.txt, committee.log, phase folders).
+- The team lead's standing rules, many of them owner instructions with dates and quotes: ~/.claude/projects/-Users-jonreilly-Projects-Physics/memory/MEMORY.md and the files it links.
+- The repository's general science rules: ~/Projects/Physics/AGENTS.md and the docs/ai_methodology/ files it routes to.
+
+Label every claim PROVED, CHECKED (by whom), ARGUED, GUESSED or CITED (file and line). Use scripts for counts and say exactly how you counted. Write your output to ~/ym4d-lead/process-review/check-astra63/process-review-check-astra63.md: create it with your first write and add to it as you go; open with one provenance line (model, effort as launched, date, "not an audit"); end with a line beginning "RESULT:". Scripts go in ~/ym4d-lead/process-review/check-astra63/scratch/. Do not edit any other file; do not commit, push or post anything; do not launch other models.

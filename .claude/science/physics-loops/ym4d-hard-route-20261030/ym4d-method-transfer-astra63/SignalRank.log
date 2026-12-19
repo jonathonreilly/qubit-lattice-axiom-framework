@@ -1,0 +1,21 @@
+Free 71%; load 2.29 2.25 2.29
+d9c2b2ea6508a2ae19ed7f3557aa820399d11d7b3059c788bb7917ded6998290  SignalRank.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SignalRank.phases' does not depend on any axioms
+SignalRank.lean:9:29: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.SignalRank.centers' depends on axioms: [propext, Quot.sound]
+SignalRank.lean:14:27: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R2456.SignalRank.lower' depends on axioms: [propext, Quot.sound]
+'R2456.SignalRank.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.SignalRank.bound' depends on axioms: [propext, Quot.sound]
+'R2456.SignalRank.norm' does not depend on any axioms

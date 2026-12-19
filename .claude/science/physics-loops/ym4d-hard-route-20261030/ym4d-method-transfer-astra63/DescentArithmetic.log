@@ -1,0 +1,6 @@
+Free 72%; load 1.82 1.70 1.65
+e61fe52d584eb485262afd766e586b2a3c1f697ce7f044524a5e1a1f9e073dae  DescentArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.descentCounts' does not depend on any axioms
+'R2456.arcAssignments' does not depend on any axioms
+'R2456.signParity' does not depend on any axioms

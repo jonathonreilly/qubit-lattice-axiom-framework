@@ -1,0 +1,36 @@
+check matches (end newlines ignored)
+repair matches (end newlines ignored)
+embedded F matches (end newlines ignored)
+original F matches (end newlines ignored)
+finding matches (end newlines ignored)
+c384ef63172f403a0b4afd6eeaa2967e78543913537e4bb0db0bd23366a7fe12  BRIEF.txt
+8ff9c8088f66753be3f02ce3978bb4318fb8d17aca15e81c61f4edfab5a5cbde  .claude/science/physics-loops/ym4d-hard-route-20261030/committee-Y/BRIEF-2508.txt
+304888cd70e41c71488e331c7a53cbdfb626fb1db893c5448fc8d3ff93b3f258  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-2498/F.txt
+2b9a5d5049dd3eaf836a8e28c3bd416ee2ec0e5a29635659920a0aa8a58d7b68  .claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-astra63.md
+ba91743592829f911744041954a97ec8f2bb4ee3531e4fecd211b70c727c8d80  .claude/science/physics-loops/ym4d-hard-route-20261030/library/plan-F-astra63-check.md
+da337bbdbbb36990e2953ce386fcb8d4003206933bef9c48506fcdb47c6d016a  .claude/science/physics-loops/ym4d-hard-route-20261030/library/plan-repair-F-fable.md
+0e269943cdf10ffd18ff9f7269f716f99c33ee2a1e80e003188c0182273973ff  .claude/science/physics-loops/ym4d-hard-route-20261030/library/plan-F-astra63.md
+bbe0b2f8886bdb0292288a5df64285b40c65a98ad037c2199b8358efb9904f64  .claude/science/physics-loops/ym4d-hard-route-20261030/library/next-plan-astra63-check.md
+de66b6e0e5360470849ce8815a8742358f1b7c72e642acd3c1271e9da2fa56ef  .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-wpar-astra62.md
+392a77c45d666bd83fdcc3fbd50d1c7b3e46c36e1d841c77be3f9cedc28f221e  .claude/science/physics-loops/ym4d-hard-route-20261030/library/gap-middle-fable.md
+0632697f3404976c0d5ceb8c90bfcf9053f34d29fe43932c33266d7ef00d846d  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-fresh-attack-astra63/build.md
+14d45d2a5a2cedd6a6ce5d1ec67ebcacab0e7f92d9a5a60f67d7754252f0d6ae  .claude/science/physics-loops/ym4d-hard-route-20261030/FINISH.md
+f759f44e21d6d75ca16a9db20bb3d82b009fd3394138a392c7f5b763a4a5a2e1  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide1.log
+988137c893c36d0b2fe3e8adecd8bd58847c5ccdb7d3550fd0ec4df1c16cddea  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide1_halfperiod.py
+a9e182fb933c3e6ad6bc2016b65a315eacb8530d1dbc6d4dc85c390c8d14c38a  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide2.log
+4f7cd1d5837d0c2f22fed95bef182ad299b620e5f9b87201180cc048db497afb  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide2_chessboard.py
+e633717e9039865c9e85a42b20c382835ea94aaaf745fb9645de9fbd25a050a6  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide3.log
+3460cb7e453666b57acc7101206e374ecbaec3314484abbaedce72717f392e27  .claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-plan-repair-F-2508/guide3_criterion.py
+056aa12c2ca657d2d4225712406529dc839b00f4fbe22a7c017eaf9fce2a3a62  _astra-thread/research/mass-gap/ym4d-20261215/followup/force62.md
+4837b8c59f46fd5b812493c5909ca8042eea189bbe948a70b4796155cbc95090  _releases/OpenAI-YM-20261104/lean/YangMills/WilsonLattice.lean
+60cb1e932a89feb89cb0cc015daa823aeeeb569d75599e1761f941d0f841a989  _releases/OpenAI-YM-20261104/lean/YangMills/WilsonProof/PublishedLattice.lean
+bc8d603337c9fe06d1ab31e716c7fd851fb658b156e02e73c4ba57784c66312f  _releases/OpenAI-YM-20261104/lean/YM/Source/Construction.lean
+4fe9536a0f382fc63e5c40895d7e457ef37b1bbafa345b3bab1bb8ce93bd2353  _releases/OpenAI-YM-20261104/lean/YM/Gauge/Colors.lean
+df785d109578c7e7fb7716c46d5e15459fc25c7ad64128a2505a0ac378cc78b0  _releases/OpenAI-YM-20261104/lean/YM/RG/History.lean
+2143643ba13d42bbc31c356e45b2398db68a2400a8a45593ee9d394c0cbdfe6e  _releases/OpenAI-YM-20261104/lean/YM/Lattice/Scale.lean
+31f66ecb0c224417d539d217746ff03e4e43b324ee60e49812715c97b94d6409  ym4d-check-2509/Check2509.lean
+a94741462831e0d22a9ad38fec5b4a1c4264a75f3acbd366d00a22c8f41d1e69  ym4d-check-2509/Limits2509.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  ym4d-check-2509/lean-toolchain
+252afcc25fad0fdf3daf33a80541864782a522eaabd127e030ba71274e95da90  ym4d-check-2509/lean1.log
+8b147446e79751999fe6cc14391a63dc2424032ae62019c6a9c62ac651f97b2d  ym4d-check-2509/lean2.log
+ab5154b0893437a536b3bf6e056134b6bb7463f06ac0d35c184510a1529ea69b  ym4d-check-2509/lean3.log

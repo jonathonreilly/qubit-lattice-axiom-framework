@@ -1,0 +1,25 @@
+Check: row 2080's terminal contraction for the cubic defect
+
+Target. The Yang-Mills existence and mass gap problem, as Jaffe and Witten state it for the Clay Mathematics Institute. The team's working case is SU(2) on R^4: the Osterwalder-Schrader axioms with O(4) symmetry, growth and clustering, plus a mass gap.
+
+What exists. Others have built continuum existence layers in Lean. The Sussman-Alpoge release, built on Balaban's method, gives for SU(2) a subsequential continuum limit of the Wilson lattice measures for the smeared plaquette energy tr F^2; it takes the volume limit first at each cutoff. OpenAI's construction covers every compact simple group; it takes the mesh limit first at fixed volume. Neither proves a mass gap. The team owns Lean theorems ("consumers") that turn one lattice estimate into a mass gap and a unique vacuum for the release's limit. The estimate is a bound on periodic tori of fixed physical size at infinitely many calibrated cutoffs. It is open. It must hold through the range where the running coupling is of order one, uniformly as the lattice spacing goes to zero.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+BACKGROUND
+- Cubic defect: Phi_q(N, beta) = q^4 log Z_N(beta) - log Z_{qN}(beta), where Z_N is the unnormalized Wilson integral (probability Haar measure) on the untwisted periodic N^4 torus.
+- The cubic consumer (row 1930, cross-provider check 1932; LANE/ym4d-term/GapChain/CubicSeed.lean L169-172 and L213-219) needs Phi_q(n_0 L^(K_j), beta_(K_j)) <= (q-1)/81, with n_0 > 0 even and q >= 256, at infinitely many of the release's witness cutoffs K_j, which are fixed first.
+- Row 2080, item (1), author only: "at every finite beta and every q >= 2, d_q(D) = Phi_q(D)/q^4 <= 1/1600 implies d_q(2D) <= 1200 d_q(D)^2 <= (3/4) d_q(D) (a sharpening of the staggered purity argument of rows 1592/1594; the defect includes neutral and charged states)". Files: LANE/library/gap-phi-engine-astra62.md and LANE/ym4d-phi-engine/. Its Lean file PhiBounds.lean was replayed by the lead; it covers arithmetic and a weighting lemma only.
+- Why it matters now. If item (1) holds, a bound Phi_q <= q^4/1600 at one physical side, along the witness cutoffs, reaches the consumer's (q-1)/81 after a fixed number of box doublings. A neutral-sector calculation that runs now needs to know which target it aims at.
+
+THE TASK
+1. Check item (1) line by line: the definitions (sides, parity, Haar normalization, untwisted periodic tori); every inequality; the constants 1/1600 and 1200; the scope (every finite beta, every q >= 2, which sides D).
+2. State the inputs that item (1) takes from rows 1592 and 1594, and whether those inputs are checked.
+3. Iteration. Assume d_q <= 1/1600 at one physical side along the witness cutoffs. How many doublings bring Phi_q below (q-1)/81 at q = 256, and at q = L^3? Does the doubled side keep the consumer's conditions: n_0 even, the same q, the same witness cutoffs?
+4. Re-derive by your own route where you can. A finite counterexample, if you find one, goes to Lean as the appendix says.
+
+DELIVERABLE
+A verdict per step (HOLDS, HOLDS WITH CORRECTION, or WRONG at a named line), with line numbers. The corrected statement if needed. The iteration counts. The exact statement that a neutral-sector calculation may use.
+
+HOW THE RESULT WILL BE USED
+It sets the target threshold of the neutral-sector calculation: q^4/1600 at one physical side if item (1) holds, (q-1)/81 at the consumer's side if it fails.

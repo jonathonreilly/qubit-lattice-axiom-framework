@@ -1,0 +1,17 @@
+LEAN_EXIT=0
+'c0_bound' does not depend on any axioms
+'denom_bound' does not depend on any axioms
+'c0_half' does not depend on any axioms
+'stay_in_range' does not depend on any axioms
+'weights_sum' does not depend on any axioms
+'quad_const' does not depend on any axioms
+'coeff_1200' does not depend on any axioms
+'release_consts' does not depend on any axioms
+'six_doublings' does not depend on any axioms
+'five_doublings_short' does not depend on any axioms
+'hoelder_six' does not depend on any axioms
+'purity_surrogate' does not depend on any axioms
+'purity_threshold' does not depend on any axioms
+'six_doublings_512' does not depend on any axioms
+'five_doublings_512_short' does not depend on any axioms
+'two_release_steps' does not depend on any axioms

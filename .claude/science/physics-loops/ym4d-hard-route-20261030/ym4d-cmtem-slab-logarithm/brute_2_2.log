@@ -1,0 +1,5 @@
+n=2 h=2 theta=0.0: max|grad|=0.00e+00  kernel dim=27 (expected 3(h-1)n^3+3=27)  smallest nonzero eig=2.0000e+00
+n=2 h=2 theta=0.37: max|grad|=2.78e-17  kernel dim=27 (expected 3(h-1)n^3+3=27)  smallest nonzero eig=1.9659e+00
+n=2 h=2: rooted temporal-slice size=93, min eig=2.9336e-01, F_brute=-0.2199404762244
+n=2 h=2: compact U(1) Wilson F=-0.2133928571554, bound -dim/(2hN)=-0.968750; max|dA/dtheta|=1.3e-14
+n=2 h=2: F_formula=-0.2199404761905  diff=-3.39e-11; neutral formula=-0.2133928571429 vs U(1) brute diff=-1.26e-11

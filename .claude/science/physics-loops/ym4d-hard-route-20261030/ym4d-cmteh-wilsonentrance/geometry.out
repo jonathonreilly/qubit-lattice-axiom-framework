@@ -1,0 +1,4 @@
+nice=15 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+D=4 words=24576 double_seams=1536 mask_faces=256 coordinate_masks=96 tilted_lift_tests=16 double_stair_lift_tests=16 PASS
+D=6 words=124416 double_seams=3456 mask_faces=2497 coordinate_masks=216 tilted_lift_tests=3 double_stair_lift_tests=3 PASS
+peak_RSS_bytes=19529728

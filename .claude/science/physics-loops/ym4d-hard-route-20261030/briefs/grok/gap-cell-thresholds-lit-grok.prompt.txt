@@ -1,0 +1,9 @@
+Literature research question (lattice gauge theory). Answer from the published literature only, with exact references (authors, title, year, journal and arXiv id where one exists). Do not invent references; if unsure, say UNVERIFIED.
+
+Conventions: Wilson action weight exp(b x) per plaquette, x = (1/2) Re tr U_p for SU(2), x = cos(theta_p) for compact U(1); so b is the usual beta.
+
+1. Give the measured transition or crossover coupling for: 4D compact U(1) Wilson (first-order transition); 5D SU(2) Wilson (bulk transition); 4D SU(2) Wilson (crossover, specific-heat peak); 3D compact U(1) (no transition, confining at all couplings); 3D SU(2); and the SU(2) fundamental-adjoint mixed action exp(beta_F x + beta_A (4x^2-1)/3) phase diagram (Bhanot and Creutz), including the endpoint of its first-order line.
+2. Give the mean-field (e.g. Drouffe and Zuber, Physics Reports 1983) and Bethe-lattice predictions of those transition couplings, and the known radius of convergence of the strong-coupling (character) expansion where available.
+3. Is there any known LOCAL or single-cell criterion (a plaquette or link neighbourhood, a Bethe-lattice self-consistency, a cluster-expansion convergence condition) whose threshold coupling falls between the strong-coupling edge and the physical transition, and orders the theories as 4D U(1) < 5D SU(2) < 4D SU(2)?
+
+Context: a local open-cell signed test changes sign at b in (3/2, 2) for 4D U(1), (19/10, 2) for 5D SU(2), (2, 11/5) for 4D SU(2), (2, 5/2) for 3D U(1). Say plainly whether these brackets track the measured transitions, the mean-field values, or neither, and give a table.

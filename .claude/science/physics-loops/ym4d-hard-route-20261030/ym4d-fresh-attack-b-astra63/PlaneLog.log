@@ -1,0 +1,7 @@
+memory free % 54
+load averages 1.83 1.95 2.08
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'PlaneLog.radius' does not depend on any axioms
+'PlaneLog.cumulants' does not depend on any axioms
+'PlaneLog.uniformAngular' does not depend on any axioms
+'PlaneLog.angular' does not depend on any axioms

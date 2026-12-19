@@ -1,0 +1,14 @@
+kappa_1/2(11/5) < 19/20 : True
+kappa_1/2(11/5) < 0.93192405 : True
+kappa_1/2(11/5) > 0.93192404 : True
+kappa_1/2(5/2) < 0.97381258 : True
+kappa_1/2(5/2) > 0.97381257 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=1/100 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=1/2 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=1 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=3/2 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=2 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=11/5 : True
+spin order kappa_3/2 < kappa_1 < kappa_1/2 at s=5/2 : True
+sup over (0,5/2] of kappa_1/2 < 1 (cover, grid 1/200) : True
+cover worst upper bound (float, guide) : 0.9772781497281682

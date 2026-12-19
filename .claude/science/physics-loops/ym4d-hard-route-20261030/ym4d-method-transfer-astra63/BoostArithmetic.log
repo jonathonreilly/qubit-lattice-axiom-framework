@@ -1,0 +1,7 @@
+Free 70%; load 1.43 1.50 1.54
+4eba092de3add1b19d7450293772763f62a8aeb8cc4d649ce3b373450d001b89  BoostArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.boostPlane' does not depend on any axioms
+'R2456.boostStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.boostHeat' depends on axioms: [propext, Quot.sound]
+'R2456.boostTime' depends on axioms: [propext, Quot.sound]

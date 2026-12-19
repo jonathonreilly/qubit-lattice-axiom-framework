@@ -1,0 +1,82 @@
+Check: a Wilson crossover probe (row 2298) — width projection, ultraviolet-box flux weights, and a stiffness decrement
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean quantum Yang-Mills theory on R^4
+with the Osterwalder-Schrader axioms, full O(4) symmetry, growth and clustering, and a mass gap.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is
+row N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Library notes are in LANE/library/.
+
+WHAT YOU CHECK AND WHY
+
+Row 2298 (LANE/library/cmtek-crossover-openai.md, written by an OpenAI model, not checked by any
+other model) tried to prove a finite seed statement for the SU(2) Wilson measure by a proof that moves
+in scale from the calibrated coupling. It proved no seed. Its results will be used in three ways:
+(a) its negative result for one style closes a line of work and would be listed as "must avoid" in
+    later briefs;
+(b) its exact estimates on a growing ultraviolet box would be given to later provers as facts;
+(c) its first unproved step, inequality (14), is the target of a new proof attempt.
+You are a model of a different provider. Check the load-bearing steps below against the note, its
+cited sources and your own derivation. A check is not a review of style: say for each step whether it
+HOLDS, HOLDS WITH CORRECTION (give the correction) or FAILS (give the first failing line and a
+counterexample or the missing argument). State the exact scope of every negative claim: what class it
+excludes and what it does not.
+
+Measure. Haar probability on SU(2) links of a periodic 4-torus, weight
+prod_p exp(-beta(1 - Re tr U_p/2)). Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+g_1 = 11/(3 pi^2). The Sussman-Alpoge (SA) family: beta_k = betaAt(L,M,k,g0)
+(LANE/lean/gapchain/GapChain/Stage0.lean line 151), mesh L^{-k}, beta_k/(k log L) -> g_1.
+
+STEPS
+
+C1. Section 1, the width projection. The one-step loss (1) for a Wilson and for a heat-kernel reset;
+    the expansion B(W_y) = y - 1/2 + O(1/y); the bound d_{b^2}/log b <= kappa = 1/(4 log 2) < g_1;
+    the induction (3) that the minimum inverse width grows like c_L k; the terminal divergence (12)-(13).
+    Scope: does the K3 cover exactly "one-character potential moving with a Wilson or heat-kernel
+    reset after each step, on one common trajectory", and nothing wider? Does the note's statement
+    "no general obstruction to a Wilson crossover follows" match what is proved?
+
+C2. Section 2, the sheared tori. The carry identity at the top time seam; the two-sided comparison
+    (8) Q_z/K(s) <= S_z <= K(s) Q_z with K(s) = C(1+s)^8; the four-holonomy integrals (9):
+    I(v) ~ v^{-3/2}, J_+(v) ~ v^{-3} log(2+v), J_z(v) ~ v^{-9/2} for a nonzero twist; the resulting
+    (7), uniformly in the translation xi.
+
+C3. The ultraviolet-box consequences (4), (5), (10), (11). At n_beta = 512 ceil[(log(2+beta))^{1/8}]:
+    the eight electric fractions at zero spatial momentum are 1/8 each within beta^{-3/2+o(1)}; the
+    signed time doubling equals A_beta + O(n^4 log 2n); the centre-even zero-momentum excited weight is
+    beta^{3/2+o(1)} in vacuum units; Phi_2(n; beta) = 15 A_beta + O(n^4). Check the vacuum normalization
+    |log lambda_0 + (9/2) n^3 log beta| <= C n^3, the condition V log(2s) = o(log beta) on these boxes,
+    and that the o(1) terms are uniform as claimed.
+
+C4. Section 4, inequality (14). For a side-s spatial cube and height s, bottom spatial field fixed to
+    the identity, top direction-1 links fixed to exp(i alpha sigma_3/s), other top links the identity,
+    temporal and interior spatial links integrated at the same bare beta:
+      H_beta(s) = -d^2/d alpha^2 log Z^wall_beta(s; alpha) at alpha = 0,
+      (14)  H_beta(p) - H_beta(q) >= ((g_1 + kappa)/2) log(q/p),  p = floor(beta^{1/30}),
+            q = ceil(e^{sqrt beta}), for all sufficiently large beta.
+    Check: the tree normalization (classical cost beta alpha^2/2); the claim that the Gaussian
+    background has the required sign and rate with a bounded finite-size remainder (cited:
+    LANE/library/cmte-slabkernel-astra62.md, the full logarithm (7), |F_h(n) + g_1 log h| <= C_W);
+    the endpoint condition p^7 log(2+beta) = o(beta^{1/3}); the failed whole-slab Gaussian comparison
+    (variance (q/(3 beta))(1 - n^{-3}) at n = q). Is (14) a named inequality strictly short of the
+    seed, as the note says, or is it equivalent to a seed or to the gap?
+
+C5. Tests T2 (compact U(1): the circle-mixture argument that matched heat widths have no positive fixed
+    point), T5 (one photon pair with total momentum zero contributes at least e^{-4 pi/512} > 1/2 at
+    period floor(n/512)), T7 (the spectator leaves (4) and (14) unchanged while the full defect gains
+    15 log 2).
+
+C6. Lean. The lead replayed LANE/ym4d-cmtek-crossover-openai/R2298.lean (exit 0). Do not rerun it
+    unless you find a mismatch. Say whether each kernel statement is the one the text uses.
+
+TASK
+1. Before reading the proofs in detail, write cheap falsifiers for C1-C5 (exact small cases or
+   numerics, criteria fixed in advance) and run them. They are guides, never proof steps.
+2. Check C1-C6. Spend most of the run on C1 (scope), C3 and C4.
+3. A verdict table: step, verdict, decisive evidence (file and line).
+4. A scope paragraph: what, exactly, may later briefs list as a checked obstruction, and what (14)
+   may be used for.
+
+DELIVERABLE
+A note with the falsifiers and their results, the verdict table, the scope paragraph, and a RESULT
+line that states the verdict and the first failing step (or "none").

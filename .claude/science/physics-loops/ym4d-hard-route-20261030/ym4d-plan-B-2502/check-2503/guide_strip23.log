@@ -1,0 +1,13 @@
+Expect: (i) A(p_S) <= exp(-D(b)); (ii) |A(p_S) - exp(-D(b))| <= 2 sqrt(2 l1); (iii) l1 <= 2 sqrt(M(b-4w)-M(b)) sqrt(M(b-4w))/M(b);
+        (iv) squared L2 difference of one gap factor = M(b-4w) - M(b) (relative error below 1e-9).
+   n=2 w=1 b= 8 ratio=0.622 : A(p_S)=0.84191201 exp(-D)=0.95710024 l1=4.463e-01 L2^2=1.273191e-01 dM=1.273191e-01 ok=True
+   n=2 w=1 b=12 ratio=0.839 : A(p_S)=0.72284461 exp(-D)=0.80626527 l1=3.797e-01 L2^2=1.239595e-01 dM=1.239595e-01 ok=True
+   n=2 w=1 b=20 ratio=0.635 : A(p_S)=0.99919199 exp(-D)=0.99977419 l1=3.099e-02 L2^2=5.824867e-04 dM=5.824867e-04 ok=True
+   n=2 w=1 b=40 ratio=0.690 : A(p_S)=0.99999801 exp(-D)=0.99999926 l1=1.451e-03 L2^2=1.250052e-06 dM=1.250052e-06 ok=True
+   n=3 w=1 b= 8 ratio=0.702 : A(p_S)=0.66631250 exp(-D)=0.85987490 l1=6.447e-01 L2^2=3.093036e-01 dM=3.093036e-01 ok=True
+   n=3 w=1 b=16 ratio=0.655 : A(p_S)=0.99211285 exp(-D)=0.99760381 l1=8.004e-02 L2^2=5.639622e-03 dM=5.639622e-03 ok=True
+   n=3 w=1 b=28 ratio=0.686 : A(p_S)=0.99985645 exp(-D)=0.99994814 l1=8.972e-03 L2^2=9.222372e-05 dM=9.222372e-05 ok=True
+   n=2 w=2 b=12 ratio=0.855 : A(p_S)=0.55472056 exp(-D)=0.77142218 l1=6.958e-01 L2^2=3.816043e-01 dM=3.816043e-01 ok=True
+   n=2 w=2 b=24 ratio=0.698 : A(p_S)=0.99667733 exp(-D)=0.99964657 l1=6.551e-02 L2^2=2.973024e-03 dM=2.973024e-03 ok=True
+   n=2 w=2 b=48 ratio=0.720 : A(p_S)=0.99999784 exp(-D)=0.99999971 l1=1.670e-03 L2^2=1.866504e-06 dM=1.866504e-06 ok=True
+all 30 cases satisfy (i)-(iv): False

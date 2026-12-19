@@ -1,0 +1,1 @@
+Stopped before start: one-minute load above 8.

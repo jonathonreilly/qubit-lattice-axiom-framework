@@ -1,0 +1,12 @@
+Starting RadialSector
+Free 68%; load 2.96 2.65 2.53
+c989bc5730a31b8a3f70a627ca78cbe46fe596f85e87efcac2f5b10f54174933  RadialSector.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RadialSector.margins' does not depend on any axioms
+'R2456.RadialSector.brackets' does not depend on any axioms
+'R2456.RadialSector.rho' depends on axioms: [propext, Quot.sound]
+'R2456.RadialSector.flow' depends on axioms: [propext, Quot.sound]
+'R2456.RadialSector.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RadialSector.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RadialSector.raising' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished RadialSector

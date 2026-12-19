@@ -1,0 +1,5 @@
+Free 70%; load 1.65 1.67 1.65
+0b81fbf4fdbbc814fd3a6128045ac7b7a1a6f2067909b27f809e06ea8f46c877  SuppressionArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.recordPowers' does not depend on any axioms
+'R2456.defectFactor' does not depend on any axioms

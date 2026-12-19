@@ -1,0 +1,10 @@
+p1 (ridge) owner cell (0, 0, 0, 0)
+p1-e4 (across face) owner cell (0, 0, 0, -1)
+p1-e3-e4 (across ridge) owner cell (0, 0, -1, -1)
+ level-1 noise on link ((2, 2, 0, 0), 0) visits [(0, 0, -1, 0), (0, 0, 0, -1), (0, 0, 0, 0)]
+ level-1 noise on link ((3, 2, 0, 0), 1) visits [(0, 0, -1, 0), (0, 0, 0, -1), (0, 0, 0, 0)]
+ level-1 noise on link ((2, 3, 0, 0), 0) visits [(0, 0, -1, 0), (0, 0, 0, -1), (0, 0, 0, 0)]
+ level-1 noise on link ((2, 2, 0, 0), 1) visits [(0, 0, -1, 0), (0, 0, 0, -1), (0, 0, 0, 0)]
+level 2: registers read by p1 and p1-e4: 8 (visiting-set sizes {4: 8}); by p1 and p1-e3-e4: 8; max visiting set 5
+level 4: registers read by p1 and p1-e4: 208 (visiting-set sizes {8: 38, 6: 40, 10: 8, 7: 46, 5: 24, 9: 28, 12: 6, 11: 10, 13: 4, 4: 4}); by p1 and p1-e3-e4: 208; max visiting set 15
+level 8: registers read by p1 and p1-e4: 4256 (visiting-set sizes {16: 820, 12: 514, 10: 558, 15: 566, 11: 546, 13: 438, 9: 344, 14: 352, 8: 118}); by p1 and p1-e3-e4: 4256; max visiting set 16

@@ -1,0 +1,128 @@
+Test, then prove or replace, a complete-cut kernel inequality for 4D SU(2) Wilson theory at one physical size
+
+Target. The Yang-Mills existence and mass gap problem as stated by Jaffe and Witten for the Clay
+Mathematics Institute. The team works first on SU(2): a Euclidean theory on R^4 with the
+Osterwalder-Schrader axioms, full O(4), growth and clustering, and a positive Hamiltonian gap. Its record
+reduces the gap to one finite-volume estimate at one physical size. A recent check proposed a sufficient
+form of that estimate, inequality (C) below, whose proof would use a source of upper bounds that the team
+has not used at order-one coupling. This run decides whether (C) can hold where it is needed. If it
+cannot, the run finds the weakest variant that can, and attacks that variant.
+
+Record. LANE = ~/ym4d-lead/clone/.claude/science/physics-loops/ym4d-hard-route-20261030. "Row N" is row
+N of LANE/FINISH.md (grep -n '^| N |' LANE/FINISH.md). Notes are in LANE/library/. Unless a row says
+otherwise, no second model has checked a result in it. Check what you use against the primary file. Do
+not read committee reports or other runs of this brief.
+
+THE MEASURE, THE FAMILY AND THE TARGET
+
+- Measure. Haar probability on each SU(2) link of the periodic torus, weight
+  prod_p exp(-beta(1 - Re tr U_p/2)). Z_beta is the untwisted, unnormalized partition function.
+  Phi_2(D; beta) = 16 log Z_beta(D^4) - log Z_beta((2D)^4).
+- Families. Work on ONE family, at its own running coupling:
+  (Oct) the October construction (github.com/yang-mills-group/OpenAI-YM-20261028 at
+        3456e5e75cf8d4cd558955a5c7638fba2d68f464): one witness and refinement, mesh a_N = 1/d_N,
+        beta = C.path.beta N p N on both auxiliary boxes for target period P = period(p), on arbitrarily
+        fine good meshes at each of cofinally many refined P; mesh limits before volume limits.
+  (SA)  the Sussman-Alpoge family: one common choice of L, M, delta, 0 < g0 < delta; a = L^{-k},
+        beta_k = betaAt(L,M,k,g0) (LANE/lean/gapchain/GapChain/Stage0.lean line 151), infinitely many
+        compatible k, D = r L^k.
+  On both, beta/log(1/a) -> 11/(3 pi^2). The named scale of this run: one fixed physical side r of your
+  choice, D = r/a, uniformly in the cutoff along the family. A result at one fixed bare coupling (for
+  example beta = 1) on large lattices is not a deliverable here.
+- Target E(r): Phi_2(D; beta) <= 1/100 on the family's cutoffs. Its consumer on October is row 2245
+  (checked by rows 2260 and 2274): a gap of at least log(10/7)/(2r) for the October selected theory. On
+  SA, row 2214 states a consumer (not checked by another model); name the one you use.
+- Fold identity (row 2325, "What the fold measures", PROVED there, unchecked). Let B_j = (2D)^j D^(3-j),
+  j = 0..3, be the spatial boxes and z_B(t) = Tr (T_B/lambda_B)^t = 1 + theta_B(t), with T_B the
+  probability-Haar transfer on B. Then Phi_2 = sum_j 2^(3-j) L_j with
+  log z_{B_j}(D) <= L_j <= 2 log z_{B_j}(D). So theta_{B_j}(D) <= 1/4096 on all four shapes gives
+  Phi_2 <= 1/100. This needs the absolute sewing identity Z(B,t) = Tr T_B^t with probability Haar and
+  the same layer for every t.
+
+THE PROPOSED INEQUALITY
+
+Let K be the actual k-layer Wilson kernel, k = floor(D/2), on the full gauge quotient of the spatial
+slice B_j, with no centre averaging and no projection onto selected observables. Inequality (C), on each
+of the four shapes:
+
+    ess sup over x, x', y, y' of  K(x,y) K(x',y') / ( K(x,y') K(x',y) )  <=  1 + 1/64 .      (C)
+
+Row 2325 proves (unchecked) that (C) gives ||p - 1||_inf <= 1/64 for the reversible Markov density p of
+the normalized kernel, hence theta_B(2k) <= 1/4096, hence (with monotonicity for odd D and the fold
+identity) Phi_2 <= 1/100. Hilbert-Schmidt squaring counts every eigenvalue, so multiplicities are paid.
+Re-derive this implication first; it is short.
+
+Where (C) comes from (row 2325, library/cmteo-check-sources.md, sections "Inventory of the pinned record"
+and "First Wilson inequalities and results of the falsifiers"):
+- Row 667 bounds the full excited trace at every fixed box and bare coupling by positive-kernel
+  minorization; the bound degenerates like exp(c beta D^3) with the spatial volume.
+- Row 1843 bounds an all-sector fold by comparison of heat-bath conditional laws for beta <= 88/201.
+- In 2D pure Wilson SU(2), exact convolution bounds the full excited trace at every fixed coupling (row
+  2325 (B)).
+Row 2325's falsifier table, in its own sense ("pass" means the test detects the obstruction; it is not
+evidence that Wilson theory satisfies (C)):
+- free Maxwell: (C) fails, so the test passes;
+- weak 4D compact U(1) at a fixed box: (C) fails (cold-slab winding pins);
+- weak 5D SU(2): (C) fails at a fixed side; the large box is GUESSED;
+- a translation-invariant two-state label: charged;
+- a constant per connected torus: missed by (C) alone, charged by the sewing identity.
+Row 2325 also says that even a massive noncompact Gaussian oscillator can fail a uniform test on all
+pins, and that its own cold-slab argument shows (C) cannot hold uniformly in beta at a fixed lattice size.
+
+THE TASK
+
+1. Falsifier first. Before any proof attempt, write rejection criteria, then decide whether (C) can hold
+   uniformly as a -> 0 at a fixed physical side r on the running trajectory. Tests, at least:
+   a. A massive free field in a box of side r, mass m, m r as large as you like, both noncompact and with
+      compact angle variables on lattice links. Does (C) hold uniformly in the mesh? Where does the cross
+      ratio come from: mode amplitude, number of modes, or time separation?
+   b. The running Wilson trajectory. Take pins that are smooth and coherent at the physical wavelength r,
+      with link angles of order one (for example in one Cartan direction), and nearby open sets of
+      positive Haar measure. Estimate the cross ratio as a -> 0. At these field strengths the effective
+      coupling is small, so a semiclassical estimate is reasonable as a GUIDE. Does the response at time
+      r/2 stay bounded, or does it grow with r/a?
+   c. Pins in different flat winding (electric flux) sectors, at the physical sizes where the full seed is
+      expected (GUIDE rows 2283, 2286, 2302: r sqrt(sigma) about 2.9-3.2), and larger.
+   Say for each test whether a failure is a counterexample to (C) in a gapped theory or on the actual
+   trajectory, or only the failure of one upper bound. A counterexample in a gapped theory shows that (C)
+   is stronger than the gap; then (C) as stated is not a valid target.
+2. If (C) survives the falsifiers, prove it at the named scale on one family, or give its first unproved
+   step exactly.
+3. If (C) fails, find the weakest variant of the complete-cut comparison that:
+   - passes the same falsifiers (Maxwell, weak 4D compact U(1), weak 5D SU(2), the two-state label, the
+     per-torus constant with the sewing identity);
+   - still has a proved consumer to Phi_2 <= 1/100, counting every multiplicity and the absolute
+     normalization.
+   A restriction of the pins to a set of large vacuum probability is one possible variant. It must pay
+   the trace contribution of the excluded set. Prove the variant's consumer. Then attack the variant at
+   the named scale, or give its first unproved step exactly.
+4. For every upper bound you use, say where it comes from: a convergent expansion (at which coupling),
+   a variational gluing (what the seam costs), the record's extensive anchor (rows 2299, 2306), kernel
+   minorization or conditional-law comparison (at which coupling and box), or something else (say what).
+
+Kill rule.
+- If (C) fails in a gapped comparison theory or on the running trajectory, record K1 for (C) as stated.
+- A variant whose first unproved step is the full or zero-momentum excited trace at physical size, the
+  physical gap, or a covariance at physical separation, restated, ends this line. Say so plainly.
+- A variant that a massless or deconfined comparator satisfies is not a proof. Record a K3 for that
+  style.
+- Spend about a third of the run on step 1, unless step 1 gives a counterexample; then the counterexample
+  and step 3 are the result.
+
+DELIVERABLE
+
+A note with:
+- the rejection criteria and the falsifier results;
+- the verdict on (C): survives, fails with counterexample, or undecided with reason;
+- the variant and its consumer proof, if (C) fails;
+- the proof, or the first unproved step exactly, with family, scale, sectors and multiplicities covered;
+- the source of each upper bound;
+- a RESULT line.
+Use the Lean 4.36.0 kernel for any exact finite computation that is a proof step. In that kernel decide
+does not reduce comparisons of rational numbers: state them over Nat or Int with the denominators
+cleared. Say exactly which statement the kernel checked. Numerics are guides, never proof steps.
+
+HOW THE RESULT WILL BE USED
+
+A model of another provider will check any proof, lemma or counterexample before the team builds on it
+or closes a line with it.

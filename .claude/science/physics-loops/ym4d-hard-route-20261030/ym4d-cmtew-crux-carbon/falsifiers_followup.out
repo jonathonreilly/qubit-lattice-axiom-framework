@@ -1,0 +1,20 @@
+=== Follow-up CF-1a: Exact Matrix-Jet Interior Gradient at phi = 0.2 ===
+Exact matrix-jet max_grad_int = 6.939e-18
+
+=== Follow-up CF-2: Adversarial General dtheta=0 Optimization & Non-Coplanar Scaling ===
+5,000 exact dtheta=0 random tests: max C_fr = 0.084027, max excess over 9 = -3.135e+00
+20-start Powell adversarial optimization at dtheta=0: sup C_fr ≈ 0.150861 (analytic bound = 9.0)
+Non-coplanar delta=1e-01: A''_p=7.699708e-04, A''_p/delta^2=0.076997, bound=1.978351e+00
+Non-coplanar delta=1e-02: A''_p=7.725167e-06, A''_p/delta^2=0.077252, bound=1.979984e-02
+Non-coplanar delta=1e-03: A''_p=7.725422e-08, A''_p/delta^2=0.077254, bound=1.980000e-04
+Non-coplanar delta=1e-04: A''_p=7.725425e-10, A''_p/delta^2=0.077254, bound=1.980000e-06
+
+=== Follow-up CF-3c: Exact Z^3 Bosonic Excited Trace via Jacobi-Theta Subordination ===
+Cross-check mr=10, T=r: direct_grid=1.13334638259869e-04, jacobi_exact=1.13334638259845e-04
+Aspect-512 exact log(1 + theta(r/512; r^3)) [threshold log(1.5) = 0.405465]:
+  mr =    10: 14716461.6441
+  mr = 10000: 2.660525 (> 0.405465 => FAILS aspect-512 test!)
+  mr = 11000: 0.431732
+  mr = 12000: 0.069286 (< 0.405465 => PASSES aspect-512 test!)
+
+FOLLOW-UP VERDICT: CF-1a=True, CF-2=True, CF-3c=True

@@ -1,0 +1,5 @@
+KMAX 20 dfs nodes 303535 spheres through root face 212
+translation classes s_k: {8: 4, 14: 8, 20: 64}
+ k 8 s_k 4 k*s_k 32 bound 3*(7/2)^(k-2) holds: True
+ k 14 s_k 8 k*s_k 112 bound 3*(7/2)^(k-2) holds: True
+ k 20 s_k 64 k*s_k 1280 bound 3*(7/2)^(k-2) holds: True

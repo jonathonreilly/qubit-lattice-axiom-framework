@@ -1,0 +1,8 @@
+Free 72%; load 1.88 1.81 1.73
+0d0653a18c911cbe0b0644f000f912b8e4d120bc8fe58583a44137912d29755f  ObservationArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.bandCuts' does not depend on any axioms
+'R2456.fitMargins' does not depend on any axioms
+'R2456.tubeFactors' does not depend on any axioms
+'R2456.fourProducts' does not depend on any axioms
+'R2456.interpolationOrder' does not depend on any axioms

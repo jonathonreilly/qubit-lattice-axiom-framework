@@ -1,0 +1,28 @@
+Starting RelativeGauge
+Free 63%; load 3.19 2.93 3.03
+e2be63a331286410698a89d1548e717454b3aedde53374b18d88021d9295f6f4  RelativeGauge.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.RelativeGauge.letterAlgebra' does not depend on any axioms
+RelativeGauge.lean:11:40: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  -1 ≤ e + 2*f ≤ 1
+  1 ≤ 3*e + 4*f ≤ 2
+  3*e + 4*f + g ≤ 4
+where
+ e := ↑b
+ f := ↑d
+ g := ↑t
+'R2456.RelativeGauge.localGhost' depends on axioms: [sorryAx]
+'R2456.RelativeGauge.ghostShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.noPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.cubic' does not depend on any axioms
+'R2456.RelativeGauge.radial' does not depend on any axioms
+'R2456.RelativeGauge.mollifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.RelativeGauge.rotationSpins' does not depend on any axioms
+'R2456.RelativeGauge.gaugeDepth' depends on axioms: [propext, Classical.choice, Quot.sound]

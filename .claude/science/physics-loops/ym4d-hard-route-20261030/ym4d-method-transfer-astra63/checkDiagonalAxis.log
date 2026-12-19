@@ -1,0 +1,9 @@
+Starting DiagonalAxis
+Free 80%; load 2.07 2.16 3.37
+c232708fe54558dd92e3ae9593716a0c0c91d0a4d7d1a09f2c7a6197147cbf1f  DiagonalAxis.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.DiagonalAxis.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.DiagonalAxis.vector123' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finished DiagonalAxis

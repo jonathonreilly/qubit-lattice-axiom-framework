@@ -1,0 +1,10 @@
+Starting MirrorGroups
+Free 67%; load 2.53 2.42 2.24
+7a20c6c701d612c616100940d4863799d8720948bdc166358bdd329205456cb7  MirrorGroups.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.MirrorGroups.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+MirrorGroups.lean:10:8: error(lean.unknownIdentifier): Unknown constant `Int.pow_two`
+'R2456.MirrorGroups.gain' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.MirrorGroups.gapPrices' depends on axioms: [propext, Classical.choice, Quot.sound]

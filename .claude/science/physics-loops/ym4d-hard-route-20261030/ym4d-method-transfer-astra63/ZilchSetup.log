@@ -1,0 +1,6 @@
+sympy True
+numpy True
+gmpy2 False
+scipy True
+flint False
+numba True

@@ -1,0 +1,12 @@
+'R2323.rootFixed' does not depend on any axioms
+'R2323.unitStep' does not depend on any axioms
+'R2323.reachesRoot' does not depend on any axioms
+'R2323.trunksDistinct' does not depend on any axioms
+'R2323.freeCount' does not depend on any axioms
+'R2323.components' does not depend on any axioms
+'R2323.relabel' does not depend on any axioms
+'R2323.torusMixed' does not depend on any axioms
+'R2323.doubleSide' depends on axioms: [propext]
+'R2323.bondCancel' depends on axioms: [propext]
+'R2323.sliceCancel' depends on axioms: [propext]
+~/.elan/bin/lean -j1 -M 4000 R2323.lean  0.68s user 0.08s system 78% cpu 0.964 total

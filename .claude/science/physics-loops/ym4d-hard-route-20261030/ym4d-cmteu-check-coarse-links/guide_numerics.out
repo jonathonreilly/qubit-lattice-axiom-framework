@@ -1,0 +1,13 @@
+lift ratio 16.0
+s=0.5 |w|=0.0 mean kernel=1.0000
+s=0.5 |w|=0.3 mean kernel=1.0000
+s=0.5 |w|=1.0 mean kernel=1.0002
+s=3.0 |w|=0.0 mean kernel=1.0000
+s=3.0 |w|=0.3 mean kernel=0.9985
+s=3.0 |w|=1.0 mean kernel=1.0026
+s=20.0 |w|=0.0 mean kernel=1.0000
+s=20.0 |w|=0.3 mean kernel=0.9954
+s=20.0 |w|=1.0 mean kernel=1.0036
+s=3.0: sampled min -2.02 max 3.94; bounds [-3.0,6.0]; aligned unit mean value -2.031; -1.5 log s + 0.5 log(2/pi) = -1.874
+s=20.0: sampled min -4.66 max 35.06; bounds [-20.0,40.0]; aligned unit mean value -4.739; -1.5 log s + 0.5 log(2/pi) = -4.719
+s=200.0: sampled min -7.88 max 389.25; bounds [-200.0,400.0]; aligned unit mean value -8.175; -1.5 log s + 0.5 log(2/pi) = -8.173

@@ -1,0 +1,4 @@
+a=0.500: kappa2=0.08333 (A=0.2500, C=0.4167); five-cycle chain 0.00231 vs 1/50
+a=0.655: kappa2=0.14577 (A=0.2500, C=0.3542); five-cycle chain 0.00841 vs 1/50
+a=0.750: kappa2=0.17857 (A=0.2500, C=0.3214); five-cycle chain 0.01367 vs 1/50
+a=0.900: kappa2=0.22368 (A=0.2500, C=0.2763); five-cycle chain 0.02370 vs 1/50

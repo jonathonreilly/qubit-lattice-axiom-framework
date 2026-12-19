@@ -1,0 +1,14 @@
+'SlabCheck.a_gt' does not depend on any axioms
+'SlabCheck.a_lt' does not depend on any axioms
+'SlabCheck.hex_eq' does not depend on any axioms
+'SlabCheck.hex_lt' does not depend on any axioms
+'SlabCheck.tail_lt' does not depend on any axioms
+'SlabCheck.sum_eq' does not depend on any axioms
+'SlabCheck.final_eq' does not depend on any axioms
+'SlabCheck.final_lt' does not depend on any axioms
+'SlabCheck.haar_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabCheck.two_pow_le_fact' does not depend on any axioms
+'SlabCheck.N2' does not depend on any axioms
+'SlabCheck.N4' does not depend on any axioms
+'SlabCheck.N6' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 SlabReceipts.lean  2.25s user 0.17s system 91% cpu 2.651 total

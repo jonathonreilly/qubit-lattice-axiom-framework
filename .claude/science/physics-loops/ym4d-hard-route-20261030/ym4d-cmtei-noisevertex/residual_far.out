@@ -1,0 +1,6 @@
+b= 16 D= 32 along e1 (in plane) : Cov = -9.710e-08, D^4*Cov = -0.1018
+b= 16 D= 32 along e3 (normal)   : Cov = +9.710e-08, D^4*Cov = +0.1018
+b= 32 D= 64 along e1 (in plane) : Cov = -6.047e-09, D^4*Cov = -0.1014
+b= 32 D= 64 along e3 (normal)   : Cov = +6.047e-09, D^4*Cov = +0.1014
+b= 64 D=128 along e1 (in plane) : Cov = -3.776e-10, D^4*Cov = -0.1014
+b= 64 D=128 along e3 (normal)   : Cov = +3.776e-10, D^4*Cov = +0.1014

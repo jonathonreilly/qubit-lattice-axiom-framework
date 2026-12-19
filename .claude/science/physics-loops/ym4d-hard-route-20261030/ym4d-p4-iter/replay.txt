@@ -1,0 +1,2 @@
+Quaternion harmonics, six-axis moments and integer-dilation stack factors passed in exact arithmetic.
+Lean 4.36.0 unavailable. Kernel replay pending.

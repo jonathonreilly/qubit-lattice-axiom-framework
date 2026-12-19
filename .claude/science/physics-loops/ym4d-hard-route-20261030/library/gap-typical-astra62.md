@@ -1,0 +1,54 @@
+# Repo search
+
+Row 2095. Research text at `3786d2b62`. The target-specific prior file is absent at this pin. Paths starting with `library/` or `ym4d-typical/` are relative to `.claude/science/physics-loops/ym4d-hard-route-20261030/`.
+
+I searched `origin/main` (`8b11ae2bb`), `pr/10114` (`f76f6c649`), `pr/10133` (`89faef229`), `pr/10134` (`1e70c7211`) and `pr/10141` (`c73ad7b17`). Terms included disagreement percolation, typical boundary, averaged influence, active plaquette, replica swap and exchange cluster. The registry has no matching owner in the rows searched. [November 8 search](prior/repo-search-2026-11-08.md)
+
+- **CITED.** Main's `research/mass-gap/library/gap-ds-gauge.md`, Theorem W, gives exponential interior comparison from a boundary-uniform weighted influence $\delta<1$. PR 10114, (15), uses $(I-C)^{-1}$ for a total-variation matrix of row sum below one. PR 10133, Theorem H, assumes crossover clustering. Targeted searches for H-swap, erasure at $4/5$ and independent link swaps gave no such result on the five refs. [Theorem W](gap-ds-gauge.md) · [PR 10114, §4](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/f76f6c649cff7dffbab664d8976e680e8f287fe9/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/MASS_GAP_LOCAL_BLOCK_ASTRA.md#L223) · [PR 10133, introduction](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/89faef229ff6e6bde42baad15ed8270c2f4087d8/.claude/science/toe-ruleset-20261021/agents/ym4d-proof/MASS_GAP_CROSSOVER_REDUCTION.md#L3)
+- **CITED.** Row 1118, (4.3)–(4.5), minimizes the pair of cell weights over exchanges and tests joint path moments. Row 1121, Proposition J, gives a one-cell lower bound on rings. Row 1131, §3, supplies the bare-face mark and the double-cover comparison used here. Its winding obstruction needs sufficiently large $\beta$. Row 1334, (2)–(3), identifies the common mass on both covers. The open test here was the mark at $4/5$. [Row 1118](gap-conv-in-law-astra.md) · [Row 1121](gap-conv-in-law-check-opus.md) · [Row 1131](gap-council-prob-astra.md) · [Row 1334](gap-solve43-astra62.md)
+- **CITED.** Rows 845/852 require response control along a stationary update history. Row 1858 gives the transverse link-response floor $(\beta/4)(1-|F|^2/24)$. The Wilson-law input for the face test is ORD-S from rows 1787/1811. [Averaged response](gap-annealed-opus.md) · [Check 852](gap-annealed-check-astra.md) · [Row 1858, §3](gap-strong-typical-fable.md) · [ORD-S](gap-sk-dual-neon.md)
+
+## Falsifier fixed before the test
+
+Use $n_0=4$, the minimum period in row 1131's cover comparison. First take two independent Wilson fields $U,V$ on the periodic $4^4$ box at $\beta=4/5$. Use their four oriented links on the boundary of one face $p$. Write $x_p(U)=\tfrac12\operatorname{tr}U_p$. The local pair weight is $w=\exp[\beta(x_p(U)+x_p(V))]$. The factor $e^{-2\beta}$ in the action convention cancels from the ratio below. Compute $m$ as the minimum of $w$ over the 16 subsets of boundary links on which the replicas can exchange values. Mark each face bad independently given the pair, with probability $r_p=1-m/w$. This uses the largest part of the face weight invariant under every such exchange.
+
+The test requires $\mathbb E\prod_{p\in\gamma}r_p\le q^{|\gamma|}$ with $15q<1$ for each simple alternating link–face path. Here $|\gamma|$ counts faces. The factor 15 counts three exits from a face times five other faces at the exit link. The first falsifier is $15\,\mathbb E r_p<1$ for one face on $4^4$. A lower bound of one or more stops the test. Only a proved upper bound below one permits testing longer paths.
+
+## The one-face test
+
+**PROVED by hand using ORD-S.** On the $4^4$ box the probability of a bad face is greater than $21/256$. The same bound holds on every even rectangular torus with periods at least four. In particular its one-face coefficient exceeds $315/256$. The required upper bound on this probability is $1/15$.
+
+Write $s=x_p(U)+x_p(V)$, so $-2\le s\le2$. Number the four corners cyclically. Let $b_i$ be the sum of the two mixed plaquette traces, each normalized by $1/2$, when only edge $i$ is exchanged. Apply a centre gauge transformation to $U$ with signs $z_i\in\{-1,1\}$ on the four corners and identity elsewhere. Every original plaquette trace stays fixed. Both terms of $b_i$ acquire the sign $z_i z_{i+1}$. One contains just the transformed edge $i$. The other contains its complement, whose sign is the same since all four edge signs multiply to one. An inverse edge has the same central sign.
+
+Among the 16 choices of corner signs, at most two make all four mixed sums strictly positive. If a sum is zero, no choice does. Otherwise positivity prescribes every edge sign. Choosing $z_0$ fixes the other three corner signs successively. Thus at least 14 choices give $\min_i b_i\le0$. For each of those choices, the minimum face weight is at most one. When $s>0$ this gives $r_p\ge1-e^{-\beta s}$. When $s\le0$ use $r_p\ge0$. Averaging over the 16 transformations preserves the full Wilson measure by gauge invariance. Hence
+
+$$
+\mathbb E r_p \;\ge\; \frac78\,\mathbb E(1-e^{-\beta s})_+
+\;\ge\;\frac78 (1-e^{-2\beta})\,\mathbb E x_p .
+$$
+
+Here $u_+=\max(u,0)$. For the second inequality, concavity bounds $1-e^{-\beta s}$ below by its chord on $[0,2]$. Also $\mathbb E s_+\ge\mathbb E s=2\mathbb E x_p$. The expectation integrates the unswapped face under the two original Wilson laws.
+
+**CITED.** ORD-S gives $\mathbb E x_p\ge(2\beta-1+e^{-2\beta})/(8\beta)$ on these tori. Its proof uses a chessboard bound on $\mathbb E e^{-2\beta x_p}$ and reflection positivity for $\mathbb E x_p^2\ge1/4$. At $\beta=4/5$ its right side is $(3+5e^{-8/5})/32$. [Row 1787, Theorem 4](gap-sk-dual-neon.md) · [Row 1811, step 6](gap-sk-dual-neon-check-opus.md)
+
+**PROVED.** For $t=8/5$, the degree-three partial sum for $e^t$ is $1711/375>4$. From degree four onward the ratio of successive terms is at most $8/25$. The upper bound is $1711/375+512/1275=10549/2125<5$. Thus $1/5<e^{-8/5}<1/4$. ORD-S gives $\mathbb E x_p>1/8$ and $1-e^{-8/5}>3/4$. Multiplication gives $(7/8)(3/4)(1/8)=21/256$. Since $15\cdot21=315>256$, the singleton fails.
+
+## Consumer and stopping point
+
+**CITED.** For time period $a$ and spatial box $B$, put $\Phi_B=2\log Z(a,B)-\log Z(2a,B)$. Row 1131, (2), gives $e^{-\Phi_B}\ge1-\mathbb P(W)$, where $W$ is odd time winding of the marked link–face graph. A simple odd-winding cycle uses at least $a$ faces, since a link–face–link step moves at most one time unit. This is where the path count would enter. The bare transfer consumer in row 2017 uses $\log(1+S(a;B))\le\Phi_B$. On $B=(2a)^3$ or $(512a)^3$, its strict seed is $S<1/5041$. Row 2017 also treats matched cubic and electric-sector comparisons under additional hypotheses on the effective actions. The falsifier fails already for the bare untwisted law. [Cover bound](gap-council-prob-astra.md) · [Row 1854, §8](gap-strong-bigblock-astra62.md) · [Row 2017, “Terminal implications”](gap-crux-carbon3-check-a-astra62.md) · [Row 1978, Theorem 8.1](gap-crux-exercise-agy.md)
+
+**CITED.** GD bounds moments of the original plaquette cost $\beta(1-x_p)$. At $4/5$ this cost is at most $8/5$. GD3 starts at threshold $2$. Even the optimized GD1 bound for a nonempty one-face upper tail gives one here. Its factor is $e^{-tA}(1-t)^{-2}$ for $0\le t<1$. Its log derivative $2/(1-t)-A$ is positive for $A\le8/5$. The exchange probability also depends on mixed traces. The required estimate $\mathbb E r_p<1/15$ is false under the actual Wilson law. [Row 1949, §3.3](gap-wpar-fable.md) · [Check 1954](gap-wpar-fable-check-astra62.md)
+
+**ARGUED.** The independent corner gauges change mixed traces while fixing both physical traces. This makes a face too costly for the chosen path count. Its one-face marginal does not decide long-path connectivity.
+
+**CITED.** The separate worst-case ceilings have specific hypotheses. Row 1854's pin rule fails by $13/25$ on its large squares. Row 836's one-link matrix has spectral radius at least $(2+\sqrt{10})\beta/4$ on its gauge-fixed vertex blocks. Rows 1908/1914 put the all-pinnings obstruction at $\beta>2I_3$, with $1<2I_3<6/5$. The yardstick is $123/250$ on the wide family and $1/2$ with planar periods at least 14. The weak endpoint is an existential $y_F>2^{2800}$. The count above supplies no seed inside that band. [Pin rule](gap-strong-bigblock-astra62.md) · [CEIL and check 841](gap-blockcrit-check-astra.md) · [Row 1908](gap-cafail-link-astra62.md) · [Check 1914](gap-cafail-link-astra62-check-opus.md) · [Row 2016, §6](gap-crux-carbon3.md) · [Band ledger, §2.3 and updates](gap-band-ledger-opus.md)
+
+**CITED.** The fixed-coupling test follows row 2087, §2, and item 6 of the skeleton. Index chunks 01 and 03 locate the Wilson law, its gauge invariance and the finite-torus chessboard inequality (AM6). Ethan Sussman and Levent Alpoge, with Claude and Codex, prove these facts. CA-II §8.7 bounds young large-field events in a law on histories under coupling ceilings. Tadeusz Bałaban's CMP 122b, Theorem 1, uses small effective couplings. The exchange mark here uses two bare Wilson fields. [Row 2087](gap-next-fable.md) · [Skeleton, §8](gap-crux-skeleton-combined.md) · [Outline, lines 240–293](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L240) · [AM6](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L2898) · [CA-II, young blocks](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/theorem_0_complete_account_raw_II.tex#L107908) · [Bałaban quotations, §3](lit-balaban.md)
+
+## Replay
+
+The exact Python run counted 15 continuations from each entering link on $4^4$. Across all $3^4=81$ mixed-sign patterns, 14 to 16 of the 16 corner gauges gave a nonpositive mixed sum. The rational check reproduced $315/256$. The two-choice argument and the displayed fractions prove the threshold test by hand. It has no GUESSED input. [Falsifier](../ym4d-typical/falsifier.py) · [Run record](../ym4d-typical/replay.txt)
+
+The Lean replay covers the 16 fibre sizes and the cleared integer comparisons. Its intended trusted base is the Lean 4.36.0 kernel with `Init` and ordinary `decide`. Both theorems request their axiom lists. This laptop had no Lean executable, so elaboration, kernel acceptance and the axiom lists await the lead's replay. The Wilson measure, ORD-S and the expectation inequality are hand steps. From the lane directory, run `lean -j1 -M 512 ym4d-typical/FaceFalsifier.lean` with 4.36.0. [Lean source](../ym4d-typical/FaceFalsifier.lean)
+
+RESULT: KILLED by the rule at $\beta=4/5$. The actual one-face probability exceeds $21/256>1/15$ on every even torus with periods at least four. The selected averaged path inequality fails. Volume-uniform Wilson decay and the seed at this coupling remain open.

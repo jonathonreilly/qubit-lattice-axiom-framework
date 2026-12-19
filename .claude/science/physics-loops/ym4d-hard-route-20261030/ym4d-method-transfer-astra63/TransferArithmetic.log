@@ -1,0 +1,14 @@
+Free 70%; load 1.63 1.65 1.59
+ce54d8334118cb89e6c565bfcc066553229ed36b61610806f48aba5d3f84b7ce  TransferArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.rectangleScale' does not depend on any axioms
+'R2456.narrowMargins' does not depend on any axioms
+'R2456.transferShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+TransferArithmetic.lean:23:9: error: unsolved goals
+case zero
+f : Nat → Nat
+c : Nat
+h0 : f 0 = 0
+h : ∀ (j : Nat), f (j + 1) ≤ f j + c
+⊢ 0 ≤ 0
+'R2456.energyRepeat' depends on axioms: [sorryAx]

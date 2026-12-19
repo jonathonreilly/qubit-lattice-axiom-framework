@@ -1,0 +1,11 @@
+bonds 648 rows 8 size 656
+Q phi1 == v: True
+H phi1 == Q^T lambda1: True
+D^T phi1 == 0: True
+built; nnz S0 16400 HW 2268 CUR 13122 QPP 2160
+prime 2305843009213693951 time 26.5 traces W,CUR,QPP: (Fraction(-17490152, 15015), Fraction(-384, 11), Fraction(-32, 11))
+prime 618970019642690137449562111 time 25.6 traces W,CUR,QPP: (Fraction(-17490152, 15015), Fraction(-384, 11), Fraction(-32, 11))
+primes agree: True
+G''= -9028996/15015  decrement = 2257249/3633630  claim (9) 2257249/3633630 -> True
+Wilson half-trace -8745076/15015  expected -(712/33+22W4/3) = -8745076/15015 True
+row+current half-trace -208/11  current alone -192/11  Q'' alone -16/11

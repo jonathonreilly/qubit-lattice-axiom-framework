@@ -1,0 +1,3 @@
+'walkPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'treePrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'facePrices' depends on axioms: [propext, Classical.choice, Quot.sound]

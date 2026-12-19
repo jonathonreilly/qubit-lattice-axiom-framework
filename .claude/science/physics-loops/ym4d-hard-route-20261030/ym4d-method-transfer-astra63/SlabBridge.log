@@ -1,0 +1,16 @@
+Free 67%; load 3.04 2.75 2.62
+6f6944ab55e699b07d59771feeb1f935e0a4a20f25d9b53b25613c224d3e64ee  SlabBridge.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.SlabBridge.exponents' does not depend on any axioms
+'R2456.SlabBridge.room' does not depend on any axioms
+SlabBridge.lean:13:9: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.77 = ?m.77
+but is expected to have type
+  True
+in the application
+  And.intro rfl
+'R2456.SlabBridge.grid' depends on axioms: [propext, sorryAx]
+'R2456.SlabBridge.orders' depends on axioms: [propext, Quot.sound]
+'R2456.SlabBridge.half' depends on axioms: [propext, Classical.choice, Quot.sound]

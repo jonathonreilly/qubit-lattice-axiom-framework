@@ -1,0 +1,4 @@
+rank of K F K^T: 9
+trial 0 S_r X (f,g) == (f,g): True  max top err 0  row err 0
+trial 1 S_r X (f,g) == (f,g): True  max top err 0  row err 0
+ALL True

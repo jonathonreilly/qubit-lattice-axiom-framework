@@ -1,0 +1,4 @@
+GUIDE N=8: charged 0.5375124595 neutral 0.2369439011 total 0.7744563606 (4 s)
+GUIDE N=12: charged 0.5375349974 neutral 0.2369437746 total 0.7744787720 (18 s)
+GUIDE N=16: charged 0.5375350170 neutral 0.2369437744 total 0.7744787913 (58 s)
+Guard: effective nice 10; peak RSS 59523072 bytes; child exit 0.

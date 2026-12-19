@@ -1,0 +1,4 @@
+('adjacent', 2672, 21481, 6542608007) arcs: 256
+('parallel', 2579, 21513, 6427185983) arcs: 128
+distinct classes: 2
+python3 -I symmetry_check.py 6  4.88s user 0.02s system 99% cpu 4.905 total

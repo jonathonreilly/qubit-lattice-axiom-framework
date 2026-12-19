@@ -1,0 +1,6 @@
+Free 72%; load 1.90 1.71 1.63
+65ade7a411e1e753a105aff8f55abfe075ba9f2454a6a929f9525f6c9806d23e  ErasureArithmetic.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'R2456.chartRadii' does not depend on any axioms
+'R2456.eraseRadii' does not depend on any axioms
+'R2456.halfTile' does not depend on any axioms

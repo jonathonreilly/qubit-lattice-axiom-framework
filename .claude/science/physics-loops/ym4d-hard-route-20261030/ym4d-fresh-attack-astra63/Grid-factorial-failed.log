@@ -1,0 +1,15 @@
+71% free
+'piEndpoints' does not depend on any axioms
+'logEndpoints' does not depend on any axioms
+Grid.lean:36:43: error(lean.invalidField): Invalid field `factorial`: The environment does not contain `Nat.factorial`, so it is not possible to project the field `factorial` from an expression
+  k + 1
+of type `Nat`
+Grid.lean:40:37: error(lean.unknownIdentifier): Unknown constant `Nat.factorial`
+'expEndpoints' depends on axioms: [sorryAx]
+'tailBound' does not depend on any axioms
+'endBound' does not depend on any axioms
+'heatBounds' does not depend on any axioms
+'etaBound' does not depend on any axioms
+'firstHalf' does not depend on any axioms
+'cothTail' does not depend on any axioms
+'fullDeficit' does not depend on any axioms

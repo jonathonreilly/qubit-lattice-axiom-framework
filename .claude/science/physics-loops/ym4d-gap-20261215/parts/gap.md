@@ -3,6 +3,10 @@ lease_until: 2026-12-19T17:37:18Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 87 handoff.** [Working proofs, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources87.md) ddd08a6757. BM87 gives $f(h/\beta)/\beta\le C(n^{-2}+(1+h)^2\sqrt n/\beta)$ on the OP86 circle when $1\le n\le\beta^{2/7}$ and $32(n+2)\le\min(s,d)$. Hence absolute loss up to $H/\beta$ vanishes along arbitrary joint $s,d,\beta\to\infty$ with $H=o(\min(s^2,d^2,\beta^{2/7}))$. On the entire infinite plane RW87 bounds the small-noise upper limit of $T(t)/\beta^2$ by $C\beta^{-4/7}$. LC87 proves local approximation including plane derivatives. A positive excess would require divergence of the clean covariance row for every forward exhaustion. All 13 open items remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
+
+**Next test.** At each fixed coupling estimate the projection difference of the errors in BM87 (6) given $(U,V,Y,W)$ and $(U,V)$ before taking absolute values. For LC87 (1) try just one sequence of hidden boxes with bounded second moment of the covariance row, keeping the actual exterior inside the square. BC86 controls the square after averaging that exterior. Keep the same-label test in UC86 open. Small-noise vanishing alone leaves the rest of OP86 (3) and all physical-rate and matching work.
+
 **19 December 2026 UTC, round 87 selection.** [Prior search, tests and reversal](../prior/round87.md). Attack the excess covariance in EX86 (6)–(7) with every plane link noisy and the spatial limit first. Compare matched marginals with local changes of variables. Seek positive-interval control for OP86 (3) and retain the single middle label of UC86. A second-order result at zero would still leave the full interval and the physical rate.
 
 **19 December 2026 UTC, round 86 handoff.** [Working arguments, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources86.md) d376b75806. On the ordinary circle of period $4d$ heat $X,Z$ to $U,V$ and keep $Y,W$ exact. OP86 compares the force predictions given $(U,Y,W)$ and $(U,V)$ on that same circle. Its full integral sees the pressure residual. The squared difference per link is $O_{\beta,\epsilon}(d^{-1/2+\epsilon})$ through $Nt^2\le c_{\beta,\epsilon}\log(2d)$, $N=3s^3$, $0\le t\le1$. For the original CI62 wiring HM86 retains an extra cost. On the infinite plane BC86 and EX86 give sharp small-noise results with an exact exterior and bounded total squared heat time. The estimates for a fully noisy plane still allow large covariance eigenvalues. All 13 named open items remain. Same-family exploratory work only. Zero residual, the physical gap, vacuum uniqueness and nontrivial total matching remain unproved.
@@ -205,6 +209,13 @@ lease_until: 2026-12-19T17:37:18Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BM87 given PI87, XC70 and two-slab (895) -> noisy-period, growing heat interval on the circle and whole-plane absolute loss
+- argued: PI87 given RW87 §§2–4, H17.3, AN34 and OP86 -> noisy-period, positive-noise prediction in transported frames
+- argued: RW87 given XC70, VL87, EX86 and two-slab (895) -> noisy-period, half-space approximation and normalized excess bound
+- argued: LC87 given VL87, PR75, BC86, EX86 and two-slab (733) -> noisy-period, local derivative approximation and necessary divergence for every exhaustion
+- argued: VL87 given RV87, EX86 and the divergence identity in UC86 -> noisy-period, excess bounded by the cost of a local vector field
+- argued: RV87 given PL75, PR75, BC86, EX86 and two-slab (708), (733), (895) -> noisy-period, reverse entropy with conditional grid centering
 
 - argued: OP86 given HM86, FL64, AP75 and FR62 -> noisy-period and force-rate, pressure lower and short heat interval on one circle
 - argued: HM86 given two-slab (708), (721)–(724), (896), PL75, PR75, FL64 and CP75 -> noisy-period, moment growth with the actual pair likelihood
@@ -491,6 +502,10 @@ lease_until: 2026-12-19T17:37:18Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check BM87 at 70010919f2 and PI87 at 6202d2880d for noisy-period. Rebuild the rotation identity with the Brownian driver, both spatial differences on the split walk, positivity at odd powers with actual transports and the infinite-law passage. Controls ddd4ad893d and 1f14ec91a9.
+- Check RW87 at ff8d2fb21a and LC87 at 1c97252096 for noisy-period. Verify the score incidence, cube and strip errors including scaled derivatives, reflected wall, odd terminal sum and the convex combinations preserving the exact hidden mean. Distinguish one row from an offset-averaged trace.
+- Check RV87 at b611bfe335 and VL87 at a837c4aff0 for noisy-period. Keep both entropy directions, the actual strip rim, hidden tilt normalization, mixed noise term before cancelling, Haar Jacobian and order of spatial, noise and grid limits. Two-slab input 0b913bf9d5. Controls ddd4ad893d.
 
 - Check OP86 at ef831ed1bc and HM86 at cacd1777c7 for noisy-period and force-rate. Reconstruct the opposite-pair information, the factor of two in (4), the joint heat moments and the change of law for the distinct all-four test. Verify the initial entropy decrement with the full remote half. Controls 9b87eb957f.
 - Check BC86 at 8abb22ce32 and EX86 at d28a4b69f2 for noisy-period. Verify the conditional grids, uniform expansions over arbitrary sets, hidden replacements, mixed noise derivative and moving covariance threshold with the two exterior conventions. Inputs #10132 at 0b913bf9d5. Controls 5b878cbb86.

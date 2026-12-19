@@ -1,0 +1,8 @@
+Python 3.12.8 nice 10
+q=0.01 label=0 change 0.002758752 signed 0.000009557 absolute 0.000021553 negative 0.000005998
+q=0.01 label=1 change 0.002645476 signed -0.000103720 absolute 0.000719809 negative 0.000411765
+q=0.25 label=0 change 0.073363971 signed 0.004634082 absolute 0.012063015 negative 0.003714466
+q=0.25 label=1 change 0.072471868 signed 0.003741979 absolute 0.024990144 negative 0.010624083
+q=0.5 label=0 change 0.149907081 signed 0.012447303 absolute 0.042767774 negative 0.015160235
+q=0.5 label=1 change 0.153816921 signed 0.016357143 absolute 0.064206580 negative 0.023924719
+finite controls passed

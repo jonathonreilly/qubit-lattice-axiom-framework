@@ -1,0 +1,6 @@
+one-link sphere with two hidden signs, 3 parameter sets
+largest relative tangent error (heat) 1.68e-09
+largest relative tangent error (replacement) 8.57e-10
+maximum Fisher and information derivative errors 2.38e-10
+transfer cases 60, maximum violation 5.61e-16
+reversing the pair likelihood changes log moment by up to 0.06295293

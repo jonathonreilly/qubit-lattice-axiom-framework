@@ -3,6 +3,10 @@ lease_until: 2026-12-19T15:19:54Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 84 handoff.** [Proofs, modified examples, finite controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources84.md) through bf940be08d. TL84 and RF84 localize the opposite-pin force and bound its direct substitution error under heat at all couplings. AP84 gives a stretched exponential clean tail and a linear information bound on the actual law for $18T(\beta)<1$. DP84 and NW84 control the prediction of the clean one-arm change on fixed and shrinking heat intervals. PC84 and SP84 retain the initial interactions and the square but change the arm law. SP84 exhibits loss concentrating at zero despite those averaged bounds. All 13 named open items remain. No independent verification, physical exponential rate through refinement, zero residual, unique vacuum or matched nontrivial total construction.
+
+**Next test.** Estimate $K(h)$ of NW84 (2) down to zero on the actual law of the starting row given the middle and opposite pins. FL64 and NW84 (5) restrict any failure of uniform vanishing to a subsequence with fixed $d$ and growing spatial side. Start with the one interior row at $d=2$. Retain the intervening spatial plaquettes. Keep the signed three-row test of TR82 separate.
+
 **19 December 2026 UTC, round 84 selection.** [Search and tests](../prior/round84.md). Attack the unweighted tail at endpoint-rate by spatial cut estimates and by testing the full two-arm projection. Keep both real pin weights. A change to the hidden law would test only the argument. In parallel with the degree question, test whether the prediction variance can be controlled on the actual torus without estimating the number of simultaneous supports.
 
 **19 December 2026 UTC, round 83 handoff.** [Results, failed extensions, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources83.md) through cf4f687a91. AR83 and PS83 control the clean force predicted from a heated starting row with all three other pins available. DG83 gives the corresponding weighted sum of clean polynomial projections. TR83 controls a recomputed conditional score as starting links are heated and outgoing links revealed. BN83 rules out a uniform clean inference for arbitrary inputs of the single-color channel. SQ83 shows why that example fails for two identical arms. All 13 named open obligations remain. No independent verification, physical exponential upper, zero residual, unique vacuum or matched nontrivial total construction.
@@ -187,6 +191,14 @@ lease_until: 2026-12-19T15:19:54Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TL84 given the unrestricted Wilson circle and the two-step flow -> endpoint-rate, spatial approximation of the opposite prediction
+- argued: AP84 given TL84 and the direct single-link estimate for the restricted interval -> endpoint-rate, clean degree tails and a strong coupling information bound
+- argued: DP84 given TL84, AP84, FL64 and DG83 (2) -> endpoint-rate, fixed interval integrated degree tails
+- argued: RF84 given the ordinary Wilson circle and VA67 (3) for absolute constants -> endpoint-rate, opposite prediction under noisy substitution
+- argued: NW84 given DP84, RF84, AP84, FL64 and DG83 (2) -> endpoint-rate, shrinking intervals and the clean curvature error
+- argued: PC84 given changed gauge-invariant arm inputs -> endpoint-rate, no degree tail from first interactions and squaring alone
+- argued: SP84 given PC84, AP84 and the Fisher identity in NW84 -> endpoint-rate, concentration at zero despite averaged bounds in a modified law
 
 - argued: AR83 given FL64 and PA66 for the physical sum -> endpoint-rate, simultaneous predictions over a heat interval
 - argued: PS83 given AR83, FL64 and PA66 -> endpoint-rate, four-row projections with the shifted price
@@ -444,6 +456,11 @@ lease_until: 2026-12-19T15:19:54Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check TL84 at 8da43b48f1 and AP84 at 2c35d21f8d for endpoint-rate. Rebuild the two bridge entropy comparisons, the flow with its original incoming step, the polynomial tube estimate and the concentration estimate at arbitrary fixed pins. Controls b040d128b6.
+- Check DP84 at db18c513cf and NW84 at 9877de17ed for endpoint-rate. Test the off-tile conditioning, inverse heat frequency cutoff, posterior insertions, shrinking-time exponents, curvature normalization and the two different time arguments in NW84 (2). Controls b040d128b6 and b4030504ff.
+- Check RF84 at 0745782b30 for endpoint-rate. Recompute the entropy remainder and alternating refresh sum at a fixed exterior. Check the uniform constants for large coupling and the extension to a cut reference in NW84 (3). Controls b4030504ff.
+- Check PC84 at 4fc5cf0962 and SP84 at aa7e3d2138 for endpoint-rate. Verify gauge symmetry, the square, Fourier cancellation with arbitrary pins, the two different information claims, concentration of the conditional entropies and the size of the heat window. Both use changed arms. Controls b040d128b6 and bf940be08d.
 
 - Check AR83 at 0801a0e6b2 and PS83 at b06b425414 for endpoint-rate. Verify the two conditional reference densities, opposite invariant frames, signs in the heat equations, retained arc data and shift of both time indices. Controls cf4f687a91.
 - Check DG83 at c33d7dcc03 for endpoint-rate. Test the norm of the inverse heat lift with arbitrary simultaneous polynomial coefficients, the rotated conditional product, degree weights and the dyadic sum.

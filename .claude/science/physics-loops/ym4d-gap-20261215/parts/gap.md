@@ -3,6 +3,12 @@ lease_until: 2026-12-19T03:02:23Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 67.** Put $J=\log(2\beta)$ and $r=\min(s,2B,\beta^{1/6}J^{-1/3})$ on the ordinary Wilson circle of period $2B=4d$. At large sizes and coupling, the full endpoint $j(0)/\beta$, the actual prediction-weighted variance divided by $\beta^2 N$, and the conditional information per link $\delta$ are each at most $C r^{-4}$. The bound $j(0)/\beta\le C(\delta^{7/10}+r^{-2}\sqrt\delta)$ retains the gain at longer periods. The paired Green functions remove the variation of the starting row. The one-sided calculation retains its spatial boundary term. [VA67](../../../../../research/mass-gap/ym4d-20261215/followup/variance67.md) · [SH67](../../../../../research/mass-gap/ym4d-20261215/followup/shell67.md) · [WA67](../../../../../research/mass-gap/ym4d-20261215/followup/ward67.md) · [KL67](../../../../../research/mass-gap/ym4d-20261215/followup/kernel67.md) · [LT67](../../../../../research/mass-gap/ym4d-20261215/followup/long67.md)
+
+**Heat at finite sides.** For $s,B\ge C\beta^{1/6}J^{-1/3}$ the decrease $(G_{B-2}-G_{2B})/s^3$ is at most $C\beta^{-1/3}J^{5/3}$. The full density has the same upper at those periods. A residual in the order of spatial volume first would already have to be visible in the strictly earlier spatial cells of one opposite row. The exponential upper at fixed coupling, its physical calibration, vacuum uniqueness and a nontrivial total match remain open. One writer, all arguments await independent verification. [HT67](../../../../../research/mass-gap/ym4d-20261215/followup/heat67.md) · [FT67](../../../../../research/mass-gap/ym4d-20261215/followup/finite67.md) · [BT67](../../../../../research/mass-gap/ym4d-20261215/followup/bootstrap67.md) · [ST67](../../../../../research/mass-gap/ym4d-20261215/followup/strict67.md) · [handoff and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources67.md)
+
+**Next attack.** Compare conditional entropy at the two periods on one coarse record. Test the nonlinear errors after projection on the endpoint. The Gaussian example in FT67 §3 precludes a better general power from the coordinate variances and squared errors alone.
+
 **19 December 2026 UTC, round 67 selection.** Start from e91028288, main 8b11ae2bb. One lead cycle on endpoint-rate. Attack the heat decrease by testing the spatial information remaining at infinite separation, then price the full prediction on the true pin law. Require estimates uniform in the spatial side. Challenge any interchange of an infinite past and a remote tail, and any step that replaces a predictor by a prescribed direction. Keep positive-energy detection, the size of the physical rate and total matching separate. Record failures and request checks. One writer, no independent verification.
 
 **18 December 2026, round 66.** On ordinary Wilson tori the endpoint and one-step information can have lattice rates at most $C\beta^{-1/6}\log(2\beta)^{1/3}$ along any jointly diverging even sizes at each fixed large coupling. A bounded local curvature reading has weight bounded below at positive energies of that order. The log heat has a corresponding lower on its two-step decrease at every sufficiently long period, retaining one spatial volume factor. The required exponential upper and nontrivial continuum match remain open. [LC66](../../../../../research/mass-gap/ym4d-20261215/followup/local66.md) · [HD66](../../../../../research/mass-gap/ym4d-20261215/followup/drop66.md) · [PA66](../../../../../research/mass-gap/ym4d-20261215/followup/pair66.md) · [handoff, limitations and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources66.md)
@@ -51,6 +57,16 @@ lease_until: 2026-12-19T03:02:23Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: VA67 given FL64 and the two true conditionally independent arcs -> endpoint-rate
+- argued: SH67 given VA67, H17.3 and the reflected Wilson circle -> endpoint-rate
+- argued: WA67 given SH67, W10 and the weighted divergence calculation -> endpoint-rate
+- argued: KL67 given WA67, SH67 and Gaussian logarithmic Sobolev -> endpoint-rate
+- argued: LT67 given WA67 and the duplicate step of FL64 -> endpoint-rate
+- argued: HT67 given KL67 §1, BR65, H17.3 and PA66 affinity -> pressure-complement
+- argued: FT67 given HT67, the two martingales of BR65 and KL67 §1 on rectangles -> pressure-complement
+- argued: BT67 given FT67 at the smaller radius, WA67, KL67, LT67 and HT67 -> endpoint-rate and pressure-complement
+- argued: ST67 given HD66, BT67 and row conditional independence -> pressure-complement
 
 - argued: TW66 given the temporal gauge integral and the Wilson action -> endpoint-rate
 - argued: DR66 given TW66 and the two true bridge posteriors -> endpoint-rate
@@ -151,6 +167,12 @@ lease_until: 2026-12-19T03:02:23Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check VA67 at a4cd7acb0 and LT67 at 5b385e3fe on the complete pin law. Recompute both conditional centers, the Jacobian with overlapping supports and the duplicate step at fixed arc.
+- Check SH67 at 374dd76e9 and WA67 at 2f0c35e7e for endpoint-rate. Test even-lag signs for varying spatial weights, the paired source at the pin, the clamped paths and derivatives through common prefixes.
+- Check KL67 at c65c0f710. Derive the bottom curl independently, including its sign. Test the transported precision, the cost of overlapping windows and the antipodal chart integral.
+- Check HT67 at af4152063 and FT67 at b1f5d8342 for pressure-complement. Test the unrestricted affine score, mixed remainder on a single seam, clipping for arbitrary sides and common distant row in both martingales.
+- Check BT67 at 850299cea for the order of the two rectangle estimates and the displacement sum before using the improved length. Check ST67 at f569d424c for the conditional channel and the two neighbours on a circle. No independent review has occurred.
 
 - Check LC66 at 0f992db05 for endpoint-rate and pressure-complement. Reconstruct the reflected paths in both orders, exterior multiplier, predictor subtraction, positive band and fixed-coupling sequence.
 - Check CB66 at f192358f5 and CF66 at 30d0836a4 for the range of the pressure and pin estimates. Test the strip sum with twist, Gaussian rotation, conditional precision and four-column shift at the cut.

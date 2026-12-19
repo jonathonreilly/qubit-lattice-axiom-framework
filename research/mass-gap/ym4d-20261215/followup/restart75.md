@@ -23,6 +23,8 @@ on a nondegenerate interval $I$ independent of $B,N$. The constants $r>0$ and ev
 
 ## 2. A positive transfer and the sharp side
 
+**Prior construction.** The product of loop amplitudes and sum over a common label below use the same construction as [FL64 §4](flow64.md), which credits [SM35 §5](smoothing35.md). FL64 used disjoint squares to separate the endpoint from the later four-row integral. Here the additional features are a two-sided distance window, varying loop length with amplitude scaled to preserve the moment constants, and explicit control of the **second and third** noisy cyclic moments after smoothing only one side. In particular the log affinity gain at $u\asymp1/m$ in §3 is at least a constant times $r/m=10^{-5}/m^2$ per link after taking the spatial limit. This rules out a uniform $o(u^2)$ small-noise bound from just those inputs as $m$ increases.
+
 Use $n$ disjoint loops of length $m$, $N=mn$ independent Haar links as the reference on a row. Let $w=\tfrac12\operatorname{ReTr}$ of one loop holonomy. Its Haar mean is zero, $|w|\le1$, and its distribution is symmetric. Take $\alpha=m^{-1/2}\le1/2$, put $f_\pm=\sqrt{1\pm\alpha w}$ and
 $$
               a_0=\int f_+ f_- \in(0,1).

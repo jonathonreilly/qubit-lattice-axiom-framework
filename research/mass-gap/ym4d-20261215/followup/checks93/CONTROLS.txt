@@ -1,0 +1,9 @@
+Python 3.12.8 NumPy 2.4.1 nice 10
+frame 12 S g-prime S-prime dropped-term 1.27e-10 5.59e-11 4.16e-10 0.179 duplicate slack 0.00106080416 gain-cross 4.31e-11
+frame 24 S g-prime S-prime dropped-term 1.83e-15 1.91e-11 2.83e-11 0.179 duplicate slack 0.00106080416 gain-cross 8.33e-17
+frame 32 S g-prime S-prime dropped-term 2.16e-15 1.91e-11 3.29e-11 0.179 duplicate slack 0.00106080416 gain-cross 6.59e-17
+channel 20 K I 0.0081850099 0.0522554774 two partials, label partial, two paths 4.14e-09 2.38e-09 7.46e-11 6.8e-11 1.89e-14
+channel 40 K I 0.00818500991 0.0522554774 two partials, label partial, two paths 3.39e-12 8.42e-12 2.14e-11 8.68e-15 1.39e-17
+channel 56 K I 0.00818500991 0.0522554774 two partials, label partial, two paths 1.49e-11 1.5e-11 2.14e-11 6.77e-17 4.16e-17
+scale exponent margins 48 926896 recurrence stages 47
+Finite diagnostics only. No Wilson spectral claim.

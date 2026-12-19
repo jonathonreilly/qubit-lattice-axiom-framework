@@ -1,0 +1,3 @@
+Laguerre moments and Laplace coefficients agree through degree 15
+Cosine expansion and direct geometric sums agree for sizes 1 through 31
+Absolute-difference covariance agrees with innovations, rejects sum kernel

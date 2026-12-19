@@ -1,0 +1,9 @@
+tilt V/t min=5.863013 max=6.039760 bound=48
+w=1 degree=18 shortest=1 time-link start=2
+w=2 degree=18 shortest=2 time-link start=3
+w=4 degree=18 shortest=4 time-link start=5
+w=6 degree=18 shortest=6 time-link start=7
+sign chain w=1 actual=0.010598992 mismatched=0.735436871
+sign chain w=2 actual=0.000765465 mismatched=0.766879920
+sign chain w=3 actual=0.000045299 mismatched=0.768846939
+sign chain w=4 actual=0.000002941 mismatched=0.768971118

@@ -1,0 +1,4 @@
+NumPy 2.4.1
+108 coupled or product transfers, 432 powers
+two-end division, Markov returns, full collision and dyadic bounds passed
+column maximum H_j exceeds the norm of the exterior power in cases 316

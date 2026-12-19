@@ -1,0 +1,9 @@
+GP88 moving observation, both precision derivatives, KL and mean
+3 priors, 18 conditional derivatives, maximum error < 1e-8
+dropping observation motion, errors above 1e-4: 18 of 18
+QR88 circle grids 24^3 and 32^3, noncommuting covariances
+trace price 0.00089693, heat correction -0.06505707
+relative entropy split error < 1e-13, heat slope error < 2e-7
+omitting the mixed derivative term gives error > 1e-4
+predictor reading the opposite row, missing slope -0.00322292
+finite floating controls only

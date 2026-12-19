@@ -3,6 +3,10 @@ lease_until: 2026-12-19T23:57:14Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 95 handoff.** [Results, proofs and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources95.md) c08e1243 and [prior and tests](../prior/round95.md) 8b07f6ad. At fixed $\beta>0$, $X$ the starting row on period $4d$, $A$ the forward step, $R$ both rows at distance $d$, SP95 and RP95 give $I(X,A;R\mid U,M)=o(s^3/d)$ after space first. Here $U=\sqrt h X+N$ with independent standard ambient Gaussian noise per link and $M$ reveals each forward transported link independently with probability $1-e^{-4\beta^2/h}$ at fixed $h>0$. There is also an independent two-list bound for round heat. On the separate joint limit $d,\beta\to\infty$, $d^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$ after space first, CP95 and FD95 locate the remaining $34/81$ of CI62. CT95 and GF95 give the actual geometric force profile of FR62. Both scaled densities converge in first norm. No late physical upper. All 13 open obligations remain and the author arguments await checks.
+
+**Next test.** Estimate the missing integral of RP95 (4) from zero to $1-e^{-4\beta^2/h}$, since the information in the probes themselves can still be extensive. Keep the same Gaussian readings through the integral. Test both arms, retaining their conditional dependence and the actual distant label. A vanishing bound per spatial site for every fixed $h>0$ followed by $h\downarrow0$ would settle zero residual only. Reject adding an error density which stays positive at each fixed $h$. See [§9](../prior/round95.md) for the order of limits and reversal tests.
+
 **19 December 2026 UTC, round 95 selection.** [Search and tests](../prior/round95.md). Test the fixed-coupling loss of distant information using the conditional tail and the true mask law. On increasing periods resolve the missing short-law divergence of FP94 by varying modes in the interior of a spatial tile under an entropy tilt. Keep the actual remote likelihood and the order of limits.
 
 **19 December 2026 UTC, round 94 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources94.md) 636995445 and [prior and test record](../prior/round94.md) 61adc1f0d. On period $4d$ let $X$ be row zero, $R$ the rows at $\pm d$, $A,C$ the two incident steps and $U$ any observation of $X$ alone. IC94 gives $I(A;C\mid U)-I(A;C\mid U,R)=I(X;R\mid U)+o(s^3/d)$ after space first at fixed coupling, uniformly over observations. NS94 rules out simulating the entire step after positive heat with vanishing divergence per link. For fixed positive heat time and $d^4\beta^{-1/3}\log^{2/3}(2\beta)\to0$ with $d,\beta\to\infty$ after space, the signed difference times $d^3/s^3$ tends to $9\pi^2/1024$ by SI94. FP94 locates the CI62 median and controls the FR62 tail there. All 13 open obligations remain.
@@ -253,6 +257,16 @@ lease_until: 2026-12-19T23:57:14Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SP95 given IC94, AR92 and the Gaussian log-Sobolev contraction -> noisy-period, independent probes on one step
+- argued: RP95 given SP95 and the single-link Gibbs rule -> noisy-period, sharper probabilities and incremental bound above threshold
+- argued: AM95 given CB66, JT65, TP65, H17.3 and CH94 -> noisy-period, exact interior tests and long-law observations
+- argued: FT95 given AM95, H17.1, H17.3 and CH94 -> noisy-period and force-rate, conditional density comparison under tilts
+- argued: CP95 given AM95, FT95, CB66, CI62 and FP94 -> noisy-period, complete weak-window divergence
+- argued: FD95 given CP95, FT95, HK85 and CH94 -> noisy-period, first-norm densities for both components
+- argued: GA95 given FT95, CB66 and FR62 -> force-rate, lower on the geometric cost in the weak window
+- argued: CT95 given GA95, AM95, FT95, CB66 and FR62 -> force-rate, matching upper via the even contrast
+- argued: GF95 given CT95, GA95, FT95 and FD95 -> force-rate, first-norm tilted density on the same window
 
 - argued: IC94 given the ordinary Wilson transfer and the OS93 terminal comparison -> noisy-period, both one-sided costs and dyadic variation
 - argued: TG94 given H17.3, W10.6, SEAM50 and HAT50 -> force-rate, two-sided spatial gauge price for all periods at least four
@@ -598,6 +612,11 @@ lease_until: 2026-12-19T23:57:14Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SP95 a585def7 and RP95 61f117be for noisy-period. Verify the return cost on the true step with temporal links, both one-sided terms, log-Sobolev conventions, conditional priors at each mixed replacement, independence of masks and conversion from Gaussian precision. Controls 45ecb3ca.
+- Check AM95 81d855a1 and FT95 beaf2665 for noisy-period and force-rate. Test the tangential dimension loss, extension across internal faces, low momenta at arbitrary winding, joint face moments under the tilt, root averaging, frozen frame likelihood, uniform changes and product conditional normalization. Recheck the CB66 side range. Controls 84054e08.
+- Check CP95 339b0677 and FD95 7b0a1be1 for noisy-period. Test shared labels against conditioning on a match, recovery of rotations, the two entropy subtractions, force moments in the displayed frame, pair-only measurement and all limits. Check the FP94 coefficient without assuming the answer. Controls 84054e08.
+- Check GA95 0d28f4e8, CT95 d60d186b and GF95 78238132 for force-rate. Test tightness under the true tilt, both orientation nets, the moving contrast and seam cost, noninjective truncation, duplicate bridge entropy, posterior saving, amplified tests, force normalization and order of limits. Controls b529e7ab. No pointwise upper or physical exponent is claimed.
 
 - Check IC94 9ee60f025 and HC94 da81d81cb. Verify temporal link conditioning before adding the display, each arm index, the terminal comparison, gauge coupling after conditioning and both pressure normalizations. Check TG94 4663998bd for the frozen paths at short time, the twist supremum inside the sum, time components from the cutoff, scale recursion and winding lower.
 - Check CH94 e83041e78, SI94 4ca1a61ca and FP94 c8f76ef8c. Test the unit-sphere normalizer, recomputed tree and Jacobian, mixed cancellation, omitted seams and roots, determinant penalty including empty minors, entropy errors at the tail, coefficients and uniform limits. Recheck CB66 (2) on this side range. Finite controls 75502dfe9.

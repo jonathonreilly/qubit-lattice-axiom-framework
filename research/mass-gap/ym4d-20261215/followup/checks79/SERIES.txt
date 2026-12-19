@@ -1,0 +1,5 @@
+CE79 projected ratios 127 pathwise increases 960 mean maximum 0.586187029
+NC79 side 8 squares 8 other grids 191
+NC79 side 12 squares 27 other grids 191
+NC79 side 16 squares 64 other grids 191
+NC79 label and row powers agree for lags 1 through 5

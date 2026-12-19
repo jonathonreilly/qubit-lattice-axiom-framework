@@ -1,0 +1,9 @@
+half-space identities 27, bottom entries 891, wrong images with active bottom links 12
+aligned commutators 3 zeros, misaligned nonzeros 6
+13 dyadic parameter sets, core and exterior powers pass
+termwise replacement exceeds squared target on all 13
+first-axis tree steps 540416, forbidden 0, reversed order hits 9344
+cyclic mixed kernel identities 66, including midpoint zeros
+three periods of one positive transfer, reflection and secant pass
+four transverse Poisson comparisons, relative errors below 1e-10
+flat twist arcs 12, two equal minima, transverse barrier positive

@@ -3,6 +3,10 @@ lease_until: 2026-12-19T20:57:16Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 91 handoff.** [Results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources91.md) 3115156da7. At fixed coupling SL91 gives a Wilson strip conditional information upper of $36\pi\beta\lambda^w$ per spatial site under the stated channels with $\lambda\le1/2$. For two groups of noisy cuts separated by unobserved gaps on the ordinary torus, MG91 (2) places the information density between $G_{16b}/l^3-144\pi\beta\lambda^{b-1}$ and $(2G_{2b}-G_{16b})/l^3$, $b=w+1$. The possible residual survives in those readings. AT91 bounds the entropy lost on removing tied cells. FU91 and CH91 recover the relative tail from sparse future readings and the starting observation. SG91 controls the second label on bounded-degree lists. WI91 rules out a uniform absolute comparison for all masks. All 13 named obligations remain open. Independent verification pending.
+
+**Next test.** In MG91 use disclosed holes at probability $1/36$ and fix the strip width before sending the two gaps to infinity, always with space first. Bound the information per site between the two groups, retaining both members in each. The conditional error is small for wide cuts, but the groups themselves could share positive information density. The physical-rate version requires growing widths as well as growing separation. On the signed route retain the subtracted divergence in SG91 §2 on the distant pairs. Do not infer the sign from a large eigenvalue in WI91.
+
 **19 December 2026 UTC, round 91 selection.** [Search and reversal tests](../prior/round91.md). Test the earlier spatial cells using one sign of time in (1207), and the signed erasure loss with the two middle labels separated on the same circle. Keep both sizes unbounded in noisy-period.
 
 **19 December 2026 UTC, round 90 handoff.** [Working results, failures and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources90.md) 1997256ca8. Omit one triple and independently hide the others with probability $q$. At fixed coupling on the OP86 circle EH90 and AV90 bound the remote gain and its total variation through $q$ by $C_\beta(d^{-1/2}\ell(d)^{-\alpha/2}+q\ell(1/q)^{-\alpha})$, $\ell(r)=\log(\mathrm e+r)$. LP90 gives $C_\beta q\ell(1/q)^{-\alpha/2}$ on one plane of any torus limit. PT90 removes close pairs before a second reveal and extends the sparse-mask tail test. SC90 and PE90 give actual Wilson lower bounds for local costs. IR90 finds positive conditional pair information at arbitrarily large displacements. UG90 rules out summability of group costs for every finite-set partition at homogeneous positive density. All 13 named issues remain open. Independent checks pending.
@@ -229,6 +233,14 @@ lease_until: 2026-12-19T20:57:16Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MG91 given SL91, OP86 and CP75 -> noisy-period and pressure-complement, two-sided comparison for four separated noisy strips
+- argued: SL91 given PL75 and two-slab (708), (723), (896), (1072) -> noisy-period, exponential conditional screening in strip width
+- argued: CH91 given two-slab (708), (721)–(723), (733)–(737), (895)–(896), (1070) and FU91 method -> noisy-period, one-sided recovery under heat or hidden replacement
+- argued: WI91 given SG91 and Wilson transfer -> noisy-period, signed winding calculation and obstruction for arbitrary masks
+- argued: SG91 given OP86, EH90 and AV90 -> noisy-period, returned pair estimates and second-label cancellation
+- argued: FU91 given two-slab (708), (721)–(724), (1070)–(1074) -> noisy-period, one-sided recovery with independent erasures
+- argued: AT91 given two-slab (708), (721)–(724), (1068), (1070), (1206) -> noisy-period, entropy after removing remote ties
 
 - argued: AV90 given EH90, LP90, PE90 and two-slab (1074) -> noisy-period, integrated absolute pair variation and remote gain
 - argued: UG90 given IR90 and PE90 -> noisy-period, divergence of the total cost for any partition into finite sets at positive density
@@ -545,6 +557,10 @@ lease_until: 2026-12-19T20:57:16Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SL91 5e3d8cd530 and MG91 f9ba18208e with upper da79306b02 for noisy-period and pressure-complement. Verify the heat trace differential inequality, Lipschitz constants, erased paths, comparison under the actual display, both retained margins, four-row normalization and period versus gap. Controls 9f9e7195f4 and 3147a2314b.
+- Check CH91 c214def15f and FU91 04619691ec for noisy-period. At two-slab 0b913bf9d5 verify (708), (723), (737), (895), (1070)–(1074), reverse entropy with a single common row, output projection, the countable exception, finite return for the singular channel and joint deconvolution. Check AT91 2528b7cbd8 especially (4) for every translated cell and the increasing quantizations. Controls 7606b5ab1e.
+- Check SG91 43bcbd7dd5 and WI91 e87527841c for noisy-period. Test (2) before averaging masks, the sign and squared price in (4), the pressure loss for the second label, strict transfer positivity, the two-line conditioning, character orientation and the separate fixed and growing coupling limits. Controls 7606b5ab1e.
 
 - Check EH90 a62b000216, LP90 5938f85715 and AV90 a5e056a7d6 for noisy-period. Verify the returned heat displacement, single-site prior comparison, choice of origin, invariant mark, finite strip limit, negative deviations before mask averaging in 1997256ca8 and any derivative mass lost at infinity. Controls e64de8b27a and 70fbfbb313.
 - Check PT90 7d8d252962, SC90 e5243560e9 and PE90 9205c33788. Verify the mask selection domination, coupling to independent final sites, partial gauge rotation, growth on the complex circle and the list of fixed sides under the cut chain rule. Controls e64de8b27a.

@@ -3,6 +3,10 @@ lease_until: 2026-12-19T09:25:57Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 76 handoff.** [Results, sources, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources76.md) through 5d65b97671. [RT76](../../../../../research/mass-gap/ym4d-20261215/followup/rate76.md) at 01cff6b8dc compares $N j(0)$, the alternating loss and information from a full bridge prefix with excited traces at the corresponding powers. On $N=o(B)$ the endpoint sees the moving second eigenvalue ratio, including nonlocal modes. [RC76](../../../../../research/mass-gap/ym4d-20261215/followup/recovery76.md) at fcc3fdbd29 recovers full quaternion means at constant cost at fixed coupling and entire joint distributions with the support and signal costs of (7). [SD76](../../../../../research/mass-gap/ym4d-20261215/followup/signed76.md) at 8d7aa7fa80 gives the signed observation derivative with the covariance cost cancelled for scalar readings. [AN76](../../../../../research/mass-gap/ym4d-20261215/followup/annulus76.md) at cf14853e3e removes nearby pairs in the residual upper and gives trivial relative tails for some masks with nonsummable squared missing probabilities. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks76/CONTROLS.txt) at 5d65b97671. One integration writer. All 13 named open obligations remain. No exponential upper on a matched scale, nontrivial total construction, vacuum uniqueness or independent review.
+
+**Next test.** In SD76 (6) use the difference of normalized arc Laplacians for the weighted divergence. Control the signed sum against the squared predictions before completing a square. Test the contribution of far-separated links using the two conditional centerings, the positive divergence square and the true pin density. The covariance cancellation at zero noise does not persist automatically through the observation integral. At large spatial volume keep the suffix in AP75 on doubling. For AN76 (2) try interchanging the inner and outer entropy derivatives while retaining the two mask probabilities. Clean pair summability is insufficient.
+
 **19 December 2026 UTC, round 75 handoff.** [Results, sources, failures, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources75.md) through adce2cc3ad. [AP75](../../../../../research/mass-gap/ym4d-20261215/followup/alternate75.md) at 57e3fffd29 controls the entire alternating experiment, $2\int j_{\rm alt}=\mathcal A_{s,B}\le 2(G_B-G_{2B})/N$, and gives the positive-energy lower test (8). [AW75](../../../../../research/mass-gap/ym4d-20261215/followup/window75.md) at 38cfa08863 gets a two-sided third power up to logs in (3) and the long lower in (2). [DB75](../../../../../research/mass-gap/ym4d-20261215/followup/doubling75.md) at adce2cc3ad tests a product at both the growing magnetic scale and arbitrarily late times. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks75/CONTROLS.txt) at f9785a7460. The untouched rows retain their divergence at complete alternating noise. This exposed the cancellation in AP75 (3). RS75 prior construction credit and quadratic sharpness at 037f745b0a. One integration writer. The 13 open obligations remain. No positive physical rate, nontrivial total match, proof of uniqueness or independent review.
 
 **Next test.** For the exact $h_B$ of AP75, double the period by taking the normalized inner product of the two overlap functions against the true $\mu_B$. Measure the log change in a spatial order, keeping the suffix overlap and the new endpoint law. Look for contraction of the sum of the conditional costs on sufficiently long scales. The full small-time and fixed-multiplicity tests in DB75 preclude dropping the distribution of the cost over space without an estimate. For the homogeneous mask test distinguish local pairs in IM75 §4 from the far tail. Retain the signed exterior comparison in SH74 as a separate alternative.
@@ -151,6 +155,11 @@ lease_until: 2026-12-19T09:25:57Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RT76 given the Wilson transfer, FL64 and AP75 -> endpoint-rate and thermal-tails, uniform in period at exponential volume cost
+- argued: RC76 given the ordinary Wilson pins, FL64 and the PH70 multiplier -> endpoint-rate, local inverse and full means
+- argued: SD76 given RC76 and the true Wilson arc mixtures -> endpoint-rate, signed derivative at zero observation time
+- argued: AN76 given NS75, PL75, PR75, SM75 and two-slab (708), (1070), (1073) -> pressure-complement, distant mask pairs
 
 - argued: DB75 given AP75 and AW75 -> endpoint-rate, restrictions on multiplying the whole normalized cost
 - argued: AW75 given AP75, RT70, RE71 and OS40 -> endpoint-rate and matched-edge, alternating integral on magnetic scales
@@ -338,6 +347,11 @@ lease_until: 2026-12-19T09:25:57Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check RT76 at 01cff6b8dc for endpoint-rate and thermal-tails. Verify uniformity in the power before taking roots, rank-one costs with the long-circle pin weight and the $B-2l$ exponent at fixed bridge ends. Controls 5d65b97671.
+- Check RC76 at fcc3fdbd29 for endpoint-rate. Verify deletion at $d=2$, radial flux on the four-ball, factorial weights for touching faces after factoring out the full spatial action, data-dependent tests and endpoint enlargement in (7).
+- Check SD76 at 8d7aa7fa80 for endpoint-rate with RC76 and controls 5d65b97671. Rebuild both Gaussian derivatives, the covariant curvature signs and both conditional centerings in (6). Check the signed marginal norm and diagonal block error in (7) at arbitrarily small signal.
+- Check AN76 at cf14853e3e for pressure-complement with controls 5d65b97671. Verify the group translation count including the origin, simulation of noisy complement readings after group normalization, the direction of the entropy sandwich and the mixed erasure rates in (2) and (3). Check field equalities at fixed masks before averaging.
 
 - Check AP75 at 57e3fffd29 for endpoint-rate and matched-edge, controls f9785a7460. Derive the conditional loss with the unchanged pair retained. Check the skew adjoint, factorization before mixing, packing, sign at the opposite pin and DE64 density and limit inputs. The all-four terminal entropy is different.
 - Check AW75 at 38cfa08863 and DB75 at adce2cc3ad for endpoint-rate and matched-edge. Test the direction of the time-information increments, moved pin versus opposite pin, disjoint translated velocities, regime overlap and order of large coupling and late period. Verify the multiplicity prefactor, including the surviving divergence at fixed side.

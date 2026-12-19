@@ -1,0 +1,4 @@
+GI78 binary j=1 conditional 0.1881649478, undetected pair shift 0.6931471806
+GI78 binary j=2 conditional 0.1158243690, undetected pair shift 0.6931471806
+GI78 16 bridge eliminations and 48 moments, max log error 5.85e-14
+GI78 weighted contraction 9/14, geometric sum 14/5, equal spacing 4/3

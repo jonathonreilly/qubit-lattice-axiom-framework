@@ -1,0 +1,3 @@
+Adjacent four-state marginal agrees by direct enumeration.
+Fixed permutation pairs 576 range 4858891/7140401 1
+Adaptive permutation control 29229963/14280802

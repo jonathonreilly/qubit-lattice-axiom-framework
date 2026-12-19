@@ -23,7 +23,7 @@ Put $K=T^d$ with symmetric positive semidefinite physical transfer $T$. On a **p
 $$
              \mu(dx)= K(x_0,x_1)T^{3d}(x_1,x_0)\,dx/Z_{4d}.
 $$
-For any independent random pair of rotations acting by left multiplication on the links (the two rotations may be correlated with each other),
+For any random pair of rotations independent of the sampled rows and acting by left multiplication on the links (the two rotations may be correlated with each other),
 $$
                         E_\mu[K(g x)/K(x)]\le1 .                   \tag{3}
 $$
@@ -58,7 +58,7 @@ $$
 $$
 for an absolute $c>0$.
 
-For the upper, insert (4) twice, square, and split the distance via $y$. Under $k_\tau(y,v)dv$ the exponential of $16a D(v,y)^2/r^2$ costs at most $e^{C N}$ by the Gaussian tail per link from [HK85 §1](heat85.md) for $\tau\le1$ and compactness for $\tau>1$. Indeed $r^2\ge\min(\tau,1)$. The kernel score in (7) has per-link exponential moment with coefficient $2c\tau$ by the Brownian projection of [FP85 §1](force85.md), in unscaled time. For a fixed terminal point the norm of the terminal score equals that of the initial score by radial symmetry. Apply Cauchy–Schwarz and take $a,c$ small enough.
+For the upper, insert (4) twice, square, and split the distance via $y$. Under $k_\tau(y,v)dv$ the exponential of $16a D(v,y)^2/r^2$ costs at most $e^{C N}$ by the Gaussian tail per link from [QL85 §1](lower85.md) for $\tau\le1$ and compactness for $\tau>1$. Indeed $r^2\ge\min(\tau,1)$. The kernel score in (7) has per-link exponential moment with coefficient $2c\tau$ by the Brownian projection of [FP85 §1](force85.md), in unscaled time. For a fixed terminal point the norm of the terminal score equals that of the initial score by radial symmetry. Apply Cauchy–Schwarz and take $a,c$ small enough.
 
 For the lower, the one-link density is bounded below by
 $$

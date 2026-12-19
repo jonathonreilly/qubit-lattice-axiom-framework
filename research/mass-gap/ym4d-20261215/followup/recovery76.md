@@ -20,7 +20,7 @@ $$
  \boxed{\quad I(a_S;Y\mid X,Z)=E D(P_S\Vert Q_S)
       \le \exp(C_{\beta,\alpha} k)\ u_S^\alpha .\quad}              \tag{2}
 $$
-One may use either direction of divergence for the bound and even replace it by either chi-squared divergence. In particular $\alpha$ can approach $1/2$ for **all links of a closed rectangular spatial box** leaving an unused vertex layer in each direction, for the full periodic slice, or when no square meets two selected links. For arbitrary lists it can approach $1/4$. This is an estimate before the first step has been revealed, with the whole starting row in every term. The cost when $k=N$ can be prohibitive.
+One may use either direction of divergence for the bound and even replace it by either chi-squared divergence. In particular $\alpha$ can approach $1/2$ for **all links of a closed rectangular spatial box** leaving an unused vertex layer in each direction, for the full periodic slice, or when no square meets two selected links. For arbitrary lists it can approach $1/3$ by filling in at most $5k$ additional links, as proved in §5. This is an estimate before the first step has been revealed, with the whole starting row in every term. The cost when $k=N$ can be prohibitive.
 
 For a fixed polynomial $H$ of the $k$ transported links, of total degree $m\ge1$, there is less loss. With $0<u_S<1/2$,
 $$
@@ -100,3 +100,28 @@ $$
 using $1+\sum_i n_i(n_i+2)$ for the squared Sobolev weight. Above $D$ the output degree exceeds $D-m$. Its multiplier is bounded by $C_{\beta,k,m} e^{-D}$ by the factorial denominators, with $\|f\|_2$ uniformly bounded at fixed $k,\beta$. Divide by $F$, and include the normalizer difference bounded by $C_{\beta,k}\|H\|_\infty |w|$. Compare the measures as in (4). Take $D=\lceil\log(1/u_S)\rceil$ and average. In the finite polynomial space expand a data-dependent $H$ in a fixed basis and use equivalence of coefficient and supremum norms **before** applying these bounds. This proves (3).
 
 In particular if $j(0)\to0$ at fixed coupling, (2) gives vanishing information for any such lists with $k=o(\log(1/j(0)))$. The [FL64 (1)](flow64.md) bound alone permits $k=o(\log B)$. This is conditional information with exact $X,Z$ and no earlier entries of $a$ revealed. Summing these over a cover would require controlling the added conditioning. A parity bit of independent signs has zero information with every strict sublist and positive information with the whole list. No such replacement, exponential upper for $j(0)$ or physical matching is inferred.
+
+## 5. Better exponents for arbitrary lists and a quantitative remainder
+
+In fact for **every** list take its endpoint vertices and add every spatial link having both ends among these vertices. The enlarged list has size $k'\le 6k$ by the degree bound six and at most $2k$ vertices. A plaquette with three included links would have all its vertices in the set, hence all four links included. Thus $b\le2$ on the enlarged list. Project back by data processing for each divergence in (2), using $u_{S'}\le6u_S$. This gives every fixed $\alpha<1/3$ for the original list with the same form of cost.
+
+Here is a bound with no unspecified dependence on the margin in $\alpha$. For $0<u_S<1$ put $L=\log(1/u_S)$ and $J=k+L/\log(e+L/k)$. In (2) the right hand side can be replaced by
+$$
+                      \exp(C_\beta J)\,u_S^{1/(1+b)}.               \tag{7}
+$$
+Use $b=2$ for arbitrary lists by the preceding enlargement if it improves the exponent. In particular $k=o(L)$ gives $\exp[-(1/3-o(1))L]$ or better on any shape, and $\exp[-(1/2-o(1))L]$ for boxes. These powers concern the full conditional law, without fixing the polynomial degree.
+
+In §3 truncate the exterior exponential expansions of $h$ at **total** multiplicity $M\le m$, calling the result $h_0$. At $r=1/b$ the factorials cancel in the graph norm estimate there. The number of multiplicity vectors is at most $2^{6k+m}$ by counting weak compositions. Hence
+$$
+ \|K^{-1/b}h_0\|_2\le e^{C_\beta(k+m)},\qquad
+ \|h-h_0\|_2\le e^{C_\beta k}\sum_{M>m}(6\beta k)^M/M! .
+$$
+For the second bound sum the original absolute terms in each mixture before applying any inverse. Take $m=\lceil A_\beta J\rceil$ with sufficiently large fixed $A_\beta$. The latter bound is at most $e^{-L}$. Indeed for $m\ge12\beta k$ the series is bounded by twice $(6e\beta k/(m+1))^{m+1}$. With $z=L/k$, the product
+$A_\beta(1+z/\log(e+z))\log(A_\beta(1+z/\log(e+z))/(6e\beta))$
+dominates $z+C_\beta+\log 2$ uniformly by increasing $A_\beta$, using $\log(1+z/\log(e+z))\sim\log z$ at infinity.
+
+Pair $h_0$ with $f$ as in §3 and bound the remaining pairing by $e^{-L}\|f\|_2$. If the latter accounts for at least half the lower bound on $\langle h,f\rangle$ then $\|f\|_2\le e^{C_\beta k-L}$, with the zero case immediate. Otherwise the same interpolation and division give
+$\|f\|_2\le e^{C_\beta J}\|Kf\|_2^{1/(1+b)}$.
+Square, restore the weights and average as in §3. This proves (7). When enlarging, use $k'\le6k$, $\log(1/u_{S'})\le L$ and monotonicity of $x/\log(e+x)$, absorbing fixed factors into $C_\beta$. If $u_{S'}\ge1$ use the uniform density bounds and $u_S\ge1/6$ directly.
+
+Requiring $b=1$ by rectangular completion can be expensive. In a nonwrapping coordinate plane start with the two legs of length $n$ from the same corner of an $n$ by $n$ square. Any enlargement with $b=1$ must contain the other two edges of the first unit square, and iterating in order of the sum of the lower corner coordinates fills the whole grid. This rules out that linear-cost completion argument for exponent $1/2$ on arbitrary lists. It gives no lower bound on the actual prediction error.

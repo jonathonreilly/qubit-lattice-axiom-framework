@@ -3,6 +3,8 @@ lease_until: 2026-12-19T15:19:54Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 84 selection.** [Search and tests](../prior/round84.md). Attack the unweighted tail at endpoint-rate by spatial cut estimates and by testing the full two-arm projection. Keep both real pin weights. A change to the hidden law would test only the argument. In parallel with the degree question, test whether the prediction variance can be controlled on the actual torus without estimating the number of simultaneous supports.
+
 **19 December 2026 UTC, round 83 handoff.** [Results, failed extensions, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources83.md) through cf4f687a91. AR83 and PS83 control the clean force predicted from a heated starting row with all three other pins available. DG83 gives the corresponding weighted sum of clean polynomial projections. TR83 controls a recomputed conditional score as starting links are heated and outgoing links revealed. BN83 rules out a uniform clean inference for arbitrary inputs of the single-color channel. SQ83 shows why that example fails for two identical arms. All 13 named open obligations remain. No independent verification, physical exponential upper, zero residual, unique vacuum or matched nontrivial total construction.
 
 **Next test.** Bound the unweighted high-degree tail in DG83 (3) on the squared Wilson law, or refute the stretched exponential proposed in the handoff there. Keep the information decay question separate. For the residual continue the signed three-row test in TR82.

@@ -1,0 +1,3 @@
+SP84 1024 maps, sum of retained cell variances 311775/16777216
+Haar sign entropy increase and half the prediction risk
+0.0180997560 0.0176885215

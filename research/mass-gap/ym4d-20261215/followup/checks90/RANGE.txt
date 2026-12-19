@@ -1,0 +1,8 @@
+Python 3.12.8 nice 10
+reflected square ratios 64 wrong shared draw 214450/75843
+cell connected including nonempty test 5353096/9765625
+levels 171 distinct 171 bad progression 36
+p=0.5 m=9601 bad-cell upper 4.781e-257 contour plus bad 1.641e-23
+p=0.2 m=60000 bad-cell upper 3.180e-256 contour plus bad 2.026e-23
+p=0.05 m=960000 bad-cell upper 5.089e-255 contour plus bad 2.756e-23
+finite controls passed

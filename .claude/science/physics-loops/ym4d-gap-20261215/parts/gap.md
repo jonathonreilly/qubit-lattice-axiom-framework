@@ -3,6 +3,12 @@ lease_until: 2026-12-19T06:17:03Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 72 handoff.** [Results, failed routes and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources72.md) through ffc32d3cc. One writer, one lead cycle. No large-$\beta$ exponential upper or nontrivial total continuum match. No independent verification. Next test $I(X;Y_i\mid Y_1,\ldots,Y_{i-1})$ in spatial strips of the two displaced ends in BP72 (2), keeping both times of $Y$. Separately test the signed response of sequential blocks and the true shifted pin release beyond the necessary length of RE71.
+
+**Ordinary lattice transfer.** [HC72](../../../../../research/mass-gap/ym4d-20261215/followup/cycles72.md) proves $0\le G_p\le 2G_p-G_{2p}\le Cpn^3(11/10)^{-p/2}$ for $G_p=\log\operatorname{Tr}(T_n/\|T_n\|)^p$, $0\le\beta\le21/50$, all even $n\ge4096$ and even $p\ge64$. The spectral ratio is at most $10/11$, with upper limit at most $(100/107)^2$ as $n$ grows. The exact FL64 pins satisfy $j(0)\le C\beta\sqrt B(11/10)^{-B/8}$ at even $B\ge136$, $p=2B$. [IR72](../../../../../research/mass-gap/ym4d-20261215/followup/response72.md) finds limiting absolute row sum three on typical fields at large $\beta$, and a signed expanding direction for any fixed number of simultaneous updates. This concerns the specified one-site kernels.
+
+**Fixed-cutoff pressure.** [DW72](../../../../../research/mass-gap/ym4d-20261215/followup/wall72.md) puts the paired wall cost per unit area between $s/3$ and $s$ in the stated limits, for residual $s$. [ZP72](../../../../../research/mass-gap/ym4d-20261215/followup/profile72.md) bounds every aligned profile per site by $C_*s\,t^{-\log_2(3/2)}$ at $t\ge1$. [BP72](../../../../../research/mass-gap/ym4d-20261215/followup/bridge72.md) still forces at least $s/3$ per wall area for two disjoint pairs with the outer times displaced by $Nd$, at every fixed $N$ before the small-aspect limit. [DR72](../../../../../research/mass-gap/ym4d-20261215/followup/rays72.md) excludes transport by two independent diagonal streams. [CH72](../../../../../research/mass-gap/ym4d-20261215/followup/channel72.md) excludes a shortcut using only the predictor norm. The residual and the rate are separate open questions.
+
 **19 December 2026 UTC, round 72 selection.** Starting at 03ed6114a with main 8b11ae2bb. Test the finite wall on the same Wilson state by comparing a diagonal reflection with disjoint intervals on a perpendicular plane. A lower bound proportional to its area times the residual would reverse the proposed subarea estimate as a way of evading the residual. Keep the direct pressure and rate tests separate. [Sources and controls](../prior/round72.md). One integration writer.
 
 **19 December 2026 UTC, round 71 handoff.** [Handoff and failed routes](../../../../../research/mass-gap/ym4d-20261215/followup/sources71.md) · [Pin and path tests](../../../../../research/mass-gap/ym4d-20261215/followup/CHECK71.txt) · [Face tests](../../../../../research/mass-gap/ym4d-20261215/followup/FACE71.txt). Results through 0a99f9e01. No positive exponential upper at fixed large coupling or nontrivial total match. Next split each of the two records along the same spatial cut, omitting the overlap. Test whether their shared information is of smaller order than the separating wall as the aspect shrinks. Retain the heat decrease and relative release on lengths growing faster than the new $L$ as separate routes. One writer, one lead cycle complete, checks requested below.
@@ -92,8 +98,18 @@ lease_until: 2026-12-19T06:17:03Z
 
 ## Obligations
 
-- argued: BX71 (1)–(3) given the finite Wilson Gibbs rule and bulk entropy -> pressure-complement, closed-box entropy
-- argued: BX71 (4)–(5) given two-slab (824), (913)–(916) at 06bd3e33e -> pressure-complement, residual allocation
+- argued: DW72 given BX71, MC71 and two-slab (703), (708), (823)–(826) at 6b5b0ef8c -> pressure-complement, finite wall
+- argued: ZP72 given DW72, MC71 and the stated copy inequality -> pressure-complement, aligned profiles
+- argued: BP72 given MC71, DW72 and ZP72 -> pressure-complement, displaced pairs
+- argued: DR72 given the ordinary joining (708), DW72 and ZP72 -> pressure-complement, displaced strips
+- argued: CH72 given the stated finite sign chains -> pressure-complement, operator comparison control
+- argued: HC72 given OD57, CO57, ordinary transfer positivity and FL64 (1) for the pins -> endpoint-rate and pressure-complement, restricted coupling
+- argued: IR72 given the HC72 line families and ordinary Wilson law -> endpoint-rate, single-link obstruction
+
+- argued: BX71-box given the finite Wilson Gibbs rule and bulk entropy -> pressure-complement, closed-box entropy
+  BX71 (1)–(3).
+- argued: BX71-residual given two-slab (824), (913)–(916) at 06bd3e33e -> pressure-complement, residual allocation
+  BX71 (4)–(5).
 - argued: MC71 given BX71 -> pressure-complement, conditional information and limiting aspect profiles
 - argued: BR71 given IM69 and FP69 -> endpoint-rate, projected inner shells
 - argued: UF71 given BR71, SF40, CW40, H37, IM69 and RT70 -> endpoint-rate, two-sided force
@@ -234,6 +250,11 @@ lease_until: 2026-12-19T06:17:03Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check DW72 at 98b648f11 and ZP72 at 082deeff9 for pressure-complement with controls fc9f05818. Test access to the augmented diagonal, the third independent half, each changed joint marginal, finite cuts on the side wall, rounding, the order of limits and the convex dyadic iteration.
+- Check BP72 at e7e699688 and DR72 at 52799cdfa for pressure-complement with the latter's grid and copy controls. Verify the entropy of the complement of the thin strips, right derivative before growing the grid, both exterior gaps, lost central pieces, four conditional draws and the chain of disjoint translates. Check CH72 at ffc32d3cc for the operator comparison, entropy cost and limits of the example.
+- Check HC72 at 3bac22c5d for endpoint-rate and pressure-complement. Test independent marker placement at fixed holonomies, spatial-cycle influence and seam comparison, the temporal score cost, martingale inverse indices, two-reading trace lower and the square root in FL64.
+- Check IR72 at c66d4c208 for endpoint-rate. Verify the exact seven-variable marginal, covariance limit with moving minimizer, gauge choices held fixed during differentiation, parity signs, fraction of good rows and the derivative of the repeated normalized kernels.
 
 - Check BX71 at a52908937 with the negative controls at 12f5d8216 for pressure-complement. Test link multiplicities at intersections, self-adjointness at each intermediate join and the sign of both entropy comparisons. Reconcile the two face counts with (913)–(916) at 06bd3e33e. Check MC71 at 0a99f9e01 for finite conditioning, midpoint spacings and limiting slope.
 - Check BR71 at 7ef0bfba8 and UF71 at 7a3eaefbe for endpoint-rate. Verify the bottom image bound with height, the clamped seam count, inverse letters, the two-path exterior contractions and the absolute constant across the radius transition.

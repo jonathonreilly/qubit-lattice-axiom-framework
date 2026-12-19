@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+19 December 2026 UTC. [Round 97 selection](prior/round97.md). At fixed coupling test how much of the spectrum a single reveal or a small change of precision can miss in RP95, keeping the entire preceding record. Use the two distant rows as a reflection boundary. Reject a late-rate obstruction if its finite-patch cost grows with the period. Continue the signed exterior comparison separately.
+
 19 December 2026 UTC. [Round 96](../../../../research/mass-gap/ym4d-20261215/followup/sources96.md) 4fba40c38. The RP95 forward information per $s^3/d^3$ concentrates at the spatial bond threshold on the joint CB66 window. Two independent masks switch according to the probability of their union. This rules out a uniform small probe estimate on that window. At fixed coupling LO96 charges a surface error for replacing each new link by a box trace list. Keep all earlier observations in the conditioning. Estimate the signed change from the exterior with and without the distant rows as in the handoff. The fixed-coupling residual and physical gap remain open.
 
 19 December 2026 UTC. [Round 96 selection](prior/round96.md). For fixed coupling attack the remaining forward information integral of RP95. Separate what is attainable by cancelling the Wilson crossing from what is possible when only the two distant rows matter. Reject an omission rule depending on an unseen input or an extensive error at fixed precision. Keep the physical rate and matched construction in view.

@@ -1,0 +1,2 @@
+Four-mode alias groups match the direct grid, with both omissions detected
+Backward smearing agrees with common-earlier-row propagation

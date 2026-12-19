@@ -9,6 +9,8 @@ lease_until: 2026-12-19T23:18:00Z
 
 **Signed exterior.** The [comparison on SU(2) rows](../../../../../research/mass-gap/ym4d-20261215/followup/hidden97a.md) has zero limiting local term in the round 96 test even for a sublinear fraction of sites. The signed remainder can carry the whole signal, including a positive constant. A single hidden level can leave the pressure density unchanged. The comparison lacks Wilson spatial locality. Retain the actual local interaction and the full spatial histories when estimating that remainder.
 
+**A sufficient matching test at arbitrary calibration.** [SM97a (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/smear97a.md) transfers an unbounded local vector into the MA63 buffered completion by bounding its raw covariance on one smooth test. A local conditional projection can remove an arbitrarily large contact contribution first. It must be applied separately to whole products. [Exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/smear97a.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/SMEAR97A.txt). Test that bound on proposed renormalized fields before using vacuum simplicity. The required positive rate and physical identification are open.
+
 ## Obligations
 
 - open: matched-edge -> [contract](../GOAL.md). At the intended calibration prove reflected approximation of unbounded generators by matched bounded-raw tests, nontriviality, totality and a positive physical rate on that same space.
@@ -16,6 +18,9 @@ lease_until: 2026-12-19T23:18:00Z
 - argued: SF97a given PH70, MA53, MA63, MF70 and GX71 -> matched-edge, scope of vacuum uniqueness
 - argued: hidden97a for the stated nonlocal comparisons -> noisy-period, limitations of local approximations
 
+- argued: SM97a given MA53 and MA63 on the selected ergodic phases -> matched-edge, sufficient extension of the vacuum test
+
 ## Requests
 
 - Challenge the order of the filter limits, all swap comparisons, and the distinction between a new diagonal completion and a vector in the old space. Audit the comparison's bin re-randomization and the signed cancellation before transferring any inference to Wilson.
+- Test the backward-time multiplier, alias sum, simultaneous cone and contact projection for SM97a.

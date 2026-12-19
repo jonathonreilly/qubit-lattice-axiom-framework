@@ -6,4 +6,8 @@ beta 1.3 U' -0.341444295 K' -0.347963215 Bochner error 9.99e-16 observation erro
   errors from reversed cubic 0.10582599 and omitted normal terms 0.27541809
 beta 2 U' -0.424370307 K' -0.354141053 Bochner error 5.55e-16 observation error 4.44e-10
   errors from reversed cubic 0.19427191 and omitted normal terms 0.22124819
+d 3 prefix 1 ratios to excited traces 6.0001717 1.9995712 0.47855919
+d 6 prefix 3 ratios to excited traces 6 2 0.49998571
+outer coupling 0 shell integral -9.37849798e-18 full excess 0.162476976
+outer coupling 1 shell integral 0.052773838 full excess 0.20735506
 Finite checks passed

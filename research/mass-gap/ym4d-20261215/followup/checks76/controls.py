@@ -1,4 +1,4 @@
-"""Short deterministic checks of RC76 and SD76. No stochastic input."""
+"""Short deterministic checks of RC76, SD76, RT76 and AN76. No stochastic input."""
 import math
 import os
 import resource
@@ -120,6 +120,99 @@ def response(beta, bias, field, channel):
     assert min(abs(wrong_sign), abs(radial)) > 1e-5
 
 
+def transfer(d, lag, rho=0.21):
+    # One sphere, one nonconstant mode f=2*x_1. The normalized kernel
+    # 1+rho*f(x)f(y) is positive for 4*rho < 1. Integrate the pin laws.
+    grid = [(2*z, w) for _, z, w in haar(16)]
+    mode = rho**d
+    trace = 1+mode**4
+    j = loss = total = 0.0
+    for x, wx in grid:
+        for z, wz in grid:
+            pair = 1+mode**2*x*z
+            q = wx*wz*pair**2/trace
+            norm = sqrt((1+mode**2*x*x)*(1+mode**2*z*z))
+            loss += q * (-2*math.log(pair/norm))
+            for y, wy in grid:
+                xy = 1+mode*x*y
+                xz = 1+mode*x*z
+                w = wx*wy*wz*xy*xz*(1+mode**2*y*z)/trace
+                j += w*(4-x*x)*(mode*y/xy-mode*z/xz)**2
+                total += w
+    assert abs(total-1) < 1e-12
+    info = mass = 0.0
+    for x, wx in grid:
+        for z, wz in grid:
+            end = 1+mode**2*x*z
+            for v, wv in grid:
+                a = 1+rho**lag*x*v
+                for y, wy in grid:
+                    b = 1+rho**(d-lag)*v*y
+                    c = 1+mode*y*z
+                    w = wx*wz*wv*wy*end*a*b*c/trace
+                    # Ratio to product marginals at the given endpoints.
+                    denom = (1+mode*x*y)*(1+rho**(2*d-lag)*v*z)
+                    info += w*math.log(b*end/denom)
+                    mass += w
+    assert abs(mass-1) < 1e-12
+    assert 0 < loss <= 2*math.log1p(mode**2)
+    ratios = (j/mode**2, loss/mode**2, info/rho**(2*(d-lag)))
+    print(f"d {d} prefix {lag} ratios to excited traces "
+          + " ".join(f"{v:.8g}" for v in ratios))
+    if d >= 6:
+        assert max(abs(v-ref) for v, ref in zip(ratios, (6, 2, .5))) < .001
+
+
+def erasures():
+    # Mask bits on three readings: one inner and two outer. Word bit 0 is W.
+    # Both a strictly local pair and a nonlocal parity term are present.
+    def experiment(cross):
+        weights = []
+        for word in range(16):
+            w, x, y, z = [1-2*((word >> i) & 1) for i in range(4)]
+            weights.append(exp(.76*w*x + cross*(.42*w*y*z-.19*x*y+.15*w*z)))
+        norm = fsum(weights)
+
+        def entropy(mask):
+            table = {}
+            for word, value in enumerate(weights):
+                key = word & mask
+                table[key] = table.get(key, 0.0) + value/norm
+            return -fsum(p*math.log(p) for p in table.values())
+
+        cond = {m: entropy(m | 1)-entropy(m) for m in range(0, 16, 2)}
+        q, cut = .73, .16
+
+        def mean(v, omit=0):
+            ans = 0.0
+            for mask in cond:
+                if mask & omit:
+                    continue
+                prob = 1.0
+                for bit in (2, 4, 8):
+                    if bit != omit:
+                        missing = q if bit == 2 else v
+                        prob *= 1-missing if mask & bit else missing
+                reading = cond[mask]
+                if omit:
+                    reading -= cond[mask | omit]
+                ans += prob*reading
+            return ans
+
+        # Only two outer bits, so the omitted-bit polynomials are affine.
+        mid = (q+cut)/2
+        integral = (q-cut)*(mean(mid, 4)+mean(mid, 8))
+        delta = mean(q)-mean(cut)
+        assert abs(delta-integral) < 1e-13
+        assert mean(q)-cond[14] > .1
+        print(f"outer coupling {cross} shell integral {integral:.9g}"
+              f" full excess {mean(q)-cond[14]:.9g}")
+        return integral
+
+    assert abs(experiment(0)) < 1e-13
+    assert experiment(1) > .01
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("enable assertions")
@@ -131,6 +224,10 @@ if __name__ == "__main__":
     for case in [(1.3, -0.21, 0.47, 0.72), (2.0, 0.34, -0.68, 0.86)]:
         response(*case)
         limits()
+    transfer(3, 1)
+    transfer(6, 3)
+    erasures()
+    limits()
     print("Finite checks passed")
     print("nice", os.getpriority(os.PRIO_PROCESS, 0), "max RSS in OS units",
           resource.getrusage(resource.RUSAGE_SELF).ru_maxrss, file=sys.stderr)

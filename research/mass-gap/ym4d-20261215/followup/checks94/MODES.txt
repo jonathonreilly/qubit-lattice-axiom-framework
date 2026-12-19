@@ -1,0 +1,8 @@
+noncommuting circles 9 nonempty minors 135
+within 1e-9, largest omitted determinant price 3.641601
+768 radial nodes F(0), J(0), M(0), limit of t F(t)
+0.0867445699 0.1542125688 0.0894813671 0.0234375000
+F(.7), J(.7), M(.7) 0.0202669851 0.0371998865 0.0099031548
+1536 radial nodes F(0), J(0), M(0), limit of t F(t)
+0.0867445699 0.1542125688 0.0894813671 0.0234375000
+F(.7), J(.7), M(.7) 0.0202669851 0.0371998865 0.0099031548

@@ -1,0 +1,4 @@
+rings 8 signed displays 72 pressure displays 40
+all identities within 1e-11, cut and variation bounds passed
+maximum discrepancies under omitted return, one cost, sign, normalization
+0.001206362 0.03190094 0.1276038 1.566768

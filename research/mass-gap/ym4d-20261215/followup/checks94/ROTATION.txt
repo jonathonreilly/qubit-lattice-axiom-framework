@@ -1,0 +1,4 @@
+four-sheet cover and cochain residual within 2e-14
+ordered derivative within 2e-9, reversed wrap error 5.212531
+Jacobian within 1e-8, ignoring sine factors costs 0.080079
+sign averaged energy ratio at scales 300 and 600 4.000106

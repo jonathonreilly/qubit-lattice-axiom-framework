@@ -1,0 +1,10 @@
+Nice level 10
+PC84 zero moments 44, first cubic 9/256
+force = twice variance drop 729/73600, leaked constant 9/32
+TL84 unlabelled difference, square, labelled difference, square
+0.1389185762 0.1389185762 0.0000000000 0.1503963529
+AP84 sup errors at iterations 1 to 3
+0.0886712329 0.0196091011 0.0067555593
+DP84 entropy drop, score integral, frequency transfer
+0.0365799917 0.0365799917 0.2500000000
+Both grids and negative controls passed

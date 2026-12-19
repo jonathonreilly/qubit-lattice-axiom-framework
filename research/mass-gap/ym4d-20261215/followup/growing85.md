@@ -15,7 +15,7 @@ $$
                                       &&\text{in }L^1(0,\infty).
  \end{aligned}}                                                    \tag{1}
 $$
-In particular $\Phi(0)=\pi^2/64$ and $\Phi(\infty)=0$. The limiting profile is strict between the two at every finite positive $t$. A window $o(d/\beta)$ captures a vanishing fraction of the signed pressure. A window whose length divided by $d/\beta$ tends to infinity captures asymptotically all of it. These assertions concern the positive integral in CI62. They do not extend the pressure law to the required large physical periods at each fixed coupling.
+In particular $\Phi(0)=\pi^2/64$ and $\Phi(\infty)=0$. The limiting profile is strict between the two at every finite positive $t$. A window $o(d/\beta)$ captures a vanishing fraction of the signed pressure. A window starting at zero whose length divided by $d/\beta$ tends to infinity captures asymptotically all of it. These assertions concern the positive integral in CI62. They do not extend the pressure law to the required large physical periods at each fixed coupling.
 
 ## 1. Parameters and uniform comparisons
 
@@ -46,7 +46,7 @@ $$
 
 ## 2. The divergence at $td/\beta$
 
-For the lower, use QL85's test on the annulus with normalized vectors and clipping at $\pm C n_i$. In the good-box upper integral use $\nu=1/16$, so the allowed scaled chords are $m^{64}$. The bad suppression exponent is at least $c_t m^{127}$ against a log normalization cost $O(d V_i\log\beta)=O(m^{49}\log m)$. On the good set QL85's action and test expansion error per box is at most $C d V_i l^4\beta^{3\nu-1/2}=o(1)$, by the same four-factor and tree-path bounds. The heat density estimate now has relative error $O_t((d+\beta^{2\nu})/\beta)$ per link by the radial formula. The determinant weights for untested modes are at most one. The costs of rotation nets and box choices are $O(\log\beta)$ per box, hence $o(n)$ in total.
+For the lower, use QL85's test on the annulus with normalized vectors and clipping at $\pm C n_i$. In the good-box upper integral use $\nu=1/16$, so the allowed scaled chords are $m^{64}$. The bad suppression exponent is at least $c_t m^{127}$ against a log normalization cost $O(d V_i\log\beta)=O(m^{49}\log m)$. On the good set QL85's action and test expansion error per box is at most $C d V_i l^5\beta^{3\nu-1/2}=O(m^{-191})$, by the same four-factor and tree-path bounds. The heat density estimate now has relative error $O_t((d+\beta^{2\nu})/\beta)$ per link by the radial formula. The determinant weights for untested modes are at most one. The costs of rotation nets and box choices are $O(\log\beta)$ per box, hence $o(n)$ in total.
 
 The expected test under the long law now uses (2), with empirical log densities divided by $n_i$ instead of $V_i$. Their variances on the Gaussian copies after this division are $O(1/n_i)$ at fixed rotations. All spectral bounds in the maximum argument of QL85 §3 are uniform on the rescaled annulus. Thus the lower limit of $L(td/\beta)/n$ dominates the portion $\Phi_{[\delta,M]}(t)$ of the radial integral. Indeed after $p\mapsto dp$ the mesh tends to zero and $d\omega(p)\to|dp|$ on compact scaled sets. The planes with a zero index have vanishing scaled weight. This gives the factor $6/(2\pi^2)$.
 

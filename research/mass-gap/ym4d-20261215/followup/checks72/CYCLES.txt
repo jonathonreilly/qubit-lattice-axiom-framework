@@ -1,0 +1,5 @@
+signed rows 128 max 0.9998965514 unsigned 1.0621931113
+score and cycle constants below 946.0934 2180.5146 2000 rejected
+cycle row upper rounded scale 2.88302e-21
+seam distance and every binary marker position passed
+finite cycle controls passed

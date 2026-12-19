@@ -1,0 +1,20 @@
+Python 3.12.8 nice 10
+heterogeneous q=0.01 cost/q 0.260635138 pair sum 0.259873885
+heterogeneous q=0.001 cost/q 0.259950568 pair sum 0.259873885
+heterogeneous q=0.0001 cost/q 0.259881559 pair sum 0.259873885
+label q=0.06 loss slope 0.144731549 gain sum 0.144731549
+label q=0.53 loss slope 0.167177926 gain sum 0.167177926
+label q=0.91 loss slope 0.123153087 gain sum 0.123153087
+group dual, marked, final 0.218096053 0.247614970 0.110331186
+chance of splitting a pair, missed by group-only thinning 0.424761477
+heat 36 degree 1 returned 0.141107354 vs 0.141108851 remaining 0.141108352 vs 0.141108851 omitted tangent subtraction 0.063904309
+heat 36 degree 2 returned 0.059862273 vs 0.059863544 remaining 0.159634691 vs 0.159636118 omitted tangent subtraction 0.024642275
+edge 36 beta=0.2 mixed MI 0.000018800 Pinsker 0.000013430 isolated face KL 0.004987535 gauge lower 0.001245847
+edge 36 beta=1 mixed MI 0.005800519 Pinsker 0.004201493 isolated face KL 0.117694531 gauge lower 0.028846512
+edge 36 beta=4 mixed MI 0.284888479 Pinsker 0.206562227 isolated face KL 1.047098651 gauge lower 0.216513103
+heat 64 degree 1 returned 0.141107354 vs 0.141108851 remaining 0.141108352 vs 0.141108851 omitted tangent subtraction 0.063904309
+heat 64 degree 2 returned 0.059862273 vs 0.059863544 remaining 0.159634691 vs 0.159636118 omitted tangent subtraction 0.024642275
+edge 64 beta=0.2 mixed MI 0.000018800 Pinsker 0.000013429 isolated face KL 0.004987535 gauge lower 0.001245847
+edge 64 beta=1 mixed MI 0.005800519 Pinsker 0.004202600 isolated face KL 0.117694531 gauge lower 0.028846512
+edge 64 beta=4 mixed MI 0.284888479 Pinsker 0.206961204 isolated face KL 1.047098651 gauge lower 0.216513103
+finite controls passed

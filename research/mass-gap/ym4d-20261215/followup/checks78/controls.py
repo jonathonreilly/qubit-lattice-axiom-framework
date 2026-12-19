@@ -231,8 +231,75 @@ def cycles():
     print(f"CY78 rectangle label full information {full:.9f}, logarithmic slope 5")
 
 
+def scattered():
+    from fractions import Fraction
+
+    # Exponents from the width comparison, averaging and smaller-component step.
+    a = Fraction(1, 64)
+    u = Fraction(1, 56)
+    assert Fraction(3, 8)/8 > Fraction(1, 24)
+    assert min(Fraction(1, 24)-2*u, u-a) > Fraction(1, 512)
+    for k in range(2, 257):
+        for h in range(1, 1+k//2):
+            assert a/h**6 >= Fraction(1, k**6)
+    assert a/2**6 < Fraction(1, 3**6)
+
+    # Test the local square condition for disjoint rectangles and show
+    # why taking the raw union of requested edges can be invalid.
+    boxes = [set(product(range(2), range(4), range(3))),
+             set(product(range(40, 43), range(2), range(-2, 1)))]
+    dirs = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+
+    def add(x, y):
+        return tuple(xi+yi for xi, yi in zip(x, y))
+
+    counts = Counter()
+    for x in product(range(-1, 44), range(-1, 5), range(-3, 4)):
+        for i, j in combinations(dirs, 2):
+            vertices = (x, add(x, i), add(add(x, i), j), add(x, j))
+            n = sum(any(vertices[q] in box and vertices[q-1] in box for box in boxes)
+                    for q in range(4))
+            counts[n] += 1
+    assert set(counts) == {0, 1, 4}
+    star = {(0, 0), (1, 0), (0, 1)}
+    square = ((0, 0), (1, 0), (1, 1), (0, 1))
+    assert sum(square[i] in star and square[i-1] in star for i in range(4)) == 2
+    print(f"SC78 exact exponents, rectangle square counts {sorted(counts.items())}")
+
+
+def adaptive():
+    # The far record carries a random index and a noisy copy at that index.
+    # Decisions on the near side use only the first answer.
+    n = 8
+    rows = []
+    for x in product(range(2), repeat=n):
+        for i, sign in product(range(n), range(2)):
+            prob = (.9 if sign == x[i] else .1)/(n*2**n)
+            rows.append((x+(i, sign), prob))
+    answers = defaultdict(float)
+    fixed = defaultdict(float)
+    far = (n, n+1)
+    for row, mass in rows:
+        v = tuple(row[i] for i in far)
+        answers[row[0], row[1+row[0]], v] += mass
+        for second in (1, 2):
+            fixed[second, row[0], row[second], v] += mass
+    assert len(answers) == 4*2*n
+    for (x, y, v), mass in answers.items():
+        close(mass, fixed[1+x, x, y, v])
+    fixed_gain = info(rows, (0,), far)
+    selected = [((row[row[n]], row[n], row[n+1]), mass) for row, mass in rows]
+    informed = info(selected, (0,), (1, 2))
+    close(informed, n*fixed_gain)
+    assert fixed_gain > 0
+    print(f"TH78 transcript cells {len(answers)}, fixed information {fixed_gain:.9f}, "
+          f"opposite index allowed {informed:.9f}")
+
+
 if __name__ == "__main__":
     priority()
     kernels()
     costs()
     cycles()
+    scattered()
+    adaptive()

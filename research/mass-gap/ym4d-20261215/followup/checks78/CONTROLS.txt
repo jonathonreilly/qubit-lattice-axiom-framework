@@ -9,3 +9,5 @@ QJ78 conditioning on every other patch overcharges parity by factor 3
 QJ78 missing-site information 0.074366938, upper 0.195228598
 ER78/CY78 pruned cycles [(0, 313), (4, 9), (6, 3)]
 CY78 rectangle label full information 0.130812036, logarithmic slope 5
+SC78 exact exponents, rectangle square counts [(0, 5501), (1, 120), (4, 49)]
+TH78 transcript cells 64, fixed information 0.046008026, opposite index allowed 0.368064207

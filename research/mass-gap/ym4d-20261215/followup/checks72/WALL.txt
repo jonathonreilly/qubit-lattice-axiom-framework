@@ -1,0 +1,6 @@
+third copy f 0.130812036 c 0.031583942 reduced budget and missing CD rejected
+SU(2) diagonal Gaussian 4096 loops 384 wrong-order mismatches
+wall count 4 total 0.523248144 reversed sign and extra wall rejected
+4x4 spin law 2289050845184 three marginals exact wrong pairing rejected ZY slack 0.468637373
+reflected positions 798 coplanar and disjoint
+finite controls passed

@@ -90,4 +90,39 @@ Indeed (3) loses at most $C\beta 2^{-\lfloor B/16\rfloor}$ per link. Relative to
 
 The exponential upper proved here concerns the observation loss. The main terms of (2)–(4) still require upper bounds on the actual recorded information. The alphabet grows with $\beta$. Neither the group of physical observables nor a continuum calibration has been identified by the observation comparison.
 
+## 5. The conditional information is summable over dyadic scales
+
+There is an unconditional upper bound in terms of **decreases** of log heat. In particular, at every positive coupling with $w=\lfloor d/8\rfloor$ and $t$ as in (3),
+$$
+ \begin{split}
+ C_d&=I(O_t;O_d\mid O_{3d}),\\
+ \sum_{k\ge4}\frac{C_{2^k}}{N}&\le C[1+\log(1+\beta)] .
+ \end{split}                                                     \tag{6}
+$$
+The spatial side stays fixed throughout the sum, with an absolute constant independent of that side. One may take pointwise subsequential limits of these terms before summing, by the bound on each finite partial sum. At fixed $\beta$ also $C_d/N\to0$ along every sequence with $d\to\infty$ and $d/s\to0$, on the usual thermodynamic pressure input (345). This result allows a positive residual.
+
+Indeed set $a=t+w$, $b=d-w$, $c=3d$, $n=4d$, and let $g_i$ be the three cyclic gaps between $a,b,c$. Put $R_i$ for the exact rows there. Their joint density is the cyclic product of three kernels $P^{g_i}$ divided by $e^{G_n}$. Each kernel is at most the geometric mean of its diagonal values. At a vertex the resulting two square roots integrate to at most $\exp[(G_{g_{i-1}}+G_{g_i})/2]$ by Cauchy–Schwarz. Thus the divergence to the product of the normalized vertex densities is at most $\sum_i G_{g_i}-G_n$. The total correlation, divergence to the product of the actual marginals, is no larger.
+
+Each pair of rows at separation $h$ has information at least $G_n$ by (343). Indeed the density is $P^h(x,y)P^{n-h}(x,y)/e^{G_n}$. Use Cauchy–Schwarz in the affinity bound of §3 with these two kernels instead of two identical ones. Subtract the two pair informations involving $R_3$ from the total correlation. This proves
+$$
+       C_d\le E+ I(R_1;R_2\mid R_3)
+                   \le E+\sum_i (G_{g_i}-G_n)
+                   \le E+3(G_{\lfloor d/4\rfloor}-G_{4d}).       \tag{7}
+$$
+The first inequality is (3). All gaps are at least $d/4$. This uses (343) for pairs and a direct three-row calculation. Compare [SP68 §1](spectrum68.md) for the separate first-step estimate using PA66.
+
+On powers of two each heat decrement occurs at most four times after expanding in successive dyadic differences. Thus the sum of the heat terms is at most $12 G_4$. The raw $G_4/N$ is at most $C[1+\log(1+\beta)]$. Indeed with each plaquette weight shifted to maximum one, the unnormalized trace at period four is at most one. The top eigenvalue is at least $\exp\{-CN[1+\log(1+\beta)]\}$ by testing the constant and restricting all links of one step to balls of radius $1/(1+\beta)$ about identity. Each plaquette costs a bounded exponent there by the product distance bound, and there are $O(N)$ links with ball probability at least $c(1+\beta)^{-3}$. The shift cancels on normalizing.
+
+For the error term, in fact **all** uses of (1)–(3) allow the alternative
+$$
+        E'= C N[1+\log(1+\beta)+w]\, 2^{-w}.                    \tag{8}
+$$
+In the information chain of §2, remove the tested link's own report from the conditioning for that term alone. This increases the term in the weak sense because the report is obtained from that link by an independent channel. Explicitly the difference is the information of the report with $F$ given the remaining conditioning. Treat the link as missing in both samples. The path estimate of §2 changes by at most a factor of $40^2$, since at most one of the odd plaquettes contains the tested link. Thus the two posterior densities for the link have mean total variation at most $C2^{-w}$. Now they are relative to **unrestricted Haar**, with upper bound $M=C(1+\beta)^3$ by integrating the full one-link weight on a ball of radius $1/(1+\beta)$ about its maximizer. The six plaquettes cost at most a bounded exponent there. Mixtures preserve the bound since no own report remains.
+
+For any two such densities at variation $u$, their entropy difference in absolute value is at most $u\log(M/u)+H_2(u)$, with $H_2$ binary entropy in nats. Split off the common minimum of mass $1-u$. The two remaining normalized densities have entropies between $-\log(M/u)$ and zero. Mixing in the common component changes the weighted entropy by between zero and $H_2(u)$, by adjoining the mixing bit. The endpoints follow by continuity or directly. Average the difference of the conditional entropies and use concavity of this bound in $u$. For large $w$ the bound is increasing up to the mean upper bound, and bounded $w$ are covered by the individual entropy bounds. This proves (8), including for arbitrary shapes of the partition cells. In (4) the term $C\beta 2^{-w}$ can therefore also be replaced by $C[1+\log(1+\beta)+w]2^{-w}$.
+
+Summing (8) on the dyadic widths proves (6). For $d\to\infty$ with $d/s\to0$, divide (7) by $N$. The finite spatial correction of (345) is $O_\beta(d/s)$ by cutting and rejoining periodic spatial faces at fixed bare coupling. The two infinite-volume pressures $a(\lfloor d/4\rfloor)$ and $a(4d)$ have the same limit, so their difference vanishes. No rate of approach for that difference has been shown. In contrast the unconditional opposite-strip information in (2) divided by $s^3$ converges to $a_\infty$ in that order.
+
+The bound (6) does not imply exponential decay. Even a summable sequence on these scales can decay as a power of $d$.
+
 [trace]: https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/6fb75b7de63015f03d20abf38f9ea84b0e1c0829/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md#thermal-density

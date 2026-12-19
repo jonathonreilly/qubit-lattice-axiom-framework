@@ -1,0 +1,10 @@
+FG78/AX78 squared shift 0.01, radial chi-square 0.0000166668, unaveraged 0.0100501671
+FG78/AX78 squared shift 0.04, radial chi-square 0.0002666880, unaveraged 0.0408107742
+FG78/AX78 squared shift 0.2, radial chi-square 0.0066800127, unaveraged 0.2214027582
+FG78/AX78 squared shift 0.6, radial chi-square 0.0610893036, unaveraged 0.8221188004
+ME78 nine inverse and entropy tests, largest rate error 7.55e-15
+TP78 100 twist products, largest relative error 1.59e-13
+TP78 (4, 4, 4, 4) direct 80-dimensional tree minor, exact equality with two vertex factors
+TP78 (4, 4, 4, 2) direct 72-dimensional tree minor, exact equality with two vertex factors
+ME78/TP78 decay 2, radial integral 0.04112335167, absolute error 4.04e-13
+ME78/TP78 decay 1, radial integral 0.65797362674, absolute error 8.06e-13

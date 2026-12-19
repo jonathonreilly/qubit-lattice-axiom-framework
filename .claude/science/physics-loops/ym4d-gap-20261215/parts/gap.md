@@ -3,6 +3,10 @@ lease_until: 2026-12-19T19:21:43Z
 
 ## State of attack
 
+**19 December 2026 UTC, round 89 handoff.** [Working arguments, controls and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources89.md) b9cbe0325d. On the ordinary OP86 circle, fix $\beta>0$, write $l(x)=\log(\mathrm e+x)$. For some $\alpha_\beta>0$ uniform in both sizes, IT89 gives $f(0)=j(0)\le C_\beta d^{-1/2}l(d)^{-\alpha_\beta/2}$ and $f(t)-f(0)\le C_\beta t(l(d)^{-\alpha_\beta}+l(1/t)^{-\alpha_\beta})$ for $0<t\le1$. The clean covariance spatial square tail has the same logarithmic power. GS89 and HS89 give the leading Gaussian and heat coefficients. WC89 improves the weak channel estimate near zero. SY89 controls the actual middle label on a shrinking time interval. All 13 named issues remain open. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
+
+**Next test.** With the actual arcs $A,C$, both displays $O_t$ and the middle rows $Y,W$, estimate $I(A;C\mid O_t)-I(A;C\mid O_t,Y,W)$ at fixed positive $t$ with spatial volume first. The handoff compares this to $n\int_0^t f$ to within $4(G_{2d}-G_{4d})$. The leading local response cancels for the short times of HS89. Its expansion cannot be restarted from conditionally independent arcs at the noisy pins. Recheck the conditional order in GS89 (5)–(7), the lower block sum of HS89 and the temporal term in IT89 (4). Even a zero residual would leave the rate in OP86 (4) and the continuum work.
+
 **19 December 2026 UTC, round 89 selection.** [Search and tests](../prior/round89.md). Compare precision and heat derivatives on one Wilson posterior in noisy-period. Test separately what spatial locality buys for the two arcs. Retain all remote labels and the spatial-first order.
 
 **19 December 2026 UTC, round 88 handoff.** [Working proofs, controls and failures](../../../../../research/mass-gap/ym4d-20261215/followup/sources88.md) 1baed5ba19. On the ordinary OP86 Wilson circle at fixed $\beta>0$, with $\Lambda(r)=\log\log(e^e+r)$, CT88 and JP88 give $f(0)=j(0)\le C_\beta/\sqrt{d\Lambda(d)}$ and $f(h)-f(0)\le C_\beta h(1/\Lambda(d)+1/\sqrt{\Lambda(1/h)})$ for $0<h\le1$. The clean covariance has a uniform spatial square tail and its directional price in VA67 vanishes with the squared prediction. JP88 (1)–(2) control both ends together, even for bounded periods. Separately, under the stated two-slab inputs, GP88 and TZ88 give $T(t)=o(1)$ and $s_{\rm res}-r(t)=o(t^2)$ on the entire infinite plane, space first. All 13 named open issues remain. No independent verification, zero residual, physical exponential upper, unique vacuum or matched nontrivial total construction.
@@ -217,6 +221,12 @@ lease_until: 2026-12-19T19:21:43Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SY89 given IT89, HS89, UC86 and RC76 -> noisy-period, same-label squares averaged in heat or precision
+- argued: WC89 given IT89, WP88 and GP88 -> noisy-period, cancellation of the moving observation with either set of labels
+- argued: IT89 given GS89, HS89, CT88, JP88, BX88 and FL64 -> endpoint-rate and noisy-period, iteration to a power of a logarithm
+- argued: HS89 given GS89 block notation, TZ88, JP88, QR88 and RC76 -> noisy-period, leading information of the two arcs and squared error under heat
+- argued: GS89 given JP88, BX88, GP88, RC76 and CT88 -> endpoint-rate and noisy-period, leading response to a weak Gaussian reading
 
 - argued: WP88 given JP88, GP88 and OP86 -> noisy-period, weak observation on each fixed interval and a positive cost for either separate error
 - argued: JP88 given CT88, QR88, RF84 and BX88 -> noisy-period and endpoint-rate, both clean ends and the integrated posterior covariance square
@@ -518,6 +528,10 @@ lease_until: 2026-12-19T19:21:43Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IT89 at eab00139a0 and the final information comparison at b9cbe0325d. Rebuild the rectangular entropy identity, counts on the time circle, nested rims, simultaneous choice of precisions and the dependence of (9) on the group length. Verify the new endpoint duration. Controls 39b26d075a.
+- Check GS89 at d3f9be0685 and HS89 at f88c71c6a6. Test the tilted Gaussian reference, omitted reading, covariance order within blocks, paired pin rotations, block entropy lower and rejoined expectation under the moved tilt. Controls 39b26d075a.
+- Check WC89 at 041eafd467 and SY89 at 99160f563a. Verify the movement term and the order of projection in (3) of WC89, the one-end derivative and the same middle label inside each square in SY89. Controls cae660c3ed and 39b26d075a.
 
 - Check WP88 at f62b9b739c for noisy-period. Verify both entropy derivatives, the added channel contribution, the uniform order of the precision and heat integrals, and the single-vertex lower bound with both displays. Controls 43e616f4d9.
 - Check JP88 at ba06424444 and CT88 at f5eea75631 for endpoint-rate and noisy-period. Verify the short terminal, common precision record at two ends, regression with singular covariance, the one-step entropy price with the same actual middle label, and the covariance correction in the label derivative. Controls 43e616f4d9.

@@ -1,0 +1,5 @@
+9 rings   max identity error 4.558e-16
+shared masks change information by up to 0.000573778
+wrong shift second singular value up to 0.0472014
+10 Gaussian comparisons   grid change 1.11e-16   min slack 8.195e-05
+PASS

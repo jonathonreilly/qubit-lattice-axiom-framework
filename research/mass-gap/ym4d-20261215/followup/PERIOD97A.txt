@@ -1,0 +1,6 @@
+Exact change of two incident steps: 8 identities, 4 one-step failures
+Two-state spectra and both period lists: 48 cases
+Removing either summand fails on a positive two-state transfer
+Unshifted cost upper / heat = 0.015385
+Interlaced contribution / heat = 0.507692
+Harmonic mean and variance: 3 deterministic series checks

@@ -969,3 +969,5 @@ lease_until: 2026-12-20T12:19:30Z
 - 20 December 2026 UTC, [slow sectors](gap--slow-sectors.md). Test [BG107 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/bulk107.md) inside the two-endpoint physical comparison. Price the union of choices using the interior before estimating the response on the remaining smooth fields. Arbitrary endpoints alone do not cover an interior-adaptive scan.
 
 - 20 December 2026 UTC, [slow sectors](gap--slow-sectors.md). Use [PR107 (10)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/period107x.md) on shifted pairs of sections. Prove loss of prediction in the retained relative matrices themselves when changing placement. Fixed-path loss does not control a new choice after seeing the data.
+
+- 20 December 2026 UTC, [slow sectors](gap--slow-sectors.md). For joint-heat and matched-edge bound the two Gram forms of [DS107x (2),(5)](../../../../../research/mass-gap/ym4d-20261215/followup/openai107x.md) across a division of the triangular faces. Keep the three winding seeds and the earlier recorded faces together. A count of labels does not control their second singular value.

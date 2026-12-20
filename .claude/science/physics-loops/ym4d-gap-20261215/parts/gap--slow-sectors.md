@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [DS107x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/openai107x.md) uses summed refinement depths and triangular spatial plaquettes. The positive one-step comparison uses exponentially many labels in microscopic volume plus log coupling and no vacuum samples. The additive errors in the centered norm and log heat can be exponentially small at the physical periods without TP104.
+
+**Next proof step.** Use the two Gram forms to seek a physical upper on the second singular value. Do not infer a rate from the size of the finite matrices. The slow bit still evades a density bound.
+
 **20 December 2026 UTC.** [PR107 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/period107x.md) gives a one-step norm bound for Haar-centered pair readings with the same rotation used twice and all relative matrices retained. The two-copy Fisher estimate divides by the common relative density. For actual conditional centering the sufficient length increases when the whole relative record is retained.
 
 **Next proof step.** Test what the relative matrices themselves predict after a second spatial placement changes their underlying links. The result controls incremental information supplied by two products and can miss a bit in the retained record. Test all centered directions and conditional sampling costs.

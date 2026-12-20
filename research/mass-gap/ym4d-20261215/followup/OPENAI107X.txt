@@ -1,0 +1,8 @@
+(4,) tree and triangular faces (3, 0)
+(5, 4) tree and triangular faces (19, 19)
+(4, 5, 6) tree and triangular faces (119, 238)
+(2, 4, 4, 4) tree and triangular faces (127, 381)
+(4, 5, 4, 2) tree and triangular faces (159, 477)
+one-link labels 20 four Gram trace identities
+unit return before/after waiting 0.367879 1.000000
+finite checks passed

@@ -1,0 +1,5 @@
+Rational margins verified, exploration upper 1.162582995, log input 0.376278000
+Finite curl multipliers at 12, 16, 24 agree within 1e-12
+65536 lifted supports, 256 exact masks, direct inversion agrees with folding
+Exact trace ratios, 8192 word/mask cases. Positive base, independent sums zero, 16/16 coupled sums nonzero
+Hidden bit factor at most 2, massless mode counts exceed 4L on three control sizes

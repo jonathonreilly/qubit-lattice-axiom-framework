@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, adverse Wilson calibration.** [WC104 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wick104.md) obtains the separated Wick moments of the unsmeared centered cell $m^4F_x$ for $m\to\infty$, $m=o(\beta^{1/12})$ on XC70's inputs. The limiting return is $9/(\pi^4 t^8)$. On the indicated phases the ordered completion is nontrivial with simple vacuum and zero lower edge on its complement. The note includes a finite replay. This is a short scaling already excluded for a massive construction.
+
+**Next proof step for [gap](gap.md).** Test the $m^6/\sqrt\beta$ error of the twice-differentiated insertion with the two Green centers kept separate, and the fourth derivative in WC104 (7). Do not identify the ordered scalar completion with the full physical theory or extrapolate this power law to its intended running.
+
 **20 December 2026 UTC, every side.** [OS104](../../../../../research/mass-gap/ym4d-20261215/followup/offset104.md) uses independent uniform spatial placements at the two ends, with all leftover links paid for. It removes the divisibility assumption of OF104 and bounds the chance of retaining a specified link in every copy on a common history. Near-invariant cuts would agree with relative error at most $a\phi$ over $a$ readings. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/offset104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OFFSET104.txt).
 
 **Next proof step for [gap](gap.md).** Bound the normalized disagreement of arbitrary rare cuts using the conditional law of overlapping spatial regions in OS104 (4). Agreement can persist with disjoint coordinates for a repeated bit. Restore the bill for other copies if applying (3), since its external tests exclude the strip.
@@ -283,6 +287,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), independently check XC70 at the required moments, the common frame derivative recursion in WC104 and the phase hypotheses of the ordered limit.
 
 - For [gap](gap.md), check TP104's moving spectral function, the $s^{-2}$ momentum cell error, and the first and second path lengths in (P3).
 

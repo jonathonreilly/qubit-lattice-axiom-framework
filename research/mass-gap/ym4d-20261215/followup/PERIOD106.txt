@@ -1,0 +1,4 @@
+Adjoint Laplacian: 343 triples. Casimir dimensions 2..100.
+History-dependent reverse comparison: 128 outputs, rare mass 1/97
+Paid independent repetitions: 1, 4, 32, 80. Shared-rotation adverse passed.
+Star split: 1024 orbit pairs, 2 exteriors. Constant flag adverse passed.

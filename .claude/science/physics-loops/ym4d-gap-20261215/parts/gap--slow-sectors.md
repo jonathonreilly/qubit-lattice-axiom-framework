@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 104 slow-sector handoff.** [Results, sources and relative bound (5)](../../../../../research/mass-gap/ym4d-20261215/followup/sources104-slow.md). Given a rare success of relative escape $\phi$, one can charge the union of repeated link inclusions once, with error $O(\phi)$ independent of the size of that list. The [quantitative path bound](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.md) excludes volume-exponential slowing in its joint regime but permits a collapsing edge. The [short Wilson calibration](../../../../../research/mass-gap/ym4d-20261215/followup/wick104.md) has a nonzero gapless ordered limit on its named hypotheses.
+
+**Next proof step for [gap](gap.md).** At a fixed physical interval use the two independently translated OS104 records to bound relative disagreement for arbitrary rare sets. Test whole overlapping regions conditional on a success. A redundant bit permits agreement without a common coordinate. Keep TL104 (16) as an independent attack and the longer matching, GA30 and full vacuum obligations open. All results await independent verification.
+
 **20 December 2026 UTC, relative loss.** [RC104 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cubature104.md) bounds the log heat error of positive product integration and gives a separate relative error on the slowest loss at every lag using exact stationary values. A larger one-step table uses the loss floor in [TP104](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.md) or explicit minorization, so it requires no true vacuum input. [Tests](../../../../../research/mass-gap/ym4d-20261215/followup/cubature104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CUBATURE104.txt) include the coarse rule's missed tolerance.
 
 **Next proof step for [gap](gap.md).** Estimate the positive numerator of RC104 (3) for rare cuts in two overlapping OS104 records. Test whether one can keep a fixed relative margin without using the minimum probability of a row. The number of row values remains exponential in volume.
@@ -295,6 +299,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check the conditional bound (5) in the round 104 handoff and the preceding restriction to exterior tests. Carry the fixed-duration rare-cut test into the principal part.
 
 - For [gap](gap.md), verify both marginal denominators in RC104 §3 and the separate larger rule in §5, including both gauge rotations.
 

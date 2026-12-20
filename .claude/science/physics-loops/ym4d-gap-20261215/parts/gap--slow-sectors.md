@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [PF115 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/prefix115.md) controls whole cubes of short plaquette closings with the observed tree retained. On the local comparison inputs, order $H R^{5/2}$ such links cost $o(H)$ at $H=S/(L\log S)$, $R=\lfloor\beta^{1/8}/\log(2\beta)\rfloor$. The full information per spatial site is at most $C\beta^{-9/22}\log^{3/2}(2\beta)$ from IP103i. Its total is still too large.
+
+**Next proof step.** For joint-heat bound the capped response (6) when previous products enter the same annuli. Keep both prefixes and the full common posterior. Test the half-circle margin separately.
+
 **20 December 2026 UTC.** [QT115 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/quantile115.md) prices exceptional observations only up to the number of signs. A fractional moment of order $0<p<1$ smaller than $(mS)^p$ by a vanishing factor suffices for edge $21p/(11C)$ given late trace control and the named phase and motion inputs. A shared reset passes even when ordinary information exceeds $S^3$. The massless Bose field fails the capped test.
 
 **Next proof step.** For joint-heat bound the capped squared changes on the actual noisy histories at $d$ and on the slower transverse scale. At half a circle test the fixed affinity margin in QT115 (5) or the balanced area. Keep interacting identification and independent review open.
@@ -812,3 +816,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit the conditional half-path Jensen step and the two changes of predictors in CR115, including equality for the middle symbol of the finite control.
 
 - Audit QT115 (2) before and after changing laws, its two transverse changes of axis, the TT62 block bound and the rare common reset.
+
+- Audit PF115’s non-invariant seam compression, the relative color along one transport, the disjoint placement and the stopping calculation of (6).

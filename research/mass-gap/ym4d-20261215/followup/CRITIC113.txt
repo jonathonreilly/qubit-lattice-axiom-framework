@@ -1,0 +1,5 @@
+Tilted fixed points checked 208
+Rational filter checks 24
+Cyclic orientation checks 20
+Controls reject an untwisted second plane, a zero-angle gain and a missing arc.
+Dyadic sum and cyclic Fourier checks 1494

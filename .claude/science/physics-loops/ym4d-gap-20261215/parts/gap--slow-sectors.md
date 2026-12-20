@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR113 §5](../../../../../research/mass-gap/ym4d-20261215/followup/critic113.md) sums the dyadic differences on each configuration before changing the torus. At the ordinary crossing, $Z_{s/4}\to1$ at any rate would now suffice with MC113 (1) for the entire bounded buffered completion, unselected, with volume-first matching, simple vacuum and edge $(3-\gamma)/C$. [BH113 (3)–(6a)](../../../../../research/mass-gap/ym4d-20261215/followup/heat113.md) bounds the late trace through balanced row bits under the actual periodic law, and the conditional information of a whole long half-arc.
+
+**Next proof step.** For joint-heat seek the early log-heat upper and disprove or establish the balanced lower at lag $m$. Test the whole finite strip when using QS73. The heat inputs and interacting identification remain open.
+
 **20 December 2026 UTC.** [RP113 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/period113.md) prices a bounded-weight one-circle test using one earlier history. Even adaptive ordering can overcharge the loss linearly when the posterior is omitted. At the precision $S^{-1/16}$ it takes $O(V^{3/2}\log^{3/2} V)$ expected exact pinned draws for one anchor pair, with no claim of efficient generation. [TC113 (5a)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor113.md) aligns the reversed fields, so the cancellation occurs before integrating.
 
 **Next proof step.** For joint-heat bound the stopped, weighted loss in RP113 (3) at the moving crossing. Check the competing possibility of a uniform deficit. The physical heat and interacting construction remain open.
@@ -413,6 +417,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: CR113 §5 on Z_{s/4} tending to one with MC113 (1), BH113 on its bit-flip and earlier log-heat bounds -> matched-edge and zero sector
+
 - argued: RP113 (1)–(5) given the CP110 cap and exact conditional draws, TC113 (5a) on the full paired posterior -> joint-heat and sampling cost
 
 - argued: TC113 (1)–(6) on the full four-arc representation -> joint-heat, cancellation and cost of opposing swaps
@@ -690,3 +696,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Test the odd-sector contraction, all endpoint half weights and the growing-alphabet counterexample of TC113 (7).
 
 - Challenge RP113’s adaptive ordering example and conditional independence between sign batches, and TC113’s same-field reversal.
+
+- Check the order of weak limits, parity projections and dyadic summation in CR113, and the common Gaussian cut and midpoint posterior in BH113.

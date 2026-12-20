@@ -1,0 +1,4 @@
+closed weight 1000244140625 thermal p0 3277/4097 d 3/4097
+mean reciprocal, independent overlap, Gaussian flip 1.000731842 0.9990254577 0.005954734711
+prediction loss 705221464080384/1171977124256571875 both wrong normalizations separated
+averaged divergence and expected negative log overlap 0.0007307267922 0.0007307267922

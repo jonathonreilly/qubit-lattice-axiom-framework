@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CA107x (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/columns107x.md) bounds restarted and nonreversible updates on all row tests. A Gaussian chain attains the noise and restart scales. A different massive chain with matching limiting heat at every fixed positive time still defeats increasing collective blocks in the stated range.
+
+**Next proof step.** Test the probability of reconstructing a balanced signal from two bracketing rows for the actual Wilson law. For bounded-range moves retain the order-$j$ comparison only with sufficiently small damping or enough new histories. In parallel test the independent [Hamiltonian update](../../../../../research/mass-gap/ym4d-20261215/followup/flow107.md) on all slow directions.
+
 **20 December 2026 UTC.** [MC107 (7)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/match107x.md) gives two separate sufficient heat tests for the edge on the stated matched completion of a volume-first reflected phase. Partition the sign grid into prisms. Charge the inter-prism dependence at a longer period, keeping the time test at the logarithmic physical period. An aligned-cut shortcut fails even with private signs.
 
 **Next proof step.** Test the difference of prism and whole-prefix predictions in the positive-energy filtered norm in (6). Prove actual Wilson heat upper bounds and nonzero total matching before using the edge claim. Keep the phase and full-vacuum obligations separate.

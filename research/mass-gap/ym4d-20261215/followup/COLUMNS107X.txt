@@ -1,0 +1,15 @@
+three noncommuting posterior circulations, anchor identities exact D/d = 1.6240463583651457
+six-staple reflection is orthogonal and preserves score 5/7
+wave/resolvent agreement at 192 odd depths and parameters
+q = 0 loss / (m H) = 0.801049 loss after 7 runs = 0.042683
+q = 2/3 loss / (m H) = 1.027479 loss after 7 runs = 0.092699
+q = 31/32 loss / (m H) = 0.955322 loss after 7 runs = 0.258950
+q = 1 loss / (m H) = 1.015542 loss after 7 runs = 0.363548
+M = 4 erasure predictor failure times M^2 = 3.569458
+M = 8 erasure predictor failure times M^2 = 4.650187
+M = 16 erasure predictor failure times M^2 = 5.288373
+M = 32 erasure predictor failure times M^2 = 5.634684
+reduced words decoded at one root 161 immediate inversions in length four 148 of 256
+j = 128 log spectral failure upper -98295.2 log heat remainder upper at L=floor(sqrt(j)), t=1 4062.5
+j = 1024 log spectral failure upper -13846427.3 log heat remainder upper at L=floor(sqrt(j)), t=1 8074.5
+j = 8192 log spectral failure upper -1202269688.9 log heat remainder upper at L=floor(sqrt(j)), t=1 -63353.0

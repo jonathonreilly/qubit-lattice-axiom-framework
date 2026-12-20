@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TD112 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal112.md) tests the EO111 two-step diagonal on the actual long-period Wilson row. For a positive quadrature with at most $\exp(cV)$ nodes either the mean ratio overshoots exponentially or the typical ratio is exponentially small. The proof uses the temporal gauge integrations, six separated local faces and entropy under a single tilt. [CR112 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic112.md) separately bounds average thermal affinity for conditional subspaces and gives a sufficient long-period purity test after one common binary label.
+
+**Next proof step.** For joint-heat keep $2h=B$ in CR112 (3) and bound the remaining conditional dependence with the full preceding list. TD112 excludes an inexpensive local approximation, not a long-time purity lower or the mass gap.
+
 **20 December 2026 UTC.** [MP112 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match112.md) constructs a separate first moving calibration on the closed graph of the MA54 and MA63 phases. With those inputs it has a nonzero complement and a simple vacuum without a heat assumption, even on the buffered second-norm completion. For both calibrations the four-link negative-plaquette cost gives $\beta_m\ge (4/c_0)\log m+(\log\log m)/(2c_0)-O(1)$, $c_0=1+20(1-\cos(\pi/8))$, and the shifted Ward tests give an upper $O(m^6\log^2m)$.
 
 **Next proof step.** Test the physical log heat in MP112 (4) on a separate growing spatial side at this same phase-selected coupling. Keep FT112 (1) at the original periodic calibration distinct. No equivalence of the two choices or interacting field identification is proved.
@@ -630,3 +634,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Challenge FT112 (4) at both ends of the circle, the order of deleting time labels before (7), and the simultaneous relative-density comparison in §5.
 
 - Test the joint ergodic closure, the uniform exterior error and the conditional density normalization of MP112.
+
+- Audit the two bridge derivatives and conditional entropy cost of TD112, the volume-uniform rank step and the binary label in CR112 (3).

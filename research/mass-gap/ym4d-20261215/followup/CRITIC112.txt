@@ -1,0 +1,8 @@
+Positive examples 132 rank comparisons 924
+Sharp uniform blocks 16
+Rare output 8 probability 0.0019761984, affinity 0.996809269
+Rare output 32 probability 3.05455255e-05, affinity 0.999669438
+Rare output 128 probability 4.76865808e-07, affinity 0.999974640
+Sign 0.10000000 purity 0.98039408, one 0.98029605, two 0.50000000
+Sign 0.90000000 purity 0.50550960, one 0.30524099, two 0.50000000
+Sign 0.99999999 purity 0.50000000, one 0.25000001, two 0.50000000

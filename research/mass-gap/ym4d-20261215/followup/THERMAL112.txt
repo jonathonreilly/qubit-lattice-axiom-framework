@@ -1,0 +1,5 @@
+sqrt(beta) 64 bridge and row derivative errors 2.182652 23.547592
+sqrt(beta) 512 bridge and row derivative errors 0.286373 3.008165
+sqrt(beta) 4096 bridge and row derivative errors 0.036015 0.376746
+64 copies, exact mean 1, root overlap 2.38021e-12
+phase rotation, tilt and three spectral controls passed

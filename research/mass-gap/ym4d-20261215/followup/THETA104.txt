@@ -1,0 +1,3 @@
+Free and tilted determinants, variances and (7) agree including zero modes.
+Both triangular transports preserve conditional entropy on Z/5, with equal target integrals.
+Unequal nodal ratios and all-wait centered returns agree.

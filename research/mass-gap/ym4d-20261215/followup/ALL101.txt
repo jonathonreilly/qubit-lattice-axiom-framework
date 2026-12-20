@@ -1,0 +1,2 @@
+square cut patterns: 16, alternating: 2
+two independent masks on 4 links: 256 inputs, 16 iid outputs

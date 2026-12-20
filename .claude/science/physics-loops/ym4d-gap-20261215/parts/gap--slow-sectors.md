@@ -3,6 +3,10 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 101 handoff.** [AM101 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/all101.md) gives loss $\Delta+2b_*+CV p^{1+\gamma}$ for independent omissions on **all** links at the original precision with absolute constants for $2\le\beta\le V$, $B\ge12$. The comparison uses Haar rotations inside connected regions and two stages of independent masking. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/all101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ALL101.txt). [Results, limitations, sources and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources101.md). The full independent redraw, matched nonzero spectrum and vacuum remain open.
+
+**Next proof step for the main part.** Bound the derivative of the loss $F(p)$ in the handoff by $C_{\beta,p_0}(F(p)+o(V))$ uniformly through any fixed $p_0<1$ at fixed coupling, volume first then time. Control the cost of the earlier omissions when exposing cluster boundaries. At present the error can be extensive even for small fixed $p$. Keep the vertical-wall and signed tests separate.
+
 **20 December 2026 UTC, one sparse spatial interface.** [SW101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/wall101.md) removes both neighboring labels in the ES100 redraw at the price of one vertical grid of actual wall links through the opposite strip. On compatible sizes one may take strip half-length $\lfloor\sqrt B\rfloor$ and dyadic box side of order $(\log B)^{1/3}/(\log\log B)^2$. The cost per site still vanishes uniformly for $2\le\beta\le V$. No complete row or seam is given. The new dyadic frame uses boundary data only on the wall. This is a mean estimate, without a cross-ratio bound for arbitrary pins. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/wall101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WALL101.txt).
 
 **Next proof step for the main part.** Bound the information common to two shifted grids about $G$ given $U_u$, using the actual Wilson spatial action. A sparse fraction of each layer over $\sqrt B$ layers can carry extensive information. A small difference of two predictions would not rule this out. Keep DP101's signed interior estimate and MC101's centered lower test separate.
@@ -91,6 +95,8 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## Obligations
 
+- argued: AM101 given HM101, DE101 and the ordinary moments -> connected-seams
+
 - argued: SW101 given DG98, AT97c, ES100 and CP100 as indicated -> connected-seams
 
 - argued: DP101 and HM101 given ES100, CP100, SP95 and SD101 as indicated -> connected-seams
@@ -175,6 +181,8 @@ lease_until: 2026-12-20T04:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Reconcile rounds 100 and 101 with [gap](gap.md). Check the parity argument for the filled cut, retention of alternating-corner data and common Haar rotations in AM101 on an independent path. Check the physical rate and all phase hypotheses separately.
 
 - For [gap](gap.md), challenge the boundary compatibility, endpoint order, removal of all neighboring labels and mean information price in SW101. No claim for a prescribed wall or for independent draws with no wall.
 

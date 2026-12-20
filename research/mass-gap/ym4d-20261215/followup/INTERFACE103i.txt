@@ -1,0 +1,8 @@
+Exact normal eliminations, both end conditions and surface identity 72
+Joined box (3, 3, 3) depth 2 tree and mode log ratios 38.620426132 38.620426132 constrained trace 1.184786216
+Joined box (4, 3, 4) depth 3 tree and mode log ratios 76.280059455 76.280059455 constrained trace 3.986577346
+Section locality, new transverse product and older segment leakage passed
+Noncommuting seam scaled errors 0.0163323 0.0081640 0.0040814
+Remaining fraction of open correction at 12, 24, 48 0.0252561 0.0122912 0.0060645
+Power budget passed
+Finite controls only, no continuum or long-period inference

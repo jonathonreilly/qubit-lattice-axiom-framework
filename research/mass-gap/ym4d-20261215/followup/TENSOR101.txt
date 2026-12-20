@@ -1,0 +1,6 @@
+side, detours, max uses 8 256 2
+side, detours, max uses 10 500 2
+side, detours, max uses 16 2048 2
+signed identity and nonzero second term 64 atoms
+backward flag differs from true flag 4/15
+independent vs reused draws 1/2 0

@@ -1,0 +1,4 @@
+Two terminal pins factor the arms. Reducing either precision breaks the factorization.
+Both conditional covariance terms are needed at both precisions.
+Each finite response matches both columns of the posterior gradient.
+Dropping the overlap factor fails the gradient counting test.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, simultaneous deletions.** [SD101 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/locality101.md) with [DE101 (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor101.md) bounds the **sum** of information losses over a partition of the actual opposite Gaussian seam, each deletion made with its full original exterior. At $2\le\beta\le V$ one can take packets of $c\log B$ links with retained plaquette detours. The sum is $O(VB^{-c'})$ for absolute $c,c'>0$, including all singletons. This uses a two-arm bound for the gradient of every starting prediction. [SD101 checks](../../../../../research/mass-gap/ym4d-20261215/followup/locality101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALITY101.txt), [DE101 checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR101.txt).
+
+**Next proof step.** DE101 (6) removes an independent positive fraction at fixed coupling if retained readings get extra precision. Bound its signed cost (10) at original precision or control simultaneous redraw via sparse spatial walls. A sum over different intact exteriors does not allow successive deletions. CR101 also defeats a constant comparison using just the new gradient estimate in that different model.
+
 **20 December 2026 UTC, local obstruction.** [CR101 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic101.md) tests the ES100 comparison on an isotropic four-dimensional nearest-neighbor Ising ferromagnet. At a logarithmic period in lattice units one odd level survives, the rest have a uniform lower edge, the log heat tends to $\log 2$ and the shared change vanishes. At shrinking starting precision the independent cost stays at least $4\log 2-o(1)$. A spatially inhomogeneous collection of strips also obstructs polynomially small comparison errors uniformly over small positive fixed precisions after space first. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC101.txt). This is a different action and group.
 
 **Next proof step for the main part.** Use a Wilson-specific estimate for the sum over many local deletions, then test independent resampling conditioned only on sparse spatial interfaces in the ordinary circle. Positivity, locality and the Gaussian sum by themselves cannot prove the strict comparison. The vanishing-density version, the physical heat upper, matching and uniqueness remain open.
@@ -74,6 +78,8 @@ lease_until: 2026-12-20T04:16:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: SD101 and DE101 given ES100, SP95, CP100 and AT97c as indicated -> connected-seams
 
 - argued: CR101 for the comparison spin models only -> connected-seams
 
@@ -150,6 +156,8 @@ lease_until: 2026-12-20T04:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Reconcile with [gap](gap.md). Check the two tilted Gaussian trials, variance scales, detour flag and sampling cost of SD101 and DE101 independently.
 
 - Reconcile with [gap](gap.md) at the next handoff. Challenge the winding count, pressure subtraction, odd line and the two different spatial limits of CR101 independently.
 

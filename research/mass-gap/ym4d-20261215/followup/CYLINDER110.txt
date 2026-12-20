@@ -1,0 +1,15 @@
+rank two    r=0.9720    reflected=0.0021910732    unreflected real part=-0.0019403087
+rank two    r=0.9930    reflected=0.000491538    unreflected real part=-0.00037513522
+rank two    r=0.9999    reflected=1.5313698e-07    unreflected real part=-1.1170397e-07
+four marks    perturbation=1e-07    order spread=4.191092e-15    commutator squared=1.969e-15
+four marks    perturbation=0.19    order spread=0.01524503    commutator squared=0.00710809
+Boolean    512 signed words    coefficient mass=1471    threshold=0.601412905    absolute=0.610901771    discrepancy=0.0215580415
+cell L= 8    middle steps=0    second/top=0.0005124916    s*d_mark/G_mark(L)=0.001537869
+cell L= 9    middle steps=1    second/top=0.0005071383    s*d_mark/G_mark(L)=0.0015218
+cell L=12    middle steps=0    second/top=0.0004890688    s*d_mark/G_mark(L)=0.001467565
+cell L=15    middle steps=1    second/top=0.0004645154    s*d_mark/G_mark(L)=0.00139387
+log 2 cap    S=  32    maximal delay 1 to 2 drop=0.1330485    excess with E=0.3 instead=0.161937
+log 2 cap    S= 128    maximal delay 1 to 2 drop=0.005126493    excess with E=0.3 instead=0.1100845
+log 2 cap    S= 512    maximal delay 1 to 2 drop=7.356748e-08    excess with E=0.3 instead=0.07421445
+log 2 cap    S=2048    maximal delay 1 to 2 drop=4.68333e-24    excess with E=0.3 instead=0.04951369
+Finite controls passed. No Wilson asymptotic bound is tested.

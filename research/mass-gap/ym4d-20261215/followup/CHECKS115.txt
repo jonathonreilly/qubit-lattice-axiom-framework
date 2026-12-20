@@ -1,0 +1,4 @@
+SR115 chi-square 31/8394753
+SR115 ordinary and trap bridge ratios agree with the full 16-state powers
+WA115 conjugated rotations compose; unconjugated ones fail
+PF115 shared root 9/8; extra projection 1

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [WA115 (10)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/area115.md) gives a direct boundary-area lower for paths with at least $24\beta$ private links each combined with a graph of controlled chord cost. [SR115 (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/match115.md) selects an eligible volume-first phase by one row when the entropy and trace-drop bounds (6) hold. Its reversible trap control obstructs the endpoint coefficient two from those abstract inputs alone.
+
+**Next proof step.** For joint-heat estimate the conditional score variance of short overlapping products or the intervening precision range of WA115 (8). For matched-edge bound the equal-momentum and near-diagonal terms of SR115 (7) before discarding the selection. The full perimeter, matching and physical rate remain open.
+
 **20 December 2026 UTC.** [PF115 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/prefix115.md) controls whole cubes of short plaquette closings with the observed tree retained. On the local comparison inputs, order $H R^{5/2}$ such links cost $o(H)$ at $H=S/(L\log S)$, $R=\lfloor\beta^{1/8}/\log(2\beta)\rfloor$. The full information per spatial site is at most $C\beta^{-9/22}\log^{3/2}(2\beta)$ from IP103i. Its total is still too large.
 
 **Next proof step.** For joint-heat bound the capped response (6) when previous products enter the same annuli. Keep both prefixes and the full common posterior. Test the half-circle margin separately.
@@ -818,3 +822,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit QT115 (2) before and after changing laws, its two transverse changes of axis, the TT62 block bound and the rare common reset.
 
 - Audit PF115’s non-invariant seam compression, the relative color along one transport, the disjoint placement and the stopping calculation of (6).
+
+- Audit the fiber map, the log-radius metric, the capped Fisher comparison of WA115, and both pressure weights and the translated box in SR115.

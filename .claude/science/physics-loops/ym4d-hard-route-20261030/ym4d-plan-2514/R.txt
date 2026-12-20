@@ -1,0 +1,16 @@
+G1' Interface — the missing estimate is a lower bound on two different diagonal orientations of the physical stress, allowing a finite loss to the trace. A trace-free radiative continuum must fail the bound. An invisible spectator must fail the full-stress premise. A coexistence mixture must not pass as a selected vacuum.
+G2 — this is a signed zero-spatial-momentum infrared average. No finite-box seed, low-block estimate, uniform covariance decay, heat-trace threshold or control of the trace channel is requested. Test this distinction.
+G3 — leave the physical scale and all box sides free.
+
+Prove or refute the following estimate on the actual pure four-dimensional SU(2) Wilson theory. It matters because it would prevent soft transverse radiation from persisting without a comparable trace signal. A proof for compact simple groups is better. If another target serves the full problem better, say why and attack it.
+
+Use one fixed November MatchedRun, any fixed strictly increasing period sequence and its MatchedRefinement, with the selected vacuum on that hierarchy. N/PerturbativeMatching.lean:17–53, N/WilsonProof/Construction.lean:55–103, N/CorrelationHierarchy.lean:124–152 and N/StressTensor.lean:57–92 specify the objects. Prefer arbitrary such witnesses. One characterized admissible choice with the needed properties suffices. Any change of vacuum, field or extraction must be explicit. Identify every assumed input. Do not verify or replay the construction.
+
+Write J for the Euclidean stress, 4 for time, D for the centered four-diagonal trace and Y_i = J_ii - J_44 for spatial i. For A,B let Z_AB(t) be the L to infinity limit of
+ (2 pi)^(-3) integral over R^3 exp(-|x|²/(2L²)) <A(x,t) B(0)>_connected d³x.
+At t>0 take the actual vacuum correlations first, then this limit. In any fixed physical units, is there one finite c >= 0 such that
+ liminf as T tends to infinity of
+ (1/log T) integral from 1 to T t^4 [Z_Y1Y2(t) + c Z_DD(t)] dt >= 0 ?
+Establish the objects you use or name the precise assumptions for them. The bound must survive all sufficiently late endpoints up to a vanishing error. A favorable subsequence alone will not combine with the other measurement. No presumption about the sign at a single separation, a conformal endpoint, the trace budget, confinement or the gap. State what in your proof uses the actual gauge dynamics. A spectral rearrangement alone leaves the question open.
+
+Start with a cheap falsifier and criteria fixed beforehand. Report the direction of any guide. Test the discriminating step against free Maxwell, weak four-dimensional U(1), weak five-dimensional SU(2), the coexistence twins, a hidden spectator and a thin slab where applicable. State the precise scope break for inapplicable controls. An external control cannot refute a Wilson-only statement. Spend most of the run on the proof. Kill a false assertion only at its exact scope. If a method breaks, retain any proved estimate and name the failed inference. Stop this attempt at the first residual you cannot improve after serious alternatives. Give its quantifiers and compare both directions with the target. A rename, a change of variables or an increment of the bare-coupling endpoint earns no progress. Report the named scale, common witness and first unproved step.

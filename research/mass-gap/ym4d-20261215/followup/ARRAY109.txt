@@ -1,0 +1,3 @@
+Noncommuting bridge alignment and last step for m=2..30 passed
+Exact Perron and centered modes, K=7. Empty record residual 1517044201/12207031250
+Gauge-dependent centers with common trial means passed exact checks

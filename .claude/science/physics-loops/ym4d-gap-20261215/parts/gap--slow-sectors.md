@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max108
-lease_until: 2026-12-20T11:19:30Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max109
+lease_until: 2026-12-20T12:23:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [AD109 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/array109.md) compares the complete row with a growing array removed, integrating both time neighbors. The stronger size range retains one row bit for arbitrary readings, removable there for bounded tests. Neither range reaches fixed density.
+
+**Next proof step.** For matched-edge bound the probability of failure given the retained row under every normalized slow tilt. Use its exterior gauge cost before enlarging the array. Control the mixed means at fixed density separately.
 
 **20 December 2026 UTC.** [Round 108 slow-sector handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources108-slow.md). HM108 bounds the full linear momentum witness class on an active slab and proves a lower on independent colors. VM108 gives two tests of phase means from a finite spatial transfer, conditional on the volume-first phase inputs. Neither supplies the required collective motion or a nontrivial match.
 
@@ -296,6 +300,8 @@ lease_until: 2026-12-20T11:19:30Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: AD109 on RH108a and BG107–BG107a -> matched-edge, simultaneous deletion
 
 - argued: RU105 given RE105, RC55 and PS105 -> matched-edge, untouched connected sets
 

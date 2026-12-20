@@ -3,6 +3,8 @@ lease_until: 2026-12-20T23:17:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [NC120 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/match120.md) uses even diagonal repetitions and neutral heat to treat rare buffered readings on stationary cylinders without controlling the leading charged levels. For unrestricted raw second norms the LR114i version needs $a+\delta<7/11$. Rare agreement with volume-first Gibbs laws is open. [CF120 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/confined120.md) bounds WW119 loss by $8(d/b)^2H$ when retaining rows at spacing at most $d$, even after complete redraws between them. For joint-heat change the retained set and test which memory reaches the opposite row. Physical bounds and independent checks remain open.
+
 **20 December 2026 UTC.** [TH120 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/theta120.md) gives a two-event test at one mass scale for the first surviving level, using entirely ordinary or entirely neutral laws. [RB120 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon120.md) improves the exclusion for any fixed rank-$k$ linear reading from exponent $O(k\sqrt\beta)$ to $O(k\beta^{1/3})$ when the strips fit. For joint-heat test a genuinely high-dimensional decision on both self-returning boundaries without changing the two normalizers. Independent review and the full decision upper remain open.
 
 **20 December 2026 UTC.** [HB120 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor120.md) bounds log heat by actual conditional single-bit autocorrelations after $N\asymp L^2/\log S$ paired sweeps, with the entire summed initial cost $O(s^3+\log(2+\beta))$. All tree data and the three winding links are retained. [RP120](../../../../../research/mass-gap/ym4d-20261215/followup/rowpins120.md) permits unlimited temporal redraws between spatial color layers for WW119. [AS120](../../../../../research/mass-gap/ym4d-20261215/followup/allpins120.md) has a separate per-star defect on arbitrary functions. For joint-heat test the low part $D_c$ of HB120 on the actual ordered prefixes. The spectral weight near one, physical lower and independent review remain open.
@@ -948,3 +950,5 @@ lease_until: 2026-12-20T23:17:30Z
 - Challenge the conditional supports, infinite bit sum and common-proposal sampling in HB120, the mixed Hessian in AS120, and the single residual per spatial layer in RP120.
 
 - Challenge the open-path square-density cancellation, the common Haar rotation after fixing two gauges, the price of the omitted root averages and the returning-boundary estimate of RB120.
+
+- Check NC120's common even spacings, parity and transfer of the angular shells, and the two disjoint arc sums in CF120.

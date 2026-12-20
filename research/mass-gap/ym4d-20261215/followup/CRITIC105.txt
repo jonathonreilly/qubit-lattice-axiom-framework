@@ -1,0 +1,4 @@
+Orbit occupancy lower holds for every pair of occupancy counts.
+Deleted-face upper for 65536 subsets, 2048 possible syndromes.
+Active fine links 1728 disjoint ordered wall pairs 36 of 81
+Two local fillings restore the same winding on all 81 circles.

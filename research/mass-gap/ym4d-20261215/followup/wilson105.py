@@ -110,8 +110,50 @@ def verify_controls():
     print("Both bit rates fail at volume rarity and pass at sqrt(M) rarity")
 
 
+def verify_local():
+    # Coupled, non-product vacuum B/sqrt(Z), counting reference measures.
+    B = [[3, 4], [5, 12]]
+    Z = sum(x*x for row in B for x in row)
+    assert B[0][0]*B[1][1] != B[1][0]*B[0][1]
+
+    def power(r, n, i, j):
+        return (1 + (1 if i == j else -1)*r**n)/2
+
+    a, b = Q(1, 2), Q(3, 5)
+    for i, y, j, z in product(range(2), repeat=4):
+        split = power(a, 1, i, j)*power(b, 1, y, z)
+        raw = Q(B[i][y]*B[j][z], Z)
+        assert split/16 <= raw <= 16*split
+    g, h = (1, 0), (5, 0)
+    pg = Q(25, Z)
+    for n in range(1, 9):
+        # Test (10) and the localization involving W^n w_n. All slice
+        # vectors carry sqrt(Z) and both original pairings carry Z.
+        bn = sum(h[i]*h[j]*power(a, n, i, j)
+                 for i, j in product(range(2), repeat=2))/Z
+        assert pg*pg <= 16**n * bn
+        w = [sum(h[i]*power(a, n, i, j)*B[j][y]
+                 for i, j in product(range(2), repeat=2))
+             for y in range(2)]
+        lhs = sum(sum(power(b, n, y, z)*w[z] for z in range(2))**2
+                  for y in range(2))
+        q = [[sum(power(a, n, i, j)*B[j][z]*power(b, n, z, y)
+                  for j, z in product(range(2), repeat=2))
+              for y in range(2)] for i in range(2)]
+        rhs = pg*Z*sum(g[i]*q[i][y]**2
+                       for i, y in product(range(2), repeat=2))
+        assert lhs <= rhs <= 16**(2*n)*pg*pg*Z**2
+    # A first crossing strictly later than one with a long final wait.
+    returns = [Q(1, 64)+Q(63, 64)*Q(1, 4)**n for n in range(81)]
+    first = next(n for n in range(1, 81) if returns[n] > Q(1, 2)**n)
+    assert first == 6 and returns[-1] <= Q(1, 2)**(first-1)
+    assert returns[-1] > Q(1, 2)**79  # paying for all 80 steps fails
+    print("Localization: 8 exterior propagations, first crossing", first)
+
+
 if __name__ == "__main__":
     verify_joint_billing()
     verify_endpoint()
     verify_lags()
     verify_controls()
+    verify_local()

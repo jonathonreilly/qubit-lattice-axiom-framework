@@ -3,6 +3,10 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, localized cost and neutral cuts.** [WR105 (7)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105.md) replaces ambient volume by $\ell^3$ for a one-row reading supported on a cube of side $C_0\beta^2\le\ell\le s/2$. [CW105 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic105.md) shows that arbitrarily rare cuts with vanishing escape force collapse already in the center-neutral sector. Its (2)–(8) give a different finite-range spatial action retaining every SU(2) temporal face. A neutral event of mass $2^{-n}$ survives private disjoint readings there, invisible to fixed local windows. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC105.txt).
+
+**Next proof step for [gap](gap.md).** Force transverse cuts through every winding corridor using the actual spatial plaquettes. Retire an implication from local blindness and disjoint readings alone. A localized strip event need not have a localized conditional expectation on a single row.
+
 **20 December 2026 UTC, overlapping redraws.** [PS105 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/period105.md) keeps one smoothed indicator on its original side throughout order $j/\ell$ successive redraws of a strip of length $\ell$, with relative failure $O(\phi)$. Every raw link changes in eight steps. [TC105 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor105.md) uses a common rotation on the two spheres to give three-step conditional cross ratio at most $16e^{3\beta}$, with exponent sharp for unrestricted linear fields. It covers whole columns with no loss in their number. The notes include the two distinct source readings and finite replays.
 
 **Next proof step for [gap](gap.md).** In PS105 (7) prove $\delta_8\gtrsim\ell/j$ for the actual common strip. Its present bound still pays the whole volume. A redundant bit can survive coordinate coverage even in a gapped comparison. Test a row-only update with individual conditional erasures, dispensing with entire temporal columns.
@@ -197,6 +201,9 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## Obligations
 
+- argued: WR105 (7) given its two inner trials and CW105 (1) on the true table -> matched-edge
+- argued: CW105 (2)–(8) on the modified spatial law -> limits of disjoint readings
+
 - argued: PS105 using the exact positive OF104 split and TC105 using PS105 -> matched-edge, whole-region changes
 
 - argued: WR105 given TW97b, TL104 and TP104 on the specified joint window -> matched-edge, rare displays
@@ -311,6 +318,8 @@ lease_until: 2026-12-20T08:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check WR105 (9) at the gauge boundary and the first crossing, and the defect deletion bound, two fillings, winding recovery and layer symmetries in CW105.
 
 - For [gap](gap.md), challenge the backward maximum in PS105 (2), both flag likelihoods, the shared sign and midpoint conditioning in TC105 (3), and the removal of pins at infinite time.
 

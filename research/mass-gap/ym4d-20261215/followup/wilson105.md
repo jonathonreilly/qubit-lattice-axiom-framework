@@ -75,12 +75,69 @@ Take $u=|f|/\|f\|_2$ for $f\ne0$ and $a_i=\langle u,P^i u\rangle$. Positivity of
 
 For a display function $H$ put $f=E[H(A_-)\mid X_L]$. The reflected pairing equals $\langle f,P^k f\rangle$ by Markov separation. Both norms in (1) can only decrease under conditioning. Taking $H=\mathbf1_D$ and dividing by $p$ gives (2), also valid for unit functions supported on $D$ in the sense of the same upper bound on their raw return. For the centered unit indicator the return is at most $(\min\{1,\max(e^{-kd_0},p e^{CM})\}-p)/(1-p)$ if $p<1$. At a row (1) applies after any prior wait to the normalized survivor. Its first norm must be evaluated **after** that wait.
 
-## 5. Discrimination and limits
+## 5. Localization without an ambient volume cost
+
+Suppose $f$ depends only on row links based in a translate of an $\ell$-cube with $C_0\beta^2\le\ell\le s/2$, for a sufficiently large absolute $C_0$ and sufficiently large $\beta$. Write $d_X=\ell^3/\beta$, $M_X=\ell^3\beta^{-1/220}$. For unit $f$ and every $k\ge1$,
+$$
+ \boxed{\displaystyle
+ \langle f,P^k f\rangle_\pi\le
+ \max\left\{e^{-kd_X/2},
+        (e^{C M_X}\|f\|_1^2)^{1/(1+C'\beta^2/\ell)}\right\}.}       \tag{7}
+$$
+Thus (2) has the corresponding local version with $\|f\|_1^2$ replaced by $p$ for events on **one row**. Spatial support of a strip event alone does not imply spatial support of its conditional row function.
+
+**Splitting the raw kernel.** Call the based links $X$, using them as the links of a periodic side-$\ell$ cube, hence wrapping the outgoing links for its inner action. The remaining variables are $Y$. Take the inner raw temporal-gauge kernel with this periodic spatial action and the outer one with just the original all-$Y$ faces. Divide each by its top norm, giving positive semidefinite contractions $U,W$ with nonnegative kernels. Indeed the crossing on each link is positive by the exponential Gram expansion and the spatial weights act on both sides. Put $R=A/\lambda$ before projection. Pointwise,
+$$
+     e^{-\delta}U\otimes W\le R\le e^\delta U\otimes W,\qquad
+                \delta=C_1\beta\ell^2.                             \tag{8}
+$$
+Only $O(\ell^2)$ spatial faces are lost, changed or added. The same unnormalized comparison bounds the norms by positive testing, costing at most a second copy of the exponent. Enlarge $C_1$ throughout so $\delta\ge2$ and it covers the boundary gauge changes below. Kernel comparison iterates with cost $n\delta$ at $n$ steps. Choose $C_0$ so $10\delta\le d_X$. On the inner torus §1's $M$ equals $M_X$.
+
+We will use the following inner consequence of §3 for two bounded nonnegative Haar-unit functions $H,G$ invariant under gauge rotations at strict interior vertices only. If both raw Rayleigh quotients exceed $e^{-d_X+\delta}$ then
+$$
+          \sum_{t=1}^{K}\langle H,U^t G\rangle\ge e^{-C M_X},
+             \qquad K=\lfloor b q_X^{1/10}\rfloor,                 \tag{9}
+$$
+where $q_X$ uses side $\ell$. First for fully invariant functions with quotients at least $e^{-d_X}$ apply both trial orders of §3 to this pair instead of $h,\psi$. At one common $1\le t\le K$ the signed terms cancel by symmetry. For the stated interior invariance, average the two ends under independent boundary gauges. These change only $O(\ell^2)$ incident links and hence the log kernel by at most $\delta$, also at length $t$ by changing only the outside steps. Interior invariance makes these the full gauge averages. Each projected self-pairing at one step is at least $e^{-\delta}$ times its original value, so each projected norm is at least $e^{-d_X/2}$ and its normalized quotient is at least $e^{-d_X}$. Undo the projections at cost $e^{-\delta}$ and the normalizations at cost $e^{-d_X}$, absorbed in (9).
+
+**The actual vacuum slices.** Write $\psi_y(x)=\psi(x,y)$, $m(y)=\|\psi_y\|_2$ and $r_y=\langle\psi_y,U\psi_y\rangle/m(y)^2$. Call $y$ good when $r_y\ge e^{-4\delta}$ and write $m_*=m\mathbf1_{\rm good}$. Positive semidefiniteness of $U$, Cauchy and (8) imply
+$$
+ e^{-\delta}\le\langle\psi,(U\otimes W)\psi\rangle
+ \le\langle m\sqrt r,W m\sqrt r\rangle
+ \le\langle m_*,W m_*\rangle+2e^{-2\delta}.
+$$
+In the last step the discarded vector has norm at most $e^{-2\delta}$ and the retained vector is bounded by $m_*$. Hence $\langle m_*,W m_*\rangle\ge e^{-2\delta}$ and $\|W^N m_*\|_2\ge e^{-2N\delta}$ for $N\ge1$ by the spectral theorem and $\|m_*\|\le1$. Each $\psi_y$ is invariant at strict interior vertices. No lower on an individual slice is needed.
+
+**A localized pairing.** It suffices to treat bounded $f$ by approximation. Gauge average $|f|$ in the original volume to get $g\ge0$, still a function of $X$, with $\pi(g)=\|f\|_1$ and $\|g\|_2\le1$. Set $a_n=\langle g,P^n g\rangle_\pi$, so $a_k$ dominates the desired return by kernel positivity and gauge projection for $k\ge1$. Set $h(x)=g(x)(\int\psi(x,y)^2dy)^{1/2}$. For $b_n=\langle h,U^n h\rangle$,
+$$
+             a_n\le e^{n\delta}b_n,\qquad b_0\le1.                 \tag{10}
+$$
+In (8) iterated $n$ times bound the outer pairing at fixed $x,x'$ by the product of the $Y$ norms using $\|W^n\|\le1$.
+
+Suppose $a_k>e^{-kd_X/2}$. Choose the **first** $1\le n\le k$ with $a_n>e^{-nd_X/2}$ and put $l=\lfloor n/2\rfloor$. Log convexity as in §4 gives $b_{2l+1}/b_{2l}\ge b_n^{1/n}> e^{-d_X/2-\delta}$. Thus $H=U^l h/\sqrt{b_{2l}}$ and $G=\psi_y/m(y)$ satisfy (9) for every good $y$, since $U$ commutes with the inner gauges. In particular for $w_j(y)=\langle h,U^j\psi_y\rangle$,
+$$
+           \sum_{t=1}^K w_{l+t}\ge e^{-CM_X}\sqrt{b_{2l}}\,m_* .
+$$
+The selected $t$ need not be the same for different $y$.
+
+To upper bound these crossings, $|h\rangle\langle h|\le\pi(g) M_g$ as quadratic forms on $X$, where $M_g$ is multiplication by $g$. This follows by weighted Cauchy since $\int_{\{g>0\}}h^2/g=\pi(g)$. Also $(U^j\otimes W^j)\psi\le e^{j\delta}\psi$ pointwise by (8). Together they give
+$$
+ \|W^j w_j\|_2^2\le\pi(g)\langle (U^j\otimes W^j)\psi,
+                     M_g(U^j\otimes W^j)\psi\rangle
+                  \le e^{2j\delta}\pi(g)^2 .
+$$
+Apply $W^{N}$ with $N=l+K$ to the preceding sum and use positivity, the triangle inequality and contraction for the remaining exterior powers. This yields
+$$
+ e^{-CM_X-2N\delta}\sqrt{b_{2l}}\le K e^{N\delta}\pi(g).
+$$
+As $K\delta+\log K=O(M_X)$, (10) gives $a_k\le a_n\le e^{CM_X+C'n\delta}\pi(g)^2$. Finally $n\le1+2\log(1/a_k)/d_X$ by minimality and monotonicity, also at $n=1$. Moving the resulting power of $a_k$ to the left proves (7), since $\delta/d_X=C_1\beta^2/\ell$. This first-time choice avoids paying for the entire physical lag. Applying §4 directly to a propagated local signal would lose its support.
+
+## 6. Discrimination and limits
 
 For $\beta\to\infty$, $s/b\to\infty$, $M=o(V)$ and $d_0\to\infty$. At $aj\to D_0>0$, $L=o(j)$, $a\downarrow0$, $as\to\infty$ with these joint conditions, any sequence with $\log(1/p)/M\to\infty$ has vanishing conditional success. In particular $p\le e^{-\epsilon V}$ gives exponential decay in $V$ if also $\beta=O(j)$ and $\epsilon>0$ is fixed. A near-perfect success requires $p\ge (1-o(1))e^{-CM}$. This is a relative constraint even on a redundantly encoded signal. It gives no margin for all larger probabilities.
 
 For a reversible comparison bit of probability $p$ with transfer $\Pi+e^{-ag}(I-\Pi)$, $\Pi$ the stationary projection, the exact conditional success is $p+(1-p)e^{-akg}$. At fixed physical duration both fixed positive $g$ and $g\downarrow0$ violate (2) for $p=e^{-V}$ eventually. Thus that scale tests more than a physical gap. Conversely at $p=e^{-\sqrt M}$ both models obey (1) for every lag eventually, since $\|f\|_1^2\ge p\|f\|_2^2$ on the two states. They give different physical answers. The estimate still allows arbitrarily rare slow signals on this latter scale. It proves neither full contraction, nontrivial matching nor vacuum simplicity in a limit.
 
-The next test is to replace the global $CM$ in (5) by a cost for the region supporting the endpoint change. Dropping it because the signed means cancel fails to account for the remaining fluctuation and entropy errors. A single marked-face estimate paid separately for each coordinate also loses (4).
+At $\ell\ge C_0\beta^2$, (7) instead tests rarity in the supporting cube regardless of the exterior volume, including $\log(1/p)\gg M_X$ at unit or longer lag. Next reduce the surface charge in (8) on the actual biased slices, to test smaller supports. Dropping it because the signed means cancel fails to account for the remaining fluctuation and entropy errors. A single marked-face estimate paid separately for each coordinate also loses (4).
 
-**Search and verification.** Searched the default branch for killed transfer and open PRs for Wilson small sets, with no matching bound used. The finite-chain comparison in Sharad Goel, Ravi Montenegro and Prasad Tetali, [Mixing Time Bounds via the Spectral Profile, definitions 1.4–1.5](https://tetali.math.gatech.edu/PUBLIS/GMT.pdf#page=3), minimizes the Dirichlet ratio on small supports. Here (6) uses the full first norm, and §4 derives the discrete-time step directly. [Finite checks](wilson105.py) exercise (3)–(6), the even and odd lag argument, the bias of a shared coin and the two controls. They do not check the Wilson path inputs.
+**Search and verification.** Searched the default branch for killed transfer and open PRs for Wilson small sets, with no matching bound used. The finite-chain comparison in Sharad Goel, Ravi Montenegro and Prasad Tetali, [Mixing Time Bounds via the Spectral Profile, definitions 1.4–1.5](https://tetali.math.gatech.edu/PUBLIS/GMT.pdf#page=3), minimizes the Dirichlet ratio on small supports. Here (6) uses the full first norm, and §4 derives the discrete-time step directly. [Finite checks](wilson105.py) exercise (3)–(6), the even and odd lag argument, the bias of a shared coin, the two controls, the exterior pairing on a non-product vacuum and a late first crossing. They do not check the Wilson path inputs.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, SU(2) control.** [CL101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic101-local.md) retains probability Haar, gauge projection, every temporal Wilson face, all spatial links and Gaussian readings. A smooth finite-range **different spatial interaction** suffices for an odd line exponentially slow in spatial volume, with all other nonvacuum energies bounded below at fixed coupling. The shared redraw still vanishes at a sufficiently large logarithmic aspect with a positive independent cost at shrinking precision. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic101-local.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC101-LOCAL.txt).
+
+**Next proof step.** Comparisons from the temporal kernel and finite spatial range alone fail at this accuracy. Use the actual isotropic plaquette weight in the spatial-interface estimate. Keep the weaker vanishing-density question open since the line's information is subextensive.
+
 **20 December 2026 UTC, simultaneous deletions.** [SD101 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/locality101.md) with [DE101 (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor101.md) bounds the **sum** of information losses over a partition of the actual opposite Gaussian seam, each deletion made with its full original exterior. At $2\le\beta\le V$ one can take packets of $c\log B$ links with retained plaquette detours. The sum is $O(VB^{-c'})$ for absolute $c,c'>0$, including all singletons. This uses a two-arm bound for the gradient of every starting prediction. [SD101 checks](../../../../../research/mass-gap/ym4d-20261215/followup/locality101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/LOCALITY101.txt), [DE101 checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR101.txt).
 
 **Next proof step.** DE101 (6) removes an independent positive fraction at fixed coupling if retained readings get extra precision. Bound its signed cost (10) at original precision or control simultaneous redraw via sparse spatial walls. A sum over different intact exteriors does not allow successive deletions. CR101 also defeats a constant comparison using just the new gradient estimate in that different model.
@@ -78,6 +82,8 @@ lease_until: 2026-12-20T04:16:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: CL101 on the modified finite-range spatial law given CR101 and NL99 as indicated -> connected-seams
 
 - argued: SD101 and DE101 given ES100, SP95, CP100 and AT97c as indicated -> connected-seams
 
@@ -156,6 +162,8 @@ lease_until: 2026-12-20T04:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Verify the common twist, both sign projections and the order of the infinite-time subtraction in CL101. Carry its limitation to [gap](gap.md) upon reconciliation.
 
 - Reconcile with [gap](gap.md). Check the two tilted Gaussian trials, variance scales, detour flag and sampling cost of SD101 and DE101 independently.
 

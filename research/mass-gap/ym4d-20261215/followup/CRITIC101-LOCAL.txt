@@ -1,0 +1,3 @@
+signed activity, character projection and both twist normalizations pass
+noncommuting orbital kernels with three terminal permutations pass
+absolute deletion estimate passes

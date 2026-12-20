@@ -1,0 +1,2 @@
+b=3 depth=5 tests=30 positive sums=20
+b=27 depth=2 tests=30 positive sums=20

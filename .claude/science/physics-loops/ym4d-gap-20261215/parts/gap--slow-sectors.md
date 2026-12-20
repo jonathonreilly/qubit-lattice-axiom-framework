@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max103
-lease_until: 2026-12-20T06:16:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max104
+lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, round 104.** [OA104 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/other104.md) bounds the finite log heat density using unconditioned observations of successive Wilson shells. The cost of a fixed deficit summed over outer scales is finite with weight equal to the ratio of inner to outer volume. This avoids the masked conditional comparison for the zero-density question. [Exact finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/other104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OTHER104.txt).
+
+**Next proof step for [gap](gap.md).** Test OA104 (6) against the full exterior in a single spatial row with outer to inner side ratio of order the cube root of the logarithm of the outer side, on scales of divergent harmonic sum. At this stage even zero density would allow the massless Bose control. Keep the physical-time all-sector test separate.
 
 **20 December 2026 UTC, round 103 slow-sector handoff.** [Results, scope, source readings and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources103-slow.md). For [gap](gap.md) compare the signed difference of the gains from adding successive spatial annuli to the retained seam with and without the opposite display, as in CP103 (9). The unconditional tail of the sum already vanishes. Seek a bound on the additional conditional tail uniform through the maximizing limit. Keep the [spatial interface attempt](../prior/round103.md) separate. A zero residual would still leave the physical GA30 estimate, the nonzero MC103 test, total matching and full vacuum uniqueness open.
 
@@ -251,6 +255,8 @@ lease_until: 2026-12-20T06:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), verify the common bound for all descendants in OA104 (4), the outgoing seam links at the shell rim and the distinct dependence of (6) on the raw erasure identity.
 
 - For [gap](gap.md), challenge VT103's assignment of all outgoing tube ends, full-support connectivity after contraction, time-cut cancellation and local Perron test, including side six.
 

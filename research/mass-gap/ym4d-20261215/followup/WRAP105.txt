@@ -1,0 +1,5 @@
+side 8 colors used 84
+side 9 colors used 27
+side 11 colors used 71
+side 13 colors used 51
+exponent and 8 adaptive trial checks passed

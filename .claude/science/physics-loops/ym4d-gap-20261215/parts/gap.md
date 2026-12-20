@@ -919,3 +919,5 @@ lease_until: 2026-12-20T08:56:10Z
 
 - Seek independent readings of CR59’s three-torus gauge extension and winding and wave lower bounds, and the conditional annulus exchange in MA59, before relying on them for a spectral or matching claim.
 
+
+- 20 December 2026 UTC, [slow-sector handoff](gap--slow-sectors.md) and [RU105](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.md). For matched-edge, test the same centered prediction after two successive placements with independently redrawn cap interiors. Bound recovery by changing transverse corridors using the ordinary spatial plaquettes and the actual posterior flag likelihood. Seek a uniform positive half mean square change over $O(j)$ moves in RE105 §3 at $aj\to D>0$, $a\downarrow0$, $an\to\infty$. Erasing every fixed winding path is insufficient by the changed spatial interaction in CW105. Keep the distinct pressure, total matching and full vacuum tests open.

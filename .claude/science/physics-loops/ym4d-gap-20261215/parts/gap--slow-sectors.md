@@ -3,6 +3,10 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 105 handoff.** [Results, limitations and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources105-slow.md). [RU105 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.md) bounds the chance of any connected untouched set of logarithmic size during stationary spatial redraws, conditional on an arbitrarily rare persistent success. The estimate holds on all growing sides. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WRAP105.txt).
+
+**Next proof step for [gap](gap.md).** Bound how much a centered prediction can persist using a different winding corridor after each shift. Compare independent cap draws through the next flag rule with the actual spatial plaquettes. CW105 defeats an argument using the geometry of untouched edges alone.
+
 **20 December 2026 UTC, scope tests.** [PX105](../../../../../research/mass-gap/ym4d-20261215/followup/period105extra.md) improves the conditional column cross-ratio exponent to $2.71\beta$ with a polynomial prefactor. [TB105](../../../../../research/mass-gap/ym4d-20261215/followup/tensor105barrier.md) shows a positive lower coefficient at every fixed length and even for $l=o(\beta/\log\beta)$ on realizable exterior pins. [WS105](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105strip.md) reaches a localized strip without assuming its conditional row function stays local. [SM105](../../../../../research/mass-gap/ym4d-20261215/followup/smooth105.md) extends MC105 to every fixed smooth local gauge-invariant function at the same normalization and separated points. [Four-step tests](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD105EXTRA.txt), [adverse tests](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR105BARRIER.txt) and [joint marginals](../../../../../research/mass-gap/ym4d-20261215/followup/WILSON105STRIP.txt).
 
 **Next proof step for [gap](gap.md).** Stop optimizing fixed-length worst-case pins for a subexponential cost. Test the weighted probability of persistent transverse fields on the actual conditional trajectories. Check the fixed common terminal in WS105 before using it for a union of supports. Keep the smooth comparison on the chosen short scaling separate from total matching.
@@ -209,6 +213,8 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## Obligations
 
+- argued: RU105 given RE105, RC55 and PS105 -> matched-edge, untouched connected sets
+
 - argued: PX105 and TB105 given TC105, WS105 given WR105, SM105 given MC105 and XC70 -> matched-edge, restrictions and controls
 
 - argued: RE105 given WG56, RC55 and PS105 -> matched-edge, spatial-interior redraws
@@ -331,6 +337,8 @@ lease_until: 2026-12-20T08:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), challenge RU105 on the weighted union over paths before conditioning, the adaptive trial indices and changing corridors. Preserve the pressure and full matching obligations.
 
 - For [gap](gap.md), check the midpoint covariance in PX105, staple realizability in TB105, terminal extension and singular pair in WS105 and the conjugation contractions in SM105. The strip extension has had less review.
 

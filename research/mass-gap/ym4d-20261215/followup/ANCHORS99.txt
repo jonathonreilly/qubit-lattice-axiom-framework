@@ -1,0 +1,8 @@
+points 240 edges 602 failure count dropping strips 261
+smallest reference length 0.2294519
+eight-corner antipodal average vanishes
+coarse side 8 levels 3 wraps 192
+coarse side 11 levels 4 wraps 363
+coarse side 29 levels 5 wraps 2523
+coarse side 64 levels 6 wraps 12288
+peak bytes 34340864

@@ -1,0 +1,5 @@
+Ordered histories conserve squared norm. Mixed tests: 15
+Nonzero shared-neighbor terms lost by requiring distinct hits: 1
+Direct and expanded two-column costs agree. Wrong overlap sign rejected.
+Noncommuting stationary posterior scans: 2, 3, 8 and 11 moves
+One-sided covariance control and 127 failed-group exponents passed.

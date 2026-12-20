@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max112
-lease_until: 2026-12-20T15:15:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max113
+lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [SL113 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/slab113.md) uses one spatial row through a tensor product of location spaces. On the original moving periodic crossing, $G_B\le S^{\gamma+o(1)}$ and $\limsup Z_{\lceil m S^a\rceil}<2$ would give the physical edge $(3-\gamma)/C$, simple vacuum and volume-first matching even for all buffered local families of bounded raw second norm if $a+\gamma<7/44$, or $<40/99$ with MP112’s D15 inputs. Bounded families allow $a+\gamma<1$.
+
+**Next proof step.** For joint-heat test both ordinary circles on the same running. The early upper, late exclusion, interacting identification and independent verification remain open.
 
 **20 December 2026 UTC.** [Round 112 handoff and (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources112-slow.md). At $CL=13/4$ the forced residual makes $G_B\le\log2+O(S^{-1/16})$ sufficient on the stated moving calibration. A single unconditioned thermal affinity test suffices as well.
 
@@ -397,6 +401,8 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## Obligations
 
+- argued: SL113 on (1), using FT112 §5, CQ111 and RL111 for the moving matched claim and optionally MP112 §3 -> joint-heat and matched-edge, rare-event coverage
+
 - argued: BA109 on the exact normalized transfer, round 109 (1) given the heat margin and MI107, MC107 and PV109 hypotheses -> joint-heat, zero sector and matched-edge
 
 - argued: AD109a given AD109 and the hemisphere fillings, BP109 given the displayed pin inequality where required -> matched-edge, packed regions and full-row resolution
@@ -658,3 +664,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Challenge the common-radius argument under event weighting in MP112 and the conditional density used for the pilot in TD112 (10).
 
 - Audit the growing periodic product with both spectral indices, the two orders of spatial and temporal projection in FA112 §3 and the threshold constants in FL112.
+
+- Recheck the closing trace on the shared row in SL113, the relative product error in (7) and the order of the two grids.

@@ -1,0 +1,31 @@
+System-wide memory free percentage: 73%
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Check2515.rest_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.rest_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.shear_from_pair' depends on axioms: [propext, Quot.sound]
+'Check2515.rest_upper_only' depends on axioms: [propext, Quot.sound]
+'Check2515.control_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.face_table' does not depend on any axioms
+'Check2515.pp_two_contractions' does not depend on any axioms
+'Check2515.one_contraction_is_stress' does not depend on any axioms
+'Check2515.distinct_faces_flip_odd' does not depend on any axioms
+'Check2515.time_axis_signs' does not depend on any axioms
+'Check2515.induced_trace' does not depend on any axioms
+'Check2515.shear_axis_normalization' does not depend on any axioms
+'Check2515.weighted_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.sphere_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.shear_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.crossed_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.short_distance_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2515.lean:191:45: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Check2515.sign_failure_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2515.q_normalization' does not depend on any axioms
+'Check2515.anomaly_constants' does not depend on any axioms
+'Check2515.radial_constants' does not depend on any axioms
+~/.elan/bin/lean -j1 -M 4000 Check2515.lean  1.38s user 0.38s system 46% cpu 3.764 total
+exit=0

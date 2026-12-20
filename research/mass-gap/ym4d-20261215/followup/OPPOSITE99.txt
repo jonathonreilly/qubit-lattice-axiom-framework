@@ -1,0 +1,16 @@
+period 6 noise 0.0 tail -4.4408921e-16 2 CMI 1.64308981e-16 wrong 2.22044605e-16
+period 6 noise 0.3 tail 0.0091788289 2 CMI 0.0185472843 wrong 0.00917499094
+period 6 noise 0.9 tail 0.0189759192 2 CMI 0.0384107604 wrong 0.0189756632
+period 6 noise 1.0 tail 0.0192859515 2 CMI 0.0390454201 wrong 0.0192859515
+period 10 noise 0.0 tail -4.4408921e-16 2 CMI 0 wrong -0
+period 10 noise 0.3 tail 0.000307747811 2 CMI 0.000616207 wrong 0.000307743927
+period 10 noise 0.9 tail 0.000643543529 2 CMI 0.00129010559 wrong 0.000643543137
+period 10 noise 1.0 tail 0.000654184086 2 CMI 0.00131151568 wrong 0.000654184086
+bridge period 6 max precision ratio 3
+bridge period 8 max precision ratio 3.9999999
+bridge period 32 max precision ratio 15.999988
+bridge period 128 max precision ratio 63.999147
+one soft level 8 period 6 defect 0.690955533
+one soft level 32 period 8 defect 0.693131922
+one soft level 128 period 10 defect 0.693147087
+peak bytes 28213248

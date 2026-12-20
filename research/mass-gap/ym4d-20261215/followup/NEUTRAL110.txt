@@ -1,0 +1,6 @@
+orbit pairs: 16 character tests: 432
+zero, uniform, opposite and identical pinned totals: (0, 1, 0, 8)
+cyclic grid containments: 304000 dyadic price tests: 20
+synthetic loss comparisons: 2000 hidden-orbit margin: 0.5
+pinned scalar threshold equalities: 4
+Finite checks passed. No physical Wilson bounds inferred.

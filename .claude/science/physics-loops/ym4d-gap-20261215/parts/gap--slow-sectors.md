@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max109
-lease_until: 2026-12-20T12:13:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max110
+lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [NS110 (1)–(2),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/neutral110.md) averages actual extension placements and prices crossing boxes. Under the phase inputs it bounds the spread of each whole product by the pressure cost and four symmetry orbits. Other small losses are allowed outside these tests.
+
+**Next proof step.** For matched-edge try a single cubic scalar by reflecting a local event across the entire auxiliary spatial cube. When heat allows two low levels, rotate a two-mark correlation on the four-cube to isolate transitions between those levels. The physical heat upper and a nontrivial total match remain open.
 
 **20 December 2026 UTC.** [Round 109 handoff and shrinking purity margin (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources109-slow.md). [BA109 (7)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/balance109.md) gives an unbiased finite Wilson log-purity estimate in expected $O(N\log(\beta N))$ restricted draws. Generating the draws remains expensive. AD109a §§2,5 include both bit-failure charges.
 

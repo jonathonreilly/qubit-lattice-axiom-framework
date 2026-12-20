@@ -3,6 +3,10 @@ lease_until: 2026-12-20T12:23:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [AD109a (1),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/exterior109.md) removes the bit for the full bounded-energy band on the stated scales. It permits deleting a fixed fraction inside a growing region of radius $o(\beta^{1/5})$ for fixed hole size. [BP109 (4),(9),(12)](../../../../../research/mass-gap/ym4d-20261215/followup/bochner109.md) compares common pins and controls the fine resolution of an entire Wilson row. A gapless scalar passes the pin comparison even at positive density.
+
+**Next proof step.** For matched-edge control the signed pin term BP109 (6) across many such regions. Test change in the retained prediction at the physical rate even if that term is small. A fixed fraction of the full physical volume is still out of reach.
+
 **20 December 2026 UTC.** [PV109 (2),(7)](../../../../../research/mass-gap/ym4d-20261215/followup/phase109.md) bounds the dimension of the matched zero space by the exponential of a lower limit of ordinary torus pressure excess, given MI107’s phase and totality inputs. [PC109 (3a),(6)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/code109.md) isolates the Wilson sheet overlap. With artificial sheet weights even deleting a vanishing fraction can destroy the leading mode at either limiting rate.
 
 **Next proof step.** For matched-edge exploit the actual Perron weight beyond the first temporal sheet. For matching bound PV109 (9) on two reflected products at one scaling and test the unmarked pressure excess against log two.
@@ -304,6 +308,8 @@ lease_until: 2026-12-20T12:23:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: AD109a given AD109 and the hemisphere fillings, BP109 given the displayed pin inequality where required -> matched-edge, packed regions and full-row resolution
 
 - argued: PV109 on MI107, MA63 and the stated pressure bound, PC109 under its specified sheet laws -> matched-edge and zero sector
 

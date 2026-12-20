@@ -1,0 +1,4 @@
+shell tests 18624
+one-step strip reorderings 7920
+thin and full geometric recurrences passed through 100 scales
+packed arrays distinguish the two prices

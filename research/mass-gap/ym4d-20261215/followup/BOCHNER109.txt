@@ -1,0 +1,6 @@
+two binary sites: Lambda = 44/35 a* = 87/143 eta = 33/65
+commutation, (4), (5), (6) verified on 26 readings
+side 4, j = 4 physical return >= 3/4 checkerboard residual < 1/32
+side 4, j = 16 physical return >= 15/16 checkerboard residual < 1/512
+side 4, j = 64 physical return >= 63/64 checkerboard residual < 1/8192
+side 4, j = 256 physical return >= 255/256 checkerboard residual < 1/131072

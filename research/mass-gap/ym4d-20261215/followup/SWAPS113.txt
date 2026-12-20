@@ -1,0 +1,4 @@
+Exact assignment odds matched on 162 tables.
+Harmonic second moment matched through coefficient 128.
+Majority tail bound held at three exact probabilities.
+Sharing the assignment changes the independent-bit experiment.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [EP113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint113.md) uses both ends of the finite trace and a different pitch on the last coordinate. Together with CR113 §5, $G_B=o(S)$ and $Z_{s/4}\to1$ now suffice on the original crossing for simple vacuum, volume-first matching and physical edge $2/C$ on all uniformly bounded buffered local families. [BS113 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/swaps113.md) prices exact joint full-swap bit draws for the log purity. A microscopic draw may still be exponentially costly.
+
+**Next proof step.** For joint-heat test the sublinear early upper and the late balanced bit on the same calibration. At a merely linear early upper test entropy relative to the product of line marginals. Neither heat bound nor interacting identification is established.
+
 **20 December 2026 UTC.** [RC113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/robust113.md) selects a different coupling by one prescribed smoothed gated curvature reading. The tilt exceeds the full pressure comparison cost, yet deleting a Ward patch changes its log density by $O(m^{-2})$. On the specified short-distance inputs the same two-delay motion survives on the ordinary four-cube and uniformly in all stationary volume-first laws, without either thermal upper.
 
 **Next proof step.** For matched-edge test the early log heat on this separate running. A common moving expectation does not equate the laws or identify interacting continuum fields. Keep the original crossing for direct comparisons.
@@ -421,6 +425,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: EP113 given (1) on MC113’s two-arc estimate, BS113 given exact joint assignment samples -> joint-heat, endpoint and replication price
+
 - argued: RC113 on W10, PV109, RL111 and MP112 endpoint inputs -> matched-edge, simultaneous moving mark
 
 - argued: CR113 §5 on Z_{s/4} tending to one with MC113 (1), BH113 on its bit-flip and earlier log-heat bounds -> matched-edge and zero sector
@@ -706,3 +712,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Check the order of weak limits, parity projections and dyadic summation in CR113, and the common Gaussian cut and midpoint posterior in BH113.
 
 - Recheck the averaged link-interchange errors and the normalization of deleted tilt terms in RC113.
+
+- Check the unrestricted ratio band of EP113, the weak-limit removal of small angles with CR113 and the distinction between shared and individual bit draws in BS113.

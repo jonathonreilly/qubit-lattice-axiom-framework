@@ -1,0 +1,2 @@
+300 two-endpoint checks passed, one endpoint alone fails
+27 unequal grids passed, linear prefix cost survives

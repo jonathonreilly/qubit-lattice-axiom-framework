@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [MC114 §3a](../../../../../research/mass-gap/ym4d-20261215/followup/match114.md) selects an eligible ergodic phase locally in variation by a single gauge-invariant event on a remote Wilson boundary for every $w=o(s)$, without a heat upper. The log selection cost is $A+o(1)$ for widths $m\log S$ under SA114 (1). The two-row version in (1) instead requires $w(1+A)=o(s)$.
+
+**Next proof step.** For matched-edge test the unselected boundary response in MC114 (5) at that probability, including the rare events. RC113 and the selected construction give motion on their named inputs. The early upper, unselected agreement and interacting identification remain open.
+
 **20 December 2026 UTC.** [WH114 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/heat114.md) bounds changes of every balanced row bit by weighted boundary area. A large late trace forces a small boundary for a repeated three-row reading, via a Gaussian interpolation with the backward weight retained. The scalar control attains the scale.
 
 **Next proof step.** For joint-heat seek the perimeter lower on these actual Wilson averages at one admissible window, or exhibit a balanced counterexample. A soft oscillator passes the early heat test and fails this lower. The required lower and interacting construction remain open.
@@ -453,6 +457,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: MC114 on PV109, MA63, PE55 and the specified phase hypotheses -> matched-edge, remote selection and local total variation
+
 - argued: WH114 on the ordinary Wilson factorization -> joint-heat, late normalized upper from a restricted perimeter test
 
 - argued: CR114 on HP113, LM113 and BH113 -> joint-heat, adaptive history and late balance tests
@@ -768,3 +774,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Check the two different conditioning orders in CR114, the sparse trigger example and the logarithmic floor on the separation of periods.
 
 - Verify WH114’s transport differential and return-weight cancellation, averaging gradients with overlapping rows, and the dimension-free balanced cut.
+
+- Audit MC114’s endpoint entropy subtraction, clipping of the likelihood, projection onto the smaller boundary and purification at vanishing probability.

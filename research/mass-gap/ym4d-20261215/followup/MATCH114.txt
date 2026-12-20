@@ -1,0 +1,4 @@
+glued KL 0.2582772584, shared endpoint information 0.01645817616
+sum of reduced block costs 0.1055804916
+color cost, cell subdivision, visible and hidden controls passed
+both clipping branches, boundary projection, interior failure and additive cost passed

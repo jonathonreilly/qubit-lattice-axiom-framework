@@ -3,6 +3,10 @@ lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CP110 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/period110.md) uses both copies of each ordinary prefix. Under the stated ordering it bounds $n^2+n+1$ winding contributions by $C(n^2+n+1)e^{-cn/\beta}$ for $n\ge\beta$. It also localizes the signed sum on the remaining links and bounds the integrated cost of the mixed logarithms.
+
+**Next proof step.** For joint-heat estimate the remaining $2n^3-n^2-n$ terms with all winding values still pinned. The local exponential moment pays for discarded tails but gives no cancellation across the physical interval.
+
 **20 December 2026 UTC.** [SH110 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/shear110.md) bounds the total coarse and fine bias for a simultaneous family of gauge-invariant sums under the true doubled-circle restrictions. On the stated logarithmic scales only an $O(\log\beta/\sqrt\beta)$ fraction of the angular coordinates remain to be charged, but they can carry the whole signal.
 
 **Next proof step.** For joint-heat estimate the shared inputs given the sums. Retain the cost of repeated conditioning and the terminal angular seams. A control with a single arbitrarily slow state passes all the early tests.

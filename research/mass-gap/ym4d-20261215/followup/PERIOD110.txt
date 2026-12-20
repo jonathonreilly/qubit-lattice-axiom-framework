@@ -1,0 +1,25 @@
+100 positive transfers, 1200 full histories, minimum and maximum
+Delta 0.00154043 0.02225663
+log trace upper 0.00154071 0.02226968
+U_half 0.00154091 0.02232335
+largest |p-q| 0.00015730 0.00307596
+w, E A, sqrt(w) E trials, sqrt(w) E A^2 1.0 0.0 1.0 0.0
+w, E A, sqrt(w) E trials, sqrt(w) E A^2 0.5 0.6931472 1.1400353 0.8173132
+w, E A, sqrt(w) E trials, sqrt(w) E A^2 0.02 3.912023 1.5893951 4.5998973
+w, E A, sqrt(w) E trials, sqrt(w) E A^2 0.001 6.9077553 1.7275643 6.2619478
+w, E A, sqrt(w) E trials, sqrt(w) E A^2 0.0001 9.2103404 1.757982 6.7611429
+beta, b/beta^1.5, radial moment, integrated inverse root 2 19.031388 1.931631 6.575411
+beta, b/beta^1.5, radial moment, integrated inverse root 10 18.536345 2.704414 10.196799
+beta, b/beta^1.5, radial moment, integrated inverse root 100 18.431406 2.817679 10.785054
+beta, b/beta^1.5, radial moment, integrated inverse root 1000 18.421032 2.827365 10.837458
+seed beta, annulus mass, partial aligned returns at 8 beta and 32 beta 2 0.0247303 0.5333812 0.000957
+seed beta, annulus mass, partial aligned returns at 8 beta and 32 beta 10 0.0257446 0.5746134 0.001255
+seed beta, annulus mass, partial aligned returns at 8 beta and 32 beta 100 0.0283589 0.5844215 0.0013329
+side, axial readings with earlier products exterior 4 21
+side, axial readings with earlier products exterior 7 57
+side, axial readings with earlier products exterior 14 211
+negative prefix log decrease on a discrete orthogonal ensemble -1.6896961
+S 64 fixed signed upper, massless log lower 0.031249999 11.925554
+S 512 fixed signed upper, massless log lower 0.00390625 1007.2506
+S 4096 fixed signed upper, massless log lower 0.00048828125 262264.03
+All finite checks passed. No Wilson large-volume estimate tested.

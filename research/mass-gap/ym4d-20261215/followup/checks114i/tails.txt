@@ -1,0 +1,8 @@
+b 2 faces by incidence [(1, 96), (2, 96), (4, 24)] one-color rank 7 temperature quotient ok
+b 3 faces by incidence [(1, 216), (2, 432), (4, 216)] one-color rank 80 temperature quotient ok
+b 4 faces by incidence [(1, 384), (2, 1152), (4, 864)] one-color rank 351 temperature quotient ok
+edge tilt 16 cost 4.3178022 dual 4.25
+edge tilt 128 cost 4.2597161 dual 4.25
+edge tilt 1024 cost 4.2512831 dual 4.25
+edge tilt 8192 cost 4.2501623 dual 4.25
+middle record 81 exact identities, density bound ok

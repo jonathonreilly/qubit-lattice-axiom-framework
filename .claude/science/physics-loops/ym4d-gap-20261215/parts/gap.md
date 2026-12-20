@@ -3,6 +3,8 @@ lease_until: 2026-12-20T05:18:06Z
 
 ## State of attack
 
+**20 December 2026 UTC, spatial bisection.** [BS99](../../../../../research/mass-gap/ym4d-20261215/followup/bisection99.md) 10a0c8307 and [WP99](../../../../../research/mass-gap/ym4d-20261215/followup/winding99.md) 979997931 improve the TP65 per-site pressure error to $O(\beta^{-1/2}\log^{5/2}(2\beta))$. Segment products retain independent Haar reference. The mixed cubic contraction is paid for by the temporal winding determinant. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/winding99.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WINDING99.txt) at f8c480bd7. [Prior and next test](../prior/round99.md). Use the actual common field at full coupling in CG98. Attempt the upper on its terminal interval by predicting the opposite crossing from the noisy incidence sum. The signed pressure upper at arbitrarily long periods at fixed coupling is open.
+
 **20 December 2026 UTC, full-strength Wilson comparison.** [EH98 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.md) keeps $t=\beta$ in CG98 at f3bc68910. The initial connected integral through precision $u$, plus the conditional entropy of the history, is at most $CV u^2/\beta^2$ for $u\le c$ and $CV(u/\beta)^{1/4}$ for every $u\le\beta$, uniformly for $V=s^3\ge\beta\ge2$, even $s\ge8$, even $B\ge6$. This removes the unknown heat from CG98 (8a) and gives subextensive cost through **any** $u=o(\beta)$. The translated grid and common vertex gauge in the reference keep the two neighboring rows together. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY98.txt).
 
 **Next proof step.** At $L=as\to\infty$, $a\to0$, $aB\sim C_*\log L$, bound the integral of the two-seam conditional-mean covariance on $\epsilon\beta\le u\le(1-\epsilon)\beta$ **under the square-root tilt**, before bounding either mean separately. Keep a quantitative dependence on $\epsilon$ to treat both ends on the same physical scale. Massless Bose heat still fits the present upper allowances. A growing log allowance can also miss a single level at $L^{-2}$. Seek $e^{-g aB+o(aB)}$ for the whole defect to exclude every such normalized survivor, or the GA30 log allowance together with the MC98 phase, totality and nontriviality inputs at 379a88d28. The latter are unproved on an intended matched sequence. Preserve the separate exterior comparison in the round 97 selection. Same-family, separate-context work only. Current main rules at 8b11ae2bb. No independent check, physical lower edge, continuum construction or general-group conclusion.
@@ -281,6 +283,8 @@ lease_until: 2026-12-20T05:18:06Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BS99 and WP99 given BR65 and H17.3 -> pressure-complement, enlarged joint window for the full signed coefficient
 
 - argued: EH98 given CG98 and AT97c -> pressure-complement, full-strength initial precision and conditional entropy
 
@@ -663,6 +667,8 @@ lease_until: 2026-12-20T05:18:06Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check BS99 (1)–(4) at 10a0c8307 and WP99 (3)–(8) at 979997931 for pressure-complement. Test the exact Haar section, the two-row chord recurrence and the contraction with arbitrary twists. Controls f8c480bd7. Independent verification open.
 
 - Check EH98 (2)–(7) against the common-gauge normalization, conditional entropy, translated grids and wrapping links. Also check CG98 at f3bc68910, DG98 at 5340313e0 and MC98 at 379a88d28, especially the suffix tests and the totality assumption.
 

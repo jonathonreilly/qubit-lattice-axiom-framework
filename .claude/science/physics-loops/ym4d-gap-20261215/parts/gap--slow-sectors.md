@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, quantitative path bound.** [TP104 (P1)–(P3)](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.md) makes [TL104](../../../../../research/mass-gap/ym4d-20261215/followup/theta104.md) at 08b158653 explicit. Put $b=\beta^{1/3}$, $q=\max\{b^{-1/11},(b/s)^8\}$. For sufficiently small $q$ on the stated inputs the full centered norm has $-\log(1-r_1)\le C s^3 q^{3/20}$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/THETA104POWER.txt).
+
+**Next proof step for [gap](gap.md).** Increasing path length alone still pays an extensive fluctuation cost. Test the mixed term in TL104 (16) after adding the two opposite changes of frame, with the conditional covariance kept inside the difference. At $\beta=s$, $a=s^{-1/2}$ the control of energy $e^{-\sqrt{s^3}}$ still passes (P1). Physical contraction would require loss at least of order $a$ per step on the relevant matched space.
+
 **20 December 2026 UTC, simultaneous exceptions.** [OF104 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flags104.md) removes OW104's restriction on growth of the number of boxes by recording the outer endpoints of a small flagged set. The norm of every prescribed simultaneous flag event costs at most $\alpha^{|D|}$. The independent coins use the true path and the exact stationary law. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/flags104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/FLAGS104.txt).
 
 **Next proof step for [gap](gap.md).** Prove crossing for all small sets on two displaced wall grids, now with their actual flag locations. The averaged number of flags alone cannot control a rare survivor. The precision still depends on record size. Retain the TL104 exchange test under the same running.
@@ -275,6 +279,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check TP104's moving spectral function, the $s^{-2}$ momentum cell error, and the first and second path lengths in (P3).
 
 - For [gap](gap.md), check TL104 (5), the constant-mode determinant in (6), the two choices of gauge in (12)–(19), and the conditional measures and shared length of both trials in (20).
 

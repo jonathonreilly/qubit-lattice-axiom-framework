@@ -1,0 +1,2 @@
+Taylor factors and their product agree at 12 test arguments.
+Exponents: q^(3/20), beta^(-1/220) when s >= beta^(89/264).

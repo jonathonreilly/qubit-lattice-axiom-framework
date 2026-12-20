@@ -3,6 +3,10 @@ lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [NS110a (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/neutral110full.md) matches eight octant marginals at the original pressure cost. A seven-box median tolerates all displaced seams, reducing NS110 to the neutral cubic scalar at zero momentum alone. The ratio $2(1-e^{-d})/g_0$ still needs a strict margin with $md\to0$.
+
+**Next proof step.** For vacuum bound the scalar loss and pressure defect at one common side. Test the stationary median of a reflected difference for a nonstatic product. Keep the positive-energy estimate on the full matched complement separate.
+
 **20 December 2026 UTC.** [OP110 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor110.md) prices angular bias along one ordinary Wilson row. A product of bounded factors gives exact purity. The signed implementation has bounded second moment with a quadratic count in the depth of the path, in units of independently generated restricted circles.
 
 **Next proof step.** For joint-heat test the product over the shared angles in SH110 and earlier measured regions on the same row. For a direct bound on the whole cutoff complement test (12). A positive mass is not implied by a few small factors.

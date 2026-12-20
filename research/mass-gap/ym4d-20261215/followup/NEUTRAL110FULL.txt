@@ -1,0 +1,4 @@
+Eight-marginal symmetry and dual checks: 24 laws on 256 states
+Seam grids: 357 sides, 79026 axis placements, 182784 mask triples
+Scalar affinity tests: 1500 pinned threshold equalities: 5
+Finite comparisons passed. No Wilson sector estimate inferred.

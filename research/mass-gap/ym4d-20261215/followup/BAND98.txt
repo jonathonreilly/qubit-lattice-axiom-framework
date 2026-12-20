@@ -1,0 +1,5 @@
+signed tangential trace powers [Fraction(21, 1), Fraction(-31, 1), Fraction(241, 1)]
+corridor length 5 connected fraction 1.86498e-06
+corridor length 11 connected fraction 3.4001e-12
+corridor length 33 connected fraction 3.07497e-33
+affinity 34/65 likelihood second moment 4033/64

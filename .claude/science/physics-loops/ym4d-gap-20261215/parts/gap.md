@@ -3,6 +3,8 @@ lease_until: 2026-12-20T02:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, the connected seam at full coupling.** [SB98 (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/band98.md) bounds arbitrary degree restrictions on parallel links of the ordinary normalized Wilson transfer. As $\beta$ grows with $V=s^3\ge\beta$, assignments outside a suitable interval $[c V\sqrt\beta,C V\sqrt\beta]$ carry at most $e^{-H V}$ of both the excited trace and the full connected open-end numerator, for prescribed $H$ with constants depending on it. This is relative, uniformly for $B\ge6$ and any rank-one subtraction. The measured degrees are inside the convolution. Reweighting independent samples directly from $t=o(\beta)$ has exponentially large likelihood variance even on one orientation. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/band98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/BAND98.txt). Retire continuation by low total representation order. Bound the remaining signed open-end correlation in the retained interval at $aB\sim C_*\log(as)$. An unchanged spin law allows an arbitrarily slow extra factor. No physical rate or independent verification.
+
 **20 December 2026 UTC, hidden sectors.** Continue [the slow-sector handoff](gap--slow-sectors.md) at f0cbe4049 after the round 97 selection. CR59 and MA59 are present. [CR98 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic98.md) gives a strictly positive degree-$s$ difference between the full and center-neutral seam tests on the ordinary Wilson torus. In a separate quaternion-group cycle even the neutral test first responds at degree $2s$. Identical zero data at bounded positive orders allow both a fixed-mass edge and a collapsing one, with arbitrarily small overlap. [Exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC98.txt). Discard extrapolation by low orders alone. Next test the entire connected remainder by the actual temporal spin distribution at $\beta$, uniformly over the low-energy subspace. Keep every wrap and the true seam normalization. A small log heat still leaves the zero sector and nontrivial continuum identification open. Same-family work, independent verification open.
 
 **19 December 2026 UTC, round 97 selection.** [Prior and tests](../prior/round97.md). Try both signs of the exterior comparison after LO96. Test an upper at fixed reveal probability against a local positive-energy excitation with all older readings present. Check the Gaussian precision derivative without deleting the old noisy record. The endpoint upper and continuum contract remain open.
@@ -267,6 +269,8 @@ lease_until: 2026-12-20T02:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SB98 given CT20 and CP97c -> pressure-complement, local kinetic degrees and relative connected tails
 
 - argued: CR98 given the full Wilson transfer -> pressure-complement, center response and neutral control
 
@@ -635,6 +639,8 @@ lease_until: 2026-12-20T02:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Test SB98 at full coupling, especially signed tangential insertion and the arbitrary rank-one subtraction. Check CR98 at f3c8e9b5f on the full and center-neutral trace before using weak-seam data.
 
 - Check DT96 5622b3032 and PC96 a119c70cd. Verify the translated overlapping good cubes, cell traces, signed face filling, neighbor tree difference, low-mode covariance on restricted cells, finite rotation charge, noisy test and all scales. Test the information comparison of heat and ambient noise per changed coordinate. Controls 73aa300c6.
 - Check CY96 2bd118db6, TH96 38589ff78 and BA96 d579a83c4. Recompute the Haar Jacobian, conditional precision and affine skew term, transfer of the exact cycles, common gauge at the noisy row, frequency sum and subcritical mask moments. Test the two-arm chart change including the next temporal deviations, root price, parallel edges and both transport orientations. Controls 73aa300c6.

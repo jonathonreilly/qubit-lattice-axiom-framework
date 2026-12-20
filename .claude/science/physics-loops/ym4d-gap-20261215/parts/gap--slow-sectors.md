@@ -3,6 +3,10 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, one sparse spatial interface.** [SW101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/wall101.md) removes both neighboring labels in the ES100 redraw at the price of one vertical grid of actual wall links through the opposite strip. On compatible sizes one may take strip half-length $\lfloor\sqrt B\rfloor$ and dyadic box side of order $(\log B)^{1/3}/(\log\log B)^2$. The cost per site still vanishes uniformly for $2\le\beta\le V$. No complete row or seam is given. The new dyadic frame uses boundary data only on the wall. This is a mean estimate, without a cross-ratio bound for arbitrary pins. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/wall101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WALL101.txt).
+
+**Next proof step for the main part.** Bound the information common to two shifted grids about $G$ given $U_u$, using the actual Wilson spatial action. A sparse fraction of each layer over $\sqrt B$ layers can carry extensive information. A small difference of two predictions would not rule this out. Keep DP101's signed interior estimate and MC101's centered lower test separate.
+
 **20 December 2026 UTC, independent masks and ordered matching.** [HM101 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/locality101-extra.md) controls independent omissions on the original Gaussian seam at unchanged precision. The loss density at fixed coupling is $O_\beta(p^2)$ in omission probability, after space first then period. For plaquette detours the cost is $O(p^{1+\nu})$ with absolute constants. [DP101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/period101.md) isolates a compact signed covariance integral by averaging a displacement of the product threshold $tr=4\beta^2$ with fresh observations. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/period101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD101.txt). [MC101 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/matching101.md) bounds conditional variance below at every boundary for the cube action. This pays for an upper on every fixed ordered product of the pressure-normalized mark under the named phase assumptions, giving the MC100 placement input and simplicity on that completion. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING101.txt).
 
 **Next proof step.** The cost for each fixed positive omission probability can still be extensive. Seek a relative bound on the loss using the information remaining after prior omissions. Keep DP101's two covariance terms together. For MC101 seek one nonzero centered reflected norm on a fixed interval of physical separations. The conditionally simple completion might contain only the vacuum. No physical edge or total match is established.
@@ -87,6 +91,8 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## Obligations
 
+- argued: SW101 given DG98, AT97c, ES100 and CP100 as indicated -> connected-seams
+
 - argued: DP101 and HM101 given ES100, CP100, SP95 and SD101 as indicated -> connected-seams
 - argued: MC101 given the stated phase, cone and matching inputs, with separate DA33 and heat claims -> face-match
 
@@ -169,6 +175,8 @@ lease_until: 2026-12-20T04:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), challenge the boundary compatibility, endpoint order, removal of all neighboring labels and mean information price in SW101. No claim for a prescribed wall or for independent draws with no wall.
 
 - Challenge DP101's threshold and moving-boundary price, HM101's forgotten masks and MC101's double-adjoint expansion, uniform boundary errors and suffix-frequency estimates. Reconcile with [gap](gap.md) when available.
 

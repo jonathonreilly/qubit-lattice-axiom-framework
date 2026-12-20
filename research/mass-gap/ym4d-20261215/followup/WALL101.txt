@@ -1,0 +1,4 @@
+fixed exterior, both central signs, two arms: exact for widths 2 through 5
+side 2 boundary fields agree at all starts, interior changes 1
+side 4 boundary fields agree at all starts, interior changes 53
+side 8 boundary fields agree at all starts, interior changes 1000

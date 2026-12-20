@@ -1,0 +1,4 @@
+Exponents {'cutoff': '-1/2500', 'real': '-1999/2000', 'packet': '-309/2500', 'face': '-9983/20000', 'frame': '-17497/15000', 'tail': '-9/2500', 'hessian': '-23/1250', 'Taylor': '-9483/5000', 'conditional': '-8147/7500', 'squared-error': '-1/625', 'smooth': '-4999/2500'}
+Adjunction 63 missing-DY failures 63
+Private and shared 18/25 128/25
+Disjoint projections 729 nonzero 729 self changes 324

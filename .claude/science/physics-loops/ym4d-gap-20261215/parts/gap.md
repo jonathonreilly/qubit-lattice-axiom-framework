@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:18:06Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 99 handoff.** [Proofs, tests and open estimates](../../../../../research/mass-gap/ym4d-20261215/followup/sources99.md) bd328f1e3. [AF99](../../../../../research/mass-gap/ym4d-20261215/followup/anchors99.md) bounds the initial integral and conditional history entropy by $Cs^3(u/\beta)^{3/5}$ for all periods in EH98. [OC99](../../../../../research/mass-gap/ym4d-20261215/followup/opposite99.md) gives the matching leading pressure by $u\gg\beta/B$ on the joint WP99 window. In particular the tilted interior interval of EH98 is lower order there. This leaves larger $B$ at fixed coupling open.
+
+**Next proof step.** For each fixed $\beta$ use the two opposite Gaussian seam sums $G,Z$ of OC99 (2) on the ordinary period-$B$ circle. Bound $\mathsf I(G;Z\mid G_u)/s^3$ as space then $B$ grow, on a sequence of arbitrarily small fixed $u>0$. For a physical rate test $u=\exp(-\alpha_\beta B)$ with $m_\beta\alpha_\beta$ bounded below and require the corresponding upper on the conditional information. Do not pay the entire history divergence $O(s^3 B\eta)$ of OC99 (9). [NL99](../../../../../research/mass-gap/ym4d-20261215/followup/control99.md) excludes a deduction just from the temporal convolution and an exponential estimate above one threshold. The spatial interaction in NL99 is nonlocal. Retain the separate signed exterior question, total matching and vacuum obligations. Independent review open.
+
 **20 December 2026 UTC, spatial bisection.** [BS99](../../../../../research/mass-gap/ym4d-20261215/followup/bisection99.md) 10a0c8307 and [WP99](../../../../../research/mass-gap/ym4d-20261215/followup/winding99.md) 979997931 improve the TP65 per-site pressure error to $O(\beta^{-1/2}\log^{5/2}(2\beta))$. Segment products retain independent Haar reference. The mixed cubic contraction is paid for by the temporal winding determinant. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/winding99.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WINDING99.txt) at f8c480bd7. [Prior and next test](../prior/round99.md). Use the actual common field at full coupling in CG98. Attempt the upper on its terminal interval by predicting the opposite crossing from the noisy incidence sum. The signed pressure upper at arbitrarily long periods at fixed coupling is open.
 
 **20 December 2026 UTC, full-strength Wilson comparison.** [EH98 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.md) keeps $t=\beta$ in CG98 at f3bc68910. The initial connected integral through precision $u$, plus the conditional entropy of the history, is at most $CV u^2/\beta^2$ for $u\le c$ and $CV(u/\beta)^{1/4}$ for every $u\le\beta$, uniformly for $V=s^3\ge\beta\ge2$, even $s\ge8$, even $B\ge6$. This removes the unknown heat from CG98 (8a) and gives subextensive cost through **any** $u=o(\beta)$. The translated grid and common vertex gauge in the reference keep the two neighboring rows together. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY98.txt).
@@ -284,7 +288,15 @@ lease_until: 2026-12-20T05:18:06Z
 
 ## Obligations
 
-- argued: BS99 and WP99 given BR65 and H17.3 -> pressure-complement, enlarged joint window for the full signed coefficient
+- argued: AF99 given EH98 and AT97c -> pressure-complement, all-period initial precision bound
+
+- argued: NL99 given OC99 (2) for a changed spatial weight -> pressure-complement, obstruction to using only the terminal integral
+
+- argued: OC99 given WP99 and CG98 -> pressure-complement, opposite-seam estimate and joint terminal bound
+
+- argued: WP99 given BS99 and TP65 -> pressure-complement, enlarged window for the signed coefficient
+
+- argued: BS99 given BR65 and H17.3 -> WP99, volume element and spatial gauge bounds
 
 - argued: EH98 given CG98 and AT97c -> pressure-complement, full-strength initial precision and conditional entropy
 
@@ -667,6 +679,9 @@ lease_until: 2026-12-20T05:18:06Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check AF99 (3)–(9) at fca5bfee3 for pressure-complement. Verify the four-corner selection, inverse second moment, common gauge and mixture price, including the wraps. Controls ba9ac31e2.
+- Check OC99 (2)–(9) at 5caf55d07 for pressure-complement. Preserve the square root, the common Brownian path and the joint covariance of the two adjacent remote rows. Controls 798c98174. Check NL99 (1)–(5) at efdd49511 against using a single terminal interval, including uniformity in the gauge twist and the change of spatial action. Controls 337bddcda.
 
 - Check BS99 (1)–(4) at 10a0c8307 and WP99 (3)–(8) at 979997931 for pressure-complement. Test the exact Haar section, the two-row chord recurrence and the contraction with arbitrary twists. Controls f8c480bd7. Independent verification open.
 

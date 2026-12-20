@@ -3,6 +3,8 @@ lease_until: 2026-12-20T20:01:29Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 114i selection.** [Test, pins and failure criteria](../prior/round114i.md). Attack rare-return using the action conditioned on the actual joint event. First test a surface extension with zero cost on flat pins, then compare the surviving amplitudes to IR111i without any imposed supremum. Keep the longer-period upper and the construction open.
+
 **20 December 2026 UTC, round 111i handoff.** [Results, source pins, failures, tests and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources111i.md) 3d4aced0e. [Prior and route tests](../prior/round111i.md). One integration writer, OpenAI Codex. Working arguments only.
 
 [PW111i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/power111i.md) gives the stationary log spectral ratio and a sum of rates for arbitrary connected cuts in moving cubes of side $L\le\beta^{1/1000}$, with all spatial interactions present. The order $1/L$ is sharp for a full cube. The [VS111i event](../../../../../research/mass-gap/ym4d-20261215/followup/speed111i.md) contains every width $R$ path moving one nearest-neighbour step per time, $L=40(R+1)+1$. Its signed cost after division by one spatial volume is $\le e^{-c B/(R+1)}$ above the stated period threshold, also outside the stationary family. [RM111i](../../../../../research/mass-gap/ym4d-20261215/followup/remainder111i.md) shows that the late remainder has the same exponential rate as the full pressure and rules out recovery at subexponential absolute coefficient cost by the indicated local cuts.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TC114 (7)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor114.md) bounds two separated Wilson path slabs by twice the information in their two near rows. The ordinary $s$-circle row information $I_d=o(S)$ alone replaces the early heat in EP113. The full two-period table is still needed for heat itself. WH114 now spells out $T\gg B$ when using the early upper for the window size.
+
+**Next proof step.** For joint-heat bound the sum of squared covariances with the actual two prefixes. Check the two-period comparison and the missing-exterior counterexample. Keep late control for matching and the zero sector.
+
 **20 December 2026 UTC.** [MC114 §3a](../../../../../research/mass-gap/ym4d-20261215/followup/match114.md) selects an eligible ergodic phase locally in variation by a single gauge-invariant event on a remote Wilson boundary for every $w=o(s)$, without a heat upper. The log selection cost is $A+o(1)$ for widths $m\log S$ under SA114 (1). The two-row version in (1) instead requires $w(1+A)=o(s)$.
 
 **Next proof step.** For matched-edge test the unselected boundary response in MC114 (5) at that probability, including the rare events. RC113 and the selected construction give motion on their named inputs. The early upper, unselected agreement and interacting identification remain open.
@@ -457,6 +461,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: TC114 on the positive transfer and RP114 code -> joint-heat, ordinary row information test and two-period cost
+
 - argued: MC114 on PV109, MA63, PE55 and the specified phase hypotheses -> matched-edge, remote selection and local total variation
 
 - argued: WH114 on the ordinary Wilson factorization -> joint-heat, late normalized upper from a restricted perimeter test
@@ -776,3 +782,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Verify WH114’s transport differential and return-weight cancellation, averaging gradients with overlapping rows, and the dimension-free balanced cut.
 
 - Audit MC114’s endpoint entropy subtraction, clipping of the likelihood, projection onto the smaller boundary and purification at vanishing probability.
+
+- Challenge the convexity and intervening gaps in TC114 (7), the adaptive observation cost and the use of both likelihoods in (9).

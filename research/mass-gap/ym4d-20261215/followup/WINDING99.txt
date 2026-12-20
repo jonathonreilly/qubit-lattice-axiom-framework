@@ -1,0 +1,12 @@
+N 1 edges 12 sums 5 det times lengths 1
+N 2 edges 54 sums 28 det times lengths 4096
+N 4 edges 300 sums 176 det times lengths 19342813113834066795298816
+period 4 W 0.02108407686 scaled square 0.20190643
+period 4 W 6.117487771e-05 scaled square 0.24733591
+period 7 W 0.0002669114997 scaled square 0.011663396
+period 7 W 7.735585026e-07 scaled square 0.014225007
+mixed face cubic -100.0 odd difference -99.9999998
+mixed face cubic -800.0 odd difference -799.999999
+mixed face cubic -6400.0 odd difference -6399.99999
+outside principal chart two logs give the same segment product
+peak bytes 216727552

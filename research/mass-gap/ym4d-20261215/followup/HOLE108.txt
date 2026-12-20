@@ -1,0 +1,4 @@
+cap indicator: full, in-cap, conditioned 5345151/36481600 0 697229/10944480
+mixing opposite pins 10 within 40/121 total 1
+mixing opposite pins 1000000 within 4000000/1000002000001 total 1
+thin taper residual at R=2^(6k): 2^(-k)

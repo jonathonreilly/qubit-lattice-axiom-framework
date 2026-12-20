@@ -3,6 +3,10 @@ lease_until: 2026-12-20T11:19:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [SP108](../../../../../research/mass-gap/ym4d-20261215/followup/pairs108.md) tests the two shifted pairings of three lines. With coherent exterior staples and both neighboring rows fixed, relative matrices alone lose a constant fraction. Keeping the third link reduces the guaranteed loss to order $1/\beta$, sharp on identity pins. The physical example in §5 can have almost coincident row predictions and still lose a fixed fraction in one step.
+
+**Next proof step.** Test the term shared through both neighboring rows and the unselected exterior. Do not infer unconditional tensorization from (1). Bound the low-order collective part left by the weighted test (4).
+
 **20 December 2026 UTC.** [RH108 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hole108.md) controls the actual error of prediction from a row with a fixed hole, without conditioning on either adjacent row. The cost multiplying one-step loss is at most $C_\varepsilon e^{\varepsilon\beta}$ for every fixed $\varepsilon>0$, with an exceptional term exponentially small in $\beta$ times the full squared norm. The surface argument on a punctured frozen plane is the new input. The six CR59 and MA59 files are present.
 
 **Next proof step.** Let the deleted region grow. A new hole in the equator of the surface invalidates the flat completion. Test a growing solid block first and quantify the tilt of the cap on the same scale. A slow macroscopic variable can survive every fixed deletion.

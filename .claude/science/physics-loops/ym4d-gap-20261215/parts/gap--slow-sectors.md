@@ -3,6 +3,12 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, testing the normalization.** [MC103 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/match103.md) takes both endpoint differences before comparing parallel transport to the flat Hessian. At even side $b\ge\beta^{3/2}$ and large coupling it gives $\operatorname{Var}(\beta H)/b^4\ge9/2-C\log(2\beta)/\beta$ uniformly over fixed tangential boundaries. Under the stated phase and mean inputs the old MC101 normalization loses every centered ordered signal for $m\ge\beta^2$ off a set of couplings of finite logarithmic measure. Even a smooth pressure control allows exceptional sequences. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/match103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH103.txt).
+
+**Separate approach.** [TC103 (2)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/theta103.md) sums the directed costs of a projection comparison with shared exterior values. This extends the cycle method to $\beta\le17/40$ and gives a finite-height comparison for caps at general coupling. TL103 reaches further in coupling. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/theta103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/THETA103.txt). The two arithmetic source trails are separate in TL103 §7 and TC103 §6.
+
+**Next proof step.** For [gap](gap.md), seek a positive radial contrast at the new normalization (2) on a specified running. On a discrete trajectory at the old normalization first test (11) on its actual shrinking interval. A simple vacuum in a possibly trivial ordered completion leaves nonzero total matching, full vacuum uniqueness and a positive physical edge open. Retain the signed comparison at large coupling. A perfect enumeration with the scalar charges of TL103 §6 still fails by $\beta=0.813$.
+
 **20 December 2026 UTC, full operator at strong coupling.** [TL103 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor103.md) uses the prescribed parity of the last walk and cancels every monomial missing a temporal cut. Each remaining cut costs at least four degrees. With OA60 §§2–4 this extends the all-sector bound to $0<\beta\le4/5$, every even side $n\ge64$, any prior wait and any further $j$ steps. The surviving normalized return is at most $e^{-0.008j}$. [Reproduction](../../../../../research/mass-gap/ym4d-20261215/followup/tensor103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR103.txt). The first nonzero scalar coefficient occurs at exactly $4B$. This is a lattice estimate. Staying in this range would eliminate a finite-energy centered continuum signal.
 
 **Next proof step.** For [gap](gap.md), sum terms of fixed temporal degree before taking absolute values. The previous absolute expansion already fails on an explicit winding family at large coupling. Preserve the one-row conditional test at general coupling and target the GA30 period with the nonzero matching and vacuum inputs on the same sequence. [CP103 finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/caps103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CAPS103.txt) exercise entropy gains and endpoint divergence only.
@@ -129,6 +135,10 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## Obligations
 
+- argued: MC103 given MC101–102 and specified pressure and phase inputs -> matched-edge, improved variance and normalization obstruction
+
+- argued: TC103 given OD57 and HC72 -> joint-heat, projection and cycle comparison
+
 - argued: TL103 given OA60 §§2–4 -> joint-heat, full strong-coupling norm and first degree
 
 - argued: CP103 given RT102 and, for pointwise one-row recovery, PH70 -> pressure-complement, exact Gaussian production and one-row entropy
@@ -233,6 +243,8 @@ lease_until: 2026-12-20T06:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check the two transported endpoint differences, the mixed commutator count and dependence on the pressure derivative in MC103. Audit TC103's exterior-dependent angles, fixed-holonomy comparison and cap costs.
 
 - For [gap](gap.md), rederive the two-colour parity charges, the factor 12 on a prescribed label and the first winding coefficient in TL103. Independently test all waiting times and distinguish lattice from physical energy.
 

@@ -1,0 +1,2 @@
+star bound < 997/1000, separate envelope > 1
+upper bounds rounded up to millionths 996080 1005308

@@ -1,0 +1,4 @@
+ordered same-link commutators against first derivatives checked
+16 ordered Hessian blocks, missing frame and missing transpose rejected
+mixed difference, quadratic rotation trace and dropped product checked
+flat first and second traces, unprojected count rejected

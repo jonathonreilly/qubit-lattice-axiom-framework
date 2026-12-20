@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 111 handoff and (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources111-slow.md). On the calibrated $s=m^{12}$ sequence the remaining purity test is equivalent within the stated errors to an upper $\sqrt2+O(S^{-4/5})$ on the integral of the square root of the true conditional pair density along its diagonal. A short orbit cannot provide the uniform EO111 two-step comparison.
+
+**Next proof step.** For joint-heat test this diagonal on actual thermal rows, or reject the hypothesis by positive weight below $3/C_*$. Preserve the complete earlier address in SI111 (12). The physical purity bound, independent checks, continuum Yang–Mills identification and full mass gap remain open.
+
 **20 December 2026 UTC.** [RL111 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/refine111.md) reaches the same first crossing by $\beta=m^{25/4}$ for the stated small parameters. The remaining sufficient purity bound is $P_B\ge1/2-O(S^{-4/5})$. On the named phase and annulus inputs this would match even rare events in relative error and give a simple vacuum and edge $3/C_*$ on the whole buffered local completion of bounded raw second norms.
 
 **Next proof step.** For joint-heat test RL111 (2) on the calibrated ordinary row, with no conditioning of the measure on the local gate. Check the competing low-band obstruction. The estimate itself and the Yang–Mills field identification are open.
@@ -497,6 +501,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Verify the calibration and pressure arguments at 52955895a and 5f28a7dc6, and the two normalized scalar traces at 57d675de0.
 
 - Check the translated packet derivative against arbitrary exterior tests, the free time buffer used before counting, and the comparison between the surface and pressure costs in RL111.
 

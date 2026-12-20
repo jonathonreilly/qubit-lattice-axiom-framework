@@ -3,6 +3,8 @@ lease_until: 2026-12-20T23:17:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 120 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources120-slow.md) uses alternating conditional redraws of complete slabs with a fixed physical spacing. For joint-heat the summed initial prediction cost is at most $4G_d-2G_L$ with $d=m$. Bound the total bit weight in the fixed interval $(1-\alpha,1]$ of the paired updates on the actual prefix laws, for one $\alpha>0$, first testing a pair of adjacent shifted partitions. A rank-one compact transfer defeats a separate-link update test but passes the full slab test. Keep TH120's two events and the moving ungated crossing on the same sequence. The collective lower, interacting match and independent verification remain open.
+
 **20 December 2026 UTC.** [NC120 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/match120.md) uses even diagonal repetitions and neutral heat to treat rare buffered readings on stationary cylinders without controlling the leading charged levels. For unrestricted raw second norms the LR114i version needs $a+\delta<7/11$. Rare agreement with volume-first Gibbs laws is open. [CF120 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/confined120.md) bounds WW119 loss by $8(d/b)^2H$ when retaining rows at spacing at most $d$, even after complete redraws between them. For joint-heat change the retained set and test which memory reaches the opposite row. Physical bounds and independent checks remain open.
 
 **20 December 2026 UTC.** [TH120 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/theta120.md) gives a two-event test at one mass scale for the first surviving level, using entirely ordinary or entirely neutral laws. [RB120 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon120.md) improves the exclusion for any fixed rank-$k$ linear reading from exponent $O(k\sqrt\beta)$ to $O(k\beta^{1/3})$ when the strips fit. For joint-heat test a genuinely high-dimensional decision on both self-returning boundaries without changing the two normalizers. Independent review and the full decision upper remain open.
@@ -952,3 +954,5 @@ lease_until: 2026-12-20T23:17:30Z
 - Challenge the open-path square-density cancellation, the common Haar rotation after fixing two gauges, the price of the omitted root averages and the returning-boundary estimate of RB120.
 
 - Check NC120's common even spacings, parity and transfer of the angular shells, and the two disjoint arc sums in CF120.
+
+- Challenge the half-length diagonal bound, fixed-prefix propagation, conditional median tail and artificial paired-sign obstruction of round 120.

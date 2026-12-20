@@ -47,3 +47,26 @@ Indeed at a single good link take $(1+c_3 v^2)^{-1/4}$ as an upper bound. Use th
 For each fixed $\xi$, DA114i and (4) give $E|\phi(\xi)-\widehat G(\xi)|\to0$ with the positive characteristic convention. By dominated convergence its integral tends to zero. The conditional sublaw restricted to $\mathcal B$ therefore has a density converging to the Gaussian density in expected supremum norm by Fourier inversion. One may take regular conditional probabilities on the countable link product, using continuity in $\xi$ for the simultaneous majorant. On a fixed bounded ball this gives expected first-norm convergence. Outside it use the uniform second moment from DA114i (10) and the Gaussian tail, then send the ball radius to infinity. Add (4) to restore the whole law. This proves (1).
 
 The variance in this normalization is present in the raw law and disappears across a positive buffer. Conditional total variation concerns a fixed number of smeared observables, even when their readout varies. It does not control a growing list resolving the whole box, and it provides no estimate of the heat at an interacting trajectory.
+
+## 4. Arbitrarily narrow bins in the central range
+
+There is a further conclusion at a fixed positive physical buffer. Work in the independent profile coordinates above. Allow **any** Borel functions $f_n$ with $E|f_n(X)|^2\le1$ and
+$$
+       \lim_{M\to\infty}\limsup_n E[|f_n(X)|^2 1_{\{|X|>M\}}]=0.    \tag{6}
+$$
+Then the centered reflected norm tends to zero. Condition (6) concerns where the norm sits in **action coordinates**. It allows unit norm on sets of arbitrarily small probability inside any fixed compact region, including far smaller probabilities than the error in (4). For these tests no uniform integrability of their squares is needed.
+
+It suffices by raw contraction to prove the assertion for $f$ supported on $|X|\le M$ at fixed $M$. Call the conditional density of the good sublaw in §3 $p_g(x\mid\mathcal Z)$, and the positive Gaussian density $p_*(x)$. By (5) and inversion the good densities are uniformly bounded, so their expected supremum error tending to zero implies second-norm convergence of that supremum. In particular $E p_g$ is bounded below on the compact set by half the minimum of $p_*$ there, eventually. Thus $\int |f|\,dx\le C_M$ by Cauchy and the raw norm, even if the remaining marginal sublaw is singular. For any exterior $Y$ measurable in $\mathcal Z$, of raw second norm at most one,
+$$
+        E[1_{\mathcal B} f(X)Y]=(E Y)\int f(x)p_*(x)\,dx+o_M(1)
+$$
+uniformly, by the supremum estimate. The same formula for the mean follows with $Y=1$.
+
+For the missing part use [LR114i (1)](likelihood114i.md) at $p=4$, taking $Y$ beyond a sufficiently large fixed multiple of $n$ around a cube containing the supports. The event $\mathcal B$ and its complement are local to that cube. The fourth-thirds norm of $f(X)1_{\mathcal B^c}$ in the true marginal is at most $\Pr(\mathcal B^c)^{1/4}$ by Hölder. Thus
+$$
+          |E[1_{\mathcal B^c} f(X)Y]|
+                 \le e^{C n^4}\Pr(\mathcal B^c)^{1/4}=o(1)
+$$
+by (4). Here take $\mathcal Z$ to be the remote exterior just used. This bound consumes no probability threshold for $f$. Taking $Y$ to be the centered reflected reading across a sufficiently large gap gives vanishing centered return there. Now translate the support back to start at zero and use the positive transfer interpolation of LR114i §2 from this gap to twice the original positive buffer. The ratio of the two gaps is bounded below, which proves the claim. For indicator bins of positive mass $a$ in the compact region the joint probability across the buffer divided by $a$ is consequently $a+o_M(1)$, uniformly even as $a\downarrow0$.
+
+A sequence concentrating its norm at action values escaping all compacts is not excluded by this argument. The minimum density used here has no positive lower bound on the whole space.

@@ -66,3 +66,16 @@ for side in [2,3,4]:
     # degrees can be read on the cap.
     assert independent+size*q == size
     print("Conditional cap gains", side, shared, independent)
+
+# Piecewise constant decreasing profiles, including plateaus.
+a = (6, 6, 5, 5, 3, 2)
+b = (5, 3, 3, 2, 2, 0)
+n = len(a)
+direct = sum(Q((1 if i==j else 2)*max(a[j]-b[i],0), 2*n*n)
+             for i in range(n) for j in range(i,n))
+layers = sum(Q((sum(x>y for x in a)-sum(x>y for x in b))**2,2*n*n)
+             for y in range(max(a)))
+assert direct == layers >= Q((sum(a)-sum(b))**2,2*n*n*max(a))
+assert direct != sum(Q(max(a[j]-b[i],0),n*n)
+                     for i in range(n) for j in range(i+1,n))
+print("Triangle and layer integrals",direct)

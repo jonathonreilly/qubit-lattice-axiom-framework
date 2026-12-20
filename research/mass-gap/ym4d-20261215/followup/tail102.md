@@ -4,7 +4,7 @@
 
 ## 1. Statement
 
-Use [SD101](locality101.md)'s even spatial side $s\ge8$, $V=s^3$, even period $B=2d\ge12$, normalized log heat $h_B=\log\operatorname{Tr}(T/\|T\|)^B$, and the Gaussian readings $G,Z$ on opposite seams. Use $u=0$. Take **any** subsequence $s,B\to\infty$ converging locally about the $Z$ seam to a law $\mu$. Such subsequences exist by compactness of the link group. Every such limit is translation invariant and satisfies the infinite Wilson Gibbs specification by continuity of each finite conditional kernel. In particular one can take a diagonal sequence for the upper spatial limit followed by increasing period. The statements below apply to each resulting law separately.
+Use [SD101](locality101.md)'s even spatial side $s\ge8$, $V=s^3$, even period $B=2d\ge12$, normalized log heat $h_B=\log\operatorname{Tr}(T/\|T\|)^B$, and the Gaussian readings $G,Z$ on opposite seams. Use $u=0$. On each seam use its first row as the frame, transport the second row back by the joining time links and add fresh independent Gaussian noises, without any common transport through the intervening history. Take **any** subsequence $s,B\to\infty$ converging locally about the $Z$ seam to a law $\mu$. Such subsequences exist by compactness of the link group. Every such limit is translation invariant and satisfies the infinite Wilson Gibbs specification by continuity of each finite conditional kernel. In particular one can take a diagonal sequence for the upper spatial limit followed by increasing period. The statements below apply to each resulting law separately.
 
 On this limit use the true seam, transported to its first row, with its independent Gaussian noises. Index its positive edges by $(x,i)\in\mathbb Z^3\times\{1,2,3\}$. Let $Y_q$ disclose independently each $Z_e$ with probability $q$, including the mask, and $Y_q^{-i}$ do the same **except** at $e=(0,i)$, with no flag there. Let $\mathcal B_n$ be the raw four-dimensional link exterior of the radius $n$ box about the origin. Use completed sigma fields and define
 $$
@@ -22,16 +22,16 @@ For every integer $m\ge1$,
 $$
  \boxed{\quad
  \limsup \frac{h_B}{V}\le \limsup\frac{I(G;Z)}{V}
- \le \frac{6\beta}{m}+\sum_{j=0}^{m-1} H_*(j/m).
+ \le \frac{6\log(1+\beta)}{m}+\sum_{j=1}^{m-1} H_*(j/m).
  \quad}                                                          \tag{1}
 $$
-Thus zero **relative spatial entropy rate** for just the rational masks below one suffices. Given [ET54 (1)](tail54.md), $H_*(0)=0$, since each finite partition of the unconditioned tail has spatially constant translates. A positive residual $r$ would force some rational $0<q<1$ with $H_*(q)\ge r/(2m)$ for $m=\lceil12\beta/r\rceil$, at the same local limit. This requires substantially more than a choice of finitely many global signs. The normalization uses three spatial dimensions.
+Thus zero **relative spatial entropy rate** for just the rational masks below one suffices. The endpoint $q=0$ is unnecessary. Separately [ET54 (1)](tail54.md) implies $H_*(0)=0$, since each finite partition of the unconditioned tail then has spatially constant translates. A positive residual $r$ would force some rational $0<q<1$ with $H_*(q)\ge r/[2(m-1)]$ for $m=\lceil12\log(1+\beta)/r\rceil$, at the same local limit. This requires substantially more than a choice of finitely many global signs. The normalization uses three spatial dimensions.
 
 ## 2. A local upper allowing all earlier omissions
 
 Let $a_i(q),b_i(q)$ be the differential entropies of $Z_{0,i}$ conditional on $Y_q^{-i},\mathcal R_q^{-i}$ respectively, in each case minus the entropy of its independent Gaussian noise. Write $a,b$ for sums over $i$. Then $0\le b_i\le a_i\le2\beta$ by conditioning down from the signal and the bounded-mean Gaussian capacity estimate. Both functions decrease weakly in $q$. Indeed a thinner list is obtained from a thicker one by independent flags. For the tail assertion, adjoining independent flags commutes with a decreasing intersection in this instance. Test the projections on products of a function of the original experiment with a function of the independent flags. They factor at every radius, so the reverse martingale limit factors too and the products span a dense subspace. Dropping independent flags from the full conditioning does not change the entropy.
 
-On the finite circle put $F(p)=I(G;Z\mid M_p)$ as in [EC102 (1)](criticism102.md), with omission probability $p=1-q$. Then
+On the finite circle put $F(p)=I(G;Z\mid M_p)$ as in [EC102 (1)](criticism102.md), where $M_p$ contains the flags and retained readings at omission probability $p=1-q$. Then
 $$
  \limsup V^{-1}F'(1-q)\le a(q)-b(q),\qquad
  \limsup V^{-1} I(G;Z)\le \int_0^1(a-b)(q)\,dq.                    \tag{2}
@@ -53,7 +53,7 @@ Condition on $Y_{q_0}$ and independent uniform clocks for all links. In $Q_L$ re
 
 In the **second** entropy discard all data except the translated $W^i$ and the initial observations away from that edge. The stated independence of its own flag and of the new clocks gives the upper bound $b_i(q_0)+\epsilon$ plus noise entropy. The gain is also nonnegative. The omission probability times the clock differential is $(1-q_0)dv=dt$. Summing over all three orientations and the cube proves (3) upon taking the volume limit and then $\epsilon\downarrow0$. This argument charges one common array of translates. Independently resampling the hidden field at each disclosure would not imply (3).
 
-On each interval $[j/m,(j+1)/m]$ use (3) and bound the integral of $b(j/m)-b(t)$ by the endpoint drop divided by $m$. The drops telescope to at most $6\beta$. Equations (2) and [ES100 (1)](entropy100.md) give (1).
+On the first interval pay $[6\log(1+\beta)-b(1/m)]/m$ by the sharper capacity below and monotonicity. On each subsequent interval $[j/m,(j+1)/m]$ use (3) and bound the integral of $b(j/m)-b(t)$ by the endpoint drop divided by $m$. The subsequent drops telescope to at most $b(1/m)$. Equations (2) and [ES100 (1)](entropy100.md) give (1).
 
 ## 4. The information must reach the time boundaries
 
@@ -89,9 +89,16 @@ In fact the same prism with the caps **outside** the conditioning gives $H_*(q)\
 
 Set $r=\limsup h_B/V$ along the subsequence. Then
 $$
-                         \int_0^1 H_*(q)\,dq\ge r^2/(24\beta).       \tag{6}
+                         \int_0^1 H_*(q)\,dq\ge r^2/[12\log(1+\beta)].       \tag{6}
 $$
-Indeed $H_*(q)+6\beta q$ is monotone by (5), so measurable. Integrate (3) over $q_0=q$ with $q_1=\min(1,q+\delta)$. Ignoring the positive part and replacing $b(q)$ by $b(t)$ costs at most $3\beta\delta^2$, since $\int_0^{1-v}(b(q)-b(q+v))\,dq\le 6\beta v$ for $0\le v\le\delta$. The remaining integral is $\int_0^1\min(t,\delta)(a(t)-b(t))\,dt\ge \delta r-3\beta\delta^2$ by (2) and the uniform capacity bound. Take $\delta=r/(12\beta)\le1/2$ if $r>0$. Thus even a null family of exceptional mask densities with positive relative entropy would be insufficient.
+Indeed $H_*(q)+6\beta q$ is monotone by (5), so measurable. Here is the sharper capacity used in (6). In noise units each four-coordinate mixture has second moment at most $4(1+\beta)$. Comparison with the centered Gaussian of covariance $(1+\beta)I$ bounds its excess entropy by $c=2\log(1+\beta)$. Thus $a_i,b_i$ take values in $[0,c]$.
+
+Take $q_1=1$ in (3) and integrate its lower bound in $q_0$. At height $y$ let $A_i(y)$ be the length of $\{t:a_i(t)>y\}$ and $B_i(y)$ that of $\{q:b_i(q)\ge y\}$. Both sets are initial intervals up to endpoints. The region $q<t$ and $b_i(q)<y<a_i(t)$ therefore has area $[A_i(y)-B_i(y)]_+^2/2$. Integrating first in $y$ recovers the positive part in (3), so
+$$
+ \int_0^1 H_*(q)\,dq \ge \frac12\sum_i\int_0^c[A_i(y)-B_i(y)]_+^2\,dy
+ \ge \frac{1}{6c}\left(\int_0^1(a-b)(t)\,dt\right)^2 .
+$$
+The last step is Cauchy on three intervals, using the layer integral for the signed difference. Equation (2) now proves (6). Thus even a null family of exceptional mask densities with positive relative entropy would be insufficient.
 
 ## 5. Tests and decision
 

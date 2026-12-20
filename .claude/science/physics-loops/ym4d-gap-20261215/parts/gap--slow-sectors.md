@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 102 handoff.** [SC102](../../../../../research/mass-gap/ym4d-20261215/followup/strong102.md) extends the uniform finite-side operator estimate to $0<\beta\le2/17$ using a strict one-link absolute-score bound. [RT102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.md) sharpens the average entropy requirement below to $r^2/[12\log(1+\beta)]$ and removes the endpoint mask and ET54 dependency in (1). [Results, sources, decisions and limitations](../../../../../research/mass-gap/ym4d-20261215/followup/sources102.md).
+
+**Next proof step for the main part.** Bound the information per spatial site in RT102 (4) carried by the two remote time rows given the masked Gaussian seam, with space first. The spatial side cost already vanishes. Keep the signed distant-pair alternative, a direct physical heat bound and the nonzero matching test separate. No continuum gap follows from the strong-coupling estimate or from a zero residual.
+
 **20 December 2026 UTC, entropy rate of the posterior tail.** [RT102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.md) uses actual Wilson spatial locality in every local limit at fixed coupling. A residual log heat density $r>0$ requires a conditional spatial entropy rate averaging at least $r^2/(24\beta)$ over the retention probability. The same translated finite symbols must carry their rate to arbitrarily remote pairs of time rows, after space first. Zero conditional spatial entropy at a dense set of retention probabilities suffices even with a nontrivial posterior tail. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TAIL102.txt). Separately [ER102](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-raw.md) finds a nonvanishing covariance tail even for the original link sums in the EC102 nonlocal control.
 
 **Next proof step.** For $W$ in RT102 (4), use the ordinary spatial plaquettes to bound $I(W_{Q_L};C_t\mid Y_q)/L^3$ after $L\to\infty$ then $t\to\infty$, first at a dense set of fixed $q$. A cost assigned only to spatial sides is insufficient. Compare original and independently resampled time caps while retaining the same complete mask. Do not infer decay from unconditioned phase recovery. The residual test remains weaker than GA30 or a positive physical edge on every survivor.
@@ -115,6 +119,8 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: SC102 given OF55 and the tighter RT102 rate given ES100 -> connected-seams
+
 - argued: RT102 given ES100, with ET54 for the unconditioned phase statement, and ER102 on EC102's comparison law -> connected-seams
 
 - argued: IT102 and TG102 given SD101, ES100 and the listed comparison inputs, ET102 on EC102's augmented comparison law -> connected-seams
@@ -211,6 +217,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Check the Haar density floor and absolute-score variance in SC102 and the triangular integration in RT102. Reconcile with [gap](gap.md) after its active lease.
 
 - Challenge RT102 on the translation of the missing flag, the posterior tail intersection and fixed-height side cut. Test the order of the three limits in ER102.
 

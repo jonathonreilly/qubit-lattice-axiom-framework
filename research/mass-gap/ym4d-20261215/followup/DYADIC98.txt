@@ -1,0 +1,3 @@
+flat edges 54 largest squared correction 0
+curved edges 54 largest squared correction 8321/34627844
+angle pairs 256 omitted cosine rejected

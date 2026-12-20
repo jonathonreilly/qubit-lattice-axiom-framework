@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, one missing reading.** [AN104](../../../../../research/mass-gap/ym4d-20261215/followup/annulus104.md) controls a square sum of the conditional information costs of deleting annuli in CP103, with the same mask density on both sides and even with the opposite display supplied. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/annulus104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS104.txt).
+
+**Next proof step for [gap](gap.md).** Delete successive annuli with the earlier deletions left in place. Estimate the additional gain from redundancy with the retained exterior before summing. AN104 still supplies those farther readings, so it gives no zero residual and no physical GA30 estimate by itself.
+
 **20 December 2026 UTC, adverse Wilson calibration.** [WC104 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wick104.md) obtains the separated Wick moments of the unsmeared centered cell $m^4F_x$ for $m\to\infty$, $m=o(\beta^{1/12})$ on XC70's inputs. The limiting return is $9/(\pi^4 t^8)$. On the indicated phases the ordered completion is nontrivial with simple vacuum and zero lower edge on its complement. The note includes a finite replay. This is a short scaling already excluded for a massive construction.
 
 **Next proof step for [gap](gap.md).** Test the $m^6/\sqrt\beta$ error of the twice-differentiated insertion with the two Green centers kept separate, and the fourth derivative in WC104 (7). Do not identify the ordered scalar completion with the full physical theory or extrapolate this power law to its intended running.

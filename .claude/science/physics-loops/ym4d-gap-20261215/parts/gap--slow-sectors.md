@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [BG107 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/bulk107.md) removes the additive small-action boundary cost in CHM58 by using eight overlapping face gauges. On its stated inputs every absolute infinite-lattice minimizer is flat. Buffered simultaneous defects on the Wilson path have exponentially small conditional probability even for arbitrary fixed end rows. These are local estimates. They do not identify the vacuum.
+
+**Next proof step.** Use BG107 (7) for defects chosen by the two endpoints. Separate the probability cost of adapting paths to the interior, then compare ordinary fluctuations on the smooth part without assuming a favorable gauge. The slow independent sign in §4 still passes every face test.
+
 **20 December 2026 UTC.** [EX107 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/excursions107.md) uses [VC107](../../../../../research/mass-gap/ym4d-20261215/followup/volume107.md) on the newer branch. Despite arbitrarily long prescribed waits, changing the input can give large intermediate excursions over complete Wilson sweeps while the endpoint loss vanishes. The same-reading heat ratio bounds the endpoint for arbitrary normalized survivors. The cutoff construction uses the BW107 window.
 
 **Next proof step.** Retire the short common-history IC106 scan margin in the presence of a surviving physical state. Test time-directed updates or new histories after every color at cost proportional to the physical one-step loss. Do not use a maximum of intermediate changes as evidence for endpoint loss.

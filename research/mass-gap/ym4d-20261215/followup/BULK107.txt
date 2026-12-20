@@ -1,0 +1,10 @@
+cube 1 forest 1 pivots 7
+cube 2 forest 81 pivots 351
+cube 3 forest 625 pivots 2375
+cube 4 forest 2401 pivots 8575
+patch edge support and common-neighbor paths 4
+patch edge support and common-neighbor paths 7
+patch edge support and common-neighbor paths 9
+j 8 fixed and collapsing sign losses 0.632121 0.117503
+j 64 fixed and collapsing sign losses 0.632121 0.015504
+j 512 fixed and collapsing sign losses 0.632121 0.001951

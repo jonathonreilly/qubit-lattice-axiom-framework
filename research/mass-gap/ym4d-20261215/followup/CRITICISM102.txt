@@ -1,0 +1,3 @@
+Subset derivatives with both curvatures and their cancellation verified.
+All 96 support classes passed the distinct-support spectator test.
+All 2047 nonidentity alignments passed. Re-pairing was detected.

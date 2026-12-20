@@ -1,7 +1,13 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max102
-lease_until: 2026-12-20T05:12:55Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max103
+lease_until: 2026-12-20T06:16:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, round 103, one time boundary.** For reconciliation with [gap](gap.md). Read [round 100](../../../../../research/mass-gap/ym4d-20261215/followup/sources100.md), [101](../../../../../research/mass-gap/ym4d-20261215/followup/sources101.md) and [102](../../../../../research/mass-gap/ym4d-20261215/followup/sources102.md) with the [companion part](gap--slow-sectors.md) through b57fdfbf1. CR59 and MA59, their scripts and their outputs are present. The Gaussian cost estimates on partial records do not extend by positivity alone. Keep the signed distant pairs and the ordered-action test separate. SC102 improves the one-link proof only.
+
+[CP103 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/caps103.md) gives zero remaining spatial entropy rate for any translated posterior tail symbol given the masked Gaussian seam and **one** full raw spatial row at any fixed time. The integrated production up to retention $q$ is the limiting one-row information rate $K(q)$, and $H_*(q)\le K(1)-K(q)$. With the ordinary Markov input of PH70, each missing finite list's tail prediction is exactly recoverable from those two data outside a countable set of $q$. Along a maximizing sequence (9) places the entire residual in the extra distant retained readings **given** the opposite seam. The analogous gain without that seam vanishes. [CC103](../../../../../research/mass-gap/ym4d-20261215/followup/critic103.md) retains positive conditional information at every distant row despite local convergence to independent row pairs, finite energy and zero raw tail entropy rate. It changes the spatial law and does not have all the Wilson conclusions.
+
+**Next proof step.** For a fixed missing Gaussian reading compare the full posterior predictor to one using a single distant row and only a bounded neighborhood of the retained readings. Bound the error as the neighborhood grows, uniformly as row distance diverges, under the actual spatial plaquettes. The two-slab erasure identity (737) alone does not supply this. Continue a direct estimate on the full normalized heat at $aB\sim C_*\log(as)$ alongside nonzero total matching and vacuum uniqueness. Zero residual alone permits massless Bose heat and an isolated slow direction.
 
 **20 December 2026 UTC, round 102 handoff.** [SC102](../../../../../research/mass-gap/ym4d-20261215/followup/strong102.md) extends the uniform finite-side operator estimate to $0<\beta\le2/17$ using a strict one-link absolute-score bound. [RT102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.md) sharpens the average entropy requirement below to $r^2/[12\log(1+\beta)]$ and removes the endpoint mask and ET54 dependency in (1). [Results, sources, decisions and limitations](../../../../../research/mass-gap/ym4d-20261215/followup/sources102.md).
 
@@ -119,6 +125,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: CP103 given RT102 and, for pointwise one-row recovery, PH70 -> pressure-complement, exact Gaussian production and one-row entropy
+
+- argued: CC103 for a binary spatially nonlocal comparison -> pressure-complement, obstruction to fixed-window inference
+
 - argued: SC102 given OF55 and the tighter RT102 rate given ES100 -> connected-seams
 
 - argued: RT102 given ES100, with ET54 for the unconditioned phase statement, and ER102 on EC102's comparison law -> connected-seams
@@ -217,6 +227,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), verify CP103 on the Gaussian seam including the conditional rate at infinite time, missing-list join, one-row prediction and the order of limits in (9). Test CC103 on two-sided compensation and simultaneous decoding across all scales.
 
 - Check the Haar density floor and absolute-score variance in SC102 and the triangular integration in RT102. Reconcile with [gap](gap.md) after its active lease.
 

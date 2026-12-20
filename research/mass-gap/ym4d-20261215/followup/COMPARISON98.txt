@@ -1,0 +1,3 @@
+D2 spectral 0.55685177153, connected 0.55685177153
+wrong field weight 0.2299480505, copied seam 0.58665940776
+gradient second moment 64 and open-corridor multiplier 1/32

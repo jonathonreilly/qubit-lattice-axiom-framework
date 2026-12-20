@@ -1,0 +1,8 @@
+722 local checks, wrong-law control rejected
+n=2, epsilon=1/16, E D 0.33116565, G 0.63172368
+n=3, epsilon=1/16, E D 0.52086173, G 1.03545529
+n=4, epsilon=1/16, E D 0.64813759, G 1.33795249
+n=5, epsilon=1/16, E D 0.74095595, G 1.57677271
+n=10, diagonal limit E D 0.98936175, G 2.30258509
+n=100, diagonal limit E D 1.39963272, G 4.60517019
+n=1000, diagonal limit E D 1.48480924, G 6.90775528

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [HP113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/history113.md) shows that $P(D\le h)\ge e^{-k}$ for the summed conditional contrasts of a genuine opposite pair implies $G_B\le C[A\log(e+V/A)+\log(2\beta)]$, $A=1+h+k$. Sparse positive transfers require a logarithm under the probabilistic inputs alone.
+
+**Next proof step.** For joint-heat seek such a region at $A=o(S/\log S)$ using EP113, retaining all earlier row values. Its existence at the required cost is open, as are the late trace and interacting identification.
+
 **20 December 2026 UTC.** [EP113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/endpoint113.md) uses both ends of the finite trace and a different pitch on the last coordinate. Together with CR113 §5, $G_B=o(S)$ and $Z_{s/4}\to1$ now suffice on the original crossing for simple vacuum, volume-first matching and physical edge $2/C$ on all uniformly bounded buffered local families. [BS113 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/swaps113.md) prices exact joint full-swap bit draws for the log purity. A microscopic draw may still be exponentially costly.
 
 **Next proof step.** For joint-heat test the sublinear early upper and the late balanced bit on the same calibration. At a merely linear early upper test entropy relative to the product of line marginals. Neither heat bound nor interacting identification is established.
@@ -425,6 +429,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: HP113 on the RP111 and RP112 marginal moment estimates -> joint-heat via the cost of a lower tail in the actual pair law
+
 - argued: EP113 given (1) on MC113’s two-arc estimate, BS113 given exact joint assignment samples -> joint-heat, endpoint and replication price
 
 - argued: RC113 on W10, PV109, RL111 and MP112 endpoint inputs -> matched-edge, simultaneous moving mark
@@ -714,3 +720,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Recheck the averaged link-interchange errors and the normalization of deleted tilt terms in RC113.
 
 - Check the unrestricted ratio band of EP113, the weak-limit removal of small angles with CR113 and the distinction between shared and individual bit draws in BS113.
+
+- Check the anchor-first martingale and the unconditioned subset expansion in HP113, including the sparse-alphabet counterexample.

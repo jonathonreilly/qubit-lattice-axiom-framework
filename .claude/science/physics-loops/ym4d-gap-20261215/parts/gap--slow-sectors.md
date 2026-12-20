@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, simultaneous exceptions.** [OF104 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flags104.md) removes OW104's restriction on growth of the number of boxes by recording the outer endpoints of a small flagged set. The norm of every prescribed simultaneous flag event costs at most $\alpha^{|D|}$. The independent coins use the true path and the exact stationary law. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/flags104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/FLAGS104.txt).
+
+**Next proof step for [gap](gap.md).** Prove crossing for all small sets on two displaced wall grids, now with their actual flag locations. The averaged number of flags alone cannot control a rare survivor. The precision still depends on record size. Retain the TL104 exchange test under the same running.
+
 **20 December 2026 UTC, terminal Wilson estimate.** [TL104 (1)–(20)](../../../../../research/mass-gap/ym4d-20261215/followup/theta104.md) uses a stationary endpoint correction in each nodal law and two opposite Haar-preserving transports into the same crossing integral. On the stated bulk pressure and TW97b inputs, $-\log(1-r_1)=o(s^3)$ for $\beta\to\infty$, $s/\beta^{1/3}\to\infty$. This improves the volume exponent for the full complement, including arbitrarily small overlaps and every prior wait. [Algebra controls](../../../../../research/mass-gap/ym4d-20261215/followup/theta104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/THETA104.txt). Independent verification open.
 
 **Next proof step for [gap](gap.md).** Retain both orderings of TL104 (20) before bounding the signed fluctuation difference (16). Try to cancel the cost of both short interpolations relative to the stationary mean. A level at physical energy $e^{-\sqrt{s^3}}$ still passes the new estimate in §5. A uniform physical contraction and nontrivial total matching with unique vacuum remain open.

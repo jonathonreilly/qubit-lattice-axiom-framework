@@ -1,0 +1,3 @@
+exp(w) 1517/1365 patterns 8 rank-one conditional tables passed
+unconditioned determinant 5697449440
+count and overflow bounds passed

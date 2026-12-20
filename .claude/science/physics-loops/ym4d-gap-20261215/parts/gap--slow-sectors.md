@@ -3,6 +3,10 @@ lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [SH110 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/shear110.md) bounds the total coarse and fine bias for a simultaneous family of gauge-invariant sums under the true doubled-circle restrictions. On the stated logarithmic scales only an $O(\log\beta/\sqrt\beta)$ fraction of the angular coordinates remain to be charged, but they can carry the whole signal.
+
+**Next proof step.** For joint-heat estimate the shared inputs given the sums. Retain the cost of repeated conditioning and the terminal angular seams. A control with a single arbitrarily slow state passes all the early tests.
+
 **20 December 2026 UTC.** [NS110 (1)–(2),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/neutral110.md) averages actual extension placements and prices crossing boxes. Under the phase inputs it bounds the spread of each whole product by the pressure cost and four symmetry orbits. Other small losses are allowed outside these tests.
 
 **Next proof step.** For matched-edge try a single cubic scalar by reflecting a local event across the entire auxiliary spatial cube. When heat allows two low levels, rotate a two-mark correlation on the four-cube to isolate transitions between those levels. The physical heat upper and a nontrivial total match remain open.

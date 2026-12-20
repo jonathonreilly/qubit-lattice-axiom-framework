@@ -1,0 +1,8 @@
+shared input Fourier coefficients verified 81
+largest error if the shared inputs are redrawn 0.10197735
+sign sum atom checks through support 13
+likelihood inequality verified at every child
+expected terminal potential 2.226029065e-05
+sum of normalized biases 2.22556578e-05
+expected log decrease 2.225367944e-05
+uniform outputs at every first input, full purity 0.5000000200

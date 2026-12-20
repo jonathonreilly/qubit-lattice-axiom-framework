@@ -1,0 +1,5 @@
+Rational upper bounds in millionths 42783 96629 261723
+Dual projection side, disjoint partners, max common neighbors, min eigenvalue 6 615 4 0.5426207
+Canonical correlation sums divided by bounds 1.0000000 0.7534884 1.0000000 0.6352448
+Tilted marginal determinant checks 324
+Full masks nonzero, signed pair cancels only for the independent control

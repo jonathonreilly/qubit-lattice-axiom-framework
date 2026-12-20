@@ -1,0 +1,4 @@
+SU(2) Haar norms through degree 10 at shift factor 1
+SU(2) Haar norms through degree 10 at shift factor 5/4
+period 128 excited heat below 10^-60,
+relative bounds hold, old normalization rejected

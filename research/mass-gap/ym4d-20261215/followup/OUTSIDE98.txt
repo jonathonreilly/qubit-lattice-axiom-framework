@@ -1,0 +1,5 @@
+IR shells and reflected field energies agree, omitting crossing loss fails
+SU(2) cycle coefficient 1/64 binary output chi-square 1/26873856
+Only the two shortest windings survive at size four, nonflat flip detected
+Rare output bound holds, replacing true denominator by reference fails
+Gapped, massless and static bit traces separate at the same period

@@ -1,0 +1,6 @@
+PASS clipped weight and dyadic comparison on 4225 pairs
+PASS signed six-point suffix split; wrong remaining buffer rejected
+PASS signed path inequality; wrong middle gap rejected
+PASS normalized rare row diverges in fourth moment
+PASS thick transition keeps positive return at bounded fourth moment
+PASS collapsing rate keeps the centered row return

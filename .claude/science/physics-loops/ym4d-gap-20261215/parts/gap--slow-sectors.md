@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 113 handoff and (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources113-slow.md) starts with LM113 at 456579fdb. A short-period log heat of at least order $S$ rules out the proposed lower-tail input there. At longer periods $G_B=o(S)$ and $Z_{s/4}\to1$ at any rate would suffice for the unselected bounded completion, including the slowest surviving direction and volume-first matching.
+
+**Next proof step.** For joint-heat seek an ordinary region of histories with small cumulative contrast at total cost $o(S/\log S)$ and a lower on changes of all balanced row bits on the stated later circle. Keep SL113 for unrestricted second moments. The heat estimates, interacting identification and independent verification remain open.
+
 **20 December 2026 UTC.** [LM113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion113.md) uses the two-delay motion twice across perpendicular transfers. For each $E$ with $e^{-17E/4}<d_0$ it forces $G_B\ge c\min\{S,S^3 e^{-EB/m}/(1+B/m)^2\}$ uniformly through every fixed logarithmic window. At $B/m\sim C\log S$, $CE<2$ this rules out sublinear log heat and gives an exponential upper on the probability of small conditional contrast on the genuine Wilson pair.
 
 **Next proof step.** For joint-heat test the HP113 lower tail beyond this forbidden range. The longer period needed for a gap, the late normalized trace and the interacting limit remain open.
@@ -730,3 +734,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Check the anchor-first martingale and the unconditioned subset expansion in HP113, including the sparse-alphabet counterexample.
 
 - Recheck the retracted ratio weights and the fixed constants in the two perpendicular entropy arrays of LM113.
+
+- Audit the passage from HP113 and BH113 to the unselected CR113 and EP113 conclusion at the same cutoff and physical calibration.

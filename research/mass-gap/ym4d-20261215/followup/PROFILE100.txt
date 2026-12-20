@@ -1,0 +1,3 @@
+Exact Gaussian profiles passed for 4 modes at 4 precisions, with both twists.
+Paired penalty, noncommuting blocks and 24 posterior coordinates passed.
+Rejected omitted cross block, normalized twist, fresh early noise and one penalty.

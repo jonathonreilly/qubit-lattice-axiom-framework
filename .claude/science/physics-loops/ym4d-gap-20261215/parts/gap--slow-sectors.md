@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max ym4d-20261220-capture
-lease_until: 2026-12-20T01:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max68
+lease_until: 2026-12-20T03:17:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, full precision profile.** [PF100 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/profile100.md) treats the true common field at $t=\beta$. After space first, as even $B\to\infty$ with $B\le\beta^{1/500}$, precision $u\sim a\beta/B$ carries a strictly intermediate fraction of the signed pressure for every $0<a<\infty$. The two different powers in AF99 coalesce on this smaller window. [Exact tests](../../../../../research/mass-gap/ym4d-20261215/followup/profile100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PROFILE100.txt). Round 59 CR59 and MA59 and their outputs are present. The [main part](gap.md) now includes CG98 through OC99. This result uses its two-corridor normalization.
+
+**Next proof step.** At fixed coupling keep the actual $G,U,Z$ of OC99, and compare two interiors on the same $U$. Try to control the change in their conditional log densities after integrating every row except the two center rows and two boundary rows. A cost proportional to the full history cannot yield the all-wait estimate. PF100 permits the massless field and even a hidden collapsing tensor factor. It gives no physical lower edge, vacuum or match. Same-family working argument only.
 
 **20 December 2026 UTC, signed estimate.** [MS97c (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed97c.md) bounds the first interval of CM97c (2a)–(2b) on the ordinary unconditioned Wilson circle by $CV[t^4/\beta^2+(Ct)^s]$, uniformly in the number of copies and period, $2\le\beta\le V$, $0\le t\le c$. The rank-one projection removes both one-row terms. The fourth-order coefficient is a sum of connected correlations of plaquettes at the two open ends. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/mixed97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MIXED97C.txt). Retire the separate first-order bounds for this interval. Even the improved bound allows massless heat. Keep the true correlated ends in the remainder. Spatial positivity was used before imposing LC97c. No independent verification or physical gap.
 
@@ -50,6 +54,8 @@ lease_until: 2026-12-20T01:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: PF100 given TP65 and CG98 on the stated growing window -> connected-seams
 
 - argued: MS97c given CM97c and CP97c as indicated -> signed-seams.
 - open: connected-seams -> signed-seams. Establish a period-dependent estimate on the connected remainder following MS97c (4). Then compare at $t>c$ through the actual coupling $\beta$ without separate bulk estimates. For the LC97c restriction prove a substitute for spatial replication before applying (3).
@@ -114,6 +120,8 @@ lease_until: 2026-12-20T01:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), carry over PF100 and test the winding inequality before normalization, the paired boundary penalty and the passage to the growing period. Keep the late physical test separate.
 
 - For [gap](gap.md), reconcile LC97c and MS97c. Recheck the time-column norm limit and the mixed subtraction with independent row conjugations. Check the signed seam test against a hidden level as well as the massless Bose cube.
 

@@ -1,0 +1,2 @@
+'Rotation2512.scalarDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rotation2512.commonNoise' does not depend on any axioms

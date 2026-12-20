@@ -1,0 +1,18 @@
+'F2512.traceSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.units' does not depend on any axioms
+'F2512.pairedLag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.tensorTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.affinityExponent' does not depend on any axioms
+'F2512.heatDegree' depends on axioms: [propext, Quot.sound]
+'F2512.chebyshevStep' depends on axioms: [propext, Quot.sound]
+'F2512.gaussianEntries' depends on axioms: [propext]
+'F2512.pairStep' depends on axioms: [propext, Quot.sound]
+'F2512.pairingFactor' depends on axioms: [propext, Quot.sound]
+'F2512.matAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.variation' does not depend on any axioms
+'F2512.walkMargins' does not depend on any axioms
+'F2512.pairSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.timeAverage' depends on axioms: [propext]
+'F2512.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2512.periodBudget' depends on axioms: [propext, Quot.sound]
+'F2512.oscillator' depends on axioms: [propext, Classical.choice, Quot.sound]

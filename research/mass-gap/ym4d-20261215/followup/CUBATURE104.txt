@@ -1,0 +1,6 @@
+Haar rule 8 729 relative error near 0.0012
+Haar rule 16 4913 relative error near 4.5e-10
+Haar rule 24 15625 relative error near 8.9e-16
+loss 203/324
+loss 172175/272968
+loss 11827076167/18627882256

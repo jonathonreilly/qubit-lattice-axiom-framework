@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, relative loss.** [RC104 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/cubature104.md) bounds the log heat error of positive product integration and gives a separate relative error on the slowest loss at every lag using exact stationary values. A larger one-step table uses the loss floor in [TP104](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.md) or explicit minorization, so it requires no true vacuum input. [Tests](../../../../../research/mass-gap/ym4d-20261215/followup/cubature104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CUBATURE104.txt) include the coarse rule's missed tolerance.
+
+**Next proof step for [gap](gap.md).** Estimate the positive numerator of RC104 (3) for rare cuts in two overlapping OS104 records. Test whether one can keep a fixed relative margin without using the minimum probability of a row. The number of row values remains exponential in volume.
+
 **20 December 2026 UTC, one missing reading.** [AN104](../../../../../research/mass-gap/ym4d-20261215/followup/annulus104.md) controls a square sum of the conditional information costs of deleting annuli in CP103, with the same mask density on both sides and even with the opposite display supplied. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/annulus104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ANNULUS104.txt).
 
 **Next proof step for [gap](gap.md).** Delete successive annuli with the earlier deletions left in place. Estimate the additional gain from redundancy with the retained exterior before summing. AN104 still supplies those farther readings, so it gives no zero residual and no physical GA30 estimate by itself.
@@ -291,6 +295,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), verify both marginal denominators in RC104 §3 and the separate larger rule in §5, including both gauge rotations.
 
 - For [gap](gap.md), independently check XC70 at the required moments, the common frame derivative recursion in WC104 and the phase hypotheses of the ordered limit.
 

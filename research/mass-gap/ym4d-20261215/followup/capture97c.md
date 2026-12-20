@@ -7,7 +7,7 @@ $$
  A(x,y)=M(x)e^{-\beta|x-y|^2/2}M(y),\qquad R=PA/\lambda,
  \quad \lambda=\|A\|.
 $$
-The norm in the exponent uses all real quaternion coordinates. $P$ is the vertex gauge projection, commuting with $A$. Its strictly positive simple Perron vector $\psi$ is invariant. Both transfers are positive semidefinite. Put $Z_B=\operatorname{Tr}R^B$, $D_B=Z_B-1$ and $r_1=\|R|_{\psi^\perp}\|$.
+The norm in the exponent uses all real quaternion coordinates. $P$ is the vertex gauge projection, commuting with $A$. The strictly positive simple Perron vector $\psi$ of $A$ is invariant. Both transfers are positive semidefinite. Put $Z_B=\operatorname{Tr}R^B$, $D_B=Z_B-1$ and $r_1=\|R|_{\psi^\perp}\|$.
 
 Use the [TG97b](thermal97b.md) set $G$ with absolute constants enlarged once. A row belongs to $G$ if some path in temporal gauge of length at most $K$ has scaled action at most $CV$, including half spatial weights at its ends, and ends at $Y\le CV/K^4$. The set is closed and gauge-invariant. With $Q=1_{G^c}$ the estimates are
 $$

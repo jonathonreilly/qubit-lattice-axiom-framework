@@ -1,7 +1,11 @@
 lead: OpenAI/GPT-6.3-Astra/max lead_max109
-lease_until: 2026-12-20T12:23:00Z
+lease_until: 2026-12-20T12:13:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [Round 109 handoff and shrinking purity margin (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources109-slow.md). [BA109 (7)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/balance109.md) gives an unbiased finite Wilson log-purity estimate in expected $O(N\log(\beta N))$ restricted draws. Generating the draws remains expensive. AD109a §§2,5 include both bit-failure charges.
+
+**Next proof step.** For joint-heat bound BA109 (5) on the actual restarted coarse levels. For matched-edge and vacuum test PV109 (9) for a nonstatic product on the same running. The purity margin, total match and unconditional edge remain open.
 
 **20 December 2026 UTC.** [AD109a (1),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/exterior109.md) removes the bit for the full bounded-energy band on the stated scales. It permits deleting a fixed fraction inside a growing region of radius $o(\beta^{1/5})$ for fixed hole size. [BP109 (4),(9),(12)](../../../../../research/mass-gap/ym4d-20261215/followup/bochner109.md) compares common pins and controls the fine resolution of an entire Wilson row. A gapless scalar passes the pin comparison even at positive density.
 
@@ -308,6 +312,8 @@ lease_until: 2026-12-20T12:23:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: BA109 on the exact normalized transfer, round 109 (1) given the heat margin and MI107, MC107 and PV109 hypotheses -> joint-heat, zero sector and matched-edge
 
 - argued: AD109a given AD109 and the hemisphere fillings, BP109 given the displayed pin inequality where required -> matched-edge, packed regions and full-row resolution
 

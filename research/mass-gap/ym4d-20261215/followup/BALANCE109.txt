@@ -1,0 +1,8 @@
+binary conditional tables verified 1568
+median of three, mean larger fraction 11/16
+purity 1018370573/1219266724
+restart, ordinary, and agreeing-child sums 0.18004576 0.179822967 0.189176879
+exact pair and reference probabilities checked at all seven splits
+geometric moment pairs verified 6 overhead controls 75
+central probability 13/27, restricted two-step exchange purity 3266172407/3266222407
+unequal rectangle fractions, grid cycle weight 29916/5

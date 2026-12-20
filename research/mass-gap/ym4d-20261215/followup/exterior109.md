@@ -27,7 +27,7 @@ $$
  q|c_S|^2
  \le 4q E[|f|^2\mid S]+4E[C_T |f-c_S|^2\mid S].
 $$
-For $p<1/2$ the error of zero is at most $2q E[|f|^2\mid S]$. Thus for gauge invariant $f$ it suffices by AD109 (7) to charge $E[|f|^2 q]$. Since $q\le2E[B\mid S]/T$, the new estimate needed is
+For $p<1/2$ the error of zero is at most $2q E[|f|^2\mid S]$. For $p\ge1/2$ the full squared error on bit failure is bounded by $2E[(1-C_T)|f|^2\mid S]+2q|c_S|^2$. The first term integrated and averaged costs at most $4\overline{E[|f|^2 B]}/T$, since failure implies $\Pr(B>T\mid X)>1/2$. This is at most $C Km^3(\|f\|^2+\beta^{5/4}d(f))/(\beta T)$ by AD109 (8). It is absorbed at the scale of (1) since $m^3/\beta\le(m/R)^\alpha$. Thus for gauge invariant $f$ it remains by AD109 (7) to charge $E[|f|^2 q]$. Since $q\le2E[B\mid S]/T$, the new estimate needed is
 $$
        \overline{E[|f|^2 E(B\mid S)]}
        \le C K (m/R)^\alpha(\|f\|^2+\beta^{5/4}d(f)).             \tag{3}
@@ -82,10 +82,10 @@ If $s_0>R$ take $l=s_0$ and absorb the fixed ratio. Summing over the $K$ bases g
 ## 5. Pack a positive density inside a growing region
 
 In the second term of (1) **replace $K(m/R)^\alpha$ by**
-$
+$$
                               \sum_a (L_a/R)^\alpha                 \tag{6}
-$
-for any prescribed cover by spacetime cubes centered at grid bases in row zero, with $C_3m\le L_a\le R$, containing between them every face charged in $B$. The cover translates with the mask. Indeed $B\le\sum_a H_{L_a}$, and the same recurrence starts at $L_a$ even if it contains many deleted cubes. The equatorial avoidance and single-gauge estimate still hold. The comparison in AD109 §5 uses $m^2$ for every small cube, not the square of the covering radius. The $Km^3$ in the first exponent remains. Thus (2) can be replaced by $m^2\sum_a(L_a/R)^\alpha=o(1)$ and $Km^3=o(\beta)$.
+$$
+for any prescribed cover by spacetime cubes centered at grid bases in row zero, with $C_3m\le L_a\le R$, containing between them every face charged in $B$. The cover translates with the mask. Indeed $B\le\sum_a H_{L_a}$, and the same recurrence starts at $L_a$ even if it contains many deleted cubes. The equatorial avoidance and single-gauge estimate still hold. The comparison in AD109 §5 uses $m^2$ for every small cube, not the square of the covering radius. The separate weighted bit-failure term in §2 is absorbed with the cover as well. The disjoint cubes carry at least $cKm^3$ spatial faces in row zero, so $Km^3\le C\sum_a L_a^3$ and $Km^3/\beta\le C\sum_a(L_a/R)^\alpha$. The $Km^3$ in the first exponent remains. Thus (2) can be replaced by $m^2\sum_a(L_a/R)^\alpha=o(1)$ and $Km^3=o(\beta)$.
 
 In particular fix $m$. Take all grid cubes with collars inside a single region of radius $L=o(R)$, $L\to\infty$, around a grid base. Include their temporal faces in the cover. This gives $K\asymp (L/m)^3$ with vanishing residual, a positive fraction **inside that region**. One can reach order $\beta^{3/5}/u^3$ cubes for any $u\to\infty$ with $u=o(\beta^{1/5})$, by choosing $L=\lfloor R/u\rfloor$. For growing $m$ keep the extra factor $m^2$ in the criterion. In this single-cluster corollary the grid and divisibility can both be omitted. Any locations with disjoint one-step collars strictly inside the radius-$L$ cube work, since every larger concentric shell then has intact equator. The size $L$ is microscopic in physical units on the stated running.
 

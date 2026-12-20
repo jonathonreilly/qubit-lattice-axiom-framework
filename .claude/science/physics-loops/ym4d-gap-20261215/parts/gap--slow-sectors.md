@@ -3,6 +3,10 @@ lease_until: 2026-12-20T12:23:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [PV109 (2),(7)](../../../../../research/mass-gap/ym4d-20261215/followup/phase109.md) bounds the dimension of the matched zero space by the exponential of a lower limit of ordinary torus pressure excess, given MI107’s phase and totality inputs. [PC109 (3a),(6)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/code109.md) isolates the Wilson sheet overlap. With artificial sheet weights even deleting a vanishing fraction can destroy the leading mode at either limiting rate.
+
+**Next proof step.** For matched-edge exploit the actual Perron weight beyond the first temporal sheet. For matching bound PV109 (9) on two reflected products at one scaling and test the unmarked pressure excess against log two.
+
 **20 December 2026 UTC.** [AD109 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/array109.md) compares the complete row with a growing array removed, integrating both time neighbors. The stronger size range retains one row bit for arbitrary readings, removable there for bounded tests. Neither range reaches fixed density.
 
 **Next proof step.** For matched-edge bound the probability of failure given the retained row under every normalized slow tilt. Use its exterior gauge cost before enlarging the array. Control the mixed means at fixed density separately.
@@ -300,6 +304,8 @@ lease_until: 2026-12-20T12:23:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: PV109 on MI107, MA63 and the stated pressure bound, PC109 under its specified sheet laws -> matched-edge and zero sector
 
 - argued: AD109 on RH108a and BG107–BG107a -> matched-edge, simultaneous deletion
 

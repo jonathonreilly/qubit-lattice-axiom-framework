@@ -1,0 +1,3 @@
+normalized row and pin transfers verified: 16 rows, 5 pins
+c = 120/169 t = 68415/228488 family overlap = 56415447999369845824/59262995433414510049
+retained likelihood and signed marginal verified: 16 masks, 81 cells

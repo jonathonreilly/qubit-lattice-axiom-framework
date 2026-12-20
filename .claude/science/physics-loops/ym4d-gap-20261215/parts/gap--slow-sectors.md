@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## State of attack
 
+**20 December 2026 UTC, pricing earlier omissions.** [WS102 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wilson102.md) bounds the derivative with the existing random mask by the full-seam error plus the covariance of two conditional predictions as missing readings are restored. The latter estimate propagates through every fixed $p<1$ when $18\tanh\beta<1$. Unweighted second moments integrated in precision hold at every coupling, but [ED102 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-extra.md) forces the loss-weighted integral to grow at least linearly with the period on every fixed interval straddling the threshold of the nonlocal comparison. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/wilson102.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WILSON102.txt).
+
+**Next proof step.** For the true Wilson law at general fixed coupling test the logarithm of the exponential moment in WS102 (6), averaged over the existing mask and starting precision. Seek a bound of smaller order than the logarithm of the inverse full-seam error. Passing this fixed-coupling density test would still permit a hidden slow line.
+
 **20 December 2026 UTC, interior omission threshold.** [EC102 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102.md) allows an almost-everywhere estimate with a locally integrable coefficient through every fixed omission probability below one. An exact interior threshold defeats even this weakening with all temporal Wilson interactions, Haar projection, spatial translations and cubic symmetry, but a different, nonlocal spatial weight. The limiting loss per cell is the positive part of the coding rate minus the information from that cell. Loss vanishes on a whole initial interval. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITICISM102.txt).
 
 **Next proof step for the main part.** Use spatial plaquette locality to bound the information of a further link with all earlier omissions still in force. Test whether a finite spatial neighborhood of retained readings suffices for its conditional prediction, both with and without the distant seam. A threshold control can pass every test close to zero omission probability. The fixed-coupling question is weaker than the physical heat, matching and vacuum obligations.
@@ -99,6 +103,8 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: WS102 given SD101 and ES100, ED102 on the EC102 nonlocal control -> connected-seams
+
 - argued: EC102 given ES100 and NL99 as indicated on the specified comparison law -> connected-seams
 
 - argued: AM101 given HM101, DE101 and the ordinary moments -> connected-seams
@@ -187,6 +193,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Check the two-seam gauge choice, the moment-weighted loss in WS102, and full-rate decoding for each fixed interval in ED102.
 
 - Challenge EC102 against translated cells that pair across a boundary, nonconstant paths, and differentiation at an interior threshold. Reconcile with [gap](gap.md) at the next available handoff.
 

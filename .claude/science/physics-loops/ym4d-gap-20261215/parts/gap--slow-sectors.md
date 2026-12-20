@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [DC115 (1a),(16),(18)](../../../../../research/mass-gap/ym4d-20261215/followup/cubes115.md) gives a rate $c/L$ at separation at least $C L$ for two restricted temporal graphs with all spatial interactions, on the PW111i inputs. After both single-cube subtractions the remote sum retains a signed susceptibility difference. The nonlinear remainder uses a scalar overlap of two independent rows.
+
+**Next proof step.** For pressure-complement first test the sign of $\chi(A_B)-\chi(A_{2B})$ for identical cubes and bound the two-copy overlap susceptibility in the spatial limit at fixed coupling. Neither the plateau nor the unrestricted pressure upper is removed.
+
 **20 December 2026 UTC.** [WA115 (10)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/area115.md) gives a direct boundary-area lower for paths with at least $24\beta$ private links each combined with a graph of controlled chord cost. [SR115 (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/match115.md) selects an eligible volume-first phase by one row when the entropy and trace-drop bounds (6) hold. Its reversible trap control obstructs the endpoint coefficient two from those abstract inputs alone.
 
 **Next proof step.** For joint-heat estimate the conditional score variance of short overlapping products or the intervening precision range of WA115 (8). For matched-edge bound the equal-momentum and near-diagonal terms of SR115 (7) before discarding the selection. The full perimeter, matching and physical rate remain open.
@@ -824,3 +828,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit PF115’s non-invariant seam compression, the relative color along one transport, the disjoint placement and the stopping calculation of (6).
 
 - Audit the fiber map, the log-radius metric, the capped Fisher comparison of WA115, and both pressure weights and the translated box in SR115.
+
+- Audit DC115 at the twisted determinant, the cancellation for short winding tuples and the two conditional charts before using (18).

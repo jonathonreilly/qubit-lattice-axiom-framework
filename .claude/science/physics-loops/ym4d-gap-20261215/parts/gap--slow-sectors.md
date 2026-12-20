@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [QT115 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/quantile115.md) prices exceptional observations only up to the number of signs. A fractional moment of order $0<p<1$ smaller than $(mS)^p$ by a vanishing factor suffices for edge $21p/(11C)$ given late trace control and the named phase and motion inputs. A shared reset passes even when ordinary information exceeds $S^3$. The massless Bose field fails the capped test.
+
+**Next proof step.** For joint-heat bound the capped squared changes on the actual noisy histories at $d$ and on the slower transverse scale. At half a circle test the fixed affinity margin in QT115 (5) or the balanced area. Keep interacting identification and independent review open.
+
 **20 December 2026 UTC.** [CR115 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic115.md) removes the $dI/T=o(1)$ hypothesis of TR114. The reverse second moment costs at most $Z_T$, exactly at half a circle. A growing alphabet separates the assumptions. The area and $I=o(S)$ tests still need estimates on the actual Wilson measure.
 
 **Next proof step.** For joint-heat test this bound with the SA114 rectangles on the original coupling, transferring all fixed filtered comparisons before the final spectral estimate. Retain a separate test of the entire zero sector.
@@ -806,3 +810,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit the two-strip removal on the one-circle test at 2c9c71a3f and the distinction between selected and unselected limits.
 
 - Audit the conditional half-path Jensen step and the two changes of predictors in CR115, including equality for the middle symbol of the finite control.
+
+- Audit QT115 (2) before and after changing laws, its two transverse changes of axis, the TT62 block bound and the rare common reset.

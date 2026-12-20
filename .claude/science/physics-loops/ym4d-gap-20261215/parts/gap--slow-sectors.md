@@ -3,6 +3,10 @@ lease_until: 2026-12-20T03:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, arbitrary later periods.** [LB100 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge100.md) bounds the actual opposite conditional information per site on the tiling subsequence, hence the unrestricted terminal integral density, by $C(\tau/B^4+\eta^{4/5}\tau^{1/5})$ for $\eta=\log^{5/2}(2\beta)/\sqrt\beta$, $1\le\tau=\beta/u\le\min((B-2)/2,\eta^{-1/4})$. Space first. The two conditional redraws use the same observation. On the smaller PF100 window the terminal integral has leading coefficient $3\pi^2/16$ in units $(\tau-1)/B^4$ under LB100 (9). [Exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/bridge100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/BRIDGE100.txt). This localizes the full-history charge $B\eta$ of OC99. The new error floor is positive at each fixed coupling.
+
+**Next proof step.** At fixed coupling estimate the signed difference of conditional log densities in LB100 (6) for two redraws at the same precision, keeping the local action. Avoid charging divergence of any entire comparison block where its two marginals cancel. Test arbitrarily small fixed $u$ before trying exponentially small $u$ with the physical rate.
+
 **20 December 2026 UTC, full precision profile.** [PF100 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/profile100.md) treats the true common field at $t=\beta$. After space first, as even $B\to\infty$ with $B\le\beta^{1/500}$, precision $u\sim a\beta/B$ carries a strictly intermediate fraction of the signed pressure for every $0<a<\infty$. The two different powers in AF99 coalesce on this smaller window. [Exact tests](../../../../../research/mass-gap/ym4d-20261215/followup/profile100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PROFILE100.txt). Round 59 CR59 and MA59 and their outputs are present. The [main part](gap.md) now includes CG98 through OC99. This result uses its two-corridor normalization.
 
 **Next proof step.** At fixed coupling keep the actual $G,U,Z$ of OC99, and compare two interiors on the same $U$. Try to control the change in their conditional log densities after integrating every row except the two center rows and two boundary rows. A cost proportional to the full history cannot yield the all-wait estimate. PF100 permits the massless field and even a hidden collapsing tensor factor. It gives no physical lower edge, vacuum or match. Same-family working argument only.
@@ -54,6 +58,8 @@ lease_until: 2026-12-20T03:17:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: LB100 given WP99, BS99 and OC99, and PF100 for (9) -> connected-seams
 
 - argued: PF100 given TP65 and CG98 on the stated growing window -> connected-seams
 
@@ -120,6 +126,8 @@ lease_until: 2026-12-20T03:17:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), test the localization of the divergence in LB100 and which terms still cancel at very small precision.
 
 - For [gap](gap.md), carry over PF100 and test the winding inequality before normalization, the paired boundary penalty and the passage to the growing period. Keep the late physical test separate.
 

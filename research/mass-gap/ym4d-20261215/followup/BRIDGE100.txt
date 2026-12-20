@@ -1,0 +1,2 @@
+12 exact redraws of 48 atoms, both marginals and mixed-term cancellation passed.
+Dropping reverse divergence and redrawing without the shared data both failed.

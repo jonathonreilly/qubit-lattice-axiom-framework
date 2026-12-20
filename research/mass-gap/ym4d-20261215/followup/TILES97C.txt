@@ -1,0 +1,2 @@
+side and open cube sizes 3906
+normalized heat increase, visit counts and affinity ratios 36

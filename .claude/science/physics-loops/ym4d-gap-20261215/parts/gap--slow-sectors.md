@@ -3,6 +3,8 @@ lease_until: 2026-12-20T01:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, local restriction at every time.** [LC97c (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/tiles97c.md) uses the same bad cube at every marked time in one spatial reflection estimate. With $s^3\ge\beta$ and the cube side $m=o(s)$ in (4), imposing the local path tests on **all** rows preserves the entire ordered spectrum at bounded physical energies to $o(1)$, even for modes invisible to a fixed probe. No bound on multiplicity or initial overlaps enters. In particular the slowest physical lower edge is the same in lower limit. For $B\ge C\beta$, $aB\sim C_*\log(as)$ the two log heats also differ by $o(1)$. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/tiles97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TILES97C.txt). A retained slow bit defeats inferring decay from the box tests. The gap, matched construction and simplicity remain open.
+
 **Two tests of the normalized exchange.** [CM97c (2)–(2b)](../../../../../research/mass-gap/ym4d-20261215/followup/common97c.md) bounds the initial interval of the true seam interpolation by $C[t^4(V+\log(2+\beta))/\beta+V(Ct)^s]$ including arbitrary windings. Multiple seams approach factor one for growing heat. The weak-interval bound alone is extensive. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/common97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/COMMON97C.txt). [AT97c (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/arithmetic97c.md) tests the log affinity by a bounded bit comparison in one shared random interval. The multiplier is $O(V\log(V/\epsilon)+\log(2\beta))$ including all wraps. Exact conditional generation can still be exponential. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/arithmetic97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ARITHMETIC97C.txt). Separate source records distinguish the OpenAI arguments from Alpöge's outline and the December release. [OL97c §4c](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.md) retains the exact local gradient and gauge equations in the finite test.
 
 **A local test for every level.** [OL97c (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.md) uses the full periodic Wilson law with time links integrated in the transfer. A strict finite-region one-form bound for all exterior data implies $r_1\le e^{-h}$ on all sufficiently large tori. It works analytically at $\beta<1/\sqrt{21}$, already inside known strong coupling. Two trial fields at large $\beta$ obstruct small half-grid windows. Retain the integer-base version with gauge price $q=\beta$. The uniform collar inequality there is unproved. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE97C.txt). [MC97c](../../../../../research/mass-gap/ym4d-20261215/followup/matching97c.md) also gives a Wilson column unchanged by an arbitrarily large local conditionally centered term and the factorial cost test.
@@ -46,6 +48,9 @@ lease_until: 2026-12-20T01:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: LC97c given CP97c and TD30 -> retained-exchange.
+- open: local-seams -> retained-exchange. Apply CM97c (2a) with the same time-independent projection $P$ from LC97c on every row and estimate the signed integrand on the two restricted laws. Do not glue independently optimized patch paths without controlling their interface or change the pins.
 
 - argued: CM97c and AT97c on the respective exact history laws -> retained-exchange.
 - open: signed-seams -> joint-heat. In CM97c (2a) estimate the signed difference through the remaining interval $c<\theta\le\beta$. For small defects control the integrated conditional variance in (1), retaining both corridors.
@@ -104,6 +109,8 @@ lease_until: 2026-12-20T01:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), reconcile the companion results when the active part is available. Check spatial replication of a complete time column and the distinction between a common local restriction and a globally compatible smoothing path.
 
 - For [gap](gap.md), check the shared interval normalization in AT97c, the lift and sampling costs in CM97c and the compactness argument in OL97c §4c.
 

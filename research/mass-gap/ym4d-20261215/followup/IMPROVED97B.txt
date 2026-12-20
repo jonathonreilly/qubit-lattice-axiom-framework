@@ -1,0 +1,6 @@
+Mixed covariance columns checked 630 full-terminal perturbation rejected
+Centered three-copy and mixed two-copy identities checked. Shift and omitted contraction detected.
+Cubic scale and both floor losses checked.
+Free curl nullity 198 on the side-four symbol. Omitted gauge caps leave an extensive power.
+Free/Dirichlet cofactor and terminal covariance agree, including zero modes.
+Variable-duration cost checked. Including time zero in the positive-time count fails.

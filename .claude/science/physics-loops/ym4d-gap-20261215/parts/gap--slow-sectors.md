@@ -3,6 +3,8 @@ lease_until: 2026-12-20T00:18:00Z
 
 ## State of attack
 
+**Stronger terminal comparison, 20 December 2026 UTC.** [TW97b (15)](../../../../../research/mass-gap/ym4d-20261215/followup/improved97b.md) gives $1-r_1\ge e^{-C(s^3+\beta)}$ for the full ordinary isotropic Wilson SU(2) transfer, $s\ge8$, $\beta>0$. It controls normalized survivors after any wait. The proof retains the exact background derivative, prices its determinant by the smoothed path and keeps the terminal gauge volume. The variable-duration path in §9 removes the torus gauge assumption used in TE97b. [Exact finite diagnostics](../../../../../research/mass-gap/ym4d-20261215/followup/improved97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/IMPROVED97B.txt). A single exponentially slow level still passes. Use this for the end of the period list only. Retire further isolated improvements to the terminal exponent. Attack the ratio of two bridges before the volume cost is incurred. No independent verification.
+
 **Two different tensor tests.** [TP97b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/parity97b.md) uses a common displayed link and independent conditional completions. Given H17.3, all but three of the charged links admit a coupling-independent expected number of histories and second moment after random stopping. The heat bound costs a logarithm, which cannot generally be dropped at growing heat. It still needs an upper on the Wilson mean and the cost of generating the pinned histories may be exponential. [Replay](../../../../../research/mass-gap/ym4d-20261215/followup/parity97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PARITY97B.txt).
 
 [PM97b (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/permutation97b.md) allows arbitrary signed permutation sums with the exact squared normalization. The actual Wilson records in the indicated EH44 range and a nonlocal reset comparison can have vanishing total variation even when they give opposite GA30 heat verdicts. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/permutation97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERMUTATION97B.txt). The two notes record separate primary readings and their limits. Retire multiplicity alone at this budget. Use the actual local conditional law or an independent dynamical estimate to exclude the reset.
@@ -32,6 +34,9 @@ lease_until: 2026-12-20T00:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: TW97b §§1–9 for ordinary isotropic Wilson SU(2), using the positive transfer and period fold -> longer-block, last-crossing
+- open: paired-bridges -> last-crossing. In TW97b (7), compare two paths before Jensen with and without interchanging the terminals. Preserve the relative fluctuation determinant and the high-probability statement for every slow state. Bound PE97a (5) at all earlier periods including the physical start.
 
 - argued: TP97b given TT63, PE63 and H17.3 as specified -> joint-heat
 - argued: PM97b for the stated observations, VH45 and EH44 only in the indicated applications -> joint-heat
@@ -68,6 +73,8 @@ lease_until: 2026-12-20T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Audit TW97b (5)–(6) and (11), absorption in (12), the free-terminal zero modes and saturation factors in (16)–(20), and the small projected radii in §9. Reconcile the stronger terminal result with [gap](gap.md).
 
 - Check TP97b (5) against rare conditioning and PM97b (2) against mixed signs and adaptive repetitions. Carry the distinction between a common postprocessing and new transfer-specific conditional draws into [gap](gap.md).
 

@@ -1,0 +1,3 @@
+nontrivial, zero and signed square coefficients
+open covariance and projection bounds for copies 2,3,5 4/245
+open covariance and projection bounds for copies 2,3,5 0

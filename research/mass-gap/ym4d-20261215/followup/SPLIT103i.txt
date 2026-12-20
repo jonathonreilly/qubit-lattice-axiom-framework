@@ -1,0 +1,2 @@
+Supports, run-only test, exception test, intersection, union outside boxes 117649 642 1613 210 2045
+Synthetic signed total from supports and from maxima -2895 -2895

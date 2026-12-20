@@ -3,6 +3,8 @@ lease_until: 2026-12-20T08:56:10Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 103i handoff.** [Sources, limits, failed tests and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources103i.md) 5b73b530d. [SP103i](../../../../../research/mass-gap/ym4d-20261215/followup/split103i.md) 9ede93810 removes another part of pressure-complement with a single spatial volume and exponential decay in the period. For $D\le c\beta^{1/5}\log^{-4/5}(2\beta)$ it allows repeated splitting and rejoining under the two-partner rule on a strict majority run anywhere or with the stated budget of misses. [DP103i](../../../../../research/mass-gap/ym4d-20261215/followup/partners103i.md) dcb88f1c7 gives exponential growth of the absolute deletion sum with many partners already on actual Wilson masks outside the box tests. Next try the mixed difference in all companion kernels of DP103i §2 before taking norms. Preserve the tilted base and check exact cancellation on independent families. The signed sum for unrestricted graphs is open. In the information route, a zero extension slope still leaves the common interval in [OV103i](../../../../../research/mass-gap/ym4d-20261215/followup/overlap103i.md). See also [the concurrent slow-sector part](gap--slow-sectors.md) for distinct work. No named obligation closed.
+
 **20 December 2026 UTC, spatial interfaces.** [LA103i](../../../../../research/mass-gap/ym4d-20261215/followup/layers103i.md) fde89060d and [IP103i](../../../../../research/mass-gap/ym4d-20261215/followup/interface103i.md) eac415d75 keep the projected traces between the BS99 boxes. The open surface correction cancels. For $J=\log(2\beta)$ the spatial-first errors for $a_\beta(B),h_\beta(B)$ are $O(B\beta^{-6/11}J^2+\beta^{-5/11}J)$. This extends the leading coefficient window to $B=o(\beta^{3/22}J^{-1/2})$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/interface103i.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/INTERFACE103i.txt). Keep the separate late-period upper open. Return to [CP103](../../../../../research/mass-gap/ym4d-20261215/followup/caps103.md) in the concurrent part.
 
 **20 December 2026 UTC, round 103 selection.** [Checkpoint, failed residual routes and tests](../prior/round103.md). Try to cancel the leading spatial boundary cost of WP99 between periods using both free and constrained layers. Test whether the interior comparison can be paid for separately. Keep all 13 open estimates.
@@ -291,6 +293,22 @@ lease_until: 2026-12-20T08:56:10Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DP103i given RC103i and SQ103i -> pressure-complement, exponential failure of absolute deletion summation with unrestricted partners
+
+- argued: SP103i given PS103i, RU103i and MB103i -> pressure-complement, signed union for changing single and double circuits outside moving and stationary tests
+
+- argued: PS103i given RC103i, SQ103i and RU103i (6) -> pressure-complement, simultaneous circuits and all individual deletion terms under bounded partner counts
+
+- argued: RU103i given SQ103i, BC103i and MB103i -> pressure-complement, unrestricted intervening steps and uniform endpoint cost
+
+- argued: RC103i and SQ103i given OA64 and the spatial Gaussian section -> pressure-complement, isolated row coupling and summation over square paths
+
+- argued: BC103i and MB103i given OA64, BX64 and DG98 -> pressure-complement, box crossing rate and signed moving union
+
+- argued: OV103i and JO103i given DW72 and BP72 for the Wilson statement -> pressure-complement, overlap coefficient and a changed-law control for single times
+
+- argued: LA103i and IP103i given BS99, WP99 and TP65 -> pressure-complement, cancellation of the spatial surface term and the growing-period window
 
 - argued: AF99 given EH98 and AT97c -> pressure-complement, all-period initial precision bound
 
@@ -683,6 +701,12 @@ lease_until: 2026-12-20T08:56:10Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SP103i (1)–(4) at 9ede93810 including the saved-letter column bound, the run intersection, the open-chain endpoint restriction and the count after exclusion of MB103i. Controls 6d4e183fb. Check DP103i (1)–(2) at dcb88f1c7 for the distinction between a deletion term and the whole signed word.
+- Check PS103i (3)–(10) at 207a653c9, the marginal under the Gaussian tilt, the two-face projection bound and the transposed mixed error. Controls 5beb32eb1. Check RC103i (1) at 3a8fdfcb4, SQ103i (4)–(7) at 089568145, RU103i (3)–(7) at 4121120d6. Controls c4445f5e0 and 96d0824ce.
+- Check BC103i (2)–(5) at ddf32f03b for the joint moment, local refinement, exceptional cost and normalization. Check MB103i (1)–(3) at 3360056de for the initial origin and simultaneous subtractions. Controls 21b7ac97f.
+- Check LA103i (3)–(8) at fde89060d and IP103i (3)–(9) at eac415d75, especially the support of the section, conditional entropy split, moving temporal frames and the trial on the omitted plaquettes. Controls 6a297e82a.
+- Check OV103i (1)–(7) at 764944429 on the precise two-slab inputs, trimming and simultaneous limits. Challenge the interpretation of JO103i and its controls at 25071310a. Independent verification open.
 
 - Check AF99 (3)–(9) at fca5bfee3 for pressure-complement. Verify the four-corner selection, inverse second moment, common gauge and mixture price, including the wraps. Controls ba9ac31e2.
 - Check OC99 (2)–(9) at 5caf55d07 for pressure-complement. Preserve the square root, the common Brownian path and the joint covariance of the two adjacent remote rows. Controls 798c98174. Check NL99 (1)–(5) at efdd49511 against using a single terminal interval, including uniformity in the gauge twist and the change of spatial action. Controls 337bddcda.

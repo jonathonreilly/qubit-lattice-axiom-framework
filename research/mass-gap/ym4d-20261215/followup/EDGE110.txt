@@ -1,0 +1,7 @@
+weighted tables with negative entries clipped 219
+ordinary square-root factors 1000
+side 32 two-step log drop 0.0001821078
+side 64 two-step log drop 2.793997e-05
+side 128 two-step log drop 4.293407e-06
+side 256 two-step log drop 6.332043e-07
+No Wilson asymptotic is inferred.

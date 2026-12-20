@@ -3,6 +3,10 @@ lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 110 handoff and (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sources110-slow.md). With the stated matched inputs and $\operatorname{Tr}R^B\le 2+O(S^{-\alpha})$, nonsimplicity forces the positive edge to be at least $(3+\alpha)/C_*$. The signed alphabet comparison charges both low levels before the information estimate. The one-row product in (6) retains just the shared and unused angles with explicit errors.
+
+**Next proof step.** For joint-heat estimate the first shared input given the complete angular sums in (6). For matched-edge bound a buffered positive band on that same calibration. Test the scalar median of NS110a and independently challenge CY110’s rotated comparison. Physical heat, total nontrivial matching, simplicity and the gap remain open.
+
 **20 December 2026 UTC.** [NS110a (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/neutral110full.md) matches eight octant marginals at the original pressure cost. A seven-box median tolerates all displaced seams, reducing NS110 to the neutral cubic scalar at zero momentum alone. The ratio $2(1-e^{-d})/g_0$ still needs a strict margin with $md\to0$.
 
 **Next proof step.** For vacuum bound the scalar loss and pressure defect at one common side. Test the stationary median of a reflected difference for a nonstatic product. Keep the positive-energy estimate on the full matched complement separate.

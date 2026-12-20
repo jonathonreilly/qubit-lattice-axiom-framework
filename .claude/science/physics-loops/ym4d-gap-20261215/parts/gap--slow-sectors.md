@@ -3,6 +3,8 @@ lease_until: 2026-12-20T23:17:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TH120 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/theta120.md) gives a two-event test at one mass scale for the first surviving level, using entirely ordinary or entirely neutral laws. [RB120 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/ribbon120.md) improves the exclusion for any fixed rank-$k$ linear reading from exponent $O(k\sqrt\beta)$ to $O(k\beta^{1/3})$ when the strips fit. For joint-heat test a genuinely high-dimensional decision on both self-returning boundaries without changing the two normalizers. Independent review and the full decision upper remain open.
+
 **20 December 2026 UTC.** [HB120 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor120.md) bounds log heat by actual conditional single-bit autocorrelations after $N\asymp L^2/\log S$ paired sweeps, with the entire summed initial cost $O(s^3+\log(2+\beta))$. All tree data and the three winding links are retained. [RP120](../../../../../research/mass-gap/ym4d-20261215/followup/rowpins120.md) permits unlimited temporal redraws between spatial color layers for WW119. [AS120](../../../../../research/mass-gap/ym4d-20261215/followup/allpins120.md) has a separate per-star defect on arbitrary functions. For joint-heat test the low part $D_c$ of HB120 on the actual ordered prefixes. The spectral weight near one, physical lower and independent review remain open.
 
 **20 December 2026 UTC.** [CR120 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic120.md) gives $m^2D/(\beta V)=O(1/\log S)$ at $\beta=C_1m^8$ for every WW119 reveal on the final period, using IP103i. A local argument separately forces $G_B^0>S^{\delta+o(1)}$ in the sense of a strict exponent margin when $\beta\ge A(C,\delta)m^6\log^2(2m)$ is polynomially bounded, for fixed $\delta<3$. Test the actual ungated crossing below this threshold. The location of that crossing, physical upper and independent verification remain open.
@@ -944,3 +946,5 @@ lease_until: 2026-12-20T23:17:30Z
 - Check CR120's pressure transfer on rectangular tori, common path and shift costs for the annular remainder, and the fixed-multiple choice of probe scale.
 
 - Challenge the conditional supports, infinite bit sum and common-proposal sampling in HB120, the mixed Hessian in AS120, and the single residual per spatial layer in RP120.
+
+- Challenge the open-path square-density cancellation, the common Haar rotation after fixing two gauges, the price of the omitted root averages and the returning-boundary estimate of RB120.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, every side.** [OS104](../../../../../research/mass-gap/ym4d-20261215/followup/offset104.md) uses independent uniform spatial placements at the two ends, with all leftover links paid for. It removes the divisibility assumption of OF104 and bounds the chance of retaining a specified link in every copy on a common history. Near-invariant cuts would agree with relative error at most $a\phi$ over $a$ readings. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/offset104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OFFSET104.txt).
+
+**Next proof step for [gap](gap.md).** Bound the normalized disagreement of arbitrary rare cuts using the conditional law of overlapping spatial regions in OS104 (4). Agreement can persist with disjoint coordinates for a repeated bit. Restore the bill for other copies if applying (3), since its external tests exclude the strip.
+
 **20 December 2026 UTC, quantitative path bound.** [TP104 (P1)–(P3)](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.md) makes [TL104](../../../../../research/mass-gap/ym4d-20261215/followup/theta104.md) at 08b158653 explicit. Put $b=\beta^{1/3}$, $q=\max\{b^{-1/11},(b/s)^8\}$. For sufficiently small $q$ on the stated inputs the full centered norm has $-\log(1-r_1)\le C s^3 q^{3/20}$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/theta104power.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/THETA104POWER.txt).
 
 **Next proof step for [gap](gap.md).** Increasing path length alone still pays an extensive fluctuation cost. Test the mixed term in TL104 (16) after adding the two opposite changes of frame, with the conditional covariance kept inside the difference. At $\beta=s$, $a=s^{-1/2}$ the control of energy $e^{-\sqrt{s^3}}$ still passes (P1). Physical contraction would require loss at least of order $a$ per step on the relevant matched space.

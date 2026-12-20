@@ -1,0 +1,6 @@
+n b temporal spatial 8 2 448 1152
+n b temporal spatial 9 2 665 1803
+n b temporal spatial 11 3 1115 3021
+n b temporal spatial 19 4 5131 13665
+rare mass, relative escape, relative replay error 19/200000 289981/2000000 1/20
+OS104 exact algebra passed

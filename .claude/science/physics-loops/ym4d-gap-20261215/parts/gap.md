@@ -3,6 +3,14 @@ lease_until: 2026-12-20T16:13:03Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 111i handoff.** [Results, source pins, failures, tests and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources111i.md) 3d4aced0e. [Prior and route tests](../prior/round111i.md). One integration writer, OpenAI Codex. Working arguments only.
+
+[PW111i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/power111i.md) gives the stationary log spectral ratio and a sum of rates for arbitrary connected cuts in moving cubes of side $L\le\beta^{1/1000}$, with all spatial interactions present. The order $1/L$ is sharp for a full cube. The [VS111i event](../../../../../research/mass-gap/ym4d-20261215/followup/speed111i.md) contains every width $R$ path moving one nearest-neighbour step per time, $L=40(R+1)+1$. Its signed cost after division by one spatial volume is $\le e^{-c B/(R+1)}$ above the stated period threshold, also outside the stationary family. [RM111i](../../../../../research/mass-gap/ym4d-20261215/followup/remainder111i.md) shows that the late remainder has the same exponential rate as the full pressure and rules out recovery at subexponential absolute coefficient cost by the indicated local cuts.
+
+For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../../../../../research/mass-gap/ym4d-20261215/followup/return111i.md) gives a surviving $t^{-8}$ return and an analytic inverse-time expansion for the class (1), even with growing amplitudes. At $m=1/a\le\beta^{1/300}$ any nonzero such centered vector matched to a positive-energy semigroup has spectral weight in every positive open interval. This is an adverse scale. Keep all 13 open items, including the late physical upper and the construction with a unique vacuum.
+
+**Next test.** On two separated solid cubes at fixed coupling estimate the signed difference of the joint pressure defect and its two single-cube defects. Sum over displacement with one spatial volume. A displacement-independent error in [IN111i (10)](../../../../../research/mass-gap/ym4d-20261215/followup/interior111i.md) costs another volume, and ST111i's reduction to a single colour projection does not apply across separate roots. Seek cancellation at the level of the joint defect before estimating norms.
+
 **20 December 2026 UTC, round 107 selection.** [Test and prior work](../prior/round107.md). Test IC106 (6) on time averages of finite-energy Wilson modes. Retain both endpoint tests on exceptional exteriors. The hardest question remains physical contraction on a nontrivial matched construction, including the full zero sector.
 
 **20 December 2026 UTC, round 106 handoff.** [Results, source locations, adverse cases and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources106-slow.md). Prioritize [IC106 (1),(5),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor106.md) with complete time-column posteriors. [CF106](../../../../../research/mass-gap/ym4d-20261215/followup/critic106.md) and IC106 §6 rule out the unmodified all-functions tests for the indicated capped and selective moves. [AR106](../../../../../research/mass-gap/ym4d-20261215/followup/annulus106.md) keeps the signed pressure route live in three spatial dimensions. [MC106](../../../../../research/mass-gap/ym4d-20261215/followup/match106.md) rules against the stated short scaling under its inputs. The general and SU(2) problems remain open.
@@ -335,6 +343,20 @@ lease_until: 2026-12-20T16:13:03Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: RM111i given PW111i, VS111i and LP65 (1) -> pressure-complement, relative late remainder and absolute coefficient obstruction
+
+- argued: IR111i given the plane and interior methods of IN111i in four dimensions -> matched-edge, rare local readings and an explicit adverse short calibration
+
+- argued: PW111i given IN111i, CT111i, ST111i and the VS111i count -> pressure-complement, changing connected graphs through power-law side
+
+- argued: IN111i given OA64 (2), AP106 §2, CT111i and VS111i §3 -> PW111i, exterior shift and relative kernel comparison
+
+- argued: VS111i given ST111i, BX64 and MB103i -> pressure-complement, block motion including unit speed
+
+- argued: ST111i given CT111i, OA64 and BC103i -> pressure-complement, variable inverse precision and open string normalization
+
+- argued: CT111i given RC103i §§1–2 and OA64 -> pressure-complement, sharp first invariant mode on connected graphs
 
 - argued: DP103i given RC103i and SQ103i -> pressure-complement, exponential failure of absolute deletion summation with unrestricted partners
 
@@ -751,6 +773,10 @@ lease_until: 2026-12-20T16:13:03Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check IR111i (1)–(7) at f58a847fe for matched-edge. Test the two adapted local trees, exceptional masses times the growing suprema, the type of thermodynamic limit, the first-degree operator on local currents and the entire inverse Laplace density. Controls 7b0aa01a1.
+- Check IN111i (3)–(10) at bd4ee42d7 and PW111i (3)–(6) at a13556dee for pressure-complement. Challenge the mixed derivative sign at growing order, conditioning with the surface links fixed, simultaneous whitening of the two boxes, the normalized subproducts and the placement of each absolute error outside the unbounded ratios. Controls ba2626ef8.
+- Check CT111i (3)–(9) at 1c43d833d, ST111i (2)–(8) at a796ca3da and VS111i (2)–(7) at 118ab5a8d for pressure-complement. Reconstruct the rooted determinant, colour projection, weighted inverse, endpoint law, block displacement and overlap count. Controls d8ac77a7d. Check RM111i (1)–(3) at dd55fc1cb against LP65 with side first.
 
 - Check SP103i (1)–(4) at 9ede93810 including the saved-letter column bound, the run intersection, the open-chain endpoint restriction and the count after exclusion of MB103i. Controls 6d4e183fb. Check DP103i (1)–(2) at dcb88f1c7 for the distinction between a deletion term and the whole signed word.
 - Check PS103i (3)–(10) at 207a653c9, the marginal under the Gaussian tilt, the two-face projection bound and the transposed mixed error. Controls 5beb32eb1. Check RC103i (1) at 3a8fdfcb4, SQ103i (4)–(7) at 089568145, RU103i (3)–(7) at 4121120d6. Controls c4445f5e0 and 96d0824ce.

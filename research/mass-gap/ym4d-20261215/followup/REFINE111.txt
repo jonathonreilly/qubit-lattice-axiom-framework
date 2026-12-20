@@ -1,0 +1,4 @@
+Ward power -1/16 annular power -17/16
+shifted comparison 5149/320 unshifted 76/5
+annulus 25/4 pressure 33/5 raw wall 37/4 larger side 51/5
+four fixed-delay threshold comparisons passed

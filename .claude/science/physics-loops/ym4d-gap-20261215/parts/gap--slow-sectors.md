@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [RL111 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/refine111.md) reaches the same first crossing by $\beta=m^{25/4}$ for the stated small parameters. The remaining sufficient purity bound is $P_B\ge1/2-O(S^{-4/5})$. On the named phase and annulus inputs this would match even rare events in relative error and give a simple vacuum and edge $3/C_*$ on the whole buffered local completion of bounded raw second norms.
+
+**Next proof step.** For joint-heat test RL111 (2) on the calibrated ordinary row, with no conditioning of the measure on the local gate. Check the competing low-band obstruction. The estimate itself and the Yang–Mills field identification are open.
+
 **20 December 2026 UTC.** [SI111 (1)–(16)](../../../../../research/mass-gap/ym4d-20261215/followup/shared111.md) charges selected shared inputs after all the measured sums. With its reserved columns, comb tree and logarithmic scaling, the cost of $o(\log\beta)$ short plaquettes and order $V/(\beta\log n)$ long chords together is at most $\beta^{-1/8+o(1)}$. The first polar split bound holds uniformly in the output cell.
 
 **Next proof step.** For joint-heat test (12) on the next plaquette after the earlier short chords. Keep their squared posterior likelihood. The bound so far has no physical-time decay and the logarithmic scaling is not known at the CQ111 crossing.
@@ -493,6 +497,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Check the translated packet derivative against arbitrary exterior tests, the free time buffer used before counting, and the comparison between the surface and pressure costs in RL111.
 
 - Challenge the exterior-dependent Ward identity, moving frame, gain in total variation and terminal mixed norm of SI111. Check conflicts with all earlier shared angles and the counterexample in §6.
 

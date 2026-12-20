@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [SC116 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/signed116.md) gives a negative leading susceptibility difference for identical translated elementary squares up to $C s^3\beta^{-4/3}\log^{32}(2\beta)$ inside the bracket at the true ratio $q^B$. A weaker power covers identical fixed one-cycle graphs and the two-copy remainder for fixed graphs. Hidden-sign controls permit both signs without the Wilson local conditional law.
+
+**Next proof step.** For pressure-complement bound the residual in (8) relative to the retained susceptibility as space tends to infinity at fixed coupling, or use (9) with a volume-uniform one-row estimate. The volume error still diverges in that order. The unrestricted pressure and matched physical edge remain open.
+
 **20 December 2026 UTC.** [AC116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/affine116.md) prices the initial interval with just two layers, reads all intervening temporal columns at zero initial cost and reduces the terminal precision to order $b+\sqrt{\beta b}+\beta b^2/u^2$ at $b=\log m$ with wider strips. [WP116 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/path116.md) bounds one repeated three-row cut using $2+A_T(d)$ even when the uncapped midpoint test has no admissible window.
 
 **Next proof step.** For joint-heat estimate AC116 (2) on the same observed field with its negative square retained. Alternatively test a balanced boundary lower or the WA115 response against $T/(2+A_T)$. Keep the separate $S^3$ cap for the early physical exponent. All physical uppers and interacting identification remain open.
@@ -866,3 +870,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Check CR116’s boundary density exponent and spatial rounding. Challenge the conditioned analytic densities, singular mass sets, uncountable multiplicities, discrete symmetries and real structure in MS116.
 
 - Test AC116’s cap acceptance, retained temporal columns, affine Hessian and weighted Neumann limit. Audit WP116’s conditional mixtures, reversal and the distinct two-cap control.
+
+- Check the conditional curl regression, reflected free and pinned projections, top-face exceptional set, radial orthogonality and true thermal normalization in SC116.

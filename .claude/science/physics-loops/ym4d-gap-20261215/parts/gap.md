@@ -1,5 +1,5 @@
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-20T05:18:06Z
+lease_until: 2026-12-20T08:56:10Z
 
 ## State of attack
 

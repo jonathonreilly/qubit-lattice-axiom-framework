@@ -1,0 +1,4 @@
+staggered box: remote, prefix, cell sizes 9780 10119 360
+binary chain: pairs, I, crossed, trial divergence, bound 5184 0.000023997 0.000047994 0.017140030 0.264244345
+alternating path: internal entropy gain 0.179033367
+quaternion forest: images and preserved loop products 512

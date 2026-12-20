@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [SE116 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/external116.md) gives a signed integral on two separating slabs for both raw deficits. With all earlier outputs retained, the initial price through precision $l$ is $O_\eta(Ml^4\beta^{-3+\eta})$ on the patch inputs. The terminal deficit beats each prescribed inverse power at precision of order $\beta+\log m$ and a suitable logarithmic width.
+
+**Next proof step.** For joint-heat keep the negative square and likelihood of the same display. Reduce the terminal precision using the Hessian near typical observed links and test the remaining middle interval. Neither required Wilson bound is proved.
+
 **20 December 2026 UTC.** [CR116 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic116.md) removes the selected-phase reflection inputs and the late-period exponent loss in the bounded buffered result. At $T\sim m^{3/2}$ the strict midpoint margin pays for each tilted comparison before the Walsh sum. An abstract sign at physical energy $m^{-1/2}$ passes both scalar tests while violating the finite angular bound (3).
 
 **Next proof step.** For joint-heat estimate the two actual Wilson deficits at the same coupling. Test relative matching and simplicity also on rare normalized readings, where the bounded prediction argument does not give an edge. Neither Wilson estimate, interacting identification nor independent verification is established.
@@ -848,3 +852,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Audit Round 115 alternatives and surviving counterexamples in sources115-slow.md §§1–3.
 
 - Check the two tilted seams at each cut of CR116, the finite-angle origin and analytic propagation through the central rectangle.
+
+- Test Bayes conditioning, signs of the quadratic correction, untransported annular comparison, actual near-prefix data and the boundary oscillation in SE116.

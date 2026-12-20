@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max68
-lease_until: 2026-12-20T03:17:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max101
+lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, local obstruction.** [CR101 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic101.md) tests the ES100 comparison on an isotropic four-dimensional nearest-neighbor Ising ferromagnet. At a logarithmic period in lattice units one odd level survives, the rest have a uniform lower edge, the log heat tends to $\log 2$ and the shared change vanishes. At shrinking starting precision the independent cost stays at least $4\log 2-o(1)$. A spatially inhomogeneous collection of strips also obstructs polynomially small comparison errors uniformly over small positive fixed precisions after space first. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC101.txt). This is a different action and group.
+
+**Next proof step for the main part.** Use a Wilson-specific estimate for the sum over many local deletions, then test independent resampling conditioned only on sparse spatial interfaces in the ordinary circle. Positivity, locality and the Gaussian sum by themselves cannot prove the strict comparison. The vanishing-density version, the physical heat upper, matching and uniqueness remain open.
 
 **20 December 2026 UTC, round 100 handoff.** [Decisions and limits](../../../../../research/mass-gap/ym4d-20261215/followup/sources100.md). [CP100 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/period100.md) reaches the absolute log heat by a common field at every power. At small $u$, $h_B\le C s^3(u/\beta)^2+\mathsf I(G;Z\mid G_u)$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/period100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD100.txt). Nontrivial matching, unique vacuum on the full intended space and a physical gap remain open.
 
@@ -70,6 +74,8 @@ lease_until: 2026-12-20T03:17:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: CR101 for the comparison spin models only -> connected-seams
 
 - argued: CP100 given CG98, EH98, AF99 and ES100 as indicated -> joint-heat
 
@@ -144,6 +150,8 @@ lease_until: 2026-12-20T03:17:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Reconcile with [gap](gap.md) at the next handoff. Challenge the winding count, pressure subtraction, odd line and the two different spatial limits of CR101 independently.
 
 - For [gap](gap.md), integrate the [round 100 handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources100.md) with the main heat, matching and vacuum obligations. Challenge CP100's uniformity in power and the no-cost versus paid changes of law.
 

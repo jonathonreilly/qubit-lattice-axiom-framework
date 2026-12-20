@@ -89,7 +89,7 @@ $$
 $$
 by conditional Cauchy. Pair against any raw unit exterior test. This includes the reflected past and all further backward translates, keeping both seams clear on a torus and using the reflection symmetry of the law. The mean and centering errors vanish too. This covers arbitrary heights after raw normalization of the smoothed gated packet, whose support lies in such a union. Thus even these normalized rare readings cannot recover the motion below threshold. No assertion is made for unbounded raw norms or for the rest of the local algebra.
 
-**How many exceptions would a relaxed gate need?** Let $N_-$ count negative faces inside this box and suppose $\beta/\log m\to b\in[0,\infty)$ with $\beta\to\infty$. Then
+**How many exceptions would a relaxed gate need?** For the upper and convergence use the laws of (2). The lower-tail exclusion still permits the arbitrary Gibbs pins above. Let $N_-$ count negative faces inside this box and suppose $\beta/\log m\to b\in[0,\infty)$ with $\beta\to\infty$. Then
 $$
      \frac{\log(1+N_-)}{\log m}\ \longrightarrow\ (4-bE_*)_+
                         \quad\text{in probability}.

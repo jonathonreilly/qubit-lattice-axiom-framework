@@ -57,6 +57,17 @@ def check(projector, lam, u, parity_first=False):
             by_latent += mz*sum(bridge((i,j),a)*(f[a,1]-p[1])
                                 for a in rows)**2/(p[1]*p[0])
         assert 0 <= alpha == by_latent <= 1
+        # The two case-control paths go via a fresh terminal leaf.
+        returns = []
+        for w in rows:
+            prob = Q(0)
+            for a, i, j, new_a in product(rows, repeat=4):
+                endpoint = mu[a]*f[a,w]/p[w]
+                leaf = sum(v for x,v in group.items()
+                           if x[:2] == (a,i) and x[3] == j)/(Z*mu[a])
+                prob += endpoint * leaf * bridge((i,j),new_a) * f[new_a,1]
+            returns.append(prob)
+        assert returns[1]-returns[0] == alpha
         # Store unscaled centered forecasts to avoid taking any square roots.
         nodes[prefix] = (Z,alpha,mu,{a:f[a,1]-p[1] for a in rows},p[0]*p[1])
         assert sum(mu[a]*f[a,w]*h[a,w]/p[w] for a,w in pairs) == 1 + alpha

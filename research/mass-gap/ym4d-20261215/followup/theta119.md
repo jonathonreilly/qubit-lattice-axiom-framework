@@ -76,3 +76,54 @@ Read [Alpöge’s November outline](https://alpo.ge/remark.pdf), p. 1, p. 3 n. 4
 Separately read the [December Alpöge–Anonymous–Claude distribution index](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html), [Andrew Sutherland's verification page](https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html) and selected Lean lines in [the unofficial December mirror](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/P). M40988 lines 12–28 defines the integrated profile. M29208 lines 18–39, 50–55 distinguishes nonnegative shares, cutoff and displaced targets. M56340 lines 311–335 multiplies the singleton inequalities only after verifying the sign. M62381 lines 21–46 uses strict exponent slack. M98999 lines 45–73, 81–109 separately prices the tail and displacement. M71675 lines 18–48 requires both approximation and prime ideal conditions. In (1) the two nodal parts permit a nonnegative layer allocation and the discarded levels are paid explicitly in (2). A signed spectral expansion alone would not allow this deletion. No archive identity check, Lean replay or arithmetic theorem is asserted.
 
 [Finite checks](theta119.py) use a nonuniform transfer, all disjoint pairs and independent wire probabilities. They do not test an infinite-volume estimate.
+
+## 5. Uniform finite test with almost linear cost in the heat for pin samples
+
+Use one even period $l$ as in §1. The following also works **without** assuming $B\ge Z_l$. Fix $B\ge1$, $0<\epsilon\le1/8$, $h=\log(32 B/\epsilon)$ and take
+$$
+ n=\left\lceil C B\epsilon^{-2} h^3\right\rceil
+$$
+independent $\eta_l$ pins for a sufficiently large absolute $C$. There is a real symmetric $n$ by $n$ matrix $A$ from these pins, at most three additional jointly normalized votes in expectation per unordered pair and the cost per draw of §2, for which with probability at least $9/10$ simultaneously
+$$
+ \left|\lambda_i(A)-r_i^l/Z_l\right|
+       \le \epsilon\max(1/Z_l,1/B) \qquad (0\le i<n).            \tag{3}
+$$
+Use eigenvalues in decreasing order with $r_0=1$. No moment of the eigenfunctions under the stationary law enters. The number of pairs, unlike the number of pins, is quadratic in $n$.
+
+**Why the variance changes.** Put $r=k^2$ at fixed pins. In the first term of §2 draw $t$ with density $1/(ht)$ on $[e^{-h},1]$ and use $ht I_t$. In the second use its own independent uniform $t'$ on $[0,1]$, fresh equal-prior votes, and replace $N$ by $N\wedge b_*$ with $b_*=\lceil h/\log 2\rceil$. Stop drawing votes after this cap. Call the sum times $2/\pi$ the reading $Y_*$. It is bounded by $C_0 h$. Its conditional mean differs from $k$ by at most $2e^{-h}$ by the omitted interval and $\sum_{b>b_*}2^{-b}$. Its conditional second moment is at most $C_0 h^2 k^2$, since
+$$
+ E[(ht I_t)^2]=h\int_{e^{-h}}^1 t\frac{r}{r+t^2}\,dt\le h^2 r,
+ \qquad E N^2\le3r .
+$$
+Use diagonal $1/n$ in $A$, and $Y_*/n$ on each unordered off-diagonal pair, using independent choices conditional on the common pins. The bias matrix has norm at most $2e^{-h}$ by maximum absolute row sum.
+
+**Proof of (3).** Write $M=E(u\otimes u)$, $M_n=n^{-1}\sum_i u_i\otimes u_i$, $z=\|M\|=1/Z_l$ and $b=\max(z,1/B)$. We give the dimension accounting using Joel Tropp, [An Introduction to Matrix Concentration Inequalities, Theorem 6.1.1, (6.1.2)–(6.1.3)](https://users.cms.caltech.edu/~jtropp/books/Tro14-Introduction-Matrix-FnTML-rev.pdf#page=82). This expectation bound is a cited input. Compare Vladimir Koltchinskii and Evarist Giné, [Random Matrix Approximation of Spectra of Integral Operators](https://doi.org/10.2307/3318636), for the sampled kernel construction.
+
+For $d=E\|M_n-M\|$ subtract an independent copy, apply Jensen, exchange the two members of each pair by independent fair signs, and use the triangle inequality. This gives $d\le2 E\|n^{-1}\sum_i\sigma_i u_i\otimes u_i\|$. Conditional on the pins this last sum lives on a space of dimension at most $n$, each summand has norm $1/n$, and the sum of expected squares is $M_n/n$ by unit length. Thus with $q=\log(2n)/n$,
+$$
+ d\le C_1(\sqrt{q(z+d)}+q)\le C_2(\sqrt{q z}+q)
+$$
+where the final bound absorbs the term in $\sqrt{qd}$ into the left side.
+
+For the centered matrix of wire noise use the same bound conditionally on the pins. Each unordered pair contributes one independent symmetric summand of norm at most $C_3 h/n$. Its square is diagonal at both ends. The variance norm is at most $C_4 h^2\|M_n\|/n$, since
+$$
+ n^{-1}\sum_j k(x_i,x_j)^2=\langle u_i,M_n u_i\rangle\le\|M_n\|.
+$$
+After averaging, the expected noise norm is at most $C_5 h(\sqrt{q(z+d)}+q)$. The noiseless Gram divided by $n$ has the nonzero eigenvalues of $M_n$. By the two variational perturbation bounds, the expected maximum error is at most
+$$
+ 2e^{-h}+C_6 h(\sqrt{qb}+q).
+$$
+Here $q\le C_7(1+\log C)\epsilon^2/(C B h^2)$. Taking $C$ large makes the expectation at most $\epsilon b/10$ since $2e^{-h}\le\epsilon b/16$. Markov proves (3). No independence of entries sharing one pin is used before conditioning.
+
+For example, at each of the two periods in §2 take fresh matrices. At the early period require $\lambda_0(A)\ge(1-\epsilon)/B$. At the later period require $\lambda_0(A)-\lambda_1(A)\ge 6\epsilon\lambda_0(A)$ with $\epsilon\le1/16$. If the two requirements hold jointly with probability at least one half, they hold on some simultaneous success of (3). Thus $1/Z_l\ge(1-2\epsilon)/B$ at the early period and at least as large at the later one. There $b\le(1-2\epsilon)^{-1}/Z_{\rm later}$, so $1-r_1^{\rm later}\ge2\epsilon$ by (3). Conversely $Z_l\le B$ and $1-r_1^{\rm later}\ge10\epsilon$ imply both requirements with probability at least $4/5$. These are assertions about probability under the specified experiments. A favorable sampled matrix has no force as a proof of either hypothesis.
+
+**Constants.** One may use $C=2^{18}$. Since $h\ge\log 256$, $b_*\le2h$, $0\le Y_*\le2h$ and $E Y_*^2\le(8/\pi^2)(h^2+3)k^2\le h^2 k^2$. More explicitly $d\le2\sqrt{2q(z+d)}+2q/3$, hence $d\le6\sqrt{qz}+10q$ by absorbing $d/2$. Therefore $\sqrt{z+d}\le\sqrt z+4\sqrt q$. The centered noise costs at most $\sqrt 2 h\sqrt{q(z+d)}+2h q/3$. Together the expected maximum error is at most $2e^{-h}+3h\sqrt{qb}+9hq$. Here $\log(2n)\le\log(4C)+2h+3\log h\le6h$. Dividing by $\epsilon b$ gives at most $1/16+3\sqrt{6/C}+54\epsilon/(Ch)<1/10$.
+
+**Price of the outer draws.** Outside Wilson, on $N\ge4$ labels let $u$ be the uniform positive unit vector, $F=(I+uu^t)/2$, $\gamma=N^{-2}$. Adjoin one label and use the positive transfers
+$$
+ T_\xi=\begin{pmatrix} F&\gamma u\\ \gamma u^t&\xi\end{pmatrix},
+ \qquad \xi\in\{1/2,1\}.
+$$
+Besides $N-1$ eigenvalues $1/2$, the two eigenvalues are those of the matrix with diagonal $1,\xi$ and off-diagonal $\gamma$. Hence both transfers are strictly positive entrywise and positive definite. Both Perron-normalized heats at period two have order $N$. The second level ratio tends to $1/2$ and one, respectively. Yet on the main block $T_\xi^2=F^2+\gamma^2uu^t$ after restriction, identical for both choices. The pin law conditioned on this block and all overlap readings there coincide. The extra pin has probability $O(1/N)$. Couple the experiments by drawing the same main-block labels if neither draw is extra and using identical votes whenever all labels lie there. With $n$ independent pins and arbitrary adaptive wiring votes only on sampled pairs, transcript total variation is $O(n/N)$. Thus $o(N)$ pins cannot distinguish the two cases at fixed advantage in that observation model. The statement excludes access to the underlying transfer entries, path integrands or other field data.
+
+[Additional finite controls](theta119plus.py) test the moment bound, repeated pin accounting and both directions of the thresholds. No inference on a physical spectrum uses estimated samples here.

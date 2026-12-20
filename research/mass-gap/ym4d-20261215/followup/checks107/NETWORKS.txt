@@ -1,0 +1,6 @@
+three edges, 64 endpoint pairs, missing middle kills all
+detected collapsed terminals 16 and reversed spatial order 16
+two squares with two joining edges, exact correction survives
+16 folded masks, noncommuting crossing kernels, fourth difference nonzero
+wrong omission of the repeated monomial detected
+rational intervals, scalar inverse, exterior square, per-step cost < 71/100

@@ -78,15 +78,15 @@ For the last bound, the leading eigenvalue of $Q$ lies in $[1,1.09]$ and the sum
 
 For any nonempty consecutive product write $M=m\left(\begin{smallmatrix}1&r\\ l&H\end{smallmatrix}\right)$ with $m=M_{00}$. At length $b$ we have
 $$
- \|m^{-1}\|_*\le .879^{-b},\qquad \|l\|_*,\|r\|_*\le .4,\qquad
+ \|m^{-1}\|_*\le .878^{-b},\qquad \|l\|_*,\|r\|_*\le .4,\qquad
       \|H\|_*\le .2,\qquad \|\operatorname{Tr}H\|_*\le .2
                                      \quad\text{for the trace at } b\ge2.
 $$
-To see this start the first column at $(1,0)$ and prepend one factor at a time. The new scalar multiplier $\eta=K_{00}+K_{0\perp}l$ differs from one by at most $.001+.301\cdot.4<1-.879$, so its inverse exists by the geometric series. The new lower entry costs at most $(.301+.091\cdot.4)/.879<.4$. Apply the same argument to the reversed adjoint word for $r$. The first $H$ costs at most $.091/.879$. At the next and later steps the block and its trace each cost at most $(.301\cdot.4+.091\cdot.2)/.879<.2$, using the rank-one product and two Hilbert–Schmidt factors for the trace.
+To see this start the first column at $(1,0)$ and prepend one factor at a time. The new scalar multiplier $\eta=K_{00}+K_{0\perp}l$ differs from one by at most $.001+.301\cdot.4<1-.878$, so its inverse exists by the geometric series. The new lower entry costs at most $(.301+.091\cdot.4)/.878<.4$. Apply the same argument to the reversed adjoint word for $r$. The first $H$ costs at most $.091/.878$. At the next and later steps the block and its trace each cost at most $(.301\cdot.4+.091\cdot.2)/.878<.2$, using the rank-one product and two Hilbert–Schmidt factors for the trace.
 
-For the full product put $Z=\operatorname{Tr} M$, $Z'=\operatorname{Tr} M^2$. These evaluate to the normalized single and doubled partition functions. Thus $\|Z^{-1}\|_*\le .879^{-B}/.8$. Since exterior squares multiply, the trace identity of SQ103i (4) gives
+For the full product put $Z=\operatorname{Tr} M$, $Z'=\operatorname{Tr} M^2$. These evaluate to the normalized single and doubled partition functions. Thus $\|Z^{-1}\|_*\le .878^{-B}/.8$. Since exterior squares multiply, the trace identity of SQ103i (4) gives
 $$
-      \|1-Z'/Z^2\|_* \le 2(.103/.879^2)^B/.8^2
+      \|1-Z'/Z^2\|_* \le 2(.103/.878^2)^B/.8^2
                                   \le 3.125(.14)^B .
 $$
 The identity in this commutative algebra follows also by evaluation at every mask and uniqueness of Boolean inversion. The trace products involve at least two Hilbert–Schmidt factors. Summing $-\log(1-u)$ at $u=1-Z'/Z^2$ now proves

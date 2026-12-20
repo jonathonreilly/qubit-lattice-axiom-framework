@@ -1,0 +1,2 @@
+discrete cube pairs 4096 fixed-anchor laws 4
+moving anchor derivative and fixed-anchor adverse 29

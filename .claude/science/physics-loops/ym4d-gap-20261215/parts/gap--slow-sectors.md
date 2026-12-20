@@ -3,6 +3,10 @@ lease_until: 2026-12-20T09:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, shifted flags at linear Fisher cost.** [AF106 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/anchor106.md) changes the smooth flag probability, using the actual first link of each star before forgetting the gauge. The same spatial filling law now allows the $C\beta k$ section price with all flags, several interacting products and no extra bit. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/anchor106.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ANCHOR106.txt).
+
+**Next proof step.** Use this modified rule on two products sharing rotations. Separate their relative product from their one common rotation. Only the latter has a paid Haar comparison. Retain the physical loss when testing every centered predictor and do not assume fast mixing of flags.
+
 **20 December 2026 UTC, what a winding product adds.** [PF106 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/period106.md) controls gains in predicting a single slow Wilson signal from long products through changing corridors, over and above the retained relative data. It allows nonlinear transverse averages, all shifted flags of a smooth spatial update, and for prescribed thin paths even partial nonerased records. [PF106a](../../../../../research/mass-gap/ym4d-20261215/followup/period106extra.md) restores a linear Fisher price for one thick product with an extra observed bit. [Finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/period106.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD106.txt).
 
 **Next proof step.** Keep a common rotation for jointly used paths. Bound what can be recovered from their relative products after conditioning on the real flag likelihood. Two readings sharing a single Haar factor already defeat individual-product cancellation. Test a flag rule with the raw anchor retained while computing the likelihood to remove the extra bit.

@@ -1,0 +1,5 @@
+'S2520.splice' does not depend on any axioms
+'S2520.projectWalk' does not depend on any axioms
+'S2520.liftWalk' does not depend on any axioms
+'S2520.sameComponents' does not depend on any axioms
+'S2520.improvedPowers' depends on axioms: [propext, Classical.choice, Quot.sound]

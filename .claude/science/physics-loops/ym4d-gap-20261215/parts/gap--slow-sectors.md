@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, continuum test.** [MC104 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/match104.md) bounds $b^{-4}\operatorname{Var}(\beta H)$ below by $9/2-C/\beta$ for even $b\ge\beta^{3/2}$ at arbitrary fixed tangential boundary. The signed transported two-plaquette estimate is used before taking absolute values. Under the named phase and ordered matching inputs the stronger pressure normalization forces $\int_0^1 t^3 C(t)\,dt<\infty$ on every matched subsequence for this scalar. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/match104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH104.txt).
+
+**Next proof step for [gap](gap.md).** Test the next conditional variance coefficient with the cubic adjoint of MC104 §8. A nonzero short-distance profile proportional to $t^{-8}$ up to logarithms would force a different normalization. Even a finite all-time fourth inverse moment allows a massless mixture. Retain separate tests for positive contrast, coverage and vacuum uniqueness.
+
 **20 December 2026 UTC, full vacuum complement.** [OW104 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor104.md) compares the norm at a fixed physical lag with the maximal correlation of two finite wall records. Taking a large power of the weakened transfer bounds the bad-wall insertion itself. Rare normalized signals after any prior wait are included. [Tests](../../../../../research/mass-gap/ym4d-20261215/followup/tensor104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR104.txt).
 
 **Next proof step for [gap](gap.md).** For $aj\to D>0$ bound the crossing probability for every cell union in OW104 (4) below by a fixed fraction of its smaller mass. Use displaced wall grids on one Wilson law and keep the normalizations together. A hidden bit of vanishing mass defeats an absolute probability estimate. No such fraction, nontrivial limit or full vacuum theorem yet.
@@ -263,6 +267,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check MC104 (3) with moving multipliers, strict path incidences, and the truncation at the pressure scale in (10).
 
 - For [gap](gap.md), audit the exceptional operator insertion of OW104 (3), the pin contrast, the conditional means on good walls and the independent sampling cost. Separately check the finite-circle offset in RS104 (6).
 

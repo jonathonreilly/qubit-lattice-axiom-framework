@@ -1,0 +1,4 @@
+B=6  seam covariance=1845686233314/467816193225481  pin and cost identities exact
+B=8  seam covariance=1137600838421570754/554417043760597233241  pin and cost identities exact
+B=10  seam covariance=116151636487568242770594/657120153584620201025394601  pin and cost identities exact
+Open path 0, four-cycle 1/64. Copied histories and collapsed orientations rejected.

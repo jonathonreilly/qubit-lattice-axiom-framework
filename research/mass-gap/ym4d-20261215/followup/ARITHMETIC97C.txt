@@ -1,0 +1,5 @@
+r 1/2 S 0.0151182738 leaf 0.0304464989 full 0.0307642622
+r 4/5 S 0.178408882 leaf 0.388987973 full 0.399162543
+r 999/1000 S 0.250001894 leaf 0.693061353 full 0.693138172
+Exact normalization, independent indicators, beta moments and planted faults passed.
+Restricted pair and nontrivial normalizer passed.

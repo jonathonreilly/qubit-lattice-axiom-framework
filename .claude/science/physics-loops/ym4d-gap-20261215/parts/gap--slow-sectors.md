@@ -3,6 +3,8 @@ lease_until: 2026-12-20T01:18:00Z
 
 ## State of attack
 
+**Two tests of the normalized exchange.** [CM97c (2)–(2b)](../../../../../research/mass-gap/ym4d-20261215/followup/common97c.md) bounds the initial interval of the true seam interpolation by $C[t^4(V+\log(2+\beta))/\beta+V(Ct)^s]$ including arbitrary windings. Multiple seams approach factor one for growing heat. The weak-interval bound alone is extensive. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/common97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/COMMON97C.txt). [AT97c (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/arithmetic97c.md) tests the log affinity by a bounded bit comparison in one shared random interval. The multiplier is $O(V\log(V/\epsilon)+\log(2\beta))$ including all wraps. Exact conditional generation can still be exponential. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/arithmetic97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ARITHMETIC97C.txt). Separate source records distinguish the OpenAI arguments from Alpöge's outline and the December release. [OL97c §4c](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.md) retains the exact local gradient and gauge equations in the finite test.
+
 **A local test for every level.** [OL97c (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.md) uses the full periodic Wilson law with time links integrated in the transfer. A strict finite-region one-form bound for all exterior data implies $r_1\le e^{-h}$ on all sufficiently large tori. It works analytically at $\beta<1/\sqrt{21}$, already inside known strong coupling. Two trial fields at large $\beta$ obstruct small half-grid windows. Retain the integer-base version with gauge price $q=\beta$. The uniform collar inequality there is unproved. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE97C.txt). [MC97c](../../../../../research/mass-gap/ym4d-20261215/followup/matching97c.md) also gives a Wilson column unchanged by an arbitrarily large local conditionally centered term and the factorial cost test.
 
 **Separated products and adverse controls.** [MC97c (1)](../../../../../research/mass-gap/ym4d-20261215/followup/matching97c.md) uses four orientations or offsets of one alternating column of $4r$ separated reflected pairs. Under the FA97b phase assumptions, single-difference matching and a log heat power $\delta<1$, a cost $A_{4r}\le L^{\alpha+o(1)}$ gives a centered physical edge $(1-\delta-2\alpha)/C_*$ when positive. For polynomial heat one fixed order suffices with the indicated exponent. A massless scalar passes the column test but fails the heat test. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING97C.txt). [CR97c](../../../../../research/mass-gap/ym4d-20261215/followup/critic97c.md) shows why the earlier constant capture assumption alone can miss a full fast tail. The relative Wilson estimate in CP97c supplies the missing input. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC97C.txt).
@@ -44,6 +46,9 @@ lease_until: 2026-12-20T01:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: CM97c and AT97c on the respective exact history laws -> retained-exchange.
+- open: signed-seams -> joint-heat. In CM97c (2a) estimate the signed difference through the remaining interval $c<\theta\le\beta$. For small defects control the integrated conditional variance in (1), retaining both corridors.
 
 - argued: OL97c conditional on (2) -> physical all-wait rate.
 - open: local-Hessian -> matched-edge. Test OL97c (2) with integer bases, $q=\beta$, $h=ga$ and region side of order $1/a$. Keep signed mixed terms and seek an adverse pin before attempting the uniform bound.
@@ -99,6 +104,8 @@ lease_until: 2026-12-20T01:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check the shared interval normalization in AT97c, the lift and sampling costs in CM97c and the compactness argument in OL97c §4c.
 
 - For [gap](gap.md), challenge OL97c at the time folds, signed cofacial terms and all exterior pins. A proof of positivity only at typical pins is insufficient here.
 

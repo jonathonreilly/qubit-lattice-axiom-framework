@@ -87,7 +87,7 @@ by the scalar spherical eigenvalues, $|x+y|^2\ge |x|^2/2-|y|^2$ and the sum of s
 $$
  l>k>0,\qquad a_N-K>k,\qquad(l-k)(a_N-K-k)>K^2.                     \tag{6}
 $$
-Split the quadratic form into low and high components and bound the mixed term by $2K$ times their norms' product. Conversely a strict (2) allows smaller $k,l$ and large enough $N$ for (6). The compression is finite. In polynomial harmonic bases all Haar integrals are sphere moments and the exterior enters polynomially. For algebraic $\beta,q,\cosh(h/2)$ strict positivity can therefore be tested by real polynomial inequalities on finitely many unit spheres. This is an existence statement about certificates. Their dimension may be prohibitive.
+Split the quadratic form into low and high components and bound the mixed term by $2K$ times their norms' product. Conversely a strict (2) allows smaller $k,l$ and large enough $N$ for (6). The compression is finite. In polynomial harmonic bases all Haar integrals are sphere moments and the exterior enters polynomially. For algebraic $\beta,q,\cosh(h/2)$ a proposed finite compression bound can therefore be tested by real polynomial inequalities on finitely many unit spheres. This is an existence statement about certificates. Their dimension may be prohibitive.
 
 ## 4. An analytic Wilson bound and a gauge obstruction
 
@@ -157,13 +157,30 @@ $$
 $$
 Each component displacement at a coupled pair is zero or one in absolute value. Thus the same correlation identity proves (3) from this version of (2). For (6)–(7) use the largest multiplier in (1) as $\eta$. The parallel-link test now gives (10) with $r_m=1$. In the exactly flat calculation the unwanted term of order $(\beta+q)/m^3$ disappears. The mixed terms between perpendicular links still cancel at flatness for $q=\beta$ since both summands receive the same multiplier. This repair does not assert that (2) holds.
 
+## 4c. Retain the local equations of the Poisson gradient
+
+There is a weaker sufficient test, still admitting finite certificates. Use either window convention. Keep each possible signed tent profile on the core, up to an additive constant. There are finitely many, since all slopes are $\pm h$ and any turn occurs at an integer row. Write $w_e>0$ for the window on its core. It suffices to impose (2) only on $H^1$ fields satisfying the following equations weakly, with $Y_e=e^{-\chi_e}a_e/w_e$ on $C$:
+$$
+ (BY)_x=0\quad\text{if the entire star at }x\text{ lies in }C,
+ \qquad \nabla_f Y_e=(\nabla_e Y_f)^t\quad(e,f\in C).                 \tag{11}
+$$
+Indeed apply the local test in §2 directly to $a_e=w_e e^{\chi_e}\nabla_e u$. Then (11) follows from gauge invariance and symmetry of the Hessian, for each fixed exterior. One obtains (4) only on the needed field. The lower obstructions (8)–(10) are for the unrestricted test. In particular the vertex witness violates the first equation at its central vertex, where all eight rescaled contributions have the same direction.
+
+To see that this restriction retains the finite-certificate property, use Haar coordinates $p=e^{-V_D/2}a$ from §3. Denote the operator of (11) by $J$ acting on $p$, so replace $Y$ there by $Z_e=e^{-\chi_e}p_e/w_e$, and replace each derivative of $Y$ by $\nabla_f Z_e+\tfrac12(\nabla_f V_D)\otimes Z_e$ with the derivative index in the same slot. Let $P_j$ project the output components in fixed frames onto product harmonics through degree $j$ per link. For some finite $j$ it suffices, and up to a smaller positive lower bound is necessary, to have
+$$
+                   A_0+W+j J^* P_j J \ge k' I                         \tag{12}
+$$
+uniformly on all fields. Sufficiency follows by restriction. For necessity suppose the restricted bound is $k$ and (12) fails for every $j$ at $k'=k/2$. Choose unit violations with their pins and pass to a subsequence with fixed type and convergent exterior links. Bounded $W$ gives a uniform $H^1$ bound and $\|P_j Jp_j\|_2\to0$. By compactness on the finite product, take a weak $H^1$, strong $L^2$ limit of norm one. Test against any fixed harmonic output. Smooth convergence of the coefficients and weak convergence give $Jp=0$ at the limiting pins. Lower semicontinuity now contradicts the restricted bound.
+
+For fixed $j$ the penalty in (12) is bounded on $L^2$ by moving each derivative onto a smooth test harmonic. The coefficients in left frames are polynomial in links and pins, so this finite-rank term has computable matrix entries and a uniform norm bound by summing squared norms of adjoint images of an orthonormal output basis, times $j$. Add that bound to $K$ in (6) and include the penalty in the compression, taking $N$ large after fixing $j$. These tests can exclude non-gradient directions without an assumption on their dynamics.
+
 ## 5. Falsifiers and the next bound
 
 On a scalar Gaussian time chain with quadratic precision $2\beta\cosh(g)I-\beta\,\mathrm{Adj}$, $g>0$, the normalized linear mode has correlation $e^{-g j}$ by the covariance recurrence. For integer site windows of $n\ge2$ sites, the normalized first Dirichlet sine has neighboring correlation $c=\cos(\pi/(n+1))$. Applying the same localization formula, the finite matrix is $2\beta\cosh(g)I-(\beta\cosh(h)/c)\mathrm{Adj}_{n}$, with minimum $2\beta(\cosh g-\cosh h)$. Constant tangent components attain it, so the test succeeds exactly for $h<g$. Without the $1/c$ correction a finite window could pass at $g<h$. This is a scalar comparison with the corresponding site windows.
 
 Take independent modes with lattice energies $a g_0$ and $a/L^2$, $g_0>0$, and give the second one arbitrarily small but nonzero probe weight. The product test still fails at $h=a g_0/2$ for large $L$. In a free massless nonzero-mode box, use the oscillator at $2\pi a/L$ with the same conclusion. A fixed physical mass above $h/a$ passes. An independent slow bit need not have differentiable coordinates. In such a product (3) itself fails as soon as the bit's eigenvalue exceeds $e^{-h}$, regardless of probe weight. A proof ignoring the bit would lose connected ellipticity or the representation of all slice modes. These comparisons are not Wilson counterexamples.
 
-**Next.** Use the integer-base windows and $q=\beta$ in (1) and retain the full collar energy in (2). Try to control the signed remainder of the flat cancellation in §4 uniformly over exterior pins at $m$ of order $1/a$ and $h=g a$. A negative Rayleigh quotient in any pin or fold pattern kills that choice even if its unrestricted thermal probability is tiny. Failure of a finite truncation to certify (6) alone decides nothing. No large-$\beta$ positivity, physical edge or matching has been proved.
+**Next.** Use the integer-base windows and $q=\beta$ in (1), retaining the full collar energy in (2) and the constraints (11). Try to control the signed remainder of the flat cancellation in §4 uniformly over exterior pins at $m$ of order $1/a$ and $h=g a$. A negative Rayleigh quotient obeying (11) in any pin or fold pattern kills that choice even if its unrestricted thermal probability is tiny. Failure of a finite truncation to certify (6) alone decides nothing. No large-$\beta$ positivity, physical edge or matching has been proved.
 
 **Prior screen.** Searched the default branch for Wilson with Poincare, spectral independence, stochastic localization and normalized transfer covariance, and open PRs for Wilson or mass gap. In the working material read [KT28](kinetic28.md), [OF55](outside55.md), [WA56](wallalt56.md), [CP57](critic57.md), [AN57](annulus57.md), [GA30](activation30.md), [TG97b](thermal97b.md) and [TW97b](improved97b.md). CP57 (3) already gives the sharp square-root conversion from a stationary Poisson bound. WA56 uses a weighted covariance identity in a restricted chart. Here the hypothesis is a finite local inequality on the full compact model, with a corrected off-diagonal matrix and an exterior collar. No priority claim.
 

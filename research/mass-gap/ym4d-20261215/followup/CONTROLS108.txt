@@ -1,0 +1,8 @@
+Bochner residual above target for all nonnegative tilts
+rate, residual variance, witness lower 1 0.761594156 0.152318831
+rate, residual variance, witness lower 0.1 0.099667995 0.019933599
+rate, residual variance, witness lower 0.001 0.001 0.0002
+flip scale, eta/g 1/10 1/2
+flip scale, eta/g 1/10 1/8
+flip scale, eta/g 1/10000 1/2
+flip scale, eta/g 1/10000 1/8

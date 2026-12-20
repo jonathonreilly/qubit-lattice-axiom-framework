@@ -3,6 +3,10 @@ lease_until: 2026-12-20T11:19:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 108 slow-sector handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources108-slow.md). HM108 bounds the full linear momentum witness class on an active slab and proves a lower on independent colors. VM108 gives two tests of phase means from a finite spatial transfer, conditional on the volume-first phase inputs. Neither supplies the required collective motion or a nontrivial match.
+
+**Next proof step.** Begin with two growing disjoint holes in RH108a. Bound the variance lost to mixing their common temporal pins, then test growth to fixed density. Keep HA108 coarse biases, HM108 (4) and VM108 (2)–(3) under their stated inputs.
+
 **20 December 2026 UTC.** [HA108 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/agreement108.md) bounds the unresolved fine angular cost for the true Wilson heat by $1404\pi^2\beta^2 N2^{-k}$ after $k$ balanced bits per angle. Every agreement charge is nonnegative on the actual doubled circle under the squared word weight. An independent mask comparison can be much worse for a poor encoding.
 
 **Next proof step.** Attack the conditional six-face force difference in HA108 (3) on the coarse angles with the common prefix retained. The positive agreement sum must be small at the physical periods. A single hidden line can pass the growing heat allowance.

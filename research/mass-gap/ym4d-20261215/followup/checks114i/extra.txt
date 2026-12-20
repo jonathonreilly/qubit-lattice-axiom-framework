@@ -5,5 +5,6 @@ opposite long links nonzero commutator, error below 1e-10
 torus 3 rank 240 Gaussian action variance/site 4.44444444
 torus 4 rank 765 Gaussian action variance/site 4.48242188
 torus 6 rank 3885 Gaussian action variance/site 4.49652778
+conditional sphere modulus error below 1e-11
 rare array distinguishes the compensated Poisson and normal limits
 finite controls only

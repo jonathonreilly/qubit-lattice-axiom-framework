@@ -101,6 +101,19 @@ def periodic(side):
     memory()
 
 
+def conditional_sphere():
+    # Check the one-link modulus in AT114i by quadrature on the conditional sphere.
+    x, w = np.polynomial.legendre.leggauss(80)
+    errors = []
+    for k, s, u in it.product((3., 12., 30.), (.08, .5, .99), (.4, 5., 28.)):
+        d = w * np.exp(k*s*(x-1))
+        z = d @ np.exp(1j*u*s*x) / d.sum()
+        rhs = (1 + (math.sin(u*s)/math.sinh(k*s))**2) / (1 + (u/k)**2)
+        errors.append(abs(abs(z)**2-rhs))
+    assert max(errors) < 1e-11
+    print("conditional sphere modulus error below 1e-11")
+
+
 def rare():
     # Independent uniforms from the conditional single-link construction in DA114i.
     # Compare finite characteristic functions with Gaussian and compensated Poisson.
@@ -119,5 +132,6 @@ if __name__ == "__main__":
     face()
     for s in (3, 4, 6):
         periodic(s)
+    conditional_sphere()
     rare()
     print("finite controls only")

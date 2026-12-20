@@ -1,0 +1,6 @@
+motion margin 3/20 log-cost power saved 7/20
+motion margin 9/32 log-cost power saved 17/16
+exact path enumeration versus marked traces 0.04 ok
+exact path enumeration versus marked traces 0.25 ok
+exact path enumeration versus marked traces 0.57 ok
+unobserved slow doublet passes scalar purity and fails separation

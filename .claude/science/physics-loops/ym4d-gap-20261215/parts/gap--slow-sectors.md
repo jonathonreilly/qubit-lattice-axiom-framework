@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max111
-lease_until: 2026-12-20T14:15:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max112
+lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [FT112 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/fourier112.md) removes the phase, path-extension and swap hypotheses from the conditional purity argument. On the calibrated four-torus it suppresses even an unseen second level surviving to the box scale, then removes the few resonant time frequencies once before projecting in the other three axes. For $C=C_*,p=2/5$ the same physical lower edge $3/C$ and simple vacuum follow on the bounded matched system if (1) holds. SW58 suffices for all buffered second moments, or test the separate earlier time $CL=13/4,p=1/16$ with the elementary boundary comparison.
+
+**Next proof step.** For joint-heat prove the actual two-circle purity lower FT112 (1) at the same crossing, or exhibit a compact positive band below $3/C$ there. Neither this estimate nor identification with interacting Yang–Mills has been established.
 
 **20 December 2026 UTC.** [Round 111 handoff and (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources111-slow.md). On the calibrated $s=m^{12}$ sequence the remaining purity test is equivalent within the stated errors to an upper $\sqrt2+O(S^{-4/5})$ on the integral of the square root of the true conditional pair density along its diagonal. A short orbit cannot provide the uniform EO111 two-step comparison.
 
@@ -618,3 +622,5 @@ lease_until: 2026-12-20T14:15:00Z
 - Try an upper on the signed plaquette difference under the two separate tilted laws, retaining their shared outer pair. Challenge the damping and symmetric support of the filters in ST97a.
 - Test the PE63 transported gauges on the exceptional planes and the independent six-staple changes. Check TT63 (5) for degenerate losses and OA63 (7) on every lifted cut. Do not sum rough tube bounds in absolute value without new cancellation.
 - Test the last-crossing implication with arbitrary spectral multiplicities and shrinking overlaps. Challenge the terminal estimate before the volume limit.
+
+- Challenge FT112 (4) at both ends of the circle, the order of deleting time labels before (7), and the simultaneous relative-density comparison in §5.

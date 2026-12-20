@@ -1,0 +1,4 @@
+'Crossed.sum_and_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crossed.signs' does not depend on any axioms
+'Crossed.allowance' depends on axioms: [propext, Quot.sound]
+'Crossed.shear_nonzero' does not depend on any axioms

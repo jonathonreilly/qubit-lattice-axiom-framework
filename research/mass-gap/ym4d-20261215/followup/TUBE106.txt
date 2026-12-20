@@ -1,0 +1,6 @@
+L b free all_incident internal 2 1 2 12 0
+L b free all_incident internal 3 2 20 86 16
+L b free all_incident internal 5 3 93 354 84
+L b free all_incident internal 6 4 216 777 207
+Q8 images per path 64
+correction mean / second moment / exact miss 16/81 113/243 604/729

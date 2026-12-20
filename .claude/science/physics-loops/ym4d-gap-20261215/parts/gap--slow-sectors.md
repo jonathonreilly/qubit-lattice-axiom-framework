@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CQ111 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate111.md) selects a diverging coupling by a bounded, smoothed local Wilson reading on $s^4$, $s=m^{12}$. Given IR111i, the diagonal limit has a nonzero time-return difference without a heat input. On the phase inputs and (2) at that same calibration, even a hidden level with $r_1^s$ bounded below is excluded, the whole inner law matches in variation and the completed bounded system has a simple vacuum and edge $\ge3/C_*$.
+
+**Next proof step.** For joint-heat prove or falsify CQ111 (2) at its first crossing (5). Check for a positive band below $3/C_*$ there. The purity bound and identification with interacting continuum Yang–Mills remain open.
+
 **20 December 2026 UTC.** [CR111 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic111.md) extends the two-phase splitting estimate to a vanishing tail beyond the first two levels at $\lfloor s/100\rfloor$. For $b=o(s)$, purity above $1/3$ by $\eta$ with $\sqrt\eta\gg b/s$ suffices. A three-state spectrum reaches the excluded boundary scale.
 
 **Next proof step.** For vacuum test the third mode and the pressure defect at that same side. For joint-heat seek a direct upper on the tail in (5) when the purity approaches one half. Two levels alone do not prove simplicity or a gap.
@@ -481,6 +485,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge the finite patch exterior test of CQ111 §2, the first crossing, the small-buffer threshold, the last-mode count and the order of the two volume limits.
 
 - Reconstruct the variable isolation scale, translation signs and marked secant of CR111 using the original cube integrals.
 

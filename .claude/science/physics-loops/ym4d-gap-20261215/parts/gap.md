@@ -302,13 +302,21 @@ lease_until: 2026-12-20T08:56:10Z
 
 - argued: RU103i given SQ103i, BC103i and MB103i -> pressure-complement, unrestricted intervening steps and uniform endpoint cost
 
-- argued: RC103i and SQ103i given OA64 and the spatial Gaussian section -> pressure-complement, isolated row coupling and summation over square paths
+- argued: SQ103i given RC103i and OA64 -> pressure-complement, summation over square paths
 
-- argued: BC103i and MB103i given OA64, BX64 and DG98 -> pressure-complement, box crossing rate and signed moving union
+- argued: RC103i given OA64 and the spatial Gaussian section -> SQ103i, coupled radius comparison on an isolated row
 
-- argued: OV103i and JO103i given DW72 and BP72 for the Wilson statement -> pressure-complement, overlap coefficient and a changed-law control for single times
+- argued: MB103i given BC103i, BX64 and OA64 -> pressure-complement, signed moving union
 
-- argued: LA103i and IP103i given BS99, WP99 and TP65 -> pressure-complement, cancellation of the spatial surface term and the growing-period window
+- argued: BC103i given OA64, BX64 and DG98 -> MB103i, box crossing rate
+
+- argued: JO103i given the changed-law examples -> OV103i, adverse control for single times
+
+- argued: OV103i given DW72 and BP72 -> pressure-complement, overlap coefficient
+
+- argued: IP103i given LA103i, BS99, WP99 and TP65 -> pressure-complement, spatial surface cancellation and growing-period window
+
+- argued: LA103i given BS99 and TP65 -> IP103i, projected Gaussian layer costs
 
 - argued: AF99 given EH98 and AT97c -> pressure-complement, all-period initial precision bound
 

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [FA112 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/activate112.md) applies growing products to the true periodic law, keeping the outer row index. Sublinear power growth $G_B\le S^{\gamma+o(1)}$, $\gamma<1$, would exclude positive energies below $3(1-\gamma)/C$ on the bounded local system. Even a vanishing bound $E_1\ge S^{-a}$, $a+\gamma<1$, would then suffice for matching and vacuum simplicity. [FL112 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/loss112.md) excludes accurate growing low-rank fits, prices independent seam replication and tests a forbidden scale on the current inputs.
+
+**Next proof step.** For joint-heat test $G_B$ at $B/m\sim C\log S$ and $Z_{\lceil mS^a\rceil}$ strictly below two at $a+\gamma<1$, on the same first crossing. A massless Bose field fails the first test and one very slow sign can fail the second. Neither Wilson upper is proved. Keep FT112 separately for all second moments.
+
 **20 December 2026 UTC.** [TD112 (9)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal112.md) excludes every prediction of the two-step midpoint from the specified pilot, even knowing all other time rows. The resulting importance read needs exponentially many proposals for bounded second moment. At each prescribed EO111 output the obstruction still holds for a fixed guess. [MP112 §3](../../../../../research/mass-gap/ym4d-20261215/followup/match112.md) uses at most four fixed packets and two successive shell averages. Under D15 the resulting uniform pin cost is $O(m^{59/9}\log^6(2m))$, below the FT112 budget at $C_*,p=2/5$ without SW58 or MW47.
 
 **Next proof step.** For joint-heat keep the two hidden neighbors distinct inside the long bridge. The projected two-step force does not cancel them. Prove the signed long-time comparison in TS112 (6) or find slower physical weight on this same running.
@@ -648,3 +652,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Recheck the contraction of the projected directions and the order of the limits in CR112 (6), TS112 seam variance over the interior and RP112 reverse sampling under the actual posterior.
 
 - Challenge the common-radius argument under event weighting in MP112 and the conditional density used for the pilot in TD112 (10).
+
+- Audit the growing periodic product with both spectral indices, the two orders of spatial and temporal projection in FA112 §3 and the threshold constants in FL112.

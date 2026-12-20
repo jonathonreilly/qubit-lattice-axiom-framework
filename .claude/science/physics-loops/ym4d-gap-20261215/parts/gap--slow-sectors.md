@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [OM114 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/midpoint114.md) and [TR114 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/transfer114.md) use one ordinary circumference $T\sim s/L$ for both the early information $I$ and a static area lower. A common prediction halfway along the return arc costs at most $16I/T$ in conditional information. The predictor comparisons precede the final spectral estimate, avoiding multiplication of variation errors by a growing exponential.
+
+**Next proof step.** For joint-heat seek $L(1+I)\log S=o(S)$ and the area lower of OM114 (4) at one admissible window. Either a missing common exterior or an extra soft mode defeats simpler tests. The estimates and interacting identification remain open.
+
 **20 December 2026 UTC.** [TC114 (7)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor114.md) bounds two separated Wilson path slabs by twice the information in their two near rows. The ordinary $s$-circle row information $I_d=o(S)$ alone replaces the early heat in EP113. The full two-period table is still needed for heat itself. WH114 now spells out $T\gg B$ when using the early upper for the window size.
 
 **Next proof step.** For joint-heat bound the sum of squared covariances with the actual two prefixes. Check the two-period comparison and the missing-exterior counterexample. Keep late control for matching and the zero sector.
@@ -461,6 +465,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: OM114 and TR114 given TC114, WH114 and the late strip recovery -> matched-edge, one comparison circumference
+
 - argued: TC114 on the positive transfer and RP114 code -> joint-heat, ordinary row information test and two-period cost
 
 - argued: MC114 on PV109, MA63, PE55 and the specified phase hypotheses -> matched-edge, remote selection and local total variation
@@ -784,3 +790,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Audit MC114’s endpoint entropy subtraction, clipping of the likelihood, projection onto the smaller boundary and purification at vanishing probability.
 
 - Challenge the convexity and intervening gaps in TC114 (7), the adaptive observation cost and the use of both likelihoods in (9).
+
+- Audit OM114’s lag-two conditional angle and TR114’s common-part prediction argument, especially where direction is changed and the ground outer term is retained.

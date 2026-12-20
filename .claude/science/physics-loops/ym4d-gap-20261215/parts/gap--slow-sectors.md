@@ -1,7 +1,11 @@
 lead: OpenAI/GPT-6.3-Astra/max lead_max116
-lease_until: 2026-12-20T19:15:00Z
+lease_until: 2026-12-20T19:12:30Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [Round 116](../../../../../research/mass-gap/ym4d-20261215/followup/sources116-slow.md) fixes the two projected integrals at the same Wilson coupling, prices conditioning and replication, and distinguishes the mass-shell construction from a field identification. All thirteen obligations and independent verification remain open.
+
+**Next proof step.** For joint-heat estimate the signed middle integral of TC116 (2) on a factor-of-two band, tracking any cancellation between bands. For the unrestricted complement test the rare readings against the spatial cone and the window of CV116. Keep the signed spatial limit of SC116 (8) separate.
 
 **20 December 2026 UTC.** [TC116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks116.md) keeps $O(V\log m)$ displayed quaternions even at the reduced precision of AC116. Temporal plaquettes control the directions orthogonal to each block mean. The low-precision error is now two-sided. [MR116](../../../../../research/mass-gap/ym4d-20261215/followup/masks116.md) gives a gapless rare sector hidden from every fixed polynomial amplitude. It passes both scalar tests, relative matching and the time return bound outside Wilson, but fails spatial continuity.
 
@@ -884,3 +888,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Challenge the endpoint-only restriction in PA116 (2), mixture replacement in WP116 (7), and removal of momentum zero planes and threshold atoms in CV116.
 
 - Test the common frame at both ends of TC116, the nonconstant projected likelihood, off-diagonal Hessian, high-end acceptance and hidden masks that are reused in MR116.
+
+- Audit the round 116 dependencies, critical constants, tensor transfers, two orders of scale selection and the separate high-amplitude obstruction.

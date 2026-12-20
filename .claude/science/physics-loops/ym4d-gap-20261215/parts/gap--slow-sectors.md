@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, slow-sector control.** [RS104 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic104.md) constructs a finite-range anisotropic comparison with a positive transfer, Gaussian cut, $B=2t$ and $aB\sim C_*\log L$. A missing bit depends on distant retained readings only when the opposite display is given. Its recovery changes at radius $\log t/(4q\log 2)$ to leading order, away from equality. Centered eigenstates have vanishing physical energies. [Finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC104.txt).
+
+**Next proof step for [gap](gap.md).** A local specification and time positivity alone do not make the CP103 estimate uniform on refinement. Test at spatial radii growing with the temporal separation. Keep the shared shift and the full opposite display in any comparison. This counterexample changes the action and has no fixed-coupling conclusion for Wilson.
+
 **20 December 2026 UTC, round 104.** [OA104 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/other104.md) bounds the finite log heat density using unconditioned observations of successive Wilson shells. The cost of a fixed deficit summed over outer scales is finite with weight equal to the ratio of inner to outer volume. This avoids the masked conditional comparison for the zero-density question. [Exact finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/other104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OTHER104.txt).
 
 **Next proof step for [gap](gap.md).** Test OA104 (6) against the full exterior in a single spatial row with outer to inner side ratio of order the cube root of the logarithm of the outer side, on scales of divergent harmonic sum. At this stage even zero density would allow the massless Bose control. Keep the physical-time all-sector test separate.

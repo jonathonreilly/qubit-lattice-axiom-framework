@@ -1,0 +1,5 @@
+n=5 B=4 good=2240 zero-error trace=2612 orbits=8
+trace excess scaled=0.007658028 slow ratio=0.851150100
+t=4 bridge counts=[1, 64, 784, 3136, 4900, 3136, 784, 64, 1]
+forest n=17 constraints=4 shifts=8 agreements=8192
+exact-word local gains 0.1846218 0.4585718 0.6293205 0.6790083 0.6931472

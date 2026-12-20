@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [RP114 (1)–(5) and §3](../../../../../research/mass-gap/ym4d-20261215/followup/period114.md) allows arbitrary predetermined missing triangles at constant price each, three seeds at logarithmic price and no hard prefix pins. On a different tree the entire prediction cost of order $V/(\beta\log V)$ early off-tree links is smaller than any fixed inverse power with a suitable segment length, retaining all their observations.
+
+**Next proof step.** For joint-heat bound the remaining volume-order list under both noisy prefixes. Test a region with combined squared contrast and negative log probability $o(S)$ for EP113, or $o(mS/\log S)$ separately for SA114. This does not control a single collapsing bit.
+
 **20 December 2026 UTC.** [SA114 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/rectangles114.md) splits the spatial history into rectangles of width $c m$ signs before the two analytic continuations. On the separate RC113 crossing, $G_B=o(m S/\log S)$ at $B/m\sim C\log S$ suffices for edge $21/(11C)$ in each indicated MA54 ergodic volume-first completion. Motion excludes that bound when $CE<21/11$ and $e^{-17E/4}<\delta$.
 
 **Next proof step.** For joint-heat test the longer period on this same crossing. The superlinear allowance uses phase selection. Keep the late-circle test for unselected matching. The upper and interacting identification remain open.
@@ -441,6 +445,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: RP114 on CP110 and RP112 -> joint-heat, bounded prefixes, erased variables and long segments
+
 - argued: SA114 on PE55, MA54, MA63 and RC113 -> matched-edge, superlinear allowance in the selected volume-first laws
 
 - argued: LM113 given a bounded buffered moving mark, EP113 and HP113 -> joint-heat, exclusion of short periods and low-contrast histories
@@ -744,3 +750,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Audit the passage from HP113 and BH113 to the unselected CR113 and EP113 conclusion at the same cutoff and physical calibration.
 
 - Challenge SA114’s two vertical continuation errors at width proportional to the inverse spacing, the rectangle entropy comparison and the order of phase selection.
+
+- Audit RP114’s opposite-row normalization, incident-face mixture and reverse integration of the erased links, and the order of forgetting the tree pins.

@@ -1,0 +1,7 @@
+center (0,) EJ 0.0000000000 F 1.0000000000 affinity 1.0000000000
+center (0, 1) EJ 0.0003231288 F 0.9998384356 affinity 0.9998383703
+center (0, 0, 1, 1) EJ 0.0020845260 F 0.9989587684 affinity 0.9989222482
+sparse n=2 d=1 chi-square 20/9
+sparse n=3 d=1 chi-square 40/27
+sparse n=2 d=2 chi-square 1160/81
+sparse n=3 d=2 chi-square 2320/243

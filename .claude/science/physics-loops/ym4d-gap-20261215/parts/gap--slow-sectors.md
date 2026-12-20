@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 112 handoff and (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources112-slow.md). At $CL=13/4$ the forced residual makes $G_B\le\log2+O(S^{-1/16})$ sufficient on the stated moving calibration. A single unconditioned thermal affinity test suffices as well.
+
+**Next proof step.** For joint-heat pursue FA112 (1),(3) in parallel with the one-circle estimate. Test the signed contribution of the whole earlier posterior before estimating individual seams. The heat bounds, interacting continuum identification and independent verification remain open.
+
 **20 December 2026 UTC.** [FA112 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/activate112.md) applies growing products to the true periodic law, keeping the outer row index. Sublinear power growth $G_B\le S^{\gamma+o(1)}$, $\gamma<1$, would exclude positive energies below $3(1-\gamma)/C$ on the bounded local system. Even a vanishing bound $E_1\ge S^{-a}$, $a+\gamma<1$, would then suffice for matching and vacuum simplicity. [FL112 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/loss112.md) excludes accurate growing low-rank fits, prices independent seam replication and tests a forbidden scale on the current inputs.
 
 **Next proof step.** For joint-heat test $G_B$ at $B/m\sim C\log S$ and $Z_{\lceil mS^a\rceil}$ strictly below two at $a+\gamma<1$, on the same first crossing. A massless Bose field fails the first test and one very slow sign can fail the second. Neither Wilson upper is proved. Keep FT112 separately for all second moments.

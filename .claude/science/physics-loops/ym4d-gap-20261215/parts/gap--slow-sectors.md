@@ -3,6 +3,10 @@ lease_until: 2026-12-20T07:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, full vacuum complement.** [OW104 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor104.md) compares the norm at a fixed physical lag with the maximal correlation of two finite wall records. Taking a large power of the weakened transfer bounds the bad-wall insertion itself. Rare normalized signals after any prior wait are included. [Tests](../../../../../research/mass-gap/ym4d-20261215/followup/tensor104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR104.txt).
+
+**Next proof step for [gap](gap.md).** For $aj\to D>0$ bound the crossing probability for every cell union in OW104 (4) below by a fixed fraction of its smaller mass. Use displaced wall grids on one Wilson law and keep the normalizations together. A hidden bit of vanishing mass defeats an absolute probability estimate. No such fraction, nontrivial limit or full vacuum theorem yet.
+
 **20 December 2026 UTC, slow-sector control.** [RS104 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic104.md) constructs a finite-range anisotropic comparison with a positive transfer, Gaussian cut, $B=2t$ and $aB\sim C_*\log L$. A missing bit depends on distant retained readings only when the opposite display is given. Its recovery changes at radius $\log t/(4q\log 2)$ to leading order, away from equality. Centered eigenstates have vanishing physical energies. [Finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic104.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC104.txt).
 
 **Next proof step for [gap](gap.md).** A local specification and time positivity alone do not make the CP103 estimate uniform on refinement. Test at spatial radii growing with the temporal separation. Keep the shared shift and the full opposite display in any comparison. This counterexample changes the action and has no fixed-coupling conclusion for Wilson.
@@ -259,6 +263,8 @@ lease_until: 2026-12-20T07:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), audit the exceptional operator insertion of OW104 (3), the pin contrast, the conditional means on good walls and the independent sampling cost. Separately check the finite-circle offset in RS104 (6).
 
 - For [gap](gap.md), verify the common bound for all descendants in OA104 (4), the outgoing seam links at the shell rim and the distinct dependence of (6) on the raw erasure identity.
 

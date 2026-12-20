@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [SI111 (1)–(16)](../../../../../research/mass-gap/ym4d-20261215/followup/shared111.md) charges selected shared inputs after all the measured sums. With its reserved columns, comb tree and logarithmic scaling, the cost of $o(\log\beta)$ short plaquettes and order $V/(\beta\log n)$ long chords together is at most $\beta^{-1/8+o(1)}$. The first polar split bound holds uniformly in the output cell.
+
+**Next proof step.** For joint-heat test (12) on the next plaquette after the earlier short chords. Keep their squared posterior likelihood. The bound so far has no physical-time decay and the logarithmic scaling is not known at the CQ111 crossing.
+
 **20 December 2026 UTC.** [EO111 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/euclid111.md) estimates the full normalized spectrum by one remaining angle. Even the gauge-integrated two-step diagonal forces exponential resolution for the stated uniform comparisons. [RP111 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/period111.md) gives an exact product of conditional repeat ratios on one ordinary row and controls the price of a bounded comparison by replicating sets of faces.
 
 **Next proof step.** For joint-heat test RP111 (2) at CQ111 (5) with the common posterior on the late links. For a scalar estimate try averaging over the actual thermal rows before using EO111 (7a). The physical upper is unproved.
@@ -489,6 +493,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge the exterior-dependent Ward identity, moving frame, gain in total variation and terminal mixed norm of SI111. Check conflicts with all earlier shared angles and the counterexample in §6.
 
 - Test the tilted Wilson minimum and gauge integrations of EO111 (7a), the three restricted densities at the same realized link, and the set replication and stopping weights in RP111.
 

@@ -1,0 +1,9 @@
+periodic diagonal 0.499986984590, all 324 interior residual divergences vanish
+radial generator and Gamma(3/2,1) normalization agree at 8 points
+ordinary loss 0.113252110, terminal positive-part upper 0.311621243
+bits 8, mean TV 0.062255859, loss 0.757017304
+bits 16, mean TV 0.003906190, loss 0.937621240
+bits 32, mean TV 0.000015259, loss 0.996093780
+S 64, sign purity 0.5000004768, massless cube count 0
+S 512, sign purity 0.5000000009, massless cube count 124
+S 4096, sign purity 0.5000000000, massless cube count 1330

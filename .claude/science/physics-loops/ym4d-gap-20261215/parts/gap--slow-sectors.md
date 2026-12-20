@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## State of attack
 
+**20 December 2026 UTC, entropy rate of the posterior tail.** [RT102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.md) uses actual Wilson spatial locality in every local limit at fixed coupling. A residual log heat density $r>0$ requires a conditional spatial entropy rate averaging at least $r^2/(24\beta)$ over the retention probability. The same translated finite symbols must carry their rate to arbitrarily remote pairs of time rows, after space first. Zero conditional spatial entropy at a dense set of retention probabilities suffices even with a nontrivial posterior tail. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/tail102.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TAIL102.txt). Separately [ER102](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-raw.md) finds a nonvanishing covariance tail even for the original link sums in the EC102 nonlocal control.
+
+**Next proof step.** For $W$ in RT102 (4), use the ordinary spatial plaquettes to bound $I(W_{Q_L};C_t\mid Y_q)/L^3$ after $L\to\infty$ then $t\to\infty$, first at a dense set of fixed $q$. A cost assigned only to spatial sides is insufficient. Compare original and independently resampled time caps while retaining the same complete mask. Do not infer decay from unconditioned phase recovery. The residual test remains weaker than GA30 or a positive physical edge on every survivor.
+
 **20 December 2026 UTC, distant readings and replication.** For all earlier masks [IT102 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor102.md) charges a pair-density matrix of bounded local functions. Its integrated spectral square is at most $C_\beta V$. The quantile condition (2) would suffice. [ET102](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-spectral.md) makes the upper tail stay positive even after both limits when local strengths have an extra global constraint. This is a different spatial law. [TG102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/theta102.md) requires logarithmic growth of a signed distant-pair integral for positive residual density, even after removing any graph of degree $o(\log B)$ at fixed coupling. Its direct spectral test treats every wait only at $36(1-e^{-4\beta})<1$. The two notes give the distinct primary source readings, exact checks and independent-sampling costs.
 
 **Next proof step.** Test (4) of IT102 for large positive covariance eigenvalues under the true plaquette action. Keep the two posterior samples in TG102 (5) and bound the signed contribution after excluding a neighborhood. The integrated trace bound by itself cannot decide this. No large-coupling physical rate follows.
@@ -111,6 +115,8 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: RT102 given ES100, with ET54 for the unconditioned phase statement, and ER102 on EC102's comparison law -> connected-seams
+
 - argued: IT102 and TG102 given SD101, ES100 and the listed comparison inputs, ET102 on EC102's augmented comparison law -> connected-seams
 
 - argued: MC102 given the stated MA63, MC100 and MC101 inputs -> face-match
@@ -205,6 +211,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge RT102 on the translation of the missing flag, the posterior tail intersection and fixed-height side cut. Test the order of the three limits in ER102.
 
 - Verify both retained flags in IT102 (4), covariance tails at fixed threshold before the volume limits in ET102, and the sign and price of removing neighboring pairs in TG102.
 

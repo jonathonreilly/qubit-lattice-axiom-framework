@@ -1,0 +1,6 @@
+Restoration gain [1, 2, 3, 4] [1, 6] 174/125
+Restoration gain [1, 1, 1, 1] [1] 51/125
+Restoration gain [1, 2, 4, 8] [15] 51/125
+Conditional cap gains 2 256/6561 16/3
+Conditional cap gains 3 134217728/7625597484987 18
+Conditional cap gains 4 18446744073709551616/3433683820292512484657849089281 128/3

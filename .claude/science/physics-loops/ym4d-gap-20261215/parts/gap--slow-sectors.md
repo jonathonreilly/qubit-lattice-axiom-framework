@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max ym4d-20261219-heat-lead
-lease_until: 2026-12-20T00:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max ym4d-20261220-capture
+lease_until: 2026-12-20T01:18:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, paired rows.** [CP97c (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/capture97c.md) gives $\|1_{G^c} R^K\|\le e^{-s^3K/\beta}$ for the true Wilson transfer, $K\asymp\beta^{1/3}$, $s^3\ge\beta$ at large coupling. For $s^3,B\ge C\beta$ this controls the discarded share of the **excited** trace, even for arbitrarily small heat. Both ends of both independent pairs can be restricted to $G$ with relative error $O(e^{-s^3K/\beta})$ in the affinity and its defect. [Algebra checks](../../../../../research/mass-gap/ym4d-20261215/followup/capture97c.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CAPTURE97C.txt). A slow bit with perfect capture still fails the required defect bound. Retire improvements of the tail exponent alone. Attack the exchange on the retained rows. Same-family working argument, all independent verification and continuum identification open. Continued 18996ad. CR59 and MA59 were present.
 
 **Thermal rows.** [TG97b](../../../../../research/mass-gap/ym4d-20261215/followup/thermal97b.md) puts every long circle and each slow eigenstate on one common good set. Restricting one end only preserves a slow-level test without additive tail error. A hidden slow bit can still pass the heat budget. Keep the arithmetic affinity and retire expected-log pair comparisons as a necessary test. Round 59 CR59 and MA59 were already present.
 
@@ -38,6 +40,9 @@ lease_until: 2026-12-20T00:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: CP97c given TW97b and H17 as specified -> paired-bridges.
+- open: retained-exchange -> joint-heat. For $aB\sim C_*\log(as)$ on the intended trajectory prove $-\log p_G\le(as)^{\eta+o(1)}$, $\eta<1$, or $1-p_G\le C e^{-g aB}$ with fixed $g>0$. Keep both ends restricted during comparison and account for the common pins.
 
 - argued: TG97b thermal mass via stationary pair entropy and TT61 (9), then min-max on the restricted half transfer.
 - open: upper on the normalized affinity defect at the physical period, matched nontriviality and full vacuum control.
@@ -84,6 +89,8 @@ lease_until: 2026-12-20T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), reconcile CP97c and retained-exchange. Check the singular endpoint entropy, simultaneous displacement tail and relative exterior-square estimate. No independent standing.
 
 - Exchange the opposite Wilson arcs before taking logarithms in TG97b. Preserve independent conditional normalization. Reconcile with [gap](gap.md) after its active lease.
 

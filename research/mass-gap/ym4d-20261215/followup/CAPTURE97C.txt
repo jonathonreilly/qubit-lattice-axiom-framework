@@ -1,0 +1,3 @@
+two coherent kernel polynomials, all derivative corrections
+12 rational compression, exterior-square and affinity cases
+rank tail sum and small/large bit defects

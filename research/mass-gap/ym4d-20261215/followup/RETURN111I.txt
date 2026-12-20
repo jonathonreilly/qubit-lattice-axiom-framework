@@ -1,0 +1,4 @@
+Fourier currents, projection rank and inverse-time cancellations passed
+Three-colour radial formula and inverse spectral series passed
+4D chart and rare-mass exponents passed
+Finite diagnostics, peak RSS below 1.5 GB. No Wilson sampling.

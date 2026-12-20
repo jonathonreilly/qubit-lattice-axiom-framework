@@ -1,0 +1,7 @@
+Time-reversed rational histories 1024 interval pairs 225 positive overlaps 70
+Transported label intersections including points 1365
+n = 2^8 equal and nested 1.27460465 0.26409146
+n = 2^16 equal and nested 1.17603798 0.70398191
+n = 2^32 equal and nested 1.09015249 0.86444724
+n = 2^64 equal and nested 1.04508422 0.93228295
+Finite controls only, neither process has the Wilson spatial interaction

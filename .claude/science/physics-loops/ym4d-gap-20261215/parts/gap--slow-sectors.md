@@ -3,6 +3,10 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, spatial redraws and an adverse calibration.** [RE105 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/row105.md) erases interiors in the true stationary row. The redraws given a record use independent Haar laws with a spatial action cutoff. A cut of arbitrarily small mass and vanishing escape survives while $e^{b^3}$ prescribed boxes are all refreshed, possibly at different times, for $b^5=o(\log(j-2L))$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/row105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ROW105.txt). [MC105 (1)–(18)](../../../../../research/mass-gap/ym4d-20261215/followup/match105.md) extends the conditional gapless Wilson calibration to $m\le\beta^{1/4}/\log^A(2\beta)$ for sufficiently large fixed $A$ and to fixed loops, with actual spectral projections in the selected phases. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/match105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH105.txt).
+
+**Next proof step for [gap](gap.md).** In RE105 estimate changes of conditional flag probabilities when interiors in the preceding translated grid have been redrawn. For a transverse sheet through all wraps, control all failures at the relative cost of (5) without a union charge growing with the side. In MC105 test the connected singleton and Hessian errors after true subtraction at $m\asymp\beta^{1/4}$.
+
 **20 December 2026 UTC, localized cost and neutral cuts.** [WR105 (7)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105.md) replaces ambient volume by $\ell^3$ for a one-row reading supported on a cube of side $C_0\beta^2\le\ell\le s/2$. [CW105 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic105.md) shows that arbitrarily rare cuts with vanishing escape force collapse already in the center-neutral sector. Its (2)–(8) give a different finite-range spatial action retaining every SU(2) temporal face. A neutral event of mass $2^{-n}$ survives private disjoint readings there, invisible to fixed local windows. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC105.txt).
 
 **Next proof step for [gap](gap.md).** Force transverse cuts through every winding corridor using the actual spatial plaquettes. Retire an implication from local blindness and disjoint readings alone. A localized strip event need not have a localized conditional expectation on a single row.
@@ -201,6 +205,9 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## Obligations
 
+- argued: RE105 given WG56, RC55 and PS105 -> matched-edge, spatial-interior redraws
+- argued: MC105 given XC70, P34H, WC104 and the full raw PH70 hypotheses -> matched-edge, adverse short scaling
+
 - argued: WR105 (7) given its two inner trials and CW105 (1) on the true table -> matched-edge
 - argued: CW105 (2)–(8) on the modified spatial law -> limits of disjoint readings
 
@@ -318,6 +325,8 @@ lease_until: 2026-12-20T08:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), test both gauge averages and the split on an already sampled path in RE105. Rebuild MC105 (2)–(5) with arbitrary grid offsets, (10)–(12) for signed repeated letters and the phase assumptions of (18).
 
 - For [gap](gap.md), check WR105 (9) at the gauge boundary and the first crossing, and the defect deletion bound, two fillings, winding recovery and layer symmetries in CW105.
 

@@ -1,0 +1,5 @@
+reversible paths, failed reversed drift 243 234
+tree endpoints 65536
+maximum derivative order 80
+nonzero imaginary triples 6
+oriented walks 40320

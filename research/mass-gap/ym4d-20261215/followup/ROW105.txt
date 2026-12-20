@@ -1,0 +1,4 @@
+Two projected cap laws coincide; constant posterior substitution fails
+initial mass 1/10000000000 miss on enough good steps, conditional 3759/65536
+initial mass 1/2 miss on enough good steps, conditional 3759/65536
+Quadratic, geometry and moment constants passed

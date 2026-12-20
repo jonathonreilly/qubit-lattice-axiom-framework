@@ -1,0 +1,10 @@
+Scalar comparisons hold on the grid. Coefficient 5/2 fails in (4).
+Four-row relative entropy 0.00619197 sum of conditional costs 2696822258653962994499381619841999/873117631520410269153223750737761550
+Copied sign gives 1 and independently redrawn display gives 0.
+N 3 log heat 1.0986123 NW 0.5222222
+N 7 log heat 1.9459101 NW 0.8695313
+N 20 log heat 2.9957323 NW 1.1734723
+N 1000 log heat 6.9077553 NW 1.4848092
+Perturbed N=4, G, I, NW 1.38629256 1.38629436 0.64880952
+Each charged link except the three axial wraps has an earlier plaquette path.
+Weighted stopping preserves the sign. Omitting the weight fails.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T00:18:00Z
 
 ## State of attack
 
+**Two different tensor tests.** [TP97b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/parity97b.md) uses a common displayed link and independent conditional completions. Given H17.3, all but three of the charged links admit a coupling-independent expected number of histories and second moment after random stopping. The heat bound costs a logarithm, which cannot generally be dropped at growing heat. It still needs an upper on the Wilson mean and the cost of generating the pinned histories may be exponential. [Replay](../../../../../research/mass-gap/ym4d-20261215/followup/parity97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PARITY97B.txt).
+
+[PM97b (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/permutation97b.md) allows arbitrary signed permutation sums with the exact squared normalization. The actual Wilson records in the indicated EH44 range and a nonlocal reset comparison can have vanishing total variation even when they give opposite GA30 heat verdicts. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/permutation97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERMUTATION97B.txt). The two notes record separate primary readings and their limits. Retire multiplicity alone at this budget. Use the actual local conditional law or an independent dynamical estimate to exclude the reset.
+
 **Full Wilson spectrum.** [TE97b (1), (12)](../../../../../research/mass-gap/ym4d-20261215/followup/terminal97b.md) uses a reversible chain built separately from each absolute eigenvector and cancels a Gaussian determinant against the actual Perron normalization. With the CR59 torus gauge input, $J=\log(2\beta)$, $s\ge C(\beta/J)^{7/24}$, the cost in the exponent of the terminal wait falls to $C s^3\beta^{1/8}J^{7/8}$. Rare eigenvectors are included. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/terminal97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TERMINAL97B.txt). Exponentially slow states can still pass. Keep this estimate for the terminal part of PE97a only.
 
 **20 December 2026 UTC.** Continued d055f73fe. [FA97b §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.md) replaces the raw variance by separated reflected pairings in time and just two spatial directions. Under the MA63 phase and reflection hypotheses the physical low-energy mass of each such centered generator is $O(h)$, giving a simple vacuum in the indicated completion. In the GX71 range two directions can leave an extra static vector. [§5](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.md#5-a-conditional-edge-without-boosts-on-the-same-separated-readings) combines this with MP29.5 at polynomial heat on matching stationary boxes. No boosts are needed there. The face test alone admits a massless example. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/FACES97B.txt). All results are same-family working arguments. No independent review or physical gap.
@@ -28,6 +32,10 @@ lease_until: 2026-12-20T00:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: TP97b given TT63, PE63 and H17.3 as specified -> joint-heat
+- argued: PM97b for the stated observations, VH45 and EH44 only in the indicated applications -> joint-heat
+- open: posterior-parity -> joint-heat. At $aB\sim C_*\log L$ obtain a strict sublinear power for the right side of TP97b (5), including the three wraps. Test its small-cost version (3) for a bound exponentially small in $aB$ on the full box.
 
 - argued: TE97b given CR59's torus extension of CHM58 (1) and the period fold -> last-crossing
 - open: longer-block -> last-crossing. Retain the exact background derivative in TE97b (6). Price its log determinant and the cubic term separately before extending the block. Prove a Wilson upper at the earlier physical periods.
@@ -60,6 +68,8 @@ lease_until: 2026-12-20T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Check TP97b (5) against rare conditioning and PM97b (2) against mixed signs and adaptive repetitions. Carry the distinction between a common postprocessing and new transfer-specific conditional draws into [gap](gap.md).
 
 - Challenge the torus version of (A), (2) for eigenvectors with zeros, the coordinate entropy in (9), and the terminal gauge integration. Reconcile TE97b with [gap](gap.md) when available.
 

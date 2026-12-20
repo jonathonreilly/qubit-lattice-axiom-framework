@@ -3,6 +3,10 @@ lease_until: 2026-12-20T13:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [OP110 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor110.md) prices angular bias along one ordinary Wilson row. A product of bounded factors gives exact purity. The signed implementation has bounded second moment with a quadratic count in the depth of the path, in units of independently generated restricted circles.
+
+**Next proof step.** For joint-heat test the product over the shared angles in SH110 and earlier measured regions on the same row. For a direct bound on the whole cutoff complement test (12). A positive mass is not implied by a few small factors.
+
 **20 December 2026 UTC.** [CY110 (1)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/cylinder110.md) uses rotated two- and four-mark traces and a periodic test of a full component. Under the stated phase inputs and $\operatorname{Tr}R^B\le2+O(S^{-\alpha})$, two separated means force $sd+1-r_1^s=O(e^{-c S})$. With a superpolynomially small positive excess allowed above two, one nonstatic matched product suffices for simplicity under the matching inputs.
 
 **Next proof step.** For vacuum challenge the rotated traces and the marked pressure secant. For joint-heat and matched-edge test the unshrunk cap and one product on the same physical running. No nontrivial total match or required heat upper is proved.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T02:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, full-strength Wilson comparison.** [EH98 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.md) keeps $t=\beta$ in CG98 at f3bc68910. The initial connected integral through precision $u$, plus the conditional entropy of the history, is at most $CV u^2/\beta^2$ for $u\le c$ and $CV(u/\beta)^{1/4}$ for every $u\le\beta$, uniformly for $V=s^3\ge\beta\ge2$, even $s\ge8$, even $B\ge6$. This removes the unknown heat from CG98 (8a) and gives subextensive cost through **any** $u=o(\beta)$. The translated grid and common vertex gauge in the reference keep the two neighboring rows together. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY98.txt).
+
+**Next proof step.** At $L=as\to\infty$, $a\to0$, $aB\sim C_*\log L$, bound the integral of the two-seam conditional-mean covariance on $\epsilon\beta\le u\le(1-\epsilon)\beta$ **under the square-root tilt**, before bounding either mean separately. Keep a quantitative dependence on $\epsilon$ to treat both ends on the same physical scale. Massless Bose heat still fits the present upper allowances. A growing log allowance can also miss a single level at $L^{-2}$. Seek $e^{-g aB+o(aB)}$ for the whole defect to exclude every such normalized survivor, or the GA30 log allowance together with the MC98 phase, totality and nontriviality inputs at 379a88d28. The latter are unproved on an intended matched sequence. Preserve the separate exterior comparison in the round 97 selection. Same-family, separate-context work only. Current main rules at 8b11ae2bb. No independent check, physical lower edge, continuum construction or general-group conclusion.
+
 **20 December 2026 UTC, almost the full coupling scale.** [DG98 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/dyadic98.md) improves PR98 at e764a528c on the ordinary open Wilson corridor. Spatial rectangle convexity and projection of locally interpolated gauges give cost $CV\min(1,t[s^{-2}+\log^3(2+\beta)/\beta])$ including wraps, now for every corridor length at least one. For $s\ge\sqrt\beta$ this is subextensive for $t=o(\beta/\log^3\beta)$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/dyadic98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/DYADIC98.txt). A flat cut forces a deterministic torus cost. At $t=\beta$ the extensive bound remains compatible with massless heat. Keep CG98 at f3bc68910 as a separate interpolation on the actual full-strength seam. Test how far the common observation can be advanced using a hierarchy of gauges.
 
 **20 December 2026 UTC, matching and complementary tests.** [MC98 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/matching98.md) removes uniform integrability of raw squares for thin readings and fixed ordered products using signed separated tests on every suffix. Keep bounded raw second norms, phase and cone inputs, total matching and the separate AR60 heat bound for edge $(3-\delta)/C_*$. A thick transition defeats testing the entire thick word four times. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING98.txt). [BR98](../../../../../research/mass-gap/ym4d-20261215/followup/bare98.md) gives a different finite projection on the **bare** row, repeated at every step with its own normalization. The excited heat error is relative $e^{-hV}$ simultaneously through $B=e^{hV}$ with suitable degree constants, given CP97c. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/bare98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/BARE98.txt). [OL98 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/outside98.md) rules out retaining a fixed fraction by making isotropically noisy raw Wilson links globally log-concave. A forced ordered layer requires noise variance at least $V/8$ for $\beta\ge7$. This leaves at most $O(B/V^3)$ of the centered heat on the indicated observation segment. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/outside98.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/OUTSIDE98.txt). Prefer estimates under integrated tilts. Exhibit a nonzero centered physical return on an actual matched algebra. Bounded approximation alone allows the massless scalar.
@@ -277,6 +281,8 @@ lease_until: 2026-12-20T02:18:00Z
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EH98 given CG98 and AT97c -> pressure-complement, full-strength initial precision and conditional entropy
 
 - argued: DG98 given PR98 open moments and spatial reflection -> pressure-complement, local interpolation up to the torus term
 
@@ -657,6 +663,8 @@ lease_until: 2026-12-20T02:18:00Z
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check EH98 (2)–(7) against the common-gauge normalization, conditional entropy, translated grids and wrapping links. Also check CG98 at f3bc68910, DG98 at 5340313e0 and MC98 at 379a88d28, especially the suffix tests and the totality assumption.
 
 - Test SB98 at full coupling, especially signed tangential insertion and the arbitrary rank-one subtraction. Check CR98 at f3c8e9b5f on the full and center-neutral trace before using weak-seam data.
 

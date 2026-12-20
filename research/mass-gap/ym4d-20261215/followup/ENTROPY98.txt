@@ -1,0 +1,6 @@
+anticorrelated control has negative log cost -0.255833135
+finite tilt I 0.203316243 J 0.639385883 K 0.105294589
+Gaussian cubic h 1.0 ratio 1
+Gaussian cubic h 1.5 ratio 1
+Gaussian cubic h 4.0 ratio 1
+all dyadic offsets incl. partial cells agree; wrap kept separately

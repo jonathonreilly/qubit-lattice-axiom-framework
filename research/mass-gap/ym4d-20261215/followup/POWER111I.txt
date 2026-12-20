@@ -1,0 +1,5 @@
+Central face variance deficits, sides 4/6/8 0.06286959 0.01028202 0.00343197
+Plane derivative jets vs Fourier, odd orders 1..9 and singleton sign passed
+All 21 radial subproducts vs inverse precision and determinant passed
+Chart, mean, temporal chord, relative product and endpoint exponents passed
+Finite diagnostics, peak RSS below 1.5 GB. No Wilson sampling.

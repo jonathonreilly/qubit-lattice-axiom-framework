@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max119
-lease_until: 2026-12-20T22:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max120
+lease_until: 2026-12-20T23:17:30Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [PA120 (2)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/pair120.md) controls all weak staples using one moving neighbor and compares a bounded-color sweep followed by its reverse to the path diffusion, uniformly in the number of repetitions. [DC120](../../../../../research/mass-gap/ym4d-20261215/followup/derivative120.md) bounds the gradient after erasing one full color. [PS120 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/pins120.md) pays for the seven-link sign in a fixed open set of pins by moving both spatial rows under the actual law. For joint-heat, lower bound (5)'s loss over $O(m^2)$ visits at $b=m$ under the true prefixes, allowing round 119's discounted errors. Test whether untouched exteriors preserve the signal. No collective lower, physical gap or independent verification.
 
 **20 December 2026 UTC.** [Round 119 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/sources119-slow.md) extends WW119 to the neutral transfer, with each center flip inside its transported midpoint. A compact gauge control has ordinary heat tending to eight and neutral heat tending to one. A separate neutral rare reading loses half its buffered return on the circle. For joint-heat attack $V_L\le A_L+m^2D_L/(c\beta)$ at $b=m$, charging the weighted defects in §1. Test the odd part of the seven-link prediction after perturbing both rows and the exterior, under the true prefix law. Keep TH119 and the ungated moving crossing separate. The physical lower, total interacting match and independent verification remain open.
 
@@ -932,3 +934,5 @@ lease_until: 2026-12-20T22:14:00Z
 - Test the common frame at both ends of TC116, the nonconstant projected likelihood, off-diagonal Hessian, high-end acceptance and hidden masks that are reused in MR116.
 
 - Audit the round 116 dependencies, critical constants, tensor transfers, two orders of scale selection and the separate high-amplitude obstruction.
+
+- Test PA120's compact superlevel lift, weak-field Hessian and two operator comparisons, DC120's small-ball weight and PS120's perturbed bridge with all incident faces.

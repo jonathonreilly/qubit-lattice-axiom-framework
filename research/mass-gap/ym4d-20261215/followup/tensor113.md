@@ -86,9 +86,31 @@ In either original integral, with all other path variables fixed the two seam co
 
 Consequently $|c|,|b_{ij}|\le2\min(|I|,|J|)\log b_*$. In particular these primitives have no additive extensive term when the blocks are small. At large blocks this bound alone is inadequate.
 
+### Cancellation before integrating the fields
+
+For reversal, change $v$ to $-v$ and relabel the second bit by $1-Y$ in the reversed experiment. There is an overall minus sign on its covariance. Thus $b_{ij}$ is the integral of $(C_+-C_-)/2$ with **identical** $u,v$ in the two laws, where $C_\sigma$ uses the four weights
+$$
+       e^{uX+vY}\,[Q_+ + \sigma Q_-](A\cup XI,D\cup YJ),
+       \qquad \sigma=\pm1 .
+$$
+This permits a single joint posterior. Give $\sigma$ the counting prior and use all four arcs, complementing the assignment at the second seam for $\sigma=-1$. Normalize once. Write $\mu=E\sigma$, $\xi=X-EX$, $\zeta=Y-EY$. Then
+$$
+ \frac{C_+-C_-}{2}
+ =
+ \frac{\operatorname{Cov}(\xi\zeta,\sigma)}{1-\mu^2}
+ + \frac{2\mu\,E[\xi\sigma]E[\zeta\sigma]}{(1-\mu^2)^2}.
+$$
+Indeed the conditional means of $\xi,\zeta$ at sign $\sigma$ are $\sigma E[\xi\sigma]/(1+\sigma\mu)$ and its counterpart. Subtract their product from the conditional second moment, then difference. The joint posterior generally biases the sign. For sampling it is preferable to draw each conditional law separately when $|\mu|$ is close to one.
+
+Let $\epsilon$ be the largest $|Q_-/Q_+|$ at these four corners. Put $L_I=|I|\log b_*$ and $a=(|u|-L_I)_+$, likewise $L_J$ and $b=(|v|-L_J)_+$. Pointwise,
+$$
+                   |C_+-C_-|\le C\epsilon\, e^{-a-b}.               \tag{5a}
+$$
+By (5) the chance that $X$ differs from $1_{u\ge0}$, even given $Y$, is at most $e^{-a}$ in **either** law. Likewise for $Y$. Therefore the products of the two diagonal probabilities and of the two off-diagonal probabilities are each at most $e^{-a-b}$, by first bounding the probability of a simultaneous exception or bounding the two separate exceptions. Each covariance is the difference of these products. This suffices for $\epsilon\ge1/2$. Otherwise the probabilities in the two laws differ by factors $1+O(\epsilon)$ since the unnormalized weights and total masses do. Difference the products to prove (5a). In particular the first-order term in §2 disappears for every pair of fields once they are aligned. The argument supplies no size-uniform smallness of $\epsilon$.
+
 ### Exact sampling price
 
-Put $L_I=|I|\log b_*$ and $a=(|u|-L_I)_+$, likewise $L_J$ and $b=(|v|-L_J)_+$. The probability that $X$ differs from $1_{u\ge0}$ is at most $e^{-a}$, since (5) bounds its odds even conditional on either value of $Y$. Use the analogous bound for $Y$. Choose the fields independently with densities
+Use the original orientation of (4) for each order. Choose the fields independently with densities
 $$
        f_I(u)=e^{-a/4}/(2L_I+8),\qquad f_J(v)=e^{-b/4}/(2L_J+8).
 $$
@@ -100,7 +122,7 @@ Then $EW=c$ by (4) and
 $$
              EW^2\le C(1+L_I)^2(1+L_J)^2 .                       \tag{6}
 $$
-Indeed the probability that both coordinates differ is at most $2e^{-\max(a,b)}$. Divide this by $f_I f_J$ in the second-moment integral and use $\max(a,b)\ge(a+b)/2$. The same bound applies with a fair reversal for $b_{ij}$. Reusing a single configuration in both factors in the difference formula gives zero. There is no need to estimate a rare partition ratio as a relative frequency.
+Indeed the probability that both coordinates differ is at most $4e^{-a-b}$ by the two product bounds above. Divide this by $f_I f_J$ in the second-moment integral and integrate the remaining exponential tails. The same bound applies with a fair reversal for $b_{ij}$. Reusing a single configuration in both factors in the difference formula gives zero. There is no need to estimate a rare partition ratio as a relative frequency.
 
 For $n_1 n_2$ cells with blocks of at most $k$ links, choose one uniformly and multiply the fair read by $n_1 n_2/2$. By (2), (6) and Chebyshev, $O((n_1 n_2)^2(1+k\log b_*)^4/\eta^2)$ independent pairs suffice for absolute error $\eta\le1$ in $\Delta$ at constant confidence. This buys access to the local decomposition. [TS112 (7)](tensor112.md) is cheaper for the total. One exact system can be proposed with independent prior bits of odds $e^u,e^v$, probability Haar endpoints and Haar paths, accepting the Wilson exponential including the true halves. The total face weight is $12Bs^3$ in units of full plaquettes, giving acceptance at least $e^{-24\beta Bs^3}$. This upper bound on proposal cost gives no efficient sampler. For independent tensor factors with their own cuts, log contributions add and mixed cells from different factors vanish. If using products of independent unbiased positive reads of relative variance $v_0$ instead, $r$ factors with $l$ fresh reads averaged per factor cost $rl$ reads and have relative second moment $(1+v_0/l)^r$. A single shared draw does not obey this replication rule.
 
@@ -116,7 +138,7 @@ with real orthonormal $g,h$. Thus $G_B=\log(1+x^2)$, $\Delta=2\log(1+x^2)-\log(1
 $$
  g=(2,1,1,2)/\sqrt{10},\qquad h=(1,-2,-2,1)/\sqrt{10}.
 $$
-The step is entrywise strictly positive for $0<r<1$. Let $q_A=\langle g\otimes g,S_A(g\otimes g)\rangle$, $z_A=\langle h\otimes g,S_A(g\otimes g)\rangle/q_A$. Differentiating the four amplitudes of (1) at $x=0$ gives $(\log Q(A,D))'=4z_A z_D$. The normalization has zero derivative. Here $z_\varnothing=z_{\mathcal E}=0$, while on the first site $q=82/100$, $z=-24/82$ by multiplying the two-by-two matrices of components. Thus the four $c$'s have first terms $\pm(576/1681)x$, positive on the diagonal and negative off it. Their total absolute cost over the dimers is $\asymp S$. In (3) if either set is a single site, interchanging the two sites in both eigenvectors on that row identifies that set with its complement, so $Q_-=0$. More explicitly the half kernel is invariant under interchanging sites on just one row. Therefore every $b$ on the dimer equals $\Delta/2$. The reversed absolute cost is now $\asymp S^{-1}$.
+The step is entrywise strictly positive for $0<r<1$. Let $q_A=\langle g\otimes g,S_A(g\otimes g)\rangle$, $z_A=\langle h\otimes g,S_A(g\otimes g)\rangle/q_A$. Differentiating the four amplitudes of (1) at $x=0$ gives $(\log Q(A,D))'=4z_A z_D$. The normalization has zero derivative. Here $z_\varnothing=z_{\mathcal E}=0$, while on the first site $q=82/100$, $z=-24/82$ by multiplying the two-by-two matrices of components. Thus the four $c$'s have first terms $\pm(576/1681)x$, positive on the diagonal and negative off it. Their total absolute cost over the dimers is $\asymp S$. In (3) if either set is a single site, interchanging the two sites in both eigenvectors on that row identifies that set with its complement, so $Q_-=0$. More explicitly the half kernel is invariant under interchanging sites on just one row. Therefore every $b$ on the dimer equals half the single-dimer $\Delta$. The reversed absolute cost is now $\asymp S^{-1}$.
 
 **Reversal can still require spatial cancellation.** For each $m$ let $n=\lceil x^{-2}\rceil$. Use $n+2$ symbols on each site. First take
 $$

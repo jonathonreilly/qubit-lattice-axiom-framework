@@ -1,0 +1,5 @@
+dense Phi 0.999853284, posterior loss 0.000146716, omitted weight 0.000146726
+center Phi 0.999755919, posterior loss 0.000244081, omitted weight 0.000244081
+latent, t=2 Phi 0.970042152, posterior loss 0.029957848, omitted weight 0.030485193
+latent, t=10 Phi 0.503024318, posterior loss 0.496975682, omitted weight 1.207416936
+500 rational moment and bias tests passed

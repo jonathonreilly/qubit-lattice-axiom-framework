@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [RP113 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/period113.md) prices a bounded-weight one-circle test using one earlier history. Even adaptive ordering can overcharge the loss linearly when the posterior is omitted. At the precision $S^{-1/16}$ it takes $O(V^{3/2}\log^{3/2} V)$ expected exact pinned draws for one anchor pair, with no claim of efficient generation. [TC113 (5a)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor113.md) aligns the reversed fields, so the cancellation occurs before integrating.
+
+**Next proof step.** For joint-heat bound the stopped, weighted loss in RP113 (3) at the moving crossing. Check the competing possibility of a uniform deficit. The physical heat and interacting construction remain open.
+
 **20 December 2026 UTC.** [TC113 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor113.md) decomposes the exact log purity using the local covariance at two opposing cuts with both preceding histories. Reversing one order eliminates the terms with a vacuum pair at either end. In a fixed-gap product this lowers the absolute sum from order $S$ to $S^{-1}$. A growing-alphabet example still costs order $S^3$ after reversal until nearby signs are summed.
 
 **Next proof step.** For joint-heat keep neighboring cells signed and estimate the far response in (8), including the covariance when the shared exterior is restored. The Wilson heat and continuum claims remain open.
@@ -409,6 +413,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: RP113 (1)–(5) given the CP110 cap and exact conditional draws, TC113 (5a) on the full paired posterior -> joint-heat and sampling cost
+
 - argued: TC113 (1)–(6) on the full four-arc representation -> joint-heat, cancellation and cost of opposing swaps
 
 - argued: MC113 (3)–(8) using the periodic Wilson transfer, (9) on PV109 and MP112 inputs -> joint-heat and matched-edge, phase selection
@@ -682,3 +688,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Challenge the entropy correction on each separated arc, the invariant character on the full cylinder algebra and the criterion for a volume-first atom in MC113.
 
 - Test the odd-sector contraction, all endpoint half weights and the growing-alphabet counterexample of TC113 (7).
+
+- Challenge RP113’s adaptive ordering example and conditional independence between sign batches, and TC113’s same-field reversal.

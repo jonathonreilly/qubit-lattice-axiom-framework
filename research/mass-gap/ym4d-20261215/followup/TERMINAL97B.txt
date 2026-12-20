@@ -1,0 +1,2 @@
+q, entropy and positive divergence exact. Paths tested 729 boundary omissions caught 486
+Block, taper, amplification and good-set powers exact. Oversized initial block rejected.

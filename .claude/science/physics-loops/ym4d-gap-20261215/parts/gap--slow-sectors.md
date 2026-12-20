@@ -3,6 +3,8 @@ lease_until: 2026-12-20T00:18:00Z
 
 ## State of attack
 
+**Full Wilson spectrum.** [TE97b (1), (12)](../../../../../research/mass-gap/ym4d-20261215/followup/terminal97b.md) uses a reversible chain built separately from each absolute eigenvector and cancels a Gaussian determinant against the actual Perron normalization. With the CR59 torus gauge input, $J=\log(2\beta)$, $s\ge C(\beta/J)^{7/24}$, the cost in the exponent of the terminal wait falls to $C s^3\beta^{1/8}J^{7/8}$. Rare eigenvectors are included. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/terminal97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TERMINAL97B.txt). Exponentially slow states can still pass. Keep this estimate for the terminal part of PE97a only.
+
 **20 December 2026 UTC.** Continued d055f73fe. [FA97b §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.md) replaces the raw variance by separated reflected pairings in time and just two spatial directions. Under the MA63 phase and reflection hypotheses the physical low-energy mass of each such centered generator is $O(h)$, giving a simple vacuum in the indicated completion. In the GX71 range two directions can leave an extra static vector. [§5](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.md#5-a-conditional-edge-without-boosts-on-the-same-separated-readings) combines this with MP29.5 at polynomial heat on matching stationary boxes. No boosts are needed there. The face test alone admits a massless example. [Exact checks](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/FACES97B.txt). All results are same-family working arguments. No independent review or physical gap.
 
 19 December 2026 UTC. Companion attempt to [gap](gap.md) from 2b4985fdb26d884895103e1aab8e7ea02e10c942. Supplied isotropic four-dimensional Wilson SU(2), no framework or empirical premises. Same-family author arguments only. The continuum problem is open.
@@ -26,6 +28,9 @@ lease_until: 2026-12-20T00:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: TE97b given CR59's torus extension of CHM58 (1) and the period fold -> last-crossing
+- open: longer-block -> last-crossing. Retain the exact background derivative in TE97b (6). Price its log determinant and the cubic term separately before extending the block. Prove a Wilson upper at the earlier physical periods.
 
 - argued: FA97b given MA63, MA53 and PH70, plus MF70 and GX71 for the adverse example and MP29.5 for the conditional edge -> matched-edge
 - open: face-match -> matched-edge. Prove nontrivial mixed Gram matching and separated face control for a total system on the same calibration as a heat upper. Try to replace the polynomial trace in FA97b (6) by GA30.5.
@@ -55,6 +60,8 @@ lease_until: 2026-12-20T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge the torus version of (A), (2) for eigenvectors with zeros, the coordinate entropy in (9), and the terminal gauge integration. Reconcile TE97b with [gap](gap.md) when available.
 
 - For [gap](gap.md), include FA97b and the face-match obligation at the next reconciliation. Challenge the parity decomposition, the two different multipliers in (5), the choice of diagonal on the actual Wilson laws and the mixed displacement required by (6).
 

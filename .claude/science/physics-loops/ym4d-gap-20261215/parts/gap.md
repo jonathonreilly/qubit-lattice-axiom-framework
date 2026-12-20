@@ -3,6 +3,10 @@ lease_until: 2026-12-20T23:13:44Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 117i handoff.** [Record](../../../../../research/mass-gap/ym4d-20261215/followup/sources117i.md) 0103c5d70. [STEP117i](../../../../../research/mass-gap/ym4d-20261215/followup/step117i.md) uses independent time-link variables on the two legs. The singular values $s_j$ of the entrywise square root of one joint table approximate the entire transfer spectrum after dividing by $s_0$. For AP118 take $\theta=m^{-A-2}$ with $A>0$. The per-row cost is $O_A(V\log m)$ bits. The absolute errors in both log heats are $O_A(m^{-A})$. Bound $\log\sum_j(s_j/s_0)^{2d}$ by $S^{\delta+o(1)}$ and $\sum_{j>0}(s_j/s_0)^T$ below one by a fixed margin on the same law. Alternatively test the first excited level at the weaker rate in [LT118 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/late118.md) together with its early bound. None of these size estimates follows from precision.
+
+[CO117i](../../../../../research/mass-gap/ym4d-20261215/followup/column117i.md) rules out a uniform raw screening prefactor on fully displayed arcs. [GF117i](../../../../../research/mass-gap/ym4d-20261215/followup/frames117i.md) repairs the relative gauge in an empty interval. The dependence between the two displays is still uncontrolled. For FR62 (7) the strict-past tests in [CB117i](../../../../../research/mass-gap/ym4d-20261215/followup/corner117i.md) can recede in space and time, while the full past on the original slice remains. No zero residual. One integration writer, working proofs only. All 13 obligations remain open.
+
 **20 December 2026 UTC, round 114i extended handoff.** [Record §§3–5](../../../../../research/mass-gap/ym4d-20261215/followup/sources114i.md) cf9db1dc1. [MF114i](../../../../../research/mass-gap/ym4d-20261215/followup/minimum114i.md) and [PX114i](../../../../../research/mass-gap/ym4d-20261215/followup/pins114i.md) charge the minimum in a band. The arbitrary-pin log cost improves to $C(\beta+m^3\beta^{17/80}\log^{3/4}\beta)$. At fixed moment order the log cost on the entire cube against a remote exterior is at most $C_p m^{80/21}\log^{20/21}(2m)$ uniformly in $\beta\ge2$. This removes extremely small sets from the return test at every running. It still allows a rare persistent bit of polynomially small probability.
 
 [TL114i](../../../../../research/mass-gap/ym4d-20261215/followup/tilt114i.md) and [BT114i](../../../../../research/mass-gap/ym4d-20261215/followup/bins114i.md) cover arbitrary unit readings of fixed action lists, even escaping bins, at every diverging resolution outside a set of finite logarithmic measure in $\beta$. [AQ114i](../../../../../research/mass-gap/ym4d-20261215/followup/precision114i.md) uses AN34 (1) also on exceptional sequences. No full-record bound uniform in refinement follows. Prioritize the signed displacement sum in FR62 (7). For CR60 compare the four wall integrals together in MF114i (7) before taking absolute errors. All 13 obligations remain open. One integration writer, working proofs only.
@@ -357,6 +361,16 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: STEP117i given LV117i and AM117i with distinct return links -> joint-heat, mixed cell resampling at one step and simultaneous even-period log traces
+- argued: LV117i given AM117i -> joint-heat, normalized levels, total squared weights and repeated periods
+- argued: AM117i given BI117i and the four-axis moment -> joint-heat, quadratic cell cost on two rows including omissions
+- argued: BI117i given CP110 and KT27 -> noisy-period, fixed bits per site of a strip apart from winding seeds
+- argued: GF117i given HR117i -> noisy-period, repair facing an empty interval with error per site $C(1+\beta e^{-cl})2^{-w/4}$ per sufficiently wide strip for $36\sqrt\epsilon\le1/2$
+- argued: CO117i given the plaquette moment and a hidden gauge column -> noisy-period, logarithmic obstruction for raw rows at fixed width on fully displayed arcs
+- argued: HR117i given SL91 and AR92 geometries -> noisy-period, price of connected hidden Haar failures and a single empty return
+- argued: CB117i given TP117i and AT91 -> pressure-complement, remote readings outside any fixed spatial box with the original past retained
+- argued: TP117i given the two-slab identities and IR90 -> pressure-complement, replace sparse tied cells by remote two-plane tests
 
 - argued: PX114i given MF114i, SG114i and SW58 (2) -> rare-return, all exterior pins and a power saving uniform in coupling at finite moment order
 - argued: MF114i given TL114i (3), SG114i, LR114i and HW114i on the short range -> rare-return, minimum action price and the two-temperature cancellation
@@ -805,6 +819,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check [STEP117i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/step117i.md) 8964f909, LV117i b8d65323 and AM117i ac1ae7e0 for joint-heat. Challenge the tilted norm on the two-step graph, the mixed resampling under the path integral and the passage through coding when the leading singular value is exponentially small. Finite controls b84c73b8.
+- Check [CO117i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/column117i.md) e80fa619 and [GF117i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/frames117i.md) a692d0af against HR117i b909b798 for noisy-period. Test the hidden event, the price of conditioning on its flags, frame changes at the empty interval and the unchanged endpoint law. Finite controls 8086aa44.
 
 - Check MF114i (1)–(7) at 197bbd738 and PX114i (1)–(6) at 39525e74d for rare-return. Test the scaled energy cutoff on arbitrary boundary data, the shared faces under the two temperatures, the crossed minimum and the simultaneous density cost for the middle strips.
 - Check TL114i (1)–(7) at f86188426, BT114i (1)–(9) at af163a9b6 and AQ114i (1)–(4) at 55d21a4d9 for matched-edge and rare-return. Challenge the exceptional set, the lower density including unreachable interior tilt means, possible singular remainder, and the AN34 pressure error. Finite controls 67fe40656.

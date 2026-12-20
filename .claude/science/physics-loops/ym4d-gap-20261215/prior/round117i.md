@@ -4,6 +4,10 @@
 
 ## Checkpoint
 
+Handoff 21:08 UTC. [Source record](../../../../../research/mass-gap/ym4d-20261215/followup/sources117i.md) 0103c5d70. The two-plane and box tests leave the original infinite past. The raw prefactor fails on a hidden gauge column at fixed width. An empty interval allows a frame repair, with the display information still open. The time-two argument 8964f909 gives absolute control of the errors in both log heats on the calibrated sequence. Next bound the interacting early sum and either the late sum of AP118 or the first excitation in LT118, keeping the same law. Retain FR62 (7), calibration, totality, simple vacuum and independent verification as open.
+
+## Second test and search
+
 20:42 UTC. The two-plane probe estimate a8407c7 and staggered cells 44f9ab7 move all supplementary readings to arbitrarily large spatial and time distances. The infinite strict past remains. Neither projecting a fixed local test nor taking the last line of a growing fractionally negligible block eliminates it. On the second route test SL91 and AR92 under hidden Haar replacement at fixed positive probability as the coupling increases. Try an exchange of connected pieces in two conditional copies and a comparison deleting the affected time faces. Test the price by isolating a vertex column. Search in the lane and main records covered hidden Haar, disagreement percolation, plaquette deletion and replica exchange. Focused open PR query for hidden Haar, disagreement percolation, plaquette deletion and noisy strip returned no hits. Compare [Gandolfi Theorem 3.1](https://arxiv.org/pdf/1804.04247#page=10) on event correlations and active hyperbond connections. Need mutual information with an extensive boundary. No outside estimate used. Retain the actual density upper of FR62 (7), calibration, totality, simple vacuum and independent verification as open.
 
 ## Target and discriminators

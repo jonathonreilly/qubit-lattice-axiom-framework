@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [MP112 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match112.md) constructs a separate first moving calibration on the closed graph of the MA54 and MA63 phases. With those inputs it has a nonzero complement and a simple vacuum without a heat assumption, even on the buffered second-norm completion. For both calibrations the four-link negative-plaquette cost gives $\beta_m\ge (4/c_0)\log m+(\log\log m)/(2c_0)-O(1)$, $c_0=1+20(1-\cos(\pi/8))$, and the shifted Ward tests give an upper $O(m^6\log^2m)$.
+
+**Next proof step.** Test the physical log heat in MP112 (4) on a separate growing spatial side at this same phase-selected coupling. Keep FT112 (1) at the original periodic calibration distinct. No equivalence of the two choices or interacting field identification is proved.
+
 **20 December 2026 UTC.** [FT112 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/fourier112.md) removes the phase, path-extension and swap hypotheses from the conditional purity argument. On the calibrated four-torus it suppresses even an unseen second level surviving to the box scale, then removes the few resonant time frequencies once before projecting in the other three axes. For $C=C_*,p=2/5$ the same physical lower edge $3/C$ and simple vacuum follow on the bounded matched system if (1) holds. SW58 suffices for all buffered second moments, or test the separate earlier time $CL=13/4,p=1/16$ with the elementary boundary comparison.
 
 **Next proof step.** For joint-heat prove the actual two-circle purity lower FT112 (1) at the same crossing, or exhibit a compact positive band below $3/C$ there. Neither this estimate nor identification with interacting Yang–Mills has been established.
@@ -624,3 +628,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Test the last-crossing implication with arbitrary spectral multiplicities and shrinking overlaps. Challenge the terminal estimate before the volume limit.
 
 - Challenge FT112 (4) at both ends of the circle, the order of deleting time labels before (7), and the simultaneous relative-density comparison in §5.
+
+- Test the joint ergodic closure, the uniform exterior error and the conditional density normalization of MP112.

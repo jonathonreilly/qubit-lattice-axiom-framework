@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR114 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic114.md) prices selected histories at the original conditional densities. At a power saving in contrast the forbidden probabilities are now exponentially small on scale $S$, or $m S/\log S$ in the shorter SA114 window. The late-period choice in [RP114 §1](../../../../../research/mass-gap/ym4d-20261215/followup/period114.md) needs the logarithmic floor when the history costs are small. A hidden state can be rare at a mistakenly short circle.
+
+**Next proof step.** For joint-heat test CR114 (3) beyond the forbidden interval or the harmonic history (6) with its own sampling law. Keep $T\gg B$ in (5). Neither the upper nor the balanced crossing is proved.
+
 **20 December 2026 UTC.** [RP114 (1)–(5) and §3](../../../../../research/mass-gap/ym4d-20261215/followup/period114.md) allows arbitrary predetermined missing triangles at constant price each, three seeds at logarithmic price and no hard prefix pins. On a different tree the entire prediction cost of order $V/(\beta\log V)$ early off-tree links is smaller than any fixed inverse power with a suitable segment length, retaining all their observations.
 
 **Next proof step.** For joint-heat bound the remaining volume-order list under both noisy prefixes. Test a region with combined squared contrast and negative log probability $o(S)$ for EP113, or $o(mS/\log S)$ separately for SA114. This does not control a single collapsing bit.
@@ -445,6 +449,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: CR114 on HP113, LM113 and BH113 -> joint-heat, adaptive history and late balance tests
+
 - argued: RP114 on CP110 and RP112 -> joint-heat, bounded prefixes, erased variables and long segments
 
 - argued: SA114 on PE55, MA54, MA63 and RC113 -> matched-edge, superlinear allowance in the selected volume-first laws
@@ -752,3 +758,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Challenge SA114’s two vertical continuation errors at width proportional to the inverse spacing, the rectangle entropy comparison and the order of phase selection.
 
 - Audit RP114’s opposite-row normalization, incident-face mixture and reverse integration of the erased links, and the order of forgetting the tree pins.
+
+- Check the two different conditioning orders in CR114, the sparse trigger example and the logarithmic floor on the separation of periods.

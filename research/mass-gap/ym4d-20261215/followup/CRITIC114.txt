@@ -1,0 +1,5 @@
+n=8 a=1/16 maximum trigger contrast 0.04966575
+n=16 a=1/32 maximum trigger contrast 0.02793494
+n=40 a=1/100 maximum trigger contrast 0.00955654
+B=4 log heat 0.69283350 harmonic read 0.66421435 wrong-law read 0.69788353
+Independent sign moments and same-batch bias verified by enumeration.

@@ -31,7 +31,7 @@ $$
  \Longleftrightarrow\ \exists h,k\ge0:\quad P(J\le h)\ge e^{-k},\
                        1+h+k=o(S).                                  \tag{2}
 $$
-Indeed $e^{-J}\le\prod_i(1-d_i/2)\le e^{-J/2}$. One direction uses $F\ge e^{-k-h}$. The reverse takes $h=2\log(2/F)$ and $k=\log(2/F)$. For the combined test (1)–(2) there use $q=(1+h+k+r+u\log(2\beta))/S$ instead, retaining the same $Lq\to0$ and late change test. This removes the logarithmic surcharge on the two history costs by changing the reading. It leaves the original whole-link obstruction of HP113 intact. In particular [LM113](motion113.md) still excludes cheap histories in its short window, now with $P(J\le h)\le\exp(-cS)$ for $h=o(S)$ and the omissions above.
+Indeed $e^{-J}\le\prod_i(1-d_i/2)\le e^{-J/2}$. One direction uses $F\ge e^{-k-h}$. The reverse takes $h=2\log(2/F)$ and $k=\log(2/F)$. For the combined test (1)–(2) there use $q=(\log S+h+k+r+u\log(2\beta))/S$ instead, retaining the same $Lq\to0$ and late change test. The $\log S$ floor ensures $T\gg B$ even with bounded history costs. See [CR114 (5)](critic114.md) for the required ordering. This removes the logarithmic surcharge on the two history costs by changing the reading. It leaves the original whole-link obstruction of HP113 intact. In particular [LM113](motion113.md) still excludes cheap histories in its short window, now with $P(J\le h)\le\exp(-cS)$ for $h=o(S)$ and the omissions above.
 
 ## 2. Common averaging and the price of erasing a link
 

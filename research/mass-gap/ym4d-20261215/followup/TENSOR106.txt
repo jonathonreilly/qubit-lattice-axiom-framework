@@ -1,4 +1,5 @@
 Margins OK. Limiting centered HS square at most 990333/6539203
 Tridiagonal inverses OK for 1092 field profiles
 Gaussian table HS square for one coordinate 1.048128342246
+Frozen selective scan on central configurations, sides 8 and 12
 Staggered contraction and rare normalizations OK

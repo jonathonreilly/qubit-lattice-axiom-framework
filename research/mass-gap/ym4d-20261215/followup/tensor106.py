@@ -78,6 +78,30 @@ def normalized_hs():
     print("Gaussian table HS square for one coordinate", format(hs, ".12f"))
 
 
+def frozen():
+    # Multiply actual link words, including the seams, rather than
+    # inserting the expected plaquette signs by hand.
+    for n in (8, 12):
+        def shift(p, i, k):
+            return tuple((x + (k if i == j else 0)) % n
+                         for j,x in enumerate(p))
+
+        def link(p, i):
+            x,y,z = p
+            return (1, (-1)**(x*(x-1)//2+x*y), (-1)**(y*(y-1)//2))[i]
+
+        def face(p, i, j):
+            return (link(p,i)*link(shift(p,i,1),j)*
+                    link(shift(p,j,1),i)*link(p,j))
+
+        for p in product(range(n), repeat=3):
+            for i in range(3):
+                staple = sum(face(shift(p,j,k),i,j)*link(p,i)
+                             for j in range(3) if j != i for k in (-1,0))
+                assert abs(staple) <= 2
+    print("Frozen selective scan on central configurations, sides 8 and 12")
+
+
 def controls():
     # Two simultaneous binary columns contracting at different bonds.
     states = list(product((-1,1), repeat=2))
@@ -114,4 +138,5 @@ if __name__ == "__main__":
     margins()
     propagation()
     normalized_hs()
+    frozen()
     controls()

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 115](../../../../../research/mass-gap/ym4d-20261215/followup/sources115-slow.md) fixes a single period for both weighted tests, records the distinct source audits and keeps the signed susceptibility as a separate attack. Both Wilson tests remain open.
+
+**Next proof step.** Bound the early loss up to the clipping level with the full joint prefix retained, and prove a strict half-period affinity margin on the same sequence. Keep the CQ111 and motion inputs explicit.
+
 **20 December 2026 UTC.** [WT115 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted115.md) replaces the logarithmic estimate on capped histories by an exact positive sum. On one circle a fixed late margin and a strict subcubic early power suffice in the shorter range of §2 with the stated matching inputs. A collapsing sign defeats the non-strict margin and massless oscillators fail the early power.
 
 **Next proof step.** For joint-heat estimate the remaining signed prediction changes in (1) before squaring. Test the fixed margin at half period with mesh loss included. Neither required upper, interacting continuum identification nor independent review is established.
@@ -836,3 +840,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit DC115 at the twisted determinant, the cancellation for short winding tuples and the two conditional charts before using (18).
 
 - Audit WT115’s conditional posterior affinity, order of reveal, fractional powers under independent batches and the two transverse variants.
+
+- Audit Round 115 alternatives and surviving counterexamples in sources115-slow.md §§1–3.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, scope tests.** [PX105](../../../../../research/mass-gap/ym4d-20261215/followup/period105extra.md) improves the conditional column cross-ratio exponent to $2.71\beta$ with a polynomial prefactor. [TB105](../../../../../research/mass-gap/ym4d-20261215/followup/tensor105barrier.md) shows a positive lower coefficient at every fixed length and even for $l=o(\beta/\log\beta)$ on realizable exterior pins. [WS105](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105strip.md) reaches a localized strip without assuming its conditional row function stays local. [SM105](../../../../../research/mass-gap/ym4d-20261215/followup/smooth105.md) extends MC105 to every fixed smooth local gauge-invariant function at the same normalization and separated points. [Four-step tests](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD105EXTRA.txt), [adverse tests](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR105BARRIER.txt) and [joint marginals](../../../../../research/mass-gap/ym4d-20261215/followup/WILSON105STRIP.txt).
+
+**Next proof step for [gap](gap.md).** Stop optimizing fixed-length worst-case pins for a subexponential cost. Test the weighted probability of persistent transverse fields on the actual conditional trajectories. Check the fixed common terminal in WS105 before using it for a union of supports. Keep the smooth comparison on the chosen short scaling separate from total matching.
+
 **20 December 2026 UTC, spatial redraws and an adverse calibration.** [RE105 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/row105.md) erases interiors in the true stationary row. The redraws given a record use independent Haar laws with a spatial action cutoff. A cut of arbitrarily small mass and vanishing escape survives while $e^{b^3}$ prescribed boxes are all refreshed, possibly at different times, for $b^5=o(\log(j-2L))$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/row105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ROW105.txt). [MC105 (1)–(18)](../../../../../research/mass-gap/ym4d-20261215/followup/match105.md) extends the conditional gapless Wilson calibration to $m\le\beta^{1/4}/\log^A(2\beta)$ for sufficiently large fixed $A$ and to fixed loops, with actual spectral projections in the selected phases. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/match105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH105.txt).
 
 **Next proof step for [gap](gap.md).** In RE105 estimate changes of conditional flag probabilities when interiors in the preceding translated grid have been redrawn. For a transverse sheet through all wraps, control all failures at the relative cost of (5) without a union charge growing with the side. In MC105 test the connected singleton and Hessian errors after true subtraction at $m\asymp\beta^{1/4}$.
@@ -205,6 +209,8 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## Obligations
 
+- argued: PX105 and TB105 given TC105, WS105 given WR105, SM105 given MC105 and XC70 -> matched-edge, restrictions and controls
+
 - argued: RE105 given WG56, RC55 and PS105 -> matched-edge, spatial-interior redraws
 - argued: MC105 given XC70, P34H, WC104 and the full raw PH70 hypotheses -> matched-edge, adverse short scaling
 
@@ -325,6 +331,8 @@ lease_until: 2026-12-20T08:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check the midpoint covariance in PX105, staple realizability in TB105, terminal extension and singular pair in WS105 and the conjugation contractions in SM105. The strip extension has had less review.
 
 - For [gap](gap.md), test both gauge averages and the split on an already sampled path in RE105. Rebuild MC105 (2)–(5) with arbitrary grid offsets, (10)–(12) for signed repeated letters and the phase assumptions of (18).
 

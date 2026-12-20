@@ -1,0 +1,2 @@
+divided score bounds, small and large W: 6759/5000 271/200
+64 shared-rotation controls, maximum floating residual < 1e-12

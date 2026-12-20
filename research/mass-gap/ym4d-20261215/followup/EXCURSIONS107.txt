@@ -1,0 +1,5 @@
+exact normalized spectral ratios 64
+three selector moments, no-hit probability 0.367537
+j 64 post-wait controls [0.606531, 0.984496]
+j 256 post-wait controls [0.606531, 0.996101]
+j 1024 post-wait controls [0.606531, 0.999024]

@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max106
-lease_until: 2026-12-20T09:12:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max107
+lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [EX107 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/excursions107.md) uses [VC107](../../../../../research/mass-gap/ym4d-20261215/followup/volume107.md) on the newer branch. Despite arbitrarily long prescribed waits, changing the input can give large intermediate excursions over complete Wilson sweeps while the endpoint loss vanishes. The same-reading heat ratio bounds the endpoint for arbitrary normalized survivors. The cutoff construction uses the BW107 window.
+
+**Next proof step.** Retire the short common-history IC106 scan margin in the presence of a surviving physical state. Test time-directed updates or new histories after every color at cost proportional to the physical one-step loss. Do not use a maximum of intermediate changes as evidence for endpoint loss.
 
 **20 December 2026 UTC, round 106 handoff.** [Results, source locations, adverse cases and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources106-slow.md). Prioritize [IC106 (1),(5),(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor106.md) with complete time-column posteriors. [CF106](../../../../../research/mass-gap/ym4d-20261215/followup/critic106.md) and IC106 §6 rule out the unmodified all-functions tests for the indicated capped and selective moves. [AR106](../../../../../research/mass-gap/ym4d-20261215/followup/annulus106.md) keeps the signed pressure route live in three spatial dimensions. [MC106](../../../../../research/mass-gap/ym4d-20261215/followup/match106.md) rules against the stated short scaling under its inputs. The general and SU(2) problems remain open.
 

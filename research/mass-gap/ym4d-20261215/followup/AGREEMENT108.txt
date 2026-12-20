@@ -1,0 +1,7 @@
+bit 1 agreement 12389/15053 squared bridge bias 9725/15053
+bit 2 agreement 9025/12389 squared bridge bias 5661/12389
+purity by two-period trace and agreement 15053/36100 15053/36100
+3 bits, distinct nonzero-mask mismatch counts [4, 8]
+5 bits, distinct nonzero-mask mismatch counts [16, 32]
+7 bits, distinct nonzero-mask mismatch counts [64, 128]
+9 bits, distinct nonzero-mask mismatch counts [256, 512]

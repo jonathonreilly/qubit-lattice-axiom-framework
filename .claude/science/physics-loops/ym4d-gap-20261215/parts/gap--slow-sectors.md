@@ -3,6 +3,10 @@ lease_until: 2026-12-20T11:19:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [HA108 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/agreement108.md) bounds the unresolved fine angular cost for the true Wilson heat by $1404\pi^2\beta^2 N2^{-k}$ after $k$ balanced bits per angle. Every agreement charge is nonnegative on the actual doubled circle under the squared word weight. An independent mask comparison can be much worse for a poor encoding.
+
+**Next proof step.** Attack the conditional six-face force difference in HA108 (3) on the coarse angles with the common prefix retained. The positive agreement sum must be small at the physical periods. A single hidden line can pass the growing heat allowance.
+
 **20 December 2026 UTC.** [RH108a (1)](../../../../../research/mass-gap/ym4d-20261215/followup/growing108.md) extends the prediction estimate to a growing spatial cube at stretched exponential cost. The entire interior forest is withheld. [SP108a](../../../../../research/mass-gap/ym4d-20261215/followup/pairs108plus.md) exhibits a $1-O(\beta^{-2})$ cosine of full records at admissible Wilson pins outside the coherent regime.
 
 **Next proof step.** Compare multiple holes while retaining their common temporal law. A slow collective direction can survive deleting every individual cube. Charge any growth in the number of exceptional cubes before passing to spectral bands.

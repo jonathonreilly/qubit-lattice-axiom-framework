@@ -1,0 +1,7 @@
+n=4 tilted Wilson costs per squared distance 3.036 2.983802 3.026373 1.539539
+one-link weighted nodes 389017 mass 1.0000000000 integral 7.3506344591 class 7.3506344591
+radix nonaliasing exhausted in dimension 3 at K=2,...,7
+pair-law heat 1.0000436232 second 0.0000410810
+hidden sign S=20 B=60 purity 0.500007031 signal 0.997503122
+hidden sign S=200 B=1060 purity 0.500000002 signal 0.999975000
+hidden sign S=2000 B=15202 purity 0.500000000 signal 0.999999750

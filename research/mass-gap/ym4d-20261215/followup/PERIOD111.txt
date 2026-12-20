@@ -1,0 +1,6 @@
+prefix identities, max residual 8.88e-16, full A/d range 0.666723 1.16662
+Z2 2x2x2: 3 couplings, 256 face subsets each, largest positive log residual 2.22e-16
+race and root series (300 terms), max residual 2.22e-16
+S= 16: hidden s=0.24982415 Delta=0.69267824, S^3 massive s=0.04166624 Delta=0.12499809
+S= 64: hidden s=0.24999845 Delta=0.69314306, S^3 massive s=0.01041667 Delta=0.03125000
+S=256: hidden s=0.24999999 Delta=0.69314715, S^3 massive s=0.00260417 Delta=0.00781250

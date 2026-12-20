@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [EO111 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/euclid111.md) estimates the full normalized spectrum by one remaining angle. Even the gauge-integrated two-step diagonal forces exponential resolution for the stated uniform comparisons. [RP111 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/period111.md) gives an exact product of conditional repeat ratios on one ordinary row and controls the price of a bounded comparison by replicating sets of faces.
+
+**Next proof step.** For joint-heat test RP111 (2) at CQ111 (5) with the common posterior on the late links. For a scalar estimate try averaging over the actual thermal rows before using EO111 (7a). The physical upper is unproved.
+
 **20 December 2026 UTC.** [CQ111 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/calibrate111.md) selects a diverging coupling by a bounded, smoothed local Wilson reading on $s^4$, $s=m^{12}$. Given IR111i, the diagonal limit has a nonzero time-return difference without a heat input. On the phase inputs and (2) at that same calibration, even a hidden level with $r_1^s$ bounded below is excluded, the whole inner law matches in variation and the completed bounded system has a simple vacuum and edge $\ge3/C_*$.
 
 **Next proof step.** For joint-heat prove or falsify CQ111 (2) at its first crossing (5). Check for a positive band below $3/C_*$ there. The purity bound and identification with interacting continuum Yang–Mills remain open.
@@ -485,6 +489,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Test the tilted Wilson minimum and gauge integrations of EO111 (7a), the three restricted densities at the same realized link, and the set replication and stopping weights in RP111.
 
 - Challenge the finite patch exterior test of CQ111 §2, the first crossing, the small-buffer threshold, the last-mode count and the order of the two volume limits.
 

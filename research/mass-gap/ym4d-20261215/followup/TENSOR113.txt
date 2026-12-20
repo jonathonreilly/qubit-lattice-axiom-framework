@@ -1,0 +1,5 @@
+Two bits: all 16 contractions coincide for each of four rational kernels.
+Opposite signs before reversal. Every paired exponential equals 1/P.
+Two trits: strictly negative reversed-average off-diagonal at x=1/64.
+Independent product and slow sign limits are analytical controls.
+Six symbols: both sector formulas match direct partial traces.

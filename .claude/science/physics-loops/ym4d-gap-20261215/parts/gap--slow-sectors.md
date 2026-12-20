@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TC113 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor113.md) decomposes the exact log purity using the local covariance at two opposing cuts with both preceding histories. Reversing one order eliminates the terms with a vacuum pair at either end. In a fixed-gap product this lowers the absolute sum from order $S$ to $S^{-1}$. A growing-alphabet example still costs order $S^3$ after reversal until nearby signs are summed.
+
+**Next proof step.** For joint-heat keep neighboring cells signed and estimate the far response in (8), including the covariance when the shared exterior is restored. The Wilson heat and continuum claims remain open.
+
 **20 December 2026 UTC.** [MC113 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/match113.md) bounds the information of two separated records on the ordinary periodic law by $4G_{2u}$. At the original crossing $G_B=o(S/\log S)$ alone would give the positive edge $2/C$ and a selected nonstatic diagonal phase with simple vacuum on the bounded smoothed completion. The edge is $(3-\gamma)/C$ under the extra power bound. A volume-first phase is a matched invariant atom under the separate MA63 and pressure hypotheses of §5.
 
 **Next proof step.** For joint-heat test the early upper and the pressure margin without assuming a cutoff splitting. Neither simplicity of the unselected law nor interacting identification follows from the early input alone.
@@ -405,6 +409,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: TC113 (1)–(6) on the full four-arc representation -> joint-heat, cancellation and cost of opposing swaps
+
 - argued: MC113 (3)–(8) using the periodic Wilson transfer, (9) on PV109 and MP112 inputs -> joint-heat and matched-edge, phase selection
 
 - argued: SL113 on (1), using FT112 §5, CQ111 and RL111 for the moving matched claim and optionally MP112 §3 -> joint-heat and matched-edge, rare-event coverage
@@ -674,3 +680,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Recheck the closing trace on the shared row in SL113, the relative product error in (7) and the order of the two grids.
 
 - Challenge the entropy correction on each separated arc, the invariant character on the full cylinder algebra and the criterion for a volume-first atom in MC113.
+
+- Test the odd-sector contraction, all endpoint half weights and the growing-alphabet counterexample of TC113 (7).

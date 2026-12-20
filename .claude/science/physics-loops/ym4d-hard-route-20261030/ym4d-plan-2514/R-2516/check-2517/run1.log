@@ -1,0 +1,54 @@
+'Check2517.rest_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.rest_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.falsifier_signs' does not depend on any axioms
+'Check2517.allowance_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.score_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.cut_score_range_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.late_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.late_deficit' depends on axioms: [propext, Quot.sound]
+'Check2517.comparison_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.comparison_all' depends on axioms: [propext, Quot.sound]
+'Check2517.tree_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.tree_example' does not depend on any axioms
+'Check2517.grade_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.window_exponents' does not depend on any axioms
+'Check2517.plaquette_in_cubes_4d' does not depend on any axioms
+'Check2517.plaquette_in_cubes_5d' does not depend on any axioms
+'Check2517.plaquettes_per_cube_4d' does not depend on any axioms
+'Check2517.free_links' depends on axioms: [propext, Quot.sound]
+'Check2517.pressure_algebra_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.tail_constants' does not depend on any axioms
+'Check2517.good_step' depends on axioms: [propext, Quot.sound]
+'Check2517.swap_square_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_eliminate_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_chain3_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_two_arcs_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_windows_parity_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.two_sign_bound_grid' does not depend on any axioms
+'Check2517.double_traversal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.adjoint_trace_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.adjoint_orthogonal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.adjoint_skew_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.threshold_grid' does not depend on any axioms
+'Check2517.skew_algebra_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.loop_lengths' does not depend on any axioms
+'Check2517.maxwell_time_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.maxwell_unit_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.maxwell_shear_general_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.maxwell_trace_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.maxwell_moments' does not depend on any axioms
+'Check2517.maxwell_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.maxwell_moment_sum_rule' does not depend on any axioms
+'Check2517.maxwell_angular_means' does not depend on any axioms
+'Check2517.control_exponents' does not depend on any axioms
+'Check2517.twin_slopes_grid' does not depend on any axioms
+'Check2517.allowance_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.score_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.cut_score_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.comparison_identity_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.pressure_algebra_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.swap_square_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_eliminate_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.ising_two_arcs_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.double_traversal_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2517.threshold_all' depends on axioms: [propext, Classical.choice, Quot.sound]

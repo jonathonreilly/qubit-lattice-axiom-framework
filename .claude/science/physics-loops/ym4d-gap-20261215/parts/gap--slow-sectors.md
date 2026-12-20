@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [WH114 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/heat114.md) bounds changes of every balanced row bit by weighted boundary area. A large late trace forces a small boundary for a repeated three-row reading, via a Gaussian interpolation with the backward weight retained. The scalar control attains the scale.
+
+**Next proof step.** For joint-heat seek the perimeter lower on these actual Wilson averages at one admissible window, or exhibit a balanced counterexample. A soft oscillator passes the early heat test and fails this lower. The required lower and interacting construction remain open.
+
 **20 December 2026 UTC.** [CR114 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic114.md) prices selected histories at the original conditional densities. At a power saving in contrast the forbidden probabilities are now exponentially small on scale $S$, or $m S/\log S$ in the shorter SA114 window. The late-period choice in [RP114 §1](../../../../../research/mass-gap/ym4d-20261215/followup/period114.md) needs the logarithmic floor when the history costs are small. A hidden state can be rare at a mistakenly short circle.
 
 **Next proof step.** For joint-heat test CR114 (3) beyond the forbidden interval or the harmonic history (6) with its own sampling law. Keep $T\gg B$ in (5). Neither the upper nor the balanced crossing is proved.
@@ -449,6 +453,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: WH114 on the ordinary Wilson factorization -> joint-heat, late normalized upper from a restricted perimeter test
+
 - argued: CR114 on HP113, LM113 and BH113 -> joint-heat, adaptive history and late balance tests
 
 - argued: RP114 on CP110 and RP112 -> joint-heat, bounded prefixes, erased variables and long segments
@@ -760,3 +766,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Audit RP114’s opposite-row normalization, incident-face mixture and reverse integration of the erased links, and the order of forgetting the tree pins.
 
 - Check the two different conditioning orders in CR114, the sparse trigger example and the logarithmic floor on the separation of periods.
+
+- Verify WH114’s transport differential and return-weight cancellation, averaging gradients with overlapping rows, and the dimension-free balanced cut.

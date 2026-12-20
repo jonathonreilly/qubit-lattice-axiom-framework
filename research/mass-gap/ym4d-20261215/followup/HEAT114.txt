@@ -1,0 +1,3 @@
+bridge derivative and wrong terminal weight 20/27 32/27
+periodic path count, unequal stationary and periodic rows 4096
+Fourier covariance, zero-level area, projection and window constants agree

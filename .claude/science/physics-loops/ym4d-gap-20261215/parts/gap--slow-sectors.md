@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [RC113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/robust113.md) selects a different coupling by one prescribed smoothed gated curvature reading. The tilt exceeds the full pressure comparison cost, yet deleting a Ward patch changes its log density by $O(m^{-2})$. On the specified short-distance inputs the same two-delay motion survives on the ordinary four-cube and uniformly in all stationary volume-first laws, without either thermal upper.
+
+**Next proof step.** For matched-edge test the early log heat on this separate running. A common moving expectation does not equate the laws or identify interacting continuum fields. Keep the original crossing for direct comparisons.
+
 **20 December 2026 UTC.** [CR113 §5](../../../../../research/mass-gap/ym4d-20261215/followup/critic113.md) sums the dyadic differences on each configuration before changing the torus. At the ordinary crossing, $Z_{s/4}\to1$ at any rate would now suffice with MC113 (1) for the entire bounded buffered completion, unselected, with volume-first matching, simple vacuum and edge $(3-\gamma)/C$. [BH113 (3)–(6a)](../../../../../research/mass-gap/ym4d-20261215/followup/heat113.md) bounds the late trace through balanced row bits under the actual periodic law, and the conditional information of a whole long half-arc.
 
 **Next proof step.** For joint-heat seek the early log-heat upper and disprove or establish the balanced lower at lag $m$. Test the whole finite strip when using QS73. The heat inputs and interacting identification remain open.
@@ -417,6 +421,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: RC113 on W10, PV109, RL111 and MP112 endpoint inputs -> matched-edge, simultaneous moving mark
+
 - argued: CR113 §5 on Z_{s/4} tending to one with MC113 (1), BH113 on its bit-flip and earlier log-heat bounds -> matched-edge and zero sector
 
 - argued: RP113 (1)–(5) given the CP110 cap and exact conditional draws, TC113 (5a) on the full paired posterior -> joint-heat and sampling cost
@@ -698,3 +704,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Challenge RP113’s adaptive ordering example and conditional independence between sign batches, and TC113’s same-field reversal.
 
 - Check the order of weak limits, parity projections and dyadic summation in CR113, and the common Gaussian cut and midpoint posterior in BH113.
+
+- Recheck the averaged link-interchange errors and the normalization of deleted tilt terms in RC113.

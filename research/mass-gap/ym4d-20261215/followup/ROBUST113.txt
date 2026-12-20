@@ -1,0 +1,2 @@
+tilt entropy, strict signs, and deletion with normalization passed
+pressure, deletion, and Green powers passed, endpoint margins fail

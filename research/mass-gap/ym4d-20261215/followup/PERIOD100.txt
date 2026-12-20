@@ -1,0 +1,2 @@
+Exact drift, sign and cyclic sums passed for p=2 through 6.
+Omitting the root or reusing one pure column failed at every power.

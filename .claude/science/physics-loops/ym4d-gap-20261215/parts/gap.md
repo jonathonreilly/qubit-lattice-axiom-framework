@@ -3,6 +3,8 @@ lease_until: 2026-12-20T20:01:29Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 114i spectrum checkpoint.** [HW114i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/window114i.md) enlarges the full raw second-norm result to $\sqrt\beta/(m^4\log^2(2m))\to\infty$. [RR114i](../../../../../research/mass-gap/ym4d-20261215/followup/rare114i.md) controls every rare event at fixed positive separation here. [SP114i](../../../../../research/mass-gap/ym4d-20261215/followup/spectrum114i.md) gives the entire buffered singlet time space, simple vacuum and zero edge. [CX114i](../../../../../research/mass-gap/ym4d-20261215/followup/crossing114i.md) places the supremum above $7/8$ for MA57 geometry. All 13 obligations remain open. Check the free rotation, the shifted Gram and nested tree bounds. Next test the transmission of rare signals through a stack of surfaces. Two initial numeric preflights refused for load, before launch.
+
 **20 December 2026 UTC, round 114i selection.** [Test, pins and failure criteria](../prior/round114i.md). Attack rare-return using the action conditioned on the actual joint event. First test a surface extension with zero cost on flat pins, then compare the surviving amplitudes to IR111i without any imposed supremum. Keep the longer-period upper and the construction open.
 
 **20 December 2026 UTC, round 111i handoff.** [Results, source pins, failures, tests and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources111i.md) 3d4aced0e. [Prior and route tests](../prior/round111i.md). One integration writer, OpenAI Codex. Working arguments only.
@@ -345,6 +347,15 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HW114i given MP114i, LR114i and PC114i §§3–5 -> rare-return and matched-edge, enlarged adverse window
+- argued: MP114i given CU52 and LR114i (2) -> HW114i, shifted kernels on successive sheets
+- argued: CX114i given SP114i and RR114i -> last-crossing, ordered local spectra and explicit short-scale exclusion
+- argued: SP114i given PC114i, RR114i and the free calculations of LC40, LV40 and IR111i -> matched-edge, full buffered second-norm limit on a short scaling
+- argued: RR114i given PC114i and LR114i -> rare-return, uniform separated likelihood and vanishing small-set return in a short window
+- argued: PC114i given XC70, LR114i (2) and the PC114i patch construction -> RR114i, probability comparison in both directions
+- argued: LR114i given SG114i and the EN55 action argument -> rare-return, coupling-independent volume cost on general scales
+- argued: SG114i given CHM58 (1) and the MA58 collar geometry -> LR114i, small-action boundary gauge and exact power for the annulus
 
 - argued: RM111i given PW111i, VS111i and LP65 (1) -> pressure-complement, relative late remainder and absolute coefficient obstruction
 
@@ -775,6 +786,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check SG114i (1)–(3) at 0b5064793 for LR114i. Challenge patch overlaps, the path multiplicities, the upper peeling with fixed inner surface and integration of the free rotation. Check LR114i (1)–(7) at 86a5664b4 for rare-return, including the conditioned action price on disjoint bands and the order of swapping.
+- Check PC114i (1)–(8) at 44fb6e626 and RR114i (1)–(5) at 1c3c5fe11 for rare-return. Test the conditioning measure, folding at corners, normalization on the common set, two Gaussian comparisons, whitening the cycle lists and the very small probability switch.
+- Check SP114i (1)–(2) and §4 at cc06b8420 and CX114i (1)–(4) at f856ceefa for matched-edge and last-crossing. Attack compactness for all local currents, all translated pairings, the onto assertion, the common mask for min-max and the equal-time test.
+- Check MP114i (1)–(3) at 134b6de93 for HW114i, including the gauges in the half-space insertions with crossings divided out and the repeated double shift. Check HW114i (1)–(6) at 67e399b90 for all three short-scale conclusions. Test simultaneous nested trees, the randomized cone, opposite long links, the actual exterior mean and every exponential moment in the normalization.
 
 - Check IR111i (1)–(7) at f58a847fe for matched-edge. Test the two adapted local trees, exceptional masses times the growing suprema, the type of thermodynamic limit, the first-degree operator on local currents and the entire inverse Laplace density. Controls 7b0aa01a1.
 - Check IN111i (3)–(10) at bd4ee42d7 and PW111i (3)–(6) at a13556dee for pressure-complement. Challenge the mixed derivative sign at growing order, conditioning with the surface links fixed, simultaneous whitening of the two boxes, the normalized subproducts and the placement of each absolute error outside the unbounded ratios. Controls ba2626ef8.

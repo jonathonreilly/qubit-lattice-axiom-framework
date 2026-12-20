@@ -1,0 +1,6 @@
+double commutation: exact in the free algebra; dropping last line fails
+reversed shortest paths: 28561
+flat variance certificate 1 495/256
+flat variance certificate 2 775107/262144
+flat variance certificate 5 142842042896625/35184372088832
+suffix frequency selections: 23408

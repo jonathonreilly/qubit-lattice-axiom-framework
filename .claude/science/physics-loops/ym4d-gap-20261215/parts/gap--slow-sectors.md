@@ -3,6 +3,10 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, independent masks and ordered matching.** [HM101 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/locality101-extra.md) controls independent omissions on the original Gaussian seam at unchanged precision. The loss density at fixed coupling is $O_\beta(p^2)$ in omission probability, after space first then period. For plaquette detours the cost is $O(p^{1+\nu})$ with absolute constants. [DP101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/period101.md) isolates a compact signed covariance integral by averaging a displacement of the product threshold $tr=4\beta^2$ with fresh observations. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/period101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/PERIOD101.txt). [MC101 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/matching101.md) bounds conditional variance below at every boundary for the cube action. This pays for an upper on every fixed ordered product of the pressure-normalized mark under the named phase assumptions, giving the MC100 placement input and simplicity on that completion. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/matching101.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING101.txt).
+
+**Next proof step.** The cost for each fixed positive omission probability can still be extensive. Seek a relative bound on the loss using the information remaining after prior omissions. Keep DP101's two covariance terms together. For MC101 seek one nonzero centered reflected norm on a fixed interval of physical separations. The conditionally simple completion might contain only the vacuum. No physical edge or total match is established.
+
 **20 December 2026 UTC, SU(2) control.** [CL101 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic101-local.md) retains probability Haar, gauge projection, every temporal Wilson face, all spatial links and Gaussian readings. A smooth finite-range **different spatial interaction** suffices for an odd line exponentially slow in spatial volume, with all other nonvacuum energies bounded below at fixed coupling. The shared redraw still vanishes at a sufficiently large logarithmic aspect with a positive independent cost at shrinking precision. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/critic101-local.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC101-LOCAL.txt).
 
 **Next proof step.** Comparisons from the temporal kernel and finite spatial range alone fail at this accuracy. Use the actual isotropic plaquette weight in the spatial-interface estimate. Keep the weaker vanishing-density question open since the line's information is subextensive.
@@ -83,6 +87,9 @@ lease_until: 2026-12-20T04:16:00Z
 
 ## Obligations
 
+- argued: DP101 and HM101 given ES100, CP100, SP95 and SD101 as indicated -> connected-seams
+- argued: MC101 given the stated phase, cone and matching inputs, with separate DA33 and heat claims -> face-match
+
 - argued: CL101 on the modified finite-range spatial law given CR101 and NL99 as indicated -> connected-seams
 
 - argued: SD101 and DE101 given ES100, SP95, CP100 and AT97c as indicated -> connected-seams
@@ -162,6 +169,8 @@ lease_until: 2026-12-20T04:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge DP101's threshold and moving-boundary price, HM101's forgotten masks and MC101's double-adjoint expansion, uniform boundary errors and suffix-frequency estimates. Reconcile with [gap](gap.md) when available.
 
 - Verify the common twist, both sign projections and the order of the infinite-time subtraction in CL101. Carry its limitation to [gap](gap.md) upon reconciliation.
 

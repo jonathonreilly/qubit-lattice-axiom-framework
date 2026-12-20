@@ -45,9 +45,9 @@ For $G^0$ each right side may be reduced by $\log 8$. This sharpens [LC66 (2)](l
 In particular at $B$ of §1 choose the largest dyadic $n\le B/H_0$. For any polynomially bounded $\beta\ge C_2 B^6\log^2(2B)$, $C_2$ sufficiently large, both log heats are $\gtrsim(s/B)^3$ and both two-step drops are $\gtrsim s^3/B^4$. This includes $m^{25/4}$ in [RL111](refine111.md). On such a running the round 119 early test with exponent $\delta<1$ fails. So does the averaged lower over the entire mesh with its allowed discounted defect at sufficiently large $C$ depending on the proposed lower constant. Indeed the initial discounted term is then $o(1)$ and the defect bound is $S^{\delta+o(1)}$. A conclusion conditional on the first crossing still requires estimating that particular coupling.
 
 There is a stronger restriction if one is willing to use the whole period in the exponential. Write $C_*$ for the coefficient in $B/m\sim C_*\log S$ and $C_3$ for the exponent constant in (3). For every $\delta<3$ choose a fixed dyadic $K$ with $3-C_3 C_*/K>\delta$. Use $n=Km$ at $p=B$. Thus on polynomially bounded couplings even
-$
+$$
  \beta\ge A_0 (Km)^6\log^2(2Km)
-$
+$$
 on a subsequence contradicts $G_B^0\le S^{\delta+o(1)}$ there. In fact $(s/n)^3=(S/K)^3$ and the exponential is $S^{-C_3 C_*/K+o(1)}$. The constants depend on the target period and exponent. Compare LC66 §4 for a separate obstruction in volume-first packet Grams. This restriction on the heat test alone is not a bound on the coupling chosen by a motion crossing.
 
 ### 2.1. Estimating the annular remainder

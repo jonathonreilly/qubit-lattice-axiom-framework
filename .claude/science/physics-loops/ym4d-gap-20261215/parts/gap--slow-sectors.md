@@ -3,6 +3,10 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, full operator at strong coupling.** [TL103 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor103.md) uses the prescribed parity of the last walk and cancels every monomial missing a temporal cut. Each remaining cut costs at least four degrees. With OA60 §§2–4 this extends the all-sector bound to $0<\beta\le4/5$, every even side $n\ge64$, any prior wait and any further $j$ steps. The surviving normalized return is at most $e^{-0.008j}$. [Reproduction](../../../../../research/mass-gap/ym4d-20261215/followup/tensor103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/TENSOR103.txt). The first nonzero scalar coefficient occurs at exactly $4B$. This is a lattice estimate. Staying in this range would eliminate a finite-energy centered continuum signal.
+
+**Next proof step.** For [gap](gap.md), sum terms of fixed temporal degree before taking absolute values. The previous absolute expansion already fails on an explicit winding family at large coupling. Preserve the one-row conditional test at general coupling and target the GA30 period with the nonzero matching and vacuum inputs on the same sequence. [CP103 finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/caps103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CAPS103.txt) exercise entropy gains and endpoint divergence only.
+
 **20 December 2026 UTC, round 103, one time boundary.** For reconciliation with [gap](gap.md). Read [round 100](../../../../../research/mass-gap/ym4d-20261215/followup/sources100.md), [101](../../../../../research/mass-gap/ym4d-20261215/followup/sources101.md) and [102](../../../../../research/mass-gap/ym4d-20261215/followup/sources102.md) with the [companion part](gap--slow-sectors.md) through b57fdfbf1. CR59 and MA59, their scripts and their outputs are present. The Gaussian cost estimates on partial records do not extend by positivity alone. Keep the signed distant pairs and the ordered-action test separate. SC102 improves the one-link proof only.
 
 [CP103 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/caps103.md) gives zero remaining spatial entropy rate for any translated posterior tail symbol given the masked Gaussian seam and **one** full raw spatial row at any fixed time. The integrated production up to retention $q$ is the limiting one-row information rate $K(q)$, and $H_*(q)\le K(1)-K(q)$. With the ordinary Markov input of PH70, each missing finite list's tail prediction is exactly recoverable from those two data outside a countable set of $q$. Along a maximizing sequence (9) places the entire residual in the extra distant retained readings **given** the opposite seam. The analogous gain without that seam vanishes. [CC103](../../../../../research/mass-gap/ym4d-20261215/followup/critic103.md) retains positive conditional information at every distant row despite local convergence to independent row pairs, finite energy and zero raw tail entropy rate. It changes the spatial law and does not have all the Wilson conclusions.
@@ -125,6 +129,8 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## Obligations
 
+- argued: TL103 given OA60 §§2–4 -> joint-heat, full strong-coupling norm and first degree
+
 - argued: CP103 given RT102 and, for pointwise one-row recovery, PH70 -> pressure-complement, exact Gaussian production and one-row entropy
 
 - argued: CC103 for a binary spatially nonlocal comparison -> pressure-complement, obstruction to fixed-window inference
@@ -227,6 +233,8 @@ lease_until: 2026-12-20T06:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), rederive the two-colour parity charges, the factor 12 on a prescribed label and the first winding coefficient in TL103. Independently test all waiting times and distinguish lattice from physical energy.
 
 - For [gap](gap.md), verify CP103 on the Gaussian seam including the conditional rate at infinite time, missing-list join, one-row prediction and the order of limits in (9). Test CC103 on two-sided compensation and simultaneous decoding across all scales.
 

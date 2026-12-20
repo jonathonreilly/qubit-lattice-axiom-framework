@@ -1,0 +1,3 @@
+gain decomposition, raw 0.028330446, two finer cuts 0.000686511
+endpoint identity, positive circle correction 0.014533874
+conditional parity information 0.316377019, separate information zero

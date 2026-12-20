@@ -1,0 +1,2 @@
+Restricted half-transfer cases 36
+Two-end normalization changes the vacuum test. Dropping an entire slow mode defeats a fitted reference.

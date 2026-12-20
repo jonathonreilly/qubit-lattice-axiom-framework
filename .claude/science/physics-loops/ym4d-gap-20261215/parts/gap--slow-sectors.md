@@ -3,6 +3,8 @@ lease_until: 2026-12-20T00:18:00Z
 
 ## State of attack
 
+**Thermal rows.** [TG97b](../../../../../research/mass-gap/ym4d-20261215/followup/thermal97b.md) puts every long circle and each slow eigenstate on one common good set. Restricting one end only preserves a slow-level test without additive tail error. A hidden slow bit can still pass the heat budget. Keep the arithmetic affinity and retire expected-log pair comparisons as a necessary test. Round 59 CR59 and MA59 were already present.
+
 **Matching and rare records.** [FA97b §§6–7](../../../../../research/mass-gap/ym4d-20261215/followup/faces97b.md) reduces the face test to a single separated smooth test per face. For shrinking-support point fields on the selected phases, distributional convergence on strictly time-ordered words, including transforms, gives a dense family with the required face control. This yields vacuum simplicity under the stated totality and symmetry assumptions. Actual field construction remains open. [TP97b (6)](../../../../../research/mass-gap/ym4d-20261215/followup/parity97b.md) gives cost tending to one on *each* first axis wrap when $s^3 B=o(\log\beta)$. The predicted holonomy radius is obtained from the opposite row. Even the best predictor from the previous links alone fails. This is a small-volume warning, separate from the physical regime. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/additional97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ADDITIONAL97B.txt).
 
 **Stronger terminal comparison, 20 December 2026 UTC.** [TW97b (15)](../../../../../research/mass-gap/ym4d-20261215/followup/improved97b.md) gives $1-r_1\ge e^{-C(s^3+\beta)}$ for the full ordinary isotropic Wilson SU(2) transfer, $s\ge8$, $\beta>0$. It controls normalized survivors after any wait. The proof retains the exact background derivative, prices its determinant by the smoothed path and keeps the terminal gauge volume. The variable-duration path in §9 removes the torus gauge assumption used in TE97b. [Exact finite diagnostics](../../../../../research/mass-gap/ym4d-20261215/followup/improved97b.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/IMPROVED97B.txt). A single exponentially slow level still passes. Use this for the end of the period list only. Retire further isolated improvements to the terminal exponent. Attack the ratio of two bridges before the volume cost is incurred. No independent verification.
@@ -36,6 +38,9 @@ lease_until: 2026-12-20T00:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: TG97b thermal mass via stationary pair entropy and TT61 (9), then min-max on the restricted half transfer.
+- open: upper on the normalized affinity defect at the physical period, matched nontriviality and full vacuum control.
 
 - argued: FA97b §§6–7 under the selected-phase, point-field and ordered-distribution hypotheses -> face-match
 - argued: TP97b (6) given H17.3 and the TT61 partition comparisons -> posterior-parity
@@ -79,6 +84,8 @@ lease_until: 2026-12-20T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Exchange the opposite Wilson arcs before taking logarithms in TG97b. Preserve independent conditional normalization. Reconcile with [gap](gap.md) after its active lease.
 
 - Challenge the suffix modulation and the removal of spatial coincidence hyperplanes in FA97b §7. In TP97b (6) verify that the selected interval uses no information from the current holonomy after the four-dimensional tree change. Add the two obligations to [gap](gap.md) at reconciliation.
 

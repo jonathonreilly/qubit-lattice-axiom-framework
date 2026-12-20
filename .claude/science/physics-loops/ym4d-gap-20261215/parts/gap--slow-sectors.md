@@ -3,6 +3,10 @@ lease_until: 2026-12-20T03:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, conditioning at all precisions.** [ES100 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy100.md) bounds the integrated square change in the starting prediction under a redraw of the entire opposite reading sharing only two surrounding labels. After space first it is $o(1/B)$ per site for adjacent labels at fixed coupling. Without those labels the per-site change still vanishes for different adaptive deletions of up to $\lfloor(\log B-\tfrac12\log\log B)/(2\beta)\rfloor$ links per starting coordinate. The commutator bound and the logarithmic deletion argument use different comparisons. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/entropy100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/ENTROPY100.txt).
+
+**Next proof step.** For the multipliers of ES100 at fixed $\beta$, lower bound the integrated conditional change under a correlated redraw by a positive fraction of the independent posterior change, using the spatial action. The hidden-sign transfer in §5 refutes the comparison under positivity and bounded coordinate signals alone. Arbitrary deletion positions do not allow summing over a whole plane at the same price.
+
 **20 December 2026 UTC, ordered matching and an adverse Wilson regime.** [MC100 §§1–7](../../../../../research/mass-gap/ym4d-20261215/followup/matching100.md) derives subsequential analytic convergence and vacuum simplicity on the ordered completion from positive fractions of bounded reflected norms on each placement grid, subexponential amplitudes and the stated phase and cone inputs. With MC98's heat bound, one positive-measure region of raw suffix bounds per list suffices for its edge. At the previously excluded GX71 scaling an explicit sequence of shrinking Wilson observables gives a nonzero centered return $1/[6\pi^4(2u+T)^8]$ under those Gaussian inputs. [Exact controls](../../../../../research/mass-gap/ym4d-20261215/followup/matching100.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCHING100.txt).
 
 **Next matching test.** At the intended running seek (1) for actual renormalized fields through two marks with nonvanishing centered norm. Require all lists before invoking the ordered-space conclusion. Keep the full continuum identification and physical heat separate. The positive-density argument removes a convergence premise but permits the displayed massless sector.
@@ -62,6 +66,8 @@ lease_until: 2026-12-20T03:17:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: ES100 given OC99 and the label kernel -> connected-seams
 
 - argued: MC100 given MA53, MA63 and FA97b, with separate MC98 or GX71 inputs as indicated -> face-match
 
@@ -132,6 +138,8 @@ lease_until: 2026-12-20T03:17:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), check ES100's compressed posterior, bridge drift, all-seam coupling, adaptive reveal and hidden sign. Test the change under repeated local resampling at fixed coupling.
 
 - For [gap](gap.md), check MC100's dyadic removal of high degrees, phase assumptions, analyticity of the projected norm and the fixed-smear diagonal before using it on any matched construction.
 

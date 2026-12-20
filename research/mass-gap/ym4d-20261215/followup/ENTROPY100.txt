@@ -1,0 +1,3 @@
+Three exact transfer cycles and all opposite-pair factorizations passed.
+Five mixtures passed the overlap and commutator controls through powers 2 to 5.
+Uniform variance comparison without overlap cost failed for n >= 16.

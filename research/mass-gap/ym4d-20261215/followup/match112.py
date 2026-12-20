@@ -104,3 +104,11 @@ for k in range(20):
         assert eC+gamma-3 < 0
         cases+=1
 print('strict exponent controls',cases)
+
+# Two reductions in the action exponents, then the pressure comparison.
+a = Q(3)
+for tilt in (Q(1,3),Q(4,9)):
+    assert a-1+2*tilt == 3-tilt
+    a = 3-tilt
+assert a == Q(23,9) and Q(33,5)-(4+a) == Q(2,45)
+print('two-shell log cost power and margin',4+a,Q(33,5)-(4+a))

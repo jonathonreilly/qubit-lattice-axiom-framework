@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TD112 (9)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal112.md) excludes every prediction of the two-step midpoint from the specified pilot, even knowing all other time rows. The resulting importance read needs exponentially many proposals for bounded second moment. At each prescribed EO111 output the obstruction still holds for a fixed guess. [MP112 §3](../../../../../research/mass-gap/ym4d-20261215/followup/match112.md) uses at most four fixed packets and two successive shell averages. Under D15 the resulting uniform pin cost is $O(m^{59/9}\log^6(2m))$, below the FT112 budget at $C_*,p=2/5$ without SW58 or MW47.
+
+**Next proof step.** For joint-heat keep the two hidden neighbors distinct inside the long bridge. The projected two-step force does not cancel them. Prove the signed long-time comparison in TS112 (6) or find slower physical weight on this same running.
+
 **20 December 2026 UTC.** [CR112 (4)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic112.md) reverses the proposed near-perfect two-row fit. On the moving crossing, the normalized trace mass beyond the first two levels exceeds the FT112 power tolerance. The half-purity estimate can still hold through unequal weights. In [TS112 (3)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor112.md) the actual paired-seam interpolation has variance at least $cV$ throughout, so its signed difference cannot be bounded by discarding the bulk. [RP112 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/period112.md) localizes the common conditional excess on the true Wilson history, with additive and multiplicative errors and exact costs for independent replication.
 
 **Next proof step.** For joint-heat test the signed difference in TS112 (6), or retain the unbalanced cell contributions in CR112 (3). Reject the route through an $O(S^{-4/5})$ two-direction residual. The signed estimate, interacting identification and mass gap remain open.
@@ -642,3 +646,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Audit the two bridge derivatives and conditional entropy cost of TD112, the volume-uniform rank step and the binary label in CR112 (3).
 
 - Recheck the contraction of the projected directions and the order of the limits in CR112 (6), TS112 seam variance over the interior and RP112 reverse sampling under the actual posterior.
+
+- Challenge the common-radius argument under event weighting in MP112 and the conditional density used for the pilot in TD112 (10).

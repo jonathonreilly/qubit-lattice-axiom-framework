@@ -3,3 +3,4 @@ exact noncommuting frames, partial products and signed staples 2500
 grid offset and seam cases 15
 phase variance and disappearing-level controls 5
 strict exponent controls 200
+two-shell log cost power and margin 59/9 2/45

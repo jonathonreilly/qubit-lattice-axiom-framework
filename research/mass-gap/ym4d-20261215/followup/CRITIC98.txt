@@ -1,0 +1,4 @@
+winding 8 integral / half-trace product 1/16384
+Q8 cycle 8 period 6 full and neutral powers 1,2,3 agree
+winding 10 integral / half-trace product 1/262144
+Q8 cycle 10 period 6 full and neutral powers 1,2,3 agree

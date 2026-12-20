@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [MC113 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/match113.md) bounds the information of two separated records on the ordinary periodic law by $4G_{2u}$. At the original crossing $G_B=o(S/\log S)$ alone would give the positive edge $2/C$ and a selected nonstatic diagonal phase with simple vacuum on the bounded smoothed completion. The edge is $(3-\gamma)/C$ under the extra power bound. A volume-first phase is a matched invariant atom under the separate MA63 and pressure hypotheses of §5.
+
+**Next proof step.** For joint-heat test the early upper and the pressure margin without assuming a cutoff splitting. Neither simplicity of the unselected law nor interacting identification follows from the early input alone.
+
 **20 December 2026 UTC.** [SL113 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/slab113.md) uses one spatial row through a tensor product of location spaces. On the original moving periodic crossing, $G_B\le S^{\gamma+o(1)}$ and $\limsup Z_{\lceil m S^a\rceil}<2$ would give the physical edge $(3-\gamma)/C$, simple vacuum and volume-first matching even for all buffered local families of bounded raw second norm if $a+\gamma<7/44$, or $<40/99$ with MP112’s D15 inputs. Bounded families allow $a+\gamma<1$.
 
 **Next proof step.** For joint-heat test both ordinary circles on the same running. The early upper, late exclusion, interacting identification and independent verification remain open.
@@ -401,6 +405,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: MC113 (3)–(8) using the periodic Wilson transfer, (9) on PV109 and MP112 inputs -> joint-heat and matched-edge, phase selection
+
 - argued: SL113 on (1), using FT112 §5, CQ111 and RL111 for the moving matched claim and optionally MP112 §3 -> joint-heat and matched-edge, rare-event coverage
 
 - argued: BA109 on the exact normalized transfer, round 109 (1) given the heat margin and MI107, MC107 and PV109 hypotheses -> joint-heat, zero sector and matched-edge
@@ -666,3 +672,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Audit the growing periodic product with both spectral indices, the two orders of spatial and temporal projection in FA112 §3 and the threshold constants in FL112.
 
 - Recheck the closing trace on the shared row in SL113, the relative product error in (7) and the order of the two grids.
+
+- Challenge the entropy correction on each separated arc, the invariant character on the full cylinder algebra and the criterion for a volume-first atom in MC113.

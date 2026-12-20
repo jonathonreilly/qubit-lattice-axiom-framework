@@ -1,0 +1,4 @@
+16 periodic path tests passed, including exact trace and density identities
+16 arc tests fail if the row entropy correction is omitted
+conditional centering and two-delay motion passed, mixture simplicity fails
+energy exponents passed, with the additional little-o premise at gamma=1

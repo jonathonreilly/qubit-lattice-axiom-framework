@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [PA116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/poly116.md) gives the conditional edge $(3-\rho-2\kappa)/C$ for amplitudes $S^{\kappa+o(1)}$ and bounded raw second norms. [WP116 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/path116.md) sums full conditional bit costs at cap $S^3/T$ over intermediate lags. On the MP112 inputs [CV116 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/convolve116.md) tests the unrestricted positive edge through two independent copies in a single timelike window.
+
+**Next proof step.** For matched-edge rule out the high-amplitude rare directions that pass both scalar transfer tests outside Wilson, or bound the independent convolution in CV116 at the moving scale. For joint-heat keep the shared prefix and signed middle cost of AC116. No physical bound follows from sample multiplicity alone.
+
 **20 December 2026 UTC.** [SC116 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/signed116.md) gives a negative leading susceptibility difference for identical translated elementary squares up to $C s^3\beta^{-4/3}\log^{32}(2\beta)$ inside the bracket at the true ratio $q^B$. A weaker power covers identical fixed one-cycle graphs and the two-copy remainder for fixed graphs. Hidden-sign controls permit both signs without the Wilson local conditional law.
 
 **Next proof step.** For pressure-complement bound the residual in (8) relative to the retained susceptibility as space tends to infinity at fixed coupling, or use (9) with a volume-uniform one-row estimate. The volume error still diverges in that order. The unrestricted pressure and matched physical edge remain open.
@@ -872,3 +876,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Test AC116’s cap acceptance, retained temporal columns, affine Hessian and weighted Neumann limit. Audit WP116’s conditional mixtures, reversal and the distinct two-cap control.
 
 - Check the conditional curl regression, reflected free and pinned projections, top-face exceptional set, radial orthogonality and true thermal normalization in SC116.
+
+- Challenge the endpoint-only restriction in PA116 (2), mixture replacement in WP116 (7), and removal of momentum zero planes and threshold atoms in CV116.

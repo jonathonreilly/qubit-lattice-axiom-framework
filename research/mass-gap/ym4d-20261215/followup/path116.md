@@ -138,3 +138,37 @@ For the same $T$ and the same actual coupling, seek (2)'s strict reverse inequal
 
 
 [Exact checks](path116.py) enumerate three binary circles with the true nonstationary marginal and compare both orders of the conditional affinities. Python 3 output was `WP116 exact path, reversal, conditional affinity and margin checks pass`. Algebra only.
+
+## 6. Whole weighted bit lists at every intermediate lag
+
+A version of (5) works at growing conditional-history caps. Let $b\ge 2$, $n\ge T$, and for densities $p,q$ put
+$$
+ D_b(p,q)= b\big(1-\int p^{1-1/b}q^{1/b}\big).
+$$
+Then
+$$
+ \boxed{\quad\sum_{a=d+1}^{T-1} E D_b(p_a(X_i,X_0),q(X_i))
+       \le 2(e+bT/n)(A_n+2),\qquad 2\le b\le n.\quad}                  \tag{7}
+$$
+At $b=2$ the integrand is precisely the squared Hellinger distance of (5), with a less favorable constant. For $n=S^3$ this gives a loss bound at the much larger conditional cap $b=S^3/T$ **simultaneously** for all lags in the sum. The sum has no extra factor of $T$ at this choice.
+
+Use the reference path $P,Q$ of §2 and let $\ell_{\le i}$ be the prefix log likelihood. For predictions $P_i,Q_i$ of the next row,
+$$
+ \sum_{i=1}^{M-1} E_P e^{-\ell_{\le i}/n} D_n(P_i,Q_i)
+             \le D_n(P,Q)\le A_n+1 .
+$$
+This is the exact telescoping of WT115 (1) for general rows, dropping two nonnegative terms, followed by (3). The function $b(1-e^{-x/b})$ increases with $b$ for every real $x$, so $D_b\le D_n$. For $\ell_{\le i}\le n$ one may thus charge $D_b$ at price $e$. For the other histories,
+$$
+ nP(\ell_{\le i}>n)\le E_P\min(n,(\ell_{\le i})_+)
+ \le E_P\min(n,\ell_+)+E_P(\ell_{\le i}-\ell)_+\le A_n+2.
+$$
+Indeed $E_P e^{\ell_{\le i}-\ell}=1$ by conditioning on the prefix. Use $0\le D_b\le b$ on that event. This proves (7) before mixture replacement, without the outside factor two.
+
+For the replacement at fixed $X_i$, put $t=1/b$, $r=1/(1-t)$, $p=P_i$ with random target, $q=E p$ and $g=E p^{1-t}\le q^{1-t}$. Then
+$$
+ \int g q^t\ge\int g^r=\|g\|_r^r,\qquad
+ \int g Q_i^t\le\|g\|_r\le1.
+$$
+Consequently $E D_b(p,q)\le r E D_b(p,Q_i)$ and $r\le2$ as needed.
+
+The left of (7) still bounds the corresponding sum after applying separate private channels to the target and next row, retaining the actual middle row. Indeed each summand is conditional $D_b$ of their joint against their conditional marginal product, and Hölder gives data processing. Thus on **each** coded pair one may use the whole positive WT115 (1) sum with both real prefixes and conditioning also on $X_i$. The loss at all such intermediate predictions is paid by the early two-row cap. This is not an upper on that early cap, nor an instruction to replace the original weights by those of independently sampled histories.

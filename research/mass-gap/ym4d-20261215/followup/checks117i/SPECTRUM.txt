@@ -1,0 +1,7 @@
+spin pair: 256 rows, 32 gauge-fixed states, 32 even edge sets
+even powers tested 2 4 6 12 26, max log error below 1e-11
+spin pair: G2 and value after merging 0.39600548 0.34935074
+angular: cells and errors 6 0.1806145 0.09060028 0.08419304
+angular: cells and errors 12 0.0881909 0.01952349 0.02422113
+angular: cells and errors 24 0.04413946 0.004980188 0.006157878
+angular: cells and errors 48 0.02157623 0.001195665 0.001476582

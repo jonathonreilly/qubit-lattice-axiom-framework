@@ -1,0 +1,29 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Probe.lean:13:85: error: Tactic `decide` failed to reduce
+  @decide
+    (((List.map key byHistory).mergeSort fun a b => decide (a ≤ b)) =
+      (List.map key bySubgraph).mergeSort fun a b => decide (a ≤ b))
+    (instDecidableEqList ((List.map key byHistory).mergeSort fun a b => decide (a ≤ b))
+      ((List.map key bySubgraph).mergeSort fun a b => decide (a ≤ b)))
+to `true` or `false`.
+
+Reduction got stuck at
+  match (List.map key byHistory).mergeSort fun a b => decide (a ≤ b) with
+  | [] =>
+    match (List.map key bySubgraph).mergeSort fun a b => decide (a ≤ b) with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match (List.map key bySubgraph).mergeSort fun a b => decide (a ≤ b) with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | { decide := true, reflects_decide := hab } =>
+        match as.hasDecEq bs with
+        | { decide := true, reflects_decide := habs } => isTrue ⋯
+        | { decide := false, reflects_decide := nabs } => isFalse ⋯
+      | { decide := false, reflects_decide := nab } => isFalse ⋯
+'S2520.theta' depends on axioms: [propext, sorryAx, Quot.sound]
+'S2520.normalized' does not depend on any axioms
+'S2520.scaling' does not depend on any axioms
+'S2520.allFaces' depends on axioms: [propext]

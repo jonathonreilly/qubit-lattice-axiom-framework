@@ -1,0 +1,4 @@
+Endpoint products at 5 gaps, maximum error < 1e-11: True
+Spatial projection bounds checked at 299584 ranks
+Static rare-phase and majority controls passed
+Rare amplitude, massless and hidden-state controls passed

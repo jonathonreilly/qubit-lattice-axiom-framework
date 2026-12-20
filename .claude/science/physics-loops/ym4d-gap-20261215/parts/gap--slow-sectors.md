@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max110
-lease_until: 2026-12-20T13:13:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max111
+lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [RM111 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match111.md) controls a whole translated layer in trace norm. Given the component and extension inputs, a physical band of rank $o(S^3)$ excludes the indicated matched weight even on some readings without uniformly integrable squares. At $\operatorname{Tr}R^B\le2+O(S^{-\alpha})$ amplitudes $o(S^{3/2})$ suffice at bounded second moment. Only a bounded second moment is needed to detect a second vacuum.
+
+**Next proof step.** For matched-edge test the spatial square tail in RM111 (4) beyond that amplitude, and construct a finite periodic positive-band witness at the same spacing as the heat test. The heat upper, nontrivial total matching and gap remain open.
 
 **20 December 2026 UTC.** [Round 110 handoff and (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sources110-slow.md). With the stated matched inputs and $\operatorname{Tr}R^B\le 2+O(S^{-\alpha})$, nonsimplicity forces the positive edge to be at least $(3+\alpha)/C_*$. The signed alphabet comparison charges both low levels before the information estimate. The one-row product in (6) retains just the shared and unused angles with explicit errors.
 
@@ -473,6 +477,8 @@ lease_until: 2026-12-20T13:13:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Check RM111 (4)–(7) including simultaneous clipping, the weighted two-endpoint factors and the spectral projection before component integration.
 
 - For [gap](gap.md), challenge RU105 on the weighted union over paths before conditioning, the adaptive trial indices and changing corridors. Preserve the pressure and full matching obligations.
 

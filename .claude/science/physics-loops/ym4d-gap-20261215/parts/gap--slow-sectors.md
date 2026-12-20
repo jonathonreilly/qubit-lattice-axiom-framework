@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max118
-lease_until: 2026-12-20T21:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max119
+lease_until: 2026-12-20T22:14:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [NZ119 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/neutral119.md) removes all charged leaders from both physical hypotheses for the uniformly bounded buffered completion. The shifted denominator survives by a rank-one matrix estimate in each character. Mixing of the neutral cylinder then pays for local comparisons, including stationary Gibbs laws at bounded relative entropy. For joint-heat test $\log Z^0_B\le S^{\delta+o(1)}$ and $-m\log r_*\ge c S^{-a}$ with $a+\delta<1$ on the same crossing. Bare winding signs send slow states out of the low band by §6. Keep LT118 for readings bounded only in raw second norm. Neither Wilson bound, interacting identification nor independent verification is available.
 
 **20 December 2026 UTC.** [Round 118 §§1–2](../../../../../research/mass-gap/ym4d-20261215/followup/sources118-slow.md) gives the clipped comparison for fixed-delay reflected Grams. On RC118b and the indicated axial and angular inputs the conditional range is $a+\delta<8/11$ ($39/55$ using RC118). Keep $a<19/44$ for the separate all-event relative comparison. For joint-heat and matched-edge bound the signed forecast at both actual periods, or the period-two table's first singular ratio away from one by $c/(mS^a)$ together with its early normalized log power sum at most $S^{\delta+o(1)}$. The massless gas fails the latter and a slow sign escapes it. Audit RC118b separately. Both physical estimates, interacting identification and independent verification remain open.
 

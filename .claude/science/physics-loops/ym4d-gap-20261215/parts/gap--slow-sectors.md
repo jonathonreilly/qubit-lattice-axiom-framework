@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 107 slow-sector handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources107-slow.md). [SM107x (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/smooth107x.md) gives an operator estimate for deleting all large spatial plaquettes at a shrinking threshold. With the HM107 input, a short Wilson running retains centered norm tending to one at every fixed positive physical duration, even with this restriction. This does not identify a limiting vector.
+
+**Next proof step.** On a proposed nontrivial matched running, control relative matrices under two shifted pairings of three parallel lines. Test prediction across a retained row pair and seek a uniform lower for the Hamiltonian motion of smooth collective directions. Avoid the failed short scan and the small-plaquette-only test. Keep MC107 and MI107 under their own hypotheses.
+
 **20 December 2026 UTC.** [BG107a (8)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/bulk107extra.md) controls shrinking thresholds with arbitrary buffered pins, including all normalized survivors with the displayed cost. [PR107a](../../../../../research/mass-gap/ym4d-20261215/followup/period107extra.md) handles any fixed number of products sharing rotations. [MI107 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/mixtures107.md) identifies extra static weight with the limiting variance of the actual phase means under MA63 and matching.
 
 **Next proof step.** Bound the change of retained relative data off the bad clusters in BG107a (11). Use MI107 §4 to test disappearance of phase dependence on every generating product. A near-zero line can still survive all of the face and product tests.

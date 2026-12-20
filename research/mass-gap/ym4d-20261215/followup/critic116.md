@@ -85,3 +85,55 @@ A symmetric sign of energy $S^{-2}$ at this $T$ has limiting raw deficit $2-\sqr
 Decision. At this period test the two Wilson deficits directly. If the late one requires a much longer period, recheck the size of the tilted comparison errors and the number of same-plane signs before spending this conclusion. A useful reversal would be an actual sector saturating either test at the moving coupling.
 
 Search at main for "tilted" "Wilson" "reflection" "prediction" returned no code match. Open mass-gap PRs included #10134, #10133 and #10114. Compare Marek Biskup, [Reflection Positivity and Phase Transitions, pp. 56–57, Lemma 5.10](https://www.math.ucla.edu/~biskup/PDFs/private/2008-2010/Biskup-LNM08.pdf#page=56), for changing to a diagonal torus on successive pairs in a spin pressure argument. Here the comparison is of bounded finite Wilson products at each cut, charged by (2). No outside estimate is assumed.
+
+## 4. The late test alone gives simplicity even for rare readings
+
+Keep (2) and $\beta_m\le m^{25/4}$ as in [RL111 (1)](refine111.md). The early test in (1) is unnecessary for this section. For all gauge-invariant families supported in fixed physical boxes, with uniformly bounded raw second norms and a fixed positive physical time buffer, the fixed-delay reflected Grams agree on $P$, the stationary cylinder and every stationary volume-first Gibbs law up to $o(1)$. The resulting time vacuum is simple on this entire completion. This part gives no positive edge for arbitrary unbounded families.
+
+First let $h\ge0$ depend on a fixed physical box. Enclose it with a collar in a slightly larger fixed physical box $B$. Take all internal links of $B$ as the variables integrated. Given the exterior, its conditional mean $K_h$ is the same function of the boundary shell for every law just listed. This is the finite Wilson Gibbs equation. On the stationary cylinder the two Perron endpoint factors are unchanged by this integration, as is seen by taking the endpoints outside the box. For any two exterior assignments only $O_B(m^3)$ crossing plaquette factors change in the interior density. Bound their log oscillations by $2\beta_m$ each and charge normalization once more. Thus, for each listed law $\nu$,
+$$
+ 0\le K_h\le e^{C_B\beta_m m^3}E_\nu h
+$$
+uniformly, first for bounded $h$ and then by monotone convergence. By [FT112 §5](fourier112.md), the half-cell variation error for the Gibbs law versus $P$ is $O(\sqrt\theta)$ from $\log Z_s+14\log Z_{s/2}\le15\theta$. The cylinder comparison on this box costs $O(\theta)$ by (2). Compare the same boundary function to obtain for any two listed laws
+$$
+ |E_{\nu'}h-E_\nu h|\le C e^{C_B\beta_m m^3}\sqrt\theta\,E_\nu h
+                 \le e^{-c_B m^{21/2}}E_\nu h .                    \tag{5}
+$$
+Here $37/4<21/2$ and the final bound holds eventually. For a signed or complex product use its absolute value on the right with a fixed constant. Apply (5) to the whole product in one enclosing box, including fixed translates and reflected factors. Cauchy controls products of two bounded-second-norm marks. No uniform tail assumption enters.
+
+For a centered future $F$ with $E_P|F|^2\le1$, now choose $B$ itself in the strict future with a positive buffer to spare. Let $H=K_F$, a gauge-invariant boundary mark. Then $E_P H=0$, $\|H\|_{L^2(P)}\le1$ by Jensen and $\|H\|_\infty\le M=\exp(C_B m^{37/4})$ by the preceding estimate on $|F|$. On the stationary cylinder
+$$
+                            V(F)=V(H).
+$$
+Indeed every past test lies in the exterior used for this conditioning, so all its pairings with $F-H$ vanish. This includes the reflected difference itself, by truncation and raw Cauchy. One can equally condition a reversed mark on the reversed box with a spare buffer at both ends. Raw overlapping products need no such replacement.
+
+Use CR113 (1) on $H$ with the fixed widths enlarged to contain its shell, since $M^2\theta\le S^{-16}$. Thus (3) holds for $V(F)$ with $M^2\theta$ replacing $\theta$ on the right. The squared average in its proof is taken on **$H$**. In particular at every fixed integer $b\ge1$,
+$$
+                 \limsup_m\|R^{bmw} V(F)\|^2\le C_1/b .
+$$
+For a common countable subsequence or free ultralimit as in §3, the positive stationary contraction descends on these families by (5). Retract each original mark by a smaller fixed physical buffer $u>0$. Its raw norm remains bounded, so the high-energy squared weight above $K$ after restoring the buffer is $O(e^{-uK})$. On bounded energies the time multipliers have vanishing rounding error. This proves strong continuity and gives the nonnegative Hamiltonian. Sending $b\to\infty$ after refinement excludes the zero-energy projection of every centered generator. Constants and these generators are total by construction, proving simplicity. The early predictor argument for the positive edge uses a bounded sign encoding with fixed amplitude. The size $M$ above cannot be charged there at the same power.
+
+## 5. Spatial continuity and the diagonal tests on the same limit
+
+Section 4 needed only the time semigroup. For using [MS116](matched116.md) one can also obtain joint translations and the smoothed reflection tests, conditional on the **late** bound (2) at this same crossing and the coupling bound of §4. Here are the details, keeping raw and reflected rounding separate.
+
+First include each tilted torus of §1, with either sign and any coordinate pair, in (5). The same DLR proof works on each fixed physical box, since its enclosing box embeds with a collar and (2) gives the required boundary comparison. Use the rotated stationary cylinder for a different time axis, and $P$ as common reference. Hence every fixed finite collection of local bounded-second-norm words has matching raw pairings, including translates over bounded physical distances and signed coordinate permutations with link inversion. Gauge invariance and the raw second norms are preserved by these operations under $P$. Tilted positivity for strictly supported half words passes by truncation on the tilted law, then by (5) on their products. A reflection $t=\pm x_i+c$ uses the corresponding translated cut at an integral lattice offset tending in physical units to $c$ and the strict support margin. It acts on links by the signed exchange, including reversal of negative orientations. The opposite seam is distant and pointwise fixed. The same raw limiting pairings therefore obey all six swap tests, even though distinct finite comparison tori were used. Axial tests use $P$. This does not identify a special ergodic Gibbs law at a fixed cutoff.
+
+For precision work in the common free ultralimit of all these families, or include the required countably many sequences and finite translates in a common subsequence when treating a countable system. Initially take raw translations by **specified sequences of integer steps**, with no claim of raw rounding independence. Fix $a_m\ge0$ integral with $a_m/m$ bounded and tending to $a\ge0$ along the chosen limit, and let $U,W$ be the equal-step time and spatial raw translations. These commute, are unitary and are exchanged by the raw swap $S_0$ of the two coordinates. Time reflection $J_0$ inverts $U$ and preserves $W$. In the time-reflected completion $U$ acts as $X=e^{-aH}$ by §4, including $X=1$ at $a=0$. Here $H$ denotes the time generator. The spatial shift acts as a unitary $Y$ commuting with this semigroup, by exact stationary spatial invariance. For a future mark $F$ place an additional time shift $D_L$ of $\lceil Lm\rceil$ steps, $L$ larger than all absolute spatial offsets of its support plus one. For even $N$ and $0<r<1$ take the filter of [MA53 (3)–(4)](match53.md) with this padding,
+$$
+        G=D_L\, U^{N/2} W^{-N/2}
+                         (1-rW)^N (1-rU)^{-N}F .
+$$
+Use finite Taylor truncations of the inverse first. For each such test, $G$ and $S_0J_0G$ are strictly in $t>x_i$ because the initial displacement absorbs the possible spatial shifts from $-Na_m/2$ to $Na_m/2$. Apply diagonal Cauchy and then pass to the full series at fixed $N,r$, which converges in raw norm and hence in the future reflected norm. In each diagonal pairing the multiplier and its exchanged multiplier have reciprocal moduli on the two raw unit circles, unchanged under conjugating either frequency or including the unitary padding. As in MA53 (4), this bounds each factor by $\|F\|_{\rm raw}^2$. On the joint spectral measure of the reflected vector this gives
+$$
+ \int e^{-2LE}\left(\frac{\sqrt x\,|1-r y|}{1-rx}\right)^{2N}
+                     d\nu_F(E,y)\le\|F\|_{\rm raw}^2,
+ \qquad x=e^{-a E},\quad |y|=1 .
+$$
+Send $N$ to infinity and then $r\uparrow1$ along a countable sequence. The padding is strictly positive at every finite energy. By density,
+$$
+                         |1-y|\le 2\sinh(aE/2).                    \tag{6}
+$$
+In particular every $o(m)$ spatial displacement is the identity after passage to the reflected limit. For negative displacements use inverse unitaries. This gives rounding independence and the group law for all real spatial displacements. Strong continuity follows by (6) on $E\le K$ and then $K\to\infty$. The generator in each signed spatial direction obeys $|P_i|\le H$ by applying (6) at a sequence of positive shifts tending to zero. Time offsets of either sign are allowed on raw words. In the future quotient the forward evolution is the semigroup, and a backward displacement is used only on a representative with sufficient buffer. For a countable construction first apply this argument to rational displacements and the integer rounding differences, then extend the translations by continuity. A prescribed extra convergent displacement sequence can be included in the same comparison.
+
+Finally smooth each raw word by averaging over translates in $[0,\epsilon]^4$ using lattice points in physical units, taking time shifts forward for future words. The cutoff raw translation modulus of the average is at most $C\|F\|_{L^2(P)}|z|_1/(\epsilon m)$ at integral displacement $z$ by the symmetric difference count. The smoothed raw system, including signed permutations and translations, thus has rounding-independent continuous pairings at all fixed real shifts. Strictly supported half tests retain their margins for sufficiently small smoothing and lattice rounding. To see that its future vectors approximate each buffered original in reflected norm, for each fixed $\epsilon$ choose a maximizing displacement in the averaging cube at each cutoff. Its scaled coordinates have ultralimits in $[0,\epsilon]$. On $E\le K$ use (6) and time continuity, then discard the tail by the buffer and send $\epsilon$ to zero. Apply the same reasoning in every axial orientation. These are the smoothed raw and diagonal reflection inputs of MS116 §2 and the reflected approximation needed there. No estimate on a low-mass sample, geometric Lorentz action on local fields or interacting identification follows from them.

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR116 §§4–5](../../../../../research/mass-gap/ym4d-20261215/followup/critic116.md) gives relative matching and a simple vacuum even for arbitrary bounded raw second norms on the late test and RL111 coupling range. [MS116 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/matched116.md) propagates positive-energy samples down to zero and gives a translation representation by mass shells on the stated inputs, also on the separate MP112 phase limit. The Poincaré action is kinematic. Its geometric action on the local algebra is open.
+
+**Next proof step.** For matched-edge test a Wilson upper on the sampled boxes, including unbounded normalized probes. Arbitrarily light masses still pass the comparison. The strict late estimate and positive edge for the whole second-norm space remain open.
+
 **20 December 2026 UTC.** [SE116 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/external116.md) gives a signed integral on two separating slabs for both raw deficits. With all earlier outputs retained, the initial price through precision $l$ is $O_\eta(Ml^4\beta^{-3+\eta})$ on the patch inputs. The terminal deficit beats each prescribed inverse power at precision of order $\beta+\log m$ and a suitable logarithmic width.
 
 **Next proof step.** For joint-heat keep the negative square and likelihood of the same display. Reduce the terminal precision using the Hessian near typical observed links and test the remaining middle interval. Neither required Wilson bound is proved.
@@ -854,3 +858,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Check the two tilted seams at each cut of CR116, the finite-angle origin and analytic propagation through the central rectangle.
 
 - Test Bayes conditioning, signs of the quadratic correction, untransported annular comparison, actual near-prefix data and the boundary oscillation in SE116.
+
+- Check CR116’s boundary density exponent and spatial rounding. Challenge the conditioned analytic densities, singular mass sets, uncountable multiplicities, discrete symmetries and real structure in MS116.

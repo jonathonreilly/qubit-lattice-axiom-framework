@@ -1,0 +1,4 @@
+corridor 1 heat 21/16 connected ratio 303/221 padded 2113972287/1610620931
+corridor 3 heat 273/256 connected ratio 422331/393347 padded 19117370181/17926825717
+corridor 5 heat 4161/4096 connected ratio 102406371/100665347 padded 15318327124581/15079016909093
+even crossing identity verified, odd control rejected

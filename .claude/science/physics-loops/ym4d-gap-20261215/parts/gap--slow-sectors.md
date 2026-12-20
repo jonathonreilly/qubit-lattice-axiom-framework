@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## State of attack
 
+**20 December 2026 UTC, distant readings and replication.** For all earlier masks [IT102 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor102.md) charges a pair-density matrix of bounded local functions. Its integrated spectral square is at most $C_\beta V$. The quantile condition (2) would suffice. [ET102](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-spectral.md) makes the upper tail stay positive even after both limits when local strengths have an extra global constraint. This is a different spatial law. [TG102 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/theta102.md) requires logarithmic growth of a signed distant-pair integral for positive residual density, even after removing any graph of degree $o(\log B)$ at fixed coupling. Its direct spectral test treats every wait only at $36(1-e^{-4\beta})<1$. The two notes give the distinct primary source readings, exact checks and independent-sampling costs.
+
+**Next proof step.** Test (4) of IT102 for large positive covariance eigenvalues under the true plaquette action. Keep the two posterior samples in TG102 (5) and bound the signed contribution after excluding a neighborhood. The integrated trace bound by itself cannot decide this. No large-coupling physical rate follows.
+
 **20 December 2026 UTC, survival of an ordered field.** [MC102 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/matching102.md) tests one radial difference of angular averages of the raw action spectrum under the MC101 phase and pressure hypotheses. At $m\ge\beta^3$ its positive normalized limsup detects a nontrivial subsequential ordered completion. At each large coupling outside an exceptional set of finite measure only $O_T(\log\beta)$ dyadic intervals can pass any fixed positive return threshold at buffer $T>0$. The result compares scales in one fixed phase at that coupling. It imposes no exceptional-set restriction on the single-scale equivalence. [Reproducible controls](../../../../../research/mass-gap/ym4d-20261215/followup/matching102.md).
 
 **Next proof step.** Bound the difference from below on a specified physical running, retaining the cone condition at the same phase. The count permits an exceptional interval on every such trajectory. Both massive and massless densities can pass the contrast. Test the heat and comparison at the same scales, and separately establish totality.
@@ -107,6 +111,8 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: IT102 and TG102 given SD101, ES100 and the listed comparison inputs, ET102 on EC102's augmented comparison law -> connected-seams
+
 - argued: MC102 given the stated MA63, MC100 and MC101 inputs -> face-match
 
 - argued: WS102 given SD101 and ES100, ED102 on the EC102 nonlocal control -> connected-seams
@@ -199,6 +205,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Verify both retained flags in IT102 (4), covariance tails at fixed threshold before the volume limits in ET102, and the sign and price of removing neighboring pairs in TG102.
 
 - Challenge the offset of the block multiplier, comparison near the coordinate hyperplanes, and loss of hidden vectors in MC102.
 

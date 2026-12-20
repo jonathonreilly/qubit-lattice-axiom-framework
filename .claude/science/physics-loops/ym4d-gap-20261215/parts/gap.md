@@ -3,6 +3,12 @@ lease_until: 2026-12-20T20:01:29Z
 
 ## State of attack
 
+**20 December 2026 UTC, round 114i handoff.** [Results, dependencies, finite checks and failed routes](../../../../../research/mass-gap/ym4d-20261215/followup/sources114i.md) 97185f0a6. [Selection](../prior/round114i.md). One writer, OpenAI Codex, working arguments only. The full buffered short limit has zero edge. The physical gap, the actual crossing, the interacting construction with simple vacuum and all 13 obligations remain open.
+
+After the spectrum checkpoint, [DA114i (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/arrays114i.md) gives a common exterior estimate for dense arrays. At $n\le\beta^{1/4-\epsilon}$, $0<\epsilon<1/4$, the $n^{-2}$ centered four-cube action smears give Gaussian contact covariance $(9/2)\int f g$ without a susceptibility premise. [AT114i (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/action114i.md) gives conditional total variation for fixed lists and vanishing reflected signal even for arbitrary normalized bins in bounded action regions. This does not exclude squared norm escaping to infinity in action coordinates. Numeric preflight subsequently passed, both finite controls ran and the lock is free.
+
+**Next test.** For the physical upper, keep the two separated spatial cubes and both single-cube subtractions. The plateau in DA114i (2) cannot be summed to infinite volume. Test the signed displacement sum on the modified row law before estimating absolute errors. On the separate rare-tail route try a local exponential tilt for an escaping bin of a nonnegative action profile, comparing the normalized tilted and ordinary conditional laws before any absolute bound. Neither fixed-probability convergence nor the small-set estimate on the excluded scaling settles CR60 at the last crossing.
+
 **20 December 2026 UTC, round 114i spectrum checkpoint.** [HW114i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/window114i.md) enlarges the full raw second-norm result to $\sqrt\beta/(m^4\log^2(2m))\to\infty$. [RR114i](../../../../../research/mass-gap/ym4d-20261215/followup/rare114i.md) controls every rare event at fixed positive separation here. [SP114i](../../../../../research/mass-gap/ym4d-20261215/followup/spectrum114i.md) gives the entire buffered singlet time space, simple vacuum and zero edge. [CX114i](../../../../../research/mass-gap/ym4d-20261215/followup/crossing114i.md) places the supremum above $7/8$ for MA57 geometry. All 13 obligations remain open. Check the free rotation, the shifted Gram and nested tree bounds. Next test the transmission of rare signals through a stack of surfaces. Two initial numeric preflights refused for load, before launch.
 
 **20 December 2026 UTC, round 114i selection.** [Test, pins and failure criteria](../prior/round114i.md). Attack rare-return using the action conditioned on the actual joint event. First test a surface extension with zero cost on flat pins, then compare the surviving amplitudes to IR111i without any imposed supremum. Keep the longer-period upper and the construction open.
@@ -347,6 +353,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AT114i given DA114i and LR114i -> rare-return and matched-edge, conditional total variation and compact action bins
+- argued: DA114i given RR114i, HW114i and PC114i -> matched-edge, dense arrays and an action contact limit on the stationary law
 
 - argued: HW114i given MP114i, LR114i and PC114i §§3–5 -> rare-return and matched-edge, enlarged adverse window
 - argued: MP114i given CU52 and LR114i (2) -> HW114i, shifted kernels on successive sheets
@@ -786,6 +795,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check DA114i (1)–(10) at 0e72f12f7 for matched-edge. Test the order of the radius and cutoff limits, orthogonality of the shell differences, the sum of conditional nonlinear errors for unbounded readings and the cube normalization. Check AT114i (1)–(6) at f3cb9785f for rare-return, including all Fourier directions with one common good event and the exceptional factor against unbounded readings. Finite controls d705fc652 and a8e7f46a8.
 
 - Check SG114i (1)–(3) at 0b5064793 for LR114i. Challenge patch overlaps, the path multiplicities, the upper peeling with fixed inner surface and integration of the free rotation. Check LR114i (1)–(7) at 86a5664b4 for rare-return, including the conditioned action price on disjoint bands and the order of swapping.
 - Check PC114i (1)–(8) at 44fb6e626 and RR114i (1)–(5) at 1c3c5fe11 for rare-return. Test the conditioning measure, folding at corners, normalization on the common set, two Gaussian comparisons, whitening the cycle lists and the very small probability switch.

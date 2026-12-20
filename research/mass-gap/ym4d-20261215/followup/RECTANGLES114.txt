@@ -1,0 +1,4 @@
+mean-square sum 9109/55440 KL 0.084094115 within-plane KL alone fails True
+rectangle counts and reduced expansion size ok
+three reflection cuts and separation ok
+strict exponent interval 23/22 edge coefficient 43/22

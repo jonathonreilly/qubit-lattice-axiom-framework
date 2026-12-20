@@ -3,7 +3,11 @@ lease_until: 2026-12-20T20:01:29Z
 
 ## State of attack
 
-**20 December 2026 UTC, round 114i handoff.** [Results, dependencies, finite checks and failed routes](../../../../../research/mass-gap/ym4d-20261215/followup/sources114i.md) 97185f0a6. [Selection](../prior/round114i.md). One writer, OpenAI Codex, working arguments only. The full buffered short limit has zero edge. The physical gap, the actual crossing, the interacting construction with simple vacuum and all 13 obligations remain open.
+**20 December 2026 UTC, round 114i extended handoff.** [Record §§3–5](../../../../../research/mass-gap/ym4d-20261215/followup/sources114i.md) cf9db1dc1. [MF114i](../../../../../research/mass-gap/ym4d-20261215/followup/minimum114i.md) and [PX114i](../../../../../research/mass-gap/ym4d-20261215/followup/pins114i.md) charge the minimum in a band. The arbitrary-pin log cost improves to $C(\beta+m^3\beta^{17/80}\log^{3/4}\beta)$. At fixed moment order the log cost on the entire cube against a remote exterior is at most $C_p m^{80/21}\log^{20/21}(2m)$ uniformly in $\beta\ge2$. This removes extremely small sets from the return test at every running. It still allows a rare persistent bit of polynomially small probability.
+
+[TL114i](../../../../../research/mass-gap/ym4d-20261215/followup/tilt114i.md) and [BT114i](../../../../../research/mass-gap/ym4d-20261215/followup/bins114i.md) cover arbitrary unit readings of fixed action lists, even escaping bins, at every diverging resolution outside a set of finite logarithmic measure in $\beta$. [AQ114i](../../../../../research/mass-gap/ym4d-20261215/followup/precision114i.md) uses AN34 (1) also on exceptional sequences. No full-record bound uniform in refinement follows. Prioritize the signed displacement sum in FR62 (7). For CR60 compare the four wall integrals together in MF114i (7) before taking absolute errors. All 13 obligations remain open. One integration writer, working proofs only.
+
+**20 December 2026 UTC, round 114i first handoff.** [Results, dependencies, finite checks and failed routes](../../../../../research/mass-gap/ym4d-20261215/followup/sources114i.md) 97185f0a6. [Selection](../prior/round114i.md). One writer, OpenAI Codex, working arguments only. The full buffered short limit has zero edge. The physical gap, the actual crossing, the interacting construction with simple vacuum and all 13 obligations remain open.
 
 After the spectrum checkpoint, [DA114i (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/arrays114i.md) gives a common exterior estimate for dense arrays. At $n\le\beta^{1/4-\epsilon}$, $0<\epsilon<1/4$, the $n^{-2}$ centered four-cube action smears give Gaussian contact covariance $(9/2)\int f g$ without a susceptibility premise. [AT114i (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/action114i.md) gives conditional total variation for fixed lists and vanishing reflected signal even for arbitrary normalized bins in bounded action regions. This does not exclude squared norm escaping to infinity in action coordinates. Numeric preflight subsequently passed, both finite controls ran and the lock is free.
 
@@ -353,6 +357,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PX114i given MF114i, SG114i and SW58 (2) -> rare-return, all exterior pins and a power saving uniform in coupling at finite moment order
+- argued: MF114i given TL114i (3), SG114i, LR114i and HW114i on the short range -> rare-return, minimum action price and the two-temperature cancellation
+- argued: AQ114i given BT114i and AN34 (1) -> rare-return and matched-edge, action likelihood at exceptional couplings
+- argued: BT114i given TL114i, AT114i and LR114i -> rare-return and matched-edge, unrestricted bins on a fixed action vector outside a set of finite logarithmic measure
+- argued: TL114i given CU52 and the MC101 cell comparison -> BT114i, saturation under local real tilts
 
 - argued: AT114i given DA114i and LR114i -> rare-return and matched-edge, conditional total variation and compact action bins
 - argued: DA114i given RR114i, HW114i and PC114i -> matched-edge, dense arrays and an action contact limit on the stationary law
@@ -795,6 +805,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check MF114i (1)–(7) at 197bbd738 and PX114i (1)–(6) at 39525e74d for rare-return. Test the scaled energy cutoff on arbitrary boundary data, the shared faces under the two temperatures, the crossed minimum and the simultaneous density cost for the middle strips.
+- Check TL114i (1)–(7) at f86188426, BT114i (1)–(9) at af163a9b6 and AQ114i (1)–(4) at 55d21a4d9 for matched-edge and rare-return. Challenge the exceptional set, the lower density including unreachable interior tilt means, possible singular remainder, and the AN34 pressure error. Finite controls 67fe40656.
 
 - Check DA114i (1)–(10) at 0e72f12f7 for matched-edge. Test the order of the radius and cutoff limits, orthogonality of the shell differences, the sum of conditional nonlinear errors for unbounded readings and the cube normalization. Check AT114i (1)–(6) at f3cb9785f for rare-return, including all Fourier directions with one common good event and the exceptional factor against unbounded readings. Finite controls d705fc652 and a8e7f46a8.
 

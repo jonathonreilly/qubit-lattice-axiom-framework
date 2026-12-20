@@ -109,3 +109,66 @@ Indeed MP29.5 bounds the squared projected norm of the differenced vector at eac
 By §1 the stride-$w$ tangential measure of the original reflected vector on the volume-first phase is bounded by $CB\,dp/\max_j|p_j|$. Use Cauchy on the parity pieces and time contraction for the extra buffer. Weak limits preserve this domination, which is integrable for $k\ge3$. By the cone and the buffer these limits give the translated spectral measure at displacement $W$. Hence the union of the coordinate subtori $p_j=0$, the zero set of the product multiplier, has mass zero. Energy projections commute with those translations and preserve the same null sets. This removes the differences on each centered vector and proves (6) by density. This step needs neither rotations nor boosts. It uses a stronger heat premise than [GA30.5](activation30.md). A free massless Bose field fails even the latter by the growing cube of modes there. The static two-direction example in §3 defeats extrapolation of the face argument alone to $k=2$.
 
 **Decision.** Test the opposite-face costs of the proposed unbounded generators and their products, and the mixed stationary-to-phase Gram comparison. A matched low-energy direction with diverging face cost could evade this result. The logarithmic heat test for these unbounded readings remains open. [Exact finite diagnostics](faces97b.py) and [output](FACES97B.txt) check Fourier, parity, shell and smear identities, with wrong-sign and wrong-time controls. They do not test the imported Wilson limits or supply the hypotheses of (6).
+
+## 6. A single separated distribution test on each face
+
+Use the same selected phases and inverse spacing $m$ as in (1), with a margin of at least $um$ lattice steps from the support to every tested face for some fixed $u>0$. Orient coordinates separately at each face, taking its inward normal as the positive time direction. Write $z=(n,y)$ in that frame and $\theta$ for the reflection at the face. For each centered whole reading, including each required product, test
+$$
+  D_m(\phi)=m^{-4}\sum_{z\in\mathbb Z^4}\phi(z/m)
+                 \langle\theta F_m,\tau_z F_m\rangle_{\rm raw}.
+$$
+For any sufficiently small prescribed neighborhood of zero there is a fixed real smooth $\phi$ supported there such that $\sup_m D_m(\phi)<\infty$ suffices for the corresponding face bound. All pairs in the sum are physically separated across that face. Thus distributional convergence there suffices. The test concerns the pairing with the **reflected** copy.
+
+Take $0<v<u$ small, $\phi(t,x)=a(t)g(x)$, where $a\ge0$ is smooth of integral one supported inside $(-v/2,-v/4)$. Use the [SM97a (2)](smear97a.md) tangential autocorrelation $g$ of arbitrarily small support with $\widehat g(P)\ge c e^{-\epsilon|P|_1}$ and $12\epsilon<v/8$. Let $\nu_m$ be the joint reflected measure of $[F_m]$ at this face, with physical energy $E=-m\log R$ and principal physical momenta $P=m p$. Then
+$$
+ D_m(\phi)=\int
+ \left(m^{-1}\sum_n a(n/m)e^{-nE/m}\right)
+ \left(\sum_{\ell\in\mathbb Z^3}\widehat g(2\pi m\ell-P)\right)d\nu_m(E,P)
+ \ \ge\ c'\int e^{v E/8} d\nu_m(E,P)
+$$
+for all sufficiently fine cutoffs. Indeed each negative shift still leaves positive margin. Move the common reading toward the plane first and use only forward transfer powers from there to get the multiplier, as in SM97a (5). The original buffer removes the null space of $R$. Fourier periodization gives the spatial sum with every term nonnegative, so retain $\ell=0$. The cone gives $|P|_1\le12E$ and the positive Riemann sum supplies at least $\tfrac12 e^{vE/4}$ in time. This proves the bound with **one** test, without squaring a sampled smear or testing the coincident raw covariance. It controls even the high-energy tail at the face itself.
+
+For a sufficient nontriviality test on the lower time face also use $\phi_+(t,x)=a(-t)g(x)$. If $\liminf_m D_m(\phi_+)>0$ for one such centered family, then its reflected mass stays positive. Indeed the forward multiplier is bounded above uniformly by the absolute Riemann sums. The preceding exponential moment keeps a positive fraction in a fixed bounded energy interval. Moving the reconstruction plane back a bounded physical distance preserves a positive lower bound. No such lower bound on an intended physical calibration is supplied here. The argument uses the cone on each selected phase and does not transfer it to a finite stationary box.
+
+## 7. Time-ordered distributional matching already supplies a dense family
+
+Here is a conditional consequence of (1) on a class of point-field reconstructions. No locally integrable Schwinger kernels are assumed. Use the same selected phases. Take gauge-invariant point-field approximants with supports shrinking in physical units around their base points, closed under signed coordinate permutations and reflection, with translation-covariant smearing. Require finite raw second moments at each fixed cutoff for the finitely smeared words used here, allowing these moments to grow without bound. Assume the corresponding symmetries of the laws and actual convergence of the lattice Schwinger distributions on **strictly time-ordered** configurations for every finite list, including the transformed and conjugate fields. This means convergence against smooth compactly supported tests inside that open set, with the actual normalizations of the fields. For instance the lattice sums use $m^{-4}$ per point with any further field renormalization included in the point readings. Assume the reflected completion of strictly future, time-ordered smeared words and the constant is the intended total space. These hypotheses and nontriviality remain to be established for a proposed Wilson field system.
+
+Under these assumptions (1) gives a simple vacuum on that whole space. It suffices to use products of separate tests $a_i(t_i)b_i(x_i)$ in ordered compact time intervals with strictly positive gaps and smooth compactly supported factors. A partition into small rectangular boxes, followed by smooth tensor approximation within each box, gives such products for general compact tests on the open ordered set. For example expand a smooth test supported inside a rectangle in a periodic Fourier series on a larger interior rectangle, multiplying by product cutoffs equal to one on the support. Smooth convergence follows by repeated integration by parts. The assumed reflected Gram distributions then give norm convergence.
+
+### Spatial smoothness after fixing the time smears
+
+For any ordered list with fixed $a_i$, the limiting distribution in the spatial variables is smooth. To see this put
+$$
+ S(p)=S\!\left(\prod_i a_i(t_i)b_i(x_i)e^{ip_i\cdot x_i}\right),
+ \qquad P_j=\sum_{i\ge j}p_i ,
+$$
+where $S$ on the right is the limiting Schwinger distribution. Cut just before $j$, in the open time gap, and reflect and conjugate the earlier portion to make the left vector $L$. The right portion makes a vector $G$. Allow the empty left vector (the vacuum). Reserve a fixed positive time buffer $\alpha$ on the right by writing $G=e^{-\alpha H}G^0$. All reflected norms here use strictly time-separated configurations, including for $G^0$. The reflected inner product across the cut gives $S(p)$.
+
+These operations are valid directly on the limiting Gram system. Translating a test by a rounded lattice displacement amounts to translating its smooth test by a displacement tending to the prescribed one. Distributional convergence gives uniform bounds by a fixed finite number of test seminorms on each compact set, by uniform boundedness on the Fréchet space of tests with that support. Thus the rounded shifts have the asserted limits, also for reflected products. The cutoff bound
+$$
+ \|P_{\mathrm{space},l}^{\,d}e^{-\alpha H}v\|
+       \le \sup_{E\ge0}(4E)^d e^{-\alpha E}\,\|v\|
+$$
+in physical units follows from the MA53 cone using principal momenta (allow half the buffer for rounding). The same bound with a harmless reduction of $\alpha$ holds in the limit. For example apply it at cutoff to $d$th spatial forward differences divided by the physical step to power $d$, using $|e^{ihp}-1|\le|hp|$. First pass at fixed step by Gram convergence, then use Fatou in the continuous spatial spectral measure as the step tends to zero. The positive buffer also suppresses the high-energy tail and gives the strongly continuous translations on these words. No spatial differentiability of unsmeared fields was used.
+
+For a small spatial vector $u$ define $G_u^0$ by changing each suffix bump to $b_i(\cdot+u)$ while keeping its exponential unchanged. With $U(u)$ translating supports by $+u$,
+$$
+                \langle L,U(u)e^{-\alpha H}G_u^0\rangle
+                       =e^{-iP_j\cdot u} S(p).
+$$
+Norm derivatives of $G_u^0$ exist by smooth test differentiation and continuity of its reflected Gram distribution. Each derivative falls only on the fixed bumps. Hence $\|L\|$ and $\|\partial_{u_l}^d G_u^0\|$ are bounded by $C_d(1+\max_i|p_i|)^N$ with $N$ independent of $d$. Indeed the norm squared uses one fixed finite-order distribution on a common compact support, so at most its order many derivatives can fall on the exponential factors. Differentiate the identity $d$ times in one coordinate, using the buffered estimate for the derivatives on $U$. Thus
+$$
+           |P_{j,l}|^d |S(p)|\le C_d(1+\max_i|p_i|)^{2N}.
+$$
+Take common $N$ over the finitely many cuts. Since $p_i=P_i-P_{i+1}$ with final empty sum zero, one coordinate of one suffix sum has magnitude at least $\max_i |p_i|/(2\sqrt3)$. This proves rapid Fourier decay of every product localization. Fourier inversion proves the asserted smoothness.
+
+### Removing spatial coincidences inside each word
+
+For a fixed time-smeared future word remove small neighborhoods of $x_{i,l}=x_{j,l}$ for every distinct pair in the word and each chosen spatial coordinate, using smooth cutoffs in $[0,1]$. The resulting vectors converge in norm as the neighborhoods shrink. Indeed the reflected Gram of the difference uses twice the word, still with strictly ordered time intervals. Its spatial kernel after time smearing is smooth by the preceding proof, so dominated convergence on the compact support applies. Subdivide what remains and use the same product approximation. This gives a dense set of words whose factors have pairwise disjoint projected intervals in every chosen axis.
+
+For each such word take a cube with positive margins and a spare lower time buffer. The reflected pair at any tested face becomes a strictly time-ordered product after a signed coordinate permutation, including the transformed point fields. The shrinking supports and positive gaps keep the ordering for all fine cutoffs. Consequently each of the finitely many face norms is bounded by the assumed convergence. Center using the convergent means and apply (1) on this dense set. The kernel consists of constants. This argument would fail for bare convergence of individual separated-time values without distributional control, or for a matching prescription omitting rotated words. It does not establish the input field limits, a positive edge, or equivalence with the raw-bounded MA63 space.
+
+One may instead require finite raw first moments at every cutoff for these strictly separated words and their transforms. At fixed coupling, cutoff and finite support, the DLR density on any two disjoint supports is bounded above and below by positive constants relative to product Haar. Indeed condition on the exterior and compare the finitely many touching plaquette terms to their extrema, then integrate out the exterior. This applies to one support as well. Thus bounded truncations of a first-integrable word converge in each of the indicated separated reflected norms by the product upper bound, since the Haar first norm of the truncation error tends to zero. The same holds for finitely many translated pairings at positive separation. Center before taking the limit. Pass (1) first at fixed cutoff by reflected norm convergence, using bounded spectral projections. For the ordered smears the same truncation argument defines their buffered reflected vectors. All constants in this paragraph may depend on the cutoff. This paragraph does not extend an assertion about raw contact terms.
+
+[Additional checks](additional97b.py) and [output](ADDITIONAL97B.txt) test the suffix phase and elementary frequency bound on a finite list. The distributional argument itself, especially the all-list convergence hypothesis, still needs independent scrutiny.

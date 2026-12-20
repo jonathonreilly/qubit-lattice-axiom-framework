@@ -1,0 +1,3 @@
+Suffix modulation and suffix bound checked in 3087 cases. Omitted phase fails.
+Two-cell limit 1/3 and coarsening exact. Removing the sign asymmetry gives zero.
+One-row twist fails the temporal face test.

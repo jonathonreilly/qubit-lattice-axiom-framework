@@ -87,7 +87,7 @@ $$
  NW=\sum_{j=2}^N\frac{j}{N} q(1-q)
         \left(\frac1{1+q}+\frac1{2-q}\right)\longrightarrow\frac32.
 $$
-To impose strict positivity and a simple top add $\epsilon|1\rangle\langle1|$ for the constant unit function and renormalize at the actual norm. At each fixed $N,B$ take $\epsilon$ small enough to preserve both values to within $1/N$. Continuity follows from finite cell summation, with vanishing prefix probabilities costing at most their mass. All displayed densities are at most two. Thus $G_B\le C'NW$ for an absolute $C'$ fails for this larger class. Wilson locality is absent.
+To impose strict positivity and a simple top add $\epsilon|1\rangle\langle1|$ for the constant unit function and renormalize at the actual norm. At each fixed $N,B$ take $\epsilon$ small enough to preserve both values to within $1/N$. Continuity follows from finite cell summation, with vanishing prefix probabilities costing at most their mass. All conditional one-link densities in this example are at most two. Thus $G_B\le C'NW$ for an absolute $C'$ fails for this larger class. Wilson locality is absent.
 
 ## Source audit of the transfer
 
@@ -120,3 +120,53 @@ $$
 by conditional Jensen twice, integrating the full display including $Y$. Draw an independent positive integer $D$ with $\Pr(D\ge j)=j^{-1/2}$, for example $\lfloor U^{-2}\rfloor$ for uniform $0<U<1$. Stop at the earlier of acceptance and $D$. Return zero if no acceptance and otherwise $\sqrt\tau\,SS'$. Conditioning first on the full proposed attempt sequence gives mean $E SS'$ and second moment $E\sqrt\tau$. Also $E\min(D,\tau)\le2E\sqrt\tau$. This changes neither the retained old data nor the sought mean. It avoids paying the large mean duration of rare attempts by increasing their successful weights. Without that multiplier the answer changes. A fixed deterministic stop after $k$ attempts with output zero on failure has absolute bias at most $C_0/\sqrt{k}$. Use the original race on the three exceptional links. No uniform bound on the work of generating each pinned history follows.
 
 [Replay](parity97b.py) and [output](PARITY97B.txt). The probability identities and finite tree checks use exact arithmetic. Logarithms and finite scalar grids are numerical diagnostics, without certified error bounds. To advance (5), bound the two posterior laws after retaining the entire previous forest and every earlier cycle. A coupling-independent number of conditional draws does not bound their mean signal.
+
+## A Wilson lower on the three exceptional links
+
+Continue with the order in (5), placing all three axis wraps before any other wrap.
+
+Given [H17.3](heat17.md) and [TT61 (9)](tensor61.md), if $\beta\to\infty$ and $s^3 B=o(\log\beta)$ then
+$$
+ \liminf W_a\ge1/6.
+$$
+Indeed $G_B\ge(3/2)\log\beta+\log\log\beta-O(s^3B)$. The regular term in (5) is $O(s^3)$ while the last term is at most $9 W_a\log\beta+O(1)$. Hence one cannot simply remove the three exceptions from (5).
+
+In fact each of their three individual costs is at least $1/3-o(1)$ in the same joint range. To see this, base all three periods at the origin on row zero. For axis $j$ multiply every $j$ wrap throughout spacetime by the center element $-1$. Every face is preserved and all earlier pins in $A$ are unchanged, as the three axis wraps precede all other wraps. The trace sign of the based $j$ period, obtainable from the tree and the current link, is thus a fair bit under $p$. Ties have zero Haar probability.
+
+Under $u$ predict that sign by the corresponding period on $Y$. Put $V=s^3B$, $\delta=\beta^{-1/4}$ and use the four-dimensional tree of TT61 §5 rooted at this same base. Its three spatial periods are the same based holonomies up to conjugation. The event $|\operatorname{Re}H_j|\le\delta$ has Haar mass at most $C\delta$ on the designated holonomy. Throughout this event $|\operatorname{Im}H_j|\ge1/2$ for large $\beta$. In the upper integral $I(t)$ of TT61 retain the three pair factors involving $H_j$ only. For each of the other three independent Haar quaternions its two imaginary coordinates perpendicular to $\operatorname{Im}H_j$ are uniform on the unit disk by spherical projection. The transverse Gaussian integral costs at most $C/t$. The restricted upper integral is thus at most $C\delta t^{-3}$, $t=c\beta/V$. The ordinary partition upper in that proof with this restriction, divided by its unrestricted lower, gives
+$$
+ \Pr(|\operatorname{Re}H_j|\le\delta)
+ \le \frac{e^{CV}\beta^{-3(3V-3)/2}\delta (V/\beta)^3}
+          {e^{-CV}\beta^{-9V/2+3/2}\log\beta}
+ \le e^{C'V}\delta V^3/\log\beta=o(1).
+$$
+
+Transport the opposite period back along a time segment. The chord difference is bounded by the sum of the chords on the $sB/2$ strip faces, by telescoping the rectangle and using unitary conjugation. H17.3 makes its expectation $O(s B/\sqrt\beta)$. Outside the small-trace event, a sign mistake requires chord difference at least $\delta$. Its probability there is $O(sB/(\delta\sqrt\beta))=o(1)$.
+
+At each display coarsen to whether the predicted sign is correct. Cauchy on each cell only decreases $\int m z^2$. The two resulting laws are $(1-e,e)$ and $(1/2,1/2)$ where $E e=o(1)$. The bounded continuous two-cell cost tends in mean to $1/3$, since at $e=0$ it is $\tfrac12[(1/2)^2/(3/2)+(1/2)^2/(1/2)]$. The restriction $V=o(\log\beta)$ need not hold at the desired physical calibration.
+
+**Falsification.** A test should keep the original axis trace, all earlier links and the conditional sign under each of the two branches. A previous wrap in the same direction breaks the symmetry argument. Two copies of the fair branch have zero discrimination. The scalar check is exact by substitution above. No independent numerical Wilson test.
+
+### The conditional cost actually tends to one
+
+In this same regime $V=s^3 B=o(\log\beta)$ let $r_j=|\operatorname{Im}H_j|$, $\Delta=\beta^{-3/8}$. Under $u$ predict $r_j$ to within $\Delta$ from the corresponding opposite holonomy. The strip argument above gives mean failure probability $O(sB/(\Delta\sqrt\beta))=o(1)$. Under $p$ the mean success probability of this predictor goes to zero. Here is why the latter statement is uniform over the earlier data.
+
+The $p$ experiment keeps $A$ and draws $Y$ from its conditional law given $A$, independently of the current link. Thus it suffices to bound the probability on the true circle that $r_j$ lies in an interval of length $4\Delta$ selected as a function of $A$ alone. Indeed one can cover every radius-$\Delta$ window by a member of a finite such list and use a conditional maximizing choice, with ties settled by the list order. Keep the tree links as independent reference variables in the gauge change in [TT61 §5](tensor61.md). The time-zero nonwrapping links there are determined by the tree and the earlier triangular nonwrapping plaquette variables. The previous axis wraps use their own holonomies and the tree. Thus after fixing these variables the interval may depend on the other holonomies but **not** on $H_j$. It is essential here that the time-zero tree is the restriction of the four-dimensional tree, with time the last coordinate.
+
+In the commutator integral of the same proof write $\tau=c\beta/V$, $\rho=\tau^{-1/4}$. Its restricted upper bound, uniformly in the earlier variables, is
+$$
+                    C\tau^{-3}(\Delta/\rho+\sqrt\Delta).          \tag{6}
+$$
+For maximum imaginary radius below $\rho$, use the four small three-balls, taking a radial interval of width $4\Delta$ for $j$. This gives $C\rho^{12}\Delta/\rho$. For a maximum in a dyadic shell $[a,2a]$ below $1/2$, choose a largest index $k$. Dropping all but the three penalties paired with $k$ and replacing its radius by $a$ in them, the bound without an interval is $C a^3(C/(\tau a))^3$. Indeed at radius $r\le 2a$ the normalized angular integral for another vector is at most
+$C\min(1,(\tau a^2 r^2)^{-1})$
+by integrating $e^{-\tau a^2 r^2(1-z^2)}$ over a uniform cosine $z$. The radial density is at most $C r^2$ in this region after enforcing the upper cutoff $1/2$. If $j\ne k$, condition on all the other holonomies first. The integral over the allowed $j$ interval is bounded by $C\Delta/(\tau a^2)$, gaining $\Delta/a$. If $j=k$, hold its direction fixed and integrate its radius last, gaining the same factor from the interval. Sum over shells starting at $\rho$.
+
+For maximum at least $1/2$ use that lower bound in the three penalties. The radial density of each remaining vector is at most $C r^2/\sqrt{1-r^2}$. The angular estimate now gives $C/\tau$ for each unrestricted one and $C\sqrt\Delta/\tau$ for the one in a selected interval. If $j=k$, integrate its radius last, costing $C\sqrt\Delta$ by the same radial singularity. This proves (6). The argument works for the restricted integral at fixed other triangular coordinates before their Gaussian integrals.
+
+Divide the resulting partition bound by the unrestricted lower as above. The probability under $p$, averaged over displays, is at most
+$$
+       C e^{CV} V^3(\Delta/\rho+\sqrt\Delta)/\log\beta=o(1).
+$$
+Coarsening to the two cells of success and failure gives conditional probabilities tending in mean to one under $u$ and zero under $p$. The two-cell discrimination therefore tends to one, the largest possible value. This establishes the assertion for each axis separately.
+
+**Checks and decision.** [Additional replay](additional97b.py) and [output](ADDITIONAL97B.txt) test the center change, coarsening and the binary formula. The uniform small-window estimate is analytic. Keep all three terms at arbitrary calibration. This lower applies to small spacetime volumes relative to $\log\beta$ and gives no adverse verdict on their physical-period cost.

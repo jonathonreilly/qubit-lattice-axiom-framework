@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [AC116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/affine116.md) prices the initial interval with just two layers, reads all intervening temporal columns at zero initial cost and reduces the terminal precision to order $b+\sqrt{\beta b}+\beta b^2/u^2$ at $b=\log m$ with wider strips. [WP116 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/path116.md) bounds one repeated three-row cut using $2+A_T(d)$ even when the uncapped midpoint test has no admissible window.
+
+**Next proof step.** For joint-heat estimate AC116 (2) on the same observed field with its negative square retained. Alternatively test a balanced boundary lower or the WA115 response against $T/(2+A_T)$. Keep the separate $S^3$ cap for the early physical exponent. All physical uppers and interacting identification remain open.
+
 **20 December 2026 UTC.** [CR116 §§4–5](../../../../../research/mass-gap/ym4d-20261215/followup/critic116.md) gives relative matching and a simple vacuum even for arbitrary bounded raw second norms on the late test and RL111 coupling range. [MS116 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/matched116.md) propagates positive-energy samples down to zero and gives a translation representation by mass shells on the stated inputs, also on the separate MP112 phase limit. The Poincaré action is kinematic. Its geometric action on the local algebra is open.
 
 **Next proof step.** For matched-edge test a Wilson upper on the sampled boxes, including unbounded normalized probes. Arbitrarily light masses still pass the comparison. The strict late estimate and positive edge for the whole second-norm space remain open.
@@ -860,3 +864,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Test Bayes conditioning, signs of the quadratic correction, untransported annular comparison, actual near-prefix data and the boundary oscillation in SE116.
 
 - Check CR116’s boundary density exponent and spatial rounding. Challenge the conditioned analytic densities, singular mass sets, uncountable multiplicities, discrete symmetries and real structure in MS116.
+
+- Test AC116’s cap acceptance, retained temporal columns, affine Hessian and weighted Neumann limit. Audit WP116’s conditional mixtures, reversal and the distinct two-cap control.

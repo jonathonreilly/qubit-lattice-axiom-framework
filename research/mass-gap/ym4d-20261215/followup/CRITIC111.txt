@@ -1,0 +1,8 @@
+exact ordered spectra: 3003
+s/b=8   (s/b)^2 (P-1/3)=0.08815427   r2^s=0.34360892
+s/b=64   (s/b)^2 (P-1/3)=0.07564174   r2^s=0.36498652
+s/b=512   (s/b)^2 (P-1/3)=0.07426735   r2^s=0.36751989
+s/b=4096   (s/b)^2 (P-1/3)=0.07409819   r2^s=0.36783453
+cell=2   unequal-side secants=3   marked sheet Z(2L,3L)=42219504362469485445120
+cell=3   unequal-side secants=3   marked sheet Z(2L,3L)=282194517562613973969888490539226398208688841031680
+Exact finite controls passed. No Wilson asymptotic tested.

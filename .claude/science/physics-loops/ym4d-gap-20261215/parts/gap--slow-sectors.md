@@ -3,6 +3,10 @@ lease_until: 2026-12-20T14:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR111 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic111.md) extends the two-phase splitting estimate to a vanishing tail beyond the first two levels at $\lfloor s/100\rfloor$. For $b=o(s)$, purity above $1/3$ by $\eta$ with $\sqrt\eta\gg b/s$ suffices. A three-state spectrum reaches the excluded boundary scale.
+
+**Next proof step.** For vacuum test the third mode and the pressure defect at that same side. For joint-heat seek a direct upper on the tail in (5) when the purity approaches one half. Two levels alone do not prove simplicity or a gap.
+
 **20 December 2026 UTC.** [RM111 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match111.md) controls a whole translated layer in trace norm. Given the component and extension inputs, a physical band of rank $o(S^3)$ excludes the indicated matched weight even on some readings without uniformly integrable squares. At $\operatorname{Tr}R^B\le2+O(S^{-\alpha})$ amplitudes $o(S^{3/2})$ suffice at bounded second moment. Only a bounded second moment is needed to detect a second vacuum.
 
 **Next proof step.** For matched-edge test the spatial square tail in RM111 (4) beyond that amplitude, and construct a finite periodic positive-band witness at the same spacing as the heat test. The heat upper, nontrivial total matching and gap remain open.
@@ -477,6 +481,8 @@ lease_until: 2026-12-20T14:15:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Reconstruct the variable isolation scale, translation signs and marked secant of CR111 using the original cube integrals.
 
 - Check RM111 (4)–(7) including simultaneous clipping, the weighted two-endpoint factors and the spectral projection before component integration.
 

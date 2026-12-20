@@ -1,0 +1,7 @@
+Half-copy patterns reaching a constant 5456
+Mean strip multiplicity divided by longest vertex side, maximum 1/2
+Cutoff coefficient neighbors 2000
+Stationary, intersection and union signed sums 4313 2248 4807
+Moving only, stationary only, both 88 424 529
+Projected motion groups 189 synthetic direct and inverted sums 2742 2742
+Finite bookkeeping controls only

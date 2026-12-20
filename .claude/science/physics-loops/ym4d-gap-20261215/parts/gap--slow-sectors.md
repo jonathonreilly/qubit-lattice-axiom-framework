@@ -3,6 +3,10 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [Round 114 handoff and (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources114-slow.md) follows OM114 and TR114 at 2c9c71a3f. Both early strips of the two-prefix information table cost $O_A(V^{-A})$ at suitable segment length, with their observations retained. The single-circle test controls the slowest surviving bounded signal if both estimates hold.
+
+**Next proof step.** For joint-heat attack the remaining short-loop terms with the shared exterior and the balanced area of one repeated three-row reading. For matched-edge keep SA114 and the MC114 boundary test at the separate crossing. Neither physical upper, interacting identification nor independent verification is established.
+
 **20 December 2026 UTC.** [OM114 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/midpoint114.md) and [TR114 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/transfer114.md) use one ordinary circumference $T\sim s/L$ for both the early information $I$ and a static area lower. A common prediction halfway along the return arc costs at most $16I/T$ in conditional information. The predictor comparisons precede the final spectral estimate, avoiding multiplication of variation errors by a growing exponential.
 
 **Next proof step.** For joint-heat seek $L(1+I)\log S=o(S)$ and the area lower of OM114 (4) at one admissible window. Either a missing common exterior or an extra soft mode defeats simpler tests. The estimates and interacting identification remain open.
@@ -465,6 +469,8 @@ lease_until: 2026-12-20T17:19:00Z
 
 ## Obligations
 
+- argued: Round 114 §2 on RP114 and TC114 -> joint-heat, both early strips of the ordinary two-prefix table
+
 - argued: OM114 and TR114 given TC114, WH114 and the late strip recovery -> matched-edge, one comparison circumference
 
 - argued: TC114 on the positive transfer and RP114 code -> joint-heat, ordinary row information test and two-period cost
@@ -792,3 +798,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Challenge the convexity and intervening gaps in TC114 (7), the adaptive observation cost and the use of both likelihoods in (9).
 
 - Audit OM114’s lag-two conditional angle and TR114’s common-part prediction argument, especially where direction is changed and the ground outer term is retained.
+
+- Audit the two-strip removal on the one-circle test at 2c9c71a3f and the distinction between selected and unselected limits.

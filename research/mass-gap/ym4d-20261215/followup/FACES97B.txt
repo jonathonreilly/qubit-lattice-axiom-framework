@@ -1,0 +1,9 @@
+Fourier series, difference, cone and contact cancellation exact
+Rejected extra transfer step, wrong sign, deleted aliases and mixed positivity
+Eight parity pieces recover half the opposite-face sum on each axis
+Rejected one-face substitution
+Separate time and transverse multipliers exact, sphere series exact through degree 12
+Rejected Fourier for Laplace and omitted exp(v) in the pair
+k = 2 exact shell ratio = 1
+k = 3 exact shell ratio = 1/2
+k = 4 exact shell ratio = 1/4

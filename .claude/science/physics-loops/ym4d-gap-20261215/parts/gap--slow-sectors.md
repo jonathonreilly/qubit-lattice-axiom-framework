@@ -3,6 +3,10 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, overlapping redraws.** [PS105 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/period105.md) keeps one smoothed indicator on its original side throughout order $j/\ell$ successive redraws of a strip of length $\ell$, with relative failure $O(\phi)$. Every raw link changes in eight steps. [TC105 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor105.md) uses a common rotation on the two spheres to give three-step conditional cross ratio at most $16e^{3\beta}$, with exponent sharp for unrestricted linear fields. It covers whole columns with no loss in their number. The notes include the two distinct source readings and finite replays.
+
+**Next proof step for [gap](gap.md).** In PS105 (7) prove $\delta_8\gtrsim\ell/j$ for the actual common strip. Its present bound still pays the whole volume. A redundant bit can survive coordinate coverage even in a gapped comparison. Test a row-only update with individual conditional erasures, dispensing with entire temporal columns.
+
 **20 December 2026 UTC, round 105.** [WR105 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105.md) applies TL104's two trials to a variable endpoint. On the stated Wilson inputs, $M=V\max(\beta^{-1/33},(\beta^{1/3}/s)^8)^{3/20}$, the relative return of **any** reflected private event of probability $p$ across $k$ steps is at most $\max(e^{-kV/\beta},p e^{CM})$. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/wilson105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WILSON105.txt). Independent verification open.
 
 **Next proof step for [gap](gap.md).** Localize the entropy price on the actual spatial support and attack the full range $p\gtrsim e^{-CM}$ with whole regions of the row redrawn. Both a gapped bit and one losing its physical gap pass at $p=e^{-\sqrt M}$. The allowed probability range still contains hidden slow states.
@@ -193,6 +197,8 @@ lease_until: 2026-12-20T08:18:00Z
 
 ## Obligations
 
+- argued: PS105 using the exact positive OF104 split and TC105 using PS105 -> matched-edge, whole-region changes
+
 - argued: WR105 given TW97b, TL104 and TP104 on the specified joint window -> matched-edge, rare displays
 
 - argued: VT103 given the Wilson character expansion -> joint-heat, uniform small-beta leading edge
@@ -305,6 +311,8 @@ lease_until: 2026-12-20T08:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), challenge the backward maximum in PS105 (2), both flag likelihoods, the shared sign and midpoint conditioning in TC105 (3), and the removal of pins at infinite time.
 
 - For [gap](gap.md), challenge WR105 on the chain without an eigenfunction, summed moments in the two transports and the variable endpoint in both orders. Reconcile with the principal part and its separate pressure work.
 

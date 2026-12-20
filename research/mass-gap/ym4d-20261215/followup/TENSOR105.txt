@@ -1,0 +1,12 @@
+rotation cases 1024 largest score cost 3
+zero-field three-step log cross ratio coefficient 3
+beta 1.0 three-step loss/3 0.035223504, one-step loss 0.23840584
+beta 4.0 three-step loss/3 0.00041286951, one-step loss 0.00067070026
+beta 8.0 three-step loss/3 1.0240338e-06, one-step loss 2.2507032e-07
+beta 20.0 three-step loss/3 1.5596038e-14, one-step loss 8.4967085e-18
+rare mass 1/100 relative temporal escape 99/200 duplicate redraw loss 0
+rare mass 1/100 relative temporal escape 99/1000 duplicate redraw loss 0
+rare mass 1/1000000 relative temporal escape 999999/2000000 duplicate redraw loss 0
+rare mass 1/1000000 relative temporal escape 999999/1000000000 duplicate redraw loss 0
+rare mass 1/1000000000000 relative temporal escape 999999999999/2000000000000 duplicate redraw loss 0
+rare mass 1/1000000000000 relative temporal escape 999999999999/1000000000000000000 duplicate redraw loss 0

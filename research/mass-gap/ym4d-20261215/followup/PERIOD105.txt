@@ -1,0 +1,8 @@
+wall maxima 16 4 [2, 2, 2, 3]
+wall maxima 19 4 [2, 2, 2, 3]
+wall maxima 29 5 [2, 2, 2, 3]
+p, (phi, conditional last loss, max squared / sum d) 1/4 (0.7161950669172529, 0.5717641003462745, 1.5865339672130616)
+p, (phi, conditional last loss, max squared / sum d) 1/1000000000 (1.6999986383006814e-06, 7.999997192000563e-07, 1.999999700000055)
+steps, fixed and vanishing energy controls 32 0.3620552892563166 0.9692184356283222
+steps, fixed and vanishing energy controls 256 0.36715975489153624 0.9961013397836818
+steps, fixed and vanishing energy controls 2048 0.3677896085775182 0.9995118378817102

@@ -3,6 +3,8 @@ lease_until: 2026-12-20T21:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [NR118 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/net118.md) bounds the $n=2$ weighted absolute cross term and joint square by $O_B(\sqrt D)$ on the full TM117 clock. On every octave the log moment for $p$ projected directions at tilt $\lambda h$ integrates against $dh/h$ to at most $C p\lambda^2$ even with all other observations retained. The rare-bit test rules out charging that tilt solely by the untilted covariance. For joint-heat estimate the **net** integral on periods $2d,T$ at equal arcs and respective caps $S^{\delta+o(1)},2$. The absolute bounds alone still allow the massless control. The strict Wilson estimates and independent verification remain open.
+
 **20 December 2026 UTC.** [RC118 (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/rare118.md) lowers the log cost against a remote exterior to $O_p(m^{16/5}\log^{6/5}(2m))$ at every fixed moment order $p>1$ with its separation and short-scale hypotheses. With this input [AP118](../../../../../research/mass-gap/ym4d-20261215/followup/packing118.md) reaches $\delta<73/110$ at the same conditional edge $(3-\delta)/C$. The gain uses actual integration on a pinned slice, including the gauge Jacobian. Challenge the boundary extension and annulus comparison. For matched-edge prioritize the two heat bounds over more clipping alone, since a persistent event of mass $e^{-m}$ still fits this bound. The heat bounds and independent verification remain open.
 
 **20 December 2026 UTC.** [CR118 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic118.md) gives a compact, gapped comparison with genuine observable separating boundaries, relative matching and vanishing normalized returns of every rare event. Its one-delay weak likelihood tail nevertheless diverges. Stop using smallness of the whole tail as a necessary diagnostic. On the weaker two capped tests seek nonconcentration of the upper spectral projections of the actual shell kernel on rare sets. In parallel pursue AP118 (1), which bypasses this test. No Wilson heat upper or independent verification.
@@ -534,6 +536,8 @@ lease_until: 2026-12-20T21:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: NR118 on BD117, FM117, MC113 and the stated strip inputs -> joint-heat, simultaneous tilt with the common display
 
 - argued: RC118 on the local gauge, exchange and pressure arguments and the short-scale premises indicated there -> rare-return and AP118 through the improved likelihood exponent
 

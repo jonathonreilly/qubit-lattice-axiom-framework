@@ -3,6 +3,10 @@ lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [WT115 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted115.md) replaces the logarithmic estimate on capped histories by an exact positive sum. On one circle a fixed late margin and a strict subcubic early power suffice in the shorter range of §2 with the stated matching inputs. A collapsing sign defeats the non-strict margin and massless oscillators fail the early power.
+
+**Next proof step.** For joint-heat estimate the remaining signed prediction changes in (1) before squaring. Test the fixed margin at half period with mesh loss included. Neither required upper, interacting continuum identification nor independent review is established.
+
 **20 December 2026 UTC.** [DC115 (1a),(16),(18)](../../../../../research/mass-gap/ym4d-20261215/followup/cubes115.md) gives a rate $c/L$ at separation at least $C L$ for two restricted temporal graphs with all spatial interactions, on the PW111i inputs. After both single-cube subtractions the remote sum retains a signed susceptibility difference. The nonlinear remainder uses a scalar overlap of two independent rows.
 
 **Next proof step.** For pressure-complement first test the sign of $\chi(A_B)-\chi(A_{2B})$ for identical cubes and bound the two-copy overlap susceptibility in the spatial limit at fixed coupling. Neither the plateau nor the unrestricted pressure upper is removed.
@@ -830,3 +834,5 @@ lease_until: 2026-12-20T18:20:00Z
 - Audit the fiber map, the log-radius metric, the capped Fisher comparison of WA115, and both pressure weights and the translated box in SR115.
 
 - Audit DC115 at the twisted determinant, the cancellation for short winding tuples and the two conditional charts before using (18).
+
+- Audit WT115’s conditional posterior affinity, order of reveal, fractional powers under independent batches and the two transverse variants.

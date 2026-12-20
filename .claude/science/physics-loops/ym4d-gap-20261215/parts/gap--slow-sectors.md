@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [BG107a (8)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/bulk107extra.md) controls shrinking thresholds with arbitrary buffered pins, including all normalized survivors with the displayed cost. [PR107a](../../../../../research/mass-gap/ym4d-20261215/followup/period107extra.md) handles any fixed number of products sharing rotations. [MI107 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/mixtures107.md) identifies extra static weight with the limiting variance of the actual phase means under MA63 and matching.
+
+**Next proof step.** Bound the change of retained relative data off the bad clusters in BG107a (11). Use MI107 §4 to test disappearance of phase dependence on every generating product. A near-zero line can still survive all of the face and product tests.
+
 **20 December 2026 UTC.** [CA107x (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/columns107x.md) bounds restarted and nonreversible updates on all row tests. A Gaussian chain attains the noise and restart scales. A different massive chain with matching limiting heat at every fixed positive time still defeats increasing collective blocks in the stated range.
 
 **Next proof step.** Test the probability of reconstructing a balanced signal from two bracketing rows for the actual Wilson law. For bounded-range moves retain the order-$j$ comparison only with sufficiently small damping or enough new histories. In parallel test the independent [Hamiltonian update](../../../../../research/mass-gap/ym4d-20261215/followup/flow107.md) on all slow directions.

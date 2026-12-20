@@ -1,0 +1,3 @@
+disjoint shell witness covers 2187
+orthogonal telescopes 40
+phase decomposition, clipping controls passed

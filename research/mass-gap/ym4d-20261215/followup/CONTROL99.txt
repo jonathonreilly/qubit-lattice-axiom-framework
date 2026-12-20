@@ -1,0 +1,5 @@
+mixed cell operator ratio 0.994640556
+period 4 path ratio 1.000000000000 fraction with changes 0.87356508
+period 6 path ratio 1.000000000000 fraction with changes 0.96821286
+period 8 path ratio 1.000000000000 fraction with changes 0.99200795
+peak bytes 31244288

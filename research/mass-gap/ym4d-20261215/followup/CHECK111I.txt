@@ -1,0 +1,6 @@
+Open cube coexact spectra 2..6 and rooted vs cycle integration 2..4 passed
+Square projected ratio 0.016133230, unprojected 0.127016654
+Character errors, beta=64 through 16384 by factors of four 0.01794543 0.004421911 0.001101517 0.0002751326 6.876777e-05
+Noncommuting elimination, inverse bound and Haar-twisted ring passed
+Block shavings, walks and wrap passed, T*rho >= 3.509766 at p=2 vs log(27) 3.295837
+Finite algebra and quadrature only. Peak RSS below 1.5 GB.

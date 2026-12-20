@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max114
-lease_until: 2026-12-20T17:19:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max115
+lease_until: 2026-12-20T18:20:00Z
 
 ## State of attack
+
+**20 December 2026 UTC.** [CR115 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic115.md) removes the $dI/T=o(1)$ hypothesis of TR114. The reverse second moment costs at most $Z_T$, exactly at half a circle. A growing alphabet separates the assumptions. The area and $I=o(S)$ tests still need estimates on the actual Wilson measure.
+
+**Next proof step.** For joint-heat test this bound with the SA114 rectangles on the original coupling, transferring all fixed filtered comparisons before the final spectral estimate. Retain a separate test of the entire zero sector.
 
 **20 December 2026 UTC.** [Round 114 handoff and (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources114-slow.md) follows OM114 and TR114 at 2c9c71a3f. Both early strips of the two-prefix information table cost $O_A(V^{-A})$ at suitable segment length, with their observations retained. The single-circle test controls the slowest surviving bounded signal if both estimates hold.
 
@@ -800,3 +804,5 @@ lease_until: 2026-12-20T17:19:00Z
 - Audit OM114’s lag-two conditional angle and TR114’s common-part prediction argument, especially where direction is changed and the ground outer term is retained.
 
 - Audit the two-strip removal on the one-circle test at 2c9c71a3f and the distinction between selected and unselected limits.
+
+- Audit the conditional half-path Jensen step and the two changes of predictors in CR115, including equality for the middle symbol of the finite control.

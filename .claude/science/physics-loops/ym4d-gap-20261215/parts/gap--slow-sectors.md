@@ -3,6 +3,10 @@ lease_until: 2026-12-20T11:19:30Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [RH108a (1)](../../../../../research/mass-gap/ym4d-20261215/followup/growing108.md) extends the prediction estimate to a growing spatial cube at stretched exponential cost. The entire interior forest is withheld. [SP108a](../../../../../research/mass-gap/ym4d-20261215/followup/pairs108plus.md) exhibits a $1-O(\beta^{-2})$ cosine of full records at admissible Wilson pins outside the coherent regime.
+
+**Next proof step.** Compare multiple holes while retaining their common temporal law. A slow collective direction can survive deleting every individual cube. Charge any growth in the number of exceptional cubes before passing to spectral bands.
+
 **20 December 2026 UTC.** [SP108](../../../../../research/mass-gap/ym4d-20261215/followup/pairs108.md) tests the two shifted pairings of three lines. With coherent exterior staples and both neighboring rows fixed, relative matrices alone lose a constant fraction. Keeping the third link reduces the guaranteed loss to order $1/\beta$, sharp on identity pins. The physical example in §5 can have almost coincident row predictions and still lose a fixed fraction in one step.
 
 **Next proof step.** Test the term shared through both neighboring rows and the unselected exterior. Do not infer unconditional tensorization from (1). Bound the low-order collective part left by the weighted test (4).

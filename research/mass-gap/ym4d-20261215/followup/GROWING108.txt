@@ -1,0 +1,8 @@
+alpha 1/2 loss exponent 10493/10496 tail exponent 31/32
+alpha 1/3 loss exponent 7807/7808 tail exponent 47/48
+alpha 1/16 loss exponent 219135/219136 tail exponent 255/256
+alpha 1/1000 loss exponent 853375999/853376000 tail exponent 15999/16000
+side 2 vertical faces 24 strip max 2
+side 3 vertical faces 72 strip max 3
+side 9 vertical faces 1620 strip max 9
+side 21 vertical faces 19404 strip max 21

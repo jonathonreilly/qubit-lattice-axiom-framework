@@ -1,0 +1,7 @@
+torus triples, including coincidences 10657
+growth 0 worst power -4
+growth 2 worst power -1
+growth 5/2 worst power -1/4
+growth 8/3 worst power 0
+growth 3 worst power 1/2
+list-size square cancels far cost

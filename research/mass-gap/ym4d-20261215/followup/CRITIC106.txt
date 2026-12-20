@@ -1,0 +1,7 @@
+cube n b walls interior 8 2 768 768
+cube n b walls interior 9 3 729 1458
+cube n b walls interior 8 4 384 1152
+cube n b walls interior 15 5 2025 8100
+ordered pairs and distinct labels 65536 54400
+orthogonal signs, scan loss, physical image 4 0 0
+rate margins verified

@@ -1,7 +1,11 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max105
-lease_until: 2026-12-20T08:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max106
+lease_until: 2026-12-20T09:13:00Z
 
 ## State of attack
+
+**20 December 2026 UTC, round 106 correction to the proposed test.** [CF106 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic106.md) gives infinitely many exactly fixed neutral signals for the fixed-cap [RU105](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.md) scan when $2\beta>10^6$. Even with arbitrary exogenous budgets the specified RE105 split admits balanced signals with vanishing scan loss and arbitrarily small physical one-step return on the stated window. The obstruction concerns the proposed all-functions infimum, leaving the earlier relative survival estimates intact. [Finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/critic106.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/CRITIC106.txt).
+
+**Next proof step.** Retire that scan infimum for these schedules. Charge the physical loss first as in CF106 (6). Test the actual normalized transfer directly on signals that change under insertion of a common rotation across a thick transverse section, with all spatial plaquettes retained. Test the untouched neutral component separately. Keep the signed pressure route in parallel.
 
 **20 December 2026 UTC, round 105 handoff.** [Results, limitations and decisions](../../../../../research/mass-gap/ym4d-20261215/followup/sources105-slow.md). [RU105 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.md) bounds the chance of any connected untouched set of logarithmic size during stationary spatial redraws, conditional on an arbitrarily rare persistent success. The estimate holds on all growing sides. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/wrap105.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WRAP105.txt).
 

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## State of attack
 
+**20 December 2026 UTC, survival of an ordered field.** [MC102 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/matching102.md) tests one radial difference of angular averages of the raw action spectrum under the MC101 phase and pressure hypotheses. At $m\ge\beta^3$ its positive normalized limsup detects a nontrivial subsequential ordered completion. At each large coupling outside an exceptional set of finite measure only $O_T(\log\beta)$ dyadic intervals can pass any fixed positive return threshold at buffer $T>0$. The result compares scales in one fixed phase at that coupling. It imposes no exceptional-set restriction on the single-scale equivalence. [Reproducible controls](../../../../../research/mass-gap/ym4d-20261215/followup/matching102.md).
+
+**Next proof step.** Bound the difference from below on a specified physical running, retaining the cone condition at the same phase. The count permits an exceptional interval on every such trajectory. Both massive and massless densities can pass the contrast. Test the heat and comparison at the same scales, and separately establish totality.
+
 **20 December 2026 UTC, pricing earlier omissions.** [WS102 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wilson102.md) bounds the derivative with the existing random mask by the full-seam error plus the covariance of two conditional predictions as missing readings are restored. The latter estimate propagates through every fixed $p<1$ when $18\tanh\beta<1$. Unweighted second moments integrated in precision hold at every coupling, but [ED102 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/criticism102-extra.md) forces the loss-weighted integral to grow at least linearly with the period on every fixed interval straddling the threshold of the nonlocal comparison. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/wilson102.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/WILSON102.txt).
 
 **Next proof step.** For the true Wilson law at general fixed coupling test the logarithm of the exponential moment in WS102 (6), averaged over the existing mask and starting precision. Seek a bound of smaller order than the logarithm of the inverse full-seam error. Passing this fixed-coupling density test would still permit a hidden slow line.
@@ -103,6 +107,8 @@ lease_until: 2026-12-20T05:12:55Z
 
 ## Obligations
 
+- argued: MC102 given the stated MA63, MC100 and MC101 inputs -> face-match
+
 - argued: WS102 given SD101 and ES100, ED102 on the EC102 nonlocal control -> connected-seams
 
 - argued: EC102 given ES100 and NL99 as indicated on the specified comparison law -> connected-seams
@@ -193,6 +199,8 @@ lease_until: 2026-12-20T05:12:55Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge the offset of the block multiplier, comparison near the coordinate hyperplanes, and loss of hidden vectors in MC102.
 
 - Check the two-seam gauge choice, the moment-weighted loss in WS102, and full-rate decoding for each fixed interval in ED102.
 

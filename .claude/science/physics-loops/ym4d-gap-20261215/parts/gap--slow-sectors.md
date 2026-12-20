@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [PR107 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/period107x.md) gives a one-step norm bound for Haar-centered pair readings with the same rotation used twice and all relative matrices retained. The two-copy Fisher estimate divides by the common relative density. For actual conditional centering the sufficient length increases when the whole relative record is retained.
+
+**Next proof step.** Test what the relative matrices themselves predict after a second spatial placement changes their underlying links. The result controls incremental information supplied by two products and can miss a bit in the retained record. Test all centered directions and conditional sampling costs.
+
 **20 December 2026 UTC.** [BG107 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/bulk107.md) removes the additive small-action boundary cost in CHM58 by using eight overlapping face gauges. On its stated inputs every absolute infinite-lattice minimizer is flat. Buffered simultaneous defects on the Wilson path have exponentially small conditional probability even for arbitrary fixed end rows. These are local estimates. They do not identify the vacuum.
 
 **Next proof step.** Use BG107 (7) for defects chosen by the two endpoints. Separate the probability cost of adapting paths to the interior, then compare ordinary fluctuations on the smooth part without assuming a favorable gauge. The slow independent sign in §4 still passes every face test.

@@ -1,0 +1,5 @@
+64 shared-link changes of variables pass
+independent input and simultaneous output projections pass
+replica score and middle matrix pass, squared norm 9.27380556e-07
+adjacent-weight leakage checks pass
+tiny support and normalized wait controls pass

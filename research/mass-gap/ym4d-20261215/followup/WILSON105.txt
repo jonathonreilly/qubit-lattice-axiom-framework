@@ -1,0 +1,4 @@
+Joint billing: 8 subsets, 5 thresholds, fourth-moment sum 75/64
+Endpoint test: biased stationary row 12/19 7/19 Rayleigh 19/25
+Lag checks: 1488 pairs; omitted term and shared coin fail
+Both bit rates fail at volume rarity and pass at sqrt(M) rarity

@@ -1,0 +1,10 @@
+Z2 2x2x4, beta=0.40 root=0.99606104 D=0.99708398 reverse E2=13.62149520 max residual=5.6e-16
+Z2 2x2x8, beta=0.40 root=0.99999308 D=0.99999480 reverse E2=13.72647981 max residual=6.7e-16
+Z2 2x2x4, beta=0.80 root=0.57503996 D=0.57970803 reverse E2=4.56661121 max residual=4.4e-16
+Z2 2x2x8, beta=0.80 root=0.73413730 D=0.73828616 reverse E2=7.41746411 max residual=5.6e-16
+Z2 2x2x4, beta=1.30 root=0.50101889 D=0.50107569 reverse E2=3.45766784 max residual=6.7e-16
+Z2 2x2x8, beta=1.30 root=0.50406519 D=0.50412212 reverse E2=3.49965699 max residual=5.6e-16
+q=0.08 f=0.40 E[M^3 C^2] q^2/b=7.01979214
+q=0.42 f=0.42 E[M^3 C^2] q^2/b=108.54402108
+q=0.35 f=0.99 E[M^3 C^2] q^2/b=12.90198830
+Paired diagonal, truncation and exponential-Poisson formulas, max residual=2.2e-15

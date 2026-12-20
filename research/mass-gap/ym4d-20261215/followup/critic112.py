@@ -30,6 +30,8 @@ def bound_tests(transfer, channel, labels):
     # Binary or trivial partition. The conditional reference within a
     # label never incorporates the value of the opposite row.
     total_information = 0.
+    posterior = joint / p[None,:]
+    distances = []
     overlap = []
     kl_lower = []
     for value in np.unique(labels):
@@ -45,12 +47,21 @@ def bound_tests(transfer, channel, labels):
         conditional = mass*np.sum((np.sqrt(r) @ np.sqrt(x))**2)
         assert abs(direct-conditional) <= TOL
         total_information += mass*information
+        distances.append(np.sum(posterior*np.log(posterior/z[:,None]), axis=0))
         overlap.append(direct)
         kl_lower.append(mass*np.exp(-information))
     assert np.all(np.array(overlap) >= np.array(kl_lower) - TOL)
     thermal = np.sum(np.square(overlap))
     assert pur + TOL >= thermal
     assert thermal + TOL >= np.exp(-2*total_information)/len(overlap)
+    nearest = np.min(distances, axis=0) @ p
+    assert nearest <= total_information + TOL
+    overlap2 = (np.sqrt(posterior).T @ np.sqrt(posterior))**2
+    score = max(np.maximum(a, b) @ p for a in overlap2 for b in overlap2)
+    assert score + TOL >= np.exp(-2*total_information)
+    assert pur + TOL >= score**2/2
+    capture = np.linalg.eigvalsh(h @ h)[-2:].sum()
+    assert max(score, sum(overlap), np.exp(-total_information)) <= capture + TOL
     return count, pur, total_information, thermal
 
 
@@ -65,7 +76,7 @@ def main():
                 count, *_ = bound_tests(k, channel, mask)
                 cases += 1
                 projections += count
-    print("Positive examples", cases, "rank comparisons", projections)
+    print("Positive examples", cases, "rank comparisons", projections, "including two-row fits")
     for n in (8, 16, 32, 64):
         for size in (1, 2, 4, 8):
             h = np.eye(n)/np.sqrt(n)
@@ -73,6 +84,11 @@ def main():
             r = np.sqrt(h**2 @ y)
             assert abs(np.linalg.norm(r, 2)**2 - size/n) < TOL
     print("Sharp uniform blocks", 16)
+    from fractions import Fraction
+    for target, alpha in ((16, Fraction(4,5)), (13, Fraction(1,8))):
+        exponent = Fraction(4*target,17)-3
+        assert 0 < exponent < alpha
+        print("Rank-two reversal", exponent, "<", alpha)
     for n in (8, 32, 128):
         a = 1/n
         b = np.vstack((np.eye(n), np.full(n, a/np.sqrt(n))))

@@ -1,6 +1,6 @@
 # CR112. How many directions remain after a thermal measurement
 
-20 December 2026 UTC. Same-family exploratory calculation on [EO111 §§1,4–5](euclid111.md), [PA66 §3](pair66.md) and [HD66 (1)](drop66.md) at 416677b8f. No independent verification or empirical input. The estimates concern the price of replacing a whole row on average. They do not give the physical purity estimate.
+20 December 2026 UTC. Same-family exploratory calculation on [EO111 §§1,4–5](euclid111.md), [PA66 §3](pair66.md) and [HD66 (1)](drop66.md) at 416677b8f. No independent verification or empirical input. The short-period obstruction concerns the price of replacing a whole row on average. At the physical period, §6 **rules out** the near-perfect binary fit of §§4–5. The full purity estimate remains open.
 
 ## 1. An averaged obstruction with a selected subspace
 
@@ -67,7 +67,7 @@ Amedeo Roberto Esposito, Michael Gastpar and Ibrahim Issa, [Sibson α-Mutual Inf
 
 All statements concern finite normalized transfers or the displayed controls. The long-period Wilson estimate at the selected crossing, physical matching and continuum Yang–Mills identification remain open.
 
-## 4. A sufficient thermal test with one common binary label
+## 4. What one common binary label would imply
 
 Set $2h=B$ at the actual crossing. Read one or two cells $i=A(U)$ of a measurable partition of **one** row, under the ordinary $B$ circle. Write $p_i=P(A=i)>0$, $q_i=p_{U\mid i}$, $I_i=I(U;Z\mid A=i)$ in nats, and
 $$
@@ -83,8 +83,57 @@ $$
 $$
 In fact the vector $\sqrt{q_i}$ has norm one and these vectors are orthogonal by disjoint supports. Direct integration of the square-root joint density gives $\|H\sqrt{q_i}\|^2=c_i$. Taking just those diagonal entries of $H^2$ gives the first inequality. For two probability densities $a,b$, Jensen applied under $a$ to $\sqrt{b/a}$ gives $A(a,b)^2\ge e^{-D(a\Vert b)}$. Apply this to the actual conditional law against $q_i$, then use convexity of the exponential under $Z\mid i$. The last step follows from Cauchy and the same convexity under the cell probabilities. The same information bound holds with a random binary observation of $U$ conditionally independent of $Z$ given $U$. Enlarge that one row by a fresh uniform variable used to draw the label. This is an isometric lift on the input side of $H$, preserving its singular values. Use $H^*H$ for the lifted Gram. The extra uniform variable adds no information about $Z$ after disclosing $U$ and the label.
 
-Consequently, at $B/m\sim C_*\log S$, a common binary label with $I(U;Z\mid A)=O(S^{-4/5})=O(m^{-44/5})$ suffices for [RL111 (2)](refine111.md). At $C L=13/4$ in [FT112 §5](fourier112.md) the analogous allowance is $O(S^{-1/8})=O(m^{-11/8})$. One can also use $\sum_i c_i\ge1-O(S^{-2p})$ with the appropriate exponent. Without any label it suffices to bound the full information by $(\log 2)/2+O(S^{-2p})$. No such late Wilson bound follows from (1)–(2). For each fixed label, a chain rule can expand the conditional information by revealing the links of $U$ successively, retaining the label and the whole preceding list at every stage. Choosing a new hidden label independently in each summand would not prove (3).
+The following proposed uses will be tested in §6. At $B/m\sim C_*\log S$, a common binary label with $I(U;Z\mid A)=O(S^{-4/5})=O(m^{-44/5})$ suffices for [RL111 (2)](refine111.md). At $C L=13/4$ in [FT112 §5](fourier112.md) the analogous allowance is $O(S^{-1/8})=O(m^{-11/8})$. One can also use $\sum_i c_i\ge1-O(S^{-2p})$ with the appropriate exponent. Without any label it suffices to bound the full information by $(\log 2)/2+O(S^{-2p})$. No such late Wilson bound follows from (1)–(2). For each fixed label, a chain rule can expand the conditional information by revealing the links of $U$ successively, retaining the label and the whole preceding list at every stage. Choosing a new hidden label independently in each summand would not prove (3).
 
 For the positive two-state transition $yI+(1-y){\bf1}{\bf1}^t/2$ as the half-circle kernel, $0<y<1$, the exact purity is $(1+y^4)/(1+y^2)^2$. A single-cell affinity bound in (3) tends to $1/4$ as $y\uparrow1$, while using the sign itself gives exactly $1/2$. This remains true after replacing each state by equally weighted indistinguishable copies. Thus the two-cell test admits a persistent sign at the level of a transfer list. The simultaneous motion and transverse count in FT112 remain essential.
 
 [Finite control](critic112.py) · [output](CRITIC112.txt). Python 3 and NumPy. The checks include 132 positive matrix examples, 924 rank choices, sharp uniform blocks, the selected rare output and the hidden sign with redundant copies. They verify finite algebra only.
+
+## 5. Choosing the bit without a gauge convention
+
+There is an exact optimization for the information criterion, and a weaker requirement using just two ordinary reference rows. For a row $u$ put $g_u(z)=H(z,u)^2/p(u)$, the conditional density of the opposite row. The best binary information cost $J_2$ satisfies
+$$
+ J_2=\min_{A} I(U;Z\mid A)
+     =\min_{a_1,a_2}\int p(u)\min_i D(g_u\Vert a_i)\,du .           \tag{4}
+$$
+The first minimum permits even randomized binary readings of $U$. The second uses the closed convex hull of the $g_u$ in uniform norm. This set is compact by uniform boundedness and equicontinuity at fixed finite geometry, with a common strictly positive lower bound. Hence the objective is continuous and attains its minimum. For any reading $A$ and candidate densities the expected divergence to $a_A$ is exactly
+$$
+ I(U;Z\mid A)+\sum_i p_i D(p_{Z\mid i}\Vert a_i)
+$$
+by inserting $p_{Z\mid i}$ inside the logarithm. The conditional means belong to the hull. For fixed densities the better assignment simply chooses the smaller divergence, with a fixed tie convention. These two observations give (4), including attainment, and the decision uses only the sign of $\int g_u\log(a_1/a_2)$. Both endpoint gauges leave this test invariant. A label chosen by the value of the opposite row after it is drawn would change the conditional independence required in (4).
+
+Compare Alankrita Bhatt, Bobak Nazer, Or Ordentlich and Yury Polyanskiy, [Information-Distilling Quantizers, arXiv:1812.03031v2, §II (9) and footnote 4, p. 5](https://arxiv.org/pdf/1812.03031v2#page=5) and [§V (112)–(115), pp. 27–28](https://arxiv.org/pdf/1812.03031v2#page=27). They quantize an observation $Y$ by an $M$-valued function for a joint law of $(X,Y)$. Independent randomization cannot increase the optimum retained mutual information. For finite $X$ and log loss, a given cell is represented by the conditional distribution of $X$ in that cell. Here $X=Z$ is an entire continuous row, so (4) proves the needed compact version directly. The finite-alphabet bounds do not give a two-cell guarantee on these rows.
+
+More concretely take two reference rows $v_i$ and set
+$$
+ h(u,v)=A(g_u,g_v)=
+ \frac{T^B(u,v)}{\sqrt{T^B(u,u)T^B(v,v)}},\qquad
+ R_2=\max_{v_1,v_2}\int p(u)\max_i h(u,v_i)^2\,du .
+$$
+Then
+$$
+            R_2\ge e^{-2J_2},\qquad P_B\ge R_2^2/2.                \tag{5}
+$$
+Indeed in a cell use the mean operator $\rho_i=E_{U\mid i}|\sqrt{g_U}\rangle\langle\sqrt{g_U}|$. Its quadratic form on $\sqrt{p_{Z\mid i}}$ is at least $e^{-I_i}$ by Jensen. Draw one row independently in each occupied cell according to that conditional law. The mean squared overlap with a new row from the same cell equals $\operatorname{Tr}\rho_i^2\ge e^{-2I_i}$. The maximum over references is at least this integrated score. Average the cell lower bounds and use Jensen. For the other direction, the projection on the span of both reference vectors captures at least the larger squared overlap at each $u$, so its trace against the full mean $H^2$ is at least the score. Cauchy in Hilbert–Schmidt norm costs at most $\sqrt2$. This proves (5). Thus the sufficient estimate $1-R_2=O(S^{-2p})$ only asks to fit each normalized positive bridge to one of two fixed bridges in **thermal mean**. One cannot choose the reference pair separately for every row. The exact comparison for the ordinary $h$ is also the endpoint quantity tested in [the two-anchor calculation](tensor112.md). Section 6 shows that no such pair can attain this accuracy on the moving calibration.
+
+## 6. Reversal at the physical crossing
+
+In fact a sufficiently accurate fit by two directions is incompatible with the calibrated motion. Use the **unconditional** finite motion and transfer geometry of [FT112 §§1–3](fourier112.md), without assuming its purity hypothesis. Take $B/m\sim C\log S$ and let $\lambda_j=r_j^B/Z_B$ be the eigenvalues of $H^2$ in decreasing order starting at $j=0$. Put
+$$
+  t_2=\sum_{j\ge2}\lambda_j,\qquad
+  \alpha_0=\frac{C\log(2/\delta)}{17/4}-3 .
+$$
+For every $\alpha>\max(0,\alpha_0)$,
+$$
+       S^\alpha t_2\longrightarrow\infty,\qquad
+       t_2\le1-R_2,\qquad t_2\le1-e^{-J_2}\le J_2.                \tag{6}
+$$
+The first assertion rules out even an infinite subsequence at the corresponding power tolerance.
+
+Indeed suppose $t_2=O(S^{-\alpha})$. Then $Z_B=(1+r_1^B)/(1-t_2)\le 2+O(S^{-\alpha})$, $\sum_{j\ge2}r_j^B=O(S^{-\alpha})$ and $E_2$ is bounded below by a positive constant. Take $E_*<(3+\alpha)/C$ with $(17/4)E_*>\log(2/\delta)$. The number of levels through $E_*$ is at most $2+O(S^{-\alpha})e^{E_* B/m}=o(S^3)$. On a further subsequence either $E_1\to0$ or $E_1$ is bounded away from zero.
+
+In the first case the rest of FT112 §3 applies unchanged. The first two eigenspaces are simple. Even transverse translations fix their span pointwise. In the second case use just the ground line as the low subspace, without any simplicity assumption on the second level. In either case the time difference $X=F-\tau_{wm}F$ in FT112 has vanishing compression there for each spatial transfer. The excluded subspace has a fixed positive lower energy. Thus FT112 (4)–(5) bound each triple of spatial Fourier labels by $O(J^{-3})$ in squared raw norm, with $J=S/w$. Pair the low outer states only with the $o(S^3)$ inner levels through $E_*$. For any $\eta>0$, on $\eta\le E_b\le E_*$ the multiplier $|r_a^{wm}-r_b^{wm}|^2$ is bounded below since every retained $E_a\to0$. By the nonnegative reflected sum FT112 (6), this part of the original mark has vanishing weight. The excluded outer sum is exponentially small by its fixed energy and $Z_B=O(1)$. The remaining two-delay difference is at most $4\eta+e^{-(17/4)E_*}+o(1)$ by the original buffer and the same division by $Z_s$. Sending $\eta$ to zero contradicts motion. This proves the lower on $t_2$.
+
+For any rank-at-most-two projection $Q$, $\operatorname{Tr}(QH^2)\le1-t_2$ by ordering the eigenvalues. Apply this to the projection of (5) to get the bound on $R_2$. For a deterministic binary label apply it to the input vectors in (3), giving $\sum_i c_i\le1-t_2$. At the optimizer of (4), $\sum_i c_i\ge e^{-J_2}$ by Jensen. This proves (6).
+
+At $C=C_*$, $\alpha_0=13/17<4/5$. At $C L=13/4$, $\alpha_0=1/17<1/8$. **Reject** the proposed power-small conditional information, the corresponding near-perfect two-reference fit, and the same near-perfect two-vector capture for any subspace at either tolerance. The half-purity inequality still permits a larger tail compensated by unequal leading weights. A remaining test is the full $\sum_i c_i^2$ in (3), retaining the imbalance, or a one-cell bound $I(U;Z)\le(\log 2)/2+O(S^{-2p})$. The lower in (6) alone does not reject either of those. The sign example has exactly $t_2=0$ and lacks the simultaneous motion and spatial Fourier inputs. There is no unconditional upper on the Wilson thermal residual here.

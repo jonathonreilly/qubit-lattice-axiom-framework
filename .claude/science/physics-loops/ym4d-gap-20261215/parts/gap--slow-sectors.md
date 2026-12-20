@@ -3,6 +3,10 @@ lease_until: 2026-12-20T15:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR112 (4)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic112.md) reverses the proposed near-perfect two-row fit. On the moving crossing, the normalized trace mass beyond the first two levels exceeds the FT112 power tolerance. The half-purity estimate can still hold through unequal weights. In [TS112 (3)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor112.md) the actual paired-seam interpolation has variance at least $cV$ throughout, so its signed difference cannot be bounded by discarding the bulk. [RP112 (1)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/period112.md) localizes the common conditional excess on the true Wilson history, with additive and multiplicative errors and exact costs for independent replication.
+
+**Next proof step.** For joint-heat test the signed difference in TS112 (6), or retain the unbalanced cell contributions in CR112 (3). Reject the route through an $O(S^{-4/5})$ two-direction residual. The signed estimate, interacting identification and mass gap remain open.
+
 **20 December 2026 UTC.** [TD112 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/thermal112.md) tests the EO111 two-step diagonal on the actual long-period Wilson row. For a positive quadrature with at most $\exp(cV)$ nodes either the mean ratio overshoots exponentially or the typical ratio is exponentially small. The proof uses the temporal gauge integrations, six separated local faces and entropy under a single tilt. [CR112 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic112.md) separately bounds average thermal affinity for conditional subspaces and gives a sufficient long-period purity test after one common binary label.
 
 **Next proof step.** For joint-heat keep $2h=B$ in CR112 (3) and bound the remaining conditional dependence with the full preceding list. TD112 excludes an inexpensive local approximation, not a long-time purity lower or the mass gap.
@@ -636,3 +640,5 @@ lease_until: 2026-12-20T15:15:00Z
 - Test the joint ergodic closure, the uniform exterior error and the conditional density normalization of MP112.
 
 - Audit the two bridge derivatives and conditional entropy cost of TD112, the volume-uniform rank step and the binary label in CR112 (3).
+
+- Recheck the contraction of the projected directions and the order of the limits in CR112 (6), TS112 seam variance over the interior and RP112 reverse sampling under the actual posterior.

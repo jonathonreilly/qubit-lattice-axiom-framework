@@ -1,0 +1,4 @@
+finite Gram, shared conditioning, crossed moment, mesh, dyadic checks passed
+purity 0.547522001  shared 0.973015150  negative slope 3.521941421  weighted curvature 2.919588787
+SU(2) orientations, 4^3 colors, packing and one-link checks passed
+slow sign, triple copy and log heat checks passed

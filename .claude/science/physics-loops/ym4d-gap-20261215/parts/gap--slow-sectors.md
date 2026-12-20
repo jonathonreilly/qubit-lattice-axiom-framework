@@ -3,6 +3,8 @@ lease_until: 2026-12-20T21:18:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [CR118 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic118.md) gives a compact, gapped comparison with genuine observable separating boundaries, relative matching and vanishing normalized returns of every rare event. Its one-delay weak likelihood tail nevertheless diverges. Stop using smallness of the whole tail as a necessary diagnostic. On the weaker two capped tests seek nonconcentration of the upper spectral projections of the actual shell kernel on rare sets. In parallel pursue AP118 (1), which bypasses this test. No Wilson heat upper or independent verification.
+
 **20 December 2026 UTC.** [AP118 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/packing118.md) gives a full buffered second-norm implication at $s=m^{12}$, without a separate rare-shell premise. Assuming the late margin and $G_{2d}\le S^{\delta+o(1)}$ for $\delta<281/462$ on PX114i inputs (or $\delta<5/44$ by elementary pin costs), the edge is at least $(3-\delta)/C$. One mark per occupied spatial slab suffices if all its translations are retained. The true early log heat is stronger than the long-circle capped test. For joint-heat estimate the signed response on a **second ordinary circle** of length $2d$ with cap $S^\delta$, alongside the original late test on $T$. Keep the rare-shell route for the weaker tests. Both thermal bounds, all thirteen obligations and independent verification remain open.
 
 **20 December 2026 UTC.** [Round 116](../../../../../research/mass-gap/ym4d-20261215/followup/sources116-slow.md) fixes the two projected integrals at the same Wilson coupling, prices conditioning and replication, and distinguishes the mass-shell construction from a field identification. All thirteen obligations and independent verification remain open.
@@ -530,6 +532,8 @@ lease_until: 2026-12-20T21:18:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: CR118 on positive reflected shell kernels and the specified compact comparison -> rare-return, failure of necessity of small weak likelihood tails
 
 - argued: AP118 given CR113, CR116 and the stated early and late tests, with PX114i and MF114i in the wider range -> matched-edge on the full buffered completion
 

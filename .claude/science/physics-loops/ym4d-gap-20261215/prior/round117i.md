@@ -4,7 +4,7 @@
 
 ## Checkpoint
 
-20:28 UTC. Prioritize the fixed-coupling pressure in FR62 (7) per round 114i. First test zero constant in space-first log heat. A surviving constant alone rules out the desired upper. A zero constant would still leave every rate, the calibration, totality and simple vacuum open. Push gains or within 30 minutes. No independent review.
+20:42 UTC. The two-plane probe estimate a8407c7 and staggered cells 44f9ab7 move all supplementary readings to arbitrarily large spatial and time distances. The infinite strict past remains. Neither projecting a fixed local test nor taking the last line of a growing fractionally negligible block eliminates it. On the second route test SL91 and AR92 under hidden Haar replacement at fixed positive probability as the coupling increases. Try an exchange of connected pieces in two conditional copies and a comparison deleting the affected time faces. Test the price by isolating a vertex column. Search in the lane and main records covered hidden Haar, disagreement percolation, plaquette deletion and replica exchange. Focused open PR query for hidden Haar, disagreement percolation, plaquette deletion and noisy strip returned no hits. Compare [Gandolfi Theorem 3.1](https://arxiv.org/pdf/1804.04247#page=10) on event correlations and active hyperbond connections. Need mutual information with an extensive boundary. No outside estimate used. Retain the actual density upper of FR62 (7), calibration, totality, simple vacuum and independent verification as open.
 
 ## Target and discriminators
 

@@ -1,0 +1,4 @@
+Cyclic majority identities 30944 half-period counterexample count 2
+Exception words 4096 accepted 960 errors if negative insertions update 561
+Weighted chain states with both orders 174760 largest tail 136843371/189679804040
+Larger bad mass control: isolated 1/5, tilted endpoint > 99/100

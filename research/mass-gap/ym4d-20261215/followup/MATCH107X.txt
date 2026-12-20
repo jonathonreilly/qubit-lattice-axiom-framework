@@ -1,0 +1,8 @@
+inter-prism divergence, sum of squared changes 0.00714191 0.01426231
+inter-prism divergence, sum of squared changes 0.05197396 0.10234204
+inter-prism divergence, sum of squared changes 0.31440999 0.60174136
+repeated plane bits: conditional total correlation, aligned cut sum 4080 480
+area checks 294
+single-site binary time inequalities 4
+finite fair-spin heat controls 4
+longer-gap layouts 2080

@@ -3,6 +3,10 @@ lease_until: 2026-12-20T10:17:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [MC107 (7)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/match107x.md) gives two separate sufficient heat tests for the edge on the stated matched completion of a volume-first reflected phase. Partition the sign grid into prisms. Charge the inter-prism dependence at a longer period, keeping the time test at the logarithmic physical period. An aligned-cut shortcut fails even with private signs.
+
+**Next proof step.** Test the difference of prism and whole-prefix predictions in the positive-energy filtered norm in (6). Prove actual Wilson heat upper bounds and nonzero total matching before using the edge claim. Keep the phase and full-vacuum obligations separate.
+
 **20 December 2026 UTC.** [DS107x (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/openai107x.md) uses summed refinement depths and triangular spatial plaquettes. The positive one-step comparison uses exponentially many labels in microscopic volume plus log coupling and no vacuum samples. The additive errors in the centered norm and log heat can be exponentially small at the physical periods without TP104.
 
 **Next proof step.** Use the two Gram forms to seek a physical upper on the second singular value. Do not infer a rate from the size of the finite matrices. The slow bit still evades a density bound.

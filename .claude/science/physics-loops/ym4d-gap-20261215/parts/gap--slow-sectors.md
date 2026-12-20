@@ -3,6 +3,10 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [LM113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion113.md) uses the two-delay motion twice across perpendicular transfers. For each $E$ with $e^{-17E/4}<d_0$ it forces $G_B\ge c\min\{S,S^3 e^{-EB/m}/(1+B/m)^2\}$ uniformly through every fixed logarithmic window. At $B/m\sim C\log S$, $CE<2$ this rules out sublinear log heat and gives an exponential upper on the probability of small conditional contrast on the genuine Wilson pair.
+
+**Next proof step.** For joint-heat test the HP113 lower tail beyond this forbidden range. The longer period needed for a gap, the late normalized trace and the interacting limit remain open.
+
 **20 December 2026 UTC.** [HP113 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/history113.md) shows that $P(D\le h)\ge e^{-k}$ for the summed conditional contrasts of a genuine opposite pair implies $G_B\le C[A\log(e+V/A)+\log(2\beta)]$, $A=1+h+k$. Sparse positive transfers require a logarithm under the probabilistic inputs alone.
 
 **Next proof step.** For joint-heat seek such a region at $A=o(S/\log S)$ using EP113, retaining all earlier row values. Its existence at the required cost is open, as are the late trace and interacting identification.
@@ -429,6 +433,8 @@ lease_until: 2026-12-20T16:13:00Z
 
 ## Obligations
 
+- argued: LM113 given a bounded buffered moving mark, EP113 and HP113 -> joint-heat, exclusion of short periods and low-contrast histories
+
 - argued: HP113 on the RP111 and RP112 marginal moment estimates -> joint-heat via the cost of a lower tail in the actual pair law
 
 - argued: EP113 given (1) on MC113’s two-arc estimate, BS113 given exact joint assignment samples -> joint-heat, endpoint and replication price
@@ -722,3 +728,5 @@ lease_until: 2026-12-20T16:13:00Z
 - Check the unrestricted ratio band of EP113, the weak-limit removal of small angles with CR113 and the distinction between shared and individual bit draws in BS113.
 
 - Check the anchor-first martingale and the unconditioned subset expansion in HP113, including the sparse-alphabet counterexample.
+
+- Recheck the retracted ratio weights and the fixed constants in the two perpendicular entropy arrays of LM113.

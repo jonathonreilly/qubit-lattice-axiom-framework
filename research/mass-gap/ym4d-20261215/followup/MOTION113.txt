@@ -1,0 +1,2 @@
+Exact two-delay, buffer and shift weights: 27
+Both active terms of the price tested. Discarding the linear cap fails.

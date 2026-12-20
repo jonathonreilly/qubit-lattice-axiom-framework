@@ -3,6 +3,10 @@ lease_until: 2026-12-20T19:15:00Z
 
 ## State of attack
 
+**20 December 2026 UTC.** [TC116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks116.md) keeps $O(V\log m)$ displayed quaternions even at the reduced precision of AC116. Temporal plaquettes control the directions orthogonal to each block mean. The low-precision error is now two-sided. [MR116](../../../../../research/mass-gap/ym4d-20261215/followup/masks116.md) gives a gapless rare sector hidden from every fixed polynomial amplitude. It passes both scalar tests, relative matching and the time return bound outside Wilson, but fails spatial continuity.
+
+**Next proof step.** For joint-heat estimate TC116 (2) on the actual common posterior, retaining the square and signed cross term on the same record. For matched-edge test the rare sector using the spatial cone together with the local Wilson law. Neither the middle integral nor an unrestricted physical gap has been established.
+
 **20 December 2026 UTC.** [PA116 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/poly116.md) gives the conditional edge $(3-\rho-2\kappa)/C$ for amplitudes $S^{\kappa+o(1)}$ and bounded raw second norms. [WP116 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/path116.md) sums full conditional bit costs at cap $S^3/T$ over intermediate lags. On the MP112 inputs [CV116 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/convolve116.md) tests the unrestricted positive edge through two independent copies in a single timelike window.
 
 **Next proof step.** For matched-edge rule out the high-amplitude rare directions that pass both scalar transfer tests outside Wilson, or bound the independent convolution in CV116 at the moving scale. For joint-heat keep the shared prefix and signed middle cost of AC116. No physical bound follows from sample multiplicity alone.
@@ -878,3 +882,5 @@ lease_until: 2026-12-20T19:15:00Z
 - Check the conditional curl regression, reflected free and pinned projections, top-face exceptional set, radial orthogonality and true thermal normalization in SC116.
 
 - Challenge the endpoint-only restriction in PA116 (2), mixture replacement in WP116 (7), and removal of momentum zero planes and threshold atoms in CV116.
+
+- Test the common frame at both ends of TC116, the nonconstant projected likelihood, off-diagonal Hessian, high-end acceptance and hidden masks that are reused in MR116.

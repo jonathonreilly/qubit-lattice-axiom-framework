@@ -3,6 +3,10 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## State of attack
 
+**20 December 2026 UTC, slowest signal at small $\beta$.** [VT103 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/vertical103.md) gives $-\log\|R|_\perp\|=4\log(4/\beta)+O(\beta^{1/8})$ uniformly on even sides $n\ge6$ as $\beta\downarrow0$. The heat upper contracts all interior rows of each straight square tube exactly before charging its ends. A plaquette test supplies the opposite bound on the actual normalized transfer. [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/vertical103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/VERTICAL103.txt). Independent verification remains open.
+
+**Next proof step.** At weak bare coupling do not continue the scalar absolute estimate. Test whether the entire temporal section can be summed on both sides of a spatial interface before bounding the change in the normalized doubling difference. The estimate must remain small with $aB\sim C_*\log(an)$ on the same running as a nonzero signal. For [gap](gap.md), retain CP103 (9)'s conditional test and MC103 (11)'s normalization test separately.
+
 **20 December 2026 UTC, testing the normalization.** [MC103 (1)–(12)](../../../../../research/mass-gap/ym4d-20261215/followup/match103.md) takes both endpoint differences before comparing parallel transport to the flat Hessian. At even side $b\ge\beta^{3/2}$ and large coupling it gives $\operatorname{Var}(\beta H)/b^4\ge9/2-C\log(2\beta)/\beta$ uniformly over fixed tangential boundaries. Under the stated phase and mean inputs the old MC101 normalization loses every centered ordered signal for $m\ge\beta^2$ off a set of couplings of finite logarithmic measure. Even a smooth pressure control allows exceptional sequences. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/match103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/MATCH103.txt).
 
 **Separate approach.** [TC103 (2)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/theta103.md) sums the directed costs of a projection comparison with shared exterior values. This extends the cycle method to $\beta\le17/40$ and gives a finite-height comparison for caps at general coupling. TL103 reaches further in coupling. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/theta103.py) and [output](../../../../../research/mass-gap/ym4d-20261215/followup/THETA103.txt). The two arithmetic source trails are separate in TL103 §7 and TC103 §6.
@@ -135,6 +139,8 @@ lease_until: 2026-12-20T06:16:00Z
 
 ## Obligations
 
+- argued: VT103 given the Wilson character expansion -> joint-heat, uniform small-beta leading edge
+
 - argued: MC103 given MC101–102 and specified pressure and phase inputs -> matched-edge, improved variance and normalization obstruction
 
 - argued: TC103 given OD57 and HC72 -> joint-heat, projection and cycle comparison
@@ -243,6 +249,8 @@ lease_until: 2026-12-20T06:16:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- For [gap](gap.md), challenge VT103's assignment of all outgoing tube ends, full-support connectivity after contraction, time-cut cancellation and local Perron test, including side six.
 
 - For [gap](gap.md), check the two transported endpoint differences, the mixed commutator count and dependence on the pressure derivative in MC103. Audit TC103's exterior-dependent angles, fixed-holonomy comparison and cap costs.
 

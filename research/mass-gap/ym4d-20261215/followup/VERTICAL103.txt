@@ -1,0 +1,2 @@
+rooted oriented sections at 6, 4 Counter({2: 24}) Counter({2: 24, 1: 6})
+tube endpoints [4, -4, 0]

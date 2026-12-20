@@ -1,0 +1,5 @@
+Periodic and cut curl ranks 126 40 squared correlation sum 1.523809524
+Angularly averaged variance and limiting row bound 0.0266909394 0.0400364092
+Character kernel errors 0.01992141 0.00465405 0.00115267 0.00028750 0.00007183
+Direct cyclic sums and all exterior traces passed
+Finite matrix and quadrature tests only

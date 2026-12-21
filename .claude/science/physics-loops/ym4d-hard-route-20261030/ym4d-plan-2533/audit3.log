@@ -1,0 +1,14 @@
+GOAL pin 4a527a761560b4b5e5fa822d74d0c0dd1a409834c079bdf6c975b5ad81357f11
+body matched 0 1772
+body matched J 2837
+body matched H 2978
+body matched M 3168
+body matched C 1857
+body matched P 1446
+sources and log matched Angles 14
+sources and log matched Free 6
+local links 14 lines 495 word count 12095
+plan SHA-256 0b2af2ca1c4adcf5aff41eb887bb83eb2ef7042eeabeb495577f2cd110c6db5c
+source clay.pdf 3558403ca14c11e382f73a09e548222708540bfdf478cf96aa11c52d43e23e09
+source shear.pdf 13007e2fa1be25d08e935fc3764e24635cb8eb46ee1a3a0e6b8fd96dc9769d1e
+PASS

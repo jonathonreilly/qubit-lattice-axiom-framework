@@ -1,0 +1,4 @@
+49080 4D face incidences and 6 exact costs, 6 wrong reflections rejected
+999 wrapping leaf sums, 3 gauge trees, 18 axis rectangles
+3 plaquette mark patterns, 3 unstaggered failures detected
+736 of 4096 Q8 quadruples commute

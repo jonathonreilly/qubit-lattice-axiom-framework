@@ -1,0 +1,4 @@
+4096 midpoint identities, independent endpoint sums detected
+16 doubled cylinders matched, 12 extra end charges detected
+6 exact four-tile fourth traces, 6 missing reversals detected
+16 mixed-pin Schatten comparisons with unequal side tests

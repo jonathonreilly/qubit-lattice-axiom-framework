@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max120
-lease_until: 2026-12-20T23:17:30Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max121
+lease_until: 2026-12-21T00:18:00Z
 
 ## State of attack
+
+**21 December 2026 UTC.** [UP121 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/paired121.md) retains the antipodal law through $L/(2d)-1$ alternating complete slab updates without pinning a prefix. [IR121 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/initial121.md) charges $2G_{2d}+G_{2L-4d}-2G_L$ for the true order-$4/3$ information, then uses a two-copy moment $B_i$ on each adjacent pair of partitions. At $d=m$ bound $\log B_i$ by $S^{\delta+o(1)}$, $\delta<1$, for a fixed fraction of these steps at large enough fixed $C$. Keep the actual joint weights. [CM121](../../../../../research/mass-gap/ym4d-20261215/followup/moment121.md) rules out a coding-uniform inference and a pointwise collision requirement on gapped products. Keep the late neutral test and same-sequence moving match separate. The physical estimates and independent review remain open.
 
 **20 December 2026 UTC.** [Round 120 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources120-slow.md) uses alternating conditional redraws of complete slabs with a fixed physical spacing. For joint-heat the summed initial prediction cost is at most $4G_d-2G_L$ with $d=m$. Bound the total bit weight in the fixed interval $(1-\alpha,1]$ of the paired updates on the actual prefix laws, for one $\alpha>0$, first testing a pair of adjacent shifted partitions. A rank-one compact transfer defeats a separate-link update test but passes the full slab test. Keep TH120's two events and the moving ungated crossing on the same sequence. The collective lower, interacting match and independent verification remain open.
 

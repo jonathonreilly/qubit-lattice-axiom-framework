@@ -1,5 +1,5 @@
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-20T23:13:44Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max121
+lease_until: 2026-12-21T00:18:00Z
 
 ## State of attack
 
@@ -1240,3 +1240,5 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 - 20 December 2026 UTC, [slow sectors](gap--slow-sectors.md). [NC120 §§1–5](../../../../../research/mass-gap/ym4d-20261215/followup/match120.md) uses even diagonal repetitions and neutral heat to treat rare buffered readings on stationary cylinders without controlling the leading charged levels. For unrestricted raw second norms the LR114i version needs $a+\delta<7/11$. Rare agreement with volume-first Gibbs laws is open. [CF120 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/confined120.md) bounds WW119 loss by $8(d/b)^2H$ when retaining rows at spacing at most $d$, even after complete redraws between them. For joint-heat change the retained set and test which memory reaches the opposite row. Physical bounds and independent checks remain open.
 
 - 20 December 2026 UTC, [slow sectors](gap--slow-sectors.md). [Round 120 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources120-slow.md) uses alternating conditional redraws of complete slabs with a fixed physical spacing. For joint-heat the summed initial prediction cost is at most $4G_d-2G_L$ with $d=m$. Bound the total bit weight in the fixed interval $(1-\alpha,1]$ of the paired updates on the actual prefix laws, for one $\alpha>0$, first testing a pair of adjacent shifted partitions. A rank-one compact transfer defeats a separate-link update test but passes the full slab test. Keep TH120's two events and the moving ungated crossing on the same sequence. The collective lower, interacting match and independent verification remain open.
+
+- 21 December 2026 UTC, [slow sectors](gap--slow-sectors.md). [UP121 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/paired121.md) retains the antipodal law through $L/(2d)-1$ alternating complete slab updates without pinning a prefix. [IR121 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/initial121.md) charges $2G_{2d}+G_{2L-4d}-2G_L$ for the true order-$4/3$ information, then uses a two-copy moment $B_i$ on each adjacent pair of partitions. At $d=m$ bound $\log B_i$ by $S^{\delta+o(1)}$, $\delta<1$, for a fixed fraction of these steps at large enough fixed $C$. Keep the actual joint weights. [CM121](../../../../../research/mass-gap/ym4d-20261215/followup/moment121.md) rules out a coding-uniform inference and a pointwise collision requirement on gapped products. Keep the late neutral test and same-sequence moving match separate. The physical estimates and independent review remain open.

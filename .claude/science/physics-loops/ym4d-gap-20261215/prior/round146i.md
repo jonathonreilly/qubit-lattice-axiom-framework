@@ -8,7 +8,7 @@
 
 ## Discarded shortcuts
 
-* In units of the side, a symmetric separately affine log partition function a tx + b(t+x) + d passes axial convexity and has log A zero and log G equal to b. See [CR145](../../../../../research/mass-gap/ym4d-20261215/followup/crit145.md) for the issue with local axial examples. A diagonal trace on the square carries the half translation of [the rectangle note §1](../../../../../research/mass-gap/ym4d-20261215/followup/rect145.md). Dropping it gives a different torus. Doubling the diagonal time and applying convexity gives no upper for the shorter period. I found no bound on G by this route.
+* In units of the side, a symmetric separately affine log partition function a tx + b(t+x) + d passes axial convexity and has log A zero and log G equal to b. See [AX145](../../../../../research/mass-gap/ym4d-20261215/followup/crit145.md) for the issue with local axial examples. A diagonal trace on the square carries the half translation of [the rectangle note §1](../../../../../research/mass-gap/ym4d-20261215/followup/rect145.md). Dropping it gives a different torus. Doubling the diagonal time and applying convexity gives no upper for the shorter period. I found no bound on G by this route.
 * Trying to remove a corner by factoring a fourth Schatten norm into two end costs loses already for a unit spectator vector times the normalized identity matrix in dimension d. The fourth norm across the two indices is d^(-1/4). Isolating each index in turn and multiplying the resulting norms gives d^(-1/2). These obstructions to the two arguments do not refute a Wilson bound.
 
 ## Search and next decision

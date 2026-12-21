@@ -5,6 +5,8 @@ lease_until: 2026-12-21T10:50:15Z
 
 ## State of attack
 
+**21 December 2026 UTC, round 129i handoff.** [Evidence and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources129i.md) 7418dfb43. For even $n$ after space first, [UC129i](../../../../../research/mass-gap/ym4d-20261215/followup/uniform129i.md) gives $\sup_{\beta>0}a_\beta(n)\le C e^{-c\log^* n}$, hence a zero residual and $n\limsup_N J_{N,n}\le C_{a_0}e^{-c\log^* n}$ for the actual FR62 noise interval. For simultaneous even $n,N\to\infty$ the density goes to zero if $\log(2+\beta)=o(N)$. The same-slot reconnection in SC129i has positive log affinity cost per unit seam even with the time links hidden. Test the integrated doubling ratio after the short-period window. These bounds leave all 13 named items open. No independent check or continuum conclusion.
+
 **21 December 2026 UTC, round 129i.** [Search and decision](../prior/round129i.md). Test the actual fourth moment of the diagonal reflection against the information required by three faces. Test whether the spatial swap error of EX125i can have a positive volume exponent on the true Wilson row at fixed coupling. Compare a spatial cut after forgetting the hidden links with the cost of a cut that propagates in time. The harder physical exponential upper of FR62 (7) and the nontrivial total continuum construction remain open.
 
 **21 December 2026 UTC, round 128.** [Proofs, controls and sources](../../../../../research/mass-gap/ym4d-20261215/followup/sources128-slow.md) and [active tests](gap--decoy128.md). For $s=m^{12}$, $S=s/m$ and $p\sim Cm\log S$, take $w=1-\log M_2$ on the integrated neutral Wilson wall pair. Seek $w=o(s)$ by PC128 (1) under independent marginals, charging the probability of selecting both prefixes. DC128 shows why mean midpoint agreement on the doubled circle alone fails. Under the heat and phase inputs OC128 extends the physical edge to squared heights times $w$ through $S^{\delta+o(1)}$, $\delta<3$. Start at $\delta=2$. Prove BR128 (1) on visible shell events of mass $\le w/S^2$ with fresh gates after each annular redraw. For a separate route test through mass one half. Both estimates, the full matched construction and all thirteen named obligations remain open.
@@ -379,6 +381,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: UC129i given FD129i, QR129i and the TP65 determinant and trial measure -> force-rate, uniform decay in the spatial limit and joint finite-size upper, without a positive exponential rate
+- argued: SC129i given ordinary Wilson weights and the common positive-base convention -> force-rate, both affinity bounds for spatial reconnection with the time links hidden
+- argued: FD129i given QR129i and the ordinary Wilson transfer -> force-rate, contraction with the opposite row displayed and quantitative decay at fixed coupling
+- argued: QR129i given the pure isotropic SU(2) action at positive finite coupling -> FD129i, local diagonal comparison in variation when the opposite cut is sufficiently far away
+- argued: DC129i given two-slab (708),(721)–(723),(737),(742),(913), EA73, BX71 and HS127 -> force-rate, qualitative zero residual by a corner fourth moment
 
 - argued: EX125i given RP125i, MI125i and TS73 (4) -> force-rate, optimal cyclic exchange error on the true spatial marginal and mixed powers through the stated interval
 
@@ -861,6 +869,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check [QR129i §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/rigidity129i.md) 057b1f44e with de00007de. Challenge the entropy of the periodic joining, the skew replacement before endpoint gauge averaging, the degree cost, the signed extension and accumulation of variation. Check [DC129i (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/corner129i.md) 4b245eebc on its named infinite-state inputs separately. Controls a170da270.
+- Check [FD129i (4)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/decay129i.md) 68412cedb with de00007de and [UC129i (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/uniform129i.md) fc375dee9 with 6d08cac59 for force-rate. Rebuild the finite grid sign, the role of the opposite row, the two reflection estimates and the $15/16$ factor. Trace the constants through large and small coupling. Controls 6ae0e598f.
+- Check [SC129i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/seam129i.md) 559500df3 on the full and spatial histories. Verify the two gauge actions, positivity at deleted plaquettes and the plane matching probability. Do not extend the obstruction to an observation that discards the seam. Controls 42776cc4d.
 
 - Check [RP125i (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/project125i.md) 93c704ca and [MI125i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/insert125i.md) 8e0344c7 for force-rate. Reconstruct the departure half weights, leftover strip, uncovered-link cost and passage from (708) to the one-sided rule. Challenge the use of nonnegative vectors only. Controls 4de1a644 and 872d6a37.
 - Check [OH125i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/overlap125i.md) 010e1cd5 and [RS125i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/residual125i.md) a4873620 for force-rate. Test the joint reference with singular exterior pairs, the reciprocal estimate, the singular-value lower and which direction uses the thermal law. Verify [CT125i (2)](../../../../../research/mass-gap/ym4d-20261215/followup/contrast125i.md) 4de1a644 with both terminal records. Controls c2619ba8.

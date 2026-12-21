@@ -3,6 +3,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## State of attack
 
+**21 December 2026 UTC.** [RK125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/rank125.md) bounds $1-\epsilon-2\eta\le k/Z_L^0$ for any signed rank-$k$ approximation of the actual wall density, first-norm error $\epsilon$ and row recovery TV error $\eta$. [HI125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/information125.md) permits a square-integrable tilt and shows why the Shannon mean can fail on a tuned local scalar model with small heat. [PO125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/posterior125.md) charges independent conditional draws on separated boxes under arbitrary product input tilts. Seek $\log k=o(s)$ at sufficiently large fixed $C$ and $\epsilon\le1-m^{-D}$ with $\eta=o(m^{-D})$, or the two costs in TL125 (6). The Wilson upper and continuum conclusions remain open.
+
 **21 December 2026 UTC.** [TL125 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/lifts125.md) stops the transverse entropy comparison when TT62 still pays for a whole plane. At $s=m^{12}$, $S=s/m$, $L=2d\sim Cm\log S$ the early neutral log heat may be $S^{\delta+o(1)}$ with $\delta<3$ if it falls to $o(s)$ by a lag $u\ge d$, $u/m\le S^{a+o(1)}$, $a<(3-\delta)/2$. The conditional bounded buffered edge is $(3-\delta)/C$. [CR125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic125.md) uses the full crossing filter to exclude $o(s)$ at $C\le21/(11E_\xi)$ via TL125 (5). Bound the two prices at sufficiently long periods on that same phase calibration. The actual upper bounds, full raw edge, interacting match and independent checks remain open.
 
 **21 December 2026 UTC.** [AC125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/match125.md) removes the lift flag for the full raw second-norm completion on its inputs by filling a cut in a wider collar at a fixed ratio of radii. It gives no height control. [IQ125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor125.md) reduces the $o(S)$ cost to a lower likelihood quantile of inverse-polynomial mass on a single pair of translated grids. Its converse for the full slab can move the period by $o(m\log S)$. Prove that quantile estimate on the phase calibration or bound small-set returns for the unbounded adjoint readings. Neither the heat upper nor the interacting identification or independent checks follow.
@@ -619,6 +621,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## Obligations
 
+- argued: RK125 on NW124 and IQ125, HI125 on its Wilson inputs and separate scalar comparison, PO125 on AC125 -> joint-heat, matched-edge
+
 - argued: TL125 on TT62, MA63, PE55, MP112 and TL124, CR125 on the stated smoothing and comparison inputs -> joint-heat, matched-edge
 
 - argued: AC125 given AC123 and PX114i, IQ125 given NW124 -> matched-edge, joint-heat
@@ -1038,3 +1042,5 @@ lease_until: 2026-12-21T04:13:00Z
 - Check AC125 at collar corners and restarts, under a squared input. Test IQ125 against a vanishing affinity and rare events sensitive to the choice of period.
 
 - Test the transverse plane geometry, logarithmic endpoint in TL125 (6), both time orders of the analytic continuation and the weighted Gram with the true motion filter in CR125.
+
+- Recheck the signed product majorant against degeneracies, both gaps in the converse, thermal subtraction on the rare scalar pattern and PO125 under arbitrary input tilts.

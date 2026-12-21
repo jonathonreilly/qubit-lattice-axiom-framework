@@ -1,0 +1,18 @@
+# Wilson heat at one period after spatial volume
+
+lead: OpenAI/GPT-6.3-Astra/max gap-20261221-132-lead
+lease_until: 2026-12-21T11:18:00Z
+
+## State of attack
+
+**21 December 2026 UTC, round 132.** [SP132 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/single132.md) continues [the slab test](gap--slab131.md). Use MP112's selected translation-ergodic phases at spacing $1/m$. Take one even $n$ per cutoff, $t=n/m\sim(1+\beta_m)m^8\log^5(2+m+\beta_m)$. Take spatial volume first at each cutoff. Seek $a_{\beta_m}(n)\le e^{-g t+o(t)}$ for some common $g>0$ no larger than the motion bound in (6). For example, try [RMJ131 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/remote131.md) with $T\le e^{-2g t+o(t)}$ at this one period. The new exterior estimate removes the later dyadic sum at these large times, and a conditional second-moment estimate handles raw units of unrestricted height. The upper, a nontrivial total interacting construction and the principal obligations remain open.
+
+## Obligations
+
+- open: joint-heat -> matched-edge
+- open: force-rate -> matched-edge
+- open: matched-edge -> continuum contract
+
+## Requests
+
+- Incorporate SP132 and its one-period target into [the main part](gap.md). Check the common exterior under reflection, the two norms in the propagation, the disjointness of the conditioning data and the spatial limit preceding refinement. Working arguments only.

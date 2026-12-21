@@ -1,0 +1,5 @@
+n=4 grid=[-2, -1, 0, 1, 2] entries=62500 failures=0
+n=2 grid=[-2, -1, 0, 1, 2] entries=900 failures=0
+n=3 grid=[-2, -1, 0, 1, 2] entries=8000 failures=0
+n=5 grid=[-1, 0, 1] entries=34992 failures=0
+n=6 grid=[0, 1] entries=12544 failures=0

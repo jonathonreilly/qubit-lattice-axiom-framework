@@ -15,6 +15,10 @@ lease_until: 2026-12-21T08:18:00Z
 
 [RE129 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/rare129.md). At stride one draw two independent middle surfaces conditioned on the event. Seek a lower $c/m$ on the mean of the smaller of their two conditional exit probabilities. The estimate is sufficient, and allows concentrating on the visible levels. A mean exit at that scale alone fails on all small levels of a gapless cycle.
 
+[Signed comparison (4)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pre129.md). Replace PC128's absolute operator constraint by the actual signed drift under the product law, retaining the stated selection cost. An explicit positive transfer has extensive heat on a sequence where even the selected sum times the log selection cost is sublinear. Do not drop the drift.
+
+[LP129 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/lifts129.md). First seek a set of probability at least $e^{-u}$ with $H\\le u$, $u=o(s)$ on one projected circle, keeping the first reading when predicting the second without the two sources. If changing to independent circles, charge the quadratic work of the permutation sign test.
+
 ## Obligations
 
 - open: Uniform physical loss at a fixed interval including every surviving rare family -> matched-edge

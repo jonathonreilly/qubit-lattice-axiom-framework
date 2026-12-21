@@ -1,0 +1,4 @@
+chord, tilt, refresh and contraction margins, oversized degree detected
+20 cap geometries and interpolations at n=4 b=8 cap=4
+419840 link centers, greatest degree 29
+3072 low-weight choices rejected

@@ -1,0 +1,4 @@
+(4, 8, 4, 4) marked 8 incidences and reflection counts passed
+(6, 12, 4, 8) marked 24 incidences and reflection counts passed
+(8, 8, 10, 6) marked 60 incidences and reflection counts passed
+4096 quaternion words distinguished the two gauge actions

@@ -364,6 +364,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: MP122i given bounded positive pair densities and consistent probability marginals -> force-rate, fractional moment comparison along paths and the sharp range under reversibility alone
+
 - argued: WS122i given UP80, BE80 (3), RA81 and plane screening -> force-rate, two bounds per transfer level at twice the lag and an upper for all later whole rows
 
 - argued: STEP117i given LV117i and AM117i with distinct return links -> joint-heat, mixed cell resampling at one step and simultaneous even-period log traces

@@ -1,0 +1,2 @@
+12 cyclic errors, affinities and minimum-kernel floors matched exactly
+12 exact cyclic bounds through 16 copies and 2^32 labels

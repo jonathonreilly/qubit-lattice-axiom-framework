@@ -107,9 +107,14 @@ def control(t, high):
         m = sum(f[q, q] for q in vis if q)
         assert s == 4*c + d and s+d <= 8*(c-a)
         assert s <= 4*(c-a)/(1-8*r) and (2-8*r)*d <= s*s-4*a
-        assert s >= max(h+m, 4*m-8*h-3*d)
+        o = sum(f[0, q] for q in vis if q)
+        full = sum(f[0, q] for q in R)
+        y = sum(f[b, 0] for b in vis if b)
+        assert o+m+y <= 3+h+2*c
+        assert s >= h+m and 2*min(o, m) <= h+2*c+d
         assert diag-1 <= h + F(7, 3)*m <= 4*(h+c) + F(7, 3)*d
         assert diag-1 <= 4*r + 24*r*r
+        assert min(full, diag)-1 <= F(7, 3)*r + 12*r*r
         if not high:
             assert diag-1 == 8*t and r == 2*t/(1+t*t)
             assert diag-1 > 4*r  # deleting the quadratic allowance fails
@@ -124,6 +129,8 @@ if __name__ == "__main__":
     assert 112 <= 24*3*(2-8*r)*(1-8*r)**2
     assert 4*F(1, 182)+24*F(1, 182)**2 <= F(1, 44)
     assert 4*F(1, 181)+24*F(1, 181)**2 > F(1, 44)
-    assert 2*(1+F(1, 182))+F(1, 2) < 3
+    assert F(7, 3*108)+12*F(1, 108)**2 <= F(1, 44)
+    assert F(7, 3*107)+12*F(1, 107)**2 > F(1, 44)
+    assert 2*(1+F(1, 108))+F(1, 2) < 3
     print("CR142: four orientations, both charge cases and doubled powers passed")
-    print("Adverse controls: signed transformed entry, linear 4r and threshold 1/181")
+    print("Adverse controls: signed transformed entry, linear 4r and thresholds 1/181, 1/107")

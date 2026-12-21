@@ -13,6 +13,8 @@ lease_until: 2026-12-21T13:17:00Z
 
 **Paying for exact purity.** [RM135 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/methods135.md) gives an unbiased random report of $D=1-Z_{2M}/Z_M^2$, with second moment at most $2D+\eta$ and expected cost $O(L\log(2L/\eta))$ conditional fields for $L=O(N\log(2+\beta))$, $N=3s^3$. It uses independent pilots at random resolutions, sequential stopping and a fair mixture along a proposed path. A cell constraint on the one current link removes the factor $(1+\beta)^{3/2}$. Exact field generation remains potentially exponential. The direct target $D\le88/2025$ is sharp from the two sums alone. It detects the zero-deleted massless gas and even one binary level of vanishing physical energy. This addresses the cost of testing a mean. No Wilson upper on the mean follows.
 
+**Adaptive lower bound.** [AD135 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/adaptive135.md) counts the signs actually consumed, including after early exits. With one history, free proposal distributions and no access beyond the sign experiment, the worst-case count for the AL134 alarm is of order $N\log(N/\epsilon)$ for $0<\epsilon\le10^{-5}$. Sparse alternatives at several scales cost the first logarithm in $N$. A dense alternative with hidden individual marginals costs the logarithm in $1/\epsilon$. The fully adaptive null lower for the unbiased product also has the first logarithm. Further improvement would require additional information, for example direct use of the conditional Wilson law.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

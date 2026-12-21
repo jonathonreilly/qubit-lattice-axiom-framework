@@ -10,6 +10,8 @@
 
 **Complex coupling.** [FZ132 (2), (7)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/outside132.md) tests signed averages of Fisher zeros at $n,2n$. Under the stated lower bounds even a strip with width of order $\beta/\log\beta$ must contain zeros at late periods for large enough constant. Estimate the cancellation on harmonic tests, including the vicinity of the real coupling. Absolute zero counts can fail for gapped transfers.
 
+**Boundary-vector estimate.** [RK132 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/rank132.md) strengthens PW132i's unconditional power to $a_\beta(n)\le C\beta n^{-1/10}$ in the spatial limit. [RP132](../../../../../research/mass-gap/ym4d-20261215/followup/pinned132.md) makes the power uniform in coupling at even periods on UC129i's inputs. Check the pairing of auxiliary indices on outer half-sides and the two distinct endpoint integrals in (3). A power still passes massless controls. Prioritize the signed averages above over improvements to the exponent alone.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

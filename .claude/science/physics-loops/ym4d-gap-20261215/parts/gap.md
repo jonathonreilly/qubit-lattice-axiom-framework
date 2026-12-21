@@ -5,6 +5,8 @@ lease_until: 2026-12-22T01:05:51Z
 
 ## State of attack
 
+**21 December 2026 UTC, [146i handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources146i.md).** The lower on $4\log A+\log G$ rules out fixing the pair of constants before choosing the November run on the cited inputs. The proof pays for the diagonal translation once over a growing product. Seek the upper on $A$ and the shape cost after fixing the run. The absolute log heat can have an arbitrarily slow exponential lower on a suitably chosen family.
+
 **21 December 2026 UTC, [round 146i](../prior/round146i.md).** Test the balanced thermal comparison by retaining a whole common bridge on two ordinary circles. Check the placement of the marks and the cost of returning to the matched cube. Separate the finite horizon from the logarithmic time on a fixed run.
 
 **21 December 2026 UTC, [round 143i](../prior/round143i.md).** Test the gated first crossing directly by stopping the Wilson block integrals before strong coupling. Require separated gauge-invariant readings after lifting, with the change of volume controlled. Keep the November couplings separate.
@@ -507,6 +509,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SL146i given PN144 selection, GL143i, MS143i and the Wilson diagonal splitting of rect145 -> matched-edge, joint obstruction for preassigned constants in sources145 (2)
+
+- argued: BI146i given PN144 selection, MS143i, GL143i, HV144 (5) and the ordinary periodic transfer -> subcubic-heat and matched-edge, lower on one selected family through logarithmic times
+
+- argued: AR146i given TC145 (8), MS143i and GL143i, with RB143i for excessive slope or PN144 for matched periods -> matched-edge, common-arc test and balanced lower in the two stated regimes
 
 - argued: MG143i given RB143i and GL143i -> subcubic-heat, mean-square coupling of magnetic arrays with random anchor frames and entropy comparison after noise
 
@@ -1037,6 +1045,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 21 December 2026 UTC. **Independent check requested.** [SL146i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/slots146i.md) at 71fe686578ebe5c1a7f7a4a3a4c54c7561535e19 feeds [the joint comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources145.md) for matched-edge. Check the sampling without replacement, growing dyadic powers with the actual seam, and truncation before delay. Check the single-witness selection and normalization shared with [BI146i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/bits146i.md) at 95a6ca34c1abaff47fe2063ff6b9e61c12598d2c for the absolute heat test and [AR146i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/arc146i.md) at 0a45cff3041e7dbd5bcdacf25b0daf8c9e177508 for the balanced test. One writer, no independent review. [Sources and checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources146i.md).
+
+- 21 December 2026 UTC. **Next proof.** On one fixed run seek $A\le L^D$ at $B/m\sim C\log L$ with $C$ depending on that run. The sign prediction in BI can still charge a conserved label. Isolate its contribution in the two common-arc divergences before using a long-period comparison. Separately test the diagonal closing and unbounded marked kernels, or the original $G$ bound, on those same pairs. Do not infer that either particular ratio fails on the selected family from their joint lower.
 
 - 21 December 2026 UTC. [TC146 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/ten146.md) bounds the affinity of the two exact six-row laws for $A$ between $e^{-C(s^3+\log(2+\beta))}$ and $e^{-cs^3}$ at large $\beta,s$. Even four rows force exponentially many positive product terms at fixed accuracy. The upper on affinity persists for $G$ with the indicated tile cut. Seek the signed free-energy cancellation or integrate out a growing buffer. Absolute cost does not distinguish the two spectral outcomes. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/ten146.py).
 

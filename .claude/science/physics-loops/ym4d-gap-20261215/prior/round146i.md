@@ -15,4 +15,6 @@
 
 Read the lane's rectangle, thermal, gluing and stopped-block records. Main code and open PR searches on Wilson with diagonal transfer, shifted boundary, chessboard or Hellinger gave no hits. The mass-gap PR inventory includes #10132 and #10133. No PR used as a proof. The [shifted torus treatment, §§3–4](https://arxiv.org/pdf/1211.6669) and [chessboard lectures](https://www.math.ucla.edu/~biskup/PDFs/papers/Biskup-Prague-notes.pdf) give context. Searches on Wilson thermal ratios and reflection positivity supplied no missing uniform estimate. The [Clay contract §4](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) needs much more than a heat estimate.
 
-First check the common arc and replication on nondivisible periods. The live question is at logarithmic physical time **after** fixing the run. A finite horizon chosen before the reference bar is a different test. All 13 obligations remain open.
+## Checkpoint
+
+21 December 2026 UTC. Selection e13f31e4e. Common arc 0a45cff30, sign predictions 95a6ca34c, growing products 71fe68657. [Handoff and ranked next checks](../../../../../research/mass-gap/ym4d-20261215/followup/sources146i.md). The common arc survives the likelihood comparison, but the long-slab information estimate still pays static entropy. The diagonal argument decides a joint obstruction only when the constants are prescribed before selecting the family. All 13 obligations remain open. Request independent review before relying on the new asymptotics.

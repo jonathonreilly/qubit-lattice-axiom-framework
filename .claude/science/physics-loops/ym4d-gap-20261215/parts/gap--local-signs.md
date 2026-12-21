@@ -4,6 +4,10 @@
 
 ## State of attack
 
+[VS139 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/slabs139.md) controls a whole local Wilson record after the spatial limit on the stated reflected Gibbs phases. Adjoint data in a one-layer enlargement reconstruct bounded invariant insertions with vanishing variation error between arbitrary unit states, including rare survivors. The proof uses disjoint replicated witnesses and costs no heat hypothesis. An unbounded insertion still needs the weighted operator estimate (4) or a different bound. A static sector carried by the adjoint data themselves survives this comparison.
+
+**Decision.** Use this to carry local readings past the spatial limit. Direct the contraction test at the remaining projective dynamics on the longer physical interval. A small failure probability for the decoder cannot provide that contraction.
+
 [WG139 §§1–7](../../../../../research/mass-gap/ym4d-20261215/followup/gram139.md) constructs one positive Gaussian precision from the coarse Wilson links. In its coupling range it bounds the projected information and log heat per site by $C\beta^{-1/3}\log^{7/3}(2\beta)+C\log(2+\beta)/V$. This remains extensive and permits a massless gas. [WD139 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/degrees139.md) makes polynomial shells total for the buffered completion, gives a one-step lower bound for all row polynomials, and exhibits a nonzero degree-eight shell polynomial with zero reflected norm. The finite motion witness has a polynomial replacement before a heat assumption. [TW139a](../../../../../research/mass-gap/ym4d-20261215/followup/two139extra.md) reaches G4 at $24M$ from two excesses at most $.2501$ at $M\le n/768$ and tests the actual scores at short times.
 
 **Decision.** Retain the common precision for integrated costs and the finite projected tensor for the last slow direction. The outstanding estimate in either description is a total bound at the longer fixed interval. A vanishing density alone misses a hidden slow level.

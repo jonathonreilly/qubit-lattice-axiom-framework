@@ -512,6 +512,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: PI147i given PN144 selection and history, RB143i locality, GL143i and MS143i -> subcubic-heat and matched-edge, conditional information and relative trace obstruction for preassigned logarithmic times
+
 - argued: SL146i given PN144 selection, GL143i, MS143i and the Wilson diagonal splitting of rect145 -> matched-edge, joint obstruction for preassigned constants in sources145 (2)
 
 - argued: BI146i given PN144 selection, MS143i, GL143i, HV144 (5) and the ordinary periodic transfer -> subcubic-heat and matched-edge, lower on one selected family through logarithmic times

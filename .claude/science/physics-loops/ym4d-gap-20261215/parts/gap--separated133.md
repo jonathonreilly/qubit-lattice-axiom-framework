@@ -7,6 +7,12 @@ lease_until: 2026-12-21T12:17:00Z
 
 **21 December 2026 UTC, round 133.** Continue [SP132](gap--single132.md) and [132i](gap.md) at b8407c911. [CF133 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/contact133.md) removes a common raw second-norm bound for vacuum simplicity. Use the volume-first ergodic reflection-positive phases of MP112. A bound on two time losses and the geometric means of opposite losses in any two spatial axes suffices. All the gaps used to calculate these losses are strictly positive. Require an additional time buffer and a common fixed-window limit, and test each product separately. Simplicity holds on that closed span, which contains the moving MP112 witness on its calibration. Identification with the whole interacting theory remains open. A massless scalar meets the estimate. Test the directional losses for a proposed family of renormalized products and the positive energy edge separately.
 
+**Two nonnegative averages.** [CA133 (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/cap133.md) allows the single question $\operatorname{Tr}U>1$ on the next link, with the exact prefix and both forecasts. The mean squared contrast retains the physical heat rate when $\beta=o(t)$. Shrinking the cap and normalizing by its volume gives fixed comparison factors under LP132 (4). [The entropy proof (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/entropy133.md) gives a nonnegative price at every quantum mask, compressing the current edge only. It costs two extra lattice steps in the reverse exponential comparison. Neither result supplies the decay of the price.
+
+**Reconsider the proposed doubling.** Even a massive isotropic scalar forces a multiplier growing as $n^{3/2}$ in the space-first ratio. This challenges the proposed generic argument with power below $1/11$. Test a delayed comparison on one finite cube, keeping the same Perron divisor at every time. Require it to fail on a massless field and even on one collapsing extra degree of freedom.
+
+[CF133 (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/contact133.md) extends the kernel calculation to mixtures with the reflection and cone inputs. On the stated generators the remaining zero-energy space consists precisely of the limiting phase means. There is no estimate of the actual phase variance of an arbitrary proposed matched family.
+
 ## Obligations
 
 - open: matched-edge -> continuum contract

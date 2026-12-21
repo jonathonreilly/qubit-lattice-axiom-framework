@@ -112,6 +112,28 @@ All earlier raw-bounded buffered families are included by splitting their buffer
 
 **Conditional edge with a raw growth budget.** If [SP132 (1)–(5)](single132.md) holds on its inputs at the same couplings and $t=n_m/m$, impose additionally $\log(1+\|F_m\|_{\rm raw})=o(t)$ on each generator. Then SP132 (2) holds on this enlarged system too. Indeed for $0<E<\liminf_m(-\log a_{\beta_m}(n_m))/t$ choose $\eta>0$ with $E+3\eta$ strictly below this limit. Use $R=\lfloor e^{\eta t}\rfloor$ and apply SP132 (5) to the raw unit rescaling, then multiply back. Both terms there are exponentially small in $t$ before rescaling since $\beta_m w^4=o(t)$ for $w=O(m)$. The same is true afterwards. The forward shifts contract. Fixed-time limits and (7) therefore exclude every band strictly below the threshold by continuous spectral approximation, then density. Without that raw budget the present proof of simplicity still works. The positive logarithmic heat rate itself remains open.
 
+## 4a. What happens to hidden invariants of a mixture
+
+For this extension drop joint ergodicity but keep the full reflection and cone inputs on a stationary Wilson law. Let $\Pi$ be conditional expectation onto its joint translation-invariant sigma field, and $P_0=1_{\{0\}}(-\log R_0)$. For two local future readings $X,Y$ with finite raw second norms at a fixed cutoff,
+
+$$
+ \langle [X],P_0[Y]\rangle
+             =\langle\Pi X,\Pi Y\rangle_{\rm raw}.
+ \tag{8}
+$$
+
+Indeed $\theta_0$ preserves the joint invariant space and acts there as the identity on invariant gauge readings. As in [MA54](match54.md), approximate each such vector by local gauge readings and translate the approximants into the future, preserving their error. Reflection positivity gives a nonnegative form for the linear unitary involution $\theta_0$ on this space, which rules out its negative eigenspace. Now average $\langle\theta_0 X,\tau_zY\rangle_{\rm raw}$ over $z\in\{0,\ldots,J-1\}^4$ with **unit** strides. The raw mean ergodic limit gives the right side of (8). The reflected expression averages powers of $R_0$ and the three commuting spatial shifts. At $R_0=1$ every one-step spatial momentum is zero by MA53. This gives the left side. No decomposition of the phase space into a countable list is needed.
+
+Sections 2 and 3 preceding removal of the atom give (2) on replacing $[0,h]$ by $(0,h]$ and $v_0^+$ by $(1-P_0)v_0^+$. For refinement require bounded $A_m$ and bounded $\|\Pi_m F_m\|_{\rm raw}$ for each generator of §4. The latter is automatic if the actual forward reflected norm is bounded, by (8). Translation does not change $\Pi_m F_m$. Then the kernel of the limiting generator is isometric to the closed span of 1 and the classes of these $\Pi_m F_m$ in the raw Hilbert ultraproduct. More explicitly, if $x,y$ are the limiting vectors of the two families, including their extra shifts, then
+
+$$
+ \langle x,1_{\{0\}}(H)y\rangle
+     =\lim_\omega \langle\Pi_m F_m,\Pi_m G_m\rangle_{\rm raw}.
+ \tag{9}
+$$
+
+To see this, take the cutoff limit of the pairing at fixed time $T$ first. The contribution off the exact atom is bounded by the geometric mean of the two off-atom estimates (7), by Cauchy using half the wait on each input. It vanishes as $T\to\infty$. This proves (9), and projected generators span the kernel by density. Consequently simplicity on this system is equivalent to vanishing limiting phase variance for each centered generator. No extra invariant arises from a band shrinking onto zero. The actual phase variances on arbitrary mixtures are not estimated here.
+
 ## 5. Controls and distinctions
 
 **Actual Wilson contact.** Use the one-link example of [SM97a §5](smear97a.md). For an edge of one plaquette let $Y$ be that plaquette's half trace and $Z$ the unit raw normalization of $Y-E(Y\mid\text{all links except that edge})$. This is a local gauge-invariant reading by the finite Gibbs rule. The one-link density is everywhere positive at finite coupling and the half trace is nonconstant in that link, so the normalization exists. Every reflected norm of $Z$ across a strictly positive gap is zero because the other slot omits the chosen edge. In an enclosing cube one may therefore add any finite multiple of $Z$ to the calibrated witness without changing a single vector or loss in (1), while the raw norm grows arbitrarily fast.

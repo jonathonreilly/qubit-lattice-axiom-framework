@@ -364,6 +364,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: UT122i given WS122i, RA81 and BE80 (5) -> force-rate, exponential error at parameter one on actual conditional squares and a shifted ordinary-circle test
+
 - argued: FR122i given WS122i, MP122i and BE80 (1) -> force-rate, signed log moments on the conditional square at every tilt from minus one half through any fixed positive endpoint
 
 - argued: MP122i given bounded positive pair densities and consistent probability marginals -> force-rate, fractional moment comparison along paths and the sharp range under reversibility alone

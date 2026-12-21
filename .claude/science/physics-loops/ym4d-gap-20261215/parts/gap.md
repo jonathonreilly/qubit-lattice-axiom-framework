@@ -3,6 +3,10 @@ lease_until: 2026-12-21T07:02:27Z
 
 ## State of attack
 
+**21 December 2026 UTC, round 125i handoff.** [Record](../../../../../research/mass-gap/ym4d-20261215/followup/sources125i.md) dcff5900. For ordinary torus limits with time length tending to infinity more slowly than every spatial period, [RP125i](../../../../../research/mass-gap/ym4d-20261215/followup/project125i.md) and MI125i bound the largest amplitude eigenvalue by $\exp(-s_*V+C\beta L^2)$. [OH125i](../../../../../research/mass-gap/ym4d-20261215/followup/overlap125i.md) gives zero conditional order-$3/2$ log rate in the late volume-first limit. The normalized square still sees at least $2s_*V-o(V)$ in probability. The unconditioned pair against the circle recovers the pressure difference. [EX125i](../../../../../research/mass-gap/ym4d-20261215/followup/exchange125i.md) computes the error exponent for a cyclic exchange of actual spatial interiors. Working arguments only.
+
+**Next test.** For two independent rows, seek a lower $\exp[-o(V)]$ on the best error of distinguishing an exchange on the cube. Test the conditional assignment of the unordered pair of readings after integrating out the time links. Direct raw path masks meet the obstruction of MT56 in its geometry. The remaining positive physical exponential rate in FR62 (7) still requires control of $a(B)-s_*$ even if $s_*=0$. Keep all 13 named obligations, totality, vacuum simplicity and independent verification open.
+
 **21 December 2026 UTC, round 125i selection.** [Search and tests](../prior/round125i.md). Estimate FR122i at order $3/2$ by inserting a projection on the initial cube in the ordinary thermal trace. Check the split row against the true conditional amplitude and charge uncovered links only at the split. The physical exponential upper in FR62 (7), construction and vacuum remain open.
 
 **21 December 2026 UTC, round 122i handoff.** [Record](../../../../../research/mass-gap/ym4d-20261215/followup/sources122i.md) 15ad898d. [WS122i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/spectrum122i.md) bounds the conditional square at twice the lag without tracing an identity. [FR122i (3)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/returns122i.md) compares signed exponential moments to a single thermal row through tilt $-1/2$ and every fixed positive tilt. On the same draw [UT122i (4)](../../../../../research/mass-gap/ym4d-20261215/followup/tails122i.md) improves the discrepancy exponent from $1/3$ to one. [RC122i](../../../../../research/mass-gap/ym4d-20261215/followup/rare122i.md) attains that order in a gapped comparison chain. Working arguments only, one integration writer, independent checks open.
@@ -367,6 +371,20 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EX125i given RP125i, MI125i and TS73 (4) -> force-rate, optimal cyclic exchange error on the true spatial marginal and mixed powers through the stated interval
+
+- argued: MI125i given RP125i and TS73 (6) -> force-rate, extension to arbitrary spatial periods, explicit positive insertion and pointwise thermal upper
+
+- argued: CT125i given the stated positive finite transfers -> force-rate, sharp threshold of the conditional log moment with moving exterior in the comparison class
+
+- argued: AE125i given RP125i, OH125i, RS125i and TS73 (3) -> force-rate, product divergences beyond a growing annulus and a two-sided conditional moment
+
+- argued: RS125i given RP125i and TS73 (4)–(6) -> force-rate, order-two cost to the opposite pair on the ordinary circle and optimized product bounds
+
+- argued: OH125i given RP125i, TS73 (5)–(6), RA81 and WS122i at the square -> force-rate, vanishing conditional order-three-halves log rate, thermal overlap and doubled square threshold
+
+- argued: RP125i given ordinary Wilson weights, two-slab (708),(742) and TS73 (4) for the entropy upper -> force-rate, split-row projection and largest eigenvalue of the amplitude mixture
 
 - argued: RC122i given the stated reversible two-state control -> force-rate, sharp exponential order for the error and failure of a positive moment necessity test in the comparison class
 
@@ -835,6 +853,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- Check [RP125i (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/project125i.md) 93c704ca and [MI125i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/insert125i.md) 8e0344c7 for force-rate. Reconstruct the departure half weights, leftover strip, uncovered-link cost and passage from (708) to the one-sided rule. Challenge the use of nonnegative vectors only. Controls 4de1a644 and 872d6a37.
+- Check [OH125i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/overlap125i.md) 010e1cd5 and [RS125i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/residual125i.md) a4873620 for force-rate. Test the joint reference with singular exterior pairs, the reciprocal estimate, the singular-value lower and which direction uses the thermal law. Verify [CT125i (2)](../../../../../research/mass-gap/ym4d-20261215/followup/contrast125i.md) 4de1a644 with both terminal records. Controls c2619ba8.
+- Check [AE125i (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/annulus125i.md) 8546348a and [EX125i (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/exchange125i.md) 01e867e3 for force-rate. Check the conditioning down across a hidden annulus, the cancellation with the actual two-end marginal, and uniformity over cycle length given the first exterior. Controls c2619ba8, 872d6a37 and 361d371b.
 
 - Check [UT122i (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tails122i.md) c6abc808 and [WS122i (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/spectrum122i.md) 0f743289 for force-rate. Test the orientation of the two conditional densities in UT (2), the fixed-argument fourth moments with a shared exterior, the Schur bound in the transfer eigenbasis and the passage to the whole final row. Finite controls 4a2064b3 and 723d0389.
 - Check [MP122i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/path122i.md) bfdb8979 and [FR122i (3)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/returns122i.md) 6c0b3bc7 for the order-$3/2$ measurement in force-rate. Challenge the endpoint power at $r=1$, the last marginal on odd paths, the rare-index example and the order of the spatial, lag and path-length limits. Distinguish the [two-state obstruction](../../../../../research/mass-gap/ym4d-20261215/followup/rare122i.md) 4a2064b3 from a Wilson counterexample.

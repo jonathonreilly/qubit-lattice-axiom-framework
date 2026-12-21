@@ -2,6 +2,10 @@
 
 ## State of attack
 
+**Integrated dense forecasts, round 137.** [CG137 (1)–(15)](../../../../../research/mass-gap/ym4d-20261215/followup/period137.md) gives an ordinary signed estimate on every deterministic terminal subset in a different coarse-grid order. Taking its $h=\lfloor R^{1/5}\rfloor$ gives mean $O(R^{-12/5})$ per link on $2V-2k$ remaining links and a vanishing total for $o(R^{12/5})$ terminal links. This cannot be added to SH137 at will. The bound for the whole suffix still has a volume factor. A separate four-dimensional pair of strips gives the actual posterior representation (11) with summable error at **every** prefix in either NP137 law, including the enlarged SH137 order. In stationary volume the record retains all the slowest states in relative norm after arbitrary waits with $O(h^2/u)$ error at time $u$. A small cost per site does not control their total or force a fixed norm loss. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/period137.py).
+
+**Next decisive estimate.** Bound the sum in NP137 (6) after SH137 by integrating each gate against the two different posteriors in CG137 (11), including flags, before squaring. On the projected option $M\le2^{-30}s$ and $1/48$ are sufficient by CR137. Keep the stationary alternative (15) only with control over growing physical sides and the stated matching limits. The requisite posterior cancellation, interaction and full vacuum claim remain open.
+
 **Unequal tensor widths, round 137.** [UF137 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor137.md) pairs one common rotation on the narrow end with positivity of the mixed fourth trace. This improves the full Wilson log-heat density power $2/15$ to $5/36$, with $\log(1+\beta)$ in the direct bound and uniformly after space first on the stated additional inputs. The induction upper is $2329651/2331200<1$. It still permits $G(M)=O(M^{103/36})$ at fixed aspect and massless behavior. [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor137.py) include a failure for general rectangular tensors.
 
 **Separate terminal test.** UF137 (8)–(11) discards the high-energy tail at cost $m^{-2}$. A weighted cumulative count on seven independent excited copies would give a positive physical rate at the logarithmic periods without earlier delayed comparisons. It is open, and in DW136's range even the surviving charged windings defeat this full test. Prioritize the actual neutral signed sum of NP137 after SH137 at CR137's aspect.
@@ -421,6 +425,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CG137 given KL67, AC116, SF117, TW123, GW122, MB122 and NP137 for projected strips -> joint-heat, dense signed terminal estimate and stationary operator approximation
 - argued: UF137 given TC136, RK132, RP132 and UP132i with UC129i and JH132i for uniformity -> force-rate, unequal-width power and finite terminal truncation
 - argued: SH137 given RR114i, HW114i, PF115, FP136, CP110 and NP137 for the projected law -> joint-heat, adjacent double cubes after long pins
 - argued: EA137 given SS136 §§1–3, MC55, DP135 and the atomic and logarithmic conditions -> matched-edge, two-packet component at a nonisolated mass

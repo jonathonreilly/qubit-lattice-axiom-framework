@@ -1,0 +1,15 @@
+'Check2529.curlSpinTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.curlKillsLongitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.timeTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.curlInstances' does not depend on any axioms
+'Check2529.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.contourElimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.imaginaryBound' depends on axioms: [propext, Quot.sound]
+'Check2529.radialReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.radialMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.exponentInstance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.exponentGeneral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.indexIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.gainRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2529.interpolationExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

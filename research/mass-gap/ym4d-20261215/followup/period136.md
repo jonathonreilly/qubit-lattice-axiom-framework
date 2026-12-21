@@ -10,7 +10,7 @@ $$
 $$
 At each tested link $U$ of $Y$ with strict prefix $z$, use the original field as copy 1. Given $z$ add $r-1$ **independent conditional ordinary circles** with exactly that prefix and no remote pins. In copy 1 let $X$ retain its original value. Here and below projections are computed in the joint experiment with $X$ random before disintegration.
 
-Let $B$ give, separately at each link **other than the spatial links of $Y$**, the unordered multiset of the $r$ values. This includes time links touching $Y$ and spatial links of $X$. No copy labels are given. One may replace every value by its cell in a common partition of chord diameter $\delta/\sqrt\beta$, and independently erase each entire multiset with probability $\rho$, recording the erasure. We allow $\delta,\rho\to0$ at any speed including exact, unerased readings.
+Let $B$ give, separately at each link **other than the spatial links of $Y$**, the unordered multiset of the $r$ values. This includes time links touching $Y$ and spatial links of $X$. No copy labels are given. One may replace every value by its cell in a common finite Borel partition of maximum chord diameter $\delta/\sqrt\beta$, and independently erase each entire multiset with probability $\rho$, recording the erasure. We allow $\delta,\rho\to0$ at any speed including exact, unerased readings.
 
 For laws $P,Q$ put $D(P,Q)=\int (p-q)^2/[2(p+q)]$ with densities in a common dominating measure, zero on double zeros. Write $P_{X,B},P_B,P_X,P$ for the conditional laws of $U$ in copy 1 given $z$ and the indicated additional data. Define
 $$

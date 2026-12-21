@@ -5,6 +5,10 @@ lease_until: 2026-12-21T14:17:00Z
 
 ## State of attack
 
+**Actual early links and a distinct matching advance, round 136.** [BR136 (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/methods136.md) gives an upper on the sum of clipped return costs of all short closings in $H$ separated boxes, keeping every earlier link, on PF115's annulus and transport inputs. For $R=\lfloor\beta^{1/8}/\log(2\beta)\rfloor$, $b=\lfloor\sqrt R\rfloor$ and $H\le R$ within the packing limit, this is $O(R^{-1/2})$. Its smooth gauge-projected control freezes every allowed short stride despite vanishing excited heat. It lacks the Wilson interaction. Retain direct signed comparisons for the dense remaining links.
+
+[SS136 (4), (7a), (8)](../../../../../research/mass-gap/ym4d-20261215/followup/match136.md) gives rapid spatial decay of commutators for energy-filtered slab insertions on a dense domain of the bounded completion under the stated row, reflection, cone and phase inputs. If a bounded mark occupies an isolated positive mass, the two-packet Lebesgue component of DP135 follows without assuming a gap in the rest of the bounded sector. A free massive sector accompanied by a massless sector passes. Test whether the calibrated motion has an isolated mass or controllably small off-shell weight. Neither those inputs nor totality on rare sectors or interacting identification is established.
+
 **Tensor estimate and a failed replication, round 136.** [TC136 (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor136.md) uses a common projection on independent tensor powers of the true cylinder end. It improves the full heat density exponent to $2/15$ with $\log(1+\beta)$ prefactor, and on the stated short-period inputs uniformly in $\beta$ after space first. The true Perron interval entropy is at most $CB\log(1+\beta)n^{13/15}$. The direct estimate still permits a total growing as $M^{43/15}$ up to logarithms on a physical cube. It suffices as entry for **five** DL133 delayed comparisons with price $m^{1/32}$, all five open. Test the last one first. The additional cost of using both periodic comparisons at once is half a short-interval entropy per copy.
 
 [UR136 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/period136.md) proves a different upper fails on the true Wilson law. Showing unordered interior links of $2\le r=o(\sqrt\beta)$ copies before taking the conditional square makes a clipped term tend to one for a terminal set of gates. This happens even with a single raw remote link whose actual forecast cost is zero. Repeated assignments at fixed multisets cannot cure it. Average the interior before squaring, keeping CB136's eight posterior weights at late gates. The notes separately record the OpenAI tensor applications and the original Alpöge outline, lift sources and December project-zeros readings. No number-theory assertion is a premise.
@@ -398,6 +402,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: BR136 given GS135 and PF115 for the Wilson upper -> joint-heat, initial conditional returns and nonlocal obstruction
+- argued: SS136 given MP112, PH70, MC55 and DP135 with the stated spectral hypothesis only for the packet conclusion -> matched-edge, bounded completion and isolated-mass implication
 - argued: TC136 given CT132i, PW132i, UP132i, RK132 and RP132, with UC129i and JH132i for uniformity -> force-rate, full pressure power and Perron entropy
 - argued: UR136 given CP110 and ST134 -> joint-heat, obstruction after conditioning on unordered interior links
 - argued: CB136 given ST134, CP110 and LC135, with MP112 (3a) to omit the seeds -> SP136, one ordinary sign-averaged forecasting test for the neutral seed

@@ -1,0 +1,9 @@
+'Contract.derive' depends on axioms: [propext]
+'Contract.wrong_ghost' depends on axioms: [propext]
+'Contract.q_shift' depends on axioms: [propext, Quot.sound]
+'Contract.odd_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.taylor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.homotopy_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contract.rank_step' depends on axioms: [propext, Quot.sound]
+'Contract.short_and_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

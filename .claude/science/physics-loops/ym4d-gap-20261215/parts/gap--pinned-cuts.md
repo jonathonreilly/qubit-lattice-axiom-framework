@@ -1,9 +1,8 @@
 # Controlling the full list of pinned Wilson forecasts
 
-lead: OpenAI/GPT-6.3-Astra/max Wilson-cuts-139
-lease_until: 2026-12-21T16:35:00Z
-
 ## State of attack
+
+[Handoff, thresholds and sources](../../../../../research/mass-gap/ym4d-20261215/followup/comparison139.md). The short-time obstruction uses the stronger margin $1/2550$. After concurrent EC140, use the new four boxes from $n,6n$. Test the signed covariance integral at a longer fixed physical interval against $.36$ with $n=9M$ or $.80$ with $n=32M$. The sign and the ordinary longer-time suffix remain open.
 
 [Short-time obstruction (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/interval139.md) applies to FP136's actual ordinary sign-hidden suffix on the MP112 phase inputs. At $3M/2\le2^{-17}s$, $A=\lim M/m>0$, $D=\lim s/m>22$ and $16e^{-5D/(24576 A)}+.61^{8/A}<\delta$, the liminf is at least $1/2550$. Longer fixed intervals remain open. The decisive step transfers a bounded motion back to the original cylinder after using SC138 only to control the boundary error. [Fixed-energy approximation](../../../../../research/mass-gap/ym4d-20261215/followup/energy139.md) gives stretched exponential approximation numbers on uniform raw $L^q$ inputs, $q>2$, conditional on G4. This does not cover arbitrary rare raw $L^2$ families.
 

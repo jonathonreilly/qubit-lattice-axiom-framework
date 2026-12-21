@@ -3,6 +3,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## State of attack
 
+**21 December 2026 UTC.** [Round 125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources125-slow.md) allows a first-norm saving $\exp(-U)$, $U=\sqrt b\log m$, for the joint adjoint wall density at $\log k=o(s)$, $s=m^{12}$. Padding $O(bU)$ and thickening $O(\sqrt b)$ retain sparsity per layer. Seek an actual submeasure of mass $\ge2e^{-U}$ admitting a common signed rank-$k$ approximation within half its mass, at a sufficiently large fixed $C$ on the MP112 phase. Check (2) if the early cost exceeds $s$. LT125 loses its gain at allowed logarithmic running. The rank upper, full raw rate, interacting identification and independent checks are open.
+
 **21 December 2026 UTC.** [LT125 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/transport125.md) gives a joint tail for path chords after $d$ steps. The gain per path is $c\beta\eta^2/(db)$ and the cost is $C(1+b\eta+(d/p)\log(2+\beta))$ at period $p$. This includes full turns with true holonomy. At logarithmic coupling it runs out before the physical period. Test the joint rank of the adjoint records, retaining the shared slow part. Neither small increments nor a bound on rare strip failures suffices for the heat upper.
 
 **21 December 2026 UTC.** [RK125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/rank125.md) bounds $1-\epsilon-2\eta\le k/Z_L^0$ for any signed rank-$k$ approximation of the actual wall density, first-norm error $\epsilon$ and row recovery TV error $\eta$. [HI125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/information125.md) permits a square-integrable tilt and shows why the Shannon mean can fail on a tuned local scalar model with small heat. [PO125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/posterior125.md) charges independent conditional draws on separated boxes under arbitrary product input tilts. Seek $\log k=o(s)$ at sufficiently large fixed $C$ and $\epsilon\le1-m^{-D}$ with $\eta=o(m^{-D})$, or the two costs in TL125 (6). The Wilson upper and continuum conclusions remain open.
@@ -623,6 +625,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## Obligations
 
+- argued: Round 125 (1)–(2) given ST125, NW124, RK125 and TL125 on their listed inputs -> joint-heat, matched-edge
+
 - argued: LT125 on ordinary Wilson rectangles, with NW124 for the neutral band application -> joint-heat
 
 - argued: RK125 on NW124 and IQ125, HI125 on its Wilson inputs and separate scalar comparison, PO125 on AC125 -> joint-heat, matched-edge
@@ -1050,3 +1054,5 @@ lease_until: 2026-12-21T04:13:00Z
 - Recheck the signed product majorant against degeneracies, both gaps in the converse, thermal subtraction on the rare scalar pattern and PO125 under arbitrary input tilts.
 
 - Check LT125 for partial gauge projections varying with time, the mixed Gaussian compression and a family covering the whole circle. Compare with the false unrestricted removal of the last holonomy.
+
+- Test the growing tolerances in round 125 (1), the common rank after conditioning, two period prices (2), and sharpness against rare activation at a fixed period.

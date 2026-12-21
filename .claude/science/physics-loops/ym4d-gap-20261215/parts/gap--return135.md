@@ -15,6 +15,8 @@ lease_until: 2026-12-21T13:17:00Z
 
 **Adaptive lower bound.** [AD135 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/adaptive135.md) counts the signs actually consumed, including after early exits. With one history, free proposal distributions and no access beyond the sign experiment, the worst-case count for the AL134 alarm is of order $N\log(N/\epsilon)$ for $0<\epsilon\le10^{-5}$. Sparse alternatives at several scales cost the first logarithm in $N$. A dense alternative with hidden individual marginals costs the logarithm in $1/\epsilon$. The fully adaptive null lower for the unbiased product also has the first logarithm. Further improvement would require additional information, for example direct use of the conditional Wilson law.
 
+**A surviving bounded product.** [DP135 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/matching135.md) uses the axial cluster bound and a diagonal analytic continuation on the volume-first completion, on MP112, MC55 and the stated reflection and density inputs. For almost every separation in $(5,6)$ the product of two centered calibrated marks carries every open mass window meeting $[2\mu,\infty)$, where $\mu$ is the lower mass of the single mark. This establishes support, which can include arbitrarily small weights. With a bounded-sector gap and an isolated positive mass $a$ occupied by a suitable bounded mark, DP135 §5 would give a Lebesgue spectral component above $2a$ even for one bounded product. Both additional inputs are open. The free controls pass the support test, so no interaction or exclusion of slower directions follows.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

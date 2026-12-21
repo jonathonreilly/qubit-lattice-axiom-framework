@@ -4,7 +4,7 @@
 
 ## 1. The half-space assertion
 
-Fix $0<\beta<\infty$ and a stationary translation-ergodic infinite-volume Gibbs probability $\mu$ as in [PH70 §1](phase70.md). Use its inputs on periodic Gibbs laws and conditional reflection at ordinary planes. Use [TL124 (1)](lifts124.md) with the full heat as upper bound, and the conclusion $a(j)\to0$ of [UC129i](uniform129i.md), where $a(j)$ is the ordinary normalized log heat per spatial site after spatial volume. No rate is needed in this section.
+Fix $0<\beta<\infty$ and a stationary translation-ergodic infinite-volume Gibbs probability $\mu$ as in [PH70 §1](phase70.md). Use its periodic rigidity input and ordinary reflection symmetry from [CU52](continuum52.md). Conditional reflection at ordinary planes can be recovered below. Use [TL124 (1)](lifts124.md) with the full heat as upper bound, and the conclusion $a(j)\to0$ of [UC129i](uniform129i.md), where $a(j)$ is the ordinary normalized log heat per spatial site after spatial volume. No rate is needed in this section.
 
 Choose any axis as normal, denote its raw tangential link array at level zero by $X$, and let $\mathcal C_P$ consist of the links in the closed positive half-space outside the radius-$P$ box around the origin. We require both endpoints outside, which can equivalently be relaxed by one layer. With completions modulo null sets,
 $$
@@ -44,7 +44,7 @@ $$
       =E_\nu[F\,\theta F]=E_\mu[F\,\theta F]
       =E_\mu[E_\mu(F\mid X)^2].
 $$
-The last equality uses ordinary conditional reflection in PH70. Since $\sigma(X)\subset\mathcal Y$, the projections coincide. Increase $k$ for every finite cylinder and use density in the positive half. This gives (1), with no quantitative conditional mixing rate.
+For the last equality repeat the same joining with the ordinary $X$ replacing $Y$ at entering ends. Inequality (2) still holds by inclusion, and the identical entropy proof gives the same expectation of the reflected pair. In fact use two different bounded half-space tests in this ordinary joining to obtain $E_\mu[F\theta G]=E_\mu[E_\mu(F\mid X)E_\mu(G\mid X)]$. Multiplication by bounded finite plane tests and approximation give conditional independence of the two halves. This recovers the ordinary input of PH70 without assuming it separately. Since $\sigma(X)\subset\mathcal Y$, the projections coincide. Increase $k$ for every finite cylinder and use density in the positive half. This gives (1), with no quantitative conditional mixing rate.
 
 ## 2. From three powers of pitch to two
 
@@ -65,3 +65,21 @@ $$
 by the binary chi-square upper, conditional reflection and [MA63 (2)](match63.md) along that axis. For the normalized predictor one must avoid dividing this last bound by $b$ again. Instead, for each dense prefix predictor $q_i$ and the predictor $l_i$ from its transverse residue class, the mean squared difference is bounded by half their mean conditional divergence. Summing those divergences gives exactly the class-minus-dense entropy difference. For exact class sizes take transverse counts divisible by $P/d$ by discarding fewer than $P/d$ sites from each count before the spatial limit. Intermediate counts likewise tend to the same density and satisfy the insertion lower bound. By the preceding projection argument $\limsup E(l_i-b)^2/b\le C(w/v)^2$ uniformly in sites after the two limits. The case $b=1$ is trivial.
 
 Use the triangle inequality for $q_i-b$ and the early reflected-array test of CR130 with count at least $c s^3/(v d^2)$. This proves precisely CR131 (1) with $U_\beta$ deleted. Apply its §2 with $v=m^2$. The early heat bound, sufficient tail decay, nontrivial matched continuum and uniqueness on that target remain open. The estimate only gives the spectral conclusion under its named inputs. Finite checks of the strip construction and the need to control a conditional tail are in [tail131.py](tail131.py).
+
+## 3. What motion forces on the same sequence
+
+Suppose the centered moving mark of [MP112](match112.md) has bounded height $B$, reflected norm at most $M$, support width $O(m)$ and return at time four minus return at time eight at least $\Delta>0$ on the chosen cutoffs. If using a limiting difference, take $\Delta$ strictly smaller and restrict to the corresponding cutoffs. For each $E>E_+$ of [DB130 §2](doubling130.md), there is $c_E>0$ such that at **every** integer $d\ge C_0 m$ on those cutoffs,
+$$
+ m\left[\sum_{p=d,2d,4d,\ldots}p^2 a(2p)
+                + e^{2dE/m}d^2a(2d)\right]\ge c_E.                \tag{4}
+$$
+Here $C_0$ covers the fixed support. Indeed $f(h)=e^{-4h}-e^{-8h}$ has $\sup_{h>E}f(h)<\Delta/M^2$, so the squared norm through $E$ is at least $4(\Delta-M^2\sup_{h>E} f(h))>0$. The §2 argument on the moving mark uses independent binary labels with conditional mean the mark divided by $B$ as in [CR62 §1](critic62.md). The terminal conditional mean of the label is the plane forecast of the mark divided by $B$ in the limiting bound, since the coins are private. Multiply forecasts by $B$ before pairing with the real reflected array. Exactly as in CR62, average the predictors over earlier coins, use conditional Jensen for their norms, and the information chain against the opposite real readings. This gives a band norm upper
+$$
+ C_B\left[w/v+\left(v\sum_p p^2 a(2p)\right)^{1/2}
+                  +\left(v e^{2dE/m}d^2 a(2d)\right)^{1/4}\right].
+$$
+Take $v$ a sufficiently large fixed multiple of $m$ to absorb the first term. This proves (4). In particular when the first term in brackets in (4) is below $c_E/(2m)$, [RMJ131 (1)](remote131.md) must allow
+$$
+ T(2d)\ \ge\ \frac{c'_E}{\beta_m m^2 d^2}\,e^{-4dE/m}.
+$$
+Indeed $a(2d)\ge c_Ee^{-2dE/m}/(2md^2)$, and at least one term of RMJ131 (1) must cover half of this lower bound. This rules out excessively fast suppression of the response statistic on a moving calibration. It gives no upper on it.

@@ -1,9 +1,10 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead137
-lease_until: 2026-12-21T14:57:00Z
-
 ## State of attack
+
+**Unequal tensor widths, round 137.** [UF137 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor137.md) pairs one common rotation on the narrow end with positivity of the mixed fourth trace. This improves the full Wilson log-heat density power $2/15$ to $5/36$, with $\log(1+\beta)$ in the direct bound and uniformly after space first on the stated additional inputs. The induction upper is $2329651/2331200<1$. It still permits $G(M)=O(M^{103/36})$ at fixed aspect and massless behavior. [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/tensor137.py) include a failure for general rectangular tensors.
+
+**Separate terminal test.** UF137 (8)–(11) discards the high-energy tail at cost $m^{-2}$. A weighted cumulative count on seven independent excited copies would give a positive physical rate at the logarithmic periods without earlier delayed comparisons. It is open, and in DW136's range even the surviving charged windings defeat this full test. Prioritize the actual neutral signed sum of NP137 after SH137 at CR137's aspect.
 
 **Adjacent closings, round 137.** [SH137 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/shell137.md) controls an additional $H(4q^3-5q^2+1)$ plaquette closings, including adjacent layers, on the normalized Wilson circle for **both** NP137 tests. Two private path products bound the observed long loop and its remaining color frame jointly. One conditional likelihood loss pays for all subsequent closings inside each block. With $q=b+1$ and $b\asymp\sqrt R$ in its example this includes order $R^{11/2-\epsilon}$ new short closings at vanishing total mean cost. The exponent uses the untransported annulus and the stated calibration assumptions. The one-arm control fails even though its long loop alone is uniform. See the [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/shell137.py).
 
@@ -420,6 +421,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: UF137 given TC136, RK132, RP132 and UP132i with UC129i and JH132i for uniformity -> force-rate, unequal-width power and finite terminal truncation
 - argued: SH137 given RR114i, HW114i, PF115, FP136, CP110 and NP137 for the projected law -> joint-heat, adjacent double cubes after long pins
 - argued: EA137 given SS136 §§1–3, MC55, DP135 and the atomic and logarithmic conditions -> matched-edge, two-packet component at a nonisolated mass
 - argued: CR137 given P9.3 and TP65 pressure limits -> force-rate, one neutral seed propagated with an explicit aspect and no auxiliary rank iteration

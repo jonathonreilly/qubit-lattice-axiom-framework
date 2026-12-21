@@ -506,6 +506,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RB143i given the November interval producer at c1bb5a5, paid levels and the exact kernel definitions -> matched-edge, actual Wilson law at a prescribed block scale above the one-loop slope
+
 - argued: BC138i-DP138i-HX138i given the ordinary isotropic Wilson law at sufficiently small fixed inverse coupling -> force-rate, full band, pressure asymptotic and failure of the small-power continuation
 - argued: PF138i given NP137 and, for the coarse upper only, CG137 on its local inputs -> joint-heat, pinned contraction and exponential tail estimates
 - argued: TM138i-CL138i given CN132i and BL132i with the actual thermal normalization -> joint-heat, neutral trial count and elementary closing lower

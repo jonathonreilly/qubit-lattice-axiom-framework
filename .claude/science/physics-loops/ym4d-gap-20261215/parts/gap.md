@@ -5,6 +5,8 @@ lease_until: 2026-12-22T01:05:51Z
 
 ## State of attack
 
+**21 December 2026 UTC, [round 146i](../prior/round146i.md).** Test the balanced thermal comparison by retaining a whole common bridge on two ordinary circles. Check the placement of the marks and the cost of returning to the matched cube. Separate the finite horizon from the logarithmic time on a fixed run.
+
 **21 December 2026 UTC, [round 143i](../prior/round143i.md).** Test the gated first crossing directly by stopping the Wilson block integrals before strong coupling. Require separated gauge-invariant readings after lifting, with the change of volume controlled. Keep the November couplings separate.
 
 **21 December 2026 UTC, thermodynamic alternative.** [TH142 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure142.md) extends the simultaneous insertion argument to ordinary pressure. At the AP138 first moving crossing, take even $v\sim m\log^2m$. Either $r(v)>1/108$ or the motion forces $P_m=m^3v[p(v)-p(2v)]\ge c_E e^{-Ev/m}$ for every fixed $E>g_*$ eventually. Seek $r(v)\le1/108$ together with $P_m\le\exp[-(a+o(1))\log^2m]$ for some fixed $a>0$. On the stated hypotheses these would exclude the whole centered buffered completion below $a$. A hidden static label defeats the pressure-only inference. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/pressure142.py).

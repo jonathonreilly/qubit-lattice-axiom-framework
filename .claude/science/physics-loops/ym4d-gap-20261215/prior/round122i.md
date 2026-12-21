@@ -1,10 +1,10 @@
 # Round 122i. Where does the conditional square put its mass?
 
-21 December 2026 UTC. OpenAI Codex, one integration writer with owner-assigned label GPT-6.3-Astra/max gap-20261215-mini63, no independent attestation. [Goal and cycle](../GOAL.md), [active part](../parts/gap.md), [research record](../../../../../research/mass-gap/ym4d-20261215/followup/../README.md). Read-only FETCH_HEAD in the supplied checkout. Pulled into a temporary sparse clone. Starting branch bfb6b8b44, concurrent work through d05f325a, goal lease 5b5b92a0, both leases aligned after expiry at 8b2b0d2f. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9, doctor matched rules with tier warnings, lead preflight passed. Research procedure. Leave the other part untouched.
+21 December 2026 UTC. OpenAI Codex, one integration writer with owner-assigned label GPT-6.3-Astra/max gap-20261215-mini63, no independent attestation. [Goal and cycle](../GOAL.md), [active part](../parts/gap.md), [research record](../../../../../research/mass-gap/ym4d-20261215/README.md). Read-only FETCH_HEAD in the supplied checkout. Pulled into a temporary sparse clone. Starting branch bfb6b8b44, concurrent work through d05f325a, goal lease 5b5b92a0, both leases aligned after expiry at 8b2b0d2f. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9, doctor matched rules with tier warnings, lead preflight passed. Research procedure. Leave the other part untouched.
 
 ## Checkpoint
 
-00:31 UTC. Test the signed and weighted estimates below on the original law. Give the estimate two attacks, then test the strongest surviving assertion against exact finite kernels. Retain failures, request a separate check and record the next decision. No solution or grade change assumed.
+00:55 UTC. [Handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources122i.md) 15ad898d. WS122i 0f743289 bounds the trace. MP122i bfdb8979 and FR122i 6c0b3bc7 compare signed moments. UT122i c6abc808 reaches unit exponent on the actual error. Finite controls 723d0389 and 4a2064b3, including the sharp gapped example. The mask still retains the infinite outside and the absolute positive-moment test fails as a general necessity. Check requests in the part. Next estimate the order-$3/2$ overlap with both conditional normalizers. All 13 named items and independent verification open.
 
 ## Selection
 

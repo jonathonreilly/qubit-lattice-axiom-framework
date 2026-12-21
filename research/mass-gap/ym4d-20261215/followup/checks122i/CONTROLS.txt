@@ -1,0 +1,9 @@
+enumerated path comparisons 1024
+wrong even terminal marginal disagreed in cells 512
+outside range, log2 N 32 excess over proposed penalty -1.490795
+outside range, log2 N 256 excess over proposed penalty 10.839935
+outside range, log2 N 512 excess over proposed penalty 26.859453
+conditioned product transfers 16
+signed moment comparisons 216
+reversed upper-tilt Jensen failed 99
+finite diagnostics passed

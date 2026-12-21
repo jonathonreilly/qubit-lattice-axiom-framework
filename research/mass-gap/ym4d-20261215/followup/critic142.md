@@ -7,7 +7,7 @@ $$
  0\le r\le 1/100\quad\Longrightarrow\quad
  D-1\le 4r+24r^2,\qquad \min(O,D)-1\le\tfrac73r+12r^2 .             \tag{1}
 $$
-The first bound controls the same positive direct sum in both cases, including magnetic charge $111$. In the case without a large ordinary singleton in §2 it holds for $O-1$ as well. The leading coefficient four cannot decrease using only the crossed moment and positivity data below.
+The first bound controls the same positive direct sum in both cases, including magnetic charge $111$. In the case without a large ordinary singleton in §2 it holds for $O-1$ as well. Neither linear coefficient can decrease using only the crossed moment and positivity data below.
 
 ## 1. Fourier transformation of the whole twist table
 
@@ -96,6 +96,20 @@ For $M\ge1024$, $r\le1/182$ implies $D-1\le1/44$. At $r\le1/108$ one of the two 
 
 The antipodal assignment in the two-orientation test takes **even** $M$ and its length-three score bound applies for $0\le d_{\rm test}\le1/316$. It continues to hold through $1/108$ since $2(1+1/108)+1/2<3$. Its (1)–(4) are finite inequalities. Its (5) additionally uses the calibrated motion on a subsequence. For the local replacement [precision141 (1)](precision141.md), zero spatial periods give the raw oriented average with divisor eight. Use common earlier frozen zeros in the two restrictions, and the corresponding $v e^{-\beta J/20}\le1$ condition separately at each geometry. To infer the non-strict true test from such approximations take a fixed margin or pay the explicit error.
 
-For sharpness within the two-length data take $0<t<1/1000$. At powers $k=1,2$ use $W_k(z)=1+t^k s(z)$. All entries are positive. In any orientation the only powers at $b=0$ are $1,t$ in $q=0$. For $b\ne0$ there is a power one at $q=0$ and $t$ at $q=b$. Thus $B=C=1+t$, $A=1+t^2$, $r=2t/(1+t^2)$ and $D-1=8t$. Even the exact bound $4r$ fails. The examples are finite spectral tables, with no assertion of Wilson realization or simultaneous spatial enlargement. The [rational checks](critic142.py) include both branches, a negative transformed entry, the full permutation identity and the doubled lists. As in the orientation test, a true additional neutral level with $ME\to0$ defeats the hypothesis irrespective of overlap.
+For sharpness within the two-length data take $0<t<1/1000$. At powers $k=1,2$ use $W_k(z)=1+t^k s(z)$. All entries are positive. In any orientation the only powers at $b=0$ are $1,t$ in $q=0$. For $b\ne0$ there is a power one at $q=0$ and $t$ at $q=b$. Thus $B=C=1+t$, $A=1+t^2$, $r=2t/(1+t^2)$ and $D-1=8t$. Even the exact bound $4r$ fails.
+
+For the second coefficient take $t=1/k$ for integers $k>1000$, $u=t^2$, $\rho=\sqrt{(1-u)/(1+u)}$ and
+$$
+ W_1(e,b)=\rho^{|b|}\big[1+t(8\,1_{e=0}-1)\big],\qquad
+ W_2(e,b)=\rho^{2|b|}\prod_{i=1}^3 (1+u(-1)^{e_i}).
+$$
+Here $|b|$ is Hamming weight. Both are positive with nonnegative electric Fourier coefficients for every time direction. Indeed $\rho^{|b|}$ is a product of positive one-bit factors with nonnegative Fourier expansions. The bracket is a positive constant plus a nonnegative multiple of a product of zero-bit indicators, so fixing any subset of bits preserves this property. The doubled table is $(1+u)^3\rho^{2(|e|+|b|)}$, invariant under all axis permutations. In the short reading take one power $\rho^{|b|}$ at charge zero in each background and $N_q=k^{2(|q|-1)}$ equal powers $t\rho^{|b|}/N_q$ at $q\ne0$. Their sums and square sums are the indicated Fourier coefficients because $t^2/N_q=u^{|q|}$. Thus
+$$
+ B=A=1,\quad r=(1+3t)(1+\rho)^2/4-1=3t-t^2+O(t^3),\qquad
+ \min(O,D)-1=t[(1+\rho)^3-1]=7t+O(t^3).
+$$
+In particular dropping the quadratic allowance also fails here.
+
+The examples are finite spectral tables, with no assertion of Wilson realization or simultaneous spatial enlargement. The [rational checks](critic142.py) include both branches, a negative transformed entry, the full permutation identity and the doubled lists. As in the orientation test, a true additional neutral level with $ME\to0$ defeats the hypothesis irrespective of overlap.
 
 The motivating sector projection appears in Ofer Aharony, Nathan Seiberg and Yuji Tachikawa, [§6.2, final paragraph](https://arxiv.org/pdf/1305.0318#page=44). Equation (2) here is a direct finite Fourier calculation. A search of main and open PRs for Wilson electric, magnetic and crossed comparisons and of the literature on finite twist inequalities gave no additional physical estimate used here. Tatsuhiro Misumi's [abstract and §II C, Theorems 1–2](https://arxiv.org/pdf/2612.00849#page=9) treat a fixed compact size with a magnetic flux in two compact directions. No bound on the increasing ordinary cubes is imported.

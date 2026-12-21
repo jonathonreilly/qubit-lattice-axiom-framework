@@ -120,11 +120,39 @@ def control(t, high):
             assert diag-1 > 4*r  # deleting the quadratic allowance fails
 
 
+def second_coefficient(k):
+    t = F(1, k)
+    u = t*t
+    a = (1-u)/(1+u)
+    # Bound sqrt(a) rationally. Check the doubled table exactly.
+    lo, hi = 1-u, 1-u/2
+    assert lo**2 < a < hi**2
+    w2 = [(1+u)**3 * a**z.bit_count() for z in TWISTS]
+    check_transform(w2)
+    f2 = coeff(w2)
+    for b, q in product(R, repeat=2):
+        if q == 0:
+            expected = a**b.bit_count()
+        else:
+            count = k**(2*(q.bit_count()-1))
+            expected = a**b.bit_count() * t**2 / count
+        assert f2[b, q] == expected
+    def r(x):
+        return (1+3*t)*(1+x)**2 / 4-1
+    def excess(x):
+        return t*((1+x)**3-1)
+    assert 0 < r(lo) < r(hi) < F(1, 100)
+    assert excess(lo) > F(7, 3)*r(hi)
+    assert excess(hi) < F(7, 3)*r(lo) + 12*r(lo)**2
+
+
 if __name__ == "__main__":
     # No permutation symmetry. Catches the wrong pairing of electric/magnetic bits.
     check_transform([F(j*j*j-7*j+3, j+1) for j in TWISTS], positive=False)
     for hi, denominator in product([False, True], [1024, 1701, 10000]):
         control(F(1, denominator), hi)
+    for k in (1024, 2001, 10**6):
+        second_coefficient(k)
     r = F(1, 100)
     assert 112 <= 24*3*(2-8*r)*(1-8*r)**2
     assert 4*F(1, 182)+24*F(1, 182)**2 <= F(1, 44)
@@ -133,4 +161,4 @@ if __name__ == "__main__":
     assert F(7, 3*107)+12*F(1, 107)**2 > F(1, 44)
     assert 2*(1+F(1, 108))+F(1, 2) < 3
     print("CR142: four orientations, both charge cases and doubled powers passed")
-    print("Adverse controls: signed transformed entry, linear 4r and thresholds 1/181, 1/107")
+    print("Adverse controls: signed transformed entry, both linear bounds and thresholds 1/181, 1/107")

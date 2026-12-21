@@ -72,7 +72,7 @@ where $\nu_\pm$ are joint spectral measures of $R_0^L$ and $U_0(Le_j)$, $j\in I$
 Given $k\ne0$ choose $i\in I$ with $|k_i|=\|k\|_\infty$. First let $k_i>0$. The same sum (4) in direction $i$ is exactly
 
 $$
- \left\langle [\tau_{be_i}J_iJ_0 F]_i,\
+ \left\langle [\tau_{be_i}J_iJ_0 F]_i,\quad
  R_i^{(k_i-1)L}U_i(L(k-k_i e_i))\,g(U_i(Le_0))\,v_i^+\right\rangle .
 $$
 
@@ -133,6 +133,33 @@ $$
 $$
 
 To see this, take the cutoff limit of the pairing at fixed time $T$ first. The contribution off the exact atom is bounded by the geometric mean of the two off-atom estimates (7), by Cauchy using half the wait on each input. It vanishes as $T\to\infty$. This proves (9), and projected generators span the kernel by density. Consequently simplicity on this system is equivalent to vanishing limiting phase variance for each centered generator. No extra invariant arises from a band shrinking onto zero. The actual phase variances on arbitrary mixtures are not estimated here.
+
+## 4b. A sufficient distributional match away from contact
+
+Suppose $w/m\to W_0$ and $b/m\to B>0$. For each selected axis $i$ including time, and each $X=F,J_iF$, form the reflected pair distribution in physical translation coordinates
+
+$$
+ \mathcal C_{m,i,X}
+ =m^{-4}\sum_{n\in\mathbb Z,\ k\in\mathbb Z^3}
+      \langle J_i X,\tau_{ne_i+k}X\rangle_{\rm raw}\,
+      \delta_{(n/m,k/m)}
+ \tag{10}
+$$
+
+with $k$ tangential to $i$. Distributional convergence in a neighborhood of $(W_0+5B/4,0)$ suffices for boundedness of the corresponding return in (1). In particular convergence solely on such **strictly separated** patches, tested on each whole word, suffices for (7) and simplicity on the selected phases. This uses no values or subtractions where the words overlap.
+
+In fact pick a smooth nonnegative probability bump $a$ supported inside $(W_0+B,W_0+3B/2)$ and a real compactly supported smooth tangential function $f$ as in [SM97a (2)](smear97a.md) with $\widehat f(P)\ge c e^{-\epsilon |P|_1}$ and $12\epsilon<B/4$. Their product can be supported inside the given patch. SM97a obtains the latter function by a scaled compactly supported autocorrelation, using a product of the transforms of independent truncated exponential readings at dyadically shrinking scales. One uniform upper on $\mathcal C_{m,i,X}(a\otimes f)$ suffices.
+
+Indeed for large $m$ every sampled $n$ exceeds $w$. In the joint spectral measure of $[X]_i$ with $E=-m\log R_i$ and principal one-step tangential angles $p$, the test multiplier is
+
+$$
+ \left(m^{-1}\sum_n a(n/m)e^{-(n-w)E/m}\right)
+     \sum_{\ell\in\mathbb Z^3}\widehat f\big(m(2\pi\ell-p)\big)
+       \ \ge\ c' e^{-2bE/m}.
+ \tag{11}
+$$
+
+Poisson summation gives the second factor, all aliases are nonnegative and the principal one is at least $c e^{-12\epsilon E}$ since $m|p_j|\le4E$ by MA53 as in SM97a §2. The sampled time weights have sum tending to one after division by $m$, and $2b-(n-w)\ge Bm/3$ eventually on their support. At infinite energy both sides vanish. Integrating (11) bounds precisely $\|[\tau_{be_i}X]_i\|^2$. Thus the information required for (7) can come entirely from separated Euclidean distributions, even for a divergent contact renormalization. The actual distributional convergence of proposed interacting Wilson fields remains open.
 
 ## 5. Controls and distinctions
 

@@ -13,6 +13,8 @@ lease_until: 2026-12-21T12:17:00Z
 
 [CF133 (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/contact133.md) extends the kernel calculation to mixtures with the reflection and cone inputs. On the stated generators the remaining zero-energy space consists precisely of the limiting phase means. There is no estimate of the actual phase variance of an arbitrary proposed matched family.
 
+**Earlier period and distributional match.** [SH133 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/shell133.md) divides out the same internal Gibbs weights at every width. Only links touching the shell need an inverse crossing. In SP132 replace $(1+\beta)m^8\log^4(2+t)$ by $[(1+\beta)m^6+\log(1+\beta)m^7]\log^3(2+t)$ in the little-oh condition on $t$. For a continuum family, [CF133 (10)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/contact133.md) shows one smooth test on each strictly separated patch can pay the vacuum bounds without control at contact. Test the actual limits on all the required products. Their existence, the desired heat upper and totality remain open.
+
 ## Obligations
 
 - open: matched-edge -> continuum contract

@@ -79,7 +79,7 @@ $$
 
 ## 4. One late period and the cost of the comparison
 
-Take the spatial limit first at fixed $m,\beta,n,J$, with $n\ge6$ even. Write $a(n)=\lim_s G_n/V$ and $b^\pm(n,J)$ for the upper and lower limits of $b_{n,J,s}$. No existence of the entropy density limit is needed. For even $n\ge6$ at $k=n,n+2$,
+Take the spatial limit first at fixed $m,\beta,n,J$, with $n\ge6$ even. Write $a(n)=\lim_s G_n/V$ and $b^\pm(n,J)$ for the upper and lower limits of $b_{n,J,s}$. No existence of the entropy density limit is needed. At $k=n,n+2$,
 $$
  a(k)\le 2a(k)-a(2k)\le b^-(k,J)+3\epsilon_J,\qquad
  b^+(k,J)\le \tfrac k2 a(k-2)-(\tfrac k2-1)a(k).                     \tag{6}
@@ -88,7 +88,7 @@ In particular $b^+(n+2,J)\le(1+n/2)a(n)$. On the input sequence of SP132 take on
 $$
  J=\left\lceil K_d\,t/\log(1+t/(1+\beta))\right\rceil
 $$
-with $cK_d>d+1$ works at both periods with $\epsilon_J\le e^{-d(t+2/m)}$ eventually, choosing $cK_d>d+1$ with $c$ from (4). Indeed $J/(1+\beta)\to\infty$ and $J\log(J/(1+\beta))\sim K_dt$. Thus $D_J=O(J^3)$, $q=O(\log(2+t))$ and $\log n=o(t)$.
+works at both periods with $\epsilon_J\le e^{-d(t+2/m)}$ eventually, choosing $cK_d>d+1$ with $c$ from (4). Indeed $J/(1+\beta)\to\infty$ and $J\log(J/(1+\beta))\sim K_dt$. Thus $D_J=O(J^3)$, $q=O(\log(2+t))$ and $\log n=o(t)$.
 
 For $0<g<d$ an upper $b^-(n,J)\le e^{-gt+o(t)}$ suffices for $a(n)\le e^{-gt+o(t)}$. Conversely this last upper gives $b^+(n+2,J)\le e^{-g(t+2/m)+o(t)}$. Existence of one eligible sequence for the positive test is therefore equivalent to existence for the signed test, allowing the two-step displacement. No estimate of $b^+(n,J)$ from $a(n)$ at exactly the original period was used. At fixed side every order gives the same full sum before truncation and satisfies (5) after it.
 

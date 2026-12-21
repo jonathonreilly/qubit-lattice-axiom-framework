@@ -5,6 +5,10 @@ lease_until: 2026-12-21T14:57:00Z
 
 ## State of attack
 
+**Adjacent closings, round 137.** [SH137 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/shell137.md) controls an additional $H(4q^3-5q^2+1)$ plaquette closings, including adjacent layers, on the normalized Wilson circle for **both** NP137 tests. Two private path products bound the observed long loop and its remaining color frame jointly. One conditional likelihood loss pays for all subsequent closings inside each block. With $q=b+1$ and $b\asymp\sqrt R$ in its example this includes order $R^{11/2-\epsilon}$ new short closings at vanishing total mean cost. The exponent uses the untransported annulus and the stated calibration assumptions. The one-arm control fails even though its long loop alone is uniform. See the [diagnostic](../../../../../research/mass-gap/ym4d-20261215/followup/shell137.py).
+
+**What remains.** Retain the enlarged prefix and attack the wide prism layers. Once both private paths are used up the two-color estimate no longer applies. The remaining order-$s^3$ clipped sum must still satisfy one row of NP137 (6), for instance $1/48$ under the projected law with the explicit $M\le 2^{-30}s$ from CR137. Small mean cost per link does not suffice. The slow hidden neutral bit is unaffected by these local bounds.
+
 **Nonisolated mass, round 137.** [EA137 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/match137.md) replaces the isolation condition of SS136 by an atom at squared mass $a^2\ge0$ for a centered bounded buffered mark and a finite punctured logarithmic moment of order $q>1$. Six insertions control the cost of real-time displacement by the averaging width. Two telescoping comparisons recover the two-packet isometry on the stated SS136 inputs. A separate massless factor can leave all the selected returns unchanged. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/match137.py) include the six-slot estimate and long waits. Test whether $Q_\infty>0$ for the calibrated mark and whether the near-diagonal remainder has that moment. No isolated state, atom, interaction, totality outside the completion or gap is inferred. The decisive upper remains the dense comparison in NP137 (6) at CR137's aspect.
 
 **Positive moments at five lengths, round 137.** [CR137 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic137.md) replaces the auxiliary-rank propagation of J9/SP136 by P9.3's individual crossed weights, the pressure limits and a second-difference iteration. If $\theta(u;n^3)\le1/4$ on one even spatial side $n$ with $4\le u\le 2^{-30}n$, the full pressure is at most $CT^{-3}e^{-T/(2^{19}u)}$ for $T=2^j n$. Crucially, use twice the current time in the estimate of the top slope. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic137.py) test the constants and the loss under omission of the second power. The square root cannot be removed by the five moment data alone.
@@ -416,6 +420,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SH137 given RR114i, HW114i, PF115, FP136, CP110 and NP137 for the projected law -> joint-heat, adjacent double cubes after long pins
 - argued: EA137 given SS136 §§1–3, MC55, DP135 and the atomic and logarithmic conditions -> matched-edge, two-packet component at a nonisolated mass
 - argued: CR137 given P9.3 and TP65 pressure limits -> force-rate, one neutral seed propagated with an explicit aspect and no auxiliary rank iteration
 - argued: NP137 given CB136, ST134, FP136, BR136 and LC135 with their size inputs -> joint-heat, direct neutral forecast and half-circle comparison

@@ -1,0 +1,7 @@
+six-link per site: planar 6, two nonparallel faces 12, other 4
+perimeter-only control: 18 rejected by walk count 22
+zero-momentum top 104/3 quadratic loss 7/3
+drop one cross path per pair: rejected top 80/3
+side 12 uncentered uniform mode 20734 centered -2
+side 14 uncentered uniform mode 32926 centered -2
+nice and peak RSS bytes 10 16302080

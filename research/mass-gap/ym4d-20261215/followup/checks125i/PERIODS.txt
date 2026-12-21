@@ -1,0 +1,2 @@
+36 periodic comparisons on sides 7 to 24, exhaustive side 7 at period 2
+9 hidden-tile tests, all 9 fail if the density cost is dropped

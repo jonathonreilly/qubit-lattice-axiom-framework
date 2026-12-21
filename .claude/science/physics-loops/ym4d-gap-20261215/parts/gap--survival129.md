@@ -11,6 +11,10 @@ lease_until: 2026-12-21T08:18:00Z
 
 [Bridge control](../../../../../research/mass-gap/ym4d-20261215/followup/critic129.md). A finite strictly positive reversible model preserves the entire visible label process and a positive physical gap while changing a uniform refreshed-bridge escape to vanishing escape. Test the physical dynamics before treating slow redraws as evidence against a gap. This does not refute BR128 on Wilson.
 
+[PM129 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/match129.md). Under PH70 test the actual conditional variance of clipped future shell probabilities given the preceding spatial row. Seek a positive lower after multiplication by $m$ and division by the squared norm, uniformly over the spatially smooth class (2). Test the six simultaneous color products as a sufficient lower only.
+
+[RE129 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/rare129.md). At stride one draw two independent middle surfaces conditioned on the event. Seek a lower $c/m$ on the mean of the smaller of their two conditional exit probabilities. The estimate is sufficient, and allows concentrating on the visible levels. A mean exit at that scale alone fails on all small levels of a gapless cycle.
+
 ## Obligations
 
 - open: Uniform physical loss at a fixed interval including every surviving rare family -> matched-edge

@@ -72,3 +72,26 @@ For intermediate integer lengths beyond $n+2d$ interpolate the upper values of $
 Use [NF138](match138.md) for the stationary law and [AP138](application138.md) at the finite calibration with length $D=1024M$, since $8\mid320M$ and $320M\le n/32$. On those inputs with $n=O(m)$ and $M/m\to A>0$ the buffered local completion has a simple vacuum and centered edge at least $1/(1024A)$. The bound applies after any wait. A single neutral level of lattice energy at most $4\pi/n$ already contributes more than $1/4$ in (1), as does a level with $M E\to0$, irrespective of its overlap with a chosen observable. No finite charged gap is asserted.
 
 The smaller sufficient aspect still requires a much larger physical volume than G4 at its minimal aspect. Prefer G4 for bounding the seed by direct integration. Use (1) where only a cube law is accessible. The initial excess bound on the calibrated sequence is unproved for either test. This calculation does not give totality in a larger Hilbert space, identify a continuum interacting field, or address general gauge groups.
+
+### Sharper time and concurrent cube result
+
+After this calculation we found the concurrent [one-box proof](onebox138.md) on the same aspect. Both arguments use convexity of the ordinary top correction. That proof reaches the larger band through $6n$ for G6. These are overlapping methods with no independent verification.
+
+For the narrower band needed by G4 one can shorten the final time further to $256M$. Keep $1+\alpha$ from the top exponential on the left in (3), so that
+$$
+        (1+\alpha)(r\alpha)^2/4\le F(\alpha).
+$$
+For positive $\alpha$, divide both sides by $\alpha$. The left increases and the right decreases. Thus it suffices that $(1+a)(ra)^2/4>F(a)$, with $\alpha=0$ immediate. Replace the rows of the first and second tables respectively by the following tuples in the same column order.
+
+$$
+\begin{array}{rrrr}
+1& .25&1.6095&.39908\\
+2&.15927&1.5341&.2907\\
+3&.15674&1.532&.288\\[3pt]
+39&9.38\cdot10^{-8}&.046&.00251\\
+97&3.409\cdot10^{-7}&.098&.01277\\
+256&1.0044\cdot10^{-5}&.324&.217
+\end{array}
+$$
+
+The [rational check](single138.py) includes both schedules. This gives $\theta(256M;B)\le .217$ through $4n$, hence length $4096M/5$ and rate $5/(4096A)$ in §3. The original cube must still pass (1). For instance one may use [FD138 (1)–(2)](lifts138.md) on just that cube with its own law at $M$, under the additional divisibility, running and physical scaling assumptions of [FR138](finite138.md). Its proof of the excess bound is per shape. The one-cube alternative trades one law for the much more restrictive aspect.

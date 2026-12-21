@@ -6,6 +6,8 @@ Labels: PROVED (by hand here, unchecked), ON FILE (row named), ARGUED, GUIDE (fl
 
 **Nothing here proves the crux. The band endpoints do not move.**
 
+**Update, same day (row 2535): the first decisive step of section 2 was run and its stop rule is met. The first-choice ranking below is withdrawn. See `library/opus56-largen-attack.md`.**
+
 ## 1. What the problem looks like after the failures
 
 1. The seed is one inequality on one finite box, Phi_2(D) <= 1/100 (S1a, S1b). Propagation in volume is done (S12; S5 (i) for every compact simple G, proved, unchecked).

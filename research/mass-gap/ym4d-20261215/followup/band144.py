@@ -2,7 +2,7 @@
 
 from fractions import Fraction as F
 from itertools import product
-from math import cosh, exp, factorial, isclose, log
+from math import comb, factorial
 
 
 def dot(x, y):
@@ -19,16 +19,23 @@ def projection_cost():
     # The two sign arrays have the same one-dimensional marginals.
     # Their squared projections on the constant direction are very different.
     n = 6
-    h = 1 / 8
+    h = F(1, 8)
     iid = list(product((-1, 1), repeat=n))
     common = [(-1,) * n, (1,) * n]
-    for states, mass, mgf in ((iid, 1, cosh(h)**n), (common, n, cosh(h * n))):
+    for states, mass in ((iid, 1), (common, n)):
         moment = F(sum(sum(x)**2 for x in states), n * len(states))
         assert moment == mass
-        computed = sum(exp(h * dot(x, y)) for x in states for y in states)
-        assert isclose(computed / len(states)**2, mgf, rel_tol=1e-12)
-    assert log(cosh(h)) < h**2 / 2
-    assert log(cosh(512 * h)) / 512 > 0.9 * h
+        values = [dot(x, y) for x in states for y in states]
+        for k in range(n + 1):
+            prob = F(values.count(n - 2 * k), len(values))
+            target = F(comb(n, k), 2**n) if states is iid else F(k in (0, n), 2)
+            assert prob == target
+    # Independent signs have log moment at most n*h^2/2 by
+    # coefficient comparison between cosh(h) and exp(h^2/2).
+    for k in range(1, 16):
+        assert factorial(2*k) >= 2**k * factorial(k)
+    # Common signs give cosh(512*h) >= exp(512*h)/2. Use log(2) < 1.
+    assert h - F(1, 512) > F(9, 10) * h > h**2 / 2
     print("projection cost and common-sign obstruction passed")
 
 

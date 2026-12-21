@@ -1,0 +1,19 @@
+# Local sign choices on the projected transfer
+
+21 December 2026. Companion to the [active part](gap.md) and [contract](../GOAL.md). The supplied four-dimensional pure isotropic Wilson SU(2) model is used throughout. All arguments here await independent verification.
+
+## State of attack
+
+[LS139 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/localsigns139.md) replaces the spatial and temporal sign sums in the neutral heat by local decisions on projective links. Retain spatial exactness and the actual temporal affine constraints. Radius one gives relative heat error $O(MV\beta^6 e^{-3\beta})$ and radius three gives $O(MV\beta^8 e^{-4\beta})$ when the respective errors are small. Both vanish at the first finite crossing of CQ111 on the four G4 shapes. The repeated tilt in (7) gives a spatial exponential moment under the square of **every** neutral state in a fixed upper transfer interval, even with no heat bound. The comparison for physical powers is in operator norm. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/localsigns139.py) are finite algebra only.
+
+**Decision.** Keep the deterministic projective rule. The old all-positive lift requirement does not enter and the normalized upper has not been shown. Full magnetic tests and both temporal halves are essential. A parity-even zero-deleted massless oscillator survives with no sign errors. The strongest remaining counterexample thus lives entirely in the continuous variables.
+
+## Obligations
+
+- argued: local-signs given the mixed-orientation fold, TM138 and the MP112 gate lower bound for the scale -> joint-heat, same-period comparison on the actual projected Wilson boxes
+- open: joint-heat -> strict uniform upper below $5/4$ for the normalized heat in LS139 (3) at the AP138 crossing on every G4 shape, or the signed FD138 score with its original rare records
+- open: interacting-match -> totality and physical identification beyond the strictly buffered completion
+
+## Requests
+
+- gap: carry the above estimate and next obligation into the [active part](gap.md). Check LS139 (2), (4), (6) and (7), especially local ties, magnetic periods, the original Perron divisor and the repeated-set tilt.

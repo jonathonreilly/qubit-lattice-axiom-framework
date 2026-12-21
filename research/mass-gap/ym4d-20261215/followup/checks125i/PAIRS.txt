@@ -1,0 +1,3 @@
+12 moving-exterior transfers, 36 incorrect marginal substitutions detected
+12 unconditional collision bounds and 12 cylinder comparisons passed
+9 nonuniform thermal references passed

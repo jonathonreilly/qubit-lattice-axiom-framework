@@ -3,6 +3,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## State of attack
 
+**21 December 2026 UTC.** [AC125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/match125.md) removes the lift flag for the full raw second-norm completion on its inputs by filling a cut in a wider collar at a fixed ratio of radii. It gives no height control. [IQ125 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor125.md) reduces the $o(S)$ cost to a lower likelihood quantile of inverse-polynomial mass on a single pair of translated grids. Its converse for the full slab can move the period by $o(m\log S)$. Prove that quantile estimate on the phase calibration or bound small-set returns for the unbounded adjoint readings. Neither the heat upper nor the interacting identification or independent checks follow.
+
 **21 December 2026 UTC.** [ST125 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/strip125.md) gives joint chord tails $\exp(k(C-c\beta\eta^2/b))$ for $k$ paths of length at most $b$, disjoint within each crossing, $\eta\le c_0/b$. Nonlinear Gaussian shifts and an even Schatten comparison permit $b^5\log(2+\beta)\le c_*\beta$ in NW124 on the remaining inputs. Test transport across many steps with both shifted grids retained. This does not price their surviving common information, exclude massless controls or settle the continuum problem.
 
 **21 December 2026 UTC.** [Round 124 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sources124-slow.md) targets $I(C_0;C_1)=o(S)$ for the neutral adjoint wall bands at a sufficiently large fixed $C$, $L\sim Cm\log S$, on MP112’s moving volume-first phase. On MA63, PE55 and the stated inputs this gives a simple vacuum and edge at least $2/C$ on the bounded buffered completion. The motion witness forces $\log Z_L^0\gtrsim S$ for $C<2/E_*$ on those inputs. Next apply (3) to transport between shifted grids, bounding the joint signal through the intervening layers. Do not multiply marginal tails. The required information upper, full raw rate, interacting identification and independent checks remain open.
@@ -615,6 +617,8 @@ lease_until: 2026-12-21T04:13:00Z
 
 ## Obligations
 
+- argued: AC125 given AC123 and PX114i, IQ125 given NW124 -> matched-edge, joint-heat
+
 - argued: ST125 on the stated finite torus, with CW124 and NW124 for its wall application -> joint-heat
 
 - argued: AP118, LT118 and the fixed-window comparison in Round 118 §1 under the specified pressure and likelihood inputs -> matched-edge, joint-heat
@@ -1026,3 +1030,5 @@ lease_until: 2026-12-21T04:13:00Z
 - Check the MP112 motion lower with the actual two delays, the additive pressure correction, the mixed Gaussian derivatives of order p, and the bounded versus raw completion distinction.
 
 - Check ST125 on overlapping paths across different steps, both positivity hypotheses, event kernels with negative spectrum and the gauge change inside the trace.
+
+- Check AC125 at collar corners and restarts, under a squared input. Test IQ125 against a vanishing affinity and rare events sensitive to the choice of period.

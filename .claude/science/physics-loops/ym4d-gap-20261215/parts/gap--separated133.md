@@ -15,6 +15,8 @@ lease_until: 2026-12-21T12:17:00Z
 
 **Earlier period and distributional match.** [SH133 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/shell133.md) divides out the same internal Gibbs weights at every width. Only links touching the shell need an inverse crossing. In SP132 replace $(1+\beta)m^8\log^4(2+t)$ by $[(1+\beta)m^6+\log(1+\beta)m^7]\log^3(2+t)$ in the little-oh condition on $t$. For a continuum family, [CF133 (10)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/contact133.md) shows one smooth test on each strictly separated patch can pay the vacuum bounds without control at contact. Test the actual limits on all the required products. Their existence, the desired heat upper and totality remain open.
 
+**Final period improvement.** [SM133](../../../../../research/mass-gap/ym4d-20261215/followup/shellmore133.md) uses normalized temporal crossings only in the auxiliary norm, preserving Haar at its last argument. [RF133 (8)](../../../../../research/mass-gap/ym4d-20261215/followup/refinement133.md) reduces the SP132 condition further to $W_m D_m^3=o(t)$ with $W_m=(1+\beta_m)m^6+m^7$ and $D_m=1+\log(2+m)/\log(3+m/(1+\beta_m))$. In particular $(1+\beta_m)m^7=o(t)$ suffices. This is a lower requirement on the test duration, not a heat upper. Test CA133 on this shorter period against slow hidden directions.
+
 ## Obligations
 
 - open: matched-edge -> continuum contract

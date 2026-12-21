@@ -3,6 +3,8 @@ lease_until: 2026-12-21T01:18:00Z
 
 ## State of attack
 
+**21 December 2026 UTC.** [PA122 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor122.md) bounds the simultaneous spectral error of matching a list of independent Wilson antipodal pairs after scrambling one side. One posterior over complete permutations pays for every tested class. Test whether two disjoint classes can both retain nearly the top value after the common truncation in (6). [MB122 (2)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/match122.md) gives a one-face enlargement with Lipschitz constant $C\sqrt{1+\beta}$ representing every unit-bounded buffered local reading in the reflected space. At logarithmic running the raw many-path amplitude disappears. Test the angular reading on the conditional mean field in (6) on the same trajectory. Bounds on the slowest level, nonzero motion, interacting identification and independent review are still open.
+
 **21 December 2026 UTC.** [PH122 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/path122.md) gives a whole-history heat upper from one favorable event. A two-link affinity bound charges the actual signed rotation including its time extension. At polynomially bounded $\beta\le m^{25/4}$ a step rotating a fixed fraction of the interior in one orientation by a fixed noncentral amplitude has uncorrected affinity contribution at most $C\exp(-c m^{123/4})$ in the stated logarithmic geometry, even on selected histories. Try the corrected or marginalized trial in (3). [PR122 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/patch122.md) prices continuous patches and bounds the amplification of the quadratic certificate from both sides. Test the projected force on those sections, and the lower tail of the initial log likelihood in PH122 (5). Neither a uniform loss nor the two TL122 inputs follow.
 
 **21 December 2026 UTC.** [TL122 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/lifts122.md) charges the two spatial separations at their own lags. Given NZ119's other inputs, $\limsup Z^0_T<2$ at $T=mS^{a+o(1)}$, $0\le a<1$, allows an early neutral log heat $S^{\delta+o(1)}$ for any $\delta<3-2a$ at $2d/m\sim C\log S$. The bounded buffered completion then has a simple vacuum and edge at least $(3-2a-\delta)/C$, with better bounds in the first two ranges. The massive control can have early power two. The zero-deleted massless gas fails and a hidden slow sign defeats the late test. For joint-heat try [EV122 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/evolve122.md) on those two periods, retaining the true backward hit probabilities. Neither physical input, nontrivial total matching nor independent verification follows.
@@ -767,6 +769,8 @@ lease_until: 2026-12-21T01:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge PA122 at tiny stationary mass, including log cancellation on deleting a true pair. Check the four oriented corner factors and support disjointness in MB122 (5a)–(5b).
 
 - Check the conditional pair curvature, the time-boundary fields and the sparse old-row trace Hölder bound in PH122. Check the marked neutral rectangle and the transported Hessian signs in PR122.
 

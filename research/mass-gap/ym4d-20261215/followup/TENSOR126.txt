@@ -1,0 +1,2 @@
+tube CMI 0.485541494, bad-block CMI 0.700599581, denominator cost 1.079511638 <= label entropy 1.250633727
+perfect copies, signed errors, disintegrations and erasure control passed

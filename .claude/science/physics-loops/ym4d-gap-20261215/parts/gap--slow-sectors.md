@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max125
-lease_until: 2026-12-21T04:13:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max126
+lease_until: 2026-12-21T05:17:00Z
 
 ## State of attack
+
+**21 December 2026 UTC.** [ET126 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor126.md) removes the second moment and lower cutoff on a tilt. With the stated padding and mesh, the neutral log heat is at most $\log k+(1+\epsilon)\log(1/r)+m^{-A}$ for every positive signed rank saving $r$. Charge failed tubes and large curvature components before discarding each wall. [CR126 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic126.md) adds a two-gap obstruction for complete slabs and shows a shift by two slab widths can be necessary under positivity alone. Seek $\log k+\log(1/r)=o(s)$ on the MP112 calibration at large fixed $C$, or use (6) with small tilted label information on just one wall. Test exchange of the actual adjoint records after integrating out both histories. The short heat upper, raw edge, interacting identification and independent checks are open.
 
 **21 December 2026 UTC.** [Round 125 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources125-slow.md) allows a first-norm saving $\exp(-U)$, $U=\sqrt b\log m$, for the joint adjoint wall density at $\log k=o(s)$, $s=m^{12}$. Padding $O(bU)$ and thickening $O(\sqrt b)$ retain sparsity per layer. Seek an actual submeasure of mass $\ge2e^{-U}$ admitting a common signed rank-$k$ approximation within half its mass, at a sufficiently large fixed $C$ on the MP112 phase. Check (2) if the early cost exceeds $s$. LT125 loses its gain at allowed logarithmic running. The rank upper, full raw rate, interacting identification and independent checks are open.
 
@@ -624,6 +626,8 @@ lease_until: 2026-12-21T04:13:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: ET126 given NW124, CW124, ST125, WS124 and RK125, CR126 given ET126 for the Wilson application -> joint-heat, matched-edge
 
 - argued: Round 125 (1)–(2) given ST125, NW124, RK125 and TL125 on their listed inputs -> joint-heat, matched-edge
 

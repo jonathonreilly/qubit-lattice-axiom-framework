@@ -123,3 +123,21 @@ if __name__ == "__main__":
     test_fold()
     test_prefix()
     test_nonabelian_tree()
+
+
+def test_relative_loss():
+    # Leading minors after deleting the last endpoint. The off-diagonal
+    # cofactor is 15**n. Compute the extremal polynomial separately.
+    d0, d1 = 1, 17
+    a = Q(1, 16)
+    z = (1+a)/(1-a)
+    t0, t1 = Q(1), z
+    for n in range(1, 151):
+        assert Q(15**n, d1) == 1/t1 == Q(2*15**n, 25**n + 9**n)
+        d0, d1 = d1, 34*d1-225*d0
+        t0, t1 = t1, 2*z*t1-t0
+    print("Gaussian corner equalities", n)
+
+
+if __name__ == "__main__":
+    test_relative_loss()

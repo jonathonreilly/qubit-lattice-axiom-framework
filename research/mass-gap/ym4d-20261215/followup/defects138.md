@@ -123,3 +123,32 @@ Alternatively report on each transformed chord only the independent symbol of [C
 This reduces the observed variables in the dense posterior formula without requiring a cheaper sampler for the physical field. A single conclusion about one period still requires cancellation between the two posteriors. In particular, a shared finite symbol can carry the slow bit. The projected sufficient test of NP137 (6) uses $1/48$ at $M\le\eta s$, and the same ordinary forecasts admit $1/1700$ at $10M\le\eta s$. These are distinct from the requested $1/3000$.
 
 The two-copy mechanism was motivated by J. van den Berg and C. Maes, [Disagreement percolation in the study of Markov fields, pp. 749–750](https://doi.org/10.1214/aop/1176988728). Their setting is background. The expansion, joint tails and conditional geometry used here are as above. [Finite checks](defects138.py) exercise the sign expansion and posterior projection. Same-lineage criticism prompted the common halo, the separate face assignments and the use of averaged TV.
+
+## 7. An error relative to the loss after arbitrary waits
+
+Here is a separate stationary comparison. It uses **all** of [CG137 §6](period137.md)'s record $\mathcal B$, including the exact exceptions and random temporal offset. It does not use the averaged deletion of §§1–6, which need not respect relative errors on rare states. Work at fixed cutoff and finite spatial side in the ordinary stationary cylinder, with Perron Markov operator $P$ and gauge-invariant row functions. Take $f=P^j g$ for any $L^2$ centered neutral $g$ and integer $j\ge0$. Put $J_i f=E[f(X_i)\mid\mathcal B]$, $C_n=\operatorname{Re}\langle J_0 f,J_n f\rangle$ and $c_n=\langle f,P^n f\rangle$. For $n\ge1$, $a=(c/C)h^{-4}\in(0,1)$ from CG137 (9),
+$$
+ |c_n-C_n|\le \rho_n(\|f\|^2-C_n),\qquad
+ \rho_n=\operatorname{sech}(2n\operatorname{artanh}\sqrt a)
+           \le 2e^{-2n\sqrt a}.                                      \tag{5}
+$$
+Thus the **loss** $1-c_n/\|f\|^2$ for a nonzero waited state is between $1\pm\rho_n$ times the analogous record loss, even for an arbitrarily small loss. This applies at $n/m\to A>0$ if $h^2=o(m)$. Two independent completions given the *same* entire record realize $C_n$. A common completion gives $c_n$.
+
+**Proof.** First freeze the exterior of a finite band as in CG137 §6. In its product of free balls let $d\nu=e^{-U}dx/Z$. On vector fields $v$ in $H^1$ tangent on each face (only block $e$ tangent on its own sphere), set
+$$
+ D(v,w)=\int(\partial v:\partial w+C\beta v\cdot w)\,d\nu+
+ \sum_e\int_{\partial_e}v_e\cdot w_e\,d\nu_\partial/r_e ,
+$$
+where $r_e$ is the ball radius and the surface density uses the same weight and divisor. Work first over the reals. In the volume term replace $C\beta I$ by $U''$ to obtain $A(v,w)=D(Mv,w)$. Then $aI\le M\le I$ in $D$. For smooth $F$ let $x_F$ be the $D$ representative of $w\mapsto\int\nabla F\cdot w\,d\nu$. One has
+$$
+                 \operatorname{Cov}_\nu(F,G)=D(x_F,M^{-1}x_G).
+$$
+Indeed solve $Lu=G-\nu G$ with zero normal derivative for $L=-\Delta+\nabla U\cdot\nabla$. Integration by parts gives $A(\nabla u,w)=\int Lu(-\operatorname{div}w+\nabla U\cdot w)\,d\nu$. On face $e$, differentiating the Neumann condition tangentially gives $\partial_{\mathbf n}\nabla u\cdot w=-\nabla_e u\cdot w_e/r_e$. All other blocks have zero normal derivative there. To justify the formula at corners, use the product Neumann Laplacian basis on balls. The weak solution belongs to the unweighted Neumann graph domain since $\nabla U$ is bounded at this fixed geometry. Finite spectral sums converge in that graph norm and in $H^2$ by the unweighted version of the same integration identity on smooth sums with $w=\nabla u$ and nonnegative boundary term. Traces then converge too. Thus $M\nabla u=x_G$, yielding the identity.
+
+The form $D$ is diagonal in the **vector index** even though fields depend on every coordinate. Hence $x_F$ is supported on the derivative indices of $F$. Applying $M$ extends that support by at most one plaquette step by locality of $U''$. For two rows $n$ apart in the tree frame, no polynomial of degree $n-1$ in $M$ can pair the representatives. Gauge invariance lets one use the same transformed row links. With $T_n$ the first-kind Chebyshev polynomial use
+$$
+ r(x)=T_n((1+a-2x)/(1-a))/T_n((1+a)/(1-a)).
+$$
+Subtract $(1-r(x))/x$ from $1/x$. The remaining pairing is bounded by $\rho_n\sqrt{\operatorname{Var}_\nu F\operatorname{Var}_\nu G}$ by applying Cauchy to $M^{-1/2}x_F,M^{-1/2}x_G$. Complexification gives the same result. Pass to the whole record at fixed side and cutoff by the vanishing boundary oscillation of CG137 §6 on smooth marks, then by $L^2$ approximation. Offset stationarity gives equal expected conditional variances $\|f\|^2-\|J_0f\|^2$ at both times. Cauchy first on those variances and then on the two record means proves (5).
+
+**Checks.** The Gaussian path precision with diagonal $17,34,\ldots,34,17$ and neighbors $-15$ has spectrum relative to $32\operatorname{diag}(1,2,\ldots,2,1)$ in $[1/16,1]$ by edge squares. Its corner correlation equals $\rho_n$ at $a=1/16$ by tridiagonal cofactors, checked in the companion code. Compare [Johnsen (1.2)](https://arxiv.org/pdf/1703.10011#page=1), [Le Peutrec (1.13)](https://www.math.sciences.univ-nantes.fr/~lepeutrec/fr/Recherche_files/Brascamp-Lieb-Bdy-2.pdf#page=5) for smooth boundaries, and [Benzi, Boito and Razouk §9](https://people.cs.dm.unipi.it/boito/bbr13.pdf#page=45) for inverse decay. The product-face and relative-loss argument above is same-lineage work. No lower bound on the record loss has been obtained. A gapless extra bit explicitly retained in the record would obey (5) with equality of the two correlations. Neither (5) nor this test controls a trace by summing over an unbounded multiplicity.

@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max121
-lease_until: 2026-12-21T00:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max122
+lease_until: 2026-12-21T01:18:00Z
 
 ## State of attack
+
+**21 December 2026 UTC.** [TL122 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/lifts122.md) charges the two spatial separations at their own lags. Given NZ119's other inputs, $\limsup Z^0_T<2$ at $T=mS^{a+o(1)}$, $0\le a<1$, allows an early neutral log heat $S^{\delta+o(1)}$ for any $\delta<3-2a$ at $2d/m\sim C\log S$. The bounded buffered completion then has a simple vacuum and edge at least $(3-2a-\delta)/C$, with better bounds in the first two ranges. The massive control can have early power two. The zero-deleted massless gas fails and a hidden slow sign defeats the late test. For joint-heat try [EV122 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/evolve122.md) on those two periods, retaining the true backward hit probabilities. Neither physical input, nontrivial total matching nor independent verification follows.
 
 **21 December 2026 UTC.** [Round 121 §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/sources121-slow.md) bounds every center-sign trial in PS121 by $C\beta Ls^3\exp[-\beta/2+C\log(\beta)/(Ls^3)]$ in expected positive gain. This is negligible at both prescribed moving calibrations under their named inputs. For joint-heat test continuous patch rotations instead, retaining the signed boundary cost, or the integrated minimum of TM121. For matching, both prescribed single-tree marks fail at logarithmic running even in the gate transition window under MA54, MA63, LR114i (2) and the stated fillings. Test a different moving mark in the same law as the heat. The early upper, late strict loss, total interacting match and independent checks remain open.
 
@@ -763,6 +765,8 @@ lease_until: 2026-12-21T00:18:00Z
 - open: last-crossing -> matched-edge. Bound $J_B\le e^{-g aB}/12$ and every later $J_{2^kB}<1/400$ through $k<K$ in the same matched boxes with $aB\to\infty$. Charge absolute cost over the entire side. The upper in density alone misses one slow state.
 
 ## Requests
+
+- Challenge the three separate slab prices and line reflection in TL122, including the neutral outer comparison, and the stopping filtration and reverse probability in EV122.
 
 - Verify the calibration and pressure arguments at 52955895a and 5f28a7dc6, and the two normalized scalar traces at 57d675de0.
 

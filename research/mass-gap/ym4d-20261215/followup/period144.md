@@ -144,10 +144,10 @@ $$
 Only a fixed finite set of orders is needed. Marginalizing to the rows decreases the moment by Jensen. This proves (6) after applying (4) at $B$. The order $j$ is fixed before the limit. Compare the distinct rotation kernel and coloring in [PE62 §3](period62.md).
 
 **An explicit charge at aspect 64.** Now add [WP144 (1)](wp144.md) and the ordinary crossed enlargement used there. At $n=64t$, $t$ even and $\liminf\beta/\log t>\kappa$, we have $\liminf G\ge .0000558\cdot63^3=13.9526226$. In (6) first take this limit at fixed $j$, then let $j$ increase. For either the neutral or long orientation,
-$
+$$
              \liminf\int_{\tilde a}^{B}\mathcal D(s)\,ds
                  \ge13.9526226-\log 8>11.87.
-$
+$$
 For the ordinary choice the subtraction vanishes. This uses the interval of (6), which differs from that of (1). It does not assert uniform moment bounds as $j$ grows.
 
 ## 5. Replication and conditioning

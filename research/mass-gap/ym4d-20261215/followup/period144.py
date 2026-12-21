@@ -112,3 +112,10 @@ if __name__ == "__main__":
     replication()
     gauge_check()
     print("PW144 finite controls passed")
+
+# The charge on the longer-deletion interval, using log(8)<2.08.
+from fractions import Fraction as Rational
+from math import factorial
+x = Rational(208,100)
+assert sum(x**i/factorial(i) for i in range(13)) > 8
+assert Rational(558,10**7)*63**3 - x > Rational(1187,100)

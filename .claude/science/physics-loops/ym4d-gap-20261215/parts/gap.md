@@ -1,9 +1,13 @@
 # Wilson SU(2) mass gap
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-lead136
-lease_until: 2026-12-21T14:17:00Z
+lease_until: 2026-12-21T14:16:00Z
 
 ## State of attack
+
+**21 December 2026 UTC, round 136 handoff.** [FP136 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/prefix136.md) combines the growing separated boxes, all three long windings and order $s^3/(\beta\log s)$ contractible long readings in **one** order on the true Wilson circle. Their total mean cost vanishes at the stated parameters for the signed comparison and for clipped returns. All their values remain available to later forecasts. Each remaining link closes a known plaquette. Use MP112 (3a) or the other stated size hypotheses, and PF115's local estimates. One control requiring the entire winding to avoid earlier paths failed. Its private detour suffices. Each round-136 note links its finite diagnostic. These are same-family working arguments with independent checks open.
+
+**Next decisive estimate.** At the phase calibration, choose $8\mid M$, $M/m\to A>0$, $s/m\to D<\infty$, $10M\le\eta s$ with J9's constant. Prove $E_A[1\wedge\sum_{i\in J_{\rm rest}}v_i^\circ]\le1/3000$ in [FP136 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/prefix136.md). Here the law subscript denotes the ordinary antipodes with their relative flat sign hidden. Integrate the eight posterior weights **at the actual prefix** before squaring. The next obstacle is a layer of adjacent closings, where the exterior in BR136 contains previously read links arbitrarily close to the current one. Try to pay the sum of their incremental variances from the decrease of one exterior likelihood norm. No such comparison has been obtained. On CB136 and SP136 this test reaches all centered directions of the indicated phase completion at physical rate $1/(8D)$ after arbitrary prior waits. A hidden neutral bit still defeats it. Slow charged windings defeat the full alternative in DW136's range. A failed short resampling test can occur even with negligible heat. These distinctions favor the neutral signed test over absolute assignment or stride comparisons. Retain TC136's five delayed comparisons at the original full-cube aspect as a separate alternative. The actual bound, interacting identification, totality beyond the stated construction and general-group problem remain open.
 
 **Actual early links and a distinct matching advance, round 136.** [BR136 (8)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/methods136.md) gives an upper on the sum of clipped return costs of all short closings in $H$ separated boxes, keeping every earlier link, on PF115's annulus and transport inputs. For $R=\lfloor\beta^{1/8}/\log(2\beta)\rfloor$, $b=\lfloor\sqrt R\rfloor$ and $H\le R$ within the packing limit, this is $O(R^{-1/2})$. Its smooth gauge-projected control freezes every allowed short stride despite vanishing excited heat. It lacks the Wilson interaction. Retain direct signed comparisons for the dense remaining links.
 
@@ -402,6 +406,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FP136 given CB136, BR136, CP110, PF115 and the stated size inputs -> joint-heat, one growing controlled prefix with all later faces retained
 - argued: BR136 given GS135 and PF115 for the Wilson upper -> joint-heat, initial conditional returns and nonlocal obstruction
 - argued: SS136 given MP112, PH70, MC55 and DP135 with the stated spectral hypothesis only for the packet conclusion -> matched-edge, bounded completion and isolated-mass implication
 - argued: TC136 given CT132i, PW132i, UP132i, RK132 and RP132, with UC129i and JH132i for uniformity -> force-rate, full pressure power and Perron entropy

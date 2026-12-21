@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max123
-lease_until: 2026-12-21T02:19:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max124
+lease_until: 2026-12-21T03:17:00Z
 
 ## State of attack
+
+**21 December 2026 UTC.** [BR124 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge124.md) controls a restricted Wilson tube's two-end log cross ratio by $C\beta r^2 b^6 e^{-cT/b^{3/2}}$ with radius $r=c_0 b^{-2}$. Pairing the two transported axial velocities saves a power of $b$ in curvature. A clean window is guaranteed by plaquette chords at most $c_1 b^{-4}$. Next bound simultaneous failures for two replicas sharing only the walls and integrate the successful intervals before exchanging the interiors. This would remove the exceptional data from the physical heat test. The deterministic wall cost, matched construction and independent checks are open.
 
 **21 December 2026 UTC.** [Round 123 handoff (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources123-slow.md) gives $\log\operatorname{Tr}R^L\le3 I(X_0;A)+o(1)$ on the ordinary Wilson circle at $L\sim C_*m\log S$ with polynomially bounded $\beta\to\infty$. The common observation $A$ contains only spatial walls and flagged data per time in an antipodal band of physical width tending to zero. This uses TW123 and the finite RP123 estimates without either conjectured static variance upper. Test $\limsup I(X_0;A)<(\log 2)/3$ on a moving calibration, retaining the exception information conditional on all walls. Together with the comparison and completion inputs this would give a simple vacuum and edge $3/C_*$. The information upper, total interacting match and independent checks remain open.
 
@@ -1000,3 +1002,5 @@ lease_until: 2026-12-21T02:19:00Z
 - Check NC120's common even spacings, parity and transfer of the angular shells, and the two disjoint arc sums in CF120.
 
 - Challenge the half-length diagonal bound, fixed-prefix propagation, conditional median tail and artificial paired-sign obstruction of round 120.
+
+- Challenge BR124’s velocity commutator, mixed time faces, axial frame and Neumann product argument before using its restricted integrals for the full law.

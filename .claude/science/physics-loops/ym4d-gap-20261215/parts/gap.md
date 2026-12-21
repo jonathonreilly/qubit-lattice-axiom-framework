@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**21 December 2026 UTC, [round 147i](../prior/round147i.md).** Test the relative trace on an issued November family by conditioning on the full central slice. Price sign prediction with a second reflected copy inside the same Wilson cube. Keep the balanced comparison separate because subtracting a multiplicity still leaves an affine slope.
+
 **21 December 2026 UTC, [146i handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources146i.md).** The lower on $4\log A+\log G$ rules out fixing the pair of constants before choosing the November run on the cited inputs. The proof pays for the diagonal translation once over a growing product. Seek the upper on $A$ and the shape cost after fixing the run. The absolute log heat can have an arbitrarily slow exponential lower on a suitably chosen family.
 
 **21 December 2026 UTC, [round 146i](../prior/round146i.md).** Test the balanced thermal comparison by retaining a whole common bridge on two ordinary circles. Check the placement of the marks and the cost of returning to the matched cube. Separate the finite horizon from the logarithmic time on a fixed run.

@@ -5,6 +5,10 @@ lease_until: 2026-12-21T14:57:00Z
 
 ## State of attack
 
+**Positive moments at five lengths, round 137.** [CR137 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/critic137.md) replaces the auxiliary-rank propagation of J9/SP136 by P9.3's individual crossed weights, the pressure limits and a second-difference iteration. If $\theta(u;n^3)\le1/4$ on one even spatial side $n$ with $4\le u\le 2^{-30}n$, the full pressure is at most $CT^{-3}e^{-T/(2^{19}u)}$ for $T=2^j n$. Crucially, use twice the current time in the estimate of the top slope. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/critic137.py) test the constants and the loss under omission of the second power. The square root cannot be removed by the five moment data alone.
+
+**Next estimate.** In NP137 (6) choose $M/m\to A>0$, $s/m\to D<\infty$, $M\le 2^{-30}s$ and prove the projected remaining bound $1/48$, or use $10M\le2^{-30}s$ and the ordinary sign-hidden bound $1/1700$. The projected option gives at least $1/(2^{19}A)$ in physical units on the indicated phase completion, conditional on DB130. The required aspect can still impose a severe volume cost. The hidden neutral control survives and the actual seed and continuum identification are open.
+
 **21 December 2026 UTC, round 137.** [NP137 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/project137.md) weakens the required clipped forecast bound on the very same FP136 remaining list from $1/3000$ to $1/1700$. A second sufficient test allows $1/48$ at $M\le\eta s$ instead of $10M\le\eta s$, but uses a different law. Average the eight flat signs on **each arc before squaring**. At full row pairs the change from CB136 has an explicit bounded weight, with independent conditional estimates at bounded expected sign cost given a posterior oracle. On any central half-circle the squared likelihood norm is exactly $Z/Z_0\le8$. This transports the growing Wilson prefix on BR136's local inputs. For the ordinary comparison the clipping calculation needs a shifted potential at $t=1/2$. Dropping a negative terminal value in the unshifted version would be invalid.
 
 **Next action.** Attack the second row of NP137 (6) on the dense adjacent links with its own exact posterior and marginal. Keep the first row for estimates using ordinary arcs. A hidden neutral level still forces failure, including at negligible local overlap. The smallness, matched interacting identification and totality remain open. See [finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/project137.py). Same-family working proofs.
@@ -410,6 +414,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: CR137 given P9.3 and TP65 pressure limits -> force-rate, one neutral seed propagated with an explicit aspect and no auxiliary rank iteration
 - argued: NP137 given CB136, ST134, FP136, BR136 and LC135 with their size inputs -> joint-heat, direct neutral forecast and half-circle comparison
 - argued: FP136 given CB136, BR136, CP110, PF115 and the stated size inputs -> joint-heat, one growing controlled prefix with all later faces retained
 - argued: BR136 given GS135 and PF115 for the Wilson upper -> joint-heat, initial conditional returns and nonlocal obstruction

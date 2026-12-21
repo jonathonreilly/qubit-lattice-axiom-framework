@@ -4,7 +4,7 @@
 
 ## Checkpoint
 
-08:00 UTC. Starting tip 80b381dde, lease d6aa91fc2. The supplied Git metadata denied the initial pull. A temporary sparse clone pulled the remote lane. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Rules match, model tier warnings, lead preflight passed. Test a common integral against the diagonal mirror and one time half of an ordinary row. If the bounds disagree at positive residual, write out the zero-residual proof and then test its dependence on time. Keep [FR62 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/force62.md), the continuum match and the vacuum separate. Work cycle of GOAL, two attempts per hard estimate.
+08:20 UTC. Starting tip 80b381dde, lease d6aa91fc2 to 10:50:15 UTC. The supplied Git metadata denied the initial pull. A temporary sparse clone pulled the remote lane. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Rules match, model tier warnings, lead preflight passed. [DC129i](../../../../../research/mass-gap/ym4d-20261215/followup/corner129i.md) 4b245eebc gives a working proof of zero residual. Six finite controls passed, same-family explorations only. Synced through fd1fbe6c8 including the separate survival part. A direct finite diagonal cut changes the torus. Try an approximate reflection law on small boxes by joining diagonal strips and estimating axis rigidity in variation. Pair with a finite torus entropy grid and the opposite row in the conditioning. Keep the physical exponential rate in [FR62 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/force62.md), continuum match and vacuum separate.
 
 ## Selection and discard tests
 

@@ -1,0 +1,3 @@
+6 full squares matched independent triangle counts exactly
+6 same-law log identities and Schatten bounds passed
+6 each detected missing conditioning, product source and independent mirror

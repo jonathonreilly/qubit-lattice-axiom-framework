@@ -5,6 +5,10 @@ lease_until: 2026-12-21T18:19:00Z
 
 ## State of attack
 
+**21 December 2026 UTC, thermodynamic alternative.** [TH142 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure142.md) extends the simultaneous insertion argument to ordinary pressure. At the AP138 first moving crossing, take even $v\sim m\log^2m$. Either $r(v)>1/108$ or the motion forces $P_m=m^3v[p(v)-p(2v)]\ge c_E e^{-Ev/m}$ for every fixed $E>g_*$ eventually. Seek $r(v)\le1/108$ together with $P_m\le\exp[-(a+o(1))\log^2m]$ for some fixed $a>0$. On the stated hypotheses these would exclude the whole centered buffered completion below $a$. A hidden static label defeats the pressure-only inference. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/pressure142.py).
+
+**Next proof.** Keep the fixed-interval purity lower below as the primary target. The [research handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources142.md) distinguishes the calibrations, source dependencies, controls, remaining estimates and decisions. None of these moving-coupling upper tests has been proved.
+
 **21 December 2026 UTC, sharp two-level test.** [PU142 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/purity142.md) uses the three-bit Wilson integral, the six equal sums and their retained second-moment surplus. At integer $k\ge27$, $M=kt\ge1024$, $n=2M$, $z=44^{-1/k}$, the single long-orientation measurement $C_{2t}/C_t^2\ge(1+z^2)/(1+z)^2$ gives $\min(O,D)-1\le1/44$. This threshold is forced by the abstract two-level data for that heat conclusion, with excess over one half of order $k^{-2}$. It is not a necessary condition for a physical gap. [Rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/purity142.py).
 
 **Next estimate.** Prove $C_{2t}/C_t^2\ge .50175$ at $n=64t$, even $t$, $32t/m\to A\in(0,\infty)$ on the AP138 first moving coupling. One may choose a different fixed $k$ with its own threshold. This bound is open. CR141 §2 propagates one successful ordinary or signed list through all larger cubes. Retain the independent first-heat crossing and matched-hierarchy tests below.

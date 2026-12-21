@@ -506,6 +506,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: MS143i given RB143i, GL143i, axial positivity and the indicated law and refinement -> matched-edge, lattice upper and gapless full buffered completion strictly above the logarithmic slope
+
 - argued: GL143i given RB143i and the path, mask and activity bounds at c1bb5a5 -> matched-edge, full normalized local curvature comparison including relative entropy changes of input
 
 - argued: RB143i given the November interval producer at c1bb5a5, paid levels and the exact kernel definitions -> matched-edge, actual Wilson law at a prescribed block scale above the one-loop slope

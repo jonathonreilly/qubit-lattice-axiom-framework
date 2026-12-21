@@ -35,7 +35,7 @@ $$
 $$
 Uniformly $|e_i(j)|\le C_\beta$ for $j\ge2$. Indeed one-step kernels are between $e^{\pm C_\beta W_i}$, the unit Perron function obeys the same bounds with enlarged constants by its eigenvalue equation, and pairing both external one-step kernels against powers of the contraction gives the upper bound. For the lower compare each external kernel from below to a multiple of this Perron function.
 
-Let $\pi$ be the one-row density. Relative entropy to the subprobability $\sqrt{\pi(x)}P_i^j(x,y)\sqrt{\pi(y)}$ gives $I(X_0;X_j)/W_i\ge h_i+e_i(j)$. On adding the opposite neighbor $X_{-j}$, the exact conditional density of $X_0$ between the two is the product of the two kernels divided by the joined $2j$ kernel. Thus
+For (4) assume $j\ge2$ and $2j$ strictly less than the period in direction $i$. Let $\pi$ be the one-row density. Relative entropy to the subprobability $\sqrt{\pi(x)}P_i^j(x,y)\sqrt{\pi(y)}$ gives $I(X_0;X_j)/W_i\ge h_i+e_i(j)$. On adding the opposite neighbor $X_{-j}$, the exact conditional density of $X_0$ between the two is the product of the two kernels divided by the joined $2j$ kernel. Thus
 $$
      h_i+e_i(j)\le I(X_0;X_j)/W_i
                    \le h_i+2e_i(j)-e_i(2j) .                     \tag{4}
@@ -91,7 +91,7 @@ Indeed take disjoint intervals of dyadic exponents of length $d+\log_2 m$ with e
 
 ## 3. Two insertions on the ordinary torus
 
-Write $g=G_{n,N}/N^3$ and $q=a(R)-g$. In estimates below one may replace $q$ by $q_+=\max(q,0)$ since $g\to a(n)\le a(R)$. The original torus has no tilted boundary.
+Write $g=G_{n,N}/N^3$ and $q=a(R)-g$. In estimates below one may replace $q$ by $q_+=\max(q,0)$ to weaken an upper bound, with $g\to a(n)\le a(R)$. The original torus has no tilted boundary.
 
 Use a spatial tile of dyadic lengths $d_1,d_2,d_3$ comparable to $L$, each dividing $N$ with even quotient. For a nonnegative continuous observable in the closed tile the expectation raised to $Q=N^3/\prod d_i$ is bounded by the expectation of the product of the reflected copies in all tiles. It suffices here that the observable depend only on links inside the tile and the relevant full time interval. Indeed in one spatial direction write $S$ for ordinary transfer, $A$ for the marked $d_i$-step operator and $l=N/d_i$. Reversal with reflected observation gives $A^*$. Schatten Hölder gives
 $$
@@ -212,7 +212,7 @@ $$
              I(X;Z)/V\ge
               w_t(k)-4a(R)/m-D/V-C_\beta\tau.
 $$
-Compare with (13). Since $D/V\le C_m q_+ +C_\beta\tau$, it follows that
+Compare with (13). Since $D/V\le64m q_++C_\beta\tau$ and the coefficient multiplying $D/V$ is $11/8$, one can take $C_m=88m$ below. It follows that
 $$
         g/2\le(1/4+4/m)a(R)+C_m(a(R)-g)_++C_\beta\tau.            \tag{14}
 $$

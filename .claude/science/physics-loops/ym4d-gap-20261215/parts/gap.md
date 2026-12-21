@@ -5,6 +5,10 @@ lease_until: 2026-12-21T17:48:03Z
 
 ## State of attack
 
+**One cube, round 138.** [SC138 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/single138.md) uses convexity of the ordinary log top and subtracts its moving secant before extending the projected moments. For even $n$, $4\le M\le 2^{-17}n$, $\theta(M;n^3)\le1/4$ now implies G4 at $320M$, hence centered length $1024M$ on the NF138 inputs. This reduces CR137's sufficient side to time ratio by a factor $8192$. [Rational checks](../../../../../research/mass-gap/ym4d-20261215/followup/single138.py).
+
+**Decision.** Retain the one-cube route where only one shape is accessible. For direct integration the smaller four-box test below remains preferable. Attack the largest singular weight of FD138's entrywise square root law, including arbitrarily rare records, at the same finite crossing as AP138. The initial Wilson estimates and totality beyond the buffered completion are open.
+
 **Four boxes with largest side $4n$, round 138.** [G4 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/four138.md) sharpens G6 again, using moments at half spacing and a two-variable [rational Bernstein certificate](../../../../../research/mass-gap/ym4d-20261215/followup/four138.py). For $M\le n/32$, $8\mid M$, $n$ even, use $\theta(M)\le1/4$ on each sorted triple from $\{n,4n\}$. The centered conditional rate $5/(16A)$ with $M/m\to A>0$ is unchanged on the NF138 completion. This reduces the largest volume by a factor 512 from GR137 without a shorter period.
 
 **Decision.** Attack FD138 (1) or (5) after recomputing all laws at these shapes. Retain G6 as the shorter one-variable proof. A smaller tested volume does not supply the required sign or the nontrivial matched continuum construction.

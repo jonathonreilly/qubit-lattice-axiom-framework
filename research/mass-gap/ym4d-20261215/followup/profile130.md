@@ -58,3 +58,20 @@ $$
                     =\inf_{t\ge4}\{a(t)+tx\}.                    \tag{2}
 $$
 Use DB130's independent open cubes at budget $y<x$ and the **real** minimizing power on each finite open cube. These powers stay in a common compact interval by its proof. Convergence of the open pressures is uniform there. Indeed the same proof above works down to $t=2$ with the power $1/b$ on $c_j$ in the sum. The limit is finite convex and thus continuous above two. A finite mesh and monotonicity in $t$ give uniformity. Pass through the infimum without rounding and let $y\uparrow x$ by continuity of the concave infimum on $x>0$. The reverse inequality uses the trace at every real $t$. This removes the $2x$ loss and the distinction between upper and lower spatial limits in DB130 (1). No differentiability of the limiting pressure or exchange of maximization over boundary profiles with minimization over powers is required.
+
+## At integer periods the boundary price can be much smaller
+
+For the same boxes and **integer** $n\ge4$,
+$$
+ \frac{H_\alpha(n)}{H_0(n)}
+       \le\prod_{\ell\in\alpha}(\ell+1)c_\ell^{n/2},\qquad
+ \log\frac{\sum_\alpha H_\alpha(n)}{H_0(n)}
+       \le C b^2 (1+\beta)^{3/2}e^{-c n/(1+\beta)}.               \tag{3}
+$$
+Here $0$ denotes the all-trivial list and $c,C>0$ are absolute. In particular $M_b(n)=H_0(n)$ for $n\ge C'(1+\beta)\log(2+\beta)$ uniformly in $b$. This controls the exposed representations, leaving the separate cost of restoring the plaquette multipliers.
+
+Indeed write the invariant projection as one average over the vertex gauges $h$, since it commutes with the open transfer $T$. In the trace the end spaces give characters, bounded by their dimensions. The remaining factor $\operatorname{Tr}(U(h)T^n)$ is **nonnegative for each** $h$ by the positive integral kernel, evaluated on the transformed diagonal. Integrating that same factor without characters gives exactly the trivial-list trace. A positive operator alone need not give this pointwise kernel argument at fractional powers.
+
+Let $A=1+\beta$. In angle coordinates the unnormalized link mass is comparable to $A^{-3/2}$ by $\sin^2\theta\,d\theta$, $1-\cos\theta\asymp\theta^2$ on $[0,\pi]$ and restriction to $[1/(2\sqrt A),1/\sqrt A]$ for the lower. That interval has probability bounded below under the normalized kernel. Pair successive weights in the normalized character $(j+1)^{-1}\sum_{k=0}^j e^{i(j-2k)\theta}$. For $j\ge1$ at least two thirds are paired, and each pair average has modulus $|\cos\theta|$. Hence $\sup_{j>0}c_j\le1-c/A$. Also $\sum_j(j+1)^2c_j^2\le C A^{3/2}$ by the one-edge Hilbert–Schmidt square, bounded by the maximum normalized density. Thus $\sum_{j>0}(j+1)c_j^{n/2}\le C A^{3/2} e^{-c' n/A}$. The first inequality in (3), multiplied over the ends and summed independently, proves the second, and once this single-end sum is strictly below one every nontrivial list loses.
+
+At fixed coupling, focus on the open **invariant** cube for late integer powers. In joint scaling (3) requires a comparison of $n$ with $\beta$ before using the maximum identity. MP112 (2)'s upper alone does not ensure it for all periods of interest. Changing the kernels to normalized scalars on cut links without charging their original spins would invalidate this estimate.

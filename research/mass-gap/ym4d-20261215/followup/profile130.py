@@ -57,3 +57,14 @@ for width in range(4, 33):
         assert not occupied.intersection(path)
         occupied.update(path)
 print('29 disjoint collar routings passed')
+
+# SU(2) invariant tensor dimensions on an open path whose two outside ends
+# have the same spin j. Normalized c_j=(1/3)^j is a comparison spectrum.
+for links in range(1, 6):
+    for power in (4, 8):
+        for j in range(1, 11):
+            factor = Q(1, 3)**j
+            left = factor**((links+1)*power)
+            right = (j+1)**2 * factor**power
+            assert left <= right < 1
+print('100 fixed-end path inequalities passed')

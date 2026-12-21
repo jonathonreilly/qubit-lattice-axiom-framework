@@ -4,7 +4,7 @@
 
 ## Checkpoint
 
-10:59 UTC. Remote lane 6da29a502, lease f5936d8 to 13:52:03 UTC. Initial pull could not write FETCH_HEAD. Pulled and verified in a separate sparse clone. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Doctor matched rules after restoring the sparse automation helper. Model tier warnings. The lead and two bounded same-family probe preflights passed. Compare the cylinder pressure after a finite corner reflection to the separately normalized action response of RMJ131 and the full count of DB130. Two attempts per obstruction, checkpoint within 30 minutes. The exponential at large coupling, total matching and simple vacuum in the intended theory are the hard tests.
+11:38 UTC. Started on remote lane 6da29a502, lease f5936d8 to 13:52:03 UTC. The provided checkout could not write FETCH_HEAD. Pulled and verified in a separate sparse clone. Main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Doctor matched rules after restoring the sparse automation helper. Shallow history, model tier warnings. [Handoff and revision list](../../../../../research/mass-gap/ym4d-20261215/followup/sources132i.md) 3305c3c. Power upper c31c02e, finite correction 0d02dd8, uniform count lower b74a5cf, chord estimate 242b769 with 26ecf00, rare plane deletion 8242f79. Seven same-family probes, three alternative calculations 793336a, finite controls 57b8890, 92ea613 and e34c230. Separated corners, unresummed absolute winding, disclosing the entire row and taking a conditional supremum failed in their specified geometries. All 13 primary items remain. Next test late doubling after entry and the signed normalized switch on the retained samples. Independent verification, physical exponential, total matching and simple vacuum are open.
 
 ## What would decide the route
 

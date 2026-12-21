@@ -1,0 +1,8 @@
+resolvent exits and log determinant through order 9; missing block fails 9
+multilinear inverse identity; missing mixed derivative rejected
+pointwise square, triangular cost, tilted affinity and independent noise control
+copies 100 S 0.6951002 log ratio mean 1.3870287 variance 2.7354606
+copies 10000 S 0.6999510 log ratio mean 1.3998693 variance 2.7993467
+copies 1000000 S 0.6999995 log ratio mean 1.3999987 variance 2.7999935
+half-force normalization rejected
+nice and peak RSS bytes 10 17154048

@@ -7,6 +7,8 @@ lease_until: 2026-12-21T11:18:00Z
 
 **21 December 2026 UTC, round 132.** [SP132 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/single132.md) continues [the slab test](gap--slab131.md). Use MP112's selected translation-ergodic phases at spacing $1/m$. Take one even $n$ per cutoff, $t=n/m\sim(1+\beta_m)m^8\log^5(2+m+\beta_m)$. Take spatial volume first at each cutoff. Seek $a_{\beta_m}(n)\le e^{-g t+o(t)}$ for some common $g>0$ no larger than the motion bound in (6). For example, try [RMJ131 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/remote131.md) with $T\le e^{-2g t+o(t)}$ at this one period. The new exterior estimate removes the later dyadic sum at these large times, and a conditional second-moment estimate handles raw units of unrestricted height. The upper, a nontrivial total interacting construction and the principal obligations remain open.
 
+**Signed winding.** [TW132 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor132.md) isolates the contribution at one edge after deleting temporal trees. The unsigned rooted winding probability is bounded below by a positive constant at large coupling, even after random ordering. Seek the exponential for the mean of the signed report in [CR132 §4](../../../../../research/mass-gap/ym4d-20261215/followup/critic132.md) on the one period of SP132. Keep the orientation weights and fresh normalizations through the average. [CR132 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic132.md) is an alternative using a single bounded sign.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

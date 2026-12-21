@@ -4,7 +4,7 @@
 
 ## Checkpoint
 
-04:10 UTC. Test a rank-one insertion at a split time slice. Its reflection copies must remove the extensive trace without conditioning on a second exterior. Check the one-sided Wilson weights and the spatial links shared by two tiles. Then attack the remaining log heat itself. Two substantial attempts per hard estimate, one work cycle, pushes at substantive changes and within 30 minutes.
+04:42 UTC. [Handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources125i.md). Selection 5507bb64 after concurrent c05dc165. Projection and unconditional upper 93c704ca, 8e0344c7. The two requested measurements 010e1cd5, pair pressure a4873620, annulus 8546348a, comparison and controls 4de1a644, c2619ba8, 872d6a37. Exchange 01e867e3, controls 361d371b. A time repetition loses the whole trace term per copy. The best positive-vector ratio gives the difference of pressures. The cyclic exchange retains the absolute residual but no subexponential error lower is proved. Next test unordered pair assignments after projecting to spatial data. FR62 (7), the other named obligations, independent verification, construction and vacuum open.
 
 ## Selection and evidence
 
@@ -18,5 +18,7 @@
 Screened the main mass-gap library, active part, recent handoffs and follow-up proofs for erasure entropy, pressure residuals, Hellinger overlap, rank-one insertions, chessboards and minimum entropy. Main GitHub searches for Wilson min-entropy and thermal chessboard rank-one returned no match. Open PR searches included mass gap, Wilson overlap, conditional square, erasure entropy and entanglement chessboard. The mass-gap proposals include #10132 and #10133. Used #10132 at [this slab revision][two], particularly the ranges above, as working input only. No comprehensive review of other proposals or priority claim.
 
 Literature screening covered conditional tail exchange, bilateral determinism, quantum entropy density, thermal Wilson projection and chessboards. [Ramon van Handel](https://arxiv.org/abs/1009.0507) and [Patrick Rebeschini and Ramon van Handel](https://arxiv.org/abs/1401.6450) were search leads only. The comparison with [Marek Biskup, Lincoln Chayes and Shannon Starr, Theorem 2.4](https://arxiv.org/pdf/math-ph/0509017#page=9) is dissemination of a block by reflection. The Wilson cut and its normalization need a direct proof here. No published bound used to supply either.
+
+Additional screening covered replica twists, interface tension and the zero entropy density conjecture. Compared the [OA104 §4](../../../../../research/mass-gap/ym4d-20261215/followup/other104.md) discussion with [Ruizhi Liu and Lauritz van Luijk §2.2](https://arxiv.org/pdf/2609.13550#page=7). Their chain setting does not establish a zero density here. The full-plane relative tail in [two-slab][two] (733) does not on its own permit the exchange of fields in (1208)–(1209). No such outside theorem is used.
 
 [two]: https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/f97606fc5b05353f7d9754e3dea373e01734ae4e/.claude/science/physics-loops/ym4d-hard-route-20261030/ym4d-two-slab-astra63/solution.md

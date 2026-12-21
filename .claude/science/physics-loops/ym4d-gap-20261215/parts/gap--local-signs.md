@@ -4,6 +4,10 @@
 
 ## State of attack
 
+[LC139 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/coupling139.md) couples the finite and original projected paths. At the same alphabet order the scaled plaquette cost error tends to zero in first mean uniformly in the chosen face. Separately, with GM119's gate lower on the coupling, pairs of negative faces within $m^\alpha$ for any fixed $0\le\alpha<1$ have polynomially small weight even with any fixed count moment. This extends to interior slab insertions between arbitrary unit states under VS139.
+
+**Next obligation.** At longer fixed $M/m$ than the RT139 exclusion range, attack a uniform negative determinant margin in FA139 §5 on all four G4 shapes or the original FD138 scores, including rare records. Keep a possible static sector in the continuous variables. The cost coupling does not transfer arbitrary discontinuous scores, and isolated sign defects do not force loss of the slowest signal.
+
 [VS139 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/slabs139.md) controls a whole local Wilson record after the spatial limit on the stated reflected Gibbs phases. Adjoint data in a one-layer enlargement reconstruct bounded invariant insertions with vanishing variation error between arbitrary unit states, including rare survivors. The proof uses disjoint replicated witnesses and costs no heat hypothesis. An unbounded insertion still needs the weighted operator estimate (4) or a different bound. A static sector carried by the adjoint data themselves survives this comparison.
 
 **Decision.** Use this to carry local readings past the spatial limit. Direct the contraction test at the remaining projective dynamics on the longer physical interval. A small failure probability for the decoder cannot provide that contraction.

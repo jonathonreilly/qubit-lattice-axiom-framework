@@ -4,6 +4,10 @@
 
 ## State of attack
 
+[WG139 §§1–7](../../../../../research/mass-gap/ym4d-20261215/followup/gram139.md) constructs one positive Gaussian precision from the coarse Wilson links. In its coupling range it bounds the projected information and log heat per site by $C\beta^{-1/3}\log^{7/3}(2\beta)+C\log(2+\beta)/V$. This remains extensive and permits a massless gas. [WD139 §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/degrees139.md) makes polynomial shells total for the buffered completion, gives a one-step lower bound for all row polynomials, and exhibits a nonzero degree-eight shell polynomial with zero reflected norm. The finite motion witness has a polynomial replacement before a heat assumption. [TW139a](../../../../../research/mass-gap/ym4d-20261215/followup/two139extra.md) reaches G4 at $24M$ from two excesses at most $.2501$ at $M\le n/768$ and tests the actual scores at short times.
+
+**Decision.** Retain the common precision for integrated costs and the finite projected tensor for the last slow direction. The outstanding estimate in either description is a total bound at the longer fixed interval. A vanishing density alone misses a hidden slow level.
+
 [FA139 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/finite139.md) gives a finite tensor using $O((\sqrt{\beta\log(m\beta)}+\log(m\beta))^3)$ symbols per link. The whole same-period normalized heat has vanishing relative error. Each ordered absolute transfer eigenvalue differs by $o(1/m)$ even when the total heat is unbounded. All deletion locations, temporal lifts and spatial periods are counted. The [finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite139.py) include a control against inferring trace-norm convergence directly from the maximal eigenvalue error.
 
 **Next estimate.** Attack the determinant or two- and three-copy score on these complete finite rows above the excluded physical time. Retain the earlier noisy records where a thinner observation is essential. No control of the sign follows from discretization or from rank.

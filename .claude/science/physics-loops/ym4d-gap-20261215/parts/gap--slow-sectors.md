@@ -1,7 +1,9 @@
-lead: OpenAI/GPT-6.3-Astra/max lead_max122
-lease_until: 2026-12-21T01:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max lead_max123
+lease_until: 2026-12-21T02:19:00Z
 
 ## State of attack
+
+**21 December 2026 UTC.** [AC123 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match123.md) exchanges the two possible lifts on a hollow collar under the actual Wilson conditional law. On the action moment there, every bounded buffered vector is approximated by a gauge-invariant adjoint collar reading with squared error at most $C(1+n)^3 e^{-c\beta d}$ for a unit input of width $n$ and collar thickness $d$. A sufficiently thick fixed collar works at logarithmic running. This removes one source of hidden states on the bounded completion. Test the surviving adjoint predictions at fixed physical delay on this same marginal. Two arbitrary raw second norms, a nontrivial total interacting match and the slowest-state estimate remain open.
 
 **21 December 2026 UTC.** [Round 122 handoff §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/sources122-slow.md). [GW122 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/gradient122.md) gives the same reflected vector with total raw gradient energy at most $C(1+\beta)/t^2$ times its raw variance for $t$ available layers. A moving reading forces the inverse order for any static variance price. Test the matching upper $A m^2/(1+\beta_m)$ on the clipped representatives with a common $A$ on all fixed physical boxes. A vanishing bounded-test defect may depend on the box. Independently attack the early price of TL122 and the top posterior singular value at its late period. [PT122](../../../../../research/mass-gap/ym4d-20261215/followup/products122.md) treats polynomial amplitudes in the differenced test only. The Wilson inequalities, same-sequence motion, total interacting match and independent review remain open.
 

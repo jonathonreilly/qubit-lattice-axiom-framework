@@ -50,7 +50,7 @@ $$
 $$
 Here $|e-sx|\le1$ and $|s|(1-|x|^2)\le2/5$. Consequently $E_B|v-(h\cdot v)Z|^2\le1$. The field $e^{h\cdot x}(v-(h\cdot v)Z)$ has zero divergence, and its boundary flux is $e^{h\cdot x}v\cdot(x-m_4 e)$. Extend $f$ with unchanged Lipschitz constant to Euclidean space by the infimum of its cones and mollify. Integrate its gradient against this field, apply Cauchy in the ball and take the uniform boundary limit to obtain (3). At $r=0$ the constant vector field suffices.
 
-By integration along the straight segment of fields,
+By integration along the straight segment between two fields with $|h|,|h'|\le7/5$,
 $$
  W_1(\mu_h,\mu_{h'})\le \tfrac14(1-|h|^2/128)|h-h'|,                 \tag{4}
 $$

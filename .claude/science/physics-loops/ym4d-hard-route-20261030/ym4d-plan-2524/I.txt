@@ -1,0 +1,25 @@
+G1' Interface — close the missing nonlinear bound for a vacuum three-point distribution with both adjacent energies low. A contribution of the size of just two outer overlaps can defeat it. Radiation can satisfy it. A spectator invisible to the chosen stress must fail the full implementation premise.
+G2 — this is a distributional estimate on an ordered triple, with no low-block count, uniform cylinder covariance, pressure or seed assumption. Test this distinction.
+G3 — leave the physical unit and all box sizes free.
+
+Prove or refute the following bound. Its purpose is to convert sufficiently small spin-two weight into absence of low spectrum without an operator norm hypothesis on stress between arbitrary excited states. The issue is whether the third insertion gives any gain when both external signals are small.
+
+Work on a single pure four-dimensional Yang–Mills vacuum. Use a fixed November MatchedRun, one strictly increasing period sequence, the refinement it returns and the selected character there. Use its own implementing Minkowski stress T, with time denoted by 0. See N/PerturbativeMatching.lean:17–53, Existence.lean:18–37, CorrelationHierarchy.lean:117–152,177–197, VacuumReconstruction.lean:35–149 and Wightman.lean:73–112,226–277. Treat construction statements as hypotheses. Do not verify or replay the base. Prefer arbitrary such choices for compact simple groups. The defining SU(2) Wilson theory on one characterized admissible choice suffices for this run. Give the exact witness, normalization, assumptions and order of limits. A mixture is not automatically the selected character.
+
+Use any fixed physical energy unit after the limits defining the theory. Put W_ij = partial_i T_0j - partial_j T_0i, for 1 <= i < j <= 3. Capital indices label these pairs. With p x = E t + k dot x_spatial, define the summed positive measure nu by
+ sum_I <W_I(x) W_I(0)> = integral exp(-i p x) d nu(p).
+Set w(b)^2 = nu(0 < E <= b), v(b) = b^(-5) w(b), w >= 0. These are vacuum distributions in translation differences.
+
+Define the ordered Fourier distribution F by
+ <W_I(x) W_J(0) W_K(z)> = integral exp(-i q x + i r z) dF_IJK(q,r).
+The origin is a choice of translation differences. No point operators or measure for F are assumed. Let B_M(b) be b^(-15) times the supremum of
+ |Im <dF_{23,12,13}, phi(q/b,r/b)>|.
+Use real smooth compact tests of two four-vectors, symmetric under interchange of the arguments and invariant under simultaneous spatial rotations. Both time coordinates lie in [-1,1], both spatial vectors have Euclidean norm at most 2, and all Cartesian derivatives of total orders 0 to M inclusive have sup norm at most 1.
+
+Does there exist a finite integer M >= 0 and finite C > 0, lambda > 2(5+M), p >= 0 and b0 > 0 such that for every 0 < b <= b0
+ B_M(b) <= C v(b)^2 (1+v(b))^p / (1+max(0,log(1/v(b))))^lambda ?
+At v(b) = 0 require zero. Any positive power gain over v^2 at small v would also suffice with the indicated large-signal control. No presumption of a gap, bounded soft density, infrared conformality, a dip in v, or regularity of the unsmeared spectral kernel. A different sufficient estimate must pay the full consumer, with all additional premises priced. An identity for the signed charge alone leaves the bound open. This is a fresh proof attempt. Use only checked results of the packet if you use them at all.
+
+Begin with a cheap falsifier, stating the criterion before testing and the direction of any guide. Check the decisive step against free Maxwell, weak four-dimensional U(1), weak five-dimensional SU(2), coexistence twins, a hidden spectator and a thin slab wherever meaningful. Identify the missing premise in the other cases. A control passing one necessary condition is allowed. An outside control does not refute a claim about the Wilson law.
+
+Spend most of the run on the proof. Identify the step using the actual dynamics. Stop a false claim at an exact counterexample to its stated quantifiers. Stop a broken method at the exact inference that fails. After serious alternatives, stop at the first missing estimate you cannot improve. Preserve every proved bound with its consumer and compare any replacement with the original in both directions on the same class. Changing coordinates or increasing only the bare strong endpoint earns no progress. Give the first unproved step at its actual physical scale. If a different question better serves the full mass gap, say why and attack it.

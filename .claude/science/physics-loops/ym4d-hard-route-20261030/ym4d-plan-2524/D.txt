@@ -1,0 +1,19 @@
+G1' Interface — find a low spin-two signal with control of preceding energies on one physical extraction. Constant positive timelike spin-two density down to zero must fail the inequality even if the trace vanishes. A spectator must not be dropped and a coexistence mixture cannot stand in for a vacuum.
+G2 — the target is a discounted supremum of one vacuum spectral weight. No torus trace threshold, all-observable correlation bound or scalar trace criterion. Check the distinction.
+G3 — no box side, coupling at crossover or preferred system of units is fixed.
+
+Prove or refute this estimate on pure Yang–Mills. The physical issue is persistent radiation at long distances. Even occasional sufficiently deep dips with the stated control could suffice for the whole gap given a separate bound on three-point amplification.
+
+Work on a single pure four-dimensional Yang–Mills vacuum. Use a fixed November MatchedRun, one strictly increasing period sequence, the refinement it returns and the selected character there. Use its own implementing Minkowski stress T, with time denoted by 0. See N/PerturbativeMatching.lean:17–53, Existence.lean:18–37, CorrelationHierarchy.lean:117–152,177–197, VacuumReconstruction.lean:35–149 and Wightman.lean:73–112,226–277. Treat construction statements as hypotheses. Do not verify or replay the base. Prefer arbitrary such choices for compact simple groups. The defining SU(2) Wilson theory on one characterized admissible choice suffices for this run. Give the exact witness, normalization, assumptions and order of limits. A mixture is not automatically the selected character.
+
+Use any fixed physical energy unit after the limits defining the theory. Put W_ij = partial_i T_0j - partial_j T_0i, for 1 <= i < j <= 3. Capital indices label these pairs. With p x = E t + k dot x_spatial, define the summed positive measure nu by
+ sum_I <W_I(x) W_I(0)> = integral exp(-i p x) d nu(p).
+Set w(b)^2 = nu(0 < E <= b), v(b) = b^(-5) w(b), w >= 0. These are vacuum distributions in translation differences.
+
+Is there some fixed finite d > 0 with
+ liminf as a decreases to 0 of sup over a <= b <= 1 of (a/b)^d v(b) = 0 ?
+The exponent is chosen once before the sequence. No rate in a, continuum of good endpoints or special numerical threshold is required. The supremum includes all intermediate energies. Do not assume a bound on the ordered triple, the scalar trace criterion, a limiting conformal theory, a particle description or a gap. Distinguish a statement about the absolute size of the spectral weight from a statement about its support, and give a proof of each change of observable you use.
+
+Begin with a cheap falsifier, stating the criterion before testing and the direction of any guide. Check the decisive step against free Maxwell, weak four-dimensional U(1), weak five-dimensional SU(2), coexistence twins, a hidden spectator and a thin slab wherever meaningful. Identify the missing premise in the other cases. A control passing one necessary condition is allowed. An outside control does not refute a claim about the Wilson law.
+
+Spend most of the run on the proof. Identify the step using the actual dynamics. Stop a false claim at an exact counterexample to its stated quantifiers. Stop a broken method at the exact inference that fails. After serious alternatives, stop at the first missing estimate you cannot improve. Preserve every proved bound with its consumer and compare any replacement with the original in both directions on the same class. Changing coordinates or increasing only the bare strong endpoint earns no progress. Give the first unproved step at its actual physical scale. If a different question better serves the full mass gap, say why and attack it.

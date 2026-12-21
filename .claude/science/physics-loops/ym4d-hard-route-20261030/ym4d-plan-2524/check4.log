@@ -1,0 +1,15 @@
+'Window2524.tipClearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.causalBalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.halfWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.curlScales' does not depend on any axioms
+'Window2524.exponentLoss' depends on axioms: [propext, Quot.sound]
+'Window2524.intervalStep' depends on axioms: [propext, Quot.sound]
+'Window2524.cutoffMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.tailChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.derivativeBudget' depends on axioms: [propext, Quot.sound]
+'Window2524.adjointAxes' does not depend on any axioms
+'Window2524.swapAxes' does not depend on any axioms
+'Window2524.logRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.shellInterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window2524.jointTests' does not depend on any axioms
+'Window2524.radiusBudget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -364,6 +364,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FR122i given WS122i, MP122i and BE80 (1) -> force-rate, signed log moments on the conditional square at every tilt from minus one half through any fixed positive endpoint
+
 - argued: MP122i given bounded positive pair densities and consistent probability marginals -> force-rate, fractional moment comparison along paths and the sharp range under reversibility alone
 
 - argued: WS122i given UP80, BE80 (3), RA81 and plane screening -> force-rate, two bounds per transfer level at twice the lag and an upper for all later whole rows

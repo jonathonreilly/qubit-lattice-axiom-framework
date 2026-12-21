@@ -1,5 +1,8 @@
 # Wilson SU(2) mass gap
 
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
+lease_until: 2026-12-21T17:48:03Z
+
 ## State of attack
 
 **Integrated dense forecasts, round 137.** [CG137 (1)–(15)](../../../../../research/mass-gap/ym4d-20261215/followup/period137.md) gives an ordinary signed estimate on every deterministic terminal subset in a different coarse-grid order. Taking its $h=\lfloor R^{1/5}\rfloor$ gives mean $O(R^{-12/5})$ per link on $2V-2k$ remaining links and a vanishing total for $o(R^{12/5})$ terminal links. This cannot be added to SH137 at will. The bound for the whole suffix still has a volume factor. A separate four-dimensional pair of strips gives the actual posterior representation (11) with summable error at **every** prefix in either NP137 law, including the enlarged SH137 order. In stationary volume the record retains all the slowest states in relative norm after arbitrary waits with $O(h^2/u)$ error at time $u$. A small cost per site does not control their total or force a fixed norm loss. [Checks](../../../../../research/mass-gap/ym4d-20261215/followup/period137.py).

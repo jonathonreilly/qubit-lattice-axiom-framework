@@ -4,6 +4,10 @@
 
 ## State of attack
 
+[FA139 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/finite139.md) gives a finite tensor using $O((\sqrt{\beta\log(m\beta)}+\log(m\beta))^3)$ symbols per link. The whole same-period normalized heat has vanishing relative error. Each ordered absolute transfer eigenvalue differs by $o(1/m)$ even when the total heat is unbounded. All deletion locations, temporal lifts and spatial periods are counted. The [finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/finite139.py) include a control against inferring trace-norm convergence directly from the maximal eigenvalue error.
+
+**Next estimate.** Attack the determinant or two- and three-copy score on these complete finite rows above the excluded physical time. Retain the earlier noisy records where a thinner observation is essential. No control of the sign follows from discretization or from rank.
+
 [RT139 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/rate139.md) propagates $\theta(M)\le.251$ on the four G4 shapes to centered neutral rate exceeding $41/(40M)$ on all larger cubes. At the finite crossing with $A=\lim M/m\le41/(40g_{\max})$ at least one actual FR138 law therefore has the wrong sign with a fixed margin. Here $g_{\max}$ can use [CC139 §4](../../../../../research/mass-gap/ym4d-20261215/followup/crossing139.md). On a passing subsequence CC139 also separates the finite and phase calibrations by at least $a\beta_m^{\rm per}/m^4$ on the stated existence inputs. [TW139 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/two139.md) needs only $n^3$ and $n\times(4n)^2$ at the cost $M\le n/1024$ and G4 time $32M$. Same-stem exact controls accompany all three notes.
 
 **Decision.** Avoid the proved short-time failure range. Test the projected law at a larger fixed physical time with $n$ enlarged to maintain aspect. Favor G4 where the four shapes are accessible. The two-shape route has a larger minimum physical volume. These statements do not require ordinary charged levels to decay on the finite box.

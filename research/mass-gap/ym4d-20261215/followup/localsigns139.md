@@ -90,26 +90,26 @@ Indeed $(b-a)^2\le b^2-a^2$ for $0\le a\le b$ gives the first term before renorm
 
 ### Uniform power and state estimates, without bounded heat
 
-The volume factor in (5) can be avoided in **operator norm**. Separate the spatial error $\rho_s=C V\beta^{2a}e^{-a\beta}$ and crossing error $\rho_c=C V\beta^{10}e^{-5\beta}$. Enlarge $C$ in (1) to cover their sum. Write $E$ for multiplication by the selected spatial set and $D=I-E$. For every integer $b\ge1$ and $\rho_s+\rho_c<1$,
-$
+The heat factor in (5) can be avoided in **operator norm**. Separate the spatial error $\rho_s=C V\beta^{2a}e^{-a\beta}$ and crossing error $\rho_c=C V\beta^{10}e^{-5\beta}$. Enlarge $C$ in (1) to cover their sum. Write $E$ for multiplication by the selected spatial set and $D=I-E$. For every integer $b\ge1$ and $\rho_s+\rho_c<1$,
+$$
  \begin{split}
  \|K^{1/2}DK^{1/2}\|&\le\rho_s,\qquad
  \|EKE-S\|\le\rho_c,\\
  \|K^b-U(L/\lambda_L)^bU^*\|
        &\le 2\sqrt{\rho_s}+2b(\rho_s+\rho_c).                    \tag{6}
  \end{split}
-$
+$$
 In particular this tends to zero for every bounded physical duration at the calibration, including at radius one.
 
 For a prescribed set $F$ of $k$ spatial faces let $W=\exp(u\beta\sum_F h_p)$ be multiplication on the row, $0<u<1$. The exact estimate
-$
+$$
  \|R^{1/2}WR^{1/2}\|=\|W^{1/2}RW^{1/2}\|\le (1-u)^{-2k},\qquad R=T/\lambda,
                                                                     \tag{7}
-$
+$$
 follows by applying (2) in the ordinary torus to **all repetitions of the same set at every time**, then taking long trace roots at fixed spatial side and coupling. The ordinary normalized trace tends to one. The weighted transfer is positive semidefinite with finite trace, and the equality is by the two products of an operator and its adjoint. This is a bound on the entire physical space, also on the neutral restriction. It gives, for every unit row state $f$ in the spectral interval $[r_*,1]$ of $R$, $r_*>0$,
-$
+$$
                      \int W |f|^2\le (1-u)^{-2k}/r_* .
-$
+$$
 Here use $f=R^{1/2}g$, $\|g\|\le r_*^{-1/2}$. In particular arbitrary prior waits and renormalization within the interval preserve the estimate. No reflection in a spatial direction of the selected state was assumed. For each possible witness in (4), dominate its indicator by $e^{-u\beta k}W$, take $u=1-1/\beta$, and sum. This proves the first bound in (6). The same argument holds for the full $R$. For any unit $f$, $\|Df\|\le\sqrt{\rho_s}+\langle f,(I-R)f\rangle^{1/2}$ by splitting off $R^{1/2}f$.
 
 For a prescribed temporal set in one crossing, weaken its couplings to $(1-u)\beta$ and divide the modified step by the **original** $\lambda$. Its norm is at most $(1-u)^{-2k}$ by the same repetitions, using the ordinary trace. The step still commutes with the projector, and the projected modified kernel is the integral with the actual effective time costs tilted. Pointwise, $0\le EKE-S$ is bounded by the sum of these projected kernels times $e^{-u\beta k}$ over all crossing witnesses. Testing against absolute values gives the second operator bound. This uses the affine equation of §3 with both endpoint decisions already correct.
@@ -120,7 +120,7 @@ For example, any neutral level with $m(-\log r_i)=O(1)$ has a corresponding posi
 
 ## 5. Consequence for the sign of the determinant
 
-Take the projected circle on the same box as [FD138](lifts138.md). For just the **two complete projective rows**, let $p_A$ be the squared operator norm of the entrywise root of their joint density against product projective Haar. Then
+Take the projected circle on the same box as [FD138](lifts138.md). For just the **two complete antipodal projective rows**, let $p_A$ be the squared operator norm of the entrywise root of their joint density against product projective Haar. Then
 $$
  Z_0(t)^{-1/2}\le\sqrt{p_A}\le Z_0(t)^{-1/2}+2\sqrt{\rho}.          \tag{8}
 $$

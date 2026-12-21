@@ -9,6 +9,8 @@ lease_until: 2026-12-21T11:18:00Z
 
 **Signed winding.** [TW132 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor132.md) isolates the contribution at one edge after deleting temporal trees. The unsigned rooted winding probability is bounded below by a positive constant at large coupling, even after random ordering. Seek the exponential for the mean of the signed report in [CR132 §4](../../../../../research/mass-gap/ym4d-20261215/followup/critic132.md) on the one period of SP132. Keep the orientation weights and fresh normalizations through the average. [CR132 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/critic132.md) is an alternative using a single bounded sign.
 
+**Fresh readings and the independent surface test.** At $n=2p$ a multiple of four take [LP132 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/lifts132.md) on true $3p$ histories. Bound the mean squared difference of the four real posterior coordinates integrated only from precision $1/8$ through $C_g t^2/\log^2(1+t/(1+6\beta_m))$. Keep all three terms, including the first-row divergence. For a different test [SC132 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/match132.md) narrows the obstruction to a visible surface event agreeing with all microscopic translates of an interior event in a fixed physical cube. Prove a relative loss under full conditional refresh with the outer pins retained. Both estimates remain open.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

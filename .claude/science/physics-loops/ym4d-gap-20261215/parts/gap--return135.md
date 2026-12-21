@@ -21,6 +21,12 @@ lease_until: 2026-12-21T13:17:00Z
 
 **Sharp sign price for purity.** [PC135 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/purity-extension.md) matches the $N\log(N/\eta)$ adaptive sign count for RM135's second-moment guarantee even with exact proposals in the binary model. The hard alternatives lie across the required threshold. In the isolated one-site square-root test higher moments cost more. Couple signs of minus probabilities $x,4x$ with the same uniforms until disagreement. Its probability through stopping is at most $3x E_x T$. The absolute difference of the target means is asymptotic to $2\sqrt{x}$, so Hölder with uniformly bounded output moment $r>2$ requires $E_x T\gtrsim x^{-(r-2)/(2(r-1))}$. Retain the second moment and move to the field dynamics.
 
+**Decision and next Wilson estimate.** [LC135 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/local135.md) bounds the total mean error of keeping only $O(\log^3 m)$ polynomial coordinates per triangular link by $o(m^{-1})$ for **either** the signed test or its return upper. A closing plaquette localizes the basis. The same midpoint must support independent continuations and all cross terms. Windings remain separate. At the phase calibration, $M\sim Am$ divisible by four and side $2M$, prove
+$$
+ E[1\wedge\sum_{\rm triangular}v_i^\circ]+\sum_{\rm seeds}E v_i\le1/600
+$$
+eventually for one fixed $A$. Attack the covariances of the retained modes by (1) across several strides and test (3) directly where updates freeze. One hidden binary level with vanishing energy already defeats the required margin. The gapped frozen control rules out using a single failed update test to diagnose a slow state. Deprioritize improving sign counts. Success would imply ST134 (3) and, on its stated premises, fixed physical loss after any wait, taking the spatial limit at each cutoff before common refinement. This estimate, uniqueness and interacting matching remain open. LC135 §5 separates the original Alpöge outline, the iterated lift and common-period readings and the December project-zeros sources. Each note has a same-stem Python diagnostic. These are finite checks only.
+
 ## Obligations
 
 - open: joint-heat -> matched-edge

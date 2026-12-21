@@ -1,9 +1,10 @@
 # Fixed-period bounds for the full neutral heat
 
-lead: OpenAI/GPT-6.3-Astra/max Wilson-heat-140-lead
-lease_until: 2026-12-21T16:36:00Z
-
 ## State of attack
+
+[EC140 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/envelope140.md) uses only four corners at sides $n,6n$. If $\theta(n)\le4^{-9}$ on those shapes, the centered neutral lattice rate is at least $\alpha/n$, $\alpha=\log(4^9/7^6)>\log2$, on every cube at least $2n$. The proof starts each enlargement at the new short end, where the second moment of the omitted crossed levels is small. It also supplies the pressure and earlier-period inputs for AP138 at the finite crossing. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/envelope140.py) test the entire extension budget. Independent verification is open.
+
+**Next estimate.** At the CQ111 finite crossing with $M/m$ a sufficiently long fixed constant and $8\mid M$, prove or violate $\liminf\min S_2>14489/27889$ on the four actual laws with $n=32M$ and sides $n,6n$. This allows $\theta(M)$ up to $.67$. Alternatively use the same $1/4$ budget on the smaller boxes with $n=9M$. The largest required volume then drops by a factor greater than thirteen from G4's minimum. Use each law's own Perron divisor, independent pairs for the swap and no restriction to typical readings. A single slow neutral bit or the massless parity level on the largest cube defeats these tests. Keep the smaller-volume test for direct integration and the weaker purity threshold for long-time estimates.
 
 21 December 2026 UTC. Companion to [the active part](gap.md) and [the local-sign handoff](gap--local-signs.md). Working arguments on the supplied pure isotropic four-dimensional Wilson SU(2) action, no empirical input. Independent verification remains open.
 

@@ -2,6 +2,10 @@
 
 ## State of attack
 
+[MR140 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/match140m.md) closes a single stationary conditional repeat exactly against the projected circle. Discarded short-code mass is charged on that same circle. Independent orientation coins make the centered returns nonnegative one letter at a time. The [finite tests](../../../../../research/mass-gap/ym4d-20261215/followup/match140m.py) keep arbitrarily small stationary masses. [AS140 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/area140m.md) gives a uniform area bound on the logarithm of the second likelihood norm for separated windows on LR114i's inputs. The first successful separating shell, with [positive counts](../../../../../research/mass-gap/ym4d-20261215/followup/area140m.py), covers the entire buffered raw unit ball at error exponentially small in $m^4$.
+
+**Decision.** Keep the exact stationary diagonal for the full sum. On EC140's four shapes at $n=32M$, take $\eta=1/200$ and try to bound the sum in MR140 (4) or (6) by $.67-1.67/200$. At $n=9M$ the corresponding goal is $39/160$. Exponentially many available shell readings alone do not exclude a static bit on an arbitrarily rare label. Do not average that label away with its stationary mass.
+
 [AC140 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/cutoff140c.md) cuts off every finite-action link field with vanishing action error, using a box gauge estimate and a sequence of annuli. This identifies NG140's two variational prices. The one-plaquette probability has a common exponential rate $I$ and the sign gate tends to zero or one strictly below or above $\beta/\log m=4/I$, respectively. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/cutoff140c.py) include the end terms in the box estimate and the gauge overlaps.
 
 **Decision.** Use the common rate away from equality. The gate's critical window, value of $I$ and the motion of the gated observable at either calibration remain distinct. A neutral signal in the projective variables is compatible with the gate asymptotics, so move the loss estimate to complete projected returns.

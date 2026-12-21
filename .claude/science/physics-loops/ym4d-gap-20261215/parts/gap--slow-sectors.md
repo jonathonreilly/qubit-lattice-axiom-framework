@@ -3,6 +3,8 @@ lease_until: 2026-12-21T05:17:00Z
 
 ## State of attack
 
+**21 December 2026 UTC.** [WT126 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/cycle126.md) and [CY126](../../../../../research/mass-gap/ym4d-20261215/followup/cycle-critic126.md) give $kg_p-g_{kp}\le(1+\epsilon)(-\log M_k)+km^{-a}$ for every finite $k\ge2$, with $M_k$ twice the best error for cycling the second adjoint records of $k$ independent pairs. The converse pays exactly two widths in the earlier heat. Test whether $M_2\ge e^{-o(s)}$ at sufficiently large fixed $C$ by integrating over the assignments of the unordered wall readings with both seams averaged. Do not exchange the raw paths. No required Wilson lower, interacting identification or full raw rate is established.
+
 **21 December 2026 UTC.** [FD126 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/match126.md) gives a common free-boundary decoder with relative error at most $e^{-c\beta R}$ averaged over the actual collar under arbitrary weights on the input and remote exterior. At sufficiently large fixed coupling the full and adjoint exterior tails agree modulo null sets. This leaves the adjoint tail itself. [OP126 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/outside126.md) bounds neutral log heat by the cost of tilting, label entropy and squared posteriors of local bits. Forest cancellation reaches the first bits on long disjoint closing loops. Test dense prefixes with two cyclic components, where a hidden code survives sparse pins. Prove a relative comparison on adjoint collars or estimate rare adjoint returns. Full physical rate, continuum identification and independent checks remain open.
 
 **21 December 2026 UTC.** [ET126 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor126.md) removes the second moment and lower cutoff on a tilt. With the stated padding and mesh, the neutral log heat is at most $\log k+(1+\epsilon)\log(1/r)+m^{-A}$ for every positive signed rank saving $r$. Charge failed tubes and large curvature components before discarding each wall. [CR126 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/critic126.md) adds a two-gap obstruction for complete slabs and shows a shift by two slab widths can be necessary under positivity alone. Seek $\log k+\log(1/r)=o(s)$ on the MP112 calibration at large fixed $C$, or use (6) with small tilted label information on just one wall. Test exchange of the actual adjoint records after integrating out both histories. The short heat upper, raw edge, interacting identification and independent checks are open.
@@ -628,6 +630,8 @@ lease_until: 2026-12-21T05:17:00Z
 **First test for the slowest signal.** [PE97a (5)](../../../../../research/mass-gap/ym4d-20261215/followup/period97a.md) detects the last crossing of excited trace $1/3$. At the full-volume threshold $1/400$, it suffices to bound the maximum cost on a single finite list, with exponential accuracy only at the initial period. A collapsing two-state level can pass the initial test alone. Use (5) for the stronger all-wait target. Keep both lists of (3) for the weaker GA30 allowance at growing heat.
 
 ## Obligations
+
+- argued: WT126 and CY126 on ET126 and the specified neutral transfer, with TL125 and MP112 for the physical implication -> joint-heat, matched-edge
 
 - argued: FD126 given PX114i (1), AC125 geometry and AC123 exchange, OP126 given the stated recovery inputs and ET126 for the tilt extension -> matched-edge, joint-heat
 

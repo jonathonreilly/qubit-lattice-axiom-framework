@@ -32,10 +32,10 @@ In fact the normalized measure used to evaluate the square, $e^{-B}p^2/(wv_*)$, 
 ## The unpinned loss
 
 For $0<\alpha\le1/3$ put $q=1+\alpha$ and $\gamma=q/2$. Denote the conditional expectation from old rows to new rows given a fixed independent label by $P_i$. Then $r_{i+1}=P_i r_i$. Write
-$
+$$
  B_i=E(P_i r_i^\gamma)^2,\qquad
  D_{q,i+1}\le(1-\alpha) D_{q,i}+\log B_i.                       \tag{2}
-$
+$$
 Indeed conditional Hölder bounds $P_i r_i$ by $(P_i r_i^\gamma)^{2\alpha/q}(P_i r_i^q)^{(1-\alpha)/q}$. Raise to $q$, average and apply Hölder with weights $\alpha,1-\alpha$. This proves (2) without additive constants. It uses the particular joint law, with no optimization over other initial messages or ordered bits. [CM121](moment121.md) gives two gapped products on which the bitwise or a pointwise criterion overcharges the surviving information while (2) suffices.
 
 Take $d=m$, $s=m^{12}$, $S=s/m$, $L/m\sim C\log S$ with rounding as in UP121. Suppose $B\le S^b$ for fixed $b$, available at polynomial coupling by the elementary action bound or [RC113](robust113.md). A sufficient estimate is $\log B_i\le S^{\delta+o(1)}$ on a fixed fraction $\rho>0$ of $0\le i<n$, for fixed $0\le\delta<1$. Use data processing otherwise. If $b+(\rho C/2)\log(1-\alpha)<\delta$, iteration gives $G_L\le S^{\delta+o(1)}$. This estimate is open. The positive-time massless gas violates the conclusion by [GA30](activation30.md#limits-and-discrimination). A single hidden zero mode in a finite two-state factor can still pass. Keep a separate late estimate in the same sector as in [NZ119](neutral119.md).

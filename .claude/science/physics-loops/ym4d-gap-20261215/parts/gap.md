@@ -364,6 +364,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RC122i given the stated reversible two-state control -> force-rate, sharp exponential order for the error and failure of a positive moment necessity test in the comparison class
+
 - argued: UT122i given WS122i, RA81 and BE80 (5) -> force-rate, exponential error at parameter one on actual conditional squares and a shifted ordinary-circle test
 
 - argued: FR122i given WS122i, MP122i and BE80 (1) -> force-rate, signed log moments on the conditional square at every tilt from minus one half through any fixed positive endpoint

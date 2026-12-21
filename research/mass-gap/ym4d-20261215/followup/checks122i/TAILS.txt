@@ -1,0 +1,6 @@
+unit moment identities in cells 4374
+reversing the conditional in (2) failed in laws 729
+size 64 log per size for orders 1, 2 and signal 0.00094 0.519799 0.563121
+size 512 log per size for orders 1, 2 and signal 8e-06 0.649825 0.660656
+size 4096 log per size for orders 1, 2 and signal 0.0 0.682317 0.685024
+finite diagnostics passed

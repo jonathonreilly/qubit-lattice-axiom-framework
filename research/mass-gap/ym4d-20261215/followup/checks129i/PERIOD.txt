@@ -1,0 +1,4 @@
+256 x 256 center transfer agrees exactly with 32 closed subsets
+9 bridge identities, entropy inequalities and diagonal tests passed
+3 partial traces agreed and detected omitted opposite rows and wrong half weights
+36 spherical kernel eigenvalues agreed with angular quadrature

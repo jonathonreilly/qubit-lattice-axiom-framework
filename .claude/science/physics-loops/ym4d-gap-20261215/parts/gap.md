@@ -506,6 +506,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HT143i given RB143i, GL143i, MS143i and for the signed list CR141 §1 -> subcubic-heat and force-rate, uniform cubic lower in the weak window and separate failures of TP142 and TH142 on the gate
+
 - argued: MS143i given RB143i, GL143i, axial positivity and the indicated law and refinement -> matched-edge, lattice upper and gapless full buffered completion strictly above the logarithmic slope
 
 - argued: GL143i given RB143i and the path, mask and activity bounds at c1bb5a5 -> matched-edge, full normalized local curvature comparison including relative entropy changes of input

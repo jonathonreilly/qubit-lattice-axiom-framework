@@ -1,6 +1,6 @@
 # Mass gap for four-dimensional SU(2) Yang–Mills: historical working record
 
-**The current record is in [2026-12-22/](2026-12-22/README.md).** This page describes the earlier one.
+**A later record is in [2026-12-22/](2026-12-22/README.md).** This page describes the earlier one.
 
 This is snapshot 1 of the mass-gap program on `claude/ym4d-hard-route` (draft PR #10132), preserved from commit `90bf9e6f5`. The 70 files under `library/` are verbatim source copies; `ROWS.md` preserves the selected queue records. [SHA256SUMS.txt](SHA256SUMS.txt) binds those 71 payload files. This README is a landing wrapper, not part of that verbatim payload.
 

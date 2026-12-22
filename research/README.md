@@ -9,8 +9,8 @@ standing. The rule is the row "Research sections" in
 | Section | What it is | Verification its README states |
 |---|---|---|
 | [ym4d/](ym4d/README.md) | Parts and posted notes on 4D lattice Yang–Mills, working on the Sussman–Alpöge account | verification inventory open; obligation listed there |
-| [mass-gap/2026-12-22/](mass-gap/2026-12-22/README.md) | Yang–Mills mass gap: current working record. No gap is proved; it lists what is proved, open and failed | one implication in Lean; strong-coupling bound checked by a second model with its arithmetic in Lean; plan results with one written check each; obligations listed there |
-| [mass-gap/](mass-gap/README.md) | Yang–Mills mass gap: record of 13 November 2026 | historical statements, not verified again; reuse limits listed there |
+| [mass-gap/2026-12-22/](mass-gap/2026-12-22/README.md) | Yang–Mills mass gap: working record of 22 December 2026. No gap is proved | reports only: Lean runs and written reviews of varying depth, with their limits in its scope notes; obligations listed there |
+| [mass-gap/](mass-gap/README.md) | Yang–Mills mass gap: record from a commit of 11 November 2026, preserved here on 13 November | historical statements, not verified again; reuse limits listed there |
 | [mass-gap/su2-aligned-response/](mass-gap/su2-aligned-response/README.md) | Five notes of the SU(2) gauge-aligned response lane | none yet; listed there as an open obligation |
 | [d4-gauged-finite-rungs/](d4-gauged-finite-rungs/README.md) | Supplied Wilson-seeded D4 blocking in finite U(1) backgrounds | finite compute checks and solver-failure control; infinite-rung and uniform-locality obligations remain open |
 

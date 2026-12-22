@@ -22,7 +22,7 @@ $$
  F_{ij}(x)=U_i(x)U_j(x+i)-U_j(x)U_i(x+j),\quad i<j,
  \qquad H=\tfrac{\beta}{2}\|F\|_2^2 .
 $$
-Put $E=N^2\sqrt{J/\beta}$. In the estimates $C_R$ denotes a bound by an absolute fixed polynomial in $R$ which may change between uses. In particular $C_R J^k N^2 E=o(1)$ for each fixed $k$. We specify the final aspect dependence separately.
+Put $E=N^2\sqrt{J/\beta}$. In §§2–5 assume $R\le J^4$. In the estimates $C_R$ denotes a bound by an absolute fixed polynomial in $R$ which may change between uses. In particular $C_R J^k N^2 E=o(1)$ for each fixed $k$. We specify the final aspect dependence separately.
 
 ## 2. Obtaining the coordinates
 

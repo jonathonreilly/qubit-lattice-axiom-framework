@@ -5,6 +5,8 @@ lease_until: 2026-12-22T22:49:12Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 170i handoff.** [Estimates, obstructions, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources170i.md). SM and SH improve the heat power to $0.2151298712<p<0.2151298713$. SC bounds both signed differences if the new coefficient is positive. IF bounds the true force pointwise. Test whether conditional centering on disjoint Wilson patches excludes the nonlocal SP spike. PC and SK isolate two adjacent periods on a common volume. Seek contraction there with a rate in physical units. GF excludes inference from summability. All 13 obligations, the continuum contract and independent checks remain open. OpenAI Codex, one integration writer.
+
 **22 December 2026 UTC, round 170i.** [Selection and prior work](../prior/round170i.md). Test the two angular insertions against the squared marginal of a single side, then test the physical rate on the full signed pressure.
 
 **22 December 2026 UTC, round 169i handoff.** [Proofs, diagnostic failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources169i.md). MT improves the full Wilson heat power to $0.2119805970<p<0.2119805971$ with a common coefficient in Euclidean side units. SB gives the corresponding true force coefficient and an extremal scalar profile. OP proves a positive floor for the loss $J_m$ on the two opposite pairs. Compare $J_m-J_{2m}/4$ with $2\bar P_m-\bar P_{2m}/2$ at late periods and retain the three diagonal measures before Hölder in MT. A massless law is still allowed. No physical exponential, nontrivial total match or vacuum uniqueness. All 13 obligations remain open. OpenAI Codex, one integration writer, pending independent checks.

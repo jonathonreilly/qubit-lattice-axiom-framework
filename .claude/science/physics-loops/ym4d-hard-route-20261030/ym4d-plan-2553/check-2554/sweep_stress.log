@@ -1,0 +1,13 @@
+q=3 one spin: d=4 colours=5 loss=9.500e-01 sum=5.146e-02 ratio=0.0542 bound 16 ok
+q=3 spin difference: d=4 colours=5 loss=1.738e+00 sum=2.324e-02 ratio=0.0134 bound 16 ok
+q=3 total spin: d=4 colours=5 loss=1.994e+01 sum=3.888e+00 ratio=0.1950 bound 16 ok
+q=3 cube of total: d=4 colours=5 loss=5.311e+04 sum=8.432e+03 ratio=0.1588 bound 16 ok
+q=30 one spin: d=4 colours=5 loss=4.397e-02 sum=1.534e-02 ratio=0.3488 bound 16 ok
+q=30 spin difference: d=4 colours=5 loss=6.661e-02 sum=4.742e-03 ratio=0.0712 bound 16 ok
+q=30 total spin: d=4 colours=5 loss=1.272e+00 sum=9.577e-01 ratio=0.7529 bound 16 ok
+q=30 cube of total: d=4 colours=5 loss=5.845e+03 sum=3.892e+03 ratio=0.6658 bound 16 ok
+q=1000 one spin: d=4 colours=5 loss=4.082e-05 sum=1.451e-05 ratio=0.3555 bound 16 ok
+q=1000 spin difference: d=4 colours=5 loss=6.164e-05 sum=4.471e-06 ratio=0.0725 bound 16 ok
+q=1000 total spin: d=4 colours=5 loss=1.185e-03 sum=9.050e-04 ratio=0.7636 bound 16 ok
+q=1000 cube of total: d=4 colours=5 loss=5.489e+00 sum=3.710e+00 ratio=0.6759 bound 16 ok
+nice -n 15 python3 -I sweep_stress.py  0.34s user 0.01s system 98% cpu 0.356 total

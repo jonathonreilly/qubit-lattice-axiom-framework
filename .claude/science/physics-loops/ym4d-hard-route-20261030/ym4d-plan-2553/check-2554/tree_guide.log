@@ -1,0 +1,11 @@
+k=3 T=  1.0 normalisation 1.00000000  q(T)=0.39368  q*sqrt(T)=0.3937  written lower bound 6.0e-03  K(2T)=1.46e-01  exp(-2T gap)=7.10e-01
+k=3 T=  2.0 normalisation 1.00000000  q(T)=0.23831  q*sqrt(T)=0.3370  written lower bound 3.0e-03  K(2T)=5.26e-02  exp(-2T gap)=5.03e-01
+k=3 T=  4.0 normalisation 1.00000000  q(T)=0.14462  q*sqrt(T)=0.2892  written lower bound 1.5e-03  K(2T)=1.26e-02  exp(-2T gap)=2.53e-01
+k=3 T=  8.0 normalisation 1.00000000  q(T)=0.09057  q*sqrt(T)=0.2562  written lower bound 7.7e-04  K(2T)=1.40e-03  exp(-2T gap)=6.42e-02
+k=3 T= 16.0 normalisation 1.00000000  q(T)=0.05941  q*sqrt(T)=0.2376  written lower bound 3.9e-04  K(2T)=3.71e-05  exp(-2T gap)=4.13e-03
+k=3 T= 32.0 normalisation 1.00000000  q(T)=0.04038  q*sqrt(T)=0.2284  written lower bound 1.9e-04  K(2T)=5.95e-08  exp(-2T gap)=1.70e-05
+k=6 T=  0.5 normalisation 1.00000000  q(T)=0.40340  q*sqrt(T)=0.2852  written lower bound 3.4e-03  K(2T)=4.14e-02  exp(-2T gap)=2.17e-01
+k=6 T=  1.0 normalisation 1.00000000  q(T)=0.25567  q*sqrt(T)=0.2557  written lower bound 1.7e-03  K(2T)=3.84e-03  exp(-2T gap)=4.71e-02
+k=6 T=  2.0 normalisation 1.00000000  q(T)=0.17024  q*sqrt(T)=0.2408  written lower bound 8.8e-04  K(2T)=7.29e-05  exp(-2T gap)=2.22e-03
+k=6 T=  4.0 normalisation 1.00000000  q(T)=0.11697  q*sqrt(T)=0.2339  written lower bound 4.4e-04  K(2T)=6.21e-08  exp(-2T gap)=4.92e-06
+k=6 T=  8.0 normalisation 1.00000000  q(T)=0.08158  q*sqrt(T)=0.2307  written lower bound 2.2e-04  K(2T)=1.13e-13  exp(-2T gap)=2.42e-11

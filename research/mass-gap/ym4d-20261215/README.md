@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**22 December 2026 UTC, round 169i.** [Full Wilson heat, opposite pairs, scalar obstruction and handoff](followup/sources169i.md). The new power lies between 0.2119805970 and 0.2119805971. Six diagnostics passed separately. Historical replay failed comparison. The power still permits a massless density. All 13 obligations and independent verification remain open.
+
 **22 December 2026 UTC, round 168i.** [Angular moments, full heat power, signed pressure and handoff](followup/sources168i.md). Four new diagnostics passed separately. Historical replay failed comparison. The unsigned cost has a positive floor and a massless heat law still passes the upper bound. All 13 obligations and independent verification remain open.
 
 **22 December 2026 UTC, round 167i.** [Improved Wilson heat power, vanishing previous coefficient, averaged corner obstruction and handoff](followup/sources167i.md). Three new diagnostics passed separately. Historical replay failed comparison. A massless density is still consistent with the bound. All 13 obligations and independent verification remain open.

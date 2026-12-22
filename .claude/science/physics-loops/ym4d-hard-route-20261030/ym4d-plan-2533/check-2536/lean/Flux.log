@@ -1,0 +1,6 @@
+'Flux2536.moments' does not depend on any axioms
+'Flux2536.inverse' does not depend on any axioms
+'Flux2536.flux' does not depend on any axioms
+'Flux2536.wardMatches' does not depend on any axioms
+'Flux2536.spectral' does not depend on any axioms
+nice -n 10 ~/.elan/bin/lean -j1 -M 4000 $f.lean  1.04s user 0.15s system 98% cpu 1.202 total

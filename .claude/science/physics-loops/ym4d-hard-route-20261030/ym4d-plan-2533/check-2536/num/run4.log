@@ -1,0 +1,5 @@
+G1 min of d(T_n/2) - L_n/2 = 1.7712  need >= 0.69: ok
+G2 min of d - z on [8, L_n/2]  = 1.7712  need >= 0.69: ok
+G3 min of log y_n - log y_0 - 4.7 n = 19.054  need >= -1: ok ; mean growth per step 13.288
+G4 visits 2705, worst wait 99 doublings, bound 507.9: ok ; doublings covered 1192
+G5 max of log c_n - bound = 0.023 need <= 0: FAIL ; mean decrease per step 4.009 ; largest log c_n - log c_1 = 11.06

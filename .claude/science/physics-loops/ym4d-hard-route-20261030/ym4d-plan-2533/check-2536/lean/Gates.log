@@ -1,0 +1,20 @@
+'Gates2536.package' does not depend on any axioms
+'Gates2536.equivalentNotWeaker' does not depend on any axioms
+'Gates2536.adverse' does not depend on any axioms
+'Gates2536.oneWaitRefutesNothing' does not depend on any axioms
+'Gates2536.tableLawful' does not depend on any axioms
+'Gates2536.eachNeeded' does not depend on any axioms
+'Gates2536.mIndependent' does not depend on any axioms
+'Gates2536.hIndependent' does not depend on any axioms
+'Gates2536.entryWeakerThanDip' does not depend on any axioms
+'Gates2536.alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gates2536.mWithOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gates2536.mWithTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gates2536.openEarnsNoP' depends on axioms: [propext]
+'Gates2536.k4LeavesOpen' depends on axioms: [propext]
+'Gates2536.interrupt' does not depend on any axioms
+'Gates2536.v_le' depends on axioms: [propext, Quot.sound]
+'Gates2536.legendre' depends on axioms: [propext, Quot.sound]
+'Gates2536.ones_le' depends on axioms: [propext, Quot.sound]
+'Gates2536.rulerSumIsV' depends on axioms: [propext, Quot.sound]
+'Gates2536.ladderArithmetic' does not depend on any axioms

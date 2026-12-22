@@ -5,6 +5,8 @@ lease_until: 2026-12-22T20:36:44Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 167i.** [Selection and prior search](../prior/round167i.md). Test the leading power in the actual projected cylinder. Move it to a square and price the trace before interpolating. Check both orientations and try a displaced diagonal cut.
+
 **22 December 2026 UTC, round 166i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources166i.md). CP and RL give a sharp power for the scalar comparisons and convergence of the full normalized log heat density times that power. FW identifies the corresponding force and counting coefficients. JA keeps both folds together. SE and EA locate the surviving gauge cost in the actual state. At the second CP cut keep the projected cylinder in UF137 §3 before taking a norm. A positive leading coefficient requires simultaneous saturation there and the linear arc profile of RL (3). Optimizing the same three scalar comparisons cannot eliminate it. Neither the sign alternative at large coupling nor the physical exponential, nontrivial total matching or vacuum uniqueness has been established. All 13 obligations remain open. One integration writer, OpenAI Codex, working proofs pending independent checks.
 
 **22 December 2026 UTC, round 166i.** [Selection and search](../prior/round166i.md). Test both periodic comparisons on the same full Wilson transfer by keeping a single joint short-arc space. Track the cost of cutting that space and try to remove it.

@@ -241,6 +241,99 @@ def green():
     memory()
 
 
+def response():
+    # Project away the off-plane curls and measure the response back on the disk.
+    # The outer boundary has tangential value zero on this finite test.
+    lens = (4, 4, 4, 4)
+    edge, face, cube = ({c: k for k, c in enumerate(cells(lens, d))} for d in (1, 2, 3))
+    disk = lambda c: c[0][3] == 2 and 3 not in c[1]
+    free = {e: i for i, e in enumerate(e for e in edge if not on_wall(e, lens))}
+    curl = np.zeros((len(face), len(free)))
+    for f, i in face.items():
+        for e, sign in boundary(*f):
+            if e in free:
+                curl[i, free[e]] = sign
+    off = [k for e, k in free.items() if not disk(e)]
+    hole = [k for (x, (a,)), k in free.items() if a < 3 and x[3] == 2 and
+            all(1 <= t <= 2 for t in x[:3]) and x[a] == 1]
+    assert len(hole) == 12
+    basis = curl[:, hole]
+    support = curl[:, off]
+    y = basis - support @ np.linalg.lstsq(support, basis, rcond=None)[0]
+    gram = y.T @ y
+    assert np.linalg.norm(gram - basis.T @ y) < 1e-10
+    assert np.linalg.norm(support.T @ y) < 1e-10
+    assert np.linalg.eigvalsh(gram).min() > 1e-2
+    row = [k for f, k in face.items() if disk(f)]
+    assert np.array_equal(basis[row], y[row])
+    # Put a nonzero tangential field on the disk. Remove it before reflection.
+    w = y[:, 0]
+    odd = w.copy()
+    odd[row] = 0
+    for (x, axes), k in face.items():
+        if x[3] < 2:
+            other = x[:3] + (4-x[3]-int(3 in axes),)
+            odd[k] = (1 if 3 in axes else -1)*w[face[(other, axes)]]
+    assert np.linalg.norm(curl.T @ odd) < 1e-10
+    raw, predicted = [], []
+    for c in cube:
+        x, axes = c
+        if x[3] < 2:
+            continue
+        bd = list(boundary(*c))
+        raw.append(sum(s*odd[face[f]] for f, s in bd))
+        predicted.append(-sum(s*w[face[f]] for f, s in bd if disk(f)) if 3 in axes else 0)
+    assert np.linalg.norm(raw) > 1
+    assert np.linalg.norm(np.subtract(raw, predicted)) < 1e-10
+    print("DP min response", np.linalg.eigvalsh(gram).min(),
+          "MS omitted boundary error", np.linalg.norm(raw))
+    memory()
+
+
+def shear():
+    # Work with traces, using integer arithmetic even for the shifted powers.
+    count = 0
+    m = 4
+    for h in (64, 80, 128, 160, 256, 320, 512):
+        for b in range(24, h//2+1, 8):
+            q = m**(b//12)
+            k = (2*h) & -(2*h)
+            assert q**3 % k == 0 and (h//2) % k
+            assert m**(4*h) % (2*k) == 0 and h % (2*k) and (2*h) % (2*k)
+
+            def axial(t):
+                return m**(2*h+t) + q**3*8**t
+
+            def shifted(t):
+                return m**(2*h+2*t)*q**(2*t//h-1)
+
+            def wide(t):
+                return m**(4*h+t) + shifted(t)
+
+            size = m**(2*h)//q
+            fixed = axial(2*h)//(m**(2*h)*q**2)
+            assert size % k == fixed % k == 0 and 0 < fixed < size
+            assert fixed*m**(2*h)*q**2 == axial(2*h)
+            assert size*m**(2*h)*q**2 == shifted(h)
+            assert size*m**(4*h)*q**4 == shifted(2*h)
+            assert shifted(h//2) == m**(3*h) < axial(h)
+            assert wide(2*h) == axial(4*h)
+
+            a2 = F(m**(4*h), 2) - F(q**5*m**(3*h), 8)
+            c = F(q**3*m**(3*h//2), 4)
+            assert 0 < a2 < m**(4*h) and 2*q < m**h
+            s1 = m**(3*h) + 4*c
+            s2 = m**(5*h) + 2*q*a2 + 4*c**2
+            s3 = m**(7*h) + 6*q*m**(2*h)*a2 + 4*c**3
+            assert s1 == axial(h) and s2 == wide(h)
+            assert s1*s3 >= s2*s2 > axial(2*h)**2 * m**(2*h-1)
+            r = 2*h//b
+            ratio = F(axial(b)*axial((2*r-1)*b), axial(r*b)**2)
+            assert 1 < ratio <= (1+F(1, m**(b//4)))**2
+            count += 1
+    print("SH exact matched cases", count)
+
+
 def pressures():
     def omega(p, mu):
         return 2*np.arcsinh(np.sqrt(mu**2/4 + np.sum(np.sin(p/2)**2, axis=-1)))
@@ -277,5 +370,7 @@ if __name__ == "__main__":
     pairs()
     field_check()
     green()
+    response()
+    shear()
     pressures()
     print("peak bytes", memory())

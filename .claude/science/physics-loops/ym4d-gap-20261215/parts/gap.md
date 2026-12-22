@@ -574,6 +574,16 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SC157i given HP155i and BG107 -> rare-return, suppressed averaged curvature under distant pins
+- argued: TV157i given SC157i and the compact Green identity -> rare-return, entire growing four-dimensional record
+- argued: ER157i given EP155i, BG107a, CHM58 and the MA57 law -> rare-return, extreme events at fixed aspect
+- argued: AR157i given TV157i, ER157i and RC118 -> rare-return, every event in a short-distance window
+- argued: PW157i given SC157i, HC155i, EP155i and AR157i -> rare-return, explicit one-sixty-fourth power
+- argued: UL157i given PW157i and AR157i -> matched-edge, eighth-power tail on the short-distance raw unit sphere
+- argued: UE157i given UL157i -> matched-edge, spectral density at zero for the short-distance reading
+- argued: RH157i given HC155i -> rare-return, uniform disk decay around one growing hole
+- argued: SD157i given RH157i, RC155i, CF155i, EP155i and HD155i -> matched-edge, separated growing holes on the whole low band
+
 - argued: CX156i given RC118, HC155i and HP155i -> rare-return, boundary flux for overlapping changes
 - argued: PC156i given RC155i, HC155i and HP155i -> rare-return, second path with ordered products
 - argued: EX156i given CX156i, PC156i and HP155i -> rare-return, exchange with products or a squared-mass tail
@@ -1210,6 +1220,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for rare-return.** Rebuild SC157i b6e18446c (4)–(5) with the same tile reference. Test the coefficient of the trial and the truncated color contraction PW157i ce9793011 (2)–(3). Verify TV157i 4d0beb517 under the two conditionings, including the tree score and mean translation. In ER157i 2bafed7a9 test charging only the second event in (4) and in AR157i 8190110c9 check the overlap of the two probability ranges and the dimension-free Gaussian moments. Consumer is the whole-record bound of PW, without a crossing assumption.
+- 22 December 2026 UTC. **Independent check requested for matched-edge.** For UL157i a56b3419d test both harmonic evaluations, the first-chaos exclusion and the bound uniform over unbounded readings. Compare the spectral measure UE157i 418c0da85 with the position kernel of UL, including time-reflected trees. Separately test the incomplete-disk extension RH157i 22b9bc6ef, and in SD157i 97758f0b7 count the fixed-radius marginal variables, checking the pin on one path only. Consumers are the exclusion of a short massive run and prediction from the retained coordinates.
+- **Next proof.** Keep [145 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources145.md) on a fixed interacting witness. Test whether the loss for the retained coordinates in [BP109 (5)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bochner109.md) can be bounded directly as a signed sum of the two neighbor scores after resampling each complete space-time neighborhood of [SD §3](../../../../../research/mass-gap/ym4d-20261215/followup/solid157i.md). Its one common remote pin is needed to charge both exceptional sets. For rare records the remaining interval at large $m$ includes $1\ll-\log p\ll m^4$. The additive volume term in ER (5) and the onset of the short-distance power tail block a direct extrapolation.
 
 - 22 December 2026 UTC. **Independent check requested for rare-return.** Verify the projection, parity and larger box argument in CX156i 9ba5f0420, the constrained tangent in PC156i 8b0aa1a3c and the coefficient of the square in EX156i 6cc5bbf77. In SF156i 761853467 test the summed score with overlapping cubes. Rebuild both half changes of HX156i f4569ff91 from the four endpoint weights through its (6)–(8). Controls through 526f942fc.
 - 22 December 2026 UTC. **Independent check requested for matched-edge and thermal-tails.** Check the seam locations and repeated products in MK156i 2fcebb1a2, the summed covariance and Jacobian in GC156i 17be72adb, and the boundary regularity and transported quadratic term in FC156i b2917131d. In PT156i 5530feda0 and VM156i b4115df85 verify the parity projections, first long-time limit, Fourier normalization and count by rank. Controls at 2c9e049a0.

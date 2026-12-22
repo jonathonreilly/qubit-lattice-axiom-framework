@@ -5,6 +5,8 @@ lease_until: 2026-12-22T21:14:18Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 168i.** [Selection and search](../prior/round168i.md). Keep the spectrum of the whole partially closed square through a turn. Test its fourth moment against tiling, then test the actual loss in the signed comparison across scales.
+
 **22 December 2026 UTC, round 167i handoff.** [Proofs, checks, failed comparison and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources167i.md). PS controls the full cylinder with one partial trace. DC and DP with a one-sixth cut exclude the previous positive power coefficient for the actual Wilson transfer at every fixed coupling. HS restarts the bound on the short-period inputs and improves the force window. FP and TF rule out shrinking the positive corner term alone, even with its central pin integrated. SD compares the signed remainder across sizes without a bulk subtraction. Test its cancellation against the two purities in SD (5) before taking separate norms. The physical exponential, nontrivial total matching and unique vacuum remain unresolved. All 13 obligations remain open. OpenAI Codex, one integration writer, working proofs pending independent checks.
 
 **22 December 2026 UTC, round 167i.** [Selection and prior search](../prior/round167i.md). Test the leading power in the actual projected cylinder. Move it to a square and price the trace before interpolating. Check both orientations and try a displaced diagonal cut.

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T08:55:52Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [Round 153i choice](../prior/round153i.md). Compare the actual one-step motion of a polar average around a contractible loop to its prediction from a later row. Test the constants on the same law. The two raw upper estimates of round 145 remain open after the pin and gluing attempts.
+
 **22 December 2026 UTC, round 152i.** [Results, failures, controls and check list](../../../../../research/mass-gap/ym4d-20261215/followup/sources152i.md). On the ordinary Wilson law at $\beta\ge J^2$, large dyadic $J$, $s\ge64J$, even $n\ge64J$, ED152i gives the balanced log lower $c(s/J)^3e^{-CB/J}$ for $1\le B\le n/4$. EI152i gives $j(0)/\beta\ge c J^{-4}e^{-CB/J}$ on the period-$2B$ law at even $B\ge32J$ and even $s$. The corresponding information lower has the additional factor $\min(h,J)$ at intermediate row $h<B/2$. NC152i and HB152i locate at least $c\exp(c k\log(eN/k))$ neutral levels in $[ak/J,bk/J]$ for $1\le k\le N=\lfloor s/(16J)\rfloor^3$. FC152i bounds the true entropy price of frozen one-direction motions. LR152i and LA152i limit the observable at large sizes, including loss of the reordered reading in every fixed bounded energy band when $\beta\log J=o(J)$. No matched positive edge or continuum uniqueness follows.
 
 **22 December 2026 UTC.** [Round 152i choice](../prior/round152i.md). Test the balanced log ratio at long waits by varying one endpoint, spreading its action cost through both arcs and retaining the sign of the resulting correlation. Short-distance test by motion of locally averaged loops. Keep the fixed interacting run, both shape estimates and continuum match open.

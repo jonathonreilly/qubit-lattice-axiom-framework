@@ -632,6 +632,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: MI171i given NP171i (2)–(3), FM171i, PA66 (3) and SH170i for the power upper -> endpoint-rate, loss from one more step toward opposite pins on a common circle
+
+- argued: BX171i given ER171i, NP171i (4), and separately the specified scalar lattice -> noisy-period, fixed six-face test and scale of the massless alternative
+
+- argued: OL171i given ER171i, NP171i (2)–(5), SH170i, PC170i, DE64 and SK170i on their stated limits -> endpoint-rate, one-link conditional test with one or both neighborhoods
+
 - argued: NP171i given ED152i (4),(6), LM152i, FM171i and the ER171i duplicate law -> endpoint-rate and noisy-period, individual two-step curvature and force lower bounds before any volume limit
 
 - argued: FM171i given the Wilson Gram feature and LM152i (4),(10) -> NP171i, fourth moments of the actual tapered arc scores and second moments of the random action Hessian
@@ -1406,6 +1412,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Additional checks for 171i.** For endpoint-rate check [MI (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/info171i.md) fa3605f1d for the common reference, updated normalization, marked flow with a one-step lag and fourth moments at unequal taper heights. Diagnostic 4cb22c90e. Check [OL (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/link171i.md) e284c2542 for conditional centering, the local block argument, orientation at opposite pins, preservation of all positive local bands and the exponents with one or both boxes. For noisy-period check [BX (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/box171i.md) 98759f164 for the six-face variation, covariance sign, restrictions of the precision, lower for the far box and both limit orders actually used. Local diagnostic fa3605f1d. ER, FM and NP diagnostics 7ebd3deea. Exploratory controls only.
 
 - 22 December 2026 UTC. **Independent checks requested for 171i.** For endpoint-rate and noisy-period check [NP (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/near171i.md) 9b21b85f2, especially the two signs in (3) at a single step, projection of the backward mark, unaveraged root direction, truncation, random-time Jacobian and one-color variation. Check [FM (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/moment171i.md) 23b5c8ddf for the frozen cubic, middle gauge, reflection, detours and transverse interpolation. Check [ER (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/erase171i.md) afcf86e08 for both conditional laws, the signed endpoint and all factors per link. No independent verdict.
 

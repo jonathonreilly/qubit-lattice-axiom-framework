@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SH170i given SM170i, MT169i (3), PS167i, PA169i §2, RN169i §3 and the extra IH168i inputs for the delayed version -> subcubic-heat, a single-frame law with dyadic atoms
+
 - argued: SM170i given DC167i §§1,3 and AT168i (1) -> subcubic-heat, a marginal on a single side rules out SB169i (1)
 
 - argued: TC169i given AT169i (2)–(3), PS167i and the ES168i end split -> subcubic-heat, propagation of the third angular moment

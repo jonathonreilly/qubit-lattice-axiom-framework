@@ -34,7 +34,7 @@ $$
                        \longrightarrow0\qquad(0<\eta<3).             \tag{3}
  \end{aligned}
 $$
-Here $E=-\log P$ as in TM. The second line denotes an orthogonal spectral projection of the full row transfer applied to readings in $\mathcal A$. The first line is a norm from this space into the **full** row space. For the half trace the constant 3 is attained in the concentrating sense of TM. A fixed number of these long loops cannot recover a finite energy field at inverse mesh $J$, even with rare level sets and divergent scalar normalization. There is no assertion uniform over the number of loops.
+Here $E=-\log P$ as in TM. The second line denotes an orthogonal spectral projection of the full row transfer applied to readings in $\mathcal A$. The first line is a norm from this space into the **full** row space. For the half trace the constant 3 is attained in the concentrating sense of TM. At inverse mesh $J$ a fixed number of these long loops has vanishing **fraction** of the centered squared norm in every bounded physical energy interval, even for rare level sets and after any scalar normalization. The absolute weight vanishes for uniformly bounded row norms. Divergent row norms could still amplify a vanishing fraction in a limit tested only at positive separations. This argument keeps the number of loops fixed.
 
 ## 2. A thin-strip bound and a transverse cutoff
 

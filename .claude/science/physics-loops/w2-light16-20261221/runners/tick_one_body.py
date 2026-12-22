@@ -34,7 +34,7 @@ def layers(p):
     return H
 def ex(H,t): w,v=np.linalg.eigh(H); return (v*np.exp(-1j*t*w))@v.conj().T
 def tick(p,t):
-    H=layers(p); 
+    H=layers(p);
     half=ex(H[0],t/2)@ex(H[1],t/2)@ex(H[2],t/2); back=ex(H[2],t/2)@ex(H[1],t/2)@ex(H[0],t/2)
     return half@ex(H[3],t)@back
 def log(u,t):

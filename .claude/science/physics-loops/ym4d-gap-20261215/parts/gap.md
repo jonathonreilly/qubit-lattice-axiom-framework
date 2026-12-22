@@ -5,6 +5,8 @@ lease_until: 2026-12-22T19:46:45Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 166i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources166i.md). CP and RL give a sharp power for the scalar comparisons and convergence of the full normalized log heat density times that power. FW identifies the corresponding force and counting coefficients. JA keeps both folds together. SE and EA locate the surviving gauge cost in the actual state. At the second CP cut keep the projected cylinder in UF137 §3 before taking a norm. A positive leading coefficient requires simultaneous saturation there and the linear arc profile of RL (3). Optimizing the same three scalar comparisons cannot eliminate it. Neither the sign alternative at large coupling nor the physical exponential, nontrivial total matching or vacuum uniqueness has been established. All 13 obligations remain open. One integration writer, OpenAI Codex, working proofs pending independent checks.
+
 **22 December 2026 UTC, round 166i.** [Selection and search](../prior/round166i.md). Test both periodic comparisons on the same full Wilson transfer by keeping a single joint short-arc space. Track the cost of cutting that space and try to remove it.
 
 **22 December 2026 UTC, round 165i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources165i.md). DP gives vanishing rare returns at every lag for arbitrary joint events on the prescribed dense angular lists. PT allows exact two-link products and remaining local window data. DG and OM apply to unrestricted readings but leave the cell and conditional section returns uncontrolled. Inverting with the last block shows why a count of retained coordinates cannot complete the proof. Challenge that joint dependence under the actual squared law. All 13 obligations remain open.
@@ -611,6 +613,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: JA166i given UP132i, RK132, RP132 and TC136 -> subcubic-heat, joint short-arc folding at both moments
+- argued: SE166i given CF132i and TC136 -> subcubic-heat, positive lower on the actual entropy term in the periodic bound
+- argued: EA166i given SE166i and the finite Golden–Thompson inequality -> subcubic-heat, leading short-arc entropy in the stated limits
+- argued: PB166i given the specified scalar hypotheses -> subcubic-heat, obstruction at exponent 7/50
+- argued: CP166i given HP162i, AC162i, JA166i and UP132i, additional SQ160i inputs for the delayed start -> subcubic-heat, sharp power for the three arc estimates
+- argued: RL166i given CP166i, HP162i and UP132i -> force-rate, power-normalized heat limit and summable losses at fixed coupling
+- argued: FW166i given RL166i, FR62, BP130, DB130 and CN132i -> force-rate, leading force and count coefficients with space first
 
 - argued: DG165i given MA61 §1 and reflected positivity -> rare-return, finite grids on double layers at all support probabilities
 - argued: DP165i given ordinary Wilson conditional densities, LS160i §5 for the crossing placement -> rare-return, all events in dense lists of angular combinations
@@ -1328,6 +1338,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 166i.** For subcubic-heat audit CP (1)–(6) at acc894da2 including the rational enclosures, Hessian, start of the sum and sharpness at all real widths. Check PB at 052098141. For force-rate check RL (1)–(8) at fc98cb521, particularly the scaling measure, error integrability, rectangle convexity and passage to spatial clusters. At 5193ec2bf check FW (1)–(4), both noise endpoints and uniform confinement of the open-box minimizers.
+- For subcubic-heat check JA (1)–(4) at 21c7c0920 with actual pin evaluations and opposite transmitted indices. At 2357c2fe6 challenge SE (2)–(3) on a mixed pair with a purifying factor and the two seams at width one. Check the trace on interior singlets and the plaquette count in EA at e04041f4a. Finite controls at 8dc1cf027. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources166i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 165i.** For rare-return check DG (1)–(4) at 3760b077c, the grid simulation in any chosen frame, the intermediate redraws and the same-grid event selection. At 7aec1443b check DP (3)–(5) with touching links, simultaneous block cancellations and terminal pin reversal. At 0743d36ac check PT (1) after eliminating the collinear partners, especially window-local frames and geometry. Finite diagnostics at 3832b0b85.
 - For surface-loss review OM (1)–(3) at 15bf37048, in particular conditioning on either field at a fixed pattern, the restricted midpoint integral, the incidence count for neighbors and the recurrence on actual predictions. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources165i.md).

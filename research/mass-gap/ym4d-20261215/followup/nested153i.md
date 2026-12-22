@@ -46,7 +46,7 @@ $$
            &\le \exp(-(3-C\sqrt\rho)ut) .
  \end{aligned}                                                       \tag{4}
 $$
-For the fourth norms replace the square in TA §3 by the fourth power: for $x\ge1$, $(x-1)^4\le x^4-1$, and the expansion uses $((1+B)^4-1)e^{-c_1 J}$ for the first array and the analogous expression with $L$ for the second. The polynomial bound on $B$ is unchanged. The $N$ factor in the good estimate is absorbed by increasing $C$ at sufficiently large sizes for each fixed $\rho$, by (1). No joint tail estimate across the shared plane is needed.
+For the fourth norms replace the square in TA §3 by the fourth power. Since $(x-1)^4\le x^4-1$ for $x\ge1$, the expansion uses $((1+B)^4-1)e^{-c_1 J}$ for the first array and the analogous expression with $L$ for the second. The polynomial bound on $B$ is unchanged. The $N$ factor in the good estimate is absorbed by increasing $C$ at sufficiently large sizes for each fixed $\rho$, by (1). No joint tail estimate across the shared plane is needed.
 
 Let $\nu(y,v)=\mathbb E[a(y)b(v)]$, $\nu_V(v)=\mathbb E b(v)$. Both are uniformly $1+o(1)$. More precisely
 $$
@@ -72,7 +72,7 @@ Only the shorter signal has been recovered. Its inverse time in units of the lon
 
 ## 5. Heat per pair even at unrestricted volume
 
-Drop the bound on $N$ in (1) in this section. Keep the other hypotheses. For $B\ge1$ write $b_{\rm pair}(B)=N^{-1}\log\operatorname{Tr}(\Pi_{\rm pair}P^B\Pi_{\rm pair})$. Both limits [TH153i (1)](heat153i.md) hold with $b_{\rm pair}$ and $u$ in place of $b_N$ and $r$:
+Drop the bound on $N$ in (1) in this section. Keep the other hypotheses. For $B\ge1$ write $b_{\rm pair}(B)=N^{-1}\log\operatorname{Tr}(\Pi_{\rm pair}P^B\Pi_{\rm pair})$. Both limits [TH153i (1)](heat153i.md) hold with $b_{\rm pair}$ and $u$ in place of $b_N$ and $r$. Explicitly,
 $$
  \begin{aligned}
  uB\to T\in(0,\infty)&:\quad b_{\rm pair}(B)\to
@@ -101,7 +101,7 @@ For a tensor product of single-group normalized matrix entries $\sqrt{l+1}\,\pi_
 $\prod_j U_{m_j}(r) U_{l_j}(u)$.
 Indeed take the second moment of the product of conditional means and use Cauchy between arrays. For each fourth moment use the fourth power of the good matrix bound and the fourth power of the crude bound with failure cost $e^{-c_1n}$, as in TH (4). Taking the square root gives the displayed majorants. A character or normalized entry costs at most its dimension times operator norm. This estimate uses the actual row functions of $Y,V$ and also holds for entries that are not gauge invariant.
 
-At each pair use the following larger Haar subspace containing all invariant functions: in the constant mode of $Y$ take only the class space of $V$, and in every nonconstant mode of $Y$ allow all of $V$. Indeed averaging over $Y$ in Haar leaves a class function of $V$ for a simultaneous invariant. The independent gauge changes permit the tensor product of these inclusions. The Haar basis in the first part uses the characters once each, and in the second uses all normalized matrix entries on both groups. Positivity allows the enlargement in the trace comparison of TH (3), since the original invariant space is realized by the same row functions in the $Y,V$ coordinates.
+At each pair enlarge the invariant subspace by retaining only the class space of $V$ in the constant mode of $Y$, and allowing all of $V$ in every nonconstant mode of $Y$. Indeed averaging over $Y$ in Haar leaves a class function of $V$ for a simultaneous invariant. The independent gauge changes permit the tensor product of these inclusions. The Haar basis in the first part uses the characters once each, and in the second uses all normalized matrix entries on both groups. Positivity allows the enlargement in the trace comparison of TH (3), since the original invariant space is realized by the same row functions in the $Y,V$ coordinates.
 
 Put $\theta=B/(2t)$. Interpolating as in TH (5) and summing the indicated basis gives
 $$
@@ -110,7 +110,7 @@ $$
        \left(\sum_{m\ge1}(m+1)^2 U_m(r)^\theta\right)
        \left(\sum_{l\ge0}(l+1)^2 U_l(u)^\theta\right)\right].       \tag{7}
 $$
-The first sum is precisely of the type estimated in TH §3. In each sum with multiplicities the extra quadratic factor still gives a summable tail: the third binomial term leaves degree at most $4-6=-2$. For the failure term use the same split at $1/\sqrt{\theta v}$ when $\theta v\le1$, giving a prefactor $C(1+(\theta v)^{-5/2})$ before the exponential $e^{-c_1 n\theta/2}$. This exponential is negligible since $n\theta/(vB)=\beta K/(2t)$. The last sum in (7) is bounded in both windows. The middle sum is $O_\rho(e^{-c rB})$, negligible even relative to $e^{-4uB}$ since $r/u\to\infty$. Letting $\rho\downarrow0$ after the limit as in TH gives (6).
+The first sum is precisely of the type estimated in TH §3. In each sum with multiplicities the tail with the extra quadratic factor is summable because the third binomial term leaves degree at most $4-6=-2$. For the failure term use the same split at $1/\sqrt{\theta v}$ when $\theta v\le1$, giving a prefactor $C(1+(\theta v)^{-5/2})$ before the exponential $e^{-c_1 n\theta/2}$. This exponential is negligible since $n\theta/(vB)=\beta K/(2t)$. The last sum in (7) is bounded in both windows. The middle sum is $O_\rho(e^{-c rB})$, negligible even relative to $e^{-4uB}$ since $r/u\to\infty$. Letting $\rho\downarrow0$ after the limit as in TH gives (6).
 
 Thus the retained rate can change by an unbounded factor on adding a single overlapping reading per box. The exact cancellation depends on observing the joint invariant algebra at a shared root. Neither (2) nor (6) asserts that two separately recorded scalar traces recover this information.
 

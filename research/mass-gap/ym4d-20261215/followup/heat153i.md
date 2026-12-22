@@ -109,7 +109,7 @@ $$
                                                                     \tag{7}
  \end{aligned}
 $$
-The first line has **no volume restriction** beyond fitting. The same bounds hold for the ratio of the two log traces including the top in the first line, and also in the second line under its stated restriction. Recall $H=\lfloor w/8\rfloor$. These are fractions of heat, not a rate on the full spectrum.
+The first line has **no volume restriction** beyond fitting. The same bounds hold for the ratio of the two log traces including the top in the first line, and also in the second line under its stated restriction. Recall $H=\lfloor w/8\rfloor$. These fraction estimates leave the decay rate of the full heat open.
 
 For the first line the upper proof §§2–3 did not require $r\to0$. Indeed $rt/J=t/(\beta K)$ and $r/J=1/(\beta K)$ are still small, $r^{-1}=o(w)$ and $J/(rH)\to\infty$. Take fixed small $\rho$, $t=\lfloor\rho H\rfloor$ and $\kappa<\rho$. In (5) use $\theta\le1$ and $rB\ge\tau$. The factored bound gives
 $$

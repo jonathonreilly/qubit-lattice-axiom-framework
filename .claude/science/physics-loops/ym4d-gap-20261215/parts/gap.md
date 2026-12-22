@@ -5,6 +5,8 @@ lease_until: 2026-12-22T19:46:45Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 166i.** [Selection and search](../prior/round166i.md). Test both periodic comparisons on the same full Wilson transfer by keeping a single joint short-arc space. Track the cost of cutting that space and try to remove it.
+
 **22 December 2026 UTC, round 165i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources165i.md). DP gives vanishing rare returns at every lag for arbitrary joint events on the prescribed dense angular lists. PT allows exact two-link products and remaining local window data. DG and OM apply to unrestricted readings but leave the cell and conditional section returns uncontrolled. Inverting with the last block shows why a count of retained coordinates cannot complete the proof. Challenge that joint dependence under the actual squared law. All 13 obligations remain open.
 
 **22 December 2026 UTC, round 165i.** [Selection and searches](../prior/round165i.md). Test simultaneous erasures on the actual dense Wilson cuts in raw second norm. Check whether the information left in a redraw can still transmit an arbitrarily rare label.

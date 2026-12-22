@@ -644,6 +644,24 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: LT174i given PA174i, XR174i and the finite spectral secant of PE173i -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, stronger late-period ceiling for every fixed $0<\sigma<1/288$
+
+- argued: XR174i given DS174i, JM173i, FH173i, LM173i, PE173i, DM173i, NL173i, JT173i and on the specified thermodynamic limits PA174i through BD174i -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, longer scales with separate volume requirements
+
+- argued: DS174i given CU173i local identities, FH173i §2 and JM173i §§2,5 -> XR174i, absolute moment comparison for the differentiated filters in one frame
+
+- argued: BD174i given PA174i, SP174i, PH174i and MS174i -> matched-edge, uniform positive bands of infinite rank in almost every time component and spatial momentum weights on the full law
+
+- argued: MS174i given JM173i, FH173i, LM152i and ST154i -> BD174i, the two-sided mask energy with distant tests
+
+- argued: PH174i given SP174i, JM173i, LM173i, ED152i, LM152i and JT173i -> matched-edge and BD174i, time components of the specified observations and a separate simultaneous time conclusion
+
+- argued: SP174i given PA174i, AV174i and the LM152i words -> PH174i and matched-edge, moment bounds and four-coordinate continuity of the spatial loop readings
+
+- argued: AV174i given PA174i and the one-step Gram formula -> SP174i, planar signed average retaining the two end corrections
+
+- argued: PA174i given the ordinary periodic cubes, local Wilson specification, finite positive transfer and FM171i §1 -> AV174i and LT174i, row separation and rectangle moments in fixed-coupling limits
+
 - argued: JT173i given PE173i §§2,4, LM173i and the finite transfer, with LM152i and ED152i below square root -> matched-edge, simultaneous time reconstruction with low positive weight on shorter tunings
 
 - argued: NL173i given PE173i, FH173i, DM173i §4, CI62, FR62 and CP75, with SH170i for the final interval -> noisy-period, force-rate, subcubic-heat, a lower on every initial noise interval in both experiments
@@ -1456,6 +1474,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for 174i.** For matched-edge check [PA (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/path174i.md) 85d558f74, [AV (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/planar174i.md) 8633aa693 and [SP (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/space174i.md) 34c35d2ae. Reconstruct the finite tile score comparison, exponential transform and temporal gauges, the two martingales with a transported Haar variable, positive Gram with frozen coefficients, both end terms and the exchange of axes at the original spatial reading.
+- For matched-edge check [PH (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/phase174i.md) 23f75160c, [MS (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mask174i.md) b693f8c25 with the cap clarification in 629bd3e12 and [BD (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bands174i.md) 740d2d05e. Audit invariant-event approximation before disintegration, simultaneous rational shifts, the energy of the mask, the predicted row weight, rank and momentum bounds. Separate the labels under reflection and the properties of the time components.
+- For endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge check [DS (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/stencils174i.md) a7d6d9620 and [XR (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/range174i.md) 629bd3e12 **with** ec7cbd245 and e55e0c20c, then [LT (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/late174i.md) 1b48198d9. Check the common vertex, smoothing both differences, block tensor pairing, local frames before the larger block, all powers in the corrected trace and the late-period threshold with no aspect ratio assumption. Recheck the imported estimates. [Controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks174i/) e55e0c20c. Exploratory readings only, no independent verdict or formal standing.
 
 - 22 December 2026 UTC. **Independent checks requested for 173i.** For endpoint-rate reconstruct [CU (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/curl173i.md) 0613a40e1, [JM (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/adapt173i.md) 81b0c6cc9 and [LM (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion173i.md) 7e0b4bcbc. Check the constant mode, transported link derivatives, the mixed sign and both Jacobian traces, the order of color contraction and free substitution, the short-slab frames, two-occurrence counting and the temporal gauge for a moving time link. Compare with the restricted infimum OP154i.
 - Check [FH (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/four173i.md) 18887a3af including the four-face recursion at coincident sites, fourth-norm detour, block tensor error before restoring the random color, interior determinant and fourth derivative of the partition. Check [DM (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mixture173i.md) 69130428a and [NL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/noise173i.md) f9ce6faa8 for noisy-period and force-rate. Test the two signs on every mask, the unchanged marginal of each bridge separately, clipping, orientation of the remote mark, display fibers and the order of the entropy inequalities. Controls 842d95339 and 05b5ef2fa.

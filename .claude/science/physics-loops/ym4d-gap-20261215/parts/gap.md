@@ -640,6 +640,22 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: JT173i given PE173i §§2,4, LM173i and the finite transfer, with LM152i and ED152i below square root -> matched-edge, simultaneous time reconstruction with low positive weight on shorter tunings
+
+- argued: NL173i given PE173i, FH173i, DM173i §4, CI62, FR62 and CP75, with SH170i for the final interval -> noisy-period, force-rate, subcubic-heat, a lower on every initial noise interval in both experiments
+
+- argued: DM173i given FH173i, PE173i, ER171i and MI171i §2 -> endpoint-rate and noisy-period, conditional entropy and curvature at every neighboring period
+
+- argued: FH173i given JM173i, CU173i, TM138, FM171i and LM152i -> DM173i and NL173i, random log Hessian and fourth score moment of a finite joint motion
+
+- argued: PE173i given JM173i, LM173i, ED152i §4, NP171i §§2–3, ER171i, ST172i, MI171i and NC152i -> endpoint-rate and subcubic-heat, a rate ceiling and positive neutral weights above the square-root scale
+
+- argued: LM173i given JM173i §§1–3, LM152i, FM171i §§1–2 and the polynomial crossing -> PE173i and JT173i, time motion and response of the original spatial average
+
+- argued: JM173i given CU173i, LM152i, FM171i §§1–2, OP154i §2 and ST154i (2) -> PE173i and FH173i, joint action and Jacobian cost on the two tapered slabs
+
+- argued: CU173i given the finite Wilson law, TM138 (1) and LM152i (3)–(4) -> JM173i and FH173i, quantitative local covariance on growing stencils
+
 - argued: BG172i given PL172i §3, the finite transfer and PC170i (4), with SH170i for (2) and CL172i for (5) -> endpoint-rate, a sum to the stationary force at the actual initial row
 
 - argued: SC172i given PL172i and CL172i on translation-invariant Wilson Gibbs states -> endpoint-rate, information from the remote future and the past given a finite starting patch
@@ -1436,6 +1452,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for 173i.** For endpoint-rate reconstruct [CU (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/curl173i.md) 0613a40e1, [JM (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/adapt173i.md) 81b0c6cc9 and [LM (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/motion173i.md) 7e0b4bcbc. Check the constant mode, transported link derivatives, the mixed sign and both Jacobian traces, the order of color contraction and free substitution, the short-slab frames, two-occurrence counting and the temporal gauge for a moving time link. Compare with the restricted infimum OP154i.
+- Check [FH (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/four173i.md) 18887a3af including the four-face recursion at coincident sites, fourth-norm detour, block tensor error before restoring the random color, interior determinant and fourth derivative of the partition. Check [DM (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mixture173i.md) 69130428a and [NL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/noise173i.md) f9ce6faa8 for noisy-period and force-rate. Test the two signs on every mask, the unchanged marginal of each bridge separately, clipping, orientation of the remote mark, display fibers and the order of the entropy inequalities. Controls 842d95339 and 05b5ef2fa.
+- Check [PE (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/edge173i.md) 2d19e9fef and [JT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/joint173i.md) aab1d073b for endpoint-rate, subcubic-heat and matched-edge. Check the variance at different pins, the secant extrapolation, conditioning the enlarged boxes, which transfer is counted and the spectral measure of the time reconstruction when both sides grow together. Review the dependencies as well. No independent verdict or formal standing.
 
 - 22 December 2026 UTC. **Independent checks requested for 172i.** For endpoint-rate check [ST (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/star172i.md) 5572640d5 and [AQ (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/angular172i.md) 0337f0aea. Test the successive pin projection, the one-step case, the odd spanning argument, the pure-degree count and centering after both pins disappear.
 - Check [LY (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/layers172i.md) dc00a1b33 and [CL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/collar172i.md) 126f81636 for the two different input records, first-step normalization, enlargement under iteration, opposite-edge uniqueness and diagonal restriction in harmonic space. For endpoint-rate and noisy-period reconstruct [RT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/returns172i.md) e91038e19 including the tilt at the opposite end and every stopped input. Controls c5835027b.

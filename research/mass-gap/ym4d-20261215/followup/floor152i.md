@@ -91,7 +91,7 @@ $$
  u_0^2\le C_\eta\sqrt\beta
        \sum_{\rm path\ and\ squares}1_{G_e}d_e^2 .
 $$
-All these bonds have bounded overlap in the sum over starts. Now $u_0\ge\alpha|v_z|/2$ and $u_0\le\alpha$. Taking $\eta$ small compared to $p$ leaves expected squared mass at least $c p\alpha^2 M$ on usable paths. This proves (2) by (1). The infinitesimal form follows by differentiation under the integral at fixed finite volume. The rotations preserve Haar for every parameter, so twice differentiating the constant partition identifies the second action derivative in mean with the score variance.
+All these bonds have bounded overlap in the sum over starts. Now $u_0\ge\alpha|v_z|/2$ and $u_0\le\alpha$. Taking $\eta$ small compared to $p$ leaves expected squared mass at least $c p\alpha^2 M$ on usable paths. This proves (2) by (1). For $1\le\beta\le\beta_p$ with any fixed threshold one can instead use (4) just at time zero with no $G_e$ test, and the first line of (1). This gives $c_p\alpha^2 M/\beta$, sufficient for both conclusions after changing constants depending on the threshold. Thus a bounded range below the large-$\beta$ threshold of (2) is covered too. The infinitesimal form follows by differentiation under the integral at fixed finite volume. The rotations preserve Haar for every parameter, so twice differentiating the constant partition identifies the second action derivative in mean with the score variance.
 
 ## 5. Scope for the open estimate
 

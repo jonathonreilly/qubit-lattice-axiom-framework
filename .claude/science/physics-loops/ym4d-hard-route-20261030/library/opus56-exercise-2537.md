@@ -1,6 +1,8 @@
 # Exercise on the crux (row 2537)
 
-Author: Claude Opus 5.6 in the lead session, 2026-12-21, at the owner's direct request. NOT CHECKED by another model.
+Author: Claude Opus 5.6 in the lead session, 2026-12-21, at the owner's direct request.
+Checked once by gpt-6.3-astra (row 2538, `opus56-exercise-2537-check-astra63.md`): the continuum value a = 10/33 HOLDS, its match to the
+plan's own coefficients is OPEN, (SHEET) is OPEN. Two statements FAILED and are corrected in place below, marked "Corrected".
 Marks: PROVED, CITED (published, read on the page), ARGUED, GUIDE (numbers, no proof value). No endpoint moved.
 
 ## 0. How the exercise was adapted
@@ -56,8 +58,9 @@ a thin slab, a coexistence twin and a hidden spectator. None of these is a non-a
 
 **Correction of my first idea.** I first named Banks-Zaks theories (conformal at long distance) as the missing test. By the formula
 of section 2 that is wrong at weak coupling: the order-g^2 term changes sign at n_f T_F = (8/7) C_A, while asymptotic freedom is lost
-at (11/4) C_A. For SU(3) this is 6.86 flavours against 16.5. A weakly coupled Banks-Zaks theory therefore starts with d < d*, it has
-no entry, and it does not test M.
+at (11/4) C_A. For SU(3) this is 6.86 flavours against 16.5. A weakly coupled Banks-Zaks theory therefore starts with d < d*.
+Corrected (check 2538): this sign alone does not prove that d never exceeds d* later; that needs a bound on the whole flow up to the fixed
+point, which is plausible at weak coupling. Without a later entry the theory does not test M; with one it would.
 
 **The theories that do test it (physics belief, not theorems).**
 
@@ -66,9 +69,10 @@ no entry, and it does not test M.
 - SU(2) with one massless adjoint Dirac fermion. The entry factor is 1 - 7/8 = 1/8 > 0. It keeps the centre symmetry. It is expected
   to stay massless.
 
-**ARGUED.** In either theory d(t) starts at d*, rises above it, and returns to d*. So it has a finite maximum above d*. Take l just
-below the maximum and t at the maximum: no later value is larger, so (M) fails, while J holds. H is not
-decided here; the plan notes that a radiative phase can pass it. Hence a proof of M must use a property of pure gauge theory that
+**ARGUED.** In either theory d(t) starts at d*, rises above it, and returns to d*. So it has a finite maximum above d*. (Corrected: this needs the
+long-distance stress reading to be that of a free or conformal massless sector. Masslessness alone is not enough.) Take l just
+below the maximum and t at the maximum: no later value is larger, so (M) fails, while J holds. Check 2538 proves that
+H also holds under the same assumptions. Hence a proof of M must use a property of pure gauge theory that
 these theories lack. Reflection positivity, asymptotic freedom, the stress Ward identity and the sign in J are not enough. The second
 theory shows that adding centre symmetry is not enough either. A candidate for the missing property is that the pure-gauge weight is
 local in the links; integrating out massless fermions destroys this. This is a test for a proposed proof of M. It is not an
@@ -92,8 +96,8 @@ Criteria were written before the runs (`opus56-exercise/PREREG.md`). Results:
 | Test | Result |
 |---|---|
 | T1, D = 2, 3, 4, b = 1.5 to 3 (GUIDE) | Passes at all 21 points, by 105 standard errors or more. The 4D values are those of row 2532. |
-| T2, weak coupling (ARGUED) | Passes: the right side grows like 36 D^2 log b, the left at most like 67.5 log b. It fails this count at D = 1. |
-| T3, strong coupling (ARGUED) | Passes: left about 96 D^2 u^(D^2), right about 256 D^3 u^D, u = I_2(b)/I_1(b). |
+| T2, weak coupling (ARGUED) | Passes: the right side grows like 36 D^2 log b, the left like 22.5 log b + 15 log log b (sharpened by check 2538). |
+| T3, strong coupling (ARGUED) | Passes. Right about 256 D^3 u^D, u = I_2(b)/I_1(b). Left about 96 D^2 u^(D^2) for D = 2, 3 only. Corrected (check 2538): (96 D^2 + 192 D^3) u^16 at D = 4 and 192 D^3 u^(4D) for D >= 5, from plaquette tubes. `sc.py` has the old formula. |
 | T4, controls (ARGUED from recalled transition values) | The U(1) version fails at large D for b between about 1.01 (4D transition) and 1.12 (2D XY transition). So no proof that works for every compact group exists. The five-dimensional SU(2) version is expected to fail also. |
 | Slope form, d/db of both sides (GUIDE, added after the criteria) | Holds, but with no visible slack at D = 2, b = 2.0: 95.6(0.6) against 96.3(0.3). At D = 3 and 4 the ratio stays below 0.62. |
 

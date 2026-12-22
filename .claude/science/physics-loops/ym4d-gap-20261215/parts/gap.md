@@ -5,6 +5,10 @@ lease_until: 2026-12-22T07:04:07Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 151i.** [Proofs, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources151i.md). [AC151i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/arc151i.md) gives $\log A\ge c(s/B)^3$ simultaneously for large even $B$, $s\ge C B$, $\beta\ge C B^8$. Choosing the middle period as a fixed large multiple of $B$ gives the same order of lower bound for $g_s(B)-g_s(2B)$ by convexity. [LW151i (1),(5a),(6),(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wait151i.md) bounds neutral log heat below by $c(s/J)^3 e^{-CB/J}$ through all waits, counts neutral levels in each fixed positive interval scaled by $1/J$ and tests both the CR59 tails and FR62 force. Here $J,s/J,\beta/J^8$ must exceed constants, dependent on the interval for the count.
+
+[MP151i (3),(13)](../../../../../research/mass-gap/ym4d-20261215/followup/packet151i.md) and [EX151i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/exterior151i.md) give a bounded compact magnetic observation with nonzero weight on every positive interval and vanishing centered prediction from the remote space-time exterior as $J,s/J,\beta/J^8\to\infty$. [RI151i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/repeat151i.md) iterates the local inverse with the actual incoming divisor. Neither a power relation of this kind at the interacting scale nor the two raw upper bounds of round 145 have been established. All new arguments await independent checking.
+
 **22 December 2026 UTC.** [Round 151i selection](../prior/round151i.md). Test a second and then a growing number of inverse steps on a restricted band. Match one crossing at a time by local differentiation. Keep the actual incoming energy divisor, both spatial half weights and exceptional configurations. The two raw bounds on one fixed interacting family remain open.
 
 **22 December 2026 UTC.** [FP150i](../../../../../research/mass-gap/ym4d-20261215/followup/pressure150i.md) and [NT150i](../../../../../research/mass-gap/ym4d-20261215/followup/count150i.md) give whole-trace estimates. For $B,\beta,s/B\to\infty$ and $B^4\beta^{-1/22}\log^6(2\beta)\to0$, $\log A\sim(\pi^2/15)(s/B)^3$. The coefficient in the signed doubled pressure after removing the one winding term is $\pi^2/8$. The maximum of the two CR59 tail probabilities goes to one at bounded half-width. On long tori $4\le s\le t\le\beta^{1/41}$ the number of positive levels in $[c/t,C/t]$ is comparable to $\beta^{3/2}\log\beta\,(s/t)^{9/2}$. These ranges do not establish the matched physical edge or a surviving continuum vector.
@@ -545,6 +549,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EX151i given MP151i and AC151i interior variation -> matched-edge, prediction of one compact test from the full exterior on the fast tuning
+- argued: LW151i given MP151i and AC151i spatial differentiation with FR62 (1) for the noise consequence -> joint-heat, force-rate and thermal-tails, all waits and positive neutral band multiplicities
+- argued: AC151i given TM138 and MP151i local calculations -> joint-heat and pressure-complement, simultaneous volume lower for the balanced ratio under the power condition
+- argued: MP151i given TM138 -> matched-edge, bounded compact magnetic observation and its vacuum spectrum when the bare coefficient grows faster than the eighth power of inverse spacing
+- argued: RI151i given TM138 -> thermal-tails, repeated local inverse estimates on an energy-difference band
 
 - argued: NT150i given FP150i and FT147i Jacobians -> thermal-tails and joint-heat, counts of absolute positive levels in two weak-coupling regimes
 - argued: FP150i given TM138 and FT147i with FR62 and CR59 for their applications -> joint-heat, force-rate and thermal-tails, balanced and signed heat at growing periods across spatial sizes
@@ -1119,6 +1129,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for joint-heat, pressure-complement, matched-edge, force-rate and thermal-tails.** See the [review list](../../../../../research/mass-gap/ym4d-20261215/followup/sources151i.md). Check AC151i (1)–(12) at 4cf24c429, MP151i (3)–(15) at 8b7524255, LW151i (1)–(7) at 2bc88b9cb and EX151i (1)–(6) at 6f8723c63. Test the tilted face budget, time window, winding terms, vacuum column, predictor derivatives, rank count and full exterior localization.
+- 22 December 2026 UTC. **Independent check requested for thermal-tails.** RI151i (1)–(11) at 306c55776. Rebuild the ordered degree count, cutoff errors on the physical crossing, product separation and incoming divisor.
+- **Next proof.** Keep one matched witness fixed. Control the change of the signed residual in AC (9) with the two placements of the remote mark. Test whether the information charge in LW (5) survives replacing the vacuum log heat by the centered thermal comparison. The absolute errors lose control when $B^4/\sqrt\beta$ grows. Preserve the closing in the second shape ratio.
 
 - 22 December 2026 UTC. **Independent check requested for joint-heat, force-rate and thermal-tails.** [FP150i](../../../../../research/mass-gap/ym4d-20261215/followup/pressure150i.md) at 63d87a6a8, [NT150i](../../../../../research/mass-gap/ym4d-20261215/followup/count150i.md) at c7edabe2f and 651a607e4. Check the two holonomy charts, asymmetric determinant bound, Perron brackets and counts with zero excluded. See [the review list and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources150i.md).
 - 22 December 2026 UTC. **Independent check requested for thermal-tails.** RC150i e66509ef6, LC150i 2a26ab555, BH150i 196eefd54, CS150i 7888647ad and SP150i b5644fc6a. Check the four-ball sign, crossing orientations, interpolation by exceptional set, cancellation of separated terms and summation after the spatial limit.

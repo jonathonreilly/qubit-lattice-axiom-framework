@@ -636,6 +636,22 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: BG172i given PL172i §3, the finite transfer and PC170i (4), with SH170i for (2) and CL172i for (5) -> endpoint-rate, a sum to the stationary force at the actual initial row
+
+- argued: SC172i given PL172i and CL172i on translation-invariant Wilson Gibbs states -> endpoint-rate, information from the remote future and the past given a finite starting patch
+
+- argued: PL172i given the Gibbs law, TL84's cut transition and SH170i for positive p -> endpoint-rate, an infinite-volume force estimate with no reflected-state hypothesis
+
+- argued: RT172i given CL172i and positive transfer, with RB143i, GL143i and MS143i for the stopped lower -> endpoint-rate and noisy-period, same-bridge conditional covariance and finite-period exclusions
+
+- argued: CL172i given LY172i and the spherical convolution multipliers -> endpoint-rate, growth cost and reverse prediction with a bounded terminal weight
+
+- argued: LY172i given ST172i, RC76, AQ172i and ER171i -> endpoint-rate, propagation through fixed local histories and the one-end conditional cost to every power below two
+
+- argued: AQ172i given ST172i, RC76 and the local Wilson law -> endpoint-rate, fourth factorial at a single deleted temporal interaction
+
+- argued: ST172i given the ordinary projected Wilson transfer, ER171i and DE64 for detection -> endpoint-rate, a common six-face scalar contrast for every positive local band
+
 - argued: MI171i given NP171i (2)–(3), FM171i, PA66 (3) and SH170i for the power upper -> endpoint-rate, loss from one more step toward opposite pins on a common circle
 
 - argued: BX171i given ER171i, NP171i (4), and separately the specified scalar lattice -> noisy-period, fixed six-face test and scale of the massless alternative
@@ -1416,6 +1432,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for 172i.** For endpoint-rate check [ST (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/star172i.md) 5572640d5 and [AQ (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/angular172i.md) 0337f0aea. Test the successive pin projection, the one-step case, the odd spanning argument, the pure-degree count and centering after both pins disappear.
+- Check [LY (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/layers172i.md) dc00a1b33 and [CL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/collar172i.md) 126f81636 for the two different input records, first-step normalization, enlargement under iteration, opposite-edge uniqueness and diagonal restriction in harmonic space. For endpoint-rate and noisy-period reconstruct [RT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/returns172i.md) e91038e19 including the tilt at the opposite end and every stopped input. Controls c5835027b.
+- Check [PL (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/plane172i.md) 48ada2e34, [SC (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/screen172i.md) 170fec6c4 and [BG (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/budget172i.md) 91e81c606 for endpoint-rate. In particular test the order of the two box limits, the forward and backward laws with unequal scores, the large display under the local change of gauge, and the use of a stationary transition with a periodic initial row. Control 2cb9146f3.
 
 - 22 December 2026 UTC. **Additional checks for 171i.** For endpoint-rate check [MI (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/info171i.md) fa3605f1d for the common reference, updated normalization, marked flow with a one-step lag and fourth moments at unequal taper heights. Diagnostic 4cb22c90e. Check [OL (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/link171i.md) e284c2542 for conditional centering, the local block argument, orientation at opposite pins, preservation of all positive local bands and the exponents with one or both boxes. For noisy-period check [BX (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/box171i.md) 98759f164 for the six-face variation, covariance sign, restrictions of the precision, lower for the far box and both limit orders actually used. Local diagnostic fa3605f1d. ER, FM and NP diagnostics 7ebd3deea. Exploratory controls only.
 

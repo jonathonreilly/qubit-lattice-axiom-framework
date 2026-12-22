@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [OR147i (1),(6),(10)](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.md) lower bounds the **balanced ratio alone** by moving a mark one step on a pair of rows and rotating many separated pairs. At each fixed coupling a polynomial $A$ at $B\sim K_\beta\log s$ requires $K_\beta\ge3e^{\beta/(\kappa+\eta)}/C_\eta$ on MS143i's inputs at large $\beta$. The positive spectrum detected is that of the period-$rB$ local limit. The estimate does not exchange large side and mesh. Seek a bound with physical support and cost uniform in the mesh. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.py). Review open.
+
 **21 December 2026 UTC, [round 147i](../prior/round147i.md).** Test the relative trace on an issued November family by conditioning on the full central slice. Price sign prediction with a second reflected copy inside the same Wilson cube. Keep the balanced comparison separate because subtracting a multiplicity still leaves an affine slope.
 
 **21 December 2026 UTC, [146i handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources146i.md).** The lower on $4\log A+\log G$ rules out fixing the pair of constants before choosing the November run on the cited inputs. The proof pays for the diagonal translation once over a growing product. Seek the upper on $A$ and the shape cost after fixing the run. The absolute log heat can have an arbitrarily slow exponential lower on a suitably chosen family.
@@ -511,6 +513,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: OR147i given Wilson locality and DE64 density, with MS143i only for (10) -> subcubic-heat and matched-edge, balanced trace obstruction at fixed bare coupling before changing mesh
 
 - argued: PI147i given PN144 selection and history, RB143i locality, GL143i and MS143i -> subcubic-heat and matched-edge, conditional information and relative trace obstruction for preassigned logarithmic times
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T17:20:17Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 163i.** [Selection and searches](../prior/round163i.md). Test the full rare-return estimate by keeping the local nonlinear response in each observation. Check the angular and gauge costs and the uncontrolled extreme tail separately.
+
 **22 December 2026 UTC, round 162i handoff.** [Proofs, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources162i.md). Two cuts give full heat power $29/208$, with the pressure window in HP (2)–(3). The signed residual still grows at physical running. FE gives the exact two-ended middle law an extension with Fisher cost at most $2304\beta/(cJ^2)$ for equal-mass events at conditional return $c$. PF and CT exclude specified collective parities and all decisions on a fixed number of growing counts of up to $\beta^{2/3-\epsilon}$ total threshold bits. NC shows why this misses unrestricted decisions outside Wilson. Next test a lower on FE's extensions on the actual measure for $p\to0$ and $c$ bounded below, retaining interactions of the block conditional means. The unrestricted rare-return estimate, nontrivial total matching, vacuum and positive edge remain open.
 
 **22 December 2026 UTC, round 162i.** [Choice and searches](../prior/round162i.md). Test the full log heat on four squares and the price of the actual cylinder ends at two different cuts. Require an estimate at arbitrary coupling. The two-mark rare-event approach still has to retain the whole intermediate surface.

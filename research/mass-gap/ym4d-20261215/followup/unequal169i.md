@@ -33,7 +33,7 @@ $$
 $$
 Restore the original section norm on each part. This defines full measurable row vectors by spectral calculus as in TC. Their sum converges in second norm and the two original section norms integrate to at most one each. Take the positive transfer quadratic form of each full part with itself. Its square root, after bulk normalization, is a seminorm and obeys the triangle inequality **before** conditioning on pins.
 
-The first part has rank at most $e^{Ds_0}$ on normalized sections. Use the periodic estimate in (2). For a band take $s=s_0+j+1/D$, $t=s_0+j$ by counting squared singular values. The open estimate in (2) gives $P-t=U-j$. For the first part, Cauchy between $X,Y$ bounds the log of the normalized pairing divided by $D$ by
+The first part has rank at most $e^{Ds_0}$ on normalized sections. Use the periodic estimate in (2). For a band take $s=s_0+j+1/D$, $t=s_0+j$ by counting squared singular values. The open estimate in (2) gives $P-t=U-j$. For the first part, Cauchy between $X,Y$ bounds the log absolute value of the normalized pairing divided by $D$ by
 $$
                M=L_w/3+s_0/18+U/2+Cb .
 $$

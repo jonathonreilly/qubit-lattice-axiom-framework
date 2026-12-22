@@ -8,14 +8,14 @@ Let $a$ solve $5a(1-2^{-a/2})=1$ and $p=1-a$. The left side increases for positi
 $$
                 0.1861947<p<0.1861948 .
 $$
-In both Wilson frames, uniformly in the two spectator lengths at least four and for every $\beta>0$,
+In both Wilson frames, for two spectator lengths at least four and every $\beta>0$,
 $$
  \boxed{\begin{aligned}
  0&\le A_h(n)\le C b n^{-p}\quad(n\ge4),\qquad b=\log(1+\beta),\\
  \lim_{m\to\infty}(hm)^{-a}m A_h(2m)&=\Gamma\in[0,Cb] .
  \end{aligned}}                                                       \tag{1}
 $$
-The same $\Gamma$ works for $h=1,\sqrt2$ at fixed coupling and fixed spectator lengths. There is also a common coefficient with the spectators taken to infinity first, possibly different. In ordinary step units the diagonal coefficient for $m^p A_h(2m)$ is $2^{a/2}$ times the axial one. Both coefficients of [RN (1)](renewal169i.md) at its smaller exponent are zero. No positivity of the new coefficient is inferred.
+The bound is uniform in the spectators. Convergence is asserted for the specified orders of limits only. The same $\Gamma$ works for $h=1,\sqrt2$ at fixed coupling and fixed spectator lengths. There is also a common coefficient with the spectators taken to infinity first, possibly different. In ordinary step units the diagonal coefficient for $m^p A_h(2m)$ is $2^{a/2}$ times the axial one. Both coefficients of [RN (1)](renewal169i.md) at its smaller exponent are zero. No positivity of the new coefficient is inferred.
 
 The full log heat per spatial site after space first is $a_\beta(n)=A_1(n)$ in that order. The finite periodic spatial cube, delayed start, integrated force and additional short-period conclusions of [IH168i (7)–(8) and §5](heat168i.md) all hold with the present exponent under the respective hypotheses there. In particular the finite bound is $Cb\min(n,s)^{-p}$ at even period and side at least four. With the extra short-period estimates the spatial-first upper is $C_\eta[n^{-3}+(1+\beta)^{-3a/2+\eta}n^{-p}]$ for any $\eta>0$. A massless $n^{-3}$ law passes these tests.
 

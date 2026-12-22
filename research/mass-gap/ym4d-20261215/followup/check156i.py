@@ -151,6 +151,90 @@ def nonlinear(box, rng, data):
     memory()
 
 
+def half_exchange(box, rng, data):
+    # Split by cell, not by a time convention at the base of a crossing edge.
+    e, other, rows = data
+    u, v, h = rows[0]
+    vv, hh = rows[1][1:]
+    responses = np.array([h, h-hh])
+    field = np.stack((u, u-rows[1][0]))
+    coeff = np.array([[.5, -.6, .2], [.1, .4, .8]])
+    ext = field.T @ coeff
+    curl = np.stack((v, v-vv)).T @ coeff
+    a, b = rng.normal(size=(2, len(e), 3))
+    b[box.disk] = (a + ext)[box.disk]
+    z = box.d @ (b-a)
+    assert np.max(abs(z-curl)) > 1.
+    times = np.array([x[0] + .5*(j == 0) for x, j in box.idx])
+    faces = np.array([x[0] + .5*(i == 0) for x, i, j in box.faces])
+    assert np.array_equal(times == 0, box.disk)
+    predictions = []
+    residuals = []
+    mixed = []
+    for sign in (-1, 1):
+        move = sign*times > 0
+        inside = sign*faces > 0
+        # Keep both disks, exchange only the indicated side and move the fillings.
+        left, right = a.copy(), b.copy()
+        left[move], right[move] = (b-ext)[move], (a+ext)[move]
+        assert np.max(abs((box.d @ left)[inside] - (box.d @ (b-ext))[inside])) < 1.e-12
+        masked = (curl-z)*inside[:, None]
+        res = np.max(abs((np.stack((v, v-vv))-responses) @ masked))
+        assert res < 1.e-10
+        prediction = float((masked*curl).sum())
+        alt = float((masked*(responses.T @ coeff)).sum())
+        assert abs(prediction-alt) < 1.e-10
+        direct = sum(np.sum((box.d @ f)**2) for f in (left, right))
+        direct -= sum(np.sum((box.d @ f)**2) for f in (a, b))
+        assert abs(direct/2-prediction) < 2.e-10
+        errors = []
+        for t in (2.**-11, 2.**-12, 2.**-13):
+            p, q = expq(t*a), expq(t*b)
+            x, y = p.copy(), q.copy()
+            x[move] = mul(expq(-t*ext[move]), q[move])
+            y[move] = mul(expq(t*ext[move]), p[move])
+            change = action(box, x)+action(box, y)-action(box, p)-action(box, q)
+            errors.append(float(abs(change/t**2-prediction)))
+        assert all(1.8 < x/y < 2.2 for x, y in zip(errors, errors[1:]))
+        mixed.append(box.d @ left)
+        predictions.append(prediction)
+        residuals.append(errors)
+    assert abs(sum(predictions)-((curl-z)*curl).sum()) < 1.e-11
+    mismatch = responses @ (sum(mixed)-box.d @ (a+b))
+    assert np.linalg.norm(mismatch+responses @ curl) < 1.e-10
+    assert np.linalg.norm(mismatch) > 1.e-4
+    print("half costs", predictions, "scaled errors", residuals,
+          "disk correction", float(np.linalg.norm(mismatch)))
+    memory()
+
+
+def pinned_windows():
+    # Two paths with a shared symbol, a free central trit, one intermediate
+    # trit and an endpoint trit per moving half. The other half stays fixed.
+    def weight(s, x, a, b, kept):
+        return (1+int(x == kept)+s*x)*(2+int(x == a))*(1+2*int(a == b))*(1+b)
+
+    total = {}
+    changed = {}
+    unmoved_end = {}
+    seen = set()
+    for s in range(2):
+        for x, y, a, b, c, d in product(range(3), repeat=6):
+            pin = (s, x, y, b, d)
+            old = weight(s, x, a, b, 0)*weight(s, y, c, d, 1)
+            m, n = (c+x-y) % 3, (a+y-x) % 3
+            new = weight(s, x, m, d, 0)*weight(s, y, n, b, 1)
+            out = (s, x, y, d, b)
+            seen.add((*out, m, n))
+            total[pin] = total.get(pin, 0)+old
+            changed[out] = changed.get(out, 0)+new
+            unmoved_end[pin] = unmoved_end.get(pin, 0)+new
+    assert len(seen) == 2*3**6 and total == changed
+    fail = sum(unmoved_end[key] != value for key, value in total.items())
+    assert fail > 0
+    print("half permutations", len(seen), "incorrect endpoint bins", fail)
+
+
 def product_check(rng):
     vectors = rng.normal(size=(5, 3))
     vel = rng.normal(size=(4, 3))
@@ -184,5 +268,7 @@ if __name__ == "__main__":
         data = projections(b, rng)
         if size == 2:
             nonlinear(b, rng, data)
+            half_exchange(b, np.random.default_rng(1562), data)
     product_check(rng)
+    pinned_windows()
     print("peak bytes", memory())

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T19:01:01Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 165i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources165i.md). DP gives vanishing rare returns at every lag for arbitrary joint events on the prescribed dense angular lists. PT allows exact two-link products and remaining local window data. DG and OM apply to unrestricted readings but leave the cell and conditional section returns uncontrolled. Inverting with the last block shows why a count of retained coordinates cannot complete the proof. Challenge that joint dependence under the actual squared law. All 13 obligations remain open.
+
 **22 December 2026 UTC, round 165i.** [Selection and searches](../prior/round165i.md). Test simultaneous erasures on the actual dense Wilson cuts in raw second norm. Check whether the information left in a redraw can still transmit an arbitrarily rare label.
 
 **22 December 2026 UTC, round 164i handoff.** [Results, inputs and finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources164i.md). [SH (1)](../../../../../research/mass-gap/ym4d-20261215/followup/shell164i.md) removes the probability floor on **complete** reflected records at $m\to\infty$, $m\le\beta^{1/2-\eta}$, $0<\eta<1/40$. The proposed growing last crossing lies beyond this window. There AD gives a full-record log upper $C_\epsilon m^3\beta^{-1/2+\epsilon}$ at fixed aspect. EF bounds arbitrary readings on separated portions of all eight faces. NR bounds simultaneous recovery from every enlargement through $J\le m/4$ and DM gives stability of the original near-maximizer under Wilson diffusion. A modular control survives perfect recovery with undetectable separated portions. Next attack the **dense** record, keeping each adjacent layer under the actual squared tilt and comparing loss for the same function with [NR (1)](../../../../../research/mass-gap/ym4d-20261215/followup/recover164i.md). The two signed physical heat estimates, growing crossing, total interacting match and all 13 obligations remain open. Working arguments only.
@@ -607,6 +609,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DG165i given MA61 §1 and reflected positivity -> rare-return, finite grids on double layers at all support probabilities
+- argued: DP165i given ordinary Wilson conditional densities, LS160i §5 for the crossing placement -> rare-return, all events in dense lists of angular combinations
+- argued: PT165i given DP165i and EF164i -> rare-return, terminal products with joint local readings under the stated placement conditions
+- argued: OM165i given MA61 §1, NR164i (2) for the crossing application -> surface-loss, simultaneous link changes at successive cuts and a bound in terms of redraw returns
 
 - argued: TC164i given PA160i, RC118, MT160i and HW161i -> rare-return, restricted pinned integral at large harmonic energy
 - argued: AD164i given TC164i, HW161i, MG160i, SX161i, SQ160i and AR160i -> rare-return, adaptive cross ratio under arbitrary pins
@@ -1319,6 +1326,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 165i.** For rare-return check DG (1)–(4) at 3760b077c, the grid simulation in any chosen frame, the intermediate redraws and the same-grid event selection. At 7aec1443b check DP (3)–(5) with touching links, simultaneous block cancellations and terminal pin reversal. At 0743d36ac check PT (1) after eliminating the collinear partners, especially window-local frames and geometry. Finite diagnostics at 3832b0b85.
+- For surface-loss review OM (1)–(3) at 15bf37048, in particular conditioning on either field at a fixed pattern, the restricted midpoint integral, the incidence count for neighbors and the recurrence on actual predictions. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources165i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 164i.** For rare-return check TC at c0daeb4b04, especially (2), the chart after changing frames and the color conditioning in (5). At 4fb2878794 check AD (3)–(6), the parent restriction, caps chosen from witnesses and pattern charges. At 5574e481bd check TF (1)–(2), including the whole-plane input at 65a58dd12 and the two changes of axis. At ca2dae7093 check SH (2)–(5), the eight frames, log error and comparison of the event in one copy with the product across copies.
 - For grid-loss review WG at fbc62cd68e, the symmetric Gaussian divergence and tensor projection. At b6acd8811f test RD (6)–(8), both directions of (3) and accumulation of deleted mass. At 0cbe19c830 check HD (1)–(4) with correlated pins and vanishing pairing. For rare-return check EF (2)–(3) at eeb40221eb with all faces present.

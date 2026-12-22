@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**22 December 2026 UTC, round 165i.** [Dense angular readings, grid comparison, joint changes and handoff](followup/sources165i.md). The new finite controls passed separately. Historical replay failed comparison. The unrestricted rare-return estimate and all 13 obligations remain open.
+
 **22 December 2026 UTC, round 164i.** [Complete short records, all crossing faces and the handoff](followup/sources164i.md). The three new diagnostics run separately from the historical replay. The unrestricted physical return and all 13 obligations remain open.
 
 **22 December 2026 UTC, round 163i.** [Handoff, working arguments and open checks](followup/sources163i.md). The two finite diagnostics run separately from historical replay. All 13 open obligations remain.

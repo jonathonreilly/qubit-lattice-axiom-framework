@@ -275,6 +275,63 @@ def returns():
     print("RH heat, tested overlap, leading overlap", trace, overlap, target)
 
 
+def conditioning():
+    # OE triangular motion, using the original prefixes, with fixed connectors.
+    m = 7
+    fixed = [unit((i+1, -2, i-1, 2)) for i in range(m+1)]
+    factors = [unit((3-i, 1, i, -3)) for i in range(m)]
+    axis = unit((1, 2, -1))
+    small = rot(1.3/m, axis)
+    old = moved = wrong = fixed[0]
+    for f, a in zip(factors, fixed[1:], strict=True):
+        prefix = mul(mul(adj(old), small), old)
+        old = mul(mul(old, f), a)
+        moved = mul(mul(moved, mul(prefix, f)), a)
+        wrong = mul(mul(wrong, mul(small, f)), a)
+    desired = mul(rot(1.3, axis), old)
+    errors = norm(diff(moved, desired)), norm(diff(wrong, desired))
+    assert errors[0] < 3e-14 and errors[1] > 0.1
+    print("OE triangular rotation, omitted conjugation errors", *errors)
+
+    # Conditional Cauchy has the reciprocal density in its exact norm.
+    k = (0.02, 1.7, 1.1, 1.18)
+    f = [1 - 1/p for p in k]
+    square = sum(p*x*x for p, x in zip(k, f, strict=True))/len(k)
+    response = dot(diff(k, (1,)*4), f)/4
+    inverse = sum(1/p for p in k)/4 - 1
+    forward = dot(k, k)/4 - 1
+    assert abs(response**2/square-inverse) < 1e-13 and inverse > 20*forward
+    print("OE reciprocal norm squared, forward analogue", inverse, forward)
+
+
+def entropy():
+    # FP reference alone. Integrate the group density independently of its
+    # two-angle projection and retain the absolute constant in the information.
+    b = 0.001
+    n = 400
+    angles = [(j+0.5)*PI/n for j in range(n)]
+    mass = [2*math.sin(x)**2/n for x in angles]
+    weights = [math.exp(-(math.sin(x/2)**2)/b) for x in angles]
+    z = dot(mass, weights)
+    group = sum(p*w/z*math.log(w/z) for p, w in zip(mass, weights, strict=True) if w)
+    info = worst = 0
+    for i, theta in enumerate(angles):
+        total = 0
+        for j, phi in enumerate(angles):
+            s = math.sin(theta)*math.sin(phi)
+            value = (-math.expm1(-s/b))*math.exp(-math.sin((theta-phi)/2)**2/b)*b/(z*s)
+            total += mass[j]*value
+            if value:
+                info += mass[i]*mass[j]*value*math.log(value)
+        worst = max(worst, abs(total-1))
+    scalar_lead = math.log(PI/b)/2 - 1.5
+    group_lead = math.log(2*PI**2) - 1.5*math.log(4*PI*math.e*b)
+    assert worst < 1e-12 and abs(info-scalar_lead) < 0.01
+    assert abs(group-group_lead) < 0.01 and group > info + 3
+    print("FP normalization, angular error, group error", worst, info-scalar_lead,
+          group-group_lead)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("assertions required")
@@ -284,7 +341,8 @@ if __name__ == "__main__":
                ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS",
                 "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"))
     print("python, nice", sys.version.split()[0], priority)
-    for check in (faces, transverse, endpoint, records, scores, returns):
+    for check in (faces, transverse, endpoint, records, scores, returns,
+                  conditioning, entropy):
         check()
         memory()
     print("peak bytes", memory())

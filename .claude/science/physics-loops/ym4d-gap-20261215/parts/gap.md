@@ -1,7 +1,7 @@
 # Wilson SU(2) mass gap
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-22T16:25:18Z
+lease_until: 2026-12-22T17:20:17Z
 
 ## State of attack
 

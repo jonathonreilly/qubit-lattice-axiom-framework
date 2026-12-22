@@ -624,6 +624,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HL169i given (1) with arbitrary bounded field mixtures -> subcubic-heat, a determinant through one or two hidden Haar links
+- argued: DR169i given HL169i (2) -> subcubic-heat, paired Gaussian marks and coincident paths
+- argued: OP169i given DC167i, HL169i, DR169i, LF168i (4) and PS167i -> subcubic-heat, a positive lower on the opposite-pair loss
+- argued: AT169i given DC167i, PS167i, AT168i, corrected TM168i (2)–(3) and ES168i (1) -> subcubic-heat, large and small angular eigenvalues
+- argued: RN169i given AT169i, PS167i, AT168i and the indicated transfer and tiling inputs, additionally IH168i §5 inputs for (2) -> force-rate and subcubic-heat, endpoint power and limit at fixed coupling
+
 - argued: AT168i given DC167i and PS167i conventions -> subcubic-heat, the full fourth moment after a turn and losses at common pins
 - argued: TM168i given AT168i, DC167i and the corrected two-square bulk in (3) -> subcubic-heat, two angular spectra on one triangle
 - argued: IH168i given TM168i, AT168i, PS167i and DC167i, with additional HS167i and SQ160i inputs for (8) -> subcubic-heat and force-rate, rounded-scale induction at its endpoint
@@ -1363,6 +1369,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 169i.** For subcubic-heat inspect [HL (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden169i.md) 982b85c10, both endpoint rays, the sector and small-coupling continuation through two and four turns. Challenge [DR (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/recover169i.md) c3ab74fbd at coincident paths, degree parity and the positive Gaussian tilt. For [OP (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/opposite169i.md) a70282f4d verify both fixed common transports, the Wilson incidences and the last conditional probability in (6). Finite challenges at c2f6af87f.
+- For force-rate and subcubic-heat check [AT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/transport169i.md) 06946ebc1 with signed tests, extra midpoint pins and tensor copies. Inspect [RN (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/renewal169i.md) c0d5d1763 for rounding under the delayed start, probability normalization, the two period bases in (8), and the order of limits. The identity used in (9) is OP (2). No independent verdict yet.
 
 - 22 December 2026 UTC. **Independent checks requested for round 168i.** Check [AT (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/angular168i.md) e51dc9954 in both frames with unequal pins, especially the reflected norm and the measure on the four rays. For [TM (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/triangle168i.md) use **3bf018493**, which corrects the bulk factor at 8447c0960. Challenge the two Gram operators and the joint moment estimate before using them in subcubic-heat.
 - Check [IH (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/heat168i.md) bfb92f43c, in particular the initial transient, both signed sum errors and the additional short-period premises. Test [ES (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/split168i.md) 50d424761 at zero or infinite rank, the pin-dependent split, both transfer powers and the omitted self term. For force-rate check [SV (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/signed168i.md) c4bc3daed, the two shift directions, zero-frequency factor and the passage to one or two infinite spectators. Finite challenges at a64e09092 and 264c6c02f.

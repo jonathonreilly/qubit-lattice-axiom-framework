@@ -1,0 +1,8 @@
+trial 73 m=6 L=14 n=4 c=0.00702 ell=100 m_g2=5.27e-05 | double b-B=+1.516e-09 ; 80-digit b-B=-2.987e-11, F-S/Y=-2.202e-01
+trial 227 m=6 L=12 n=3 c=0.000645 ell=10 m_g2=4.16e-07 | double b-B=+3.173e-09 ; 80-digit b-B=-2.698e-22, F-S/Y=-3.932e-05
+trial 227 m=6 L=12 n=3 c=0.000645 ell=100 m_g2=4.16e-07 | double b-B=+4.592e-08 ; 80-digit b-B=-2.698e-23, F-S/Y=-3.932e-05
+trial 252 m=5 L=16 n=5 c=0.00292 ell=100 m_g2=8.54e-06 | double b-B=+1.562e-09 ; 80-digit b-B=-6.326e-13, F-S/Y=-6.855e-03
+trial 276 m=6 L=12 n=4 c=0.0016 ell=10 m_g2=2.57e-06 | double b-B=+1.112e-09 ; 80-digit b-B=-1.467e-13, F-S/Y=-3.530e-02
+trial 276 m=6 L=12 n=4 c=0.0016 ell=100 m_g2=2.57e-06 | double b-B=+1.406e-08 ; 80-digit b-B=-1.467e-14, F-S/Y=-3.530e-02
+instances recomputed: 6 ; violations at 80 digits: 0
+criterion NOT met

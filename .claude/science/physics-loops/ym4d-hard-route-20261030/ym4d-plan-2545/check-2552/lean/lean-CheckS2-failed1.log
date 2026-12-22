@@ -1,0 +1,123 @@
+'CheckS2.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.sq_le_sq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckS2.lean:31:50: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CheckS2.le_of_sq_le_sq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.sin_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.angleFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.marginFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckS2.lean:127:52: error: `grind` failed
+case grind
+J ell g2 gm w2 wm zeta p bq : Rat
+hJ : 0 < J
+hg : 0 < g2
+hp : gm ^ 2 = p * g2
+hb : bq * (g2 * J) = ell * (wm ^ 2 - J * w2)
+hpos : 0 < J * g2
+h : J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+h_1 : ¬J * g2 * (1 + zeta) ≤ J * g2 * (p + bq)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 < J
+    [prop] 0 < g2
+    [prop] gm ^ 2 = p * g2
+    [prop] bq * (g2 * J) = ell * (wm ^ 2 - J * w2)
+    [prop] 0 < J * g2
+    [prop] J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+    [prop] ¬J * g2 * (1 + zeta) ≤ J * g2 * (p + bq)
+  [eqc] True propositions
+    [prop] J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+    [prop] 0 < J
+    [prop] 0 < g2
+    [prop] 0 < J * g2
+  [eqc] False propositions
+    [prop] J * g2 * (1 + zeta) ≤ J * g2 * (p + bq)
+  [eqc] Equivalence classes
+    [eqc] {ell * (wm ^ 2 - J * w2), bq * (g2 * J)}
+    [eqc] {p * g2, gm ^ 2}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] J := 1
+    [assign] ell := 2
+    [assign] g2 := 1
+    [assign] gm := 3
+    [assign] w2 := 4
+    [assign] wm := 5
+    [assign] zeta := 6
+    [assign] p := 7
+    [assign] bq := 8
+    [assign] 「gm ^ 2」 := 0
+    [assign] 「wm ^ 2」 := 18
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] J * g2 * bq + -1 * (wm ^ 2 * ell) + J * w2 * ell = 0
+      [_] gm ^ 2 + -1 * (g2 * p) = 0
+CheckS2.lean:131:4: error: `grind` failed
+case grind
+J ell g2 gm w2 wm zeta p bq : Rat
+hJ : 0 < J
+hg : 0 < g2
+hp : gm ^ 2 = p * g2
+hb : bq * (g2 * J) = ell * (wm ^ 2 - J * w2)
+hpos : 0 < J * g2
+h : 1 + zeta ≤ p + bq
+h' : 0 ≤ (p + bq - (1 + zeta)) * (J * g2)
+h_1 : ¬J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 < J
+    [prop] 0 < g2
+    [prop] gm ^ 2 = p * g2
+    [prop] bq * (g2 * J) = ell * (wm ^ 2 - J * w2)
+    [prop] 0 < J * g2
+    [prop] 1 + zeta ≤ p + bq
+    [prop] 0 ≤ (p + bq - (1 + zeta)) * (J * g2)
+    [prop] ¬J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+  [eqc] True propositions
+    [prop] 0 ≤ (p + bq - (1 + zeta)) * (J * g2)
+    [prop] 1 + zeta ≤ p + bq
+    [prop] 0 < J
+    [prop] 0 < g2
+    [prop] 0 < J * g2
+  [eqc] False propositions
+    [prop] J * (ell * w2 + (1 + zeta) * g2 - gm ^ 2) ≤ ell * wm ^ 2
+  [eqc] Equivalence classes
+    [eqc] {ell * (wm ^ 2 - J * w2), bq * (g2 * J)}
+    [eqc] {p * g2, gm ^ 2}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] J := 1
+    [assign] ell := 2
+    [assign] g2 := 1
+    [assign] gm := 3
+    [assign] w2 := 4
+    [assign] wm := 5
+    [assign] zeta := -2
+    [assign] p := 0
+    [assign] bq := 0
+    [assign] 「gm ^ 2」 := 0
+    [assign] 「wm ^ 2」 := 15
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] J * g2 * bq + -1 * (wm ^ 2 * ell) + J * w2 * ell = 0
+      [_] gm ^ 2 + -1 * (g2 * p) = 0
+'CheckS2.s17_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CheckS2.s17_pospart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s18_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.rootTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.amgmSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s5_grid' does not depend on any axioms
+'CheckS2.s5_equality' does not depend on any axioms
+'CheckS2.flipFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.flipGap' depends on axioms: [propext, Classical.choice, Quot.sound]

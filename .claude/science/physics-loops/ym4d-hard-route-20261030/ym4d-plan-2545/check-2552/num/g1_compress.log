@@ -1,0 +1,9 @@
+m=3 L=4 n=1 s0=0 cplx=False comps=1 | rel err Z 8.9e-16 Y 1.6e-16 S 7.9e-16 R_- 1.9e-15 | Y=E[Q ThetaQ] 3.2e-16 | densities 4.2e-16 predictors 5.4e-16 Jk=A 6.9e-18 | S/Y=0.999974  S*R_- - Y^2=2.341e-07
+m=3 L=4 n=1 s0=0 cplx=True comps=2 | rel err Z 7.8e-15 Y 7.1e-15 S 6.2e-15 R_- 6.2e-15 | Y=E[Q ThetaQ] 5.6e-15 | densities 4.4e-15 predictors 2.0e-15 Jk=A 3.9e-17 | S/Y=0.999999  S*R_- - Y^2=1.232e-04
+m=2 L=6 n=2 s0=0 cplx=True comps=1 | rel err Z 2.2e-16 Y 4.0e-16 S 4.0e-16 R_- 9.9e-16 | Y=E[Q ThetaQ] 1.0e-15 | densities 4.4e-16 predictors 2.2e-15 Jk=A 3.1e-17 | S/Y=1.000000  S*R_- - Y^2=2.790e-05
+m=2 L=6 n=1 s0=2 cplx=False comps=3 | rel err Z 3.8e-15 Y 3.5e-15 S 3.3e-15 R_- 4.5e-15 | Y=E[Q ThetaQ] 2.5e-15 | densities 2.9e-15 predictors 1.9e-15 Jk=A 1.1e-16 | S/Y=1.000000  S*R_- - Y^2=3.058e-04
+m=4 L=4 n=1 s0=0 cplx=True comps=1 | rel err Z 2.6e-14 Y 2.9e-14 S 3.1e-14 R_- 2.8e-14 | Y=E[Q ThetaQ] 5.8e-15 | densities 4.7e-15 predictors 6.7e-15 Jk=A 2.9e-17 | S/Y=0.999981  S*R_- - Y^2=6.188e-05
+m=2 L=8 n=2 s0=1 cplx=True comps=2 | rel err Z 3.0e-13 Y 2.7e-13 S 2.7e-13 R_- 2.8e-13 | Y=E[Q ThetaQ] 1.2e-13 | densities 1.1e-13 predictors 8.7e-14 Jk=A 1.1e-16 | S/Y=1.000000  S*R_- - Y^2=2.072e-07
+m=3 L=6 n=1 s0=1 cplx=False comps=1 | rel err Z 8.0e-13 Y 7.7e-13 S 7.8e-13 R_- 7.7e-13 | Y=E[Q ThetaQ] 3.0e-13 | densities 1.5e-13 predictors 5.1e-14 Jk=A 5.6e-17 | S/Y=1.000000  S*R_- - Y^2=2.379e-06
+m=2 L=8 n=3 s0=0 cplx=True comps=1 | rel err Z 6.2e-13 Y 6.5e-13 S 6.5e-13 R_- 6.1e-13 | Y=E[Q ThetaQ] 4.5e-14 | densities 2.6e-13 predictors 8.3e-14 Jk=A 3.9e-17 | S/Y=1.000000  S*R_- - Y^2=1.786e-04
+worst residual 7.99e-13 ; inequality violations 0 ; criterion NOT met

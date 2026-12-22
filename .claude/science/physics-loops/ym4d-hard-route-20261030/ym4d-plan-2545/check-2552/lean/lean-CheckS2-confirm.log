@@ -1,0 +1,16 @@
+'CheckS2.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.sq_le_sq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.le_of_sq_le_sq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.sin_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.angleFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.marginFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s17_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s17_pospart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s18_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.rootTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.amgmSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.s5_grid' does not depend on any axioms
+'CheckS2.s5_equality' does not depend on any axioms
+'CheckS2.flipFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckS2.flipGap' depends on axioms: [propext, Classical.choice, Quot.sound]

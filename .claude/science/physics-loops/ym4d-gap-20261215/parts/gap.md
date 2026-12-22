@@ -5,6 +5,8 @@ lease_until: 2026-12-22T10:52:47Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 155i.** [CF155i](../../../../../research/mass-gap/ym4d-20261215/followup/fold155i.md) 9e5c6b71e and [RC155i](../../../../../research/mass-gap/ym4d-20261215/followup/replica155i.md) 62395c91d give a conditional second-path estimate. [TC155i](../../../../../research/mass-gap/ym4d-20261215/followup/center155i.md) e7c7489a0 bounds the actual conditionally centered projection with all internal relative links, including for a single box and the aligned packing specified there. Test the retained variables themselves by deleting complete holes. Try to improve the fractional exponent in RC to every power below four via the free gauge of RC118 and harmonic comparison on the two half boxes. Reject the comparison if the disk term carries a volume price or its missing gradients cannot be controlled.
+
 **22 December 2026 UTC.** [Round 155i choice](../prior/round155i.md). Test the two physical comparisons and attack the missing true conditional subtraction of OE154i by filling the same retained row twice. Charge the second completion against the squared tilt of the first. Require a bound for unrestricted second norms.
 
 **22 December 2026 UTC, round 154i.** [Results, limits and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources154i.md). [OE154i](../../../../../research/mass-gap/ym4d-20261215/followup/oneend154i.md) and [WL154i](../../../../../research/mass-gap/ym4d-20261215/followup/load154i.md) bound the exceptional sets under a squared low endpoint. [BC154i](../../../../../research/mass-gap/ym4d-20261215/followup/bias154i.md) isolates the recentering obstruction outside Wilson theory. [FP154i](../../../../../research/mass-gap/ym4d-20261215/followup/process154i.md) gives the conditional path limit and the fraction of row information. [AM154i](../../../../../research/mass-gap/ym4d-20261215/followup/amplitude154i.md) prices the mixed face lists between unrestricted endpoint amplitudes, including simultaneous failures. [MC154i](../../../../../research/mass-gap/ym4d-20261215/followup/multiplicity154i.md) multiplies the neutral band count by the entire incoming dimension at $xH=o(r)$. [ST154i](../../../../../research/mass-gap/ym4d-20261215/followup/stiffness154i.md) and [OP154i](../../../../../research/mass-gap/ym4d-20261215/followup/optimal154i.md) rule out extending the bounded frozen rotation cost of ED152i even with access to both planes for $J/\sqrt\beta\to\infty$, and compute the optimal variance for a norm constraint. [RI154i](../../../../../research/mass-gap/ym4d-20261215/followup/retained154i.md) gives a lower on time information of the internal relative configurations alone. [DG154i](../../../../../research/mass-gap/ym4d-20261215/followup/conditional154i.md) identifies the angular law down to one step with relative records retained. [RH154i](../../../../../research/mass-gap/ym4d-20261215/followup/return154i.md) gives the short-time heat per box, including the additive constant, and a balanced lower. In its stated window these arrays see a vanishing fraction of the positive neutral heat through **all** waits. The signed pressure complement and both physical uppers remain open.
@@ -563,6 +565,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CF155i given BG107 and CHM58 -> rare-return, prescribed row filling
+- argued: RC155i given CF155i and BG107a -> rare-return, second completion after a distant pin on the first
+- argued: TC155i given RC155i, WL154i, TR153i and OE154i -> matched-edge and rare-return, conditional centering under the cut hypothesis
 
 - argued: OE154i given BG107a, TR153i and TA153i -> rare-return and matched-edge, squared endpoint and conditional estimates with buffers
 - argued: WL154i given OE154i, BG107a and TU153i -> rare-return and matched-edge, cube action bound with distance-weighted path counts
@@ -1174,6 +1180,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for rare-return and matched-edge.** In CF155i (1)–(3) at 9e5c6b71e test the gluing and face counts. In RC155i (1)–(6) at 62395c91d check the forest entropy, conditional product reference and coloring at the larger radius. In TC155i (4)–(7) at e7c7489a0 test the conditioning of the second completion, true centering, stopping and far inverse. Check the quantified cut assumption and the fixed fraction packing.
 
 - 22 December 2026 UTC. **Independent check requested for rare-return and matched-edge.** Rebuild OE154i (4)–(7) at 555c2641b and WL154i (1)–(4) at a6623e656. In particular use the stopped faces for the event and whole cubes only for the upper. Test the separate hypotheses on actual versus Haar centering against BC154i at e1ef73557.
 - 22 December 2026 UTC. **Independent check requested for noisy-period and subcubic-heat.** Check FP154i (1)–(3) at 1ddd9398f for the angular constant, conditional information, common frame and tightness. Finite controls through 958cddf70.

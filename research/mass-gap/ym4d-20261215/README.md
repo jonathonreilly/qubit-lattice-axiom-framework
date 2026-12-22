@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**22 December 2026 UTC, round 172i.** [Six faces, local histories, a sum of force errors and handoff](followup/sources172i.md). One fixed neighborhood in a duplicated Wilson path suffices for the positive-band test. A new power bound controls distant information given a finite starting patch. Four separate diagnostics passed. The historical replay failed comparison. The continuum construction, physical exponential, vacuum uniqueness and independent verification remain open.
+
 **22 December 2026 UTC, round 171i.** [Two-step Wilson curvature, single-link observations, massless comparison and handoff](followup/sources171i.md). A working lower bound holds at every even period in the stated range. Four diagnostics passed separately. Historical replay failed comparison. The physical exponential, nontrivial total matching, simple vacuum and independent checks remain open.
 
 **22 December 2026 UTC, round 170i.** [Pointwise Wilson force, thermal estimates, two obstructions and handoff](followup/sources170i.md). The heat power improves to just over 0.2151298712. A massless scalar still passes the decay tests. Four new diagnostics passed separately. Historical replay failed comparison. All 13 obligations and independent verification remain open.

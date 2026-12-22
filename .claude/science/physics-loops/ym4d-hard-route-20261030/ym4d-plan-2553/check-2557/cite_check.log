@@ -1,0 +1,78 @@
+== quoted phrases ==
+OK   PLAN:211  a physical constant tending to zero in a later limit
+OK   PLAN:211  a bound on finitely many summands of A
+OK   PLAN:211  A new paid input has to be proved and checked with a consumer
+OK   PLAN:211  A replacement earns progress only if proved or checked strictly weaker
+OK   PLAN:211  No physical credit for the existence of (2), a favorable example, a bo
+OK   PLAN:211  No endpoint is changed here
+OK   PLAN:212  If A already proves the joint claim, skip B
+OK   PLAN:212  send B only for checked A
+OK   PLAN:212  a common family
+MISS PLAN:212  a certified set of lower density θ>0   found at lines []
+OK   PLAN:212  a specified subset of levels on each of those radii
+OK   PLAN:212  whose total was previously unbounded in the estimate
+OK   PLAN:212  and is now uniformly bounded
+OK   PLAN:212  The sole residual for A must be the sum on the complementary levels on
+OK   PLAN:212  B must bound the maximum on the certified set, retaining positive lowe
+OK   PLAN:212  Require Ac to certify that the surviving statement can use B as writte
+OK   PLAN:212  If an author uses the local alternative §5.8
+OK   PLAN:212  On a plain open A or incompatible choices stop the allocation after Ac
+OK   PLAN:304  the number of levels larger than the whole experiment is already unbou
+MISS PLAN:427  an unbounded list of levels   found at lines [425]
+OK   PLAN:168  a specified contribution that could otherwise grow without limit
+OK   PLAN:168  No fixed number of summands
+OK   PLAN:168  earns that result
+OK   PLAN:312  even a scattered subset
+OK   PLAN:335  I have no Wilson bound on the frequency of those radii
+OK   PLAN:172  cannot earn B on its own
+OK   PLAN:213  One unproductive submission ends ordinary work on that line in this pa
+OK   PLAN:213  the first checked K2 or K3
+OK   PLAN:213  with exactly one identified repairable step, a proved surviving estima
+OK   PLAN:213  No repair for mere openness
+OK   PLAN:215  At exhaustion report what came off the input list and what did not.
+OK   A:12  I have no lower bound on how many levels the matched trajectory places
+OK   A:138  Nothing here certifies how many the actual Wilson law puts in it
+OK   A:303  I have no lower bound on the cardinality of the newly paid subset on t
+OK   A:412  matched-law count for the newly covered levels
+OK   A:343  Neither the top reference nor one fixed-ratio W band follows them down
+OK   A:316  no change of mark or witness
+MISS R8:53  Credit at scope is not by itself progress under rule 13 (d). By itself   found at lines []
+quoted phrases: 38, misses: 3
+
+== excerpts ==
+PLAN:268 | Indeed \(U,V\) are the projections of z on their respective information sets. The second equality follows by s
+C0:39 | ce | 263–278 | HOLD | U and V are projections of z. Own proof of (7) without square roots in section 4. If v = 0, both child costs vanish. Always c ≤ v, so r ≤ 1. | none |
+PLAN:79 | Sharper valid constants or a different fixed coloring with its bound are welcome. Fix all choices before fitting the estimates. No iteration in simulation time.
+PLAN:293 | This loose choice also covers no rounds. For a joint good radius, \(-\log(1-r_{js})\le r_{js}/\eta\) by integration. The initial cost is \(\|h_j\|^2\) since the initial exterior is empty, and the final o
+PLAN:384 |  \gamma={\kappa\theta'\over16 b}>0,\quad
+PLAN:420 | At the selected character take the spatial displacement sequence to zero at fixed j. Separated smoothness and the checked curl ide
+C0:169 | 3. The default constants are finite but very large: d = 294,499,921, b above 59,194,484,523 ℓ, and log₁₀ D_0 about 68.8. This is harmless for the implication because ℓ is free. A lattice guide would need sharper constants, which PLAN:79 allows.
+PLAN:75 | Write \(P_D h=\mathbb E[h\mid\text{all links outside }D]\), \(V_D(h)=\|h-P_Dh\|_2^2\) in the actual torus law. Use the real Hilbert structure on components. One leaf box of side w per origin gives a f
+PLAN:76 | \[
+PLAN:77 |                      b>3\ell(64+3)(d+2).
+PLAN:184 | > Prove or refute that some \(\eta>0\) leaves a positive lower density of A's radii with \(p_j\le1-\eta\), as in (B) of PLAN 2553.1. Use the exact A return and verdict. If dispatch is on a partial estimate under §3, the target is the same conclusion for the certified candidate set there, stated conditionally on the one named residual and with no other new premise. The surviving density and the margin must retain a co
+PLAN:214 | 5. **Adverse uses.** Pin exact test, source revision, authority, scope and one verdict before relying on it. The lead records rejections under rule 14 and reopens and redoes every affected item in registry order if the test falls, before further work of that kind. The staged registry calls itself incomplete (test-registry.md:69–77). Absence there is not clearance. A comparison theory can break an inference using only
+PLAN:464 | **Accumulation without a severe level on the scales that cause it.** On each column independently put a Poisson process of intensity \(1/P\) on the physical circle, conditioned on an even total, and change a fair sign at each point of the process. Sample the s
+PLAN:504 | **Effect of the sweep.** Each marked column meets the surface in just its two temporal endpoints, for the enclosing radii in use. Other columns are independent. On that column the prediction of its original spin is a positive combination of those two endpoints
+PLAN:508 | **First distinction.** For \(\lambda=1/P\), (22) holds for \(h_j\) itself down to the leaves with constants independent of j on those tails. For the upper bound apply the triangle inequality in the translated residual norm separately to all coefficient terms, 
+PLAN:510 | As in §5.9, the lower bound on \(v_{s+1}/v_s\) therefore gives **one uniform margin at every split**. The terminal normalized variance at the leaves is at most a constant times \(w/m\). Inequality (8) now forces \(a_j\to\infty\) with no severe split anywhere. 
+C0:55 | | 21 | One severe level; accumulation without a severe level | 458–489 | HOLD, outside Wilson | (22) re-derived in both directions. With it, v_{s+1}/v_s is bounded below while the last cost is O(1/m), so the sum must diverge. | none |
+C0:56 | | 22 | Both distinctions with positive densities | 494–526 | HOLD, outside Wilson | The coefficient sum is at most one. The end-to-end correlation is (ρ(x)+ρ(P−x))/(1+ρ(P)). The density-ratio error (U/L)²−1 is summable over levels because the guard grows like 
+A:16 | **CITED / CHECKED by Claude Opus 5.6.** Here P is LANE/library/next-plan-2553-astra63.md, revision 2553.1, SHA-256 `8fd7a24a016d4dc13b9e97acf774d0d80a3301b200d0269757dfef72aca5432d`. C0 is the staged next-plan-2553-astra63-check.md in the same directory, C0:1–
+A:18 | **PROVED · cheap analytic challenge before the estimate.** A finite energy budget for changes of prediction cannot just be divided by the variance still present. In a real Gaussian martingale let the independent innovations in coarsening order have variances p
+A:24 | The first part may extend to the period even for fixed j. The second grows with j. The sufficient test (11) does not supply a uniform lower bound on \(W_s/H\) for this list. P:132,208–215 governs the one submission and its use. No result of the present author is independently checked here.
+A:106 | The sum need not start at the full torus with cost H. One can start after an arbitrarily severe collapse, and repeat the estimate on any variance range without an \(H/W_u\) price. I am not summing a fixed constant over all those ranges.
+A:129 | **PROVED · why the normalization changes.** For a flat sheet with just one fixed normal cell and all tangential cells, the offsets meeting it number \(m^3 t_{\rm normal}\), whereas those meeting a fixed point number \(b_s\). At the small levels, division by \(
+A:140 | **ARGUED · first obstruction and continuation under P:132.** The normal-layer estimate pays repeated contributions at comparable cost per layer. It cannot by this summation pay a signal whose variance per layer falls with the tangential volume. Even nearly con
+A:285 | **PROVED · uniform partial result on Wilson.** Fix \(\delta,\tau\in(0,1)\) and an integer \(p\ge1\) once (for example \(\delta=1/2\), \(p=2\), with \(\tau\) free). No choices in the experiment depend 
+A:286 | 
+A:287 | 1. Take all zero denominators, and on \(\mathcal R_j\) take \(W_s\ge\delta H\) as in (9).
+A:288 | 2. On \(\mathcal R_j\) also take \(s\ge4,\ W_s\ge\tau W_4\), where level 4 is the parent after the first complete round, counting from 0. Omit this test if 4 is outside \(\mathcal R_j\). By (30) these
+A:289 | 3. On \(\mathcal S_j\) take \(W_s\ge\tau {\cal E}_j\) from (41), and also take \(\mathcal P_{j,p}\) from (45).
+A:290 | 4. Among the levels with positive denominator still left take a most populated dyadic band of W on \(\mathcal R_j\), and a most populated dyadic band of Z on \(\mathcal S_j\), as in (33). Use the smal
+A:305 | **OPEN · sole remaining A estimate on these candidates.** For one common choice, prove some \(C'<\infty,\theta>0\) give
+A:314 | This explicitly leaves the remote levels at small W after both reference tests and the chosen band, as well as the local levels outside (41), (45) and the chosen layer band. There is no further input on the auxiliary tree, on the error of (42), on a frequency of plateaus, on tail triviality (T), or on pinning in (47). Those would be possible ways to attack it. No such bound is presumed. With (46), (47) implies (A) wi
+A:322 | **PROVED, outside Wilson.** Test on the strictly positive two-intensity control at P:494–506,512–526, CHECKED by Claude Opus 5.6 at C0:56,94–95. This tests what (30) and (41) cover. It supplies no evidence of which levels Wilson puts in the set. I derive the n
+A:351 | **KERNEL · integer and tree statements only.** Support paths below are relative to `ym4d-A-2555/`. I ran Lean locally, from this directory, with `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000 <file>`. The final two source files use Std, proof terms/tactics and a kernel decision. No native decisio
+FINISH:73 | **Yardstick (update in place with every change).** Strong endpoint: 816009490/10^9 = 0.8160 for the bare Wilson SU(2) measure on every rectangular 4D torus with all periods even and >= 26, every plaquette sign, every real |beta| <= 816009490/10^9: full rooted Kotecky-Preiss in row 2159's forest gauges and their extensi
+BRIEF:15 | Count: the source is the one submission of line A in this allocation, with the one continuation before submission that PLAN section 1.2 allows. B is not released; PLAN section 3(3) says what your verdict has to certify for that.

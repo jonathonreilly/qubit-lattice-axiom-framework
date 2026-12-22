@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: PC170i given FL64 §2, CI62 §1 and SH170i for the late bounds -> noisy-period, exact two-step changes and summability of the corresponding force at zero display noise
+
 - argued: SH170i given SM170i, MT169i (3), PS167i, PA169i §2, RN169i §3 and the extra IH168i inputs for the delayed version -> subcubic-heat, a single-frame law with dyadic atoms
 
 - argued: SM170i given DC167i §§1,3 and AT168i (1) -> subcubic-heat, a marginal on a single side rules out SB169i (1)

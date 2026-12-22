@@ -16,7 +16,7 @@ $$
       \liminf e_{s,n}^{1/n}\ \ge\ e^{-E}.
  \quad}                                                              \tag{1}
 $$
-In particular the same lower applies to $\kappa_n/V$. We need no comparison of this curvature with the heat **at a single period**. Each of the two entropies and the force separately has an upper on late blocks from PC (5)–(6). The coefficient in (1) uses period $n$, not the shorter distance $a$.
+In particular the same lower applies to $\kappa_n/V$. We need no comparison of this curvature with the heat **at a single period**. Each of the two entropies and the force separately has a late block upper after space first by PC (5)–(6), and at a common spatial side within each block by PC (7). The coefficient in (1) uses period $n$, not the shorter distance $a$.
 
 ## 2. Operators with an exact one-step displacement
 
@@ -46,7 +46,7 @@ Then
 $$
  F=\frac1{Z_n}\sum_{\lambda_i\lambda_k>0}
        \lambda_i^b\lambda_k^a (1+\lambda_k/\lambda_i)
-                           |(L_0)_{ik}|^2\ \ge\ c(a)\ge0 .           \tag{3}
+                           |(L_0)_{ik}|^2=c(a)+c(a+1)\ \ge\ c(a)\ge0 .           \tag{3}
 $$
 Indeed the two terms **before negation** give $U_{ik}(L_0)_{ik}$ times
 $\lambda_i^b\lambda_k^a-\lambda_i^a\lambda_k^b$. By (2), $(L_0)_{ik}=(\lambda_k/\lambda_i-1)U_{ik}$ for $\lambda_i>0$. The sign follows from $(r-1)(1-r^2)=-(r-1)^2(1+r)$. Both exponents on either side before cancellation are positive, so terms with zero eigenvalue vanish. The initial Hilbert–Schmidt pairings are absolutely convergent by Cauchy and the power traces. This also avoids a lower bound on the nonzero eigenvalues.
@@ -75,7 +75,7 @@ $$
 $$
 Here $\|A\|_2^2=Z_{n-2}$ and $\|I+tS_i\|_{\rm op}^2\le1+t^2\|S_i\|_{\rm op}^2$ by skew symmetry. Under the extended $Q$, $E h_i=\langle B,S_i A\rangle/Z_n=-F/2$ by spatial translation. Apply entropy duality to the log product with $|t|C_0\le1/2$. It gives $D_-\ge -tm F/2-C m t^2$. The choice $t=-cF$ with small fixed $c>0$ is admissible since $F\le2C_0$. This proves the first estimate. On the $b$-arc exchange $A,B$ and take the other sign of $t$ for $D_+$. There is no need to keep the two extensions together.
 
-**Force.** For clarity, twice the skew pairing is the integral against the kernel of $M$ from $\xi'=(x',z')$ to $\xi=(x,z)$ of
+**Force.** For clarity, twice the normalized skew pairing $-F$ is the integral against the kernel of $M$ from $\xi'=(x',z')$ to $\xi=(x,z)$ of
 $$
                  [ B(\xi) A(\xi')-A(\xi) B(\xi') ]/Z_n .
 $$

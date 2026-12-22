@@ -79,10 +79,20 @@ $$
 $$
 This follows by Cauchy from (2) and the telescoping upper. In particular the spatial upper limits themselves are summable over all even periods. By (3) the mean over this block of the spatial limits of the integrated forces is $O(\log(1+\beta)n^{-2-p})$. The limit here is **after** integration. Neither (5) nor (6) asserts a pointwise second-derivative asymptotic. Massless decay is still allowed.
 
+There is also a **finite** estimate with one common $s$ over a block. For even $n\ge 12$, use the left secant down to the even period at or just below $n/2$ and the finite cube bound of SH §4. This gives
+$$
+ \sum_{i=n,n+2,\ldots,2n-2}\frac{\kappa_i}{V}
+    \le\frac{G_{n-2}-G_n}{V}
+    \le\frac{C\log(1+\beta)}{n\,\min(s,n)^p},\qquad
+ \sum_{i=n,n+2,\ldots,2n-2}w_i
+    \le\frac{C\beta\sqrt{\log(1+\beta)}}{\min(s,n)^{p/2}}.             \tag{7}
+$$
+Here the first difference bounds the curvature sum by convexity and the last inequality uses (2) and Cauchy. No sum using a different side for each summand is implied.
+
 The curvature is small in a different sense from the absolute log heat. There is an exact reconstruction
 $$
-      a_\beta(n)=\sum_{l\ge1}l\,\bar\kappa_{n+2l}.                    \tag{7}
+      a_\beta(n)=\sum_{l\ge1}l\,\bar\kappa_{n+2l}.                    \tag{8}
 $$
-Indeed telescope twice using $a_\beta(k)\to0$ and $k d_k\to0$. An upper at one isolated curvature cannot be inserted for that entire tail. The [local spectral test](skew170i.md) instead uses individual two-row costs. No assumption of an exponential upper or of continuum matching enters (1)–(7).
+Indeed telescope twice using $a_\beta(k)\to0$ and $k d_k\to0$. An upper at one isolated curvature cannot be inserted for that entire tail. The [local spectral test](skew170i.md) instead uses individual two-row costs. No assumption of an exponential upper or of continuum matching enters (1)–(8).
 
 Independent checks requested on the two bridge extensions, the determinant bound and the order of spatial and late limits.

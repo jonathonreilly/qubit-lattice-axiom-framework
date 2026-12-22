@@ -19,7 +19,7 @@ Take the $M=K\ell$ cube of GF, $k=K^4$ cells. Place each reflected copy in the c
 $$
                          \sum_i P_i\le C K^2 I .                     \tag{2}
 $$
-For a deterministic variation $W$, the squared norm of the projected standard input is the minimum squared input norm realizing the same observed links in that cell. We construct competitors. With ordinary incidence operators set $V=d\Delta^{-1}W$, using the scalar positive Laplacian on components off zero. Then $d^* V=W$, $\|\nabla V\|_2\le C\|W\|_2$ and $\|\nabla^2 V\|_2\le C\|dW\|_2$ by the wedge identity. Here $\nabla$ takes all coordinate differences. For each cell take a real cutoff $\chi_i$ equal to one on an enlargement of the observation, supported strictly inside the cell, with derivatives of order $j=1,2$ bounded by $C\ell^{-j}$. Let $v_i$ be the componentwise average of $V$ in that cell. Use
+For a deterministic variation $W$, the squared norm of the projected standard input is the minimum squared input norm realizing the same observed $W$ coordinates in that cell. We construct competitors. With ordinary incidence operators set $V=d\Delta^{-1}W$, using the scalar positive Laplacian on components off zero. Then $d^* V=W$, $\|\nabla V\|_2\le C\|W\|_2$ and $\|\nabla^2 V\|_2\le C\|dW\|_2$ by the wedge identity. Here $\nabla$ takes all coordinate differences. For each cell take a real cutoff $\chi_i$ equal to one on an enlargement of the observation, supported strictly inside the cell, with derivatives of order $j=1,2$ bounded by $C\ell^{-j}$. Let $v_i$ be the componentwise average of $V$ in that cell. Use
 $$
                        W_i=d^*[\chi_i(V-v_i)] .
 $$

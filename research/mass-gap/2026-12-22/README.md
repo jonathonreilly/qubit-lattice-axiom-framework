@@ -35,8 +35,9 @@ These are lattice statements at strong coupling, or an implication. The continuu
 limit needs weak coupling. On that side there is no explicit bound: the stated
 floor conditions of the renormalization step in the Sussman–Alpöge release need
 an inverse coupling above 2²⁸⁰⁰ ([note](library/lean-step-side-read-opus.md),
-[check](library/lean-step-side-read-check-astra62.md)). **Nothing is proved at any
-coupling between the two sides**, and the strong end has not moved since
+[check](library/lean-step-side-read-check-astra62.md)). **No bound of this
+kind, and no seed estimate, is proved here at any coupling between the two
+sides**, and the strong end has not moved since
 5 December 2026.
 
 ## What was tried in December

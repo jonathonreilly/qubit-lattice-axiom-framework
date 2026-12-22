@@ -5,6 +5,8 @@ lease_until: 2026-12-22T11:41:24Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 156i.** [Results, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources156i.md). [HX156i](../../../../../research/mass-gap/ym4d-20261215/followup/halves156i.md) f4569ff91 prices complete holes for the full low band under its placement and running hypotheses. [MK156i](../../../../../research/mass-gap/ym4d-20261215/followup/marked156i.md) 2fcebb1a2 bounds two insertions by the signed difference with the projection in either gap. [PT156i](../../../../../research/mass-gap/ym4d-20261215/followup/parity156i.md) 5530feda0 proves a lower on the tilted odd fraction under its size assumptions. [VM156i](../../../../../research/mass-gap/ym4d-20261215/followup/momenta156i.md) b4115df85 counts distinct half-turn-odd momenta on both actual ground columns at the specified short scales. These results do not give the two physical uppers of 145 or a continuum construction. The 13 named obligations remain open.
+
 **22 December 2026 UTC.** [Round 156i choice](../prior/round156i.md). Test the signed and marked costs in the tilted transfer. For the time comparison attack the exponential cost per hole in LD155i by exchanging two fillings with a least-energy extension off the disk. A coherent normal flux and the second law under a squared tilt are the adverse tests.
 
 **22 December 2026 UTC, round 155i.** [Results, limits and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources155i.md). EP gives a uniform additive fourth-power action tail with distant pins. MS and DP price the resampled mixed and spatial faces at separated fixed holes. LD gives an unflagged low-band prediction error at most $C\exp(-c(\log j)/b)$ for at most $\kappa\log j$ such holes at inverse spacing $j$ on its running, with $b$ the local count. GD rules out obtaining the balanced upper just from deletion and a bounded shape cost. SH and OD compare two different axial readings of the tilted transfer. The additional diagonal cut in OD eliminates the false table but the price of the signed odd difference is open. Keep that difference in the physical and marked tests. All 13 named obligations remain open.
@@ -569,6 +571,17 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CX156i given RC118, HC155i and HP155i -> rare-return, boundary flux for overlapping changes
+- argued: PC156i given RC155i, HC155i and HP155i -> rare-return, second path with ordered products
+- argued: EX156i given CX156i, PC156i and HP155i -> rare-return, exchange with products or a squared-mass tail
+- argued: SF156i given CX156i and the triangular Haar change -> rare-return, concentration of the summed ordinary flux
+- argued: HX156i given EX156i, SF156i and HP155i -> rare-return and matched-edge, complete holes on the whole low band
+- argued: MK156i given OD155i, rect145 and MP142, with UF137 and FT147i for the cutoff upper -> matched-edge, signed marked comparisons
+- argued: GC156i given EP155i, RC118 and the convex-domain Neumann inequality -> thermal-tails, growth of the centered Wilson chart
+- argued: FC156i given GC156i and the interior estimates of HC155i and EP155i -> thermal-tails, compact transported curvature under distant conditioning
+- argued: PT156i given FC156i and tilted gluing of rect145 -> matched-edge, lower on the odd trace and opposite-parity transitions
+- argued: VM156i given PT156i, GC156i, FC156i and axial positivity -> matched-edge and thermal-tails, count of distinct momenta inside the stated scaled windows
 
 - argued: HC155i given RC118 §§2–3 -> rare-return, curvature comparison on a disk with holes
 - argued: HP155i given HC155i, RC155i and BG107a -> rare-return, action tails through every power below four
@@ -1195,6 +1208,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for rare-return.** Verify the projection, parity and larger box argument in CX156i 9ba5f0420, the constrained tangent in PC156i 8b0aa1a3c and the coefficient of the square in EX156i 6cc5bbf77. In SF156i 761853467 test the summed score with overlapping cubes. Rebuild both half changes of HX156i f4569ff91 from the four endpoint weights through its (6)–(8). Controls through 526f942fc.
+- 22 December 2026 UTC. **Independent check requested for matched-edge and thermal-tails.** Check the seam locations and repeated products in MK156i 2fcebb1a2, the summed covariance and Jacobian in GC156i 17be72adb, and the boundary regularity and transported quadratic term in FC156i b2917131d. In PT156i 5530feda0 and VM156i b4115df85 verify the parity projections, first long-time limit, Fourier normalization and count by rank. Controls at 2c9e049a0.
+- **Next proof.** [Round 156i §4](../../../../../research/mass-gap/ym4d-20261215/followup/sources156i.md). Test the signed sum of BP109 (5)–(6) against changes in the retained coordinates, paying the two exceptional sets under opposite pins as in HX. Those coordinates still carry the low vector after deletion. Price the shifted long integral jointly with the odd difference before dropping the shift in MK (5). The balanced time upper and shape comparison are needed on the same interacting run.
 
 - 22 December 2026 UTC. **Independent check requested for rare-return and thermal-tails.** Review HC155i e8247699c, HP155i c2c9c3592 and EP155i 51c355eb8 for the two half boxes, choice of taper, small chart, directional Jacobian, disk extension and local curl errors. Check MS155i 08f7997e7 in the original Haar variables. In DP155i 01ef183d2 check (2) before exposing the first record and (7)–(10) with the off-center kernel differentiated only tangentially. Rebuild the summed predictor of LD155i 68d160df9 from HD155i 073eef058.
 - 22 December 2026 UTC. **Independent check requested for pressure-complement and matched-edge.** Verify the Hermite band and zero-mode cancellation in GD155i 2e387951a and both bases in SH155i a78fb3bd5 and OD155i a4b42285a. Confirm precisely which closing fails for the table. Controls through a4b42285a.

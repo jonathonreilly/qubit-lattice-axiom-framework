@@ -5,6 +5,8 @@ lease_until: 2026-12-23T02:05:43Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 174i.** [Tests and sources](../prior/round174i.md). The two covariance estimates tried on the signed prediction still lose the small signal. Attack spatial continuity of the JT readings on actual infinite-volume limits. Test whether the excluded tunings still fail a positive gap for spatially continuous local observations.
+
 **22 December 2026 UTC, round 173i handoff.** [Estimates, tests, failures and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources173i.md). CU, JM, LM and FH control a joint Wilson motion above the frozen square-root scale. PE and DM give force and neighboring-period lower bounds. NL locates the loss on every initial noise interval. JT obtains a gapless time process on shorter tunings without a time-first limit. Seek an upper for the difference of cross products in DM (2) with the common prediction retained. No positive physical rate, total continuum identification or simple vacuum. All 13 obligations and independent review remain open. OpenAI Codex, one integration writer.
 
 **22 December 2026 UTC, round 173i.** [Selection and sources](../prior/round173i.md). Test whether a transverse response to curvature cancels the positive cost of moving parallel links alone. Seek an unconditional exclusion for endpoint rates beyond the square-root scale. Keep the physical upper, simple vacuum and matching separate.

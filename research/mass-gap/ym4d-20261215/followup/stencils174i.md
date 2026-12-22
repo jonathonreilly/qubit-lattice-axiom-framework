@@ -12,7 +12,7 @@ Take even periods at least $64/\epsilon$. Use the scaled face $F_p$ of CU, and w
 $$
                        F,\quad a_K,\quad U_K                                 \tag{1}
 $$
-and their translates in a box of diameter $O(H)$. The latter two use JM (4), with the new $K$ and fixed $0<\tau<1/16$. In each scalar stencil bring all input faces to a common vertex by any specified paths of length $O(H)$ within this neighborhood. The Gaussian counterpart uses the scalar coefficients on the free colors, without transports. Then for $l=2,4$,
+and their translates in a box of diameter $O(H)$. The latter two use JM (4), with the new $K$ and fixed $0<\tau<1/16$. Across **all slots of the product**, bring all input faces to the same vertex by fixed deterministic paths of length $O(H)$ within this neighborhood. The Gaussian counterpart uses the scalar coefficients on the free colors, without transports. Then for $l=2,4$,
 $$
  \left| E\prod_{i=1}^l Z_i - E_0\prod_{i=1}^l Z_i\right|
                 \le C K^{-1}\log(2K).                                       \tag{2}

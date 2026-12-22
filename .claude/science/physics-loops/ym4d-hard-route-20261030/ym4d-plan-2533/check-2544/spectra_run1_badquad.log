@@ -1,0 +1,8 @@
+== section 3: one spectrum with readings (a,G) in the region Psi>1/a and no later dyadic gain
+ soft means A,y: 64.0064 6.0002666  heavy mass 4.5565447 weight 0.894968 uv weight 7.365e-10
+ check readings: a = 1448.154688 target 1448.154688  G = 12.3
+ d(1)/log2 = 10.5  max_{1<=j<=44} d(2^j)/log2 = 22.517404  last: 15.81042338
+ any later gain: True
+ (12) at j=2..19: True
+== (13): random finite spectra, direct radial quadrature
+ smallest margins (lower, middle, upper): ['4.593e-06', '1.924e-05', '2.359e-03']

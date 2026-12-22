@@ -1,0 +1,10 @@
+== D_strip | System-wide memory free percentage: 67%
+'Check2544.halfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.optimise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.stripBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.inputForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.neighbourSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 0.51
+user 0.40
+sys 0.10
+exit 0

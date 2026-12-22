@@ -1,0 +1,12 @@
+== B_trap | System-wide memory free percentage: 67%
+'Check2544.powPos' does not depend on any axioms
+'Check2544.trapPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.softWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.taylorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.displacementConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.noLaterGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2544.retentionBeatsTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 0.57
+user 0.41
+sys 0.15
+exit 0

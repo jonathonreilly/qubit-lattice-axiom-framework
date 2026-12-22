@@ -1,0 +1,6 @@
+beta 2.0 c1 0.43313 c2 0.13375
+U=1            MC E[F|a,b,U]=+0.01214 +- 0.00093   exact +0.01225   conditional weight 4.02314
+U=j            MC E[F|a,b,U]=+0.04929 +- 0.00094   exact +0.05079   conditional weight 4.01745
+U=(1+j)/sqrt2  MC E[F|a,b,U]=+0.03146 +- 0.00093   exact +0.03152   conditional weight 4.01947
+exact gain at U for this history: 0.000123771310180114 ; averaged over Haar a,b: 0.00011803751962672614
+same step, but component 1 is a tree (no loop a): mark must be invariant at x1' alone, E[F|b,U] cannot see U

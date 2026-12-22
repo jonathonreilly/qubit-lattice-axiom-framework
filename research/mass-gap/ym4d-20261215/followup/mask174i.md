@@ -16,7 +16,7 @@ In particular, uniformly over unchanged tests $0\le M\le1$ depending only on lin
 $$
                   E M s^2=A_J E M+o(1).                                      \tag{3}
 $$
-The only change from JM is to permit the same bulk correction below the square-root threshold. There is no claim of a uniform error **after** conditioning on events of vanishing probability.
+Use the FH cap with JM and permit its bulk correction below the square-root threshold. There is no claim of a uniform error **after** conditioning on events of vanishing probability.
 
 ## 2. Proof
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T18:04:59Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 164i handoff.** [Results, inputs and finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources164i.md). [SH (1)](../../../../../research/mass-gap/ym4d-20261215/followup/shell164i.md) removes the probability floor on **complete** reflected records at $m\to\infty$, $m\le\beta^{1/2-\eta}$, $0<\eta<1/40$. The proposed growing last crossing lies beyond this window. There AD gives a full-record log upper $C_\epsilon m^3\beta^{-1/2+\epsilon}$ at fixed aspect. EF bounds arbitrary readings on separated portions of all eight faces. NR bounds simultaneous recovery from every enlargement through $J\le m/4$ and DM gives stability of the original near-maximizer under Wilson diffusion. A modular control survives perfect recovery with undetectable separated portions. Next attack the **dense** record, keeping each adjacent layer under the actual squared tilt and comparing loss for the same function with [NR (1)](../../../../../research/mass-gap/ym4d-20261215/followup/recover164i.md). The two signed physical heat estimates, growing crossing, total interacting match and all 13 obligations remain open. Working arguments only.
+
 **22 December 2026 UTC, round 164i.** [Selection and searches](../prior/round164i.md). Test arbitrary pins with a field-dependent subdivision of the cut. Charge the selection, both boundary frames and the cubic term before comparing with the complete-record probability floor.
 
 **22 December 2026 UTC, round 163i handoff.** [Proofs, controls and next estimate](../../../../../research/mass-gap/ym4d-20261215/followup/sources163i.md). For $0<\eta<1/40$ and $0<s<2\eta/5$ at a proposed growing crossing, [BX (1)](../../../../../research/mass-gap/ym4d-20261215/followup/box163i.md) gives $p+C_s\beta^{-s}$ for every mass $p>0$ and every positive artificial lag on all links in one width-$O(\beta^{1/2-\eta})$ subbox. The test may use any joint decision in that subbox. MI and RT exclude detecting the two-ended tilt on a whole box of that size strictly between the ends. Nearly all required entropy must remain on the rest of a separator given such a disk. Test that conditional law. The full crossing record is larger, and the comparable-width time error of BX cannot be omitted even in a positive chain. All 13 obligations remain open.
@@ -603,6 +605,17 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TC164i given PA160i, RC118, MT160i and HW161i -> rare-return, restricted pinned integral at large harmonic energy
+- argued: AD164i given TC164i, HW161i, MG160i, SX161i, SQ160i and AR160i -> rare-return, adaptive cross ratio under arbitrary pins
+- argued: WG164i given LC163i, RP159i and CA159i -> rare-return, removal of constant legs in the nonlinear Gaussian experiment
+- argued: RD164i given WG164i, RT163i and Wilson conditional fillings -> grid-loss, both directions of radial entropy including changed pin marginals
+- argued: HD164i given RD164i, RT163i and BX163i with PH70 §1 for the row argument -> grid-loss, joint entropy in separated cubes under the actual two endpoints
+- argued: TF164i given PL163i, BX163i, PH70 §1, LC163i, RT163i, WG164i and the MA53 cone in ordered pairs -> rare-return, exceptional strip support of a whole reading
+- argued: SH164i given TF164i, SR161i, RT163i, TC164i, AD164i and HW161i -> rare-return, complete records of every probability below the square-root scale by a fixed power
+- argued: EF164i given HD164i and TF164i with the stated orientation inputs -> rare-return, separated readings spanning the full time width at a proposed crossing
+- argued: NR164i given MA57, MA60 §1 and EF164i for the squared law -> last-crossing, simultaneous recovery at every thin outer surface
+- argued: DM164i given NR164i (1) and MA61 §§1,4 -> surface-loss, diffusion bound on the original near-maximizer
 
 - argued: DG163i given CT158i, BG158i, BP159i, SC160i, SQ160i and SP161i on the periodic Wilson law -> rare-return, augmented gauge chart before the cubic change
 - argued: LC163i given DG163i, CV159i, GF158i and SC160i -> rare-return, local nonlinear probability comparison on complete records
@@ -1304,6 +1317,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 164i.** For rare-return check TC at c0daeb4b04, especially (2), the chart after changing frames and the color conditioning in (5). At 4fb2878794 check AD (3)–(6), the parent restriction, caps chosen from witnesses and pattern charges. At 5574e481bd check TF (1)–(2), including the whole-plane input at 65a58dd12 and the two changes of axis. At ca2dae7093 check SH (2)–(5), the eight frames, log error and comparison of the event in one copy with the product across copies.
+- For grid-loss review WG at fbc62cd68e, the symmetric Gaussian divergence and tensor projection. At b6acd8811f test RD (6)–(8), both directions of (3) and accumulation of deleted mass. At 0cbe19c830 check HD (1)–(4) with correlated pins and vanishing pairing. For rare-return check EF (2)–(3) at eeb40221eb with all faces present.
+- For last-crossing check NR (1)–(4) at b4affe0db3, especially the enlarged transition, exterior filtration and comparison with the squared law. For surface-loss check DM (1)–(2) at 030d42dcc8 on arbitrary raw units near the maximum. Finite controls at c23e8334fc and 1f6461aaea. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources164i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 163i.** At 1186d54a08 check DG (2)–(5) in particular the angle columns, pin and radial symbol derivatives. At 142dfeb7a0 check LC (4)–(10), the contraction of the mean and the cost of taking an output difference. At 9269287316 check the growing cell count and norm argument MI (3)–(6).
 - At 211eecaf4d review the reverse comparison with the same padding, the log exception in RT (3) and the conditional law in (5). At c15ea2389d check plane rotation at large derivative order in PL (5)–(6). At 6e66fd76ad verify the whole-row joining input and both uses of Cauchy in BX (2), including the cost at positive width. Finite controls at 77f885aec3 and 5920b1bef4. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources163i.md).

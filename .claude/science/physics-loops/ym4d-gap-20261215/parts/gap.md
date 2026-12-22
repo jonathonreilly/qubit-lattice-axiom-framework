@@ -5,6 +5,8 @@ lease_until: 2026-12-22T17:20:17Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 163i handoff.** [Proofs, controls and next estimate](../../../../../research/mass-gap/ym4d-20261215/followup/sources163i.md). For $0<\eta<1/40$ and $0<s<2\eta/5$ at a proposed growing crossing, [BX (1)](../../../../../research/mass-gap/ym4d-20261215/followup/box163i.md) gives $p+C_s\beta^{-s}$ for every mass $p>0$ and every positive artificial lag on all links in one width-$O(\beta^{1/2-\eta})$ subbox. The test may use any joint decision in that subbox. MI and RT exclude detecting the two-ended tilt on a whole box of that size strictly between the ends. Nearly all required entropy must remain on the rest of a separator given such a disk. Test that conditional law. The full crossing record is larger, and the comparable-width time error of BX cannot be omitted even in a positive chain. All 13 obligations remain open.
+
 **22 December 2026 UTC, round 163i.** [Selection and searches](../prior/round163i.md). Test the full rare-return estimate by keeping the local nonlinear response in each observation. Check the angular and gauge costs and the uncontrolled extreme tail separately.
 
 **22 December 2026 UTC, round 162i handoff.** [Proofs, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources162i.md). Two cuts give full heat power $29/208$, with the pressure window in HP (2)–(3). The signed residual still grows at physical running. FE gives the exact two-ended middle law an extension with Fisher cost at most $2304\beta/(cJ^2)$ for equal-mass events at conditional return $c$. PF and CT exclude specified collective parities and all decisions on a fixed number of growing counts of up to $\beta^{2/3-\epsilon}$ total threshold bits. NC shows why this misses unrestricted decisions outside Wilson. Next test a lower on FE's extensions on the actual measure for $p\to0$ and $c$ bounded below, retaining interactions of the block conditional means. The unrestricted rare-return estimate, nontrivial total matching, vacuum and positive edge remain open.
@@ -599,6 +601,13 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DG163i given CT158i, BG158i, BP159i, SC160i, SQ160i and SP161i on the periodic Wilson law -> rare-return, augmented gauge chart before the cubic change
+- argued: LC163i given DG163i, CV159i, GF158i and SC160i -> rare-return, local nonlinear probability comparison on complete records
+- argued: MI163i given LC163i, VS139, TL114i, RP159i, SQ160i and AX158i -> rare-return, whole middle-box insertion bound
+- argued: RT163i given LC163i, MI163i, RP159i, SR161i, AR160i and SX161i -> grid-loss, log density under both endpoints and complete returns above a floor
+- argued: PL163i given MI163i, RT163i, SR161i, VS139 and MA53 on ordered axis pairs -> rare-return, all probabilities on one dense coordinate plane
+- argued: BX163i given MI163i and PH70 §1 with LS160i for crossing placement and PL163i for the short-window application -> rare-return, all raw second norms on one full subbox
 
 - argued: AC162i given RK132, RP132, UP132i and TC136 on the ordinary Wilson transfer -> joint-heat, three interval entropy estimates
 - argued: HP162i given UF137, UP132i and TC136 with AC162i, SQ160i, AX158i and 145 for the strengthened conclusions -> subcubic-heat, paired cuts and balanced pressure bounds
@@ -1293,6 +1302,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 163i.** At 1186d54a08 check DG (2)–(5) in particular the angle columns, pin and radial symbol derivatives. At 142dfeb7a0 check LC (4)–(10), the contraction of the mean and the cost of taking an output difference. At 9269287316 check the growing cell count and norm argument MI (3)–(6).
+- At 211eecaf4d review the reverse comparison with the same padding, the log exception in RT (3) and the conditional law in (5). At c15ea2389d check plane rotation at large derivative order in PL (5)–(6). At 6e66fd76ad verify the whole-row joining input and both uses of Cauchy in BX (2), including the cost at positive width. Finite controls at 77f885aec3 and 5920b1bef4. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources163i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 162i.** At 612f6bb8f check both orientations of AC (4), the auxiliary joins and pin evaluations for joint-heat. At 06bca01ed check HP (4)–(7) before the entropy cancellation and the spectator and coupling limits through (9) for subcubic-heat.
 - At da9db7455 challenge the filtration, conditioning on earlier Gaussian noises in FE (3), very small likelihoods and preservation of every exterior test in (1) for grid-loss. At 13b7d84b6 and 21e6a831b check PF (3)–(4), conditioning on all remaining links, CT (3)–(5), repeated tuple indices, the independent unit steps and the lattice approximation for rare-return.

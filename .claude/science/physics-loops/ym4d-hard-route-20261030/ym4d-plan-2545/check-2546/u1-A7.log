@@ -1,0 +1,18 @@
+U(1) gauge: plaquettes 1 links 4 grid 101 beta_t 30 beta_s 0.05 2L 48 n 12 mark row 2 c 0.05 allowance 61.05
+ j=0 S=0.5911921058 loss=9.801e-02 r=0.346669 r/S=0.5864 |W|^2=2.48586 diag M=2.32378 k=-0.06435 vDv=2.40473 circ=1.12949  one-row slack loss*|W|^2/r^2=2.0273  without k: loss*(h^2+vDv)/r^2=2.1457
+ j=1 S=0.4931842154 loss=7.683e-02 r=0.280675 r/S=0.5691 |W|^2=2.05261 diag M=1.92251 k=-0.05110 vDv=1.98950 circ=0.93604  one-row slack loss*|W|^2/r^2=2.0020  without k: loss*(h^2+vDv)/r^2=2.1171
+ j=2 S=0.4163497356 loss=6.168e-02 r=0.230036 r/S=0.5525 |W|^2=1.70401 diag M=1.59787 k=-0.04122 vDv=1.65356 circ=0.77903  one-row slack loss*|W|^2/r^2=1.9862  without k: loss*(h^2+vDv)/r^2=2.0991
+ j=3 S=0.3546713469 loss=5.027e-02 r=0.190003 r/S=0.5357 |W|^2=1.41920 diag M=1.33180 k=-0.03369 vDv=1.37822 circ=0.65000  one-row slack loss*|W|^2/r^2=1.9763  without k: loss*(h^2+vDv)/r^2=2.0878
+ j=4 S=0.3044001602 loss=4.140e-02 r=0.157733 r/S=0.5182 |W|^2=1.18416 diag M=1.11183 k=-0.02786 vDv=1.15059 circ=0.54310  one-row slack loss*|W|^2/r^2=1.9702  without k: loss*(h^2+vDv)/r^2=2.0811
+ j=5 S=0.2630048238 loss=3.433e-02 r=0.131377 r/S=0.4995 |W|^2=0.98890 diag M=0.92888 k=-0.02330 vDv=0.96127 circ=0.45405  one-row slack loss*|W|^2/r^2=1.9669  without k: loss*(h^2+vDv)/r^2=2.0777
+ j=6 S=0.2286748142 loss=2.862e-02 r=0.109653 r/S=0.4795 |W|^2=0.82589 diag M=0.77606 k=-0.01967 vDv=0.80313 circ=0.37957  one-row slack loss*|W|^2/r^2=1.9656  without k: loss*(h^2+vDv)/r^2=2.0768
+ j=7 S=0.2000590074 loss=2.394e-02 r=0.091629 r/S=0.4580 |W|^2=0.68934 diag M=0.64800 k=-0.01676 vDv=0.67061 circ=0.31709  one-row slack loss*|W|^2/r^2=1.9658  without k: loss*(h^2+vDv)/r^2=2.0780
+ j=8 S=0.1761167138 loss=2.009e-02 r=0.076605 r/S=0.4350 |W|^2=0.57466 diag M=0.54042 k=-0.01440 vDv=0.55928 circ=0.26457  one-row slack loss*|W|^2/r^2=1.9673  without k: loss*(h^2+vDv)/r^2=2.0811
+ j=9 S=0.1560273567 loss=1.689e-02 r=0.064037 r/S=0.4104 |W|^2=0.47814 diag M=0.44985 k=-0.01247 vDv=0.46556 circ=0.22033  one-row slack loss*|W|^2/r^2=1.9699  without k: loss*(h^2+vDv)/r^2=2.0860
+ j=10 S=0.1391327200 loss=1.423e-02 r=0.053494 r/S=0.3845 |W|^2=0.39677 diag M=0.37348 k=-0.01088 vDv=0.38653 circ=0.18302  one-row slack loss*|W|^2/r^2=1.9737  without k: loss*(h^2+vDv)/r^2=2.0927
+ j=11 S=0.1248982053 loss=1.201e-02 r=0.044630 r/S=0.3573 |W|^2=0.32807 diag M=0.30899 k=-0.00956 vDv=0.31979 circ=0.15150  one-row slack loss*|W|^2/r^2=1.9785  without k: loss*(h^2+vDv)/r^2=2.1013
+ RELATIVE residuals, each to its own row and far value
+ (9) residual 1.61e-13 | (10) diag 2.78e-11 offdiag (12) 2.79e-11 (max |M_offdiag| 4.431) | min D 59.7669 min(D-1-M_ii) 9.874e-01
+ (13) pairing residual 1.54e-13 | (14) 3.92e-14 | (15) worst slack 1.764e+00 | one-row worst slack 9.656e-01 | (17) identity 9.28e-14, worst slack 6.777e-02
+ (16) lhs 3.156099e+00 rhs 1.768878e+01 | (5) lhs 3.762549e-02 rhs 2.127318e-01 ratio 0.1769 | (17 summed) 2.044535e+00 <= 2.274725e+00 | (21) 0.03438 <= 0.25042
+ (19) identities 1.83e-11 | (20) largest ratio lhs/rhs over tested R and Lambda 0.6164 (must be at most 1)

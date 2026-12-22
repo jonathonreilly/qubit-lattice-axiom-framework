@@ -1,0 +1,8 @@
+U(1) gauge: plaquettes 2 links 7 grid 15 beta 1.2 2L 10 n 3 mark row 1 c 0.3 allowance 5.8
+ j=0 S=0.0017929943 loss=1.787e-03 r=0.001367 r/S=0.7624 |W|^2=0.00127 diag M=0.00026 k=-0.00003 vDv=0.00107 circ=0.00001  one-row slack loss*|W|^2/r^2=1.2116  without k: loss*(h^2+vDv)/r^2=2.0228
+ j=1 S=0.0000058193 loss=5.798e-06 r=0.000004 r/S=0.7609 |W|^2=0.00000 diag M=0.00000 k=-0.00000 vDv=0.00000 circ=0.00000  one-row slack loss*|W|^2/r^2=1.2103  without k: loss*(h^2+vDv)/r^2=2.0305
+ j=2 S=0.0000000217 loss=2.045e-08 r=0.000000 r/S=0.7165 |W|^2=0.00000 diag M=0.00000 k=-0.00000 vDv=0.00000 circ=0.00000  one-row slack loss*|W|^2/r^2=1.2102  without k: loss*(h^2+vDv)/r^2=2.0402
+ (9) residual 2.64e-13 | (10) diag 5.46e-11 offdiag (12) 5.32e-11 (max |M_offdiag| 0.169) | min D 3.1318 min(D-1-M_ii) 9.790e-01
+ (13) pairing residual 1.45e-13 | (14) 2.80e-14 | (15) worst slack 2.936e-05 | one-row worst slack 1.588e-11 | (17) identity 6.71e-12, worst slack 1.060e-13
+ (16) lhs 1.880659e-06 rhs 1.059234e-05 | (5) lhs 5.849951e-02 rhs 3.314347e-01 ratio 0.1765 | (17 summed) 1.974191e-11 <= 3.742064e-11 | (21) 0.00000 <= 0.25495
+nice ./u1gauge 2 15 7 1.2 5 3 1 0.3 0  7.68s user 0.02s system 99% cpu 7.705 total

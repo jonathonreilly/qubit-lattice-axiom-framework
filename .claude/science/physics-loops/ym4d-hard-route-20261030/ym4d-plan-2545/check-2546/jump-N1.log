@@ -1,0 +1,24 @@
+u=1 grid=400
+ beta   1-z^2(odd state)   lowest odd eigenvalue of A   r/S at c=1-z   min D
+ 1.00   9.057722e-01        3.132950e-01              3.154071e-01    2.820    ratio lambda/(1-z^2)=3.4589e-01  exp(-u beta)=3.679e-01
+ 2.00   5.509209e-01        7.784263e-02              1.967793e-01    3.691    ratio lambda/(1-z^2)=1.4130e-01  exp(-u beta)=1.353e-01
+ 3.00   1.649295e-01        1.234623e-02              1.278507e-01    3.842    ratio lambda/(1-z^2)=7.4858e-02  exp(-u beta)=4.979e-02
+ 4.00   2.860198e-02        1.269604e-03              8.133753e-02    4.140    ratio lambda/(1-z^2)=4.4389e-02  exp(-u beta)=1.832e-02
+ 5.00   4.081831e-03        1.121170e-04              5.204957e-02    4.603    ratio lambda/(1-z^2)=2.7467e-02  exp(-u beta)=6.738e-03
+ 6.00   5.482504e-04        9.393626e-06              3.312965e-02    5.113    ratio lambda/(1-z^2)=1.7134e-02  exp(-u beta)=2.479e-03
+ 7.00   7.215560e-05        7.644983e-07              2.075031e-02    5.636    ratio lambda/(1-z^2)=1.0595e-02  exp(-u beta)=9.119e-04
+ 8.00   9.447752e-06        6.096177e-08              1.274059e-02    6.164    ratio lambda/(1-z^2)=6.4525e-03  exp(-u beta)=3.355e-04
+nice ./jump 400 1 1 2 3 4 5 6 7 8  0.13s user 0.01s system 30% cpu 0.448 total
+u=2 grid=400
+ beta   1-z^2(odd state)   lowest odd eigenvalue of A   r/S at c=1-z   min D
+ 1.00   8.531467e-01        1.284767e-01              1.809393e-01    2.616    ratio lambda/(1-z^2)=1.5059e-01  exp(-u beta)=1.353e-01
+ 2.00   3.057199e-01        1.076329e-02              6.552147e-02    2.731    ratio lambda/(1-z^2)=3.5206e-02  exp(-u beta)=1.832e-02
+ 3.00   4.601099e-02        4.232667e-04              1.824620e-02    2.726    ratio lambda/(1-z^2)=9.1993e-03  exp(-u beta)=2.479e-03
+ 4.00   5.884494e-03        1.291944e-05              4.377936e-03    2.980    ratio lambda/(1-z^2)=2.1955e-03  exp(-u beta)=3.355e-04
+ 5.00   7.618860e-04        3.631293e-07              9.524564e-04    3.299    ratio lambda/(1-z^2)=4.7662e-04  exp(-u beta)=4.540e-05
+ 6.00   1.004250e-04        9.743673e-09              1.940064e-04    3.633    ratio lambda/(1-z^2)=9.7024e-05  exp(-u beta)=6.144e-06
+u=1 grid=700
+ beta   1-z^2(odd state)   lowest odd eigenvalue of A   r/S at c=1-z   min D
+ 4.00   2.860198e-02        1.269284e-03              8.131868e-02    4.140    ratio lambda/(1-z^2)=4.4377e-02  exp(-u beta)=1.832e-02
+ 6.00   5.482504e-04        9.387638e-06              3.310923e-02    5.113    ratio lambda/(1-z^2)=1.7123e-02  exp(-u beta)=2.479e-03
+ 8.00   9.447752e-06        6.088675e-08              1.272513e-02    6.163    ratio lambda/(1-z^2)=6.4446e-03  exp(-u beta)=3.355e-04

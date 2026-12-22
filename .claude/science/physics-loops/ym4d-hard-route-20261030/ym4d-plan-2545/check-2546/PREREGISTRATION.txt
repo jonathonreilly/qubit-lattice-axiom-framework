@@ -1,0 +1,26 @@
+Row 2546 check, numerical guide. Written before any run of the programs named here.
+
+Purpose: a guide only. No number below is a proof step.
+
+Data path. The plan writes the conditional force covariance M through the Hessian of
+log p (its (10), (12)). Here M is computed from the temporal plaquette angles themselves
+(time bonds integrated exactly by character sums) and then compared with the Hessian.
+
+Models (all with an exact periodic transfer kernel, mark strictly inside the arc):
+ A  u1gauge, 1 plaquette with Nl links, U(1), time bonds integrated.
+ B  u1gauge, 2 plaquettes sharing one link (7 links), so D differs from link to link.
+ C  su2plaq, 1 plaquette with 4 links, SU(2), class functions.
+ D  gaussrow.py, N real coordinates per row with one collective mode, exact rationals.
+ E  ring23.py, the periodic modes of (23), limits.
+
+Failure criteria, fixed now.
+ F1 An identity among (9),(10),(12),(13),(14),(17),(19) with relative residual above 1e-6 that
+    does not shrink when the grid is refined counts against P.
+ F2 Any inequality among (5),(11),(15),(16),(17),(20),(21) violated by more than 1e-9
+    (relative) counts against P and is then examined by hand.
+ F3 In D (exact rationals) any violation at all counts against P.
+ F4 In E, failure to approach the right side of (23) as mesh, then period, are refined
+    counts against (23).
+ F5 If the bound survives with the different-link term removed in the collective model D at
+    growing N, the claim that the joint term is needed is not supported there.
+Direction: the tests are built to break P. Passing them proves nothing.

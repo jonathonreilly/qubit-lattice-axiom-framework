@@ -1,0 +1,68 @@
+'CheckA.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.ev_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckA.lean:223:83: error: Type mismatch
+  row (mc k)
+has type
+  Nat → Nat
+but is expected to have type
+  Nat
+CheckA.lean:223:76: error(lean.redundantMatchAlt): Redundant alternative: Any expression matching
+  k.succ
+will match one of the preceding alternatives
+CheckA.lean:223:25: error: Missing cases:
+(Nat.succ _)
+CheckA.lean:226:57: error: Tactic `rfl` failed: The left-hand side
+  mc (n✝ + 1) 0
+is not definitionally equal to the right-hand side
+  1
+
+case succ
+n✝ : Nat
+⊢ mc (n✝ + 1) 0 = 1
+CheckA.lean:230:34: warning: declaration uses `sorry`
+CheckA.lean:238:66: error: Type mismatch
+  rfl
+has type
+  ?m.284 = ?m.284
+but is expected to have type
+  mc (k + 1) (l + 1 + 1) = mc k (l + 1 + 1) + mc (k + 1) (l + 1)
+CheckA.lean:233:29: warning: declaration uses `sorry`
+CheckA.lean:233:88: warning: declaration uses `sorry`
+CheckA.lean:233:88: warning: declaration uses `sorry`
+CheckA.lean:233:33: warning: This simp argument is unused:
+  mc_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tail, mc, Rat.pow_succ, Rat.pow_zero, Rat.natCast_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CheckA.lean:233:70: warning: This simp argument is unused:
+  Rat.natCast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tail, mc, mc_zero, Rat.pow_succ, Rat.pow_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CheckA.closed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+CheckA.lean:258:109: error: Tactic `decide` failed to reduce
+  @decide (∀ (k : Fin 7) (j : Fin 8), mc (↑k + 1) ↑j * (fac ↑j * fac ↑k) = fac (↑k + ↑j))
+    (Nat.decidableForallFin fun k => ∀ (j : Fin 8), mc (↑k + 1) ↑j * (fac ↑j * fac ↑k) = fac (↑k + ↑j))
+to `true` or `false`.
+
+Reduction got stuck at
+  (mc (↑⟨0, ⋯⟩ + 1) ↑⟨0, ⋯⟩ * (fac ↑⟨0, ⋯⟩ * fac ↑⟨0, ⋯⟩)).beq (fac (↑⟨0, ⋯⟩ + ↑⟨0, ⋯⟩))
+'CheckA.binom_small' depends on axioms: [sorryAx]
+'CheckA.lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.parity_step' depends on axioms: [propext, Quot.sound]
+'CheckA.odd_period_fails' does not depend on any axioms
+'CheckA.plaquettes' depends on axioms: [propext]
+'CheckA.same_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckA.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 ~/.elan/bin/lean -j1 -M 4000   1.30s user 0.15s system 101% cpu 1.427 total

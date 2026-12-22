@@ -1,0 +1,25 @@
+m 0 a 0.5000  I_h/H_h at h=0,1,2,4,7: 2.0600 1.0541 0.4018 0.2327 0.2035   J/I of the square at h=1: 0.52706
+m 0 a 0.2500  I_h/H_h at h=0,1,2,4,7: 3.7206 0.6465 0.3315 0.2240 0.2008   J/I of the square at h=1: 0.16162
+m 0 a 0.1250  I_h/H_h at h=0,1,2,4,7: 5.3487 0.5529 0.3161 0.2215 0.2000   J/I of the square at h=1: 0.06911
+m 1 a 0.5000  I_h/H_h at h=0,1,2,4,7: 2.0757 1.2316 0.6116 0.3920 0.3409   J/I of the square at h=1: 0.61579
+m 1 a 0.2500  I_h/H_h at h=0,1,2,4,7: 3.7428 0.8050 0.4945 0.3705 0.3331   J/I of the square at h=1: 0.20125
+m 1 a 0.1250  I_h/H_h at h=0,1,2,4,7: 5.3932 0.6908 0.4716 0.3649 0.3310   J/I of the square at h=1: 0.08635
+box side 8, so the massless lowest nonzero energy is 2 pi/8 = 0.7854 and the ratio saturates at a quarter of it, 0.1963
+        0.23 real         0.19 user         0.03 sys
+            44613632  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4025  page reclaims
+                   8  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  49  involuntary context switches
+          4257914015  instructions retired
+           833816753  cycles elapsed
+            29082128  peak memory footprint

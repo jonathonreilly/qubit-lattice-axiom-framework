@@ -1,0 +1,9 @@
+color-row tests 150 violations 0
+slack 1-ratio | relative fall over the window | gain in (2) | instance
+7.659e-08 | 1.410e-07 | 6.439e-08 | 3
+1.229e-06 | 2.437e-06 | 1.208e-06 | 7
+3.915e-06 | 4.425e-06 | 5.095e-07 | 9
+8.293e-06 | 9.583e-06 | 1.290e-06 | 11
+4.458e-01 | 5.972e-01 | 3.761e-01 | 20
+6.248e-01 | 7.171e-01 | 3.265e-01 | 19
+instances with slack <= 0: 0 of 24

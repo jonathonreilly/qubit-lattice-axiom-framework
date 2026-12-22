@@ -1,0 +1,5 @@
+'Prepared.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prepared.tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prepared.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prepared.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prepared.geometry' does not depend on any axioms

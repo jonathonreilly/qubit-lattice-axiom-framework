@@ -64,6 +64,6 @@ $$
   =4\lim_{n\to\infty}n^{1+p}\limsup_{s\to\infty} J^\circ_{s,n}
   =\frac{(2-2^{-p}) C_\beta}{3\alpha}.                                \tag{4}
 $$
-Use even sizes. Both spatial liminfs give the same answers. This follows by the exact weighted full integrals $[2a_\beta(n)-a_\beta(2n)]/3$ and one quarter of that value, respectively, and the exponential noise tails there. The two display laws differ. Formula (4) keeps each on its specified law. The force averages have no relation of equality to the loss denoted $J_m$ above.
+Use even sizes. Both spatial liminfs give the same answers. This follows by the exact weighted full integrals $[2a_\beta(n)-a_\beta(2n)]/3$ and one quarter of that value, respectively, and the exponential noise tails there for $\beta\ge2$. For smaller positive coupling the FR tail is still available. In CI each observed link score is also the posterior average of the log derivative of that link's heat kernel, uniformly $O(e^{-3t})$ for large $t$ by the sphere expansion of FR §2. The resulting $O(e^{-6t})$ squared difference suffices. The two display laws differ. Formula (4) keeps each on its specified law. The force averages have no relation of equality to the loss denoted $J_m$ above.
 
 In particular a positive coefficient after space first would refute a positive exponential rate in FR at that coupling. Whether it is positive remains open. Even vanishing of the coefficient allows $n^{-3}$ heat. No conclusion on the continuum spectrum or the vacuum. Checks of convexity, both orderings of pins and the signed constants are pending.

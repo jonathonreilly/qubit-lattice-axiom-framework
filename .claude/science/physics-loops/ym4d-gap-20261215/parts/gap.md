@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: GF170i by the explicit regulated scalar lattice calculation -> noisy-period, massless control for both neighboring comparisons and the unequal-arc score
+
 - argued: SC170i given SH170i, SM170i, PS167i, MT169i (3), AT168i, RN169i (8), OP169i, FR62 and CI62 -> force-rate, all rectangle aspects and both signed differences at the new power
 
 - argued: SK170i given PC170i (1), DE64 finite-slab approximation and the stated local limit -> endpoint-rate, two neighboring period divergences and the unequal-arc force each detect every finite positive band

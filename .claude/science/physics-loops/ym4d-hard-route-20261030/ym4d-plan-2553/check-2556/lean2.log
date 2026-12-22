@@ -1,0 +1,12 @@
+'Check2556.confluence_denominator' depends on axioms: [propext, Quot.sound]
+'Check2556.event_arithmetic' does not depend on any axioms
+'Check2556.neighbourhood_size' depends on axioms: [propext]
+'Check2556.constant_independent_of_j' depends on axioms: [propext, Quot.sound]
+'Check2556.gap_positive' depends on axioms: [propext, Quot.sound]
+'Check2556.girth_condition' depends on axioms: [propext, Quot.sound]
+'Check2556.windows' depends on axioms: [propext, Quot.sound]
+'Check2556.lps_parameters' does not depend on any axioms
+'Check2556.five_nonresidue_mod_13' does not depend on any axioms
+'Check2556.five_residue_mod_29' does not depend on any axioms
+'Check2556.generator_count' does not depend on any axioms
+'Check2556.margin_polynomial_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

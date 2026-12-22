@@ -1,0 +1,55 @@
+instance 1: n=3 states, L=10 sites, 59049 configurations, w=1, R1=1, R2=4, lengths [10, 7, 5, 3, 2, 1]
+  (3) E[F | X(1)] = P_inside(1) F and E[F | X(2)] = P_inside(2) F: True
+  (3) f_2 = P_inside(2) f_1 and ||f_1 - f_2||^2 = q_1 - q_2: True
+  colouring proper with at most d+1 colours (d=2, colours=2): True
+  sum of squared increments of the sweep = q_1 - ||h||^2: True
+  (4) <h, f_2> = q_2, q_2 <= ||h||^2 <= q_1, E h = 0: True
+  (5) sum_B V_B(h) <= d^2 (q_1 - ||h||^2)   [ratio 0.0039]: True
+    level 0: parent 10, child 7: v=2.377666e-04  mean Re<U,V>=+2.125881e-09  r=0.000009  v_next/v=0.6982
+    level 1: parent 7, child 5: v=1.660025e-04  mean Re<U,V>=+1.118947e-10  r=0.000001  v_next/v=0.7135
+    level 2: parent 5, child 3: v=1.184494e-04  mean Re<U,V>=+8.367029e-08  r=0.000706  v_next/v=0.5985
+    level 3: parent 3, child 2: v=7.089607e-05  mean Re<U,V>=+8.196957e-08  r=0.001156  v_next/v=0.6646
+    level 4: parent 2, child 1: v=4.712022e-05  mean Re<U,V>=+2.444424e-07  r=0.005188  v_next/v=0.4974
+  (6),(7) at every level, with the identities at every origin: True
+  (8) at every level: the two child averages agree with v_{s+1}, and v_s (1-r_s)^2 <= 2 v_{s+1}: True
+  v_0 = ||h||^2: True
+  chain: ||h||^2 <= prod_s [2 (1-r_s)^-2] v_leaf: True
+  (2): q_2 <= Gamma d^2 e^(2S) (q_1 - q_2)/w   [q_2=2.12909e-09, rhs=2.00487e-01, Gamma=3.2000, e^(2S)=1.0142]: True
+    q_1=1.544300e-02 q_2=2.129088e-09 ||h||^2=2.377666e-04   time 89.6s
+instance 2: n=4 states, L=8 sites, 65536 configurations, w=1, R1=1, R2=3, lengths [8, 6, 4, 2, 1]
+  (3) E[F | X(1)] = P_inside(1) F and E[F | X(2)] = P_inside(2) F: True
+  (3) f_2 = P_inside(2) f_1 and ||f_1 - f_2||^2 = q_1 - q_2: True
+  colouring proper with at most d+1 colours (d=2, colours=2): True
+  sum of squared increments of the sweep = q_1 - ||h||^2: True
+  (4) <h, f_2> = q_2, q_2 <= ||h||^2 <= q_1, E h = 0: True
+  (5) sum_B V_B(h) <= d^2 (q_1 - ||h||^2)   [ratio 0.0092]: True
+    level 0: parent 8, child 6: v=8.995583e-04  mean Re<U,V>=+7.053441e-08  r=0.000078  v_next/v=0.7443
+    level 1: parent 6, child 4: v=6.695453e-04  mean Re<U,V>=+3.455759e-08  r=0.000052  v_next/v=0.6641
+    level 2: parent 4, child 2: v=4.446632e-04  mean Re<U,V>=+4.603733e-06  r=0.010353  v_next/v=0.4943
+    level 3: parent 2, child 1: v=2.198083e-04  mean Re<U,V>=+2.739506e-06  r=0.012463  v_next/v=0.4938
+  (6),(7) at every level, with the identities at every origin: True
+  (8) at every level: the two child averages agree with v_{s+1}, and v_s (1-r_s)^2 <= 2 v_{s+1}: True
+  v_0 = ||h||^2: True
+  chain: ||h||^2 <= prod_s [2 (1-r_s)^-2] v_leaf: True
+  (2): q_2 <= Gamma d^2 e^(2S) (q_1 - q_2)/w   [q_2=3.81007e-06, rhs=2.05846e-01, Gamma=2.0000, e^(2S)=1.0472]: True
+    q_1=2.457384e-02 q_2=3.810068e-06 ||h||^2=8.995583e-04   time 68.0s
+instance 3: n=2 states, L=18 sites, 262144 configurations, w=2, R1=1, R2=7, lengths [18, 12, 8, 5, 3, 2]
+  (3) E[F | X(1)] = P_inside(1) F and E[F | X(2)] = P_inside(2) F: True
+  (3) f_2 = P_inside(2) f_1 and ||f_1 - f_2||^2 = q_1 - q_2: True
+  colouring proper with at most d+1 colours (d=4, colours=3): True
+  sum of squared increments of the sweep = q_1 - ||h||^2: True
+  (4) <h, f_2> = q_2, q_2 <= ||h||^2 <= q_1, E h = 0: True
+  (5) sum_B V_B(h) <= d^2 (q_1 - ||h||^2)   [ratio 0.0006]: True
+    level 0: parent 18, child 12: v=6.810841e-04  mean Re<U,V>=+1.979084e-07  r=0.000291  v_next/v=0.6533
+    level 1: parent 12, child 8: v=4.449353e-04  mean Re<U,V>=+1.589880e-08  r=0.000036  v_next/v=0.6598
+    level 2: parent 8, child 5: v=2.935833e-04  mean Re<U,V>=+6.429393e-07  r=0.002190  v_next/v=0.6134
+    level 3: parent 5, child 3: v=1.800751e-04  mean Re<U,V>=+1.623754e-06  r=0.009017  v_next/v=0.5806
+    level 4: parent 3, child 2: v=1.045481e-04  mean Re<U,V>=+5.952227e-07  r=0.005693  v_next/v=0.6469
+  (6),(7) at every level, with the identities at every origin: True
+  (8) at every level: the two child averages agree with v_{s+1}, and v_s (1-r_s)^2 <= 2 v_{s+1}: True
+  v_0 = ||h||^2: True
+  chain: ||h||^2 <= prod_s [2 (1-r_s)^-2] v_leaf: True
+  (2): q_2 <= Gamma d^2 e^(2S) (q_1 - q_2)/w   [q_2=3.37976e-08, rhs=3.52237e+00, Gamma=3.5556, e^(2S)=1.0352]: True
+    q_1=1.196254e-01 q_2=3.379762e-08 ||h||^2=6.810841e-04   time 1190.6s
+ALL CHECKS PASS
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 15 python3 -I   1343.56s user 4.51s system 99% cpu 22:28.33 total

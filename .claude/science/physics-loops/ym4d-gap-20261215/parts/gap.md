@@ -5,6 +5,8 @@ lease_until: 2026-12-22T08:55:52Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 153i.** [Statements, limits, checks and open decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources153i.md). Take the stationary Wilson transfer and $r=J/(\beta w^2)$. TU153i locates the spectral weight of a polar loop character at $l(l+2)r$ when $w^3\log(2w)=o(\beta)$, $r\to0$, $rw\to\infty$. TA153i excludes low projections for growing separated arrays. Under TB's stronger window, at least $(1-o(1))\binom Nk$ neutral levels lie in shrinking relative bands at $3kr$ through $k=N$. TH153i computes the log heat of the observations per box at arbitrary volume and gives an explicit failure of positive heat capture through all waits. TN153i detects the shorter signal from two nested loops, even partly from the scalar traces. TR153i bounds the incremental projection given internal relative data, with a higher norm charge. The measured energies diverge at inverse mesh $J$ in the stated windows. Both [145 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources145.md) upper bounds and all 13 named items remain open.
+
 **22 December 2026 UTC.** [Round 153i choice](../prior/round153i.md). Compare the actual one-step motion of a polar average around a contractible loop to its prediction from a later row. Test the constants on the same law. The two raw upper estimates of round 145 remain open after the pin and gluing attempts.
 
 **22 December 2026 UTC, round 152i.** [Results, failures, controls and check list](../../../../../research/mass-gap/ym4d-20261215/followup/sources152i.md). On the ordinary Wilson law at $\beta\ge J^2$, large dyadic $J$, $s\ge64J$, even $n\ge64J$, ED152i gives the balanced log lower $c(s/J)^3e^{-CB/J}$ for $1\le B\le n/4$. EI152i gives $j(0)/\beta\ge c J^{-4}e^{-CB/J}$ on the period-$2B$ law at even $B\ge32J$ and even $s$. The corresponding information lower has the additional factor $\min(h,J)$ at intermediate row $h<B/2$. NC152i and HB152i locate at least $c\exp(c k\log(eN/k))$ neutral levels in $[ak/J,bk/J]$ for $1\le k\le N=\lfloor s/(16J)\rfloor^3$. FC152i bounds the true entropy price of frozen one-direction motions. LR152i and LA152i limit the observable at large sizes, including loss of the reordered reading in every fixed bounded energy band when $\beta\log J=o(J)$. No matched positive edge or continuum uniqueness follows.
@@ -555,6 +557,15 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TR153i given TA153i -> matched-edge and rare-return, incremental prediction with intermediate relative configurations held
+- argued: TN153i given TA153i, TB153i, TH153i and TU153i -> matched-edge and subcubic-heat, shared prefix and loss for scalar observations
+- argued: TH153i given TA153i and TB153i -> subcubic-heat and thermal-tails, measured pressure after space first and fraction of positive neutral heat
+- argued: TB153i given TM153i, TA153i, LM152i and TM138 -> joint-heat and thermal-tails, narrow neutral bands for a growing number of occupied boxes
+- argued: TA153i given TU153i and TM138 -> matched-edge and rare-return, exponential upper on normalized low projections of separated arrays
+- argued: TU153i given TP153i and TM153i -> matched-edge, conditional class heat kernel and arbitrary fixed-array readings
+- argued: TM153i given TP153i and LM152i -> matched-edge, sharp one-step motion and spectrum of a polar loop
+- argued: TP153i given LM152i -> matched-edge, conditional prediction on unequal time intervals
 
 - argued: LA152i given LR152i and NC152i -> matched-edge, conditional total variation and normalized projection for the reordered array
 - argued: LR152i given LM152i geometry and BL27 single-link estimate -> matched-edge, adaptive response and retained exterior term
@@ -1144,6 +1155,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for matched-edge and rare-return.** [Round 153i §§1, 5](../../../../../research/mass-gap/ym4d-20261215/followup/sources153i.md). Test TP (7) at 64723fa22, TM (7)–(10) at 5478ad5ab, TU through 85b229a22 and TA through 6cbe0f3a7. Rebuild TR (1) at d26964908 under the actual conditional records including both time sides.
+- 22 December 2026 UTC. **Independent check requested for joint-heat, subcubic-heat and thermal-tails.** Check TB (6)–(13), TH (1)–(7) and TN (2)–(10) through b8098c4bf. Prioritize the triangular score, exceptional sets at full occupancy, additive trace error per box, vacuum subtraction and scalar projection. The finite controls at dfb0c202c test only specific identities.
+- **Next proof.** Bound the projection of the exceptional face lists under low-energy endpoint weights in TR. Control the heat of the retained relative configurations, starting with overlapping short differences on both transverse planes. The long-product estimate alone misses almost all neutral heat in TH §5. Keep the fixed witness, spatial closing and both physical uppers. The continuum construction, vacuum simplicity and independent checks remain open.
 
 - 22 December 2026 UTC. **Independent check requested for joint-heat, pressure-complement, force-rate, endpoint-rate and thermal-tails.** See [round 152i §§1,2,5](../../../../../research/mass-gap/ym4d-20261215/followup/sources152i.md). Check LM152i at 68ed7d00a, ED152i at 2f0ccf26f, EI152i at 96c19a2e2, NC152i at c8667922d and HB152i at 3d25313cb. Prioritize the signed insertion, disk nodes, simultaneous change, short bridge substitution, conditioning of the weighted tensor and both energy tails.
 - 22 December 2026 UTC. **Independent check requested for matched-edge and joint-heat.** Check FC152i and LR152i through 8af3c02a2, LA152i through 901d35353. Test the pair entropy, opposite face, timing of the taper and relative normalization in the conditional Gaussian comparison under arbitrary neighboring rows.

@@ -1,20 +1,16 @@
 levels nearest zero, third: 2.3019898957066878  |h|: 11.582908900427958
 generator h: scalar -9.5e-18  |h_eff(0)| 1.7e-17  slope matrix [[-0.42381, -0.14127, 0.0], [-0.14127, -0.42381, -0.0], [0.0, 0.0, -0.28254]]
-PALINDROMIC
  tau=0.040 |h_tau-h|=8.08e-02 ratio - scalar=2.0e-14 odd=5.1e-14 |h_eff(0)|=6.8e-15 |slope - slope(h)|=1.03e-04
  tau=0.020 |h_tau-h|=2.01e-02 ratio 4.03 scalar=1.0e-13 odd=1.5e-13 |h_eff(0)|=4.0e-14 |slope - slope(h)|=2.40e-05
  tau=0.010 |h_tau-h|=5.01e-03 ratio 4.01 scalar=6.9e-14 odd=1.8e-13 |h_eff(0)|=3.7e-14 |slope - slope(h)|=5.91e-06
-NOT PALINDROMIC (comparison)
- tau=0.040 |h_tau-h|=1.08e+00 ratio - scalar=-2.3e-14 odd=5.0e-14 |h_eff(0)|=3.4e-14 |slope - slope(h)|=1.03e-04
- tau=0.020 |h_tau-h|=5.39e-01 ratio 2.00 scalar=-2.6e-14 odd=1.0e-13 |h_eff(0)|=4.1e-14 |slope - slope(h)|=2.40e-05
- tau=0.010 |h_tau-h|=2.69e-01 ratio 2.00 scalar=2.0e-14 odd=1.9e-13 |h_eff(0)|=3.1e-14 |slope - slope(h)|=5.91e-06
 CONTROL, mirror broken: scalar=0.0152 |h_eff(0)|=0.0216
-TUNING tau=0.04: slope matrix = -0.3 * identity to 2.2e-07, delta = [[-0.457, -0.5, -0.0], [-0.5, -0.457, 0.0], [0.0, 0.0, 0.043]]
-TUNING tau=0.02: slope matrix = -0.3 * identity to 3.7e-10, delta = [[-0.4572, -0.5, 0.0], [-0.5, -0.4572, 0.0], [-0.0, 0.0, 0.0428]]
-FILTERED LEG w = field w0,+1 (R = 2), palindromic tick
- tau=0.040 |w^+A(0)| raw 1.09e-03 corrected 3.8e-21  size of correction/tau^2 4.52  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.156', '0.157', '0.157', '0.157', '0.157']
- tau=0.020 |w^+A(0)| raw 2.73e-04 corrected 9.4e-22  size of correction/tau^2 4.51  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.158', '0.158', '0.158', '0.158', '0.158']
- tau=0.010 |w^+A(0)| raw 6.83e-05 corrected 6.8e-21  size of correction/tau^2 4.50  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.158', '0.158', '0.158', '0.158', '0.158']
+RETUNING tau=0.04: |slope - slope(h)| = 4.8e-07 with |delta|/tau^2 = 0.2739
+RETUNING tau=0.02: |slope - slope(h)| = 1.1e-07 with |delta|/tau^2 = 0.2565
+RETUNING tau=0.01: |slope - slope(h)| = 2.8e-08 with |delta|/tau^2 = 0.2522
+FILTERED LEG w = field w0,+1 (R = 2)
+ tau=0.040 |w^+A(0)| raw 1.08e-03 corrected 5.5e-19  size of correction/tau^2 4.68  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.155', '0.155', '0.155', '0.155', '0.155']
+ tau=0.020 |w^+A(0)| raw 2.71e-04 corrected 1.1e-19  size of correction/tau^2 4.66  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.156', '0.156', '0.156', '0.156', '0.156']
+ tau=0.010 |w^+A(0)| raw 6.77e-05 corrected 1.5e-20  size of correction/tau^2 4.66  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.156', '0.157', '0.157', '0.157', '0.157']
 BCH, N = 2: |U - exp(-i tau H_F)| for random X (interaction), Y (hopping)
  tau=0.40 error 1.27e-04 ratio - (32 expected)
  tau=0.20 error 4.01e-06 ratio 31.6 (32 expected)

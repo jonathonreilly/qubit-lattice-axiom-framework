@@ -1,0 +1,13 @@
+'Window.cross_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.adaptive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.square_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.overlap_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.doubled_lift_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.threshold_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.threshold_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Window.lean:51:12: error(lean.unknownIdentifier): Unknown constant `Int.mul_self_nonneg`
+Window.lean:50:25: error: unsolved goals
+x y : Int
+⊢ 2 * x * y ≤ x ^ 2 + y ^ 2
+'Window.circle_bound' depends on axioms: [sorryAx]
+'Window.positive_energy_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

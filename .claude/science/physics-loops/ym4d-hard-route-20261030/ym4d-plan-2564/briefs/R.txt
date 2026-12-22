@@ -1,0 +1,5 @@
+Repair only the single defect or failed proof style identified for repair in the attached controlling verdict under PLAN 2564.1 §3. The corrected obligation is the one explicitly designated there. Keep the original numerical and physical target of that run, including its quantifiers, unless the verdict specifies an exact corrected sufficient inequality. Establish the repaired step and its whole implication back to the same consumer. Say what survives without the correction.
+
+G1′. The source is the conjugation response of the interacting conditional Wilson law. Reproduce the verdict's triggering test first. In Maxwell and compact U(1) the measurement is zero. Account for any stationary label and for every spectator sector in the claimed use.
+G2. No renamed rate, low block, resampling criterion or trace sandwich. No additional untested assumption in place of the failed claim.
+G3. Keep physical width free and the specified order of limits. Stop on success, a scoped counterexample, recurrence of the same failure or exhaustion of this correction. No second repair and no base replay.

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T04:06:46Z
 
 ## State of attack
 
+**22 December 2026 UTC, [round 148i](../prior/round148i.md).** Try to retain the full spatial density of noisy signs on the stationary Wilson cylinder at arbitrarily late times. Charge the pressure cost to repeated layers and check the transfer back to one finite period.
+
 **22 December 2026 UTC.** [PF147i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/field147i.md) on the same periodic four-cubes at $\beta\ge2s^{512}$ gives a bounded transported magnetic reading with $\operatorname{Cov}\sim c t^{-8}$ for every $1\ll t\ll L$ in physical units as $m,L\to\infty$. Its buffered limiting vector sees every neighborhood of zero positive energy. This rules out these couplings on a system containing the reading. The interacting calibration and totality remain open. [Direct projection versus Fourier checks](../../../../../research/mass-gap/ym4d-20261215/followup/field147i.py).
 
 **22 December 2026 UTC.** [FT147i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.md) estimates the two raw ratios at $\beta\ge(3s)^{512}$ directly. $\log G=O(1)$ and $\log A\sim(\pi^2/15)(s/B)^3$ if both $B$ and $s/B$ grow. On UF137 (7)'s additional inputs, (12) removes the residual holonomy term from both balanced upper bounds at all couplings. The asymptotic regime does not establish the matched test. [Matrix checks](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.py).

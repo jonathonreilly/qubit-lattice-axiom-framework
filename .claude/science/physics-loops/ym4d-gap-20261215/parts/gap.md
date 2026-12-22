@@ -5,6 +5,8 @@ lease_until: 2026-12-22T04:06:46Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [CW148i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/window148i.md) extends PI's relative heat obstruction to a neighborhood of **every** tested bare coupling, using a single fixed issued family for each preassigned exponent. Intervals around fixed-mesh period cluster values also obstruct thermal and force rates after space first. With UF137, the balanced upper itself fails throughout each preassigned logarithmic window for $L\ge m^q$, $q>103/5$. The mesh-first case still allows the slope in (8). [Exact likelihood and slope checks](../../../../../research/mass-gap/ym4d-20261215/followup/window148i.py).
+
 **22 December 2026 UTC.** [FO148i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.md) compares one issued cube with all larger stationary cylinders at its coupling. Either $G_{s/2}(s)>\delta L^4/15$ or the neutral band and late heat bounds hold at physical spacing $m$ on every larger side, including a pressure bound after space first. The second conclusion follows when $L\ge C m^{103/41}$ on UF137's inputs. The pressure bound also holds at every fixed-mesh period accumulation coupling without UF137. This leaves the mesh-first order open. [Two transfer directions and direct enumeration](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.py).
 
 **22 December 2026 UTC.** [LY148i (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/layer148i.md) on RB143i's strict-margin scales counts at least $c(s/r)^3$ neutral levels between $\alpha/r$ and $\epsilon/r$ for $s\ge C\beta r^4$. Neutral log heat there is at least $c(s/r)^3 e^{-\epsilon B/r}$ for **all** $B\ge2$. The ordinary and Pfaffian estimates with $s-B$ hold at every $s>B\ge4$. This strengthens LT143i's spacing and constrains FR62 at late times. [Exact sign and transfer controls](../../../../../research/mass-gap/ym4d-20261215/followup/layer148i.py). No lower edge proved.
@@ -527,6 +529,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CW148i given PI147i and FO148i, with UT34H for the enlarged interval and UF137 for (9) -> force-rate, joint-heat and subcubic-heat, stability under a bare coefficient change
 
 - argued: FO148i given LY148i, PN144, GL143i, MS143i, BI146i, PV109 and PE55, with UF137 for (8) -> force-rate and subcubic-heat, pressure price on selected histories
 

@@ -1,0 +1,8 @@
+attempt	free_percent	rows	lean_running	outcome
+01	67	unavailable	unavailable	pgrep 3 - no Lean launch
+02	67	unavailable	unavailable	ps denied - no Lean launch
+03	67	690	0	Offsets.lean exit 1
+04	67	691	0	Offsets.lean exit 1
+05	66	701	0	Offsets.lean exit 0
+06	67	678	0	Tree.lean exit 0 warnings
+07	67	678	0	Tree.lean exit 0

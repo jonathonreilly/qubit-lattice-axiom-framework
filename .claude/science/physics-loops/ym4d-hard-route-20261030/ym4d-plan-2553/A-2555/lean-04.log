@@ -1,0 +1,146 @@
+'Offsets.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Offsets.parent_increment' depends on axioms: [propext, Quot.sound]
+'Offsets.child_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Offsets.parent_mono' depends on axioms: [propext, Quot.sound]
+Offsets.lean:50:2: error: `grind` failed
+case grind.2.1.1.1.1
+l g k : Int
+hl : 0 < l
+hr : l ≤ 3 * g
+hk : 0 ≤ k
+hk' : k ≤ l
+h₁ : 0 ≤ (3 * g - l) * k
+h₂ : 0 ≤ (3 * g - l) * (l - k)
+h₃ : 0 ≤ l * max (k - g) 0
+h₄ : 0 ≤ l * (k + g - min (k + g) l)
+h_1 : l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+h_2 : -1 * g + k ≤ 0
+h_3 : -1 * l + g + k ≤ 0
+h_4 : g + k + -1 * min (g + k) l = 2 * k + -1 * max (-1 * g + k) 0
+h_5 : l = g
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] -1 * l + 1 ≤ 0
+    [prop] l + -3 * g ≤ 0
+    [prop] -1 * k ≤ 0
+    [prop] -1 * l + k ≤ 0
+    [prop] -1 * ((-1 * l + 3 * g) * k) ≤ 0
+    [prop] -1 * ((-1 * l + 3 * g) * (l + -1 * k)) ≤ 0
+    [prop] -1 * (l * max (-1 * g + k) 0) ≤ 0
+    [prop] -1 * (l * (g + k + -1 * min (g + k) l)) ≤ 0
+    [prop] -1 * (l * (2 * k + -1 * max (-1 * g + k) 0)) + (l + 3 * g) * k + 1 ≤ 0 ∨
+          l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+    [prop] max (-1 * g + k) 0 = if -1 * g + k ≤ 0 then 0 else -1 * g + k
+    [prop] min (g + k) l = if -1 * l + g + k ≤ 0 then g + k else l
+    [prop] l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+    [prop] -1 * g + k ≤ 0
+    [prop] -1 * l + g + k ≤ 0
+    [prop] g + k + -1 * min (g + k) l = 2 * k + -1 * max (-1 * g + k) 0
+    [prop] l = g
+  [eqc] True propositions
+    [prop] -1 * (l * (2 * k + -1 * max (-1 * g + k) 0)) + (l + 3 * g) * k + 1 ≤ 0 ∨
+          l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+    [prop] l = g
+    [prop] g = if -1 * l + g + k ≤ 0 then g + k else l
+    [prop] g = l + -1 * k
+    [prop] k = 0
+    [prop] k = g + k + -1 * min (g + k) l
+    [prop] k = 2 * k + -1 * max (-1 * g + k) 0
+    [prop] 0 = g + k + -1 * min (g + k) l
+    [prop] 0 = 2 * k + -1 * max (-1 * g + k) 0
+    [prop] (if -1 * l + g + k ≤ 0 then g + k else l) = l + -1 * k
+    [prop] g + k + -1 * min (g + k) l = 2 * k + -1 * max (-1 * g + k) 0
+    [prop] l + -3 * g ≤ 0
+    [prop] l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+    [prop] -1 * l + k ≤ 0
+    [prop] -1 * l + 1 ≤ 0
+    [prop] -1 * k ≤ 0
+    [prop] -1 * (l * max (-1 * g + k) 0) ≤ 0
+    [prop] -1 * (l * (g + k + -1 * min (g + k) l)) ≤ 0
+    [prop] -1 * ((-1 * l + 3 * g) * k) ≤ 0
+    [prop] -1 * ((-1 * l + 3 * g) * (l + -1 * k)) ≤ 0
+    [prop] -1 * l + g + k ≤ 0
+    [prop] -1 * g + k ≤ 0
+  [eqc] Equivalence classes
+    [eqc] {l, g, min (g + k) l, l + -1 * k, g + k}
+      [eqc] {if -1 * l + g + k ≤ 0 then g + k else l}
+    [eqc] {k, 0, max (-1 * g + k) 0, g + k + -1 * min (g + k) l, 2 * k + -1 * max (-1 * g + k) 0}
+      [eqc] {if -1 * g + k ≤ 0 then 0 else -1 * g + k}
+    [eqc] {-1 * (l * g) + -1 * (l * k) + l * max (-1 * g + k) 0 + l * min (g + k) l,
+        -1 * (l * g) + -1 * (l * k) + g * k + l * min (g + k) l}
+    [eqc] {-1 * (l * g) + -1 * (l * k) + l * max (-1 * g + k) 0, -1 * (l * g) + -1 * (l * k) + g * k}
+    [eqc] {-1 * l + k, -1 * g + k}
+    [eqc] {l * g, l * min (g + k) l}
+    [eqc] {l * k,
+        l * max (-1 * g + k) 0,
+        l * (g + k + -1 * min (g + k) l),
+        l * (2 * k + -1 * max (-1 * g + k) 0),
+        g * k}
+    [eqc] {-1 * l, -1 * g, -1 * min (g + k) l}
+    [eqc] {-1 * k, -1 * max (-1 * g + k) 0}
+    [eqc] {-1 * (l * g), -1 * (l * min (g + k) l)}
+    [eqc] {-1 * (l * k),
+        -1 * (l * max (-1 * g + k) 0),
+        -1 * (l * (g + k + -1 * min (g + k) l)),
+        -1 * (l * (2 * k + -1 * max (-1 * g + k) 0))}
+  [cases] Case analyses
+    [cases] [2/2]: -1 * (l * (2 * k + -1 * max (-1 * g + k) 0)) + (l + 3 * g) * k + 1 ≤ 0 ∨
+          l * (3 * g + 2 * k + -1 * min (g + k) l) + -1 * ((l + 3 * g) * k) + 1 ≤ 0
+      [cases] source: Initial goal
+    [cases] [1/2]: if -1 * g + k ≤ 0 then 0 else -1 * g + k
+      [cases] source: E-matching `Int.max_def`
+    [cases] [1/2]: if -1 * l + g + k ≤ 0 then g + k else l
+      [cases] source: E-matching `Int.min_def`
+    [cases] [1/2]: g + k + -1 * min (g + k) l = 2 * k + -1 * max (-1 * g + k) 0
+      [cases] source: Model-based theory combination at argument #5 of
+            l * (2 * k + -1 * max (-1 * g + k) 0)
+          and
+            l * (g + k + -1 * min (g + k) l)
+    [cases] [1/2]: l = g
+      [cases] source: Model-based theory combination at argument #4 of
+            g * k
+          and
+            l * k
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Rat.max_def: [@max `[Rat] `[Rat.instMax] #1 #0]
+    [thm] Int.max_def: [@max `[Int] `[Int.instMax] #1 #0]
+    [thm] Nat.max_def: [@max `[Nat] `[Nat.instMax] #1 #0]
+    [thm] Rat.min_def: [@min `[Rat] `[Rat.instMin] #1 #0]
+    [thm] Int.min_def: [@min `[Int] `[Int.instMin] #1 #0]
+    [thm] Nat.min_def: [@min `[Nat] `[instMinNat] #1 #0]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] l := 1
+    [assign] g := 1
+    [assign] k := 0
+    [assign] max (-1 * g + k) 0 := 0
+    [assign] min (g + k) l := 1
+    [assign] 「l ^ 2」 := -3
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] l + -1 * min (g + k) l = 0
+      [_] g + k + -1 * min (g + k) l = 0
+      [_] k = 0
+      [_] max (-1 * g + k) 0 = 0
+  [assoc] Operators
+    [assoc] Operator `max`
+      [basis] Basis
+        [_] max (-1 * g + k) 0 = 0
+      [properties] Properties
+        [_] commutative
+        [_] idempotent
+    [assoc] Operator `min`
+      [basis] Basis
+        [_] l = g + k
+      [properties] Properties
+        [_] commutative
+        [_] idempotent
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] Int.max_def ↦ 1
+      [thm] Int.min_def ↦ 1
+'Offsets.prefix_bounds' depends on axioms: [propext, sorryAx, Quot.sound]
+'Offsets.paired_offsets' depends on axioms: [propext, sorryAx, Quot.sound]

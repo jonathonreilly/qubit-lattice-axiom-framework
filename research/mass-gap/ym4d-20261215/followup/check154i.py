@@ -332,6 +332,50 @@ def entropy():
           group-group_lead)
 
 
+def loads():
+    worst = 0
+    counts = []
+    for width in (4, 8, 16, 32, 64, 128):
+        margin = max(1, width//8)
+        tally = {}
+        for dest in product(range(-margin, width+margin), repeat=2):
+            pos = [0, 0]
+            for k in range(width.bit_length()):
+                for axis in (0, 1):
+                    sign = 1 if dest[axis] >= 0 else -1
+                    end = sign*((abs(dest[axis]) << k)//width)
+                    while pos[axis] != end:
+                        key = (*pos, axis, sign)
+                        tally[key] = tally.get(key, 0)+1
+                        pos[axis] += sign
+            assert tuple(pos) == dest
+        counts.append(sum(tally.values()))
+        value = max((1+abs(x)+abs(y))*n/width**2 for (x, y, _, _), n in tally.items())
+        worst = max(worst, value)
+        assert value < 8
+        # No load estimate with only one power of the width near the origin.
+        assert max(tally.values()) >= width**2/4
+    print("WL edge occurrences and maximum weighted load", counts, worst)
+
+
+def bias():
+    # BC using the exact first three moments of the fundamental character
+    # on the eight quaternion coordinate poles.
+    p = 1e-9
+    rows = []
+    for bit, rec, prob in ((1, 1, p), (0, 1, (1-p)*p), (0, 0, (1-p)**2)):
+        for f in (-2, 2, 0, 0, 0, 0, 0, 0):
+            weight = prob*(1+(1-bit)*rec*f/4)/8
+            rows.append((weight, (bit-p)/math.sqrt(p*(1-p)), rec, f))
+    mass = sum(w*s for w, _, s, _ in rows)
+    mean = sum(w*s*f for w, _, s, f in rows)/mass
+    den = math.sqrt(sum(w*s*(f-mean)**2 for w, _, s, f in rows))
+    centered = sum(w*v*s*(f-mean) for w, v, s, f in rows)/den
+    haar = sum(w*v*s*f for w, v, s, f in rows)/den
+    assert abs(centered+1/math.sqrt(126)) < 1e-9 and abs(haar) < 1e-9
+    print("BC conditional and Haar subtractions", centered, haar)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("assertions required")
@@ -342,7 +386,7 @@ if __name__ == "__main__":
                 "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"))
     print("python, nice", sys.version.split()[0], priority)
     for check in (faces, transverse, endpoint, records, scores, returns,
-                  conditioning, entropy):
+                  conditioning, entropy, loads, bias):
         check()
         memory()
     print("peak bytes", memory())

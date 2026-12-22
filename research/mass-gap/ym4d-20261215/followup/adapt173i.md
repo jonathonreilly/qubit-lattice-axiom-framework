@@ -81,7 +81,7 @@ $$
         c=-2 V a_K,\qquad W=V U_K,\qquad
         A=V D G_4 G_3 d_\perp^*d_\perp
 $$
-with $A$ acting on transverse link arrays. In the calculations involving $A$, hold the common column fixed. The coefficient of $h^2$ in the mean square (2), up to absolute error per base $O(K^{-1/9}+d_r^2)$, is the sum of
+with $A$ acting on transverse link arrays. In the calculations involving $A$, hold the common column fixed. In the mean square (2) sum the following expression times $h^2$ over the bulk. The error is additive, $O(K^{-1/9}+d_r^2)$ after division by $J^3r$ for the whole sum. In particular the full-matrix bounds below are averaged, and we never divide an error by a small mask value.
 $$
 \begin{array}{ll}
  vv: & E\{|c|^2+2(V c)\cdot F\},\\

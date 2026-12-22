@@ -5,6 +5,10 @@ lease_until: 2026-12-22T06:05:47Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [FP150i](../../../../../research/mass-gap/ym4d-20261215/followup/pressure150i.md) and [NT150i](../../../../../research/mass-gap/ym4d-20261215/followup/count150i.md) give whole-trace estimates. For $B,\beta,s/B\to\infty$ and $B^4\beta^{-1/22}\log^6(2\beta)\to0$, $\log A\sim(\pi^2/15)(s/B)^3$. The coefficient in the signed doubled pressure after removing the one winding term is $\pi^2/8$. The maximum of the two CR59 tail probabilities goes to one at bounded half-width. On long tori $4\le s\le t\le\beta^{1/41}$ the number of positive levels in $[c/t,C/t]$ is comparable to $\beta^{3/2}\log\beta\,(s/t)^{9/2}$. These ranges do not establish the matched physical edge or a surviving continuum vector.
+
+**22 December 2026 UTC.** [RC150i through SP150i](../../../../../research/mass-gap/ym4d-20261215/followup/sources150i.md) bound the first inverse on $u\le c\beta$ and force an exponential price on a higher band of differences even in the vacuum. For separated products of scaled spatial plaquettes the uncut moment with weight $e^{(1+\theta)u}$ costs a constant per mark for some absolute $\theta>0$. In stationary ground limits arbitrary spatial linear combinations have corresponding bounds relative to the raw norm. These estimates leave the positive lower edge open.
+
 **22 December 2026 UTC.** [Round 150i choice](../prior/round150i.md). Test the first full inverse in IM148i on a band of energy differences of order the bare coefficient, including on the ground input. Seek either a uniform bound or an exponential obstruction. The balanced upper on a fixed interacting family still lacks separate control of repeated alignments.
 
 **22 December 2026 UTC.** [OP149i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.md) gives $A\ge cL e^{-\epsilon B/m}$ simultaneously for $1\le B\le s/8$ on a single November run selected for each $\epsilon>0$, including the CW148i pressure window with small enough tolerance. Project each normalized sign vector off observations behind it and average over starting rows. The common arc's second likelihood moment then controls the reflected signal by sweeping the other slab on the longer circle. This reaches the balanced ratio alone in the mesh-first order. For any preassigned $C_*>0$ and $0<\gamma<1$ a suitable run has $A\ge L^\gamma$ throughout $B\le C_*m\log L$ eventually. This permits higher polynomial degrees. [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.py).
@@ -539,6 +543,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: NT150i given FP150i and FT147i Jacobians -> thermal-tails and joint-heat, counts of absolute positive levels in two weak-coupling regimes
+- argued: FP150i given TM138 and FT147i with FR62 and CR59 for their applications -> joint-heat, force-rate and thermal-tails, balanced and signed heat at growing periods across spatial sizes
+- argued: SP150i given CS150i, LC150i, BH150i, IM148i and QR129i -> thermal-tails, the full spatial plaquette span in ground-law limits
+- argued: CS150i given RC150i, LC150i and BH150i with IM148i for the upper tail -> thermal-tails, obstruction for arbitrary linear combinations
+- argued: BH150i given LC150i and TM138 -> thermal-tails, uniform moment beyond a half step
+- argued: LC150i given TM138 and RC150i boundary identity -> thermal-tails, bounded full inverse on a linear band
+- argued: RC150i given UV149i boundary calculation, TM138, BL132i, TM138i and IM148i -> thermal-tails, first full inverse lower on a finite band
 
 - argued: OP149i given the ordinary transfer for (2)–(6), PI147i §3 and CW148i §2 with their selection and blocking inputs for (1) -> joint-heat and matched-edge, a power lower for the balanced ratio at preassigned logarithmic times
 
@@ -1105,6 +1117,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for joint-heat, force-rate and thermal-tails.** [FP150i](../../../../../research/mass-gap/ym4d-20261215/followup/pressure150i.md) at 63d87a6a8, [NT150i](../../../../../research/mass-gap/ym4d-20261215/followup/count150i.md) at c7edabe2f and 651a607e4. Check the two holonomy charts, asymmetric determinant bound, Perron brackets and counts with zero excluded. See [the review list and controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources150i.md).
+- 22 December 2026 UTC. **Independent check requested for thermal-tails.** RC150i e66509ef6, LC150i 2a26ab555, BH150i 196eefd54, CS150i 7888647ad and SP150i b5644fc6a. Check the four-ball sign, crossing orientations, interpolation by exceptional set, cancellation of separated terms and summation after the spatial limit.
+- **Next proof.** Test the signed difference of the IP103i (4)–(5) remainder at the two lengths on the same spatial section. Retain the four-dimensional Wilson law and the actual temporal root distribution. The two raw upper bounds at a waiting time chosen for a fixed interacting witness are open.
 
 - 22 December 2026 UTC. **Independent check requested for joint-heat and matched-edge.** [OP149i](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.md) at 6e379362af34ea002b9682072ac77bcbb2f155f1. Check the projection with a common start, the common arc with both boundary rows, the coupled sweep and the sign entropy conditioned on the two pins. Audit the fixed-stencil comparison at both coefficients and the run selection before using the lower at a preassigned time.
 

@@ -624,6 +624,13 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: TC169i given AT169i (2)–(3), PS167i and the ES168i end split -> subcubic-heat, propagation of the third angular moment
+- argued: PA169i given TC169i, PS167i and RN169i §3 with the named initial and spectator inputs -> subcubic-heat, common coefficient in Euclidean side units
+- argued: US169i given TC169i (3), PS167i and the DC167i transfer geometry -> subcubic-heat, a square facing a narrower periodic and open rectangle
+- argued: AS169i given US169i, TC169i, PS167i, PA169i and the indicated initial and spectator inputs -> subcubic-heat, optimize the first unequal comparison
+- argued: MT169i given AT169i §2, AT168i, TC169i, US169i, ES168i, PS167i and AS169i §§2–4, with additional IH168i §5 inputs for the delayed conclusion -> subcubic-heat, two turns and the fourth moment on the wider arc
+- argued: SB169i given MT169i, AS169i, FR62 and FW166i with its named inputs -> force-rate and subcubic-heat, a scalar obstruction and the actual force coefficient
+
 - argued: HL169i given (1) with arbitrary bounded field mixtures -> subcubic-heat, a determinant through one or two hidden Haar links
 - argued: DR169i given HL169i (2) -> subcubic-heat, paired Gaussian marks and coincident paths
 - argued: OP169i given DC167i, HL169i, DR169i, LF168i (4) and PS167i -> subcubic-heat, a positive lower on the opposite-pair loss
@@ -1369,6 +1376,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Further checks for 169i.** For subcubic-heat test [TC (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/third169i.md) 0a44bef6c and [PA (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/paired169i.md) d2c0fbbf4 for the spectral Jensen argument, two different pin sets, coupled convergence and extension to all sides. Check [US (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/unequal169i.md) fc2af6270 and [AS (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/arcscale169i.md) 40ca6daf8 for the folded narrow arc, summation in the full seminorm and the atom after rounding. 40ca6daf8 clarifies limit orders and the absolute value at fixed pins. Diagnostics efb73d0fc and 40ca6daf8.
+- For the strongest bound check [MT (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/moment169i.md) 804174122, especially the three powers on one leg, the trace on the other Gram, fourth moment on the wide arc, first backward term at turn two, and normalization of the limiting coefficient. Test [SB (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/barrier169i.md) 40a037905 for reversed widths, actual force-rate and counting consequences. All independent checks remain open.
 
 - 22 December 2026 UTC. **Independent checks requested for round 169i.** For subcubic-heat inspect [HL (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden169i.md) 982b85c10, both endpoint rays, the sector and small-coupling continuation through two and four turns. Challenge [DR (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/recover169i.md) c3ab74fbd at coincident paths, degree parity and the positive Gaussian tilt. For [OP (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/opposite169i.md) a70282f4d verify both fixed common transports, the Wilson incidences and the last conditional probability in (6). Finite challenges at c2f6af87f.
 - For force-rate and subcubic-heat check [AT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/transport169i.md) 06946ebc1 with signed tests, extra midpoint pins and tensor copies. Inspect [RN (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/renewal169i.md) c0d5d1763 for rounding under the delayed start, probability normalization, the two period bases in (8), and the order of limits. The identity used in (9) is OP (2). No independent verdict yet.

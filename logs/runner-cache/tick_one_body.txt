@@ -1,0 +1,29 @@
+===== runner cache v1 =====
+runner: research/chirality-light-16/runners/tick_one_body.py
+runner_sha256: 87802bf79f21ae9bcaff2e801f6052863bdf7d9b7a8167480d2aa53e71444ccf
+timeout_sec: 120
+exit_code: 0
+elapsed_sec: 7.98
+status: ok
+----- stdout -----
+levels nearest zero, third: 2.3019898957066878  |h|: 11.582908900427958
+generator h: scalar -9.5e-18  |h_eff(0)| 1.7e-17  slope matrix [[-0.42381, -0.14127, 0.0], [-0.14127, -0.42381, -0.0], [0.0, 0.0, -0.28254]]
+ tau=0.040 |h_tau-h|=8.08e-02 ratio - scalar=2.0e-14 odd=5.1e-14 |h_eff(0)|=6.8e-15 |slope - slope(h)|=1.03e-04
+ tau=0.020 |h_tau-h|=2.01e-02 ratio 4.03 scalar=1.0e-13 odd=1.5e-13 |h_eff(0)|=4.0e-14 |slope - slope(h)|=2.40e-05
+ tau=0.010 |h_tau-h|=5.01e-03 ratio 4.01 scalar=6.9e-14 odd=1.8e-13 |h_eff(0)|=3.7e-14 |slope - slope(h)|=5.91e-06
+CONTROL, mirror broken: scalar=0.0152 |h_eff(0)|=0.0216
+RETUNING tau=0.04: |slope - slope(h)| = 4.8e-07 with |delta|/tau^2 = 0.2739
+RETUNING tau=0.02: |slope - slope(h)| = 1.1e-07 with |delta|/tau^2 = 0.2565
+RETUNING tau=0.01: |slope - slope(h)| = 2.8e-08 with |delta|/tau^2 = 0.2522
+FILTERED LEG w = field w0,+1 (R = 2)
+ tau=0.040 |w^+A(0)| raw 1.08e-03 corrected 5.5e-19  size of correction/tau^2 4.68  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.155', '0.155', '0.155', '0.155', '0.155']
+ tau=0.020 |w^+A(0)| raw 2.71e-04 corrected 1.1e-19  size of correction/tau^2 4.66  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.156', '0.156', '0.156', '0.156', '0.156']
+ tau=0.010 |w^+A(0)| raw 6.77e-05 corrected 1.5e-20  size of correction/tau^2 4.66  cond 5  corrected |amp|/|p|^2 at p=q/2^k: ['0.156', '0.157', '0.157', '0.157', '0.157']
+BCH, N = 2: |U - exp(-i tau H_F)| for random X (interaction), Y (hopping)
+ tau=0.40 error 1.27e-04 ratio - (32 expected)
+ tau=0.20 error 4.01e-06 ratio 31.6 (32 expected)
+ tau=0.10 error 1.26e-07 ratio 31.9 (32 expected)
+ tau=0.05 error 3.93e-09 ratio 32.0 (32 expected)
+
+----- stderr -----
+

@@ -1,0 +1,18 @@
+===== runner cache v1 =====
+runner: research/chirality-light-16/runners/exact_algebra.py
+runner_sha256: 4a9313dc5d8ae567c6fc9c2506f008f5880a67dbd4cec769d45c92ff7f601da0
+timeout_sec: 120
+exit_code: 0
+elapsed_sec: 0.21
+status: ok
+----- stdout -----
+charges of 1,10,5bar under 5-2k: [-3, 1, 5]
+N symmetric : True
+Clifford relation (2X.Y = sum z w' + w z') : True
+N covariant under so(10) : True
+dim Sym^2(16)^Spin(10) : 0
+dim Sym^2(16)^U(5) : 0
+dim Sym^2(16)^SU(5) (control, expect 1) : 1
+
+----- stderr -----
+

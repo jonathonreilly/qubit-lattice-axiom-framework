@@ -1,0 +1,31 @@
+===== runner cache v1 =====
+runner: research/chirality-light-16/runners/chain_check.py
+runner_sha256: dad49eaa00b25760bdaf1d956c490736610f0d5c7ec0a85b931ee64ac37c074f
+timeout_sec: 120
+exit_code: 0
+elapsed_sec: 1.40
+status: ok
+----- stdout -----
+R = 2
+  l=0.20000  E/l=1.12963284  amp=1.534e-02  ratio=-
+  l=0.10000  E/l=1.13785771  amp=3.836e-03  ratio=3.9984 (2^R=4)
+  l=0.05000  E/l=1.13987542  amp=9.590e-04  ratio=3.9996 (2^R=4)
+  l=0.02500  E/l=1.14037741  amp=2.398e-04  ratio=3.9999 (2^R=4)
+  l=0.01250  E/l=1.14050275  amp=5.994e-05  ratio=4.0000 (2^R=4)
+R = 4
+  l=0.20000  E/l=1.12960991  amp=1.228e-03  ratio=-
+  l=0.10000  E/l=1.13785737  amp=7.673e-05  ratio=16.0076 (2^R=16)
+  l=0.05000  E/l=1.13987542  amp=4.795e-06  ratio=16.0012 (2^R=16)
+  l=0.02500  E/l=1.14037741  amp=2.997e-07  ratio=16.0003 (2^R=16)
+  l=0.01250  E/l=1.14050275  amp=1.873e-08  ratio=16.0001 (2^R=16)
+R = 6
+  l=0.20000  E/l=1.12960976  amp=9.837e-05  ratio=-
+  l=0.10000  E/l=1.13785737  amp=1.535e-06  ratio=64.0869 (2^R=64)
+  l=0.05000  E/l=1.13987542  amp=2.398e-08  ratio=64.0159 (2^R=64)
+  l=0.02500  E/l=1.14037741  amp=3.746e-10  ratio=64.0036 (2^R=64)
+  l=0.01250  E/l=1.14050275  amp=5.854e-12  ratio=64.0009 (2^R=64)
+E(0), symmetric couplings: 3.0e-109
+E(0), oddness broken (control): 0.1101
+
+----- stderr -----
+

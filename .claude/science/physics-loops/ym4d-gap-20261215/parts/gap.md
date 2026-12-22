@@ -5,6 +5,8 @@ lease_until: 2026-12-22T09:54:44Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 154i.** [AM154i](../../../../../research/mass-gap/ym4d-20261215/followup/amplitude154i.md) prices the mixed face lists between unrestricted endpoint amplitudes, including simultaneous failures. [MC154i](../../../../../research/mass-gap/ym4d-20261215/followup/multiplicity154i.md) multiplies the neutral band count by the entire incoming dimension at $xH=o(r)$. [ST154i](../../../../../research/mass-gap/ym4d-20261215/followup/stiffness154i.md) and [OP154i](../../../../../research/mass-gap/ym4d-20261215/followup/optimal154i.md) rule out extending the bounded frozen rotation cost of ED152i even with access to both planes for $J/\sqrt\beta\to\infty$, and compute the optimal variance for a norm constraint. [RI154i](../../../../../research/mass-gap/ym4d-20261215/followup/retained154i.md) gives a lower on time information of the internal relative configurations alone. [DG154i](../../../../../research/mass-gap/ym4d-20261215/followup/conditional154i.md) identifies the angular law down to one step with relative records retained. [RH154i](../../../../../research/mass-gap/ym4d-20261215/followup/return154i.md) gives the short-time heat per box, including the additive constant, and a balanced lower. In its stated window these arrays see a vanishing fraction of the positive neutral heat through **all** waits. The signed pressure complement and both physical uppers remain open.
+
 **22 December 2026 UTC.** [Round 154i choice](../prior/round154i.md). Charge the exceptional lists in TR153i between arbitrary endpoint amplitudes. Test how many states an entire low-energy space generates under the loop multiplications of TB153i, retaining cross terms and the incoming energy. Neither of the raw upper bounds of round 145 has been obtained.
 
 **22 December 2026 UTC, round 153i.** [Statements, limits, checks and open decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources153i.md). Take the stationary Wilson transfer and $r=J/(\beta w^2)$. TU153i locates the spectral weight of a polar loop character at $l(l+2)r$ when $w^3\log(2w)=o(\beta)$, $r\to0$, $rw\to\infty$. TA153i excludes low projections for growing separated arrays. Under TB's stronger window, at least $(1-o(1))\binom Nk$ neutral levels lie in shrinking relative bands at $3kr$ through $k=N$. TH153i computes the log heat of the observations per box at arbitrary volume and gives an explicit failure of positive heat capture through all waits. TN153i detects the shorter signal from two nested loops, even partly from the scalar traces. TR153i bounds the incremental projection given internal relative data, with a higher norm charge. The measured energies diverge at inverse mesh $J$ in the stated windows. Both [145 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources145.md) upper bounds and all 13 named items remain open.
@@ -559,6 +561,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AM154i given TM138, TR153i and TA153i -> rare-return and matched-edge, mixed marked intervals between arbitrary endpoint amplitudes
+- argued: MC154i given AM154i and TB153i -> joint-heat and thermal-tails, neutral bands above an entire incoming space
+- argued: ST154i given TM138, FG78 and LM152i -> matched-edge and force-rate, cost of frozen rotations reading both adjacent planes
+- argued: OP154i given ST154i and LM152i -> matched-edge and force-rate, sharp variance under an initial norm constraint
+- argued: RI154i given FG78, ST154i and PF106 -> noisy-period and pressure-complement, time information in internal relative links
+- argued: DG154i given TR153i, TA153i, TM153i and LM152i -> matched-edge and rare-return, conditional motion down to one step
+- argued: RH154i given DG154i, TA153i, TU153i and TH153i -> subcubic-heat and pressure-complement, small-time trace and balanced lower
 
 - argued: TR153i given TA153i -> matched-edge and rare-return, incremental prediction with intermediate relative configurations held
 - argued: TN153i given TA153i, TB153i, TH153i and TU153i -> matched-edge and subcubic-heat, shared prefix and loss for scalar observations
@@ -1157,6 +1167,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for rare-return and joint-heat.** Test AM154i (1)–(6) at 435f467cf and MC154i (4)–(9) at c233fd428, in particular the inverse feature for general incoming states, the true divisor and simultaneous list failures at full occupancy.
+- 22 December 2026 UTC. **Independent check requested for matched-edge and force-rate.** Reconstruct ST154i (2)–(8) at 2cd70a817 with the conditional identity at active sites and both transverse planes. Check OP154i (2)–(5) at ee16a1854 for gradient defects, boundary terms and order of limits.
+- 22 December 2026 UTC. **Independent check requested for noisy-period, subcubic-heat and pressure-complement.** Check RI154i (1) at c9f4c08f4 for uniform exterior prediction. Test the product score and tightness in DG154i (4)–(8) at 6498a9bb5 and the Gaussian test, class projection, likelihood and all-wait comparison in RH154i (4)–(9) at 056d2506a.
 
 - 22 December 2026 UTC. **Independent check requested for matched-edge and rare-return.** [Round 153i §§1, 5](../../../../../research/mass-gap/ym4d-20261215/followup/sources153i.md). Test TP (7) at 64723fa22, TM (7)–(10) at 5478ad5ab, TU through 85b229a22 and TA through 6cbe0f3a7. Rebuild TR (1) at d26964908 under the actual conditional records including both time sides.
 - 22 December 2026 UTC. **Independent check requested for joint-heat, subcubic-heat and thermal-tails.** Check TB (6)–(13), TH (1)–(7) and TN (2)–(10) through b8098c4bf. Prioritize the triangular score, exceptional sets at full occupancy, additive trace error per box, vacuum subtraction and scalar projection. The finite controls at dfb0c202c test only specific identities.

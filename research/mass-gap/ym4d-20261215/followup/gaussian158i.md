@@ -16,7 +16,7 @@ where the twelve real components of $G$ are independent scalar infinite-lattice 
 $$
                            C'/K .                                  \tag{2}
 $$
-The constants are uniform in the background above. One can apply separate local gauge changes to realize the comparison in total variation. The larger lattice never enters the definition of the second experiment.
+The constants are uniform in the background above. Apply independent Haar vertex gauges to the two restrictions to obtain the same bound in total variation, since Haar averaging any event gives a gauge-invariant test. The auxiliary gauge used below for the proof can depend on the whole reference torus. The larger lattice never enters the definition of the second experiment.
 
 ## 2. Restore the longitudinal Gaussian directions
 

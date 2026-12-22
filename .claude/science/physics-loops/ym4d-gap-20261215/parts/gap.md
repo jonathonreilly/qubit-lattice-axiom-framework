@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SP170i given the sphere heat identity and the stated nonlocal comparison transfer -> force-rate, obstruction to improving the square root at positive noise from positivity and row symmetry alone
+
 - argued: IF170i given FR62 (1)–(2), its sphere expansion and SH170i for (2) -> force-rate, suppression on the actual geometric tilt uniformly in display noise
 
 - argued: GF170i by the explicit regulated scalar lattice calculation -> noisy-period, massless control for both neighboring comparisons and the unequal-arc score

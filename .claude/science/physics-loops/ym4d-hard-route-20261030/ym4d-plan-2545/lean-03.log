@@ -1,0 +1,69 @@
+'Circle.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle.limitingAllowance' does not depend on any axioms
+'Circle.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circle.lean:63:2: error: `grind` failed
+case grind.2
+s : Rat
+l : List Row
+hp : 0 < totalW l
+h : ∀ (t : Rat), valid t s l
+q : 2 * (totalR l / totalW l) * totalR l ≤ s - finish s l + totalR l / totalW l * (totalR l / totalW l) * totalW l
+p :
+  2 * (totalR l / totalW l) * totalR l * totalW l ≤
+    (s - finish s l + totalR l / totalW l * (totalR l / totalW l) * totalW l) * totalW l
+e : totalR l / totalW l * totalW l = totalR l
+h_1 : ¬totalR l ^ 2 ≤ (s - finish s l) * totalW l
+h_2 : ¬totalW l = 0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 < totalW l
+    [prop] ∀ (t : Rat), valid t s l
+    [prop] 2 * (totalR l * (totalW l)⁻¹) * totalR l ≤
+          s - finish s l + totalR l * (totalW l)⁻¹ * (totalR l * (totalW l)⁻¹) * totalW l
+    [prop] if totalW l = 0 then (totalW l)⁻¹ = 0 else totalW l * (totalW l)⁻¹ = 1
+    [prop] 2 * (totalR l * (totalW l)⁻¹) * totalR l * totalW l ≤
+          (s - finish s l + totalR l * (totalW l)⁻¹ * (totalR l * (totalW l)⁻¹) * totalW l) * totalW l
+    [prop] totalR l * (totalW l)⁻¹ * totalW l = totalR l
+    [prop] ¬totalR l ^ 2 ≤ (s - finish s l) * totalW l
+    [prop] ¬totalW l = 0
+  [eqc] True propositions
+    [prop] totalW l * (totalW l)⁻¹ = 1
+    [prop] 2 * (totalR l * (totalW l)⁻¹) * totalR l ≤
+          s - finish s l + totalR l * (totalW l)⁻¹ * (totalR l * (totalW l)⁻¹) * totalW l
+    [prop] 2 * (totalR l * (totalW l)⁻¹) * totalR l * totalW l ≤
+          (s - finish s l + totalR l * (totalW l)⁻¹ * (totalR l * (totalW l)⁻¹) * totalW l) * totalW l
+    [prop] 0 < totalW l
+    [prop] if totalW l = 0 then (totalW l)⁻¹ = 0 else totalW l * (totalW l)⁻¹ = 1
+    [prop] ∀ (t : Rat), valid t s l
+  [eqc] False propositions
+    [prop] totalW l = 0
+    [prop] totalR l ^ 2 ≤ (s - finish s l) * totalW l
+  [eqc] Equivalence classes
+    [eqc] {totalR l, totalR l * (totalW l)⁻¹ * totalW l}
+    [eqc] {1, totalW l * (totalW l)⁻¹}
+  [cases] Case analyses
+    [cases] [2/2]: if totalW l = 0 then (totalW l)⁻¹ = 0 else totalW l * (totalW l)⁻¹ = 1
+      [cases] source: Initial goal
+  [ematch] E-matching patterns
+    [thm] h: [valid #0 `[s] `[l]]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] s := 0
+    [assign] totalR l := 11
+    [assign] totalW l := 1
+    [assign] finish s l := -1
+    [assign] 「totalR l ^ 2」 := 2
+    [assign] 「totalW l ^ 2」 := 32
+    [assign] 「(totalW l)⁻¹ ^ 2」 := 20
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] totalW l * (totalW l)⁻¹ + -1 = 0
+[grind] Issues
+  [issue] failed to canonicalize instance
+        Classical.propDecidable (totalW l = 0)
+      synthesized instance is not definitionally equal
+        instDecidableEqRat (totalW l) 0
+'Circle.aggregate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

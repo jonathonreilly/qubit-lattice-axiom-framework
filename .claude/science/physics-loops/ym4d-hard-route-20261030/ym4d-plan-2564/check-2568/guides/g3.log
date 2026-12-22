@@ -1,0 +1,12 @@
+beta 2 basis 7  s=0.68461  worst ratio K=3.1706  mean cos on bonds 0..3 in the worst field: 0.581 -0.421 0.409 0.674  its 14 matvec 1738  0s
+beta 2 basis 9  s=0.68508  worst ratio K=3.1754  mean cos on bonds 0..3 in the worst field: 0.581 -0.422 0.410 0.674  its 19 matvec 2404  1s
+beta 4 basis 7  s=0.54917  worst ratio K=2.2181  mean cos on bonds 0..3 in the worst field: 0.817 -0.479 0.506 0.853  its 60 matvec 7521  2s
+beta 4 basis 9  s=0.56155  worst ratio K=2.2807  mean cos on bonds 0..3 in the worst field: 0.817 -0.491 0.513 0.854  its 54 matvec 7019  2s
+beta 4 basis 11  s=0.56250  worst ratio K=2.2857  mean cos on bonds 0..3 in the worst field: 0.817 -0.492 0.513 0.854  its 69 matvec 8981  4s
+beta 8 basis 7  s=0.48396  worst ratio K=1.9378  mean cos on bonds 0..3 in the worst field: 0.918 -0.895 0.920 0.934  its 60 matvec 6794  2s
+beta 8 basis 9  s=0.52856  worst ratio K=2.1212  mean cos on bonds 0..3 in the worst field: 0.917 -0.882 0.900 0.934  its 60 matvec 7443  2s
+beta 8 basis 12  s=0.54227  worst ratio K=2.1847  mean cos on bonds 0..3 in the worst field: 0.923 -0.025 0.048 0.927  its 11 matvec 1402  1s
+beta 8 basis 14  s=0.54347  worst ratio K=2.1904  mean cos on bonds 0..3 in the worst field: 0.917 -0.879 0.893 0.934  its 250 matvec 31863  29s
+beta 16 basis 12  s=0.54026  worst ratio K=2.1752  mean cos on bonds 0..3 in the worst field: 0.961 -0.659 0.668 0.967  its 11 matvec 1334  1s
+beta 16 basis 14  s=0.54410  worst ratio K=2.1935  mean cos on bonds 0..3 in the worst field: 0.961 -0.690 0.698 0.967  its 9 matvec 1127  1s
+beta 16 basis 16  s=0.54604  worst ratio K=2.2028  mean cos on bonds 0..3 in the worst field: 0.960 -0.953 0.960 0.968  its 11 matvec 1370  3s

@@ -1,0 +1,9 @@
+Written before the runs.  A guide is never a proof step.
+G1 (24)/(25) and the splitting identity on random and adversarial nearest-neighbour forms.
+   FAIL if ratio-1 exceeds (pi^2/(2E^2)) sum h_i by more than 1e-9 relative, or if (25) fails for a K just below the ratio.
+   Power: the largest quotient (ratio-1)/bound must be reported; a small one means a weak test.
+G2 (7) on compact U(1) chains (same structure: H, bounded N, no curvature term): the norm of H^k on the spectral space L<=1.
+   FAIL if ||H^k 1_{L<=1}||^{1/k} / (k + k^2/(beta log^2(2+k/beta))) grows without bound along k at fixed beta, or along beta.
+G3 (comparator for the unchecked section): U(1) chain with exterior rows integrated, worst ratio over ALL vector loads,
+   small geometry with cells (1,2,1).  Prediction made first from the Gaussian form at one inverted bond.
+   FAIL of the prediction if the computed ratio does not approach it as beta grows.

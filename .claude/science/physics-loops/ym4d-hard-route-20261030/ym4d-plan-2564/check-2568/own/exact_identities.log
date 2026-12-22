@@ -1,0 +1,14 @@
+PASS [X1,X2] = -2 X3 on one link
+PASS Bochner block formula for beta*L (orders 0..3) [0, 0, 0, 0]
+PASS control: flipped first-order sign is detected
+PASS L_pt = -A for neighbours, 0 for rows two apart
+PASS A^tA + cc^t = |Y|^2|U|^2 1
+PASS X_{Y,1} A_{1b} = -c_b
+PASS identity (3) [0, 0, 0, 0]
+PASS identity (4), multiplied by beta [0, 0, 0, 0]
+PASS identity behind (20) [0, 0, 0, 0]
+PASS sum_a (X_a a0)^2 = |Y|^2|U|^2 - a0^2 and sum_a X_a^2 a0 = -3 a0
+PASS score identity [0, 0, 0, 0]
+PASS |X* q|^2 = |X q|^2 + (X^2 V) q^2 [0, 0, 0, 0]
+PASS commutator (8): [H,D_i] = sum_l( -D_iD_lV D_l + D_lV [D_l,D_i] )
+all passed: True  tests 13  seconds 3.4

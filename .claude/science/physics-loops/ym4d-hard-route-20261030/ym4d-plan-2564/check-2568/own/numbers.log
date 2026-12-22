@@ -1,0 +1,17 @@
+m  T_m  K_loose  K_sharp  cost/T_m at K=1 (loose, sharp)
+3 3.4142 0.2828 0.2937   2.0503 2.0000
+4 5.2361 0.6472 0.6512   1.3369 1.3041
+5 7.4641 1.0928 1.1456   0.9378 0.9148
+6 10.0978 1.6196 1.7761   0.6932 0.6762
+7 13.1371 2.2274 2.5424   0.5328 0.5198
+8 16.5817 2.9163 3.4442   0.4222 0.4118
+9 20.4317 3.6863 4.4814   0.3426 0.3342
+10 24.6871 4.5374 5.6539   0.2835 0.2766
+Haar average of b b^t: [['1/2', '0', '0'], ['0', '1/2', '0'], ['0', '0', '1/2']]
+two rows: ratio 2  charge 1  E^2 2  H_* at K=3: 4*2/pi^2 = 0.8106 < h = 1
+b=1 ratio 5 = 4^b+1: True   largest entry 5
+b=2 ratio 17 = 4^b+1: True   largest entry 5
+b=3 ratio 65 = 4^b+1: True   largest entry 5
+b=4 ratio 257 = 4^b+1: True   largest entry 5
+b=5 ratio 1025 = 4^b+1: True   largest entry 5
+b=6 ratio 4097 = 4^b+1: True   largest entry 5

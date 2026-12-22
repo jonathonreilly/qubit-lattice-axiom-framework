@@ -5,6 +5,8 @@ lease_until: 2026-12-22T15:44:37Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 161i handoff.** [Results, checks, failures and next proof](../../../../../research/mass-gap/ym4d-20261215/followup/sources161i.md). SX gives the uniform return bound $\min(1,p\exp(C_\epsilon\beta^\epsilon(m^3\beta^{-1/3}+m^2\beta^{1/3}+\beta)))$ at a possible growing crossing. UP and CL give $p+o(1)$ for events on any fixed list of small cubes or the specified growing separated lists, even at exceptional pins. SR covers all events for $m\le\beta^{1/3-\eta}$ where the actual full local spectrum has zero edge on its inputs. At the crossing, test the whole-surface conditional entropy in MA60 (5a) under the same tilt. A many-bit parity chain passes the local tests and fails CR60 (2) outside the Wilson specification. Neither a fixed number of probes nor the remaining pointwise price excludes a collective label with $p=e^{-m}$. The physical signed upper bounds, the nontrivial matched construction with unique vacuum and gap and all 13 named obligations remain open.
+
 **22 December 2026 UTC, round 161i.** [Selection and searches](../prior/round161i.md). Test a sharp exchange using the actual off-diagonal entries of the linear boundary energy. Separately test whether the cubic change can be confined to a sparse observation for all probabilities. Keep the rare labels that the previous pointwise estimate leaves possible.
 
 **22 December 2026 UTC, round 160i handoff.** [Results, failures and next proof](../../../../../research/mass-gap/ym4d-20261215/followup/sources160i.md). [XC](../../../../../research/mass-gap/ym4d-20261215/followup/cut160i.md) gives a saving over surface order for arbitrary pins and events at every growing MA57 last crossing. The conditional return is at most $p\exp(C_A m^3\beta^{-1/50}\log(2\beta))$ at all positive artificial lags. The redraw control passes that allowance at $p=e^{-m}$. Test MA60's joint likelihood tilt on the remaining interval, retaining the information shared across wall tiles. [SQ](../../../../../research/mass-gap/ym4d-20261215/followup/pressure160i.md) and [LS](../../../../../research/mass-gap/ym4d-20261215/followup/signal160i.md) reach the power $2+\epsilon$ for the pressure and the smooth local plaquette sector. The signed changes from those short times to physical logarithmic periods, the shape inequality on the same family and a nontrivial total match remain necessary work on this route. All 13 obligations remain open.
@@ -591,6 +593,13 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HW161i given PA160i, MT160i, MG160i, EP155i and RC118 -> rare-return, weighted curl boundary matrix and sharp cut
+- argued: SX161i given HW161i, AR160i, MG160i, MT160i, SQ160i and the geometry of XC160i -> rare-return, arbitrary-pin log cross ratio
+- argued: SP161i given SC160i, SQ160i, CV159i and GF158i -> rare-return, relative comparison on sparse observations
+- argued: SR161i given SP161i, AR160i, RP159i, CA159i, LS160i and RS159i on the stated laws -> rare-return, full short-window likelihood and square-summable spectrum
+- argued: UP161i given AR160i, SP161i and SR161i -> rare-return, small inner cubes under arbitrary distant pins
+- argued: CL161i given UP161i and SR161i with LS160i for the crossing application -> rare-return, arbitrary finite lists
 
 - argued: SC160i given the periodic chart, differential and Gaussian bounds of CT158i, FI159i and BP159i -> joint-heat, transported fluctuation integral
 - argued: SQ160i given SC160i, BG158i, PG159i and the determinant, reflection and extrapolation inputs there -> joint-heat, pressure accuracy and two subtractions on short scales
@@ -1271,6 +1280,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 161i.** At 5719c114b check HW (1)–(3), including the image parity at ridges, the aligned slice and the coefficient of the quadratic energy. At d8f353561 check SX (2)–(7), especially the joint exceptional minima, dependence of the caps on the old samples and the induction at intermediate widths.
+- At c34ba6588 check SP (2) through the enlarged interpolation arc, the rank-restricted perturbation in (3)–(5) and both compressed linear comparisons. At 9bf6fff4d check SR (3)–(5) on arbitrary small events, the extreme square tail, the upper square sum and the exhaustion in §8.
+- At ad7571f9b check the constant potential shift of UP §2, the asymmetric powers, the truncations and the inward radius budget. At 927a1bf77 check the product operator, density changes at splits and the number of lost scales in CL. Challenge the distinction from the parity control in [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources161i.md). All requests concern working arguments, including the named earlier inputs.
 
 - 22 December 2026 UTC. **Independent checks requested for round 160i.** Check SC at 55093530e on the direction of change, moment estimates, sixth-degree brackets and the whole auxiliary arc. Check SQ at 34fa115a4 on second derivatives and the fixed replication through all stages. Check LS at 8d698033d on the trace norm after box projection, reflected plaquettes and both tilt signs. See finite controls 13585cc96.
 - For PA at 32f41a48b attack the relative projection, alignment, determinant and the two bounds in (7). For AR at e6f680d00 check the pure fractions and the middle density. For MG at d06e6de70 check boundary normalization, the selected cover and dissemination on the dyadic reference. For MT at 742a29168 check the relative skin estimate and simultaneous exceptional counts. For XC at 99b0204b5 check that the old walls are averaged with the correct measure and that only the counted variables are reset. See c43619bbc for finite tests. No independent analytic verification yet.

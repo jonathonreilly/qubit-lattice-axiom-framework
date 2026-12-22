@@ -42,3 +42,7 @@ NC152i (10) locates many levels only below $bk/J$ for $k>J$. Direct subtraction 
 ## Test on the exact pins
 
 Search for the lower endpoint cost on the branch and main. [FL64 (3)](../../../../../research/mass-gap/ym4d-20261215/followup/flow64.md) identifies the score. [RT70 §2](../../../../../research/mass-gap/ym4d-20261215/followup/rate70.md) and [the round 71 summary](../../../../../research/mass-gap/ym4d-20261215/followup/sources71.md) point to earlier lower envelopes. Test the ED signed signal directly between the pins and use [PA66 §1](../../../../../research/mass-gap/ym4d-20261215/followup/pair66.md) on the entire interval up to a chosen intermediate row. Retain the Jacobian of the shared substitution. A bound on the noise-time average from the heat alone would not imply the exact endpoint estimate.
+
+## Check the remaining exterior term
+
+[LR152i §3](../../../../../research/mass-gap/ym4d-20261215/followup/response152i.md) leaves the Haar average of the quadratic observable, a function of the connectors. With outer runs in numerical order there are distinct connectors with a common last long direction-2 line. Instead test order $1,3,2$, which labels a long final segment by both free spatial coordinates. Integrate just one private segment in each off-diagonal pair. Recheck the original positive estimate and retain the distinction between order choices.

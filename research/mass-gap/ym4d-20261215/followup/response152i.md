@@ -45,7 +45,7 @@ $$
                    \|\Pi_\rho f_c\|_2^2
                        \le(9/10+o(1))\|f_c\|_2^2 .                 \tag{3}
 $$
-Thus a fixed fraction of even the **normalized** centered reading misses every bounded lattice-energy interval. A possible slow part lies in the remaining exterior averages. This does not say that the entire normalized reading is lost.
+Thus a fixed fraction of even the **normalized** centered reading misses every bounded lattice-energy interval. The variance is positive at each finite cutoff. Start at identity and move one far direction-1 link in the first $w_2$ strip. All affected samples contribute in the same direction, with no connector involved, and both functions have nonzero derivative in $|Q|^2$ at zero. The stationary row has full support. A possible slow part lies in the remaining exterior averages. This does not say that the entire normalized reading is lost.
 
 Here are the moment details. At fixed exterior under $H$, write $A_i,B_j$ for the two families of independent uniform unit quaternions, and $Z=|Q|^2$. Then $Q=\sum_{ij}T_{ij}(A_i,B_j)$ for real bilinear maps into three dimensions. Distinct pairs are orthogonal in mean, since averaging either unpaired variable gives zero. Each coefficient has norm at most $C\sqrt\beta$ times the absolute sample mass of the corresponding start. Hence
 $$

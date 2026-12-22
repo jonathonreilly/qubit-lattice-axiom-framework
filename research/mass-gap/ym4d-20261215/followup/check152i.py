@@ -337,12 +337,72 @@ def band():
     print("HB three kernel comparisons, weighted moment max error", max(errors))
 
 
+def last():
+    # Track the actual direction-2 links of each dyadic connector.
+    def outer(z, j, order):
+        prev = [0, 0, 0]
+        lines = set()
+        for k in range(j.bit_length()):
+            point = [a*(2**k)//j for a in z]
+            for axis in order:
+                if axis == 1:
+                    lines.update((prev[0], u, prev[2]) for u in range(prev[1], point[1]))
+                prev[axis] = point[axis]
+        return lines
+
+    pairs = 0
+    for j in (16, 32):
+        runs = {}
+        groups = {}
+        for z in itertools.product(range(2*j, 17*j//8), repeat=3):
+            x, y, h = z
+            for shift in (0, j):
+                links = outer(z, j, (0, 2, 1))
+                links.update((x, u, h) for u in range(y, y+shift))
+                key = (x, y+shift, h)
+                runs[key] = links
+                for a, b in itertools.product(range(j, 9*j//8), repeat=2):
+                    groups.setdefault((x+a, y+shift, h+b), []).append(key)
+        for paths in groups.values():
+            for key, other in itertools.permutations(paths, 2):
+                x, y, h = key
+                private = {(x, u, h) for u in range(3*j//2, 2*j)}
+                assert private <= runs[key]-runs[other]
+                pairs += 1
+        for key, other in itertools.permutations(runs, 2):
+            x, y, h = key
+            end = other[1]
+            if 0 < y-end < j//8:
+                assert all((x, u, h) in runs[key]-runs[other] for u in range(end, y))
+        z = (2*j, 2*j, 2*j)
+        zp = (2*j, 2*j, 2*j+1)
+        assert outer(z, j, (0, 1, 2)) == outer(zp, j, (0, 1, 2))
+
+    # A two-by-two array with a shared quaternion in each row and column.
+    # The eight signed units integrate its bilinear covariance exactly.
+    units = np.vstack((np.eye(4), -np.eye(4)))
+    product = np.array([[mul(a, b)[1:] for a in units] for b in units])
+    idx = np.array(list(itertools.product(range(8), repeat=4)))
+    m = np.random.default_rng(1523).normal(size=(2, 2, 3, 3))
+    values = np.zeros((len(idx), 3))
+    reused = values.copy()
+    predicted = np.zeros((3, 3))
+    for i, j in itertools.product(range(2), repeat=2):
+        values += product[idx[:, i], idx[:, 2+j]] @ m[i, j].T
+        reused += product[idx[:, 0], idx[:, 2+j]] @ m[i, j].T
+        predicted += m[i, j] @ m[i, j].T/4
+    error = np.max(abs(values.T @ values/len(idx)-predicted))
+    wrong = np.max(abs(reused.T @ reused/len(idx)-predicted))
+    assert error < 1.e-12 and wrong > .1
+    print("LA private ordered pairs", pairs, "covariance error", error, "reused", wrong)
+
+
 if __name__ == "__main__":
     assert __debug__ and os.getpriority(os.PRIO_PROCESS, 0) >= 10
     for key in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
                 "OMP_NUM_THREADS"):
         assert os.environ[key] == "1"
-    for check in (feature, geometry, circle, tensor, quaternion, jacobian, pins, band):
+    for check in (feature, geometry, circle, tensor, quaternion, jacobian, pins, band, last):
         check()
         peak()
     print("OK, nice", os.getpriority(os.PRIO_PROCESS, 0), "peak bytes", peak(), "NumPy", np.__version__)

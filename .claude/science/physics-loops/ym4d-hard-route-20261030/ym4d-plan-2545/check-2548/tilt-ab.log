@@ -1,0 +1,21 @@
+(a) F(m) = log(2 I1(m)/m); Hadamard product over zeros of J1; concavity in m^2
+   m=  0.3  F=0.0112289850  product(4000 zeros)+tail=0.0112289854  diff=-4.27e-10
+   m=  1.0  F=0.1224991931  product(4000 zeros)+tail=0.1224991978  diff=-4.75e-09
+   m=  3.0  F=0.9691033266  product(4000 zeros)+tail=0.9691033694  diff=-4.27e-08
+   m= 10.0  F=6.2807659217  product(4000 zeros)+tail=6.2807663968  diff=-4.75e-07
+   m= 30.0  F=24.6596978882  product(4000 zeros)+tail=24.6597021836  diff=-4.30e-06
+   dF/d(m^2) on [1e-6,4000]: max forward difference = -9.416e-09 (must be <= 0); value at 0+ = 0.125000 (exact 1/8)
+   F'(m) = I2/I1 in [0.000250, 0.976378] (must lie in [0,1))
+(b) defect J against beta*min(2,2/H)
+   ball     : min J = +1.17e-09 (must be >= 0 up to rounding), max J/bound = 0.911369 at beta=33.434, H=3.443, u=0.558
+   sphere   : min J = +9.88e-10 (must be >= 0 up to rounding), max J/bound = 0.968310 at beta=101.240, H=1.861, u=0.483
+   antipodal: min J = +4.63e-09 (must be >= 0 up to rounding), max J/bound = 0.976964 at beta=199.983, H=0.000, u=0.500
+   perp     : min J = +1.52e-08 (must be >= 0 up to rounding), max J/bound = 0.976858 at beta=198.905, H=0.000, u=0.500
+   adversarial, beta=    0.1: sup J/bound found = 0.099259
+   adversarial, beta=    1.0: sup J/bound found = 0.647845
+   adversarial, beta=    5.0: sup J/bound found = 0.921476
+   adversarial, beta=   20.0: sup J/bound found = 0.980067
+   adversarial, beta=  100.0: sup J/bound found = 0.995998
+   adversarial, beta= 1000.0: sup J/bound found = 0.999599
+   overall largest J/bound = 0.999599 (the claim is <= 1)
+nice /usr/local/bin/python3 tilt.py a b  22.72s user 0.13s system 99% cpu 22.880 total

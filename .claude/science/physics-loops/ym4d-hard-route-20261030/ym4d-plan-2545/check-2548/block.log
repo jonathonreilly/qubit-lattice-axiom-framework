@@ -1,0 +1,83 @@
+(V3) block version, two links, correlated tilts; plain metric; claim C_zonal <= B6 <= B3
+   beta= 1.0 H=0.0 same-sign wells: C_zonal=    0.94803  B6=      160.6  B3=      12933  log(C_zonal)/beta=-0.053  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=0.0 opposite wells : C_zonal=    0.94803  B6=      160.6  B3=      12933  log(C_zonal)/beta=-0.053  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=0.0 four wells     : C_zonal=    0.55655  B6=      139.3  B3=      12933  log(C_zonal)/beta=-0.586  lowest ev=+2.2e-13  ok
+   beta= 1.0 H=0.0 skew three     : C_zonal=    0.57568  B6=     91.035  B3=      12933  log(C_zonal)/beta=-0.552  lowest ev=+2.2e-13  ok
+   beta= 1.0 H=1.0 same-sign wells: C_zonal=    0.85537  B6=     154.15  B3=      12933  log(C_zonal)/beta=-0.156  lowest ev=+2.2e-13  ok
+   beta= 1.0 H=1.0 opposite wells : C_zonal=    0.85621  B6=     152.25  B3=      12933  log(C_zonal)/beta=-0.155  lowest ev=+2.1e-13  ok
+   beta= 1.0 H=1.0 four wells     : C_zonal=    0.52709  B6=        135  B3=      12933  log(C_zonal)/beta=-0.640  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=1.0 skew three     : C_zonal=    0.53794  B6=     89.211  B3=      12933  log(C_zonal)/beta=-0.620  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=2.5 same-sign wells: C_zonal=    0.55638  B6=     127.91  B3=     1173.2  log(C_zonal)/beta=-0.586  lowest ev=+2.1e-13  ok
+   beta= 1.0 H=2.5 opposite wells : C_zonal=    0.55817  B6=     125.86  B3=     1173.2  log(C_zonal)/beta=-0.583  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=2.5 four wells     : C_zonal=    0.40861  B6=     117.01  B3=     1173.2  log(C_zonal)/beta=-0.895  lowest ev=+2.2e-13  ok
+   beta= 1.0 H=2.5 skew three     : C_zonal=     0.3973  B6=      80.98  B3=     1173.2  log(C_zonal)/beta=-0.923  lowest ev=+2.2e-13  ok
+   beta= 1.0 H=4.0 same-sign wells: C_zonal=    0.32855  B6=     108.74  B3=     643.88  log(C_zonal)/beta=-1.113  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=4.0 opposite wells : C_zonal=    0.32839  B6=     107.71  B3=     643.88  log(C_zonal)/beta=-1.114  lowest ev=+2.3e-13  ok
+   beta= 1.0 H=4.0 four wells     : C_zonal=     0.2784  B6=     103.44  B3=     643.88  log(C_zonal)/beta=-1.279  lowest ev=+2.1e-13  ok
+   beta= 1.0 H=4.0 skew three     : C_zonal=      0.262  B6=     74.446  B3=     643.88  log(C_zonal)/beta=-1.339  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=0.0 same-sign wells: C_zonal=     6.0028  B6=     3483.2  B3= 2.1183e+06  log(C_zonal)/beta=+0.896  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=0.0 opposite wells : C_zonal=     6.0028  B6=     3483.2  B3= 2.1183e+06  log(C_zonal)/beta=+0.896  lowest ev=+2.1e-13  ok
+   beta= 2.0 H=0.0 four wells     : C_zonal=     1.4324  B6=     2229.4  B3= 2.1183e+06  log(C_zonal)/beta=+0.180  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=0.0 skew three     : C_zonal=     1.4993  B6=     841.55  B3= 2.1183e+06  log(C_zonal)/beta=+0.203  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=1.0 same-sign wells: C_zonal=     3.5765  B6=     2408.5  B3= 2.1183e+06  log(C_zonal)/beta=+0.637  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=1.0 opposite wells : C_zonal=     3.3474  B6=     2186.3  B3= 2.1183e+06  log(C_zonal)/beta=+0.604  lowest ev=+2.1e-13  ok
+   beta= 2.0 H=1.0 four wells     : C_zonal=     1.1084  B6=     1622.1  B3= 2.1183e+06  log(C_zonal)/beta=+0.051  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=1.0 skew three     : C_zonal=     1.1513  B6=     691.68  B3= 2.1183e+06  log(C_zonal)/beta=+0.070  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=2.5 same-sign wells: C_zonal=    0.67538  B6=     711.33  B3=      17433  log(C_zonal)/beta=-0.196  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=2.5 opposite wells : C_zonal=    0.67221  B6=     668.68  B3=      17433  log(C_zonal)/beta=-0.199  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=2.5 four wells     : C_zonal=    0.44509  B6=     593.75  B3=      17433  log(C_zonal)/beta=-0.405  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=2.5 skew three     : C_zonal=     0.4451  B6=     359.69  B3=      17433  log(C_zonal)/beta=-0.405  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=4.0 same-sign wells: C_zonal=    0.20263  B6=      431.8  B3=     5250.7  log(C_zonal)/beta=-0.798  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=4.0 opposite wells : C_zonal=    0.20281  B6=     424.51  B3=     5250.7  log(C_zonal)/beta=-0.798  lowest ev=+2.3e-13  ok
+   beta= 2.0 H=4.0 four wells     : C_zonal=    0.17472  B6=     403.09  B3=     5250.7  log(C_zonal)/beta=-0.872  lowest ev=+2.2e-13  ok
+   beta= 2.0 H=4.0 skew three     : C_zonal=     0.1675  B6=     277.18  B3=     5250.7  log(C_zonal)/beta=-0.893  lowest ev=+2.3e-13  ok
+   beta= 3.0 H=0.0 same-sign wells: C_zonal=     67.753  B6=      92901  B3= 2.4416e+08  log(C_zonal)/beta=+1.405  lowest ev=+2.1e-13  ok
+   beta= 3.0 H=0.0 opposite wells : C_zonal=     67.753  B6=      92901  B3= 2.4416e+08  log(C_zonal)/beta=+1.405  lowest ev=+2.2e-13  ok
+   beta= 3.0 H=0.0 four wells     : C_zonal=     4.4322  B6=      49759  B3= 2.4416e+08  log(C_zonal)/beta=+0.496  lowest ev=+2.4e-13  ok
+   beta= 3.0 H=0.0 skew three     : C_zonal=      4.106  B6=     7362.8  B3= 2.4416e+08  log(C_zonal)/beta=+0.471  lowest ev=+2.2e-13  ok
+   beta= 3.0 H=1.0 same-sign wells: C_zonal=     20.166  B6=      34537  B3= 2.4416e+08  log(C_zonal)/beta=+1.001  lowest ev=+2.1e-13  ok
+   beta= 3.0 H=1.0 opposite wells : C_zonal=     14.706  B6=      26308  B3= 2.4416e+08  log(C_zonal)/beta=+0.896  lowest ev=+2.1e-13  ok
+   beta= 3.0 H=1.0 four wells     : C_zonal=      2.503  B6=      19461  B3= 2.4416e+08  log(C_zonal)/beta=+0.306  lowest ev=+2.3e-13  ok
+   beta= 3.0 H=1.0 skew three     : C_zonal=     2.2553  B6=     4105.5  B3= 2.4416e+08  log(C_zonal)/beta=+0.271  lowest ev=+2.1e-13  ok
+   beta= 3.0 H=2.5 same-sign wells: C_zonal=     0.6554  B6=     1959.9  B3= 1.8229e+05  log(C_zonal)/beta=-0.141  lowest ev=+2.1e-13  ok
+   beta= 3.0 H=2.5 opposite wells : C_zonal=    0.64308  B6=     1781.1  B3= 1.8229e+05  log(C_zonal)/beta=-0.147  lowest ev=+2.3e-13  ok
+   beta= 3.0 H=2.5 four wells     : C_zonal=    0.41821  B6=     1565.9  B3= 1.8229e+05  log(C_zonal)/beta=-0.291  lowest ev=+2.2e-13  ok
+   beta= 3.0 H=2.5 skew three     : C_zonal=    0.42666  B6=     885.12  B3= 1.8229e+05  log(C_zonal)/beta=-0.284  lowest ev=+2.0e-13  ok
+   beta= 3.0 H=4.0 same-sign wells: C_zonal=    0.13041  B6=        973  B3=      30132  log(C_zonal)/beta=-0.679  lowest ev=+2.0e-13  ok
+   beta= 3.0 H=4.0 opposite wells : C_zonal=    0.13059  B6=     954.88  B3=      30132  log(C_zonal)/beta=-0.679  lowest ev=+2.4e-13  ok
+   beta= 3.0 H=4.0 four wells     : C_zonal=    0.11126  B6=     904.41  B3=      30132  log(C_zonal)/beta=-0.732  lowest ev=+2.4e-13  ok
+   beta= 3.0 H=4.0 skew three     : C_zonal=    0.10673  B6=     615.91  B3=      30132  log(C_zonal)/beta=-0.746  lowest ev=+2.3e-13  ok
+   beta= 4.0 H=0.0 same-sign wells: C_zonal=     1173.5  B6= 2.9628e+06  B3= 2.3153e+10  log(C_zonal)/beta=+1.767  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=0.0 opposite wells : C_zonal=     1173.5  B6= 2.9628e+06  B3= 2.3153e+10  log(C_zonal)/beta=+1.767  lowest ev=+2.3e-13  ok
+   beta= 4.0 H=0.0 four wells     : C_zonal=     16.202  B6= 1.5033e+06  B3= 2.3153e+10  log(C_zonal)/beta=+0.696  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=0.0 skew three     : C_zonal=     10.653  B6=      69043  B3= 2.3153e+10  log(C_zonal)/beta=+0.591  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=1.0 same-sign wells: C_zonal=     150.34  B6= 5.0644e+05  B3= 2.3153e+10  log(C_zonal)/beta=+1.253  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=1.0 opposite wells : C_zonal=      73.08  B6= 2.9346e+05  B3= 2.3153e+10  log(C_zonal)/beta=+1.073  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=1.0 four wells     : C_zonal=     6.2069  B6= 2.6357e+05  B3= 2.3153e+10  log(C_zonal)/beta=+0.456  lowest ev=+2.1e-13  ok
+   beta= 4.0 H=1.0 skew three     : C_zonal=     4.0201  B6=      21877  B3= 2.3153e+10  log(C_zonal)/beta=+0.348  lowest ev=+2.2e-13  ok
+   beta= 4.0 H=2.5 same-sign wells: C_zonal=    0.58871  B6=     3891.8  B3= 1.5682e+06  log(C_zonal)/beta=-0.132  lowest ev=+2.4e-13  ok
+   beta= 4.0 H=2.5 opposite wells : C_zonal=    0.57273  B6=     3465.8  B3= 1.5682e+06  log(C_zonal)/beta=-0.139  lowest ev=+2.2e-13  ok
+   beta= 4.0 H=2.5 four wells     : C_zonal=    0.37292  B6=     3041.7  B3= 1.5682e+06  log(C_zonal)/beta=-0.247  lowest ev=+2.3e-13  ok
+   beta= 4.0 H=2.5 skew three     : C_zonal=     0.3842  B6=     1655.6  B3= 1.5682e+06  log(C_zonal)/beta=-0.239  lowest ev=+1.8e-13  ok
+   beta= 4.0 H=4.0 same-sign wells: C_zonal=   0.094383  B6=     1732.2  B3= 1.4226e+05  log(C_zonal)/beta=-0.590  lowest ev=+2.0e-13  ok
+   beta= 4.0 H=4.0 opposite wells : C_zonal=   0.094545  B6=     1698.8  B3= 1.4226e+05  log(C_zonal)/beta=-0.590  lowest ev=+2.5e-13  ok
+   beta= 4.0 H=4.0 four wells     : C_zonal=   0.079044  B6=     1607.4  B3= 1.4226e+05  log(C_zonal)/beta=-0.634  lowest ev=+2.3e-13  ok
+   beta= 4.0 H=4.0 skew three     : C_zonal=   0.075331  B6=     1090.6  B3= 1.4226e+05  log(C_zonal)/beta=-0.646  lowest ev=+1.8e-13  ok
+   beta= 5.0 H=0.0 same-sign wells: C_zonal=      26313  B6= 1.0576e+08  B3= 1.9537e+12  log(C_zonal)/beta=+2.036  lowest ev=+2.3e-13  ok
+   beta= 5.0 H=0.0 opposite wells : C_zonal=      26313  B6= 1.0576e+08  B3= 1.9537e+12  log(C_zonal)/beta=+2.036  lowest ev=+2.1e-13  ok
+   beta= 5.0 H=0.0 four wells     : C_zonal=      67.91  B6= 5.3025e+07  B3= 1.9537e+12  log(C_zonal)/beta=+0.844  lowest ev=+1.9e-13  ok
+   beta= 5.0 H=0.0 skew three     : C_zonal=     26.433  B6= 6.9129e+05  B3= 1.9537e+12  log(C_zonal)/beta=+0.655  lowest ev=+2.1e-13  ok
+   beta= 5.0 H=1.0 same-sign wells: C_zonal=     1369.1  B6= 7.6875e+06  B3= 1.9537e+12  log(C_zonal)/beta=+1.444  lowest ev=+2.4e-13  ok
+   beta= 5.0 H=1.0 opposite wells : C_zonal=     400.22  B6=  3.094e+06  B3= 1.9537e+12  log(C_zonal)/beta=+1.198  lowest ev=+2.1e-13  ok
+   beta= 5.0 H=1.0 four wells     : C_zonal=     16.848  B6= 3.8907e+06  B3= 1.9537e+12  log(C_zonal)/beta=+0.565  lowest ev=+2.1e-13  ok
+   beta= 5.0 H=1.0 skew three     : C_zonal=     6.9095  B6= 1.0991e+05  B3= 1.9537e+12  log(C_zonal)/beta=+0.387  lowest ev=+2.3e-13  ok
+   beta= 5.0 H=2.5 same-sign wells: C_zonal=    0.51546  B6=     6474.9  B3= 1.2004e+07  log(C_zonal)/beta=-0.133  lowest ev=+2.0e-13  ok
+   beta= 5.0 H=2.5 opposite wells : C_zonal=    0.49917  B6=     5698.3  B3= 1.2004e+07  log(C_zonal)/beta=-0.139  lowest ev=+2.2e-13  ok
+   beta= 5.0 H=2.5 four wells     : C_zonal=    0.32636  B6=     5000.3  B3= 1.2004e+07  log(C_zonal)/beta=-0.224  lowest ev=+2.2e-13  ok
+   beta= 5.0 H=2.5 skew three     : C_zonal=    0.33768  B6=     2663.7  B3= 1.2004e+07  log(C_zonal)/beta=-0.217  lowest ev=+2.2e-13  ok
+   beta= 5.0 H=4.0 same-sign wells: C_zonal=   0.073969  B6=     2709.8  B3= 5.9763e+05  log(C_zonal)/beta=-0.521  lowest ev=+1.8e-13  ok
+   beta= 5.0 H=4.0 opposite wells : C_zonal=    0.07411  B6=     2656.6  B3= 5.9763e+05  log(C_zonal)/beta=-0.520  lowest ev=+2.2e-13  ok
+   beta= 5.0 H=4.0 four wells     : C_zonal=   0.061294  B6=     2512.1  B3= 5.9763e+05  log(C_zonal)/beta=-0.558  lowest ev=+2.0e-13  ok
+   beta= 5.0 H=4.0 skew three     : C_zonal=   0.058171  B6=     1701.5  B3= 5.9763e+05  log(C_zonal)/beta=-0.569  lowest ev=+2.0e-13  ok
+   largest C_zonal/B6 = 0.006324;  all cases consistent with the claim
+nice /usr/local/bin/python3 block.py  1.51s user 0.12s system 80% cpu 2.028 total

@@ -1,0 +1,14 @@
+Z_2 gauge theory, 4x2x2 torus, 262144 closed surfaces, exact rationals; masks in one plane
+  plane (0,1): length-4 direction in the plane (site reflections)
+     tanh(beta/2) = 1/5   tanh(beta) = 5/13     chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.984978
+     tanh(beta/2) = 1/3   tanh(beta) = 3/5      chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.594168
+     tanh(beta/2) = 1/2   tanh(beta) = 4/5      chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.737033
+     tanh(beta/2) = 3/4   tanh(beta) = 24/25    chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.988351
+     tanh(beta/2) = 9/10  tanh(beta) = 180/181  chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.999785
+  plane (1,2): length-4 direction perpendicular (bond-bisecting reflections)
+     tanh(beta/2) = 1/5   tanh(beta) = 5/13     chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.914914
+     tanh(beta/2) = 1/3   tanh(beta) = 3/5      chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.589402
+     tanh(beta/2) = 1/2   tanh(beta) = 4/5      chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.968340
+     tanh(beta/2) = 3/4   tanh(beta) = 24/25    chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 0.999974
+     tanh(beta/2) = 9/10  tanh(beta) = 180/181  chessboard violations 0/331, one-step violations 0/1324, largest lhs/rhs over proper masks = 1.000000
+nice /usr/local/bin/python3 chess4.py 300  3.38s user 0.58s system 99% cpu 3.965 total

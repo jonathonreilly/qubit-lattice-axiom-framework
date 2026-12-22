@@ -1,0 +1,13 @@
+flat limit: K* = sup Q_G/E against C_M = 128 M^2 exp(26 M^2)
+   M=1: largest K* found = 8.0107e+00 at (H, m, weights, mu(G)) = (6.0, 1.0, (0.5, 0.5), 0.16200931888559766);  C_M = 2.505e+13;  K*/M^2 = 8.0107
+   M=2: largest K* found = 1.1390e+06 at (H, m, weights, mu(G)) = (6.0, 2.2, (0.5, 0.5), 0.10528751328506966);  C_M = 7.514e+47;  K*/M^2 = 284745.0094
+   M=3: largest K* found = 6.7482e+14 at (H, m, weights, mu(G)) = (6.0, 3.4499999999999997, (0.5, 0.5), 0.025127113426453497);  C_M = 4.857e+104;  K*/M^2 = 74979514025015.0156
+control (score restriction dropped, G' = whole cap), two centres at +-m, H = 4, M = 1:
+   m= 0.5:  with score restriction K* = 9.5709e-01;  without K* = 1.5894e+00;  log(K*_without)/(H m M) = +0.232
+   m= 1.0:  with score restriction K* = 3.9211e+00;  without K* = 8.5549e+00;  log(K*_without)/(H m M) = +0.537
+   m= 2.0:  with score restriction K* = 7.6345e-03;  without K* = 2.8803e+02;  log(K*_without)/(H m M) = +0.708
+   m= 3.0:  with score restriction K* = 2.8171e-03;  without K* = 1.2716e+04;  log(K*_without)/(H m M) = +0.788
+   m= 4.0:  with score restriction K* = 2.0360e-03;  without K* = 6.2552e+05;  log(K*_without)/(H m M) = +0.834
+   m= 6.0:  with score restriction K* = 9.0323e-04;  without K* = 1.6875e+09;  log(K*_without)/(H m M) = +0.885
+   m= 8.0:  with score restriction K* = 0.0000e+00;  without K* = 4.7956e+12;  log(K*_without)/(H m M) = +0.912
+nice /usr/local/bin/python3 cap.py flat  277.60s user 13.76s system 106% cpu 4:32.61 total

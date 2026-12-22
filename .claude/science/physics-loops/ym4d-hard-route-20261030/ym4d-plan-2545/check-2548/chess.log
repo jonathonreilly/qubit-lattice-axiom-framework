@@ -1,0 +1,10 @@
+Z_2 gauge theory, 2x2x2 torus, 2^24 configurations, masks in the (0,1) plane; exact integers
+   x = exp(-beta) = 1/50   : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.999999 (mask 00000001)
+   x = exp(-beta) = 1/10   : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.999389 (mask 00000001)
+   x = exp(-beta) = 1/4    : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.975632 (mask 00000001)
+   x = exp(-beta) = 1/2    : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.755087 (mask 00000001)
+     distinct values of Z_J by |J| at x = 1/2: {0: 1, 1: 1, 2: 4, 3: 5, 4: 9, 5: 5, 6: 4, 7: 1, 8: 1}
+   x = exp(-beta) = 3/4    : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.991224 (mask 01010101)
+   x = exp(-beta) = 9/10   : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 0.999987 (mask 01010101)
+   x = exp(-beta) = 99/100 : chessboard violations 0/256, one-step violations 0/768, largest ratio lhs/rhs over proper masks = 1.000000 (mask 01010101)
+nice /usr/local/bin/python3 chess.py  0.65s user 0.15s system 95% cpu 0.837 total

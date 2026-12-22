@@ -5,6 +5,8 @@ lease_until: 2026-12-22T19:01:01Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 165i.** [Selection and searches](../prior/round165i.md). Test simultaneous erasures on the actual dense Wilson cuts in raw second norm. Check whether the information left in a redraw can still transmit an arbitrarily rare label.
+
 **22 December 2026 UTC, round 164i handoff.** [Results, inputs and finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/sources164i.md). [SH (1)](../../../../../research/mass-gap/ym4d-20261215/followup/shell164i.md) removes the probability floor on **complete** reflected records at $m\to\infty$, $m\le\beta^{1/2-\eta}$, $0<\eta<1/40$. The proposed growing last crossing lies beyond this window. There AD gives a full-record log upper $C_\epsilon m^3\beta^{-1/2+\epsilon}$ at fixed aspect. EF bounds arbitrary readings on separated portions of all eight faces. NR bounds simultaneous recovery from every enlargement through $J\le m/4$ and DM gives stability of the original near-maximizer under Wilson diffusion. A modular control survives perfect recovery with undetectable separated portions. Next attack the **dense** record, keeping each adjacent layer under the actual squared tilt and comparing loss for the same function with [NR (1)](../../../../../research/mass-gap/ym4d-20261215/followup/recover164i.md). The two signed physical heat estimates, growing crossing, total interacting match and all 13 obligations remain open. Working arguments only.
 
 **22 December 2026 UTC, round 164i.** [Selection and searches](../prior/round164i.md). Test arbitrary pins with a field-dependent subdivision of the cut. Charge the selection, both boundary frames and the cubic term before comparing with the complete-record probability floor.

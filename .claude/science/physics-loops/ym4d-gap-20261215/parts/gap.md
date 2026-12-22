@@ -5,6 +5,8 @@ lease_until: 2026-12-22T08:02:37Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 152i.** [Results, failures, controls and check list](../../../../../research/mass-gap/ym4d-20261215/followup/sources152i.md). On the ordinary Wilson law at $\beta\ge J^2$, large dyadic $J$, $s\ge64J$, even $n\ge64J$, ED152i gives the balanced log lower $c(s/J)^3e^{-CB/J}$ for $1\le B\le n/4$. EI152i gives $j(0)/\beta\ge c J^{-4}e^{-CB/J}$ on the period-$2B$ law at even $B\ge32J$ and even $s$. The corresponding information lower has the additional factor $\min(h,J)$ at intermediate row $h<B/2$. NC152i and HB152i locate at least $c\exp(c k\log(eN/k))$ neutral levels in $[ak/J,bk/J]$ for $1\le k\le N=\lfloor s/(16J)\rfloor^3$. FC152i bounds the true entropy price of frozen one-direction motions. LR152i and LA152i limit the observable at large sizes, including loss of the reordered reading in every fixed bounded energy band when $\beta\log J=o(J)$. No matched positive edge or continuum uniqueness follows.
+
 **22 December 2026 UTC.** [Round 152i choice](../prior/round152i.md). Test the balanced log ratio at long waits by varying one endpoint, spreading its action cost through both arcs and retaining the sign of the resulting correlation. Short-distance test by motion of locally averaged loops. Keep the fixed interacting run, both shape estimates and continuum match open.
 
 **22 December 2026 UTC, round 151i.** [Proofs, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources151i.md). [AC151i (1)](../../../../../research/mass-gap/ym4d-20261215/followup/arc151i.md) gives $\log A\ge c(s/B)^3$ simultaneously for large even $B$, $s\ge C B$, $\beta\ge C B^8$. Choosing the middle period as a fixed large multiple of $B$ gives the same order of lower bound for $g_s(B)-g_s(2B)$ by convexity. [LW151i (1),(5a),(6),(7)](../../../../../research/mass-gap/ym4d-20261215/followup/wait151i.md) bounds neutral log heat below by $c(s/J)^3 e^{-CB/J}$ through all waits, counts neutral levels in each fixed positive interval scaled by $1/J$ and tests both the CR59 tails and FR62 force. Here $J,s/J,\beta/J^8$ must exceed constants, dependent on the interval for the count.
@@ -551,6 +553,15 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: LA152i given LR152i and NC152i -> matched-edge, conditional total variation and normalized projection for the reordered array
+- argued: LR152i given LM152i geometry and BL27 single-link estimate -> matched-edge, adaptive response and retained exterior term
+- argued: FC152i given LM152i single-face estimate and SC35 two-square argument -> joint-heat, entropy cost of prescribed one-direction rotations
+- argued: HB152i given NC152i and LM152i -> joint-heat and thermal-tails, positive neutral bands through the full box count
+- argued: NC152i given LM152i and ED152i local variations -> joint-heat and matched-edge, positive spectral weight of compact readings and neutral counts
+- argued: EI152i given ED152i with FL64 and PA66 pin identities, FR62, CR59 and LW151i for the applications -> endpoint-rate, force-rate and thermal-tails, exact force and intermediate-row information lower bounds
+- argued: ED152i given LM152i -> joint-heat and pressure-complement, balanced lower through long waits at the quadratic threshold
+- argued: LM152i given the ordinary Wilson transfer and FK36 derivative argument -> matched-edge, motion and response of spatial averages
 
 - argued: EX151i given MP151i and AC151i interior variation -> matched-edge, prediction of one compact test from the full exterior on the fast tuning
 - argued: LW151i given MP151i and AC151i spatial differentiation with FR62 (1) for the noise consequence -> joint-heat, force-rate and thermal-tails, all waits and positive neutral band multiplicities
@@ -1131,6 +1142,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for joint-heat, pressure-complement, force-rate, endpoint-rate and thermal-tails.** See [round 152i §§1,2,5](../../../../../research/mass-gap/ym4d-20261215/followup/sources152i.md). Check LM152i at 68ed7d00a, ED152i at 2f0ccf26f, EI152i at 96c19a2e2, NC152i at c8667922d and HB152i at 3d25313cb. Prioritize the signed insertion, disk nodes, simultaneous change, short bridge substitution, conditioning of the weighted tensor and both energy tails.
+- 22 December 2026 UTC. **Independent check requested for matched-edge and joint-heat.** Check FC152i and LR152i through 8af3c02a2, LA152i through 901d35353. Test the pair entropy, opposite face, timing of the taper and relative normalization in the conditional Gaussian comparison under arbitrary neighboring rows.
+- **Next proof.** On one fixed interacting witness keep both raw upper bounds of round 145 and the required positive scaled rate. Test the response and conditional variance of transverse averages before forming the long product. A field-dependent variation needs its divergence, and the trial must avoid the segment replacement in LR and LA. A nontrivial total matching and a simple continuum vacuum are still required.
 
 - 22 December 2026 UTC. **Independent check requested for joint-heat, pressure-complement, matched-edge, force-rate and thermal-tails.** See the [review list](../../../../../research/mass-gap/ym4d-20261215/followup/sources151i.md). Check AC151i (1)–(12) at 4cf24c429, MP151i (3)–(15) at 8b7524255, LW151i (1)–(7) at 2bc88b9cb and EX151i (1)–(6) at 6f8723c63. Test the tilted face budget, time window, winding terms, vacuum column, predictor derivatives, rank count and full exterior localization.
 - 22 December 2026 UTC. **Independent check requested for thermal-tails.** RI151i (1)–(11) at 306c55776. Rebuild the ordered degree count, cutoff errors on the physical crossing, product separation and incoming divisor.

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T13:14:28Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 158i.** [Results, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources158i.md). [FR158i](../../../../../research/mass-gap/ym4d-20261215/followup/record158i.md) 56bad4e7d gives a whole-record comparison with the gauge-randomized exponential free field below the fourth-root power. [OB158i](../../../../../research/mass-gap/ym4d-20261215/followup/odd158i.md) be9f8c343 separates even arbitrary scalar retunings at and above this power. [CW158i](../../../../../research/mass-gap/ym4d-20261215/followup/cubic158i.md) 5c2d43267 gives the periodic coefficient, [AX158i](../../../../../research/mass-gap/ym4d-20261215/followup/extend158i.md) 6fe5eb166 the arbitrary-side heat estimate, [LC158i](../../../../../research/mass-gap/ym4d-20261215/followup/local158i.md) e7b4db4e1 and [TP158i](../../../../../research/mass-gap/ym4d-20261215/followup/tile158i.md) c7e8dc989 an eighth-power tail for a local bounded reading in the specified scaling. The additive error leaves very rare returns open. No interacting positive edge follows.
+
 **22 December 2026 UTC.** [Round 158i choice and searches](../prior/round158i.md). Resolve the bounded remainder of the two periodic pressures by matching the nearly commuting directions to the central integral. Test the actual spectral content after affine cancellation and keep the interacting scale separate.
 
 **22 December 2026 UTC, round 157i.** [Results, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources157i.md). [PW157i](../../../../../research/mass-gap/ym4d-20261215/followup/window157i.md) ce9793011 reaches $m\le\beta^{1/64}$ for the complete reflected record and every event at fixed aspect. [UL157i](../../../../../research/mass-gap/ym4d-20261215/followup/law157i.md) a56b3419d and [UE157i](../../../../../research/mass-gap/ym4d-20261215/followup/edge157i.md) 418c0da85 show why that range cannot provide a massive reconstruction with these pairings. [SD157i](../../../../../research/mass-gap/ym4d-20261215/followup/solid157i.md) 97758f0b7 prices complete growing holes with exponentially small loss under its running and placement hypotheses. Controls and review requests at c3cd5c734. Keep the physical uppers and matching on a single interacting run. All 13 named obligations remain open.
@@ -577,6 +579,18 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CT158i given ordinary Wilson measure and the eighth-power and aspect restrictions -> matched-edge, absolute torus coefficient
+- argued: WS158i given CT158i and the Perron bracket -> thermal-tails, complete weak-window counting measures
+- argued: BR158i given CT158i and WS158i -> matched-edge, balanced time and shape limits
+- argued: BG158i given small total curvature on the periodic grid -> matched-edge, uniform gauge chart
+- argued: CW158i given BG158i and CT158i determinant calculation with WS158i aspect argument -> joint-heat, fourth-power extension
+- argued: AX158i given CW158i and positive transfers -> joint-heat, arbitrary spatial size at short times
+- argued: LC158i given BG158i and CW158i -> matched-edge, local mesh-first obstruction
+- argued: TP158i given LC158i, CW158i and AX158i -> matched-edge, unrestricted volume and translation-invariant states
+- argued: GF158i given the CT158i linear maps and the CW158i Gaussian experiment -> rare-return, comparison of a full cell
+- argued: FR158i given GF158i, CW158i and the TP158i pressure comparison -> rare-return, additive record comparison and a probability range
+- argued: OB158i given Wilson single-link conditionals and the FR158i reference law -> rare-return, separation at the fourth-root power
 
 - argued: SC157i given HP155i and BG107 -> rare-return, suppressed averaged curvature under distant pins
 - argued: TV157i given SC157i and the compact Green identity -> rare-return, entire growing four-dimensional record
@@ -1224,6 +1238,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for matched-edge and joint-heat.** Rebuild the gauge volume and logarithmic coefficient CT158i 90f1adf9d and the alternative LC158i e7b4db4e1 (2). Challenge the lifting and sign multiplicities in BG158i 183f6f795 §§3–5 and the cubic cutoff, trace and background integration in CW158i 5c2d43267 §§2–4. Test the WS158i f0be94176 Perron bracket, BR158i 688b250c5 (3), and AX158i 6fe5eb166 (4)–(6) including all spectator lengths. Test the local frame and the tilted pressure transfer TP158i c7e8dc989, including negative tilt, before using the LC witness.
+- 22 December 2026 UTC. **Independent check requested for rare-return.** For GF158i c9f7c2f70 §§2–4 test the auxiliary gauge, compensation outside the box and the relative covariance norm. For FR158i 56bad4e7d test the cutoff of the primitive after subtracting its cell average and both tails of the tilted comparison. Derive the sign of OB158i be9f8c343 (3) by a different route and check its two variance bounds and entropy direction. Test the uniform scalar retuning assertion in §4 separately.
+- **Next proof.** Preserve [145 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources145.md) at physical lengths on one interacting witness. Test cancellation of the local odd contribution of [OB158i](../../../../../research/mass-gap/ym4d-20261215/followup/odd158i.md) between the bulk and the two interfaces after conditioning on the unselected links. Keep the conditional variance term in the log integral. Any surrogate for the entire record must pass the repeated statistic. FR (6) only pays down to $p=\beta^{-\eta/8}$ in its range and ER157i (1) only covers the extreme end. The remaining probability range, matched construction, unique vacuum and physical gap are open.
 
 - 22 December 2026 UTC. **Independent check requested for rare-return.** Rebuild SC157i b6e18446c (4)–(5) with the same tile reference. Test the coefficient of the trial and the truncated color contraction PW157i ce9793011 (2)–(3). Verify TV157i 4d0beb517 under the two conditionings, including the tree score and mean translation. In ER157i 2bafed7a9 test charging only the second event in (4) and in AR157i 8190110c9 check the overlap of the two probability ranges and the dimension-free Gaussian moments. Consumer is the whole-record bound of PW, without a crossing assumption.
 - 22 December 2026 UTC. **Independent check requested for matched-edge.** For UL157i a56b3419d test both harmonic evaluations, the first-chaos exclusion and the bound uniform over unbounded readings. Compare the spectral measure UE157i 418c0da85 with the position kernel of UL, including time-reflected trees. Separately test the incomplete-disk extension RH157i 22b9bc6ef, and in SD157i 97758f0b7 count the fixed-radius marginal variables, checking the pin on one path only. Consumers are the exclusion of a short massive run and prediction from the retained coordinates.

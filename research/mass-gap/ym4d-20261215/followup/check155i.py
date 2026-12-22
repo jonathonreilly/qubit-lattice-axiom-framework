@@ -317,6 +317,9 @@ def shear():
             assert size*m**(2*h)*q**2 == shifted(h)
             assert size*m**(4*h)*q**4 == shifted(2*h)
             assert shifted(h//2) == m**(3*h) < axial(h)
+            # Both earlier shifts kill the first summand but the odd D trace is positive.
+            assert (h//2) % (2*k) and (3*h//2) % (2*k)
+            assert size*m**(2*h)*q**2 > axial(2*h)
             assert wide(2*h) == axial(4*h)
 
             a2 = F(m**(4*h), 2) - F(q**5*m**(3*h), 8)
@@ -332,6 +335,45 @@ def shear():
             assert 1 < ratio <= (1+F(1, m**(b//4)))**2
             count += 1
     print("SH exact matched cases", count)
+
+
+def diagonal():
+    # An isotropic nearest-neighbor spin control. The two cuts use different bonds.
+    def rows(n):
+        return np.array(list(product((0, 1), repeat=n)))
+
+    def shifted_trace(power, n, shift):
+        idx = np.arange(2**n)
+        turn = ((idx << shift) % (2**n)) + (idx >> (n-shift))
+        return sum(power[idx, turn])
+
+    def axial(n):
+        x = rows(n)
+        same = (x[:, None, :] == x[None, :, :]).sum(axis=2)
+        along = (x == np.roll(x, 1, axis=1)).sum(axis=1)
+        return np.left_shift(1, same + along[:, None]).astype(object)
+
+    x = rows(4)
+    y = x[:, None, :]
+    crossing = (y == x).sum(axis=2) + (y == np.roll(x, 1, axis=1)).sum(axis=2)
+    c = np.left_shift(1, crossing).astype(object)
+    d = c @ c.T
+    a, b = axial(4), axial(8)
+    p = np.trace(np.linalg.matrix_power(a, 4))
+    d2, b2 = d @ d, b @ b
+    pd = np.trace(d2)
+    assert shifted_trace(d2, 4, 2) == p
+    z1, z3 = [shifted_trace(b, 8, r) for r in (1, 3)]
+    assert z1 == np.trace(d) and z3 == shifted_trace(d, 4, 2)
+    assert pd == shifted_trace(b2, 8, 2)
+    upper = shifted_trace(b2 @ b2, 8, 4)
+    assert upper == np.trace(d2 @ d2)
+    assert 0 < (pd-p)**3 <= (z1-z3)**2*upper and z1 > z3
+    for k in range(2, 102, 2):
+        assert (k+1)**2 - (1+k//2)*2*k == 1
+        assert (k+1)*(1-k) + (1+k//2)*2*k == 1+2*k
+    print("OD spin comparison", p, pd, z1, z3, upper)
+    memory()
 
 
 def pressures():
@@ -372,5 +414,6 @@ if __name__ == "__main__":
     green()
     response()
     shear()
+    diagonal()
     pressures()
     print("peak bytes", memory())

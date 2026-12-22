@@ -8,7 +8,7 @@ Use TB (1) with **no upper bound on $N$** except that the separated boxes fit. T
 $$
        b_N(B)=\frac1N\log\operatorname{Tr}(\Pi P^B\Pi),\qquad B\ge1.
 $$
-In particular $b_N(2t)$ is the logarithm per box of the squared Hilbert–Schmidt norm of prediction from a full row at lag $t$, on the whole observation space. The order of projection and powers is as displayed. We claim, uniformly in volume and placements,
+In particular for integer $t\ge1$, $b_N(2t)$ is the logarithm per box of the squared Hilbert–Schmidt norm of prediction from a full row at lag $t$, on the whole observation space. The order of projection and powers is as displayed. We claim, uniformly in volume and placements,
 $$
  \begin{aligned}
  rB\to T\in(0,\infty):\qquad
@@ -91,3 +91,44 @@ $$
 At fixed $T$ send $l_*$ to infinity after the size limit. At diverging $rB$ keep just the first character in addition to the constant. This proves (1).
 
 In particular one has an actual upper as well as a lower after space first for the measured heat. Since $\Pi$ is a proper subspace projection, (1) bounds the **full** heat only from below. The physical width of the readings and the time range remain incompatible with the requested full pressure estimate. For example a function of the relative section data minus its conditional expectation given the readings belongs to the untested complement.
+
+## 5. How much of the positive heat is missed
+
+One can test this limitation on the **same** Wilson transfer. Keep $w^4\log^2\beta=o(\beta)$, $\beta,w\to\infty$, $s\ge4(J+4w)$, $rw/\log\beta\to\infty$ but now allow any $r=J/(\beta w^2)$, including $r\to\infty$. As before, the measured loops have disjoint boxes with the stated margins. Let $Z_0(B)=\operatorname{Tr}_{\rm neutral}P^B$ on the entire center-neutral sector, and put
+$$
+   F_N(B)=\frac{\operatorname{Tr}(\Pi P^B\Pi)-1}{Z_0(B)-1},
+   \qquad r'_\circ=\sqrt{\min(1,r)\log\beta/w}.
+$$
+For $r$ large the hypotheses alone need not give $w/\log\beta\to\infty$. Impose **also** $w/\log\beta\to\infty$ in this section. Then $r'_\circ\to0$, $r'_\circ/r\to0$ and $r'_\circ w/\log\beta\to\infty$. For every $\tau>0$, for some absolute $\kappa,c>0$ and sufficiently large sizes,
+$$
+ \begin{aligned}
+ F_N(B)&\le C_\tau(r'_\circ/r)e^{-c r B}
+          &&(B\ge1,\ rB\ge\tau,\ B\le\kappa H),\\
+ F_N(B)&\le e^{-c rH}
+          &&(B\ge\kappa H,\ \log(2N)=o(rH)).
+                                                                    \tag{7}
+ \end{aligned}
+$$
+The first line has **no volume restriction** beyond fitting. The same bounds hold for the ratio of the two log traces including the top in the first line, and also in the second line under its stated restriction. Recall $H=\lfloor w/8\rfloor$. These are fractions of heat, not a rate on the full spectrum.
+
+For the first line the upper proof §§2–3 did not require $r\to0$. Indeed $rt/J=t/(\beta K)$ and $r/J=1/(\beta K)$ are still small, $r^{-1}=o(w)$ and $J/(rH)\to\infty$. Take fixed small $\rho$, $t=\lfloor\rho H\rfloor$ and $\kappa<\rho$. In (5) use $\theta\le1$ and $rB\ge\tau$. The factored bound gives
+$$
+              b_N(B)\le C_\tau e^{-c_2 rB}\qquad(B\le\kappa H)
+$$
+for some absolute $c_2>0$. The denominator for the tail relative to the $l=1$ term has the same summable majorant with constant depending on $\tau$. The term $2d$ is absorbed by decreasing $c_2$. The measure on each loop is conjugation invariant. Every surviving class function is center neutral, so the positive trace in this calculation is part of the neutral heat.
+
+Now shorten the loops, keeping $\beta,w,s$ fixed, to length $J'=\lfloor\beta w^2 r'_\circ\rfloor$, and set $r'=J'/(\beta w^2)\sim r'_\circ$. Pack all available shorter boxes as in TU §1. Their number $N'$ is at least $c_3 N r/r'$ by the volume of each original box and the explicit cell lengths for the new ones. The two packings need not be disjoint from one another. The shorter family satisfies §§1–4 including $r'\to0$. Apply (6) and (3) to the shorter family with alphabet $\{0,1\}$. This gives
+$$
+      \log Z_0(B)\ge N'\{\log(1+e^{-4r'B})-C e^{-c_4 r'H}\}
+                          \ge c_5 N'e^{-4r' B}
+                          \qquad(1\le B\le\kappa H),
+$$
+on reducing $\kappa$ so $4\kappa<c_4$. This proves the first log ratio since $r'/r\to0$. For $0<x\le y$, $(e^x-1)/(e^y-1)\le x/y$, so the positive trace fraction obeys the same bound.
+
+For the second line take $B_0=\kappa H$. Then $x_0=N b_N(B_0)\le e^{-c_6 rH}$ by the size restriction. Let $L$ be the neutral spectral projection onto $0<E\le2r$. By TA (2), $\|\Pi L\|\le e^{-c_7 rH}$ by adjointness and removal of the constants. Thus the low contribution to the numerator of $F_N(B)$ is at most $e^{-2c_7 rH}(Z_0(B)-1)$. By monotonicity the entire positive measured trace is at most $e^{x_0}-1$. Above $2r$ the numerator is at most
+$$
+             (e^{x_0}-1)e^{-2r(B-B_0)} .
+$$
+One short box already gives a positive neutral level at $E\le4r'$ by TB (2) with $N=1$. Hence $Z_0(B)-1\ge e^{-4r'B}$. Since $r'/r\to0$, these bounds prove the second line of (7), after decreasing $c$. For the ratio of log traces, if $Z_0(B)-1\le1$ use $\log Z_0(B)\ge(Z_0(B)-1)/2$. Otherwise the denominator is at least $\log 2$ and the numerator at most $x_0$.
+
+For example at inverse spacing $J$, take $\beta$ comparable to $\log J$, $w$ the dyadic floor of $\beta^{1/5}$ and polynomially bounded $s$ satisfying the geometric condition. Then (7) applies from the first positive lattice step through **every** later wait, including fixed physical separations, for the whole packing. This is a scale example, with no identification of a matched tuning. In particular no estimate that these arrays capture a fixed positive fraction of the neutral positive heat at those waits can hold on that example. The comparison uses no assumption of a gap or a closing of the gap.

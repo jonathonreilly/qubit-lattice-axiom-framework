@@ -6,7 +6,7 @@ lease_until: 2026-12-23T06:00:00Z
 ## State of attack
 
 - Formulation: a supplied fermion-rotor model on Z^3 with on-site Spin(10). Dynamics is a Hamiltonian, not a tick.
-- Hardest open obligation: `finite-range` (strictly finite range beside gapless Weyl modes), then `nn-gates`.
+- `finite-range` is attacked in `parts/w2-finite-range.md`, `nn-gates` in `parts/w2-nn.md`, `tick-stationarity` in `parts/w2-tick.md`.
 - Method: Craig 2026, S2 and S6B, simplified. Differences are listed in "Credit".
 
 ## Obligations
@@ -14,9 +14,6 @@ lease_until: 2026-12-23T06:00:00Z
 - argued: fixed-field-gap given stated-model -> fluctuating-field
 - argued: fluctuating-field given fixed-field-gap -> finite-register
 - argued: finite-register given fluctuating-field, quasi-local-evolution -> finite-range
-- open: finite-range -> nn-gates
-- open: nn-gates -> SMG1 W2 under R-GEN
-- open: tick-stationarity -> SMG1 W2
 
 ## 0. Conventions and model S16
 
@@ -123,7 +120,7 @@ and `e <= .077` for `K >= K_0 = C/.077`. For uniform `X`, `e = 0`. QED
 the paper's charged-flavour block. So P2 for P16 follows if the paper's bounds hold. *We have not
 re-proved the paper's table; P16 stays conditional on it. S16 does not use it.*
 
-**W2.1.** `S (x) S = V + Lambda^3 V + (Lambda^5 V)_+` has no trivial summand, so `Sym^2(S)^{Spin(10)} = 0`. Under `U(5)`, `S = 1_5 + 10_1 + 5bar_{-3}`
+**W2.1.** `S (x) S = V + Lambda^3 V + (Lambda^5 V)_+` has no trivial summand, so `Sym^2(S)^{Spin(10)} = 0`. Under the lift of `U(5)` to `Spin(10)` (charges of its Lie algebra; they do not descend to the matrix group), `S = 1_5 + 10_1 + 5bar_{-3}`
 and no two charges sum to zero, so it vanishes already for `U(5)`.
 
 ## 3. Vacuum phases
@@ -209,7 +206,7 @@ Here `n_i = 1 - |o_i><o_i|`, `N = sum n_i`, and for a ball `B`, `F_B = 1 - (x)_{
 **Lemma 5.** Let `A` be rapid, self-adjoint, `A o = 0`. Then `A` can be regrouped as a rapid sum of terms each of which annihilates `o`, with `||A'||_k <= C_k ||A||_{k+c}`; consequently
 `|<phi,A phi>| <= C ||A||_c <phi,N phi>`. The same holds for a single quasi-local operator.
 *Proof.* For a term `A_Z`, write `A_Z o = c_Z o + sum_{S != 0} v_{Z,S}` with `v_{Z,S}` the part whose set of excited sites is exactly `S`. Then `sum_Z c_Z = 0` and, for each `S`, `sum_Z v_{Z,S} = 0`. Let `B(S)` be the ball
-around the first site of `S` with radius `diam S`; it depends on `S` only. Subtract `c_Z` and `K_{Z,S} + K_{Z,S}^*`, `K_{Z,S} = |v_{Z,S}><o_{B(S)}|` (tensored with the identity outside). For each `S` the `K_{Z,S}` have the same bra, so they
+around the first site of `S` with radius `diam S` rounded up to an integer; it depends on `S` only. Subtract `c_Z` and `K_{Z,S} + K_{Z,S}^*`, `K_{Z,S} = |v_{Z,S}><o_{B(S)}|` (tensored with the identity outside). For each `S` the `K_{Z,S}` have the same bra, so they
 sum to zero over `Z`. The new term annihilates `o`. For fixed `Z` the `S` are grouped by `B(S)`: at most `|Z| (2r+1)` groups, and in one group the sum of `K` has norm `<= ||A_Z||` by orthogonality.
 The support stays within `B_{4r}`. A term annihilating `o` with support in `B` is bounded in form by its norm times `F_B`. Sum. QED
 

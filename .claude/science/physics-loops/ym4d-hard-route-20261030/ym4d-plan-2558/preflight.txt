@@ -1,0 +1,7 @@
+Prior probes before any Lean job
+pgrep -x lean returned exit 3
+sysmon request failed with error: sysmond service not found
+pgrep: Cannot get process list
+ps as part of a pipeline was denied
+zsh:1: operation not permitted: ps
+Empty pipeline count discarded. No launch. Separate ps -A -o comm= at tool entry returned 668 lines including terminal newline, zero lean. This was only a preliminary check. Earlier memory_pressure 71 percent. For actual launches see preflight.tsv.

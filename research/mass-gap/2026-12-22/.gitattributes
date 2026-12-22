@@ -1,0 +1,10 @@
+# Preserve whitespace in these verbatim payload files only.
+library/cmtev-contract-r8-check-astra.md whitespace=-blank-at-eol
+library/cmtev-contract-r8-check-grok.md whitespace=-blank-at-eof
+library/next-plan-2558-astra63.md whitespace=-blank-at-eol
+library/next-plan-2564-astra63.md whitespace=-blank-at-eol
+library/plan-2514-S-plus-astra63.md whitespace=-blank-at-eol
+library/plan-2524-U-astra63-check.md whitespace=-blank-at-eol
+library/plan-2533-J-astra63.md whitespace=-blank-at-eol
+library/plan-2545-S-astra63.md whitespace=-blank-at-eol
+library/plan-S-astra63.md whitespace=-blank-at-eol

@@ -1,0 +1,5 @@
+Cube index contraction: 2656 forests, integral 1/16 in every case; 30 cube pairs per fixed link.
+Cut contacts on (26, 26, 26, 26): 64 hole stars and 128 rooted twelve-step deletion counts passed.
+Cut contacts on (26, 28, 30, 52): 64 hole stars and 128 rooted twelve-step deletion counts passed.
+Exact scalar comparisons passed: rooted sum < 7189/1000000 < a = 719/100000, b = 1/100000.
+Endpoint enclosed strictly between 76532/100000 and 76533/100000; charged test fails at 4/5.

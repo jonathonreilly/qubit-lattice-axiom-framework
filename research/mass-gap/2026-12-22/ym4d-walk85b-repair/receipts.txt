@@ -1,0 +1,215 @@
+'Repair2182.densityTest' does not depend on any axioms
+Falsifier 0.14 real         0.06 user         0.07 sys
+Falsifier 408240128  maximum resident set size
+'Repair2182.Patches.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Patches.adjacentRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Patches.repeatedRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Patches.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Patches.connectedTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Patches.sparseSectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Patches 0.21 real         0.14 user         0.06 sys
+Patches 417382400  maximum resident set size
+'Repair2182.Pending.scales' does not depend on any axioms
+'Repair2182.Pending.birth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pending 2.60 real         2.47 user         0.13 sys
+Pending 1723269120  maximum resident set size
+PendingData 4.62 real         4.54 user         0.07 sys
+PendingData 489046016  maximum resident set size
+'Repair2182.Pending.slice0_9_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_9_168' depends on axioms: [propext]
+Age0_9 4.13 real         4.01 user         0.11 sys
+Age0_9 873971712  maximum resident set size
+'Repair2182.Pending.slice0_8_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_8_168' depends on axioms: [propext]
+Age0_8 7.17 real         6.98 user         0.19 sys
+Age0_8 1143308288  maximum resident set size
+'Repair2182.Pending.slice0_7_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_7_168' depends on axioms: [propext]
+Age0_7 10.57 real        10.36 user         0.20 sys
+Age0_7 1331003392  maximum resident set size
+'Repair2182.Pending.slice0_6_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_6_168' depends on axioms: [propext]
+Age0_6 11.79 real        11.53 user         0.25 sys
+Age0_6 1384710144  maximum resident set size
+'Repair2182.Pending.slice0_5_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_5_168' depends on axioms: [propext]
+Age0_5 13.16 real        12.86 user         0.29 sys
+Age0_5 1459912704  maximum resident set size
+'Repair2182.Pending.slice0_4_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_4_168' depends on axioms: [propext]
+Age0_4 14.34 real        14.01 user         0.32 sys
+Age0_4 1532198912  maximum resident set size
+'Repair2182.Pending.slice0_3_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_3_168' depends on axioms: [propext]
+Age0_3 15.45 real        15.07 user         0.37 sys
+Age0_3 1608695808  maximum resident set size
+'Repair2182.Pending.slice0_2_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_2_168' depends on axioms: [propext]
+Age0_2 16.58 real        16.19 user         0.39 sys
+Age0_2 1681604608  maximum resident set size
+'Repair2182.Pending.slice0_1_0' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_24' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_48' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_72' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_96' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_120' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_144' depends on axioms: [propext]
+'Repair2182.Pending.slice0_1_168' depends on axioms: [propext]
+Age0_1 17.64 real        17.26 user         0.37 sys
+Age0_1 1759019008  maximum resident set size
+'Repair2182.Pending.slice4_9_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_9_168' depends on axioms: [propext]
+Age4_9 4.27 real         4.15 user         0.11 sys
+Age4_9 874135552  maximum resident set size
+'Repair2182.Pending.slice4_8_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_8_168' depends on axioms: [propext]
+Age4_8 7.32 real         7.14 user         0.17 sys
+Age4_8 1143128064  maximum resident set size
+'Repair2182.Pending.slice4_7_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_7_168' depends on axioms: [propext]
+Age4_7 10.76 real        10.55 user         0.20 sys
+Age4_7 1331200000  maximum resident set size
+'Repair2182.Pending.slice4_6_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_6_168' depends on axioms: [propext]
+Age4_6 12.06 real        11.79 user         0.26 sys
+Age4_6 1384087552  maximum resident set size
+'Repair2182.Pending.slice4_5_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_5_168' depends on axioms: [propext]
+Age4_5 13.33 real        13.02 user         0.30 sys
+Age4_5 1460092928  maximum resident set size
+'Repair2182.Pending.slice4_4_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_4_168' depends on axioms: [propext]
+Age4_4 14.50 real        14.17 user         0.31 sys
+Age4_4 1531314176  maximum resident set size
+'Repair2182.Pending.slice4_3_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_3_168' depends on axioms: [propext]
+Age4_3 15.67 real        15.31 user         0.36 sys
+Age4_3 1609613312  maximum resident set size
+'Repair2182.Pending.slice4_2_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_2_168' depends on axioms: [propext]
+Age4_2 16.67 real        16.27 user         0.39 sys
+Age4_2 1684013056  maximum resident set size
+'Repair2182.Pending.slice4_1_0' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_24' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_48' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_72' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_96' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_120' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_144' depends on axioms: [propext]
+'Repair2182.Pending.slice4_1_168' depends on axioms: [propext]
+Age4_1 17.84 real        17.47 user         0.36 sys
+Age4_1 1760526336  maximum resident set size
+'Repair2182.Pending.atSeed' does not depend on any axioms
+PendingValues 0.15 real         0.06 user         0.07 sys
+PendingValues 405929984  maximum resident set size
+'Repair2182.Pieces.cornerBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Pieces.enlarged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Pieces.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Pieces.remainingAllowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces 0.38 real         0.30 user         0.07 sys
+Pieces 488603648  maximum resident set size
+'Repair2182.Endpoint.secondaryGreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Endpoint.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Endpoint.cubeCases' depends on axioms: [propext]
+'Repair2182.Endpoint.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Endpoint.planted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Endpoint.coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair2182.Endpoint.poleAtTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Price 0.84 real         0.76 user         0.07 sys
+Price 608108544  maximum resident set size

@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [HF147i (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.md) cuts one temporal step at the square root of the convolution. A product of skew changes has a positive paired integral and a norm controlled by one inverse per active plaquette. This gives an absolute lower $\log A\ge b s^3e^{-D_*B}$ for every $\beta\ge1$ at the stated sizes, in lattice units. [Product tests](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.py). A test of physical extent would need control of the longer inverse or a different cost. No such upper proved.
+
 **22 December 2026 UTC.** [OR147i (1),(6),(10)](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.md) lower bounds the **balanced ratio alone** by moving a mark one step on a pair of rows and rotating many separated pairs. At each fixed coupling a polynomial $A$ at $B\sim K_\beta\log s$ requires $K_\beta\ge3e^{\beta/(\kappa+\eta)}/C_\eta$ on MS143i's inputs at large $\beta$. The positive spectrum detected is that of the period-$rB$ local limit. The estimate does not exchange large side and mesh. Seek a bound with physical support and cost uniform in the mesh. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.py). Review open.
 
 **21 December 2026 UTC, [round 147i](../prior/round147i.md).** Test the relative trace on an issued November family by conditioning on the full central slice. Price sign prediction with a second reflected copy inside the same Wilson cube. Keep the balanced comparison separate because subtracting a multiplicity still leaves an affine slope.
@@ -513,6 +515,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HF147i given the finite Wilson transfer and BL132i one-link and variance estimates -> subcubic-heat and matched-edge, balanced log trace at least $b s^3 e^{-D_* B}$ uniformly in $\beta\ge1$ for $B=2a$ and $n\ge 2a+2$
 
 - argued: OR147i given Wilson locality and DE64 density, with MS143i only for (10) -> subcubic-heat and matched-edge, balanced trace obstruction at fixed bare coupling before changing mesh
 

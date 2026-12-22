@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [BT147i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.md) rules out paying PI's conditional information with $O(\log A)$ using positivity of time transfer alone. A continuous time graph law has $A\asymp(L/\log L)^8$, large pin information, and limiting sign returns $\sim c t^{-8}$. A common return violates the required joint moment estimate. This example lacks Wilson locality. [Walk tests](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.py).
+
 **22 December 2026 UTC.** [HF147i (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.md) cuts one temporal step at the square root of the convolution. A product of skew changes has a positive paired integral and a norm controlled by one inverse per active plaquette. This gives an absolute lower $\log A\ge b s^3e^{-D_*B}$ for every $\beta\ge1$ at the stated sizes, in lattice units. [Product tests](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.py). A test of physical extent would need control of the longer inverse or a different cost. No such upper proved.
 
 **22 December 2026 UTC.** [OR147i (1),(6),(10)](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.md) lower bounds the **balanced ratio alone** by moving a mark one step on a pair of rows and rotating many separated pairs. At each fixed coupling a polynomial $A$ at $B\sim K_\beta\log s$ requires $K_\beta\ge3e^{\beta/(\kappa+\eta)}/C_\eta$ on MS143i's inputs at large $\beta$. The positive spectrum detected is that of the period-$rB$ local limit. The estimate does not exchange large side and mesh. Seek a bound with physical support and cost uniform in the mesh. [Rational controls](../../../../../research/mass-gap/ym4d-20261215/followup/turn147i.py). Review open.
@@ -515,6 +517,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BT147i finite graph counterexample -> matched-edge, failure of a universal replacement of the PI147i conditional information price by balanced heat under time transfer positivity
 
 - argued: HF147i given the finite Wilson transfer and BL132i one-link and variance estimates -> subcubic-heat and matched-edge, balanced log trace at least $b s^3 e^{-D_* B}$ uniformly in $\beta\ge1$ for $B=2a$ and $n\ge 2a+2$
 

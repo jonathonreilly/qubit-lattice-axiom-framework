@@ -92,6 +92,8 @@ For higher derivatives (4) applies with total squared load $O(1)$, so their one-
 
 ## 4. A color field for the displacement
 
+Use the transported interpolation and corner coupling of [NT43 §4](neutral43.md) on a box with free spatial edges. The sublinear rectangle exponent in (5) will make the losses summable over grid scales.
+
 For each first coordinate $i$ transport a root color to $(i,0,0,0)$ along axis 1 at time zero. For that $i$ extend it on the transverse box $[0,8J]^2\times[0,J]$ in directions $2,3,t$ by the following rule. On the grid of spacing $J$ transport by coordinate paths from the transverse origin. At each halving of grid size, use ordinary multilinear interpolation of the coarser corner values, first transporting each corner color to the new point by coordinate paths inside the cell. At a cell face use only corners in that face, so choices agree. Use the same order of axes throughout, and the reflected construction for negative time. Write $R_x$ for the resulting linear map from root colors at vertex $x$. Its norm is at most one. At $t=0$ only initial-row links are used. Each transport in the average differs from a coordinate path rotation by at most $C\epsilon J^{3/4}$ in second norm. Indeed sort the successively smaller runs from the end, then include the corner transport, as in §2.
 
 For neighboring transverse vertices $x,y$,

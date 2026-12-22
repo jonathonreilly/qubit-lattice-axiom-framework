@@ -1,0 +1,4 @@
+{'': [Fraction(-4, 1), Fraction(10, 1)], 'A': [Fraction(12, 1), Fraction(-30, 1)], 'AA': [Fraction(-8, 1), Fraction(20, 1)], 'AAD': [Fraction(-22, 1), Fraction(89, 1)], 'AD': [Fraction(22, 1), Fraction(-53, 1)], 'E': [Fraction(-31, 2), Fraction(101, 4)], 'EE': [Fraction(-19, 1), Fraction(69, 2)], 'EEE': [Fraction(-4, 1), Fraction(8, 1)]}
+{'e': (Fraction(-22, 3), Fraction(-170, 9)), 'a': (Fraction(4, 1), Fraction(9, 1)), 'ad': (Fraction(0, 1), Fraction(-11, 3)), 'se': (Fraction(10, 3), Fraction(34, 3))}
+double, simple (Fraction(0, 1), Fraction(-20, 9))
+niceness 10 peak RSS bytes 17104896

@@ -1,0 +1,9 @@
+('\\[', '\\]') 37 37
+('\\(', '\\)') 430 430
+('\\begin{', '\\end{') 3 3
+Kernel sources and logs match Tensor 6 fffa1f33611908a191bbd9c379a6be65254aad8be2970c785b562ad385e43725
+Kernel sources and logs match Residue 10 eb5dc0ba2bfa616a7a727251e8eba8d4b8caed1a867b382943d95f8e1fff9c57
+Memory gates and local links present
+Niceness 10 peak RSS bytes 18808832
+Answer lines 435 bytes 71181
+SHA256 7ff5d2f3353486c42d73665ae085909a6248f7bb4084f953da9ce07596442c27

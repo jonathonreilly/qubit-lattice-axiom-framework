@@ -1,0 +1,24 @@
+'Curl2539.treeD' depends on axioms: [propext]
+'Curl2539.crossedAD' depends on axioms: [propext]
+'Curl2539.crossedBC' depends on axioms: [propext]
+'Curl2539.centralFace' depends on axioms: [propext]
+'Curl2539.lastFace' depends on axioms: [propext]
+'Curl2539.coding' does not depend on any axioms
+        3.29 real         3.12 user         0.16 sys
+          1110114304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               69880  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                1583  involuntary context switches
+         42097692592  instructions retired
+         14173380076  cycles elapsed
+           547759120  peak memory footprint

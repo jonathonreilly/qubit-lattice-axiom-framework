@@ -1,0 +1,9 @@
+'Wick2541.count_t1t1' depends on axioms: [propext]
+neg_wick2.lean:589:94: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (same (classVal clsT1T1 inj2 2 8 0 6) (litEval lit_t1t1_0_6) = true) = true →
+    decide (same (classVal clsT1T1 inj2 2 8 0 6) (litEval lit_t1t1_0_6) = true) = true
+'Wick2541.t1t1_0_6' depends on axioms: [propext, sorryAx]

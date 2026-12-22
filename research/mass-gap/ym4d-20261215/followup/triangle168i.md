@@ -23,7 +23,7 @@ Indeed the southern triangles $SME,SMW$ are joined along the two identified oute
 View $H$ as a vector on three lists with product reference measure. Its unnormalized one-leg Gram operators on $u,x$ will be denoted by $D,G$. At fixed pins,
 $$
  D=C_{tpl}\quad\text{at level 0},\qquad
-                     \operatorname{Tr} G^2\le \exp(4F+B P_0).          \tag{3}
+                     \operatorname{Tr} G^2\le \exp(2F+B P_0).          \tag{3}
 $$
 For the first identity glue two copies on $x$, then identify the $MN$ legs. This is the rising split of AT with right-angle pin $p$ and hypotenuse endpoints $t,l$. An orientation change on a common list is an orthogonal change of coordinates. For the second, take the other Gram on the pair $(u,z)$ instead of $x$. It is one open square with the off-diagonal pin duplicated. Its squared Hilbert–Schmidt norm is at most the supremum defining $P_0$. Here $F=Bm^2 f_h$ as in AT.
 
@@ -47,9 +47,9 @@ At either level $i=0,1$, AT (1) bounds the fourth log moment at every pin choice
 $$
  Y^3 \le
  e^{4F+2B Q_0+cBb}\,
- e^{4F+B P_0}\,
+ e^{2F+B P_0}\,
  Y^{1/2} e^{4F+B Q_1+cBb}.
 $$
-Divide by $Y^{1/2}$, take twice the log and subtract $20F$. Taking the supremum gives (1) by AT. No lower on conditional eigenvalues or common maximizer across pin choices entered.
+The three bulk exponents sum to $10F$. Divide by $Y^{1/2}$, take twice the log and subtract $20F$. Taking the supremum gives (1) by AT. No lower on conditional eigenvalues or common maximizer across pin choices entered.
 
 The loss in (4) tests the *joint* distribution of the two eigenvalue lists under $H$. Arbitrary replacement by independent samples would change the inequality's input. A check of (2) at unequal pins, the directions of the two free lists and the factor $5$ in (1) is requested.

@@ -1,0 +1,25 @@
+a=1.5 x=0.001    n=3.999000 Var=4.000000 [2.5,4.0] x+n-(1+2a)=5.000e-07 ok=True ids=True
+a=1.5 x=0.01     n=3.990050 Var=3.999950 [2.5,4.0] x+n-(1+2a)=4.999e-05 ok=True ids=True
+a=1.5 x=0.1      n=3.904939 Var=3.995158 [2.5,4.0] x+n-(1+2a)=4.939e-03 ok=True ids=True
+a=1.5 x=0.5      n=3.609695 Var=3.908881 [2.5,4.0] x+n-(1+2a)=1.097e-01 ok=True ids=True
+a=1.5 x=1        n=3.370441 Var=3.751450 [2.5,4.0] x+n-(1+2a)=3.704e-01 ok=True ids=True
+a=1.5 x=2        n=3.102349 Var=3.477781 [2.5,4.0] x+n-(1+2a)=1.102e+00 ok=True ids=True
+a=1.5 x=5        n=2.809245 Var=3.061918 [2.5,4.0] x+n-(1+2a)=3.809e+00 ok=True ids=True
+a=1.5 x=10       n=2.669889 Var=2.823350 [2.5,4.0] x+n-(1+2a)=8.670e+00 ok=True ids=True
+a=1.5 x=50       n=2.536759 Var=2.572785 [2.5,4.0] x+n-(1+2a)=4.854e+01 ok=True ids=True
+a=1.5 x=200      n=2.509328 Var=2.518610 [2.5,4.0] x+n-(1+2a)=1.985e+02 ok=True ids=True
+a=1.5 x=1000     n=2.501873 Var=2.503744 [2.5,4.0] x+n-(1+2a)=9.985e+02 ok=True ids=True
+a=1.5 x=10000    n=2.500187 Var=2.500375 [2.5,4.0] x+n-(1+2a)=9.999e+03 ok=True ids=True
+a=2.5 x=0.001    n=5.999000 Var=6.000000 [3.5,6.0] x+n-(1+2a)=2.500e-07 ok=True ids=True
+a=2.5 x=0.01     n=5.990025 Var=5.999975 [3.5,6.0] x+n-(1+2a)=2.500e-05 ok=True ids=True
+a=2.5 x=0.1      n=5.902497 Var=5.997509 [3.5,6.0] x+n-(1+2a)=2.497e-03 ok=True ids=True
+a=2.5 x=0.5      n=5.560832 Var=5.942141 [3.5,6.0] x+n-(1+2a)=6.083e-02 ok=True ids=True
+a=2.5 x=1        n=5.228810 Var=5.803597 [3.5,6.0] x+n-(1+2a)=2.288e-01 ok=True ids=True
+a=2.5 x=2        n=4.783953 Var=5.465655 [3.5,6.0] x+n-(1+2a)=7.840e-01 ok=True ids=True
+a=2.5 x=5        n=4.201334 Var=4.744793 [3.5,6.0] x+n-(1+2a)=3.201e+00 ok=True ids=True
+a=2.5 x=10       n=3.892729 Var=4.241190 [3.5,6.0] x+n-(1+2a)=7.893e+00 ok=True ids=True
+a=2.5 x=50       n=3.585730 Var=3.669673 [3.5,6.0] x+n-(1+2a)=4.759e+01 ok=True ids=True
+a=2.5 x=200      n=3.521765 Var=3.543420 [3.5,6.0] x+n-(1+2a)=1.975e+02 ok=True ids=True
+a=2.5 x=1000     n=3.504371 Var=3.508737 [3.5,6.0] x+n-(1+2a)=9.975e+02 ok=True ids=True
+a=2.5 x=10000    n=3.500437 Var=3.500875 [3.5,6.0] x+n-(1+2a)=9.998e+03 ok=True ids=True
+violations 0

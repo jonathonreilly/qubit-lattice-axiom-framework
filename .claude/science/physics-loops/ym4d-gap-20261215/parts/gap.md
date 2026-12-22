@@ -5,6 +5,8 @@ lease_until: 2026-12-22T21:55:28Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 169i.** [Choice and prior search](../prior/round169i.md). Test the opposite-pair purity through a rotation and an exchange on one seam. Keep the signed heat at both sizes and test the propagation of the angular spectrum.
+
 **22 December 2026 UTC, round 168i handoff.** [Proofs, controls, failed comparison and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources168i.md). AT turns the fourth moment, TM tests both spectra on one triangle and ES improves the IH heat power to $0.183321<p<0.183322$. SV prices the signed difference on the SQ short-period input. LF gives a positive floor for the entire unsigned numerator even with pins averaged. Compare the two opposite-list pairings in LF (4) across both sizes, keeping the half-shifts of SV (3). The physical exponential, nontrivial total match and unique vacuum remain unresolved. All 13 obligations remain open. One integration writer, OpenAI Codex, pending independent checks.
 
 **22 December 2026 UTC, round 168i.** [Selection and search](../prior/round168i.md). Keep the spectrum of the whole partially closed square through a turn. Test its fourth moment against tiling, then test the actual loss in the signed comparison across scales.

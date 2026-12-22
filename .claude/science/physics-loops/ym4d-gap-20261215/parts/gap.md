@@ -668,7 +668,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 - argued: IF170i given FR62 (1)–(2), its sphere expansion and SH170i for (2) -> force-rate, suppression on the actual geometric tilt uniformly in display noise
 
-- argued: GF170i by the explicit regulated scalar lattice calculation -> noisy-period, massless control for both neighboring comparisons and the unequal-arc score
+- argued: GF170i given the explicit regulated scalar lattice calculation -> noisy-period, massless control for both neighboring comparisons and the unequal-arc score
 
 - argued: SC170i given SH170i, SM170i, PS167i, MT169i (3), AT168i, RN169i (8), OP169i, FR62 and CI62 -> force-rate, all rectangle aspects and both signed differences at the new power
 

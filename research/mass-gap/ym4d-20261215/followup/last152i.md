@@ -76,3 +76,50 @@ $$
 by the third-order Taylor remainder and (5). The other factors have modulus at most one. The total error is $O_t(r^{-1/2})$. For the comparison Gaussian product use the Lipschitz bound on $e^{-x}$ for $x\ge0$ and (5). This proves (3). Combining the same eighth-moment estimate for the full bilinear sum with Minkowski and (5) gives $E Z^4\le C\mu^4$, so the $\beta/J^3$ term of (1) improves to $\mu$ in the regime of (3).
 
 **Implication for fixed functions.** Every fixed bounded continuous function of $Q_*/\sqrt\mu$ converges in law to its value on the isotropic Gaussian of covariance $I_3/3$. This follows from (3) by characteristic functions. After centering, the norm of its projection on $\Pi_\rho$ tends to zero for every fixed $\rho>0$. Indeed finite linear combinations of the characters have this property by (3) and conditioning against a reading one step away. They are dense in Gaussian second norm by uniqueness of the Fourier transform of a finite measure. The squared approximation error for each fixed combination converges by weak convergence, proving the claim by contraction. If the limiting variance is positive the same holds after division by the true standard deviation. Radial functions give gauge-invariant neutral examples. This argument makes no assertion for arbitrary cutoff-dependent decoders or for nontrivial continuum matching.
+
+## 4. Uniform test against bounded decoders, even in slow states
+
+There is a stronger conclusion in the same regime. Write $\omega=\beta\log(J)/J$, $U=Q_*/\sqrt\mu$ and let $\gamma$ be the centered Gaussian of covariance $I_3/3$. In total variation, for every fixed pair of neighboring rows $X_{-1},X_1$ with the usual positive bridge law,
+$$
+    \|\mathcal L(U\mid X_{-1},X_1)-\gamma\|_{\rm TV}
+                                      \le C\omega^{1/3} .            \tag{6}
+$$
+In particular for **any** cutoff-dependent Borel function $|f|\le1$,
+$$
+      \|\Pi_\rho M_{f(U)-\gamma f}\Pi_\rho\|_{\rm op}
+                                 \le C\rho^{-2}\omega^{1/3},         \tag{7}
+$$
+where $M$ denotes multiplication. This controls all matrix elements in the band with no rank factor. The constant in (6) need not work for a conditioning that fixes most links of the measured row.
+
+First, (5) holds uniformly after fixing the neighboring rows. The conditional row and the intervening temporal links have exactly the two-step bridge density. Every use of the true law in (5) conditions on the complement of links in the central row, where the six-face pole bound is uniform. The connector resampling uses its own complement and does **not** keep $\mathcal E_*$ fixed. The uniform estimates therefore hold also with the two neighboring rows fixed throughout. Recall that $K_y$ is an explicit connector function even though defined by the auxiliary $H$.
+
+Condition on $\mathcal E_*$ and replace its retained products by independent Haar at cost at most $\delta$ in total variation. In this comparison experiment keep the original marginal on the exterior. Then condition on the second family of Haar products in LR §3. The vector $U$ now has the form
+$$
+      U=\sum_i D_i A_i,\qquad
+      K'=\tfrac14\sum_i D_iD_i^t,\qquad
+      b=\max_i\|D_i\|^2 ,
+$$
+with independent uniform sphere vectors $A_i$ in four dimensions. The $D_i$ are fixed real three-by-four matrices at this last conditioning. Conditional on the exterior alone, the plane contributions $K'_y$ to $K'$ are independent with means $K_y/\mu$. Moreover $(\operatorname{tr}K'_y)^2$ is bounded by the conditional fourth moment of $Q_y/\sqrt\mu$ by Jensen. Thus by (5) and the bilinear moment estimate,
+$$
+ E\left\|K'-\sum_y K_y/\mu\right\|_F^2+E b^2
+      \le C\sum_y E(\operatorname{tr} K'_y)^2\le C/r .
+$$
+The expectations are in the comparison experiment with the neighbors fixed. Here $b\le4\max_y\operatorname{tr} K'_y$. Therefore for $D=\|K'-I_3/3\|_F+b$ one has $E D^2\le C\omega$.
+
+For completeness the conditional total variation distance to $\gamma$ at fixed matrices is bounded by $C D^{2/3}$. It suffices to show this for $D$ below a small absolute threshold. Then $K'$ is bounded above and below by positive absolute multiples of the identity. Write $\varphi(u)$ for the characteristic function of a uniform unit four-vector. It satisfies
+$$
+       |\varphi(u)|\le(1+c|u|^2)^{-1/2},\qquad
+       \log\varphi(u)=-|u|^2/8+O(|u|^4)\quad\text{near zero}.
+$$
+The expansion uses symmetry and the second moment. For large argument integrate the density proportional to $\sqrt{1-x^2}$ on $[-1,1]$ by parts, using its integrable derivative. The modulus is strictly below one away from zero, giving the global bound by compactness on intermediate radii. Consequently
+$$
+ \prod_i|\varphi(D_i^t t)|
+        \le(1+c b|t|^2)^{-c'/b} .
+$$
+Indeed $\sum_i|D_i^t t|^2=4t^tK't\ge c''|t|^2$ and each term is at most $b|t|^2$, so use the chord lower for the concave logarithm. For $|t|\le c_0/\sqrt b$ the product differs from $\exp(-t^tK't/2)$ by at most $C b|t|^4 e^{-c|t|^2}$ by summing the log remainders, with $c_0$ small. Beyond this radius the integral of the product bound is at most $C b^{-3/2}e^{-c/b}$ by scaling by $\sqrt b$ and using half the exponent for integrability. Fourier inversion now bounds the sup norm of the difference from the target density by $C D$, including the covariance change via integration of $C D |t|^2 e^{-c|t|^2}$. Both distributions have bounded sixth moments by the independent linear sum estimate in LR §3. Integrate over the ball of radius $D^{-1/9}$ and use the sixth moments outside to obtain $C D^{2/3}$.
+
+Average this bound and restore the original conditional product law at cost $\delta$. This proves (6). To obtain (7), write two band vectors as $P g,P h$ with preimage norms at most $\rho^{-1}$ times the respective norms. Their matrix element equals
+$$
+ E[\overline{g(X_{-1})}(f(U)-\gamma f) h(X_1)]
+$$
+by reversibility and the conditional independence of the two neighbors given the central row. Apply (6) and Cauchy. In particular every unit vector in this band gives the same asymptotic law for this rescaled reading under its squared stationary weight. Taking one vector to be the vacuum also controls centered projections of bounded decoders. A vanishing variance may still be amplified by an unbounded normalization. Neither this test nor a Gaussian limit at a single time implies a spectral gap.

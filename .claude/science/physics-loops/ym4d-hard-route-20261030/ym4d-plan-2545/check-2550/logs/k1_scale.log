@@ -1,0 +1,6 @@
+fixed c: joint price c E v'Mv per row, maximised over the number of links d
+  c=1e-02: max joint=0.725 at d=10 ; 2 log(1/c)=9.2 ; joint/log(1/c)=0.1575
+  c=1e-04: max joint=1.529 at d=20 ; 2 log(1/c)=18.4 ; joint/log(1/c)=0.1660
+  c=1e-06: max joint=2.231 at d=30 ; 2 log(1/c)=27.6 ; joint/log(1/c)=0.1615
+  c=1e-08: max joint=3.093 at d=38 ; 2 log(1/c)=36.8 ; joint/log(1/c)=0.1679
+  c=1e-10: max joint=3.921 at d=48 ; 2 log(1/c)=46.1 ; joint/log(1/c)=0.1703

@@ -1,0 +1,4 @@
+'Route2.constants' does not depend on any axioms
+'Route2.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Route2.timeCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Route2.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+2 b0 = 0.37151
+  r= 2  beta=7.612e+07  log(1/a)=2.049e+08   r(beta) >= 2, (K17) defined
+  r= 4  beta=1.414e+09  log(1/a)=3.806e+09   5/r^2 < 1 (second route)
+  r= 6  beta=7.736e+09  log(1/a)=2.082e+10   449/r^2 < 16, top of the free lattice spectrum
+  r=22  beta=1.730e+12  log(1/a)=4.658e+12   449/r^2 < 1 (source)
+  beta=1.8e+12 r=22 theta=0.928  log10 of the bound (K16)=-302.4  needed -306.4 for beta^-25 | 898 beta/r^2=3.34e+12 (must be <= 1 for (K12)) | r/(30 sqrt(beta))=5.5e-07 | correction 12672 r^3/beta^8=1.2e-90
+  beta=1.0e+13 r=32 theta=0.438  log10 of the bound (K16)=-395.5  needed -325.0 for beta^-25 | 898 beta/r^2=8.77e+12 (must be <= 1 for (K12)) | r/(30 sqrt(beta))=3.4e-07 | correction 12672 r^3/beta^8=4.2e-96
+  beta=1.0e+15 r=102 theta=0.0432  log10 of the bound (K16)=-365.7  needed -375.0 for beta^-25 | 898 beta/r^2=8.63e+13 (must be <= 1 for (K12)) | r/(30 sqrt(beta))=1.1e-07 | correction 12672 r^3/beta^8=1.3e-110
+  beta=1.0e+20 r=1696 theta=0.000156  log10 of the bound (K16)=-481.8  needed -500.0 for beta^-25 | 898 beta/r^2=3.12e+16 (must be <= 1 for (K12)) | r/(30 sqrt(beta))=5.7e-09 | correction 12672 r^3/beta^8=6.2e-147
+  c0=0.1736  C=c0^-4 e^48=7.727e+23

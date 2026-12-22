@@ -1,0 +1,16 @@
+check-2550/num/chess2d_probe.py:21: RuntimeWarning: divide by zero encountered in scalar divide
+  if not (o<=a*(1+1e-10) and o<=e): print("  flagged: beta=%g N=%d h=%g  one=%.17g root=%.17g one/root-1=%.3e  explicit=%.3e"%(b,N,h,o,a,o/a-1,e))
+quadrature 4000, characters 160
+  flagged: beta=64 N=6 h=1.2  one=4.1205673902160332e-20 root=0 one/root-1=inf  explicit=2.521e-10
+quadrature 8000, characters 300
+  flagged: beta=64 N=6 h=1.2  one=4.2828702050758382e-20 root=0 one/root-1=inf  explicit=2.521e-10
+independent recomputation (Bessel series + Simpson) at beta=1
+  N=2 h=0.3 one/root-1 = -8.473698e-06
+  N=2 h=0.7 one/root-1 = -7.264914e-04
+  N=2 h=1.2 one/root-1 = -5.206264e-03
+  N=4 h=0.3 one/root-1 = -1.298905e-12
+  N=4 h=0.7 one/root-1 = -4.628269e-11
+  N=4 h=1.2 one/root-1 = -2.014533e-10
+  N=6 h=0.3 one/root-1 = -9.794802e-25
+  N=6 h=0.7 one/root-1 = -2.064908e-23
+  N=6 h=1.2 one/root-1 = -8.402650e-23

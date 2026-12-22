@@ -1,0 +1,27 @@
+Check 2550. Numerical guide: models and failure criteria fixed BEFORE the runs.
+A number here is a guide, never a proof step.
+
+G1  (K1), common hidden sign, d real links. Solve the one-dimensional weighted equation for u(s).
+    Predictions from a Kramers-flux argument (mine, not the source's): with g = (3 pi/4)/(2+3 pi/4),
+    r -> 1-g, J = (1-g)/2, joint/d -> (pi/2) J^2, diagonal -> (pi/2) J^2.
+    FAIL if r tends to 0, if joint/d tends to 0, if diagonal exceeds 1, or if joint/diagonal differs from d.
+G2  (K3) reserve. (a) Exact character sums for SU(2) in 1+1 dimensions (two incident plaquettes, so the
+    same proof gives beta/2 per arc), read from the Hessian of the marginal, not from the covariance.
+    (b) Monte Carlo on the actual 3+1 dimensional arc with frozen end rows (six incident plaquettes, beta/6 per arc).
+    FAIL if any one-link direction falls below the bound beyond the statistical or rounding error.
+G3  (K4)-(K8), (K9), (K11), (K14) on a circle-valued chain that is not log-concave (frustrated far end).
+    One-form operator solved directly, scalar operator diagonalised separately.
+    FAIL if the variance identity is off beyond discretisation error, or any inequality is violated.
+G4  (K9), (K13) constants on a Gaussian 3+1 dimensional arc with a frozen indefinite correction (matrix algebra).
+    FAIL if P_high > 2 P_box, or if the box price exceeds the local bound.
+G5  (K15) in two dimensions, where the plaquette law on the torus is an exact character sum.
+    FAIL if the one-plaquette probability exceeds the V-th root of the fully decorated one.
+Direction of each guide: a violation refutes the stated inequality in that model; agreement proves nothing.
+
+Added later, before the run of route2.py:
+G6  My second route to the paid band (time cut only, exponential spatial weights, no spatial boxes). Matrix algebra, frozen correction.
+    With s the shift, theta_1 = 4/r^2 + s, D_0 = W_r + s on layers 1..r with the whole space, V = correction on bad slots, p = (D_0+V)^-1 b:
+    (a) |1_{>=theta_1} F|^2 <= 2 <b, D_0^-1 b>;
+    (b) for every layer k and centre l0: sum_i e^{-2 eta d(i,l0)} |p_ki|^2 <= sum_i e^{-2 eta d(i,l0)} |b_i|^2 at the eta that the proof allows;
+    (c) <b, D_0^-1 b> <= sum_i |b_i|^2 (1 + (1+w/s) w eps_i), eps_i = sum over bad slots of e^{-2 eta d}, w = sup V.
+    FAIL if any of the three is violated beyond rounding. Control: (b) must break when eta is taken much too large, or the test has no power.

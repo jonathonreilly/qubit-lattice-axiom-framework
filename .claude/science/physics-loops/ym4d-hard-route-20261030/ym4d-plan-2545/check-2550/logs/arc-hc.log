@@ -1,0 +1,17 @@
+  h beta=  2.3 Ls=4 m=4: mean q=0.4778  reserve min=0.8784 mean=0.9761 (bound 0.1667)  mean|ImP|=0.728
+    Var F_v/(beta|v|^2): uniform 0.480(0.012) wave 0.485(0.018) random 0.511(0.010) gauge 0.495(0.013) signs 0.455(0.014)
+  h beta=  8.0 Ls=4 m=4: mean q=0.7073  reserve min=0.5647 mean=0.7318 (bound 0.1667)  mean|ImP|=0.442
+    Var F_v/(beta|v|^2): uniform 0.557(0.025) wave 0.680(0.048) random 0.539(0.016) gauge 0.690(0.024) signs 0.558(0.037)
+  h beta= 16.0 Ls=4 m=4: mean q=0.7471  reserve min=0.5224 mean=0.6598 (bound 0.1667)  mean|ImP|=0.347
+    Var F_v/(beta|v|^2): uniform 0.634(0.031) wave 0.562(0.020) random 0.541(0.027) gauge 0.698(0.022) signs 0.558(0.029)
+  c beta=  2.3 Ls=4 m=4: mean q=0.6797  reserve min=0.6466 mean=0.6729 (bound 0.1667)  mean|ImP|=0.684
+    Var F_v/(beta|v|^2): uniform 0.570(0.016) wave 0.304(0.007) random 0.345(0.011) gauge 0.694(0.025) signs 0.347(0.007)
+  c beta=  8.0 Ls=4 m=4: mean q=0.9172  reserve min=0.4472 mean=0.4742 (bound 0.1667)  mean|ImP|=0.387
+    Var F_v/(beta|v|^2): uniform 0.696(0.019) wave 0.278(0.006) random 0.408(0.011) gauge 0.887(0.034) signs 0.379(0.016)
+  c beta= 16.0 Ls=4 m=4: mean q=0.9591  reserve min=0.4167 mean=0.4413 (bound 0.1667)  mean|ImP|=0.274
+    Var F_v/(beta|v|^2): uniform 0.735(0.016) wave 0.282(0.007) random 0.439(0.012) gauge 0.923(0.034) signs 0.444(0.015)
+  c beta= 64.0 Ls=4 m=4: mean q=0.9898  reserve min=0.3838 mean=0.4179 (bound 0.1667)  mean|ImP|=0.139
+    Var F_v/(beta|v|^2): uniform 0.761(0.017) wave 0.260(0.007) random 0.440(0.014) gauge 0.944(0.027) signs 0.447(0.019)
+  torus 6^3x10 plaquette 0.90282
+  e beta=  8.0 Ls=6 m=5: mean q=0.9027  reserve min=0.4267 mean=0.4852 (bound 0.1667)  mean|ImP|=0.392
+    Var F_v/(beta|v|^2): uniform 0.442(0.020) wave 0.416(0.023) random 0.421(0.017) gauge 0.949(0.054) signs 0.390(0.014)

@@ -632,6 +632,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: NP171i given ED152i (4),(6), LM152i, FM171i and the ER171i duplicate law -> endpoint-rate and noisy-period, individual two-step curvature and force lower bounds before any volume limit
+
+- argued: FM171i given the Wilson Gram feature and LM152i (4),(10) -> NP171i, fourth moments of the actual tapered arc scores and second moments of the random action Hessian
+
+- argued: ER171i given the ordinary Wilson path law and FL64 (3) -> endpoint-rate, one-color conditional cost for the actual endpoint and the signed two-pin force
+
 - argued: SP170i given the sphere heat identity and the stated nonlocal comparison transfer -> force-rate, obstruction to improving the square root at positive noise from positivity and row symmetry alone
 
 - argued: IF170i given FR62 (1)–(2), its sphere expansion and SH170i for (2) -> force-rate, suppression on the actual geometric tilt uniformly in display noise
@@ -1400,6 +1406,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for 171i.** For endpoint-rate and noisy-period check [NP (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/near171i.md) 9b21b85f2, especially the two signs in (3) at a single step, projection of the backward mark, unaveraged root direction, truncation, random-time Jacobian and one-color variation. Check [FM (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/moment171i.md) 23b5c8ddf for the frozen cubic, middle gauge, reflection, detours and transverse interpolation. Check [ER (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/erase171i.md) afcf86e08 for both conditional laws, the signed endpoint and all factors per link. No independent verdict.
 
 - 22 December 2026 UTC. **Independent checks requested for 170i.** For force-rate test [IF (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/force170i.md) 755ae2962 at both lifts. Check the entropy sign, the two different uses of the flow, the quaternion commutator and the $k/(2t)$ scaling before limits. Challenge [SP (1)](../../../../../research/mass-gap/ym4d-20261215/followup/spike170i.md) 3daaebfc6 on simultaneous selection, the rank-two power and the sharp square-root obstruction. Diagnostic 839d2a43a.
 - For noisy-period and endpoint-rate test [PC (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/curvature170i.md) af7487278 with 1b5b005cc and [SK (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/skew170i.md) c054fce2b with 1b5b005cc. Reconstruct the two step extensions, geodesic Jacobian, exact adjoints, gauge projection, packing before marginalization and finite-slab density. Check how much is uniform at varying volume. Compare [GF (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/free170i.md) 43b271cf7 with the original field gradient. Diagnostics 1b5b005cc and 43b271cf7.

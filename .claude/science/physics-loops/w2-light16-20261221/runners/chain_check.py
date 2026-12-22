@@ -2,6 +2,7 @@
 h(l): kinetic sin(l) on a0; heavy links D*b_k^+(a_k - T_k a_{k-1}) + h.c.; difference links T vanish at l=0.
 Also an on-site bilinear between nearest-neighbour copies (an extra odd kinetic term), as in the construction.
 Prints the light eigenvalue and the light amplitude on the last field; halving l should divide the latter by 2^R."""
+AUDIT_TIMEOUT_SEC = 120
 from decimal import Decimal as Dc, getcontext
 getcontext().prec=50
 class Z:
@@ -55,6 +56,10 @@ for pairs in (1,2,3):
     last=None
     for k in range(5):
         l=Dc('.2')/2**k; H,e=build(l,Dc(5),Dc('.2'),pairs); E,x=light(H); a=x[e].n2().sqrt()
-        print('  l=%.5f  E/l=%.8f  amp=%.3e  ratio=%s'%(l,E/l,a,'-' if last is None else '%.4f (2^R=%d)'%(last/a,4**pairs))); last=a
-H,e=build(Dc(0),Dc(5),Dc('.2'),2); print('E(0), symmetric couplings: %.1e'%light(H)[0])
-H,e=build(Dc(0),Dc(5),Dc('.2'),2,broken=True); print('E(0), oddness broken (control): %.4f'%light(H)[0])
+        print('  l=%.5f  E/l=%.8f  amp=%.3e  ratio=%s'%(l,E/l,a,'-' if last is None else '%.4f (2^R=%d)'%(last/a,4**pairs)))
+        if last is not None and abs(last/a/4**pairs-1)>.01: raise SystemExit('FAIL: ratio')
+        last=a
+H,e=build(Dc(0),Dc(5),Dc('.2'),2); E=light(H)[0]; print('E(0), symmetric couplings: %.1e'%E)
+if abs(E)>Dc('1e-40'): raise SystemExit('FAIL: light level at zero')
+H,e=build(Dc(0),Dc(5),Dc('.2'),2,broken=True); E=light(H)[0]; print('E(0), oddness broken (control): %.4f'%E)
+if abs(E)<Dc('.01'): raise SystemExit('FAIL: control did not move the level')

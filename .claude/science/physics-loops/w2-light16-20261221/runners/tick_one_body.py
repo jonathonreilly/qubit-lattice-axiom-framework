@@ -3,6 +3,7 @@ Tick u(p) = palindromic product of exp(-i tau h_a), a = on-site part and shift p
 Prints: size of h_tau - h; light band at p = 0; scalar part; oddness; velocity matrix; light amplitude on a filtered leg (R = 2)
 before and after the O(tau^2) correction by unfiltered copies. Control: a broken mirror symmetry must move the band.
 """
+AUDIT_TIMEOUT_SEC = 120
 import numpy as np
 I2=np.eye(2); S=[np.array([[0,1],[1,0]],complex),np.array([[0,-1j],[1j,0]]),np.array([[1,0],[0,-1]],complex)]
 EPS=.3; DEL=6.

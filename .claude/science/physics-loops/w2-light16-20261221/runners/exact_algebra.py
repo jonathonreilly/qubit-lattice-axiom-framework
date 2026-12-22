@@ -1,5 +1,6 @@
 """Exact checks for part w2h, section 0 and W2.1. Integer arithmetic only, standard library only.
 S = even exterior algebra of C^5. Complexified vector X = sum_i (z_i d_i + w_i d_i^+), with w = conj(z) on real vectors, |X|^2 = sum z_i w_i."""
+AUDIT_TIMEOUT_SEC = 120
 import itertools
 n=5; D=1<<n; even=[a for a in range(D) if bin(a).count('1')%2==0]; ix={a:i for i,a in enumerate(even)}
 def cre(i):
@@ -85,3 +86,5 @@ for g,a,b in gens:
 res['dim Sym^2(16)^Spin(10)']=nullity(G); res['dim Sym^2(16)^U(5)']=nullity(Uj); res['dim Sym^2(16)^SU(5) (control, expect 1)']=nullity(su5)
 print('charges of 1,10,5bar under 5-2k:',sorted({5-2*degree(a) for a in even}))
 for k,v in res.items(): print(k,':',v)
+want=[True,True,True,0,0,1]
+if list(res.values())!=want: raise SystemExit('FAIL: expected '+str(want))

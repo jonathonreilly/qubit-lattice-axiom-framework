@@ -1,0 +1,30 @@
+===== runner cache v1 =====
+runner: research/chirality-light-16/runners/static_register_tick.py
+runner_sha256: 58197e27fa4f97c00cb5e3b642da09b96e940961c776c22fc94284189eb05860
+timeout_sec: 300
+exit_code: 0
+elapsed_sec: 64.72
+status: ok
+----- stdout -----
+PASS no invariant in Sym^2(S) = L1 + (L5)_+ for the finite group: {1: 0, 5: 0}
+PASS S irreducible: one invariant in S x S* = L0 + L2 + L4: {0: 1, 2: 0, 4: 0}
+PASS eps=0.4 u_0(0)=1 (2e-17), linear term 2i sin(KAP eps) gamma sigma.p (2e-09)
+PASS   control, untuned angle: linear mixing 8.8e-02
+PASS eps=0.1 u_0(0)=1 (7e-16), linear term 2i sin(KAP eps) gamma sigma.p (2e-10)
+PASS   control, untuned angle: linear mixing 3.9e-02
+PASS Clifford map of the small model
+PASS unitary: |u^+ u v - v| = 2e-13
+quasi-energies |theta|/eps, N = 8; free light Weyl 0.998 |p|: first shell 0.679 (128 levels), second 1.300
+ uniform X: levels 1..128 in [0.647, 0.685], level 129 at 1.260
+PASS uniform X: 128 light levels in the first shell
+ control, no pairing: levels 1..256 in [0.772, 0.838], level 257 at 1.781
+PASS control: without pairing the first shell is doubled (light mirror)
+ uniform X: lowest heavy level 2.147
+ random registers 0 (K = 4, least norm before normalizing 0.39): levels 1..128 in [0.602, 0.714], level 129 at 1.103   (32 s)
+PASS random registers 0: 128 light levels, then a gap
+ random registers 1 (K = 4, least norm before normalizing 0.42): levels 1..128 in [0.609, 0.712], level 129 at 1.132   (31 s)
+PASS random registers 1: 128 light levels, then a gap
+ALL PASS
+
+----- stderr -----
+

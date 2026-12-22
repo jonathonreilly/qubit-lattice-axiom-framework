@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [FT147i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.md) estimates the two raw ratios at $\beta\ge(3s)^{512}$ directly. $\log G=O(1)$ and $\log A\sim(\pi^2/15)(s/B)^3$ if both $B$ and $s/B$ grow. On UF137 (7)'s additional inputs, (12) removes the residual holonomy term from both balanced upper bounds at all couplings. The asymptotic regime does not establish the matched test. [Matrix checks](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.py).
+
 **22 December 2026 UTC.** [BT147i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.md) rules out paying PI's conditional information with $O(\log A)$ using positivity of time transfer alone. A continuous time graph law has $A\asymp(L/\log L)^8$, large pin information, and limiting sign returns $\sim c t^{-8}$. A common return violates the required joint moment estimate. This example lacks Wilson locality. [Walk tests](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.py).
 
 **22 December 2026 UTC.** [HF147i (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.md) cuts one temporal step at the square root of the convolution. A product of skew changes has a positive paired integral and a norm controlled by one inverse per active plaquette. This gives an absolute lower $\log A\ge b s^3e^{-D_*B}$ for every $\beta\ge1$ at the stated sizes, in lattice units. [Product tests](../../../../../research/mass-gap/ym4d-20261215/followup/half147i.py). A test of physical extent would need control of the longer inverse or a different cost. No such upper proved.
@@ -518,7 +520,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
-- argued: BT147i finite graph counterexample -> matched-edge, failure of a universal replacement of the PI147i conditional information price by balanced heat under time transfer positivity
+- argued: FT147i given the ordinary Wilson torus, with UF137 (7) additionally for (12) -> joint-heat and matched-edge, weak-coupling finite ratios and uniform power bounds
+
+- argued: BT147i given the finite graph family in branch147i -> matched-edge, failure of a universal replacement of the PI147i conditional information price by balanced heat under time transfer positivity
 
 - argued: HF147i given the finite Wilson transfer and BL132i one-link and variance estimates -> subcubic-heat and matched-edge, balanced log trace at least $b s^3 e^{-D_* B}$ uniformly in $\beta\ge1$ for $B=2a$ and $n\ge 2a+2$
 

@@ -279,6 +279,41 @@ def heat():
         wrong = multiply(wrong, compressed)
 
 
+def nested():
+    # 24-cell cubature. Sign symmetry kills odd powers and the degree-four
+    # diagonal and mixed coordinate moments are 1/8 and 1/24.
+    nodes = [tuple(float(i == j)*s for i in range(4))
+             for j in range(4) for s in (-1, 1)]
+    nodes.extend(product((-.5, .5), repeat=4))
+    assert sum(z[0]**4 for z in nodes) == 3
+    assert sum(z[0]**2*z[1]**2 for z in nodes) == 1
+
+    def chi(n, q):
+        a, b = 0., 1.
+        for _ in range(n):
+            a, b = b, 2*q[0]*b-a
+        return b
+
+    error = canceled = 0.
+    for seed in range(10):
+        a, b, c, d, g = [quat(89*seed+i) for i in range(5)]
+        p = prodq([a, c, adj(b), adj(d)])
+        q = prodq([a, g, adj(b), adj(d)])
+        v = mul(adj(c), g)
+        canceled = max(canceled, abs(mul(adj(p), q)[0]-v[0]))
+        for i in range(6):
+            for j in range(6-i):
+                actual = fsum(chi(i, y)*chi(j, mul(y, v)) for y in nodes)/24
+                target = chi(j, v)/(j+1) if i == j else 0.
+                error = max(error, abs(actual-target))
+    assert error < 1e-12 and canceled < 1e-12
+    # Same scalar data but different relative classes.
+    p, q = nodes[2], nodes[4]
+    assert p[0] == q[0] == 0
+    assert mul(adj(p), p)[0] == 1 and mul(adj(p), q)[0] == 0
+    print("nested cancellation and scalar projection errors", canceled, error)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Assertions required")
@@ -293,4 +328,5 @@ if __name__ == "__main__":
     features()
     score()
     heat()
+    nested()
     print("elapsed seconds", round(time.monotonic()-started, 3), "peak bytes", memory())

@@ -1,0 +1,21 @@
+'Strip.ambient_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.second_turn' depends on axioms: [propext]
+'Strip.missing_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.derivative_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strip.lean:40:3: error: unknown tactic
+Strip.lean:39:41: error: unsolved goals
+x y : Int
+hx : 0 ≤ x
+hy : 0 ≤ y
+h : 4 * x ^ 2 ≤ y ^ 2 + 2 * y * x
+⊢ x ≤ y
+'Strip.absorption' depends on axioms: [sorryAx]
+'Strip.sphere_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.power_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.cut_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.pin_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.cut_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.force_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.work_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.five' does not depend on any axioms

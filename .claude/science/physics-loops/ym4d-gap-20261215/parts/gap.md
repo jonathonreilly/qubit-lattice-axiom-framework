@@ -5,6 +5,8 @@ lease_until: 2026-12-22T04:06:46Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [IV148i (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/inverse148i.md) finds the exact domain threshold for a longer plaquette move on the actual finite Wilson transfer. For $u=D^{-1}1$ and a fundamental spatial plaquette $f$, $fT^2u\in\operatorname{Ran}T^p$ for $0\le p<5/4$ and fails membership for $p\ge5/4$. Thus $fT^4 f\le K T^3$ fails at every finite $K$, even at fixed volume and coupling. Retain HF147i at its own width. Longer moves need a different estimate. [Geometry, quadrature and continued fractions](../../../../../research/mass-gap/ym4d-20261215/followup/inverse148i.py).
+
 **22 December 2026 UTC.** [CW148i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/window148i.md) extends PI's relative heat obstruction to a neighborhood of **every** tested bare coupling, using a single fixed issued family for each preassigned exponent. Intervals around fixed-mesh period cluster values also obstruct thermal and force rates after space first. With UF137, the balanced upper itself fails throughout each preassigned logarithmic window for $L\ge m^q$, $q>103/5$. The mesh-first case still allows the slope in (8). [Exact likelihood and slope checks](../../../../../research/mass-gap/ym4d-20261215/followup/window148i.py).
 
 **22 December 2026 UTC.** [FO148i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.md) compares one issued cube with all larger stationary cylinders at its coupling. Either $G_{s/2}(s)>\delta L^4/15$ or the neutral band and late heat bounds hold at physical spacing $m$ on every larger side, including a pressure bound after space first. The second conclusion follows when $L\ge C m^{103/41}$ on UF137's inputs. The pressure bound also holds at every fixed-mesh period accumulation coupling without UF137. This leaves the mesh-first order open. [Two transfer directions and direct enumeration](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.py).
@@ -529,6 +531,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IV148i given only the ordinary finite Wilson transfer at positive coupling -> joint-heat and matched-edge, obstruction to the next inverse on a specified smooth neutral input
 
 - argued: CW148i given PI147i and FO148i, with UT34H for the enlarged interval and UF137 for (9) -> force-rate, joint-heat and subcubic-heat, stability under a bare coefficient change
 

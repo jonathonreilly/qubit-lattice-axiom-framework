@@ -83,6 +83,6 @@ The curvature is small in a different sense from the absolute log heat. There is
 $$
       a_\beta(n)=\sum_{l\ge1}l\,\bar\kappa_{n+2l}.                    \tag{7}
 $$
-Indeed telescope twice using $a_\beta(k)\to0$ and $k d_k\to0$. An upper at one isolated curvature cannot be inserted for that entire tail. The local spectral test proposed for the next step instead uses individual two-row costs. No assumption of an exponential upper or of continuum matching enters (1)–(7).
+Indeed telescope twice using $a_\beta(k)\to0$ and $k d_k\to0$. An upper at one isolated curvature cannot be inserted for that entire tail. The [local spectral test](skew170i.md) instead uses individual two-row costs. No assumption of an exponential upper or of continuum matching enters (1)–(7).
 
 Independent checks requested on the two bridge extensions, the determinant bound and the order of spatial and late limits.

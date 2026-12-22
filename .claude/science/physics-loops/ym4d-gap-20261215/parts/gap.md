@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SK170i given PC170i (1), DE64 finite-slab approximation and the stated local limit -> endpoint-rate, two neighboring period divergences and the unequal-arc force each detect every finite positive band
+
 - argued: PC170i given FL64 §2, CI62 §1 and SH170i for the late bounds -> noisy-period, exact two-step changes and summability of the corresponding force at zero display noise
 
 - argued: SH170i given SM170i, MT169i (3), PS167i, PA169i §2, RN169i §3 and the extra IH168i inputs for the delayed version -> subcubic-heat, a single-frame law with dyadic atoms

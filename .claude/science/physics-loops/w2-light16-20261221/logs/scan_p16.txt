@@ -1,0 +1,17 @@
+# scan.c, model P16 (X-dependent block, paper symbols, K=19), n=2, 2026-12-21. Single precision. A guide, not evidence for a theorem.
+# cfg 0 random corners, 1 near-antipodal checkerboard, 2 uniform
+model 1 K 19 n 2 cfg 2 seed 1 step 25: min|E| ~ 0.18399  (max bond chord 0.0001, K*chord 0.00, low momenta 32)
+model 1 K 19 n 2 cfg 2 seed 1 step 50: min|E| ~ 0.17823  (max bond chord 0.0001, K*chord 0.00, low momenta 32)
+model 1 K 19 n 2 cfg 2 seed 1 step 75: min|E| ~ 0.17822  (max bond chord 0.0001, K*chord 0.00, low momenta 32)
+model 1 K 19 n 2 cfg 2 seed 1 step 100: min|E| ~ 0.17822  (max bond chord 0.0001, K*chord 0.00, low momenta 32)
+model 1 K 19 n 2 cfg 2 seed 1 step 120: min|E| ~ 0.17822  (max bond chord 0.0001, K*chord 0.00, low momenta 32)
+model 1 K 19 n 2 cfg 1 seed 1 step 25: min|E| ~ 0.18567  (max bond chord 0.4462, K*chord 8.48, low momenta 32)
+model 1 K 19 n 2 cfg 1 seed 1 step 50: min|E| ~ 0.17823  (max bond chord 0.4462, K*chord 8.48, low momenta 32)
+model 1 K 19 n 2 cfg 1 seed 1 step 75: min|E| ~ 0.17822  (max bond chord 0.4462, K*chord 8.48, low momenta 32)
+model 1 K 19 n 2 cfg 1 seed 1 step 100: min|E| ~ 0.17822  (max bond chord 0.4462, K*chord 8.48, low momenta 32)
+model 1 K 19 n 2 cfg 1 seed 1 step 120: min|E| ~ 0.17822  (max bond chord 0.4462, K*chord 8.48, low momenta 32)
+model 1 K 19 n 2 cfg 0 seed 1 step 25: min|E| ~ 0.18511  (max bond chord 0.3472, K*chord 6.60, low momenta 32)
+model 1 K 19 n 2 cfg 0 seed 1 step 50: min|E| ~ 0.17823  (max bond chord 0.3472, K*chord 6.60, low momenta 32)
+model 1 K 19 n 2 cfg 0 seed 1 step 75: min|E| ~ 0.17822  (max bond chord 0.3472, K*chord 6.60, low momenta 32)
+model 1 K 19 n 2 cfg 0 seed 1 step 100: min|E| ~ 0.17822  (max bond chord 0.3472, K*chord 6.60, low momenta 32)
+model 1 K 19 n 2 cfg 0 seed 1 step 120: min|E| ~ 0.17822  (max bond chord 0.3472, K*chord 6.60, low momenta 32)

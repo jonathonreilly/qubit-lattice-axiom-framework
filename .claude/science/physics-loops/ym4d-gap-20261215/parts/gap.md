@@ -5,6 +5,8 @@ lease_until: 2026-12-22T18:04:59Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 164i.** [Selection and searches](../prior/round164i.md). Test arbitrary pins with a field-dependent subdivision of the cut. Charge the selection, both boundary frames and the cubic term before comparing with the complete-record probability floor.
+
 **22 December 2026 UTC, round 163i handoff.** [Proofs, controls and next estimate](../../../../../research/mass-gap/ym4d-20261215/followup/sources163i.md). For $0<\eta<1/40$ and $0<s<2\eta/5$ at a proposed growing crossing, [BX (1)](../../../../../research/mass-gap/ym4d-20261215/followup/box163i.md) gives $p+C_s\beta^{-s}$ for every mass $p>0$ and every positive artificial lag on all links in one width-$O(\beta^{1/2-\eta})$ subbox. The test may use any joint decision in that subbox. MI and RT exclude detecting the two-ended tilt on a whole box of that size strictly between the ends. Nearly all required entropy must remain on the rest of a separator given such a disk. Test that conditional law. The full crossing record is larger, and the comparable-width time error of BX cannot be omitted even in a positive chain. All 13 obligations remain open.
 
 **22 December 2026 UTC, round 163i.** [Selection and searches](../prior/round163i.md). Test the full rare-return estimate by keeping the local nonlinear response in each observation. Check the angular and gauge costs and the uncontrolled extreme tail separately.

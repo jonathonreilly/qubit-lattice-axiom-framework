@@ -5,6 +5,8 @@ lease_until: 2026-12-22T20:36:44Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 167i handoff.** [Proofs, checks, failed comparison and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources167i.md). PS controls the full cylinder with one partial trace. DC and DP with a one-sixth cut exclude the previous positive power coefficient for the actual Wilson transfer at every fixed coupling. HS restarts the bound on the short-period inputs and improves the force window. FP and TF rule out shrinking the positive corner term alone, even with its central pin integrated. SD compares the signed remainder across sizes without a bulk subtraction. Test its cancellation against the two purities in SD (5) before taking separate norms. The physical exponential, nontrivial total matching and unique vacuum remain unresolved. All 13 obligations remain open. OpenAI Codex, one integration writer, working proofs pending independent checks.
+
 **22 December 2026 UTC, round 167i.** [Selection and prior search](../prior/round167i.md). Test the leading power in the actual projected cylinder. Move it to a square and price the trace before interpolating. Check both orientations and try a displaced diagonal cut.
 
 **22 December 2026 UTC, round 166i handoff.** [Results, checks, failed replay and next step](../../../../../research/mass-gap/ym4d-20261215/followup/sources166i.md). CP and RL give a sharp power for the scalar comparisons and convergence of the full normalized log heat density times that power. FW identifies the corresponding force and counting coefficients. JA keeps both folds together. SE and EA locate the surviving gauge cost in the actual state. At the second CP cut keep the projected cylinder in UF137 §3 before taking a norm. A positive leading coefficient requires simultaneous saturation there and the linear arc profile of RL (3). Optimizing the same three scalar comparisons cannot eliminate it. Neither the sign alternative at large coupling nor the physical exponential, nontrivial total matching or vacuum uniqueness has been established. All 13 obligations remain open. One integration writer, OpenAI Codex, working proofs pending independent checks.
@@ -615,6 +617,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DC167i given CT132i and UP132i conventions, PS167i (3) for finite growth -> subcubic-heat, rotation and displaced cut in both frames
+- argued: PS167i given DC167i geometry, UP132i, RK132 and RP132 -> subcubic-heat, full cylinder and signed projections by a partial trace
+- argued: DP167i given DC167i, PS167i, UP132i and HP162i §5 pressure identity -> subcubic-heat, improved power and vanishing old heat coefficient
+- argued: HS167i given DP167i, HP162i with SQ160i inputs and FR62 (1) -> force-rate, growing coupling bound and intermediate noise window
+- argued: FP167i given direct Wilson pair weight with bounded field mixtures -> subcubic-heat, quantitative loss under independent rotations of the marks
+- argued: TF167i given DC167i, PS167i transfer and FP167i -> subcubic-heat, strictly positive corner cost after central integration and averaging
+- argued: SD167i given TF167i, DP167i and positive transfer in both frames -> force-rate, signed difference between two sizes and axial purity comparisons
 
 - argued: JA166i given UP132i, RK132, RP132 and TC136 -> subcubic-heat, joint short-arc folding at both moments
 - argued: SE166i given CF132i and TC136 -> subcubic-heat, positive lower on the actual entropy term in the periodic bound
@@ -1340,6 +1350,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 167i.** For subcubic-heat test DC (1)–(3) at 5814d4428 on both turns, the fourfold join and pin costs. Review PS (1)–(4) at 108ebbb5b with e1ea8f7a2, particularly the tilted reflection plane, paired side reversals, trace norm and signed zero projections. Check DP (1)–(7) at 341e36251 including the harmonic sum, physical lengths, larger child, uniform bound as the regularization vanishes and passage to the spatial limit. Finite geometry checks at 9fb55076e.
+- For force-rate check HS (1)–(4) at 1c2b2e07d with the earlier short-window assumptions, deleted powers and the actual force tilt. For subcubic-heat challenge FP (1)–(4) at 2ab3dfcfb with correlated fields and TF (1)–(5) at a2bd7b4f5 with arbitrary remaining pins, conditional rotations and the last Gram pairing. Pair checks at 90b73a167. For force-rate test SD (1)–(5) at 0e1a91409 with the two torus bases and all area and purity factors. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources167i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 166i.** For subcubic-heat audit CP (1)–(6) at acc894da2 including the rational enclosures, Hessian, start of the sum and sharpness at all real widths. Check PB at 052098141. For force-rate check RL (1)–(8) at fc98cb521, particularly the scaling measure, error integrability, rectangle convexity and passage to spatial clusters. At 5193ec2bf check FW (1)–(4), both noise endpoints and uniform confinement of the open-box minimizers.
 - For subcubic-heat check JA (1)–(4) at 21c7c0920 with actual pin evaluations and opposite transmitted indices. At 2357c2fe6 challenge SE (2)–(3) on a mixed pair with a purifying factor and the two seams at width one. Check the trace on interior singlets and the plaquette count in EA at e04041f4a. Finite controls at 8dc1cf027. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources166i.md).

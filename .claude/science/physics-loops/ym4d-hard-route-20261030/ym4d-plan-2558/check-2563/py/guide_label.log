@@ -1,0 +1,16 @@
+tau = 0.4
+cross-check against brute force:
+  n=3: rel err I 1.8e-16, J 2.5e-16, ||f||^2 0.0e+00; I^2-U(I+J) = -6.70e-05; I/U = 1.0419; sum q_k - ||f||^2 = 2.8e-17; share of I through K=1,2: 0.9228, 0.9899
+  n=5: rel err I 2.6e-16, J 6.2e-16, ||f||^2 1.6e-16; I^2-U(I+J) = -3.00e-04; I/U = 1.0945; sum q_k - ||f||^2 = 0.0e+00; share of I through K=1,2: 0.8443, 0.9549
+  n=7: rel err I 5.3e-16, J 7.9e-16, ||f||^2 0.0e+00; I^2-U(I+J) = -2.92e-04; I/U = 1.2165; sum q_k - ||f||^2 = 2.8e-17; share of I through K=1,2: 0.6754, 0.9251
+  code agrees with brute force
+growth (I/||f||^2 is a lower bound for I/U; K ||f||^2/I bounds the share of I through degree K):
+      n     log10 p      I/p   I/||f||^2      J/I   bound on share K=4
+      4       -0.51   0.1509      0.2959     0.1475  1.0000
+     16       -1.41   0.3973      0.7626     1.3496  1.0000
+     64       -5.91   0.9230      1.9182     6.9618  1.0000
+    256      -23.28   1.9133      3.9323    29.4521  1.0000
+   1024      -92.42   3.8586      7.6946   119.3178  0.5198
+   4096     -369.67   7.7399     15.4361   479.2991  0.2591
+ratio n=4096 / n=64: I/||f||^2 grows by 8.047, J/I by 68.847 (sqrt growth = 8)
+criterion: not adverse

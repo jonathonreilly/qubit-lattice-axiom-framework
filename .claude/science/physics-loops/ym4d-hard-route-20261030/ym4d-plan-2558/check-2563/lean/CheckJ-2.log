@@ -1,0 +1,22 @@
+'CheckJ.sqNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.channelOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.channelQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.sharpAttained' does not depend on any axioms
+'CheckJ.tailStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.tailDegree' depends on axioms: [propext, Quot.sound]
+'CheckJ.leOfSqLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.survive' depends on axioms: [propext, Quot.sound]
+'CheckJ.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.starFin' does not depend on any axioms
+'CheckJ.fourCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.countPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.exponents' does not depend on any axioms
+'CheckJ.heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckJ.directRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

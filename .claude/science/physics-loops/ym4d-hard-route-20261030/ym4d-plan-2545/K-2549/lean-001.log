@@ -1,0 +1,16 @@
+'CutPrice.incidence' does not depend on any axioms
+'CutPrice.localConstants' does not depend on any axioms
+'CutPrice.localizationConstants' does not depend on any axioms
+'CutPrice.tailConstants' does not depend on any axioms
+'CutPrice.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.diagonalScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.twoIncrements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.temporal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.latentPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.spectralSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.mixedLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.overlapSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.resolventExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutPrice.passToPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

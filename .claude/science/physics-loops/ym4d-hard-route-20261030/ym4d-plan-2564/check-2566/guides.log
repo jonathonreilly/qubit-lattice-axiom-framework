@@ -1,0 +1,28 @@
+inherited nice 10
+guide -1 circle 0.1384078 g3/threshold 1.688056 g4/threshold 2.21105 g5/threshold 2.838391 
+guide -0.1 circle 0.1519121 g3/threshold 1.234399 g4/threshold 1.414103 g5/threshold 1.634464 
+guide -0.01 circle 0.03985729 g3/threshold 1.051183 g4/threshold 1.09055 g5/threshold 1.139116 
+guide -0.001 circle 0.00703443 g3/threshold 1.008653 g4/threshold 1.015323 g5/threshold 1.023569 
+guide -0.0001 circle 0.001078244 g3/threshold 1.001297 g4/threshold 1.002299 g5/threshold 1.003538 
+guide -1e-05 circle 0.0001545798 g3/threshold 1.000184 g4/threshold 1.000326 g5/threshold 1.000502 
+guide 0.1 circle 0.1607172 g3/threshold 1.388006 cut 0 ratio 91.24608 
+guide 0.03 circle 0.03330897 g3/threshold 1.080415 cut 0 ratio 108.9358 cut 0.05 ratio 20.1243 
+guide 0.01 circle 0.007742454 g3/threshold 1.018692 cut 0 ratio 112.656 cut 0.05 ratio 5.9575 
+guide 0.003 circle 0.001557009 g3/threshold 1.003759 cut 0 ratio 113.5496 cut 0.05 ratio 2.609649 
+guide 0.001 circle 0.0003599496 g3/threshold 1.000869 cut 0 ratio 113.7235 cut 0.05 ratio 2.088748 
+G-E z 0 size 0.05 action 0.00151894
+G-E z 0.5 size 2 action 18.69561001
+G-E z 0.5 size 3 action 19.11560061
+G-E z 0.5 size 3.5 action 19.09679026
+G-E z 0.5 size 3.1 action 19.12048303
+G-E z 0.5 size 3.2 action 19.12081635
+G-E z 0.45 size 3.15 action 19.12118854
+G-E z 0.5 size 3.15 action 19.12120176
+G-E z 0.5 size 3.25 action 19.11935616
+N1 4 1.5080250443420282
+N1 5 2.2554236981299063
+N1 6 3.1361366127389405
+N1 7 4.151016158357147
+N1 8 5.30045849984054
+Table 3 ratios [13.88888889  6.85210848  2.83342346  1.26334196  0.3684259 ] slope 5.013242385578342 chi2 15.704897203221181
+maximum resident bytes 177061888

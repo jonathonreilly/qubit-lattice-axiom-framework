@@ -101,3 +101,25 @@ For $t\ge8$ in (1), the weight in $Z(t)$ of energies above $C/t$ is at most $e^{
 For the low tail use $\sum_{E_i<c/t}e^{-tE_i}\le e^{Kc}Z(Kt)$ with a fixed large integer $K$. By (7), $Z(Kt)/Z(t)\le (C_6/c_6)K^{-9/2}$ for all sufficiently large $\beta$ since $Kt\le U/J$. First take $K$ large and $c=1/K$, then $C$ large. Each discarded weight is at most a quarter of $Z(t)$. At least half the thermal weight remains in the stated band. Each level there contributes between $e^{-C}$ and one. For $4\le t<8$ use the lower count just proved at $t=8$ with the same $s$, reducing the lower band endpoint constant by a factor two. By (7), $Z(8)$ and $Z(t)$ are comparable. The upper count at the enlarged band follows again by weighting with $e^{-tE_i}$. This proves (1) with the vacuum excluded by the lower cutoff.
 
 This finite-volume population does not decide the order in which the interacting construction takes the limits. In particular neither its upper nor its lower is uniform at $s\to\infty$ with $\beta$ fixed.
+
+## 5. Counts with many thermal wavelengths across the box
+
+In the other limit [FP (4)](pressure150i.md), take $\beta,B,s/B\to\infty$, $B^4\beta^{-1/22}\log^6(2\beta)\to0$ and write $V_*=(s/B)^3$, $p=\pi^2/15$. For fixed $0\le l<h<\infty$,
+$$
+ \boxed{\quad
+ \log\#\{i:l<BE_i/V_*\le h\}
+       = S_\beta+\left[4p\left(\frac h{3p}\right)^{3/4}+o(1)\right]V_* .\quad}    \tag{8}
+$$
+Here $S_\beta$ stays outside the error even when it dominates $V_*$. The count excludes the vacuum at $l=0$.
+
+Indeed for every fixed $q>0$,
+$\log Z(qB)=S_\beta+(p q^{-3}+o(1))V_*$
+by rounding above and below in FP (1) and monotonicity. Under the normalized weights $e^{-qB E_i}/Z(qB)$, the probability that $BE_i/V_*$ differs from $y=3p q^{-4}$ by more than any fixed $\epsilon>0$ is exponentially small in $V_*$. For the upper tail apply the exponential Markov inequality at $0<z<q$. The upper exponent per $V_*$ is
+$p[(q-z)^{-3}-q^{-3}]-z(y+\epsilon)+o(1)$,
+negative for sufficiently small fixed $z$. Use $q+z$ and $+z(y-\epsilon)$ for the other tail.
+
+For any $y$ strictly between $l,h$, take $q=(3p/y)^{1/4}$ and a sufficiently small $\epsilon$. The retained thermal weight gives the log count lower
+$S_\beta+[p q^{-3}+q(y-\epsilon)+o(1)]V_*$.
+Let $\epsilon\downarrow0$ then $y\uparrow h$. For the upper count use $Z(qB)e^{qhV_*}$ with $q=(3p/h)^{1/4}$. The constants agree, proving (8).
+
+For example choose integer $s=mL$, $B=\lfloor mL^{1-\delta}\rfloor$, $0<\delta<1/4$, and stay within the stated weak-coupling window. Then the upper physical energy in (8) is asymptotic to $hL^{4\delta-1}$. Thus there are many **positive** levels collapsing in physical units even with $B/s\to0$ in this regime. A lower on the list of eigenvalues alone does not identify a single vector with nonvanishing overlap in the intended limit.

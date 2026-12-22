@@ -1,0 +1,14 @@
+# scan.c, model S16, n=2, 150 Lanczos steps, 2026-12-21, Mac mini, single precision. A guide, not evidence for a theorem.
+# columns: K, configuration, least |E| on var modes
+3  random-at-each-fine-point (control)  0.63465
+3  pairing-off (control)                1.28585
+3  near-antipodal checkerboard          0.72149
+5  random-at-each-fine-point (control)  0.24398
+5  pairing-off (control)                0.54414
+5  near-antipodal checkerboard          0.54414
+9  random-at-each-fine-point (control)  0.14124
+9  pairing-off (control)                0.30230
+9  near-antipodal checkerboard          0.57885
+13 random-at-each-fine-point (control)  0.10264
+13 pairing-off (control)                0.20928
+13 near-antipodal checkerboard          0.52669

@@ -1,0 +1,7 @@
+charges of 1,10,5bar under 5-2k: [-3, 1, 5]
+N symmetric : True
+Clifford relation (2X.Y = sum z w' + w z') : True
+N covariant under so(10) : True
+dim Sym^2(16)^Spin(10) : 0
+dim Sym^2(16)^U(5) : 0
+dim Sym^2(16)^SU(5) (control, expect 1) : 1

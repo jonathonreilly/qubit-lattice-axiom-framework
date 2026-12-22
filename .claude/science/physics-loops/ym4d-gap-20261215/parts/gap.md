@@ -5,6 +5,8 @@ lease_until: 2026-12-22T16:25:18Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 162i.** [Choice and searches](../prior/round162i.md). Test the full log heat on four squares and the price of the actual cylinder ends at two different cuts. Require an estimate at arbitrary coupling. The two-mark rare-event approach still has to retain the whole intermediate surface.
+
 **22 December 2026 UTC, round 161i handoff.** [Results, checks, failures and next proof](../../../../../research/mass-gap/ym4d-20261215/followup/sources161i.md). SX gives the uniform return bound $\min(1,p\exp(C_\epsilon\beta^\epsilon(m^3\beta^{-1/3}+m^2\beta^{1/3}+\beta)))$ at a possible growing crossing. UP and CL give $p+o(1)$ for events on any fixed list of small cubes or the specified growing separated lists, even at exceptional pins. SR covers all events for $m\le\beta^{1/3-\eta}$ where the actual full local spectrum has zero edge on its inputs. At the crossing, test the whole-surface conditional entropy in MA60 (5a) under the same tilt. A many-bit parity chain passes the local tests and fails CR60 (2) outside the Wilson specification. Neither a fixed number of probes nor the remaining pointwise price excludes a collective label with $p=e^{-m}$. The physical signed upper bounds, the nontrivial matched construction with unique vacuum and gap and all 13 named obligations remain open.
 
 **22 December 2026 UTC, round 161i.** [Selection and searches](../prior/round161i.md). Test a sharp exchange using the actual off-diagonal entries of the linear boundary energy. Separately test whether the cubic change can be confined to a sparse observation for all probabilities. Keep the rare labels that the previous pointwise estimate leaves possible.

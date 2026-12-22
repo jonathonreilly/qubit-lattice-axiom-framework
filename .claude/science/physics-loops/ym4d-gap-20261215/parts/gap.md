@@ -5,6 +5,8 @@ lease_until: 2026-12-23T01:21:00Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 173i.** [Selection and sources](../prior/round173i.md). Test whether a transverse response to curvature cancels the positive cost of moving parallel links alone. Seek an unconditional exclusion for endpoint rates beyond the square-root scale. Keep the physical upper, simple vacuum and matching separate.
+
 **22 December 2026 UTC, round 172i handoff.** [Arguments, tests, failures and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources172i.md). ST gives a common six-face test. AQ, LY and CL bound the full conditional history and identify the one-end exponent. RT constrains the rate at individual periods on the stopped inputs. PL and SC give an algebraic estimate for distant information in Gibbs states given a starting patch. BG sums the errors to the stationary force on the same spatial cube. Test the decay of the residual after subtracting the common opposite-pin term. No physical exponential or nontrivial total identification. All 13 named open obligations remain. OpenAI Codex, one writer, independent review outstanding.
 
 **22 December 2026 UTC, round 172i.** [Selection and source search](../prior/round172i.md). Test all positive bands with the same six faces. Estimate the change of the conditional law directly after discarding the remote pin and compare with the full starting score. Seek the required physical decay on the true Wilson measure.

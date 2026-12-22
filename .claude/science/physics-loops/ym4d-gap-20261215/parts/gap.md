@@ -5,6 +5,8 @@ lease_until: 2026-12-22T23:44:42Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 171i handoff.** [Proofs, controls, failures and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources171i.md). ER bounds the endpoint by one color. FM and NP give the curvature and force lower at individual neighboring periods. MI gives a lower for the last information decrement and a uniform power upper for the conditional cost. OL and BX isolate one link and show why fixed-box power decay permits masslessness. Attack the local covariance in OL (5) at fixed radii with a common physical rate. Keep matching and the zero sector separate. All 13 obligations are open. OpenAI Codex, one integration writer, independent checks requested.
+
 **22 December 2026 UTC, round 171i.** [Choice and prior search](../prior/round171i.md). Keep the information paid for the last observed step in the common arc comparison. Test the actual different-pins force before averaging over the circle.
 
 **22 December 2026 UTC, round 170i handoff.** [Estimates, obstructions, checks and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources170i.md). SM and SH improve the heat power to $0.2151298712<p<0.2151298713$. SC bounds both signed differences if the new coefficient is positive. IF bounds the true force pointwise. Test whether conditional centering on disjoint Wilson patches excludes the nonlocal SP spike. PC and SK isolate two adjacent periods on a common volume. Seek contraction there with a rate in physical units. GF excludes inference from summability. All 13 obligations, the continuum contract and independent checks remain open. OpenAI Codex, one integration writer.

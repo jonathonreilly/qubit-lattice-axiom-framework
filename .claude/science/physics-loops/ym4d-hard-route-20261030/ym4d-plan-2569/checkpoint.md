@@ -1,0 +1,4 @@
+# Row 2569 · completed handoff
+Staged lane through 2568, pinned contract r8 4a527a761560b4b5e5fa822d74d0c0dd1a409834c079bdf6c975b5ad81357f11, outside 64866cb137, November statements. See source-pins.sha256 and verify-final.log.
+Parts 1–4 and separate L complete in next-plan-2569.md. The eight bodies under briefs/ match §2. No dispatch or record change. Next is 0 by Opus 5.6 maximum effort on the decision and the entire conditional written argument including the separate converse.
+Rows job 1 passed. Iteration job 1 had an unmatched rewrite and is excluded. Job 2 passed after correction. No proof replay, no numerics. The reverse order of row separation and length and use of a few moment upper bounds failed. E, P and F are open. No credit for the implication and no change to the yardstick. Use the checked scope of (1) and the rule in §3 before releasing E or P.

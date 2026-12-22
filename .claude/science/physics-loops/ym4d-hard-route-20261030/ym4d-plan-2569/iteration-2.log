@@ -1,0 +1,5 @@
+'Iteration.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.contour_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iteration.kill' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -5,6 +5,10 @@ lease_until: 2026-12-22T05:05:45Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [OP149i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.md) gives $A\ge cL e^{-\epsilon B/m}$ simultaneously for $1\le B\le s/8$ on a single November run selected for each $\epsilon>0$, including the CW148i pressure window with small enough tolerance. Project each normalized sign vector off observations behind it and average over starting rows. The common arc's second likelihood moment then controls the reflected signal by sweeping the other slab on the longer circle. This reaches the balanced ratio alone in the mesh-first order. For any preassigned $C_*>0$ and $0<\gamma<1$ a suitable run has $A\ge L^\gamma$ throughout $B\le C_*m\log L$ eventually. This permits higher polynomial degrees. [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.py).
+
+**22 December 2026 UTC.** [HT149i](../../../../../research/mass-gap/ym4d-20261215/followup/hot149i.md) gives the sharp $5/4$ threshold for every real positive thermal period at fixed side $s\ge6$ and $\beta>0$. [VG149i](../../../../../research/mass-gap/ym4d-20261215/followup/ground149i.md) gives it on the ground vector for even such sides. [UV149i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/uniform149i.md) bounds the logarithm of the critical plaquette moment in the difference band $[\delta Y,Y]$ above and below by constant multiples of $Y/\log(Y/\beta)$ uniformly for $Y\ge C\beta$, $\beta\ge1$, even $s\ge6$ and positive integer periods including their ground limit. This persists in the corresponding stationary spatial limits at fixed coupling. The obstruction survives arbitrary incoming damping on these cubes. No conclusion on CR59's absolute tails or the physical lower edge. [Controls and scope](../../../../../research/mass-gap/ym4d-20261215/followup/sources149i.md).
+
 **22 December 2026 UTC.** [IM148i (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/moment148i.md) gives the matching bound $fT^{2a+1}f\le K_\beta^n T^{2a}$ for each $0\le a<5/4$ on separated products of $n$ spatial plaquettes in its normalization. The thermal transition moment has the same volume-independent price with the original full projected trace at every integer period. For a single mark the form bound fails for $a\ge5/4$, as does the time-one moment. This bounds high energy **differences**, leaving CR59's absolute tails and the low edge open. [Projected matrix tests](../../../../../research/mass-gap/ym4d-20261215/followup/moment148i.py).
 
 **22 December 2026 UTC.** [IV148i (1)–(11)](../../../../../research/mass-gap/ym4d-20261215/followup/inverse148i.md) finds the exact domain threshold for a longer plaquette move on the actual finite Wilson transfer. For $u=D^{-1}1$ and a fundamental spatial plaquette $f$, $fT^2u\in\operatorname{Ran}T^p$ for $0\le p<5/4$ and fails membership for $p\ge5/4$. Thus $fT^4 f\le K T^3$ fails at every finite $K$, even at fixed volume and coupling. Retain HF147i at its own width. Longer moves need a different estimate. [Geometry, quadrature and continued fractions](../../../../../research/mass-gap/ym4d-20261215/followup/inverse148i.py).
@@ -533,6 +537,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: OP149i given the ordinary transfer for (2)–(6), PI147i §3 and CW148i §2 with their selection and blocking inputs for (1) -> joint-heat and matched-edge, a power lower for the balanced ratio at preassigned logarithmic times
+
+- argued: UV149i given IM148i, HT149i §4 and VG149i geometry on even Wilson cubes -> joint-heat and thermal-tails, volume-independent critical band for marked energy differences
+
+- argued: VG149i given the fixed Wilson transfer on even sides at least six and HT149i §§2–4 -> joint-heat and thermal-tails, inverse threshold on the ground input
+
+- argued: HT149i given IV148i geometry and the finite Wilson transfer -> joint-heat and thermal-tails, threshold after every finite thermal wait
 
 - argued: IM148i given ordinary finite Wilson transfer and IV148i for sharpness -> joint-heat and thermal-tails, upper for separated finite plaquette products and a limitation at lattice time one
 
@@ -1091,6 +1103,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent check requested for joint-heat and matched-edge.** [OP149i](../../../../../research/mass-gap/ym4d-20261215/followup/train149i.md) at 6e379362af34ea002b9682072ac77bcbb2f155f1. Check the projection with a common start, the common arc with both boundary rows, the coupled sweep and the sign entropy conditioned on the two pins. Audit the fixed-stencil comparison at both coefficients and the run selection before using the lower at a preassigned time.
+
+- 22 December 2026 UTC. **Independent check requested for joint-heat and thermal-tails.** [HT149i](../../../../../research/mass-gap/ym4d-20261215/followup/hot149i.md) at a5385fb0b56fd3f0bfb16aa139d34325961c4ced, [VG149i](../../../../../research/mass-gap/ym4d-20261215/followup/ground149i.md) at 2f7cd906983232ee673ef097b967adffa30894ec, [UV149i](../../../../../research/mass-gap/ym4d-20261215/followup/uniform149i.md) at 5637f91dab480362f84229474b84d255e36dabcf. Check the signed harmonic bound, pole estimate, seven-link annulus and angular argument, reflection at the two identified endpoints, outside power cancellation, four-ball normal derivative and fixed-coupling limit. See [specific tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources149i.md).
 
 - 22 December 2026 UTC. **Independent check requested for joint-heat and thermal-tails.** [IV148i](../../../../../research/mass-gap/ym4d-20261215/followup/inverse148i.md) at 5434b627be0c77b501a058d443f3a055b4a2ccd0 and [IM148i](../../../../../research/mass-gap/ym4d-20261215/followup/moment148i.md) at 55e3ee0c90ec18f2de70cad20d34943f758298bd. Check the endpoint $5/4$, the ten large links, the analytic continuation of (11), the local product split and projected trace in IM (8). The time-one obstruction leaves long smoothing and selected exterior states undecided.
 

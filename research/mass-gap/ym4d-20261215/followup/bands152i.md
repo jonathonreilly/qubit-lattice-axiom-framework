@@ -5,7 +5,7 @@ $$
              \boxed{\ \#\{ak/J\le E\le bk/J\}
                       \ge c\exp\{c k\log(eN/k)\}.\ }                \tag{1}
 $$
-Constants are positive and absolute. Keep the stronger $cN$ result for $k=1$. In particular even the exponential count at positive density of occupied boxes can be put above a positive extensive lower limit. Here occupancy is just the parameter $k$ of the count, with no particle interpretation. The energies use the actual Perron divisor on the physical, spatial center-neutral sector. The argument for $k>J$ uses a nonnegative row weight, a single transfer step, and a sufficiently large **fixed** number of steps. The weight must work for both times and the rank estimate.
+Constants are positive and absolute. Keep the stronger $cN$ result for $k=1$. In particular for $k$ comparable to $N$ the exponential count lies above a lower limit of order $N/J$, extensive at fixed $J$. Here occupancy is just the parameter $k$ of the count, with no particle interpretation. The energies use the actual Perron divisor on the physical, spatial center-neutral sector. The argument for $k>J$ uses a nonnegative row weight, a single transfer step, and a sufficiently large **fixed** number of steps. The weight must work for both times and the rank estimate.
 
 ## 1. Select a common set of rows
 

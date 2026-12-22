@@ -37,7 +37,7 @@ All small errors can be chosen independent of $B$. These statements give lower c
 
 Take $H=\lfloor w/8\rfloor$. In the basic conditioning $\mathcal E$ of TA §2 use endpoints $-H,H+1$ and halo width $H$. Keep the longitudinal links of both enlarged squares free strictly between the endpoints in all boxes. Use temporal gauge on this interval, by fixed time links with identity transformation on row zero. Free sections remain independent, including across distinct boxes. The loop at either row 0 or 1 can be rotated as in TU, using the paths at that row. For a short prediction below we also use different endpoint times and halo widths explicitly indicated there.
 
-For box $j$ let $Q_j$ be the maximum of $\beta|1-U_f|^2$ over all faces in the box and time interval, including faces touching its moving links and the strips for source **and target** frames. Include one layer around the paths as needed. The lists can be taken disjoint between boxes by the gaps and transverse margins. Include the faces between a transverse anchor path at adjacent longitudinal coordinates and its translate. There are at most $\beta^{C}$ faces per box for some absolute $C$ by (1). The box random variables depend only on their own free links and the common exterior. For a fixed small $a>0$ set
+For box $j$ let $Q_j$ be the maximum of $\beta|1-U_f|^2$ over all faces in the local $(J+O(1))\times O(w)\times O(w)$ box and time interval, including faces touching its moving links and the strips for source **and target** frames. Include one layer around the paths as needed. The lists can be taken disjoint between boxes by the gaps and transverse margins. Include the faces between a transverse anchor path at adjacent longitudinal coordinates and its translate. There are at most $\beta^{C}$ faces per box for some absolute $C$ by (1). The box random variables depend only on their own free links and the common exterior. For a fixed small $a>0$ set
 $$
                   Z_j=\mathbb E[e^{aQ_j}\mid\mathcal E].
 $$
@@ -166,8 +166,10 @@ $$
        (1+\alpha_j(\alpha_j+2)r+o(r)+\beta^{-D})
     \le\exp\{(1+o(1))r\Lambda_\alpha\}.                              \tag{12}
 $$
-In particular by Jensen and (8),
-$\int E\,d\sigma_g\le(1+o(1))r\Lambda_\alpha$.
+In particular, putting $m_g=\|g\|_2^2$, Jensen for the probability measure $d\sigma_g/m_g$ and (8) give
+$$
+ \int E\,d\sigma_g\le m_g\log\left(\frac{\int e^E\,d\sigma_g}{m_g}\right)\le(1+o(1))r\Lambda_\alpha.
+$$
 The mass error in (8) is $o(r)$ even when only one box is active. The first moment conclusion refers to the polynomial $g$, with no inverse claim for the singular polar function.
 
 Here is the opposite tail for $f_\alpha$. Fix a small constant $\rho>0$, set $t=\lfloor\rho H\rfloor$ and now use the exterior on $-H<l<t$ with halo $\lceil\sqrt\rho H\rceil$. A fixed inverse power of $\beta$ for one exceptional box would be too large here. In this paragraph use the weighted good boxes of **TA (4)–(5)** at the new exterior, with simultaneous failures costing $e^{-cJ|I|}$. As in TA (6), on such a good box

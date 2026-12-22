@@ -21,7 +21,7 @@ $$
 $$
 For instance take $w$ the dyadic floor of $\beta^{1/4}$, $J=\lfloor\beta^{4/3}\rfloor$ and $s$ any polynomially bounded admissible side. Then $r\asymp\beta^{-1/6}$, $rH\asymp\beta^{1/12}$. One can take all $\asymp s^3/(Jw^2)$ boxes of the packing in TU. This includes nonlinear functions of the whole array with arbitrarily small unnormalized variance. At inverse mesh $J$, even centered readings of row norm $\exp(o(rH))$ have vanishing absolute weight on every bounded physical energy interval by (2). In fact their positive-time two-point functions vanish at every fixed physical separation, by splitting at $2r$ and using $J/H\to\infty$.
 
-For (2) only, one can also use any fixed measurable section rule equivariant under simultaneous left multiplication of the transported links in its own square, used once, with the TP paths and connectors. No differentiability of the rule or polynomial approximation is needed for the upper on prediction. The sharpness assertion uses the polar rule.
+For (2) only, one can also use any fixed measurable section rule depending only on that section’s transported links, equivariant under their simultaneous left multiplication, used once, with the TP paths and connectors. No differentiability of the rule or polynomial approximation is needed for the upper on prediction. The sharpness assertion uses the polar rule.
 
 ## 2. A weighted face cost with joint tails
 

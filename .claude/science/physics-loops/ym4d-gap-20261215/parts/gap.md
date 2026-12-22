@@ -5,6 +5,8 @@ lease_until: 2026-12-22T02:46:26Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [PF147i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/field147i.md) on the same periodic four-cubes at $\beta\ge2s^{512}$ gives a bounded transported magnetic reading with $\operatorname{Cov}\sim c t^{-8}$ for every $1\ll t\ll L$ in physical units as $m,L\to\infty$. Its buffered limiting vector sees every neighborhood of zero positive energy. This rules out these couplings on a system containing the reading. The interacting calibration and totality remain open. [Direct projection versus Fourier checks](../../../../../research/mass-gap/ym4d-20261215/followup/field147i.py).
+
 **22 December 2026 UTC.** [FT147i (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.md) estimates the two raw ratios at $\beta\ge(3s)^{512}$ directly. $\log G=O(1)$ and $\log A\sim(\pi^2/15)(s/B)^3$ if both $B$ and $s/B$ grow. On UF137 (7)'s additional inputs, (12) removes the residual holonomy term from both balanced upper bounds at all couplings. The asymptotic regime does not establish the matched test. [Matrix checks](../../../../../research/mass-gap/ym4d-20261215/followup/flat147i.py).
 
 **22 December 2026 UTC.** [BT147i (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.md) rules out paying PI's conditional information with $O(\log A)$ using positivity of time transfer alone. A continuous time graph law has $A\asymp(L/\log L)^8$, large pin information, and limiting sign returns $\sim c t^{-8}$. A common return violates the required joint moment estimate. This example lacks Wilson locality. [Walk tests](../../../../../research/mass-gap/ym4d-20261215/followup/branch147i.py).
@@ -519,6 +521,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: PF147i given the Wilson torus and FT147i charts -> matched-edge, a bounded field with a uniform power return at growing physical separation in the very weak regime
 
 - argued: FT147i given the ordinary Wilson torus, with UF137 (7) additionally for (12) -> joint-heat and matched-edge, weak-coupling finite ratios and uniform power bounds
 

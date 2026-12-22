@@ -5,6 +5,8 @@ lease_until: 2026-12-22T04:06:46Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [FO148i (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.md) compares one issued cube with all larger stationary cylinders at its coupling. Either $G_{s/2}(s)>\delta L^4/15$ or the neutral band and late heat bounds hold at physical spacing $m$ on every larger side, including a pressure bound after space first. The second conclusion follows when $L\ge C m^{103/41}$ on UF137's inputs. The pressure bound also holds at every fixed-mesh period accumulation coupling without UF137. This leaves the mesh-first order open. [Two transfer directions and direct enumeration](../../../../../research/mass-gap/ym4d-20261215/followup/fold148i.py).
+
 **22 December 2026 UTC.** [LY148i (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/layer148i.md) on RB143i's strict-margin scales counts at least $c(s/r)^3$ neutral levels between $\alpha/r$ and $\epsilon/r$ for $s\ge C\beta r^4$. Neutral log heat there is at least $c(s/r)^3 e^{-\epsilon B/r}$ for **all** $B\ge2$. The ordinary and Pfaffian estimates with $s-B$ hold at every $s>B\ge4$. This strengthens LT143i's spacing and constrains FR62 at late times. [Exact sign and transfer controls](../../../../../research/mass-gap/ym4d-20261215/followup/layer148i.py). No lower edge proved.
 
 **22 December 2026 UTC, [round 148i](../prior/round148i.md).** Try to retain the full spatial density of noisy signs on the stationary Wilson cylinder at arbitrarily late times. Charge the pressure cost to repeated layers and check the transfer back to one finite period.
@@ -525,6 +527,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FO148i given LY148i, PN144, GL143i, MS143i, BI146i, PV109 and PE55, with UF137 for (8) -> force-rate and subcubic-heat, pressure price on selected histories
 
 - argued: LY148i given RB143i, GL143i, MS143i and HV144, with HT143i, CR141 and FR62 where invoked -> subcubic-heat and force-rate, uniform late-period obstruction above the strict slope
 

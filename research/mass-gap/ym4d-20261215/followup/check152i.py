@@ -216,12 +216,133 @@ def quaternion():
           max(mistakes), "LR rank-three ratio", norm.var()/norm.mean()**2)
 
 
+def jacobian():
+    # Compare the full nine-dimensional derivative with a three-column update.
+    rng = np.random.default_rng(1521)
+    axes = np.eye(3)
+    errors, misses = [], []
+
+    def expv(u):
+        r = np.linalg.norm(u)
+        return np.r_[math.cos(r), np.sinc(r/math.pi)*u]
+
+    for _ in range(12):
+        x = rng.normal(size=(3, 4))
+        x /= np.linalg.norm(x, axis=1)[:, None]
+        maps = rng.normal(size=(3, 3, 3))/3
+        tau = .4
+        step = 1.e-5
+
+        def endpoint(q):
+            b = q[:, 1:].mean(axis=0)
+            return np.array([mul(expv(tau*m @ b), z) for z, m in zip(q, maps)])
+
+        def column(i, axis):
+            out = []
+            for sign in (1, -1):
+                q = x.copy()
+                q[i] = mul(expv(sign*step*axis), q[i])
+                out.append(endpoint(q))
+            return ((out[0]-out[1])/(2*step))
+
+        center = endpoint(x)
+        full = []
+        update = np.eye(3)
+        crude = update.copy()
+        for i, (q, m) in enumerate(zip(x, maps)):
+            db = np.column_stack([mul(np.r_[0., a], q)[1:]/3 for a in axes])
+            v = tau*m @ x[:, 1:].mean(axis=0)
+            r = np.linalg.norm(v)
+            cross = np.column_stack([np.cross(v, a) for a in axes])
+            integral = (np.eye(3)-(1-math.cos(2*r))/(2*r*r)*cross
+                        + (1-math.sin(2*r)/(2*r))/(r*r)*cross @ cross)
+            update += tau*db @ integral @ m
+            crude += tau*db @ m
+            for a in axes:
+                dy = column(i, a)
+                full.append(np.hstack([mul(z, conj(y))[1:] for z, y in zip(dy, center)]))
+        det = np.linalg.det(full)
+        assert det > 0
+        errors.append(abs(det-np.linalg.det(update)))
+        misses.append(abs(det-np.linalg.det(crude)))
+    print("ED quaternion Jacobian max error", max(errors), "without rotation", max(misses))
+    assert max(errors) < 1.e-8 and max(misses) > .001
+
+
+def pins():
+    # Integrate W by convolution first. Y is the reading at lag d.
+    nodes = np.arange(32)*math.pi/16
+    x, y, z = np.meshgrid(nodes, nodes, nodes, indexing="ij")
+    errors, missing, slacks = [], [], []
+    d = 3
+    for t in (.29, .42):
+        def p(h, a):
+            return 1+2*t**h*np.cos(a)
+
+        def score(h, a):
+            return -2*t**h*np.sin(a)/p(h, a)
+
+        norm = 1+2*t**(4*d)
+        weight = p(d, x-y)*p(d, y-z)*p(2*d, x-z)/norm
+        v = np.cos(x)*np.sin(y)
+        lhs = (weight*v*(score(d, x-y)-score(2*d, x-z))).mean()
+        errors.append(abs(lhs-(t**d-t**(3*d))/(2*norm)))
+        for tau in (-.35, .03, .3):
+            xp = x+tau*v
+            det = 1-tau*np.sin(x)*np.sin(y)
+            moved = p(d, xp-y)*p(d, y-z)*p(2*d, xp-z)/norm
+            errors.append(abs((moved*det).mean()-1))
+            missing.append(abs(moved.mean()-1))
+            for h in (1, 2):
+                info, test = 0., 0.
+                for u in nodes:
+                    density = p(h, x-u)*p(d-h, u-y)*p(d, y-z)*p(2*d, x-z)/norm
+                    ratio = p(d-h, u-y)*p(2*d, x-z)/(p(d, x-y)*p(2*d-h, u-z))
+                    info += np.mean(density*np.log(ratio))/len(nodes)
+                    change = 2*np.log(p(h, xp-u)/p(h, x-u))+np.log(det)
+                    test += np.mean(density*change)/len(nodes)
+                slacks.append(info-test)
+    print("EI current and substitution max error", max(errors), "no Jacobian min",
+          min(missing), "entropy min slack", min(slacks))
+    assert max(errors) < 1.e-12 and min(missing) > 1.e-6 and min(slacks) > 0
+
+
+def band():
+    rng = np.random.default_rng(1522)
+    u = rng.normal(size=(31, 4))
+    u /= np.linalg.norm(u, axis=1)[:, None]
+    for beta in (1., 5., 12.):
+        k = np.exp(beta*(u @ u.T-1))
+        assert np.linalg.eigvalsh(4*k-np.sqrt(k))[0] >= -1.e-12
+        assert np.linalg.eigvalsh(k-np.sqrt(k))[0] < -.01
+    # Weighted tensor moments on a reversible product of four bits.
+    chain = np.ones((1, 1))
+    tensor_rows = np.ones((1, 1))
+    for r in (.1, .4, .65, .9):
+        chain = np.kron(chain, [[1+r, 1-r], [1-r, 1+r]])/2
+        pair = [[math.cos(.3), sign*math.sin(.3)] for sign in (1, -1)]
+        tensor_rows = np.kron(tensor_rows, pair)
+    g = np.linspace(.1, 1., 16)
+    g[:5] = 0
+    weighted = tensor_rows*g[:, None]
+    eig, vec = np.linalg.eigh(chain)
+    mass = np.sum((vec.T @ weighted)**2, axis=1)/len(g)
+    errors = []
+    for lag in (1, 4, 9):
+        moment = np.sum(weighted*(np.linalg.matrix_power(chain, lag) @ weighted))/len(g)
+        errors.append(abs(moment-np.dot(eig**lag, mass)))
+    assert max(errors) < 1.e-13
+    assert g @ chain @ g/len(g) >= g.mean()**2
+    assert np.linalg.norm(chain @ weighted-g[:, None]*(chain @ tensor_rows)) > .1
+    print("HB three kernel comparisons, weighted moment max error", max(errors))
+
+
 if __name__ == "__main__":
     assert __debug__ and os.getpriority(os.PRIO_PROCESS, 0) >= 10
     for key in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
                 "OMP_NUM_THREADS"):
         assert os.environ[key] == "1"
-    for check in (feature, geometry, circle, tensor, quaternion):
+    for check in (feature, geometry, circle, tensor, quaternion, jacobian, pins, band):
         check()
         peak()
     print("OK, nice", os.getpriority(os.PRIO_PROCESS, 0), "peak bytes", peak(), "NumPy", np.__version__)

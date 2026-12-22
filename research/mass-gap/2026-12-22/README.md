@@ -1,124 +1,131 @@
 # Yang–Mills mass gap: working record, 22 December 2026
 
-**The mass gap is not proved here.** This is the state of an open attempt at the
-Yang–Mills existence and mass gap problem as [Jaffe and Witten](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
-state it. It holds what is proved, what is open and what failed. No axiom of
-this repository enters, and nothing here has an audit status.
+**The mass gap is not proved here.** This folder is the state of an open attempt at the
+Yang–Mills existence and mass gap problem that [Jaffe and Witten](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+pose for every compact simple gauge group. No axiom of this repository enters.
+Nothing here has an audit status or any other standing in this repository.
 
-The proofs and checks were written by AI models under a human owner. Almost all of
-them are written mathematics that one other model has checked. No outside
-mathematician has reviewed them.
+AI models wrote the notes and the reviews, under a human owner. No review by an
+outside mathematician is recorded. Words such as "proved", "holds" and "checked" in
+the copied files are their authors' words at the time. A review or a Lean run
+covers what its own report says and no more. **Read a note only together with its
+review and with [SCOPE_NOTES.md](SCOPE_NOTES.md)**, which lists the limits of the main
+results and the statements that a later review withdrew.
 
 ## The open step
 
-Take SU(2) lattice gauge theory with the Wilson action on a periodic box of side
-*D*. Let *Z* be its partition function without twist, and let
+Take SU(2) lattice gauge theory on a periodic box of side *D* ≥ 3, with product Haar
+probability on the links and one factor exp[−β(1 − Re tr *U*ₚ/2)] for each plaquette.
+Let *Z* be its partition function, without twist, and let
 
 ```math
 \Phi_2(D;\beta) = 16 \log Z(D^4) - \log Z((2D)^4).
 ```
 
-Everything in the scalar route comes down to one statement, called the **seed**:
-at one fixed physical box size, Φ₂ is at most 1/100 for infinitely many lattice
-spacings along the continuum trajectory. Nobody here has proved it, and nobody
-has refuted it.
+One sufficient route to a gap comes down to one estimate, called the **seed**. Along the
+coupling trajectory of the Sussman–Alpöge construction, with the box side a fixed multiple
+of its blocking length, Φ₂ has to be at most 1/100 for infinitely many cutoffs. The record
+holds no proof and no refutation of it. The seed is not shown to be necessary.
 
-## What is established
+## Reported results
 
-| Result | How it is verified | Where |
+| Result | Recorded evidence | Where |
 |---|---|---|
-| **The seed gives a gap.** Doubling the box squares the defect, up to a constant: if Φ₂(D) ≤ 1/100, then Φ₂(2D) ≤ 70 Φ₂(D)². So the seed gives a positive gap and a unique vacuum for the fixed-observable SU(2) limit | Lean 4.33.1 kernel, standard axioms only. A second model rebuilt it and compared the statements with the prose. It builds inside the Sussman–Alpöge Lean release. That release is an input, not verified here | [note](library/cmteu-kernel-seed.md), [check](library/cmteu-kernel-seed-check.md), [Lean](ym4d-cmteu-kernel-seed/GapChain/SeedStatement.lean), [source of the reduction](library/cmte-pressure-opus.md) |
-| **Strong coupling.** The cluster expansion converges for the bare Wilson SU(2) measure at every real coupling with \|β\| ≤ 0.816009490, on every four-dimensional torus with even periods of at least 26 | Written proof checked line by line by a second model. The arithmetic is in the Lean 4.36.0 kernel. The lattice geometry and the convergence argument are written steps, not Lean | [last step](library/gap-walk85c-repair-astra62.md), [check](library/gap-walk85c-repair-check-opus.md), [replay](ym4d-walk85c-repair/replay.py) |
-| **Strong coupling, effective actions.** The same kind of bound for a class of effective actions, with very small tolerances | Written proof with one check; arithmetic in Lean | [note](library/gap-effkp-astra62.md), [check](library/gap-effkp-check-opus.md) |
+| **The seed gives a gap, on a sufficient route.** At one coupling β > 0, Φ₂(D) ≤ 1/100 implies Φ₂(2D) ≤ 70 Φ₂(D)². Given the Sussman–Alpöge inputs, the seed then produces some witnesses, on a selected subsequence, with a gap and a unique vacuum in the space of their action-density observable. It says nothing about every limit, or about all fields | A Lean 4.33.1 kernel run with standard axioms for the cited theorems, and a second model's rebuild and comparison of the statements. It builds on the Sussman–Alpöge release, which was not verified here | [note](library/cmteu-kernel-seed.md), [review](library/cmteu-kernel-seed-check.md), [definitions](ym4d-cmteu-kernel-seed/GapChain/SeedStatement.lean), theorems in [SeedContraction](ym4d-cmteu-kernel-seed/GapChain/SeedContraction.lean) and [SeedConsumer](ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean), [source of the reduction](library/cmte-pressure-opus.md) |
+| **Strong coupling.** The connected logarithm of the forest-gauge gas of the bare Wilson measure converges absolutely for real \|β\| ≤ 0.816009490, on four-dimensional tori with all periods even and at least 26 | A chain of written proofs. Each review covers the new steps and takes earlier ones as inputs. Specified tables and price inequalities ran in the Lean 4.36.0 kernel. The geometry, the count conversions and the convergence argument are written steps | [last step](library/gap-walk85c-repair-astra62.md), [review](library/gap-walk85c-repair-check-opus.md), [replay](ym4d-walk85c-repair/replay.py) |
+| **The seed bound at strong coupling.** Given the inputs of that chain, \|Φ₂\| < 1/1000 for each fixed bare coupling 0 ≤ β ≤ 0.8165 and every even *D* ≥ 10⁹ | Reported on 18 December with one written review. Not copied here: see [rows 2495 and 2496 of the log](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/9b0d9e49863e95236a8e7fd1b0413b89adc4d650/.claude/science/physics-loops/ym4d-hard-route-20261030/FINISH.md#L2603-L2604) | log |
+| **Strong coupling, effective actions.** The same kind of bound for one stated class of gauge-invariant interactions with very small norms. No blocked action is shown to be in the class | A written proof with one review; specified arithmetic in Lean | [note](library/gap-effkp-astra62.md), [review](library/gap-effkp-check-opus.md) |
 
-These are lattice statements at strong coupling, or an implication. The continuum
-limit needs weak coupling. On that side there is no explicit bound: the stated
-floor conditions of the renormalization step in the Sussman–Alpöge release need
-an inverse coupling above 2²⁸⁰⁰ ([note](library/lean-step-side-read-opus.md),
-[check](library/lean-step-side-read-check-astra62.md)). **No bound of this
-kind, and no seed estimate, is proved here at any coupling between the two
-sides**, and the strong end has not moved since
-5 December 2026.
+None of these reaches the continuum limit, which needs β to grow without bound. For the
+renormalization step of the Sussman–Alpöge release, the notes find an explicit
+*necessary* floor: the inverse square coupling of the selected witnesses is above 2²⁸⁰⁰
+([note](library/lean-step-side-read-opus.md), [review](library/lean-step-side-read-check-astra62.md)).
+They give no explicit sufficient threshold. For the seed, no estimate here connects the two
+sides. Row 2495 reports bounds up to β = 19/20, but only for the electric sector and
+Wilson loops.
 
 ## What was tried in December
 
-Each plan named an estimate that would give the gap, then one run tried to prove it.
-Each result had one check by a model that did not write it. "Open" means neither
-proved nor refuted.
+Several runs tested parts of conditional routes for SU(2). They assume stated parts of
+OpenAI's Yang–Mills release of 4 November 2026, and sometimes more. They do not identify
+that construction with the seed trajectory above. The estimates obtained still leave the
+required uniform physical bounds open. "Open" means that the run gave neither a proof nor a
+refutation. [SCOPE_NOTES.md](SCOPE_NOTES.md) says exactly what each target asks.
 
-| Plan | Target | Where it stopped |
+| Plan | Target, in short | Reported outcome |
 |---|---|---|
-| [2498](library/next-plan-astra63.md) | A: how often the box pressure is large. B: escape from finite positive pressure ranges | [A](library/plan-A-astra63-check.md) and [B](library/plan-B-astra63-check.md) open |
-| 2498 | F: loss of a signal read at fixed noise strength | [Open](library/plan-F-reopened-astra63-check.md); the [one repair](library/plan-repair-F-fable-check.md) failed |
-| 2498 | S: comparison of finite-order definitions | [Proved at every finite order](library/plan-S-astra63-check.md). It is not an estimate on the gap |
-| [2514](library/next-plan-2514-astra63.md) | R, T: stress correlations at rest | [R](library/plan-2514-R-astra63-check.md) and [T](library/plan-2514-T-astra63-check.md) open; the [repair of T](library/plan-2514-repair-T-fable-check.md) failed. The companion finite-order statement [S⁺](library/plan-2514-S-plus-astra63-check.md) holds |
-| [2524](library/next-plan-2524-astra63.md) | I, D: a hole in the spectrum of the curl of momentum density | [I](library/plan-2524-I-astra63-check.md) and [D](library/plan-2524-D-astra63-check.md) open. The finite-order statement [U](library/plan-2524-U-astra63-check.md) holds relative to its base |
-| [2533](library/next-plan-2533-astra63.md) | J, H, M: sign at short times, hole and entry | [J](library/plan-2533-J-astra63-check.md) holds conditionally, at short times only; [H](library/plan-2533-H-astra63-check.md) and [M](library/plan-2533-M-astra63-check.md) open |
-| [2545](library/next-plan-2545-astra63.md) | V, K, S: spatial cost of a prepared fluctuation | [V](library/plan-2545-V-astra63-check.md), [K](library/plan-2545-K-astra63-check.md) and [S](library/plan-2545-S-astra63-check.md) open |
-| [2553](library/next-plan-2553-astra63.md) | A: overlap summed over scales | [Open](library/plan-2553-A-astra63-check.md); the unpaid scales remain |
-| [2558](library/next-plan-2558-astra63.md) | I, J: response of one link and its multiplicity | [I](library/plan-2558-I-astra63-check.md) and [J](library/plan-2558-J-astra63-check.md) open |
-| [2564](library/next-plan-2564-astra63.md) | S: work on overlapping time intervals | [Open](library/plan-2564-S-astra63-check.md); the proved upper bound diverges as the mesh goes to zero. A proposed counterexample from small instantons [does not refute it](library/plan-2564-section-I-astra63-check.md) |
+| [2498](library/next-plan-astra63.md) | A: how often a scaled thermal pressure difference is large. B: one uniform deficit over all finite positive windows | [A](library/plan-A-astra63-check.md) and [B](library/plan-B-astra63-check.md) open |
+| 2498 | F: loss of a signal read at fixed noise strength | [Open](library/plan-F-reopened-astra63-check.md); its [one repair](library/plan-repair-F-fable-check.md) failed |
+| 2498 | S: comparison of two finite-order definitions | [Reported at each finite order](library/plan-S-astra63-check.md), with one step argued only and one part left open. No estimate on the gap |
+| [2514](library/next-plan-2514-astra63.md) | R, T: two tests on stress correlations, crossed and trace | [R](library/plan-2514-R-astra63-check.md) and [T](library/plan-2514-T-astra63-check.md) open; the [repair of T](library/plan-2514-repair-T-fable-check.md) failed. [S⁺](library/plan-2514-S-plus-astra63-check.md) reports two identities at each finite order |
+| [2524](library/next-plan-2524-astra63.md) | I: a gain on a projected three-point reading. D: a dip at low energy | [I](library/plan-2524-I-astra63-check.md) and [D](library/plan-2524-D-astra63-check.md) open. [U](library/plan-2524-U-astra63-check.md) reports a zero at finite order, relative to inputs that were not replayed |
+| [2533](library/next-plan-2533-astra63.md) | J: a sign at short times. H: summed angular losses. M: escape in bounded time | [J](library/plan-2533-J-astra63-check.md) reported under stated assumptions, for sufficiently short times only; [H](library/plan-2533-H-astra63-check.md) and [M](library/plan-2533-M-astra63-check.md) open |
+| [2545](library/next-plan-2545-astra63.md) | V, K, S: occupation, cost and retention of a prepared fluctuation | [V](library/plan-2545-V-astra63-check.md), [K](library/plan-2545-K-astra63-check.md) and [S](library/plan-2545-S-astra63-check.md) open |
+| [2553](library/next-plan-2553-astra63.md) | A: bounded signed cost on a positive fraction of radii | [Open](library/plan-2553-A-astra63-check.md); its partner B was not sent |
+| [2558](library/next-plan-2558-astra63.md) | I, J: response of one link and its multiplicity, on the same windows | [I](library/plan-2558-I-astra63-check.md) and [J](library/plan-2558-J-astra63-check.md) open |
+| [2564](library/next-plan-2564-astra63.md) | S: a comparison of work on overlapping time intervals | [Open](library/plan-2564-S-astra63-check.md); one upper estimate diverges as the mesh goes to zero. A proposed counterexample from small instantons [does not refute it](library/plan-2564-section-I-astra63-check.md) |
 
-A plan whose estimates are equivalent to the gap, or that only restates it, does not
-count as progress here. The checks of the last plans point to a common weakness: the
-estimates that were proved do not use what separates a massive phase from a
-massless one.
+Each run listed has a paired written report by a model that did not write it. The depth of
+these reports varies, and some leave entries without a verdict.
 
 ## Where to start
 
-1. [The target](library/cmtev-contract-r8.md), section 0: what a full solution must contain.
-   Two models checked it ([first](library/cmtev-contract-r8-check-astra.md), [second](library/cmtev-contract-r8-check-grok.md)).
-2. [The skeleton](library/cmtev-skeleton-r1.md): every statement the route needs, with its state.
-   Its own section 0 is replaced by the target above. The corrections of its last [recheck](library/cmtev-skeleton-recheck.md) are applied.
-3. [The obstruction inventory](library/gap-obstruction-inventory.md) and the
-   [test registry](library/test-registry.md): what rules out which method, and how far each test reaches.
-4. The table above, for the current attack.
+1. [The target](library/cmtev-contract-r8.md), section 0: the project's reading of the problem, with
+   its own added proof rules. Two models reviewed it as a completion test
+   ([first](library/cmtev-contract-r8-check-astra.md), [second](library/cmtev-contract-r8-check-grok.md)).
+2. [The skeleton](library/cmtev-skeleton-r1.md): a route map of 9 December. The target above replaces its section 0.
+   Read it with its last [recheck](library/cmtev-skeleton-recheck.md).
+3. [The obstruction inventory](library/gap-obstruction-inventory.md) (1 December) and the
+   [test registry](library/test-registry.md): partial lists of leads. They hold uncertain, narrowed and
+   unreviewed entries. A stopped run or a failed search does not exclude a method.
+4. The table above, for the later work.
 
-## How to read these files
+## The strong-coupling chain
 
-- **Read each note with its check.** Some corrections stand only in the check file.
-  Words such as "proved", "holds" and "checked" are the authors' own at the time of writing.
-- **Arguments that a checker adds are not checked.** The check files mark them.
-- **Many results are conditional.** Those that name the "November statements" assume
-  theorems of a public Yang–Mills Lean release that were not verified here.
-- **Some files open with an "expert prompt" named after a mathematician.** A model
-  wrote it as a style guide. That person did not write, see or endorse it.
-- **Older notes can carry corrected statements.** The strong-coupling chain runs in this order:
-  [forest](library/gap-forest-astra62.md) ([check](library/gap-forest-check-opus.md)),
-  [inner](library/gap-inner-astra62.md) ([check](library/gap-inner-check-opus.md)),
-  [0.8088](library/gap-e85-repair-astra62.md) ([check](library/gap-e85-check-opus.md)),
-  [0.8128](library/gap-walk85b-repair-astra62.md) ([check](library/gap-walk85b-repair-check-opus.md)),
-  [0.8160](library/gap-walk85c-repair-astra62.md) ([check](library/gap-walk85c-repair-check-opus.md)).
+[Forest](library/gap-forest-astra62.md) ([review](library/gap-forest-check-opus.md)),
+[inner](library/gap-inner-astra62.md) ([review](library/gap-inner-check-opus.md)),
+[0.800053](library/gap-walk45-lean-astra62.md) ([review](library/gap-walk45-lean-check-opus.md)),
+[0.808825](library/gap-e85-repair-astra62.md) ([review](library/gap-e85-check-opus.md)),
+[0.812812](library/gap-walk85b-repair-astra62.md) ([review](library/gap-walk85b-repair-check-opus.md)),
+[0.816009](library/gap-walk85c-repair-astra62.md) ([review](library/gap-walk85c-repair-check-opus.md)).
+This is a selection. Some of these reviews skip cases and say so.
 
 ## Verification still owed
 
 - The written parts of the strong-coupling proof are not in Lean.
-- The plan results have one written check each. Their Lean files cover finite algebra
-  only; most are in the full record, not in this folder.
-- The Lean files and scripts here are copies. They were not run again for this snapshot.
+- The December plan results have no separate Lean files here. Their reports describe finite
+  checks, including bookkeeping and examples.
+- The Lean files and scripts are copies. They were not run again for this snapshot, and no
+  proof was reviewed again.
 - The seed files need the Sussman–Alpöge release and the rest of the `GapChain` library to build.
+- [SCOPE_NOTES.md](SCOPE_NOTES.md) ends with the statements to check before other work builds on them.
 
 ## The full record
 
-This folder holds 172 files, byte for byte as they stand in the working branch
-[`claude/ym4d-hard-route`](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030)
-at `9b0d9e4986` ([draft pull request](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/10132)).
-[SHA256SUMS.txt](SHA256SUMS.txt) lists their hashes. This README is a guide and not part of that copy.
-"Row" numbers point to the log `FINISH.md` in that branch, which has an entry for
-every run, including those not copied here. Paths such as `library/…` and
-`ym4d-…/` resolve there when a file is not in this folder.
+This folder holds 172 files, byte for byte as they stand in the
+[working branch at `9b0d9e4986`](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/9b0d9e49863e95236a8e7fd1b0413b89adc4d650/.claude/science/physics-loops/ym4d-hard-route-20261030)
+([live branch](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/tree/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030),
+[draft pull request](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/10132)).
+[SHA256SUMS.txt](SHA256SUMS.txt) lists their hashes. This README, SCOPE_NOTES.md and `.gitattributes`
+are not part of that copy. "Row" numbers point to the log `FINISH.md` there, which indexes
+the work by row, sometimes under a later file name. Old relative links, scratch files and
+local downloads named in the notes need not resolve, here or there.
 
-Not included: work still running or not yet checked on 22 December 2026 (plan 2569 and later).
-The [November snapshot](../README.md) next to this folder is the earlier record.
+Left out: plan 2569 and later, which had no completed review at that commit.
+The [November snapshot](../README.md) is the earlier record.
 
-## Credits
+## Sources and credits
 
-The ultraviolet side rests on Tadeusz Bałaban's renormalization group. The seed
-result is built on the Lean release and account of Ethan Sussman and Levent
-Alpöge, who credit Claude and Codex as authors of their text. The files cite the
-other papers they use. Authors and checkers are Claude Opus 5.5 and 5.6, Claude
-Fable 5.2, GPT-6.2 and 6.3 Astra, and Grok 4.7; file names or first lines say
-which. The Lean and Python files belong to the notes that name their folders.
+- The renormalization group on which the ultraviolet side rests is Tadeusz Bałaban's.
+- The seed result builds on the Lean release and account of Ethan Sussman and Levent Alpöge
+  (release `3932084a9b82`), who credit Claude and Codex as authors of their text.
+- The later routes use OpenAI's Yang–Mills releases of October and 4 November 2026.
+- Some references in the notes are recollections or leads. Treat a value without a source as an
+  assumption.
+- Authors and reviewers include Claude Opus 5.5 and 5.6, Claude Fable 5.2, GPT-6, GPT-6.2 and 6.3
+  Astra, and Grok 4.7. The log row of a file says which model wrote it and which reviewed it.
+- Some files open with an "expert prompt" named after a mathematician. A model wrote it. No
+  authorship or endorsement by the people named is implied.
 
 ## Plan files
 

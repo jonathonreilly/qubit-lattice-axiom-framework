@@ -5,6 +5,8 @@ lease_until: 2026-12-22T13:14:28Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [Round 158i choice and searches](../prior/round158i.md). Resolve the bounded remainder of the two periodic pressures by matching the nearly commuting directions to the central integral. Test the actual spectral content after affine cancellation and keep the interacting scale separate.
+
 **22 December 2026 UTC, round 157i.** [Results, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources157i.md). [PW157i](../../../../../research/mass-gap/ym4d-20261215/followup/window157i.md) ce9793011 reaches $m\le\beta^{1/64}$ for the complete reflected record and every event at fixed aspect. [UL157i](../../../../../research/mass-gap/ym4d-20261215/followup/law157i.md) a56b3419d and [UE157i](../../../../../research/mass-gap/ym4d-20261215/followup/edge157i.md) 418c0da85 show why that range cannot provide a massive reconstruction with these pairings. [SD157i](../../../../../research/mass-gap/ym4d-20261215/followup/solid157i.md) 97758f0b7 prices complete growing holes with exponentially small loss under its running and placement hypotheses. Controls and review requests at c3cd5c734. Keep the physical uppers and matching on a single interacting run. All 13 named obligations remain open.
 
 **22 December 2026 UTC.** [Round 157i choice and searches](../prior/round157i.md). Test whether the smooth part of the Wilson curvature under arbitrary distant pins is small after common fluctuation costs cancel. Require bounds on all events of a growing record. In the row comparison release the surrounding four-dimensional interior and test a complete growing hole. Preserve the time and shape questions on one interacting run.

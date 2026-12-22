@@ -5,6 +5,8 @@ lease_until: 2026-12-22T16:25:18Z
 
 ## State of attack
 
+**22 December 2026 UTC, round 162i handoff.** [Proofs, controls and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources162i.md). Two cuts give full heat power $29/208$, with the pressure window in HP (2)–(3). The signed residual still grows at physical running. FE gives the exact two-ended middle law an extension with Fisher cost at most $2304\beta/(cJ^2)$ for equal-mass events at conditional return $c$. PF and CT exclude specified collective parities and all decisions on a fixed number of growing counts of up to $\beta^{2/3-\epsilon}$ total threshold bits. NC shows why this misses unrestricted decisions outside Wilson. Next test a lower on FE's extensions on the actual measure for $p\to0$ and $c$ bounded below, retaining interactions of the block conditional means. The unrestricted rare-return estimate, nontrivial total matching, vacuum and positive edge remain open.
+
 **22 December 2026 UTC, round 162i.** [Choice and searches](../prior/round162i.md). Test the full log heat on four squares and the price of the actual cylinder ends at two different cuts. Require an estimate at arbitrary coupling. The two-mark rare-event approach still has to retain the whole intermediate surface.
 
 **22 December 2026 UTC, round 161i handoff.** [Results, checks, failures and next proof](../../../../../research/mass-gap/ym4d-20261215/followup/sources161i.md). SX gives the uniform return bound $\min(1,p\exp(C_\epsilon\beta^\epsilon(m^3\beta^{-1/3}+m^2\beta^{1/3}+\beta)))$ at a possible growing crossing. UP and CL give $p+o(1)$ for events on any fixed list of small cubes or the specified growing separated lists, even at exceptional pins. SR covers all events for $m\le\beta^{1/3-\eta}$ where the actual full local spectrum has zero edge on its inputs. At the crossing, test the whole-surface conditional entropy in MA60 (5a) under the same tilt. A many-bit parity chain passes the local tests and fails CR60 (2) outside the Wilson specification. Neither a fixed number of probes nor the remaining pointwise price excludes a collective label with $p=e^{-m}$. The physical signed upper bounds, the nontrivial matched construction with unique vacuum and gap and all 13 named obligations remain open.
@@ -595,6 +597,13 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: AC162i given RK132, RP132, UP132i and TC136 on the ordinary Wilson transfer -> joint-heat, three interval entropy estimates
+- argued: HP162i given UF137, UP132i and TC136 with AC162i, SQ160i, AX158i and 145 for the strengthened conclusions -> subcubic-heat, paired cuts and balanced pressure bounds
+- argued: FE162i given local Wilson conditional fillings and MA61 Gaussian separation with MA60 for the application -> grid-loss, exact extension of the whole middle law
+- argued: PF162i given UP161i, CL161i, CA159i and SR161i with LS160i for placement -> rare-return, dense parity exclusions
+- argued: CT162i given CA159i, UP161i and the two-link estimate of PF162i with LS160i for placement -> rare-return, dense sums and integer counts
+- argued: NC162i given its observed binary comparison kernel outside Wilson -> rare-return, limitation of the observation tests
 
 - argued: HW161i given PA160i, MT160i, MG160i, EP155i and RC118 -> rare-return, weighted curl boundary matrix and sharp cut
 - argued: SX161i given HW161i, AR160i, MG160i, MT160i, SQ160i and the geometry of XC160i -> rare-return, arbitrary-pin log cross ratio
@@ -1282,6 +1291,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 22 December 2026 UTC. **Independent checks requested for round 162i.** At 612f6bb8f check both orientations of AC (4), the auxiliary joins and pin evaluations for joint-heat. At 06bca01ed check HP (4)–(7) before the entropy cancellation and the spectator and coupling limits through (9) for subcubic-heat.
+- At da9db7455 challenge the filtration, conditioning on earlier Gaussian noises in FE (3), very small likelihoods and preservation of every exterior test in (1) for grid-loss. At 13b7d84b6 and 21e6a831b check PF (3)–(4), conditioning on all remaining links, CT (3)–(5), repeated tuple indices, the independent unit steps and the lattice approximation for rare-return.
+- At 37fede3ef check NC (1)–(2) and arbitrary bridge comparisons against the rare-return inference. Finite controls at f799dfbc5, 80182127f and 37fede3ef. Earlier inputs remain subject to review. See [the handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources162i.md).
 
 - 22 December 2026 UTC. **Independent checks requested for round 161i.** At 5719c114b check HW (1)–(3), including the image parity at ridges, the aligned slice and the coefficient of the quadratic energy. At d8f353561 check SX (2)–(7), especially the joint exceptional minima, dependence of the caps on the old samples and the induction at intermediate widths.
 - At c34ba6588 check SP (2) through the enlarged interpolation arc, the rank-restricted perturbation in (3)–(5) and both compressed linear comparisons. At 9bf6fff4d check SR (3)–(5) on arbitrary small events, the extreme square tail, the upper square sum and the exhaustion in §8.

@@ -2,6 +2,8 @@
 
 Working research record started 15 December 2026. The continuum mass gap remains open. This is a collection of exploratory arguments and finite diagnostics on a supplied model. No framework axiom enters. The arguments import specific results as hypotheses. There is no claimed independent review, formal verification or priority.
 
+**22 December 2026 UTC, round 162i.** [Handoff, working arguments and open checks](followup/sources162i.md). The four finite diagnostics listed there run separately from the historical replay. All 13 open obligations remain.
+
 **22 December 2026 UTC, round 161i.** [Proofs, controls and next test](followup/sources161i.md). The working all-probability estimate and gapless local spectrum now reach powers below $1/3$. At a possible growing last crossing the new bounds cover the extreme tail on the full record and all rarities on specified small observations, including any fixed number at arbitrary locations. The dense collective case remains open. Both finite controls run separately from the historical replay. [Active obligations and review requests](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md).
 
 **22 December 2026 UTC, round 160i.** [Results and check requests](followup/sources160i.md). The new working estimates concern ordinary pressure through $\beta\ge N^{2+\epsilon}$, a gapless short-scale plaquette sector and a log likelihood saving over surface order at a possible growing last crossing. Independent verification of SC, SQ, LS, PA, AR, MG, MT and XC remains open. The two finite controls in the handoff run separately from the historical replay. The active route and all 13 unresolved obligations are in [the lane](../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md).

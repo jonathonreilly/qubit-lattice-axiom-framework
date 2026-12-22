@@ -628,6 +628,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SM170i given DC167i §§1,3 and AT168i (1) -> subcubic-heat, a marginal on a single side rules out SB169i (1)
+
 - argued: TC169i given AT169i (2)–(3), PS167i and the ES168i end split -> subcubic-heat, propagation of the third angular moment
 - argued: PA169i given TC169i, PS167i and RN169i §3 with the named initial and spectator inputs -> subcubic-heat, common coefficient in Euclidean side units
 - argued: US169i given TC169i (3), PS167i and the DC167i transfer geometry -> subcubic-heat, a square facing a narrower periodic and open rectangle

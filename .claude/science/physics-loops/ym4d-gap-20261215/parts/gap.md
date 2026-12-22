@@ -5,6 +5,8 @@ lease_until: 2026-12-22T07:04:07Z
 
 ## State of attack
 
+**22 December 2026 UTC.** [Round 151i selection](../prior/round151i.md). Test a second and then a growing number of inverse steps on a restricted band. Match one crossing at a time by local differentiation. Keep the actual incoming energy divisor, both spatial half weights and exceptional configurations. The two raw bounds on one fixed interacting family remain open.
+
 **22 December 2026 UTC.** [FP150i](../../../../../research/mass-gap/ym4d-20261215/followup/pressure150i.md) and [NT150i](../../../../../research/mass-gap/ym4d-20261215/followup/count150i.md) give whole-trace estimates. For $B,\beta,s/B\to\infty$ and $B^4\beta^{-1/22}\log^6(2\beta)\to0$, $\log A\sim(\pi^2/15)(s/B)^3$. The coefficient in the signed doubled pressure after removing the one winding term is $\pi^2/8$. The maximum of the two CR59 tail probabilities goes to one at bounded half-width. On long tori $4\le s\le t\le\beta^{1/41}$ the number of positive levels in $[c/t,C/t]$ is comparable to $\beta^{3/2}\log\beta\,(s/t)^{9/2}$. These ranges do not establish the matched physical edge or a surviving continuum vector.
 
 **22 December 2026 UTC.** [RC150i through SP150i](../../../../../research/mass-gap/ym4d-20261215/followup/sources150i.md) bound the first inverse on $u\le c\beta$ and force an exponential price on a higher band of differences even in the vacuum. For separated products of scaled spatial plaquettes the uncut moment with weight $e^{(1+\theta)u}$ costs a constant per mark for some absolute $\theta>0$. In stationary ground limits arbitrary spatial linear combinations have corresponding bounds relative to the raw norm. These estimates leave the positive lower edge open.

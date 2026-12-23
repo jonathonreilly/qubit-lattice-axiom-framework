@@ -1,0 +1,3 @@
+'Local.line_count' depends on axioms: [propext]
+'Local.half_time' depends on axioms: [propext]
+'Local.trace_block' depends on axioms: [propext]

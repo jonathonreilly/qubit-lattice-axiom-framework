@@ -1,0 +1,9 @@
+mD=    3  w=   1.478  kappa*V/(w sqrt S)=1.4247  signed kappa*S'/(wS)=1.3654
+mD=    5  w=   2.921  kappa*V/(w sqrt S)=1.3286  signed kappa*S'/(wS)=1.3069
+mD=    8  w=   5.338  kappa*V/(w sqrt S)=1.2661  signed kappa*S'/(wS)=1.2567
+mD=   12  w=   8.800  kappa*V/(w sqrt S)=1.2141  signed kappa*S'/(wS)=1.2095
+mD=   20  w=  16.092  kappa*V/(w sqrt S)=1.1569  signed kappa*S'/(wS)=1.1552
+mD=   40  w=  35.098  kappa*V/(w sqrt S)=1.0987  signed kappa*S'/(wS)=1.0982
+mD=   80  w=  74.081  kappa*V/(w sqrt S)=1.0601  signed kappa*S'/(wS)=1.0600
+mD=  140  w= 133.255  kappa*V/(w sqrt S)=1.0396  signed kappa*S'/(wS)=1.0396
+mD=  300  w= 292.188  kappa*V/(w sqrt S)=1.0224  signed kappa*S'/(wS)=1.0224

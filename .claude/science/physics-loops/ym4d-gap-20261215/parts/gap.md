@@ -684,6 +684,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SG184i given the ordinary Wilson law and FR62 only for the force interpretation -> force-rate, the full log heat density and normalized transfer decay exponentially uniformly in spatial side for $0<\beta<\sqrt3/7$ at fixed lattice spacing.
+- argued: EC184i given SG184i (2) and the round sphere log Sobolev inequality -> force-rate, uniform contraction under arbitrary link conditioning and a positive fraction of pin divergence lost in one step at $0<\beta<\sqrt{12}/18$.
+- argued: GH184i given SG184i, EC184i's functional inequalities and the Bakry–Émery criterion -> force-rate, for $0<\beta<\sqrt3/7$ a uniform periodic log Sobolev inequality, with the late one-step fraction and exponential loss of the excess over the terminal contribution for all spatial sides.
+
 - argued: NF184i given PS167i, MT169i, SM170i, SH170i and the TC136 pin estimate -> subcubic-heat, a log-summable interval entropy bound on one Perron row down any fixed number of nested cuts, with a forced slope if the SH coefficient survives.
 - argued: LA184i given CT158i's coordinates and determinant identities and AX158i (4)–(5) -> force-rate, the pressure curvature at every adjacent pair with $\beta\ge n^{12+\epsilon}$ after space first.
 - argued: RT184i given LA184i, RP183i and FT183i (2) -> force-rate, reflected Wilson boxes with a band-dependent covariance deficit and a temporal winding price for all eight boxes.
@@ -1611,6 +1615,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Further independent checks requested for 184i.** For [SG (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sphere184i.md) e8e3ad7bf rebuild the tilted sphere inequalities including both polar endpoints, the comparison of the projected and axial traces and the cross ratio bound before passing to the gap. Check the 14 incidences on the open slab against the 18 in [EC (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/erase184i.md) 28c4facdf. For EC check the conditional Poisson equation, the interpolation direction, the changing law of the terminal pin and the lower bound at a single split.
+- For [GH (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/twist184i.md) dce8c5814 check the connection terms in the rotation Hessian, the covariance after projection, the Haar change including the last temporal row, the dimension-free gradient cost and the entropy iteration for odd periods. Check that the observed tips really are a channel of the axial pair under both laws. Test the limits at the coupling threshold and distinguish the uniform lattice estimates from the required scaled lower limit.
 
 - 23 December 2026 UTC. **Independent checks requested for 184i.** For subcubic-heat rebuild [NF (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/nested184i.md) d240b06ae from one uncompressed Perron vector. Check the order of the singular truncations, fixed extra pin slots under reflection and tiling, preservation of the signed descendant Gram and the use of a shorter positive power. Test the summability at integer periods and the last-cut slope independently of the asymptotic coefficient.
 - For force-rate check [LA (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/aspect184i.md) 15196bba8, especially wrap frequencies, the fourth norms in the local inverse and multiplicity for the lower bound. Check [RT (2)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/reflect184i.md) 92de09010 directly on the joint eight boxes, including the zero frequency exclusion, the mixed term of the noncommuting constant links, orientation changes and the exact coordinate-plane count.

@@ -5,6 +5,8 @@ lease_until: 2026-12-23T07:35:10Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 181i.** [Prior work and tests](../prior/round181i.md). Attack the signed loss of the full heat difference with two local end insertions. Test the relative size of the loss over physical blocks with space taken first. The rate, vacuum and total matching remain open.
+
 **23 December 2026 UTC, round 180i handoff.** [Results, controls and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources180i.md) aa58ecd8c. SV and FD bound variation of the actual averaged force after space first. RE controls complete arc entropies across a transfer band. RW and MP restrict the angular ranks and the square Gram at positive leading coefficient. Estimate relative loss over a physical block. A ratio of traces alone cannot locate the squared mass. All 13 obligations remain open. Independent checks requested in a48ac5739.
 
 **23 December 2026 UTC, round 180i.** [Selection and tests](../prior/round180i.md). Attack the extensive late force after space first through the angular spectra at a turn and the two contacts of a periodic cylinder. Check any assertion about the rank needed for equality against a concentrated spectrum.

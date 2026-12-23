@@ -121,8 +121,8 @@ and the "Now" column is the model that held it on the date shown.
 | Tier | Position it holds | Now | Resolved |
 |---|---|---|---|
 | Anthropic top | Anthropic's strongest reasoning model | `claude-fable-5-2` | 2026-11-12 |
-| Anthropic second | The next Anthropic model down | `claude-opus-5-5` | 2026-11-12 |
-| OpenAI top | OpenAI's frontier reasoning model in Codex | `gpt-6-astra` | 2026-11-12 |
+| Anthropic second | The next Anthropic model down | `claude-opus-5-6` | 2026-12-21 |
+| OpenAI top | OpenAI's frontier reasoning model in Codex | `gpt-6.3-astra` | 2026-12-21 |
 | OpenAI workhorse | OpenAI's current workhorse model in Codex | `gpt-6.1-sol` | 2026-11-12 |
 | OpenAI cheap | OpenAI's fast, low-cost model in Codex | `gpt-6-luna` | 2026-11-12 |
 

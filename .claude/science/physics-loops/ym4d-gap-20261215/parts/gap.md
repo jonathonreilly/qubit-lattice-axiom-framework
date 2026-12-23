@@ -5,6 +5,8 @@ lease_until: 2026-12-23T02:50:55Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 175i.** [Prior and decision](../prior/round175i.md). The centered prediction still loses a sign or a spatial tail. Test whether the sharp time motion and a mixed-direction Wilson variation determine the joint law of the actual loop readings. Seek a fixed bounded local detector in the excluded range.
+
 **22 December 2026 UTC, round 174i handoff.** [Estimates, controls, failures and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources174i.md). PA, AV and SP give four-coordinate continuity. PH, MS and BD give a simple time vacuum and infinite-rank positive bands in almost every time component of the specified limits. DS, XR and LT extend the excluded calibrations and late-period rate ceiling. Return to the centered MI171i (3) prediction on the ordinary law. No positive physical rate, total interacting identification or unique vacuum on that construction. All 13 open obligations and independent verification remain. OpenAI Codex, one integration writer.
 
 **22 December 2026 UTC, round 174i.** [Tests and sources](../prior/round174i.md). The two covariance estimates tried on the signed prediction still lose the small signal. Attack spatial continuity of the JT readings on actual infinite-volume limits. Test whether the excluded tunings still fail a positive gap for spatially continuous local observations.

@@ -676,6 +676,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: LS182i given MP182i §2, FM171i and the TR181i extension of FH173i where stated -> endpoint-rate and force-rate, conditional squared Hellinger lower for each spatial block and full linear width factor in both directions through 9/17.
+
 - argued: EM182i given TE181i, ER171i and DE64 for the spectral interpretation -> endpoint-rate and force-rate, one extensive entropy cost for all pairs of normalized marks with a ceiling independent of list length.
 - argued: ES182i given the projected transfer and BG172i, with LM152i and ED152i for the lower and SQ160i for the specified pressure upper -> force-rate, conditional entropy of erasing a full time strip on both duplicates.
 - argued: SP182i given ES182i and FM171i, and separately PE173i, FH173i and TR181i where stated -> force-rate, stationary strip lower at every wait and vanishing mean fraction on the specified widths.
@@ -1585,6 +1587,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Additional independent check requested for 182i.** For both rates rebuild [LS (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local182i.md) 54c52c04f3. Try to break the differentiation at the fixed lateral boundary, the two different conditional projections, and the marginal score after integrating the other blocks. Check the squared Hellinger comparison without moments at specified exterior values. This bypasses the loss in MP §4. The [Haar quadrature](../../../../../research/mass-gap/ym4d-20261215/followup/checks182i/local.py) eb2ff1f4d4 is a finite author control.
 
 - 23 December 2026 UTC. **Independent checks requested for 182i.** For endpoint-rate reconstruct [EM (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/matrix182i.md) 87d07f847d from Wilson transfer kernels, including the projected bond, the odd dense family, simultaneous conditioning, off-block signs, the cyclic sum and the growing label bound. Check the class and band restrictions against [SF §3](../../../../../research/mass-gap/ym4d-20261215/followup/fraction182i.md) 9cba39b712.
 - For force-rate check [ES (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/strip182i.md) 34838bf6b6 and [SF §§1–2](../../../../../research/mass-gap/ym4d-20261215/followup/fraction182i.md) at the level of conditional path measures. Keep the temporal links, both tips, the changed marginal, the sign of the extra length, the range crossing the midpoint and the order of the spatial limit. Rebuild [SP (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/stationary182i.md) f1fdc7188c with the complementary time limit first, including the projection of the interior Jacobian, dependence on the whole terminal row and interpolation of the signed test.

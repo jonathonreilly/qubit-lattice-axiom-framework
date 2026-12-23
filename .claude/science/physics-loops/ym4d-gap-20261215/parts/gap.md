@@ -648,6 +648,22 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FT175i given LC175i, SW175i, RE175i and their Wilson inputs -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, explicit finite sides and a rate ceiling for every fixed $0<\sigma<1/56$
+
+- argued: LC175i given CU173i, FH173i (4) and finite Haar integration by parts -> FT175i, fourth norm of short rectangles at the square-root power
+
+- argued: RE175i given SW175i, PE173i, DM173i, NL173i and LT174i -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, intermediate late-period ceiling for $0<\sigma<1/72$
+
+- argued: SW175i given DS174i, XR174i, JM173i, FH173i and LT174i -> RE175i and FT175i, signed product with the walk divided between factors
+
+- argued: FS175i given GL175i -> matched-edge, totality on the specified joint invariant algebra and Lebesgue type inside the cone
+
+- argued: GL175i given MX175i, UC175i and SP174i -> matched-edge, Gaussian law and a single fixed bounded reading with a nonzero inverse twelfth power tail
+
+- argued: UC175i given QR129i, MAT50 sections 3–5, LM152i, SP174i and LT174i -> GL175i, sharp first moment and stationary-mode exclusion
+
+- argued: MX175i given JM173i, MS174i, XR174i and LT174i -> GL175i, mixed score cost after translation and reflection averages
+
 - argued: LT174i given PA174i, XR174i and the finite spectral secant of PE173i -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, stronger late-period ceiling for every fixed $0<\sigma<1/288$
 
 - argued: XR174i given DS174i, JM173i, FH173i, LM173i, PE173i, DM173i, NL173i, JT173i and on the specified thermodynamic limits PA174i through BD174i -> endpoint-rate, noisy-period, force-rate, subcubic-heat and matched-edge, longer scales with separate volume requirements
@@ -1478,6 +1494,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 175i.** For matched-edge reconstruct [MX (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/mixed175i.md) 703d560de from the finite conditional Wilson density. Check the two different transverse planes of the frame paths, every mixed trace, use of the root line, signs of inverted links and uniqueness after taking the two coordinate differences. Check that the same signal is tested for every auxiliary choice.
+- For matched-edge check [UC (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/ceiling175i.md) 22621cc45 from the raw colored laws, including QR129i for the particular common-vertex cut, all contours of MAT50 §§3–5, the ambient derivative row and the stationary atom. Rebuild [GL (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/law175i.md) d5cd974ed and [FS §§1–3](../../../../../research/mass-gap/ym4d-20261215/followup/sector175i.md) 64c568b8f. Check the limit order in score saturation, joint orientations, invariant density and the fixed-reading spectral type. Keep the generated space distinct from the target interacting theory.
+- For endpoint-rate, force-rate, noisy-period, subcubic-heat and matched-edge reconstruct [SW (2)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/split175i.md) 502d5d3ff, [RE (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/reach175i.md) 9d1bcaae2, [LC (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local175i.md) dbf7e64b8 and [FT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/finite175i.md) 62ca4e728. Audit the altered parameters in FT separately, including the derivative on the measurement frame, walk tails on zero-extended lists, every mask and column substitution, cap, determinant, short slabs, actual-torus secant and both orders of limits. Recheck the imported estimates. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks175i/) cbc136808 and 56e0ddd73 do not verify the arguments. Independent verdicts and formal audit open.
 
 - 22 December 2026 UTC. **Independent checks requested for 174i.** For matched-edge check [PA (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/path174i.md) 85d558f74, [AV (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/planar174i.md) 8633aa693 and [SP (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/space174i.md) 34c35d2ae. Reconstruct the finite tile score comparison, exponential transform and temporal gauges, the two martingales with a transported Haar variable, positive Gram with frozen coefficients, both end terms and the exchange of axes at the original spatial reading.
 - For matched-edge check [PH (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/phase174i.md) 23f75160c, [MS (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/mask174i.md) b693f8c25 with the cap clarification in 629bd3e12 and [BD (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/bands174i.md) 740d2d05e. Audit invariant-event approximation before disintegration, simultaneous rational shifts, the energy of the mask, the predicted row weight, rank and momentum bounds. Separate the labels under reflection and the properties of the time components.

@@ -664,6 +664,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: HD179i given the finite Wilson transfer, the diagonal feature argument of CB136 and the heat interpolation of CI62 -> noisy-period and endpoint-rate, charged squares surviving display flips with explicit seam cost and the three fixed-size rates
+- argued: QT179i given HD179i, with EW179i for the simultaneous obstruction -> noisy-period, endpoint-rate and thermal-tails, two-sided period estimates within an exponential of beta times spatial volume and a separate area bound on the odd thermal fraction
+
 - argued: FP179i given the ordinary Wilson circle and its projected closure -> endpoint-rate, uniform bound on the sum of the extra information from resolving the three flat signs and a squared force comparison per spatial link
 - argued: EW179i given GT176i, LM152i and the FW43 construction -> DL179i and thermal-tails, seven slow electric levels on even sides up to a small constant times beta squared divided by the cube of its logarithm
 - argued: DL179i given EW179i, ST56, OP56 and WS56 -> endpoint-rate and grid-loss, failure of a uniform fractional loss for the actual raw information and squared force at physical shifts through arbitrarily long delays in the stated range
@@ -1550,6 +1553,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Additional independent checks requested for 179i.** Rebuild [HD (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden179i.md) a0fed6d99 and [QT (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/quantitative179i.md) 4e683c92e for noisy-period and endpoint-rate. Check the seam interpolation for a rare charged eigenfunction, the surviving diagonal features after subtracting the marginal product, the cyclic comparison with the middle pair, equality of rates at a tie, the heat action on the changed reference law, the upper constants before spectral isolation and the two insertions for the odd heat. Separate fixed size, polynomial simultaneous limits and spatial limit first. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks179i/controls.py) 61a8ab24a and [seam checks](../../../../../research/mass-gap/ym4d-20261215/followup/checks179i/seam.py) 15f4b25c5 test selected identities only.
 
 - 23 December 2026 UTC. **Independent checks requested for 179i.** Rebuild [FP (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/flux179i.md) d98dbba7a on the original and projected heat traces. Check the closure on marginalizing a row, orbit representatives, telescoping on one circle, conditioning on two exact pins and the fourth norm in the Laplace identity. Test the order of limits for endpoint-rate.
 - Reconstruct [EW (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/electric179i.md) 06d0ad0bb, including the GT176i joint bound and the LM152i derivative inequality. Check cyclic adjacency, multiplicity of differentiated slots, retained radial powers, factorial tail, bad sets in the product, the long fourth period and the three reflections for thermal-tails.

@@ -1,0 +1,6 @@
+nice: setpriority: Operation not permitted
+Traceback (most recent call last):
+  File "(SSD)/Mac Storage/Work/Codex/ym4d/astra-plan-2579/ym4d-plan-2579/package.py", line 29, in <module>
+    assert s.splitlines()[-1].startswith("RESULT:") and s.count("RESULT:")==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

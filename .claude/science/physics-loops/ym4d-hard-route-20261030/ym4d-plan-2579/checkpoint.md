@@ -1,0 +1,7 @@
+# 2579 · final author checkpoint
+
+- Staged FINISH through dispatch 2579. Source pins in sources.sha256. Live contract cmtev-contract-r8.md matches GOAL:24. November 20261104 data treated as premises. Outside thread 72bfea1c61, tool library f6b85c5 and scans are leads only.
+- ../next-plan-2579.md contains the decision, seven bodies and W. W01 and Pow01 passed on kernel 4.36.0, finite identities only. W01 has a redundant input warning. No other model has checked W. No base replay, dispatch, edit to the record or external action.
+- W concludes a positive logarithmic shear average under gaplessness. The calibrated inner part cannot pay the lower comparison. The written removal through radius 2^floor(j/3) is uniform in the regulator in accumulated norm. Fixed-regulator overall control still loses two powers of t in norm and an inverse power of the regulator. Profiles in §5.8 defeat reliance on a radial sign alone. No K1 on L or U.
+- Failed process list routes were pgrep and ps. Used the staged preflight method with validated lsof output. File-packaging priority adjustments declined. Initial trailing newline and local citation handling corrected. Logs and final receipts are in this folder.
+- Next decision is check 0 by a different model, before any use. If cleared, L first. U only after a checked sufficient lower result, same selected vacuum. No endpoint change. No new ordinary E or P round.

@@ -704,6 +704,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: UT188i given EC188i §§1–2, OL188i §2 and SC119 §1 -> endpoint-rate, $A\le C\min(\beta^2,\beta)/j$ and a normalized spectral cost in the joint square bound. The exponential physical rate is still open.
+
 - argued: EC188i given OL188i and the one-sphere gap of SC119 §1 -> endpoint-rate, fixed-coupling bound on the joint square by a fractional power of the signed test times the earlier normalized trace. Failure of a current-trace-only power comparison for general positive steps.
 
 - argued: MR188i given SQ188i, with SC183i (2) or MR (3) additionally for unrestricted sets -> endpoint-rate, simultaneous spatial redraws with a principal submatrix of the massive spatial curl operator. Short periods only.
@@ -1668,6 +1670,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent check requested for the refinement.** Test [UT (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/uniform188i.md) 2a1e23f812, including the one-link positive operator comparison, spectral normalization after the energy split and the exceptional tilt bound uniformly through small couplings.
 
 - 23 December 2026 UTC. **Further independent checks requested for 188i.** Reconstruct [HM (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/moment188i.md) f586d9b493, especially the mixed orientation of the strips, the dyadic summation of frame errors, the unweighted score term in a patch, time-cover multiplicities and the two Neumann source estimates. Check [SQ (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/square188i.md) e4ea539ef9, especially the reversal at the far end, conditional products against arbitrary pin functions and the choice of exterior in the one-link linearization. Rebuild [relative boundary](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/moment.py) and [profile](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/profile.py) by different calculations.
 - For [MR (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/mask188i.md) 04c47ef4f4 test the normal-coordinate Hessians on nonproduct subsets, the saturation of the thin increment by the final crossing, the exact hypothesis (3) needed there and the infinite-set truncation of the resolvent. Compare [finite masks](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/mask.py). For [EC (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/energy188i.md) 8e771f6060 check the square-root rank cost, the Fourier split with the same complex exponent on both copies, and the parity model with the observed link conditioned on both neighbors. Reconstruct the [finite energy test](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/energy.py). Neither the local nor the global Wilson inference has received an independent verdict.

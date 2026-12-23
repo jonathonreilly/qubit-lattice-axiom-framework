@@ -5,6 +5,8 @@ lease_until: 2026-12-23T13:38:44Z
 
 ## State of attack
 
+**23 December 2026 UTC, 188i.** [OL §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/link188i.md) 43d7220709. Opposite copies of a single predetermined link detect every positive local band on arbitrary growing spatial sides. First translate the skew currents and recover the whole changing part of the limiting row by varying each link. Log convexity returns to the long finite periods. There is also a reciprocal-time upper on the signed form with separate tests. I am testing the mean square by conditioning at the midpoint of one of the two arms.
+
 **23 December 2026 UTC, round 188i.** [Selection and search](../prior/round188i.md). Test the one-link detector without the heat ratio, then attack the signed and squared mixed derivatives. The positive physical rate, total matching and simple vacuum remain open.
 
 **23 December 2026 UTC, round 187i results.** [One-link response, cancellation and pressure](../../../../../research/mass-gap/ym4d-20261215/followup/sources187i.md) 9cdb76520. Fixed pairs in a finite box detect each local positive band. A single predetermined pair suffices under SL's heat condition. On the weak-coupling motion inputs a lower proportional to the refreshed volume extends down to that one link without a heat condition. The signed error cancels an update weight with a logarithmic square-root moment cost. FD keeps the angular end tests in the actual transfer. Check the mixed difference interpolation in §3 of the handoff with SL. No physical gap or independent verdict.
@@ -699,6 +701,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: OL188i given the isotropic Wilson laws and the local weak limit in OL §1 -> endpoint-rate, no heat or size condition for the same-position detector. Reciprocal-time upper for separated signed tests only.
 
 - argued: LB187i given OP187i, FC187i §2, JM173i (2) and the active derivative estimates of FS181i §3 and TR181i §5 -> endpoint-rate, on ordinary tori at weak coupling the same-position refresh has a lower proportional to $a^3 h J^{-8}\exp(-Cn/J)$ in scaled units from a single link to a whole box, with no heat ratio cost.
 
@@ -1654,6 +1658,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent check requested for 188i.** Reconstruct [OL (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/link188i.md) 43d7220709, especially the unit-strip entropy bound in both directions, local convolution inversion on adding a layer, differentiation at fixed row complement, the tail issue in the current span and the sign in the passage from the limiting energy band back to finite circles. Check the full neighbor redraw and rank control of the [finite example](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/link.py) by a different implementation. No independent verdict yet.
 
 - 23 December 2026 UTC. **Additional independent check requested for 187i.** For [LB (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/local187i.md) bea46d664 check the positive trace after splitting spatial supports, the choice of exterior for each starting link, the separate-site convention, the localization error in the nonlocal derivative trace and the $a^3h$ gain. Reconstruct the [Gaussian mask and remote response](../../../../../research/mass-gap/ym4d-20261215/followup/checks187i/local.py) 324036563 independently.
 

@@ -680,6 +680,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RP183i given the ordinary Wilson integral and the spatial tree coordinates of TP65 -> force-rate, two retained rows with unrelated root frames and an error smaller than the adjacent strip scale at $\beta\ge n^{84}$.
+- argued: SL183i given RP183i, with LS182i only for the order lower in (3) -> force-rate, a single split upper $C s^3 k^2 h n^{-6}$ for the full strip after space first or at divisible sides in this range.
+- argued: TT183i given RP183i and SL183i -> force-rate, two tips halve the leading upper when $k,h=o(n)$.
+- argued: CF183i given RP183i and the layer argument of EN55 -> force-rate, a common estimate of the two root frames from a separate frequency interval.
+- argued: MV183i given RP183i, SL183i, TT183i and CF183i -> force-rate, the full conditional loss per site is equivalent to $8\pi^2 k^2 h n^{-6}$ for either duplicate in the stated short range.
+
 - argued: LS182i given MP182i §2, FM171i and the TR181i extension of FH173i where stated -> endpoint-rate and force-rate, conditional squared Hellinger lower for each spatial block and full linear width factor in both directions through 9/17.
 
 - argued: EM182i given TE181i, ER171i and DE64 for the spectral interpretation -> endpoint-rate and force-rate, one extensive entropy cost for all pairs of normalized marks with a ceiling independent of list length.
@@ -1591,6 +1597,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 183i, force-rate.** Reconstruct [RP (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins183i.md) fba2377c8 and [SL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/loss183i.md) d3fae5d1c from the raw Wilson integrals. Test the clipped negative moment, the choice of rotation when the coefficient changes sign, the tree measure and spatial crossing price, the single-tip projection and the order of the small errors before taking differences.
+- Rebuild the three-row Gaussian integral and determinant comparison in [TT (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tips183i.md) 597b01513. Attack the conditional entropy with fluctuating roots and the simultaneous use of a second frequency interval in [CF (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frame183i.md) 1aa3d54f3. For [MV (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/move183i.md) 99b11f4aa check the projected lift on boundary faces, the reversed time root, the conditional multiplicity, the single determinant, and the lower coefficient against TT. In particular check the error at one step in both variables. No physical-rate conclusion is drawn from this range.
 
 - 23 December 2026 UTC. **Additional independent check requested for 182i.** For both rates rebuild [LS (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/local182i.md) 54c52c04f3. Try to break the differentiation at the fixed lateral boundary, the two different conditional projections, and the marginal score after integrating the other blocks. Check the squared Hellinger comparison without moments at specified exterior values. This bypasses the loss in MP §4. The [Haar quadrature](../../../../../research/mass-gap/ym4d-20261215/followup/checks182i/local.py) eb2ff1f4d4 is a finite author control.
 

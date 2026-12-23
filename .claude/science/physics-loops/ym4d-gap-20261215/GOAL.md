@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+23 December 2026 UTC. [Round 189i tests](prior/round189i.md). Try spatial localization of the signed response on the infinite Wilson row and a separate decomposition by disclosing matched pairs. Keep the thermal and infinite-law rates distinct. Reject an exponential inference if the bound permits a massless control.
+
 23 December 2026 UTC. [188i handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources188i.md) d1de23f183. One fixed link detects the positive local spectrum without a heat premise. The squared response has a sharp short-period profile. At fixed coupling the signed upper is still a power. Test the small energy differences of the skew insertion in §2 directly. The physical rate, nontrivial matching and simple vacuum remain open.
 
 23 December 2026 UTC. [Round 188i tests](prior/round188i.md). Replace simultaneous finite changes by single-link currents on the limiting row before testing on the ordinary finite circles. Try separate and joint coefficients in the upper. Reject a bound that loses an unbounded spatial factor in the local band inference.

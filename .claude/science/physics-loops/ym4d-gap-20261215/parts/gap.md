@@ -5,6 +5,8 @@ lease_until: 2026-12-23T14:23:44Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 189i.** [Search and selection](../prior/round189i.md). Test low momenta with arbitrary row coefficients, then with orthogonal increments on paired rows. Require a common positive physical rate, a simple vacuum and a nontrivial total match.
+
 **23 December 2026 UTC.** [188i handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources188i.md) d1de23f183. OL and UT leave a signed upper proportional to inverse time at fixed coupling. Seek the physical exponential directly on the small energy differences of the actual Wilson insertion. SQ and MR fix the short-period response, including a factor of three between the growing cube and separate redraws. EC gives an obstruction for general positive kernels. Independent checks pending. No change to the 13 open obligations.
 
 **23 December 2026 UTC, 188i.** [HM](../../../../../research/mass-gap/ym4d-20261215/followup/moment188i.md) f586d9b493, [SQ](../../../../../research/mass-gap/ym4d-20261215/followup/square188i.md) e4ea539ef9, [MR](../../../../../research/mass-gap/ym4d-20261215/followup/mask188i.md) 04c47ef4f4, [EC](../../../../../research/mass-gap/ym4d-20261215/followup/energy188i.md) 8e771f6060. Fifth moments give a sharp short-period joint square with the same-link coefficient and the spatial response to simultaneous redraws. An earlier even trace suffices for an upper at fixed coupling. A bounded trace at the measured period plus an exponentially small signed test fails in a nonlocal positive model. A Wilson exponential, nontrivial total matching and vacuum simplicity are still open.

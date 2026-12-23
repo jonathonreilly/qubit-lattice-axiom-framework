@@ -1,0 +1,8 @@
+Ls 32 T 2 bL 4.6 bM 4.6 bT 0 cold 1 | Binder 0.6499 (0.0004)  <|S|> 0.3319 (0.0005)
+Ls 16 T 4 bL 4.4 bM 4.4 bT 0 cold 1 | Binder 0.2248 (0.0037)  <|S|> 0.1315 (0.0006)
+Ls 32 T 4 bL 4.4 bM 4.4 bT 0 cold 1 | Binder 0.0701 (0.0046)  <|S|> 0.0625 (0.0003)
+Ls 16 T 4 bL 7 bM 7 bT 0 cold 1 | Binder 0.3892 (0.0025)  <|S|> 0.2802 (0.0010)
+Ls 32 T 4 bL 7 bM 7 bT 0 cold 1 | Binder 0.6132 (0.0063)  <|S|> 0.3992 (0.0069)
+Ls 64 T 4 bL 4.4 bM 4.4 bT 0 cold 1 | Binder 0.0102 (0.0061)  <|S|> 0.0311 (0.0001)
+Ls 64 T 4 bL 7 bM 7 bT 0 cold 1 | Binder 0.6589 (0.0001)  <|S|> 0.4317 (0.0004)
+done

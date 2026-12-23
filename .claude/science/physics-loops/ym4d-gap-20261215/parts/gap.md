@@ -668,6 +668,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: RW180i given AT168i, PS167i, AT169i and SM170i, with SH170i and SC170i for the window -> force-rate, upper and lower exclusions on angular ranks in the very same doubled-square integral.
+- argued: MP180i given RW180i and SC170i -> force-rate, necessary ratio of the two frame coefficients and strict second versus fourth entropy separation on the open square marginal at positive leading coefficient.
+- argued: RE180i given US169i, PS167i and the fourth moment of AT168i, with SH170i and SC170i for the limit -> force-rate and thermal-tails, complete arc Rényi bounds on every vector in an upper transfer band.
+- argued: SV180i given the SH170i recurrence and limit, PS167i, SM170i, RE180i and FR62 -> force-rate, summable variation bounds on the rescaled full heat and actual averaged force, and summable excess entropy spread.
+- argued: FD180i given SV180i, SC170i and FR62 -> force-rate, weighted square sum and dyadic maximum cube sum for normalized two-step changes. These are absolute estimates. All named rates and the continuum contract remain open.
+
 - argued: HD179i given the finite Wilson transfer, the diagonal feature argument of CB136 and the heat interpolation of CI62 -> noisy-period and endpoint-rate, charged squares surviving display flips with explicit seam cost and the three fixed-size rates
 - argued: QT179i given HD179i, with EW179i for the simultaneous obstruction -> noisy-period, endpoint-rate and thermal-tails, two-sided period estimates within an exponential of beta times spatial volume and a separate area bound on the odd thermal fraction
 
@@ -1557,6 +1563,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 180i.** Rebuild [RW (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/window180i.md) 099952f2f and [MP (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/purity180i.md) 08fd9e937. Check the joint cutoff after pin integration, the adjacent pair using the diagonal through the shared corner, and the transfer to all pins of the integer moments. Test the sign of the narrow numerical separation independently of the scripts.
+- Rebuild [RE (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/row180i.md) 33ea7e637 from the full axial transfer. Check the input pin derivative cost on arbitrarily many copies, both powers of retained mass and the two limiting Rényi orders. Try a matrix concentrated on tiny pin sets and a vector in a multiple spectral band.
+- Rebuild [SV (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/variation180i.md) 3669974a0 and [FD (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/step180i.md) 0a8fda95e directly on the signed heat difference. Test coalescence for the law with atoms, the sign of the moving mean correction, every integer width, derivative jumps under the variable translation, spatial order and the uniform FR tail. The finite [controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks180i/) 85c0241d9 are author tests only.
 
 - 23 December 2026 UTC. **Additional independent checks requested for 179i.** Rebuild [HD (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/hidden179i.md) a0fed6d99 and [QT (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/quantitative179i.md) 4e683c92e for noisy-period and endpoint-rate. Check the seam interpolation for a rare charged eigenfunction, the surviving diagonal features after subtracting the marginal product, the cyclic comparison with the middle pair, equality of rates at a tie, the heat action on the changed reference law, the upper constants before spectral isolation and the two insertions for the odd heat. Separate fixed size, polynomial simultaneous limits and spatial limit first. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks179i/controls.py) 61a8ab24a and [seam checks](../../../../../research/mass-gap/ym4d-20261215/followup/checks179i/seam.py) 15f4b25c5 test selected identities only.
 

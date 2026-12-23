@@ -656,6 +656,16 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: PN177i given NR177i and the ordinary Wilson torus -> endpoint-rate, power decay of the normalized trace norm of the entire change of force covariance given the middle row, uniform in side with explicit coupling dependence
+
+- argued: NR177i given the finite Wilson transfer and one-face conditional integrals -> PN177i, uniform fractional-power recovery of the radial prediction in first mean
+
+- argued: FP177i given the projected Wilson transfer and the SU(2) characters -> endpoint-rate, failure at every finite size of a relative common-display estimate uniform over the pins even with the true full label
+
+- argued: WS177i given PN177i and conditional regression -> endpoint-rate, one-sided inverse-weighted square with explicit powers, stronger cross-block bound and paired projection test
+
+- argued: OC177i given PN177i and Gaussian posterior differentiation -> endpoint-rate, power decay in precision average through every Schatten power below two and an auxiliary low-spectrum failure of paired contraction
+
 - argued: OS176i given ER93, GS89, FL64 and Gaussian posterior differentiation -> endpoint-rate, uniform normalized trace-norm decay for the covariance change given the full intermediate row and an inverse-weighted square estimate, at fixed coupling
 
 - argued: CT176i given SD76, RC76 and the projected transfer -> endpoint-rate, masked signed identity and contact loss, including a counterexample to a constant bound for binary readings on the true law
@@ -1518,6 +1528,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 177i.** For endpoint-rate reconstruct [NR (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/normal177i.md) 99fbca627 and [PN (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/pinch177i.md) 36408dc7d. Test the single-face twist with the actual vertex average left on the complement, Gaussian shift, singular part of the normal derivative, shell constants and scale factors. Check the true two-end density, centered duplicate, information of a shared terminal, absence of rim self-information, local complex derivatives, both covariance decompositions and power optimization. Rebuild [FP (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/flat177i.md) 797a4d50d with the true full label. Check the length of the projected bridge, the character insertion with a signed weight and the open-set inference. It concerns a uniform conditional assertion.
+- Reconstruct [WS (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted177i.md) a9e3525a6 and [OC (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/contrast177i.md) fc68f95ca, including all imported hypotheses. Check the spectral split without commuting the denominator, the singular cross regression, the paired error identity, Gaussian noise conditioning, tile separation with both observations, fourth moments and interval integration. Test the pair separation and error budgets in the auxiliary sign law. Keep the zero-precision boundary separate from the averaged estimate. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks177i/controls.py) 9ba7022fa test particular identities. Independent reconstruction and formal audit remain open.
 
 - 23 December 2026 UTC. **Independent checks requested for 176i.** For endpoint-rate rebuild [OS (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sum176i.md) 81eaddd6 from both pin rows. Check the common and separate observation noises, retention of the full label, information at the two ends, inverse placement, spectral truncation, normalization, ER93 with its Gaussian estimate and all imported hypotheses. Independently test [CT (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/contact176i.md) 9f1faa7f, including the two Ricci contractions, the normal derivative on a singleton, the density of the projected transfer range in the required norm and the order of limits for the binary channel. Distinguish the adverse contact alone from the full response.
 - For matched-edge and rare-return check [JP (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/paths176i.md) df24acc6, [PR (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/perimeter176i.md) 4875aefe, [GT (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/gauss176i.md) 1de7a38e and [EX (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/extreme176i.md) 66959e91. Reconstruct the feature pairing including inverses, projections and seam, odd and even kernels, coefficient preservation, graph factorials and uniform constants through growing orders. Check each path comparison, dyadic residue load, mixed moments, triangular entropy and the disjoint strips in every coordinate order. GT needs only the indicated sections of JP and PR.

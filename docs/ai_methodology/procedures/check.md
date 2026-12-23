@@ -108,7 +108,7 @@ published route removes is not the physical one claimed.
 
 The N1 to N8 packet is a checker's aid: prompts, never a verdict. No gate
 requires it: not `land` (no committed answers, no N5 runner-output lines), not
-`audit` (`procedures/audit.md`, step 5) and not the older `no-go-discipline`
+`certify` (`procedures/certify.md`, step 4) and not the older `no-go-discipline`
 skill. A check neither writes nor grades it: never `wrong` for a missing or
 short packet, never `right` for a passing one, never an invented route family.
 

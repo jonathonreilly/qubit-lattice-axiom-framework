@@ -1,0 +1,6 @@
+{
+  "_note": "The Lean toolchain, Mathlib commit and kernel-tool version every certification is checked at (SETTINGS.md, row 'Certification pin'). Mathlib fc4f59e5 is its release tag v4.36.0. Changing any value returns every certificate to unaudited until it is re-run at the new pin; changing docs/audit/scripts/lean_certify.py needs a new lean_certify_sha256 here.",
+  "lean_certify_sha256": "e1333da717921626a5f21ec70fc60cb31cec70c845cbd3b701d474826678f13f",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

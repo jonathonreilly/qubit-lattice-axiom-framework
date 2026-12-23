@@ -1,0 +1,7 @@
+# 2576 P, final state
+
+Author work complete by PLAN §3 rule 3, exhaustion. No live calculation and no restart requested. See plan-2569-P.md, especially §§6–11. Source revisions are in sources.sha256, including PLAN, 0, CE, the corrected brief and the staged defining N publishedRun. The witness is the matched SU(2) publishedRun, with any one strictly increasing period sequence held fixed, its own refinement, selection and stress. No base replay.
+
+Direct slab O(t^5), differentiated O(t^4). Whole-band null boost and transverse commutator O(t). Bounded local inverse on the power domain and the checked pair sum give square-summable octave suprema of l(t,rho*t)/t, o(t), and o(t/sqrt(log t)) on entire arbitrarily late octaves. With M the earlier discounted maximum in §7 and Lambda = log(M/y), the finite roots in dimensionless units cost C M exp(-c Lambda^(1/3)) at t and C (T/t)^5 y(t) if log(T/t) ≥ C' sqrt(1+Lambda). A gapless phase would require y ≥ c exp(-C sqrt(1+log^+ M)). No assertion of P, E, or inf l = 0.
+
+Two attempts since §8 on the same remaining cost at shallow dips after unbounded peaks gave no improvement. §9.1 is a scalar positive spectral example only. §9.2 conditions genuine Wilson marks on both bounding cuts. The absolute majorant diverges under the physical limits and the needed repeated signed term is uncontrolled. Single C(P) check due under the plan. P01 passed once. See P.lean, preflight.log, P01.log and manuscript §11 for scope.

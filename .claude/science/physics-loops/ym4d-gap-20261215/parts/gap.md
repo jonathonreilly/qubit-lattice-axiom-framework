@@ -5,6 +5,8 @@ lease_until: 2026-12-23T06:56:05Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 180i handoff.** [Results, controls and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources180i.md) aa58ecd8c. SV and FD bound variation of the actual averaged force after space first. RE controls complete arc entropies across a transfer band. RW and MP restrict the angular ranks and the square Gram at positive leading coefficient. Estimate relative loss over a physical block. A ratio of traces alone cannot locate the squared mass. All 13 obligations remain open. Independent checks requested in a48ac5739.
+
 **23 December 2026 UTC, round 180i.** [Selection and tests](../prior/round180i.md). Attack the extensive late force after space first through the angular spectra at a turn and the two contacts of a periodic cylinder. Check any assertion about the rank needed for equality against a concentrated spectrum.
 
 **23 December 2026 UTC, round 179i handoff.** [Results, tests and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources179i.md) 6a19e9c20. FP bounds the total extra information of the flat signs. EW extends the slow electric levels. DL refutes a positive fractional loss uniform through late waits in the stated range. HD and QT distinguish the ordinary, sign-hidden and arc-projected rates, including a simultaneous obstruction with polynomial periods. Next estimate the neutral force density with space taken first. Absolute spatial boundary errors can dominate a late signal. All 13 open obligations remain. Independent checks requested in fe0c39995 and 6c55f6439.

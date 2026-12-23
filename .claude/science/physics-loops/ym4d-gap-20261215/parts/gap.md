@@ -5,6 +5,8 @@ lease_until: 2026-12-23T13:38:44Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 188i.** [Selection and search](../prior/round188i.md). Test the one-link detector without the heat ratio, then attack the signed and squared mixed derivatives. The positive physical rate, total matching and simple vacuum remain open.
+
 **23 December 2026 UTC, round 187i results.** [One-link response, cancellation and pressure](../../../../../research/mass-gap/ym4d-20261215/followup/sources187i.md) 9cdb76520. Fixed pairs in a finite box detect each local positive band. A single predetermined pair suffices under SL's heat condition. On the weak-coupling motion inputs a lower proportional to the refreshed volume extends down to that one link without a heat condition. The signed error cancels an update weight with a logarithmic square-root moment cost. FD keeps the angular end tests in the actual transfer. Check the mixed difference interpolation in §3 of the handoff with SL. No physical gap or independent verdict.
 
 **23 December 2026 UTC, round 187i.** [Selection and search](../prior/round187i.md). Test the information loss for the actual endpoint and the compatibility of the angular ranks in the full heat upper. Keep the exponential, matching and simple vacuum requirements.

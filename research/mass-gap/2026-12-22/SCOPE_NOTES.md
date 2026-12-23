@@ -6,8 +6,8 @@ words, so a withdrawn sentence can still stand there without a mark.
 
 Most of this page is taken from the landing review of pull request 10179 by GPT-6.3 Astra, which
 read titles, summaries and statements and did not re-derive proofs. For files written by
-OpenAI models it was a fresh context, not another model family. The entries report corrections
-that are already in the paired reviews. They are not new judgments on the proofs.
+OpenAI models it was a fresh context, not another model family. These entries combine corrections
+from the cited reviews with qualifications identified in the landing read. They are not new judgments on the proofs.
 
 File names without a folder are in `library/`. A number after a colon is a line.
 
@@ -38,7 +38,7 @@ File names without a folder are in `library/`. A number after a colon is a line.
 - "same endpoints" (`gap-walk45-lean-astra62.md:104`) needs the same end arc and, for B, the same mark.
 - For "row 2165's consequences" and "row 2159's bounds" (`gap-walk85b-repair-astra62.md:5,91`), use the
   nonlinear per-link rate *c* − *b* − 12*h* and credit the split bound to row 2165 (`gap-walk85b-repair-check-opus.md:178–186`).
-- **Effective actions.** The class: the same tori, single-scale fundamental Wilson coefficients |βₚ| ≤ β₀ of a chosen table
+- **Effective actions.** The class: rectangular four-tori with every period even and at least 26, single-scale fundamental Wilson coefficients |βₚ| ≤ β₀ of a chosen table
   row, and bounded gauge-invariant connected interactions with full-group sup norms ≤ ε exp(−κ|X|) under (1). At 0.816009490 one
   example is ε = 1/2, κ = 24108. Gauge invariance and carrier dependence are needed for the auxiliary form at line 34 too. No entry of an
   actual blocked marginal is shown. In the "internal-junction list" at line 108 take no saving at the ends. "Rational
@@ -138,8 +138,8 @@ data**, with the qualifications in `plan-2514-repair-T-fable-check.md:303`. In p
 
 ## 9. Sources, paths and run details
 
-- Values without a source: the chiral matrix element in `plan-2514-T-astra63-check.md:206` (see Procházka and Zwicky as cited in
-  `plan-2514-repair-T-fable.md:113`), the remembered breaking pattern, one-loop coefficients and counts at lines 121, 183, 195–197 and 253 of that
+- Values introduced from memory or without a source check in the cited passages: the chiral matrix element in `plan-2514-T-astra63-check.md:206` (see Procházka and Zwicky as cited in
+  `plan-2514-repair-T-fable.md:113`, and the later review at `plan-2514-repair-T-fable-check.md:145–147`), the remembered breaking pattern, one-loop coefficients and counts at lines 121, 183, 195–197 and 253 of that
   repair, and the guessed spectrum at `plan-2533-J-astra63-check.md:582`. No match with a published value is claimed.
 - Scratch reports and guide values without retained output are historical only and support no quantitative conclusion. Among them:
   - `gap-walk45-lean-astra62.md:21,170,186` “exceeded 2031/10⁹”, “725.778 seconds” and exact RSS figures. The first design was explicitly not reproduced and timings were outside the review (`gap-walk45-lean-check-opus.md:234–241`).

@@ -1,0 +1,4 @@
+G4 ordered + reversed, relative: 7.6e-15 PASS  | ordered integral = exchange propagator: 1.2e-14
+G5 worst relative 5.1e-15 PASS
+   G = angular average of g n n^t, diagonal [ 0.13333333 -0.13333333 -0.        ] (2/15 = 0.1333333333 )
+G6 divergence, central differences: 7.8e-11 PASS

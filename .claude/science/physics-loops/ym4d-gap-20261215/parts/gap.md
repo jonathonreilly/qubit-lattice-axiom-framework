@@ -5,6 +5,8 @@ lease_until: 2026-12-23T09:02:50Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 183i.** [Search and tests](../prior/round183i.md). Attack the loss at the adjacent split through changes of period on a common retained path and comparison across positions. The physical force upper, total match and simple vacuum are open.
+
 **23 December 2026 UTC, round 182i results.** [Estimates, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources182i.md) 303df8c945. Use LS with MP §2 for both signs through $9/17$ on the TR inputs. The matrix bound is too small at short tunings. SF controls full strips in split mean. Test the remaining divergence of the two tips and the remote pin in ES §2 at adjacent lengths. All 13 obligations and independent checks remain open.
 
 **23 December 2026 UTC, round 182i.** [Prior work and tests](../prior/round182i.md). Compare the full matrix of translated end measurements with the loss in the doubled-period pressure. Test simultaneous control and the fraction captured on the ordinary tori. The physical exponential and continuum contract remain open.

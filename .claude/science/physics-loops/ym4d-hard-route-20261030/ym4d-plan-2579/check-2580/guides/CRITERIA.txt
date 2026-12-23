@@ -1,0 +1,11 @@
+Written before the runs. Guides only, never a proof step.
+G1 (angular part of the calibration, PLAN 343-359). p = (5,3,0,0)/4 (s = 1), full exponential kernel,
+   half sphere u0 > 0, product quadrature on S^3 and S^2, w-average with a fixed bump.
+   (a) |int_{u0>0} K'(p; r u) du| < 1e-10 at r = 1 and r = 2 (exact zero claimed).
+   (b) int_{u0>0} K'(p; r u) J_uu du divided by (pi^2/24) m2 r^2 [T(v,v)] is 1 + O(r^2):
+       |ratio - 1| < 0.02 at r = 0.2 and smaller by a factor of about 4 at r = 0.1, for a random symmetric J.
+   Failure of (a) or (b) means a wrong Wick sign, a wrong half-ball factor or a wrong c_0.
+G2 (bins of (5.3), PLAN 219-236). 400 random spiky measures on 26 dyadic shells (weights 4^{-i} times
+   exponentials of exponentials, sum of rho kept finite). C_test = max over h of y(2^h)^2 / (4^{-2h} + sum_i 2^{-4|i-h|} S_i).
+   Criterion: C_test stays below one fixed number, 1e4, in all trials, with no growth in the number of shells
+   (compare 13 and 26 shells). This tests the direction and the exponents of the kernel, not the constant.

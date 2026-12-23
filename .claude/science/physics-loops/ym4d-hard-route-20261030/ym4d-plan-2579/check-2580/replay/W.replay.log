@@ -1,0 +1,15 @@
+'ShellResponse.scale_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellResponse.cone_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+W.lean:21:48: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ShellResponse.cutoff_tail' depends on axioms: [propext, Quot.sound]
+'ShellResponse.wick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellResponse.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellResponse.traceless' does not depend on any axioms
+'ShellResponse.small_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellResponse.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellResponse.boost_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

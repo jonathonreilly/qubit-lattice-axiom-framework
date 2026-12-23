@@ -656,6 +656,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: TR177i given NR177i and the periodic transfer -> PN177i, WS177i, OC177i and endpoint-rate, transport through a proper interval removes the coupling loss in the terminal and spatial cut information for scaled forces
+
 - argued: PN177i given NR177i and the ordinary Wilson torus -> endpoint-rate, power decay of the normalized trace norm of the entire change of force covariance given the middle row, uniform in side with explicit coupling dependence
 
 - argued: NR177i given the finite Wilson transfer and one-face conditional integrals -> PN177i, uniform fractional-power recovery of the radial prediction in first mean
@@ -1528,6 +1530,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Additional independent check requested for 177i.** Rebuild [TR (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/transport177i.md) afec82d35 from the raw link law. Check the two orbit disintegrations, stationarity of transported marginals with a projected remainder, index of the reverse conditional information, the entropy comparison even at very large coupling and the extra revelations at coincident terminals. In particular ensure the time rails themselves are never on both sides of the information bound. Trace the replacement of the coupling cost in PN, WS and OC. [Orientation enumeration](../../../../../research/mass-gap/ym4d-20261215/followup/checks177i/transport.py) 76812b2f2 is a finite test only.
 
 - 23 December 2026 UTC. **Independent checks requested for 177i.** For endpoint-rate reconstruct [NR (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/normal177i.md) 99fbca627 and [PN (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/pinch177i.md) 36408dc7d. Test the single-face twist with the actual vertex average left on the complement, Gaussian shift, singular part of the normal derivative, shell constants and scale factors. Check the true two-end density, centered duplicate, information of a shared terminal, absence of rim self-information, local complex derivatives, both covariance decompositions and power optimization. Rebuild [FP (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/flat177i.md) 797a4d50d with the true full label. Check the length of the projected bridge, the character insertion with a signed weight and the open-set inference. It concerns a uniform conditional assertion.
 - Reconstruct [WS (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/weighted177i.md) a9e3525a6 and [OC (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/contrast177i.md) fc68f95ca, including all imported hypotheses. Check the spectral split without commuting the denominator, the singular cross regression, the paired error identity, Gaussian noise conditioning, tile separation with both observations, fourth moments and interval integration. Test the pair separation and error budgets in the auxiliary sign law. Keep the zero-precision boundary separate from the averaged estimate. [Finite controls](../../../../../research/mass-gap/ym4d-20261215/followup/checks177i/controls.py) 9ba7022fa test particular identities. Independent reconstruction and formal audit remain open.

@@ -1,0 +1,12 @@
+families used 3335
+(P)  V^2/(1+s)^2 / f"                         largest ratio lhs/rhs = 1.000057
+(U1) V^2/(1+s)^2 / (f"-E condVar)             largest ratio lhs/rhs = 1.000421
+(N) m=2                                       largest ratio lhs/rhs = 1.000000
+(N) m=4                                       largest ratio lhs/rhs = 1.000000
+(CA)                                          largest ratio lhs/rhs = 1.166945
+(CC) B/((1-r^2m)m4)                           largest ratio lhs/rhs = 1.000000
+(CC) m=1                                      largest ratio lhs/rhs = 1.702733
+(CC) m=2                                      largest ratio lhs/rhs = 1.036158
+(CC) m=3                                      largest ratio lhs/rhs = 0.999999
+(CC) m=D                                      largest ratio lhs/rhs = 0.999991
+(CB) (e^-x+r*^D)/s                            largest ratio lhs/rhs = 1.000000

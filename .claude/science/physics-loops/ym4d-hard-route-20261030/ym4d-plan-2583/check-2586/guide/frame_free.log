@@ -1,0 +1,17 @@
+sample 0 done 3.7 s
+sample 1 done 7.3 s
+sample 2 done 11.0 s
+beta*Var per colour of the framed link; mean over edges, and maximum over edges of the estimate
+averaged  R=  2 configurations 1200 mean 0.2967  mean/J 0.1752 mean/J^2 0.1035 mean/R 0.1483
+averaged  R=  4 configurations  600 mean 0.2932  mean/J 0.1229 mean/J^2 0.0515 mean/R 0.0733
+averaged  R=  8 configurations  180 mean 0.2935  mean/J 0.0953 mean/J^2 0.0310 mean/R 0.0367
+averaged  R= 16 configurations   48 mean 0.2951  mean/J 0.0782 mean/J^2 0.0207 mean/R 0.0184
+averaged  R= 32 configurations   12 mean 0.2963  mean/J 0.0664 mean/J^2 0.0149 mean/R 0.0093
+axial     R=  2 configurations 1200 mean 0.5880  mean/J 0.3473 mean/J^2 0.2051 mean/R 0.2940
+axial     R=  4 configurations  600 mean 1.0784  mean/J 0.4519 mean/J^2 0.1894 mean/R 0.2696
+axial     R=  8 configurations  180 mean 2.0662  mean/J 0.6710 mean/J^2 0.2179 mean/R 0.2583
+axial     R= 16 configurations   48 mean 4.0458  mean/J 1.0724 mean/J^2 0.2843 mean/R 0.2529
+axial     R= 32 configurations   12 mean 8.1733  mean/J 1.8302 mean/J^2 0.4098 mean/R 0.2554
+       11.06 real         9.73 user         1.32 sys
+          1342128128  maximum resident set size
+           434128096  peak memory footprint

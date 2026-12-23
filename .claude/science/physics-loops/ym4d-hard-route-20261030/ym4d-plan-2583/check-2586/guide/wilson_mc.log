@@ -1,0 +1,4 @@
+beta    8.0: beta*P = 4.6288 +- 0.0012  (beta*P-9/2)*beta = 1.031   beta^2 Var(A)/V = 4.860 +- 0.114   frames R=4: beta*E|Im|^2/3 = 0.1017, max(1-|G|^2)*beta = 7.937   [2500 sweeps, 37s]
+beta   32.0: beta*P = 4.5285 +- 0.0007  (beta*P-9/2)*beta = 0.912   beta^2 Var(A)/V = 4.448 +- 0.089   frames R=4: beta*E|Im|^2/3 = 0.2267, max(1-|G|^2)*beta = 14.222   [2500 sweeps, 37s]
+beta  128.0: beta*P = 4.5060 +- 0.0007  (beta*P-9/2)*beta = 0.773   beta^2 Var(A)/V = 4.398 +- 0.067   frames R=4: beta*E|Im|^2/3 = 0.2782, max(1-|G|^2)*beta = 21.844   [2500 sweeps, 37s]
+beta  512.0: beta*P = 4.5014 +- 0.0007  (beta*P-9/2)*beta = 0.718   beta^2 Var(A)/V = 4.702 +- 0.111   frames R=4: beta*E|Im|^2/3 = 0.2945, max(1-|G|^2)*beta = 18.678   [2500 sweeps, 37s]

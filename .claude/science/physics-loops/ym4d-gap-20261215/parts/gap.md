@@ -684,6 +684,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: IC184i given SG184i, EC184i, GH184i and the chord bound PE56 (6) or SL85 §1 -> force-rate, periodic log Sobolev and late strip bounds for $0<\beta<2/7$. Sharp geodesic constant and obstruction to all positive diagonal weights for the individual-link comparison.
+
 - argued: SG184i given the ordinary Wilson law and FR62 only for the force interpretation -> force-rate, the full log heat density and normalized transfer decay exponentially uniformly in spatial side for $0<\beta<\sqrt3/7$ at fixed lattice spacing.
 - argued: EC184i given SG184i (2) and the round sphere log Sobolev inequality -> force-rate, uniform contraction under arbitrary link conditioning and a positive fraction of pin divergence lost in one step at $0<\beta<\sqrt{12}/18$.
 - argued: GH184i given SG184i, EC184i's functional inequalities and the Bakry–Émery criterion -> force-rate, for $0<\beta<\sqrt3/7$ a uniform periodic log Sobolev inequality, with the late one-step fraction and exponential loss of the excess over the terminal contribution for all spatial sides.
@@ -1615,6 +1617,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Check [IC (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sharp184i.md) ef487c8b3** for the sign of the axial primitive, the even-part lower and the exact extremal test. Reconstruct the change to chord seminorms in SG, EC and GH without changing the metric for any gradient energy. Check the disjoint staples and arbitrary endpoints in the limiting spectral radius obstruction.
 
 - 23 December 2026 UTC. **Further independent checks requested for 184i.** For [SG (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/sphere184i.md) e8e3ad7bf rebuild the tilted sphere inequalities including both polar endpoints, the comparison of the projected and axial traces and the cross ratio bound before passing to the gap. Check the 14 incidences on the open slab against the 18 in [EC (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/erase184i.md) 28c4facdf. For EC check the conditional Poisson equation, the interpolation direction, the changing law of the terminal pin and the lower bound at a single split.
 - For [GH (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/twist184i.md) dce8c5814 check the connection terms in the rotation Hessian, the covariance after projection, the Haar change including the last temporal row, the dimension-free gradient cost and the entropy iteration for odd periods. Check that the observed tips really are a channel of the axial pair under both laws. Test the limits at the coupling threshold and distinguish the uniform lattice estimates from the required scaled lower limit.

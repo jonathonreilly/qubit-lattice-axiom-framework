@@ -5,6 +5,8 @@ lease_until: 2026-12-23T05:28:25Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 178i.** [Tests and sources](../prior/round178i.md). Separate the extra conditional information in TR177i using temporal links on alternating vertices. Test both directions on the ordinary law. For endpoint-rate measure the signal left in spatial walls under changes of the conditioned interiors.
+
 **23 December 2026 UTC, round 177i handoff.** [Results, tests and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources177i.md) f121ba280. TR removes the coupling loss from PN's trace power for the full middle-row covariance change in scaled units. NR bounds the radial contact. WS controls a weighted square. FP rules out a relative common-display estimate uniform over the pins even at finite size. OC gives power decay through an interval of precisions and tests dropping the paired nonlinear terms in a separate sign model. Next separate the orientation gain from the raw orbit information in TR (4) and attack contraction of the latter on the actual pin average. The physical exponential, construction, vacuum and all 13 obligations remain open. Independent checks requested in e0bcdbfad and 0cfb12903.
 
 **23 December 2026 UTC, round 177i.** [Tests and sources](../prior/round177i.md). Compare both orientations of the Gaussian observations in OS176i. Test power decay for the entire covariance change by separating spatial blocks on the arc, with the same full label and the exact Wilson pin law.

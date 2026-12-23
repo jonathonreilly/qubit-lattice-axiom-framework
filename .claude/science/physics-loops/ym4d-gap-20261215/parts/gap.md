@@ -684,6 +684,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: NF184i given PS167i, MT169i, SM170i, SH170i and the TC136 pin estimate -> subcubic-heat, a log-summable interval entropy bound on one Perron row down any fixed number of nested cuts, with a forced slope if the SH coefficient survives.
+- argued: LA184i given CT158i's coordinates and determinant identities and AX158i (4)–(5) -> force-rate, the pressure curvature at every adjacent pair with $\beta\ge n^{12+\epsilon}$ after space first.
+- argued: RT184i given LA184i, RP183i and FT183i (2) -> force-rate, reflected Wilson boxes with a band-dependent covariance deficit and a temporal winding price for all eight boxes.
+- argued: RS184i given RT184i, RP183i, SL183i, TT183i, CF183i, FT183i and MV183i -> force-rate, both short-strip equivalents with $\beta\ge n^{26+\epsilon}$ for $k,h=o(n)$ including single steps.
+
 - argued: SC183i given PN65 and CB66 or separately CF183i with RP183i -> endpoint-rate and force-rate, distinct leading coefficients for changing the terminal time and changing the period with fixed pins.
 - argued: FT183i given RP183i through MV183i and the CF183i action tail -> force-rate, the strip estimates for $k=o(n)$ under $n^{57}\log^9(2\beta)=o(\beta)$.
 - argued: WD183i given FT183i, CF183i and the two-arm displacement of MV183i -> force-rate, a profile on all strip widths in the same range and a terminal-row fraction $1/16$.
@@ -1606,6 +1611,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 184i.** For subcubic-heat rebuild [NF (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/nested184i.md) d240b06ae from one uncompressed Perron vector. Check the order of the singular truncations, fixed extra pin slots under reflection and tiling, preservation of the signed descendant Gram and the use of a shorter positive power. Test the summability at integer periods and the last-cut slope independently of the asymptotic coefficient.
+- For force-rate check [LA (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/aspect184i.md) 15196bba8, especially wrap frequencies, the fourth norms in the local inverse and multiplicity for the lower bound. Check [RT (2)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/reflect184i.md) 92de09010 directly on the joint eight boxes, including the zero frequency exclusion, the mixed term of the noncommuting constant links, orientation changes and the exact coordinate-plane count.
+- Rebuild both bounds of [RS (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/strip184i.md) 1700c2d97. Test a nearly singular twisted covariance against a large negative cross term, the common colour rotations for a two-tip mark, the low-frequency deletion at one erased step and the moved Haar and action errors. Review the ordinary arm concentration and the placement of each supremum before applying entropy duality.
 
 - 23 December 2026 UTC. **Further independent checks requested for 183i.** For both rates rebuild [SC (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/score183i.md) 3d3c8c82c. In particular check the field known at each step, the second conditional projection, the uniform phase bound after summation and the fitted rotation on the lowest frequencies.
 - For force-rate check [FT (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/fourth183i.md) fb1cdee28 and [WD (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/width183i.md) 30e4e2ccc. Check the congestion of the first temporal run separately from the spatial tree. Recompute the tilted covariance bound and the expected error on the moved chart. Then test the two-arm residual pairing with a common unknown terminal frame, the three separate rotation maxima, the time-dependent boundary constraints and the terminal one-row test.

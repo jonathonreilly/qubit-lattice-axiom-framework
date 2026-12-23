@@ -5,6 +5,8 @@ lease_until: 2026-12-23T06:56:05Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 180i.** [Selection and tests](../prior/round180i.md). Attack the extensive late force after space first through the angular spectra at a turn and the two contacts of a periodic cylinder. Check any assertion about the rank needed for equality against a concentrated spectrum.
+
 **23 December 2026 UTC, round 179i handoff.** [Results, tests and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources179i.md) 6a19e9c20. FP bounds the total extra information of the flat signs. EW extends the slow electric levels. DL refutes a positive fractional loss uniform through late waits in the stated range. HD and QT distinguish the ordinary, sign-hidden and arc-projected rates, including a simultaneous obstruction with polynomial periods. Next estimate the neutral force density with space taken first. Absolute spatial boundary errors can dominate a late signal. All 13 open obligations remain. Independent checks requested in fe0c39995 and 6c55f6439.
 
 **23 December 2026 UTC, round 179i.** [Tests and prior work](../prior/round179i.md). Test actual late loss inside one spatial grid at physical shifts, keeping the reverse term and the fixed-width observation through the delay limit. Compare with removing the three global flat signs on the same periodic law.

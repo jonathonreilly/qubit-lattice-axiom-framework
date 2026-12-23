@@ -5,6 +5,8 @@ lease_until: 2026-12-23T11:11:30Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 185i.** [Tests and search](../prior/round185i.md). Attack FR62 (7) by moving the support of the actual likelihood through the periodic law. Test the terminal fraction by reversal and the full strip by disintegration over line products. The scaled exponential, total nontrivial identification and simple continuum vacuum remain open.
+
 **23 December 2026 UTC, round 184i results.** [Arguments, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources184i.md) 6a236a15c. For $0<\beta<2/7$, IC with GH gives a periodic log Sobolev bound uniform in volume and one-step loss bounded below as a fraction of $D_i$ after a wait independent of side. No positive diagonal weights extend that individual-link comparison past its threshold. At short periods LA gives adjacent pressure curvature for $\beta\ge n^{12+\epsilon}$. RT and RS give both short-strip coefficients for $\beta\ge n^{26+\epsilon}$. NF still permits a massless power. Independent checks requested. All 13 named obligations remain open.
 
 **23 December 2026 UTC, round 184i.** [Tests and search](../prior/round184i.md). Attack the full period cost after space first through the conditional strip and by comparing the two pieces of an unequal cylinder. Test the possible leading heat term in SH170i. The exponential in FR62 (7), total nontrivial identification and vacuum remain open.

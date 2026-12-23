@@ -1,0 +1,11 @@
+largest identity error 3.482758161865718e-07  largest violation 2.6001070973424875e-13
+(2) finite                   max LHS/RHS 1.0000
+(2) infinite                 max LHS/RHS 1.0000
+(15)                         max LHS/RHS 0.9996
+(5)                          max LHS/RHS 0.0028
+(5) with exact spin cost     max LHS/RHS 0.0031
+(13) first                   max LHS/RHS 0.0331
+(13) second                  max LHS/RHS 0.0020
+FAIL
+floor: I_T 2.3561944901923447e-08  B(T) 2.3561944901923447e-08  X 4.712388980384689e-08
+floor: I_T 2.3561944901923448e-14  B(T) 2.3561944901923448e-14  X 4.712388980384689e-08

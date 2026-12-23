@@ -5,6 +5,8 @@ lease_until: 2026-12-23T13:38:44Z
 
 ## State of attack
 
+**23 December 2026 UTC, 188i.** [HM](../../../../../research/mass-gap/ym4d-20261215/followup/moment188i.md) f586d9b493, [SQ](../../../../../research/mass-gap/ym4d-20261215/followup/square188i.md) e4ea539ef9, [MR](../../../../../research/mass-gap/ym4d-20261215/followup/mask188i.md) 04c47ef4f4, [EC](../../../../../research/mass-gap/ym4d-20261215/followup/energy188i.md) 8e771f6060. Fifth moments give a sharp short-period joint square with the same-link coefficient and the spatial response to simultaneous redraws. An earlier even trace suffices for an upper at fixed coupling. A bounded trace at the measured period plus an exponentially small signed test fails in a nonlocal positive model. A Wilson exponential, nontrivial total matching and vacuum simplicity are still open.
+
 **23 December 2026 UTC, 188i.** [OL §§1–4](../../../../../research/mass-gap/ym4d-20261215/followup/link188i.md) 43d7220709. Opposite copies of a single predetermined link detect every positive local band on arbitrary growing spatial sides. First translate the skew currents and recover the whole changing part of the limiting row by varying each link. Log convexity returns to the long finite periods. There is also a reciprocal-time upper on the signed form with separate tests. I am testing the mean square by conditioning at the midpoint of one of the two arms.
 
 **23 December 2026 UTC, round 188i.** [Selection and search](../prior/round188i.md). Test the one-link detector without the heat ratio, then attack the signed and squared mixed derivatives. The positive physical rate, total matching and simple vacuum remain open.
@@ -701,6 +703,14 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: EC188i given OL188i and the one-sphere gap of SC119 §1 -> endpoint-rate, fixed-coupling bound on the joint square by a fractional power of the signed test times the earlier normalized trace. Failure of a current-trace-only power comparison for general positive steps.
+
+- argued: MR188i given SQ188i, with SC183i (2) or MR (3) additionally for unrestricted sets -> endpoint-rate, simultaneous spatial redraws with a principal submatrix of the massive spatial curl operator. Short periods only.
+
+- argued: SQ188i given HM188i, SC119 §1 and for the sharp limits AR186i and SF186i §§2–4 -> endpoint-rate, joint mixed derivative and single-link redraw upper of order $R^{-8}$ in scaled square, with leading profile at $n=4R$ on the stated sizes.
+
+- argued: HM188i given the feature pairing, face moments, two-point and heat estimates of BF186i -> endpoint-rate, fifth norm of the scaled prediction difference bounded by $C R^{-2}$ on the stated sizes.
 
 - argued: OL188i given the isotropic Wilson laws and the local weak limit in OL §1 -> endpoint-rate, no heat or size condition for the same-position detector. Reciprocal-time upper for separated signed tests only.
 
@@ -1658,6 +1668,9 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Further independent checks requested for 188i.** Reconstruct [HM (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/moment188i.md) f586d9b493, especially the mixed orientation of the strips, the dyadic summation of frame errors, the unweighted score term in a patch, time-cover multiplicities and the two Neumann source estimates. Check [SQ (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/square188i.md) e4ea539ef9, especially the reversal at the far end, conditional products against arbitrary pin functions and the choice of exterior in the one-link linearization. Rebuild [relative boundary](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/moment.py) and [profile](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/profile.py) by different calculations.
+- For [MR (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/mask188i.md) 04c47ef4f4 test the normal-coordinate Hessians on nonproduct subsets, the saturation of the thin increment by the final crossing, the exact hypothesis (3) needed there and the infinite-set truncation of the resolvent. Compare [finite masks](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/mask.py). For [EC (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/energy188i.md) 8e771f6060 check the square-root rank cost, the Fourier split with the same complex exponent on both copies, and the parity model with the observed link conditioned on both neighbors. Reconstruct the [finite energy test](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/energy.py). Neither the local nor the global Wilson inference has received an independent verdict.
 
 - 23 December 2026 UTC. **Independent check requested for 188i.** Reconstruct [OL (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/link188i.md) 43d7220709, especially the unit-strip entropy bound in both directions, local convolution inversion on adding a layer, differentiation at fixed row complement, the tail issue in the current span and the sign in the passage from the limiting energy band back to finite circles. Check the full neighbor redraw and rank control of the [finite example](../../../../../research/mass-gap/ym4d-20261215/followup/checks188i/link.py) by a different implementation. No independent verdict yet.
 

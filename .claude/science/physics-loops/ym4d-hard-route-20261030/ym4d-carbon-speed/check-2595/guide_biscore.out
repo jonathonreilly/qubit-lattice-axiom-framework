@@ -1,0 +1,6 @@
+N centred given either endpoint, worst       3.6e-14
+variance split E M^2 = E N^2 + 4<a,(1-Q)/(1+Q)a> 3.5e-15
+identity (*), undivided, worst absolute       1.1e-15
+identity (*), divided by r^m where r^m>1e-3   9.3e-14
+summed form for dS(t)/dbeta at t=2m+1         9.4e-16
+new floor >= NOTE floor (2.12) in every trial: True

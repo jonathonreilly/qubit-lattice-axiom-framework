@@ -1,0 +1,12 @@
+'Check2595.II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.II1_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.II3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.II3a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.U1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2595.c71' does not depend on any axioms
+'Check2595.c64' does not depend on any axioms
+'Check2595.c768' does not depend on any axioms
+'Check2595.c196608' does not depend on any axioms
+'Check2595.c3a' does not depend on any axioms
+exit 0

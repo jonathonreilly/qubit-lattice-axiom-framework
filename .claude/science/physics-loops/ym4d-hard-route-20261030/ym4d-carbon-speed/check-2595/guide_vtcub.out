@@ -1,0 +1,8 @@
+run  D=18  m=1  E[N_b^2]=1450  CUB/S(t)^2=1.003  S(2v)/S(t)^2=0.04645  kappa*K true=0.7437  from the bound=10.77
+run  D=36  m=2  E[N_b^2]=1181  CUB/S(t)^2=1.005  S(2v)/S(t)^2=0.06683  kappa*K true=0.838  from the bound=10.01
+run  D=72  m=4  E[N_b^2]=1116  CUB/S(t)^2=1.006  S(2v)/S(t)^2=0.07297  kappa*K true=0.8641  from the bound=9.804
+run  D=126 m=7  E[N_b^2]=1107  CUB/S(t)^2=1.006  S(2v)/S(t)^2=0.07441  kappa*K true=0.8701  from the bound=9.784
+crit D=18  m=1  E[N_b^2]=599.5  CUB/S(t)^2=1.003  S(2v)/S(t)^2=0.04645  kappa*K true=0.4782  from the bound=6.927
+crit D=36  m=2  E[N_b^2]=1043  CUB/S(t)^2=1.005  S(2v)/S(t)^2=0.06683  kappa*K true=0.7873  from the bound=9.406
+crit D=72  m=4  E[N_b^2]=2001  CUB/S(t)^2=1.006  S(2v)/S(t)^2=0.07297  kappa*K true=1.157  from the bound=13.13
+crit D=126 m=7  E[N_b^2]=3488  CUB/S(t)^2=1.006  S(2v)/S(t)^2=0.07441  kappa*K true=1.544  from the bound=17.36

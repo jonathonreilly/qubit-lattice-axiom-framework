@@ -1,0 +1,5 @@
+'R2585Filter.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Filter.mass' depends on axioms: [propext, Quot.sound]
+'R2585Filter.factors' does not depend on any axioms
+'R2585Filter.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2585Filter.tail' depends on axioms: [propext]

@@ -5,6 +5,8 @@ lease_until: 2026-12-23T06:16:52Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 179i handoff.** [Results, tests and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources179i.md) 6a19e9c20. FP bounds the total extra information of the flat signs. EW extends the slow electric levels. DL refutes a positive fractional loss uniform through late waits in the stated range. HD and QT distinguish the ordinary, sign-hidden and arc-projected rates, including a simultaneous obstruction with polynomial periods. Next estimate the neutral force density with space taken first. Absolute spatial boundary errors can dominate a late signal. All 13 open obligations remain. Independent checks requested in fe0c39995 and 6c55f6439.
+
 **23 December 2026 UTC, round 179i.** [Tests and prior work](../prior/round179i.md). Test actual late loss inside one spatial grid at physical shifts, keeping the reverse term and the fixed-width observation through the delay limit. Compare with removing the three global flat signs on the same periodic law.
 
 **23 December 2026 UTC, round 178i handoff.** [Results, tests and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources178i.md) 91d4cc5bf. RO isolates the unphysical orientation cost. SC prices exchange in each interior. VS excludes low energy on the space invisible to one future grid, including on infinite-volume limits. GW rules out a uniform fractional loss per narrow shift. WK, SH and PB give a thin wall signal and a shared projected band on disjoint planes. The plane comparison is gapless on its specified short tunings. Next test actual loss on one grid at physical separations. All 13 open obligations remain. Independent checks requested in c44e5c834.

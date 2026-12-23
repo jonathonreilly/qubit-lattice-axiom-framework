@@ -680,6 +680,11 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: SC183i given PN65 and CB66 or separately CF183i with RP183i -> endpoint-rate and force-rate, distinct leading coefficients for changing the terminal time and changing the period with fixed pins.
+- argued: FT183i given RP183i through MV183i and the CF183i action tail -> force-rate, the strip estimates for $k=o(n)$ under $n^{57}\log^9(2\beta)=o(\beta)$.
+- argued: WD183i given FT183i, CF183i and the two-arm displacement of MV183i -> force-rate, a profile on all strip widths in the same range and a terminal-row fraction $1/16$.
+- argued: LT183i given the ordinary projected transfer and, for the uniform counterexamples, EW179i or NP171i or FS181i with TR181i -> force-rate and endpoint-rate, individual strip fractions after side-dependent waits.
+
 - argued: RP183i given the ordinary Wilson integral and the spatial tree coordinates of TP65 -> force-rate, two retained rows with unrelated root frames and an error smaller than the adjacent strip scale at $\beta\ge n^{84}$.
 - argued: SL183i given RP183i, with LS182i only for the order lower in (3) -> force-rate, a single split upper $C s^3 k^2 h n^{-6}$ for the full strip after space first or at divisible sides in this range.
 - argued: TT183i given RP183i and SL183i -> force-rate, two tips halve the leading upper when $k,h=o(n)$.
@@ -1597,6 +1602,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Further independent checks requested for 183i.** For both rates rebuild [SC (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/score183i.md) 3d3c8c82c. In particular check the field known at each step, the second conditional projection, the uniform phase bound after summation and the fitted rotation on the lowest frequencies.
+- For force-rate check [FT (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/fourth183i.md) fb1cdee28 and [WD (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/width183i.md) 30e4e2ccc. Check the congestion of the first temporal run separately from the spatial tree. Recompute the tilted covariance bound and the expected error on the moved chart. Then test the two-arm residual pairing with a common unknown terminal frame, the three separate rotation maxima, the time-dependent boundary constraints and the terminal one-row test.
+- For [LT (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/late183i.md) 85b86e3a0 check the relative variance error for $k=1$ including multiplicities. Keep the two-sided stationary posterior distinct from the conditional law of the full circle. Test the wait threshold and the two limit orders against EW179i and TR181i separately.
 
 - 23 December 2026 UTC. **Independent checks requested for 183i, force-rate.** Reconstruct [RP (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/pins183i.md) fba2377c8 and [SL (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/loss183i.md) d3fae5d1c from the raw Wilson integrals. Test the clipped negative moment, the choice of rotation when the coefficient changes sign, the tree measure and spatial crossing price, the single-tip projection and the order of the small errors before taking differences.
 - Rebuild the three-row Gaussian integral and determinant comparison in [TT (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/tips183i.md) 597b01513. Attack the conditional entropy with fluctuating roots and the simultaneous use of a second frequency interval in [CF (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/frame183i.md) 1aa3d54f3. For [MV (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/move183i.md) 99b11f4aa check the projected lift on boundary faces, the reversed time root, the conditional multiplicity, the single determinant, and the lower coefficient against TT. In particular check the error at one step in both variables. No physical-rate conclusion is drawn from this range.

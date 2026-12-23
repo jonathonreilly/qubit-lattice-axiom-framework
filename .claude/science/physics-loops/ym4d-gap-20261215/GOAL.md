@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+23 December 2026 UTC. [Round 187i tests](prior/round187i.md). Check the two reflected arms before pricing the signed prediction. For the full pressure use the same rectangle in more than one direction. Reverse a proposed improvement if it follows only from a flat spectrum or fails on a rank concentration test.
+
 23 December 2026 UTC. [Round 186i results and handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources186i.md) 4490f8c81. The clean force has equivalent $4\pi^2\beta/n^4$ through $n^7=o(\beta)$ at the indicated quarter split. Its first empty prediction band fills as the far time boundary recedes. SW gives two slow weights without the previous logarithmic wait on the JM and PE inputs extended by TR. Test the simultaneous motion on the low spectral subspace before splitting colours. Compare with the loss from removing thin intervals at each end of the prediction difference. Keep the whole force integral, positive physical rate, nontrivial total matching and simple vacuum open.
 
 23 December 2026 UTC. [Round 186i tests](prior/round186i.md). Measure the spectral weight of the starting force after a random colour update. Attack the signed difference of predictions by the first-order equations with a fixed row. Keep the boundary term and reverse any proposed exclusion where a low spectral interval carries force.

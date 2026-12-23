@@ -5,6 +5,8 @@ lease_until: 2026-12-23T14:23:44Z
 
 ## State of attack
 
+**23 December 2026 UTC, 189i.** [SW](../../../../../research/mass-gap/ym4d-20261215/followup/window189i.md) cd278a3e3 and [LW](../../../../../research/mass-gap/ym4d-20261215/followup/linear189i.md) 10e9cd7a6 give linear weight in the scaled difference window for the best field there, against cubic weight for all asymptotic optimizers of the whole signed form. This uses $R\to\infty$, $R^7=o(\beta)$ before the window shrinks. [SG](../../../../../research/mass-gap/ym4d-20261215/followup/spatial189i.md) fa539b4b5, [EQ](../../../../../research/mass-gap/ym4d-20261215/followup/equal189i.md) 10848e3a2, [PI](../../../../../research/mass-gap/ym4d-20261215/followup/pair189i.md) c46a54831 and [FT](../../../../../research/mass-gap/ym4d-20261215/followup/tilt189i.md) 7c91c8e39 give fixed-coupling spatial bounds, positive large-momentum weight at exact equality on finite circles, a paired fourth-power test and a bound keeping the diagonal partition cost. The physical exponential, vacuum and nontrivial total matching are still open.
+
 **23 December 2026 UTC, round 189i.** [Search and selection](../prior/round189i.md). Test low momenta with arbitrary row coefficients, then with orthogonal increments on paired rows. Require a common positive physical rate, a simple vacuum and a nontrivial total match.
 
 **23 December 2026 UTC.** [188i handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources188i.md) d1de23f183. OL and UT leave a signed upper proportional to inverse time at fixed coupling. Seek the physical exponential directly on the small energy differences of the actual Wilson insertion. SQ and MR fix the short-period response, including a factor of three between the growing cube and separate redraws. EC gives an obstruction for general positive kernels. Independent checks pending. No change to the 13 open obligations.
@@ -707,6 +709,18 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: LW189i given SW189i, AR186i, SF186i and HM188i -> endpoint-rate, uniform linear upper on scaled short-period energy-difference windows after the size limit. The lower at zero uses SW (3).
+
+- argued: SW189i given SQ188i (2), AR186i, SF186i and HM188i -> endpoint-rate, signed optimum and its cubic energy-difference window law on the stated short periods. A different bounded field has linear window mass.
+
+- argued: FT189i given OL188i §2 and the Wilson diagonal split of AD48 §2 -> endpoint-rate, spacetime exponential moments and momentum suppression with the diagonal partition ratio retained on ordinary cubes.
+
+- argued: PI189i given OL188i §3, ET54 (1) and the cone inputs of SG189i -> endpoint-rate, paired disclosures resolve the moving row space and detect bands on finite circles. A massless Gaussian control attains the infinite-law fourth power.
+
+- argued: EQ189i given the ordinary Wilson transfer, with CS150i §4 and SP150i (9) for the optional constant upper -> endpoint-rate, quantitative nonzero exact equal-energy current entries with large momentum transfer on finite tori.
+
+- argued: SG189i given OL188i, UT188i (2), QR129i (1), MA53 (2) and the conditional Fourier argument of MA63 -> endpoint-rate, finite momentum-window bound and powers for the time-odd test on infinite laws.
 
 - argued: UT188i given EC188i §§1–2, OL188i §2 and SC119 §1 -> endpoint-rate, $A\le C\min(\beta^2,\beta)/j$ and a normalized spectral cost in the joint square bound. The exponential physical rate is still open.
 
@@ -1674,6 +1688,12 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 189i.** Reconstruct [SW (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/window189i.md) cd278a3e3, particularly the separate-row alignment, the six pins, charged trace convexity, the two choices of row in the integration by parts and the signs at displaced times. Compare [the interval calculation](../../../../../research/mass-gap/ym4d-20261215/followup/checks189i/window.py) e98c62840. Check [LW (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/linear189i.md) 10e9cd7a6 from the Wilson inputs. Test whether any hidden row information can violate (2), the limiting reflected boundary identification, the Gaussian change of precision, the product-measure positivity after two cuts, the shifted Gram quotient and the soft-mode weights in the symmetric sum. The order of the two limits matters.
+
+- Check [SG (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/spatial189i.md) fa539b4b5 and [EQ (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/equal189i.md) 10848e3a2, especially both-arm centering, the cone for every aspect, the parity conditioning, bilinear versus sesquilinear momenta and the lower on the wedge along simultaneous arcs. Check [PI (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pair189i.md) c46a54831 for the conditional tail, the placement of the block count outside extrapolation and the averaged Gaussian innovation. Rebuild [circle](../../../../../research/mass-gap/ym4d-20261215/followup/checks189i/circle.py) and [pair](../../../../../research/mass-gap/ym4d-20261215/followup/checks189i/pair.py) 5b88fc2ff separately.
+
+- Check [FT (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/tilt189i.md) 7c91c8e39, especially simultaneous overlapping flows, the two Haar factors, the shifted identification, both polynomial products and spectral multiplicities at positive momentum. Compare [shifted example](../../../../../research/mass-gap/ym4d-20261215/followup/checks189i/tilt.py) 3edf2cbbc. No independent verdict on these arguments.
 
 - 23 December 2026 UTC. **Independent check requested for the refinement.** Test [UT (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/uniform188i.md) 2a1e23f812, including the one-link positive operator comparison, spectral normalization after the energy split and the exceptional tilt bound uniformly through small couplings.
 

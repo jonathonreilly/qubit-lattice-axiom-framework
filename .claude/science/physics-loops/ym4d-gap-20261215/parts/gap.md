@@ -5,6 +5,8 @@ lease_until: 2026-12-23T08:18:37Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 182i results.** [Estimates, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources182i.md) 303df8c945. Use LS with MP §2 for both signs through $9/17$ on the TR inputs. The matrix bound is too small at short tunings. SF controls full strips in split mean. Test the remaining divergence of the two tips and the remote pin in ES §2 at adjacent lengths. All 13 obligations and independent checks remain open.
+
 **23 December 2026 UTC, round 182i.** [Prior work and tests](../prior/round182i.md). Compare the full matrix of translated end measurements with the loss in the doubled-period pressure. Test simultaneous control and the fraction captured on the ordinary tori. The physical exponential and continuum contract remain open.
 
 **23 December 2026 UTC, round 181i results.** [Estimates, tests and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources181i.md) 099e185f5. Two local changes see each positive band at the full exponent. The stronger finite-torus estimates exclude a fixed late fractional loss through $O(\beta^{9/17})$ blocks. On the specified time limits, one cosine gives infinite rank arbitrarily near zero. Challenge TR and AD first. The gap contract and all named obligations remain open.

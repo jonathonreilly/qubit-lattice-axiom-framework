@@ -5,6 +5,8 @@ lease_until: 2026-12-23T07:35:10Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 181i results.** [Estimates, tests and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources181i.md) 099e185f5. Two local changes see each positive band at the full exponent. The stronger finite-torus estimates exclude a fixed late fractional loss through $O(\beta^{9/17})$ blocks. On the specified time limits, one cosine gives infinite rank arbitrarily near zero. Challenge TR and AD first. The gap contract and all named obligations remain open.
+
 **23 December 2026 UTC, round 181i.** [Prior work and tests](../prior/round181i.md). Attack the signed loss of the full heat difference with two local end insertions. Test the relative size of the loss over physical blocks with space taken first. The rate, vacuum and total matching remain open.
 
 **23 December 2026 UTC, round 180i handoff.** [Results, controls and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources180i.md) aa58ecd8c. SV and FD bound variation of the actual averaged force after space first. RE controls complete arc entropies across a transfer band. RW and MP restrict the angular ranks and the square Gram at positive leading coefficient. Estimate relative loss over a physical block. A ratio of traces alone cannot locate the squared mass. All 13 obligations remain open. Independent checks requested in a48ac5739.

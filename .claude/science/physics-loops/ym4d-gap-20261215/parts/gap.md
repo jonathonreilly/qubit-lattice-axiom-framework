@@ -664,6 +664,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: FP179i given the ordinary Wilson circle and its projected closure -> endpoint-rate, uniform bound on the sum of the extra information from resolving the three flat signs and a squared force comparison per spatial link
+- argued: EW179i given GT176i, LM152i and the FW43 construction -> DL179i and thermal-tails, seven slow electric levels on even sides up to a small constant times beta squared divided by the cube of its logarithm
+- argued: DL179i given EW179i, ST56, OP56 and WS56 -> endpoint-rate and grid-loss, failure of a uniform fractional loss for the actual raw information and squared force at physical shifts through arbitrarily long delays in the stated range
+
 - argued: RO178i given the finite Wilson transfer -> endpoint-rate and joint-heat, relative entropy contraction and matching exponential scales for the orientation lost under vertex projection, including the heat on the complementary representations
 - argued: SC178i given TM138, with CW124, BR124 and GT176i for growing mesh -> endpoint-rate and grid-loss, exponential conditional information density across a band with observed walls without a ceiling on spatial side
 - argued: GW178i given SC178i and MI171i (1) -> grid-loss and endpoint-rate, lower bound on information shared between shifted grids and vanishing average fractional loss on the stated narrow bands
@@ -1546,6 +1550,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 23 December 2026 UTC. **Independent checks requested for 179i.** Rebuild [FP (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/flux179i.md) d98dbba7a on the original and projected heat traces. Check the closure on marginalizing a row, orbit representatives, telescoping on one circle, conditioning on two exact pins and the fourth norm in the Laplace identity. Test the order of limits for endpoint-rate.
+- Reconstruct [EW (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/electric179i.md) 06d0ad0bb, including the GT176i joint bound and the LM152i derivative inequality. Check cyclic adjacency, multiplicity of differentiated slots, retained radial powers, factorial tail, bad sets in the product, the long fourth period and the three reflections for thermal-tails.
+- Test [DL (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/delay179i.md) 608ce608c for grid-loss. Rebuild the ST56 prediction bound including OP56 and WS56 for growing mesh. Keep both return factors and the reverse gain. Check the quantitative estimates without a level separation, the gradient Gram matrix on the entire slow space, the single-record orbit and possible charged products on the return. Distinguish the counterexample from a test of a tuning actually matched to a local continuum system.
 
 - 23 December 2026 UTC. **Independent checks requested for 178i.** Rebuild [RO (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/orientation178i.md) 20699e075 from the projected integral. Check the conditional orientation density, stabilizers, joint entropy contraction, time parity selection, Fourier tail, log convexity and the heat normalization. Keep gauge-invariant sectors separate.
 - Reconstruct [SC (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/screen178i.md) 46987da60 and [VS (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/visible178i.md) 6792c9512. Check dependent or singular cap measures, the reverse divergence in the sum, the crossed integral after axial changes on the walls, Jensen at a single step, the partial rectangles in unequal boxes and all TM138, BR124, CW124 and GT176i inputs. In the limiting state test the two successful windows with the same exterior on each path, locality of the conditional mean, reflection with a shared time-zero row, spectral passage and the order of the limits. For [GW (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/grids178i.md) b9aacbd4e include MI171i and check extra conditioning, loss denominators and the growth of the widths at fixed coupling.

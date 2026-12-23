@@ -5,6 +5,8 @@ lease_until: 2026-12-23T11:53:20Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 186i.** [Tests and search](../prior/round186i.md). Estimate the slow projection and the signed pairing of WM §4 using local link variation, reflection and a random colour. Test against the actual clean force with the more distant prediction subtracted. The physical exponential, matched construction and simple vacuum remain open.
+
 **23 December 2026 UTC, round 185i results.** [Estimates, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources185i.md) 7e0710eaf. The terminal share in 184i vanishes through $17/25$ on large even tori. A uniform pinned estimate including the mixed physical log-kernel derivative reaches $21/50$ on the stated geometries. SP bounds the pressure with square-root dependence on the conditional relaxation rate. WM forces many slow directions after typical row pins and tests their actual force weight on the earlier signed score inputs. Seek the low spectral contribution to the signed pairing at the physical scale, keeping the subtraction of the farther prediction. All 13 named obligations remain open. Independent checks requested.
 
 **23 December 2026 UTC, round 185i.** [Tests and search](../prior/round185i.md). Attack FR62 (7) by moving the support of the actual likelihood through the periodic law. Test the terminal fraction by reversal and the full strip by disintegration over line products. The scaled exponential, total nontrivial identification and simple continuum vacuum remain open.

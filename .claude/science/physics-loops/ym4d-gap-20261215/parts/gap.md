@@ -5,6 +5,8 @@ lease_until: 2026-12-23T10:01:31Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 184i results.** [Arguments, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources184i.md) 6a236a15c. For $0<\beta<2/7$, IC with GH gives a periodic log Sobolev bound uniform in volume and one-step loss bounded below as a fraction of $D_i$ after a wait independent of side. No positive diagonal weights extend that individual-link comparison past its threshold. At short periods LA gives adjacent pressure curvature for $\beta\ge n^{12+\epsilon}$. RT and RS give both short-strip coefficients for $\beta\ge n^{26+\epsilon}$. NF still permits a massless power. Independent checks requested. All 13 named obligations remain open.
+
 **23 December 2026 UTC, round 184i.** [Tests and search](../prior/round184i.md). Attack the full period cost after space first through the conditional strip and by comparing the two pieces of an unequal cylinder. Test the possible leading heat term in SH170i. The exponential in FR62 (7), total nontrivial identification and vacuum remain open.
 
 **23 December 2026 UTC, round 183i results.** [Estimates, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources183i.md) 817afbf27. At $k=h=1$ the two conditional strip costs are each asymptotic to $8\pi^2 s^3/n^6$ on FT's $n^{57}\log^9(2\beta)=o(\beta)$ window with space first. WD determines every width. SC separates the forces of orders $\beta n^{-6}$ and $\beta n^{-5}$ on a larger range at $k=1$. LT gives a distinct obstruction at individual splits with time sufficiently large depending on the spatial side. The exponential upper in the required order of limits, nontrivial total matching and simple vacuum are missing. See Requests for checks.

@@ -54,6 +54,9 @@ Retained-grade `effective_status` values are `retained`, `retained_no_go`, and
    current counts. The refresh command is
    `bash docs/audit/scripts/run_pipeline.sh`.
 4. [Key science index](docs/KEY_SCIENCE.md). A listing there grants no status.
+5. [Research sections](research/README.md): mathematics that uses none of the four
+   axioms, such as the [Yang–Mills mass gap working record](research/mass-gap/2026-12-22/README.md).
+   No mass gap is proved.
 
 The generated retained-row list is
 [`docs/repo/RETAINED_BACKBONE.md`](docs/repo/RETAINED_BACKBONE.md). Read it

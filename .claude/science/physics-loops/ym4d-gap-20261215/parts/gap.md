@@ -5,6 +5,8 @@ lease_until: 2026-12-23T10:01:31Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 184i.** [Tests and search](../prior/round184i.md). Attack the full period cost after space first through the conditional strip and by comparing the two pieces of an unequal cylinder. Test the possible leading heat term in SH170i. The exponential in FR62 (7), total nontrivial identification and vacuum remain open.
+
 **23 December 2026 UTC, round 183i results.** [Estimates, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources183i.md) 817afbf27. At $k=h=1$ the two conditional strip costs are each asymptotic to $8\pi^2 s^3/n^6$ on FT's $n^{57}\log^9(2\beta)=o(\beta)$ window with space first. WD determines every width. SC separates the forces of orders $\beta n^{-6}$ and $\beta n^{-5}$ on a larger range at $k=1$. LT gives a distinct obstruction at individual splits with time sufficiently large depending on the spatial side. The exponential upper in the required order of limits, nontrivial total matching and simple vacuum are missing. See Requests for checks.
 
 **23 December 2026 UTC, round 183i.** [Search and tests](../prior/round183i.md). Attack the loss at the adjacent split through changes of period on a common retained path and comparison across positions. The physical force upper, total match and simple vacuum are open.

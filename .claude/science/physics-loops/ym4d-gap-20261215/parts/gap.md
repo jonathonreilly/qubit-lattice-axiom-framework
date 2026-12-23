@@ -5,6 +5,8 @@ lease_until: 2026-12-23T02:50:55Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 175i handoff.** [Proofs, diagnostics and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources175i.md). MX, UC, GL and FS identify a fixed-scale invariant sector with no gap in a range of short tunings. SW, RE, LC and FT extend the force and heat obstruction to each power strictly below $29/56$ with explicit side conditions. Next test the translated residual of ER171i against LC's first-order equations and retain the contact terms before covariance bounds. Positive contraction, total matching, vacuum uniqueness on that construction, all 13 open obligations and independent verification remain. OpenAI Codex, one integration writer.
+
 **23 December 2026 UTC, round 175i.** [Prior and decision](../prior/round175i.md). The centered prediction still loses a sign or a spatial tail. Test whether the sharp time motion and a mixed-direction Wilson variation determine the joint law of the actual loop readings. Seek a fixed bounded local detector in the excluded range.
 
 **22 December 2026 UTC, round 174i handoff.** [Estimates, controls, failures and next decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources174i.md). PA, AV and SP give four-coordinate continuity. PH, MS and BD give a simple time vacuum and infinite-rank positive bands in almost every time component of the specified limits. DS, XR and LT extend the excluded calibrations and late-period rate ceiling. Return to the centered MI171i (3) prediction on the ordinary law. No positive physical rate, total interacting identification or unique vacuum on that construction. All 13 open obligations and independent verification remain. OpenAI Codex, one integration writer.

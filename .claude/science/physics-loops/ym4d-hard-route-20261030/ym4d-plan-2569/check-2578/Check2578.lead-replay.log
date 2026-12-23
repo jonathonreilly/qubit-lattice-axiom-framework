@@ -1,0 +1,55 @@
+'Check2578.stress_theta0_self_adjoint' depends on axioms: [propext]
+'Check2578.curl_reflection_signs' depends on axioms: [propext]
+'Check2578.four_direction_null_stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2578.lean:62:4: error: Application type mismatch: The argument
+  b
+has type
+  R
+but is expected to have type
+  Prop
+in the application
+  a ^ 2 * δ ^ 2 * 1 = δ ^ 2 * a ^ 2 ∧ b
+Check2578.lean:63:2: error: Tactic `constructor` failed: target is not an inductive datatype
+
+R : Type
+inst✝ : CommRing R
+b a δ : R
+⊢ a ^ 2 * δ ^ 2 * 1 = δ ^ 2 * a ^ 2 ∧ sorry → δ = b * a → b ^ 2 * δ * δ = b ^ 4 * a ^ 2
+'Check2578.box_count_balance' depends on axioms: [sorryAx]
+Check2578.lean:73:60: error: type expected, got
+  (R : R✝)
+Check2578.lean:77:14: error(lean.unknownIdentifier): Unknown constant `radial_divergence_identity`
+Check2578.lean:94:0: warning: automatically included section variable(s) unused in theorem `Check2578.conv_tail_identity`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2578.conv_tail_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2578.lean:116:0: warning: automatically included section variable(s) unused in theorem `Check2578.conv_shifted_tail`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2578.conv_shifted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check2578.lean:142:0: warning: automatically included section variable(s) unused in theorem `Check2578.lyapunov_initial_and_step`:
+  [LE R]
+  [LT R]
+  [IsLinearOrder R]
+  [LawfulOrderLT R]
+  [OrderedRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LE R] [LT R] [IsLinearOrder R] [LawfulOrderLT R] [OrderedRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Check2578.lyapunov_initial_and_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check2578.gapless_dip_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]

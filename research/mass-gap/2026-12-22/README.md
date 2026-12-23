@@ -8,8 +8,8 @@ Nothing here has an audit status or any other standing in this repository.
 AI models wrote the notes and the reviews, under a human owner. No review by an
 outside mathematician is recorded. Words such as "proved", "holds" and "checked" in
 the copied files are their authors' words at the time. A review or a Lean run
-covers what its own report says and no more. **Read a note only together with its
-review and with [SCOPE_NOTES.md](SCOPE_NOTES.md)**, which lists the limits of the main
+covers what its own report says and no more. **Read each note with the
+[scope notes](SCOPE_NOTES.md) and any available reviews.** The scope notes list the limits of the main
 results and the statements that a later review withdrew.
 
 ## The open step
@@ -33,8 +33,8 @@ holds no proof and no refutation of it. The seed is not shown to be necessary.
 |---|---|---|
 | **The seed gives a gap, on a sufficient route.** At one coupling β > 0, Φ₂(D) ≤ 1/100 implies Φ₂(2D) ≤ 70 Φ₂(D)². Given the Sussman–Alpöge inputs, the seed then produces some witnesses, on a selected subsequence, with a gap and a unique vacuum in the space of their action-density observable. It says nothing about every limit, or about all fields | A Lean 4.33.1 kernel run with standard axioms for the cited theorems, and a second model's rebuild and comparison of the statements. It builds on the Sussman–Alpöge release, which was not verified here | [note](library/cmteu-kernel-seed.md), [review](library/cmteu-kernel-seed-check.md), [definitions](ym4d-cmteu-kernel-seed/GapChain/SeedStatement.lean), theorems in [SeedContraction](ym4d-cmteu-kernel-seed/GapChain/SeedContraction.lean) and [SeedConsumer](ym4d-cmteu-kernel-seed/GapChain/SeedConsumer.lean), [source of the reduction](library/cmte-pressure-opus.md) |
 | **Strong coupling.** The connected logarithm of the forest-gauge gas of the bare Wilson measure converges absolutely for real \|β\| ≤ 0.816009490, on four-dimensional tori with all periods even and at least 26 | A chain of written proofs. Each review covers the new steps and takes earlier ones as inputs. Specified tables and price inequalities ran in the Lean 4.36.0 kernel. The geometry, the count conversions and the convergence argument are written steps | [last step](library/gap-walk85c-repair-astra62.md), [review](library/gap-walk85c-repair-check-opus.md), [replay](ym4d-walk85c-repair/replay.py) |
-| **The seed bound at strong coupling.** Given the inputs of that chain, \|Φ₂\| < 1/1000 for each fixed bare coupling 0 ≤ β ≤ 0.8165 and every even *D* ≥ 10⁹ | Reported on 18 December with one written review. Not copied here: see [rows 2495 and 2496 of the log](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/9b0d9e49863e95236a8e7fd1b0413b89adc4d650/.claude/science/physics-loops/ym4d-hard-route-20261030/FINISH.md#L2603-L2604) | log |
-| **Strong coupling, effective actions.** The same kind of bound for one stated class of gauge-invariant interactions with very small norms. No blocked action is shown to be in the class | A written proof with one review; specified arithmetic in Lean | [note](library/gap-effkp-astra62.md), [review](library/gap-effkp-check-opus.md) |
+| **The seed bound at strong coupling.** Given the walk inputs of rows 2165, 2186 and 2194, \|Φ₂\| < 1/1000 for each fixed bare coupling 0 ≤ β ≤ 0.8165 and every even *D* ≥ 10⁹ | Reported on 18 December with one written review. Not copied here: see [rows 2495 and 2496 of the log](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/9b0d9e49863e95236a8e7fd1b0413b89adc4d650/.claude/science/physics-loops/ym4d-hard-route-20261030/FINISH.md#L2603-L2604) | log |
+| **Strong coupling, effective actions.** The connected logarithm also converges absolutely for the effective actions specified in section 2 of the scope notes. No blocked action is shown to be in the class | A written proof with one review; specified arithmetic in Lean | [note](library/gap-effkp-astra62.md), [review](library/gap-effkp-check-opus.md) |
 
 None of these reaches the continuum limit, which needs β to grow without bound. For the
 renormalization step of the Sussman–Alpöge release, the notes find an explicit
@@ -50,7 +50,7 @@ Several runs tested parts of conditional routes for SU(2). They assume stated pa
 OpenAI's Yang–Mills release of 4 November 2026, and sometimes more. They do not identify
 that construction with the seed trajectory above. The estimates obtained still leave the
 required uniform physical bounds open. "Open" means that the run gave neither a proof nor a
-refutation. [SCOPE_NOTES.md](SCOPE_NOTES.md) says exactly what each target asks.
+refutation. [SCOPE_NOTES.md](SCOPE_NOTES.md) summarizes the targets and points to their statements.
 
 | Plan | Target, in short | Reported outcome |
 |---|---|---|
@@ -59,7 +59,7 @@ refutation. [SCOPE_NOTES.md](SCOPE_NOTES.md) says exactly what each target asks.
 | 2498 | S: comparison of two finite-order definitions | [Reported at each finite order](library/plan-S-astra63-check.md), with one step argued only and one part left open. No estimate on the gap |
 | [2514](library/next-plan-2514-astra63.md) | R, T: two tests on stress correlations, crossed and trace | [R](library/plan-2514-R-astra63-check.md) and [T](library/plan-2514-T-astra63-check.md) open; the [repair of T](library/plan-2514-repair-T-fable-check.md) failed. [S⁺](library/plan-2514-S-plus-astra63-check.md) reports two identities at each finite order |
 | [2524](library/next-plan-2524-astra63.md) | I: a gain on a projected three-point reading. D: a dip at low energy | [I](library/plan-2524-I-astra63-check.md) and [D](library/plan-2524-D-astra63-check.md) open. [U](library/plan-2524-U-astra63-check.md) reports a zero at finite order, relative to inputs that were not replayed |
-| [2533](library/next-plan-2533-astra63.md) | J: a sign at short times. H: summed angular losses. M: escape in bounded time | [J](library/plan-2533-J-astra63-check.md) reported under stated assumptions, for sufficiently short times only; [H](library/plan-2533-H-astra63-check.md) and [M](library/plan-2533-M-astra63-check.md) open |
+| [2533](library/next-plan-2533-astra63.md) | J: a sign at short times. H: summed angular losses. M: a positive rise within a bounded number of time doublings per window | [J](library/plan-2533-J-astra63-check.md) reported under stated assumptions, for sufficiently short times only; [H](library/plan-2533-H-astra63-check.md) and [M](library/plan-2533-M-astra63-check.md) open |
 | [2545](library/next-plan-2545-astra63.md) | V, K, S: occupation, cost and retention of a prepared fluctuation | [V](library/plan-2545-V-astra63-check.md), [K](library/plan-2545-K-astra63-check.md) and [S](library/plan-2545-S-astra63-check.md) open |
 | [2553](library/next-plan-2553-astra63.md) | A: bounded signed cost on a positive fraction of radii | [Open](library/plan-2553-A-astra63-check.md); its partner B was not sent |
 | [2558](library/next-plan-2558-astra63.md) | I, J: response of one link and its multiplicity, on the same windows | [I](library/plan-2558-I-astra63-check.md) and [J](library/plan-2558-J-astra63-check.md) open |
@@ -123,7 +123,7 @@ The [November snapshot](../README.md) is the earlier record.
 - Some references in the notes are recollections or leads. Treat a value without a source as an
   assumption.
 - Authors and reviewers include Claude Opus 5.5 and 5.6, Claude Fable 5.2, GPT-6, GPT-6.2 and 6.3
-  Astra, and Grok 4.7. The log row of a file says which model wrote it and which reviewed it.
+  Astra, and Grok 4.7. Consult the author and review rows in `FINISH.md` where recorded.
 - Some files open with an "expert prompt" named after a mathematician. A model wrote it. No
   authorship or endorsement by the people named is implied.
 

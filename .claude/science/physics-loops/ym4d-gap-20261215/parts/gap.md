@@ -5,6 +5,8 @@ lease_until: 2026-12-23T09:02:50Z
 
 ## State of attack
 
+**23 December 2026 UTC, round 183i results.** [Estimates, controls and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources183i.md) 817afbf27. At $k=h=1$ the two conditional strip costs are each asymptotic to $8\pi^2 s^3/n^6$ on FT's $n^{57}\log^9(2\beta)=o(\beta)$ window with space first. WD determines every width. SC separates the forces of orders $\beta n^{-6}$ and $\beta n^{-5}$ on a larger range at $k=1$. LT gives a distinct obstruction at individual splits with time sufficiently large depending on the spatial side. The exponential upper in the required order of limits, nontrivial total matching and simple vacuum are missing. See Requests for checks.
+
 **23 December 2026 UTC, round 183i.** [Search and tests](../prior/round183i.md). Attack the loss at the adjacent split through changes of period on a common retained path and comparison across positions. The physical force upper, total match and simple vacuum are open.
 
 **23 December 2026 UTC, round 182i results.** [Estimates, checks and handoff](../../../../../research/mass-gap/ym4d-20261215/followup/sources182i.md) 303df8c945. Use LS with MP §2 for both signs through $9/17$ on the TR inputs. The matrix bound is too small at short tunings. SF controls full strips in split mean. Test the remaining divergence of the two tips and the remote pin in ES §2 at adjacent lengths. All 13 obligations and independent checks remain open.

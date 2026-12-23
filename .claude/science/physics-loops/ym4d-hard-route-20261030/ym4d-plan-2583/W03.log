@@ -1,0 +1,3 @@
+'Crossing.entry_marks' depends on axioms: [propext, Quot.sound]
+'Crossing.joint_count' depends on axioms: [propext, Quot.sound]
+'Crossing.cost' does not depend on any axioms

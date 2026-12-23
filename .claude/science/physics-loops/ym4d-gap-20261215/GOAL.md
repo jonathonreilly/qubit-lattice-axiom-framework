@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+23 December 2026 UTC. [Round 187i results and handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources187i.md) 9cdb76520. A one-link refresh at the opposite row sees the full finite-side eigenvalue ratio at volume cost. On the extended weak-coupling inputs the same link retains at least $c J^{-8} e^{-Cn/J}$ in scaled variance uniformly in side. Test the upper on the original mixed log difference before replacing its denominator by diagonal weights. On the pressure route test the unequal cut of the specific angular end vectors in FD. The physical exponential, total nontrivial match and simple vacuum remain open.
+
 23 December 2026 UTC. [Round 187i tests](prior/round187i.md). Check the two reflected arms before pricing the signed prediction. For the full pressure use the same rectangle in more than one direction. Reverse a proposed improvement if it follows only from a flat spectrum or fails on a rank concentration test.
 
 23 December 2026 UTC. [Round 186i results and handoff](../../../../research/mass-gap/ym4d-20261215/followup/sources186i.md) 4490f8c81. The clean force has equivalent $4\pi^2\beta/n^4$ through $n^7=o(\beta)$ at the indicated quarter split. Its first empty prediction band fills as the far time boundary recedes. SW gives two slow weights without the previous logarithmic wait on the JM and PE inputs extended by TR. Test the simultaneous motion on the low spectral subspace before splitting colours. Compare with the loss from removing thin intervals at each end of the prediction difference. Keep the whole force integral, positive physical rate, nontrivial total matching and simple vacuum open.

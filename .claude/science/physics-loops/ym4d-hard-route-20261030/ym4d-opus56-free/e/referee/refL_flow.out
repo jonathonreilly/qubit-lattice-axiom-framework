@@ -1,0 +1,25 @@
+z0 = -2 log 0.0331 = 6.81644399 ; f_2(0.0331) = 0.03201649 (must exceed 0.032)
+enter at b=24: z at 96 = 6.87147461
+enter at b=60: z at 96 = 6.82753512
+enter at b=94: z at 96 = 6.81678343
+min z over all even entries 24..96 up to b=96: 6.81643900 at b=33 (entry 32)
+   entry b=4 (n=2): min z 1.182757, z at 96 nan
+   entry b=6 (n=3): min z 0.442091, z at 96 nan
+   entry b=8 (n=4): min z 5.823870, z at 96 5.823870
+   entry b=10 (n=5): min z 6.496740, z at 96 6.496740
+   entry b=12 (n=6): min z 6.782281, z at 96 6.782281
+   entry b=14 (n=7): min z 6.812307, z at 96 6.838727
+   entry b=16 (n=8): min z 6.813804, z at 96 6.851144
+   entry b=18 (n=9): min z 6.814630, z at 96 6.859855
+   entry b=20 (n=10): min z 6.816130, z at 96 6.875647
+   entry b=22 (n=11): min z 6.816444, z at 96 6.875309
+b in [96,3000], z in [6.815, 372]: min of b*(z' - bound) = 0.007524 at b=102 z=6.8150
+b=3001  min margin*b 0.010330 at z=6.8150
+b=5000  min margin*b 0.010344 at z=6.8150
+b=9999  min margin*b 0.010312 at z=6.8150
+b=10000  min margin*b 0.010296 at z=6.8150
+b=30000  min margin*b 0.010313 at z=6.8150
+b=100000  min margin*b 0.010312 at z=6.8150
+b=1000003  min margin*b 0.010311 at z=6.8150
+b=10000000  min margin*b 0.010312 at z=6.8150
+b=100000000  min margin*b 0.010312 at z=6.8150

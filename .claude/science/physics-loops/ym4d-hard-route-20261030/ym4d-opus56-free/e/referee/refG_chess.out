@@ -1,0 +1,26 @@
+check T_.415(0) = 1.169419 (refG_codes gives 1.169419)
+trial  0 kind 0: log Z=0.47307827  text (1965)=2.49987336 ok   corrected=2.30510474 ok
+trial  1 kind 1: log Z=0.49473747  text (1965)=3.02732182 ok   corrected=3.80175585 ok
+trial  2 kind 2: log Z=0.08269462  text (1965)=2.86715435 ok   corrected=2.22983455 ok
+trial  3 kind 3: log Z=0.00526764  text (1965)=0.00791704 ok   corrected=0.01284577 ok
+trial  4 kind 0: log Z=0.33735688  text (1965)=2.13817358 ok   corrected=2.14966560 ok
+trial  5 kind 1: log Z=0.06679577  text (1965)=3.47014320 ok   corrected=3.02914187 ok
+trial  6 kind 2: log Z=0.10082101  text (1965)=2.43990367 ok   corrected=2.57906751 ok
+trial  7 kind 3: log Z=0.00376540  text (1965)=0.01134611 ok   corrected=0.01406544 ok
+trial  8 kind 0: log Z=0.26203672  text (1965)=2.02886957 ok   corrected=2.08955436 ok
+trial  9 kind 1: log Z=0.59742164  text (1965)=5.02898308 ok   corrected=4.88198264 ok
+trial 10 kind 2: log Z=1.07558389  text (1965)=4.04771119 ok   corrected=4.29176236 ok
+trial 11 kind 3: log Z=0.00391495  text (1965)=0.02066563 ok   corrected=0.02196712 ok
+trial 12 kind 0: log Z=0.15328719  text (1965)=1.93165319 ok   corrected=1.57891220 ok
+trial 13 kind 1: log Z=0.01105448  text (1965)=2.23579380 ok   corrected=2.40089500 ok
+trial 14 kind 2: log Z=0.08064203  text (1965)=2.41731167 ok   corrected=2.23175989 ok
+trial 15 kind 3: log Z=0.01232873  text (1965)=0.02645082 ok   corrected=0.02696929 ok
+trial 16 kind 0: log Z=0.54357226  text (1965)=2.44518037 ok   corrected=2.54142967 ok
+trial 17 kind 1: log Z=0.04205671  text (1965)=3.15317837 ok   corrected=3.44187714 ok
+trial 18 kind 2: log Z=0.13027966  text (1965)=3.08521930 ok   corrected=2.88961389 ok
+trial 19 kind 3: log Z=0.00238181  text (1965)=0.01161563 ok   corrected=0.01000951 ok
+trial 20 kind 0: log Z=0.39057739  text (1965)=2.12392251 ok   corrected=1.95776473 ok
+trial 21 kind 1: log Z=0.45271699  text (1965)=3.81659085 ok   corrected=4.58249246 ok
+trial 22 kind 2: log Z=0.79452551  text (1965)=3.30328425 ok   corrected=3.67644563 ok
+trial 23 kind 3: log Z=0.23281186  text (1965)=0.08396212 VIOLATED   corrected=0.47090427 ok
+violations: text 1 of 24, corrected 0 of 24; smallest margins -1.488e-01 , 7.578e-03

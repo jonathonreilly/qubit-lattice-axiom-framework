@@ -1,0 +1,36 @@
+A1: int_k^inf z^{-n-1} sin(zv - k^2 s/z) dz   versus   arc formula (1280)
+   forward quadrant s,v>=0, even n: must agree
+   n=2 k=1.0 s= 0.30 v= 0.70 direct= 0.3134394355 arc= 0.3134394354+7.2e-17i
+   n=2 k=1.0 s= 2.00 v= 0.05 direct=-0.4126292671 arc=-0.4126292673-1.5e-16i
+   n=2 k=1.0 s= 0.00 v= 1.30 direct= 0.3287749529 arc= 0.3287749528-5.8e-17i
+   n=2 k=1.3 s= 5.00 v= 4.00 direct= 0.0053683563 arc= 0.0053683563-6.1e-17i
+   n=2 k=0.8 s= 0.01 v= 0.02 direct= 0.0205215874 arc= 0.0205215874+6.3e-17i
+   n=2 k=1.0 s= 7.00 v= 0.40 direct= 0.1220340577 arc= 0.1220340579-1.1e-17i
+   n=4 k=1.0 s= 0.30 v= 0.70 direct= 0.1475663205 arc= 0.1475663205+3.1e-17i
+   n=4 k=1.0 s= 2.00 v= 0.05 direct=-0.2354525117 arc=-0.2354525117-1.1e-16i
+   n=4 k=1.0 s= 0.00 v= 1.30 direct= 0.2235661136 arc= 0.2235661136+6.8e-17i
+   n=4 k=1.3 s= 5.00 v= 4.00 direct=-0.0016354104 arc=-0.0016354104-1.9e-17i
+   n=4 k=0.8 s= 0.01 v= 0.02 direct= 0.0091135402 arc= 0.0091135402+1.8e-16i
+   n=4 k=1.0 s= 7.00 v= 0.40 direct= 0.0958328244 arc= 0.0958328244-1.1e-18i
+   n=6 k=1.0 s= 0.30 v= 0.70 direct= 0.0893564572 arc= 0.0893564572+1.5e-16i
+   n=6 k=1.0 s= 2.00 v= 0.05 direct=-0.1606129451 arc=-0.1606129451-7.2e-17i
+   n=6 k=1.0 s= 0.00 v= 1.30 direct= 0.1595904224 arc= 0.1595904224+1.0e-16i
+   n=6 k=1.3 s= 5.00 v= 4.00 direct=-0.0032126895 arc=-0.0032126895-2.2e-17i
+   n=6 k=0.8 s= 0.01 v= 0.02 direct= 0.0078470476 arc= 0.0078470476-1.9e-17i
+   n=6 k=1.0 s= 7.00 v= 0.40 direct= 0.0625032461 arc= 0.0625032461-2.4e-18i
+   worst difference: 1.91e-10
+   odd n (the proof says evenness is needed): differences
+   n=3 direct= 0.20704975 arc= 0.00000000-0.219128i
+   n=5 direct= 0.11207574 arc= 0.00000000-0.158192i
+   backward/spacelike side (s<0 or v<0), n=2: the formula must NOT be used there
+   s=-0.3 v=0.7 direct= 0.41321498 arc= 0.41321498
+   s=0.3 v=-0.7 direct=-0.41321498 arc=-1.13042154
+A2: int h^2 dq/q = 0.044945547657   c_h = (pi/8) * that = 0.017650075292
+A2: W_0(1.1,1.7): Fourier integral (1293) = -0.01267495+0.02821686i ; Bessel form = -0.01267495+0.02821686i
+A2: four-dimensional pairing with (1297), radial cut rho <= Lam  (limit must be c_h)
+   Lam=   5.0  value=0.0185548316   value/c_h=1.05126076
+   Lam=  10.0  value=0.0177207147   value/c_h=1.00400222
+   Lam=  20.0  value=0.0176470299   value/c_h=0.99982746
+   Lam=  40.0  value=0.0176504151   value/c_h=1.00001925
+   Lam=  80.0  value=0.0176500777   value/c_h=1.00000014
+A2: vanishing at the tip: w(R)/R^2 for small R (order n=2 zero): ['0.004076', '0.004138', '0.004154']

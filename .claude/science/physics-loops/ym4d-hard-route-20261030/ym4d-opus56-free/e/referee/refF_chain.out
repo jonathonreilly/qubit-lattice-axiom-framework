@@ -1,0 +1,12 @@
+Z2     random chains 200, (chi,q) pairs   1705: max of left/right in the claim 0.5061, in 1-w_0q <= 2q(1-w_chi,q) 0.2906
+Z3     random chains 120, (chi,q) pairs   2602: max of left/right in the claim 0.5336, in 1-w_0q <= 2q(1-w_chi,q) 0.3555
+Z4     random chains  80, (chi,q) pairs   3654: max of left/right in the claim 0.5000, in 1-w_0q <= 2q(1-w_chi,q) 0.3447
+Z2xZ2  random chains  80, (chi,q) pairs   3696: max of left/right in the claim 0.5000, in 1-w_0q <= 2q(1-w_chi,q) 0.3299
+Z2^3   random chains  25, (chi,q) pairs   3332: max of left/right in the claim 0.5000, in 1-w_0q <= 2q(1-w_chi,q) 0.3342
+Z6     random chains  40, (chi,q) pairs   3505: max of left/right in the claim 0.5000, in 1-w_0q <= 2q(1-w_chi,q) 0.3262
+product of  2 slow spins, q= 2: left/right = 0.5000   ((d-1)/d = 0.5000: the factor 2 cannot be lowered)
+product of  5 slow spins, q= 5: left/right = 0.8000   ((d-1)/d = 0.8000: the factor 2 cannot be lowered)
+product of 10 slow spins, q=10: left/right = 0.9000   ((d-1)/d = 0.9000: the factor 2 cannot be lowered)
+product of 50 slow spins, q=50: left/right = 0.9800   ((d-1)/d = 0.9800: the factor 2 cannot be lowered)
+Theta: max |Theta(u)-Theta(v)|^2/(2|u-v|^2) = 0.999949, max ||Theta(u)|-|u|| = 3.6e-15
+R: largest eigenvalue 1.000000000 (claim <= 1), smallest -2.5e-16, max |Tr R - q| = 1.8e-15, max (Tr PR - sum_{j<=q} w_0j) = 6.66e-16 (claim <= 0)

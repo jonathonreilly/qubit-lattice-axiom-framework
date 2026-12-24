@@ -1,0 +1,25 @@
+closed surfaces in all: 536870912 (2^29=536870912); N(0,0,0)=1, N(2,2,2)=27 (27 unit cubes expected)
+uniform (0.560,0.777,0.315): layer matrix 3.904436199171e+00 polynomial 3.904436199171e+00 rel diff -4.4e-15, defect 7.38e-15
+uniform (0.454,0.169,0.753): layer matrix 1.463636081764e+00 polynomial 1.463636081764e+00 rel diff -6.6e-15, defect 5.85e-15
+uniform (0.458,0.254,0.294): layer matrix 1.036409351304e+00 polynomial 1.036409351304e+00 rel diff -2.3e-15, defect 2.38e-15
+uniform (0.468,0.162,0.508): layer matrix 1.058262381106e+00 polynomial 1.058262381106e+00 rel diff -1.4e-14, defect 1.45e-14
+uniform (0.663,0.593,0.241): layer matrix 1.721861629962e+00 polynomial 1.721861629962e+00 rel diff -2.9e-15, defect 3.63e-15
+cube t=0.1: Z=1.0000010000 (1+t^6=1.0000010000)  rhs(1965)=1.0000000007 ((1+t^9)^(2/3)=1.0000000007) (1965) VIOLATED   rhs(Lemma)=1.0000010010 ok
+cube t=0.2: Z=1.0000640000 (1+t^6=1.0000640000)  rhs(1965)=1.0000003413 ((1+t^9)^(2/3)=1.0000003413) (1965) VIOLATED   rhs(Lemma)=1.0000646476 ok
+cube t=0.3: Z=1.0007290000 (1+t^6=1.0007290000)  rhs(1965)=1.0000131220 ((1+t^9)^(2/3)=1.0000131220) (1965) VIOLATED   rhs(Lemma)=1.0007605598 ok
+cube t=0.4: Z=1.0040960000 (1+t^6=1.0040960000)  rhs(1965)=1.0001747550 ((1+t^9)^(2/3)=1.0001747550) (1965) VIOLATED   rhs(Lemma)=1.0046570306 ok
+cube t=0.5: Z=1.0156250000 (1+t^6=1.0156250000)  rhs(1965)=1.0013016598 ((1+t^9)^(2/3)=1.0013016598) (1965) VIOLATED   rhs(Lemma)=1.0226695010 ok
+cube t=0.6: Z=1.0466560000 (1+t^6=1.0466560000)  rhs(1965)=1.0067072298 ((1+t^9)^(2/3)=1.0067072298) (1965) VIOLATED   rhs(Lemma)=1.1116874498 ok
+cube t=0.7: Z=1.1176490000 (1+t^6=1.1176490000)  rhs(1965)=1.0267246405 ((1+t^9)^(2/3)=1.0267246405) (1965) VIOLATED   rhs(Lemma)=1.3154708703 ok
+cube t=0.8: Z=1.2621440000 (1+t^6=1.2621440000)  rhs(1965)=1.0875877002 ((1+t^9)^(2/3)=1.0875877002) (1965) VIOLATED   rhs(Lemma)=1.6014416730 ok
+cube t=0.9: Z=1.5314410000 (1+t^6=1.5314410000)  rhs(1965)=1.2439570979 ((1+t^9)^(2/3)=1.2439570979) (1965) VIOLATED   rhs(Lemma)=2.0133175324 ok
+cube t=1.0: Z=2.0000000000 (1+t^6=2.0000000000)  rhs(1965)=1.5874010520 ((1+t^9)^(2/3)=1.5874010520) (1965) VIOLATED   rhs(Lemma)=2.6526004914 ok
+family uniform[0,1]    tests 15000: Lemma least defect 7.7471e-01 violations 0 ; printed (1965) least defect 4.5396e-01 violations 0
+family bernoulli 0/1   tests 15000: Lemma least defect 0.0000e+00 violations 0 ; printed (1965) least defect -4.5793e-16 violations 0
+family u^4             tests 15000: Lemma least defect 8.6704e-03 violations 0 ; printed (1965) least defect 7.5799e-03 violations 0
+family t*bernoulli     tests 15000: Lemma least defect -5.1381e-14 violations 0 ; printed (1965) least defect -8.0063e-03 violations 18
+family near uniform    tests 15000: Lemma least defect 1.2938e-09 violations 0 ; printed (1965) least defect 5.8637e-10 violations 0
+family closed surface  tests 15000: Lemma least defect -4.8808e-16 violations 0 ; printed (1965) least defect -5.8419e-01 violations 2159
+family layered         tests 15000: Lemma least defect 2.0577e-04 violations 0 ; printed (1965) least defect -2.9912e+00 violations 1706
+family one-axis var    tests 15000: Lemma least defect 1.2532e-05 violations 0 ; printed (1965) least defect -2.5090e+00 violations 2222
+./refK_lemma 15000 7  237.24s user 0.49s system 99% cpu 3:58.02 total

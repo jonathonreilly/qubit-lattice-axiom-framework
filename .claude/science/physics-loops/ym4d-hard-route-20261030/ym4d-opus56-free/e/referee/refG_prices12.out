@@ -1,0 +1,13 @@
+square: v=4 p=1 P1=0 O1=0 P2=4 O2=0 N3'=16 N4'=92 N5'=464 N6'=2272  F=2.444478e-05 (claimed cap 24444944e-12)
+Eulerian graphs by size: 3:27 4:81 5:324 6:1323 7:6399 8:28593 9:109485 10:438615 11:1748223 12:6631956
+C words by size: 3:0 4:81 5:0 6:702 7:0 8:10449 9:0 10:138510 11:0 12:1804734
+max r: 4:1 6:2 8:2 10:3 12:5
+max exponent e 0.8839
+k=6: sum F^2 = 6.336652e-08   max F = 1.2159e-05
+k=8: sum F^2 = 5.327013e-08   max F = 3.7623e-06
+k=10: sum F^2 = 2.619853e-08   max F = 1.3749e-06
+k=12: sum F^2 = 3.130565e-09   max F = 2.4690e-07
+sum_{6<=k<=10} F_c^2 = 1.428352e-07 (claimed < 1.44e-7)
+sum_{k=4} .45 * 81 * F = 8.910121e-04 (claimed < 8.92e-4)
+calls 410381852, distinct graphs 8965027
+./refG_prices 12  135.74s user 0.23s system 99% cpu 2:16.46 total

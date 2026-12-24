@@ -1,0 +1,18 @@
+fold 0.06410 n 300: x0=0.0331358 z0=6.814279
+  stopped at b=93490 (b/2n=155.82) with z=20.0001, smallest z on the way 6.814279, S <= 1.169e-05
+fold 0.06410 n 3000: x0=0.0331358 z0=6.814279
+  stopped at b=931652 (b/2n=155.28) with z=20.0000, smallest z on the way 6.814279, S <= 1.169e-05
+fold 0.06410 n 30000: x0=0.0331358 z0=6.814279
+  stopped at b=9315068 (b/2n=155.25) with z=20.0000, smallest z on the way 6.814279, S <= 1.169e-05
+fold 0.06430 n 300: x0=0.0332428 z0=6.807832
+  stopped at b=193036 (b/2n=321.73) with z=20.0000, smallest z on the way 6.807832, S <= 1.169e-05
+fold 0.06430 n 3000: x0=0.0332428 z0=6.807832
+  stopped at b=1915222 (b/2n=319.20) with z=20.0000, smallest z on the way 6.807832, S <= 1.169e-05
+fold 0.06430 n 30000: x0=0.0332428 z0=6.807832
+  stopped at b=19148405 (b/2n=319.14) with z=20.0000, smallest z on the way 6.807832, S <= 1.169e-05
+fold 0.06440 n 300: x0=0.0332963 z0=6.804616
+  stopped at b=303619 (b/2n=506.03) with z=5.0000, smallest z on the way 4.999994, S <= 5.847e-02
+fold 0.06440 n 3000: x0=0.0332963 z0=6.804616
+  stopped at b=3837392 (b/2n=639.57) with z=5.0000, smallest z on the way 5.000000, S <= 5.847e-02
+fold 0.06440 n 30000: x0=0.0332963 z0=6.804616
+  stopped at b=38476762 (b/2n=641.28) with z=5.0000, smallest z on the way 5.000000, S <= 5.847e-02

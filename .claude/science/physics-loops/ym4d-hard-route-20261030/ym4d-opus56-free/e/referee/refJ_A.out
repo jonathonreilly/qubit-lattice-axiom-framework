@@ -1,0 +1,7 @@
+scalar m=0.7           max|T_nn/2K - K 1| = 1.11e-15   (1505) defect = 5.55e-15   (1490) defect = 2.40e-14
+Dirac m=0.7            max|T_nn/2K - K 1| = 1.33e-15   (1505) defect = 9.11e-15   (1490) defect = 2.49e-14
+Maxwell                max|T_nn/2K - K 1| = 2.00e-15   (1505) defect = 1.38e-14   (1490) defect = 1.95e-14
+Proca m=0.7            max|T_nn/2K - K 1| = 9.13e-15   (1505) defect = 1.51e-14   (1490) defect = 1.34e-13
+negative control T+c box T: lhs=-0.255114  2A(grad f grad g)=-0.250536  -> (1490) violated, charges unchanged (q=0 factor 1)
+N=infinity bulk one-body reading, f=y1 y2: lhs/2K = |X|^2 ,  F_{|grad f|^2} = |X|^2 + z^2  (checked below)
+  |grad F|^2 (X and z) = 0.970000 , F_{|grad f|^2} = |X|^2+z^2 = 1.610000

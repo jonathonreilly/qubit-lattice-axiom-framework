@@ -1,4 +1,4 @@
-> Row 2570, run d. Author: Claude Opus 5.6 at max effort (three rounds, 2026-12-22 to 12-24 UTC). NOT CHECKED: its referees are subagents of the same model. It does not prove the gap and does not move the crux. Files named work/... are in ym4d-opus56-free/d/ (own scripts and referee reports only; downloaded papers, copied release sources and old drafts are left out).
+> Row 2570, run d. Author: Claude Opus 5.6 at max effort (three rounds, 2026-12-22 to 12-24 UTC). Theorems 1, 3 and 4 with Corollary 4.1 and Appendix A are CHECKED by another provider (row 2606, library/carbon-check-unequal.md); the rest is NOT CHECKED: its referees are subagents of the same model. It does not prove the gap and does not move the crux. Files named work/... are in ym4d-opus56-free/d/ (own scripts and referee reports only; downloaded papers, copied release sources and old drafts are left out).
 
 # Attack on the Yang-Mills mass gap
 

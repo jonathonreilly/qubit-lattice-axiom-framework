@@ -1,0 +1,6 @@
+Free massive scalar, g=r^8 exp(-0.8 r^2), phi=s^2 exp(-s/3)
+(2172): 4<S phi,h> 467.6114902  double commutator/2 -189.0249824
+(2172): rhs terms 18*: S^2Z(g) 95.38271  4SZ(Dg) 213.15186  Z(DDg) -76.467211  4M[..] -373.89217  -4ST 420.41132
+(2172): lhs 278.5865078   rhs 278.5865079   (rhs with opposite sign of the first-derivative terms 1026.370855)
+(2176'): <Sphi,Ah>+<phi,ASh> 710.0502002  -2<Sphi,Bz Sh> -370.0090342
+(2176'): lhs 340.041166   rhs 340.0411659   (opposite sign 713.9333394)

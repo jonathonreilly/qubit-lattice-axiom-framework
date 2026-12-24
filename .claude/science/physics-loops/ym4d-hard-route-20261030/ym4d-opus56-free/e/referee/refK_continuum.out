@@ -1,0 +1,12 @@
+grid 2^(1/12): ratio 1.4983 (wanted 3/2): largest start cap 0.00916  -> loss kappa log(1+s)-log(1+s^kappa) 0.01278
+grid 2^(1/12): ratio 2.0000 (wanted 2): largest start cap 0.02990  -> loss kappa log(1+s)-log(1+s^kappa) 0.05803
+grid 2^(1/12): ratio 2.9966 (wanted 3): largest start cap 0.09607  -> loss kappa log(1+s)-log(1+s^kappa) 0.27398
+grid 2^(1/12): ratio 4.0000 (wanted 4): largest start cap 0.17288  -> loss kappa log(1+s)-log(1+s^kappa) 0.63694
+grid 2^(1/18): ratio 1.5274 (wanted 3/2): largest start cap 0.01008  -> loss kappa log(1+s)-log(1+s^kappa) 0.01443
+grid 2^(1/18): ratio 2.0000 (wanted 2): largest start cap 0.02996  -> loss kappa log(1+s)-log(1+s^kappa) 0.05814
+grid 2^(1/18): ratio 3.0549 (wanted 3): largest start cap 0.10059  -> loss kappa log(1+s)-log(1+s^kappa) 0.29190
+grid 2^(1/18): ratio 4.0000 (wanted 4): largest start cap 0.17304  -> loss kappa log(1+s)-log(1+s^kappa) 0.63750
+grid 2^(1/24): ratio 1.4983 (wanted 3/2): largest start cap 0.00918  -> loss kappa log(1+s)-log(1+s^kappa) 0.01280
+grid 2^(1/24): ratio 2.0000 (wanted 2): largest start cap 0.02996  -> loss kappa log(1+s)-log(1+s^kappa) 0.05814
+grid 2^(1/24): ratio 2.9966 (wanted 3): largest start cap 0.09619  -> loss kappa log(1+s)-log(1+s^kappa) 0.27431
+grid 2^(1/24): ratio 4.0000 (wanted 4): largest start cap 0.17304  -> loss kappa log(1+s)-log(1+s^kappa) 0.63750

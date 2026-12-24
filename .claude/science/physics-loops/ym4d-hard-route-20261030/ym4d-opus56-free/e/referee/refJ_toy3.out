@@ -1,0 +1,9 @@
+(1894) symmetric under f<->g ?  difference and the two I-terms
+  so,si,sj= 7/5 3 4/3   row(f_i,g_j)= -32/945  row(g_j,f_i)= -32/945  diff= 0   I-terms: 640/63 0  sum= 640/63
+  so,si,sj= 2 2 1/5   row(f_i,g_j)= 2128/225  row(g_j,f_i)= 2128/225  diff= 0   I-terms: -224/225 0  sum= -224/225
+  so,si,sj= 1/5 3 4/3   row(f_i,g_j)= -72352/135  row(g_j,f_i)= -72352/135  diff= 0   I-terms: -5440/9 0  sum= -5440/9
+  so,si,sj= 1/2 3/4 4   row(f_i,g_j)= -54  row(g_j,f_i)= -54  diff= 0   I-terms: -96 0  sum= -96
+  so,si,sj= 4/5 2 1/2   row(f_i,g_j)= -8  row(g_j,f_i)= -8  diff= 0   I-terms: 25 0  sum= 25
+  so,si,sj= 6 2 3   row(f_i,g_j)= -216  row(g_j,f_i)= -216  diff= 0   I-terms: 48 0  sum= 48
+  so,si,sj= 1/2 4/3 9/2   row(f_i,g_j)= -2968/9  row(g_j,f_i)= -2968/9  diff= 0   I-terms: -448 0  sum= -448
+  so,si,sj= 1/4 7 3/2   row(f_i,g_j)= -14749/2  row(g_j,f_i)= -14749/2  diff= 0   I-terms: -8232 0  sum= -8232

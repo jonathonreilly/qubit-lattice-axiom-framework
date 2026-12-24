@@ -1,0 +1,2 @@
+'R2456.UniformBandC.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.UniformBandC.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

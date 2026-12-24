@@ -1,0 +1,13 @@
+int h_g ds = 44.290583 ; 768 int g r^-5 dr = 44.288006
+s_o=0.25 Z=1e+02  direct=-3.233286e-03  formula(-1/6)=-3.267232e-03  ratio=0.98961   Z*direct=-0.32333   leading -1/27 int h=-1.64039
+s_o=0.25 Z=1e+03  direct=-1.277124e-03  formula(-1/6)=-1.275691e-03  ratio=1.00112   Z*direct=-1.27712   leading -1/27 int h=-1.64039
+s_o=0.25 Z=1e+04  direct=-1.596746e-04  formula(-1/6)=-1.596603e-04  ratio=1.00009   Z*direct=-1.59675   leading -1/27 int h=-1.64039
+s_o=0.25 Z=1e+05  direct=-1.635853e-05  formula(-1/6)=-1.635923e-05  ratio=0.99996   Z*direct=-1.63585   leading -1/27 int h=-1.64039
+s_o=1.00 Z=1e+02  direct=-3.149416e-03  formula(-1/6)=-3.276993e-03  ratio=0.96107   Z*direct=-0.31494   leading -1/27 int h=-1.64039
+s_o=1.00 Z=1e+03  direct=-1.269981e-03  formula(-1/6)=-1.264104e-03  ratio=1.00465   Z*direct=-1.26998   leading -1/27 int h=-1.64039
+s_o=1.00 Z=1e+04  direct=-1.595690e-04  formula(-1/6)=-1.594846e-04  ratio=1.00053   Z*direct=-1.59569   leading -1/27 int h=-1.64039
+s_o=1.00 Z=1e+05  direct=-1.635743e-05  formula(-1/6)=-1.635739e-05  ratio=1.00000   Z*direct=-1.63574   leading -1/27 int h=-1.64039
+s_o=4.00 Z=1e+02  direct=-2.836196e-03  formula(-1/6)=-3.236696e-03  ratio=0.87626   Z*direct=-0.28362   leading -1/27 int h=-1.64039
+s_o=4.00 Z=1e+03  direct=-1.241745e-03  formula(-1/6)=-1.218712e-03  ratio=1.01890   Z*direct=-1.24174   leading -1/27 int h=-1.64039
+s_o=4.00 Z=1e+04  direct=-1.591475e-04  formula(-1/6)=-1.587837e-04  ratio=1.00229   Z*direct=-1.59147   leading -1/27 int h=-1.64039
+s_o=4.00 Z=1e+05  direct=-1.635302e-05  formula(-1/6)=-1.635006e-05  ratio=1.00018   Z*direct=-1.63530   leading -1/27 int h=-1.64039

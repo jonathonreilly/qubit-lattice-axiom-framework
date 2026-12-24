@@ -1,0 +1,5 @@
+'R2456.AmplifyPrice.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2456.AmplifyPrice.counting' does not depend on any axioms
+'R2456.AmplifyPrice.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]

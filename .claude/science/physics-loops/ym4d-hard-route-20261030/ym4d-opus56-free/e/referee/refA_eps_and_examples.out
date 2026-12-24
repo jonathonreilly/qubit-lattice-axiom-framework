@@ -1,0 +1,16 @@
+K =   1: eps_0 <= 10^-38.7 at m = 4;  best case over all m >= 4: 10^-25.6 (at m = 59)
+K =  10: eps_0 <= 10^-41.5 at m = 4;  best case over all m >= 4: 10^-26.6 (at m = 64)
+K = 100: eps_0 <= 10^-46.0 at m = 4;  best case over all m >= 4: 10^-28.6 (at m = 71)
+
+free massless scalar with T' = T + c (d d - g box) phi, same charges:
+  ||P_E T'_00(0) Omega||_one-particle part = c E^3 / (2 pi sqrt 6) = 0.0650 c E^3
+  so (EB) at s ~ E needs K >= const c/E: with one fixed K it fails for E << c although H, P and the field are unchanged
+
+massive free scalar, one-particle norm of T_00(0) on [0,e], e = 1, for M close to 1 (gap M, no spectrum in (0,M)):
+  M = 0.5    tau_e >= 6.21e-03   (non-relativistic M kappa^3/(6 pi^2) = 5.48e-03)
+  M = 0.7    tau_e >= 4.43e-03   (non-relativistic M kappa^3/(6 pi^2) = 4.31e-03)
+  M = 0.9    tau_e >= 1.26e-03   (non-relativistic M kappa^3/(6 pi^2) = 1.26e-03)
+  M = 0.99   tau_e >= 4.69e-05   (non-relativistic M kappa^3/(6 pi^2) = 4.69e-05)
+  M = 0.999  tau_e >= 1.51e-06   (non-relativistic M kappa^3/(6 pi^2) = 1.51e-06)
+  M = 0.9999 tau_e >= 4.78e-08   (non-relativistic M kappa^3/(6 pi^2) = 4.78e-08)
+  tau_e/e^4 -> 0 as M -> e, so an interval (0, theta e) can be reached only with theta < 1; the factor 2 can be any factor > 1

@@ -1,0 +1,5 @@
+k_{1.7} on the six faces of a unit cube: Z = sum d_n^2 r_n^6 = 1.012357016
+printed (1965): Y_1^(6/27) = 1.000114325  -> VIOLATED
+corrected: Y_3^(8/216) Y_1^(24/216) = 1.013117 with Y_3 = 1.41953(1 +- 0.0026) from refG_ti
+needed Y_3 >= 1.39104
+leading terms 27u^6+81u^8+324u^10 = 0.002398  27*r1^6 = 0.002086

@@ -1,0 +1,16 @@
+== inside the window: 4D L=10 and 12, cold
+# constraint DIM=4 L=10 start=0 therm=1500 meas=400
+1.900 <1-cos>=0.39979 last=0.39954 |P|=0.1043 mono=0.009986
+1.940 <1-cos>=0.42193 last=0.42312 |P|=0.0768 mono=0.022870
+# constraint DIM=4 L=12 start=0 therm=1000 meas=300
+1.900 <1-cos>=0.40064 last=0.39983 |P|=0.0630 mono=0.011207
+1.940 <1-cos>=0.42274 last=0.42307 |P|=0.0423 mono=0.024249
+== inside the window: 2D L=64 and 128, long, cold
+# constraint DIM=2 L=64 start=0 therm=100000 meas=200000
+1.860 <1-cos>=0.38365 m2=0.276952 m2L^.25=0.78334 vort=0.001225
+1.900 <1-cos>=0.39966 m2=0.240229 m2L^.25=0.67947 vort=0.002619
+1.940 <1-cos>=0.41731 m2=0.187627 m2L^.25=0.53069 vort=0.005227
+# constraint DIM=2 L=128 start=0 therm=80000 meas=120000
+1.860 <1-cos>=0.38374 m2=0.227123 m2L^.25=0.76395 vort=0.001252
+1.900 <1-cos>=0.39974 m2=0.173551 m2L^.25=0.58375 vort=0.002681
+1.940 <1-cos>=0.41778 m2=0.091108 m2L^.25=0.30645 vort=0.005445

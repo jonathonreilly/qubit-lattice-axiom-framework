@@ -1,0 +1,19 @@
+q=0.50 degree   1: max dZ = -0.0014   zeros sqrt(sigma)/v from 251.19 to 251.19
+q=0.50 degree   2: max dZ = -0.0040   zeros sqrt(sigma)/v from 251.19 to 251.19
+q=0.50 degree   3: max dZ = -0.0071   zeros sqrt(sigma)/v from 251.19 to 251.19
+q=0.50 degree   4: max dZ = -0.0105   zeros sqrt(sigma)/v from 251.19 to 251.19
+q=0.50 degree   6: max dZ = -0.0177   zeros sqrt(sigma)/v from 79.43 to 251.19
+q=0.50 degree   8: max dZ = -0.0252   zeros sqrt(sigma)/v from 70.79 to 251.19
+q=0.50 degree  12: max dZ = -0.0412   zeros sqrt(sigma)/v from 63.10 to 251.19
+q=0.50 degree  16: max dZ = -0.0579   zeros sqrt(sigma)/v from 56.23 to 251.19
+q=0.50 degree  24: max dZ = -0.0909   zeros sqrt(sigma)/v from 35.48 to 251.19
+q=0.25 degree   1: max dZ = +0.2021   zeros sqrt(sigma)/v from 1.12 to 1.12
+q=0.25 degree   2: max dZ = +0.3879   zeros sqrt(sigma)/v from 0.71 to 1.58
+q=0.25 degree   3: max dZ = +0.5076   zeros sqrt(sigma)/v from 0.63 to 1.78
+q=0.25 degree   4: max dZ = +0.6017   zeros sqrt(sigma)/v from 0.63 to 3.16
+q=0.25 degree   6: max dZ = +0.7412   zeros sqrt(sigma)/v from 0.63 to 3.55
+q=0.25 degree   8: max dZ = +0.8615   zeros sqrt(sigma)/v from 0.56 to 3.55
+q=0.25 degree  12: max dZ = +0.9912   zeros sqrt(sigma)/v from 0.56 to 7.94
+q=0.25 degree  16: max dZ = +1.1656   zeros sqrt(sigma)/v from 0.50 to 7.94
+q=0.25 degree  24: max dZ = +1.4202   zeros sqrt(sigma)/v from 0.45 to 7.94
+python3 -I work/attack2/h2/polysup.py  2.86s user 0.02s system 99% cpu 2.896 total

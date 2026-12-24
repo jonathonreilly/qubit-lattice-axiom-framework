@@ -1,0 +1,25 @@
+## half-grid windows of the note (type-1 = bit pattern of -1/2 offsets), m=4, b=1, q=1, h=0; f=0 then f=0.05
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=1 plane=12 fold=-999  lowest 0.119767  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 81 inner vertices, lowest 0.152896, |BY| = 1.05e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=1 plane=12 fold=-999  lowest -0.074675  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 81 inner vertices, lowest -0.035405, |BY| = 1.91e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=2 plane=12 fold=-999  lowest -0.154289  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 54 inner vertices, lowest -0.125314, |BY| = 1.32e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=2 plane=12 fold=-999  lowest -0.214942  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 54 inner vertices, lowest -0.187251, |BY| = 3.45e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=4 plane=12 fold=-999  lowest -0.428345  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 36 inner vertices, lowest -0.403268, |BY| = 6.52e-13
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=4 plane=12 fold=-999  lowest -0.428345  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 36 inner vertices, lowest -0.403267, |BY| = 1.17e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=8 plane=12 fold=-999  lowest -0.702401  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 24 inner vertices, lowest -0.680919, |BY| = 7.28e-13
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=8 plane=12 fold=-999  lowest -0.702401  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 24 inner vertices, lowest -0.680918, |BY| = 7.92e-13
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=9 plane=12 fold=-999  lowest -0.154289  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 54 inner vertices, lowest -0.125314, |BY| = 1.03e-12
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=9 plane=12 fold=-999  lowest -0.348731  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 54 inner vertices, lowest -0.314500, |BY| = 1.90e-12
+Mtilde on C: m=4 b=1 f=0.00000 q=1 h=0 type=16 plane=12 fold=-999  lowest -0.428345  (-4f = -0.000000) sum w^2 0.062500
+  with (11): 16 inner vertices, lowest -0.428345, |BY| = 1.46e-15
+Mtilde on C: m=4 b=1 f=0.05000 q=1 h=0 type=16 plane=12 fold=-999  lowest -0.622812  (-4f = -0.200000) sum w^2 0.062500
+  with (11): 16 inner vertices, lowest -0.622657, |BY| = 4.05e-14

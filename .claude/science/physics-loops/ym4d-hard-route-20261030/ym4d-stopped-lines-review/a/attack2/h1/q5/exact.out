@@ -1,0 +1,46 @@
+Wed Dec 23 13:58:57 EST 2026
+totals 134217728 134217728 (2^27=134217728)
+T_0.415(0) = 1.169419
+T_0.260(0) = 1.008540
+T_0.234(0) = 1.004501
+closed surfaces by area: 0:1 6:27 9:9 10:81 12:297 
+N_0 = 1
+N_2 = 0
+N_4 = 81
+N_6 = 702
+N_8 = 10449
+N_10 = 138510
+N_12 = 1804734
+N_14 = 22667202
+Wed Dec 23 13:58:58 EST 2026
+k=4 N=81 v=4..4 max r=1 sumF2=4.840190e-08 sumF=1.980039e-03 maxF=2.444492e-05 pairings4=324 sum of (2010)=1.7850e-03
+k=6 N=702 v=6..6 max r=2 sumF2=6.336663e-08 sumF=6.637936e-03 maxF=1.215875e-05 pairings4=4104 sum of (2010)=7.6251e-05
+k=8 N=10449 v=7..8 max r=2 sumF2=5.327015e-08 sumF=2.292774e-02 maxF=3.762288e-06 pairings4=108540 sum of (2010)=6.0542e-06
+k=10 N=138510 v=8..10 max r=3 sumF2=2.619853e-08 sumF=5.161619e-02 maxF=1.374886e-06 pairings4=2178576 sum of (2010)=3.7035e-07
+square: 81*0.45*F = 0.00089102 (printed < 0.000892)
+sum over 6..10 of F^2 = 1.4284e-07 (printed < 1.44e-7)
+Wed Dec 23 13:58:59 EST 2026
+k=4 N=81 v=4..4 max r=1 sumF2=4.840190e-08 sumF=1.980039e-03 maxF=2.444492e-05 pairings4=324 sum of (2010)=1.7850e-03
+k=6 N=702 v=6..6 max r=2 sumF2=6.336663e-08 sumF=6.637936e-03 maxF=1.215875e-05 pairings4=4104 sum of (2010)=7.6251e-05
+k=8 N=10449 v=7..8 max r=2 sumF2=5.327015e-08 sumF=2.292774e-02 maxF=3.762288e-06 pairings4=108540 sum of (2010)=6.0542e-06
+k=10 N=138510 v=8..10 max r=3 sumF2=2.619853e-08 sumF=5.161619e-02 maxF=1.374886e-06 pairings4=2178576 sum of (2010)=3.7035e-07
+k=12 N=1804734 v=8..12 max r=5 sumF2=1.698277e-09 sumF=4.735836e-02 maxF=2.343619e-07 pairings4=45375984 sum of (2010)=2.0115e-08
+square: 81*0.45*F = 0.00089102 (printed < 0.000892)
+sum over 6..10 of F^2 = 1.4284e-07 (printed < 1.44e-7)
+Wed Dec 23 13:59:12 EST 2026
+all one: Z=536870912 (2^29=536870912)
+T_0.415(0)=1.169419
+one cube: Z=2.000000 printed bound=1.587401 corrected bound=2.652600
+random 0/q weights: 3000 samples, printed fails 7, corrected fails 0, smallest relative slack of corrected (log bound - log Z)/log Z = 0.1287
+search 0: largest log Z - log(corrected bound) = -5.689e-08 (log Z=0.000, nonzero weights 1)
+search 1: largest log Z - log(corrected bound) = -7.048e-07 (log Z=0.000, nonzero weights 7)
+search 2: largest log Z - log(corrected bound) = 0.000e+00 (log Z=0.000, nonzero weights 0)
+search 3: largest log Z - log(corrected bound) = -7.045e-07 (log Z=0.000, nonzero weights 7)
+largest value found 0.000e+00 (a positive number would refute (1965'))
+Wed Dec 23 14:00:16 EST 2026
+Wed Dec 23 14:02:34 EST 2026
+all one: Z=536870912 (2^29=536870912)
+T_0.415(0)=1.169419
+one cube: Z=2.000000 printed bound=1.587401 corrected bound=2.652600
+random 0/q weights: 20 samples, printed fails 0, corrected fails 0, smallest relative slack of corrected (log bound - log Z)/log Z = 0.6403
+near uniform: 3698 samples, corrected fails 0, smallest slack 3.123e-17, smallest slack relative to |change of log Z| 0.0062

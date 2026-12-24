@@ -1,0 +1,11 @@
+(2)+(11), planted instanton from inst0-8-1-3.bin: m=8 b=1 q=1 h=0 beta=6 eps*beta=0.01; D 40000 C 16384; trial u_t from u = sum_p phi(x_p) Re U_p, phi = x, dir 0
+  classical t*beta=0.000: |a|^2 6.1049  value -0.37676 beta  (via identity -0.37676)
+  classical t*beta=1.000: |a|^2 6.1346  value -0.37813 beta  (via identity -0.37691)
+  classical t*beta=1.500: |a|^2 6.1028  value -0.37561 beta  (via identity -0.37382)
+  classical t*beta=2.000: |a|^2 6.0455  value -0.37366 beta  (via identity -0.37132)
+  classical t*beta=2.500: |a|^2 5.9697  value -0.37224 beta  (via identity -0.36938)
+ paths 40; |clover charge| after 15 cooling sweeps at the end: mean 0.809, smallest 0.733
+  t*beta   G/G(cl)    -G'/2G            pair term         F/G = bound on k      [/beta]
+  1.500  1.28299     +0.708(0.126)     -1.755(0.073)     -1.047(0.150)   -0.1745
+  2.000  1.19360     +0.200(0.126)     -1.960(0.045)     -1.761(0.144)   -0.2934
+./coni 8 1 1 0 6 0.01 100 50 3 40 1 inst0-8-1-3.bin 0 0  480.53s user 0.48s system 99% cpu 8:01.40 total

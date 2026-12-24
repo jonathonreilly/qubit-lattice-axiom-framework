@@ -1,0 +1,5 @@
+L=16 beta=2.6 sweeps=45000 meas every 25, cool 20, <plaq>=0.67003
+  Q     mean +0.04389 var 1.07307e+00  tau_int 112.8 (25.8) sweeps, window 23, n/(2tau) 200
+  Q^2   mean +1.07500 var 3.40604e+00  tau_int 75.0 (13.9) sweeps, window 15, n/(2tau) 300
+  E_s   mean +0.00188 var 7.29475e-09  tau_int 84.5 (16.7) sweeps, window 17, n/(2tau) 266
+bash topo2.sh  1329.37s user 2.99s system 99% cpu 22:18.35 total

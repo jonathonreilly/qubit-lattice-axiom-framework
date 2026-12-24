@@ -1,0 +1,36 @@
+Q(constant)=0.00000  m=6 b=3 f=0.03472 f(m+2b)^2=5.00  S(constant field)=14.58184955
+ start  0: hot action 145035.18  final 30.89490850  final-S(f) +1.631e+01  sweeps 739  Qclover +0.9211  peak 0.0024 at 7 7 7 7 (centre 7.0)
+ start  1: hot action 145028.19  final 14.58184955  final-S(f) -9.834e-12  sweeps 139  Qclover -0.0000  peak 0.0000 at 6 2 1 5 (centre 7.0)
+ start  2: hot action 145368.24  final 14.58184955  final-S(f) -9.774e-12  sweeps 139  Qclover +0.0000  peak 0.0000 at 6 4 1 5 (centre 7.0)
+ start  3: hot action 145314.96  final 30.89490850  final-S(f) +1.631e+01  sweeps 699  Qclover +0.9211  peak 0.0024 at 7 7 7 7 (centre 7.0)
+ start  4: hot action 145083.40  final 14.58184955  final-S(f) -9.786e-12  sweeps 139  Qclover +0.0000  peak -0.0000 at 5 3 1 4 (centre 7.0)
+ start  5: hot action 145330.77  final 14.58184955  final-S(f) -9.749e-12  sweeps 139  Qclover +0.0000  peak 0.0000 at 8 2 1 5 (centre 7.0)
+Q(constant)=0.00000  m=6 b=3 f=0.00000 f(m+2b)^2=0.00  S(constant field)=0.00000000
+ start  0: hot action 145040.20  final -0.00000000  final-S(f) -2.643e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 6 (centre 7.0)
+ start  1: hot action 145178.97  final -0.00000000  final-S(f) -2.655e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 7 (centre 7.0)
+ start  2: hot action 145311.22  final -0.00000000  final-S(f) -2.653e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 6 1 2 10 (centre 7.0)
+ start  3: hot action 145189.28  final -0.00000000  final-S(f) -2.627e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 5 (centre 7.0)
+ start  4: hot action 145191.89  final -0.00000000  final-S(f) -2.663e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 4 1 2 10 (centre 7.0)
+ start  5: hot action 145146.92  final -0.00000000  final-S(f) -2.648e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 7 1 2 10 (centre 7.0)
+Q(constant)=0.00000  m=6 b=3 f=0.02000 f(m+2b)^2=2.88  S(constant field)=4.83823872
+ start  0: hot action 145037.59  final 4.83823872  final-S(f) -2.124e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 4 6 1 8 (centre 7.0)
+ start  1: hot action 145354.37  final 4.83823872  final-S(f) -2.095e-11  sweeps 139  Qclover -0.0000  peak 0.0000 at 5 7 1 4 (centre 7.0)
+ start  2: hot action 145384.05  final 4.83823872  final-S(f) -2.094e-11  sweeps 139  Qclover -0.0000  peak -0.0000 at 5 7 1 7 (centre 7.0)
+ start  3: hot action 145331.39  final 4.83823872  final-S(f) -2.103e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 7 2 1 9 (centre 7.0)
+ start  4: hot action 145097.58  final 4.83823872  final-S(f) -2.115e-11  sweeps 139  Qclover +0.0000  peak -0.0000 at 5 4 1 6 (centre 7.0)
+ start  5: hot action 144964.15  final 4.83823872  final-S(f) -2.097e-11  sweeps 139  Qclover -0.0000  peak 0.0000 at 5 7 1 5 (centre 7.0)
+Q(constant)=0.00000  m=8 b=2 f=0.03472 f(m+2b)^2=5.00  S(constant field)=14.58184955
+ start  0: hot action 145033.85  final 30.89490850  final-S(f) +1.631e+01  sweeps 699  Qclover -0.9211  peak -0.0024 at 7 7 7 7 (centre 7.0)
+ start  1: hot action 144756.73  final 30.89490850  final-S(f) +1.631e+01  sweeps 679  Qclover -0.9211  peak -0.0024 at 7 7 7 7 (centre 7.0)
+ start  2: hot action 145252.65  final 30.89490850  final-S(f) +1.631e+01  sweeps 699  Qclover -0.9211  peak -0.0024 at 7 7 7 7 (centre 7.0)
+ start  3: hot action 144942.30  final 14.58184955  final-S(f) -9.601e-12  sweeps 139  Qclover -0.0000  peak 0.0000 at 5 4 1 9 (centre 7.0)
+ start  4: hot action 145101.26  final 14.58184955  final-S(f) -9.576e-12  sweeps 139  Qclover -0.0000  peak -0.0000 at 8 2 1 5 (centre 7.0)
+ start  5: hot action 145065.34  final 30.89490850  final-S(f) +1.631e+01  sweeps 719  Qclover -0.9211  peak -0.0024 at 7 7 7 7 (centre 7.0)
+Q(constant)=0.00000  m=8 b=2 f=0.00000 f(m+2b)^2=0.00  S(constant field)=0.00000000
+ start  0: hot action 145040.20  final -0.00000000  final-S(f) -2.643e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 6 (centre 7.0)
+ start  1: hot action 145178.97  final -0.00000000  final-S(f) -2.655e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 7 (centre 7.0)
+ start  2: hot action 145311.22  final -0.00000000  final-S(f) -2.653e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 6 1 2 10 (centre 7.0)
+ start  3: hot action 145189.28  final -0.00000000  final-S(f) -2.627e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 3 1 2 5 (centre 7.0)
+ start  4: hot action 145191.89  final -0.00000000  final-S(f) -2.663e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 4 1 2 10 (centre 7.0)
+ start  5: hot action 145146.92  final -0.00000000  final-S(f) -2.648e-11  sweeps 139  Qclover +0.0000  peak 0.0000 at 7 1 2 10 (centre 7.0)
+bash coolq.sh  98.52s user 0.16s system 99% cpu 1:39.06 total

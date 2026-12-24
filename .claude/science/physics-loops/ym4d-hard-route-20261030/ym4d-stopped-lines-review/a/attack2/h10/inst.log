@@ -1,0 +1,21 @@
+instanton pin m=8 b=2 rho=1.50: S_D continuum links 17.89856, relaxed 0.06454 (2 pi^2 = 19.739), sweeps 174, max plaquette action 0.0000
+plain Hessian on D: m=8 b=2 f=0.00000 f*(m+2b)^2=0.000 q=1 lowest 0.224208  S(f)=0.064544
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.008901  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.008897, |BY| = 1.08e-13
+instanton pin m=8 b=2 rho=2.00: S_D continuum links 18.53018, relaxed 0.19053 (2 pi^2 = 19.739), sweeps 174, max plaquette action 0.0000
+plain Hessian on D: m=8 b=2 f=0.00000 f*(m+2b)^2=0.000 q=1 lowest 0.218126  S(f)=0.190534
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.015613  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.015601, |BY| = 1.78e-13
+instanton pin m=8 b=2 rho=3.00: S_D continuum links 18.42484, relaxed 0.80222 (2 pi^2 = 19.739), sweeps 224, max plaquette action 0.0000
+plain Hessian on D: m=8 b=2 f=0.00000 f*(m+2b)^2=0.000 q=1 lowest 0.202208  S(f)=0.802216
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.033858  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.033802, |BY| = 6.44e-13
+instanton pin m=8 b=2 rho=4.00: S_D continuum links 17.36968, relaxed 17.35874 (2 pi^2 = 19.739), sweeps 174, max plaquette action 0.0086
+plain Hessian on D: m=8 b=2 f=0.00000 f*(m+2b)^2=0.000 q=1 lowest 0.027100  S(f)=17.358735
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.378229  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.370739, |BY| = 8.82e-12
+instanton pin m=8 b=2 rho=6.00: S_D continuum links 13.79413, relaxed 13.79339 (2 pi^2 = 19.739), sweeps 124, max plaquette action 0.0015
+plain Hessian on D: m=8 b=2 f=0.00000 f*(m+2b)^2=0.000 q=1 lowest 0.067221  S(f)=13.793388
+Mtilde on C: m=8 b=2 f=0.00000 q=1 h=0 type=0 plane=12 fold=-999  lowest -0.258119  (-4f = -0.000000) sum w^2 1.000000
+  with (11): 2401 inner vertices, lowest -0.254594, |BY| = 5.59e-12
+bash inst.sh  161.36s user 0.48s system 99% cpu 2:42.73 total

@@ -1,6 +1,15 @@
-> Row 2637, snapshot of 2026-12-24T15:40Z of a run that is still going. Author: Claude Opus 5.6 at max effort. NOT CHECKED by another model.
+> Row 2637, snapshot of 2026-12-24T17:55Z of a run that is still going. Author: Claude Opus 5.6 at max effort. NOT CHECKED by another model.
 
 # blackbody: how many light levels does a gapless local relativistic theory in 4 dimensions have at least?
+
+> **Repairs and improvements after the referee report (work/referee/BB_report.md: no false step in sections 3 and 4), added by the main worker, 24 Dec 2026.**
+> P1. Section 8, application: Theorem 3 compares boxes at ONE bare coupling, but the text tunes the coupling separately for every period. Item (vi) of the list: the test must be made at the couplings beta_a(L') of the boxes L' that define the phases, or at beta_a(infinity) with a comparison (attack.md, proof of Theorem C, uses Theorem R for this).
+> P2. B4 may be required for any density matrix rho_L that commutes with translations and satisfies H_L rho_L = 0 (or for the Gibbs state); B1 needs the trace only for t >= u.
+> P3. Phases of weight zero: in the text every nonempty open set of phases has positive weight and the correlations are continuous in the phase, so {a : spec(H_a) meets (0,e)} is open; if almost every phase has a gap >= m, every phase has.
+> P4. u_0 = u_0(eps,p,C_F), c = c(eps,p,v).  P5. Finite speed is needed for times of the size of u^{1+eps/3}, not only of order u.
+> P7. "No completeness is needed" (section 7, item (i)) is right for ground states only. If the box states are Gibbs states e^{-LH_L}/Tr e^{-LH_L}, the space H_L must be spanned by the limits of ALL lattice eigenvectors (done in box-axioms.md, Lemma 5).
+> S1. Theorem 5(c) holds for every mu in [u^{-eps/8},1] with the constant c mu^8, u_0 independent of mu.
+
 
 Author: worker (Claude, Opus 5.6), 2026-12-24. Written as the work goes on; labels as in SETUP.md.
 R = record/ym4d-fresh-attack-astra63/build.md ; NOV = canli/nov15-text/cym.txt (November text). Numerical check: work/notes/blackbody/check_boxes.py.

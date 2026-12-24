@@ -1,11 +1,13 @@
-# A weaker target, if an outside proof holds (24 December 2026)
+# The weaker target (24 December 2026, updated 05:50 UTC)
 
-A. Canli (github.com/arhancanli/yang-mills-mass-gap, two-cutoffs/TWO_CUTOFFS.md, 22 December 2026) claims a comparison of one physical box at two lattice spacings a > a' in the November 2026 construction: the numbers 16 log Z(M) - log Z(2M) differ by at most C M^4 a^D for every D < 2, for sides M between C log(1/a) and about a^(-D/4).
+A. Canli (github.com/arhancanli/yang-mills-mass-gap, two-cutoffs/TWO_CUTOFFS.md, 22 December 2026) compares one physical box at two lattice spacings in the November 2026 construction of OpenAI. Consequence: a bound on the lattice correlation length may overshoot the true exp(2.692 beta) by any power below 3/2, and the continuum limit still has a gap.
 
-Consequence (its Corollary B): it is enough that on the ordinary lattice, for the Wilson action at all large beta,
+What is now enough, for SU(2) and the Wilson action. Let Z(n1,n2,n3,n4) be the partition function of the periodic box and
 
-    16 log Z(n) - log Z(2n) <= C (1+beta)^p n^p exp(-n/X(beta))   with   limsup log X(beta) / beta < (3/2) * 2.692 = 4.038   (SU(2)).
+    p(r; beta) = 2 log Z(r,2r,2r,2r) - log Z(2r,2r,2r,2r).
 
-The true correlation length grows like exp(2.692 beta). So a bound on it may overshoot by any power below 3/2, and the continuum limit still has a gap. The box need not have a fixed physical size.
+There is a fixed sigma < 9 pi^2/22 = 4.0376 such that for arbitrarily large beta_0, every beta in the window [beta_0, beta_0 + log beta_0] has some even r with 4 <= r <= exp(sigma beta) and p(r; beta) <= 2^(-12). The size r may depend on beta in any way.
 
-Status: two readers of our side (same model family as you) found no breaking error, given the November text. Another provider's check is running. Treat it as probably right and not as proved. The test with weakly coupled U(1) stays as it was: no such bound can hold there.
+Status: a model of another provider checked it line by line (library/carbon-check-twocutoffs.md). Result: it holds after small repairs that are written out there, for trajectories of the construction with a suitable schedule, given the theorems and one-step estimates of the November text. One input is used from the prose of that text and not from a displayed formula (the step depends Lipschitz-continuously on its linear kernels). The displayed condition above is that checker's own sharpening and has had no second reader; it uses the same argument. Nothing here proves the inequality itself. The test with weakly coupled U(1) stays as it was: the condition fails there.
+
+Two older ideas are relevant again because their loss is now allowed: a decimation step with scale factor 3 (length about exp(3.708 beta), library/opus56-attempt.md) and a comparison with two-dimensional O(4) sheets (length about exp(3.142 beta), library/opus56-exercise-2537.md). Their key inequalities are unproved.

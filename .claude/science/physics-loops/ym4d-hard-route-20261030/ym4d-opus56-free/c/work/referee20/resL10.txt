@@ -1,0 +1,16 @@
+L 10 b 0.97000 half nt 4000 nm 1000 nor 3 seed 901  e 0.339630 +- 0.000388  sd(e) 0.004822  C=4L^4var 0.9301  sec 6.0
+L 10 b 0.97500 half nt 4000 nm 1000 nor 3 seed 901  e 0.344476 +- 0.000500  sd(e) 0.005067  C=4L^4var 1.0272  sec 5.9
+L 10 b 0.98000 half nt 4000 nm 1000 nor 3 seed 901  e 0.350086 +- 0.000426  sd(e) 0.005040  C=4L^4var 1.0163  sec 5.9
+L 10 b 0.98500 half nt 4000 nm 1000 nor 3 seed 901  e 0.509738 +- 0.000432  sd(e) 0.005165  C=4L^4var 1.0670  sec 5.9
+L 10 b 0.99000 half nt 4000 nm 1000 nor 3 seed 901  e 0.514758 +- 0.000358  sd(e) 0.004943  C=4L^4var 0.9772  sec 6.5
+L 10 b 0.97000 half nt 4000 nm 1000 nor 3 seed 902  e 0.339211 +- 0.000433  sd(e) 0.004706  C=4L^4var 0.8859  sec 6.5
+L 10 b 0.97500 half nt 4000 nm 1000 nor 3 seed 902  e 0.344060 +- 0.000457  sd(e) 0.005188  C=4L^4var 1.0765  sec 6.9
+L 10 b 0.98000 half nt 4000 nm 1000 nor 3 seed 902  e 0.350037 +- 0.000449  sd(e) 0.005091  C=4L^4var 1.0367  sec 6.8
+L 10 b 0.98500 half nt 4000 nm 1000 nor 3 seed 902  e 0.508826 +- 0.000350  sd(e) 0.005194  C=4L^4var 1.0792  sec 6.7
+L 10 b 0.99000 half nt 4000 nm 1000 nor 3 seed 902  e 0.514850 +- 0.000462  sd(e) 0.005013  C=4L^4var 1.0053  sec 6.1
+L 10 b 0.97000 half nt 4000 nm 1000 nor 3 seed 903  e 0.339169 +- 0.000376  sd(e) 0.004844  C=4L^4var 0.9384  sec 6.0
+L 10 b 0.97500 half nt 4000 nm 1000 nor 3 seed 903  e 0.343673 +- 0.000331  sd(e) 0.005230  C=4L^4var 1.0941  sec 6.0
+L 10 b 0.98000 half nt 4000 nm 1000 nor 3 seed 903  e 0.503048 +- 0.000403  sd(e) 0.005794  C=4L^4var 1.3428  sec 6.5
+L 10 b 0.98500 half nt 4000 nm 1000 nor 3 seed 903  e 0.509230 +- 0.000422  sd(e) 0.005255  C=4L^4var 1.1047  sec 6.1
+L 10 b 0.99000 half nt 4000 nm 1000 nor 3 seed 903  e 0.514579 +- 0.000330  sd(e) 0.005215  C=4L^4var 1.0878  sec 6.2
+doneR8

@@ -1,0 +1,6 @@
+move then tile (record's order) b 2 beta 12.0 drops [-0.3626, 0.2144, 0.2495, 0.2518]
+move then tile (record's order) b 2 beta 16.0 drops [-0.3663, 0.2134, 0.2489, 0.2511]
+move then tile (record's order) b 2 beta 20.0 drops [-0.3683, 0.2129, 0.2486, 0.2508]
+tile then move b 2 beta 12.0 drops [0.9017, 1.0238, 1.0364, 1.0432]
+tile then move b 2 beta 16.0 drops [0.885, 1.0128, 1.0231, 1.026]
+tile then move b 2 beta 20.0 drops [0.8758, 1.0073, 1.0169, 1.0187]

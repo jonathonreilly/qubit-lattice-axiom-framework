@@ -1,0 +1,17 @@
+--- L=2 torus (double bonds): fast heat bath vs independent Haar reweighting vs slow Metropolis
+L 2 b 0.15000 hot nt 2000 nm 2000000 nor 1 seed 11  e 0.154256 +- 0.000080  sd(e) 0.130373  C=4L^4var 1.0878  sec 3.8  b_conf 0.149855
+slow t2 x t2 b 0.15 haar n 2000000 : e = 0.154220 +- 0.000383  (64 factors, 16 sites)
+acc 0.783 slow t2 x t2 b 0.15 metro n 60000 : e = 0.154159 +- 0.000735  (64 factors, 16 sites)
+L 2 b 0.25000 hot nt 2000 nm 2000000 nor 1 seed 11  e 0.268941 +- 0.000091  sd(e) 0.137269  C=4L^4var 1.2059  sec 3.6  b_conf 0.249918
+slow t2 x t2 b 0.25 haar n 2000000 : e = 0.268459 +- 0.002930  (64 factors, 16 sites)
+acc 0.640 slow t2 x t2 b 0.25 metro n 60000 : e = 0.269170 +- 0.001024  (64 factors, 16 sites)
+--- L=4: fast heat bath+OR vs slow Metropolis (hot, cold)
+L 4 b 0.70000 hot nt 5000 nm 200000 nor 2 seed 14  e 0.249564 +- 0.000198  sd(e) 0.035476  C=4L^4var 1.2888  sec 6.2  b_conf 0.699718
+acc 0.466 slow t4 x t4 b 0.7 metro n 6000 : e = 0.250299 +- 0.002116  (1024 factors, 256 sites)
+acc 0.612 slow t4 x t4 b 0.7 metro n 6000 : e = 0.243174 +- 0.002195  (1024 factors, 256 sites)
+L 4 b 1.00000 hot nt 5000 nm 200000 nor 2 seed 14  e 0.617857 +- 0.000075  sd(e) 0.021763  C=4L^4var 0.4850  sec 5.4  b_conf 0.999874
+acc 0.203 slow t4 x t4 b 1 metro n 6000 : e = 0.617946 +- 0.001235  (1024 factors, 256 sites)
+acc 0.355 slow t4 x t4 b 1 metro n 6000 : e = 0.617132 +- 0.001257  (1024 factors, 256 sites)
+L 4 b 1.40000 hot nt 5000 nm 200000 nor 2 seed 14  e 0.743018 +- 0.000049  sd(e) 0.014191  C=4L^4var 0.2062  sec 5.5  b_conf 1.399829
+acc 0.126 slow t4 x t4 b 1.4 metro n 6000 : e = 0.742074 +- 0.001032  (1024 factors, 256 sites)
+acc 0.252 slow t4 x t4 b 1.4 metro n 6000 : e = 0.743112 +- 0.000689  (1024 factors, 256 sites)

@@ -1,0 +1,9 @@
+d=3 nmax=20 nodes 2671769
+n_6 = 2
+n_10 = 10
+n_12 = 24
+n_14 = 70
+n_16 = 272
+n_18 = 798
+n_20 = 2840
+./zcount 3 20  0.06s user 0.00s system 93% cpu 0.070 total

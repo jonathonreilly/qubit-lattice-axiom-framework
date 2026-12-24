@@ -1,0 +1,6 @@
+RP2        ng=13 R(Q,Qb)=-0.1775811878  sumRS-sumD4=-0.1775809376  identity defect=2.50e-07  A3a defect=-1.0e-10  6s
+RP2        ng=17 R(Q,Qb)=-0.1775811878  sumRS-sumD4=-0.1775811878  identity defect=2.25e-12  A3a defect=5.5e-13  26s
+RP2 anti   ng=13 R(Q,Qb)=0.0013222374  sumRS-sumD4=0.0013219668  identity defect=2.71e-07  A3a defect=-3.0e-11  32s
+RP2 anti   ng=17 R(Q,Qb)=0.0013222374  sumRS-sumD4=0.0013222374  identity defect=7.69e-12  A3a defect=3.0e-13  50s
+mixed2     ng=13 R(Q,Qb)=-0.0240881635  sumRS-sumD4=-0.0240879351  identity defect=2.28e-07  A3a defect=2.5e-09  56s
+mixed2     ng=17 R(Q,Qb)=-0.0240881635  sumRS-sumD4=-0.0240881635  identity defect=4.09e-12  A3a defect=5.0e-13  75s

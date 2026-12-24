@@ -1,0 +1,4 @@
+full L 16 bL 128.00 bM 1.06000 bT 128.00 cold nt 1000 nm 2500 nor 3 seed 93  eM 0.432379 +- 0.000690 sd 0.003464 C 3.146 eL 0.988340 eT 0.988341 sec 78.5
+full L 16 bL 128.00 bM 1.07000 bT 128.00 cold nt 1000 nm 2500 nor 3 seed 93  eM 0.476051 +- 0.002868 sd 0.012626 C 41.789 eL 0.988354 eT 0.988353 sec 75.3
+full L 16 bL 128.00 bM 1.08000 bT 128.00 cold nt 1000 nm 2500 nor 3 seed 93  eM 0.525128 +- 0.000515 sd 0.002809 C 2.069 eL 0.988372 eT 0.988373 sec 83.0
+doneR13

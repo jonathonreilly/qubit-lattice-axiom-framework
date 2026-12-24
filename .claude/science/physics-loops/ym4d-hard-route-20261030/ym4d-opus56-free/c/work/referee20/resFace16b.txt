@@ -1,0 +1,5 @@
+face Lx 16 Ly 16 bM 1.10500 bT 16.000 hot nt 1000 nm 11000 nor 3 seed 83  eM 0.485993 +- 0.004534 sd 0.020171 C 106.656 eT 0.910407 sec 135.8
+face Lx 16 Ly 16 bM 1.10500 bT 16.000 cold nt 1000 nm 11000 nor 3 seed 83  eM 0.502152 +- 0.000308 sd 0.002904 C 2.211 eT 0.910663 sec 130.6
+face Lx 16 Ly 16 bM 1.11000 bT 16.000 hot nt 1000 nm 11000 nor 3 seed 83  eM 0.511093 +- 0.000144 sd 0.002334 C 1.428 eT 0.910818 sec 105.9
+face Lx 16 Ly 16 bM 1.11000 bT 16.000 cold nt 1000 nm 11000 nor 3 seed 83  eM 0.511010 +- 0.000194 sd 0.002480 C 1.612 eT 0.910822 sec 102.9
+doneR10

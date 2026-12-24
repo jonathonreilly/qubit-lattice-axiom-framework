@@ -1,0 +1,7 @@
+full L 16 bL 512.00 bM 1.07000 bT 32.00 cold nt 500 nm 3500 nor 3 seed 101  eM 0.420305 +- 0.000320 sd 0.002479 C 1.611 eL 0.997077 eT 0.953936 sec 108.9
+full L 16 bL 512.00 bM 1.08000 bT 32.00 cold nt 500 nm 3500 nor 3 seed 101  eM 0.439226 +- 0.000428 sd 0.002774 C 2.018 eL 0.997077 eT 0.954002 sec 130.8
+full L 16 bL 512.00 bM 1.09000 bT 32.00 cold nt 500 nm 3500 nor 3 seed 101  eM 0.466687 +- 0.001549 sd 0.007281 C 13.898 eL 0.997078 eT 0.954108 sec 135.8
+doneT
+full L 16 bL 512.00 bM 1.10000 bT 32.00 cold nt 500 nm 3500 nor 3 seed 101  eM 0.515967 +- 0.001050 sd 0.004958 C 6.445 eL 0.997079 eT 0.954341 sec 136.2
+full L 16 bL 512.00 bM 1.11000 bT 32.00 cold nt 500 nm 3500 nor 3 seed 101  eM 0.533117 +- 0.000324 sd 0.002246 C 1.322 eL 0.997079 eT 0.954431 sec 125.3
+doneU

@@ -1,0 +1,5 @@
+M=2: log xi / beta_M (one loop) = 10.632  (max eigenvalue left 0.000 of initial)  0s
+M=3: log xi / beta_M (one loop) = 11.056  (max eigenvalue left 0.000 of initial)  0s
+M=4: log xi / beta_M (one loop) = 11.120  (max eigenvalue left 0.000 of initial)  0s
+M=6: log xi / beta_M (one loop) = 11.119  (max eigenvalue left 0.000 of initial)  0s
+M=8: log xi / beta_M (one loop) = 11.105  (max eigenvalue left 0.000 of initial)  0s

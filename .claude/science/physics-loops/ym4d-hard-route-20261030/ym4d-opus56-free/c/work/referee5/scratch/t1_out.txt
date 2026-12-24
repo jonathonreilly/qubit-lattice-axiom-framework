@@ -1,0 +1,12 @@
+O(3) ferro      R(Q,Qb)=-0.01524576+0.0e+00i  sumR(S)=-0.28648968  sumD4W=-0.27124392-4.1e-18i  identity defect=1.73e-14  A3a defect=-7.3e-15  max A3a ratio=0.080
+                (A.2): lhs=-0.01525 rhs=8427.551 ratio=-0.0000 ;  D4 lower bound: -0.2712 >= -8141.333 ; positive square <|..|^2>=9.7339 ; b<=1.00  time 2s
+O(3) antiferro  R(Q,Qb)=-0.10973504+0.0e+00i  sumR(S)=-0.07520322  sumD4W=0.03453182+3.4e-18i  identity defect=1.96e-15  A3a defect=5.7e-15  max A3a ratio=0.183
+                (A.2): lhs=-0.10974 rhs=2037.162 ratio=-0.0001 ;  D4 lower bound: 0.0345 >= -1997.162 ; positive square <|..|^2>=4.2789 ; b<=1.20  time 5s
+RP2             R(Q,Qb)=-0.17758118+0.0e+00i  sumR(S)=-0.03310471  sumD4W=0.14529312-9.0e-16i  identity defect=8.17e-04  A3a defect=1.3e-06  max A3a ratio=0.024
+                (A.2): lhs=-0.17758 rhs=2882555.818 ratio=-0.0000 ;  D4 lower bound: 0.1453 >= -2879411.763 ; positive square <|..|^2>=285.5667 ; b<=20.80  time 7s
+RP2 anti        R(Q,Qb)=0.00132224+0.0e+00i  sumR(S)=0.10776691  sumD4W=0.10574944+1.5e-17i  identity defect=6.95e-04  A3a defect=4.1e-07  max A3a ratio=0.017
+                (A.2): lhs=0.00132 rhs=4312007.074 ratio=0.0000 ;  D4 lower bound: 0.1057 >= -4303033.418 ; positive square <|..|^2>=323.3994 ; b<=20.80  time 9s
+mixed           R(Q,Qb)=-0.00644831+0.0e+00i  sumR(S)=-0.12959331  sumD4W=-0.12314583-9.1e-18i  identity defect=8.24e-07  A3a defect=9.9e-09  max A3a ratio=0.006
+                (A.2): lhs=-0.00645 rhs=7829487.482 ratio=-0.0000 ;  D4 lower bound: -0.1231 >= -7822834.707 ; positive square <|..|^2>=24.8230 ; b<=47.50  time 11s
+mixed2          R(Q,Qb)=-0.02408816+0.0e+00i  sumR(S)=-0.26861534  sumD4W=-0.24476437-5.0e-16i  identity defect=2.37e-04  A3a defect=-1.8e-06  max A3a ratio=0.009
+                (A.2): lhs=-0.02409 rhs=15552724.219 ratio=-0.0000 ;  D4 lower bound: -0.2448 >= -15544245.455 ; positive square <|..|^2>=72.3475 ; b<=61.90  time 13s

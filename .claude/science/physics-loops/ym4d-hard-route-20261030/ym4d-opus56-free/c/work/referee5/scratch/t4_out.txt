@@ -1,0 +1,5 @@
+m=3 amp=0.8: disconnected S: 49 of 256, max |term|/total mass = 2.4e-21 ; reconstruction defect 4.8e-16 ; |sum|=9.779e+02 <= bound 5.641e+04 ; P(connected|omega)=1.000  0s
+m=3 amp=1.5: disconnected S: 49 of 256, max |term|/total mass = 4.7e-28 ; reconstruction defect 6.4e-16 ; |sum|=1.029e+33 <= bound 1.744e+34 ; P(connected|omega)=1.000  1s
+m=3 amp=0.8: disconnected S: 49 of 256, max |term|/total mass = 3.9e-18 ; reconstruction defect 1.0e-16 ; |sum|=4.696e+11 <= bound 1.250e+14 ; P(connected|omega)=0.873  1s
+m=3 amp=0.3: disconnected S: 49 of 256, max |term|/total mass = 1.8e-17 ; reconstruction defect 2.0e-16 ; |sum|=2.099e+12 <= bound 1.949e+15 ; P(connected|omega)=0.739  2s
+m=4 amp=0.3: disconnected S: 49 of 256, max |term|/total mass = 6.2e-18 ; reconstruction defect 9.2e-16 ; |sum|=3.626e+08 <= bound 1.127e+10 ; P(connected|omega)=0.910  6s

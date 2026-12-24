@@ -1,0 +1,50 @@
+#include "z2.h"
+#include "z2odd.h"
+static unsigned long long rs=88172645463325252ULL; static double rnd(){ rs^=rs<<13; rs^=rs>>7; rs^=rs<<17; return (rs>>11)*(1.0/9007199254740992.0);} 
+static double worst[40]; static long cnt[40]; static char wst[40][200]; static const char*nm_[40];
+static void rec(int c,const char*nm,double v,double b,const char*info){ nm_[c]=nm; cnt[c]++; double r=v/b; if(r>worst[c]||cnt[c]==1){worst[c]=r;snprintf(wst[c],200,"%s",info);} }
+// o for plane (0,1) through slices orthogonal to 2 (absolute precision ~1e-14), plus loop expectations
+typedef struct{int A,B,mm; double E[MMAX+1],Od[MMAX+1];} Osl; static Osl oc[60]; static int noc=0;
+static Osl* oslice(int A,int B,int mneed){ for(int i=0;i<noc;i++)if(oc[i].A==A&&oc[i].B==B&&oc[i].mm>=mneed)return &oc[i]; Osl*o=&oc[noc++]; memset(o,0,sizeof*o); o->A=A;o->B=B;o->mm=mneed; double tab=tt[0][1],tbt=tt[1][2],tat=tt[0][2]; int np=A*B; size_t dim=(size_t)1<<(np-1); static double*D=NULL,*v,*w; static char*seen; if(!D){D=malloc(8*32768);v=malloc(8*32768);w=malloc(8*32768);seen=malloc(32768);} Sli*s0=slice(2,A,B,8); double c=exp(-s0->lnc); unsigned full=(1u<<np)-1;
+  for(int ha=0;ha<2;ha++)for(int hb=0;hb<2;hb++){ mkD(D,A,B,ha,hb,tbt,tat); for(size_t i=0;i<dim;i++)D[i]=sqrt(D[i]); memset(seen,0,dim); for(size_t i=0;i<dim;i++)if(!seen[i]){ int mult=0; for(int da=0;da<A;da++)for(int db=0;db<B;db++)for(int ra=0;ra<2;ra++)for(int rb=0;rb<2;rb++){unsigned x=canon(sym((unsigned)(i<<1),A,B,ha,hb,da,db,ra,rb),full)>>1; if(!seen[x]){seen[x]=1;mult++;}} for(int par=0;par<2;par++){ memset(v,0,8*dim); v[i]=1; double*acc=par?o->Od:o->E; for(int j=0;2*j<=mneed;j++){ double x=0; if(j>0){for(size_t q=0;q<dim;q++)x+=v[q]*v[q]; acc[2*j]+=mult*x;} if(2*j+1<=mneed){ for(size_t q=0;q<dim;q++)w[q]=v[q]*D[q]; if(par)applyBodd(w,np,1,tab);else applyB(w,np,1,tab); x=0; for(size_t q=0;q<dim;q++){w[q]*=D[q]*c;x+=w[q]*v[q];} acc[2*j+1]+=mult*x; double*t=v;v=w;w=t; } } } } }
+  return o; }
+static double ov(const int*N){ double x=o_plane(2,N); if(x>=0)return x; if(N[0]*N[1]>NPM)return -1; Osl*o=oslice(N[0],N[1],N[2]<=8?8:N[2]<=16?16:N[2]<=32?32:N[2]<=64?64:128); return 0.5*(o->E[N[2]]-o->Od[N[2]])/o->E[N[2]]; }
+// Wilson loops: W[T][R] for T<=N0 (T=N0: Polyakov pair at distance R), R<=N1/2, on (N0,N1,M)
+static void loops(int A,int B,int M,double W[17][17]){ double tab=tt[0][1],tbt=tt[1][2],tat=tt[0][2]; int np=A*B; size_t dim=(size_t)1<<(np-1); double*D=malloc(8*dim),*v=malloc(8*dim),*w=malloc(8*dim),*va=malloc(8*dim),*vb=malloc(8*dim); char*seen=malloc(dim); Sli*s0=slice(2,A,B,8); double c=exp(-s0->lnc); unsigned full=(1u<<np)-1; double num[17][17]={{0}},Z=0; int a=(M-1)/2+((M-1)&1),b=(M-1)/2; // a>=b, a+b=M-1
+  for(int ha=0;ha<2;ha++)for(int hb=0;hb<2;hb++){ mkD(D,A,B,ha,hb,tbt,tat); for(size_t i=0;i<dim;i++)D[i]=sqrt(D[i]); memset(seen,0,dim); for(size_t i=0;i<dim;i++)if(!seen[i]){ int mult=0; for(int da=0;da<A;da++)for(int db=0;db<B;db++)for(int ra=0;ra<2;ra++)for(int rb=0;rb<2;rb++){unsigned x=canon(sym((unsigned)(i<<1),A,B,ha,hb,da,db,ra,rb),full)>>1; if(!seen[x]){seen[x]=1;mult++;}} memset(v,0,8*dim); v[i]=1; for(int j=0;j<=a;j++){ if(j==b)memcpy(vb,v,8*dim); if(j==a)memcpy(va,v,8*dim); if(j<a){ for(size_t q=0;q<dim;q++)v[q]*=D[q]; applyB(v,np,1,tab); for(size_t q=0;q<dim;q++)v[q]*=D[q]*c; } }
+      for(size_t q=0;q<dim;q++){va[q]*=D[q]*c;vb[q]*=D[q];} applyB(va,np,1,tab); double x=0; for(size_t q=0;q<dim;q++)x+=va[q]*vb[q]; Z+=mult*x;
+      for(int T=1;T<=A;T++)for(int R=1;2*R<=B;R++){ double y=0; for(int da=0;da<A;da++)for(int db=0;db<B;db++){ if(T==A&&da)continue; unsigned m=0; for(int q=0;q<T;q++)for(int r=0;r<R;r++)m^=1u<<(((db+r)%B)*A+(da+q)%A); m=canon(m,full)>>1; double z=0; for(size_t q=0;q<dim;q++)z+=va[q]*vb[q^m]; y+=z; } num[T][R]+=mult*y/(T==A?B:A*B); } } }
+  for(int T=1;T<=A;T++)for(int R=1;2*R<=B;R++)W[T][R]=num[T][R]/Z; free(D);free(v);free(w);free(va);free(vb);free(seen); }
+static double eps(const int*n){ double e=0; for(int i=0;i<3;i++){int N[3]; for(int j=0;j<3;j++)N[j]=(j==i)?n[j]:2*n[j]; double d=d_i(i,N); if(d>e)e=d;} return e; }
+static void setc(double b,const double*r){ tt[0][1]=tt[1][0]=tanh(b*r[0]);tt[0][2]=tt[2][0]=tanh(b*r[1]);tt[1][2]=tt[2][1]=tanh(b*r[2]); reset_cache(); noc=0; }
+#define TOL 2e-13
+int main(int argc,char**argv){ int nn=atoi(argv[1]); int big=atoi(argv[2]); NPM=argc>4?atoi(argv[4]):12; int only=argc>5?atoi(argv[5]):-1; if(argc>3)rs^=(unsigned long long)atoi(argv[3])*1000003ULL;
+  int shapes[][3]={{1,1,1},{1,1,2},{2,1,1},{1,2,1},{2,2,1},{1,2,2},{2,1,2},{1,1,3},{1,3,1},{3,1,1},{2,2,2},{1,1,4},{1,4,1}}; int ns=13;
+  for(int it=0;it<nn;it++){ int*n=shapes[only>=0?only:it%ns]; double r[3]; for(int i=0;i<3;i++)r[i]=(it<ns)?1:0.3+0.7*rnd(); if(it>=ns&&rnd()<0.2)r[(int)(3*rnd())]*=0.05; double target=(it%3==2)?0.001:0.00999999;
+    int fits=1; for(int i=0;i<3;i++){int N[3];for(int j=0;j<3;j++)N[j]=j==i?n[j]:2*n[j]; if(!dposs(i,N))fits=0;} if(!fits)continue;
+    double x0=log(0.1),x1=log(0.15); setc(exp(x0),r); double f0=log(eps(n)/target); for(int k=0;k<40;k++){ setc(exp(x1),r); double f1=log(eps(n)/target); if(fabs(f1)<1e-7||f1==f0)break; double x2=x1-f1*(x1-x0)/(f1-f0); if(x2>x1+0.7)x2=x1+0.7; if(x2<x1-0.7)x2=x1-0.7; x0=x1;f0=f1;x1=x2; } x1-=1e-7; setc(exp(x1),r); double e=eps(n),q=50*e,lq=log(q); char info[200]; 
+    #define QP(p) exp(lq*pow(2,p))
+    #define HDR "it%d n=(%d,%d,%d) t=(%.3f,%.3f,%.3f) eps=%.3g "
+    #define HA it,n[0],n[1],n[2],tt[0][1],tt[0][2],tt[1][2],e
+    #define BX(k,m,p) int N[3]={n[0]<<(k),n[1]<<(m),n[2]<<(p)}
+    int lim=big?64:32;
+    for(int k=1;k<=4;k++)for(int m=1;m<=5;m++){
+      for(int i=1;i<3;i++)if(m>=k){ int a[3]={k,m+1,m+1}; a[i]=m; BX(a[0],a[1],a[2]); if(dposs(i,N)&&N[0]<=lim&&N[1]<=lim&&N[2]<=lim){ double d=d_i(i,N),b=0.004*QP(m); if(b>1e-10){snprintf(info,200,HDR "k=%d m=%d i=%d d=%.3g",HA,k,m,i,d); rec(0,"C3a m>=k",d-TOL,b,info);} } }
+      if(m>=k)for(int p=m-1;p<=6;p++){ BX(k,m,p); if(!dposs(2,N)||N[2]*2>2*lim||N[2]>lim)continue; double d=d_i(2,N),b=(p==m-1?0.02:p==m?0.001:3e-6)*QP(p); if(b<1e-10)continue; snprintf(info,200,HDR "k=%d m=%d p=%d d=%.3g",HA,k,m,p,d); rec(1,"C3b",d-TOL,b,info); }
+      if(m>=k-1&&m>=1)for(int p=m+1;p<=6;p++){ BX(k,m,p); if(!dposs(1,N)||N[2]>lim)continue; double d=d_i(1,N),b=(m>=k?0.0041:0.0201)*pow(4,p-m-1)*QP(m); if(b<1e-10)continue; snprintf(info,200,HDR "k=%d m=%d p=%d d=%.3g",HA,k,m,p,d); rec(2,"C3c",d-TOL,b,info); }
+      int mx=k>m?k:m; for(int p=mx;p<=k+m+1;p++){ BX(k,m,p); if(N[2]>lim||N[0]>lim||N[1]>lim)continue; if(!(N[0]*N[1]<=NPM||N[0]*N[2]<=NPM||N[1]*N[2]<=NPM))continue; double o=ov(N),b=0.01*exp(lq*pow(2,k+m-1)); if(o<0||(b<1e-11&&o_plane(2,N)<0))continue; snprintf(info,200,HDR "k=%d m=%d p=%d o=%.3g bound=%.3g",HA,k,m,p,o,b); rec(3,"C4 o<=.01Q",o,b,info); if(p<=k+m&&k+m>=3)rec(4,"Cd o<=1.2e-4Q",o,b*0.012,info); }
+      if(k==m&&k<=2){ BX(k,k,2*k+2); if(N[2]<=lim&&N[0]*N[1]<=NPM){ double o=ov(N),b=0.036*exp(lq*pow(2,2*k-1)); snprintf(info,200,HDR "k=%d o=%.3g",HA,k,o); rec(5,"Ce",o,b,info);} } }
+    // Theorem 6 (b) on N=2^k n
+    double sg=log(1/q)/(2*n[0]*n[1]); for(int k=1;k<=2;k++){ BX(k,k,k); if(N[0]*N[1]>NPM)continue; double o=ov(N); snprintf(info,200,HDR "k=%d",HA,k); rec(6,"6b twist",-log1p(-2*o),0.03*exp(-sg*N[0]*N[1]),info); double W[17][17]; loops(N[0],N[1],N[2],W); for(int T=1;2*T<=N[0];T++)for(int R=1;2*R<=N[1];R++){ snprintf(info,200,HDR "k=%d T=%d R=%d W=%.3g",HA,k,T,R,W[T][R]); rec(7,"6b loop finite",W[T][R],3*exp(-sg*T*R),info);} 
+        // C.5 with the true o and c_R on this torus
+        for(int R=1;2*R<=N[1];R++){ double cR=W[N[0]][R]; rec(8,"C5a",cR,2*pow(o,(double)R/N[1])*(1+1e-6),info); for(int T=1;T<N[0];T++){ if(cR>1e-8)rec(9,"C5b W<=c^(T/n0)",W[T][R],pow(cR,(double)T/N[0]),info); } } }
+    // infinite volume (long direction 2, sides 8x2 or 4x4) and (c)
+    { int cand[][2]={{4,4},{2,8},{8,2},{3,4},{4,3},{2,6},{6,2},{2,5},{5,2}}; for(int c=0;c<9;c++){ int A=cand[c][0],B=cand[c][1]; if(A*B>NPM||A<2*n[0]||B<2*n[1])continue; double W[17][17]; loops(A,B,32,W); for(int T=1;2*T<=A;T++)for(int R=1;2*R<=B;R++){ snprintf(info,200,HDR "torus(%d,%d,32) T=%d R=%d W=%.3g",HA,A,B,T,R,W[T][R]); rec(10,"6b loop ~infinite",W[T][R],exp(-sg*T*R),info);} for(int R=1;2*R<=B;R++){ snprintf(info,200,HDR "L=%d N1=%d R=%d c=%.3g",HA,A,B,R,W[A][R]); rec(11,"6c polyakov",W[A][R],2*exp(-sg*A*R),info);} } }
+    // C.7 (c): L arbitrary
+    for(int L=2*n[0];L<=8;L++){ int k=0; while((n[0]<<(k+1))<=L)k++; for(int m=k;m<=k+2;m++){ double X=exp(lq*pow(2,m-1)*L/n[0]); int N[3]={L,n[1]<<m,n[2]<<(k+m+2)}; if(N[0]*N[1]<=NPM&&N[2]<=lim){ double o=ov(N); if(0.037*X>1e-11){ snprintf(info,200,HDR "L=%d k=%d m=%d o=%.3g",HA,L,k,m,o); rec(12,"Cf",o,0.037*X,info);} }
+         for(int i=1;i<3;i++){ int b[3]={0,m+1,m+1}; b[i]=m; int NN[3]={L,n[1]<<b[1],n[2]<<b[2]}; if(dposs(i,NN)&&0.035*QP(m)>1e-10){ double d=d_i(i,NN); snprintf(info,200,HDR "L=%d k=%d m=%d i=%d d=%.3g",HA,L,k,m,i,d); rec(13,"x^L",d-TOL,0.035*QP(m),info);} }
+         for(int p=m+1;p<=m+3;p++){ int NN[3]={L,n[1]<<m,n[2]<<p}; if(NN[2]<=lim&&dposs(1,NN)&&QP(m)>1e-8){ double d=d_i(1,NN); snprintf(info,200,HDR "L=%d k=%d m=%d p=%d d=%.3g",HA,L,k,m,p,d); rec(14,"d1(L,m;p)",d-TOL,0.036*pow(4,p-m-1)*QP(m),info);} } } }
+    // (Cc) for odd / unequal sides
+    for(int tr=0;tr<40;tr++){ int N[3]={1+(int)(4*rnd()),1+(int)(4*rnd()),1+(int)(4*rnd())}; int i=(int)(3*rnd()),j=(i+1+(int)(2*rnd()))%3; int Np[3]={N[0],N[1],N[2]}; Np[j]=N[j]+(int)(20*rnd()); int E[3]={N[0],N[1],N[2]}; E[i]*=2; if(!dposs(i,Np)||!dposs(i,N)||Np[j]*2>MMAX)continue; int a,b; others(j,&a,&b); if(N[a]*N[b]>8||E[a]*E[b]>NPM)continue; Sli*s=slice(j,N[a],N[b],32),*s2=slice(j,E[a],E[b],32); double S=-1,Se=-1; for(int x=0;x<2;x++)for(int y=0;y<2;y++){S+=s->z[x][y][N[j]];Se+=s2->z[x][y][N[j]];} double rhs=(double)Np[j]/N[j]*(d_i(i,N)+Se)+2*S; snprintf(info,200,HDR "N=(%d,%d,%d) i=%d j=%d Nj'=%d",HA,N[0],N[1],N[2],i,j,Np[j]); if(rhs>1e-6)rec(15,"(Cc)",d_i(i,Np),rhs,info); }
+    fflush(stdout); }
+  for(int c=0;c<40;c++)if(cnt[c])printf("  %-18s cases %6ld worst %.6g  at %s%s\n",nm_[c],cnt[c],worst[c],wst[c],worst[c]>1+1e-9?" <<< EXCEEDS":""); return 0; }

@@ -1,0 +1,2 @@
+acc 0.467 slow t4 x t4 b 0.7 metro n 60000 : e = 0.248905 +- 0.000780  (1024 factors, 256 sites)
+acc 0.408 slow t4 x t4 b 0.7 metro n 60000 : e = 0.250707 +- 0.000605  (1024 factors, 256 sites)

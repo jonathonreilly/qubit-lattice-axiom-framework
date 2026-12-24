@@ -1,0 +1,5 @@
+O3 b=0.2     max ratio lhs/rhs found = 0.0001 (lhs=0.6264 rhs=4357.4314 |T|^2=5253.475 start=0) 45s
+O3 b=1       max ratio lhs/rhs found = 0.0005 (lhs=29.3701 rhs=56288.2037 |T|^2=5051.641 start=0) 89s
+O3 anti b=1  max ratio lhs/rhs found = 0.0005 (lhs=116.5881 rhs=226594.7654 |T|^2=20337.816 start=2) 134s
+RP2 c2=0.1   max ratio lhs/rhs found = 0.0000 (lhs=0.0141 rhs=66377.0727 |T|^2=2626.138 start=1) 180s
+RP2 c2=-0.1  max ratio lhs/rhs found = 0.0000 (lhs=0.0226 rhs=127516.1131 |T|^2=5044.081 start=2) 227s

@@ -16,7 +16,7 @@ THE QUESTION
 
 A tool is interesting here if it can do at least one of these: turn an approximate statement at one scale into an exact one; give a bound that holds at every coupling; use non-commuting symmetries to produce decay; make a large finite computation small; or compare a hard model with a solved one. Being about gauge theory does not matter. Most tools will fall quickly. What we want from the sweep is a short, honest list of the ones that survive, with the exact statement each would need, and then real work on the best two or three, taken as far as a proof, a counterexample, or a precise reason why it stops. A good combination of two tools counts. So does a new tool that you build because the sweep showed what is missing.
 
-An earlier session split the library into twelve batches (./drafts/sweep/batches) and finished five of them: 01, 02, 04, 05 and 06, 421 tools, no survivor. Its rubric and notes are in ./drafts/sweep. Go on with batches 03 and 07 to 12, then compare across all twelve. Its best lead, the interior bound in batch04.md, section 3, item C2, is being worked on elsewhere.
+An earlier session split the library into twelve batches (./drafts/sweep/batches) and finished five of them: 01, 02, 04, 05 and 06, 431 tools, no survivor. Its rubric and notes are in ./drafts/sweep. Go on with batches 03 and 07 to 12, then compare across all twelve. Its best lead, the interior bound in batch04.md, section 3, item C2, is being worked on elsewhere.
 
 WHAT WE HAVE
 

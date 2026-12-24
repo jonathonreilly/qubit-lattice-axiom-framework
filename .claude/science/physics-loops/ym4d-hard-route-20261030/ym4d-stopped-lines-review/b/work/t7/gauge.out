@@ -1,0 +1,16 @@
+n=6 b=2 patch=0 beta=2.50  column-sum response G=0.1435 +- 0.0019   <f>=0.001  G/beta=0.0574
+n=6 b=2 patch=2 beta=2.50  column-sum response G=-0.6470 +- 0.0154   <f>=0.006  G/beta=-0.2588
+n=6 b=2 patch=0 beta=4.00  column-sum response G=0.2742 +- 0.0027   <f>=0.004  G/beta=0.0685
+n=6 b=2 patch=2 beta=4.00  column-sum response G=-2.5122 +- 0.0333   <f>=0.033  G/beta=-0.6281
+n=6 b=2 patch=0 beta=6.00  column-sum response G=0.3545 +- 0.0031   <f>=0.048  G/beta=0.0591
+n=6 b=2 patch=2 beta=6.00  column-sum response G=-5.1392 +- 0.0465   <f>=-0.006  G/beta=-0.8565
+n=6 b=2 patch=0 beta=9.00  column-sum response G=0.4007 +- 0.0039   <f>=-0.005  G/beta=0.0445
+n=6 b=2 patch=2 beta=9.00  column-sum response G=-9.0212 +- 0.0792   <f>=-0.007  G/beta=-1.0024
+n=6 b=3 patch=0 beta=2.50  column-sum response G=0.1303 +- 0.0018   <f>=0.013  G/beta=0.0521
+n=6 b=3 patch=2 beta=2.50  column-sum response G=-0.6188 +- 0.0191   <f>=0.023  G/beta=-0.2475
+n=6 b=3 patch=0 beta=4.00  column-sum response G=0.2871 +- 0.0032   <f>=-0.030  G/beta=0.0718
+n=6 b=3 patch=2 beta=4.00  column-sum response G=-2.6513 +- 0.0452   <f>=-0.033  G/beta=-0.6628
+n=6 b=3 patch=0 beta=6.00  column-sum response G=0.3543 +- 0.0037   <f>=-0.027  G/beta=0.0590
+n=6 b=3 patch=2 beta=6.00  column-sum response G=-5.3605 +- 0.0616   <f>=0.003  G/beta=-0.8934
+n=6 b=3 patch=0 beta=9.00  column-sum response G=0.4051 +- 0.0047   <f>=-0.024  G/beta=0.0450
+n=6 b=3 patch=2 beta=9.00  column-sum response G=-9.4539 +- 0.0910   <f>=-0.021  G/beta=-1.0504

@@ -1,0 +1,15 @@
+# O(4), fixed b/xi = 2.04 (xi from xi.out)
+O(4) beta=1.600 b=6 X=24 pattern=0  G=0.09663 +- 0.00030   <s0>_mid/2=0.09666
+O(4) beta=1.600 b=6 X=24 pattern=4  G=0.15371 +- 0.00113   <s0>_mid/2=0.08299
+O(4) beta=1.600 b=6 X=24 pattern=-2  G=0.18977 +- 0.00090   <s0>_mid/2=0.05170
+O(4) beta=1.900 b=12 X=48 pattern=0  G=0.08472 +- 0.00053   <s0>_mid/2=0.08658
+O(4) beta=1.900 b=12 X=48 pattern=4  G=0.20200 +- 0.00356   <s0>_mid/2=0.08107
+O(4) beta=1.900 b=12 X=48 pattern=-2  G=0.28303 +- 0.00240   <s0>_mid/2=0.04665
+O(4) beta=2.200 b=29 X=116 pattern=0  G=0.06965 +- 0.00150   <s0>_mid/2=0.07080
+O(4) beta=2.200 b=29 X=116 pattern=4  G=0.23703 +- 0.00620   <s0>_mid/2=0.06916
+O(4) beta=2.200 b=29 X=116 pattern=-2  G=0.44691 +- 0.00914   <s0>_mid/2=0.03786
+O(4) beta=2.500 b=70 X=280 pattern=0  G=0.06217 +- 0.00281   <s0>_mid/2=0.06437
+O(4) beta=2.500 b=70 X=280 pattern=-2  G=0.86851 +- 0.03026   <s0>_mid/2=0.03820
+O(4) beta=2.500 b=70 X=280 pattern=4  G=0.30977 +- 0.01821   <s0>_mid/2=0.06412
+# more statistics, seed changed
+O(4) beta=1.900 b=12 X=48 pattern=0  G=0.08646 +- 0.00029   <s0>_mid/2=0.08617

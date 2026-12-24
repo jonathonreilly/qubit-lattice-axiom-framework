@@ -1,0 +1,549 @@
+R08:3 [] «means line 76 of the note under discussion. Other files are named. Quotes are verbatim.»
+     before: …to 2245 (committee G and first notes of committee H) Conventions. "L76
+     own note: []  other: []
+R08:3 [] «is the calibrated bare coupling of the Sussman-Alpoge (SA) release at cutoff K.»
+     before: … under discussion. Other files are named. Quotes are verbatim. "beta_K
+     own note: []  other: []
+R08:19 [cmteg-litcrossover-luna] «This is a bounded search, not an absence theorem.»
+     before: …lt line L104. **Stop:** N. The search was finished, not cut off. L63: 
+     own note: [('cmteg-litcrossover-luna.md', 63)]  other: [('gap-s1-check-astra.md', 5)]
+R08:19 [cmteg-litcrossover-luna] «This is a scoped negative finding, not a proof that no such paper exists.»
+     before: …ut off. L63: "This is a bounded search, not an absence theorem." L27: 
+     own note: [('cmteg-litcrossover-luna.md', 27)]  other: []
+R08:27 [cmteg-litcrossover-luna] «one-annulus twist-cost estimate `<= C/log N` through the so(n) commutator»
+     before: …ld.md` sections 41 to 48, 60) | | L21 | OpenAI O(n) paper, Prop. 3.1, 
+     own note: [('cmteg-litcrossover-luna.md', 21)]  other: []
+R08:27 [cmteg-litcrossover-luna] «no continuous twist on gauge-invariant data; fails»
+     before: …2230, but already closed before it: `gap-mech-k2-solve-fable.md` L67 (
+     own note: []  other: [('gap-mech-k2-solve-fable.md', 67)]
+R08:32 [cmteg-litcrossover-luna] «twist-wall defect small implies two-point decay»
+     before: …um | | L37 to L39 | Kanazawa Theorem 5: reflection-positive criterion 
+     own note: []  other: []
+R08:32 [cmteg-litcrossover-luna] «Does not directly apply.»
+     before: …in any dimension | reread in row 2267 (`cmtei-littools-luna.md` L19): 
+     own note: []  other: [('cmtei-littools-luna.md', 19)]
+R08:35 [cmteg-litcrossover-luna] «Polyakov ... effective action»
+     before: …ann et al.: Polyakov-loop effective actions | not followed (searched: 
+     own note: [('cmteg-litcrossover-luna.md', 55), ('cmteg-litcrossover-luna.md', 57), ('cmteg-litcrossover-luna.md', 59), ('cmteg-litcrossover-luna.md', 63)]  other: [('gap-approach-eval-neon.md', 290), ('FINISH.md', 855), ('FINISH.md', 2104)]
+R08:35 [cmteg-litcrossover-luna] «inverse Monte»
+     before: …ve actions | not followed (searched: "Polyakov ... effective action", 
+     own note: [('cmteg-litcrossover-luna.md', 57)]  other: []
+R08:39 [cmteg-litcrossover-luna] «No published or preprint result was found that proves a 3D or 4D *non-Abelian lattice gauge* analogue»
+     before: … a 3D or 4D non-Abelian gauge version of the all-pin stiffness bound: 
+     own note: [('cmteg-litcrossover-luna.md', 27)]  other: []
+R08:41 [cmteg-litcrossover-luna] «it suffices that the number of containers grows so this sum diverges»
+     before: …ows 2235 onward (see 2235 below); still open past beta^{1/15}. - L41: 
+     own note: [('cmteg-litcrossover-luna.md', 41)]  other: []
+R08:45 [cmteg-litcrossover-luna] «uniformly below one»
+     before: …er. **Errors:** none found. One caution: L39 says a wall-twist defect 
+     own note: [('cmteg-litcrossover-luna.md', 39)]  other: [('gap-excmag-check-astra.md', 190), ('gap-bntyp-fable-check-astra62.md', 28), ('plan-2524-D-astra63.md', 364), ('gap-solve2-astra62.md', 434)]
+R08:45 [cmteg-litcrossover-luna] «an exponential finite-size/two-point criterion»
+     before: …One caution: L39 says a wall-twist defect "uniformly below one" gives 
+     own note: [('cmteg-litcrossover-luna.md', 39)]  other: []
+R08:61 [cmteg-checkwide-astra62] «the claim of disjointness of the mesh sets is unwarranted»
+     before: … **Its corrections, and whether they open or close anything** 1. L76: 
+     own note: [('cmteg-checkwide-astra62.md', 76)]  other: []
+R08:64 [cmteg-checkwide-astra62] «an estimate making the differences of aligned, normalized moments go to zero on one pair of witness sequences would identify that pair, even if other »
+     before: …queness inside each construction is neither sufficient nor necessary: 
+     own note: [('cmteg-checkwide-astra62.md', 77)]  other: []
+R08:66 [cmteg-checkwide-astra62] «nonvanishing passes both ways»
+     before: …t limits". *Reopens* bridge 1 in principle. 3. L81: row 2202 L194-201 
+     own note: []  other: []
+R08:68 [cmteg-checkwide-astra62] «The inequality gives no general dominance of either term.»
+     before: … needs the full excited trace of the slice with all electric sectors: 
+     own note: [('cmteg-checkwide-astra62.md', 100)]  other: []
+R08:69 [cmteg-checkwide-astra62] «one neutral seed prices the volume term»
+     before: … term." So a neutral seed alone does not pay it. *Closes* the reading 
+     own note: []  other: []
+R08:73 [cmteg-checkwide-astra62] «If propagation needs restricted periods, request a cofinal sequence of them before extraction.»
+     before: …nside one array only. **Steps named and not carried out** - L35 (P1): 
+     own note: [('cmteg-checkwide-astra62.md', 35)]  other: []
+R08:74 [cmteg-checkwide-astra62] «A direct estimate at the target couplings could bypass the defect comparison.»
+     before: …e of them before extraction." Done in rows 2245 and 2274. - L37 (P2): 
+     own note: [('cmteg-checkwide-astra62.md', 37)]  other: []
+R08:77 [cmteg-checkwide-astra62] «0df444a3»
+     before: …(P5): a kernel port that joins the two Lean trees. Not done (searched 
+     own note: [('cmteg-checkwide-astra62.md', 43)]  other: [('cmte-target-opus.md', 103), ('gap-isosd-lean-astra62.md', 75), ('cmteu-owner-decisions-neon.md', 12), ('lean-gap-chain-stage1-check-opus.md', 104), ('lean-gap-chain-stage1-check-opus.md', 126)] (+29)
+R08:77 [cmteg-checkwide-astra62] «October Lean»
+     before: …el port that joins the two Lean trees. Not done (searched "0df444a3", 
+     own note: []  other: [('cmteu-kernel-seed.md', 225), ('cmtei-selectedfields-opus.md', 264), ('cmtev-test-check-grok.md', 145), ('cmtei-checkthermalport-opus.md', 175), ('cmtew-crux-fable-5-2.md', 251)] (+2)
+R08:77 [cmteg-checkwide-astra62] «kernel port»
+     before: …ns the two Lean trees. Not done (searched "0df444a3", "October Lean", 
+     own note: []  other: [('gap-sdcyl-ca-astra.md', 6), ('test-registry-a.md', 124)]
+R08:77 [cmteg-checkwide-astra62] «): `cmteu-kernel-seed.md` L225»
+     before: …ees. Not done (searched "0df444a3", "October Lean", "kernel port", "S7
+     own note: []  other: []
+R08:77 [cmteg-checkwide-astra62] «; `cmtev-skeleton-r1.md` L217 on node S7:»
+     before: …kernel-seed.md` L225 "Task 4 (October family, row 2245): not attempted
+     own note: []  other: []
+R08:78 [cmteg-checkwide-astra62] «. It would certify the conditional theorem only. - L77: the pairwise comparison of aligned normalized moments of SA and October. Not found (searched»
+     before: …mtev-skeleton-r1.md` L217 on node S7: "OPEN; formalization not started
+     own note: []  other: []
+R08:79 [cmteg-checkwide-astra62] «bridge 1»
+     before: …rmalized moments of SA and October. Not found (searched "same limit", 
+     own note: []  other: []
+R08:79 [cmteg-checkwide-astra62] «identif... October ... SA»
+     before: …ents of SA and October. Not found (searched "same limit", "bridge 1", 
+     own note: [('cmteg-checkwide-astra62.md', 78), ('cmteg-checkwide-astra62.md', 79), ('cmteg-checkwide-astra62.md', 108)]  other: [('cmtev-contract-r6.md', 132), ('cmtev-contract-r6.md', 135), ('cmtev-contract-r6.md', 142), ('cmtev-contract-r6.md', 146), ('cmtev-contract-r6.md', 267)] (+142)
+R08:95 [cmteg-wardmoment-astra62] «For survival one still needs a positive lower bound and a finite upper bound on z_{3,j}^2 G_j along the same refinement»
+     before: …_j z_{3,j}^2 G_j < infinity and liminf_j z_{3,j}^2 G_j > 0 (L601-603: 
+     own note: []  other: []
+R08:100 [cmteg-wardmoment-astra62] «In particular the uniform scalar bound (1) applied by interpolation cannot supply the desired upper bound. Faster decay of the actual signed covarianc»
+     before: …**Stop:** N/M. The bound (12) is the best its method gives; L466-469: 
+     own note: []  other: []
+R08:106 [cmteg-wardmoment-astra62] «Independent translation windows and probes must determine enough linearly independent responses to fix all nonredundant coefficients and control the c»
+     before: …nd that diag(h,-h,0,0) is not a strain at all (Lemma A'). - L323-349: 
+     own note: []  other: []
+R08:108 [cmteg-wardmoment-astra62] «Q_j\le B/r^2»
+     before: …ic bidisk on which the connected relative pressure is bounded, giving 
+     own note: [('cmteg-wardmoment-astra62.md', 489)]  other: []
+R08:109 [cmteg-wardmoment-astra62] «bidisk»
+     before: …(`cmteh-wardnorm-opus.md` L406-413), not attempted anywhere (searched 
+     own note: [('cmteg-wardmoment-astra62.md', 480)]  other: [('gap-actionA-astra62.md', 710), ('gap-actionA-astra62.md', 739), ('gap-actionA-astra62.md', 763), ('gap-actionA-astra62.md', 780), ('gap-weakchain-check-opus.md', 354)] (+10)
+R08:109 [cmteg-wardmoment-astra62] «wardmoment»
+     before: …rdnorm-opus.md` L406-413), not attempted anywhere (searched "bidisk", 
+     own note: []  other: [('cmteh-wardnorm-opus.md', 48), ('FINISH.md', 2318)]
+R08:109 [cmteg-wardmoment-astra62] «row 2232»
+     before: …` L406-413), not attempted anywhere (searched "bidisk", "wardmoment", 
+     own note: [('cmteg-wardmoment-astra62.md', 3)]  other: [('cmteh-wardnorm-opus.md', 24), ('cmteh-wardnorm-opus.md', 70), ('cmteh-wardnorm-opus.md', 123), ('cmteh-wardnorm-opus.md', 127), ('cmteh-wardnorm-opus.md', 196)] (+13)
+R08:109 [cmteg-wardmoment-astra62] «stress norm»
+     before: … not attempted anywhere (searched "bidisk", "wardmoment", "row 2232", 
+     own note: [('cmteg-wardmoment-astra62.md', 624)]  other: [('plan-2514-T-astra63.md', 424), ('cmteh-wardnorm-opus.md', 404), ('cmteh-wardnorm-opus.md', 477), ('next-plan-2545-astra63.md', 35), ('next-plan-2524-astra63-check.md', 547)] (+15)
+R08:109 [cmteg-wardmoment-astra62] «z_{3,j}»
+     before: …anywhere (searched "bidisk", "wardmoment", "row 2232", "stress norm", 
+     own note: [('cmteg-wardmoment-astra62.md', 329), ('cmteg-wardmoment-astra62.md', 335), ('cmteg-wardmoment-astra62.md', 388), ('cmteg-wardmoment-astra62.md', 394), ('cmteg-wardmoment-astra62.md', 404), ('cmteg-wardmoment-astra62.md', 480)]  other: [('cmteh-wardnorm-opus.md', 13), ('cmteh-wardnorm-opus.md', 42), ('cmteh-wardnorm-opus.md', 257), ('cmteh-wardnorm-opus.md', 309), ('cmteh-wardnorm-opus.md', 312)] (+5)
+R08:110 [cmteg-wardmoment-astra62] «would need a bound on its interacting error on these same states»
+     before: …ss norm", "z_{3,j}"). - L492-494: comparison with the Gaussian tensor 
+     own note: [('cmteg-wardmoment-astra62.md', 493)]  other: []
+R08:135 [cmteg-calcarry-astra62] «permits equality»
+     before: …Not proved: that the response derivative at the root is nonzero (L41: 
+     own note: [('cmteg-calcarry-astra62.md', 41)]  other: [('gap-staple-interval-fable-check-astra62.md', 81), ('loc-4.md', 253), ('gap-strong-lean417-astra62.md', 18), ('gap-weakstep-repair-astra62.md', 30)]
+R08:137 [cmteg-calcarry-astra62] «The bound in (21) on the remaining problem supplies no finite tail allowance»
+     before: … with absolute values the best bound was (21), n^3 L^{3K} up to logs; 
+     own note: [('cmteg-calcarry-astra62.md', 320)]  other: []
+R08:138 [cmteg-calcarry-astra62] «The signed exterior estimate is open.»
+     before: …he remaining problem supplies no finite tail allowance" (L320). L345: 
+     own note: [('cmteg-calcarry-astra62.md', 345)]  other: []
+R08:142 [cmteg-calcarry-astra62] «Even the suggested source accuracy $O(L^{-2K})$ leaves a growing upper bound by this argument.»
+     before: …L^{-2K}) makes the averaged oscillation term go to zero, against L278 
+     own note: [('cmteg-calcarry-astra62.md', 278)]  other: []
+R08:146 [cmteg-calcarry-astra62] «a bound on the **signed sum** ${\cal E}_K^G(n)\le C n^p L^{-\alpha K}$ with the strict margin»
+     before: … not touch (16) and (17). **Steps named and not carried out** - L335: 
+     own note: [('cmteg-calcarry-astra62.md', 335)]  other: []
+R08:147 [cmteg-calcarry-astra62] «A1 OPEN; its dedicated slot STOPPED by decision D1 (1586, 1596)»
+     before: …-K) in hypothesis (A1) of Theorem T (`cmtev-skeleton-r1.md`, row S1d: 
+     own note: []  other: [('cmtev-skeleton.md', 77), ('cmtev-skeleton-r1.md', 93)]
+R08:147 [cmteg-calcarry-astra62] «calcarry»
+     before: … STOPPED by decision D1 (1586, 1596)"). Not done after 2233. Searched 
+     own note: []  other: [('FINISH.md', 2319)]
+R08:147 [cmteg-calcarry-astra62] «adjacent cutoff»
+     before: … D1 (1586, 1596)"). Not done after 2233. Searched "calcarry", "2233", 
+     own note: []  other: [('gap-mech-k2-solve-fable-check-astra62.md', 75), ('gap-p4-slab-carbon-check-astra62.md', 91), ('gap-univk-strip-joint-astra62.md', 6), ('gap-univk-strip-one-family-astra62.md', 209), ('cmte-carry-opus.md', 177)] (+9)
+R08:148 [cmteg-calcarry-astra62] «two cutoffs»
+     before: … after 2233. Searched "calcarry", "2233", "adjacent cutoff", "carry", 
+     own note: []  other: [('gap-mini-solve-r-fable.md', 142), ('gap-largen-cont-fable.md', 251), ('cmtek-slow-levels.md', 129), ('gap-mini-solve-x-opus.md', 187), ('gap-mini-solve-x-opus.md', 190)] (+63)
+R08:148 [cmteg-calcarry-astra62] «UNIV-K»
+     before: …arched "calcarry", "2233", "adjacent cutoff", "carry", "two cutoffs", 
+     own note: []  other: [('gap-mini-solve-r-fable.md', 40), ('gap-mini-solve-r-fable.md', 139), ('gap-mini-solve-r-fable.md', 140), ('gap-mini-solve-r-fable.md', 185), ('gap-mini-solve-r-fable.md', 191)] (+304)
+R08:148 [cmteg-calcarry-astra62] «Cutoff comparison»
+     before: … cutoffs", "UNIV-K". Row 2573 (`opus56-angle-bound-check.md`, section 
+     own note: []  other: [('hcm-repair.md', 489), ('opus56-angle-bound.md', 71), ('hcm-tb.md', 432), ('opus56-angle-bound-check.md', 262)]
+R08:153 [cmteg-calcarry-astra62] «After blocking, transport a common coefficient by a reference-independent local action calculation. Bound (16) by a signed difference of expectations »
+     before: … that would carry one verified cutoff to all later ones. - L351 (N7): 
+     own note: [('cmteg-calcarry-astra62.md', 351)]  other: []
+R08:155 [cmteg-calcarry-astra62] «Subtracting a rigorously common local density first could pay much of that price.»
+     before: …insertions in (17) on the reference period." Not found later. - L337: 
+     own note: [('cmteg-calcarry-astra62.md', 337)]  other: []
+R08:172 [cmteg-signedpressure-opus] «the rest unpriced»
+     before: …3, L329-331); - the earlier integral Phi_2(N,b-1) <= 7/800 (L42, L255 
+     own note: [('cmteg-signedpressure-opus.md', 255)]  other: []
+R08:178 [cmteg-signedpressure-opus] «the subtracted identity is therefore an identity priced by unknown two-box differences, the case the brief excludes.»
+     before: … only lists. **Stop:** M, with a rule of the brief behind it. L21-23: 
+     own note: []  other: []
+R08:179 [cmteg-signedpressure-opus] «structure PROVED, size ARGUED»
+     before: …ludes." The failed method is the subtraction of loop identities; L251 
+     own note: [('cmteg-signedpressure-opus.md', 251)]  other: []
+R08:182 [cmteg-signedpressure-opus] «a non-circular signed bound on the multi-cycle low-spin remainder D_<(X_rem) <= 1/3200 at full sewing on the late fixed physical sides»
+     before: …ned bound is false. **Steps named and not carried out** - L253, L329: 
+     own note: []  other: []
+R08:183 [cmteg-signedpressure-opus] «signedpressure»
+     before: …t the entrance itself; row 2243 L124 only quotes the budget. Searched 
+     own note: [('cmteg-signedpressure-opus.md', 282), ('cmteg-signedpressure-opus.md', 310)]  other: [('cmteh-signedext-opus.md', 9), ('cmteh-wilsonentrance-astra62.md', 124), ('FINISH.md', 2320)]
+R08:183 [cmteg-signedpressure-opus] «row 2234»
+     before: …elf; row 2243 L124 only quotes the budget. Searched "signedpressure", 
+     own note: [('cmteg-signedpressure-opus.md', 1)]  other: [('cmteh-signedext-opus.md', 9), ('cmteh-signedext-opus.md', 142), ('cmteh-signedext-opus.md', 293)]
+R08:184 [cmteg-signedpressure-opus] «last unit»
+     before: …es the budget. Searched "signedpressure", "row 2234", "D_<", "X_rem", 
+     own note: [('cmteg-signedpressure-opus.md', 253), ('cmteg-signedpressure-opus.md', 254), ('cmteg-signedpressure-opus.md', 318)]  other: [('cmte-wilsonsew-fable.md', 270), ('gap-staple-interval-astra62.md', 259), ('gap-staple-interval-astra62.md', 278), ('gap-staple-interval-astra62.md', 365), ('cmte-collars-astra62.md', 3)] (+6)
+R08:185 [cmteg-signedpressure-opus] «The earlier integral beyond collars (24) is also unpriced.»
+     before: …gnedpressure", "row 2234", "D_<", "X_rem", "last unit". - L255, L331: 
+     own note: []  other: []
+R08:187 [cmteg-signedpressure-opus] «The candidate is the connected term Delta Cov(p(C), p_f), which is absent in the U(1) trace algebra (no -p(C)p_f split). ARGUED.»
+     before: …60-167 have the same split. - L268-272: a possible non-Abelian input: 
+     own note: []  other: []
+R08:188 [cmteg-signedpressure-opus] «Schwinger-Dyson»
+     before: …trace algebra (no -p(C)p_f split). ARGUED." Never developed (searched 
+     own note: [('cmteg-signedpressure-opus.md', 11), ('cmteg-signedpressure-opus.md', 18)]  other: [('gap-su2-magsign-u1-neon.md', 106), ('gap-mini-solve-x-opus.md', 54), ('gap-mech-k2-solve-fable-check-astra62.md', 102), ('gap-magdef-neon.md', 251), ('gap-magdef-neon.md', 393)] (+137)
+R08:188 [cmteg-signedpressure-opus] «loop equation»
+     before: …p(C)p_f split). ARGUED." Never developed (searched "Schwinger-Dyson", 
+     own note: [('cmteg-signedpressure-opus.md', 163), ('cmteg-signedpressure-opus.md', 164)]  other: [('gap-mini-solve-r-fable.md', 162), ('gap-mini-solve-r-fable.md', 170), ('gap-mini-solve-r-fable.md', 175), ('gap-largen-cont-fable.md', 81), ('gap-wall-vectors-max.md', 93)] (+250)
+R08:188 [cmteg-signedpressure-opus] «Makeenko»
+     before: …RGUED." Never developed (searched "Schwinger-Dyson", "loop equation", 
+     own note: []  other: [('gap-solve27-astra62.md', 93), ('gap-loop-pos-astra.md', 55), ('gap-purity-mp-strategy-fable.md', 320), ('gap-agy-seed-approaches-neon.md', 146), ('gap-newmech-neon.md', 67)] (+25)
+R08:204 [cmteg-shortstep-fable] «COMPLETE for this round (2026-12-05). One lane, no second reader.»
+     before: …two-dimensional induction does not carry over. **Stop:** B and M. L3: 
+     own note: [('cmteg-shortstep-fable.md', 3)]  other: []
+R08:204 [cmteg-shortstep-fable] «The statement on a window [...] is neither proved nor refuted»
+     before: …MPLETE for this round (2026-12-05). One lane, no second reader." L14: 
+     own note: [('cmteg-shortstep-fable.md', 14)]  other: []
+R08:204 [cmteg-shortstep-fable] «This is a K3 statement for these two transcriptions. It is not a proof that no class exists»
+     before: …The statement on a window [...] is neither proved nor refuted". L191: 
+     own note: [('cmteg-shortstep-fable.md', 191)]  other: []
+R08:212 [cmteg-shortstep-fable] «can prove (S) only by keeping every parent of height $\ge m$ out of the band»
+     before: …s | open. Row 2278 (`cmtei-averagedstep-opus.md`) L13: any such bound 
+     own note: []  other: [('cmtei-averagedstep-opus.md', 13)]
+R08:213 [cmteg-shortstep-fable] «the lattice mass-gap property at beta in [1, 1.1]»
+     before: … as n/D -> infinity, uniformly in D >= 2 | beta in [1, 11/10] | open; 
+     own note: []  other: []
+R08:215 [cmteg-shortstep-fable] «`q_infinity>0` is ARGUED»
+     before: …d beta; first open value beta = 1 | open; same remark | | L199, L387: 
+     own note: []  other: []
+R08:217 [cmteg-shortstep-fable] «GUESSED»
+     before: …l beta | open, no use | | L203: size of the floor near the continuum, 
+     own note: [('cmteg-shortstep-fable.md', 5), ('cmteg-shortstep-fable.md', 203), ('cmteg-shortstep-fable.md', 232), ('cmteg-shortstep-fable.md', 355), ('cmteg-shortstep-fable.md', 385)]  other: [('gap-driftcal-astra62.md', 278), ('gap-weak-e2-astra62-check-opus.md', 96), ('gap-weak-e2-astra62-check-opus.md', 343), ('gap-largen-cont-fable.md', 222), ('gap-largen-cont-fable.md', 224)] (+1335)
+R08:217 [cmteg-shortstep-fable] «q_\\infty»
+     before: …ical heights D_* about m_w/sigma | not found later (searched "floor", 
+     own note: []  other: []
+R08:217 [cmteg-shortstep-fable] «). Only matters if A = 1. | | L355: dependence of q_infinity on n»
+     before: …about m_w/sigma | not found later (searched "floor", "q_\\infty", "m_w
+     own note: []  other: []
+R08:218 [cmteg-shortstep-fable] «| guide, beta = 2 | measured in row 2253 L41-72 | | L211, the reading (d,n) -> (s'd, s'n):»
+     before: …rs if A = 1. | | L355: dependence of q_infinity on n "was not measured
+     own note: []  other: []
+R08:219 [cmteg-shortstep-fable] «| any beta | not found for the stiffness. For the pressure the spatial cut is row 2272 and run 2456. | | L213: transverse response bound»
+     before: …s cells that are pinned on spatial faces, a class not constructed here
+     own note: []  other: []
+R08:220 [cmteg-shortstep-fable] «at rough pins not even a Gaussian value is on record»
+     before: … transverse response bound "uniform in the two rough pins of a cell"; 
+     own note: [('cmteg-shortstep-fable.md', 213)]  other: []
+R08:220 [cmteg-shortstep-fable] «rough pin»
+     before: …sian value is on record" | any beta | rough pins: not found (searched 
+     own note: [('cmteg-shortstep-fable.md', 88), ('cmteg-shortstep-fable.md', 190), ('cmteg-shortstep-fable.md', 213)]  other: [('cmtei-windowcov-opus.md', 171), ('gap-p4-iter-astra62.md', 16), ('gap-p4-iter-astra62.md', 191), ('gap-p4-iter-astra62.md', 494), ('gap-p4-band-astra62.md', 29)] (+26)
+R08:220 [cmteg-shortstep-fable] «two-wall»
+     before: … on record" | any beta | rough pins: not found (searched "rough pin", 
+     own note: []  other: [('gap-exit-check-astra62.md', 53), ('cmteh-checkwallcharge-astra62.md', 14), ('gap-exit-astra62.md', 112), ('gap-exit-astra62.md', 261), ('gap-exit-astra62.md', 566)] (+20)
+R08:220 [cmteg-shortstep-fable] «pinned response»
+     before: …| any beta | rough pins: not found (searched "rough pin", "two-wall", 
+     own note: []  other: [('st1.md', 198), ('cmteo-check-complete-cuts.md', 17), ('gap-direction9-check-astra62.md', 31), ('lev-core-draft.md', 38), ('gap-strong-planar-astra62.md', 447)] (+9)
+R08:221 [cmteg-shortstep-fable] «deliberately unevaluated»
+     before: …<= beta^theta and all n >= 3 of the error is <= C beta^{-c}. theta is 
+     own note: []  other: [('ym4d-fresh-attack-astra63/build.md', 6526)]
+R08:222 [cmteg-shortstep-fable] «No positive $a$ is claimed»
+     before: …ty, heights far below the physical one | not found later. L193 there: 
+     own note: []  other: [('cmtei-scalereach-astra62.md', 194)]
+R08:224 [cmteg-shortstep-fable] «strictly stronger»
+     before: …r beta <= b <= q^16 | same | open. Row 2317: sufficient for (14), not 
+     own note: []  other: [('cmtev-contract-r6.md', 105), ('gap-direction8-fable.md', 137), ('gap-band-direction5-fable.md', 24), ('gap-band-direction5-fable.md', 72), ('gap-band-direction5-fable.md', 120)] (+249)
+R08:224 [cmteg-shortstep-fable] «wallrunning»
+     before: …t for (14), not "strictly stronger". No later attempt found (searched 
+     own note: []  other: [('cmtel-checkwallrunning-opus.md', 1), ('cmtel-checkwallrunning-opus.md', 3), ('cmtel-checkwallrunning-opus.md', 4), ('cmtel-checkwallrunning-opus.md', 8), ('cmtel-checkwallrunning-opus.md', 14)] (+11)
+R08:224 [cmteg-shortstep-fable] «row 2312»
+     before: … "strictly stronger". No later attempt found (searched "wallrunning", 
+     own note: []  other: [('cmtel-checkwallrunning-opus.md', 1), ('cmtel-checkwallrunning-opus.md', 8), ('cmtem-slab-logarithm.md', 6), ('cmtem-slab-logarithm.md', 424), ('cmtem-slab-logarithm.md', 440)] (+4)
+R08:224 [cmteg-shortstep-fable] «crossover»
+     before: …tronger". No later attempt found (searched "wallrunning", "row 2312", 
+     own note: [('cmteg-shortstep-fable.md', 322)]  other: [('cmtev-contract-r6.md', 127), ('cmtev-contract-r6.md', 180), ('cmtev-contract-r6.md', 310), ('cmtei-littools-luna.md', 23), ('cmtei-littools-luna.md', 62)] (+726)
+R08:224 [cmteg-shortstep-fable] «stiffness»
+     before: …later attempt found (searched "wallrunning", "row 2312", "crossover", 
+     own note: [('cmteg-shortstep-fable.md', 1), ('cmteg-shortstep-fable.md', 12), ('cmteg-shortstep-fable.md', 13), ('cmteg-shortstep-fable.md', 14), ('cmteg-shortstep-fable.md', 17), ('cmteg-shortstep-fable.md', 49)]  other: [('gap-mini-solve-r-fable.md', 201), ('gap-weak-e2-astra62-check-opus.md', 31), ('gap-mini-solve-ax-opus.md', 58), ('cmtei-littools-luna.md', 23), ('cmtei-littools-luna.md', 24)] (+1505)
+R08:244 [cmteg-localweight-fable] «(W) is the continuum gap of this one vector»
+     before: …eta_{K_j} -> infinity, volume first, E a fixed physical energy. L399: 
+     own note: [('cmteg-localweight-fable.md', 399)]  other: []
+R08:248 [cmteg-localweight-fable] «Three different mechanisms were worked through (§5-§7) and one further device (§8). Each either reproduces the same unknown or pays a rate that tends »
+     before: …r, and not a smaller estimate about something else. **Stop:** M. L19: 
+     own note: [('cmteg-localweight-fable.md', 19)]  other: []
+R08:252 [cmteg-localweight-fable] «localweight»
+     before: … or (2.5) at T_j = eta log(1/a_j). No later row works on it (searched 
+     own note: []  other: [('cmtev-owner-decisions-neon.md', 21), ('cmtev-skeleton-check.md', 65), ('cmtev-skeleton-check.md', 84), ('cmtev-skeleton.md', 180), ('FINISH.md', 2323)]
+R08:252 [cmteg-localweight-fable] «row 2237»
+     before: …j = eta log(1/a_j). No later row works on it (searched "localweight", 
+     own note: []  other: []
+R08:252 [cmteg-localweight-fable] «one-separation»
+     before: …1/a_j). No later row works on it (searched "localweight", "row 2237", 
+     own note: [('cmteg-localweight-fable.md', 15), ('cmteg-localweight-fable.md', 48), ('cmteg-localweight-fable.md', 145), ('cmteg-localweight-fable.md', 408), ('cmteg-localweight-fable.md', 429)]  other: [('FINISH.md', 2323)]
+R08:252 [cmteg-localweight-fable] «low-energy weight»
+     before: …ow works on it (searched "localweight", "row 2237", "one-separation", 
+     own note: [('cmteg-localweight-fable.md', 242)]  other: [('cmtep-check-crux-carbon.md', 226), ('gap-solve35-check-opus.md', 118), ('gap-solve35-check-opus.md', 297), ('cmter-crux-grok-4.7.md', 185), ('cmter-crux-grok-4.7.md', 187)] (+31)
+R08:252 [cmteg-localweight-fable] «one scalar word»
+     before: …hed "localweight", "row 2237", "one-separation", "low-energy weight", 
+     own note: [('cmteg-localweight-fable.md', 393)]  other: []
+R08:253 [cmteg-localweight-fable] «The conversion is a written argument; proving the bound for Yang-Mills is OPEN»
+     before: …ield form is node S1f of the skeleton (`cmtev-skeleton-check.md` L65: 
+     own note: []  other: [('cmtev-skeleton-check.md', 65)]
+R08:255 [cmteg-localweight-fable] «To pay a physical rate the hidden blocks must have physical size, and then their conditional mixing is no longer one-dimensional. That is the cube est»
+     before: …note expects it to be false for one-link chains. Not retried. - L340: 
+     own note: [('cmteg-localweight-fable.md', 340)]  other: []
+R08:257 [cmteg-localweight-fable] «a Lean statement of Theorem 1(c)-(d) as a replacement for `massGap_of_expClusters`»
+     before: …itional mixing in a physical cube, i.e. the crux again. - L145, L427: 
+     own note: [('cmteg-localweight-fable.md', 427)]  other: []
+R08:258 [cmteg-localweight-fable] «I did not find it proved in the files I read.»
+     before: …tside this note). Bookkeeping only. - L401: nonvanishing of the word, 
+     own note: [('cmteg-localweight-fable.md', 401)]  other: []
+R08:258 [cmteg-localweight-fable] «scalar nontriviality witnesses»
+     before: …stress-astra62.md` L165 cites `Stage0.lean` L223-241 and L296-333 for 
+     own note: []  other: [('cmte-stress-astra62.md', 165)]
+R08:271 [cmteg-neutralcoh-opus] «not yet checked»
+     before: …(23) of row 2203 rest on proofs that were never checked (FINISH L2289 
+     own note: [('cmteg-neutralcoh-opus.md', 8)]  other: [('ak-port.md', 227), ('cone-o6.md', 202), ('ypath-port.md', 6), ('b-in.md', 6), ('b-in.md', 242)] (+370)
+R08:271 [cmteg-neutralcoh-opus] «opencrux»
+     before: …checked (FINISH L2289 "not yet checked"; no check row found, searched 
+     own note: [('cmteg-neutralcoh-opus.md', 7), ('cmteg-neutralcoh-opus.md', 31), ('cmteg-neutralcoh-opus.md', 173), ('cmteg-neutralcoh-opus.md', 267)]  other: [('cmteh-nexitc-astra62.md', 145), ('test-registry.md', 83), ('cmtei-boxgap-fable.md', 21), ('test-registry-b.md', 258), ('cmte-opencrux-astra62.md', 819)] (+5)
+R08:271 [cmteg-neutralcoh-opus] «row 2203»
+     before: …ISH L2289 "not yet checked"; no check row found, searched "opencrux", 
+     own note: [('cmteg-neutralcoh-opus.md', 8), ('cmteg-neutralcoh-opus.md', 390)]  other: [('cmteh-nexito-astra62.md', 61)]
+R08:278 [cmteg-neutralcoh-opus] «No order-one lower bound on purity is proved here.»
+     before: … The same number appears as N(r) in all later work. **Stop:** M. L11: 
+     own note: [('cmteg-neutralcoh-opus.md', 11)]  other: []
+R08:278 [cmteg-neutralcoh-opus] «The Wilson purity bound itself: not refuted.»
+     before: …** M. L11: "No order-one lower bound on purity is proved here." L364: 
+     own note: []  other: []
+R08:282 [cmteg-neutralcoh-opus] «a refutation tool»
+     before: …ed-torus bound. It is N(r); see above. - L185-193: condition (3.2) as 
+     own note: [('cmteg-neutralcoh-opus.md', 185)]  other: []
+R08:282 [cmteg-neutralcoh-opus] «antipodal»
+     before: …times the product shows that the cube fails. Not used later (searched 
+     own note: [('cmteg-neutralcoh-opus.md', 163), ('cmteg-neutralcoh-opus.md', 191), ('cmteg-neutralcoh-opus.md', 197), ('cmteg-neutralcoh-opus.md', 206)]  other: [('gap-cell-thresholds-astra62.md', 27), ('gap-wmix-obstruct-astra62.md', 105), ('cmtew-crux-fable-5-2-check.md', 58), ('plan-2514-R-astra63-check.md', 120), ('gap-k2-integrated-activity-astra62.md', 8)] (+180)
+R08:282 [cmteg-neutralcoh-opus] «refutation tool»
+     before: …duct shows that the cube fails. Not used later (searched "antipodal", 
+     own note: [('cmteg-neutralcoh-opus.md', 185)]  other: [('gap-brainstorm2-max.md', 344)]
+R08:282 [cmteg-neutralcoh-opus] «625/457»
+     before: … cube fails. Not used later (searched "antipodal", "refutation tool", 
+     own note: [('cmteg-neutralcoh-opus.md', 19), ('cmteg-neutralcoh-opus.md', 131), ('cmteg-neutralcoh-opus.md', 395)]  other: [('gap-direction9-fable.md', 47), ('gap-wmix-obstruct-astra62.md', 113), ('gap-direction-astra62.md', 58), ('gap-direction-astra62.md', 251), ('gap-su2-cell2-astra62.md', 19)] (+148)
+R08:283 [cmteg-neutralcoh-opus] «neutralcoh»
+     before: …. Not used later (searched "antipodal", "refutation tool", "625/457", 
+     own note: [('cmteg-neutralcoh-opus.md', 305), ('cmteg-neutralcoh-opus.md', 371), ('cmteg-neutralcoh-opus.md', 386)]  other: [('FINISH.md', 2324)]
+R08:284 [cmteg-neutralcoh-opus] «No far family is priced on the actual state.»
+     before: …eds control of the same measure, so it gives nothing now. - L346-347: 
+     own note: [('cmteg-neutralcoh-opus.md', 347)]  other: []
+R08:286 [cmteg-neutralcoh-opus] «this cube»
+     before: …** none found. L190 limits the consequence of a violation of (3.2) to 
+     own note: [('cmteg-neutralcoh-opus.md', 190)]  other: [('gap-driftcal-astra62.md', 167), ('gap-driftcal-astra62.md', 235), ('gap-solve18-astra62.md', 179), ('gap-solve33-astra62.md', 102), ('gap-direction-astra62.md', 204)] (+60)
+R08:304 [cmteg-thermal-opus] «First unproved step»
+     before: … **Steps named and not carried out here, and their fate** - L424-427, 
+     own note: [('cmteg-thermal-opus.md', 424)]  other: [('cmtei-littools-luna.md', 77), ('cmtek-slow-levels.md', 382), ('cmte-wilsonsew-fable.md', 203), ('cmte-target-opus.md', 127), ('plan-F-reopened-astra63-check.md', 440)] (+282)
+R08:304 [cmteg-thermal-opus] «ported to OpenAI's finite cubic torus of period `P` at the target coupling»
+     before: …ere, and their fate** - L424-427, "First unproved step": the consumer 
+     own note: []  other: []
+R08:306 [cmteg-thermal-opus] «First failed estimate»
+     before: …eed N(r) (checked with correction in row 2297, node S11). - L429-435, 
+     own note: [('cmteg-thermal-opus.md', 429)]  other: [('cmtek-slow-levels.md', 279), ('FINISH.md', 2325)]
+R08:306 [cmteg-thermal-opus] «No charged estimate enters this conclusion»
+     before: …east 1/8 with a simple vacuum and the gap from neutral premises only, 
+     own note: []  other: [('cmtej-checkoneneutralphase.md', 242), ('FINISH.md', 2366)]
+R08:308 [cmteg-thermal-opus] «ARGUED»
+     before: …ies it (row 2245). - L402-409: premises TM, DT, R_i, Fub, Den, partly 
+     own note: [('cmteg-thermal-opus.md', 16), ('cmteg-thermal-opus.md', 81), ('cmteg-thermal-opus.md', 83), ('cmteg-thermal-opus.md', 89), ('cmteg-thermal-opus.md', 109), ('cmteg-thermal-opus.md', 224)]  other: [('gap-driftcal-astra62.md', 278), ('gap-mini-solve-r-fable.md', 11), ('gap-mini-solve-r-fable.md', 48), ('gap-mini-solve-r-fable.md', 133), ('gap-mini-solve-r-fable.md', 135)] (+9929)
+R08:322 [cmteg-spinexit-astra62] «The four-dimensional gauge application is a test of method.»
+     before: …arget and scale:** nearest-neighbour spins in **two** dimensions. L3: 
+     own note: [('cmteg-spinexit-astra62.md', 3)]  other: []
+R08:324 [cmteg-spinexit-astra62] «The first unproved general step is control of the exterior-tilted exceptional mass or of mixed excesses along paths at the ordinary one-field toleranc»
+     before: … coupling and no four-dimensional length is given. **Stop:** M. L359: 
+     own note: [('cmteg-spinexit-astra62.md', 359)]  other: [('FINISH.md', 2326)]
+R08:324 [cmteg-spinexit-astra62] «We have no Gibbs counterexample to the general exit implication.»
+     before: …aths at the ordinary one-field tolerance." No impossibility proof: L5 
+     own note: [('cmteg-spinexit-astra62.md', 5)]  other: []
+R08:325 [cmteg-spinexit-astra62] «A full independent review of this note is pending.»
+     before: … have no Gibbs counterexample to the general exit implication." L353: 
+     own note: [('cmteg-spinexit-astra62.md', 353)]  other: []
+R08:328 [cmteg-spinexit-astra62] «spinexit»
+     before: …one-field bound. Two-dimensional spins only. Not done later (searched 
+     own note: []  other: [('cmteh-nexitc-astra62.md', 232), ('FINISH.md', 2326)]
+R08:328 [cmteg-spinexit-astra62] «row 2240»
+     before: …und. Two-dimensional spins only. Not done later (searched "spinexit", 
+     own note: [('cmteg-spinexit-astra62.md', 21), ('cmteg-spinexit-astra62.md', 353)]  other: []
+R08:328 [cmteg-spinexit-astra62] «exterior-tilted»
+     before: …ensional spins only. Not done later (searched "spinexit", "row 2240", 
+     own note: [('cmteg-spinexit-astra62.md', 359)]  other: [('FINISH.md', 2326)]
+R08:328 [cmteg-spinexit-astra62] «spin exit»
+     before: …. Not done later (searched "spinexit", "row 2240", "exterior-tilted", 
+     own note: [('cmteg-spinexit-astra62.md', 1)]  other: []
+R08:329 [cmteg-spinexit-astra62] «A bound for all $k$ is extra input»
+     before: …2, for the cut law). - L259, L275: separated mixed moments for all k, 
+     own note: [('cmteg-spinexit-astra62.md', 275)]  other: []
+R08:330 [cmteg-spinexit-astra62] «a path-weight or separated mixed-excess estimate under the **actual** sewn Wilson law at all outer pins required by its observable»
+     before: … $k$ is extra input". Same status. - L351, the four-dimensional form: 
+     own note: [('cmteg-spinexit-astra62.md', 351)]  other: []
+R08:330 [cmteg-spinexit-astra62] «would need a specified physical deformation, its own current and exceptional-set price, and a connection to a gauge-invariant observable»
+     before: … sewn Wilson law at all outer pins required by its observable", which 
+     own note: [('cmteg-spinexit-astra62.md', 351)]  other: []
+R08:338 [cmteg-exit-opus] «Theorem K»
+     before: …und. --- ## 2241 cmteg-exit-opus (does small stiffness give the seed? 
+     own note: [('cmteg-exit-opus.md', 87), ('cmteg-exit-opus.md', 117), ('cmteg-exit-opus.md', 127), ('cmteg-exit-opus.md', 135), ('cmteg-exit-opus.md', 155), ('cmteg-exit-opus.md', 167)]  other: [('gap-direction9-fable.md', 72), ('gap-direction8-fable.md', 91), ('gap-direction8-fable.md', 637), ('gap-carry-a1-build-astra62.md', 27), ('gap-sk-dual-neon-check-opus.md', 11)] (+73)
+R08:346 [cmteg-exit-opus] «A bound at one homogeneous Wilson coupling, even at every far-wall pin, has a different quantifier. The homogeneous-only exit remains open.»
+     before: …254 proves:** Theorem K and the lemmas hold; the extension fails. L5: 
+     own note: []  other: [('cmteh-checkmixture-astra62.md', 5)]
+R08:347 [cmteg-exit-opus] «any normalization of H»
+     before: …mains open." L168 names the overextended lines of row 2241: L104-105 (
+     own note: []  other: []
+R08:347 [cmteg-exit-opus] «So no stiffness hypothesis (flat walls, all pins or typical pins, any normalization) can imply the entrance on that class»
+     before: …05 ("any normalization of H"), L133-135, L127-135, L175-176 and L238 (
+     own note: [('cmteg-exit-opus.md', 238)]  other: []
+R08:348 [cmteg-exit-opus] «that an induction must track χ as a second input»
+     before: …n to exclude the twin on the blocks of Theorem K. L172: nothing shows 
+     own note: []  other: []
+R08:350 [cmteg-exit-opus] «Theorem K»
+     before: …g?** I searched all notes, the large runs, committee-Y and FINISH.md (
+     own note: [('cmteg-exit-opus.md', 87), ('cmteg-exit-opus.md', 117), ('cmteg-exit-opus.md', 127), ('cmteg-exit-opus.md', 135), ('cmteg-exit-opus.md', 155), ('cmteg-exit-opus.md', 167)]  other: [('gap-direction9-fable.md', 72), ('gap-direction8-fable.md', 91), ('gap-direction8-fable.md', 637), ('gap-carry-a1-build-astra62.md', 27), ('gap-sk-dual-neon-check-opus.md', 11)] (+73)
+R08:350 [cmteg-exit-opus] «cmteg-exit»
+     before: …otes, the large runs, committee-Y and FINISH.md ("Theorem K", "2241", 
+     own note: [('cmteg-exit-opus.md', 5)]  other: [('cmtei-boxgap-astra62.md', 128), ('cmteh-opencrux-fable.md', 17), ('cmteh-opencrux-fable.md', 144), ('cmteh-opencrux-fable.md', 166), ('cmteh-nexitc-astra62.md', 87)] (+23)
+R08:350 [cmteg-exit-opus] «stiffness-only»
+     before: …e runs, committee-Y and FINISH.md ("Theorem K", "2241", "cmteg-exit", 
+     own note: [('cmteg-exit-opus.md', 85), ('cmteg-exit-opus.md', 128), ('cmteg-exit-opus.md', 238)]  other: [('gap-weak-e2-astra62.md', 253), ('gap-next-opus.md', 91), ('gap-p4-1w-carbon-check-astra62.md', 69), ('cmteh-checkmixture-astra62.md', 1), ('FINISH.md', 2162)]
+R08:350 [cmteg-exit-opus] «stand-alone exit»
+     before: …Y and FINISH.md ("Theorem K", "2241", "cmteg-exit", "stiffness-only", 
+     own note: [('cmteg-exit-opus.md', 176)]  other: [('FINISH.md', 2327)]
+R08:351 [cmteg-exit-opus] «coexistence twins (rows 1948, 2241/2254) show small wall stiffness alone does not imply a gap»
+     before: …ess-only", "stand-alone exit"). - `committee-Y/carbon/report.md` L30: 
+     own note: []  other: [('committee-Y/carbon/report.md', 30)]
+R08:351 [cmteg-exit-opus] «Every single-scale, unsigned-majorant, or local-curvature method fails across this band»
+     before: …t imply a gap". This is the uncorrected scope, in a list headed (L27) 
+     own note: []  other: [('committee-Y/carbon/report.md', 27)]
+R08:352 [cmteg-exit-opus] «the pinned-cell class over all strengths fails for gauge fields»
+     before: …not shown. - `committee-Y/opus/report.md` L195-196 cites row 2241 for 
+     own note: []  other: []
+R08:353 [cmteg-exit-opus] «A stiffness bound common to every Wilson coupling profile is not an exit»
+     before: …ux-y.txt` L165-166 and the same text in BRIEF-2481, 2482, 2485, 2486 (
+     own note: []  other: [('committee-Y/opus/brief-crux-y.txt', 165)]
+R08:354 [cmteg-exit-opus] «no inferred bound on homogeneous Wilson from that exclusion»
+     before: …ing.md` L237, `cmteh-nexito-astra62.md` L33 (row 2252 explicitly uses 
+     own note: []  other: [('cmteh-nexito-astra62.md', 33)]
+R08:360 [cmteg-exit-opus] «(M) is NOT proved.»
+     before: …119 (M): the stiffness does not decrease when any coupling increases. 
+     own note: [('cmteg-exit-opus.md', 117)]  other: []
+R08:360 [cmteg-exit-opus] «coupling monotonicity»
+     before: …any coupling increases. "(M) is NOT proved." Not done later (searched 
+     own note: [('cmteg-exit-opus.md', 238)]  other: [('gap-iaem-carbon.md', 349), ('gap-bridge-vectors-max.md', 44), ('gap-bridge-vectors-max.md', 124), ('gap-face-stability-check-astra.md', 360), ('cmte-spintemplate-astra62.md', 166)] (+1)
+R08:360 [cmteg-exit-opus] «profile domination»
+     before: …(M) is NOT proved." Not done later (searched "coupling monotonicity", 
+     own note: []  other: [('cmteh-checkmixture-astra62.md', 168)]
+R08:360 [cmteg-exit-opus] «). It would only widen the no-go, so it is not worth starting. - L199-203 (FU): from H <= eps0 and chi <= C0 to the four thermal sums <= 1/3000. Meant»
+     before: …ne later (searched "coupling monotonicity", "profile domination", "GKS
+     own note: []  other: []
+R08:361 [cmteg-exit-opus] «; (ii) neutral,»
+     before: …eed and contains both halves: (i) charged, "only beta < 1/6 is on file
+     own note: []  other: []
+R08:362 [cmteg-exit-opus] «(L211). My remark: chi <= C0 for bounded plaquette readings should also hold in the Coulomb phase of compact U(1) (plaquette-energy correlations fall »
+     before: …a < 1/6 is on file"; (ii) neutral, "a form of the gap at physical size
+     own note: []  other: []
+R08:364 [cmteg-exit-opus] «**Done as far as it goes in row 2252:** log-affinity in the plaquette variable separates both twins; what is then missing, its (9), is equivalent up t»
+     before: …it for Wilson must use a property of the Wilson weight that w_R lacks.
+     own note: []  other: []
+R08:389 [cmteg-couplingwin-astra62] «The first missing step for bounded period spread is to bound the signed cross-period sum (1) on the selected trajectories.»
+     before: …p. They neither imply the seed nor follow from it. **Stop:** M. L151: 
+     own note: [('cmteg-couplingwin-astra62.md', 151)]  other: [('FINISH.md', 2328)]
+R08:393 [cmteg-couplingwin-astra62] «supplies **(TC)**»
+     before: …), L8439-8443 (453): |beta_{N,p} - beta^SA_{k_N}| <= C. L8447 says it 
+     own note: []  other: [('ym4d-method-transfer-astra63/transfer.md', 8447)]
+R08:394 [cmteg-couplingwin-astra62] «additional October internal statements»
+     before: …hypothesis. The proof is by hand, conditional on both releases and on 
+     own note: []  other: [('ym4d-method-transfer-astra63/transfer.md', 8303)]
+R08:395 [cmteg-couplingwin-astra62] «It has **not** been externally checked»
+     before: …d on the SA sequence => seed on an October witness: L9201-9234 (494), 
+     own note: []  other: [('ym4d-method-transfer-astra63/transfer.md', 9236)]
+R08:395 [cmteg-couplingwin-astra62] «S3 remains open»
+     before: …llel run 2463 (`ym4d-method-transfer-1214-astra63/transfer.md` L6820, 
+     own note: []  other: [('ym4d-method-transfer-1214-astra63/transfer.md', 6820)]
+R08:396 [cmteg-couplingwin-astra62] «a cross-torus lift theorem»
+     before: … (`cmteh-periodresp-opus`) tried (1) directly and failed; it asks for 
+     own note: []  other: [('cmteh-periodresp-opus.md', 135), ('FINISH.md', 2336)]
+R08:397 [cmteg-couplingwin-astra62] «I found no such membership proof or obstruction»
+     before: …38: membership of the October couplings in the measured interval (6), 
+     own note: [('cmteg-couplingwin-astra62.md', 138)]  other: []
+R08:398 [cmteg-couplingwin-astra62] «leave cofinal exact matching unproved»
+     before: … shift of the cutoff index by (453). - L98: exact matching D_N = L^K, 
+     own note: [('cmteg-couplingwin-astra62.md', 98)]  other: []
+R08:401 [cmteg-couplingwin-astra62] «the pressure defect tends to infinity»
+     before: …ng, and Phi_2 -> infinity (run 2456, `transfer.md` L8464: if D/d -> 0 
+     own note: []  other: [('ym4d-method-transfer-astra63/transfer.md', 8464)]
+R08:407 [cmteh-wilsonentrance-astra62] «The analytic argument has had author review only»
+     before: …en as a sum over winding plaquette sets) **Read:** whole (230 lines). 
+     own note: [('cmteh-wilsonentrance-astra62.md', 228)]  other: []
+R08:407 [cmteh-wilsonentrance-astra62] «Not checked by another model»
+     before: …gument has had author review only" (L228); no check row (FINISH L2329 
+     own note: []  other: [('geo-apply.md', 58), ('gap-ps-disint-max.md', 7), ('gap-short-step-variance-fable.md', 6), ('cov-global.md', 631), ('late-stop-tg.md', 7)] (+149)
+R08:416 [cmteh-wilsonentrance-astra62] «Equation (13) disproves the sufficient positive-part estimate and gives no obstruction to this signed inequality.»
+     before: …roups were removed. No later row or run proves it. **Stop:** M. L200: 
+     own note: [('cmteh-wilsonentrance-astra62.md', 200)]  other: []
+R08:420 [cmteh-wilsonentrance-astra62] «This gives an example of the needed signed cancellation in a class where it can be performed»
+     before: …r fate** - L181, L230: the signed inequality (12) = the seed. - L198: 
+     own note: [('cmteh-wilsonentrance-astra62.md', 198)]  other: []
+R08:422 [cmteh-wilsonentrance-astra62] «Operation not permitted»
+     before: … remainder cannot be read as one covariance. - L228: no Lean job ran (
+     own note: [('cmteh-wilsonentrance-astra62.md', 226), ('cmteh-wilsonentrance-astra62.md', 228)]  other: [('cmtep-check-crux-carbon.md', 206), ('cmteg-calcarry-astra62.md', 374), ('cmtek-scaleguide-luna.md', 92), ('lean-gap-chain-purio-check-opus.md', 14), ('lean-gap-chain-purio-check-opus.md', 24)] (+14)
+R08:422 [cmteh-wilsonentrance-astra62] «row 2243»
+     before: …ration not permitted"); no independent check was made later (searched 
+     own note: [('cmteh-wilsonentrance-astra62.md', 3)]  other: []
+R08:422 [cmteh-wilsonentrance-astra62] «wilsonentrance»
+     before: …ermitted"); no independent check was made later (searched "row 2243", 
+     own note: [('cmteh-wilsonentrance-astra62.md', 226)]  other: [('cmtei-signedseams-astra62.md', 52), ('cmtei-signedseams-astra62.md', 294), ('FINISH.md', 2329)]
+R08:423 [cmteh-wilsonentrance-astra62] «the same positive-part failure»
+     before: …ces also hold for the coexistence weight, L222: and for compact U(1) (
+     own note: [('cmteh-wilsonentrance-astra62.md', 222)]  other: []
+R08:429 [cmteh-dressedshell-opus] «form L»
+     before: …mteh-dressedshell-opus (product references for the one-cell estimate, 
+     own note: []  other: [('sa-histories.md', 151), ('gap-ps-disint-max.md', 127), ('gap-largen-fgtyp-neon-check-opus.md', 99), ('gap-brainstorm-max.md', 87), ('gap-brainstorm-max.md', 97)] (+105)
+R08:441 [cmteh-dressedshell-opus] «found no error»
+     before: …he stacked pair), re-derived in row 2290 (`cmtej-loop-transfer.md` L6 
+     own note: []  other: [('check-2459-a-fable.md', 73), ('b2-extract.md', 192), ('plan-S-astra63-check.md', 353), ('gap-floor-fl2b-astra62-check-opus.md', 144), ('gap-floor-fl3-astra62-check-opus.md', 244)] (+22)
+R08:443 [cmteh-dressedshell-opus] «an exact, local, non-perturbative transport of each fine shell's conditional Wilson law to the product reference, with $L^{16}$ error $o((n/b)^2)$ per»
+     before: …or one gauge and one additive lift (2270, unchecked); what is left is 
+     own note: []  other: [('cmtei-noisevertex-opus.md', 202), ('FINISH.md', 2362)]
+R08:444 [cmteh-dressedshell-opus] «NOT CHECKED ... GUESSED»
+     before: …is a lower bound on a conditional covariance. Not done (row 2266 L147 
+     own note: []  other: [('gap-m1r-astra62-check-opus.md', 103), ('gap-m1r-astra62-check-opus.md', 119), ('gap-m1r-astra62-check-opus.md', 169), ('gap-m1r-astra62-check-opus.md', 174), ('cmtei-checkcrossing-opus.md', 156)] (+5)
+R08:444 [cmteh-dressedshell-opus] «joint packet»
+     before: …. Not done (row 2266 L147 "NOT CHECKED ... GUESSED"; no later hit for 
+     own note: []  other: [('cmtej-loop-transfer.md', 32), ('gap-blockstep2-astra62.md', 46), ('gap-solve41-astra62.md', 15), ('gap-solve41-astra62.md', 158), ('gap-solve41-astra62.md', 164)]
+R08:444 [cmteh-dressedshell-opus] «joint fine-coarse»
+     before: …2266 L147 "NOT CHECKED ... GUESSED"; no later hit for "joint packet", 
+     own note: []  other: [('cmtei-loopwitness-astra62.md', 228), ('cmtej-loop-transfer.md', 124), ('gap-crux-exercise-agy.md', 575)]
+R08:444 [cmteh-dressedshell-opus] «mixes registers»
+     before: …D ... GUESSED"; no later hit for "joint packet", "joint fine-coarse", 
+     own note: [('cmteh-dressedshell-opus.md', 120)]  other: []
+R08:446 [cmteh-dressedshell-opus] «one line-by-line check»
+     before: …ates a compact bridge exactly and its smallness budget fails. - L147: 
+     own note: [('cmteh-dressedshell-opus.md', 147)]  other: [('gap-hcphys-check-opus.md', 411), ('gap-layer-force-cov-fable.md', 310), ('cmtei-noisevertex-opus.md', 200), ('gamma-bx.md', 213), ('gap-tiltproof-max.md', 446)] (+14)
+R08:447 [cmteh-dressedshell-opus] «This is a gap in the search»
+     before: …2266** (they hold). - L15: the search of other branches was not made (
+     own note: [('cmteh-dressedshell-opus.md', 15)]  other: [('cmtei-noisevertex-opus.md', 16)]
+R08:449 [cmteh-dressedshell-opus] «The left sides ... depend only on the physical law»
+     before: …rs (from row 2266, which I accept after reading its arguments):** L71 
+     own note: [('cmteh-dressedshell-opus.md', 71)]  other: []
+R08:449 [cmteh-dressedshell-opus] «Escapes need new lattice-scale variables»
+     before: …ision entry survives every projection fails (L140); L120-125 and L149 
+     own note: [('cmteh-dressedshell-opus.md', 149)]  other: [('FINISH.md', 2330)]
+R08:452 [cmteh-dressedshell-opus] «This is where order-one nonabelian dynamics must enter»
+     before: …ed:** none directly. The size condition at the physical scale (M3-L3, 
+     own note: []  other: [('gap-crux-sketch-astra62.md', 151)]
+R08:464 [cmteh-thermalport-astra62] «FAILS as an identification»
+     before: …on the SA sequence: row 2260 found that no declaration links the two (
+     own note: []  other: [('gap-kernel-solve-fable-check-astra62.md', 19), ('gap-weak-fable-check-astra62.md', 131), ('gap-return-fable-check-astra62.md', 95), ('gap-ir-first-astra.md', 182), ('cmtei-checkthermalport-opus.md', 45)] (+1)
+R08:467 [cmteh-thermalport-astra62] «The first unproved physical input is the full pressure entrance on the stated period-by-period good meshes.»
+     before: …lity itself. **Stop:** N. The conditional theorem was finished. L341: 
+     own note: [('cmteh-thermalport-astra62.md', 341)]  other: [('FINISH.md', 2331)]
+R08:471 [cmteh-thermalport-astra62] «independent review of this row»
+     before: …carried out, and their fate** - L256, the entrance: the seed. - L281, 
+     own note: [('cmteh-thermalport-astra62.md', 281)]  other: [('cmtej-neutral-resolution.md', 226)]
+R08:472 [cmteh-thermalport-astra62] «A new end-to-end kernel theorem»
+     before: …rance was corrected. The theorem is node S10 of the skeleton. - L262: 
+     own note: [('cmteh-thermalport-astra62.md', 262)]  other: []
+R08:473 [cmteh-thermalport-astra62] «They do not limit the gap conclusion»
+     before: …m the lattice. Not done, and not needed for the gap (row 2260 item 7: 
+     own note: []  other: [('cmtei-checkthermalport-opus.md', 52)]
+R08:474 [cmteh-thermalport-astra62] «A neutral seed, a lone diagonal sequence, or a two-copy bound without four-copy control fails to justify the corresponding step.»
+     before: …ap (row 2260 item 7: "They do not limit the gap conclusion"). - L341: 
+     own note: [('cmteh-thermalport-astra62.md', 341)]  other: [('FINISH.md', 2331)]
+R08:476 [cmteh-thermalport-astra62] «entrance»
+     before: …rom the neutral seed N(r). **Errors:** none in the argument. The word 
+     own note: [('cmteh-thermalport-astra62.md', 5), ('cmteh-thermalport-astra62.md', 256), ('cmteh-thermalport-astra62.md', 341)]  other: [('cmtev-contract-r6.md', 135), ('cmtev-contract-r6.md', 142), ('cmtev-contract-r6.md', 174), ('cmtev-contract-r6.md', 269), ('cmtev-contract-r6.md', 379)] (+826)

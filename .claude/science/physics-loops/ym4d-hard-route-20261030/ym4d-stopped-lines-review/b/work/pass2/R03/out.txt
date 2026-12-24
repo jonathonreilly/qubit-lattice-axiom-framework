@@ -1,0 +1,28 @@
+# recorded outputs of the reader's guide calculation, 2026-12-23
+# control, links kept in U(1):
+L=8 type=0 al=1.000 noise=0.00  Delta=20.7405   quadratic-abelian=21.1260
+L=12 type=0 al=1.000 noise=0.00  Delta=42.4923   quadratic-abelian=42.8905
+L=16 type=0 al=1.000 noise=0.00  Delta=72.9563   quadratic-abelian=73.3575
+L=20 type=0 al=1.000 noise=0.00  Delta=112.1272   quadratic-abelian=112.5294
+L=24 type=0 al=1.000 noise=0.00  Delta=160.0037   quadratic-abelian=160.4063
+# SU(2), improved minima (cross.c):
+L=8 type=0 al=1.00  Delta(cross)=16.481
+L=8 type=1 al=1.00  Delta(cross)=52.209
+L=8 type=2 al=0.80  Delta(cross)=50.880
+L=8 type=5 al=1.00  Delta(cross)=59.170
+L=12 type=0 al=1.00  Delta(cross)=3.484
+L=12 type=1 al=1.00  Delta(cross)=45.530
+L=12 type=2 al=0.80  Delta(cross)=35.989
+L=12 type=5 al=1.00  Delta(cross)=59.208
+L=16 type=0 al=1.00  Delta(cross)=13.617
+L=16 type=1 al=1.00  Delta(cross)=24.103
+L=16 type=2 al=0.80  Delta(cross)=18.920
+L=16 type=5 al=1.00  Delta(cross)=59.215
+L=20 type=0 al=1.00  Delta(cross)=4.058
+L=20 type=1 al=1.00  Delta(cross)=5.636
+L=20 type=2 al=0.80  Delta(cross)=11.612
+L=20 type=5 al=1.00  Delta(cross)=59.216
+# every spatial plaquette -1 (type 2, alpha = pi/2):
+L=8 type=2 al=1.57  Delta(cross)=0.996
+L=12 type=2 al=1.57  Delta(cross)=0.034
+L=16 type=2 al=1.57  Delta(cross)=0.001

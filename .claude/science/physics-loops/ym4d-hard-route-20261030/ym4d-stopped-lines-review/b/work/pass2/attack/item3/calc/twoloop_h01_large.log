@@ -1,0 +1,6 @@
+s=8  F(s)=-1.266728620  F2(s)=-0.625622308  -F2=0.625622  W2(0)/s^4=-0.79669093  [raw -0.625012 -0.623181] parts {'quart': np.float64(22.386601), 'sun': -27.17113, 'dumb': np.float64(-0.0), 'haar': np.float64(3.98696), 'fp': np.float64(0.000877)}  17.0s
+s=10  F(s)=-1.374603377  F2(s)=-0.621772270  -F2=0.621772  W2(0)/s^4=-0.81924642  [raw -0.621211 -0.619528] parts {'quart': np.float64(37.72964), 'sun': -43.551676, 'dumb': np.float64(-0.0), 'haar': np.float64(5.00233), 'fp': np.float64(0.00046)}  49.0s
+s=12  F(s)=-1.456641840  F2(s)=-0.622708577  -F2=0.622709  W2(0)/s^4=-0.83417656  [raw -0.622174 -0.620571] parts {'quart': np.float64(56.836722), 'sun': -63.683714, 'dumb': np.float64(-0.0), 'haar': np.float64(6.012545), 'fp': np.float64(0.000271)}  127.4s
+      193.54 real       191.33 user         1.05 sys
+           933445632  maximum resident set size
+           534627720  peak memory footprint

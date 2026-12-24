@@ -1,0 +1,17 @@
+noise=0.05   L=16 type=1 al=1.00 direct starts: S(x,1)=1176.575 2Efree=2329.047 Delta=24.103
+noise=0.05   round 1: S(x,1)=1176.569 2Efree=2329.047 Delta=24.091 (last Coulomb F=232.99)
+noise=0.05   round 2: S(x,1)=1176.569 2Efree=2329.047 Delta=24.091 (last Coulomb F=229.24)
+noise=0.05 L=16 type=1 al=1.00  Delta(cross)=24.091
+noise=0.3   L=16 type=1 al=1.00 direct starts: S(x,1)=1177.230 2Efree=2329.047 Delta=25.414
+noise=0.3   round 1: S(x,1)=1176.483 2Efree=2329.047 Delta=23.919 (last Coulomb F=233.36)
+noise=0.3   round 2: S(x,1)=1176.426 2Efree=2329.047 Delta=23.805 (last Coulomb F=230.56)
+noise=0.3 L=16 type=1 al=1.00  Delta(cross)=23.805
+noise=0.05   L=16 type=2 al=0.80 direct starts: S(x,1)=1787.318 2Efree=3526.648 Delta=47.989
+noise=0.05   round 1: S(x,1)=1771.048 2Efree=3523.172 Delta=18.925 (last Coulomb F=139.31)
+noise=0.05   round 2: S(x,1)=1771.046 2Efree=3523.172 Delta=18.921 (last Coulomb F=45.46)
+noise=0.05 L=16 type=2 al=0.80  Delta(cross)=18.921
+noise=0.3   L=16 type=2 al=0.80 direct starts: S(x,1)=1787.318 2Efree=3522.513 Delta=52.123
+noise=0.3   round 1: S(x,1)=1766.592 2Efree=3519.637 Delta=13.546 (last Coulomb F=113.35)
+noise=0.3   round 2: S(x,1)=1766.580 2Efree=3519.627 Delta=13.532 (last Coulomb F=51.02)
+noise=0.3 L=16 type=2 al=0.80  Delta(cross)=13.532
+( for sp in "1 1.0" "2 0.8"; do; for nz in 0.05 0.3; do; set -- ${=sp};  16 $)  140.59s user 0.20s system 99% cpu 2:21.02 total

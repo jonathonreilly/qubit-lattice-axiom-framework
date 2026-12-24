@@ -1,0 +1,2029 @@
+3 # What might move four-dimensional Yang–Mills
+7 # The answer for the owner
+19 # The shortest statements I would now try to prove on the Wilson law
+33 # A positive integral for the actual Wilson fold
+47 # A test on two ordinary samples
+61 # A new one-box test that only measures states at rest
+81 # The most useful new route I found
+101 # How far can the measurement be restricted?
+117 # What the same test says about the states it leaves
+125 # A shift test with numbers attached
+131 # A local removal that can be priced before smoothing
+143 # A result on the original SU(2) lattice
+167 # The shortest route from a fine Wilson box
+177 # A continuum test without a finite-volume seed
+203 # What a gapless theory would cost at low temperature
+221 # What the trace can miss
+233 # How much trace weight would suffice?
+246 # An ordinary three-point measurement of the missing amount
+259 # What a gapless infrared limit would have to be
+269 # How many other fields can be hiding?
+279 # Finite rank at every power, at every physical radius
+293 # The filter can be chosen after seeing the data
+304 # An estimate that also allows local changes of the action
+323 # One observable and the cost of missing a state
+333 # Which estimates are still worth attacking
+354 # An all-orders comparison to check
+377 # Where the nonabelian interaction has to appear
+400 # What the construction covers
+404 # What survives of the free conservation laws
+413 # A rate for every fixed correlation and product coefficient
+435 # What the new definition buys at short distances
+441 # The longer way to a three-point test
+449 # A size test on spin two
+465 # One positive tail measures the spin-two threshold
+482 # What would count
+497 # How the problems are giving way
+513 # Where the tools could enter
+551 # Which analogies led to calculations here?
+562 # Two short tests of the analogy
+579 # Route notes and dependencies
+589 # How to check the new pair test
+603 # How to check the geometric mean
+616 # How to check the null argument
+664 # What changed on the existence side
+688 # A test on thermal pressure alone
+713 # A new target for ordinary partition functions
+722 # The simplest one-length implication I found
+736 # A measured decay bound and what is missing
+748 # Earlier propagation estimates
+759 # A fixed number of measurements without the logarithm
+763 # The shortest route to the new lattice test
+769 # A second gap test that drops the scalar spectrum
+773 # What can be done about short distances
+779 # Separating phases from low energies
+783 # What is known here about the slowest state
+798 # Two bounds before the cutoff is removed
+811 # The infrared pressure estimates
+827 # A guide to the spectral argument
+842 # A shorter argument for infrared pressure
+856 # Matching the two SU(2) cutoffs
+875 # Earlier experiments on seams and entropy
+897 # Experiment I · preserve the states while removing links
+903 # I.1 · The observation and the two masses
+942 # I.2 · One time step sees the full family
+954 # I.3 · A refill that needs no good-link flag
+998 # I.4 · Removing links chosen independently of the field
+1027 # Experiment II · cut off the energies of spatial boxes before joining them
+1035 # II.1 · A finite-cutoff comparison
+1090 # II.2 · How many local states are paid for
+1118 # II.3 · An actual subspace on one slice
+1144 # Experiment III · reflect two coordinates together
+1148 # III.1 · A partition function with two readings
+1168 # III.2 · What quantity does (18) see?
+1207 # III.3 · A surface estimate on the SA boxes
+1222 # III.4 · Intersections and a single observation that works for the trace
+1245 # III.5 · The very short sizes independent of the SA input
+1336 # III.6 · A nearly sharp spatial count
+1363 # III.7 · A lower bound from the same Wilson law
+1393 # III.8 · Matching the coefficient of the boundary contribution
+1473 # III.9 · Share the relative frames instead
+1587 # Experiment IV · construct the side spaces from square slabs
+1593 # IV.1 · Statement and the tensor to keep
+1614 # IV.2 · Two crossings, including the diagonal
+1644 # IV.3 · Construction and error propagation
+1694 # Experiment V · count the obstruction while the size grows
+1700 # V.1 · The two formulas
+1721 # V.2 · Coverage before choosing coordinates
+1745 # V.3 · Measure and the small singular values
+1787 # V.4 · Multiplicity where it matters
+1812 # V.5 · The transverse integral
+1865 # V.6 · The central integral and its coefficient
+1891 # V.7 · Checking the vacuum by a long cylinder
+1940 # V.8 · The joint counting measure
+1986 # Experiment VI · can the ultraviolet obstruction reach the physical family?
+2004 # VI.1 · Which SA inputs and which family
+2045 # VI.2 · Reduction to a cold integral
+2094 # VI.3 · A flat calculation with the actual block paths
+2130 # VI.4 · The determinant correction is extensive up to a vanishing error
+2184 # VI.5 · Matching a stopped integral
+2229 # VI.6 · Subtracting the pressure without knowing it
+2282 # Experiment VII · see the states through the blocking
+2302 # VII.1 · A measurement inequality
+2326 # VII.2 · Recover the spatial holonomy tuple at the noise scale
+2402 # VII.3 · The price of a label, including stabilizers
+2446 # VII.4 · No alignment or shape restriction within a compact aspect range
+2463 # VII.5 · A twist in the closing slab
+2536 # Experiment VIII · recovering other temperatures from a thermal circle
+2540 # VIII.1 · An abstract calculation
+2571 # VIII.2 · What can be multiplied
+2609 # VIII.3 · The multiplicities in (102)
+2644 # VIII.4 · Another prediction on the tuned family
+2672 # VIII.5 · The local volume parameter
+2720 # VIII.6 · A set of tests with a known thermal law
+2816 # VIII.7 · Counting every copy
+2902 # Experiment IX · the edge of the spectrum
+2912 # IX.1 · Testing a rare vacuum event in a periodic cube
+2933 # IX.2 · A local operator test sufficient for the upper edge
+2979 # IX.3 · Preparing asymptotics uniform over patches
+3019 # IX.4 · Rotation insertions and three local spaces
+3093 # IX.5 · Recovering the operator bound from the thermal test
+3125 # IX.6 · A fine counting consequence
+3151 # Experiment X · recover a twist from a periodic probability
+3155 # X.1 · Which direction of comparison?
+3177 # X.2 · The conditional laws actually available
+3208 # X.3 · A one-step comparison for arbitrary measurable sets
+3264 # X.4 · Two channels through arbitrarily many levels
+3281 # X.5 · A submeasure on the stopped torus
+3356 # X.6 · Flipping just one of the two bands
+3433 # X.7 · A decision at fixed physical sizes
+3467 # Experiment XI · make a light state pay to cross the box
+3484 # XI.1 · A positive-kernel test
+3523 # XI.2 · Where to charge a rare event
+3566 # XI.3 · Steps along commuting spatial holonomies
+3597 # XI.4 · Reaching the commuting path
+3638 # XI.5 · A barrier visible to every near-top vector
+3673 # XI.6 · Paying for the entire displacement
+3729 # Experiment XII · can a vacuum split at a fixed spatial size?
+3745 # XII.1 · What changes when the box grows
+3768 # XII.2 · A probability bound independent of the total side
+3817 # XII.3 · A vacant collar with positive density
+3873 # XII.4 · Cutting the records and retaining the two tests
+3929 # Experiment XIII · retain the spectrum using only ordinary link probabilities
+3933 # XIII.1 · What the observation measures
+3964 # XIII.2 · A short enlargement of a slice
+4005 # XIII.3 · Forgetting the early history
+4055 # XIII.4 · A common space, with a bound on the missing states
+4092 # XIII.5 · A finite probability table equivalent to the SA entrance
+4157 # Experiment XIV · a test without diagonalizing any matrices
+4161 # XIV.1 · The limiting curves
+4196 # XIV.2 · How much independence suffices?
+4225 # XIV.3 · A test on the probability of two sets of ordinary measurements
+4275 # Experiment XV · what is a state in the limiting probability law?
+4279 # XV.1 · Statement and preparation
+4320 # XV.2 · Constructing the measurable variables
+4351 # XV.3 · Time continuity and ordinary cuts
+4362 # XV.4 · What two cuts determine
+4398 # XV.5 · Taking a margin to zero
+4425 # Experiment XVI · sufficient information at a single fixed mesh
+4429 # XVI.1 · The assertion and the first change in the proof
+4474 # XVI.2 · Swapping just the records
+4523 # XVI.3 · Paying a polynomial for the unknown early return
+4556 # Experiment XVII · finitely many symbols per link, including the pressure
+4560 # XVII.1 · Local factors for the action with holes
+4579 # XVII.2 · One finite partition for every size and cutoff
+4606 # XVII.3 · The finite-alphabet test
+4631 # XVII.4 · A partition sum with common weights
+4672 # XVII.5 · Letting the real weights settle
+4695 # Experiment XVIII · integrating full Haar with a thin set of pins
+4701 # XVIII.1 · Statement and scope of the pins
+4733 # XVIII.2 · Which variables are exceptional?
+4757 # XVIII.3 · Paying for a whole component at fixed exterior
+4803 # XVIII.4 · Convexity where integration is still required
+4830 # XVIII.5 · A mixed difference after the small variables are integrated
+4857 # XVIII.6 · Summing all the records
+4911 # XVIII.7 · The lift of the integrated set
+4938 # Experiment XIX · where the missing pressure goes
+4990 # Experiment XX · classical information that pays for spectral entropy
+4994 # XX.1 · The inequality on a circle
+5034 # XX.2 · Allowing errors in the observations
+5048 # XX.3 · Use one grid of symbols
+5104 # XX.4 · The three losses from extending a box
+5132 # XX.5 · Trading numbers of measurements for rates of decay
+5208 # Experiment XXI · a wall inequality in the actual Wilson measure
+5226 # XXI.1 · The kernel problem
+5252 # XXI.2 · A positive operator from disjoint matchings
+5288 # XXI.3 · Return the exact zero source and its tangent
+5325 # XXI.4 · Reflection, arbitrary periods and tails
+5352 # Experiment XXII · the signed stiffness on a subexponential range
+5364 # XXII.1 · Variables, tails and conventions
+5390 # XXII.2 · A local limit with no rate needed
+5409 # XXII.3 · The current estimate to be proved
+5428 # XXII.4 · Integrate the massive variables with derivative control
+5473 # XXII.5 · Conditional angle convexity and the cost of the interior variance
+5498 # XXII.6 · Two-form currents and their first derivative
+5529 # XXII.7 · Two Green functions against the true unconditioned law
+5585 # XXII.8 · Removing the common angle without a mass term
+5611 # XXII.9 · The first derivative in the Green norm
+5657 # XXII.10 · Recover the sum and the actual curvature
+5731 # Experiment XXIII · make the cost of a column grow only linearly in height
+5751 # XXIII.1 · An independent kernel for the same comparison
+5789 # XXIII.2 · Use the second derivative everywhere and the whole tilt on a good set
+5829 # XXIII.3 · Uniformity bookkeeping for the signed response
+5850 # XXIII.4 · A number actually paid by a large-width doubling
+5877 # Experiment XXIV · charge the entropy to one classical observation with coefficient two
+5889 # XXIV.1 · Proof by an operator tangent comparison
+5934 # XXIV.2 · Measure the losses separately
+5961 # XXIV.3 · Stability without a resolution-dependent entropy constant
+5989 # XXIV.4 · Changing the separation
+6002 # Experiment XXV · pay for copying a cube in bits of information
+6011 # XXV.1 · An entropy lemma on a circle
+6063 # XXV.2 · A local extension inequality on ordinary symbols
+6122 # XXV.3 · What an optimal extension measures
+6187 # Experiment XXVI · lifting through a change in geometry
+6191 # XXVI.1 · A statement for two arrays, before any gauge theory
+6219 # XXVI.2 · Three facts proving the assertion
+6266 # XXVI.3 · One step including the raw variables
+6290 # XXVI.4 · A pair of local maps for Wilson blocking
+6372 # XXVI.5 · Four explicit variations, with no rate
+6400 # Experiment XXVII · descending an untwisted law to a twisted one
+6406 # XXVII.1 · A one-sided comparison with arbitrary additional mass
+6441 # XXVII.2 · Local sampling on the largest shape suffices
+6462 # XXVII.3 · The periods and the cold conditioning
+6506 # XXVII.4 · All twists at physical size
+6545 # Experiment XXVIII · a converse comparison on shrinking boxes
+6549 # XXVIII.1 · When four cuts work both ways
+6578 # XXVIII.2 · A conditional-law test that can be transported locally
+6620 # XXVIII.3 · The raw twisted measures
+6653 # XXVIII.4 · An untwisted formula for the twisted mass
+6694 # Experiment XXIX · the absolute ultraviolet mass of a nonzero twist
+6698 # XXIX.1 · Periods of a common cover
+6713 # XXIX.2 · A rectangular root formula
+6750 # XXIX.3 · The orbits and the transverse determinant
+6822 # XXIX.4 · Shape dependence without any divisibility restriction
+6893 # XXIX.5 · Magnetic spectrum by electric character
+6922 # XXIX.6 · Upper bound on the splitting
+6955 # Experiment XXX · resolving the magnetic doublet
+6967 # XXX.1 · Detecting an expensive change
+6987 # XXX.2 · A signed thermal estimate at three separations
+7018 # XXX.3 · A lower bound on rare *events* in the magnetic law
+7040 # XXX.4 · Passing between the two flat families
+7091 # Experiment XXXI · one joint law on the half-time rectangle
+7127 # XXXI.1 · Dissemination on the correct geometry
+7161 # XXXI.2 · Restriction to repeated values needs a pointwise identity
+7206 # XXXI.3 · Payment by successive vacancies
+7246 # XXXI.4 · Chart coordinates and the short mass
+7273 # XXXI.5 · Locality and reading just the ordinary symbols
+7324 # Experiment XXXII · a wider slab and a shorter proof
+7337 # XXXII.1 · The price for fixing one spin
+7355 # XXXII.2 · Absorb the long wavelength correction
+7404 # XXXII.3 · Uniform window
+7416 # Experiment XXXIII · a length read directly from the ordinary pressure
+7464 # Experiment XXXIV · what **any** local measurement can see before the coupling becomes strong
+7468 # XXXIV.1 · Statement
+7503 # XXXIV.2 · An approximation in variation at the top
+7520 # XXXIV.3 · Removing the background on a patch
+7555 # XXXIV.4 · The finite torus costs little locally
+7583 # XXXIV.5 · The remaining quotient
+7595 # Experiment XXXV · a sharp eighth-power test for the weak alternative
+7606 # XXXV.1 · Linear information on loops
+7629 # XXXV.2 · Rotation kills one whole degree
+7638 # XXXV.3 · A bounded probe
+7655 # XXXV.4 · Eliminating the unknown tests
+7694 # Experiment XXXVI · read a scalar insertion through the ordinary probability
+7698 # XXXVI.1 · Hypotheses and assertion
+7745 # XXXVI.2 · Which part to normalize
+7791 # XXXVI.3 · The score is never multiplied
+7816 # Experiment XXXVII · recover a connected two-point function
+7852 # Experiment XXXVIII · an absolute weak two-point coefficient
+7863 # XXXVIII.1 · Compare moments to higher accuracy than the answer
+7889 # XXXVIII.2 · Restore the full Gaussian locally
+7908 # XXXVIII.3 · Which powers survive
+7945 # Experiment XXXIX · compare a local test across an arbitrary change of period
+7986 # Experiment XL · a weak measurement in an arbitrarily large volume
+8003 # XL.1 · How to move many insertions without multiplying by a fine volume
+8024 # XL.2 · A local Gaussian integral with fixed boundary links
+8052 # XL.3 · Estimating the harmonic part
+8105 # XL.4 · The subtraction and the product
+8134 # Experiment XLI · change a weak period with unbounded insertions
+8147 # XLI.1 · Proof with half-integer cuts
+8182 # Experiment XLII · one side of the October tuning problem
+8195 # XLII.1 · Exact October inputs
+8209 # XLII.2 · A single stencil for the scalar
+8230 # XLII.3 · Test both ways in which the period can grow
+8274 # XLII.4 · Why the selected phase cannot evade the test
+8301 # Experiment XLIII · exclude the other escape by using one chart three times
+8313 # XLIII.1 · Which extra hypotheses and which witness
+8363 # XLIII.2 · From the grid to averages
+8390 # XLIII.3 · Place the comparison near a putative escape
+8433 # Experiment XLIV · what the two-sided comparison buys
+8437 # XLIV.1 · Bounded pressure and an aligned finite-volume gap
+8473 # XLIV.2 · A common test for the two entrances
+8512 # Experiment XLV · the finite-size derivative in the bare coupling
+8516 # XLV.1 · An improved signed comparison on arbitrary rectangles
+8560 # XLV.2 · A common subtraction at fixed physical scale
+8588 # XLV.3 · Stability under a bare shift
+8619 # Experiment XLVI · a scalar with zero curvature form
+8623 # XLVI.1 · Version for a general starting row
+8651 # XLVI.2 · The gas estimate with a smaller input
+8677 # XLVI.3 · The derivative estimate for the gas
+8693 # XLVI.4 · Closing the two bounds for the cold part
+8720 # XLVI.5 · Reading an old label at today's scale
+8751 # XLVI.6 · A cancellation between actual observables
+8778 # Experiment XLVII · differentiate the scale, including at a change of the record
+8786 # XLVII.1 · A finite linear measurement of the running coefficient
+8800 # XLVII.2 · One-step hypotheses for a different starting density
+8810 # XLVII.3 · The derivative identity
+8849 # XLVII.4 · Subtracting the volume term
+8871 # Experiment XLVIII · remove the exceptional fields, then change the initial action
+8884 # XLVIII.1 · A route all the way to the cold restriction
+8913 # XLVIII.2 · The cold interpolation
+8934 # XLVIII.3 · Continuing the prefix without assuming a slope law for the path
+8953 # Experiment XLIX · convergence of the classical action under further subdivision
+8964 # XLIX.1 · Form-zero insertions on a fixed number of cold steps
+8993 # XLIX.2 · A one-sided comparison at zero temperature
+9031 # Experiment L · identify the entire pressure curve up to one change of units
+9035 # L.1 · Statement and hypotheses
+9053 # L.2 · A fixed number of remaining steps at different depths
+9059 # L.3 · Matching two sequences
+9110 # L.4 · Eliminate the period in the logarithm
+9129 # L.5 · Fix the remaining length unit
+9142 # Experiment LI · the bridge from an SA test to the October test
+9144 # LI.1 · Which SA choices are covered
+9150 # LI.2 · An independent lower bound on the length, using only a starting run
+9167 # LI.3 · A common real observation on the two layers
+9201 # LI.4 · The actual S3(a) implication
+9248 # Experiment LII · shorter checks on the proof of (483)
+9252 # LII.1 · Bounds on cubical excess and the first crossing
+9279 # LII.2 · Compactness with no estimate on products of insertions
+9297 # Experiment LIII · a two-point bridge and a measurement of the stress coefficient
+9318 # LIII.1 · Bare coefficient of one normalized stress reading
+9342 # Experiment LIV · compare full marked experiments on a fixed cube
+9346 # LIV.1 · Match at fixed bare shifts
+9365 # LIV.2 · The frame at different depths
+9387 # LIV.3 · A common alphabet of records
+9408 # Experiment LV · recovering a density on exact repetitions
+9412 # LV.1 · A finite comparison
+9462 # LV.2 · The actual densities satisfy the hypotheses
+9490 # Experiment LVI · the pressure carried by a repeated state
+9516 # LVI.1 · Bad components on the short tori
+9540 # LVI.2 · A whole orbit at once
+9572 # LVI.3 · Matching the rectangular partition functions
+9595 # Experiment LVII · thermal partition functions with the cutoff removed
+9597 # LVII.1 · Bare shifts in the twisted experiment
+9627 # LVII.2 · All rectangles
+9665 # Experiment LVIII · the finite-volume spectrum as a function of the spatial periods
+9694 # Experiment LIX · connecting rare events without subtracting the truncation error
+9696 # LIX.1 · Two local readings
+9722 # LIX.2 · A cold refinement in a twist
+9748 # LIX.3 · Positive mass on the actual repeated argument
+9777 # LIX.4 · Simplicity on rational aspect rays
+9811 # Experiment LX · information in one long cross-section
+9815 # LX.1 · One residual quantity
+9844 # LX.2 · Shortening one period in relative entropy
+9861 # LX.3 · Cutting into many pieces, then cutting again
+9919 # LX.4 · A sign question for a single face
+9961 # Experiment LXI · detecting a second vacuum by alternating a weak source
+9967 # LXI.1 · Statement
+9978 # LXI.2 · Why the sign change costs quadratically in a box that splits
+10011 # LXI.3 · The nearby box can change its mind once
+10035 # LXI.4 · Transfer the two-source test
+10059 # LXI.5 · A test that wraps in two directions
+10095 # Experiment LXII · a local sampler that preserves small probabilities
+10099 # LXII.1 · The statement on a cube
+10115 # LXII.2 · Logarithms of the shortened probabilities
+10150 # LXII.3 · Assembling the draw and recovering its inputs
+10167 # LXII.4 · Intersecting collars
+10210 # Experiment LXIII · erase a patch of a perfectly remembered measurement
+10214 # LXIII.1 · A local reference
+10242 # LXIII.2 · Geometry and the available data
+10261 # LXIII.3 · The probability comparison
+10281 # Experiment LXIV · every bounded spatial rectangle
+10289 # LXIV.1 · A local law of a possible counterexample
+10315 # LXIV.2 · The covering argument
+10335 # Experiment LXV · no spatial volume in the cost of one patch
+10339 # LXV.1 · The repeated-time estimate
+10371 # LXV.2 · Application to arbitrary large periods
+10397 # Experiment LXVI · the price of repeating information and the price of a patch
+10401 # LXVI.1 · Saturation in the time direction
+10429 # LXVI.2 · Two directions of a local comparison
+10444 # LXVI.3 · What the constants in the cube comparison cost
+10466 # LXVI.4 · From a decoder on the cube to the actual law
+10501 # Experiment LXVII · two directions of analyticity give a spectral cone
+10505 # LXVII.1 · Statement and geometry
+10523 # LXVII.2 · A measure analytic in one variable at a time
+10552 # LXVII.3 · Getting a joint analytic density
+10566 # LXVII.4 · Excluding the low end of the spectrum
+10605 # Experiment LXVIII · a shear of arbitrary pitch
+10609 # LXVIII.1 · Geometry and the bound
+10640 # LXVIII.2 · A positive transfer without symmetry
+10677 # LXVIII.3 · Uniform local control on a shifted torus
+10713 # LXVIII.4 · Erasing the comparison with independent windows
+10726 # Experiment LXIX · comparing the same long cylinder in two frames
+10730 # LXIX.1 · A lower bound on the normalized winding trace
+10750 # LXIX.2 · The two-height transfer with the correct normalization
+10773 # LXIX.3 · The same short vector with a sloping long period
+10823 # Experiment LXX · a strict loss in the pressure per unit length
+10841 # LXX.1 · The two analytic bounds used in the proof
+10880 # LXX.2 · First interpolation, with the shift held fixed
+10920 # LXX.3 · Second interpolation, across zero shear
+10963 # Experiment LXXI · a subcubic infrared bound
+10977 # LXXI.1 · Keeping the vacuum terms
+11015 # LXXI.2 · What has changed
+11032 # Experiment LXXII · erase part of an arbitrary test
+11036 # LXXII.1 · The local experiment
+11074 # LXXII.2 · Comparison at fixed positive mass
+11096 # LXXII.3 · An additive bound
+11122 # Experiment LXXIII · exterior squares on a shifted cylinder
+11126 # LXXIII.1 · Uniform lower bounds before taking a long limit
+11163 # LXXIII.2 · The cost of avoiding a local exchange
+11217 # Experiment LXXIV · analyticity in the orientation of one period
+11221 # LXXIV.1 · A rotated version of (587)
+11237 # LXXIV.2 · A lemma on a sequence of analytic functions
+11250 # LXXIV.3 · The short-vector surface
+11295 # Experiment LXXV · where a large momentum at low energy could hide
+11299 # LXXV.1 · The two unwrapped directions
+11310 # LXXV.2 · Invisibility after leaving a strip unread
+11340 # LXXV.3 · Products, and a limitation
+11349 # Experiment LXXVI · stability of the whole experiment on a slit cylinder
+11360 # LXXVI.1 · Marking a fixed bounded part
+11371 # LXXVI.2 · Analytic control of a marked ratio
+11383 # LXXVI.3 · A slit of any positive scaled width
+11392 # Experiment LXXVII · a normalization test at high temperature
+11396 # LXXVII.1 · Statement and choice of rectangles
+11427 # LXXVII.2 · Treating flat holonomies at unequal lengths
+11456 # LXXVII.3 · Summing the modes
+11479 # LXXVII.4 · Extending the rectangle in three directions
+11503 # Experiment LXXVIII · counting states by momentum residues
+11507 # LXXVIII.1 · Equipartition with many characters
+11528 # LXXVIII.2 · A logarithmic counting law
+11574 # Experiment LXXIX · a joint spectrum for rational translations
+11578 # LXXIX.1 · Shape statement
+11610 # LXXIX.2 · Identification on a cover
+11628 # LXXIX.3 · The rational labels before the extra estimate
+11640 # Experiment LXXX · forcing integer momenta by comparing reciprocal shifts
+11644 # LXXX.1 · The two neighboring denominators
+11666 # LXXX.2 · An arithmetic lemma for a positive atomic trace
+11693 # LXXX.3 · The integer spectrum
+11716 # Experiment LXXXI · actual signed momenta on the cutoff sequence
+11720 # LXXXI.1 · A finite grid inequality
+11742 # LXXXI.2 · Intermediate shifts
+11789 # LXXXI.3 · A complete sequence of spatial refinements
+11811 # Experiment LXXXII · arbitrary periods and arbitrary microscopic shifts
+11815 # LXXXII.1 · Odd diagonal heights
+11833 # LXXXII.2 · Doubling an atom
+11865 # LXXXII.3 · Removing the bounded-order alternatives
+11880 # LXXXII.4 · Two overlapping grids
+11918 # Experiment LXXXIII · removing the last divisibility conditions from the joint spectrum
+11922 # LXXXIII.1 · Statement and an offset trace
+11957 # LXXXIII.2 · All offsets from almost all of them
+11964 # LXXXIII.3 · Induction and identification
+12002 # Experiment LXXXIV · a quantitative price for momentum
+12006 # LXXXIV.1 · Statement and quantitative length control
+12035 # LXXXIV.2 · The reciprocal change of angle
+12047 # LXXXIV.3 · Measuring one coefficient
+12083 # Experiment LXXXV · analytic continuation of the sector determinants
+12087 # LXXXV.1 · The thermal determinants
+12125 # LXXXV.2 · Why the roots really control the linear term
+12156 # LXXXV.3 · Exact sectors and non-disappearance
+12177 # Experiment LXXXVI · identifying actual ultraviolet states by congruences
+12181 # LXXXVI.1 · The target limit
+12202 # LXXXVI.2 · A polynomial height bound in a shrinking unit
+12217 # LXXXVI.3 · A growing list of exact fractions
+12267 # LXXXVI.4 · The determinant on the repeated skew fields
+12297 # LXXXVI.5 · Recovering integers from many moduli
+12313 # LXXXVI.6 · The continuum counting measure in box units
+12343 # Experiment LXXXVII · keeping the electric quantum numbers as well
+12347 # LXXXVII.1 · Moving the signs with the lattice
+12370 # LXXXVII.2 · Recovering the joint trace at rational fractions
+12388 # LXXXVII.3 · An offset argument without normality
+12418 # LXXXVII.4 · How each electric sector fills up
+12445 # Experiment LXXXVIII · a direction and all the states that propagate in it
+12449 # LXXXVIII.1 · Geometry used below
+12474 # LXXXVIII.2 · The Markov operator of a displaced step
+12508 # Experiment LXXXIX · a determinant estimate for a nonsymmetric cylinder
+12510 # LXXXIX.1 · The real estimate
+12545 # LXXXIX.2 · A change of law of bounded cost per pair
+12577 # LXXXIX.3 · Paying for the large rows
+12586 # Experiment XC · analytic estimates for the three frames
+12588 # XC.1 · Masses on the indicated grids
+12604 # XC.2 · The uniform growth exponent
+12624 # XC.3 · What is determined by the zeros
+12636 # Experiment XCI · the exponents of the long translations
+12638 # XCI.1 · Recovering frequencies from continuous length data
+12672 # XCI.2 · Projected exponents
+12678 # XCI.3 · Changing frames identifies the labels
+12701 # XCI.4 · Agreement to an arbitrarily high exponential accuracy
+12734 # Experiment XCII · an analytic obstruction to incompatible phases
+12738 # XCII.1 · A local lemma
+12756 # XCII.2 · One holomorphic approximation
+12785 # XCII.3 · A disk using more than one direction
+12845 # Experiment XCIII · a linear price on every compact range
+12890 # Experiment XCIV · a slope independent of all box lengths
+12953 # Experiment XCV · two complex length variables at once
+12959 # XCV.1 · The real short vector
+12974 # XCV.2 · The pair of lengths
+13000 # XCV.3 · An elementary continuation on a cross
+13016 # XCV.4 · Bounds after continuation
+13035 # Experiment XCVI · continuation without a preferred eigenvalue
+13037 # XCVI.1 · Some elementary facts about lists of roots
+13046 # XCVI.2 · Resolving the ambiguity of a logarithm
+13079 # XCVI.3 · Gluing
+13093 # Experiment XCVII · approaching the physical speed
+13095 # XCVII.1 · A uniform bound near the change of charts
+13143 # XCVII.2 · The bound with physical momentum
+13182 # Experiment XCVIII · a stronger infrared estimate from the angular continuation
+13197 # XCVIII.1 · The record and the two boundary estimates
+13249 # XCVIII.2 · The comparison in the common scale
+13278 # XCVIII.3 · Excluding distant records
+13294 # Experiment XCIX · two positive transfer directions suffice at a large boost
+13298 # XCIX.1 · The diagonal list
+13328 # XCIX.2 · The tube, including the diagonal case
+13357 # XCIX.3 · Applying the bound to the continued list
+13394 # Experiment C · the endpoint of the one-direction estimate
+13432 # Experiment CI · a nonzero bound even at the smallest moving momentum
+13460 # Experiment CII · a limit in which the angle dependence disappears
+13464 # CII.1 · Thermal pressures at a real momentum weight
+13505 # CII.2 · Why no extra reciprocal zero enters (717)
+13538 # CII.3 · Compactness at arbitrarily large aspect change
+13597 # CII.4 · What monotonicity survives
+13631 # Experiment CIII · angular variation with an error estimate
+13635 # CIII.1 · A small disk in a periodic strip
+13646 # CIII.2 · An estimate valid on every exact label
+13682 # CIII.3 · The pressure under a real displacement
+13707 # Experiment CIV · a quantitative comparison through many patches
+13711 # CIV.1 · Statement
+13739 # CIV.2 · A local realization of the two directions in (581)
+13763 # CIV.3 · Paying for a change of law on a restriction
+13814 # CIV.4 · Bounded local cost through a whole color
+13823 # Experiment CV · a lower bound that includes every zero momentum state
+13849 # Experiment CVI · area cost of changing the temporal center signs
+13883 # Experiment CVII · area cost for every center twist
+13897 # CVII.1 · Local trial bounds
+13912 # CVII.2 · Matching the readings of two trials
+13941 # CVII.3 · Changing one pair and preserving the local condition
+13995 # Experiment CVIII · why one magnetic pair is special
+13999 # CVIII.1 · Residual cost in a slab norm
+14041 # CVIII.2 · The gap and the trial estimate in that sector
+14056 # Experiment CIX · an estimate in terms of the actual change in the vacuum
+14067 # CIX.1 · The reference geometry
+14087 # CIX.2 · Uniformity of the local comparison
+14102 # CIX.3 · Local accounting with a growing initial scale
+14124 # Experiment CX · closing cost when even the cross section grows
+14128 # CX.1 · A logarithmic tail suffices for a price polynomial in size
+14161 # CX.2 · Two cost estimates
+14193 # Experiment CXI · a power saving on growing cubes before the fine limit
+14203 # CXI.1 · Real observations on a grid
+14212 # CXI.2 · The exact finite-cutoff normalization
+14233 # CXI.3 · Recovering the two real bounds
+14278 # CXI.4 · Keep the spectator lengths finite too
+14329 # Experiment CXII · one stress correlation detects every gapless sector
+14333 # CXII.1 · Statement
+14361 # CXII.2 · Bend the configuration by moving one end
+14389 # CXII.3 · Use translations to reach the entire chamber
+14421 # CXII.4 · Does it apply to the actual October object?
+14442 # Experiment CXIII · cancel the unknown phase means before the continuum limit
+14471 # CXIII.1 · Exactly two Wilson products
+14505 # Experiment CXIV · recover a factor of one half
+14516 # CXIV.1 · Two continuations of the same spatial coordinate
+14541 # CXIV.2 · A square root on the two slits
+14563 # CXIV.3 · Recover the time derivative on a plane
+14584 # Experiment CXV · one shear is enough, including the smear of row 2322
+14627 # CXV.1 · Which estimate in row 2322 would now suffice?
+14643 # Experiment CXVI · cancel every multiplicative normalization on the lattice
+14678 # CXVI.1 · Why there is just one coefficient
+14701 # Experiment CXVII · use the elementary Wilson plaquettes themselves
+14707 # CXVII.1 · The proposed bare measurement, with all coefficients
+14744 # CXVII.2 · Extra inputs retained on the very same family
+14763 # CXVII.3 · Why a different fixed stencil can afford all those derivatives
+14798 # CXVII.4 · A comparison for products, including products of errors
+14813 # CXVII.5 · Two explicit sections
+14832 # CXVII.6 · A diagonal pair that removes the scalar **and** the vector
+14879 # Experiment CXVIII · make a three-point test out of a two-point obstruction
+14883 # CXVIII.1 · An exact recursion with a third insertion
+14914 # CXVIII.2 · A sufficient propagation estimate
+14938 # Experiment CXIX · normalize the whole stress from the link measure
+14942 # CXIX.1 · Raw fields and allowed limits
+14960 # CXIX.2 · A relative sign from reflection positivity
+14986 # CXIX.3 · Absolute scale by the angular shell
+15002 # CXIX.4 · The trace from a local derivative
+15049 # Experiment CXX · ultraviolet controls on both sides of (802)
+15053 # CXX.1 · The entire first possible dependence on the character
+15074 # CXX.2 · Actual simultaneous leading terms for stress
+15124 # Experiment CXXI · a probability bound for old records in a large volume
+15144 # CXXI.1 · Filling inside a weak boundary on the original grid
+15161 # CXXI.2 · Pay only for the linked sites
+15187 # Experiment CXXII · a volume-uniform comparison of two derivatives
+15191 # CXXII.1 · Simultaneous parameter choices with strict room
+15204 # CXXII.2 · The path
+15241 # CXXII.3 · The perturbation and rare sites
+15270 # CXXII.4 · Compare the log moment with a shift of physical units
+15314 # Experiment CXXIII · the trace has the same mean in every phase for the SU(2) comparison
+15318 # CXXIII.1 · An ordinary bounded reading, on any large torus
+15343 # CXXIII.2 · The signed remainder at separated sites
+15367 # CXXIII.3 · First take the fine limit
+15428 # Experiment CXXIV · make every scalar improvement disappear
+15434 # CXXIV.1 · A local translation identity
+15470 # CXXIV.2 · Quantitative gap test
+15501 # Experiment CXXV · the positive part that carries translations
+15505 # CXXV.1 · From positive-time points to invariant measures
+15537 # CXXV.2 · What remains
+15607 # CXXV.3 · Two radial identities and endpoint moments
+15657 # Experiment CXXVI · read only spin two using price differences
+15661 # CXXVI.1 · Positive projection in the length variable
+15689 # CXXVI.2 · Formula at the cutoff
+15759 # Experiment CXXVII · a small operator at one length can suffice
+15791 # CXXVII.1 · The energy blocks
+15821 # CXXVII.2 · A charge identity tested in a compact interval
+15845 # Boundary values with heat on the outside
+15870 # Why the jump is local
+15899 # CXXVII.3 · Pay for high energies on every convolution
+15961 # Experiment CXXVIII · choose how to weight the high energies
+15965 # CXXVIII.1 · A profile inequality
+16013 # CXXVIII.2 · A single weighted slab without any scale logarithm
+16070 # Experiment CXXIX · what (873) asks for on the actual lattice
+16074 # CXXIX.1 · A smaller Hilbert space for the norm
+16080 # CXXIX.2 · A repeated product with fixed end words
+16106 # CXXIX.3 · Calibrate with two sides of a Euclidean time cut
+16129 # Experiment CXXX · one decorated cube instead of arbitrarily many powers
+16133 # CXXX.1 · A finite inequality for a sequence in a thin column
+16179 # CXXX.2 · Moving a reading in its tile
+16194 # CXXX.3 · A bounded-arity price for the infinite-volume norm
+16264 # Experiment CXXXI · a fixed-width slab with a universal threshold
+16268 # CXXXI.1 · Only the transition from low to high is expensive
+16315 # CXXXI.2 · A single decorated pattern for (886)
+16355 # Experiment CXXXII · the version with no change of torus
+16359 # CXXXII.1 · Matching the width
+16372 # CXXXII.2 · One time column
+16417 # Experiment CXXXIII · can we keep just pairs and triples?
+16421 # CXXXIII.1 · What to measure
+16453 # CXXXIII.2 · A bound with no division by the external vector
+16518 # CXXXIII.3 · A normalized version at the critical power
+16549 # Experiment CXXXIV · retain the entire filtration at short distances
+16570 # CXXXIV.1 · What the stronger October input actually says
+16587 # CXXXIV.2 · A definite metric and the inclusion correction
+16619 # CXXXIV.3 · From subsequences to all small real radii
+16634 # CXXXIV.4 · Removing the free ambiguity between scales
+16671 # CXXXIV.5 · How much the inverse can cost
+16724 # CXXXIV.6 · A high-energy reading of the actual fixed field
+16746 # Experiment CXXXV · complex time in every gap at once
+16756 # CXXXV.1 · Reflection and a one-variable parameter
+16779 # CXXXV.2 · Interpolation by analytic disks
+16813 # Experiment CXXXVI · one exterior field measures a whole product expansion
+16819 # CXXXVI.1 · Conventions and the error available as input
+16843 # CXXXVI.2 · Inverting a reflected pair
+16882 # CXXXVI.3 · A differentiable choice using no prior cuts
+16897 # CXXXVI.4 · Some leading coefficients determined
+16960 # Experiment CXXXVII · a fixed number of ordinary stress insertions at the natural power
+16966 # CXXXVII.1 · Two finite experiments
+17009 # CXXXVII.2 · Arbitrary cuts with a full count of norm exponents
+17063 # CXXXVII.3 · A family of configurations which admits the cuts
+17095 # CXXXVII.4 · The gain on a norm
+17144 # Experiment CXXXVIII · the space generated by momentum densities
+17155 # CXXXVIII.1 · A time-independent ambiguity
+17170 # CXXXVIII.2 · Cross a different insertion at a nonzero distance
+17189 # CXXXVIII.3 · Obtain the spatial stresses
+17196 # Experiment CXXXIX · an ordinary heat criterion with a universal constant
+17222 # CXXXIX.1 · Boosts built directly on (936)
+17271 # CXXXIX.2 · A strip for a pair, including the equal-time edge
+17324 # CXXXIX.3 · A charge at one scale bounds the next scale
+17375 # Experiment CXL · a quantitative gap at the measured length
+17388 # CXL.1 · A complex neighborhood of a long spacelike separation
+17443 # CXL.2 · Move only the high part of a truncated Gaussian
+17480 # CXL.3 · A fixed choice of the intervals
+17515 # Experiment CXLI · a single rate of vacuum readings
+17519 # CXLI.1 · Recover an empty interval
+17546 # CXLI.2 · One scalar per length, with no choice of exterior states
+17597 # Experiment CXLII · a failed bound from two cuts
+17625 # Experiment CXLIII · price a nonzero energy-momentum transfer
+17641 # CXLIII.1 · A large boost with controlled energy
+17658 # CXLIII.2 · Operators with a time filter
+17684 # CXLIII.3 · Pay for a narrow transverse momentum range
+17712 # CXLIII.4 · Reassemble in the original frame
+17766 # Experiment CXLIV · one power left for a single component
+17787 # CXLIV.1 · Recover all components needed on the annulus
+17815 # CXLIV.2 · Two radial calculations for the same cutoff
+17859 # CXLIV.3 · Close the contour estimate
+17901 # Experiment CXLV · only pairs and triples, with a logarithmic condition
+17933 # CXLV.1 · Where the projected norm can be used
+17942 # CXLV.2 · A different averaging interval for each intermediate band
+17987 # CXLV.3 · Sum the losses
+18021 # Experiment CXLVI · a long row and two short circles
+18041 # CXLVI.1 · Consequences of the blank measurement
+18081 # CXLVI.2 · The price of a stress in an unusual box
+18107 # CXLVI.3 · The exchange calculation
+18160 # CXLVI.4 · Paying for singletons
+18198 # CXLVI.5 · Recovering fixed continuum separations
+18236 # Experiment CXLVII · take the difference along the row
+18256 # CXLVII.1 · Why a single blank difference is enough
+18280 # CXLVII.2 · The gain on a single insertion without (994)
+18326 # CXLVII.3 · A derivative that cannot miss the threshold
+18359 # Experiment CXLVIII · an arbitrary sparse sequence of cylinders
+18375 # CXLVIII.1 · Choose the lengths in the right order
+18402 # CXLVIII.2 · The cost for a bounded number of transverse positions
+18410 # CXLVIII.3 · A replicated tile that still contains four rows
+18424 # CXLVIII.4 · Stagger the rows before estimating the differences
+18497 # CXLVIII.5 · Close the estimate before changing scale
+18537 # Experiment CXLIX · only the thermodynamic pressure
+18555 # CXLIX.1 · Assumption, geometry and blank bounds
+18596 # CXLIX.2 · A slab with a whole row in it
+18613 # CXLIX.3 · A compactly supported packet and a large translation character
+18669 # CXLIX.4 · Complex reflections and the two remaining layers
+18707 # CXLIX.5 · A packet of growing support still detects the gap
+18756 # Experiment CL · a bound at one inverse temperature
+18777 # CL.1 · A real integral for the signal
+18801 # CL.2 · Optimize the volume charged to one signal
+18835 # CL.3 · Keep the square root in a translation of a product
+18863 # CL.4 · One comparison without any long-distance extrapolation
+18887 # Experiment CLI · a logarithmic bound on actual product coefficients
+18897 # CLI.1 · How much can really be bought on this run?
+18928 # CLI.2 · Matching a product on a fine auxiliary grid
+18969 # CLI.3 · Interpolation with a growing order and a bounded geometry
+19005 # Experiment CLII · charging the unmarked volume only once, at a fixed mesh
+19015 # CLII.1 · A final estimate for nonidentical insertions
+19065 # CLII.2 · Combining the two members of each pair
+19132 # CLII.3 · Centering a pair at a prescribed site
+19145 # CLII.4 · Restoring the microscopic product
+19163 # CLII.5 · Passing a reflected square through the generic-position interface
+19200 # Experiment CLIII · a Hilbert norm product expansion through the logarithmic window
+19211 # CLIII.1 · Choosing the array
+19236 # CLIII.2 · The common correction and its two prices
+19274 # CLIII.3 · Pricing the two ends
+19324 # CLIII.4 · Off-grid interpolation for a square
+19339 # CLIII.5 · Keeping the first omitted dimension
+19386 # Experiment CLIV · a fixed price exponent before choosing the truncation
+19400 # CLIV.1 · Two small schedule parameters
+19424 # CLIV.2 · Different prices before and after matching
+19474 # CLIV.3 · The improvement for every fixed coefficient
+19507 # Experiment CLV · the exterior of a shrinking cluster
+19511 # CLV.1 · A crude polynomial bound on changing configurations
+19533 # CLV.2 · Two exterior points, including opposite rays
+19567 # CLV.3 · One external field can be included in the cluster
+19589 # Experiment CLVI · a special conformal vector field moves the measuring point
+19605 # CLVI.1 · Shell law
+19662 # CLVI.2 · The local terms
+19682 # CLVI.3 · Cancellation and finite iteration
+19738 # CLVI.4 · The limiting answer, for all slots and all output degrees
+19774 # Experiment CLVII · an exterior that surrounds the cluster
+19778 # CLVII.1 · Exterior continuation with a fixed power cost
+19822 # CLVII.2 · Moving a cut in the less favorable direction
+19846 # Experiment CLVIII · a single slot between two small words
+19850 # CLVIII.1 · The geometry
+19874 # CLVIII.2 · Returning two insertions to one
+19889 # CLVIII.3 · Unequal sides
+19907 # CLVIII.4 · A probe very far away
+19918 # CLVIII.5 · Recover every grade despite the cost of normalizing a probe
+19966 # Experiment CLIX · a local conformal calculation with a controlled error
+19997 # CLIX.1 · The compact estimate and a local vector estimate
+20029 # CLIX.2 · The two local charges in one reading
+20057 # Experiment CLX · a distance is nearly squared at each step
+20069 # CLX.1 · The transport on a finite space of labels
+20110 # CLX.2 · A recurrence for an orthogonal error
+20134 # CLX.3 · Iterate with bounded geometry
+20144 # CLX.4 · Return to the physical prescription
+20167 # Experiment CLXI · pass a surrounded pair through a conformal transformation
+20179 # CLXI.1 · A small complex neighborhood at subpower ratios
+20187 # CLXI.2 · A differential equation at an interior pair
+20208 # CLXI.3 · Move to a half-space
+20232 # Experiment CLXII · a first correction, as an identity on all separated readings
+20257 # CLXII.1 · Pass through the inner and outer boundaries
+20280 # CLXII.2 · What part of the integral is local?
+20309 # CLXII.3 · The off-diagonal convolution
+20352 # Experiment CLXIII · an explicit next term for a whole space of ordinary pairs
+20369 # CLXIII.1 · Which space and which normalization?
+20385 # CLXIII.2 · A tangential stress identity has no unknown weight
+20402 # CLXIII.3 · A mixed pair in fixed Ward units, and a different derivation
+20446 # Experiment CLXIV · remove the measured matrices on every pure stress word
+20460 # CLXIV.1 · A selection rule and a protected coefficient
+20480 # CLXIV.2 · What this determines at finite changes of scale
+20495 # Experiment CLXV · measure a translation using strictly spacelike transfers
+20499 # CLXV.1 · Conventions, domain, calibration
+20532 # CLXV.2 · A charge on tilted planes
+20563 # CLXV.3 · Remove the long cutoff and compute the multiplier
+20603 # Experiment CLXVI · separate the characteristic surface from its tip
+20615 # CLXVI.1 · A spatial square-integral bound
+20635 # CLXVI.2 · A no-pole wave estimate
+20678 # CLXVI.3 · The comparison at small and large transfer
+20717 # Experiment CLXVII · an infrared test on three ordinary stress insertions
+20730 # CLXVII.1 · Which low states have to be tested?
+20755 # Experiment CLXVIII · use both signs of a spacelike transfer
+20771 # CLXVIII.1 · Reduction to one patch
+20798 # CLXVIII.2 · A detector estimate and its use a second time
+20821 # CLXVIII.3 · Move the choice of cutoff after the size of the test
+20846 # Experiment CLXIX · what a loss of one power would have to exhibit
+20850 # CLXIX.1 · A large space at the borderline scaling
+20871 # CLXIX.2 · A transverse square-integral estimate with no opposite-energy cost
+20900 # CLXIX.3 · An exact commutator on each null plane
+20941 # Experiment CLXX · a small-frequency estimate even on normalized external vectors
+20945 # CLXX.1 · The extra data and a central operator
+20972 # CLXX.2 · Buy a narrow transverse-to-plane time interval
+21006 # CLXX.3 · Exclude the large part of the commutator
+21050 # CLXX.4 · The gain at small longitudinal frequency
+21063 # Experiment CLXXI · remove spacelike transfers, then use locality a second time
+21073 # CLXXI.1 · Angular inversion
+21095 # CLXXI.2 · A support lemma in two null coordinates and two transverse coordinates
+21119 # CLXXI.3 · Central commutators and the marked two-letter vector
+21139 # CLXXI.4 · A cancellation in normalized triples
+21150 # Experiment CLXXII · an actual infrared improvement in a three-point test
+21171 # CLXXII.1 · Realize (1184) with the same unnormalized local fields
+21187 # CLXXII.2 · Passage to sharp cuts on bounded configurations
+21194 # CLXXII.3 · Uniformity when one slot escapes
+21249 # Experiment CLXXIII · remove the scalar part of the normalization
+21266 # CLXXIII.1 · The two resolutions
+21289 # CLXXIII.2 · Three factors at nearly the same plane
+21303 # Experiment CLXXIV · quantitative commutation and the two energy cuts
+21317 # CLXXIV.1 · Translate in the thin layer
+21325 # CLXXIV.2 · Translate in ordinary spacetime
+21333 # CLXXIV.3 · The commutator in the two spaces
+21340 # Experiment CLXXV · repeat before normalizing
+21359 # CLXXV.1 · A compact transfer for each repeat
+21375 # CLXXV.2 · Move the repeated insertion past the local preparation
+21403 # CLXXV.3 · Recover the spacelike conclusion on the new space
+21412 # Experiment CLXXVI · descend to the curl pair
+21441 # Experiment CLXXVII · a positive power on strictly spacelike patches
+21456 # CLXXVII.1 · A finite-scale convention and the commutation estimates
+21483 # CLXXVII.2 · Prepare the spectral cutoff in advance
+21499 # CLXXVII.3 · The cutoff retains the prepared states
+21520 # CLXXVII.4 · A lowering operator with a controlled commutator
+21543 # CLXXVII.5 · Angular averaging and choice of the power
+21552 # Experiment CLXXVIII · a power improvement including the boundary in a charge measurement
+21564 # CLXXVIII.1 · Approximate the plane before contracting
+21597 # CLXXVIII.2 · A sharp input
+21611 # CLXXVIII.3 · A failed alternative using the pressure
+21616 # Experiment CLXXIX · make the support lemma quantitative
+21620 # CLXXIX.1 · A Fourier strip with an unbounded momentum coordinate
+21667 # CLXXIX.2 · An estimate away from a null plane
+21737 # CLXXIX.3 · The residual contact term
+21770 # Experiment CLXXX · a rate including sharp cuts
+21783 # CLXXX.1 · Bounded by powers of the continuation parameter
+21791 # CLXXX.2 · Larger displacements
+21818 # Experiment CLXXXI · a complete null ray for each direction
+21824 # CLXXXI.1 · A low-energy estimate for displaced words
+21857 # CLXXXI.2 · The directional formula
+21876 # CLXXXI.3 · Turn a nearly null observation into a vacuum estimate
+21916 # CLXXXI.4 · Reach the plane, with integrable decay
+21936 # CLXXXI.5 · Recover the total without a transverse sign change
+21965 # Experiment CLXXXII · exactly what the sign would buy
+21967 # CLXXXII.1 · A test of a proposed deduction
+21986 # CLXXXII.2 · A sufficient hypothesis just on Euclidean words
+22018 # CLXXXII.3 · Full power on an open set of four-momentum transfers
+22042 # Experiment CLXXXIII · the ultraviolet operator power at arbitrary energy
+22081 # Experiment CLXXXIV · a short-distance expansion on the entire energy interval
+22094 # CLXXXIV.1 · A column of differences
+22113 # CLXXXIV.2 · Time ties in a pair
+22142 # Experiment CLXXXV · can one measure a null integral by absorption?
+22148 # CLXXXV.1 · A finite detector
+22191 # CLXXXV.2 · A loss of one power in each decreasing arm
+22215 # CLXXXV.3 · Bounds with the two transfer filters
+22240 # CLXXXV.4 · Positivity at fixed virtuality after a finite correction
+22264 # Experiment CLXXXVI · two real preparations of one vector
+22268 # CLXXXVI.1 · Exterior vectors
+22293 # CLXXXVI.2 · A spectral cap at the null generator
+22328 # CLXXXVI.3 · Which sign tests suffice
+22349 # Experiment CLXXXVII · what a thin shear measurement sees on a prepared vector
+22353 # CLXXXVII.1 · A uniform estimate after projecting just one null frequency
+22381 # CLXXXVII.2 · Neighbors and separated points
+22413 # CLXXXVII.3 · A norm comparison and a shared approximation
+22446 # CLXXXVII.4 · A probe crossing the origin
+22471 # Experiment CLXXXVIII · a subtraction at the tip with a specified normalization
+22475 # CLXXXVIII.1 · Euclidean control at the tip
+22489 # CLXXXVIII.2 · Defining the two halves
+22512 # CLXXXVIII.3 · Changing the time axis of the prescription
+22527 # Experiment CLXXXIX · the two endpoint kernels
+22529 # CLXXXIX.1 · Cutting the interval
+22553 # CLXXXIX.2 · A useful special case of the rotation
+22564 # Experiment CXC · the upper frequency and the small tip
+22568 # CXC.1 · Parameters and the test with the prescribed derivatives
+22588 # CXC.2 · Proof of (1281)
+22625 # CXC.3 · The two restrictions on a moving product
+22675 # CXC.4 · The smooth remainder and the price of a short relative interval
+22722 # CXC.5 · Only the lower end on a polynomial center interval
+22755 # Experiment CXCI · the lower end and its normalization
+22759 # CXCI.1 · Justifying the sharp radius
+22774 # CXCI.2 · A polynomial center length is permitted
+22794 # CXCI.3 · Which terms survive
+22812 # CXCI.4 · A failed normalization, and the one that works
+22883 # CXCI.5 · Consequence and limits
+22902 # Experiment CXCII · simultaneous measurements on one plane
+22906 # CXCII.1 · Identifying the positive form on real preparations
+22936 # CXCII.2 · Tail in vector norm after the ordinary energy cut
+22960 # CXCII.3 · Removing the cuts in the right order
+22987 # CXCII.4 · A commutative measure, with a caution
+23005 # Experiment CXCIII · measuring the energy cost of a transverse change
+23017 # CXCIII.1 · A transverse tail for the total measure
+23029 # CXCIII.2 · Band and support conventions
+23049 # CXCIII.3 · The price of an arm
+23082 # CXCIII.4 · The energy of one annulus
+23148 # Experiment CXCIV · the fourth-order test
+23150 # CXCIV.1 · A compactly supported approximation
+23194 # CXCIV.2 · Two bounds at unequal longitudinal lengths
+23222 # CXCIV.3 · Vanishing to fourth order is enough
+23251 # Experiment CXCV · recover the sum of positive terms
+23253 # CXCV.1 · A finite identity with a nonnegative leading term
+23296 # CXCV.2 · An annulus can be sent to infinity
+23312 # Experiment CXCVI · the coefficient of the remaining two derivatives
+23314 # CXCVI.1 · A bent charge surface
+23368 # CXCVI.2 · A positive matrix measure
+23394 # CXCVI.3 · Total and plane waves
+23448 # Experiment CXCVII · a spacelike experiment at a fixed physical scale
+23450 # CXCVII.1 · The cost in invariant mass
+23478 # CXCVII.2 · A bound for changing the opposite energy
+23513 # CXCVII.3 · Approach the characteristic cone with bounded cost
+23562 # Experiment CXCVIII · a localized charge on a vacuum insertion
+23566 # CXCVIII.1 · A comparison with polynomial losses
+23599 # CXCVIII.2 · If there is excess mass in the two-point measure
+23652 # CXCVIII.3 · Removing the large opposite energies
+23689 # CXCVIII.4 · A fixed spacelike measurement
+23719 # Experiment CXCIX · a third commutator and an initial condition
+23723 # CXCIX.1 · No third commutator
+23748 # CXCIX.2 · Heat propagation of a high power
+23765 # CXCIX.3 · The fraction outside the source initially vanishes
+23825 # CXCIX.4 · Arbitrary bounded cuts in the conserved frequency
+23848 # Experiment CC · finite propagation in the measured momentum fractions
+23852 # CC.1 · An exact one-dimensional cost
+23880 # CC.2 · From the double commutator to a wave
+23904 # CC.3 · A wave emitted by a local stress insertion
+23939 # Experiment CCI · a gap test on a sequence of strictly spacelike bands
+23943 # CCI.1 · A positive reading and its norm
+23973 # CCI.2 · Make the cutoff first in the wave variable
+24012 # CCI.3 · Consequence at every polynomial record
+24032 # CCI.4 · An octave test with a power allowance for the narrowing bands
+24060 # CCI.5 · Data and scope
+24114 # Experiment CCII · Two intersecting cycles defeat the local price below the old threshold
+24196 # Experiment CCIII · Pay for new information only when the next walk needs it
+24200 # CCIII.1 The adaptive bound
+24254 # CCIII.2 A weighted walk on the actual four-torus
+24301 # CCIII.3 A second source of fair bits
+24324 # CCIII.4 Keep more of the longer adjacent route
+24345 # Experiment CCIV · A new strong-coupling interval on the lattice
+24349 # CCIV.1 Data and the lift
+24371 # CCIV.2 Common collision and terminal bounds
+24423 # CCIV.3 A finite sufficient system
+24463 # CCIV.4 From a block price to the absolute Wilson activities
+24506 # CCIV.5 Numerical instance and locations of the kernel receipts
+24521 # Experiment CCV · Price only the ranks of the remaining suffixes
+24540 # Experiment CCVI · Stop the path when it reaches the interaction
+24544 # CCVI.1 Class and the comparison at an open end
+24558 # CCVI.2 A bound uniform in the absorbing set
+24595 # CCVI.3 Components with a tree of open paths
+24636 # CCVI.4 Rejoining the closed walks without requiring an unrestricted walk sum
+24659 # CCVI.5 Footprint, rate and explicit region
+24711 # CCVI.6 Result and replay record for CCIV and CCVI
+25041 # Experiment CCVII · Spend the unused singlet factorials on a larger class of actions
+25045 # CCVII.1 General normalized heads
+25086 # CCVII.2 The missing halves at a bounded insertion
+25122 # CCVII.3 A genuine adjoint term
+25167 # Experiment CCVIII · Put both copies and the Wilson faces in one walk expansion
+25183 # CCVIII.1 A complementary choice of integrated links
+25210 # CCVIII.2 An all-label surface bound
+25250 # CCVIII.3 Removing all branching charges
+25304 # Experiment CCIX · Determine the normalization at every finite dimension
+25322 # CCIX.1 Fix the quadratic measurements
+25334 # CCIX.2 A three-point construction of a two-ended probe
+25352 # CCIX.3 Every complete color contraction is measured
+25364 # CCIX.4 A fixed orbit has only isolated invariant tuples
+25384 # CCIX.5 Nested finite tests, respecting the perturbative parity
+25413 # Experiment CCX · Which ambiguities survive the measurements?
+25424 # CCX.1 A three-point function determines a product
+25447 # CCX.2 Why a dimension-six field matters
+25453 # CCX.3 The remaining color freedom
+25468 # CCX.4 No slowly wandering difference between two continuous calibrations
+25474 # Experiment CCXI · A derivative improvement for the whole normalized theory
+25478 # CCXI.1 The first derivative after calibration
+25522 # CCXI.2 Project the integral itself before estimating it
+25570 # Experiment CCXII · Several collisions on one logarithmic interval
+25574 # CCXII.1 At the smallest distance
+25631 # CCXII.2 Using the nearest distance for each field
+25681 # CCXII.3 A residual with arbitrary other clusters
+25698 # Experiment CCXIII · Differentiate the comparison at every finite order
+25702 # CCXIII.1 Statement and induction on the number of insertions
+25724 # CCXIII.2 Scales, coordinates and projections
+25761 # CCXIII.3 Differentiating a high replacement
+25782 # CCXIII.4 A subtraction at the length of each slot
+25830 # CCXIII.5 Closing the induction
+25841 # CCXIII.6 Ordinary log derivatives do gain the powers
+25870 # Experiment CCXIV · A scalar coefficient of the trace with itself
+25874 # CCXIV.1 Normalize by a two-point measurement
+25899 # CCXIV.2 Exact angular measurement
+25923 # CCXIV.3 An identifiable coefficient and its exact scope
+25943 # Experiment CCXV · Send the third scalar far away
+25947 # CCXV.1 Two changes of scale in a four-point estimate
+25991 # CCXV.2 A motion fixing both members of a pair
+26043 # CCXV.3 Estimate the difference before either integral
+26083 # CCXV.4 Recovering the measured three-point coefficient
+26166 # Experiment CCXVI · Determine the whole transverse energy cost
+26180 # CCXVI.1 Move a modulation through one high band
+26213 # CCXVI.2 The transverse momentum current as a negative half-order form
+26278 # CCXVI.3 Why the current commutator has just one derivative
+26301 # Experiment CCXVII · Test the first derivative by a null rotation
+26303 # CCXVII.1 The sign and the conserved current
+26340 # CCXVII.2 Put the charges through the cutoffs
+26374 # CCXVII.3 The resolved local form
+26398 # Experiment CCXVIII · What moves when the generator is invariant mass?
+26402 # CCXVIII.1 A probability measure and two quadratic forms
+26436 # CCXVIII.2 Emission from a disk
+26466 # CCXVIII.3 The center does not move under mass filtering
+26511 # Experiment CCXIX · A positive measurement on mass alone
+26515 # CCXIX.1 Compress to one source
+26544 # CCXIX.2 What the radius bounds on the compressed operator
+26565 # CCXIX.3 Spend a logarithm instead of a power of a small pair
+26623 # Experiment CCXX · A size obstruction for arbitrarily light spin two
+26636 # CCXX.1 Which states are tested?
+26657 # CCXX.2 Rotation of a distribution, including the restriction to a ray
+26674 # CCXX.3 Pay for the two changes of frame
+26713 # CCXX.4 A bound on the fraction in any disk
+26747 # Experiment CCXXI · Remove the position of the entire packet
+26749 # CCXXI.1 The coordinate defined by null rotations
+26778 # CCXXI.2 A relative measurement with no chosen center
+26798 # CCXXI.3 Inverse mass moments without choosing a cutoff
+26839 # Experiment CCXXII · Is the null rotation really the measured center?
+26849 # CCXXII.1 An annulus without the small loss
+26879 # CCXXII.2 A charge test against a different class of bras
+26933 # CCXXII.3 One extra reading resolves the domain
+26975 # Experiment CCXXIII · A second polarization survives the thin-source limit
+26979 # CCXXIII.1 Statement and change of frame
+27015 # CCXXIII.2 The normalized high-frequency arm
+27055 # CCXXIII.3 One shell on a bounded output band
+27098 # CCXXIII.4 The central crossing and the cancellation
+27143 # CCXXIII.5 Close the high end by an energy identity
+27183 # Experiment CCXXIV · A narrowing-band test using only spin two
+27185 # CCXXIV.1 Transfer the initial condition to waves
+27199 # CCXXIV.2 Cancel the scalar by a change of polarization
+27226 # CCXXIV.3 The test
+27272 # Experiment CCXXV · Two disjoint readings on the most singular transverse source
+27291 # CCXXV.1 A commutator that really has bounded integration range
+27319 # CCXXV.2 Continue only one of the null coordinates
+27353 # CCXXV.3 The cost on the actual incoming state
+27417 # CCXXV.4 A low opposite-energy cut
+27473 # CCXXV.5 Move the remaining cutoff past a high fraction
+27506 # Experiment CCXXVI · Use the measured center to close the radius estimate
+27510 # CCXXVI.1 Pass a two-patch event to the beginning of a wave
+27543 # CCXXVI.2 The large-distance compensation issue
+27583 # CCXXVI.3 An uncertainty principle on a single mass measure
+27627 # Experiment CCXXVII · The price of dividing by mass squared
+27633 # CCXXVII.1 Four exterior data
+27669 # CCXXVII.2 Does the radius have exactly unit speed?
+27699 # CCXXVII.3 A scalar necessary test on each exterior column
+27753 # Experiment CCXXVIII · Compare the two null directions in a theory with running coupling
+27757 # CCXXVIII.1 What will be exchanged
+27782 # CCXXVIII.2 Restricting a causal splitting
+27811 # CCXXVIII.3 Compute one jump, including the null orbit
+27842 # CCXXVIII.4 The only ambiguity is polynomial in one variable
+27874 # CCXXVIII.5 What if a scalar is exactly massless?
+27909 # Experiment CCXXIX · One fixed state and one positive tail
+27913 # CCXXIX.1 Statement
+27936 # CCXXIX.2 The output rotation before taking the angular coefficients
+27969 # CCXXIX.3 Opposite angular orders
+28025 # CCXXIX.4 From one positive tail to the support of the entire spin-two measure
+28066 # Experiment CCXXX · Why a gap implies decay for the same preparation
+28070 # CCXXX.1 Absolute and relative transverse positions
+28104 # CCXXX.2 An integral of ordinary heat packets dominates the required tail
+28176 # Experiment CCXXXI · A shorter test with a local source
+28196 # CCXXXI.1 What positivity says about the transverse Gaussian
+28243 # CCXXXI.2 Gain the spin-two threshold on the other side
+28268 # Experiment CCXXXII · Recover the exact spectral threshold
+28281 # CCXXXII.1 One absolute tail pays for many preparations
+28343 # CCXXXII.2 Making a test at an endpoint
+28377 # CCXXXII.3 Use both sides of the inequality
+28431 # Experiment CCXXXIII · A positive transform for the trace, without an infrared endpoint
+28435 # CCXXXIII.1 The positive measure
+28462 # CCXXXIII.2 A graph estimate and two limit operations
+28495 # CCXXXIII.3 Which spectrum is measured?
+28587 # Experiment CCXXXIV · Two reflections control every fixed number of collisions
+28601 # CCXXXIV.1 A small change of shape at the largest scale
+28609 # CCXXXIV.2 Force both sides to compete
+28633 # CCXXXIV.3 The first reflection
+28658 # CCXXXIV.4 Tilt the next cut toward a tie
+28728 # Experiment CCXXXV · Fit the two ends at different times
+28743 # CCXXXV.1 The long-ratio end and a useful transport estimate
+28761 # CCXXXV.2 Two different fits, one squared error
+28794 # CCXXXV.3 An exterior at several more scales
+28849 # Experiment CCXXXVI · Differentiate without losing a power of the logarithm on compact sets
+28865 # CCXXXVI.1 Induction and the price of an extra scale
+28875 # CCXXXVI.2 The undetermined point
+28925 # CCXXXVI.3 Remove the undetermined point by going backwards
+28963 # CCXXXVI.4 Consequences that do not require a rate of convergence to the free point
+29017 # Experiment CCXXXVII · Three pairings on one set of visits
+29023 # CCXXXVII.1 Which cuts to keep together
+29062 # CCXXXVII.2 A convergent sum on the port labels
+29110 # Experiment CCXXXVIII · Sum the mixed cycles with two selected visits per temporal circuit
+29118 # CCXXXVIII.1 Closing the cycle
+29164 # CCXXXVIII.2 A local check on two positive kernels
+29232 # Experiment CCXXXIX · A small local apparatus on arbitrary low energies
+29250 # CCXXXIX.1 · A translation estimate for straight segments
+29261 # CCXXXIX.2 · Two legs between spatial averages
+29292 # CCXXXIX.3 · Keep the exterior segment intact
+29307 # CCXXXIX.4 · Charge the energy once
+29340 # Experiment CCXL · A bounded local measurement from a time average of squares
+29354 # CCXL.1 · Regularity of the inverse
+29405 # CCXL.2 · Locality and vacuum cost
+29422 # Experiment CCXLI · From a vacuum pair to an operator bound
+29441 # CCXLI.1 · A maximum up to a factor of two
+29457 # CCXLI.2 · Use a very large fixed multiplier on a very small fixed interval
+29499 # Experiment CCXLII · One positive Euclidean fourth moment at one momentum
+29514 # CCXLII.1 · Why this moment
+29545 # CCXLII.2 · Consequences for what counts as sufficient decay
+29603 # Experiment CCXLIII · A finite window on one Wilson ray
+29636 # CCXLIII.1 · Averages and existence in one phase
+29649 # CCXLIII.2 · Two sums with no renormalization factor
+29700 # Experiment CCXLIV · A second derivation using a plane grid
+29708 # CCXLIV.1 · Smooth both ends
+29727 # CCXLIV.2 · Two displaced copies
+29748 # CCXLIV.3 · Use the energy of all lines at once
+29779 # Experiment CCXLV · A sparse time test close to the engineering power
+29793 # CCXLV.1 · Cost of the vacuum comparison
+29806 # CCXLV.2 · Select the scale after choosing the power
+29839 # Experiment CCXLVI · A power test on thermodynamic pressure in every phase
+29857 # CCXLVI.1 · Two numbers of transverse repetitions
+29908 # CCXLVI.2 · A packet for all multiplicities
+29943 # CCXLVI.3 · Interpolating a stack of alternating layers
+29983 # CCXLVI.4 · From cells to all phases
+30018 # CCXLVI.5 · Recovering the spin-two signal
+30043 # Experiment CCXLVII · Count many different rows before paying for a small signal
+30057 # CCXLVII.1 · Time offsets for arbitrary cells on the original torus
+30073 # Real bounds needed in the proof
+30086 # Two displacements
+30092 # Compactness on the real product
+30097 # A bound per frequency band without a period factor
+30128 # CCXLVII.2 · Geometry for the code
+30173 # CCXLVII.3 · A lower bound for every diagonal
+30198 # CCXLVII.4 · A dimension lower bound on the same finite transfer
+30250 # Experiment CCXLVIII · An infrared lower bound at the scale of a massless gas
+30265 # CCXLVIII.1 · A price common to the large array and the small cuts
+30305 # Lower bound for (1745)
+30324 # CCXLVIII.2 · Leave both members of a difference together
+30343 # CCXLVIII.3 · A dichotomy at one scale
+30356 # One harmonic and one zero mode
+30377 # The cut and rank argument in units of the smaller price
+30405 # CCXLVIII.4 · Accumulate the loss
+30430 # Experiment CCXLIX · Cancel a growing interval of thermal frequencies
+30440 # CCXLIX.1 · A filter for the auxiliary temperature
+30464 # CCXLIX.2 · The same root and the same cutoff
+30499 # Experiment CCL · Put the error inside the reflected product
+30503 # CCL.1 A power version of (427)
+30529 # CCL.2 A rate in the scale of the continuum theory
+30565 # CCL.3 Pointwise first scalar triangle
+30597 # Experiment CCLI · The next difference between two measurements of dimension
+30609 # CCLI.1 Arbitrary directions in the degenerating triangle
+30664 # CCLI.2 Integrating the triangle at its natural subtraction
+30706 # CCLI.3 The finite part
+30754 # Experiment CCLII · Return to the local measurement with the spectrum condition
+30758 # CCLII.1 Bound the transfers that can approach a null ray
+30811 # CCLII.2 Sum the shells before choosing the strength of the unitary
+30825 # Experiment CCLIII · Uniform absolute continuity for local events at finite energy
+30839 # CCLIII.1 A displaced test of one analytic vector
+30871 # CCLIII.2 A general comparison with three lengths
+30913 # CCLIII.3 Arbitrary positive local effects
+30928 # Experiment CCLIV · How much information can a bounded region recover?
+30950 # CCLIV.1 The two orders of a local operation
+30999 # CCLIV.2 The tails and the easy logarithmic bound
+31032 # CCLIV.3 Sum the decisions before paying for distinguishability
+31107 # Experiment CCLV · Less loss on sparse measurements
+31123 # Experiment CCLVI · A rotation detector and a geometric mean on the mass profile
+31152 # CCLVI.1 A source and a charge with the same time profile
+31182 # CCLVI.2 Use the two inverses in opposite positions
+31225 # CCLVI.3 Eliminate exceptional scales
+31259 # Experiment CCLVII · A sparse Wilson test with only an iterated logarithm
+31297 # CCLVII.1 Other direct tests
+31327 # Experiment CCLVIII · Two different costs of a change of scale
+31333 # Experiment CCLIX · A squared fraction in a ring
+31337 # CCLIX.1 The comparison
+31372 # CCLIX.2 Removing the inner scale on the circular state
+31399 # CCLIX.3 One ring per mass band
+31424 # Experiment CCLX · The radial variational test is complete for the existence of a gap
+31447 # CCLX.1 A criterion in one dimension
+31475 # CCLX.2 A normalizable state and a weaker requirement
+31509 # Experiment CCLXI · Keep the filter when changing the scale
+31524 # CCLXI.1 Simultaneous choices of the lengths
+31567 # CCLXI.2 The two absolute prices
+31599 # CCLXI.3 The previous four-dimensional price pays for all the upper estimates
+31648 # CCLXI.4 Pay only once for every cancellation
+31694 # Experiment CCLXII · A sharper exterior rate and the missing converse
+31708 # Experiment CCLXIII · A divergence-free test on the two null planes
+31712 # CCLXIII.1 Keep the output indices transverse
+31737 # CCLXIII.2 The two tests
+31780 # CCLXIII.3 Removing both cutoffs
+31831 # Experiment CCLXIV · An exact exponential weight, at a price
+31835 # CCLXIV.1 A moving boundary
+31856 # CCLXIV.2 The exact pair bound
+31900 # CCLXIV.3 A limitation independent of the shape of a proposed cutoff
+31931 # Experiment CCLXV · Put local measurements on the actual thermal Hilbert space
+31935 # CCLXV.1 Hypotheses and conventions
+31959 # CCLXV.2 Matrices on the physical space at fixed period
+31981 # CCLXV.3 A local commutator in a periodic thermal trace
+31998 # CCLXV.4 Uniform estimates in the period limit
+32016 # Experiment CCLXVI · Which local operations can be copied into the box?
+32018 # CCLXVI.1 The mixed space sees the lowest mass of all the phases
+32035 # CCLXVI.2 A family of bounded operations with dense span on the initial vector
+32064 # Experiment CCLXVII · Encode a rare excitation in each spatial box
+32075 # CCLXVII.1 Mixing two states
+32116 # CCLXVII.2 A finite-box inequality in the limit
+32150 # CCLXVII.3 A nearly perfect detector for the added energy
+32212 # Experiment CCLXVIII · A uniform moment bound for a spatial array in real time
+32235 # CCLXVIII.1 Spatial reflection of words on the continuum torus
+32250 # CCLXVIII.2 A whole group at the same imaginary offset
+32270 # CCLXVIII.3 Separate eight orientations, then take the real-time boundary
+32306 # Experiment CCLXIX · A pressure inequality in every phase
+32322 # CCLXIX.1 Single-phase lower price for a polynomial
+32335 # CCLXIX.2 A polynomial lower bound on a bounded operation
+32368 # CCLXIX.3 Tilt the initial thermal state
+32428 # CCLXIX.4 One affine lower bound to the information suffices
+32458 # Experiment CCLXX · Charge only the energy of a successful preparation
+32475 # CCLXX.1 A binary record at every site
+32511 # CCLXX.2 Two width choices for the filter
+32543 # CCLXX.3 Price the other outcome
+32598 # Experiment CCLXXI · An unusually small pressure constrains every local polynomial
+32632 # CCLXXI.1 A regular energy cut has the full thermal power
+32669 # Experiment CCLXXII · From the angular identity to a positive radial average
+32673 # CCLXXII.1 The inverse in the first variable
+32712 # CCLXXII.2 An inverse and totality
+32746 # CCLXXII.3 No blind set of radii on a bounded mass cut
+32779 # Experiment CCLXXIII · Read the threshold on any fixed-ratio ring
+32858 # Experiment CCLXXIV · A trace of the laboratory row and a contact term
+32862 # CCLXXIV.1 Atoms of the relative measurement
+32875 # CCLXXIV.2 The contact on one spectral band
+32920 # CCLXXIV.3 A sign diagnostic
+32950 # Experiment CCLXXV · A quadratic row with no derivative on either input
+32954 # CCLXXV.1 The row and the identity
+32992 # CCLXXV.2 The limit of the first profile at the constant one
+33024 # Experiment CCLXXVI · Three rows at a single transverse momentum
+33028 # CCLXXVI.1 The three rows
+33082 # CCLXXVI.2 Only the incoming mass has to be small
+33126 # CCLXXVI.3 Two removable limits
+33169 # Experiment CCLXXVII · Remove any fixed number of masses from the test
+33189 # CCLXXVII.1 A charge whose timelike form factor can have zeros
+33201 # CCLXXVII.2 A division according to the roots
+33245 # CCLXXVII.3 Use the light states even if the original curl is huge
+33281 # CCLXXVII.4 The other direction of the angular inversion
+33324 # Experiment CCLXXVIII · A matrix of signed plaquette sums on one ray
+33334 # CCLXXVIII.1 Three price differences suffice
+33359 # CCLXXVIII.2 Apply high mass powers locally
+33397 # CCLXXVIII.3 A test in bare Wilson integrals
+33432 # Experiment CCLXXIX · A signed triple at just two transverse frequencies
+33451 # CCLXXIX.1 An exact mixture
+33471 # CCLXXIX.2 Truncate the position weight at large distance
+33492 # Experiment CCLXXX · The inverse input gives a global vector
+33507 # CCLXXX.1 An exterior estimate for a resolvent
+33525 # CCLXXX.2 Remove the input cutoff
+33560 # Experiment CCLXXXI · A poor choice of links to integrate
+33579 # Experiment CCLXXXII · At a turn a square and an octagon occupy different rows
+33583 # CCLXXXII.1 A sparse matrix on one plane
+33602 # CCLXXXII.2 Where the rows live
+33628 # CCLXXXII.3 What the rank pays
+33662 # Experiment CCLXXXIII · A positive boundary term at the critical power
+33666 # CCLXXXIII.1 Two scalar functions
+33700 # CCLXXXIII.2 A wave with a moving endpoint
+33734 # CCLXXXIII.3 Compute the small-radius term
+33794 # CCLXXXIII.4 Two times remove the zeros
+33841 # CCLXXXIII.5 Returning from wave filters to the exchange identity
+33903 # Experiment CCLXXXIV · A sign for unequal endpoints
+33907 # CCLXXXIV.1 A Bessel inequality
+33940 # CCLXXXIV.2 Mix endpoints only after the scalar comparison
+33973 # CCLXXXIV.3 A single family at a fixed subtraction scale
+34028 # CCLXXXIV.4 Explicit tests in the transverse plane
+34068 # Experiment CCLXXXV · An optimal exponent for the binary surfaces of the Wilson slice
+34074 # CCLXXXV.1 The inequality
+34096 # CCLXXXV.2 Compute the critical subspace by symmetry
+34126 # Experiment CCLXXXVI · A smaller Wilson slice can feed the same doubling argument
+34132 # CCLXXXVI.1 Spend the trace on the enlarged box
+34236 # CCLXXXVI.2 Why period two is allowed here
+34263 # Experiment CCLXXXVII · Price the binary support before pricing the spin
+34267 # CCLXXXVII.1 A trace decomposition
+34290 # CCLXXXVII.2 Binary fillings on the spatial torus
+34311 # CCLXXXVII.3 The reflection inequality on the odd box
+34351 # CCLXXXVII.4 The four integrations can be bounded
+34392 # CCLXXXVII.5 Bounding the diagonal by ordering the nine contractions
+34420 # CCLXXXVII.6 The three short lengths and the conclusion
+34482 # Experiment CCLXXXVIII · A bound on all the parity prices together
+34490 # CCLXXXVIII.1 A reduction to a stronger spatial coupling
+34516 # CCLXXXVIII.2 Proof of (1974)
+34578 # CCLXXXVIII.3 Binary closed surfaces by a two-layer square
+34643 # Experiment CCLXXXIX · Higher spins from a random forest
+34647 # CCLXXXIX.1 Multiplication and deletion
+34664 # CCLXXXIX.2 A cost only for graphs with all their leaves at old vertices
+34700 # Experiment CCXC · All short fundamental circuits, before using the parity tail
+34713 # CCXC.1 A walk determinant
+34733 # CCXC.2 Read one plane as the spatial layer
+34763 # CCXC.3 One- and two-plane readings
+34794 # CCXC.4 Putting the low price together
+34827 # Experiment CCXCI · Reserve a constant mode in the auxiliary problem
+34838 # CCXCI.1 Rank one and the third power
+34863 # CCXCI.2 A polynomial majorant and what its coefficients do and do not bound
+34915 # Experiment CCXCII · High labels at short parities
+34924 # CCXCII.1 Summing whole extensions by Bessel
+34959 # CCXCII.2 When the common part is a winding triangle
+34988 # Experiment CCXCIII · Count the short graphs without generating them
+34999 # CCXCIII.1 The dual code
+35008 # CCXCIII.2 Three layers in one integer calculation
+35044 # Experiment CCXCIV · Pair the common graph and only then sum over it
+35053 # CCXCIV.1 Sum the peeled skeletons of (1981)
+35088 # CCXCIV.2 Endpoints and pairings
+35109 # CCXCIV.3 Path prices on the complement
+35160 # CCXCIV.4 Certifying the primal list and all its prices
+35289 # Experiment CCXCV · A seed for the bare Wilson trace at \(17/20\)
+35299 # CCXCV.1 The high parity tail
+35346 # CCXCV.2 Assembly without a pointwise estimate
+35414 # Experiment CCXCVI · A whole interval of bare couplings
+35422 # CCXCVI.1 Uniform spatial prices
+35432 # CCXCVI.2 Scale the nonconstant temporal blocks before centering
+35482 # Experiment CCXCVII · From the small torus to a uniform transfer gap
+35497 # CCXCVII.1 Stop a direction when it reaches the required length
+35515 # CCXCVII.2 The infinite step
+35564 # Experiment CCXCVIII · A nontrivial massive periodic limit on the fixed lattice
+35573 # CCXCVIII.1 Changing just one period
+35594 # CCXCVIII.2 A spectral lower bound without an assumed overlap
+35638 # Experiment CCXCIX · A finite seam from three winding links
+35644 # CCXCIX.1 The claim and a local envelope
+35684 # CCXCIX.2 A triangular order and the cost of its initial data
+35712 # CCXCIX.3 How to use a random precision without revealing its value
+35738 # Experiment CCC · Test the exchange where the mass actually is
+35742 # CCC.1 The measurement
+35769 # CCC.2 Choose one band and invert on it
+35799 # CCC.3 Use a positive test in the other variable
+35849 # Experiment CCCI · A larger allowance on the two measured masses
+35872 # CCCI.1 A two-entry competitor with two opposite inequalities
+35903 # CCCI.2 Turn once, then choose a shape that improves
+35933 # CCCI.3 Start and stop without a divisibility assumption
+35947 # CCCI.4 What this would change in the lane
+35974 # Experiment CCCII · An explicit criterion starting at the pilot size
+35988 # CCCII.1 A rate paid for one direction at a time
+36025 # CCCII.2 Six polynomials for the infinite range
+36043 # CCCII.3 A short initial table and the payoff
+36137 # Experiment CCCIII · If thermal pressure is small, every local measurement fails
+36141 # CCCIII.1 Statement
+36161 # CCCIII.2 First get an exponential estimate on the vacuum
+36179 # CCCIII.3 A time average that can be undone on the whole energy cut
+36210 # Experiment CCCIV · When can the spectrum of a torus lose all but finitely many levels?
+36214 # CCCIV.1 Rank is constant, even if only sufficiently long times are available
+36245 # CCCIV.2 Extract the traces above one size using only one fold
+36270 # CCCIV.3 A criterion allowing arbitrarily many fixed levels
+36302 # Experiment CCCV · Beyond the threshold of the two-entry comparison
+36347 # Experiment CCCVI · Follow one spatial translation, leaving all zero momenta out of the measurement
+36375 # CCCVI.1 Extraction with a half shift
+36397 # CCCVI.2 Finite odd rank forces zero odd rank
+36413 # CCCVI.3 A single factor two fixes all the volume exponents
+36426 # Experiment CCCVII · Propagate a gap above several states, without separating them
+36430 # CCCVII.1 A finite grid criterion for exponential pressure
+36468 # CCCVII.2 Two elementary estimates
+36484 # CCCVII.3 Turn the exterior trace itself
+36523 # CCCVII.4 Why normalizing again costs very little
+36543 # CCCVII.5 Iterate and take pressure before counting the top states
+36571 # Experiment CCCVIII · One measurement without any simple-top requirement
+36606 # Experiment CCCIX · A bounded number of low levels suffices on the original periodic ensemble
+36608 # CCCIX.1 The input and the conclusion
+36629 # CCCIX.2 A uniform bound on the slab operators actually needed
+36640 # CCCIX.3 Energy differences and a finite exceptional set
+36668 # CCCIX.4 How many different phases could this leave?
+36683 # Experiment CCCX · A single bit and a single link of the fine Wilson seam
+36687 # CCCX.1 The guessing experiment
+36726 # CCCX.2 The beginning is controlled by cycles
+36735 # CCCX.3 A local Wilson price for arbitrary sets of faces
+36756 # CCCX.4 Paying for adjacent erased links
+36785 # CCCX.5 The last part of the reveal curve
+36826 # Experiment CCCXI · Three actual shift measurements with explicit thresholds
+36895 # CCCXI.1 Using one-link tests
+36919 # Experiment CCCXII · Recover the low levels by a congruence after turning the box
+36923 # CCCXII.1 A quantitative consequence of the grid
+36943 # CCCXII.2 From small power sums to almost everywhere exact counting
+36962 # CCCXII.3 A prime number of replicas
+37003 # CCCXII.4 From prime lengths to every length
+37013 # CCCXII.5 What persists on one fixed array
+37029 # Experiment CCCXIII · No moving low levels, uniformly, even on composite periods
+37044 # CCCXIII.1 An alternating comparison for moments
+37069 # CCCXIII.2 Upper bounds on a diagonal cut and lower bounds from ordinary momenta
+37101 # CCCXIII.3 Cover even a shift of order two
+37127 # Experiment CCCXIV · The large-box integer counts the phase weights
+37154 # Experiment CCCXV · A charge-changing map that retains multiplicity
+37158 # CCCXV.1 Partial sums of defects
+37209 # CCCXV.2 One neutral measurement covering an entire finite symmetry group
+37228 # Experiment CCCXVI · One nonzero residue in the invariant sector
+37247 # CCCXVI.1 From one character to all moving residues
+37251 # CCCXVI.2 Turn the average of the shifted integrals
+37273 # CCCXVI.3 Measuring just the neutral third shift
+37301 # Experiment CCCXVII · A pressure bound from a single short circle
+37305 # CCCXVII.1 Uniformly remove the extensive terms
+37338 # CCCXVII.2 A small top energy with a bounded full mass suffices
+37361 # Experiment CCCXVIII · Exactly zero momentum, exactly neutral
+37365 # CCCXVIII.1 A comparison that costs only logarithms
+37407 # CCCXVIII.2 A one-number gap test
+37445 # Experiment CCCXIX · A fixed-rank test at exact rest, without sending the aspect to zero
+37463 # CCCXIX.1 A uniform analytic estimate near real lengths
+37489 # CCCXIX.2 No momentum can gain dimension on the way to a long box
+37512 # CCCXIX.3 A polynomial price is enough for all the volume exponents
+37531 # CCCXIX.4 Exchange an angle tending to zero for a fixed fraction
+37547 # Experiment CCCXX · A lower bound for the whole stationary sector without a momentum cone
+37551 # CCCXX.1 Compactness hypothesis on ordinary masses only
+37571 # CCCXX.2 Why (C) suffices here
+37587 # CCCXX.3 Tilt by a whole short length
+37635 # CCCXX.4 Keep a leading state when the closing phase changes
+37648 # CCCXX.5 Make the time independent of the shift
+37675 # Experiment CCCXXI · One finite list at exact rest forces a finite full list
+37696 # CCCXXI.1 A finite number of ordinary controls plus one projected test
+37719 # Experiment CCCXXII · One fold after extraction, no common small-size profile
+37734 # CCCXXII.1 Uniform tightness of the labels where the sides are large
+37756 # CCCXXII.2 The diagonal bound passes to this second limit
+37769 # Experiment CCCXXIII · A contact that can be discarded on two output polarizations
+37786 # CCCXXIII.1 A positive-power saving on a separated charge
+37821 # CCCXXIII.2 Recover the radial filter without a regularity loss
+37858 # CCCXXIII.3 Use the size obstruction on the output only
+37884 # CCCXXIII.4 Use the quadratic row on radial tests
+37939 # Experiment CCCXXIV · The longitudinal contact by changing the spacelike channel
+37958 # CCCXXIV.1 A signed cutoff and its two boundary values
+37996 # CCCXXIV.2 The commutation and the factor from the half-line
+38033 # CCCXXIV.3 Normalization of the crossed matrix element
+38085 # CCCXXIV.4 What the two highly boosted columns become
+38143 # CCCXXIV.5 Uniform removal of the moving cutoffs
+38178 # CCCXXIV.6 Finish the limit and remove spectators
+38222 # Experiment CCCXXV · A second moment commutator and the precise trace error
+38267 # CCCXXV.1 The mixed contact needed for this calculation
+38301 # CCCXXV.2 The row that changes sign
+38373 # Experiment CCCXXVI · Does the trace reading see the first spin-two mass?
+38384 # CCCXXVI.1 Which commutator would vanish?
+38423 # CCCXXVI.2 Invert, allowing four derivatives on the measure
+38447 # CCCXXVI.3 The acceleration contradicts a positive bottom
+38481 # Experiment CCCXXVII · A bound on the spin-two spectrum from the trace alone
+38497 # CCCXXVII.1 A symmetric error and scales with a fixed maximum reading time
+38554 # CCCXXVII.2 Pay for a slowly changing partition only once
+38605 # Experiment CCCXXVIII · What a trace with a positive rate could miss
+38620 # CCCXXVIII.1 Locality in the mass variable
+38638 # CCCXXVIII.2 Two left boundary conditions
+38654 # CCCXXVIII.3 Determination of the measure
+38713 # Experiment CCCXXIX · What if the trace is only bounded on each ring?
+38734 # CCCXXIX.1 The normalization at an exceptional reading
+38759 # CCCXXIX.2 Local limits and the necessary norms
+38786 # CCCXXIX.3 A split test with a fourth-order primitive
+38840 # CCCXXIX.4 Recover the boundary conditions without uniform ultraviolet bounds
+38893 # CCCXXIX.5 The contradiction and the pressure
+38981 # Experiment CCCXXX · Slowly varying weight does not require a conformal limit
+38993 # CCCXXX.1 Control towards higher masses
+39006 # CCCXXX.2 The arbitrary sequence
+39013 # Experiment CCCXXXI · Find a place where an equation of the free theory has to fail
+39033 # CCCXXXI.1 Count the directions
+39080 # CCCXXXI.2 What the putative identity would conserve
+39116 # CCCXXXI.3 Compute just the necessary free actions
+39146 # CCCXXXI.4 A charge would fix ratios of actual normalizations
+39188 # CCCXXXI.5 The conformal response of this triple
+39210 # CCCXXXI.6 One tensor entry violates (2237)
+39266 # Experiment CCCXXXII · How small can that direction be?
+39282 # CCCXXXII.1 Motion of a nearly conserved flux
+39320 # CCCXXXII.2 Integrate only the fixed-basis rates
+39326 # CCCXXXII.3 A bound on the failure of the charge identity
+39347 # Experiment CCCXXXIII · Let the conformal field act on the output of a product
+39366 # CCCXXXIII.1 A difference inside a coefficient
+39378 # CCCXXXIII.2 Carry a sphere out past the packet
+39392 # Experiment CCCXXXIV · A choice of the cubic column with small lowering action
+39405 # CCCXXXIV.1 Lowering on derivatives and on a primary
+39422 # CCCXXXIV.2 What the choice controls
+39448 # Experiment CCCXXXV · An inverse-log obstruction
+39465 # CCCXXXV.1 Rates under the contrary hypothesis
+39486 # CCCXXXV.2 Only a lowered coefficient needs to be small
+39534 # CCCXXXV.3 Take the commutator without estimating the chiral part
+39569 # CCCXXXV.4 Check the traceless polarizations
+39597 # Experiment CCCXXXVI · The term that was integrated also occurs with the opposite sign
+39609 # CCCXXXVI.1 Precision of the two Ward comparisons
+39636 # CCCXXXVI.2 Suppose the new component is \(O(h)\)
+39657 # CCCXXXVI.3 The two angular identities
+39694 # CCCXXXVI.4 Integrate the sum
+39712 # Experiment CCCXXXVII · Look at an extremum, not a fixed window
+39743 # Experiment CCCXXXVIII · Can the broken current measure the first odd interaction?
+39749 # CCCXXXVIII.1 Variables and projection
+39786 # CCCXXXVIII.2 The two equations we use
+39833 # CCCXXXVIII.3 The source term for the linear equations
+40019 # CCCXXXVIII.4 Finite rank of the actual equations
+40229 # CCCXXXVIII.5 What the measured charge now says about \(g\)
+40295 # Experiment CCCXXXIX · A current which changes the chirality
+40306 # CCCXXXIX.1 Use a null two-form to specify all components
+40350 # CCCXXXIX.2 Which other terms can be as large?
+40381 # CCCXXXIX.3 Project the flip onto the previous cubic
+40435 # CCCXXXIX.4 The two single-leg charges
+40492 # CCCXXXIX.5 Volume coefficients and solution
+40605 # Experiment CCCXL · First odd terms without assuming a series
+40616 # CCCXL.1 Columns and translations
+40631 # CCCXL.2 An estimate by contradiction
+40675 # CCCXL.3 Detect the outside charge
+40748 # CCCXL.4 Exact ranks of the inside equations
+41479 # Experiment CCCXLI · One of the two cubics cancels
+41497 # CCCXLI.1 Use the two signs of the bracket separately
+41510 # CCCXLI.2 A charge equation with three sources to track
+41530 # CCCXLI.3 Projection and the two-kernel moment
+41575 # CCCXLI.4 Six equations
+41613 # Experiment CCCXLII · Measure the leading coefficient
+41629 # CCCXLII.1 Reflected normalization
+41684 # CCCXLII.2 Lower the two trilinears
+41727 # CCCXLII.3 Commuting a derivative and the special field
+41755 # CCCXLII.4 Compare stress with the scalar
+41828 # Experiment CCCXLIII · Check the charge normalization by a different derivation
+41906 # Experiment CCCXLIV · Differentiate the limiting coefficient without a power rate of convergence
+41929 # CCCXLIV.1 Which coefficient functions are allowed?
+41948 # CCCXLIV.2 Odd products after division
+41980 # CCCXLIV.3 Two log derivatives determine the others
+42007 # CCCXLIV.4 Shape and length derivatives of the triangle
+42029 # Experiment CCCXLV · Measure what leaves one interval of masses
+42035 # CCCXLV.1 A quadratic identity with a fourth-order primitive
+42073 # CCCXLV.2 Passing to this test
+42089 # CCCXLV.3 Cancellation at the high-mass end
+42163 # Experiment CCCXLVI · A finite second moment from a bounded subsequence
+42182 # CCCXLVI.1 Arrange all the plane derivatives
+42222 # CCCXLVI.2 Estimates using just one end
+42252 # CCCXLVI.3 Pairing the new angular equation
+42307 # CCCXLVI.4 The other terms in the quadratic identity
+42368 # Experiment CCCXLVII · What a very large, slowly growing spectrum would have to do
+42383 # CCCXLVII.1 Averages with no preferred mass scale
+42422 # CCCXLVII.2 The compression on compact mass tests
+42436 # CCCXLVII.3 A lower bound from the interval equation
+42482 # Experiment CCCXLVIII · When a radius bound forces the entire measurement of radius
+42484 # CCCXLVIII.1 Equality for the pure spin projections
+42512 # CCCXLVIII.2 The remaining variable is an ordinary ratio
+42544 # CCCXLVIII.3 Two scalar kernels and their normalization
+42569 # CCCXLVIII.4 The distribution of the difference of two logarithms
+42609 # Experiment CCCXLIX · The missing boundary term is a logarithmic mean
+42611 # CCCXLIX.1 Use a second cutoff on the output
+42635 # CCCXLIX.2 Removal after passage to the flat limit
+42662 # CCCXLIX.3 Opposite estimates
+42715 # Experiment CCCL · A derivative which cannot tend to zero
+42731 # CCCL.1 A wave estimate with one zero
+42755 # CCCL.2 Test the subtracted profiles
+42776 # Experiment CCCLI · An interval bound uniform even as the phase changes
+42793 # CCCLI.1 The averaged limit
+42823 # CCCLI.2 Verification of the two limit calculations
+42835 # CCCLI.3 Recover the missing square in the subtraction
+42862 # Experiment CCCLII · A sharp cutoff, a single pair and a pointwise pressure criterion
+42882 # CCCLII.1 What a large reading would cost at a later point
+42906 # CCCLII.2 Reaching the gap criterion and the thermal bound
+42929 # CCCLII.3 A single separation
+42981 # Experiment CCCLIII · Two alternatives for a gapless phase
+43004 # Experiment CCCLIV · An invariant made from finite-scale measurements
+43046 # CCCLIV.1 An exact endpoint reading
+43102 # Experiment CCCLV · The ultraviolet number from two massless legs
+43114 # CCCLV.1 Recover the ultraviolet matrix from separated triples
+43126 # CCCLV.2 The free matrix element
+43203 # Experiment CCCLVI · Only three parameters in the flat angular measurement
+43220 # CCCLVI.1 All five columns and their readings
+43228 # CCCLVI.2 A polynomial identity on the two tests
+43265 # CCCLVI.3 Reflection of the polynomial
+43288 # CCCLVI.4 The rest of the matrix is forced as well
+43316 # Experiment CCCLVII · Three comparison solutions and the signs of the coefficients
+43320 # CCCLVII.1 Free solutions of the specific exchange used here
+43345 # CCCLVII.2 Angular amplitudes
+43361 # CCCLVII.3 Positivity in other polarizations
+43366 # Experiment CCCLVIII · A missing amount independent of the phase
+43416 # Experiment CCCLIX · The moment on a finite disk
+43447 # CCCLIX.1 From one interval to all fixed intervals
+43471 # CCCLIX.2 Local flatness before averaging
+43486 # CCCLIX.3 Return to the invariant
+43504 # Experiment CCCLX · A two-frequency test with the same size as the shear pair
+43528 # CCCLX.1 What the difference retains
+43556 # CCCLX.2 Beyond the inverse gap
+43579 # CCCLX.3 Reading (2437) without measuring the random configurations
+43616 # Experiment CCCLXI · If the spin-two weight grows, change the exponent
+43628 # CCCLXI.1 Tilt on the half-line
+43659 # CCCLXI.2 The joint measurement that survives
+43683 # Experiment CCCLXII · Two prices of the exterior circular source agree
+43685 # CCCLXII.1 The constant output
+43730 # CCCLXII.2 A unitary change of variable for this exponent
+43767 # CCCLXII.3 Equality leaves only a circle
+43790 # Experiment CCCLXIII · The quadratic row forbids that circle
+43862 # Experiment CCCLXIV · A check using two nearly coincident rings
+43899 # CCCLXIV.1 One frequency or one disk now suffices
+43925 # Experiment CCCLXV · The angular conclusion at individual scales
+43931 # CCCLXV.1 A mixed velocity identity
+43941 # CCCLXV.2 The graph convergence that permits compression
+43962 # CCCLXV.3 Remove the length
+43978 # Experiment CCCLXVI · The possible low-energy triple at all transfers
+43993 # CCCLXVI.1 Uniform bounds and the two exterior legs
+44001 # CCCLXVI.2 Strictly spacelike middle transfer
+44012 # CCCLXVI.3 No freedom left at causal transfers
+44022 # CCCLXVI.4 What number is independent of the subsequence?
+44052 # Experiment CCCLXVII · Read the residual at three equally spaced points
+44080 # CCCLXVII.1 Wick calculation including the signs
+44128 # CCCLXVII.2 Why these weights work
+44152 # CCCLXVII.3 Wilson reading without an absolute calibration
+44186 # Experiment CCCLXVIII · Only changes of the elementary plaquette couplings
+44190 # CCCLXVIII.1 A diagonal combination with no scalar improvement
+44249 # CCCLXVIII.2 The pressure response
+44377 # Experiment CCCLXIX · Which groups and which classical fields?
+44381 # CCCLXIX.1 No restriction to a particular global form at this entrance
+44397 # CCCLXIX.2 Radial jets are the off-shell classical local field space
+44421 # Experiment CCCLXX · Put the whole polynomial family on one grid of small loops
+44425 # CCCLXX.1 The list and the linear inverse
+44449 # CCCLXX.2 Invert only the needed jet
+44465 # CCCLXX.3 The high derivatives have the necessary price
+44476 # CCCLXX.4 Joint physical meaning and its limitation
+44493 # Experiment CCCLXXI · An exact normal form for the classical equations at all weights
+44501 # CCCLXXI.1 Solve just the divergence-free rows
+44526 # CCCLXXI.2 What this says about invariant polynomials
+44559 # Experiment CCCLXXII · Find every independent constant-parameter conservation law at the free end
+44563 # CCCLXXII.1 Three or more strengths
+44583 # CCCLXXII.2 Two strengths
+44642 # Experiment CCCLXXIII · Read a free charge and a classical interaction with the same two-wave test
+44646 # CCCLXXIII.1 A flux on one strength
+44672 # CCCLXXIII.2 The symbols for all spins
+44693 # CCCLXXIII.3 First classical breaking
+44718 # CCCLXXIII.4 Nonvanishing without finding the cubic basis
+44738 # Experiment CCCLXXIV · Two independent polarizations remove the unknown current at the next spin
+44749 # CCCLXXIV.1 Choose columns before taking derivatives
+44773 # CCCLXXIV.2 What translating the center can cost
+44794 # CCCLXXIV.3 A single sphere identity
+44812 # CCCLXXIV.4 Why dropping the highest component loses no information on the unknown
+44849 # Experiment CCCLXXV · Remove the projection and measure the dimension shifts
+44868 # CCCLXXV.1 A primary column at every spin
+44878 # CCCLXXV.2 The lowering of the whole divergence
+44894 # CCCLXXV.3 A shorter norm argument, including the sign
+44921 # Experiment CCCLXXVI · A polynomial rule for ordinary derivatives of every observable
+44942 # CCCLXXVI.1 A common basis
+44946 # CCCLXXVI.2 The classical maps
+44958 # CCCLXXVI.3 The quantum maps
+44973 # CCCLXXVI.4 Conserved vectors
+44980 # Experiment CCCLXXVII · A test for uniqueness of free Ward solutions on an arbitrary number of jets
+44984 # CCCLXXVII.1 The algebra problem
+45014 # CCCLXXVII.2 Some finite-module details used in this test
+45024 # CCCLXXVII.3 No part supported only at the bad sets
+45064 # CCCLXXVII.4 Reducing to a list of ordinary pair spaces
+45088 # Experiment CCCLXXVIII · Separate the pairs without a regularity assumption on the functional
+45092 # CCCLXXVIII.1 The equations on a pairing
+45117 # CCCLXXVIII.2 A removable defect on products of cones
+45137 # CCCLXXVIII.3 Normal derivatives on the diagonal
+45163 # CCCLXXVIII.4 Recover the contractions
+45178 # Experiment CCCLXXIX · Finite tests with poles only at collisions
+45215 # Experiment CCCLXXX · The first cost of a Ward equation for an arbitrary word
+45247 # CCCLXXX.1 Boundary check
+45257 # CCCLXXX.2 How much remains at a fixed configuration
+45282 # Experiment CCCLXXXI · Which centered operations can occur in a commutator?
+45286 # CCCLXXXI.1 Local action on a packet
+45306 # CCCLXXXI.2 The vector producing a bracket
+45330 # CCCLXXXI.3 A bounded inverse for approximate currents
+45343 # Experiment CCCLXXXII · One higher current generates the constant operations to first-order accuracy
+45347 # CCCLXXXII.1 Constant parameters and the first bracket
+45388 # CCCLXXXII.2 The associativity of the scalar normalizations
+45426 # Experiment CCCLXXXIII · A linearized rigidity question for the charge actions
+45430 # CCCLXXXIII.1 Precise hypothesis
+45450 # CCCLXXXIII.2 The sectors and a commutant check
+45464 # CCCLXXXIII.3 Grading and the upper triangular changes
+45494 # Experiment CCCLXXXIV · The equal-sector blocks of the linearized test
+45498 # CCCLXXXIV.1 What an infinitesimal change of the commuting matrices measures
+45524 # CCCLXXXIV.2 The obstruction is a weight per leg
+45553 # CCCLXXXIV.3 A polynomial change, with no poles on local fields
+45572 # CCCLXXXIV.4 The centered special operation has no remaining diagonal variation
+45579 # Experiment CCCLXXXV · Use one separation, then one extra quadratic
+45583 # CCCLXXXV.1 Eliminate the remaining off-diagonal maps
+45596 # CCCLXXXV.2 A single leg at a time
+45628 # Experiment CCCLXXXVI · Include the operations that lower the dimension
+45632 # CCCLXXXVI.1 All polynomial currents at fixed precision
+45648 # CCCLXXXVI.2 A ring of parameters in eight variables
+45671 # CCCLXXXVI.3 The three-parameter test
+45694 # CCCLXXXVI.4 The leading product in the free bracket
+45714 # Experiment CCCLXXXVII · Only finitely many bracket comparisons are needed
+45723 # CCCLXXXVII.1 The equation at one total degree
+45732 # CCCLXXXVII.2 One input of degree two
+45763 # CCCLXXXVII.3 The induction
+45800 # Experiment CCCLXXXVIII · The operators that preserve field dimension
+45804 # CCCLXXXVIII.1 Two actions of one algebra
+45823 # CCCLXXXVIII.2 The traceless algebra in degree zero
+45852 # CCCLXXXVIII.3 A perfect kernel
+45886 # CCCLXXXVIII.4 What perfectness buys on each grade
+45911 # Experiment CCCLXXXIX · Operations between unequal dimensions are rectangular matrices
+45923 # CCCLXXXIX.1 Separate the two multiplication actions
+45939 # CCCLXXXIX.2 Which pairs of evaluations can occur?
+45950 # Experiment CCCXC · A common basis on all the products
+45958 # CCCXC.1 Selecting products by dimensions of their individual factors
+45970 # CCCXC.2 Closing the finite matrix algebra
+45990 # CCCXC.3 Returning to the fixed modes
+46001 # CCCXC.4 One change for the whole comparison
+46014 # Experiment CCCXCI · Put the coupling back into the bound
+46025 # CCCXCI.1 Fixing one scalar
+46039 # CCCXCI.2 Retaining the translation matrices
+46047 # CCCXCI.3 A divided limit that now exists on all required tests
+46086 # Experiment CCCXCII · Carry an entire subtracted cluster through a Ward identity
+46090 # CCCXCII.1 Normalization and a double remainder
+46112 # CCCXCII.2 A Ward identity with two different cutoffs
+46137 # CCCXCII.3 Outside, and the projected flux
+46149 # CCCXCII.4 Inside the projected remainder
+46178 # Experiment CCCXCIII · Determine the expansion of the matching formula
+46189 # CCCXCIII.1 A calculation with finite Laurent polynomials
+46220 # CCCXCIII.2 A boundary condition for a coefficient test
+46248 # CCCXCIII.3 Composition
+46255 # Experiment CCCXCIV · A partial contraction has a color tensor
+46266 # CCCXCIV.1 Read with a single extra slot
+46282 # CCCXCIV.2 Read the same label with several extra slots
+46288 # CCCXCIV.3 Inserting a bent edge
+46297 # Experiment CCCXCV · Realize the color tensors by evaluating at two bases
+46306 # CCCXCV.1 Use free tuples before imposing any metric relations
+46321 # CCCXCV.2 A nonsingular evaluation and its lift
+46332 # CCCXCV.3 The contraction forced by alternation
+46343 # CCCXCV.4 The group action cannot move freely
+46354 # CCCXCV.5 Reflection and the measured result
+46383 # Experiment CCCXCVI · Can an independent infinitesimal trace appear?
+46389 # CCCXCVI.1 The two moments
+46422 # CCCXCVI.2 How the commutators can be obtained at a single order
+46444 # CCCXCVI.3 A two-moment test for all higher leg counts
+46461 # CCCXCVI.4 Restoring the whole derivative module
+46489 # Experiment CCCXCVII · Make the next coefficient a question with a definite answer
+46493 # CCCXCVII.1 A frame with no undetermined first-order coordinate changes
+46521 # CCCXCVII.2 Strength of the induction
+46543 # Experiment CCCXCVIII · A Ward equation with an output of arbitrary fixed grade
+46563 # CCCXCVIII.1 The two boundaries and the cap convention
+46578 # CCCXCVIII.2 A way to integrate an expansion without a uniform remainder at its endpoints
+46600 # CCCXCVIII.3 The source through one less order
+46615 # Experiment CCCXCIX · Treat the output as another test slot
+46619 # CCCXCIX.1 A free pairing across the two charts
+46644 # CCCXCIX.2 Intertwining the free equations
+46676 # CCCXCIX.3 Quantitative paths and the free homogeneous solutions
+46683 # Experiment CD · Take a linear coefficient before proving it exists
+46694 # CD.1 Reduction to the reference readings
+46706 # CD.2 Scalar extraction
+46719 # Experiment CDI · The homogeneous system of the extracted correction
+46723 # CDI.1 The rules on conserved vectors
+46742 # CDI.2 Trace and conformal brackets
+46754 # CDI.3 What is left in the products
+46772 # Experiment CDII · Gluing a variation without interchanging two limits
+46776 # CDII.1 A uniform expansion for a normalized stratum
+46805 # CDII.2 Eliminate all the known power terms at once
+46848 # CDII.3 A polynomial from comparisons on overlapping intervals
+46855 # Experiment CDIII · Power expansions in the measured coupling
+46867 # CDIII.1 Remove the homogeneous color data over the dual numbers
+46879 # CDIII.2 Close the induction
+46902 # Experiment CDIV · A uniqueness test using only ordinary exterior correlations
+46906 # CDIV.1 The exact small-cluster equations on the series already obtained
+46943 # CDIV.2 What a conserved flux does on a first difference
+46963 # CDIV.3 A formal uniqueness theorem
+46970 # Experiment CDV · Which logarithms can enter?
+46972 # CDV.1 Leg parity and the scalar flow
+46989 # CDV.2 A resonant shell that vanishes on every field
+47024 # CDV.3 Returning to fixed physical fields
+47061 # Experiment CDVI · Obtain stress from the dimension list and ordinary products
+47065 # CDVI.1 Derivatives recovered from one input
+47069 # CDVI.2 Which free derivations could change a space-time symmetry?
+47079 # CDVI.3 Normalize the stress without inserting an external metric
+47090 # Experiment CDVII · A separate perturbative construction, starting with a short-range kernel
+47096 # CDVII.1 The variables, the quadratic contraction, and locality
+47124 # CDVII.2 Why these are Yang–Mills rules
+47149 # CDVII.3 Two identities before removing any cutoff
+47187 # Experiment CDVIII · Local subtraction and an exact evolution
+47189 # CDVIII.1 A finite-dimensional choice in each degree
+47206 # CDVIII.2 Solving the flow
+47237 # CDVIII.3 The tree boundary
+47252 # Experiment CDIX · Remove the two local obstructions together
+47254 # CDIX.1 A relative free calculation in degree five
+47273 # CDIX.2 The ghost-shift correction
+47285 # CDIX.3 The corrected action
+47300 # Experiment CDX · Identify the fields that remain
+47302 # CDX.1 Linear operators on insertions
+47316 # CDX.2 The free complex at a point
+47322 # CDX.3 Lift and reduction
+47332 # CDX.4 The cubic measured in this construction
+47343 # Experiment CDXI · Expansion before the cluster reaches its exterior
+47347 # CDXI.1 Separated insertions
+47359 # CDXI.2 Expansion at large values of the auxiliary length
+47385 # CDXI.3 Pass the expansion to the physical quotient
+47397 # CDXI.4 The two lengths
+47415 # CDXI.5 The free constant data
+47422 # Experiment CDXII · Is this prescription a local renormalization of the Feynman rules?
+47426 # CDXII.1 Local starting data
+47444 # CDXII.2 The diagrams and limits
+47452 # CDXII.3 Scope of the proposed short-distance conclusion
+47510 # Experiment CDXIII · Can a change of scale be measured on a single null plane?
+47516 # CDXIII.1 Conventions and an ambient space for the limits
+47541 # CDXIII.2 The closed measurement and how to test its domain
+47581 # Experiment CDXIV · Identify the squared-distance operator on one insertion
+47583 # CDXIV.1 No second moment lost at infinity on the single-insertion space
+47606 # CDXIV.2 The calculation with the real scalar
+47636 # CDXIV.3 A letter whose variation is already local
+47660 # Experiment CDXV · A product rule without bounding the charge on a sharp energy cut
+47662 # CDXV.1 Split the insertions
+47684 # CDXV.2 Extend through the closed graph
+47709 # Experiment CDXVI · The dilation identity for the full curl
+47744 # Experiment CDXVII · Recover a primitive as a form, with a way to test it
+47748 # CDXVII.1 The two word spaces
+47759 # CDXVII.2 The local form
+47797 # Experiment CDXVIII · A wave equation with one forbidden end of the spectrum
+47799 # CDXVIII.1 The estimate
+47858 # CDXVIII.2 Adding a letter to the right of \(T\)
+47886 # Experiment CDXIX · Which graph can be approximated by differentiated letters?
+47888 # CDXIX.1 A borderline cutoff
+47907 # CDXIX.2 Extending the graph by one ordinary curl
+47925 # Experiment CDXX · Put one stress into an arbitrary curl product
+47927 # CDXX.1 The first exchange
+47942 # CDXX.2 Induct on the ordinary curls
+47976 # Experiment CDXXI · How large an order is needed for one stress vector?
+47980 # CDXXI.1 A second action, at first on test bras only
+47989 # CDXXI.2 An order independent of the number of slots in the input
+48030 # Experiment CDXXII · Local bounded measurements preserving the charge graph
+48034 # CDXXII.1 Energy smoothing costs a half power of the charge
+48058 # CDXXII.2 The inverse
+48104 # Experiment CDXXIII · Locality of a bounded test of the primitive
+48106 # CDXXIII.1 The bounded algebra and opposing wedges
+48132 # CDXXIII.2 Closing a local row, without an input energy estimate for \(T\)
+48167 # Experiment CDXXIV · A point energy bound starting with one vector at a time
+48177 # CDXXIV.1 Find a maximum on a single state
+48206 # CDXXIV.2 Normalize the detector at that same scale
+48237 # CDXXIV.3 Blocks and repeated products
+48246 # Experiment CDXXV · Identify the plane measurement again, now inside the limit
+48250 # CDXXV.1 Removing the possible transverse constant
+48286 # CDXXV.2 Full special conformal identity
+48308 # Experiment CDXXVI · Is it actually the local stress tensor of this limit?
+48320 # CDXXVI.1 The translation on a curl
+48334 # CDXXVI.2 No null ambiguity in the local translation law
+48342 # CDXXVI.3 The other charges
+48360 # CDXXVI.4 The pair and the triple of the recovered stress
+48393 # Experiment CDXXVII · A numerical threshold for the infrared alternative?
+48408 # CDXXVII.1 · Rotate the pair when testing conservation
+48446 # CDXXVII.2 · A compatible crossing frame
+48469 # CDXXVII.3 · A failed search
+48489 # Experiment CDXXVIII · Carry a small apparatus across a sphere
+48501 # CDXXVIII.1 Local effects and the nine vectors
+48524 # CDXXVIII.2 A bound with constants
+48563 # Experiment CDXXIX · Pay once for a preparation on a short interval
+48565 # CDXXIX.1 The time line alone
+48606 # CDXXIX.2 Make the test bounded
+48634 # Experiment CDXXX · Force a change between two separated measurements
+48636 # CDXXX.1 A finite arrangement
+48659 # CDXXX.2 An upper price for the same change
+48720 # Experiment CDXXXI · Use the whole sphere of centers
+48726 # CDXXXI.1 The positive generator and local conformal charts
+48762 # CDXXXI.2 A centered difference of bounded operators
+48795 # CDXXXI.3 What is differentiated in this measurement?
+48820 # Experiment CDXXXII · A more accurate price for one state
+48860 # Experiment CDXXXIII · A spacelike test with only one expensive operator
+48864 # CDXXXIII.1 A cheap column on the other side
+48906 # CDXXXIII.2 The two null coordinates
+48945 # Experiment CDXXXIV · remove the interiors of growing boxes at the Wilson seam
+48949 # CDXXXIV.1 · Switching two interiors
+48997 # CDXXXIV.2 · One price for both rings
+49020 # CDXXXIV.3 · A readout without the fine weight
+49067 # Experiment CDXXXV · almost all centre coordinates can go at weak coupling
+49087 # CDXXXV.1 · Coordinates in a box
+49108 # CDXXXV.2 · The dimension of the transmitted mean
+49141 # CDXXXV.3 · An exact flag using a perturbative calculation
+49184 # Experiment CDXXXVI · pay in bits, including the raw wall
+49192 # CDXXXVI.1 · An exact wall expansion
+49204 # CDXXXVI.2 · A finite list on the large piece
+49226 # CDXXXVI.3 · Keep paying for rare failures
+49258 # CDXXXVI.4 · An overflow estimate
+49273 # Experiment CDXXXVII · remove the wall price in entropy
+49288 # CDXXXVII.1 · The four grids
+49296 # CDXXXVII.2 · How much of a boundary survives the slit
+49363 # CDXXXVII.3 · Return to the raw conditional laws
+49408 # Experiment CDXXXVIII · a transmitted row with only a power of a logarithm in bits per box
+49427 # CDXXXVIII.1 · The simulation rule
+49439 # CDXXXVIII.2 · The order of the operations
+49451 # CDXXXVIII.3 · From simulation to trace masses
+49467 # CDXXXVIII.4 · Recover the fold at fixed codebooks
+49489 # Experiment CDXXXIX · a fixed bit budget per physical patch
+49493 # CDXXXIX.1 · An exact local simulation from (581)
+49531 # CDXXXIX.2 · Start the receiver with no links
+49561 # CDXXXIX.3 · A finite seam at a fixed physical length
+49597 # Experiment CDXL · one reference box for an entire local operator algebra
+49601 # CDXL.1 · A weaker assertion with fewer inputs
+49610 # CDXL.2 · A faster comparison including quantum operations
+49634 # CDXL.3 · A reflected pattern, including a change of link values
+49644 # CDXL.4 · Split the eight equal-time copies
+49701 # Experiment CDXLI · sum the costs of all the local probes
+49703 # CDXLI.1 · A linear approximation at every positive time
+49727 # CDXLI.2 · In a norm limit of the experiments
+49769 # Experiment CDXLII · a cut can use its own representation
+49773 # CDXLII.1 · Setting and result for a single direction
+49799 # CDXLII.2 · Field bounds on the necessary rectangles
+49813 # CDXLII.3 · An exterior operator between two different tori
+49868 # CDXLII.4 · From the commutation of forms to a common contraction
+49893 # Experiment CDXLIII · transfer of a bounded real-time experiment
+49895 # CDXLIII.1 · A grid inequality
+49915 # CDXLIII.2 · Shorten only after the grid is full
+49933 # CDXLIII.3 · What to measure on the small cube
+49967 # Experiment CDXLIV · summable local phase space in every character
+49987 # CDXLIV.1 · A square on the phase vacuum
+50021 # CDXLIV.2 · Keep the finite list independent of the tested operation
+50045 # CDXLIV.3 · A summable price, also for shorter times
+50057 # Experiment CDXLV · put both ends on arbitrary states
+50061 # CDXLV.1 · Ordered products of bounded operations
+50067 # CDXLV.2 · The column gives an operator comparison
+50097 # CDXLV.3 · The two-sided maps are nuclear
+50117 # Experiment CDXLVI · a lower bound for the entire tail at one physical size
+50121 # CDXLVI.1 · The proposed inequality
+50151 # CDXLVI.2 · A local bit in a low-gap phase
+50177 # CDXLVI.3 · An elementary dimension lower bound
+50203 # CDXLVI.4 · Keep only \(m\) levels without a hotter trace
+50227 # CDXLVI.5 · Combine the two dimensions
+50261 # Experiment CDXLVII · force passage through any one translation character
+50265 # CDXLVII.1 · Result
+50292 # CDXLVII.2 · A fixed commutator which can be inserted on both sides
+50327 # CDXLVII.3 · A routing property of an ordinary commutator
+50357 # CDXLVII.4 · Keep the transmitter readable
+50374 # CDXLVII.5 · Finish the sector estimate
+50409 # Experiment CDXLVIII · restore the momentum price at the measured side itself
+50413 # CDXLVIII.1 · An estimate with no smaller spatial measurement
+50460 # CDXLVIII.2 · Pay the ordinary cost with the measured rest sector
+50483 # Experiment CDXLIX · the tail test needs just the internally normalized rest list
+50541 # CDXLIX.1 · A variant with nonzero residues and neutral electric flux
+50563 # Experiment CDL · How much momentum control comes just from ordinary compact bounds?
+50582 # Experiment CDLI · Keep all the time layers
+50586 # CDLI.1 · A comparison of two ordinary masses
+50620 # CDLI.2 · No thermal multiplicity in the cost of a matrix test
+50663 # CDLI.3 · Every fixed time, including a very long one
+50705 # Experiment CDLII · Which local observations can actually attain the soft power?
+50709 # CDLII.1 · A general estimate without a boost representation
+50756 # CDLII.2 · Two uses of the same strip
+50805 # CDLII.3 · Uniformity, and all pairs
+50827 # Experiment CDLIII · A stress tensor on the larger space
+50831 # CDLIII.1 · Precisely which larger space?
+50860 # CDLIII.2 · Move a bounded observation out of the curl sector
+50874 # CDLIII.3 · Let the support of the bounded observation pay for its norm
+50908 # CDLIII.4 · The charge on every preparation
+50937 # Experiment CDLIV · A field at the limiting power has to be a scalar wave
+50941 # CDLIV.1 · Local variations at a point
+50959 # CDLIV.2 · A positive definite inner product without a state count
+50975 # CDLIV.3 · Determine the weight by varying the two ends
+51000 # Experiment CDLV · Compute the local commutator, including what could mix with it
+51004 # CDLV.1 · Use a wave equation in one variable
+51027 # CDLV.2 · The second derivative in the stress commutator
+51039 # CDLV.3 · No lower derivatives free to choose
+51082 # CDLV.4 · Normal ordering on the larger space
+51104 # Experiment CDLVI · Count actual fields against the first polarization
+51112 # CDLVI.1 · A projection that preserves the plane measurement
+51138 # CDLVI.2 · Resolve the signs
+51152 # Experiment CDLVII · Remove the word “fixed” from the size of the apparatus
+51167 # CDLVII.1 · An alternate proof of the most sensitive covariance step
+51175 # CDLVII.2 · Ultraviolet exclusion of the scalar
+51190 # CDLVII.3 · A matrix monotonicity error
+51206 # Experiment CDLVIII · Select the common energy by volume
+51208 # CDLVIII.1 · The last singular value
+51256 # CDLVIII.2 · Lift the saving back to the operator
+51282 # Experiment CDLIX · Two separated boxes without a torus
+51297 # CDLIX.1 · Norm of the correlation functional
+51329 # CDLIX.2 · Comparing two representations on smaller boxes
+51366 # Experiment CDLX · How small can the product probability be?
+51370 # CDLX.1 · A local comparison lemma
+51405 # CDLX.2 · Uniform mutual information and an energy bound
+51429 # CDLX.3 · Decay in the separation
+51445 # Experiment CDLXI · Count preparations at every physical radius
+51454 # CDLXI.1 · Collapse a whole orthogonal family with a single test
+51484 # CDLXI.2 · A finite set of coordinates for arbitrary input states
+51505 # Experiment CDLXII · Finite rank at every power
+51519 # CDLXII.1 · Turning a polynomial bound into a bounded observation
+51534 # CDLXII.2 · Volume contraction
+51563 # CDLXII.3 · Return to the two-sided map
+51588 # Experiment CDLXIII · How many point fields are there?
+51592 # CDLXIII.1 · What is needed for the count?
+51604 # CDLXIII.2 · Approximate one point at the cost of its power
+51630 # Experiment CDLXIV · The dimensions in the larger infrared space
+51638 # CDLXIV.1 · The intrinsic action
+51655 # CDLXIV.2 · Two heated insertions give the adjoint
+51685 # CDLXIV.3 · The adjoint of translation
+51714 # Experiment CDLXV · Pay only for one order of a vacuum column
+51744 # Experiment CDLXVI · Count a product of arbitrarily many fields
+51748 # CDLXVI.1 · A symmetric contraction on the line
+51798 # CDLXVI.2 · Turning the moving product into a local measurement
+51815 # CDLXVI.3 · The radial generator has compact resolvent
+51827 # Experiment CDLXVII · Recover a field for every radial state
+51831 # CDLXVII.1 · A triangular bound under a change of heat
+51862 # CDLXVII.2 · Passage to the point with the adjoint
+51907 # Experiment CDLXVIII · Independent samples of the ordinary law
+51911 # CDLXVIII.1 · From a tail to a volume
+51937 # CDLXVIII.2 · What a single test of independence measures
+51972 # CDLXVIII.3 · Forget the relative position
+51996 # Experiment CDLXIX · Expose only a finite alphabet in each physical patch
+51998 # CDLXIX.1 · A fact about independent random codebooks
+52015 # CDLXIX.2 · Bounds after recording an overflow flag
+52075 # Experiment CDLXX · A test in one spatial window
+52079 # CDLXX.1 · An arbitrary separating surface
+52089 # CDLXX.2 · Tile two collars, allowing for information hidden across tiles
+52125 # CDLXX.3 · Check the other direction
+52145 # Experiment CDLXXI · A cheaper price for the spatial walls
+52147 # CDLXXI.1 · Subtract the thermal density before reflecting
+52199 # CDLXXI.2 · Apply the local price once at each joining of boxes
+52235 # Experiment CDLXXII · Two local bits in weak external fields
+52241 # CDLXXII.1 · A positive formula for arbitrary words
+52297 # CDLXXII.2 · A power test in the ordinary SU(2) theory
+52328 # Experiment CDLXXIII · One bit against its own reflection
+52332 # CDLXXIII.1 · The reflected law
+52349 # CDLXXIII.2 · Price a single weak disclosure
+52387 # CDLXXIII.3 · Remove the reliability penalty by balancing the last reading
+52421 # CDLXXIII.4 · No logarithm in the power test
+52478 # Experiment CDLXXIV · Allow any small list of wall classes
+52482 # CDLXXIV.1 · A dimension estimate for a squared kernel
+52523 # CDLXXIV.2 · Recover the whole tail by doubling time
+52563 # Experiment CDLXXV · An exact positive accounting of the original fold
+52567 # CDLXXV.1 · The diagonal quantity
+52606 # CDLXXV.2 · Use the ordinary shorter circle for every past
+52635 # Experiment CDLXXVI · Back to the two separate Wilson masses
+52637 # CDLXXVI.1 · The cost down to any chosen intermediate observation
+52662 # CDLXXVI.2 · A modification for a single removal, with absolute constants
+52691 # CDLXXVI.3 · The signed loss and each unnormalized ratio
+52724 # Experiment CDLXXVII · A local Wilson derivative on each side
+52728 # CDLXXVII.1 · Setup and exact integral
+52790 # CDLXXVII.2 · Ordinary sampling and a bounded estimator
+52818 # CDLXXVII.3 · What cancels in the actual action
+52852 # Experiment CDLXXVIII · Noise on every link at once
+52856 # CDLXXVIII.1 · A change of measure on the full field
+52900 # CDLXXVIII.2 · The first portion of the exact fold integral
+52926 # Experiment CDLXXIX · Subtract the flat plaquette before estimating noise
+52940 # CDLXXIX.1 · A local series uniform in volume
+52967 # CDLXXIX.2 · The short torus pays for the local fluctuation
+53023 # Experiment CDLXXX · Center a microscopic observation using the last empty grade
+53027 # CDLXXX.1 · A reflected product bound on the original cube
+53059 # CDLXXX.2 · Shorten the periods before using the bound
+53089 # Experiment CDLXXXI · Pay for the noise against a reference with plaquettes
+53093 # CDLXXXI.1 · What the heat first sees
+53122 # CDLXXXI.2 · A volume-uniform two-input expansion
+53153 # CDLXXXI.3 · A shorter interval on the physical family
+53190 # Experiment CDLXXXII · The second moment of a whole decorated slab
+53194 # CDLXXXII.1 · Exponential moments on a row, with signs
+53228 # CDLXXXII.2 · One more order of centering
+53278 # Experiment CDLXXXIII · Reopen the one-step theorem
+53289 # CDLXXXIII.1 · Conventions and the new input to check
+53318 # CDLXXXIII.2 · Move a mark which is off the block center
+53345 # CDLXXXIII.3 · Replace counts by sums at a site
+53377 # CDLXXXIII.4 · A weak source on a plane
+53519 # CDLXXXIII.5 · High-noise endpoint on the original cube
+53558 # Experiment CDLXXXIV · Replace one observed row by a thin observed slab
+53564 # CDLXXXIV.1 · Cost of the enlargement
+53584 # CDLXXXIV.2 · A positive derivative with a bounded integrand
+53626 # CDLXXXIV.3 · Shielding the middle by single-link contraction
+53672 # CDLXXXIV.4 · Both ends on the same Wilson law
+53717 # Experiment CDLXXXV · What one can pay for a fixed weak observation
+53721 # CDLXXXV.1 · Recover the actual initial weight
+53740 # CDLXXXV.2 · Insert smooth sources of a fixed small size
+53786 # Experiment CDLXXXVI · A second estimate for the same one-step integrals
+53790 # CDLXXXVI.1 · Selection before any cutoff or period
+53811 # CDLXXXVI.2 · Why it is the same integral
+53822 # CDLXXXVI.3 · An improved step
+53856 # CDLXXXVI.4 · A whole weak slab can be removed at a fixed strength
+53923 # Experiment CDLXXXVII · Put the observation halfway across a time step
+53927 # CDLXXXVII.1 · The exact midpoint
+53950 # CDLXXXVII.2 · One integral with no endpoint error
+53996 # CDLXXXVII.3 · Use only conditional means on the short circle
+54057 # CDLXXXVII.4 · A density matrix along any observation
+54091 # CDLXXXVII.5 · Start with a bounded random amount of the field
+54140 # Experiment CDLXXXVIII · How precise can a local reading be?
+54144 # CDLXXXVIII.1 · A variant of the one-step budget with an arbitrarily small power
+54173 # CDLXXXVIII.2 · A box test for an arbitrary positive local multiplier
+54192 # CDLXXXVIII.3 · All links to almost the full exponent in precision

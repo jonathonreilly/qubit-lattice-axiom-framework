@@ -1,0 +1,387 @@
+3 # What survives the change to four-dimensional Yang–Mills · FINISH 2463
+5 # What the argument would have to deliver
+28 # From simultaneous tests to an actual momentum bound
+34 # Theorem 1. Compactness in physical momentum
+50 # Inputs and normalization
+90 # Verification of the SA input at source level
+99 # Step 1. Keeping a whole cluster fixed while the test changes
+127 # Step 2. An elementary rigidity fact about two readings
+156 # Step 3. Residue tests with growing denominators
+184 # Step 4. Finding such products while preserving a finite list of phases
+220 # Step 5. Return to arbitrary sides
+238 # Corollary 1. No missing zero modes from rounding a side
+297 # A second comparison, in the continuum
+301 # Theorem 2. A single stress correlation detects the whole gap, to a sharp factor of two
+329 # Which October declarations would supply the hypotheses
+338 # Proof of (19)
+421 # Corollary 2. One periodic test covers even a measure-zero choice of phase
+436 # Corollary 3. A test of sign at four separations on finite tori
+474 # A third comparison, with no marked field left in the hypothesis
+480 # Theorem 3. A matching criterion for every character
+497 # Proof
+568 # What one can measure without any marked insertion
+584 # Theorem 4. It suffices to exclude one open patch away from the origin
+620 # Relation to the older one-cube entrance, including groups with trivial center
+645 # A quantitative consequence of changing frames
+649 # Theorem 5. A bound as the energy ceiling rises
+651 Theo 1. ** Fix a compact physical range of spatial sides. For every \(\epsilon>0\) a constant \(C_\epsilon\) exists such that, for every f
+671 # Keeping a complex bound after exact Fourier separation
+712 # A moving shear, with one stationary phase estimate
+768 # Which methods transfer, and which fail
+772 # What a literal arithmetic application could see
+786 # Simultaneous comparison and composition
+798 # Windows, products and calibration
+812 # Absolute comparison, changing a cover and finishing
+824 # How much of a thermal spectrum must be able to move
+828 # Theorem 6. A quantitative alternative in terms of the phase measure
+851 # A matrix estimate with the right orientation of the thermal weights
+904 # Building the comparisons on all characters at once
+943 # Asking for one phase instead of all
+947 # Theorem 7. An equivalent sign test for the existence of a gapped phase
+999 # A way to convert a small reading at one scale into a gap
+1003 # Theorem 8. A connected fourth-moment criterion
+1041 # Proof of (61)
+1081 # What the earlier inverse moment would supply
+1095 # A projection and two checks on the fourth moment
+1122 # A dimensionless version allowing logarithmic losses
+1143 # Removing the phase means from the doubling test
+1147 # Theorem 9. A periodic shear criterion using two and four insertions
+1202 # A volume factor in the number of required momenta
+1206 # Theorem 10. A positive fraction of the momentum grid is necessary
+1231 # A four-copy estimate uniform in the cutoff and in the translates
+1301 # A matching that charges a destination once within each starting momentum
+1338 # A trace at logarithmic time
+1361 # Letting the number of insertions grow
+1365 # Theorem 11. A lower bound on the unmarked thermal trace from any low continuum energy
+1389 # The proof, first making a complex estimate uniform in arity
+1406 # Getting a lower bound on exponentially many tests together
+1422 # Controlling the sum of each row of the Gram matrix
+1460 # Comparing the same insertions at a longer time
+1495 # A version using only two ordinary partition functions
+1511 # A rotation charge with a closed system of three components
+1515 # Theorem 12. A dimensionless smallness test at one energy scale
+1517 Theo 11 and the cited rotation law.** Work in any one character. Let \(P_E=\mathbf1_{[0,E]}(H)\). Use Euclidean point insertions \(J_{3i}(
+1541 # Defining the matrices and bounding the ultraviolet part
+1589 # Deriving the commutator from the Euclidean shell
+1645 # Closing the window without losing the spin
+1688 # Recovering the exact edge from a *matrix* of momentum densities
+1711 # A single column of literal insertions
+1736 # A single spacing, with no ultraviolet constant in the test
+1740 # Theorem 13. A one-scale sufficient condition using one repeated stress label
+1770 # How to pay separately for the two children of each insertion
+1798 # The spin identity on every branch
+1817 # Why stretched exponential decay suffices in this argument
+1831 # Reducing the price of the high energies in the column test
+1874 # A sign test on a band which permits exceptional directions
+1878 # Theorem 14. The number of independent large responses
+1880 Theo 12. ** Use (30)'s normalization and energies and (74)'s joint translation phases. Fix once and for all a real nonnegative radial smoot
+1914 # The signed matrix estimate
+1929 # Applying the estimate to whole lists at once
+1972 # Producing strictly positive directions in the continuum
+2010 # What can be separated by distances comparable to a period
+2037 # Using a number of tests proportional to volume
+2074 # Testing a window that stays away from the vacuum
+2078 # Theorem 15. The noncompact part of a single local matrix detects the gap
+2080 Theo 12. ** Work first in a single character. Denote the joint energy and spatial momentum projection by \(P(U)\), for \(U\) a bounded open
+2097 # A translation charge localized in energy and momentum
+2138 # Making a positive amount of the matrix survive modulo compact operators
+2155 # A test of this version directly on Wilson bands
+2182 # An absolute test on one column
+2186 # Theorem 16. A universal lower bound on a heat-sandwiched momentum density
+2188 Theo 12. ** In a character let
+2206 # Two properties of the bounded-energy matrices
+2246 # The complex angle estimate
+2280 # Paying for all intermediate states
+2329 # How many exceptional directions the column test allows
+2333 # Theorem 17. A lower bound after deleting directions from a Wilson column
+2335 Theo 16. ** Keep a fixed positive integer \(L\), and use \(q=\lfloor P/(4L)\rfloor,\ g=P-4qL\) as in (106). Use the equivariant choice and
+2352 # Why the lower bound holds
+2402 # An interval of the spectrum, including finite-volume multiplicity
+2406 # Theorem 18. Essential spectrum in a character
+2408 Theo 16. ** Write \(S=iS_{J_{31}}(L)\), which is Hermitian. The essential spectrum here is the spectrum modulo compact operators. Then
+2441 # Theorem 19. Testing just one interval in a finite Wilson transfer
+2465 # Proof of (163)
+2529 # Calibration by a two-point reading
+2553 # Jointly counting several intervals on the same starting states
+2557 # Theorem 20. A simultaneous lower bound, including the fraction of the population
+2559 Theo 19. ** Use the notation of (162). For any fixed integer \(q\ge1\), unrelated to the repetition number in (106), let
+2591 # A law for several moving groups, including selection of the starting slots
+2638 # Two prices for the same projected columns
+2672 # From the two prices to (172)
+2700 # A spin-two test that ignores every scalar contribution and every massless pole
+2704 # Theorem 21. A different current with the same translation charge
+2728 # Proof of the current identity
+2755 # Why only positive invariant mass of spin two remains
+2782 # Recovering the full edge
+2791 # Paying for every coefficient in the annihilating test
+2795 # Theorem 22. A polynomial lower bound in the sense of a norm on polynomials
+2797 Theo 21's hypotheses.** Write \(\sigma_Y\) for the positive vacuum measure in (20) of \(Y\) without the padding or time difference. For a fi
+2816 # The estimate with growing degree
+2873 # What the bound excludes
+2899 # Optimizing the representative of the charge
+2903 # Theorem 23. An absolute estimate uniform over derivative changes of any finite order
+2905 Theo 16's assumptions.** In a phase with finite \(m\ge0\) consider all
+2929 # Why the charge and the constants survive
+2944 # Keeping the sharp exponent after removing the vacuum
+2973 # Smooth signed profiles with no shrinking-support limit
+2992 # Optimizing after seeing each finite spectrum
+3021 # Letting even the profile vary with the cutoffs
+3050 # Can the spin-two part be tested by a power bound alone?
+3054 # Theorem 24. A product inequality and a test with just the derived matrix
+3056 Theo 23. ** Use any \(\widehat J\) in (193), its Euclidean traceless part \(\widehat J^\circ\) and its tensor \(\widehat W\) from (183). Fo
+3081 # How to use the new charge on energy windows
+3093 # Bounding a first derivative without an ultraviolet constant
+3112 # Estimating the almost constant part separately
+3142 # Closing the countable-support loophole at zero
+3146 # Theorem 25. An absolute lower bound for all polynomials, including in the gapless case
+3148 Theo 24. ** Take the original \(W\) of (183), \(Y=W_{11}-W_{22}\), and the positive measure \(\nu_b\) of (186) on \([0,1]\). Write \(h_n\)
+3164 # Causal distributions and their two cuts
+3203 # Crossing a small jump in a fixed neighborhood
+3257 # Carrying divisibility through a complex surface
+3304 # Separating the factors at nonzero external momentum
+3328 # From exponential approximation to an exact hole
+3355 # Returning to the full polynomial norm
+3368 # An obstruction specific to the proposed missing-band shortcut
+3372 # An explicit two-tensor test of the inference
+3434 # An angular current made from a single spatial curl
+3438 # Theorem 26. A one-scale spin-two test
+3440 Theo 23. ** In the Euclidean conventions above set \(d=4\),
+3465 # Two exact charges of the first derivative
+3491 # Why the curl suffices
+3519 # Closing the angular estimate
+3540 # Corollary 4. One square, with the original stress and no derivatives
+3593 # A spacelike response on the space generated by one field
+3597 # Theorem 27. A necessary spacelike transition away from the cone
+3599 Theo 26. ** Use the original \(C\) of (225). In this section time is the first coordinate of real Minkowski momentum. Write \(\Pi(B)\) for
+3618 # The compact continuation needed for (239)
+3678 # Putting the two cuts on the same three-point function
+3708 # Arbitrarily narrow spacelike tests recover the exact threshold
+3712 # Theorem 28. Two spectral thresholds from the same momentum density curl
+3755 # Smoothness and the meaning of the spectral tests
+3775 # A flat zero implies a hole
+3793 # From a single hyperbola to a compact spacelike set
+3812 # Locating the bottom
+3834 # One quantitative use of very thin bands on the actual tori
+3838 # Theorem 29. A three-stress statistic with all diagonal transitions removed
+3891 # Why the periodic and smoothed versions suffice
+3900 # The multilinear limit
+3930 # A static test with no derivative on any lattice mark
+3934 # Theorem 30. An interval of static responses
+3936 Theo 29. ** There are numerical \(A>1,\ a>0\) such that at ceiling \(b>0\) one can form a nonnegative smooth function \(\mathcal D_b(k)\) f
+3950 # Why the static density exists
+3961 # Recovering all the spacelike tests from one static component
+3976 # A dimensionless test on the twice differentiated tensor
+3980 # Theorem 31. Two differences of the same charge give a quadratic estimate
+3982 Theo 23 , with no use of angular flux in the new jump.** Write \(W'=p(\Delta)W\) for the tensor (183) with any real polynomial \(p(0)=1\).
+3996 # Placing the three extra pairs
+4025 # Moving the paths on the side
+4038 # Corollary 5. One fixed spatial difference suffices
+4072 # A lower bound away from zero momentum transfer in a prescribed energy interval
+4076 # Theorem 32. A transverse component on separated momentum boxes
+4078 Theo 12. ** Fix \(0<a<d<\infty\) and any \(\epsilon>0\). Let \(b>0\) decrease to zero in one fixed system of physical units. Write \(p^1\)
+4098 # Paying for a whole interval of small frequencies
+4141 # Closing a window with two boundaries
+4153 # A power test in a small prescribed neighborhood of a static transfer
+4157 # Theorem 33. A small spacelike box at every low scale
+4159 Theo 16. ** Use the original momentum density \(iJ_{32}\). Fix \(0<\delta<1/4\), and measure a transfer in Minkowski coordinates in units o
+4176 # The contradiction to be obtained
+4203 # Which small errors can be moved
+4224 # Continuing past opposite null directions with errors
+4274 # Where the spacelike readings are used
+4302 # From an approximate crossing to the actual rotation
+4324 # Corollary 6. One filtered Wilson column
+4358 # A static transfer can use the whole interval up to the energy ceiling
+4362 # Theorem 34. Explicit spacelike and static tests
+4391 # A lifted equation for the jump
+4427 # The price in the frame in which the transfer is static
+4449 # When the bottom is positive
+4478 # When the bottom is zero
+4511 # How small an ordinary three-point reading can be relative to a pair
+4515 # Theorem 35. A relative test on a fixed open patch at one scale
+4517 Theo 30. ** Use one fixed physical system of units. Take any \(0<\lambda<1\). At ceiling \(0<b\le1\) measure near the static transfer \(b(0
+4551 # Obtaining a small causal jump from (294)
+4579 # Two long segments with a uniform price, even for nearly null endpoints
+4613 # Propagating exponential accuracy by the wave equation
+4666 # Removing the Gaussian on the charge
+4699 # Returning to the last fold on the Wilson boxes
+4705 # Theorem 36. A larger one-box entrance
+4733 # Proof on integer tori
+4803 # One prescribed momentum, including exactly zero
+4807 # Theorem 37. A count at a single spatial transfer on the thermal tori
+4809 Theo 20. ** Work in the notation of (29), on a joint eigenbasis also for all spatial translations by mesh vectors. Put \(a=1/h\). The momen
+4842 # Projecting a moving collection of words
+4875 # Tails with a selected starting population
+4915 # Energy selection and what is positive at the chosen momentum
+4940 # How many slots can be forced at one label
+4962 # What the older entrance would buy on the full October family
+4966 # Theorem 38. A quantitative all-group implication on the October witness
+4986 # Propagation at fixed lattice parameters
+5027 # Keeping the rate on the actual spatial torus
+5071 # Passing to the full actor
+5099 # Small exact comparisons used in Theorems 36 and 38
+5121 # Selecting a different momentum on each incoming state
+5125 # Theorem 39. Every point in a momentum ball on the same incoming list
+5127 Theo 37. ** In both (314) and (315), including their finite-family version, replace \(n_j(H)\) by
+5138 # The two averages in the opposite order
+5177 # Finishing the simultaneous assertion
+5190 # How much the energies outside a sharp window cost
+5194 # Theorem 40. An almost sharp price for a hard energy cutoff
+5196 Theo 23. ** Use any one of the representatives (193), including the original tensor. Use \(U(L)\) from (194) for this representative. Fix \
+5214 # Two elementary estimates on a fixed energy interval
+5247 # An exponential bound between separated momentum cells
+5283 # Using the gain before the angular iteration
+5313 # How much of (337) can fail for improved currents
+5352 # Recovering the full three-dimensional volume in the pressure test
+5356 # Theorem 41. A three-dimensional pressure bound at the full mass rate
+5358 Theo 11 with the additional difference bounds specified below.** Work on that realization, at the **original target coupling of each torus
+5392 # A spatial replication norm
+5416 # Two opposite reflection signs
+5473 # From the root to a square sum over all subsets
+5502 # Making a spatial volume of simultaneous tests
+5537 # Keeping the full rate in the last comparison
+5570 # Bounding the full squares for individual incoming states
+5574 # Theorem 42. Larger powers and a power at every exact momentum
+5607 # Opposite time planes in one torus
+5663 # Controlling opposite changes of time by common changes
+5718 # A square bound without a price for the number of incoming labels
+5755 # Keeping the positive limiting tests
+5774 # Recovering the missing spatial volume at a prescribed momentum
+5778 # Theorem 43. A full relative volume per free spatial position
+5804 # Two translations and three kinds of coordinate
+5848 # Paying for just the short coordinates
+5873 # Removing both constant multiplicity and the ground energy from the pressure test
+5877 # Theorem 44. Three boxes, including arbitrarily close time lengths
+5879 Theo 41. ** Fix the same witness, refinement and coupling at each cutoff, and the **same spatial cube** of physical side \(P\). At mesh-ali
+5903 # A uniform version of the one-torus generating estimate
+5943 # Curvature at separations through order \(\log P\) in the short time
+5988 # The exponentially small part and the limit at the cube
+6038 # A finite set of boxes with no requirement of a single low state
+6046 # Theorem 45. Propagation of a small exterior trace
+6097 # Proof of the enlargement
+6170 # Reducing the finite family to one spatial box
+6174 # Theorem 46. One exterior trace at one shape
+6176 Theo 45. ** Fix
+6191 # A one-side rigidity lemma
+6252 # From rigidity to (403)
+6259 # Which phase does the neutral test see?
+6265 # Theorem 47. The neutral phase measure dominates a fixed fraction of the entire measure
+6267 Theo 38. ** Fix a finite subgroup \(A\) of the center of the actual matrix group. Use the ordinary untwisted spatial slice, \(D=|A|^3\), an
+6281 # Finite comparison on the marked integrals
+6315 # Passing (410) to a statement about *all* characters
+6337 # Applying only the neutral hypotheses
+6374 # The aspect-two neutral question
+6380 # Theorem 48. EV-STEP, including every sufficiently large integer target
+6404 # A neutral version of the analytic change of one side
+6429 # Completion of the aspect change
+6442 # A direct propagation for every finite center
+6446 # Theorem 49. A bounded number of neutral levels and no other hypothesis on flux
+6448 Theo 47. ** For any fixed finite central subgroup \(A\), \(H\ge1,\ 1<r_-\le r_+<\infty,\ a>0\), there are \(t_0>0,\ T_0<\infty,\ C<\infty\)
+6467 # All sectors used in the proof
+6489 # The two rates
+6550 # Initialization and the continuum conclusion
+6581 # What a nearly empty neutral trace forces at that very shape
+6585 # Theorem 50. Subgroup description of all the limiting twists
+6602 # Counting multiplicities in one direction while varying a power continuously in the other
+6614 # Determining which sectors survive
+6661 # A real interval in the bare coupling
+6665 # Theorem 51. Fixed-width windows and a bound on spectral response
+6682 # One fixed threshold for the whole interval
+6712 # Transporting one centered mark
+6756 # Following the slots
+6775 # Corollary 7. Which offsets and scale matches suffice for S3(a)
+6823 # Reducing the extra logarithm in the stress test
+6825 # Theorem 52. Different prices for spatial and energy shifts
+6827 Theo 40. ** With a new constant the implication (337) holds with
+6904 # A single exact Fourier coefficient at short distance
+6908 # Theorem 53. A local limit and proliferation of levels
+6910 Theo 51 and the additional cited statements below.** Use the same bounded shifts of the actual roots. Take the four periods equal to
+6951 # Input from the construction
+6972 # Local convergence is enough even on the exact grid
+7005 # Identifying the measure
+7020 # A tail estimate preventing an artifact of hot initial states
+7039 # A check at exactly zero momentum and zero electric flux
+7041 # Theorem 54. Sector ranks in a finite physical box
+7053 # Analyticity after simultaneous projection
+7066 # Why the trivial joint list is infinite
+7087 # Removing all three frequency exclusions
+7091 # Theorem 55. Exact momentum transfer, including zero
+7093 Theo 53's hypotheses, using only its pair input for this local limit.** Equation (456) holds for **every** \(\mathbf k\in\mathbb R^3\), incl
+7101 # A bound on a small part of the transverse spectrum
+7146 # Summing the spatial tail
+7170 # An arithmetic transfer with a negative answer at aspect one
+7174 # Theorem 56. No universal aspect-one threshold from rectangular counting
+7187 # Two conjugate readings
+7224 # The two sizes of the defect
+7246 # At equal momentum, with no sum over different final labels
+7250 # Theorem 57. Two lengths summed over equal native labels
+7273 # Doing the spatial doublings before selecting the electric slot
+7281 # Bounding how many different shifts the comparison needs
+7325 # The rest energy in the single invariant block
+7329 # Theorem 58. The invariant gap and a coarse bound on a long trace
+7366 # Why a high time derivative can replace the spatial differences
+7380 # A marked diagonal slab
+7407 # Interpolating many displacements at once
+7450 # One exact coefficient and selected thermal slots
+7462 # Why a spectral support point is detected at its own momentum
+7489 # From two states of equal momentum to an excitation at absolute zero momentum
+7524 # Removing a power saving in the heat hypothesis
+7528 # Theorem 59. Exact single-momentum tests with a linear logarithmic price
+7530 Theo 58. ** Suppose, on the same cofinal family, that
+7545 # A spatial estimate for time filters
+7595 # Interlacing the clocks
+7616 # Two signs and a positive determination of the energy
+7663 # Detecting the whole support
+7673 # Short times on the actual running family
+7677 # Theorem 60. The ultraviolet counting exponent in the joint invariant sector
+7696 # Upper bound and a choice of scale
+7714 # The additional source bound
+7730 # A bound on products with no divisibility assumptions
+7765 # Transferring the lower bound to the desired shape
+7789 # Larger signed sources
+7813 # A lower bound and a square bound on the same test
+7848 # Keeping a single joint label
+7884 # Returning to the original units
+7897 # A quantitative test for the two flux alternatives
+7905 # Theorem 61. Half-period shift and an entropy estimate at aspect two
+7928 # Exchanging the shifted and unshifted directions
+7947 # Two positive exponential sums and one lower bound with a corner
+7988 # Reading off the two branches
+8015 # Comparing scales without choosing a preferred blocking factor
+8019 # Theorem 62. A scale defined by one pair, and a test insensitive to its normalization
+8055 # Pinning the joint statements
+8071 # Comparison and the stronger cutoff
+8103 # Below the matching distance, a direct Wilson calculation
+8109 # Theorem 63. The first coefficient on every large rectangular Wilson torus
+8133 # Repeating a boundary event
+8169 # The missing subspace has only a boundary number of coordinates
+8213 # From the boundary to the interior
+8239 # Conditional integration by parts without assuming a Gaussian exterior
+8264 # Removing the exceptional space and reading the coefficient
+8309 # What the short calculation says about the actual insertion
+8311 # Theorem 64. Local jets, and identification on the space of weight four
+8360 # Application to the October source before the physical limit
+8407 # A nonzero cubic term on three separated shells
+8411 # Theorem 65. A Wilson observable with an explicitly evaluated bulk vertex
+8455 # Constructing the test
+8489 # Accuracy at first order and the color cancellations
+8519 # Removing the tree and evaluating the bulk term
+8560 # A local interaction test with no common paths
+8562 # Theorem 66. Three fixed polynomial cylinders
+8578 # The polynomials
+8607 # An exact identity removes the zero-order term before estimating errors
+8633 # The quadratic on constant curls
+8662 # Wick computation of the Wilson answer
+8675 # A separate comparison with exponentiated free potentials
+8704 # Two stopping levels for a mark on an arbitrary cube
+8708 # Theorem 67. Finite-volume no escape for the unscaled action
+8731 # Inputs for the two stops
+8741 # From the scale of the whole box back to each site
+8785 # The scale of a separated product
+8842 # Changing the size without losing a power
+8873 # A kernel calculation for the Wilson measure
+8877 # Theorem 68. The kernel of arbitrarily many classical tests contains representatives of every local observable
+8919 # An example inside the actual class of slot polynomials
+8958 # Size of the invisible signal
+8987 # Removing the moving coefficients from the stress test
+8989 # Theorem 69. A single fixed polynomial for the sign criterion
+9024 # What can be lost in the kernel on the actual tori

@@ -1,0 +1,27 @@
+c=2 beta=   40 omega=0.20 b= 5  beta*omega=   8 omega*b=1.0  rate^b=0.3662  typical ends 0.3095  plain array: a >= 7.419  every weight: a >= 0.982 (r=0.1241)  ratio to typical 3.17
+c=2 beta=   40 omega=0.20 b=10  beta*omega=   8 omega*b=2.0  rate^b=0.1341  typical ends 0.1256  plain array: a >= 3.454  every weight: a >= 0.444 (r=0.1566)  ratio to typical 3.53
+c=2 beta=   40 omega=0.20 b=15  beta*omega=   8 omega*b=3.0  rate^b=0.0491  typical ends 0.0467  plain array: a >= 1.343  every weight: a >= 0.172 (r=0.1653)  ratio to typical 3.69
+c=2 beta=  100 omega=0.20 b= 5  beta*omega=  20 omega*b=1.0  rate^b=0.3676  typical ends 0.3185  plain array: a >= 19.565  every weight: a >= 1.634 (r=0.0488)  ratio to typical 5.13
+c=2 beta=  100 omega=0.20 b=10  beta*omega=  20 omega*b=2.0  rate^b=0.1352  typical ends 0.1303  plain array: a >= 9.325  every weight: a >= 0.756 (r=0.0640)  ratio to typical 5.80
+c=2 beta=  100 omega=0.20 b=15  beta*omega=  20 omega*b=3.0  rate^b=0.0497  typical ends 0.0486  plain array: a >= 3.637  every weight: a >= 0.296 (r=0.0687)  ratio to typical 6.09
+c=2 beta=  400 omega=0.20 b= 5  beta*omega=  80 omega*b=1.0  rate^b=0.3683  typical ends 0.3230  plain array: a >= 80.338  every weight: a >= 3.394 (r=0.0122)  ratio to typical 10.51
+c=2 beta=  400 omega=0.20 b=10  beta*omega=  80 omega*b=2.0  rate^b=0.1356  typical ends 0.1326  plain array: a >= 38.713  every weight: a >= 1.586 (r=0.0166)  ratio to typical 11.96
+c=2 beta=  400 omega=0.20 b=15  beta*omega=  80 omega*b=3.0  rate^b=0.0500  typical ends 0.0496  plain array: a >= 15.121  every weight: a >= 0.624 (r=0.0174)  ratio to typical 12.58
+c=2 beta= 1600 omega=0.20 b= 5  beta*omega= 320 omega*b=1.0  rate^b=0.3684  typical ends 0.3241  plain array: a >= 323.312  every weight: a >= 6.927 (r=0.0030)  ratio to typical 21.38
+c=2 beta= 1600 omega=0.20 b=10  beta*omega= 320 omega*b=2.0  rate^b=0.1357  typical ends 0.1331  plain array: a >= 156.159  every weight: a >= 3.238 (r=0.0042)  ratio to typical 24.32
+c=2 beta= 1600 omega=0.20 b=15  beta*omega= 320 omega*b=3.0  rate^b=0.0500  typical ends 0.0498  plain array: a >= 61.012  every weight: a >= 1.274 (r=0.0044)  ratio to typical 25.57
+c=3 beta=   40 omega=0.20 b= 5  beta*omega=   8 omega*b=1.0  rate^b=0.3599  typical ends 0.3012  plain array: a >= 4.786  every weight: a >= 0.675 (r=0.1742)  ratio to typical 2.24
+c=3 beta=   40 omega=0.20 b=10  beta*omega=   8 omega*b=2.0  rate^b=0.1295  typical ends 0.1199  plain array: a >= 2.165  every weight: a >= 0.295 (r=0.2171)  ratio to typical 2.46
+c=3 beta=   40 omega=0.20 b=15  beta*omega=   8 omega*b=3.0  rate^b=0.0466  typical ends 0.0438  plain array: a >= 0.826  every weight: a >= 0.112 (r=0.2272)  ratio to typical 2.56
+c=3 beta=  100 omega=0.20 b= 5  beta*omega=  20 omega*b=1.0  rate^b=0.3653  typical ends 0.3151  plain array: a >= 12.869  every weight: a >= 1.143 (r=0.0711)  ratio to typical 3.63
+c=3 beta=  100 omega=0.20 b=10  beta*omega=  20 omega*b=2.0  rate^b=0.1334  typical ends 0.1280  plain array: a >= 6.068  every weight: a >= 0.522 (r=0.0893)  ratio to typical 4.08
+c=3 beta=  100 omega=0.20 b=15  beta*omega=  20 omega*b=3.0  rate^b=0.0487  typical ends 0.0475  plain array: a >= 2.351  every weight: a >= 0.203 (r=0.0948)  ratio to typical 4.27
+c=3 beta=  400 omega=0.20 b= 5  beta*omega=  80 omega*b=1.0  rate^b=0.3677  typical ends 0.3221  plain array: a >= 53.363  every weight: a >= 2.402 (r=0.0183)  ratio to typical 7.46
+c=3 beta=  400 omega=0.20 b=10  beta*omega=  80 omega*b=2.0  rate^b=0.1352  typical ends 0.1320  plain array: a >= 25.642  every weight: a >= 1.117 (r=0.0236)  ratio to typical 8.46
+c=3 beta=  400 omega=0.20 b=15  beta*omega=  80 omega*b=3.0  rate^b=0.0497  typical ends 0.0493  plain array: a >= 9.999  every weight: a >= 0.438 (r=0.0246)  ratio to typical 8.89
+c=3 beta= 1600 omega=0.20 b= 5  beta*omega= 320 omega*b=1.0  rate^b=0.3683  typical ends 0.3239  plain array: a >= 215.370  every weight: a >= 4.927 (r=0.0046)  ratio to typical 15.21
+c=3 beta= 1600 omega=0.20 b=10  beta*omega= 320 omega*b=2.0  rate^b=0.1356  typical ends 0.1330  plain array: a >= 103.957  every weight: a >= 2.295 (r=0.0060)  ratio to typical 17.26
+c=3 beta= 1600 omega=0.20 b=15  beta*omega= 320 omega*b=3.0  rate^b=0.0500  typical ends 0.0498  plain array: a >= 40.600  every weight: a >= 0.903 (r=0.0063)  ratio to typical 18.14
+c=3 beta= 1600 omega=0.10 b=10  beta*omega= 160 omega*b=1.0  rate^b=0.3677  typical ends 0.3230  plain array: a >= 109.587  every weight: a >= 3.450 (r=0.0085)  ratio to typical 10.68
+c=3 beta= 1600 omega=0.10 b=20  beta*omega= 160 omega*b=2.0  rate^b=0.1352  typical ends 0.1324  plain array: a >= 52.943  every weight: a >= 1.600 (r=0.0115)  ratio to typical 12.09
+c=3 beta= 1600 omega=0.10 b=30  beta*omega= 160 omega*b=3.0  rate^b=0.0497  typical ends 0.0494  plain array: a >= 20.680  every weight: a >= 0.629 (r=0.0123)  ratio to typical 12.72

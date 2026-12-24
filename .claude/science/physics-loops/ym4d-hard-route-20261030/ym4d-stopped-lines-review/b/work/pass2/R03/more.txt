@@ -1,0 +1,72 @@
+noise=0.05   round 1: S(x,1)=164.476 2Efree=276.741 Delta=52.210 (last Coulomb F=114.32)
+noise=0.05   round 2: S(x,1)=164.476 2Efree=276.741 Delta=52.210 (last Coulomb F=112.35)
+noise=0.05   round 3: S(x,1)=164.476 2Efree=276.741 Delta=52.210 (last Coulomb F=112.35)
+noise=0.05 L=8 type=1 al=1.00  Delta(cross)=52.210
+noise=0.3   round 1: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=114.32)
+noise=0.3   round 2: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=112.35)
+noise=0.3   round 3: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=112.35)
+noise=0.3 L=8 type=1 al=1.00  Delta(cross)=52.209
+noise=1.0   round 1: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=112.35)
+noise=1.0   round 2: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=112.35)
+noise=1.0   round 3: S(x,1)=164.475 2Efree=276.741 Delta=52.209 (last Coulomb F=114.32)
+noise=1.0 L=8 type=1 al=1.00  Delta(cross)=52.209
+noise=0.05   round 1: S(x,1)=232.857 2Efree=414.834 Delta=50.881 (last Coulomb F=60.62)
+noise=0.05   round 2: S(x,1)=232.857 2Efree=414.834 Delta=50.881 (last Coulomb F=60.62)
+noise=0.05   round 3: S(x,1)=232.857 2Efree=414.834 Delta=50.881 (last Coulomb F=60.62)
+noise=0.05 L=8 type=2 al=0.80  Delta(cross)=50.881
+noise=0.3   round 1: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=0.3   round 2: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=0.3   round 3: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=0.3 L=8 type=2 al=0.80  Delta(cross)=44.771
+noise=1.0   round 1: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=1.0   round 2: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=1.0   round 3: S(x,1)=229.802 2Efree=414.834 Delta=44.771 (last Coulomb F=60.62)
+noise=1.0 L=8 type=2 al=0.80  Delta(cross)=44.771
+noise=0.05   round 1: S(x,1)=63.662 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.05   round 2: S(x,1)=63.662 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.05   round 3: S(x,1)=63.662 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.05 L=8 type=0 al=1.00  Delta(cross)=16.481
+noise=0.3   round 1: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.3   round 2: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.3   round 3: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=0.3 L=8 type=0 al=1.00  Delta(cross)=16.481
+noise=1.0   round 1: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=1.0   round 2: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=1.0   round 3: S(x,1)=63.663 2Efree=110.844 Delta=16.481 (last Coulomb F=40.82)
+noise=1.0 L=8 type=0 al=1.00  Delta(cross)=16.481
+noise=0.05   round 1: S(x,1)=501.638 2Efree=958.390 Delta=44.886 (last Coulomb F=173.33)
+noise=0.05   round 2: S(x,1)=501.492 2Efree=958.390 Delta=44.593 (last Coulomb F=168.75)
+noise=0.05   round 3: S(x,1)=501.492 2Efree=958.390 Delta=44.593 (last Coulomb F=168.75)
+noise=0.05 L=12 type=1 al=1.00  Delta(cross)=44.593
+noise=0.3   round 1: S(x,1)=501.639 2Efree=958.390 Delta=44.887 (last Coulomb F=173.33)
+noise=0.3   round 2: S(x,1)=501.492 2Efree=958.390 Delta=44.593 (last Coulomb F=168.75)
+noise=0.3   round 3: S(x,1)=501.492 2Efree=958.390 Delta=44.593 (last Coulomb F=168.75)
+noise=0.3 L=12 type=1 al=1.00  Delta(cross)=44.593
+noise=1.0   round 1: S(x,1)=501.594 2Efree=958.389 Delta=44.799 (last Coulomb F=170.75)
+noise=1.0   round 2: S(x,1)=501.586 2Efree=958.389 Delta=44.783 (last Coulomb F=171.22)
+noise=1.0   round 3: S(x,1)=501.586 2Efree=958.389 Delta=44.783 (last Coulomb F=171.39)
+noise=1.0 L=12 type=1 al=1.00  Delta(cross)=44.783
+noise=0.05   round 1: S(x,1)=746.485 2Efree=1469.377 Delta=23.593 (last Coulomb F=145.46)
+noise=0.05   round 2: S(x,1)=746.485 2Efree=1469.377 Delta=23.593 (last Coulomb F=145.42)
+noise=0.05   round 3: S(x,1)=746.485 2Efree=1469.377 Delta=23.593 (last Coulomb F=145.46)
+noise=0.05 L=12 type=2 al=0.80  Delta(cross)=23.593
+noise=0.3   round 1: S(x,1)=745.655 2Efree=1469.363 Delta=21.948 (last Coulomb F=136.24)
+noise=0.3   round 2: S(x,1)=745.655 2Efree=1469.363 Delta=21.948 (last Coulomb F=130.32)
+noise=0.3   round 3: S(x,1)=745.655 2Efree=1469.363 Delta=21.948 (last Coulomb F=130.33)
+noise=0.3 L=12 type=2 al=0.80  Delta(cross)=21.948
+noise=1.0   round 1: S(x,1)=747.724 2Efree=1469.745 Delta=25.704 (last Coulomb F=81.25)
+noise=1.0   round 2: S(x,1)=747.724 2Efree=1469.745 Delta=25.704 (last Coulomb F=81.25)
+noise=1.0   round 3: S(x,1)=747.724 2Efree=1469.745 Delta=25.704 (last Coulomb F=81.25)
+noise=1.0 L=12 type=2 al=0.80  Delta(cross)=25.704
+noise=0.05   round 1: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.51)
+noise=0.05   round 2: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=0.05   round 3: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=0.05 L=12 type=0 al=1.00  Delta(cross)=3.484
+noise=0.3   round 1: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.50)
+noise=0.3   round 2: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=0.3   round 3: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=0.3 L=12 type=0 al=1.00  Delta(cross)=3.484
+noise=1.0   round 1: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.36)
+noise=1.0   round 2: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=1.0   round 3: S(x,1)=131.415 2Efree=259.345 Delta=3.484 (last Coulomb F=3.22)
+noise=1.0 L=12 type=0 al=1.00  Delta(cross)=3.484

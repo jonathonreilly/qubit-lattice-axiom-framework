@@ -1,0 +1,689 @@
+3 # Can the stress tensor detect the whole mass gap?
+7 # A. Setting and interfaces
+31 # A.2. Positive-time vectors and their spectrum • PROVED
+62 # B. Detecting the full gap with stress
+73 Theo B (PROVED, given A)
+143 # C. One shear polarization and a lower bound on the derivative
+205 # C.5. An alternative scalar with an exact radial equation • PROVED
+254 # D. A problem with the three-point plan, and a replacement
+265 # D.2. Geometry and the dynamical hypothesis
+289 # Theorem D (PROVED). A four-point criterion that implies a hard gap
+349 # E. The test on a periodic mixture, without phase centering
+353 # E.1. What can be measured
+387 # E.3. A two- and four-point test on the unselected law
+403 Theo E (PROVED)
+444 # F. Cutting the Wilson integral in two
+446 # F.1. Direct observables • PROVED, conditional on the cited construction
+459 # F.2. A one-sided boundary formulation • PROVED
+491 # G. Controls and failure modes of the four-point test
+493 # G.1. A two-line mechanism • PROVED
+508 # G.2. Massless vector test • PROVED for the displayed Wick model
+519 # G.3. Massive spin-zero test • PROVED for the displayed Wick model
+543 # H. Stronger result. A one-scale start with sparse four-point tests
+547 # H.1. The vector identity • PROVED
+582 # H.2. The sparse test • PROVED implication, GUESSED input on Yang–Mills
+615 Theo H (PROVED)
+646 # H.4. Rare phases • PROVED controls, no identification with Yang–Mills
+669 # I. Sharp gap comparison from locality
+671 Theo I (PROVED)
+690 # I.1. A support lemma with a one-sided energy bound • PROVED
+730 # I.2. Words at a transverse configuration • PROVED
+766 # I.3. Proof of Theorem I • PROVED
+795 # J. A second attack. Local rotations force exclusion from one small band
+799 # J.1. Fields and the additional UV estimate
+838 # J.2. Rotation and the high-energy cost • PROVED
+874 # Theorem J. A finite energy exclusion test • PROVED
+909 # K. One spatially doubled row on the original law
+922 # K.1. Spatial reflection removes the exterior • PROVED
+945 # Theorem K. A sufficient test with finitely many macroscopic separations • PROVED
+967 # L. An unconditional estimate inside the Wilson measure
+971 # L.1. One gauge average • PROVED
+1001 # L.2. Arbitrarily pinned Wilson slabs • PROVED
+1027 # L.3. Derivatives of a pinned amplitude • PROVED
+1068 # M. A spectral triangle for a general local field
+1081 Theo M (PROVED, field with polynomial slabs)
+1103 # N. Rotation using only two- and four-point functions
+1107 # N.1. Definitions
+1130 # Theorem N • PROVED
+1180 # O. The other end of the problem. A graph comparison
+1186 # O.1. Fixing the comparison
+1227 # O.2. The dimensionally continued close • PROVED
+1248 # P. From ordered scales to the ordinary forest formula
+1250 # P.1. The single-anchor subtraction • PROVED
+1286 # P.2. How an unordered integral is cut into histories • PROVED
+1294 # P.3. Counterterms and overlapping subgraphs • PROVED
+1312 # Q. Multiple insertions and the cutoff limit
+1314 # Q.1. Assembly and multiplicities • PROVED
+1326 # Q.2. Separated marked joins have no new ultraviolet pole • PROVED
+1340 # Q.3. Removing the cutoff after subtraction • PROVED
+1353 # Theorem Q • PROVED at the level of the mathematical rules
+1360 # R. What the converted graph sum determines
+1364 # R.1. A single spectator separates the free shell polynomials • PROVED
+1387 # R.2. Uniqueness of every OPE coefficient • PROVED
+1393 # R.3. Conversion including the output • PROVED given the cited calibration
+1414 # R.4. Uniqueness of the stress correction • PROVED
+1435 # S. A spatial test by revealing the Wilson slice
+1447 # S.1. Exact response on the original torus • PROVED
+1517 # S.2. A one-dimensional uncertainty estimate • PROVED
+1545 # Theorem S. Local retention of a fraction gives a quantitative mass • PROVED
+1566 # T. A fixed-time alternative using a spatial phase
+1570 # T.1. A spectral obstruction • PROVED
+1601 # T.2. Application to two ends of the Wilson bridge • PROVED
+1625 Theo T. ** If \(q\mapsto Z_q^*A Z_q\) has an operator-norm derivative at zero along the rationals for one such Gram limit, then there is a
+1637 # T.3. Stress tests of spatial locality • PROVED for the models shown
+1650 # U. Can a gauge constraint alone destroy the modulated response?
+1660 # U.1. Statement
+1676 # U.2. A Wilson estimate uniform under time pinning • PROVED
+1711 # U.3. The middle of the bridge • PROVED
+1744 # U.4. Response weighting and endpoint control • PROVED
+1770 # U.5. Proof of (U.1) and the remaining obstruction • PROVED
+1782 # V. Reduction to gauge-invariant scalar tests in small spatial boxes
+1784 Theo V (PROVED under U's hypotheses)
+1788 # V.1. Localization of the gauge condition
+1811 # V.2. Explicit scalar probes
+1836 # W. If stress becomes small, what can a local laboratory still see?
+1840 # W.1. Two inequalities for a local probe • PROVED
+1912 # W.2. A necessary spacelike amplification on polynomial scales • PROVED
+1955 # X. A possible small-stress limit must allow arbitrary positive stress normalization
+1959 # X.1. Hypotheses and theorem
+1967 Theo X • PROVED under these assumptions.** There is a nonzero sequence of joint tempered distributions \(C_k,\ k\ge2\), with the tensor l
+1976 # X.2. Proof of compactness and positivity
+1990 # X.3. No invariant residue in the connected sector
+2003 # X.4. Reassemble the theories
+2012 # Y. A no-go theorem for a local dominant energy density, even without a vacuum
+2016 # Y.1. Precise theorem • PROVED
+2026 # Y.2. Sharp-time planes without an operator product at a point
+2055 # Y.3. The equal-time commutator is forced
+2071 # Y.4. Moving along a ray of almost lightlike states
+2088 # Y.5. A two-level contradiction
+2127 # Z. A signed one-observable gap criterion
+2131 # Z.1. Statement
+2151 Theo Z • PROVED.** Under the stated reconstruction hypotheses the gap is positive if and only if (a) and (b) hold. Equivalently a gapless
+2155 # Z.2. Uniform corners and an emergent sign
+2175 # Z.3. A limit that retains operator norms
+2188 # Z.4. Recover the part of the total charge which stays visible
+2216 # Z.5. End of the proof
+2225 # AA. Removing the large-ball test by a local argument
+2229 # AA.1. Statement • PROVED
+2246 # AA.2. Estimates in a single laboratory
+2282 # AA.3. The two-product limit
+2308 # AA.4. The local equal-time identity
+2327 # AA.5. High spatial frequencies in a nearly null local state
+2361 # AA.6. The contradiction entirely inside the ball
+2400 # AB. One duration for the sign, and an unselected Wilson formulation
+2404 # AB.1. A uniform one-scale implication • PROVED
+2436 # AB.2. Scalar inequalities on the original law • PROVED
+2472 # AC. If the upper bound blows up, its leading signal has zero momentum transfer
+2476 # AC.1. A relative test • PROVED
+2499 # AC.2. The large-signal normalization
+2509 # AC.3. A rigidity lemma for the zero-action case • PROVED
+2579 # AC.4. End of the relative test
+2586 # AD. The Wilson force on arbitrary low states
+2590 # AD.1. Transfer normalization and collective derivatives • PROVED
+2628 # AD.2. A colored resolvent and its contact term • PROVED
+2671 # AD.3. A small time smoothing restores positivity • PROVED
+2698 # AE. A pressure difference with local consequences on every low state
+2704 # AE.1. Pressure comparison • PROVED
+2768 # AE.2. A single cell on a periodic lattice or in a slab • PROVED
+2804 # AF. Microscopic Maxwell law in operator norm
+2808 # AF.1. Local linear tests • PROVED
+2856 # AF.2. Saturation • PROVED
+2894 # AF.3. External observables, low matrix elements and the size of the error • PROVED
+2936 # AG. Eliminating the exchange obstruction by using the boost
+2940 # AG.1. A velocity test on physical inputs only • PROVED
+2985 # AG.2. Application with two measured ends • PROVED conditional reduction
+3000 # AG.3. The sign of the exchange term and the ground-state transform • PROVED
+3062 # AH. Getting a fixed slope from translations alone
+3066 # AH.1. Normalizing the data • PROVED
+3080 # AH.2. A test on pairs of boxes • PROVED
+3155 # AH.3. A version without tightness or first moments • PROVED
+3180 # AI. Removing two prescription choices in the ultraviolet comparison
+3184 # AI.1. Insensitivity to the smooth infrared split • PROVED
+3194 # AI.2. Keeping the odd and equation directions • PROVED
+3242 # AI.3. Minimal pole action and exact insertions • PROVED
+3267 # AI.4. The bulk coupling in these rules • PROVED
+3292 # AJ. A direct finite conversion for evanescent fields
+3294 # AJ.1. Inverting only a free contraction • PROVED
+3321 # AJ.2. Free local cohomology with the derivative grades kept • PROVED
+3334 # AJ.3. The conversion and its scope • PROVED
+3345 # AK. A failed test on massive states and a repair
+3349 # AK.1. Keep the two terms together • PROVED
+3360 # AK.2. Massive particles with exchange • PROVED
+3427 # AL. The small-stress alternative revisited using a bounded local reading
+3431 # AL.1. Statement • PROVED conditional theorem
+3462 Theo AL. ** Under (AL.1–2),
+3471 # AL.2. Choosing scales and estimating products • PROVED
+3531 # AL.3. A fixed region detects an arbitrary fixed translate • PROVED
+3576 # AM. Constructing the bounded readings from polynomial energy bounds
+3580 # AM.1. A weighted interpolation estimate • PROVED
+3600 # AM.2. The inverse preserves smooth energy • PROVED
+3649 # AM.3. Locality on the needed domain • PROVED
+3662 # Theorem AM. No polynomially visible small-stress alternative under the borderline energy bound • PROVED
+3678 # AN. A quantitative alternative for arbitrarily thin spectra
+3682 # AN.1. Statement • PROVED under the corner assumptions
+3692 # AN.2. Quantitative continuation of a translation • PROVED
+3720 # AN.3. An optimizing scale and compact profiles • PROVED
+3772 # AN.4. A constraint at all optimizing powers • PROVED
+3808 # AN.5. Returning to energy • PROVED
+3823 # AO. A spatial energy inequality for a bounded local reading
+3827 # AO.1. The grid inequality • PROVED
+3864 # AO.2. A sphere bound • PROVED
+3882 # AP. A bound by the adjoint vacuum norm
+3884 # AP.1. Local preparation inequality • PROVED
+3947 # AP.2. Comparing an operator envelope with a vacuum envelope • PROVED
+3990 # AQ. One vacuum two-point test, including the thin tail
+3992 # Main theorem AQ • PROVED with the stated reconstruction and UV input
+4026 # AR. Locating the ultraviolet bound in the chosen construction
+4039 # AR.1. Descent of a common norm bound • PROVED
+4060 # AS. What an average over the periodic ensemble would suffice to prove
+4062 # AS.1. Nontriviality survives choosing a character • PROVED conditional on the same data
+4076 # AS.2. A logarithmic mean suffices • PROVED
+4119 # AT. Removing the scalar channel entirely
+4123 # AT.1. Threshold comparison • PROVED
+4145 # AT.2. A closed charge equation for the curl • PROVED
+4184 # AU. The zero-spatial-momentum tensor channel
+4188 # AU.1. Positive shell measures • PROVED
+4216 # AU.2. Two exact readings of the same measure • PROVED
+4240 # AU.3. Consequences for a periodic test • PROVED
+4274 # AV. A pressure test for a local quantum excitation on the Wilson lattice
+4278 # AV.1. The exact finite inequality • PROVED
+4312 # AV.2. A one-operator form • PROVED
+4344 # AW. A bounded local excitation at almost all long scales
+4348 # AW.1. Counting scales using only the vacuum • PROVED
+4390 # AW.2. One family covering all amplitudes • PROVED
+4430 # AW.3. The direction of time • PROVED
+4473 # AX. What would transfer the pressure test to a continuum phase?
+4475 # AX.1. A local lifting criterion • PROVED
+4522 # AX.2. An isometric realization on the cold torus • PROVED conditional on F
+4553 # AX.3. A sufficient pair of microscopic tests • PROVED implication, GUESSED inputs
+4570 # AY. Spatial reflection proves the cut test on one side
+4578 # AY.1. A second use of the cut
+4597 # AY.2. Crossing zero original time
+4621 # AZ. The even-field estimate without supercharges
+4625 # AZ.1. Transfer through a ball • PROVED
+4682 # BA. Boost weights for ordinary fields and separated products
+4686 # BA.1. A boost eigencomponent • PROVED
+4728 # BA.2. Products at separated spacelike points • PROVED
+4742 # BA.3. A two-scale bound • PROVED
+4763 # BB. A kinematic alternative to a small vacuum signal
+4767 # BB.1. Two transfers • PROVED
+4794 # BB.2. An ordinary local field with only causal transfers • PROVED
+4813 # BC. A fork for the infrared theory
+4815 # BC.1. Compactness with a single normalization • PROVED
+4841 # BC.2. Testing only spacelike transfers • PROVED
+4855 # BD. A light-ray estimate would control all spacelike curl transfers
+4859 # BD.1. Tensor recovery • PROVED
+4875 # BD.2. The precise light-ray hypothesis • PROVED implication
+4890 # BE. Parabolic localization with a nonhomogeneous mass spectrum
+4894 # BE.1. Abstract hypotheses
+4916 # BE.2. Radial support theorem • PROVED under BE.1
+5013 # BE.3. Quantitative use of support • PROVED
+5035 # BF. A transverse test with the zero Fourier mode removed
+5039 # BF.1. Additional modular hypotheses
+5067 # BF.2. A single packet for all rays • PROVED
+5101 # BF.3. A spacelike three-point measurement • PROVED under the stated identification
+5161 # BG. The full boost flux without dilation symmetry
+5165 # BG.1. A two-wedge lemma • PROVED
+5245 # BG.2. Application to null-cut variations • PROVED under the geometric modular inputs
+5265 # BG.3. Pairing the full flux • PROVED
+5292 # BH. The remaining null-cut estimates for a general ultraviolet-canonical stress
+5296 # BH.1. Input and conclusion
+5328 # BH.2. Channel bounds • PROVED
+5354 # BH.3. The strip and the auxiliary longitudinal cutoff • PROVED
+5381 # BH.4. The normal face • PROVED
+5411 # BH.5. The distant cap • PROVED
+5448 # BI. A bounded local net and the mixed Ward identity
+5450 # BI.1. Stress-space hypotheses and bounded approximants • PROVED
+5473 # BI.2. Wedge and cut geometry • CITED and PROVED as an application
+5510 # BI.3. Differentiating bounded local tests • PROVED
+5556 # BJ. A spacelike null-energy theorem without an infrared assumption
+5558 # BJ.1. Passing to an ordinary multiplier • PROVED
+5609 # BJ.2. Consequences for the attack • PROVED
+5618 # BK. What can disappear at transverse infinity?
+5622 # BK.1. The missing generator is a strip generator • PROVED
+5658 # BK.2. Form domains from a one-sided boost bound • PROVED
+5694 # BK.3. Stability of normal energy under a strip variation • PROVED
+5738 # BL. A null-strip equality at bounded infrared stress intensity
+5740 # BL.1. Statement and the finite variation • PROVED
+5782 # BL.2. Cap estimate • PROVED
+5843 # BM. A charge improvement that removes the scalar channel in BL
+5851 # BM.1. An exact current identity • PROVED
+5899 # BM.2. The cutoff chosen together with the current • PROVED
+5941 # BM.3. The remaining new face • PROVED
+5954 # BM.4. A transverse annulus estimate • PROVED
+6006 # BN. Replace the arbitrary exterior by an absolute trace
+6027 Theo to be proved in BN–BR.** Under the continuum and Wilson hypotheses of A, F, AR, AW and AY, with the centered cell input below, if a s
+6034 # BN.1. The ultraviolet input • CITED and PROVED implication
+6044 # BN.2. Absolute compactness and relative bounds • PROVED
+6087 # BO. Oblique heat transfer on a square-period torus
+6097 # BO.1. Two positive steps and a twist • PROVED
+6121 # BO.2. Padded insertions
+6133 # BO.3. From two slopes to a polydisc
+6140 # BP. Reading a half of a finite torus
+6144 # BP.1. A common space of kernels
+6166 # BP.2. Why the cut can be made without shared slice variables
+6193 # BP.3. The two-ended weak commutation
+6230 # BQ. Spatial doubling on the limiting cylinder
+6234 # BQ.1. Two half-patterns, with no joint exterior assumption
+6254 # BQ.2. The pressure inequality
+6271 # BR. From the cylinder to the vacuum and the pressure test
+6273 # BR.1. Thermal word convergence • PROVED
+6292 # BR.2. Bounded reading convergence • PROVED
+6320 # BR.3. Conclusion • PROVED
+6335 # BS. What the low states would have to count
+6339 # BS.1. Setup
+6359 Theo BS (proved below)
+6366 # BS.2. From a moving sector to this rank • CITED precedent and PROVED
+6382 # BS.3. Relative momentum and smoothing • PROVED
+6416 # BS.4. The energy window • PROVED
+6440 # BT. A lift to a spatial strip of prescribed width
+6450 # BT.1. Empty and occupied spatial transfers • PROVED
+6477 # BT.2. Move analyticity to small pads • PROVED
+6505 # BT.3. Testing the seam • PROVED
+6522 # BU. What must survive in two separated sets of Wilson links?
+6526 # BU.1. The observable and the result
+6543 Theo BU , PROVED below.** If the unselected vacuum gives positive weight to gapless phases then, for every \(\epsilon>0\), there exist \(c
+6553 # BU.2. A quantitative test with two local families • PROVED
+6590 # BU.3. Multiplying the tests • PROVED
+6625 # BV. One bounded detector, and entanglement entropy proportional to area
+6629 # BV.1. Bounded sign sums • PROVED
+6661 # BV.2. A local test for a bipartite state • PROVED
+6681 # BV.3. Conditional pure states of the two-slice density • PROVED
+6699 # BW. From positive amplitudes to ordinary classical information
+6701 # BW.1. A factorization inequality • PROVED
+6753 # BW.2. An ordinary Wilson measurement • PROVED
+6773 # BX. A local question about a single completed plaquette
+6777 # BX.1. Localization of an increment
+6793 # BX.2. Forgetting a straight column
+6815 # BX.3. The remaining steps
+6839 # BY. A conditional prediction problem with only one extra scalar parameter
+6843 # BY.1. An information identity • PROVED
+6864 # BY.2. Simultaneous observation and a local variance • PROVED
+6890 # BY.3. The range of the one-link experiment • PROVED
+6913 # BZ. Matching a predictor to a variation with a half-plane of known links
+6917 # BZ.1. Primal and dual problems • PROVED
+6951 # BZ.2. A trace estimate for a potential • PROVED
+6963 # BZ.3. Decay by cutting off while preserving periods • PROVED
+6998 # BZ.4. The long normal columns • PROVED
+7003 # CA. Cost of variation and error of prediction for Wilson links
+7011 # CA.1. A second moment estimate • PROVED
+7021 # CA.2. The predictor • PROVED
+7048 # CA.3. The conditional score • PROVED
+7079 # CB. Conditional information tends to zero on the actual Wilson trajectory
+7081 # CB.1. A Euclidean entropy inequality • PROVED
+7093 # CB.2. Application in the exponential chart • PROVED
+7126 # CB.3. Average and failure to reach the required rate • PROVED
+7138 # CC. Where the power three comes from
+7142 # CC.1. The linear layer and its new variables • PROVED
+7194 # CC.2. An arbitrary partial layer • PROVED
+7222 # CD. A sharp matching estimate at distance \(R\)
+7235 # CD.1. Estimates for one position
+7297 # CD.2. Restoring the partial layer
+7310 # CE. A future measurement that attains the power
+7345 # CF. The sharp rate on growing boxes of the nonabelian theory
+7361 # CF.1. A sharp prior with no exterior constraint
+7376 # CF.2. The upper estimate
+7397 # CF.3. A prediction after the enhancement
+7427 # CF.4. Recovering information
+7443 # CG. A sweep with no pending columns and no closing bridge in its bulk test
+7447 # CG.1. Repeating the laboratories • PROVED
+7458 # CG.2. A fixed-size end condition
+7471 # CG.3. The order and the unknown local estimate • PROVED reduction
+7496 # CH. Keeping the field-independent normalization in a hot trace
+7502 # CH.1. A transfer of estimates between volumes • PROVED
+7535 # CH.2. Passage to the absolute heat trace • PROVED
+7551 # CI. Derivation of the common-coupling comparison from a local blocking expansion
+7559 # CI.1. The comparison windows • PROVED under the cited inputs
+7589 # CI.2. Which operations see a change of period? • PROVED from the cited recipes
+7602 # CI.3. Paying for both summed quantities • PROVED
+7629 # CI.4. Stability and the two-volume induction • PROVED
+7649 # CJ. A single paper-based application
+7651 # CJ.1. Inputs on that same sequence • CITED
+7660 # CJ.2. Implications • PROVED conditional on these citations and CI
+7671 # CK. Very short circles
+7675 # CK.1. Sharper local error • PROVED under the vacuum inputs of CI
+7713 # CK.2. A first trace bound on every positive interval • PROVED
+7734 # CL. Transport to a rectangular torus
+7740 # CL.1. A step with an extra tensor • PROVED under those inputs
+7773 # CM. The gauge determinant at the stop
+7777 # CM.1. Data and scale conventions
+7796 # CM.2. A linear lemma for arbitrary twists • PROVED
+7822 # CM.3. Upper comparison for the nonlinear integral • PROVED
+7872 # CM.4. Extensive lower comparison • PROVED
+7918 # CN. The hot trace coefficient
+7920 # CN.1. Evaluation of the sums • PROVED
+7958 # CN.2. Removing the ground contribution • PROVED under CK and CL
+7991 # CN.3. Entropy and heat length • PROVED
+8004 # CO. Two tensor norms controlled by the pressure
+8008 # CO.1. Class of laboratories
+8029 # CO.2. Proof of (CO.1) • PROVED
+8062 # CP. Entanglement at a spacelike separation
+8064 # CP.1. Analyticity in the two norms • PROVED
+8104 # CP.2. Operational reading • PROVED
+8119 # CQ. A pressure condition for compact local phase space
+8123 # CQ.1. Hypotheses and conclusions
+8157 # CQ.2. Norm convergence to the conditional product • PROVED
+8170 # CQ.3. An observation on representations • PROVED
+8176 # CQ.4. Eliminating a singular part with a fixed spectator • PROVED
+8221 # CQ.5. From the vacuum statement to the vector statement • PROVED
+8234 # CQ.6. Heat compactness • PROVED
+8255 # CR. Several cuts of a classical array
+8259 # CR.1. Refining two low-rank descriptions • PROVED
+8290 # CR.2. From several flattenings to an absolute expansion • PROVED
+8306 # CR.3. Two consequences for probabilities • PROVED
+8325 # CR.4. Application to Wilson variables • PROVED under just the cube bounds of CK
+8356 # CS. Rectangular moments and a projection tie
+8360 # CS.1. Uniform moments when periods are changed • PROVED
+8368 # CS.2. Oblique tests with unequal periods • PROVED
+8379 # CS.3. Moving whole groups and separating all mirror times • PROVED
+8399 # CT. Joint exclusion of regions in several directions
+8413 # CT.1. Which vectors suffice? • PROVED
+8421 # CT.2. A recursion on norms of functionals • PROVED
+8449 # CT.3. Crossing and lifting • PROVED
+8466 # CU. Replacing the end-patch condition by single plaquettes
+8470 # CU.1. A sloping order
+8481 # CU.2. The two scales and their weights
+8503 # CV. Why heat trace and reflection alone need not control an observed history
+8507 # CV.1. A stochastic positive transfer
+8539 # CV.2. What a missing observation transmits
+8562 # CW. A spatial route to control the entire joint state
+8574 # CW.1. The cost of several small regions • PROVED
+8593 # CW.2. Differentiating only one of the two laboratories • PROVED
+8638 # CX. From the spatial estimate to compact local phase space
+8642 # CX.1. Obtaining a covariant collection • PROVED
+8652 # CX.2. Continuing a vanishing test • PROVED
+8674 # CY. True lattice momenta of all states in a bounded box-energy band
+8678 Theo CY • PROVED below.** Use the actual Wilson integral with the CR.4 bulk normalization, along any sequence of meshes with the fixed-com
+8685 # CY.1. A difference estimate for shears
+8710 # CY.2. A period stride with a constant independent of the stride
+8738 # CY.3. A consecutive-frequency argument
+8759 # CY.4. Removing joint divisibility
+8781 # CZ. Odd sides, twists and a continuous torus spectrum
+8785 # CZ.1. The parity obstruction disappears
+8809 # CZ.2. Arbitrary spatial translations and joint spectra
+8824 # DA. No grid restriction for the limiting spectra
+8828 # DA.1. A diagonal transfer with two spectator shifts
+8848 # DA.2. The power sums fix the fast phases up to finite order
+8875 # DA.3. Getting rid of the finite order
+8892 # DA.4. Recovering every twist from the special trace
+8906 # DB. Resolving close energies with complex heat lengths
+8910 # DB.1. The two positive spectra • PROVED
+8931 # DB.2. A real spatial derivative at arbitrary imaginary heat time • PROVED
+8952 # DB.3. Transporting narrow clusters • PROVED
+8975 # DC. A momentum growth estimate and smooth skew traces
+8986 # DC.1. Placing the phase maximum at short time
+8999 # DC.2. Estimating a single label
+9022 # DC.3. Smooth displacement dependence • PROVED
+9032 # DD. Analytic dependence on the box, with no charge for the denominator
+9036 # DD.1. The power series used to mark a sector
+9067 # DD.2. Cancellation cannot hide large sector sums
+9078 # DD.3. Joint regularity
+9085 # DE. A bound on the stress of every energy level
+9094 # DE.1. Control of the bulk offset
+9108 # DE.2. Local analytic branches
+9114 # DE.3. A thin complex region at long imaginary heat time
+9143 # DE.4. Resolving the velocity without cancellations
+9158 # DF. A universal low-temperature power bound on this trajectory
+9167 # DF.1. From eigenvalue slopes to the thermodynamic inequality
+9197 # DF.2. Volume-dependent tuning and a rank bound
+9213 # DG. Why three separate spatial axes do not give the factor three
+9217 # DG.1. A building block
+9246 # DG.2. A four-length example
+9271 # DG.3. A contradiction with the sheared transfer for \(\mu>0\)
+9282 # DH. A two-mass angular selection rule for the internal energy measure
+9286 # DH.1. Conventions and statement • PROVED below under BI–BJ
+9320 # DH.2. The angular identity for distributions
+9336 # DH.3. Estimating the rotations
+9358 # DI. Transverse concentration and a fractional uncertainty inequality
+9396 # DI.1. Why this still misses the infrared density
+9409 # DJ. A parameter-free obstruction at the lower power endpoint
+9444 # DJ.1. Common parabolic localization
+9452 # DJ.2. Getting the homogeneous measure, including control of both tails
+9472 # DJ.3. Passing the operator estimates
+9496 # DK. Five critical waves that the transverse energy must fix
+9536 # DL. The sign of the angular mixing removes a logarithm
+9550 # DL.1. High transverse transfer with the sign retained
+9566 # DL.2. The radial integral
+9598 # DM. A log-moment test with a fixed threshold
+9621 # DM.1. Radial log comparison
+9634 # DM.2. The two constants
+9669 # DN. Factoring the critical problem on one real line
+9700 # DN.1. Joint measure
+9711 # DN.2. Making the factorization explicit
+9723 # DN.3. Analytic functions on a half-plane • PROVED
+9735 # DO. Even helicity diagonality costs too much transverse radius
+9739 # DO.1. Two reciprocal double roots
+9772 # DO.2. A lower bound using only one of the neighboring contractions
+9795 # DP. Moving the obstruction to an arbitrary infrared power
+9818 # DP.1. Radial interpolation without an integer dimension
+9852 # DP.2. Choice of the scaling window
+9868 # DQ. A unit-exponent obstruction via the middle spin
+9876 # DQ.1. A moment bound on the operator, with coefficient one
+9885 # DQ.2. The relation and its log packets
+9932 # DR. Allow arbitrary sign flips, and a test of the remaining couplings
+9940 # DR.1. A mixed angular equation
+9959 # DR.2. A lower bound on the required transition
+9980 # DS. A way around both infrared assumptions for compactness
+9986 # DS.1. Families of tests
+10007 # DS.2. Testing a general smooth weight • PROVED
+10028 # DS.3. An average with finitely many possible collisions • PROVED
+10046 # DT. Energy of an average of the two groups
+10061 # DT.1. The fixed charge • PROVED
+10079 # DT.2. One short time smoothing and the double commutator • PROVED
+10105 # DU. Closing the summation and the compactness argument
+10107 # DU.1. Recovering a first derivative • PROVED
+10127 # DU.2. The square-root recursion • PROVED
+10164 # DU.3. From averages to the actual pair • PROVED
+10184 # DV. Compactness from localized translations alone
+10195 # DV.1. Keeping a normal component on the bra
+10229 # DV.2. Closing the unit ball
+10236 # DW. Compactness on both sides of an observable and uniformity across theories
+10253 # DW.1. The uniform cluster estimate
+10262 # DW.2. Why these bounds force uniform packing
+10277 # DW.3. Transferring the packing bound to operator norm
+10293 # DW.4. A scale-uniform consequence for the proposed theory
+10317 # DX. Two entire time slices, without a mask or a mediator
+10321 # DX.1. Positive amplitudes
+10338 # DX.2. A four-slice identity separating three effects
+10360 # DX.3. Application
+10380 # DY. An exact density on one flat advancing layer
+10384 # DY.1. The local experiment
+10409 # DY.2. Specific entropy on the spatial lattice
+10435 # DY.3. The order of limits and the actual powers • PROVED under CK
+10461 # DY.4. A version confined to a finite box • PROVED
+10473 # DZ. A single time step measures thermal energy
+10477 # DZ.1. Odd temporal circumference
+10509 # DZ.2. Local updates without ground eigenfunctions
+10537 # DZ.3. Physical coefficient and a gap criterion • PROVED under CK and the indicated further inputs
+10573 # EA. Conditional information, coherent copies and a stationary cost
+10577 # EA.1. A one-step affinity
+10606 # EA.2. Entropy of two opposite measurements
+10631 # EA.3. Keeping the circle the same
+10664 # EA.4. Another consequence of the same information
+10692 # EB. A quantitative obstruction to purely stationary storage
+10701 # EB.1. A limiting Gibbs comparison
+10738 # EB.2. A continuous translation detects the deficit
+10769 # EC. An extensive directional test for the conditional part alone
+10773 # EC.1. A current tested by one new link or a whole cell
+10809 # EC.2. Detecting an ordinary imaginary response
+10850 # ED. A local normal-displacement inequality on the scaling problem
+10854 # ED.1. The measured cost • PROVED under BI–BJ
+10888 # ED.2. A constraint involving every real symmetric two-by-two matrix
+10917 # EE. The mass wave has finite speed in a space of energy distributions
+10936 # EE.1. Spectral model and permitted profiles
+10958 # EE.2. Exponential comparison
+10993 # EE.3. Which distance does the comparison see?
+11012 # EE.4. Heat to waves and back
+11047 # EF. Exact quadratic dependence on a null displacement
+11053 # EF.1. Form lemma
+11085 # EF.2. The coefficient on the transverse configuration
+11125 # EG. How much mass can a transverse energy measurement reach?
+11169 # EH. The strip generator on compact states
+11188 # EH.1. A real strip and the boost form
+11221 # EH.2. A wave cutoff that preserves a vanishing low-frequency weight
+11261 # EI. The full boost term for the derivative of a strip variation
+11277 # EI.1. Estimates on the jump
+11321 # EI.2. Two wedge continuations
+11341 # EI.3. The central strip
+11355 # EJ. Null-strip equality with no extra infrared condition
+11366 # EJ.1. Cancellation on the distant cap
+11399 # EJ.2. Summing with a fixed compact vector
+11441 # EK. The exact energy cost of a null deformation
+11456 # EK.1. A small positive generator cannot account for a missing part
+11485 # EK.2. A strong high-frequency limit
+11499 # EK.3. Producing the missing generator and removing it
+11534 # EL. Joint densities for transverse energy measurements
+11540 # EL.1. Statement • PROVED under BI.1 and the cited mathematical input
+11561 # EL.2. A closed-graph test for densities
+11577 # EL.3. The measurement gradient
+11608 # EL.4. Keeping each sampled point separate
+11622 # EM. A large transverse momentum limit, including its mass distribution
+11653 # EM.1. Off-diagonal terms, form calculus and the first moment
+11665 # EM.2. Two phase tests
+11705 # EM.3. Localizing the phase tests with bounded overlap
+11751 # EM.4. Testing the resolvent and finishing the limit
+11791 # EN. A spacelike stress measurement of the atomic part
+11795 # EN.1. Local observable and statement • PROVED below under BI.1 and EL's mathematical input
+11837 # EN.2. Defining the distribution and the two ordering terms
+11864 # EN.3. Causality and removal of the subtraction terms
+11883 # EN.4. Taking the large transverse transfer
+11911 # EO. An operator expansion from finite nested Euclidean estimates
+11935 # EO.1. A polynomial bound at a real spacelike pair
+11954 # EO.2. Vacuum norm by reflecting two shrinking clusters
+11975 # EO.3. Both sides of the energy corner
+11988 # EO.4. The relative Euclidean angle
+12004 # EO.5. Derivatives and fixed detectors
+12016 # EP. A Wick formula for the high derivatives
+12038 # EP.1. Contour argument with large spatial transfer
+12048 # EP.2. Restoring the angular weights
+12057 # EQ. One quotient of quadratic gluon fields
+12068 # EQ.1. Selection by two ordinary rotations
+12096 # EQ.2. Power counting with compact momentum tests
+12122 # ER. Free currents and the sign convention for transport
+12135 # ER.1. The free two-point identities
+12187 # ER.2. Which sign suffices
+12215 # ES. Reading the leading exponent by breaking a conservation law
+12225 # ES.1. A special Ward identity just for this pair
+12247 # ES.2. Positivity
+12257 # ET. The obstruction to conservation in pure Yang–Mills
+12277 # ET.1. The equation multiplier on a free wave
+12298 # ET.2. Three waves
+12321 # EU. Passing the obstruction through physical subtraction
+12325 # EU.1. The first two orders of a vanishing classical column • PROVED under those inputs
+12334 # EU.2. Identifying the insertion • PROVED
+12344 # EU.3. Consequence for energy measurements
+12356 # EV. Keep the first nonzero term
+12370 # EV.1. An expression with a hole
+12409 # EV.2. Proving the remainder
+12420 # EV.3. Nonvanishing of the scalar • PROVED
+12459 # EW. Removing the hole, and positivity
+12474 # EW.1. Sufficiency of the vector tests
+12480 # EW.2. A quantitative continuation to zero
+12497 # EW.3. A positive autocorrelation
+12517 # EX. A nonzero reading and a singularity estimate
+12519 # EX.1. The forward term cannot vanish identically • PROVED under EV
+12538 # EX.2. Logarithmic bounds for close pairs • PROVED
+12569 # EY. Angular regularity left after a transverse measurement
+12573 # EY.1. A polynomial identity on all spins
+12605 # EY.2. A fractional spin estimate • PROVED
+12657 # EY.3. A domain for repeated readings • PROVED
+12675 # EZ. A positive measure after conditioning on transverse observables
+12677 # EZ.1. Forward and nonforward limits on the new domain • PROVED
+12696 # EZ.2. The joint tilted measure • PROVED
+12745 # FA. Lower the moment to spin four
+12749 # FA.1. Narrow transverse transfer at nonzero energy • PROVED
+12805 # FA.2. Suppression of the longitudinal subtraction polynomial • PROVED
+12884 # FA.3. Wick rotation at low order and recovery of positive weights • PROVED
+12919 # FB. The numerical exponent by a three-wave norm
+12928 # FB.1. Classical special transformation of the obstruction
+12938 # FB.2. The wave coefficient
+12959 # FB.3. Reflected normalization
+12990 # FC. Controlling many measurements without losing an exponent at every step
+12994 # FC.1. Off-diagonal spin bound • PROVED
+13041 # FC.2. A linear degree cost in the error exponent • PROVED
+13094 # FD. The position selected by spin four
+13160 # FE. Three ordinary energy readings
+13178 # FE.1. An inverse norm
+13235 # FE.2. Transfer of a null event
+13246 # FF. What survives transport of the entire leading spin space
+13250 # FF.1. No off-diagonal leading transport in the free primary basis • PROVED
+13289 # FF.2. Limiting projection • PROVED
+13308 # FG. A spin measurement sees every nonvacuum energy band
+13331 # FG.1. A bounded relative spectrum away from zero total transfer
+13341 # FG.2. Recovering a derivative of stress from a projected pair
+13385 # FG.3. End of the proof
+13392 # FG.4. Positive readings without any regularity on the packet • PROVED
+13428 # FH. Comparing opposite horizons in the five-spin problem
+13434 # FH.1. The relation with both origins omitted • PROVED under BI.1
+13480 # FH.2. Passage to DP • PROVED
+13490 # FI. Restoring one entire horizon, including the origin
+13502 # FI.1. Waves at high incoming mass
+13540 # FI.2. The polynomial that has to vanish
+13584 # FJ. One column obeys a reciprocal identity
+13599 # FJ.1. Cutoffs at infinity
+13613 # FJ.2. Highest angular coefficient
+13637 # FK. A scalar analytic equation with a positive realization
+13641 # FK.1. The vector functions
+13680 # FK.2. The equation
+13718 # FL. Excluding the zero-power endpoint with all helicity transitions
+13759 # FM. A uniform bound between arbitrary scales
+13787 # FN. Reaching the unit exponent with all transitions present
+13797 # FN.1. Two overlapping regions of analyticity
+13814 # FN.2. Why the missing middle is available
+13833 # FN.3. A saturated norm at positive argument
+13855 # FN.4. The remaining scalar equation is impossible
+13869 # FO. Uniform subcritical estimates and a section of the continuum limit
+13900 # FP. What survives on the borderline
+13904 # FP.1. The terms meeting an equality of powers
+13931 # FP.2. The highest coefficient
+13935 # FP.3. A two-frequency error estimate
+13953 # FQ. Continuing the reciprocal equation when the naive strips do not meet
+13957 # FQ.1. Subtractions at the two axes
+13977 # FQ.2. Evaluation on one side
+13997 # FR. Two boundary limits give rigidity at the unit exponent
+14009 # FR.1. The boundary values used on a strip
+14025 # FR.2. The broad strip
+14062 # FR.3. The narrow strip
+14084 # FR.4. The common radius
+14106 # FS. Returning from a homogeneous experiment to individual physical scales
+14132 # FS.1. The scale distribution
+14155 # FS.2. Equality of an averaged Hilbert space norm
+14164 # FS.3. The measure is forced in probability
+14186 # FS.4. Deterministic windows and a diagnostic in the original theory • PROVED
+14206 # FT. A scale-invariant infrared theory of the tensor curl
+14220 # FT.1. Extraction and the extreme waves
+14247 # FT.2. A strip for one insertion
+14285 # FT.3. Cycling the moving fields
+14301 # FT.4. Filling out the field list
+14312 # FU. Time cones in the limiting net
+14321 # FU.1. Bounded spectators
+14331 # FU.2. Identifying the closed graph
+14363 # FV. One family of cuts of the future cone for all null frames
+14367 # FV.1. The inverted null coordinate
+14418 # FV.2. Cone cuts
+14449 # FV.3. Completing the cone profile
+14458 # FW. The actual parabolic generator on single curls
+14468 # FW.1. Radial group and possible orders
+14493 # FW.2. An upper localization inherited from the original theory
+14508 # FX. Using a local field to transport the original energy
+14512 # FX.1. A finite null transformation on one local field • PROVED
+14544 # FX.2. A linear family and its order in the limiting system • PROVED
+14582 # FX.3. Removing the directional average • PROVED for finite \(c_\infty\)
+14625 # FX.4. A commutation law between two different constructions • PROVED
+14642 # FY. A spin-two detector law in the finite-intensity case
+14655 # FY.1. The measured matrix on a finite list of radial copies
+14673 # FY.2. Polynomial separation
+14712 # FZ. Resolving the zero-weight ambiguity by position crossing
+14718 # FZ.1. The matrix measure and the Gaussian calculation
+14763 # FZ.2. Three differential equations
+14812 # FZ.3. Rationality on the punctured plane
+14861 # FZ.4. Killing the invisible distribution and the fourth parameter
+14894 # GA. Reproducible arithmetic of the position equations
+14951 # GB. Turning a null transformation into an operator with several localizations
+14962 # GB.1. One vacuum equation
+14999 # GB.2. One core for different axes
+15022 # GB.3. Affiliation, uniqueness, and intersections
+15046 # GC. The limiting stress and full conformal action
+15048 # GC.1. Shrinking cutoffs • PROVED
+15083 # GC.2. Passing the symmetry to all insertions • PROVED
+15104 # GD. Normalization of the recovered tensor

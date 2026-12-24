@@ -1,0 +1,16 @@
+K-opus/brief-check-neutralprop.txt | with dir 0 | name only 1 |     7312
+L-opus/brief-crux.txt | with dir 0 | name only 13 |    10111
+M-opus/brief-crux.txt | with dir 0 | name only 13 |    12558
+N-opus/brief-crux.txt | with dir 0 | name only 13 |    15262
+O-opus/brief-crux.txt | with dir 0 | name only 13 |    18926
+P-opus/brief-crux.txt | with dir 0 | name only 13 |    19347
+Q-opus/brief-crux.txt | with dir 0 | name only 13 |    19090
+R-opus/brief-crux.txt | with dir 0 | name only 13 |    11091
+codex-N/brief-crux.txt | with dir 0 | name only 13 |     6375
+codex-O/brief-crux.txt | with dir 0 | name only 13 |     6829
+codex-O/brief-neutral-seed.txt | with dir 0 | name only 1 |     4019
+codex-P/brief-neutral-seed.txt | with dir 0 | name only 1 |     4019
+codex-R/brief-crux.txt | with dir 0 | name only 13 |    19090
+codex-S/brief-crux.txt | with dir 0 | name only 13 |    11091
+codex-T/brief-crux.txt | with dir 0 | name only 13 |    12841
+codex-U/brief-crux.txt | with dir 0 | name only 13 |    12841

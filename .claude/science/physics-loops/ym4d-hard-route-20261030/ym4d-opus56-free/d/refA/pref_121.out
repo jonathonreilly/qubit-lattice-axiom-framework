@@ -1,0 +1,12 @@
+(n,M3,M4)=(1,2,1) predicted limit of log Z^0 + 4.5 N log beta = -12.1574
+  beta    8.59  y=-11.8302 +- 0.0391   y-pred=0.3272  beta*(y-pred)=2.812  beta<S>/(9N/2)=1.0261
+  beta   10.78  y=-11.8813 +- 0.0404   y-pred=0.2761  beta*(y-pred)=2.977  beta<S>/(9N/2)=1.0382
+  beta   13.47  y=-11.9138 +- 0.0416   y-pred=0.2436  beta*(y-pred)=3.282  beta<S>/(9N/2)=1.0173
+  beta   16.77  y=-11.9605 +- 0.0428   y-pred=0.1970  beta*(y-pred)=3.303  beta<S>/(9N/2)=1.0189
+  beta   20.83  y=-11.9918 +- 0.0439   y-pred=0.1656  beta*(y-pred)=3.449  beta<S>/(9N/2)=1.0154
+  beta   25.81  y=-12.0029 +- 0.0446   y-pred=0.1545  beta*(y-pred)=3.988  beta<S>/(9N/2)=1.0072
+  beta   31.93  y=-12.0158 +- 0.0455   y-pred=0.1416  beta*(y-pred)=4.522  beta<S>/(9N/2)=1.0072
+  beta   39.44  y=-12.0258 +- 0.0470   y-pred=0.1317  beta*(y-pred)=5.192  beta<S>/(9N/2)=1.0092
+  beta   48.67  y=-12.0438 +- 0.0478   y-pred=0.1136  beta*(y-pred)=5.531  beta<S>/(9N/2)=1.0010
+  beta   60.00  y=-12.0527 +- 0.0487   y-pred=0.1048  beta*(y-pred)=6.286  beta<S>/(9N/2)=0.9987
+  time 91s

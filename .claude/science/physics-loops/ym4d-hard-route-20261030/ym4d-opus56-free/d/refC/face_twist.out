@@ -1,0 +1,21 @@
+SU(2) N= 2 T=2 beta=1.50 lambda=0.00 : classical value beta*G=16.2667  R=11.3177 +- 0.0157  R/(beta G)=0.6958  R*log N=7.845
+SU(2) N= 4 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.6934  R=6.6038 +- 0.0242  R/(beta G)=0.4208  R*log N=9.155
+SU(2) N= 8 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.4829  R=2.4249 +- 0.0638  R/(beta G)=0.1566  R*log N=5.042
+SU(2) N=16 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.4026  R=0.3069 +- 0.0691  R/(beta G)=0.0199  R*log N=0.851
+SU(2) N= 2 T=2 beta=1.50 lambda=1.00 : classical value beta*G=16.2667  R=11.9735 +- 0.0103  R/(beta G)=0.7361  R*log N=8.299
+SU(2) N= 4 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.6934  R=8.1736 +- 0.0264  R/(beta G)=0.5208  R*log N=11.331
+SU(2) N= 8 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.4829  R=5.1147 +- 0.0432  R/(beta G)=0.3303  R*log N=10.636
+SU(2) N=16 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.4026  R=1.4024 +- 0.1060  R/(beta G)=0.0910  R*log N=3.888
+SU(2) N= 2 T=2 beta=1.50 lambda=4.00 : classical value beta*G=16.2667  R=12.7670 +- 0.0101  R/(beta G)=0.7849  R*log N=8.849
+SU(2) N= 4 T=2 beta=1.50 lambda=4.00 : classical value beta*G=15.6934  R=9.9325 +- 0.0179  R/(beta G)=0.6329  R*log N=13.769
+SU(2) N= 8 T=2 beta=1.50 lambda=4.00 : classical value beta*G=15.4829  R=8.3038 +- 0.0393  R/(beta G)=0.5363  R*log N=17.267
+SU(2) N=16 T=2 beta=1.50 lambda=4.00 : classical value beta*G=15.4026  R=7.1474 +- 0.0542  R/(beta G)=0.4640  R*log N=19.817
+U(1)  N= 2 T=2 beta=1.50 lambda=0.00 : classical value beta*G=16.2667  R=14.5438 +- 0.0045  R/(beta G)=0.8941  R*log N=10.081
+U(1)  N= 4 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.6934  R=13.2167 +- 0.0041  R/(beta G)=0.8422  R*log N=18.322
+U(1)  N= 8 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.4829  R=12.6429 +- 0.0039  R/(beta G)=0.8166  R*log N=26.290
+U(1)  N=16 T=2 beta=1.50 lambda=0.00 : classical value beta*G=15.4026  R=12.3993 +- 0.0032  R/(beta G)=0.8050  R*log N=34.378
+U(1)  N= 2 T=2 beta=1.50 lambda=1.00 : classical value beta*G=16.2667  R=14.8743 +- 0.0033  R/(beta G)=0.9144  R*log N=10.310
+U(1)  N= 4 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.6934  R=13.7600 +- 0.0022  R/(beta G)=0.8768  R*log N=19.075
+U(1)  N= 8 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.4829  R=13.3120 +- 0.0018  R/(beta G)=0.8598  R*log N=27.682
+U(1)  N=16 T=2 beta=1.50 lambda=1.00 : classical value beta*G=15.4026  R=13.1161 +- 0.0018  R/(beta G)=0.8516  R*log N=36.366
+( for lam in 0 1 4; do; for N in 2 4 8 16; do; ./face_twist 1 $N 2 1.5 $lam  )  11.67s user 0.03s system 11% cpu 1:41.70 total

@@ -1,0 +1,21 @@
+K 0.15 M 7 k 2 log r = 4.420e-39   Th/39 = 4.917e-23  ok
+K 0.15 M 14 k 1 log r = 4.420e-39   Th/39 = 1.010e-31  ok
+K 0.3 M 17 k 2 log r = 1.502e-37   Th/39 = 2.293e-22  ok
+K 0.3 M 20 k 1 log r = 2.928e-22   Th/39 = 1.615e-15  ok
+K 0.3 M 23 k 2 log r = 1.093e-50   Th/39 = 4.234e-35  ok
+K 0.3 M 34 k 1 log r = 1.502e-37   Th/39 = 1.715e-30  ok
+K 0.33 M 25 k 1 log r = 2.709e-21   Th/39 = 1.333e-14  ok
+K 0.33 M 43 k 0 log r = 2.208e-18   Th/39 = 8.288e-16  ok
+K 0.38 M 31 k 2 log r = 1.354e-27   Th/39 = 6.605e-13  ok
+K 0.38 M 62 k 1 log r = 1.354e-27   Th/39 = 9.003e-21  ok
+K 0.38 M 78 k 2 log r = 6.722e-69   Th/39 = 5.633e-53  ok
+K 0.38 M 87 k 1 log r = 1.467e-38   Th/39 = 1.576e-31  ok
+K 0.4 M 59 k 2 log r = 1.490e-34   Th/39 = 1.329e-19  ok
+K 0.4 M 92 k 2 log r = 1.095e-53   Th/39 = 3.903e-38  ok
+K 0.4 M 100 k 0 log r = 6.336e-15   Th/39 = 2.106e-12  ok
+K 0.4 M 114 k 0 log r = 6.168e-17   Th/39 = 2.178e-14  ok
+K 0.4 M 118 k 1 log r = 1.490e-34   Th/39 = 1.351e-27  ok
+K 0.41 M 102 k 1 log r = 1.644e-22   Th/39 = 8.109e-16  ok
+K 0.42 M 92 k 2 log r = 4.481e-27   Th/39 = 1.984e-12  ok
+violations with 90 digits: 0
+python3 -I ising_recheck.py  7.34s user 0.02s system 99% cpu 7.372 total

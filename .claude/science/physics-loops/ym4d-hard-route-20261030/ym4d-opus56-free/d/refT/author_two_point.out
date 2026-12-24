@@ -1,0 +1,16 @@
+s=4 T=1  FF s^8 T e^{pi T} = 30.2348   Cov(rectangles)/FF - 1 = 0.6011   times s: 2.40
+s=4 T=2  FF s^8 T e^{pi T} = 1.6816   Cov(rectangles)/FF - 1 = 0.1319   times s: 0.53
+s=4 T=4  FF s^8 T e^{pi T} = 0.8778   Cov(rectangles)/FF - 1 = 0.0929   times s: 0.37
+s=4 T=8  FF s^8 T e^{pi T} = 0.9119   Cov(rectangles)/FF - 1 = 0.0917   times s: 0.37
+s=8 T=1  FF s^8 T e^{pi T} = 10.8220   Cov(rectangles)/FF - 1 = 0.0801   times s: 0.64
+s=8 T=2  FF s^8 T e^{pi T} = 1.3911   Cov(rectangles)/FF - 1 = 0.0209   times s: 0.17
+s=8 T=4  FF s^8 T e^{pi T} = 0.7664   Cov(rectangles)/FF - 1 = 0.0195   times s: 0.16
+s=8 T=8  FF s^8 T e^{pi T} = 0.7155   Cov(rectangles)/FF - 1 = 0.0199   times s: 0.16
+s=16 T=1  FF s^8 T e^{pi T} = 9.1162   Cov(rectangles)/FF - 1 = 0.0108   times s: 0.17
+s=16 T=2  FF s^8 T e^{pi T} = 1.3360   Cov(rectangles)/FF - 1 = 0.0046   times s: 0.07
+s=16 T=4  FF s^8 T e^{pi T} = 0.7410   Cov(rectangles)/FF - 1 = 0.0046   times s: 0.07
+s=16 T=8  FF s^8 T e^{pi T} = 0.6730   Cov(rectangles)/FF - 1 = 0.0048   times s: 0.08
+s=32 T=1  FF s^8 T e^{pi T} = 8.7915   Cov(rectangles)/FF - 1 = 0.0022   times s: 0.07
+s=32 T=2  FF s^8 T e^{pi T} = 1.3230   Cov(rectangles)/FF - 1 = 0.0011   times s: 0.04
+s=32 T=4  FF s^8 T e^{pi T} = 0.7348   Cov(rectangles)/FF - 1 = 0.0011   times s: 0.04
+node author_check_two_point.js  16.82s user 0.05s system 99% cpu 16.925 total

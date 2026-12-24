@@ -1,0 +1,2 @@
+SU(2) N=32 T=2 beta=1.50 lambda=4.00 : classical value beta*G=15.3713  R=6.0328 +- 0.0649  R/(beta G)=0.3925  R*log N=20.908
+./face_twist 1 32 2 1.5 4 4000 20000  243.31s user 0.36s system 99% cpu 4:03.68 total

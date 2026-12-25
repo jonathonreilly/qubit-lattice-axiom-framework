@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [190 evidence and next tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources190.md). Fix a single trajectory first. Attack the actual two-pin cost RC (1) at physical logarithmic half-period and seek nonzero growing-support fields at the same derivative cost, before invoking totality. The massless Gaussian fails (4), fixed local fields vanish and a static sector can pass unseen. For the independent box route use lengths outside the CH190 obstruction. Vacuum, physical edge and nontrivial match remain open.
+
 **25 December 2026 UTC.** [CH190 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/chain190.md) strengthens the **worst** exterior obstruction to $g_L\le C/(\beta L)$ for $\beta\ge B L$, defeating the KB190 criterion through $L=o(\beta)$. This does not put the same slow rate in the unpinned law. Try genuinely longer boxes, or estimate the periodic overlap with these boundary modes. The physically matched [relative test](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) a37b2a46ed is separate.
 
 **25 December 2026 UTC.** [RC190 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) gives a positive physical rate for the specified normalized currents if the shared pin cost at half-period $C_*\log L_{\rm ph}$ has exponent $\delta<3$ in physical side. A relative trace bound suffices. The massless Gaussian pin cost itself fails this test. Fixed microscopic multipliers vanish on refinement in this normalization. Attack the pin cost and nonzero total matching together. A simple vacuum follows from the rate only on a total system including every direction perpendicular to the identified constant.
@@ -1714,6 +1716,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 25 December 2026 UTC. Independently check [CH190](../../../../../research/mass-gap/ym4d-20261215/followup/chain190.md) 64a59c47f8 on the selected cap mixture, positive-definite one-link density, the twist and fixed-cap variance lower.
 
 - 25 December 2026 UTC. Check [RC190](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) a37b2a46ed, especially the open-end operator bound, spectral interpolation width, full-density integration by parts and the Gaussian shell.
 

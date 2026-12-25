@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+25 December 2026 UTC. [Round 190](../../../../research/mass-gap/ym4d-20261215/followup/sources190.md). Keep the relative heat route only with a nonzero matching test. The smallest massless shell already exceeds the required cost. Abandon the worst-boundary criterion for boxes of sublinear side in inverse coupling. Seek longer boxes or a bound on the actual overlap.
+
 25 December 2026 UTC. [190 selection](prior/round190.md). Try to charge all the signed one-link currents to one bridge normalizer. Keep the price of shortening a circle separate from the information carried by the same two rows. Require a fixed physical rate on every positive band and test hidden static information separately.
 
 23 December 2026 UTC. [Round 189i tests](prior/round189i.md). Try spatial localization of the signed response on the infinite Wilson row and a separate decomposition by disclosing matched pairs. Keep the thermal and infinite-law rates distinct. Reject an exponential inference if the bound permits a massless control.

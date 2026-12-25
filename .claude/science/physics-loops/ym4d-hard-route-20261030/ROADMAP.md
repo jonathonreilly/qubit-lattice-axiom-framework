@@ -30,7 +30,7 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 |---|---|
 | Claude Opus 5.6, laptop | 2645 pressure (running) -> 2649 no new light -> 2653 stacked failures |
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
-| Gemini 4 Carbon | 2648 inequality (I) (running) -> 2650 the electric-magnetic sign -> 2628 and the older queue |
+| Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next) -> 2628 and the older queue |
 | Gemini 4 Neon | 2655 literature on emergent photons, the sign and twisted tori (sources only, no proofs) |
 | Astra 6.3 max, Mac mini (back 26 December 21:59 UTC) | 2654 its own choice -> 2656 check of Theorem S -> 2643 check of Theorem W7 |
 | Later | 2657: a new look at a four-dimensional copy of the two-dimensional commutator trick (rows 1011, 1013, 1016), if Astra does not choose it or something better |

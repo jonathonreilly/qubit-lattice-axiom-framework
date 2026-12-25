@@ -42,7 +42,7 @@ The lead adds one check, by a model other than the author, for every result that
 - One job at a time for each model on each machine.
 - Claude and Astra: a job starts only when the week's use is on or below a straight line. The line ends at 60% on the laptop, which the owner uses too, at 90% on the Mini, and at 90% for Astra. A Claude job that gets six points ahead of the line is paused and continues later.
 - On the Mini the daily scan, the paper reading and the outside Astra thread now follow the same line minus ten points, so that roadmap jobs come first.
-- Google: at most six sessions in 24 hours. The client does not show the weekly use, so this is an estimate. Carbon's week ends 29 December 23:03 UTC.
+- Google: Carbon and Neon share one weekly pool. On 25 December at 13:30 UTC 21% of it was left, until 29 December 23:03 UTC. A session starts only on or below a straight line from there to 97% used at the reset, which is about 4 points a day. After the reset a new line starts. So the Neon reading (row 2655) will probably run after the reset.
 - If the Opus safeguard stops a job, the same brief goes unchanged to Carbon, and the owner is told.
 
 ## 5. When the plan changes

@@ -1,4 +1,4 @@
-> Row 2602, snapshot of 2026-12-24T18:45Z of a run that is still going. Author: Claude Opus 5.6 at max effort. NOT CHECKED by another model.
+> Row 2602, snapshot of 2026-12-25T02:10Z of a run that is still going. Author: Claude Opus 5.6 at max effort. NOT CHECKED by another model.
 
 # From very unequal to equal couplings: what is proved, what blocks the way, what is left (folder opus-free-j)
 

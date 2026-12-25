@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [KB190 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) gives a sufficient test on all pinned link boxes. The threshold is asymptotic to $5(6/5)^4/L^2$. One frustrated boundary makes the conditional update gap at most $C/\beta$ even on interior-gauge invariants, excluding $6\le L=o(\sqrt\beta)$ for this test. Try longer boxes and measure the overlap with the bad conditional subspaces in the actual unpinned periodic law. [BC190](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) 1ef2520ad0 remains independent of the box premise.
+
 **25 December 2026 UTC.** [BC190 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) charges all interior times and sites on one Wilson bridge to the log of a single normalized kernel ratio. Triangular changes allow arbitrary earlier-link dependence. On SH170i this improves the finite ordinary signed upper at fixed coupling and fixed smooth local field to $O(j^{-1-p_*})$, $p_*=0.2151298712\ldots$, for side at least $j$. It still permits the massless test. Bound the price left after subtracting pin information, or control the loss when replacing the middle by its operator norm. Test a common physical exponential after arbitrary waits. No continuum match, simple vacuum or physical edge follows.
 
 **25 December 2026 UTC.** [190 selection and recovery](../prior/round190.md). [LS189i](../../../../../research/mass-gap/ym4d-20261215/followup/loss189i.md) 54a7e708e1 gives order $h(h^2+D)$ for the scaled difference window with total loss at most $D$, under SW and LW with the window shrunk last. For the late-time test estimate all signed responses at once on the ordinary Wilson circle. Keep the diagonal normalizer, including its spatial volume dependence. Test the remaining price on massless motion. The physical gap and total construction remain open.
@@ -713,6 +715,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: KB190 on the finite conditional Wilson law and, for the volume-first implication, the stated matching and local margin -> matched-edge, inverse-square box threshold with a worst-exterior obstruction.
 
 - argued: BC190 given OL188i §2 and, for (3) only, SH170i §4 -> endpoint-rate, all signed insertion times on one pinned kernel with a single log heat cost.
 
@@ -1694,6 +1698,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 25 December 2026 UTC. Independent check requested on [BC190](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) 1ef2520ad0. Rebuild the frozen-prefix change, operator norm bound with both pins, sign at the reflected time and SH170i volume dependence. Check whether a joint choice of measurable fields can defeat (4).
 
 - 23 December 2026 UTC. **Independent checks requested for 189i.** Reconstruct [SW (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/window189i.md) cd278a3e3, particularly the separate-row alignment, the six pins, charged trace convexity, the two choices of row in the integration by parts and the signs at displaced times. Compare [the interval calculation](../../../../../research/mass-gap/ym4d-20261215/followup/checks189i/window.py) e98c62840. Check [LW (1)–(10)](../../../../../research/mass-gap/ym4d-20261215/followup/linear189i.md) 10e9cd7a6 from the Wilson inputs. Test whether any hidden row information can violate (2), the limiting reflected boundary identification, the Gaussian change of precision, the product-measure positivity after two cuts, the shifted Gram quotient and the soft-mode weights in the symmetric sum. The order of the two limits matters.
 

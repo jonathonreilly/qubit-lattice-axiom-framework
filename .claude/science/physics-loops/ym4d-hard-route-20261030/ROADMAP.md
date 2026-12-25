@@ -16,7 +16,7 @@ Written by the lead (Claude Opus 5.6) at the owner's request: "Take all our thin
 | Line | Question | What we already have | Counts as a step forward | Is set aside when |
 |---|---|---|---|---|
 | A. No new light | Why can pure Yang-Mills theory not end up with a photon? | List of arguments that fail, with a counterexample for each; the sign as the one that escapes | a proved property of pure Yang-Mills theory that every photon world violates | two serious attempts stop at the same step |
-| B. Tangles | Carry the proved gap on a thin twisted torus to a large one | Theorem S (row 2570 b), checked only within the author's model family; the hole in Tomboulis's argument is known (row 1025) | the gap at a larger torus size than now, or the exact event that would end it | Theorem S fails its check (row 2656) |
+| B. Tangles | Carry the proved gap on a thin twisted torus to a large one | Theorem S (row 2570 b), checked by Astra and holds (row 2656); the hole in Tomboulis's argument is known (row 1025) | the gap at a larger torus size than now, or the exact event that would end it | Theorem S fails its check (row 2656) |
 | C. Shape of the space of fields | Does curvature force the gap? | Averaged curvature stopped at one covariance estimate (row 968, by a weaker model) | an estimate that uses the dimension and the self-interaction and holds at order-one coupling | the argument is shown to work above four dimensions too |
 | D. Boxes | Prove (I), or use the three failures together | Theorem 5 of row 2646; the pressure study (row 2645); slope run (row 2648) | (I) on any stretch of order-one coupling for boxes of every size; an upper bound p <= C T^4 at low temperature | as above |
 | E. From supersymmetry | Carry the gap of N = 1 theory to a heavy gluino | Row 2612, first round | a gluino mass range with a proved gap that is longer than before | as above |
@@ -32,7 +32,7 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
 | Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next) -> 2628 and the older queue |
 | Gemini 4 Neon | 2655 literature on emergent photons, the sign and twisted tori (sources only, no proofs) |
-| Astra 6.3 max, Mac mini (new week began 25 December 23:16 UTC) | 2654 its own choice; beside it, once, 2656 check of Theorem S, because row 2651 builds on it |
+| Astra 6.3 max, Mac mini (new week began 25 December 23:16 UTC) | 2654 its own choice (2656, the check of Theorem S, is filed: it holds) |
 | Astra 6.3 max, laptop (new week began 25 December, about 23 UTC) | 2658 shape of the space of fields |
 | Later | 2657: a new look at a four-dimensional copy of the two-dimensional commutator trick (rows 1011, 1013, 1016), if Astra does not choose it or something better |
 

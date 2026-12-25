@@ -5,6 +5,8 @@ lease_until: 2026-12-26T00:13:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [SC191 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/scales191.md). Dyadic infinitesimal gauge rotations eliminate every smooth whole-row multiplier with $L=o(\beta)$ at the old RC190 cost and more generally $L_2^2=o(\beta(1+L))$. Thus a bounded derivative sum cannot rescue the old proposal. Test steep or transverse inputs at the [new cost](../../../../../research/mass-gap/ym4d-20261215/followup/geodesic191.md) 817aaa28bd, requiring survival **after** reflection. The estimate gives no information about the gap by itself.
+
 **25 December 2026 UTC.** [GD191 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/geodesic191.md). The derivative operator on simultaneously moved coordinates alone suffices, with cost $1+\beta+d^2$. Geodesic shifts and averaging over balls cover all coefficients without a logarithmic loss. A transverse growing loop gives raw norm bounded below at that cost. Test the **separated** return after space and time smearing at fixed physical scale. The common relative heat estimate, totality, physical gap and vacuum remain open.
 
 **25 December 2026 UTC.** [191 selection and recovery](../prior/round191.md). Test the first derivative on moving coordinates alone in the common two-pin estimate. Obtain both a nonzero normalized response and a bound at nonzero physical separation before claiming any progress on matching. RC190 (4) on the same circles is open.

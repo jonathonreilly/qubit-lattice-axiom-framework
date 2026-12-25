@@ -1,0 +1,53 @@
+# Roadmap for the mass gap, 25 December 2026
+
+Written by the lead (Claude Opus 5.6) at the owner's request: "Take all our thinking from the last 12 hours, make sure we have a roadmap / queue for stuff to try and run it gently on all available models (paced so we don't run out of capacity till the week is up)". It is a plan and proves nothing. Rows are in `FINISH.md`. Briefs as sent are in `ym4d-roadmap-1225/briefs/`.
+
+## 1. Where we stand
+
+- **The gap is not proved, and no band endpoint moved.** Nothing we have crosses the stretch where the coupling is of order one.
+- **Three statements that each imply the gap have been checked by a model other than the author, relative to the public constructions:** low pressure at one low temperature (row 2637, check 2644); one cold box at one large coupling (row 2641, check 2642); gradual warming, inequality (I) (row 2646, check 2647).
+- **They are a ladder and not three chances** (ARGUED by the lead, not checked): gradual warming gives a cold box, a cold box gives low pressure. The least we have to prove is the low pressure. Each is at least as hard as the gap.
+- **In reverse they add up** (ARGUED, not checked): a world without a gap has to violate all three at once.
+- **The world that survives everything is one emergent photon** (row 2646). Every general argument tried so far lets it pass. One property escapes: the sign of the electric-magnetic correlation at long distance.
+- **The box may be the wrong engine** (owner, 25 December). A box says whether there is a gap and not why. It stays the finish line. Three new lines start from a reason for the gap.
+
+## 2. The lines
+
+| Line | Question | What we already have | Counts as a step forward | Is set aside when |
+|---|---|---|---|---|
+| A. No new light | Why can pure Yang-Mills theory not end up with a photon? | List of arguments that fail, with a counterexample for each; the sign as the one that escapes | a proved property of pure Yang-Mills theory that every photon world violates | two serious attempts stop at the same step |
+| B. Tangles | Carry the proved gap on a thin twisted torus to a large one | Theorem S (row 2570 b), checked only within the author's model family; the hole in Tomboulis's argument is known (row 1025) | the gap at a larger torus size than now, or the exact event that would end it | Theorem S fails its check (row 2656) |
+| C. Shape of the space of fields | Does curvature force the gap? | Averaged curvature stopped at one covariance estimate (row 968, by a weaker model) | an estimate that uses the dimension and the self-interaction and holds at order-one coupling | the argument is shown to work above four dimensions too |
+| D. Boxes | Prove (I), or use the three failures together | Theorem 5 of row 2646; the pressure study (row 2645); slope run (row 2648) | (I) on any stretch of order-one coupling for boxes of every size; an upper bound p <= C T^4 at low temperature | as above |
+| E. From supersymmetry | Carry the gap of N = 1 theory to a heavy gluino | Row 2612, first round | a gluino mass range with a proved gap that is longer than before | as above |
+| F. Astra's own choice | Whatever it judges best | Eleven plans, none with a path | as it defines, with a check | it says so |
+
+Nothing is closed by judgement: a line that stops is parked, with the step where it stopped. Only a counterexample or a proof closes one.
+
+## 3. The queues, in order
+
+| Model and machine | Order |
+|---|---|
+| Claude Opus 5.6, laptop | 2645 pressure (running) -> 2649 no new light -> 2653 stacked failures |
+| Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
+| Gemini 4 Carbon | 2648 inequality (I) (running) -> 2650 the electric-magnetic sign -> 2628 and the older queue |
+| Gemini 4 Neon | 2655 literature on emergent photons, the sign and twisted tori (sources only, no proofs) |
+| Astra 6.3 max, Mac mini (back 26 December 21:59 UTC) | 2654 its own choice -> 2656 check of Theorem S -> 2643 check of Theorem W7 |
+| Later | 2657: a new look at a four-dimensional copy of the two-dimensional commutator trick (rows 1011, 1013, 1016), if Astra does not choose it or something better |
+
+The lead adds one check, by a model other than the author, for every result that a later step would use. Checks go ahead of new attempts in the queue of the checking model.
+
+## 4. Pacing
+
+- One job at a time for each model on each machine.
+- Claude and Astra: a job starts only when the week's use is on or below a straight line. The line ends at 60% on the laptop, which the owner uses too, at 90% on the Mini, and at 90% for Astra. A Claude job that gets six points ahead of the line is paused and continues later.
+- On the Mini the daily scan, the paper reading and the outside Astra thread now follow the same line minus ten points, so that roadmap jobs come first.
+- Google: at most six sessions in 24 hours. The client does not show the weekly use, so this is an estimate. Carbon's week ends 29 December 23:03 UTC.
+- If the Opus safeguard stops a job, the same brief goes unchanged to Carbon, and the owner is told.
+
+## 5. When the plan changes
+
+- A result that a check confirms and that a massless world violates: all queues turn to it.
+- Theorem S fails: line B stops, and the Mini goes on with E and C.
+- Every line parked: Astra's report (row 2654) and the lead's reading of all returns decide the next plan.
+- Review at the latest when the laptop's week ends, 1 January 02:00 UTC.

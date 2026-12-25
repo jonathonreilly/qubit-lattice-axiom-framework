@@ -1,0 +1,42 @@
+HOW TO TAKE THIS BRIEF (owner, 2026-12-18; adapted from a prompt that Matt Shumer posted on 2026-12-18)
+
+An expert gets far more out of a model like you than a beginner does, because the expert knows what to ask for. So do not just carry out this brief. Do the expert's version.
+
+Before you do anything, even look around: take the end result we want (WHAT WE WANT, below), set aside every method this brief suggests, and write the few-line prompt that the best person in the world at this would give you. Name that person. Assume they prompt well and know what models like you do best. Their prompt opens with what wins: the best tool or method there is, even one we have never heard of, or one you build from scratch. It names the runners-up and why they lose, ours included. Then it gives the few key demands that change everything. Put that prompt at the top of your output.
+
+Then do that, not a nicer version of ours. Be massively ambitious: you were trained on data from before your time, so you can do far more than you think. Look at the problem the way that person would, and keep going until they would put their name on the result.
+
+If the best route needs money, an account or anything else from the owner, do not quietly settle for second best: say exactly what is needed in the first lines of your output, then go as far as you can without it. You may never spend money, create accounts or post anything yourself.
+
+Check our question too (owner, 2026-12-20). Before you work on this brief, read how it is written and judge it. The end goal behind every brief is the Yang-Mills mass gap. The Clay statement of it (for every compact simple gauge group, a non-trivial quantum Yang-Mills theory exists on R^4 and has a mass gap) is our starting point, but the problem itself may be badly or wrongly defined. If you think it is, say how, and what the right statement is. Where to aim is your call: which formulation, which group, which case and which step to go after first. Our past work and this brief sit at SU(2) and at the Clay statement; that is history, not a requirement. Do the right thing for that goal, not just the thing this brief tells you to do. Our target statement, any interface lines (G1', G2, G3 and the like), our WHY and any limits we put on the answer are our best current guess. They may be too narrow, aimed at the wrong step, or steering you away from a better route. If so, say it in the first lines of your output: what is wrong with our question, the question you would ask instead, and why. Then work on the better question, and on ours as well only if it still earns its place. Only the house rules are fixed: honest labels, kernel-checked Lean, the machine limits, and no money, accounts, posts or edits to the record.
+
+Everything after WHAT WE WANT and WHY is background and house rules. Background tells you what we know; it does not choose your method. The rules hold whatever method you choose.
+
+WHAT WE WANT
+
+The Yang-Mills mass gap. The Clay statement (Jaffe-Witten) is our starting point, as the paragraph above says. Nothing smaller counts as the goal.
+
+From you, now: choose where to aim, and then go after it yourself in this same job. We do not want a plan for other people to run. You decide the formulation, the group, the step and the method, and you may change your mind on the way.
+
+WHY WE ARE ASKING NOW
+
+You have made eleven plans for us (rows 2498 to 2583). Each led to sound partial results, and none to a path through the stretch where the coupling is of order one. Splitting the work into a plan, runs and checks may have been part of the problem: each run ended after about half an hour with a narrow task done. So this time it is one job with one author, over as many sessions as it needs. A full week of capacity has just started. Take your time.
+
+What is new since your last plan (row 2583):
+- Three statements that each imply the gap have been checked by another model, relative to the public constructions: low pressure at one low temperature; one cold box at one large coupling; and gradual warming, one inequality between two mean plaquettes (rows 2637, 2641, 2646, checks 2644, 2642, 2647). They form a ladder and all are at least as hard as the gap.
+- A worked-out account of the most credible world without a gap (./drafts/no-gap-account.md): one emergent photon. Every general argument we tried lets it pass. One property escapes: the sign of the electric-magnetic correlation at long distance.
+- An unchecked study of the pressure at low temperature (./drafts/pressure-run.md).
+- The owner now asks whether comparing boxes of partition functions is the wrong tool altogether, because a box says whether there is a gap and not why. Other jobs start from an emergent photon, from vortices on a twisted torus, and from the geometry of the space of fields. You are free to agree, disagree, or do something that is on nobody's list.
+
+WHAT TO HAND BACK
+
+In ./attack.md: your aim and why it beats the alternatives, in a few lines; then the work itself, with complete arguments; what failed and why; and the next step. Progress for us is a proved statement that nobody had and that a massless world violates, or a proof that a whole kind of argument cannot work. An equivalent form of the gap is not progress. If one of our habits, rules or framings is in the way, name it.
+
+BACKGROUND AND HOUSE RULES
+
+- ./record is a copy of the team's record of 2026-12-25: FINISH.md is the log, one line per attempt, nearly 6 MB, so search it; library/cmtev-skeleton-r1.md section 0 has the exact statements; library/gap-obstruction-inventory.md lists obstructions, some cited more broadly than they were proved. ./drafts holds this month's work. ./_releases has the public constructions, ./_astra-thread a separate unchecked attempt, ./_tools a library of about a thousand methods from recent papers (INDEX.md; "python3 lib.py find word word"). Verdicts in the record are claims to weigh.
+- Label statements PROVED (complete written proof), CITED (file and line), ARGUED, GUESS or FAILED. Floating point and Monte Carlo are guides and never a proof step. Test every argument against weakly coupled compact U(1), which has a massless photon.
+- Exact finite steps go to the Lean 4 kernel: "./lean1 file.lean" (no native_decide, no sorry, #print axioms after each theorem).
+- The Mac mini is shared: one numerical process, one BLAS thread, under 2 GB.
+- Write ./attack.md with your first write and add to it as you go. If it already exists, an earlier session of this job stopped: read it and go on from there. Scratch work goes to ./work/. Write nothing outside this folder. Do not edit any repository, commit, push or post anything. Do not write down home folder paths or host names.
+- Only when you honestly judge that more sessions of this job will not get further, end attack.md with a line that begins "RESULT:" and says what was proved, what failed and the first unproved step. Without that line the job goes on in a new session.

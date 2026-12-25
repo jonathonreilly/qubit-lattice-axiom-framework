@@ -1,4 +1,4 @@
-> Row 2646. Author: Claude Opus 5.6 (max), free run on the laptop, 2026-12-25 UTC. NOT CHECKED by another model; the check is row 2647.
+> Row 2646. Author: Claude Opus 5.6 (max), free run on the laptop, 2026-12-25 UTC. CHECKED by Gemini 4 Carbon (row 2647, library/no-gap-check-carbon.md): Theorems 1, 2, 4, 5 and 6 hold. Two corrections: on a path of other plaquette actions, Theorem 5 needs an even cold box (r >= 2) at the start and inequality (I) for even r only; in a world of type (V) inequality (I) fails only together with the bound on the average of kappa. The rest of the text is not checked.
 
 # attack.md: the inverted question. Does pure Yang-Mills theory have no mass gap?
 

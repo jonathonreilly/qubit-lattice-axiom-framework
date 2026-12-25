@@ -1,9 +1,13 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-190-lead
-lease_until: 2026-12-25T23:18:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-191-lead
+lease_until: 2026-12-26T00:13:00Z
 
 ## State of attack
+
+**25 December 2026 UTC.** [GD191 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/geodesic191.md). The derivative operator on simultaneously moved coordinates alone suffices, with cost $1+\beta+d^2$. Geodesic shifts and averaging over balls cover all coefficients without a logarithmic loss. A transverse growing loop gives raw norm bounded below at that cost. Test the **separated** return after space and time smearing at fixed physical scale. The common relative heat estimate, totality, physical gap and vacuum remain open.
+
+**25 December 2026 UTC.** [191 selection and recovery](../prior/round191.md). Test the first derivative on moving coordinates alone in the common two-pin estimate. Obtain both a nonzero normalized response and a bound at nonzero physical separation before claiming any progress on matching. RC190 (4) on the same circles is open.
 
 **25 December 2026 UTC.** [190 evidence and next tests](../../../../../research/mass-gap/ym4d-20261215/followup/sources190.md). Fix a single trajectory first. Attack the actual two-pin cost RC (1) at physical logarithmic half-period and seek nonzero growing-support fields at the same derivative cost, before invoking totality. The massless Gaussian fails (4), fixed local fields vanish and a static sector can pass unseen. For the independent box route use lengths outside the CH190 obstruction. Vacuum, physical edge and nontrivial match remain open.
 

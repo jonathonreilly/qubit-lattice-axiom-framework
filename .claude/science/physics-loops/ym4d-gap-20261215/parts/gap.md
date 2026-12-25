@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [Linear plaquette tests (1), (13)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/alt190.md) isolate the scalar cube action after volume first. On the cited reflection and moment inputs, the difference has no invariant weight and an inverse third moment on one layer, inverse second for arbitrary future layers. The stronger all-linear null result is on selected laws and normalizations only. Seek the scalar estimate on the physical trajectory after removing the contact term, and test nonlinear words separately.
+
 **25 December 2026 UTC.** [CL190 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/collar190.md) shows that the slow boundary of [KB190](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) 5b83c1a3f4 has a counterpart even for random exteriors. The probability lower is $1-\exp(-c L e^{-C\beta})$. The exhibited directions at exact cancellation have quotient of order $1/\beta$, still too large to defeat the inverse-square criterion on much longer boxes. Estimate the actual conditional low subspace there.
 
 **25 December 2026 UTC.** [KB190 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) gives a sufficient test on all pinned link boxes. The threshold is asymptotic to $5(6/5)^4/L^2$. One frustrated boundary makes the conditional update gap at most $C/\beta$ even on interior-gauge invariants, excluding $6\le L=o(\sqrt\beta)$ for this test. Try longer boxes and measure the overlap with the bad conditional subspaces in the actual unpinned periodic law. [BC190](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) 1ef2520ad0 remains independent of the box premise.
@@ -717,6 +719,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: LP190 given QR129i, MA53, UT188i and for the optional weak-coupling refinements coarse18 and M19 -> matched-edge, orientation differences and scalar replacements of linear plaquette arrays after volume first.
 
 - argued: CL190 given KB190 §4 -> matched-edge, slow boundary subspaces under the ordinary exterior marginal.
 

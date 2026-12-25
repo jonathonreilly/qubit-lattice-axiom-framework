@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-23T14:23:44Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-190-lead
+lease_until: 2026-12-25T23:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+25 December 2026 UTC. [190 selection](prior/round190.md). Try to charge all the signed one-link currents to one bridge normalizer. Keep the price of shortening a circle separate from the information carried by the same two rows. Require a fixed physical rate on every positive band and test hidden static information separately.
 
 23 December 2026 UTC. [Round 189i tests](prior/round189i.md). Try spatial localization of the signed response on the infinite Wilson row and a separate decomposition by disclosing matched pairs. Keep the thermal and infinite-law rates distinct. Reject an exponential inference if the bound permits a massless control.
 

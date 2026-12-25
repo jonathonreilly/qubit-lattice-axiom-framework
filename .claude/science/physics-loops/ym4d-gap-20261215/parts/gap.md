@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [CL190 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/collar190.md) shows that the slow boundary of [KB190](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) 5b83c1a3f4 has a counterpart even for random exteriors. The probability lower is $1-\exp(-c L e^{-C\beta})$. The exhibited directions at exact cancellation have quotient of order $1/\beta$, still too large to defeat the inverse-square criterion on much longer boxes. Estimate the actual conditional low subspace there.
+
 **25 December 2026 UTC.** [KB190 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) gives a sufficient test on all pinned link boxes. The threshold is asymptotic to $5(6/5)^4/L^2$. One frustrated boundary makes the conditional update gap at most $C/\beta$ even on interior-gauge invariants, excluding $6\le L=o(\sqrt\beta)$ for this test. Try longer boxes and measure the overlap with the bad conditional subspaces in the actual unpinned periodic law. [BC190](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) 1ef2520ad0 remains independent of the box premise.
 
 **25 December 2026 UTC.** [BC190 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) charges all interior times and sites on one Wilson bridge to the log of a single normalized kernel ratio. Triangular changes allow arbitrary earlier-link dependence. On SH170i this improves the finite ordinary signed upper at fixed coupling and fixed smooth local field to $O(j^{-1-p_*})$, $p_*=0.2151298712\ldots$, for side at least $j$. It still permits the massless test. Bound the price left after subtracting pin information, or control the loss when replacing the middle by its operator norm. Test a common physical exponential after arbitrary waits. No continuum match, simple vacuum or physical edge follows.
@@ -715,6 +717,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CL190 given KB190 §4 -> matched-edge, slow boundary subspaces under the ordinary exterior marginal.
 
 - argued: KB190 on the finite conditional Wilson law and, for the volume-first implication, the stated matching and local margin -> matched-edge, inverse-square box threshold with a worst-exterior obstruction.
 
@@ -1698,6 +1702,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 25 December 2026 UTC. Independently check [KB190](../../../../../research/mass-gap/ym4d-20261215/followup/critic190.md) 5b83c1a3f4, including overlap equalization for both kinds of cofacial pairs, the exterior signs, Chebyshev propagation and the order of volume and refinement.
 
 - 25 December 2026 UTC. Independent check requested on [BC190](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) 1ef2520ad0. Rebuild the frozen-prefix change, operator norm bound with both pins, sign at the reflected time and SH170i volume dependence. Check whether a joint choice of measurable fields can defeat (4).
 

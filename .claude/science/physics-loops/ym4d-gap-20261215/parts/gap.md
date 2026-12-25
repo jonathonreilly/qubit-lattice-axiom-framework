@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [CH190 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/chain190.md) strengthens the **worst** exterior obstruction to $g_L\le C/(\beta L)$ for $\beta\ge B L$, defeating the KB190 criterion through $L=o(\beta)$. This does not put the same slow rate in the unpinned law. Try genuinely longer boxes, or estimate the periodic overlap with these boundary modes. The physically matched [relative test](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) a37b2a46ed is separate.
+
 **25 December 2026 UTC.** [RC190 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) gives a positive physical rate for the specified normalized currents if the shared pin cost at half-period $C_*\log L_{\rm ph}$ has exponent $\delta<3$ in physical side. A relative trace bound suffices. The massless Gaussian pin cost itself fails this test. Fixed microscopic multipliers vanish on refinement in this normalization. Attack the pin cost and nonzero total matching together. A simple vacuum follows from the rate only on a total system including every direction perpendicular to the identified constant.
 
 **25 December 2026 UTC.** [Linear plaquette tests (1), (13)–(14)](../../../../../research/mass-gap/ym4d-20261215/followup/alt190.md) isolate the scalar cube action after volume first. On the cited reflection and moment inputs, the difference has no invariant weight and an inverse third moment on one layer, inverse second for arbitrary future layers. The stronger all-linear null result is on selected laws and normalizations only. Seek the scalar estimate on the physical trajectory after removing the contact term, and test nonlinear words separately.
@@ -721,6 +723,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CH190 given KB190 §4 -> matched-edge, a boundary with coherent fluctuations along an edge for $L=o(\beta)$.
 
 - argued: RC190 given BC190, FT189i and for the microscopic obstruction UT188i -> matched-edge, conditional physical exponent and exact massless failure for normalized current sums.
 
@@ -1710,6 +1714,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 25 December 2026 UTC. Check [RC190](../../../../../research/mass-gap/ym4d-20261215/followup/relative190.md) a37b2a46ed, especially the open-end operator bound, spectral interpolation width, full-density integration by parts and the Gaussian shell.
 
 - 25 December 2026 UTC. Check [CL190](../../../../../research/mass-gap/ym4d-20261215/followup/collar190.md) fa6a0af172 on conditioning and orbit bias, and [LP190](../../../../../research/mass-gap/ym4d-20261215/followup/alt190.md) 6800c0a622 on the closed diagonal half, two-preimage formula, moment saturation and volume subsequence before varying coupling.
 

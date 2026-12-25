@@ -5,6 +5,8 @@ lease_until: 2026-12-25T23:18:00Z
 
 ## State of attack
 
+**25 December 2026 UTC.** [BC190 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge190.md) charges all interior times and sites on one Wilson bridge to the log of a single normalized kernel ratio. Triangular changes allow arbitrary earlier-link dependence. On SH170i this improves the finite ordinary signed upper at fixed coupling and fixed smooth local field to $O(j^{-1-p_*})$, $p_*=0.2151298712\ldots$, for side at least $j$. It still permits the massless test. Bound the price left after subtracting pin information, or control the loss when replacing the middle by its operator norm. Test a common physical exponential after arbitrary waits. No continuum match, simple vacuum or physical edge follows.
+
 **25 December 2026 UTC.** [190 selection and recovery](../prior/round190.md). [LS189i](../../../../../research/mass-gap/ym4d-20261215/followup/loss189i.md) 54a7e708e1 gives order $h(h^2+D)$ for the scaled difference window with total loss at most $D$, under SW and LW with the window shrunk last. For the late-time test estimate all signed responses at once on the ordinary Wilson circle. Keep the diagonal normalizer, including its spatial volume dependence. Test the remaining price on massless motion. The physical gap and total construction remain open.
 
 **23 December 2026 UTC, 189i.** [SW](../../../../../research/mass-gap/ym4d-20261215/followup/window189i.md) cd278a3e3 and [LW](../../../../../research/mass-gap/ym4d-20261215/followup/linear189i.md) 10e9cd7a6 give linear weight in the scaled difference window for the best field there, against cubic weight for all asymptotic optimizers of the whole signed form. This uses $R\to\infty$, $R^7=o(\beta)$ before the window shrinks. [SG](../../../../../research/mass-gap/ym4d-20261215/followup/spatial189i.md) fa539b4b5, [EQ](../../../../../research/mass-gap/ym4d-20261215/followup/equal189i.md) 10848e3a2, [PI](../../../../../research/mass-gap/ym4d-20261215/followup/pair189i.md) c46a54831 and [FT](../../../../../research/mass-gap/ym4d-20261215/followup/tilt189i.md) 7c91c8e39 give fixed-coupling spatial bounds, positive large-momentum weight at exact equality on finite circles, a paired fourth-power test and a bound keeping the diagonal partition cost. The physical exponential, vacuum and nontrivial total matching are still open.
@@ -711,6 +713,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BC190 given OL188i §2 and, for (3) only, SH170i §4 -> endpoint-rate, all signed insertion times on one pinned kernel with a single log heat cost.
 
 - argued: LW189i given SW189i, AR186i, SF186i and HM188i -> endpoint-rate, uniform linear upper on scaled short-period energy-difference windows after the size limit. The lower at zero uses SW (3).
 

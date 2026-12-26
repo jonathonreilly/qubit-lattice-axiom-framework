@@ -2037,6 +2037,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). At bounded total squared width in [SD209b (1)](../../../../../research/mass-gap/ym4d-20261215/followup/schedules209b.md), can the common spatial wall predictions retain every slow direction? Prove or disprove a fixed loss for each centered unit using complete spatial updates. [Profile comparison](../../../../../research/mass-gap/ym4d-20261215/followup/sources209b.md) rules out amplification by the December smoothing alone.
+
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Check [PO209b (2)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/posterior209b.md), especially the posterior pin law, the two strip cuts and change of conditioning. Seek a deficit from complete translated wall updates for the retained part, including actual display likelihoods. The new bound is only on the residual.
 
 - 26 December 2026 UTC. [Wall projection work](gap--wall-projections.md). Test [FA209b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/faces209b.md) at the shared cube boundary and the two diagonal aliases, and [TR209b](../../../../../research/mass-gap/ym4d-20261215/followup/trees209b.md) at arbitrary prescribed ranges. Attack the scalar remainder at a specified tuning or use a nonlinear observable. Neither the linear face class nor finite-range redraws are guaranteed to detect all slow sectors.

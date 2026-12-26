@@ -5,6 +5,8 @@ lease_until: 2026-12-26T17:20:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [Source transfer and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources209b.md) compares the December profile to the full averaged return with both relative constants and audits shared-wall replication. Stop pursuing amplification from this smoothing. Retain complete spatial redraws and independently attack nonlinear matching.
+
 26 December 2026 UTC. [PO209b (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/posterior209b.md) extends the wall-only comparison to arbitrary posterior interval readings against all distant data, including tests using all the walls. It uses UP161i, GT176i and AG208b. The active supports in (2) are grouped before charging a density floor. This permits any fixed power below one quarter of the inverse coupling as dyadic spacing at logarithmic running. The common information and any strict loss remain open.
 
 26 December 2026 UTC. [FA209b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/faces209b.md) gives a uniform lower variance for arbitrary weighted Wilson faces, then isolates their scalar part on the stated volume-first inputs. Orientation differences lose each fixed physical band with bounded total raw variance. The named scalar tuning and nonlinear observables remain open. [TR209b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/trees209b.md) defeats inferring failure of physical loss from failure of all finite-range temporal resampling tests on an explicit family outside Wilson. Keep the full spatial projection and seek control of the common readings.
@@ -18,6 +20,8 @@ lease_until: 2026-12-26T17:20:00Z
 26 December 2026 UTC. [SE209b (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/seams209b.md) controls the error of conditioning on only the spatial grid walls through all times, with no private observations at any finite tiled spatial volume. Apply the paired comparison with one ordinary middle strip, retain the exceptional positions in the signed product, and pay for their two localized orthogonal components by the true transfer. To iterate without exceptional records bound the error with a second test which can read the middle walls themselves.
 
 ## Obligations
+
+- argued: December clipped profile given SD209b -> two-sided comparison with averaged return loss
 
 - argued: PO209b given UP161i, GT176i and the cited geometric estimates -> posterior forecasts with ordinary translated walls
 
@@ -35,6 +39,8 @@ lease_until: 2026-12-26T17:20:00Z
 - open: total-construction -> nontrivial continuum identification and unique vacuum
 
 ## Requests
+
+- Check the spectral profile inequality and test common predictions under complete spatial updates.
 
 - Verify the exceptional active component inequality and the arbitrary-pin input chain independently.
 

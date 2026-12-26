@@ -29,7 +29,7 @@ Mark a face if it belongs to some connected set $F$ of exactly $k$ faces with
 $$
                          H_F(a)\ge k/16 .
 $$
-Call the set of marks $D$. Separately put $J=d_2(a+b)$ and let $v$ be the six sums modulo two of $a+b$ over fixed coordinate two-tori, one per orientation. These data are section independent. Each sheet has the other two coordinates zero. When $J=0$ the six bits detect the cohomology class. We read them even when $J\ne0$. In all cases $J=d_2a+\sigma$ is local.
+Call the set of marks $D$. Separately put $J=d_2(a+b)$ and let $v$ be the six sums modulo two of $a+b$ over fixed coordinate two-tori, one per orientation. These data are section independent off the null sets of zero half traces. The six sums use the projective links themselves through a choice of lifts, in addition to $j,\sigma$. Each sheet has the other two coordinates zero. When $J=0$ the six bits detect the cohomology class. We read them even when $J\ne0$. In all cases $J=d_2a+\sigma$ is local.
 
 At a face $f$ let $E_f$ be the event that some connected set $T$ of size $l\ge k$ meeting the $2k$ ball at $f$ satisfies $H_T(x)\ge l/64$. By the ordinary Wilson estimate [LS139 (2)](localsigns139.md), $E e^{(\beta-1)H_T(x)}\le\beta^{2l}$. Counting by a tree traversal and using the polynomial volume of the ball,
 $$
@@ -118,3 +118,13 @@ Using only $Z_{\rm loc}$ puts its normalized log between $G_B-CM e^{-c\beta k}$ 
 At fixed large inverse spacing $m$, spatial side $s=mL$ and even $B\sim C_*m\log L$, take $k=\max(8,\lceil K\log M/\beta\rceil)$ with $cK>1$. The bound in (5) tends to zero in **absolute log**, as does the relative entropy in (1), with any desired fixed inverse power by increasing $K$ before taking $m$ sufficiently large. The range fits since $k/B$ tends to $3K/(\beta C_*m)$ as $L\to\infty$ and then to zero for $\beta(m)\asymp\log m$. One can compute the growth comparison for each chosen $k$ with the same $k$ on every longer probe. At sizes up to $e^{D\beta}$ in each direction with fixed $D$ and all periods tending to infinity a sufficiently large constant $k$ already works. No efficient complexity is asserted.
 
 This removes the extensive sign error of [A19 (A19.9)–(A19.14)](adjoint19.md) for this **different** action. It keeps the hard endpoint and does not assert that the unrestricted cosh weight has the same pressure. The retained projective integrals can carry massless modes. Their log heat bound at physical times, total continuum matching, vacuum and positive gap are open.
+
+## 7. Why a pointwise comparison cannot discard the sheets
+
+On an even four-torus of common side $n=64k$, compare the trivial field with the following SU(2) lifts. Put a unit quaternion $\mathbf i$ on every link crossing the first coordinate seam, $\mathbf j$ on every link crossing the second, and identity elsewhere. The commutator is $-1$ on the $n^2$ doubly crossing plaquettes and every other plaquette is identity. Both records have $j_f=1$, $\sigma=0$ and $a=0$. Even their projective links are gauge equivalent on each contractible patch by flatness. But one period is one in the second record.
+
+For either record consider the counting sum over all closed words with weight $e^{-2\beta |x|}$. The two actual weights select the zero class and the indicated nonzero class respectively, with the same Haar factor. Every nonexact word has a nonexact connected component. Such a component has at least $n^2$ faces since one period is nonzero and all $n^2$ parallel coordinate two-tori detecting it are disjoint and homologous. Delete the component in the all-closed sum. Counting at a root as in FS208 bounds the probability of the union of all nonzero classes by
+$$
+                          q=M\sum_{l\ge n^2}(24^2 e^{-2\beta})^l.
+$$
+Thus the second actual weight divided by the first is at most $q/(1-q)$, exponentially small in $\beta n^2$. No sum of gauge-invariant contractible-patch terms, even with a common size-dependent constant, approximates both log weights to $O(M e^{-c\beta k})$. For the explicit $W_{\rm loc}$ the obstruction persists on neighborhoods of positive Haar measure at each sufficiently large finite size. The selected all-zero minima are strict, the mark tests have strict slack, and the finite weights are continuous there in local lift charts. This tests a **pointwise** shortcut only. The integrated bound of §5 charges the extra sectors by their actual integrals.

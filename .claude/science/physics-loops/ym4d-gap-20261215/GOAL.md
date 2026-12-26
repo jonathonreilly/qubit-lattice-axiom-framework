@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [FB201](../../../../research/mass-gap/ym4d-20261215/followup/blocks201.md) bounds the near terms in the cylinder comparison. [RS201](../../../../research/mass-gap/ym4d-20261215/followup/reset201.md) defeats inference from two-point orthogonality even with a thermal match on the indicated family. Seek a four-point bound at the actual common period.
+
 26 December 2026 UTC. [BC201](../../../../research/mass-gap/ym4d-20261215/followup/bridge201.md) uses two copies with no postselection, centered at a period fixed by heat alone. Keep the fixed-width collision. Retire exact coincidences and an absolute constant comparison for the conditional information across two pins.
 
 26 December 2026 UTC. [EF201](../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) needs only equilibrium data at a selected ordinary period, with a centered test for row marks. Pursue ordinary extended cylinders and test the cost on split levels. An extensive slope alone need not cause a loss.

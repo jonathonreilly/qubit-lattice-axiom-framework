@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [HM204 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/harmonics204.md) bounds the part of the actual signed heat with at least $\lceil n/\log\beta\rceil$ fourth-degree cuts by $6s^3 e^{-n/4}$ in the indicated averaged interpolation at large coupling. All other steps in (5) have their full Wilson weights. The additions at the ends of open slabs vanish at the physical evaluation. Estimate the remaining signed integral with sixth derivatives on almost every interval. No construction or gap yet.
+
 **26 December 2026 UTC.** [SZ204 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/seams204.md) finds an uncancelled zero for the three-length heat in an expansion that switches all interactions of a time step together. This persists in Perron units. Use a different grading for the signed estimate. The series in individual harmonic degrees and continuation in the coupling remain distinct tests.
 
 **26 December 2026 UTC.** [FC204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/caps204.md) bounds the weight of a free end on the full low-energy space exponentially in spatial volume at fixed positive coupling and fixed depth. The proof uses a uniform one-link test inside a star, iterated convolution and the affinity of two open path measures. Check whether the loss creates a surviving singularity of the periodic three-length comparison even after Perron normalization. The open cost alone gives no physical lower.
@@ -895,6 +897,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: HM204 given the Wilson action -> subcubic-heat, exponential upper on the fourth-degree contribution in (2).
 
 - argued: SZ204 given FC204 -> subcubic-heat, failure of the Taylor expansion in the number of occupied whole time steps.
 
@@ -1972,6 +1976,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check the exterior minors, disjoint end variables and one-row slab case in HM204, the endpoint action estimate (6) and the axial reflection for tangential sums. Challenge the order of the averaging at the isotropic evaluation. Check SZ204 at 56fd753f9.
 
 - 26 December 2026 UTC. Check FC204 at 2305161f9, first the tube mixtures in §3 with arbitrary exterior data and the order of the two affinities in §4. Then check SZ204, especially the change of grading and possible cancellation by the middle period.
 

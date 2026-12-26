@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-195-lead
-lease_until: 2026-12-26T04:14:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-196-lead
+lease_until: 2026-12-26T05:14:10Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [Round 196](prior/round196.md). [CS196](../../../../research/mass-gap/ym4d-20261215/followup/crit196.md) pays the conditional covariance at order $\beta$ over a complete Wilson sweep in every order. [MS196](../../../../research/mass-gap/ym4d-20261215/followup/multi196.md) compares the losses on every scalar at every number of sweeps. Use this freedom of order to address the low scalar modes. A fixed physical loss on the transfer predictions remains necessary for this route.
 
 26 December 2026 UTC. [Round 195](../../../../research/mass-gap/ym4d-20261215/followup/sources195.md). Keep the ordinary Wilson sweep comparison, with the derivative of its conditional density included. A single adverse direction is controlled for actual smoothed survivors at the allowed budget. Conditional Wilson wells rule out an every-exterior lower. The separate compact pressure comparison can count rare vacuum directions without requiring vanishing compact heat. Seek the scalar loss and the heat inputs on the same interacting calibration.
 

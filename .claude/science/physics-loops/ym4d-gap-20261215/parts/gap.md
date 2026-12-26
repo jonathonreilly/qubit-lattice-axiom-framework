@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-195-lead
-lease_until: 2026-12-26T04:14:30Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-196-lead
+lease_until: 2026-12-26T05:14:10Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [CS196 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/crit196.md) and [MS196 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/multi196.md). For every order the squared scalar gradient of a sweep output costs at most $C\beta$ times the squared norm lost. On every input the loss in $K$ sweeps is comparable to the form of $KA/(\beta+KA)$, even when the order varies. This removes the extra factor of $\beta$ from the comparison in round 195. Seek a lower on the loss at $K=b^2$ for the stationary predictions of GD119 (7) after every wait, using the first conditional moments that actually regenerate the derivatives. The comparison alone permits an arbitrarily slow Gaussian mode. Matching, vacuum uniqueness and a positive edge remain open.
 
 **26 December 2026 UTC.** [Round 195, the sweep derivative and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources195.md). For every order, the final scalar derivative costs at most $C\beta^2$ times the squared norm lost in one sweep. The improved weight is $\beta^2/(1+\beta s_e)$ at the updated six-staple norm $s_e$. The zero-staple conditional score saturates the larger order. On [HR195](../../../../../research/mass-gap/ym4d-20261215/followup/refresh195.md) 5e374230a4, attack the signed covariance after subsequent projections and loss on the invariant scalar after $b^2$ sweeps. Its gradient coefficients lose norm in $O(\beta)$ sweeps, but omitting the score gives a false scalar inference. In parallel test [TV195](../../../../../research/mass-gap/ym4d-20261215/followup/thermal195.md) on the same calibration for pressure below $\log2$, conditional information and a positive compact median of a separated difference. No unconditional physical contraction, interacting match or vacuum proof.
 
@@ -801,6 +803,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CS196 and MS196 given HR195 §1 and GD119 (7) where used -> matched-edge, finite scalar sweep derivative and multi-sweep loss comparison.
 
 - argued: IS194, RP194, HW194, NP194 and IL194 on their stated Wilson laws, given GD119 for the low classical witness -> matched-edge, integrated exclusions, boundary obstruction and a physical-bridge comparison.
 
@@ -1808,6 +1812,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check CS196 (3)–(9), including the two-plane marginal, weak-staple iteration, reordering of sinks and signed score transport. Check MS196 (1)–(5), especially the common intermediate time and the order of the ordinary and physical limits.
 
 - 26 December 2026 UTC. Independently check [194](../../../../../research/mass-gap/ym4d-20261215/followup/sources194.md), especially the two-direction localization on growing blocks, the descent with arbitrary boundary rows, the end variance and the order of the two signs and periods in the compact comparison.
 

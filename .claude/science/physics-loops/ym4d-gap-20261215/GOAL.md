@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [TS196](../../../../research/mass-gap/ym4d-20261215/followup/stack196.md) keeps a full temporal side, uses one ordered list of differenced signals and measures a single agreement count. [FM196](../../../../research/mass-gap/ym4d-20261215/followup/free196.md) shows why a compact vacuum ratio alone is inadequate. Continue the signed pair return estimate alongside scalar resampling.
+
 26 December 2026 UTC. [FC196 §3](../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md). Keep the rates bounded below in the resampling comparison. A central parity pattern on every even torus kills all staples and the rates proportional to them admit arbitrarily slow invariant states. The shorter-time expansion holds with the floor as well.
 
 26 December 2026 UTC. On [the sweep comparison](../../../../research/mass-gap/ym4d-20261215/followup/multi196.md) 93a957b114, [FC196](../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md) identifies the leading conditional coordinates even at weak staples. The signed scores can restore the diagonal loss. Pursue estimates over changing inputs. [MV196](../../../../research/mass-gap/ym4d-20261215/followup/match196.md) keeps a compact trace difference and compares the first few compact spectral losses to the thermal vacuum. Test which differences of pressures suffice at positive energies.

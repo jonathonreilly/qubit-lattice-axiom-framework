@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [Round 204 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) uses separate endpoint covariances at each length and a stronger field scale to reduce the number of required cuts to $\lceil A n\log^3(2\beta)/\beta^2\rceil$. Bound both remaining terms of (1) together. Section 3 gives an adverse test of keeping just one. The retained Wilson heat, nontrivial total continuum construction, full vacuum simplicity and positive physical edge remain open.
+
 **26 December 2026 UTC.** [OE204 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/ordered204.md) handles consecutive eighth-degree selections with at least one four or six anywhere. Use the ordered suffix mean and put the entire half-score on the outgoing side. Test the all-high contribution and the short anchored sum together in (2). The estimate on the complementary part alone cannot detect a physical gap.
 
 **26 December 2026 UTC.** [IE204 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/isolated204.md) cancels the nonlocal pair term for one internal eighth-degree cut per interval between specified lower degrees. There is a local matrix left. Adjacent eighth degrees inside one interval can differentiate one another's fields. Keep their additional terms when testing the full residual of [GM204 (2)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian204.md) at d3f10d9be.
@@ -903,6 +905,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: Round204 given GM204, IE204 and OE204 -> subcubic-heat, length-dependent variational estimate and a counterexample to discarding one of the remaining terms.
 
 - argued: OE204 given IE204 -> subcubic-heat, signed upper on the anchored tail with consecutive eighth degrees.
 
@@ -1988,6 +1992,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check round 204 (1)–(3), especially the endpoint absorption at the larger variance, the one-row case, length-specific choices on all corners and the two-state control.
 
 - 26 December 2026 UTC. OE204 at 5874ca4b7 needs a check of (5) for the retained pressure in (2). [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/checks204.py) exercise FC, SZ, HM, GM and IE with separate path sums, matrix multiplication, polarization and Gaussian quadrature. They do not certify the analytic estimates or the ordered iteration.
 

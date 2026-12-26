@@ -5,6 +5,8 @@ lease_until: 2026-12-26T10:18:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [BC201 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge201.md) covers bounded spacetime products with the actual face weights. Bound the probability of two accepted transitions with input energies in one common fixed-width interval on two independent copies at the same selected period. It suffices to bound their triangular Fourier average. Pair this with the one-sided heat saving, total thermal identification and independent vacuum test. Exact coincidences lose the test even under vanishing spectator splittings. [EF201](../../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) c9a52b4c10 gives a stronger sufficient row cost.
+
 **26 December 2026 UTC.** [EF201 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) replaces the tilted law by a single period chosen before specifying any mark. Bound the net flow of energy across bins there and the TA200 one-sided heat on a common interacting sequence. The row test can instead use a centered prediction variance. One cold endpoint can cost a square root even with translation symmetry. [CR201](../../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) c38f4840ce has a separate order of limits.
 
 **26 December 2026 UTC.** [CR201 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) tests both signed square insertions at one radius even for unbounded second moments. Under MT200, linear elementary plaquette arrays miss fixed bands at almost every fixed offset of logarithmic running along all integer mesh inverses. A prescribed tuning can be exceptional. On that tuning measure the two pressures for scalars beyond the elementary action. Keep the ordinary thermal order separate.
@@ -863,6 +865,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BC201 given heat, marked collision and common matching premises -> matched-edge, arbitrary bounded spacetime cylinders.
 
 - argued: EF201 given the heat, equilibrium cost, mesh and thermal identification premises -> matched-edge, one Gibbs score at a selected period.
 
@@ -1922,6 +1926,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check BC201 at the two shifted periods, the marked adjoint, adverse controls and fixed-resolution estimate. Check EF201 at c9a52b4c10.
 
 - 26 December 2026 UTC. Check EF201 at the two different mesh periods, the noncommuting exchange and the signed difference with center subtraction. Check CR201 at c38f4840ce.
 

@@ -5,6 +5,8 @@ lease_until: 2026-12-26T08:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [TL199 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/tail199.md) makes the Rényi order variable. Conditional KL cost below a subvolume power on the massless control now has at most polynomially small probability, uniformly in the first-pin reference, under the stated chart estimates. Test references that also see the separate bridge and earlier pin of [RD199 (4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) c039340bf6. Check the same probability and all shifted sign lists on a single selected law. The interacting bound and its spectral identification remain open.
+
 **26 December 2026 UTC.** [RD199 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/redraw199.md) charges the information about the true opposite row left after one fresh posterior draw. The joint prediction on two pins costs no additional power under TS196 (1). Even after a nearer separate bridge observation and an actual earlier pin at comparable distances, the price has order $(s/t)^3$ on the power calibration. Bound the posterior mixture on the interacting calibration, while keeping the prediction loss and the totality requirement. Do not exchange the channel with its reverse. [AL199](../../../../../research/mass-gap/ym4d-20261215/followup/alternative199.md) 702b9ebb1e separately allows rare selections at order two.
 
 **26 December 2026 UTC.** [AL199 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/alternative199.md) allows a rare common selection if its negative log probability plus the order-two cost is subcubic by a power and the stated exterior errors vanish under both selected arms. On the power trajectory no reference gives such a saving, with probability of cost below a sufficiently small multiple of the spatial volume in gap units exponentially small in that volume. Seek a bound for the smaller KL cost. Keep the fresh posterior draw and the unfiltered even-sector tests in [CA199](../../../../../research/mass-gap/ym4d-20261215/followup/coherent199.md) 5c9e42085f. Its sheet control uses adjacent differences of independent sheet signals.
@@ -1886,6 +1888,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check TL199 (1)–(3) for uniformity in the order tending to one, the exceptional set and the change of reference. Check RD199 at c039340bf6.
 
 - 26 December 2026 UTC. Check RD199 (1)–(4) including the averaged first-arm mark, two moving pins, conditional independence of the new bridge, and the two different information subtractions. Check AL199 at 702b9ebb1e including both period ranges.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [SE197](../../../../research/mass-gap/ym4d-20261215/followup/slow197.md) and [SH197](../../../../research/mass-gap/ym4d-20261215/followup/sharp197.md) test the full exterior under every normalized slow row weight. In the power regime the two prediction norms have sharp orders $a^{-4}$ and $a^{-5}$. A surviving word loses a vanishing fraction over a fixed increment after any diverging physical wait. Seek a discriminating upper at the interacting calibration.
+
 26 December 2026 UTC. [RR197](../../../../research/mass-gap/ym4d-20261215/followup/ratio197.md) doubles the shorter trace power of PA197, keeps a complementary trace and controls an exponential moment of the posterior cost. Work on how much is lost in the diagonal smoothing before paying for the full trace.
 
 26 December 2026 UTC. [EX197 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/exterior197.md) handles the conditional expectation on every outside link for a fixed set of magnetic smears. The compact pressure premise is removable for the massless Wilson control even on short physical circumferences. Keep the exact boundary observables and test quantitative decay using the actual projected Gaussian remainder.

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [TP202 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/phase202.md) passes the Gaussian test to almost every component with volume first. A repeated column can find nonconstant bounded readings in rare phases. The four-dimensional normalized action sum loses its reflected signal at typical offsets in the stated shrinking windows. Test other scalars or an exceptional pressure response.
+
 26 December 2026 UTC. [FZ202 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/zeros202.md) uses signed zero densities on a disk with a period-dependent test. Exact cancellation on wide disks fails by the first nonzero Wilson coefficient. Test the smeared signed cost and keep the real Gaussian comparison in parallel.
 
 26 December 2026 UTC. [GC202 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) uses degree-dependent Gaussian scores on one crossing. This bypasses the distant-pair cost for row polynomials with controlled derivative sums. Attack the curvature itself, and keep the direct two-copy test for expensive words.

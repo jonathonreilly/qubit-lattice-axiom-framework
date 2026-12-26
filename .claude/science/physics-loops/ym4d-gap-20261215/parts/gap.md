@@ -5,6 +5,8 @@ lease_until: 2026-12-26T11:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [TP202 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/phase202.md) takes the one-sided heat hypothesis on arbitrarily large sizes at each fixed cutoff. Bound it and obtain a nonvanishing column response on the same sequence. Retain [FZ202](../../../../../research/mass-gap/ym4d-20261215/followup/zeros202.md) 8cbd2107a3 as a distinct all-phases test under FR62. Challenge the signed cancellation estimate on the true Wilson measure. A prescribed scalar tuning can still be exceptional.
+
 **26 December 2026 UTC.** [FZ202 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/zeros202.md) bounds the doubled pressure by a signed root test per spatial volume. Bound that integral at logarithmic running, allowing the harmonic smoothing of §4. Wide disks cannot have exact density cancellation, and the power-window control forces a lower even on the smeared cost at its own scale. [GC202](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) cf4a5be04c leaves the one-sided heat cost and moving derivative price.
 
 **26 December 2026 UTC.** [GC202 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) gives a finite step-one curvature bound without a distant-pair or small total entropy hypothesis. On one interacting tuning bound the one-sided heat integral by a strict subvolume power. For full coverage compare fixed-coupling thermal limits and their phases. Keep the derivative cost for moving words and test a nonzero signal in the same phase. No full match or gap is established.
@@ -873,6 +875,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TP202 given PH70, CU52 and the repeated heat upper -> matched-edge and matched-vacuum in selected phases. Its scalar exclusion uses M19.1, SQ160i, LS191 and the stated reflections.
 
 - argued: FZ202 given PH35 contact, signed discrepancy and the FR62 phase premises -> force-rate, doubled pressure and two obstructions.
 
@@ -1942,6 +1946,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check TP202, particularly the change of order of limits, the essential supremum over phases, both pressure secants and the extension of LS191 to Gibbs phases. Check FZ202 at 8cbd2107a3.
 
 - 26 December 2026 UTC. Check FZ202 at the origin and endpoint, multiplicities, period-dependent harmonic probes and order of limits. Check GC202 at cf4a5be04c.
 

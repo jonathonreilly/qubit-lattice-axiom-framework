@@ -5,6 +5,8 @@ lease_until: 2026-12-26T13:14:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [OK204b (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/kernel204b.md) uses the exact nonnegative integration weight of the moving derivative. It improves the exponent and the polynomial gapped control in RJ204b now passes, while the massless power diagonal still fails. Bound the weighted positive part only after combining the signed contributions of all high orders. Retain the totality requirement in [CB204 §5](../../../../../research/mass-gap/ym4d-20261215/followup/critics204b.md) 780e1e6334.
+
 26 December 2026 UTC. [CB204 (1), (4), (6) and §5](../../../../../research/mass-gap/ym4d-20261215/followup/critics204b.md) use perpendicular reflections to isolate two centered extreme times. The bound excludes more bounded disjoint path readings and gives conditional vacuum simplicity on a total matched family of finitely many bounded physical boxes with controlled rank and amplitude, even with unbounded relative drift. Find a nonzero total match on these same phases. Continue the ordinary heat test of [IN204 (2)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/inside204b.md) 2435180858.
 
 26 December 2026 UTC. [IN204 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/inside204b.md) continues the three-period difference from a real interval. The two coupling paths leave only a narrowing region of signed charges after an exponential error at each fixed mesh. Estimate their sum in (3) on overlapping windows. The avoided crossing shows why estimating individual magnitudes fails even at a gapped endpoint. Keep [RJ204b](../../../../../research/mass-gap/ym4d-20261215/followup/jets204b.md) 5f5d9be339 as a real alternative.

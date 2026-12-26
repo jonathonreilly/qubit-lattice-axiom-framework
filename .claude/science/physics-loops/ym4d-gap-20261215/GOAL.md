@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [SP203 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/sparse203.md) excludes sparse bounded path readings at any fixed positive buffer on the indicated ergodic limits. Seek denser networks or controlled unbounded normalizations. [SF203](../../../../research/mass-gap/ym4d-20261215/followup/shell203.md) retains a larger family on the thermal diagonal.
+
 26 December 2026 UTC. [HT203 (1)–(3)](../../../../research/mass-gap/ym4d-20261215/followup/heat203.md) prices exiting paths exponentially by a stopped walk. Estimate the signed three-period response of the retained scalar. A positive rate for the exits alone is compatible with slow modes.
 
 26 December 2026 UTC. [HS203 (1)–(7)](../../../../research/mass-gap/ym4d-20261215/followup/outside203.md) compares many nonlinear block readings to independent normals against the exterior. Look outside this class for a match at typical offsets, or establish excess variance on an exceptional tuning.

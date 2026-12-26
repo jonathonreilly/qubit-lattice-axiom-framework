@@ -5,6 +5,8 @@ lease_until: 2026-12-26T02:14:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [CS193 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/curl193.md) strengthens [HC193 and BG193](../../../../../research/mass-gap/ym4d-20261215/followup/bochner193.md) 5bda844a54 to $\limsup\beta/\log N<1/6$ on the specified trajectories. With $N$ spatial sites the exceptional projection is exponentially small in a power of $N$ in **every** stationary slow band. The two-step calculation controls the change of measure. The pointwise test uses the spatial potential and can select a different invariant function at each row. Keep integrated estimates on the true stationary interval, particularly [GD119 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/singular119.md). No physical gap or vacuum proof.
+
 **26 December 2026 UTC.** [HC193 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/curvature193.md) and [BG193 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/bochner193.md). On the stated growing tori, negative horizontal curvature survives the cost of realizing an invariant test function. The pointwise $\Gamma_2/\Gamma$ infimum is at most $-c\beta$ with high probability under the specified logarithmic bounds, even with the color Laplacian lower bound. The function is chosen at the point. Do not discard an integrated inequality. Next test the weight of these configurations in every slow state, distinguishing the spatial potential from the stationary row potential.
 
 **26 December 2026 UTC.** [AG193 (1), (6)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/green193.md). The unshifted fundamental and adjoint color inverse has exponential decay in spatial distance on scale $O(\sqrt{1+\beta})$ in each fixed moment on every slow state. This holds also on the common Gaussian cut of LG192. Conditioning away sufficiently small box eigenvalues there and on the physical rows costs $o(1)$ on the optimal physical-increment contraction after any wait and on the logarithmic-period log heat, with the stated choices. Test the remaining horizontal scalar response against negative curvature, keeping the gauge projection separate. No physical contraction, total match or vacuum result.
@@ -769,6 +771,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CS193 given CL193, HC193 and BG193 -> matched-edge, negative pointwise invariant curvature on all slow bands.
 
 - argued: HC193 and BG193 given CL193 for the simultaneous event -> matched-edge, pointwise curvature obstruction on invariant tests.
 
@@ -1770,6 +1774,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check [CS193](../../../../../research/mass-gap/ym4d-20261215/followup/curl193.md) on the compact curl, repeated edges in the walk deformation, tree gauges inside a fixed two-step bridge and transfer to arbitrary slow states.
 
 - 26 December 2026 UTC. Independently check [HC193](../../../../../research/mass-gap/ym4d-20261215/followup/curvature193.md) and [BG193](../../../../../research/mass-gap/ym4d-20261215/followup/bochner193.md), including six-face probabilities, multiple incidences, the stabilizer, Hessian completion and the two distinct integration laws.
 

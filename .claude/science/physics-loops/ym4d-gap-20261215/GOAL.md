@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-200-lead
-lease_until: 2026-12-26T09:16:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-201-lead
+lease_until: 2026-12-26T10:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [CR201](../../../../research/mass-gap/ym4d-20261215/followup/critic201.md) controls elementary plaquettes at typical offsets. Try scalar responses to the two signed homogeneous squares. A surviving centered scalar must pay a definite pressure at the stated radius.
 
 26 December 2026 UTC. [Round 200](../../../../research/mass-gap/ym4d-20261215/followup/sources200.md) averages over energy intervals with the actual hotter conditional weights. Seek a positive signed mean after the geometric number of transitions, retaining the one-sided heat bound. If repeated transitions erase that mean, keep the compact conditional route and the scalar match as distinct tests.
 

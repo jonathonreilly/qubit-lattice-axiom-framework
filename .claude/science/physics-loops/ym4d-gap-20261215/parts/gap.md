@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
 lead: OpenAI/GPT-6.3-Astra/max gap-20261215-194-lead
-lease_until: 2026-12-26T03:18:00Z
+lease_until: 2026-12-26T03:15:30Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [194 evidence, sources and decision](../../../../../research/mass-gap/ym4d-20261215/followup/sources194.md). The integrated estimate (6) leaves a single possible unstable line on each tested patch. Test its overlap with an exact low invariant gradient on long ordinary periods at fixed spatial size. Bound the signed response across the retained regions of [IL194](../../../../../research/mass-gap/ym4d-20261215/followup/island194.md) 4ed9d2a53d without discarding weak extended modes. On the actual SG194 rectangles attack the compact log heat and conditional information together. A massless convex law passes the curvature exclusions and fails the information test. No uniform physical loss, interacting total match or vacuum proof.
 
 **26 December 2026 UTC.** [IL194 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/island194.md). On the actual transfer over a fixed physical interval, one sufficiently negative direction in each of many connected cells costs exponentially in the number of cells, uniformly in both end rows. Excluding such clusters changes the optimal survivor ratio by at most the stated additive error after top normalization. In the illustrative logarithmic running regime every remaining island has vanishing physical diameter. Next control the sign and response between islands, including the small negative part outside. A free massless field has no adverse islands. Keep [SG194](../../../../../research/mass-gap/ym4d-20261215/followup/sg194.md) 51152f6bde as a separate thermal route. No physical lower, nonzero matching or vacuum proof.
 
@@ -785,6 +787,10 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: IS194, RP194, HW194, NP194 and IL194 on their stated Wilson laws, given GD119 for the low classical witness -> matched-edge, integrated exclusions, boundary obstruction and a physical-bridge comparison.
+
+- argued: SG194 given IP191, MX46, TR42, AD48, MAT50 and its two upper bounds with the stated matching -> matched-edge, open positive band and conditional vacuum test.
 
 - argued: CS193 given CL193, HC193 and BG193 -> matched-edge, negative pointwise invariant curvature on all slow bands.
 
@@ -1788,6 +1794,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check [194](../../../../../research/mass-gap/ym4d-20261215/followup/sources194.md), especially the two-direction localization on growing blocks, the descent with arbitrary boundary rows, the end variance and the order of the two signs and periods in the compact comparison.
 
 - 26 December 2026 UTC. Independently test the [common threshold](../../../../../research/mass-gap/ym4d-20261215/followup/sources193.md#a-common-spectral-threshold-under-replication) against correlated test vectors, a duplicated sample and an invisible sign.
 

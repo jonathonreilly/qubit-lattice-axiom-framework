@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. On [the sweep comparison](../../../../research/mass-gap/ym4d-20261215/followup/multi196.md) 93a957b114, [FC196](../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md) identifies the leading conditional coordinates even at weak staples. The signed scores can restore the diagonal loss. Pursue estimates over changing inputs. [MV196](../../../../research/mass-gap/ym4d-20261215/followup/match196.md) keeps a compact trace difference and compares the first few compact spectral losses to the thermal vacuum. Test which differences of pressures suffice at positive energies.
+
 26 December 2026 UTC. [Round 196](prior/round196.md). [CS196](../../../../research/mass-gap/ym4d-20261215/followup/crit196.md) pays the conditional covariance at order $\beta$ over a complete Wilson sweep in every order. [MS196](../../../../research/mass-gap/ym4d-20261215/followup/multi196.md) compares the losses on every scalar at every number of sweeps. Use this freedom of order to address the low scalar modes. A fixed physical loss on the transfer predictions remains necessary for this route.
 
 26 December 2026 UTC. [Round 195](../../../../research/mass-gap/ym4d-20261215/followup/sources195.md). Keep the ordinary Wilson sweep comparison, with the derivative of its conditional density included. A single adverse direction is controlled for actual smoothed survivors at the allowed budget. Conditional Wilson wells rule out an every-exterior lower. The separate compact pressure comparison can count rare vacuum directions without requiring vanishing compact heat. Seek the scalar loss and the heat inputs on the same interacting calibration.

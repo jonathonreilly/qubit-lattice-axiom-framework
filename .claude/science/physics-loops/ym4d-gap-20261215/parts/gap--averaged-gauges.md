@@ -5,6 +5,8 @@ lease_until: 2026-12-26T16:35:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [SV208b (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/survivor208b.md) treats arbitrary unit row states **after any wait**, even if concentrated on rare wall values. On stationary cylinders a unit losing only $\epsilon$ in return over $n=\lceil hm\rceil$ steps is predicted with mean squared error $C\epsilon$ from all-time spatial grid walls and central readings in exceptional cells. This uses a per-cell Wilson action test and tensorization on every disclosed record, without a bound on the finite spatial volume. Mesh $r+1$ may grow like a small multiple of $(\log m)^{1/6}$ for logarithmic running. The finite-wall version has an aspect condition. The remaining work is to bound how much one surviving signal can be recovered from every translated grid, keeping the exceptions. An extra static wall sign can pass every estimate so far. The power control and the full conditional heat comparison remain separate.
+
 26 December 2026 UTC. [AP208b (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/angular208b.md) removes the sign restriction on the Maxwell scalar filters of [the pole construction](../../../../../research/mass-gap/ym4d-20261215/followup/poles208b.md) at 3f4ed1d65d. Bounded separated norms of one mixed product in the axial orientations at one radius preclude every positive lower edge for this nonzero scalar class. At radii tending to zero a dyadic bound with exponent $A$ forces a polynomial limiting filter of degree at most $(A-8)/4$. This uses a fixed-stage diagonal on the separate power trajectory. On the interacting trajectory test products before declaring a matched set total. No such angular representation there has been obtained.
 
 26 December 2026 UTC. [TB208b (5)–(10), §9](../../../../../research/mass-gap/ym4d-20261215/followup/tube208b.md) gives exponentially small mean conditional chi-square for the **entire** central row versus an unrestricted remote exterior given the Poisson displays and the intervening spatial walls. Dyadic cubes of side $R$, $R^3\le c\log m$, are allowed at all couplings on GT176i. The estimate includes directions chosen after seeing the records with conditional unit second norms. It does not control globally normalized directions selected on exceptional wall values. For them (7) gives a local raw-norm comparison with explicit tilt cost. At the periods of SC207 the remaining test is just the weighted covariance of the forecasts from the two wall records in (2), on the actual shared posterior. Bound that covariance uniformly in physical units after arbitrarily long waits, or show which wall directions prevent it. A shared sign defeats any inference from the conditional estimate alone. The massless control requires the second term.
@@ -14,6 +16,8 @@ lease_until: 2026-12-26T16:35:00Z
 26 December 2026 UTC. [AG208b (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/gauge208b.md) improves the all-coupling exchange exponent of SC178i from a cost in the exponent of order $R^6$ to $R^3$ on dyadic cubes, assuming the rectangle tails of GT176i. The normalized common Gaussian labels permit $R$ both below and above $\sqrt\beta$. Retain the faster estimate on the smaller cubes of SC178i (2). For $R^3\le c\log m$, the direct conditional term is now cheap on physical intervals, uniformly on the actual wall average. Price the second term in the conditional covariance identity for the two PC207 displays, namely the covariance of the two predictions from the same wall. A hidden common label can defeat the conclusion even if the direct term vanishes. The physical exponential for [SC207](../../../../../research/mass-gap/ym4d-20261215/followup/offset207.md), interacting total matching, simple vacuum and positive physical edge remain open. [Incoming handoff](gap.md), [pressure work](gap--pressure-jets.md).
 
 ## Obligations
+
+- argued: SV208b given TM138 and paired exchanges -> arbitrary normalized stationary row survivors
 
 - argued: AP208b given the fixed-stage Maxwell comparison and mixed bounds -> classification of the scalar filtered two-point limits
 
@@ -27,6 +31,8 @@ lease_until: 2026-12-26T16:35:00Z
 - open: matched-total -> unique vacuum and physical lower edge
 
 ## Requests
+
+- Check (4), the conditional product on all-time walls, and removal of the exceptional central readings in SV208b (8)–(9).
 
 - Check isolation of harmonic degrees, primitive growth and the finite list of mixed tests in AP208b.
 

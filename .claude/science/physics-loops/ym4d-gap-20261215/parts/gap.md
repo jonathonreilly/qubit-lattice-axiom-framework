@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [SZ204 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/seams204.md) finds an uncancelled zero for the three-length heat in an expansion that switches all interactions of a time step together. This persists in Perron units. Use a different grading for the signed estimate. The series in individual harmonic degrees and continuation in the coupling remain distinct tests.
+
 **26 December 2026 UTC.** [FC204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/caps204.md) bounds the weight of a free end on the full low-energy space exponentially in spatial volume at fixed positive coupling and fixed depth. The proof uses a uniform one-link test inside a star, iterated convolution and the affinity of two open path measures. Check whether the loss creates a surviving singularity of the periodic three-length comparison even after Perron normalization. The open cost alone gives no physical lower.
 
 **26 December 2026 UTC.** [Round 204, tests 5–7](../prior/round204.md). The diagonal length comparison loses even before the end terms. The ratio of the first two moments cannot force a rank outside RW180i's window. Test the actual signed heat by summing all interactions on each occupied time step before expanding in the number of such steps. Check finite free boundaries against the true vacuum even in Perron units. Reject this expansion if an uncancelled singularity intervenes.
@@ -893,6 +895,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SZ204 given FC204 -> subcubic-heat, failure of the Taylor expansion in the number of occupied whole time steps.
 
 - argued: FC204 given the Wilson transfer -> subcubic-heat, a limitation of finite-depth free ends. No bound on the signed periodic heat yet.
 
@@ -1968,6 +1972,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check FC204 at 2305161f9, first the tube mixtures in §3 with arbitrary exterior data and the order of the two affinities in §4. Then check SZ204, especially the change of grading and possible cancellation by the middle period.
 
 - 26 December 2026 UTC. Check round 202 (1) including the untransferred charges and the order of limits. Check TP202 at e6a6d6a8cc with its coarse-mesh interval clarification.
 

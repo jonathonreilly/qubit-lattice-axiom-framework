@@ -1989,6 +1989,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Requests
 
+- 26 December 2026 UTC. OE204 at 5874ca4b7 needs a check of (5) for the retained pressure in (2). [Finite checks](../../../../../research/mass-gap/ym4d-20261215/followup/checks204.py) exercise FC, SZ, HM, GM and IE with separate path sums, matrix multiplication, polarization and Gaussian quadrature. They do not certify the analytic estimates or the ordered iteration.
+
 - 26 December 2026 UTC. Check IE204 at cce0721b5 for OE204. Rebuild the ordered chain with a single lower degree, verify (4) works for every subset and track which Gaussian derivative hits which field.
 
 - 26 December 2026 UTC. Check GM204 at d3f10d9be for IE204. In IE204 test the gauge projection at eight, the analytic dependence on all marks, the covariance subtraction in (5) and the two Gaussian score terms in (6).

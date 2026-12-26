@@ -5,6 +5,8 @@ lease_until: 2026-12-26T05:14:10Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [Round 196, evidence and next test](../../../../../research/mass-gap/ym4d-20261215/followup/sources196.md). Even two massless fields acquire a small agreement-count divergence after logarithmically many independent replicas. Recovering the original mean takes a root that loses the power saving. Work on **one** copy of [TS196 (9)](../../../../../research/mass-gap/ym4d-20261215/followup/stack196.md) 751dee4375. Sum the squared conditional means of the pair signs at the common reflection cuts with their actual prefix before bounding individual terms. Seek a subcubic moment on the same calibration as the spatial pressure, relative vacuum and median tests. Keep the clipped generator of FC196 1c4548f346 as a separate attack through the physical number of updates. Nontrivial matching, simplicity and a positive physical edge remain open.
+
 **26 December 2026 UTC.** [TS196 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/stack196.md) uses only a spatial pressure difference with the long time side retained, plus a subcubic bound on the divergence of a count against the fair binomial, for the open positive-energy band. The count is generated on one Wilson torus. Test its second moment by summing the reflected pair residuals in (9) with their actual common prefix. [FM196](../../../../../research/mass-gap/ym4d-20261215/followup/free196.md) gives logarithmic exponent three for the same count on two massless free fields even though they pass the compact spectral ratio. Keep [MV196](../../../../../research/mass-gap/ym4d-20261215/followup/match196.md) 7052f556da for a separate vacuum and nontriviality test. Neither the pressure and agreement estimates nor a nontrivial total interacting construction has been proved.
 
 **26 December 2026 UTC.** [FC196 (9)–(11) and the simultaneous zero-staple test](../../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md). The squared norm of the resampling generator applied to the smoothed survivor is $O(\xi d/\beta)$ when each rate is $\max(s_i,1/48)$. The resulting linear displacement expansion at $t\xi=o(1)$ cannot reach $b^2$ since $b^2\xi$ diverges. With rates $s_i$ alone the centered invariant infimum is zero even on fixed even tori. Keep the floor. Estimate the energy of the evolving scalar up to $b^2$ or its low spectral tail. No transfer gap or absence of one follows from the auxiliary counterexample.
@@ -809,6 +811,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: Round196 (1) given TS196 definitions -> matched-edge, exact cost and failure of the growing-replica agreement shortcut.
 
 - argued: TS196 given SG194 (3)–(4), IP191 (4) and its stated upper bounds and matching where required, FM196 on the specified Gaussian comparison -> matched-edge, spatial pressure and private signs with a massless discrimination test.
 
@@ -1824,6 +1828,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check the replication test in round 196, including conditional signs, full field independence and recovery of one-copy bounds.
 
 - 26 December 2026 UTC. Independently check TS196 on the full Wilson law, especially the long transverse side, sign history and moving reflection gaps. For FM196 verify the subtraction, growing stack and order of the fixed-time and physical limits.
 

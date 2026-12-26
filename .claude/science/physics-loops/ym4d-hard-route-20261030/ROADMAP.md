@@ -31,17 +31,15 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 | Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (filed, parked, library/opus56-no-new-light.md) -> 2653 stacked failures (running) |
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
 | Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next) -> 2628 and the older queue |
-| Gemini 4 Neon | 2655 literature on emergent photons, the sign and twisted tori (sources only, no proofs) |
-| Astra 6.3 max, Mac mini (new week began 25 December 23:16 UTC) | 2654 its own choice (2656, the check of Theorem S, is filed: it holds) |
-| Astra 6.3 max, laptop (new week began 25 December, about 23 UTC) | 2658 shape of the space of fields |
-| Later | 2657: a new look at a four-dimensional copy of the two-dimensional commutator trick (rows 1011, 1013, 1016), if Astra does not choose it or something better |
+| Astra 6.3 max, Mac mini, side by side | 2654 its own choice; 2655 literature on emergent photons (moved from Neon); 2657 a four-dimensional counterpart of the 2D proofs; 2661 try to refute the gap; 2662 cross order-one coupling |
+| Astra 6.3 max, laptop, side by side | 2658 shape of the space of fields; 2659 what the exact weight knows; 2660 blank page |
 
 **Checks (owner, 25 December: no compute on repeated verification passes when the attack does not move us toward the gap).** A result gets one check, by a model other than the author, and only when an attack is about to build on it. Everything else is filed as NOT CHECKED. A job uses at most one referee of its own. Taken out of the queues for this reason: 2643 (Theorem W7), 2607, and the third round of 2645. The two re-readings 2630 and 2636 moved to the end.
 
 ## 4. Pacing
 
-- One job at a time for each model on each machine. The only exception is the check 2656 beside row 2654 on the Mini.
-- Both Astra accounts were reset on 25 December and follow the same line to 90% at the end of their seven days.
+- One job at a time for each model on each machine, except Astra while its line is off.
+- **Astra, 26 December (owner: full use on both machines, because more resets are expected).** A tracker site reports that a second reset was announced for 26 December, 16:00 Pacific. Until the reset the pace line is off and several jobs run side by side. When the reset arrives, the steady line to 90% over seven days applies again by itself.
 - Claude and Astra: a job starts only when the week's use is on or below a straight line. The line ends at 60% on the laptop, which the owner uses too, at 90% on the Mini, and at 90% for Astra. A Claude job that gets six points ahead of the line is paused and continues later.
 - On the Mini the daily scan, the paper reading and the outside Astra thread now follow the same line minus ten points, so that roadmap jobs come first.
 - Google: Carbon and Neon share one weekly pool. On 25 December at 13:30 UTC 21% of it was left, until 29 December 23:03 UTC. A session starts only on or below a straight line from there to 97% used at the reset, which is about 4 points a day. After the reset a new line starts. So the Neon reading (row 2655) will probably run after the reset.

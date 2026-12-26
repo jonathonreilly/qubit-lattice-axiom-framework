@@ -4,12 +4,12 @@
 # A job is finished when its outfile has a line RESULT:, or after 4 sessions. A file "pause" here holds the queue.
 export PATH=/opt/homebrew/bin:$HOME/.npm-global/bin:$HOME/.local/bin:$PATH
 Q=$HOME/ym4d-lead/astra-laptop; log(){ print "[$(date -u +%FT%TZ)] $*" >> $Q/runs.log; }
-mkdir $Q/.lock 2>/dev/null || exit 0; trap 'rmdir $Q/.lock' EXIT; trap 'exit 1' INT TERM HUP
+mkdir $Q/.lock$1 2>/dev/null || exit 0; trap 'rmdir $Q/.lock$1' EXIT; trap 'exit 1' INT TERM HUP
 usage(){ for f in $(ls -t $HOME/.codex/sessions/*/*/*/rollout-*.jsonl 2>/dev/null | head -30); do
     x=$(grep -o '"used_percent":[0-9.]*,"window_minutes":10080,"resets_at":[0-9]*' $f | tail -1)
     [[ -n $x ]] && { print -- $x | sed -E 's/"used_percent":([0-9.]*),.*"resets_at":([0-9]*)/\1 \2/' > $Q/astra.now; break; }; done; }
 while :; do
-  row=; while read -r a b c; do [[ -n $c && -d $Q/$b && ! -e $Q/$b/run.done ]] && { row=$a; W=$Q/$b; O=$W/$c; break; }; done < $Q/queue.txt
+  row=; while read -r a b c; do [[ -n $c && -d $Q/$b && ! -e $Q/$b/run.done ]] && { row=$a; W=$Q/$b; O=$W/$c; break; }; done < $Q/queue$1.txt
   [[ -z $row || -e $Q/pause ]] && { sleep 120; continue; }
   while :; do usage; g=$(python3 $HOME/ym4d-lead/opus-laptop/pace.py $(<$Q/astra.now) 90); [[ $g == GO* ]] && break; sleep 600; done
   i=1; while [[ -e $W/run-$i.jsonl ]]; do i=$((i+1)); done

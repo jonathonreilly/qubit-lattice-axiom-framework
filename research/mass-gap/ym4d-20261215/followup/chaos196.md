@@ -111,3 +111,73 @@ After multiplication by $s_i$ the weak score error improves to $C\eta d$. Use (6
 If a sequence has $\|v\|^2$ comparable to $d$, (5) makes $\|(s_i v_i)_i\|^2$ comparable to $d$ as well. The score sum in (4) then has this order. No such premise is used in (1)–(4). None of these conclusions provides the needed physical contraction or an interacting total match or simple vacuum. Independent and formal checks remain open.
 
 [Finite controls](chaos196.py) compare two round-sphere quadrature orders for the exact tangent projection, the mixed score including its pole component and the sign in density conjugation. A matrix test removes one of the two mixed directions. These tests do not verify the asymptotic bound or physical scaling.
+
+## 3. The sum of the weighted one-link changes
+
+Put $L=\sum_i s_i Q_i$ in this section. This bounded operator at each fixed period is nonnegative and self-adjoint since $P_i$ commutes with $s_i$. Each rate $s_i$ is a bounded Lipschitz function of the other links. Under the same assumptions,
+$$
+              \boxed{\displaystyle \|LF\|^2\le C\xi d/\beta.}               \tag{9}
+$$
+In particular $E_{L,F}(\lambda\,1_{\lambda\ge r})\le C\xi d/(\beta r)$ for $r>0$ by the spectral theorem, where $E_{L,F}$ means integration against the vector spectral measure. The total weighted form is $\langle F,LF\rangle=\beta^{-1}(\|v\|^2+O(\xi d))$ by (1), its proof with the bounded weights retained, and (5). Neither estimate assumes a relative lower on $\|v\|^2$.
+
+Expand $\beta\|LF\|^2$ into ordered pairs. Distinct nonadjacent $i,j$ have commuting projections. Their rates commute with both and the $j$ conditional law is independent of $x_i$. Their total contribution is
+$$
+ \beta\sum_{i\ne j,\ i\not\sim j} E s_i s_j |Q_i Q_jF|^2
+         \le C\sum_{i\ne j,\ i\not\sim j}\|Q_jv_i\|^2\le C\xi d .
+$$
+This uses the conditional estimate $\beta s_i P_i|Q_i G|^2\le C P_i|\nabla_i G|^2$ at every staple strength and [HR195 (5)](refresh195.md).
+
+Let $G_i=s_i Q_iF+\sum_{j\sim i}s_jQ_jF$. In frames,
+$$
+ \nabla_i G_i=s_i v_i+\sum_{j\sim i}
+   \left(s_j\beta C_{ij}+s_jQ_j v_i+(\nabla_i s_j)Q_jF\right).
+$$
+Thus $\sum_i\|\nabla_i G_i\|^2\le C\xi d$ by (4), HR195 (1),(5) and bounded degree. Lipschitz rates use weak derivatives. For this short sum the first-order approximation gives
+$$
+  \left|\beta\sum_i\langle s_i Q_i F,G_i\rangle
+                     -\sum_i\langle v_i,\nabla_i G_i\rangle\right|
+                                                        \le C\xi d .        \tag{10}
+$$
+Indeed replace $Q_iF$ by $1_{s_i\ge1/48}(a_i p_i)\cdot x_i$. The squared error sums to $C\xi d/\beta$ by the proof of (1) before normalization. It is conditionally centered, so pair it with $Q_iG_i$ and use weighted conditional Poincaré. The resulting error is at most
+$C\sqrt{\xi d}(\sum_i\|\nabla_i G_i\|^2)^{1/2}$. The tangent term integrates exactly to $\langle 1_{s_i\ge1/48}a_i,\nabla_i G_i\rangle$ by conditional integration by parts. Replacing that coefficient by $v_i$ costs the same order by (5) and HR195 (5).
+
+It is important to keep the signs when evaluating the second sum of (10). The terms with $Q_jv_i$ contribute $\sum_{i\sim j}E s_j|Q_jv_i|^2=O(\xi d)$. The differentiated rates cost $O(d/\sqrt\beta)$ by Cauchy and HR195 (1). Replacing $s_i I$ by $H_{ii}$ in the diagonal pairing costs $O(\xi d)$ by splitting $v_i=a_i+Q_iv_i$, the conditional bound $s_iP_i(1-p_i\cdot x_i)\le C/\beta$ and HR195 (5).
+
+For the remaining pairs replace $s_j\beta C_{ij}$ by $H_{ij}v_j$ **in the pairing with $v_i$**. On weak staples at $j$, both $v_i$ and $v_j$ have total squared cost $O(\eta d)$ there by (5), summed over the bounded neighbor list. The weighted score has that bound by (6). On strong staples the radial term of (8) costs $O(d/\sqrt\beta)$ when paired. To compare the tangent term $H_{ij}(p_j)a_j$ with $H_{ij}v_j$, replace $H_{ij}$ by $H_{ij}(p_j)$ first in the latter pairing. The row variation has norm at most $C|x_j-p_j|$. Split each of $v_i,v_j$ into $P_j$ and $Q_j$ parts. With at least one $P_j$ part, conditional cap concentration on that part and Cauchy on the other cost $O(d/\sqrt\beta)$ after summing. Two $Q_j$ parts cost $O(\xi d)$ by HR195 (5). Once the row is frozen at the pole the remaining error contains $Q_jv_j$, so only $Q_j v_i$ pairs with it, again at cost $O(\xi d)$. This proves
+$$
+          \operatorname{Re}\sum_i\langle v_i,\nabla_iG_i\rangle
+                      = E\langle v,Hv\rangle + O(\xi d).
+$$
+Finally the Hodge identity bounds $E\langle v,Hv\rangle$ above by $Q(v)/\beta\le\alpha d/\beta$ from [IR195 (4)](isolate195.md). As $\alpha/\beta\le C\xi$ and $\beta^{-1/2}\le C\xi$, this proves (9).
+
+For the continuous-time conditional updates with these rates, the exact spectral inequality $0\le x-1+e^{-x}\le x^2/2$ now gives
+$$
+ \left|\langle F,(I-e^{-tL})F\rangle-\frac{t}{\beta}\|v\|^2\right|
+                         \le C(t+t^2)\xi d/\beta,\qquad t\ge0 .             \tag{11}
+$$
+This resolves short times $t\xi=o(1)$ in units of the allowed initial energy. The required long physical scale can greatly exceed this range. The clock in (11) governs resampling of the classical field, not the time translation of the physical states.
+
+The same estimates (9) and (11) hold with $L$ replaced by $L_r=\sum_i r_i Q_i$, $r_i=\max(s_i,1/48)$. Indeed write $\delta_i=r_i-s_i$. The weighted form changes by at most $C\eta d/\beta$ using (6). In the squared norm of $(L_r-L)F$, ordered pairs at graph distance at most two cost at most $C\eta d/\beta$ by Cauchy, bounded incidence and (6), since each $\delta_i$ vanishes off the weak event. For more distant pairs the term is $E\delta_i\delta_j|Q_i Q_j F|^2$. The link $j$ shares no face with $i$ or the chosen $y(i)$, so by [HR195 (2)](refresh195.md) on the pair $i,y(i)$ applied to $Q_jF$ it is at most
+$$
+       (C/\beta)\big(\|Q_j v_i\|^2+\|Q_j v_{y(i)}\|^2\big).
+$$
+This sums to $C\xi d/\beta$ by HR195 (5). This argument avoids assuming a $1/\beta$ Poincaré constant on a single weak link. Now $1/48\le r_i\le6$, so the form comparison with the unweighted resampling sum is uniform on all scalars. No uniform comparison from below by the unclipped rates is required.
+
+[Finite controls](chaos196plus.py) test the ordered-pair separation and both resampling clocks in a discrete restriction to central links. The Gaussian control has exact signed cancellation at the low frequency. Neither tests the whole Wilson law or proves (9).
+
+### Why the positive floor in the rates matters
+
+At every fixed finite even-sided Wilson torus in this note and every fixed finite $\beta>0$ the operator $L$ with rates $s_i$ has **zero** centered invariant Rayleigh infimum. Use coordinates $x$ modulo the side lengths and the central links
+$$
+                 U_i(x)=(-1)^{x_i\sum_{j\ne i} x_j} I .
+$$
+The sign of the $ij$ plaquette is $(-1)^{x_i+x_j}$ since the two transverse differences are $x_i,x_j$ modulo two. At each link the two incident faces in any one transverse direction have opposite signs. All six-staple sums vanish simultaneously. Parities are consistent at the periodic seams.
+
+Take $E_\epsilon=\{\max_i s_i<\epsilon\}$. This invariant open set has positive probability and its probability tends to zero. For a fixed link an adjacent link can give exact cancellation only at a single point on its Haar sphere conditional on all others, and the Wilson density is strictly positive and continuous. For $f=1_{E_\epsilon}$ and $M$ links,
+$$
+ \frac{\langle f,L f\rangle}{\operatorname{Var} f}
+       \le\frac{M\epsilon}{1-\mu(E_\epsilon)} .
+$$
+Each $s_i$ commutes with $P_i$, so each energy costs at most $E s_i f^2$. Centering changes no energy. Smooth invariant bumps supported there give the same bound by Cauchy. In contrast the positive floor and [MS196 (2)](multi196.md) imply a positive centered infimum at each fixed torus by compact ellipticity. Use only the latter for a uniform lower-bound attempt.
+
+This exhibits actual arbitrarily slow rare states of the **auxiliary** dynamics, without producing any slow level of the physical transfer. Nor can the short-time expansion (11) be extrapolated to that target. At $b\ge R_0$ already $b^2\xi\ge K^2\log^3(2+\beta)$ in the notation of HR195. Next control the energy in (11) for the evolving clipped dynamics through time $b^2$, or bound the spectral mass remaining below $1/b^2$ on the same witnesses.

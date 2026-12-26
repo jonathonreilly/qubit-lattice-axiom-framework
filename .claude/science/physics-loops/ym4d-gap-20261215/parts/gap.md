@@ -5,6 +5,8 @@ lease_until: 2026-12-26T05:14:10Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [FC196 (9)–(11) and the simultaneous zero-staple test](../../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md). The squared norm of the resampling generator applied to the smoothed survivor is $O(\xi d/\beta)$ when each rate is $\max(s_i,1/48)$. The resulting linear displacement expansion at $t\xi=o(1)$ cannot reach $b^2$ since $b^2\xi$ diverges. With rates $s_i$ alone the centered invariant infimum is zero even on fixed even tori. Keep the floor. Estimate the energy of the evolving scalar up to $b^2$ or its low spectral tail. No transfer gap or absence of one follows from the auxiliary counterexample.
+
 **26 December 2026 UTC.** [FC196 (1)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/chaos196.md) identifies the three tangent linear coordinates on each strong staple for the smoothed survivor. After multiplication by the staple norms the signed score sum restores the diagonal gradient up to $O(\sqrt{\xi d})$ in norm. This allows slow states. Track the signed error on successive changed inputs of [CS196](../../../../../research/mass-gap/ym4d-20261215/followup/crit196.md) 93a957b114. Separately [MV196 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match196.md) compares vacuum multiplicity to the first compact levels, even when the compact gap falls to zero with the auxiliary size. Test the strict ratio below one half and the compact stationary median for one separated product. The pressure, gap ratio and median inputs are open.
 
 **26 December 2026 UTC.** [CS196 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/crit196.md) and [MS196 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/multi196.md). For every order the squared scalar gradient of a sweep output costs at most $C\beta$ times the squared norm lost. On every input the loss in $K$ sweeps is comparable to the form of $KA/(\beta+KA)$, even when the order varies. This removes the extra factor of $\beta$ from the comparison in round 195. Seek a lower on the loss at $K=b^2$ for the stationary predictions of GD119 (7) after every wait, using the first conditional moments that actually regenerate the derivatives. The comparison alone permits an arbitrarily slow Gaussian mode. Matching, vacuum uniqueness and a positive edge remain open.
@@ -805,6 +807,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: FC196 (9)–(11) given FC196 (1)–(8) and HR195 -> matched-edge, second spectral moment of conditional updates and the need to test rate degeneracy.
 
 - argued: FC196 given HC195, IR195 and HR195, MV196 given TV195 and its stated matching where used -> matched-edge, first conditional moments and a relative vacuum criterion.
 
@@ -1816,6 +1820,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check the ordered mixed pair terms of FC196 §3, the use of the clipped rates and the parity field at every seam.
 
 - 26 December 2026 UTC. Independently check FC196 (3)–(7) for weak-staple localization, Hardy conjugation and Hessian signs, and MV196 (2)–(7) for the compact normalization, common singular endpoints, rare labels and nested limits.
 

@@ -16,7 +16,7 @@ Written by the lead (Claude Opus 5.6) at the owner's request: "Take all our thin
 | Line | Question | What we already have | Counts as a step forward | Is set aside when |
 |---|---|---|---|---|
 | A. No new light | Why can pure Yang-Mills theory not end up with a photon? | List of arguments that fail, with a counterexample for each; the sign as the one that escapes | a proved property of pure Yang-Mills theory that every photon world violates | two serious attempts stop at the same step |
-| B. Tangles | Carry the proved gap on a thin twisted torus to a large one | Theorem S (row 2570 b), checked by Astra and holds (row 2656); the hole in Tomboulis's argument is known (row 1025) | the gap at a larger torus size than now, or the exact event that would end it | Theorem S fails its check (row 2656) |
+| B. Tangles | Carry the proved gap on a thin twisted torus to a large one | Theorem S (row 2570 b), checked by Astra and holds (row 2656); a map of the ways to grow the torus (row 2651, library/opus56-tangles.md, unchecked): growing one side first, and steps blind to the group, the flux or the larger torus, are closed; the square torus of the dynamical size is open (row 2663); the hole in Tomboulis's argument is known (row 1025) | the gap at a larger torus size than now, or the exact event that would end it | Theorem S fails its check (row 2656) |
 | C. Shape of the space of fields | Does curvature force the gap? | Averaged curvature stopped at one covariance estimate (row 968, by a weaker model) | an estimate that uses the dimension and the self-interaction and holds at order-one coupling | the argument is shown to work above four dimensions too |
 | D. Boxes | Prove (I), or use the three failures together | Theorem 5 of row 2646; the pressure study (row 2645); slope run (row 2648) | (I) on any stretch of order-one coupling for boxes of every size; an upper bound p <= C T^4 at low temperature | as above |
 | E. From supersymmetry | Carry the gap of N = 1 theory to a heavy gluino | Row 2612, first round | a gluino mass range with a proved gap that is longer than before | as above |
@@ -29,20 +29,20 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 | Model and machine | Order |
 |---|---|
 | Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (filed, parked, library/opus56-no-new-light.md) -> 2653 stacked failures (running) |
-| Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
-| Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next) -> 2628 and the older queue |
-| Astra 6.3 max, Mac mini, side by side | 2654 its own choice; 2655 literature on emergent photons (moved from Neon); 2657 a four-dimensional counterpart of the 2D proofs; 2661 try to refute the gap; 2662 cross order-one coupling |
-| Astra 6.3 max, laptop, side by side | 2658 shape of the space of fields; 2659 what the exact weight knows; 2660 blank page |
+| Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles (filed, partial, library/opus56-tangles.md) -> 2612 supersymmetry, continued (running) -> 2652 shape of the space of fields |
+| Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next); the older queue moved to Astra, so new jobs are needed before the new week on 29 December |
+| Astra 6.3 max, Mac mini, side by side | 2654 its own choice; 2655 literature on emergent photons (filed, library/prior/emergent-photon-lit-astra63.md); 2657 a four-dimensional counterpart of the 2D proofs; 2661 try to refute the gap; 2662 cross order-one coupling |
+| Astra 6.3 max, laptop, side by side | 2658 shape of the space of fields; 2659 what the exact weight knows; 2660 blank page; 2663 the square twisted torus |
 
 **Checks (owner, 25 December: no compute on repeated verification passes when the attack does not move us toward the gap).** A result gets one check, by a model other than the author, and only when an attack is about to build on it. Everything else is filed as NOT CHECKED. A job uses at most one referee of its own. Taken out of the queues for this reason: 2643 (Theorem W7), 2607, and the third round of 2645. The two re-readings 2630 and 2636 moved to the end.
 
 ## 4. Pacing
 
 - One job at a time for each model on each machine, except Astra while its line is off.
-- **Astra, 26 December (owner: full use on both machines, because more resets are expected).** A tracker site reports that a second reset was announced for 26 December, 16:00 Pacific. Until the reset the pace line is off and several jobs run side by side. Twelve attacks that had waited for Carbon (rows 2605, 2611, 2613, 2617, 2618, 2621, 2626, 2628, 2631, 2633, 2638, 2640) fill the free sessions. When the reset arrives, the steady line to 90% over seven days applies again by itself.
+- **Astra, 26 December (owner: full use on both machines, because more resets are expected).** A tracker site reports that a second reset was announced for 26 December, 16:00 Pacific. Until the reset the pace line is off and several jobs run side by side. Fourteen jobs that had waited for Carbon (rows 2605, 2611, 2613, 2617, 2618, 2621, 2626, 2628, 2630, 2631, 2633, 2636, 2638, 2640) fill the free sessions. When the reset arrives, the steady line to 90% over seven days applies again by itself.
 - Claude and Astra: a job starts only when the week's use is on or below a straight line. The line ends at 60% on the laptop, which the owner uses too, at 90% on the Mini, and at 90% for Astra. A Claude job that gets six points ahead of the line is paused and continues later.
 - On the Mini the daily scan, the paper reading and the outside Astra thread now follow the same line minus ten points, so that roadmap jobs come first.
-- Google: Carbon and Neon share one weekly pool. On 25 December at 13:30 UTC 21% of it was left, until 29 December 23:03 UTC. A session starts only on or below a straight line from there to 97% used at the reset, which is about 4 points a day. After the reset a new line starts. So the Neon reading (row 2655) will probably run after the reset.
+- Google: Carbon and Neon share one weekly pool. On 25 December at 13:30 UTC 21% of it was left, until 29 December 23:03 UTC. A session starts only on or below a straight line from there to 97% used at the reset, which is about 4 points a day. After the reset a new line starts.
 - If the Opus safeguard stops a job, the same brief goes unchanged to Carbon, and the owner is told.
 
 ## 5. When the plan changes

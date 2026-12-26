@@ -5,6 +5,8 @@ lease_until: 2026-12-26T14:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [Temporal line estimate (1)](../../../../../research/mass-gap/ym4d-20261215/followup/lines205b.md) removes every full temporal line on spatial walls from the physical test, even jointly in an arbitrary order before the spatial readings. Independent internal gauges and uniform staple convolution give exp(−c B/(1+β)) at each closing link, including after rare prefixes. Control the residual spatial and short temporal links after these displays.
+
 26 December 2026 UTC. [Sparse wall comparison (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/walls205b.md) closes all finer precision tails absolutely per repeated block. A finite signed sum remains at the actual coupling with O(VB/m) binary steps. Bound the aggregate signed correlations when the first cycles are closed and the display is filled. Prefixwise positivity already fails on a general Wilson display. The physical test fails on the separate massless power diagonal under TA200's inputs.
 
 26 December 2026 UTC. [Fourth use on one Wilson row](../../../../../research/mass-gap/ym4d-20261215/followup/closing205b.md). The proposed continuation of (13) has an actual strictly negative two-to-four coefficient on a single square. The derivative correction in (7) can contribute, with no universal nonvanishing claim. Retire automatic triangularity at sixteen. Estimate the signed remainder or the interaction between distant readings at the original coupling.

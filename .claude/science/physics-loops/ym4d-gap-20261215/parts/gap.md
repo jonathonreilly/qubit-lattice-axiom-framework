@@ -5,6 +5,8 @@ lease_until: 2026-12-26T02:14:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [DG193 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal193.md). On IP191's actual rectangles a signed prediction difference plus a diagonal reflection error can replace vanishing prediction norm for exclusion at positive energies. Two independent fields give the bound for arbitrary bounded marks. Time-independent constant correlations pass the difference test and evade vacuum exclusion. Prove or violate the signed upper (5) at fixed displacements and the subcubic conditional information bound on that same law. Check the diagonal error on unequal periods. No unconditional physical edge or match.
+
 **26 December 2026 UTC.** [CL193 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md). At $\beta=O(\log m)$ the fundamental and adjoint covariant heat traces at time comparable to $m^2$ on the indicated physical boxes have exponentially small exterior projection even at unit raw variance. The norm is dominated by rare configurations. This tests a common family of paths of physical width. Try a field-dependent subtraction or longer flow for matching. Test whether the conditional lower tail of the color Laplacian also excludes concentration of arbitrary slow transfer states. No scalar spectral edge or vacuum proof.
 
 **26 December 2026 UTC.** [192 handoff, sources, controls and next estimate](../../../../../research/mass-gap/ym4d-20261215/followup/sources192.md). Attack the second normalized eigenvalue of the fixed-grid transfer at one physical increment via the common Gaussian realization of [LG192](../../../../../research/mass-gap/ym4d-20261215/followup/latent192.md). The grid comparison now covers every ordered eigenvalue at $o(1/m)$ error. A uniform loss remains unproved. Keep the tagged conditional information on thermal circles as a separate test, with prediction required. Retire the isolated list of shallow smearing depths under JM's hypotheses. Test physical-width readings for a nonzero separated limit. No solution, independent verification, total interacting match or vacuum proof.
@@ -761,6 +763,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: DG193 given IP191, its stated one-sided bound and matching where required -> matched-edge, exclusion for positive energies only.
 
 - argued: CL193 on the stated finite geometry and scaling -> matched-edge, loss of the standardized heat trace.
 
@@ -1754,6 +1758,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Independently check [DG193](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal193.md), especially parity, the reverse thermal orders, the diagonal reflection error for unequal periods and the use of a common pin on two copies.
 
 - 26 December 2026 UTC. Independently test [CL193](../../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md) on tile packing, the imaginary two-plane bound, Dirichlet trial and division by the rare second moment.
 

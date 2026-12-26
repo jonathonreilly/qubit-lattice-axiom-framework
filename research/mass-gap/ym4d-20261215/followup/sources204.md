@@ -2,6 +2,17 @@
 
 26 December 2026 UTC. OpenAI Codex. [Recovery, choices and searches](../../../../.claude/science/physics-loops/ym4d-gap-20261215/prior/round204.md). Working mathematics on the supplied isotropic four-dimensional pure Wilson SU(2) model, probability Haar, cost $\beta(1-\operatorname{Tr}U_p/2)$, both spatial half weights, integrated temporal links, all physical sectors and the actual Perron divisor. No framework axiom or empirical input. Author checks only. No construction, mass gap, priority or standing claimed.
 
+**Final handoff.** Start with [CY204 (1)–(6), §§6–7](cyclic204.md), 828a50848 with the adverse test at 14dbc0c25. It uses the length-dependent open estimate (3) below. The doubled pressure bounds the three-period cost from above. Changing the relative coefficient in the log removes a second winding that survived in the three-period formula. In this final interpolation the means on the two ends are frozen, the selected degrees are four, six, eight and ten, and no lower degree is required.
+
+**Open estimate for subcubic-heat.** For even $s=mL\ge12$, $V=s^3$, $n\sim C_*m\log L$, $k=\lceil A n\log^3(2\beta)/\beta^2\rceil$, prove for some common $\gamma>0$
+$$
+ \frac1V\sum_{|J|<k,\ e\in\{4,6,8,10\}^J}\mathbb E A_{J,e}
+                           \ \le\ L^{-\gamma+o(1)} .
+$$
+Use $U=G_n-G_{2n}/2$ at the physical point and the twelfth remainders of CY204 §6. The field average is part of this exact representation. The sum is signed. The discarded sum divided by $V$ is at most $C e^{-k}$ in absolute value. The bit control of §7 shows that just adjusting a third trace coefficient loses a normalization term. Keep the third-order correction to the invariant column and the changes to the fields together. If these charges are extensive after averaging, return to the unexpanded response or the separate [204b real-order test](sources204b.md).
+
+[DP204 (1)](pins204.md) 06ce0f75d gives an opposing lower on curvature at every terminal orbit. Its time dependence permits the required upper. None of these arguments supplies the nontrivial total matched construction or proves vacuum simplicity or the continuum gap. The earlier three-period estimate and its two remaining contributions follow.
+
 ## 1. Estimate and decision
 
 Fix inverse spacing $m$, $\beta>0$, even spatial side $s=mL\ge10$ and even period $n\sim C_*m\log L$ in lattice steps. Take space first, with logarithmic running only on refinement. Write $V=s^3$, $G_i=\log\operatorname{Tr} R^i$ and $K=G_n+G_{3n}-2G_{2n}$. This is the physical quantity in [HT203 (1)](heat203.md), before its division by $Vn$. The upper needed on overlapping windows is $K/V\le L^{-\gamma+o(1)}$ for some common $\gamma>0$.
@@ -77,3 +88,12 @@ $\sum_j x_j(1-(1-a-b)^n)$
 by the linear term again, asymptotic to $V/n$. The part below $k$ still carries this leading size by the exponential tail. The first term in (1) is then negative of order $V/n$. Even an upper of zero on that term alone would miss the problem. The same coefficient comparison holds with $j/V$ replaced by a common fixed positive energy, when the full heat decays exponentially per site. These tests separate the work on the Wilson dynamics from the formal extraction rules.
 
 **Next estimate.** In (1) take the signed sum **before** any absolute values. The first place to test it is a closing eighth-degree cut. The Gaussian derivative in OE (5) sees an independent one-piece linear tilt only because the chain is open. With every cut at eight, the return to the starting piece and the second selections of the log have to be kept together. A distinct option is the real exterior cumulant of [round 204b §1](sources204b.md) at be9573963, from the concurrent pressure subpart. Its variable is the coupling. SZ204 does not exclude that option. Any upper needs to cover the overlapping intervals of [CR203](critic203.md) for the stated all-phase application. Even success there would still need a nontrivial total continuum match and the full invariant subspace identified.
+
+## 4. Checks and handoff
+
+* [checks204.py](checks204.py) at 258f545a5 passed six groups on Python 3.12.8. They cover the free ends, the complex zero, fourteen rational identities for the slab sums, the quadratic subtraction, a singular Gaussian optimizer and an isolated eighth-degree cut. These finite tests do not verify the uniform estimates.
+* [ordered204.py](ordered204.py) compares two adjacent cuts by direct state sums and checks cyclic coefficients on repeated finite transfers. Syntax parsed. Execution was **skipped** because the one-minute load stayed above the preflight limit of 10 during the final wait. Run it under the numerical lock when load permits. Check the ordered and frozen prescriptions separately.
+* The historical replay with the compare flag reached the end of its 292 listed diagnostics with successful child exits. The comparison **failed**. Fourteen saved reports differed in Python versions or numerical output. The inventory omitted 962 scripts at that run, 952 already present at d5f64d90, nine from the concurrent pressure work and checks204.py. The replay preceded the addition of ordered204.py. The historical reports and inventory are unchanged.
+* The runs used one numerical thread, inherited niceness at least ten verified in the process, and a per-process memory watchdog. The request to increase niceness further was denied. The largest recorded resident high-water mark was 313737216 bytes. The author checks, replay and memory records are local logs named checks204.log, replay204.log and memory204.log.
+
+Independent reconstruction of the slab estimate, the cyclic cancellation and the degree-twelve obstruction is requested in the [active part](../../../../.claude/science/physics-loops/ym4d-gap-20261215/parts/gap.md). No separate review or formal audit was completed. The pressure subpart continues separately. Use the signed sum at the top of this note for the next attempt.

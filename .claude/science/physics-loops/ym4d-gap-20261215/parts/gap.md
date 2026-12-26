@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC, handoff.** [Round 204](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) leads with the remaining signed sum for [CY204 §6](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) 14dbc0c25. Test normalization and third returns together. A bound on all retained terms, the interacting construction, full matching and the physical gap remain open.
+
 **26 December 2026 UTC.** [CY204 §§6–7](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) gives the remaining doubled-pressure estimate. The one-bit control leaves a nonzero cubic even after subtracting a pure third winding. Price the normalization terms and the field variations together at twelve. The control is outside Wilson.
 
 **26 December 2026 UTC.** [CY204 (1)–(6) and §6](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) uses the doubled log to cancel the second winding, including when every selected degree is eight. It extends through ten with one more score. Seek an upper on the signed sum with twelfth remainders on all but fewer than $\lceil A n\log^3(2\beta)/\beta^2\rceil$ cuts. Keep the corrections to the invariant column at twelve. There is no such upper yet.
@@ -2002,6 +2004,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Reconstruct the length-dependent field estimate of round 204 (2)–(3) and CY204 §§3–7 at 14dbc0c25, including the degree-twelve test. The direct finite checks in ordered204.py await numerical preflight.
 
 - 26 December 2026 UTC. Rebuild CY204 through §6 at 828a50848 for subcubic-heat, then check the two-state calculation of §7 before using its adverse conclusion.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 204](../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) and [CY204 §6](../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) leave one signed upper with twelfth remainders on almost every cut. Use doubled pressure to cancel the second winding before bounding the coefficients. At twelve keep the invariant-column correction. If the remaining terms cost the full pressure, try the unexpanded response or [the separate exterior order](../../../../research/mass-gap/ym4d-20261215/followup/sources204b.md). Retire Taylor summation in whole occupied steps on the free ends of SZ204.
+
 26 December 2026 UTC. [Round 203](../../../../research/mass-gap/ym4d-20261215/followup/sources203.md) estimates the error of common-axis averaging and separates the local thermal response from the exponentially bounded exits. Seek a signed upper at $a,2a,3a$ on overlapping windows. Retire sparse bounded spacetime networks for a separated match on the indicated phases.
 
 26 December 2026 UTC. [SP203 (1)–(4)](../../../../research/mass-gap/ym4d-20261215/followup/sparse203.md) excludes sparse bounded path readings at any fixed positive buffer on the indicated ergodic limits. Seek denser networks or controlled unbounded normalizations. [SF203](../../../../research/mass-gap/ym4d-20261215/followup/shell203.md) retains a larger family on the thermal diagonal.

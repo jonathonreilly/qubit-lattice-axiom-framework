@@ -133,3 +133,27 @@ where $I_4,I_6$ are identities on the respective lists. This $L_i$ contains both
 In (6) replace $\alpha^2$ by the product of the two diagonal entries of $\Lambda_i$ at $p,q$, using the combined list and summing both orders. It is symmetric even for one index of each type. The same Gaussian derivatives kill a change from single to double and give the symmetric tensor square for two doubles. Now take $P=\prod_i C_i\Lambda_i$ on the combined lists. The all-double contribution cancels the same two traces coefficient by coefficient. Thus each remaining selected degree costs one local pairing, proving (1) with the enlarged set. Replace $3^l$ by $4^l$ in the subset count and increase $A$ to obtain (2).
 
 For the gapless control of §5 replace $z^{10}$ by $z^{12}$. The same loss remains. This last extension places the first new algebraic question at twelve, where both the third winding and the correction to the invariant column have to be included.
+
+## 7. Why simply cancelling the third winding is insufficient
+
+Here is an adverse check on extending this algebra without changing the score rule. Take just one selected step, a single fair bit $x=\pm1$ on the piece, and the crossing $\exp(txy)$ with $t=z^4$. Interior propagation identifies the bit at the two ends. This is a finite comparison. Its log crossing has **no** cubic term. Use two independent end fields $g,h$ of variance $\sigma^2>0$, $H=g+h$, $m=\tanh H$, and the left score $p=g/\sigma^2$. Use precisely the field factors $1-t^2$ and $-t(1-t)$ of §2, replacing the square coordinate by the bit and taking $\alpha=1$.
+
+Up to scalar and diagonal similarity the transfer is the two by two matrix with entries
+$$
+         T(x,y)=\exp[txy+H'(x+y)/2],\qquad
+         H'=H-t q+t^2(q-H),\quad q=2m+p/2 .
+$$
+Indeed the two linear fields can be split equally by diagonal similarity. Put $w(H)=\operatorname{sech}^2 H$. Then
+$$
+  D=\det T/(\operatorname{Tr}T)^2=(1-e^{-4t})w(H')/4,\qquad
+  \log\operatorname{Tr}T-\tfrac12\log\operatorname{Tr}T^2
+                  =-\tfrac12\log(1-2D).
+$$
+The quadratic coefficient $-2w-qw'+w^2$ averages to zero by $\mathbb E[p m w]=\mathbb E[(mw)']$. In contrast the cubic coefficient is
+$$
+       \tfrac83 w+2q w'+(q-H)w'+q^2 w''/2
+                 -4w^2-2w q w'+\tfrac43w^3 .
+$$
+Its expectation times $\sigma^2$ tends to $-1/4$ as $\sigma\downarrow0$. Write $g,h$ as $\sigma$ times independent standard normals. Only the $q^2$ term survives by dominated convergence, using $w''(0)=-2$. Even adding
+$-\frac13\log\operatorname{Tr}T^3+\frac16\log\operatorname{Tr}T^6$
+changes the cubic coefficient by just $-w^3/3$. Indeed the addition is $\frac16\log(1-2D^3/(1-3D)^2)$. The same divergence remains. Thus the absence of a cubic log interaction and cancellation of a pure threefold return do not imply removal of the degree-twelve terms. The example tests the algebra alone and imposes no sign or lower bound on the Wilson remainder.

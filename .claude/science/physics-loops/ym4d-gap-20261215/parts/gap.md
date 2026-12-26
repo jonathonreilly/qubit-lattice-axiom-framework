@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [CY204 §§6–7](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) gives the remaining doubled-pressure estimate. The one-bit control leaves a nonzero cubic even after subtracting a pure third winding. Price the normalization terms and the field variations together at twelve. The control is outside Wilson.
+
 **26 December 2026 UTC.** [CY204 (1)–(6) and §6](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) uses the doubled log to cancel the second winding, including when every selected degree is eight. It extends through ten with one more score. Seek an upper on the signed sum with twelfth remainders on all but fewer than $\lceil A n\log^3(2\beta)/\beta^2\rceil$ cuts. Keep the corrections to the invariant column at twelve. There is no such upper yet.
 
 **26 December 2026 UTC.** [DP204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/pins204.md) gives strict log convexity with an extensive loss at every terminal gauge orbit, with no restriction on the longer length. Its time dependence is too weak for the gap. The main estimate and two remaining signed terms are [round 204 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) at a22c9dbfb.
@@ -2000,6 +2002,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Rebuild CY204 through §6 at 828a50848 for subcubic-heat, then check the two-state calculation of §7 before using its adverse conclusion.
 
 - 26 December 2026 UTC. Check DP204 at 06ce0f75d. Check the constant and mean-zero spaces, the shared fields on two windings, the derivative of a centered third moment and the mixed four-six coefficient of CY204.
 

@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [BI198](../../../../research/mass-gap/ym4d-20261215/followup/band198.md) removes an endpoint movement loss on the entire low band. At logarithmic running, test the normalization cost of coherently adding shrinking probes. Individual projections alone do not suffice.
+
 26 December 2026 UTC. [SP198](../../../../research/mass-gap/ym4d-20261215/followup/pins198.md) moves the selection entropy outside the small power. For comparable pin and gap the quantiles already cost full order on the control. Prioritize the spectrum of the true limiting observables over further short-pin sharpening.
 
 26 December 2026 UTC. [MT198](../../../../research/mass-gap/ym4d-20261215/followup/match198.md) bypasses the earlier path moments on the power trajectory. Keep the endpoint estimate for arbitrary raw local words and test how much of it can control an entire low band. It leaves the interacting calibration and nonlocal completion open.

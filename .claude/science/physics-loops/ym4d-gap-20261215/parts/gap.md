@@ -5,6 +5,8 @@ lease_until: 2026-12-26T07:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [BI198 (1)–(3)](../../../../../research/mass-gap/ym4d-20261215/followup/band198.md) improves the squared low-band estimate of [MT198](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) be3c71ab0f to $O(\eta^{2-2/p})$ for bounded raw $L^p$ norm, $p\ge2$. At $\beta=O(\log M)\to\infty$ and physical spacing $1/M$, centered bounded-raw-norm marks on boxes of lattice side $O(\beta^{1/(2+\epsilon)})$ have vanishing projection onto every fixed physical band. This excludes a match with just these normalizations. Next bound arrays with square-summable coefficients using spatial transfer in the direction of greatest separation. Undifferenced coherent sums, total matching and the interacting spectrum remain open.
+
 **26 December 2026 UTC.** [SP198 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/pins198.md) recomputes the predictors after selection. This removes the entropy floor from the interpolated term. At short pins with $\beta^{1/5}\ll r\ll t$ the lower on each fixed cost quantile is $(s/r)^3 e^{-C_\eta t/r}$ under the indicated power-window hypotheses. The mean has order $(r/t)(s/t)^3$. A single conditioned increment need not have the same posterior on a concatenated selected path. Keep this obstruction and prioritize the physical spectral test from [MT198](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) be3c71ab0f on the entire low band.
 
 **26 December 2026 UTC.** [MT198 (1), (11)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) estimates the conditional law of all links in a bounded physical box against the exterior, including arbitrary stationary endpoint weights on both sides. A boundary tilt preserves the interior kernel. The result covers moving local words of bounded raw second norm and implies simplicity on compatible reconstructions they generate. On this power regime the bounded thermal marks in [MA198](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) 8d411e34c1 need no separate spatial pressure premise. Next try exact inverse propagation only on a fixed slow band to improve the squared norm estimate (12). At logarithmic running the smallness of the free chart is unavailable. Total interacting matching, vacuum simplicity there and the physical edge remain open.
@@ -833,6 +835,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: BI198 given MT198 (1) -> matched-vacuum and matched-edge, low-band and small-support restrictions for bounded raw moments.
 
 - argued: SP198 given MA198, CI198 and EX197 -> matched-edge, short-pin quantile constraints without an additive information floor.
 
@@ -1872,6 +1876,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check BI198, especially the use of inverse powers exclusively on the low band, original-width displacement and the order of the limits at logarithmic running.
 
 - 26 December 2026 UTC. Check SP198, including recomputation after translation, zero selected information, and the regime of a bounded or vanishing mean.
 

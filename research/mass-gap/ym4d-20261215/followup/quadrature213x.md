@@ -68,7 +68,7 @@ $$
 $$
 Indeed the multiaffine difference vanishes when **any** marked projection is bypassed. The two row readings lie on opposite sides of an unchanged spatial row, including the case of a held endpoint. Thus it has the product of all the linear factors. Evaluation at zero identifies the coefficient.
 
-Put $\alpha=\pi/(2h)$ and take $z_\pm=1-\cos\alpha\,e^{\pm i\alpha}$. These have modulus $\sin\alpha$ and yield $V_\pm=X\mp i\cos^h\alpha\,E$. This is the smallest possible maximum modulus for positive recovery in the disk from the family (4) alone. For $|z|<\sin\alpha$, $|\arg(1-z)|<\alpha$ and $\operatorname{Re}(1-z)^h>0$. Use both signs equally in $\mathcal T$. Then
+Put $\alpha=\pi/(2h)$ and take $z_\pm=1-\cos\alpha\,e^{\pm i\alpha}$. These have modulus $\sin\alpha$ and yield $V_\pm=X\pm i\cos^h\alpha\,E$. This is the smallest possible maximum modulus for positive recovery in the disk from the family (4) alone. For $|z|<\sin\alpha$, $|\arg(1-z)|<\alpha$ and $\operatorname{Re}(1-z)^h>0$. Use both signs equally in $\mathcal T$. Then
 $$
  \boxed{\quad
  (1-4^{-h})(I-X^2)\preceq I-\mathcal T(I)\preceq I-X^2 .
@@ -88,7 +88,7 @@ $$
 $$
 Use convexity of the Schatten $p$ power for the first bound. The column with entries $X,cE$ has the same nonzero squared singular values from either side. Deleting the off-diagonal blocks on the output cannot increase the Schatten norm, by averaging with a sign reversal. Thus multiplicities of artificial errors still matter for this trace. The averaged iteration in (2) is a separate candidate.
 
-The phase weights are positive but the underlying trajectory expansion is complex. For the two chosen values the total absolute weight per passage is at most $(\sin\alpha+\cos\alpha)^h\le e^{\pi/2}$. Summing the proper subwords before sampling improves this to $\sqrt{1+c^2}+c\le1+\sqrt2$, via $V_\pm=(1\pm ic)X\mp icR$. This last estimator includes the unupdated passage. With paired independent histories, phases held in common in a squared entry, $p$ passages and unit-bounded tests, $\lceil(1+\sqrt2)^{4p}/(\epsilon^2\xi)\rceil$ independent batches suffice by Chebyshev for additive error $\epsilon$ with failure probability at most $\xi$. This is not a trace estimator without further basis and truncation costs.
+The phase weights are positive but the underlying trajectory expansion is complex. For the two chosen values the total absolute weight per passage is at most $(\sin\alpha+\cos\alpha)^h\le e^{\pi/2}$. Summing the proper subwords before sampling improves this to $\sqrt{1+c^2}+c\le1+\sqrt2$, via $V_\pm=(1\mp ic)X\pm icR$. This last estimator includes the unupdated passage. With paired independent histories, phases held in common in a squared entry, $p$ passages and unit-bounded tests, $\lceil(1+\sqrt2)^{4p}/(\epsilon^2\xi)\rceil$ independent batches suffice by Chebyshev for additive error $\epsilon$ with failure probability at most $\xi$. This is not a trace estimator without further basis and truncation costs.
 
 ## 4. Discrimination and decision
 

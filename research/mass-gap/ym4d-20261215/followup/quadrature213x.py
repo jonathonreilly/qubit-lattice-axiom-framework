@@ -41,6 +41,12 @@ def matrices(h):
     E=np.random.default_rng(h).normal(size=(3,3))*.004/2**h
     c=np.cos(np.pi/(2*h))**h
     V=X+1j*c*E
+    alpha=np.pi/(2*h)
+    for sign in (-1,1):
+        z=1-np.cos(alpha)*np.exp(1j*alpha*sign)
+        assert abs((1-z)**h-sign*1j*c)<1e-12
+        assert abs(abs(z)-np.sin(alpha))<1e-12
+        assert abs(abs(2*z-1)-1)<1e-12
     T=lambda C:X@C@X+c**2*E.T@C@E
     psd(I-X@X-4**h*c*c*E.T@E)
     psd(I-T(I)-(1-4**(-h))*(I-X@X))

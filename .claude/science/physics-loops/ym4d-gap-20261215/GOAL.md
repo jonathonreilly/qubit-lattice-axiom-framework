@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [Round 193](../../../../research/mass-gap/ym4d-20261215/followup/sources193.md). Keep spatial decay of the gauge projection. Drop a positive pointwise invariant curvature shortcut under the stated running, even as a property of rows sampled from slow states. Attack integrated horizontal gradients with the true boundary weights, and test a signed prediction difference on the thermal rectangles.
+
 26 December 2026 UTC. [193 selection](prior/round193.md). Test conditional exclusions on the full normalized transfer and diagonal positivity on the prediction. [CL193](../../../../research/mass-gap/ym4d-20261215/followup/laplacian193.md) rules out the specified physical-width heat traces at bounded raw norm, including deterministic mass subtraction. Preserve the option of field-dependent normalization.
 
 26 December 2026 UTC. [Round 192](../../../../research/mass-gap/ym4d-20261215/followup/sources192.md). Keep the positive fixed grid for the worst state and the common information budget on thermal circles. The former now has an error uniform over all state indices. The latter can miss even positive slow states if prediction persists. Move beyond isolated paths for matching.

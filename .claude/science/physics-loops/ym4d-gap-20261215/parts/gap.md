@@ -5,6 +5,8 @@ lease_until: 2026-12-26T07:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [SP198 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/pins198.md) recomputes the predictors after selection. This removes the entropy floor from the interpolated term. At short pins with $\beta^{1/5}\ll r\ll t$ the lower on each fixed cost quantile is $(s/r)^3 e^{-C_\eta t/r}$ under the indicated power-window hypotheses. The mean has order $(r/t)(s/t)^3$. A single conditioned increment need not have the same posterior on a concatenated selected path. Keep this obstruction and prioritize the physical spectral test from [MT198](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) be3c71ab0f on the entire low band.
+
 **26 December 2026 UTC.** [MT198 (1), (11)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) estimates the conditional law of all links in a bounded physical box against the exterior, including arbitrary stationary endpoint weights on both sides. A boundary tilt preserves the interior kernel. The result covers moving local words of bounded raw second norm and implies simplicity on compatible reconstructions they generate. On this power regime the bounded thermal marks in [MA198](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) 8d411e34c1 need no separate spatial pressure premise. Next try exact inverse propagation only on a fixed slow band to improve the squared norm estimate (12). At logarithmic running the smallness of the free chart is unavailable. Total interacting matching, vacuum simplicity there and the physical edge remain open.
 
 **26 December 2026 UTC.** [MA198 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) replaces the mean information in the half-circle test by a high-probability upper without a tail rate. With concentration of spatial averages of fixed reflected products a positive probability suffices. On the massless power control of [CI198](../../../../../research/mass-gap/ym4d-20261215/followup/critic198.md) dae646f6ac with $r/t$ bounded below and $V=(s/t)^3\to\infty$, even the best first-row reference has vanishing probability of cost $o(V)$. Try the high-probability upper on a distinct interacting scale. Test whether the spatial pressure premise can also be removed by retaining one common selection in the ordered prediction estimates. Nontrivial total matching and the full vacuum remain open.
@@ -831,6 +833,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: SP198 given MA198, CI198 and EX197 -> matched-edge, short-pin quantile constraints without an additive information floor.
 
 - argued: MT198 given HC197, EX197, SH40, OA40, RL40 and the stated chart and transport estimates -> matched-vacuum, raw local records in the power window.
 
@@ -1868,6 +1872,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check SP198, including recomputation after translation, zero selected information, and the regime of a bounded or vanishing mean.
 
 - 26 December 2026 UTC. Check MT198, in particular the boundary tilt conditional law, transfer of the collective Gaussian bound, determinant iteration, removal of the chart restriction and the two separate orders of limits.
 

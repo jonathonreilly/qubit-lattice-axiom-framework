@@ -28,7 +28,7 @@ Nothing is closed by judgement: a line that stops is parked, with the step where
 
 | Model and machine | Order |
 |---|---|
-| Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (running) -> 2653 stacked failures |
+| Claude Opus 5.6, laptop | 2645 pressure (filed, parked) -> 2649 no new light (filed, parked, library/opus56-no-new-light.md) -> 2653 stacked failures (running) |
 | Claude Opus 5.6, Mac mini (back 26 December 04:00 UTC) | 2651 tangles -> 2612 supersymmetry, continued -> 2652 shape of the space of fields |
 | Gemini 4 Carbon | 2648 inequality (I) (filed, partial, library/carbon-slope.md) -> 2650 the electric-magnetic sign (next) -> 2628 and the older queue |
 | Gemini 4 Neon | 2655 literature on emergent photons, the sign and twisted tori (sources only, no proofs) |

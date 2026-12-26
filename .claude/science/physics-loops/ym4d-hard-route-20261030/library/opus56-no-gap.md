@@ -129,6 +129,8 @@ In section 3.3 an elementary adjoint scalar makes the photon. Pure Yang-Mills th
 
 ## 4. The photon world: what happens to every quantity
 
+> **Correction (lead, 2026-12-26, from row 2649, section 8 of `opus56-no-new-light.md`; the symmetry was recomputed by the lead).** In the table below, the row "two-form eps^(abc) F^a F^b F^c" is wrong for SU(2): as a matrix this product is symmetric, so it contains no two-form. Row 2649 counts the first SU(2) operator of that type at dimension 10 (a count by its script, not checked).
+
 GUIDE = computed by me, scripts in scratch/. "U(1)" = has weakly coupled U(1) the same consequence?
 
 | quantity | with a gap | photon world | U(1) |

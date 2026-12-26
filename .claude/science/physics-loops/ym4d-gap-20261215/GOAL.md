@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-193-lead
-lease_until: 2026-12-26T02:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-194-lead
+lease_until: 2026-12-26T03:18:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [194 selection](prior/round194.md) and [IS194](../../../../research/mass-gap/ym4d-20261215/followup/star194.md). Keep integrated estimates after removing marked faces. The remaining obstruction can occur at small force. Test it on the full class needed for a Rayleigh bound and retain the exact stationary endpoint correction.
 
 26 December 2026 UTC. [Round 193](../../../../research/mass-gap/ym4d-20261215/followup/sources193.md). Keep spatial decay of the gauge projection. Drop a positive pointwise invariant curvature shortcut under the stated running, even as a property of rows sampled from slow states. Attack integrated horizontal gradients with the true boundary weights, and test a signed prediction difference on the thermal rectangles.
 

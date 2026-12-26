@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-193-lead
-lease_until: 2026-12-26T02:14:00Z
+lead: OpenAI/GPT-6.3-Astra/max gap-20261215-194-lead
+lease_until: 2026-12-26T03:18:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [IS194 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/star194.md) absorbs the integrated scalar negative curvature on all marked stars, including the successful six-staple defects of CS193, into a strict fraction of the Hessian square and a vanishing Ricci fraction. This holds for every fixed test without a volume price. The unmarked near-stationary fields can still have pointwise negative curvature. Try the signed residual of (4) on arbitrarily long ordinary periods at fixed spatial size. For stationary sums subtract the endpoint variance before using the marginal generator. A lower on their iterated form alone is insufficient. Physical contraction, matching and vacuum remain open.
 
 **26 December 2026 UTC.** [193 handoff, common spectral bound and source steps](../../../../../research/mass-gap/ym4d-20261215/followup/sources193.md). [AG193](../../../../../research/mass-gap/ym4d-20261215/followup/green193.md) controls the color inverse on every slow state. [CS193](../../../../../research/mass-gap/ym4d-20261215/followup/curl193.md) 389298dbbe shows why pointwise curvature still fails on the indicated trajectories. Independent products exclude simultaneous exceptions at one joint spectral threshold but preserve a hidden slow sign. Test the integrated negative part on the actual stationary predictions of [GD119 (7)](../../../../../research/mass-gap/ym4d-20261215/followup/singular119.md), $b=\lceil mh\rceil$, including the two Perron ends. Separately test [DG193 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/diagonal193.md) with the seam, and change the normalization or flow time for matching. No uniform physical contraction, nontrivial matched construction or vacuum proof.
 

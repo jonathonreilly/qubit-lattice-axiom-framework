@@ -5,6 +5,8 @@ lease_until: 2026-12-26T20:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [TP212c (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/tensor212c.md) removes an exponential price in the number of repeated temporal blocks. A fixed-side ordinary gradient log heat upper with exponent strictly below one at artificial time $C m^2\log N/(14\beta)$ detects a single collapsing ratio. Each selected paired mode pays the time-link derivatives. Determine the exact relation to the worst stationary interval before accepting a new pressure hypothesis. The common calibration and interacting construction remain open.
+
 **26 December 2026 UTC.** [LK212c (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/link212c.md) gives one finite signed box with a free collar at each cutoff. The one-link gap at staple tilt $k$ is $k+1/2+5/(8k)+O(k^{-2})$. Even the exact conditional diagonals fail against the mixed Hessian on horizontal directions near the all-negative center field. Retire pointwise payment and keep the derivative squares inside the integral. Seek the uniform lower $\eta\beta/m^2$ in (1), or a bound on the late ordinary gradient heat that need not cover every pin.
 
 **26 December 2026 UTC.** [HT212c (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/heat212c.md) bounds the entire normalized transfer heat at $B\ge2$ by invariant gradient heat on the actual stationary pair at $cB-h$ for $c=0.030116\ldots$, $h=(\log8065)/168$, with the gradient divided by $\max(1,\beta)$. A thermal plaquette commutator removes the independent normal factor before the spatial limit. Bound the **pair** excess by a negative power of physical side at $B\sim C m\log L$, uniformly at the chosen running. The pair still has both Perron endpoint factors. Keep the match and vacuum tests on this calibration.
@@ -949,6 +951,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: TP212c given stationary Wilson Gaussian prediction -> matched-edge, tensor replication and a physical loss from an artificial pressure bound.
 
 - argued: LK212c on Wilson boxes, with GD119 (6) for the transfer application -> matched-edge, sharp tilted one-link estimates and a finite-box sufficient test.
 
@@ -2054,6 +2058,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Reconstruct TP212c (1)–(4), especially positivity after deleting two joins, the all-prefix trace, gauge score covariance and the cosine denominator. Check the order of the three limits.
 
 - 26 December 2026 UTC. Check LK212c at exact recovery of the signed mixed pairs, the radial comparison with the singular trial, large-field correction, and nearby irreducible fields. Test the true conditional integral at the intended running.
 

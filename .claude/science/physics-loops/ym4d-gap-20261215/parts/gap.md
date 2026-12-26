@@ -5,6 +5,8 @@ lease_until: 2026-12-26T00:13:00Z
 
 ## State of attack
 
+**26 December 2026 UTC, source correction.** Both rendered thresholds for the tile split in Hexagon 2612.05597v1, pp. 13–14, are $A n^4 \log(\beta)/2$. The statement of a difference in [LS191 §2](../../../../../research/mass-gap/ym4d-20261215/followup/scores191.md) at 9f8cea16ab was mistaken. The local proof uses its own tile comparison. No Wilson bound changes. Seek separated signals on growing physical supports.
+
 **26 December 2026 UTC.** [LS191 (1), (2), (11)](../../../../../research/mass-gap/ym4d-20261215/followup/scores191.md). A Wilson clover with a nonzero raw lower at the GD191 cost has vanishing separated returns on the specified ordinary rectangles, for **all** unit second-norm arrays. Local score approximation supplies the frequency-uniform lower. After volume first, the cone inputs give the null test for the full time-odd local class with the stated convergence. Test growing supports or use the physical box observables themselves. The finite-rectangle result needs all four odd parities.
 
 **26 December 2026 UTC.** [CO191 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/colour191.md) and [AS191 (1)](../../../../../research/mass-gap/ym4d-20261215/followup/smooth191.md) extend [SC191](../../../../../research/mass-gap/ym4d-20261215/followup/scales191.md) 52e0172744. At the original RC190 cost every smooth whole-row packet disappears for $\log N=o(\beta)$, $N$ the number of translates, with arbitrary derivatives. For arbitrary $N$, vanishing also holds at RMS active divergence $o(\beta)$. The exponential packet regime remains possible. Prefer the lower GD191 cost or a direct test on bounded observables. Keep nonzero positive-time returns as the test of matching.

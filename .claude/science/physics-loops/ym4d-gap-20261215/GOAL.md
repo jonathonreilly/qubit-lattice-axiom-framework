@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261226-213x
-lease_until: 2026-12-26T21:19:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-214
+lease_until: 2026-12-26T23:16:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [PL214](../../../../research/mass-gap/ym4d-20261215/followup/lists214.md) removes a selection penalty in the relative physical loss via a fourth-root width of independent lists. Look for a conditional contraction on the selected internal label histories. Reverse if any uniform upper relies on a cost paid once per full spatial row or also admits a hidden soft factor. Keep the ordinary heat and product vacuum tests in parallel.
 
 26 December 2026 UTC. [213x decisions](../../../../research/mass-gap/ym4d-20261215/followup/sources213x.md). Positive phase weights now control the redraw comparison for arbitrary fixed diffusive budgets and remove heat overhead. Stop optimizing the grid alone. Test the absolute positive iteration on the true Wilson cylinder alongside invariant pair heat. Require a nonzero signal on the same physical calibration, then simultaneous matching and a vacuum test at every product length. The U(1) gradient control and the cycle obstruction show why stronger auxiliary gaps or a fixed packet family can mislead.
 

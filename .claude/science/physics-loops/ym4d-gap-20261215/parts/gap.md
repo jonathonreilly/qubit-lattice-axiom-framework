@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-201-lead
-lease_until: 2026-12-26T10:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-202-lead
+lease_until: 2026-12-26T11:16:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [GC202 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) gives a finite step-one curvature bound without a distant-pair or small total entropy hypothesis. On one interacting tuning bound the one-sided heat integral by a strict subvolume power. For full coverage compare fixed-coupling thermal limits and their phases. Keep the derivative cost for moving words and test a nonzero signal in the same phase. No full match or gap is established.
 
 **26 December 2026 UTC.** [Round 201 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources201.md) permits a retained fraction on each copy before testing agreement. First bound the signed distant sum of [FB201 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks201.md) 9a33a12317 and the TA200 one-sided heat integral on the same interacting tuning. If the full sum is too large, estimate the retained collision on that period. Keep the scalar source and strict vacuum comparisons separate. No total interacting identification, simple full vacuum or physical edge is proved.
 
@@ -869,6 +871,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GC202 given the one-sided heat and derivative bounds on the stated sequence -> matched-edge, selected row polynomials.
 
 - argued: Round201 given BC201 heat and identification inputs and the selected profile bound -> matched-edge, retained mass and raw second moments.
 
@@ -1934,6 +1938,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check GC202 on both lifted measures, especially the second short neighbor, conditional marginal entropy and Wick cost. Check FB201 at 9a33a12317.
 
 - 26 December 2026 UTC. Check round 201 (1)–(2) at both moment shifts, with shared conditioning and displacement. Check FB201 and RS201 at 9a33a12317.
 

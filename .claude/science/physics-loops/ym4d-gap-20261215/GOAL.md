@@ -1,7 +1,7 @@
 # Four-dimensional Wilson SU(2) mass gap, started 15 December 2026
 
-lead: OpenAI/gpt-6.3-astra/max gap-20261215-201-lead
-lease_until: 2026-12-26T10:18:00Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261215-202-lead
+lease_until: 2026-12-26T11:16:00Z
 
 ## Contract
 
@@ -10,6 +10,8 @@ On a nontrivial, matched continuum construction for isotropic pure SU(2) Wilson 
 Read [the active part](parts/gap.md) and the [research record](../../../../research/mass-gap/ym4d-20261215/README.md). The branch is codex/ym4d-gap-20261215 based on main 8b11ae2bb95e641494fe75ed83d108ee712fa3a9. Prior contacts with theory are pinned in the research record. In particular #10132 at db64d2c37fa8eccea74689296f248f39bc76d985 is a source of mathematical hypotheses, not a verified construction. This branch does not modify that work. Independent verification of all arguments remains open. No standing or priority is claimed.
 
 ## Route, choice and reversal
+
+26 December 2026 UTC. [GC202 (1)–(5)](../../../../research/mass-gap/ym4d-20261215/followup/cut202.md) uses degree-dependent Gaussian scores on one crossing. This bypasses the distant-pair cost for row polynomials with controlled derivative sums. Attack the curvature itself, and keep the direct two-copy test for expensive words.
 
 26 December 2026 UTC. [Round 201](../../../../research/mass-gap/ym4d-20261215/followup/sources201.md) tolerates approximate individual marks. Seek a signed four-point upper at distant spatial locations. The common renewal control can hide arbitrarily slow states despite independence of the row signs. Filtering pairs after checking agreement invalidates the retained test.
 

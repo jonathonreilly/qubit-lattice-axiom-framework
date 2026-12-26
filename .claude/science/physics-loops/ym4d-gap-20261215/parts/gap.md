@@ -5,6 +5,8 @@ lease_until: 2026-12-26T09:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [CB200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) uses the strict TV195 compact margin with both upper limits. Shorten time first, compare whole blocks at bounded cost and transfer the compact predictors along lines inside the blocks. This permits rare selections without a rate on the compact concentration. Next estimate the surviving information of RD199 on that same interacting law with growing pin distances, and compare compact pressures with a strict margin below $\log 2$. The volume-first scalar estimates of [MT200](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) d0389a2663 do not by themselves identify these thermal laws.
+
 **26 December 2026 UTC.** [MT200 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/match200.md) controls nonscalars including swapped axis-even terms on the laws with the indicated reflections and cones. For shrinking boxes on a volume-first sequence seek or exclude one scalar with squared band projection of order $(b/M)^3$ in (6), also measuring the joint-invariant projection in (6a). The fixed microscopic estimate (7) is still one power short. The unselected thermal comparison [CR200](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) 597d15cf33 requires its own common thermal order. Neither a total interacting match nor a physical gap follows.
 
 **26 December 2026 UTC.** [CR200 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) bounds all three selected biases by a two-size comparison on the actual periodic Wilson law. The single compact ratio $X_D$ at fixed height uses spatial sides $D$ and $2D$. Seek $X_D=o(1)$ and the conditional price of RD199 on one interacting tuning. A power rate for $X_D$ alone would suffice for both estimates. At the massless power tuning the compact normalization obstructs even vanishing. The weaker unselected test does not see static sectors. The one-sided thermal test [TA200](../../../../../research/mass-gap/ym4d-20261215/followup/thermal200.md) 749b187987 separately needs disturbance control.
@@ -853,6 +855,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: CB200 given TV195, CR200, compact pressure, information and total matching -> matched-vacuum and matched-edge, selected laws.
 
 - argued: MT200 given QR129i, MA53 and CA199, with LS191 and UT188i in (7) -> matched-vacuum and matched-edge, volume-first arrays and invariant weights.
 
@@ -1902,6 +1906,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check CB200, especially the repeated time slab, rotation of earlier comparison boxes into the compact z direction and the transfer of exceptional block probabilities. Check MT200 at d0389a2663.
 
 - 26 December 2026 UTC. Check MT200 (1)–(7), in particular the double cover for a swap, uniformity over heterogeneous arrays, fixed-box total variation and order of the invariant projection. Check CR200 at 597d15cf33.
 

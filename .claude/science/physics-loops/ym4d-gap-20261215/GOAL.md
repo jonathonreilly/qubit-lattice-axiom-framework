@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [CB200](../../../../research/mass-gap/ym4d-20261215/followup/compact200.md) replaces the three biases by a strict compact pressure margin and ordinary concentration inside each block. Pursue the selected cost on this same sequence. Equality permits two static labels.
+
 26 December 2026 UTC. [MT200](../../../../research/mass-gap/ym4d-20261215/followup/match200.md) reduces the separated arrays to the hypercubic scalar on the volume-first laws. Retain scalar probes at the critical normalization. A nonzero scalar band there would reverse an exclusion attempt. Keep the thermal order separate.
 
 26 December 2026 UTC. [CR200](../../../../research/mass-gap/ym4d-20261215/followup/critic200.md) controls the biases after selection by one ordinary pressure ratio. It retains the zero sector. Try the largest compact size compatible with the pins, reverting to unselected differences and separate vacuum control if the ratio stays positive.

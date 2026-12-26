@@ -5,6 +5,8 @@ lease_until: 2026-12-26T15:43:31Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [GM204 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/gaussian204.md) includes six-edge cycles. A common choice of Gaussian boundary fields gives a $C s^3 e^{-n/2}$ upper after the signed average in (2). Two disjoint squares and products from the log enter at degree eight. Keep the mean terms together before estimating their covariance. The error bound is on the discarded part only.
+
 **26 December 2026 UTC.** [HM204 (1)–(7)](../../../../../research/mass-gap/ym4d-20261215/followup/harmonics204.md) bounds the part of the actual signed heat with at least $\lceil n/\log\beta\rceil$ fourth-degree cuts by $6s^3 e^{-n/4}$ in the indicated averaged interpolation at large coupling. All other steps in (5) have their full Wilson weights. The additions at the ends of open slabs vanish at the physical evaluation. Estimate the remaining signed integral with sixth derivatives on almost every interval. No construction or gap yet.
 
 **26 December 2026 UTC.** [SZ204 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/seams204.md) finds an uncancelled zero for the three-length heat in an expansion that switches all interactions of a time step together. This persists in Perron units. Use a different grading for the signed estimate. The series in individual harmonic degrees and continuation in the coupling remain distinct tests.
@@ -897,6 +899,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: GM204 given HM204's open slab comparison -> subcubic-heat, removal of many cuts of degrees four or six in (2).
 
 - argued: HM204 given the Wilson action -> subcubic-heat, exponential upper on the fourth-degree contribution in (2).
 
@@ -1976,6 +1980,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check the matrix optimization at a singular maximizer and the sixth-degree classification in GM204. In HM204 at d88266764 the absolute value is before field averaging. In GM204 it is after.
 
 - 26 December 2026 UTC. Check the exterior minors, disjoint end variables and one-row slab case in HM204, the endpoint action estimate (6) and the axial reflection for tangential sums. Challenge the order of the averaging at the isotropic evaluation. Check SZ204 at 56fd753f9.
 

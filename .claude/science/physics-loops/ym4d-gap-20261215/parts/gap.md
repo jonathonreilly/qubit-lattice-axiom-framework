@@ -5,6 +5,8 @@ lease_until: 2026-12-26T07:16:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [MT198 (1), (11)–(13)](../../../../../research/mass-gap/ym4d-20261215/followup/match198.md) estimates the conditional law of all links in a bounded physical box against the exterior, including arbitrary stationary endpoint weights on both sides. A boundary tilt preserves the interior kernel. The result covers moving local words of bounded raw second norm and implies simplicity on compatible reconstructions they generate. On this power regime the bounded thermal marks in [MA198](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) 8d411e34c1 need no separate spatial pressure premise. Next try exact inverse propagation only on a fixed slow band to improve the squared norm estimate (12). At logarithmic running the smallness of the free chart is unavailable. Total interacting matching, vacuum simplicity there and the physical edge remain open.
+
 **26 December 2026 UTC.** [MA198 (1)–(9)](../../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) replaces the mean information in the half-circle test by a high-probability upper without a tail rate. With concentration of spatial averages of fixed reflected products a positive probability suffices. On the massless power control of [CI198](../../../../../research/mass-gap/ym4d-20261215/followup/critic198.md) dae646f6ac with $r/t$ bounded below and $V=(s/t)^3\to\infty$, even the best first-row reference has vanishing probability of cost $o(V)$. Try the high-probability upper on a distinct interacting scale. Test whether the spatial pressure premise can also be removed by retaining one common selection in the ordered prediction estimates. Nontrivial total matching and the full vacuum remain open.
 
 **26 December 2026 UTC.** [CI198 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/critic198.md) gives $I(X_r;X_{r+t}\mid X_0)\asymp \min(1,r/t,(H-r-t)/t)(s/t)^3$ on the stated power window, assuming the earlier Wilson chart and pressure estimates. Even at $r=1$ on the half-circle placement the unsplit integral in RR197 has the same order as the heat difference. Retire further smoothing of that integral as a source of an order saving here. Next test whether discarding a set of two-row histories of probability tending to zero can change the conclusion. Separate a matched interacting tuning and the full vacuum obligation.
@@ -829,6 +831,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: MT198 given HC197, EX197, SH40, OA40, RL40 and the stated chart and transport estimates -> matched-vacuum, raw local records in the power window.
 
 - argued: MA198 given the normalized Wilson transfer, and CI198 and EX197 for the adverse control -> matched-edge, quantile test with a common two-row selection.
 
@@ -1864,6 +1868,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check MT198, in particular the boundary tilt conditional law, transfer of the collective Gaussian bound, determinant iteration, removal of the chart restriction and the two separate orders of limits.
 
 - 26 December 2026 UTC. Check MA198 at the zero-gap endpoint, with a gauge-dependent selection, and in the common-mask spatial average. Check both the growing and fixed physical scales in (9).
 

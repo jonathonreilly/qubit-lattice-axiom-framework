@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [MT198](../../../../research/mass-gap/ym4d-20261215/followup/match198.md) bypasses the earlier path moments on the power trajectory. Keep the endpoint estimate for arbitrary raw local words and test how much of it can control an entire low band. It leaves the interacting calibration and nonlocal completion open.
+
 26 December 2026 UTC. [MA198](../../../../research/mass-gap/ym4d-20261215/followup/mask198.md) removes the rate for exceptional two-row histories. Even a fixed positive fraction of small costs is absent in the power control at comparable pin intervals. Test a different calibration or an estimate on selected observables, preserving small overlaps in the matched limit.
 
 26 December 2026 UTC. [CI198](../../../../research/mass-gap/ym4d-20261215/followup/critic198.md) retains the order of the heat cost on the weak massless calibration, including short pin intervals. Test a conditional truncation on that same law before trying it at an interacting tuning.

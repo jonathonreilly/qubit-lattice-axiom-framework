@@ -5,6 +5,8 @@ lease_until: 2026-12-26T10:18:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [Round 201 (1)–(2)](../../../../../research/mass-gap/ym4d-20261215/followup/sources201.md) permits a retained fraction on each copy before testing agreement. First bound the signed distant sum of [FB201 (5)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks201.md) 9a33a12317 and the TA200 one-sided heat integral on the same interacting tuning. If the full sum is too large, estimate the retained collision on that period. Keep the scalar source and strict vacuum comparisons separate. No total interacting identification, simple full vacuum or physical edge is proved.
+
 **26 December 2026 UTC.** [FB201 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/blocks201.md) bounds all close pairs of bounded Wilson cylinders by the needed order. Bound the signed sum beyond physical distance $L^{\kappa/3}$ on the same thermal law and retain the one-sided heat test. In [RS201](../../../../../research/mass-gap/ym4d-20261215/followup/reset201.md) the heat cost tends to zero and all cross readings of distinct signs vanish. The shared renewal still violates the two-copy estimate of [BC201](../../../../../research/mass-gap/ym4d-20261215/followup/bridge201.md) 2a3cb14628 even for a thermally matched gapless family. No Wilson locality or spatial continuity in that control.
 
 **26 December 2026 UTC.** [BC201 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/bridge201.md) covers bounded spacetime products with the actual face weights. Bound the probability of two accepted transitions with input energies in one common fixed-width interval on two independent copies at the same selected period. It suffices to bound their triangular Fourier average. Pair this with the one-sided heat saving, total thermal identification and independent vacuum test. Exact coincidences lose the test even under vanishing spectator splittings. [EF201](../../../../../research/mass-gap/ym4d-20261215/followup/outside201.md) c9a52b4c10 gives a stronger sufficient row cost.
@@ -867,6 +869,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 [Full prior record through AR60, including outstanding obligations and requests](../history/gap-through-ar60.md). The earlier mathematical assumptions remain in force where cited.
 
 ## Obligations
+
+- argued: Round201 given BC201 heat and identification inputs and the selected profile bound -> matched-edge, retained mass and raw second moments.
 
 - argued: FB201 given the distant sum, BC201 heat and thermal identification -> matched-edge, ordinary cylinder comparison. RS201 tests hidden sectors outside Wilson theory.
 
@@ -1930,6 +1934,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Check round 201 (1)–(2) at both moment shifts, with shared conditioning and displacement. Check FB201 and RS201 at 9a33a12317.
 
 - 26 December 2026 UTC. Check FB201, especially the two mesh half lengths, truncation and powers of the slab compensation. Check RS201 on the circle and the distinction between the two completions. Check BC201 at 2a3cb14628.
 

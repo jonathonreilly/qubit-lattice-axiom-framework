@@ -5,6 +5,8 @@ lease_until: 2026-12-27T00:14:00Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [LT215 (2)–(8)](../../../../../research/mass-gap/ym4d-20261215/followup/letters215.md) uses $O((1+\beta+a)^3)$ symbols per link at fixed $a\ge1$, independent of the side and accuracy. A reflected slab of half-width $n=O_a(\log V)$ sees the full low band. At $t\ge2n+2$ its projected heat misses at most $(C V e^{-a\lfloor n/4\rfloor})^2\operatorname{Tr}P^t$ without shortening the physical period. Attack the positive quotient in (7) at $t=\lceil Tm\rceil$ uniformly over **all** centered label functions, or its absolute centered trace at $t\sim C_*m\log L$. The signed lift is a contraction to the boundary, but the reflected norm can be tiny. Retain (6) as an option avoiding division. The label process has an unbounded memory.
+
 **26 December 2026 UTC.** [FL215 (1)–(6)](../../../../../research/mass-gap/ym4d-20261215/followup/flags215.md) removes the extensive fixed-time error of SW214 by retaining rare private ends along with the walls. At $h\sim Tm$, $\beta\asymp\log m$, $r\asymp(c_0\log m)^{1/6}$ with small $c_0$, test the joint law of two **adjacent** independently shifted blocks. Prove a common lower bound on $\Pr(D_0\in C,D_1\notin C)/\Pr(D_0\in C)$ on the gauge and reversal orbits in §4 for every positive mass at most half, first along the admissible spatial sides then along the cutoff calibration. This includes rare hidden signs. The oriented chain has exact centered traces but can have a deterministic one-step contact. No uniform lower yet.
 
 **26 December 2026 UTC.** [214 decisions, source readings and threshold](../../../../../research/mass-gap/ym4d-20261215/followup/sources214.md). At fixed sufficiently large coupling all Wilson lists are distinguishable from independent Haar when $N=o(\sqrt M)$, although one replacement has bounded cost at fourth-root width. Bound $E_R H_B^2\le L^{-\gamma+o(1)}$ at the true logarithmic period, averaging intermediate spatial assignments before squaring. In parallel use the independently averaged walls of SW214, and test MC214 (7) then typical placements on the same phase. A single hidden soft state defeats the absolute target. No solution or independent verification.
@@ -994,6 +996,7 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
 
 ## Obligations
 
+- argued: LT215 given ordinary stationary Wilson transfer -> endpoint-rate and subcubic-heat, low-band projection and same-period trace comparison.
 - argued: FL215 given SW214 §2 and TM138 -> endpoint-rate, exact sparse separation and orbit cut comparison.
 - argued: PQ213x given PH213x §3 -> subcubic-heat and matched-edge, positive recovery and a two-reading comparison.
 
@@ -2115,6 +2118,8 @@ For the **unrestricted** thermodynamic limit along even four-cubes, [IR111i](../
   CR59 (1)–(4) and MA59 (1)–(4) on the stated inputs. The worst-case upper gives a ratio at finite cutoff and side only.
 
 ## Requests
+
+- 26 December 2026 UTC. Rebuild [LT215](../../../../../research/mass-gap/ym4d-20261215/followup/letters215.md) from the torus. In particular test the direction of polynomial evaluation, the disjoint supports at zero gap, the decoder normalizer and the two projections in (8).
 
 - 26 December 2026 UTC. Check [FL215](../../../../../research/mass-gap/ym4d-20261215/followup/flags215.md), especially the rank-one minorant at all private pins, conditioning order, reversal with endpoint choices and the distinction between a true action alarm and an independent candidate.
 

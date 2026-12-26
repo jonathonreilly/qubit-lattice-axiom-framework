@@ -11,6 +11,8 @@ Read [the active part](parts/gap.md) and the [research record](../../../../resea
 
 ## Route, choice and reversal
 
+26 December 2026 UTC. [LT215](../../../../research/mass-gap/ym4d-20261215/followup/letters215.md) retains a fixed local alphabet, all slow modes and the same-period heat by keeping the marks of a positive plaquette split. Attack the reflected quotient without discarding small denominators. Compare the positive range truncation on full heat. Do not assume a one-step Markov chain of labels.
+
 26 December 2026 UTC. [FL215](../../../../research/mass-gap/ym4d-20261215/followup/flags215.md) replaces the extensive error on stationary walls with sparse endpoint readings. Test escape of every event of the unoriented record on adjacent blocks. Keep the finite-label heat and product construction efforts separate. A shared arbitrarily rare soft factor must defeat the test.
 
 26 December 2026 UTC. [214 outcomes and primary readings](../../../../research/mass-gap/ym4d-20261215/followup/sources214.md). Attack the signed standard block of RC214 at HA214 width or the independently mixed sparse walls of SW214. SH214 and FR214 rule out complete row disclosure and small-list contraction in their respective regimes. Test the scalar return shape and all separated products on that calibration before total identification.

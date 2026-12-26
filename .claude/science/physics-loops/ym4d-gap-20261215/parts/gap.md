@@ -5,6 +5,8 @@ lease_until: 2026-12-26T19:12:03Z
 
 ## State of attack
 
+**26 December 2026 UTC.** [HP208 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/pressure208.md) constructs a finite-range action on projective links at the hard Wilson endpoint. At range $O(k)$ it controls the actual normalized log heat to $CM e^{-c\beta k}$ with six sheet tests, and to six more bits without them. Here $M$ counts faces. The error tends to zero at logarithmic periods using $k$ of order $\log M/\beta$ with a sufficiently large coefficient. The pressure of the remaining continuous field at this scale is open.
+
 **26 December 2026 UTC.** [FS208 (1)–(5)](../../../../../research/mass-gap/ym4d-20261215/followup/free208.md) recovers opposite-row information to six bits plus an error per site exponentially small in collar width at large fixed coupling. Free cube constraints at the same period permit this estimate in the spatial limit first. The annealed error for the sign log partition also decays exponentially per face. Exponentiation under projective Haar and decay of the remaining projective information are separate issues. The unequal-strip and rank tests did not improve SH170i.
 
 **26 December 2026 UTC.** [Round 208 selection](../prior/round208.md). Test the leading heat power of SH170i directly, keeping both end factors at the optimal unequal split and the two cuts of one square. A power still permits a massless theory. Keep SC207's physical exponential on the same calibration as the nontrivial match and vacuum test.

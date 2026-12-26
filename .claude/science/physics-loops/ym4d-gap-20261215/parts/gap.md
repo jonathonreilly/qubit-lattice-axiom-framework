@@ -1,9 +1,11 @@
 # Wilson SU(2) mass gap
 
-lead: OpenAI/GPT-6.3-Astra/max gap-20261215-mini63
-lease_until: 2026-12-26T15:43:31Z
+lead: OpenAI/gpt-6.3-astra/max gap-20261226-207
+lease_until: 2026-12-26T16:14:00Z
 
 ## State of attack
+
+**26 December 2026 UTC.** [PC207 (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/poisson207.md) uses the full Wilson transfer through two exact Poisson counts per signed coordinate pair, with only bounded soft factors. The negative log of the forecast Laplace average is between $G_B/3$ and $57G_B$ on both the true and independent display laws. The mean test sums squared conditional covariances over two crossings. First bound the large spatial separations by charging the cost of a shared spatial boundary to the histories, then attack the retained sum. Keep the no-mark exponential. The physical rate, total interacting match and vacuum statement remain open. This follows [the pressure and point handoff](gap--pressure-jets.md).
 
 **26 December 2026 UTC, handoff.** [Round 204](../../../../../research/mass-gap/ym4d-20261215/followup/sources204.md) leads with the remaining signed sum for [CY204 §6](../../../../../research/mass-gap/ym4d-20261215/followup/cyclic204.md) 14dbc0c25. Test normalization and third returns together. A bound on all retained terms, the interacting construction, full matching and the physical gap remain open.
 

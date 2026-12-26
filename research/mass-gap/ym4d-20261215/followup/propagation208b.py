@@ -49,3 +49,14 @@ for r in (3,4,7):
 p = F(2,5)
 assert max(p,p,p*p) == p > p*p
 print("Exact polynomial coefficients, wall translations and redundant-bit checks passed.")
+
+# Undisclosed auxiliary variables at opposite observed crossings.
+# Common bit u, two independent symmetric noises x and y, all fair.
+omega = list(product((-1,1), repeat=3))
+f = lambda u,x,y: u + 2*x
+h = lambda u,x,y: u - 3*y
+Kf = lambda u,x,y: u + x  # average of retaining x and redrawing it
+assert sum((Kf(*z)-f(*z))**2 for z in omega) > 0
+assert sum((Kf(*z)-f(*z))*h(*z) for z in omega) == 0
+assert sum(Kf(*z)*h(*z) for z in omega) == len(omega)
+print("Crossing redraw preserves the pair but changes the first variable.")

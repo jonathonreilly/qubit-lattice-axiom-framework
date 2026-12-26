@@ -58,10 +58,10 @@ $$
        \le\mathcal E(f)+\frac{\pi^2}{(n+1)^2}(2S+\sqrt{2S\mathcal E(f)}). \tag{4}
 $$
 Here is the improved constant. Write $a_j$ for the orthogonal increments of the first term in (2), $w_r(j)=w(j-r)$. Then
-$
+$$
  \nabla h_r=\sum_j w_r(j)a_j+
                   \sum_{j<N}[w_r(j)-w_r(j+1)]B_j.
-$
+$$
 The first squared norms sum to $\mathcal E(f)$ and the second sum to at most $2\delta^2 S$ by the two-row support, where $\delta^2=2(1-\cos(\pi/(n+1)))$. In $\langle a_j,B_k\rangle$ only $j=k,k+1$ contribute. Smaller $j$ have disjoint support and for larger $j$ the derivative martingale differences are orthogonal to the $\mathcal H_{k+1}$-measurable $B_k$. The cross terms after summing are $\delta^2\sum_{k<N}\langle a_k-a_{k+1},B_k\rangle$, bounded by $\delta^2\sqrt{2S\mathcal E(f)}$ by orthogonality. This gives (4).
 
 For a nonempty window with increment indices $a,\ldots,b$ after clipping, put $B=\min(b+1,N)$. A reading $h=h_r$ uses only rows through $B$. If $B\le L$, $\mathcal E(h)\ge\gamma_L\|h\|^2$ by stationarity and the normal cost. Otherwise $E[h\mid\mathcal F_k]=0$ throughout
@@ -91,22 +91,30 @@ which proves (1).
 ## 4. The pressure prefactor
 
 For $p(t)$ of PR212c there is a fixed-side $C$ such that
-$
+$$
   \liminf_{t\to\infty}\sqrt{lt}\,e^{\gamma t}p(t)\ge
        1/\sqrt{1520\,\mathrm e},\qquad
                  p(t)\le C e^{-\gamma t}\quad(t\ge1).             \tag{6}
-$
+$$
 For the lower use TP212c (1) with $L=\lceil\sqrt{1520\,lt}\rceil$ and $g'=O_{s,\beta}(\log t)$ so the multiplier is at most $a'=1+t^{-2}$. This is possible by PR212c (3). Take the pressure limit for each $t$. The first excitation alone contributes at least $\log(1+e^{-a't\gamma_L})/(L+g')$, so (1) proves the claim.
 
 For the upper, use PR212c (4) with fixed gap $d$, $3K>\gamma_1$, length $L=\lceil t^2\rceil$, and $a=1+C_0/(L+d)$ there. Then
-$
+$$
  (L+d)p(t)\le\log Q_L^{\rm st}(t/a)+\log H_d(Kt/a).
-$
+$$
 For large $t$, bound the first term by $e^{-\gamma(t/a-t/2)}(Q_L^{\rm st}(t/2)-1)$. But
 $\log Q_L^{\rm st}(t/2)\le (L+g')p(t/(2a'))$ by the lower comparison, exponentially small by PR212c (2). Hence $Q_L^{\rm st}(t/2)-1$ is bounded by the latter upper times $1+O(e^{-c t})$. The gap log is $O(e^{-3Kt/a})$. It follows for $F(t)=e^{\gamma t}p(t)$ that
-$
+$$
         F(t)\le(1+C/t)F(t/(2a'))+C e^{-ct}.
-$
+$$
 Indeed $t(1-1/a)+t(1-1/a')/2=O(1/t)$ and $(L+g')/(L+d)\le1+C/t$. Iterate down to a fixed compact positive interval. The inverse arguments are geometrically summable in reverse order and $F$ is continuous there by PR212c. This proves (6).
+
+**Endpoint controls for the prefactor.** In the single massive Gaussian chain of TP212c, let $\gamma=4\beta\sinh^2(E/2)>0$. The periodic Fourier sum there gives
+$$
+ p(t)=-\frac1{2\pi}\int_{-\pi}^{\pi}
+           \log(1-e^{-t(\gamma+4\beta\sin^2(\theta/2))})\,d\theta
+       \sim\frac{e^{-\gamma t}}{\sqrt{4\pi\beta t}}.
+$$
+Indeed the linear exponential in the log has uniform relative error $O(e^{-\gamma t})$, and after scaling $\theta$ by $1/\sqrt{\beta t}$ the rescaled first term is dominated by a Gaussian by the chord lower on the sine. Thus the lower power in (6) cannot generally be improved for this class of comparisons. Conversely at the independent Haar endpoint $\beta=0$ of the Wilson family, outside the positive-$\beta$ hypothesis, choose one fixed spatial plaquette character on each row. The $2^N$ products are orthonormal invariant eigenfunctions with energy 12 per selected row by the four unit-sphere eigenvalues. They give $p(t)\ge\log(1+e^{-12t})$ and $\gamma=12$ by the cycle bound in PR212c. The pressure proof there applies directly with all kernels one. No universal positive extra power of $t$ on the upper side would cover that endpoint. See [the finite harmonic check](sources212c.py).
 
 **Decision.** The bulk localization term now has the required inverse-square order with a universal coefficient. The boundary transport still uses fixed-side mixing and has no usable uniform onset. A massless Gaussian chain with a positive mass parameter decreasing to zero has first finite-length gradient level within $O(\beta/L^2)$ of its infinite value by the interior Dirichlet sine, even as that value collapses. Thus the improved order cannot replace an absolute lower bound. Try to control the one-sided boundary error uniformly together with an actual lower on a physical interval. [Finite diagnostics](martingale212c.py) test the channel derivative, bandwidth and sine sum. Same-family working proof only. No continuum or independent verification.

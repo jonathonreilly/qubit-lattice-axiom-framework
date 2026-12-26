@@ -5,6 +5,8 @@ lease_until: 2026-12-26T14:16:00Z
 
 ## State of attack
 
+26 December 2026 UTC. [Sparse wall comparison (1)–(4)](../../../../../research/mass-gap/ym4d-20261215/followup/walls205b.md) closes all finer precision tails absolutely per repeated block. A finite signed sum remains at the actual coupling with O(VB/m) binary steps. Bound the aggregate signed correlations when the first cycles are closed and the display is filled. Prefixwise positivity already fails on a general Wilson display. The physical test fails on the separate massless power diagonal under TA200's inputs.
+
 26 December 2026 UTC. [Fourth use on one Wilson row](../../../../../research/mass-gap/ym4d-20261215/followup/closing205b.md). The proposed continuation of (13) has an actual strictly negative two-to-four coefficient on a single square. The derivative correction in (7) can contribute, with no universal nonvanishing claim. Retire automatic triangularity at sixteen. Estimate the signed remainder or the interaction between distant readings at the original coupling.
 
 26 December 2026 UTC. [Shared observations and real shifts (1), (8), (14)](../../../../../research/mass-gap/ym4d-20261215/followup/closing205b.md). The actual three-period comparison now covers all selected degrees through ten. A separate upper on physical heat covers fourteen by normalizing the right piece and matching a signed second moment. Field costs grow and the fourth-use square term defeats the same cancellation. Bound the signed sum with sixteenth derivatives on all but fewer than $k$ cuts, or use a comparison entirely at the physical coupling. This removes no need for a massless test or total matching.
